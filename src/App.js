@@ -5,6 +5,7 @@ import { useRef } from "react";
 import { SupportCenter } from "./components/SupportCenter";
 import { SkinPhotoStartScreen } from "./screens/SkinPhotoStartScreen";
 import { useSkinCoach } from "./hooks/useSkinCoach";
+import { useUsageFunnel } from "./hooks/useUsageFunnel";
 import { Header } from "./components/Header";
 import { BasicRoutineTrialScreen } from "./screens/BasicRoutineTrialScreen";
 import { StartScreen } from "./screens/StartScreen";
@@ -134,6 +135,7 @@ export default function App() {
     routineReason,
     ingredients,
   } = useSkinCoach();
+  useUsageFunnel(step, step === "survey" && Boolean(currentSurveyQuestion));
   const lastSymptom = symptomCheck.latestRecord;
   const basicTrial = useBasicRoutineTrial(ownerKey, account.user?.id);
   const routineReview = {
