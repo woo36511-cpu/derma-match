@@ -369,6 +369,9 @@ test("follow-up prioritizes the first concern and compares saved observations by
   expect(Object.keys(first.feedbackAnswers)).not.toContain("concernTracking:red:chin");
 
   click("처음부터 다시"); click("최근 결과 다시 보기");
+  expect(screen.getByRole("heading", { name: "최근 재검사 결과" })).toBeInTheDocument();
+  const savedRoutine = within(screen.getByRole("region", { name: "저장된 다음 단계 기본 루틴" }));
+  expect(savedRoutine.getAllByRole("article")).toHaveLength(Object.values(first.routine).filter(Boolean).length);
   startFollowUp(() => {
     const tracker = within(screen.getByRole("region", { name: "고민별 변화 기록" }));
     const red = within(tracker.getByRole("group", { name: /붉은 뾰루지.*턱·턱선/ }));
@@ -392,6 +395,10 @@ test("unknown follow-up observations suppress a new routine and do not crash on 
   const followUp = records().find(record => record.type === "feedback" && !record.assessmentOnly);
   expect(followUp.nextState.hydrationLevel).toBeNull(); expect(followUp.routine.cleanser).toBeNull();
   expect(screen.getByText("지금은 새 제품 추천보다 상태 확인이 먼저예요")).toBeInTheDocument();
+  cleanup(); render(<App />); click("최근 결과 다시 보기");
+  expect(screen.getByRole("heading", { name: "최근 재검사 결과" })).toBeInTheDocument();
+  expect(screen.getByText("이번 재검사에는 저장된 새 제품 후보가 없어요.")).toBeInTheDocument();
+  expect(records().find(record => record.id === followUp.id)).toEqual(followUp);
 });
 
 test("conflicting answers get a clarification instead of a forced type, and guidance starts folded", () => {

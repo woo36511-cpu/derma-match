@@ -17,7 +17,7 @@ import { MoisturizerObservationScreen } from "./screens/MoisturizerObservationSc
 import { ConcernCheckScreen } from "./screens/ConcernCheckScreen";
 import { FeedbackScreen } from "./screens/FeedbackScreen";
 import { RecheckScreen } from "./screens/RecheckScreen";
-import { ResultScreen } from "./screens/ResultScreen";
+import { ResultScreen, SavedRecheckResult } from "./screens/ResultScreen";
 import { Footer } from "./components/Footer";
 import { AccountPanel } from "./components/AccountPanel";
 import { SymptomCheckScreen } from "./screens/SymptomCheckScreen";
@@ -48,7 +48,7 @@ export default function App() {
     hasSavedSurvey,
     savedSurvey,
     savedSurveyResult,
-    openSavedSurveyResult,
+    openSavedSurveyResult, latestSavedRecheck,
     startSavedFeedback,
     journeyOptions,
     viewedJourneyStartRecord,
@@ -332,6 +332,9 @@ export default function App() {
           />
         )}
 
+        {step === "savedRecheck" && latestSavedRecheck && (
+          <SavedRecheckResult record={latestSavedRecheck} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
+        )}
         {step === "result" && nextRoutine && (
           <ResultScreen
             safety={feedbackSafety}

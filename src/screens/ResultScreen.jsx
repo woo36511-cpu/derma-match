@@ -8,7 +8,7 @@ import {
   filterByLevel,
 } from "../utils/recommendationScoring";
 import { products } from "../data/products";
-import { isProductAllowedForContext } from "../utils/productCatalog";
+import { getCategoryLabel, getProductById, isProductAllowedForContext } from "../utils/productCatalog";
 import { ProductCard } from "../components/ProductCard";
 import { PrimaryButton } from "../components/PrimaryButton";
 import React from "react";
@@ -88,6 +88,7 @@ export function ResultScreen({
         />
 
         <RoutineProductScroller
+          layout="routine"
           productsByCategory={nextRoutine.products}
           userContext={userContext}
         />
@@ -170,4 +171,32 @@ export function ResultScreen({
       </div>
     </section>
   );
+}
+
+
+export function SavedRecheckResult({ record, onRecheck, onHome }) {
+  const productsByCategory = Object.fromEntries(Object.entries(record.routine).map(([category, id]) =>
+    [category, getProductById(id) ?? null]));
+  const removedProducts = (record.productUsagePlan ?? []).filter(item =>
+    record.routine[item.category] === item.productId && !productsByCategory[item.category] && item.productNameSnapshot);
+  const hasSavedProducts = Object.values(productsByCategory).some(Boolean) || removedProducts.length > 0;
+  const level = value => Number.isFinite(value) ? `${value}단계` : "판단 보류";
+  return <section className="mx-auto max-w-3xl space-y-5">
+    <SectionTitle title="최근 재검사 결과" desc="재검사 때 저장한 피부 변화와 제품 후보를 다시 확인해요." />
+    <p className="care-panel">수분감 {level(record.previousState?.hydrationLevel)} → {level(record.nextState.hydrationLevel)}</p>
+    <SymptomCareSummary assessment={record.symptomAssessment} />
+    {record.changeReasons?.length > 0 && <DetailDisclosure title="루틴을 조정한 이유">
+      <ul className="list-disc space-y-2 pl-5">{record.changeReasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>
+    </DetailDisclosure>}
+    {hasSavedProducts ? <section aria-label="저장된 다음 단계 기본 루틴" className="space-y-3">
+      <h2 className="text-xl font-bold">다음 단계 기본 루틴</h2>
+      <RoutineProductScroller layout="routine" productsByCategory={productsByCategory} />
+      {removedProducts.length > 0 && <ul className="space-y-1 text-sm">{removedProducts.map(item =>
+        <li key={item.category}>{getCategoryLabel(item.category)} · {item.productNameSnapshot}</li>)}</ul>}
+    </section> : <p className="care-panel">이번 재검사에는 저장된 새 제품 후보가 없어요.</p>}
+    <div className="flex flex-wrap gap-3">
+      <PrimaryButton onClick={onRecheck}>재검사</PrimaryButton>
+      <button type="button" className="care-secondary" onClick={onHome}>시작 화면</button>
+    </div>
+  </section>;
 }

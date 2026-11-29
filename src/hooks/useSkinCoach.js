@@ -1,3 +1,4 @@
+import { sortJourneyRecords } from "../utils/journeyStorage";
 import { readPricePreference } from "../data/pricePreference";
 import { ADAPTIVE_SURVEY_VERSION } from "../data/adaptiveObservationSurvey";
 import { isObservationVersion, questionsForSurveyVersion, analyzeSurveyVersion, cleanVersionedSurveyAnswers } from "../utils/skinSurveyVersions";
@@ -819,9 +820,15 @@ export function useSkinCoach() {
     persistRecord(record);
     setSimpleRecord(record); setActiveJourneyId(record.journeyId); setViewJourneyId(null);
   };
+  const latestSavedRecheck = savedSurvey && sortJourneyRecords(storedHistory).reverse().find(record =>
+    record.type === "feedback" && !record.assessmentOnly && record.nextState && record.routine &&
+    record.journeyId === (savedSurvey.journeyId || savedSurvey.id) && record.savedAt >= savedSurvey.savedAt);
   const openSavedSurveyResult = () => {
     setSkinPhotoFeatures([]);
-    if (savedSurvey?.source === "simple") {
+    if (latestSavedRecheck) {
+      setActiveJourneyId(latestSavedRecheck.journeyId);
+      setStep("savedRecheck");
+    } else if (savedSurvey?.source === "simple") {
       setSimpleMode(true); setSimpleRecord(savedSurvey); setSurveyAnswers(savedSurvey.surveyAnswers);
       setActiveJourneyId(savedSurvey.journeyId); setStep("simpleCare");
     } else { setSimpleMode(false); setSimpleRecord(null); openLegacySavedSurveyResult(); }
@@ -853,7 +860,7 @@ export function useSkinCoach() {
     hasSavedSurvey,
     savedSurvey,
     savedSurveyResult,
-    openSavedSurveyResult,
+    openSavedSurveyResult, latestSavedRecheck,
     startSavedFeedback,
     journeyOptions,
     viewedJourneyStartRecord,
