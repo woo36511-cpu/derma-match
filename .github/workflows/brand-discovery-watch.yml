@@ -12,6 +12,8 @@ on:
       - 'scripts/backfill-official-product-photos.mjs'
       - 'scripts/review-official-catalog-formulas.mjs'
       - 'scripts/audit-product-catalog.cjs'
+      - 'src/data/catalogRecommendationApprovals.json'
+      - 'src/utils/catalogQualification.js'
   workflow_dispatch:
 
 permissions:
@@ -79,14 +81,6 @@ jobs:
           path: official-formula-review.json
           if-no-files-found: error
           retention-days: 90
-      - name: Audit the full catalog and this run's discoveries
-        run: node scripts/audit-product-catalog.cjs product-catalog-audit.json official-brand-discovery.json official-formula-review.json oliveyoung-discovery.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: product-catalog-audit
-          path: product-catalog-audit.json
-          if-no-files-found: error
-          retention-days: 90
       - name: Update product search when listings change
         if: github.ref == 'refs/heads/main'
         run: |
@@ -104,3 +98,11 @@ jobs:
             if [[ "$attempt" != 3 ]]; then sleep 2; fi
           done
           exit 1
+      - name: Audit the full catalog and this run's discoveries
+        run: node scripts/audit-product-catalog.cjs product-catalog-audit.json official-brand-discovery.json official-formula-review.json oliveyoung-discovery.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: product-catalog-audit
+          path: product-catalog-audit.json
+          if-no-files-found: error
+          retention-days: 90

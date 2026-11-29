@@ -48,6 +48,7 @@ async function main(source, output, previousPath) {
       !Array.isArray(discovery.products)) throw new Error("Unrecognized official listing snapshot");
   const previous = previousPath ? await read(previousPath) : {};
   const existing = await read("src/data/routineLookupExpansion.json");
+  const verified = await read("src/data/verifiedRoutineFormulas.json");
   const known = new Map(existing.products.map(product => [product.id, product]));
   const catalogStores = await loadCatalogStores(stores);
   const allowed = new Map();
@@ -100,15 +101,27 @@ async function main(source, output, previousPath) {
   const needsFirstCheck = ({ product }) => newlyDiscovered.has(product.id) && !reports.get(product.id).attemptedAt;
   const byHost = new Map();
   const batch = [];
-  for (const row of [...eligible.filter(needsFirstCheck), ...eligible.filter(row => !needsFirstCheck(row))]) {
-    const key = host(row.url.hostname);
-    if (!byHost.has(key)) byHost.set(key, []);
-    const group = byHost.get(key);
-    if (group.length >= 12) continue;
-    group.push(row);
-    batch.push(row);
-    if (batch.length >= 96) break;
+  function addToBatch(rows, limit, hostLimit) {
+    for (const row of rows) {
+      if (batch.length >= limit) break;
+      if (batch.includes(row)) continue;
+      const key = host(row.url.hostname);
+      if (!byHost.has(key)) byHost.set(key, []);
+      const group = byHost.get(key);
+      if (group.length >= hostLimit) continue;
+      group.push(row);
+      batch.push(row);
+    }
   }
+  const pending = eligible.filter(({ product }) => {
+    const saved = verified[product.id];
+    return known.has(product.id) && !newlyDiscovered.has(product.id) &&
+      !(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl);
+  });
+  addToBatch(pending, 48, 6);
+  addToBatch(eligible.filter(needsFirstCheck), batch.length + 48, 12);
+  addToBatch(pending, 96, 12);
+  addToBatch(eligible, 96, 12);
   const checkedAt = new Date().toISOString();
   const readSource = async url => (await exec("curl", ["-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
     "-A", "DearSinceCatalog/1.0", "--", url], { maxBuffer: 3_000_000 })).stdout;
@@ -138,6 +151,7 @@ async function main(source, output, previousPath) {
   await writeFile(output, JSON.stringify({ checkedAt, scope: "ingredient_signals_pending_product_fit_review",
     products: Object.fromEntries(reports) }, null, 2) + "\n");
   console.log(`${catalog.size - [...discontinued].filter(id => catalog.has(id)).length} active listings in review scope.`);
+  console.log(`${batch.filter(row => pending.includes(row)).length} existing unresolved listings rechecked.`);
   console.log(`${batch.length} official product pages checked; ${batch.filter(({ product }) =>
     reports.get(product.id).status === "formula_analysis_ready_for_review").length} analyses ready for review.`);
 }

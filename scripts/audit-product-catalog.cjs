@@ -43,6 +43,8 @@ function matchesFormula(product, formula, sourceUrl) {
     sourceUrl === product.officialUrl && Array.isArray(formula.ingredients) && formula.ingredients.length > 0;
 }
 
+const recommendationByLookup = new Map(recommendations.flatMap(product =>
+  (product.legacyLookupIds ?? []).map(id => [id, product])));
 const rows = recommendations.map(product => {
   const evidence = getProductEvidenceStatus(product);
   return {
@@ -82,10 +84,16 @@ for (const product of listings.values()) {
   if (!isHttps(product.officialUrl)) issues.push("official_source_needs_review");
   if (!volumes.test(product.volume ?? "")) issues.push("exact_volume_needs_review");
   if (!isHttps(photoUrl)) issues.push("photo_needs_review");
+  const linked = recommendationByLookup.get(product.id);
+  const eligible = Boolean(linked && getProductEvidenceStatus(linked).eligible);
+  const recommendationStatus = eligible ? "qualified_via_recommendation_catalog"
+    : linked ? "linked_profile_not_eligible"
+    : formulaStatus === "domestic_formula_verified" ? "product_fit_review_needed" : "formula_review_needed";
   rows.push({
     id: product.id, name: product.name, brand: product.brand, category: product.category,
     catalog: "official_listing", volume: product.volume ?? null, sourceMarket: product.sourceMarket ?? "KR",
-    sourceUrls: [product.officialUrl], photoUrl, formulaStatus, recommendationEligible: false,
+    sourceUrls: [product.officialUrl], photoUrl, formulaStatus, recommendationStatus, recommendationEligible: eligible,
+    recommendationProductId: eligible ? linked.id : null,
     checkedAt: sameReview ? review.attemptedAt ?? null : storedFormula ? published.checkedAt : null,
     issues,
   });
@@ -107,7 +115,8 @@ const official = rows.filter(row => row.catalog === "official_listing");
 const summary = {
   totalRecords: rows.length,
   byCatalog: countBy(rows, "catalog"),
-  mainRecommendationEligible: rows.filter(row => row.recommendationEligible).length,
+  mainRecommendationEligible: rows.filter(row => row.catalog === "recommendation" && row.recommendationEligible).length,
+  officialRecommendationStatus: countBy(official, "recommendationStatus"),
   mainFormulaVerified: rows.filter(row => row.catalog === "recommendation" && row.formulaStatus === "domestic_formula_verified").length,
   mainMissingPhoto: rows.filter(row => row.catalog === "recommendation" && !row.photoUrl).length,
   officialFormulaStatus: countBy(official, "formulaStatus"),
