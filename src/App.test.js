@@ -101,7 +101,8 @@ test("quick recommendation survives reload and saves two feedback rounds in the 
   const initial = history()[0];
   expect(initial.source).toBe("quick");
   expect(initial.result.hydrationLevel).toBe(8);
-  expect(initial.productUsagePlan).toHaveLength(4);
+  expect(initial.productUsagePlan).toHaveLength(5);
+  expect(initial.routine.sunscreen).toBe("lookup:skin1004:322");
   expect(initial.journeySchemaVersion).toBe(3);
   expect(initial.skinMeasurement.values.dryness).toBeNull();
   expect(

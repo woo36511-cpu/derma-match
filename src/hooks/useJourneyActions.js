@@ -106,6 +106,7 @@ export function useJourneyActions({
         serum: surveyRoutine.products.serum?.id ?? null,
 
         cream: surveyRoutine.products.cream?.id ?? null,
+        ...(surveyRoutine.products.sunscreen && { sunscreen: surveyRoutine.products.sunscreen.id }),
       },
 
       productUsagePlan: buildProductUsagePlan(
