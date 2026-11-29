@@ -6,6 +6,7 @@ import {
 
 const RECENT_DAYS = 120;
 const adverse = reaction => ["irritation", "stopped_irritation"].includes(reaction);
+const hasProductId = id => Number.isInteger(id) || (typeof id === "string" && id.trim().length > 0);
 const actualUseStatuses = ["consistent", "occasional", "stopped"];
 
 export function collectPersonalProductFeedback(records) {
@@ -16,14 +17,14 @@ export function collectPersonalProductFeedback(records) {
       if (!Array.isArray(record.actualProductUsage)) continue;
       for (const usage of record.actualProductUsage) {
         const details = usage?.actualUsage;
-        if (Number.isInteger(usage?.productId) && actualUseStatuses.includes(details?.status) &&
+        if (hasProductId(usage?.productId) && actualUseStatuses.includes(details?.status) &&
             (details.irritationObserved === true || details.stopReason === "irritation")) avoided.add(usage.productId);
       }
       continue;
     }
     const study = getObservationStudy(record);
     const config = getObservationKind(study?.protocol);
-    if (!config || !Number.isInteger(study.productId)) continue;
+    if (!config || !hasProductId(study.productId)) continue;
     if ([study.earlyCheck, study.followUp].some(check => check?.used === "recommended" && adverse(check.reaction))) {
       avoided.add(study.productId);
       continue;

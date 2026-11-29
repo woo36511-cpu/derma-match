@@ -1,7 +1,7 @@
 import { getProductById } from "./productCatalog";
 import { buildCosmeticAddOnPlan } from "./cosmeticAddOnPlan";
 import { getRankedProductCandidates } from "./routineRecommendation";
-import { collectPersonalProductFeedback, getPersonalCosmeticFit, getPersonalRoutineActions } from "./personalProductFeedback";
+import { collectPersonalProductFeedback, getPersonalBasicFit, getPersonalCosmeticFit, getPersonalRoutineActions } from "./personalProductFeedback";
 
 const startedAt = "2026-10-12T00:00:00Z";
 const now = new Date("2026-11-12T00:00:00Z");
@@ -82,4 +82,23 @@ test("personal action messages distinguish comparable improvement, no improvemen
   expect(action(makeRecord(product, {}, { otherChanges: "yes" }))).toEqual([]);
   expect(action(makeRecord(product), { observationKinds: [] })).toEqual([]);
   expect(action(makeRecord(product, { earlyCheck: { used: "recommended", reaction: "irritation" } }))).toEqual(["review_irritation"]);
+});
+
+
+test("catalog string IDs retain personal comparisons and actual-use irritation", () => {
+  const serum = { ...getProductById(5), id: "lookup:test:serum" };
+  const sunscreen = getProductById("lookup:skin1004:322");
+  expect(sunscreen).toBeDefined();
+  const feedback = collectPersonalProductFeedback([
+    makeRecord(serum),
+    { actualProductUsage: [
+      { productId: sunscreen.id, actualUsage: { status: "stopped", stopReason: "irritation" } },
+      { productId: "lookup:test:unused", actualUsage: { status: "never_used", irritationObserved: true } },
+    ] },
+  ]);
+  expect(getPersonalBasicFit(serum, serum.hydrationLevel, {
+    isSensitive: false, observationKinds: ["serum"], personalProductFeedback: feedback,
+  }, now.getTime())).toBeGreaterThan(0);
+  expect(feedback.avoided.has(sunscreen.id)).toBe(true);
+  expect(feedback.avoided.has("lookup:test:unused")).toBe(false);
 });

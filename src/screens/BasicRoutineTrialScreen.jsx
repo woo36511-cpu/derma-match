@@ -42,11 +42,14 @@ function BasicRoutineTrialContent({ trialStore, blocked, currentRoutine, persona
       product.evidence?.fullIngredientsVerified && product.fullIngredients?.length &&
       getReactionIngredientFit(product, context) === 0)
   );
-  const avoidedIds = new Set([...excludedIds, ...(currentRoutine?.ownedProductIds ?? [])]);
+  const avoidedIds = new Set([...excludedIds, ...(personalProductFeedback?.avoided ?? []), ...(currentRoutine?.ownedProductIds ?? [])]);
+  const alternateSunscreen = !avoidedIds.has(reviewedSunscreen.id) && !reviewedSunscreen.formulaFamilies.some(family => reactionIngredientFamilies.includes(family))
+    ? reviewedSunscreen : null;
+  const startingSunscreen = personalProductFeedback?.avoided?.has(trialSunscreen.id) ? alternateSunscreen : trialSunscreen;
   const level = trial?.level ?? 5;
   const products = trial
     ? Object.fromEntries(Object.entries(trial.ids).map(([slot, id]) => [slot, getTrialProduct(id)]))
-    : { ...buildDynamicRoutine(level, context).products, sunscreen: trialSunscreen };
+    : { ...buildDynamicRoutine(level, context).products, sunscreen: startingSunscreen };
   const entries = Object.entries(products).filter(([, product]) => product);
   const latest = trial?.check;
   const irritation = latest?.reaction === "irritation";
@@ -56,8 +59,6 @@ function BasicRoutineTrialContent({ trialStore, blocked, currentRoutine, persona
     : latest.feel === "heavy" ? Math.min(10, level + 1) : level;
   const fitSlot = latest?.fitSlot || "cream";
   const fitProduct = products[fitSlot];
-  const alternateSunscreen = !avoidedIds.has(reviewedSunscreen.id) && !reviewedSunscreen.formulaFamilies.some(family => reactionIngredientFamilies.includes(family))
-    ? reviewedSunscreen : null;
   const adjustedBase = nextLevel !== level && fitProduct?.careProfile && latest.used.includes(fitSlot)
     ? getRankedProductCandidates(fitSlot, nextLevel, { ...context,
       ownedProductIds: new Set([...avoidedIds, fitProduct.id]),
