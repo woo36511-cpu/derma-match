@@ -4,7 +4,7 @@ import { SkinPhotoSurfaceCheck } from "./SkinPhotoSurfaceCheck";
 
 export function RoutineAnswerFollowUp({ questions, answers, onAnswer, onSave, changed, photoFeatures }) {
   if (!questions.length && !changed) return null;
-  return <section className="care-panel space-y-3" aria-label="추천에 필요한 추가 답변">
+  return <section id="routine-answer-follow-up" tabIndex={-1} className="care-panel scroll-mt-24 space-y-3" aria-label="추천에 필요한 추가 답변">
     <h2 className="font-bold">추천에 필요한 답만 더 확인해요</h2>
     {questions.map(question => <fieldset key={question.id} className="space-y-2">
       <legend className="font-semibold">{question.question}</legend>
@@ -20,7 +20,7 @@ export function RoutineAnswerFollowUp({ questions, answers, onAnswer, onSave, ch
 
 export function RoutineReactionFollowUp({ rows, statuses, onStatus, alternatives, canCompare }) {
   if (!rows.length) return null;
-  return <section className="care-panel space-y-4" aria-label="현재 제품 반응 다시 확인">
+  return <section id="routine-reaction-follow-up" tabIndex={-1} className="care-panel scroll-mt-24 space-y-4" aria-label="현재 제품 반응 다시 확인">
     <h2 className="font-bold">불편했던 제품의 지금 상태를 확인해요</h2>
     {rows.map(product => <div key={product.id} className="space-y-2">
       <label className="block text-sm font-semibold">{product.name} 지금 상태
