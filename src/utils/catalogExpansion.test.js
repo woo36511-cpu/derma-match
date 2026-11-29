@@ -21,11 +21,12 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
     expect(p.evidence.priceVerified).toBe(false);
     expect(p.purchaseSource.liveStockVerified).toBe(false);
     const ordinary = getProductPurchaseLink(p, {});
-    if (coupangLinks[p.id] || p.marketplaceListing?.productName === p.name || p.link.includes("coupang.com")) {
-      const search = new URL(ordinary.url);
-      expect(search.pathname).toBe("/np/search");
-      expect(search.searchParams.get("q")).toContain(p.name);
-    } else expect(ordinary.url).toBe(p.officialUrl ?? p.link);
+    const usesCoupang = coupangLinks[p.id] || p.marketplaceListing?.productName === p.name || p.link.includes("coupang.com");
+    const url = new URL(ordinary.url);
+    const productName = expect.stringContaining(p.name);
+    const actual = usesCoupang ? { path: url.pathname, query: url.searchParams.get("q") } : { url: ordinary.url };
+    const expected = usesCoupang ? { path: "/np/search", query: productName } : { url: p.officialUrl ?? p.link };
+    expect(actual).toEqual(expected);
     expect(ordinary.affiliate).toBe(false);
     expect(p.catalogAudit.careProfileNote).toContain("내부 평가");
   }

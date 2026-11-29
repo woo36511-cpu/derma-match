@@ -21,6 +21,7 @@ export function qualifyCatalogProducts(approvals, listings, formulas) {
         officialProductVerified: true,
         domesticFormulaVerified: true,
         fullIngredientsVerified: true,
+        priceVerified: false,
         lastVerifiedAt: formula.checkedAt.slice(0, 10),
         sources: [{ sourceType: "official_domestic_product_page", url: formula.sourceUrl }],
       },
