@@ -25,6 +25,7 @@ test("uses official product page when the Coupang listing does not match the ite
   })).toMatchObject({ url: officialUrl, label: "공식몰에서 보기" });
 });
 
+// eslint-disable-next-line no-script-url -- This fixture tests rejection of script URLs.
 test.each(["javascript:alert(1)", "http://www.coupang.com/test", "https://user:password@www.coupang.com/test", "#", ""])(
   "rejects invalid purchase URL %s", link => {
     expect(getProductPurchaseLink({ name: "예시 크림", link }).url).toBe("");
