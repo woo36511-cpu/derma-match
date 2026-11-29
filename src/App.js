@@ -1,5 +1,6 @@
 import { getRecordedRoutineCards, getRoutineSlotReviews } from "./components/RoutinePlan";
 import { useBasicRoutineTrial } from "./hooks/useBasicRoutineTrial";
+import { ProcedureGuide } from "./components/ProcedureOptions";
 import { useRef } from "react";
 import { SupportCenter } from "./components/SupportCenter";
 import { SkinPhotoStartScreen } from "./screens/SkinPhotoStartScreen";
@@ -32,6 +33,7 @@ import { readRoutineSurveyContext, requestedRoutineSlots } from "./data/routineS
 export default function App() {
   const supportDialog = useRef(null);
   const routineReviewReturn = useRef(null);
+  const procedureReturn = useRef("start");
   const openSupport = () => supportDialog.current?.showModal();
   const {
     skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, completeRoutineIntake, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
@@ -149,6 +151,10 @@ export default function App() {
   };
   const retainedRoutineCards = () => getRecordedRoutineCards(currentRoutine.entries, personalProductFeedback);
   const routineSlotReviews = () => getRoutineSlotReviews(currentRoutine.entries, personalProductFeedback);
+  const openProcedureGuide = () => {
+    procedureReturn.current = step;
+    setStep("procedureGuide");
+  };
   return (
     <div className="min-h-screen bg-paper text-ink">
       <Header resetFlow={resetFlow} isStart={step === "start"} onSupport={openSupport} />
@@ -160,9 +166,11 @@ export default function App() {
           onRecordConcern={symptomCheck.returningToConcernCheck ? concernCheck.resume : concernCheck.canStart ? concernCheck.start : undefined} />}
         {step === "concernCheck" && <ConcernCheckScreen check={concernCheck} onHome={() => setStep("start")} onDetailedFeedback={startSavedFeedback} />}
         {step === "moisturizerObservation" && <MoisturizerObservationScreen key={JSON.stringify([account.user?.id, moisturizerObservation.record?.id, moisturizerObservation.offer?.kind])} observation={moisturizerObservation} routineReview={routineReview} onRecommend={startSimpleSkinCare} onHome={() => setStep("start")} />}
+        {step === "procedureGuide" && <ProcedureGuide onBack={() => setStep(procedureReturn.current)} onStart={startSimpleSkinCare} />}
         {step === "start" && (
           <StartScreen
             basicTrial={basicTrial}
+            onProcedureGuide={openProcedureGuide}
             startCheckedFlow={startCheckedFlow}
             startSimpleSkinCare={startSimpleSkinCare}
             setQuickLevel={setQuickLevel}
@@ -350,10 +358,11 @@ export default function App() {
         )}
 
         {step === "savedRecheck" && latestSavedRecheck && (
-          <SavedRecheckResult record={latestSavedRecheck} retained={retainedRoutineCards()} slotReviews={routineSlotReviews()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
+          <SavedRecheckResult onProcedureGuide={openProcedureGuide} record={latestSavedRecheck} retained={retainedRoutineCards()} slotReviews={routineSlotReviews()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
         )}
         {step === "result" && nextRoutine && (
           <ResultScreen
+            onProcedureGuide={openProcedureGuide}
             safety={feedbackSafety}
             symptomAssessment={symptomCheck.assessment}
             onSymptomRecheck={startSymptomRecheck}

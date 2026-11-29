@@ -18,7 +18,7 @@ import { RoutineSafetyNotice } from "../components/RoutineSafetyNotice";
 import { SymptomCareSummary } from "../components/SelfCarePlan";
 
 export function ResultScreen({
-  safety, symptomAssessment, onSymptomRecheck,
+  safety, symptomAssessment, onSymptomRecheck, onProcedureGuide,
   nextRoutineInfo,
   nextLevel,
   baseLevel,
@@ -158,6 +158,7 @@ export function ResultScreen({
         </div>
       </DetailDisclosure>}
 
+      {onProcedureGuide && <button type="button" className="care-secondary" onClick={onProcedureGuide}>남은 고민의 시술 선택지 보기</button>}
       <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
         <button
           onClick={() => setStep("feedback")}
@@ -172,7 +173,7 @@ export function ResultScreen({
 }
 
 
-export function SavedRecheckResult({ record, retained, slotReviews, onRegister, onRecheck, onHome }) {
+export function SavedRecheckResult({ record, retained, slotReviews, onRegister, onRecheck, onHome, onProcedureGuide }) {
   const productsByCategory = Object.fromEntries(Object.entries(record.routine).map(([category, id]) =>
     [category, getProductById(id) ?? null]));
   const removedProducts = (record.productUsagePlan ?? []).filter(item =>
@@ -201,6 +202,8 @@ export function SavedRecheckResult({ record, retained, slotReviews, onRegister, 
     </section>
     <div className="flex flex-wrap gap-3">
       <PrimaryButton onClick={onRecheck}>재검사</PrimaryButton>
+      {hasSavedProducts && !openSkinAdvice && !record.symptomAssessment?.blockRoutine && onProcedureGuide &&
+        <button type="button" className="care-secondary" onClick={onProcedureGuide}>남은 고민의 시술 선택지 보기</button>}
       <button type="button" className="care-secondary" onClick={onHome}>시작 화면</button>
     </div>
   </section>;

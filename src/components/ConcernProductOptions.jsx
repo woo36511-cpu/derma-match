@@ -1,7 +1,10 @@
+import { getConcernPurchaseProduct } from "../data/targetedCareProducts";
+import { getProductPurchaseLink } from "../utils/productPurchaseLink";
 import { ProductPhoto } from "./ProductPhoto";
 import { DetailDisclosure } from "./DetailDisclosure";
 
 export function ConcernProductCard({ product }) {
+  const purchase = getProductPurchaseLink(getConcernPurchaseProduct(product));
   return (
     <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3">
       <ProductPhoto product={product} alt={`${product.name} 제품 사진`} width={88} height={88} className="h-[88px] w-[88px] shrink-0 rounded-lg bg-white object-contain p-1" />
@@ -9,7 +12,7 @@ export function ConcernProductCard({ product }) {
       <p className="text-xs font-semibold text-emerald-800">{product.type}</p>
       <p className="font-semibold">{product.name}</p>
       <p className="mt-1 text-sm">{product.guidance}</p>
-      <a className="mt-1 inline-block text-sm underline" href={product.source} target="_blank" rel="noreferrer">{product.sourceLabel ?? "공식 제품 정보"}</a>
+      {purchase.url && <a className="mt-1 inline-block text-sm underline" href={purchase.url} target="_blank" rel="noopener noreferrer">{purchase.label}</a>}
       </div>
     </div>
   );

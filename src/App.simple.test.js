@@ -181,24 +181,24 @@ test("a first survey keeps a comfortable serum, prioritizes a heavy moisturizer 
   expect(records()[0].routine.cream).not.toBeNull();
   expectCollapsed("보습제 대안 비교");
 });
-test("procedure options stay out of the result until requested and follow the chosen scar shape", () => {
+test("procedure choices are separate from the first result and require a remaining concern", () => {
   render(<App />); baseSurvey();
   extraCare({ concern: "acne", shape: "indented_scar", areaState: "comfortable", medicine: "none" });
-  const control = screen.getByRole("button", { name: "피부과 시술 선택지 보기" });
-  expect(control).toHaveAttribute("aria-expanded", "false");
-  expect(screen.queryByText("부작용과 주의점")).not.toBeInTheDocument();
-  fireEvent.click(control);
-  const choice = screen.getByRole("combobox", { name: "패임이 어떤 모습에 가까워요?" });
-  expect(screen.queryByRole("heading", { name: "TCA CROSS" })).not.toBeInTheDocument();
-  fireEvent.change(choice, { target: { value: "narrow" } });
+  expect(screen.queryByRole("button", { name: "피부과 시술 선택지 보기" })).not.toBeInTheDocument();
+  click("시작 화면");
+  click("피부과 시술 안내");
+  expect(screen.queryByRole("combobox")).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole("radio", { name: /아직 충분히 써보지 않았거나/ }));
+  expect(screen.getByRole("button", { name: "피부에 맞는 제품 찾기" })).toBeVisible();
+  fireEvent.click(screen.getByRole("radio", { name: /고민에 맞는 제품을 써봤고/ }));
+  fireEvent.change(screen.getByRole("combobox", { name: /어떤 고민의 시술/ }), { target: { value: "indented_scar" } });
+  const shape = screen.getByRole("combobox", { name: /패임이 어떤 모습/ });
+  fireEvent.change(shape, { target: { value: "narrow" } });
   expect(screen.getByRole("heading", { name: "TCA CROSS" })).toBeVisible();
-  expect(screen.getByText("부작용과 주의점")).toBeVisible();
-  expect(screen.queryByRole("heading", { name: "서브시전" })).not.toBeInTheDocument();
-  fireEvent.change(choice, { target: { value: "unknown" } });
+  fireEvent.change(shape, { target: { value: "unknown" } });
   expect(screen.queryByRole("heading", { name: "TCA CROSS" })).not.toBeInTheDocument();
-  fireEvent.click(control);
-  expect(screen.queryByRole("combobox", { name: "패임이 어떤 모습에 가까워요?" })).not.toBeInTheDocument();
-  expect(records()).toHaveLength(1);
+  click("돌아가기");
+  expect(screen.getByRole("heading", { name: "내 피부에 맞는 제품 찾기" })).toBeVisible();
 });
 
 test("active inflamed breakouts with old marks don't offer an elective procedure", () => {

@@ -1,8 +1,15 @@
+import { products } from "./products";
+
 // Separate concern products from the starter catalog so exfoliants never fill a basic slot.
 export const blackheadCosmetics = [
   {
     type: "씻어내는 화장품 · 살리실산 세안제",
+    volume: "150ml",
     name: "코스알엑스 살리실산 데일리 젠틀 클렌저",
+    marketplaceListing: {
+      provider: "coupang", productName: "코스알엑스 살리실산 데일리 젠틀 클렌저", volume: "150ml",
+      url: "https://www.coupang.com/vp/products/8539570028", verification: "search_index_identity_match",
+    },
     image: "https://ecimg.cafe24img.com/pg3307b33863671083/cosrxinc2026/web/product/medium/20261023/8c5df8754af8e5b250ffff359bc41ac1.png",
     guidance: "세안제 형태를 원할 때. 기존 세안제와 연달아 쓰는 대신 이 제품을 쓰는 날에는 세안제를 대체하는 선택지예요.",
     source: "https://www.cosrx.co.kr/product/살리실산-데일리-젠틀-클렌저-150ml/162/category/77/display/1/",
@@ -52,4 +59,9 @@ export const sunscreenOption = {
     image: "https://www.roundlab.co.kr/web/product/medium/202511/bbe64ecbaa73ee13599f02c8f2cbf761.jpg",
   guidance: "잘 맞는 자외선 차단제가 없다면 살펴볼 후보예요. 잔주름을 없애는 제품으로 제시하지 않아요.",
   source: "https://roundlab.co.kr/product/자작나무-수분-선크림-50ml/138/",
+};
+
+export const getConcernPurchaseProduct = product => {
+  const match = products.find(candidate => candidate.name === product.name);
+  return match ? { ...match, source: product.source } : product;
 };

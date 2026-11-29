@@ -1,12 +1,35 @@
 import { useId, useState } from "react";
 import { getProcedureTopics, indentedOptions, procedureTopics } from "../utils/procedureOptions";
 
-export function ProcedureOptions({ plan, profile }) {
+const appearanceTopics = ["indented_scar", "raised_scar", "red_mark", "dark_mark", "pores", "expression", "vessels", "extraction"]
+  .filter(key => Object.hasOwn(procedureTopics, key));
+
+export function ProcedureGuide({ onBack, onStart }) {
+  const [readiness, setReadiness] = useState("");
+  return <div className="mx-auto max-w-2xl space-y-5">
+    <h1 className="text-2xl font-bold text-forest-900">피부과 시술 선택지</h1>
+    <fieldset className="care-panel space-y-2">
+      <legend className="font-semibold">제품을 사용한 뒤에도 신경 쓰이는 고민이 남았나요?</legend>
+      <p className="text-sm">지금 피부가 따갑거나 새로 붉고 아픈 트러블이 올라온다면 그 상태에 맞는 제품 안내부터 확인해요.</p>
+      {[
+        ["ready", "고민에 맞는 제품을 써봤고, 피부가 편안하지만 남은 고민이 있어요"],
+        ["first", "아직 충분히 써보지 않았거나 현재 피부가 불편해요"],
+      ].map(([value, label]) => <label key={value} className="flex items-start gap-2 text-sm">
+        <input type="radio" name="procedure-readiness" checked={readiness === value} onChange={() => setReadiness(value)} />{label}
+      </label>)}
+    </fieldset>
+    {readiness === "ready" && <ProcedureOptions allowedTopics={appearanceTopics} initiallyOpen />}
+    {readiness === "first" && <button type="button" className="care-secondary" onClick={onStart}>피부에 맞는 제품 찾기</button>}
+    <button type="button" className="care-secondary" onClick={onBack}>돌아가기</button>
+  </div>;
+}
+
+export function ProcedureOptions({ plan, profile, allowedTopics, initiallyOpen = false }) {
   const id = useId();
-  const [opened, setOpened] = useState(false);
+  const [opened, setOpened] = useState(initiallyOpen);
   const [topicChoice, setTopicChoice] = useState("");
   const [scarType, setScarType] = useState("");
-  const topics = getProcedureTopics(plan, profile);
+  const topics = allowedTopics ?? getProcedureTopics(plan, profile);
   if (!topics.length) return null;
   const topic = topics.length === 1 ? topics[0] : topics.includes(topicChoice) ? topicChoice : "";
   const info = topic === "indented_scar" ? indentedOptions[scarType]?.option : procedureTopics[topic]?.option;

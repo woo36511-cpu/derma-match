@@ -18,12 +18,14 @@ function optional(choices = answers, carePlan = {}) {
     click(index === getCosmeticQuestions(choices, carePlan).length - 1 ? "추가 추천 확인하고 저장" : "다음");
   }
 }
-test("an opt-in recommendation saves in the same journey, shows a photo, and contains no Coupang purchase link", () => {
+test("an opt-in recommendation saves in the same journey, shows a photo, and uses the exact Coupang search", () => {
   const onSave = jest.fn(); const { unmount } = render(<SimpleCareScreen profile={profile} surveyAnswers={surveyAnswers} initialRecord={initialRecord} onSave={onSave} />);
   expect(onSave).not.toHaveBeenCalled(); optional();
   expect(screen.getByAltText("마녀공장 갈락 나이아신 3.0 에센스")).toHaveAttribute("src", "/products/manyo-galac-niacin-3.png");
   const section = screen.getByRole("region", { name: "기능성·고민별 화장품 추가" });
-  expect(section.querySelector('a[href*="coupang"]')).toBeNull(); expect(within(section).getByText("추천 이유·사용 순서·주의사항").closest("details")).not.toHaveAttribute("open");
+  const search = new URL(within(section).getByRole("link", { name: "쿠팡에서 검색" }).href);
+  expect(search.pathname).toBe("/np/search");
+  expect(search.searchParams.get("q")).toBe("마녀공장 갈락 나이아신 3.0 에센스 60ml"); expect(within(section).getByText("추천 이유·사용 순서·주의사항").closest("details")).not.toHaveAttribute("open");
   const saved = onSave.mock.calls[0][0]; expect(saved.id).toBe(initialRecord.id); expect(saved.cosmeticAddOn.recommendedProductId).toBe(51);
   expect(saved.productUsagePlan.map(p => p.productId)).not.toContain(51);
   unmount(); render(<SimpleCareScreen profile={profile} surveyAnswers={surveyAnswers} initialRecord={saved} onSave={onSave} />);

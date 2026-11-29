@@ -36,7 +36,6 @@ import { DetailDisclosure } from "../components/DetailDisclosure";
 import { RoutineProductLookup } from "../components/RoutineProductLookup";
 import { buildRoutineAdvice, getRoutineComparison, getRoutinePreferences, routineSlotNames } from "../utils/routineAdvice";
 import { getRoutineFitSignals } from "../utils/routineFitContext";
-import { ProcedureOptions } from "../components/ProcedureOptions";
 import { readRoutineSurveyContext } from "../data/routineSurveyContext";
 import { PrimaryButton } from "../components/PrimaryButton";
 import { SurveyChoice } from "../components/SurveyChoice";
@@ -666,7 +665,6 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       {offers.map(({ kind, config, product }) => <button type="button" key={kind} className="care-secondary mr-2" onClick={() => observation.start(kind)}>{config.symptom} · {product.name} 기록 시작</button>)}
       {tracked.length > 0 && <button type="button" className="care-secondary" onClick={observation.resume}>진행 중인 변화 기록 보기</button>}
     </section>}
-    <ProcedureOptions plan={displayPlan} profile={profile} />
     {saveError && <div role="alert" className="rounded-xl bg-amber-50 p-4">결과는 표시했지만 저장하지 못했어요. <button className="underline" onClick={() => save()}>저장 다시 시도</button></div>}
     <div className="flex flex-wrap gap-3"><button type="button" className="care-secondary" onClick={() => { setShowResult(false); setLegacyExtent(false); setIndex(0); }}>추가 고민 답변 바꾸기</button><button type="button" className="care-secondary" onClick={onBack}>피부타입 답변 다시 보기</button><PrimaryButton onClick={onHome}>시작 화면</PrimaryButton></div>
     </div>;

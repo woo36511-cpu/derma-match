@@ -56,7 +56,7 @@ export function StartScreen({
   onQuickConcernCheck,
   onMoisturizerCheck,
   routineReview,
-  basicTrial,
+  basicTrial, onProcedureGuide,
 }) {
   return (
     <div className="space-y-7">
@@ -137,6 +137,7 @@ export function StartScreen({
       }} />
 
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2 px-1 text-sm text-slate-700">
+        <button type="button" onClick={onProcedureGuide} className="min-h-10 font-medium underline underline-offset-4">피부과 시술 안내</button>
         <button type="button" onClick={() => { setActiveJourneyId(null); startCheckedFlow("guidedCare"); }} className="min-h-10 font-medium underline underline-offset-4">증상부터 자세히 확인하기</button>
         <button type="button" onClick={startSymptomRecheck} className="min-h-10 font-medium underline underline-offset-4">증상 변화·악화 재설문</button>
         {symptomCheck.latestRecord && <button type="button" onClick={symptomCheck.openLatest} className="min-h-10 font-medium underline underline-offset-4">지난 증상 확인 기록</button>}
