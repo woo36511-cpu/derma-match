@@ -76,6 +76,16 @@ test("d'Alba distinguishes sunscreen mist and serum lotion from makeup and hand 
   assert.deepEqual(extractOfficialListings(html, "dalba", stores.dalba).map(p => p.category), ["sunscreen", "moisturizer"]);
 });
 
+test("CURE keeps bracketed volumes and excludes same-size bundles", () => {
+  const store = { brand: "김정문알로에", domain: "www.cureofficial.com", type: "cafe" };
+  const source = `<a href="/product/카밍-토너-카밍-에멀전/209/"><img alt="카밍 토너 130ml"></a>
+    <div class="name"><a href="/product/카밍-토너-카밍-에멀전/209/">상품명 : 카밍 토너 130ml + 카밍 에멀전 130ml</a></div>
+    <div class="name"><a href="/product/리알로에-폼-클렌저/307/">상품명 : [100ml][99%세정] 리알로에 폼 클렌저</a></div>`;
+  assert.deepEqual(extractOfficialListings(source, "curealoe", store).map(({ id, name, volume }) => [id, name, volume]), [
+    ["lookup:curealoe:307", "김정문알로에 리알로에 폼 클렌저", "100ml"],
+  ]);
+});
+
 test("a spaced sunscreen name is indexed while BB cream is excluded", () => {
   const html = [
     "틴티드 선 스크린",
