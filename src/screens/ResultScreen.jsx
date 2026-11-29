@@ -1,7 +1,7 @@
+import { RoutinePlan } from "../components/RoutinePlan";
 import { RoutineRecheckNotice } from "../components/RoutineRecheckNotice";
 import { SectionTitle } from "../components/SectionTitle";
 import { FeedbackAdviceCard } from "../components/FeedbackAdviceCard";
-import { RoutineProductScroller } from "../components/RoutineProductScroller";
 import { ingredientsInfo } from "../data/ingredients";
 import {
   sortProductsForDisplay,
@@ -24,7 +24,7 @@ export function ResultScreen({
   levelChangeMessage,
   feedbackAdvice,
   routineReason,
-  nextRoutine,
+  nextRoutine, retained, onRegister,
   userContext,
   ingredients,
   setStep,
@@ -33,6 +33,7 @@ export function ResultScreen({
   if (safety?.blocked) return <section className="max-w-3xl mx-auto space-y-6">
     <SymptomCareSummary assessment={symptomAssessment} />
     <RoutineSafetyNotice safety={safety} onRecheck={onSymptomRecheck} />
+    <RoutinePlan retained={retained} blocked onRegister={onRegister} />
     <PrimaryButton onClick={resetFlow}>처음부터 다시</PrimaryButton>
   </section>;
   return (
@@ -87,11 +88,7 @@ export function ResultScreen({
           desc="2주 사용 후 반응을 반영한 다음 추천 루틴입니다."
         />
 
-        <RoutineProductScroller
-          layout="routine"
-          productsByCategory={nextRoutine.products}
-          userContext={userContext}
-        />
+        <RoutinePlan products={nextRoutine.products} retained={retained} onRegister={onRegister} userContext={userContext} />
       </div>
 
       {ingredients.length > 0 && <DetailDisclosure title="함께 보기 좋은 성분" className="max-w-3xl mx-auto">
@@ -174,7 +171,7 @@ export function ResultScreen({
 }
 
 
-export function SavedRecheckResult({ record, onRecheck, onHome }) {
+export function SavedRecheckResult({ record, retained, onRegister, onRecheck, onHome }) {
   const productsByCategory = Object.fromEntries(Object.entries(record.routine).map(([category, id]) =>
     [category, getProductById(id) ?? null]));
   const removedProducts = (record.productUsagePlan ?? []).filter(item =>
@@ -188,12 +185,13 @@ export function SavedRecheckResult({ record, onRecheck, onHome }) {
     {record.changeReasons?.length > 0 && <DetailDisclosure title="루틴을 조정한 이유">
       <ul className="list-disc space-y-2 pl-5">{record.changeReasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>
     </DetailDisclosure>}
-    {hasSavedProducts ? <section aria-label="저장된 다음 단계 기본 루틴" className="space-y-3">
+    {!hasSavedProducts && <p className="care-panel">이번 재검사에는 저장된 새 제품 후보가 없어요.</p>}
+    <section aria-label="저장된 다음 단계 기본 루틴" className="space-y-3">
       <h2 className="text-xl font-bold">다음 단계 기본 루틴</h2>
-      <RoutineProductScroller layout="routine" productsByCategory={productsByCategory} />
+      <RoutinePlan products={productsByCategory} retained={retained} onRegister={onRegister} blocked={record.symptomAssessment?.blockRoutine} />
       {removedProducts.length > 0 && <ul className="space-y-1 text-sm">{removedProducts.map(item =>
         <li key={item.category}>{getCategoryLabel(item.category)} · {item.productNameSnapshot}</li>)}</ul>}
-    </section> : <p className="care-panel">이번 재검사에는 저장된 새 제품 후보가 없어요.</p>}
+    </section>
     <div className="flex flex-wrap gap-3">
       <PrimaryButton onClick={onRecheck}>재검사</PrimaryButton>
       <button type="button" className="care-secondary" onClick={onHome}>시작 화면</button>

@@ -26,8 +26,8 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
   const [visibleCount, setVisibleCount] = useState(12);
   const [allInOneOnly, setAllInOneOnly] = useState(false);
   const [manualCategory, setManualCategory] = useState("");
-  const [searchCategory, setSearchCategory] = useState("");
   const categoryKeys = categoryChoices && Object.keys(categoryChoices);
+  const [searchCategory, setSearchCategory] = useState(categoryKeys?.length === 1 ? categoryKeys[0] : "");
   const selectedCategory = categoryKeys?.includes(searchCategory) ? searchCategory : "";
   const reviewRef = useRef(null);
   const isFull = routine.entries.length >= CURRENT_ROUTINE_LIMIT;

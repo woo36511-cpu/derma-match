@@ -183,11 +183,14 @@ export function buildRoutineSurveyContext(use, entries, serumPreference, routine
 export function getCurrentRoutineContext(entries = []) {
   const rowsBySlot = {}, slotReactions = {}, ownedProductIds = new Set(), currentFamilies = new Set(), rinseOffFamilies = new Set();
   const irritated = [], uncertainActives = [];
-  let hasSunscreen = false;
+  let hasSunscreen = false, comfortableSunscreen = false;
   for (const entry of entries) {
     const product = getCurrentRoutineProduct(entry);
     if (!product) continue;
-    if (product.category === "sunscreen") hasSunscreen = true;
+    if (product.category === "sunscreen") {
+      hasSunscreen = true;
+      if (keepReaction(entry.reaction)) comfortableSunscreen = true;
+    }
     const slot = slots[product?.category];
     const catalog = getExactCatalogProduct(product);
     const official = readOfficialFormula(entry.officialFormula, product);
@@ -205,6 +208,6 @@ export function getCurrentRoutineContext(entries = []) {
       officialFormula: official });
     if (replacementReactions.includes(entry.reaction) && !slotReactions[slot]) slotReactions[slot] = entry.reaction;
   }
-  return { rowsBySlot, slotReactions, ownedProductIds, hasSunscreen, currentFamilies: [...currentFamilies],
+  return { rowsBySlot, slotReactions, ownedProductIds, hasSunscreen, comfortableSunscreen, currentFamilies: [...currentFamilies],
     rinseOffFamilies: [...rinseOffFamilies], irritated, uncertainActives };
 }

@@ -1,3 +1,4 @@
+import { getRecordedRoutineCards } from "./components/RoutinePlan";
 import { useBasicRoutineTrial } from "./hooks/useBasicRoutineTrial";
 import { useRef } from "react";
 import { SupportCenter } from "./components/SupportCenter";
@@ -26,10 +27,11 @@ import { SimpleCareScreen } from "./screens/SimpleCareScreen";
 import { RoutineProductLookup } from "./components/RoutineProductLookup";
 import { RoutineSafetyNotice } from "./components/RoutineSafetyNotice";
 import { RoutineIntakeScreen } from "./screens/RoutineIntakeScreen";
-import { readRoutineSurveyContext } from "./data/routineSurveyContext";
+import { readRoutineSurveyContext, requestedRoutineSlots } from "./data/routineSurveyContext";
 
 export default function App() {
   const supportDialog = useRef(null);
+  const routineReviewReturn = useRef(null);
   const openSupport = () => supportDialog.current?.showModal();
   const {
     skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, completeRoutineIntake, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
@@ -139,6 +141,13 @@ export default function App() {
     safetyBlocked: savedSurvey?.symptomAssessment?.blockRoutine === true ||
       Boolean(lastSymptom?.savedAt >= (savedSurvey?.savedAt ?? "") && lastSymptom?.symptomAssessment?.blockRoutine),
   };
+  const openResultRoutineReview = slot => {
+    const category = slot === "cream" ? "moisturizer" : slot;
+    routineReviewReturn.current = { step, categoryChoices: typeof slot === "string" && requestedRoutineSlots[slot]
+      ? { [category]: requestedRoutineSlots[slot] } : undefined };
+    setStep("routineReviewFromResult");
+  };
+  const retainedRoutineCards = () => getRecordedRoutineCards(currentRoutine.entries, personalProductFeedback);
   return (
     <div className="min-h-screen bg-paper text-ink">
       <Header resetFlow={resetFlow} isStart={step === "start"} onSupport={openSupport} />
@@ -180,9 +189,10 @@ export default function App() {
         {step === "basicRoutineTrial" && <BasicRoutineTrialScreen key={ownerKey} trialStore={basicTrial}
           blocked={routineReview.safetyBlocked} currentRoutine={currentRoutineContext} personalProductFeedback={personalProductFeedback}
           onHome={() => setStep("start")} />}
-        {step === "routineReview" && <div className="space-y-4">
-          <RoutineProductLookup {...routineReview} onStartSurvey={startSimpleSkinCare} />
-          <button type="button" onClick={() => setStep("start")} className="rounded-xl border px-4 py-3 text-sm font-semibold">시작 화면으로</button>
+        {["routineReview", "routineReviewFromResult"].includes(step) && <div className="space-y-4">
+          <RoutineProductLookup {...routineReview} onStartSurvey={startSimpleSkinCare}
+            categoryChoices={step === "routineReviewFromResult" ? routineReviewReturn.current?.categoryChoices : undefined} />
+          <button type="button" onClick={() => setStep(step === "routineReviewFromResult" ? routineReviewReturn.current?.step ?? "start" : "start")} className="rounded-xl border px-4 py-3 text-sm font-semibold">{step === "routineReviewFromResult" ? "결과로 돌아가기" : "시작 화면으로"}</button>
         </div>}
 
         {step === "journey" && (
@@ -215,6 +225,8 @@ export default function App() {
             quickLevel={quickLevel}
             quickRoutineReason={quickRoutineReason}
             quickRoutine={quickRoutine}
+            retained={retainedRoutineCards()}
+            onRegister={openResultRoutineReview}
             setStep={setStep}
             startQuickJourneyFeedback={startQuickJourneyFeedback}
           />
@@ -243,7 +255,7 @@ export default function App() {
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} routineReview={routineReview} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startSimpleSkinCare} onRecheck={startSavedFeedback} onReviewRoutine={() => setStep("routineReview")} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} routineReview={routineReview} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startSimpleSkinCare} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen
@@ -281,6 +293,8 @@ export default function App() {
             finalSkinProfile={finalSkinProfile}
             activeIssueGuide={activeIssueGuide}
             surveyRoutine={surveyRoutine}
+            retained={retainedRoutineCards()}
+            onRegister={openResultRoutineReview}
             surveyUserContext={surveyUserContext}
             surveyResult={surveyResult}
             setSurveyAnswers={setSurveyAnswers}
@@ -295,6 +309,8 @@ export default function App() {
           <StarterScreen
             starterRoutineInfo={starterRoutineInfo}
             starterRoutine={starterRoutine}
+            retained={retainedRoutineCards()}
+            onRegister={openResultRoutineReview}
             userContext={userContext}
             setBaseLevel={setBaseLevel}
             starterLevel={starterLevel}
@@ -333,7 +349,7 @@ export default function App() {
         )}
 
         {step === "savedRecheck" && latestSavedRecheck && (
-          <SavedRecheckResult record={latestSavedRecheck} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
+          <SavedRecheckResult record={latestSavedRecheck} retained={retainedRoutineCards()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
         )}
         {step === "result" && nextRoutine && (
           <ResultScreen
@@ -347,6 +363,8 @@ export default function App() {
             feedbackAdvice={feedbackAdvice}
             routineReason={routineReason}
             nextRoutine={nextRoutine}
+            retained={retainedRoutineCards()}
+            onRegister={openResultRoutineReview}
             userContext={userContext}
             ingredients={ingredients}
             setStep={setStep}

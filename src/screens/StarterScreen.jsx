@@ -1,11 +1,11 @@
 import { SectionTitle } from "../components/SectionTitle";
-import { RoutineProductScroller } from "../components/RoutineProductScroller";
+import { RoutinePlan } from "../components/RoutinePlan";
 import { PrimaryButton } from "../components/PrimaryButton";
 import React from "react";
 
 export function StarterScreen({
   starterRoutineInfo,
-  starterRoutine,
+  starterRoutine, retained, onRegister,
   userContext,
   setBaseLevel,
   starterLevel,
@@ -19,8 +19,9 @@ export function StarterScreen({
         desc="처음 사용하는 사람도 시작하기 쉬운 기본 스타터 세트입니다."
       />
 
-      <RoutineProductScroller
-        productsByCategory={starterRoutine.products}
+      <RoutinePlan
+        products={starterRoutine.products}
+          retained={retained} onRegister={onRegister}
         userContext={userContext}
       />
 

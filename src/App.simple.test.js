@@ -139,11 +139,11 @@ test("current irritation holds a makeup remover even when base makeup is left ov
   expect(records()[0].routine).toEqual({});
 });
 
-test("main flow preserves skin-type survey, saves four basic categories, and reopens its simple result", () => {
+test("main flow preserves skin-type survey, saves five basic categories, and reopens its simple result", () => {
   render(<App />); baseSurvey(); extraCare({ concern: "none" });
   expect(screen.getByRole("region", { name: "피부타입별 기본 화장품" })).toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
-  expect(Object.keys(records()[0].routine)).toEqual(["cleanser", "toner", "serum", "cream"]);
+  expect(Object.keys(records()[0].routine)).toEqual(["cleanser", "toner", "serum", "cream", "sunscreen"]);
   expect(records()[0].source).toBe("simple");
   expect(records()[0].result.observationAssessment.evidence).toContain("이마·코에 유분, 볼에는 적음");
   expect(records()[0].skinMeasurement.values.acneActivity).toBeNull();
@@ -151,7 +151,7 @@ test("main flow preserves skin-type survey, saves four basic categories, and reo
   expect(screen.getByRole("heading", { name: "피부타입에 맞는 기본 루틴이면 충분해요." })).toBeInTheDocument();
   expect(records()).toHaveLength(1);
 });
-test("no current products skips the repeat moisturizer question and returns four starter candidates", () => {
+test("no current products skips the repeat moisturizer question and returns the basic routine", () => {
   render(<App />); baseSurvey({ reactionPattern: "untried" }, { use: "no" }); extraCare({ concern: "none" });
   const record = records()[0];
   expect(record.surveyAnswers.routineIntake.use).toBe("no");
@@ -713,7 +713,7 @@ test("first survey keeps the two comfortable serums entered before the result", 
   extraCare({ concern: "none" });
   const keep = within(screen.getByRole("region", { name: "지금 쓰는 세럼" }));
   expect(keep.getByText(/코스알엑스 나이아신아마이드 15 세럼 · 테스트 재생 세럼/)).toBeVisible();
-  const cards = within(screen.getByRole("region", { name: "그대로 쓸 화장품" }));
+  const cards = within(screen.getByRole("region", { name: "세럼 단계" }));
   expect(cards.getByRole("article", { name: "코스알엑스 나이아신아마이드 15 세럼" })).toBeVisible();
   expect(cards.getByRole("article", { name: "테스트 재생 세럼" })).toBeVisible();
   expect(records()[0].routine.serum).toBeNull();
@@ -800,6 +800,18 @@ test("the survey saves selected recommendation categories and restores a sunscre
   cleanup(); render(<App />); click("최근 결과 다시 보기");
   const routine = within(screen.getByRole("region", { name: "피부타입별 기본 화장품" }));
   expect(routine.getAllByText("토너", { exact: true }).length).toBeGreaterThan(0);
-  for (const label of ["클렌저", "세럼", "크림"]) expect(routine.queryByText(label, { exact: true })).not.toBeInTheDocument();
-  expect(routine.getByRole("article", { name: /히알루-시카 워터핏 선 세럼/ })).toBeVisible();
+  for (const label of ["세안제", "세럼", "크림"]) {
+    const slot = within(routine.getByRole("region", { name: label + " 단계" }));
+    expect(slot.queryByRole("article")).not.toBeInTheDocument();
+  }
+  click("사용 중인 크림 등록하기");
+  const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
+  fireEvent.change(search, { target: { value: "테스트 사용 중인 크림" } });
+  click("입력한 제품 담기");
+  fireEvent.change(screen.getByRole("combobox", { name: "테스트 사용 중인 크림 사용 반응" }), { target: { value: "comfortable" } });
+  click("결과로 돌아가기");
+  const cream = within(screen.getByRole("region", { name: "크림 단계" }));
+  expect(cream.getByRole("article", { name: "테스트 사용 중인 크림" })).toBeVisible();
+  expect(cream.getByText("사용 중 · 유지")).toBeVisible();
+  expect(screen.getByRole("article", { name: /히알루-시카 워터핏 선 세럼/ })).toBeVisible();
 });

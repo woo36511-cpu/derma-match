@@ -1,5 +1,5 @@
 import { SectionTitle } from "../components/SectionTitle";
-import { RoutineProductScroller } from "../components/RoutineProductScroller";
+import { RoutinePlan } from "../components/RoutinePlan";
 import { PrimaryButton } from "../components/PrimaryButton";
 import React from "react";
 import { DetailDisclosure } from "../components/DetailDisclosure";
@@ -8,7 +8,7 @@ export function QuickRecommendScreen({
   setQuickLevel,
   quickLevel,
   quickRoutineReason,
-  quickRoutine,
+  quickRoutine, retained, onRegister,
   setStep,
   startQuickJourneyFeedback,
 }) {
@@ -93,8 +93,9 @@ export function QuickRecommendScreen({
         />
 
         {!hasCandidates && <p className="text-sm text-slate-700">편했던 제품은 그대로 유지해요. 사용 중 자극이 있었다면 새 제품을 더하기 전에 그 제품부터 확인해요.</p>}
-        {hasCandidates && <RoutineProductScroller
-          productsByCategory={quickRoutine.products}
+        <RoutinePlan
+          products={quickRoutine.products}
+          retained={retained} onRegister={onRegister}
           userContext={{
             level: quickLevel,
             isSensitive: false,
@@ -109,7 +110,7 @@ export function QuickRecommendScreen({
                   ? "밸런스"
                   : "유분 밸런스",
           }}
-        />}
+        />
       </div>
 
       <div className="flex flex-col sm:flex-row gap-3 justify-center">

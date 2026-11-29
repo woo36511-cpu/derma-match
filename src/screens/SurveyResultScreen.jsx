@@ -2,7 +2,7 @@ import { RoutineRecheckNotice } from "../components/RoutineRecheckNotice";
 import { SurveyResultOverview } from "../components/SurveyResultOverview";
 import { SkinIssueGuideCard } from "../components/SkinIssueGuideCard";
 import { SectionTitle } from "../components/SectionTitle";
-import { RoutineProductScroller } from "../components/RoutineProductScroller";
+import { RoutinePlan } from "../components/RoutinePlan";
 import { PrimaryButton } from "../components/PrimaryButton";
 import React from "react";
 import { DetailDisclosure } from "../components/DetailDisclosure";
@@ -13,7 +13,7 @@ export function SurveyResultScreen({
   safety, symptomAssessment, onSymptomRecheck,
   finalSkinProfile,
   activeIssueGuide,
-  surveyRoutine,
+  surveyRoutine, retained, onRegister,
   surveyUserContext,
   surveyResult,
   setSurveyAnswers,
@@ -32,20 +32,16 @@ export function SurveyResultScreen({
       <div className="max-w-3xl mx-auto space-y-5"><SymptomCareSummary assessment={symptomAssessment} /></div>
       <SurveyResultOverview result={finalSkinProfile} />
 
-      {activeIssueGuide?.careLevel === "basic_care" && <SkinIssueGuideCard guide={activeIssueGuide} />}
       <div className="mb-10">
         <SectionTitle
           title="추천 루틴"
           desc="필요한 카테고리의 후보를 확인하세요. 기존 제품이 편안하면 바꿀 필요는 없고, 토너·세럼은 필수가 아니에요. 새 제품은 하나씩 확인하세요."
         />
 
-        <RoutineProductScroller
-          layout="routine"
-          productsByCategory={surveyRoutine.products}
-          userContext={surveyUserContext}
-        />
+        <RoutinePlan products={surveyRoutine.products} retained={retained} onRegister={onRegister} userContext={surveyUserContext} />
       </div>
 
+      {activeIssueGuide?.careLevel === "basic_care" && <SkinIssueGuideCard guide={activeIssueGuide} />}
       <div className="max-w-3xl mx-auto space-y-3">
         {!activeIssueGuide && surveyResult.solution.length > 0 && (
           <DetailDisclosure title="피부 고민별 관리 설명">

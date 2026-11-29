@@ -173,6 +173,7 @@ export function useJourneyActions({
         serum: quickRoutine.products.serum?.id ?? null,
 
         cream: quickRoutine.products.cream?.id ?? null,
+        ...(quickRoutine.products.sunscreen && { sunscreen: quickRoutine.products.sunscreen.id }),
       },
 
       productUsagePlan: buildProductUsagePlan(
@@ -334,7 +335,7 @@ export function useJourneyActions({
         mainConcern: feedbackMainConcern,
       },
 
-      routine: Object.fromEntries((requestedSlots ?? ["cleanser", "toner", "serum", "cream"]).map(slot =>
+      routine: Object.fromEntries((requestedSlots ?? ["cleanser", "toner", "serum", "cream", ...(nextRoutine.products.sunscreen ? ["sunscreen"] : [])]).map(slot =>
         [slot, nextRoutine.products[slot]?.id ?? null])),
 
       productUsagePlan: buildProductUsagePlan(

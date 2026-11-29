@@ -1,3 +1,4 @@
+import { getRecordedRoutineCards, RoutinePlan } from "../components/RoutinePlan";
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { getIngredientFamilies, hasIntensiveActives } from "../utils/ingredientCompatibility";
@@ -181,7 +182,8 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
   const fitNote = !concernFirst && advice?.slot && getRoutineFitSignals(advice.slot, recommendationContext)?.note;
   const firstCareAction = !concernFirst && !routineHasIrritation && profile.observationAssessment?.canRecommendBasics === false
     ? profile.observationAssessment.careActions?.[0] : null;
-  const hasBasicCandidates = !plan.blockNewBasics && profile.observationAssessment?.canRecommendBasics !== false &&
+  const routineBlocked = plan.blockNewBasics || routineHasIrritation || profile.observationAssessment?.canRecommendBasics === false;
+  const hasBasicCandidates = !routineBlocked &&
     Object.values(routine.products).some(Boolean);
   const concernCardsAllowed = plan.answers.areaState !== "concerning" && plan.answers.response !== "worse";
   const concernCream = concernCardsAllowed && (!plan.blockNewBasics || barrierCareFirst) && !retainedCream &&
@@ -251,6 +253,38 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
       </section>}
     </section>
     {recovery}
+    <section id="basic-product-candidates" className="scroll-mt-24 space-y-4" aria-label={routineBlocked ? "기초 루틴 보류" : "피부타입별 기본 화장품"}>
+      <h2 className="text-xl font-bold text-forest-900 sm:text-2xl">아침·저녁 기초 루틴</h2>
+      <RoutinePlan products={routine.products} requested={recommendationContext.requestedSlots}
+        retained={retainedCards} declaredSunscreen={recommendationContext.declaredSunscreen} blocked={routineBlocked}
+        onRegister={onReviewRoutine} renderAfterProduct={compareHydration}
+        userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
+      {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
+        context={recommendationContext} renderedComparison={compareHydration} />}
+      {seasonalPair && <section className="care-panel space-y-3" aria-label="계절과 사용감에 따른 보습제 비교">
+        <h3 className="font-bold">같은 피부 성향, 다른 날의 보습제</h3>
+        <p className="text-sm text-slate-700">더울 때와 건조할 때 중 지금에 맞는 한 가지를 골라요. 두 제품을 함께 쓸 필요는 없어요.</p>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {[["더울 때 · 가벼운 사용감", seasonalPair.light], ["건조할 때 · 더 있는 보습감", seasonalPair.rich]].map(([label, product]) =>
+            <div key={product.id} className="space-y-2"><p className="care-kicker">{label}</p>
+              <RoutineProductScroller layout="routine" productsByCategory={{ cream: product }} renderAfterProduct={compareHydration} userContext={{ ...recommendationContext, level: profile.hydrationLevel }} />
+            </div>)}
+        </div>
+      </section>}
+      {!routine.isHistorical && Object.keys(routine.products).map(slot => {
+        const comparison = getRoutineComparison(routine, slot, ownedIds);
+        return comparison && <DetailDisclosure key={slot} title={`${routineSlotNames[slot]} 대안 비교`}>
+          <p className="font-semibold">{comparison.alternative.name}</p><p>{comparison.reason}</p>
+          {comparison.closeFit && <p className="mt-1 text-slate-600">두 후보 모두 비슷한 조건에 맞아요. 평소 선호하는 사용감으로 골라도 돼요.</p>}
+          <div className="mt-3 max-w-xs"><RoutineProductScroller layout="routine" productsByCategory={{ [slot]: comparison.alternative }} renderAfterProduct={compareHydration} userContext={{ ...recommendationContext, level: profile.hydrationLevel }} /></div>
+        </DetailDisclosure>;
+      })}
+      <DetailDisclosure title="사용 순서·세안법·함께 쓸 때 주의점">
+        <p>미지근한 물로 부드럽게 씻고, 과한 세안·스크럽은 줄여요. 피부의 산성도는 설문만으로 측정할 수 없어요. 토너 → 세럼 → 크림 순서는 선택한 제품 안내에 따라 조절해요. 낮에는 잘 맞는 자외선 차단제를 사용해요.</p>
+        <p className="mt-2">약과 화장품의 사용 순서는 해당 약 설명서를 우선해요. 각질 관리제·레티놀·벤조일퍼옥사이드를 같은 부위에 새로 여러 개 추가하지 않아요. 따갑거나 벗겨지면 새 제품을 쉬고 편안했던 세안·보습으로 줄여요. 토너·세럼 4단계를 모두 써야 장벽이 회복되는 것은 아니에요.</p>
+        <p className="mt-2">현재 제품명을 모두 입력받는 방식은 아니므로 개별 제품 조합의 안전성을 보증하지 않아요. 새 제품은 한 가지씩 추가해 반응을 확인해요.</p>
+      </DetailDisclosure>
+    </section>
     {serumStatus?.skipBasicSerum && !plan.blockNewBasics && <section aria-label="지금 쓰는 세럼" className="care-panel space-y-1 text-sm">
       <p className="care-kicker">{serumStatus.hasIrritation ? "사용감 먼저 확인" : "그대로 쓸 제품"}</p>
       <h2 className="font-bold">{serumStatus.hasIrritation ? "세럼은 자극 여부부터 확인해요." : "편하게 쓰는 세럼은 그대로 유지해요."}</h2>
@@ -258,14 +292,6 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
         {serumStatus.keep.length > 0 && <p>{serumStatus.keep.map(entry => getCurrentRoutineProduct(entry)?.name).join(" · ")}</p>}
         <p>지금 조합이 편하다면 기본 세럼을 하나 더 살 필요는 없어요.</p>
       </>}
-    </section>}
-    {retainedCards.length > 0 && plan.answers.areaState !== "concerning" && <section aria-label="그대로 쓸 화장품" className="care-panel space-y-1 text-sm">
-      <p className="care-kicker">그대로 쓸 제품</p>
-      <h2 className="font-bold">편하게 쓰는 기초 제품도 유지해요.</h2>
-      <div className="grid gap-3 sm:grid-cols-2">
-        {retainedCards.map(product => <ProductCard key={product.id} categoryKey={product.category === "moisturizer" ? "cream" : product.category}
-          product={{ ...product, ...getExactCatalogProduct(product), link: product.officialUrl, shortReason: product.retentionNote ?? "기록한 사용감 기준으로 유지할 제품이에요." }} />)}
-      </div>
     </section>}
     {notes}
     {(!concernFirst || plan.concernSummary || plan.pharmacy || plan.cosmetics?.length || plan.productNote || plan.recheck || plan.showFolliculitis || (plan.answers.shape === "deep" && plan.answers.medicine !== "none")) && <section className="care-panel space-y-3" aria-label="추가 고민 관리">
@@ -328,43 +354,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     </section>}
     <AcneCareReview review={buildAcneCareReview(plan)} />
     <MakeupCleansingSection plan={makeupCleansing} />
-    {hasBasicCandidates && <section id="basic-product-candidates" className="scroll-mt-24 space-y-4" aria-label="피부타입별 기본 화장품">
-      <div>
-        <p className="care-kicker">필요한 단계만</p>
-        <h2 className="mt-1 text-xl font-bold text-forest-900 sm:text-2xl">{recommendationContext.requestedSlots?.length ? "선택한 화장품 추천" : "피부타입에 맞는 기본 화장품"}</h2>
-        {!recommendationContext.requestedSlots?.length && <p className="mt-1 text-sm text-slate-700">기초 관리를 시작한다면 세안제와 보습제부터 골라요. 토너·세럼은 필요할 때만 하나씩 추가해요.</p>}
-      </div>
-      <div className="grid grid-cols-2 divide-x divide-forest-100 rounded-xl border border-forest-100 bg-forest-50 text-sm">
-        <div className="p-3 sm:p-4"><p className="font-bold text-forest-900">아침</p><p className="mt-0.5 text-slate-700">기초 관리 후 선크림</p></div>
-        <div className="p-3 sm:p-4"><p className="font-bold text-forest-900">저녁</p><p className="mt-0.5 text-slate-700">세안 후 필요한 기초 관리</p></div>
-      </div>
-      <RoutineProductScroller layout="routine" productsByCategory={routine.products} renderAfterProduct={compareHydration} optionalSlots={["toner", "serum"]} userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
-      {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
-        context={recommendationContext} renderedComparison={compareHydration} />}
-      {seasonalPair && <section className="care-panel space-y-3" aria-label="계절과 사용감에 따른 보습제 비교">
-        <h3 className="font-bold">같은 피부 성향, 다른 날의 보습제</h3>
-        <p className="text-sm text-slate-700">더울 때와 건조할 때 중 지금에 맞는 한 가지를 골라요. 두 제품을 함께 쓸 필요는 없어요.</p>
-        <div className="grid gap-3 sm:grid-cols-2">
-          {[["더울 때 · 가벼운 사용감", seasonalPair.light], ["건조할 때 · 더 있는 보습감", seasonalPair.rich]].map(([label, product]) =>
-            <div key={product.id} className="space-y-2"><p className="care-kicker">{label}</p>
-              <RoutineProductScroller layout="routine" productsByCategory={{ cream: product }} renderAfterProduct={compareHydration} userContext={{ ...recommendationContext, level: profile.hydrationLevel }} />
-            </div>)}
-        </div>
-      </section>}
-      {!routine.isHistorical && Object.keys(routine.products).map(slot => {
-        const comparison = getRoutineComparison(routine, slot, ownedIds);
-        return comparison && <DetailDisclosure key={slot} title={`${routineSlotNames[slot]} 대안 비교`}>
-          <p className="font-semibold">{comparison.alternative.name}</p><p>{comparison.reason}</p>
-          {comparison.closeFit && <p className="mt-1 text-slate-600">두 후보 모두 비슷한 조건에 맞아요. 평소 선호하는 사용감으로 골라도 돼요.</p>}
-          <div className="mt-3 max-w-xs"><RoutineProductScroller layout="routine" productsByCategory={{ [slot]: comparison.alternative }} renderAfterProduct={compareHydration} userContext={{ ...recommendationContext, level: profile.hydrationLevel }} /></div>
-        </DetailDisclosure>;
-      })}
-      <DetailDisclosure title="사용 순서·세안법·함께 쓸 때 주의점">
-        <p>미지근한 물로 부드럽게 씻고, 과한 세안·스크럽은 줄여요. 피부의 산성도는 설문만으로 측정할 수 없어요. 토너 → 세럼 → 크림 순서는 선택한 제품 안내에 따라 조절해요. 낮에는 잘 맞는 자외선 차단제를 사용해요.</p>
-        <p className="mt-2">약과 화장품의 사용 순서는 해당 약 설명서를 우선해요. 각질 관리제·레티놀·벤조일퍼옥사이드를 같은 부위에 새로 여러 개 추가하지 않아요. 따갑거나 벗겨지면 새 제품을 쉬고 편안했던 세안·보습으로 줄여요. 토너·세럼 4단계를 모두 써야 장벽이 회복되는 것은 아니에요.</p>
-        <p className="mt-2">현재 제품명을 모두 입력받는 방식은 아니므로 개별 제품 조합의 안전성을 보증하지 않아요. 새 제품은 한 가지씩 추가해 반응을 확인해요.</p>
-      </DetailDisclosure>
-    </section>}
+
     <DetailDisclosure title="피부 상태와 추천 근거"><ObservationSummary profile={profile} /></DetailDisclosure>
     {onReviewRoutine && <button type="button" onClick={onReviewRoutine} className="care-secondary">지금 쓰는 제품 점검하기</button>}
   </div>;
@@ -439,11 +429,13 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   for (const slot of requestedSlots ?? []) {
     if (slot !== "serum" || !serumStatus.hasIrritation) preferences.suppressedSlots.delete(slot);
   }
+  if (!currentRoutine.rowsBySlot.cream?.length) preferences.suppressedSlots.delete("cream");
   if (makeupCleansing?.skipNewCleanser) preferences.suppressedSlots.add("cleanser");
   const serumToKeep = effectiveSerumPreference !== "compare" ? getCurrentRoutineProduct(serumStatus.keep[0]) : null;
   const supportTonerForSerum = allowNewBasics && observedSkin?.drynessTiming !== "persistent" &&
     (observedSkin?.washResponse === "tight" || observedSkin?.drynessTiming === "wash") ? serumToKeep?.name : undefined;
-  const recommendationContext = { ...currentRoutine, ...reactionContext, requestedSlots, suppressedSlots: preferences.suppressedSlots, mainConcern: "none",
+  const recommendationContext = { ...currentRoutine, ...reactionContext, requestedSlots,
+    declaredSunscreen: ["with_sunscreen", "sunscreen_only"].includes(routineScope), suppressedSlots: preferences.suppressedSlots, mainConcern: "none",
     supportTonerForSerum,
     pricePreference: readPricePreference(surveyAnswers),
     skinType: profile.skinType, careNeeds: profile.careNeeds, basicOnly: profile.surveyVersion === ADAPTIVE_SURVEY_VERSION,
@@ -501,12 +493,13 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       selectionEvidence: initialRecord.recommendationAssessment?.selectionEvidence ?? null, isHistorical: true }
     : applyRequestedRoutine(buildDynamicRoutine(profile.hydrationLevel, recommendationContext), requestedSlots, recommendationContext);
   const otherRetained = Object.entries(preferences.retained).filter(([slot]) => slot !== "serum");
-  const retainedNames = new Set([...Object.values(preferences.retained).flat(), ...serumStatus.keep.map(entry => getCurrentRoutineProduct(entry)?.name)]);
-  const retainedCards = comfortEntries.filter(entry => ["comfortable", "later_oil"].includes(entry.reaction))
-    .map(getCurrentRoutineProduct).filter(product => product && (retainedNames.has(product.name) || product.category === "sunscreen"));
+  const retainedCards = getRecordedRoutineCards(
+    (intakeUse === "yes" ? comfortEntries : currentRoutineEntries ?? []).filter(entry =>
+      entry.id !== reactionProduct?.id), personalProductFeedback);
   if (!assessment?.currentIrritation) {
     retainedCards.push(...recordedReactions.filter(product => reactionStatuses[product.id] === "settled")
-      .map(product => ({ ...product, retentionNote: "현재는 편안하다고 답했어요. 이전 불편 기록이 있는 제품이에요." })));
+      .map(product => ({ ...product, ...getExactCatalogProduct(product), link: product.officialUrl,
+        shortReason: "현재는 편안하다고 답했어요. 이전 불편 기록이 있는 제품이에요." })));
   }
   const followUpIds = new Set();
   if (profile.surveyVersion === ADAPTIVE_SURVEY_VERSION && assessment?.canRecommendBasics === false && !assessment.currentIrritation) {

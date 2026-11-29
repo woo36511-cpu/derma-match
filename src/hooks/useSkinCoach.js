@@ -280,7 +280,9 @@ export function useSkinCoach() {
   const nextRoutine = applyRoutineSafety(observationFeedbackHold ? { products: {} } : applyRequestedRoutine(
     buildDynamicRoutine(nextLevel, feedbackRecommendationContext), requestedSlots, feedbackRecommendationContext), feedbackSafety);
   const quickSafety = getRoutineSafety(symptomCheck.assessment);
-  const quickRoutine = applyRoutineSafety(buildDynamicRoutine(quickLevel, { ...routineFilter(), basicOnly: true, personalProductFeedback }), quickSafety);
+  const quickRecommendationContext = { ...routineFilter(), basicOnly: true, personalProductFeedback };
+  const quickRoutine = applyRoutineSafety(applyRequestedRoutine(
+    buildDynamicRoutine(quickLevel, quickRecommendationContext), undefined, quickRecommendationContext), quickSafety);
   const quickRoutineReason = buildRoutineReason(quickLevel);
 
   const acneGuide = useMemo(() => {
@@ -366,7 +368,7 @@ export function useSkinCoach() {
   };
 
   const routineSafety = getRoutineSafety(symptomCheck.assessment, activeIssueGuide);
-  const surveyRoutine = applyRoutineSafety(buildDynamicRoutine(surveyResult.hydrationLevel, {
+  const legacyRecommendationContext = {
     ...routineFilter(surveyResult.observationAssessment?.resolvedObservations),
     mainConcern,
     personalProductFeedback,
@@ -377,7 +379,9 @@ export function useSkinCoach() {
     isSensitive:
       surveyResult.skinType?.includes("민감") ||
       (surveyResult.scores?.sensitivity ?? 0) >= 2,
-  }), routineSafety);
+  };
+  const surveyRoutine = applyRoutineSafety(applyRequestedRoutine(
+    buildDynamicRoutine(surveyResult.hydrationLevel, legacyRecommendationContext), undefined, legacyRecommendationContext), routineSafety);
 
   const savedSurveyResult = useMemo(() => {
     if (!savedSurvey?.surveyAnswers) return null;
