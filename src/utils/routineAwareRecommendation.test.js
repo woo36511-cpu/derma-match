@@ -2,7 +2,7 @@ import { buildCosmeticAddOnPlan } from "./cosmeticAddOnPlan";
 import { getCurrentRoutineContext, makeManualRoutineEntry } from "./currentRoutineReview";
 import { getProductById } from "./productCatalog";
 import { getCleanserTargetLevel, getRoutineFitSignals } from "./routineFitContext";
-import { buildDynamicRoutine, getRankedProductCandidates } from "./routineRecommendation";
+import { buildDynamicRoutine, getOppositeSeasonCream, getRankedProductCandidates } from "./routineRecommendation";
 
 const profile = { hydrationLevel: 6, skinType: "복합성", careNeeds: {},
   observationAssessment: { canRecommendBasics: true, canRecommendActives: true, isSensitive: false } };
@@ -71,4 +71,22 @@ test("cleanser ranking distinguishes wash tightness from oil distribution at the
   expect([tight, oily, balanced].every(product => product.sensitivitySafe)).toBe(true);
   expect(byWash("whole", "tight", 7)?.id).toBe(tight.id);
   expect(getCleanserTargetLevel(5, { observedSkin: { observedOil: "tzone", washResponse: "comfortable" } })).toBe(6);
+});
+
+test("seasonal cream compares a distinct eligible cream for the opposite season in Korea", () => {
+  const context = { basicOnly: true };
+  const candidates = getRankedProductCandidates("cream", 5, context);
+  const examples = [
+    ["2026-04-30T15:00:00Z", "겨울", product => product.careProfile.hydrationSupport + product.careProfile.barrierSupport],
+    ["2026-09-30T15:00:00Z", "여름", product => product.careProfile.lightweightFit],
+  ];
+  for (const [date, season, score] of examples) {
+    const pairs = candidates.map(current => [current, getOppositeSeasonCream(5, context, current, new Date(date))]);
+    const match = pairs.find(([, alternate]) => alternate);
+    expect(match).toBeDefined();
+    const [current, alternate] = match;
+    expect(alternate.season).toBe(season);
+    expect(alternate.product.id).not.toBe(current.id);
+    expect(score(alternate.product)).toBeGreaterThan(score(current));
+  }
 });

@@ -173,7 +173,7 @@ test("a first survey keeps a comfortable serum, prioritizes a heavy moisturizer 
     add("아누아 PDRN", serum, "comfortable");
   } });
   extraCare({ concern: "none" });
-  const priority = screen.getByRole("region", { name: "지금 먼저 할 한 가지" });
+  const priority = screen.getByRole("region", { name: "추천 근거" });
   expect(priority).toHaveTextContent("보습제부터 한 가지만 점검해요.");
   expect(priority).toHaveTextContent(cream);
   expect(screen.getByRole("region", { name: "지금 쓰는 세럼" })).toHaveTextContent(serum);
@@ -286,7 +286,7 @@ test("unknown observations are saved as unknown and never become a normal-skin r
   expect(Object.values(records()[0].skinMeasurement.values).every(v => v === null)).toBe(true);
   cleanup(); render(<App />); click("최근 결과 다시 보기");
   expect(screen.queryByRole("region", { name: "피부타입별 기본 화장품" })).not.toBeInTheDocument();
-  expect(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+  expect(within(screen.getByRole("region", { name: "추천 근거" }))
     .getByRole("link", { name: "추천에 필요한 질문에 답하기" })).toHaveAttribute("href", "#routine-answer-follow-up");
   const followUp = within(screen.getByRole("region", { name: "추천에 필요한 추가 답변" }));
   for (const [id, value] of [["surfaceObservation", "normal"], ["observedOil", "tzone"]]) {
@@ -302,7 +302,7 @@ test("current surface irritation overrides a reassuring extra-concern answer", (
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "피부타입별 기본 화장품" })).not.toBeInTheDocument();
   expect(records()[0].routine).toEqual({});
-  fireEvent.click(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+  fireEvent.click(within(screen.getByRole("region", { name: "추천 근거" }))
     .getByRole("button", { name: "지금 피부 상태 다시 확인" }));
   expect(screen.getByRole("heading", { name: "지금 피부 상태부터 확인할게요" })).toBeVisible();
 });
@@ -578,7 +578,7 @@ test("guests can track three product types separately and compare symptom-free d
     };
     expect(screen.queryByRole("button", { name: "보습제 사용 기록 시작" })).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: changeLink })).not.toBeInTheDocument();
-    expect(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" })).getByRole("button", { name: "이 관리 시작·변화 기록" })).toBeInTheDocument();
+    expect(within(screen.getByRole("region", { name: "추천 근거" })).getByRole("button", { name: "이 관리 시작·변화 기록" })).toBeInTheDocument();
     const tracking = screen.getByRole("region", { name: "관리 변화 기록" });
     fireEvent.click(within(tracking).getByRole("button", { name: /^볼 당김 ·.*기록 시작/ }));
     const prompt = OBSERVATION_KINDS.cream.question;
@@ -737,7 +737,7 @@ test("a previous sunscreen reaction offers a verified alternative only after the
     fireEvent.change(screen.getByRole("combobox", { name: original + " 사용 반응" }), { target: { value: "irritation" } });
   } });
   extraCare({ concern: "none" });
-  expect(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+  expect(within(screen.getByRole("region", { name: "추천 근거" }))
     .getByRole("link", { name: "지금도 제품이 불편한지 답하기" })).toHaveAttribute("href", "#routine-reaction-follow-up");
   const recovery = within(screen.getByRole("region", { name: "현재 제품 반응 다시 확인" }));
   const status = recovery.getByRole("combobox", { name: original + " 지금 상태" });
@@ -770,9 +770,7 @@ test("the scar-first result shows the separate breakout candidate and a basic al
   extraCare({ concern: "acne", shapes: ["pus", "indented_scar", "raised_scar"], primaryShape: "indented_scar",
     locations: { pus: "chin", indented_scar: "cheeks", raised_scar: "cheeks" }, areaState: "irritated",
     breakoutSiteState: "separate_comfortable", medicine: "none" });
-  const top = screen.getByRole("region", { name: "지금 먼저 할 한 가지" });
-  expect(top).toHaveTextContent("교체 검토");
-  expect(top).toHaveTextContent("트러블용 후보 · 애크논크림");
+  expect(screen.getByRole("region", { name: "추천 근거" })).toHaveTextContent("따가웠던 제품을 쉬어요");
   const secondary = screen.getByRole("region", { name: "함께 선택한 고민" });
   const breakout = within(secondary).getAllByRole("listitem").find(item =>
     within(item).queryByText("고름이 보이는 작은 뾰루지 · 턱·턱선"));
@@ -827,7 +825,7 @@ test("dry flakes recommend a cream comparison while open skin holds new products
   const { unmount } = render(<App />);
   baseSurvey({ surfaceObservation: "flakes" }, { use: "no" });
   extraCare({ concern: "none" });
-  const priority = screen.getByRole("region", { name: "지금 먼저 할 한 가지" });
+  const priority = screen.getByRole("region", { name: "추천 근거" });
   expect(priority).toHaveTextContent("보습감이 높은 크림부터 비교해요");
   const cream = records()[0].routine.cream;
   expect(products.find(product => product.id === cream)?.careProfile.hydrationSupport).toBeGreaterThanOrEqual(7);
@@ -838,9 +836,9 @@ test("dry flakes recommend a cream comparison while open skin holds new products
   render(<App />);
   baseSurvey({ surfaceObservation: "broken" }, { use: "no" });
   extraCare({ concern: "none" });
-  expect(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+  expect(screen.getByRole("region", { name: "추천 근거" }))
     .toHaveTextContent("헐거나 진물이 나는 부위에는 일반 화장품을 직접 바르지 않아요");
-  expect(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+  expect(screen.getByRole("region", { name: "추천 근거" }))
     .not.toHaveTextContent("거즈");
   expect(screen.getByRole("region", { name: "기초 루틴 보류" })).not.toHaveTextContent("새 추천");
   expect(Object.values(records()[0].routine).some(Boolean)).toBe(false);

@@ -32,11 +32,6 @@ export function SurveyResultOverview({ result }) {
           루틴은 처음 시작해도 부담이 적은 방향으로 구성했어요.
         </p>
 
-        {!!directions.length && <section className="mt-5 rounded-xl bg-paper p-4 text-ink sm:p-5" aria-label="지금 먼저 할 한 가지">
-          <p className="care-kicker">오늘 할 한 가지</p>
-          <p className="mt-1 font-semibold text-forest-900">{directions[0]}</p>
-        </section>}
-
         <div className="mt-5 grid grid-cols-3 gap-2 sm:gap-3">
           <div className="rounded-xl bg-white/10 p-2.5 sm:p-4">
             <p className="text-xs text-slate-300">피부 상태</p>
@@ -111,9 +106,9 @@ export function SurveyResultOverview({ result }) {
 
       </DetailDisclosure>
 
-      {directions.length > 1 && <DetailDisclosure title="추가 관리 방법">
+      {directions.length > 0 && <DetailDisclosure title="추가 관리 방법">
         <ul className="list-disc pl-5 space-y-2">
-          {directions.slice(1).map(item => <li key={item}>{item}</li>)}
+          {directions.map(item => <li key={item}>{item}</li>)}
         </ul>
       </DetailDisclosure>}
 

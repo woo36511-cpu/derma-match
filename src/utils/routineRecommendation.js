@@ -215,16 +215,20 @@ export function pickAlternativeNonExfoliatingProduct(
   return sorted[0] || null;
 }
 
-export function getSeasonalMoisturizerPair(level, context, routine) {
-  if (!routine?.products?.cream || routine.isHistorical) return null;
-  const pools = getRankedProductCandidates("cream", level, context);
-  const light = pools.find(product => product.careProfile.lightweightFit >= 7);
-  if (!light) return null;
-  const support = product => product.careProfile.hydrationSupport + product.careProfile.barrierSupport;
-  const rich = pools.find(product => product.id !== light.id &&
-    product.careProfile.lightweightFit <= light.careProfile.lightweightFit - 2 &&
-    support(product) >= support(light) + 2);
-  return rich ? { light, rich } : null;
+export function getOppositeSeasonCream(level, context, current, date = new Date()) {
+  if (!current?.careProfile || !Number.isFinite(level)) return null;
+  const month = Number(new Intl.DateTimeFormat("en", { month: "numeric", timeZone: "Asia/Seoul" }).format(date));
+  const warmMonths = month >= 5 && month <= 9;
+  const currentFit = current.careProfile;
+  const moisture = fit => fit.hydrationSupport + fit.barrierSupport;
+  const seasonalLevel = Math.max(1, Math.min(10, level + (warmMonths ? -2 : 2)));
+  const suppressedSlots = new Set(context.suppressedSlots);
+  suppressedSlots.delete("cream");
+  const candidate = getRankedProductCandidates("cream", seasonalLevel, { ...context, suppressedSlots })
+    .find(product => product.id !== current.id && (warmMonths
+      ? moisture(product.careProfile) >= moisture(currentFit) + 2
+      : product.careProfile.lightweightFit >= Math.max(7, currentFit.lightweightFit + 1)));
+  return candidate ? { season: warmMonths ? "겨울" : "여름", product: candidate, level: seasonalLevel } : null;
 }
 
 export function buildDynamicRoutine(level, userContext = {}) {
