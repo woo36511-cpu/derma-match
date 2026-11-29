@@ -134,7 +134,7 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
             {renderAfterProduct?.(slot, candidate)}
           </section>}
           {!candidate && (blocked || review || !current.length) && <>
-            <p className="text-sm text-slate-700">{blocked || review?.irritation && !review.checked ? "보류 · 현재 자극이 가라앉았는지 먼저 확인해요."
+            <p className="text-sm text-slate-700">{blocked || (review?.irritation && !review.checked) ? "보류 · 현재 자극이 가라앉았는지 먼저 확인해요."
               : review?.irritation ? "현재 확인된 조건에 맞는 대체 후보가 없어요."
               : requested?.length && !requested.includes(slot) ? "이 단계는 새 추천을 선택하지 않았어요."
               : "지금 조건에 맞는 새 제품 후보가 없어요."}</p>
