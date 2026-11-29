@@ -5,12 +5,20 @@ import { promisify } from "node:util";
 import { ingredientsInfo } from "../src/data/ingredients.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
-import { readOfficialFormula } from "./watch-roundlab-catalog.mjs";
+import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
 
 const exec = promisify(execFile);
 const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 const host = value => value.replace(/^(?:www|m)\./, "");
 
+const hydrationIngredients = /^(?:글리세린|글리세롤|부틸렌글라이콜|판테놀|히알루론산|소듐하이알루로네이트|glycerin|butyleneglycol|panthenol|hyaluronicacid|sodiumhyaluronate)$/u;
+const emollientIngredients = /^(?:미네랄오일|페트롤라툼|스쿠알란|다이메티콘|mineral oil|petrolatum|squalane|dimethicone)$/iu;
+const cautionGroups = [
+  ["fragrance", /^(?:향료|향수|향|fragrance|parfum|perfume|리날룰|리모넨|제라니올|시트랄|시트로넬올|linalool|limonene|geraniol|citral|citronellol)$/u],
+  ["alcohol", /^(?:변성알코올|에탄올|알코올|alcoholdenat|ethanol|alcohol)$/u],
+  ["exfoliating_acid", /^(?:살리실릭애씨드|살리실산|글라이콜릭애씨드|락틱애씨드|살리실산베타인|salicylicacid|glycolicacid|lacticacid)$/u],
+  ["retinoid", /^(?:레티놀|레티날|레티닐팔미테이트|retinol|retinal|retinylpalmitate)$/u],
+];
 const signals = [
   [/^(?:세라마이드(?:엔피|에이피|이오피|엔에스|엔지)?|ceramide(?:np|ap|eop|ns|ng)?)$/, "세라마이드"],
   [/^(?:히알루론산|소듐하이알루로네이트|hyaluronicacid|sodiumhyaluronate)$/, "히알루론산"],
@@ -28,7 +36,8 @@ export function analyzeOfficialFormula(html, product) {
     const prefix = prefixes.find(prefix => name.startsWith(prefix));
     return prefix ? name.slice(prefix.length) : name;
   };
-  const formula = readOfficialFormula(html, product, identity);
+  const fields = readOfficialProductFields(html);
+  const formula = readOfficialFormula(html, product, identity, fields);
   if (!formula) return { status: "full_formula_or_identity_unconfirmed" };
 
   const ingredientSignals = formula.ingredients.flatMap(ingredient => {
@@ -37,7 +46,30 @@ export function analyzeOfficialFormula(html, product) {
     const { target, recommendFor, caution } = ingredientsInfo[match[1]];
     return [{ ingredient, concerns: target, possibleFit: recommendFor, caution }];
   });
-  return { status: "formula_analysis_ready_for_review", ...formula, ingredientSignals };
+  const valuesFor = pattern => [...fields].filter(([key]) => pattern.test(key))
+    .flatMap(([, values]) => [...values]).filter(Boolean);
+  const textures = [...new Set(valuesFor(/^(?:제형|제품제형|텍스처)$/u))];
+  const humectants = formula.ingredients.filter(ingredient => hydrationIngredients.test(normalize(ingredient)));
+  const emollients = formula.ingredients.filter(ingredient => emollientIngredients.test(ingredient.trim()));
+  const markers = cautionGroups.flatMap(([group, pattern]) => {
+    const ingredients = formula.ingredients.filter(ingredient => pattern.test(normalize(ingredient)));
+    return ingredients.length ? [{ group, ingredients }] : [];
+  });
+  const concentrations = valuesFor(/^(?:유효성분함량|주성분함량|기능성성분함량|활성성분함량)$/u)
+    .flatMap(value => value.split(/[,;]\s+/u).map(part => part.trim()))
+    .flatMap(part => {
+      const match = /^(.*?)\s*[:：]?\s*(\d+(?:\.\d+)?)\s*(%|ppm)$/iu.exec(part);
+      if (!match || !match[1].trim() || Number(match[2]) > (match[3] === "%" ? 100 : 1_000_000)) return [];
+      const ingredient = formula.ingredients.find(item => normalize(item) === normalize(match[1]));
+      return ingredient ? [{ ingredient, value: Number(match[2]), unit: match[3].toLowerCase() }] : [];
+    });
+  const productFitReview = {
+    texture: { status: textures.length === 1 ? "official_description" : "unconfirmed", description: textures.length === 1 ? textures[0] : null },
+    hydration: { humectants, emollients, perceivedLevel: "unconfirmed" },
+    irritation: { markers, sensitiveSkinFit: "unconfirmed" },
+    activeIngredients: { concentrations, concentrationStatus: concentrations.length ? "official_amounts_found" : "unconfirmed" },
+  };
+  return { status: "formula_analysis_ready_for_review", ...formula, ingredientSignals, productFitReview };
 }
 
 async function main(source, output, previousPath) {
@@ -116,7 +148,8 @@ async function main(source, output, previousPath) {
   const pending = eligible.filter(({ product }) => {
     const saved = verified[product.id];
     return known.has(product.id) && !newlyDiscovered.has(product.id) &&
-      !(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl);
+      (!(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl) ||
+        !reports.get(product.id)?.productFitReview);
   });
   addToBatch(pending, 48, 6);
   addToBatch(eligible.filter(needsFirstCheck), batch.length + 48, 12);

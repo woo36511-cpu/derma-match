@@ -38,7 +38,7 @@ function getDetailImages(html) {
   return [...images].slice(0, 40);
 }
 
-function fieldValues(html) {
+export function readOfficialProductFields(html) {
   const fields = new Map();
   for (const row of walk(parse5.parse(html))) {
     const [label, value, extra] = (row.childNodes ?? []).filter(node =>
@@ -55,8 +55,7 @@ function oneField(fields, pattern) {
   const values = new Set([...fields].filter(([key]) => pattern.test(key)).flatMap(([, set]) => [...set]));
   return values.size === 1 ? [...values][0] : "";
 }
-export function readOfficialFormula(html, product, productIdentity = identity) {
-  const fields = fieldValues(html);
+export function readOfficialFormula(html, product, productIdentity = identity, fields = readOfficialProductFields(html)) {
   const name = oneField(fields, /^(제품명|상품명)$/u);
   const volume = oneField(fields, /^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u);
   const ingredients = oneField(fields, /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u);

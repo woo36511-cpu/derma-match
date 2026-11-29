@@ -94,6 +94,8 @@ for (const product of listings.values()) {
     catalog: "official_listing", volume: product.volume ?? null, sourceMarket: product.sourceMarket ?? "KR",
     sourceUrls: [product.officialUrl], photoUrl, formulaStatus, recommendationStatus, recommendationEligible: eligible,
     recommendationProductId: eligible ? linked.id : null,
+    productFitReview: checkedFormula ? review.productFitReview ?? null : null,
+    ingredientSignals: checkedFormula ? review.ingredientSignals ?? [] : [],
     checkedAt: sameReview ? review.attemptedAt ?? null : storedFormula ? published.checkedAt : null,
     issues,
   });
