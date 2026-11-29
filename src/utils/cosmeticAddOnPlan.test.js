@@ -1,4 +1,4 @@
-import { buildCosmeticAddOnPlan, snapshotCosmeticAddOn } from "./cosmeticAddOnPlan";
+import { getSuggestedCosmeticGoal, buildCosmeticAddOnPlan, snapshotCosmeticAddOn } from "./cosmeticAddOnPlan";
 import { buildDynamicRoutine } from "./routineRecommendation";
 import { getProductById, hasExfoliatingActive } from "./productCatalog";
 import { cleanCosmeticAnswers } from "../data/cosmeticAddOns";
@@ -102,4 +102,17 @@ test("serum preferences respect moisture fit, irritation, active overlap and vit
     expect(buildCosmeticAddOnPlan({ ...vitamin, ...bad }, fit).product?.id).not.toBe(80);
   }
   expect(buildCosmeticAddOnPlan(vitamin, { ...fit, profile: { ...fit.profile, scores: { sensitivity: 5 } } }).product?.id).not.toBe(80);
+});
+
+test("observations choose one additional goal with active issues and irritation taking priority", () => {
+  const assess = { canRecommendActives: true, resolvedObservations: { observedOil: "tzone" } };
+  const withShape = shape => ({ concern: "acne", shape, areaState: "comfortable", medicine: "none" });
+  expect(getSuggestedCosmeticGoal({ answers: withShape("dark_mark") }, assess)).toBe("tone");
+  expect(getSuggestedCosmeticGoal({ answers: withShape("blackhead") }, assess)).toBe("texture");
+  expect(getSuggestedCosmeticGoal({ answers: { ...withShape("blackhead"), breakoutExtent: "multiple" } }, assess)).toBeUndefined();
+  expect(getSuggestedCosmeticGoal({ answers: { ...withShape("dark_mark"), shapes: ["dark_mark", "red"] } }, assess)).toBeUndefined();
+  expect(getSuggestedCosmeticGoal({ answers: { concern: "none" } }, assess)).toBe("sebum");
+  const dry = { ...assess, resolvedObservations: { observedOil: "tzone", drynessTiming: "persistent" } };
+  expect(getSuggestedCosmeticGoal({ answers: { concern: "none" } }, dry)).toBe("support");
+  expect(getSuggestedCosmeticGoal({ answers: { concern: "none" } }, { ...dry, currentIrritation: true })).toBeUndefined();
 });

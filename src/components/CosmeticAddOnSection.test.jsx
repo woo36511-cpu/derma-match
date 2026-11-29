@@ -57,3 +57,23 @@ test("failed add-on persistence shows an explicit error and retry reuses the sam
   expect(onSave.mock.calls[0][0].id).toBe(onSave.mock.calls[1][0].id);
   expect(onSave.mock.calls[1][0].cosmeticAddOn.recommendedProductId).toBe(51);
 });
+
+test("a reported brown mark opens the tone route with its goal already selected", () => {
+  const onSave = jest.fn();
+  const assessedProfile = { ...profile, observationAssessment: { canRecommendBasics: true, canRecommendActives: true, evidence: [], uncertainties: [] } };
+  const record = { ...initialRecord, additionalCare: { concern: "acne", shape: "dark_mark", areaState: "comfortable", medicine: "none" } };
+  render(<SimpleCareScreen profile={assessedProfile} surveyAnswers={surveyAnswers} initialRecord={record} onSave={onSave} />);
+  click("갈색 자국 관리 세럼 확인");
+  expect(screen.queryByRole("heading", { name: "어떤 관리를 추가하고 싶나요?" })).not.toBeInTheDocument();
+  const carePlan = buildSimpleCarePlan(record.additionalCare, { legacyExtent: true });
+  const questions = getCosmeticQuestions(answers, carePlan).slice(1);
+  for (const [index, question] of questions.entries()) {
+    const values = question.multiple ? answers[question.id] : [answers[question.id]];
+    const group = within(screen.getByRole("group", { name: question.q }));
+    for (const value of values) fireEvent.click(group.getByRole("button", {
+      name: question.options.find(option => option.value === value).label,
+    }));
+    click(index === questions.length - 1 ? "추가 추천 확인하고 저장" : "다음");
+  }
+  expect(onSave.mock.calls[0][0].cosmeticAddOn).toMatchObject({ answers: { goal: "tone" }, status: "candidate" });
+});

@@ -15,6 +15,22 @@ import { avoidPersonalProduct, getPersonalCosmeticFit } from "./personalProductF
 import { getIngredientFamilies, getCompatibilityRisk } from "./ingredientCompatibility";
 import { getRoutineFitSignals } from "./routineFitContext";
 
+export function getSuggestedCosmeticGoal(plan, assessment) {
+  const { answers = {}, blockNewBasics } = plan;
+  const observed = assessment?.resolvedObservations;
+  if (blockNewBasics || assessment?.currentIrritation) return undefined;
+  if (assessment?.canRecommendActives && ["comfortable", "dry"].includes(answers.areaState) &&
+      answers.medicine === "none") {
+    const shapes = getSelectedAcneShapes(answers);
+    if (answers.shape === "dark_mark" && shapes.every(shape => acneTraceShapes.includes(shape))) return "tone";
+    if (["blackhead", "closed"].includes(answers.shape) && shapes.every(shape => ["blackhead", "closed"].includes(shape)) &&
+        (!answers.breakoutExtent || answers.breakoutExtent === "local")) return "texture";
+  }
+  if (observed?.drynessTiming === "persistent" || observed?.moisturizerUse === "persistent") return "support";
+  if (assessment?.canRecommendActives && answers.concern === "none" && ["tzone", "whole"].includes(observed?.observedOil)) return "sebum";
+  return undefined;
+}
+
 function getDirectGoalFit(goal, axes) {
   switch (goal) {
     case "support": return (axes.hydrationSupport * 2 + axes.barrierSupport) / 15;
@@ -76,6 +92,7 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
     if (product.id === currentRoutine.reactionProductId || currentRoutine.ownedProductIds?.has(product.id)) return false;
     const candidateFamilies = [...new Set([...extra.families, ...getIngredientFamilies(product)])];
     const intensive = ["high", "exfoliant"].includes(extra.intensity);
+    if (answers.goal === "tone" && extra.families.some(family => actives.has(family))) return false;
     if (getCompatibilityRisk(candidateFamilies, actives, intensive)) return false;
     if (!basicProducts.some(item => item.id === product.id) &&
       getCompatibilityRisk(candidateFamilies, proposedFamilies.filter(family => ["acid", "retinoid", "benzoyl"].includes(family) ||

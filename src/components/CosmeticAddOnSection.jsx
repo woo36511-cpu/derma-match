@@ -6,6 +6,13 @@ import { getProductPurchaseLink } from "../utils/productPurchaseLink";
 import { CopyProductName } from "./CopyProductName";
 import { DetailDisclosure } from "./DetailDisclosure";
 
+const suggestions = {
+  tone: ["갈색 자국이 신경 쓰인다고 답했어요", "갈색 자국 관리 세럼 확인"],
+  texture: ["좁쌀이나 블랙헤드가 신경 쓰인다고 답했어요", "피부결 관리 화장품 확인"],
+  sebum: ["시간이 지나면 유분이 올라온다고 답했어요", "번들거림 관리 세럼 확인"],
+  support: ["보습 후에도 당김이 남는다고 답했어요", "보습 보완 제품 확인"],
+};
+
 export function CosmeticAddOnResult({ plan }) {
   const purchase = getProductPurchaseLink(plan.product);
   return <div className="space-y-4" aria-label="추가 화장품 추천 결과">
@@ -13,6 +20,7 @@ export function CosmeticAddOnResult({ plan }) {
     {plan.product && <article className="space-y-3 rounded-2xl border border-emerald-100 bg-white p-4" aria-label={plan.product.name}>
       <div className="flex items-center gap-4"><ProductPhoto product={plan.product} width="100" height="100" className="h-24 w-24 shrink-0 rounded-xl object-contain bg-slate-50" /><div><p className="text-xs font-semibold text-emerald-800">{plan.classification}</p><h4 className="mt-1 font-bold">{plan.product.name}</h4><p className="mt-1 text-sm text-slate-600">{plan.product.volume}</p><CopyProductName key={plan.product.name} name={plan.product.name} /></div></div>
       {plan.product.shortReason && <p className="text-sm"><strong>주요 기능</strong> · {plan.product.shortReason}</p>}
+      {plan.product.ingredients?.length > 0 && <p className="text-sm"><strong>주요 확인 성분</strong> · {plan.product.ingredients.join(" · ")}</p>}
       <p className="text-sm">{plan.fit}</p>
       {plan.priceReference && <p className="text-sm font-semibold text-emerald-800"><a href={plan.priceReference.url} target="_blank" rel="noreferrer" className="underline">공식 기준가 {plan.priceReference.amount.toLocaleString("ko-KR")}원</a> <span className="text-xs font-normal text-slate-600">· {plan.priceReference.checkedAt} 확인</span></p>}
       {plan.status === "candidate" && purchase?.url && <a href={purchase.url} target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-emerald-800 underline">{purchase.label}</a>}
@@ -24,13 +32,14 @@ export function CosmeticAddOnResult({ plan }) {
   </div>;
 }
 
-export function CosmeticAddOnSection({ context, initialAnswers, onApply, onUseCandidate }) {
+export function CosmeticAddOnSection({ context, initialAnswers, onApply, onUseCandidate, suggestedGoal }) {
   const [editing, setEditing] = useState(false);
   const [draft, setDraft] = useState(() => initialAnswers ?? {});
   const [index, setIndex] = useState(0);
   const questions = getCosmeticQuestions(draft, context.carePlan);
   const question = questions[Math.min(index, questions.length - 1)];
   const plan = initialAnswers ? buildCosmeticAddOnPlan(initialAnswers, context) : null;
+  const suggestion = suggestions[suggestedGoal];
   const answered = question.multiple ? draft[question.id]?.length > 0 : Boolean(draft[question.id]);
   const answer = value => setDraft(previous => {
     let selected = value;
@@ -42,8 +51,15 @@ export function CosmeticAddOnSection({ context, initialAnswers, onApply, onUseCa
       ...(["goal", "actives"].includes(question.id) && { unlistedIngredientsChecked: false }),
     }, context.carePlan);
   });
-  return <section className="space-y-4 rounded-3xl border border-emerald-200 bg-emerald-50/40 p-5 sm:p-6" aria-label="기능성·고민별 화장품 추가">
+  return <section id={suggestion ? "cosmetic-add-on" : undefined} className="scroll-mt-24 space-y-4 rounded-3xl border border-emerald-200 bg-emerald-50/40 p-5 sm:p-6" aria-label="기능성·고민별 화장품 추가">
     <div><p className="text-xs font-semibold text-emerald-800">선택 사항</p><h2 className="mt-1 text-xl font-bold">기능성·고민별 화장품 추가</h2><p className="mt-2 text-sm text-slate-700">기본 제품 외에 보완하고 싶은 고민이 있나요? 피부의 보습 필요도와 현재 쓰는 성분을 확인해 후보 한 가지를 골라요. 화장품으로 염증·모낭염을 치료한다고 안내하지 않아요.</p></div>
+    {!editing && !initialAnswers && suggestion && <div className="rounded-xl border border-emerald-200 bg-white p-4">
+      <h3 className="font-bold">{suggestion[0]}</h3>
+      <p className="mt-1 text-sm text-slate-700">피부에 맞는 보습감과 기존 제품의 성분을 확인해 추가 후보 한 가지를 살펴봐요.</p>
+      <button type="button" className="care-secondary mt-3" onClick={() => {
+        setDraft({ goal: suggestedGoal }); setIndex(1); setEditing(true);
+      }}>{suggestion[1]}</button>
+    </div>}
     {!editing && plan?.complete && <CosmeticAddOnResult plan={plan} />}
     {!editing && plan?.status === "candidate" && onUseCandidate &&
       <button type="button" className="care-secondary" onClick={() => onUseCandidate(plan.product)}>이 세럼으로 다음 사용 시작</button>}
