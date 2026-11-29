@@ -606,7 +606,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
         onSave={() => save()} photoFeatures={skinPhotoFeatures} />}
     </>;
     let nextAction = null;
-    if (!Object.values(displayRoutine.products).some(Boolean)) {
+    if (!allowNewBasics) {
       const currentSymptomsFirst = assessment?.currentIrritation || plan.blockNewBasics;
       if ((currentSymptomsFirst || (!reactionUnresolved && !followUpQuestions.length)) && onRecheck && !saveError) {
         nextAction = <PrimaryButton onClick={onRecheck}>지금 피부 상태 다시 확인</PrimaryButton>;
