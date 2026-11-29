@@ -47,12 +47,19 @@ async function main(source, output, previousPath) {
       !Array.isArray(discovery.products)) throw new Error("Unrecognized official listing snapshot");
   const previous = previousPath ? await read(previousPath) : {};
   const existing = await read("src/data/routineLookupExpansion.json");
-  const known = new Set(existing.products.map(product => product.id));
+  const known = new Map(existing.products.map(product => [product.id, product]));
   const catalogStores = await loadCatalogStores(stores);
   const allowed = new Map();
   const reports = new Map(Object.entries(previous.products ?? {}));
   const discontinued = new Set([...(existing.discontinued ?? []), ...(discovery.discontinued ?? [])].map(row => row.id));
-  const catalog = new Map([...existing.products, ...discovery.products].map(product => [product.id, product]));
+  const catalog = new Map(known);
+  for (const product of discovery.products) {
+    const prior = known.get(product.id);
+    catalog.set(product.id, { ...prior, ...product });
+  }
+  for (const id of reports.keys()) {
+    if (!catalog.has(id)) reports.delete(id);
+  }
   const eligible = [...catalog.values()].flatMap(product => {
     if (discontinued.has(product.id)) {
       reports.delete(product.id);
@@ -84,11 +91,15 @@ async function main(source, output, previousPath) {
   });
   const byOldest = (a, b) => (reports.get(a.product.id)?.attemptedAt ?? "").localeCompare(reports.get(b.product.id)?.attemptedAt ?? "");
   eligible.sort(byOldest);
-  const first = eligible.filter(({ product }) => !known.has(product.id)).slice(0, 12);
-  const priority = new Set(first.map(({ product }) => product.id));
+  const newlyDiscovered = new Set(discovery.products.filter(product => {
+    const old = known.get(product.id);
+    return !old || old.name !== product.name || (product.volume && old.volume !== product.volume) ||
+      old.officialUrl !== product.officialUrl;
+  }).map(product => product.id));
+  const needsFirstCheck = ({ product }) => newlyDiscovered.has(product.id) && !reports.get(product.id).attemptedAt;
   const byHost = new Map();
   const batch = [];
-  for (const row of [...first, ...eligible.filter(({ product }) => !priority.has(product.id))]) {
+  for (const row of [...eligible.filter(needsFirstCheck), ...eligible.filter(row => !needsFirstCheck(row))]) {
     const key = host(row.url.hostname);
     if (!byHost.has(key)) byHost.set(key, []);
     const group = byHost.get(key);

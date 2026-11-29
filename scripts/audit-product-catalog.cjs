@@ -1,0 +1,126 @@
+const { readFileSync, writeFileSync, existsSync } = require("node:fs");
+const path = require("node:path");
+const babel = require("@babel/core");
+
+const root = path.resolve(__dirname, "..");
+const sourceDir = path.join(root, "src") + path.sep;
+const loadJavaScript = require.extensions[".js"];
+require.extensions[".js"] = (module, filename) => {
+  if (!filename.startsWith(sourceDir)) return loadJavaScript(module, filename);
+  const { code } = babel.transformSync(readFileSync(filename, "utf8"), {
+    filename, babelrc: false, configFile: false,
+    plugins: [require.resolve("@babel/plugin-transform-modules-commonjs")],
+  });
+  module._compile(code, filename);
+};
+
+const { products: recommendations } = require("../src/data/products");
+const { getProductEvidenceStatus } = require("../src/utils/productEvidence");
+require.extensions[".js"] = loadJavaScript;
+
+const base = require("../src/data/routineLookupProducts.json");
+const expansion = require("../src/data/routineLookupExpansion.json");
+const formulas = require("../src/data/verifiedRoutineFormulas.json");
+const photos = require("../src/data/officialProductPhotos.json");
+const [output, discoveryPath, reviewPath, retailerPath] = process.argv.slice(2);
+if (!output) throw new Error("Provide a catalog audit output path");
+const read = filename => filename && existsSync(filename) ? JSON.parse(readFileSync(filename, "utf8")) : {};
+const discovery = read(discoveryPath);
+const reviews = read(reviewPath).products ?? {};
+const retailer = read(retailerPath);
+const volumes = /^\d+(?:\.\d+)?(?:ml|g|매)$/i;
+function isHttps(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password && !url.port;
+  } catch {
+    return false;
+  }
+}
+
+function matchesFormula(product, formula, sourceUrl) {
+  return formula?.name === product.name && Boolean(product.volume) && formula.volume === product.volume &&
+    sourceUrl === product.officialUrl && Array.isArray(formula.ingredients) && formula.ingredients.length > 0;
+}
+
+const rows = recommendations.map(product => {
+  const evidence = getProductEvidenceStatus(product);
+  return {
+    id: product.id, name: product.name, brand: product.brand, category: product.category,
+    catalog: "recommendation", volume: product.volume ?? null,
+    sourceUrls: evidence.sources.map(source => source.url),
+    photoUrl: photos[product.id] || product.image || null,
+    formulaStatus: evidence.formulaVerified ? "domestic_formula_verified" : "domestic_formula_needs_review",
+    recommendationEligible: evidence.eligible, checkedAt: evidence.lastVerifiedAt,
+    issues: evidence.issues,
+  };
+});
+
+const discontinued = new Map([...(expansion.discontinued ?? []), ...(discovery.discontinued ?? [])]
+  .map(product => [product.id, product]));
+const listings = new Map([...expansion.products, ...base.products].map(product => [product.id, product]));
+for (const candidate of discovery.products ?? []) {
+  const existing = listings.get(candidate.id);
+  listings.set(candidate.id, { ...existing, ...candidate });
+}
+
+for (const product of listings.values()) {
+  if (discontinued.has(product.id)) continue;
+  const review = reviews[product.id];
+  const published = formulas[product.id];
+  const sameReview = review?.name === product.name && review.volume === product.volume &&
+    review.officialUrl === product.officialUrl;
+  const checkedFormula = review?.status === "formula_analysis_ready_for_review" &&
+    matchesFormula(product, review, review.officialUrl);
+  const storedFormula = !sameReview && published?.category === product.category &&
+    matchesFormula(product, published, published.sourceUrl);
+  const formulaStatus = checkedFormula || storedFormula ? "domestic_formula_verified"
+    : sameReview ? review.status : "formula_needs_review";
+  const photoUrl = photos[product.id] || product.image || null;
+  const issues = [];
+  if (!product.name?.trim() || !product.brand?.trim()) issues.push("identity_needs_review");
+  if (!isHttps(product.officialUrl)) issues.push("official_source_needs_review");
+  if (!volumes.test(product.volume ?? "")) issues.push("exact_volume_needs_review");
+  if (!isHttps(photoUrl)) issues.push("photo_needs_review");
+  rows.push({
+    id: product.id, name: product.name, brand: product.brand, category: product.category,
+    catalog: "official_listing", volume: product.volume ?? null, sourceMarket: product.sourceMarket ?? "KR",
+    sourceUrls: [product.officialUrl], photoUrl, formulaStatus, recommendationEligible: false,
+    checkedAt: sameReview ? review.attemptedAt ?? null : storedFormula ? published.checkedAt : null,
+    issues,
+  });
+}
+
+for (const entry of discontinued.values()) {
+  rows.push({ ...entry, catalog: "discontinued", recommendationEligible: false });
+}
+for (const entry of retailer.products ?? []) {
+  rows.push({ ...entry, id: entry.goodsNo, catalog: "retailer_listing", recommendationEligible: false });
+}
+
+const countBy = (items, field) => items.reduce((counts, item) => {
+  const key = item[field];
+  counts[key] = (counts[key] ?? 0) + 1;
+  return counts;
+}, {});
+const official = rows.filter(row => row.catalog === "official_listing");
+const summary = {
+  totalRecords: rows.length,
+  byCatalog: countBy(rows, "catalog"),
+  mainRecommendationEligible: rows.filter(row => row.recommendationEligible).length,
+  mainFormulaVerified: rows.filter(row => row.catalog === "recommendation" && row.formulaStatus === "domestic_formula_verified").length,
+  mainMissingPhoto: rows.filter(row => row.catalog === "recommendation" && !row.photoUrl).length,
+  officialFormulaStatus: countBy(official, "formulaStatus"),
+  officialMissingPhoto: official.filter(row => row.issues.includes("photo_needs_review")).length,
+  officialMissingVolume: official.filter(row => row.issues.includes("exact_volume_needs_review")).length,
+  officialInvalidSource: official.filter(row => row.issues.includes("official_source_needs_review")).length,
+  retailerStatus: countBy(retailer.products ?? [], "status"),
+};
+writeFileSync(output, JSON.stringify({
+  generatedAt: new Date().toISOString(),
+  scope: "stored_catalog_and_available_official_review_results",
+  photoCheck: "stored_url_only",
+  retailerCoverage: retailer.coverage ?? null,
+  summary, products: rows,
+}, null, 2) + "\n");
+console.log(JSON.stringify(summary, null, 2));
