@@ -294,6 +294,11 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   }
   if (storeKey === "pcalm" && /화장솜/u.test(name)) return null;
   if (storeKey === "zipiderm" && /튼살/u.test(name)) return null;
+  if (storeKey === "glowishere") {
+    if (/리오셀 패드/u.test(name)) return null;
+    name = name.replace(/\s*\((?:최대\s*)?\d+%\s*off\)$/iu, "");
+  }
+  if (storeKey === "theskinhouse" && /블랙 펄 펩타이드 패치|링클 골든 스네일 패치/u.test(name)) return null;
   if (storeKey === "curealoe") {
     if (name.includes("+")) return null;
     name = name.replace(/^\[(\d+(?:\.\d+)?\s*(?:ml|g))\](?:\[\d+%세정\])?\s*/iu, "$1 ");
@@ -325,6 +330,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = classify(name);
+  if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
   if (storeKey === "dweather") {
     if (/레스큐리프 블루 레인 드롭$/u.test(name)) category = "serum";
     if (/레스쿠쿨 스노우 마스크 패드$/u.test(name)) category = "toner";
@@ -608,6 +614,17 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
     const display = descendants.find(child => /(?:^|\s)(?:item_name|prd-name)(?:\s|$)/.test(attr(child, "class") ?? ""));
     let image = officialListingImage(attr(img, "ec-data-src") || attr(img, "data-src") || attr(img, "src"), store.domain);
     let rawName = textOf(display) || attr(img, "alt") || "", id, sourceUrl;
+    if (storeKey === "glowishere" && !sitemap) {
+      if (!attr(node.parentNode, "class")?.split(/\s+/).includes("pname")) continue;
+      rawName = textOf(node);
+    }
+    if (storeKey === "theskinhouse" && !sitemap) {
+      const card = node.parentNode;
+      if (!/^eListPrdImage\d+_1$/.test(attr(img, "id") ?? "") || !rawName.startsWith("더스킨하우스 ")) continue;
+      const name = Array.from(walk(card?.parentNode)).find(child => attr(child, "class")?.split(/\s+/).includes("name"));
+      if (/\+\s*$/u.test(textOf(name))) continue;
+      rawName = rawName.replace(/&amp;/gu, "&");
+    }
     if (storeKey === "centellian24") {
       if (!attr(node.parentNode, "class")?.split(/\s+/).includes("name")) continue;
       let card = node.parentNode;

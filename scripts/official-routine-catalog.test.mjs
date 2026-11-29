@@ -86,6 +86,26 @@ test("CURE keeps bracketed volumes and excludes same-size bundles", () => {
   ]);
 });
 
+test("Glow reads category titles and removes discount labels", () => {
+  const store = { brand: "글로우", domain: "glowishere.co.kr", type: "cafe" };
+  const html = `<div class="pname"><a href="/product/detail.html?product_no=88">알로에 배리어 서포트 크림 (최대 10% off)</a></div>
+    <div class="pname"><a href="/product/detail.html?product_no=28">인비저블 리오셀 패드</a></div>
+    <div class="pname"><a href="/product/detail.html?product_no=93">구아바 클렌저 + 클렌징 폼 세트</a></div>`;
+  assert.deepEqual(extractOfficialListings(html, "glowishere", store).map(({ id, name }) => [id, name]), [
+    ["lookup:glowishere:88", "글로우 알로에 배리어 서포트 크림"],
+  ]);
+});
+
+test("The Skin House uses the official thumbnail label and excludes eye patches", () => {
+  const store = { brand: "더스킨하우스", domain: "www.theskinhouse.co.kr", type: "cafe" };
+  const html = `<div><div><a href="/product/수분-부스팅엑소-토너/630/"><img id="eListPrdImage630_1" alt="더스킨하우스 엑소 피디알앤 부스터 토너 130ml"></a></div>
+    <div class="name"><a href="/product/수분-부스팅엑소-토너/630/">상품명 : [수분 부스팅]엑소 피디알앤 부스터 토너 130ml</a></div></div>
+    <div><div><a href="/product/눈가-케어-패치/589/"><img id="eListPrdImage589_1" alt="더스킨하우스 블랙 펄 펩타이드 패치 90g"></a></div></div>`;
+  assert.deepEqual(extractOfficialListings(html, "theskinhouse", store).map(({ id, name, volume }) => [id, name, volume]), [
+    ["lookup:theskinhouse:630", "더스킨하우스 엑소 피디알앤 부스터 토너", "130ml"],
+  ]);
+});
+
 test("a spaced sunscreen name is indexed while BB cream is excluded", () => {
   const html = [
     "틴티드 선 스크린",
