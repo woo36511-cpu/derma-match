@@ -50,6 +50,22 @@ test("JMsolution uses the official product title when the image alt text is gene
   assert.equal(product.officialUrl, "https://jmsolution.com/product/detail.html?product_no=10");
 });
 
+test("Zipiderm reads labeled singles and excludes bundle and body products", () => {
+  const store = { brand: "지피덤", domain: "zipiderm.co.kr", type: "cafe" };
+  const list = `<a href="/product/detail.html?product_no=11"><img alt="EGF 스킨 베리어 인텐시브 크림"></a>
+    <div class="name"><a href="/product/detail.html?product_no=11">상품명 : [1+1]EGF 스킨 베리어 인텐시브 크림 80ml*2</a></div>
+    <a href="/product/detail.html?product_no=31"><img alt="EGF 맥스 베리어 리페어 크림 30ml 제품 이미지"></a>
+    <div class="name"><a href="/product/detail.html?product_no=31">상품명 : EGF 맥스 베리어 리페어 크림 30ml</a></div>`;
+  const sitemap = `<urlset>
+    <url><loc>https://zipiderm.co.kr/product/egf-스킨-베리어-튼살크림-180ml/39/</loc></url>
+    <url><loc>https://zipiderm.co.kr/product/egf-스킨-베리어-폼-클렌징-120ml/20/</loc></url>
+  </urlset>`;
+  assert.deepEqual(extractOfficialListings(list, "zipiderm", store).map(({ id, name, volume }) => [id, name, volume]), [
+    ["lookup:zipiderm:31", "지피덤 EGF 맥스 베리어 리페어 크림", "30ml"],
+  ]);
+  assert.deepEqual(extractOfficialListings(sitemap, "zipiderm", store, true).map(({ id }) => id), ["lookup:zipiderm:20"]);
+});
+
 test("d'Alba distinguishes sunscreen mist and serum lotion from makeup and hand care", () => {
   const html = [
     "워터풀 에센스 선 미스트",

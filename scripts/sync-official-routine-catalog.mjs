@@ -293,6 +293,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     name = name.replace(/\s*\(\d+ml\)$/u, "");
   }
   if (storeKey === "pcalm" && /화장솜/u.test(name)) return null;
+  if (storeKey === "zipiderm" && /튼살/u.test(name)) return null;
   if (storeKey === "lagom") {
     name = name.replace(/^(?:\[(?:이사배 PICK|블프|공식몰 단독)\]\s*)+/iu, "");
     if (name.includes("+") || /더블|트리플|듀오|본품|브러쉬|넥 크림|^미니\s/u.test(name)) return null;
@@ -727,7 +728,7 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
       if (!title) continue;
       rawName = textOf(title);
     }
-    if ((storeKey === "rdrd" || storeKey === "dweather") && !sitemap) {
+    if (["rdrd", "dweather", "zipiderm"].includes(storeKey) && !sitemap) {
       if (!/(?:^|\s)name(?:\s|$)/.test(attr(node.parentNode, "class") ?? "")) continue;
       rawName = textOf(node).replace(/^상품명\s*:\s*/u, "");
     }
