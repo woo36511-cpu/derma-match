@@ -50,6 +50,11 @@ export function buildRoutineAdvice({ currentRoutine, routine, assessment, plan, 
   }
   const pendingSlot = coreSlots.find(slot => currentRoutine.rowsBySlot[slot]?.some(row => !comfortable(row)) && !retained[slot]);
   if (pendingSlot) return { title: `${routineSlotNames[pendingSlot]} 사용감을 먼저 확인해요.`, detail: "지금 쓰는 제품의 반응이 아직 확실하지 않아요. 불편한 시점과 부위를 확인하면 유지할지 대체할지 고르기 쉬워요." };
+  if (observation?.surfaceObservation === "flakes" && chosen.cream) return {
+    slot: "cream",
+    title: "각질이 들뜨는 곳에는 보습감이 높은 크림부터 비교해요.",
+    detail: `${chosen.cream.name}을 각질이 들뜨는 부위에 먼저 써보세요. 편하게 쓰는 다른 제품은 유지해요.`,
+  };
   if (retained.cream || (observation?.moisturizerUse === "comfortable" && !["day", "persistent"].includes(observation.drynessTiming))) {
     return { title: "편하게 쓰는 보습제는 그대로 유지해요.", detail: "지금 관리가 편하면 토너나 세럼을 꼭 더할 필요는 없어요. 필요한 제품만 아래에서 비교할 수 있어요." };
   }

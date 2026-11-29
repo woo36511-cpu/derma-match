@@ -75,7 +75,9 @@ export function ObservationSummary({ profile }) {
 export function applyObservationToCarePlan(plan, profile) {
   const assessment = profile.observationAssessment;
   if (!assessment || plan.blockNewBasics) return plan;
-  if (assessment.currentIrritation) return { ...plan, blockNewBasics: true, pharmacy: null, showFolliculitis: false, title: "현재 자극부터 가라앉히는 방향으로 줄여요.", detail: assessment.recommendationReason };
+  if (assessment.currentIrritation) return { ...plan, blockNewBasics: true, pharmacy: null, showFolliculitis: false, title: assessment.resolvedObservations?.surfaceObservation === "broken"
+    ? "화장품을 바를 수 있는 부위를 확인해요."
+    : "현재 자극부터 가라앉히는 방향으로 줄여요.", detail: assessment.recommendationReason };
   if (profile.surveyVersion === ADAPTIVE_SURVEY_VERSION && plan.answers.concern === "none" && (!assessment.typeComplete || !assessment.canRecommendBasics)) return { ...plan, title: "확인된 특징으로 기본 관리부터 시작해요.", detail: assessment.canRecommendBasics ? "아래 후보는 확인된 특징을 기준으로 골랐어요. 잘 맞는 제품이 있다면 유지하고 필요한 카테고리만 살펴봐요." : "아래 시작할 관리를 먼저 실천해요. 새 기본 제품 선택은 현재 편안함과 유분·당김이 확인되면 이어갈 수 있어요." };
   if (!assessment.canRecommendBasics && plan.answers.concern === "none") return { ...plan, title: "기본 제품을 고르기 전에 피부타입 답변을 보완해요.", detail: "아래 확인하지 못한 점을 보고 평소 경험으로 답해요. 잘 맞는 기존 세안·보습은 유지해요." };
   return plan;
@@ -163,6 +165,7 @@ const secondaryConcernActions = {
 
 export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], slotReviews, recovery, nextAction }) {
   const heading = useScreenHeading("care-result");
+  const openSurface = profile.observationAssessment?.resolvedObservations?.surfaceObservation === "broken";
   const concernFirst = plan.blockNewBasics || (plan.answers.concern !== "none" && !routineHasIrritation);
   const priority = concernFirst ? plan : advice;
   const barrierCareFirst = plan.answers.areaState !== "concerning" && plan.answers.response !== "worse" &&
@@ -227,16 +230,18 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     <section className="rounded-[1.75rem] bg-forest-900 p-5 text-white sm:p-8" aria-labelledby="simple-result-title">
       <p className="text-xs font-semibold tracking-wide text-forest-100">내 피부 관리 결과</p>
       <h1 id="simple-result-title" ref={heading} tabIndex={-1} className="mt-2 scroll-mt-28 text-2xl font-bold tracking-tight focus:outline-none sm:text-3xl">{profile.skinType}</h1>
-      <p className="mt-1 text-xs text-forest-100">답변을 바탕으로 한 관리 안내예요. 질환이나 원인균을 확정한 결과는 아니에요.</p>
+      <p className="mt-1 text-xs text-forest-100">답변을 바탕으로 쓸 수 있는 화장품·약국 제품과 피부과에서 확인할 처방약·시술 선택지를 안내해요.</p>
       {priority && <section className="mt-5 space-y-2 rounded-xl bg-paper p-4 text-ink sm:mt-6 sm:p-5" aria-label="지금 먼저 할 한 가지">
         <p className="care-kicker">오늘 할 한 가지</p>
         <h2 className="text-lg font-bold text-forest-900 sm:text-xl">{priority.title}</h2>
-        {barrierCareFirst && <div className="rounded-lg bg-white p-3 text-sm leading-relaxed">
+        {barrierCareFirst && !openSurface && <div className="rounded-lg bg-white p-3 text-sm leading-relaxed">
           <p><strong>{retainedCream ?? gentleCream?.name ?? "향료 없는 기본 보습 크림"}</strong> · 세안 후 당기는 볼이나 입 주변의 상처 없는 피부에 얇게 발라요.</p>
           {!retainedCream && !gentleCream && <p className="mt-1">이미 편하게 쓰던 크림이 있다면 그 제품을 먼저 사용해요. 새로 고른다면 글리세린이나 세라마이드가 든 무향료 보습 크림을 기본 후보로 보세요.</p>}
           <p className="mt-1">헐거나 진물이 나는 곳과 단단한 덩이는 따로 살펴봐요. 크림을 바를 때 따가움이 생기면 해당 제품 사용을 쉬어요.</p>
         </div>}
         <p className="text-sm leading-relaxed">{priority.detail}</p>
+        {openSurface && priority.detail !== profile.observationAssessment.recommendationReason &&
+          <p className="text-sm leading-relaxed">{profile.observationAssessment.recommendationReason}</p>}
         {firstCareAction && <p className="text-sm text-slate-600">{firstCareAction}</p>}
         {fitNote && <p className="text-sm text-slate-600">{fitNote}</p>}
         <dl className="grid gap-1 border-t border-stone-200 pt-2 text-sm">
@@ -247,6 +252,11 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
           {(plan.pharmacy || plan.separateBreakout?.pharmacy) && <div><dt className="inline font-semibold">트러블용 후보 · </dt><dd className="inline">{(plan.pharmacy ?? plan.separateBreakout.pharmacy).name} — 해당 부위와 주의사항은 아래에서 확인해요.</dd></div>}
           {plan.separateBreakout && !plan.separateBreakout.pharmacy && <div><dt className="inline font-semibold">같이 살펴볼 고민 · </dt><dd className="inline">{plan.separateBreakout.title}</dd></div>}
         </dl>
+        <div className="flex flex-wrap gap-3 text-sm font-semibold">
+          {!routineBlocked && <a href="#basic-product-candidates" className="underline underline-offset-4">기초 화장품 보기</a>}
+          {(plan.answers.concern !== "none" && (plan.concernSummary || plan.pharmacy || plan.cosmetics?.length || plan.showFolliculitis)) &&
+            <a href="#concern-product-options" className="underline underline-offset-4">고민별 제품·치료 선택지 보기</a>}
+        </div>
         {nextAction}
         {tracking && <button type="button" className="care-secondary" onClick={tracking}>이 관리 시작·변화 기록</button>}
       </section>}
@@ -293,8 +303,8 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
       </>}
     </section>}
     {notes}
-    {(!concernFirst || plan.concernSummary || plan.pharmacy || plan.cosmetics?.length || plan.productNote || plan.recheck || plan.showFolliculitis || (plan.answers.shape === "deep" && plan.answers.medicine !== "none")) && <section className="care-panel space-y-3" aria-label="추가 고민 관리">
-      <p className="care-kicker">{concernFirst ? "이 고민에 맞는 관리" : "관리 방향"}</p>
+    {(!concernFirst || plan.concernSummary || plan.pharmacy || plan.cosmetics?.length || plan.productNote || plan.recheck || plan.showFolliculitis || (plan.answers.shape === "deep" && plan.answers.medicine !== "none")) && <section id="concern-product-options" className="care-panel scroll-mt-24 space-y-3" aria-label="추가 고민 관리">
+      <p className="care-kicker">{concernFirst ? "고민별 제품·치료 선택지" : "관리 방향"}</p>
       {plan.concernSummary && <p className="text-sm font-semibold text-emerald-800">먼저 관리할 고민: {plan.concernSummary.primary.label}{plan.concernSummary.primary.area && ` · ${plan.concernSummary.primary.area}`}</p>}
       {!concernFirst && <><h2 className="text-lg font-bold">{plan.title}</h2><p>{plan.detail}</p></>}
       <ConcernProductOptions plan={plan} />
@@ -322,7 +332,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
       <p className="font-semibold">{plan.separateBreakout.title}</p><p className="text-sm">{plan.separateBreakout.detail}</p>
       {!plan.concernSummary?.secondary.some(item => item.shape === plan.separateBreakout.shape) && <ConcernProductOptions plan={plan.separateBreakout} />}
     </section>}
-    {showNextAction && plan.answers.areaState !== "concerning" && <section className="care-panel space-y-3" aria-label="지금 할 수 있는 기본 관리">
+    {!openSurface && showNextAction && plan.answers.areaState !== "concerning" && <section className="care-panel space-y-3" aria-label="지금 할 수 있는 기본 관리">
       <h2 className="font-bold text-forest-900">지금 바로 할 관리</h2>
       {hasDeepLump && <div className="space-y-2 text-sm">
         <p><strong>세안 후 주변이 당기면</strong> 향료가 없는 보습 크림을 상처 없는 주변 피부에 얇게 발라요. 평소 편하게 쓰던 크림이 있으면 그걸 사용해요.</p>
@@ -428,7 +438,9 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   for (const slot of requestedSlots ?? []) {
     if (slot !== "serum" || !serumStatus.hasIrritation) preferences.suppressedSlots.delete(slot);
   }
-  if (!currentRoutine.rowsBySlot.cream?.length) preferences.suppressedSlots.delete("cream");
+  if (!currentRoutine.rowsBySlot.cream?.length || (allowNewBasics && observedSkin?.surfaceObservation === "flakes")) {
+    preferences.suppressedSlots.delete("cream");
+  }
   if (makeupCleansing?.skipNewCleanser) preferences.suppressedSlots.add("cleanser");
   const serumToKeep = effectiveSerumPreference !== "compare" ? getCurrentRoutineProduct(serumStatus.keep[0]) : null;
   const supportTonerForSerum = allowNewBasics && observedSkin?.drynessTiming !== "persistent" &&

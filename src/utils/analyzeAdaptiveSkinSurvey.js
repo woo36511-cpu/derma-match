@@ -48,7 +48,9 @@ export function analyzeAdaptiveSkinSurvey(answers = {}) {
   if (adaptiveValue(answers, "observedOil") === "cheek_oil") evidence.push("볼의 유분이 이마·코보다 두드러짐");
   const context = adaptiveValue(answers, "drynessContext");
   if (needsAdaptiveContext(resolveAdaptiveBase(answers)) && context !== "unknown") evidence.push(context === "area" ? "서로 다른 부위의 응답을 나눠 확인함" : context === "days" ? "서로 다른 날의 응답을 현재 상태와 나눠 확인함" : "보습 전후·현재 느낌을 다시 확인함");
-  const careActions = currentIrritation
+  const careActions = resolved.surfaceObservation === "broken"
+    ? [profile.observationAssessment.recommendationReason]
+    : currentIrritation
     ? ["따갑게 만든 새 제품은 쉬고, 편안했던 세안·보습으로 줄여요.", "헐거나 진물이 나거나 자극이 계속되면 상태 확인이 필요해요."]
     : [resolved.moisturizerUse === "comfortable" ? "현재 보습제가 편안하다면 유지해요. 토너·세럼을 반드시 추가할 필요는 없어요." : resolved.moisturizerUse === "none" ? "기본 제품이 없다면 세안제·보습제부터 살펴보고, 새 제품은 한 가지씩 추가해요." : "이미 편안하게 쓰던 기본 제품은 유지하고, 불편한 부위만 조절해요.",
       resolved.washResponse === "tight" ? "세안 직후 당긴다면 뜨거운 물·문지르기·잦은 세안을 줄이고 세안 후 보습을 이어가요." : "미지근한 물로 부드럽게 씻고, 확인하려고 보습을 끊거나 세안을 늘리지 않아요."];

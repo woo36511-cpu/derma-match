@@ -277,6 +277,9 @@ export function useSkinCoach() {
   const requestedSlots = activeJourneyId && activeJourneyId === (savedSurvey?.journeyId || savedSurvey?.id)
     ? readRoutineSurveyContext(savedSurvey.surveyAnswers?.routineIntake)?.requestedSlots : undefined;
   for (const slot of requestedSlots ?? []) feedbackRecommendationContext.suppressedSlots.delete(slot);
+  if (feedbackRecommendationContext.observedSkin?.surfaceObservation === "flakes") {
+    feedbackRecommendationContext.suppressedSlots.delete("cream");
+  }
   const nextRoutine = applyRoutineSafety(observationFeedbackHold ? { products: {} } : applyRequestedRoutine(
     buildDynamicRoutine(nextLevel, feedbackRecommendationContext), requestedSlots, feedbackRecommendationContext), feedbackSafety);
   const quickSafety = getRoutineSafety(symptomCheck.assessment);

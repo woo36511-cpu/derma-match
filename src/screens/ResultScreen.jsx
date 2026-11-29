@@ -1,3 +1,4 @@
+import { openSkinCosmeticGuidance } from "../utils/analyzeObservationSurvey";
 import { RoutinePlan } from "../components/RoutinePlan";
 import { RoutineRecheckNotice } from "../components/RoutineRecheckNotice";
 import { SectionTitle } from "../components/SectionTitle";
@@ -177,11 +178,17 @@ export function SavedRecheckResult({ record, retained, slotReviews, onRegister, 
   const removedProducts = (record.productUsagePlan ?? []).filter(item =>
     record.routine[item.category] === item.productId && !productsByCategory[item.category] && item.productNameSnapshot);
   const hasSavedProducts = Object.values(productsByCategory).some(Boolean) || removedProducts.length > 0;
+  const openSkinAdvice = record.observationAssessment?.resolvedObservations?.surfaceObservation === "broken"
+    ? openSkinCosmeticGuidance : null;
   const level = value => Number.isFinite(value) ? `${value}단계` : "판단 보류";
   return <section className="mx-auto max-w-3xl space-y-5">
     <SectionTitle title="최근 재검사 결과" desc="재검사 때 저장한 피부 변화와 제품 후보를 다시 확인해요." />
     <p className="care-panel">수분감 {level(record.previousState?.hydrationLevel)} → {level(record.nextState.hydrationLevel)}</p>
     <SymptomCareSummary assessment={record.symptomAssessment} />
+    {openSkinAdvice && <section className="care-panel space-y-2" aria-label="화장품 사용 안내">
+      <h2 className="font-bold">화장품 사용 안내</h2>
+      <p>{openSkinAdvice}</p>
+    </section>}
     {record.changeReasons?.length > 0 && <DetailDisclosure title="루틴을 조정한 이유">
       <ul className="list-disc space-y-2 pl-5">{record.changeReasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>
     </DetailDisclosure>}

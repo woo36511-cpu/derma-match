@@ -42,7 +42,9 @@ export function getRankedProductCandidates(category, level, userContext = {}) {
   if (!Number.isFinite(level) || userContext.irritated?.length || userContext.suppressedSlots?.has(category)) return [];
   let allowedCategories = [category];
   const contextualFit = getRoutineFitSignals(category, userContext);
-  const candidateLevel = category === "cleanser" ? getCleanserTargetLevel(level, userContext, contextualFit) : level;
+  const dryFlakes = category === "cream" && userContext.observedSkin?.surfaceObservation === "flakes";
+  const candidateLevel = category === "cleanser" ? getCleanserTargetLevel(level, userContext, contextualFit)
+    : dryFlakes && !contextualFit?.heavy && userContext.observedSkin.observedOil !== "whole" ? Math.min(level, 4) : level;
 
   // 클렌저는 한 종류로 고정하지 않고
   // 현재 단계에 맞는 여러 세안제 중에서 비교
@@ -67,6 +69,10 @@ export function getRankedProductCandidates(category, level, userContext = {}) {
       product.careProfile.hydrationSupport > 0 && product.careProfile.soothingSupport > 0 &&
       product.careProfile.lightweightFit >= 7,
     );
+  }
+  if (dryFlakes) {
+    categoryProducts = categoryProducts.filter(product => product.beginnerFriendly &&
+      !hasExfoliatingActive(product) && !isSpecializedTreatmentProduct(product));
   }
   if (userContext.isSensitive) categoryProducts = categoryProducts.filter(product => product.sensitivitySafe);
   if (contextualFit?.heavy) {
@@ -156,11 +162,12 @@ export function getRankedProductCandidates(category, level, userContext = {}) {
     }
   }
 
-  return sortProductsForRecommendation(
+  const ranked = sortProductsForRecommendation(
     candidateProducts,
     level,
     { ...userContext, slot: category },
   );
+  return dryFlakes ? ranked.sort((a, b) => b.careProfile.hydrationSupport - a.careProfile.hydrationSupport) : ranked;
 }
 
 export function pickBestProductByCategory(category, level, userContext = {}) {

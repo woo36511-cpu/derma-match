@@ -8,8 +8,8 @@ import { RoutineProductLookup } from "./RoutineProductLookup";
 import { DetailDisclosure } from "./DetailDisclosure";
 
 const quickBrowseItems = [
+  { id: "medicines", title: "피부 고민별 약품 안내", detail: "여드름·좁쌀·모낭염처럼 보이는 돌기에 쓰이는 제품을 살펴봐요.", icon: "M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z" },
   { id: "products", title: "피부타입별 화장품", detail: "피부타입에 맞는 기초 제품 4종을 봐요.", icon: "M12 3c-2.4 4-6 7.4-6 11a6 6 0 0 0 12 0c0-3.6-3.6-7-6-11Z" },
-  { id: "medicines", title: "피부 고민별 약품 안내", detail: "여드름·모낭염 등에 쓰이는 약을 봐요.", icon: "M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z" },
   { id: "lookup", title: "지금 쓰는 화장품 찾기", detail: "쓰는 제품을 담아 그대로 쓸지 점검해요.", icon: "M16 16l4 4m-2-8a6 6 0 1 1-12 0 6 6 0 0 1 12 0Z" },
 ];
 

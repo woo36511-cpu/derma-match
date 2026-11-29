@@ -114,7 +114,7 @@ export function StartScreen({
               내 피부에 맞는 제품 찾기
             </h1>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-700 sm:text-base">
-              지금 쓰는 화장품과 피부 상태를 보고, 그대로 쓸 제품과 오늘 먼저 할 관리를 알려드려요.
+              여드름, 좁쌀, 블랙헤드, 모낭염처럼 보이는 돌기부터 자국과 흉터까지. 지금 피부 고민에 맞는 제품과 관리 선택지를 확인해요.
             </p>
             <div className="mt-6 flex flex-wrap gap-2.5">
               <button type="button" onClick={() => {

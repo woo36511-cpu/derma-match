@@ -1,5 +1,7 @@
 import { OBSERVATION_SURVEY_VERSION, OBSERVATION_MEASUREMENT_VERSION, observationValue, needsDrynessClarification } from "../data/observationSurvey";
 
+export const openSkinCosmeticGuidance = "헐거나 진물이 나는 부위에는 일반 화장품을 직접 바르지 않아요. 상처가 없는 피부에는 따갑지 않았던 기존 보습제를 사용할 수 있어요.";
+
 // These are ordinal recommendation signals, not measured sebum/water or validated diagnostics.
 export function analyzeObservationSurvey(answers = {}) {
   const value = id => observationValue(answers, id);
@@ -46,8 +48,11 @@ export function analyzeObservationSurvey(answers = {}) {
   if (unresolved) uncertainties.push("보습 후 당김 답변이 달라 피부 성향을 정하지 않았어요.");
   if (recentChange) uncertainties.push("최근 변했거나 일정하지 않은 상태라 평소 피부타입으로 확정하지 않아요.");
   if (sensitivity === null) uncertainties.push("반복 자극 성향은 확인되지 않아 기본 후보는 자극을 적게 고려한 제품으로 좁혀요.");
-  const recommendationReason = !canRecommendBasics
+  const recommendationReason = surface === "broken"
+    ? openSkinCosmeticGuidance
+    : !canRecommendBasics
     ? currentIrritation ? "지금은 새 제품을 더하기보다 따가웠던 새 제품을 쉬고 편안했던 세안·보습으로 줄여요. 헐거나 진물이 나거나 자극이 계속되면 상태 확인이 필요해요." : "확인되지 않은 답을 중성으로 바꾸지 않았어요. 평소 관찰한 뒤 피부타입 답변을 보완하면 기본 제품 후보를 보여드려요. 기다리는 동안 잘 맞는 세안·보습은 유지해요."
+    : surface === "flakes" ? "각질이 들뜨는 부위에 보습감이 높은 크림을 먼저 비교해요."
     : oiliness >= 5 && dryness >= 6 ? "유분과 지속되는 당김을 함께 고려해 가벼운 보습을 우선해요. 유분이 보인다고 보습을 빼지는 않아요."
     : oiliness >= 5 ? "유분이 보이는 부위를 고려해 가벼운 제형을 우선해요."
     : dryness >= 6 ? "지속되는 당김을 고려해 보습을 유지하는 제형을 우선해요." : "심한 당김이나 전반적인 유분 응답이 없어 무난한 보습감을 기준으로 후보를 골라요.";

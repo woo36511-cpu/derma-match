@@ -822,3 +822,49 @@ test("the survey saves selected recommendation categories and restores a sunscre
   expect(cream.getByText("사용 중 · 유지")).toBeVisible();
   expect(screen.getByRole("article", { name: /히알루-시카 워터핏 선 세럼/ })).toBeVisible();
 });
+
+test("dry flakes recommend a cream comparison while open skin holds new products", () => {
+  const { unmount } = render(<App />);
+  baseSurvey({ surfaceObservation: "flakes" }, { use: "no" });
+  extraCare({ concern: "none" });
+  const priority = screen.getByRole("region", { name: "지금 먼저 할 한 가지" });
+  expect(priority).toHaveTextContent("보습감이 높은 크림부터 비교해요");
+  const cream = records()[0].routine.cream;
+  expect(products.find(product => product.id === cream)?.careProfile.hydrationSupport).toBeGreaterThanOrEqual(7);
+
+  unmount();
+  localStorage.clear();
+  window.history.replaceState({}, "", "/");
+  render(<App />);
+  baseSurvey({ surfaceObservation: "broken" }, { use: "no" });
+  extraCare({ concern: "none" });
+  expect(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+    .toHaveTextContent("헐거나 진물이 나는 부위에는 일반 화장품을 직접 바르지 않아요");
+  expect(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+    .not.toHaveTextContent("거즈");
+  expect(screen.getByRole("region", { name: "기초 루틴 보류" })).not.toHaveTextContent("새 추천");
+  expect(Object.values(records()[0].routine).some(Boolean)).toBe(false);
+});
+
+test("open skin recheck keeps cosmetic guidance in history", () => {
+  render(<App />);
+  baseSurvey();
+  extraCare({ concern: "none" });
+  startFollowUp();
+  const values = {
+    skinChange: "steady", observedOil: "tzone", drynessArea: "none", moisturizerUse: "comfortable",
+    washResponse: "comfortable", reactionPattern: "none", surfaceObservation: "broken",
+  };
+  const answers = Object.fromEntries([...observationQuestions, ...adaptiveSupportQuestions].map(question => [
+    question.id, question.options.find(option => option.value === values[question.id])?.label,
+  ]));
+  for (const question of getObservationQuestions(answers)) {
+    const group = screen.getByRole("group", { name: question.question });
+    fireEvent.click(within(group).getByRole("button", { name: answers[question.id], exact: true }));
+  }
+  click("변화 저장하고 다음 추천 보기");
+  expect(screen.getByText(/헐거나 진물이 나는 부위에는 일반 화장품을 직접 바르지 않아요/)).toBeVisible();
+  click("처음부터 다시");
+  click("최근 결과 다시 보기");
+  expect(screen.getByRole("region", { name: "화장품 사용 안내" })).toHaveTextContent("상처가 없는 피부에는 따갑지 않았던 기존 보습제");
+});
