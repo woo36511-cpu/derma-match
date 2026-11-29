@@ -11,6 +11,9 @@ const [report, catalog, existing] = await Promise.all([read(reportPath), read(ca
   })]);
 if (report.scope !== "ingredient_signals_pending_product_fit_review") throw new Error("Unrecognized formula report");
 const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
+// The Korean 100 mL product page shows squalane on the bottle, but its ingredient table omits it.
+// Hold this SKU until the brand confirms the full formula. The search listing can stay available.
+excluded.add("lookup:mediheal:1855");
 const formulas = {};
 for (const product of catalog.products) {
   const review = report.products?.[product.id];
