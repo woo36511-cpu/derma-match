@@ -9,7 +9,7 @@ test("first question distinguishes sunscreen-only use from using no products", (
   expect(screen.getByRole("searchbox", { name: "브랜드나 제품명" })).toBeInTheDocument();
   expect(screen.queryByLabelText(/지금 쓰는 세럼은 어때요/)).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "피부 상태 질문으로" }));
-  expect(onNext).toHaveBeenCalledWith("yes", "", undefined, "sunscreen_only");
+  expect(onNext).toHaveBeenCalledWith("yes", "", undefined, "sunscreen_only", []);
 });
 
 test("sunscreen-only answers exclude previously saved leave-on basics from survey context", () => {
