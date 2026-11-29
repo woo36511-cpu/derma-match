@@ -35,6 +35,7 @@ export function buildSimpleSkinRecord(surveyAnswers, profile, routine, plan, pre
     },
     recommendationAssessment: routine.isHistorical ? previous?.recommendationAssessment ?? { ruleVersion: "historical_unversioned", clinicalEfficacyValidated: false } : { ruleVersion: RECOMMENDATION_RULE_VERSION, selectionEvidence: routine.selectionEvidence ?? null, clinicalEfficacyValidated: false },
     routine: Object.fromEntries(Object.entries(routine.products).map(([key, product]) => [key, product?.id ?? null])),
+    ...(previous?.startedProducts && { startedProducts: previous.startedProducts }),
     productUsagePlan: buildProductUsagePlan(routine.products, profile.skinType, savedAt),
   };
 }

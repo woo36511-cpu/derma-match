@@ -3,7 +3,7 @@ import { getRoutineLookupProduct } from "../utils/routineLookup";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { getCurrentRoutineProduct, getExactCatalogProduct } from "../utils/currentRoutineReview";
 import { avoidPersonalProduct } from "../utils/personalProductFeedback";
-import { ProductCard } from "./ProductCard";
+import { ProductCard, ProductUsageStart } from "./ProductCard";
 
 const slots = Object.entries(requestedRoutineSlots);
 const actions = {
@@ -90,7 +90,7 @@ export function getRoutineSlotReviews(entries = [], feedback, answers = {}) {
   return reviews;
 }
 
-export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, requested, declaredSunscreen, blocked, onRegister, userContext, renderAfterProduct }) {
+export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, requested, declaredSunscreen, blocked, onRegister, userContext, renderAfterProduct, usageStart }) {
   const suspects = Object.values(slotReviews).flatMap(review => review.items).filter(item => item.priority > 0);
   const highestPriority = Math.max(0, ...suspects.map(item => item.priority));
   const leading = suspects.filter(item => item.priority === highestPriority);
@@ -131,6 +131,7 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
             <ProductCard categoryKey={slot} product={candidate} userContext={slot !== "sunscreen" && userContext ? { ...userContext, slot } : undefined} />
             {candidate.ingredientDisclosure && <a className="text-sm underline" href={candidate.ingredientDisclosure}
               target="_blank" rel="noreferrer">국내 판매처 전성분 고시 보기</a>}
+            {!blocked && <ProductUsageStart product={candidate} category={slot} usageStart={usageStart} />}
             {renderAfterProduct?.(slot, candidate)}
           </section>}
           {!candidate && (blocked || review || !current.length) && <>

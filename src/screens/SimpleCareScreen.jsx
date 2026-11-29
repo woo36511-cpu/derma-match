@@ -162,7 +162,7 @@ const secondaryConcernActions = {
   raised_scar: "만지거나 문지르지 말고, 주변 피부가 건조하면 편하게 쓰던 보습 크림을 바르고 아침에는 자외선 차단제를 써요.",
 };
 
-export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], slotReviews, recovery, nextAction, cosmeticSuggestion, cosmeticSection }) {
+export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], slotReviews, recovery, nextAction, cosmeticSuggestion, cosmeticSection, usageStart }) {
   const heading = useScreenHeading("care-result");
   const openSurface = profile.observationAssessment?.resolvedObservations?.surfaceObservation === "broken";
   const concernFirst = plan.blockNewBasics || (plan.answers.concern !== "none" && !routineHasIrritation);
@@ -262,7 +262,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
       <h2 className="text-xl font-bold text-forest-900 sm:text-2xl">아침·저녁 추천 루틴</h2>
       <RoutinePlan products={routine.products} requested={recommendationContext.requestedSlots}
         retained={retainedCards} slotReviews={slotReviews} declaredSunscreen={recommendationContext.declaredSunscreen} blocked={routineBlocked}
-        onRegister={onReviewRoutine} renderAfterProduct={compareHydration}
+        onRegister={onReviewRoutine} usageStart={usageStart} renderAfterProduct={compareHydration}
         userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
       {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
         context={recommendationContext} renderedComparison={compareHydration} />}
@@ -581,6 +581,13 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     setRecord(next); setShowResult(true);
     try { onSave(next); setSaveError(false); } catch { setSaveError(true); }
   };
+  const startProduct = (category, product) => {
+    if (!record?.id || record.startedProducts?.some(item => item.productId === product.id)) return;
+    const updated = { ...record, startedProducts: [...(record.startedProducts ?? []),
+      { category, productId: product.id, startedAt: new Date().toISOString() }] };
+    try { onSave(updated); setRecord(updated); setSaveError(false); } catch { setSaveError(true); }
+  };
+  const usageStart = record?.id && !saveError ? { products: record.startedProducts ?? [], onStart: startProduct } : undefined;
   if (showResult && plan.complete) {
     const canTrackThisResult = !saveError && observation?.surveyId && observation.surveyId === record?.id;
     const offers = canTrackThisResult ? observation.offers : [];
@@ -651,9 +658,9 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       }
     }
     const suggestedGoal = allowNewBasics ? getSuggestedCosmeticGoal(plan, assessment) : undefined;
-    const cosmeticSection = allowNewBasics && <CosmeticAddOnSection context={cosmeticContext} initialAnswers={cosmeticAnswers} onApply={save} suggestedGoal={suggestedGoal} />;
+    const cosmeticSection = allowNewBasics && <CosmeticAddOnSection context={cosmeticContext} initialAnswers={cosmeticAnswers} onApply={save} suggestedGoal={suggestedGoal} usageStart={usageStart} />;
     return <div className="space-y-6">
-      <SimpleCareResult cosmeticSection={cosmeticSection} cosmeticSuggestion={suggestedGoal} nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
+      <SimpleCareResult usageStart={usageStart} cosmeticSection={cosmeticSection} cosmeticSuggestion={suggestedGoal} nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
     {(profile.surveyVersion !== ADAPTIVE_SURVEY_VERSION || displayRoutine.isHistorical) && onRestart && <button onClick={onRestart} className="rounded-xl border px-4 py-3">새 기준으로 다시 확인</button>}
     {allowNewBasics ? <RoutineRecheckNotice onRecheck={saveError ? undefined : onRecheck} />
       : !saveError && onRecheck && <button type="button" className="care-secondary" onClick={onRecheck}>현재 피부 상태 재검사</button>}

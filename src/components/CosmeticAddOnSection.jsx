@@ -1,3 +1,4 @@
+import { ProductUsageStart } from "./ProductCard";
 import { ProductPhoto } from "./ProductPhoto";
 import { useState } from "react";
 import { getCosmeticQuestions, cleanCosmeticAnswers } from "../data/cosmeticAddOns";
@@ -13,7 +14,7 @@ const suggestions = {
   support: ["보습 후에도 당김이 남는다고 답했어요", "보습 보완 제품 확인"],
 };
 
-export function CosmeticAddOnResult({ plan }) {
+export function CosmeticAddOnResult({ plan, usageStart }) {
   const purchase = getProductPurchaseLink(plan.product);
   return <div className="space-y-4" aria-label="추가 화장품 추천 결과">
     <div><h3 className="font-bold">{plan.title}</h3><p className="mt-1 text-sm text-slate-700">{plan.detail}</p></div>
@@ -24,6 +25,7 @@ export function CosmeticAddOnResult({ plan }) {
       <p className="text-sm">{plan.fit}</p>
       {plan.priceReference && <p className="text-sm font-semibold text-emerald-800"><a href={plan.priceReference.url} target="_blank" rel="noreferrer" className="underline">공식 기준가 {plan.priceReference.amount.toLocaleString("ko-KR")}원</a> <span className="text-xs font-normal text-slate-600">· {plan.priceReference.checkedAt} 확인</span></p>}
       {plan.status === "candidate" && purchase?.url && <a href={purchase.url} target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-emerald-800 underline">{purchase.label}</a>}
+      {plan.status === "candidate" && <ProductUsageStart product={plan.product} category={plan.product.category} usageStart={usageStart} />}
       {plan.suppressPharmacy && <p className="rounded-xl bg-amber-50 p-3 text-sm">이번 결과에서는 각질 관리 화장품 후보를 선택했어요. 약품 후보 표시는 보류하며, 약과 이 제품을 함께 새로 시작하지 않아요.</p>}
       <DetailDisclosure title="추천 이유·사용 순서·주의사항">
         <div className="space-y-3"><p>{plan.placement}</p><p>{plan.product.description}</p><ul className="list-disc space-y-1 pl-5">{(plan.product.usage?.howToUse ?? []).map(text => <li key={text}>{text}</li>)}</ul><ul className="list-disc space-y-1 pl-5">{(plan.product.caution ?? []).map(text => <li key={text}>{text}</li>)}</ul><p>같은 목적의 기능성 제품은 한 가지만 먼저 확인해요. 낮에는 잘 맞는 자외선 차단제를 사용하고, 새 자극이 생기면 새로 추가한 제품을 중단해요.</p><p>답변한 성분군과 확인된 제품 정보로 조합을 점검했어요. 현재 제품의 전체 처방이나 알레르기를 모두 확인한 것은 아니므로 무자극·안전성을 보장하지 않아요.</p>{plan.source && <a href={plan.source} target="_blank" rel="noreferrer" className="inline-block underline">브랜드 공식 제품 정보</a>}</div>
@@ -32,7 +34,7 @@ export function CosmeticAddOnResult({ plan }) {
   </div>;
 }
 
-export function CosmeticAddOnSection({ context, initialAnswers, onApply, onUseCandidate, suggestedGoal }) {
+export function CosmeticAddOnSection({ context, initialAnswers, onApply, onUseCandidate, suggestedGoal, usageStart }) {
   const [editing, setEditing] = useState(false);
   const [draft, setDraft] = useState(() => initialAnswers ?? {});
   const [index, setIndex] = useState(0);
@@ -60,7 +62,7 @@ export function CosmeticAddOnSection({ context, initialAnswers, onApply, onUseCa
         setDraft({ goal: suggestedGoal }); setIndex(1); setEditing(true);
       }}>{suggestion[1]}</button>
     </div>}
-    {!editing && plan?.complete && <CosmeticAddOnResult plan={plan} />}
+    {!editing && plan?.complete && <CosmeticAddOnResult plan={plan} usageStart={usageStart} />}
     {!editing && plan?.status === "candidate" && onUseCandidate &&
       <button type="button" className="care-secondary" onClick={() => onUseCandidate(plan.product)}>이 세럼으로 다음 사용 시작</button>}
     {!editing ? <div className="flex flex-wrap gap-3"><button className="rounded-xl bg-emerald-900 px-4 py-3 text-sm font-semibold text-white" onClick={() => { setDraft(initialAnswers ?? {}); setIndex(0); setEditing(true); }}>{initialAnswers ? "추가 추천 답변 바꾸기" : "추가 화장품 후보 찾아보기"}</button>{initialAnswers && <button className="rounded-xl border border-slate-300 px-4 py-3 text-sm" onClick={() => { onApply(null); setDraft({}); }}>추가 선택 지우기</button>}</div> : <div className="space-y-4">

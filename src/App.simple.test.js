@@ -868,3 +868,18 @@ test("open skin recheck keeps cosmetic guidance in history", () => {
   click("최근 결과 다시 보기");
   expect(screen.getByRole("region", { name: "화장품 사용 안내" })).toHaveTextContent("상처가 없는 피부에는 따갑지 않았던 기존 보습제");
 });
+
+test("a recommended cream can be started once and carries its start date into recheck", () => {
+  render(<App />);
+  baseSurvey({}, { use: "no" });
+  extraCare({ concern: "none" });
+  const cream = within(screen.getByRole("region", { name: "크림 단계" }));
+  fireEvent.click(cream.getByRole("button", { name: "이 제품 사용 시작" }));
+  expect(cream.getByRole("button", { name: "사용 시작 기록됨" })).toBeDisabled();
+  const [entry] = records()[0].startedProducts;
+  expect(entry).toMatchObject({ category: "cream", productId: records()[0].routine.cream });
+  expect(Number.isNaN(Date.parse(entry.startedAt))).toBe(false);
+  startFollowUp(() => {
+    expect(screen.getByText(/사용 시작 ·/)).toBeVisible();
+  });
+});

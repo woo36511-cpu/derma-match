@@ -58,7 +58,7 @@ export function FeedbackScreen({
             </p>
 
             <div className="space-y-5">
-              {feedbackTargetProducts.map(({ category, product }) => {
+              {feedbackTargetProducts.map(({ category, product, startedAt }) => {
                 const current = productUsageFeedback[product.id]?.status;
 
                 const options = [
@@ -86,6 +86,7 @@ export function FeedbackScreen({
                       {getCategoryLabel(category)} · {product.name}
                     </p>
 
+                    {startedAt && <p className="text-sm text-slate-600">사용 시작 · {new Intl.DateTimeFormat("ko-KR", { dateStyle: "medium", timeZone: "Asia/Seoul" }).format(new Date(startedAt))}</p>}
                     <div className="flex flex-wrap gap-2 mt-3">
                       {options.map((option) => (
                         <button

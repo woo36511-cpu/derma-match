@@ -34,6 +34,7 @@ export default function App() {
   const supportDialog = useRef(null);
   const routineReviewReturn = useRef(null);
   const procedureReturn = useRef("start");
+  const procedureTopic = useRef("");
   const openSupport = () => supportDialog.current?.showModal();
   const {
     skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, completeRoutineIntake, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
@@ -153,6 +154,11 @@ export default function App() {
   const routineSlotReviews = () => getRoutineSlotReviews(currentRoutine.entries, personalProductFeedback);
   const openProcedureGuide = () => {
     procedureReturn.current = step;
+    const recheck = step === "savedRecheck" || step === "result" ? latestSavedRecheck : null;
+    const remaining = recheck?.concernTracking?.entries?.find(entry =>
+      ["same", "more"].includes(entry.value) &&
+      ["dark_mark", "red_mark", "indented_scar", "raised_scar", "closed", "blackhead"].includes(entry.shape));
+    procedureTopic.current = ["closed", "blackhead"].includes(remaining?.shape) ? "extraction" : remaining?.shape ?? "";
     setStep("procedureGuide");
   };
   return (
@@ -166,7 +172,7 @@ export default function App() {
           onRecordConcern={symptomCheck.returningToConcernCheck ? concernCheck.resume : concernCheck.canStart ? concernCheck.start : undefined} />}
         {step === "concernCheck" && <ConcernCheckScreen check={concernCheck} onHome={() => setStep("start")} onDetailedFeedback={startSavedFeedback} />}
         {step === "moisturizerObservation" && <MoisturizerObservationScreen key={JSON.stringify([account.user?.id, moisturizerObservation.record?.id, moisturizerObservation.offer?.kind])} observation={moisturizerObservation} routineReview={routineReview} onRecommend={startSimpleSkinCare} onHome={() => setStep("start")} />}
-        {step === "procedureGuide" && <ProcedureGuide onBack={() => setStep(procedureReturn.current)} onStart={startSimpleSkinCare} />}
+        {step === "procedureGuide" && <ProcedureGuide initialTopic={procedureTopic.current} onBack={() => setStep(procedureReturn.current)} onStart={startSimpleSkinCare} />}
         {step === "start" && (
           <StartScreen
             basicTrial={basicTrial}

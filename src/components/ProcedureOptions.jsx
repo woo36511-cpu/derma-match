@@ -4,7 +4,7 @@ import { getProcedureTopics, indentedOptions, procedureTopics } from "../utils/p
 const appearanceTopics = ["indented_scar", "raised_scar", "red_mark", "dark_mark", "pores", "expression", "vessels", "extraction"]
   .filter(key => Object.hasOwn(procedureTopics, key));
 
-export function ProcedureGuide({ onBack, onStart }) {
+export function ProcedureGuide({ onBack, onStart, initialTopic }) {
   const [readiness, setReadiness] = useState("");
   return <div className="mx-auto max-w-2xl space-y-5">
     <h1 className="text-2xl font-bold text-forest-900">피부과 시술 선택지</h1>
@@ -18,16 +18,16 @@ export function ProcedureGuide({ onBack, onStart }) {
         <input type="radio" name="procedure-readiness" checked={readiness === value} onChange={() => setReadiness(value)} />{label}
       </label>)}
     </fieldset>
-    {readiness === "ready" && <ProcedureOptions allowedTopics={appearanceTopics} initiallyOpen />}
+    {readiness === "ready" && <ProcedureOptions allowedTopics={appearanceTopics} initialTopic={initialTopic} initiallyOpen />}
     {readiness === "first" && <button type="button" className="care-secondary" onClick={onStart}>피부에 맞는 제품 찾기</button>}
     <button type="button" className="care-secondary" onClick={onBack}>돌아가기</button>
   </div>;
 }
 
-export function ProcedureOptions({ plan, profile, allowedTopics, initiallyOpen = false }) {
+export function ProcedureOptions({ plan, profile, allowedTopics, initialTopic = "", initiallyOpen = false }) {
   const id = useId();
   const [opened, setOpened] = useState(initiallyOpen);
-  const [topicChoice, setTopicChoice] = useState("");
+  const [topicChoice, setTopicChoice] = useState(initialTopic);
   const [scarType, setScarType] = useState("");
   const topics = allowedTopics ?? getProcedureTopics(plan, profile);
   if (!topics.length) return null;

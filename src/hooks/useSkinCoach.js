@@ -114,23 +114,20 @@ export function useSkinCoach() {
       : null);
 
   const feedbackTargetProducts = useMemo(() => {
-    const routine = feedbackTargetRecord?.routine;
-
-    if (!routine) return [];
-
-    return Object.entries(routine)
-      .map(([category, productId]) => {
-        const product = getProductById(productId);
-
-        if (!product) return null;
-
-        return {
-          category,
-          product,
-        };
-      })
-      .filter(Boolean);
-  }, [feedbackTargetRecord]);
+    const starts = feedbackJourneyRecords.flatMap(record => record.startedProducts ?? []);
+    const evaluated = new Map(feedbackJourneyRecords.filter(record => record.id !== feedbackDraft?.savedRecordId)
+      .flatMap(record => (record.actualProductUsage ?? []).map(item => [item.productId, record.savedAt])));
+    const targets = new Map();
+    for (const { category, productId, startedAt } of starts) {
+      const product = getProductById(productId);
+      if (product && (!evaluated.has(productId) || startedAt > evaluated.get(productId))) targets.set(productId, { category, product, startedAt });
+    }
+    for (const [category, productId] of Object.entries(feedbackTargetRecord?.routine ?? {})) {
+      const product = getProductById(productId);
+      if (product && !targets.has(productId)) targets.set(productId, { category, product });
+    }
+    return [...targets.values()];
+  }, [feedbackTargetRecord, feedbackJourneyRecords, feedbackDraft?.savedRecordId]);
 
   const isProductUsageComplete =
     feedbackTargetProducts.length === 0 ||

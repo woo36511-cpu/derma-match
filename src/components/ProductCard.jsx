@@ -32,6 +32,15 @@ function ProductUsage({ usage, usageAmount, recommendedAmount }) {
   </DetailDisclosure>;
 }
 
+export function ProductUsageStart({ product, category, usageStart }) {
+  if (!usageStart) return null;
+  const started = usageStart.products.some(item => item.productId === product.id);
+  return <button type="button" className="care-secondary text-sm" disabled={started}
+    onClick={() => usageStart.onStart(category, product)}>
+    {started ? "사용 시작 기록됨" : "이 제품 사용 시작"}
+  </button>;
+}
+
 export function ProductCard({ product, categoryKey, userContext, step = 0, optional = false }) {
   if (!product) return null;
 
