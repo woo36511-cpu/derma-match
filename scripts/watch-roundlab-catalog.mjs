@@ -64,7 +64,7 @@ export function readOfficialFormula(html, product, productIdentity = identity) {
       !product.volume || volume.replace(/\s/gu, "").toLowerCase() !== product.volume.toLowerCase()) return null;
   if (!ingredients || /주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(ingredients.replace(/\s/gu, ""))) return null;
   const parts = ingredients.split(/,(?!\d)(?![^()]*\))/u).map(normalize);
-  if (parts.length < 5 || parts.length > 135 || !parts.every(item => /^[\p{L}\p{N}()·+/.% -]{2,90}$/u.test(item))) return null;
+  if (parts.length < 5 || parts.length > 135 || !parts.every(item => /^[\p{L}\p{N}()·+/.% -]{2,90}$/u.test(item.replace(/(?<=\d),(?=\d)/gu, "")))) return null;
   return { ingredients: parts, hash: createHash("sha256").update(JSON.stringify(parts)).digest("hex") };
 }
 

@@ -4,16 +4,31 @@ const [reportPath, catalogPath = "src/data/routineLookupExpansion.json",
   outputPath = "src/data/verifiedRoutineFormulas.json"] = process.argv.slice(2);
 if (!reportPath) throw new Error("Provide an official formula review report");
 const read = async path => JSON.parse(await readFile(path, "utf8"));
-const [report, catalog] = await Promise.all([read(reportPath), read(catalogPath)]);
+const [report, catalog, existing] = await Promise.all([read(reportPath), read(catalogPath),
+  read(outputPath).catch(error => {
+    if (error.code === "ENOENT") return {};
+    throw error;
+  })]);
 if (report.scope !== "ingredient_signals_pending_product_fit_review") throw new Error("Unrecognized formula report");
 const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 const formulas = {};
 for (const product of catalog.products) {
   const review = report.products?.[product.id];
-  if (!review || excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR") ||
-      review.status !== "formula_analysis_ready_for_review" || review.name !== product.name ||
-      review.volume !== product.volume || review.officialUrl !== product.officialUrl ||
-      !Number.isFinite(Date.parse(review.attemptedAt)) || !Array.isArray(review.ingredients)) continue;
+  if (excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR")) continue;
+  const saved = existing[product.id];
+  const sameReview = review?.name === product.name && review.volume === product.volume &&
+    review.officialUrl === product.officialUrl && Number.isFinite(Date.parse(review.attemptedAt));
+  const currentSaved = saved?.name === product.name && saved.volume === product.volume &&
+    saved.category === product.category && saved.sourceUrl === product.officialUrl &&
+    Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
+  const newerReview = sameReview && (!currentSaved || Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt));
+  if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
+      !Array.isArray(review.ingredients) || !review.ingredients.length) {
+    if (currentSaved && !(newerReview && review.status === "full_formula_or_identity_unconfirmed")) {
+      formulas[product.id] = saved;
+    }
+    continue;
+  }
   formulas[product.id] = {
     name: product.name, category: product.category, volume: product.volume, sourceUrl: product.officialUrl,
     checkedAt: review.attemptedAt, ingredients: review.ingredients,

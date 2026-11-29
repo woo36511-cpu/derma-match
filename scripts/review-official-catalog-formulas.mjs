@@ -23,7 +23,8 @@ export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
   const identity = value => {
-    const name = normalize(value.replace(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu, ""));
+    const title = product.brand === "바이오더마" ? value.replace(/^\[인보라 PICK!\]\s*/iu, "") : value;
+    const name = normalize(title.replace(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu, ""));
     const prefix = prefixes.find(prefix => name.startsWith(prefix));
     return prefix ? name.slice(prefix.length) : name;
   };
