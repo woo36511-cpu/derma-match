@@ -1,7 +1,7 @@
 import { getProductById } from "./productCatalog";
 import { getProductCareProfile } from "./productCareProfile";
 
-export const routineSlotNames = { cleanser: "세안제", toner: "토너", serum: "세럼", cream: "보습제" };
+export const routineSlotNames = { cleanser: "세안제", toner: "토너", serum: "세럼", cream: "보습제", sunscreen: "선크림" };
 export const routineSlots = Object.keys(routineSlotNames);
 const coreSlots = ["cleanser", "cream"];
 const comfortable = row => ["comfortable", "later_oil"].includes(row.reaction);

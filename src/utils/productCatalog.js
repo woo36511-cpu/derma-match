@@ -1,3 +1,4 @@
+import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import { isDiscontinued } from "./discontinuedProducts";
 import { getProductEvidenceStatus } from "./productEvidence";
 import { products } from "../data/products";
@@ -5,6 +6,7 @@ import { starterRoutineByLevel } from "../data/routines";
 import { getIngredientFamilies, getCompatibilityRisk } from "./ingredientCompatibility";
 
 export function getProductById(id) {
+  if (id === reviewedSunscreen.id) return reviewedSunscreen;
   return products.find((product) => product.id === id);
 }
 

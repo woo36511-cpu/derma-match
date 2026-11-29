@@ -1,5 +1,6 @@
 export const ROUTINE_INTAKE_VERSION = "routine-intake-v1";
 
+export const requestedRoutineSlots = { cleanser: "세안제", toner: "토너", serum: "세럼", cream: "크림", sunscreen: "선크림" };
 const slots = ["cleanser", "toner", "serum", "cream", "sunscreen"];
 const isOneOf = (value, choices) => choices.includes(value);
 
@@ -7,6 +8,8 @@ const isOneOf = (value, choices) => choices.includes(value);
 export function readRoutineSurveyContext(value) {
   if (value?.version !== ROUTINE_INTAKE_VERSION || !isOneOf(value.use, ["yes", "no", "skip"])) return null;
   const context = { version: ROUTINE_INTAKE_VERSION, use: value.use };
+  const requested = Array.isArray(value.requestedSlots) ? slots.filter(slot => value.requestedSlots.includes(slot)) : [];
+  if (requested.length) context.requestedSlots = requested;
   if (value.use !== "yes") return context;
   if (isOneOf(value.routineScope, ["with_sunscreen", "without_sunscreen", "sunscreen_only"])) context.routineScope = value.routineScope;
   for (const slot of slots) {

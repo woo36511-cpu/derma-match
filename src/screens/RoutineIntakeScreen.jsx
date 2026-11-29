@@ -1,3 +1,4 @@
+import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { useState } from "react";
 import { RoutineProductLookup } from "../components/RoutineProductLookup";
 import { PrimaryButton } from "../components/PrimaryButton";
@@ -22,15 +23,16 @@ export function RoutineIntakeScreen({ previous, routineReview, onNext, onBack })
   const [choice, setChoice] = useState(previous?.routineScope ?? (previous?.use === "yes" ? "" : previous?.use ?? ""));
   const use = ["no", "skip", ""].includes(choice) ? choice : "yes";
   const scope = use === "yes" ? choice : undefined;
+  const [requested, setRequested] = useState(previous?.requestedSlots ?? []);
   const [serum, setSerum] = useState(previous?.serumPreference ?? "");
   const [continuing, setContinuing] = useState(false);
   const [continueWithoutCheck, setContinueWithoutCheck] = useState(false);
   const routine = routineReview.currentRoutine;
   const next = async () => {
-    if (use !== "yes" || !routine?.checking || continueWithoutCheck) { onNext(use, choice === "sunscreen_only" ? "" : serum, undefined, scope); return; }
+    if (use !== "yes" || !routine?.checking || continueWithoutCheck) { onNext(use, choice === "sunscreen_only" ? "" : serum, undefined, scope, requested); return; }
     setContinuing(true);
     const entries = await routine.entriesAfterChecks();
-    onNext(use, choice === "sunscreen_only" ? "" : serum, entries, scope);
+    onNext(use, choice === "sunscreen_only" ? "" : serum, entries, scope, requested);
   };
   return <section className="mx-auto max-w-2xl space-y-5" aria-labelledby="routine-intake-title">
     <div className="care-panel space-y-3">
@@ -56,6 +58,17 @@ export function RoutineIntakeScreen({ previous, routineReview, onNext, onBack })
         <input type="checkbox" checked={continueWithoutCheck} onChange={e => setContinueWithoutCheck(e.target.checked)} /> 확인을 기다리지 않고 계속하기
       </label>}
     </div>}
+    <fieldset className="care-panel space-y-3" disabled={continuing}>
+      <legend className="text-lg font-bold">어떤 화장품을 추천받고 싶어요?</legend>
+      <p className="text-sm text-slate-600">여러 개 고를 수 있어요. 선택하지 않으면 피부 상태에 맞는 기본 루틴을 보여드려요.</p>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {Object.entries(requestedRoutineSlots).map(([slot, label]) => <label key={slot} className="flex items-center gap-2 rounded-xl border border-line p-3 text-sm">
+          <input type="checkbox" checked={requested.includes(slot)} onChange={event => setRequested(event.target.checked
+            ? [...requested, slot] : requested.filter(item => item !== slot))} />
+          {label}
+        </label>)}
+      </div>
+    </fieldset>
     <div className="flex justify-between gap-3">
       <button type="button" disabled={continuing} className="care-secondary" onClick={onBack}>시작 화면으로</button>
       <PrimaryButton disabled={!use || continuing} onClick={next}>{continuing ? "공식 자료 확인 중…" : "피부 상태 질문으로"}</PrimaryButton>

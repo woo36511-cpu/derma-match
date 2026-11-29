@@ -784,3 +784,21 @@ test("a current serum with earlier recorded irritation is not presented as a pro
   expect(personal).toHaveTextContent("이번에는 유지 제품이나 새 추천에 넣지 않았어요");
   expect(screen.queryByRole("region", { name: "지금 쓰는 세럼" })).not.toBeInTheDocument();
 });
+
+
+test("the survey saves selected recommendation categories and restores a sunscreen with the selected toner", () => {
+  render(<App />);
+  baseSurvey({}, { use: "no", setup: () => {
+    const choices = within(screen.getByRole("group", { name: "어떤 화장품을 추천받고 싶어요?" }));
+    fireEvent.click(choices.getByRole("checkbox", { name: "토너" }));
+    fireEvent.click(choices.getByRole("checkbox", { name: "선크림" }));
+  } });
+  extraCare({ concern: "none" });
+  const [record] = records();
+  expect(record.surveyAnswers.routineIntake.requestedSlots).toEqual(["toner", "sunscreen"]);
+  expect(record.routine).toEqual({ toner: expect.any(Number), sunscreen: "lookup:skin1004:322" });
+  cleanup(); render(<App />); click("최근 결과 다시 보기");
+  const routine = within(screen.getByRole("region", { name: "피부타입별 기본 화장품" }));
+  expect(routine.getAllByRole("article").filter(card => !card.closest("details"))).toHaveLength(2);
+  expect(routine.getByRole("article", { name: /히알루-시카 워터핏 선 세럼/ })).toBeVisible();
+});

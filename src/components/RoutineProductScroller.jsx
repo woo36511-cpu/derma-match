@@ -19,7 +19,7 @@ export function RoutineProductScroller({ productsByCategory, userContext, option
               product={item}
               step={ordered ? routineSlots.indexOf(key) + 1 : 0}
               optional={optionalSlots.includes(key)}
-              userContext={userContext && { ...userContext, slot: key }}
+              userContext={key !== "sunscreen" && userContext ? { ...userContext, slot: key } : undefined}
             />
             {renderAfterProduct?.(key, item)}
           </div>

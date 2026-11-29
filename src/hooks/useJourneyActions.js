@@ -52,6 +52,7 @@ export function useJourneyActions({
   baseLevel,
   nextLevel,
   feedbackMainConcern,
+  requestedSlots,
   nextRoutine,
   userContext,
   savedSurvey,
@@ -333,15 +334,8 @@ export function useJourneyActions({
         mainConcern: feedbackMainConcern,
       },
 
-      routine: {
-        cleanser: nextRoutine.products.cleanser?.id ?? null,
-
-        toner: nextRoutine.products.toner?.id ?? null,
-
-        serum: nextRoutine.products.serum?.id ?? null,
-
-        cream: nextRoutine.products.cream?.id ?? null,
-      },
+      routine: Object.fromEntries((requestedSlots ?? ["cleanser", "toner", "serum", "cream"]).map(slot =>
+        [slot, nextRoutine.products[slot]?.id ?? null])),
 
       productUsagePlan: buildProductUsagePlan(
         nextRoutine.products,

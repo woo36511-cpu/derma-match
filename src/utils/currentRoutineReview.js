@@ -164,8 +164,8 @@ export function getEntriesForSurveyScope(entries = [], routineScope) {
   return entries;
 }
 
-export function buildRoutineSurveyContext(use, entries, serumPreference, routineScope) {
-  const input = { version: ROUTINE_INTAKE_VERSION, use, serumPreference, routineScope };
+export function buildRoutineSurveyContext(use, entries, serumPreference, routineScope, requestedSlots) {
+  const input = { version: ROUTINE_INTAKE_VERSION, use, serumPreference, routineScope, requestedSlots };
   if (use === "yes") {
     const scopedEntries = getEntriesForSurveyScope(entries, routineScope);
     const { rowsBySlot, slotReactions } = getCurrentRoutineContext(scopedEntries);

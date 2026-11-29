@@ -1,3 +1,5 @@
+import { applyRequestedRoutine } from "../utils/requestedRoutine";
+import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { getIngredientFamilies, hasIntensiveActives } from "../utils/ingredientCompatibility";
 import { ProductCard } from "../components/ProductCard";
 import { RoutineAnswerFollowUp, RoutineReactionFollowUp } from "../components/RoutineResultRecovery";
@@ -208,7 +210,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
   const showNextAction = needsConcernBasics || !hasBasicCandidates;
   const fallbackContext = { ...recommendationContext, basicOnly: true, isSensitive: true };
   const fallbackLevel = profile.hydrationLevel ?? 5;
-  const fallbackBasics = showNextAction && canOfferBasicExample && !hasBasicCandidates ? {
+  const fallbackBasics = showNextAction && canOfferBasicExample && !hasBasicCandidates && !recommendationContext.requestedSlots?.length ? {
     cleanser: pickBestProductByCategory("cleanser", fallbackLevel, fallbackContext),
     cream: pickBestProductByCategory("cream", fallbackLevel, fallbackContext),
   } : {};
@@ -329,8 +331,8 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     {hasBasicCandidates && <section id="basic-product-candidates" className="scroll-mt-24 space-y-4" aria-label="피부타입별 기본 화장품">
       <div>
         <p className="care-kicker">필요한 단계만</p>
-        <h2 className="mt-1 text-xl font-bold text-forest-900 sm:text-2xl">피부타입에 맞는 기본 화장품</h2>
-        <p className="mt-1 text-sm text-slate-700">기초 관리를 시작한다면 세안제와 보습제부터 골라요. 토너·세럼은 필요할 때만 하나씩 추가해요.</p>
+        <h2 className="mt-1 text-xl font-bold text-forest-900 sm:text-2xl">{recommendationContext.requestedSlots?.length ? "선택한 화장품 추천" : "피부타입에 맞는 기본 화장품"}</h2>
+        {!recommendationContext.requestedSlots?.length && <p className="mt-1 text-sm text-slate-700">기초 관리를 시작한다면 세안제와 보습제부터 골라요. 토너·세럼은 필요할 때만 하나씩 추가해요.</p>}
       </div>
       <div className="grid grid-cols-2 divide-x divide-forest-100 rounded-xl border border-forest-100 bg-forest-50 text-sm">
         <div className="p-3 sm:p-4"><p className="font-bold text-forest-900">아침</p><p className="mt-0.5 text-slate-700">기초 관리 후 선크림</p></div>
@@ -394,6 +396,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const [legacySerumPreference, setSerumPreference] = useState(() => initialRecord?.routinePreferences?.serum ?? priorSerumPreference ?? "");
   const serumPreference = intake ? intake.serumPreference ?? "" : legacySerumPreference;
   const intakeUse = intake?.use, routineScope = intake?.routineScope;
+  const requestedSlots = intake?.requestedSlots;
   const activeRoutineEntries = useMemo(() => intakeUse && intakeUse !== "yes" ? emptyRoutine :
     getEntriesForSurveyScope(currentRoutineEntries, routineScope), [currentRoutineEntries, intakeUse, routineScope]);
   const reactionProduct = priorReactionProduct;
@@ -433,11 +436,14 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     sensitive: assessment?.isSensitive ?? true,
     cleanserDiscomfort: Boolean(currentRoutine.slotReactions.cleanser) || ["tight", "stings"].includes(observedSkin?.washResponse),
   });
+  for (const slot of requestedSlots ?? []) {
+    if (slot !== "serum" || !serumStatus.hasIrritation) preferences.suppressedSlots.delete(slot);
+  }
   if (makeupCleansing?.skipNewCleanser) preferences.suppressedSlots.add("cleanser");
   const serumToKeep = effectiveSerumPreference !== "compare" ? getCurrentRoutineProduct(serumStatus.keep[0]) : null;
   const supportTonerForSerum = allowNewBasics && observedSkin?.drynessTiming !== "persistent" &&
     (observedSkin?.washResponse === "tight" || observedSkin?.drynessTiming === "wash") ? serumToKeep?.name : undefined;
-  const recommendationContext = { ...currentRoutine, ...reactionContext, suppressedSlots: preferences.suppressedSlots, mainConcern: "none",
+  const recommendationContext = { ...currentRoutine, ...reactionContext, requestedSlots, suppressedSlots: preferences.suppressedSlots, mainConcern: "none",
     supportTonerForSerum,
     pricePreference: readPricePreference(surveyAnswers),
     skinType: profile.skinType, careNeeds: profile.careNeeds, basicOnly: profile.surveyVersion === ADAPTIVE_SURVEY_VERSION,
@@ -493,7 +499,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const displayRoutine = !allowNewBasics ? { products: {} }
     : historical ? { products: Object.fromEntries(Object.entries(initialRecord.routine).map(([category, id]) => [category, getProductById(id) ?? null])),
       selectionEvidence: initialRecord.recommendationAssessment?.selectionEvidence ?? null, isHistorical: true }
-    : buildDynamicRoutine(profile.hydrationLevel, recommendationContext);
+    : applyRequestedRoutine(buildDynamicRoutine(profile.hydrationLevel, recommendationContext), requestedSlots, recommendationContext);
   const otherRetained = Object.entries(preferences.retained).filter(([slot]) => slot !== "serum");
   const retainedNames = new Set([...Object.values(preferences.retained).flat(), ...serumStatus.keep.map(entry => getCurrentRoutineProduct(entry)?.name)]);
   const retainedCards = comfortEntries.filter(entry => ["comfortable", "later_oil"].includes(entry.reaction))
@@ -563,6 +569,13 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       current: ownedCatalog, level: profile.hydrationLevel, context: recommendationContext,
     });
     const notes = <>
+    {requestedSlots?.length > 0 && <section className="care-panel space-y-1 text-sm" aria-label="선택한 추천 종류">
+      <p><strong>추천받고 싶은 화장품</strong> · {requestedSlots.map(slot => requestedRoutineSlots[slot]).join(" · ")}</p>
+      {requestedSlots.filter(slot => !displayRoutine.products[slot]).map(slot => <p key={slot}>
+        {requestedRoutineSlots[slot]} · {slot === "cleanser" && makeupCleansing?.skipNewCleanser
+          ? "아래 화장 지우기 방법부터 확인해요." : "현재 조건에 맞는 새 제품 후보를 제시하기 어려워요."}
+      </p>)}
+    </section>}
     {personalActions.length > 0 && <section className="care-panel space-y-2" aria-label="지난 사용 기록 반영">
       <h2 className="font-bold">지난 사용 기록을 반영했어요</h2>
       <ul className="space-y-2 text-sm">{personalActions.map(({ product, action }) => <li key={product.id}>

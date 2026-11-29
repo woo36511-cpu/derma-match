@@ -1,3 +1,4 @@
+import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { sortJourneyRecords } from "../utils/journeyStorage";
 import { readPricePreference } from "../data/pricePreference";
 import { ADAPTIVE_SURVEY_VERSION } from "../data/adaptiveObservationSurvey";
@@ -252,7 +253,7 @@ export function useSkinCoach() {
       ...storedHistory.filter(record => record.id !== feedbackDraft?.savedRecordId), draft,
     ]);
   }, [feedbackTargetProducts, feedbackDraft?.savedRecordId, personalProductFeedback, productUsageFeedback, storedHistory]);
-  const nextRoutine = applyRoutineSafety(observationFeedbackHold ? { products: {} } : buildDynamicRoutine(nextLevel, {
+  const feedbackRecommendationContext = {
     ...routineFilter(feedbackProfile.observationAssessment?.resolvedObservations),
     basicOnly: feedbackSurveyVersion === ADAPTIVE_SURVEY_VERSION,
     mainConcern: feedbackMainConcern,
@@ -272,7 +273,12 @@ export function useSkinCoach() {
       : surveyResult.skinType?.includes("민감") ||
         (surveyResult.scores?.sensitivity ?? 0) >= 2 ||
         feedbackMainConcern === "sensitivity_redness",
-  }), feedbackSafety);
+  };
+  const requestedSlots = activeJourneyId && activeJourneyId === (savedSurvey?.journeyId || savedSurvey?.id)
+    ? readRoutineSurveyContext(savedSurvey.surveyAnswers?.routineIntake)?.requestedSlots : undefined;
+  for (const slot of requestedSlots ?? []) feedbackRecommendationContext.suppressedSlots.delete(slot);
+  const nextRoutine = applyRoutineSafety(observationFeedbackHold ? { products: {} } : applyRequestedRoutine(
+    buildDynamicRoutine(nextLevel, feedbackRecommendationContext), requestedSlots, feedbackRecommendationContext), feedbackSafety);
   const quickSafety = getRoutineSafety(symptomCheck.assessment);
   const quickRoutine = applyRoutineSafety(buildDynamicRoutine(quickLevel, { ...routineFilter(), basicOnly: true, personalProductFeedback }), quickSafety);
   const quickRoutineReason = buildRoutineReason(quickLevel);
@@ -779,6 +785,7 @@ export function useSkinCoach() {
     baseLevel,
     nextLevel,
     feedbackMainConcern,
+    requestedSlots,
     nextRoutine,
     userContext,
     savedSurvey,
@@ -805,8 +812,8 @@ export function useSkinCoach() {
     setSkinPhotoFeatures(features);
     setStep("routineIntake");
   };
-  const completeRoutineIntake = (use, serumPreference, checkedEntries = currentRoutine.entries, routineScope) => {
-    const routineIntake = buildRoutineSurveyContext(use, checkedEntries, serumPreference, routineScope);
+  const completeRoutineIntake = (use, serumPreference, checkedEntries = currentRoutine.entries, routineScope, requestedSlots) => {
+    const routineIntake = buildRoutineSurveyContext(use, checkedEntries, serumPreference, routineScope, requestedSlots);
     if (!routineIntake) return;
     setSurveyAnswers(previous => {
       if (JSON.stringify(previous.routineIntake) === JSON.stringify(routineIntake)) return previous;
