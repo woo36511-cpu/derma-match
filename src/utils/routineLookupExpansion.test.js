@@ -4,12 +4,18 @@ import { getRoutineLookupProduct, officialExpansionCount, searchRoutineProducts 
 
 test("official listings can be found and recorded but do not imply formula verification or enter recommendations", () => {
   expect(officialExpansionCount).toBeGreaterThan(400);
-  const result = searchRoutineProducts("넘버즈인 1번 판토텐산 액티브업 수딩세럼 50ml").matches[0];
-  expect(result).toMatchObject({ id: "lookup:numbuzin:28", brand: "넘버즈인", volume: "50ml", listingOnly: true, formulaVerified: false });
+  const result = searchRoutineProducts("넘버즈인 3번 보들보들 모공결 세럼 30ml").matches[0];
+  expect(result).toMatchObject({ id: "lookup:numbuzin:179", brand: "넘버즈인", volume: "30ml", listingOnly: true, formulaVerified: false });
   expect(getRoutineLookupProduct(result.id)).toBe(result);
   expect(getReviewedRoutineProduct(result)).toBeNull();
   expect(buildRoutineSurveyContext("yes", [{ id: result.id, reaction: "comfortable" }]).serum.band).toBe("unknown");
   for (const level of [2, 5, 8]) expect(Object.values(buildDynamicRoutine(level).products).every(p => p === null || typeof p.id === "number")).toBe(true);
+});
+
+test("a promoted lookup entry resolves to its reviewed recommendation", () => {
+  const result = searchRoutineProducts("넘버즈인 1번 판토텐산 액티브업 수딩세럼 50ml").matches[0];
+  expect(result).toMatchObject({ id: 117, brand: "넘버즈인", volume: "50ml", formulaVerified: true });
+  expect(getReviewedRoutineProduct(getRoutineLookupProduct("lookup:numbuzin:28"))?.catalog.id).toBe(117);
 });
 
 test("shared product names need a volume before reusing a reviewed formula", () => {
