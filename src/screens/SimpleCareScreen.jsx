@@ -162,7 +162,7 @@ const secondaryConcernActions = {
   raised_scar: "만지거나 문지르지 말고, 주변 피부가 건조하면 편하게 쓰던 보습 크림을 바르고 아침에는 자외선 차단제를 써요.",
 };
 
-export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], slotReviews, recovery, nextAction, cosmeticSuggestion }) {
+export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], slotReviews, recovery, nextAction, cosmeticSuggestion, cosmeticSection }) {
   const heading = useScreenHeading("care-result");
   const openSurface = profile.observationAssessment?.resolvedObservations?.surfaceObservation === "broken";
   const concernFirst = plan.blockNewBasics || (plan.answers.concern !== "none" && !routineHasIrritation);
@@ -255,7 +255,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     <section className="rounded-[1.75rem] bg-forest-900 p-5 text-white sm:p-8" aria-labelledby="simple-result-title">
       <p className="text-xs font-semibold tracking-wide text-forest-100">내 피부 관리 결과</p>
       <h1 id="simple-result-title" ref={heading} tabIndex={-1} className="mt-2 scroll-mt-28 text-2xl font-bold tracking-tight focus:outline-none sm:text-3xl">{profile.skinType}</h1>
-      <p className="mt-1 text-xs text-forest-100">답변을 바탕으로 쓸 수 있는 화장품·약국 제품과 피부과에서 확인할 처방약·시술 선택지를 안내해요.</p>
+      <p className="mt-1 text-xs text-forest-100">먼저 당김과 유분에 맞춰 루틴의 보습감을 골랐어요. 성분과 트러블 관리는 답변한 고민을 기준으로 보여드려요.</p>
     </section>
     {routineBlocked && resultGuidance}
     <section id="basic-product-candidates" className="scroll-mt-24 space-y-4" aria-label={routineBlocked ? "기초 루틴 보류" : "피부타입별 기본 화장품"}>
@@ -297,6 +297,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
         <p>지금 조합이 편하다면 기본 세럼을 하나 더 살 필요는 없어요.</p>
       </>}
     </section>}
+    {cosmeticSection}
     {notes}
     {(!concernFirst || plan.concernSummary || plan.pharmacy || plan.cosmetics?.length || plan.productNote || plan.recheck || plan.showFolliculitis || (plan.answers.shape === "deep" && plan.answers.medicine !== "none")) && <section id="concern-product-options" className="care-panel scroll-mt-24 space-y-3" aria-label="추가 고민 관리">
       <p className="care-kicker">{concernFirst ? "고민별 제품·치료 선택지" : "관리 방향"}</p>
@@ -650,13 +651,13 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       }
     }
     const suggestedGoal = allowNewBasics ? getSuggestedCosmeticGoal(plan, assessment) : undefined;
+    const cosmeticSection = allowNewBasics && <CosmeticAddOnSection context={cosmeticContext} initialAnswers={cosmeticAnswers} onApply={save} suggestedGoal={suggestedGoal} />;
     return <div className="space-y-6">
-      <SimpleCareResult cosmeticSuggestion={suggestedGoal} nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
+      <SimpleCareResult cosmeticSection={cosmeticSection} cosmeticSuggestion={suggestedGoal} nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
     {(profile.surveyVersion !== ADAPTIVE_SURVEY_VERSION || displayRoutine.isHistorical) && onRestart && <button onClick={onRestart} className="rounded-xl border px-4 py-3">새 기준으로 다시 확인</button>}
     {allowNewBasics ? <RoutineRecheckNotice onRecheck={saveError ? undefined : onRecheck} />
       : !saveError && onRecheck && <button type="button" className="care-secondary" onClick={onRecheck}>현재 피부 상태 재검사</button>}
-    {allowNewBasics && <CosmeticAddOnSection context={cosmeticContext} initialAnswers={cosmeticAnswers} onApply={save}
-      suggestedGoal={suggestedGoal} />}
+
     {(offers.length > 0 || tracked.length > 0) && <section id="care-result-tracking" className="care-panel space-y-3" aria-label="관리 변화 기록">
       <h2 className="font-bold">제품과 고민별로 변화 기록하기</h2>
       <p className="text-sm">실제로 사용했는지, 고민이 줄었는지, 자극이 있었는지를 따로 기록해요.</p>

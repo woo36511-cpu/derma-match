@@ -1,7 +1,7 @@
 import { adaptiveObservationQuestions, getAdaptiveObservationQuestions, cleanAdaptiveObservationAnswers } from "../data/adaptiveObservationSurvey";
 import { analyzeAdaptiveSkinSurvey } from "./analyzeAdaptiveSkinSurvey";
 import { searchRoutineProducts } from "./routineLookup";
-import { getRoutinePreferences } from "./routineAdvice";
+import { buildRoutineAdvice, getRoutinePreferences } from "./routineAdvice";
 import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRoutineReview";
 
 test("redness without stinging can be reported and clarified without overwriting tightness", () => {
@@ -27,4 +27,21 @@ test("survey discomfort can unlock a replacement for an all-in-one without a sep
   const current = getCurrentRoutineContext([{ id: "lookup:roundlab:234", reaction: null }]);
   expect(getRoutinePreferences(current, { moisturizerUse: "comfortable" }).suppressedSlots.has("cream")).toBe(true);
   expect(getRoutinePreferences(current, { moisturizerUse: "heavy" }).suppressedSlots.has("cream")).toBe(false);
+});
+
+test("a comfortable cream remains visible but allows a comparison when daytime tightness persists", () => {
+  const currentRoutine = { irritated: [], slotReactions: {}, rowsBySlot: {
+    cream: [{ name: "기존 크림", reaction: "comfortable" }],
+  } };
+  const observed = { moisturizerUse: "comfortable", drynessTiming: "day" };
+  const preferences = getRoutinePreferences(currentRoutine, observed);
+  expect(preferences.retained.cream).toEqual(["기존 크림"]);
+  expect(preferences.suppressedSlots.has("cream")).toBe(false);
+  expect(getRoutinePreferences(currentRoutine, { ...observed, drynessTiming: "wash" }).suppressedSlots.has("cream")).toBe(true);
+  const advice = buildRoutineAdvice({
+    currentRoutine, retained: preferences.retained, plan: {},
+    assessment: { resolvedObservations: observed },
+    routine: { products: { cream: { name: "비교 크림" } } },
+  });
+  expect(advice).toMatchObject({ slot: "cream", detail: expect.stringContaining("비교 크림") });
 });

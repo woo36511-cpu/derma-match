@@ -13,10 +13,12 @@ export function getRoutinePreferences(currentRoutine, observation, serumPreferen
     const rows = currentRoutine.rowsBySlot[slot] ?? [];
     const needsAllInOneAlternative = slot === "cream" && rows.some(row => row.allInOne) &&
       (["heavy", "persistent"].includes(observation?.moisturizerUse) || ["day", "persistent"].includes(observation?.drynessTiming));
+    const needsMoistureComparison = slot === "cream" &&
+      ["day", "persistent"].includes(observation?.drynessTiming);
     const kept = needsAllInOneAlternative ? [] : rows.filter(comfortable);
     const comparison = slot === "serum" && serumPreference === "compare";
     if (kept.length && !comparison) retained[slot] = kept.map(row => row.name);
-    if (!comparison && !needsAllInOneAlternative && (kept.length || (rows.length && !currentRoutine.slotReactions[slot]))) suppressedSlots.add(slot);
+    if (!comparison && !needsAllInOneAlternative && !needsMoistureComparison && (kept.length || (rows.length && !currentRoutine.slotReactions[slot]))) suppressedSlots.add(slot);
     if (!rows.length && observation && slot !== "serum") {
       const comfortableCream = slot === "cream" && observation.moisturizerUse === "comfortable" &&
         !["day", "persistent"].includes(observation.drynessTiming);
@@ -55,6 +57,15 @@ export function buildRoutineAdvice({ currentRoutine, routine, assessment, plan, 
     title: "각질이 들뜨는 곳에는 보습감이 높은 크림부터 비교해요.",
     detail: `${chosen.cream.name}을 각질이 들뜨는 부위에 먼저 써보세요. 편하게 쓰는 다른 제품은 유지해요.`,
   };
+  if (retained.cream && ["day", "persistent"].includes(observation?.drynessTiming)) {
+    return {
+      slot: "cream",
+      title: "바를 때는 편하지만 당김이 남는다고 답했어요.",
+      detail: chosen.cream
+        ? `당기는 부위의 보습을 위해 ${chosen.cream.name}의 사용감을 현재 제품과 비교해요.`
+        : "현재 제품의 사용감은 편안했어요. 당김이 반복되는 부위와 시간을 기록해 보습이 충분한지 확인해요.",
+    };
+  }
   if (retained.cream || (observation?.moisturizerUse === "comfortable" && !["day", "persistent"].includes(observation.drynessTiming))) {
     return { title: "편하게 쓰는 보습제는 그대로 유지해요.", detail: "지금 관리가 편하면 토너나 세럼을 꼭 더할 필요는 없어요. 필요한 제품만 아래에서 비교할 수 있어요." };
   }

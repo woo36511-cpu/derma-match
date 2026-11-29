@@ -668,6 +668,8 @@ test("blackhead cosmetic observations are optional and stay outside the recommen
       productId, area: "nose", baselineValue: 3, analysisConsent: null, followUp: { value: 1, useDays: "28_plus" },
     });
     click("새 화장품 추천받기");
+    expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
+    click("사진 없이 설문 시작");
     expect(screen.getByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).toBeVisible();
   } finally { jest.useRealTimers(); }
 });
