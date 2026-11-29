@@ -286,6 +286,8 @@ test("unknown observations are saved as unknown and never become a normal-skin r
   expect(Object.values(records()[0].skinMeasurement.values).every(v => v === null)).toBe(true);
   cleanup(); render(<App />); click("최근 결과 다시 보기");
   expect(screen.queryByRole("region", { name: "피부타입별 기본 화장품" })).not.toBeInTheDocument();
+  expect(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+    .getByRole("link", { name: "추천에 필요한 질문에 답하기" })).toHaveAttribute("href", "#routine-answer-follow-up");
   const followUp = within(screen.getByRole("region", { name: "추천에 필요한 추가 답변" }));
   for (const [id, value] of [["surfaceObservation", "normal"], ["observedOil", "tzone"]]) {
     const option = observationQuestions.find(question => question.id === id).options.find(item => item.value === value);
@@ -300,6 +302,9 @@ test("current surface irritation overrides a reassuring extra-concern answer", (
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "피부타입별 기본 화장품" })).not.toBeInTheDocument();
   expect(records()[0].routine).toEqual({});
+  fireEvent.click(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+    .getByRole("button", { name: "지금 피부 상태 다시 확인" }));
+  expect(screen.getByRole("heading", { name: "지금 피부 상태부터 확인할게요" })).toBeVisible();
 });
 
 function startFollowUp(onFeedback = () => {}) {
@@ -725,6 +730,8 @@ test("a previous sunscreen reaction offers a verified alternative only after the
     fireEvent.change(screen.getByRole("combobox", { name: original + " 사용 반응" }), { target: { value: "irritation" } });
   } });
   extraCare({ concern: "none" });
+  expect(within(screen.getByRole("region", { name: "지금 먼저 할 한 가지" }))
+    .getByRole("link", { name: "지금도 제품이 불편한지 답하기" })).toHaveAttribute("href", "#routine-reaction-follow-up");
   const recovery = within(screen.getByRole("region", { name: "현재 제품 반응 다시 확인" }));
   const status = recovery.getByRole("combobox", { name: original + " 지금 상태" });
   const alternative = /히알루-시카 워터핏 선 세럼/;

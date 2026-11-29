@@ -159,7 +159,7 @@ const secondaryConcernActions = {
   raised_scar: "만지거나 문지르지 말고, 주변 피부가 건조하면 편하게 쓰던 보습 크림을 바르고 아침에는 자외선 차단제를 써요.",
 };
 
-export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], recovery }) {
+export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], recovery, nextAction }) {
   const heading = useScreenHeading("care-result");
   const concernFirst = plan.blockNewBasics || (plan.answers.concern !== "none" && !routineHasIrritation);
   const priority = concernFirst ? plan : advice;
@@ -244,6 +244,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
           {(plan.pharmacy || plan.separateBreakout?.pharmacy) && <div><dt className="inline font-semibold">트러블용 후보 · </dt><dd className="inline">{(plan.pharmacy ?? plan.separateBreakout.pharmacy).name} — 해당 부위와 주의사항은 아래에서 확인해요.</dd></div>}
           {plan.separateBreakout && !plan.separateBreakout.pharmacy && <div><dt className="inline font-semibold">같이 살펴볼 고민 · </dt><dd className="inline">{plan.separateBreakout.title}</dd></div>}
         </dl>
+        {nextAction}
         {tracking && <button type="button" className="care-secondary" onClick={tracking}>이 관리 시작·변화 기록</button>}
       </section>}
     </section>
@@ -604,8 +605,21 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
         changed={Boolean(record && surveyAnswers !== record.surveyAnswers && ["surfaceObservation", "observedOil", "drynessArea"].some(id => surveyAnswers[id] !== record.surveyAnswers?.[id]))}
         onSave={() => save()} photoFeatures={skinPhotoFeatures} />}
     </>;
+    let nextAction = null;
+    if (!allowNewBasics) {
+      const currentSymptomsFirst = assessment?.currentIrritation || plan.blockNewBasics;
+      if ((currentSymptomsFirst || (!reactionUnresolved && !followUpQuestions.length)) && onRecheck && !saveError) {
+        nextAction = <PrimaryButton onClick={onRecheck}>지금 피부 상태 다시 확인</PrimaryButton>;
+      } else if (!currentSymptomsFirst && reactionUnresolved && recordedReactions.length) {
+        nextAction = <a className="care-secondary" href="#routine-reaction-follow-up">지금도 제품이 불편한지 답하기</a>;
+      } else if (!currentSymptomsFirst && reviseSurveyAnswer && followUpQuestions.length) {
+        nextAction = <a className="care-secondary" href="#routine-answer-follow-up">추천에 필요한 질문에 답하기</a>;
+      } else if (onBack) {
+        nextAction = <PrimaryButton onClick={onBack}>피부 상태 답변 확인하기</PrimaryButton>;
+      }
+    }
     return <div className="space-y-6">
-      <SimpleCareResult recovery={recovery} retainedCards={retainedCards} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
+      <SimpleCareResult nextAction={nextAction} recovery={recovery} retainedCards={retainedCards} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
     {(profile.surveyVersion !== ADAPTIVE_SURVEY_VERSION || displayRoutine.isHistorical) && onRestart && <button onClick={onRestart} className="rounded-xl border px-4 py-3">새 기준으로 다시 확인</button>}
     {allowNewBasics ? <RoutineRecheckNotice onRecheck={saveError ? undefined : onRecheck} />
       : !saveError && onRecheck && <button type="button" className="care-secondary" onClick={onRecheck}>현재 피부 상태 재검사</button>}
