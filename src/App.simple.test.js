@@ -743,16 +743,23 @@ test("a previous sunscreen reaction offers a verified alternative only after the
   const status = recovery.getByRole("combobox", { name: original + " 지금 상태" });
   const alternative = /히알루-시카 워터핏 선 세럼/;
   fireEvent.change(status, { target: { value: "ongoing" } });
-  expect(recovery.queryByRole("article", { name: alternative })).not.toBeInTheDocument();
+  const sunscreen = within(screen.getByRole("region", { name: "선크림 단계" }));
+  expect(sunscreen.getByText(original)).toBeVisible();
+  const suspects = within(screen.getByRole("region", { name: "불편의 원인 후보" }));
+  expect(suspects.getByRole("heading", { name: "가장 먼저 의심되는 제품" })).toBeVisible();
+  expect(suspects.getByText(original)).toBeVisible();
+  expect(sunscreen.queryByRole("article", { name: alternative })).not.toBeInTheDocument();
   fireEvent.change(status, { target: { value: "stopped" } });
-  expect(recovery.getByRole("article", { name: alternative })).toBeVisible();
+  expect(sunscreen.getByRole("article", { name: alternative })).toBeVisible();
 });
 
 test("product-specific stinging shows a same-stage basic alternative and no new acne medicine", () => {
   render(<App />);
   baseSurvey();
   extraCare({ concern: "acne", shape: "red", areaState: "product_stings", stingingSlot: "cream", medicine: "none" });
-  const replacement = screen.getByRole("region", { name: "불편했던 기본 제품 대안" });
+  const cream = within(screen.getByRole("region", { name: "크림 단계" }));
+  expect(cream.getByText("기존 제품 · 자극 기록")).toBeVisible();
+  const replacement = cream.getByRole("region", { name: "불편했던 기본 제품 대안" });
   expect(within(replacement).getByText(/이 단계 하나만 비교해요/)).toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
 });

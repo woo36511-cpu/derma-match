@@ -1,4 +1,4 @@
-import { getRecordedRoutineCards, RoutinePlan } from "../components/RoutinePlan";
+import { getRecordedRoutineCards, getRoutineSlot, getRoutineSlotReviews, RoutinePlan } from "../components/RoutinePlan";
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { getIngredientFamilies, hasIntensiveActives } from "../utils/ingredientCompatibility";
@@ -161,7 +161,7 @@ const secondaryConcernActions = {
   raised_scar: "만지거나 문지르지 말고, 주변 피부가 건조하면 편하게 쓰던 보습 크림을 바르고 아침에는 자외선 차단제를 써요.",
 };
 
-export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], recovery, nextAction }) {
+export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, serumStatus, otherRetained = [], advice, recommendationContext, ownedIds, notes, routineHasIrritation, makeupCleansing, replacement, tracking, currentEntries, retainedCards = [], slotReviews, recovery, nextAction }) {
   const heading = useScreenHeading("care-result");
   const concernFirst = plan.blockNewBasics || (plan.answers.concern !== "none" && !routineHasIrritation);
   const priority = concernFirst ? plan : advice;
@@ -255,7 +255,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     <section id="basic-product-candidates" className="scroll-mt-24 space-y-4" aria-label={routineBlocked ? "기초 루틴 보류" : "피부타입별 기본 화장품"}>
       <h2 className="text-xl font-bold text-forest-900 sm:text-2xl">아침·저녁 기초 루틴</h2>
       <RoutinePlan products={routine.products} requested={recommendationContext.requestedSlots}
-        retained={retainedCards} declaredSunscreen={recommendationContext.declaredSunscreen} blocked={routineBlocked}
+        retained={retainedCards} slotReviews={slotReviews} declaredSunscreen={recommendationContext.declaredSunscreen} blocked={routineBlocked}
         onRegister={onReviewRoutine} renderAfterProduct={compareHydration}
         userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
       {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
@@ -444,7 +444,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const replacementSlot = specificStinging
     ? (reactionProduct ? (reactionProduct.category === "moisturizer" ? "cream" : reactionProduct.category) : plan.answers.stingingSlot)
     : ["cleanser", "cream"].find(slot => !currentRoutine.rowsBySlot[slot]?.length);
-  const mayCompareReplacement = (specificStinging || plan.answers.areaState === "irritated") &&
+  const mayCompareReplacement = !reactionUnresolved && (specificStinging || plan.answers.areaState === "irritated") &&
     !["worse", "irritated"].includes(plan.answers.response) && !["broken", "irritated"].includes(observedSkin?.surfaceObservation);
   const replacementContext = { ...recommendationContext, isSensitive: true, basicOnly: true,
     irritated: [], suppressedSlots: new Set(), pricePreference: null, supportTonerForSerum: undefined };
@@ -500,6 +500,30 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       .map(product => ({ ...product, ...getExactCatalogProduct(product), link: product.officialUrl,
         shortReason: "현재는 편안하다고 답했어요. 이전 불편 기록이 있는 제품이에요." })));
   }
+  const slotReviews = getRoutineSlotReviews(
+    (intakeUse === "yes" ? activeRoutineEntries : currentRoutineEntries ?? []).filter(entry =>
+      reactionStatuses[getCurrentRoutineProduct(entry)?.id] !== "settled"), personalProductFeedback, surveyAnswers);
+  if (specificStinging && replacementSlot) {
+    const review = slotReviews[replacementSlot] ?? { items: [], irritation: true };
+    if (reactionProduct && !review.items.some(item => item.id === reactionProduct.id)) {
+      review.items.push({ id: reactionProduct.id, name: reactionProduct.name, priority: 4, reason: "이 제품을 바를 때 따가웠다고 답했어요." });
+    }
+    if (!review.items.length) review.items.push({
+      id: replacementSlot, name: "현재 사용 중인 제품", reason: "이 단계의 제품을 바를 때 따가웠다고 답했어요.",
+    });
+    slotReviews[replacementSlot] = { ...review, irritation: true, checked: mayCompareReplacement, alternative: replacement };
+  } else if (replacement && replacementSlot) {
+    slotReviews[replacementSlot] = { items: [], ...slotReviews[replacementSlot], alternative: replacement };
+  }
+  for (const product of recordedReactions) {
+    const review = slotReviews[getRoutineSlot(product)];
+    if (review && reactionStatuses[product.id] === "stopped") {
+      review.checked = canCompareRecordedReaction;
+      review.alternative ??= reactionAlternatives[product.id];
+    }
+  }
+  const reviewIds = new Set(Object.values(slotReviews).flatMap(review => review.items.map(item => item.id)));
+  const displayedRetainedCards = retainedCards.filter(product => !reviewIds.has(product.id));
   const followUpIds = new Set();
   if (profile.surveyVersion === ADAPTIVE_SURVEY_VERSION && assessment?.canRecommendBasics === false && !assessment.currentIrritation) {
     if (!["normal", "flakes"].includes(observedSkin?.surfaceObservation)) followUpIds.add("surfaceObservation");
@@ -580,11 +604,6 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       </li>)}</ul>
     </section>}
     <ProductChangeReview answers={surveyAnswers} entries={currentRoutineEntries} />
-    {replacement && <section className="care-panel space-y-3" aria-label="불편했던 기본 제품 대안">
-      <h2 className="font-bold">불편했던 기본 제품 대안</h2>
-      <p className="text-sm">이 단계 하나만 비교해요. 이미 편하게 쓰는 다른 제품까지 바꿀 필요는 없어요. 전성분을 확인한 후보지만, 따가움이 없다고 보장할 수는 없어요.</p>
-      <RoutineProductScroller layout="routine" productsByCategory={{ [replacementSlot]: replacement }} renderAfterProduct={(slot, product) => <HydrationComparison slot={slot} product={product} entries={activeRoutineEntries} />} userContext={{ ...replacementContext, level: profile.hydrationLevel ?? 5 }} />
-    </section>}
     {surveyAnswers?.reactionProduct && <details className="rounded-xl border border-slate-200 p-4 text-sm">
       <summary className="cursor-pointer font-semibold">따갑거나 붉어진 제품을 추천에 어떻게 반영했나요?</summary>
       <div className="mt-3 space-y-2">
@@ -604,7 +623,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     </div>}
     </>;
     const recovery = <>
-      <RoutineReactionFollowUp rows={recordedReactions} statuses={reactionStatuses} alternatives={reactionAlternatives} canCompare={canCompareRecordedReaction}
+      <RoutineReactionFollowUp rows={recordedReactions} statuses={reactionStatuses}
         onStatus={(id, status) => setReactionStatuses(previous => ({ ...previous, [id]: status }))} />
       {reviseSurveyAnswer && <RoutineAnswerFollowUp questions={followUpQuestions} answers={surveyAnswers} onAnswer={reviseSurveyAnswer}
         changed={Boolean(record && surveyAnswers !== record.surveyAnswers && ["surfaceObservation", "observedOil", "drynessArea"].some(id => surveyAnswers[id] !== record.surveyAnswers?.[id]))}
@@ -624,7 +643,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       }
     }
     return <div className="space-y-6">
-      <SimpleCareResult nextAction={nextAction} recovery={recovery} retainedCards={retainedCards} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
+      <SimpleCareResult nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
     {(profile.surveyVersion !== ADAPTIVE_SURVEY_VERSION || displayRoutine.isHistorical) && onRestart && <button onClick={onRestart} className="rounded-xl border px-4 py-3">새 기준으로 다시 확인</button>}
     {allowNewBasics ? <RoutineRecheckNotice onRecheck={saveError ? undefined : onRecheck} />
       : !saveError && onRecheck && <button type="button" className="care-secondary" onClick={onRecheck}>현재 피부 상태 재검사</button>}

@@ -5,7 +5,7 @@ import React from "react";
 
 export function StarterScreen({
   starterRoutineInfo,
-  starterRoutine, retained, onRegister,
+  starterRoutine, retained, slotReviews, onRegister,
   userContext,
   setBaseLevel,
   starterLevel,
@@ -21,7 +21,7 @@ export function StarterScreen({
 
       <RoutinePlan
         products={starterRoutine.products}
-          retained={retained} onRegister={onRegister}
+          retained={retained} slotReviews={slotReviews} onRegister={onRegister}
         userContext={userContext}
       />
 

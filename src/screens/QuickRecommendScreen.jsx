@@ -8,7 +8,7 @@ export function QuickRecommendScreen({
   setQuickLevel,
   quickLevel,
   quickRoutineReason,
-  quickRoutine, retained, onRegister,
+  quickRoutine, retained, slotReviews, onRegister,
   setStep,
   startQuickJourneyFeedback,
 }) {
@@ -95,7 +95,7 @@ export function QuickRecommendScreen({
         {!hasCandidates && <p className="text-sm text-slate-700">편했던 제품은 그대로 유지해요. 사용 중 자극이 있었다면 새 제품을 더하기 전에 그 제품부터 확인해요.</p>}
         <RoutinePlan
           products={quickRoutine.products}
-          retained={retained} onRegister={onRegister}
+          retained={retained} slotReviews={slotReviews} onRegister={onRegister}
           userContext={{
             level: quickLevel,
             isSensitive: false,

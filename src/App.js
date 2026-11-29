@@ -1,4 +1,4 @@
-import { getRecordedRoutineCards } from "./components/RoutinePlan";
+import { getRecordedRoutineCards, getRoutineSlotReviews } from "./components/RoutinePlan";
 import { useBasicRoutineTrial } from "./hooks/useBasicRoutineTrial";
 import { useRef } from "react";
 import { SupportCenter } from "./components/SupportCenter";
@@ -148,6 +148,7 @@ export default function App() {
     setStep("routineReviewFromResult");
   };
   const retainedRoutineCards = () => getRecordedRoutineCards(currentRoutine.entries, personalProductFeedback);
+  const routineSlotReviews = () => getRoutineSlotReviews(currentRoutine.entries, personalProductFeedback);
   return (
     <div className="min-h-screen bg-paper text-ink">
       <Header resetFlow={resetFlow} isStart={step === "start"} onSupport={openSupport} />
@@ -225,7 +226,7 @@ export default function App() {
             quickLevel={quickLevel}
             quickRoutineReason={quickRoutineReason}
             quickRoutine={quickRoutine}
-            retained={retainedRoutineCards()}
+            retained={retainedRoutineCards()} slotReviews={routineSlotReviews()}
             onRegister={openResultRoutineReview}
             setStep={setStep}
             startQuickJourneyFeedback={startQuickJourneyFeedback}
@@ -293,7 +294,7 @@ export default function App() {
             finalSkinProfile={finalSkinProfile}
             activeIssueGuide={activeIssueGuide}
             surveyRoutine={surveyRoutine}
-            retained={retainedRoutineCards()}
+            retained={retainedRoutineCards()} slotReviews={routineSlotReviews()}
             onRegister={openResultRoutineReview}
             surveyUserContext={surveyUserContext}
             surveyResult={surveyResult}
@@ -309,7 +310,7 @@ export default function App() {
           <StarterScreen
             starterRoutineInfo={starterRoutineInfo}
             starterRoutine={starterRoutine}
-            retained={retainedRoutineCards()}
+            retained={retainedRoutineCards()} slotReviews={routineSlotReviews()}
             onRegister={openResultRoutineReview}
             userContext={userContext}
             setBaseLevel={setBaseLevel}
@@ -349,7 +350,7 @@ export default function App() {
         )}
 
         {step === "savedRecheck" && latestSavedRecheck && (
-          <SavedRecheckResult record={latestSavedRecheck} retained={retainedRoutineCards()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
+          <SavedRecheckResult record={latestSavedRecheck} retained={retainedRoutineCards()} slotReviews={routineSlotReviews()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
         )}
         {step === "result" && nextRoutine && (
           <ResultScreen
@@ -363,7 +364,7 @@ export default function App() {
             feedbackAdvice={feedbackAdvice}
             routineReason={routineReason}
             nextRoutine={nextRoutine}
-            retained={retainedRoutineCards()}
+            retained={retainedRoutineCards()} slotReviews={routineSlotReviews()}
             onRegister={openResultRoutineReview}
             userContext={userContext}
             ingredients={ingredients}

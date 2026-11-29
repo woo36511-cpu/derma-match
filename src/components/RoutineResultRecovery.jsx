@@ -1,4 +1,3 @@
-import { ProductCard } from "./ProductCard";
 import { SurveyChoice } from "./SurveyChoice";
 import { SkinPhotoSurfaceCheck } from "./SkinPhotoSurfaceCheck";
 
@@ -18,7 +17,7 @@ export function RoutineAnswerFollowUp({ questions, answers, onAnswer, onSave, ch
   </section>;
 }
 
-export function RoutineReactionFollowUp({ rows, statuses, onStatus, alternatives, canCompare }) {
+export function RoutineReactionFollowUp({ rows, statuses, onStatus }) {
   if (!rows.length) return null;
   return <section id="routine-reaction-follow-up" tabIndex={-1} className="care-panel scroll-mt-24 space-y-4" aria-label="현재 제품 반응 다시 확인">
     <h2 className="font-bold">불편했던 제품의 지금 상태를 확인해요</h2>
@@ -32,13 +31,7 @@ export function RoutineReactionFollowUp({ rows, statuses, onStatus, alternatives
           <option value="settled">제품을 쓰고 있지만 지금은 편안해요</option>
         </select>
       </label>
-      {canCompare && statuses[product.id] === "stopped" && (alternatives[product.id] ?
-        <div className="space-y-2">
-          <p className="text-sm">같은 단계의 대체 후보예요. 사용 반응에는 개인차가 있어요.</p>
-          <ProductCard product={alternatives[product.id]} categoryKey={alternatives[product.id].category} />
-          {alternatives[product.id].ingredientDisclosure && <a className="text-sm underline"
-            href={alternatives[product.id].ingredientDisclosure} target="_blank" rel="noreferrer">국내 판매처 전성분 고시 보기</a>}
-        </div> : <p className="text-sm">이 단계에서 확인된 조건을 만족하는 대체품은 아직 없어요.</p>)}
+
     </div>)}
   </section>;
 }

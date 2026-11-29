@@ -13,7 +13,7 @@ export function SurveyResultScreen({
   safety, symptomAssessment, onSymptomRecheck,
   finalSkinProfile,
   activeIssueGuide,
-  surveyRoutine, retained, onRegister,
+  surveyRoutine, retained, slotReviews, onRegister,
   surveyUserContext,
   surveyResult,
   setSurveyAnswers,
@@ -38,7 +38,7 @@ export function SurveyResultScreen({
           desc="필요한 카테고리의 후보를 확인하세요. 기존 제품이 편안하면 바꿀 필요는 없고, 토너·세럼은 필수가 아니에요. 새 제품은 하나씩 확인하세요."
         />
 
-        <RoutinePlan products={surveyRoutine.products} retained={retained} onRegister={onRegister} userContext={surveyUserContext} />
+        <RoutinePlan products={surveyRoutine.products} retained={retained} slotReviews={slotReviews} onRegister={onRegister} userContext={surveyUserContext} />
       </div>
 
       {activeIssueGuide?.careLevel === "basic_care" && <SkinIssueGuideCard guide={activeIssueGuide} />}
