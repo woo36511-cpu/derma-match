@@ -799,6 +799,7 @@ test("the survey saves selected recommendation categories and restores a sunscre
   expect(record.routine).toEqual({ toner: expect.any(Number), sunscreen: "lookup:skin1004:322" });
   cleanup(); render(<App />); click("최근 결과 다시 보기");
   const routine = within(screen.getByRole("region", { name: "피부타입별 기본 화장품" }));
-  expect(routine.getAllByRole("article").filter(card => !card.closest("details"))).toHaveLength(2);
+  expect(routine.getAllByText("토너", { exact: true }).length).toBeGreaterThan(0);
+  for (const label of ["클렌저", "세럼", "크림"]) expect(routine.queryByText(label, { exact: true })).not.toBeInTheDocument();
   expect(routine.getByRole("article", { name: /히알루-시카 워터핏 선 세럼/ })).toBeVisible();
 });
