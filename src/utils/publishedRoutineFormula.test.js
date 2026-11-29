@@ -4,7 +4,8 @@ import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRo
 import { getRoutineLookupProduct } from "./routineLookup";
 
 test("exact official formulas inform the user's existing routine without assigning a product-fit score", () => {
-  const product = getRoutineLookupProduct("lookup:numbuzin:28");
+  const product = getRoutineLookupProduct("lookup:numbuzin:179");
+  const saved = publishedFormulas[product.id];
   publishedFormulas[product.id] = {
     name: product.name, category: product.category, volume: product.volume, sourceUrl: product.officialUrl,
     checkedAt: new Date().toISOString(), hydrationSignal: true,
@@ -19,6 +20,7 @@ test("exact official formulas inform the user's existing routine without assigni
     expect(readOfficialFormula(null, { ...product, volume: "100ml" })).toBeNull();
     expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/product" })).toBeNull();
   } finally {
-    delete publishedFormulas[product.id];
+    if (saved) publishedFormulas[product.id] = saved;
+    else delete publishedFormulas[product.id];
   }
 });
