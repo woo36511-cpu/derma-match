@@ -2,7 +2,6 @@ import { getRecordedRoutineCards, RoutinePlan } from "../components/RoutinePlan"
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { getIngredientFamilies, hasIntensiveActives } from "../utils/ingredientCompatibility";
-import { ProductCard } from "../components/ProductCard";
 import { RoutineAnswerFollowUp, RoutineReactionFollowUp } from "../components/RoutineResultRecovery";
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import { RoutineRecheckNotice } from "../components/RoutineRecheckNotice";
