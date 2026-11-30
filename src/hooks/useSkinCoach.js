@@ -48,7 +48,7 @@ import { useConcernCheck, isConcernCheckRecord } from "./useConcernCheck";
 import { useSymptomCheck, isSymptomCheckRecord } from "./useSymptomCheck";
 import { applyRoutineSafety, getRoutineSafety, getFeedbackRoutineSafety, feedbackNeedsSymptomReview } from "../utils/symptomAssessment";
 import { useCurrentRoutine } from "../components/CurrentRoutineReview";
-import { getCurrentRoutineContext, buildRoutineSurveyContext } from "../utils/currentRoutineReview";
+import { getCurrentRoutineContext } from "../utils/currentRoutineReview";
 import { readRoutineSurveyContext } from "../data/routineSurveyContext";
 import { getRoutinePreferences } from "../utils/routineAdvice";
 
@@ -665,7 +665,7 @@ export function useSkinCoach() {
 
   const handlePrevSurvey = () => {
     if (surveyIndex === 0) {
-      setStep(simpleMode && readRoutineSurveyContext(surveyAnswers.routineIntake) ? "routineIntake" : "start");
+      setStep("start");
       return;
     }
 
@@ -814,18 +814,8 @@ export function useSkinCoach() {
   };
   const continueFromSkinPhoto = features => {
     setSkinPhotoFeatures(features);
-    setStep("routineIntake");
-  };
-  const completeRoutineIntake = (use, serumPreference, checkedEntries = currentRoutine.entries, routineScope, requestedSlots) => {
-    const routineIntake = buildRoutineSurveyContext(use, checkedEntries, serumPreference, routineScope, requestedSlots);
-    if (!routineIntake) return;
-    setSurveyAnswers(previous => {
-      if (JSON.stringify(previous.routineIntake) === JSON.stringify(routineIntake)) return previous;
-      const next = { ...previous, routineIntake };
-      for (const field of ["routineOilTiming", "routineDryTiming", "routineDryArea"]) delete next[field];
-      return cleanVersionedSurveyAnswers(ADAPTIVE_SURVEY_VERSION, next);
-    });
-    setSurveyIndex(0); setStep("survey");
+    setSurveyIndex(0);
+    setStep("survey");
   };
   const saveSimpleSkinRecord = record => {
     persistRecord(record);
@@ -852,7 +842,7 @@ export function useSkinCoach() {
   };
 
   return {
-    skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, completeRoutineIntake, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
+    skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
     symptomCheck, concernCheck, moisturizerObservation, routineSafety, feedbackSafety, quickSafety, startSymptomRecheck,
     continueFeedback: () => feedbackNeedsSymptomReview(answers) ? symptomCheck.begin("recheck") : setStep("recheck"),
     account,
