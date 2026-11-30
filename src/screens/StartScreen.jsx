@@ -116,13 +116,16 @@ export function StartScreen({
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-700 sm:text-base">
               여드름, 좁쌀, 블랙헤드, 모낭염처럼 보이는 돌기부터 자국과 흉터까지. 지금 피부 고민에 맞는 제품과 관리 선택지를 확인해요.
             </p>
-            <div className="mt-6 flex flex-wrap gap-2.5">
-              <button type="button" onClick={() => {
-                setActiveJourneyId(null);
-                startSimpleSkinCare();
-              }} className="inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-forest-700 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-forest-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest-700 sm:w-auto sm:text-base">
-                설문조사로 시작 <span aria-hidden="true">→</span>
-              </button>
+            <div className="mt-6 flex flex-wrap items-start gap-2.5">
+              <div className="w-full sm:w-auto">
+                <button type="button" aria-describedby="survey-photo-optional" onClick={() => {
+                  setActiveJourneyId(null);
+                  startSimpleSkinCare();
+                }} className="inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-forest-700 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-forest-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest-700 sm:w-auto sm:text-base">
+                  내 피부에 맞는 루틴 받기 <span aria-hidden="true">→</span>
+                </button>
+                <p id="survey-photo-optional" className="mt-2 text-center text-sm text-slate-600">사진 없이 시작할 수 있어요.</p>
+              </div>
               <button type="button" onClick={() => setStep("basicRoutineTrial")} className="care-secondary w-full sm:w-auto">
                 모든 게 귀찮은 분들을 위해
               </button>
