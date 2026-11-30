@@ -545,3 +545,15 @@ test("photo backfill selects product metadata after a global store logo", () => 
   assert.equal(productPhoto(html, url, url.hostname), photo);
   assert.equal(productPhoto(html, new URL("/product/item/1349/", url), url.hostname), null);
 });
+
+test("Curest keeps domestic facial singles and skips explicit export and topical body products", () => {
+  const store = { type: "cafe", domain: "www.curest.co.kr", brand: "큐어레스트", alias: "Curest" };
+  const sitemap = `<urlset>
+    <url><loc>https://www.curest.co.kr/product/큐어레스트-뉴트리션-앰플-30ml/34/</loc></url>
+    <url><loc>https://www.curest.co.kr/product/큐어레스트-하이드레이팅-앰플-30ml/38/</loc></url>
+    <url><loc>https://www.curest.co.kr/product/큐어레스트-수출용-하이드레이팅-토너-200ml/119/</loc></url>
+    <url><loc>https://www.curest.co.kr/product/큐어레스트-닥터페인-핫-크림/15/</loc></url>
+  </urlset>`;
+  assert.deepEqual(extractOfficialListings(sitemap, "curest", store, true).map(p => p.id),
+    ["lookup:curest:34", "lookup:curest:38"]);
+});
