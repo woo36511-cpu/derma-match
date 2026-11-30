@@ -18,9 +18,9 @@ export function Header({ resetFlow, isStart = false, onSupport }) {
           </div>
         </div>
         <div className="relative flex shrink-0 flex-wrap items-center justify-end gap-1.5 sm:gap-2">
-          {onSupport && <button type="button" onClick={onSupport} className="care-secondary whitespace-nowrap px-2.5 text-xs sm:px-4 sm:text-sm">고객센터</button>}
+          {onSupport && <button type="button" data-usage-feature="feature_support" onClick={onSupport} className="care-secondary whitespace-nowrap px-2.5 text-xs sm:px-4 sm:text-sm">고객센터</button>}
           <details>
-            <summary className="care-secondary cursor-pointer list-none whitespace-nowrap px-2.5 text-xs [&::-webkit-details-marker]:hidden sm:px-4 sm:text-sm">
+            <summary data-usage-feature="feature_bookmark" className="care-secondary cursor-pointer list-none whitespace-nowrap px-2.5 text-xs [&::-webkit-details-marker]:hidden sm:px-4 sm:text-sm">
               <span aria-hidden="true" className="mr-1">☆</span>즐겨찾기
             </summary>
             <div className="absolute right-0 top-full z-20 mt-2 w-64 max-w-[calc(100vw_-_2rem)] rounded-xl border border-line bg-white p-4 text-sm shadow-lg">

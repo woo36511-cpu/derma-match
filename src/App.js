@@ -135,7 +135,19 @@ export default function App() {
     routineReason,
     ingredients,
   } = useSkinCoach();
-  useUsageFunnel(step, step === "survey" && Boolean(currentSurveyQuestion));
+  const { beginSurvey, markSurveyStage, markFeature } = useUsageFunnel(
+    step, currentSurveyQuestion ? surveyIndex : null, currentIssueQuestion ? issueIndex : null
+  );
+  const startTrackedSurvey = () => {
+    beginSurvey();
+    startSimpleSkinCare();
+  };
+  const handleFeatureClick = event => {
+    const control = event.target.closest?.("[data-usage-feature]");
+    if (control && !control.disabled && control.getAttribute("aria-expanded") !== "true") {
+      markFeature(control.dataset.usageFeature);
+    }
+  };
   const lastSymptom = symptomCheck.latestRecord;
   const basicTrial = useBasicRoutineTrial(ownerKey, account.user?.id);
   const routineReview = {
@@ -164,7 +176,12 @@ export default function App() {
     setStep("procedureGuide");
   };
   return (
-    <div className="min-h-screen bg-paper text-ink">
+    <div className="min-h-screen bg-paper text-ink" onClickCapture={handleFeatureClick}
+      onChangeCapture={event => {
+        if (event.target.id === "routine-lookup-input" && event.target.value.trim().length >= 2) {
+          markFeature("feature_product_search");
+        }
+      }}>
       <Header resetFlow={resetFlow} isStart={step === "start"} onSupport={openSupport} />
       <AccountPanel account={account} />
 
@@ -173,14 +190,14 @@ export default function App() {
         {step === "symptomResult" && <SymptomResultScreen check={symptomCheck} setStep={setStep} currentRoutine={currentRoutineContext} personalProductFeedback={personalProductFeedback} routineReview={routineReview}
           onRecordConcern={symptomCheck.returningToConcernCheck ? concernCheck.resume : concernCheck.canStart ? concernCheck.start : undefined} />}
         {step === "concernCheck" && <ConcernCheckScreen check={concernCheck} onHome={() => setStep("start")} onDetailedFeedback={startSavedFeedback} />}
-        {step === "moisturizerObservation" && <MoisturizerObservationScreen key={JSON.stringify([account.user?.id, moisturizerObservation.record?.id, moisturizerObservation.offer?.kind])} observation={moisturizerObservation} routineReview={routineReview} onRecommend={startSimpleSkinCare} onHome={() => setStep("start")} />}
-        {step === "procedureGuide" && <ProcedureGuide initialTopic={procedureTopic.current} onBack={() => setStep(procedureReturn.current)} onStart={startSimpleSkinCare} />}
+        {step === "moisturizerObservation" && <MoisturizerObservationScreen key={JSON.stringify([account.user?.id, moisturizerObservation.record?.id, moisturizerObservation.offer?.kind])} observation={moisturizerObservation} routineReview={routineReview} onRecommend={startTrackedSurvey} onHome={() => setStep("start")} />}
+        {step === "procedureGuide" && <ProcedureGuide initialTopic={procedureTopic.current} onBack={() => setStep(procedureReturn.current)} onStart={startTrackedSurvey} />}
         {step === "start" && (
           <StartScreen
             basicTrial={basicTrial}
             onProcedureGuide={openProcedureGuide}
             startCheckedFlow={startCheckedFlow}
-            startSimpleSkinCare={startSimpleSkinCare}
+            startSimpleSkinCare={startTrackedSurvey}
             setQuickLevel={setQuickLevel}
             startSymptomRecheck={startSymptomRecheck}
             symptomCheck={symptomCheck}
@@ -207,7 +224,7 @@ export default function App() {
           blocked={routineReview.safetyBlocked} currentRoutine={currentRoutineContext} personalProductFeedback={personalProductFeedback}
           onHome={() => setStep("start")} />}
         {["routineReview", "routineReviewFromResult"].includes(step) && <div className="space-y-4">
-          <RoutineProductLookup {...routineReview} onStartSurvey={startSimpleSkinCare}
+          <RoutineProductLookup {...routineReview} onStartSurvey={startTrackedSurvey}
             categoryChoices={step === "routineReviewFromResult" ? routineReviewReturn.current?.categoryChoices : undefined} />
           <button type="button" onClick={() => setStep(step === "routineReviewFromResult" ? routineReviewReturn.current?.step ?? "start" : "start")} className="rounded-xl border px-4 py-3 text-sm font-semibold">{step === "routineReviewFromResult" ? "결과로 돌아가기" : "시작 화면으로"}</button>
         </div>}
@@ -248,7 +265,10 @@ export default function App() {
             startQuickJourneyFeedback={startQuickJourneyFeedback}
           />
         ))}
-        {step === "skinPhotoStart" && <SkinPhotoStartScreen key={ownerKey} onContinue={continueFromSkinPhoto} onBack={() => setStep("start")} />}
+        {step === "skinPhotoStart" && <SkinPhotoStartScreen key={ownerKey} onContinue={features => {
+          markSurveyStage(features.length ? "photo_used" : "photo_skipped");
+          continueFromSkinPhoto(features);
+        }} onBack={() => setStep("start")} />}
         {step === "routineIntake" && <RoutineIntakeScreen key={ownerKey} previous={readRoutineSurveyContext(surveyAnswers.routineIntake)}
           routineReview={routineReview} onNext={completeRoutineIntake} onBack={() => setStep("start")} />}
 
@@ -272,7 +292,7 @@ export default function App() {
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} routineReview={routineReview} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startSimpleSkinCare} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} routineReview={routineReview} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen

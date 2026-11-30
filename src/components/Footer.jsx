@@ -31,7 +31,7 @@ export function Footer({ onSupport }) {
 
         </div>
 
-        {onSupport && <button type="button" className="text-sm font-semibold text-forest-900 underline underline-offset-4" onClick={onSupport}>고객센터 · 의견 남기기</button>}
+        {onSupport && <button type="button" className="text-sm font-semibold text-forest-900 underline underline-offset-4" data-usage-feature="feature_support" onClick={onSupport}>고객센터 · 의견 남기기</button>}
 
         <CatalogRefreshStatus />
 
@@ -42,7 +42,7 @@ export function Footer({ onSupport }) {
           <p>쿠팡에서 쇼핑할 일이 있다면 아래 링크를 이용해 주세요. 디얼신스를 더 열심히 만들 힘이 돼요.</p>
           <p className="mt-1 text-xs text-slate-700">쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
           <a className="mt-2 inline-block font-semibold underline underline-offset-4"
-            href="https://link.coupang.com/a/iRsPawjcNU" target="_blank" rel="sponsored noopener noreferrer">쿠팡으로 제작 응원하기</a>
+            data-usage-feature="feature_support_shop" href="https://link.coupang.com/a/iRsPawjcNU" target="_blank" rel="sponsored noopener noreferrer">쿠팡으로 제작 응원하기</a>
         </section>
       </div>
     </footer>
