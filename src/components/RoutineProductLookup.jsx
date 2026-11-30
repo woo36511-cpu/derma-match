@@ -64,15 +64,6 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
       <p className="mt-1 text-sm text-slate-600">등록된 {routineLookupCount}개 중 제품을 찾아 담고, 실제 사용 반응을 기준으로 유지할 것과 점검할 것을 나눠봐요.</p>
       <p className="mt-1 text-xs text-slate-600">국내 공식 전성분이 제품명과 용량에 정확히 일치하면 설문에 함께 반영해요.</p>
     </div>
-    <div ref={reviewRef}><CurrentRoutineReview {...{ routine, profile, savedAt, safetyBlocked, onStartSurvey, personalProductFeedback }} /></div>
-    {isFull && <p className="text-sm text-slate-600">최대 {CURRENT_ROUTINE_LIMIT}개까지 담을 수 있어요. 더 담으려면 지금 쓰지 않는 제품을 빼주세요.</p>}
-    {categoryChoices && <div role="group" aria-label="찾을 제품 종류" className="flex flex-wrap gap-2">
-      {[["", "전체"], ...Object.entries(categoryChoices)].map(([value, label]) => (
-        <button key={value} type="button" aria-pressed={selectedCategory === value}
-          onClick={() => { setSearchCategory(value); setAllInOneOnly(false); setManualCategory(""); setVisibleCount(12); }}
-          className={`care-secondary ${selectedCategory === value ? "border-forest-700 bg-forest-50" : ""}`}>{label}</button>
-      ))}
-    </div>}
     <div>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <label htmlFor="routine-lookup-input" className="text-sm font-semibold">브랜드나 제품명</label>
@@ -82,6 +73,14 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
       <input id="routine-lookup-input" type="search" maxLength={100} value={query} onChange={event => { setQuery(event.target.value); setVisibleCount(12); }}
         placeholder={selectedCategory ? `브랜드나 ${categoryChoices[selectedCategory]} 이름` : "예: 독도 클렌징 밀크"} className="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-700" />
     </div>
+    {isFull && <p className="text-sm text-slate-600">최대 {CURRENT_ROUTINE_LIMIT}개까지 담을 수 있어요. 더 담으려면 지금 쓰지 않는 제품을 빼주세요.</p>}
+    {categoryChoices && <div role="group" aria-label="찾을 제품 종류" className="flex flex-wrap gap-2">
+      {[["", "전체"], ...Object.entries(categoryChoices)].map(([value, label]) => (
+        <button key={value} type="button" aria-pressed={selectedCategory === value}
+          onClick={() => { setSearchCategory(value); setAllInOneOnly(false); setManualCategory(""); setVisibleCount(12); }}
+          className={`care-secondary ${selectedCategory === value ? "border-forest-700 bg-forest-50" : ""}`}>{label}</button>
+      ))}
+    </div>}
     <button type="button" aria-pressed={allInOneOnly} onClick={() => { setAllInOneOnly(value => !value); setVisibleCount(12); }} className={`care-secondary ${allInOneOnly ? "border-forest-700 bg-forest-50" : ""}`}>올인원</button>
     <p role="status" className="text-sm text-slate-600">
       {!started && !allInOneOnly ? "두 글자 이상 입력해요." : total === 0
@@ -104,7 +103,7 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
           <div className="mt-2 flex flex-wrap items-center gap-2">
             <button type="button" data-usage-feature="feature_product_add" disabled={added || isFull} aria-label={`${actionName} ${added ? "내 루틴에 담음" : "내 루틴에 담기"}`}
               onClick={() => routine.add(makeCurrentRoutineEntry(product))}
-              className="rounded-lg bg-emerald-900 px-3 py-2 text-xs font-semibold text-white disabled:bg-slate-100 disabled:text-slate-600">
+              className="min-h-11 rounded-lg bg-emerald-900 px-3 py-2 text-sm sm:min-h-0 sm:text-xs font-semibold text-white disabled:bg-slate-100 disabled:text-slate-600">
               {added ? "내 루틴에 담음" : "내 루틴에 담기"}
             </button>
             <CopyProductName name={product.name} />
@@ -127,5 +126,6 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
       : <DetailDisclosure title="목록에 없는 제품 직접 추가">{manualForm}</DetailDisclosure>)}
     {brandDiscoveryAvailable && <BrandDiscoveryRequest key={query.trim()} query={query.trim()} />}
     {signedIn && <ProductReviewHistory />}
+    <div ref={reviewRef}><CurrentRoutineReview {...{ routine, profile, savedAt, safetyBlocked, onStartSurvey, personalProductFeedback }} /></div>
   </section>;
 }

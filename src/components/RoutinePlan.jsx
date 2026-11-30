@@ -112,7 +112,7 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
         const proposed = review?.alternative ?? (blocked || review?.irritation ? null : products[slot]);
         const candidate = proposed && !review?.items.some(item => item.id === proposed.id || item.name === proposed.name) ? proposed : null;
         const sunscreenWithoutName = slot === "sunscreen" && declaredSunscreen && !current.length;
-        return <section key={slot} aria-label={label + " 단계"} className="space-y-2 rounded-xl border border-line p-3">
+        return <section key={slot} aria-label={label + " 단계"} className="min-w-0 space-y-2 rounded-xl border border-line p-3">
           <h3 className="font-bold"><span aria-hidden="true" className="mr-2 text-xs text-forest-800">0{index + 1}</span>{label}</h3>
           <p className="text-xs text-slate-600">{actions[slot]}</p>
           {sunscreenWithoutName && <p className="text-sm text-slate-700">선크림을 쓰고 있다고 답했어요. 제품명을 등록하면 이 단계에서 확인할 수 있어요.</p>}
@@ -140,7 +140,7 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
               : requested?.length && !requested.includes(slot) ? "이 단계는 새 추천을 선택하지 않았어요."
               : "지금 조건에 맞는 새 제품 후보가 없어요."}</p>
           </>}
-          {onRegister && <button type="button" className="text-sm font-semibold text-forest-900 underline" onClick={() => onRegister(slot)}>
+          {onRegister && <button type="button" className="inline-flex min-h-11 items-center text-sm font-semibold text-forest-900 underline sm:min-h-0" onClick={() => onRegister(slot)}>
             {current.length || review?.items.length ? `등록한 ${label} 관리하기` : `사용 중인 ${label} 등록하기`}
           </button>}
         </section>;

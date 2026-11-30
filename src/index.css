@@ -26,10 +26,22 @@ body {
   }
 
   .care-panel {
-    @apply min-w-0 rounded-2xl border border-line bg-white p-5 sm:p-7;
+    @apply min-w-0 rounded-2xl border border-line bg-white p-4 sm:p-7;
+  }
+
+  .care-step-actions {
+    @apply grid grid-cols-[auto_minmax(0,1fr)] gap-2 sm:flex sm:justify-between sm:gap-3;
   }
 
   .care-secondary {
     @apply inline-flex min-h-11 items-center justify-center rounded-xl border border-line bg-white px-4 py-2 text-center text-sm font-semibold text-ink transition-colors hover:bg-forest-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700;
+  }
+}
+
+@media (max-width: 639px) {
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: 16px;
   }
 }

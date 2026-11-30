@@ -255,8 +255,12 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     <section className="rounded-[1.75rem] bg-forest-900 p-5 text-white sm:p-8" aria-labelledby="simple-result-title">
       <p className="text-xs font-semibold tracking-wide text-forest-100">내 피부 관리 결과</p>
       <h1 id="simple-result-title" ref={heading} tabIndex={-1} className="mt-2 scroll-mt-28 text-2xl font-bold tracking-tight focus:outline-none sm:text-3xl">{profile.skinType}</h1>
-      <p className="mt-1 text-xs text-forest-100">먼저 당김과 유분에 맞춰 루틴의 보습감을 골랐어요. 성분과 트러블 관리는 답변한 고민을 기준으로 보여드려요.</p>
+      <p className="mt-2 text-sm text-forest-100">먼저 당김과 유분에 맞춰 루틴의 보습감을 골랐어요. 성분과 트러블 관리는 답변한 고민을 기준으로 보여드려요.</p>
     </section>
+    {!routineBlocked && <nav aria-label="추천 결과 바로가기" className="flex flex-wrap gap-2 sm:hidden">
+      <a href="#basic-product-candidates" className="care-secondary">아침·저녁 루틴</a>
+      {cosmeticSuggestion && cosmeticSection && <a href="#cosmetic-add-on" className="care-secondary">추가 성분</a>}
+    </nav>}
     {routineBlocked && resultGuidance}
     <section id="basic-product-candidates" className="scroll-mt-24 space-y-4" aria-label={routineBlocked ? "기초 루틴 보류" : "피부타입별 기본 화장품"}>
       <h2 className="text-xl font-bold text-forest-900 sm:text-2xl">아침·저녁 추천 루틴</h2>
@@ -737,7 +741,7 @@ export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, 
         </select>
       </label>)}
     </fieldset>}
-    <div className="flex justify-between gap-3"><button type="button" className="care-secondary" onClick={onPrev}>이전</button>
+    <div className="care-step-actions"><button type="button" className="care-secondary" onClick={onPrev}>이전</button>
       <PrimaryButton disabled={question.multiple ? !selected.length : !answer} onClick={onNext}>{index === total - 1 ? "기본 루틴과 추가 관리 보기" : "다음"}</PrimaryButton></div>
   </div>;
 }
