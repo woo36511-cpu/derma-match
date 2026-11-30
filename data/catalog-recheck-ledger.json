@@ -98,24 +98,53 @@
       "checkedAt": "2026-12-01",
       "result": "unsupported_catalog",
       "reason": "공식 한국몰 제품 유형 목록에서 클렌저·토너·모이스처라이저를 확인했다. 현재 후보 수집기의 Cafe24·고도몰 경로 형식과 맞지 않고 점검한 sitemap.xml은 빈 응답이었다."
+    },
+    {
+      "brand": "비원츠",
+      "url": "https://www.innonmall.com/goods/goods_list.php?brandCd=013",
+      "robots": "https://www.innonmall.com/robots.txt",
+      "sitemap": "https://www.innonmall.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "unsupported_catalog",
+      "reason": "HK이노엔 공식 다중 브랜드 몰. 브랜드 전용 경로는 brandCd=013이며 후보 등록기의 고도몰 지원 형식은 cateCd 숫자 경로다. 공유 뷰티 008001·사이트맵을 후보로 사용하지 않았다. 해당 페이지의 크림 1000000915와 수분 선크림 1000001111 등은 후속 전용 경로 검증 대상이다."
+    },
+    {
+      "brand": "비긴스 바이 정샘물",
+      "url": "https://www.jsmbeauty.com/index.html",
+      "robots": "https://www.jsmbeauty.com/robots.txt",
+      "sitemap": "https://www.jsmbeauty.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "unsupported_catalog",
+      "reason": "공식 다중 브랜드 몰에서 비긴스 국내 토너 2254028·2244520 및 선크림 2250012의 공식 고시를 확인했다. 현재 등록 후보 스키마에서 메이크샵 전용 카탈로그 경로가 지원되지 않고 sitemap.xml은 오류 응답이었다."
+    },
+    {
+      "brand": "멜릭서",
+      "url": "https://kr.melixirskincare.com/product/list.html?cate_no=66",
+      "robots": "https://kr.melixirskincare.com/robots.txt",
+      "sitemap": "https://kr.melixirskincare.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_identity_needs_review",
+      "reason": "국내 공식 스킨케어 66, 선케어 108, 전체 112와 사이트맵을 대조했다. 개별 상세 34·48·59·72·218·219·228·241·377·378·395를 확인했다. 기존 수집기가 1+1 행사 SKU 219를 용량 없는 별도 선크림으로 반환하고, 제품명이 미스트 세럼인 SKU 395를 토너로 분류한다. 상세 처방 검증기는 이 묶음에서 규격과 전성분을 확인하지 못했다. 제품·용량 중복과 분류를 해소할 때까지 등록을 보류한다."
     }
   ],
   "nextTargets": [
     {
-      "id": 51,
-      "name": "마녀공장 갈락 나이아신 3.0 에센스",
-      "volume": "60ml",
-      "version": "기존 국내 전성분 57965bdded825571bdbbe86eef1aa11ed017c13b15959af0eaa4a2670cf5df7e, 현행 SKU 대조 전",
+      "id": 4,
+      "name": "세타필 젠틀 스킨 클렌저",
+      "volume": "473ml",
+      "version": "기존 국내 473ml FIL.1747.V00, 전성분 898c663cd9f3aae78c0b68179560364961258134c945fa53d033dd11a6fbc55c. 현행 대조 전.",
       "evidencePath": "src/data/products.js",
-      "reason": "오래 대기 중인 실제 추천 세럼의 국내 판매, 현행 처방 및 피부 고민 적합도 우선 재검수."
+      "reason": "오래 기다린 운영 추천 세안제의 공식 국내 473ml SKU·얼굴 사용·처방·헹군 후 보습 근거를 확인한다.",
+      "sourceUrl": "https://www.cetaphil.co.kr/cleansers/젠틀-스킨-클렌저/KR_302990110227.html"
     },
     {
-      "id": "lookup:skin1004:322",
-      "name": "스킨1004 마다가스카르 센텔라 히알루-시카 워터핏 선 세럼",
-      "volume": "50ml",
-      "version": "국내 SKU 322, 최신 포장과 공식 시험·전성분 해시 대조 전",
-      "evidencePath": "src/data/reviewedSunscreen.js",
-      "reason": "기존 선크림 대체 옵션의 국내 현행 판매·처방과 SPF·PA 및 수분감 근거를 확인한다."
+      "id": 57,
+      "name": "일리윤 세라마이드 아토 수딩 젤",
+      "volume": "175ml",
+      "version": "기존 국내 175ml SKU 222071, 전성분 a63c2f58156a826642101d983a4f6952efafab0a60b163f76466a19a6ef25376. 현행 대조 전.",
+      "evidencePath": "src/data/catalogExpansion.json",
+      "reason": "국내 현행 판매·얼굴 사용과 보습·마무리감 근거를 확인한다.",
+      "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=24772"
     }
   ],
   "records": [
@@ -797,6 +826,164 @@
         "limit": "공식 상세에 인용된 설문회 집계의 검증 가능성만 확인했다. 버전, 표본 모집과 제공 여부, 중복·광고를 개별적으로 확인할 수 없어 집계와 추천 점수에 반영하지 않았다."
       },
       "reason": "국내 50ml 검색 및 기존 아침 자외선 차단 선택지 범위에서 재검수 통과. 새 추천 ID, 수분감 단계나 사용감 점수는 부여하지 않는다."
+    },
+    {
+      "id": 51,
+      "lookupIds": [
+        "lookup:manyo:1000000233"
+      ],
+      "name": "마녀공장 갈락 나이아신 3.0 에센스",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "1000000233",
+        "volume": "60ml",
+        "formulaSha256": "57965bdded825571bdbbe86eef1aa11ed017c13b15959af0eaa4a2670cf5df7e",
+        "label": "국내 3.0 60ml 단품, 제조일 표기 2026-04-01, 전성분 24종. 2.0 50ml 제외.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://m.manyo.co.kr/goods/goods_view.php?goodsNo=1000000233",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_single_unit_formula_and_sale_listing_via_indexed_official_detail"
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_view.php?goodsNo=1000000233",
+          "checkedAt": "2026-12-01",
+          "status": "official_workflow_source_unavailable"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1083357151",
+          "checkedAt": "2026-12-01",
+          "status": "retailer_republishes_brand_absorption_summary"
+        }
+      ],
+      "moistureFit": {
+        "target": "피부톤 관리가 우선이고 물처럼 가벼운 에센스를 선호하는 사람의 비교 대상. 피부의 당김·유분별 수분감 단계는 미확인.",
+        "textureAndFinish": "유통 상세는 묽고 끈적임이 적은 제형으로 안내한다. 현행 60ml의 실제 마무리감은 미확인.",
+        "perceivedHydration": "동일 처방의 버전을 확인한 사용감 집계가 없어 미확인.",
+        "objectiveHydration": "2024년 흡수 시험은 흡수도·깊이·속도 평가다. 동일 처방의 수분량·보습 지속 시간 측정은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "나이아신아마이드",
+          "갈락토미세스발효여과물",
+          "아세틸글루코사민",
+          "아데노신"
+        ],
+        "purpose": "국내 미백·주름개선 기능성 표시를 확인했다. 피부톤 관리의 근거는 나이아신아마이드와 아세틸글루코사민 관련 인체 연구이며 표시와 연구의 적용 한계를 분리했다.",
+        "concentration": "국내 전성분 표기 나이아신아마이드 4%, 갈락토미세스발효여과물 81.9%. 아세틸글루코사민·아데노신 함량 미확인.",
+        "application": "얼굴에 펴 바르고 흡수시키는 세럼 단계 제품."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1111/j.1365-2133.2009.09477.x",
+          "scope": "기제 대조 무작위 이중맹검 연구. 얼굴 색소 불균일이 있는 여성 202명을 시험군·대조군 각 101명에 배정했다. 4% 나이아신아마이드·2% 아세틸글루코사민이 든 아침 SPF 15 로션과 밤 크림을 바르게 하고 얼굴 과색소침착을 평가했다.",
+          "limit": "나이아신아마이드 농도만 일치한다. 아세틸글루코사민 함량과 기제, 아침·저녁 병용 방식이 제품과 달라 완제품 개선량이나 수분감으로 환산할 수 없다."
+        },
+        {
+          "url": "https://doi.org/10.1111/j.1467-2494.2006.00349.x",
+          "scope": "45–65세 여성 126명 대상 무작위 맹검. 아데노신 크림·용해 필름을 사용하고 위약과 비교했다. 2개월 동안 하루 두 번 도포하고 눈가와 미간 주름을 FOITS로 측정했다.",
+          "limit": "공개 요약으로 시험 농도를 검증하지 못했고 현행 에센스 함량 및 제형 대응도 미확인이다."
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1083357151",
+          "scope": "P&K 20–59세 여성 20명의 2024년 11월 흡수도·흡수 깊이·속도 시험을 유통 상세에서 확인했다.",
+          "limit": "기존 앰플과 비교하나 전체 방법, 비교 처방, 시험품의 현행 60ml 일치 및 동료심사 원문은 미확인. 이 시험으로 보습이나 민감 피부 적합도를 판단할 수 없다."
+        }
+      ],
+      "caution": "나이아신아마이드 등 같은 목적 성분의 중복 사용을 피한다. 발효 원료·코직애씨드 등 기존 성분 반응과 현재 피부 자극을 고려한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "마녀공장 공식몰",
+          "지그재그의 국내 판매자 상세"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공개 집계 표시만 확인했다. 원문·회원정보를 보관하지 않았다. 개별 처방·제공·광고·중복 판별에 필요한 데이터가 없어 사용감 점수에서 제외했다."
+      },
+      "reason": "공식 단품 판매 목록과 동일 처방이 확인되어 검색과 이력 ID는 유지한다. 기존 수분감 7단계와 추천 점수를 뒷받침할 근거가 부족해 새 톤·주름 추천을 보류한다."
+    },
+    {
+      "id": "lookup:skin1004:322",
+      "lookupIds": [
+        "lookup:skin1004:322"
+      ],
+      "name": "스킨1004 마다가스카르 센텔라 히알루-시카 워터핏 선 세럼",
+      "checkedAt": "2026-12-01",
+      "result": "passed",
+      "version": {
+        "sku": "322",
+        "volume": "50ml",
+        "formulaSha256": "ab69ef2aa9d5b70c93afeffbdb09db17033756bfe945ac71ec60cf4c49856701",
+        "label": "국내 공식 50ml, 한국콜마 / 크레이버코퍼레이션, SPF 50+ PA++++, 현재 공식 고시 42종. 기존 판매처 성분 배열·공개 농도와 다름.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.skin1004korea.com/product/detail.html?product_no=322",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_single_unit_on_sale_official_instock"
+        },
+        {
+          "url": "https://www.skin1004korea.com/web/upload/NNEditor/20250403/Waterfitsunserum50.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_50ml_full_formula_spf_pa_and_brand_study_summary"
+        },
+        {
+          "url": "https://funchreward.com/product/detail.html?product_no=972",
+          "checkedAt": "2026-12-01",
+          "status": "prior_retailer_disclosure_not_used_for_current_formula"
+        }
+      ],
+      "moistureFit": {
+        "target": "당김이 있지만 두꺼운 마무리감이 부담스러운 피부에서 비교할 워터리 선크림. 피부 유형별 수분감 단계 미확인.",
+        "textureAndFinish": "공식 설명은 가볍고 촉촉한 세럼형 선크림. 밀림·잔여감은 새 버전에서 미확인.",
+        "perceivedHydration": "동일 처방으로 확인한 후기 표본이 없어 미확인.",
+        "objectiveHydration": "공식 상세에 2023년 성인 20명 보습량·수분손실 평가지표가 있다. 시험 배치와 현행 고시의 동일성 및 대조군이 확인되지 않아 지속 시간이나 점수로 사용하지 않는다."
+      },
+      "actives": {
+        "verified": [
+          "디에칠아미노하이드록시벤조일헥실벤조에이트",
+          "에칠헥실트리아존",
+          "메칠렌비스-벤조트리아졸릴테트라메칠부틸페놀",
+          "디에칠헥실부타미도트리아존",
+          "나이아신아마이드",
+          "병풀추출물",
+          "소듐하이알루로네이트"
+        ],
+        "purpose": "현행 국내 공식 표시의 UVA·UVB 차단에 사용한다. 병풀 및 히알루론산계 성분 함유는 확인했다. 추가 진정·미백·보습 효과나 민감 피부 적합도는 외삽하지 않는다.",
+        "concentration": "현재 공식 고시에 차단 성분·병풀·히알루론산 농도 미공개. 이전 유통 상세 ppm은 승계하지 않는다.",
+        "application": "얼굴 피부관리 마지막 단계에 바르고 두는 선크림. 국내 SPF 50+ PA++++."
+      },
+      "studies": [
+        {
+          "url": "https://www.skin1004korea.com/web/upload/NNEditor/20250403/Waterfitsunserum50.jpg",
+          "scope": "대한피부과학연구소 2021-11-10~2022-01-07, 본시험 10명, 예비 2명. SPF와 PFA 시험 요약을 현재 50ml 공식 표기와 대조했다. 프로브엠 피부임상연구센터 2023년 성인 20명 연구에서 보습량과 수분손실을 평가했다.",
+          "limit": "시험군 대조 처방·현행 판매 배치 일치 및 동료심사 원문은 미확인. 현재 공식 SPF·PA와 차단 용도만 적용하며 보습 증가폭, 지속 시간과 체감·민감도는 외삽하지 않았다."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "scope": "여성 76명의 무작위 좌우 눈가 대조. 0.1% 히알루론산계 크림과 기제 크림을 하루 두 번 도포해 30·60일 피부 수분량과 탄력을 비교했다.",
+          "limit": "선크림의 실제 함량, 분자량, 기제 및 시험 처방과 동일하지 않으므로 정량 보습 근거로 쓰지 않았다."
+        }
+      ],
+      "caution": "나이아신아마이드 또는 식물 추출물에 대해 이전에 반응했다면 현재 공식 전성분을 먼저 확인한다. 기존 성분·자극 필터 적용.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "스킨1004 공식몰",
+          "글로우픽 제품 상세"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공식 상세의 상품 집계와 공개 플랫폼 제품 식별자만 확인했다. 개별 판매 버전·협찬·중복 여부가 확인되지 않아 집계에 넣지 않았다."
+      },
+      "reason": "현행 SKU에 연결된 국내 고시를 근거로 기존 자외선 차단 선택지를 재검수했다. 기존 유통 상세의 함량·사용감과 보습 자료는 이어받지 않았다. 공식 리뉴얼로 확인된 변경은 없다."
     }
   ]
 }

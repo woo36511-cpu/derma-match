@@ -1,5 +1,6 @@
 import { buildDynamicRoutine, getRankedProductCandidates } from "./routineRecommendation";
 import { trialSunscreen } from "./basicTrialProducts";
+import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import { buildRoutineSurveyContext, getReviewedRoutineProduct, makeManualRoutineEntry } from "./currentRoutineReview";
 import { getRoutineLookupProduct, officialExpansionCount, searchRoutineProducts } from "./routineLookup";
 import { buildRecommendationReasons } from "./recommendationExplanation";
@@ -50,6 +51,17 @@ test("the existing Round Lab trial sunscreen keeps its identity and verified dom
   });
   expect(trialSunscreen.fullIngredients).toHaveLength(40);
   expect(trialSunscreen.hydrationLevel).toBeUndefined();
+});
+
+test("the existing SKIN1004 fallback uses the current Korean 50 ml label without a moisture score", () => {
+  const entry = getRoutineLookupProduct(reviewedSunscreen.id);
+  expect(entry).toMatchObject({ id: "lookup:skin1004:322", category: "sunscreen", volume: "50ml" });
+  expect(reviewedSunscreen.sunProtection).toEqual({ spf: "50+", pa: "++++" });
+  expect(reviewedSunscreen.ingredientDisclosure).toMatch(/^https:\/\/www\.skin1004korea\.com\//);
+  expect(reviewedSunscreen.fullIngredients).toHaveLength(42);
+  expect(reviewedSunscreen.fullIngredients).toContain("병풀추출물");
+  expect(reviewedSunscreen.fullIngredients).not.toContain("병풀추출물(9800ppm)");
+  expect(reviewedSunscreen.hydrationLevel).toBeUndefined();
 });
 
 test("a sunscreen without reviewed moisturizing feel shows no midpoint label or score", () => {

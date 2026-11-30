@@ -12,8 +12,8 @@ const choices = { goal: "tone", comfort: "comfortable", actives: ["none"], exper
 test("the same goal picks a different moisture fit for dry and oily skin", () => {
   const dry = buildCosmeticAddOnPlan(choices, { ...context, profile: { ...profile, skinType: "건성", hydrationLevel: 2 } });
   const oily = buildCosmeticAddOnPlan(choices, context);
-  expect(dry.product.id).toBe(23); expect(oily.product.id).toBe(51);
-  expect(oily.product.hydrationLevel).toBe(7);
+  expect(dry.product.id).toBe(23); expect(oily.product.id).toBe(69);
+  expect(oily.product.hydrationLevel).toBe(6);
   expect(oily.fit).toContain("가벼운 사용감");
 });
 test("irritation, worsening care plans, unknown actives and poor skin data cannot generate add-ons", () => {
@@ -45,17 +45,27 @@ test("explicit cosmetic-first selection suppresses the OTC candidate only after 
   expect(unknown.suppressPharmacy).toBe(false);
 });
 test("basic overlap is marked as covered and a snapshot never invents actual usage", () => {
-  const plan = buildCosmeticAddOnPlan(choices, { ...context, routine: { products: { serum: getProductById(51) } } });
+  const plan = buildCosmeticAddOnPlan(choices, { ...context, routine: { products: { serum: getProductById(69) } } });
   expect(plan.status).toBe("covered");
-  expect(snapshotCosmeticAddOn(plan)).toMatchObject({ recommendedProductId: 51, status: "covered" });
+  expect(snapshotCosmeticAddOn(plan)).toMatchObject({ recommendedProductId: 69, status: "covered" });
   expect(snapshotCosmeticAddOn(plan)).not.toHaveProperty("actualUsage");
 });
-test("the new catalog entry has exact 3.0 identity, verified strengths, photo, and no purchase link; basic routines exclude it", () => {
+test("the held 3.0 essence keeps verified identity and cannot be selected for a new recommendation", () => {
   const product = getProductById(51);
   expect(product.name).toBe("마녀공장 갈락 나이아신 3.0 에센스"); expect(product.volume).toBe("60ml"); expect(product.fullIngredients).toHaveLength(24);
   expect(product.activeIngredients.find(i => i.name === "나이아신아마이드").concentration).toBe(4);
   expect(product.image).toBe("/products/manyo-galac-niacin-3.png"); expect(product.link).toBe(""); expect(product.price).toBeNull();
-  for (let level = 1; level <= 10; level++) expect(Object.values(buildDynamicRoutine(level).products).map(p => p.id)).not.toContain(51);
+  expect(product.catalogAudit.status).toBe("recheck_hold");
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(searchRoutineProducts(`${product.name} 60ml`).matches.map(match => match.id)).toEqual([51]);
+  for (let level = 1; level <= 10; level++) {
+    expect(Object.values(buildDynamicRoutine(level).products).map(p => p.id)).not.toContain(51);
+    for (const goal of ["tone", "lines"]) {
+      expect(buildCosmeticAddOnPlan({ ...choices, goal }, {
+        ...context, profile: { ...profile, hydrationLevel: level },
+      }).product?.id).not.toBe(51);
+    }
+  }
 });
 test("changing the goal drops hidden route and restrictions rather than storing stale answers", () => {
   expect(cleanCosmeticAnswers({ ...choices, goal: "support", route: "cosmetic_first" })).toEqual({ goal: "support", comfort: "comfortable", actives: ["none"] });
