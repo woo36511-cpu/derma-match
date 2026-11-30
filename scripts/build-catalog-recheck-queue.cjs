@@ -41,7 +41,7 @@ function buildCatalogRecheckQueue({ recommendations, approvals, fallbacks, listi
     const row = aliasKeys.map(key => aliases.get(key)).find(Boolean) ?? bySku.get(identity) ?? {
       id: product.id, name: product.name, brand: product.brand, category, volume: volume || null,
       lookupIds: [], recommendationIds: [], sources: new Map(), formulaVersions: new Set(),
-      activeRecommendation: false, officialChange: false, officialDiscontinued: false, domesticAvailabilityUnconfirmed: false,
+      activeRecommendation: false, officialChange: false, linkedSizeChange: false, officialDiscontinued: false, domesticAvailabilityUnconfirmed: false,
     };
     groups.add(row);
     for (const key of aliasKeys) aliases.set(key, row);
@@ -65,7 +65,7 @@ function buildCatalogRecheckQueue({ recommendations, approvals, fallbacks, listi
       const listing = byListingId.get(id);
       return listing?.volume && volume && normalizeVolume(listing.volume) !== volume;
     });
-    row.officialChange ||= linkedSizeChange;
+    row.linkedSizeChange ||= linkedSizeChange;
     const checkedAt = dateOnly(kind === "listing" ? current?.attemptedAt ?? saved?.checkedAt : product.evidence?.lastVerifiedAt);
     const access = kind === "listing" && current?.status === "official_source_unavailable" ? current.status : null;
     if (officialUrl) {
@@ -95,13 +95,14 @@ function buildCatalogRecheckQueue({ recommendations, approvals, fallbacks, listi
     const statusRecords = [...new Set([group.id, ...lookup, ...recommendationIds].flatMap(id => byReviewId.get(String(id)) ?? []))];
     const record = statusRecords.filter(item => {
       if (!statuses.includes(item.result) || normalizeVolume(item.version?.volume) !== group.volume) return false;
+      if (item.result === "passed" && (group.officialDiscontinued || group.linkedSizeChange)) return false;
       if (versionConflict) return item.result !== "passed" &&
         JSON.stringify([...(item.version?.knownFormulaHashes ?? [])].sort()) === JSON.stringify(versions);
       return (item.version?.formulaSha256 ?? null) === formulaSha256 && (item.result !== "passed" || formulaSha256);
     }).sort((a, b) => b.checkedAt.localeCompare(a.checkedAt))[0] ?? null;
     const result = record?.result ?? "pending";
     const signal = group.officialDiscontinued ? "official_discontinued" :
-      group.officialChange || versionConflict || statusRecords.length && !record ? "official_version_needs_review" :
+      group.officialChange || group.linkedSizeChange || versionConflict || statusRecords.length && !record ? "official_version_needs_review" :
       group.domesticAvailabilityUnconfirmed ? "domestic_availability_needs_review" : null;
     const recentSourceDate = sourceRows.map(item => item.checkedAt).filter(Boolean).sort().at(-1) ?? null;
     return { ...group, lookupIds: lookup, recommendationIds, version, sources: sourceRows,

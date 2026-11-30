@@ -42,6 +42,10 @@ test("requires a new recheck after formula or size changes and puts official sig
   assert.deepEqual(revised.products.map(p => p.signal), ["official_version_needs_review", "official_discontinued"]);
   const resized = getQueue({ listings: [{ ...toner, volume: "80ml" }], formulas: { [toner.id]: formula }, ledger: records });
   assert.equal(resized.products[0].signal, "official_version_needs_review");
+  const archivedApproval = { ...toner, id: 52, legacyLookupIds: [toner.id], fullIngredients: ingredients, evidence: { domesticFormulaVerified: true } };
+  const resizedWithArchive = getQueue({ listings: [{ ...toner, volume: "80ml" }], recommendations: [archivedApproval], ledger: records });
+  assert.equal(resizedWithArchive.counts.passed, 0);
+  assert.equal(resizedWithArchive.products.find(p => p.id === 52).result, "pending");
 });
 
 test("orders previously collected items by oldest source date across the five product categories", () => {
