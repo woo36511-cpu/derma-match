@@ -153,7 +153,8 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
   }) * 0.4 : getCareNeedMatchScore(product, rawNeeds) * 0.55;
   const concernSupport = getConcernMatchScore(product, userContext.mainConcern) * 3.5;
   const targetLevel = slot === "cleanser" ? getCleanserTargetLevel(currentLevel, userContext, fit) : currentLevel;
-  const moistureDistance = Math.abs((product.hydrationLevel ?? 5) - targetLevel);
+  const moistureDistance = slot === "sunscreen" && !Number.isFinite(product.hydrationLevel)
+    ? null : Math.abs((product.hydrationLevel ?? 5) - targetLevel);
   const evidence = getProductEvidenceStatus(product);
   const observation = getReviewedProductObservation(product, evidence, currentLevel, userContext);
   const personalFit = getPersonalBasicFit(product, currentLevel, userContext);
@@ -166,7 +167,9 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
   const oilOnlyInTZone = fit?.zonedOil && !fit.heavy;
   const reactionFit = getReactionIngredientFit(product, userContext);
   const parts = { careFit, concernSupport, ...(reactionFit && { reactionFit }),
-    moistureFit: -moistureDistance * (fit ? (fit.washTight || fit.postMoistureTight || fit.heavy ? 0.9 : 1.6) : 2.5),
+    ...(moistureDistance === null ? {} : {
+      moistureFit: -moistureDistance * (fit ? (fit.washTight || fit.postMoistureTight || fit.heavy ? 0.9 : 1.6) : 2.5),
+    }),
     ...(fit && {
       hydrationFit: fit.hydration * p.hydrationSupport * weights[0],
       textureFit: fit.texture * p.lightweightFit * weights[1],
@@ -214,7 +217,7 @@ export function sortProductsForRecommendation(
 
     const bDiff = scores.get(b.id).moistureDistance;
 
-    if (aDiff !== bDiff) {
+    if (aDiff !== null && bDiff !== null && aDiff !== bDiff) {
       return aDiff - bDiff;
     }
 

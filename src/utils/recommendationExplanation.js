@@ -40,7 +40,9 @@ export function buildRecommendationReasons(product, userContext = {}) {
     [needs.barrierCareNeed ?? 0, p.barrierSupport, "답변한 건조·불편함을 고려해 보습 유지에 초점을 맞춘 후보예요."],
   ].sort((a, b) => b[0] * b[1] - a[0] * a[1]);
   if (!fit?.note && reasonsByNeed[0][0] * reasonsByNeed[0][1] > 0) reasons.push(reasonsByNeed[0][2]);
-  if (Number.isFinite(level)) {
+  if (product.category === "sunscreen" && !Number.isFinite(product.hydrationLevel)) {
+    reasons.push("보습감은 미확인이에요.");
+  } else if (Number.isFinite(level)) {
     const difference = Math.abs((product.hydrationLevel ?? 5) - level);
     reasons.push(difference <= 1 ? "설문에서 정한 보습감 기준과 제품의 내부 제형 평가가 가까워요." : "조건을 통과한 후보 중에서 비교했어요. 보습감 기준과 차이가 있어 처음에는 필요한 부위의 사용감을 확인해요.");
   }
