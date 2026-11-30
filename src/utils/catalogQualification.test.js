@@ -3,6 +3,9 @@ import listings from "../data/routineLookupExpansion.json";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import { qualifyCatalogProducts } from "./catalogQualification";
 import { getRankedProductCandidates } from "./routineRecommendation";
+import { applyRequestedRoutine } from "./requestedRoutine";
+import { products } from "../data/products";
+import { reviewedSunscreen } from "../data/reviewedSunscreen";
 
 test("a formula-locked profile enters the normal candidate pool and drops on reformulation", () => {
   const [approval] = approvals;
@@ -12,4 +15,27 @@ test("a formula-locked profile enters the normal candidate pool and drops on ref
   expect(qualifyCatalogProducts([approval], listings, {
     [approval.lookupId]: { ...formula, ingredients: formula.ingredients.slice(1) },
   })).toEqual([]);
+});
+
+test("an approved sunscreen can be selected with domestic SPF and PA, subject to the routine filters", () => {
+  const [base] = approvals;
+  const listing = { ...listings.products.find(product => product.id === base.lookupId), category: "sunscreen" };
+  const formula = { ...formulas[base.lookupId], category: "sunscreen" };
+  const sunscreens = profile => qualifyCatalogProducts([profile], { products: [listing] }, { [listing.id]: formula });
+  const profile = { ...base, id: 9999, category: "sunscreen" };
+  expect(sunscreens(profile)).toHaveLength(0);
+  const [sunscreen] = sunscreens({ ...profile, sunProtection: { spf: "50+", pa: "++++" } });
+  expect(sunscreen).toBeDefined();
+  const routine = { hydrationLevel: 2, products: { cream: base } };
+  const choose = context => applyRequestedRoutine(routine, ["sunscreen"], context).products.sunscreen;
+  const originalLength = products.length;
+  products.push(sunscreen);
+  try {
+    expect(choose({})).toBe(sunscreen);
+    expect(choose({ isSensitive: true })).toBeNull();
+    expect(choose({ irritated: ["sunscreen"] })).toBeNull();
+    expect(choose({ ownedProductIds: new Set([base.lookupId]) })).toBe(reviewedSunscreen);
+  } finally {
+    products.length = originalLength;
+  }
 });

@@ -14,7 +14,7 @@ import { getRoutineLookupProduct } from "../utils/routineLookup";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import ProductChangeReview from "../components/ProductChangeReview";
 import { readPricePreference } from "../data/pricePreference";
-import { getProductById, hasExfoliatingActive } from "../utils/productCatalog";
+import { getProductById, hasExfoliatingActive, isProductAvailable } from "../utils/productCatalog";
 import { getProductEvidenceStatus, RECOMMENDATION_RULE_VERSION } from "../utils/productEvidence";
 import { AcneCareReview } from "../components/AcneCareReview";
 import { buildAcneCareReview } from "../utils/acneCareReview";
@@ -478,7 +478,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       const families = getReactionIngredientClues(ingredients).map(clue => clue.family);
       const knownFamilies = getIngredientFamilies(catalog);
       if (slot === "sunscreen") {
-        if (product.id !== reviewedSunscreen.id && product.name !== reviewedSunscreen.name &&
+        if (isProductAvailable(reviewedSunscreen) && product.id !== reviewedSunscreen.id && product.name !== reviewedSunscreen.name &&
             !activeRoutineEntries.some(entry => getCurrentRoutineProduct(entry)?.id === reviewedSunscreen.id) &&
             !reviewedSunscreen.formulaFamilies.some(family => knownFamilies.includes(family))) reactionAlternatives[product.id] = reviewedSunscreen;
         continue;

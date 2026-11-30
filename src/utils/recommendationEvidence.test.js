@@ -40,6 +40,28 @@ test("a brand study grade, disclosed percentage, price or purchase link is not a
   const changed = { ...p, link: "", price: 999999, evidence: { ...p.evidence, evidenceLevel: "A", concentrationDisclosure: "100_percent" }, clinicalEvidence: { satisfaction: 100 } };
   expect(getRecommendationBreakdown(changed, 5, context).total).toBe(getRecommendationBreakdown(p, 5, context).total);
 });
+test("audited reviews adjust usage fit only for the matching eligible formula and sufficient reports", () => {
+  const product = products.find(p => p.id === 105);
+  const reviewExperience = {
+    formulaReviewedAt: product.catalogAudit.reviewedAt,
+    volume: product.volume,
+    sources: [{ url: "https://example.com/product/1406", from: "2026-11-01", through: "2026-11-28", count: 32 }],
+    moisturizingFeel: { positive: 20, negative: 0 },
+    lightweight: { positive: 5, negative: 20 },
+  };
+  const hydration = { careNeeds: { hydrationNeed: 10 } };
+  const getFit = (summary, context = hydration, overrides = {}) => getRecommendationBreakdown({
+    ...product, catalogAudit: { ...product.catalogAudit, reviewExperience: summary }, ...overrides,
+  }, 5, context).parts.reportedUseFit;
+  expect(getFit(reviewExperience)).toBe(0.25);
+  expect(getFit(reviewExperience, { careNeeds: { lightTextureNeed: 10 } })).toBeCloseTo(-0.15);
+  expect(getFit(reviewExperience, {})).toBeUndefined();
+  expect(getFit(reviewExperience, hydration, { isAvailable: false })).toBeUndefined();
+  expect(getFit({ ...reviewExperience, formulaReviewedAt: "2026-11-01" })).toBeUndefined();
+  expect(getFit({ ...reviewExperience, volume: "75ml" })).toBeUndefined();
+  expect(getFit({ ...reviewExperience, moisturizingFeel: { positive: 19, negative: 0 } })).toBeUndefined();
+  expect(getFit({ ...reviewExperience, moisturizingFeel: { positive: 40, negative: 0 } })).toBeUndefined();
+});
 test("saved selection evidence contains the real eligible ranking and an explicit nonclinical score breakdown", () => {
   const ctx = { mainConcern: "none", basicOnly: true, careNeeds: { hydrationNeed: 8 } };
   const routine = buildDynamicRoutine(3, ctx);
