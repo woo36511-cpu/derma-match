@@ -4,6 +4,7 @@ import { getReactionIngredientClues } from "./reactionIngredientFit";
 import { getRecommendationBreakdown } from "./recommendationScoring";
 import { isProductAllowedForContext } from "./productCatalog";
 import { products } from "../data/products";
+import { getIngredientFamilies } from "./ingredientCompatibility";
 
 test("a specific reaction opens the named-product question and stale answers are dropped", () => {
   const answers = {
@@ -25,4 +26,16 @@ test("only matching ingredient families in verified formulas lower the recommend
   expect(getRecommendationBreakdown(base, 5, context).parts.reactionFit).toBeUndefined();
   expect(getRecommendationBreakdown({ ...product, evidence: {} }, 5, context).parts.reactionFit).toBeUndefined();
   expect(isProductAllowedForContext(base, "toner", { reactionProductId: base.id })).toBe(false);
+});
+
+test("butyloctyl salicylate does not mark sunscreen as an exfoliant", () => {
+  const product = {
+    name: "얼굴용 선크림",
+    evidence: { domesticFormulaVerified: true, fullIngredientsVerified: true },
+    fullIngredients: ["정제수", "부틸옥틸살리실레이트"],
+  };
+  expect(getIngredientFamilies(product)).not.toContain("acid");
+  for (const exfoliant of ["살리실릭애씨드", "베타인살리실레이트"]) {
+    expect(getIngredientFamilies({ ...product, fullIngredients: [...product.fullIngredients, exfoliant] })).toContain("acid");
+  }
 });

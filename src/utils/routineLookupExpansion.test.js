@@ -18,6 +18,14 @@ test("a promoted lookup entry resolves to its reviewed recommendation", () => {
   expect(getReviewedRoutineProduct(getRoutineLookupProduct("lookup:numbuzin:28"))?.catalog.id).toBe(117);
 });
 
+test("a reviewed sunscreen is searchable once and keeps its original lookup ID usable", () => {
+  const legacyId = "lookup:etude:31593";
+  const result = getRoutineLookupProduct(legacyId);
+  expect(result).toMatchObject({ category: "sunscreen", volume: "50ml", formulaVerified: true });
+  const matches = searchRoutineProducts(`${result.name} ${result.volume}`, 12, false, ["sunscreen"]).matches;
+  expect(matches.filter(product => product.name === result.name && product.volume === result.volume)).toEqual([result]);
+});
+
 test("shared product names need a volume before reusing a reviewed formula", () => {
   const name = "스킨1004 마다가스카르 센텔라 앰플";
   expect(getReviewedRoutineProduct(makeManualRoutineEntry(name, "serum"))).toBeNull();

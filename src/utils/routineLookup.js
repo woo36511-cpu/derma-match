@@ -18,7 +18,7 @@ export const routineLookupCategories = {
 const categories = {
   cleanser: "cleanser", cleansing_oil: "cleanser", cleansing_milk: "cleanser",
   gel_cleanser: "cleanser", bha_cleanser: "cleanser", enzyme_cleanser: "cleanser",
-  cream: "moisturizer", toner: "toner", serum: "serum",
+  cream: "moisturizer", toner: "toner", serum: "serum", sunscreen: "sunscreen",
 };
 const brandAliases = {
   "라운드랩": "Round Lab", "코스알엑스": "COSRX", "아누아": "Anua", "스킨1004": "SKIN1004",
