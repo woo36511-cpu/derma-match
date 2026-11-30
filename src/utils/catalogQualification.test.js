@@ -27,7 +27,10 @@ test("an approved sunscreen can be selected with domestic SPF and PA, subject to
   const [sunscreen] = sunscreens({ ...profile, sunProtection: { spf: "50+", pa: "++++" } });
   expect(sunscreen).toBeDefined();
   const routine = { hydrationLevel: 2, products: { cream: base } };
-  const choose = context => applyRequestedRoutine(routine, ["sunscreen"], context).products.sunscreen;
+  const existingSunscreenIds = products.filter(product => product.category === "sunscreen").map(product => product.id);
+  const choose = ({ ownedProductIds = [], ...context }) => applyRequestedRoutine(routine, ["sunscreen"], {
+    ...context, ownedProductIds: new Set([...existingSunscreenIds, ...ownedProductIds]),
+  }).products.sunscreen;
   const originalLength = products.length;
   products.push(sunscreen);
   try {
