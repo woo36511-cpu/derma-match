@@ -8,9 +8,13 @@ on:
   workflow_dispatch:
 
 jobs:
-  validate:
+  react-regression:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [app, adaptive-survey, remaining]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -22,7 +26,29 @@ jobs:
       - name: Install
         run: npm ci
       - name: Run React and recommendation tests
-        run: CI=true npm test -- --watchAll=false --runInBand
+        env:
+          CI: 'true'
+          TEST_SUITE: ${{ matrix.suite }}
+        run: |
+          case "$TEST_SUITE" in
+            app) npm test -- --watchAll=false --runInBand --runTestsByPath src/App.test.js ;;
+            adaptive-survey) npm test -- --watchAll=false --runInBand --runTestsByPath src/App.simple.test.js ;;
+            remaining) npm test -- --watchAll=false --runInBand --testPathIgnorePatterns='src/App(\.simple)?\.test\.js$' ;;
+          esac
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: react-regression
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: npm ci
       - name: Check database migration and account isolation
         run: npm run test:db
       - name: Check username authentication server
