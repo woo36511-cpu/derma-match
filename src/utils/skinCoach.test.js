@@ -22,6 +22,7 @@ import {
   buildProductUsageRecord,
 } from "./productUsagePlan";
 import { buildJourneySummary } from "./journeySummary";
+import { getProductEvidenceStatus } from "./productEvidence";
 import { products } from "../data/products";
 import { skinSurveyQuestions } from "../data/skinSurvey";
 
@@ -357,7 +358,7 @@ test("420 synthetic skin contexts retain four safe available routine slots", () 
 });
 
 
-test("full catalog audit has explicit care profiles and conservative verification gaps", () => {
+test("full catalog audit requires care profiles unless fit is unverified and held", () => {
   expect(products.length).toBeGreaterThanOrEqual(74);
 
   const inactiveIds = products
@@ -373,10 +374,17 @@ test("full catalog audit has explicit care profiles and conservative verificatio
   for (const product of products) {
     expect(product.catalogAudit?.reviewedAt).toMatch(/^2026-\d{2}-\d{2}$/);
     expect(Date.parse(product.catalogAudit.reviewedAt)).toBeGreaterThanOrEqual(Date.parse("2026-10-11"));
+    expect(product.evidence?.priceVerified).toBe(false);
+    if (product.catalogAudit?.status === "recheck_hold") {
+      expect(getProductEvidenceStatus(product).eligible).toBe(false);
+      if (!product.careProfile) {
+        expect(product.hydrationLevel).toBeUndefined();
+        continue;
+      }
+    }
     expect(product.catalogAudit?.careProfileSource).toBe(
       "internal_conservative_assessment",
     );
-    expect(product.evidence?.priceVerified).toBe(false);
 
     for (const value of Object.values(product.careProfile)) {
       expect(value).toBeGreaterThanOrEqual(0);
