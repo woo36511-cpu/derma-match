@@ -17,6 +17,7 @@ export function isDiscontinued(product) {
     discontinuedIds.has(product.id) || product.legacyLookupIds?.some(id => discontinuedIds.has(id)) ||
     discontinuedPages.has(pageIdentity(product.officialUrl)) ||
     discontinuedPages.has(pageIdentity(product.link)) ||
+    discontinuedPages.has(pageIdentity(product.source)) ||
     product.evidence?.sources?.some(source => source.sourceType === "official_domestic_product_page" &&
       discontinuedPages.has(pageIdentity(source.url))) || false;
 }

@@ -3,11 +3,16 @@ import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import { readFile, writeFile } from "node:fs/promises";
 import { officialListingImage, stores } from "./sync-official-routine-catalog.mjs";
 
-const [source, destination = "src/data/routineLookupExpansion.json"] = process.argv.slice(2);
+const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
 if (!source) throw new Error("Expected a discovery snapshot path");
-const [fresh, existing] = await Promise.all([source, destination].map(async path => JSON.parse(await readFile(path, "utf8"))));
+const read = async path => JSON.parse(await readFile(path, "utf8"));
+const [fresh, existing, formulaReport] = await Promise.all([
+  read(source), read(destination), formulaReportPath ? read(formulaReportPath) : null,
+]);
 if (fresh.market !== "KR" || fresh.provenance !== "official_listing_identity_only" || !Array.isArray(fresh.products))
   throw new Error("Unrecognized official listing snapshot");
+if (formulaReport && formulaReport.scope !== "ingredient_signals_pending_product_fit_review")
+  throw new Error("Unrecognized formula review report");
 
 const catalogStores = await loadCatalogStores(stores);
 const items = new Map(existing.products.map(item => [item.id, item]));
@@ -37,9 +42,16 @@ for (const candidate of fresh.products) {
   if (url.protocol !== "https:" || url.port || url.username || url.password || host(url.hostname) !== host(store.domain)) continue;
   const { id, name, brand, category } = candidate;
   const old = items.get(id);
-  // Keep existing names and deep links stable unless discovery reports fields for the same product.
-  if (old && (old.brand !== brand || old.category !== category ||
-    (old.volume && candidate.volume && old.volume !== candidate.volume))) continue;
+  if (old && (old.brand !== brand || old.category !== category)) continue;
+  if (old?.volume && candidate.volume && old.volume !== candidate.volume) {
+    // A listing-only size change can describe an option or bundle. Require a fresh, exact detail review.
+    const review = formulaReport?.products?.[id];
+    if (!/^\d+(?:\.\d+)?(?:ml|g)$/.test(candidate.volume) ||
+        review?.status !== "formula_analysis_ready_for_review" || review.name !== name ||
+        review.volume !== candidate.volume || review.officialUrl !== url.href ||
+        !Number.isFinite(Date.parse(formulaReport.checkedAt)) || review.attemptedAt !== formulaReport.checkedAt ||
+        !Array.isArray(review.ingredients) || !review.ingredients.length) continue;
+  }
   const publishedImage = typeof candidate.image === "string" && candidate.image.startsWith("https://")
     ? officialListingImage(candidate.image, store.domain) : null;
   const image = publishedImage || old?.image;

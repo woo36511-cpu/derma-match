@@ -386,9 +386,9 @@ test("directory candidates are published only after their official catalog yield
     const snapshot = join(dir, "snapshot.json");
     const published = join(dir, "published.json");
     await writeFile(published, '{"products":[],"brands":{}}');
-    const run = script => execFileSync(process.execPath, script === "sync"
+    const run = (script, formulaReport) => execFileSync(process.execPath, script === "sync"
       ? ["scripts/sync-official-routine-catalog.mjs", dir, "--brands=fixturebrand"]
-      : ["scripts/publish-brand-search-snapshot.mjs", snapshot, published], {
+      : ["scripts/publish-brand-search-snapshot.mjs", snapshot, published, ...(formulaReport ? [formulaReport] : [])], {
       env: { ...process.env, ROUTINE_BRAND_DIRECTORY: directory, ROUTINE_CATALOG_OUTPUT: snapshot, ROUTINE_CATALOG_PREVIOUS: published },
     });
     const readPublished = async () => JSON.parse(await readFile(published, "utf8"));
@@ -422,6 +422,25 @@ test("directory candidates are published only after their official catalog yield
     assert.equal(result.brands.fixturebrand.officialCatalogUrl, "https://fixturebrand.com/product/list.html?cate_no=12");
     run("publish");
     assert.deepEqual(await readPublished(), result);
+
+    await writeFile(sitemap, list(["수분-토너-120ml", "보습-세럼-30ml", "바디미스트-100ml"]));
+    run("sync");
+    run("publish");
+    assert.equal((await readPublished()).products[0].volume, "100ml");
+    const candidate = JSON.parse(await readFile(snapshot, "utf8")).products[0];
+    const report = join(dir, "formula-review.json");
+    const checkedAt = "2026-11-30T16:00:00Z";
+    const review = { name: candidate.name, officialUrl: candidate.officialUrl,
+      volume: "120ml", status: "formula_analysis_ready_for_review", ingredients: ["정제수"], attemptedAt: checkedAt };
+    const writeReview = entry => writeFile(report, JSON.stringify({
+      checkedAt, scope: "ingredient_signals_pending_product_fit_review", products: { [candidate.id]: entry },
+    }));
+    await writeReview({ ...review, attemptedAt: "2026-11-29T16:00:00Z" });
+    run("publish", report);
+    assert.equal((await readPublished()).products[0].volume, "100ml");
+    await writeReview(review);
+    run("publish", report);
+    assert.equal((await readPublished()).products[0].volume, "120ml");
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

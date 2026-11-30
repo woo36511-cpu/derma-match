@@ -215,7 +215,7 @@ export function buildFirstVisitPlan(assessment, currentRoutine, personalProductF
       if (product.id && (context.ownedProductIds?.has(product.id) || personalProductFeedback?.avoided?.has(product.id))) return false;
       if (blackheadCosmetics.includes(product)) return !context.uncertainActives?.length &&
         !getCompatibilityRisk(["acid"], [...(context.currentFamilies ?? []), ...(context.rinseOffFamilies ?? [])]);
-      return product !== sunscreenOption || !currentRoutine?.hasSunscreen;
+      return product !== sunscreenOption || (!currentRoutine?.hasSunscreen && isProductAvailable(product));
     });
     const blockedAcid = targeted.cosmetics?.some(product => blackheadCosmetics.includes(product)) && !cosmetics?.length;
     return {
