@@ -109,9 +109,10 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
             </button>
             <CopyProductName name={product.name} />
             {product.officialUrl && <a href={product.officialUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">공식 제품 정보</a>}
+            {product.listingUrl && <a href={product.listingUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">판매처 제품 정보</a>}
           </div>
           {signedIn && !reviewed && <DetailDisclosure title="이 제품 검수 요청" className="mt-2">
-            <ProductReviewRequest product={product} source={product.officialUrl ?? ""} />
+            <ProductReviewRequest product={product} source={product.officialUrl ?? product.listingUrl ?? ""} />
           </DetailDisclosure>}
         </div>
       </li>;
