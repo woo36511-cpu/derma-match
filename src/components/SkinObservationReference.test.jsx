@@ -10,7 +10,7 @@ test("skin examples have readable captions without relying on colors", () => {
 test("a request for oil clarification opens an accessible face diagram and answering again removes it", () => {
   localStorage.clear(); window.history.replaceState({}, "", "/"); render(<App />);
   const click = name => fireEvent.click(screen.getByRole("button", { name, exact: true }));
-  click("설문조사로 시작");
+  click("내 피부에 맞는 루틴 받기");
   expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
   expect(screen.getByRole("button", { name: "얼굴 사진 찍기" })).toBeVisible();
   expect(screen.queryByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).not.toBeInTheDocument();
