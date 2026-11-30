@@ -10,6 +10,9 @@ export function qualifyCatalogProducts(approvals, listings, formulas) {
         profile.name !== listing.name || profile.brand !== listing.brand ||
         profile.category !== (listing.category === "moisturizer" ? "cream" : listing.category) ||
         profile.volume !== formula.volume || profile.link !== formula.sourceUrl ||
+        (profile.category === "sunscreen" &&
+          (!/^(?:[1-9]|[1-4]\d|50\+?)$/.test(profile.sunProtection?.spf ?? "") ||
+           !/^\+{1,4}$/.test(profile.sunProtection?.pa ?? ""))) ||
         !Number.isFinite(Date.parse(formula.checkedAt)) ||
         JSON.stringify(profile.fullIngredients) !== JSON.stringify(formula.ingredients)) return [];
     return [{

@@ -7,6 +7,32 @@ import { hasExfoliatingActive } from "./productCatalog";
 import { getReviewedProductObservation, OBSERVATION_FIT_BONUS } from "./reviewedProductObservations";
 import { getCleanserTargetLevel, getRoutineFitSignals } from "./routineFitContext";
 
+const minimumReviewReports = 20;
+
+function getReportedUseFit(product, evidence, textureNeed, hydrationNeed) {
+  const audit = product.catalogAudit;
+  const summary = audit?.reviewExperience;
+  if (!evidence.eligible || !summary?.formulaReviewedAt ||
+      summary.formulaReviewedAt !== audit.reviewedAt || summary.volume !== product.volume ||
+      !Array.isArray(summary.sources) || !summary.sources.length) return 0;
+  let sourceCount = 0;
+  for (const source of summary.sources) {
+    if (!/^https:\/\//i.test(source?.url ?? "") || !Number.isSafeInteger(source.count) ||
+        source.count <= 0 || !Number.isFinite(Date.parse(source.from)) ||
+        !Number.isFinite(Date.parse(source.through)) || Date.parse(source.from) > Date.parse(source.through)) return 0;
+    sourceCount += source.count;
+  }
+  const signal = (reports, need) => {
+    const { positive, negative } = reports ?? {};
+    if (!Number.isSafeInteger(positive) || positive < 0 || !Number.isSafeInteger(negative) || negative < 0) return 0;
+    const total = positive + negative;
+    if (total < minimumReviewReports || total > sourceCount || !Number.isFinite(need)) return 0;
+    return (positive - negative) / total * Math.max(0, Math.min(need, 10)) / 10;
+  };
+  // Self-reported feel gets a small fit adjustment after formula and suitability review.
+  return 0.25 * (signal(summary.lightweight, textureNeed) + signal(summary.moisturizingFeel, hydrationNeed));
+}
+
 export function getCareNeedMatchScore(product, careNeeds = {}) {
   if (!product) return 0;
 
@@ -131,6 +157,8 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
   const evidence = getProductEvidenceStatus(product);
   const observation = getReviewedProductObservation(product, evidence, currentLevel, userContext);
   const personalFit = getPersonalBasicFit(product, currentLevel, userContext);
+  const reportedUseFit = getReportedUseFit(product, evidence,
+    fit?.texture ?? rawNeeds.lightTextureNeed, fit?.hydration ?? rawNeeds.hydrationNeed);
   const weights = {
     cleanser: [0.12, 0.12, 0.04], toner: [0.12, 0.07, 0.04],
     serum: [0.15, 0.08, 0.09], cream: [0.16, 0.13, 0.16],
@@ -149,7 +177,8 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
     }),
     sensitiveFit: userContext.isSensitive && product.sensitivitySafe ? 4 : 0,
     beginnerFit: product.beginnerFriendly ? 1.5 : 0,
-    ...(observation && { reviewedObservation: OBSERVATION_FIT_BONUS }), ...(personalFit && { personalFit }) };
+    ...(observation && { reviewedObservation: OBSERVATION_FIT_BONUS }), ...(personalFit && { personalFit }),
+    ...(reportedUseFit && { reportedUseFit }) };
   return { ruleVersion: RECOMMENDATION_RULE_VERSION, parts, total: Object.values(parts).reduce((sum, value) => sum + value, 0),
     moistureDistance, evidence, clinicalSuccessProbability: null,
     ...(observation && { reviewedObservation: { protocol: observation.protocol, reviewedOn: observation.reviewedOn } }) };

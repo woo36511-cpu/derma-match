@@ -271,6 +271,7 @@ export function buildDynamicRoutine(level, userContext = {}) {
   }));
   return {
     selectionEvidence,
+    hydrationLevel: level,
     label: `${level}단계 맞춤 루틴`,
     description: "현재 피부 상태와 주요 고민을 반영해 구성한 추천 루틴입니다.",
 

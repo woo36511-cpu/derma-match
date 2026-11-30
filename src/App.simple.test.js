@@ -319,13 +319,24 @@ function startFollowUp(onFeedback = () => {}) {
   }
   click("피부 상태 다시 확인하기");
 }
-function completeStandardRecheck() {
-  const observed = { skinChange: "steady", observedOil: "tzone", drynessArea: "none", moisturizerUse: "comfortable", washResponse: "comfortable", reactionPattern: "none", surfaceObservation: "normal" };
-  for (const q of getObservationQuestions()) {
+function completeAdaptiveRecheck(observed) {
+  const selections = { pricePreference: "any", makeupUse: "none", ...observed };
+  const answers = Object.fromEntries([...observationQuestions, ...adaptiveSupportQuestions,
+    pricePreferenceQuestion, makeupUseQuestion].map(q => [
+    q.id, q.options.find(o => o.value === (selections[q.id] ?? "unknown"))?.label,
+  ]));
+  for (const q of getObservationQuestions(answers)) {
     const container = screen.getByRole("group", { name: q.question });
-    fireEvent.click(within(container).getByRole("button", { name: q.options.find(o => o.value === observed[q.id]).label, exact: true }));
+    expect(answers[q.id]).toBeDefined();
+    fireEvent.click(within(container).getByRole("button", { name: answers[q.id], exact: true }));
   }
   click("변화 저장하고 다음 추천 보기");
+}
+function completeStandardRecheck() {
+  completeAdaptiveRecheck({
+    skinChange: "steady", observedOil: "tzone", drynessArea: "none", moisturizerUse: "comfortable",
+    washResponse: "comfortable", reactionPattern: "none", surfaceObservation: "normal",
+  });
 }
 test("recheck keeps the new observation scale and does not invent missing axes", () => {
   render(<App />); baseSurvey(); extraCare({ concern: "none" });
@@ -380,12 +391,7 @@ test("follow-up prioritizes the first concern and compares saved observations by
 });
 test("unknown follow-up observations suppress a new routine and do not crash on a missing level", () => {
   render(<App />); baseSurvey(Object.fromEntries(observationQuestions.map(q => [q.id, "unknown"]))); extraCare({ concern: "none" }); startFollowUp();
-  const unknownAnswers = Object.fromEntries([...observationQuestions, ...adaptiveSupportQuestions].map(q => [q.id, q.options.find(o => o.value === "unknown").label]));
-  for (const q of getObservationQuestions(unknownAnswers)) {
-    const container = screen.getByRole("group", { name: q.question });
-    fireEvent.click(within(container).getByRole("button", { name: unknownAnswers[q.id], exact: true }));
-  }
-  click("변화 저장하고 다음 추천 보기");
+  completeAdaptiveRecheck({});
   const followUp = records().find(record => record.type === "feedback" && !record.assessmentOnly);
   expect(followUp.nextState.hydrationLevel).toBeNull(); expect(followUp.routine.cleanser).toBeNull();
   expect(screen.getByText("지금은 새 제품 추천보다 상태 확인이 먼저예요")).toBeInTheDocument();
@@ -808,18 +814,10 @@ test("open skin recheck keeps cosmetic guidance in history", () => {
   baseSurvey();
   extraCare({ concern: "none" });
   startFollowUp();
-  const values = {
+  completeAdaptiveRecheck({
     skinChange: "steady", observedOil: "tzone", drynessArea: "none", moisturizerUse: "comfortable",
     washResponse: "comfortable", reactionPattern: "none", surfaceObservation: "broken",
-  };
-  const answers = Object.fromEntries([...observationQuestions, ...adaptiveSupportQuestions].map(question => [
-    question.id, question.options.find(option => option.value === values[question.id])?.label,
-  ]));
-  for (const question of getObservationQuestions(answers)) {
-    const group = screen.getByRole("group", { name: question.question });
-    fireEvent.click(within(group).getByRole("button", { name: answers[question.id], exact: true }));
-  }
-  click("변화 저장하고 다음 추천 보기");
+  });
   expect(screen.getByText(/헐거나 진물이 나는 부위에는 일반 화장품을 직접 바르지 않아요/)).toBeVisible();
   click("처음부터 다시");
   click("최근 결과 다시 보기");

@@ -11,6 +11,7 @@ import { GuidedFacePhoto } from "../components/GuidedFacePhoto";
 import { RoutineProductScroller } from "../components/RoutineProductScroller";
 import { buildDynamicRoutine, getRankedProductCandidates } from "../utils/routineRecommendation";
 import { getIngredientFamilies } from "../utils/ingredientCompatibility";
+import { isProductAvailable } from "../utils/productCatalog";
 import { getReactionIngredientClues, getReactionIngredientFit } from "../utils/reactionIngredientFit";
 import { useScreenHeading } from "../hooks/useScreenHeading";
 
@@ -43,9 +44,10 @@ function BasicRoutineTrialContent({ trialStore, blocked, currentRoutine, persona
       getReactionIngredientFit(product, context) === 0)
   );
   const avoidedIds = new Set([...excludedIds, ...(personalProductFeedback?.avoided ?? []), ...(currentRoutine?.ownedProductIds ?? [])]);
-  const alternateSunscreen = !avoidedIds.has(reviewedSunscreen.id) && !reviewedSunscreen.formulaFamilies.some(family => reactionIngredientFamilies.includes(family))
+  const alternateSunscreen = isProductAvailable(reviewedSunscreen) && !avoidedIds.has(reviewedSunscreen.id) && !reviewedSunscreen.formulaFamilies.some(family => reactionIngredientFamilies.includes(family))
     ? reviewedSunscreen : null;
-  const startingSunscreen = personalProductFeedback?.avoided?.has(trialSunscreen.id) ? alternateSunscreen : trialSunscreen;
+  const startingSunscreen = isProductAvailable(trialSunscreen) && !personalProductFeedback?.avoided?.has(trialSunscreen.id)
+    ? trialSunscreen : alternateSunscreen;
   const level = trial?.level ?? 5;
   const products = trial
     ? Object.fromEntries(Object.entries(trial.ids).map(([slot, id]) => [slot, getTrialProduct(id)]))

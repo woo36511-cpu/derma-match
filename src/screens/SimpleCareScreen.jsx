@@ -14,7 +14,7 @@ import { getRoutineLookupProduct } from "../utils/routineLookup";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import ProductChangeReview from "../components/ProductChangeReview";
 import { readPricePreference } from "../data/pricePreference";
-import { getProductById, hasExfoliatingActive } from "../utils/productCatalog";
+import { getProductById, hasExfoliatingActive, isProductAvailable } from "../utils/productCatalog";
 import { getProductEvidenceStatus, RECOMMENDATION_RULE_VERSION } from "../utils/productEvidence";
 import { AcneCareReview } from "../components/AcneCareReview";
 import { buildAcneCareReview } from "../utils/acneCareReview";
@@ -194,7 +194,9 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
     if (!concernCardsAllowed) return null;
     if (["dark_mark", "red_mark", "indented_scar", "raised_scar"].includes(shape) &&
         !plan.blockNewBasics && !barrierCareFirst) {
-      return <ConcernProductCard product={{ ...sunscreenOption, guidance: "노출되는 피부의 자외선 차단용이에요. 편하게 쓰는 선크림이 있다면 그대로 유지해요." }} />;
+      return isProductAvailable(sunscreenOption)
+        ? <ConcernProductCard product={{ ...sunscreenOption, guidance: "노출되는 피부의 자외선 차단용이에요. 편하게 쓰는 선크림이 있다면 그대로 유지해요." }} />
+        : null;
     }
     if (retainedCream) return <p className="text-sm">주변이 건조하면 편하게 쓰는 보습제인 {retainedCream}을 유지해요.</p>;
     if (!concernCream) return null;
@@ -478,7 +480,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       const families = getReactionIngredientClues(ingredients).map(clue => clue.family);
       const knownFamilies = getIngredientFamilies(catalog);
       if (slot === "sunscreen") {
-        if (product.id !== reviewedSunscreen.id && product.name !== reviewedSunscreen.name &&
+        if (isProductAvailable(reviewedSunscreen) && product.id !== reviewedSunscreen.id && product.name !== reviewedSunscreen.name &&
             !activeRoutineEntries.some(entry => getCurrentRoutineProduct(entry)?.id === reviewedSunscreen.id) &&
             !reviewedSunscreen.formulaFamilies.some(family => knownFamilies.includes(family))) reactionAlternatives[product.id] = reviewedSunscreen;
         continue;
@@ -564,7 +566,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     !plan.answers.shapes.includes("deep") && ["comfortable", "dry"].includes(plan.answers.areaState);
   const hasSunscreen = currentRoutine.hasSunscreen || ["with_sunscreen", "sunscreen_only"].includes(routineScope);
   const displayPlan = parallelCare ? { ...baseDisplayPlan, parallelCare: { hasSunscreen },
-    ...(!hasSunscreen && { cosmetics: [...(baseDisplayPlan.cosmetics ?? []), {
+    ...(!hasSunscreen && isProductAvailable(sunscreenOption) && { cosmetics: [...(baseDisplayPlan.cosmetics ?? []), {
       ...sunscreenOption,
       guidance: "잘 맞는 선크림이 없다면 자국 부위의 자외선 차단에 사용할 후보예요.",
     }] }),

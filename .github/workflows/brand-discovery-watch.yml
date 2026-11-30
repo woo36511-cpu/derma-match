@@ -89,7 +89,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch --no-tags origin refs/heads/main
             git switch --detach FETCH_HEAD
-            node scripts/publish-brand-search-snapshot.mjs official-brand-discovery.json
+            node scripts/publish-brand-search-snapshot.mjs official-brand-discovery.json src/data/routineLookupExpansion.json official-formula-review.json
             node scripts/publish-survey-formulas.mjs official-formula-review.json
             if git diff --quiet -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json; then exit 0; fi
             git add src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json
