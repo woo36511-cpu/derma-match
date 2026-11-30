@@ -3,6 +3,22 @@ import { test } from "node:test";
 import { extractOfficialListings, stores } from "./sync-official-routine-catalog.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
+test("Carenology reads the labeled product card and keeps only single facial products", () => {
+  const store = { brand: "케어놀로지", domain: "carenology95.com", type: "cafe" };
+  const row = (id, name) => `<li id="anchorBoxId_${id}">
+    <a href="/product/detail.html?product_no=${id}"><img src="/web/product/photo.jpg" alt=""></a>
+    <p class="name"><a href="/product/detail.html?product_no=${id}"><span>${name}</span></a></p></li>`;
+  const cards = row(431, "[NEW/대용량]리블루 부스팅 멀티 토너 400ml") +
+    row(447, "[NEW][2개]리본 밸런싱 폼 클렌저 195ml") +
+    row(475, "레미디 볼륨 트리트먼트 50ml");
+  const products = extractOfficialListings(cards, "carenology", store);
+  assert.deepEqual(products.map(p => [p.id, p.name, p.volume, p.image]),
+    [["lookup:carenology:431", "케어놀로지 리블루 부스팅 멀티 토너", "400ml",
+      "https://carenology95.com/web/product/photo.jpg"]]);
+  const xml = "<urlset><url><loc>https://carenology95.com/product/new2개-리본-폼-클렌저-195ml/447/</loc></url></urlset>";
+  assert.deepEqual(extractOfficialListings(xml, "carenology", store, true), []);
+});
+
 test("irecipe sitemap excludes collaboration duplicates and multi-size packages", () => {
   const store = { brand: "아이레시피", domain: "www.irecipe.com", type: "cafe" };
   const sitemap = `<urlset>
