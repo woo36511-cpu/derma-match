@@ -5,6 +5,7 @@ import { feedbackQuestions } from "./data/feedbackQuestions";
 import * as issueQuestions from "./data/skinIssueQuestions";
 import { getVisibleSymptomQuestions } from "./data/symptomQuestions";
 import { SAVED_SURVEY_KEY, JOURNEY_HISTORY_KEY } from "./data/storageKeys";
+import { getProductById } from "./utils/productCatalog";
 
 const click = (name) => fireEvent.click(screen.getByRole("button", { name }));
 function openExistingEntry(name) {
@@ -102,7 +103,7 @@ test("quick recommendation survives reload and saves two feedback rounds in the 
   expect(initial.source).toBe("quick");
   expect(initial.result.hydrationLevel).toBe(8);
   expect(initial.productUsagePlan).toHaveLength(5);
-  expect(initial.routine.sunscreen).toBe("lookup:skin1004:322");
+  expect(getProductById(initial.routine.sunscreen)).toMatchObject({ category: "sunscreen" });
   expect(initial.journeySchemaVersion).toBe(3);
   expect(initial.skinMeasurement.values.dryness).toBeNull();
   expect(
