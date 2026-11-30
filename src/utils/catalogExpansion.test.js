@@ -12,7 +12,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: p.id !== 53 });
+    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54].includes(p.id) });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
@@ -29,8 +29,9 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
     const expected = usesCoupang ? { path: "/np/search", query: productName } : { url: p.officialUrl ?? p.link };
     expect(actual).toEqual(expected);
     expect(ordinary.affiliate).toBe(false);
-    expect(p.catalogAudit.careProfileNote).toContain("내부 평가");
   }
+  for (const p of additions.filter(row => row.id <= 81 && row.catalogAudit.status === "reviewed"))
+    expect(p.catalogAudit.careProfileNote).toContain("내부 평가");
 });
 
 test("updated domestic formulas fill sparse routine pools without inserting targeted serums into basic care", () => {
@@ -74,6 +75,17 @@ test("specialized and botanical-oil candidates respect basic and sensitivity gat
   }
   expect(cosmeticProductProfiles[69].families).toContain("niacinamide");
   expect(cosmeticProductProfiles[69].goals).toEqual(["tone"]);
+});
+
+test("AESTURA 200 g cleanser stays searchable without an unverified moisture fit or new recommendation", () => {
+  const product = products.find(row => row.id === 54);
+  expect(product).toMatchObject({ hydrationLevel: null, isAvailable: true });
+  expect(getProductEvidenceStatus(product)).toMatchObject({ eligible: false, formulaVerified: true });
+  expect(getRoutineLookupProduct(54)).toMatchObject({ id: 54, volume: "200g", formulaVerified: true });
+  const oilySkinContext = { mainConcern: "oiliness", observedSkin: { observedOil: "whole" } };
+  for (let level = 1; level <= 10; level++) {
+    expect(getRankedProductCandidates("cleanser", level, oilySkinContext).map(row => row.id)).not.toContain(54);
+  }
 });
 
 
