@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { extractOfficialListings, stores } from "./sync-official-routine-catalog.mjs";
+import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
 test("Leaders lists its own facial products and excludes other brands and foot products", () => {
@@ -575,4 +576,26 @@ test("Curest keeps domestic facial singles and skips explicit export and topical
   </urlset>`;
   assert.deepEqual(extractOfficialListings(sitemap, "curest", store, true).map(p => p.id),
     ["lookup:curest:34", "lookup:curest:38"]);
+});
+
+test("Phymongshe checks official categories and keeps sun care separate from serums and creams", async () => {
+  const { phymongshe } = await loadCatalogStores(stores);
+  assert.deepEqual(phymongshe.paths.map(([, path]) => path), [
+    "/product/list.html?cate_no=42", "/product/list.html?cate_no=260", "/product/list.html?cate_no=181",
+    "/product/list.html?cate_no=336", "/product/list.html?cate_no=339", "/sitemap.xml",
+  ]);
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}" src="/web/product/photo.jpg"></a>`;
+  const items = [
+    [574, "센시티브 밸런싱 클렌징 세럼 300ml", "cleanser"],
+    [1340, "올리브 피오리 에센셜 토너 150ml", "toner"],
+    [862, "너리시 리뉴잉 세럼 70ml", "serum"],
+    [1137, "너리시 리뉴잉 크림 60ml", "moisturizer"],
+    [711, "마일더 하이드로 썬 에센스 50ml", "sunscreen"],
+    [774, "[BEST] 에어러블 썬 모이스처 53ml", "sunscreen"],
+    [1138, "슬립 오버 노 워시 필 크림 25ml"],
+    [1100, "피몽쉐 클렌징 서포트 요철 패드 1BOX"],
+  ];
+  const html = items.map(([id, title]) => row(id, title)).join("");
+  assert.deepEqual(extractOfficialListings(html, "phymongshe", phymongshe).map(({id, category}) => [id, category]),
+    items.filter(([, , category]) => category).map(([id, , category]) => [`lookup:phymongshe:${id}`, category]));
 });

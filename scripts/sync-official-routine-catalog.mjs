@@ -311,6 +311,10 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     name = name.replace(/^리더스(?:코스메틱)?\s+/u, "");
   }
   if (storeKey === "curest" && /수출\s*용|닥터페인/u.test(name)) return null;
+  if (storeKey === "phymongshe") {
+    name = name.replace(/^\[BEST\]\s*/iu, "");
+    if (/노 워시 필 크림|서포트 (?:요철|엘라스틱) 패드|패드 용기/u.test(name)) return null;
+  }
   if (storeKey === "curealoe") {
     if (name.includes("+")) return null;
     name = name.replace(/^\[(\d+(?:\.\d+)?\s*(?:ml|g))\](?:\[\d+%세정\])?\s*/iu, "$1 ");
@@ -342,6 +346,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = classify(name);
+  if (storeKey === "phymongshe" && /마일더 하이드로 썬 에센스|에어러블 썬 모이스처/u.test(name)) category = "sunscreen";
   if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
   if (storeKey === "dweather") {
     if (/레스큐리프 블루 레인 드롭$/u.test(name)) category = "serum";
