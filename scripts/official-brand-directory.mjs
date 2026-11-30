@@ -35,9 +35,17 @@ export async function loadCatalogStores(existing, directoryPath = process.env.RO
     if (!brand || registeredNames.has(brand) || registeredHosts.has(host) || candidates.has(row.key)) continue;
     registeredNames.add(brand);
     registeredHosts.add(host);
+    const paths = [["list", url.pathname + url.search]];
+    if (row.key === "phymongshe" && host === "phymongshe.co.kr") {
+      // The all-products list omits some sizes from its first page.
+      for (const [kind, category] of [["cleanse-tone", 260], ["serum", 181], ["cream", 336], ["sun", 339]]) {
+        paths.push([kind, `/product/list.html?cate_no=${category}`]);
+      }
+    }
+    if (!godo && row.listOnly !== true) paths.push(["site", "/sitemap.xml"]);
     candidates.set(row.key, {
       brand: row.brand, alias: row.alias, domain: url.hostname, type: godo ? "godo" : "cafe",
-      paths: [["list", url.pathname + url.search], ...(!godo && row.listOnly !== true ? [["site", "/sitemap.xml"]] : [])],
+      paths,
     });
   }
   return Object.fromEntries([...candidates, ...Object.entries(existing)]);
