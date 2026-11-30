@@ -56,9 +56,35 @@ export const pharmacyOptions = {
 export const sunscreenOption = {
   type: "자외선 차단제 · 화장품",
   name: "라운드랩 자작나무 수분 선크림",
-    image: "https://www.roundlab.co.kr/web/product/medium/202511/bbe64ecbaa73ee13599f02c8f2cbf761.jpg",
-  guidance: "잘 맞는 자외선 차단제가 없다면 살펴볼 후보예요. 잔주름을 없애는 제품으로 제시하지 않아요.",
+  volume: "50ml",
+  image: "https://www.roundlab.co.kr/web/product/medium/202511/bbe64ecbaa73ee13599f02c8f2cbf761.jpg",
+  guidance: "아침 자외선 차단용 SPF 50+ PA++++ 제품이에요. 구주소나무잎오일과 캐모마일꽃오일에 반응한 적이 있다면 성분을 확인해요.",
   source: "https://roundlab.co.kr/product/자작나무-수분-선크림-50ml/138/",
+  sunProtection: { spf: "50+", pa: "++++" },
+  fullIngredients: [
+    "정제수", "다이부틸아디페이트", "프로판다이올", "디에칠아미노하이드록시벤조일헥실벤조에이트",
+    "폴리메틸실세스퀴옥세인", "에칠헥실트리아존", "나이아신아마이드", "메칠렌비스-벤조트리아졸릴테트라메칠부틸페놀",
+    "코코-카프릴레이트/카프레이트", "카프릴릴메티콘", "디에칠헥실부타미도트리아존", "글리세린",
+    "1,2-헥산다이올", "부틸렌글라이콜", "자작나무수액(1,425ppm)", "소듐하이알루로네이트",
+    "하이알루로닉애씨드", "글리세릴글루코사이드", "다이포타슘글리시리제이트", "알란토인", "쇠비름추출물",
+    "개똥쑥추출물", "구주소나무잎오일", "캐모마일꽃오일", "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+    "소듐스테아로일글루타메이트", "폴리아크릴레이트크로스폴리머-6", "에틸헥실글리세린", "아스코빅애씨드",
+    "아데노신", "펜틸렌글라이콜", "베헤닐알코올", "폴리C10-30알킬아크릴레이트",
+    "폴리글리세릴-3메틸글루코오스다이스테아레이트", "데실글루코사이드", "트로메타민", "잔탄검", "t-부틸알코올",
+    "토코페롤", "카보머",
+  ],
+  evidence: {
+    officialProductVerified: true,
+    domesticFormulaVerified: true,
+    fullIngredientsVerified: true,
+    lastVerifiedAt: "2026-12-01",
+    sources: [
+      { sourceType: "official_domestic_product_page", url: "https://roundlab.co.kr/product/detail.html?product_no=138" },
+      { sourceType: "official_product_label", url: "https://ai.esmplus.com/roundlab/LOCAL/B/LSC_B/LSC_B_03.jpg" },
+      { sourceType: "official_brand_test_summary", url: "https://roundlab.co.kr/article/press/8/3087/" },
+    ],
+  },
+  caution: ["구주소나무잎오일 또는 캐모마일꽃오일에 반응한 적이 있다면 전성분을 확인하세요."],
 };
 
 export const getConcernPurchaseProduct = product => {
