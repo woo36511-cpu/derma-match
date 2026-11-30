@@ -126,9 +126,12 @@ export function StartScreen({
                 </button>
                 <p id="survey-photo-optional" className="mt-2 text-center text-sm text-slate-600">사진 없이 시작할 수 있어요.</p>
               </div>
-              <button type="button" onClick={() => setStep("basicRoutineTrial")} className="care-secondary w-full sm:w-auto">
-                모든 게 귀찮은 분들을 위해
-              </button>
+              <div className="w-full sm:w-auto">
+                <button type="button" aria-describedby="routine-trial-hint" onClick={() => setStep("basicRoutineTrial")} className="care-secondary w-full">
+                  화장품 써보며 내 피부 알아가기
+                </button>
+                <p id="routine-trial-hint" className="mt-2 text-center text-sm text-slate-600">기본 루틴부터 써보고, 사용감에 맞춰 조정해요.</p>
+              </div>
             </div>
           </div>
           <CareIllustration />

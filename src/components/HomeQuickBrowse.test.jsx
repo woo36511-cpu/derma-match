@@ -106,7 +106,7 @@ test("review saves actual reactions, accepts an unlisted product, and never sugg
 
 test("a started beginner routine reopens from its home summary", () => {
   render(<App />);
-  click("모든 게 귀찮은 분들을 위해");
+  click("화장품 써보며 내 피부 알아가기");
   click("추천 루틴 기록하기");
   fireEvent.click(within(screen.getByRole("banner")).getByRole("button", { name: "처음으로" }));
   const resume = within(screen.getByRole("region", { name: "내 루틴 이어하기" }));
