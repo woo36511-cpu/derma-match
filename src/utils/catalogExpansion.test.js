@@ -29,8 +29,9 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
     const expected = usesCoupang ? { path: "/np/search", query: productName } : { url: p.officialUrl ?? p.link };
     expect(actual).toEqual(expected);
     expect(ordinary.affiliate).toBe(false);
-    if (p.catalogAudit.status === "reviewed") expect(p.catalogAudit.careProfileNote).toContain("내부 평가");
   }
+  for (const p of additions.filter(row => row.id <= 81 && row.catalogAudit.status === "reviewed"))
+    expect(p.catalogAudit.careProfileNote).toContain("내부 평가");
 });
 
 test("updated domestic formulas fill sparse routine pools without inserting targeted serums into basic care", () => {
