@@ -57,7 +57,7 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -68,7 +68,7 @@ export const products = [
           "url": "https://gi.esmplus.com/roundlab/DOKDO/DT200/DT200_3.jpg"
         }
       ],
-      "note": "국내 공식 전성분 16개에 히알루론산이 없어 대표 성분에서 제거했습니다. 2019년 시험 요약과 2022년 처방의 동일성은 미확인입니다."
+      "note": "공식몰 SKU 22의 200ml 고시 이미지와 기존 전성분 16개가 일치했습니다. 공식몰 판매 표시는 확인했습니다. 브랜드 인체적용시험 시료와 판매 처방의 동일성은 미확인입니다."
     },
     "skinTypes": [
       "중성",
@@ -78,7 +78,7 @@ export const products = [
     "description": "판테놀·알란토인·글리세린을 함유한 가벼운 수분 토너",
     "image": "https://t5c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/421123228552146-ac365ead-d849-48d2-9b25-cb643d89abc5.jpg",
     "link": "https://link.coupang.com/a/gmQS3K67ci",
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": true,
     "seasons": [
       "spring",
@@ -186,8 +186,8 @@ export const products = [
       "note": "브랜드 제공 인체적용시험 요약입니다. 독립 논문 검증 및 현행 처방 동일성은 확인하지 못했습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -198,7 +198,7 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "현재 국내 공식 200ml 처방에 글리세린·판테놀을 확인했어요. 가벼운 워터 제형은 공식 설명으로 확인했고, 체감 수분감 단계·보습 효과 크기·민감 피부 적합도는 동일 처방 근거 부족으로 신규 추천을 보류해요.",
       "remainingGaps": [
         "purchase_link",
         "price"

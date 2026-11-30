@@ -26,10 +26,11 @@ export function getProductEvidenceStatus(product) {
   const evidence = product?.evidence ?? {};
   const sources = (evidence.sources ?? []).filter(source => String(source.sourceType).startsWith("official_") && /^https?:\/\//.test(source.url ?? ""));
   const formulaVerified = evidence.officialProductVerified === true && evidence.domesticFormulaVerified === true && evidence.fullIngredientsVerified === true && Array.isArray(product?.fullIngredients) && product.fullIngredients.length > 0 && sources.length > 0;
-  const profileReviewed = product?.catalogAudit?.careProfileSource === "internal_conservative_assessment" && PRODUCT_CARE_AXES.every(key => typeof product?.careProfile?.[key] === "number" && Number.isFinite(product.careProfile[key]) && product.careProfile[key] >= 0 && product.careProfile[key] <= 10);
+  const recheckHold = product?.catalogAudit?.status === "recheck_hold";
+  const profileReviewed = !recheckHold && product?.catalogAudit?.careProfileSource === "internal_conservative_assessment" && PRODUCT_CARE_AXES.every(key => typeof product?.careProfile?.[key] === "number" && Number.isFinite(product.careProfile[key]) && product.careProfile[key] >= 0 && product.careProfile[key] <= 10);
   const issues = [];
   if (!formulaVerified) issues.push("국내 제품·전성분 확인 부족");
-  if (!profileReviewed) issues.push("제품별 적합도 평가 근거 부족");
+  if (!profileReviewed) issues.push(recheckHold ? "제품별 추천 재검수 보류" : "제품별 적합도 평가 근거 부족");
   const facialUseIssue = getFacialUseIssue(product);
   if (facialUseIssue) issues.push(facialUseIssue);
   const available = product?.isAvailable !== false && !isDiscontinued(product);

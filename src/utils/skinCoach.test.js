@@ -368,7 +368,7 @@ test("full catalog audit has explicit care profiles and conservative verificatio
   const missingFullIngredientIds = products
     .filter((product) => !product.evidence?.fullIngredientsVerified)
     .map((product) => product.id);
-  expect(missingFullIngredientIds).toEqual([8, 20, 26, 27, 36, 48]);
+  expect(missingFullIngredientIds).toEqual([8, 20, 26, 27, 36, 48, 82]);
 
   for (const product of products) {
     expect(product.catalogAudit?.reviewedAt).toMatch(/^2026-\d{2}-\d{2}$/);

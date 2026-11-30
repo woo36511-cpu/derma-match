@@ -6,6 +6,7 @@ import { getProductEvidenceStatus } from "./productEvidence";
 import { getRankedProductCandidates } from "./routineRecommendation";
 import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
+import { getRoutineLookupProduct } from "./routineLookup";
 
 test("expanded catalog has stable unique identities, actual full ingredients, photos and source-specific sales links", () => {
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
@@ -76,9 +77,10 @@ test("specialized and botanical-oil candidates respect basic and sensitivity gat
 });
 
 
-test("MEDIHEAL 40 mL is verified for a limited optional route, without a basic or sensitive recommendation", () => {
+test("MEDIHEAL 40 mL remains searchable but its older formula is held out of recommendations", () => {
   const p = products.find(p => p.id === 82);
-  expect(getProductEvidenceStatus(p).eligible).toBe(true);
+  expect(getProductEvidenceStatus(p)).toMatchObject({ eligible: false, formulaVerified: false });
+  expect(getRoutineLookupProduct("lookup:mediheal:955")).toMatchObject({ id: 82, volume: "40ml", formulaVerified: false });
   expect(p.fullIngredients).toHaveLength(40);
   expect(p.disclosedConcentrations).toHaveLength(6);
   expect(p.sensitivitySafe).toBe(false);
