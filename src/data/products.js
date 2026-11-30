@@ -6331,7 +6331,7 @@ export const products = [
     "name": "이즈앤트리 그린티 프레쉬 토너",
     "brand": "이즈앤트리",
     "category": "toner",
-    "hydrationLevel": 10,
+    "hydrationLevel": null,
     "texture": "light",
     "concerns": [
       "hydration",
@@ -6356,10 +6356,10 @@ export const products = [
       "수부지",
       "복합성"
     ],
-    "description": "녹차추출물·알란토인·베타글루칸을 함유한 가벼운 토너",
+    "description": "녹차추출물·알란토인·베타글루칸을 함유한 씻어내지 않는 토너",
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492q90trim/image/retail/images/1157158040067497-679aa743-9a4f-41ac-ace0-b734210fc477.jpg",
     "link": "https://link.coupang.com/a/gtkyAwlxGD",
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": true,
     "seasons": [
       "spring",
@@ -6367,12 +6367,10 @@ export const products = [
     ],
     "price": 0,
     "volume": "200ml",
-    "shortReason": "가벼운 수분 보충과 진정 지원용 토너",
+    "shortReason": "세안 후 흡수시키는 토너. 피부별 체감 수분감과 피지 감소 효과는 미확인",
     "caution": [],
     "ratingTags": [
-      "가벼움",
-      "피지 밸런스",
-      "수부지 추천"
+      "세안 후 토너"
     ],
     "usageType": "toner",
     "usageAmount": {
@@ -6401,7 +6399,7 @@ export const products = [
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -6412,13 +6410,13 @@ export const products = [
           "url": "https://isntree01.openhost.cafe24.com/product/green_tea_toner/green_tea_toner_17.jpg"
         }
       ],
-      "note": "국내 공식 현행 표기 녹차추출물24000ppm입니다. 추출물과 추출 용매를 분리 표기했다는 제조사 안내를 보존하며 과거 80% 표현을 순수 추출물 농도로 해석하지 않습니다."
+      "note": "국내 SKU 177이 현재 연결하는 상품 고시의 녹차추출물 표기는 2400ppm이에요. 기존 24000ppm 기록과 차이가 있으나 배합 변경 여부는 미확인이에요."
     },
     "fullIngredients": [
       "정제수",
       "1,2-헥산다이올",
       "하이드록시아세토페논",
-      "녹차추출물(24000ppm)",
+      "녹차추출물(2400ppm)",
       "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
       "알란토인",
       "다이소듐이디티에이",
@@ -6440,7 +6438,7 @@ export const products = [
     "activeIngredients": [
       {
         "name": "녹차추출물",
-        "concentration": 24000,
+        "concentration": 2400,
         "unit": "ppm",
         "concentrationVerified": true,
         "sourceType": "official_domestic_full_ingredient_list"
@@ -6474,8 +6472,8 @@ export const products = [
       "note": "완제품 인체적용시험 상세를 확보하지 못했습니다. 원료 설명·저자극 표기·사용감 후기에서 효능 수치를 추정하지 않습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -6486,7 +6484,7 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "현재 공식 고시의 녹차추출물 2400ppm을 반영했어요. 기존 농도 표기의 차이가 배합 변경인지와 체감 수분감·피지 추가 효과는 미확인이에요.",
       "remainingGaps": [
         "purchase_link",
         "price",
