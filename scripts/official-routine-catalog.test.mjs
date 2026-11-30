@@ -3,6 +3,24 @@ import { test } from "node:test";
 import { extractOfficialListings, stores } from "./sync-official-routine-catalog.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
+test("Leaders lists its own facial products and excludes other brands and foot products", () => {
+  const store = { brand: "리더스코스메틱", domain: "leaderscosmetics.com", type: "cafe" };
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}" src="/web/product/photo.jpg"></a>`;
+  const html = row(1516, "[NEW] 리더스 그린 콜라겐 하이드레이트 부스팅 크림 50ml") +
+    row(1320, "리더스 PDRN+ 인텐시브 리페어 풋크림 50g") + row(25, "바세린 모이스처 크림 50ml");
+  assert.deepEqual(extractOfficialListings(html, "leaders", store).map(p => [p.id, p.name]),
+    [["lookup:leaders:1516", "리더스코스메틱 그린 콜라겐 하이드레이트 부스팅 크림"]]);
+});
+
+test("DR.EQUA uses the official product name including the variant percentages", () => {
+  const store = { brand: "닥터이쿠아", domain: "www.drequa.com", type: "cafe" };
+  const html = `<a href="/product/detail.html?product_no=52"><img alt="홍보 문구 세럼"></a>
+    <strong class="name"><a href="/product/detail.html?product_no=52"><span>상품명 :</span>
+      나이아신아마이드 10% 트라넥삼산 3% 브라이트닝 글로우 세럼</a></strong>`;
+  assert.deepEqual(extractOfficialListings(html, "drequa", store).map(p => p.name),
+    ["닥터이쿠아 나이아신아마이드 10% 트라넥삼산 3% 브라이트닝 글로우 세럼"]);
+});
+
 test("Carenology reads the labeled product card and keeps only single facial products", () => {
   const store = { brand: "케어놀로지", domain: "carenology95.com", type: "cafe" };
   const row = (id, name) => `<li id="anchorBoxId_${id}">
