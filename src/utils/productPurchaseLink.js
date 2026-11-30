@@ -19,10 +19,14 @@ const isCoupang = value => isWebUrl(value) &&
 
 export function getProductPurchaseLink(product) {
   if (!product) return { url: "", label: "링크 준비중", affiliate: false };
+  const productLink = coupangLinks[product.id];
+  if (isCoupangAffiliateUrl(productLink)) {
+    return { url: productLink, label: "쿠팡에서 보기", affiliate: true };
+  }
   const listing = product.marketplaceListing;
   const exactListing = listing?.provider === "coupang" && listing.productName === product.name &&
     listing.volume === product.volume && listing.verification === "search_index_identity_match";
-  const coupangEvidence = [coupangLinks[product.id], exactListing ? listing.url : null, product.link]
+  const coupangEvidence = [productLink, exactListing ? listing.url : null, product.link]
     .some(isCoupang) || isCoupangAffiliateUrl(product.link);
   if (coupangEvidence && product.name) {
     const name = product.name.trim();

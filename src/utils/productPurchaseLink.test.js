@@ -31,3 +31,21 @@ test.each(["javascript:alert(1)", "http://www.coupang.com/test", "https://user:p
     expect(getProductPurchaseLink({ name: "예시 크림", link }).url).toBe("");
   },
 );
+
+
+jest.mock("../data/productCoupangLinks.json", () => ({
+  "2": "https://www.coupang.com/vp/products/42",
+  "affiliate-test": "https://link.coupang.com/a/example",
+}));
+
+test("uses the affiliate link registered for the exact product ID", () => {
+  expect(getProductPurchaseLink({
+    id: "affiliate-test",
+    name: "예시 크림",
+    officialUrl: "https://shop.example.com/product",
+  })).toEqual({
+    url: "https://link.coupang.com/a/example",
+    label: "쿠팡에서 보기",
+    affiliate: true,
+  });
+});
