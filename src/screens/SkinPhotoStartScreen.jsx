@@ -14,7 +14,7 @@ export function SkinPhotoStartScreen({ onContinue, onBack }) {
         </button>
       } />
     </section>
-    <div className="flex justify-between gap-3">
+    <div className="care-step-actions">
       <button type="button" className="care-secondary" onClick={onBack}>시작 화면으로</button>
       <button type="button" className="care-secondary" onClick={() => onContinue([])}>사진 없이 설문 시작</button>
     </div>

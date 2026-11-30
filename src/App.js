@@ -184,7 +184,7 @@ export default function App() {
       <Header resetFlow={resetFlow} isStart={step === "start"} onSupport={openSupport} />
       <AccountPanel account={account} />
 
-      <main className={`max-w-5xl mx-auto px-4 sm:px-6 ${step === "start" ? "pt-4 pb-10 sm:pt-6 sm:pb-14" : "py-10 sm:py-14"}`}>
+      <main className={`max-w-5xl mx-auto px-4 sm:px-6 ${step === "start" ? "pt-4 pb-10 sm:pt-6 sm:pb-14" : "py-5 sm:py-14"}`}>
         {step === "symptomCheck" && <SymptomCheckScreen check={symptomCheck} />}
         {step === "symptomResult" && <SymptomResultScreen check={symptomCheck} setStep={setStep} currentRoutine={currentRoutineContext} personalProductFeedback={personalProductFeedback} routineReview={routineReview}
           onRecordConcern={symptomCheck.returningToConcernCheck ? concernCheck.resume : concernCheck.canStart ? concernCheck.start : undefined} />}

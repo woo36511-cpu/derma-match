@@ -78,7 +78,7 @@ export function SurveyScreen({
 
         </div>
 
-        <div className="mt-4 flex justify-between gap-3 sm:mt-6">
+        <div className="care-step-actions mt-4 sm:mt-6">
           <button
             type="button"
             onClick={handlePrevSurvey}

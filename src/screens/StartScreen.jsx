@@ -106,7 +106,7 @@ export function StartScreen({
         </section>
       )}
 
-      <section aria-labelledby="start-title" className="rounded-[1.75rem] border border-line bg-[#F4F0E6] p-6 sm:p-8 lg:p-10">
+      <section aria-labelledby="start-title" className="rounded-[1.75rem] border border-line bg-[#F4F0E6] p-4 sm:p-8 lg:p-10">
         <div className="grid items-center gap-6 md:grid-cols-[1.12fr_1fr] lg:gap-10">
           <div>
             <p className="care-kicker mb-4 flex items-center gap-2"><span aria-hidden="true" className="h-px w-5 bg-forest-700" /> 내 피부에 맞는 관리</p>
@@ -116,7 +116,7 @@ export function StartScreen({
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-700 sm:text-base">
               여드름, 좁쌀, 블랙헤드, 모낭염처럼 보이는 돌기부터 자국과 흉터까지. 지금 피부 고민에 맞는 제품과 관리 선택지를 확인해요.
             </p>
-            <div className="mt-6 flex flex-wrap items-start gap-2.5">
+            <div className="mt-5 grid gap-3 sm:mt-6 sm:flex sm:flex-wrap sm:items-start">
               <div className="w-full sm:w-auto">
                 <button type="button" aria-describedby="survey-photo-optional" onClick={() => {
                   setActiveJourneyId(null);
