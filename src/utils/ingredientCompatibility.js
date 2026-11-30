@@ -10,6 +10,8 @@ const families = {
 };
 const familyCache = new WeakMap();
 const intensiveFamilies = ["acid", "retinoid", "benzoyl"];
+// Butyloctyl salicylate is a distinct ester used in sunscreen formulas.
+const butyloctylSalicylate = /^(?:부틸옥틸살리실레이트|butyloctyl salicylate)$/iu;
 
 export const hasIntensiveActives = list => list.some(family => intensiveFamilies.includes(family));
 
@@ -18,7 +20,9 @@ export function getIngredientFamilies(product) {
   if (familyCache.has(product)) return familyCache.get(product);
   const verified = product.evidence?.domesticFormulaVerified && product.evidence?.fullIngredientsVerified;
   const names = [product.name ?? "", ...(verified ? product.fullIngredients ?? [] : [])];
-  const result = Object.entries(families).filter(([, pattern]) => names.some(name => pattern.test(name))).map(([family]) => family);
+  const result = Object.entries(families).filter(([family, pattern]) => names.some(name =>
+    pattern.test(name) && (family !== "acid" || !butyloctylSalicylate.test(name.trim())),
+  )).map(([family]) => family);
   familyCache.set(product, result);
   return result;
 }
