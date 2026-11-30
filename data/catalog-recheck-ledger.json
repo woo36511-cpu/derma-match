@@ -35,24 +35,42 @@
       "checkedAt": "2026-12-01",
       "result": "catalog_identity_needs_review",
       "reason": "전체·토너(26)·세럼(46)·로션(47)·기타(42) 목록 및 단품 SKU 36·49·55를 확인. 사이트맵은 브랜드와 무관한 카페24 데모 상품을 가리킨다. 카테고리 파서가 동일 SKU의 이미지 대체 문구와 정식 상품명을 중복 후보로 잡고 용량도 일관되게 확인하지 못해 후보를 보류함."
+    },
+    {
+      "brand": "아크웰",
+      "url": "https://e-giverny.com/category/acwell/59/",
+      "robots": "https://e-giverny.com/robots.txt",
+      "sitemap": "https://bnh2026.cafe24.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_identity_needs_review",
+      "reason": "비앤에이치코스메틱 공식 브랜드 전용 전체(59·60), 클렌징(63), 스킨케어(88), 선케어(61)와 공유 사이트맵을 확인했다. 단품 21·22·27·50·85·243의 국내 고시 용량과 전성분이 확인됐고 24·356은 해당 텍스트 고시가 미확인이다. 현 파서는 해외전용 SKU 123, 이미지 설명이 섞인 제목과 용량 누락 SKU도 반환한다. 브랜드 전용 listOnly에서 국내 단품·정확한 상품명과 용량을 제한하기 전까지 후보를 보류한다."
+    },
+    {
+      "brand": "케어존",
+      "url": "https://www.lgcaremall.com/product/list/10346",
+      "robots": "https://www.lgcaremall.com/robots.txt",
+      "sitemap": "https://www.lgcaremall.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "unsupported_catalog",
+      "reason": "공식 LG생활건강 가족몰에 케어존 제품이 있으나 다중 브랜드 분류 경로이며 현재 후보 수집기 경로를 지원하지 않는다. 케어존 전용 지원 카탈로그 미확인."
     }
   ],
   "nextTargets": [
     {
-      "id": 55,
-      "name": "에스트라 아토베리어365 클렌징폼",
-      "volume": "200g",
-      "version": "기존 국내 전성분 c8ba7e0ab1913f8c741ee8890cc36ea9caa5645c7c56f81bef268447e4dd8124, 현행 SKU 대조 전",
+      "id": 56,
+      "name": "에스트라 아토베리어365 젠틀 포밍클렌저",
+      "volume": "150ml",
+      "version": "기존 국내 전성분 751ab0e06ab4df20de7fc272eda3ac8cc97e522d22b4985d3300cd3ce1d58571, 현행 SKU 대조 전",
       "evidencePath": "src/data/catalogExpansion.json",
-      "reason": "운영 추천 세안제의 국내 공식 판매, 처방, 씻어내는 용법의 수분감 근거를 이어 확인."
+      "reason": "기존 추천 세안제의 정확한 150ml 포밍 제형을 200g 클렌징폼과 구분해 판매·처방·체감 근거를 확인."
     },
     {
-      "id": 6,
-      "name": "이니스프리 그린티 히알루론산 수분 세럼",
-      "volume": "80ml",
-      "version": "기존 국내 전성분 6ab2aa51fd6029226f46a5fef00335f38389c756f2b17a28c90c4b8e41d38979, 현행 SKU 대조 전",
+      "id": 38,
+      "name": "이즈앤트리 그린티 프레쉬 토너",
+      "volume": "200ml",
+      "version": "기존 국내 전성분 017325c283c3efc9cf77d9f1bc258eca9f115fe999899a333a8485ba5347a5bf, 현행 SKU 대조 전",
       "evidencePath": "src/data/products.js",
-      "reason": "오래된 운영 추천 세럼의 국내 처방과 보습·사용감 근거를 확인."
+      "reason": "공식 SKU 177의 오래된 추천 후보에 대해 국내 판매·전성분과 유분·수분감 근거를 확인."
     }
   ],
   "records": [
@@ -270,6 +288,147 @@
         "limit": "공개 상품 식별 페이지만 확인. 정확한 처방 버전 및 중복·광고·제공 여부를 판별할 집계용 허용 표본을 확보하지 못해 개별 후기와 별점은 사용하지 않음."
       },
       "reason": "국내 판매·용량·전성분은 확인함. 현행 완제품의 체감 수분감과 피부 고민 적합도에는 근거가 부족해 신규 추천을 보류하고 검색 및 ID를 유지한다."
+    },
+    {
+      "id": 55,
+      "lookupIds": [],
+      "name": "에스트라 아토베리어365 클렌징폼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "68369",
+        "volume": "200g",
+        "formulaSha256": "c8ba7e0ab1913f8c741ee8890cc36ea9caa5645c7c56f81bef268447e4dd8124",
+        "label": "아모레몰 국내 200g 단품, 에스트라 제조사 상세 prdSeq 1145 대조",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68369",
+          "checkedAt": "2026-12-01",
+          "status": "200g 단품 판매 중 및 공식 전성분 33개 일치"
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1145",
+          "checkedAt": "2026-12-01",
+          "status": "국내 200g 정식 상품명·제형·전성분, 약산성 표기 및 제조사 시험 요약 확인"
+        }
+      ],
+      "moistureFit": {
+        "target": "약산성 거품 세안을 원하는 경우 제형 정보를 참고할 수 있다. 세안 직후 당김·유분별 수분감 단계는 미확인.",
+        "textureAndFinish": "약산성 거품 제형. 잔여감과 체감 당김은 정량화할 수 없음.",
+        "perceivedHydration": "체감 단계 미확인",
+        "objectiveHydration": "제조사 자료의 장벽 관련 결과는 직접 수분량·지속시간 근거와 구분. 현재 판매 처방의 직접 보습 효과는 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "판테놀",
+          "베타인",
+          "세라마이드엔피"
+        ],
+        "purpose": "일상 거품 세안용. 보습 관련 성분의 존재와 실제 세정 후 효과를 구분했다.",
+        "concentration": "포함은 확인했으나 공식 농도 미공개",
+        "application": "거품을 내 얼굴에 사용하고 미온수로 씻어냄. 정해진 접촉 시간은 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1145",
+          "scope": "브랜드 공개 요약. 2025-07-21~2025-08-22, 20~39세 성인 여성 30명, 200g 클렌징폼 세정 및 장벽 관련 결과.",
+          "limit": "비교군·시험시료 전체 처방·장벽 지표 정의와 직접 보습·체감 평가 방법을 공개 자료에서 확인하지 못했다."
+        },
+        {
+          "url": "https://doi.org/10.1080/09546634.2020.1751037",
+          "scope": "건조 피부 대상 연구자 눈가림 무작위 연구. 순한 세안제와 글리세린 함유 보습제를 사용한 요법을 세안제만 쓴 요법과 비교. 피부 건조 임상 등급과 기기 지표를 평가.",
+          "limit": "헹구는 세정제와 남겨 두는 보습제를 함께 사용한 연구이며, 이 제품의 글리세린 농도나 단독 세정 후 효과를 나타내지 않는다."
+        }
+      ],
+      "caution": "제조사 사용법대로 헹군다. 따가움·당김이 지속되면 사용을 중단하고, 민감 피부 적합성은 확인 전까지 보류한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "https://www.hwahae.co.kr/goods/75800",
+          "https://www.glowpick.com/products/186694",
+          "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68369"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "상품·후기 집계 페이지의 식별 범위만 확인. 동일 처방 시점과 광고·제공·중복 제외 조건을 확인할 허용 표본은 확보하지 못함."
+      },
+      "reason": "국내 판매와 33개 전성분은 확인했다. 세안 직후 당김 및 개인 피부 상태별 추천을 정할 현행 처방 근거가 부족해 추천을 보류하고 ID와 검색을 유지한다."
+    },
+    {
+      "id": 6,
+      "lookupIds": [],
+      "name": "이니스프리 그린티 히알루론산 수분 세럼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "106377",
+        "volume": "80ml",
+        "formulaSha256": "6ab2aa51fd6029226f46a5fef00335f38389c756f2b17a28c90c4b8e41d38979",
+        "label": "이니스프리 국내 80ml SKU 106377 및 아모레몰 57041 고시와 기존 성분 일치",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.innisfree.com/kr/ko/dp/product/106377",
+          "checkedAt": "2026-12-01",
+          "status": "80ml와 국내 전성분 54개, 공개 성분 농도 및 과거 제조사 시험 소개 확인"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=57041",
+          "checkedAt": "2026-12-01",
+          "status": "그린티 씨드 히알루론산 세럼 명칭의 동일 80ml 국내 판매 SKU와 전성분 전순서 일치"
+        }
+      ],
+      "moistureFit": {
+        "target": "씻어내지 않는 수분 세럼 제형을 찾을 때 참고 가능. 당김 정도 및 유분별 권장 수분감은 미확인.",
+        "textureAndFinish": "바르고 흡수시키는 세럼. 산뜻함은 브랜드 설명 범위로 기록.",
+        "perceivedHydration": "동일 처방 체감 단계·마무리감 검증 부족",
+        "objectiveHydration": "브랜드가 공개한 72시간 보습 요약은 과거 시험이며, 시료와 현행 처방의 동일성을 확인하지 못함."
+      },
+      "actives": {
+        "verified": [
+          "소듐하이알루로네이트 103 ppm",
+          "하이알루로닉애씨드 100 ppm",
+          "하이드롤라이즈드하이알루로닉애씨드 0.5 ppm",
+          "소듐하이알루로네이트크로스폴리머 0.2 ppm",
+          "소듐아세틸레이티드하이알루로네이트 0.01 ppm",
+          "글리세린",
+          "판테놀"
+        ],
+        "purpose": "수분 세럼 용도와 히알루론산 제형 연구를 참조했다. 현행 제품의 보습 지속시간·개선량 또는 특정 피부 적합도를 확정하지 않음.",
+        "concentration": "고시된 히알루론산 계열 각각의 농도 확인. 글리세린·판테놀의 함량 미공개.",
+        "application": "세안 후 바르고 그대로 흡수시키는 얼굴용 세럼"
+      },
+      "studies": [
+        {
+          "url": "https://www.innisfree.com/kr/ko/dp/product/106377",
+          "scope": "브랜드가 2022년 12월 성인 여성 30명의 수분·일시적 붉은기 평가와 별도의 주관 설문을 소개함.",
+          "limit": "공개 시험 요약은 전체 프로토콜과 판매 중 SKU의 시험시료 동일성을 제공하지 않음. 붉은기 수치는 개인 개선 사례, 보습감 응답은 주관적 평가로 분리."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "scope": "여성 76명의 눈 주위에 분자량이 다른 히알루론산 0.1% 크림을 쓰고 반대쪽에는 기제 크림을 바른 비교 연구. 30·60일 각질층 수분, 탄력, 주름 지표를 측정.",
+          "limit": "시험 농도 0.1%는 1,000 ppm이며 제품에 고시된 개별 농도와 다르다. 크림 기제 및 분자량이 다른 제품에 동일한 효과를 적용하지 않음."
+        }
+      ],
+      "caution": "공식 처방에 리모넨·시트랄 및 향을 내는 식물 오일이 포함된다. 이전 향 성분 반응이 있는 피부와 민감 피부에 대한 적합도는 미확인.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "https://www.glowpick.com/products/163039",
+          "https://www.innisfree.com/kr/ko/dp/product/106377",
+          "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=57041"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "제품 페이지에서 공개 후기 범위를 확인했으나 두 판매 SKU 및 과거 버전의 동일 처방, 광고·제공·중복 판별이 가능한 허용 표본 미확보. 구형 그린티 씨드 세럼 후기는 제외."
+      },
+      "reason": "국내 공식 80ml 전성분의 버전 변경 근거가 없다. 현행 판매 처방과 시험시료의 동일성 및 피부별 체감 단계를 확인할 때까지 신규 추천을 보류하고 ID와 검색을 유지한다."
     }
   ]
 }

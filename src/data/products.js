@@ -8,6 +8,10 @@ export const products = [
   {
     "id": 1,
     "name": "라운드랩 독도 토너",
+    "aliases": [
+      "라운드랩 1025 독도 토너",
+      "1025 독도 토너"
+    ],
     "brand": "라운드랩",
     "category": "toner",
     "hydrationLevel": 5,
@@ -922,7 +926,7 @@ export const products = [
     "name": "이니스프리 그린티 히알루론산 수분 세럼",
     "brand": "이니스프리",
     "category": "serum",
-    "hydrationLevel": 5,
+    "hydrationLevel": null,
     "texture": "light",
     "concerns": [
       "hydration"
@@ -939,7 +943,7 @@ export const products = [
       "중성",
       "복합성"
     ],
-    "description": "녹차씨오일·히알루론산·글리세린과 판테놀·스쿠알란을 담은 가벼운 수분 보조 세럼",
+    "description": "히알루론산·글리세린·판테놀을 함유한 씻어내지 않는 수분 세럼",
     "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/01/03/14/4/95bab02b-e604-4e03-b452-81e999a0a36b.jpg",
     "link": "https://link.coupang.com/a/gmRDP3XfEG",
     "sensitivitySafe": false,
@@ -951,7 +955,7 @@ export const products = [
     ],
     "price": 18900,
     "volume": "80ml",
-    "shortReason": "산뜻한 수분 보충이 필요한 중성·복합성 피부에서 고려할 수 있지만 향 성분 반응은 확인이 필요함",
+    "shortReason": "수분 공급용 세럼. 당김·유분에 맞는 체감 수분감은 미확인",
     "caution": [
       "리모넨·시트랄과 향을 내는 식물 오일이 있어 향 성분에 민감하면 확인하세요.",
       "저자극·논코메도제닉 시험 표기가 모든 피부의 무자극을 보장하지 않습니다.",
@@ -1133,8 +1137,16 @@ export const products = [
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
+        {
+          "sourceType": "official_domestic_product_page",
+          "url": "https://www.innisfree.com/kr/ko/dp/product/106377"
+        },
+        {
+          "sourceType": "official_domestic_product_disclosure",
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=57041"
+        },
         {
           "sourceType": "official_domestic_product_page_and_embedded_product_information",
           "url": "https://www.innisfree.com/kr/ko/dp/product/34116"
@@ -1164,7 +1176,7 @@ export const products = [
           "url": "https://inm-cdn.innisfree.com/publish/pdtDetail/skincare/essence/greentea_seed_hyaluronic_serum_240103/gtshs_img14_250519.png"
         }
       ],
-      "note": "기존 검수 기록을 보존했습니다."
+      "note": "이니스프리 공식몰과 아모레몰의 국내 80ml 전성분 54개가 기존 처방 기록과 일치해요. 아모레몰 국내 판매를 확인했어요."
     },
     "clinicalEvidence": {
       "sourceType": "brand_reported",
@@ -1308,8 +1320,8 @@ export const products = [
       "note": "주관적 응답률은 정량 피부 개선율이 아닙니다. 응답 임계값은 미확인입니다. 판매·재구매 순위, 일반 후기, 메타데이터의 과장된 100% 개선 문구는 임상 근거로 쓰지 않습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -1320,7 +1332,7 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "히알루론산 농도는 공식 고시와 일치해요. 과거 시험과 현재 판매 처방의 동일성, 당김·유분에 맞는 체감 수분감이 확인되기 전까지 추천을 보류해요.",
       "remainingGaps": [
         "purchase_link",
         "price"

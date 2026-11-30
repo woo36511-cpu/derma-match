@@ -559,7 +559,7 @@
     "name": "에스트라 아토베리어365 클렌징폼",
     "brand": "에스트라",
     "category": "cleanser",
-    "hydrationLevel": 4,
+    "hydrationLevel": null,
     "texture": "medium",
     "concerns": [
       "cleansing"
@@ -645,18 +645,22 @@
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-11-09",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
-          "sourceType": "official_domestic_product_disclosure",
+          "sourceType": "official_domestic_product_page",
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68369"
+        },
+        {
+          "sourceType": "official_domestic_product_disclosure",
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1145"
         }
       ],
-      "note": "복수 구형 성분표 중 현재 판매 SKU 232466의 상품고시만 사용했습니다. 국내 공식 처방 정보 검수이며 치료 효능·개별 사용자 적합성 검증은 아닙니다."
+      "note": "아모레몰 국내 200g 단품 판매와 공식 전성분 33개를 확인했어요. 성분 농도는 공개되지 않았어요."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-09",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -668,7 +672,7 @@
         "retailer_link"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "당김이 신경 쓰이면서 거품형 세안을 원하는 피부의 기본 세안; 제형·보습 역할에 대한 보수적 내부 평가이며 성분 수·리뷰·판매량으로 효능 점수를 만들지 않았습니다.",
+      "careProfileNote": "공식 안내의 약산성 거품 세안제예요. 세안 직후 당김·잔여감 및 현행 처방의 보습 단계가 확인되기 전까지 추천을 보류해요.",
       "remainingGaps": [
         "clinical_outcome",
         "live_stock",
@@ -677,10 +681,10 @@
       ]
     },
     "clinicalEvidence": {
-      "humanStudyAvailable": null,
+      "humanStudyAvailable": true,
       "independentEvidenceVerified": false,
       "studyFormulaMatchVerified": false,
-      "note": "브랜드 시험 수치·후기·만족도를 검증된 개선율로 저장하지 않았습니다.",
+      "note": "제조사가 2025년 성인 여성 30명 인체적용시험의 세정·장벽 관련 요약을 공개했어요. 비교군, 보습 지표, 시험 시료와 현재 판매 처방의 동일성은 미확인이에요.",
       "humanStudyVerified": false
     },
     "skinTypes": [
@@ -688,13 +692,13 @@
       "복합성",
       "수부지"
     ],
-    "description": "당김이 신경 쓰이면서 거품형 세안을 원하는 피부의 기본 세안",
-    "shortReason": "당김이 신경 쓰이면서 거품형 세안을 원하는 피부의 기본 세안",
-    "situationalValue": "당김이 신경 쓰이면서 거품형 세안을 원하는 피부의 기본 세안",
+    "description": "글리세린·판테놀·베타인을 포함한 씻어내는 약산성 거품 세안제",
+    "shortReason": "약산성 거품 세안제. 세안 후 당김에 맞는 체감 수분감은 미확인",
+    "situationalValue": "거품 제형을 찾을 때 참고할 수 있어요. 세안 후 체감 수분감은 검수 중이에요.",
     "caution": [
       "세안 후 당김·따가움이 생기면 사용량과 빈도를 줄이고 자극이 지속되면 중단해요."
     ],
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": true,
     "seasons": [
       "spring",
