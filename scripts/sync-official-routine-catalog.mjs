@@ -305,6 +305,11 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     if (/레미디|디스펜서|언더\s*아이패치|\d+\s*개|\s\+\s/u.test(name)) return null;
     name = name.replace(/^(?:\[NEW(?:\/대용량)?\]\s*|NEW대용량\s*|NEW\s*)/iu, "");
   }
+  if (storeKey === "leaders") {
+    name = name.replace(/^\[NEW\]\s*/iu, "");
+    if (!/^리더스(?:코스메틱)?\s+/u.test(name) || /바세린|풋\s*크림|\s\+\s|\d+\s*개/u.test(name)) return null;
+    name = name.replace(/^리더스(?:코스메틱)?\s+/u, "");
+  }
   if (storeKey === "curealoe") {
     if (name.includes("+")) return null;
     name = name.replace(/^\[(\d+(?:\.\d+)?\s*(?:ml|g))\](?:\[\d+%세정\])?\s*/iu, "$1 ");
@@ -620,10 +625,10 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
     const display = descendants.find(child => /(?:^|\s)(?:item_name|prd-name)(?:\s|$)/.test(attr(child, "class") ?? ""));
     let image = officialListingImage(attr(img, "ec-data-src") || attr(img, "data-src") || attr(img, "src"), store.domain);
     let rawName = textOf(display) || attr(img, "alt") || "", id, sourceUrl;
-    if (["glowishere", "carenology"].includes(storeKey) && !sitemap) {
+    if (["glowishere", "carenology", "drequa"].includes(storeKey) && !sitemap) {
       const titleClass = storeKey === "glowishere" ? "pname" : "name";
       if (!attr(node.parentNode, "class")?.split(/\s+/).includes(titleClass)) continue;
-      rawName = textOf(node);
+      rawName = textOf(node).replace(/^상품명\s*:\s*/u, "");
     }
     if (storeKey === "theskinhouse" && !sitemap) {
       const card = node.parentNode;
