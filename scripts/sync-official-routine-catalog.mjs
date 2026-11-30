@@ -310,6 +310,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     if (!/^리더스(?:코스메틱)?\s+/u.test(name) || /바세린|풋\s*크림|\s\+\s|\d+\s*개/u.test(name)) return null;
     name = name.replace(/^리더스(?:코스메틱)?\s+/u, "");
   }
+  if (storeKey === "curest" && /수출\s*용|닥터페인/u.test(name)) return null;
   if (storeKey === "curealoe") {
     if (name.includes("+")) return null;
     name = name.replace(/^\[(\d+(?:\.\d+)?\s*(?:ml|g))\](?:\[\d+%세정\])?\s*/iu, "$1 ");
