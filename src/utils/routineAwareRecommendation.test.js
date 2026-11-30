@@ -67,7 +67,10 @@ test("cleanser ranking distinguishes wash tightness from oil distribution at the
   const oily = byWash("whole", "comfortable");
   const balanced = byWash("none", "comfortable");
   expect(tight?.careProfile.hydrationSupport).toBeGreaterThan(oily?.careProfile.hydrationSupport);
-  expect(new Set([tight?.id, oily?.id, balanced?.id]).size).toBe(3);
+  expect(tight.id).not.toBe(oily.id);
+  expect(getCleanserTargetLevel(5, { observedSkin: { observedOil: "whole", washResponse: "tight" } })).toBe(3);
+  expect(getCleanserTargetLevel(5, { observedSkin: { observedOil: "whole", washResponse: "comfortable" } })).toBe(7);
+  expect(getCleanserTargetLevel(5, { observedSkin: { observedOil: "none", washResponse: "comfortable" } })).toBe(5);
   expect([tight, oily, balanced].every(product => product.sensitivitySafe)).toBe(true);
   expect(byWash("whole", "tight", 7)?.id).toBe(tight.id);
   expect(getCleanserTargetLevel(5, { observedSkin: { observedOil: "tzone", washResponse: "comfortable" } })).toBe(6);

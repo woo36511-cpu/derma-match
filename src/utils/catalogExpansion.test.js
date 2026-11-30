@@ -3,6 +3,7 @@ import additions from "../data/catalogExpansion.json";
 import { products } from "../data/products";
 import { cosmeticProductProfiles } from "../data/cosmeticAddOns";
 import { getProductEvidenceStatus } from "./productEvidence";
+import { buildRoutineSurveyContext } from "./currentRoutineReview";
 import { getRankedProductCandidates } from "./routineRecommendation";
 import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
@@ -95,6 +96,7 @@ test.each([
   const product = products.find(row => row.id === id);
   expect(product).toMatchObject({ hydrationLevel: null, isAvailable: true });
   expect(getProductEvidenceStatus(product)).toMatchObject({ eligible: false, formulaVerified: true });
+  expect(buildRoutineSurveyContext("yes", [{ id }])[category]).toMatchObject({ band: "unknown" });
   expect(searchRoutineProducts(query).matches).toEqual(expect.arrayContaining([
     expect.objectContaining({ id, volume, formulaVerified: true }),
   ]));
