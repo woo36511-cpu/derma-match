@@ -2,6 +2,7 @@ import { execFile } from "node:child_process";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
+import parse5 from "parse5";
 import { ingredientsInfo } from "../src/data/ingredients.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
@@ -10,6 +11,48 @@ import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab
 const exec = promisify(execFile);
 const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 const host = value => value.replace(/^(?:www|m)\./, "");
+// Official versions of these pages show different ingredient declarations for the same SKU.
+const skinHouseUnresolvedFormulas = new Set(["622", "623", "625"]);
+
+function* descendants(node) {
+  yield node;
+  for (const child of node.childNodes ?? []) yield* descendants(child);
+}
+
+function skinHouseProductFields(html, product, identity, fields) {
+  const sku = /^lookup:theskinhouse:(\d+)$/.exec(product.id)?.[1];
+  if (!sku || skinHouseUnresolvedFormulas.has(sku)) return null;
+  const elements = [...descendants(parse5.parse(html))];
+  const attr = (node, name) => node.attrs?.find(value => value.name === name)?.value;
+  const meta = property => elements.find(node => node.nodeName === "meta" && attr(node, "property") === property);
+  const page = attr(meta("og:url") ?? {}, "content") ?? "";
+  if (!/^https:\/\/(?:www\.)?theskinhouse\.co\.kr\/product\/[^/]+\/(\d+)\/$/u.test(page) ||
+      !page.endsWith(`/${sku}/`)) return null;
+  const title = elements.find(node => node.nodeName === "title")?.childNodes?.[0]?.value ?? "";
+  const sameProduct = value => identity(value) === identity(product.name) &&
+    [...value.matchAll(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu)].every(([size]) =>
+      size.replace(/\s/gu, "").toLowerCase() === product.volume?.toLowerCase());
+  const name = [attr(meta("og:title") ?? {}, "content") ?? "", title].map(value =>
+    value.replace(/^\[[^\]]+\]\s*/u, "").replace(/\s+[-|]\s+더스킨하우스$/u, "")
+  ).find(sameProduct);
+  if (!name) return null;
+
+  const detail = elements.find(node => attr(node, "id") === "prdDetail");
+  if (!detail) return null;
+  const declarations = [...descendants(detail)].filter(node => node.nodeName === "p").map(node =>
+    [...descendants(node)].filter(child => child.nodeName === "#text").map(child => child.value).join("").trim()
+  ).filter(value => /^\[전성분\]/u.test(value));
+  if (declarations.length !== 1) return null;
+  const formula = declarations[0].replace(/^\[전성분\]\s*/u, "")
+    .replace(/\(내용물\s*\d+(?:\.\d+)?\s*g\s*중\s*['’]?\s*[\d,.]+\s*(?:mg|μg|µg|㎍)\s*['’]?\s*함유\)/gu, "");
+  const listedFormula = fields.get("전성분");
+  if (listedFormula && (listedFormula.size !== 1 || !listedFormula.has(formula))) return null;
+  const productFields = new Map(fields);
+  productFields.delete("상품명");
+  productFields.set("제품명", new Set([name]));
+  productFields.set("전성분", new Set([formula]));
+  return productFields;
+}
 
 const hydrationIngredients = /^(?:글리세린|글리세롤|부틸렌글라이콜|판테놀|히알루론산|소듐하이알루로네이트|glycerin|butyleneglycol|panthenol|hyaluronicacid|sodiumhyaluronate)$/u;
 const emollientIngredients = /^(?:미네랄오일|페트롤라툼|스쿠알란|다이메티콘|mineral oil|petrolatum|squalane|dimethicone)$/iu;
@@ -36,7 +79,11 @@ export function analyzeOfficialFormula(html, product) {
     const prefix = prefixes.find(prefix => name.startsWith(prefix));
     return prefix ? name.slice(prefix.length) : name;
   };
-  const fields = readOfficialProductFields(html);
+  const standardFields = readOfficialProductFields(html);
+  const fields = product.brand === "더스킨하우스"
+    ? skinHouseProductFields(html, product, identity, standardFields)
+    : standardFields;
+  if (!fields) return { status: "full_formula_or_identity_unconfirmed" };
   const formula = readOfficialFormula(html, product, identity, fields);
   if (!formula) return { status: "full_formula_or_identity_unconfirmed" };
 
