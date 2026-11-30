@@ -87,6 +87,43 @@ function skinHouseProductFields(html, product, identity, fields) {
   return productFields;
 }
 
+function leadersProductFields(html, product, identity, fields) {
+  const sku = /^lookup:leaders:(\d+)$/.exec(product.id)?.[1];
+  if (!sku) return null;
+  const elements = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+  const metadata = property => elements.filter(node => node.nodeName === "meta" && attr(node, "property") === property)
+    .map(node => attr(node, "content") ?? "");
+  const [url = "", extraUrl] = metadata("og:url");
+  const [pageTitle = "", extraTitle] = metadata("og:title");
+  if (extraUrl !== undefined || extraTitle !== undefined) return null;
+  if (!/^https:\/\/(?:www\.|m\.)?leaderscosmetics\.com\/product\/[^/]+\/\d+\/$/u.test(url) ||
+      !url.endsWith(`/${sku}/`)) return null;
+
+  const canonicalName = value => value.replace(/^\[NEW\]\s*/iu, "")
+    .replace(/^리더스(?:코스메틱)?\s+/u, "");
+  const title = canonicalName(pageTitle);
+  const [volume, extraVolume] = [...title.matchAll(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu)];
+  const [declaredName, extraName] = [...(fields.get("제품") ?? [])];
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").trim();
+  const officialVolumes = new Set(elements.filter(node => node.nodeName === "tr").flatMap(row => {
+    const cells = row.childNodes.filter(node => ["th", "td"].includes(node.nodeName));
+    return cells.slice(0, -1).flatMap((cell, index) =>
+      index % 2 === 0 && text(cell) === "용량" ? [text(cells[index + 1]).replace(/\s/gu, "").toLowerCase()] : []);
+  }));
+  if (!volume || extraVolume || !declaredName || extraName ||
+      officialVolumes.size !== 1 || !officialVolumes.has(volume[0].replace(/\s/gu, "").toLowerCase()) ||
+      identity(title) !== identity(product.name) ||
+      identity(canonicalName(declaredName)) !== identity(product.name)) return null;
+
+  const productFields = new Map(fields);
+  productFields.delete("상품명");
+  productFields.set("제품명", new Set([title]));
+  productFields.set("용량", new Set([volume[0]]));
+  return productFields;
+}
+
 const hydrationIngredients = /^(?:글리세린|글리세롤|부틸렌글라이콜|판테놀|히알루론산|소듐하이알루로네이트|glycerin|butyleneglycol|panthenol|hyaluronicacid|sodiumhyaluronate)$/u;
 const emollientIngredients = /^(?:미네랄오일|페트롤라툼|스쿠알란|다이메티콘|mineral oil|petrolatum|squalane|dimethicone)$/iu;
 const cautionGroups = [
@@ -116,6 +153,7 @@ export function analyzeOfficialFormula(html, product) {
   let fields = standardFields;
   if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
+  if (product.brand === "리더스코스메틱") fields = leadersProductFields(html, product, identity, standardFields);
   if (!fields) return { status: "full_formula_or_identity_unconfirmed" };
   const formula = readOfficialFormula(html, product, identity, fields);
   if (!formula) return { status: "full_formula_or_identity_unconfirmed" };
