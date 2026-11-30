@@ -140,8 +140,8 @@ function BasicRoutineTrialContent({ trialStore, blocked, currentRoutine, persona
 
   return <div className="space-y-5">
     <section className="care-panel space-y-3">
-      <h1 ref={heading} tabIndex={-1} className="text-2xl font-bold text-forest-900">모든 게 귀찮은 분들을 위해</h1>
-      <p>클렌저, 토너, 세럼, 크림으로 관리하고 아침에는 선크림까지 써봐요. 사용 후 불편했던 단계부터 한 가지씩 조정해요.</p>
+      <h1 ref={heading} tabIndex={-1} className="text-2xl font-bold text-forest-900">화장품 써보며 내 피부 알아가기</h1>
+      <p>기본 루틴부터 써보고, 세안 뒤 당김이나 보습 후 번들거림처럼 실제로 느낀 변화를 기록해요. 7일째 사용감을 확인하고, 14일째 피부 상태를 다시 살펴 내 피부에 맞게 한 단계씩 조정해요.</p>
       {blocked && <p>최근 피부 반응 기록이 있어요. 자극이 계속되는 동안에는 새 제품 사용을 미뤄요.</p>}
       {!trial && entries.length === 5 && <div className="space-y-2">
         <PrimaryButton onClick={() => start(products, level)}>추천 루틴 기록하기</PrimaryButton>
