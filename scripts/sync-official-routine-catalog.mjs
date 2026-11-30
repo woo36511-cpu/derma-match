@@ -299,6 +299,8 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     name = name.replace(/\s*\((?:최대\s*)?\d+%\s*off\)$/iu, "");
   }
   if (storeKey === "theskinhouse" && /블랙 펄 펩타이드 패치|링클 골든 스네일 패치/u.test(name)) return null;
+  if (storeKey === "irecipe" && (/콜라보/u.test(name) ||
+      [...name.matchAll(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu)].length > 1)) return null;
   if (storeKey === "curealoe") {
     if (name.includes("+")) return null;
     name = name.replace(/^\[(\d+(?:\.\d+)?\s*(?:ml|g))\](?:\[\d+%세정\])?\s*/iu, "$1 ");

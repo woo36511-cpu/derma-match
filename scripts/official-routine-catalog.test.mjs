@@ -3,6 +3,18 @@ import { test } from "node:test";
 import { extractOfficialListings, stores } from "./sync-official-routine-catalog.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
+test("irecipe sitemap excludes collaboration duplicates and multi-size packages", () => {
+  const store = { brand: "아이레시피", domain: "www.irecipe.com", type: "cafe" };
+  const sitemap = `<urlset>
+    <url><loc>https://irecipe.com/product/아쿠아-크림-인-토너-120ml/84/</loc></url>
+    <url><loc>https://irecipe.com/product/콜라보-아쿠아-크림-인-토너-120ml/303/</loc></url>
+    <url><loc>https://irecipe.com/product/클렌징-폼-150ml30ml/289/</loc></url>
+    <url><loc>https://irecipe.com/product/클렌징-폼-30ml/299/</loc></url>
+  </urlset>`;
+  assert.deepEqual(extractOfficialListings(sitemap, "irecipe", store, true).map(p => p.id),
+    ["lookup:irecipe:84", "lookup:irecipe:299"]);
+});
+
 test("an official sitemap keeps single product variants without copying promo listings or outside domains", () => {
   const source = `<urlset>
     <url><loc>https://numbuzin.com/product/1번-수딩세럼-50ml/42/</loc></url>
