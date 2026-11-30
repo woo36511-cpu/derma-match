@@ -21,15 +21,16 @@ function optional(choices = answers, carePlan = {}) {
 test("an opt-in recommendation saves in the same journey, shows a photo, and uses the exact Coupang search", () => {
   const onSave = jest.fn(); const { unmount } = render(<SimpleCareScreen profile={profile} surveyAnswers={surveyAnswers} initialRecord={initialRecord} onSave={onSave} />);
   expect(onSave).not.toHaveBeenCalled(); optional();
-  expect(screen.getByAltText("마녀공장 갈락 나이아신 3.0 에센스")).toHaveAttribute("src", "/products/manyo-galac-niacin-3.png");
+  expect(screen.getByAltText("이즈앤트리 어니언 뉴페어 앰플 플러스")).toHaveAttribute("src", "/products/catalog-69.webp");
   const section = screen.getByRole("region", { name: "기능성·고민별 화장품 추가" });
   const search = new URL(within(section).getByRole("link", { name: "쿠팡에서 검색" }).href);
   expect(search.pathname).toBe("/np/search");
-  expect(search.searchParams.get("q")).toBe("마녀공장 갈락 나이아신 3.0 에센스 60ml"); expect(within(section).getByText("추천 이유·사용 순서·주의사항").closest("details")).not.toHaveAttribute("open");
-  const saved = onSave.mock.calls[0][0]; expect(saved.id).toBe(initialRecord.id); expect(saved.cosmeticAddOn.recommendedProductId).toBe(51);
-  expect(saved.productUsagePlan.map(p => p.productId)).not.toContain(51);
+  expect(search.searchParams.get("q")).toBe("이즈앤트리 어니언 뉴페어 앰플 플러스 50ml");
+  expect(within(section).getByText("추천 이유·사용 순서·주의사항", { selector: "details:not([open]) summary" })).toBeVisible();
+  const saved = onSave.mock.calls[0][0]; expect(saved.id).toBe(initialRecord.id); expect(saved.cosmeticAddOn.recommendedProductId).toBe(69);
+  expect(saved.productUsagePlan.map(p => p.productId)).not.toContain(69);
   unmount(); render(<SimpleCareScreen profile={profile} surveyAnswers={surveyAnswers} initialRecord={saved} onSave={onSave} />);
-  expect(screen.getByAltText("마녀공장 갈락 나이아신 3.0 에센스")).toBeInTheDocument();
+  expect(screen.getByAltText("이즈앤트리 어니언 뉴페어 앰플 플러스")).toBeInTheDocument();
   click("추가 선택 지우기"); expect(onSave.mock.calls[1][0]).not.toHaveProperty("cosmeticAddOn"); expect(onSave.mock.calls[1][0].id).toBe(initialRecord.id);
 });
 test("cosmetic-first care on a saved blackhead result keeps its original scope until edited", () => {
@@ -55,7 +56,7 @@ test("failed add-on persistence shows an explicit error and retry reuses the sam
   optional(); expect(screen.getByRole("alert")).toHaveTextContent("저장하지 못했어요");
   click("저장 다시 시도"); expect(screen.queryByRole("alert")).not.toBeInTheDocument();
   expect(onSave.mock.calls[0][0].id).toBe(onSave.mock.calls[1][0].id);
-  expect(onSave.mock.calls[1][0].cosmeticAddOn.recommendedProductId).toBe(51);
+  expect(onSave.mock.calls[1][0].cosmeticAddOn.recommendedProductId).toBe(69);
 });
 
 test("a reported brown mark opens the tone route with its goal already selected", () => {

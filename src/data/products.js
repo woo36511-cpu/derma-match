@@ -8169,7 +8169,7 @@ export const products = [
   "name": "마녀공장 갈락 나이아신 3.0 에센스",
   "brand": "마녀공장",
   "category": "serum",
-  "hydrationLevel": 7,
+  "legacyLookupIds": ["lookup:manyo:1000000233"],
   "texture": "light",
   "concerns": [
     "tone",
@@ -8232,13 +8232,6 @@ export const products = [
       "sourceType": "official_domestic_full_ingredient_list"
     }
   ],
-  "careProfile": {
-    "hydrationSupport": 5,
-    "lightweightFit": 8,
-    "soothingSupport": 2,
-    "congestionSupport": 0,
-    "barrierSupport": 2
-  },
   "evidence": {
     "evidenceLevel": "B",
     "officialProductVerified": true,
@@ -8249,10 +8242,10 @@ export const products = [
     "concentrationDisclosure": "partially_disclosed",
     "purchaseLinkVerified": false,
     "priceVerified": false,
-    "lastVerifiedAt": "2026-11-08",
+    "lastVerifiedAt": "2026-12-01",
     "sources": [
       {
-        "sourceType": "official_domestic_product_and_full_ingredient_page",
+        "sourceType": "official_domestic_product_page",
         "url": "https://m.manyo.co.kr/goods/goods_view.php?goodsNo=1000000233"
       },
       {
@@ -8269,18 +8262,18 @@ export const products = [
     ],
     "verification": "official_brand_label",
     "source": "https://m.manyo.co.kr/goods/goods_view.php?goodsNo=1000000233",
-    "verifiedAt": "2026-11-08"
+    "verifiedAt": "2026-12-01"
   },
   "catalogAudit": {
-    "reviewedAt": "2026-11-08",
-    "status": "reviewed",
+    "reviewedAt": "2026-12-01",
+    "status": "recheck_hold",
     "formulaStatus": "domestic_official",
-    "careProfileSource": "internal_conservative_assessment",
-    "careProfileNote": "추천용 제형·보습 내부 평가이며 임상 효능 점수가 아닙니다.",
+    "careProfileNote": "현행 국내 60ml 처방과 기능성 표시는 확인했어요. 동일 제형의 수분감 단계, 보습 지속과 마무리감의 근거가 부족해 추천 적합도는 보류했어요.",
     "remainingGaps": [
       "purchase_link",
       "price",
-      "independent_clinical_efficacy"
+      "independent_clinical_efficacy",
+      "hydration_and_finish_fit"
     ]
   },
   "recommendationScope": "addon_only",
