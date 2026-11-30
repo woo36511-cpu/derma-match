@@ -19,6 +19,39 @@ function* descendants(node) {
   for (const child of node.childNodes ?? []) yield* descendants(child);
 }
 
+function carenologyProductFields(html, product, identity, fields) {
+  const sku = /^lookup:carenology:(\d+)$/.exec(product.id)?.[1];
+  if (!sku) return null;
+  const elements = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node?.attrs?.find(item => item.name === key)?.value;
+  const meta = property => attr(elements.find(node =>
+    node.nodeName === "meta" && attr(node, "property") === property), "content") ?? "";
+  const url = meta("og:url");
+  if (!/^https:\/\/(?:www\.)?carenology95\.com\/product\/[^/]+\/\d+\/$/u.test(url) ||
+      !url.endsWith(`/${sku}/`)) return null;
+  const name = meta("og:title").replace(/^\[(?:NEW(?:\/대용량)?|대용량)\]\s*/iu, "")
+    .replace(/\s+-\s+케어놀로지$/u, "");
+  const [volume, extraVolume] = [...name.matchAll(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu)];
+  if (identity(name) !== identity(product.name) || !volume || extraVolume ||
+      volume[0].replace(/\s/gu, "").toLowerCase() !== product.volume?.toLowerCase()) return null;
+
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").trim();
+  const declarations = elements.filter(node => attr(node, "class")?.split(/\s+/).includes("ingred-wrap"))
+    .flatMap(wrapper => (wrapper.childNodes ?? []).filter(node =>
+      attr(node, "class")?.split(/\s+/).includes("desc") &&
+      node.childNodes?.some(child => child.nodeName === "strong" && text(child) === "전성분")))
+    .map(node => text(node).replace(/^전성분\s*/u, "").replace(/(?<!\d),(?=\d+(?:,\d+)+-)/gu, ", "));
+  if (declarations.length !== 1 || (fields.has("전성분") &&
+      (fields.get("전성분").size !== 1 || !fields.get("전성분").has(declarations[0])))) return null;
+  const productFields = new Map(fields);
+  productFields.delete("상품명");
+  productFields.set("제품명", new Set([name]));
+  productFields.set("용량", new Set([volume[0]]));
+  productFields.set("전성분", new Set(declarations));
+  return productFields;
+}
+
 function skinHouseProductFields(html, product, identity, fields) {
   const sku = /^lookup:theskinhouse:(\d+)$/.exec(product.id)?.[1];
   if (!sku || skinHouseUnresolvedFormulas.has(sku)) return null;
@@ -80,9 +113,9 @@ export function analyzeOfficialFormula(html, product) {
     return prefix ? name.slice(prefix.length) : name;
   };
   const standardFields = readOfficialProductFields(html);
-  const fields = product.brand === "더스킨하우스"
-    ? skinHouseProductFields(html, product, identity, standardFields)
-    : standardFields;
+  let fields = standardFields;
+  if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
+  if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
   if (!fields) return { status: "full_formula_or_identity_unconfirmed" };
   const formula = readOfficialFormula(html, product, identity, fields);
   if (!formula) return { status: "full_formula_or_identity_unconfirmed" };
