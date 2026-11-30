@@ -1,4 +1,5 @@
-import { buildDynamicRoutine } from "./routineRecommendation";
+import { buildDynamicRoutine, getRankedProductCandidates } from "./routineRecommendation";
+import { trialSunscreen } from "./basicTrialProducts";
 import { buildRoutineSurveyContext, getReviewedRoutineProduct, makeManualRoutineEntry } from "./currentRoutineReview";
 import { getRoutineLookupProduct, officialExpansionCount, searchRoutineProducts } from "./routineLookup";
 import { buildRecommendationReasons } from "./recommendationExplanation";
@@ -26,6 +27,29 @@ test("a reviewed sunscreen is searchable once and keeps its original lookup ID u
   expect(result).toMatchObject({ category: "sunscreen", volume: "50ml", formulaVerified: true });
   const matches = searchRoutineProducts(`${result.name} ${result.volume}`, 12, false, ["sunscreen"]).matches;
   expect(matches.filter(product => product.name === result.name && product.volume === result.volume)).toEqual([result]);
+});
+
+test("the held Aestura moisturizer stays searchable without a recommended moisture score", () => {
+  const result = searchRoutineProducts("에스트라 테라크네365 수딩 액티브 모이스처라이저 60ml").matches[0];
+  expect(result).toMatchObject({ id: 42, category: "moisturizer", volume: "60ml", formulaVerified: true });
+  expect(getReviewedRoutineProduct(result)).toBeNull();
+  const candidates = getRankedProductCandidates("cream", 10, { mainConcern: "oiliness" });
+  expect(candidates.length).toBeGreaterThan(0);
+  expect(candidates.some(product => product.id === result.id)).toBe(false);
+});
+
+test("the existing Round Lab trial sunscreen keeps its identity and verified domestic UV label", () => {
+  const result = searchRoutineProducts("라운드랩 자작나무 수분 선크림 50ml", 12, false, ["sunscreen"])
+    .matches.filter(product => product.name === trialSunscreen.name && product.volume === trialSunscreen.volume);
+  expect(result.map(product => product.id)).toEqual(["lookup:roundlab:138"]);
+  expect(trialSunscreen).toMatchObject({
+    id: "roundlab-birch-sunscreen",
+    volume: "50ml",
+    sunProtection: { spf: "50+", pa: "++++" },
+    evidence: { domesticFormulaVerified: true, fullIngredientsVerified: true },
+  });
+  expect(trialSunscreen.fullIngredients).toHaveLength(40);
+  expect(trialSunscreen.hydrationLevel).toBeUndefined();
 });
 
 test("a sunscreen without reviewed moisturizing feel shows no midpoint label or score", () => {

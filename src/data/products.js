@@ -6717,7 +6717,6 @@ export const products = [
     "name": "에스트라 테라크네365 수딩 액티브 모이스처라이저",
     "brand": "에스트라",
     "category": "cream",
-    "hydrationLevel": 10,
     "texture": "gel",
     "concerns": [
       "hydration",
@@ -6760,21 +6759,18 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_brand_owner_product_page",
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=150100000179&onlineProdSn=57282"
+        },
+        {
+          "sourceType": "official_domestic_product_page",
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1110"
         }
       ],
-      "note": "브랜드 소유사 아모레몰 60ml 상품 고시 18개 처방입니다. 나이아신아마이드·살리실릭애씨드·소듐하이알루로네이트 함유는 확인되지만 함량은 미공개입니다. 테라크네 병원제품과 섞지 않습니다."
-    },
-    "careProfile": {
-      "hydrationSupport": 6,
-      "lightweightFit": 8,
-      "soothingSupport": 3,
-      "congestionSupport": 4,
-      "barrierSupport": 1
+      "note": "아모레몰 60ml 단품과 에스트라 국내 상세의 전성분 18개가 기존 처방 기록과 일치해요. 나이아신아마이드·살리실릭애씨드·소듐하이알루로네이트의 함량은 미공개예요."
     },
     "skinTypes": [
       "지성",
@@ -6798,9 +6794,8 @@ export const products = [
       "민감하거나 자극받은 피부는 적은 양부터 피부 반응을 확인하세요."
     ],
     "ratingTags": [
-      "지성 추천",
-      "피지 관리",
-      "수딩 크림"
+      "살리실산 함유",
+      "수분 크림"
     ],
     "usageType": "cream",
     "usageAmount": {
@@ -6887,22 +6882,23 @@ export const products = [
       "note": "아모레몰 상세 이미지 근거입니다. 패치/반복첩포 시험은 안전성 참고로만 봅니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
         "brand_reported_human_evidence",
-        "internal_care_profile",
+        "peer_reviewed_ingredient_evidence",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "제조사 시험의 도포 직후 수분량과 4주 유분량을 확인했어요. 시험 처방과 현행 60ml의 일치, 대조군, 수분감 단계와 마무리감은 미확인이에요.",
       "remainingGaps": [
         "purchase_link",
-        "price"
+        "price",
+        "study_formula_match",
+        "hydration_and_finish_fit"
       ]
     },
     "isAvailable": true
