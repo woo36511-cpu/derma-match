@@ -39,13 +39,14 @@ test("verified toner and serum can surface tightness masked by the usual routine
   expect(getAdaptiveObservationQuestions({ ...raw, routineIntake: unknown }).map(q => q.id)).not.toContain("routineDryTiming");
 });
 
-test("wash-only tightness is not labelled dry skin and the later oil answer overrides product shine", () => {
-  const routineIntake = buildRoutineSurveyContext("yes", [{ id: 55, reaction: "wash_tight" }, { id: 78, reaction: "heavy" }]);
+test.each(["comfort", "unknown"])("wash-only tightness stays distinct from dryness with a %s cleanser", band => {
+  const intake = buildRoutineSurveyContext("yes", [{ id: 55, reaction: "wash_tight" }, { id: 78, reaction: "heavy" }]);
+  const routineIntake = { ...intake, cleanser: { ...intake.cleanser, band } };
   const raw = { ...answers({ observedOil: "whole", routineOilTiming: "none", drynessArea: "cheeks", drynessTiming: "wash", washResponse: "tight" }), routineIntake };
   const profile = analyzeAdaptiveSkinSurvey(raw);
   expect(profile.skinType).toBe("세안 후 당김 중심");
   expect(profile.skinState.oiliness).toBe(0);
-  expect(profile.observationAssessment.resolvedObservations).toMatchObject({ washOnly: true, washProductBand: "comfort" });
+  expect(profile.observationAssessment.resolvedObservations).toMatchObject({ washOnly: true, washProductBand: band });
   expect(analyzeAdaptiveSkinSurvey({ ...raw, ...encode({ routineOilTiming: "tzone", drynessTiming: "day" }) })).toMatchObject({
     skinType: "복합성 성향", skinState: { dryness: 6, oiliness: 5 },
   });

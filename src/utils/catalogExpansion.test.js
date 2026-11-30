@@ -3,16 +3,17 @@ import additions from "../data/catalogExpansion.json";
 import { products } from "../data/products";
 import { cosmeticProductProfiles } from "../data/cosmeticAddOns";
 import { getProductEvidenceStatus } from "./productEvidence";
+import { buildRoutineSurveyContext } from "./currentRoutineReview";
 import { getRankedProductCandidates } from "./routineRecommendation";
 import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
-import { getRoutineLookupProduct } from "./routineLookup";
+import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 test("expanded catalog has stable unique identities, actual full ingredients, photos and source-specific sales links", () => {
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54].includes(p.id) });
+    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55].includes(p.id) });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
@@ -86,6 +87,26 @@ test("AESTURA 200 g cleanser stays searchable without an unverified moisture fit
   for (let level = 1; level <= 10; level++) {
     expect(getRankedProductCandidates("cleanser", level, oilySkinContext).map(row => row.id)).not.toContain(54);
   }
+});
+
+test.each([
+  [55, "cleanser", "200g", "에스트라 아토베리어365 클렌징폼 200g"],
+  [6, "serum", "80ml", "이니스프리 그린티 히알루론산 수분 세럼 80ml"],
+])("held product %i retains its verified formula and search identity", (id, category, volume, query) => {
+  const product = products.find(row => row.id === id);
+  expect(product).toMatchObject({ hydrationLevel: null, isAvailable: true });
+  expect(getProductEvidenceStatus(product)).toMatchObject({ eligible: false, formulaVerified: true });
+  expect(buildRoutineSurveyContext("yes", [{ id }])[category]).toMatchObject({ band: "unknown" });
+  expect(searchRoutineProducts(query).matches).toEqual(expect.arrayContaining([
+    expect.objectContaining({ id, volume, formulaVerified: true }),
+  ]));
+  for (let level = 1; level <= 10; level++) {
+    expect(getRankedProductCandidates(category, level, { mainConcern: "dryness" }).map(row => row.id)).not.toContain(id);
+  }
+});
+
+test("the full official 1025 toner name finds the existing 200 mL record", () => {
+  expect(searchRoutineProducts("라운드랩 1025 독도 토너 200ml").matches.map(row => row.id)).toEqual([1]);
 });
 
 
