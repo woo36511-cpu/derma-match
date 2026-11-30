@@ -57,3 +57,27 @@ test("ingredient signals require matching official product, size, and full ingre
     assert.deepEqual(analyzeOfficialFormula(page, product), { status: "full_formula_or_identity_unconfirmed" });
   }
 });
+
+test("Leaders matches the single product title, SKU, disclosure size, and full formula", () => {
+  const product = {
+    id: "lookup:leaders:1516", brand: "리더스코스메틱",
+    name: "리더스코스메틱 그린 콜라겐 하이드레이트 부스팅 크림", volume: "50ml",
+  };
+  const html = `<meta property="og:url" content="https://leaderscosmetics.com/product/부스팅-크림/1516/">
+    <meta property="og:title" content="[NEW] 리더스 그린 콜라겐 하이드레이트 부스팅 크림 50ml">
+    <table>
+      <tr><th>상품명</th><td>추천 상품</td></tr>
+      <tr><td>제품</td><td colspan="3">리더스 그린 콜라겐 하이드레이트 부스팅 크림</td></tr>
+      <tr><td>용량</td><td>50 ml</td><td>유통기한</td><td>2029.08</td></tr>
+      <tr><td>전성분</td><td colspan="3">정제수, 글리세린, 베타인, 판테놀, 베르가모트오일</td></tr>
+    </table>`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients,
+    ["정제수", "글리세린", "베타인", "판테놀", "베르가모트오일"]);
+  for (const source of [
+    html.replace("/1516/", "/1515/"), html.replace("50 ml", "30 ml"), html.replace("50ml", "30ml"),
+    html.replace("부스팅 크림</td>", "부스팅 세럼</td>"), html.replace("전성분", "주요성분"),
+    html.replace("</table>", "<tr><td>전성분</td><td>정제수, 베타인</td></tr></table>"),
+  ]) {
+    assert.equal(analyzeOfficialFormula(source, product).status, "full_formula_or_identity_unconfirmed");
+  }
+});
