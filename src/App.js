@@ -285,7 +285,7 @@ export default function App() {
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} routineReview={routineReview} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen
@@ -353,7 +353,6 @@ export default function App() {
           <FeedbackScreen
             continueFeedback={continueFeedback}
             onSymptomRecheck={startSymptomRecheck}
-            routineReview={routineReview}
             safetyBlocked={feedbackSafety.blocked || routineReview.safetyBlocked}
             feedbackTargetProducts={feedbackTargetProducts}
             concernTracking={concernTracking}

@@ -62,7 +62,7 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
     <div>
       <h3 id="routine-lookup-title" className="text-lg font-bold">지금 쓰는 화장품 찾기</h3>
       <p className="mt-1 text-sm text-slate-600">등록된 {routineLookupCount}개 중 제품을 찾아 담고, 실제 사용 반응을 기준으로 유지할 것과 점검할 것을 나눠봐요.</p>
-      <p className="mt-1 text-xs text-slate-600">국내 공식 전성분이 제품명과 용량에 정확히 일치하면 설문에 함께 반영해요.</p>
+      <p className="mt-1 text-xs text-slate-600">제품명과 용량이 일치하는 국내 공식 전성분은 제품 점검에 참고해요.</p>
     </div>
     <div>
       <div className="flex flex-wrap items-center justify-between gap-2">
