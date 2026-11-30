@@ -2,6 +2,19 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { analyzeOfficialFormula } from "./review-official-catalog-formulas.mjs";
 
+test("Carenology reads a single complete disclosure for the exact product and size", () => {
+  const product = { id: "lookup:carenology:365", brand: "케어놀로지", name: "케어놀로지 베타시토스테롤 카밍 크림", volume: "50ml" };
+  const details = '<div class="ingred-wrap"><div class="title">판테놀</div><div class="desc"><strong>전성분</strong> 정제수,다이메티콘,2,3-부탄다이올,1,2-헥산다이올,판테놀</div></div>';
+  const html = `<meta property="og:url" content="https://carenology95.com/product/카밍-크림/365/">
+    <meta property="og:title" content="베타시토스테롤 카밍 크림 50ml - 케어놀로지">${details}`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients,
+    ["정제수", "다이메티콘", "2,3-부탄다이올", "1,2-헥산다이올", "판테놀"]);
+  for (const page of [html.replace("/365/", "/366/"), html.replace("50ml", "55ml"),
+    html.replace("전성분", "주요성분"), html + details]) {
+    assert.equal(analyzeOfficialFormula(page, product).status, "full_formula_or_identity_unconfirmed");
+  }
+});
+
 test("The Skin House detail declarations require one full formula and the exact SKU, title, and volume", () => {
   const product = { id: "lookup:theskinhouse:628", brand: "더스킨하우스", name: "더스킨하우스 플럼&판테놀 카밍 앰플", volume: "50ml" };
   const paragraph = "<p><strong>[전성분]</strong> 정제수, 1,2-헥산다이올, 글리세린, 매실수(내용물100g중'930mg'함유), 판테놀</p>";
