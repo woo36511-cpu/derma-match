@@ -36,7 +36,7 @@ export function ProductUsageStart({ product, category, usageStart }) {
   if (!usageStart) return null;
   const started = usageStart.products.some(item => item.productId === product.id);
   return <button type="button" className="care-secondary text-sm" disabled={started}
-    onClick={() => usageStart.onStart(category, product)}>
+    data-usage-feature="feature_product_usage_start" onClick={() => usageStart.onStart(category, product)}>
     {started ? "사용 시작 기록됨" : "이 제품 사용 시작"}
   </button>;
 }
@@ -94,7 +94,7 @@ export function ProductCard({ product, categoryKey, userContext, step = 0, optio
     <div className="border-t border-line pt-2.5">
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
         {!!product.price && !price && <span className="text-slate-600">{product.price.toLocaleString("ko-KR")}원</span>}
-        {purchase.url ? <a href={purchase.url} target="_blank" rel={purchase.affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+        {purchase.url ? <a data-usage-feature="feature_product_purchase" href={purchase.url} target="_blank" rel={purchase.affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"}
           className="inline-flex min-h-8 items-center gap-1 font-semibold text-forest-800 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700">{purchase.label} <span aria-hidden="true">↗</span></a>
           : <span className="text-slate-600">{purchase.label}</span>}
       </div>

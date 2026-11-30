@@ -127,7 +127,7 @@ export function GuidedFacePhoto({ renderConfirmation, initialFeatures = [] } = {
   return <section className="care-panel space-y-3" aria-label="피부 사진 확인">
     <h2 className="font-bold">피부 사진 확인 · 선택</h2>
     <p className="text-sm">촬영과 미리보기는 기기에서 진행해요. 사진 분석을 선택하면 사진이 Vercel AI Gateway와 OpenAI에 전송돼요.</p>
-    {!open ? <button type="button" className="care-secondary" onClick={() => setOpen(true)}>얼굴 사진 찍기</button> : <>
+    {!open ? <button type="button" className="care-secondary" data-usage-feature="feature_camera_open" onClick={() => setOpen(true)}>얼굴 사진 찍기</button> : <>
       <div className="relative mx-auto aspect-square max-w-xs overflow-hidden rounded-xl bg-slate-900">
         {photo ? <img src={photo} alt={closeUp ? "촬영한 고민 부위" : "촬영한 얼굴"} className="h-full w-full object-cover" /> : <>
           <video ref={video} autoPlay playsInline muted className="h-full w-full object-cover" />
@@ -139,7 +139,7 @@ export function GuidedFacePhoto({ renderConfirmation, initialFeatures = [] } = {
         {photo && <button type="button" className="care-secondary" disabled={pending} onClick={() => { setPhoto(""); setAnalysis(null); }}>다시 찍기</button>}
         {photo && !closeUp && <button type="button" className="care-secondary" disabled={pending} onClick={() => { setCloseUp(true); setPhoto(""); setAnalysis(null); }}>고민 부위 가까이 찍기</button>}
         <button type="button" className="care-secondary" disabled={pending} onClick={() => { setOpen(false); setPhoto(""); setCloseUp(false); setAnalysis(null); }}>닫기</button>
-        {photo && (!analysis || analysis.error) && <button type="button" className="care-secondary" disabled={pending} onClick={analyze}>
+        {photo && (!analysis || analysis.error) && <button type="button" className="care-secondary" disabled={pending} data-usage-feature="feature_photo_analysis" onClick={analyze}>
           {pending ? "사진 분석 중…" : "사진 전송에 동의하고 분석하기"}
         </button>}
       </div>

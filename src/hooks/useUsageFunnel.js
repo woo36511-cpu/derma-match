@@ -23,31 +23,59 @@ async function record(client, event, eventId) {
   }
 }
 
-export function useUsageFunnel(step, surveyVisible) {
+const featureScreens = new Set([
+  "basicRoutineTrial", "concernCheck", "feedback", "issueSelect", "journey",
+  "moisturizerObservation", "procedureGuide", "quickRecommend", "recheck",
+  "result", "routineReview", "routineReviewFromResult", "savedRecheck", "starter",
+  "symptomCheck", "symptomResult",
+]);
+
+function createProgress() {
+  return window.crypto?.randomUUID
+    ? { id: window.crypto.randomUUID(), stages: new Set() }
+    : null;
+}
+
+function mark(progress, event) {
+  if (!progress || progress.stages.has(event)) return;
+  const client = getSupabaseClient();
+  if (!client) return;
+  progress.stages.add(event);
+  void record(client, event, progress.id);
+}
+
+export function useUsageFunnel(step, surveyIndex, issueIndex) {
   const visit = useRef(null);
   const survey = useRef(null);
+  const beginSurvey = () => {
+    survey.current = createProgress();
+    mark(survey.current, "survey_entry");
+  };
+  const markSurveyStage = event => mark(survey.current, event);
+  const markFeature = event => mark(visit.current, event);
 
   useEffect(() => {
     if (!window.crypto?.randomUUID) return;
-    const client = getSupabaseClient();
-    if (!client) return;
 
-    if (!visit.current) {
-      visit.current = getVisitId();
-      void record(client, "visit", visit.current);
+    visit.current ??= { id: getVisitId(), stages: new Set() };
+    mark(visit.current, "visit");
+    if (featureScreens.has(step)) mark(visit.current, `screen_${step}`);
+
+    if (step === "start") survey.current = null;
+    if (step === "skinPhotoStart") mark(survey.current, "photo_screen");
+    if (step === "routineIntake") mark(survey.current, "routine_intake");
+    if (step === "survey" && surveyIndex != null) {
+      survey.current ??= createProgress();
+      mark(survey.current, "survey_start");
+      mark(survey.current, `survey_question_${surveyIndex + 1}`);
     }
-
-    if (step === "start" || step === "skinPhotoStart") survey.current = null;
-
-    if (surveyVisible && !survey.current) {
-      survey.current = { id: window.crypto.randomUUID(), completed: false };
-      void record(client, "survey_start", survey.current.id);
+    if (step === "issueDetail" && issueIndex != null) {
+      mark(survey.current, `issue_question_${issueIndex + 1}`);
     }
-
-    if ((step === "simpleCare" || step === "surveyResult") &&
-        survey.current && !survey.current.completed) {
-      survey.current.completed = true;
-      void record(client, "survey_result", survey.current.id);
+    if (step === "simpleCare" || step === "surveyResult") {
+      mark(survey.current, "survey_result");
     }
-  }, [step, surveyVisible]);
+  }, [step, surveyIndex, issueIndex]);
+
+  return { beginSurvey, markSurveyStage, markFeature };
 }

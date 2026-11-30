@@ -49,7 +49,7 @@ export function HomeQuickBrowse({ onStartSurvey, onStartRoutine, routineReview }
     <div className="grid gap-2.5 sm:grid-cols-3 sm:gap-3">
       {quickBrowseItems.map(item => {
         const active = view === item.id;
-        return <button key={item.id} type="button" aria-expanded={active} aria-controls="home-quick-content" onClick={() => setView(previous => previous === item.id ? null : item.id)} className={`flex items-center gap-3 rounded-2xl border p-3.5 text-left transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 sm:flex-wrap sm:p-5 ${active ? "border-forest-700 bg-forest-50" : "border-line bg-white hover:border-forest-700"}`}>
+        return <button key={item.id} type="button" data-usage-feature={`feature_quick_${item.id}`} aria-expanded={active} aria-controls="home-quick-content" onClick={() => setView(previous => previous === item.id ? null : item.id)} className={`flex items-center gap-3 rounded-2xl border p-3.5 text-left transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 sm:flex-wrap sm:p-5 ${active ? "border-forest-700 bg-forest-50" : "border-line bg-white hover:border-forest-700"}`}>
           <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-forest-50 text-forest-700">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5"><path d={item.icon} /></svg>
           </span>

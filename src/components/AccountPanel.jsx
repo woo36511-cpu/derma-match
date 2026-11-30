@@ -59,7 +59,7 @@ export function AccountPanel({ account }) {
         <p role="status" className="text-gray-500">{account.authLoading ? "로그인 확인 중" : account.user ? statusLabels[account.syncStatus] : "이 기기에 저장"}
           {account.user && account.pendingCount > 0 && ` · ${account.pendingCount}개 대기`}
         </p>
-        <button type="button" disabled={!!account.recoveryCode || busy} onClick={() => { setOpen(!open); setFormError(""); setPassword(""); }} className="rounded-xl border border-gray-300 bg-white px-3 py-2 font-medium">
+        <button type="button" disabled={!!account.recoveryCode || busy} data-usage-feature="feature_account" aria-expanded={open} onClick={() => { setOpen(!open); setFormError(""); setPassword(""); }} className="rounded-xl border border-gray-300 bg-white px-3 py-2 font-medium">
           {open ? "저장·계정 닫기" : "저장·계정"}
         </button>
       </div>

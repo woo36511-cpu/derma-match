@@ -65,7 +65,7 @@ export function SupportCenter({ dialogRef }) {
         <p className="text-xs text-slate-600">5~2,000자 · 연락처나 비밀번호 같은 개인정보는 입력하지 마세요.</p>
       </fieldset>
       {status === "error" && <p role="alert" className="text-sm text-rose-800">접수하지 못했어요. 입력한 내용은 남아 있으니 다시 보내주세요.</p>}
-      <button type="submit" className="care-secondary" disabled={status === "sending" || message.trim().length < 5}>
+      <button type="submit" data-usage-feature="feature_feedback_submit" className="care-secondary" disabled={status === "sending" || message.trim().length < 5}>
         {status === "sending" ? "접수 중…" : "의견 보내기"}
       </button>
     </form>}
