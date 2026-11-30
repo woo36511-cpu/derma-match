@@ -97,7 +97,7 @@ export function getRankedProductCandidates(category, level, userContext = {}) {
   // Compare the second-nearest band even when the closest band already has a candidate.
   // Without current observations, the legacy quick path keeps its published level behavior.
   const width = contextualFit?.washTight || contextualFit?.postMoistureTight || contextualFit?.heavy ? 3 : 2;
-  const levelMatchedProducts = contextualFit
+  const levelMatchedProducts = category === "sunscreen" ? categoryProducts : contextualFit
     ? categoryProducts.filter(product => Math.abs((product.hydrationLevel ?? 5) - candidateLevel) <= width)
     : filterByLevel(categoryProducts, level);
 

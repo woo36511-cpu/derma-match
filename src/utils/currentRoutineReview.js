@@ -140,6 +140,7 @@ export function getExactCatalogProduct(product) {
 
 function getRoutineProductBand(catalog, slot) {
   if (!getProductEvidenceStatus(catalog).eligible) return null;
+  if (catalog.category === "sunscreen" && !Number.isFinite(catalog.hydrationLevel)) return { band: "unknown", fullerFinish: false };
   const axes = catalog.careProfile;
   const band = slot === "cleanser" ? axes.hydrationSupport >= 4 && axes.soothingSupport >= 3 ? "comfort" : "other"
     : axes.hydrationSupport >= 7 ? "higher_hydration" : axes.lightweightFit >= 7 ? "light" : "balanced";
@@ -152,7 +153,8 @@ export function getReviewedRoutineProduct(product) {
   const fit = getRoutineProductBand(catalog, slots[lookup?.category]);
   if (!fit) return null;
   const label = { comfort: "세안 후 보습감을 고려한 세안제", other: "씻어내는 세안제 · 씻은 직후의 사용감을 참고해요",
-    higher_hydration: "보습감을 더 고려한 제형", light: "가벼운 사용감을 고려한 제형", balanced: "중간 보습감을 고려한 제형" }[fit.band];
+    higher_hydration: "보습감을 더 고려한 제형", light: "가벼운 사용감을 고려한 제형", balanced: "중간 보습감을 고려한 제형",
+    unknown: "보습감 미확인" }[fit.band];
   const officialUrl = getRoutineLookupProduct(catalog.id)?.officialUrl ?? catalog.evidence.sources?.find(source =>
     source.sourceType?.startsWith("official_domestic") && source.url?.startsWith("https://"))?.url;
   return { catalog, label, officialUrl };

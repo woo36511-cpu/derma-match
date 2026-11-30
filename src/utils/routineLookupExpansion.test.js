@@ -1,6 +1,8 @@
 import { buildDynamicRoutine } from "./routineRecommendation";
 import { buildRoutineSurveyContext, getReviewedRoutineProduct, makeManualRoutineEntry } from "./currentRoutineReview";
 import { getRoutineLookupProduct, officialExpansionCount, searchRoutineProducts } from "./routineLookup";
+import { buildRecommendationReasons } from "./recommendationExplanation";
+import { getRecommendationBreakdown } from "./recommendationScoring";
 
 test("official listings can be found and recorded but do not imply formula verification or enter recommendations", () => {
   expect(officialExpansionCount).toBeGreaterThan(400);
@@ -24,6 +26,16 @@ test("a reviewed sunscreen is searchable once and keeps its original lookup ID u
   expect(result).toMatchObject({ category: "sunscreen", volume: "50ml", formulaVerified: true });
   const matches = searchRoutineProducts(`${result.name} ${result.volume}`, 12, false, ["sunscreen"]).matches;
   expect(matches.filter(product => product.name === result.name && product.volume === result.volume)).toEqual([result]);
+});
+
+test("a sunscreen without reviewed moisturizing feel shows no midpoint label or score", () => {
+  const entry = getRoutineLookupProduct("lookup:etude:31593");
+  const { label, catalog } = getReviewedRoutineProduct(entry);
+  expect(label).toBe("보습감 미확인");
+  const score = getRecommendationBreakdown(catalog, 5);
+  expect(score.moistureDistance).toBeNull();
+  expect(score.parts).not.toHaveProperty("moistureFit");
+  expect(buildRecommendationReasons(catalog, { level: 5 })).toContain("보습감은 미확인이에요.");
 });
 
 test("shared product names need a volume before reusing a reviewed formula", () => {
