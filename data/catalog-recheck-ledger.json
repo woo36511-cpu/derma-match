@@ -8,24 +8,51 @@
       "checkedAt": "2026-12-01",
       "result": "unavailable",
       "reason": "공식 클렌저 카테고리는 공개 검색에서 확인됐으나 직접 요청은 분류, robots.txt, 사이트맵 모두 HTTP 403. 공개 수집 허용을 확인하지 못해 후보 보류."
+    },
+    {
+      "brand": "에센허브",
+      "url": "https://essenherb.co.kr/shop",
+      "robots": "https://essenherb.co.kr/robots.txt",
+      "sitemap": "https://essenherb.co.kr/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "unsupported_catalog",
+      "reason": "공식 사이트맵과 robots.txt는 열리며 /shop_view/로 연결되는 카탈로그는 현재 후보 파서의 Cafe24·고도몰 경로에 해당하지 않음."
+    },
+    {
+      "brand": "잇츠스킨",
+      "url": "https://www.itsskin.com/",
+      "robots": "https://www.itsskin.com/robots.txt",
+      "sitemap": "https://www.itsskin.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_access_disallowed",
+      "reason": "robots.txt에서 일반 수집기와 GPTBot의 전체 경로를 차단함. 상품 목록을 수집하지 않음."
+    },
+    {
+      "brand": "스킨웨이비",
+      "url": "https://skinwavey.co.kr/product/list.html?cate_no=25",
+      "robots": "https://skinwavey.co.kr/robots.txt",
+      "sitemap": "https://skinwavey.co.kr/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_identity_needs_review",
+      "reason": "전체·토너(26)·세럼(46)·로션(47)·기타(42) 목록 및 단품 SKU 36·49·55를 확인. 사이트맵은 브랜드와 무관한 카페24 데모 상품을 가리킨다. 카테고리 파서가 동일 SKU의 이미지 대체 문구와 정식 상품명을 중복 후보로 잡고 용량도 일관되게 확인하지 못해 후보를 보류함."
     }
   ],
   "nextTargets": [
     {
-      "id": 32,
-      "name": "아벤느 익스트림 톨러런스 클렌징 로션",
-      "volume": "200ml",
-      "version": "국내 처방 버전 미확인",
-      "evidencePath": "docs/product-audits/id4-id32-cleanser-review.md",
-      "reason": "기존 기록의 미국 판매 종료 표기는 국내 단종 근거와 별개로 국내 공식 판매 및 버전을 확인해야 함."
+      "id": 55,
+      "name": "에스트라 아토베리어365 클렌징폼",
+      "volume": "200g",
+      "version": "기존 국내 전성분 c8ba7e0ab1913f8c741ee8890cc36ea9caa5645c7c56f81bef268447e4dd8124, 현행 SKU 대조 전",
+      "evidencePath": "src/data/catalogExpansion.json",
+      "reason": "운영 추천 세안제의 국내 공식 판매, 처방, 씻어내는 용법의 수분감 근거를 이어 확인."
     },
     {
-      "id": 54,
-      "name": "에스트라 테라크네365 클리어 딥 클렌징 폼",
-      "volume": "200g",
-      "version": "국내 현행 공식 SKU 대조 전",
+      "id": 6,
+      "name": "이니스프리 그린티 히알루론산 수분 세럼",
+      "volume": "80ml",
+      "version": "기존 국내 전성분 6ab2aa51fd6029226f46a5fef00335f38389c756f2b17a28c90c4b8e41d38979, 현행 SKU 대조 전",
       "evidencePath": "src/data/products.js",
-      "reason": "기존 추천 자격과 국내 공식 판매, 사용 방식에 맞는 효능 근거를 오래된 출처부터 대조."
+      "reason": "오래된 운영 추천 세럼의 국내 처방과 보습·사용감 근거를 확인."
     }
   ],
   "records": [
@@ -142,6 +169,107 @@
         "limit": "구처방과 현행 고시에서 같은 국내 버전을 대조할 수 있는 허용 후기 자료가 없어 기간 및 표본을 확정하지 못함."
       },
       "reason": "공식 SKU 955는 서양배추출물, 기존 추천 처방은 서양배추추출물로 기록됐다. 공식 명칭 정정인지 처방 변경인지 제조사 자료로 확정할 때까지 추천을 보류하고 SKU와 이력을 보존한다. 용량은 같고 단종 표시는 없다."
+    },
+    {
+      "id": 32,
+      "lookupIds": [],
+      "name": "아벤느 익스트림 톨러런스 클렌징 로션",
+      "checkedAt": "2026-12-01",
+      "result": "unavailable",
+      "version": {
+        "sku": null,
+        "volume": "200ml",
+        "formulaSha256": null,
+        "label": "기존 200ml의 동일한 국내 판매 SKU와 처방 미확인",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/jepum-rain/ddolrerangseu",
+          "checkedAt": "2026-12-01",
+          "status": "현행 국내 브랜드 라인의 공개 페이지에서 동일한 익스트림 클렌징 로션 200ml의 판매와 전성분을 확인하지 못함"
+        },
+        {
+          "url": "https://www.aveneusa.com/tolerance-extreme-cleansing-lotion",
+          "checkedAt": "2026-12-01",
+          "status": "미국 공식 상세에서 미국 판매 종료를 명시함"
+        }
+      ],
+      "moistureFit": {
+        "target": "국내 동일 버전에 맞는 피부 상태 미확인",
+        "textureAndFinish": "국내 동일 버전 미확인",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "미확인"
+      },
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "국내 SKU와 처방이 확인되기 전에는 같은 버전 후기를 선별할 기준이 없어 집계하지 않음."
+      },
+      "reason": "국내 유통·정확한 처방을 확인할 공식 상세 또는 공지가 필요하다. 미국 판매 종료만 확인돼 국내 단종으로 집계하지 않고 기존 ID와 운영 상태를 유지한다."
+    },
+    {
+      "id": 54,
+      "lookupIds": [],
+      "name": "에스트라 테라크네365 클리어 딥 클렌징 폼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "48589",
+        "volume": "200g",
+        "formulaSha256": "800407d291a006763c06cf650f0972b71f7952937f0b2c55f97c14502ee23993",
+        "label": "아모레몰 국내 단품 200g 고시 전성분 17개",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+          "checkedAt": "2026-12-01",
+          "status": "국내 단품 200g 판매 중 표시, 공식 전성분 17개가 기존 배열과 순서까지 일치함"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=61307",
+          "checkedAt": "2026-12-01",
+          "status": "공식 200g×2 상품고시의 전성분을 대조함. 별도 검색 상품으로 만들지 않음."
+        },
+        {
+          "url": "https://www.aestura.com/m/product/view.do?prdSeq=1077",
+          "checkedAt": "2026-12-01",
+          "status": "제조사가 거품 제형, 세정 용도와 사용법을 안내함."
+        }
+      ],
+      "moistureFit": {
+        "target": "거품형 세안을 원하는 경우 제형을 참고할 수 있음. 당김이나 유분에 맞는 추천 단계는 미확인.",
+        "textureAndFinish": "거품형 세안제. 제조사의 마무리감 설명은 공식 설명으로만 기록.",
+        "perceivedHydration": "동일 버전의 체감 수분감 단계 미확인",
+        "objectiveHydration": "정확한 판매 처방에서 세정 후 보습 효과와 지속 시간 미확인"
+      },
+      "actives": {
+        "verified": ["글루코노락톤(PHA)", "글리세린", "소듐하이알루로네이트", "알란토인"],
+        "purpose": "공식 제품 용도는 거품 세안. 글리세린 등의 보습 성분과 PHA의 포함을 확인했으며, 이 세안제의 보습·각질 및 피지 관리 효과는 미확인.",
+        "concentration": "해당 성분들의 공식 농도와 제품 pH 미확인",
+        "application": "물로 거품을 낸 뒤 얼굴을 세안하고 미온수로 헹구는 방식"
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1111/j.1440-0960.1992.tb00100.x",
+          "scope": "경증·중등도 여드름 참가자 150명의 이중눈가림 비교. 글루코노락톤 14% 용액, 기제, 벤조일퍼옥사이드 5% 용액을 비교해 염증성·비염증성 병변 수를 평가.",
+          "limit": "농도가 공개된 바르는 용액 연구이며 이 국내 판매 처방과 다름. 세안 후 바로 헹구는 제품의 접촉 시간, 보습감, 여드름·피지 개선 효과에 적용하지 않음."
+        }
+      ],
+      "caution": "공식 안내의 이상 반응 시 사용 중단 및 상처 부위 회피를 따름. PHA 포함은 확인했으나 병용 자극 강도와 민감 피부 적합성은 미확인.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": ["https://www.glowpick.com/products/147534", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767"],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공개 상품 식별 페이지만 확인. 정확한 처방 버전 및 중복·광고·제공 여부를 판별할 집계용 허용 표본을 확보하지 못해 개별 후기와 별점은 사용하지 않음."
+      },
+      "reason": "국내 판매·용량·전성분은 확인함. 현행 완제품의 체감 수분감과 피부 고민 적합도에는 근거가 부족해 신규 추천을 보류하고 검색 및 ID를 유지한다."
     }
   ]
 }
