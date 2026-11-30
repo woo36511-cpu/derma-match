@@ -60,3 +60,13 @@ test("recommendation wording uses the actual moisture context and does not promi
   expect(reasons.join(" ")).toContain("여드름 치료 효과로 순위");
   expect(reasons.join(" ")).not.toContain("현재 수분감 단계와 잘 맞음");
 });
+
+test("excludes body-only and uncertain products from facial recommendations", () => {
+  const supported = products.find(product => product.id === 12);
+  expect(getProductEvidenceStatus(supported).eligible).toBe(true);
+  expect(getProductEvidenceStatus(products.find(product => product.id === 53)).eligible).toBe(false);
+  expect(getProductEvidenceStatus({ ...supported, usageArea: "body_only" }).eligible).toBe(false);
+  expect(getProductEvidenceStatus({ ...supported, name: "예시 바디로션" }).eligible).toBe(false);
+  expect(getProductEvidenceStatus({ ...supported, name: "예시 바디로션", usageArea: "face_and_body" }).eligible).toBe(true);
+  expect(getProductEvidenceStatus({ ...supported, name: "예시 바디 전용 크림", usageArea: "face_and_body" }).eligible).toBe(false);
+});

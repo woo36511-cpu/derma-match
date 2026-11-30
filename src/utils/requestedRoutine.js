@@ -1,9 +1,10 @@
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
+import { getFacialUseIssue } from "./productEvidence";
 import { isProductAvailable } from "./productCatalog";
 
 export function applyRequestedRoutine(routine, requested, context = {}) {
   if (!Object.keys(routine.products).length) return routine;
-  const sunscreen = (requested?.length ? requested.includes("sunscreen") : !context.comfortableSunscreen) && isProductAvailable(reviewedSunscreen) &&
+  const sunscreen = (requested?.length ? requested.includes("sunscreen") : !context.comfortableSunscreen) && isProductAvailable(reviewedSunscreen) && !getFacialUseIssue(reviewedSunscreen) &&
     !context.isSensitive && !context.irritated?.length &&
     !context.ownedProductIds?.has(reviewedSunscreen.id) &&
     !context.personalProductFeedback?.avoided?.has(reviewedSunscreen.id) &&
