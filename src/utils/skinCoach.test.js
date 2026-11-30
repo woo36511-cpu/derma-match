@@ -375,17 +375,19 @@ test("full catalog audit requires care profiles unless fit is unverified and hel
     expect(product.catalogAudit?.reviewedAt).toMatch(/^2026-\d{2}-\d{2}$/);
     expect(Date.parse(product.catalogAudit.reviewedAt)).toBeGreaterThanOrEqual(Date.parse("2026-10-11"));
     expect(product.evidence?.priceVerified).toBe(false);
-    if (product.catalogAudit?.status === "recheck_hold") {
-      expect(getProductEvidenceStatus(product).eligible).toBe(false);
-      if (!product.careProfile) {
-        expect(product.hydrationLevel).toBeUndefined();
-        continue;
-      }
-    }
-    expect(product.catalogAudit?.careProfileSource).toBe(
-      "internal_conservative_assessment",
-    );
+  }
 
+  const held = products.filter(product => product.catalogAudit?.status === "recheck_hold");
+  for (const product of held) {
+    expect(getProductEvidenceStatus(product).eligible).toBe(false);
+  }
+  const missingProfiles = products.filter(product => !product.careProfile);
+  for (const product of missingProfiles) {
+    expect(held).toContain(product);
+    expect(product.hydrationLevel).toBeUndefined();
+  }
+  for (const product of products.filter(product => product.careProfile)) {
+    expect(product.catalogAudit?.careProfileSource).toBe("internal_conservative_assessment");
     for (const value of Object.values(product.careProfile)) {
       expect(value).toBeGreaterThanOrEqual(0);
       expect(value).toBeLessThanOrEqual(10);
