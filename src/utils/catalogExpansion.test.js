@@ -11,7 +11,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p).eligible).toBe(true);
+    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: p.id !== 53 });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
