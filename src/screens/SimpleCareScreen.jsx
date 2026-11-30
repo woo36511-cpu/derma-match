@@ -33,7 +33,6 @@ import { RoutineProductScroller } from "../components/RoutineProductScroller";
 import { getBasicObservationTracks, getObservationKinds } from "../utils/moisturizerObservation";
 import { buildRoutineSurveyContext, getEntriesForSurveyScope, getCurrentRoutineContext, getCurrentRoutineProduct, getExactCatalogProduct, getReviewedRoutineProduct, getSerumRoutineSummary } from "../utils/currentRoutineReview";
 import { DetailDisclosure } from "../components/DetailDisclosure";
-import { RoutineProductLookup } from "../components/RoutineProductLookup";
 import { buildRoutineAdvice, getRoutineComparison, getRoutinePreferences, routineSlotNames } from "../utils/routineAdvice";
 import { getRoutineFitSignals } from "../utils/routineFitContext";
 import { readRoutineSurveyContext } from "../data/routineSurveyContext";
@@ -380,7 +379,7 @@ function updateCareAnswer(previous, id, value, options) {
   return cleanSimpleCareAnswers(next, options);
 }
 
-export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, routineReview, priorSerumPreference, personalProductFeedback, observation }) {
+export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation }) {
   const [legacyExtent, setLegacyExtent] = useState(() => Boolean(initialRecord &&
     initialRecord.symptomAssessment?.ruleVersion !== SIMPLE_CARE_VERSION && !initialRecord.additionalCare?.breakoutExtent));
   const priorReactionProduct = surveyAnswers?.reactionProduct ? getRoutineLookupProduct(surveyAnswers.reactionProductId) : null;
@@ -392,8 +391,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const [saveError, setSaveError] = useState(false);
   const [reactionStatuses, setReactionStatuses] = useState({});
   const intake = readRoutineSurveyContext(surveyAnswers?.routineIntake);
-  const [legacySerumPreference, setSerumPreference] = useState(() => initialRecord?.routinePreferences?.serum ?? priorSerumPreference ?? "");
-  const serumPreference = intake ? intake.serumPreference ?? "" : legacySerumPreference;
+  const serumPreference = intake ? intake.serumPreference ?? "" : initialRecord?.routinePreferences?.serum ?? priorSerumPreference ?? "";
   const intakeUse = intake?.use, routineScope = intake?.routineScope;
   const requestedSlots = intake?.requestedSlots;
   const activeRoutineEntries = useMemo(() => intakeUse && intakeUse !== "yes" ? emptyRoutine :
@@ -686,14 +684,14 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       setCosmeticAnswers(null);
     }
   };
-  return <SimpleCareQuestion skinPhotoFeatures={skinPhotoFeatures} routineReview={routineReview} serumPreference={serumPreference} onSerumPreference={intake ? undefined : setSerumPreference} question={question} index={index} total={questions.length} answer={answers[question.id]} locations={answers.locations}
+  return <SimpleCareQuestion skinPhotoFeatures={skinPhotoFeatures} question={question} index={index} total={questions.length} answer={answers[question.id]} locations={answers.locations}
     onAnswer={value => changeAnswer(question.id, value)}
     onLocation={(shape, value) => changeAnswer("locations", { ...answers.locations, [shape]: value })}
     onPrev={() => index === 0 ? onBack() : setIndex(index - 1)}
     onNext={() => index === questions.length - 1 ? save() : setIndex(index + 1)} />;
 }
 
-export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, answer, locations, onAnswer, onLocation, onPrev, onNext, serumPreference, onSerumPreference, routineReview }) {
+export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, answer, locations, onAnswer, onLocation, onPrev, onNext }) {
   const heading = useScreenHeading(question.id);
   const selected = question.multiple ? answer ?? [] : [];
   const isSelected = value => question.multiple ? selected.includes(value) : answer === value;
@@ -719,18 +717,6 @@ export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, 
         <span className="block">{option.label}</span>{option.detail && <span className="mt-0.5 block text-sm font-normal text-slate-600">{option.detail}</span>}
       </SurveyChoice>)}</div>
     </section>
-    {question.id === "concern" && onSerumPreference && <section aria-label="지금 쓰는 화장품 확인" className="space-y-3 rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
-      <h2 className="font-semibold">지금 쓰는 화장품이 있나요?</h2>
-      <p className="text-sm text-slate-700">잘 맞는 제품을 굳이 바꾸지 않도록, 아는 제품만 담고 사용감을 골라요. 건너뛰어도 돼요.</p>
-      {routineReview && <DetailDisclosure title="쓰는 화장품 검색·직접 입력 (선택)">
-        <RoutineProductLookup {...routineReview} profile={undefined} />
-      </DetailDisclosure>}
-      <label className="block text-sm font-semibold">지금 쓰는 세럼은 어때요? (선택)
-        <select value={serumPreference} onChange={event => onSerumPreference(event.target.value)} className="mt-2 block w-full rounded-xl border border-slate-300 bg-white p-2 font-normal">
-          <option value="">선택하지 않음</option><option value="keep">편하게 쓰고 있어서 유지할래요</option><option value="compare">쓰지 않거나 다른 세럼을 비교하고 싶어요</option>
-        </select>
-      </label>
-    </section>}
     {question.locations && <fieldset className="space-y-3 rounded-2xl border border-slate-200 p-4">
       <legend className="px-1 text-sm font-semibold">고민별 부위 기록 (선택)</legend>
       {question.options.map(option => <label key={option.value} className="flex flex-wrap items-center justify-between gap-2 text-sm">

@@ -138,7 +138,11 @@ test("current irritation holds a makeup remover even when base makeup is left ov
 });
 
 test("main flow preserves skin-type survey, saves five basic categories, and reopens its simple result", () => {
-  render(<App />); baseSurvey(); extraCare({ concern: "none" });
+  render(<App />); baseSurvey();
+  expect(screen.queryByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).not.toBeInTheDocument();
+  expect(screen.queryByText("쓰는 화장품 검색·직접 입력 (선택)")).not.toBeInTheDocument();
+  expect(screen.queryByRole("combobox", { name: /지금 쓰는 세럼은 어때요/ })).not.toBeInTheDocument();
+  extraCare({ concern: "none" });
   expect(screen.getByRole("region", { name: "피부타입별 기본 화장품" })).toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
   expect(Object.keys(records()[0].routine)).toEqual(["cleanser", "toner", "serum", "cream", "sunscreen"]);
