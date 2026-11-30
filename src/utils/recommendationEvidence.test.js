@@ -4,6 +4,7 @@ import { getProductCareProfile } from "./productCareProfile";
 import { getConcernMatchScore, getRecommendationBreakdown } from "./recommendationScoring";
 import { getRankedProductCandidates, buildDynamicRoutine, pickAlternativeNonExfoliatingProduct } from "./routineRecommendation";
 import { buildRecommendationReasons } from "./recommendationExplanation";
+import { getRoutineLookupProduct } from "./routineLookup";
 const contexts = [
   { hydrationNeed: 9, barrierCareNeed: 7 }, { lightTextureNeed: 9, congestionCareNeed: 7 },
   { soothingNeed: 9, inflammationCareNeed: 8 }, {},
@@ -24,6 +25,15 @@ test("all newly ranked candidates, including alternatives, have domestic formula
       expect(!alternate || getProductEvidenceStatus(alternate).eligible).toBe(true);
       expect(!isSensitive || routine.products[category].sensitivitySafe).toBe(true);
     }
+  }
+});
+test("a recheck hold preserves the sold product and its historical ID but removes it from new recommendations", () => {
+  const toner = products.find(product => product.id === 1);
+  expect(toner.isAvailable).toBe(true);
+  expect(getProductEvidenceStatus(toner)).toMatchObject({ formulaVerified: true, profileReviewed: false, eligible: false });
+  expect(getRoutineLookupProduct(toner.id)).toMatchObject({ id: 1, volume: "200ml" });
+  for (const level of [2, 5, 8]) {
+    expect(getRankedProductCandidates("toner", level).some(product => product.id === toner.id)).toBe(false);
   }
 });
 test("ingredient and marketing-tag counts cannot invent product support or acne scores", () => {

@@ -16,13 +16,16 @@ require.extensions[".js"] = (module, filename) => {
 
 const { products: recommendations } = require("../src/data/products");
 const { getProductEvidenceStatus } = require("../src/utils/productEvidence");
+const { isDiscontinued, pageIdentity } = require("../src/utils/discontinuedProducts");
+const { reviewedSunscreen } = require("../src/data/reviewedSunscreen");
+const { trialSunscreen } = require("../src/utils/basicTrialProducts");
 require.extensions[".js"] = loadJavaScript;
 
 const base = require("../src/data/routineLookupProducts.json");
 const expansion = require("../src/data/routineLookupExpansion.json");
 const formulas = require("../src/data/verifiedRoutineFormulas.json");
 const photos = require("../src/data/officialProductPhotos.json");
-const [output, discoveryPath, reviewPath, retailerPath] = process.argv.slice(2);
+const [output, discoveryPath, reviewPath, retailerPath, recheckOutput] = process.argv.slice(2);
 if (!output) throw new Error("Provide a catalog audit output path");
 const read = filename => filename && existsSync(filename) ? JSON.parse(readFileSync(filename, "utf8")) : {};
 const discovery = read(discoveryPath);
@@ -127,11 +130,24 @@ const summary = {
   officialInvalidSource: official.filter(row => row.issues.includes("official_source_needs_review")).length,
   retailerStatus: countBy(retailer.products ?? [], "status"),
 };
+const { buildCatalogRecheckQueue } = require("./build-catalog-recheck-queue.cjs");
+const { records } = require("../data/catalog-recheck-ledger.json");
+const toFallback = product => ({ ...product, recommendationEligible: !isDiscontinued(product) });
+const existingCatalogRecheck = buildCatalogRecheckQueue({
+  recommendations: recommendations.map(product => ({ ...product, recommendationEligible: getProductEvidenceStatus(product).eligible })),
+  approvals: require("../src/data/catalogRecommendationApprovals.json"),
+  fallbacks: [toFallback({ ...trialSunscreen, brand: "라운드랩", volume: "50ml", officialUrl: trialSunscreen.source }),
+    toFallback({ ...reviewedSunscreen, brand: "스킨1004", officialUrl: reviewedSunscreen.link })],
+  listings: [...listings.values()], formulas, reviews, discontinued, ledger: records, pageIdentity,
+});
+const generatedAt = new Date().toISOString();
 writeFileSync(output, JSON.stringify({
-  generatedAt: new Date().toISOString(),
+  generatedAt,
   scope: "stored_catalog_and_available_official_review_results",
   photoCheck: "stored_url_only",
   retailerCoverage: retailer.coverage ?? null,
-  summary, products: rows,
+  summary, products: rows, existingCatalogRecheck,
 }, null, 2) + "\n");
+if (recheckOutput) writeFileSync(recheckOutput, JSON.stringify({ generatedAt, ...existingCatalogRecheck }, null, 2) + "\n");
 console.log(JSON.stringify(summary, null, 2));
+console.log("Existing catalog recheck:", JSON.stringify(existingCatalogRecheck.counts));
