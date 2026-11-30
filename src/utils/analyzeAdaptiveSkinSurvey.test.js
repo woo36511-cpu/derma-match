@@ -50,8 +50,9 @@ test("wash-only tightness is not labelled dry skin and the later oil answer over
     skinType: "복합성 성향", skinState: { dryness: 6, oiliness: 5 },
   });
 });
-test("clear answers finish without unrelated support questions", () => {
-  expect(getAdaptiveObservationQuestions(answers()).map(q => q.id)).toEqual(adaptiveObservationQuestions.filter(q => q.id !== "drynessTiming").map(q => q.id));
+test("clear answers go straight to price and makeup without unrelated support questions", () => {
+  const core = adaptiveObservationQuestions.filter(q => q.id !== "drynessTiming").map(q => q.id);
+  expect(getAdaptiveObservationQuestions(answers()).map(q => q.id)).toEqual([...core, "pricePreference", "makeupUse"]);
   expect(analyze().observationAssessment.status).toBe("ready");
 });
 test("unknown/coating oil gets a location diagram and may be resolved without altering the original answer", () => {
