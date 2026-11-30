@@ -13,7 +13,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55].includes(p.id) });
+    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55, 56].includes(p.id) });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
@@ -92,6 +92,8 @@ test("AESTURA 200 g cleanser stays searchable without an unverified moisture fit
 test.each([
   [55, "cleanser", "200g", "에스트라 아토베리어365 클렌징폼 200g"],
   [6, "serum", "80ml", "이니스프리 그린티 히알루론산 수분 세럼 80ml"],
+  [56, "cleanser", "150ml", "에스트라 아토베리어365 젠틀 포밍클렌저 150ml"],
+  [38, "toner", "200ml", "이즈앤트리 그린티 프레쉬 토너 200ml"],
 ])("held product %i retains its verified formula and search identity", (id, category, volume, query) => {
   const product = products.find(row => row.id === id);
   expect(product).toMatchObject({ hydrationLevel: null, isAvailable: true });
@@ -107,6 +109,14 @@ test.each([
 
 test("the full official 1025 toner name finds the existing 200 mL record", () => {
   expect(searchRoutineProducts("라운드랩 1025 독도 토너 200ml").matches.map(row => row.id)).toEqual([1]);
+});
+
+test("ISNTREE toner uses the currently displayed green tea extract concentration", () => {
+  const product = products.find(row => row.id === 38);
+  expect(product.fullIngredients).toContain("녹차추출물(2400ppm)");
+  expect(product.activeIngredients).toContainEqual(expect.objectContaining({
+    name: "녹차추출물", concentration: 2400, unit: "ppm",
+  }));
 });
 
 
