@@ -39,3 +39,13 @@ test("routine lookup accepts mixed-language brand names, compact queries, and is
   expect(searchRoutineProducts("COSRX 굿모닝 젤 클렌져").matches).toContainEqual(expected);
   expect(searchRoutineProducts("COSRX 굿모닝 젤 클렌저", 12, false, ["sunscreen"]).matches).toHaveLength(0);
 });
+
+test("finds the Senka low-pH cleanser separately from the original Perfect Whip", () => {
+  const id = "lookup:senka:perfect-whip-low-ph-calming-cica-100g";
+  expect(searchRoutineProducts("센카 약산성 세안제").matches.map(product => product.id)).toEqual([id]);
+  expect(searchRoutineProducts("센카 약산성").matches.map(product => product.id)).toEqual([id]);
+  expect(searchRoutineProducts("센카").matches.map(product => product.id)).toEqual(
+    expect.arrayContaining([id, "lookup:senka:perfect-whip-fa-120g"])
+  );
+  expect(getRoutineLookupProduct(id)).toMatchObject({ volume: "100g", formulaVerified: false });
+});
