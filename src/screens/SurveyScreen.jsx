@@ -1,6 +1,4 @@
 import { SkinPhotoSurfaceCheck } from "../components/SkinPhotoSurfaceCheck";
-import { useState } from "react";
-import { searchRoutineProducts, getRoutineLookupProduct } from "../utils/routineLookup";
 import { SkinObservationReference } from "../components/SkinObservationReference";
 import { DetailDisclosure } from "../components/DetailDisclosure";
 import { skinSurveyQuestions } from "../data/skinSurvey";
@@ -9,33 +7,11 @@ import { SurveyChoice } from "../components/SurveyChoice";
 import { useScreenHeading } from "../hooks/useScreenHeading";
 import React from "react";
 
-function SurveyProductSearch({ question, selectedId, onSelect }) {
-  const [query, setQuery] = useState("");
-  const selected = getRoutineLookupProduct(selectedId);
-  const { matches } = searchRoutineProducts(query, 8);
-  return <div className="mb-4 space-y-2">
-    <label htmlFor="survey-product-search" className="text-sm font-semibold">{question.id === "reactionProduct" ? "반응이 있었던 제품명" : "바꾼 화장품 제품명"}</label>
-    <input id="survey-product-search" type="search" maxLength={100} value={query} onChange={event => setQuery(event.target.value)} className="w-full rounded-xl border border-stone-300 p-3" />
-    {selected && <p className="text-sm font-semibold text-forest-700">선택한 제품: {selected.name}{selected.volume && ` · ${selected.volume}`}</p>}
-    {query.trim().length >= 2 && !matches.length && <p className="text-sm">일치하는 제품이 없어요. 아래에서 종류를 골라도 돼요.</p>}
-    {matches.map(product => {
-      const category = question.options.find(option => option.value === product.category);
-      return category && <SurveyChoice key={product.id} selected={selectedId === product.id}
-        onClick={() => onSelect(question, { ...category, productId: product.id })}>
-        {product.name}{product.volume && ` · ${product.volume}`}
-      </SurveyChoice>;
-    })}
-    <p className="text-xs text-slate-600">제품명이 불확실하면 종류만 골라주세요.</p>
-  </div>;
-}
-
 export function SurveyScreen({
   surveyIndex,
   surveyProgress,
   currentSurveyQuestion,
   currentSurveyAnswer,
-  changedProductId,
-  reactionProductId,
   handleSurveyAnswer,
   handlePrevSurvey,
   handleNextSurvey,
@@ -43,13 +19,10 @@ export function SurveyScreen({
   isLastSurveyQuestion,
   simpleMode = false,
   skinPhotoFeatures,
-  afterRoutineIntake = false,
   questionsCount = skinSurveyQuestions.length,
 }) {
   const heading = useScreenHeading(currentSurveyQuestion.id);
   const multiple = currentSurveyQuestion.type === "multi";
-  const productSearch = ["changedProduct", "reactionProduct"].includes(currentSurveyQuestion.id);
-  const selectedProductId = currentSurveyQuestion.id === "reactionProduct" ? reactionProductId : changedProductId;
   return (
     <section className="mx-auto max-w-2xl" aria-labelledby="survey-question">
         <div className="mb-4">
@@ -82,14 +55,13 @@ export function SurveyScreen({
           <SkinObservationReference kind={currentSurveyQuestion.visual} />
           {(currentSurveyQuestion.visual || currentSurveyQuestion.id === "surfaceObservation") && <SkinPhotoSurfaceCheck question={currentSurveyQuestion} answer={currentSurveyAnswer} onAnswer={handleSurveyAnswer} initialFeatures={skinPhotoFeatures} />}
           {multiple && <p className="mb-3 text-sm font-medium text-forest-700">해당하는 항목을 모두 골라주세요.</p>}
-          {productSearch && <SurveyProductSearch key={currentSurveyQuestion.id} question={currentSurveyQuestion} selectedId={selectedProductId} onSelect={handleSurveyAnswer} />}
           <div className="grid gap-2.5" role="group" aria-labelledby="survey-question">
             {currentSurveyQuestion.options.map((option) => {
               const active =
                 multiple
                   ? Array.isArray(currentSurveyAnswer) &&
                     currentSurveyAnswer.includes(option.label)
-                  : currentSurveyAnswer === option.label && (!productSearch || selectedProductId == null);
+                  : currentSurveyAnswer === option.label;
 
               return (
                 <SurveyChoice
@@ -112,7 +84,7 @@ export function SurveyScreen({
             onClick={handlePrevSurvey}
             className="care-secondary"
           >
-            {surveyIndex === 0 ? afterRoutineIntake ? "화장품 답변으로" : "시작 화면으로" : "이전"}
+            {surveyIndex === 0 ? "시작 화면으로" : "이전"}
           </button>
 
           <PrimaryButton

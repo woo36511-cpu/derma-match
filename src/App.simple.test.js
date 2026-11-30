@@ -18,7 +18,7 @@ import { getCosmeticQuestions } from "./data/cosmeticAddOns";
 import { getCosmeticObservationConfig } from "./data/productObservationGoals";
 import { COMFORT_QUESTION, OBSERVATION_KINDS } from "./utils/moisturizerObservation";
 import { JOURNEY_HISTORY_KEY } from "./data/storageKeys";
-import { buildRoutineSurveyContext, getReviewedRoutineProduct, makeManualRoutineEntry, readCurrentRoutine } from "./utils/currentRoutineReview";
+import { getReviewedRoutineProduct, makeManualRoutineEntry } from "./utils/currentRoutineReview";
 
 import { products } from "./data/products";
 
@@ -58,17 +58,15 @@ const expectCollapsed = name => expect(screen.getByText(name, { selector: "summa
 const records = () => JSON.parse(localStorage.getItem(JOURNEY_HISTORY_KEY) || "[]");
 const values = Object.fromEntries(skinSurveyQuestions.map(q => [q.id, q.type === "multi" ? [q.options[0].label] : q.options[0].label]));
 beforeEach(() => { localStorage.clear(); window.history.replaceState({}, "", "/"); });
-function baseSurvey(overrides = {}, { use = "skip", setup, serum } = {}) {
+function baseSurvey(overrides = {}, { setup } = {}) {
+  if (setup) {
+    click(/지금 쓰는 화장품 찾기/);
+    setup();
+  }
   click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
-  expect(screen.getByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).toBeVisible();
-  click({ skip: "제품 입력 없이 진행할래요", yes: "세안제나 기초 화장품도 쓰고, 선크림도 발라요", no: "아니요, 지금은 아무것도 안 써요" }[use]);
-  setup?.();
-  if (serum) fireEvent.change(screen.getByRole("combobox", { name: /지금 쓰는 세럼은 어때요/ }), { target: { value: serum } });
-  click("피부 상태 질문으로");
-  expect(screen.queryByRole("heading", { name: "지금 피부 상태부터 확인할게요" })).not.toBeInTheDocument();
+  expect(screen.queryByRole("searchbox", { name: "브랜드나 제품명" })).not.toBeInTheDocument();
   const observed = { skinChange: "steady", observedOil: "tzone", routineOilTiming: overrides.observedOil ?? "tzone", routineDryTiming: "none", drynessArea: "none", moisturizerUse: "comfortable", reactionPattern: "none", washResponse: "comfortable", surfaceObservation: "normal", pricePreference: "any", ...overrides };
   const answers = Object.fromEntries([...observationQuestions, ...adaptiveSupportQuestions, pricePreferenceQuestion].map(q => [q.id, q.options.find(o => o.value === (observed[q.id] ?? "unknown"))?.label]));
-  answers.routineIntake = buildRoutineSurveyContext(use, readCurrentRoutine(localStorage, "guest"), serum);
   answers.makeupUse = makeupUseQuestion.options.find(option => option.value === (overrides.makeupUse ?? "none")).label;
   const [, makeupRemoval] = getMakeupCleansingQuestions(answers);
   if (makeupRemoval) answers.makeupRemoval = makeupRemoval.options.find(option => option.value === (overrides.makeupRemoval ?? "unknown")).label;
@@ -95,7 +93,7 @@ function extraCare(input) {
 
 test("the basic survey saves price preference and shows official-price guidance for that result", () => {
   render(<App />);
-  baseSurvey({ pricePreference: "important" }, { use: "no" });
+  baseSurvey({ pricePreference: "important" });
   extraCare({ concern: "none" });
   expect(records()[0].surveyAnswers.pricePreference).toBe("비싼 제품은 피하고 싶어요");
   expect(records()[0].surveyAnswers).not.toHaveProperty("makeupRemoval");
@@ -151,14 +149,6 @@ test("main flow preserves skin-type survey, saves five basic categories, and reo
   expect(screen.getByRole("heading", { name: "피부타입에 맞는 기본 루틴이면 충분해요." })).toBeInTheDocument();
   expect(records()).toHaveLength(1);
 });
-test("no current products skips the repeat moisturizer question and returns the basic routine", () => {
-  render(<App />); baseSurvey({ reactionPattern: "untried" }, { use: "no" }); extraCare({ concern: "none" });
-  const record = records()[0];
-  expect(record.surveyAnswers.routineIntake.use).toBe("no");
-  expect(record.surveyAnswers).not.toHaveProperty("moisturizerUse");
-  expect(record.result.observationAssessment.resolvedObservations.moisturizerUse).toBe("none");
-  expect(Object.values(record.routine).every(Boolean)).toBe(true);
-});
 test("a first survey keeps a comfortable serum, prioritizes a heavy moisturizer and folds away the second choice", () => {
   render(<App />);
   const serum = "아누아 PDRN 히알루론산 캡슐 100 세럼";
@@ -168,7 +158,7 @@ test("a first survey keeps a comfortable serum, prioritizes a heavy moisturizer 
     click(name + " 내 루틴에 담기");
     fireEvent.change(screen.getByRole("combobox", { name: name + " 사용 반응" }), { target: { value: reaction } });
   };
-  baseSurvey({ moisturizerUse: "heavy" }, { use: "yes", setup: () => {
+  baseSurvey({ moisturizerUse: "heavy" }, { setup: () => {
     add("피지오겔 DMT", cream, "heavy");
     add("아누아 PDRN", serum, "comfortable");
   } });
@@ -403,9 +393,8 @@ test("unknown follow-up observations suppress a new routine and do not crash on 
 
 test("conflicting answers get a clarification instead of a forced type, and guidance starts folded", () => {
   render(<App />); click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
-  click("제품 입력 없이 진행할래요"); click("피부 상태 질문으로");
   expectCollapsed("답변 기준 자세히 보기");
-  click("화장품 답변으로"); click("시작 화면으로");
+  click("시작 화면으로");
   baseSurvey({ drynessArea: "cheeks", drynessTiming: "persistent", moisturizerUse: "comfortable", drynessContext: "unknown", contextDryArea: "unknown" }); extraCare({ concern: "none" });
   expect(screen.getByRole("heading", { name: /유분 중심 관리부터 시작/ })).toBeInTheDocument();
   expect(records()[0].result.observationAssessment.status).toBe("partial");
@@ -420,7 +409,7 @@ test("historical simple results keep the historical scale until a fresh survey i
   expect(screen.getByText("예전 설문 기준으로 저장된 결과예요. 당시 답변과 점수를 유지했어요.")).toBeInTheDocument();
   expect(records()[0].skinMeasurement.measurementVersion).toBe("survey-8-axis-v1");
   click("새 기준으로 다시 확인"); click("사진 없이 설문 시작");
-  expect(screen.getByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
   expect(records()[0].skinMeasurement).toEqual(record.skinMeasurement);
 });
 
@@ -463,7 +452,7 @@ test("saved product IDs remain historical when recommendation rules change, and 
   expect(screen.getByText("닥터지 약산성 클렌징 젤 폼")).toBeInTheDocument();
   expect(records()[0].routine).toEqual(record.routine);
   click("새 기준으로 다시 확인"); click("사진 없이 설문 시작");
-  expect(screen.getByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
 });
 
 test("current routine review reuses a completed survey and suggests only a different basic moisturizer", () => {
@@ -670,7 +659,7 @@ test("blackhead cosmetic observations are optional and stay outside the recommen
     click("새 화장품 추천받기");
     expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
     click("사진 없이 설문 시작");
-    expect(screen.getByRole("heading", { name: "지금 쓰는 화장품이 있나요?" })).toBeVisible();
+    expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
   } finally { jest.useRealTimers(); }
 });
 
@@ -702,7 +691,7 @@ test("a saved use reaction changes the next routine without a data explanation o
 });
 
 test("first survey keeps the two comfortable serums entered before the result", () => {
-  render(<App />); baseSurvey({ observedOil: "whole" }, { use: "yes", setup: () => {
+  render(<App />); baseSurvey({ observedOil: "whole" }, { setup: () => {
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   fireEvent.change(search, { target: { value: "코스알엑스 나이아신아마이드 15 세럼" } });
   click("코스알엑스 나이아신아마이드 15 세럼 내 루틴에 담기");
@@ -722,18 +711,11 @@ test("first survey keeps the two comfortable serums entered before the result", 
   expect(records()[0].productUsagePlan.some(product => product.category === "serum")).toBe(false);
 });
 
-test("a first-time visitor can keep an unnamed serum without using product search", () => {
-  render(<App />); baseSurvey({}, { use: "yes", serum: "keep" });
-  extraCare({ concern: "none" });
-  expect(screen.getByText("편하게 쓰는 세럼은 그대로 유지해요.")).toBeVisible();
-  expect(records()[0].routine.serum).toBeNull();
-  expect(records()[0].routinePreferences.serum).toBe("keep");
-});
 
 test("a previous sunscreen reaction offers a verified alternative only after the current flare has settled", () => {
   const original = "라운드랩 자작나무 수분 선크림";
   render(<App />);
-  baseSurvey({}, { use: "yes", setup: () => {
+  baseSurvey({}, { setup: () => {
     fireEvent.change(screen.getByRole("searchbox", { name: "브랜드나 제품명" }), { target: { value: original } });
     click(original + " 내 루틴에 담기");
     fireEvent.change(screen.getByRole("combobox", { name: original + " 사용 반응" }), { target: { value: "irritation" } });
@@ -793,39 +775,10 @@ test("a current serum with earlier recorded irritation is not presented as a pro
 });
 
 
-test("the survey saves selected recommendation categories and restores a sunscreen with the selected toner", () => {
-  render(<App />);
-  baseSurvey({}, { use: "no", setup: () => {
-    const choices = within(screen.getByRole("group", { name: "어떤 화장품을 추천받고 싶어요?" }));
-    fireEvent.click(choices.getByRole("checkbox", { name: "토너" }));
-    fireEvent.click(choices.getByRole("checkbox", { name: "선크림" }));
-  } });
-  extraCare({ concern: "none" });
-  const [record] = records();
-  expect(record.surveyAnswers.routineIntake.requestedSlots).toEqual(["toner", "sunscreen"]);
-  expect(record.routine).toEqual({ toner: expect.any(Number), sunscreen: "lookup:skin1004:322" });
-  cleanup(); render(<App />); click("최근 결과 다시 보기");
-  const routine = within(screen.getByRole("region", { name: "피부타입별 기본 화장품" }));
-  expect(routine.getAllByText("토너", { exact: true }).length).toBeGreaterThan(0);
-  for (const label of ["세안제", "세럼", "크림"]) {
-    const slot = within(routine.getByRole("region", { name: label + " 단계" }));
-    expect(slot.queryByRole("article")).not.toBeInTheDocument();
-  }
-  click("사용 중인 크림 등록하기");
-  const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
-  fireEvent.change(search, { target: { value: "테스트 사용 중인 크림" } });
-  click("입력한 제품 담기");
-  fireEvent.change(screen.getByRole("combobox", { name: "테스트 사용 중인 크림 사용 반응" }), { target: { value: "comfortable" } });
-  click("결과로 돌아가기");
-  const cream = within(screen.getByRole("region", { name: "크림 단계" }));
-  expect(cream.getByRole("article", { name: "테스트 사용 중인 크림" })).toBeVisible();
-  expect(cream.getByText("사용 중 · 유지")).toBeVisible();
-  expect(screen.getByRole("article", { name: /히알루-시카 워터핏 선 세럼/ })).toBeVisible();
-});
 
 test("dry flakes recommend a cream comparison while open skin holds new products", () => {
   const { unmount } = render(<App />);
-  baseSurvey({ surfaceObservation: "flakes" }, { use: "no" });
+  baseSurvey({ surfaceObservation: "flakes" });
   extraCare({ concern: "none" });
   const priority = screen.getByRole("region", { name: "추천 근거" });
   expect(priority).toHaveTextContent("보습감이 높은 크림부터 비교해요");
@@ -836,7 +789,7 @@ test("dry flakes recommend a cream comparison while open skin holds new products
   localStorage.clear();
   window.history.replaceState({}, "", "/");
   render(<App />);
-  baseSurvey({ surfaceObservation: "broken" }, { use: "no" });
+  baseSurvey({ surfaceObservation: "broken" });
   extraCare({ concern: "none" });
   expect(screen.getByRole("region", { name: "추천 근거" }))
     .toHaveTextContent("헐거나 진물이 나는 부위에는 일반 화장품을 직접 바르지 않아요");
@@ -871,7 +824,7 @@ test("open skin recheck keeps cosmetic guidance in history", () => {
 
 test("a recommended cream can be started once and carries its start date into recheck", () => {
   render(<App />);
-  baseSurvey({}, { use: "no" });
+  baseSurvey({});
   extraCare({ concern: "none" });
   const cream = within(screen.getByRole("region", { name: "크림 단계" }));
   fireEvent.click(cream.getByRole("button", { name: "이 제품 사용 시작" }));

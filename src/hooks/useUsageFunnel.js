@@ -63,7 +63,6 @@ export function useUsageFunnel(step, surveyIndex, issueIndex) {
 
     if (step === "start") survey.current = null;
     if (step === "skinPhotoStart") mark(survey.current, "photo_screen");
-    if (step === "routineIntake") mark(survey.current, "routine_intake");
     if (step === "survey" && surveyIndex != null) {
       survey.current ??= createProgress();
       mark(survey.current, "survey_start");

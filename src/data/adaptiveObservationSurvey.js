@@ -177,7 +177,7 @@ export function getAdaptiveObservationQuestions(answers = {}) {
       }
     }
   }
-  if (routine) result.push(pricePreferenceQuestion, ...getMakeupCleansingQuestions(answers));
+  result.push(pricePreferenceQuestion, ...getMakeupCleansingQuestions(answers));
   return result;
 }
 export function cleanAdaptiveObservationAnswers(answers = {}) {

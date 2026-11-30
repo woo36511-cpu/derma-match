@@ -23,7 +23,6 @@ test("records guest progress once per survey and ignores reopening a saved resul
     act(() => result.current.beginSurvey());
     rerender(["skinPhotoStart"]);
     act(() => result.current.markSurveyStage("photo_skipped"));
-    rerender(["routineIntake"]);
     act(() => {
       result.current.markFeature("feature_product_search");
       result.current.markFeature("feature_product_search");
@@ -38,7 +37,6 @@ test("records guest progress once per survey and ignores reopening a saved resul
       { event: "survey_entry", event_id: "survey" },
       { event: "photo_screen", event_id: "survey" },
       { event: "photo_skipped", event_id: "survey" },
-      { event: "routine_intake", event_id: "survey" },
       { event: "feature_product_search", event_id: "visit" },
       { event: "survey_start", event_id: "survey" },
       { event: "survey_question_1", event_id: "survey" },
