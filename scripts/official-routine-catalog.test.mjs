@@ -444,6 +444,12 @@ test("directory candidates are published only after their official catalog yield
     await writeReview(review);
     run("publish", report);
     assert.equal((await readPublished()).products[0].volume, "120ml");
+
+    await writeFile(sitemap, '<urlset><url><loc>https://fixturebrand.com/product/워터-선크림-50ml/4/</loc></url></urlset>');
+    run("sync");
+    run("publish");
+    assert.deepEqual((await readPublished()).products.map(({ id }) => id),
+      ["lookup:fixturebrand:1", "lookup:fixturebrand:2", "lookup:fixturebrand:4"]);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

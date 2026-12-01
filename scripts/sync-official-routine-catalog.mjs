@@ -1032,7 +1032,7 @@ async function main() {
       const { products: fresh, coverage } = await collectStoreCatalog(key, store, readPage, robots,
         product => discontinued.set(product.id, product), lastDiscovery.coverage?.[key]?.deferredPaths);
       coverageByBrand[key] = { name: store.brand, ...coverage };
-      if (!Object.hasOwn(stores, key) && fresh.size < 2) {
+      if (!Object.hasOwn(stores, key) && !prior.brands?.[key]?.officialCatalogUrl && fresh.size < 2) {
         console.log(`${store.brand}: candidate pending, ${fresh.size} usable skincare listings`);
         continue;
       }
