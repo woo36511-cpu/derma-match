@@ -543,6 +543,483 @@
         }
       },
       "limitations": "구형 B5, B5+ 100ml와 증정품·해외 SKU의 후기 구분 및 외부 집계 허용이 확인돼야 한다. 공식몰 0은 접근한 페이지의 표시값이다."
+    },
+    {
+      "lookupId": "lookup:cosrx:674",
+      "domesticSku": "674",
+      "name": "코스알엑스 더 나이아신아마이드 15 세럼",
+      "volume": "20ml",
+      "formulaVersion": "04e6e7b7ad983e345152a1ef2b4373a487b8e71002c0cf7d95722dc32902dccf",
+      "checkedAt": "2026-12-01T16:44:53.746Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.cosrx.co.kr/product/detail.html?product_no=674",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "kind": "open_product_review"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1177564",
+          "kind": "official_legacy_domestic_formula"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180890",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.glowpick.com/products/166009",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://cosrx.co.kr/member/join.html",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "checkedAt": "2026-12-01",
+          "sourceUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "formulaMatch": "공식 674/P00000ZY와 기존 1177564의 국내 20mL 전성분 15개 순서 및 나이아신아마이드 15% 일치. 다른 전성분 표시의 1177606은 별도."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "full_formula_or_identity_unconfirmed. 후속 main 원장에서 국내 전성분 해시 확인.",
+          "openProductsPR": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "productionBundle": "main.4e09b7fb.js"
+        },
+        "recommendation": {
+          "id": 14,
+          "approvalReviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180890",
+            "access": "permission_unconfirmed",
+            "reason": "상품 원문의 20mL와 제품명은 일치. 개별 후기의 674 또는 1177564 처방 연결 및 외부 집계 허용 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/166009",
+            "access": "permission_unconfirmed",
+            "reason": "같은 표시명의 20mL 상품 페이지. 열람 가능한 정책에서 별도 라이선스가 안내되고 이 작업의 허용 및 후기별 SKU·버전은 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 동일 버전 확인을 통과한 후기 본문이 없어 게시 기간과 제외 유형을 산출하지 않았다. 판매 페이지나 플랫폼 표시 후기 수는 합산하지 않았다."
+        }
+      },
+      "limitations": "동일 처방 구매 후기 기간과 허용 근거가 필요하다. 체감 보습·가벼움, 자극 사용감은 미확인."
+    },
+    {
+      "lookupId": "lookup:dewytree:1189",
+      "domesticSku": "1189",
+      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
+      "volume": "50ml",
+      "formulaVersion": "b7144b3c04d1ac68b664e2a34408f8c3075325714dc1fcdee8cacbef74e33259",
+      "checkedAt": "2026-12-01T16:44:53.746Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "kind": "open_product_review"
+        },
+        {
+          "url": "https://m.dewytree.co.kr/product/detail.html?product_no=1189",
+          "kind": "official_domestic_mobile_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+          "kind": "reused_identity_handoff"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "checkedAt": "2026-12-02",
+          "sourceUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "formulaMatch": "공식 국내 SKU 1189/P0000BTT000A, 50mL, 노디너리 제조·듀이트리 책임판매와 표시 전성분 46개 배열 일치. 혼합비에 따른 사용감은 별도."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "full_formula_or_identity_unconfirmed. 후속 main 원장에서 국내 전성분 해시 확인.",
+          "openProductsPR": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "productionBundle": "main.4e09b7fb.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "듀이트리 공식몰",
+            "url": "https://m.dewytree.co.kr/product/detail.html?product_no=1189",
+            "access": "permission_unconfirmed",
+            "reason": "50mL 단품 원문과 판매 상태 인계를 대조했다. 제품과 연결되는 독립 국내 후기의 외부 사용 허용과 후기별 버전·혼합비를 확인하지 못했다. 올리브영·화해·글로우픽에서 이 SKU에 대응하는 단품 후기 목록은 이번 공개 검색 범위에서 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 동일 버전 확인을 통과한 후기 본문이 없어 게시 기간과 제외 유형을 산출하지 않았다. 판매 페이지나 플랫폼 표시 후기 수는 합산하지 않았다."
+        }
+      },
+      "limitations": "브랜드 시험 요약의 광채·탄성 자료와 제품 소개의 제형 서술은 소비자 사용감 집계와 별도다."
+    },
+    {
+      "lookupId": "lookup:drg:4422",
+      "domesticSku": "4422",
+      "name": "닥터지 블랙 스네일 앰플",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T16:44:53.746Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4422",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "kind": "open_product_review"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000884589",
+          "kind": "unmatched_domestic_retail_set"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2060479",
+          "kind": "unmatched_review_source_metadata"
+        },
+        {
+          "url": "https://v3.glowpick.com/products/167891",
+          "kind": "unmatched_review_source_metadata"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/member/policy",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+          "kind": "reused_identity_handoff"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "checkedAt": "2026-12-01",
+          "sourceUrl": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+          "formulaMatch": "원장과 공식 큐에 이전 4422/50mL. 공식 원문 확인 불가. 현행 블랙 스네일 레티놀 50mL 및 증정 기획과 이전 SKU의 바코드·표시 처방 매칭 불성립."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "official_source_needs_review",
+          "openProductsPR": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "productionBundle": "main.4e09b7fb.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "닥터지 공식몰",
+            "url": "https://www.dr-g.co.kr/item/4422",
+            "access": "official_source_unavailable",
+            "reason": "기존 4422 상세 원문에서 후기와 국내 현행 처방을 확보하지 못했다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2060479",
+            "access": "version_unconfirmed",
+            "reason": "현재 블랙 스네일 레티놀 앰플 50mL의 화해 페이지. 기존 4422로 이관 불가하고 외부 집계 허용 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://v3.glowpick.com/products/167891",
+            "access": "version_unconfirmed",
+            "reason": "현재 레티놀 상품의 후기 목록이며 기존 4422와 연결되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 동일 버전 확인을 통과한 후기 본문이 없어 게시 기간과 제외 유형을 산출하지 않았다. 판매 페이지나 플랫폼 표시 후기 수는 합산하지 않았다."
+        }
+      },
+      "limitations": "처방 버전과 공식 판매 상태가 미확인이다. 현행 레티놀 앰플과 증정품을 기존 단품의 후기와 합치지 않는다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1332",
+      "domesticSku": "1332",
+      "name": "바이오더마 센시비오 디펜시브 세럼",
+      "volume": "30ml",
+      "formulaVersion": "967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a",
+      "checkedAt": "2026-12-01T16:44:53.746Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "kind": "open_product_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/src/data/verifiedRoutineFormulas.json",
+          "kind": "official_formula_catalog"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000182480",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000188934",
+          "kind": "excluded_bundle_listing"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2022961",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "checkedAt": "2026-11-30T00:18:39.634Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "formulaMatch": "나오스코리아 공식 SKU 1332의 30mL 전성분 26개 배열이 main 공식 처방 기록 및 현행 공식 상세와 일치."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review; formulaChanged=false.",
+          "openProductsPR": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "productionBundle": "main.4e09b7fb.js"
+        },
+        "recommendation": {
+          "id": 106,
+          "catalogAuditReviewedAt": "2026-11-29",
+          "volume": "30ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/f8053f9ea901decafcc8c4f43797e47799d2dc59/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000182480",
+            "access": "permission_unconfirmed",
+            "reason": "제품명·30mL 단품 원문 확인. 40mL 크림 증정 기획은 별도. 단품 후기별 처방 배치 및 외부 집계 권한 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2022961",
+            "access": "permission_unconfirmed",
+            "reason": "같은 세럼 이름의 공개 상품 자료. 후기별 국내 공식 SKU 1332/처방 배치 및 외부 사용 허용 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "나오스몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+            "access": "permission_unconfirmed",
+            "reason": "정확한 국내 30mL 단품 고시를 확인했다. 독립 후기의 집계 허용과 버전별 기간은 미확인.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 동일 버전 확인을 통과한 후기 본문이 없어 게시 기간과 제외 유형을 산출하지 않았다. 판매 페이지나 플랫폼 표시 후기 수는 합산하지 않았다."
+        }
+      },
+      "limitations": "공식 인체적용시험의 피부 수분 지표와 소비자의 체감 보습은 구분한다. 사용감·긍부정 및 표본 기간은 미확인."
     }
   ]
 }
