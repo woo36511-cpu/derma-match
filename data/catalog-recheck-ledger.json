@@ -150,26 +150,35 @@
       "checkedAt": "2026-12-01",
       "result": "unsupported_catalog",
       "reason": "공식몰 검색 색인과 90개 상품 경로의 사이트맵, 공개 robots.txt를 확인했다. /shop/shopdetail.html?branduid= 경로는 메이크샵 형식으로 현재 후보 디렉터리는 Cafe24·고도몰 경로만 지원한다. 홈의 직접 요청은 503 또는 시간 초과였고 단품 검수·후보 추가를 보류했다."
+    },
+    {
+      "brand": "데쌍브르",
+      "url": "https://uskinmall.com/",
+      "robots": "https://uskinmall.com/robots.txt",
+      "sitemap": "https://uskinmall.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "unsupported_catalog",
+      "reason": "데쌍브르 공식 유스킨몰 홈의 단품 크림(2782243, 30ml)과 세럼(2782478, 50ml), 공개 robots.txt와 상품·카테고리를 포함한 사이트맵을 확인했다. 여러 브랜드가 있는 메이크샵 /shop/shopbrand.html 경로는 현행 후보 디렉터리가 지원하지 않는다. 후보 파일을 변경하지 않았다."
     }
   ],
   "nextTargets": [
     {
-      "id": 3,
-      "name": "피지오겔 DMT 데일리 모이스쳐 테라피 페이셜 크림",
-      "volume": "150ml",
-      "version": "국내 SKU 24 · 기록된 전성분 90cda96a39d770e18820a73cd8705c772378b9ebc6c2f46093c803037852af19",
+      "id": 30,
+      "name": "메이크프렘 세이프 미 릴리프 모이스처 클렌징 오일",
+      "volume": "210ml",
+      "version": "국내 SKU 1000000283 · 기록된 전성분 f68eea3feb11b3a85456088d26c854034b3033bfa95536b65b7e19da8e765bdd",
       "evidencePath": "src/data/products.js",
-      "reason": "건조·당김용 크림의 실제 유통, 처방 버전, 보습과 마무리감 근거를 확인한다.",
-      "sourceUrl": "https://physiogel.co.kr/product/detail.html?product_no=24"
+      "reason": "국내 210ml 현행 처방과 헹군 뒤 세정·당김·잔여감의 근거를 확인한다.",
+      "sourceUrl": "https://www.makeprem.com/goods/goods_view.php?goodsNo=1000000283"
     },
     {
-      "id": 13,
-      "name": "코스드바하 나이아신아마이드 10 세럼",
-      "volume": "30ml",
-      "version": "국내 SKU 70 · 기록된 전성분 e252e338854b06da8cbde32894385019b34e71bcadc2cf46084ac1251199b7cb",
-      "evidencePath": "src/data/products.js",
-      "reason": "공식 30ml 처방과 공개 농도, 피부 고민별 근거의 제형·농도 적용성을 확인한다.",
-      "sourceUrl": "https://www.cosdebaha.co.kr/product/n-세럼-30ml/70/"
+      "id": "lookup:etude:31593",
+      "name": "에뛰드 순정 디렉터 수분 선크림 SPF50+ PA++++",
+      "volume": "50ml",
+      "version": "국내 SKU 31593 · 기록된 전성분 87d729ee9f16c75f72e53d3b08c64b1b94598e9b001cb3223253f58e6d1f8e1f",
+      "evidencePath": "src/data/catalogRecommendationApprovals.json",
+      "reason": "국내 50ml 처방·표시 SPF/PA와 실제 수분감 근거를 확인한다.",
+      "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/"
     }
   ],
   "records": [
@@ -1318,6 +1327,163 @@
         "limit": "국내 공식 상세의 집계와 상품 식별만 확인했다. 동일 국내 200ml 처방과 상업 이용 권한, 중복·광고·제공 여부 확인이 가능한 표본을 확보하지 못했다."
       },
       "reason": "국내 공식 두 200ml SKU의 공개 고시를 대조했다. 4418 직접 요청의 오류는 별도 기록했다. 국내 단종이나 처방 변경을 확인하지 못했다. 기존 수분감 8단계 근거가 부족해 추천을 보류했다."
+    },
+    {
+      "id": 3,
+      "lookupIds": [],
+      "name": "피지오겔 DMT 데일리 모이스쳐 테라피 페이셜 크림",
+      "checkedAt": "2026-12-01",
+      "result": "passed",
+      "version": {
+        "sku": "24",
+        "volume": "150ml",
+        "formulaSha256": "90cda96a39d770e18820a73cd8705c772378b9ebc6c2f46093c803037852af19",
+        "label": "국내 150ml · NEOCOSMED(태국) / 엘지생활건강 · 전성분 13종",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://physiogel.co.kr/product/detail.html?product_no=24",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_150ml_cream_on_sale_with_30ml_cleanser_gift"
+        },
+        {
+          "url": "https://physiogel.co.kr/web/upload/NNEditor/D_product/%5B%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94%5DDMT%ED%81%AC%EB%A6%BC%EB%A6%AC%EB%89%B4%EC%96%BC_%EB%82%98%EC%98%81%EC%95%84abm_%EA%B9%80%ED%9D%AC%EC%98%81d_260903_v06.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_150ml_official_formula_and_brand_test_summary"
+        },
+        {
+          "url": "https://physiogel.it/prodotto/physiogel-crema-idratante-150ml/",
+          "checkedAt": "2026-12-01",
+          "status": "multimarket_same_13_ingredient_names_and_order_for_context"
+        }
+      ],
+      "moistureFit": {
+        "target": "유분이 적고 세안 뒤 당김이 있는 건성 피부의 보습 마무리. 기존 추천의 건성 범위를 유지하고 민감성은 별도 보류.",
+        "textureAndFinish": "공식 상세 기준 부드러운 생크림 제형, 바르고 남는 보습막. 잔여감의 강도와 끈적임은 검증되지 않았다.",
+        "perceivedHydration": "피부 유형별 체감 단계 미확인. 추천의 기존 3단계는 건성 범위에 대한 내부 분류이며 72시간 시험이나 후기의 환산값이 아니다.",
+        "objectiveHydration": "공식 상세에 여성 31명 1회 사용 후 1·8·72시간 보습량 관찰과 성인 36명 12일 피부 장벽 시험 요약이 있다. 현행 시험 배치 일치·대조군 및 정량 지표의 적용성은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "스쿠알란",
+          "세라마이드엔피",
+          "하이드로제네이티드레시틴",
+          "시어버터"
+        ],
+        "purpose": "공식 성분과 바르고 두는 크림의 건조한 피부 보습 역할을 확인했다. 원료별 효과나 질환 치료, 민감 피부 보장을 부여하지 않았다.",
+        "concentration": "국내 공식 13종 목록에 개별 농도는 공개되지 않았다.",
+        "application": "적당량을 얼굴에 펴 바르고 두는 크림. 씻어내거나 밀폐하는 제품으로 평가하지 않았다."
+      },
+      "studies": [
+        {
+          "url": "https://physiogel.co.kr/web/upload/NNEditor/D_product/%5B%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94%5DDMT%ED%81%AC%EB%A6%BC%EB%A6%AC%EB%89%B4%EC%96%BC_%EB%82%98%EC%98%81%EC%95%84abm_%EA%B9%80%ED%9D%AC%EC%98%81d_260903_v06.jpg",
+          "scope": "엘리드의 여성 31명(23~60세), 2020-12-01~04 단회 사용 후 피부 보습량 관찰. LG생활건강 인체시험연구랩 성인 36명, 2020-09-08~22의 12일 피부 장벽 보습 시험. 브랜드는 피부 자극 개선 만족도도 별도로 제시한다.",
+          "limit": "공식 서술의 대조군·측정 도구·시험 배치 전성분 및 농도 미확인. 테스트 배치와 판매 제품의 차이를 확인할 자료가 없어 증가율·지속시간을 추천 점수로 쓰지 않았다."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715333/",
+          "scope": "Stiefel의 Physiogel 표시 크림 등 여러 보습제와 SLS 함유·미함유 크림을 참가자 피부에서 폐쇄 도포 비교하고 3·7일 경피수분손실(TEWL) 및 자극을 평가했다.",
+          "limit": "국내 SKU 24와 시험 크림의 전체 처방·농도·버전 동일성 미확인. 밀폐 시험이므로 보통 도포의 보습과 내약도에 그대로 적용하지 않았다."
+        },
+        {
+          "url": "https://doi.org/10.1007/s13555-016-0097-6",
+          "scope": "민감 피부 대상의 Physiogel Intensive Cream과 아토팜 MLE 크림 비교. TEWL 등 장벽 지표를 관찰했다.",
+          "limit": "Intensive라는 다른 제품이다. 국내 150ml 페이셜 크림의 성분 배합이나 보습 효과 판단에 적용하지 않았다."
+        }
+      ],
+      "caution": "향이나 특정 원료에 반응한 이력이 있으면 고시 성분 및 개인 사용 반응을 확인한다. 일반 민감 피부 적합도 표시는 보류했고 기존 성분·자극 필터를 적용한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "피지오겔 공식몰",
+          "화해 제품 1875300"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공개 누적 집계와 150ml 제품 표시만 확인했다. 포장·배치·증정 캠페인 혼재, 권한, 후기 중복·광고·제공 사례를 구분할 수 없어 점수에 사용하지 않았다."
+      },
+      "reason": "현행 국내 전성분이 기존 13종과 일치하고 제품 상세에서 건성 보습 용도, 제형 및 제품 보습량 시험 요약을 확인했다. 건성 보습 역할은 유지하고 현행 근거가 약한 진정 가산과 민감 피부 적합 표시는 제거했다."
+    },
+    {
+      "id": 13,
+      "lookupIds": [],
+      "name": "코스드바하 나이아신아마이드 10 세럼",
+      "checkedAt": "2026-12-01",
+      "result": "unavailable",
+      "version": {
+        "sku": "70",
+        "volume": "30ml",
+        "formulaSha256": "e252e338854b06da8cbde32894385019b34e71bcadc2cf46084ac1251199b7cb",
+        "label": "기존 국내 N 세럼 30ml SKU 70 전성분 16종 · 현행 국내 동일 버전 미확인",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.cosdebaha.co.kr/product/n-세럼-30ml/70/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_catalog_timeout"
+        },
+        {
+          "url": "https://www.cosdebaha.co.kr/product/detail.html?product_no=70",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_catalog_retry_timeout"
+        },
+        {
+          "url": "https://cosdebahaofficial.com/products/niacinamide-serum-30ml",
+          "checkedAt": "2026-12-01",
+          "status": "global_official_30ml_formula_and_concentrations"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/6702930684?itemId=15532058551&vendorItemId=83697928024",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_listing_identity_only_stock_unconfirmed"
+        }
+      ],
+      "moistureFit": {
+        "target": "번들거림이 신경 쓰일 때 비교할 수 있는 기존 리브온 N 세럼. 국내 현행 처방의 피부별 적합도와 수분감 단계 재확인 대기.",
+        "textureAndFinish": "글로벌 공식 상세의 수성 세럼. 국내 현행 제품의 끈적임·흡수·잔여감 미확인.",
+        "perceivedHydration": "국내 동일 버전 후기 또는 제품별 체감 수분감 미확인.",
+        "objectiveHydration": "현행 국내 SKU의 제품별 보습량·지속시간 또는 장벽 지표 검증 미확인."
+      },
+      "actives": {
+        "verified": [
+          "나이아신아마이드",
+          "징크피씨에이",
+          "소듐하이알루로네이트",
+          "판테놀"
+        ],
+        "purpose": "글로벌 N 세럼과 기존 국내 기록에서 동일 위치에 확인되는 성분이다. 현행 국내 제품의 피지·톤 관리 효과나 여드름 치료를 확정할 근거는 확인되지 않았다.",
+        "concentration": "글로벌 공식 30ml에 나이아신아마이드 10%, 징크피씨에이 1% 표시. 징크피씨에이 1%는 순수 아연 농도가 아니다. 국내 현행 공식 표기는 접근 불가.",
+        "application": "얼굴에 바르고 두는 N 세럼. 2%·5% 인체 연구의 모이스처라이저와 이 10% 세럼의 제형·농도를 구분한다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "scope": "2% 나이아신아마이드 모이스처라이저를 일본인 100명에서 4주간 위약 기제와 비교하고, 백인 30명의 좌우 얼굴을 6주 비교했다. 피지 분비율과 피부 표면 피지를 구분했다.",
+          "limit": "군과 평가지표에 따라 결과가 달랐다. 시험은 2% 모이스처라이저로, 10% N 세럼의 효과·우위·따가움·수분감에 적용하지 않았다."
+        },
+        {
+          "url": "https://doi.org/10.1046/j.1365-2133.2002.04834.x",
+          "scope": "나이아신아마이드 함유 보습 제형과 기제의 얼굴 좌우 비교를 포함해 색소침착과 피부 밝기를 평가했다.",
+          "limit": "공개 시험 농도와 제형이 현행 국내 10% N 제품과 다르다. 피지·여드름·보습 지표로 대체하지 않았다."
+        }
+      ],
+      "caution": "국내 현행 적용 시 고함량 제품에서 자극 경험과 기존 자극·병용 필터를 확인한다. 신규 가산이나 조합 완화를 하지 않았다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "코스드바하 글로벌 공식몰",
+          "쿠팡 국내 상품 6702930684"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "30ml 제품 정보만 확인했다. 국내 동일 버전의 원문·협찬·중복·이용 권한을 식별할 표본을 채택하지 않았다."
+      },
+      "reason": "국내 공식 SKU 70을 최초 요청과 재시도에서 확인하지 못했다. 글로벌 공식 전성분은 기존 국내 리스트와 순서가 일치하나 최신 국내 판매 배치를 검증하지 못했다. 검색·추천을 일시 접속 장애로 내리지 않고 상태를 접근불가로 기록한다."
     }
   ]
 }

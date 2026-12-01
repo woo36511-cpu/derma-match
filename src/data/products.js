@@ -426,7 +426,7 @@ export const products = [
     "careProfile": {
       "hydrationSupport": 9,
       "lightweightFit": 2,
-      "soothingSupport": 4,
+      "soothingSupport": 0,
       "congestionSupport": 0,
       "barrierSupport": 8
     },
@@ -440,7 +440,7 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -448,19 +448,18 @@ export const products = [
         },
         {
           "sourceType": "official_domestic_ingredients_and_claims_image",
-          "url": "https://physiogel.co.kr/web/upload/NNEditor/D_product/[%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94]DMT%ED%81%AC%EB%A6%BC%EB%A6%AC%EB%89%B4%EC%96%BC_%EB%82%98%EC%98%81%EC%95%84abm_%EA%B9%80%ED%9D%AC%EC%98%81d_260903_v06.jpg"
+          "url": "https://physiogel.co.kr/web/upload/NNEditor/D_product/%5B%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94%5DDMT%ED%81%AC%EB%A6%BC%EB%A6%AC%EB%89%B4%EC%96%BC_%EB%82%98%EC%98%81%EC%95%84abm_%EA%B9%80%ED%9D%AC%EC%98%81d_260903_v06.jpg"
         }
       ],
-      "note": "국내 공식 150ml DMT 페이셜 크림 처방 13개를 기록합니다. 미국 LG Beauty 처방 15개와 섞지 않습니다."
+      "note": "국내 공식 24번 판매 상세의 크림 본품 150ml와 전성분 13종을 재확인했다. 30ml 증정 세안제와 분리한다. 글리세린·스쿠알란·세라마이드엔피 함량은 미공개다."
     },
     "skinTypes": [
-      "건성",
-      "민감성"
+      "건성"
     ],
-    "description": "건조하고 예민할 때 장벽 보습용으로 무난한 크림",
+    "description": "유분이 적고 당김이 있는 건성 피부의 보습 마무리에 쓰는 크림",
     "image": "https://t2c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/159640203347477-301e72d8-72b6-4e5d-a684-f802a5852491.jpg",
     "link": "https://link.coupang.com/a/gmRlB3BoY0",
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": true,
     "seasons": [
       "autumn",
@@ -468,13 +467,12 @@ export const products = [
     ],
     "price": 21900,
     "volume": "150ml",
-    "shortReason": "건조하고 민감한 피부가 장벽 보습용으로 쓰기 좋은 크림",
+    "shortReason": "공식 상세 기준 생크림 제형의 건성 피부용 보습 크림",
     "caution": [
       "지성 피부에는 무겁게 느껴질 수 있음"
     ],
     "ratingTags": [
-      "장벽보습",
-      "민감성",
+      "보습크림",
       "건성용"
     ],
     "usageType": "cream",
@@ -559,7 +557,7 @@ export const products = [
           "note": "피부 장벽 보습 관련 지표이며 질환 치료 근거로 사용하지 않습니다."
         }
       ],
-      "note": "국내 공식 상세 이미지 시험 요약입니다. 2020년 시험 처방과 2026년 판매 처방의 동일성은 미확인입니다."
+      "note": "현행 국내 공식 상세의 2020년 인체적용시험 요약이다. 보습과 장벽 지표를 서로 구분한다. 현행 판매 배치와의 동일성, 시험 전체 처방, 대조군, 측정 도구는 미확인이다. 시험 수치로 피부별 체감 수분감·민감 피부 적합을 판단하지 않는다."
     },
     "catalogIdentity": {
       "previousName": "피지오겔 데일리 모이스처 크림",
@@ -569,21 +567,24 @@ export const products = [
       "note": "국내 공식 150ml DMT 페이셜 크림 처방 13개를 기록합니다. 미국 LG Beauty 처방 15개와 섞지 않습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
+      "reviewedAt": "2026-12-01",
       "status": "reviewed",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
-        "concentration_disclosure",
         "brand_reported_human_evidence",
+        "human_evidence_applicability",
         "internal_care_profile",
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "국내 공식 고시와 생크림 제형, 완제품 피부 보습량 시험 요약을 근거로 당김이 있는 건성 피부용 보습 후보로 유지한다. 기존 3단계는 건성용 내부 분류다. 검증된 체감 수분감 단계와 비교 임상 점수는 미확인이다.",
       "remainingGaps": [
-        "purchase_link",
+        "same_formula_human_study_match",
+        "perceived_hydration_band",
+        "same_formula_sensitive_skin_tolerability",
+        "same_version_review_sample",
         "price"
       ]
     },
