@@ -5944,6 +5944,164 @@
       "reason": "기존 추천 ID 106과 원본 lookup 1332를 대조했다. 국내 30mL 표시 처방과 공개 보습 자료는 기록했다. 보습의 피부 상태별 적합도, 시험 로트, 체감 수분 및 안전 근거가 충분해질 때까지 전체 재검수 통과와 추천 범위 확대를 보류한다. 단종·리뉴얼 근거 없음."
     },
     {
+      "id": "lookup:drg:9639",
+      "name": "닥터지 레드 블레미쉬 수딩 업 선",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "9639 / GS SHOP 1105547536 / 신세계몰 1000729690003",
+        "volume": "50ml",
+        "formulaSha256": "771cb58ab74b9e9723df16f68f7b9dc5cd526bbc1e7339b429e212a2fe041cd2",
+        "label": "한국콜마·엘오케이 국내 50mL 단품의 표시 전성분 56개. 이전 공식 9639와 국내 판매처 단품 두 곳의 표시 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9639",
+          "checkedAt": "2026-12-02",
+          "status": "legacy_official_domestic_50ml_index_matching_full_formula"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1105547536",
+          "checkedAt": "2026-12-02",
+          "status": "gs_domestic_50ml_single_full_56_ingredient_order"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6004",
+          "checkedAt": "2026-12-02",
+          "status": "ssg_same_manufacturer_issuer_full_formula_functional_field_conflict"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750481",
+          "checkedAt": "2026-12-02",
+          "status": "brand_supplied_spf50plus_pa4_on_matching_formula_50ml_bundle"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000518079672",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_50ml_spf50plus_pa4_comparison_different_retailer_sku"
+        },
+        {
+          "url": "https://www.ssfshop.com/Dr-G/GRVW26013046415/good",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_reordered_formula_gtin_candidate_only"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=08809838651789",
+          "checkedAt": "2026-12-02",
+          "status": "gtin_candidate_public_results_unavailable"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4612769a2a836e89c31c2769d85541851a642b7e/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "status": "reused_legacy_id_and_domestic_50ml_issuer"
+        }
+      ],
+      "reason": "이전 공식 9639와 GS SHOP·신세계몰 국내 50mL 단품 고시 세 곳의 전체 배열을 공백만 정규화해 비교했다. 구분자로 오인할 수 있는 1,2-헥산다이올을 한 성분으로 세어 인계의 57개를 표시 전성분 56개로 바로잡았다. GS 50mL×2 공급사 표시와 별도 SSG 50mL 판매 자료의 SPF50+ PA++++는 비교 근거다. 확인한 단품 번호의 출고 라벨 원본과 개별 기능성 번호는 미확인이다. 신세계몰의 기능성 해당 없음 표시는 공식 색인·GS의 3중 기능성 표기와 충돌한다. SSF의 상품 코드에서 발견한 GTIN 후보는 GS1 결과를 확인하지 못했고 배열도 달라 적용하지 않았다."
+    },
+    {
+      "id": "lookup:lemieux:122",
+      "name": "르뮤 효능UP 비타-C 래디언스 세럼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "122 / P00000ES000A",
+        "volume": "30ml",
+        "formulaSha256": "eadae63432278b9f4c672b5d9ffd7b45d5b27436af268556fd5e5463b1efa01b",
+        "label": "국내 르뮤 공식 상세의 효능UP 30mL 세럼 전성분 48개. 현재 출고 배치와 동명 판매처 처방은 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=122",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_p00000es000a_30ml_full_48_displayed_ingredients"
+        },
+        {
+          "url": "https://jthefloor.co.kr/product/%EB%A5%B4%EB%AE%A4-%EB%B9%84%ED%83%80c-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/7862/",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_30ml_different_ingredient_disclosure_excluded"
+        },
+        {
+          "url": "https://stores.auction.co.kr/lemieuxkorea",
+          "checkedAt": "2026-12-02",
+          "status": "official_distributor_identity_reference"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4612769a2a836e89c31c2769d85541851a642b7e/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "status": "reused_domestic_sku_and_version_conflict"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/fdd6e3a184e4a06810df5b65bb7cada583edfaf4/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T00:44:22+09:00",
+          "status": "reused_official_30ml_identity_previous_out_of_stock"
+        }
+      ],
+      "reason": "시장·사진 인계에서 식별한 공식 효능UP 30mL 상세에서 전체 전성분 48개를 다시 읽었다. 책임판매 유통 경로는 공식 입점점의 ㈜에스제이씨 표기와 대조했다. 동명 30mL의 제이더플로어 고시에는 공식몰 표시의 마그네슘아스코빌포스페이트가 빠지고 향료가 있어 처방을 합치지 않았다. 공식몰 이전 품절 인계 이후 동일 처방의 현재 출고 라벨·개별 바코드 및 미백 기능성 심사·보고 번호는 미확인이다."
+    },
+    {
+      "id": "oy-A000000263428",
+      "name": "라곰 셀럽 마이크로 폼 클렌저",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "올리브영 A000000263428 2입 / A000000145581 단품",
+        "volume": "120ml",
+        "formulaSha256": null,
+        "label": "올리브영 120mL 기획과 단품 확인. 이름과 용량이 같은 국내 판매 고시의 전성분 차이로 정확한 처방 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263428",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_pack_two_120ml_units_formula_unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000145581",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_domestic_120ml_single_ingredient_label_unconfirmed"
+        },
+        {
+          "url": "https://lagom.kr/product/detail.html?cate_no=51&display_group=0&product_no=9",
+          "checkedAt": "2026-12-02",
+          "status": "official_micro_foam_150ml_different_size_excluded"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000533930086",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_set_120ml_micro_foam_disclosure_not_matched_to_oliveyoung"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/92219037?itemId=24126320255&vendorItemId=94490984619",
+          "checkedAt": "2026-12-02",
+          "status": "observed_coupang_120ml_single_option_disclosure_conflict_unverified"
+        }
+      ],
+      "reason": "candidateId oy-A000000263428, sourceKey oliveyoung:A000000263428. 올리브영 단품 비교는 oliveyoung:A000000145581이다. SSG의 120mL 구성품 고시는 정제수·글리세린·팔미틱애씨드 순이며, 쿠팡 120mL 단품 옵션은 정제수·스테아릭애씨드·글리세린 순으로 표시돼 서로 일치하지 않는다. 쿠팡 옵션은 출처 관찰에만 쓰고 국내 공식 유통이나 올리브영 처방 일치 근거로 채택하지 않았다. 라곰 공식 150mL의 성분을 120mL로 승계하지 않았다. 국내 120mL 단품 뒷면 전체 라벨과 GTIN, 기획 구성의 버전 확인이 필요하다."
+    },
+    {
       "id": "lookup:drg:9637",
       "name": "닥터지 그린 마일드 업 선 플러스",
       "checkedAt": "2026-12-02",
