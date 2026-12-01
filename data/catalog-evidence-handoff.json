@@ -913,6 +913,219 @@
         "handoff": "정적 듀이트리 연결은 전체 목록 하나를 사용한다. 추가 목록 형식 자체는 현행 Cafe24 경로 규칙을 충족하지만 기존 정적 브랜드 키는 후보 로더에서 건너뛰므로 등록 작업이 현재 연결에 추가 목록 적용을 검토할 수 있도록 공개 경로·접근 상태를 인계한다."
       },
       "limitations": "공식 공개 목록 2개 URL의 상세 확인 표본으로 검색 누락을 검증했다. 카탈로그의 모든 상품·용량과 운영 검색 건별 대응은 미확인이다."
+    },
+    {
+      "lookupId": "lookup:drg:9639",
+      "domesticSku": "9639",
+      "name": "닥터지 레드 블레미쉬 수딩 업 선",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T16:20:58.573Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9639",
+          "kind": "legacy_domestic_official_product_search_index"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750481",
+          "kind": "official_domestic_retailer_bundle_disclosure"
+        },
+        {
+          "url": "https://emart.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6001",
+          "kind": "official_domestic_retailer_single_product_disclosure"
+        },
+        {
+          "url": "https://zigzag.kr/catalog/products/168275282",
+          "kind": "domestic_retailer_disclosure_crosscheck"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_formula_review_run"
+        }
+      ],
+      "findings": {
+        "brand": "닥터지",
+        "market": "KR",
+        "category": "sunscreen",
+        "hydrationFit": "당김이 있는 성인 피부에서 아침 자외선 차단 단계의 보습감 후보. 유분도별 수분감 적합 단계 미확인.",
+        "actives": "씻어내지 않는 선크림. 공식 판매처 상세에 SPF 50+ PA++++와 에칠헥실트리아존 등 자외선 차단 성분을 표시한다. 프로판다이올·판테놀은 보습 조성 단서다. 나이아신아마이드는 별도 5% 보습제 및 2% 병용 처방의 안면 색소 인체자료(PMID 12100180)가 있으나 이 선크림의 농도·완제품 색소 또는 보습 효과는 미확인.",
+        "objectiveHydration": "현행 SKU의 독립적인 완제품 보습 지표와 생산 배치 연결 근거 미확인.",
+        "perceivedHydrationAndFinish": "동일 버전과 사용 허용이 확인된 후기 0건 채택. 체감 수분감·유분감·마무리감 미확인.",
+        "issuer": "엘오케이(유)",
+        "manufacturer": "한국콜마(주)",
+        "identityMatch": "c309ca5 및 운영 공개 검색 자료의 구 공식 ID 9639는 50mL 선크림이다. 구 공식 인덱스의 법정 표시와 이마트 50mL(1000729690003) 및 GS 50mL×2(1103750481)의 표시 전성분을 공백만 제거해 비교하여 57개 명칭과 순서 일치를 확인했다. 별도 지그재그 50mL 상품의 고시는 동일 57개 성분의 배열이 다르며 책임판매업자를 별도로 특정할 수 없어 보조 대조만 한다.",
+        "saleStatus": "GS는 닥터지 인증 공식 판매처로서 50mL×2 기획 판매 중을 표시한다. 이마트 50mL 단품 공개 상세와 법정 고시 확인. 단품 주문 가능 또는 현행 바코드 미확인. 구 URL 실시간 502.",
+        "singleProductDisclosure": {
+          "retailerSku": "1000729690003",
+          "sourceType": "official_domestic_retailer_disclosure",
+          "url": "https://emart.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6001",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "volume": "50mL",
+          "issuer": "엘오케이(유)"
+        },
+        "comparedBundle": {
+          "retailerSku": "1103750481",
+          "purchaseDetailUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103750481",
+          "volume": "50mL×2",
+          "issuer": "엘오케이(유)",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "scope": "단품 구매 링크나 사진으로 전용하지 않는다."
+        },
+        "handoff": "기존 9639와 현행 단품 제조사 바코드·배치 대응 및 배열 차이의 공식 설명을 검수한다. 기존 ID 보존."
+      },
+      "limitations": "공개 성분 순서 일치와 GS 책임판매업자 표시 변경 안내는 구 SKU의 처방 버전·생산 배치 또는 현재 단품 판매를 확정하기에 부족하다. 제조사·책임판매업자 국내 개별 단종 명시 미확인."
+    },
+    {
+      "lookupId": "lookup:lemieux:122",
+      "domesticSku": "P00000ES000A",
+      "name": "르뮤 효능UP 비타-C 래디언스 세럼",
+      "volume": "30mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T16:20:58.573Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://lemieuxskincare.co.kr/product/%ED%9A%A8%EB%8A%A5up-%EB%B9%84%ED%83%80-c-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC/122/",
+          "kind": "official_domestic_product_disclosure"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=122",
+          "kind": "official_domestic_product_disclosure_crosscheck"
+        },
+        {
+          "url": "https://jthefloor.co.kr/product/%EB%A5%B4%EB%AE%A4-%EB%B9%84%ED%83%80c-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/7862/",
+          "kind": "domestic_retailer_disclosure_version_conflict"
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=E258429590",
+          "kind": "official_distributor_marketplace_listing"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8543691/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_formula_review_run"
+        }
+      ],
+      "findings": {
+        "brand": "르뮤",
+        "market": "KR",
+        "category": "serum",
+        "hydrationFit": "수분 당김 관리가 필요한 성인에서 세안 후 보습을 보조하는 세럼 후보. 주요 유분 유형별 수분감 단계와 마무리는 미확인.",
+        "actives": "바르고 남기는 30mL 세럼. 국내 공식몰 상세에는 하이알루로닉애씨드·판테놀(보습 조성 단서), 마그네슘아스코빌포스페이트·나이아신아마이드(색소 외관 근거 검토)가 표시된다. 공식 농도 미공개. 10% 마그네슘아스코빌포스페이트 크림의 인체자료(PMID 8543691)는 이 제품의 제형·농도·효과를 확정하지 않는다.",
+        "objectiveHydration": "해당 제품과 처방 배치의 정량 보습 인체자료 미확인.",
+        "perceivedHydrationAndFinish": "허용 및 버전 일치 후기 0건 채택. 사용감 점수 미확인.",
+        "identityMatch": "c309ca5의 122 상세와 사진 인계(2026-12-02 00:44 KST)의 공식 상품 코드 P00000ES000A·30mL·효능UP 세럼이 일치한다. 현행 두 공식 상세 HTML의 본문 전성분 48개를 같은 순서로 확인했다. 공백 제거 SHA-256 aa6f5d41d3e005f2718aa5b227c678fc8543aeee27208ef211babf43f6e961c0.",
+        "disclosure": {
+          "url": "https://lemieuxskincare.co.kr/product/%ED%9A%A8%EB%8A%A5up-%EB%B9%84%ED%83%80-c-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC/122/",
+          "sourceType": "official_domestic_brand_page",
+          "productNo": "122",
+          "domesticSku": "P00000ES000A",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "evidence": "공식 스토어 본문 전성분 텍스트와 옵션 코드."
+        },
+        "versionSignal": "동일 제형·용량으로 표기된 제이더플로어 고시는 제조업자 USA BIELLE INC.와 책임판매업자 ㈜에스제이씨를 표시하나 효능UP 표기가 없고 공식몰의 마그네슘아스코빌포스페이트가 고시에 빠져 있다. 대조 고시에는 향료가 표시된다. 양쪽 국내 개별 바코드나 리뉴얼 문서가 없어 처방 일치·리뉴얼 단정은 보류한다.",
+        "saleStatus": "공식몰 구조화 데이터 OutOfStock을 재확인했다. 주식회사 에스제이씨 명의 옥션 공식몰 상세 E258429590도 현 구매 불가 안내가 있고 동일 상품코드 확인 전 대체 구매 링크로 쓰지 않는다.",
+        "evidenceReuse": {
+          "branch": "dearsince/evidence-product-media",
+          "checkedAt": "2026-12-02T00:44:22+09:00",
+          "scope": "공식 상품코드·용량·사진 후보 제한을 재사용했다. 공식몰 대표 사진은 프로모션 포함 가능성이 있고 현재 단품 사진·대체 구매처는 미확정."
+        },
+        "handoff": "공식몰 표기와 판매처 고시의 정확한 SKU·책임판매업자·버전 연결부터 전성분 및 추천 재검수."
+      },
+      "limitations": "공식몰 상품번호로 국내 표시 출처를 확보했다. ㈜에스제이씨는 공식몰 운영 업체 및 대조 판매처 고시 책임판매업자로 확인된다. 대조 고시 자체에 P00000ES000A가 없어 버전 연결 및 해당 공식몰 ID의 법정 책임판매업자·배치 확정은 검수 대기다. 공식 국내 단종 명시 미확인."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "르뮤 국내 공식몰 토너·보습 카테고리 수집 누락",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T16:20:58.573Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://lemieuxskincare.co.kr/product/list.html?cate_no=201",
+          "kind": "official_catalog_listing"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/list.html?cate_no=88",
+          "kind": "official_catalog_listing"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/list.html?cate_no=89",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/list.html?cate_no=91",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/list.html?cate_no=92",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/list.html?cate_no=95",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/sitemap.xml",
+          "kind": "official_sitemap"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=54",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=563",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_collection_run"
+        }
+      ],
+      "findings": {
+        "brand": "르뮤",
+        "market": "KR",
+        "officialPath": "https://lemieuxskincare.co.kr/product/list.html?cate_no=91",
+        "relatedOfficialPath": "https://lemieuxskincare.co.kr/product/list.html?cate_no=95",
+        "discoveryPath": "공식 상단 제품별 메뉴에서 클렌징 89, 토너/미스트 91, 세럼 92, 모이스처라이저 95를 확인했다. 전체 201 및 제품별 88과 분류 목록의 항목 구성이 다르다.",
+        "access": "HTTPS 200. 공개 robots의 일반 규칙은 이 목록을 차단하지 않는다. sitemap.xml은 140개 URL의 urlset이며 하위 사이트맵 인덱스가 아니다. 확인한 목록 HTML의 다음 페이지 링크는 미발견. 기초 선크림 전용 목록과 해당 단품은 확인 범위에서 미확인.",
+        "coverage": "run 46673994872 르뮤 coverage는 emptyPages에 91·95, 확인 7페이지·유효 5페이지·수집 3개, 나머지 unavailablePaths·blockedPaths·unsupportedPaths·deferredPaths는 빈 값이었다. 현재 91에 6개, 95에 5개 고유 본문 상품 링크가 공개된다. c309ca5의 후보에는 두 경로가 이미 들어 있고 공식 카페24 목록 규칙이 두 경로를 지원한다.",
+        "missingExamples": [
+          {
+            "name": "에센스 토너",
+            "productNo": "54",
+            "volume": "180mL",
+            "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=54",
+            "catalogUrl": "https://lemieuxskincare.co.kr/product/list.html?cate_no=91",
+            "scopeEvidence": "공식 토너/미스트 목록 및 공식 피부용 토너 상세."
+          },
+          {
+            "name": "얼티밋 매트릭실 크림",
+            "productNo": "563",
+            "volume": "52mL",
+            "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=563",
+            "catalogUrl": "https://lemieuxskincare.co.kr/product/list.html?cate_no=95",
+            "scopeEvidence": "공식 모이스처라이저 목록의 일반·건성·복합성·민감성 피부용 크림. 옛 상품명 얼티밋 펩타이드 크림 신호가 있어 구표기와 동일 처방은 추가 검수."
+          }
+        ],
+        "catalogMatch": "두 국내 상품의 공식 상세에서 InStock 표시를 확인했다. 최신 보고서·main 검색 자료·운영 공개 검색 자료에서 두 상품 번호와 공식명 미확인.",
+        "handoff": "이미 구성된 공식 목록 91·95의 현재 접근과 목록 파싱·게시 누락을 다음 수집 검토에 넘긴다."
+      },
+      "limitations": "공개 카테고리 및 단품 2개를 표본으로 대조했다. 얼굴용 기초 5종·전체 용량의 전수 대응은 미확인."
     }
   ]
 }
