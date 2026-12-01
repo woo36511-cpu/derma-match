@@ -309,6 +309,86 @@
         "versionMatch": "후보와 동일한 올리브영 단품 상품번호, 상세 제목의 120mL, 구매 버튼, 이미지 경로와 단일 용기 전면을 확인함."
       },
       "limitations": "공식몰 옵션 번호와 올리브영의 교차 바코드·처방 버전은 미확인이다. 각 페이지의 사진/구매 근거는 해당 판매 SKU 범위에서만 사용."
+    },
+    {
+      "lookupId": "lookup:bioderma:1332",
+      "domesticSku": "1332",
+      "name": "바이오더마 센시비오 디펜시브 세럼",
+      "volume": "30mL",
+      "checkedAt": "2026-12-02T02:41:00+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "kind": "official_domestic_single_product_offer"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/extra/big/202604/684f046d17f5f0c58b8cb47aefac10c7.png",
+          "kind": "official_gallery_single_product_front_image"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://naosmall.kr/web/product/extra/big/202604/684f046d17f5f0c58b8cb47aefac10c7.png",
+        "purchaseUrl": "https://naosmall.kr/product/detail.html?product_no=1332",
+        "purchaseType": "official",
+        "versionMatch": "최신 카탈로그의 국내 나오스몰 상품번호 1332, 상세 제품명과 30mL 일치. 상세의 바로 구매 버튼과 InStock 표기, 같은 상세 갤러리의 단일 본품 앞면 및 HTTP 200 image/png와 정상 디코딩 확인. 프로모션 목록 사진은 증정품을 함께 표시해 단품 대표로 쓰지 않음.",
+        "reusedIdentityEvidence": "국내 상품번호 1332·30mL·추천 ID 106 및 표시 처방 해시는 12월 2일 판매 상태 인계에서 대조. 이 실행에서 전성분 재검증은 하지 않음."
+      },
+      "limitations": "공식몰의 본품 판매 상세에 소용량 증정품이 함께 표시될 수 있음. 별도 리테일러 상품번호와 처방 버전은 여기에서 연결하지 않음.",
+      "recommendationId": 106,
+      "formulaVersion": "967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a"
+    },
+    {
+      "lookupId": "lookup:bioderma:1361",
+      "domesticSku": "1361",
+      "name": "바이오더마 세비엄 로션",
+      "volume": "200mL",
+      "checkedAt": "2026-12-02T02:41:00+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1361",
+          "kind": "official_domestic_single_product_offer"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/extra/big/202604/d408142b709157b846bacb128a129ceb.png",
+          "kind": "official_gallery_single_product_front_image"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://naosmall.kr/web/product/extra/big/202604/d408142b709157b846bacb128a129ceb.png",
+        "purchaseUrl": "https://naosmall.kr/product/detail.html?product_no=1361",
+        "purchaseType": "official",
+        "versionMatch": "최신 카탈로그의 국내 나오스몰 상품번호 1361, 상세 제품명과 200mL 일치. 상세의 바로 구매 버튼과 InStock 표기, 같은 상세 갤러리의 단일 본품 앞면 및 HTTP 200 image/png와 정상 디코딩 확인. 프로모션 목록 사진은 증정품을 함께 표시해 단품 대표로 쓰지 않음."
+      },
+      "limitations": "공식몰의 본품 판매 상세에 소용량 증정품이 함께 표시될 수 있음. 별도 리테일러 상품번호와 처방 버전은 여기에서 연결하지 않음."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000251196",
+      "sourceKey": "oliveyoung:A000000251196",
+      "domesticSku": "A000000251196",
+      "name": "바이오더마 세비엄 로션",
+      "volume": "200mL",
+      "checkedAt": "2026-12-02T02:41:00+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000251196",
+          "kind": "domestic_retailer_single_product"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025119601ko.jpg?l=ko",
+          "kind": "retailer_single_product_front_image"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025119601ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000251196",
+        "purchaseType": "retailer",
+        "versionMatch": "후보 sourceKey, 공개 판매 상세의 상품번호·제목·200mL, 구매 버튼 및 이미지 파일명의 상품번호와 단품 전면 일치."
+      },
+      "limitations": "(2604) 표기의 배치·버전과 나오스몰 1361의 바코드 및 처방 매핑은 미확인."
     }
   ],
   "nextTargets": [
@@ -327,6 +407,10 @@
     {
       "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
       "reason": "국내 SKU만 확인 시 처리. 미국 공식 판매와 국내 정식수입 SKU 구분."
+    },
+    {
+      "lookupId": "lookup:drg:9637",
+      "reason": "기존 검수 원장과 GS SHOP에 같은 명칭·용량 및 이미지 응답은 확인되지만 국내 현행 라벨과 실제 구매 가능 옵션 상태, 이전 공식 SKU 연결이 필요."
     }
   ]
 }
