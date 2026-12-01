@@ -3228,6 +3228,512 @@
         }
       },
       "limitations": "+6.7%는 브랜드가 공개한 단회 세안 보습량이다. 2024년 시료·대조군·측정 원자료와 현행 국내 처방 연결 부족으로 지속 보습, 여드름 개선, 민감 피부 적합도와 점수 승인은 보류한다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1422",
+      "domesticSku": "1422",
+      "name": "바이오더마 시카비오 크림+",
+      "volume": "40ml",
+      "formulaVersion": "dbf8353ad8a5475ab6eff8c2f94ccea26a50c46e6fec99ab5175cb5d62839f0b",
+      "checkedAt": "2026-12-01T20:31:33.329Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1422",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/13519db64ccb918a390eb551468d8618dcd0b4b3/data/catalog-evidence-handoff.json",
+          "kind": "matched_market_identity_and_label"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b56c336cadd84fefc650a5d10681738163a206f5/data/catalog-evidence-handoff.json",
+          "kind": "matched_media_identity_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_and_formula_review"
+        },
+        {
+          "url": "https://doi.org/10.1684/ejd.2025.4979",
+          "kind": "peer_reviewed_finished_product_different_disclosed_formula_doi"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_214_214266-oy0yqleqkl-75.pdf",
+          "kind": "manufacturer_public_copy_of_peer_reviewed_full_text"
+        },
+        {
+          "url": "https://www.bioderma.fr/p/cicabio-creme",
+          "kind": "manufacturer_current_40ml_label_face_use"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_124_124218-l2gijq0h7p.pdf#page=4",
+          "kind": "manufacturer_public_study_summary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Cicabio",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_korean_registry_access_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/2f00ba7e989be8badb2d5ee8559e0e2bd423940f/data/catalog-evidence-handoff.json",
+          "kind": "matching_experience_access_status_only"
+        }
+      ],
+      "findings": {
+        "domesticIdentity": {
+          "issuer": "나오스코리아 (유)",
+          "manufacturer": "NAOS",
+          "market": "KR",
+          "nameVolumeMatch": "나오스 제조·나오스코리아(유) 책임판매, 공식 상품번호 1422=40mL 및 1435=100mL. 서로 다른 판매 단품의 국내 고시 전성분 28개 표기와 배열이 일치. 두 조회 ID가 운영 공개 자료에 있음.",
+          "listedIngredientCount": 28,
+          "formulaHashMethod": "SHA-256(UTF-8 JSON.stringify(ordered ingredient array))",
+          "marketCheckedAt": "2026-12-01T20:26:33Z",
+          "mediaCheckedAt": "2026-12-02T04:43:00+09:00",
+          "verifiedFormulaCheckedAt": "2026-11-30T00:35:36.895Z",
+          "mediaScope": "동일 SKU·용량 사진 및 판매상세 확인. 시험 배치 확인에는 사용하지 않음."
+        },
+        "catalogComparison": {
+          "recommendationId": 109,
+          "formulaArtifact": "formula_analysis_ready_for_review, formulaChanged=false",
+          "reviewQueueVolume": "40ml",
+          "reviewPR": "열린 #337 대상 외. 병합된 #336은 1422 구매 링크 변경.",
+          "priorTrialHandoff": "동일 lookup ID·용량·표시 처방의 기록 없음.",
+          "independentExperience": {
+            "checkedAt": "2026-12-01T20:33:04.218Z",
+            "status": "unavailable",
+            "scope": "동일 국내 표시 처방의 사용감 인계에서 허용 표본 미확인. 제조사 시험 자가평가와 합산하지 않음."
+          }
+        },
+        "scope": "성인 얼굴에도 바르는 비자외선차단 국소 크림. 국내 40mL 단계는 바른 후 흡수하는 유형이며 상처 부위 사용 자제를 표시한다. 시카비오 크림+ SPF50+와 100mL 별도 SKU는 이 제품의 시험 근거에 합치지 않았다.",
+        "studyFormulaMatch": {
+          "status": "mismatch",
+          "evidence": "Eur J Dermatol 35(6) 508–518, 표 1의 시험품에 에틸헥실팔미테이트 및 별도 'Triglyceride' 항목이 있다. 현행 국내 1422 고시와 프랑스 공식 40mL 배열은 28개가 같고 에틸헥실팔미테이트 표기가 없다. 국내 출고품에 시험 시료의 공개 결과를 이전하지 않는다.",
+          "lot": null,
+          "concentration": null
+        },
+        "finishedProductTrials": [
+          {
+            "type": "peer_reviewed_result_different_formula",
+            "id": "10.1684/ejd.2025.4979",
+            "subjects": "백인 여성 10명",
+            "site": "무작위 선정 전완",
+            "comparator": "대응 무처치 부위",
+            "duration": "8시간",
+            "use": "단회 1µL/cm², 첫 1시간 측정 전 종이로 표면을 닦음",
+            "endpoint": "각질층 수분(Corneometer CM825)",
+            "result": "1시간 시점 기저 대비 약 1.7배, 8시간 +33%, 둘 다 p<0.001. 무처치 부위 변화 없음.",
+            "limitation": "작은 전완 시험이며 일상 얼굴 도포·민감 피부·국내 처방의 효과는 미확인."
+          },
+          {
+            "type": "peer_reviewed_result_different_formula",
+            "id": "10.1684/ejd.2025.4979",
+            "ethicsId": "23.0151-38 2023/016",
+            "subjects": "19–55세 24명",
+            "site": "기계적으로 유도한 전완 미란",
+            "comparator": "무작위 배정 대상자 내 무처치, 평가자 눈가림",
+            "duration": "14일",
+            "use": "연구진 통제하의 반복 도포",
+            "endpoint": "TEWL·홍반·주관적 증상",
+            "result": "무처치 대비 TEWL D4 −13%(p=0.016), D7 −28%(p=0.014). 홍반 D3 +19.2%(p=0.037), D7 −21%(p=0.023).",
+            "limitation": "실험적 미란 연구이며 국내 고시의 상처 부위 사용 자제를 우선한다."
+          },
+          {
+            "type": "peer_reviewed_result_different_formula",
+            "id": "10.1684/ejd.2025.4979",
+            "ethicsId": "KB-955/2022",
+            "subjects": "26–45세 백인 여성 22명",
+            "site": "전문가가 시술한 화학 필링 후 반쪽 얼굴",
+            "comparator": "반대쪽 위약 크림, 무작위 이중눈가림",
+            "duration": "14일",
+            "use": "시술 직후 시작해 하루 2회",
+            "endpoint": "염증·손상 점수, 통증·가려움, 열감·pH",
+            "result": "D7 위약 대비 염증 −56%(p=0.037), 손상 −45%(p=0.029). 통증·가려움 차이 미확인. 초기 열감 상대 감소 43%(p<0.01).",
+            "limitation": "특정 시술 환경이며 일상 민감 얼굴이나 자극 예방에 적용하지 않는다."
+          }
+        ],
+        "reporting": "저널 전편 원문 확인. 모든 연구 자금은 NAOS, 저자 이해관계가 공개됐다. 제조사 요약의 20명 소독 후 다양성 및 별도 흉터 점수는 일상 보습·민감 자극 판단에서 분리한다. 국내 SKU의 원시험 보고서·등록번호는 미확인. 별도 10명 전완의 도포 15분 잔류막 관찰에서 TEWL 20.9% 감소가 있었으며, 장기 장벽 회복과 분리한다.",
+        "activeContext": [
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+            "doi": "10.1046/j.1467-2494.2001.00060.x",
+            "subjects": "건강한 17명",
+            "site": null,
+            "design": "20% 글리세린 함유 leave-on 크림과 같은 기제 위약의 양측 이중눈가림 비교, 10일",
+            "results": "각질층 수분 증가. TEWL 변화와 SLS 유발 자극 민감성 감소는 입증되지 않음.",
+            "limitation": "국내 제품의 함량과 기제가 확인되지 않아 성분의 보습 역할에만 참고한다."
+          }
+        ],
+        "hydration": {
+          "objective": "시험품 전완의 수분·TEWL 측정이 있으나 현행 국내 처방에 적용 보류.",
+          "subjective": "열감·가려움 등 시험 문항과 평소 체감 보습감 및 마무리감은 별개. 동일 처방의 후자 자료 미확인."
+        },
+        "registry": {
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=Cicabio",
+            "query": "Cicabio",
+            "result": "제품명 및 논문 제목 검색 0건, 동일 시험 등록번호 미확인. 논문의 기관윤리 번호는 시험 등록번호와 구분.",
+            "sponsorSearch": "NAOS Bioderma 검색 0건.",
+            "protocolNumberSearch": "논문의 23.0151-38 및 KB-955/2022 검색 각각 0건. 기관윤리 심의 번호다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "query": "제품명·NAOS·나오스 관련 공개 색인",
+            "status": "공식 조회 HTTP 503, 1회 재시도 뒤 미확인",
+            "result": null
+          }
+        }
+      },
+      "limitations": "현행 국내 40mL 표시와 연구 시료의 성분 차이가 확인됐다. 국내 배치·처방 버전을 명시한 전완 또는 정상 성인 얼굴 보습·TEWL 시험과 민감 피부 자극 시험이 필요하다. 논문의 상처·시술 조건을 국내 일상 사용에 적용하지 않는다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1391",
+      "domesticSku": "1391",
+      "name": "바이오더마 아토덤 울트라 크림",
+      "volume": "200ml",
+      "formulaVersion": "e0fdfe52ebe83aceb5f8ac5d8a3d2506f69fb4e1ed51962b7d21a66729f5168e",
+      "checkedAt": "2026-12-01T20:31:33.329Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/13519db64ccb918a390eb551468d8618dcd0b4b3/data/catalog-evidence-handoff.json",
+          "kind": "matched_market_identity_and_label"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b56c336cadd84fefc650a5d10681738163a206f5/data/catalog-evidence-handoff.json",
+          "kind": "matched_media_identity_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_and_formula_review"
+        },
+        {
+          "url": "https://naospro.fr/produits-naos/bioderma/atoderm/creme-ultra",
+          "kind": "manufacturer_detailed_clinical_results_summary"
+        },
+        {
+          "url": "https://www.bioderma.com.ph/our-products/atoderm/creme-ultra",
+          "kind": "manufacturer_comparable_ingredient_order_and_summary"
+        },
+        {
+          "url": "https://www.bioderma.co.uk/our-products/atoderm/cream-ultra-moisturiser",
+          "kind": "manufacturer_discrepant_regional_summary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15807725/",
+          "kind": "peer_reviewed_ingredient_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Atoderm",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_korean_registry_access_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/2f00ba7e989be8badb2d5ee8559e0e2bd423940f/data/catalog-evidence-handoff.json",
+          "kind": "matching_experience_access_status_only"
+        }
+      ],
+      "findings": {
+        "domesticIdentity": {
+          "issuer": "나오스코리아 (유)",
+          "manufacturer": "NAOS",
+          "market": "KR",
+          "nameVolumeMatch": "공식 1391의 200mL, 책임판매업자, 24개 표시 순서가 최신 main·공식 수집 검수의 동일 SKU와 일치.",
+          "listedIngredientCount": 24,
+          "formulaHashMethod": "SHA-256(UTF-8 JSON.stringify(ordered ingredient array))",
+          "marketCheckedAt": "2026-12-01T19:25:44.995Z",
+          "mediaCheckedAt": "2026-12-02T03:35:23+09:00",
+          "verifiedFormulaCheckedAt": "2026-11-30T00:35:36.895Z",
+          "mediaScope": "동일 SKU·용량 사진 및 판매상세 확인. 시험 배치 확인에는 사용하지 않음."
+        },
+        "catalogComparison": {
+          "recommendationId": 107,
+          "formulaArtifact": "formula_analysis_ready_for_review, formulaChanged=false",
+          "reviewQueueVolume": "200ml",
+          "reviewPR": "열린 #337 대상 외. 병합된 #336은 1422 구매 링크 변경.",
+          "priorTrialHandoff": "동일 lookup ID·용량·표시 처방의 기록 없음.",
+          "independentExperience": {
+            "checkedAt": "2026-12-01T20:33:04.218Z",
+            "status": "unavailable",
+            "scope": "동일 국내 표시 처방의 사용감 인계에서 허용 표본 미확인. 제조사 시험 자가평가와 합산하지 않음."
+          }
+        },
+        "scope": "국내 고시의 건성·극건성용 성인 얼굴 및 몸 보습 겸용 leave-on 크림. 무향 국내 표시 기준. 500mL는 별도 SKU로 유지.",
+        "studyFormulaMatch": {
+          "status": "label_match_trial_batch_unverified",
+          "evidence": "국내 1391의 공개 배열 24개는 제조사 해외 공식 BI 475 배열과 번역명 기준 일치한다. 제조사 2020 시험의 제조 배치·시험품 INCI 및 200mL 규격 연결은 미공개.",
+          "lot": null,
+          "concentration": null
+        },
+        "finishedProductTrials": [
+          {
+            "type": "manufacturer_reported_quantitative_result",
+            "reportNumber": null,
+            "period": "2020, 포르투갈",
+            "subjects": "건조한 전완의 23–55세 10명",
+            "site": "전완 안쪽",
+            "comparator": "기저 대비, 별도 대조군과 세부 설계 미공개",
+            "duration": "24시간",
+            "use": "단회 도포",
+            "endpoint": "각질층 수분(Corneometry)",
+            "result": "프랑스 NAOS Pro +80% 2시간·+30% 24시간(p=0.005). 필리핀 공식 +27.7% 24시간, 영국 별도 페이지 +20%로 표기돼 정확한 값을 통합하지 않음."
+          },
+          {
+            "type": "manufacturer_reported_quantitative_result",
+            "reportNumber": null,
+            "period": "2020, 폴란드",
+            "subjects": "건조한 전완의 44–69세 21명",
+            "site": "전완 안쪽",
+            "comparator": "무처치 대응 부위",
+            "duration": "28일",
+            "use": "하루 2회 leave-on",
+            "endpoint": "TEWL",
+            "result": "무처치 대비 −23%, p<0.001(제조사 표기)."
+          },
+          {
+            "type": "manufacturer_reported_tolerability_and_sensory",
+            "reportNumber": null,
+            "period": "2020, 프랑스",
+            "subjects": "건조~매우 건조한 23–59세 20명",
+            "site": "얼굴 및 몸",
+            "comparator": null,
+            "duration": "7일",
+            "use": "반복 도포, 용량·빈도 미공개",
+            "endpoint": "의료 감독하 피부 반응·불편감 및 체감",
+            "result": "제조사 요약은 제품에 기인한 피부 반응이나 불편감이 없었다고 보고한다. 80% 초과가 좋은 촉감과 유분막 잔여가 없었다고 응답. 민감 피부 선별 및 얼굴만의 결과는 미공개."
+          },
+          {
+            "type": "manufacturer_reported_subjective_result",
+            "reportNumber": null,
+            "period": "2020, 불가리아",
+            "subjects": "보통~매우 건조한 19–58세 28명",
+            "site": "얼굴 및 몸",
+            "comparator": "기저 비교 요약, 대조군 미공개",
+            "duration": "21일",
+            "use": "하루 2회",
+            "endpoint": "가려움 체감 점수",
+            "result": "제조사 요약은 3주 뒤 평균 −93%를 표시. 전완 수분 계측과 구분."
+          }
+        ],
+        "activeContext": [
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+            "doi": "10.1046/j.1467-2494.2001.00060.x",
+            "subjects": "건강한 17명",
+            "site": null,
+            "design": "20% 글리세린 함유 leave-on 크림과 같은 기제 위약의 양측 이중눈가림 비교, 10일",
+            "results": "각질층 수분 증가. TEWL 변화와 SLS 유발 자극 민감성 감소는 입증되지 않음.",
+            "limitation": "국내 제품의 함량과 기제가 확인되지 않아 성분의 보습 역할에만 참고한다."
+          },
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15807725/",
+            "doi": "10.1111/j.1365-4632.2004.02375.x",
+            "subjects": "아토피성 건조 피부 28명",
+            "site": "양 전완",
+            "design": "2% 나이아신아마이드 크림 대 백색 바셀린, 하루 2회 4주 또는 8주",
+            "results": "시험 크림에서 TEWL 감소와 각질층 수분 개선.",
+            "limitation": "국내 1391의 배합 농도·기제와 일치하지 않으며 성인 얼굴 및 민감 자극 효과로 적용하지 않는다."
+          }
+        ],
+        "hydration": {
+          "objective": "건조 전완 각질층 수분·TEWL 신호가 있다. 발표본의 수치 차이와 시험 배치 연결 보류.",
+          "subjective": "얼굴·몸 합산의 촉감과 가려움 자료가 있다. 체감 수분감·유분 정도별 적합도는 미확인."
+        },
+        "registry": {
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=Atoderm",
+            "query": "Atoderm",
+            "result": "2건 검색됐으나 Onco-Repair(NCT03612011)와 소아용 Atoderm SOS spray(NCT04986384)는 다른 제형. 현 제품 등록번호 미확인.",
+            "sponsorSearch": "NAOS Bioderma 검색 0건."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "query": "제품명·NAOS·나오스 관련 공개 색인",
+            "status": "공식 조회 HTTP 503, 1회 재시도 뒤 미확인",
+            "result": null
+          }
+        }
+      },
+      "limitations": "제조사 공개 요약의 보고서 번호·원자료·현행 국내 200mL 시험 시료 연결이 없다. 얼굴과 몸을 함께 다룬 내약성 요약으로 민감 얼굴 적합성을 확정할 수 없다. 24시간 수분율 표기 차이의 근거 보고서 확인 대기."
+    },
+    {
+      "lookupId": "lookup:bioderma:1475",
+      "domesticSku": "1475",
+      "name": "바이오더마 하이드라비오 히알루+ 세럼",
+      "volume": "30ml",
+      "formulaVersion": "026b9b7d98dd1dba430baa0cab7a4b4570ff2ec29e0c9099af2a6e0293680e60",
+      "checkedAt": "2026-12-01T20:31:33.329Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1475",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/13519db64ccb918a390eb551468d8618dcd0b4b3/data/catalog-evidence-handoff.json",
+          "kind": "matched_market_identity_and_label"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b56c336cadd84fefc650a5d10681738163a206f5/data/catalog-evidence-handoff.json",
+          "kind": "matched_media_identity_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_and_formula_review"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_126_126540-gfo4conrli.pdf#page=4",
+          "kind": "manufacturer_clinical_summary_document_IL_AB_0599"
+        },
+        {
+          "url": "https://www.bioderma.com.au/products/hydrabio/hyalu-serum",
+          "kind": "manufacturer_matching_public_label_BI2067"
+        },
+        {
+          "url": "https://www.bioderma.fr/p/hydrabio-hyalu-serum",
+          "kind": "manufacturer_regional_label_order_difference"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "kind": "peer_reviewed_ingredient_formulation_comparison"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Hydrabio",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_korean_registry_access_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/2f00ba7e989be8badb2d5ee8559e0e2bd423940f/data/catalog-evidence-handoff.json",
+          "kind": "matching_experience_access_status_only"
+        }
+      ],
+      "findings": {
+        "domesticIdentity": {
+          "issuer": "나오스코리아 (유)",
+          "manufacturer": "NAOS",
+          "market": "KR",
+          "nameVolumeMatch": "나오스코리아 1475의 정확한 30mL 명칭·공식 상세·24개 전성분 순서를 최신 main과 수집 검수에 대조. 추천 ID 108 사진은 동일 공식 SKU의 대표 이미지로 확인돼 최신 main의 사진 기록과 연결한다.",
+          "listedIngredientCount": 24,
+          "formulaHashMethod": "SHA-256(UTF-8 JSON.stringify(ordered ingredient array))",
+          "marketCheckedAt": "2026-12-01T19:25:44.995Z",
+          "mediaCheckedAt": "2026-12-02T03:35:23+09:00",
+          "verifiedFormulaCheckedAt": "2026-11-29T05:37:05.116Z",
+          "mediaScope": "동일 SKU·용량 사진 및 판매상세 확인. 시험 배치 확인에는 사용하지 않음."
+        },
+        "catalogComparison": {
+          "recommendationId": 108,
+          "formulaArtifact": "formula_analysis_ready_for_review, formulaChanged=false",
+          "reviewQueueVolume": "30ml",
+          "reviewPR": "열린 #337 대상 외. 병합된 #336은 1422 구매 링크 변경.",
+          "priorTrialHandoff": "동일 lookup ID·용량·표시 처방의 기록 없음.",
+          "independentExperience": {
+            "checkedAt": "2026-12-01T20:33:04.218Z",
+            "status": "unavailable",
+            "scope": "동일 국내 표시 처방의 사용감 인계에서 허용 표본 미확인. 제조사 시험 자가평가와 합산하지 않음."
+          }
+        },
+        "scope": "수분 부족·건성 등 성인 얼굴에 바르고 남기는 30mL 세럼. 국내 표시에 히알루론산 계열 2종, 나이아신아마이드·글리세린·카르노신·향료가 있다. 향료 포함 자체로 자극 발생률을 판단하지 않는다. 1439 및 Hyalu+ 표기가 없는 다른 시장의 Hydrabio Serum은 시험 연결에서 제외.",
+        "studyFormulaMatch": {
+          "status": "one_market_label_match_other_market_order_difference_trial_batch_unverified",
+          "evidence": "호주 공식 BI2067의 24개 표시 순서는 국내 1475와 번역명 기준 일치. 프랑스 공식 표시는 말미 유채스테롤과 사과씨추출물(22·23번째)의 순서가 반대다. 이 표기 차이만으로 리뉴얼을 판정하지 않으며 제조사 시험 시료·농도·당시 배치 연결은 미확인.",
+          "lot": null,
+          "concentration": null
+        },
+        "finishedProductTrials": [
+          {
+            "type": "manufacturer_reported_instrumental_result",
+            "reportNumber": null,
+            "documentCode": "IL-AB(0599) DEC 2023",
+            "subjects": "매우 건조한 23–69세 10명",
+            "site": null,
+            "comparator": "기저 요약, 독립 대조군 미공개",
+            "duration": "24시간 관찰",
+            "use": "단회 도포, 도포량 및 부위 미공개",
+            "endpoint": "Corneometry",
+            "result": "30분 +60% 수분. 24시간 지속 표기가 있으나 24시간 시점의 정확한 수치·개별 변동·TEWL 미공개."
+          },
+          {
+            "type": "manufacturer_reported_clinical_scoring_and_self_assessment",
+            "reportNumber": null,
+            "documentCode": "IL-AB(0599) DEC 2023",
+            "subjects": "31–60세 전 피부 유형 33명",
+            "site": "얼굴 사진, 수분 스코어 측정 세부 부위 미공개",
+            "comparator": "D0 대비, 독립 대조군 미공개",
+            "duration": "28일",
+            "use": "하루 2회",
+            "endpoint": "0–10 임상 수분 스코어 및 피부 볼륨감 자가평가",
+            "result": "공개 문서의 수분 스코어 +37%(D0 대비, Wilcoxon p<0.0001 각주). 별도 자가평가에서 피부가 차오른 느낌 94%로 표시. 기기 측정과 구분."
+          }
+        ],
+        "activeContext": [
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+            "pmid": "22052267",
+            "doi": null,
+            "subjects": "눈가 주름이 있는 30–60세 여성 76명",
+            "site": "눈 주위",
+            "design": "분자량 50·130·300·800·2000kDa의 0.1% 히알루론산 크림, 무작위 배정, 반대 눈가에 기제 대조, 하루 2회 60일",
+            "results": "기제 대비 수분 및 탄성 개선. 일부 저분자 크림에서 주름 깊이 개선.",
+            "limitation": "국내 수상 세럼의 농도·정확한 분자량·기제·도포 부위가 시험과 일치한다는 근거가 없다."
+          }
+        ],
+        "hydration": {
+          "objective": "제조사 소표본 기기 수분 자료와 별도 임상 점수는 구분해 참고한다. 현행 국내 시험 배치·지속 수분과 TEWL은 보류.",
+          "subjective": "제조사 볼륨감 응답은 사용감 점수용 후기와 별개다. 동일 처방의 바른 뒤 체감 수분감·마무리감과 민감 피부 자극은 미확인."
+        },
+        "registry": {
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=Hydrabio",
+            "query": "Hydrabio",
+            "result": "제품명 검색 0건. 제품별 보고서 번호 및 등록 결과 미확인.",
+            "sponsorSearch": "NAOS Bioderma 검색 0건."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "query": "제품명·NAOS·나오스 관련 공개 색인",
+            "status": "공식 조회 HTTP 503, 1회 재시도 뒤 미확인",
+            "result": null
+          }
+        }
+      },
+      "limitations": "동일 이름의 제조사 요약에서 보습 신호를 확보했다. 출고품과 시험 시료의 농도·배치 연결, 독립 대조군, 민감 피부 자극 평가 및 일상 체감 자료는 확인 대기다."
     }
   ]
 }
