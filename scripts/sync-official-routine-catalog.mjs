@@ -361,6 +361,12 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "drhauschka" && ["88", "256", "414", "415", "456", "569", "578", "601"].includes(id)) return null;
   // The Korean KOY catalog separates these pads, mist and promotion listings from the five basic steps.
   if (storeKey === "koy" && ["474", "476", "892", "1304", "1311", "1314", "1315", "1316", "1317"].includes(id)) return null;
+  // Keep ambiguous legacy or promotional items out of these Korean official catalogs.
+  if (storeKey === "efilow" && ["144", "153", "161", "162", "163"].includes(id)) return null;
+  if (storeKey === "lemieux" && ["48", "143", "144", "675", "676", "677", "749", "750"].includes(id)) return null;
+  if (storeKey === "oneoseven" && ["139", "155", "176"].includes(id)) return null;
+  // The expanded Belif list also contains a separate baby line, pads and sticks.
+  if (storeKey === "belif" && (id === "1128" || /해피\s*보|패드|선\s*스틱/u.test(name))) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
   if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
@@ -380,7 +386,18 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     "16": /멀티 비타 하이드라 선스크린/u.test(name) ? "50ml" : undefined,
     "18": /시카 바하 카밍 세럼/u.test(name) ? "30ml" : undefined,
   }[id] : undefined;
-  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume ?? glowpoolDetailVolume;
+  // Exact capacities from the Korean single-unit product disclosures.
+  const handoffDetailVolume = storeKey === "lemieux" ? {
+    "122": /비타.?C.*래디언스\s*세럼/iu.test(name) ? "30ml" : undefined,
+    "409": /펩타이드\s*폼\s*클렌저/u.test(name) ? "180ml" : undefined,
+    "482": /히아10\+\s*하이드라\s*앰플/u.test(name) ? "30ml" : undefined,
+  }[id] : storeKey === "oneoseven" ? {
+    "96": /차가\s*젤리\s*약산성\s*클렌저/u.test(name) ? "120ml" : undefined,
+    "98": /마이크로\s*드리즐\s*하이드로\s*토너/u.test(name) ? "155ml" : undefined,
+  }[id] : undefined;
+  if (handoffDetailVolume && volumes.length && volumes[0] !== handoffDetailVolume) return null;
+  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume ?? glowpoolDetailVolume ?? handoffDetailVolume;
+  if (["lemieux", "oneoseven", "belif"].includes(storeKey) && !volume) return null;
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
