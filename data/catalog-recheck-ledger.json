@@ -6151,6 +6151,129 @@
       "reason": "candidateId oy-A000000249580, sourceKey oliveyoung:A000000249580. 네오팜 공식 제품 상세의 pH4 크림 24개 전성분과 같은 제품명·용량·네오팜 제조 및 책임판매를 표시한 국내 판매처 고시를 대조했다. 공식 배열과 같고 대조 고시는 기능성 해당 없음이다. 사진 인계의 올리브영 80mL 단품 식별을 재사용했다. 해당 판매처 출고품 후면·제조 로트 및 내부 조회 ID 생성은 이 기록으로 확정하지 않는다."
     },
     {
+      "id": "lookup:miguhara:670",
+      "name": "미구하라 울트라 화이트닝 앰플 오리진",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "670",
+        "volume": "35ml",
+        "formulaSha256": "2b060896c9b7b459b84e2de5bd038510eeb119b328ef61d94dc917c54c530c6c",
+        "label": "㈜뉴앤뉴 제조·㈜겟뷰티 책임판매 국내 오리진 35mL. 공식 전성분 50개. 공식 안내상 포장 디자인만 변경.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=670",
+          "checkedAt": "2026-12-02",
+          "status": "국내 제조·책임판매업자·용량·전성분 50개 및 미백 기능성 표시 확인. 식약처 개별 번호는 별도 확인 필요."
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f1f2697dec82e816fab73a739a97fabce29d9b14/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "판매 상태 인계의 공식 SKU와 용량을 재사용하고 공식 고시의 표시 전성분 지문과 대조. 포장 변경 공식 공지 경로 확인."
+        },
+        {
+          "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=265018000021",
+          "checkedAt": "2026-12-02",
+          "status": "동일명·동일 용량과 제조·책임판매업자지만 표시 전성분 순서와 항목이 달라 현행 국내 공식 처방 근거에서 제외."
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "미백 기능성 심사 공개 조회 경로. 동일 국내 품목의 개별 번호 미확인."
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "미백 기능성 보고 공개 조회 경로. 동일 국내 품목의 개별 번호 미확인."
+        }
+      ],
+      "reason": "현재 국내 공식 SKU 670의 오리진 35mL 표시 전성분 50개를 확인했다. 판매 상태 인계의 LF 표시 지문과 일치하며 이 원장은 JSON 배열 지문을 기록한다. 면세 판매 고시의 배열 차이는 기존 국내 버전의 리뉴얼 증거로 사용하지 않는다. 공식 FAQ가 별도 제품이라고 밝힌 40mL SKU 1299에 35mL 전성분을 적용하지 않는다. 이 기록은 전성분 검수이며 추천 자격 판단은 후속 검수에 남긴다."
+    },
+    {
+      "id": "oy-A000000245046",
+      "name": "에스트라 아토베리어365 클렌징폼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": null,
+        "volume": "200ml",
+        "formulaSha256": null,
+        "label": "올리브영 200mL 표기. 제조사 공식 200g 단품과 용량 단위 불일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245046",
+          "checkedAt": "2026-12-02",
+          "status": "발견 원문 200mL 표기 확인. 출고본 뒷면 라벨과 제조사 SKU 연결 미확인."
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1145",
+          "checkedAt": "2026-12-02",
+          "status": "국내 브랜드 공식 단품 200g 표시."
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68369",
+          "checkedAt": "2026-12-02",
+          "status": "원장 ID 55에 등록된 공식 200g 단품의 기존 근거. 200mL 판매 항목에 승계하지 않음."
+        },
+        {
+          "url": "https://www.gs1kr.org/front/service/appl/VBGService.asp",
+          "checkedAt": "2026-12-02",
+          "status": "공개 GTIN 조회 경로 확인. 200mL 판매 항목을 특정하는 출고본 GTIN 미확인."
+        }
+      ],
+      "reason": "candidateId=oy-A000000245046, sourceKey=oliveyoung:A000000245046. 공식 200g 단품은 기존 ID 55로 유지한다. 상품명만 같고 중량·부피 단위가 달라 판매 페이지의 오기인지 확인할 수 없다. 올리브영 출고본 뒷면 라벨이나 책임판매업자·판매처의 동일 GTIN/상품번호 및 정정 고시를 확인한 뒤 전성분을 연결한다."
+    },
+    {
+      "id": "oy-A000000217419",
+      "name": "주미소 포어 퓨리파잉 살리실산 포밍 클렌저",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": null,
+        "volume": "150g",
+        "formulaSha256": null,
+        "label": "국내 올리브영 150g×2 기획의 본품. 공식몰 120g 단품과 구분.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000217419",
+          "checkedAt": "2026-12-02",
+          "status": "150g 더블기획과 여드름 기능성 판매 표시 확인. 출고본 뒷면 라벨 전체는 미확인."
+        },
+        {
+          "url": "https://www.jumiso.co.kr/product/list.html?cate_no=44",
+          "checkedAt": "2026-12-02",
+          "status": "브랜드 공식 120g 단품 및 기획을 확인. 기존 lookup:jumiso:66과 150g 기획을 합치지 않음."
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/7842770103?itemId=27154670799&vendorItemId=95626420631",
+          "checkedAt": "2026-12-02",
+          "status": "150g×2 표기와 전체 성분 고시를 발견. 해당 판매 옵션의 공식 판매 권한과 본품 라벨·출고 처방 연결 미확인."
+        },
+        {
+          "url": "https://www.gs1kr.org/front/service/appl/VBGService.asp",
+          "checkedAt": "2026-12-02",
+          "status": "제3자 관측의 GTIN 8809655951871을 기획/본품과 구분해 확인 시도. GS1 공개 결과를 확보하지 못함."
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "동일 국내 150g의 정확한 심사 품목을 확인하지 못함."
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "동일 국내 150g의 정확한 보고 품목을 확인하지 못함."
+        }
+      ],
+      "reason": "candidateId=oy-A000000217419, sourceKey=oliveyoung:A000000217419. 브랜드 공식 120g과 발견 본품 150g을 분리했다. 쿠팡 고시는 교차 대조 후보이며 제조사·책임판매업자 또는 공식 유통사가 공개한 같은 150g 본품 GTIN과 전성분이 모두 읽히는 뒷면 라벨 또는 고시를 확보한 뒤 재검수한다."
+    },
+    {
       "id": "lookup:bioderma:1332",
       "name": "바이오더마 센시비오 디펜시브 세럼",
       "checkedAt": "2026-12-02",
