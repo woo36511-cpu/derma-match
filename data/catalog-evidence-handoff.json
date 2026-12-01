@@ -25,6 +25,10 @@
         {
           "url": "https://brand.naver.com/robots.txt",
           "kind": "official_access_policy"
+        },
+        {
+          "url": "https://asset.m-gs.kr/prod/1103743433/1/550",
+          "kind": "official_retailer_product_image_candidate"
         }
       ],
       "findings": {
@@ -55,7 +59,34 @@
           "accepted": 0,
           "reason": "동일 버전으로 분리 검증하지 않음"
         },
-        "nextReview": "전성분 대체 출처 검수에서 기존 SKU와 현행 단품의 바코드 또는 제조사 식별을 연결한 뒤 안전·적합도 별도 판단."
+        "nextReview": "전성분 대체 출처 검수에서 기존 SKU와 현행 단품의 바코드 또는 제조사 식별을 연결한 뒤 안전·적합도 별도 판단.",
+        "sameRetailerSkuEvidence": [
+          {
+            "checkedAt": "2026-12-01T15:23:19.563Z",
+            "retailerSku": "1103743433",
+            "legacySku": "9637",
+            "market": "KR",
+            "name": "닥터지 그린 마일드 업 선 플러스",
+            "volume": "50mL",
+            "issuer": "엘오케이(유)",
+            "manufacturer": "한국콜마(주)",
+            "identityMatch": "GS 판매 상세의 상품번호·제품명·용량과 대표 이미지 링크의 상품번호 일치. 이전 국내 SKU 바코드 및 현행 처방 버전의 동일성은 미확인.",
+            "ingredientDisclosure": {
+              "sourceType": "official_domestic_retailer_disclosure",
+              "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433"
+            },
+            "representativeImage": {
+              "url": "https://asset.m-gs.kr/prod/1103743433/1/550",
+              "httpStatus": 200,
+              "mediaType": "image/jpeg",
+              "approval": "출처 후보"
+            },
+            "purchaseDetail": {
+              "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+              "publicSaleStatus": "판매중"
+            }
+          }
+        ]
       },
       "limitations": "이전 공식 상세의 실시간 응답은 503. 네이버 공식 판매 경로는 수집 제한으로 접근하지 않았다. 현행 판매처에는 전체 법정 표시가 있으나 기존 9637과 바코드·처방 버전의 직접 연결은 미확인. 판매처 교체·포장 변경과 단종을 혼동하지 않는다."
     },
@@ -79,6 +110,10 @@
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/10971324/",
           "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://asset.m-gs.kr/prod/1103743318/1/550",
+          "kind": "official_retailer_product_image_candidate"
         }
       ],
       "findings": {
@@ -111,7 +146,34 @@
           "accepted": 0,
           "reason": "동일 국내 단품 버전으로 분리 검증하지 않음"
         },
-        "nextReview": "기존 4421과 현행 단품의 바코드 또는 제조사 식별 확인 후 전성분 대체 출처 검수로 연결."
+        "nextReview": "기존 4421과 현행 단품의 바코드 또는 제조사 식별 확인 후 전성분 대체 출처 검수로 연결.",
+        "sameRetailerSkuEvidence": [
+          {
+            "checkedAt": "2026-12-01T15:23:19.563Z",
+            "retailerSku": "1103743318",
+            "legacySku": "4421",
+            "market": "KR",
+            "name": "닥터지 블랙 스네일 에멀전",
+            "volume": "150mL",
+            "issuer": "엘오케이(유)",
+            "manufacturer": "한국콜마(주)",
+            "identityMatch": "GS 판매 상세의 상품번호·제품명·용량과 대표 이미지 링크의 상품번호 일치. 이전 국내 SKU 바코드 및 현행 처방 버전의 동일성은 미확인.",
+            "ingredientDisclosure": {
+              "sourceType": "official_domestic_retailer_disclosure",
+              "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318"
+            },
+            "representativeImage": {
+              "url": "https://asset.m-gs.kr/prod/1103743318/1/550",
+              "httpStatus": 200,
+              "mediaType": "image/jpeg",
+              "approval": "출처 후보"
+            },
+            "purchaseDetail": {
+              "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+              "publicSaleStatus": "판매중"
+            }
+          }
+        ]
       },
       "limitations": "이전 공식 상세의 실시간 응답은 503. 소매 고시의 전체 표시를 확보했으나 기존 SKU와 현행 판매처 SKU의 바코드·처방 버전 직접 연결 및 완제품 적합도 미확인."
     },
@@ -425,6 +487,10 @@
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
           "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://asset.m-gs.kr/prod/1103743302/1/550",
+          "kind": "official_retailer_product_image_candidate"
         }
       ],
       "findings": {
@@ -442,7 +508,34 @@
         "identityMatch": "기존 국내 공식 링크의 품목 번호 9938과 새 국내 단품 고시의 이름·50mL·얼굴용 크림 제형이 일치한다. 판매처 상품번호 1103743302는 별도 식별자다.",
         "saleStatus": "2026-12-01 GS의 닥터지 인증 공식 판매 상세에 50mL 단품 판매중 표시. 이전 공식 링크는 조회 실패.",
         "versionSignal": "GS 현행 고시는 책임판매업자와 표시 변경 시 동일 내용물로 출고될 수 있다고 설명한다. 별도 SSG 50mL 3개 묶음의 과거 책임판매업자 고운세상코스메틱 고시는 글리세린·달팽이점액여과물 등 표시 순서와 펜틸렌글라이콜·카프릴릴글라이콜 표시가 현행 단품과 다르다. 묶음·단품 바코드 연결과 리뉴얼 공식 확인 전 동일 처방 추론을 보류한다.",
-        "handoff": "현행 단품 고시와 기존 9938의 제조사 SKU·전체 표시 라벨 또는 바코드 대응 확인 후 전성분과 추천 재검수. 제조사 또는 책임판매업자의 개별 단종 명시 미확인."
+        "handoff": "현행 단품 고시와 기존 9938의 제조사 SKU·전체 표시 라벨 또는 바코드 대응 확인 후 전성분과 추천 재검수. 제조사 또는 책임판매업자의 개별 단종 명시 미확인.",
+        "sameRetailerSkuEvidence": [
+          {
+            "checkedAt": "2026-12-01T15:23:19.563Z",
+            "retailerSku": "1103743302",
+            "legacySku": "9938",
+            "market": "KR",
+            "name": "닥터지 블랙 스네일 크림",
+            "volume": "50mL",
+            "issuer": "엘오케이(유)",
+            "manufacturer": "(주)한국콜마",
+            "identityMatch": "GS 판매 상세의 상품번호·제품명·용량과 대표 이미지 링크의 상품번호 일치. 이전 국내 SKU 바코드 및 현행 처방 버전의 동일성은 미확인.",
+            "ingredientDisclosure": {
+              "sourceType": "official_domestic_retailer_disclosure",
+              "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743302"
+            },
+            "representativeImage": {
+              "url": "https://asset.m-gs.kr/prod/1103743302/1/550",
+              "httpStatus": 200,
+              "mediaType": "image/jpeg",
+              "approval": "출처 후보"
+            },
+            "purchaseDetail": {
+              "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743302",
+              "publicSaleStatus": "판매중"
+            }
+          }
+        ]
       },
       "limitations": "GS의 판매중 표시와 고시는 현행 단품의 공개 근거다. 이전 9938과 당해 단품, SSG 묶음의 생산 배치·바코드·처방 버전 대응은 확인되지 않았다. 판매처 간 고시 대조는 리뉴얼 신호이며 공식 리뉴얼 또는 개별 단종 확정으로 인계하지 않는다."
     },
@@ -608,6 +701,218 @@
         "handoff": "성인 얼굴용 검색 범위 재검수. 원본 lookup ID와 사용 이력 연결을 보존한다."
       },
       "limitations": "검색·추천 노출 적용은 최종 화장품 검수 절차에서 확인한다. 품절이나 단종 신호는 범위 판정의 근거로 사용하지 않았다."
+    },
+    {
+      "lookupId": "lookup:dewytree:1189",
+      "domesticSku": "1189",
+      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T15:23:19.563Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "kind": "official_domestic_product_disclosure"
+        },
+        {
+          "url": "https://dewytree.com/product/detail.html?cate_no=64&display_group=1&product_no=1189",
+          "kind": "official_domestic_product_disclosure_crosscheck"
+        },
+        {
+          "url": "https://www.dewytree.com/web/product/big/202609/5880d2c9b6a9f7b59579d5da1fe922cd.jpg",
+          "kind": "official_product_image_candidate"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_formula_review_run"
+        }
+      ],
+      "findings": {
+        "brand": "듀이트리",
+        "market": "KR",
+        "category": "moisturizer",
+        "hydrationFit": "당김이 있는 성인 피부의 마무리 보습 후보. 제품의 피부 유분도별 적정 혼합비·수분감 단계는 미확인.",
+        "actives": "씻어내지 않는 얼굴 크림의 표시 나이아신아마이드 50,000ppm(5%)은 색소 외관 관리 검토 후보. 글리세린·시어버터·세라마이드엔피는 보습 조성 근거이며 농도 미공개. 표시 비타민C 파생 성분을 근거로 효능을 추가하지 않는다. 나이아신아마이드 5% 보습제 인체시험(PMID 12100180)은 별도 제형을 평가하여 이 제품의 효능·안전 판정은 검수 대기.",
+        "objectiveHydration": "글리세린 20% 별도 크림의 성인 피부 수분량 연구(PMID 18498456)가 있으며 이 제품의 시험 배치·혼합비·완제품 보습 수치 근거는 미확인.",
+        "perceivedHydrationAndFinish": "사용 허용 및 동일 버전이 확인된 후기 0건 채택. 체감 수분감·마무리감·선호 혼합비 미확인.",
+        "manufacturer": "(주)노디너리",
+        "issuer": "듀이트리",
+        "identityMatch": "기존 lookup과 국내 공식 상세 두 URL에서 상품 번호 1189, 표시명, 50mL 단품, 얼굴에 바르는 크림이 일치한다. 전성분 텍스트에서 HTML 태그와 공백을 제거해 순서 그대로 비교한 SHA-256은 두 URL 모두 c1c5e3c3e013375c65afabb3b2ed31c50d45129699fa8d500a2f779e8b0514df.",
+        "saleStatus": "공식 상세의 일반 구매 버튼 활성・품절 버튼 숨김을 확인했다. 결제 및 재고 수량은 미확인. main f977d94와 해당 운영 배포 검색 데이터에 기존 ID 확인.",
+        "disclosure": {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "sourceType": "official_domestic_brand_page",
+          "issuer": "듀이트리",
+          "domesticSku": "1189",
+          "checkedAt": "2026-12-01T15:23:19.563Z",
+          "evidence": "공식 상세 Product Info와 Ingredients 공개 텍스트."
+        },
+        "representativeImage": {
+          "url": "https://www.dewytree.com/web/product/big/202609/5880d2c9b6a9f7b59579d5da1fe922cd.jpg",
+          "checkedAt": "2026-12-01T15:23:19.563Z",
+          "evidence": "공식 상세 1189의 og:image, HTTP 200 image/jpeg."
+        },
+        "purchaseDetail": {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "checkedAt": "2026-12-01T15:23:19.563Z",
+          "evidence": "해당 SKU의 브랜드 직영 상세, 공개 구매 버튼 확인."
+        },
+        "handoff": "공식 자동 검수 보고서가 표기한 full_formula_or_identity_unconfirmed에 대해 공개 상세의 수동 확인 근거를 전달한다."
+      },
+      "limitations": "판매처 상품 번호는 확인했다. 배치 바코드와 이전 버전 일치, 표시 농도의 혼합비별 적용, 완제품 인체시험과 자극·병용 필터는 최종 검수 대기다. 사진은 출처 후보로 인계한다."
+    },
+    {
+      "lookupId": "lookup:drg:4422",
+      "domesticSku": "4422",
+      "name": "닥터지 블랙 스네일 앰플",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T15:23:19.563Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4422",
+          "kind": "legacy_domestic_official_product"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743367",
+          "kind": "domestic_retailer_bundle_comparison"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_formula_review_run"
+        }
+      ],
+      "findings": {
+        "brand": "닥터지",
+        "market": "KR",
+        "category": "serum",
+        "hydrationFit": "기존 4422의 동일 처방과 당김·유분도별 적합도 미확인. 50mL 레티놀 앰플 기획의 표시 프로판다이올·글리세린은 바르고 남기는 제품의 보습 조성 단서다.",
+        "actives": "비교 기획의 50mL 본품은 레티놀 950ppb 및 하이드록시피나콜론레티노에이트 1,035ppb를 표시한다. 0.4% 레티놀 로션을 전완에 시험한 인체 논문(PMID 17515510)의 용량·부위·제형은 상이하다. 주름 관리 근거 검토 및 자극·병용 필터는 해당 현행 본품에서 별도로 적용한다.",
+        "objectiveHydration": "동일 현행 본품의 단독 수분 시험 자료 미확인.",
+        "perceivedHydrationAndFinish": "사용 허용 및 동일 버전이 확인된 후기 0건 채택. 수분감·마무리감 미확인.",
+        "identityMatch": "main f977d94와 운영 공개 검색 자료의 기존 4422 공식 인덱스 표제는 블랙 스네일 앰플 50mL다. GS 1103743367은 레티놀 표기가 있는 이름 및 추가 구성품이 있는 기획으로 자체 상품 번호를 갖는다.",
+        "comparedProduct": {
+          "name": "닥터지 블랙 스네일 레티놀 앰플 50mL 기획세트",
+          "retailerSku": "1103743367",
+          "issuer": "엘오케이(유)",
+          "manufacturer": "한국콜마㈜",
+          "purchaseDetailUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743367",
+          "formulaUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743367",
+          "checkedAt": "2026-12-01T15:23:19.563Z"
+        },
+        "saleStatus": "비교 기획은 닥터지 인증 공식 판매처에 판매 중 표시. 구 공식 4422 상세 현재 조회 실패. 기존 단품의 국내 단종 또는 제조사 공식 대체·리뉴얼 연결 미확인.",
+        "handoff": "구 제품의 원본 ID는 보존하며 현행 기획의 전성분, 사진, 구매 링크를 구 ID에 적용하기 전에 제조사 바코드·버전 대응을 확인한다."
+      },
+      "limitations": "제품명이 다른 기획의 명시 성분은 비교 자료다. 4422와 현행 본품의 전성분·국내 단품 바코드·공식 리뉴얼 연결이 확인되지 않아 구 제품 추천 재검수에 남긴다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "듀이트리 국내 공식몰 기초 5종 목록 범위",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T15:23:19.563Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.dewytree.com/category/product/64/",
+          "kind": "official_catalog_listing"
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=54",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=55",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=56",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=57",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=59",
+          "kind": "official_catalog_category"
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=64&page=2",
+          "kind": "official_catalog_pagination_check"
+        },
+        {
+          "url": "https://www.dewytree.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://www.dewytree.com/sitemap.xml",
+          "kind": "official_sitemap_check"
+        },
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1089",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1176",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_collection_run"
+        }
+      ],
+      "findings": {
+        "brand": "듀이트리",
+        "market": "KR",
+        "officialPath": "https://www.dewytree.com/category/product/64/",
+        "discoveryPath": "공식 전체 PRODUCT 메뉴에 클렌징 54, 토너/워터 55, 에센스/세럼 56, 에멀전/크림 57, 선케어 59의 공개 링크가 있다.",
+        "access": "전체와 다섯 분류 모두 HTTP 200. 일반 robots 규칙은 공개 목록을 제한하지 않으며 사이트맵 지시 없음. /sitemap.xml은 404. 전체 목록의 HTML 페이지 링크는 1페이지만 표시했고, 별도 2페이지 응답은 상세 링크 0개.",
+        "coverage": "official-brand-discovery run 46673994872의 확인·유효 페이지 3, fetchedListings 42, listedPathsExhausted false. /sitemap.xml은 unavailablePaths, /category/product/64/ 및 /category/product/64/?page=1은 unsupportedPaths에 표시됨. blockedPaths·deferredPaths·emptyPages는 비어 있다. 현재 공개 전체 페이지의 고유 상품 링크 59개에는 묶음·마스크·범위 밖 제품이 함께 포함된다.",
+        "officialCategoryPaths": [
+          "https://www.dewytree.com/product/list.html?cate_no=54",
+          "https://www.dewytree.com/product/list.html?cate_no=55",
+          "https://www.dewytree.com/product/list.html?cate_no=56",
+          "https://www.dewytree.com/product/list.html?cate_no=57",
+          "https://www.dewytree.com/product/list.html?cate_no=59"
+        ],
+        "missingExamples": [
+          {
+            "name": "하이 아미노 올 효소 파우더 워시",
+            "domesticSku": "1089",
+            "volume": "50g",
+            "category": "얼굴용 세안제",
+            "url": "https://www.dewytree.com/product/detail.html?product_no=1089",
+            "foundOn": "https://www.dewytree.com/product/list.html?cate_no=54"
+          },
+          {
+            "name": "AC 딥 맨즈 카밍 포어 올인원",
+            "domesticSku": "1176",
+            "volume": "200mL",
+            "category": "성인 남성 얼굴용 올인원",
+            "url": "https://www.dewytree.com/product/detail.html?product_no=1176",
+            "foundOn": "https://www.dewytree.com/product/list.html?cate_no=57"
+          }
+        ],
+        "catalogMatch": "두 상세에 각각 얼굴 세안, 세안 후 얼굴 도포를 명시한다. 공개 구매 버튼을 확인했고, 두 번호와 공식명은 최신 수집 보고서·main f977d94·운영 공개 검색 자료에서 확인되지 않았다.",
+        "handoff": "정적 듀이트리 연결은 전체 목록 하나를 사용한다. 추가 목록 형식 자체는 현행 Cafe24 경로 규칙을 충족하지만 기존 정적 브랜드 키는 후보 로더에서 건너뛰므로 등록 작업이 현재 연결에 추가 목록 적용을 검토할 수 있도록 공개 경로·접근 상태를 인계한다."
+      },
+      "limitations": "공식 공개 목록 2개 URL의 상세 확인 표본으로 검색 누락을 검증했다. 카탈로그의 모든 상품·용량과 운영 검색 건별 대응은 미확인이다."
     }
   ]
 }
