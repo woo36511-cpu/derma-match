@@ -2536,6 +2536,8 @@ export const products = [
   },
   {
     "id": 14,
+    "legacyLookupIds": ["lookup:cosrx:674"],
+    "aliases": ["코스알엑스 더 나이아신아마이드 15 세럼"],
     "name": "코스알엑스 나이아신아마이드 15 세럼",
     "brand": "코스알엑스",
     "category": "serum",
@@ -2608,15 +2610,15 @@ export const products = [
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
-          "url": "https://www.cosrx.co.kr/shop/shopdetail.html?branduid=1177564"
+          "url": "https://www.cosrx.co.kr/product/%EB%8D%94-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-15-%EC%84%B8%EB%9F%BC-20ml/674/"
         },
         {
           "sourceType": "official_domestic_brand_reported_study",
-          "url": "https://cosrxinc.jpg3.kr/cosrximg/cosrx/product/The-Niacinamide15-Serum/1000_Niacinamide-15-Serum_03.jpg"
+          "url": "https://cosrxinc.jpg3.kr/cosrximg/cosrx/product/The-Niacinamide15-Serum/1000_Niacinamide-15-Serum.jpg"
         },
         {
           "sourceType": "official_domestic_consumer_survey",
@@ -2627,7 +2629,7 @@ export const products = [
           "url": "https://www.cosrx.com/products/the-niacinamide-15-serum-%EB%B2%88%EB%93%A4"
         }
       ],
-      "note": "기존 검수 기록을 보존했습니다."
+      "note": "국내 공식 SKU 674의 20ml 단품과 기존 SKU 1177564의 표시 전성분 15개 순서가 일치합니다. 제조사 공개 시험과 현재 판매 제품의 시험 배치 연결은 확인되지 않았습니다."
     },
     "clinicalEvidence": {
       "sourceType": "brand_reported",
@@ -2801,11 +2803,11 @@ export const products = [
         "indirect_ingredient_human_evidence",
         "basic_usage_guidance"
       ],
-      "careProfileNote": "2% 보습제 인체시험의 결과를 이 15% 세럼에 적용할 수 없다. 현행 국내 단품의 보습·유분 적합도를 확인할 때까지 추천 보류.",
+      "careProfileNote": "현행 국내 단품 표시 처방을 확인했습니다. 제조사 공식 상세의 피지·유분 시험 요약은 시험 처방과 비교군이 미확인입니다. 2% 보습제 시험에서 15% 세럼의 보습·유분 적합도를 추정할 수 없어 추천 검수 대기를 유지합니다.",
       "remainingGaps": [
-        "current_domestic_formula_match",
         "matched_finished_formula_evidence",
         "hydration_and_finish",
+        "sensitive_skin_and_combination_tolerance",
         "purchase_link",
         "price"
       ]
