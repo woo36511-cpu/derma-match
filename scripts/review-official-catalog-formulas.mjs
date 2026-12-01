@@ -1,4 +1,5 @@
 import { execFile } from "node:child_process";
+import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -191,6 +192,68 @@ export function analyzeOfficialFormula(html, product) {
   return { status: "formula_analysis_ready_for_review", ...formula, ingredientSignals, productFitReview };
 }
 
+export async function reviewOfficialFormulaPage(html, product, saved, robots, readImage) {
+  const result = analyzeOfficialFormula(html, product);
+  const image = saved?.officialIngredientImage;
+  if (result.status !== "full_formula_or_identity_unconfirmed" ||
+      !/^[a-f0-9]{64}$/u.test(image?.sha256 ?? "") ||
+      !saved?.ingredients?.length || saved.name !== product.name ||
+      saved.volume !== product.volume || saved.category !== product.category ||
+      saved.sourceUrl !== product.officialUrl) return result;
+
+  const page = new URL(product.officialUrl);
+  const imageUrl = URL.canParse(image.url) && new URL(image.url);
+  if (!imageUrl || imageUrl.origin !== page.origin || imageUrl.protocol !== "https:" ||
+      imageUrl.username || imageUrl.password || imageUrl.port || imageUrl.search || imageUrl.hash ||
+      !imageUrl.pathname.startsWith("/web/upload/NNEditor/") ||
+      !allowsPublicCatalogPath(robots, imageUrl.pathname)) return result;
+
+  // A human verified the official artwork. Keep it only while the product and artwork match.
+  const fields = readOfficialProductFields(html);
+  if ([...fields.keys()].some(key => /전성분|모든성분/u.test(key))) return result;
+  const elements = [...descendants(parse5.parse(html))];
+  const attribute = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+  const metadata = property => elements.filter(node =>
+    node.nodeName === "meta" && attribute(node, "property") === property).map(node => attribute(node, "content"));
+  const [canonical, otherCanonical] = metadata("og:url");
+  const [title, otherTitle] = metadata("og:title");
+  const [details, otherDetails] = elements.filter(node => attribute(node, "id") === "prdDetail");
+  const removeBrand = value => {
+    const brand = normalize(product.brand);
+    const name = normalize(value);
+    return name.startsWith(brand) ? name.slice(brand.length) : name;
+  };
+  const expectedTitle = removeBrand(`${product.name} ${product.volume}`);
+  const expectedName = removeBrand(product.name);
+  const conflictingIdentity = [...fields].some(([key, values]) => {
+    if (/^(?:상품명|제품명|품명)$/u.test(key)) {
+      return [...values].some(value => ![expectedTitle, expectedName].includes(removeBrand(value)));
+    }
+    if (/용량|중량|내용량/u.test(key)) {
+      return [...values].some(value => normalize(value) !== normalize(product.volume));
+    }
+    return false;
+  });
+  if (!canonical || otherCanonical || !URL.canParse(canonical) || new URL(canonical).href !== page.href ||
+      !title || otherTitle || removeBrand(title) !== expectedTitle || conflictingIdentity ||
+      !details || otherDetails) return result;
+  const linkedImage = [...descendants(details)].some(node => {
+    if (node.nodeName !== "img") return false;
+    const source = attribute(node, "ec-data-src") ?? attribute(node, "src");
+    return source && URL.canParse(source, page) && new URL(source, page).href === imageUrl.href;
+  });
+  if (!linkedImage) return result;
+
+  let bytes;
+  try {
+    bytes = await readImage(imageUrl.href);
+  } catch {
+    return { status: "official_source_unavailable" };
+  }
+  return createHash("sha256").update(bytes).digest("hex") === image.sha256 ?
+    { status: "verified_official_ingredient_image_unchanged" } : result;
+}
+
 async function main(source, output, previousPath) {
   if (!source || !output) throw new Error("Provide a discovery snapshot and output path");
   const read = async path => JSON.parse(await readFile(path, "utf8"));
@@ -275,8 +338,10 @@ async function main(source, output, previousPath) {
   addToBatch(pending, 96, 12);
   addToBatch(eligible, 96, 12);
   const checkedAt = new Date().toISOString();
-  const readSource = async url => (await exec("curl", ["-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
-    "-A", "DearSinceCatalog/1.0", "--", url], { maxBuffer: 3_000_000 })).stdout;
+  const readSource = async (url, encoding = "utf8") => (await exec("curl", [
+    "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
+    "-A", "DearSinceCatalog/1.0", "--", url,
+  ], { encoding, maxBuffer: 3_000_000 })).stdout;
   async function review({ product, url }) {
     let result = { status: "official_source_unavailable" };
     try {
@@ -284,7 +349,8 @@ async function main(source, output, previousPath) {
       const robots = allowed.get(url.origin);
       if (/^\s*(?:user-agent|sitemap)\s*:/im.test(robots) && allowsPublicCatalogPath(robots, url.pathname + url.search)) {
         await new Promise(resolve => setTimeout(resolve, 5000));
-        result = analyzeOfficialFormula(await readSource(url.href), product);
+        result = await reviewOfficialFormulaPage(await readSource(url.href), product, verified[product.id],
+          robots, imageUrl => readSource(imageUrl, "buffer"));
       }
     } catch { /* Retry unavailable pages on their next turn. */ }
     const lastFormulaHash = reports.get(product.id)?.lastFormulaHash;

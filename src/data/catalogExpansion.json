@@ -5409,8 +5409,6 @@
     "name": "퓨리토 마이티 밤부 판테놀 세럼",
     "brand": "퓨리토",
     "category": "serum",
-    "hydrationLevel": 4,
-    "texture": "light_serum",
     "concerns": [],
     "ingredients": [
       "판테놀",
@@ -5476,13 +5474,6 @@
         "concentrationBasis": "raw_material_fraction"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 8,
-      "lightweightFit": 6,
-      "soothingSupport": 4,
-      "congestionSupport": 0,
-      "barrierSupport": 4
-    },
     "evidence": {
       "evidenceLevel": "formula_verified",
       "officialProductVerified": true,
@@ -5493,7 +5484,7 @@
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": true,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-11-13",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -5503,15 +5494,13 @@
       "note": "국내 공식 판매 제품의 표시 전성분을 확인했어요. 공개하지 않은 성분의 함량은 추정하지 않았어요."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-13",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "공식 전성분과 제형·보습 역할을 비교한 내부 평가. 개별 효능의 크기나 개선율을 뜻하지 않음.",
+      "careProfileNote": "국내 30mL 전성분과 공식 사용법은 확인했다. 시험 요약으로 수분감 단계 및 피부 상태별 마무리를 확인하기 어렵다.",
       "remainingGaps": [
-        "independent_clinical_efficacy",
-        "live_stock",
-        "retailer_batch_formula_match"
+        "study_batch_and_comparator",
+        "perceived_hydration_and_finish"
       ]
     },
     "clinicalEvidence": {
@@ -5526,7 +5515,7 @@
       "복합성"
     ],
     "description": "판테놀과 글리세린으로 보습감을 보완하는 세럼이에요.",
-    "shortReason": "보습감이 부족할 때 기존 세럼과 비교",
+    "shortReason": "판테놀 13%를 표시한 수분 보완용 세럼입니다. 피부 상태별 수분감은 검수 중입니다.",
     "caution": [
       "판테놀 13%와 나이아신아마이드가 들어 있어요. 잘 맞는 기존 제품이 있다면 추가할 필요는 없어요."
     ],
@@ -7550,8 +7539,6 @@
     "legacyLookupIds": [
       "lookup:lubelle:44"
     ],
-    "hydrationLevel": 5,
-    "texture": "medium",
     "concerns": [
       "hydration"
     ],
@@ -7623,19 +7610,16 @@
       "소듐아세틸레이티드하이알루로네이트",
       "소듐하이알루로네이트크로스폴리머"
     ],
-    "careProfile": {
-      "hydrationSupport": 5,
-      "lightweightFit": 5,
-      "soothingSupport": 0,
-      "congestionSupport": 0,
-      "barrierSupport": 0
-    },
     "catalogAudit": {
-      "reviewedAt": "2026-11-22",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "국내 공식몰의 거품 제형과 펴 바르는 사용법을 확인해 세안 후 보습 전 단계로 내부 평가했어요."
+      "careProfileNote": "국내 145mL 고시 근거를 대조했다. 제품별 보습·마무리 자료가 부족하다.",
+      "remainingGaps": [
+        "exact_official_lookup_volume",
+        "matched_hydration_evidence",
+        "perceived_hydration_and_finish"
+      ]
     },
     "evidence": {
       "evidenceLevel": "formula_verified",
@@ -7664,7 +7648,7 @@
       "중성"
     ],
     "description": "세안 뒤 보습제 전에 손으로 펴 바르는 거품 토너예요.",
-    "shortReason": "거품 제형으로 바르는 보습 전 토너",
+    "shortReason": "세안 후 바르는 거품 토너입니다. 피부 상태별 수분감과 마무리감을 검수 중입니다.",
     "caution": [
       "병풀이나 포트마리골드꽃 추출물이 든 제품에 반응한 적이 있으면 피하세요.",
       "상처 난 부위에는 바르지 말고, 따갑거나 붉어지면 중단해요."

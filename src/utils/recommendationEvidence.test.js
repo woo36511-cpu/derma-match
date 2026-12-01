@@ -27,13 +27,19 @@ test("all newly ranked candidates, including alternatives, have domestic formula
     }
   }
 });
-test("a recheck hold preserves the sold product and its historical ID but removes it from new recommendations", () => {
-  const toner = products.find(product => product.id === 1);
-  expect(toner.isAvailable).toBe(true);
-  expect(getProductEvidenceStatus(toner)).toMatchObject({ formulaVerified: true, profileReviewed: false, eligible: false });
-  expect(getRoutineLookupProduct(toner.id)).toMatchObject({ id: 1, volume: "200ml" });
+test.each([
+  [1, "toner", "200ml"],
+  [12, "cream", "350ml"],
+  [79, "serum", "30ml"],
+  [94, "toner", "145ml"],
+  [130, "cleanser", "320ml"],
+])("a recheck hold preserves catalog ID %s and excludes it from recommendations", (id, category, volume) => {
+  const product = products.find(product => product.id === id);
+  expect(product.isAvailable).not.toBe(false);
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, profileReviewed: false, eligible: false });
+  expect(getRoutineLookupProduct(id)).toMatchObject({ id, volume });
   for (const level of [2, 5, 8]) {
-    expect(getRankedProductCandidates("toner", level).some(product => product.id === toner.id)).toBe(false);
+    expect(getRankedProductCandidates(category, level).some(candidate => candidate.id === id)).toBe(false);
   }
 });
 test("ingredient and marketing-tag counts cannot invent product support or acne scores", () => {
@@ -94,7 +100,7 @@ test("recommendation wording uses the actual moisture context and does not promi
 });
 
 test("excludes body-only and uncertain products from facial recommendations", () => {
-  const supported = products.find(product => product.id === 12);
+  const supported = products.find(product => product.id === 25);
   expect(getProductEvidenceStatus(supported).eligible).toBe(true);
   expect(getProductEvidenceStatus(products.find(product => product.id === 53)).eligible).toBe(false);
   expect(getProductEvidenceStatus({ ...supported, usageArea: "body_only" }).eligible).toBe(false);
