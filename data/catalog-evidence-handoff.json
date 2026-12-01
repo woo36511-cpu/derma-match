@@ -2120,6 +2120,296 @@
         "handoff": "빈 목록의 공개 접근 상태와 공식 상세에서 드러난 상품 링크를 다음 수집 검토에 전달. 선케어 cate=312도 페이지 접근은 가능했으나 제품 앵커가 없었음."
       },
       "limitations": "공개 상세에서 발견된 17개는 원시 링크 수이며 일부 보디·헤어·범위 미확인 제품 포함. 기초 5종과 모든 SKU·용량의 제품 전수 대조는 미실시. 비공개 요청 또는 로그인 경로는 사용하지 않았다."
+    },
+    {
+      "lookupId": "lookup:drhauschka:54",
+      "domesticSku": "54",
+      "name": "닥터하우쉬카 모공 탄력 세럼",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T22:28:19Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.drhauschka.kr/product/detail.html?product_no=54",
+          "kind": "official_domestic_current_purchase_detail"
+        },
+        {
+          "url": "https://drhauschka.kr/product/%EB%8A%98%EC%96%B4%EC%A7%84-%EB%AA%A8%EA%B3%B5-up-%EB%AA%A8%EA%B3%B5-%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-50ml/54/",
+          "kind": "official_domestic_ingredient_disclosure"
+        },
+        {
+          "url": "https://drhauschka.kr/surl/P/568",
+          "kind": "official_domestic_other_volume_disclosure"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/upload/NNEditor/20260529/copy-1780032335-260130_notice_EBAAA8EAB3B5EC84B8EB9FBC.png",
+          "kind": "official_domestic_volume_launch_notice"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/product/big/202611/5370f19072cacd464f1626a81a683374.jpg",
+          "kind": "official_same_detail_primary_image"
+        },
+        {
+          "url": "https://www.drhauschka.com/face-moisturizer/day-lotion/revitalizing-day-lotion/420004643/",
+          "kind": "manufacturer_product_form_and_face_use"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "건조·수분 부족 피부에 제조사가 안내하는 씻어내지 않는 얼굴 보습 로션. 당김과 유분 조합별 적합 단계 미확인.",
+        "keyIngredientsAndUse": "국내 성분 고시의 글리세린(수분 보유)과 살구씨오일 등 유연제 배합 확인. 에탄올·향료·땅콩오일도 표시되어 적합도 검수에 반영할 항목. 농도 미공개. 모공 효능·자극 적합성 미확인.",
+        "hydrationEffect": "동일 국내 SKU 완제품의 수분도 인체시험 원문, 동일 제형에 적용할 수 있는 성분 농도 및 피부 유형별 결과 미확인.",
+        "sensoryFinish": "제조사의 가벼운 로션 표현을 확인했다. 허용되는 동일 용량·처방 후기 집계와 바른 뒤 체감 단계 미확인.",
+        "brand": "닥터하우쉬카",
+        "market": "KR",
+        "sourceKey": "drhauschka:54",
+        "identityMatch": "한국 공식몰 상품번호 54, 제목 및 고시 50mL. 국내 공식명은 모공 탄력 세럼이나 두 용기의 전면이 Revitalising Day Lotion이며 제조사의 동일 영문명 설명은 얼굴용 보습 로션이다. 기존 카탈로그 serum 분류는 제형 재검수 대상. 50mL·75mL 공식 고시에서 표시 성분 28개를 순서까지 대조해 일치 확인. 국내 페이지는 WALA와 판매업자 (주)원트레져를 표시한다.",
+        "volumeChange": "공식 공지에서 기존 50mL와 신규 상품번호 568의 증량 출시를 공개했다. 기존 SKU 공식 구매 상세도 접근 가능하다.",
+        "saleStatus": "공식몰 공개 데이터에 InStock 오퍼가 있고 구매 버튼이 표시됨. 국내 단종 공지 미확인. 주문 완료는 확인하지 않음.",
+        "catalogMatch": "최신 main 확장 자료와 운영 검색 번들에 동일 lookup ID 있음.",
+        "ingredientDisclosureUrl": "https://drhauschka.kr/product/%EB%8A%98%EC%96%B4%EC%A7%84-%EB%AA%A8%EA%B3%B5-up-%EB%AA%A8%EA%B3%B5-%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-50ml/54/",
+        "ingredientDisclosureKind": "국내 공식몰 상세의 상품정보 표시 전성분",
+        "representativeImageUrl": "https://www.drhauschka.kr/web/product/big/202611/5370f19072cacd464f1626a81a683374.jpg",
+        "purchaseDetailUrl": "https://www.drhauschka.kr/product/detail.html?product_no=54",
+        "handoff": "기존 ID를 보존하고 용량별 상세와 처방 버전 및 안전·추천 적합도를 별도 검수한다. 용량 변경 근거는 추천 적격 재검수에 인계."
+      },
+      "limitations": "표시 성분 순서 일치로 제조 배치·원료 배합비·처방 동일성은 확정할 수 없다. 발송품의 바코드·한글 라벨과 국내 책임판매업자 법정표기 및 증량 SKU의 권장 사용 검수 대기."
+    },
+    {
+      "lookupId": "lookup:drhauschka:568",
+      "domesticSku": "568",
+      "name": "닥터하우쉬카 모공 탄력 세럼",
+      "volume": "75mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T22:28:19Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.drhauschka.kr/product/detail.html?product_no=568",
+          "kind": "official_domestic_current_purchase_detail"
+        },
+        {
+          "url": "https://drhauschka.kr/surl/P/568",
+          "kind": "official_domestic_ingredient_disclosure"
+        },
+        {
+          "url": "https://drhauschka.kr/product/%EB%8A%98%EC%96%B4%EC%A7%84-%EB%AA%A8%EA%B3%B5-up-%EB%AA%A8%EA%B3%B5-%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-50ml/54/",
+          "kind": "official_domestic_other_volume_disclosure"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/upload/NNEditor/20260529/copy-1780032335-260130_notice_EBAAA8EAB3B5EC84B8EB9FBC.png",
+          "kind": "official_domestic_volume_launch_notice"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/product/big/202611/2796067db42545fb959ec081a6b3141b.jpg",
+          "kind": "official_same_detail_primary_image"
+        },
+        {
+          "url": "https://www.drhauschka.com/face-moisturizer/day-lotion/revitalizing-day-lotion/420004643/",
+          "kind": "manufacturer_product_form_and_face_use"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "건조·수분 부족 피부에 제조사가 안내하는 씻어내지 않는 얼굴 보습 로션. 당김과 유분 조합별 적합 단계 미확인.",
+        "keyIngredientsAndUse": "국내 성분 고시의 글리세린(수분 보유)과 살구씨오일 등 유연제 배합 확인. 에탄올·향료·땅콩오일도 표시되어 적합도 검수에 반영할 항목. 농도 미공개. 모공 효능·자극 적합성 미확인.",
+        "hydrationEffect": "동일 국내 SKU 완제품의 수분도 인체시험 원문, 동일 제형에 적용할 수 있는 성분 농도 및 피부 유형별 결과 미확인.",
+        "sensoryFinish": "제조사의 가벼운 로션 표현을 확인했다. 허용되는 동일 용량·처방 후기 집계와 바른 뒤 체감 단계 미확인.",
+        "brand": "닥터하우쉬카",
+        "market": "KR",
+        "sourceKey": "drhauschka:568",
+        "identityMatch": "한국 공식몰 상품번호 568, 제목 및 고시 75mL. 국내 공식명은 모공 탄력 세럼이나 두 용기의 전면이 Revitalising Day Lotion이며 제조사의 동일 영문명 설명은 얼굴용 보습 로션이다. 기존 카탈로그 serum 분류는 제형 재검수 대상. 50mL·75mL 공식 고시에서 표시 성분 28개를 순서까지 대조해 일치 확인. 국내 페이지는 WALA와 판매업자 (주)원트레져를 표시한다.",
+        "volumeChange": "공식 제목, 증량 공지 및 상품정보 고시에서 75mL 확인. 데스크톱 상단의 별도 용량 칸은 구용량 50mL으로 표시되어 상충한다. 해당 사실을 등록·재검수에 전달한다.",
+        "saleStatus": "공식몰 공개 데이터에 InStock 오퍼가 있고 구매 버튼이 표시됨. 국내 단종 공지 미확인. 주문 완료는 확인하지 않음.",
+        "catalogMatch": "최신 main 확장 자료와 운영 검색 번들에 동일 lookup ID 있음.",
+        "ingredientDisclosureUrl": "https://drhauschka.kr/surl/P/568",
+        "ingredientDisclosureKind": "국내 공식몰 상세의 상품정보 표시 전성분",
+        "representativeImageUrl": "https://www.drhauschka.kr/web/product/big/202611/2796067db42545fb959ec081a6b3141b.jpg",
+        "purchaseDetailUrl": "https://www.drhauschka.kr/product/detail.html?product_no=568",
+        "handoff": "기존 ID를 보존하고 용량별 상세와 처방 버전 및 안전·추천 적합도를 별도 검수한다. 용량 변경 근거는 추천 적격 재검수에 인계."
+      },
+      "limitations": "표시 성분 순서 일치로 제조 배치·원료 배합비·처방 동일성은 확정할 수 없다. 발송품의 바코드·한글 라벨과 국내 책임판매업자 법정표기 및 증량 SKU의 권장 사용 검수 대기."
+    },
+    {
+      "lookupId": "lookup:drhauschka:52",
+      "domesticSku": "52",
+      "name": "닥터하우쉬카 로즈 데이 크림 오리지널",
+      "volume": "30mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T22:28:19Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.drhauschka.kr/product/detail.html?product_no=52",
+          "kind": "official_domestic_current_purchase_detail"
+        },
+        {
+          "url": "https://drhauschka.kr/product/%EB%A1%9C%EC%A6%88-%EB%8D%B0%EC%9D%B4-%ED%81%AC%EB%A6%BC-30ml/52/category/1/display/4/?icid=MAIN.product_listmain_3",
+          "kind": "official_domestic_ingredient_disclosure"
+        },
+        {
+          "url": "https://m.drhauschka.kr/surl/P/569",
+          "kind": "official_domestic_other_volume_disclosure"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/upload/NNEditor/20260529/copy-1780032306-260130_notice_EBA19CECA688EB8DB0EC9DB4.png",
+          "kind": "official_domestic_volume_launch_notice"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/product/big/202611/83916d1b872415fd5b72d0988c60bd6f.jpg",
+          "kind": "official_same_detail_primary_image"
+        },
+        {
+          "url": "https://www.drhauschka.com/face-moisturizer/rose-day-cream/429000159/",
+          "kind": "manufacturer_product_form_and_face_use"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "건조·민감, 특히 높은 보습이 필요한 얼굴용 비세정형 크림 후보. 당김과 유분 조합별 실제 적합 단계 미확인.",
+        "keyIngredientsAndUse": "국내 고시의 시어버터·아보카도오일·땅콩오일·비즈왁스는 유연·보습 용도의 검토 성분. 향료도 표시됨. 성분 농도와 동일 버전 내 효과 크기 미확인.",
+        "hydrationEffect": "동일 국내 SKU 완제품의 수분도 인체시험 원문, 동일 제형에 적용할 수 있는 성분 농도 및 피부 유형별 결과 미확인.",
+        "sensoryFinish": "제조사의 리치한 크림 표현을 확인했다. 허용되는 동일 용량·처방 후기 집계와 바른 뒤 체감 단계 미확인.",
+        "brand": "닥터하우쉬카",
+        "market": "KR",
+        "sourceKey": "drhauschka:52",
+        "identityMatch": "한국 공식몰 상품번호 52, 제목 및 고시 30mL. 두 용기의 전면에 Rose Day Cream이 표기되고 제조사 제품 소개는 건조·민감 피부용 얼굴 보습 크림으로 표시. 30mL·50mL 공식 고시의 표시 성분 문자열은 공백·쉼표·별표를 정규화했을 때 일치. 국내 페이지는 WALA와 판매업자 (주)원트레져를 표시한다.",
+        "volumeChange": "공식 공지에서 기존 30mL와 신규 상품번호 569의 증량 출시를 공개했다. 기존 SKU 공식 구매 상세도 접근 가능하다.",
+        "saleStatus": "공식몰 공개 데이터에 InStock 오퍼가 있고 구매 버튼이 표시됨. 국내 단종 공지 미확인. 주문 완료는 확인하지 않음.",
+        "catalogMatch": "최신 main 확장 자료와 운영 검색 번들에 동일 lookup ID 있음.",
+        "ingredientDisclosureUrl": "https://drhauschka.kr/product/%EB%A1%9C%EC%A6%88-%EB%8D%B0%EC%9D%B4-%ED%81%AC%EB%A6%BC-30ml/52/category/1/display/4/?icid=MAIN.product_listmain_3",
+        "ingredientDisclosureKind": "국내 공식몰 상세의 상품정보 표시 전성분",
+        "representativeImageUrl": "https://www.drhauschka.kr/web/product/big/202611/83916d1b872415fd5b72d0988c60bd6f.jpg",
+        "purchaseDetailUrl": "https://www.drhauschka.kr/product/detail.html?product_no=52",
+        "handoff": "기존 ID를 보존하고 용량별 상세와 처방 버전 및 안전·추천 적합도를 별도 검수한다. 용량 변경 근거는 추천 적격 재검수에 인계."
+      },
+      "limitations": "표시 성분 순서 일치로 제조 배치·원료 배합비·처방 동일성은 확정할 수 없다. 발송품의 바코드·한글 라벨과 국내 책임판매업자 법정표기 및 증량 SKU의 권장 사용 검수 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "569",
+      "name": "닥터하우쉬카 로즈 데이 크림 오리지널",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T22:28:19Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.drhauschka.kr/product/detail.html?product_no=569",
+          "kind": "official_domestic_current_purchase_detail"
+        },
+        {
+          "url": "https://m.drhauschka.kr/surl/P/569",
+          "kind": "official_domestic_ingredient_disclosure"
+        },
+        {
+          "url": "https://drhauschka.kr/product/%EB%A1%9C%EC%A6%88-%EB%8D%B0%EC%9D%B4-%ED%81%AC%EB%A6%BC-30ml/52/category/1/display/4/?icid=MAIN.product_listmain_3",
+          "kind": "official_domestic_other_volume_disclosure"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/upload/NNEditor/20260529/copy-1780032306-260130_notice_EBA19CECA688EB8DB0EC9DB4.png",
+          "kind": "official_domestic_volume_launch_notice"
+        },
+        {
+          "url": "https://www.drhauschka.kr/web/product/big/202611/e89211c3f10c392dbf4b3ba3443378cf.jpg",
+          "kind": "official_same_detail_primary_image"
+        },
+        {
+          "url": "https://www.drhauschka.com/face-moisturizer/rose-day-cream/429000159/",
+          "kind": "manufacturer_product_form_and_face_use"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "건조·민감, 특히 높은 보습이 필요한 얼굴용 비세정형 크림 후보. 당김과 유분 조합별 실제 적합 단계 미확인.",
+        "keyIngredientsAndUse": "국내 고시의 시어버터·아보카도오일·땅콩오일·비즈왁스는 유연·보습 용도의 검토 성분. 향료도 표시됨. 성분 농도와 동일 버전 내 효과 크기 미확인.",
+        "hydrationEffect": "동일 국내 SKU 완제품의 수분도 인체시험 원문, 동일 제형에 적용할 수 있는 성분 농도 및 피부 유형별 결과 미확인.",
+        "sensoryFinish": "제조사의 리치한 크림 표현을 확인했다. 허용되는 동일 용량·처방 후기 집계와 바른 뒤 체감 단계 미확인.",
+        "brand": "닥터하우쉬카",
+        "market": "KR",
+        "sourceKey": "drhauschka:569",
+        "identityMatch": "한국 공식몰 상품번호 569, 제목 및 고시 50mL. 두 용기의 전면에 Rose Day Cream이 표기되고 제조사 제품 소개는 건조·민감 피부용 얼굴 보습 크림으로 표시. 30mL·50mL 공식 고시의 표시 성분 문자열은 공백·쉼표·별표를 정규화했을 때 일치. 국내 페이지는 WALA와 판매업자 (주)원트레져를 표시한다.",
+        "volumeChange": "공식 제목, 증량 공지 및 상품정보 고시에서 50mL 확인. 데스크톱 상단의 별도 용량 칸은 구용량 30mL으로 표시되어 상충한다. 해당 사실을 등록·재검수에 전달한다.",
+        "saleStatus": "공식몰 공개 데이터에 InStock 오퍼가 있고 구매 버튼이 표시됨. 국내 단종 공지 미확인. 주문 완료는 확인하지 않음.",
+        "catalogMatch": "공식몰 50mL의 별도 상품번호이며 최신 main 확장 자료와 운영 검색 번들에 이 상품번호가 없다. 기존 30mL ID를 재사용하지 않는다.",
+        "ingredientDisclosureUrl": "https://m.drhauschka.kr/surl/P/569",
+        "ingredientDisclosureKind": "국내 공식몰 상세의 상품정보 표시 전성분",
+        "representativeImageUrl": "https://www.drhauschka.kr/web/product/big/202611/e89211c3f10c392dbf4b3ba3443378cf.jpg",
+        "purchaseDetailUrl": "https://www.drhauschka.kr/product/detail.html?product_no=569",
+        "handoff": "기존 ID를 보존하고 용량별 상세와 처방 버전 및 안전·추천 적합도를 별도 검수한다. 용량 변경 근거는 추천 적격 재검수에 인계."
+      },
+      "limitations": "표시 성분 순서 일치로 제조 배치·원료 배합비·처방 동일성은 확정할 수 없다. 발송품의 바코드·한글 라벨과 국내 책임판매업자 법정표기 및 증량 SKU의 권장 사용 검수 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "닥터하우쉬카 국내 공식 스킨케어 목록 수집 누락",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T22:28:19Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.drhauschka.kr/category/skin-care/46/",
+          "kind": "official_facial_catalog_listing"
+        },
+        {
+          "url": "https://www.drhauschka.kr/category/skin-care/46/?page=2",
+          "kind": "official_facial_catalog_second_page"
+        },
+        {
+          "url": "https://www.drhauschka.kr/category/all/23/",
+          "kind": "official_all_products_listing"
+        },
+        {
+          "url": "https://www.drhauschka.kr/category/all/23/?page=5",
+          "kind": "official_all_products_fifth_page"
+        },
+        {
+          "url": "https://www.drhauschka.kr/sitemap.xml",
+          "kind": "official_sitemap"
+        },
+        {
+          "url": "https://www.drhauschka.kr/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://www.drhauschka.kr/product/detail.html?product_no=569",
+          "kind": "official_domestic_missing_sku_detail"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "public_official_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "닥터하우쉬카",
+        "market": "KR",
+        "officialPath": "https://www.drhauschka.kr/category/skin-care/46/",
+        "discoveryPath": "공식 홈페이지의 전제품 및 브랜드 카테고리에서 Skin Care와 연결 페이지 확인. Skin Care의 1–2페이지 19개 상품 링크, 전제품 1–5페이지 60개 상품 링크를 확인했다.",
+        "access": "두 목록과 페이지 링크에 공개 HTTPS로 접근했다. robots 일반 규칙에 해당 경로 금지 없음. 공개 sitemap.xml은 90 URL의 urlset이며 하위 사이트맵 인덱스는 확인되지 않음.",
+        "coverage": "최신 수집 아티팩트: 검사 10, 유효 9, 수집 15, 목록 탐색 미완료. unsupportedPaths는 두 공식 목록 및 페이지 경로 9개, emptyPages는 전제품 5페이지. unavailablePaths·blockedPaths·deferredPaths는 없음. 전제품 5페이지 HTML은 열렸고 상품 링크 12개가 있다. 표기상 바디·쇼핑백·선물 세트여서 성인 얼굴 단품 발견 근거로 세지 않았다.",
+        "catalogMatch": "Skin Care 첫 페이지·전제품 첫 페이지 및 독립 공식 상세에 로즈 데이 크림 오리지널 50mL SKU 569가 있다. 수집 15개와 최신 main의 검색 확장, 운영 검색 번들에서 569를 확인하지 못했다. 로즈 데이 크림 30mL와 모공 탄력 세럼 두 용량의 기존 lookup은 운영 번들에 있음.",
+        "handoff": "다음 수집 확인에서 공식 카테고리의 569가 빠지는 원인과 독립 50mL 정보 검증. 전제품 5페이지의 빈 집계는 공개 HTML에 링크가 있는 경우와 구분."
+      },
+      "limitations": "공식 페이지의 링크 수와 4개 정확 SKU의 운영 데이터 존재를 확인했다. 전체 링크의 얼굴용 범위, 추가 카테고리·여러 판매처의 SKU 및 기초 5종 전수 비교는 미실시."
     }
   ]
 }
