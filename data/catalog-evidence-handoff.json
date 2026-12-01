@@ -2410,6 +2410,180 @@
         "handoff": "다음 수집 확인에서 공식 카테고리의 569가 빠지는 원인과 독립 50mL 정보 검증. 전제품 5페이지의 빈 집계는 공개 HTML에 링크가 있는 경우와 구분."
       },
       "limitations": "공식 페이지의 링크 수와 4개 정확 SKU의 운영 데이터 존재를 확인했다. 전체 링크의 얼굴용 범위, 추가 카테고리·여러 판매처의 SKU 및 기초 5종 전수 비교는 미실시."
+    },
+    {
+      "lookupId": "lookup:miguhara:670",
+      "domesticSku": "670",
+      "name": "미구하라 울트라 화이트닝 앰플 오리진",
+      "volume": "35mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T23:23:34Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=670",
+          "kind": "official_domestic_product_detail_and_formula"
+        },
+        {
+          "url": "https://www.miguhara.com/web/upload/NNEditor/20260107/6c04a4edf9357c326c377cee3cab400e.jpg",
+          "kind": "official_packaging_change_notice"
+        },
+        {
+          "url": "https://www.miguhara.com/web/product/medium/202412/6e3a4e9885107e2689860ed2a7121fec.jpg",
+          "kind": "official_same_sku_primary_image"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "kind": "official_formula_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.f8a2ef0e.js",
+          "kind": "public_production_lookup_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21822427/",
+          "kind": "human_ingredient_trial"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "공식 고시는 모든 피부 타입용의 투명 액상 앰플로 안내. 씻어내지 않고 흡수시키는 사용법이며 당김·유분별 수분감 적합 단계는 미확인.",
+        "keyIngredientsAndUse": "국내 공식 고시·설명 기준 나이아신아마이드 4%(40,000ppm)는 피부 미백 기능성 유효성분. 글리세린·소듐하이알루로네이트는 보습 목적의 배합 확인, 농도 미공개. 4% 나이아신아마이드의 얼굴 기미 인체시험은 별도 크림 제형이어서 이 앰플의 완제품 효과 크기로 적용하지 않음.",
+        "hydrationEffect": "공식 설명은 보습 보조 원료 특성을 구분 표시. 동일 제품의 수분도 측정 원문과 피부타입별 정량 결과 미확인.",
+        "sensoryFinish": "공식 설명은 쫀쫀한 발림·산뜻한 사용감. 적격 동일 SKU 및 처방 후기 집계와 체감 수분감 단계 미확인.",
+        "brand": "미구하라",
+        "market": "KR",
+        "sourceKey": "miguhara:670",
+        "identityMatch": "최신 main 및 운영의 lookup:miguhara:670을 국내 공식 상품번호, 오리진 정확 명명과 35mL·국내 상세에 대조함. 공식 국내 고시 제조업자 (주)뉴앤뉴, 책임판매업자 (주)겟뷰티. 브랜드 표시 50개 전성분을 찾음.",
+        "issuer": "(주)겟뷰티",
+        "officialDisplayedIngredientsSha256": "cdaaae65b4788c058cb019201368f274ffe64a2c9d512849da2550129117fe52",
+        "formulaFingerprintFormat": "공식 상세의 전성분 셀을 쉼표 뒤 공백 기준으로 구분하고 LF로 연결한 UTF-8 표시 지문. 배합이나 제조 배치 식별자가 아님.",
+        "volumeAndPackageStatus": "공식 상세에 연결된 안내에서 35mL의 포장 디자인만 변경되고 기존 성분·품질은 동일하다고 명시. 본문 FAQ는 40mL가 별도 제품임을 명시하므로 양쪽 SKU·처방 이력 별도 유지.",
+        "saleStatus": "공식몰 구조화 InStock 및 구매 버튼 확인. 주문 완료 확인은 하지 않음.",
+        "ingredientDisclosureUrl": "https://www.miguhara.com/product/detail.html?product_no=670",
+        "ingredientDisclosureKind": "책임판매업자 국내 공식몰 상품정보 제공고시 텍스트",
+        "representativeImageUrl": "https://www.miguhara.com/web/product/medium/202412/6e3a4e9885107e2689860ed2a7121fec.jpg",
+        "purchaseDetailUrl": "https://www.miguhara.com/product/detail.html?product_no=670",
+        "handoff": "표시 전성분 미확인 상태였던 최근 보고서에 35mL 고시 근거 인계. 포장 변경 이력 유지. 40mL 처방·농도는 독립 확인."
+      },
+      "limitations": "포장 변경 사실과 국내 고시를 확인했다. 출고 배치·바코드, 추천 적합도와 자극·병용 안전, 정량 보습효과 및 적격 사용감은 별도 검수 대기."
+    },
+    {
+      "lookupId": "lookup:miguhara:1299",
+      "domesticSku": "1299",
+      "name": "미구하라 울트라 화이트닝 앰플",
+      "volume": "40mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T23:23:34Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=1299",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=670",
+          "kind": "official_domestic_distinct_formula_variant_notice"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=175",
+          "kind": "official_ampoule_category"
+        },
+        {
+          "url": "https://www.miguhara.com/web/product/medium/202405/6748c652e44163f489e23a573cefb67a.jpg",
+          "kind": "official_same_sku_primary_image"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "kind": "official_formula_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.f8a2ef0e.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "공식 앰플 카테고리와 40mL 앰플 제형을 확인. 40mL 고유 사용 설명과 당김·유분별 수분감 단계 미확인.",
+        "keyIngredientsAndUse": "40mL 동일 SKU의 한글 법정 전성분·기능성 성분 농도 미확인. 35mL 4%나 수분 보조 성분을 이 제품에 연결하지 않음.",
+        "hydrationEffect": "동일 제품 보습 인체시험 원문 미확인.",
+        "sensoryFinish": "동일 버전의 적격 후기 집계 및 체감 단계 미확인.",
+        "brand": "미구하라",
+        "market": "KR",
+        "sourceKey": "miguhara:1299",
+        "identityMatch": "공식 앰플 목록·구매 상세 및 운영 검색에서 해당 브랜드의 별도 상품번호 1299, 오리진 표기 없는 정확한 제품명 및 40mL를 대조함.",
+        "volumeAndPackageStatus": "겟뷰티 공식몰의 오리진 35mL FAQ에서 40mL는 단순 증량이 아닌 별도 제품이라고 확인. 40mL의 독립 처방과 출시 세대는 미확인.",
+        "saleStatus": "공식몰 40mL SKU 1299의 InStock과 구매 버튼 확인. 이 상품과 기획·특가 669의 실제 출고 처방을 합치지 않는다.",
+        "ingredientDisclosureUrl": null,
+        "representativeImageUrl": "https://www.miguhara.com/web/product/medium/202405/6748c652e44163f489e23a573cefb67a.jpg",
+        "purchaseDetailUrl": "https://www.miguhara.com/product/detail.html?product_no=1299",
+        "handoff": "40mL 국내 법정표시와 책임판매업자·바코드를 동일 SKU의 공개 라벨/고시와 연결할 때까지 처방·추천 검수 대기."
+      },
+      "limitations": "공식 페이지는 구매 상세를 확인하는 근거다. 같은 국내 40mL 전성분, 법정 라벨·책임판매업자, 사용감·추천 근거가 필요하다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "미구하라 공식 전체·기초 카테고리 수집 경로 대조",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T23:23:34Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=167",
+          "kind": "official_all_products_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=175",
+          "kind": "official_category_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=176",
+          "kind": "official_category_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=177",
+          "kind": "official_category_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=179",
+          "kind": "official_category_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=180",
+          "kind": "official_category_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=182",
+          "kind": "official_category_listing"
+        },
+        {
+          "url": "https://www.miguhara.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://www.miguhara.com/sitemap.xml",
+          "kind": "official_sitemap"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "kind": "public_official_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.f8a2ef0e.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "미구하라",
+        "market": "KR",
+        "officialPath": "https://www.miguhara.com/product/list.html?cate_no=167",
+        "discoveryPath": "공식 홈 전체 167 및 메뉴의 클렌징 176, 토너 177, 앰플 175, 에센스 179, 크림 180, 선케어 182.",
+        "access": "전체·카테고리 공개 HTTPS 응답 확인. 일반 robots 규칙에서 목록을 막지 않음. 공개 sitemap.xml은 URL 161개의 urlset이며 하위 인덱스 아님. 전체 첫 화면 106개 상품 링크, 다음 페이지 링크 없음. 페이지 2·3 응답에서 상품 링크 없음.",
+        "coverage": "최신 아티팩트 46764629505는 7경로 확인·유효 7·등록 44, listedPathsExhausted=false. 브랜드 설정의 175·176·177·178·179·180·182 전부 unsupportedPaths에 있고 unavailablePaths·blockedPaths·deferredPaths·emptyPages는 비어 있음. 공개 HTML의 상품 목록이 보이는 경로임.",
+        "catalogMatch": "기초 카테고리 6개에서 상품 링크 45개(모두 전체 목록에도 있음), 그중 37개가 운영 lookup 자료에 있음. 미일치 가운데 클렌징 289 데일리 애플 버블 폼 오리진 200mL, 토너 249 울트라 화이트닝 퍼펙션 스킨 오리진 400mL 및 1053 비타 인텐시브 스킨 오리진 400mL는 공개 목록 경로에서 추가 상세 확인이 필요한 후보. 팩·묶음·눈가 제품은 포함 근거로 세지 않음.",
+        "handoff": "다음 공식 수집 검토에 접근 가능한 전체 경로와 카테고리의 상품 링크, 미일치 단품 후보를 전달. 기한 표시 선케어 등은 동일 국내 제품·용도 및 SPF/PA 검수 대기."
+      },
+      "limitations": "45개는 목록의 상품 링크 수이고 해당 상품 전부의 얼굴 사용 부위, 바코드·용량별 중복, 실재고 및 기초 5종 전체 전수 검수는 미실시."
     }
   ]
 }
