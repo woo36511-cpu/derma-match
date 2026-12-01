@@ -88,6 +88,15 @@ test("skincare search omits fragrance and makeup but retains masks", () => {
   expect(getRoutineLookupProduct("lookup:thesaem:0000000685")?.category).toBe("mask");
 });
 
+test("adult facial search excludes child, scalp and hand products while preserving saved IDs", () => {
+  for (const id of ["lookup:aestura:1100", "lookup:goongbe:157", "lookup:benton:729", "lookup:tocobo:136"]) {
+    const saved = getRoutineLookupProduct(id);
+    expect(saved?.id).toBe(id);
+    expect(searchRoutineProducts(saved.name).matches.map(product => product.id)).not.toContain(id);
+  }
+  expect(searchRoutineProducts("포 맨 1025 독도 올인원 젤로션").matches.map(product => product.id)).toContain("lookup:roundlab:234");
+});
+
 test("routine lookup accepts mixed-language brand names, compact queries, and isolated typos", () => {
   const expected = expect.objectContaining({ name: expect.stringContaining("굿모닝 젤 클렌저") });
   expect(searchRoutineProducts("굿모닝젤클렌저COSRX").matches).toContainEqual(expected);

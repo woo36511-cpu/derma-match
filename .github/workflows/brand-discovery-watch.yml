@@ -15,6 +15,7 @@ on:
       - 'scripts/audit-product-catalog.cjs'
       - 'src/data/catalogRecommendationApprovals.json'
       - 'src/utils/catalogQualification.js'
+      - 'src/utils/getAdultFacialScopeIssue.js'
   workflow_dispatch:
 
 permissions:

@@ -1,4 +1,5 @@
 import { isDiscontinued } from "./discontinuedProducts";
+import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue.js";
 
 export const PRODUCT_CARE_AXES = ["hydrationSupport", "lightweightFit", "soothingSupport", "congestionSupport", "barrierSupport"];
 export const RECOMMENDATION_RULE_VERSION = "verified-product-fit-v6-facial-use";
@@ -14,6 +15,8 @@ export function getFacialUseIssue(product) {
   const scope = product.usageArea;
   const purpose = [product.name, product.category, product.description, product.usage?.when].join(" ");
   if (scope === "body_only" || bodyOnly.test(purpose)) return "바디 전용 제품";
+  const adultScopeIssue = getAdultFacialScopeIssue(product);
+  if (adultScopeIssue) return adultScopeIssue;
   if (scope === "face" || scope === "face_and_body") return null;
   if (scope === "unverified" || unresolvedFacialUseIds.has(String(product.id)) || bodyCare.test(purpose)) {
     return "얼굴 사용 범위 확인 부족";

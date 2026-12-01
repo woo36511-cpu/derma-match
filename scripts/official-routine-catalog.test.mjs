@@ -4,6 +4,14 @@ import { collectStoreCatalog, extractOfficialListings, stores } from "./sync-off
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
+test("facial catalog rejects identifiable baby, scalp and diaper products", () => {
+  const store = { brand: "궁중비책", domain: "goongbe.com", type: "cafe" };
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(1, "모이스처 페이셜 크림 50ml") + row(2, "프리뮨 레드 수딩 세럼 30ml") +
+    row(3, "베이비 페이스 로션 80ml") + row(4, "스칼프 세럼 30ml") + row(5, "다이애퍼 크림 40ml");
+  assert.deepEqual(extractOfficialListings(html, "goongbe", store).map(p => p.id), ["lookup:goongbe:1"]);
+});
+
 test("Leaders lists its own facial products and excludes other brands and foot products", () => {
   const store = { brand: "리더스코스메틱", domain: "leaderscosmetics.com", type: "cafe" };
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}" src="/web/product/photo.jpg"></a>`;

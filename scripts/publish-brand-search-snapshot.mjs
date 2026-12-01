@@ -1,5 +1,6 @@
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
+import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile } from "node:fs/promises";
 import { officialListingImage, stores } from "./sync-official-routine-catalog.mjs";
 
@@ -35,6 +36,7 @@ for (const candidate of fresh.products) {
   const store = match && Object.hasOwn(catalogStores, match[1]) && catalogStores[match[1]];
   if (!store || (!store.sourceMarket && !(store.type === "tonymoly" ? /^\d{12,24}$/ : /^\d{1,12}$/).test(match[2])) || candidate.brand !== store.brand || typeof candidate.name !== "string" || !candidate.name.trim() ||
       candidate.name.length > 128 || isFragranceProduct(candidate.name) || !["cleanser", "toner", "serum", "moisturizer", "sunscreen"].includes(candidate.category)) continue;
+  if (getAdultFacialScopeIssue(candidate)) continue;
   if (!Object.hasOwn(stores, match[1]) && !existing.brands?.[match[1]]?.officialCatalogUrl &&
       !(fresh.brands?.[match[1]]?.fetchedListings >= 2 && fresh.brands[match[1]].name === store.brand)) continue;
   let url;
@@ -60,7 +62,7 @@ for (const candidate of fresh.products) {
       typeof candidate.volume === "string" && /^\d+(?:\.\d+)?(?:ml|g|매)$/.test(candidate.volume) ? { volume: candidate.volume } : {}),
     officialUrl: url.href, ...(store.sourceMarket && { sourceMarket: store.sourceMarket }), ...(image && { image }) });
 }
-const publishedKeys = new Set([...items.keys()].map(id => id.split(":")[1]));
+const publishedKeys = new Set([...items.values()].filter(item => !getAdultFacialScopeIssue(item)).map(item => item.id.split(":")[1]));
 const newBrands = Object.fromEntries(Object.entries(fresh.brands ?? {}).filter(([key, metadata]) =>
   !Object.hasOwn(stores, key) && Object.hasOwn(catalogStores, key) && publishedKeys.has(key) &&
   metadata?.name === catalogStores[key].brand && metadata.fetchedListings >= 2 &&

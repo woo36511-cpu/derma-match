@@ -3,6 +3,7 @@ import lookup from "../data/routineLookupProducts.json";
 import officialProductPhotos from "../data/officialProductPhotos.json";
 import expansion from "../data/routineLookupExpansion.json";
 import isFragranceProduct from "./isFragranceProduct.js";
+import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue.js";
 import { products } from "../data/products";
 
 export const routineLookupCategories = {
@@ -45,6 +46,7 @@ const reviewedEntries = products.filter(product => categories[product.category] 
     category: categories[product.category],
     volume: product.volume,
     aliases: product.aliases,
+    usageArea: product.usageArea,
     image: product.image,
     officialUrl: product.evidence?.sources?.find(source =>
       source.sourceType === "official_domestic_product_page" && source.url?.startsWith("https://"),
@@ -86,10 +88,11 @@ const entries = [...base, ...additional, {
   officialUrl: "https://iope.com/product/detail.html?product_no=37",
 }].map(product => ({ ...product, image: product.image || officialProductPhotos[product.id], allInOne: /올인원|allinone/.test(normalize(product.name)) }));
 const entriesById = new Map(entries.map(product => [product.id, product]));
+const searchableEntries = entries.filter(product => !getAdultFacialScopeIssue(product));
 
 const searchWords = text => text.normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
 
-const index = entries.map(product => {
+const index = searchableEntries.map(product => {
   const labels = [product.name, ...(product.aliases ?? [])];
   const names = [...labels, ...(product.volume ? [`${product.name} ${product.volume}`] : [])].map(normalize);
   const brands = [product.brand, product.brandAlias, brandAliases[product.brand]].filter(Boolean);
@@ -115,8 +118,8 @@ function isOneEditAway(query, word) {
     : shorter.slice(index) === longer.slice(index + 1);
 }
 
-export const routineLookupCount = entries.length;
-export const officialExpansionCount = additional.length;
+export const routineLookupCount = searchableEntries.length;
+export const officialExpansionCount = additional.filter(product => !getAdultFacialScopeIssue(product)).length;
 
 export function exactRoutineLookupProducts(name, category) {
   const key = normalize(name);
@@ -126,7 +129,7 @@ export function exactRoutineLookupProducts(name, category) {
 export function searchRoutineProducts(query, limit = 12, allInOneOnly = false, categories) {
   const normalized = normalize(query);
   if (allInOneOnly && !normalized) {
-    const matches = entries.filter(product => product.allInOne && (!categories || categories.includes(product.category)));
+    const matches = searchableEntries.filter(product => product.allInOne && (!categories || categories.includes(product.category)));
     return { total: matches.length, matches: matches.slice(0, limit) };
   }
   if (normalized.length < 2) return { total: 0, matches: [] };
