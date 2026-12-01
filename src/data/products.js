@@ -4937,23 +4937,17 @@ export const products = [
     "name": "라로슈포제 에빠끌라 퓨리파잉 포밍 젤+M",
     "brand": "라로슈포제",
     "category": "cleanser",
-    "hydrationLevel": 8,
     "texture": "fresh",
-    "concerns": [
-      "sebum"
-    ],
+    "concerns": [],
     "ingredients": [
       "징크피씨에이"
     ],
-    "skinTypes": [
-      "지성",
-      "수부지"
-    ],
+    "skinTypes": [],
     "description": "징크PCA를 포함한 거품형 젤 세안제. 향료를 포함합니다.",
     "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/b87f/e7a265f06a3c28bded0932c27e6675b66c428d376fbfacc5ad75f653ae7b.jpg",
     "link": "https://www.larocheposay.co.kr/product/view/4418.do",
     "sensitivitySafe": false,
-    "beginnerFriendly": true,
+    "beginnerFriendly": false,
     "seasons": [
       "spring",
       "summer"
@@ -4965,8 +4959,6 @@ export const products = [
       "건성·민감 피부는 세정력이 강하게 느껴질 수 있음"
     ],
     "ratingTags": [
-      "지성",
-      "유분관리",
       "클렌징젤"
     ],
     "usageType": "cleanser",
@@ -4980,7 +4972,7 @@ export const products = [
       "howToUse": [
         "손을 먼저 깨끗하게 씻습니다.",
         "손에 물을 묻힌 뒤 제품을 덜어 충분히 거품을 냅니다.",
-        "얼굴 전체를 30초 정도 부드럽게 문질러 세안합니다.",
+        "얼굴을 부드럽게 마사지하듯 세안합니다.",
         "미온수로 충분히 헹궈냅니다."
       ],
       "caution": [
@@ -4997,14 +4989,18 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
           "url": "https://www.larocheposay.co.kr/product/view/4418.do"
+        },
+        {
+          "sourceType": "official_domestic_product_page",
+          "url": "https://www.larocheposay.co.kr/product/view/4693.do"
         }
       ],
-      "note": "국내 퓨리파잉 포밍 젤+M 200ml 처방 20개입니다. 향료가 있으며 세안제의 노폐물·유분 세정과 여드름 치료를 구분합니다."
+      "note": "국내 엘오케이 공식 판매 200ml, 상품 페이지 4418·4693의 전성분 20종과 기존 +M 처방이 일치한다."
     },
     "fullIngredients": [
       "정제수",
@@ -5037,18 +5033,11 @@ export const products = [
         "sourceType": "official_full_ingredient_list"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 2,
-      "lightweightFit": 9,
-      "soothingSupport": 1,
-      "congestionSupport": 1,
-      "barrierSupport": 0
-    },
     "clinicalEvidence": {
       "sourceType": "not_verified",
       "humanStudyAvailable": null,
       "studies": [],
-      "note": "완제품 인체적용시험 상세를 확보하지 못했습니다. 원료 설명·저자극 표기·사용감 후기에서 효능 수치를 추정하지 않습니다."
+      "note": "호주 공식몰의 42명 4주 자료는 면포·뾰루지 평가 요약이다. 국내 200ml 시험 배치, 대조군과 세안 후 수분량은 미확인이다."
     },
     "catalogIdentity": {
       "previousName": "라로슈포제 에빠끌라 퓨리파잉 포밍 젤",
@@ -5058,23 +5047,20 @@ export const products = [
       "note": "국내 퓨리파잉 포밍 젤+M 200ml 처방 20개입니다. 향료가 있으며 세안제의 노폐물·유분 세정과 여드름 치료를 구분합니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
-        "brand_reported_human_evidence",
-        "internal_care_profile",
+        "human_evidence_applicability",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "유분이 많을 때 비교할 거품형 세안제다. 국내 공식 고시의 징크피씨에이·석류과피추출물 및 향료를 확인했다. 이 국내 200ml의 세안 후 수분량·당김, 피지 생성 변화와 피부별 내약도는 미확인이다.",
       "remainingGaps": [
-        "purchase_link",
-        "price",
-        "human_study_details"
+        "same_formula_postwash_hydration_and_tolerability",
+        "same_version_review_sample"
       ]
     },
     "isAvailable": true
@@ -6482,11 +6468,8 @@ export const products = [
     "name": "라운드랩 소나무 진정 시카 토너",
     "brand": "라운드랩",
     "category": "toner",
-    "hydrationLevel": 9,
     "texture": "light",
     "concerns": [
-      "hydration",
-      "soothing",
       "deadskin",
       "texture"
     ],
@@ -6497,12 +6480,7 @@ export const products = [
       "PHA",
       "LHA"
     ],
-    "skinTypes": [
-      "지성",
-      "수부지",
-      "민감성",
-      "복합성"
-    ],
+    "skinTypes": [],
     "description": "PHA·LHA와 소나무잎·병풀추출물을 함유한 피부결 관리 토너",
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492q90trim/image/1025_amir_coupang_oct_80k/b56e/a3dac60206c68d62cac469185e5ce5dd83b73e6a525749a1c4aa7d6f6bbf.jpg",
     "link": "https://link.coupang.com/a/gtkDSvmYcm",
@@ -6516,11 +6494,12 @@ export const products = [
     "price": 0,
     "volume": "250ml",
     "shortReason": "각질 성분이 있어 별도 관리 단계에서 고려",
-    "caution": [],
+    "caution": [
+      "다른 각질 관리 제품과 같은 날 겹쳐 쓰지 않도록 조절하세요."
+    ],
     "ratingTags": [
-      "진정",
-      "민감 지성",
-      "가벼운 토너"
+      "워터 토너",
+      "PHA·LHA 함유"
     ],
     "usageType": "toner",
     "usageAmount": {
@@ -6550,7 +6529,7 @@ export const products = [
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -6561,7 +6540,7 @@ export const products = [
           "url": "https://ai.esmplus.com/roundlab/LOCAL/P/LT_P250/LT_P250_03.jpg"
         }
       ],
-      "note": "국내 공식 전성분에 판테놀이 없어 제거했습니다. PHA(글루코노락톤)와 LHA(카프릴로일살리실릭애씨드)를 명시하고 기본 수분 루틴에서 제외합니다. 복합원료 함량을 순수 유효성분으로 합산하지 않습니다."
+      "note": "공식 국내 SKU 219의 250ml 전성분 24종이 기존 고시와 일치한다. 시카 복합원료 이름과 개별 공개 함량을 구분했다."
     },
     "fullIngredients": [
       "정제수",
@@ -6661,37 +6640,28 @@ export const products = [
         "sourceType": "official_domestic_full_ingredient_list"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 6,
-      "lightweightFit": 9,
-      "soothingSupport": 4,
-      "congestionSupport": 2,
-      "barrierSupport": 0
-    },
     "clinicalEvidence": {
       "sourceType": "not_verified",
       "humanStudyAvailable": null,
       "studies": [],
-      "note": "완제품 인체적용시험 상세를 확보하지 못했습니다. 원료 설명·저자극 표기·사용감 후기에서 효능 수치를 추정하지 않습니다."
+      "note": "공식 상세에 Dermatest 30명 단회 첩포 자료와 국내 피부 자극시험 요약이 있다. 보습·각질 지표 대조와 현행 판매 배치의 반복 사용 근거는 미확인이다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
-        "brand_reported_human_evidence",
-        "internal_care_profile",
+        "human_evidence_applicability",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "각질이 신경 쓰일 때 비교할 워터 토너다. 글루코노락톤·카프릴로일살리실릭애씨드 농도와 이 제품의 각질·보습 효과, 피부별 반복 사용 적합도가 미확인이다. 공식 단회 첩포 자료로 수분감 단계나 민감 피부 추천을 부여하지 않는다.",
       "remainingGaps": [
-        "purchase_link",
-        "price",
-        "human_study_details"
+        "same_formula_moisture_and_exfoliation",
+        "same_formula_repeated_use_tolerability",
+        "same_version_review_sample"
       ]
     },
     "isAvailable": true
