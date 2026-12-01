@@ -3216,6 +3216,459 @@
         }
       },
       "limitations": "공식 판매처 및 화해의 후기 집계 허용, 200mL 국내 병원판매제품 SKU와 후기 시료의 배치·기간 연결이 필요하다. 제조사 인체시험 설문을 소비자 후기의 체감 보습 점수로 사용하지 않았다."
+    },
+    {
+      "lookupId": "lookup:numbuzin:26",
+      "domesticSku": "26",
+      "name": "넘버즈인 1번 판토텐산 액티브 수딩크림",
+      "volume": "80ml",
+      "formulaVersion": "0e82fb280f6a34d6991375943b189ca667f24e9c821c9975126697dfe4dd02b2",
+      "checkedAt": "2026-12-01T23:38:24Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+          "kind": "official_domestic_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/a79bc5622a0ee828fc3533417407a814fb444190/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+          "kind": "reused_formula_identity_crosscheck"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.f8a2ef0e.js",
+          "kind": "production_bundle_lookup_identity"
+        },
+        {
+          "url": "https://numbuzin.com/member/agreement.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200480",
+          "kind": "public_product_option_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/61938",
+          "kind": "public_product_option_metadata"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+          "sourceCheckedAt": "2026-12-02T05:33:17+09:00",
+          "ledgerCheckedAt": "2026-12-02",
+          "formulaMatch": "공식 단품 SKU 26·80ml와 국내 표시 처방 해시가 main 원장·공식 전성분 보고서·인체시험 인계의 식별값과 일치. 사진 인계는 동일 공식 SKU·용량과 단품 외관 확인에만 재사용."
+        },
+        "comparison": {
+          "mainSha": "d94129c46b67d1dd4fe77d226802a542d850961b",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "catalogReviewQueue": "lookup ID 및 국내 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 용량·표시 해시, formulaChanged=false",
+          "openProductReview": "열린 제품 검수 PR 제목·관련 변경 파일에서 동일 대상 근거 작업을 확인하지 못함.",
+          "productionBundle": "main.f8a2ef0e.js",
+          "newVerification": "후기 출처의 원문 약관과 공개 판매 옵션/품목 메타데이터만 확인했다."
+        },
+        "recommendation": {
+          "id": 116,
+          "status": "recheck_hold",
+          "catalogAuditReviewedAt": "2026-12-02",
+          "volume": "80ml",
+          "reviewExperiencePresent": false,
+          "productionReviewedAt": "2026-12-02",
+          "productionVolume": "80ml",
+          "productionReviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "넘버즈인 공식몰",
+            "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+            "policyUrl": "https://numbuzin.com/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제22조는 몰 저작물·귀속 정보의 영리 이용에 사전 승낙을 요구한다. 공개 약관에서 외부 후기 집계 허용과 후기별 현행 출고 처방을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200480",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제29조의 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 올리브영은 80mL에 패드 6매가 포함된 기획 상품이다. 공식몰 26 단품과 출고 처방 및 개별 후기의 대상 품목이 확인되지 않았다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/61938",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 이용약관의 서비스 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 80mL 동일명 쇼핑 상품의 판매 항목은 확인했지만 후기의 처방·출고 배치·기간은 공개 상품 메타데이터와 연결되지 않는다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사전 승인 및 동일 버전 요건을 확인하지 못해 후기 본문을 조사·채택·개별 제외하지 않았다. 소비자 표본 기간과 사용감 수치는 산출하지 않았다. 브랜드의 수분감 설문은 인체시험 요약이며 소비자 후기 표본으로 세지 않았다."
+        }
+      },
+      "limitations": "공식몰/플랫폼의 집계 허용 또는 승인된 API와 후기별 국내 SKU·용량·처방·출고 기간의 연결이 필요하다. 이 기록은 승인 데이터가 아니며 사용감 점수 및 효능·안전성 판단에 적용할 수 없다."
+    },
+    {
+      "lookupId": "lookup:numbuzin:28",
+      "domesticSku": "28",
+      "name": "넘버즈인 1번 판토텐산 액티브업 수딩세럼",
+      "volume": "50ml",
+      "formulaVersion": "8ca5fa0881100c05ac62bf2a6bbae8ff93aaa6cc3d70a3678c8614f8c12a06a2",
+      "checkedAt": "2026-12-01T23:38:24Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C%EC%97%85-%EC%88%98%EB%94%A9%EC%84%B8%EB%9F%BC-50ml/28/",
+          "kind": "official_domestic_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/a79bc5622a0ee828fc3533417407a814fb444190/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+          "kind": "reused_formula_identity_crosscheck"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.f8a2ef0e.js",
+          "kind": "production_bundle_lookup_identity"
+        },
+        {
+          "url": "https://numbuzin.com/member/agreement.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204306",
+          "kind": "public_product_option_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/61936",
+          "kind": "public_product_option_metadata"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C%EC%97%85-%EC%88%98%EB%94%A9%EC%84%B8%EB%9F%BC-50ml/28/",
+          "sourceCheckedAt": "2026-12-02T06:36:27+09:00",
+          "ledgerCheckedAt": "2026-12-02",
+          "formulaMatch": "공식 단품 SKU 28·50ml와 국내 표시 처방 해시가 main 원장·공식 전성분 보고서·인체시험 인계의 식별값과 일치. 사진 인계는 동일 공식 SKU·용량과 단품 외관 확인에만 재사용."
+        },
+        "comparison": {
+          "mainSha": "d94129c46b67d1dd4fe77d226802a542d850961b",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "catalogReviewQueue": "lookup ID 및 국내 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 용량·표시 해시, formulaChanged=false",
+          "openProductReview": "열린 제품 검수 PR 제목·관련 변경 파일에서 동일 대상 근거 작업을 확인하지 못함.",
+          "productionBundle": "main.f8a2ef0e.js",
+          "newVerification": "후기 출처의 원문 약관과 공개 판매 옵션/품목 메타데이터만 확인했다."
+        },
+        "recommendation": {
+          "id": 117,
+          "status": "recheck_hold",
+          "catalogAuditReviewedAt": "2026-12-02",
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "productionReviewedAt": "2026-12-02",
+          "productionVolume": "50ml",
+          "productionReviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "넘버즈인 공식몰",
+            "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C%EC%97%85-%EC%88%98%EB%94%A9%EC%84%B8%EB%9F%BC-50ml/28/",
+            "policyUrl": "https://numbuzin.com/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제22조는 몰 저작물·귀속 정보의 영리 이용에 사전 승낙을 요구한다. 공개 약관에서 외부 후기 집계 허용과 후기별 현행 출고 처방을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204306",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제29조의 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 올리브영 상품명과 50mL는 일치하지만 후기가 국내 공식 28의 동일 처방 출고분인지 확인되지 않았다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/61936",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 이용약관의 서비스 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 50mL 동일명 쇼핑 상품. 공개 자동 요약의 집계 대상과 기간, 로트 및 중복·제공 제외가 연결되지 않아 가져오지 않았다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사전 승인 및 동일 버전 요건을 확인하지 못해 후기 본문을 조사·채택·개별 제외하지 않았다. 소비자 표본 기간과 사용감 수치는 산출하지 않았다. 브랜드의 수분감 설문은 인체시험 요약이며 소비자 후기 표본으로 세지 않았다."
+        }
+      },
+      "limitations": "공식몰/플랫폼의 집계 허용 또는 승인된 API와 후기별 국내 SKU·용량·처방·출고 기간의 연결이 필요하다. 이 기록은 승인 데이터가 아니며 사용감 점수 및 효능·안전성 판단에 적용할 수 없다."
+    },
+    {
+      "lookupId": "lookup:numbuzin:31",
+      "domesticSku": "31",
+      "name": "넘버즈인 2번 딥클린 생크림 클렌징폼",
+      "volume": "120ml",
+      "formulaVersion": "d87b0c9b208de42ec1d318b2487d3e19cc658067a6da6d61aa0fe59cbc0dccf6",
+      "checkedAt": "2026-12-01T23:38:24Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/2%EB%B2%88-%EB%94%A5%ED%81%B4%EB%A6%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/31/",
+          "kind": "official_domestic_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/a79bc5622a0ee828fc3533417407a814fb444190/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+          "kind": "reused_formula_identity_crosscheck"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.f8a2ef0e.js",
+          "kind": "production_bundle_lookup_identity"
+        },
+        {
+          "url": "https://numbuzin.com/member/agreement.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165751",
+          "kind": "public_product_option_metadata"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://numbuzin.com/product/2%EB%B2%88-%EB%94%A5%ED%81%B4%EB%A6%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/31/",
+          "sourceCheckedAt": "2026-12-02T06:36:27+09:00",
+          "ledgerCheckedAt": "2026-12-02",
+          "formulaMatch": "공식 단품 SKU 31·120ml와 국내 표시 처방 해시가 main 원장·공식 전성분 보고서·인체시험 인계의 식별값과 일치. 사진 인계는 동일 공식 SKU·용량과 단품 외관 확인에만 재사용."
+        },
+        "comparison": {
+          "mainSha": "d94129c46b67d1dd4fe77d226802a542d850961b",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "catalogReviewQueue": "lookup ID 및 국내 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 용량·표시 해시, formulaChanged=false",
+          "openProductReview": "열린 제품 검수 PR 제목·관련 변경 파일에서 동일 대상 근거 작업을 확인하지 못함.",
+          "productionBundle": "main.f8a2ef0e.js",
+          "newVerification": "후기 출처의 원문 약관과 공개 판매 옵션/품목 메타데이터만 확인했다."
+        },
+        "recommendation": {
+          "id": 118,
+          "status": "recheck_hold",
+          "catalogAuditReviewedAt": "2026-12-02",
+          "volume": "120ml",
+          "reviewExperiencePresent": false,
+          "productionReviewedAt": "2026-12-02",
+          "productionVolume": "120ml",
+          "productionReviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/d94129c46b67d1dd4fe77d226802a542d850961b/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "넘버즈인 공식몰",
+            "url": "https://numbuzin.com/product/2%EB%B2%88-%EB%94%A5%ED%81%B4%EB%A6%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/31/",
+            "policyUrl": "https://numbuzin.com/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제22조는 몰 저작물·귀속 정보의 영리 이용에 사전 승낙을 요구한다. 공개 약관에서 외부 후기 집계 허용과 후기별 현행 출고 처방을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165751",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제29조의 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 올리브영은 120mL 두 개 구성으로 확인했다. 단품 공식 SKU 31과 후기별 구성·처방·버전 기간을 맞추지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사전 승인 및 동일 버전 요건을 확인하지 못해 후기 본문을 조사·채택·개별 제외하지 않았다. 소비자 표본 기간과 사용감 수치는 산출하지 않았다. 공식몰의 거품 설명은 세안 후 당김·잔여감을 확인한 소비자 표본에 포함하지 않았다."
+        }
+      },
+      "limitations": "공식몰/플랫폼의 집계 허용 또는 승인된 API와 후기별 국내 SKU·용량·처방·출고 기간의 연결이 필요하다. 이 기록은 승인 데이터가 아니며 사용감 점수 및 효능·안전성 판단에 적용할 수 없다."
     }
   ]
 }
