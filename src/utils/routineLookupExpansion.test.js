@@ -89,7 +89,7 @@ test("skincare search omits fragrance and makeup but retains masks", () => {
 });
 
 test("adult facial search excludes child, scalp and hand products while preserving saved IDs", () => {
-  for (const id of ["lookup:aestura:1100", "lookup:goongbe:157", "lookup:benton:729", "lookup:tocobo:136"]) {
+  for (const id of ["lookup:aestura:1100", "lookup:goongbe:157", "lookup:goongbe:158", "lookup:goongbe:159", "lookup:benton:729", "lookup:tocobo:136"]) {
     const saved = getRoutineLookupProduct(id);
     expect(saved?.id).toBe(id);
     expect(searchRoutineProducts(saved.name).matches.map(product => product.id)).not.toContain(id);
@@ -101,6 +101,15 @@ test("the current COSRX clarifying mist SKU keeps its official title searchable 
   const matches = searchRoutineProducts("코스알엑스 아하바하 클래리파잉 토너 미스트 150ml").matches;
   expect(matches.map(product => product.id)).toEqual([49]);
   expect(getRoutineLookupProduct("lookup:cosrx:164")).toBe(matches[0]);
+});
+
+test("neck-specific and export-only products stay out of Korean facial search while their IDs resolve", () => {
+  for (const id of ["lookup:medipeel:2779", "lookup:medipeel:3218"]) {
+    const saved = getRoutineLookupProduct(id);
+    expect(saved?.id).toBe(id);
+    expect(searchRoutineProducts(saved.name).matches.map(product => product.id)).not.toContain(id);
+  }
+  expect(searchRoutineProducts("아브카 프로페셔널 링클 퍼밍 넥크림").matches.map(product => product.id)).toContain("lookup:avca:242");
 });
 
 test("routine lookup accepts mixed-language brand names, compact queries, and isolated typos", () => {
