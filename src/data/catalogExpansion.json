@@ -1427,7 +1427,7 @@
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-11-09",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -1441,8 +1441,8 @@
       "note": "공식몰이 현재 연결하는 국내 상품 상세 이미지 전성분을 확인함. 개별 판매처 재고의 생산 차수·처방 동일성 및 실시간 재고는 미확인. 국내 공식 처방 정보 검수이며 치료 효능·개별 사용자 적합성 검증은 아닙니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-09",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -1454,12 +1454,14 @@
         "retailer_link"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "거품형 세안을 선호하는 중성·복합성의 기본 세안; 제형·보습 역할에 대한 보수적 내부 평가이며 성분 수·리뷰·판매량으로 효능 점수를 만들지 않았습니다.",
+      "careProfileNote": "국내 150ml 공식 표시를 대조했습니다. 씻어낸 뒤 수분감과 피부 상태별 적합도 근거를 기다립니다.",
       "remainingGaps": [
         "clinical_outcome",
         "live_stock",
         "retailer_batch_formula_match",
-        "price"
+        "price",
+        "current_formula_product_fit",
+        "verified_current_version_use_experience"
       ]
     },
     "clinicalEvidence": {

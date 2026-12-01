@@ -3652,7 +3652,7 @@ export const products = [
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -3769,8 +3769,8 @@ export const products = [
       "note": "공식 상세 이미지 근거입니다. 소비자 설문은 효능 수치에서 제외했습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -3781,10 +3781,12 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "국내 250g 60매 공식 처방은 일치합니다. 현행 버전의 수분감·자극 적합도 근거를 더 확인합니다.",
       "remainingGaps": [
         "purchase_link",
-        "price"
+        "price",
+        "current_formula_product_fit",
+        "verified_current_version_use_experience"
       ]
     },
     "isAvailable": true
