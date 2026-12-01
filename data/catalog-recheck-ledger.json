@@ -4031,13 +4031,18 @@
           "url": "https://github.com/woo36511-cpu/derma-match/blob/182bf4a840798c067f4ecbd0ae8ebeaa17cea46f/data/catalog-evidence-handoff.json",
           "checkedAt": "2026-12-02T00:44:22+09:00",
           "status": "sku_volume_matched_photo_and_purchase_metadata_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0eac934b452219dc6bfad4c766035c242b7e9e0b/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T18:34:45Z",
+          "status": "same_kr_sku_volume_formula_no_permitted_experience_sample"
         }
       ],
-      "reason": "공식 국내 유씨엘·더로터스 SKU 1000000017의 에센스 125mL, 사용기한 2028-09-17 고시 전성분 48개와 원장 버전이 일치한다. 검색 용량만 보완한다. 완제품 보습·체감·민감 피부 적합도 확인 및 공식 고시의 세정 여부 확인 전 추천 대기다. 의약품안전나라 공개 조회 503/시간 초과로 심사·보고 번호 미확인.",
+      "reason": "공식 국내 유씨엘·더로터스 SKU 1000000017의 에센스 125mL, 사용기한 2028-09-17 고시 전성분 48개와 원장 버전이 일치한다. 검색 용량만 보완한다. 완제품 보습·체감·민감 피부 적합도 확인 및 공식 고시의 세정 여부 확인 전 추천 대기다. 의약품안전나라 공개 조회 503/시간 초과로 심사·보고 번호 미확인. 사용감 인계의 국내 SKU·용량·처방 해시가 일치했다. 검수 승인 후보로 채택할 후기 표본은 확보되지 않았다.",
       "moistureFit": {
         "target": "당김 및 유분 정도별 수분감 단계 미확인.",
         "objectiveHydration": "글리세린 20% 비교 시험은 각질층 수분 측정값의 증가를 보고했다. 국내 에센스의 함량 및 완제품 보습량·TEWL·지속 시간 미확인.",
-        "perceivedHydration": "체감 수분감 자료 미확인.",
+        "perceivedHydration": "가벼움·체감 보습과 얼굴 피부의 당김·유분별 적합도는 미확인. 사용이 허용되고 같은 처방인 후기 표본 0건.",
         "textureAndFinish": "동일 처방의 발림성과 마무리감 미확인."
       },
       "actives": {
@@ -4066,19 +4071,22 @@
       "caution": "동일 처방 인체 자극·민감 피부 및 병용 평가 미확인. 공식 주의사항은 자극 이상과 상처 부위 사용에 관한 안내를 포함한다.",
       "reviews": {
         "platforms": [
-          "더퓨어로터스 공식 상품·후기 영역"
+          "더퓨어로터스 공식몰",
+          "글로우픽"
         ],
         "from": null,
         "through": null,
         "checked": 0,
         "accepted": 0,
-        "limit": "공개 상품 페이지의 영역만 대조했다. 집계 허용 및 SKU·처방별 확인이 가능한 기간과 개별 후기 표본을 확인하지 못했다."
+        "excluded": 0,
+        "limit": "사용감 인계와 원장의 한국 SKU·125mL·표시 처방 해시가 일치한다. 공개 표시 후기 5건은 국내 제조 배치가 구분되지 않고 외부 집계 사용 허용도 확인되지 않았다."
       },
       "mediaEvidence": {
         "url": "https://github.com/woo36511-cpu/derma-match/blob/182bf4a840798c067f4ecbd0ae8ebeaa17cea46f/data/catalog-evidence-handoff.json",
         "checkedAt": "2026-12-02T00:44:22+09:00",
         "scope": "국내 SKU·용량·공식 상세 URL 일치. 처방 및 추천 평가 자료로 사용하지 않는다."
-      }
+      },
+      "evidenceRecheckedAt": "2026-12-01T18:50:08Z"
     },
     {
       "id": "lookup:etude:42427",
@@ -5965,6 +5973,209 @@
       "reason": "기존 추천 ID 106과 원본 lookup 1332를 대조했다. 국내 30mL 표시 처방과 공개 보습 자료는 기록했다. 보습의 피부 상태별 적합도, 시험 로트, 체감 수분 및 안전 근거가 충분해질 때까지 전체 재검수 통과와 추천 범위 확대를 보류한다. 단종·리뉴얼 근거 없음."
     },
     {
+      "id": "lookup:drg:9639",
+      "name": "닥터지 레드 블레미쉬 수딩 업 선",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "9639 / GS SHOP 1105547536 / 신세계몰 1000729690003",
+        "volume": "50ml",
+        "formulaSha256": "771cb58ab74b9e9723df16f68f7b9dc5cd526bbc1e7339b429e212a2fe041cd2",
+        "label": "한국콜마·엘오케이 국내 50mL 단품의 표시 전성분 56개. 이전 공식 9639와 국내 판매처 단품 두 곳의 표시 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9639",
+          "checkedAt": "2026-12-02",
+          "status": "legacy_official_domestic_50ml_index_matching_full_formula"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1105547536",
+          "checkedAt": "2026-12-02",
+          "status": "gs_domestic_50ml_single_full_56_ingredient_order"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6004",
+          "checkedAt": "2026-12-02",
+          "status": "ssg_same_manufacturer_issuer_full_formula_functional_field_conflict"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750481",
+          "checkedAt": "2026-12-02",
+          "status": "brand_supplied_spf50plus_pa4_on_matching_formula_50ml_bundle"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000518079672",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_50ml_spf50plus_pa4_comparison_different_retailer_sku"
+        },
+        {
+          "url": "https://www.ssfshop.com/Dr-G/GRVW26013046415/good",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_reordered_formula_gtin_candidate_only"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=08809838651789",
+          "checkedAt": "2026-12-02",
+          "status": "gtin_candidate_public_results_unavailable"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4612769a2a836e89c31c2769d85541851a642b7e/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "status": "reused_legacy_id_and_domestic_50ml_issuer"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/8f97c01a5902578e5942b043731e3657641de1fe/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T18:36:44Z",
+          "status": "legacy_sku_and_50ml_identity_matched_trial_batch_unverified"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750481",
+          "checkedAt": "2026-12-01T18:50:08Z",
+          "status": "sun_temperature_summary_and_unrelated_cream_hydration_17_1_percent"
+        }
+      ],
+      "reason": "이전 공식 9639와 GS SHOP·신세계몰 국내 50mL 단품 고시 세 곳의 전체 배열을 공백만 정규화해 비교했다. 구분자로 오인할 수 있는 1,2-헥산다이올을 한 성분으로 세어 인계의 57개를 표시 전성분 56개로 바로잡았다. GS 50mL×2 공급사 표시와 별도 SSG 50mL 판매 자료의 SPF50+ PA++++는 비교 근거다. 확인한 단품 번호의 출고 라벨 원본과 개별 기능성 번호는 미확인이다. 신세계몰의 기능성 해당 없음 표시는 공식 색인·GS의 3중 기능성 표기와 충돌한다. SSF의 상품 코드에서 발견한 GTIN 후보는 GS1 결과를 확인하지 못했고 배열도 달라 적용하지 않았다. 같은 9639의 50mL 시험 인계와 비교했다. 인계의 처방 버전은 공란이며, 원장에 기록된 표시 전성분 56개와 별도로 시험 시료가 이 국내 단품과 같은 처방이라는 근거를 찾지 못했다.",
+      "evidenceRecheckedAt": "2026-12-01T18:50:08Z",
+      "moistureFit": {
+        "target": "성인 얼굴의 자외선 차단 단계. 당김·유분별 보습 적합도 미확인.",
+        "objectiveHydration": "공급사 공개 자료의 수분 17.1% 그래프 각주는 레드 블레미쉬 클리어 수딩 크림을 명시한다. 9639 선크림에 적용하지 않는다. 선크림의 5초 후 표면온도 −4.2°C 요약은 성인 여성 21명·사우나 모사 환경이며 비교군과 시험 배치가 미확인이다.",
+        "perceivedHydration": "공급사 만족도와 피부 온도는 피부 수분량 및 동일 국내 처방의 체감 수분감 표본과 분리했다.",
+        "textureAndFinish": "정확한 제조 배치의 가벼움·끈적임·백탁·마무리감 미확인."
+      },
+      "actives": {
+        "verified": [
+          "국내 비교 고시의 판테놀",
+          "자외선 차단 성분 에칠헥실트리아존 등"
+        ],
+        "purpose": "얼굴에 바르고 남기는 광보호 제형. 국내 판매처 SPF50+ PA++++ 표시와 다른 판매처의 기능성 고시 충돌은 기존 원장에 유지한다.",
+        "concentration": "공급사 11,250ppm 판테놀 표기는 현행 국내 단품 제조 배치 또는 시험 시료와 연결되지 않았다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "doi": "10.1055/s-0031-1300268",
+          "scope": "다른 지질성 덱스판테놀 기제 2종의 7일 무작위 이중눈가림 위약 대조 인체시험에서 각질층 수분 증가 및 TEWL 감소가 보고됐다.",
+          "limit": "공개 초록의 인원·부위·농도와 일회 접촉 시간 미확인. 선크림의 처방·기제·농도 및 자극 시험과 연결하지 않았다."
+        }
+      ],
+      "caution": "일차 자극·민감 피부·하이포알러제닉 시험은 완료 표시까지만 확인했다. 공개 결과와 현행 한국 50mL 단품 시험 배치는 미확인.",
+      "reviews": {
+        "platforms": [
+          "GS SHOP 공급사 상품 상세"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "제조사 만족도와 판매 페이지의 선별 리뷰 문구는 개별 허용 동일 처방 후기 표본에서 제외. 후기 조사 기간이나 제외 사유별 건수는 미산출."
+      }
+    },
+    {
+      "id": "lookup:lemieux:122",
+      "name": "르뮤 효능UP 비타-C 래디언스 세럼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "122 / P00000ES000A",
+        "volume": "30ml",
+        "formulaSha256": "eadae63432278b9f4c672b5d9ffd7b45d5b27436af268556fd5e5463b1efa01b",
+        "label": "국내 르뮤 공식 상세의 효능UP 30mL 세럼 전성분 48개. 현재 출고 배치와 동명 판매처 처방은 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://lemieuxskincare.co.kr/product/detail.html?product_no=122",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_p00000es000a_30ml_full_48_displayed_ingredients"
+        },
+        {
+          "url": "https://jthefloor.co.kr/product/%EB%A5%B4%EB%AE%A4-%EB%B9%84%ED%83%80c-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/7862/",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_30ml_different_ingredient_disclosure_excluded"
+        },
+        {
+          "url": "https://stores.auction.co.kr/lemieuxkorea",
+          "checkedAt": "2026-12-02",
+          "status": "official_distributor_identity_reference"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4612769a2a836e89c31c2769d85541851a642b7e/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:20:58.573Z",
+          "status": "reused_domestic_sku_and_version_conflict"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/fdd6e3a184e4a06810df5b65bb7cada583edfaf4/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T00:44:22+09:00",
+          "status": "reused_official_30ml_identity_previous_out_of_stock"
+        }
+      ],
+      "reason": "시장·사진 인계에서 식별한 공식 효능UP 30mL 상세에서 전체 전성분 48개를 다시 읽었다. 책임판매 유통 경로는 공식 입점점의 ㈜에스제이씨 표기와 대조했다. 동명 30mL의 제이더플로어 고시에는 공식몰 표시의 마그네슘아스코빌포스페이트가 빠지고 향료가 있어 처방을 합치지 않았다. 공식몰 이전 품절 인계 이후 동일 처방의 현재 출고 라벨·개별 바코드 및 미백 기능성 심사·보고 번호는 미확인이다."
+    },
+    {
+      "id": "oy-A000000263428",
+      "name": "라곰 셀럽 마이크로 폼 클렌저",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "올리브영 A000000263428 2입 / A000000145581 단품",
+        "volume": "120ml",
+        "formulaSha256": null,
+        "label": "올리브영 120mL 기획과 단품 확인. 이름과 용량이 같은 국내 판매 고시의 전성분 차이로 정확한 처방 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263428",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_pack_two_120ml_units_formula_unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000145581",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_domestic_120ml_single_ingredient_label_unconfirmed"
+        },
+        {
+          "url": "https://lagom.kr/product/detail.html?cate_no=51&display_group=0&product_no=9",
+          "checkedAt": "2026-12-02",
+          "status": "official_micro_foam_150ml_different_size_excluded"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000533930086",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_set_120ml_micro_foam_disclosure_not_matched_to_oliveyoung"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/92219037?itemId=24126320255&vendorItemId=94490984619",
+          "checkedAt": "2026-12-02",
+          "status": "observed_coupang_120ml_single_option_disclosure_conflict_unverified"
+        }
+      ],
+      "reason": "candidateId oy-A000000263428, sourceKey oliveyoung:A000000263428. 올리브영 단품 비교는 oliveyoung:A000000145581이다. SSG의 120mL 구성품 고시는 정제수·글리세린·팔미틱애씨드 순이며, 쿠팡 120mL 단품 옵션은 정제수·스테아릭애씨드·글리세린 순으로 표시돼 서로 일치하지 않는다. 쿠팡 옵션은 출처 관찰에만 쓰고 국내 공식 유통이나 올리브영 처방 일치 근거로 채택하지 않았다. 라곰 공식 150mL의 성분을 120mL로 승계하지 않았다. 국내 120mL 단품 뒷면 전체 라벨과 GTIN, 기획 구성의 버전 확인이 필요하다."
+    },
+    {
       "id": "lookup:drg:9637",
       "name": "닥터지 그린 마일드 업 선 플러스",
       "checkedAt": "2026-12-02",
@@ -6272,6 +6483,212 @@
         "limit": "공식 제형과 사용법만 확인했다. 해당 분류의 보습·효능·후기 평가 범위 밖."
       },
       "reason": "공식 4g 상세에 다공성 파우더와 퍼프를 이용하는 사용법이 명시된다. 선크림으로 들어온 이 SKU만 검색과 추천 자격에서 제외한다. 표시된 자외선 차단 지수나 판매·단종 상태를 변경하지 않고 기존 lookup ID 조회를 보존한다."
+    },
+    {
+      "id": "lookup:bioderma:1361",
+      "name": "바이오더마 세비엄 로션",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1361",
+        "volume": "200ml",
+        "formulaSha256": "2b1480387668f9a72b968c124aa7ce3a2248c8a917b748ac42382737d23e63e8",
+        "label": "나오스코리아 국내 1361 200mL, 얼굴 도포 토너. 현재 공식 표시 22개와 main·공식 검수 처방 일치.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1361",
+          "checkedAt": "2026-11-30T00:18:39.634Z",
+          "status": "official_domestic_200ml_leave_on_facial_toner"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "checkedAt": "2026-12-01T17:08:24.681Z",
+          "status": "official_formula_review_same_22_ingredient_hash"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-market-status/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T18:18:25.089Z",
+          "status": "reused_domestic_sku_formula_and_sale_status"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T02:41:00+09:00",
+          "status": "reused_official_200ml_product_photo_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/8f97c01a5902578e5942b043731e3657641de1fe/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T18:36:44Z",
+          "status": "regional_trial_domestic_batch_unverified"
+        }
+      ],
+      "moistureFit": {
+        "target": "유분과 세안 후 당김을 함께 느끼는 성인의 토너 단계 후보. 피부 상태별 체감 보습 적합도는 미확인.",
+        "objectiveHydration": "NAOS 영국 자료는 29~65세 건성 또는 중간 수분 상태 10명을 8시간 코르네오메트리로 조사했다고 표시한다. 복합 피부·잡티가 있는 32~40세 23명의 28일 피지 측정은 별도 시험이다. 한국 1361과 시료 코드·배치가 연결되지 않았다.",
+        "perceivedHydration": "동일 처방과 허용을 확인한 후기가 없다. 제조사 매트함 설문을 객관 보습이나 체감 보습 점수로 쓰지 않았다.",
+        "textureAndFinish": "국내 공식 사용법은 세안 후 눈가·입가를 제외하고 화장솜으로 닦듯 바르는 토너. 바른 뒤 가벼움·끈적임과 유분감은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "프로판다이올",
+          "소듐하이알루로네이트",
+          "살리실릭애씨드"
+        ],
+        "purpose": "보습 조성 및 얼굴 각질 관리 성분은 확인했다. 정확한 농도·pH와 현행 완제품 고민별 효능은 미확인.",
+        "concentration": "국내 공식 고시에 개별 농도·pH 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://www.bioderma.co.uk/content/bioderma/gb/en/products/product-page.html/bioderma-lotion-face-toner.html",
+          "scope": "지역 제조사 페이지의 수분 측정 요약 및 28일 피지 변화. 대조군·부위·공개 원보고서·TEWL 미확인.",
+          "limit": "싱가포르 BI 727의 성분·배열은 국내 1361과 다르다. 영국 시험 시료가 국내 처방인지는 확인되지 않았다."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1535287/",
+          "scope": "별도 0.5% 및 2% 살리실릭애씨드 용액·패드와 여드름 관련 인체 자료 검토.",
+          "limit": "국내 1361 토너와 농도·사용량·접촉 시간·기제가 일치하는지 미확인."
+        }
+      ],
+      "reviews": {
+        "platforms": [],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "판매·시험 인계의 0건을 참고했다. 이 배치에서 추가 후기 본문 검수·채택이나 기간 산출은 없었다."
+      },
+      "caution": "표시 향료와 살리실릭애씨드에 대한 민감 피부의 자극·병용 적합성은 해당 국내 완제품에서 미확인.",
+      "reason": "국내 공식 200mL 표시 자료와 판매·사진 인계로 검색 식별을 확인했다. 지역별 표시 처방 차이와 시험 배치 미연결을 기록했고 보습량·피부 상태별 적합도·추천을 보류한다."
+    },
+    {
+      "id": "lookup:drg:4558",
+      "name": "닥터지 레드 블레미쉬 클리어 수딩 액티브 에센스",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "4558 / 구 80mL 본품 1+1",
+        "volume": "80ml",
+        "formulaSha256": null,
+        "label": "구 4558 기획·5136 단품과 현 GS 80mL×2 판매 고시. 현재 국내 단품 처방·배치 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "checkedAt": "2026-12-01T17:08:24.681Z",
+          "status": "official_source_needs_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-market-status/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T17:26:54.153Z",
+          "status": "reused_bundle_volume_and_differing_single_ingredient_disclosures"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/8f97c01a5902578e5942b043731e3657641de1fe/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T18:36:44Z",
+          "status": "reused_supplier_hydration_summary_batch_unconfirmed"
+        }
+      ],
+      "moistureFit": {
+        "target": "세안 후 당기는 성인의 에센스 단계 후보. 유분과 당김 정도별 적합 단계 미확인.",
+        "objectiveHydration": "KC피부임상연구센터의 2021-08-23~2021-08-25 성인 20명 공급사 요약에서 사용 직후 +27.675% 피부 수분을 보고했다. 비교군·부위·측정 단위·TEWL·현행 제조 배치 미확인.",
+        "perceivedHydration": "동일 버전의 허용된 후기 및 실제 제형 마무리 근거 미확인.",
+        "textureAndFinish": "얼굴에 바르고 남기는 에센스의 가벼움·잔여감 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "observedInUnmatchedDisclosures": [
+          "판테놀",
+          "글리세린",
+          "엑토인",
+          "나이아신아마이드"
+        ],
+        "purpose": "같은 이름의 국내 판매처 고시에 성분 배열과 추가 성분 차이가 있다.",
+        "concentration": "현재 출고 단품에 포함된 성분의 개별 농도 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750424",
+          "scope": "공급사 보습과 열 자극 후 표면온도 시험은 별개다. 2019년 KC 첩포 32명 및 P&K 민감 피부 30명은 공개 완료 표시만 둔다.",
+          "limit": "현 출고 단품과 시험품 일치, 표준 보고서·대조군·전체 자극 결과 미확인."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "doi": "10.1055/s-0031-1300268",
+          "scope": "다른 두 지질성 덱스판테놀 기제의 7일 무작위 이중눈가림 위약 대조 인체시험. 각질층 수분·TEWL 측정.",
+          "limit": "국내 단품과 농도·제형·부위·접촉 시간 미연결."
+        }
+      ],
+      "reviews": {
+        "platforms": [],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "이 배치에서 후기 본문을 검수하지 않았다. 사용 허용과 개별 단품 배치 확인 전 점수 보류."
+      },
+      "caution": "2019년 시험 완료 표시는 현재 국내 단품의 민감 피부 적합성 또는 병용 안전성을 확인하지 않는다.",
+      "reason": "구 공식 기획과 80mL 단품을 분리했다. 비교 GS 기획과 현행 단품 고시의 배열 차이를 유지하며 사용 직후 수분 요약을 현행 국내 처방에 적용하지 않았다. 명시적 국내 단종 또는 리뉴얼 근거 없음."
+    },
+    {
+      "id": "lookup:hanyul:120",
+      "name": "한율 어린쑥 클렌징 흡착 팩폼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "120 / 아모레몰 기획 61343의 본품",
+        "volume": "120ml",
+        "formulaSha256": null,
+        "label": "한율 공식 쑥떡팩폼 120mL. 아모레몰 본품 고시는 한국콜마·아모레퍼시픽. 올리브영 기획 본품 출고 처방 대조 대기.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%9D%A1%EC%B0%A9-%ED%8C%A9%ED%8F%BC/120/",
+          "checkedAt": "2026-12-01T18:50:08Z",
+          "status": "official_hanyul_120ml_daily_facial_rinse_off_and_dual_pack_use"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=61343",
+          "checkedAt": "2026-12-01T18:50:08Z",
+          "status": "official_amore_120ml_unit_in_offer_and_domestic_disclosure"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006133",
+          "checkedAt": "2026-12-01T18:50:08Z",
+          "status": "product_discovery_mugwort_option_separate_from_yuzu"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "checkedAt": "2026-12-01T17:08:24.681Z",
+          "status": "exact_volume_needs_review_official_lookup"
+        }
+      ],
+      "moistureFit": {
+        "target": "피지·각질이 고민인 피부의 얼굴 세안 단계. 씻어낸 뒤 피부 상태별 적합도 미확인.",
+        "objectiveHydration": "공식 설명에 ㈜글로벌의학연구센터 2024-02-16~2024-03-06 피지·각질이 고민인 수분 부족 지성 피부 성인 22명의 세안 전후 공개 요약이 있다. 전체 보고서, 비교군, 시험 시료와 이번 유통 포장 배치 미확인.",
+        "perceivedHydration": "세안 후 당김·보습 체감·잔여감의 허용 동일 처방 후기 표본 미확인.",
+        "textureAndFinish": "공식 지침의 데일리 폼과 짧게 올렸다가 헹구는 팩폼 사용은 각각 씻어낸다."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "공식 쑥떡팩폼 설명의 쑥 원료 표기는 세정 용도 대조에 사용했다. 동일 배치의 농도·완제품 여드름 효과는 미확인."
+      },
+      "reviews": {
+        "platforms": [],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "새로 확인한 공식 판매·방법 및 공급사 요약만 대조했다. 동일 버전 후기 본문 검수 및 사용감 점수 없음."
+      },
+      "caution": "팩 사용과 데일리 세안은 사용 시간과 접촉이 다르다. 민감 피부·자극 적합성은 본품과 동일 처방의 근거 확인이 필요하다.",
+      "reason": "한율 공식 SKU 120의 ‘쑥떡팩폼’ 표기, 아모레몰 120mL 본품 및 발견 후보 oy-A000001006133-v1/oliveyoung:A000001006133의 쑥떡 옵션을 연결했다. 이전 검색의 용량 공란에 120mL를 보완한다. 유자 옵션과 증정품을 분리하며 아직 동일 출고 처방과 추천 적합도는 미확인이다."
     }
   ]
 }
