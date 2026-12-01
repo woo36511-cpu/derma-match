@@ -357,6 +357,10 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "pevonia" && ["92", "329", "678", "724"].includes(id)) return null;
   // The Korean Urea 10% labels show a body lotion in two sizes.
   if (storeKey === "sebamed" && ["403", "599"].includes(id)) return null;
+  // Korean Dr. Hauschka lists these as bundles or product options. SKU 569 has conflicting sizes.
+  if (storeKey === "drhauschka" && ["88", "256", "414", "415", "456", "569", "578", "601"].includes(id)) return null;
+  // The Korean KOY catalog separates these pads, mist and promotion listings from the five basic steps.
+  if (storeKey === "koy" && ["474", "476", "892", "1304", "1311", "1314", "1315", "1316", "1317"].includes(id)) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
   if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
