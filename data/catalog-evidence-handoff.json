@@ -2746,6 +2746,476 @@
         }
       },
       "limitations": "동일 국내 제조 배치를 확인할 수 있는 허용 후기나 승인 API가 필요하다. 허용 후 게시 기간 ISO 날짜, 중복과 홍보·제공 제외, 속성별로 분리한 표본 수를 기록한다. 가벼움·체감 보습감 점수와 안전·효과 판정은 대기다."
+    },
+    {
+      "lookupId": "lookup:etude:31573",
+      "domesticSku": "31573",
+      "name": "에뛰드 수분가득 콜라겐 에센스",
+      "volume": "80ml",
+      "formulaVersion": "10b2d44c6c273a4f23b0bda655786f3e616b47ed0f30bc82da33755b4ae5e69e",
+      "checkedAt": "2026-12-01T22:35:45Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "production_bundle_lookup_identity"
+        },
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+          "kind": "official_domestic_identity_and_formula"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.etude.com/service-terms/",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1968536",
+          "kind": "public_product_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1851253",
+          "kind": "public_product_metadata"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+          "sourceCheckedAt": "2026-11-29T15:09:42.436Z",
+          "ledgerCheckedAt": null,
+          "formulaMatch": "공식 SKU 31573·80mL, 전성분 19개 순서가 main 승인 ID 120과 전성분 기록에서 일치한다. 최신 보고서와 큐의 80mL 및 처방 해시를 대조했다. 원장에 이 ID의 별도 이력은 없다."
+        },
+        "comparison": {
+          "mainSha": "871c938f5119b931bc58e024f1fa44fd74e23634",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 용량·표시 해시, formulaChanged=false",
+          "openProductReview": "같은 ID·버전의 사용감 근거 변경을 열린 제품 검수 PR에서 확인하지 못했다.",
+          "productionBundle": "main.a1993370.js"
+        },
+        "recommendation": {
+          "id": 120,
+          "productionCommit": "df383cfeeeb4c7cc437db013e92e77b0e7284521",
+          "status": "reviewed",
+          "catalogAuditReviewedAt": "2026-11-30",
+          "volume": "80ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "에뛰드",
+            "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+            "policyUrl": "https://www.etude.com/service-terms/",
+            "access": "linked_store_unavailable_permission_unconfirmed",
+            "reason": "공식 상세에서 80mL와 전성분을 확인했다. 구매 버튼의 네이버 공식 브랜드스토어는 공개 조회가 제한됐다. 외부 후기 집계 허용은 확인되지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1968536",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 색인에 동일명 80mL가 표시된다. 다른 품목 1851253과 구분할 국내 생산 배치, 후기 기간별 버전, 제휴 또는 외부 집계 허용은 확인되지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1851253",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "동일명 별도 플랫폼 품목이다. 1968536 및 31573 현행 80mL와 통합할 근거가 없고 집계 허용도 미확인이다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 국내 생산 버전을 확인할 수 있는 원문 표본이 없어 본문 확인·채택·제외 건수는 모두 0이다. 평가 기간과 속성별 수치, 사용감 보조 통계는 산출하지 않았다."
+        }
+      },
+      "limitations": "동일명 두 품목과 별도 앰플·기획을 합치지 않았다. 합법적 사용이 확인된 80mL 본품 처방·후기 기간이 연결될 때 가벼움과 체감 보습감을 집계한다."
+    },
+    {
+      "lookupId": "lookup:etude:31585",
+      "domesticSku": "31585",
+      "name": "에뛰드 수분가득 콜라겐 클렌징 폼",
+      "volume": "150ml",
+      "formulaVersion": "9d32cc120e6f8d2e643cab9be08dac189aff58feba9f847c69b5dc7d468e475b",
+      "checkedAt": "2026-12-01T22:35:45Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "production_bundle_lookup_identity"
+        },
+        {
+          "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-150ml/",
+          "kind": "official_domestic_identity_and_formula"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.etude.com/service-terms/",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000029&onlineProdSn=53259",
+          "kind": "public_product_metadata"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1864643",
+          "kind": "public_product_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1747923",
+          "kind": "public_product_metadata"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-150ml/",
+          "sourceCheckedAt": "2026-11-29T15:09:42.436Z",
+          "ledgerCheckedAt": "2026-12-01",
+          "formulaMatch": "공식 SKU 31585·150mL·전성분 22개 순서가 원장, 공식 전성분 기록과 승인 ID 125에 일치한다. 세안 후 헹구는 얼굴용 폼이다."
+        },
+        "comparison": {
+          "mainSha": "871c938f5119b931bc58e024f1fa44fd74e23634",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 용량·표시 해시, formulaChanged=false",
+          "openProductReview": "같은 ID·버전의 사용감 근거 변경을 열린 제품 검수 PR에서 확인하지 못했다.",
+          "productionBundle": "main.a1993370.js"
+        },
+        "recommendation": {
+          "id": 125,
+          "productionCommit": "df383cfeeeb4c7cc437db013e92e77b0e7284521",
+          "status": "recheck_hold",
+          "catalogAuditReviewedAt": "2026-12-01",
+          "volume": "150ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "에뛰드",
+            "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-150ml/",
+            "policyUrl": "https://www.etude.com/service-terms/",
+            "access": "identity_only",
+            "reason": "국내 공식 고시와 사용법을 재조회했다. 정확한 150mL 생산 버전별 후기 집계 허용은 확인되지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000029&onlineProdSn=53259",
+            "policyUrl": "https://www.beautypoint.co.kr/agreement",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "동일명 공개 판매 상세와 아모레몰의 이용약관 연결을 확인했다. 해당 상품 후기의 개별 생산 버전과 외부 집계 허용 범위는 확인되지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1864643",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 색인의 150mL 동명 품목. 별도 1747923과 처방·기간 및 후기를 합칠 근거와 제휴 허용이 없다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1747923",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 색인의 별도 150mL 동명 품목. 현행 31585 처방과의 연결과 외부 집계 허용이 확인되지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 국내 생산 버전을 확인할 수 있는 원문 표본이 없어 본문 확인·채택·제외 건수는 모두 0이다. 평가 기간과 속성별 수치, 사용감 보조 통계는 산출하지 않았다."
+        }
+      },
+      "limitations": "동일명·동용량 두 플랫폼 품목의 후기를 합치지 않았고, 씻어낸 뒤 당김과 남는 수분감 자료도 미확인이다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1463",
+      "domesticSku": "1463",
+      "name": "바이오더마 세비엄 하이드라 클렌저",
+      "volume": "200ml",
+      "formulaVersion": "10c06d23e6c697c7c71ae45c5f854d9462eae778ab07122c15c1de9351467aea",
+      "checkedAt": "2026-12-01T22:35:45Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.a1993370.js",
+          "kind": "production_bundle_lookup_identity"
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1463",
+          "kind": "official_domestic_identity_and_formula"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://naosmall.kr/member/agreement.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=982",
+          "kind": "public_product_metadata"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2115086",
+          "kind": "public_product_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/161fd5662f19729998802812334706946c90b242/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://naosmall.kr/board/free/read.html?board_no=1&no=35376",
+          "kind": "official_review_policy_notice"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1463",
+          "sourceCheckedAt": "2026-11-29T05:37:05.116Z",
+          "ledgerCheckedAt": "2026-12-01",
+          "formulaMatch": "나오스코리아 병원판매제품 SKU 1463·200mL·전성분 23개 순서가 원장, 공식 검수, 승인 ID 110과 일치한다. 사진 인계는 1463 200mL 단품의 앞면 식별에 한정해 함께 대조했다."
+        },
+        "comparison": {
+          "mainSha": "871c938f5119b931bc58e024f1fa44fd74e23634",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 용량·표시 해시, formulaChanged=false",
+          "openProductReview": "같은 ID·버전의 사용감 근거 변경을 열린 제품 검수 PR에서 확인하지 못했다.",
+          "productionBundle": "main.a1993370.js"
+        },
+        "recommendation": {
+          "id": 110,
+          "productionCommit": "df383cfeeeb4c7cc437db013e92e77b0e7284521",
+          "status": "recheck_hold",
+          "catalogAuditReviewedAt": "2026-12-01",
+          "volume": "200ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/871c938f5119b931bc58e024f1fa44fd74e23634/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "나오스공식몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=1463",
+            "policyUrl": "https://naosmall.kr/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공식 고시의 병원판매제품 200mL는 확인했다. 일반 후기 정책과 이용약관에서 디얼신스 집계 허용, 1463 출고 버전과 후기 연결을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "나오스공식몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=982",
+            "policyUrl": "https://naosmall.kr/member/agreement.html",
+            "access": "different_id_redirected",
+            "reason": "이전 검색 색인에 별도 200mL SKU 982가 보인다. 현재 공개 링크는 몰 홈으로 이동한다. 982와 1463의 후기나 처방을 합치지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2115086",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "동일명 항목의 성분·배치 및 병원판매제품 1463 대응이 확인되지 않았다. 별도 제휴 승인 근거도 확인되지 않았다.",
+            "checkedAt": "2026-12-01T22:35:45Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 및 국내 생산 버전을 확인할 수 있는 원문 표본이 없어 본문 확인·채택·제외 건수는 모두 0이다. 평가 기간과 속성별 수치, 사용감 보조 통계는 산출하지 않았다."
+        }
+      },
+      "limitations": "공식 판매처 및 화해의 후기 집계 허용, 200mL 국내 병원판매제품 SKU와 후기 시료의 배치·기간 연결이 필요하다. 제조사 인체시험 설문을 소비자 후기의 체감 보습 점수로 사용하지 않았다."
     }
   ]
 }
