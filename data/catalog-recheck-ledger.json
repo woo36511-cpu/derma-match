@@ -4417,6 +4417,144 @@
         }
       ],
       "reason": "발견 후보 oy-A000000187479, sourceKey oliveyoung:A000000187479, oliveyoung:A000001003985. 공식 국내 단품 고시에서 160mL와 전성분 37개, 기능성 심사 필 문구 해당 없음, 씻어내는 사용법을 확인했다. 올리브영 기획 상품 두 건은 같은 이름·160mL 본품의 발견 경로다. 기획 배치의 전성분과 증정품 처방은 미확인이다. 공식 단품의 적합도와 추천 판단은 별도 검수다."
+    },
+    {
+      "id": "lookup:drg:4421",
+      "name": "닥터지 블랙 스네일 에멀전",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "4421 / GS SHOP 1103743318 / 컬리 1000317703",
+        "volume": "150ml",
+        "formulaSha256": null,
+        "label": "구 공식 SKU 4421과 현행 150mL 국내 단품의 표시 전성분 명칭 33개는 같으나 배열 및 함량 표시가 다르다.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4421",
+          "checkedAt": "2026-12-02",
+          "status": "indexed_legacy_150ml_full_formula_live_503"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/9450",
+          "checkedAt": "2026-12-02",
+          "status": "indexed_legacy_set_emulsion_disclosure_matches_4421_order"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+          "checkedAt": "2026-12-02",
+          "status": "market_handoff_current_150ml_disclosure_reused"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000317703",
+          "checkedAt": "2026-12-02",
+          "status": "current_150ml_full_formula_matches_gs_shop_order"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=08809695361166",
+          "checkedAt": "2026-12-02",
+          "status": "unlinked_wholesale_gtin_public_lookup_http_403"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "판매 상태 인계의 GS SHOP 한국콜마·엘오케이 150mL 고시를 재사용하고 컬리 단품 33개 배열과 대조했다. 기존 4421의 공식 공개 색인 및 공식 묶음 9450에서는 달팽이점액여과물이 2번째이며, 현행 두 판매처에서는 11번째에 11,000ppm을 표시한다. 직접 공식몰 조회·GS1·식약처 결과로 단품과 배치를 연결하지 못했다. 배열 차이만으로 처방 변경을 판정하지 않으며 기존 4421의 현행 처방은 미확인이다."
+    },
+    {
+      "id": "lookup:blancnature:13",
+      "name": "블랑네이처 클렌징 집중케어여드름균 향균 아크네 클렌징폼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "13",
+        "volume": "150ml",
+        "formulaSha256": "043ea7f8a95ed9ba7a2d71cff9614e1baddf8a02432bc997d507b7234a57c49f",
+        "label": "책임판매업자 피츠 국내 150mL 공식 단품 전성분 40개. 공식 전성분 이미지 SHA-256 8936c315c43edc8ed7f5c0f060254b03fa6554ef86e70c67dfbe1f486780cef0.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.blancnature.co.kr/product/%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4%EC%97%AC%EB%93%9C%EB%A6%84%EA%B7%A0-%ED%96%A5%EA%B7%A0-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/13/",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_single_unit"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000186409",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_listing_version_unconfirmed"
+        },
+        {
+          "url": "https://blancnature.co.kr/web/upload/NNEditor/20261103/f22342a2c720eb095bc4bb4c50c634fc.webp",
+          "checkedAt": "2026-12-02",
+          "status": "official_150ml_domestic_product_and_functional_disclosure"
+        },
+        {
+          "url": "https://blancnature.co.kr/web/upload/NNEditor/20261103/fabe74783d04b319201bc6286fabfa7a.webp",
+          "checkedAt": "2026-12-02",
+          "status": "official_sku_linked_ingredient_artwork"
+        },
+        {
+          "url": "https://thefindtrove.com/products/prd_001845/",
+          "checkedAt": "2026-12-02",
+          "status": "secondary_formula_comparison_only"
+        },
+        {
+          "url": "https://moayoung.net/products/%EB%B8%94%EB%9E%91%EB%84%A4%EC%9D%B4%EC%B2%98-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-133241",
+          "checkedAt": "2026-12-02",
+          "status": "secondary_report_product_number_lead"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "발견 후보 oy-A000000186409, sourceKey oliveyoung:A000000186409. 공식 SKU 13의 상품 고시와 별도 전성분 이미지에서 국내 150mL 단품의 명칭·얼굴 세정 제형·책임판매업자 및 전성분을 확인했다. 공식 고시는 여드름성 피부 완화 기능성으로 표시한다. 2차 자료의 제품 번호 2023024348은 식약처 원문 조회 장애로 직접 확인하지 못했다. 올리브영 단품/기획 옵션의 용량과 배치 연결은 미확인이다."
+    },
+    {
+      "id": "lookup:manyo:1000000396",
+      "name": "마녀공장 퓨어 소이빈 클렌징 폼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1000000396",
+        "volume": "160ml",
+        "formulaSha256": "b7b95d9c72fe7bc3f83009032f3d7b55ce538bf325f021131caf6ad3b60fd55e",
+        "label": "마녀공장 국내 공식 160mL 단품의 전성분 47개. 코스맥스 제조 및 공식 고시 제조일 2026-02-06.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_view.php?goodsNo=1000000396",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_single_unit"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207982",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_listing_version_unconfirmed"
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_view.php?goodsNo=1000000551",
+          "checkedAt": "2026-12-02",
+          "status": "official_set_component_formula_matches_single"
+        }
+      ],
+      "reason": "발견 후보 oy-A000000207982, sourceKey oliveyoung:A000000207982. 공식 국내 160mL 단품의 전성분 47개와 동일 브랜드 공식 세트의 폼 구성 고시가 같은 배열이다. 단품 고시는 코스맥스·국내 제조와 기능성 심사 해당 없음을 표시한다. 올리브영 160mL 2입 기획은 발견 출처이며 해당 배치의 처방은 별도 확인한다."
     }
   ]
 }
