@@ -1,6 +1,7 @@
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import { execFile } from "node:child_process";
+import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -784,6 +785,9 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
       const m = url.pathname.match(/^\/product\/([^/]+)\/(\d+)(?:\/|$)/);
       if (!m) {
         const numericId = url.searchParams.get("product_no");
+        if (!rawName && /(?:^|\s)(?:name|prd-name|product-name)(?:\s|$)/.test(attr(node.parentNode, "class") ?? "")) {
+          rawName = textOf(node).replace(/^상품명\s*:\s*/u, "");
+        }
         if (sitemap || url.pathname !== "/product/detail.html" || !/^\d{1,12}$/.test(numericId ?? "") ||
           !rawName || (storeKey !== "blab" && !/[가-힣]/.test(rawName))) continue;
         id = numericId;
@@ -852,6 +856,130 @@ export function allowsPublicCatalogPath(robots, path) {
   return rules[0]?.type !== "disallow";
 }
 
+const pageParameters = ["page", "pageNo", "pageIndex", "currentPage", "curPage"];
+const pageParameter = name => pageParameters.some(key => key.toLowerCase() === name.toLowerCase());
+const queryPath = url => url.pathname + url.search;
+const sitemapPath = url => /^\/.+\.xml$/i.test(url.pathname) && !url.search;
+
+function listingScope(url) {
+  const params = new URLSearchParams(url.search);
+  for (const name of [...params.keys()]) if (pageParameter(name)) params.delete(name);
+  const category = /^\/category\/[^/]+\/(\d+)\/?$/.exec(url.pathname)?.[1];
+  if (category) params.set("cate_no", category);
+  if (category || /^\/product\/list(?:_thumb)?\.html$/.test(url.pathname)) params.delete("sort_method");
+  if (url.pathname === "/shop/shopbrand.html") {
+    for (const key of ["sort", "viewtype"]) params.delete(key);
+    if (["N", "Y"].includes(params.get("type"))) params.delete("type");
+  }
+  params.sort();
+  return `${category ? "/product/list.html" : url.pathname}?${params}`;
+}
+
+function catalogLink(input, current, includeHttp = false) {
+  if (!input?.trim()) return null;
+  try {
+    const url = new URL(input, current);
+    if (url.hostname !== current.hostname || url.username || url.password || url.port || url.hash) return null;
+    return url.protocol === "https:" || (includeHttp && url.protocol === "http:") ? url : null;
+  } catch { return null; }
+}
+
+export function catalogPageLinks(source, current, sitemap) {
+  const document = Array.from(walk(parse5.parse(source)));
+  const extra = new Set();
+  if (sitemap) {
+    const index = /^\s*(?:<\?xml[^>]*>\s*)?(?:<!--[^]*?-->\s*)*<sitemapindex(?:\s|>)/i.test(source);
+    if (!index) return { extra, sitemapIndex: false, unresolved: !/<urlset(?:\s|>)/i.test(source) };
+    let unresolved = false;
+    for (const node of document) {
+      if (node.nodeName !== "loc" || node.parentNode.nodeName !== "sitemap") continue;
+      const child = catalogLink(textOf(node), current, true);
+      if (child && sitemapPath(child)) extra.add(queryPath(child));
+      else unresolved = true;
+    }
+    return { extra, sitemapIndex: true, unresolved: unresolved || !extra.size };
+  }
+  const scope = listingScope(current);
+  let unresolved = false;
+  for (const node of document) {
+    if (node.nodeName !== "a" && node.nodeName !== "link" && node.nodeName !== "button") continue;
+    const next = /(?:^|\s)next(?:\s|$)/i.test(attr(node, "rel") ?? "") ||
+      /^(?:다음(?:\s*페이지)?|더 보기|더보기|next(?: page)?|load more)$/iu.test(
+        (attr(node, "aria-label") || attr(node, "title") || textOf(node)).trim());
+    const url = catalogLink(attr(node, "href"), current);
+    const page = url && [...url.searchParams].filter(([name]) => pageParameter(name));
+    if (page?.length === 1 && /^[1-9]\d{0,5}$/.test(page[0][1]) && listingScope(url) === scope) {
+      extra.add(queryPath(url));
+    } else if (next && attr(node, "disabled") === undefined && attr(node, "aria-disabled") !== "true") {
+      if (!url || listingScope(url) === scope || /^(?:\s|$)/.test(attr(node, "href") ?? "")) unresolved = true;
+    }
+  }
+  return { extra, unresolved };
+}
+
+export async function collectStoreCatalog(key, store, readPage, robots, onDiscontinued, deferred = []) {
+  const origin = `https://${store.domain}`;
+  const queue = [...store.paths];
+  const configured = new Set(queue.map(([, path]) => path));
+  const seen = new Set(configured);
+  const products = new Map();
+  const coverage = { checkedPages: 0, usefulPages: 0, emptyPages: [], blockedPaths: [],
+    unavailablePaths: [], unsupportedPaths: [], deferredPaths: [] };
+  const scopes = new Set(store.paths.map(([, path]) => listingScope(new URL(path, origin))));
+  const allowsSitemaps = store.listOnly !== true && store.paths.some(([kind]) => kind === "site");
+  const addPage = (path, sitemap) => {
+    if (seen.has(path)) return;
+    seen.add(path);
+    const item = [`${sitemap ? "site" : "page"}-${createHash("sha256").update(path).digest("hex").slice(0, 16)}`, path];
+    if (queue.length < configured.size + 40) queue.push(item);
+    else coverage.deferredPaths.push(path);
+  };
+  for (const path of deferred) {
+    const link = typeof path === "string" && path.startsWith("/") && catalogLink(path, new URL(origin));
+    if (!link) continue;
+    if (allowsSitemaps && sitemapPath(link)) addPage(queryPath(link), true);
+    else if (scopes.has(listingScope(link)) && [...link.searchParams.keys()].some(pageParameter)) addPage(queryPath(link), false);
+  }
+  if (robots && store.type === "cafe" && allowsSitemaps) {
+    for (const match of robots.matchAll(/^\s*sitemap\s*:\s*(\S+)\s*$/gim)) {
+      const sitemap = catalogLink(match[1], new URL(origin), true);
+      if (sitemap && sitemapPath(sitemap)) addPage(queryPath(sitemap), true);
+      else coverage.unsupportedPaths.push("robots.txt sitemap directive");
+    }
+  }
+  for (const [kind, path] of queue) {
+    if (robots && !allowsPublicCatalogPath(robots, path)) {
+      coverage.blockedPaths.push(path);
+      continue;
+    }
+    const source = await readPage(kind, path);
+    if (source === null) {
+      coverage.unavailablePaths.push(path);
+      continue;
+    }
+    coverage.checkedPages++;
+    const sitemap = kind === "site" || kind.startsWith("site-");
+    const follow = catalogPageLinks(source, new URL(path, origin), sitemap);
+    if (follow.unresolved) coverage.unsupportedPaths.push(path);
+    for (const child of follow.extra) addPage(child, sitemap);
+    if (follow.sitemapIndex) continue;
+    const found = extractOfficialListings(source, key, store, sitemap, onDiscontinued);
+    if (found.length) coverage.usefulPages++;
+    else coverage.emptyPages.push(path);
+    for (const product of found) {
+      const current = products.get(product.id);
+      if (current) {
+        products.set(product.id, { ...(product.volume || !current.volume ? product : current),
+          ...((product.image || current.image) && { image: product.image || current.image }) });
+      } else products.set(product.id, product);
+    }
+  }
+  coverage.fetchedListings = products.size;
+  coverage.listedPathsExhausted = coverage.checkedPages > 0 &&
+    ![coverage.blockedPaths, coverage.unavailablePaths, coverage.unsupportedPaths, coverage.deferredPaths].some(paths => paths.length);
+  return { products, coverage };
+}
+
 async function main() {
   const input = process.argv[2];
   if (!input) throw new Error("Usage: node scripts/sync-official-routine-catalog.mjs <html-cache-dir> [--fetch]");
@@ -861,11 +989,14 @@ async function main() {
   await mkdir(input, { recursive: true });
   const existing = JSON.parse(await readFile("src/data/routineLookupProducts.json", "utf8")).products;
   const prior = await readFile(process.env.ROUTINE_CATALOG_PREVIOUS ?? "src/data/routineLookupExpansion.json", "utf8").then(JSON.parse);
+  const lastDiscovery = process.env.ROUTINE_CATALOG_PRIOR_DISCOVERY
+    ? JSON.parse(await readFile(process.env.ROUTINE_CATALOG_PRIOR_DISCOVERY, "utf8")) : {};
   const knownIds = new Set(existing.map(p => p.id));
   const knownNames = new Set(existing.map(p => entryKey(p)));
   const products = new Map(prior.products.map(p => [p.id, p]));
   const brands = { ...prior.brands };
   const discontinued = new Map();
+  const coverageByBrand = {};
   const date = process.env.ROUTINE_CATALOG_DATE ?? new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
   const selection = process.argv.find(arg => arg.startsWith("--brands="))?.slice(9).split(",");
   const catalogStores = await loadCatalogStores(stores);
@@ -877,35 +1008,32 @@ async function main() {
       let robots = "";
       if (scheduled) {
         try { robots = (await exec("curl", ["-fsS", "--max-time", "10", "-A", "DearSinceCatalog/1.0", `https://${store.domain}/robots.txt`], { maxBuffer: 100000 })).stdout; }
-        catch { console.log(`${store.brand}: robots unavailable; skipped`); continue; }
-        if (!/^\s*(user-agent|sitemap)\s*:/im.test(robots)) { console.log(`${store.brand}: unrecognized robots; skipped`); continue; }
+        catch { /* An unavailable permission file cannot enable a scheduled crawl. */ }
+        if (!/^\s*(user-agent|sitemap)\s*:/im.test(robots)) {
+          coverageByBrand[key] = { name: store.brand, listedPathsExhausted: false, reason: "robots_unavailable_or_unrecognized" };
+          console.log(`${store.brand}: robots unavailable or unrecognized; skipped`);
+          continue;
+        }
       }
-      const fresh = new Map();
-      let useful = 0, missed = 0;
-      for (const [kind, path] of store.paths) {
+      const readPage = async (kind, path) => {
         const file = resolve(input, `${key}-${kind}`);
-        if (scheduled && !allowsPublicCatalogPath(robots, path)) { missed++; continue; }
         if (scheduled) await new Promise(resolve => setTimeout(resolve, 5000));
         if (refresh) {
-          try { await exec("curl", ["-fsS", "--max-time", "19", ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", `https://${store.domain}${path}`]);
+          try { await exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000",
+            ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", `https://${store.domain}${path}`]);
             await writeFile(file, await readFile(file + ".new")); }
-          catch { missed++; continue; }
+          catch { return null; }
         }
-        const source = await readFile(file).then(b => decodeBody(b, store)).catch(() => null);
-        if (!source) { missed++; continue; }
-        const found = extractOfficialListings(source, key, store, kind === "site", product => discontinued.set(product.id, product));
-        if (found.length) useful++;
-        else missed++;
-        for (const p of found) {
-          const current = fresh.get(p.id);
-          if (!current || p.image || (!current.volume && p.volume)) fresh.set(p.id, p);
-        }
-      }
+        return readFile(file).then(b => decodeBody(b, store)).catch(() => null);
+      };
+      const { products: fresh, coverage } = await collectStoreCatalog(key, store, readPage, robots,
+        product => discontinued.set(product.id, product), lastDiscovery.coverage?.[key]?.deferredPaths);
+      coverageByBrand[key] = { name: store.brand, ...coverage };
       if (!Object.hasOwn(stores, key) && fresh.size < 2) {
         console.log(`${store.brand}: candidate pending, ${fresh.size} usable skincare listings`);
         continue;
       }
-      if (useful) {
+      if (coverage.usefulPages) {
         const byName = new Set();
         let added = 0;
         for (const p of fresh.values()) {
@@ -915,8 +1043,8 @@ async function main() {
           products.set(p.id, { ...p, image: p.image ?? products.get(p.id)?.image });
           added++;
         }
-        brands[key] = { name: store.brand, checkedAt: date, usefulPages: useful, fetchedListings: fresh.size };
-        console.log(`${store.brand}: ${fresh.size} product listings, ${added} after current lookup dedupe, ${missed} unavailable or empty pages`);
+        brands[key] = { name: store.brand, checkedAt: date, usefulPages: coverage.usefulPages, fetchedListings: fresh.size };
+        console.log(`${store.brand}: ${fresh.size} product listings, ${added} after current lookup dedupe, ${coverage.checkedPages} checked pages, linked paths ${coverage.listedPathsExhausted ? "exhausted" : "incomplete"}`);
       } else console.log(`${store.brand}: no usable official list`);
     }
   }));
@@ -928,7 +1056,9 @@ async function main() {
   }
   const list = [...canonical.values()].sort((a, b) => a.id.localeCompare(b.id, "en"));
   await writeFile(output, JSON.stringify({ market: "KR", checkedAt: date,
-    provenance: "official_listing_identity_only", discontinued: [...discontinued.values()], brands: Object.fromEntries(Object.entries(brands).sort()), products: list }, null, 2) + "\n");
+    provenance: "official_listing_identity_only", discontinued: [...discontinued.values()],
+    coverage: Object.fromEntries(Object.entries(coverageByBrand).sort()),
+    brands: Object.fromEntries(Object.entries(brands).sort()), products: list }, null, 2) + "\n");
   const indexedBrands = new Set(list.map(product => product.brand)).size;
   console.log(`${list.length} official listings across ${indexedBrands} indexed brands (${Object.keys(brands).length} with crawl metadata).`);
 }

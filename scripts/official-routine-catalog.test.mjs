@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { extractOfficialListings, stores } from "./sync-official-routine-catalog.mjs";
+import { collectStoreCatalog, extractOfficialListings, stores } from "./sync-official-routine-catalog.mjs";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
@@ -382,6 +382,7 @@ test("directory candidates are published only after their official catalog yield
     const directory = join(dir, "directory.json");
     await writeFile(directory, JSON.stringify([{
       key: "fixturebrand", brand: "테스트 브랜드", alias: "Test Brand", catalogUrl: "https://fixturebrand.com/product/list.html?cate_no=12",
+      catalogUrls: ["https://fixturebrand.com/category/suncare/15/"],
     }]));
     const sitemap = join(dir, "fixturebrand-site");
     const snapshot = join(dir, "snapshot.json");
@@ -421,6 +422,7 @@ test("directory candidates are published only after their official catalog yield
     run("publish");
     assert.equal((await readPublished()).products[0].image, officialPhoto);
     assert.equal(result.brands.fixturebrand.officialCatalogUrl, "https://fixturebrand.com/product/list.html?cate_no=12");
+    assert.deepEqual(result.brands.fixturebrand.catalogUrls, ["https://fixturebrand.com/category/suncare/15/"]);
     run("publish");
     assert.deepEqual(await readPublished(), result);
 
@@ -445,6 +447,69 @@ test("directory candidates are published only after their official catalog yield
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+test("follows category pages and nested official sitemaps without leaving the authorized scope", async () => {
+  const domain = "fixturebrand.com";
+  const store = { brand: "테스트 브랜드", domain, type: "cafe", paths: [
+    ["list", "/category/face/12/"], ["site", "/sitemap.xml"],
+  ] };
+  const root = `https://${domain}`;
+  const card = (id, title) => `<div class="name"><a href="/product/detail.html?product_no=${id}">${title}</a></div>`;
+  const sitemap = urls => `<sitemapindex>${urls.map(url => `<sitemap><loc>${url}</loc></sitemap>`).join("")}</sitemapindex>`;
+  const pages = {
+    "/category/face/12/": card(1, "수분 토너 100ml") +
+      '<a rel="next" href="?page=2">다음</a>' +
+      '<a href="https://othershop.com/category/face/12/?page=3">3</a>' +
+      '<a href="/product/list.html?cate_no=13&amp;page=3">3</a>',
+    "/category/face/12/?page=2": card(2, "진정 세럼 30ml") +
+      '<a rel="next" href="/product/list.html?cate_no=12&amp;page=3">다음</a>',
+    "/product/list.html?cate_no=12&page=3": card(3, "보습 크림 50ml") +
+      '<a rel="next" href="/product/list.html?cate_no=12&amp;page=4">다음</a>',
+    "/sitemap.xml": sitemap([`${root}/nested.xml`, "https://othershop.com/feed.xml"]),
+    "/nested.xml": sitemap([`${root}/products.xml`]),
+    "/products.xml": `<urlset><url><loc>${root}/product/수분-선크림-50ml/4/</loc></url></urlset>`,
+  };
+  const read = [];
+  const result = await collectStoreCatalog("fixturebrand", store, async (_kind, path) => {
+    read.push(path);
+    return pages[path] ?? null;
+  }, "User-agent: *\nDisallow: /product/list.html?cate_no=12&page=4$");
+  assert.deepEqual([...result.products.keys()].sort(), ["1", "2", "3", "4"].map(id => `lookup:fixturebrand:${id}`));
+  assert.deepEqual(read.sort(), Object.keys(pages).sort());
+  assert.deepEqual(result.coverage.blockedPaths, ["/product/list.html?cate_no=12&page=4"]);
+  assert.deepEqual(result.coverage.unsupportedPaths, ["/sitemap.xml"]);
+  assert.equal(result.coverage.listedPathsExhausted, false);
+});
+
+test("shared storefront pagination stays in its brand category and marks JS-only continuation", async () => {
+  const base = "/product/list.html?cate_no=12";
+  const store = { brand: "테스트 브랜드", domain: "fixturebrand.com", type: "cafe",
+    listOnly: true, paths: [["list", base]] };
+  const read = [];
+  const result = await collectStoreCatalog("fixturebrand", store, async (_kind, path) => {
+    read.push(path);
+    return path === base
+      ? '<a href="/product/list.html?cate_no=12&amp;page=2">2</a><a href="/product/list.html?cate_no=13&amp;page=2">2</a>'
+      : '<button onclick="loadMore()">더 보기</button>';
+  }, "User-agent: *\nSitemap: https://fixturebrand.com/sitemap.xml");
+  assert.deepEqual(read, [base, `${base}&page=2`]);
+  assert.deepEqual(result.coverage.unsupportedPaths, [`${base}&page=2`]);
+});
+
+test("resumes deferred official pages while preserving configured list scope", async () => {
+  const base = "/product/list.html?cate_no=12";
+  const store = { brand: "테스트 브랜드", domain: "fixturebrand.com", type: "cafe", paths: [["list", base]] };
+  const html = Array.from({ length: 43 }, (_, index) =>
+    `<a href="/product/list.html?cate_no=12&amp;page=${index + 2}">${index + 2}</a>`).join("");
+  const testCrawl = deferred => collectStoreCatalog("fixturebrand", store,
+    (_kind, path) => path === base ? html : "", "", undefined, deferred);
+  const first = await testCrawl();
+  assert.equal(first.coverage.checkedPages, 41);
+  assert.deepEqual(first.coverage.deferredPaths, [42, 43, 44].map(number => `${base}&page=${number}`));
+  const next = await testCrawl([...first.coverage.deferredPaths, "//outside.example/page", "/product/list.html?cate_no=13&page=9"]);
+  assert.equal(next.coverage.checkedPages, 41);
+  assert.deepEqual(next.coverage.deferredPaths, [39, 40, 41].map(number => `${base}&page=${number}`));
 });
 
 test("web candidates use their storefront parser and isolate multi-brand catalogs", async () => {
