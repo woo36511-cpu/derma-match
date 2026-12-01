@@ -381,7 +381,7 @@ function updateCareAnswer(previous, id, value, options) {
   return cleanSimpleCareAnswers(next, options);
 }
 
-export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation }) {
+export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation, starterTrial }) {
   const [legacyExtent, setLegacyExtent] = useState(() => Boolean(initialRecord &&
     initialRecord.symptomAssessment?.ruleVersion !== SIMPLE_CARE_VERSION && !initialRecord.additionalCare?.breakoutExtent));
   const priorReactionProduct = surveyAnswers?.reactionProduct ? getRoutineLookupProduct(surveyAnswers.reactionProductId) : null;
@@ -648,6 +648,8 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
         changed={Boolean(record && surveyAnswers !== record.surveyAnswers && ["surfaceObservation", "observedOil", "drynessArea"].some(id => surveyAnswers[id] !== record.surveyAnswers?.[id]))}
         onSave={() => save()} photoFeatures={skinPhotoFeatures} />}
     </>;
+    const canTryStarter = Boolean(starterTrial && followUpQuestions.length &&
+      !allowNewBasics && !assessment?.currentIrritation && !plan.blockNewBasics && !reactionUnresolved);
     let nextAction = null;
     if (!allowNewBasics) {
       const currentSymptomsFirst = assessment?.currentIrritation || plan.blockNewBasics;
@@ -664,6 +666,10 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     const suggestedGoal = allowNewBasics ? getSuggestedCosmeticGoal(plan, assessment) : undefined;
     const cosmeticSection = allowNewBasics && <CosmeticAddOnSection context={cosmeticContext} initialAnswers={cosmeticAnswers} onApply={save} suggestedGoal={suggestedGoal} usageStart={usageStart} />;
     return <div className="space-y-6">
+      {canTryStarter && <section aria-label="기본 5단계 사용해보기" className="space-y-4">
+        <p className="care-panel">아직 피부 상태를 잘 모르겠다면, 기본 5단계 루틴부터 써보면서 내 피부에 맞는 보습감을 알아가요.</p>
+        {starterTrial}
+      </section>}
       <SimpleCareResult usageStart={usageStart} cosmeticSection={cosmeticSection} cosmeticSuggestion={suggestedGoal} nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
     {(profile.surveyVersion !== ADAPTIVE_SURVEY_VERSION || displayRoutine.isHistorical) && onRestart && <button onClick={onRestart} className="rounded-xl border px-4 py-3">새 기준으로 다시 확인</button>}
     {allowNewBasics ? <RoutineRecheckNotice onRecheck={saveError ? undefined : onRecheck} />

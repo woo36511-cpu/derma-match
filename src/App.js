@@ -174,6 +174,9 @@ export default function App() {
     procedureTopic.current = ["closed", "blackhead"].includes(remaining?.shape) ? "extraction" : remaining?.shape ?? "";
     setStep("procedureGuide");
   };
+  const starterTrial = <BasicRoutineTrialScreen key={ownerKey} trialStore={basicTrial}
+    blocked={routineReview.safetyBlocked} currentRoutine={currentRoutineContext}
+    personalProductFeedback={personalProductFeedback} onHome={() => setStep("start")} />;
   return (
     <div className="min-h-screen bg-paper text-ink" onClickCapture={handleFeatureClick}
       onChangeCapture={event => {
@@ -219,9 +222,7 @@ export default function App() {
           />
         )}
 
-        {step === "basicRoutineTrial" && <BasicRoutineTrialScreen key={ownerKey} trialStore={basicTrial}
-          blocked={routineReview.safetyBlocked} currentRoutine={currentRoutineContext} personalProductFeedback={personalProductFeedback}
-          onHome={() => setStep("start")} />}
+        {step === "basicRoutineTrial" && starterTrial}
         {["routineReview", "routineReviewFromResult"].includes(step) && <div className="space-y-4">
           <RoutineProductLookup {...routineReview} onStartSurvey={startTrackedSurvey}
             categoryChoices={step === "routineReviewFromResult" ? routineReviewReturn.current?.categoryChoices : undefined} />
@@ -285,7 +286,7 @@ export default function App() {
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen

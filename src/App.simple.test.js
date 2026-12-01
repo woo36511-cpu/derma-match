@@ -275,6 +275,8 @@ test("unknown observations are saved as unknown and never become a normal-skin r
   expect(screen.getByText("아직 확인되지 않은 항목은 남겨두고, 아래 기본 관리부터 시작해요.")).toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "지금 시작할 관리" })).toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "피부타입별 기본 화장품" })).not.toBeInTheDocument();
+  const starter = screen.getByRole("region", { name: "기본 5단계 사용해보기" });
+  expect(within(starter).getByRole("button", { name: "추천 루틴 기록하기" })).toBeVisible();
   expect(records()[0].routine).toEqual({});
   expect(records()[0].skinMeasurement.measurementVersion).toBe(OBSERVATION_MEASUREMENT_VERSION);
   expect(Object.values(records()[0].skinMeasurement.values).every(v => v === null)).toBe(true);
@@ -293,6 +295,7 @@ test("unknown observations are saved as unknown and never become a normal-skin r
 test("current surface irritation overrides a reassuring extra-concern answer", () => {
   render(<App />); baseSurvey({ surfaceObservation: "irritated" }); extraCare({ concern: "acne", shape: "blackhead", areaState: "comfortable", medicine: "none" });
   expect(screen.getByRole("heading", { name: "현재 자극부터 가라앉히는 방향으로 줄여요." })).toBeInTheDocument();
+  expect(screen.queryByRole("region", { name: "기본 5단계 사용해보기" })).not.toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
   expect(screen.queryByRole("region", { name: "피부타입별 기본 화장품" })).not.toBeInTheDocument();
   expect(records()[0].routine).toEqual({});
