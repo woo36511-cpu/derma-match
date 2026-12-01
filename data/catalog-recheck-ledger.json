@@ -4555,6 +4555,83 @@
         }
       ],
       "reason": "발견 후보 oy-A000000207982, sourceKey oliveyoung:A000000207982. 공식 국내 160mL 단품의 전성분 47개와 동일 브랜드 공식 세트의 폼 구성 고시가 같은 배열이다. 단품 고시는 코스맥스·국내 제조와 기능성 심사 해당 없음을 표시한다. 올리브영 160mL 2입 기획은 발견 출처이며 해당 배치의 처방은 별도 확인한다."
+    },
+    {
+      "id": "lookup:dewytree:1189",
+      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1189",
+        "volume": "50ml",
+        "formulaSha256": "b7144b3c04d1ac68b664e2a34408f8c3075325714dc1fcdee8cacbef74e33259",
+        "label": "노디너리 제조·듀이트리 책임판매 국내 50mL 공식 SKU 1189의 표시 전성분 46개.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_50ml_full_formula"
+        },
+        {
+          "url": "https://dewytree.com/product/detail.html?cate_no=64&display_group=1&product_no=1189",
+          "checkedAt": "2026-12-02",
+          "status": "market_handoff_official_disclosure_rechecked_same_46_ingredients"
+        },
+        {
+          "url": "https://m.dewytree.co.kr/product/detail.html?product_no=1189",
+          "checkedAt": "2026-12-02",
+          "status": "official_mobile_full_formula_same_order"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "판매 상태 인계의 공식 상품 번호 1189·50mL·노디너리 제조·듀이트리 책임판매 자료를 재사용했다. 기존 자동 검수의 전성분 또는 식별 미확인 상태를 보완하기 위해 국내 직영몰과 상세 경로 및 모바일 원문을 대조했고 동일한 46개 배열을 확인했다. 공식 고시는 미백·주름개선 기능성을 표시한다. 식약처 심사·보고 조회는 HTTP 503이어서 품목 번호는 미확인이다. 두 제형을 섞는 실제 혼합비별 함량과 추천 적합도는 별도 검수한다."
+    },
+    {
+      "id": "oy-A000001002281-v1",
+      "name": "아렌시아 프레시 그린 클렌저 떡솝",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "78",
+        "volume": "120g",
+        "formulaSha256": "49062c9459a1ad1c569140fbac0d6a55b10a4727fd4b3354f403a45d669f8997",
+        "label": "미누스토리 제조·아렌시아 책임판매 국내 공식 SKU 78 그린 떡솝 120g 단품 전성분 40개.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.arencia.com/ko/product/detail.html?product_no=78",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_green_120g_full_formula"
+        },
+        {
+          "url": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=78",
+          "checkedAt": "2026-12-02",
+          "status": "official_korean_store_same_sku_same_formula"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002281",
+          "checkedAt": "2026-12-02",
+          "status": "green_option_discovery_pack_version_unconfirmed"
+        },
+        {
+          "url": "https://m.funchreward.com/product/zoom.html?product_no=968",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_retail_formula_conflict_not_applied"
+        }
+      ],
+      "reason": "발견 후보 oy-A000001002281-v1, sourceKey oliveyoung:A000001002281. 국내 공식 SKU 78의 두 판매 경로에서 그린 120g, 미누스토리 제조·아렌시아 책임판매, 얼굴 세정 후 헹굼 및 동일 전성분 40개를 확인했다. 공식 단품 고시의 기능성란은 N/A다. 같은 이름·용량 판매처의 다른 원료 고시는 별도로 두었다. 올리브영 기획의 생산 배치와 증정품 처방 및 내부 lookup 연결은 미확인이다."
     }
   ]
 }
