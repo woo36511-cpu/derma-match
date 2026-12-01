@@ -63,9 +63,11 @@ test("current formulas never inherit older advertised percentages or ingredients
 });
 
 test.each([
-  [4, "cleanser", "473ml", "세타필 젠틀 스킨 클렌저 473ml"],
-  [57, "cream", "175ml", "일리윤 세라마이드 아토 수딩 젤 175ml"],
-])("rechecked product %i remains in search with its numeric ID and loses unsupported recommendation fit", (id, category, volume, query) => {
+  [4, "cleanser", "473ml", "세타필 젠틀 스킨 클렌저 473ml", "dryness"],
+  [28, "cleanser", "200ml", "라로슈포제 에빠끌라 퓨리파잉 포밍 젤+M 200ml", "oiliness"],
+  [39, "toner", "250ml", "라운드랩 소나무 진정 시카 토너 250ml", "texture"],
+  [57, "cream", "175ml", "일리윤 세라마이드 아토 수딩 젤 175ml", "dryness"],
+])("rechecked product %i remains in search with its numeric ID and loses unsupported recommendation fit", (id, category, volume, query, mainConcern) => {
   const product = products.find(row => row.id === id);
   expect(product.hydrationLevel).toBeUndefined();
   expect(product.catalogAudit.status).toBe("recheck_hold");
@@ -73,7 +75,7 @@ test.each([
   expect(buildRoutineSurveyContext("yes", [{ id }])[category]).toMatchObject({ band: "unknown" });
   expect(searchRoutineProducts(query).matches.map(row => [row.id, row.volume])).toEqual([[id, volume]]);
   for (let level = 1; level <= 10; level++) {
-    expect(getRankedProductCandidates(category, level, { mainConcern: "dryness" }).map(row => row.id)).not.toContain(id);
+    expect(getRankedProductCandidates(category, level, { mainConcern }).map(row => row.id)).not.toContain(id);
   }
 });
 
