@@ -340,6 +340,14 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "logicallyskin" && id === "139") return null;
   if (storeKey === "medipeel" &&
     /해외\s*전용|클렌징\s*해면|풋\s*크림|제품\s*이미지|\d\s*(?:ml|g)\s+11$/iu.test(name)) return null;
+  // Fraijour's pore pad is in the separate pad category. Each powder wash is a single retail box.
+  const fraijourPowderWash = storeKey === "fraijour" && ["45", "174"].includes(id) && /파우더\s*워시/u.test(name);
+  if (storeKey === "fraijour" && id === "117") return null;
+  if (fraijourPowderWash) {
+    const retailBox = /\s*1\s*g\s*[×x*]?\s*30\s*ea$/iu;
+    if (!retailBox.test(name)) return null;
+    name = name.replace(retailBox, "");
+  }
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
   if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
@@ -349,10 +357,15 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (/^\[|^[#?!+]|\ufffd|\u0000|https?:|선택옵션|프로모션|격리종료/u.test(name) || name.length > 110 || !nameScript.test(name)) return null;
   const volumes = Array.from(name.matchAll(volumePattern)).map(([, number, unit]) => `${Number(number)}${unit.toLowerCase().replace("매입", "매")}`);
   if (new Set(volumes).size > 1) return null;
-  const volume = volumes[0];
+  const fraijourDetailVolume = storeKey === "fraijour" ? {
+    "130": /어성초 워터 핏 선스크린/u.test(name) ? "50ml" : undefined,
+    "132": /레틴 콜라겐 3D 코어 앰플/iu.test(name) ? "50ml" : undefined,
+    "135": /레틴 콜라겐 3D 코어 오일 투 폼 클렌저/iu.test(name) ? "210g" : undefined,
+  }[id] : undefined;
+  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume;
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
-  let category = classify(name);
+  let category = fraijourPowderWash ? "cleanser" : classify(name);
   if (storeKey === "phymongshe" && /마일더 하이드로 썬 에센스|에어러블 썬 모이스처/u.test(name)) category = "sunscreen";
   if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
   if (storeKey === "logicallyskin" && /하이드로 멀티쉴드 선에센스|프로페셔널 선블록/u.test(name)) category = "sunscreen";
@@ -402,6 +415,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "vt" && /^리들샷\s+(?:50|100|300|700|1000)$/u.test(name)) category = "serum";
   if (storeKey === "drceuracle" && /멜팅 포밍 밤|메디케어 솝|엔자임 워시/u.test(name)) category = "cleanser";
   if (!category || (storeKey === "banila" && category !== "cleanser")) return null;
+  if (fraijourPowderWash) name += " (1g × 30개입)";
   if (!normalize(name).startsWith(normalize(store.brand))) name = `${store.brand} ${name}`;
   return { id: `lookup:${storeKey}:${id}`, name, brand: store.brand, brandAlias: store.alias, category,
     ...(volume && { volume }), officialUrl: url, ...(image && { image }) };

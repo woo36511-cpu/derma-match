@@ -564,6 +564,29 @@ test("web candidates use their storefront parser and isolate multi-brand catalog
   assert.equal(extractOfficialListings(html, "dermafirm", candidates.dermafirm)[0]?.id, "lookup:dermafirm:123");
 });
 
+test("Fraijour keeps retail powder wash boxes as cleansers and omits the dedicated pore pad", async () => {
+  const { loadCatalogStores } = await import("./official-brand-directory.mjs");
+  const { fraijour } = await loadCatalogStores(stores);
+  const html = [
+    [45, "프레쥬 프로 모이스처 엔자임 파우더 워시 1g * 30ea"],
+    [174, "프레쥬 레틴 콜라겐 3D 코어 파우더워시 1g*30ea"],
+    [130, "프레쥬 어성초 워터 핏 선스크린"],
+    [132, "프레쥬 레틴 콜라겐 3D 코어 앰플"],
+    [135, "레틴 콜라겐 3D 코어 오일 투 폼 클렌저"],
+    [117, "프레쥬 오리지날 허브 자연약쑥 포어 패드 60ea/170ml"],
+    [200, "프레쥬 진정토너 100ml × 2개"],
+  ].map(([id, title]) => `<div class="name"><a href="/product/detail.html?product_no=${id}">${title}</a></div>`).join("");
+  const entries = extractOfficialListings(html, "fraijour", fraijour);
+  assert.match(entries[0].name, /1g × 30개입/u);
+  assert.deepEqual(entries.map(({ id, category, volume }) => [id, category, volume]), [
+    ["lookup:fraijour:45", "cleanser", "30g"],
+    ["lookup:fraijour:174", "cleanser", "30g"],
+    ["lookup:fraijour:130", "sunscreen", "50ml"],
+    ["lookup:fraijour:132", "serum", "50ml"],
+    ["lookup:fraijour:135", "cleanser", "210g"],
+  ]);
+});
+
 test("explicit official discontinuation is reported by product ID while sold out remains searchable", () => {
   const discontinued = [];
   const xml = "<urlset>" +
