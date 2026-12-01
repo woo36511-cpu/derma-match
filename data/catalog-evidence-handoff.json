@@ -556,6 +556,525 @@
         ]
       },
       "limitations": "원장과 일치하는 표시 성분은 확인했다. 글리세린·나이아신아마이드의 함량 및 해당 얼굴용 제형과 민감 피부 대상 시험이 연결되지 않아 보습 강도·체감·자극 적합도 판정을 보류한다."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000073",
+      "domesticSku": "1000000073",
+      "name": "더퓨어로터스 유스바이오틱스 연꽃발효 컨센트레이트 크림",
+      "volume": "50ml",
+      "formulaVersion": "ac44e8aa5e7f2fd996fb6e41b920248b7b3222a7682c6fcd096591cdbca31dc5",
+      "checkedAt": "2026-12-01T14:37:49Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000073",
+          "kind": "official_domestic_disclosure_current_sku"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000332533304",
+          "kind": "domestic_retailer_disclosure_past_batch"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21982351/",
+          "kind": "peer_reviewed_ingredient_human_trial"
+        },
+        {
+          "url": "https://www.kuatra.com.tr/Images/Urunler/acd8c9d4672a4763acfa4352746b4b37.pdf",
+          "kind": "peer_reviewed_ingredient_human_trial_full_text"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+          "kind": "peer_reviewed_ingredient_human_trial"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "4c733175b06cb63301aab760167e3e1c1827238b",
+          "ledgerPath": "data/catalog-recheck-ledger.json",
+          "lookupPath": "src/data/routineLookupExpansion.json",
+          "workflowRun": "https://github.com/woo36511-cpu/derma-match/actions/runs/46654774394",
+          "artifacts": "catalog-review-queue / official-formula-review에서 이 공식 SKU의 자동 용량은 미확인(exact_volume_needs_review). 원장 다음 대상과 공식 국내 고시로 용량·성분판을 대조했다.",
+          "openPrReview": "진행 중인 제품 검수 PR #321은 이 네 국내 SKU 범위와 겹치지 않는다. main의 추천 파일에서 이 네 이름·SKU의 추천 등록을 확인하지 못했다."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "searchUrl": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+            "resultCount": 0,
+            "scope": "브랜드명, 제품군·제품명 영문 및 일부 한국어 키워드 OR 검색. 등록번호나 공개 결과 연결을 확인하지 못했다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "제품명·브랜드·제조사 한국어 공개 검색 색인에서 동일 처방을 찾지 못했다. 공식 사이트 직접 연결은 시간 초과 후 한 번 재시도 시 HTTP 503이었고 등록 결과는 미확인이다."
+          },
+          "manufacturerAndLab": "더퓨어로터스·더로터스·그린코스 및 제품명·공개 SKU를 조합한 공개 자료 검색에서 국내 현행 SKU를 특정한 제조사나 시험기관의 보고서 번호·결과 원문·개발 코드는 찾지 못했다."
+        },
+        "hydration": {
+          "skinStateFit": "미확인",
+          "measuredFinishedProductHydration": "미확인",
+          "perceivedHydrationAndFinish": "미확인"
+        },
+        "sensitiveSkin": {
+          "fit": "미확인",
+          "evidence": "현행 국내 동일 처방의 민감 피부 인체 시험 대상·부위·비교군·자극 결과 미확인."
+        },
+        "finishedProductTrial": {
+          "status": "not_identified",
+          "reportNumber": null,
+          "registrationId": null,
+          "results": null,
+          "protocolOnly": null
+        },
+        "domesticDisclosure": {
+          "publishedExpiry": "2027-12-01",
+          "ingredientCount": 42,
+          "manufacturer": "그린코스(주)",
+          "responsibleSeller": "더로터스(주)",
+          "quantitativeComparison": "제품명·용량·제조업자 및 책임판매업자·전성분명이 같은 순서로 표시된 SSG 국내 고시는 2025-02-24 사용기한의 이전 배치다. 해당 고시 판테놀 5,000ppm(0.5%), 알란토인 1,000ppm(0.1%). 현행 공식 고시에는 두 성분 농도 표시가 없어 현행 농도는 미확인."
+        },
+        "use": {
+          "application": "세안 후 스킨케어 마지막 단계 얼굴 도포",
+          "rinseOff": false,
+          "contactTime": "씻어내는 단계 없음. 지속 시간 수치 미공개."
+        },
+        "primaryConcern": {
+          "officialLabel": "미백·주름개선",
+          "ingredients": [
+            "판테놀",
+            "글리세린",
+            "나이아신아마이드",
+            "아데노신"
+          ],
+          "assessment": "판테놀 보습과 나이아신아마이드 색소 고민의 성분 연구만 확인. 현행 처방과 목표 피부 상태별 효과는 미확인."
+        },
+        "ingredientHumanStudies": [
+          {
+            "ingredient": "판테놀",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21982351/",
+            "pmid": "21982351",
+            "doi": null,
+            "design": "건강한 성인 40명의 팔 안쪽에 0·0.5·1·5% 판테놀 시험 제형을 좌우 균형 배정해 1일 1회 사용했다. 별도 무도포 20명과 15·30일을 비교했다.",
+            "endpoints": "각질층 수분과 TEWL. 별도 20명에게 5일간 팔에 SLES 세정 자극을 가한 뒤 동일 제형 도포 2시간 뒤 TEWL도 평가했다.",
+            "result": "장기 시험에서 대조 기제에도 수분 변화가 관찰됐다. 지속 TEWL 감소는 1%와 5%에서 보고되었다. 얼굴 민감 피부 시험은 아니다.",
+            "applicability": "같은 표시 성분은 확인되나 국내 현행 크림 판테놀 농도와 완제품 기제 일치가 확인되지 않았다. 과거 고시의 0.5% 표시를 현행 SKU의 농도로 승계할 수 없다."
+          },
+          {
+            "ingredient": "나이아신아마이드",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+            "doi": "10.1111/j.1467-2494.2004.00228.x",
+            "design": "40~60세 백인 여성 50명. 5% 나이아신아마이드 함유 국소 도포 제형과 제형 대조를 좌우 얼굴에 배정한 12주 무작위 이중눈가림 연구.",
+            "endpoints": "색소침착 반점 및 잔주름 등 얼굴 외관 지표.",
+            "result": "5% 시험 제형 사용 쪽에서 색소침착 반점과 일부 노화 외관 지표 개선을 보고했다.",
+            "applicability": "현행 국내 SKU의 농도·기제 일치 미확인. 특정 피부 고민에 관한 성분 참고 수준이며 완제품 효과나 민감 피부 적합도에 적용할 수 없다."
+          }
+        ]
+      },
+      "limitations": "팔에 바른 시험 제형의 결과를 현행 국내 얼굴 크림의 단계나 자극에 적용할 수 없다. 과거 SSG 배치의 농도, 현재 국내 제품의 함유 여부, 완제품 효능은 별개다. CRIS 공식 등록 결과는 접속 장애로 미확인."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000110",
+      "domesticSku": "1000000110",
+      "name": "더퓨어로터스 제주보태니컬 하이드로부스트 선스크린",
+      "volume": "50ml",
+      "formulaVersion": "e3ff06314232680b858cd1a16c530c7843ac1e3c8ced425210b5e91a296c39b6",
+      "checkedAt": "2026-12-01T14:37:49Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000110",
+          "kind": "official_domestic_disclosure_current_sku"
+        },
+        {
+          "url": "https://gi.esmplus.com/thepurelot/2021%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C%EB%B6%80%EC%8A%A4%ED%8A%B8%20%EC%84%A0%EC%8A%A4%ED%81%AC%EB%A6%B0/7.jpg",
+          "kind": "official_domestic_formula_and_label_image"
+        },
+        {
+          "url": "https://doi.org/10.3390/life12122083",
+          "kind": "peer_reviewed_human_trial_different_formulation"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+          "kind": "peer_reviewed_ingredient_human_trial"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "4c733175b06cb63301aab760167e3e1c1827238b",
+          "ledgerPath": "data/catalog-recheck-ledger.json",
+          "lookupPath": "src/data/routineLookupExpansion.json",
+          "workflowRun": "https://github.com/woo36511-cpu/derma-match/actions/runs/46654774394",
+          "artifacts": "catalog-review-queue / official-formula-review에서 이 공식 SKU의 자동 용량은 미확인(exact_volume_needs_review). 원장 다음 대상과 공식 국내 고시로 용량·성분판을 대조했다.",
+          "openPrReview": "진행 중인 제품 검수 PR #321은 이 네 국내 SKU 범위와 겹치지 않는다. main의 추천 파일에서 이 네 이름·SKU의 추천 등록을 확인하지 못했다."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "searchUrl": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+            "resultCount": 0,
+            "scope": "브랜드명, 제품군·제품명 영문 및 일부 한국어 키워드 OR 검색. 등록번호나 공개 결과 연결을 확인하지 못했다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "제품명·브랜드·제조사 한국어 공개 검색 색인에서 동일 처방을 찾지 못했다. 공식 사이트 직접 연결은 시간 초과 후 한 번 재시도 시 HTTP 503이었고 등록 결과는 미확인이다."
+          },
+          "manufacturerAndLab": "더퓨어로터스·더로터스·그린코스 및 제품명·공개 SKU를 조합한 공개 자료 검색에서 국내 현행 SKU를 특정한 제조사나 시험기관의 보고서 번호·결과 원문·개발 코드는 찾지 못했다."
+        },
+        "hydration": {
+          "skinStateFit": "미확인",
+          "measuredFinishedProductHydration": "미확인",
+          "perceivedHydrationAndFinish": "미확인"
+        },
+        "sensitiveSkin": {
+          "fit": "미확인",
+          "evidence": "현행 국내 동일 처방의 민감 피부 인체 시험 대상·부위·비교군·자극 결과 미확인."
+        },
+        "finishedProductTrial": {
+          "status": "not_identified",
+          "reportNumber": null,
+          "registrationId": null,
+          "results": null,
+          "protocolOnly": null,
+          "labelBasis": "국내 공식 SPF50+ PA++++ 확인. 동일 처방의 SPF·PA 시험 원문 및 식약처 품목 번호 미확인."
+        },
+        "domesticDisclosure": {
+          "publishedExpiry": "2027-07-01",
+          "ingredientCount": 42,
+          "responsibleSeller": "더로터스(주)",
+          "manufacturer": null,
+          "sunProtectionOfficialLabel": {
+            "spf": "50+",
+            "pa": "++++"
+          },
+          "independentSameFormulaProtectionReport": null,
+          "labels": [
+            "자외선차단",
+            "미백",
+            "주름개선"
+          ],
+          "formulaImageSha256": "044bb52f0bc5ad719ea9b1c1ba8e76c4f90c3d281ee52b1967cb3c26da80b945"
+        },
+        "use": {
+          "application": "얼굴 등 노출 피부 자외선 차단 도포",
+          "rinseOff": false,
+          "contactTime": "바른 뒤 씻는 단계 없음. 임상 시험의 장기 접촉 시간 미확인."
+        },
+        "primaryConcern": {
+          "establishedUse": "공식 SPF50+ PA++++ 표시의 자외선 차단",
+          "ingredients": [
+            "나이아신아마이드",
+            "프로판다이올",
+            "부틸렌글라이콜"
+          ],
+          "assessment": "나이아신아마이드 정확 농도 미확인. 공식 전성분에서 독립 성분 글리세린이 확인되지 않아 글리세린 크림 시험을 연결하지 않았다. 건조 피부의 수분 개선과 색소 적합도는 평가 대기."
+        },
+        "ingredientHumanStudies": [
+          {
+            "ingredient": "나이아신아마이드",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+            "doi": "10.1111/j.1467-2494.2004.00228.x",
+            "design": "40~60세 백인 여성 50명. 5% 나이아신아마이드 함유 국소 도포 제형과 제형 대조를 좌우 얼굴에 배정한 12주 무작위 이중눈가림 연구.",
+            "endpoints": "색소침착 반점 및 잔주름 등 얼굴 외관 지표.",
+            "result": "5% 시험 제형 사용 쪽에서 색소침착 반점과 일부 노화 외관 지표 개선을 보고했다.",
+            "applicability": "현행 국내 SKU의 농도·기제 일치 미확인. 특정 피부 고민에 관한 성분 참고 수준이며 완제품 효과나 민감 피부 적합도에 적용할 수 없다."
+          }
+        ],
+        "relatedFormulationStudies": [
+          {
+            "doi": "10.3390/life12122083",
+            "url": "https://doi.org/10.3390/life12122083",
+            "role": "다른 완제품의 제형 비교",
+            "design": "건강한 성인 51명. 볼의 구역별로 다른 얼굴용 선크림 3종 또는 무도포 비교 구역에 배정하고 도포 20분 후 측정한 전향 관찰 연구. 팔 안쪽에서는 별도 바디 선크림과 무도포를 비교했다.",
+            "endpoints": "각질층 수분, TEWL, 홍반·pH 등.",
+            "result": "시험한 얼굴용 3종은 각질층 수분 감소와 TEWL 증가 폭이 달랐다. 20분 단회 실험 결과다.",
+            "applicability": "국내 로터스 두 SKU와 처방·농도 일치 근거가 없다. 장기 보습, 민감 피부 자극, 체감 수분감 또는 SPF·PA를 이 연구로 판단할 수 없다."
+          }
+        ]
+      },
+      "limitations": "선크림 공식 표시는 보습·피부 상태별 적합도 자료가 아니다. 인용한 선크림은 제형이 다르고 단회 20분뿐이다. CRIS 공식 등록 결과는 접속 장애로 미확인."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000111",
+      "domesticSku": "1000000111",
+      "name": "더퓨어로터스 제주보태니컬 데일리톤업 선스크린",
+      "volume": "50ml",
+      "formulaVersion": "c49a632460065545fac92f2d19de87bc157cc51e8a6397c02163431d16255fd8",
+      "checkedAt": "2026-12-01T14:37:49Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000111",
+          "kind": "official_domestic_disclosure_current_sku"
+        },
+        {
+          "url": "https://gi.esmplus.com/thepurelot/2021%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%86%A4%EC%97%85%EC%84%A0%ED%81%AC%EB%A6%BC/9.jpg",
+          "kind": "official_domestic_formula_and_label_image"
+        },
+        {
+          "url": "https://doi.org/10.3390/life12122083",
+          "kind": "peer_reviewed_human_trial_different_formulation"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_human_trial"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+          "kind": "peer_reviewed_ingredient_human_trial"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "4c733175b06cb63301aab760167e3e1c1827238b",
+          "ledgerPath": "data/catalog-recheck-ledger.json",
+          "lookupPath": "src/data/routineLookupExpansion.json",
+          "workflowRun": "https://github.com/woo36511-cpu/derma-match/actions/runs/46654774394",
+          "artifacts": "catalog-review-queue / official-formula-review에서 이 공식 SKU의 자동 용량은 미확인(exact_volume_needs_review). 원장 다음 대상과 공식 국내 고시로 용량·성분판을 대조했다.",
+          "openPrReview": "진행 중인 제품 검수 PR #321은 이 네 국내 SKU 범위와 겹치지 않는다. main의 추천 파일에서 이 네 이름·SKU의 추천 등록을 확인하지 못했다."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "searchUrl": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+            "resultCount": 0,
+            "scope": "브랜드명, 제품군·제품명 영문 및 일부 한국어 키워드 OR 검색. 등록번호나 공개 결과 연결을 확인하지 못했다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "제품명·브랜드·제조사 한국어 공개 검색 색인에서 동일 처방을 찾지 못했다. 공식 사이트 직접 연결은 시간 초과 후 한 번 재시도 시 HTTP 503이었고 등록 결과는 미확인이다."
+          },
+          "manufacturerAndLab": "더퓨어로터스·더로터스·그린코스 및 제품명·공개 SKU를 조합한 공개 자료 검색에서 국내 현행 SKU를 특정한 제조사나 시험기관의 보고서 번호·결과 원문·개발 코드는 찾지 못했다."
+        },
+        "hydration": {
+          "skinStateFit": "미확인",
+          "measuredFinishedProductHydration": "미확인",
+          "perceivedHydrationAndFinish": "미확인"
+        },
+        "sensitiveSkin": {
+          "fit": "미확인",
+          "evidence": "현행 국내 동일 처방의 민감 피부 인체 시험 대상·부위·비교군·자극 결과 미확인.",
+          "formulaObservation": "변성알코올과 향료가 표시돼 있다. 개별 성분의 존재만으로 이 제품의 자극률 또는 안전성을 정하지 않았다."
+        },
+        "finishedProductTrial": {
+          "status": "not_identified",
+          "reportNumber": null,
+          "registrationId": null,
+          "results": null,
+          "protocolOnly": null,
+          "labelBasis": "국내 공식 SPF50+ PA++++ 확인. 동일 처방의 SPF·PA 시험 원문 및 식약처 품목 번호 미확인."
+        },
+        "domesticDisclosure": {
+          "publishedExpiry": "2028-03-10",
+          "ingredientCount": 46,
+          "responsibleSeller": "더로터스(주)",
+          "manufacturer": null,
+          "sunProtectionOfficialLabel": {
+            "spf": "50+",
+            "pa": "++++"
+          },
+          "independentSameFormulaProtectionReport": null,
+          "labels": [
+            "자외선차단",
+            "미백",
+            "주름개선"
+          ],
+          "formulaImageSha256": "4dd024d26249613dbf6b446f4aa0a1101abd75b918ea7b4bf37d15b185f2a1e8"
+        },
+        "use": {
+          "application": "얼굴 등 노출 피부 자외선 차단 도포",
+          "rinseOff": false,
+          "contactTime": "바른 뒤 씻는 단계 없음. 임상 시험의 장기 접촉 시간 미확인."
+        },
+        "primaryConcern": {
+          "establishedUse": "공식 SPF50+ PA++++ 표시의 자외선 차단 및 화장상 톤업",
+          "ingredients": [
+            "글리세린",
+            "나이아신아마이드",
+            "적색산화철",
+            "황색산화철"
+          ],
+          "assessment": "색조의 톤업과 지속적 피부 색소 변화는 별도 지표다. 글리세린·나이아신아마이드 농도 및 해당 사용법에서 보습·색소 관리 완제품 효과는 미확인."
+        },
+        "ingredientHumanStudies": [
+          {
+            "ingredient": "글리세린",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+            "doi": "10.1046/j.1467-2494.2001.00060.x",
+            "design": "건강한 성인 17명에서 20% 글리세린 크림과 대조 기제를 양측 피부에 10일간 사용한 이중눈가림 시험.",
+            "endpoints": "각질층 수분, TEWL, SLS 자극 반응.",
+            "result": "20% 시험 크림에서 각질층 수분 증가를 보고했다. TEWL 및 SLS 반응 차이는 뚜렷하지 않았다.",
+            "applicability": "해당 선크림의 글리세린 농도와 기제가 공개되지 않았고 자외선 차단막 제형도 시험 크림과 다르다."
+          },
+          {
+            "ingredient": "나이아신아마이드",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+            "doi": "10.1111/j.1467-2494.2004.00228.x",
+            "design": "40~60세 백인 여성 50명. 5% 나이아신아마이드 함유 국소 도포 제형과 제형 대조를 좌우 얼굴에 배정한 12주 무작위 이중눈가림 연구.",
+            "endpoints": "색소침착 반점 및 잔주름 등 얼굴 외관 지표.",
+            "result": "5% 시험 제형 사용 쪽에서 색소침착 반점과 일부 노화 외관 지표 개선을 보고했다.",
+            "applicability": "현행 국내 SKU의 농도·기제 일치 미확인. 특정 피부 고민에 관한 성분 참고 수준이며 완제품 효과나 민감 피부 적합도에 적용할 수 없다."
+          }
+        ],
+        "relatedFormulationStudies": [
+          {
+            "doi": "10.3390/life12122083",
+            "url": "https://doi.org/10.3390/life12122083",
+            "role": "다른 완제품의 제형 비교",
+            "design": "건강한 성인 51명. 볼의 구역별로 다른 얼굴용 선크림 3종 또는 무도포 비교 구역에 배정하고 도포 20분 후 측정한 전향 관찰 연구. 팔 안쪽에서는 별도 바디 선크림과 무도포를 비교했다.",
+            "endpoints": "각질층 수분, TEWL, 홍반·pH 등.",
+            "result": "시험한 얼굴용 3종은 각질층 수분 감소와 TEWL 증가 폭이 달랐다. 20분 단회 실험 결과다.",
+            "applicability": "국내 로터스 두 SKU와 처방·농도 일치 근거가 없다. 장기 보습, 민감 피부 자극, 체감 수분감 또는 SPF·PA를 이 연구로 판단할 수 없다."
+          }
+        ]
+      },
+      "limitations": "다른 크림의 20% 글리세린 및 다른 선크림의 단회 도포 자료는 이 제품의 보습 효과나 체감에 직접 적용하기 어렵다. CRIS 공식 등록 결과는 접속 장애로 미확인."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000118",
+      "domesticSku": "1000000118",
+      "name": "더퓨어로터스 유스바이오틱스 연꽃발효 오일투폼 클렌저",
+      "volume": "200ml",
+      "formulaVersion": "6fe64f1a494ef169c0a7cc7fc47f885f55c376d22fd34c8da9d67a39b0c90458",
+      "checkedAt": "2026-12-01T14:37:49Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
+          "kind": "official_domestic_disclosure_current_sku"
+        },
+        {
+          "url": "https://m.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
+          "kind": "official_domestic_product_mobile"
+        },
+        {
+          "url": "https://gi.esmplus.com/thepurelot/2021%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%EB%B0%9C%ED%9A%A8%ED%81%B4%EB%A0%8C%EC%A0%80%20gif/250105-%E1%84%87%E1%85%A1%E1%86%AF%E1%84%92%E1%85%AD%E1%84%8F%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A6%E1%86%AB%E1%84%8C%E1%85%A52.jpg",
+          "kind": "official_domestic_formula_and_directions_image"
+        },
+        {
+          "url": "https://doi.org/10.1111/ics.70120",
+          "kind": "peer_reviewed_human_trial_different_formulation"
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.16328",
+          "kind": "peer_reviewed_human_trial_different_formulation"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "4c733175b06cb63301aab760167e3e1c1827238b",
+          "ledgerPath": "data/catalog-recheck-ledger.json",
+          "lookupPath": "src/data/routineLookupExpansion.json",
+          "workflowRun": "https://github.com/woo36511-cpu/derma-match/actions/runs/46654774394",
+          "artifacts": "catalog-review-queue / official-formula-review에서 이 공식 SKU의 자동 용량은 미확인(exact_volume_needs_review). 원장 다음 대상과 공식 국내 고시로 용량·성분판을 대조했다.",
+          "openPrReview": "진행 중인 제품 검수 PR #321은 이 네 국내 SKU 범위와 겹치지 않는다. main의 추천 파일에서 이 네 이름·SKU의 추천 등록을 확인하지 못했다."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "searchUrl": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Youthbiotics%22%20OR%20%22The%20Pure%20Lotus%22%20OR%20%22Jeju%20Botanical%20Hydro%20Boost%20Sunscreen%22%20OR%20%22Jeju%20Botanical%20Daily%20Tone-Up%20Sunscreen%22%20OR%20%22%EC%9C%A0%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4%22%20OR%20%22%EC%97%B0%EA%BD%83%EB%B0%9C%ED%9A%A8%20%EC%98%A4%EC%9D%BC%ED%88%AC%ED%8F%BC%22&countTotal=true&pageSize=1",
+            "resultCount": 0,
+            "scope": "브랜드명, 제품군·제품명 영문 및 일부 한국어 키워드 OR 검색. 등록번호나 공개 결과 연결을 확인하지 못했다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "제품명·브랜드·제조사 한국어 공개 검색 색인에서 동일 처방을 찾지 못했다. 공식 사이트 직접 연결은 시간 초과 후 한 번 재시도 시 HTTP 503이었고 등록 결과는 미확인이다."
+          },
+          "manufacturerAndLab": "더퓨어로터스·더로터스·그린코스 및 제품명·공개 SKU를 조합한 공개 자료 검색에서 국내 현행 SKU를 특정한 제조사나 시험기관의 보고서 번호·결과 원문·개발 코드는 찾지 못했다."
+        },
+        "hydration": {
+          "skinStateFit": "미확인",
+          "measuredFinishedProductHydration": "미확인",
+          "perceivedHydrationAndFinish": "미확인"
+        },
+        "sensitiveSkin": {
+          "fit": "미확인",
+          "evidence": "현행 국내 동일 처방의 민감 피부 인체 시험 대상·부위·비교군·자극 결과 미확인.",
+          "formulaObservation": "향료와 리날룰 표기는 기록했고 완제품 자극률은 미확인."
+        },
+        "finishedProductTrial": {
+          "status": "not_identified",
+          "reportNumber": null,
+          "registrationId": null,
+          "results": null,
+          "protocolOnly": null
+        },
+        "domesticDisclosure": {
+          "publishedExpiry": "2029-05-28",
+          "ingredientCount": 50,
+          "manufacturer": "그린코스(주)",
+          "responsibleSeller": "더로터스(주)",
+          "formulaImageSha256": "696efa3139851b40d209ff802edc06ca79eff3a6a54aa6fe2ca533b7193f0870"
+        },
+        "use": {
+          "application": "얼굴에 마사지하고 물로 유화한 후 헹구는 오일투폼 세정",
+          "rinseOff": true,
+          "contactTime": "공식 사용법에 접촉 시간 수치 없음."
+        },
+        "primaryConcern": {
+          "establishedUse": "공식 얼굴 세안 및 메이크업 제거 용도",
+          "ingredients": [
+            "글리세린",
+            "판테놀",
+            "살리실릭애씨드",
+            "카프릴로일살리실릭애씨드"
+          ],
+          "assessment": "현행 공시에서 성분 포함을 확인했다. 농도·제형 pH·접촉 시간 미확인으로 여드름·보습 근거는 완제품으로 연결하지 않았다."
+        },
+        "ingredientHumanStudies": [
+          {
+            "ingredient": "살리실릭애씨드",
+            "doi": "10.1111/jocd.16328",
+            "url": "https://doi.org/10.1111/jocd.16328",
+            "design": "경증~중등도 얼굴 여드름 참가자 56명(13~25세), 2% 살리실릭애씨드·0.2% 징크글루코네이트·0.05% LHA의 다른 세안 젤을 매일 28일 사용. 공개 단일군, 무대조.",
+            "endpoints": "얼굴 병변 수, 유분, 국소 내약성.",
+            "result": "기준 대비 전체 병변 수 28.1% 감소를 보고했다. L’Oréal Brazil 지원 연구다.",
+            "applicability": "국내 오일투폼의 살리실릭애씨드 농도·pH·접촉 시간이 확인되지 않았다. 시험품에는 다른 성분이 함께 들어 있으며 무대조 연구라 개별 성분의 효과나 해당 오일투폼의 여드름 적합도에 적용하기 어렵다."
+          }
+        ],
+        "relatedFormulationStudies": [
+          {
+            "doi": "10.1111/ics.70120",
+            "url": "https://doi.org/10.1111/ics.70120",
+            "role": "다른 씻어내는 얼굴 세정제",
+            "design": "건강한 성인 52명(19~72세), ELEMIS 세정 밤을 사용한 얼굴 세정 10일 무작위시험. 물 온도(찬물·따뜻한 물) 및 수도를 틀어두는지에 따라 4군으로 비교했다.",
+            "endpoints": "각질층 수분, TEWL, pH, 색차 기반 화장 제거.",
+            "result": "따뜻한 물 세정군에서 10일 TEWL 약 3.4 g/m²/h 증가, 찬물군의 약 1 g/m²/h 변화는 통계적으로 유의하지 않았다. 각질층 수분은 모든 군에서 소폭 감소했다.",
+            "applicability": "시험품·계면활성제·사용법이 국내 오일투폼과 다르며 물 온도 비교다. 오일투폼 자체의 보습이나 민감 피부 자극을 판단할 수 없다."
+          }
+        ]
+      },
+      "limitations": "다른 세정 젤의 공개 2% 살리실릭애씨드 연구와 이 제품은 농도·기제·접촉 시간 일치 근거가 없다. 바르는 판테놀·글리세린 시험은 씻어내는 제형의 효과에 적용할 수 없다. CRIS 공식 등록 결과는 접속 장애로 미확인."
     }
   ]
 }
