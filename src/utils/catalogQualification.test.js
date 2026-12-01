@@ -15,6 +15,16 @@ test("a formula-locked profile enters the normal candidate pool and drops on ref
   expect(qualifyCatalogProducts([approval], listings, {
     [approval.lookupId]: { ...formula, ingredients: formula.ingredients.slice(1) },
   })).toEqual([]);
+  const disclosure = { sourceType: "official_domestic_retailer_disclosure", url: "https://example.com/disclosure",
+    issuer: "책임판매업자", market: "KR", lookupId: approval.lookupId, versionMatch: "동일 SKU와 용량의 고시" };
+  const qualify = fields => qualifyCatalogProducts([approval], listings, {
+    [approval.lookupId]: { ...formula, disclosure: { ...disclosure, ...fields } },
+  });
+  expect(qualify({})[0]?.evidence.sources).toEqual([
+    { sourceType: "official_domestic_product_page", url: formula.sourceUrl },
+    { sourceType: disclosure.sourceType, url: disclosure.url },
+  ]);
+  expect(qualify({ sourceType: "third_party_ingredient_database" })).toEqual([]);
 });
 
 test("an approved sunscreen can be selected with domestic SPF and PA, subject to the routine filters", () => {

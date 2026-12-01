@@ -6,7 +6,7 @@ import parse5 from "parse5";
 import { ingredientsInfo } from "../src/data/ingredients.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
-import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
+import { ingredientField, matchesOfficialProductIdentity, readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
 
 const exec = promisify(execFile);
 const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
@@ -155,8 +155,16 @@ export function analyzeOfficialFormula(html, product) {
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
   if (product.brand === "리더스코스메틱") fields = leadersProductFields(html, product, identity, standardFields);
   if (!fields) return { status: "full_formula_or_identity_unconfirmed" };
+  const valuesFor = pattern => [...fields].filter(([key]) => pattern.test(key))
+    .flatMap(([, values]) => [...values]).filter(Boolean);
   const formula = readOfficialFormula(html, product, identity, fields);
-  if (!formula) return { status: "full_formula_or_identity_unconfirmed" };
+  if (!formula) {
+    const declarations = valuesFor(ingredientField);
+    const noTextDisclosure = declarations.every(value =>
+      /^(?:(?:상품)?상세페이지(?:참조|참고)|별도표기|별도표시)[.!]?$/u.test(value.replace(/\s/gu, "")));
+    return { status: matchesOfficialProductIdentity(fields, product, identity) && noTextDisclosure
+      ? "official_full_ingredients_unavailable" : "full_formula_or_identity_unconfirmed" };
+  }
 
   const ingredientSignals = formula.ingredients.flatMap(ingredient => {
     const match = signals.find(([pattern]) => pattern.test(normalize(ingredient)));
@@ -164,8 +172,6 @@ export function analyzeOfficialFormula(html, product) {
     const { target, recommendFor, caution } = ingredientsInfo[match[1]];
     return [{ ingredient, concerns: target, possibleFit: recommendFor, caution }];
   });
-  const valuesFor = pattern => [...fields].filter(([key]) => pattern.test(key))
-    .flatMap(([, values]) => [...values]).filter(Boolean);
   const textures = [...new Set(valuesFor(/^(?:제형|제품제형|텍스처)$/u))];
   const humectants = formula.ingredients.filter(ingredient => hydrationIngredients.test(normalize(ingredient)));
   const emollients = formula.ingredients.filter(ingredient => emollientIngredients.test(ingredient.trim()));

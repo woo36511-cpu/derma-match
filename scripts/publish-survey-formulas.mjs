@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { getVerifiedFormulaDisclosure } from "../src/utils/formulaDisclosure.js";
 
 const [reportPath, catalogPath = "src/data/routineLookupExpansion.json",
   outputPath = "src/data/verifiedRoutineFormulas.json"] = process.argv.slice(2);
@@ -23,11 +24,14 @@ for (const product of catalog.products) {
     review.officialUrl === product.officialUrl && Number.isFinite(Date.parse(review.attemptedAt));
   const currentSaved = saved?.name === product.name && saved.volume === product.volume &&
     saved.category === product.category && saved.sourceUrl === product.officialUrl &&
-    Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
+    Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0 &&
+    (saved.disclosure === undefined || getVerifiedFormulaDisclosure(saved, product.id));
   const newerReview = sameReview && (!currentSaved || Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt));
   if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
-    if (currentSaved && !(newerReview && review.status === "full_formula_or_identity_unconfirmed")) {
+    const invalidated = newerReview && (review.status === "full_formula_or_identity_unconfirmed" ||
+      (review.status === "official_full_ingredients_unavailable" && !saved?.disclosure));
+    if (currentSaved && !invalidated) {
       formulas[product.id] = saved;
     }
     continue;

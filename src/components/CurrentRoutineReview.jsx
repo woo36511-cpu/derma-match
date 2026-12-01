@@ -3,6 +3,7 @@ import { GuidedFacePhoto } from "./GuidedFacePhoto";
 import { getRankedProductCandidates } from "../utils/routineRecommendation";
 import { getReactionIngredientClues } from "../utils/reactionIngredientFit";
 import { useEffect, useRef, useState } from "react";
+import { getFormulaDisclosureLabel } from "../utils/formulaDisclosure";
 import {
   CURRENT_ROUTINE_LIMIT, getCurrentRoutineProduct, getRoutineConclusion, getRoutineReactionOptions,
   getRoutineReplacement, getSurveyRoutineReaction, readCurrentRoutine, writeCurrentRoutine,
@@ -183,7 +184,7 @@ export function CurrentRoutineReview({ routine, profile, savedAt, safetyBlocked,
               <p>{official.ingredients.join(", ")}</p>
               {families.length > 0 && <p className="mt-2">루틴에서 함께 확인할 성분군: {families.map(family => familyLabels[family]).filter(Boolean).join(" · ")}</p>}
               <p className="mt-2">성분의 유무를 확인했어요. 공개 자료만으로 보습 지속 시간이나 자극 여부를 정하지 않아요.</p>
-              <a href={official.sourceUrl} className="mt-2 inline-block underline" target="_blank" rel="noreferrer">브랜드 공식 제품 정보</a>
+              <a href={official.disclosure?.url ?? official.sourceUrl} className="mt-2 inline-block underline" target="_blank" rel="noreferrer">{getFormulaDisclosureLabel(official)}</a>
             </DetailDisclosure>}
             {reviewed?.catalog.description && <p className="text-xs text-slate-600">{reviewed.catalog.description}</p>}
             <label className="block text-sm">
