@@ -104,6 +104,7 @@ test("current formulas never inherit older advertised percentages or ingredients
 });
 
 test.each([
+  [14, "serum", "20ml", "코스알엑스 나이아신아마이드 15 세럼 20ml", "oiliness"],
   [4, "cleanser", "473ml", "세타필 젠틀 스킨 클렌저 473ml", "dryness"],
   [28, "cleanser", "200ml", "라로슈포제 에빠끌라 퓨리파잉 포밍 젤+M 200ml", "oiliness"],
   [39, "toner", "250ml", "라운드랩 소나무 진정 시카 토너 250ml", "texture"],

@@ -24,3 +24,17 @@ test("exact official formulas inform the user's existing routine without assigni
     else delete publishedFormulas[product.id];
   }
 });
+
+test.each([
+  ["lookup:logicallyskin:48", "70g", "징크옥사이드", false],
+  ["lookup:pevonia:616", "15ml", "소듐하이알루로네이트", true],
+])("the direct domestic disclosure for %s applies only to the matching lookup size", (id, volume, ingredient, hydrationSignal) => {
+  const product = getRoutineLookupProduct(id);
+  const saved = publishedFormulas[id];
+  const checkedAt = Date.parse(saved.checkedAt);
+  expect(product.volume).toBe(volume);
+  expect(readOfficialFormula(null, product, checkedAt)).toMatchObject({
+    ingredients: expect.arrayContaining([ingredient]), hydrationSignal,
+  });
+  expect(readOfficialFormula(null, { ...product, volume: "100ml" }, checkedAt)).toBeNull();
+});
