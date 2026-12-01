@@ -510,6 +510,42 @@
       "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/700e0c8529ff75b7998c930a2922c3f524c19fdc/data/catalog-evidence-handoff.json",
       "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1422",
       "reason": "시료와 국내 40mL 표시 처방이 일치하는 정상 성인 얼굴 보습·TEWL 및 자극 근거 확인. 별도 100mL 조회 ID는 자체 검수 대상으로 유지."
+    },
+    {
+      "id": "lookup:numbuzin:26",
+      "name": "넘버즈인 1번 판토텐산 액티브 수딩크림",
+      "volume": "80ml",
+      "version": "국내 공식 SKU 26 80ml 단품의 59개 표시 전성분과 main 배열이 일치. 시험 로트는 미확인.",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+      "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+      "reason": "현행 처방의 제품 적합도와 시험 로트 또는 같은 조건의 객관 근거를 확인한다."
+    },
+    {
+      "id": "lookup:numbuzin:28",
+      "name": "넘버즈인 1번 판토텐산 액티브업 수딩세럼",
+      "volume": "50ml",
+      "version": "국내 공식 SKU 28 50ml 단품의 55개 표시 전성분과 main 배열이 일치. 시험 로트는 미확인.",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+      "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C%EC%97%85-%EC%88%98%EB%94%A9%EC%84%B8%EB%9F%BC-50ml/28/",
+      "reason": "현행 처방의 제품 적합도와 시험 로트 또는 같은 조건의 객관 근거를 확인한다."
+    },
+    {
+      "id": "lookup:numbuzin:31",
+      "name": "넘버즈인 2번 딥클린 생크림 클렌징폼",
+      "volume": "120ml",
+      "version": "국내 공식 SKU 31 120ml 단품의 21개 표시 전성분과 main 배열이 일치. 시험 로트는 미확인.",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+      "sourceUrl": "https://numbuzin.com/product/2%EB%B2%88-%EB%94%A5%ED%81%B4%EB%A6%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/31/",
+      "reason": "현행 처방의 제품 적합도와 시험 로트 또는 같은 조건의 객관 근거를 확인한다."
+    },
+    {
+      "id": "oy-A000000212703-v2",
+      "name": "풀리 레드 토마토 잼 팩 클렌저",
+      "volume": "120ml",
+      "version": "(주)어댑트 국내 공식 단품 SKU 135와 세트 129의 레드 구성품 표시 45개 성분 순서 일치. 올리브영 출고 라벨·GTIN 및 시험 시료 처방 미확인.",
+      "evidencePath": "data/product-discovery-review-ledger.json",
+      "sourceUrl": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
+      "reason": "올리브영 레드 옵션 본품의 출고 라벨·GTIN과 공식 135 및 시험 시료를 대조한다."
     }
   ],
   "records": [
@@ -7719,6 +7755,450 @@
       },
       "caution": "현재 확인한 것은 고시 성분과 세안 용도다. 민감 얼굴 및 병용 자극의 동일 처방 근거는 미확인.",
       "reason": "공식 (주)어댑트의 국내 단품 SKU 132 130ml 표시 전성분 51개 순서가 공식 129 세트 내 해당 옵션과 일치한다. 얼굴에 사용 후 씻어내는 팩·세안 겸용 제품이다. 올리브영 공용 판매번호의 해당 옵션 본품·증정품 출고 라벨과 국내 단품 GTIN은 미확인. 올리브영 출고 본품 전체 라벨·GTIN과 책임판매업자 고시를 연결한다. 별도 옵션과 혼합하지 않는다. 동일 처방·접촉조건의 보습 및 피부 상태별 세안 후 당김 근거를 검수한다."
+    },
+    {
+      "id": "lookup:medipeel:2687",
+      "name": "메디필 레드 락토 콜라겐 클리어 폼 클렌저 2.0",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "2687 / 4098 300mL 본품",
+        "volume": "300ml",
+        "formulaSha256": "4586803fdb2df6d869e1a0f1fb189469e009430b4fda293d70b4f0b0751a39a7",
+        "label": "스킨이데아 책임판매 국내 메디필 2.0 300mL 공식 판매 고시 두 곳의 전성분 68개 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://medipeel.co.kr/product/detail.html?product_no=2687",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_300ml_main_product_full_68_ingredient_disclosure"
+        },
+        {
+          "url": "https://medipeel.co.kr/product/%F0%9F%94%92%EC%8B%9C%ED%81%AC%EB%A6%BF%ED%95%A0%EC%9D%B8-%EB%B9%84%EB%B0%80%EB%A7%81%ED%81%AC-%EB%A0%88%EB%93%9C-%EB%9D%BD%ED%86%A0-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-20-300ml/4098/",
+          "checkedAt": "2026-12-02",
+          "status": "official_300ml_same_full_ingredient_order_nonfunctional_disclosure"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_300ml_2_0_pack_shipped_formula_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000000184643, sourceKey oliveyoung:A000000184643. 기존 조회 ID 2687의 국내 제품 고시는 뷰티스킨 제조·스킨이데아 책임판매이며 2.0 폼 300mL다. 공식 4098 고시와 배열 68개가 같고 두 고시 모두 기능성 해당 없음이다. 올리브영 300mL+해면 기획은 후보 연결에만 사용했다. 출고품 후면 라벨과 로트는 미확인이며, 공식 15mL 및 120mL 규격까지 적용하지 않는다."
+    },
+    {
+      "id": "oy-A000000163444",
+      "name": "아크웰 피에이치 밸런싱 버블 프리 클렌징 젤",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "비앤에이치코스메틱 공식 22 / 올리브영 A000000163444 기획",
+        "volume": "160ml",
+        "formulaSha256": "ef2a794d6da7f382a09185bca4790b237e626c5b7547689d513ebdf769191b85",
+        "label": "코스메카코리아 제조·비앤에이치코스메틱 책임판매 국내 공식 160mL 세안 젤. 공식 및 SSG 고시 전성분 26개 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%B2%84%EB%B8%94-%ED%94%84%EB%A6%AC-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4/22/category/60/display/1/",
+          "checkedAt": "2026-12-02",
+          "status": "responsible_distributor_kr_160ml_exact_full_26_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000055892400",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_same_named_160ml_full_26_ingredient_order_crosscheck"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000163444",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_160ml_pack_shipped_formula_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000000163444, sourceKey oliveyoung:A000000163444. 책임판매업자 공식 22의 제품명·제형·160mL와 제조 및 전체 전성분 고시를 확인했다. 국내 SSG 160mL 판매 고시와 표시 배열 26개가 일치하고 공식 고시는 기능성 해당 없음이다. 올리브영 1+1 기획 출고품의 후면 라벨과 제조 로트는 미확인이다. 신규 내부 조회 ID를 부여하지 않았다."
+    },
+    {
+      "id": "oy-A000000229488",
+      "name": "아이오페 XMD 스템3 클리니컬 리커버리 에멀전",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "아이오페 공식 62 / 아모레 111132388 / 올리브영 A000000229488",
+        "volume": "130ml",
+        "formulaSha256": "543ca840944029df9e9c1e487eab9070be7d7e5f4f82023928a23324bc0b9c5b",
+        "label": "아모레퍼시픽 제조·책임판매 국내 130mL 에멀전. 아이오페와 아리따움 공식 전성분 38개 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/xmd%EC%8A%A4%ED%85%9C3-%ED%81%B4%EB%A6%AC%EB%8B%88%EC%BB%AC-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EB%A9%80%EC%A0%84/62/",
+          "checkedAt": "2026-12-02",
+          "status": "official_kr_130ml_emulsion_full_38_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065803.do",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_111132388_130ml_same_38_ingredients_dual_functional_disclosure"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229488",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_same_named_130ml_single_sale_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d79a01ce2939960cb084251d6fb54591bd2c8f73/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:33:17+09:00",
+          "status": "reused_same_goodsno_130ml_front_label_and_domestic_identity"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_exact_record_unconfirmed"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_exact_record_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000000229488, sourceKey oliveyoung:A000000229488. 국내 공식 130mL 얼굴용 에멀전과 아리따움 111132388의 전체 38개 배열이 일치한다. 올리브영 단품의 상품번호·130mL 전면 표시 인계를 재사용했다. 아리따움의 미백·주름개선 이중 기능성 표시는 확인했으나 식약처의 정확한 심사·보고 번호와 판매처 출고품 후면 로트는 미확인이다. 소프너나 다른 용량에는 적용하지 않는다."
+    },
+    {
+      "id": "lookup:numbuzin:26",
+      "name": "넘버즈인 1번 판토텐산 액티브 수딩크림",
+      "recommendationId": 116,
+      "checkedAt": "2026-12-02",
+      "evidenceRecheckedAt": "2026-12-01T21:46:45Z",
+      "result": "hold",
+      "version": {
+        "sku": "26",
+        "volume": "80ml",
+        "formulaSha256": "0e82fb280f6a34d6991375943b189ca667f24e9c821c9975126697dfe4dd02b2",
+        "label": "국내 공식 SKU 26 80ml 단품의 59개 표시 전성분과 main 배열이 일치. 시험 로트는 미확인.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+          "checkedAt": "2026-12-01T21:39:40Z",
+          "status": "official_domestic_product_formula_reused"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T21:39:40Z",
+          "status": "exact_domestic_label_hash_trial_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "official_catalog_queue_lookup_and_volume"
+        },
+        {
+          "url": "https://numbuzin.com/member/agreement.html",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "review_use_permission_unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "review_use_permission_unconfirmed"
+        }
+      ],
+      "moistureFit": {
+        "target": "당김이 있는 성인 얼굴의 보습 마무리 후보. 당김과 유분 조합별 적합도 미확인.",
+        "objectiveHydration": "브랜드의 2024년 요약에 즉시 수분 증가 254%, 130시간 수분 지속 78.5%. 기준 분모·비교군·부위·TEWL 및 시험 로트 미공개.",
+        "perceivedHydration": "수분감·흡수력 각각 100%는 여성 20명의 설문 표시다. 피부 상태별 마무리감과 산식 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "판테놀",
+          "나이아신아마이드",
+          "판토테닉애씨드"
+        ],
+        "concentration": "판테놀 1%, 나이아신아마이드 4%, 판토텐산 1,000 ppb 공식 표시.",
+        "application": "성인 얼굴에 아침·저녁 기초 마지막 단계에서 펴 바르는 보습 크림",
+        "purpose": "씻어내지 않는 얼굴 보습 단계. 피지 요약을 단일 성분 효과나 치료에 적용하지 않는다."
+      },
+      "studies": [
+        {
+          "url": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/NNEditor/20250804/250731_1EBB288ED81ACEBA6BC_05.jpg",
+          "scope": "(주)마리디엠 피부과학연구소 · 130시간 보습 지속 시험 · 21~40세 여성 지원자 20명 · 2024-01-08~2024-02-08",
+          "limit": "요약에 사용 전 기준이 제시되며 별도 비교군·눈가림 여부 미공개. 도포량·횟수·측정기기·분석자료 미공개. 현행 시료 로트·자극 결과·보고서 번호 미확인."
+        },
+        {
+          "url": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/NNEditor/20250804/250731_1EBB288ED81ACEBA6BC_07.jpg",
+          "scope": "(주)마리디엠 피부과학연구소 · 여드름성 피부 사용 적합 평가 및 제품명 수준의 4주 전후 요약 · 21~40세 여성 지원자 20명 · 2024-01-08~2024-02-08",
+          "limit": "요약에 사용 전 기준이 제시되며 별도 비교군·눈가림 여부 미공개. 도포량·횟수·측정기기·분석자료 미공개. 현행 시료 로트·자극 결과·보고서 번호 미확인."
+        },
+        {
+          "url": "https://doi.org/10.1080/14764170600717704",
+          "scope": "2% 나이아신아마이드 바르는 보습제, 일본 100명 4주 기제 대조 및 미국 30명 6주 반쪽 얼굴 비교. 피지 분비·표면 피지 평가.",
+          "limit": "4% 제형과 달라 효과량, 피부 보습과 자극으로 승계할 수 없다."
+        },
+        {
+          "url": "https://doi.org/10.1111/j.0105-1873.2003.00184.x",
+          "scope": "덱스판테놀 5% 핸드밤, 전완 SLS 자극, 25명 등록·21명 완료, 26일 기제 대조.",
+          "limit": "시험의 농도·제형·부위가 다르고 판토텐산의 효과도 확인하지 않는다."
+        }
+      ],
+      "reviews": {
+        "platforms": [
+          "넘버즈인 공식몰",
+          "올리브영"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+      },
+      "caution": "현행 얼굴 내약성 및 병용 자극 자료가 부족하다. 설문이나 병용 크림 결과로 판단하지 않는다.",
+      "reason": "2024년 시험품과 현행 로트 연결 및 당김·유분별 보습 적합도가 부족해 추천 검토 보류.",
+      "trialFormulaMatch": "2024년 시험 요약의 제품명이 현행 SKU 26과 일치하나 시험 로트·시험품 전성분·농도 연결 미확인"
+    },
+    {
+      "id": "lookup:numbuzin:28",
+      "name": "넘버즈인 1번 판토텐산 액티브업 수딩세럼",
+      "recommendationId": 117,
+      "checkedAt": "2026-12-02",
+      "evidenceRecheckedAt": "2026-12-01T21:46:45Z",
+      "result": "hold",
+      "version": {
+        "sku": "28",
+        "volume": "50ml",
+        "formulaSha256": "8ca5fa0881100c05ac62bf2a6bbae8ff93aaa6cc3d70a3678c8614f8c12a06a2",
+        "label": "국내 공식 SKU 28 50ml 단품의 55개 표시 전성분과 main 배열이 일치. 시험 로트는 미확인.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C%EC%97%85-%EC%88%98%EB%94%A9%EC%84%B8%EB%9F%BC-50ml/28/",
+          "checkedAt": "2026-12-01T21:39:40Z",
+          "status": "official_domestic_product_formula_reused"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T21:39:40Z",
+          "status": "exact_domestic_label_hash_trial_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "official_catalog_queue_lookup_and_volume"
+        },
+        {
+          "url": "https://numbuzin.com/member/agreement.html",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "review_use_permission_unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "review_use_permission_unconfirmed"
+        }
+      ],
+      "moistureFit": {
+        "target": "당김이 있는 성인 얼굴의 보습 보조 세럼 후보. 산뜻한 마무리가 필요한 피부에서의 적합도 미확인.",
+        "objectiveHydration": "브랜드의 2024년 제품명 일치 4주 전후 요약은 피지·피부 상태 지표다. 직접 수분·TEWL 및 시험 로트 미확인.",
+        "perceivedHydration": "공식 요약의 여성 20명 수분감·흡수력 각 100%는 주관적 평가 표시다. 피부 상태별 마무리감 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "판테놀",
+          "나이아신아마이드",
+          "판토테닉애씨드",
+          "소듐하이알루로네이트"
+        ],
+        "concentration": "나이아신아마이드 4% 공식 표시. 판테놀·판토텐산 농도 미확인.",
+        "application": "성인 얼굴의 피부결에 펴 바르고 두드려 흡수시키는 세럼",
+        "purpose": "씻어내지 않는 얼굴 보습 단계. 피지 요약을 단일 성분 효과나 치료에 적용하지 않는다."
+      },
+      "studies": [
+        {
+          "url": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/NNEditor/20251126/1EC84B8EB9FBC20EC8381EC84B8_EAB3B5EC8B9DEBAAB0_09.jpg",
+          "scope": "(주)마리디엠 피부과학연구소 · 여드름성 피부 사용 적합성 및 피부 개선 평가의 4주 전후 요약 · 20~40세 여성 지원자 20명 · 2024-02-19~2024-03-22",
+          "limit": "요약에 사용 전 기준이 제시되며 별도 비교군·눈가림 여부 미공개. 도포량·횟수·측정기기·분석자료 미공개. 현행 시료 로트·자극 결과·보고서 번호 미확인."
+        },
+        {
+          "url": "https://doi.org/10.1080/14764170600717704",
+          "scope": "2% 나이아신아마이드 바르는 보습제, 일본 100명 4주 기제 대조 및 미국 30명 6주 반쪽 얼굴 비교. 피지 분비·표면 피지 평가.",
+          "limit": "4% 제형과 달라 효과량, 피부 보습과 자극으로 승계할 수 없다."
+        },
+        {
+          "url": "https://doi.org/10.1111/j.0105-1873.2003.00184.x",
+          "scope": "덱스판테놀 5% 핸드밤, 전완 SLS 자극, 25명 등록·21명 완료, 26일 기제 대조.",
+          "limit": "시험의 농도·제형·부위가 다르고 판토텐산의 효과도 확인하지 않는다."
+        }
+      ],
+      "reviews": {
+        "platforms": [
+          "넘버즈인 공식몰",
+          "올리브영"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+      },
+      "caution": "현행 얼굴 내약성 및 병용 자극 자료가 부족하다. 설문이나 병용 크림 결과로 판단하지 않는다.",
+      "reason": "2024년 시험품과 현행 로트 연결 및 당김·유분별 보습 적합도가 부족해 추천 검토 보류.",
+      "trialFormulaMatch": "2024년 시험 요약의 제품명이 현행 SKU 28과 일치하나 시험 로트·시험품 전성분·농도 연결 미확인"
+    },
+    {
+      "id": "lookup:numbuzin:31",
+      "name": "넘버즈인 2번 딥클린 생크림 클렌징폼",
+      "recommendationId": 118,
+      "checkedAt": "2026-12-02",
+      "evidenceRecheckedAt": "2026-12-01T21:46:45Z",
+      "result": "hold",
+      "version": {
+        "sku": "31",
+        "volume": "120ml",
+        "formulaSha256": "d87b0c9b208de42ec1d318b2487d3e19cc658067a6da6d61aa0fe59cbc0dccf6",
+        "label": "국내 공식 SKU 31 120ml 단품의 21개 표시 전성분과 main 배열이 일치. 시험 로트는 미확인.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/2%EB%B2%88-%EB%94%A5%ED%81%B4%EB%A6%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/31/",
+          "checkedAt": "2026-12-01T21:39:40Z",
+          "status": "official_domestic_product_formula_reused"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b59b3da2376d8a9099b76f85c76525cfdbeea09c/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T21:39:40Z",
+          "status": "exact_domestic_label_hash_trial_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "official_catalog_queue_lookup_and_volume"
+        },
+        {
+          "url": "https://numbuzin.com/member/agreement.html",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "review_use_permission_unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "review_use_permission_unconfirmed"
+        }
+      ],
+      "moistureFit": {
+        "target": "거품을 내 헹구는 얼굴 세안제. 세안 후 당김 없이 유분이 있는 얼굴에 맞는다는 기존 조건을 검증할 직접 근거 미확인.",
+        "objectiveHydration": "동일 완제품을 헹군 뒤 수분·TEWL·당김 지표 미확인.",
+        "perceivedHydration": "공식 상세의 거품·제형 설명 외 헹군 뒤 당김·잔여감은 표본 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "코코-글루코사이드"
+        ],
+        "concentration": "글리세린 농도·완제품 pH·실제 접촉시간 미공개.",
+        "application": "거품을 내 얼굴을 마사지한 뒤 미온수로 헹구는 세안제",
+        "purpose": "헹구면서 피지·노폐물을 세정. 성분 표시로 보습 효과를 판단하지 않는다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16706247/",
+          "scope": "다른 비알칼리성 액상 세안제를 사용한 경증~중등도 주사 환자 30명. 앞선 신데트 사용과 순차 비교. TEWL·수분·내약성 평가.",
+          "limit": "다른 제형·pH와 대상. 세안 후 당김·민감 적합도를 SKU 31에 승계하지 않는다."
+        }
+      ],
+      "reviews": {
+        "platforms": [
+          "넘버즈인 공식몰",
+          "올리브영"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+      },
+      "caution": "향료가 표시되며 현행 제품의 민감 피부 내약성 및 세안 후 당김 미확인.",
+      "reason": "기존 추천의 당김·유분 조건을 지지하는 세안 후 직접 근거가 부족해 추천 검토 보류.",
+      "trialFormulaMatch": "현행 한국 SKU 31과 이어지는 공개 인체시험 제품명·개발 코드·보고서 미확인"
+    },
+    {
+      "id": "oy-A000000212703-v2",
+      "name": "풀리 레드 토마토 잼 팩 클렌저",
+      "checkedAt": "2026-12-02",
+      "evidenceRecheckedAt": "2026-12-01T21:46:45Z",
+      "result": "hold",
+      "version": {
+        "sku": "135",
+        "volume": "120ml",
+        "formulaSha256": null,
+        "label": "(주)어댑트 국내 공식 단품 SKU 135와 세트 129의 레드 구성품 표시 45개 성분 순서 일치. 올리브영 출고 라벨·GTIN 및 시험 시료 처방 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "official_domestic_single_unit_disclosure"
+        },
+        {
+          "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=129",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "same_label_order_in_official_set_component"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212703",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "public_variant_observed_shipping_formula_unconfirmed"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1101052633",
+          "checkedAt": "2026-12-01T21:46:45Z",
+          "status": "retailer_reproduced_supplier_study_summary_unmatched_lot"
+        }
+      ],
+      "moistureFit": {
+        "target": "피부결 세정용 얼굴 팩·세안제. 당김과 유분별 적합도 미확인.",
+        "objectiveHydration": "각질층 수분·TEWL 동처방 시험 미확인.",
+        "perceivedHydration": "동일 국내 출고 후기 미확인."
+      },
+      "actives": {
+        "verified": [
+          "토마토수",
+          "글리세린",
+          "수크로오스"
+        ],
+        "purpose": "노폐물·피부결 세정. 씻어낸 뒤 장기 보습 효과를 추정하지 않는다.",
+        "concentration": "토마토수 10,088 ppm. 보습 성분별 농도 미확인.",
+        "application": "젖은 얼굴에 거품을 내 씻거나 마른 얼굴에 팩으로 1분 적용 후 씻음."
+      },
+      "studies": [
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1101052633",
+          "scope": "공급사 공개 요약. 한국인터텍테스팅서비스 2025-04-17 성인 20명 단회 전후 피부결·노폐물 평가. CRS-PT25-533SK 민감 피부 성인 31명 첩포 평균 반응도 0.00, 2025-04-16~18.",
+          "limit": "시험 시료 이름 표기 차이, 출고 처방 및 로트·보고서 전문·도포 부위·접촉시간·수분 지표 미확인. 비임상 HET-CAM CRS-25-50018-05101 평균 5.00±1.10 중자극 판정을 사람 눈 내약성으로 확대할 수 없다."
+        }
+      ],
+      "reviews": {
+        "platforms": [
+          "풀리 공식몰",
+          "올리브영"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+      },
+      "caution": "공식 표시대로 눈 주위와 상처 부위를 피한다. 첩포 결과를 실제 얼굴 스크럽·눈 내약성으로 적용하지 않는다.",
+      "reason": "공식 SKU 135와 올리브영 레드 옵션을 제품명·120mL 기준으로 대조했다. 올리브영 출고 본품과 시험 시료를 라벨·GTIN에 연결하기 전 보류한다."
     }
   ]
 }
