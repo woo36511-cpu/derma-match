@@ -12,9 +12,11 @@ on:
       - 'scripts/publish-brand-search-snapshot.mjs'
       - 'scripts/backfill-official-product-photos.mjs'
       - 'scripts/review-official-catalog-formulas.mjs'
+      - 'scripts/publish-survey-formulas.mjs'
       - 'scripts/audit-product-catalog.cjs'
       - 'src/data/catalogRecommendationApprovals.json'
       - 'src/utils/catalogQualification.js'
+      - 'src/utils/formulaDisclosure.js'
   workflow_dispatch:
 
 permissions:

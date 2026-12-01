@@ -3,6 +3,7 @@ import { observationQuestions } from "../data/observationSurvey";
 import { productChangeQuestions } from "../data/productChangeSurvey";
 import { getIngredientClue } from "../utils/productChangeReview";
 import { getRoutineLookupProduct } from "../utils/routineLookup";
+import { getFormulaDisclosureLabel } from "../utils/formulaDisclosure";
 
 const changedProductAnswer = observationQuestions.find(question => question.id === "skinChange").options.find(option => option.value === "product").label;
 
@@ -23,7 +24,7 @@ export default function ProductChangeReview({ answers, entries = [] }) {
       {pending ? <p role="status">공식 전성분을 확인 중이에요.</p> : !formula ? <p>확인된 전성분이 없어 성분에 따른 이유는 말하기 어려워요.</p> :
         <><p>{clue ? <><strong>{clue.ingredient}:</strong> {clue.detail}</> : "전성분을 확인했지만, 성분표만으로는 선택한 반응의 이유를 설명하기 어려워요."}</p>
         <p>사용량이나 빈도, 동시에 바꾼 제품도 함께 살펴보세요.</p>
-        {formula.sourceUrl && <a className="underline" href={formula.sourceUrl} target="_blank" rel="noreferrer">공식 제품 정보 보기</a>}</>}
+        {formula.sourceUrl && <a className="underline" href={formula.disclosure?.url ?? formula.sourceUrl} target="_blank" rel="noreferrer">{formula.disclosure ? getFormulaDisclosureLabel(formula) : "공식 제품 정보 보기"}</a>}</>}
     </div>
   </details>;
 }

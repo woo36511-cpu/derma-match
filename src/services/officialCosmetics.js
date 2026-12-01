@@ -1,4 +1,5 @@
 import publishedFormulas from "../data/verifiedRoutineFormulas.json";
+import { getVerifiedFormulaDisclosure } from "../utils/formulaDisclosure";
 
 const hosts = { 아누아: "anua.kr", 마녀공장: "www.manyo.co.kr" };
 const types = ["cleanser", "toner", "serum", "moisturizer"];
@@ -10,7 +11,8 @@ export function supportsOfficialFormula(product) {
 export function readOfficialFormula(evidence, product, now = Date.now()) {
   const published = product && Object.hasOwn(publishedFormulas, product.id) ? publishedFormulas[product.id] : null;
   const fromCatalog = published && published.sourceUrl === product.officialUrl && published.volume === product.volume &&
-    (!product.sourceMarket || product.sourceMarket === "KR");
+    (!product.sourceMarket || product.sourceMarket === "KR") &&
+    (published.disclosure === undefined || getVerifiedFormulaDisclosure(published, product.id));
   if (fromCatalog) evidence = published;
   if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" || evidence.name.normalize("NFKC") !== product.name.normalize("NFKC") ||
       evidence.category !== product.category || !/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") || typeof evidence.hydrationSignal !== "boolean" ||
