@@ -17,6 +17,18 @@ test("the Make Prem 210 mL cleanser remains searchable without a hydration fit s
   expect(getRankedProductCandidates("cleansing_oil", 5, { mainConcern: "oiliness" }).map(row => row.id)).not.toContain(30);
 });
 
+test.each([24, 76, 97, 119])("rechecked product %i keeps its search ID and stays out of new recommendations", id => {
+  const product = products.find(row => row.id === id);
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(searchRoutineProducts(`${product.name} ${product.volume}`).matches).toContainEqual(
+    expect.objectContaining({ id, volume: product.volume, formulaVerified: true }),
+  );
+  for (let level = 1; level <= 10; level++) {
+    expect(getRankedProductCandidates(product.category, level, {}).map(row => row.id)).not.toContain(id);
+  }
+});
+
 test("the existing Etude 50 mL sunscreen retains its verified protection without unverified care scores", () => {
   const product = products.find(row => row.id === 141);
   expect(product.sunProtection).toEqual({ spf: "50+", pa: "++++" });
@@ -53,7 +65,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   for (const p of additions.filter(p => p.id <= 81)) {
     expect(getProductEvidenceStatus(p)).toMatchObject({
       formulaVerified: p.id !== 58,
-      eligible: ![53, 54, 55, 56, 57, 58, 59, 70, 71, 79].includes(p.id),
+      eligible: ![53, 54, 55, 56, 57, 58, 59, 70, 71, 76, 79].includes(p.id),
     });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);

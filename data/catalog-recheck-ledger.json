@@ -314,42 +314,6 @@
   ],
   "nextTargets": [
     {
-      "id": "lookup:etude:42427",
-      "name": "에뛰드 순정 약산성 5.5 폼 클렌저",
-      "volume": "150ml",
-      "version": "기록된 전성분 3c35a2b89e32f266f5719adbb88c9648f4108809a70d9fca2415227505426e20",
-      "evidencePath": "src/data/routineLookupExpansion.json",
-      "reason": "기존 추천 대기 순서에 따라 국내 공식 단품·현재 처방 및 사용자 적합도 근거를 대조한다.",
-      "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-5-5-%ed%8f%bc-%ed%81%b4%eb%a0%8c%ec%a0%80-150ml-2/"
-    },
-    {
-      "id": "lookup:etude:31586",
-      "name": "에뛰드 수분가득 콜라겐 토너",
-      "volume": "200ml",
-      "version": "기록된 전성분 75a56b254bf2917a090533be4af0b1faddfcdc06b4653899daa1232e4ba4b497",
-      "evidencePath": "src/data/routineLookupExpansion.json",
-      "reason": "기존 추천 대기 순서에 따라 국내 공식 단품·현재 처방 및 사용자 적합도 근거를 대조한다.",
-      "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%86%a0%eb%84%88-200ml/"
-    },
-    {
-      "id": "lookup:anua:359",
-      "name": "아누아 PDRN 히알루론산 캡슐 100 세럼",
-      "volume": "30ml",
-      "version": "기록된 전성분 86ba5aa4c83d8d317e6fd73fd5df86a984f1970eebaed3c1bddb383e4883db43",
-      "evidencePath": "src/data/routineLookupExpansion.json",
-      "reason": "기존 추천 대기 순서에 따라 국내 공식 단품·현재 처방 및 사용자 적합도 근거를 대조한다.",
-      "sourceUrl": "https://anua.kr/product/detail.html?product_no=359"
-    },
-    {
-      "id": 24,
-      "name": "라로슈포제 시카플라스트 밤 B5+",
-      "volume": "100ml",
-      "version": "기록된 전성분 6ddc9a15fb5c8aad974b6d4201a7a7cd00f29922636471ad991d10b28448f697",
-      "evidencePath": "src/data/products.js",
-      "reason": "기존 추천 대기 순서에 따라 국내 공식 단품·현재 처방 및 사용자 적합도 근거를 대조한다.",
-      "sourceUrl": "https://www.larocheposay.co.kr/product/view/4710.do"
-    },
-    {
       "id": "lookup:cosrx:674",
       "name": "코스알엑스 더 나이아신아마이드 15 세럼",
       "volume": "20ml",
@@ -420,6 +384,24 @@
       "evidencePath": "src/data/routineLookupExpansion.json",
       "sourceUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
       "reason": "공식 수집 46620476325 검색 등록 후 단품 용량·전성분과 얼굴 부위·사용법 확인 대기."
+    },
+    {
+      "id": "lookup:drg:9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "volume": "50ml",
+      "version": "처방 버전 미확인 · 기존 공식 SKU와 현행 단품 고시 연결 대기",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/9c1fb4fd1110794094429dd6b314b3b5c38600d5/data/catalog-evidence-handoff.json",
+      "reason": "판매처의 책임판매업자 변경 안내는 내용물 동일을 표시한다. 국내 공식 단품 SKU와 현행 판매처의 바코드·제조 식별 및 전성분 일치 확인 후 판정한다.",
+      "sourceUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433"
+    },
+    {
+      "id": "lookup:drg:4421",
+      "name": "닥터지 블랙 스네일 에멀전",
+      "volume": "150ml",
+      "version": "처방 버전 미확인 · 기존 공식 SKU와 현행 단품 고시 연결 대기",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/9c1fb4fd1110794094429dd6b314b3b5c38600d5/data/catalog-evidence-handoff.json",
+      "reason": "판매처의 책임판매업자 변경 안내는 내용물 동일을 표시한다. 국내 공식 단품 SKU와 현행 판매처의 바코드·제조 식별 및 전성분 일치 확인 후 판정한다.",
+      "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318"
     }
   ],
   "records": [
@@ -3902,6 +3884,282 @@
         }
       ],
       "reason": "국내 공식 단품에서 에센스 제형·125mL·제조업자 유씨엘·책임판매업자 더로터스·전성분 48개를 확인했다. 표시의 미백·주름개선은 공식 상품 고시에 근거하며, 의약품안전나라 공개 조회 시간 초과·503으로 정확한 심사·보고 번호는 미확인이다. 검색 원장 용량과 제품 적합도 확인은 별도 후속 대상이다."
+    },
+    {
+      "id": "lookup:etude:42427",
+      "name": "에뛰드 순정 약산성 5.5 폼 클렌저",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "lookupIds": [
+        "lookup:etude:42427"
+      ],
+      "version": {
+        "sku": "42427",
+        "volume": "150ml",
+        "formulaSha256": "3c35a2b89e32f266f5719adbb88c9648f4108809a70d9fca2415227505426e20",
+        "label": "국내 공식 단품과 전성분 22개 일치. 국내 개별 단종이나 처방 변경 근거 없음."
+      },
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-5-5-%ed%8f%bc-%ed%81%b4%eb%a0%8c%ec%a0%80-150ml-2/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_exact_sku_volume_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46629192892",
+          "checkedAt": "2026-12-01",
+          "status": "official_catalog_queue_and_formula_hash_match"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/952b3b37052cf356da49dd162abb35edbe0a7432/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01",
+          "status": "exact_domestic_volume_and_formula_experience_unavailable"
+        }
+      ],
+      "moistureFit": {
+        "target": "성인 얼굴 기본 세정. 세안 후 당김이 큰 피부·유분이 많은 피부별 적정 단계는 미확인.",
+        "textureAndFinish": "공식 폼 타입. 세안 뒤 잔여감·당김·마무리의 동일 국내 버전 권한 있는 표본 미확인.",
+        "perceivedHydration": "미확인. 제품 소개와 체감 자료를 구분했다.",
+        "objectiveHydration": "현행 국내 처방의 세안 후 수분량·경피수분손실 비교와 지속시간 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "판테놀",
+          "마데카소사이드"
+        ],
+        "purpose": "얼굴 세안제 성분으로 확인했다. 헹굼 뒤 보습·진정 효과 또는 잔류를 입증하는 제품 자료 미확인.",
+        "concentration": "개별 농도와 시험 제형 식별 미공개.",
+        "application": "손에 거품을 내어 얼굴을 세정하고 미온수로 헹군다. 접촉시간 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1020542359",
+          "scope": "국내 판매처 상세의 브랜드 일차자극 요약에 세명대 화장품임상연구지원센터, 성인 30명, 자극 점수 0.00을 표시했다.",
+          "limit": "150ml 3개 기획 상세에서 확인한 시험 요약이다. 현행 단품과 시험 처방 연결, 비교군, 부위, 접촉 시간·기간 및 원문이 확인되지 않아 민감 피부 적합도에 적용하지 않았다."
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.14589",
+          "scope": "건강한 60명, 4개 제품군 각 15명의 비맹검 전완 비교. 7일 동안 알칼리·크리미·글리세린 비누와 합성 세정제로 반복 세정해 경피수분손실·홍반·마찰·pH를 측정했다.",
+          "limit": "현행 단품을 시험하지 않았다. 얼굴 사용, 실제 접촉 시간과 당김·사용감에 직접 적용할 수 없다."
+        }
+      ],
+      "caution": "세정 후 당김·따가움 이력과 개별 성분 반응을 고려한다. 민감 피부 기본 적합 미확인.",
+      "reviews": {
+        "platforms": [
+          "화해",
+          "글로우픽"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "limit": "150ml 페이지를 확인했다. 후기별 공식 SKU·처방과 외부 집계 허용이 확인되지 않았다."
+      },
+      "reason": "국내 공식 단품과 처방은 일치한다. 기존 추천의 당김·유분별 적합도와 가벼운 마무리를 지지할 동일 처방 근거가 부족해 추천을 보류한다."
+    },
+    {
+      "id": "lookup:etude:31586",
+      "name": "에뛰드 수분가득 콜라겐 토너",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "lookupIds": [
+        "lookup:etude:31586"
+      ],
+      "version": {
+        "sku": "31586",
+        "volume": "200ml",
+        "formulaSha256": "75a56b254bf2917a090533be4af0b1faddfcdc06b4653899daa1232e4ba4b497",
+        "label": "국내 공식 단품과 전성분 17개 일치. 국내 개별 단종이나 처방 변경 근거 없음."
+      },
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%86%a0%eb%84%88-200ml/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_exact_sku_volume_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46629192892",
+          "checkedAt": "2026-12-01",
+          "status": "official_catalog_queue_and_formula_hash_match"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/952b3b37052cf356da49dd162abb35edbe0a7432/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01",
+          "status": "exact_domestic_volume_and_formula_experience_unavailable"
+        }
+      ],
+      "moistureFit": {
+        "target": "성인 세안 직후 쓰는 워터 에센스 토너. 피부 당김·유분별 적정 보습 단계 미확인.",
+        "textureAndFinish": "공식 워터 에센스 타입. 실제 끈적임·마무리감의 동일 버전 근거 미확인.",
+        "perceivedHydration": "공식 설명에 보습 용도가 있으나 검수 가능한 체감 보습감 자료는 미확인.",
+        "objectiveHydration": "동일 처방의 객관적 수분량·지속시간 비교 미확인."
+      },
+      "actives": {
+        "verified": [
+          "하이드롤라이즈드콜라겐",
+          "글리세린",
+          "베타인",
+          "변성알코올"
+        ],
+        "purpose": "글리세린 등은 보습제 성분 수준의 근거가 있다. 콜라겐 표시 농도만으로 해당 토너의 개선율이나 탄력 효과를 추론하지 않았다.",
+        "concentration": "하이드롤라이즈드콜라겐 205,600ppm 표시. 글리세린·베타인·변성알코올 개별 농도 미공개.",
+        "application": "세안 뒤 얼굴에 도포하고 두드려 흡수시키는 비세정 제형."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1046/j.1467-2494.2001.00060.x",
+          "scope": "건강한 참가자 17명에서 20% 글리세린 크림과 기제를 양측 이중맹검으로 비교했다. 10일 후 코르네오미터 수분 지표가 증가했으나 경피수분손실과 SLS 자극 민감도 차이는 확인되지 않았다.",
+          "limit": "크림과 이 토너의 제형 및 글리세린 농도는 다르거나 미확인이다. 부위·바른 양과 해당 토너의 효과 수치 및 피부 상태별 적합도에 적용하지 않았다."
+        }
+      ],
+      "caution": "변성알코올이 포함되어 있다. 관련 성분 사용 후 자극·당김 이력이 있는 피부를 적합 대상으로 지정하지 않았다.",
+      "reviews": {
+        "platforms": [
+          "아모레몰",
+          "화해"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "limit": "아모레 동일명 세트는 제외했다. 화해 동일명 2개 품목의 버전과 집계 허용을 확인하지 못했다."
+      },
+      "reason": "국내 처방은 일치한다. 기존 보습 단계와 가벼움 평가를 뒷받침하는 동일 제품 자료가 부족해 추천을 보류한다."
+    },
+    {
+      "id": "lookup:anua:359",
+      "name": "아누아 PDRN 히알루론산 캡슐 100 세럼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "lookupIds": [
+        "lookup:anua:359"
+      ],
+      "version": {
+        "sku": "359",
+        "volume": "30ml",
+        "formulaSha256": "86ba5aa4c83d8d317e6fd73fd5df86a984f1970eebaed3c1bddb383e4883db43",
+        "label": "국내 공식 단품과 전성분 34개 일치. 국내 개별 단종이나 처방 변경 근거 없음."
+      },
+      "sources": [
+        {
+          "url": "https://anua.kr/product/detail.html?product_no=359",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_exact_sku_volume_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/952b3b37052cf356da49dd162abb35edbe0a7432/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01",
+          "status": "exact_domestic_volume_and_formula_experience_unavailable"
+        }
+      ],
+      "moistureFit": {
+        "target": "성인 얼굴에 바르는 보습 세럼. 당김·유분에 따른 세부 추천 단계 미확인.",
+        "textureAndFinish": "비세정 세럼. 국내 단품의 가벼움·끈적임·마무리 검수에 필요한 자료 미확인.",
+        "perceivedHydration": "공식몰의 후기 목록은 확인했다. 국내 단품과 연결된 체감 보습감은 미확인.",
+        "objectiveHydration": "제조사 해외 상세에 1회 도포 단기 수분 지표가 있다. 현행 국내 단품과 시험 배치 및 측정 조건이 미확인이다."
+      },
+      "actives": {
+        "verified": [
+          "하이드롤라이즈드하이알루로닉애씨드",
+          "소듐하이알루로네이트",
+          "소듐디엔에이",
+          "나이아신아마이드"
+        ],
+        "purpose": "히알루론산 계열 보습 성분을 확인했다. 소듐디엔에이의 표시 농도나 성분 연구만으로 완제품의 장벽·흉터 효과를 부여하지 않았다.",
+        "concentration": "국내 고시에 하이드롤라이즈드하이알루로닉애씨드 29,049ppm, 소듐하이알루로네이트 800ppm, 소듐디엔에이 100ppm 표시. 나이아신아마이드의 농도 미공개.",
+        "application": "성인 얼굴에 펴 발라 흡수시키는 비세정 세럼."
+      },
+      "studies": [
+        {
+          "url": "https://anua.com/products/pdrn-hyaluronic-acid-capsule-100-serum",
+          "scope": "제조사 미국 페이지는 1회 사용 직후 단기 수분 지표 두 가지의 개선을 표시한다.",
+          "limit": "요약에 1회 사용 시점은 있으나 각 시험의 인원·부위·비교군·원자료와 현행 국내 판매 배치 매핑을 확인하지 못했다. 흡수도 시험에 표시된 인원을 수분 시험에 대입하지 않았다."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "scope": "30~60세 여성 76명, 0.1% 히알루론산 크림을 눈가 한쪽에 하루 2회 60일 적용하고 반대편에 기제 크림 적용. 30일·60일 수분·탄력 등을 측정했다.",
+          "limit": "다른 분자량·농도·크림 제형과 눈가 시험이다. 국내 세럼의 수분 지속성·마무리감·PDRN 효과로 전이하지 않았다."
+        }
+      ],
+      "caution": "나이아신아마이드가 포함되어 제품 중복과 기존 자극 반응을 확인한다. 민감 피부 적합도 미확인.",
+      "reviews": {
+        "platforms": [
+          "아누아 공식몰",
+          "화해",
+          "글로우픽",
+          "올리브영"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공식몰 공개 목록 5행(2026-11-26~2026-11-29)은 본문 권한 제한으로 검토하지 못했다. 리필 기획과 단품의 후기는 합치지 않았다."
+      },
+      "reason": "현행 국내 처방은 일치한다. 해외 브랜드 시험 요약으로 국내 제품의 피부 상태별 보습·가벼움 점수를 뒷받침할 수 없어 추가 세럼 추천을 보류한다."
+    },
+    {
+      "id": 24,
+      "name": "라로슈포제 시카플라스트 밤 B5+",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "lookupIds": [],
+      "version": {
+        "sku": "4710",
+        "volume": "100ml",
+        "formulaSha256": "6ddc9a15fb5c8aad974b6d4201a7a7cd00f29922636471ad991d10b28448f697",
+        "label": "국내 공식 단품과 전성분 33개 일치. 국내 개별 단종이나 처방 변경 근거 없음."
+      },
+      "sources": [
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4710.do",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_exact_sku_volume_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/952b3b37052cf356da49dd162abb35edbe0a7432/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01",
+          "status": "exact_domestic_volume_and_formula_experience_unavailable"
+        }
+      ],
+      "moistureFit": {
+        "target": "건조함이 있는 성인 얼굴에 도포하는 밤. 국내 100ml 일반 민감 피부와 당김·유분별 단계는 미확인.",
+        "textureAndFinish": "공식 밤 타입. 유분이 많은 얼굴에서의 마무리와 잔여감은 검수 가능한 동일 버전 자료 미확인.",
+        "perceivedHydration": "국내 100ml 밤의 체감 보습감 미확인. 각질층 수분량 결과를 감각 점수로 바꾸지 않았다.",
+        "objectiveHydration": "중국 성인의 동일명 밤 시험에서 28일 각질층 수분량의 군 간 차이가 관찰됐다. 56일의 경피수분손실은 다중 비교 보정 후 유의하지 않았다. 국내 제조 배치 연결은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "판테놀",
+          "마데카소사이드",
+          "글리세린"
+        ],
+        "purpose": "국내 고시의 보습·보조 성분이다. 연구는 복합 완제품을 시험해 판테놀 단독 기여도나 일반 피부에서 장벽 개선을 분리하지 못한다.",
+        "concentration": "국내 공식 상세의 판테놀 5% 표시를 확인했다. 논문의 완제품과 국내 100ml 판매처방의 전체 정량 동일성은 미확인.",
+        "application": "얼굴의 건조 부위에 도포하고 유지하는 밤. 해당 연구의 사용법은 전 얼굴 하루 2회."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1007/s13555-026-01935-3",
+          "scope": "ChiCTR2400094437. 이소트레티노인을 복용 중인 18~40세 중국 성인 70명 무작위 배정, 65명 56일 완료. 동일명 밤과 활성 성분 없는 기제 비교. 얼굴 5부위에 각질층 수분량·경피수분손실을 측정했다. 28일 수분량 차이가 있었고 56일 수분량과 일차 경피수분손실 결과는 다중 비교 보정 후 유의하지 않았다.",
+          "limit": "기업 후원, 단일 기관. 수분량 차이는 사후 종단 분석이며 치료 중인 특정 모집단이다. 국내 전체 전성분·제조 배치 연결, 일상 피부의 일반적 자극 적합성 및 마무리감은 확인되지 않았다."
+        }
+      ],
+      "caution": "해외의 특정 치료군 연구를 모든 민감 피부에 확장하지 않았다. 기존 민감 피부 적합 판단 및 단계별 순위는 보류한다.",
+      "reviews": {
+        "platforms": [
+          "라로슈포제 공식몰",
+          "올리브영",
+          "화해",
+          "글로우픽"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "limit": "접근한 공식 상세의 후기 영역은 0개로 표시됐다. 판매처 이용 권한 및 국내 배치·용량별 후기 구분은 미확인."
+      },
+      "reason": "B5+ 국내 처방은 일치한다. 구형 B5 기록은 그대로 유지한다. 비치료 일반 피부와 현행 국내 처방에서 보습 단계·민감 피부 적합성 근거가 부족해 추천을 보류한다."
     }
   ]
 }

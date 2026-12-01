@@ -4326,8 +4326,6 @@ export const products = [
     "name": "라로슈포제 시카플라스트 밤 B5+",
     "brand": "라로슈포제",
     "category": "cream",
-    "hydrationLevel": 2,
-    "texture": "rich",
     "concerns": [
       "barrier",
       "soothing"
@@ -4359,10 +4357,10 @@ export const products = [
       "건성",
       "민감성"
     ],
-    "description": "건조하고 예민할 때 국소 보습용으로 보기 좋은 밤 타입 크림",
+    "description": "판테놀을 함유한 얼굴용 밤. 국내 100ml의 민감 피부 적합도와 마무리감은 검수 중입니다.",
     "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/44e6/bb8d4273aaea912d8cc3734c4511d8431f1413eda68571903b252baa6352.jpg",
     "link": "https://www.larocheposay.co.kr/product/view/4710.do",
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": false,
     "seasons": [
       "autumn",
@@ -4370,14 +4368,12 @@ export const products = [
     ],
     "price": 0,
     "volume": "100ml",
-    "shortReason": "강한 건조감이나 예민함이 있을 때 장벽 보조용으로 보기 좋음",
+    "shortReason": "판테놀을 함유한 얼굴용 밤. 국내 100ml의 민감 피부 적합도와 마무리감은 검수 중입니다.",
     "caution": [
-      "지성·수부지 전체 얼굴 사용은 답답할 수 있음"
+      "민감 피부나 유분이 많은 피부에서의 마무리감은 확인되지 않았어요."
     ],
     "ratingTags": [
-      "고보습",
-      "판테놀",
-      "장벽"
+      "판테놀"
     ],
     "usageType": "cream",
     "usageAmount": {
@@ -4440,13 +4436,6 @@ export const products = [
         "sourceType": "official_domestic_claims_image"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 8,
-      "lightweightFit": 2,
-      "soothingSupport": 6,
-      "congestionSupport": 0,
-      "barrierSupport": 7
-    },
     "clinicalEvidence": {
       "sourceType": "brand_reported_human_study",
       "humanStudyAvailable": true,
@@ -4492,20 +4481,21 @@ export const products = [
       "note": "국내 B5+ 100ml 현행 처방과 판테놀 5% 공개량입니다. 과거 B5 처방과 동일하다고 가정하지 않습니다. 물리적 손상 유발 부위/무도포 부위 비교 시험은 일반 질환 치료 결과가 아닙니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
         "brand_reported_human_evidence",
-        "internal_care_profile",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "B5+ 국내 처방은 일치한다. 구형 B5 기록은 그대로 유지한다. 비치료 일반 피부와 현행 국내 처방에서 보습 단계·민감 피부 적합성 근거가 부족해 추천을 보류한다.",
       "remainingGaps": [
+        "domestic_formula_human_study_match",
+        "general_sensitive_skin_tolerance",
+        "perceived_hydration_and_finish",
         "purchase_link",
         "price"
       ]
