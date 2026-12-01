@@ -1462,6 +1462,453 @@
         "sensitiveSkin": "동일 처방과 연결되는 민감 피부 대상 인체시험 및 피부 자극 결과 미확인."
       },
       "limitations": "책임판매업자 표시의 항균 수치와 다른 세정 젤 연구에서 현행 제품의 임상 효과를 추정할 수 없다. 현행 pH·살리실릭애씨드 농도, 여드름 기능성 번호 및 공개 인체시험 원문이 미확인이다."
+    },
+    {
+      "lookupId": "lookup:dewytree:1189",
+      "domesticSku": "1189",
+      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T16:36:57.012Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "kind": "market_handoff_domestic_identity"
+        },
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://image.dewytree.com/dewytree_data/detail/MRC014.jpg",
+          "kind": "brand_supplied_human_test_graphs_and_certificate"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_formula_review_run"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Dewytree%20Vita%20C%20Niacin",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "officialWorkflowId": 46673994872,
+          "queueVolume": "50ml",
+          "automatedFormulaStatus": "full_formula_or_identity_unconfirmed",
+          "mainSha": "c309ca51afdfcdf6bd103685a3ca215822e7e7f3"
+        },
+        "reusedEvidence": {
+          "productIdentity": "판매 상태 인계의 국내 공식 1189, 50mL, 제조 (주)노디너리, 책임판매 듀이트리 일치",
+          "checkedAt": "2026-12-01T15:23:19.563Z",
+          "sourceUrl": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "originalRechecked": true
+        },
+        "domesticIdentity": {
+          "market": "KR",
+          "merchantVariantCode": "P0000BTT000A",
+          "category": "moisturizer",
+          "use": "젤과 크림을 혼합해 성인 얼굴에 바르고 남긴다. 브랜드 일상 시작 비율은 젤 1:크림 2, 광채·탄성 요약의 시험 비율은 1:1.",
+          "testVersionMatch": "국내 상세가 연결한 제조사 시험 요약의 완제품명은 SKU 1189와 일치한다. 시험 배치·혼합 전 각 제형의 농도·현행 국내 포장 버전 연결 미확인.",
+          "artworkAssetId": "MRC014",
+          "artworkSha256": "32deed10558307a40332ea71fb0707a9327fadb68e8e173892b8a2a360df8f44",
+          "labelActives": "공식 명세는 나이아신아마이드 50,000ppm(5%)과 아데노신, 글리세린, 시어버터, 세라마이드엔피 함유 및 미백·주름개선 기능성 표시를 확인한다. 실사용 혼합비별 농도는 미공개다."
+        },
+        "finishedProductTrials": [
+          {
+            "status": "brand_public_quantitative_summary",
+            "site": "공개 전후 자료는 얼굴이다. 정확한 측정부위·기기 모델 미공개",
+            "institute": "(주)스킨메드 임상시험센터",
+            "dates": [
+              "2026-06-04",
+              "2026-06-05"
+            ],
+            "sampleSize": 21,
+            "population": "성인 남녀, 연령 범위·피부 상태 미공개",
+            "doseAndUse": "젤:크림 1:1 혼합 후 단회 사용",
+            "comparator": "사용 전후. 별도 무처치나 제형 대조군 미공개",
+            "endpoint": "피부 광채, 단회 도포 후",
+            "reportedResult": "공식 그래프 3.625→6.116, 개선율 표기 70.35%",
+            "reportNumber": null
+          },
+          {
+            "status": "brand_public_quantitative_summary",
+            "site": "압박 시험부위의 정확한 위치 미공개",
+            "institute": "(주)스킨메드 임상시험센터",
+            "dates": [
+              "2026-06-04",
+              "2026-06-05"
+            ],
+            "sampleSize": 21,
+            "population": "성인 남녀, 연령 범위·피부 상태 미공개",
+            "doseAndUse": "젤:크림 1:1 혼합 단회 적용 15분 후 측정",
+            "comparator": "피부 압박 직후와 적용 후. 별도 무처치군과 개선율 산식 미공개",
+            "endpoint": "피부 탄성 복원력, 압박 함몰 부피",
+            "reportedResult": "공식 그래프 22.871→8.212mm³, 개선율 표기 66.26%",
+            "reportNumber": null
+          },
+          {
+            "status": "brand_public_certificate_with_result",
+            "institute": "(주)스킨메드 임상시험센터",
+            "dates": [
+              "2026-06-10",
+              "2026-06-12"
+            ],
+            "certificateDate": "2026-06-19",
+            "sampleSize": 31,
+            "population": "성인 남녀. 민감 피부 선별·연령 범위 미공개",
+            "doseAndUse": "24시간 첩포, 부위·농도·혼합비 미공개",
+            "comparator": null,
+            "endpoint": "피부 일차 자극 평균 반응도",
+            "reportedResult": "평균 피부 반응도 0.00 표시",
+            "reportNumber": null
+          }
+        ],
+        "hydration": {
+          "objective": "완제품 각질층 수분·TEWL 결과 미확인.",
+          "perceived": "브랜드의 촉촉한 마무리 설명만 확인. 동일 국내 처방의 허용된 피부 상태별 사용감 표본 및 비율별 체감 보습·끈적임 평가 미확인."
+        },
+        "studies": [
+          {
+            "doi": "10.1046/j.1365-2133.2002.04834.x",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+            "method": "일본 여성의 얼굴 색소 부위. 색소침착 18명, 5% 나이아신아마이드 보습제와 기제의 짝비교, 4주 시점.",
+            "result": "색소침착과 피부 밝기 개선을 보고했다.",
+            "applicability": "별도 바르는 단일 제형의 색소 외관 자료. 1189의 두 제형 혼합 농도 및 완제품 결과 연결 미확인."
+          },
+          {
+            "doi": "10.1046/j.1467-2494.2001.00060.x",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+            "method": "정상 피부 성인 17명, 글리세린 20% 크림과 기제의 양측 이중눈가림 비교, 10일.",
+            "result": "Corneometer 각질층 수분은 증가했으며 TEWL·SLS 자극 민감도 영향은 확인되지 않았다.",
+            "applicability": "1189의 글리세린 농도·처방 일치 미확인."
+          }
+        ],
+        "registrySearch": {
+          "checkedAt": "2026-12-01T16:36:57.012Z",
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=Dewytree%20Vita%20C%20Niacin",
+            "exactMatches": 0,
+            "notes": "제품명·브랜드·제조사 검색과 MRC014·판매 옵션 코드·시험기관 추가 검색에서 대상 등록번호를 확인하지 못했다. 추가 검색의 3개 등록은 수면, 섭취용 콜라겐, 모발 제품이었다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "notes": "공개 연구검색 화면은 검색 색인에서 열렸지만 직접 조회와 한 차례 재조회가 HTTP 503이었다. 공개 검색 결과에서 대응 등록번호를 확인하지 못했다."
+          }
+        }
+      },
+      "limitations": "공식몰에 실린 완제품 요약과 인증서. 장기 보습·TEWL, 색소 외관 변화, 혼합비별 결과, 민감 피부 장기 내약성, 시험 배치 대응, 원보고서와 번호는 미확인이다. 광채와 압박 복원력은 별도 평가지표다."
+    },
+    {
+      "lookupId": "lookup:drg:4422",
+      "domesticSku": "4422",
+      "name": "닥터지 블랙 스네일 앰플",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T16:36:57.012Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "kind": "market_handoff_legacy_lookup_and_current_bundle"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/4422",
+          "kind": "legacy_domestic_official_url_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_official_formula_review_run"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1131125442",
+          "kind": "brand_supplied_public_trial_summaries_and_current_korean_bundle"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000884589",
+          "kind": "domestic_retailer_current_bundle_label_crosscheck"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000102030030",
+          "kind": "original_domestic_launch_trial_attribution"
+        },
+        {
+          "url": "https://www.dr-g.com/our-products/black-snail-retinol-ampoule",
+          "kind": "official_global_retinol_product_formula_and_test_summary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Black%20Snail%20Retinol%20Ampoule",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "officialWorkflowId": 46673994872,
+          "queueVolume": "50ml",
+          "automatedFormulaStatus": "official_source_needs_review",
+          "mainSha": "c309ca51afdfcdf6bd103685a3ca215822e7e7f3"
+        },
+        "reusedEvidence": {
+          "productIdentity": "판매 상태 인계의 기존 국내 공식 4422 및 GS 비교 기획 1103743367의 이름·용량 구분을 유지",
+          "checkedAt": "2026-12-01T15:23:19.563Z",
+          "sourceUrl": "https://www.dr-g.co.kr/item/4422",
+          "originalRechecked": true
+        },
+        "domesticIdentity": {
+          "market": "KR",
+          "category": "serum",
+          "legacyMatch": "기존 4422 공개 색인에는 블랙 스네일 앰플 50mL. 현행 직접 상세 및 동일 바코드·시험 배치 연결은 미확인.",
+          "comparedSku": "GS 1131125442 및 컬리 1000884589 레티놀 앰플 50mL 기획 본품",
+          "comparedUse": "현행 비교 본품은 얼굴에 도포하고 남기는 앰플. 두 판매처 고시의 950ppb 레티놀, 1,035ppb 하이드록시피나콜론레티노에이트, 달팽이점액여과물 17,550ppm이 일치한다. 구 4422에는 적용 대기.",
+          "globalComparison": "글로벌 공식 제품은 코드 2104012 08이다. 초기 나이아신아마이드·글리세레스-26 배열 및 향료 관련 표기가 비교 한국 고시와 달라 글로벌 성분표 및 수치는 별도 표시한다."
+        },
+        "finishedProductTrials": [
+          {
+            "product": "블랙 스네일 레티놀 앰플",
+            "status": "brand_public_results_for_comparison_product",
+            "institute": "(주)P&K피부임상연구센터",
+            "dates": [
+              "2023-04-11",
+              "2023-05-10"
+            ],
+            "sampleSize": 21,
+            "population": "만 30–59세 성인 여성",
+            "site": "얼굴 이마·팔자 등",
+            "doseAndUse": "4주 사용, 세부 빈도·양 미공개",
+            "comparator": "사용 전후 요약. 별도 대조군과 기준 수치 미공개",
+            "endpoint": "12종 피부 노화 징후, 이마 주름·팔자 주름 포함",
+            "reportedResult": "판매 요약에서 개선을 보고했다. 개선율 산식·절대 변화량·통계 및 원보고서 미공개.",
+            "reportNumber": null
+          },
+          {
+            "product": "블랙 스네일 레티놀 앰플",
+            "status": "brand_public_results_for_comparison_product",
+            "institute": "(주)K스킨메드 임상시험센터",
+            "dates": [
+              "2023-05-03",
+              "2023-05-18"
+            ],
+            "sampleSize": 20,
+            "population": "만 20–60세 성인",
+            "site": "안면, 정확한 측정부위별 분석 미공개",
+            "doseAndUse": "제품 2주 사용",
+            "comparator": "일반 레티놀 표시, 비교 제형·농도·배정 방법 미공개",
+            "endpoint": "탄성 복원력, 안면 리프팅, 피부톤, 피부결",
+            "reportedResult": "비교 우위를 요약했으나 절대값·통계·보고서 미공개.",
+            "reportNumber": null
+          },
+          {
+            "product": "블랙 스네일 레티놀 앰플",
+            "status": "domestic_completion_labels_only",
+            "dates": [
+              "2023-03-15",
+              "2023-03-17"
+            ],
+            "cohorts": [
+              {
+                "institute": "(주)KC피부임상연구센터",
+                "sampleSize": 33,
+                "population": "20–50세 남녀",
+                "endpoint": "민감성 피부 사용 적합 시험"
+              },
+              {
+                "institute": "(주)P&K피부임상연구센터",
+                "sampleSize": 34,
+                "population": "20–55세 남녀",
+                "endpoint": "피부 자극 시험"
+              }
+            ],
+            "site": null,
+            "doseAndUse": null,
+            "comparator": null,
+            "reportedResult": "국내 페이지의 시험 완료 표시만 확인. 글로벌 페이지의 자극 0.0 표시는 국내 시험 배치 및 세부 시험 ID와 대조 대기.",
+            "reportNumber": null
+          }
+        ],
+        "hydration": {
+          "objective": "비교 제품의 판매 페이지는 앰플과 크림 동시 사용에 대한 수분량 상대값을 표시한다. 앰플 단독 피부 수분·TEWL, 시험 비교군 상세 및 구 SKU 결과 미확인.",
+          "perceived": "구 4422의 체감 수분감·마무리감과 피부 상태별 적합도 미확인."
+        },
+        "studies": [
+          {
+            "doi": "10.1001/archderm.143.5.606",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+            "method": "평균 87세 성인 36명, 0.4% 레티놀 로션과 기제의 양팔 비교, 주 최대 3회 24주.",
+            "result": "기제 대비 가는 주름 점수 개선을 보고했다.",
+            "applicability": "용량·농도·평가 부위·제형이 현행 비교 제품 및 구 4422와 다르다."
+          }
+        ],
+        "registrySearch": {
+          "checkedAt": "2026-12-01T16:36:57.012Z",
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=Black%20Snail%20Retinol%20Ampoule",
+            "exactMatches": 0,
+            "notes": "제품명·구/비교 제품명·글로벌 표시 코드·시험기관을 대조했으며 대응 공개 등록번호를 확인하지 못했다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "notes": "공개 연구검색 화면은 검색 색인에서 열렸지만 직접 조회와 한 차례 재조회가 HTTP 503이었다. 공개 검색 결과에서 대응 등록번호를 확인하지 못했다."
+          }
+        }
+      },
+      "limitations": "국내 2023년 시험 자료는 레티놀 명칭이 붙은 제품의 공개 판매 요약이다. 4422와 시험품의 바코드·처방·배치를 연결할 때까지 기존 제품의 보습·주름·민감 피부 판단과 리뉴얼 상태는 대기다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1332",
+      "domesticSku": "1332",
+      "name": "바이오더마 센시비오 디펜시브 세럼",
+      "volume": "30ml",
+      "formulaVersion": "967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a",
+      "checkedAt": "2026-12-01T16:36:57.012Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "kind": "public_verified_formula_artifact_run"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/c309ca51afdfcdf6bd103685a3ca215822e7e7f3/src/data/verifiedRoutineFormulas.json",
+          "kind": "existing_reviewed_domestic_formula"
+        },
+        {
+          "url": "https://ask-naos.ie/product/sensibio-defensive-serum-bioderma",
+          "kind": "manufacturer_public_inci_crosscheck"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_126_126540-gfo4conrli.pdf#page=2",
+          "kind": "manufacturer_professional_human_study_brochure"
+        },
+        {
+          "url": "https://www.bioderma.co.uk/p/sensibio-defensive-serum",
+          "kind": "manufacturer_finished_product_results_summary"
+        },
+        {
+          "url": "https://doi.org/10.1111/ics.70017",
+          "kind": "peer_reviewed_different_rich_cream_excluded"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Sensibio%20Defensive%20Serum",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "officialWorkflowId": 46673994872,
+          "existingRecommendationId": 106,
+          "automatedFormulaStatus": "formula_analysis_ready_for_review",
+          "formulaChanged": false,
+          "mainSha": "c309ca51afdfcdf6bd103685a3ca215822e7e7f3"
+        },
+        "reusedEvidence": {
+          "productIdentity": "main의 검수 공식 SKU 1332, 30mL, 공식 순서 전성분 26개와 최신 국내 원문 26개가 일치",
+          "checkedAt": "2026-11-30T00:18:39.634Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "originalRechecked": true
+        },
+        "domesticIdentity": {
+          "market": "KR",
+          "category": "serum",
+          "use": "국내 공식 사용법은 아침·저녁 얼굴과 목에 바르고 남긴다.",
+          "identityMatch": "국내 공식 표시 성분 26개가 공식 검수 배열과 일치한다. NAOS 해외 동일 제품 표시의 26개를 한영 성분명으로 대응하니 순서도 일치했다.",
+          "testVersionMatch": "NAOS는 국내 고시와 동일 이름의 세럼을 공개하지만 시험품 로트·제조 처방 식별번호와 활성 성분 농도는 미공개다."
+        },
+        "finishedProductTrials": [
+          {
+            "status": "manufacturer_public_summary",
+            "publicationCode": "IL-AB(0599)DEC 2023",
+            "reportNumber": null,
+            "sampleSize": 10,
+            "population": "27–70세, 건조하거나 중간 정도로 수분이 있는 피부",
+            "site": null,
+            "doseAndUse": "하루 한 번 사용, 도포 후 24시간 측정",
+            "comparator": null,
+            "endpoint": "Corneometry 각질층 수분",
+            "reportedResult": "제조사 요약상 24시간 보습. 절대값·비교군·저하 정도·TEWL 미공개."
+          },
+          {
+            "status": "manufacturer_public_summary",
+            "publicationCode": "IL-AB(0599)DEC 2023",
+            "reportNumber": null,
+            "sampleSize": 21,
+            "population": "20–64세, 민감하고 반응성인 피부",
+            "site": null,
+            "doseAndUse": "하루 한 번 28일 사용시험과 캡사이신 자극 평가",
+            "comparator": "캡사이신 단독과 캡사이신+세럼 조건. 평가 최초 시점 대비 Wilcoxon 통계를 표기했다.",
+            "endpoint": "자극감 자가 강도 및 자극 역치",
+            "reportedResult": "제조사 요약상 3분 자극감 강도 82% 감소 및 28일 자극 내성 57% 향상. 기저 처방 대조, 이상반응 빈도 및 정확한 측정 위치 미공개."
+          },
+          {
+            "status": "manufacturer_public_self_assessment",
+            "publicationCode": "IL-AB(0599)DEC 2023",
+            "reportNumber": null,
+            "sampleSize": 31,
+            "population": "35–55세, 민감 또는 반응성 피부",
+            "site": null,
+            "doseAndUse": "하루 두 번, 28일",
+            "comparator": null,
+            "endpoint": "잔주름과 피부 광채 자가평가",
+            "reportedResult": "잔주름 개선을 보고한 참여자 84%, 광채 개선 응답 88%라고 제조사가 요약했다."
+          }
+        ],
+        "hydration": {
+          "objective": "건조 또는 수분 중간 대상 10명 제조사 요약의 기기 수분 근거를 기록했다. 유분 상태별 객관적 효과 크기와 TEWL 미확인.",
+          "perceived": "브랜드의 가벼움·빠른 흡수 설명과 자극감 자가평가를 분리했다. 동일 국내 처방의 피부 상태별 체감 수분감·마무리감 표본은 미확인."
+        },
+        "actives": "국내 고시에서 글리세린·부틸렌글라이콜·스쿠알란·가수분해 히알루론산이 확인된다. 카르노신·토코페롤·단삼·팔미토일테트라펩타이드-10의 개별 임상 기여와 농도는 미확인이다.",
+        "studies": [
+          {
+            "doi": "10.1111/ics.70017",
+            "url": "https://doi.org/10.1111/ics.70017",
+            "applicability": "동료심사 논문의 시험품은 별도 Sensibio Defensive Rich Cream이다. 세럼에 적용을 보류한다."
+          }
+        ],
+        "registrySearch": {
+          "checkedAt": "2026-12-01T16:36:57.012Z",
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=Sensibio%20Defensive%20Serum",
+            "exactMatches": 0,
+            "notes": "제품명·NAOS Ecobiology와 공개 문서 식별값을 대조했고 세럼과 대응하는 공개 등록번호를 확인하지 못했다. 제조사 브로슈어 인쇄 코드는 독립 시험 등록번호와 구분한다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "notes": "공개 연구검색 화면은 검색 색인에서 열렸지만 직접 조회와 한 차례 재조회가 HTTP 503이었다. 공개 검색 결과에서 대응 등록번호를 확인하지 못했다."
+          }
+        }
+      },
+      "limitations": "제조사 공개 요약에 근거하며 국내 1332와 시험 배치를 연결하는 처방 코드·비율·로트 및 원보고서는 미확인이다. 민감 피부 시험 참가자의 자극감 결과는 개인의 내약성 또는 병용 판단까지 확정하지 않는다."
     }
   ]
 }
