@@ -7135,7 +7135,7 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -7246,8 +7246,8 @@ export const products = [
       ]
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -7258,10 +7258,12 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "현행 국내 200ml 고시와 기존 전성분이 일치합니다. 피부 유형별 수분감 단계와 현행 처방의 보습·민감 피부 적합도 검증을 기다립니다.",
       "remainingGaps": [
         "purchase_link",
-        "price"
+        "price",
+        "current_formula_product_fit",
+        "verified_current_version_use_experience"
       ]
     },
     "isAvailable": true
@@ -7768,11 +7770,15 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
-          "url": "https://www.cosrx.co.kr/shop/shopdetail.html?branduid=191"
+          "url": "https://www.cosrx.co.kr/product/%EC%95%84%ED%95%98%EB%B0%94%ED%95%98-%ED%81%B4%EB%9E%98%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%86%A0%EB%84%88-%EB%AF%B8%EC%8A%A4%ED%8A%B8-150ml/164/"
+        },
+        {
+          "sourceType": "official_domestic_product_declaration",
+          "url": "https://cosrxinc.jpg3.kr/cosrximg/cosrx/product/ahabha-toner/1000_ahabha-toner150.jpg"
         }
       ],
       "note": "국내 공식 전성분 11개를 기록합니다. 글라이콜릭애씨드와 베타인살리실레이트 함량의 현행 공식 근거를 확보하지 못해 0.1%를 추정 입력하지 않습니다."
@@ -7869,8 +7875,8 @@ export const products = [
       "note": "완제품 인체적용시험 상세를 확보하지 못했습니다. 원료 설명·저자극 표기·사용감 후기에서 효능 수치를 추정하지 않습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -7881,14 +7887,19 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "국내 현행 150ml 고시와 기존 전성분이 일치해 식별과 검색을 유지합니다. 현행 산 농도·pH, 피부결 적합도 및 체감 수분감 검증이 부족해 추천을 보류합니다.",
       "remainingGaps": [
         "purchase_link",
         "price",
-        "human_study_details"
+        "human_study_details",
+        "current_formula_product_fit",
+        "verified_current_version_use_experience"
       ]
     },
-    "isAvailable": true
+    "isAvailable": true,
+    "legacyLookupIds": [
+      "lookup:cosrx:164"
+    ]
   },
   {
     "id": 50,
