@@ -9,6 +9,16 @@ import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
+test("the domestic Physiogel cream remains a dry-skin moisturizer without a sensitive-skin recommendation", () => {
+  const cream = products.find(product => product.id === 3);
+  expect(getProductEvidenceStatus(cream)).toMatchObject({ formulaVerified: true, eligible: true });
+  expect(cream.fullIngredients).toHaveLength(13);
+  expect(cream.careProfile.soothingSupport).toBe(0);
+  expect(searchRoutineProducts("피지오겔 DMT 데일리 모이스쳐 테라피 페이셜 크림 150ml").matches.map(row => row.id)).toEqual([3]);
+  expect(getRankedProductCandidates("cream", 3, { mainConcern: "dryness" }).map(row => row.id)).toContain(3);
+  expect(getRankedProductCandidates("cream", 3, { mainConcern: "dryness", isSensitive: true }).map(row => row.id)).not.toContain(3);
+});
+
 test("expanded catalog has stable unique identities, actual full ingredients, photos and source-specific sales links", () => {
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
