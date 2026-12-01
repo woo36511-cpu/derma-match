@@ -336,6 +336,8 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "vt" && /신규회원|군인할인|최저가|샤워\s*필터|[x×]\s*\d+\s*개/iu.test(name)) return null;
   if (storeKey === "vt") name = name.replace(/^(?:약국 입점|(?:우찬|올데이 프로젝트) pick)\s+/iu, "");
   if (storeKey === "primera" && /크림\s*쿠션|모이스처 스무딩 케어/u.test(name)) return null;
+  // SKU 139 is listed for head-to-toe tone-up use, outside the brand's facial moisturizing category.
+  if (storeKey === "logicallyskin" && id === "139") return null;
   if (storeKey === "medipeel" &&
     /해외\s*전용|클렌징\s*해면|풋\s*크림|제품\s*이미지|\d\s*(?:ml|g)\s+11$/iu.test(name)) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
