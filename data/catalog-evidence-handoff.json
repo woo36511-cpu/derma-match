@@ -872,6 +872,85 @@
         "versionMatch": "상세에서 40mL 단일 상품·구매 버튼·동일 상품번호의 갤러리 앞면 사진 확인."
       },
       "limitations": "올리브영 판매 SKU 범위. 100mL 제품 및 국내 카탈로그의 다른 판매 버전에 적용하지 않음."
+    },
+    {
+      "lookupId": "lookup:mediheal:1647",
+      "recommendationId": 123,
+      "domesticSku": "1647",
+      "name": "메디힐 마데카소사이드 더마 크림",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T08:32:40+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%8D%94%EB%A7%88-%ED%81%AC%EB%A6%BC-50ml/1647/",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/medium/202510/2afd31c799d09695913ff3b7a6f4f63f.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.medihealshop.com/web/product/medium/202510/2afd31c799d09695913ff3b7a6f4f63f.jpg",
+        "purchaseUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%8D%94%EB%A7%88-%ED%81%AC%EB%A6%BC-50ml/1647/",
+        "purchaseType": "official",
+        "identityMatch": "공식 전성분 기록과 현재 카탈로그 SKU 1647·50mL, 공개 공식 상세의 상품명·InStock·구매 표시 및 기존 대표 이미지 HTTP 200 image/jpeg·디코딩 일치."
+      },
+      "limitations": "쿠팡 공개 검색에서 동일한 현행 국내 단품 판매 상세를 확인하지 못함."
+    },
+    {
+      "lookupId": "lookup:mediheal:1862",
+      "recommendationId": 124,
+      "domesticSku": "1862",
+      "name": "메디힐 티트리 더마 세럼",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T08:32:40+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%8D%94%EB%A7%88-%EC%84%B8%EB%9F%BC-50ml/1862/",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/medium/202608/4feb00e36651bc527cbb71acfebe03fb.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.medihealshop.com/web/product/medium/202608/4feb00e36651bc527cbb71acfebe03fb.jpg",
+        "purchaseUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%8D%94%EB%A7%88-%EC%84%B8%EB%9F%BC-50ml/1862/",
+        "purchaseType": "official",
+        "identityMatch": "공식 전성분 기록과 현재 카탈로그 SKU 1862·50mL, 공개 공식 상세의 상품명·InStock·구매 표시 및 기존 대표 이미지 HTTP 200 image/jpeg·디코딩 일치."
+      },
+      "limitations": "쿠팡 공개 검색에서 동일한 현행 국내 단품 판매 상세를 확인하지 못함."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000255625",
+      "sourceKey": "oliveyoung:A000000255625",
+      "domesticSku": "A000000255625",
+      "name": "코스알엑스 더 블루 펩타이드 바쿠치올 플럼프 바운스 크림",
+      "volume": "50g",
+      "checkedAt": "2026-12-02T08:32:40+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255625",
+          "kind": "domestic_retailer_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025562506ko.jpg?l=ko",
+          "kind": "retailer_gallery_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025562506ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255625",
+        "purchaseType": "retailer",
+        "identityMatch": "후보 판매 SKU, 단품명·50g·바로구매 표시, 동일 갤러리의 단일 용기 전면 HTTP 200 및 디코딩 확인."
+      },
+      "limitations": "올리브영 SKU 범위이며 공식몰 버전·바코드와의 교차 매핑은 미확인."
     }
   ],
   "nextTargets": [
@@ -904,12 +983,12 @@
       "reason": "추천 ID 120의 공식 80mL 단품 판매 상세 및 사진 확인"
     },
     {
-      "lookupId": "lookup:mediheal:1647",
-      "reason": "추천 ID 123의 공식 단품 판매 상세 및 사진 확인"
+      "lookupId": "lookup:etude:31585",
+      "reason": "추천 ID 125 단품 판매 상세·사진 확인"
     },
     {
-      "lookupId": "lookup:mediheal:1862",
-      "reason": "추천 ID 124의 공식 단품 판매 상세 및 사진 확인"
+      "lookupId": "lookup:etude:31584",
+      "reason": "추천 ID 126 단품 판매 상세·사진 확인"
     }
   ]
 }
