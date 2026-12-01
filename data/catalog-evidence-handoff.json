@@ -1126,6 +1126,152 @@
         "handoff": "이미 구성된 공식 목록 91·95의 현재 접근과 목록 파싱·게시 누락을 다음 수집 검토에 넘긴다."
       },
       "limitations": "공개 카테고리 및 단품 2개를 표본으로 대조했다. 얼굴용 기초 5종·전체 용량의 전수 대응은 미확인."
+    },
+    {
+      "lookupId": "lookup:drg:4558",
+      "domesticSku": "4558",
+      "name": "닥터지 레드 블레미쉬 클리어 수딩 액티브 에센스",
+      "volume": "80mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T17:26:54.153Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4558",
+          "kind": "legacy_domestic_official_product_search_index"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/5136",
+          "kind": "legacy_domestic_official_single_product_search_index"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750424",
+          "kind": "official_domestic_retailer_bundle_disclosure"
+        },
+        {
+          "url": "https://zigzag.kr/catalog/products/168275272",
+          "kind": "domestic_retailer_single_disclosure_crosscheck"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000618001965",
+          "kind": "domestic_retailer_single_disclosure_version_signal"
+        },
+        {
+          "url": "https://www.elandmall.co.kr/i/item?itemNo=2209303668",
+          "kind": "domestic_retailer_single_disclosure_version_signal"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "public_official_formula_review_run"
+        }
+      ],
+      "findings": {
+        "brand": "닥터지",
+        "market": "KR",
+        "category": "serum",
+        "hydrationFit": "당김이 있는 성인 피부의 보습 보조 에센스 후보. 피부 유분도별 맞는 수분감 단계는 미확인.",
+        "actives": "세안 후 얼굴에 바르고 남기는 에센스. 현재 GS 본품 고시에서 글리세린·판테놀·엑토인과 나이아신아마이드 함유를 확인했다. 판테놀의 보습 목적은 별도 덱스판테놀 제형 인체시험(PMID 10965426)을 참고했다. 이 에센스의 각 성분 농도 및 개별 성분의 효과 미확인.",
+        "objectiveHydration": "판매 상세의 브랜드 자료가 성인 20명 대상 2021년 완제품 보습력 시험을 요약한다. 당시 시료와 현재 고시의 배치·바코드 대응 및 전체 시험 보고서 미확인.",
+        "perceivedHydrationAndFinish": "허용·동일 버전 검증 후기 0건 채택. 체감 수분감 및 마무리 미확인.",
+        "identityMatch": "main df383cf와 운영 공개 검색 자료의 4558은 80mL로 표기된다. 구 공식 인덱스의 실제 제목은 1+1 기획이었다. 현행 GS 80mL×2 기획 번호 1103750424는 별도 보존한다. 구 공식 인덱스와 현 GS의 본품 전성분 및 지그재그 80mL 고시는 공백 제거 후 42개 명칭과 순서가 일치한다.",
+        "versionSignal": "SSG·이랜드 80mL 단품 고시는 처음에 약모밀·병풀추출물이 표시되며 카프릴릴글라이콜 등 추가 및 배열 차이가 있다. GS는 동일 상품의 책임판매업자 표기 전환을 공지하지만 개별 판매처 고시의 차이를 설명하지 않는다. 지그재그 고시의 제조/책임판매 업체가 GS의 옥시젠디벨롭먼트·엘오케이(유) 표기와 다르다.",
+        "saleStatus": "GS 닥터지 인증 공식 판매처의 80mL×2 기획 판매 중. 구 공식 4558·5136 상세 실시간 조회 실패. 현재 동일 단품 바코드·책임판매업자 매칭과 단품 주문 가능 여부 미확인.",
+        "comparedBundle": {
+          "retailerSku": "1103750424",
+          "volume": "80mL×2",
+          "formulaUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103750424",
+          "purchaseDetailUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103750424",
+          "issuer": "엘오케이(유)",
+          "manufacturer": "옥시젠디벨롭먼트(주)",
+          "checkedAt": "2026-12-01T17:26:54.153Z"
+        },
+        "handoff": "기존 ID와 본품 용량 이력을 보존하고 구 공식 4558 묶음 및 5136 단품의 제조사 바코드와 국내 표시 전성분 차이를 확인한다."
+      },
+      "limitations": "표시 순서가 맞는 국내 기획 2개 자료가 있다. 다른 판매처의 표시 차이와 별도 단품의 생산 배치 연결이 미확인이다. 공식 국내 단종이나 리뉴얼 확정 근거는 확인되지 않았다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1332",
+      "domesticSku": "1332",
+      "name": "바이오더마 센시비오 디펜시브 세럼",
+      "volume": "30mL",
+      "formulaVersion": "967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a",
+      "checkedAt": "2026-12-01T17:26:54.153Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/big/202611/ba83c8963cbf00878cfbfd6cc9d39515.jpg",
+          "kind": "official_promotion_image_excluded_for_single"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/medium/202611/0878fe15ab8ba4fd2154f817230e6a3e.jpg",
+          "kind": "existing_catalog_image_check"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/extra/big/202604/684f046d17f5f0c58b8cb47aefac10c7.png",
+          "kind": "official_gallery_image_access_check"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/src/data/verifiedRoutineFormulas.json",
+          "kind": "existing_reviewed_domestic_formula"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_126_126540-gfo4conrli.pdf#page=2",
+          "kind": "reused_manufacturer_professional_human_study"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "public_official_formula_review_run"
+        }
+      ],
+      "findings": {
+        "brand": "바이오더마",
+        "market": "KR",
+        "category": "serum",
+        "hydrationFit": "당김이 있는 건조 또는 수분이 중간 정도인 성인의 세럼 단계 보습 보조 후보. 피부 유분도별 적정 강도는 미확인.",
+        "actives": "아침·저녁 얼굴과 목에 바르고 남기는 세럼이다. 표시 글리세린·부틸렌글라이콜·가수분해 히알루론산은 보습제, 스쿠알란은 유연제 후보로 기록한다. 카르노신·토코페롤 등 개별 성분의 효과 기여와 제품 내 농도는 미확인.",
+        "objectiveHydration": "인체시험 인계의 제조사 공개 요약을 재사용했다. 건조·중간 수분 상태 성인 10명의 24시간 각질층 수분 측정 요약이며 절대 개선 폭·비교군·시험품 로트와 국내 1332 연결 미확인.",
+        "perceivedHydrationAndFinish": "사용감 인계의 동일 처방과 사용 허용을 충족한 후기 표본 0건을 재사용했다. 마무리감·유분감·사용감은 미확인.",
+        "issuer": "나오스코리아 (유)",
+        "identityMatch": "같은 국내 공식 1332 30mL의 상품명, 책임판매업자 및 기존 26개 표시 처방·해시를 최신 main 공식 기록 및 두 검수 인계에서 대조했다. 공식 상세의 표시 전성분 내용과 배열도 일치한다. 추천 원본 ID 106과 lookup:bioderma:1332는 인계에서 연결한다.",
+        "saleStatus": "공식 상세 구조화 데이터 InStock, 바로 구매 버튼 표시, 품절 배지 숨김 확인. 구매 상세는 본품 세럼 30mL에 센시비오 토너 5mL 두 개를 증정한다고 표시한다. 재고 수량·결제 및 배치 바코드 확인은 별도.",
+        "disclosure": {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "sourceType": "official_domestic_brand_page",
+          "domesticSku": "1332",
+          "issuer": "나오스코리아 (유)",
+          "checkedAt": "2026-12-01T17:26:54.153Z"
+        },
+        "purchaseDetail": {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "domesticSku": "1332",
+          "checkedAt": "2026-12-01T17:26:54.153Z",
+          "publicSaleStatus": "InStock",
+          "configuration": "세럼 30mL 본품, 토너 5mL×2 증정"
+        },
+        "representativeImageCheck": {
+          "checkedAt": "2026-12-01T17:26:54.153Z",
+          "officialPromoImageUrl": "https://naosmall.kr/web/product/big/202611/ba83c8963cbf00878cfbfd6cc9d39515.jpg",
+          "catalogImageUrl": "https://naosmall.kr/web/product/medium/202611/0878fe15ab8ba4fd2154f817230e6a3e.jpg",
+          "alternateGalleryUrl": "https://naosmall.kr/web/product/extra/big/202604/684f046d17f5f0c58b8cb47aefac10c7.png",
+          "status": "단품 대표 사진 미확정",
+          "reason": "공식 OG 이미지는 세럼 본품과 미니 토너 두 개 및 홍보 문구를 포함. 기존 사진 URL HTTP 503, 공식 추가 이미지는 조회 시간 초과."
+        },
+        "evidenceReuse": {
+          "trialHandoffCheckedAt": "2026-12-01T16:36:57.012Z",
+          "experienceHandoffCheckedAt": "2026-12-01T16:44:53.746Z",
+          "formulaCheckedAt": "2026-11-30T00:18:39.634Z",
+          "scope": "동일 국내 SKU·용량·공식 26개 표시 처방과 인체시험 요약·사용감 조사 한계."
+        }
+      },
+      "limitations": "ready는 공식 판매 상세 및 동일 SKU 표시 처방 인계 근거의 상태다. 증정 포함 사진은 단품 대표로 승인하지 않았다. 현행 처방과 완제품 시험 로트, 개인 적합성·병용 및 체감 점수는 별도 검수 대상이다."
     }
   ]
 }
