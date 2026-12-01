@@ -389,6 +389,118 @@
         "versionMatch": "후보 sourceKey, 공개 판매 상세의 상품번호·제목·200mL, 구매 버튼 및 이미지 파일명의 상품번호와 단품 전면 일치."
       },
       "limitations": "(2604) 표기의 배치·버전과 나오스몰 1361의 바코드 및 처방 매핑은 미확인."
+    },
+    {
+      "lookupId": "lookup:bioderma:1406",
+      "recommendationId": 105,
+      "domesticSku": "1406",
+      "name": "바이오더마 아토덤 인텐시브밤",
+      "volume": "200mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T03:35:23+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1406",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/extra/big/202606/5247345bc0502c207636d253fd80acc5.png",
+          "kind": "official_gallery_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://naosmall.kr/web/product/extra/big/202606/5247345bc0502c207636d253fd80acc5.png",
+        "purchaseUrl": "https://naosmall.kr/product/detail.html?product_no=1406",
+        "purchaseType": "official",
+        "versionMatch": "공식 전성분 기록·카탈로그의 나오스몰 상품번호 1406와 200mL, 상세 표제 및 현행 판매 표기가 일치. 공식 상세 HTTP 200, InStock·바로 구매 표시 및 숨김 품절 배지 확인. 공식 사진 응답 HTTP 200 및 단품 전면 확인.",
+        "imageAction": "증정품이 함께 나온 기존 목록 사진 대신 공식 갤러리의 단품 전면 사진 연결."
+      },
+      "limitations": "구매 가능 표기는 확인 시점 기준. 이 실행에서 처방 재검증이나 추천 승인 변경을 수행하지 않음."
+    },
+    {
+      "lookupId": "lookup:bioderma:1391",
+      "recommendationId": 107,
+      "domesticSku": "1391",
+      "name": "바이오더마 아토덤 울트라 크림",
+      "volume": "200mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T03:35:23+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/medium/202606/9bd0ff39d07d6f229d82832391de200b.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://naosmall.kr/web/product/medium/202606/9bd0ff39d07d6f229d82832391de200b.jpg",
+        "purchaseUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+        "purchaseType": "official",
+        "versionMatch": "공식 전성분 기록·카탈로그의 나오스몰 상품번호 1391와 200mL, 상세 표제 및 현행 판매 표기가 일치. 공식 상세 HTTP 200, InStock·바로 구매 표시 및 숨김 품절 배지 확인. 공식 사진 응답 HTTP 200 및 단품 전면 확인.",
+        "imageAction": "기존 정상 응답 단품 사진 유지."
+      },
+      "limitations": "구매 가능 표기는 확인 시점 기준. 이 실행에서 처방 재검증이나 추천 승인 변경을 수행하지 않음."
+    },
+    {
+      "lookupId": "lookup:bioderma:1475",
+      "recommendationId": 108,
+      "domesticSku": "1475",
+      "name": "바이오더마 하이드라비오 히알루+ 세럼",
+      "volume": "30mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T03:35:23+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1475",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/extra/big/202610/44dbcb53841805bec48bbe7fd5d6af30.jpg",
+          "kind": "official_gallery_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://naosmall.kr/web/product/extra/big/202610/44dbcb53841805bec48bbe7fd5d6af30.jpg",
+        "purchaseUrl": "https://naosmall.kr/product/detail.html?product_no=1475",
+        "purchaseType": "official",
+        "versionMatch": "공식 전성분 기록·카탈로그의 나오스몰 상품번호 1475와 30mL, 상세 표제 및 현행 판매 표기가 일치. 공식 상세 HTTP 200, InStock·바로 구매 표시 및 숨김 품절 배지 확인. 공식 사진 응답 HTTP 200 및 단품 전면 확인.",
+        "imageAction": "증정품이 함께 나온 기존 목록 사진 대신 공식 갤러리의 단품 전면 사진 연결."
+      },
+      "limitations": "구매 가능 표기는 확인 시점 기준. 이 실행에서 처방 재검증이나 추천 승인 변경을 수행하지 않음."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000255430",
+      "sourceKey": "oliveyoung:A000000255430",
+      "domesticSku": "A000000255430",
+      "name": "스킨1004 마다가스카르 센텔라 앰플",
+      "volume": "100mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T03:35:23+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255430",
+          "kind": "domestic_retailer_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025543003ko.jpg?l=ko",
+          "kind": "retailer_gallery_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025543003ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255430",
+        "purchaseType": "retailer",
+        "versionMatch": "후보와 동일한 올리브영 goodsNo, 상품명·대용량 100mL 단품·구매 버튼 및 대표 갤러리의 동일 상품번호와 본품 앞면을 확인했다. CDN HTTP 200 image/jpeg 및 디코딩 확인."
+      },
+      "limitations": "판매처 상품번호 범위에서만 사용. 공식몰 SKU나 55mL 버전으로 넘기기 전 교차 확인 필요."
     }
   ],
   "nextTargets": [
@@ -411,6 +523,14 @@
     {
       "lookupId": "lookup:drg:9637",
       "reason": "기존 검수 원장과 GS SHOP에 같은 명칭·용량 및 이미지 응답은 확인되지만 국내 현행 라벨과 실제 구매 가능 옵션 상태, 이전 공식 SKU 연결이 필요."
+    },
+    {
+      "lookupId": "lookup:bioderma:1422",
+      "reason": "추천 ID 109의 공식 40mL 단품 판매 상태와 사진 점검"
+    },
+    {
+      "lookupId": "lookup:bioderma:1463",
+      "reason": "추천 ID 110의 공식 200mL 단품 판매 상태와 사진 점검"
     }
   ]
 }
