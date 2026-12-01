@@ -1949,6 +1949,418 @@
         }
       },
       "limitations": "공개 상품 정보와 목록 표시 건수까지 확인했다. 동일 국내 배치의 허용 표본과 기간을 확인하지 못해 사용감 점수는 산출하지 않았다."
+    },
+    {
+      "lookupId": "lookup:hanyul:132",
+      "domesticSku": "111651542",
+      "name": "한율 달빛유자 클렌징 톤업 팩폼",
+      "volume": "120ml",
+      "formulaVersion": "7e31f949277bf901cb34bddbd1b19731ef1f3f4ca16bb629df356bb658b717ec",
+      "checkedAt": "2026-12-01T19:37:11Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://hanyul.com/product/%EB%8B%AC%EB%B9%9B%EC%9C%A0%EC%9E%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%86%A4%EC%97%85-%ED%8C%A9%ED%8F%BC/132/",
+          "kind": "domestic_official_sku"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065904.do?i_sMobileCheck=N",
+          "kind": "domestic_bundle_review_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006133",
+          "kind": "domestic_multi_option_review_page_unavailable"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/74132",
+          "kind": "public_review_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://hanyul.com/product/%EB%8B%AC%EB%B9%9B%EC%9C%A0%EC%9E%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%86%A4%EC%97%85-%ED%8C%A9%ED%8F%BC/132/",
+          "sourceCheckedAt": "2026-12-01T19:37:11Z",
+          "formulaMatch": "한율 공식 상세 132의 본품 상품코드 111651542와 아리따움 기획의 같은 이름·120mL 본품·63개 표시 배열을 연결한 원장 기록을 재사용했다. 올리브영 후보 oy-A000001006133-v2의 유자 선택지이며 어린쑥 선택지 및 15mL 증정품과 구분한다. 판매처 출고 제품과 리뷰별 시료는 이 표시 배열과 연결되지 않았다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "국내 공식 SKU·용량·표시 처방 해시 및 발견 유자 선택지"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "catalogReviewQueue": "큐의 용량 공란을 국내 공식 고시 120mL와 대조.",
+          "officialFormulaReview": "exact_volume_needs_review; 최신 공식 전성분 JSON의 해당 항목은 없고 표시 해시는 원장에서 가져왔다.",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 ID·버전의 사용감 변경을 찾지 못했다.",
+          "productionBundle": "main.a1993370.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "120ml",
+          "reviewExperiencePresent": false,
+          "criteria": "동일 추천 승인 검수 일시와 제품 용량, ISO 기간·HTTPS 출처 및 속성당 최소 20건의 비중복 채택 표본을 요구한다."
+        },
+        "reviewSources": [
+          {
+            "platform": "아리따움",
+            "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065904.do?i_sMobileCheck=N",
+            "policyUrl": null,
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_unconfirmed",
+            "reason": "기획 120mL+15mL이고 페이지 평점은 옵션 전체 합산이다. 체험단·샘플링 구분이 표시되나, 외부 집계 허용과 본품 처방·기간별 필터가 확인되지 않았다."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006133",
+            "policyUrl": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "listing_unavailable_permissions_unconfirmed",
+            "reason": "본 회차 공개 페이지를 확인하지 못했다. 원장의 검색 판매 페이지는 쑥·유자 선택지가 함께 있는 것으로 기록돼 있다. 이용약관에서 이 외부 집계에 부여된 허용을 확인하지 못했다."
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/74132",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_unconfirmed",
+            "reason": "공개 표시 218건은 판매 페이지 전체 합계다. 제3자 사용 정책은 별도 동의를 규정하며 사용 허용, 120mL 출고 버전과 기간 연결은 미확인이다.",
+            "publicListedCount": 218
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용과 국내 버전이 확인된 후기 본문 표본이 없어 확인·채택·제외 각 0건, 기간과 사유별 제외 건수 및 속성별 점수 미산출."
+        }
+      },
+      "limitations": "쑥·유자와 120mL 본품·15mL 증정품의 후기 합산을 사용할 수 없다. 외부 집계가 허용되고 현행 국내 120mL 본품 처방이 연결되는 후기 표본을 확보할 때 재검수한다."
+    },
+    {
+      "lookupId": "lookup:skin1004:275",
+      "domesticSku": "275",
+      "name": "스킨1004 마다가스카르 센텔라 앰플",
+      "volume": "100ml",
+      "formulaVersion": "ae12dcb8c964f30030ee67c9fec0473697c4d490159649e91f0b4d57b6c67b2a",
+      "checkedAt": "2026-12-01T19:37:11Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%95%B0%ED%94%8C-100ml/275/category/158/display/1/",
+          "kind": "domestic_official_sku"
+        },
+        {
+          "url": "https://www.skin1004korea.com/member/agreement.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255430",
+          "kind": "domestic_retailer_review_source_metadata"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/265a6ddf2982d503fd60e76f80eec1021bf54dc5/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media_handoff"
+        },
+        {
+          "url": "https://info.skin1004.com/products/ko/madagascar-centella-ampoule",
+          "kind": "reused_official_formula_url_redirect_unavailable"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%95%B0%ED%94%8C-100ml/275/category/158/display/1/",
+          "sourceCheckedAt": "2026-12-01T19:37:11Z",
+          "formulaMatch": "원장 275·국내 공식 100mL·표시 전성분 7개를 기준으로 했다. 사진 인계의 올리브영 단품 A000000255430은 같은 판매 상품번호와 본품 앞면 100mL까지 일치한다. 후면 전성분·출고 로트가 없어 판매처 후기 시료에 해시를 부여하지 않았다. 55mL와 타 센텔라 앰플은 분리했다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "국내 공식 275 100mL의 표시 처방"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/265a6ddf2982d503fd60e76f80eec1021bf54dc5/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T03:35:23+09:00",
+              "scope": "올리브영 단품 번호와 포장 앞면·용량"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "catalogReviewQueue": "공식 275 100mL 및 올리브영 단품 동일 용량.",
+          "officialFormulaReview": "full_formula_or_identity_unconfirmed; 최신 공식 전성분 JSON의 해당 항목은 없고 표시 해시는 원장에서 가져왔다.",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 ID·버전의 사용감 변경을 찾지 못했다.",
+          "productionBundle": "main.a1993370.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "100ml",
+          "reviewExperiencePresent": false,
+          "criteria": "동일 추천 승인 검수 일시와 제품 용량, ISO 기간·HTTPS 출처 및 속성당 최소 20건의 비중복 채택 표본을 요구한다."
+        },
+        "reviewSources": [
+          {
+            "platform": "스킨1004 국내 공식몰",
+            "url": "https://skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%95%B0%ED%94%8C-100ml/275/category/158/display/1/",
+            "policyUrl": "https://www.skin1004korea.com/member/agreement.html",
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_unconfirmed",
+            "reason": "상품 후기 총 80건 표시를 확인했다. 이용약관에서 이 외부 집계의 허용을 확인하지 못했고, 게시일만으로 국내 출고 배치와 표시 처방을 연결할 수 없다.",
+            "publicListedCount": 80
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255430",
+            "policyUrl": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_unconfirmed",
+            "reason": "100mL 상품 상세와 갤러리는 공개된다. 외부 집계 허용 및 후기별 후면 라벨·제조 배치 연결은 확인되지 않았다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용과 국내 버전이 확인된 후기 본문 표본이 없어 확인·채택·제외 각 0건, 기간과 사유별 제외 건수 및 속성별 점수 미산출."
+        }
+      },
+      "limitations": "공식몰 후기 총 80건은 전체 상품 표시 건수다. 적법한 자료 사용과 후기별 100mL 국내 배치 연결이 확보되기 전에는 체감 보습·가벼움 점수에 반영할 수 없다."
+    },
+    {
+      "lookupId": "lookup:drg:9639",
+      "domesticSku": "9639",
+      "name": "닥터지 레드 블레미쉬 수딩 업 선",
+      "volume": "50ml",
+      "formulaVersion": "771cb58ab74b9e9723df16f68f7b9dc5cd526bbc1e7339b429e212a2fe041cd2",
+      "checkedAt": "2026-12-01T19:37:11Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/9639",
+          "kind": "domestic_official_sku"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1105547536",
+          "kind": "domestic_single_product_review_metadata"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6004",
+          "kind": "domestic_single_product_review_metadata"
+        },
+        {
+          "url": "https://member.ssg.com/policies/terms.ssg",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5d5bbcb0997a699a23425bb4917f54114bbf37ca/data/catalog-evidence-handoff.json",
+          "kind": "reused_trial_handoff_not_review_sample"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-market-status/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_sale_status_identity"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.dr-g.co.kr/item/9639",
+          "sourceCheckedAt": "2026-12-01T19:37:11Z",
+          "formulaMatch": "기존 공식 9639와 GS SHOP 1105547536·신세계몰 1000729690003 국내 50mL 단품의 한국콜마·엘오케이 표시 배열 56개를 연결한 최신 원장과 동일 해시 시험 인계를 재사용했다. 플랫폼 후기별 판매처 출고 버전과 시험 배치 연결은 확인되지 않았다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "국내 50mL 단품 표시 배열 및 일치한 판매처 번호"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/5d5bbcb0997a699a23425bb4917f54114bbf37ca/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T19:32:10Z",
+              "scope": "표시 처방 해시 및 제조사 만족도의 시험 배치 한계"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-market-status/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T16:20:58.573Z",
+              "scope": "판매처 단품·기획 구성 식별에만 사용"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "catalogReviewQueue": "공식 9639 및 50mL와 동일. 단품과 50mL×2 공급사 자료는 별도.",
+          "officialFormulaReview": "official_source_needs_review; 최신 공식 전성분 JSON의 해당 항목은 없고 표시 해시는 원장에서 가져왔다.",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 ID·버전의 사용감 변경을 찾지 못했다.",
+          "productionBundle": "main.a1993370.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/bedec74befc9dd8861180dfd8be74deec2b7b6b5/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "criteria": "동일 추천 승인 검수 일시와 제품 용량, ISO 기간·HTTPS 출처 및 속성당 최소 20건의 비중복 채택 표본을 요구한다."
+        },
+        "reviewSources": [
+          {
+            "platform": "GS SHOP",
+            "url": "https://www.gsshop.com/prd/prd.gs?prdid=1105547536",
+            "policyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_unconfirmed",
+            "reason": "공개 단품 상세와 일반 이용약관을 확인했다. 외부 후기 집계 허용과 국내 50mL 출고 버전이 연결된 후기 정보가 확인되지 않았다."
+          },
+          {
+            "platform": "SSG.COM 신세계몰",
+            "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6004",
+            "policyUrl": "https://member.ssg.com/policies/terms.ssg",
+            "checkedAt": "2026-12-01T19:37:11Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "unapproved_platform_collection_restricted",
+            "reason": "50mL 단품 판매 상세가 공개된다. 무단 스크래핑 제한 안내가 있으며 승인된 후기 이용 경로와 검수 가능한 출고 버전별 기간이 미확인이다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용과 국내 버전이 확인된 후기 본문 표본이 없어 확인·채택·제외 각 0건, 기간과 사유별 제외 건수 및 속성별 점수 미산출."
+        }
+      },
+      "limitations": "50mL×2 판매 페이지의 브랜드 만족도 조사는 승인된 독립 구매 후기 표본에 합치지 않았다. 두 판매처의 사용 허용과 후기 단위 처방 연결이 확보되면 다시 검토한다."
     }
   ]
 }
