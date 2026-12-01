@@ -940,7 +940,6 @@
     "name": "일리윤 세라마이드 아토 수딩 젤",
     "brand": "일리윤",
     "category": "cream",
-    "hydrationLevel": 6,
     "texture": "light",
     "concerns": [
       "hydration",
@@ -956,7 +955,8 @@
       "프로판다이올",
       "글리세린",
       "카프릴릭/카프릭트라이글리세라이드",
-      "에틸헥실스테아레이트, 1,2-헥산다이올",
+      "에틸헥실스테아레이트",
+      "1,2-헥산다이올",
       "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
       "폴리글리세릴-3메틸글루코오스다이스테아레이트",
       "세테아릴올리베이트",
@@ -1000,20 +1000,22 @@
       },
       {
         "name": "세라마이드엔피",
-        "concentration": null,
-        "unit": "%",
-        "concentrationVerified": false,
+        "concentration": 104,
+        "unit": "ppm",
+        "concentrationVerified": true,
         "sourceType": "official_full_ingredient_list"
       }
     ],
-    "disclosedConcentrations": [],
-    "careProfile": {
-      "hydrationSupport": 6,
-      "lightweightFit": 7,
-      "soothingSupport": 3,
-      "congestionSupport": 0,
-      "barrierSupport": 4
-    },
+    "disclosedConcentrations": [
+      {
+        "name": "세라마이드엔피",
+        "concentration": 104,
+        "unit": "ppm",
+        "concentrationVerified": true,
+        "note": null,
+        "sourceUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%88%98%EB%94%A9-%EC%A0%A4-175ml/165/"
+      }
+    ],
     "evidence": {
       "evidenceLevel": "formula_verified",
       "officialProductVerified": true,
@@ -1021,60 +1023,56 @@
       "fullIngredientsVerified": true,
       "fullIngredientsMarket": "domestic_official",
       "domesticFormulaVerified": true,
-      "concentrationDisclosure": "not_disclosed",
+      "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-11-09",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_disclosure",
-          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=24772"
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111270000207&onlineProdSn=24772"
+        },
+        {
+          "sourceType": "official_domestic_product_page",
+          "url": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%88%98%EB%94%A9-%EC%A0%A4-175ml/165/"
         }
       ],
-      "note": "복수 구형 성분표 중 현재 판매 SKU 222071의 상품고시만 사용했습니다. 국내 공식 처방 정보 검수이며 치료 효능·개별 사용자 적합성 검증은 아닙니다."
+      "note": "국내 공식 175ml 판매 SKU 222071과 일리윤 SKU 165의 고시에서 전성분 순서 및 세라마이드엔피 104ppm을 재확인했다. 한 줄로 붙어 있던 성분 2개의 전사만 정정했다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-09",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
-        "internal_care_profile",
-        "situational_value",
-        "product_image",
-        "retailer_link"
+        "human_evidence_applicability",
+        "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "무거운 크림이 부담되는 중성·복합성의 젤 보습 마무리; 제형·보습 역할에 대한 보수적 내부 평가이며 성분 수·리뷰·판매량으로 효능 점수를 만들지 않았습니다.",
+      "careProfileNote": "당김이 있지만 무거운 마무리가 부담되는 피부에서 비교할 외용 보습 젤이다. 공개 근거는 사용 직후 자기평가와 가열 후 피부 온도다. 보습량·지속시간·장벽 개선·민감 피부 적합도는 미확인으로 두고 추천을 보류한다.",
       "remainingGaps": [
-        "clinical_outcome",
-        "live_stock",
-        "retailer_batch_formula_match",
-        "price"
+        "same_formula_objective_hydration_and_barrier",
+        "same_formula_tolerability",
+        "same_version_review_sample"
       ]
     },
     "clinicalEvidence": {
       "humanStudyAvailable": null,
       "independentEvidenceVerified": false,
       "studyFormulaMatchVerified": false,
-      "note": "브랜드 시험 수치·후기·만족도를 검증된 개선율로 저장하지 않았습니다.",
+      "note": "피엔케이 성인 30명의 사용 직후 수분 자기평가와 별도 피부 온도 측정을 기기 보습량, 보습 지속시간 또는 민감 피부 근거로 사용하지 않는다.",
       "humanStudyVerified": false
     },
-    "skinTypes": [
-      "중성",
-      "복합성",
-      "수부지"
-    ],
-    "description": "무거운 크림이 부담되는 중성·복합성의 젤 보습 마무리",
-    "shortReason": "무거운 크림이 부담되는 중성·복합성의 젤 보습 마무리",
-    "situationalValue": "무거운 크림이 부담되는 중성·복합성의 젤 보습 마무리",
+    "skinTypes": [],
+    "description": "얼굴과 몸에 바르고 두는 젤 타입 보습제",
+    "shortReason": "공식 상세 기준 가벼운 젤 제형의 보습제",
+    "situationalValue": "당김이 있지만 무거운 크림 마무리가 부담될 때 비교할 젤 제형",
     "caution": [
       "새 제품은 좁은 부위에서 먼저 확인하고 따가움·붉어짐이 생기면 중단해요."
     ],
-    "sensitivitySafe": true,
-    "beginnerFriendly": true,
+    "sensitivitySafe": false,
+    "beginnerFriendly": false,
     "seasons": [
       "spring",
       "summer",
@@ -1118,7 +1116,11 @@
       "oily": "소량부터 얇게",
       "normal": "얼굴에 얇게 펴 바를 정도",
       "dry": "얇게 펴 바른 뒤 건조한 부위만 추가"
-    }
+    },
+    "legacyLookupIds": [
+      "lookup:illiyoon:165"
+    ],
+    "usageArea": "face_and_body"
   },
   {
     "id": 58,

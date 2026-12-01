@@ -594,7 +594,6 @@ export const products = [
     "name": "세타필 젠틀 스킨 클렌저",
     "brand": "세타필",
     "category": "cleanser",
-    "hydrationLevel": 5,
     "texture": "mild",
     "concerns": [],
     "ingredients": [
@@ -624,32 +623,21 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
           "url": "https://www.cetaphil.co.kr/cleansers/젠틀-스킨-클렌저/KR_302990110227.html"
         }
       ],
-      "note": "공식 국내 페이지의 473ml, FIL.1747.V00 처방입니다. 거품을 내는 단계가 없는 크리미한 세안제입니다. 기존 500ml 기록과 구분합니다."
+      "note": "갈더마코리아 국내 공식 473ml SKU KR_302990110227, FIL.1747.V00 전성분 10개를 재확인했다. 기존 500ml와 구분한다."
     },
-    "careProfile": {
-      "hydrationSupport": 4,
-      "lightweightFit": 5,
-      "soothingSupport": 3,
-      "congestionSupport": 0,
-      "barrierSupport": 2
-    },
-    "skinTypes": [
-      "건성",
-      "중성",
-      "민감성"
-    ],
-    "description": "처음 시작하는 사람도 쓰기 쉬운 순한 클렌저",
+    "skinTypes": [],
+    "description": "건성 피부용으로 안내하는 크리미한 얼굴 세안제",
     "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/322416961259287-bb522629-38c6-423d-a169-80c4c9669047.jpg",
     "link": "https://www.cetaphil.co.kr/cleansers/젠틀-스킨-클렌저/KR_302990110227.html",
-    "sensitivitySafe": true,
-    "beginnerFriendly": true,
+    "sensitivitySafe": false,
+    "beginnerFriendly": false,
     "seasons": [
       "spring",
       "summer",
@@ -658,14 +646,12 @@ export const products = [
     ],
     "price": 0,
     "volume": "473ml",
-    "shortReason": "세정 자극이 강하지 않아 처음 루틴을 시작하는 사람도 부담이 적음",
+    "shortReason": "거품 없이 마사지한 뒤 미온수로 헹구는 세안제",
     "caution": [
       "메이크업 세정력은 별도 확인 필요"
     ],
     "ratingTags": [
-      "순한클렌저",
-      "입문용",
-      "민감성"
+      "크리미 세안제"
     ],
     "usageType": "cleanser",
     "usageAmount": {
@@ -710,7 +696,7 @@ export const products = [
       "sourceType": "not_verified",
       "humanStudyAvailable": null,
       "studies": [],
-      "note": "완제품 인체적용시험 상세를 확보하지 못했습니다. 원료 설명·저자극 표기·사용감 후기에서 효능 수치를 추정하지 않습니다."
+      "note": "2026년 논문은 채취한 각질의 체외 자극 비교다. 국내 1747 계열 공식 전성분과 일치하는 공개 시험 계획은 세안제 단독 사용의 보습과 내약도를 검증하지 않는다."
     },
     "catalogIdentity": {
       "previousName": "세타필 젠틀 스킨 클렌저",
@@ -720,23 +706,21 @@ export const products = [
       "note": "공식 국내 페이지의 473ml, FIL.1747.V00 처방입니다. 거품을 내는 단계가 없는 크리미한 세안제입니다. 기존 500ml 기록과 구분합니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
-        "brand_reported_human_evidence",
-        "internal_care_profile",
+        "human_evidence_applicability",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "국내 473ml 전성분과 씻어내는 사용법을 확인했다. 이 처방의 세안 후 수분량·당김·민감 피부 적합도는 미확인으로 두고 추천을 보류한다.",
       "remainingGaps": [
-        "purchase_link",
-        "price",
-        "human_study_details"
+        "same_formula_in_use_hydration_and_tolerability",
+        "same_version_review_sample",
+        "official_purchase_link"
       ]
     },
     "isAvailable": true
