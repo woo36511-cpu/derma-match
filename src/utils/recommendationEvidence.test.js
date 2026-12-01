@@ -101,4 +101,6 @@ test("excludes body-only and uncertain products from facial recommendations", ()
   expect(getProductEvidenceStatus({ ...supported, name: "예시 바디로션" }).eligible).toBe(false);
   expect(getProductEvidenceStatus({ ...supported, name: "예시 바디로션", usageArea: "face_and_body" }).eligible).toBe(true);
   expect(getProductEvidenceStatus({ ...supported, name: "예시 바디 전용 크림", usageArea: "face_and_body" }).eligible).toBe(false);
+  expect(getProductEvidenceStatus({ ...supported, name: "예시 베이비 페이셜 크림", usageArea: "face" }).eligible).toBe(false);
+  expect(getProductEvidenceStatus({ ...supported, name: "예시 스칼프 세럼" }).eligible).toBe(false);
 });

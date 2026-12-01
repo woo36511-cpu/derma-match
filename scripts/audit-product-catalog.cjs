@@ -16,6 +16,7 @@ require.extensions[".js"] = (module, filename) => {
 
 const { products: recommendations } = require("../src/data/products");
 const { getProductEvidenceStatus } = require("../src/utils/productEvidence");
+const getAdultFacialScopeIssue = require("../src/utils/getAdultFacialScopeIssue");
 const { isDiscontinued, pageIdentity } = require("../src/utils/discontinuedProducts");
 const { reviewedSunscreen } = require("../src/data/reviewedSunscreen");
 const { trialSunscreen } = require("../src/utils/basicTrialProducts");
@@ -69,8 +70,17 @@ for (const candidate of discovery.products ?? []) {
   listings.set(candidate.id, { ...existing, ...candidate });
 }
 
+const adultFacialListings = [];
 for (const product of listings.values()) {
   if (discontinued.has(product.id)) continue;
+  const scopeIssue = getAdultFacialScopeIssue(product);
+  if (scopeIssue) {
+    rows.push({ id: product.id, name: product.name, brand: product.brand, category: product.category,
+      catalog: "outside_adult_facial_search", volume: product.volume ?? null, sourceUrls: [product.officialUrl],
+      recommendationEligible: false, issues: [scopeIssue] });
+    continue;
+  }
+  adultFacialListings.push(product);
   const review = reviews[product.id];
   const published = formulas[product.id];
   const sameReview = review?.name === product.name && review.volume === product.volume &&
@@ -138,7 +148,7 @@ const existingCatalogRecheck = buildCatalogRecheckQueue({
   approvals: require("../src/data/catalogRecommendationApprovals.json"),
   fallbacks: [toFallback({ ...trialSunscreen, brand: "라운드랩", volume: "50ml", officialUrl: trialSunscreen.source }),
     toFallback({ ...reviewedSunscreen, brand: "스킨1004", officialUrl: reviewedSunscreen.link })],
-  listings: [...listings.values()], formulas, reviews, discontinued, ledger: records, pageIdentity,
+  listings: adultFacialListings, formulas, reviews, discontinued, ledger: records, pageIdentity,
 });
 const generatedAt = new Date().toISOString();
 writeFileSync(output, JSON.stringify({

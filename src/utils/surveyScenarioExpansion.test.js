@@ -14,9 +14,11 @@ test("redness without stinging can be reported and clarified without overwriting
 });
 
 test("an all-in-one moisturiser enters the survey as one existing step without inferring its formula", () => {
-  const { matches } = searchRoutineProducts("", 12, true);
+  const { matches } = searchRoutineProducts("라운드랩 독도", 12, true);
   const lotion = matches.find(p => p.id === "lookup:roundlab:234");
-  expect(searchRoutineProducts("all-in-one").matches).toContainEqual(lotion);
+  expect(lotion).toBeDefined();
+  const { total } = searchRoutineProducts("all-in-one", 0);
+  expect(searchRoutineProducts("all-in-one", total).matches).toContainEqual(lotion);
   const context = buildRoutineSurveyContext("yes", [{ id: lotion.id, reaction: "heavy" }]);
   expect(context.cream).toMatchObject({ band: "unknown", reaction: "heavy", allInOne: true });
   expect(context).not.toHaveProperty("toner");

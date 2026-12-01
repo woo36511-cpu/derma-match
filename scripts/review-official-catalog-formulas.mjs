@@ -4,6 +4,7 @@ import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import parse5 from "parse5";
 import { ingredientsInfo } from "../src/data/ingredients.js";
+import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
 import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
@@ -213,7 +214,7 @@ async function main(source, output, previousPath) {
     if (!catalog.has(id)) reports.delete(id);
   }
   const eligible = [...catalog.values()].flatMap(product => {
-    if (discontinued.has(product.id)) {
+    if (discontinued.has(product.id) || getAdultFacialScopeIssue(product)) {
       reports.delete(product.id);
       return [];
     }
