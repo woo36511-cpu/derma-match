@@ -42,7 +42,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55, 56, 57].includes(p.id) });
+    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55, 56, 57, 59].includes(p.id) });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
@@ -161,6 +161,16 @@ test.each([
 
 test("the full official 1025 toner name finds the existing 200 mL record", () => {
   expect(searchRoutineProducts("라운드랩 1025 독도 토너 200ml").matches.map(row => row.id)).toEqual([1]);
+});
+
+test.each([
+  [59, "cleanser", "150ml", "라운드랩 1025 독도 클렌저 150ml"],
+  [21, "toner", "60매", "스킨푸드 캐롯 카로틴 카밍 워터 패드 60매"],
+])("rechecked product %i remains searchable while recommendation fit is on hold", (id, category, volume, query) => {
+  const product = products.find(row => row.id === id);
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(searchRoutineProducts(query).matches).toContainEqual(expect.objectContaining({ id, volume }));
+  for (const level of [2, 5, 8]) expect(getRankedProductCandidates(category, level).map(row => row.id)).not.toContain(id);
 });
 
 test("ISNTREE toner uses the currently displayed green tea extract concentration", () => {

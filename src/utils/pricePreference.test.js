@@ -20,7 +20,7 @@ test("the real catalog prefers a lower priced comparable cleanser only when requ
     const original = buildDynamicRoutine(7, { ...context, pricePreference: "any" });
     const budget = buildDynamicRoutine(7, { ...context, pricePreference: "important" });
     expect(original.products.cleanser.id).toBe(77);
-    expect(budget.products.cleanser.id).toBe(59);
+    expect(budget.products.cleanser.id).toBe(70);
     expect(budget.selectionEvidence.cleanser.selectionPath).toBe("comparable_official_price");
   } finally {
     jest.useRealTimers();
