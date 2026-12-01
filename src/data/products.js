@@ -2812,7 +2812,7 @@ export const products = [
       ],
       "careProfileNote": "2% 보습제 인체시험의 결과를 이 15% 세럼에 적용할 수 없다. 현행 국내 단품의 보습·유분 적합도를 확인할 때까지 추천 보류.",
       "remainingGaps": [
-        "current_domestic_source_access",
+        "current_domestic_formula_match",
         "matched_finished_formula_evidence",
         "hydration_and_finish",
         "purchase_link",

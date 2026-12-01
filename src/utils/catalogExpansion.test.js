@@ -104,7 +104,6 @@ test("current formulas never inherit older advertised percentages or ingredients
 });
 
 test.each([
-  [14, "serum", "20ml", "코스알엑스 나이아신아마이드 15 세럼 20ml", "oiliness"],
   [4, "cleanser", "473ml", "세타필 젠틀 스킨 클렌저 473ml", "dryness"],
   [28, "cleanser", "200ml", "라로슈포제 에빠끌라 퓨리파잉 포밍 젤+M 200ml", "oiliness"],
   [39, "toner", "250ml", "라운드랩 소나무 진정 시카 토너 250ml", "texture"],
@@ -119,6 +118,19 @@ test.each([
   expect(searchRoutineProducts(query).matches.map(row => [row.id, row.volume])).toEqual([[id, volume]]);
   for (let level = 1; level <= 10; level++) {
     expect(getRankedProductCandidates(category, level, { mainConcern }).map(row => row.id)).not.toContain(id);
+  }
+});
+
+test("the COSRX 20 mL review holds recommendations and preserves both existing search IDs", () => {
+  const product = products.find(row => row.id === 14);
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(product.catalogAudit.status).toBe("recheck_hold");
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(buildRoutineSurveyContext("yes", [{ id: 14 }]).serum.band).toBe("unknown");
+  expect(searchRoutineProducts("코스알엑스 나이아신아마이드 15 세럼 20ml").matches.map(row => [row.id, row.volume]))
+    .toEqual([[14, "20ml"], ["lookup:cosrx:674", "20ml"]]);
+  for (let level = 1; level <= 10; level++) {
+    expect(getRankedProductCandidates("serum", level, { mainConcern: "oiliness" }).map(row => row.id)).not.toContain(14);
   }
 });
 

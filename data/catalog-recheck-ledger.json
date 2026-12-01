@@ -356,6 +356,15 @@
       "evidencePath": "src/data/routineLookupExpansion.json",
       "reason": "신규 검색의 단품 200ml 국내 상세와 공식 처방, 세안 후 당김 근거를 대조한다.",
       "sourceUrl": "https://pevoniahomecare.com/product/%EC%84%BC%EC%84%9C%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml/697/"
+    },
+    {
+      "id": "lookup:cosrx:674",
+      "name": "코스알엑스 더 나이아신아마이드 15 세럼",
+      "volume": "20ml",
+      "version": "현행 국내 공식 SKU 674 · 단품 20ml · 기존 처방과 전성분 동일성 대조 대기",
+      "evidencePath": "src/data/routineLookupExpansion.json",
+      "reason": "공식 상품 상세 고시 또는 현행 국내 라벨의 전성분을 확보해 수록 ID 14의 기존 버전과 대조한다.",
+      "sourceUrl": "https://www.cosrx.co.kr/product/%EB%8D%94-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-15-%EC%84%B8%EB%9F%BC-20ml/674/"
     }
   ],
   "records": [
@@ -2854,7 +2863,7 @@
         "sku": "1177564",
         "volume": "20ml",
         "formulaSha256": "04e6e7b7ad983e345152a1ef2b4373a487b8e71002c0cf7d95722dc32902dccf",
-        "label": "국내 단품 SKU 1177564 · 20ml · 국내 공식몰 보존본과 기존 15개 전성분·나이아신아마이드 15% 표시 일치. 현행 원문 재접속 미확인."
+        "label": "기존 국내 단품 SKU 1177564의 전성분 15개. 새 국내 공식몰 SKU 674의 동일 제목·20ml·나이아신아마이드 15%를 확인했으나 전체 전성분 동일성 미확인."
       },
       "sources": [
         {
@@ -2866,6 +2875,11 @@
           "url": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1177564",
           "checkedAt": "2026-12-01",
           "status": "official_indexed_single_20ml_formula_matches_prior_record"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/product/%EB%8D%94-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-15-%EC%84%B8%EB%9F%BC-20ml/674/",
+          "checkedAt": "2026-12-01",
+          "status": "current_domestic_single_20ml_label_exact_formula_not_confirmed"
         },
         {
           "url": "https://www.cosrx.com/collections/dermskincare-guide",
@@ -2913,7 +2927,7 @@
         "accepted": 0,
         "limit": "목록과 옵션 단위 집계만 확인했다. 단품 20ml의 현행 처방과 후기별 중복·제공 여부를 연결할 수 있는 표본 미확보."
       },
-      "reason": "기존 국내 단품 수록 처방과 검색 ID는 유지한다. 제조사 요약과 2% 기제 시험만으로는 15% 세럼의 수분감 단계와 현행 처방 피지·모공 적합도를 지지하기 어려워 신규 추천을 보류한다."
+      "reason": "현재 공식몰 SKU 674의 국내 판매·용량·15% 표시를 확인했다. 현행 표시 전성분 전체와 기존 SKU 1177564에 기록된 처방의 동일성은 확인되지 않아 두 검색 ID를 유지한다. 현행 15% 제품의 수분감 단계·피지 추천 근거가 부족해 ID 14의 신규 추천을 보류한다."
     },
     {
       "id": "lookup:illiyoon:106",
