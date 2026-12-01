@@ -317,10 +317,10 @@
       "id": "lookup:drg:9637",
       "name": "닥터지 그린 마일드 업 선 플러스",
       "volume": "50ml",
-      "version": "이전 국내 SKU 9637의 처방 미확인. 한국콜마·엘오케이 현행 판매 고시 두 곳에서 전성분 36개 동일.",
+      "version": "기존 국내 SKU 9637의 과거 공식 고시 36개 확인. 현재 국내 50mL 단품 실물 및 정확한 식약처 심사·보고 연결 대기.",
       "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/be2b44bf1f64ab57d708bf24bc5385c65c70c02d/data/catalog-evidence-handoff.json",
-      "reason": "판매 상태 인계에 이어 신라의 판매 참조번호 8809838651291과 한국콜마·엘오케이 명의의 50mL 단품 전성분 36개를 확보했다. GS SHOP 50mL 고시와 전체 배열이 일치하고 GS SHOP 상세 표시에서 SPF50+ PA++++를 확인했다. G마켓의 같은 이름·용량 고시에는 다른 배열과 성분이 있다. GS1 공개 결과는 HTTP 403, 식약처 조회는 HTTP 503이었다. 과거 9637과 현행 제품 또는 정확한 기능성 번호를 연결하지 못해 전성분 미확인으로 유지한다.",
-      "sourceUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433"
+      "reason": "이전 공식 상세 9637의 검색 색인에서 한국콜마와 공개 전성분 36개를 확보했다. 신라 REF 8809838651291·GS SHOP의 기존 국내 고시와 배열이 일치한다. 현행 공식 상세 503, GS1 403, 식약처 심사·보고 503이며 동일명 다른 처방도 있어 현재 출고되는 포장의 전체 라벨·공식 품목 번호를 확인한다.",
+      "sourceUrl": "https://www.dr-g.co.kr/item/9637"
     },
     {
       "id": "lookup:cosrx:674",
@@ -5942,6 +5942,139 @@
         }
       ],
       "reason": "기존 추천 ID 106과 원본 lookup 1332를 대조했다. 국내 30mL 표시 처방과 공개 보습 자료는 기록했다. 보습의 피부 상태별 적합도, 시험 로트, 체감 수분 및 안전 근거가 충분해질 때까지 전체 재검수 통과와 추천 범위 확대를 보류한다. 단종·리뉴얼 근거 없음."
+    },
+    {
+      "id": "lookup:drg:9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "9637 / 신라 국내 면세 판매 REF 8809838651291",
+        "volume": "50ml",
+        "formulaSha256": null,
+        "label": "기존 국내 SKU 9637의 과거 공식 고시에 한국콜마와 전성분 36개가 있다. 현재 출고 단품의 정확한 표시 처방은 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9637",
+          "checkedAt": "2026-12-02",
+          "status": "legacy_official_index_full_36_formula_live_http_503"
+        },
+        {
+          "url": "https://m.shilladfs.com/estore/kr/ko/p/4937020",
+          "checkedAt": "2026-12-02",
+          "status": "previously_matched_domestic_50ml_36_entry_disclosure"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "checkedAt": "2026-12-02",
+          "status": "previously_matched_domestic_50ml_disclosure_spf50plus_pa4"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000558714884",
+          "checkedAt": "2026-12-02",
+          "status": "same_name_50ml_two_pack_different_manufacturer_excluded"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0e2082a1035fb0282b53a12abe3a1345227f6018/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T12:20:44Z",
+          "status": "domestic_50ml_retailer_and_issuer_change_evidence_reused"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=08809838651291",
+          "checkedAt": "2026-12-02",
+          "status": "public_gtin_lookup_http_403"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "정확한 9637 경로의 검색 색인에 표시된 전체 전성분 36개 배열의 SHA-256은 307d5eb4714f4b015f7a8aeb135a6622a0cbd61ed417076ce059b7e2d7e8e6b8이다. 기존 신라·GS SHOP 고시와 같은 배열이며, 기존 50mL 단품 판매처 확인값은 SPF50+ PA++++다. 과거 공식 고시와 현행 단품 출고 라벨의 일치 및 국내 기능성 품목 번호를 확정하지 못했다. 서로 다른 제조업자의 동일명 50mL 묶음은 대조에서 제외했다. 현행 처방은 미확인으로 유지한다."
+    },
+    {
+      "id": "lookup:blancnature:244",
+      "name": "블랑네이처 아크네 클렌징 오일 젤 클렌저",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "244 / P00000JK000G",
+        "volume": "120ml",
+        "formulaSha256": "6e7197d69f0625022eb6067a6f9cf5636fec7b26ca50791f4683d65a0841c996",
+        "label": "㈜피츠 국내 공식 120mL 오일 젤 세안제 단품. 동일 상세의 전성분 43개와 여드름성 피부 완화 기능성 표시 확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://blancnature.co.kr/product/detail.html?product_no=244&item_code=P00000JK000G",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_official_120ml_exact_single_sku_full_43_ingredients"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/8912174d4d1058cccfc2e79b0dcf0fcc443811ff/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T01:39:00+09:00",
+          "status": "same_official_120ml_single_sku_identity_reused"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002233",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_identity_cross_reference_not_formula_evidence"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "candidateId oy-A000001002233, sourceKey oliveyoung:A000001002233. 공식몰이 단품 옵션을 120mL로 식별하고 같은 페이지에 제품명·제형·용량·국내 책임판매업자와 전체 전성분을 고시한다. 올리브영은 발견 경로이며 해당 판매 옵션의 배치와 묶음은 공식 단품 처방 확인에 사용하지 않았다. 의약품안전나라 공개 심사·보고에 접속하지 못해 기능성 품목 번호는 미확인이다."
+    },
+    {
+      "id": "lookup:senka:perfect-whip-low-ph-calming-cica-100g",
+      "name": "센카 퍼펙트 휩 로우 pH 카밍 시카",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "올리브영 A000000253119 / SSG 1000588820400 / GS SHOP 1053250218",
+        "volume": "100g",
+        "formulaSha256": "79f52607af7004ba4ef1d1030bd43814423ac326f4d293bede9d1b58fc1a4f22",
+        "label": "파인투데이코리아 책임판매 국내 100g 약산성 카밍 시카 폼 단품. 국내 판매처 두 곳의 전성분 24개 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000588820400",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_100g_single_product_mandatory_full_24_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?lsectid=1660626&lseq=405302&prdid=1053250218&rank=43&sectid=1660626",
+          "checkedAt": "2026-12-02",
+          "status": "independent_domestic_100g_single_product_same_24_ingredient_order"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000253119",
+          "checkedAt": "2026-12-02",
+          "status": "existing_search_and_domestic_100g_single_product_match"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/8912174d4d1058cccfc2e79b0dcf0fcc443811ff/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T01:39:00+09:00",
+          "status": "same_oliveyoung_100g_face_wash_identity_reused"
+        }
+      ],
+      "reason": "sourceKey oliveyoung:A000000253119. 기존 lookup의 올리브영 상품번호 및 100g 단품 전면 표시를 재사용했다. 국내 단품 판매 고시 두 곳에서 제품명과 제형·용량·시세이도 베트남 제조·파인투데이코리아 책임판매 및 전체 24개 배열이 일치한다. SSG는 기능성 해당 없음으로 고시한다. 150g 발견 후보와 해외 판매 목록은 이 처방의 근거에서 제외했다."
     }
   ]
 }
