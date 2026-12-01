@@ -2361,6 +2361,391 @@
         }
       },
       "limitations": "50mL×2 판매 페이지의 브랜드 만족도 조사는 승인된 독립 구매 후기 표본에 합치지 않았다. 두 판매처의 사용 허용과 후기 단위 처방 연결이 확보되면 다시 검토한다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1422",
+      "domesticSku": "1422",
+      "name": "바이오더마 시카비오 크림+",
+      "volume": "40ml",
+      "formulaVersion": "dbf8353ad8a5475ab6eff8c2f94ccea26a50c46e6fec99ab5175cb5d62839f0b",
+      "checkedAt": "2026-12-01T20:33:04.218Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1422",
+          "kind": "official_domestic_sku_and_review_tab_metadata"
+        },
+        {
+          "url": "https://naosmall.kr/member/agreement.html",
+          "kind": "official_mall_terms_article_22"
+        },
+        {
+          "url": "https://naosmall.kr/board/%EC%83%81%ED%92%88%ED%9B%84%EA%B8%B0/4/",
+          "kind": "official_public_review_rewards_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208331",
+          "kind": "domestic_retail_review_metadata"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+          "kind": "retailer_review_use_terms"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2109850",
+          "kind": "platform_product_review_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_third_party_review_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/13519db64ccb918a390eb551468d8618dcd0b4b3/data/catalog-evidence-handoff.json",
+          "kind": "matched_domestic_market_identity_and_formula_hash"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b56c336cadd84fefc650a5d10681738163a206f5/data/catalog-evidence-handoff.json",
+          "kind": "matched_domestic_product_media_identity_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_domestic_formula_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/utils/recommendationScoring.js",
+          "kind": "main_review_scoring_schema"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_and_formula_review_run"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "nameVolumeMatch": "나오스 제조·나오스코리아(유) 책임판매, 공식 상품번호 1422=40mL 및 1435=100mL. 서로 다른 판매 단품의 국내 고시 전성분 28개 표기와 배열이 일치. 두 조회 ID가 운영 공개 자료에 있음.",
+          "marketCheckedAt": "2026-12-01T20:26:33Z",
+          "mediaCheckedAt": "2026-12-02T04:43:00+09:00",
+          "domesticFormulaCheckedAt": "2026-11-30T00:35:36.895Z",
+          "issuer": "나오스코리아 (유)",
+          "volume": "40ml",
+          "variantsKeptSeparate": "100mL, 100mL 기획에 포함된 40mL 증정품, 동용량 SPF50+ 별도 처방 및 포마드를 분리했다."
+        },
+        "comparison": {
+          "reviewQueueVolume": "40ml",
+          "officialFormulaReview": "formula_analysis_ready_for_review, formulaChanged=false",
+          "priorExperience": "동일 lookup ID·용량·표시 처방 인계 없음",
+          "openPR": "열린 검수 PR #337의 제품 미포함. #336의 1422 구매 링크는 후기 권한이나 처방 매칭 근거가 아니다."
+        },
+        "recommendation": {
+          "mainRecommendationId": 109,
+          "reviewedAt": "2026-11-29",
+          "volume": "40ml",
+          "volumeLinked": true,
+          "reviewExperiencePresent": false,
+          "scoreCandidate": false,
+          "minimumDistinctPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "나오스공식몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=1422",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": 6,
+            "access": "metadata_only",
+            "reason": "공식 SKU의 상품 후기 탭 전체 표시 6건. 외부 후기 집계 허용·승인 API와 제조 배치/게시일 연결이 확인되지 않았다. 이용약관 제22조는 몰 권리 정보의 영리 이용에 사전 승낙을 요구하며, 공개 상품후기 안내에는 적립금 혜택이 있다. 적립·제공·구매후기별 독립 표본은 미확인이다."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208331",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": 4612,
+            "access": "metadata_only",
+            "reason": "국내 40ml 판매 상품명을 확인했다. 공식 나오스 SKU와 같은 배치라는 기록이나 후기별 용량·처방·기간 필터는 확인되지 않았다. 약관의 승인된 사용 범위에서 디얼신스 외부 집계 허용을 확인하지 못했다. 표시 건수는 검색 색인의 상품 전체 합계다."
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2109850",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": null,
+            "access": "metadata_only",
+            "reason": "같은 이름의 공개 제품 페이지를 확인했다. 판매 용량·책임판매업자 출고 배치·게시 기간·제공 여부를 동시에 구분하는 근거와 디얼신스의 제3자 활용 허용을 확인하지 못했다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "bodyReviewsChecked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionsByReason": null,
+          "lightweight": null,
+          "moisturizingFeel": null,
+          "reason": "허용·처방 확인 이전에 제품 페이지 및 정책 메타데이터까지만 확인했다. 전체 표시 건수는 본문 확인, 채택 또는 제외 건수에 포함되지 않는다."
+        }
+      },
+      "limitations": "동일 국내 제조 배치를 확인할 수 있는 허용 후기나 승인 API가 필요하다. 허용 후 게시 기간 ISO 날짜, 중복과 홍보·제공 제외, 속성별로 분리한 표본 수를 기록한다. 가벼움·체감 보습감 점수와 안전·효과 판정은 대기다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1391",
+      "domesticSku": "1391",
+      "name": "바이오더마 아토덤 울트라 크림",
+      "volume": "200ml",
+      "formulaVersion": "e0fdfe52ebe83aceb5f8ac5d8a3d2506f69fb4e1ed51962b7d21a66729f5168e",
+      "checkedAt": "2026-12-01T20:33:04.218Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "kind": "official_domestic_sku_and_review_tab_metadata"
+        },
+        {
+          "url": "https://naosmall.kr/member/agreement.html",
+          "kind": "official_mall_terms_article_22"
+        },
+        {
+          "url": "https://naosmall.kr/board/%EC%83%81%ED%92%88%ED%9B%84%EA%B8%B0/4/",
+          "kind": "official_public_review_rewards_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172171",
+          "kind": "domestic_retail_review_metadata"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+          "kind": "retailer_review_use_terms"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2008563",
+          "kind": "platform_product_review_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_third_party_review_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/13519db64ccb918a390eb551468d8618dcd0b4b3/data/catalog-evidence-handoff.json",
+          "kind": "matched_domestic_market_identity_and_formula_hash"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b56c336cadd84fefc650a5d10681738163a206f5/data/catalog-evidence-handoff.json",
+          "kind": "matched_domestic_product_media_identity_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_domestic_formula_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/utils/recommendationScoring.js",
+          "kind": "main_review_scoring_schema"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_and_formula_review_run"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "nameVolumeMatch": "공식 1391의 200mL, 책임판매업자, 24개 표시 순서가 최신 main·공식 수집 검수의 동일 SKU와 일치.",
+          "marketCheckedAt": "2026-12-01T19:25:44.995Z",
+          "mediaCheckedAt": "2026-12-02T03:35:23+09:00",
+          "domesticFormulaCheckedAt": "2026-11-30T00:35:36.895Z",
+          "issuer": "나오스코리아 (유)",
+          "volume": "200ml",
+          "variantsKeptSeparate": "500mL 및 200mL 증정품이 포함된 500mL 기획, 인텐시브밤과 구형 크림을 분리했다."
+        },
+        "comparison": {
+          "reviewQueueVolume": "200ml",
+          "officialFormulaReview": "formula_analysis_ready_for_review, formulaChanged=false",
+          "priorExperience": "동일 lookup ID·용량·표시 처방 인계 없음",
+          "openPR": "열린 검수 PR #337의 제품 미포함. #336의 1422 구매 링크는 후기 권한이나 처방 매칭 근거가 아니다."
+        },
+        "recommendation": {
+          "mainRecommendationId": 107,
+          "reviewedAt": "2026-11-29",
+          "volume": "200ml",
+          "volumeLinked": true,
+          "reviewExperiencePresent": false,
+          "scoreCandidate": false,
+          "minimumDistinctPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "나오스공식몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=1391",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": 7,
+            "access": "metadata_only",
+            "reason": "공식 SKU의 상품 후기 탭 전체 표시 7건. 외부 후기 집계 허용·승인 API와 제조 배치/게시일 연결이 확인되지 않았다. 이용약관 제22조는 몰 권리 정보의 영리 이용에 사전 승낙을 요구하며, 공개 상품후기 안내에는 적립금 혜택이 있다. 적립·제공·구매후기별 독립 표본은 미확인이다."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172171",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": 2403,
+            "access": "metadata_only",
+            "reason": "국내 200ml 판매 상품명을 확인했다. 공식 나오스 SKU와 같은 배치라는 기록이나 후기별 용량·처방·기간 필터는 확인되지 않았다. 약관의 승인된 사용 범위에서 디얼신스 외부 집계 허용을 확인하지 못했다. 표시 건수는 검색 색인의 상품 전체 합계다."
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2008563",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": null,
+            "access": "metadata_only",
+            "reason": "같은 이름의 공개 제품 페이지를 확인했다. 판매 용량·책임판매업자 출고 배치·게시 기간·제공 여부를 동시에 구분하는 근거와 디얼신스의 제3자 활용 허용을 확인하지 못했다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "bodyReviewsChecked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionsByReason": null,
+          "lightweight": null,
+          "moisturizingFeel": null,
+          "reason": "허용·처방 확인 이전에 제품 페이지 및 정책 메타데이터까지만 확인했다. 전체 표시 건수는 본문 확인, 채택 또는 제외 건수에 포함되지 않는다."
+        }
+      },
+      "limitations": "동일 국내 제조 배치를 확인할 수 있는 허용 후기나 승인 API가 필요하다. 허용 후 게시 기간 ISO 날짜, 중복과 홍보·제공 제외, 속성별로 분리한 표본 수를 기록한다. 가벼움·체감 보습감 점수와 안전·효과 판정은 대기다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1475",
+      "domesticSku": "1475",
+      "name": "바이오더마 하이드라비오 히알루+ 세럼",
+      "volume": "30ml",
+      "formulaVersion": "026b9b7d98dd1dba430baa0cab7a4b4570ff2ec29e0c9099af2a6e0293680e60",
+      "checkedAt": "2026-12-01T20:33:04.218Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1475",
+          "kind": "official_domestic_sku_and_review_tab_metadata"
+        },
+        {
+          "url": "https://naosmall.kr/member/agreement.html",
+          "kind": "official_mall_terms_article_22"
+        },
+        {
+          "url": "https://naosmall.kr/board/%EC%83%81%ED%92%88%ED%9B%84%EA%B8%B0/4/",
+          "kind": "official_public_review_rewards_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199206",
+          "kind": "domestic_retail_review_metadata"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+          "kind": "retailer_review_use_terms"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/13519db64ccb918a390eb551468d8618dcd0b4b3/data/catalog-evidence-handoff.json",
+          "kind": "matched_domestic_market_identity_and_formula_hash"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b56c336cadd84fefc650a5d10681738163a206f5/data/catalog-evidence-handoff.json",
+          "kind": "matched_domestic_product_media_identity_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_domestic_formula_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dc234679d27bf9ed407bf11ed314df079a59f0f1/src/utils/recommendationScoring.js",
+          "kind": "main_review_scoring_schema"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "official_catalog_and_formula_review_run"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "nameVolumeMatch": "나오스코리아 1475의 정확한 30mL 명칭·공식 상세·24개 전성분 순서를 최신 main과 수집 검수에 대조. 추천 ID 108 사진은 동일 공식 SKU의 대표 이미지로 확인돼 최신 main의 사진 기록과 연결한다.",
+          "marketCheckedAt": "2026-12-01T19:25:44.995Z",
+          "mediaCheckedAt": "2026-12-02T03:35:23+09:00",
+          "domesticFormulaCheckedAt": "2026-11-29T05:37:05.116Z",
+          "issuer": "나오스코리아 (유)",
+          "volume": "30ml",
+          "variantsKeptSeparate": "다른 40mL 하이드라비오 세럼, 구 판매 번호 986 및 SKU 1439를 후기 표본에서 분리했다."
+        },
+        "comparison": {
+          "reviewQueueVolume": "30ml",
+          "officialFormulaReview": "formula_analysis_ready_for_review, formulaChanged=false",
+          "priorExperience": "동일 lookup ID·용량·표시 처방 인계 없음",
+          "openPR": "열린 검수 PR #337의 제품 미포함. #336의 1422 구매 링크는 후기 권한이나 처방 매칭 근거가 아니다."
+        },
+        "recommendation": {
+          "mainRecommendationId": 108,
+          "reviewedAt": "2026-11-29",
+          "volume": "30ml",
+          "volumeLinked": true,
+          "reviewExperiencePresent": false,
+          "scoreCandidate": false,
+          "minimumDistinctPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "나오스공식몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=1475",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": 11,
+            "access": "metadata_only",
+            "reason": "공식 SKU의 상품 후기 탭 전체 표시 11건. 외부 후기 집계 허용·승인 API와 제조 배치/게시일 연결이 확인되지 않았다. 이용약관 제22조는 몰 권리 정보의 영리 이용에 사전 승낙을 요구하며, 공개 상품후기 안내에는 적립금 혜택이 있다. 적립·제공·구매후기별 독립 표본은 미확인이다."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199206",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "displayedTotal": null,
+            "access": "metadata_only",
+            "reason": "국내 30ml 판매 상품명을 확인했다. 공식 나오스 SKU와 같은 배치라는 기록이나 후기별 용량·처방·기간 필터는 확인되지 않았다. 약관의 승인된 사용 범위에서 디얼신스 외부 집계 허용을 확인하지 못했다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "bodyReviewsChecked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionsByReason": null,
+          "lightweight": null,
+          "moisturizingFeel": null,
+          "reason": "허용·처방 확인 이전에 제품 페이지 및 정책 메타데이터까지만 확인했다. 전체 표시 건수는 본문 확인, 채택 또는 제외 건수에 포함되지 않는다."
+        }
+      },
+      "limitations": "동일 국내 제조 배치를 확인할 수 있는 허용 후기나 승인 API가 필요하다. 허용 후 게시 기간 ISO 날짜, 중복과 홍보·제공 제외, 속성별로 분리한 표본 수를 기록한다. 가벼움·체감 보습감 점수와 안전·효과 판정은 대기다."
     }
   ]
 }
