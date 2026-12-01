@@ -13,7 +13,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55, 56].includes(p.id) });
+    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55, 56, 57].includes(p.id) });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
@@ -40,7 +40,7 @@ test("updated domestic formulas fill sparse routine pools without inserting targ
   const ids = (category, level) => getRankedProductCandidates(category, level, context).map(p => p.id);
   expect(ids("serum", 7)).toEqual(expect.arrayContaining([2, 25]));
   expect(ids("cleanser", 7)).toEqual(expect.arrayContaining([70, 77]));
-  expect(ids("cream", 7)).toEqual(expect.arrayContaining([57, 78]));
+  expect(ids("cream", 7)).toContain(78);
   expect(ids("toner", 3)).toEqual(expect.arrayContaining([15, 44]));
   for (let level = 1; level <= 10; level++) for (const id of [76, 79, 80, 81])
     expect(ids("serum", level)).not.toContain(id);
@@ -60,6 +60,27 @@ test("current formulas never inherit older advertised percentages or ingredients
   expect(barrier.ingredients).not.toContain("시어버터");
   expect(onion.purchaseSource.provider).toBe("official");
   expect(products.find(p=>p.id===57).fullIngredients).toContain("세라마이드엔피(104ppm)");
+});
+
+test.each([
+  [4, "cleanser", "473ml", "세타필 젠틀 스킨 클렌저 473ml"],
+  [57, "cream", "175ml", "일리윤 세라마이드 아토 수딩 젤 175ml"],
+])("rechecked product %i remains in search with its numeric ID and loses unsupported recommendation fit", (id, category, volume, query) => {
+  const product = products.find(row => row.id === id);
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(product.catalogAudit.status).toBe("recheck_hold");
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(buildRoutineSurveyContext("yes", [{ id }])[category]).toMatchObject({ band: "unknown" });
+  expect(searchRoutineProducts(query).matches.map(row => [row.id, row.volume])).toEqual([[id, volume]]);
+  for (let level = 1; level <= 10; level++) {
+    expect(getRankedProductCandidates(category, level, { mainConcern: "dryness" }).map(row => row.id)).not.toContain(id);
+  }
+});
+
+test("the official Illiyoon lookup resolves to ID 57 with the disclosed ceramide concentration", () => {
+  const product = products.find(row => row.id === 57);
+  expect(getRoutineLookupProduct("lookup:illiyoon:165")).toMatchObject({ id: 57, volume: "175ml", formulaVerified: true });
+  expect(product.disclosedConcentrations).toContainEqual(expect.objectContaining({ name: "세라마이드엔피", concentration: 104, unit: "ppm" }));
 });
 
 test("specialized and botanical-oil candidates respect basic and sensitivity gates", () => {
