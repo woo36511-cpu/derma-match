@@ -188,6 +188,127 @@
         "photo": "첫 이미지에 증정 프로모션 이미지가 포함되고 확인한 대체 이미지는 제형 샷으로 단품 대표 사진 미채택."
       },
       "limitations": "공식 단품 이미지와 구매 가능 판매 상세를 다시 확인."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000014",
+      "domesticSku": "1000000014",
+      "name": "더퓨어로터스 연꽃잎 알로에 진정세럼",
+      "volume": "70mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T01:39:00+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000014",
+          "kind": "official_domestic_product_disclosure_conflict"
+        }
+      ],
+      "findings": {
+        "availability": "공식몰 바로 구매와 InStock 표시가 있으나 공식 고시의 사용기한은 2026-07-10로 확인일 전에 경과.",
+        "versionMatch": "기존 인체시험 인계의 국내 상품번호 및 용량을 대조했다. 국내 현행 로트의 표시를 확인할 수 없음."
+      },
+      "limitations": "현재 유통 버전과 사용기한을 확인한 뒤 단품 대표 사진 및 구매 링크를 재검토."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000016",
+      "domesticSku": "1000000016",
+      "name": "더퓨어로터스 제주 연꽃잎 에센스 로션",
+      "volume": "125mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T01:39:00+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000016",
+          "kind": "official_domestic_product_disclosure_conflict"
+        }
+      ],
+      "findings": {
+        "availability": "공식몰 바로 구매와 InStock 표시가 있으나 공식 고시의 사용기한은 2026-11-26로 확인일 전에 경과.",
+        "versionMatch": "기존 인체시험 인계의 국내 상품번호 및 용량을 대조했다. 국내 현행 로트의 표시를 확인할 수 없음."
+      },
+      "limitations": "현재 유통 버전과 사용기한을 확인한 뒤 단품 대표 사진 및 구매 링크를 재검토."
+    },
+    {
+      "lookupId": "lookup:senka:perfect-whip-low-ph-calming-cica-100g",
+      "sourceKey": "oliveyoung:A000000253119",
+      "domesticSku": "A000000253119",
+      "name": "센카 퍼펙트 휩 로우 pH 카밍 시카",
+      "volume": "100g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T01:39:00+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000253119",
+          "kind": "domestic_retailer_single_product"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025311901ko.png?l=ko",
+          "kind": "retailer_single_product_front_image"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025311901ko.png?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000253119",
+        "purchaseType": "retailer",
+        "versionMatch": "기존 검색 항목의 listingUrl과 동일한 올리브영 상품번호, 상세 제목의 100g·로우 pH·카밍 시카, 전면 단품 이미지가 일치한다. 판매 상세 HTTP 200 및 바로구매, 사진 HTTP 200 image/png 정상 디코딩 확인."
+      },
+      "limitations": "해외 셀러의 쿠팡 검색 색인과 국내 SKU가 일치하는지 및 판매 상태를 확인할 수 없어 구매 링크로 사용하지 않음."
+    },
+    {
+      "lookupId": "lookup:blancnature:244",
+      "domesticSku": "P00000JK000G",
+      "name": "블랑네이처 아크네 클렌징 오일 젤 클렌저",
+      "volume": "120mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T01:39:00+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://blancnature.co.kr/product/detail.html?product_no=244&item_code=P00000JK000G",
+          "kind": "official_domestic_single_product_offer"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/fitskr12/web/product/medium/202612/4bf34d43f1065f0f972d6026da89624e.png",
+          "kind": "existing_official_photo"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://cafe24img.poxo.com/fitskr12/web/product/medium/202612/4bf34d43f1065f0f972d6026da89624e.png",
+        "purchaseUrl": "https://blancnature.co.kr/product/detail.html?product_no=244&item_code=P00000JK000G",
+        "purchaseType": "official",
+        "versionMatch": "기존 카탈로그의 공식 상품번호 244, 동일 상품명과 120mL. 공식 상품 상세의 구조화 데이터에 120mL 1개 단품 옵션 P00000JK000G 및 InStock 확인. 2·3개 묶음 옵션 제외. 기존 공식 사진 HTTP 200 image/png 응답 확인."
+      },
+      "limitations": "공식몰의 단품 옵션에는 별도 증정품이 표시된다. 전성분은 이 실행에서 판정하지 않음."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000001002233",
+      "sourceKey": "oliveyoung:A000001002233",
+      "domesticSku": "A000001002233",
+      "name": "블랑네이처 아크네 클렌징 오일 젤 클렌저",
+      "volume": "120mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T01:39:00+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002233",
+          "kind": "domestic_retailer_single_product"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0100/A00000100223301ko.png?l=ko",
+          "kind": "retailer_single_product_front_image"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0100/A00000100223301ko.png?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002233",
+        "purchaseType": "retailer",
+        "versionMatch": "후보와 동일한 올리브영 단품 상품번호, 상세 제목의 120mL, 구매 버튼, 이미지 경로와 단일 용기 전면을 확인함."
+      },
+      "limitations": "공식몰 옵션 번호와 올리브영의 교차 바코드·처방 버전은 미확인이다. 각 페이지의 사진/구매 근거는 해당 판매 SKU 범위에서만 사용."
     }
   ],
   "nextTargets": [
@@ -202,6 +323,10 @@
     {
       "lookupId": "lookup:lemieux:122",
       "reason": "기획 증정 표시 없는 단품 대표 사진과 재입고 여부 재확인"
+    },
+    {
+      "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
+      "reason": "국내 SKU만 확인 시 처리. 미국 공식 판매와 국내 정식수입 SKU 구분."
     }
   ]
 }
