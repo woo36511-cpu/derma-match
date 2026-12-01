@@ -353,6 +353,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   let category = classify(name);
   if (storeKey === "phymongshe" && /마일더 하이드로 썬 에센스|에어러블 썬 모이스처/u.test(name)) category = "sunscreen";
   if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
+  if (storeKey === "logicallyskin" && /하이드로 멀티쉴드 선에센스|프로페셔널 선블록/u.test(name)) category = "sunscreen";
   if (storeKey === "dweather") {
     if (/레스큐리프 블루 레인 드롭$/u.test(name)) category = "serum";
     if (/레스쿠쿨 스노우 마스크 패드$/u.test(name)) category = "toner";
@@ -788,6 +789,13 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
     if (storeKey === "dominas" && !sitemap) {
       if (!/(?:^|\s)name(?:\s|$)/u.test(attr(node.parentNode, "class") ?? "")) continue;
       rawName = textOf(node).replace(/^상품명\s*:\s*/u, "");
+    }
+    if (storeKey === "logicallyskin" && !sitemap) {
+      const title = node.parentNode;
+      if (title?.nodeName !== "strong" || !attr(title, "class")?.split(/\s+/).includes("name")) continue;
+      const englishName = children(title.parentNode).find(child => attr(child, "class")?.split(/\s+/).includes("eng_name"));
+      const size = textOf(englishName).split("/").map(part => part.trim()).find(part => /^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(part));
+      rawName = [textOf(node), size].filter(Boolean).join(" ");
     }
     if (store.type === "cafe") {
       const m = url.pathname.match(/^\/product\/([^/]+)\/(\d+)(?:\/|$)/);
