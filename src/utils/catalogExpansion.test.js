@@ -38,13 +38,22 @@ test("the domestic Physiogel cream remains a dry-skin moisturizer without a sens
   expect(getRankedProductCandidates("cream", 3, { mainConcern: "dryness", isSensitive: true }).map(row => row.id)).not.toContain(3);
 });
 
+test("Aestura 80ml remains a dry-skin moisturizer with conservative eligibility", () => {
+  const cream = products.find(product => product.id === 7);
+  expect(getProductEvidenceStatus(cream)).toMatchObject({ formulaVerified: true, eligible: true });
+  expect(cream.careProfile.soothingSupport).toBe(0);
+  expect(cream.clinicalEvidence.studies[0]).toMatchObject({ sampleSize: 32 });
+  expect(getRankedProductCandidates("cream", 3, { mainConcern: "dryness" }).map(row => row.id)).toContain(7);
+  expect(getRankedProductCandidates("cream", 3, { mainConcern: "dryness", isSensitive: true }).map(row => row.id)).not.toContain(7);
+});
+
 test("expanded catalog has stable unique identities, actual full ingredients, photos and source-specific sales links", () => {
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
     expect(getProductEvidenceStatus(p)).toMatchObject({
       formulaVerified: p.id !== 58,
-      eligible: ![53, 54, 55, 56, 57, 58, 59, 70].includes(p.id),
+      eligible: ![53, 54, 55, 56, 57, 58, 59, 70, 71].includes(p.id),
     });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
@@ -99,6 +108,7 @@ test.each([
   [28, "cleanser", "200ml", "라로슈포제 에빠끌라 퓨리파잉 포밍 젤+M 200ml", "oiliness"],
   [39, "toner", "250ml", "라운드랩 소나무 진정 시카 토너 250ml", "texture"],
   [57, "cream", "175ml", "일리윤 세라마이드 아토 수딩 젤 175ml", "dryness"],
+  [71, "toner", "350ml", "에뛰드 순정 약산성 5.5 진정 토너 350ml", "dryness"],
 ])("rechecked product %i remains in search with its numeric ID and loses unsupported recommendation fit", (id, category, volume, query, mainConcern) => {
   const product = products.find(row => row.id === id);
   expect(product.hydrationLevel).toBeUndefined();
@@ -109,6 +119,14 @@ test.each([
   for (let level = 1; level <= 10; level++) {
     expect(getRankedProductCandidates(category, level, { mainConcern }).map(row => row.id)).not.toContain(id);
   }
+});
+
+test("Bioderma 200ml keeps the lookup alias and verified formula during the recommendation hold", () => {
+  const product = products.find(row => row.id === 110);
+  expect(product.catalogAudit.status).toBe("recheck_hold");
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(getRoutineLookupProduct("lookup:bioderma:1463")).toMatchObject({ id: 110, volume: "200ml", formulaVerified: true });
+  expect(getRankedProductCandidates("cleanser", 5).map(row => row.id)).not.toContain(110);
 });
 
 test("the official Illiyoon lookup resolves to ID 57 with the disclosed ceramide concentration", () => {
