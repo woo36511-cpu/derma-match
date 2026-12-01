@@ -1391,7 +1391,7 @@ export const products = [
     "careProfile": {
       "hydrationSupport": 9,
       "lightweightFit": 2,
-      "soothingSupport": 5,
+      "soothingSupport": 0,
       "congestionSupport": 0,
       "barrierSupport": 10
     },
@@ -1405,23 +1405,26 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
           "url": "https://www.aestura.com/m/product/view.do?prdSeq=1021"
+        },
+        {
+          "sourceType": "official_domestic_product_page",
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=60892"
         }
       ],
-      "note": "국내 공식 제품 페이지와 전성분을 재확인했습니다. 브랜드 시험은 보습·장벽 지표로 제한해 해석합니다."
+      "note": "국내 공식 80ml 현행 전성분 42개를 공식몰과 아모레몰에서 대조했습니다. 리뉴얼 제형의 브랜드 인체시험은 건성 보습·장벽 관리 근거로 사용했습니다."
     },
     "skinTypes": [
-      "건성",
-      "민감성"
+      "건성"
     ],
-    "description": "세라마이드·콜레스테롤·지방산 계열과 보습 성분을 포함해 건조하고 민감한 피부의 장벽 보습에 초점을 둔 고보습 크림",
+    "description": "세라마이드엔피·콜레스테롤·지방산 계열을 포함한 건성 얼굴 피부용 캡슐 보습 크림",
     "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/8222/2abf1f5fb2c41c432e0355b8df2d92a4c106ab1d17af9826382045b53b02.jpg",
     "link": "https://link.coupang.com/a/gmRG4mejdc",
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": true,
     "seasons": [
       "autumn",
@@ -1429,7 +1432,7 @@ export const products = [
     ],
     "price": 28900,
     "volume": "80ml",
-    "shortReason": "건조하고 민감한 피부가 장벽 보완용으로 쓰기 좋은 크림",
+    "shortReason": "당김이 있는 건성 피부의 보습 장벽 관리용 크림",
     "caution": [
       "지성·수부지에는 답답하게 느껴질 수 있음"
     ],
@@ -1464,37 +1467,18 @@ export const products = [
         {
           "sourceType": "brand_reported_human_study",
           "endpoint": "hydration_and_barrier",
-          "result": {
-            "immediateHydrationLabel": "2x",
-            "tenMinuteDamagedBarrierHydrationLabel": "2x",
-            "fourWeekBarrierResistancePercent": 15.8
-          },
-          "sampleSize": 31,
+          "sampleSize": 32,
           "duration": "1회~4주",
-          "studyPeriod": "2023-02-27~2023-03-28",
-          "institute": null,
-          "populationScope": "성인 여성",
-          "note": "브랜드 상세 이미지의 기기 평가 요약입니다."
-        },
-        {
-          "sourceType": "brand_reported_human_study",
-          "endpoint": "dry_flaking_and_roughness",
-          "result": {
-            "immediateDryFlakingPercent": 42,
-            "fourWeekRoughnessPercent": 9.6
-          },
-          "sampleSize": 31,
-          "duration": "1회~4주",
-          "studyPeriod": "2023-02-27~2023-03-28",
-          "institute": null,
-          "populationScope": "성인 여성",
-          "note": "건조 들뜸과 거칠기 지표로, 치료 효능으로 확장하지 않습니다."
+          "studyPeriod": "2023-02-20~2023-03-23",
+          "institute": "㈜엘리드",
+          "populationScope": "민감·건조 고민 성인 여성",
+          "note": "브랜드가 현행 리뉴얼의 수분량과 장벽 지표를 보고했습니다. 대조군과 시험 배치 전체 조성은 공개 자료에서 확인되지 않습니다."
         }
       ],
-      "note": "공식몰 상세 이미지의 브랜드 시험 요약입니다. 소비자 만족도 설문은 정량 효능 근거에서 제외했습니다."
+      "note": "동일 처방의 독립 검증, 개인별 체감 마무리, 효과량과 민감 피부 적합도는 미확인입니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
+      "reviewedAt": "2026-12-01",
       "status": "reviewed",
       "formulaStatus": "domestic_official",
       "reviewScope": [
@@ -1506,10 +1490,12 @@ export const products = [
         "basic_usage_guidance"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "현행 리뉴얼 크림의 공식 보습 자료에 따라 당김이 있는 건성 피부의 장벽 보습 역할을 유지한다. 진정 가산과 민감 피부 적합 표시는 해제했다.",
       "remainingGaps": [
         "purchase_link",
-        "price"
+        "price",
+        "independent_current_formula_evidence",
+        "same_version_review_sample"
       ]
     },
     "isAvailable": true

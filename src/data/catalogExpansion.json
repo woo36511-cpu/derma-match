@@ -3967,8 +3967,6 @@
     "name": "에뛰드 순정 약산성 5.5 진정 토너",
     "brand": "에뛰드",
     "category": "toner",
-    "hydrationLevel": 6,
-    "texture": "light",
     "concerns": [
       "hydration"
     ],
@@ -4018,13 +4016,6 @@
       }
     ],
     "disclosedConcentrations": [],
-    "careProfile": {
-      "hydrationSupport": 5,
-      "lightweightFit": 9,
-      "soothingSupport": 3,
-      "congestionSupport": 0,
-      "barrierSupport": 1
-    },
     "evidence": {
       "evidenceLevel": "formula_verified",
       "officialProductVerified": true,
@@ -4035,39 +4026,29 @@
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-11-09",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=58263"
-        },
-        {
-          "sourceType": "official_domestic_brand_product_page",
-          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-5-5-%ec%a7%84%ec%a0%95-%ed%86%a0%eb%84%88-500ml-2/"
         }
       ],
-      "note": "국내 아모레몰 58263 SKU의 현재 상품고시 전성분 국내 공식 처방 정보 검수이며 치료 효능·개별 사용자 적합성 검증은 아닙니다."
+      "note": "국내 아모레몰 58263의 350ml 단품 SKU 204908에서 15개 전성분과 표시 순서를 대조했습니다. 에칠헥실글리세린 표기는 기존 에틸헥실글리세린과 같은 성분명 표기입니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-09",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
-        "concentration_disclosure",
-        "internal_care_profile",
-        "situational_value",
-        "product_image",
-        "retailer_link"
+        "human_evidence_applicability",
+        "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "무거운 제형보다 가벼운 수분 보충을 원하는 토너 비교; 제형·보습 역할에 대한 보수적 내부 평가이며 성분 수·리뷰·판매량으로 효능 점수를 만들지 않았습니다.",
+      "careProfileNote": "350ml 고시의 보습 성분과 씻어내지 않는 토너 용도를 확인했다. 현행 처방의 보습·진정과 민감 피부 적합도는 미확인으로 두고 추천을 보류한다.",
       "remainingGaps": [
-        "clinical_outcome",
-        "live_stock",
-        "retailer_batch_formula_match",
-        "price"
+        "same_formula_hydration_finish_and_tolerability",
+        "same_version_review_sample"
       ]
     },
     "clinicalEvidence": {
@@ -4082,13 +4063,13 @@
       "복합성",
       "수부지"
     ],
-    "description": "무거운 제형보다 가벼운 수분 보충을 원하는 토너 비교",
-    "shortReason": "무거운 제형보다 가벼운 수분 보충을 원하는 토너 비교",
-    "situationalValue": "무거운 제형보다 가벼운 수분 보충을 원하는 토너 비교",
+    "description": "세안 후 얼굴에 바르고 두는 약산성 토너",
+    "shortReason": "세안 후 얼굴에 바르고 두는 약산성 토너",
+    "situationalValue": "세안 후 사용하는 얼굴용 토너",
     "caution": [
       "새 제품은 좁은 부위에서 먼저 확인하고 따가움·붉어짐이 생기면 중단해요."
     ],
-    "sensitivitySafe": true,
+    "sensitivitySafe": false,
     "beginnerFriendly": true,
     "seasons": [
       "spring",
