@@ -577,9 +577,10 @@ test("Fraijour keeps retail powder wash boxes as cleansers and omits the dedicat
     [200, "프레쥬 진정토너 100ml × 2개"],
   ].map(([id, title]) => `<div class="name"><a href="/product/detail.html?product_no=${id}">${title}</a></div>`).join("");
   const entries = extractOfficialListings(html, "fraijour", fraijour);
+  assert.match(entries[0].name, /1g × 30개입/u);
   assert.deepEqual(entries.map(({ id, category, volume }) => [id, category, volume]), [
-    ["lookup:fraijour:45", "cleanser", "1g × 30개입"],
-    ["lookup:fraijour:174", "cleanser", "1g × 30개입"],
+    ["lookup:fraijour:45", "cleanser", "30g"],
+    ["lookup:fraijour:174", "cleanser", "30g"],
     ["lookup:fraijour:130", "sunscreen", "50ml"],
     ["lookup:fraijour:132", "serum", "50ml"],
     ["lookup:fraijour:135", "cleanser", "210g"],

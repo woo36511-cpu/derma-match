@@ -343,7 +343,11 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   // Fraijour's pore pad is in the separate pad category. Each powder wash is a single retail box.
   const fraijourPowderWash = storeKey === "fraijour" && ["45", "174"].includes(id) && /파우더\s*워시/u.test(name);
   if (storeKey === "fraijour" && id === "117") return null;
-  if (fraijourPowderWash) name = name.replace(/\s*1\s*g\s*[×x*]?\s*30\s*ea$/iu, "");
+  if (fraijourPowderWash) {
+    const retailBox = /\s*1\s*g\s*[×x*]?\s*30\s*ea$/iu;
+    if (!retailBox.test(name)) return null;
+    name = name.replace(retailBox, "");
+  }
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
   if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
@@ -358,7 +362,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     "132": /레틴 콜라겐 3D 코어 앰플/iu.test(name) ? "50ml" : undefined,
     "135": /레틴 콜라겐 3D 코어 오일 투 폼 클렌저/iu.test(name) ? "210g" : undefined,
   }[id] : undefined;
-  const volume = volumes[0] ?? (fraijourPowderWash ? "1g × 30개입" : fraijourDetailVolume);
+  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume;
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
@@ -411,6 +415,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "vt" && /^리들샷\s+(?:50|100|300|700|1000)$/u.test(name)) category = "serum";
   if (storeKey === "drceuracle" && /멜팅 포밍 밤|메디케어 솝|엔자임 워시/u.test(name)) category = "cleanser";
   if (!category || (storeKey === "banila" && category !== "cleanser")) return null;
+  if (fraijourPowderWash) name += " (1g × 30개입)";
   if (!normalize(name).startsWith(normalize(store.brand))) name = `${store.brand} ${name}`;
   return { id: `lookup:${storeKey}:${id}`, name, brand: store.brand, brandAlias: store.alias, category,
     ...(volume && { volume }), officialUrl: url, ...(image && { image }) };
