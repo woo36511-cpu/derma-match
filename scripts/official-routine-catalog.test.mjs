@@ -26,6 +26,33 @@ test("facial catalog rejects identifiable baby, scalp and diaper products", () =
   assert.deepEqual(extractOfficialListings(html, "goongbe", store).map(p => p.id), ["lookup:goongbe:1"]);
 });
 
+test("Dr. Hauschka keeps individual facial SKUs and omits bundles and conflicting sizes", async () => {
+  const store = (await loadCatalogStores(stores)).drhauschka;
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(508, "수분 생기 페이셜 토너 100ml") + row(605, "애프리콧 데이 크림 30ml") +
+    row(601, "베스트 크림 듀오 (택1)") + row(569, "로즈 데이 크림 오리지널 50ml") +
+    row(578, "나이트 리듬 앰플") + row(54, "모공 탄력 세럼 50ml") + row(568, "모공 탄력 세럼 75ml");
+  assert.deepEqual(extractOfficialListings(html, "drhauschka", store).map(({ id, volume }) => [id, volume]), [
+    ["lookup:drhauschka:508", "100ml"], ["lookup:drhauschka:605", "30ml"],
+    ["lookup:drhauschka:54", "50ml"], ["lookup:drhauschka:568", "75ml"],
+  ]);
+  const sitemap = "<urlset><url><loc>https://www.drhauschka.kr/product/나이트-리듬-앰플/578/</loc></url></urlset>";
+  assert.deepEqual(extractOfficialListings(sitemap, "drhauschka", store, true), []);
+});
+
+test("KOY keeps individual facial SKUs and omits pads, mist and promotions", async () => {
+  const store = (await loadCatalogStores(stores)).koy;
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(370, "플로우 에센스 폼 클렌저") + row(374, "플로우 리프팅 앰플 토너") +
+    row(352, "솔리드 볼륨 앰플 10ml") + row(578, "솔리드 볼륨 앰플 35ml") +
+    row(474, "플로우 소프트 코튼 필 패드") + row(892, "솔리드 리파인 볼륨 미스트") +
+    row(1311, "솔리드 볼륨 앰플 35ml");
+  assert.deepEqual(extractOfficialListings(html, "koy", store).map(({ id, category }) => [id, category]), [
+    ["lookup:koy:370", "cleanser"], ["lookup:koy:374", "toner"],
+    ["lookup:koy:352", "serum"], ["lookup:koy:578", "serum"],
+  ]);
+});
+
 test("Logically Skin uses the displayed Korean title and packaged size", () => {
   const store = { brand: "로지컬리스킨", domain: "logicallyskin.com", type: "cafe" };
   const card = (name, size, id) => `<div class="inner">
