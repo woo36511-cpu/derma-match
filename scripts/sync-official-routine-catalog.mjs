@@ -1081,53 +1081,67 @@ async function main() {
   const selection = process.argv.find(arg => arg.startsWith("--brands="))?.slice(9).split(",");
   const catalogStores = await loadCatalogStores(stores);
   if (selection?.some(key => !Object.hasOwn(catalogStores, key))) throw new Error("Unknown brand in --brands");
-  const queue = Object.entries(catalogStores).filter(([key]) => !selection || selection.includes(key));
-  await Promise.all(Array.from({ length: 4 }, async () => {
-    for (let item; (item = queue.shift()); ) {
-      const [key, store] = item;
-      let robots = "";
-      if (scheduled) {
-        try { robots = (await exec("curl", ["-fsS", "--max-time", "10", "-A", "DearSinceCatalog/1.0", `https://${store.domain}/robots.txt`], { maxBuffer: 100000 })).stdout; }
-        catch { /* An unavailable permission file cannot enable a scheduled crawl. */ }
-        if (!/^\s*(user-agent|sitemap)\s*:/im.test(robots)) {
-          coverageByBrand[key] = { name: store.brand, listedPathsExhausted: false, reason: "robots_unavailable_or_unrecognized" };
-          console.log(`${store.brand}: robots unavailable or unrecognized; skipped`);
-          continue;
-        }
+  const storesByHost = new Map();
+  for (const [key, store] of Object.entries(catalogStores)) {
+    if (selection && !selection.includes(key)) continue;
+    const host = store.domain.toLowerCase().replace(/^(?:www|m)\./, "");
+    const hostStores = storesByHost.get(host) ?? [];
+    hostStores.push([key, store]);
+    storesByHost.set(host, hostStores);
+  }
+  const queue = [...storesByHost.values()];
+  const workerCount = Math.min(queue.length, scheduled ? 8 : 4);
+  const startedAt = Date.now();
+  const collectBrand = async ([key, store]) => {
+    let robots = "";
+    if (scheduled) {
+      try { robots = (await exec("curl", ["-fsS", "--max-time", "10", "-A", "DearSinceCatalog/1.0", `https://${store.domain}/robots.txt`], { maxBuffer: 100000 })).stdout; }
+      catch { /* An unavailable permission file cannot enable a scheduled crawl. */ }
+      if (!/^\s*(user-agent|sitemap)\s*:/im.test(robots)) {
+        coverageByBrand[key] = { name: store.brand, listedPathsExhausted: false, reason: "robots_unavailable_or_unrecognized" };
+        console.log(`${store.brand}: robots unavailable or unrecognized; skipped`);
+        return;
       }
-      const readPage = async (kind, path) => {
-        const file = resolve(input, `${key}-${kind}`);
-        if (scheduled) await new Promise(resolve => setTimeout(resolve, 5000));
-        if (refresh) {
-          try { await exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000",
-            ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", `https://${store.domain}${path}`]);
-            await writeFile(file, await readFile(file + ".new")); }
-          catch { return null; }
-        }
-        return readFile(file).then(b => decodeBody(b, store)).catch(() => null);
-      };
-      const { products: fresh, coverage } = await collectStoreCatalog(key, store, readPage, robots,
-        product => discontinued.set(product.id, product), lastDiscovery.coverage?.[key]?.deferredPaths);
-      coverageByBrand[key] = { name: store.brand, ...coverage };
-      if (!Object.hasOwn(stores, key) && !prior.brands?.[key]?.officialCatalogUrl && fresh.size < 2) {
-        console.log(`${store.brand}: candidate pending, ${fresh.size} usable skincare listings`);
-        continue;
+    }
+    const readPage = async (kind, path) => {
+      const file = resolve(input, `${key}-${kind}`);
+      if (scheduled) await new Promise(resolve => setTimeout(resolve, 5000));
+      if (refresh) {
+        try { await exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000",
+          ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", `https://${store.domain}${path}`]);
+          await writeFile(file, await readFile(file + ".new")); }
+        catch { return null; }
       }
-      if (coverage.usefulPages) {
-        const byName = new Set();
-        let added = 0;
-        for (const p of fresh.values()) {
-          const name = entryKey(p);
-          if (knownIds.has(p.id) || knownNames.has(name) || byName.has(name)) continue;
-          byName.add(name);
-          products.set(p.id, { ...p, image: p.image ?? products.get(p.id)?.image });
-          added++;
-        }
-        brands[key] = { name: store.brand, checkedAt: date, usefulPages: coverage.usefulPages, fetchedListings: fresh.size };
-        console.log(`${store.brand}: ${fresh.size} product listings, ${added} after current lookup dedupe, ${coverage.checkedPages} checked pages, linked paths ${coverage.listedPathsExhausted ? "exhausted" : "incomplete"}`);
-      } else console.log(`${store.brand}: no usable official list`);
+      return readFile(file).then(b => decodeBody(b, store)).catch(() => null);
+    };
+    const { products: fresh, coverage } = await collectStoreCatalog(key, store, readPage, robots,
+      product => discontinued.set(product.id, product), lastDiscovery.coverage?.[key]?.deferredPaths);
+    coverageByBrand[key] = { name: store.brand, ...coverage };
+    if (!Object.hasOwn(stores, key) && !prior.brands?.[key]?.officialCatalogUrl && fresh.size < 2) {
+      console.log(`${store.brand}: candidate pending, ${fresh.size} usable skincare listings`);
+      return;
+    }
+    if (coverage.usefulPages) {
+      const byName = new Set();
+      let added = 0;
+      for (const p of fresh.values()) {
+        const name = entryKey(p);
+        if (knownIds.has(p.id) || knownNames.has(name) || byName.has(name)) continue;
+        byName.add(name);
+        products.set(p.id, { ...p, image: p.image ?? products.get(p.id)?.image });
+        added++;
+      }
+      brands[key] = { name: store.brand, checkedAt: date, usefulPages: coverage.usefulPages, fetchedListings: fresh.size };
+      console.log(`${store.brand}: ${fresh.size} product listings, ${added} after current lookup dedupe, ${coverage.checkedPages} checked pages, linked paths ${coverage.listedPathsExhausted ? "exhausted" : "incomplete"}`);
+    } else console.log(`${store.brand}: no usable official list`);
+  };
+  // Brands sharing a storefront run sequentially to preserve its request pacing.
+  await Promise.all(Array.from({ length: workerCount }, async () => {
+    for (let hostStores; (hostStores = queue.shift()); ) {
+      for (const brand of hostStores) await collectBrand(brand);
     }
   }));
+  console.log(`Official crawl: ${storesByHost.size} storefront hosts, ${workerCount} workers, ${Math.round((Date.now() - startedAt) / 1000)}s.`);
   for (const id of discontinued.keys()) products.delete(id);
   const canonical = new Map();
   for (const p of products.values()) {
