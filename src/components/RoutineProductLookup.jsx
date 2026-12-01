@@ -7,6 +7,7 @@ import { CurrentRoutineReview, useCurrentRoutine } from "./CurrentRoutineReview"
 import { CURRENT_ROUTINE_LIMIT, getReviewedRoutineProduct, makeCurrentRoutineEntry, makeManualRoutineEntry } from "../utils/currentRoutineReview";
 import { DetailDisclosure } from "./DetailDisclosure";
 import { routineLookupCategories, routineLookupCount, searchRoutineProducts } from "../utils/routineLookup";
+import { getVerifiedProductPurchaseLink } from "../utils/productPurchaseLink";
 import { ProductReviewHistory, ProductReviewRequest } from "./ProductReviewRequest";
 
 export function RoutineProductLookup({ ownerKey = "guest", profile, savedAt, safetyBlocked = false, onStartSurvey, loading = false, currentRoutine, personalProductFeedback, categoryChoices }) {
@@ -92,6 +93,7 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
       {matches.map(product => {
         const added = routine.entries.some(entry => entry.id === product.id);
         const reviewed = getReviewedRoutineProduct(product);
+        const purchase = getVerifiedProductPurchaseLink(product);
         const actionName = product.listingOnly && product.volume ? `${product.name} ${product.volume}` : product.name;
         return <li key={product.id} className="flex items-start gap-3 rounded-2xl border border-slate-200 p-3">
         <ProductPhoto product={product} alt="" width={64} height={64} className="h-16 w-16 shrink-0 rounded-xl bg-slate-50 object-contain" />
@@ -107,9 +109,11 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
               {added ? "내 루틴에 담음" : "내 루틴에 담기"}
             </button>
             <CopyProductName name={product.name} />
-            {product.officialUrl && <a href={product.officialUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">공식 제품 정보</a>}
-            {product.listingUrl && <a href={product.listingUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">판매처 제품 정보</a>}
+            {purchase && <a href={purchase.url} data-usage-feature="feature_product_purchase" target="_blank" rel={purchase.affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"} className="text-xs font-semibold text-emerald-800 underline underline-offset-2">{purchase.label}</a>}
+            {product.officialUrl && product.officialUrl !== purchase?.url && <a href={product.officialUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">공식 제품 정보</a>}
+            {product.listingUrl && product.listingUrl !== purchase?.url && <a href={product.listingUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">판매처 제품 정보</a>}
           </div>
+          {purchase?.affiliate && <p className="mt-1 text-xs text-slate-600">쿠팡 파트너스 링크로 구매 시 일정액의 수수료를 제공받을 수 있어요.</p>}
           {signedIn && !reviewed && <DetailDisclosure title="이 제품 검수 요청" className="mt-2">
             <ProductReviewRequest product={product} source={product.officialUrl ?? product.listingUrl ?? ""} />
           </DetailDisclosure>}

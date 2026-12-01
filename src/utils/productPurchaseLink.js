@@ -1,4 +1,5 @@
 import coupangLinks from "../data/productCoupangLinks.json";
+import verifiedPurchaseLinks from "../data/verifiedProductPurchaseLinks.json";
 
 export function isWebUrl(value) {
   try {
@@ -17,12 +18,25 @@ export function isCoupangAffiliateUrl(value) {
 const isCoupang = value => isWebUrl(value) &&
   ["www.coupang.com", "coupang.com"].includes(new URL(value).hostname);
 
-export function getProductPurchaseLink(product) {
-  if (!product) return { url: "", label: "링크 준비중", affiliate: false };
-  const productLink = coupangLinks[product.id];
+export function getVerifiedProductPurchaseLink(product) {
+  const productLink = coupangLinks[product?.id];
   if (isCoupangAffiliateUrl(productLink)) {
     return { url: productLink, label: "쿠팡에서 보기", affiliate: true };
   }
+  const verified = verifiedPurchaseLinks[product?.id];
+  if (!isWebUrl(verified?.url) || isCoupangAffiliateUrl(verified.url)) return null;
+  if (isCoupang(verified.url)) {
+    return /^\/vp\/products\/\d+\/?$/.test(new URL(verified.url).pathname)
+      ? { url: verified.url, label: "쿠팡에서 보기", affiliate: false } : null;
+  }
+  return { url: verified.url, label: verified.seller === "official" ? "공식몰에서 구매" : "판매처에서 구매", affiliate: false };
+}
+
+export function getProductPurchaseLink(product) {
+  if (!product) return { url: "", label: "링크 준비중", affiliate: false };
+  const verified = getVerifiedProductPurchaseLink(product);
+  if (verified) return verified;
+  const productLink = coupangLinks[product.id];
   const listing = product.marketplaceListing;
   const exactListing = listing?.provider === "coupang" && listing.productName === product.name &&
     listing.volume === product.volume && listing.verification === "search_index_identity_match";
