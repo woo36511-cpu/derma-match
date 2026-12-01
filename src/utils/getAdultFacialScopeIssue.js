@@ -12,6 +12,8 @@ module.exports = function getAdultFacialScopeIssue(product) {
   const scope = product?.usageArea;
   // The official detail for this listing identifies it as a North America-only SKU.
   if (product?.id === "lookup:medipeel:3218" || /북미\s*전용/u.test(name)) return "국내 유통 범위 밖 제품";
+  // Mixsoon 615 is a dispenser for a separate essence bottle.
+  if (product?.id === "lookup:mixsoon:615") return "미용소품";
   // IOPE product 65 is explicitly for the neck and décolleté in the Korean directions.
   if (product?.id === "lookup:iope:65" || otherArea.test(name)) return "얼굴 이외 부위용 제품";
   if (scope === "body_only" || bodyOnly.test(name) ||

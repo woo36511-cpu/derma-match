@@ -9,12 +9,14 @@ import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
-test("IOPE neck and décolleté cream stays resolvable by ID but is excluded from facial search", () => {
-  const id = "lookup:iope:65";
+test.each([
+  ["lookup:iope:65", "40ml"],
+  ["lookup:mixsoon:615", undefined],
+])("out-of-scope %s remains resolvable by ID and is excluded from facial search", (id, volume) => {
   const saved = getRoutineLookupProduct(id);
-  expect(saved).toMatchObject({ id, volume: "40ml" });
-  const result = searchRoutineProducts(saved.name);
-  expect(result.matches.map(product => product.id)).not.toContain(id);
+  expect(saved).toMatchObject({ id });
+  expect(saved.volume).toBe(volume);
+  expect(searchRoutineProducts(saved.name).matches.map(product => product.id)).not.toContain(id);
   expect(getProductEvidenceStatus(saved).eligible).toBe(false);
 });
 

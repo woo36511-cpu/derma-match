@@ -5566,6 +5566,32 @@
           "limit": "국내 단품의 농도와 제형 일치가 확인되지 않아 색소·보습·민감 피부 효과를 제품에 귀속할 수 없다."
         }
       ]
+    },
+    {
+      "id": "lookup:mixsoon:615",
+      "name": "믹순 에센스 미스트 펌프",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "615",
+        "volume": null,
+        "formulaSha256": null,
+        "label": "믹순 미용소품 615. 에센스 100mL 용기 호환용 분사 펌프.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://mixsoon.co.kr/product/%EB%AF%B9%EC%88%9C-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%ED%8E%8C%ED%94%84/615/",
+          "checkedAt": "2026-12-02",
+          "status": "official_dispenser_accessory_pump_only"
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=82",
+          "checkedAt": "2026-12-02",
+          "status": "official_beauty_accessories_category"
+        }
+      ],
+      "reason": "공식 상세의 100mL는 호환 에센스 용기 규격이다. SKU 615는 내용물 없는 미용소품으로 얼굴용 검색에서 제외한다. 기존 lookup ID와 저장 기록 해석을 위해 수집으로 덮어쓰는 파일에서 기존 조회 원본으로 이동했다. 화장품 단종으로 분류하지 않았다."
     }
   ]
 }
