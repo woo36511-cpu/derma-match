@@ -99,8 +99,10 @@ test("a previously saved search-only PDRN serum keeps its reaction and blocks du
 test("serum preferences respect moisture fit, irritation, active overlap and vitamin C experience", () => {
   const fit = { ...context, profile: { ...profile, hydrationLevel: 6 } };
   const support = { ...choices, goal: "support", serumFocus: "pdrn" };
-  expect(buildCosmeticAddOnPlan(support, fit).product?.id).toBe(76);
-  expect(buildCosmeticAddOnPlan(support, { ...fit, knownSerumFamilies: ["niacinamide"] }).product?.id).not.toBe(76);
+  const supportPlan = buildCosmeticAddOnPlan(support, fit);
+  expect(supportPlan.product?.id).toBe(2);
+  expect(supportPlan.detail).toContain("같은 목적의 다른 후보");
+  expect(buildCosmeticAddOnPlan(support, { ...fit, knownSerumFamilies: ["niacinamide"] }).product?.id).toBe(2);
   expect(buildCosmeticAddOnPlan({ ...support, serumFocus: "panthenol" }, fit).product?.id).toBe(2);
   const lines = { ...choices, goal: "lines", serumFocus: "peptide" };
   expect(buildCosmeticAddOnPlan(lines, fit).product?.id).toBe(81);
