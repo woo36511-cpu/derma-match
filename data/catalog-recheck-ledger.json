@@ -159,26 +159,35 @@
       "checkedAt": "2026-12-01",
       "result": "unsupported_catalog",
       "reason": "데쌍브르 공식 유스킨몰 홈의 단품 크림(2782243, 30ml)과 세럼(2782478, 50ml), 공개 robots.txt와 상품·카테고리를 포함한 사이트맵을 확인했다. 여러 브랜드가 있는 메이크샵 /shop/shopbrand.html 경로는 현행 후보 디렉터리가 지원하지 않는다. 후보 파일을 변경하지 않았다."
+    },
+    {
+      "brand": "벨레다",
+      "url": "https://www.weleda.kr/",
+      "robots": "https://www.weleda.kr/robots.txt",
+      "sitemap": "https://www.weleda.kr/sitemap_index.xml",
+      "checkedAt": "2026-12-01",
+      "result": "unsupported_catalog",
+      "reason": "국내 공식 카테고리·상품 사이트맵에서 47개 분류와 56개 상세 경로를 확인했다. 얼굴용 세럼 g006224·데이크림 g009088·클렌징 젤 g4001638589611 등 식별 경로가 있다. /category/계층/이름-숫자 및 /product/이름-g상품번호 형식은 현행 승인 디렉터리의 지원 경로가 아니므로 후보 등록을 보류했다."
     }
   ],
   "nextTargets": [
     {
-      "id": 30,
-      "name": "메이크프렘 세이프 미 릴리프 모이스처 클렌징 오일",
-      "volume": "210ml",
-      "version": "국내 SKU 1000000283 · 기록된 전성분 f68eea3feb11b3a85456088d26c854034b3033bfa95536b65b7e19da8e765bdd",
+      "id": 49,
+      "name": "코스알엑스 AHA/BHA 클래리파잉 트리트먼트 토너",
+      "volume": "150ml",
+      "version": "국내 SKU 191 · 기록된 전성분 43cdc869f4cfc1fb5d06d47f766853170787150ad1f1d024a6be18a1775e8b77",
       "evidencePath": "src/data/products.js",
-      "reason": "국내 210ml 현행 처방과 헹군 뒤 세정·당김·잔여감의 근거를 확인한다.",
-      "sourceUrl": "https://www.makeprem.com/goods/goods_view.php?goodsNo=1000000283"
+      "reason": "국내 각질 관리 노출과 공개 농도, 보습 적합도·병용 주의 근거를 확인한다.",
+      "sourceUrl": "https://www.cosrx.co.kr/shop/shopdetail.html?branduid=191"
     },
     {
-      "id": "lookup:etude:31593",
-      "name": "에뛰드 순정 디렉터 수분 선크림 SPF50+ PA++++",
-      "volume": "50ml",
-      "version": "국내 SKU 31593 · 기록된 전성분 87d729ee9f16c75f72e53d3b08c64b1b94598e9b001cb3223253f58e6d1f8e1f",
-      "evidencePath": "src/data/catalogRecommendationApprovals.json",
-      "reason": "국내 50ml 처방·표시 SPF/PA와 실제 수분감 근거를 확인한다.",
-      "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/"
+      "id": 45,
+      "name": "에스트라 아토베리어365 하이드로 에센스",
+      "volume": "200ml",
+      "version": "국내 SKU 1071 · 기록된 전성분 1b741adc1d0bf605a40a673e6eac8713e1e38b91877eb1b1e9380fb101da60f6",
+      "evidencePath": "src/data/products.js",
+      "reason": "200ml 국내 최신 전성분과 보습·당김 완화, 제형의 근거를 대조한다.",
+      "sourceUrl": "https://www.aestura.com/web/product/view.do?prdSeq=1071"
     }
   ],
   "records": [
@@ -1484,6 +1493,181 @@
         "limit": "30ml 제품 정보만 확인했다. 국내 동일 버전의 원문·협찬·중복·이용 권한을 식별할 표본을 채택하지 않았다."
       },
       "reason": "국내 공식 SKU 70을 최초 요청과 재시도에서 확인하지 못했다. 글로벌 공식 전성분은 기존 국내 리스트와 순서가 일치하나 최신 국내 판매 배치를 검증하지 못했다. 검색·추천을 일시 접속 장애로 내리지 않고 상태를 접근불가로 기록한다."
+    },
+    {
+      "id": 30,
+      "lookupIds": [],
+      "name": "메이크프렘 세이프 미 릴리프 모이스처 클렌징 오일",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "1000000283",
+        "volume": "210ml",
+        "formulaSha256": "f68eea3feb11b3a85456088d26c854034b3033bfa95536b65b7e19da8e765bdd",
+        "label": "국내 더원코스메틱 / 매그니프 · 210ml 공식 전성분 14종",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.makeprem.com/goods/goods_view.php?goodsNo=1000000283",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_210ml_single_unit_order_available"
+        },
+        {
+          "url": "https://magnif.godohosting.com/detail_page/safeme/re/safeme_rm_cleansingoil210_05.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_210ml_full_formula_and_rinse_off_instructions"
+        },
+        {
+          "url": "https://magnif.godohosting.com/detail_page/safeme/re/safeme_rm_cleansingoil210_02.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "brand_single_use_blackhead_area_study_summary"
+        },
+        {
+          "url": "https://magnif.godohosting.com/detail_page/safeme/re/safeme_rm_cleansingoil210_03.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "brand_irritation_and_texture_summary"
+        }
+      ],
+      "moistureFit": {
+        "target": "선크림·메이크업을 1차로 지우는 용도에서 비교할 오일. 유분형·당김별 세안 후 수분감 단계 미확인.",
+        "textureAndFinish": "공식 오일 제형은 물에 유화해 헹군다. 공식 설명의 산뜻한 마무리와 별개로 동일 버전의 객관 잔여감은 미확인.",
+        "perceivedHydration": "공식 만족도 설문은 세정 사진 결과와 분리했다. 피부 유형별 체감 및 독립적 동일 버전 후기 표본은 미확인.",
+        "objectiveHydration": "공식 2019년 단회 시험의 블랙헤드 면적은 각질층 수분이나 경피수분손실 측정값이 아니다. 헹군 뒤 보습과 유지시간 미확인."
+      },
+      "actives": {
+        "verified": [
+          "해바라기씨오일",
+          "살구씨오일",
+          "피마자씨오일",
+          "호호바씨오일",
+          "솔베스-30테트라올리에이트",
+          "유향나무오일"
+        ],
+        "purpose": "유화·헹굼을 전제로 한 얼굴 1차 세정. 오일과 유화제의 존재만으로 피지 생성 감소·보습·민감 피부 적합을 판단하지 않았다.",
+        "concentration": "제품의 개별 오일·유화제 농도 미공개. 원료군의 공식 총량 표현은 개별 성분 농도로 쓰지 않았다.",
+        "application": "마른 얼굴에 가볍게 마사지하고 미온수로 유화해 헹군다. 정확한 접촉 시간은 공식 고시에 미표기."
+      },
+      "studies": [
+        {
+          "url": "https://magnif.godohosting.com/detail_page/safeme/re/safeme_rm_cleansingoil210_02.jpg",
+          "scope": "대한피부과학연구소 성인 20명, 2019-09-30~11-04. 제품 1회 사용 전후 블랙헤드 면적을 비교했다.",
+          "limit": "별도 대조 제품·시험 배치 전성분 및 개별 농도, 수분량·당김 지표 미확인. 장기 피지 생성이나 반복 사용 결과로 쓰지 않았다."
+        },
+        {
+          "url": "https://magnif.godohosting.com/detail_page/safeme/re/safeme_rm_cleansingoil210_03.jpg",
+          "scope": "공식 상세의 성인 33명 자극시험 요약.",
+          "limit": "시험 배치 및 현행 사용 조건과의 동일성, 반복 사용에서의 내약도 미확인."
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.12995",
+          "scope": "참가자 20명에서 물·거품 세안제·클렌징 오일의 일반·내수성 선크림 제거를 얼굴 영상과 자기보고로 비교했다. 도포 전·후 이미지를 기준으로 했다.",
+          "limit": "해당 연구 제품의 제형·농도·노출 조건과 국내 메이크프렘 210ml 처방의 일치 근거가 없다. 내수성 선크림 세정 방식의 참고 자료로만 썼다."
+        }
+      ],
+      "caution": "국내 고시의 유향나무오일을 확인했다. 과거 향·오일에 반응한 경우 성분을 점검하고 붉어지거나 가려우면 중단한다. 기존 민감 기본 후보 제외를 적용한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "메이크프렘 공식 상세",
+          "글로우픽 메이크프렘 클렌징 브랜드 목록"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "210ml 집계 표시와 제품 식별 정보만 확인했다. 동일 국내 처방, 후기 활용 허용, 중복·광고·증정 건을 검증한 개별 표본은 없다. 공식 편집 후기와 만족도 숫자는 제외했다."
+      },
+      "reason": "공식 국내 단품 판매와 전성분 일치를 확인했다. 수분감 단계와 현행 처방의 세안 후 적합도 근거가 부족해 추천을 보류하고 검색·담기 및 기존 숫자 ID는 유지한다."
+    },
+    {
+      "id": 141,
+      "lookupIds": [
+        "lookup:etude:31593"
+      ],
+      "name": "에뛰드 순정 디렉터 수분 선크림 SPF50+ PA++++",
+      "checkedAt": "2026-12-01",
+      "result": "passed",
+      "version": {
+        "sku": "31593",
+        "volume": "50ml",
+        "formulaSha256": "87d729ee9f16c75f72e53d3b08c64b1b94598e9b001cb3223253f58e6d1f8e1f",
+        "label": "2025 리뉴얼 국내 50ml · 한국콜마 / 에뛰드 · 공식 전성분 47종 · SPF50+ PA++++",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_current_50ml_formula_and_spf_pa"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219046",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_50ml_new_version_order_listing_same_size_multipack"
+        },
+        {
+          "url": "https://191981945491ece1.kinxzone.com/webcatalogue/2025/02/sun/images/moist_img2.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "brand_human_spf_and_uva_pf_summary"
+        },
+        {
+          "url": "https://191981945491ece1.kinxzone.com/webcatalogue/2025/02/sun/images/moist_img3.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "brand_20_adult_uv_induced_water_loss_and_redness_summary"
+        }
+      ],
+      "moistureFit": {
+        "target": "가벼운 제형의 일상 자외선 차단을 찾는 피부가 비교할 얼굴용 선크림. 검증된 피부 유형별 수분감 단계는 미확인.",
+        "textureAndFinish": "공식 상세 기준 가볍고 촉촉한 세럼형. 실사용 끈적임·밀림·눈시림은 동일 버전에서 미확인.",
+        "perceivedHydration": "2025 리뉴얼과 일치한 허용 후기 집계 부재. 체감 수분감 단계와 마무리감 가산을 적용하지 않았다.",
+        "objectiveHydration": "성인 20명 2주 사용 후 자외선 유발 일시적 수분손실·붉은기 평가가 있다. 일상 보습량·지속시간, 비교군과 해당 원료별 효과는 미확인."
+      },
+      "actives": {
+        "verified": [
+          "에칠헥실트리아존",
+          "드로메트리졸트리실록산",
+          "테레프탈릴리덴디캠퍼설포닉애씨드",
+          "디에칠아미노하이드록시벤조일헥실벤조에이트",
+          "비스-에칠헥실옥시페놀메톡시페닐트리아진",
+          "글리세린",
+          "소듐하이알루로네이트",
+          "구아이아줄렌"
+        ],
+        "purpose": "국내 공식 표시와 시험 요약에 따른 UVA·UVB 차단. 글리세린·히알루론산·구아이아줄렌 함유로 보습 기간이나 진정 효과를 따로 부여하지 않았다.",
+        "concentration": "국내 고시에서 개별 자외선 차단 성분과 보습 성분 농도 미공개.",
+        "application": "아침 기초 관리 마지막 단계에서 자외선에 노출되는 피부에 고루 펴 바르고 두는 선크림."
+      },
+      "studies": [
+        {
+          "url": "https://191981945491ece1.kinxzone.com/webcatalogue/2025/02/sun/images/moist_img2.jpg",
+          "scope": "글로벌의학연구센터, SPF 2024-10-21~11-06, UVA-PF 2024-10-23~11-01의 인체 측정 요약. 국내 공식 SPF50+ PA++++ 표시와 일치한다.",
+          "limit": "공개 이미지에 대상 인원, 대조군, 배치 전체 처방 및 개별 농도가 없다. 공식 표시 범위에서 차단 근거로만 사용했다."
+        },
+        {
+          "url": "https://191981945491ece1.kinxzone.com/webcatalogue/2025/02/sun/images/moist_img3.jpg",
+          "scope": "글로벌의학연구센터 2024-12-09~26 성인 남녀 20명. 자외선 조사 후와 제품 사용 2주 후의 일시적 수분손실·붉은기 지표 비교.",
+          "limit": "별도 대조군과 자세한 측정 방법·일반 피부의 절대 수분량 및 지속시간은 미확인. 체감 보습이나 민감 피부 적합도에 적용하지 않았다."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29291958/",
+          "scope": "다른 자외선 차단제의 SPF100+와 SPF50+를 실제 햇빛 노출에서 무작위 이중맹검 얼굴 좌우 비교하고 홍반을 평가했다.",
+          "limit": "다른 완제품이므로 에뛰드의 SPF·PA, 수분감이나 피부 적합도의 독립 검증으로 쓰지 않았다."
+        }
+      ],
+      "caution": "자외선 차단제 반응 이력과 현재 공식 전성분을 확인한다. 눈 주위 불편, 붉어짐·가려움이 생기면 사용을 중단하도록 안내한다. 민감 피부 플래그는 계속 해제 상태다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "에뛰드 국내 공식 상세",
+          "올리브영 A000000219046",
+          "글로우픽 제품 179109"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "상품과 버전의 표기 및 집계 존재만 확인했다. 50ml 리뉴얼 전후, 기획품과 제공·광고 후기, 플랫폼 간 중복을 판별해 사용할 수 있는 개별 표본은 없었다."
+      },
+      "reason": "이전 승인 당시의 47종이 현재 국내 공식 50ml 고시와 동일하고 국내 판매와 표시 차단력이 확인되었다. 기존 검색·추천 ID를 유지하고 자외선 차단만 재검수 통과로 기록했다."
     }
   ]
 }

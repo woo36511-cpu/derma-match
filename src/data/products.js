@@ -5265,7 +5265,6 @@ export const products = [
     "name": "메이크프렘 세이프 미 릴리프 모이스처 클렌징 오일",
     "brand": "메이크프렘",
     "category": "cleansing_oil",
-    "hydrationLevel": 5,
     "texture": "oil",
     "concerns": [],
     "ingredients": [
@@ -5273,16 +5272,12 @@ export const products = [
       "살구씨오일",
       "호호바씨오일"
     ],
-    "skinTypes": [
-      "건성",
-      "중성",
-      "수부지"
-    ],
+    "skinTypes": [],
     "description": "식물성 오일을 포함한 210ml 클렌징 오일. 유향나무오일을 포함합니다.",
     "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/476b/b9d85a96a7855034ccb4440f5da51b433910061bbe5f74092fd4bc444417.jpg",
     "link": "https://www.makeprem.com/goods/goods_view.php?goodsNo=1000000283",
     "sensitivitySafe": false,
-    "beginnerFriendly": true,
+    "beginnerFriendly": false,
     "seasons": [
       "spring",
       "summer",
@@ -5311,7 +5306,7 @@ export const products = [
       "howToUse": [
         "손을 먼저 깨끗하게 씻습니다.",
         "마른 손과 마른 얼굴 상태에서 클렌징 오일을 바릅니다.",
-        "선크림과 메이크업이 녹도록 30초 정도 부드럽게 마사지합니다.",
+        "선크림과 메이크업을 지울 때 부드럽게 마사지합니다.",
         "손에 물을 조금 묻혀 얼굴에 다시 문질러 하얗게 유화시킵니다.",
         "미온수로 충분히 씻어냅니다.",
         "필요하면 약산성 클렌저로 2차 세안을 합니다."
@@ -5331,7 +5326,7 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -5342,7 +5337,7 @@ export const products = [
           "url": "https://magnif.godohosting.com/detail_page/safeme/re/safeme_rm_cleansingoil210_05.jpg"
         }
       ],
-      "note": "공식 210ml 처방 14개로 용량을 정정했습니다. 호호바씨오일은 실제 포함됩니다. 유향나무오일을 포함하므로 민감 기본 후보에서는 보수적으로 제외합니다."
+      "note": "국내 단품 210ml 공식 상세, 더원코스메틱·매그니프 표기와 전성분 14종을 재확인했다. 200ml 과거 기록과 구분한다."
     },
     "fullIngredients": [
       "해바라기씨오일",
@@ -5383,18 +5378,11 @@ export const products = [
         "sourceType": "official_full_ingredient_list"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 2,
-      "lightweightFit": 3,
-      "soothingSupport": 1,
-      "congestionSupport": 1,
-      "barrierSupport": 0
-    },
     "clinicalEvidence": {
       "sourceType": "not_verified",
       "humanStudyAvailable": null,
       "studies": [],
-      "note": "완제품 인체적용시험 상세를 확보하지 못했습니다. 원료 설명·저자극 표기·사용감 후기에서 효능 수치를 추정하지 않습니다."
+      "note": "공식 상세의 성인 20명 단회 사용 시험은 블랙헤드 면적을 평가했다. 국내 현행 210ml 시험 배치, 객관 보습, 세안 후 당김·잔여감 및 장기 효과는 미확인이다."
     },
     "catalogIdentity": {
       "previousName": "메이크프렘 세이프 미 릴리프 모이스처 클렌징 오일",
@@ -5404,23 +5392,20 @@ export const products = [
       "note": "공식 210ml 처방 14개로 용량을 정정했습니다. 호호바씨오일은 실제 포함됩니다. 유향나무오일을 포함하므로 민감 기본 후보에서는 보수적으로 제외합니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
-        "brand_reported_human_evidence",
-        "internal_care_profile",
+        "human_evidence_applicability",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "물로 유화하고 헹구는 1차 세정 오일이다. 현재 210ml의 세안 후 수분감과 피부별 잔여감 근거가 부족하여 기존 수분감 숫자와 자동 추천을 보류한다.",
       "remainingGaps": [
-        "purchase_link",
-        "price",
-        "human_study_details"
+        "same_formula_postwash_hydration_and_tolerability",
+        "same_version_review_sample"
       ]
     },
     "isAvailable": true

@@ -9,6 +9,25 @@ import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
+test("the Make Prem 210 mL cleanser remains searchable without a hydration fit score or recommendation", () => {
+  const product = products.find(row => row.id === 30);
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(searchRoutineProducts(`${product.name} 210ml`).matches.map(row => [row.id, row.volume])).toEqual([[30, "210ml"]]);
+  expect(getRankedProductCandidates("cleansing_oil", 5, { mainConcern: "oiliness" }).map(row => row.id)).not.toContain(30);
+});
+
+test("the existing Etude 50 mL sunscreen retains its verified protection without unverified care scores", () => {
+  const product = products.find(row => row.id === 141);
+  expect(product.sunProtection).toEqual({ spf: "50+", pa: "++++" });
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(product.careProfile.hydrationSupport).toBe(0);
+  expect(product.careProfile.soothingSupport).toBe(0);
+  expect(getRoutineLookupProduct("lookup:etude:31593")).toMatchObject({ id: 141, volume: "50ml", formulaVerified: true });
+  expect(getRankedProductCandidates("sunscreen", 5).map(row => row.id)).toContain(141);
+  expect(getRankedProductCandidates("sunscreen", 5, { isSensitive: true }).map(row => row.id)).not.toContain(141);
+});
+
 test("the domestic Physiogel cream remains a dry-skin moisturizer without a sensitive-skin recommendation", () => {
   const cream = products.find(product => product.id === 3);
   expect(getProductEvidenceStatus(cream)).toMatchObject({ formulaVerified: true, eligible: true });
