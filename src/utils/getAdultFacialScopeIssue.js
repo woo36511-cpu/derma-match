@@ -14,6 +14,8 @@ module.exports = function getAdultFacialScopeIssue(product) {
   if (product?.id === "lookup:medipeel:3218" || /북미\s*전용/u.test(name)) return "국내 유통 범위 밖 제품";
   // Mixsoon 615 is a dispenser for a separate essence bottle.
   if (product?.id === "lookup:mixsoon:615") return "미용소품";
+  // Innisfree SKU 103679 is a powder applied with a puff.
+  if (product?.id === "lookup:innisfree:103679") return "선크림 범위 밖 파우더";
   // IOPE product 65 is explicitly for the neck and décolleté in the Korean directions.
   if (product?.id === "lookup:iope:65" || otherArea.test(name)) return "얼굴 이외 부위용 제품";
   if (scope === "body_only" || bodyOnly.test(name) ||

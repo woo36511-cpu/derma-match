@@ -12,6 +12,7 @@ import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup"
 test.each([
   ["lookup:iope:65", "40ml"],
   ["lookup:mixsoon:615", undefined],
+  ["lookup:innisfree:103679", "4g"],
 ])("out-of-scope %s remains resolvable by ID and is excluded from facial search", (id, volume) => {
   const saved = getRoutineLookupProduct(id);
   expect(saved).toMatchObject({ id });
