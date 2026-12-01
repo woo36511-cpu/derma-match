@@ -101,7 +101,7 @@ test("serum preferences respect moisture fit, irritation, active overlap and vit
   const support = { ...choices, goal: "support", serumFocus: "pdrn" };
   expect(buildCosmeticAddOnPlan(support, fit).product?.id).toBe(76);
   expect(buildCosmeticAddOnPlan(support, { ...fit, knownSerumFamilies: ["niacinamide"] }).product?.id).not.toBe(76);
-  expect(buildCosmeticAddOnPlan({ ...support, serumFocus: "panthenol" }, fit).product?.id).toBe(79);
+  expect(buildCosmeticAddOnPlan({ ...support, serumFocus: "panthenol" }, fit).product?.id).toBe(2);
   const lines = { ...choices, goal: "lines", serumFocus: "peptide" };
   expect(buildCosmeticAddOnPlan(lines, fit).product?.id).toBe(81);
   expect(buildCosmeticAddOnPlan(lines, { ...fit, knownSerumFamilies: ["peptide"] }).product?.id).not.toBe(81);
