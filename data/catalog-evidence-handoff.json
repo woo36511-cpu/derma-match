@@ -1468,8 +1468,8 @@
       "domesticSku": "1189",
       "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
       "volume": "50ml",
-      "formulaVersion": null,
-      "checkedAt": "2026-12-01T16:36:57.012Z",
+      "formulaVersion": "b7144b3c04d1ac68b664e2a34408f8c3075325714dc1fcdee8cacbef74e33259",
+      "checkedAt": "2026-12-01T19:32:10Z",
       "status": "insufficient",
       "sources": [
         {
@@ -1503,14 +1503,30 @@
         {
           "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
           "kind": "public_registry_search_surface"
+        },
+        {
+          "url": "https://dewytree.com/product/detail.html?cate_no=64&display_group=1&product_no=1189",
+          "kind": "official_domestic_labeled_formula_and_application"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/a13d11c2212cff009e7430a7681bcb9fba10a458/data/catalog-recheck-ledger.json",
+          "kind": "latest_main_review_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "latest_official_catalog_review_artifacts"
         }
       ],
       "findings": {
         "catalogComparison": {
-          "officialWorkflowId": 46673994872,
+          "officialWorkflowId": 46720453866,
           "queueVolume": "50ml",
           "automatedFormulaStatus": "full_formula_or_identity_unconfirmed",
-          "mainSha": "c309ca51afdfcdf6bd103685a3ca215822e7e7f3"
+          "mainSha": "a13d11c2212cff009e7430a7681bcb9fba10a458",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-01T19:32:10Z",
+          "openProductReview": "열린 제품 검수 PR에서 세 대상의 후속 인체시험 변경은 발견되지 않았다.",
+          "recommendationApproval": "최신 승인 목록에서 세 lookup ID의 승인 연결이 확인되지 않았다."
         },
         "reusedEvidence": {
           "productIdentity": "판매 상태 인계의 국내 공식 1189, 50mL, 제조 (주)노디너리, 책임판매 듀이트리 일치",
@@ -1526,7 +1542,18 @@
           "testVersionMatch": "국내 상세가 연결한 제조사 시험 요약의 완제품명은 SKU 1189와 일치한다. 시험 배치·혼합 전 각 제형의 농도·현행 국내 포장 버전 연결 미확인.",
           "artworkAssetId": "MRC014",
           "artworkSha256": "32deed10558307a40332ea71fb0707a9327fadb68e8e173892b8a2a360df8f44",
-          "labelActives": "공식 명세는 나이아신아마이드 50,000ppm(5%)과 아데노신, 글리세린, 시어버터, 세라마이드엔피 함유 및 미백·주름개선 기능성 표시를 확인한다. 실사용 혼합비별 농도는 미공개다."
+          "labelActives": "공식 명세는 나이아신아마이드 50,000ppm(5%)과 아데노신, 글리세린, 시어버터, 세라마이드엔피 함유 및 미백·주름개선 기능성 표시를 확인한다. 실사용 혼합비별 농도는 미공개다.",
+          "versionEvidence": {
+            "previousTrialRecordCheckedAt": "2026-12-01T16:36:57.012Z",
+            "previousFormulaVersion": null,
+            "ledgerCheckedAt": "2026-12-02",
+            "verificationCheckedAt": "2026-12-01T19:32:10Z",
+            "sourceUrls": [
+              "https://github.com/woo36511-cpu/derma-match/blob/a13d11c2212cff009e7430a7681bcb9fba10a458/data/catalog-recheck-ledger.json",
+              "https://dewytree.com/product/detail.html?cate_no=64&display_group=1&product_no=1189"
+            ],
+            "matchScope": "국내 공식 SKU 1189, 50mL, 제조 노디너리, 책임판매 듀이트리 및 표시 전성분 46개. 아트워크 파일 해시와 표시 전성분 해시는 별개다. 시험용 시료의 로트 및 권장 사용 배합비별 동일성은 미확인."
+          }
         },
         "finishedProductTrials": [
           {
@@ -1612,7 +1639,7 @@
           }
         }
       },
-      "limitations": "공식몰에 실린 완제품 요약과 인증서. 장기 보습·TEWL, 색소 외관 변화, 혼합비별 결과, 민감 피부 장기 내약성, 시험 배치 대응, 원보고서와 번호는 미확인이다. 광채와 압박 복원력은 별도 평가지표다."
+      "limitations": "공식몰에 실린 완제품 요약과 인증서. 장기 보습·TEWL, 색소 외관 변화, 혼합비별 결과, 민감 피부 장기 내약성, 시험 배치 대응, 원보고서와 번호는 미확인이다. 광채와 압박 복원력은 별도 평가지표다. 최신 국내 표시 전성분 해시가 기존 SKU와 일치하지만, 공식 요약의 단회 1:1 시험을 일상 배합비와 연결할 근거가 새로 확인되지 않았다."
     },
     {
       "lookupId": "lookup:drg:4422",
@@ -2481,8 +2508,8 @@
       "domesticSku": "9639",
       "name": "닥터지 레드 블레미쉬 수딩 업 선",
       "volume": "50ml",
-      "formulaVersion": null,
-      "checkedAt": "2026-12-01T18:36:44Z",
+      "formulaVersion": "771cb58ab74b9e9723df16f68f7b9dc5cd526bbc1e7339b429e212a2fe041cd2",
+      "checkedAt": "2026-12-01T19:32:10Z",
       "status": "insufficient",
       "sources": [
         {
@@ -2520,6 +2547,22 @@
         {
           "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
           "kind": "public_registry_search_ui_access_unavailable"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1105547536",
+          "kind": "domestic_single_formula_disclosure_ledger_match"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6004",
+          "kind": "domestic_single_formula_disclosure_crosscheck"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/a13d11c2212cff009e7430a7681bcb9fba10a458/data/catalog-recheck-ledger.json",
+          "kind": "latest_main_review_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "latest_official_catalog_review_artifacts"
         }
       ],
       "findings": {
@@ -2527,12 +2570,31 @@
           "queueVolume": "50ml",
           "formulaReview": "official_source_needs_review",
           "openProductPR": "조회한 열린 제품 검수 PR에 동일 SKU의 시험 변경 없음.",
-          "recommendationApprovalId": null
+          "recommendationApprovalId": null,
+          "mainSha": "a13d11c2212cff009e7430a7681bcb9fba10a458",
+          "officialWorkflowId": 46720453866,
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-01T19:32:10Z",
+          "openProductReview": "열린 제품 검수 PR에서 세 대상의 후속 인체시험 변경은 발견되지 않았다.",
+          "recommendationApproval": "최신 승인 목록에서 세 lookup ID의 승인 연결이 확인되지 않았다."
         },
         "domesticIdentity": {
-          "match": "구 공식 9639와 이마트 50mL 단품 및 GS 50mL×2 판매처 고시의 57개 배열 일치가 시장 인계에 기록돼 있다. 다른 판매처의 표시 순서, 출고 바코드·제조 로트 및 시험 시료 연결은 미확인이다. 피부에 펴 바르고 남기는 선크림이며 국내 판매처가 SPF50+ PA++++를 표시한다.",
+          "match": "최신 main의 표시 처방 해시가 구 공식 9639와 한국콜마·엘오케이 50mL 단품 GS 1105547536 및 SSG 1000729690003의 56개 전성분 배열을 연결한다. 이전 인계의 57은 1,2-헥산다이올 내부 쉼표를 포함해 센 값으로, 현 원장 기준은 56개 표기다. 50mL×2 판매 자료에 시험 요약이 있으나 출고 배치와 시험 시료는 연결하지 못했다. 공개 판매처의 기능성 고시 항목 표시는 서로 달라 별도 제품 검수가 필요하다.",
           "marketEvidenceCheckedAt": "2026-12-01T16:20:58.573Z",
-          "photoEvidenceCheckedAt": null
+          "photoEvidenceCheckedAt": null,
+          "priorMatchNote": "구 공식 9639와 이마트 50mL 단품 및 GS 50mL×2 판매처 고시의 57개 배열 일치가 시장 인계에 기록돼 있다. 다른 판매처의 표시 순서, 출고 바코드·제조 로트 및 시험 시료 연결은 미확인이다. 피부에 펴 바르고 남기는 선크림이며 국내 판매처가 SPF50+ PA++++를 표시한다.",
+          "versionEvidence": {
+            "previousTrialRecordCheckedAt": "2026-12-01T18:36:44Z",
+            "previousFormulaVersion": null,
+            "ledgerCheckedAt": "2026-12-02",
+            "verificationCheckedAt": "2026-12-01T19:32:10Z",
+            "sourceUrls": [
+              "https://github.com/woo36511-cpu/derma-match/blob/a13d11c2212cff009e7430a7681bcb9fba10a458/data/catalog-recheck-ledger.json",
+              "https://www.gsshop.com/prd/prd.gs?prdid=1105547536",
+              "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000729690003&salestrNo=6005&siteNo=6004"
+            ],
+            "matchScope": "국내 판매 표시 처방 및 50mL SKU. 2021–2024 시험 시료의 로트 일치 미확인."
+          }
         },
         "finishedProductResults": [
           {
@@ -2594,6 +2656,35 @@
             ],
             "reportId": null,
             "limits": "공개 판매 문구에는 부위·대조군·결과 수치와 로트 연결이 없다."
+          },
+          {
+            "type": "supplier_public_uv_test_summary",
+            "institution": "KSRC 한국피부임상연구센터",
+            "reportId": null,
+            "registrationId": null,
+            "periods": {
+              "uva": {
+                "from": "2021-12-10",
+                "through": "2021-12-29"
+              },
+              "uvb": {
+                "from": "2021-12-08",
+                "through": "2021-12-29"
+              }
+            },
+            "subjects": {
+              "number": 10,
+              "population": "20–60세 성인으로 공동 각주 표기"
+            },
+            "bodySite": null,
+            "control": null,
+            "application": null,
+            "endpoints": [
+              "UVA 차단 등급 PA",
+              "UVB 차단 지수 SPF"
+            ],
+            "result": "공급사 요약의 표시 값 SPF50+ PA++++. 원측정값·부위·사용량과 시험 시료 로트 미공개.",
+            "limits": "광 차단 분류 자료를 보습량, TEWL 또는 민감 피부 자극 판단에 사용하지 않는다. 현행 국내 단품의 기능성 표시와 시험 로트 연결은 미확인이다."
           }
         ],
         "ingredientHumanStudies": [
@@ -2641,7 +2732,7 @@
           "manufacturerReport": "공급사·제조사 공개 요약을 별도로 기록했다. 동일 시료의 전체 원보고서·개발코드·DOI 및 등록번호는 확인되지 않았다."
         }
       },
-      "limitations": "수딩 크림 +17.1% 그래프는 선크림에 적용할 수 없다. 공개 온도 시험과 자극 완료 표시만으로 현행 국내 선크림의 보습 강도·민감 피부 적합도 또는 체감 점수를 확정할 수 없다."
+      "limitations": "수딩 크림 +17.1% 그래프는 선크림에 적용할 수 없다. 공개 온도 시험과 자극 완료 표시만으로 현행 국내 선크림의 보습 강도·민감 피부 적합도 또는 체감 점수를 확정할 수 없다. 최신 원장의 해시는 국내 표시 처방을 식별한다. 시험 시료 버전 확인이나 상충된 국내 기능성 고시 해소를 뜻하지 않는다."
     },
     {
       "lookupId": "lookup:drg:4558",
@@ -2949,6 +3040,194 @@
         }
       },
       "limitations": "국내 처방 일치는 제품 식별 근거다. 8시간 수분 및 피지 변화 수치는 국내 동일 처방 시험 근거가 확인될 때까지 적용하지 않는다."
+    },
+    {
+      "lookupId": "lookup:hanyul:120",
+      "domesticSku": "111651399",
+      "name": "한율 어린쑥 클렌징 흡착 팩폼",
+      "volume": "120ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T19:32:10Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%9D%A1%EC%B0%A9-%ED%8C%A9%ED%8F%BC/120/",
+          "kind": "official_brand_product_and_human_study_summary"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=61343",
+          "kind": "official_domestic_kit_identity"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065432.do?i_sMobileCheck=N",
+          "kind": "official_domestic_product_disclosure"
+        },
+        {
+          "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=265128000058",
+          "kind": "domestic_120ml_single_disclosure_crosscheck"
+        },
+        {
+          "url": "https://scholars.mssm.edu/en/publications/novel-2-salicylic-acid-cleanser-with-polymeric-cleansing-technolo/",
+          "kind": "peer_reviewed_different_rinse_off_formulation"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=Hanyul%20Mugwort",
+          "kind": "clinical_trial_registry"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "clinical_trial_registry_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/a13d11c2212cff009e7430a7681bcb9fba10a458/data/catalog-recheck-ledger.json",
+          "kind": "latest_main_review_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "kind": "latest_official_catalog_review_artifacts"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainSha": "a13d11c2212cff009e7430a7681bcb9fba10a458",
+          "officialWorkflowId": 46720453866,
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-01T19:32:10Z",
+          "openProductReview": "열린 제품 검수 PR에서 세 대상의 후속 인체시험 변경은 발견되지 않았다.",
+          "recommendationApproval": "최신 승인 목록에서 세 lookup ID의 승인 연결이 확인되지 않았다.",
+          "queueVolume": null,
+          "formulaReview": "full_formula_or_identity_unconfirmed",
+          "formulaReviewVolume": "120ml"
+        },
+        "domesticIdentity": {
+          "checkedAt": "2026-12-01T19:32:10Z",
+          "reusedLedgerCheckedAt": "2026-12-01T18:50:08Z",
+          "sourceUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%9D%A1%EC%B0%A9-%ED%8C%A9%ED%8F%BC/120/",
+          "officialStoreItemNo": "120",
+          "officialItemCode": "111651399",
+          "salesPlanCode": "61343",
+          "kitPurchaseOptionCode": "111650000881",
+          "market": "KR",
+          "match": "한율 공식 상품코드 111651399와 본품 120mL를 아모레몰 기획의 120mL 본품에 연결한다. 증정 15mL·패드와 올리브영 유자 옵션은 분리한다. 아리따움 기획과 신세계면세점 120mL 고시에서 아모레퍼시픽 책임판매, 한국콜마 제조 연결 및 글리세린·판테놀·살리실릭애씨드 표시를 대조했다. 공식 상세에 디자인 리뉴얼과 포장 무작위 출고 안내가 있으며 현행 올리브영 출고 포장과 2024년 시험시료의 처방·배치 일치가 확인되지 않았다."
+        },
+        "use": {
+          "area": "성인 얼굴",
+          "type": "씻어내는 팩 겸 세안제",
+          "foam": "거품을 낸 뒤 문지르고 물로 헹군다. 공시 시험의 접촉 시간은 미공개.",
+          "pack": "브랜드 설명 1분, 아리따움 기획 고시 1–2분 대기 후 헹굼. 이 사용법은 2024년 보습 시험의 실제 도포 조건을 확인해 주지 않는다."
+        },
+        "finishedProductResults": [
+          {
+            "type": "brand_public_quantitative_summary",
+            "institution": "㈜글로벌의학연구센터",
+            "reportId": null,
+            "registrationId": null,
+            "period": {
+              "from": "2024-02-16",
+              "through": "2024-03-06"
+            },
+            "subjects": {
+              "number": 22,
+              "population": "피지·각질 고민이 있는 수분 부족 지성 피부의 성인"
+            },
+            "application": "1회 사용을 요약. 보습 측정의 세안 방식·접촉 시간·수온·세안 후 측정 시점은 미공개.",
+            "bodySite": "얼굴용 제품. 보습과 피지의 정확한 계측 위치 미공개.",
+            "control": "사용 전후 요약. 별도 대조군 정보 미공개.",
+            "endpoints": [
+              {
+                "name": "보습량",
+                "reportedChange": "+6.7%",
+                "method": "공식 요약은 각질층 10회 테이핑 기준만 덧붙인다. 계측기·절대값·분산 미공개."
+              },
+              {
+                "name": "피지",
+                "reportedChange": "−48.5%",
+                "method": "1회 사용 요약. 기기·단위 미공개."
+              }
+            ],
+            "limits": "단회·한 피부 상태에 제한된 제조사 공개 결과. TEWL, 지속 보습, 반복 사용 및 민감 피부 설계 미확인. 모공 내 노폐물 −92.3% 표시는 별도 기기·비교·표본 정보가 충분하지 않아 수분 또는 피지 결과와 합치지 않았다."
+          },
+          {
+            "type": "brand_consumer_satisfaction_distinct_from_instrumental_results",
+            "period": {
+              "from": "2024-04-17",
+              "through": "2024-04-24"
+            },
+            "subjects": {
+              "number": 40,
+              "population": "수분 부족 지성 피부 여성"
+            },
+            "bodySite": "얼굴 세안 사용을 대상으로 한 외부 공개 만족도 요약",
+            "control": null,
+            "application": "블라인드 평가로 소개하나 비교 시료·할당·개별 응답·측정 시점 미공개.",
+            "endpoints": [
+              "세안 체감·만족도"
+            ],
+            "limits": "정량 보습 효과·객관적 자극 결과에서 제외. 22명 시험 기간의 세정 후 개운함 만족도도 별도 표시이며 기기 보습 효과에 합치지 않는다."
+          }
+        ],
+        "ingredientHumanStudies": [
+          {
+            "type": "peer_reviewed_different_rinse_off_formulation",
+            "doi": "10.36849/JDD.9019",
+            "url": "https://scholars.mssm.edu/en/publications/novel-2-salicylic-acid-cleanser-with-polymeric-cleansing-technolo/",
+            "application": "살리실릭애씨드 2%, 고분자 세정 기술과 마이크로젤을 사용한 별도 씻어내는 제형. 공개 초록에 정확한 접촉 시간 미제시.",
+            "arms": [
+              {
+                "subjects": 33,
+                "bodySite": "팔",
+                "duration": "5일",
+                "comparator": "벤치마크 세정제",
+                "endpoints": [
+                  "TEWL",
+                  "건조도",
+                  "홍반"
+                ],
+                "results": "새 제형에서 비교 세정제 대비 TEWL, 건조, 홍반이 더 적었다."
+              },
+              {
+                "subjects": 35,
+                "bodySite": "얼굴",
+                "duration": "12주",
+                "comparator": null,
+                "endpoints": [
+                  "여드름 병변",
+                  "피부 장벽 지질",
+                  "피부 외관",
+                  "자가 보고 유분"
+                ],
+                "results": "4주부터 병변 감소가 보고됐으며 지질 장벽 손상은 관찰되지 않았다. 얼굴 시험의 별도 비교군은 공개 초록에서 확인되지 않는다."
+              }
+            ],
+            "limits": "현재 한율 고시에는 살리실릭애씨드가 있으나 농도·계면활성제 제형·접촉 시간·피부 조건이 일치하지 않는다. 한율의 여드름 개선, 보습 영향, 민감 내약성 근거로 직접 적용하지 않는다."
+          }
+        ],
+        "hydration": {
+          "objective": "제조사 단회 수분 부족 지성 피부 22명 요약만 확인. 측정 시간, 피부 상태별 효과, 완제품 TEWL, 현행 배치 대응 미확인.",
+          "perceived": "세정 만족도와 피부 수분량을 분리했다. 현행 국내 단품의 체감 보습감·마무리감은 미확인."
+        },
+        "registrySearch": {
+          "checkedAt": "2026-12-01T19:32:10Z",
+          "clinicalTrialsGov": {
+            "api": "https://clinicaltrials.gov/api/v2/studies",
+            "queries": [
+              "공식 영문 제품명 또는 Hanyul·Mugwort",
+              "공식 한글 제품명 또는 111651399",
+              "Amorepacific·Global Medical Research Center·cleanser"
+            ],
+            "exactPublicMatches": 0,
+            "matchingPostedResults": [],
+            "matchingRegistrationOnly": []
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "notes": "직접 공개 조회가 연결 단계 HTTP 403으로 제한됐다. 공개 웹 색인에서 동일 제품·기관의 등록번호를 확인하지 못했다. 직접 조회 0건으로 집계하지 않았다."
+          },
+          "manufacturerReport": "공개 공식 요약과 용법을 대조했다. 원보고서 번호, 시험 배치와 현행 국내 단품의 일치 근거, 동일 완제품 동료심사 연구는 확인되지 않았다."
+        }
+      },
+      "limitations": "+6.7%는 브랜드가 공개한 단회 세안 보습량이다. 2024년 시료·대조군·측정 원자료와 현행 국내 처방 연결 부족으로 지속 보습, 여드름 개선, 민감 피부 적합도와 점수 승인은 보류한다."
     }
   ]
 }
