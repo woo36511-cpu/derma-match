@@ -1229,10 +1229,10 @@
     "evidence": {
       "evidenceLevel": "formula_verified",
       "officialProductVerified": true,
-      "currentOfficialProductVerified": true,
+      "currentOfficialProductVerified": false,
       "fullIngredientsVerified": true,
-      "fullIngredientsMarket": "domestic_official",
-      "domesticFormulaVerified": true,
+      "fullIngredientsMarket": "not_verified",
+      "domesticFormulaVerified": false,
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
@@ -1243,12 +1243,12 @@
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=19239"
         }
       ],
-      "note": "복수 구형 성분표 중 현재 판매 SKU 222083의 상품고시만 사용했습니다. 국내 공식 처방 정보 검수이며 치료 효능·개별 사용자 적합성 검증은 아닙니다."
+      "note": "국내 500ml의 공식 고시가 판매처별로 다릅니다. 현행 처방과 건조한 얼굴 부위의 수분감 적합도를 다시 확인합니다. 이전 전성분 기록을 이력으로 보존합니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-09",
-      "status": "reviewed",
-      "formulaStatus": "domestic_official",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
+      "formulaStatus": "not_verified",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
@@ -1259,12 +1259,14 @@
         "retailer_link"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "로션만으로 당기는 건조 부위의 보습 마무리; 제형·보습 역할에 대한 보수적 내부 평가이며 성분 수·리뷰·판매량으로 효능 점수를 만들지 않았습니다.",
+      "careProfileNote": "국내 500ml의 공식 고시가 판매처별로 다릅니다. 현행 처방과 건조한 얼굴 부위의 수분감 적합도를 다시 확인합니다.",
       "remainingGaps": [
         "clinical_outcome",
         "live_stock",
         "retailer_batch_formula_match",
-        "price"
+        "price",
+        "domestic_disclosure_conflict",
+        "current_formula_product_fit"
       ]
     },
     "clinicalEvidence": {
@@ -3845,7 +3847,7 @@
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-11-09",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -3856,11 +3858,11 @@
           "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-6-5-%ed%9c%a9-%ed%81%b4%eb%a0%8c%ec%a0%80-150ml-2/"
         }
       ],
-      "note": "국내 아모레몰 58265 SKU의 현재 상품고시 전성분 국내 공식 처방 정보 검수이며 치료 효능·개별 사용자 적합성 검증은 아닙니다."
+      "note": "국내 에뛰드 42402와 아모레몰 58265/SKU 204910의 150ml 본품 고시 14종이 일치하며 공식 안내의 포장 변경에도 용량과 전성분이 동일합니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-11-09",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
@@ -3872,12 +3874,14 @@
         "retailer_link"
       ],
       "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "펌프 거품형의 간단한 기본 세안; 제형·보습 역할에 대한 보수적 내부 평가이며 성분 수·리뷰·판매량으로 효능 점수를 만들지 않았습니다.",
+      "careProfileNote": "국내 150ml 본품의 14종은 기존과 일치합니다. 헹군 뒤 당김과 피부 상태별 수분감·자극 적합도를 다시 확인합니다.",
       "remainingGaps": [
         "clinical_outcome",
         "live_stock",
         "retailer_batch_formula_match",
-        "price"
+        "price",
+        "current_formula_product_fit",
+        "verified_current_version_use_experience"
       ]
     },
     "clinicalEvidence": {
@@ -3953,7 +3957,10 @@
       "oily": "제품 안내의 적당량",
       "normal": "제품 안내의 적당량",
       "dry": "적은 양부터 조절"
-    }
+    },
+    "legacyLookupIds": [
+      "lookup:etude:42402"
+    ]
   },
   {
     "id": 71,

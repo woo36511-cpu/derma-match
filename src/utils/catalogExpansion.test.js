@@ -42,7 +42,10 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   expect(additions.filter(p => p.id <= 81).map(p => p.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 52));
   expect(new Set(products.map(p => p.id)).size).toBe(products.length);
   for (const p of additions.filter(p => p.id <= 81)) {
-    expect(getProductEvidenceStatus(p)).toMatchObject({ formulaVerified: true, eligible: ![53, 54, 55, 56, 57, 59].includes(p.id) });
+    expect(getProductEvidenceStatus(p)).toMatchObject({
+      formulaVerified: p.id !== 58,
+      eligible: ![53, 54, 55, 56, 57, 58, 59, 70].includes(p.id),
+    });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
     for (const ingredient of p.ingredients) expect(p.fullIngredients.some(full => full.toLowerCase().includes(ingredient.toLowerCase()))).toBe(true);
@@ -68,7 +71,7 @@ test("updated domestic formulas fill sparse routine pools without inserting targ
   const context = { mainConcern: "none", basicOnly: true, isSensitive: true };
   const ids = (category, level) => getRankedProductCandidates(category, level, context).map(p => p.id);
   expect(ids("serum", 7)).toEqual(expect.arrayContaining([2, 25]));
-  expect(ids("cleanser", 7)).toEqual(expect.arrayContaining([70, 77]));
+  expect(ids("cleanser", 7)).toContain(77);
   expect(ids("cream", 7)).toContain(78);
   expect(ids("toner", 3)).toEqual(expect.arrayContaining([15, 44]));
   for (let level = 1; level <= 10; level++) for (const id of [76, 79, 80, 81])
@@ -164,11 +167,13 @@ test("the full official 1025 toner name finds the existing 200 mL record", () =>
 });
 
 test.each([
-  [59, "cleanser", "150ml", "라운드랩 1025 독도 클렌저 150ml"],
-  [21, "toner", "60매", "스킨푸드 캐롯 카로틴 카밍 워터 패드 60매"],
-])("rechecked product %i remains searchable while recommendation fit is on hold", (id, category, volume, query) => {
+  [59, "cleanser", "150ml", "라운드랩 1025 독도 클렌저 150ml", true],
+  [21, "toner", "60매", "스킨푸드 캐롯 카로틴 카밍 워터 패드 60매", true],
+  [58, "cream", "500ml", "일리윤 세라마이드 아토 집중 크림 500ml", false],
+  [70, "cleanser", "150ml", "에뛰드 순정 약산성 6.5 휩 클렌저 150ml", true],
+])("rechecked product %i remains searchable while recommendation fit is on hold", (id, category, volume, query, formulaVerified) => {
   const product = products.find(row => row.id === id);
-  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified, eligible: false });
   expect(searchRoutineProducts(query).matches).toContainEqual(expect.objectContaining({ id, volume }));
   for (const level of [2, 5, 8]) expect(getRankedProductCandidates(category, level).map(row => row.id)).not.toContain(id);
 });
