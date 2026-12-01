@@ -564,6 +564,33 @@
       "sourceUrl": "https://www.larocheposay.co.kr/product/view/4419.do",
       "evidencePath": "data/product-discovery-review-ledger.json",
       "reason": "올리브영 국내 125mL 본품의 GTIN 또는 전체 라벨을 공식 4419·표시 전성분 12개와 연결한다. 세안 후 당김·유분·수분량·자극과 허용된 동일 버전 후기를 별도 확인한다."
+    },
+    {
+      "id": "lookup:miguhara:1299",
+      "name": "미구하라 울트라 화이트닝 앰플",
+      "volume": "40ml",
+      "version": "국내 별도 SKU 1299의 40mL 현행 표시 전성분과 시험 시료 처방 미확인. 35mL 오리진과 별도.",
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "sourceUrl": "https://www.miguhara.com/product/detail.html?product_no=1299",
+      "reason": "1299 국내 출고 라벨·GTIN·전체 표시 전성분 및 보습 시험 시료 확인. 670 35mL와 분리."
+    },
+    {
+      "id": "oy-A000000245096",
+      "name": "에스트라 아토베리어365 포밍 클렌저 150ml",
+      "volume": "150ml",
+      "version": "발견 판매 항목의 국내 출고 처방 미확인",
+      "evidencePath": "data/product-discovery-review-ledger.json",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245096",
+      "reason": "출고 단품의 뒷면·GTIN 또는 책임판매업자 고시를 공식 1144·68370의 28개 전성분 순서와 대조한다. 세안 뒤 당김 및 허용된 동일 버전 후기는 별도 검수한다."
+    },
+    {
+      "id": "oy-A000000184643",
+      "name": "[올세특가/모공쏙폼] 메디필 레드 락토 콜라겐 클리어 폼 2.0 대용량 300ml 증정기획 (+해면)",
+      "volume": "300ml",
+      "version": "발견 판매 항목의 국내 출고 처방 미확인",
+      "evidencePath": "data/product-discovery-review-ledger.json",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
+      "reason": "올리브영 출고의 300mL 단품 후면 라벨과 GTIN을 2687의 국내 공식 고시 68개와 대조한다. 기존 15mL·120mL 및 해면은 별도다."
     }
   ],
   "records": [
@@ -974,6 +1001,11 @@
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68371",
           "checkedAt": "2026-12-01",
           "status": "150ml×2 고시와 단품 전성분 순서 일치. 별도 ID는 부여하지 않음"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245096",
+          "checkedAt": "2026-12-02",
+          "status": "같은 150mL 공개 판매 옵션. 젠틀 표기가 없는 제목의 GTIN·출고 후면 라벨·공급사 전성분은 공개 응답에서 미확인."
         }
       ],
       "moistureFit": {
@@ -7924,9 +7956,57 @@
           "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
           "checkedAt": "2026-12-02",
           "status": "discovery_300ml_2_0_pack_shipped_formula_unconfirmed"
+        },
+        {
+          "url": "https://www.medipeel.co.kr/product/detail.html?product_no=2687",
+          "checkedAt": "2026-12-02",
+          "status": "공식 국내 300mL 단품 고시, 뷰티스킨 제조·스킨이데아 책임판매·기능성 해당 없음 및 표시 성분 68개를 재대조."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
+          "checkedAt": "2026-12-02",
+          "status": "300mL 본품+해면 공개 기획. 공급사 전체 표시는 공개 응답에서 확인되지 않아 GTIN·출고 처방 미연결."
         }
       ],
-      "reason": "candidateId oy-A000000184643, sourceKey oliveyoung:A000000184643. 기존 조회 ID 2687의 국내 제품 고시는 뷰티스킨 제조·스킨이데아 책임판매이며 2.0 폼 300mL다. 공식 4098 고시와 배열 68개가 같고 두 고시 모두 기능성 해당 없음이다. 올리브영 300mL+해면 기획은 후보 연결에만 사용했다. 출고품 후면 라벨과 로트는 미확인이며, 공식 15mL 및 120mL 규격까지 적용하지 않는다."
+      "reason": "candidateId oy-A000000184643, sourceKey oliveyoung:A000000184643. 기존 조회 ID 2687의 국내 제품 고시는 뷰티스킨 제조·스킨이데아 책임판매이며 2.0 폼 300mL다. 공식 4098 고시와 배열 68개가 같고 두 고시 모두 기능성 해당 없음이다. 올리브영 300mL+해면 기획은 후보 연결에만 사용했다. 출고품 후면 라벨과 로트는 미확인이며, 공식 15mL 및 120mL 규격까지 적용하지 않는다.",
+      "moistureFit": {
+        "target": "거품으로 얼굴을 씻는 제품. 세안 후 당김·유분별 보습 적합 대상과 단계는 미확인.",
+        "textureAndFinish": "헹궈내는 폼. 씻은 뒤 보습감·잔여감 미확인.",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "현행 국내 300mL 완제품의 세안 후 수분·TEWL 자료 미확인."
+      },
+      "actives": [
+        {
+          "ingredient": "살리실릭애씨드·카프릴로일살리실릭애씨드·글루코노락톤",
+          "concentration": null,
+          "use": "국내 공식 표시상 함유. 개별 농도·pH·사용 중 접촉 시간 미확인. 기능성 해당 없음 표시이며 여드름·피지 개선 및 민감 피부 적합성으로 연결하지 않음."
+        },
+        {
+          "ingredient": "글리세린",
+          "concentration": null,
+          "use": "표시상 보습 보조 배합. 한 번 헹군 뒤의 수분 유지량이나 마무리감은 미확인."
+        }
+      ],
+      "studies": [
+        {
+          "url": "https://doi.org/10.2147/CCID.S394123",
+          "scope": "경증~중등도 몸통 여드름 51명 등록·35명 완료(평균 23세). 별도 씻어내는 젤의 살리실릭애씨드 2%, 징크글루코네이트 0.2%, LHA 0.05%. 84일 공개 단일군 전후로 병변 수·TEWL·국소 내약성 측정.",
+          "limit": "대조군 없음. 대상 부위, 기제 및 함량이 이 얼굴 폼과 다르며 접촉·헹굼 조건을 연결할 수 없어 국내 완제품에 효과 크기·보습 적합도·자극 결과를 적용하지 않는다."
+        }
+      ],
+      "caution": "공식 표시의 산 성분과 세정 기제는 검수 단서다. 국내 제형의 실제 pH, 반복 사용 자극, 병용 시 내약성과 민감 피부 적합성은 미확인.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "https://www.medipeel.co.kr/product/detail.html?product_no=2687",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "공식몰·올리브영의 후기 집계 허용 및 300mL 해당 처방을 개별 후기에서 확인할 수 없어 본문 미수집."
+      }
     },
     {
       "id": "oy-A000000163444",
@@ -8044,6 +8124,11 @@
           "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
           "checkedAt": "2026-12-01T21:46:45Z",
           "status": "review_use_permission_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "같은 국내 SKU·용량·표시 처방 해시의 사용감 권한·옵션 검수 재사용. 추천 점수 적용 표본 0건."
         }
       ],
       "moistureFit": {
@@ -8087,14 +8172,57 @@
       "reviews": {
         "platforms": [
           "넘버즈인 공식몰",
-          "올리브영"
+          "올리브영",
+          "화해"
         ],
         "from": null,
         "through": null,
         "checked": 0,
         "accepted": 0,
         "excluded": 0,
-        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+        "reason": "사전 승인 및 동일 버전 요건을 확인하지 못해 후기 본문을 조사·채택·개별 제외하지 않았다. 소비자 표본 기간과 사용감 수치는 산출하지 않았다. 브랜드의 수분감 설문은 인체시험 요약이며 소비자 후기 표본으로 세지 않았다.",
+        "sources": [
+          {
+            "platform": "넘버즈인 공식몰",
+            "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+            "policyUrl": "https://numbuzin.com/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제22조는 몰 저작물·귀속 정보의 영리 이용에 사전 승낙을 요구한다. 공개 약관에서 외부 후기 집계 허용과 후기별 현행 출고 처방을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200480",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제29조의 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 올리브영은 80mL에 패드 6매가 포함된 기획 상품이다. 공식몰 26 단품과 출고 처방 및 개별 후기의 대상 품목이 확인되지 않았다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/61938",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 이용약관의 서비스 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 80mL 동일명 쇼핑 상품의 판매 항목은 확인했지만 후기의 처방·출고 배치·기간은 공개 상품 메타데이터와 연결되지 않는다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json"
       },
       "caution": "현행 얼굴 내약성 및 병용 자극 자료가 부족하다. 설문이나 병용 크림 결과로 판단하지 않는다.",
       "reason": "2024년 시험품과 현행 로트 연결 및 당김·유분별 보습 적합도가 부족해 추천 검토 보류.",
@@ -8139,6 +8267,11 @@
           "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
           "checkedAt": "2026-12-01T21:46:45Z",
           "status": "review_use_permission_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "같은 국내 SKU·용량·표시 처방 해시의 사용감 권한·옵션 검수 재사용. 추천 점수 적용 표본 0건."
         }
       ],
       "moistureFit": {
@@ -8178,14 +8311,57 @@
       "reviews": {
         "platforms": [
           "넘버즈인 공식몰",
-          "올리브영"
+          "올리브영",
+          "화해"
         ],
         "from": null,
         "through": null,
         "checked": 0,
         "accepted": 0,
         "excluded": 0,
-        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+        "reason": "사전 승인 및 동일 버전 요건을 확인하지 못해 후기 본문을 조사·채택·개별 제외하지 않았다. 소비자 표본 기간과 사용감 수치는 산출하지 않았다. 브랜드의 수분감 설문은 인체시험 요약이며 소비자 후기 표본으로 세지 않았다.",
+        "sources": [
+          {
+            "platform": "넘버즈인 공식몰",
+            "url": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C%EC%97%85-%EC%88%98%EB%94%A9%EC%84%B8%EB%9F%BC-50ml/28/",
+            "policyUrl": "https://numbuzin.com/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제22조는 몰 저작물·귀속 정보의 영리 이용에 사전 승낙을 요구한다. 공개 약관에서 외부 후기 집계 허용과 후기별 현행 출고 처방을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204306",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제29조의 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 올리브영 상품명과 50mL는 일치하지만 후기가 국내 공식 28의 동일 처방 출고분인지 확인되지 않았다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/61936",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 이용약관의 서비스 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 50mL 동일명 쇼핑 상품. 공개 자동 요약의 집계 대상과 기간, 로트 및 중복·제공 제외가 연결되지 않아 가져오지 않았다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json"
       },
       "caution": "현행 얼굴 내약성 및 병용 자극 자료가 부족하다. 설문이나 병용 크림 결과로 판단하지 않는다.",
       "reason": "2024년 시험품과 현행 로트 연결 및 당김·유분별 보습 적합도가 부족해 추천 검토 보류.",
@@ -8230,6 +8406,11 @@
           "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
           "checkedAt": "2026-12-01T21:46:45Z",
           "status": "review_use_permission_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "같은 국내 SKU·용량·표시 처방 해시의 사용감 권한·옵션 검수 재사용. 추천 점수 적용 표본 0건."
         }
       ],
       "moistureFit": {
@@ -8263,7 +8444,36 @@
         "checked": 0,
         "accepted": 0,
         "excluded": 0,
-        "reason": "공식 단품 및 판매 옵션과 외부 이용 약관 메타데이터까지만 확인했다. 외부 집계 사용 허용·후기별 출고 로트 연결 미확인으로 본문과 점수를 집계하지 않았다."
+        "reason": "사전 승인 및 동일 버전 요건을 확인하지 못해 후기 본문을 조사·채택·개별 제외하지 않았다. 소비자 표본 기간과 사용감 수치는 산출하지 않았다. 공식몰의 거품 설명은 세안 후 당김·잔여감을 확인한 소비자 표본에 포함하지 않았다.",
+        "sources": [
+          {
+            "platform": "넘버즈인 공식몰",
+            "url": "https://numbuzin.com/product/2%EB%B2%88-%EB%94%A5%ED%81%B4%EB%A6%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/31/",
+            "policyUrl": "https://numbuzin.com/member/agreement.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제22조는 몰 저작물·귀속 정보의 영리 이용에 사전 승낙을 요구한다. 공개 약관에서 외부 후기 집계 허용과 후기별 현행 출고 처방을 확인하지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165751",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "제29조의 정보 영리 사용에 사전 승낙이 필요하며 별도 승인 미확인. 올리브영은 120mL 두 개 구성으로 확인했다. 단품 공식 SKU 31과 후기별 구성·처방·버전 기간을 맞추지 못했다.",
+            "checkedAt": "2026-12-01T23:38:24Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json"
       },
       "caution": "향료가 표시되며 현행 제품의 민감 피부 내약성 및 세안 후 당김 미확인.",
       "reason": "기존 추천의 당김·유분 조건을 지지하는 세안 후 직접 근거가 부족해 추천 검토 보류.",
@@ -8624,6 +8834,79 @@
         "limit": "공개 상품 메타데이터만 확인. 외부 집계 허용, 125mL 본품과 증정품 구분 및 현행 처방·기간 연결이 미확인."
       },
       "reason": "공식 4419의 엘오케이(유) 국내 125mL 단품과 공식 5177 세트의 해당 구성품 표시 전성분 12개 순서가 일치한다. 올리브영 발견은 125mL 본품에 에빠듀오·에빠세럼 증정품이 붙은 기획이다. 출고 본품 GTIN·뒷면 라벨과 국내 공식 표시 처방의 연결, 기존 검색 ID 대응은 확인되지 않았다. 동일명 해외 제품이나 증정품을 합치지 않는다."
+    },
+    {
+      "id": "lookup:miguhara:1299",
+      "name": "미구하라 울트라 화이트닝 앰플",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1299",
+        "volume": "40ml",
+        "formulaSha256": null,
+        "label": "국내 별도 SKU 1299의 40mL 현행 표시 전성분과 시험 시료 처방 미확인. 35mL 오리진과 별도.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f1f2697dec82e816fab73a739a97fabce29d9b14/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "40mL SKU·공식 판매 상태·35mL와 별개라는 공식 안내 재사용."
+        },
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=1299",
+          "checkedAt": "2026-12-02",
+          "status": "40mL 국내 공식 판매 페이지, 재출시 문구 및 InStock 재확인. 공개 텍스트에 40mL 법정 전성분·화장품책임판매업자 고시 미노출."
+        },
+        {
+          "url": "https://www.miguhara.com/web/upload/NNEditor/20250305/4f32bce897d8dc115722b029e95e80eb.jpg",
+          "checkedAt": "2026-12-02",
+          "status": "공식 40mL 상세에 게시된 이미지. 미백 기능성 표시·얼굴용 비세정 도포·2018–2019년 시험 요약. 읽을 수 있는 전체 후면 라벨은 없음."
+        },
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=669",
+          "checkedAt": "2026-12-02",
+          "status": "별도 40mL 특가 669 원래 링크는 현재 공식몰 홈으로 이동. 1299 처방이나 단종의 근거로 쓰지 않음."
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "checkedAt": "2026-12-02",
+          "status": "공식 검수의 40mL SKU 일치, 전성분·동일 처방은 미확인."
+        }
+      ],
+      "moistureFit": {
+        "target": "피부톤 관리용 얼굴 앰플로 공식 표시. 당김·유분별 보습 적합 대상과 단계는 미확인.",
+        "textureAndFinish": "공식 안내는 펴 발라 흡수시키는 비세정 사용. 마무리와 체감 수분감은 미확인.",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "브랜드 이미지가 시험 전후 보습 측정 증가 33%를 표시한다. 방금 확인한 국내 40mL 처방의 값으로 적용하지 않는다."
+      },
+      "actives": [
+        {
+          "ingredient": "나이아신아마이드",
+          "concentration": null,
+          "use": "해당 상세 이미지의 미백 목적 표시. 현행 40mL 법정 전성분·함량과 대조 대기. 35mL 오리진의 4% 및 그 성분 연구를 적용하지 않음."
+        }
+      ],
+      "studies": [
+        {
+          "url": "https://www.miguhara.com/web/upload/NNEditor/20250305/4f32bce897d8dc115722b029e95e80eb.jpg",
+          "scope": "㈜글로벌의학연구센터, 2018-12-21~2019-01-18, 21명, 약 4주. 브랜드 시험 그림에 보습 +33%, 기미·주근깨 −18%, 주름 −13%가 표시된다.",
+          "limit": "공개 전체 보고서·등록번호·비교군·참여자 피부 조건·측정 부위/기기·TEWL·자극·산식·시험 배치 미공개. 같은 이름이라도 현행 1299 40mL 시험 시료 연결이 없으며 피부 상태별 적합도와 크기를 외삽하지 않음."
+        }
+      ],
+      "caution": "현행 전체 표시 처방과 피부 자극 자료가 없어 민감 피부·병용 적합성을 미확인으로 둔다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "https://www.miguhara.com/product/detail.html?product_no=1299"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "동일 40mL 처방·기간과 외부 후기 집계 허용을 확인하지 못해 본문 미수집. 판매 페이지·제조사 시험은 후기 표본이 아니다."
+      },
+      "reason": "국내 재출시 문구와 시험 결과를 확보했다. 1299 현재 출고 처방·후면 라벨 또는 공식 고시와 시험 시료를 연결하기 전 추천 보류. 669 리디렉션은 단종이나 실제 처방 리뉴얼의 근거가 아니다."
     }
   ]
 }
