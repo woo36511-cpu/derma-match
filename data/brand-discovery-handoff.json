@@ -3,7 +3,7 @@
   "candidates": [
     {
       "candidate": {
-        "key": "logical-skin",
+        "key": "logicallyskin",
         "brand": "로지컬리스킨",
         "alias": "LOGICALLY, SKIN",
         "catalogUrl": "https://logicallyskin.com/category/%EC%A0%84%EC%83%81%ED%92%88/46/",
@@ -33,6 +33,28 @@
         }
       ],
       "note": "스킨리버스랩 주식회사 국내 공식몰. 공개 robots.txt는 상품·카테고리 경로를 금지하지 않고, XML 사이트맵에서 전체상품(46), 세럼·앰플·에센스(50), 선케어(53), 토너·스킨(70), 크림(71), 클렌저(84)를 확인했다. 전체상품 목록은 2페이지이며 성인 얼굴용 클렌저·토너·세럼·크림·선크림이 노출된다. 바디·핸드·팩·아이크림은 대상 제외. 사이트맵과 목록 경로는 확인했지만 운영 검색과의 상품 전수 대조는 미완료다."
+    },
+    {
+      "candidate": {
+        "key": "fraijour",
+        "brand": "프레쥬",
+        "alias": "FRAIJOUR",
+        "catalogUrl": "https://fraijour.co.kr/product/list.html?cate_no=67"
+      },
+      "checkedAt": "2026-12-01T06:17:57Z",
+      "marketEvidenceUrl": "https://www.evasmall.co.kr/fraijour",
+      "accessEvidenceUrl": "https://fraijour.co.kr/robots.txt",
+      "products": [
+        {
+          "name": "프레쥬 오리지날 허브 자연약쑥 클렌징 오일 210ml",
+          "url": "https://fraijour.co.kr/product/detail.html?product_no=82"
+        },
+        {
+          "name": "프레쥬 오리지날 허브 자연약쑥 진정 토너 500ml",
+          "url": "https://fraijour.co.kr/product/detail.html?product_no=12"
+        }
+      ],
+      "note": "에바스코스메틱 브랜드 페이지에서 국내 공식몰을 연결한다. SKU 82(210ml)·12(500ml)의 단품 판매 상세 및 얼굴 세안·세안 후 사용 설명을 확인했다. 전체상품 67의 1–8페이지, 공식 품목별 클렌징 59·토너 60·에센스/앰플 80·크림 61·선케어 92·패드 93과 공개 사이트맵을 대조했다. 사이트맵은 URL 목록이며 하위 사이트맵은 없다. 테스트한 26개 경로에서 파서가 반환한 고유 SKU 52건은 모두 전체상품 경로에서 발견되어 별도 목록을 등록할 필요가 없었다. 공식 상세와의 전수 대조는 미완료다. SKU 45는 공식 상품 분류가 클렌징인 1g×30개입 파우더 워시이므로 게시 전 파서의 크림 분류와 용량을 확인한다. SKU 130·132·135는 수집 결과에 용량이 없어 정확한 제품 상세를 별도로 확인한다. 선케어의 품절 표시를 단종으로 처리하지 않는다."
     }
   ]
 }
