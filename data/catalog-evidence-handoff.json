@@ -1229,6 +1229,10 @@
         {
           "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
           "kind": "public_official_formula_review_run"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/430fd246852db71a0340a7b30e2c9aa6a8d4efc9/src/data/officialProductPhotos.json",
+          "kind": "merged_verified_domestic_primary_photo"
         }
       ],
       "findings": {
@@ -1269,9 +1273,261 @@
           "experienceHandoffCheckedAt": "2026-12-01T16:44:53.746Z",
           "formulaCheckedAt": "2026-11-30T00:18:39.634Z",
           "scope": "동일 국내 SKU·용량·공식 26개 표시 처방과 인체시험 요약·사용감 조사 한계."
+        },
+        "reusedVerifiedRepresentativeImage": {
+          "lookupId": "lookup:bioderma:1332",
+          "url": "https://naosmall.kr/web/product/extra/big/202604/684f046d17f5f0c58b8cb47aefac10c7.png",
+          "sourceType": "reused_official_gallery_single_product_front_image",
+          "evidenceCheckedAt": "2026-12-02T02:41:00+09:00",
+          "reusedAt": "2026-12-01T18:18:25.089Z",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "identityMatch": "동일 공식 SKU 1332·30mL 및 처방 해시가 사진 인계 및 기존 시장 인계와 일치한다. 본품 앞면 1개의 정상 이미지가 사진 담당 검수에서 확인되어 #331로 main에 병합됐다. 이전 시간 초과 관측은 그대로 보존한다.",
+          "mergeEvidenceUrl": "https://github.com/woo36511-cpu/derma-match/blob/430fd246852db71a0340a7b30e2c9aa6a8d4efc9/src/data/officialProductPhotos.json"
         }
       },
       "limitations": "ready는 공식 판매 상세 및 동일 SKU 표시 처방 인계 근거의 상태다. 증정 포함 사진은 단품 대표로 승인하지 않았다. 현행 처방과 완제품 시험 로트, 개인 적합성·병용 및 체감 점수는 별도 검수 대상이다."
+    },
+    {
+      "lookupId": "lookup:drmelaxin:2636",
+      "domesticSku": "2636",
+      "name": "닥터멜락신 [499][모공/진정케어] 칵톡스 포어 릴리프 4종",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T18:18:25.089Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://melaxin.com/product/499%EB%AA%A8%EA%B3%B5%EC%A7%84%EC%A0%95%EC%BC%80%EC%96%B4-%EC%B9%B5%ED%86%A1%EC%8A%A4-%ED%8F%AC%EC%96%B4-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EB%9E%A9%ED%95%91%EB%A7%88%EC%8A%A4%ED%81%AC-%ED%95%84%EC%83%B7-%EC%B9%B5%ED%86%A1%EC%8A%A4-%EC%84%B8%EB%9F%BC/2636/",
+          "kind": "official_domestic_product_bundle_detail"
+        },
+        {
+          "url": "https://melaxin.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "public_official_collection_run"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/332",
+          "kind": "existing_review_queue_scope_reference"
+        }
+      ],
+      "findings": {
+        "brand": "닥터멜락신",
+        "market": "KR",
+        "recordedCategory": "cleanser",
+        "officialPath": "https://melaxin.com/product/499%EB%AA%A8%EA%B3%B5%EC%A7%84%EC%A0%95%EC%BC%80%EC%96%B4-%EC%B9%B5%ED%86%A1%EC%8A%A4-%ED%8F%AC%EC%96%B4-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EB%9E%A9%ED%95%91%EB%A7%88%EC%8A%A4%ED%81%AC-%ED%95%84%EC%83%B7-%EC%B9%B5%ED%86%A1%EC%8A%A4-%EC%84%B8%EB%9F%BC/2636/",
+        "packageType": "공식 필수 옵션 4종 세트",
+        "components": [
+          {
+            "name": "칵톡스 포어 릴리프 스크럽 클렌징 오일",
+            "count": 1
+          },
+          {
+            "name": "칵톡스 포어 릴리프 젤리 세럼 미스트",
+            "count": 1
+          },
+          {
+            "name": "칵톡스 포어 릴리프 랩핑마스크",
+            "count": 1
+          },
+          {
+            "name": "필샷 각질케어 칵톡스 세럼",
+            "count": 1
+          }
+        ],
+        "identityMatch": "기존 검색 ID와 국내 공식 상품 번호가 일치한다. 공식 공개 상세 HTTP 200의 필수 옵션에 4개 제품을 각 1개로 담는 선택만 표시됐다.",
+        "saleStatus": "공식 상세 구조화 데이터 InStock. 공식 상품명 및 옵션 기준 국내 4종 기획 상세다. 결제 및 재고 수량은 미확인.",
+        "hydrationFit": "세트 한 가지로 수분감·유효성분·효능을 배정하지 않는다. 구성품 단품의 사용 부위·공식 처방·용량·적합도는 각각 검수 대상.",
+        "catalogMatch": "최신 main 430fd24 및 운영 공개 검색 자료에 이 ID 확인. 기존 카테고리 cleanser에 단품처럼 분류된다. 최신 공식 원문의 장바구니 필수 옵션에 따른 범위 판정 문제를 최종 검수에 넘긴다.",
+        "handoff": "기초 단품 검색·추천 범위를 재검수한다. 이 세트의 원본 ID와 사용자 이력 연결을 보존하고 구성품별 단품 식별자를 별도 공식 상세로 확인한다."
+      },
+      "limitations": "ready는 공식 옵션 구성의 근거 상태다. 세트 공통 단일 용량·처방은 부여하지 않았다. 결제나 재고 수량, 구성품 개별 SKU 및 처방, 단종 여부는 미확인."
+    },
+    {
+      "lookupId": "lookup:drmelaxin:2637",
+      "domesticSku": "2637",
+      "name": "닥터멜락신 [499][각질/결광케어] 필샷 고마쥬 흑미 4종",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T18:18:25.089Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://melaxin.com/product/499%EA%B0%81%EC%A7%88%EA%B2%B0%EA%B4%91%EC%BC%80%EC%96%B4-%ED%95%84%EC%83%B7-%EA%B3%A0%EB%A7%88%EC%A5%AC-%ED%9D%91%EB%AF%B8-%EC%95%B0%ED%94%8C-%EC%8C%80-%EC%84%B8%EB%9F%BC-%EC%8C%80-%ED%86%A0%EB%84%88-%ED%9D%91%EB%AF%B8-%ED%9C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80/2637/",
+          "kind": "official_domestic_product_bundle_detail"
+        },
+        {
+          "url": "https://melaxin.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "public_official_collection_run"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/332",
+          "kind": "existing_review_queue_scope_reference"
+        }
+      ],
+      "findings": {
+        "brand": "닥터멜락신",
+        "market": "KR",
+        "recordedCategory": "cleanser",
+        "officialPath": "https://melaxin.com/product/499%EA%B0%81%EC%A7%88%EA%B2%B0%EA%B4%91%EC%BC%80%EC%96%B4-%ED%95%84%EC%83%B7-%EA%B3%A0%EB%A7%88%EC%A5%AC-%ED%9D%91%EB%AF%B8-%EC%95%B0%ED%94%8C-%EC%8C%80-%EC%84%B8%EB%9F%BC-%EC%8C%80-%ED%86%A0%EB%84%88-%ED%9D%91%EB%AF%B8-%ED%9C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80/2637/",
+        "packageType": "공식 필수 옵션 4종 세트",
+        "components": [
+          {
+            "name": "필샷 고마쥬 흑미 앰플",
+            "count": 1
+          },
+          {
+            "name": "필샷 쌀 세럼",
+            "count": 1
+          },
+          {
+            "name": "필샷 백미 토너",
+            "count": 1
+          },
+          {
+            "name": "필샷 흑미 휩 클렌저",
+            "count": 1
+          }
+        ],
+        "identityMatch": "기존 검색 ID와 국내 공식 상품 번호가 일치한다. 공식 공개 상세 HTTP 200의 필수 옵션에 4개 제품을 각 1개로 담는 선택만 표시됐다.",
+        "saleStatus": "공식 상세 구조화 데이터 InStock. 공식 상품명 및 옵션 기준 국내 4종 기획 상세다. 결제 및 재고 수량은 미확인.",
+        "hydrationFit": "세트 한 가지로 수분감·유효성분·효능을 배정하지 않는다. 구성품 단품의 사용 부위·공식 처방·용량·적합도는 각각 검수 대상.",
+        "catalogMatch": "최신 main 430fd24 및 운영 공개 검색 자료에 이 ID 확인. 기존 카테고리 cleanser에 단품처럼 분류된다. 최신 공식 원문의 장바구니 필수 옵션에 따른 범위 판정 문제를 최종 검수에 넘긴다.",
+        "handoff": "기초 단품 검색·추천 범위를 재검수한다. 이 세트의 원본 ID와 사용자 이력 연결을 보존하고 구성품별 단품 식별자를 별도 공식 상세로 확인한다."
+      },
+      "limitations": "ready는 공식 옵션 구성의 근거 상태다. 세트 공통 단일 용량·처방은 부여하지 않았다. 결제나 재고 수량, 구성품 개별 SKU 및 처방, 단종 여부는 미확인."
+    },
+    {
+      "lookupId": "lookup:drmelaxin:2638",
+      "domesticSku": "2638",
+      "name": "닥터멜락신 [499][피부톤/흔적케어] 코직애씨드 터메릭 4종",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T18:18:25.089Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://melaxin.com/product/499%ED%94%BC%EB%B6%80%ED%86%A4%ED%9D%94%EC%A0%81%EC%BC%80%EC%96%B4-%EC%BD%94%EC%A7%81%EC%95%A0%EC%94%A8%EB%93%9C-%ED%84%B0%EB%A9%94%EB%A6%AD-%ED%86%A0%EB%84%88-%EC%84%B8%EB%9F%BC-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-%ED%95%84%EC%83%B7-%EC%BD%94%EC%A7%81-%EC%84%B8%EB%9F%BC/2638/",
+          "kind": "official_domestic_product_bundle_detail"
+        },
+        {
+          "url": "https://melaxin.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "public_official_collection_run"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/332",
+          "kind": "existing_review_queue_scope_reference"
+        }
+      ],
+      "findings": {
+        "brand": "닥터멜락신",
+        "market": "KR",
+        "recordedCategory": "toner",
+        "officialPath": "https://melaxin.com/product/499%ED%94%BC%EB%B6%80%ED%86%A4%ED%9D%94%EC%A0%81%EC%BC%80%EC%96%B4-%EC%BD%94%EC%A7%81%EC%95%A0%EC%94%A8%EB%93%9C-%ED%84%B0%EB%A9%94%EB%A6%AD-%ED%86%A0%EB%84%88-%EC%84%B8%EB%9F%BC-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-%ED%95%84%EC%83%B7-%EC%BD%94%EC%A7%81-%EC%84%B8%EB%9F%BC/2638/",
+        "packageType": "공식 필수 옵션 4종 세트",
+        "components": [
+          {
+            "name": "코직애씨드 터메릭 토너",
+            "count": 1
+          },
+          {
+            "name": "코직애씨드 터메릭 세럼",
+            "count": 1
+          },
+          {
+            "name": "TX 코직애씨드 터메릭 토너 패드",
+            "count": 1
+          },
+          {
+            "name": "필샷 코직애씨드 터메릭 세럼",
+            "count": 1
+          }
+        ],
+        "identityMatch": "기존 검색 ID와 국내 공식 상품 번호가 일치한다. 공식 공개 상세 HTTP 200의 필수 옵션에 4개 제품을 각 1개로 담는 선택만 표시됐다.",
+        "saleStatus": "공식 상세 구조화 데이터 InStock. 공식 상품명 및 옵션 기준 국내 4종 기획 상세다. 결제 및 재고 수량은 미확인.",
+        "hydrationFit": "세트 한 가지로 수분감·유효성분·효능을 배정하지 않는다. 구성품 단품의 사용 부위·공식 처방·용량·적합도는 각각 검수 대상.",
+        "catalogMatch": "최신 main 430fd24 및 운영 공개 검색 자료에 이 ID 확인. 기존 카테고리 toner에 단품처럼 분류된다. 최신 공식 원문의 장바구니 필수 옵션에 따른 범위 판정 문제를 최종 검수에 넘긴다.",
+        "handoff": "기초 단품 검색·추천 범위를 재검수한다. 이 세트의 원본 ID와 사용자 이력 연결을 보존하고 구성품별 단품 식별자를 별도 공식 상세로 확인한다."
+      },
+      "limitations": "ready는 공식 옵션 구성의 근거 상태다. 세트 공통 단일 용량·처방은 부여하지 않았다. 결제나 재고 수량, 구성품 개별 SKU 및 처방, 단종 여부는 미확인."
+    },
+    {
+      "lookupId": "lookup:bioderma:1361",
+      "domesticSku": "1361",
+      "name": "바이오더마 세비엄 로션",
+      "volume": "200mL",
+      "formulaVersion": "2b1480387668f9a72b968c124aa7ce3a2248c8a917b748ac42382737d23e63e8",
+      "checkedAt": "2026-12-01T18:18:25.089Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1361",
+          "kind": "official_domestic_product_and_ingredient_disclosure"
+        },
+        {
+          "url": "https://naosmall.kr/web/product/extra/big/202604/d408142b709157b846bacb128a129ceb.png",
+          "kind": "reused_official_gallery_single_product_front_image"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/430fd246852db71a0340a7b30e2c9aa6a8d4efc9/src/data/officialProductPhotos.json",
+          "kind": "merged_verified_domestic_primary_photo"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "public_official_formula_review_run"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1535287/",
+          "kind": "ingredient_human_study_crosscheck"
+        }
+      ],
+      "findings": {
+        "brand": "바이오더마",
+        "market": "KR",
+        "category": "toner",
+        "issuer": "나오스코리아 (유)",
+        "hydrationFit": "유분이 있으면서 세안 후 당기는 성인 피부에서 토너 단계의 보습 보조 후보. 수분 강도·마무리·피부 상태별 적합도 미확인.",
+        "actives": "세안 후 화장솜으로 바르고 남기는 얼굴 토너. 글리세린·프로판다이올·소듐하이알루로네이트는 보습 조성 단서다. 살리실릭애씨드는 각질 관리 목적의 적용 검토 성분이며 농도 미공개. 별도 농도의 용액이나 패드 연구(PMID 1535287)를 이 완제품 효과로 적용하지 않는다. 향료 표시와 자극·병용 적합도는 최종 검수에서 대조한다.",
+        "objectiveHydration": "동일 국내 배치의 완제품 보습량과 대조군 미확인.",
+        "perceivedHydrationAndFinish": "허용 및 동일 처방의 후기 0건 채택. 체감 수분감·마무리 미확인.",
+        "identityMatch": "공식 SKU 1361의 로션 표시, 200mL 및 얼굴용 토너 사용법 일치. 공식 전성분 22개 표시를 최신 main 및 공식 수집 보고서 처방과 대조했다. 최신 main 및 실제 운영 공개 검색 자료에서 lookup:bioderma:1361이 확인된다.",
+        "disclosure": {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1361",
+          "sourceType": "official_domestic_brand_page",
+          "domesticSku": "1361",
+          "issuer": "나오스코리아 (유)",
+          "checkedAt": "2026-12-01T18:18:25.089Z"
+        },
+        "purchaseDetail": {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1361",
+          "domesticSku": "1361",
+          "checkedAt": "2026-12-01T18:18:25.089Z",
+          "publicSaleStatus": "InStock, 바로 구매 버튼 활성",
+          "configuration": "본품 200mL, 콧토 화장솜과 세비엄 포어리파이너 5mL 두 개 증정"
+        },
+        "representativeImage": {
+          "url": "https://naosmall.kr/web/product/extra/big/202604/d408142b709157b846bacb128a129ceb.png",
+          "scope": "동일 공식 상세 갤러리의 본품 단독 사진",
+          "evidenceCheckedAt": "2026-12-02T02:41:00+09:00",
+          "note": "#331에 병합된 동일 사진 인계 근거 재사용. 운영 반영 확인은 별도."
+        },
+        "evidenceReuse": {
+          "formulaReviewCheckedAt": "2026-11-30T00:18:39.634Z",
+          "photoHandoffCheckedAt": "2026-12-02T02:41:00+09:00",
+          "scope": "동일 국내 1361의 저장소 처방, 공식 제품 사진 및 구매 링크."
+        }
+      },
+      "limitations": "ready는 현행 판매 상세·표시 전성분 근거 상태다. 실제 결제·구매 수량, 피부별 보습 강도와 유효성분 농도, 추천 적합성은 미확인."
     }
   ]
 }
