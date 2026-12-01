@@ -465,6 +465,7 @@ test("follows category pages and nested official sitemaps without leaving the au
     "/category/face/12/?page=2": card(2, "진정 세럼 30ml") +
       '<a rel="next" href="/product/list.html?cate_no=12&amp;page=3">다음</a>',
     "/product/list.html?cate_no=12&page=3": card(3, "보습 크림 50ml") +
+      '<nav><a href="#none">다음 페이지</a><a class="last" href="#none">마지막 페이지</a></nav>' +
       '<a rel="next" href="/product/list.html?cate_no=12&amp;page=4">다음</a>',
     "/sitemap.xml": sitemap([`${root}/nested.xml`, "https://othershop.com/feed.xml"]),
     "/nested.xml": sitemap([`${root}/products.xml`]),
@@ -638,6 +639,7 @@ test("Curest keeps domestic facial singles and skips explicit export and topical
     <url><loc>https://www.curest.co.kr/product/큐어레스트-하이드레이팅-앰플-30ml/38/</loc></url>
     <url><loc>https://www.curest.co.kr/product/큐어레스트-수출용-하이드레이팅-토너-200ml/119/</loc></url>
     <url><loc>https://www.curest.co.kr/product/큐어레스트-닥터페인-핫-크림/15/</loc></url>
+    <url><loc>https://www.curest.co.kr/product/큐어레스트-비건-앰플-패밀리/44/</loc></url>
   </urlset>`;
   assert.deepEqual(extractOfficialListings(sitemap, "curest", store, true).map(p => p.id),
     ["lookup:curest:34", "lookup:curest:38"]);

@@ -311,7 +311,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     if (!/^리더스(?:코스메틱)?\s+/u.test(name) || /바세린|풋\s*크림|\s\+\s|\d+\s*개/u.test(name)) return null;
     name = name.replace(/^리더스(?:코스메틱)?\s+/u, "");
   }
-  if (storeKey === "curest" && /수출\s*용|닥터페인/u.test(name)) return null;
+  if (storeKey === "curest" && /수출\s*용|닥터페인|비건\s*앰플\s*패밀리/u.test(name)) return null;
   if (storeKey === "phymongshe") {
     name = name.replace(/^\[BEST\]\s*/iu, "");
     if (/노 워시 필 크림|서포트 (?:요철|엘라스틱) 패드|패드 용기/u.test(name)) return null;
@@ -903,15 +903,18 @@ export function catalogPageLinks(source, current, sitemap) {
   let unresolved = false;
   for (const node of document) {
     if (node.nodeName !== "a" && node.nodeName !== "link" && node.nodeName !== "button") continue;
+    const href = attr(node, "href");
     const next = /(?:^|\s)next(?:\s|$)/i.test(attr(node, "rel") ?? "") ||
       /^(?:다음(?:\s*페이지)?|더 보기|더보기|next(?: page)?|load more)$/iu.test(
         (attr(node, "aria-label") || attr(node, "title") || textOf(node)).trim());
-    const url = catalogLink(attr(node, "href"), current);
+    const url = catalogLink(href, current);
     const page = url && [...url.searchParams].filter(([name]) => pageParameter(name));
     if (page?.length === 1 && /^[1-9]\d{0,5}$/.test(page[0][1]) && listingScope(url) === scope) {
       extra.add(queryPath(url));
     } else if (next && attr(node, "disabled") === undefined && attr(node, "aria-disabled") !== "true") {
-      if (!url || listingScope(url) === scope || /^(?:\s|$)/.test(attr(node, "href") ?? "")) unresolved = true;
+      const endOfList = href === "#none" && !attr(node, "onclick") && children(node.parentNode).some(sibling =>
+        sibling !== node && (attr(sibling, "class") ?? "").split(/\s+/).includes("last") && attr(sibling, "href") === "#none");
+      if (!endOfList && (!url || listingScope(url) === scope)) unresolved = true;
     }
   }
   return { extra, unresolved };
@@ -975,7 +978,7 @@ export async function collectStoreCatalog(key, store, readPage, robots, onDiscon
     }
   }
   coverage.fetchedListings = products.size;
-  coverage.listedPathsExhausted = coverage.checkedPages > 0 &&
+  coverage.listedPathsExhausted = coverage.usefulPages > 0 &&
     ![coverage.blockedPaths, coverage.unavailablePaths, coverage.unsupportedPaths, coverage.deferredPaths].some(paths => paths.length);
   return { products, coverage };
 }
