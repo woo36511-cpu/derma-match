@@ -6111,12 +6111,12 @@
       },
       {
         "name": "마데카식애씨드",
-        "concentration": 4e-05,
+        "concentration": 0.00004,
         "unit": "ppm"
       },
       {
         "name": "아시아틱애씨드",
-        "concentration": 3e-05,
+        "concentration": 0.00003,
         "unit": "ppm"
       }
     ]
@@ -6902,8 +6902,6 @@
     "legacyLookupIds": [
       "lookup:rdrd:36"
     ],
-    "hydrationLevel": 6,
-    "texture": "light",
     "concerns": [
       "hydration"
     ],
@@ -6938,23 +6936,19 @@
       "하이드롤라이즈드하이알루로닉애씨드",
       "소듐아세틸레이티드하이알루로네이트",
       "하이드록시프로필트라이모늄하이알루로네이트",
-      "풀스애플민트잎추출물",
+      "폴스애플민트잎추출물",
       "녹차추출물",
       "타임잎추출물"
     ],
-    "careProfile": {
-      "hydrationSupport": 4,
-      "lightweightFit": 7,
-      "soothingSupport": 0,
-      "congestionSupport": 0,
-      "barrierSupport": 0
-    },
     "catalogAudit": {
-      "reviewedAt": "2026-11-22",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "공식 상품고시의 펌프 사용법과 거품 토너 제형을 확인해 세안 후 가볍게 덧바르는 수분 단계로 내부 평가했어요."
+      "careProfileNote": "공식몰의 거품 제형과 브랜드 일시적 자극 시험을 확인했다. 피부 상태별 체감 수분감, 보습의 지속성, 지성·당김별 점수의 근거가 부족해 추천 보류.",
+      "remainingGaps": [
+        "matched_hydration_evidence",
+        "perceived_hydration_and_finish"
+      ]
     },
     "evidence": {
       "evidenceLevel": "formula_verified",
@@ -6963,7 +6957,7 @@
       "domesticFormulaVerified": true,
       "fullIngredientsVerified": true,
       "fullIngredientsMarket": "domestic_official",
-      "lastVerifiedAt": "2026-11-22",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "url": "https://rdrd.co.kr/product/detail.html?product_no=36",
@@ -6974,7 +6968,7 @@
           "sourceType": "official_domestic_ingredient_label"
         }
       ],
-      "note": "국내 공식몰 상품번호 36의 레드 애플 단품 95g 상품고시를 대조했어요.",
+      "note": "국내 공식몰 상품번호 36의 단품 95g과 책임판매업자 고시의 표시 성분 28개를 대조했습니다.",
       "priceVerified": false,
       "purchaseLinkVerified": true
     },
@@ -6982,8 +6976,8 @@
       "중성",
       "복합성"
     ],
-    "description": "세안 뒤 가벼운 수분 단계를 원할 때 손으로 펴 바르는 거품 토너예요.",
-    "shortReason": "세안 뒤 거품 토너로 가볍게 수분 보충",
+    "description": "세안 뒤 펌프로 덜어 얼굴에 펴 바르는 거품 토너예요.",
+    "shortReason": "세안 후 바르는 거품 토너입니다. 피부 상태별 수분감과 마무리감을 검수 중입니다.",
     "caution": [
       "향료와 애플민트잎·타임잎 추출물이 든 제품에 반응한 적이 있으면 피하세요.",
       "상처 난 부위와 눈 주변은 피하고, 따가움이나 붉어짐이 생기면 중단해요."

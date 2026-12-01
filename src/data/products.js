@@ -1974,7 +1974,7 @@ export const products = [
       "concentrationDisclosure": "not_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
@@ -1983,8 +1983,6 @@ export const products = [
       ],
       "note": "국내 듀오+M 40ml 처방입니다. 미국 벤조일퍼옥사이드 제품 및 과거 듀오 처방과 구분합니다. 피지·각질·모공 부피 시험은 브랜드 요약이며 여드름 치료/영구적인 모공 축소 근거가 아닙니다."
     },
-    "hydrationLevel": 7,
-    "texture": "light",
     "concerns": [
       "sebum",
       "deadskin",
@@ -2012,10 +2010,11 @@ export const products = [
     ],
     "price": 0,
     "volume": "40ml",
-    "shortReason": "피지·거친 피부결 관리용으로 별도 고려",
+    "shortReason": "살리실산·LHA·나이아신아마이드를 표시한 트러블 관리용 에센스입니다. 처방 근거와 피부 적합도를 검수 중입니다.",
     "caution": [
-      "민감 피부는 자극을 느낄 수 있음",
-      "입문자는 빈도 조절이 필요함"
+      "눈 주위와 상처 부위를 피합니다.",
+      "살리실산·LHA가 들어 있으므로 각질 제거제나 레티노이드를 같은 루틴에서 처음 병용할 때는 자극에 주의합니다.",
+      "붉어짐·따가움이 지속되면 사용을 중단합니다."
     ],
     "ratingTags": [
       "트러블",
@@ -2031,12 +2030,12 @@ export const products = [
     "usage": {
       "when": "스킨케어 마지막 단계 / 아침·저녁",
       "howToUse": [
-        "토너와 세럼 사용 후 적당량을 덜어냅니다.",
-        "얼굴 전체에 얇게 펴 바릅니다.",
-        "건조한 부위는 한 번 더 덧바릅니다."
+        "스킨케어 단계에서 얼굴에 적당량을 얇게 펴 바릅니다."
       ],
       "caution": [
-        "지성 피부는 처음부터 많은 양을 바르면 답답할 수 있습니다."
+        "눈 주위와 상처 부위를 피합니다.",
+        "살리실산·LHA가 들어 있으므로 각질 제거제나 레티노이드를 같은 루틴에서 처음 병용할 때는 자극에 주의합니다.",
+        "붉어짐·따가움이 지속되면 사용을 중단합니다."
       ]
     },
     "fullIngredients": [
@@ -2104,13 +2103,6 @@ export const products = [
         "sourceType": "official_full_ingredient_list"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 3,
-      "lightweightFit": 8,
-      "soothingSupport": 2,
-      "congestionSupport": 4,
-      "barrierSupport": 1
-    },
     "clinicalEvidence": {
       "sourceType": "brand_reported_human_study",
       "humanStudyAvailable": true,
@@ -2130,6 +2122,15 @@ export const products = [
           "institute": null,
           "populationScope": "37~59세 여성",
           "note": "브랜드 상세 이미지 수치입니다. 여드름 치료나 영구적 모공 축소 근거로 사용하지 않습니다."
+        },
+        {
+          "sourceType": "peer_reviewed_randomized_comparative_study",
+          "url": "https://doi.org/10.1111/jocd.16052",
+          "sampleSize": 150,
+          "duration": "56일, 1일 2회",
+          "populationScope": "18~40세 경증·중등도 여드름 대상자",
+          "endpoint": "IGA, GEA 및 병변 수",
+          "note": "개발사 관련 비교 연구. 살리실산·LHA·나이아신아마이드 등을 함유한 DC-Eff와 5% 벤조일퍼옥사이드 겔을 비교했다. 현행 국내 40ml와 전체 처방 및 농도 동일성 미확인."
         }
       ],
       "note": "국내 듀오+M 공식 자료 기준입니다. 미국 BP 제품과 구분합니다."
@@ -2142,22 +2143,21 @@ export const products = [
       "note": "국내 듀오+M 40ml 처방입니다. 미국 벤조일퍼옥사이드 제품 및 과거 듀오 처방과 구분합니다. 피지·각질·모공 부피 시험은 브랜드 요약이며 여드름 치료/영구적인 모공 축소 근거가 아닙니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
         "brand_reported_human_evidence",
-        "internal_care_profile",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "국내 단품과 전성분을 대조했다. 유사 성분의 크림 인체 논문과 국내 처방 일치, 제품 보습·마무리감 및 병용 자극 근거는 미확인이다.",
       "remainingGaps": [
-        "purchase_link",
-        "price"
+        "study_domestic_formula_match",
+        "hydration_and_finish",
+        "combined_exfoliant_tolerance"
       ]
     }
   },
