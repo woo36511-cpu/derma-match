@@ -546,6 +546,24 @@
       "evidencePath": "data/product-discovery-review-ledger.json",
       "sourceUrl": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
       "reason": "올리브영 레드 옵션 본품의 출고 라벨·GTIN과 공식 135 및 시험 시료를 대조한다."
+    },
+    {
+      "id": "lookup:etude:31573",
+      "name": "에뛰드 수분가득 콜라겐 에센스",
+      "volume": "80ml",
+      "version": "국내 공식 31573의 80mL 표시 처방 SHA-256 10b2d44c6c273a4f23b0bda655786f3e616b47ed0f30bc82da33755b4ae5e69e",
+      "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/4cc298e6474b388aa1119f1f5784a525ccccc87f/data/catalog-evidence-handoff.json",
+      "reason": "동일 국내 처방의 얼굴 수분·내약성, 당김·유분별 적합도와 허용된 동일 버전 체감 보습·마무리감 자료를 확인한다."
+    },
+    {
+      "id": "oy-A000000250100",
+      "name": "라로슈포제 에빠끌라 딥 클렌징 포밍 크림",
+      "volume": "125ml",
+      "version": "국내 공식 4419 표시 12개, 올리브영 출고 본품 처방 미확인",
+      "sourceUrl": "https://www.larocheposay.co.kr/product/view/4419.do",
+      "evidencePath": "data/product-discovery-review-ledger.json",
+      "reason": "올리브영 국내 125mL 본품의 GTIN 또는 전체 라벨을 공식 4419·표시 전성분 12개와 연결한다. 세안 후 당김·유분·수분량·자극과 허용된 동일 버전 후기를 별도 확인한다."
     }
   ],
   "records": [
@@ -8199,6 +8217,290 @@
       },
       "caution": "공식 표시대로 눈 주위와 상처 부위를 피한다. 첩포 결과를 실제 얼굴 스크럽·눈 내약성으로 적용하지 않는다.",
       "reason": "공식 SKU 135와 올리브영 레드 옵션을 제품명·120mL 기준으로 대조했다. 올리브영 출고 본품과 시험 시료를 라벨·GTIN에 연결하기 전 보류한다."
+    },
+    {
+      "id": "oy-A000000263427",
+      "name": "라곰 셀럽 젤 투 워터 클렌저",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "신세계쇼핑 1000136538 / 올리브영 A000000263427",
+        "volume": "170ml",
+        "formulaSha256": "5639419c10f40547aa31d9dbad9fc872ea44b139812e2dc3b0279adee27125d4",
+        "label": "코스메카코리아 제조·스킨메드인터내셔널 책임판매 국내 신세계쇼핑 170mL×2의 본품 전성분 20개. 올리브영 기획 출고 버전 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://m.shinsegaetvshopping.com/display/detail/1000136538",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_170ml_double_pack_statutory_20_ingredient_disclosure_nonfunctional"
+        },
+        {
+          "url": "https://lagom.kr/product/detail.html?cate_no=47&display_group=1&product_no=10",
+          "checkedAt": "2026-12-02",
+          "status": "official_220ml_same_display_order_other_size_crosscheck_only"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263427",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_same_named_170ml_double_pack_shipped_version_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000000263427, sourceKey oliveyoung:A000000263427. 신세계쇼핑 국내 170mL×2 고시에 제품명, 얼굴용 젤, 제조·책임판매업자, 전성분 20개 및 기능성 해당 없음이 표시된다. 공식몰 220mL의 표시 배열과도 일치하지만 별도 규격의 비교 근거다. 올리브영 170mL 기획의 후면 라벨과 GTIN은 미확인이므로 해당 출고품에 적용하지 않았다. 기존 220mL 조회 ID에는 연결하지 않았다."
+    },
+    {
+      "id": "oy-A000000189875",
+      "name": "토리든 다이브인 저분자 히알루론산 클렌징 폼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "토리든 공식 153 / SSG 2097001891841 / 올리브영 A000000189875",
+        "volume": "150ml",
+        "formulaSha256": "6784b8a10068ba5f443f21b99569f702445e1ee5974728c8348c7b435e57c822",
+        "label": "엔코스 제조·토리든 책임판매 국내 공식 판매처 150mL 단품의 전성분 32개. 올리브영 기획 출고 버전 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.torriden.com/goods/goods_view.php?goodsNo=153",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_150ml_face_cleanser_single_identity"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=2097001891841",
+          "checkedAt": "2026-12-02",
+          "status": "brand_authorized_domestic_150ml_single_full_32_ingredient_disclosure"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4413255597",
+          "checkedAt": "2026-12-02",
+          "status": "same_named_domestic_150ml_bundle_display_order_as_secondary_crosscheck"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189875",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_150ml_double_pack_shipped_version_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000000189875, sourceKey oliveyoung:A000000189875. 공식 153에서 동일 이름·150mL 세안폼을 식별했다. 토리든 본사 공식 판매처가 표시된 SSG 단품 고시의 전성분 32개와 엔코스 제조·토리든 책임판매를 확인했다. 동일 규격의 G마켓 1+1 고시는 한 성분의 함량 표기 유무를 분리하면 배열이 일치한다. SSG는 기능성 해당 없음으로 표시한다. 올리브영 기획의 출고 후면 라벨은 미확인이다."
+    },
+    {
+      "id": "lookup:mamonde:65",
+      "name": "마몽드 프로바이오틱스 세라마이드 에멀전",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "마몽드 공식 65 / 아모레몰 60887 / 올리브영 A000000216470",
+        "volume": "150ml",
+        "formulaSha256": "cd836c8222ce6c31e3d9bc986d1e77087a9f4b741f3539cec37fd63274af882e",
+        "label": "마몽드 국내 에멀전 150mL의 전성분 42개. 아리따움 공식 세트의 150mL 에멀전 본품 고시와 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.mamonde.com/product/%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%97%90%EB%A9%80%EC%A0%84/65/",
+          "checkedAt": "2026-12-02",
+          "status": "official_kr_150ml_emulsion_full_42_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110650001172&onlineProdSn=60887",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_amore_150ml_emulsion_single_item_identity"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065464.do?i_sMobileCheck=N&i_sTmType=PC_HIS_BAK",
+          "checkedAt": "2026-12-02",
+          "status": "amore_domestic_set_150ml_emulsion_same_42_ingredient_order"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000216470",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_150ml_single_item_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/161fd5662f19729998802812334706946c90b242/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T06:36:27+09:00",
+          "status": "reused_oliveyoung_150ml_front_single_item_match"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_exact_item_unconfirmed"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_exact_item_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000000216470, sourceKey oliveyoung:A000000216470. 기존 공식 ID 65와 아모레몰 국내 150mL 단품을 대조했다. 마몽드 전성분 42개 배열은 아리따움 세트의 150mL 에멀전 부분과 일치한다. 세트의 주름개선 고시와 별개로 식약처 심사·보고 목록에서 이 에멀전의 품목 번호는 확인되지 않았다. 올리브영 전면·용량 인계를 재사용했고 출고 후면 라벨·로트, 25mL 증정품과 소프너는 확인 범위에서 제외했다."
+    },
+    {
+      "id": "lookup:etude:31573",
+      "lookupIds": [
+        "lookup:etude:31573"
+      ],
+      "name": "에뛰드 수분가득 콜라겐 에센스",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "31573",
+        "volume": "80ml",
+        "formulaSha256": "10b2d44c6c273a4f23b0bda655786f3e616b47ed0f30bc82da33755b4ae5e69e",
+        "label": "코스비전 제조·에뛰드 책임판매의 국내 공식 단품 80mL. 공식 고시, 보존 표시 전성분 19개, 최신 공식 큐·전성분 보고서가 일치.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+          "checkedAt": "2026-12-02",
+          "status": "official_exact_domestic_80ml_19_ingredient_order"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46720453866",
+          "checkedAt": "2026-12-02",
+          "status": "matching_official_catalog_queue_and_formula_hash"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4cc298e6474b388aa1119f1f5784a525ccccc87f/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "matching_80ml_formula_review_sample_unavailable"
+        },
+        {
+          "url": "https://emart.ssg.com/item/itemView.ssg?itemId=1000204891827",
+          "checkedAt": "2026-12-02",
+          "status": "same_domestic_80ml_product_identity"
+        },
+        {
+          "url": "https://doi.org/10.1046/j.1467-2494.2001.00060.x",
+          "checkedAt": "2026-12-02",
+          "status": "different_glycerin_vehicle_human_study"
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.71121",
+          "checkedAt": "2026-12-02",
+          "status": "oral_collagen_study_excluded_for_topical"
+        }
+      ],
+      "moistureFit": {
+        "target": "세안·토너 뒤 당김을 느끼는 성인이 비교할 비세정 보습 에센스 용도. 당김과 유분을 함께 고려한 피부 상태별 적정 단계 미확인.",
+        "textureAndFinish": "공식 에센스 사용법과 제형은 확인. 얼굴 도포 후 가벼움·끈적임·잔여감 미확인.",
+        "perceivedHydration": "현행 국내 80mL의 허용된 동일 처방 후기 표본 미확인.",
+        "objectiveHydration": "동일 완제품·처방의 얼굴 수분량·TEWL·지속시간 및 비교 시험 결과를 확인하지 못했다."
+      },
+      "actives": {
+        "verified": [
+          "하이드롤라이즈드콜라겐",
+          "글리세린",
+          "부틸렌글라이콜",
+          "다이메티콘",
+          "변성알코올",
+          "에탄올"
+        ],
+        "purpose": "보습 조성의 얼굴 에센스 용도를 확인했다. 표시 성분과 함량을 피부 탄력·장벽 개선이나 피부 상태별 보습 점수로 환산하지 않는다.",
+        "concentration": "하이드롤라이즈드콜라겐 513,900ppm 표시. 글리세린·알코올과 콜라겐 원료의 실제 고형분·분자량 미공개.",
+        "application": "토너 후 성인 얼굴에 펴 바르는 비세정 제형. 정량 사용량과 동일 시험의 접촉 시간 미확인."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1046/j.1467-2494.2001.00060.x",
+          "scope": "건강 성인 17명, 20% 글리세린 크림과 기제 크림의 양측 이중맹검 비교. 10일 후 코르네오미터 수분량 증가, TEWL·SLS 반응 차이는 확인되지 않았다. 공개 초록이 이 에센스의 얼굴 부위·도포량을 검증하지 않는다.",
+          "limit": "이 에센스의 글리세린 농도, 기제, 알코올 조성 및 실사용 조건은 시험과 대응하지 않아 완제품 수치와 민감 피부 적합성에 적용하지 않았다."
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.71121",
+          "scope": "경구 배합 콜라겐과 비교 음료의 12주 무작위 이중맹검 비교. 건강 성인 140명 모집, 135명 완료. 얼굴 수분량은 군간 차이가 없었다.",
+          "limit": "경구 배합과 피부 도포 제형은 투여 경로가 다르므로 이 제품의 수분·탄력·안전성 근거에서 제외."
+        }
+      ],
+      "caution": "공식 표시 변성알코올·에탄올과 상처 부위 사용 자제를 기록했다. 알코올 반응 이력이 있는 피부에 대한 내약성과 병용 자극 근거 미확인.",
+      "reviews": {
+        "platforms": [
+          "에뛰드",
+          "화해"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "같은 표시 처방의 사용감 인계 재사용. 동명 두 품목의 후기 기간·처방 대응과 사용 허용 미확인. 본문 검수와 점수 반영 없음."
+      },
+      "reason": "국내 80mL 공식 전성분은 일치한다. 기존 보습 단계와 가벼움 평가를 뒷받침하는 동일 처방의 얼굴 도포 자료와 피부 상태별 마무리감·내약성 근거가 부족해 추천을 보류한다."
+    },
+    {
+      "id": "oy-A000000250100",
+      "name": "라로슈포제 에빠끌라 딥 클렌징 포밍 크림",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "엘오케이 국내 공식 4419 / 올리브영 A000000250100 기획",
+        "volume": "125ml",
+        "formulaSha256": null,
+        "label": "국내 4419 공식 표시 지문 4d9082a5fba0ac0c14e0d2b03595b973096b6d8c2cfec35af8678f3eca2f304a. 발견 기획 출고 본품에는 승계하지 않음.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4419.do",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_official_125ml_12_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/5177.do",
+          "checkedAt": "2026-12-02",
+          "status": "same_125ml_component_12_ingredient_order"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000250100",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_125ml_plus_separate_promotional_items"
+        },
+        {
+          "url": "https://doi.org/10.36849/JDD.9019",
+          "checkedAt": "2026-12-02",
+          "status": "different_2pct_salicylic_acid_rinse_off_trial"
+        }
+      ],
+      "moistureFit": {
+        "target": "유분이 신경 쓰이는 성인 얼굴의 헹굼형 세안용. 세안 후 당김·유분별 수분감 적합도 미확인.",
+        "textureAndFinish": "공식 포밍 크림 세안제 용도. 헹군 후 잔여감·당김 미확인.",
+        "perceivedHydration": "판단 가능한 같은 처방의 허용 후기 없음.",
+        "objectiveHydration": "현재 125mL와 연결되는 세안 후 각질층 수분·TEWL·지속 시간 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "코코-글루코사이드",
+          "살리실릭애씨드",
+          "향료"
+        ],
+        "purpose": "얼굴 세정·피지 제거 용도. 표시 살리실릭애씨드만으로 각질·트러블 개선을 판단하지 않았다. 기능성화장품 심사 해당 없음으로 고시.",
+        "concentration": "살리실릭애씨드 및 글리세린 농도와 완제품 pH 미공개.",
+        "application": "얼굴에 거품 세안 후 씻어내는 제품. 접촉 시간 미확인."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.36849/JDD.9019",
+          "scope": "별도 2% 살리실릭애씨드·고분자 세정 기술 사용 제품. 전완 33명의 5일 시험에서 비교 세안제 대비 TEWL·홍반·건조가 낮았고, 얼굴 35명의 12주 연구에서 4주부터 병변 감소가 보고됐다. 얼굴 연구의 별도 대조군은 공개 초록에서 확인되지 않는다.",
+          "limit": "라로슈포제 국내 제품의 농도·기제·접촉 시간과 같다 볼 근거가 없어 보습, 피지, 트러블 및 자극 결과를 적용하지 않았다."
+        }
+      ],
+      "caution": "향료·살리실릭애씨드 표시. 현행 국내 완제품의 민감 피부 내약성과 병용 자극 미확인.",
+      "reviews": {
+        "platforms": [
+          "라로슈포제 공식몰",
+          "올리브영"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "공개 상품 메타데이터만 확인. 외부 집계 허용, 125mL 본품과 증정품 구분 및 현행 처방·기간 연결이 미확인."
+      },
+      "reason": "공식 4419의 엘오케이(유) 국내 125mL 단품과 공식 5177 세트의 해당 구성품 표시 전성분 12개 순서가 일치한다. 올리브영 발견은 125mL 본품에 에빠듀오·에빠세럼 증정품이 붙은 기획이다. 출고 본품 GTIN·뒷면 라벨과 국내 공식 표시 처방의 연결, 기존 검색 ID 대응은 확인되지 않았다. 동일명 해외 제품이나 증정품을 합치지 않는다."
     }
   ]
 }
