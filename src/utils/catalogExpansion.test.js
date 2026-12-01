@@ -9,6 +9,17 @@ import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
+test.each([
+  ["lookup:iope:65", "40ml"],
+  ["lookup:mixsoon:615", undefined],
+])("out-of-scope %s remains resolvable by ID and is excluded from facial search", (id, volume) => {
+  const saved = getRoutineLookupProduct(id);
+  expect(saved).toMatchObject({ id });
+  expect(saved.volume).toBe(volume);
+  expect(searchRoutineProducts(saved.name).matches.map(product => product.id)).not.toContain(id);
+  expect(getProductEvidenceStatus(saved).eligible).toBe(false);
+});
+
 test("the Make Prem 210 mL cleanser remains searchable without a hydration fit score or recommendation", () => {
   const product = products.find(row => row.id === 30);
   expect(product.hydrationLevel).toBeUndefined();
@@ -133,14 +144,16 @@ test.each([
   }
 });
 
-test("the COSRX 20 mL review holds recommendations and preserves both existing search IDs", () => {
+test("the COSRX 20 mL review resolves both saved IDs to one searchable record", () => {
   const product = products.find(row => row.id === 14);
   expect(product.hydrationLevel).toBeUndefined();
   expect(product.catalogAudit.status).toBe("recheck_hold");
   expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
   expect(buildRoutineSurveyContext("yes", [{ id: 14 }]).serum.band).toBe("unknown");
   expect(searchRoutineProducts("코스알엑스 나이아신아마이드 15 세럼 20ml").matches.map(row => [row.id, row.volume]))
-    .toEqual([[14, "20ml"], ["lookup:cosrx:674", "20ml"]]);
+    .toEqual([[14, "20ml"]]);
+  expect(getRoutineLookupProduct("lookup:cosrx:674")).toMatchObject({ id: 14, volume: "20ml" });
+  expect(searchRoutineProducts("코스알엑스 더 나이아신아마이드 15 세럼 20ml").matches.map(row => row.id)).toEqual([14]);
   for (let level = 1; level <= 10; level++) {
     expect(getRankedProductCandidates("serum", level, { mainConcern: "oiliness" }).map(row => row.id)).not.toContain(14);
   }
