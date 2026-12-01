@@ -1075,6 +1075,393 @@
         ]
       },
       "limitations": "다른 세정 젤의 공개 2% 살리실릭애씨드 연구와 이 제품은 농도·기제·접촉 시간 일치 근거가 없다. 바르는 판테놀·글리세린 시험은 씻어내는 제형의 효과에 적용할 수 없다. CRIS 공식 등록 결과는 접속 장애로 미확인."
+    },
+    {
+      "lookupId": "lookup:drg:9938",
+      "domesticSku": "9938",
+      "name": "닥터지 블랙 스네일 크림",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T15:36:59Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "kind": "market_handoff_identity_and_version_signal"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/321",
+          "kind": "ongoing_review_identity_status"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743302",
+          "kind": "domestic_authorized_single_label"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743302",
+          "kind": "brand_supplied_public_trial_summary"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000565935676",
+          "kind": "previous_bundle_disclosure_comparison"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Dr.G%20Black%20Snail%22%20OR%20%22Black%20Snail%20Emulsion%22%20OR%20%22Black%20Snail%20Cream%22%20OR%20%22%EA%B3%A0%EC%9A%B4%EC%84%B8%EC%83%81%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1%22%20OR%20%22%EB%B8%94%EB%9E%99%20%EC%8A%A4%EB%84%A4%EC%9D%BC%22&pageSize=1&countTotal=true",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "73b8ed2858572c263ab45a8567fd04bf6d4b2233",
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "officialWorkflow": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "latestAvailableQueueAndFormula": "46673994872 공식 수집의 국내 lookup·용량을 대조했다. 해당 처방 자동 일치는 미확인이고, 수동 원장 및 관련 PR 근거를 구분했다."
+        },
+        "hydration": {
+          "target": "피부 당김·유분별 적합도 단계 미확인.",
+          "finishedProduct": "현행 국내 동일 처방의 객관적 보습량·TEWL 판정 미확인.",
+          "perceivedAndFinish": "동일 처방의 체감 수분감·마무리감 독립 검증 미확인."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Dr.G%20Black%20Snail%22%20OR%20%22Black%20Snail%20Emulsion%22%20OR%20%22Black%20Snail%20Cream%22%20OR%20%22%EA%B3%A0%EC%9A%B4%EC%84%B8%EC%83%81%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1%22%20OR%20%22%EB%B8%94%EB%9E%99%20%EC%8A%A4%EB%84%A4%EC%9D%BC%22&pageSize=1&countTotal=true",
+            "matched": 0,
+            "scope": "정확 상품명 및 한·영 브랜드·판매사 키워드 OR 검색. 0건은 이 검색 범위에 한정한다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "공개 검색 색인에서 제품과 연결된 등록을 못 찾았다. CRIS 직접 접속은 시간 초과 뒤 1회 재시도에서 HTTP 503. 내부 조회 결과 미확인."
+          },
+          "reportSearch": "제조사·공식 판매처·공개 시험기관 및 피어리뷰 출처를 찾았다. 동일 처방과 연결되는 전체 시험 보고서/보고서 번호, 개발 코드 또는 임상 결과 등록번호는 미확인."
+        },
+        "reusedEvidence": {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T14:25:59.274Z",
+          "match": "기존 lookup·SKU 9938과 현행 국내 판매처 50mL를 이름·제형·용량으로 대응했다. 배치와 바코드 연결 없이 시험에 귀속하지 않았다."
+        },
+        "domesticIdentity": {
+          "retailerSku": "1103743302",
+          "volume": "50ml",
+          "issuer": "엘오케이(유)",
+          "manufacturer": "한국콜마",
+          "use": "스킨케어 마지막 단계에 바르는 얼굴 크림, 씻지 않음. 1회 양·시험 접촉시간 미공개.",
+          "observedCurrentLabel": "글리세린, 소듐하이알루로네이트, 나이아신아마이드, 달팽이점액여과물 2,000ppm. 글리세린 및 나이아신아마이드 농도 미공개.",
+          "versionLimit": "이전 9938과 현행 GS 단품의 제조 배치·바코드 연결 미확인. 기존 SSG 묶음 성분 배열·표시가 달라 처방 승계 보류."
+        },
+        "finishedProductTrials": [
+          {
+            "kind": "공식 판매처의 브랜드 제공 결과 요약",
+            "source": "https://m.gsshop.com/prd/prd.gs?prdid=1103743302",
+            "institute": "P&K피부임상연구센터",
+            "start": "2021-11-18",
+            "end": "2021-12-24",
+            "population": "만 29~50세 성인 여성 20명",
+            "duration": "사용 4주 후 1주 중단",
+            "endpoint": "피부 수분 유지력",
+            "result": "브랜드가 개선을 표시했다. 도표의 129% 표시 정의·실측량·분산 원문 미확인.",
+            "bodySite": null,
+            "comparator": null,
+            "studyBatch": null,
+            "reportNumber": null,
+            "limit": "시험 부위 상세·도포량·비교군·측정기와 시험 배치가 확인되지 않는다."
+          },
+          {
+            "kind": "자극시험 완료 표시",
+            "institute": "P&K피부임상연구센터",
+            "start": "2023-08-09",
+            "end": "2023-08-11",
+            "population": "성인 남녀 35명",
+            "result": null,
+            "endpoint": "피부 자극",
+            "bodySite": null,
+            "comparator": null,
+            "reportNumber": null
+          },
+          {
+            "kind": "일차 자극시험 표시",
+            "institute": "KC피부임상연구센터",
+            "start": "2017-02-22",
+            "end": "2017-02-24",
+            "population": "성인 여성 33명",
+            "result": null,
+            "endpoint": "일차 자극",
+            "bodySite": null,
+            "comparator": null,
+            "reportNumber": null
+          }
+        ],
+        "studies": [
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+            "doi": "10.1046/j.1467-2494.2001.00060.x",
+            "ingredient": "글리세린",
+            "design": "건강한 17명에서 바르고 남기는 20% 글리세린 크림과 기제 대조를 좌우 이중맹검으로 10일 비교. 공개 초록의 도포 부위·용량 미확인.",
+            "outcomes": "코르네오미터 수분은 증가했고 TEWL과 SLS 자극 민감성 차이는 입증되지 않았다.",
+            "applicability": "국내 단품의 글리세린 농도와 기제, 자극 대상은 이 연구와 일치가 확인되지 않아 완제품 수분 단계나 민감 피부 적합도에 적용할 수 없다."
+          },
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+            "doi": "10.1111/j.1467-2494.2004.00228.x",
+            "ingredient": "나이아신아마이드",
+            "design": "40~60세 백인 여성 50명, 안면 좌우에 바르는 5% 제형과 제형 대조를 무작위 이중눈가림으로 12주 비교.",
+            "outcomes": "색소침착 반점 등 얼굴 외관 지표 개선 보고.",
+            "applicability": "국내 단품의 농도와 제형 일치가 확인되지 않아 색소·보습·민감 피부 효과를 제품에 귀속할 수 없다."
+          }
+        ],
+        "sensitiveSkin": "자극시험 완료 표시는 확인했다. 현행 동일 처방 배치·민감 피부 대상 지정·결과 원문·병용 자극 데이터 미확인."
+      },
+      "limitations": "2021년 수분 결과와 과거 자극시험 표시를 현행 국내 판매 50mL의 보습, 체감, 민감 피부 적합도로 승계할 수 없다. 기존 SKU 9938과 시험품 및 현행 단품의 배치 연결이 필요하다."
+    },
+    {
+      "lookupId": "lookup:drg:4421",
+      "domesticSku": "4421",
+      "name": "닥터지 블랙 스네일 에멀전",
+      "volume": "150ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T15:36:59Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "kind": "market_handoff_identity_and_version_signal"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "kind": "merged_recheck_label_conflict"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/325",
+          "kind": "recheck_disclosure_source"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+          "kind": "brand_supplied_public_trial_summary_and_current_kr_label"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000317703",
+          "kind": "domestic_single_disclosure_crosscheck"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+          "kind": "peer_reviewed_ingredient_human_study"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Dr.G%20Black%20Snail%22%20OR%20%22Black%20Snail%20Emulsion%22%20OR%20%22Black%20Snail%20Cream%22%20OR%20%22%EA%B3%A0%EC%9A%B4%EC%84%B8%EC%83%81%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1%22%20OR%20%22%EB%B8%94%EB%9E%99%20%EC%8A%A4%EB%84%A4%EC%9D%BC%22&pageSize=1&countTotal=true",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "73b8ed2858572c263ab45a8567fd04bf6d4b2233",
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "officialWorkflow": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "latestAvailableQueueAndFormula": "46673994872 공식 수집의 국내 lookup·용량을 대조했다. 해당 처방 자동 일치는 미확인이고, 수동 원장 및 관련 PR 근거를 구분했다."
+        },
+        "hydration": {
+          "target": "피부 당김·유분별 적합도 단계 미확인.",
+          "finishedProduct": "현행 국내 동일 처방의 객관적 보습량·TEWL 판정 미확인.",
+          "perceivedAndFinish": "동일 처방의 체감 수분감·마무리감 독립 검증 미확인."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Dr.G%20Black%20Snail%22%20OR%20%22Black%20Snail%20Emulsion%22%20OR%20%22Black%20Snail%20Cream%22%20OR%20%22%EA%B3%A0%EC%9A%B4%EC%84%B8%EC%83%81%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1%22%20OR%20%22%EB%B8%94%EB%9E%99%20%EC%8A%A4%EB%84%A4%EC%9D%BC%22&pageSize=1&countTotal=true",
+            "matched": 0,
+            "scope": "정확 상품명 및 한·영 브랜드·판매사 키워드 OR 검색. 0건은 이 검색 범위에 한정한다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "공개 검색 색인에서 제품과 연결된 등록을 못 찾았다. CRIS 직접 접속은 시간 초과 뒤 1회 재시도에서 HTTP 503. 내부 조회 결과 미확인."
+          },
+          "reportSearch": "제조사·공식 판매처·공개 시험기관 및 피어리뷰 출처를 찾았다. 동일 처방과 연결되는 전체 시험 보고서/보고서 번호, 개발 코드 또는 임상 결과 등록번호는 미확인."
+        },
+        "reusedEvidence": {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "checkedAt": "2026-12-02",
+          "marketSource": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "match": "원장 #325의 한국콜마·엘오케이 현행 150mL 두 판매 고시 및 이전 SKU 연결 보류를 재사용했다."
+        },
+        "domesticIdentity": {
+          "retailerSkus": [
+            "GS SHOP 1103743318",
+            "컬리 1000317703"
+          ],
+          "volume": "150ml",
+          "issuer": "엘오케이(유)",
+          "manufacturer": "한국콜마",
+          "use": "앰플 뒤 얼굴 피부에 바르고 남기는 에멀전. 정량·시험 접촉 시간 미공개.",
+          "versionLimit": "현행 GS·컬리 성분 배열 33개가 일치하나 원장상 구 4421의 달팽이점액여과물 배치 순서와 현행 고시 순서가 다르다. 현행 11,000ppm 표시와 브랜딩 배너의 20% 표현은 같은 농도로 연결되지 않는다.",
+          "observedCurrentLabel": "글리세린, 나이아신아마이드, 아데노신의 현행 판매 고시 표기. 개별 농도 미확인."
+        },
+        "finishedProductTrials": [
+          {
+            "kind": "공식 판매처의 브랜드 제공 결과 요약",
+            "source": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+            "institute": "KC피부임상연구센터",
+            "start": "2020-01-08",
+            "end": "2020-01-10",
+            "population": "만 19~59세 성인 33명",
+            "endpoint": "피부 자극 지수",
+            "result": "0.00, 해당 시험 기준에서 비자극으로 표기됐다.",
+            "bodySite": null,
+            "comparator": null,
+            "applicationDuration": null,
+            "reportNumber": null,
+            "testFormula": null
+          }
+        ],
+        "studies": [
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+            "doi": "10.1046/j.1467-2494.2001.00060.x",
+            "ingredient": "글리세린",
+            "design": "건강한 17명에서 바르고 남기는 20% 글리세린 크림과 기제 대조를 좌우 이중맹검으로 10일 비교. 공개 초록의 도포 부위·용량 미확인.",
+            "outcomes": "코르네오미터 수분은 증가했고 TEWL과 SLS 자극 민감성 차이는 입증되지 않았다.",
+            "applicability": "국내 단품의 글리세린 농도와 기제, 자극 대상은 이 연구와 일치가 확인되지 않아 완제품 수분 단계나 민감 피부 적합도에 적용할 수 없다."
+          },
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+            "doi": "10.1111/j.1467-2494.2004.00228.x",
+            "ingredient": "나이아신아마이드",
+            "design": "40~60세 백인 여성 50명, 안면 좌우에 바르는 5% 제형과 제형 대조를 무작위 이중눈가림으로 12주 비교.",
+            "outcomes": "색소침착 반점 등 얼굴 외관 지표 개선 보고.",
+            "applicability": "국내 단품의 농도와 제형 일치가 확인되지 않아 색소·보습·민감 피부 효과를 제품에 귀속할 수 없다."
+          }
+        ],
+        "sensitiveSkin": "2020년 단기 자극 지수 0.00은 해당 소개 자료의 값이다. 민감 피부 하위군 및 현행 국내 처방 대응, 얼굴 장기 사용 또는 병용 적합도는 미확인."
+      },
+      "limitations": "현행 국내 150mL에 2020년 시험 배치가 연결되지 않는다. 옴므 150mL SKU 9605는 이름·표시가 다른 별도 제품으로 제외했다."
+    },
+    {
+      "lookupId": "lookup:blancnature:13",
+      "domesticSku": "13",
+      "name": "블랑네이처 아크네 클렌징폼",
+      "volume": "150ml",
+      "formulaVersion": "043ea7f8a95ed9ba7a2d71cff9614e1baddf8a02432bc997d507b7234a57c49f",
+      "checkedAt": "2026-12-01T15:36:59Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "kind": "merged_domestic_sku_formula_identity"
+        },
+        {
+          "url": "https://www.blancnature.co.kr/product/%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4%EC%97%AC%EB%93%9C%EB%A6%84%EA%B7%A0-%ED%96%A5%EA%B7%A0-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/13/",
+          "kind": "official_domestic_single"
+        },
+        {
+          "url": "https://blancnature.co.kr/web/upload/NNEditor/20261103/f22342a2c720eb095bc4bb4c50c634fc.webp",
+          "kind": "official_domestic_disclosure"
+        },
+        {
+          "url": "https://blancnature.co.kr/web/upload/NNEditor/20261103/fabe74783d04b319201bc6286fabfa7a.webp",
+          "kind": "official_domestic_ingredient_artwork"
+        },
+        {
+          "url": "https://blancnature.co.kr/web/upload/NNEditor/20261103/e69294a8172869825e254a5cce6b441b.webp",
+          "kind": "official_rinse_off_contact_directions"
+        },
+        {
+          "url": "https://www.fitscompany.com/%EB%B3%B5%EC%A0%9C-%EC%A1%B0%EC%A7%81%EB%AC%B8%ED%99%94",
+          "kind": "responsible_seller_marketing_and_ph_claim"
+        },
+        {
+          "url": "https://m.blancnature.co.kr/article/qa/6/44899/",
+          "kind": "brand_public_answer_ph_comparison"
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.16328",
+          "kind": "human_study_different_rinse_off_formulation"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Blanc%20Nature%22%20OR%20%22Blancnature%22%20OR%20%22%EB%B8%94%EB%9E%91%EB%84%A4%EC%9D%B4%EC%B2%98%22%20OR%20%22%EC%95%84%ED%81%AC%EB%84%A4%20%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC%22&pageSize=1&countTotal=true",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_search_surface"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainCommit": "73b8ed2858572c263ab45a8567fd04bf6d4b2233",
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "officialWorkflow": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "latestAvailableQueueAndFormula": "46673994872 공식 수집의 국내 lookup·용량을 대조했다. 해당 처방 자동 일치는 미확인이고, 수동 원장 및 관련 PR 근거를 구분했다."
+        },
+        "hydration": {
+          "target": "피부 당김·유분별 적합도 단계 미확인.",
+          "finishedProduct": "현행 국내 동일 처방의 객관적 보습량·TEWL 판정 미확인.",
+          "perceivedAndFinish": "동일 처방의 체감 수분감·마무리감 독립 검증 미확인."
+        },
+        "registrySearch": {
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22Blanc%20Nature%22%20OR%20%22Blancnature%22%20OR%20%22%EB%B8%94%EB%9E%91%EB%84%A4%EC%9D%B4%EC%B2%98%22%20OR%20%22%EC%95%84%ED%81%AC%EB%84%A4%20%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC%22&pageSize=1&countTotal=true",
+            "matched": 0,
+            "scope": "정확 상품명 및 한·영 브랜드·판매사 키워드 OR 검색. 0건은 이 검색 범위에 한정한다."
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "공개 검색 색인에서 제품과 연결된 등록을 못 찾았다. CRIS 직접 접속은 시간 초과 뒤 1회 재시도에서 HTTP 503. 내부 조회 결과 미확인."
+          },
+          "reportSearch": "제조사·공식 판매처·공개 시험기관 및 피어리뷰 출처를 찾았다. 동일 처방과 연결되는 전체 시험 보고서/보고서 번호, 개발 코드 또는 임상 결과 등록번호는 미확인."
+        },
+        "reusedEvidence": {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/73b8ed2858572c263ab45a8567fd04bf6d4b2233/data/catalog-recheck-ledger.json",
+          "checkedAt": "2026-12-02",
+          "match": "main #325의 피츠 국내 SKU 13·150mL 전성분 40개와 공식 이미지 식별 해시를 재사용했다. 올리브영 기획·단품은 배치 미연결."
+        },
+        "domesticIdentity": {
+          "issuer": "(주)피츠",
+          "officialUse": "20~30초 얼굴을 부드럽게 세안한 뒤 씻어냄.",
+          "ingredient": "살리실릭애씨드, 판테놀, 글리세린이 공식 표시됨. 농도 미확인.",
+          "productLabel": "여드름성 피부 완화 기능성 공식 표시. 2차 자료의 번호 2023024348은 식약처 원문 확인 대기.",
+          "ph": "2026-03-06 브랜드 답변은 pH 8, 피츠 회사 소개는 약산성으로 표현한다. 현행 SKU 13의 배치·실측 pH를 미확인으로 유지한다."
+        },
+        "finishedProductTrials": [
+          {
+            "kind": "책임판매업자 마케팅 표시",
+            "endpoint": "여드름 원인균 항균 세정",
+            "result": "99.9% 표시. 시험 식별·기질·대상·비교군·시험시간·현행 SKU 배치 미공개.",
+            "humanEvidence": false,
+            "reportNumber": null
+          }
+        ],
+        "studies": [
+          {
+            "doi": "10.1111/jocd.16328",
+            "url": "https://doi.org/10.1111/jocd.16328",
+            "design": "13~25세 경증~중등도 얼굴 여드름 56명, 다른 2% 살리실릭애씨드·0.2% 징크글루코네이트·0.05% LHA 씻어내는 젤을 매일 28일 사용. 전후 비교 단일군.",
+            "endpoints": "총 얼굴 병변 수·폐쇄면포·구진·유분·국소 내약성.",
+            "result": "총 얼굴 병변 수 기준 대비 28.1% 감소 보고.",
+            "applicability": "다른 완제품의 탐색적 연구로 무대조 및 업체 지원 한계가 있다. SKU 13의 농도·pH 및 시험 제형 접촉 시간의 일치가 확인되지 않아 해당 제품의 효과·민감 피부·보습에 적용할 수 없다."
+          }
+        ],
+        "sensitiveSkin": "동일 처방과 연결되는 민감 피부 대상 인체시험 및 피부 자극 결과 미확인."
+      },
+      "limitations": "책임판매업자 표시의 항균 수치와 다른 세정 젤 연구에서 현행 제품의 임상 효과를 추정할 수 없다. 현행 pH·살리실릭애씨드 농도, 여드름 기능성 번호 및 공개 인체시험 원문이 미확인이다."
     }
   ]
 }
