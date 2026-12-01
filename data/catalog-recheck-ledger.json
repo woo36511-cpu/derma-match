@@ -6689,6 +6689,73 @@
       },
       "caution": "팩 사용과 데일리 세안은 사용 시간과 접촉이 다르다. 민감 피부·자극 적합성은 본품과 동일 처방의 근거 확인이 필요하다.",
       "reason": "한율 공식 SKU 120의 ‘쑥떡팩폼’ 표기, 아모레몰 120mL 본품 및 발견 후보 oy-A000001006133-v1/oliveyoung:A000001006133의 쑥떡 옵션을 연결했다. 이전 검색의 용량 공란에 120mL를 보완한다. 유자 옵션과 증정품을 분리하며 아직 동일 출고 처방과 추천 적합도는 미확인이다."
+    },
+    {
+      "id": "lookup:hanyul:132",
+      "name": "한율 달빛유자 클렌징 톤업 팩폼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "132 / 111651542",
+        "volume": "120ml",
+        "formulaSha256": "7e31f949277bf901cb34bddbd1b19731ef1f3f4ca16bb629df356bb658b717ec",
+        "label": "한율 국내 공식 132의 120mL 얼굴 세안용 본품. 아리따움 국내 유자팩폼 120mL+15mL 고시와 전성분 63개 배열 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://hanyul.com/product/detail.html?product_no=132",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_yuja_120ml_exact_full_63_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065904.do?i_sMobileCheck=N",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_aritaum_120ml_main_unit_matching_order_nonfunctional_disclosure"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006133",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_yuja_variant_in_multi_option_listing_formula_unconfirmed"
+        }
+      ],
+      "reason": "candidateId oy-A000001006133-v2, sourceKey oliveyoung:A000001006133. 한율 공식 제품 코드 111651542와 아리따움의 같은 이름·제형·120mL 유자팩폼 본품 표시를 대조했다. 숫자 안 쉼표를 유지해 전체 배열 63개가 일치한다. 아리따움은 기능성 해당 없음으로 고시한다. 올리브영의 유자 선택 기획에서 실제 출고한 120mL 본품 라벨 및 증정품 처방은 이 근거의 적용 범위 밖이다. 같은 판매 페이지의 쑥 선택지는 별개다."
+    },
+    {
+      "id": "lookup:skin1004:275",
+      "name": "스킨1004 마다가스카르 센텔라 앰플",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "275 / 올리브영 단품 A000000255430",
+        "volume": "100ml",
+        "formulaSha256": "ae12dcb8c964f30030ee67c9fec0473697c4d490159649e91f0b4d57b6c67b2a",
+        "label": "스킨1004 국내 100mL 앰플 공식 전성분 7개. 올리브영은 같은 이름·용량의 단품 판매 및 사진을 확인했다.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.skin1004korea.com/product/detail.html?product_no=275",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_market_100ml_ampoule_lookup_identity"
+        },
+        {
+          "url": "https://info.skin1004.com/products/ko/madagascar-centella-ampoule",
+          "checkedAt": "2026-12-02",
+          "status": "brand_domestic_100ml_full_7_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255430",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_retailer_100ml_single_identity_no_matching_back_label"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/265a6ddf2982d503fd60e76f80eec1021bf54dc5/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T03:35:23+09:00",
+          "status": "reused_same_goodsno_100ml_front_label_and_retail_identity"
+        }
+      ],
+      "reason": "candidateId oy-A000000255430, sourceKey oliveyoung:A000000255430. 기존 검색 SKU 275와 브랜드 국내 100mL 앰플 안내의 제품명·제형·용량을 대조하고 전체 배열을 기록했다. 제품 사진 인계의 올리브영 동일 상품번호·100mL 전면 표기를 재사용했다. 올리브영 실물 후면·제조 로트는 미확인이므로 판매처 출고품의 동일 처방까지 확장하지 않는다. 55mL, 다른 센텔라 앰플 및 별도 기획의 자료는 제외했다."
     }
   ]
 }
