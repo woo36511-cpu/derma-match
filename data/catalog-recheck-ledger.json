@@ -172,22 +172,30 @@
   ],
   "nextTargets": [
     {
-      "id": 59,
-      "name": "라운드랩 1025 독도 클렌저",
-      "volume": "150ml",
-      "version": "기록된 전성분 4443174f77e1f49cce9c2943edb70760d8bf5575c5d10eb657bb0be40eaa3389",
+      "id": 5,
+      "name": "코스알엑스 BHA 블랙헤드 파워 리퀴드",
+      "volume": "100ml",
+      "version": "기록된 전성분 f2aa496819711419bee924159771bb34ec842fbec987dacc6018520943090fec",
       "evidencePath": "src/data/products.js",
-      "reason": "국내 150ml 클렌저 전성분, 씻어낸 후 보습감·당김 및 자극 근거를 대조한다.",
-      "sourceUrl": "https://roundlab.co.kr/product/detail.html?product_no=36"
+      "reason": "국내 100ml 고시와 BHA 농도·각질관리, 자극과 병용 근거를 대조한다.",
+      "sourceUrl": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1173596"
     },
     {
-      "id": 21,
-      "name": "스킨푸드 캐롯 카로틴 카밍 워터 패드",
-      "volume": "60매",
-      "version": "기록된 전성분 f81a703dfe49840a52ca445eff3fde0a550c40219bcd927b1b4dd3377f3003f5",
-      "evidencePath": "src/data/products.js",
-      "reason": "국내 60매 패드 전성분, 접촉 방식과 진정·수분감 근거를 비교한다.",
-      "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=677"
+      "id": 58,
+      "name": "일리윤 세라마이드 아토 집중크림",
+      "volume": "500ml",
+      "version": "기록된 전성분 2580e931f7148b1c5e97ef1e2993563e6124d425cf0987a5eb1e957510577f18",
+      "evidencePath": "src/data/catalogExpansion.json",
+      "reason": "국내 500ml 정확한 얼굴 겸용 표시를 확인하고 공식 출처 및 현행 처방을 대조한다."
+    },
+    {
+      "id": 70,
+      "name": "에뛰드 순정 약산성 6.5 휩 클렌저",
+      "volume": "150ml",
+      "version": "기록된 전성분 929f23b43302ab3f1e64ad7853f8b5035c3f9f5c08cf4ab327c9df09eec4cfbd",
+      "evidencePath": "src/data/catalogExpansion.json",
+      "reason": "국내 150ml 거품 세안제의 전성분·세안 후 당김 및 자극 근거를 대조한다.",
+      "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=58265"
     }
   ],
   "records": [
@@ -1829,6 +1837,143 @@
         "limit": "상품과 후기 집계의 존재만 확인했다. 공개 후기 활용 허용과 현행 SKU/처방, 광고·제공 여부와 플랫폼 간 중복을 판별한 표본은 없다."
       },
       "reason": "현행 SKU 164의 공식몰 이미지 고시에서 정확한 국내 제품명·150ml·책임판매업자·11종 성분을 확인했다. 구형 몰 SKU 191과 공개 표시 성분이 같지만 농도·pH·변경 이력은 확인하지 못했다. 현재 처방의 피부결·보습 적합도를 뒷받침할 독립 근거가 부족해 신규 추천을 보류하고 기존 제품 ID와 검색을 유지한다."
+    },
+    {
+      "id": 59,
+      "name": "라운드랩 1025 독도 클렌저",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "36",
+        "volume": "150ml",
+        "label": "국내 라운드랩 공식 SKU 36 · 150ml · 서린컴퍼니(주) · 연결 고시 이미지 38종",
+        "formulaSha256": "4443174f77e1f49cce9c2943edb70760d8bf5575c5d10eb657bb0be40eaa3389",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://roundlab.co.kr/product/detail.html?product_no=36",
+          "checkedAt": "2026-12-01",
+          "status": "official_domestic_current_single_150ml"
+        },
+        {
+          "url": "https://gi.esmplus.com/roundlab/DOKDO/DC150/DC150_05.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "official_domestic_full_ingredient_disclosure_150ml"
+        }
+      ],
+      "moistureFit": {
+        "target": "중성·복합성 피부가 거품형 기본 세안을 비교할 때 참고한다. 세안 후 당김이나 수분감 단계에 맞는 피부 유형은 검증 자료 부족.",
+        "textureAndFinish": "제형은 물과 거품을 내고 헹구는 크림형 클렌저. 마무리 당김과 잔여감은 같은 국내 버전에서 미확인.",
+        "perceivedHydration": "동일 버전으로 사용이 허용된 개별 후기 표본 미확보.",
+        "objectiveHydration": "현행 국내 완제품의 대조군이 있는 세안 직후 및 지속 수분량 근거를 확인하지 못했다."
+      },
+      "actives": {
+        "verified": [
+          "소듐코코일이세티오네이트",
+          "소듐메틸코코일타우레이트",
+          "글리세린",
+          "판테놀",
+          "하이알루로닉애씨드",
+          "세라마이드엔피",
+          "마트리카리아꽃오일"
+        ],
+        "purpose": "공식 표시의 계면활성제는 얼굴 세정 구성이다. 보습 성분도 확인되나 씻어낸 뒤 보습량·장벽 개선·민감 피부 적합성은 산출하지 않는다.",
+        "concentration": "현행 한국 고시에서 성분별 함량과 접촉 시간은 확인되지 않았다.",
+        "application": "거품을 내 얼굴을 세안하고 물로 헹구는 사용 방식."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34741581/",
+          "scope": "건강한 참가자 60명, 4군 비눈가림 비교. 알칼리·크리미·글리세린 비누와 신데트를 7일 동안 전완에 반복 사용하고 경피 수분 손실·붉은기·마찰·pH를 측정했다.",
+          "limit": "전완의 다른 세정 제형 비교다. 국내 라운드랩 완제품의 세안 후 지속 보습·얼굴 자극 및 성분별 농도를 확인하지 못한다."
+        }
+      ],
+      "caution": "공식 전성분에 마트리카리아꽃오일이 있으며 식물 오일 반응 이력은 기존 필터를 따른다. 상처 부위는 공식 사용 주의에서 피한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "라운드랩 국내 SKU 36 공식 상세"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "해당 SKU와 현행 처방을 연결할 수 있는 후기 활용 허용·동일 버전·중복 제외 표본을 확보하지 못했다."
+      },
+      "reason": "공식 150ml 상세에 현재 연결된 책임판매업자 고시 이미지의 전체 38종과 저장 처방이 동일하다. 씻어낸 뒤 당김·보습·피부 상태별 적합도가 부족해 추천을 보류하고 검색과 기록을 유지한다."
+    },
+    {
+      "id": 21,
+      "name": "스킨푸드 캐롯 카로틴 카밍 워터 패드",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "677",
+        "volume": "60매",
+        "label": "국내 스킨푸드 공식 SKU 677 · 250g(60매) · (주)스킨푸드 · 고시 25종",
+        "formulaSha256": "f81a703dfe49840a52ca445eff3fde0a550c40219bcd927b1b4dd3377f3003f5",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=677",
+          "checkedAt": "2026-12-01",
+          "status": "official_domestic_60pad_current_25_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10321966",
+          "checkedAt": "2026-12-01",
+          "status": "official_domestic_250g_60pad_matching_disclosure"
+        },
+        {
+          "url": "https://skinfood.img15.kr/data/content/spec/carrot/oy_250207_carrot_pad_06.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "official_pad_texture_and_product_purpose"
+        }
+      ],
+      "moistureFit": {
+        "target": "세안 후 보습 에센스를 머금은 패드를 선호하는 성인 얼굴 피부의 비교 대상. 건조·민감 상태별 수분감 적합도는 미확인.",
+        "textureAndFinish": "공식 상세가 두꺼운 패드를 얼굴에 붙이거나 가볍게 닦는 방식으로 안내한다. 끈적임·자극은 같은 버전에서 미확인.",
+        "perceivedHydration": "브랜드 종합 별점·후기 집계는 동일 처방별 사용감 검증에 사용하지 않는다.",
+        "objectiveHydration": "기존 기록의 브랜드 성인 시험 요약을 재검토했다. 현행 국내 처방과 동일한 시험 배치 및 대조군의 상세 근거를 확인하지 못했다."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "소듐하이알루로네이트",
+          "베타-글루칸",
+          "알란토인",
+          "당근추출물(735 ppm)",
+          "당근씨오일(10,000 ppb, 베타-카로틴 1.5 ng)"
+        ],
+        "purpose": "보습·일시적 진정 목적의 토너 패드. 당근 성분 표시나 다른 히알루론산 제형의 연구에서 이 패드의 효능·민감 피부 적합도를 환산하지 않는다.",
+        "concentration": "당근추출물과 당근씨오일의 고시 표기는 확인했다. 글리세린·소듐하이알루로네이트·베타-글루칸 개별 함량 미공개.",
+        "application": "세안 후 얼굴에서 붙이거나 닦아내고 내용물을 남기는 패드. 눈 주위는 피한다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "scope": "30~60세 여성 76명 무작위 얼굴 좌우 비교. 0.1% 히알루론산의 여러 분자량 크림을 하루 두 번 60일 사용하고 대조 기제와 수분량과 탄력을 비교했다.",
+          "limit": "논문은 눈가 크림으로 패드와 제형·사용 부위·접촉 방식이 다르다. 국내 패드의 소듐하이알루로네이트 농도와 피부 상태별 적합도를 추정하지 않는다."
+        },
+        {
+          "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=677",
+          "scope": "기존 카탈로그의 성인 21명 열자극 직후 붉은기와 성인 20명 일차 자극에 대한 브랜드 공개 요약.",
+          "limit": "동일 판매 배치와 대조군·장기 지속성 정보가 미확인이다. 진정·안전성 또는 수분감 단계의 독립 평가로 쓰지 않는다."
+        }
+      ],
+      "caution": "공식 주의사항은 눈 주위와 상처 부위를 피하도록 안내한다. 향 성분 오일에 반응한 이력과 패드 마찰을 기존 적합도 판단에 반영한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "스킨푸드 국내 공식 상세"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공식 상품의 후기는 집계 표시까지 확인했다. 활용 허용과 용량·배치가 일치한 개별 후기 및 제공·광고·중복 여부는 검증하지 못했다."
+      },
+      "reason": "공식 고시 250g 60매 25종과 저장 처방이 일치한다. 패드 마찰과 과거 시험 처방·현행 버전 일치, 수분감 단계 근거가 부족해 추천을 보류하고 검색·기록을 유지한다."
     }
   ]
 }
