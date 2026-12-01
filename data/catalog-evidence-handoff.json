@@ -747,6 +747,131 @@
         "versionMatch": "공개 판매 상세의 동일 상품번호 및 제품명·용량 150mL와 바로구매 버튼, 동일 상세 갤러리의 단일 용기 전면 이미지 HTTP 200 및 디코딩 확인."
       },
       "limitations": "올리브영 상품번호를 기준으로 확인. 카탈로그 연결에는 국내 바코드·판매 버전 비교가 남아 있음."
+    },
+    {
+      "lookupId": "lookup:mediheal:1496",
+      "recommendationId": 121,
+      "domesticSku": "1496",
+      "name": "메디힐 저분자 히알루론산 수분 밀도 세럼",
+      "volume": "40mL",
+      "checkedAt": "2026-12-02T07:35:31+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EB%B0%80%EB%8F%84-%EC%84%B8%EB%9F%BC-40ml/1496/",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/medium/202503/08e382f43222a53b6f53f79159538f30.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.medihealshop.com/web/product/medium/202503/08e382f43222a53b6f53f79159538f30.jpg",
+        "purchaseUrl": "https://www.medihealshop.com/product/%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EB%B0%80%EB%8F%84-%EC%84%B8%EB%9F%BC-40ml/1496/",
+        "purchaseType": "official",
+        "identityMatch": "기존 공식 전성분 기록의 국내 상품번호 1496·40mL와 공식몰 제목 일치. InStock과 바로 구매 표시 확인. 단품 전면 사진 HTTP 200 image/jpeg 및 이미지 디코딩 확인."
+      },
+      "limitations": "쿠팡은 상품 상세 403으로 현행 재고를 확인할 수 없어 브랜드 공식몰로 연결."
+    },
+    {
+      "lookupId": "lookup:mediheal:1520",
+      "recommendationId": 122,
+      "domesticSku": "1520",
+      "name": "메디힐 밀도 보습 히알루론산 클렌저",
+      "volume": "120mL",
+      "checkedAt": "2026-12-02T07:35:31+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/%EB%B0%80%EB%8F%84-%EB%B3%B4%EC%8A%B5-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/1520/",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/medium/202503/d72216f1276cf2c3590020493154b97c.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.medihealshop.com/web/product/medium/202503/d72216f1276cf2c3590020493154b97c.jpg",
+        "purchaseUrl": "https://www.medihealshop.com/product/%EB%B0%80%EB%8F%84-%EB%B3%B4%EC%8A%B5-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/1520/",
+        "purchaseType": "official",
+        "identityMatch": "기존 공식 전성분 기록의 국내 상품번호 1520·120mL와 공식몰 제목 일치. InStock과 바로 구매 표시 확인. 단품 전면 사진 HTTP 200 image/jpeg 및 이미지 디코딩 확인."
+      },
+      "limitations": "쿠팡은 상품 상세 403으로 현행 재고를 확인할 수 없어 브랜드 공식몰로 연결."
+    },
+    {
+      "lookupId": "lookup:etude:31586",
+      "domesticSku": "31586",
+      "name": "에뛰드 수분가득 콜라겐 토너",
+      "volume": "200mL",
+      "checkedAt": "2026-12-02T07:35:31+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%86%a0%eb%84%88-200ml/",
+          "kind": "official_domestic_product_information"
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F223078346",
+          "kind": "retailer_product_identity_unverified"
+        }
+      ],
+      "findings": {
+        "identityMatch": "공식 제품 정보의 이름·용량 및 기존 공식 단품 사진 확인. 공식몰 구매 이동 대상 네이버 스토어 상세 접근 제한.",
+        "purchaseStatus": "옥션 상품고시의 코스비전·에뛰드와 용량은 일치하나 현행 표시 전성분·바코드와 공식 상품번호의 연결을 확인하지 못함."
+      },
+      "limitations": "동일 국내 판매 버전과 현재 구매 가능 여부가 확인되는 상세를 재검토."
+    },
+    {
+      "lookupId": "lookup:etude:31573",
+      "domesticSku": "31573",
+      "name": "에뛰드 수분가득 콜라겐 에센스",
+      "volume": "80mL",
+      "checkedAt": "2026-12-02T07:35:31+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+          "kind": "official_domestic_product_information"
+        },
+        {
+          "url": "https://www.11st.co.kr/products/4067522419",
+          "kind": "retailer_product_identity_unverified"
+        }
+      ],
+      "findings": {
+        "identityMatch": "공식 제품 정보의 이름·용량 및 기존 공식 단품 사진 확인. 공식몰 구매 이동 대상 네이버 스토어 상세 접근 제한.",
+        "purchaseStatus": "11번가 GS SHOP 판매 상세의 이름·용량과 구매 버튼은 확인했으나 공식 판매 버전의 전성분·바코드 미확인. GS SHOP 별도 상세는 품절 표시."
+      },
+      "limitations": "동일 국내 판매 버전과 현재 구매 가능 여부가 확인되는 상세를 재검토."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000174316",
+      "sourceKey": "oliveyoung:A000000174316",
+      "domesticSku": "A000000174316",
+      "name": "라로슈포제 시카플라스트 밤 B5+",
+      "volume": "40mL",
+      "checkedAt": "2026-12-02T07:35:31+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174316",
+          "kind": "domestic_retailer_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0017/A00000017431607ko.jpg?l=ko",
+          "kind": "retailer_gallery_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0017/A00000017431607ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174316",
+        "purchaseType": "retailer",
+        "versionMatch": "상세에서 40mL 단일 상품·구매 버튼·동일 상품번호의 갤러리 앞면 사진 확인."
+      },
+      "limitations": "올리브영 판매 SKU 범위. 100mL 제품 및 국내 카탈로그의 다른 판매 버전에 적용하지 않음."
     }
   ],
   "nextTargets": [
@@ -777,6 +902,14 @@
     {
       "lookupId": "lookup:etude:31573",
       "reason": "추천 ID 120의 공식 80mL 단품 판매 상세 및 사진 확인"
+    },
+    {
+      "lookupId": "lookup:mediheal:1647",
+      "reason": "추천 ID 123의 공식 단품 판매 상세 및 사진 확인"
+    },
+    {
+      "lookupId": "lookup:mediheal:1862",
+      "reason": "추천 ID 124의 공식 단품 판매 상세 및 사진 확인"
     }
   ]
 }
