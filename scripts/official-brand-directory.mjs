@@ -61,6 +61,9 @@ export async function loadCatalogStores(existing, directoryPath = process.env.RO
         paths.push([kind, `/product/list.html?cate_no=${category}`]);
       }
     }
+    if (row.key === "iope" && domain === "iope.com" && row.listOnly === true) {
+      paths.push(["men", "/category/all/81/"]);
+    }
     if (type === "cafe" && row.listOnly !== true) paths.push(["site", "/sitemap.xml"]);
     candidates.set(row.key, {
       brand: row.brand, alias: row.alias, domain: url.hostname, type, paths,
