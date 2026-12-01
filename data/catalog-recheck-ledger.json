@@ -172,30 +172,31 @@
   ],
   "nextTargets": [
     {
-      "id": 5,
-      "name": "코스알엑스 BHA 블랙헤드 파워 리퀴드",
-      "volume": "100ml",
-      "version": "기록된 전성분 f2aa496819711419bee924159771bb34ec842fbec987dacc6018520943090fec",
+      "id": "lookup:bioderma:1463",
+      "name": "바이오더마 세비엄 하이드라 클렌저",
+      "volume": "200ml",
+      "version": "기록된 전성분 10c06d23e6c697c7c71ae45c5f854d9462eae778ab07122c15c1de9351467aea",
+      "evidencePath": "src/data/verifiedRoutineFormulas.json",
+      "reason": "국내 200ml 처방과 세안 후 당김·수분감 데이터를 대조한다.",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1463"
+    },
+    {
+      "id": 71,
+      "name": "에뛰드 순정 약산성 5.5 진정 토너",
+      "volume": "350ml",
+      "version": "기록된 전성분 61200c2b240c46659c5a1f1dcbc672b9cc2ba9ead5714479d621a11f241a1bfa",
+      "evidencePath": "src/data/catalogExpansion.json",
+      "reason": "국내 350ml 토너의 고시와 피부 당김·유분, 진정 근거를 대조한다.",
+      "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=58263"
+    },
+    {
+      "id": 7,
+      "name": "에스트라 아토베리어 365 크림",
+      "volume": "80ml",
+      "version": "기록된 전성분 9585b7625c7aaaedfb579afe4517db78d71dd883b9afe92462230752cf768337",
       "evidencePath": "src/data/products.js",
-      "reason": "국내 100ml 고시와 BHA 농도·각질관리, 자극과 병용 근거를 대조한다.",
-      "sourceUrl": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1173596"
-    },
-    {
-      "id": 58,
-      "name": "일리윤 세라마이드 아토 집중크림",
-      "volume": "500ml",
-      "version": "기록된 전성분 2580e931f7148b1c5e97ef1e2993563e6124d425cf0987a5eb1e957510577f18",
-      "evidencePath": "src/data/catalogExpansion.json",
-      "reason": "국내 500ml 정확한 얼굴 겸용 표시를 확인하고 공식 출처 및 현행 처방을 대조한다."
-    },
-    {
-      "id": 70,
-      "name": "에뛰드 순정 약산성 6.5 휩 클렌저",
-      "volume": "150ml",
-      "version": "기록된 전성분 929f23b43302ab3f1e64ad7853f8b5035c3f9f5c08cf4ab327c9df09eec4cfbd",
-      "evidencePath": "src/data/catalogExpansion.json",
-      "reason": "국내 150ml 거품 세안제의 전성분·세안 후 당김 및 자극 근거를 대조한다.",
-      "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=58265"
+      "reason": "국내 80ml 크림의 현행 처방과 기존 보습 근거가 같은 제형·용량에 적용되는지 확인한다.",
+      "sourceUrl": "https://www.aestura.com/m/product/view.do?prdSeq=1021"
     }
   ],
   "records": [
@@ -1974,6 +1975,269 @@
         "limit": "공식 상품의 후기는 집계 표시까지 확인했다. 활용 허용과 용량·배치가 일치한 개별 후기 및 제공·광고·중복 여부는 검증하지 못했다."
       },
       "reason": "공식 고시 250g 60매 25종과 저장 처방이 일치한다. 패드 마찰과 과거 시험 처방·현행 버전 일치, 수분감 단계 근거가 부족해 추천을 보류하고 검색·기록을 유지한다."
+    },
+    {
+      "id": 5,
+      "name": "코스알엑스 BHA 블랙헤드 파워 리퀴드",
+      "checkedAt": "2026-12-01",
+      "result": "unavailable",
+      "version": {
+        "sku": "1173596",
+        "volume": "100ml",
+        "label": "기존 국내 공식 SKU 1173596의 11종 처방. 현행 국내 판매 재고와의 연결 미확인",
+        "formulaSha256": "f2aa496819711419bee924159771bb34ec842fbec987dacc6018520943090fec"
+      },
+      "sources": [
+        {
+          "url": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1173596",
+          "checkedAt": "2026-12-01",
+          "status": "legacy_official_domestic_url_redirects_to_404_cached_label_only"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=200",
+          "checkedAt": "2026-12-01",
+          "status": "archived_2016_label_different_formula"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000628093979",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_100ml_product_information_full_declaration_not_exposed"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1797075",
+          "checkedAt": "2026-12-01",
+          "status": "public_review_listing_identity_only"
+        }
+      ],
+      "moistureFit": {
+        "target": "과도한 유분·겉각질 관리용 얼굴 리퀴드를 비교할 때의 검토 대상. 건조·당김에 맞는 수분 단계는 미확인.",
+        "textureAndFinish": "보관된 국내 상세는 투명 리퀴드로 설명한다. 사용 후 당김·끈적임·잔여감은 현행 국내 버전에서 미확인.",
+        "perceivedHydration": "현행 판매 버전과 연결된 후기 표본 미확보.",
+        "objectiveHydration": "현행 국내 제품의 수분량이나 보습 지속 시간을 측정한 대조시험 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "기존 국내 고시에는 베타인살리실레이트·나이아신아마이드·판테놀이 있다. 각질·피지·블랙헤드 관리로 안내된 제품이며 현재 공급분의 동일 처방은 미확인.",
+        "concentration": "기존 국내 SKU 1173596에 표시된 베타인살리실레이트 0.9%는 해당 기록에 한정한다. 현행 국내 판매 재고 SKU의 농도·pH는 미확인.",
+        "application": "기존 국내 공식 자료는 얼굴에 얇게 바르는 씻어내지 않는 리퀴드 에센스로 설명한다."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.3109/09546639609089537",
+          "scope": "경증·중등도 여드름에서 2% 살리실산 로션이 든 패드와 위약 패드를 하루 두 번 비교한 인체 연구. 4·8·12주 총 병변 수를 평가했다.",
+          "limit": "살리실산 2% 패드와 베타인살리실레이트 0.9% 리퀴드의 성분·농도·제형이 다르며 효과·자극을 환산할 수 없다."
+        }
+      ],
+      "caution": "자극받거나 손상된 피부와 눈가·입가를 피한다. 기존 각질 관리 제품과 함께 쓰는 경우 자극 우려를 검토한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "화해 1797075",
+          "SSG 1000628093979"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "상품·후기 존재 확인 범위. 활용 허용, 현행 국내 버전, 광고·제공·중복 여부를 입증하는 채택 표본 없음."
+      },
+      "reason": "기존 국내 고시의 직접 주소가 HTTP 404로 전환됐다. 국내 100ml 판매 정보는 있으나 현행 재고에 붙는 제조사·책임판매업자 전성분과 SKU를 연결하지 못했다. 2016년 별도 고시도 현행 변경 근거로 볼 수 없다. 정확한 국내 제품 고시 또는 포장을 확보할 때까지 재검수 미확인으로 기록한다."
+    },
+    {
+      "id": 58,
+      "lookupIds": [
+        "lookup:illiyoon:106"
+      ],
+      "name": "일리윤 세라마이드 아토 집중크림",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "222083",
+        "volume": "500ml",
+        "label": "국내 아모레몰 19239/SKU 222083과 일리윤 공식몰 SKU 106의 500ml 고시가 서로 다름",
+        "formulaSha256": "2580e931f7148b1c5e97ef1e2993563e6124d425cf0987a5eb1e957510577f18",
+        "disclosedFormulaSha256": {
+          "amoremall": "49e21bcbf52ad4eb260366b1cc37aaf8984747a7e94ed5d86eef2469de88991a",
+          "illiyoon": "7a9f8bba2690e626c1d5a1f58bd50ef43e93d0cd1a4cd59683d1c0cce5730268"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111270000081&onlineProdSn=19239",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_500ml_sku_222083_active_offer_full_disclosure"
+        },
+        {
+          "url": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%A7%91%EC%A4%91-%ED%81%AC%EB%A6%BC-500ml/106/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_500ml_sku_106_out_of_stock_conflicting_full_disclosure"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1083821027",
+          "checkedAt": "2026-12-01",
+          "status": "manufacturer_store_domestic_500ml_disclosure_differs_from_amoremall"
+        }
+      ],
+      "moistureFit": {
+        "target": "공식 사용법상 건조한 얼굴 부위에 덧바르는 보습 크림. 얼굴 사용은 확인됐으며 개별 피부의 당김·유분별 수분 단계는 미확인.",
+        "textureAndFinish": "씻어내지 않는 집중 크림. 얼굴의 끈적임·잔여감·흡수감은 동일 처방에서 미확인.",
+        "perceivedHydration": "동일 SKU·처방으로 검증한 후기 표본 미확보.",
+        "objectiveHydration": "고시가 다른 두 SKU에 적용할 동일한 완제품의 비교시험과 보습 지속 시간 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "다이메티콘",
+          "세라마이드엔피"
+        ],
+        "purpose": "두 상세에 함께 표시된 글리세린·다이메티콘·세라마이드엔피는 보습 크림 구성을 설명한다. 각 처방의 장벽 개선 크기와 민감 피부 적합성은 미확인.",
+        "concentration": "아모레몰은 세틸-피지하이드록시에틸팔미타마이드에 CPP-40 7622ppm, 세라마이드엔피에 4ppm을 각각 적었다. 브랜드몰은 CPP-40 7622ppm을 적는 성분명부터 달라 수치를 통합하지 않는다.",
+        "application": "건조한 얼굴, 팔, 다리에 펴 바르는 씻어내지 않는 크림."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1159/spp/aetag011",
+          "scope": "중등도 아토피 피부염 성인 60명 무작위 이중맹검 시험. 표준치료를 양 군에 적용하고 세라마이드엔피 크림과 기제 대조군을 21·42일 각질층 수분과 경피수분손실 등으로 비교했다.",
+          "limit": "군 간 차이는 유의하지 않았으며 측정 부위와 처방도 이 국내 안면 제품과 다르다. 이 제품의 효과나 보습 점수에 사용하지 않는다."
+        }
+      ],
+      "caution": "동일한 명칭·용량으로 처방 고시가 달라 사용 중인 포장의 전성분을 확인해야 한다. 공식 사용상의 주의에 따라 상처가 있는 부위는 피한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "아모레몰 19239",
+          "GS SHOP 1083821027"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공개 상품·후기 표시 범위. 리뷰의 국내 SKU·제조 차수와 고시 버전을 연결할 수 없어 기간, 광고·제공·중복 여부를 확인한 채택 표본 없음."
+      },
+      "reason": "아모레몰 222083의 48종 고시가 기존 기록과 일치한다. 브랜드몰 106과 GS의 아모레퍼시픽 공식 스토어는 별도의 성분 구성을 표시한다. 정확한 판매처별 생산 차수와 변경 시점 미확인. 공식몰 품절은 단종으로 처리하지 않으며 ID와 검색을 보존하고 추천을 보류한다."
+    },
+    {
+      "id": 70,
+      "lookupIds": [
+        "lookup:etude:42402"
+      ],
+      "name": "에뛰드 순정 약산성 6.5 휩 클렌저",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "204910",
+        "volume": "150ml",
+        "label": "국내 아모레몰 58265/SKU 204910 및 에뛰드 공식 42402 · 코스비전/(주)에뛰드 · 14종",
+        "formulaSha256": "929f23b43302ab3f1e64ad7853f8b5035c3f9f5c08cf4ab327c9df09eec4cfbd",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-6-5-%ed%9c%a9-%ed%81%b4%eb%a0%8c%ec%a0%80-150ml-2/",
+          "checkedAt": "2026-12-01",
+          "status": "official_domestic_adult_facial_cleanser_150ml_14_ingredients"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000240&onlineProdSn=58265",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_single_150ml_sku_204910_matching_formula_and_packaging_only_update"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/69891",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_150ml_product_review_listing_identity_only"
+        }
+      ],
+      "moistureFit": {
+        "target": "펌프 거품으로 얼굴을 헹구는 기본 세안제를 선호하는 성인 피부의 비교 대상. 세안 후 당김·유분과 맞는 수분감 단계는 미확인.",
+        "textureAndFinish": "공식 설명상 펌프 거품형. 헹군 뒤 당김이나 잔여감은 현행 버전에서 미확인.",
+        "perceivedHydration": "동일 버전의 허용 후기 표본 미확보.",
+        "objectiveHydration": "현재 국내 150ml 처방의 세안 후 수분량·당김·지속 보습을 평가한 비교시험 미확인."
+      },
+      "actives": {
+        "verified": [
+          "라우릴글루코사이드",
+          "디소듐코코일글루타메이트",
+          "글리세린",
+          "판테놀",
+          "마데카소사이드"
+        ],
+        "purpose": "계면활성제는 얼굴 세정에 쓰인다. 글리세린·판테놀·마데카소사이드의 존재로 씻어낸 뒤의 보습·진정이나 민감 피부 적합성을 평가하지 않는다.",
+        "concentration": "표시 pH 6.5. 해당 성분의 개별 함량과 시험 접촉 시간은 공개 고시에서 미확인.",
+        "application": "젖은 성인 얼굴에 거품을 2~3회 펌핑해 마사지하고 미온수로 헹군다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2459871/",
+          "scope": "비아토피 건조 피부 고령자를 포함한 인체 연구에서 산성·알칼리성 세안제를 비교하고 각질층 수분, 피부 pH와 지질, 경피수분손실을 측정했다.",
+          "limit": "비교군의 피부 특성과 제품 제형이 다르며 해당 150ml 세안제에서 판테놀·마데카소사이드의 농도와 짧은 접촉 시간에 적용할 수 없다."
+        }
+      ],
+      "caution": "눈에 들어가면 즉시 씻고 손상된 부위는 피한다. 공식 설명의 약산성이나 기존 브랜드 시험만으로 현재 민감 피부에서의 적합도를 확정하지 않는다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "아모레몰 58265",
+          "화해 69891"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "공개 상품과 후기 집계만 대조했다. 같은 판매 페이지의 250ml·리필·구형 후기와 광고·제공·중복을 분리한 허용 표본은 없다."
+      },
+      "reason": "에뛰드 공식과 아모레몰 본품 SKU의 14종 전성분이 기존과 일치하고 포장 변경의 동일 처방 안내가 확인됐다. 현행 버전의 세안 후 보습과 자극 적합도 근거가 부족해 검색 및 저장 ID를 보존하고 추천을 보류한다."
+    },
+    {
+      "id": "lookup:dominas:109",
+      "name": "도미나스 NEW 하이퍼 P-토닝 앰플",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "109",
+        "volume": "15ml",
+        "formulaSha256": null,
+        "label": "국내 공식 상품 SKU 109는 15ml. 연결 상품고시·효능 이미지의 병과 용량은 30ml."
+      },
+      "sources": [
+        {
+          "url": "https://www.dominas.co.kr/product/new-%ED%95%98%EC%9D%B4%ED%8D%BC-p-%ED%86%A0%EB%8B%9D-%EC%95%B0%ED%94%8C-15ml/109/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_15ml_single_product_listing"
+        },
+        {
+          "url": "https://ecimg.cafe24img.com/pg1539b03496117064/dominas/web/upload/NNEditor/20260917/copy-1789614733-260917_EB8F84EBAFB8EB8298EC8AA420P20ED86A0EB8B9DEC95B0ED948C20PDP20EC8898ECA09520ECB69CEAB3A02028129.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "attached_legal_disclosure_labels_30ml_not_15ml"
+        },
+        {
+          "url": "https://lghnhhelp.zendesk.com/hc/ko/articles/12777665431695",
+          "checkedAt": "2026-12-01",
+          "status": "formula_claim_without_15ml_sku_match"
+        }
+      ],
+      "moistureFit": {
+        "target": "공식 상품군은 얼굴 피부톤·흔적 관리용 앰플. 15ml의 수분감이 맞는 피부 상태는 미확인.",
+        "textureAndFinish": "브랜드의 제형 설명을 15ml의 현행 처방에 연결하지 못했다.",
+        "perceivedHydration": "정확한 15ml 버전의 사용감과 동일 버전 후기 미확인.",
+        "objectiveHydration": "정확한 국내 15ml 완제품의 보습 비교 자료 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "공식 자료는 트라넥사믹애씨드·만델릭애씨드·나이아신아마이드를 피부톤과 결 관리 목적으로 설명한다. 같은 상품 페이지의 전성분 이미지에는 30ml로 명시되어 있어 15ml의 성분·농도로 등록하지 않는다.",
+        "concentration": "15ml 본품과 같은 처방임을 확인하는 공식 근거 미확보.",
+        "application": "브랜드는 얼굴에 바르는 앰플로 안내한다. 15ml 전용 사용법·주의 표시의 일치 여부는 미확인."
+      },
+      "studies": [],
+      "caution": "15ml 전성분과 산 성분 함량이 연결될 때까지 해당 버전의 자극·병용 적합도를 판단하지 않는다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "도미나스 공식몰 SKU 109"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "15ml 단품의 처방 연결이 선행돼야 개별 후기의 동일 버전 여부를 판정할 수 있다."
+      },
+      "reason": "최신 공식 카탈로그의 15ml 단품을 확인했다. 공식 상세의 연결 상품고시는 30ml이며 15ml 공식 전체 전성분이나 제조사 처방 동일 확인이 없다. 검색 상품을 유지하고 전성분·추천은 검수 대기로 남긴다."
     }
   ]
 }

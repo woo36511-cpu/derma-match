@@ -13,15 +13,15 @@ test("the budget preference changes only the ordering of similar-suitability eli
   expect(preferComparablePrice(pool, p => p.score, "important", p => prices.get(p))).toBe(pool);
 });
 
-test("the real catalog prefers a lower priced comparable cleanser only when requested", () => {
+test("budget preference cannot select a cleanser on recommendation hold", () => {
   jest.useFakeTimers().setSystemTime(new Date("2026-11-15T05:00:00Z"));
   try {
     const context = { mainConcern: "none", basicOnly: true, observedSkin: { drynessArea: "none", observedOil: "whole" } };
     const original = buildDynamicRoutine(7, { ...context, pricePreference: "any" });
     const budget = buildDynamicRoutine(7, { ...context, pricePreference: "important" });
     expect(original.products.cleanser.id).toBe(77);
-    expect(budget.products.cleanser.id).toBe(70);
-    expect(budget.selectionEvidence.cleanser.selectionPath).toBe("comparable_official_price");
+    expect(budget.products.cleanser.id).toBe(77);
+    expect(budget.selectionEvidence.cleanser.selectionPath).toBe("highest_fit_in_eligible_pool");
   } finally {
     jest.useRealTimers();
   }
