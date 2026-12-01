@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "candidateId": "oy-A000000232081",
+      "sourceKeys": [
+        "oliveyoung:A000000232081",
+        "oliveyoung:A000000209910"
+      ],
+      "checkedAt": "2026-12-01T14:51:40.934Z",
+      "lookupId": null,
+      "status": "reviewing",
+      "reason": "main #323에서 네오팜 공식 325의 240mL 펌프형 단품과 올리브영 단품, 얼굴 세정·헹굼, 표시 전성분 17개를 대조했다. 내부 lookup ID 및 240mL 리필과의 처방 일치는 미확인이다.",
+      "nextAction": "공식 325의 단품을 추가하기 전 기존 별칭과 사용 기록 ID를 재대조하고 같은 처방의 세정 후 수분·자극·마무리 근거를 검수한다.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232081",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209910",
+        "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+        "https://cdn.neopharmshop.co.kr/images/detail/brand_zeroid/foamingCleanser/foamingcleanser_top.jpg",
+        "https://www.gomdolfarm.com/shop/shopdetail.html?branduid=936812",
+        "https://github.com/woo36511-cpu/derma-match/blob/5d2c22b75891ec68ae3b6a024cfe2418b7814b1e/data/product-discovery-backlog.json"
+      ]
+    },
+    {
+      "candidateId": "oy-A000000187479",
+      "sourceKeys": [
+        "oliveyoung:A000000187479",
+        "oliveyoung:A000001003985"
+      ],
+      "checkedAt": "2026-12-01T14:51:40.934Z",
+      "lookupId": "lookup:beplain:43",
+      "status": "reviewing",
+      "reason": "main #323에서 기획 두 건의 160mL 본품 이름·용량을 기존 검색 단품 43에 대응시켰다. 공식 160mL 단품의 전성분 37개를 검수했고 80mL·증정품·기획품의 처방 동일성은 미확인이다.",
+      "nextAction": "기존 단품 43을 유지하고 공식 160mL의 씻어내는 제형과 접촉 시간에 맞는 보습·자극 자료를 확인한다.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000187479",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003985",
+        "https://beplain.co.kr/shop/shopdetail.html?branduid=43",
+        "https://github.com/woo36511-cpu/derma-match/blob/5d2c22b75891ec68ae3b6a024cfe2418b7814b1e/data/product-discovery-backlog.json"
+      ]
+    },
+    {
+      "candidateId": "oy-A000000186409",
+      "sourceKeys": [
+        "oliveyoung:A000000186409"
+      ],
+      "checkedAt": "2026-12-01T14:51:40.934Z",
+      "lookupId": null,
+      "status": "blocked",
+      "reason": "올리브영 단품/기획 목록을 확인했다. 국내 공식몰에는 같은 이름의 150mL 제품 번호 13이 있고 검색 ID도 존재한다. 옵션별 용량·바코드와 현 판매 처방을 함께 식별할 수 있는 공개 전성분을 확보하지 못했다.",
+      "nextAction": "공식 13의 전체 고시와 올리브영 옵션별 본품 용량·바코드·제조 배치를 확인한 뒤 기존 lookup:blancnature:13과 연결 가능한지 판단한다.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000186409",
+        "https://www.blancnature.co.kr/product/%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4%EC%97%AC%EB%93%9C%EB%A6%84%EA%B7%A0-%ED%96%A5%EA%B7%A0-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/13/",
+        "https://m.blancnature.co.kr/product/블랑네이처-여드름-기능성-클렌징폼-150ml/13/",
+        "https://github.com/woo36511-cpu/derma-match/actions/runs/46654774394",
+        "https://github.com/woo36511-cpu/derma-match/blob/5d2c22b75891ec68ae3b6a024cfe2418b7814b1e/data/product-discovery-backlog.json"
+      ]
+    }
+  ]
+}

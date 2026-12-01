@@ -40,6 +40,36 @@ test("Dr. Hauschka keeps individual facial SKUs and omits bundles and conflictin
   assert.deepEqual(extractOfficialListings(sitemap, "drhauschka", store, true), []);
 });
 
+test("new Korean brand listings use confirmed single-unit details and hold ambiguous SKUs", async () => {
+  const catalog = await loadCatalogStores(stores);
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const efilow = row(35, "아티초크 바이옴 진정 앰플 50ml") + row(144, "톤업 선크림 50ml") + row(161, "흔적 진정 리페어 토너패드");
+  const lemieux = row(409, "펩타이드 폼 클렌저") + row(482, "히아10+ 하이드라 앰플") +
+    row(48, "에센스 모이스처라이저") + row(749, "아이소셀 미스트 60ml");
+  const oneoseven = row(96, "차가 젤리 약산성 클렌저") + row(98, "마이크로 드리즐 하이드로 토너") +
+    row(101, "하이드로 크림") + row(155, "모이스처 밤 마일드 선스틱 18g");
+  for (const [key, html, expected] of [
+    ["efilow", efilow, [["35", "50ml"]]],
+    ["lemieux", lemieux, [["409", "180ml"], ["482", "30ml"]]],
+    ["oneoseven", oneoseven, [["96", "120ml"], ["98", "155ml"]]],
+  ]) {
+    assert.deepEqual(extractOfficialListings(html, key, catalog[key]).map(p => [p.id.split(":").at(-1), p.volume]), expected);
+  }
+  assert.deepEqual(extractOfficialListings(row(96, "차가 젤리 약산성 클렌저 100ml"), "oneoseven", catalog.oneoseven), []);
+});
+
+test("Belif uses its public type catalog without scanning the baby line or sitemap", async () => {
+  const { belif } = await loadCatalogStores(stores);
+  assert.deepEqual(belif.paths, [["list", "/product/list.html?cate_no=642"]]);
+  assert.equal(belif.listOnly, true);
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(463, "허브 부케 젤 클렌저 250ml") + row(157, "해피 보 마일드 선 스크린") +
+    row(663, "슈퍼 드랍스 멀티7 히알루론 세럼 30ml") + row(540, "UV프로텍터 톤업 선스크린 50ml") +
+    row(203, "해피 보 이지워시 선 스틱") + row(1035, "아쿠아 밤 프로즌 프렙패드");
+  assert.deepEqual(extractOfficialListings(html, "belif", belif).map(p => p.id),
+    ["lookup:belif:463", "lookup:belif:663", "lookup:belif:540"]);
+});
+
 test("KOY keeps individual facial SKUs and omits pads, mist and promotions", async () => {
   const store = (await loadCatalogStores(stores)).koy;
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;

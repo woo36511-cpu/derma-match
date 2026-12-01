@@ -9,6 +9,15 @@ import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
+test("IOPE neck and décolleté cream stays resolvable by ID but is excluded from facial search", () => {
+  const id = "lookup:iope:65";
+  const saved = getRoutineLookupProduct(id);
+  expect(saved).toMatchObject({ id, volume: "40ml" });
+  const result = searchRoutineProducts(saved.name);
+  expect(result.matches.map(product => product.id)).not.toContain(id);
+  expect(getProductEvidenceStatus(saved).eligible).toBe(false);
+});
+
 test("the Make Prem 210 mL cleanser remains searchable without a hydration fit score or recommendation", () => {
   const product = products.find(row => row.id === 30);
   expect(product.hydrationLevel).toBeUndefined();
