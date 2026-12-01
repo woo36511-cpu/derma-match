@@ -1020,6 +1020,534 @@
         }
       },
       "limitations": "공식 인체적용시험의 피부 수분 지표와 소비자의 체감 보습은 구분한다. 사용감·긍부정 및 표본 기간은 미확인."
+    },
+    {
+      "lookupId": "lookup:drg:9637",
+      "domesticSku": "9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T17:40:49.710Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/718a4d4207e6e8c36ec0b242fc339cae3b0bcbe6/data/catalog-evidence-handoff.json",
+          "kind": "reused_public_trial_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0e2082a1035fb0282b53a12abe3a1345227f6018/data/catalog-evidence-handoff.json",
+          "kind": "reused_market_identity"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/75633",
+          "kind": "separate_bundle_listing"
+        },
+        {
+          "url": "https://m.shilladfs.com/estore/kr/ko/p/4937020",
+          "kind": "domestic_retailer_sample_identifier"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/9637",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/member/policy",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/75634",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.glowpick.com/products/133186",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180162",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.dr-g.co.kr/item/9637",
+          "sourceCheckedAt": "2026-12-02",
+          "reusedHandoffUrl": "https://github.com/woo36511-cpu/derma-match/blob/0e2082a1035fb0282b53a12abe3a1345227f6018/data/catalog-evidence-handoff.json",
+          "reusedTrialUrl": "https://github.com/woo36511-cpu/derma-match/blob/718a4d4207e6e8c36ec0b242fc339cae3b0bcbe6/data/catalog-evidence-handoff.json",
+          "formulaMatch": "최신 main에서 국내 구 SKU 9637 색인의 표시 전성분 36개 배열을 신라 판매 REF 8809838651291와 GS SHOP 1103743433의 기존 50mL 고시와 대조한 사실을 재사용했다. 구 고시 배열 해시 307d5eb4714f4b015f7a8aeb135a6622a0cbd61ed417076ce059b7e2d7e8e6b8은 현행 출고 라벨·후기 버전으로 승계하지 않았다.",
+          "versionSignal": "동일명 다른 제조업자의 50mL 묶음은 분리했다. 구 공식 상세 재열람 불가와 최신 원장의 503을 기록했다. 공식 리뉴얼·단종 판단은 별도."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "catalogReviewQueue": "lookup ID 및 용량 일치",
+          "openProductsPR": "공개된 제품 검수 PR에는 이 3개 ID의 사용감 집계 변경이 확인되지 않았다. 닥터지 처방 신호는 병합된 #321과 최신 main의 원장을 따랐다.",
+          "productionBundle": "main.a1993370.js",
+          "officialFormulaReview": "official_source_needs_review; 최신 수동 원장에 구 표시 36개, 현행 버전 미확인."
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "criteria": "검수 승인에서 formulaReviewedAt과 catalogAudit.reviewedAt, 정확한 volume, 기한이 검증된 출처가 일치해야 한다. 속성별 서로 다른 후기 합계는 중복을 뺀 채택 표본 이하여야 한다.",
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "50ml",
+          "reviewExperiencePresent": false
+        },
+        "reviewSources": [
+          {
+            "platform": "닥터지 공식몰",
+            "url": "https://www.dr-g.co.kr/item/9637",
+            "access": "official_source_unavailable",
+            "reason": "현행 직접 조회 불가. 최신 원장에 구 색인만 있다. 리뷰 이용 조건은 별도이며 이 50mL의 후기 게시 기간·버전별 표본은 미확인.",
+            "policyUrl": "https://www.dr-g.co.kr/member/policy",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "GS SHOP",
+            "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+            "access": "permission_unconfirmed",
+            "reason": "50mL 단품과 책임판매업자 표시 변경 안내는 식별 근거로 사용했다. 개별 후기를 정확한 현재 출고 처방에 매칭할 승인 표본·집계 허용 미확인.",
+            "policyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/75634",
+            "access": "permission_unconfirmed",
+            "reason": "50mL 단품 판매 ID를 스냅샷에서 확인했다. 1+1 SKU 75633과 콜라보·에디션은 별도. 단품 후기별 처방·기간 및 외부 이용 승인 미확인.",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/133186",
+            "access": "permission_unconfirmed",
+            "reason": "50mL 상품 표시는 확인했다. 소비자 후기의 제조 배치·포장 전환 시점과 외부 집계 사용 허용 미확인.",
+            "policyUrl": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180162",
+            "access": "different_bundle",
+            "reason": "50mL 본품 + 20mL 증정 구성. 단품 전용 후기 연결 및 외부 이용 승인 미확인.",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용과 동일 처방 연결을 확인할 수 없는 후기의 본문을 코딩하지 않았다. 상품 목록과 표시 후기 수 및 제조사 만족도 설문은 표본에서 제외한다. 기간과 제외 사유별 건수는 미산출."
+        }
+      },
+      "limitations": "현행 50mL 라벨·정확한 처방과 후기별 버전 연결이 필요하다. 백탁·끈적임·가벼움·체감 보습 및 외부 시험의 TEWL을 각각 구분하며 이번 후기에는 반영하지 않았다."
+    },
+    {
+      "lookupId": "lookup:drg:4495",
+      "domesticSku": null,
+      "name": "닥터지 레드 블레미쉬 클리어 수딩 토너",
+      "volume": "300ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T17:40:49.710Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/718a4d4207e6e8c36ec0b242fc339cae3b0bcbe6/data/catalog-evidence-handoff.json",
+          "kind": "reused_public_trial_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0e2082a1035fb0282b53a12abe3a1345227f6018/data/catalog-evidence-handoff.json",
+          "kind": "reused_market_identity"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/75587",
+          "kind": "distinct_bundle_listing"
+        },
+        {
+          "url": "https://m.shinsegaetvshopping.com/display/detail/30243890",
+          "kind": "retailer_formula_order_conflict"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/4495",
+          "kind": "legacy_bundle_reference"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/4242",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/member/policy",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743307",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/75588",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.glowpick.com/products/122367",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174023",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743307",
+          "sourceCheckedAt": "2026-12-01",
+          "reusedHandoffUrl": "https://github.com/woo36511-cpu/derma-match/blob/0e2082a1035fb0282b53a12abe3a1345227f6018/data/catalog-evidence-handoff.json",
+          "reusedTrialUrl": "https://github.com/woo36511-cpu/derma-match/blob/718a4d4207e6e8c36ec0b242fc339cae3b0bcbe6/data/catalog-evidence-handoff.json",
+          "formulaMatch": "구 4495 1+1, 구 4242 300mL 단품, 현행 GS SHOP 1103743307·신세계쇼핑 30243890의 국내 단품을 구분했다. 두 비교 고시의 글리세린 7번째와 4번째 차이가 있고 바코드 및 제조 로트의 연결 미확인.",
+          "officialSource": "구 단품 4242의 상품명·용량은 공개 색인 자료와 일치한다. 원문 재열람 단계에서 상세 접근 불가."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "catalogReviewQueue": "lookup ID 및 용량 일치",
+          "openProductsPR": "공개된 제품 검수 PR에는 이 3개 ID의 사용감 집계 변경이 확인되지 않았다. 닥터지 처방 신호는 병합된 #321과 최신 main의 원장을 따랐다.",
+          "productionBundle": "main.a1993370.js",
+          "officialFormulaReview": "official_source_needs_review; 공식 국내 단품/기획·처방 미일치 신호."
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "criteria": "검수 승인에서 formulaReviewedAt과 catalogAudit.reviewedAt, 정확한 volume, 기한이 검증된 출처가 일치해야 한다. 속성별 서로 다른 후기 합계는 중복을 뺀 채택 표본 이하여야 한다.",
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "300ml",
+          "reviewExperiencePresent": false
+        },
+        "reviewSources": [
+          {
+            "platform": "닥터지 공식몰",
+            "url": "https://www.dr-g.co.kr/item/4242",
+            "access": "official_source_unavailable",
+            "reason": "구 단품 4242 상세 확인 실패. 구 4495 기획과 현재 300mL의 버전별 리뷰를 서로 연결하지 않았다.",
+            "policyUrl": "https://www.dr-g.co.kr/member/policy",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "GS SHOP",
+            "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743307",
+            "access": "permission_unconfirmed",
+            "reason": "현행 표시 성분 배열을 재확인했고 사용 직후 제조사 설문은 소비자 후기와 구분했다. 집계 승인 및 후기별 국내 처방 미확인.",
+            "policyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/75588",
+            "access": "permission_unconfirmed",
+            "reason": "300mL 단품 ID. 별도 75587은 1+1 기획. 후기별 버전과 외부 집계 승인 미확인.",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/122367",
+            "access": "permission_unconfirmed",
+            "reason": "300mL 상품 표시에 해당하나 처방의 표시 순서를 후기와 연결할 수 없다. 별도 라이선스와 승인 API 확인 필요.",
+            "policyUrl": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174023",
+            "access": "different_product_or_bundle",
+            "reason": "클리어 모이스처 토너+크림 기획명으로, 현재 확인한 클리어 수딩 토너 300mL의 단품 후기와 구분한다.",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용과 동일 처방 연결을 확인할 수 없는 후기의 본문을 코딩하지 않았다. 상품 목록과 표시 후기 수 및 제조사 만족도 설문은 표본에서 제외한다. 기간과 제외 사유별 건수는 미산출."
+        }
+      },
+      "limitations": "단품 포장 라벨과 후기의 바코드·처방·구매 기간이 먼저 필요하다. 제조사 직후 만족도와 독립 후기의 체감 보습·잔여감은 별도다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1406",
+      "domesticSku": "1406",
+      "name": "바이오더마 아토덤 인텐시브밤",
+      "volume": "200ml",
+      "formulaVersion": "560cffbf13ce83069c9a2374ed5de441a89b9d83fbf058bae5ccf89593889c60",
+      "checkedAt": "2026-12-01T17:40:49.710Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "official_catalog_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/718a4d4207e6e8c36ec0b242fc339cae3b0bcbe6/data/catalog-evidence-handoff.json",
+          "kind": "reused_public_trial_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/src/data/verifiedRoutineFormulas.json",
+          "kind": "reused_domestic_verified_formula"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199486",
+          "kind": "excluded_gift_bundle_product_listing"
+        },
+        {
+          "url": "https://naosmall.kr/board/free/read.html?board_no=1&no=35376",
+          "kind": "official_store_review_policy_notice"
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1406",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://naosmall.kr/member/agreement.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000143959",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.glowpick.com/products/83793",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1406",
+          "sourceCheckedAt": "2026-11-30T00:35:36.895Z",
+          "formulaMatch": "main에 확인된 한국 공식 단품 1406의 200mL·전성분 35개 순서, 공식 수집의 처방 SHA, 동일 처방 인체시험 인계 식별자를 대조했다. 국내 공식 사용은 얼굴과 몸을 포함한다.",
+          "reusedTrialUrl": "https://github.com/woo36511-cpu/derma-match/blob/718a4d4207e6e8c36ec0b242fc339cae3b0bcbe6/data/catalog-evidence-handoff.json",
+          "reviewBoundary": "제품의 두 사용 부위 중 얼굴에 사용한 시점·부위를 확인할 수 없는 후기는 얼굴용 점수 항목으로 채택하지 않는다."
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "catalogReviewQueue": "lookup ID 및 용량 일치",
+          "openProductsPR": "공개된 제품 검수 PR에는 이 3개 ID의 사용감 집계 변경이 확인되지 않았다. 닥터지 처방 신호는 병합된 #321과 최신 main의 원장을 따랐다.",
+          "productionBundle": "main.a1993370.js",
+          "officialFormulaReview": "formula_analysis_ready_for_review; formulaChanged=false.",
+          "productionRecommendationId": 105
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/bd89300be26aed3af7c998801ca583fcbaf237e2/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "criteria": "검수 승인에서 formulaReviewedAt과 catalogAudit.reviewedAt, 정확한 volume, 기한이 검증된 출처가 일치해야 한다. 속성별 서로 다른 후기 합계는 중복을 뺀 채택 표본 이하여야 한다.",
+          "id": 105,
+          "catalogAuditReviewedAt": "2026-11-29",
+          "volume": "200ml",
+          "reviewExperiencePresent": false
+        },
+        "reviewSources": [
+          {
+            "platform": "나오스몰",
+            "url": "https://naosmall.kr/product/detail.html?product_no=1406",
+            "access": "permission_unconfirmed",
+            "reason": "공식 국내 1406 200mL 원문을 다시 확인했다. 공식몰 리뷰 정책은 게시 보상과 검수 규정을 공개하며, 디얼신스의 외부 사용·승인 API와 개별 후기의 얼굴 사용·처방·판본 근거는 미확인.",
+            "policyUrl": "https://naosmall.kr/member/agreement.html",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000143959",
+            "access": "permission_unconfirmed",
+            "reason": "200mL 단품 페이지. 200mL+75mL 기획 ID A000000199486은 별도. 단품 후기별 처방·얼굴 사용 및 이용 승인 미확인.",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/83793",
+            "access": "permission_unconfirmed",
+            "reason": "200mL 표시를 확인했다. 국가·제조 배치·얼굴/몸 사용과 특정 시점의 국내 1406 처방을 후기별로 연결하지 못했다.",
+            "policyUrl": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용과 동일 처방 연결을 확인할 수 없는 후기의 본문을 코딩하지 않았다. 상품 목록과 표시 후기 수 및 제조사 만족도 설문은 표본에서 제외한다. 기간과 제외 사유별 건수는 미산출."
+        }
+      },
+      "limitations": "건조·극건성 대상의 제조사 사용감 설문은 독립 소비자 후기와 별도다. 75mL·500mL·듀오·얼굴 또는 몸이 불명확한 후기는 점수로 승계하지 않는다."
     }
   ]
 }
