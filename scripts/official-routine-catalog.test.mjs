@@ -731,3 +731,26 @@ test("Phymongshe checks official categories and keeps sun care separate from ser
   assert.deepEqual(extractOfficialListings(html, "phymongshe", phymongshe).map(({id, category}) => [id, category]),
     items.filter(([, , category]) => category).map(([id, , category]) => [`lookup:phymongshe:${id}`, category]));
 });
+
+test("the new facial catalogues preserve verified uses and exclude misleading list cards", async () => {
+  const directory = await loadCatalogStores(stores);
+  const card = (id, title) => `<a href="/product/item/${id}/"><img src="/_dj/img/button_other_04.png"></a>
+    <a href="/product/item/${id}/"><img id="eListPrdImage${id}_1" alt="${title}" src="/web/product/${id}.jpg"></a>`;
+  const rows = {
+    ariul: [[331, "애플 사이다 pH 약산성 밸런싱 클렌징 폼 150ml", "cleanser", "150ml"],
+      [521, "잉크 피더 퍼펙트 핏 컨실러 SPF30 PA++ 6.5g"], [611, "립앤아이 리무버 패드30매x3개"]],
+    glowpool: [[18, "시카 바하 카밍 세럼", "serum", "30ml"], [13, "시카 바하 딥 익스폴리에이팅 스킨패드"],
+      [40, "시카 판테놀 수분 선스틱"], [42, "코엔자임 큐텐 모이스처 핸드크림"]],
+    pevonia: [[666, "센서티브 로션 200ml", "toner", "200ml"], [92, "유스리뉴 틴티드 크림 30g"],
+      [329, "엔자이모 스페라이드 필링 크림 50g"]],
+    sebamed: [[393, "클리어페이스 케어젤 50ml", "moisturizer", "50ml"], [403, "우레아 10% 리페어 로션 200ml"],
+      [599, "우레아 10% 리페어 로션 400ml"]],
+  };
+  for (const [key, items] of Object.entries(rows)) {
+    const expected = items.filter(([, , category]) => category).map(([id, , category, volume]) => [`lookup:${key}:${id}`, category, volume]);
+    const results = extractOfficialListings(items.map(([id, title]) => card(id, title)).join(""), key, directory[key]);
+    assert.deepEqual(results.map(({ id, category, volume }) => [id, category, volume]), expected, key);
+    if (["ariul", "glowpool"].includes(key))
+      assert.match(results[0].image, /\/web\/product\/\d+\.jpg$/);
+  }
+});

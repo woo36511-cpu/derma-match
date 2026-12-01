@@ -348,6 +348,13 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     if (!retailBox.test(name)) return null;
     name = name.replace(retailBox, "");
   }
+  if (storeKey === "ariul" && /컨실러|립앤아이\s*리무버|필링\s*패드/u.test(name)) return null;
+  // The official Glowpool details describe a standalone mist, an exfoliating pad and a sun stick.
+  if (storeKey === "glowpool" && ["12", "13", "40"].includes(id)) return null;
+  // Hold the tinted coverage cream, the separate exfoliant and the sunscreen found only in the sitemap.
+  if (storeKey === "pevonia" && ["92", "329", "678", "724"].includes(id)) return null;
+  // The Korean Urea 10% labels show a body lotion in two sizes.
+  if (storeKey === "sebamed" && ["403", "599"].includes(id)) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
   if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
@@ -362,10 +369,19 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     "132": /레틴 콜라겐 3D 코어 앰플/iu.test(name) ? "50ml" : undefined,
     "135": /레틴 콜라겐 3D 코어 오일 투 폼 클렌저/iu.test(name) ? "210g" : undefined,
   }[id] : undefined;
-  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume;
+  const glowpoolDetailVolume = storeKey === "glowpool" ? {
+    "11": /시카 바하 딥 클린 폼 클렌저/u.test(name) ? "120ml" : undefined,
+    "16": /멀티 비타 하이드라 선스크린/u.test(name) ? "50ml" : undefined,
+    "18": /시카 바하 카밍 세럼/u.test(name) ? "30ml" : undefined,
+  }[id] : undefined;
+  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume ?? glowpoolDetailVolume;
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
+  if (storeKey === "pevonia" && ["21", "175", "666", "674"].includes(id) && /로션$/u.test(name))
+    category = "toner";
+  if (storeKey === "sebamed" && id === "393" && /클리어페이스\s*케어\s*젤/u.test(name))
+    category = "moisturizer";
   if (storeKey === "phymongshe" && /마일더 하이드로 썬 에센스|에어러블 썬 모이스처/u.test(name)) category = "sunscreen";
   if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
   if (storeKey === "logicallyskin" && /하이드로 멀티쉴드 선에센스|프로페셔널 선블록/u.test(name)) category = "sunscreen";
@@ -686,6 +702,11 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
       rawName = identity ? textOf(identity).replace(/^실상품명\s*:\s*/u, "") : textOf(node).replace(/^상품명\s*:\s*/u, "");
       const photo = contents.find(child => child.nodeName === "img" && /^eListPrdImage\d+_\d+$/.test(attr(child, "id") ?? ""));
       image = officialListingImage(attr(photo, "src"), store.domain);
+    }
+    if (["ariul", "glowpool"].includes(storeKey) && !sitemap) {
+      // These Cafe24 cards link to the same SKU from an action icon and its actual photo.
+      if (!/^eListPrdImage\d+_\d+$/.test(attr(img, "id") ?? "")) continue;
+      rawName = attr(img, "alt") ?? "";
     }
     if (["dermora", "droracle", "bioturm", "bioderma", "physiogel", "kioskin"].includes(storeKey)) {
       if (!attr(node.parentNode, "class")?.split(/\s+/).includes("name")) continue;
