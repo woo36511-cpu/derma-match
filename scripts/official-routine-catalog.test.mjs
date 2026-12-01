@@ -26,6 +26,20 @@ test("facial catalog rejects identifiable baby, scalp and diaper products", () =
   assert.deepEqual(extractOfficialListings(html, "goongbe", store).map(p => p.id), ["lookup:goongbe:1"]);
 });
 
+test("Logically Skin uses the displayed Korean title and packaged size", () => {
+  const store = { brand: "로지컬리스킨", domain: "logicallyskin.com", type: "cafe" };
+  const card = (name, size, id) => `<div class="inner">
+    <a href="/product/${name}/${id}/"><img alt="다른 광고 제목"></a>
+    <strong class="name"><a href="/product/${name}/${id}/">${name}</a></strong>
+    <p class="eng_name"><a href="/product/${name}/${id}/">English title / ${size} / SPF30</a></p></div>`;
+  const cards = card("케어 클렌징 폼", "200ml", 21) + card("하이드로 멀티쉴드 선에센스", "40ml", 24) +
+    card("바디 전용 크림", "150ml", 25) + card("레티놀 알파 화이트 크림", "200g", 139);
+  assert.deepEqual(extractOfficialListings(cards, "logicallyskin", store).map(({ name, category, volume }) => [name, category, volume]), [
+    ["로지컬리스킨 케어 클렌징 폼", "cleanser", "200ml"],
+    ["로지컬리스킨 하이드로 멀티쉴드 선에센스", "sunscreen", "40ml"],
+  ]);
+});
+
 test("Leaders lists its own facial products and excludes other brands and foot products", () => {
   const store = { brand: "리더스코스메틱", domain: "leaderscosmetics.com", type: "cafe" };
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}" src="/web/product/photo.jpg"></a>`;
