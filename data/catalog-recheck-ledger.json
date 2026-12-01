@@ -168,6 +168,148 @@
       "checkedAt": "2026-12-01",
       "result": "unsupported_catalog",
       "reason": "국내 공식 카테고리·상품 사이트맵에서 47개 분류와 56개 상세 경로를 확인했다. 얼굴용 세럼 g006224·데이크림 g009088·클렌징 젤 g4001638589611 등 식별 경로가 있다. /category/계층/이름-숫자 및 /product/이름-g상품번호 형식은 현행 승인 디렉터리의 지원 경로가 아니므로 후보 등록을 보류했다."
+    },
+    {
+      "brand": "닥터지",
+      "url": "https://brand.naver.com/dr-g",
+      "robots": "https://brand.naver.com/robots.txt",
+      "sitemap": "https://brand.naver.com/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_access_disallowed",
+      "reason": "기존 공식몰 공지 기준 구매 서비스는 2026-05-29, 홈페이지는 2026-06-30 종료했다. 공지가 안내한 새 국내 판매 채널은 네이버 브랜드스토어다. robots.txt는 일반 수집기 경로 전체를 차단한다. 현행 후보 등록 형식도 네이버를 지원하지 않아 공식 전체상품·기초 5종 분류·페이지네이션·SKU 전수는 미확인이다. 기존 국내 상세 9개는 이전 몰 원본으로 보존한다. 유통·법정 고시는 허용된 국내 판매처에서 제품별로 연결한다.",
+      "previousCatalogUrl": "https://www.dr-g.co.kr/main",
+      "coverage": {
+        "blockedPaths": [
+          "/dr-g"
+        ],
+        "unavailablePaths": [
+          "https://www.dr-g.co.kr/robots.txt",
+          "https://www.dr-g.co.kr/sitemap.xml"
+        ],
+        "unsupportedPaths": [
+          "네이버 브랜드스토어 목록 형식"
+        ],
+        "deferredPaths": [],
+        "emptyPages": [],
+        "listedPathsExhausted": false
+      }
+    },
+    {
+      "brand": "DHC",
+      "url": "https://www.yna.co.kr/view/AKR20210902095400030",
+      "checkedAt": "2026-12-01",
+      "result": "domestic_distribution_unconfirmed",
+      "lookupIds": [
+        "lookup:dhc:deep-cleansing-oil",
+        "lookup:dhc:extra-nighttime-moisture",
+        "lookup:dhc:mild-foaming-face-wash",
+        "lookup:dhc:mild-lotion"
+      ],
+      "reason": "2021-09-15 DHC 코리아 자사몰 영업 종료 공지는 국내 채널 종료의 근거다. 기존 검색 4개는 미국 공식 사이트의 온스 단위 항목이다. 일본 공식몰에는 서로 다른 딥 클렌징 오일 150·200mL 버전이 있다. 국내 SSG 트레이더스 200mL 항목은 품절로 표시되며 상담처 외 현행 책임판매업자·전성분·동일 SKU를 공개 고시에 표시하지 않는다. 오픈마켓 해외직구는 국내 공식 수입 근거로 쓰지 않는다. 국내 책임판매업자, 4개 국내 동일 SKU·현행 처방·개별 공식 단종은 미확인이다.",
+      "sources": [
+        {
+          "url": "https://top.dhc.co.jp/contents/skin/deepcleansing/",
+          "checkedAt": "2026-12-01",
+          "status": "일본 시장의 여러 버전과 규격"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000011641801",
+          "checkedAt": "2026-12-01",
+          "status": "국내 판매처 과거 200mL 목록, 현재 품절"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=2485084998",
+          "checkedAt": "2026-12-01",
+          "status": "해외구매대행 고지"
+        }
+      ]
+    },
+    {
+      "brand": "토코보",
+      "url": "https://tocobo.co.kr/category/all-product/24/",
+      "catalogUrls": [
+        "https://tocobo.co.kr/category/cleansing/47/",
+        "https://tocobo.co.kr/category/skincare/50/",
+        "https://tocobo.co.kr/category/sun/42/"
+      ],
+      "robots": "https://tocobo.co.kr/robots.txt",
+      "sitemap": "https://tocobo.co.kr/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_identity_needs_review",
+      "reason": "수집 보고서에서 비어 있던 24·43과 기초 범위 밖인 61(메이크업)·64(헤어)를 공식 메뉴와 대조했다. 기초 분류는 47 세안, 50 스킨케어(토너·에센스·크림 통합), 42 선케어다. 네 목록과 각각 공개 링크로 제시된 1페이지, 단일 URL 세트 사이트맵을 읽었다. 현재 수집기는 카테고리 8개 응답에서 사용 가능한 상품을 추출하지 못했으며 사이트맵에서만 용량 없는 후보 26개를 반환했다. 국내 상세의 SKU 16 토너 150mL, 17 에센스 50mL와 18 크림 50mL는 현 main에 용량이 비어 있다. 기초 SKU와 단품 규격을 목록 카드에서 연결하는 검증이 필요하다. 카테고리 수집과 공식 목록 대조 전수는 미완료다.",
+      "coverage": {
+        "checkedPages": 9,
+        "usefulPages": 1,
+        "fetchedListings": 26,
+        "listedPathsExhausted": false
+      },
+      "sources": [
+        {
+          "url": "https://tocobo.co.kr/product/detail.html?product_no=16",
+          "checkedAt": "2026-12-01",
+          "status": "국내 공식 단품 상세"
+        },
+        {
+          "url": "https://tocobo.co.kr/product/detail.html?product_no=17",
+          "checkedAt": "2026-12-01",
+          "status": "국내 공식 단품 상세"
+        },
+        {
+          "url": "https://tocobo.co.kr/product/detail.html?product_no=18",
+          "checkedAt": "2026-12-01",
+          "status": "국내 공식 단품 상세"
+        }
+      ]
+    },
+    {
+      "brand": "매스티나",
+      "url": "https://m.mastina.co.kr/product/list.html?cate_no=199",
+      "catalogUrls": [
+        "https://m.mastina.co.kr/product/list.html?cate_no=156",
+        "https://m.mastina.co.kr/product/list.html?cate_no=157",
+        "https://m.mastina.co.kr/product/list.html?cate_no=159",
+        "https://m.mastina.co.kr/product/list.html?cate_no=161",
+        "https://m.mastina.co.kr/product/list.html?cate_no=162",
+        "https://m.mastina.co.kr/product/list.html?cate_no=163"
+      ],
+      "robots": "https://m.mastina.co.kr/robots.txt",
+      "sitemap": "https://m.mastina.co.kr/sitemap.xml",
+      "checkedAt": "2026-12-01",
+      "result": "catalog_identity_needs_review",
+      "reason": "기존 156 유형별 외 전제품 199, 세안 157, 남성케어 159, 앰플 161, 크림 162, 선케어 163을 공식 메뉴에서 확인했다. 독립 토너 분류는 미확인이고 199에 323 토너 120mL가 보인다. 수집기는 목록과 공개 1페이지 등 12개 응답에서 후보 13개를 반환했으나 159·163은 0건, 모바일 사이트맵은 조회 실패, 목록의 페이지 표시는 파서에서 미지원으로 남았다. 기존 검색 목록에는 319 앰플 30mL와 323 토너 120mL가 없으며 94와 335가 같은 제목 및 미확인 용량으로 반환됐다. 319·250·284의 공식 상세 이름·용량을 대조했다. 268 선크림 50mL는 공식몰 홈 노출과 선케어 분류 결과 간 차이가 있어 단품 상태·SPF·PA를 추가 확인한다.",
+      "coverage": {
+        "checkedPages": 12,
+        "usefulPages": 10,
+        "fetchedListings": 13,
+        "listedPathsExhausted": false
+      },
+      "sources": [
+        {
+          "url": "https://m.mastina.co.kr/product/detail.html?product_no=319",
+          "checkedAt": "2026-12-01",
+          "status": "공식 상세 상품명·용량 확인"
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/detail.html?product_no=250",
+          "checkedAt": "2026-12-01",
+          "status": "공식 상세 상품명·용량 확인"
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/detail.html?product_no=284",
+          "checkedAt": "2026-12-01",
+          "status": "공식 상세 상품명·용량 확인"
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/detail.html?product_no=323",
+          "checkedAt": "2026-12-01",
+          "status": "공식 목록에서 발견, 상세 및 처방 후속 확인"
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/detail.html?product_no=268",
+          "checkedAt": "2026-12-01",
+          "status": "공식 목록에서 발견, 상세 및 처방 후속 확인"
+        }
+      ]
     }
   ],
   "nextTargets": [
@@ -2496,6 +2638,195 @@
         "limit": "차단 표시부터 충돌해 공개 후기를 정확한 판매 버전으로 연결하지 못했다."
       },
       "reason": "신규 검색에 들어온 40ml의 공식 표시 내부에서 SPF30과 SPF50+가 상충한다. 기존 검색 ID는 유지하고 전성분·추천 승인 및 검증된 차단력 표시는 보류한다."
+    },
+    {
+      "id": 8,
+      "lookupIds": [
+        "lookup:drg:9826"
+      ],
+      "name": "닥터지 레드 블레미쉬 클리어 수딩 크림",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "9826",
+        "volume": "70ml",
+        "formulaSha256": null,
+        "label": "기존 국내 SKU 9826 70mL · 별도 EX 3세대 70mL 국내 판매처 상품번호 A000000251651",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9826",
+          "checkedAt": "2026-12-01",
+          "status": "이전 국내 공식 70mL 상세, 현행 접속 불가"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000251651",
+          "checkedAt": "2026-12-01",
+          "status": "국내 판매처가 EX 3세대 리뉴얼을 명시"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000518939945",
+          "checkedAt": "2026-12-01",
+          "status": "기존 70mL 고시: 아이소파라핀 계열"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000708023590",
+          "checkedAt": "2026-12-01",
+          "status": "70mL Jar 고시: 엘오케이(유)"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000257543",
+          "checkedAt": "2026-12-01",
+          "status": "EX 70mL 튜브 기획 SKU, 단품과 분리"
+        }
+      ],
+      "moistureFit": {
+        "target": "당김·유분별 적합 단계 미확인.",
+        "textureAndFinish": "얼굴에 바르고 두는 크림. 이전 공식 설명은 수분 크림으로 표기한다. 현행 버전의 체감 수분감과 마무리는 미확인.",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "현행 국내 단품 완제품의 보습 증가량·지속시간 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "판매처 고시에 글리세린·판테놀·나이아신아마이드가 있으나 제품별 처방과 기존 9826 연결을 보류했다.",
+        "concentration": "현행 동일 SKU의 농도 미확인.",
+        "application": "얼굴에 도포 후 유지."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10971324/",
+          "scope": "국소 나이아신아마이드의 피부 장벽과 각질층 지질 관련 연구.",
+          "limit": "이 국내 완제품의 정확한 농도 및 보습 적합도를 확인할 수 없다."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "동일한 국내 판매 버전으로 선별할 수 있는 공개 후기 표본 미확인."
+      },
+      "reason": "EX 3세대를 구 SKU 9826에 합치지 않는다. 국내 판매처의 70mL 고시와 제형 별 SKU가 여럿이므로 정확한 버전별 전체 표시와 동일 배치의 제품 식별을 확보한 뒤 검수한다. 기존 ID 8은 이미 추천 부적격이며 기존 기록과 검색 ID를 유지한다."
+    },
+    {
+      "id": 27,
+      "lookupIds": [
+        "lookup:drg:4009"
+      ],
+      "name": "닥터지 약산성 클렌징 젤 폼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "4009",
+        "volume": "200ml",
+        "formulaSha256": null,
+        "label": "기존 국내 공식 SKU 4009 200mL · GS SHOP 국내 200mL 단품 상품번호 1103743449",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4009",
+          "checkedAt": "2026-12-01",
+          "status": "이전 공식몰 200mL 젤 폼, 현행 접속 불가"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743449",
+          "checkedAt": "2026-12-01",
+          "status": "국내 단품 200mL · 제조 한국콜마㈜ · 책임판매 엘오케이(유) · 법정 표시 전체"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103750341",
+          "checkedAt": "2026-12-01",
+          "status": "200mL 묶음 판매 페이지의 책임판매업자 표시 변경 안내, 전성분 근거로 합치지 않음"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000558274364",
+          "checkedAt": "2026-12-01",
+          "status": "기존 고운세상코스메틱 표시, 소듐클로라이드 등을 포함한 일부 발췌 고시"
+        }
+      ],
+      "moistureFit": {
+        "target": "세안 후 당김·유분별 적합 단계 미확인.",
+        "textureAndFinish": "물과 섞어 거품을 내고 헹구는 약산성 젤 폼. 마무리감 미확인.",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "국내 동일 200mL 완제품의 헹군 뒤 객관적 보습은 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "현행 GS 단품 고시에 글리세린과 세정 계면활성제가 표시된다. 글리세린의 존재만으로 헹굼 후 보습 효과를 판단할 수 없다.",
+        "concentration": "공개 농도 미확인.",
+        "application": "얼굴에 사용 후 미온수로 헹굼."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "scope": "17명에서 20% 글리세린을 바르고 두는 크림을 대조한 인체 연구.",
+          "limit": "헹굼형 세안제와 사용 방식·농도가 달라 제품 보습 근거로 사용하지 않는다."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "동일한 국내 판매 버전으로 선별할 수 있는 공개 후기 표본 미확인."
+      },
+      "reason": "표기 전환 안내는 전환 기간 양쪽 포장 처방이 같다고 설명한다. 다만 이전 4009·SSG 발췌 고시와 GS 단품의 국내 바코드·처방 연결이 없고 표기 성분에 차이가 있어 두 처방을 동일시하지 않는다. 법정 표시 라벨이나 공식 확인 전 저장·추천 승인은 보류한다. 기존 ID 27은 이미 추천 부적격이다."
+    },
+    {
+      "id": "lookup:dhc:deep-cleansing-oil",
+      "lookupIds": [],
+      "name": "DHC 딥 클렌징 오일",
+      "checkedAt": "2026-12-01",
+      "result": "unavailable",
+      "version": {
+        "sku": null,
+        "volume": "6.7 fl. oz.",
+        "formulaSha256": null,
+        "label": "기존 미국 판매 링크의 6.7 fl. oz. · 국내 200mL 동일 버전 미확인",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dhccare.com/products/deep-cleansing-oil",
+          "checkedAt": "2026-12-01",
+          "status": "기존 미국 제품 페이지"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000011641801",
+          "checkedAt": "2026-12-01",
+          "status": "국내 200mL 얼굴용 헹굼 오일 목록, 품절·수입 SKU 미확인"
+        },
+        {
+          "url": "https://top.dhc.co.jp/contents/skin/deepcleansing/",
+          "checkedAt": "2026-12-01",
+          "status": "일본 공식몰의 150·200mL 복수 버전"
+        }
+      ],
+      "moistureFit": {
+        "target": "피부 당김·유분별 적합 단계 미확인",
+        "textureAndFinish": "국내 판매처가 얼굴에 사용하는 헹굼형 오일로 표시한다. 마무리감은 미확인.",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "미확인"
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "동일 국내 SKU의 법정 표시 전성분 미확인.",
+        "concentration": "미확인",
+        "application": "얼굴에서 세정 후 헹굼."
+      },
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "동일한 국내 판매 버전으로 선별할 수 있는 공개 후기 표본 미확인."
+      },
+      "reason": "현재 공식 수입·책임판매업자 및 국내 동일판 전성분을 입증하는 자료가 필요하다. 브랜드 영업 종료와 판매처 품절을 제품 단종 판정에 사용하지 않는다."
     }
   ]
 }
