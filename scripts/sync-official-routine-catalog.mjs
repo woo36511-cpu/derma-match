@@ -132,7 +132,9 @@ export const stores = {
   rovectin: cafe("로벡틴", "Rovectin", "rovectin.co.kr"),
   numbuzin: cafe("넘버즈인", "numbuzin", "numbuzin.com"),
   medicube: cafe("메디큐브", "medicube", "themedicube.co.kr"),
-  abib: cafe("아비브", "Abib", "abib.com"),
+  abib: cafe("아비브", "Abib", "abib.com",
+    [["all", 83], ["skin", 261], ["toner", 75], ["serum", 95], ["cream", 94], ["sun", 80], ["cleanser", 77]]
+      .map(([key, category]) => [key, `/product/list.html?cate_no=${category}`])),
   benton: cafe("벤튼", "Benton", "bentoncosmetic.com"),
   beplain: { brand: "비플레인", alias: "beplain", domain: "beplain.co.kr", type: "makeshop", paths: [["home", "/"], ["list", "/shop/shopbrand.html?xcode=016&type=Y"]] },
   innisfree: { brand: "이니스프리", alias: "innisfree", domain: "www.innisfree.com", type: "innisfree",
@@ -783,6 +785,10 @@ export function extractOfficialListings(source, storeKey, store, sitemap = false
       if (!(storeKey === "drplinus" && sitemap) && !/(?:^|\s)name(?:\s|$)/.test(attr(node.parentNode, "class") ?? "")) continue;
       rawName = textOf(node).replace(/^상품명\s*:\s*/u, "").replace(/^JMsolution\s+(?=제이엠솔루션)/iu, "");
     }
+    if (storeKey === "dominas" && !sitemap) {
+      if (!/(?:^|\s)name(?:\s|$)/u.test(attr(node.parentNode, "class") ?? "")) continue;
+      rawName = textOf(node).replace(/^상품명\s*:\s*/u, "");
+    }
     if (store.type === "cafe") {
       const m = url.pathname.match(/^\/product\/([^/]+)\/(\d+)(?:\/|$)/);
       if (!m) {
@@ -974,7 +980,8 @@ export async function collectStoreCatalog(key, store, readPage, robots, onDiscon
     for (const product of found) {
       const current = products.get(product.id);
       if (current) {
-        products.set(product.id, { ...(product.volume || !current.volume ? product : current),
+        const useCurrentName = key === "dominas" && sitemap;
+        products.set(product.id, { ...(!useCurrentName && (product.volume || !current.volume) ? product : current),
           ...((product.image || current.image) && { image: product.image || current.image }) });
       } else products.set(product.id, product);
     }

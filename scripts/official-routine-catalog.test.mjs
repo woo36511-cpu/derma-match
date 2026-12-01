@@ -4,6 +4,20 @@ import { collectStoreCatalog, extractOfficialListings, stores } from "./sync-off
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { productPhoto } from "./backfill-official-product-photos.mjs";
 
+test("Dominas keeps the official displayed title when its sitemap removes punctuation", async () => {
+  const store = { brand: "도미나스", domain: "www.dominas.co.kr", type: "cafe",
+    paths: [["list", "/product/list.html?cate_no=45"], ["site", "/sitemap.xml"]] };
+  const link = "/product/도미나스-트라넥삼산-기미크림-7g-10/76/";
+  const html = `<a href="${link}"><img alt="상품 이미지"></a>
+    <div class="name"><a href="${link}">상품명 : 도미나스 트라넥삼산 기미크림 7g ~10%</a></div>
+    <div class="name"><a href="/product/도미나스-바디로션-200ml/168/">상품명 : 도미나스 바디로션 200ml</a></div>`;
+  const sitemap = `<urlset><url><loc>https://www.dominas.co.kr${link}</loc></url></urlset>`;
+  const { products } = await collectStoreCatalog("dominas", store, async kind => kind === "site" ? sitemap : html, null);
+  assert.deepEqual([...products.values()].map(({ id, name, volume }) => [id, name, volume]), [
+    ["lookup:dominas:76", "도미나스 트라넥삼산 기미크림 ~10%", "7g"],
+  ]);
+});
+
 test("facial catalog rejects identifiable baby, scalp and diaper products", () => {
   const store = { brand: "궁중비책", domain: "goongbe.com", type: "cafe" };
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
