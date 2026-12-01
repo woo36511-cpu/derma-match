@@ -121,6 +121,19 @@ test.each([
   }
 });
 
+test("the COSRX 20 mL review holds recommendations and preserves both existing search IDs", () => {
+  const product = products.find(row => row.id === 14);
+  expect(product.hydrationLevel).toBeUndefined();
+  expect(product.catalogAudit.status).toBe("recheck_hold");
+  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+  expect(buildRoutineSurveyContext("yes", [{ id: 14 }]).serum.band).toBe("unknown");
+  expect(searchRoutineProducts("코스알엑스 나이아신아마이드 15 세럼 20ml").matches.map(row => [row.id, row.volume]))
+    .toEqual([[14, "20ml"], ["lookup:cosrx:674", "20ml"]]);
+  for (let level = 1; level <= 10; level++) {
+    expect(getRankedProductCandidates("serum", level, { mainConcern: "oiliness" }).map(row => row.id)).not.toContain(14);
+  }
+});
+
 test("Bioderma 200ml keeps the lookup alias and verified formula during the recommendation hold", () => {
   const product = products.find(row => row.id === 110);
   expect(product.catalogAudit.status).toBe("recheck_hold");

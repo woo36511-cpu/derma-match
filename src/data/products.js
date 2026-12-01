@@ -2548,8 +2548,6 @@ export const products = [
     "name": "코스알엑스 나이아신아마이드 15 세럼",
     "brand": "코스알엑스",
     "category": "serum",
-    "hydrationLevel": 9,
-    "texture": "light",
     "concerns": [
       "sebum",
       "pores"
@@ -2609,13 +2607,6 @@ export const products = [
         "sourceType": "official_domestic_full_ingredient_list"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 2,
-      "lightweightFit": 9,
-      "soothingSupport": 2,
-      "congestionSupport": 6,
-      "barrierSupport": 0
-    },
     "evidence": {
       "evidenceLevel": "B",
       "officialProductVerified": true,
@@ -2777,7 +2768,7 @@ export const products = [
     ],
     "price": 19000,
     "volume": "20ml",
-    "shortReason": "피지·모공 관리 목적이 분명할 때 고려하는 15% 고함량 세럼으로, 소량부터 피부 반응을 확인하세요.",
+    "shortReason": "나이아신아마이드 15% 표시 세럼입니다. 동일 국내 처방의 수분감과 피지·모공 추천 적합도를 검수 중입니다.",
     "caution": [
       "고함량 제품으로 따가움·붉어짐·가려움 등이 생길 수 있으며, 자극이 생기면 사용을 중단하세요.",
       "처음에는 작은 부위에 소량으로 반응을 확인하고 상처가 있는 부위와 눈 주위를 피하세요.",
@@ -2808,20 +2799,22 @@ export const products = [
       ]
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
         "brand_reported_human_evidence",
-        "internal_care_profile",
+        "indirect_ingredient_human_evidence",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "2% 보습제 인체시험의 결과를 이 15% 세럼에 적용할 수 없다. 현행 국내 단품의 보습·유분 적합도를 확인할 때까지 추천 보류.",
       "remainingGaps": [
+        "current_domestic_formula_match",
+        "matched_finished_formula_evidence",
+        "hydration_and_finish",
         "purchase_link",
         "price"
       ]

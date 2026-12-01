@@ -314,31 +314,57 @@
   ],
   "nextTargets": [
     {
-      "id": 14,
-      "name": "코스알엑스 나이아신아마이드 15 세럼",
-      "volume": "20ml",
-      "version": "기록된 전성분 04e6e7b7ad983e345152a1ef2b4373a487b8e71002c0cf7d95722dc32902dccf",
+      "id": 32,
+      "name": "아벤느 익스트림 톨러런스 클렌징 로션",
+      "volume": "200ml",
+      "version": "현재 국내 공식 판매·처방 버전 대조 대기",
       "evidencePath": "src/data/products.js",
-      "reason": "국내 단품 20ml의 현행 농도 표시와 유분·모공 근거를 대조한다.",
-      "sourceUrl": "https://www.cosrx.co.kr/shop/shopdetail.html?branduid=1177564"
+      "reason": "국내 유통 상태와 제조사 단종·대체 SKU 표기부터 확인한다."
     },
     {
-      "id": "lookup:illiyoon:106",
-      "name": "일리윤 세라마이드 아토 집중 크림",
-      "volume": "500ml",
-      "version": "현재 국내 공식 용량·전성분 대조 대기",
+      "id": "lookup:etude:31585",
+      "name": "에뛰드 수분가득 콜라겐 클렌징 폼",
+      "volume": "150ml",
+      "version": "기록된 전성분 9d32cc120e6f8d2e643cab9be08dac189aff58feba9f847c69b5dc7d468e475b",
       "evidencePath": "src/data/routineLookupExpansion.json",
-      "reason": "국내 대용량 500ml의 용도·현행 처방과 용량 변경 신호를 대조한다.",
-      "sourceUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%A7%91%EC%A4%91-%ED%81%AC%EB%A6%BC-500ml/106/"
+      "reason": "현행 국내 단품 처방·용량과 사용 후 수분감·유효성분 근거를 대조한다.",
+      "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-150ml/"
     },
     {
-      "id": "lookup:logicallyskin:48",
-      "name": "로지컬리스킨 프로페셔널 선블록",
-      "volume": "70g",
-      "version": "현재 국내 공식 용량·전성분 대조 대기",
+      "id": 89,
+      "name": "알디알디 레드 애플 락토 진정 팝핑 토너",
+      "volume": "95g",
+      "version": "기록된 전성분 c7281fe1130b04b01d571556508eefb329e83854b64ab5d48a857ff1c2fa6fac",
+      "evidencePath": "src/data/catalogExpansion.json",
+      "reason": "현행 국내 단품 처방·용량과 사용 후 수분감·유효성분 근거를 대조한다.",
+      "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=36"
+    },
+    {
+      "id": 11,
+      "name": "라로슈포제 에빠끌라 듀오+M 트러블 에센스",
+      "volume": "40ml",
+      "version": "기록된 전성분 061bf9d4403b39f4d87bc750cc4e0cdf11e529566610873eea840153bac38981",
+      "evidencePath": "src/data/products.js",
+      "reason": "현행 국내 단품 처방·용량과 사용 후 수분감·유효성분 근거를 대조한다.",
+      "sourceUrl": "https://www.larocheposay.co.kr/product/view/4714.do"
+    },
+    {
+      "id": "lookup:pevonia:697",
+      "name": "페보니아 센서티브 클렌저",
+      "volume": "200ml",
+      "version": "국내 공식 SKU 697 / 제조사 1111-11 · 현행 전성분 대조 대기",
       "evidencePath": "src/data/routineLookupExpansion.json",
-      "reason": "신규 국내 선블록 70g의 처방과 SPF·PA 공식 표시를 대조한다.",
-      "sourceUrl": "https://logicallyskin.com/product/%ED%94%84%EB%A1%9C%ED%8E%98%EC%85%94%EB%84%90-%EC%84%A0%EB%B8%94%EB%A1%9D/48/"
+      "reason": "신규 검색의 단품 200ml 국내 상세와 공식 처방, 세안 후 당김 근거를 대조한다.",
+      "sourceUrl": "https://pevoniahomecare.com/product/%EC%84%BC%EC%84%9C%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml/697/"
+    },
+    {
+      "id": "lookup:cosrx:674",
+      "name": "코스알엑스 더 나이아신아마이드 15 세럼",
+      "volume": "20ml",
+      "version": "현행 국내 공식 SKU 674 · 단품 20ml · 기존 처방과 전성분 동일성 대조 대기",
+      "evidencePath": "src/data/routineLookupExpansion.json",
+      "reason": "공식 상품 상세 고시 또는 현행 국내 라벨의 전성분을 확보해 수록 ID 14의 기존 버전과 대조한다.",
+      "sourceUrl": "https://www.cosrx.co.kr/product/%EB%8D%94-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-15-%EC%84%B8%EB%9F%BC-20ml/674/"
     }
   ],
   "records": [
@@ -2827,6 +2853,334 @@
         "limit": "동일한 국내 판매 버전으로 선별할 수 있는 공개 후기 표본 미확인."
       },
       "reason": "현재 공식 수입·책임판매업자 및 국내 동일판 전성분을 입증하는 자료가 필요하다. 브랜드 영업 종료와 판매처 품절을 제품 단종 판정에 사용하지 않는다."
+    },
+    {
+      "id": 14,
+      "name": "코스알엑스 나이아신아마이드 15 세럼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "1177564",
+        "volume": "20ml",
+        "formulaSha256": "04e6e7b7ad983e345152a1ef2b4373a487b8e71002c0cf7d95722dc32902dccf",
+        "label": "기존 국내 단품 SKU 1177564의 전성분 15개. 새 국내 공식몰 SKU 674의 동일 제목·20ml·나이아신아마이드 15%를 확인했으나 전체 전성분 동일성 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.cosrx.co.kr/shop/shopdetail.html?branduid=1177564",
+          "checkedAt": "2026-12-01",
+          "status": "origin_unavailable_on_recheck"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1177564",
+          "checkedAt": "2026-12-01",
+          "status": "official_indexed_single_20ml_formula_matches_prior_record"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/product/%EB%8D%94-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-15-%EC%84%B8%EB%9F%BC-20ml/674/",
+          "checkedAt": "2026-12-01",
+          "status": "current_domestic_single_20ml_label_exact_formula_not_confirmed"
+        },
+        {
+          "url": "https://www.cosrx.com/collections/dermskincare-guide",
+          "checkedAt": "2026-12-01",
+          "status": "brand_reported_sebum_summary_without_domestic_batch_link"
+        }
+      ],
+      "moistureFit": {
+        "target": "유분·모공을 고민하는 성인용 세럼. 당김·유분별 수분감 적합도 미확인.",
+        "textureAndFinish": "같은 국내 처방의 가벼움·끈적임 및 건조한 볼에서의 마무리감 미확인.",
+        "perceivedHydration": "현재 처방과 연결해 채택한 체감 수분감 자료 없음.",
+        "objectiveHydration": "수분량·경피수분손실을 평가한 같은 처방 인체시험 미확인."
+      },
+      "actives": {
+        "verified": [
+          "나이아신아마이드",
+          "징크피씨에이",
+          "아세틸글루코사민",
+          "알란토인"
+        ],
+        "purpose": "단품 표시상 피지·모공 외관 관리를 살펴볼 성분. 브랜드 피지 자료는 시험 처방과 현행 국내 판매 처방 및 비교군 연결이 부족하다.",
+        "concentration": "나이아신아마이드 15% 표시. 징크피씨에이, 아세틸글루코사민, 알란토인 농도 미공개.",
+        "application": "얼굴에 소량을 바르고 유지하는 세럼. 시험에서의 1회 도포량과 접촉시간 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1080/14764170600717704",
+          "scope": "일본 참가자 100명 대상 2% 나이아신아마이드 보습제 대 기제 이중맹검 4주 시험과 별도 30명 대상 반쪽 얼굴 6주 시험. 얼굴 피지 분비율과 표면 피지를 측정했다.",
+          "limit": "2% 보습제와 15% 세럼은 농도·제형·복합 처방이 다르다. 15% 완제품의 개선량·민감 피부 적합성·보습을 추정하지 않았다."
+        },
+        {
+          "url": "https://www.cosrx.com/collections/dermskincare-guide",
+          "scope": "브랜드 요약은 4주 사용 후 피지량과 유분량 변화 등을 보고했다.",
+          "limit": "피지 시험 표본·대조군 및 현행 국내 단품 20ml 시험 처방 일치가 공개 요약에서 확인되지 않았다."
+        }
+      ],
+      "caution": "고함량 사용 시 따가움·붉어짐·가려움이 생기면 중단한다. 병용·민감 피부 안전성은 확인되지 않았다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "코스알엑스 공식몰 상품·후기 목록"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "목록과 옵션 단위 집계만 확인했다. 단품 20ml의 현행 처방과 후기별 중복·제공 여부를 연결할 수 있는 표본 미확보."
+      },
+      "reason": "현재 공식몰 SKU 674의 국내 판매·용량·15% 표시를 확인했다. 현행 표시 전성분 전체와 기존 SKU 1177564에 기록된 처방의 동일성은 확인되지 않아 두 검색 ID를 유지한다. 현행 15% 제품의 수분감 단계·피지 추천 근거가 부족해 ID 14의 신규 추천을 보류한다."
+    },
+    {
+      "id": "lookup:illiyoon:106",
+      "name": "일리윤 세라마이드 아토 집중 크림",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "106 / 아모레몰 111270000081",
+        "volume": "500ml",
+        "formulaSha256": null,
+        "label": "국내 대용량 단품. 현행 책임판매업자 고시와 처방 버전 연결 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%A7%91%EC%A4%91-%ED%81%AC%EB%A6%BC-500ml/106/",
+          "checkedAt": "2026-12-01",
+          "status": "brand_origin_connection_timeout"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111270000081&onlineProdSn=19239",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_single_500ml_listing_formula_referred_to_detail"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1107869638",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_500ml_two_pack_disclosure_without_exact_version_link"
+        }
+      ],
+      "moistureFit": {
+        "target": "건조한 얼굴 부위에 바르는 보습 크림으로 안내된 제품군. 현행 국내 단품의 당김·유분별 적합 단계 미확인.",
+        "textureAndFinish": "단품의 마무리감 및 잔여감 미확인.",
+        "perceivedHydration": "정확한 국내 단품 처방에 연결된 체감 집계 없음.",
+        "objectiveHydration": "다른 세라마이드 보습제 연구는 존재한다. 국내 500ml 단품의 보습 지속·경피수분손실 자료 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "500ml 두 개 구성 고시는 세라마이드 관련 성분과 글리세린을 표시한다. 동일 시점의 단품 처방에 연결되지 않아 표시 성분과 농도를 복사하지 않았다.",
+        "concentration": "국내 단품 농도 미확인.",
+        "application": "건조한 얼굴 등에 펴 바르고 유지하는 제형. 단품 버전별 접촉시간은 미확인."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22916312/",
+          "scope": "매우 건조한 피부의 성인에게 세라마이드·글리세릴글루코사이드 및 보습 인자를 포함한 두 제형을 2주간 적용했다. 기제·무처치와 수분량 및 경피수분손실을 비교했다.",
+          "limit": "다른 완제품과 건조 피부 집단의 연구다. 500ml 국내 단품의 처방·농도나 얼굴 수분감 수치로 옮기지 않았다."
+        }
+      ],
+      "caution": "정확한 국내 단품 버전에 연결되는 전성분 확인 뒤 자극과 병용 주의사항을 재평가한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "아모레몰 국내 단품 111270000081"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "리뷰 총수 표기만 확인했다. 후기별 처방 버전과 제공 여부를 구분한 집계는 미확보."
+      },
+      "reason": "국내 단품 판매는 확인했다. 브랜드 상세 접근과 단품 대 묶음의 처방 버전 연결이 해결될 때까지 전성분·추천 보류. 품절이나 용량 신호를 단종·리뉴얼의 근거로 처리하지 않았다."
+    },
+    {
+      "id": "lookup:logicallyskin:48",
+      "name": "로지컬리스킨 프로페셔널 선블록",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "48",
+        "volume": "70g",
+        "formulaSha256": "f465d099e3e83af5eb2ad67e711823d8af400bf48c25022a1daf5c2f308adb5a",
+        "label": "국내 공식 SKU 48 · 70g · 공식 고시 32개 전성분 · SPF50+ PA++++ 표기 일치."
+      },
+      "sources": [
+        {
+          "url": "https://logicallyskin.com/product/%ED%94%84%EB%A1%9C%ED%8E%98%EC%85%94%EB%84%90-%EC%84%A0%EB%B8%94%EB%A1%9D/48/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_70g_sunscreen_formula_and_label"
+        },
+        {
+          "url": "https://logicallyskin.com/product/detail.html?product_no=48",
+          "checkedAt": "2026-12-01",
+          "status": "live_domestic_sku_48_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46610744482",
+          "checkedAt": "2026-12-01",
+          "status": "automatic_extraction_unconfirmed_manual_check_completed"
+        }
+      ],
+      "moistureFit": {
+        "target": "얼굴에 바르고 유지하는 자외선 차단제. 당김·유분별 수분감 적합도는 미확인.",
+        "textureAndFinish": "제조사는 매트한 마무리를 표시한다. 동일 처방의 밀림·눈시림·잔여감은 미확인.",
+        "perceivedHydration": "동일 국내 처방 후기 미채택.",
+        "objectiveHydration": "완제품의 수분량·보습 지속시간 미확인."
+      },
+      "actives": {
+        "verified": [
+          "징크옥사이드",
+          "티타늄디옥사이드",
+          "나이아신아마이드",
+          "아데노신"
+        ],
+        "purpose": "징크옥사이드·티타늄디옥사이드는 공식 전성분에서 확인한 UV 필터다. SPF50+ PA++++는 해당 국내 SKU의 표시 값이다.",
+        "concentration": "UV 필터·나이아신아마이드·아데노신 농도와 정확한 국내 처방의 차단 시험 보고서는 미확인.",
+        "application": "기초 마지막 단계에서 자외선 노출 부위에 펴 바르고 유지한다."
+      },
+      "studies": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9588103/",
+          "scope": "건강한 성인 65명의 무작위 이중맹검 개인 내 시험. 다른 SPF50 완제품과 ISO 기준품 SPF15·30·50+를 등의 야외 노출 구역에 도포하고 홍반을 비교했다.",
+          "limit": "다른 완제품·기준품 연구다. 본 SKU의 SPF·UVA-PF·보습·자극을 확인할 수 없다."
+        }
+      ],
+      "caution": "선케어 제품으로 공식 표시된 값만 기록했다. 같은 처방의 차단 시험 근거와 눈가·민감 피부 사용 적합도는 미확인.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "로지컬리스킨 국내 공식몰 SKU 48"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "limit": "후기 열람 권한과 현행 70g 처방 연결을 확인할 수 없어 집계하지 않았다."
+      },
+      "reason": "검색 ID를 유지하고 공식몰 전성분만 등록한다. 제품별 수분감·자극 및 차단 시험 근거가 부족해 추천 승인을 보류한다."
+    },
+    {
+      "id": "lookup:fraijour:12",
+      "name": "프레쥬 오리지날 허브 자연약쑥 진정 토너",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "12",
+        "volume": "500ml",
+        "formulaSha256": null,
+        "label": "국내 공식 SKU 12 · 500ml · 공식몰 단품의 현행 전성분 고시·포장 버전 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%82%A0-%ED%97%88%EB%B8%8C-%EC%9E%90%EC%97%B0%EC%95%BD%EC%91%A5-%EC%A7%84%EC%A0%95-%ED%86%A0%EB%84%88-500ml/12/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_500ml_face_toner_identity_and_use"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=21606783",
+          "checkedAt": "2026-12-01",
+          "status": "two_pack_option_disclosure_without_exact_single_sku_link"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46610744482",
+          "checkedAt": "2026-12-01",
+          "status": "recent_search_listing_with_unconfirmed_formula"
+        },
+        {
+          "url": "https://www.evasmall.co.kr/shop_view/?idx=18",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_manufacturer_listing_identity"
+        }
+      ],
+      "moistureFit": {
+        "target": "세안 뒤 가볍게 수분을 보충하려는 성인이 비교할 얼굴용 토너. 당김·유분별 수분감 단계 미확인.",
+        "textureAndFinish": "공식 상세는 얼굴에 닦아 바르거나 적셔 쓰는 방법을 안내한다. 마무리감과 건조한 볼에서의 잔여감 미확인.",
+        "perceivedHydration": "공개 후기 목록의 개별 국내 처방 연결을 확인하지 못했다.",
+        "objectiveHydration": "동일 처방의 수분량·지속시간·대조군이 확인된 인체 연구를 찾지 못했다."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "묶음·택일 판매 고시에 약쑥과 각질 관리 성분이 표시되지만 현재 국내 단품 표시와 일치하는지 미확인.",
+        "concentration": "국내 단품의 약쑥·각질 관리 성분 농도 및 pH 미확인.",
+        "application": "세안 후 얼굴에 도포해 유지한다. 피부 접촉시간은 사용 방식에 따라 달라진다."
+      },
+      "studies": [],
+      "caution": "민감 피부 적용이나 각질 관리 성분 병용 판단은 정확한 단품 처방과 pH 확인 뒤 재검수한다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "프레쥬 국내 공식몰 SKU 12"
+        ],
+        "checked": 5,
+        "accepted": 0,
+        "limit": "공개 목록 5건의 처방 버전과 제공 여부를 확인할 수 없어 모두 제외."
+      },
+      "reason": "최근 검색에 들어온 성인 얼굴용 토너의 이름·용량·국내 유통을 확인했다. 공식 상세 이미지 일부는 접근 시간 초과, 비교 고시는 묶음·택일 판매로 현행 단품 전성분·추천을 보류한다."
+    },
+    {
+      "id": "lookup:pevonia:616",
+      "name": "페보니아 히알루로닉 애시드 하이드라 세럼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "616 / 1728-11",
+        "volume": "15ml",
+        "formulaSha256": "f8ae26a2a9a436a1a9df3622b475a1f939629acdbe10d5c7b864186dda62c807",
+        "label": "스톤넥스트(유) 한국 공식몰 SKU 616 · 제품 식별 1728-11 · 단품 15ml · 공식 제품 상세의 표시 전성분 9개"
+      },
+      "sources": [
+        {
+          "url": "https://pevoniahomecare.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%95%A0%EC%8B%9C%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%84%B8%EB%9F%BC-15ml/616/",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_single_15ml_and_labeled_use"
+        },
+        {
+          "url": "https://pevoniahomecare.com/web/upload/NNEditor/20251218/1728-11_Power20RepairE280A8Hyaluronic20Acid20Hydra20Serum28R29_4.png",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_official_product_detail_full_ingredients_graphic"
+        },
+        {
+          "url": "https://www.pevoniapro.com/component/easystore/product/power-repair-hyaluronic-acid-hydra-serum?Itemid=101&catid=6",
+          "checkedAt": "2026-12-01",
+          "status": "manufacturer_identity_and_usage_crosscheck"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46610744482",
+          "checkedAt": "2026-12-01",
+          "status": "new_search_listing"
+        }
+      ],
+      "moistureFit": {
+        "target": "세안 후 건조·당김이 있는 성인이 비교할 수분 보충용 세럼. 당김·유분 조합별 수분감 단계 미확인.",
+        "textureAndFinish": "국내 공식 상세가 가볍고 산뜻한 사용감을 설명한다. 동일 처방의 실제 마무리·밀림·끈적임은 미확인.",
+        "perceivedHydration": "현행 15ml 처방의 허용된 비중복 후기 표본이 없어 체감 수분감 미확인.",
+        "objectiveHydration": "히알루론산 인체연구가 있지만 현행 15ml 완제품의 수분량과 보습 지속시간은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "소듐하이알루로네이트",
+          "판테놀",
+          "콜라겐"
+        ],
+        "purpose": "공식 전성분에서 수분 관리용 제형의 소듐하이알루로네이트·판테놀을 확인했다. 표시 성분만으로 보습 지속이나 탄력 개선을 판단하지 않았다.",
+        "concentration": "각 농도·분자량 분포와 배합 처방 미공개.",
+        "application": "세안·토너 뒤 얼굴과 목에 발라 유지하는 세럼. 일반 내약성과 유효 접촉 시간 미확인."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "scope": "30–60세 여성 76명 대상 무작위 반쪽 얼굴 시험. 0.1% 히알루론산 크림을 하루 두 차례 60일 눈 주변에 사용해 반대쪽 기제와 수분량·탄력·표면 지표를 비교했다.",
+          "limit": "농도·분자량, 제형과 적용 부위가 다르다. 이 국내 15ml 완제품의 수분감 점수·자극·효능으로 환산하지 않았다."
+        }
+      ],
+      "caution": "현재 SKU의 민감 피부 적용·병용 근거는 미확인. 제조사 권장 사용법과 같은 처방의 자극 검증을 분리한다.",
+      "reviews": {
+        "platforms": [
+          "페보니아 국내 공식몰 SKU 616"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "limit": "동일 배치·처방을 연결할 수 있는 허용 후기를 확보하지 못해 공식몰 후기 원문과 개인정보를 저장하지 않았다."
+      },
+      "reason": "이 회차에 검색에 들어온 국내 15ml의 표시 전성분을 공식 제품 상세에서 확인했다. 수분감 단계와 피부별 안전·적합도 근거가 부족해 추천 승인은 보류한다."
     }
   ]
 }
