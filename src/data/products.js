@@ -2166,8 +2166,6 @@ export const products = [
     "name": "일리윤 세라마이드 아토 로션 (3세대)",
     "brand": "일리윤",
     "category": "cream",
-    "hydrationLevel": 3,
-    "texture": "mid",
     "concerns": [
       "barrier",
       "hydration"
@@ -2255,13 +2253,6 @@ export const products = [
         "sourceType": "official_full_ingredient_list"
       }
     ],
-    "careProfile": {
-      "hydrationSupport": 9,
-      "lightweightFit": 5,
-      "soothingSupport": 4,
-      "congestionSupport": 0,
-      "barrierSupport": 8
-    },
     "evidence": {
       "evidenceLevel": "C",
       "officialProductVerified": true,
@@ -2272,11 +2263,15 @@ export const products = [
       "concentrationDisclosure": "partially_disclosed",
       "purchaseLinkVerified": false,
       "priceVerified": false,
-      "lastVerifiedAt": "2026-10-11",
+      "lastVerifiedAt": "2026-12-01",
       "sources": [
         {
           "sourceType": "official_domestic_product_page",
           "url": "https://illiyoon.com/product/detail.html?product_no=263"
+        },
+        {
+          "sourceType": "official_domestic_product_page",
+          "url": "https://www.amoremall.com/kr/ko/product/detail?ITEM_VALUE=111270000080&onlineProdSn=17792"
         }
       ],
       "note": "국내 3세대 세라마이드 아토 로션 350ml 처방입니다. CPP-40 65.5ppm과 세라마이드NP 4.04ppm은 서로 다른 성분의 공개량이며 총 세라마이드 함량으로 합산하지 않습니다."
@@ -2298,7 +2293,7 @@ export const products = [
     ],
     "price": 16900,
     "volume": "350ml",
-    "shortReason": "가성비 좋고 장벽 보습용으로 오래 쓰기 쉬운 로션 타입 제품",
+    "shortReason": "건조한 성인 얼굴에 사용할 수 있는 보습 로션입니다. 피부 상태별 수분감과 마무리감을 검수 중입니다.",
     "caution": [
       "한여름 지성 피부에는 무겁게 느껴질 수 있음"
     ],
@@ -2338,23 +2333,19 @@ export const products = [
       "note": "국내 3세대 세라마이드 아토 로션 350ml 처방입니다. CPP-40 65.5ppm과 세라마이드NP 4.04ppm은 서로 다른 성분의 공개량이며 총 세라마이드 함량으로 합산하지 않습니다."
     },
     "catalogAudit": {
-      "reviewedAt": "2026-10-11",
-      "status": "reviewed",
+      "reviewedAt": "2026-12-01",
+      "status": "recheck_hold",
       "formulaStatus": "domestic_official",
       "reviewScope": [
         "official_product_identity",
         "full_ingredient_list",
         "concentration_disclosure",
-        "brand_reported_human_evidence",
-        "internal_care_profile",
         "basic_usage_guidance"
       ],
-      "careProfileSource": "internal_conservative_assessment",
-      "careProfileNote": "추천 점수용 내부 보수 평가입니다. 브랜드 시험 수치나 임상 효능 등급으로 표시하지 않습니다.",
+      "careProfileNote": "3세대 국내 350mL 세라마이드 CPP-40·NP 처방과 성인 얼굴 사용을 확인했다. 피부 상태별 단계와 마무리 근거가 부족하다.",
       "remainingGaps": [
-        "purchase_link",
-        "price",
-        "human_study_details"
+        "matched_domestic_face_hydration",
+        "perceived_hydration_and_finish"
       ]
     },
     "isAvailable": true

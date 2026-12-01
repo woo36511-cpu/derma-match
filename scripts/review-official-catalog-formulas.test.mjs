@@ -1,6 +1,39 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { test } from "node:test";
-import { analyzeOfficialFormula } from "./review-official-catalog-formulas.mjs";
+import { analyzeOfficialFormula, reviewOfficialFormulaPage } from "./review-official-catalog-formulas.mjs";
+
+test("a manually read ingredient image keeps its existing formula only on the matching official detail", async () => {
+  const url = "https://pevoniahomecare.com/product/클렌저-200ml/697/";
+  const imagePath = "/web/upload/NNEditor/ingredient-label.png";
+  const bytes = Buffer.from([137, 80, 78, 71, 13]);
+  const product = { name: "페보니아 클렌저", brand: "페보니아", volume: "200ml", category: "cleanser",
+    officialUrl: new URL(url).href };
+  const saved = { name: product.name, volume: product.volume, category: product.category, sourceUrl: product.officialUrl,
+    ingredients: ["정제수"], officialIngredientImage: { url: new URL(imagePath, url).href,
+      sha256: createHash("sha256").update(bytes).digest("hex") } };
+  const html = `<meta property="og:url" content="${url}"><meta property="og:title" content="클렌저 200ml">
+    <div id="prdDetail"><img ec-data-src="${imagePath}"></div>`;
+  const robots = "User-agent: *\nDisallow: /admin/";
+  let downloads = 0;
+  const read = async () => { downloads += 1; return bytes; };
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, robots, read)).status,
+    "verified_official_ingredient_image_unchanged");
+  for (const page of [html.replace("/697/", "/698/"), html.replace("클렌저 200ml\"", "클렌저 300ml\""),
+    html.replace('id="prdDetail"', 'id="relatedProducts"'), html.replace(imagePath, imagePath.replace("label", "new")),
+    html + "<table><tr><th>전성분</th><td>글리세린</td></tr></table>",
+    html + "<table><tr><th>내용량</th><td>300ml</td></tr></table>"]) {
+    assert.equal((await reviewOfficialFormulaPage(page, product, saved, robots, read)).status,
+      "full_formula_or_identity_unconfirmed");
+  }
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, "User-agent: *\nDisallow: /web/", read)).status,
+    "full_formula_or_identity_unconfirmed");
+  assert.equal(downloads, 1);
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, robots, async () => Buffer.from("changed"))).status,
+    "full_formula_or_identity_unconfirmed");
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, robots, async () => { throw new Error("timeout"); })).status,
+    "official_source_unavailable");
+});
 
 test("Carenology reads a single complete disclosure for the exact product and size", () => {
   const product = { id: "lookup:carenology:365", brand: "케어놀로지", name: "케어놀로지 베타시토스테롤 카밍 크림", volume: "50ml" };

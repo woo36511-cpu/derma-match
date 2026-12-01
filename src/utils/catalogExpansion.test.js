@@ -53,7 +53,7 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
   for (const p of additions.filter(p => p.id <= 81)) {
     expect(getProductEvidenceStatus(p)).toMatchObject({
       formulaVerified: p.id !== 58,
-      eligible: ![53, 54, 55, 56, 57, 58, 59, 70, 71].includes(p.id),
+      eligible: ![53, 54, 55, 56, 57, 58, 59, 70, 71, 79].includes(p.id),
     });
     expect(p.fullIngredients.length).toBeGreaterThan(10);
     expect(p.evidence.sources.some(s => s.sourceType.startsWith("official_domestic") && s.url.startsWith("https://"))).toBe(true);
