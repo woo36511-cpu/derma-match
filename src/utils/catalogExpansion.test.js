@@ -75,10 +75,12 @@ test.each([
   for (let level = 1; level <= 10; level++) {
     expect(getRankedProductCandidates(category, level, { mainConcern: "dryness" }).map(row => row.id)).not.toContain(id);
   }
-  if (id === 57) {
-    expect(getRoutineLookupProduct("lookup:illiyoon:165")).toMatchObject({ id, volume, formulaVerified: true });
-    expect(product.disclosedConcentrations).toContainEqual(expect.objectContaining({ name: "세라마이드엔피", concentration: 104, unit: "ppm" }));
-  }
+});
+
+test("the official Illiyoon lookup resolves to ID 57 with the disclosed ceramide concentration", () => {
+  const product = products.find(row => row.id === 57);
+  expect(getRoutineLookupProduct("lookup:illiyoon:165")).toMatchObject({ id: 57, volume: "175ml", formulaVerified: true });
+  expect(product.disclosedConcentrations).toContainEqual(expect.objectContaining({ name: "세라마이드엔피", concentration: 104, unit: "ppm" }));
 });
 
 test("specialized and botanical-oil candidates respect basic and sensitivity gates", () => {
