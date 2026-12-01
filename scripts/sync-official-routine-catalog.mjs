@@ -114,7 +114,9 @@ export const stores = {
   skinrxlab: cafe("스킨알엑스랩", "SKINRx LAB", "skinrxlab.com", [["list", "/product/list.html?cate_no=23"]]),
   tocobo: cafe("토코보", "TOCOBO", "tocobo.co.kr", [24, 43, 61, 64].map(cate => [`list${cate}`, `/product/list.html?cate_no=${cate}`])),
   beautyofjoseon: cafe("조선미녀", "Beauty of Joseon", "beautyofjoseon.co.kr",
-    [1, 2, 3].map(page => [`skin${page}`, `/product/list.html?cate_no=71&page=${page}`])),
+    [...[["all", 118], ["cleanser", 120], ["toner", 121], ["serum", 122], ["cream", 123], ["sun", 124]]
+      .map(([section, category]) => [section, `/product/list.html?cate_no=${category}`]),
+      ...[1, 2, 3].map(page => [`skin${page}`, `/product/list.html?cate_no=71&page=${page}`])]),
   mixsoon: cafe("믹순", "mixsoon", "mixsoon.co.kr"),
   mediheal: cafe("메디힐", "MEDIHEAL", "www.medihealshop.com", [["skin", "/product/list.html?cate_no=97"], ["new", "/product/list.html?cate_no=92"]]),
   roundlab: cafe("라운드랩", "Round Lab", "roundlab.co.kr"),
