@@ -3181,6 +3181,87 @@
         "limit": "동일 배치·처방을 연결할 수 있는 허용 후기를 확보하지 못해 공식몰 후기 원문과 개인정보를 저장하지 않았다."
       },
       "reason": "이 회차에 검색에 들어온 국내 15ml의 표시 전성분을 공식 제품 상세에서 확인했다. 수분감 단계와 피부별 안전·적합도 근거가 부족해 추천 승인은 보류한다."
+    },
+    {
+      "id": "lookup:bonajour:465",
+      "lookupIds": [],
+      "name": "보나쥬르 라이스브랜 90 클렌징 오일",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "465",
+        "volume": "200ml",
+        "formulaSha256": "41106b3a544a27cd8688ed9aeaeb2adb6e675a9aad08ca14245bbad74c42a14c",
+        "label": "국내 공식 단품 200ml · 제조일 2025-12-02 표기 · (주)보나쥬르 책임판매 · 표시 전성분 10개",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.bonajour.com/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4%EB%B8%8C%EB%9E%9C-90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/465/",
+          "status": "verified_domestic_single_sku_disclosure",
+          "checkedAt": "2026-12-01"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=2428074959",
+          "status": "domestic_retailer_200ml_ingredient_list_crosscheck_only",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "reason": "자동 검수에서 전성분 미확인이었던 제품이다. 국내 단품의 제조사·책임판매업자 표기, 용량과 전체 성분표를 대조해 처방을 기록했다. 적합도는 별도 검수 대상이다."
+    },
+    {
+      "id": "lookup:bonajour:466",
+      "lookupIds": [],
+      "name": "보나쥬르 멜로우 마일드 밀크 클렌저",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "466",
+        "volume": "200ml",
+        "formulaSha256": "c589c23e23aa26028684c93f11cc82c721f0c5561d4c3b14d572004b78e6257b",
+        "label": "국내 공식 단품 200ml · 제조일 2026-08-12 표기 · (주)보나쥬르 책임판매 · 표시 전성분 21개",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.bonajour.com/product/%EB%A9%9C%EB%A1%9C%EC%9A%B0-%EB%A7%88%EC%9D%BC%EB%93%9C-%EB%B0%80%ED%81%AC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml/466/",
+          "status": "verified_domestic_single_sku_disclosure",
+          "checkedAt": "2026-12-01"
+        },
+        {
+          "url": "https://imtypeseoul.com/product-detail?productNo=119722239",
+          "status": "domestic_200ml_identical_manufacture_date_and_full_disclosure",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "reason": "자동 검수에서 전성분 미확인이었던 제품이다. 국내 단품의 제조사·책임판매업자 표기, 용량과 전체 성분표를 대조해 처방을 기록했다. 적합도는 별도 검수 대상이다."
+    },
+    {
+      "id": "lookup:bonajour:471",
+      "lookupIds": [],
+      "name": "보나쥬르 익스트림 시카 크림",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "471",
+        "volume": "50ml",
+        "formulaSha256": "f5af31e990395d51a3d0c394a6a51c4958230bd6eff9ed896dd837d59664b91b",
+        "label": "국내 공식 단품 50ml · 제조일 2025-08-12 표기 · (주)보나쥬르 책임판매 · 표시 전성분 29개",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.bonajour.com/product/%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/471/",
+          "status": "verified_domestic_single_sku_disclosure",
+          "checkedAt": "2026-12-01"
+        },
+        {
+          "url": "https://www.bonajour.com/product/%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/471/category/357/display/1/",
+          "status": "same_domestic_sku_complete_disclosure",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "reason": "자동 검수에서 전성분 미확인이었던 제품이다. 국내 단품의 제조사·책임판매업자 표기, 용량과 전체 성분표를 대조해 처방을 기록했다. 적합도는 별도 검수 대상이다."
     }
   ]
 }
