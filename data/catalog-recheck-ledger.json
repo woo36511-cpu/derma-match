@@ -314,24 +314,6 @@
   ],
   "nextTargets": [
     {
-      "id": "lookup:dewytree:1189",
-      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
-      "volume": "50ml",
-      "version": "현행 국내 처방 연결 미확인",
-      "sourceUrl": "https://www.dewytree.com/product/detail.html?product_no=1189",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
-      "reason": "국내 단품 표시 농도와 두 제형 혼합 후 실사용 농도 및 기존 처방의 대응 확인 대기."
-    },
-    {
-      "id": "lookup:drg:4422",
-      "name": "닥터지 블랙 스네일 앰플",
-      "volume": "50ml",
-      "version": "현행 국내 처방 연결 미확인",
-      "sourceUrl": "https://www.dr-g.co.kr/item/4422",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
-      "reason": "구 공식 4422 단품과 현행 비교 기획의 제조·바코드·처방이 동일한지 확인 대기."
-    },
-    {
       "id": "lookup:drg:9637",
       "name": "닥터지 그린 마일드 업 선 플러스",
       "volume": "50ml",
@@ -438,6 +420,33 @@
       "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/00a45eace3ca271d6bc94f3e8dce23d67d88b47a/data/catalog-evidence-handoff.json",
       "reason": "현행 국내 150mL에 2020년 시험 배치가 연결되지 않는다. 옴므 150mL SKU 9605는 이름·표시가 다른 별도 제품으로 제외했다.",
       "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318"
+    },
+    {
+      "id": "lookup:dewytree:1189",
+      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
+      "volume": "50ml",
+      "version": "공식 1189의 표시 처방 SHA-256 b7144b3c04d1ac68b664e2a34408f8c3075325714dc1fcdee8cacbef74e33259",
+      "sourceUrl": "https://www.dewytree.com/product/detail.html?product_no=1189",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+      "reason": "공개 시험 요약을 현재 처방 배치와 연결하고 혼합비별 보습·마무리감과 민감 피부 내약성을 확인한다."
+    },
+    {
+      "id": "lookup:drg:4422",
+      "name": "닥터지 블랙 스네일 앰플",
+      "volume": "50ml",
+      "version": "기존 국내 4422. 현행 레티놀 50mL와 표시 처방·바코드 연결 미확인.",
+      "sourceUrl": "https://www.dr-g.co.kr/item/4422",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+      "reason": "공식 전성분·제조 배치 또는 바코드 대응이 추가될 때 비교 제품과 구 SKU를 다시 대조한다."
+    },
+    {
+      "id": "lookup:bioderma:1332",
+      "name": "바이오더마 센시비오 디펜시브 세럼",
+      "volume": "30ml",
+      "version": "공식 1332의 표시 처방 SHA-256 967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1332",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/e9c00964d1762fa9466bb60a25a3081fd35426a6/data/catalog-evidence-handoff.json",
+      "reason": "국내 시험 로트가 대응되는 수분·민감 근거와 가벼움·체감 보습의 허용 표본을 확인한다."
     }
   ],
   "records": [
@@ -5592,6 +5601,347 @@
         }
       ],
       "reason": "공식 상세의 100mL는 호환 에센스 용기 규격이다. SKU 615는 내용물 없는 미용소품으로 얼굴용 검색에서 제외한다. 기존 lookup ID와 저장 기록 해석을 위해 수집으로 덮어쓰는 파일에서 기존 조회 원본으로 이동했다. 화장품 단종으로 분류하지 않았다."
+    },
+    {
+      "id": "lookup:dewytree:1189",
+      "name": "듀이트리 비타 씨 나이아신아마이드 5퍼센트 글로우 블렌딩 크림",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1189",
+        "volume": "50ml",
+        "formulaSha256": "b7144b3c04d1ac68b664e2a34408f8c3075325714dc1fcdee8cacbef74e33259",
+        "label": "노디너리 제조·듀이트리 책임판매 국내 50mL 공식 SKU 1189의 표시 전성분 46개.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dewytree.com/product/detail.html?product_no=1189",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_50ml_full_formula"
+        },
+        {
+          "url": "https://dewytree.com/product/detail.html?cate_no=64&display_group=1&product_no=1189",
+          "checkedAt": "2026-12-02",
+          "status": "market_handoff_official_disclosure_rechecked_same_46_ingredients"
+        },
+        {
+          "url": "https://m.dewytree.co.kr/product/detail.html?product_no=1189",
+          "checkedAt": "2026-12-02",
+          "status": "official_mobile_full_formula_same_order"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e9c00964d1762fa9466bb60a25a3081fd35426a6/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:44:53.746Z",
+          "status": "same_sku_50ml_and_formula_review_aggregation_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:36:57.012Z",
+          "status": "same_sku_public_trial_summary_exact_test_batch_unconfirmed"
+        },
+        {
+          "url": "https://image.dewytree.com/dewytree_data/detail/MRC014.jpg",
+          "checkedAt": "2026-12-02",
+          "status": "official_brand_trial_summary_and_patch_certificate"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "checkedAt": "2026-12-02",
+          "status": "official_queue_50ml_automated_formula_unconfirmed_before_manual_review"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "checkedAt": "2026-12-02",
+          "status": "peer_reviewed_different_5pct_niacinamide_vehicle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "checkedAt": "2026-12-02",
+          "status": "peer_reviewed_different_20pct_glycerin_cream"
+        }
+      ],
+      "reason": "판매 상태 인계의 공식 상품 번호 1189·50mL·노디너리 제조·듀이트리 책임판매 자료를 재사용했다. 기존 자동 검수의 전성분 또는 식별 미확인 상태를 보완하기 위해 국내 직영몰과 상세 경로 및 모바일 원문을 대조했고 동일한 46개 배열을 확인했다. 공식 고시는 미백·주름개선 기능성을 표시한다. 식약처 심사·보고 조회는 HTTP 503이어서 품목 번호는 미확인이다. 두 제형을 섞는 실제 혼합비별 함량과 추천 적합도는 별도 검수한다. 공식 SKU 1189 표시 처방 SHA와 사용감 인계가 일치한다. 인체시험 인계의 제품 정체와 공개 요약은 대조했으나 시험품 처방/배치가 미확인이라 결과 적용을 보류한다. 기존 추천 추가는 없다.",
+      "moistureFit": {
+        "target": "당김이 있는 성인 얼굴의 보습 크림 후보. 당김·유분 및 혼합비에 따른 적합도 미확인.",
+        "objectiveHydration": "해당 완제품의 각질층 수분과 TEWL 미확인. 21명 전후 광채·압박 복원력 시험은 수분 측정과 별개.",
+        "perceivedHydration": "젤과 크림 혼합비별 체감 보습 미확인.",
+        "textureAndFinish": "혼합 제형. 사용량·유분 상태별 끈적임과 마무리감 미확인."
+      },
+      "actives": {
+        "verified": [
+          "나이아신아마이드",
+          "아데노신",
+          "글리세린",
+          "시어버터",
+          "세라마이드엔피"
+        ],
+        "purpose": "나이아신아마이드와 아데노신을 포함한 미백·주름개선 표시 제형이다. 색소 외관 성분 근거와 보습 조성은 검토에 활용하되 완제품 효과 및 민감 피부 적합도는 확인 대기.",
+        "concentration": "표시 나이아신아마이드 50,000ppm. 두 제형을 혼합한 실사용 농도 및 다른 성분 농도 미공개.",
+        "application": "성인 얼굴에 젤과 크림을 섞어 바르고 남기는 크림. 일상 시작 안내 젤:크림 1:2와 광채·복원력 비교 시험 1:1을 구분했다."
+      },
+      "caution": "성인 31명 24시간 일차자극 첩포의 평균 반응도 0.00을 제조사가 공개했다. 혼합비·시험 배치·민감 피부 선별·장기 및 병용 자극은 미확인이다.",
+      "reviews": {
+        "platforms": [
+          "듀이트리 공식몰",
+          "올리브영",
+          "화해",
+          "글로우픽"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "duplicates": null,
+        "promotional": null,
+        "gifted": null,
+        "versionUnconfirmed": null,
+        "reason": "정확한 국내 SKU 후기의 재사용 허용·동일 버전·혼합비 미확인. 사용감 인계를 대조했다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "doi": "10.1046/j.1365-2133.2002.04834.x",
+          "result": "색소침착 여성 18명, 5% 나이아신아마이드 보습제와 기제의 얼굴 짝비교에서 4주 색소 외관 개선 보고.",
+          "limitation": "두 제형 혼합에 따른 실제 농도·침투·시험 처방이 달라 완제품 효과로 승계할 수 없다."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "doi": "10.1046/j.1467-2494.2001.00060.x",
+          "result": "정상 피부 17명, 20% 글리세린 크림과 기제를 10일 양측 이중눈가림 비교. 각질층 수분 증가, TEWL·SLS 자극 민감도 영향 미확인.",
+          "limitation": "현재 1189에서 글리세린 농도·시험 처방과 혼합비 미확인."
+        }
+      ]
+    },
+    {
+      "id": "oy-A000001002281-v1",
+      "name": "아렌시아 프레시 그린 클렌저 떡솝",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "78",
+        "volume": "120g",
+        "formulaSha256": "49062c9459a1ad1c569140fbac0d6a55b10a4727fd4b3354f403a45d669f8997",
+        "label": "미누스토리 제조·아렌시아 책임판매 국내 공식 SKU 78 그린 떡솝 120g 단품 전성분 40개.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.arencia.com/ko/product/detail.html?product_no=78",
+          "checkedAt": "2026-12-02",
+          "status": "official_domestic_green_120g_full_formula"
+        },
+        {
+          "url": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=78",
+          "checkedAt": "2026-12-02",
+          "status": "official_korean_store_same_sku_same_formula"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002281",
+          "checkedAt": "2026-12-02",
+          "status": "green_option_discovery_pack_version_unconfirmed"
+        },
+        {
+          "url": "https://m.funchreward.com/product/zoom.html?product_no=968",
+          "checkedAt": "2026-12-02",
+          "status": "same_title_retail_formula_conflict_not_applied"
+        }
+      ],
+      "reason": "발견 후보 oy-A000001002281-v1, sourceKey oliveyoung:A000001002281. 국내 공식 SKU 78의 두 판매 경로에서 그린 120g, 미누스토리 제조·아렌시아 책임판매, 얼굴 세정 후 헹굼 및 동일 전성분 40개를 확인했다. 공식 단품 고시의 기능성란은 N/A다. 같은 이름·용량 판매처의 다른 원료 고시는 별도로 두었다. 올리브영 기획의 생산 배치와 증정품 처방 및 내부 lookup 연결은 미확인이다."
+    },
+    {
+      "id": "lookup:drg:4422",
+      "name": "닥터지 블랙 스네일 앰플",
+      "checkedAt": "2026-12-02",
+      "result": "unavailable",
+      "version": {
+        "sku": "4422",
+        "volume": "50ml",
+        "formulaSha256": null,
+        "label": "기존 국내 공식 SKU 4422의 50mL. 현행 레티놀 50mL와 제조 바코드·표시 처방 연결 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4422",
+          "checkedAt": "2026-12-02",
+          "status": "legacy_official_source_unavailable_on_recheck"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000884589",
+          "checkedAt": "2026-12-02",
+          "status": "retailer_current_retinol_50ml_bundle_not_matched_to_4422"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1131125442",
+          "checkedAt": "2026-12-02",
+          "status": "current_retinol_50ml_human_summary_not_linked_to_4422"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e4a95a26a6f1946937c1bdaed968555139bcbcda/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T15:23:19.563Z",
+          "status": "legacy_sku_and_current_comparison_market_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:36:57.012Z",
+          "status": "comparison_formula_and_human_evidence_not_linked"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e9c00964d1762fa9466bb60a25a3081fd35426a6/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:44:53.746Z",
+          "status": "old_sku_review_unavailable_formula_unknown"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "checkedAt": "2026-12-02",
+          "status": "official_review_queue_50ml_source_needs_review"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+          "checkedAt": "2026-12-02",
+          "status": "indirect_retinol_trial"
+        }
+      ],
+      "moistureFit": {
+        "target": "기존 4422의 피부 당김·유분별 수분감 적합도 미확인.",
+        "objectiveHydration": "구 SKU와 현행 레티놀 앰플 단독의 피부 수분 및 TEWL 미확인. 현행 기획 앰플+크림 동시 사용 요약은 단독 근거에서 제외.",
+        "perceivedHydration": "미확인.",
+        "textureAndFinish": "미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "비교 제품의 레티놀·하이드록시피나콜론레티노에이트 및 주름 외관 공개 자료는 기존 4422 승인 근거로 연결하지 않는다.",
+        "concentration": "비교 국내 고시는 레티놀 950ppb 및 하이드록시피나콜론레티노에이트 1,035ppb. 4422의 공식 함량 미확인.",
+        "application": "비교 상품은 얼굴에 바르고 남기는 앰플이다. 기존 SKU의 정확한 현행 사용법과 노출 미확인."
+      },
+      "caution": "구 SKU의 자극·민감 피부·레티노이드 병용 판단은 동일 제품 확인 대기. 비교 국내 피부 자극·민감 피부 시험 완료 표기만으로 결과를 판정하지 않았다.",
+      "reviews": {
+        "platforms": [
+          "닥터지 공식몰",
+          "화해",
+          "글로우픽"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "duplicates": null,
+        "promotional": null,
+        "gifted": null,
+        "versionUnconfirmed": null,
+        "reason": "공식 기존 원문 접근 불가. 현재 레티놀 후기와 동일 처방 및 집계 허용을 확인하지 못했다."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+          "doi": "10.1001/archderm.143.5.606",
+          "result": "성인 36명 평균 87세, 0.4% 레티놀 로션과 기제의 양팔 비교, 주 최대 3회 24주에서 가는 주름 점수 개선.",
+          "limitation": "현행 레티놀 비교 앰플은 농도·제형·사용 부위가 다르고 기존 4422와 바코드·처방이 미확인이다."
+        }
+      ],
+      "reason": "공식 카탈로그가 4422 국내 50mL로 식별한다. 공식 원문 접근 및 현행 동일 배치 확인은 불가하다. 2023년의 레티놀 비교 보습·주름·민감 자료를 구 SKU에 적용하지 않았다. 제조사 공식 국내 단종·리뉴얼 고지는 확인되지 않았다. 기존 ID를 보존하고 공식 4422 또는 연결되는 현재 바코드와 처방 고시를 대기한다."
+    },
+    {
+      "id": "lookup:bioderma:1332",
+      "name": "바이오더마 센시비오 디펜시브 세럼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1332",
+        "volume": "30ml",
+        "formulaSha256": "967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a",
+        "label": "국내 공식 30mL. 나오스코리아 표시 앞뒤 전성분 26개 배열 원문과 기존 검증 처방 일치. 시험 로트 미공개.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "checkedAt": "2026-12-02",
+          "status": "same_official_kr_30ml_formula_26_entries"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46673994872",
+          "checkedAt": "2026-12-02",
+          "status": "official_formula_comparison_unchanged"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/944f7be4d4ef51b1bed4944421583c3e825f2910/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:36:57.012Z",
+          "status": "same_domestic_formula_public_manufacturer_studies"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_126_126540-gfo4conrli.pdf#page=2",
+          "checkedAt": "2026-12-02",
+          "status": "public_naos_manufacturer_study_summary"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e9c00964d1762fa9466bb60a25a3081fd35426a6/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-01T16:44:53.746Z",
+          "status": "same_30ml_formula_review_aggregation_unavailable"
+        },
+        {
+          "url": "https://doi.org/10.1111/ics.70017",
+          "checkedAt": "2026-12-02",
+          "status": "different_rich_cream_study_excluded"
+        }
+      ],
+      "moistureFit": {
+        "target": "당김이 있는 건성 또는 수분이 중간인 성인의 세럼 단계 보습 근거를 살폈다. 기름기와 당김 조합별 수분감 적합도는 미확인이다.",
+        "objectiveHydration": "NAOS 제조사 공개 요약. 건조하거나 수분이 중간인 27–70세 10명, 1회 사용 후 24시간 Corneometry 보습 표시. 비교군·실측값·TEWL과 국내 시험 로트 미공개.",
+        "perceivedHydration": "국내 동일 처방 허용 표본 미확인. 가벼운 마무리·체감 수분감 미확인.",
+        "textureAndFinish": "공식 흡수·사용설명은 있으나 피부 상태별 끈적임·잔여감의 독립 확인 없음."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "부틸렌글라이콜",
+          "스쿠알란",
+          "하이드롤라이즈드하이알루로닉애씨드"
+        ],
+        "purpose": "보습 세럼의 표시 조성 및 제조사 수분 지표를 현재 보습 용도의 근거로 기록했다. 카르노신·토코페롤·단삼·펩타이드 함유만으로 진정 및 항산화 관리 적합도는 확정하지 않았다.",
+        "concentration": "현행 국내 고시의 각 유효성분 농도 미공개.",
+        "application": "아침·저녁 성인 얼굴과 목에 바르고 남기는 세럼."
+      },
+      "caution": "제조사 공개 요약의 민감·반응성 성인 21명 28일 캡사이신 비교에서 자극감 감소가 보고됐다. 시험 처방 및 부위·독립 기제 비교·이상반응·병용 자료의 한계로 민감 피부 안전 승격은 보류한다.",
+      "reviews": {
+        "platforms": [
+          "나오스몰",
+          "올리브영",
+          "화해"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "duplicates": null,
+        "promotional": null,
+        "gifted": null,
+        "versionUnconfirmed": null,
+        "reason": "동일 국내 1332 대조. 후기 집계 허용과 개별 처방 배치 미확인."
+      },
+      "studies": [
+        {
+          "url": "https://naos.dam-broadcast.com/pm_11863_126_126540-gfo4conrli.pdf#page=2",
+          "publicationCode": "IL-AB(0599)DEC 2023",
+          "result": "24시간 각질층 수분, 캡사이신 단독 및 세럼 병용 조건의 자극감·역치 등 제조사 요약.",
+          "limitation": "동일한 상품명과 표시 INCI를 확인했다. 국내 시험 로트 및 독립 동료심사 완제품 연구 미확인. DOI 10.1111/ics.70017의 Rich Cream 자료는 제외."
+        }
+      ],
+      "reason": "기존 추천 ID 106과 원본 lookup 1332를 대조했다. 국내 30mL 표시 처방과 공개 보습 자료는 기록했다. 보습의 피부 상태별 적합도, 시험 로트, 체감 수분 및 안전 근거가 충분해질 때까지 전체 재검수 통과와 추천 범위 확대를 보류한다. 단종·리뉴얼 근거 없음."
     }
   ]
 }
