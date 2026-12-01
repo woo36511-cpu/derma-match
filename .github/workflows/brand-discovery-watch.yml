@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/brand-discovery-watch.yml'
       - 'data/official-brand-candidates.json'
+      - 'scripts/official-brand-directory.mjs'
       - 'scripts/sync-official-routine-catalog.mjs'
       - 'scripts/publish-brand-search-snapshot.mjs'
       - 'scripts/backfill-official-product-photos.mjs'
@@ -50,6 +51,10 @@ jobs:
           fi
       - name: Update official brand listing snapshot
         run: |
+          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [[ -n "$previous" ]] && gh run download "$previous" --name official-brand-discovery --dir prior-discovery 2>/dev/null && [[ -s prior-discovery/official-brand-discovery.json ]]; then
+            export ROUTINE_CATALOG_PRIOR_DISCOVERY=prior-discovery/official-brand-discovery.json
+          fi
           ROUTINE_CATALOG_OUTPUT=official-brand-discovery.json node scripts/sync-official-routine-catalog.mjs "${RUNNER_TEMP}/dearsince-brand-pages" --fetch --scheduled
           node scripts/backfill-official-product-photos.mjs official-brand-discovery.json
           node scripts/build-catalog-review-queue.mjs official-brand-discovery.json catalog-review-queue.json
