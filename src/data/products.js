@@ -7733,6 +7733,9 @@ export const products = [
   {
     "id": 49,
     "name": "코스알엑스 AHA/BHA 클래리파잉 트리트먼트 토너",
+    "aliases": [
+      "코스알엑스 아하바하 클래리파잉 토너 미스트"
+    ],
     "brand": "코스알엑스",
     "category": "toner",
     "hydrationLevel": 4,
