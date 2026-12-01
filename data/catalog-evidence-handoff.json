@@ -388,6 +388,226 @@
         "nextReview": "수집기에서 공식 목록 85?page=4의 상세 링크·상품코드 매핑을 점검하고 클렌저·토너·세럼·에멀젼·크림·UV 프로텍션 전용 목록을 대조한다. listOnly 상태에서 catalogUrls를 병용할 수 없으므로 근거 경로만 인계한다."
       },
       "limitations": "보고서에서 목록 링크는 소진됐지만 상품 추출은 4페이지에서 비어 있었다. 공식 전 제품·운영 검색 전수 대조, 위 두 SKU의 현행 판매 재고 및 처방은 미검수."
+    },
+    {
+      "lookupId": "lookup:drg:9938",
+      "domesticSku": "9938",
+      "name": "닥터지 블랙 스네일 크림",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T14:25:59.274Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743302",
+          "kind": "official_domestic_retailer_disclosure"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000565935676",
+          "kind": "domestic_retailer_bundle_disclosure_crosscheck"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/9938",
+          "kind": "legacy_domestic_official_product"
+        },
+        {
+          "url": "https://brand.naver.com/dr-g",
+          "kind": "official_domestic_brand_store_link"
+        },
+        {
+          "url": "https://brand.naver.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "kind": "ingredient_human_study"
+        }
+      ],
+      "findings": {
+        "brand": "닥터지",
+        "category": "moisturizer",
+        "market": "KR",
+        "hydrationFit": "당김이 있는 성인 피부의 마무리 보습 크림 후보. 현행 동일 처방과 피부 유분도별 수분감 단계는 미확인.",
+        "actives": "바르고 남기는 제형. GS 국내 단품 고시에서 글리세린·소듐하이알루로네이트(보습 성분), 나이아신아마이드(색소 외관 관리 근거 검토), 달팽이점액여과물 2,000ppm을 확인. 글리세린·나이아신아마이드의 제품 농도는 미공개. 글리세린 20% 크림의 건강한 성인 피부 수분량 시험(PMID 18498456) 및 별도 5% 나이아신아마이드 보습제·2% 병용 처방의 안면 색소 시험(PMID 12100180)은 이 SKU의 완제품 근거로 전용할 수 없다.",
+        "objectiveHydration": "공식 판매 배너가 성인 여성 20명(29~50세), 4주 사용 후 1주 중단 조건의 완제품 수분 유지력 시험을 요약한다. 대조군과 시험 배치의 현행 단품 바코드 연결 미확인.",
+        "perceivedHydrationAndFinish": "브랜드는 쫀쫀한 제형과 끈적임이 적은 마무리를 설명한다. 동일 버전이며 사용 허용이 확인된 후기 0건 채택, 체감 수분감·유분감·마무리 점수 미확인.",
+        "safety": "현행 판매처 고시에 향료, 리날룰, 리모넨 등이 표시된다. 버전별 자극·병용 필터 통과 판정은 최종 검수에 남긴다.",
+        "retailerSku": "1103743302",
+        "issuer": "엘오케이(유)",
+        "manufacturer": "(주)한국콜마",
+        "identityMatch": "기존 국내 공식 링크의 품목 번호 9938과 새 국내 단품 고시의 이름·50mL·얼굴용 크림 제형이 일치한다. 판매처 상품번호 1103743302는 별도 식별자다.",
+        "saleStatus": "2026-12-01 GS의 닥터지 인증 공식 판매 상세에 50mL 단품 판매중 표시. 이전 공식 링크는 조회 실패.",
+        "versionSignal": "GS 현행 고시는 책임판매업자와 표시 변경 시 동일 내용물로 출고될 수 있다고 설명한다. 별도 SSG 50mL 3개 묶음의 과거 책임판매업자 고운세상코스메틱 고시는 글리세린·달팽이점액여과물 등 표시 순서와 펜틸렌글라이콜·카프릴릴글라이콜 표시가 현행 단품과 다르다. 묶음·단품 바코드 연결과 리뉴얼 공식 확인 전 동일 처방 추론을 보류한다.",
+        "handoff": "현행 단품 고시와 기존 9938의 제조사 SKU·전체 표시 라벨 또는 바코드 대응 확인 후 전성분과 추천 재검수. 제조사 또는 책임판매업자의 개별 단종 명시 미확인."
+      },
+      "limitations": "GS의 판매중 표시와 고시는 현행 단품의 공개 근거다. 이전 9938과 당해 단품, SSG 묶음의 생산 배치·바코드·처방 버전 대응은 확인되지 않았다. 판매처 간 고시 대조는 리뉴얼 신호이며 공식 리뉴얼 또는 개별 단종 확정으로 인계하지 않는다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "DHC 국내 공식 유통사 연결",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T14:25:59.274Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://dhc-corporate.co.jp/company/international/",
+          "kind": "manufacturer_international_distribution"
+        },
+        {
+          "url": "https://dhc-corporate.co.jp/cms_dH8vjpRq/wp-content/uploads/2026/06/distributor_list_2605.pdf",
+          "kind": "manufacturer_official_distributor_list"
+        }
+      ],
+      "findings": {
+        "brand": "DHC",
+        "officialPath": "https://dhc-corporate.co.jp/company/international/",
+        "market": "KR",
+        "saleStatus": "DHC 본사 해외사업 페이지가 현재 연결하는 2026년 5월 기준 공식 대리점 명단에 한국 유통사 없음. 국내 공식 판매 채널과 기존 항목의 동일 국내 SKU 미확인.",
+        "linkedLookupIds": [
+          "lookup:dhc:deep-cleansing-oil",
+          "lookup:dhc:extra-nighttime-moisture",
+          "lookup:dhc:mild-foaming-face-wash",
+          "lookup:dhc:mild-lotion"
+        ],
+        "catalogMatch": "main 42d2080의 네 항목은 미국 공식 상세에 연결되며 배포 공개 검색 자료에도 같은 ID 4개가 확인된다.",
+        "handoff": "기존 원장의 유통 미확인 판단에 최초 본사 대리점 명단 근거를 추가한다. 기존 ID별 국내 라벨·수입사 공식 근거가 확보될 때 국내 처방을 재검수한다."
+      },
+      "limitations": "대리점 명단의 기준일과 범위가 한정된다. 공식 명단의 한국 항목 부재로 개별 제품의 국내 단종을 확인할 수 없다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "아이오페 맨 공식 목록 수집 범위",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T14:25:59.274Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.iope.com/category/all/81/",
+          "kind": "official_catalog_listing"
+        },
+        {
+          "url": "https://www.iope.com/category/all/81/?page=2",
+          "kind": "official_catalog_pagination"
+        },
+        {
+          "url": "https://www.iope.com/category/%EC%9C%A0%ED%98%95%EB%B3%84/31/",
+          "kind": "official_catalog_listing"
+        },
+        {
+          "url": "https://www.iope.com/category/%EC%9C%A0%ED%98%95%EB%B3%84/31/?page=3",
+          "kind": "official_catalog_pagination"
+        },
+        {
+          "url": "https://www.iope.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://www.iope.com/sitemap.xml",
+          "kind": "official_sitemap"
+        },
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A0%80/29/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%BB%A8%EB%94%94%EC%85%94%EB%8B%9D-%EC%97%90%EC%84%BC%EC%8A%A4/30/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EC%95%88%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A7%95-%EC%97%90%EB%A9%80%EC%A0%BC-%EC%9D%B4%EC%97%91%EC%8A%A4/31/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46654774394",
+          "kind": "public_official_collection_run"
+        }
+      ],
+      "findings": {
+        "brand": "아이오페",
+        "officialPath": "https://www.iope.com/category/all/81/",
+        "market": "KR",
+        "discoveryPath": "공식 상단 메뉴 제품 → 맨 → ALL, 그리고 공개 sitemap.xml의 /category/all/81/ 항목. 목록의 공식 페이지 링크 2개가 접근 가능하며 2페이지는 재조회 시 일시 503도 관측.",
+        "coverage": "공식 수집 run 46654774394의 아이오페 4페이지 확인·3페이지 유효·21개 수집. emptyPages에 기록된 경로는 기존 스킨케어 유형별 31의 3페이지이며 실제 HTTP 200에서 필링 젤 번호 15가 보인다. 필링 젤은 기초 세안제 적격 표본으로 집계하지 않았다. 해당 run의 blockedPaths·unavailablePaths·unsupportedPaths·deferredPaths는 아이오페에 대해 비어 있다.",
+        "access": "/category/ 및 /product/ 표본 공개 열람 가능. 일반 robots 규칙은 /kr/을 제한한다. 표준 sitemap.xml은 166 URL의 urlset이며 하위 사이트맵 인덱스가 아니다.",
+        "catalogMatch": "main 42d2080은 일반 스킨케어 유형별 31만 시작 경로로 둔다. 수집기는 같은 목록 범위의 페이지 링크를 따르며 현재 listOnly 경로에서 별도 범위의 맨 목록을 탐색하지 않는다. 최신 main과 운영 공개 검색 자료에서 아래 공식 상품 번호 4개의 검색 ID가 확인되지 않았다.",
+        "missingExamples": [
+          {
+            "productNo": "29",
+            "domesticSku": "111131695",
+            "name": "맨 퍼펙트 올인원 클렌저",
+            "volume": "125g",
+            "url": "https://www.iope.com/product/%EB%A7%A8-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A0%80/29/",
+            "category": "세안제"
+          },
+          {
+            "productNo": "30",
+            "domesticSku": "111131820",
+            "name": "맨 바이오 컨디셔닝 에센스",
+            "volume": "145mL",
+            "url": "https://www.iope.com/product/%EB%A7%A8-%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%BB%A8%EB%94%94%EC%85%94%EB%8B%9D-%EC%97%90%EC%84%BC%EC%8A%A4/30/",
+            "category": "에센스"
+          },
+          {
+            "productNo": "31",
+            "domesticSku": "111131828",
+            "name": "맨 안티에이징 에멀젼 이엑스",
+            "volume": "120mL",
+            "url": "https://www.iope.com/product/%EB%A7%A8-%EC%95%88%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A7%95-%EC%97%90%EB%A9%80%EC%A0%BC-%EC%9D%B4%EC%97%91%EC%8A%A4/31/",
+            "category": "얼굴용 보습 에멀젼"
+          },
+          {
+            "productNo": "22",
+            "domesticSku": "111132105",
+            "name": "맨 컴파운드 선 스크린",
+            "volume": "50mL",
+            "url": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+            "category": "선크림 SPF 50+ PA++++"
+          }
+        ],
+        "handoff": "브랜드 수집 범위 검토에 공식 메뉴·목록·페이지 링크와 미등록 표본을 인계한다."
+      },
+      "limitations": "활성 본문 목록의 4개 표본과 두 경로의 페이지네이션을 확인했다. 기초 5종의 모든 공식 상세·용량과 검색 목록의 전수 대응은 검수 대기."
+    },
+    {
+      "lookupId": "lookup:iope:65",
+      "domesticSku": "11132617",
+      "name": "아이오페 슈퍼바이탈 넥 & 데콜테 크림",
+      "volume": "40mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-01T14:25:59.274Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EC%8A%88%ED%8D%BC%EB%B0%94%EC%9D%B4%ED%83%88-%EB%84%A5-%EB%8D%B0%EC%BD%9C%ED%85%8C-%ED%81%AC%EB%A6%BC/65/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.iope.com/category/%EC%9C%A0%ED%98%95%EB%B3%84/31/",
+          "kind": "official_catalog_listing"
+        }
+      ],
+      "findings": {
+        "brand": "아이오페",
+        "productNo": "65",
+        "market": "KR",
+        "hydrationFit": "성인 얼굴용 수분감 적합도 평가 범위 밖.",
+        "intendedUse": "공식 상세가 목·데콜테 전용 크림으로 분류한다. 사용법도 목에는 쇄골에서 턱선 방향, 데콜테에는 가슴 중앙에서 어깨 방향으로 바르도록 안내한다.",
+        "catalogMatch": "공식 자체상품코드 11132617 및 상세 번호 65. main 42d2080에서 lookup:iope:65는 moisturizer로 등록돼 있고 운영 배포의 공개 검색 자료에도 같은 ID가 확인된다.",
+        "handoff": "성인 얼굴용 검색 범위 재검수. 원본 lookup ID와 사용 이력 연결을 보존한다."
+      },
+      "limitations": "검색·추천 노출 적용은 최종 화장품 검수 절차에서 확인한다. 품절이나 단종 신호는 범위 판정의 근거로 사용하지 않았다."
     }
   ]
 }
