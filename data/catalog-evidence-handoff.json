@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "lookupId": "lookup:etude:42427",
+      "domesticSku": "42427",
+      "name": "에뛰드 순정 약산성 5.5 폼 클렌저",
+      "volume": "150ml",
+      "formulaVersion": "3c35a2b89e32f266f5719adbb88c9648f4108809a70d9fca2415227505426e20",
+      "checkedAt": "2026-12-01T12:40:09Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%EC%88%9C%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-5-5-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml-2/",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/70004",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.glowpick.com/products/179644",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.etude.com/notice/?mod=list&pageid=3",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/b7c693c6-46a9-470e-b709-02a96c55cdfa",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "domesticSkuType": "공식몰 상품 번호",
+          "formulaMatch": "공식 단품 고시의 150ml 및 전성분 22개가 main의 기록과 일치",
+          "formulaHashBasis": "원장 nextTargets 및 main 카탈로그 전성분 배열"
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46629192892",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "용량 및 해시 일치. formulaChanged=false",
+          "openProductsPR": "동일 제품 후기 집계 변경 없음"
+        },
+        "recommendation": {
+          "id": 97,
+          "productionCommit": "4bff7a939331856a1a082dfab166fefb889b7b92",
+          "scope": "general",
+          "productEvidenceEligible": true,
+          "catalogAuditReviewedAt": "2026-11-23",
+          "volume": "150ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/70004",
+            "access": "permission_unconfirmed",
+            "reason": "150ml 판매 목록 확인. 후기별 42427, 처방 및 날짜는 연결되지 않았다. 화해 리뷰 정책은 자체 서비스 및 제휴 파트너의 활용 범위를 설명한다. 디얼신스의 집계 권한 및 승인 API는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/179644",
+            "access": "permission_unconfirmed",
+            "reason": "150ml 품목 확인. 검색 스냅샷의 표시 리뷰 수 19는 개별 확인 건수가 아니다. 별도 평가단 리뷰 라이선스 안내가 있다. 이 제품의 일반 공개 후기를 외부 집계할 권한은 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "개별 후기 본문을 검토할 수 있는 승인 표본이 없었다. 공개 목록 행과 플랫폼 표시 건수는 확인·채택·제외 건수에 포함하지 않았다."
+        }
+      },
+      "limitations": "6.5 휩 클렌저는 별 제품이다. 150ml 단품 후기의 SKU·리뉴얼 정보와 사용 허용 근거를 확보해야 한다."
+    },
+    {
+      "lookupId": "lookup:etude:31586",
+      "domesticSku": "31586",
+      "name": "에뛰드 수분가득 콜라겐 토너",
+      "volume": "200ml",
+      "formulaVersion": "75a56b254bf2917a090533be4af0b1faddfcdc06b4653899daa1232e4ba4b497",
+      "checkedAt": "2026-12-01T12:40:09Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%EC%88%98%EB%B6%84%EA%B0%80%EB%93%9D-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%86%A0%EB%84%88-200ml/",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000030&onlineProdSn=53260",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000023&onlineProdSn=53249",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1968539",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1851248",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.etude.com/notice/?mod=list&pageid=3",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.apgroup.com/int/ko/misc/legal-information/legal-information.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "domesticSkuType": "공식몰 상품 번호",
+          "formulaMatch": "공식 단품 고시의 200ml 및 전성분 17개가 main의 기록과 일치",
+          "formulaHashBasis": "원장 nextTargets 및 main 카탈로그 전성분 배열"
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46629192892",
+          "catalogReviewQueue": "lookup ID와 용량 일치",
+          "officialFormulaReview": "용량 및 해시 일치. formulaChanged=false",
+          "openProductsPR": "동일 제품 후기 집계 변경 없음"
+        },
+        "recommendation": {
+          "id": 119,
+          "productionCommit": "4bff7a939331856a1a082dfab166fefb889b7b92",
+          "scope": "general",
+          "productEvidenceEligible": true,
+          "catalogAuditReviewedAt": "2026-11-30",
+          "volume": "200ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000030&onlineProdSn=53260",
+            "access": "permission_unconfirmed",
+            "reason": "단품 200ml와 공개 화면의 리뷰 수 표시를 확인했다. 후기별 처방·게시 기간 연결 및 외부 집계 허용 범위는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000023&onlineProdSn=53249",
+            "access": "out_of_scope",
+            "reason": "토너와 에멀전 및 증정품 묶음으로, 후기를 단품에 귀속할 수 없다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1968539",
+            "access": "permission_unconfirmed",
+            "reason": "같은 이름의 1851248과 별도 품목 페이지다. 화해 리뷰 정책은 자체 서비스 및 제휴 파트너의 활용 범위를 설명한다. 디얼신스의 집계 권한 및 승인 API는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1851248",
+            "access": "permission_unconfirmed",
+            "reason": "같은 이름의 별도 품목 페이지로 공식 31586의 처방에 연결하지 못했다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "개별 후기 본문을 검토할 수 있는 승인 표본이 없었다. 공개 목록 행과 플랫폼 표시 건수는 확인·채택·제외 건수에 포함하지 않았다."
+        }
+      },
+      "limitations": "화해 동일명 품목 2개의 처방과 후기 기간을 확인할 수 없어 합산을 보류했다. 세트와 인텐스 토너도 제외했다."
+    },
+    {
+      "lookupId": "lookup:anua:359",
+      "domesticSku": "359",
+      "name": "아누아 PDRN 히알루론산 캡슐 100 세럼",
+      "volume": "30ml",
+      "formulaVersion": "86ba5aa4c83d8d317e6fd73fd5df86a984f1970eebaed3c1bddb383e4883db43",
+      "checkedAt": "2026-12-01T12:40:09Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://anua.kr/product/detail.html?product_no=359",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/65882",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.glowpick.com/products/175392",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A003377",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://anua.kr/member/agreement.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/b7c693c6-46a9-470e-b709-02a96c55cdfa",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "domesticSkuType": "공식몰 상품 번호",
+          "formulaMatch": "공식 단품 고시의 30ml 및 전성분 34개가 main의 기록과 일치",
+          "formulaHashBasis": "원장 nextTargets 및 main 카탈로그 전성분 배열"
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46629192892",
+          "catalogReviewQueue": "해당 ID 항목 없음",
+          "officialFormulaReview": "해당 ID 항목 없음. 공식 단품 고시와 main 카탈로그를 별도로 대조",
+          "openProductsPR": "동일 제품 후기 집계 변경 없음"
+        },
+        "recommendation": {
+          "id": 76,
+          "productionCommit": "4bff7a939331856a1a082dfab166fefb889b7b92",
+          "scope": "addon_only",
+          "productEvidenceEligible": true,
+          "catalogAuditReviewedAt": "2026-11-13",
+          "volume": "30ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "아누아 공식몰",
+            "url": "https://anua.kr/product/detail.html?product_no=359",
+            "access": "review_read_permission_required",
+            "reason": "공개 후기 목록에 읽기 권한 제한이 표시된다. 본문과 처방 버전을 확인하지 못했다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "visibleIndex": {
+              "from": "2026-11-26",
+              "through": "2026-11-29",
+              "rows": 5
+            }
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/65882",
+            "access": "permission_unconfirmed",
+            "reason": "30ml 판매 목록에 여러 상품 옵션이 보인다. 화해 리뷰 정책은 자체 서비스 및 제휴 파트너의 활용 범위를 설명한다. 디얼신스의 집계 권한 및 승인 API는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/175392",
+            "access": "permission_unconfirmed",
+            "reason": "30ml 표시는 찾았으나 후기별 구매 구성과 처방을 연결하지 못했다. 별도 평가단 리뷰 라이선스 안내가 있다. 이 제품의 일반 공개 후기를 외부 집계할 권한은 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A003377",
+            "access": "out_of_scope",
+            "reason": "30ml 본품과 30ml 리필의 기획이 표시된다. 공식 359의 단품 후기와 합치지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "개별 후기 본문을 검토할 수 있는 승인 표본이 없었다. 공개 목록 행과 플랫폼 표시 건수는 확인·채택·제외 건수에 포함하지 않았다."
+        }
+      },
+      "limitations": "공개 목록 날짜는 후기 본문 검토 기간이 아니다. 동일 처방의 30ml 단품과 기획품·리필을 구분할 수 있는 승인 표본이 필요하다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "4710",
+      "name": "라로슈포제 시카플라스트 밤 B5+",
+      "volume": "100ml",
+      "formulaVersion": "6ddc9a15fb5c8aad974b6d4201a7a7cd00f29922636471ad991d10b28448f697",
+      "checkedAt": "2026-12-01T12:40:09Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4710.do",
+          "kind": "official_domestic_product_page"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174016",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206904",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2010052",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.glowpick.com/products/159828",
+          "kind": "review_source_metadata"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/noDev/agreement.do",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_use_policy"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/b7c693c6-46a9-470e-b709-02a96c55cdfa",
+          "kind": "review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "domesticSkuType": "공식몰 상품 번호",
+          "formulaMatch": "공식 단품 고시의 100ml 및 전성분 33개가 main의 기록과 일치",
+          "formulaHashBasis": "원장 nextTargets 및 main 카탈로그 전성분 배열"
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46629192892",
+          "catalogReviewQueue": "해당 ID 항목 없음",
+          "officialFormulaReview": "해당 ID 항목 없음. 공식 단품 고시와 main 카탈로그를 별도로 대조",
+          "openProductsPR": "동일 제품 후기 집계 변경 없음"
+        },
+        "recommendation": {
+          "id": 24,
+          "productionCommit": "4bff7a939331856a1a082dfab166fefb889b7b92",
+          "scope": "general",
+          "productEvidenceEligible": true,
+          "catalogAuditReviewedAt": "2026-10-11",
+          "volume": "100ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/eea6e9da1bf38f3318600fd776fce4af344d92e8/src/utils/recommendationScoring.js",
+          "scoreCandidate": false,
+          "minimumPerAttribute": 20
+        },
+        "reviewSources": [
+          {
+            "platform": "라로슈포제 공식몰",
+            "url": "https://www.larocheposay.co.kr/product/view/4710.do",
+            "access": "public_snapshot_empty",
+            "reason": "공개 상세의 리얼리뷰 영역에서 0개가 표시됐다. 동일 SKU의 전체 후기 보유 여부는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "visibleReviewCount": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174016",
+            "access": "permission_unconfirmed",
+            "reason": "100ml 단품 판매 정보 확인. 서비스 정보의 영리목적 이용에 관한 사전 승낙 조항이 있다. 디얼신스가 승인받은 후기 데이터 경로는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206904",
+            "access": "out_of_scope",
+            "reason": "100ml 본품에 3ml 증정품이 포함된 별도 기획이다. 단품 표본에서 제외했다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2010052",
+            "access": "permission_unconfirmed",
+            "reason": "B5+ 100ml 표시는 확인했다. 후기별 4710·생산 버전은 연결되지 않았다. 화해 리뷰 정책은 자체 서비스 및 제휴 파트너의 활용 범위를 설명한다. 디얼신스의 집계 권한 및 승인 API는 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/159828",
+            "access": "permission_unconfirmed",
+            "reason": "B5+ 100ml 품목의 후기별 처방 버전은 확인되지 않았다. 별도 평가단 리뷰 라이선스 안내가 있다. 이 제품의 일반 공개 후기를 외부 집계할 권한은 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "개별 후기 본문을 검토할 수 있는 승인 표본이 없었다. 공개 목록 행과 플랫폼 표시 건수는 확인·채택·제외 건수에 포함하지 않았다."
+        }
+      },
+      "limitations": "구형 B5, B5+ 100ml와 증정품·해외 SKU의 후기 구분 및 외부 집계 허용이 확인돼야 한다. 공식몰 0은 접근한 페이지의 표시값이다."
+    }
+  ]
+}
