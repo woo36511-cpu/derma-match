@@ -389,9 +389,9 @@
       "id": "lookup:drg:9637",
       "name": "닥터지 그린 마일드 업 선 플러스",
       "volume": "50ml",
-      "version": "처방 버전 미확인 · 기존 공식 SKU와 현행 단품 고시 연결 대기",
+      "version": "이전 국내 SKU 9637의 처방 미확인. 한국콜마·엘오케이 현행 판매 고시 두 곳에서 전성분 36개 동일.",
       "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/9c1fb4fd1110794094429dd6b314b3b5c38600d5/data/catalog-evidence-handoff.json",
-      "reason": "판매처의 책임판매업자 변경 안내는 내용물 동일을 표시한다. 국내 공식 단품 SKU와 현행 판매처의 바코드·제조 식별 및 전성분 일치 확인 후 판정한다.",
+      "reason": "판매 상태 인계에 이어 신라의 판매 참조번호 8809838651291과 한국콜마·엘오케이 명의의 50mL 단품 전성분 36개를 확보했다. GS SHOP 50mL 고시와 전체 배열이 일치하고 GS SHOP 상세 표시에서 SPF50+ PA++++를 확인했다. G마켓의 같은 이름·용량 고시에는 다른 배열과 성분이 있다. GS1 공개 결과는 HTTP 403, 식약처 조회는 HTTP 503이었다. 과거 9637과 현행 제품 또는 정확한 기능성 번호를 연결하지 못해 전성분 미확인으로 유지한다.",
       "sourceUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433"
     },
     {
@@ -4294,6 +4294,129 @@
         }
       ],
       "reason": "국내 공식 200mL 단품 상품 페이지에 연결된 상세 이미지에서 제품명·얼굴에 사용하고 씻어내는 오일투폼 제형·용량·그린코스 제조·더로터스 책임판매 및 전성분 50개를 확인했다. 상세 이미지는 기능성 여부를 명시하지 않는다. 제품 적합도 및 추천 판단은 별도 검수다."
+    },
+    {
+      "id": "lookup:drg:9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "9637 / 신라 국내 면세 판매 REF 8809838651291",
+        "volume": "50ml",
+        "formulaSha256": null,
+        "label": "이전 국내 SKU 9637의 처방 미확인. 한국콜마·엘오케이 현행 판매 고시 두 곳에서 전성분 36개 동일.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9637",
+          "checkedAt": "2026-12-01",
+          "status": "legacy_official_detail_timeout"
+        },
+        {
+          "url": "https://m.shilladfs.com/estore/kr/ko/p/4937020",
+          "checkedAt": "2026-12-01",
+          "status": "ref_8809838651291_50ml_full_formula"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "checkedAt": "2026-12-01",
+          "status": "current_domestic_formula_matches_shilla_order_spf50plus_pa4"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&goodsCode=4722969250",
+          "checkedAt": "2026-12-01",
+          "status": "same_title_different_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=08809838651291",
+          "checkedAt": "2026-12-01",
+          "status": "public_gtin_lookup_http_403"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-01",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-01",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "판매 상태 인계에 이어 신라의 판매 참조번호 8809838651291과 한국콜마·엘오케이 명의의 50mL 단품 전성분 36개를 확보했다. GS SHOP 50mL 고시와 전체 배열이 일치하고 GS SHOP 상세 표시에서 SPF50+ PA++++를 확인했다. G마켓의 같은 이름·용량 고시에는 다른 배열과 성분이 있다. GS1 공개 결과는 HTTP 403, 식약처 조회는 HTTP 503이었다. 과거 9637과 현행 제품 또는 정확한 기능성 번호를 연결하지 못해 전성분 미확인으로 유지한다."
+    },
+    {
+      "id": "oy-A000000232081",
+      "name": "제로이드 포밍 클렌저",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "네오팜 공식 325 / 올리브영 A000000209910",
+        "volume": "240ml",
+        "formulaSha256": "900030cecf35860d935e1232bcc56b82fe41638276b43132e5f09a24724d8522",
+        "label": "네오팜 국내 펌프형 240mL 단품의 전성분 17개. 공식 용기 이미지 SHA-256 156184448d52775484da41d698f2ac02821dbf5f01daca26b08d3077fe5d6358.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+          "checkedAt": "2026-12-01",
+          "status": "manufacturer_full_formula_and_linked_240ml_artwork"
+        },
+        {
+          "url": "https://cdn.neopharmshop.co.kr/images/detail/brand_zeroid/foamingCleanser/foamingcleanser_top.jpg",
+          "checkedAt": "2026-12-01",
+          "status": "manufacturer_pack_240ml"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209910",
+          "checkedAt": "2026-12-01",
+          "status": "domestic_retail_240ml_single_matching_pack"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232081",
+          "checkedAt": "2026-12-01",
+          "status": "discovery_pack_only"
+        },
+        {
+          "url": "https://www.gomdolfarm.com/shop/shopdetail.html?branduid=936812",
+          "checkedAt": "2026-12-01",
+          "status": "retail_label_matches_17_ingredients"
+        }
+      ],
+      "reason": "발견 후보 oy-A000000232081, sourceKey oliveyoung:A000000232081, oliveyoung:A000000209910. 네오팜 공식 상품 페이지의 전성분과 해당 페이지의 240mL 펌프 용기 이미지를 국내 단품 판매페이지의 동일 표기 및 소매 고시의 네오팜 전성분 배열과 대조했다. 공식 사용법은 얼굴 사용과 헹굼을 확인한다. 공식 단품의 표시만 검증했다. 리필·묶음 납품 처방과 기능성 여부는 미확인이다. 내부 lookup 연결과 제품 적합도는 최종 검수에서 판단한다."
+    },
+    {
+      "id": "lookup:beplain:43",
+      "name": "비플레인 녹두 약산성 클렌징폼",
+      "checkedAt": "2026-12-01",
+      "result": "hold",
+      "version": {
+        "sku": "43",
+        "volume": "160ml",
+        "formulaSha256": "9ea046d3dc9a493b007b55f01939a40b8f26c9e30e92cdae91fec986e6c7b5cc",
+        "label": "비플레인 국내 대용량 160mL 단품, 한국콜마 제조·모먼츠컴퍼니 책임판매, 공식 전성분 37개.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://beplain.co.kr/shop/shopdetail.html?branduid=43",
+          "checkedAt": "2026-12-01",
+          "status": "official_domestic_160ml_single_full_formula"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000187479",
+          "checkedAt": "2026-12-01",
+          "status": "discovery_160ml_main_unit_with_additional_size"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003985",
+          "checkedAt": "2026-12-01",
+          "status": "discovery_160ml_main_unit_with_gifts"
+        }
+      ],
+      "reason": "발견 후보 oy-A000000187479, sourceKey oliveyoung:A000000187479, oliveyoung:A000001003985. 공식 국내 단품 고시에서 160mL와 전성분 37개, 기능성 심사 필 문구 해당 없음, 씻어내는 사용법을 확인했다. 올리브영 기획 상품 두 건은 같은 이름·160mL 본품의 발견 경로다. 기획 배치의 전성분과 증정품 처방은 미확인이다. 공식 단품의 적합도와 추천 판단은 별도 검수다."
     }
   ]
 }
