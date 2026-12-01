@@ -1,4 +1,4 @@
-import { getProductPurchaseLink } from "./productPurchaseLink";
+import { getProductPurchaseLink, getVerifiedProductPurchaseLink } from "./productPurchaseLink";
 
 test.each([
   { id: 2, link: "https://www.torriden.com/item" },
@@ -48,4 +48,16 @@ test("uses the affiliate link registered for the exact product ID", () => {
     label: "쿠팡에서 보기",
     affiliate: true,
   });
+});
+
+test("uses the verified purchase page for the matching catalog ID", () => {
+  const product = { id: "lookup:thepurelotus:1000000017" };
+  const expected = {
+    url: "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000017",
+    label: "공식몰에서 구매",
+    affiliate: false,
+  };
+  expect(getVerifiedProductPurchaseLink(product)).toEqual(expected);
+  expect(getProductPurchaseLink(product)).toEqual(expected);
+  expect(getVerifiedProductPurchaseLink({ id: "lookup:thepurelotus:1000000016", officialUrl: expected.url })).toBeNull();
 });
