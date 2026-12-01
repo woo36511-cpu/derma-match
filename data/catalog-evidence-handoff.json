@@ -1909,6 +1909,572 @@
         }
       },
       "limitations": "제조사 공개 요약에 근거하며 국내 1332와 시험 배치를 연결하는 처방 코드·비율·로트 및 원보고서는 미확인이다. 민감 피부 시험 참가자의 자극감 결과는 개인의 내약성 또는 병용 판단까지 확정하지 않는다."
+    },
+    {
+      "lookupId": "lookup:drg:9637",
+      "domesticSku": "9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T17:31:40.341Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "kind": "domestic_supplier_public_human_study_summary_and_disclosure"
+        },
+        {
+          "url": "https://m.shilladfs.com/estore/kr/ko/p/4937020",
+          "kind": "domestic_retailer_reference_and_disclosure"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/9637",
+          "kind": "legacy_domestic_official_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e4a95a26a6f1946937c1bdaed968555139bcbcda/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_market_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/data/catalog-recheck-ledger.json",
+          "kind": "recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "official_catalog_review_run"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23949258/",
+          "kind": "peer_reviewed_ingredient_human_trial_different_cream"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "kind": "peer_reviewed_related_ingredient_human_trial_different_cream"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=%22Green%20Mild%20Up%20Sun%20Plus%22",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_unavailable"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainSha": "df383cfeeeb4c7cc437db013e92e77b0e7284521",
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "catalogReviewQueue": "lookup ID와 국내 표시 용량 일치",
+          "officialFormulaReview": "official_source_needs_review",
+          "productionPresence": "대상 lookup ID가 main.a1993370.js에 존재하고 감사 산출물상 추천 승인 연결 없음."
+        },
+        "reusedEvidence": {
+          "checkedAt": "2026-12-01T12:20:44Z",
+          "sourceUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "match": "시장 인계와 원장의 50mL, 한국콜마·엘오케이, GS 1103743433을 동일 공개 단품 상세에 대조했다.",
+          "originalRechecked": true
+        },
+        "domesticIdentity": {
+          "usage": "성인 얼굴의 아침 자외선 차단 단계에 바르고 유지하는 선크림.",
+          "legacy": "국내 기존 공식 상품 번호 9637.",
+          "marketDisclosure": "현행 GS와 신라 판매 참조번호 8809838651291의 36개 표시 순서 일치가 원장에 있다. GS 현행 공식 공급 고시를 재조회했다. 다른 판매 채널의 배열 차이가 있어 9637과 해당 바코드 또는 시험 로트 연결은 대기.",
+          "spf": "현행 GS 50mL 표시 SPF50+ PA++++. 기존 9637 처방의 독립 시험 원보고서 확인 전 승계하지 않는다.",
+          "concentration": "징크옥사이드·엑토인·소듐하이알루로네이트가 비교 국내 고시에 있다. 실제 농도·분자량 미공개."
+        },
+        "finishedProductResults": [
+          {
+            "status": "brand_public_quantitative_summary",
+            "institute": "피엔케이피부임상연구센타",
+            "dates": [
+              "2025-10-13",
+              "2025-11-11"
+            ],
+            "sampleSize": 21,
+            "population": "20~59세 성인",
+            "site": null,
+            "duration": "4주 사용 전후 표시",
+            "doseAndUse": null,
+            "comparator": "사용 전후 수치. 별도 대조군 미공개.",
+            "endpoint": "경표피수분손실량(TEWL)에 근거한 피부 수분 장벽 지표",
+            "result": "공급사 그래프에 4주 장벽 개선 28% 표시. TEWL 실제 단위·절대값·산식 미공개.",
+            "reportNumber": null
+          },
+          {
+            "status": "completion_only",
+            "institute": "피엔케이피부임상연구센타",
+            "dates": [
+              "2021-10-06",
+              "2021-10-08"
+            ],
+            "sampleSize": 32,
+            "population": "20~55세 성인",
+            "endpoint": "민감성 피부 사용 적합 평가",
+            "result": null,
+            "reportNumber": null
+          },
+          {
+            "status": "completion_only",
+            "institute": "엘리드",
+            "dates": [
+              "2025-03-11",
+              "2025-03-13"
+            ],
+            "sampleSize": 34,
+            "population": "20~60세 성인 여성",
+            "endpoint": "피부 첩포 안전성 평가",
+            "result": null,
+            "reportNumber": null
+          },
+          {
+            "status": "completion_only",
+            "institute": "KC피부임상연구센터",
+            "dates": [
+              "2022-01-12",
+              "2022-02-15"
+            ],
+            "sampleSize": 30,
+            "population": "19~50세 성인",
+            "endpoint": "누적 자극·감작성",
+            "result": null,
+            "reportNumber": null
+          }
+        ],
+        "ingredientHumanStudies": [
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23949258/",
+            "doi": "10.1159/000351381",
+            "population": "경증·중등도 아토피피부염 환자 65명, 18~65세",
+            "vehicle": "바르고 남기는 7% 엑토인 크림 EHK02-01",
+            "comparator": "동일인에서 별도 비스테로이드 장벽 크림과 무작위 이중눈가림 병변 비교",
+            "endpoints": [
+              "국소 SCORAD",
+              "가려움",
+              "내약성"
+            ],
+            "applicability": "같은 성분명은 확인된다. 선크림과 제형·농도·사용량이 달라 현행 선크림 장벽 개선이나 민감 내약성을 환산하지 않는다.",
+            "site": "좌우 대칭 피부염 병변. 성인 얼굴 전용 표본 확인 없음.",
+            "duration": "28일, 하루 두 번",
+            "result": "저자는 두 대칭 병변을 평가했고 엑토인 크림의 내약성이 양호했다고 보고했다. 이 시험은 자외선차단제의 시험이 아니다."
+          },
+          {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+            "pmid": "22052267",
+            "population": "30~60세 여성 76명",
+            "site": "눈가",
+            "duration": "60일, 하루 두 번",
+            "comparator": "반대쪽 눈가 기제 크림",
+            "endpoints": [
+              "기기 수분",
+              "탄성",
+              "주름 거칠기"
+            ],
+            "result": "0.1% 히알루론산 크림 군에서 기제 대비 수분과 탄성 개선 보고.",
+            "applicability": "소듐하이알루로네이트가 표시된 선크림의 농도·분자량·제형이 달라 절대 효과·체감은 미확인."
+          }
+        ],
+        "hydration": {
+          "objective": "TEWL 관련 제조사 요약만 확인. 각질층 수분·당김·유분 상태별 적합도는 미확인.",
+          "perceived": "동일 국내 버전 체감 수분감·백탁·마무리 자료 미확인."
+        },
+        "registrySearch": {
+          "checkedAt": "2026-12-01T17:31:40.341Z",
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=%22Green%20Mild%20Up%20Sun%20Plus%22%20OR%20%22%EA%B7%B8%EB%A6%B0%20%EB%A7%88%EC%9D%BC%EB%93%9C%20%EC%97%85%20%EC%84%A0%20%ED%94%8C%EB%9F%AC%EC%8A%A4%22",
+            "exactProductQueryMatches": 0
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "국립보건연구원 공개 검색 요청 및 일시 오류 재확인에서 HTTP 503. 공개 색인에도 해당 이름 대응 번호가 나타나지 않았으나 원조회 미완료."
+          }
+        }
+      },
+      "limitations": "보고서 번호, 독립 동료심사 완제품 연구, 비교군, 시험 부위·정량 사용법 및 9637과 시험 배치 대응은 미확인이다. 제조사 수분 장벽 그래프를 실제 TEWL 감소율 또는 보습감으로 환산하지 않는다. 완료 표시만으로 민감 피부 적합성·여드름 또는 자극 결과를 판정하지 않는다."
+    },
+    {
+      "lookupId": "lookup:drg:4495",
+      "domesticSku": null,
+      "name": "닥터지 레드 블레미쉬 클리어 수딩 토너",
+      "volume": "300ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-01T17:31:40.341Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743307",
+          "kind": "domestic_supplier_human_trial_and_single_unit_disclosure"
+        },
+        {
+          "url": "https://m.shinsegaetvshopping.com/display/detail/30243890",
+          "kind": "domestic_ingredient_order_crosscheck"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/4495",
+          "kind": "legacy_domestic_bundle_reference"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/4242",
+          "kind": "legacy_domestic_single_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e4a95a26a6f1946937c1bdaed968555139bcbcda/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_market_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/data/catalog-recheck-ledger.json",
+          "kind": "recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "official_catalog_review_run"
+        },
+        {
+          "url": "https://doi.org/10.1111/j.1365-4632.2004.02375.x",
+          "kind": "peer_reviewed_niacinamide_different_leave_on_cream"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10971324/",
+          "kind": "peer_reviewed_nicotinamide_mechanism_cited_in_ledger"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=%22Clear%20Soothing%20Toner%22",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_unavailable"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainSha": "df383cfeeeb4c7cc437db013e92e77b0e7284521",
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "catalogReviewQueue": "lookup ID와 국내 표시 용량 일치",
+          "officialFormulaReview": "official_source_needs_review",
+          "productionPresence": "기존 4495가 운영 공개 번들에 있고 감사 산출물상 추천 승인 연결 없음."
+        },
+        "reusedEvidence": {
+          "checkedAt": "2026-12-01T13:23:49Z",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743307",
+          "match": "시장 인계와 원장의 구 묶음 4495, 구 단품 4242, 현행 동일 이름의 별도 판매처 SKU를 재사용했다. GS 단품의 표시·판매 요약 원문을 재조회.",
+          "originalRechecked": true
+        },
+        "domesticIdentity": {
+          "legacyBundle": "4495 1+1",
+          "legacySingle": "4242 300mL",
+          "retailerUnit": "GS 1103743307 300mL, 신세계쇼핑 30243890 300mL.",
+          "orderDifference": "같은 31개 표시 성분명 중 글리세린이 GS 7번째와 신세계쇼핑 4번째. 현행 단품 바코드·시험 배치와 연결 미확인.",
+          "usage": "세안 뒤 얼굴에 화장솜으로 닦은 후 남은 액을 흡수시키는 액상 토너. 별도 시험의 도포량·접촉 시간과 레이어링 여부 미공개.",
+          "actives": "현행 비교 고시의 나이아신아마이드·판테놀·베타인·베타글루칸·글리세린의 각 농도 미공개."
+        },
+        "finishedProductResults": [
+          {
+            "status": "brand_public_quantitative_summary",
+            "institute": "P&K피부임상연구센타",
+            "dates": [
+              "2023-01-03",
+              "2023-02-08"
+            ],
+            "sampleSize": 20,
+            "population": "20~59세 남녀",
+            "site": null,
+            "duration": "도포 직후",
+            "doseAndUse": null,
+            "comparator": "사용 전후 표시. 별도 비교군 미공개.",
+            "endpoint": "피부 보습력",
+            "result": "공급사 요약 +31.97%. 측정 장비·단위·시점 외 접촉 시간 미공개.",
+            "reportNumber": null
+          },
+          {
+            "status": "brand_public_quantitative_summary",
+            "institute": "P&K피부임상연구센타",
+            "dates": [
+              "2022-12-02",
+              "2023-02-16"
+            ],
+            "sampleSize": 20,
+            "population": "20~59세 남녀",
+            "site": null,
+            "duration": "2주 사용",
+            "doseAndUse": null,
+            "comparator": "화학적 자극 후 사용 전후. 별도 대조군 미공개.",
+            "endpoint": "손상 피부 장벽(원문 표기)",
+            "result": "공급사 그래프 20.315→10.545와 장벽 개선 48% 표시. 단위·지표 정확한 정의 및 독립 검증 미공개.",
+            "reportNumber": null
+          },
+          {
+            "status": "brand_public_quantitative_summary",
+            "institute": "P&K피부임상연구센타",
+            "dates": [
+              "2023-01-03",
+              "2023-02-08"
+            ],
+            "sampleSize": 20,
+            "population": "20~59세 남녀",
+            "duration": "4주 사용",
+            "comparator": "전후",
+            "endpoint": "피부 유분 함유량 및 피지량",
+            "result": "제조사 요약상 유분 −43.2%, 피지 −30.4%. 측정 부위·단위·대조군 미공개.",
+            "reportNumber": null
+          },
+          {
+            "status": "completion_only",
+            "institute": "P&K피부임상연구센터",
+            "dates": [
+              "2019-04-24",
+              "2019-04-26"
+            ],
+            "sampleSize": 30,
+            "population": "성인 남녀",
+            "endpoint": "민감 피부 사용 적합",
+            "result": null,
+            "reportNumber": null
+          },
+          {
+            "status": "completion_only",
+            "institute": "P&K피부임상연구센터",
+            "dates": [
+              "2017-02-22",
+              "2017-02-24"
+            ],
+            "sampleSize": 33,
+            "population": "성인 남녀",
+            "endpoint": "피부 자극",
+            "result": null,
+            "reportNumber": null
+          }
+        ],
+        "ingredientHumanStudies": [
+          {
+            "url": "https://doi.org/10.1111/j.1365-4632.2004.02375.x",
+            "doi": "10.1111/j.1365-4632.2004.02375.x",
+            "population": "양쪽 팔에 대칭 건조 병변을 가진 아토피피부염 환자 28명",
+            "site": "좌우 전완",
+            "duration": "4주 또는 8주, 하루 두 번",
+            "comparator": "2% 니코틴아마이드 크림과 백색 바셀린",
+            "endpoints": [
+              "TEWL",
+              "각질층 수분",
+              "테이프 박리"
+            ],
+            "result": "2% 크림에서 TEWL 감소 및 바셀린 대비 더 큰 수분 증가 보고.",
+            "applicability": "전완용 크림과 얼굴 액상 토너의 기제·도포량·농도가 달라 표시된 성분만으로 완제품 보습·피지·자극 효과를 확정할 수 없다."
+          }
+        ],
+        "hydration": {
+          "objective": "비교 국내 제품의 제조사 도포 직후 기기 보습 및 2주 장벽 요약. 4495의 현행 버전별 보습은 미확인.",
+          "perceived": "같은 상세의 사용 직후 설문은 5점 중 3점 이상 응답을 묶은 주관 보고다. 동일 국내 300mL 처방 및 피부 그룹별 수분감·마무리로 전용하지 않는다."
+        },
+        "registrySearch": {
+          "checkedAt": "2026-12-01T17:31:40.341Z",
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=%22Clear%20Soothing%20Toner%22%20OR%20%22%ED%81%B4%EB%A6%AC%EC%96%B4%20%EC%88%98%EB%94%A9%20%ED%86%A0%EB%84%88%22",
+            "exactProductQueryMatches": 0
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "국립보건연구원 공개 검색 요청 및 일시 오류 재확인에서 HTTP 503. 공개 색인에도 해당 이름 대응 번호가 나타나지 않았으나 원조회 미완료."
+          }
+        }
+      },
+      "limitations": "구 묶음과 현 단품의 표시 순서 불일치가 있다. 전성분 용기 라벨·바코드·시험 로트와 연구 보고서 번호가 필요하다. 500mL 및 다른 모이스처 토너는 별도이며, 과거 시험 완료 표시는 현행 민감 피부 적합성 근거가 아니다."
+    },
+    {
+      "lookupId": "lookup:bioderma:1406",
+      "domesticSku": "1406",
+      "name": "바이오더마 아토덤 인텐시브밤",
+      "volume": "200ml",
+      "formulaVersion": "560cffbf13ce83069c9a2374ed5de441a89b9d83fbf058bae5ccf89593889c60",
+      "checkedAt": "2026-12-01T17:31:40.341Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1406",
+          "kind": "official_domestic_product_and_verified_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/src/data/verifiedRoutineFormulas.json",
+          "kind": "reused_main_domestic_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "kind": "official_formula_review_version_unchanged"
+        },
+        {
+          "url": "https://www.bioderma.hk/en/our-products/atoderm/intensive-baume",
+          "kind": "public_manufacturer_formula_reference_and_adult_use_test"
+        },
+        {
+          "url": "https://www.bioderma.com.au/products/atoderm/intensive-baume",
+          "kind": "public_manufacturer_pediatric_trial_summary"
+        },
+        {
+          "url": "https://naos.dam-broadcast.com/medias/domain11863/media100267/80335-08uqrfuokn.pdf#page=2",
+          "kind": "public_manufacturer_technical_summary"
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT06930365",
+          "kind": "candidate_registered_adult_trial_without_results_or_product_identity"
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT06756438",
+          "kind": "candidate_pediatric_trial_without_results_or_product_identity"
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT05575882",
+          "kind": "candidate_pediatric_protocol_without_results_or_product_identity"
+        },
+        {
+          "url": "https://doi.org/10.1111/dth.14970",
+          "kind": "peer_reviewed_different_combined_product_regimen"
+        },
+        {
+          "url": "https://clinicaltrials.gov/search?term=%22Atoderm%20Intensive%20Baume%22",
+          "kind": "public_registry_search"
+        },
+        {
+          "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+          "kind": "public_registry_unavailable"
+        }
+      ],
+      "findings": {
+        "catalogComparison": {
+          "mainSha": "df383cfeeeb4c7cc437db013e92e77b0e7284521",
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/df383cfeeeb4c7cc437db013e92e77b0e7284521/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46696843769",
+          "catalogReviewQueue": "lookup ID와 국내 표시 용량 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review; formulaChanged=false",
+          "currentRecommendationId": 105,
+          "productionPresence": "운영 공개 번들에 lookup ID, 최신 main 감사 생성 결과 기존 추천 승인 유효."
+        },
+        "reusedEvidence": {
+          "checkedAt": "2026-11-30T00:35:36.895Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1406",
+          "match": "국내 나오스코리아 200mL 단품 1406 공식 원문의 35개 전성분 배열이 main 검증 공식 처방 및 기존 추천 105와 정확히 일치한다. 1,2-헥산다이올은 1개 성분으로 비교했다.",
+          "originalRechecked": true
+        },
+        "domesticIdentity": {
+          "application": "세안·샤워 후 얼굴과 몸에 바르는 밤. 성인 얼굴에도 사용 가능한 표시.",
+          "displayedIngredients": "글리세린, 미네랄오일, 세라마이드 NP/AP/EOP, 콜레스테롤. 개별 표시 농도 미공개.",
+          "otherMarkets": "NAOS 해외 배합 표기 BI 669는 비교 참조다. 해당 해외 제품의 시험 배치 및 대한민국 200mL 공식 생산 버전 대응 미공개."
+        },
+        "finishedProductResults": [
+          {
+            "status": "manufacturer_use_test_self_report",
+            "population": "19~65세 20명, 주로 건조~극건성 및 민감·손상 피부",
+            "site": null,
+            "duration": "7일",
+            "doseAndUse": null,
+            "comparator": null,
+            "endpoint": "도포 직후 피부 편안함",
+            "result": "홍콩 제조사 요약에 즉각 피부 편안함 95%라고 표시한다. 기기 수분·TEWL이나 자극 안전성 평가와는 별도다.",
+            "reportNumber": null
+          },
+          {
+            "status": "manufacturer_use_test_self_report",
+            "population": "제조사 기술 자료 20명. 연령·피부 조건은 해당 문서에서 미확인.",
+            "site": null,
+            "duration": "21일",
+            "comparator": null,
+            "endpoint": "편안함·긁고 싶은 느낌",
+            "result": "제조사 기술 자료의 별도 요약에서 편안함 95%, 긁고 싶은 느낌 감소 100%를 표시한다. 7일 해외 페이지의 동일 연구인지 확인되지 않아 합산하지 않았다.",
+            "reportNumber": null
+          },
+          {
+            "status": "manufacturer_pediatric_result_outside_adult_scope",
+            "population": "6개월~15세 중등도 아토피피부염 130명",
+            "site": null,
+            "duration": "호주·홍콩 제조사 페이지는 6개월 1일 2회. 기술자료에는 15개월이라고 표기되어 정확한 시험 기간·일치 여부 미확인.",
+            "comparator": null,
+            "endpoint": "6개월 재발 없음 비율",
+            "result": "제조사 발췌는 76%를 표시한다. 성인 얼굴 보습이나 내약성으로 적용하지 않는다.",
+            "reportNumber": null
+          }
+        ],
+        "humanResearch": [
+          {
+            "url": "https://doi.org/10.1111/dth.14970",
+            "doi": "10.1111/dth.14970",
+            "regimen": "Ego Pharmaceuticals QV 세라마이드 함유 바디 클렌저와 크림의 병용",
+            "population": "18~73세 중등도 습진 100명, 각 50명 무작위 배정",
+            "site": "전신 사용, 얼굴 단독 효과 미확인",
+            "duration": "28일",
+            "use": "클렌저 하루 한 번 후 헹굼. 크림 하루 두 번 바르고 남김.",
+            "comparator": "피부 활성 성분을 뺀 별도 클렌저와 크림 대조, 이중눈가림",
+            "endpoints": [
+              "EASI",
+              "TEWL",
+              "각질층 수분",
+              "이상사례"
+            ],
+            "result": "대조군보다 TEWL·수분 개선. 28일 일차 EASI 결과군 차이 없음. 중대한 이상사례는 없었으나 중등·중증 관련 사례는 활성군에서 보고됨.",
+            "applicability": "세라마이드 등이 포함된 별도 전신 병용 제형이다. 국내 밤의 농도·단독 얼굴용량 또는 민감 내약성 추정 불가."
+          }
+        ],
+        "registrySearch": {
+          "checkedAt": "2026-12-01T17:31:40.341Z",
+          "clinicalTrialsGov": {
+            "url": "https://clinicaltrials.gov/search?term=%22Atoderm%20Intensive%20Baume%22%20OR%20%22Atoderm%20Intensive%20Balm%22",
+            "exactProductQueryMatches": 0
+          },
+          "cris": {
+            "url": "https://cris.nih.go.kr/cris/search/listDetail.do",
+            "status": "unavailable",
+            "reason": "국립보건연구원 공개 검색 요청 및 일시 오류 재확인에서 HTTP 503. 공개 색인에도 해당 이름 대응 번호가 나타나지 않았으나 원조회 미완료."
+          },
+          "similarProtocols": [
+            {
+              "nct": "NCT06930365",
+              "studyCode": "RC2024/PSaib+/GE",
+              "sponsor": "NAOS Les Laboratoires",
+              "status": "COMPLETED",
+              "resultsPosted": false,
+              "population": "18세 이상 64명",
+              "endpoints": [
+                "SCORAD",
+                "EASI",
+                "TEWL(Vapometer)",
+                "안전성"
+              ],
+              "match": "시험품 일반명만 있고 국내 1406 배합·BI 669와 매핑 확인 안 됨."
+            },
+            {
+              "nct": "NCT06756438",
+              "studyCode": "RC2024PSaib+PL",
+              "sponsor": "NAOS Les Laboratoires",
+              "status": "COMPLETED",
+              "resultsPosted": false,
+              "population": "3개월~12세 88명",
+              "endpoints": [
+                "SCORAD",
+                "피부 내약성"
+              ],
+              "match": "소아이고 제품 코드 미연결."
+            },
+            {
+              "nct": "NCT05575882",
+              "studyCode": "RC2022/PSagc/SG-AR",
+              "sponsor": "NAOS Argentina",
+              "status": "RECRUITING",
+              "resultsPosted": false,
+              "population": "6개월~15세, 목표 100명",
+              "endpoints": [
+                "4개월 급성 악화 변화",
+                "수분·TEWL"
+              ],
+              "match": "등록 계획만 있고 상품·처방 미연결. 제조사의 130명 요약과 합치지 않는다."
+            }
+          ]
+        },
+        "hydration": {
+          "objective": "국내 1406과 시험 배치가 연결된 성인 얼굴 각질층 수분·TEWL의 공개 기기 결과는 미확인.",
+          "perceived": "공급사의 건조·극건조 성인 관련 피부 편안함 설문만 참고. 피부 유형별 체감 수분감·밀착감·번들거림은 미확인."
+        }
+      },
+      "limitations": "국내 200mL 전성분 일치와 시험품 배치 일치는 구분한다. 시험 원보고서·성인 얼굴 표본의 중재 결과가 없고 등록 검색의 유사 NAOS 코드에는 공개 결과가 없다. 완제품 효과와 민감 피부 적합도를 확정할 자료로 사용할 수 없다."
     }
   ]
 }
