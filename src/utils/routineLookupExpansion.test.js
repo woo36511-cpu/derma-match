@@ -16,10 +16,16 @@ test("official listings can be found and recorded but do not imply formula verif
   for (const level of [2, 5, 8]) expect(Object.values(buildDynamicRoutine(level).products).every(p => p === null || typeof p.id === "number")).toBe(true);
 });
 
-test("a promoted lookup entry resolves to its reviewed recommendation", () => {
-  const result = searchRoutineProducts("넘버즈인 1번 판토텐산 액티브업 수딩세럼 50ml").matches[0];
-  expect(result).toMatchObject({ id: 117, brand: "넘버즈인", volume: "50ml", formulaVerified: true });
-  expect(getReviewedRoutineProduct(getRoutineLookupProduct("lookup:numbuzin:28"))?.catalog.id).toBe(117);
+test.each([
+  [116, "lookup:numbuzin:26", "넘버즈인 1번 판토텐산 액티브 수딩크림 80ml", "80ml", "cream"],
+  [117, "lookup:numbuzin:28", "넘버즈인 1번 판토텐산 액티브업 수딩세럼 50ml", "50ml", "serum"],
+  [118, "lookup:numbuzin:31", "넘버즈인 2번 딥클린 생크림 클렌징폼 120ml", "120ml", "cleanser"],
+])("held Numbuzin product %i keeps its search and saved IDs without a recommendation", (id, lookupId, query, volume, category) => {
+  const result = searchRoutineProducts(query).matches.find(product => product.id === id);
+  expect(result).toMatchObject({ id, brand: "넘버즈인", volume, formulaVerified: true });
+  expect(getRoutineLookupProduct(lookupId)).toBe(result);
+  expect(getReviewedRoutineProduct(result)).toBeNull();
+  expect(getRankedProductCandidates(category, 5, { mainConcern: "oiliness" }).some(product => product.id === id)).toBe(false);
 });
 
 test("a reviewed sunscreen is searchable once and keeps its original lookup ID usable", () => {
