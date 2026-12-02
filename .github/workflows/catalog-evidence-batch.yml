@@ -27,25 +27,38 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - name: Read domestic candidate handoff
+      - name: Read brand registration handoffs
         run: |
-          git fetch --no-tags --depth=1 origin refs/heads/dearsince/brand-queue-domestic
-          git show FETCH_HEAD:data/brand-discovery-handoff.json > domestic-handoff.json
+          for queue in requests domestic imports; do
+            ref="refs/heads/dearsince/brand-queue-$queue"
+            if git ls-remote --exit-code origin "$ref" > /dev/null; then
+              git fetch --no-tags --depth=1 origin "$ref"
+              if git cat-file -e FETCH_HEAD:data/brand-discovery-handoff.json 2>/dev/null; then
+                git show FETCH_HEAD:data/brand-discovery-handoff.json > "$queue-handoff.json"
+              fi
+            else
+              status=$?
+              if [[ "$status" != 2 ]]; then exit "$status"; fi
+            fi
+          done
           node scripts/prepare-catalog-evidence-batch.mjs brands
       - name: Verify official listing candidates
         timeout-minutes: 48
         run: |
           keys=$(jq -r 'map(.key) | join(",")' brand-candidates.json)
           if [[ -z "$keys" ]]; then exit 0; fi
-          ROUTINE_BRAND_DIRECTORY="$PWD/brand-candidates.json" ROUTINE_CATALOG_OUTPUT=domestic-catalog-check.json \
-            node scripts/sync-official-routine-catalog.mjs "$RUNNER_TEMP/domestic-pages" --fetch --scheduled --brands="$keys"
+          ROUTINE_BRAND_DIRECTORY="$PWD/brand-candidates.json" ROUTINE_CATALOG_OUTPUT=brand-catalog-check.json \
+            node scripts/sync-official-routine-catalog.mjs "$RUNNER_TEMP/brand-pages" --fetch --scheduled --brands="$keys"
+      - name: Prepare registration candidates
+        run: node scripts/prepare-catalog-evidence-batch.mjs registration
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: domestic-catalog-check
+          name: brand-registration-check
           path: |
             brand-candidate-report.json
-            domestic-catalog-check.json
+            brand-catalog-check.json
+            brand-registration-ready.json
           if-no-files-found: warn
           retention-days: 14
 
