@@ -489,6 +489,18 @@ test("saved product IDs remain historical when recommendation rules change, and 
   expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
 });
 
+test("the verified Zeroid 240ml single item can be found by brand and added to the current routine", () => {
+  render(<App />);
+  click(/지금 쓰는 화장품 찾기/);
+  const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
+  const product = "제로이드 포밍 클렌저 240ml";
+  fireEvent.change(search, { target: { value: "제로이드" } });
+  expect(screen.getByRole("button", { name: product + " 내 루틴에 담기" })).toBeEnabled();
+  fireEvent.change(search, { target: { value: product } });
+  click(product + " 내 루틴에 담기");
+  expect(screen.getByRole("button", { name: product + " 내 루틴에 담음" })).toBeDisabled();
+});
+
 test("current routine review reuses a completed survey and suggests only a different basic moisturizer", () => {
   render(<App />); baseSurvey(); extraCare({ concern: "none" });
   click("지금 쓰는 제품 점검하기");
