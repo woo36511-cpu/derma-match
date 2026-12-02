@@ -8,6 +8,9 @@ on:
     paths:
       - '.github/workflows/catalog-evidence-batch.yml'
       - 'scripts/prepare-catalog-evidence-batch.mjs'
+      - 'scripts/build-catalog-review-queue.mjs'
+      - 'scripts/build-catalog-review-queue.test.mjs'
+      - 'data/product-discovery-review-ledger.json'
 
 permissions:
   contents: read
@@ -98,7 +101,60 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify recheck rules
-        run: node --test scripts/build-catalog-recheck-queue.test.cjs
+        run: |
+          node --test scripts/build-catalog-recheck-queue.test.cjs scripts/build-catalog-review-queue.test.mjs
+      - name: Read product discovery candidate snapshots
+        run: |
+          set -euo pipefail
+          discovery_ref='refs/heads/dearsince/product-discovery-queue'
+          mkdir -p discovery-inputs
+          if discovery_ref_line=$(git ls-remote --exit-code --refs origin "$discovery_ref"); then
+            discovery_sha=$(printf '%s\n' "$discovery_ref_line" | cut -f1)
+            if [[ ! "$discovery_sha" =~ ^[0-9a-f]{40}$ ]]; then
+              echo '::error::The product discovery branch did not resolve to one commit SHA'
+              exit 1
+            fi
+            git fetch --no-tags --depth=1 origin "$discovery_sha"
+            if [[ "$(git rev-parse 'FETCH_HEAD^{commit}')" != "$discovery_sha" ]]; then
+              echo '::error::The fetched product discovery commit does not match the resolved SHA'
+              exit 1
+            fi
+            echo "Product discovery snapshot: $discovery_sha" >> "$GITHUB_STEP_SUMMARY"
+            for discovery_file in product-discovery-backlog.json product-discovery-extra-sources.json; do
+              discovery_path="data/$discovery_file"
+              discovery_entry=$(git ls-tree "$discovery_sha" -- "$discovery_path")
+              if [[ -z "$discovery_entry" ]]; then
+                echo "::notice::Optional product discovery input is absent: $discovery_path"
+                continue
+              fi
+              read -r discovery_mode discovery_type discovery_blob discovery_name <<< "$discovery_entry"
+              if [[ "$discovery_type" != blob || ( "$discovery_mode" != 100644 && "$discovery_mode" != 100755 ) || "$discovery_name" != "$discovery_path" ]]; then
+                echo "::error::Product discovery input is not a regular JSON file: $discovery_path"
+                exit 1
+              fi
+              git cat-file blob "$discovery_blob" > "discovery-inputs/$discovery_file"
+            done
+          else
+            discovery_status=$?
+            if [[ "$discovery_status" != 2 ]]; then
+              exit "$discovery_status"
+            fi
+            echo '::notice::Optional product discovery branch is absent'
+            echo 'Product discovery snapshot: branch absent; both optional inputs are missing.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Build product discovery review queue
+        run: |
+          node scripts/build-catalog-review-queue.mjs \
+            --output=product-discovery-review-queue.json \
+            --optional-input=discovery-inputs/product-discovery-backlog.json \
+            --optional-input=discovery-inputs/product-discovery-extra-sources.json \
+            --ledger=data/product-discovery-review-ledger.json
+          {
+            echo '### Product discovery review triage'
+            echo '~~~json'
+            jq '{purpose, counts, inputs}' product-discovery-review-queue.json
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Load latest successful official catalog evidence
         env:
           GH_TOKEN: ${{ github.token }}
@@ -124,10 +180,12 @@ jobs:
             echo '~~~'
           } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: catalog-recheck
           path: |
             catalog-audit.json
             catalog-recheck-queue.json
+            product-discovery-review-queue.json
           if-no-files-found: error
           retention-days: 14

@@ -8,6 +8,17 @@ on:
   workflow_dispatch:
 
 jobs:
+  discovery-review-queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check official and discovered product review inputs
+        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
+
   react-regression:
     runs-on: ubuntu-latest
     timeout-minutes: 25
