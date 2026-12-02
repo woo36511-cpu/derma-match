@@ -2041,6 +2041,204 @@
         "reusedIdentityCheckedAt": "2026-12-02T05:51:43.197Z"
       },
       "limitations": "실제 출고 단품의 현재 제품명·국내 바코드와 같은 버전 확인 후 연결."
+    },
+    {
+      "lookupId": "lookup:zeroid:325",
+      "sourceKey": "oliveyoung:A000000209910",
+      "domesticSku": "325 / A000000209910",
+      "name": "제로이드 포밍 클렌저",
+      "volume": "240mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T16:46:04+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+          "kind": "official_domestic_product_detail",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209910",
+          "kind": "authorized_domestic_retailer_single_product_detail",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020991006ko.jpg?l=ko",
+          "kind": "authorized_retailer_primary_photo",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020991006ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209910",
+        "purchaseType": "retailer",
+        "imageValidation": "올리브영 단품 상세 첫 대표 사진 HTTP 200, 1000×1000 JPEG 디코딩. 증정품 없이 펌프 용기 전면 표시.",
+        "identityMatch": "기존 lookup ID의 제조사 idx 325와 판매처 A000000209910을 대조. 브랜드, 국내 240mL 단품, 제조사 상세와 동일한 용기 전면 확인.",
+        "availability": "판매처 상세의 바로구매 및 soldOutFlag=false 확인. 쿠팡 원문은 접근 제한으로 재고 확인 불가."
+      },
+      "limitations": "같은 발견 대기열의 기획상품 A000000232081에서 단품 출처 A000000209910만 사용했다. 포장 버전은 전면을 대조했으며 처방 검수 상태는 별도."
+    },
+    {
+      "lookupId": "lookup:iope:62",
+      "domesticSku": "62 / 111132094 / 111132388",
+      "name": "아이오페 XMD스템3 클리니컬 리커버리 에멀전",
+      "volume": "130mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T16:46:04+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/detail.html?product_no=62",
+          "kind": "manufacturer_domestic_identity_reused_from_main_ledger",
+          "checkedAt": "2026-12-02T05:51:43.197Z"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001691&onlineProdSn=65865",
+          "kind": "manufacturer_authorized_domestic_purchase",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065803.do",
+          "kind": "manufacturer_domestic_disclosure_identity_comparison",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.iope.com/web/product/medium/202604/28d3b4dff3ca093434cd2205541decbb.png",
+          "kind": "existing_manufacturer_same_sku_front",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.iope.com/web/product/medium/202604/28d3b4dff3ca093434cd2205541decbb.png",
+        "purchaseUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001691&onlineProdSn=65865",
+        "purchaseType": "official",
+        "identityMatch": "검수 원장의 브랜드 코드 111132094, 공식 사이트 62, 아모레몰 65865 및 용량 130mL를 재사용했다. 브랜드의 직접 구매 연결, 아모레몰·아리따움의 판매 코드 111132388 및 상품 고시의 전성분 표기 순서를 대조해 같은 판매 대상임을 확인.",
+        "availability": "아모레몰 HTTP 200, 정규 상품 1개, isOnSale=true, isOutOfStock=false 및 구매하기 표시. 쿠팡 단품 판매 원문 확인 불가.",
+        "reusedIdentitySource": "https://www.iope.com/product/detail.html?product_no=62",
+        "reusedIdentityCheckedAt": "2026-12-02T05:51:43.197Z",
+        "imageValidation": "기존 아이오페 대표 PNG HTTP 200 정상 디코딩, 560×672. 공식 판매 상세의 병 전면과 일치하여 기존 URL 보존."
+      },
+      "limitations": "타 판매처의 상충 고시와 시험·추천 검토 상태는 기존 원장에 따른다. 이번 기록은 공식 구매 상세 검증만 반영."
+    },
+    {
+      "lookupId": "lookup:iope:29",
+      "domesticSku": "29 / 111131695",
+      "name": "아이오페 맨 퍼펙트 올인원 클렌저",
+      "volume": "125g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T16:46:04+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/detail.html?product_no=29",
+          "kind": "manufacturer_domestic_identity_reused_from_main_ledger",
+          "checkedAt": "2026-12-02T05:51:43.197Z"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130000343&onlineProdSn=21020",
+          "kind": "manufacturer_store_renewal_mismatch",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000033865.do",
+          "kind": "manufacturer_retail_renewal_mismatch",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/8259878886",
+          "kind": "possible_single_product_live_sale_unconfirmed",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.iope.com/web/product/medium/202604/e55ee607d834f8c3c858d1cdfd6d3b5b.png",
+          "kind": "existing_manufacturer_same_sku_front",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.iope.com/web/product/medium/202604/e55ee607d834f8c3c858d1cdfd6d3b5b.png",
+        "identityMatch": "원장의 기존 제조사 코드 111131695, 125g 단품을 대조했다. 아모레몰·아리따움 현재 표시 상품은 포맨 퍼펙트 솔루션 클렌징 폼 111133008로 제품명·코드·포장이 다르다.",
+        "reusedIdentitySource": "https://www.iope.com/product/detail.html?product_no=29",
+        "reusedIdentityCheckedAt": "2026-12-02T05:51:43.197Z",
+        "imageValidation": "기존 아이오페 대표 PNG HTTP 200 정상 디코딩, 560×672. 현재 공식 판매 상세의 리뉴얼 포장과 차이가 있어 기존 사진 보존."
+      },
+      "limitations": "공식 또는 국내 판매처에서 기존 코드 111131695의 단품 전면과 실판매 상태를 확인할 때 구매 연결. 쿠팡 검색 자료만으로 최신 재고를 확인할 수 없음."
+    },
+    {
+      "lookupId": "lookup:iope:30",
+      "domesticSku": "30 / 111131820",
+      "name": "아이오페 맨 바이오 컨디셔닝 에센스",
+      "volume": "145mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T16:46:04+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/detail.html?product_no=30",
+          "kind": "manufacturer_domestic_identity_reused_from_main_ledger",
+          "checkedAt": "2026-12-02T05:51:43.197Z"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130000191&onlineProdSn=18677",
+          "kind": "manufacturer_store_renewal_mismatch",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000000192.do",
+          "kind": "manufacturer_retail_renewal_mismatch",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.iope.com/web/product/medium/202604/257174ef7c09d661b19e29d33e1698cf.png",
+          "kind": "existing_manufacturer_same_sku_front",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.iope.com/web/product/medium/202604/257174ef7c09d661b19e29d33e1698cf.png",
+        "identityMatch": "검수 원장의 구 코드 111131820 145mL 에센스와 현재 아모레몰·아리따움의 포맨 퍼펙트솔루션 에센스 토너 111133006을 대조했다. 기존 원장이 내용물 표시 일치를 기록했으나 상품명, 용기, 판매 코드가 달라 구매 링크를 보류.",
+        "reusedIdentitySource": "https://www.iope.com/product/detail.html?product_no=30",
+        "reusedIdentityCheckedAt": "2026-12-02T05:51:43.197Z",
+        "imageValidation": "기존 아이오페 대표 PNG HTTP 200 정상 디코딩, 560×672. 현재 공식 판매 상세의 리뉴얼 포장과 차이가 있어 기존 사진 보존."
+      },
+      "limitations": "국내 기존 111131820과 145mL 용기·실판매 일치를 확인한 상품만 연결. 리뉴얼 버전은 기존 조회 ID에 연결하지 않는다."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000221331",
+      "sourceKey": "oliveyoung:A000000221331",
+      "domesticSku": "P00000DF000B / A000000221331",
+      "name": "마몽드 플로라 글로우 로즈 워터 토너",
+      "volume": "300mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T16:46:04+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.mamonde.com/product/%ED%94%8C%EB%A1%9C%EB%9D%BC-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%A1%9C%EC%A6%88-%EC%9B%8C%ED%84%B0-%ED%86%A0%EB%84%88/83/?item_code=P00000DF000B",
+          "kind": "manufacturer_domestic_300ml_variant",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.mamonde.com/web/product/big/20260331/0859b8d27b8832cfc8363614c02113fe.jpg",
+          "kind": "manufacturer_300ml_variant_primary_photo",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000221331",
+          "kind": "domestic_retailer_300ml_single_product_detail",
+          "checkedAt": "2026-12-02T16:46:04+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.mamonde.com/web/product/big/20260331/0859b8d27b8832cfc8363614c02113fe.jpg",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000221331",
+        "purchaseType": "retailer",
+        "imageValidation": "마몽드 공식 구조화 데이터가 300mL P00000DF000B에 지정한 전면 대표 사진. HTTP 200, 680×956 JPEG 디코딩. 올리브영 단품 포장과 비교 확인.",
+        "identityMatch": "기존 발견 후보 oy-A000000221331과 올리브영 상품번호 A000000221331의 브랜드·제품명·300mL 단품이 일치. 공식 500mL P00000DF000C는 별도 옵션.",
+        "availability": "올리브영 300mL 상세 HTTP 200, 바로구매 및 soldOutFlag=false 확인. 쿠팡은 원문 접근 제한으로 재고 확인 불가."
+      },
+      "limitations": "운영 검색 lookup:mamonde:83은 용량 없는 공식 상품 그룹이다. 300mL SKU로 운영 등록 또는 매칭했을 때만 연결. 500mL에 재사용하지 않음."
     }
   ],
   "nextTargets": [
@@ -2104,20 +2302,37 @@
       "lookupId": "lookup:iope:22",
       "lastCheckedAt": "2026-12-02T15:37:54+09:00",
       "reason": "현재 아모레몰 상품명이 다르고 대표 포장도 차이. 기존 맨 컴파운드 50mL 국내 SKU 및 판매 재확인."
+    },
+    {
+      "lookupId": "lookup:iope:29",
+      "lastCheckedAt": "2026-12-02T16:46:04+09:00",
+      "reason": "공식 또는 국내 판매처에서 기존 코드 111131695의 단품 전면과 실판매 상태를 확인할 때 구매 연결. 쿠팡 검색 자료만으로 최신 재고를 확인할 수 없음."
+    },
+    {
+      "lookupId": "lookup:iope:30",
+      "lastCheckedAt": "2026-12-02T16:46:04+09:00",
+      "reason": "국내 기존 111131820과 145mL 용기·실판매 일치를 확인한 상품만 연결. 리뉴얼 버전은 기존 조회 ID에 연결하지 않는다."
+    },
+    {
+      "candidateId": "oy-A000000221331",
+      "sourceKey": "oliveyoung:A000000221331",
+      "lastCheckedAt": "2026-12-02T16:46:04+09:00",
+      "reason": "300mL SKU P00000DF000B가 운영에서 별도 확인되면 동일 용량·포장 확인 후 사진과 단품 구매 상세를 연결."
     }
   ],
   "catalogDeployment": {
-    "checkedAt": "2026-12-02T15:39:58+09:00",
-    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/372",
-    "mergedCommit": "cf66b383cd184380f3a85c06b6e28da905fafaf5",
+    "checkedAt": "2026-12-02T16:47:35+09:00",
+    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/377",
+    "mergedCommit": "7f51988b2a123de10a8bba601ba6a763aa87469d",
     "affectedLookupIds": [
-      "lookup:dalba:1000000069"
+      "lookup:zeroid:325",
+      "lookup:iope:62"
     ],
     "status": "pending_batch",
-    "reason": "Git 자동 배포는 일괄 운영 배포 절차에 따라 비활성화되어 있다. 병합 SHA의 운영 배포 레코드가 없고 운영 도메인은 이전 커밋을 제공한다.",
+    "reason": "PR 검사 성공 및 main 병합 확인. Git 자동 배포가 비활성화된 일괄 배포 절차를 사용 중이다. 병합 SHA의 운영 배포 레코드가 없으며 운영 도메인은 이전 커밋을 제공한다.",
     "productionUrl": "https://dearsince.vercel.app",
     "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
-    "nextCheck": "일괄 운영 배포에 이전 대기 #351, #354, #358, #361, #366과 이번 #372가 포함되고 검색 카드 구매 버튼이 동작하는지 확인."
+    "nextCheck": "다음 일괄 운영 배포가 이전 대기 PR #351, #354, #358, #361, #366, #372와 이번 #377을 포함하는지 확인하고 두 검색 카드에서 사진과 각 단품 구매 링크를 확인."
   },
   "catalogDeploymentHistory": [
     {
@@ -2195,6 +2410,19 @@
       "productionUrl": "https://dearsince.vercel.app",
       "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
       "nextCheck": "다음 main 일괄 운영 배포가 앞선 대기 #351, #354, #358, #361 및 이번 #366을 포함하는지와 두 검색 카드의 구매 버튼 확인."
+    },
+    {
+      "checkedAt": "2026-12-02T15:39:58+09:00",
+      "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/372",
+      "mergedCommit": "cf66b383cd184380f3a85c06b6e28da905fafaf5",
+      "affectedLookupIds": [
+        "lookup:dalba:1000000069"
+      ],
+      "status": "pending_batch",
+      "reason": "Git 자동 배포는 일괄 운영 배포 절차에 따라 비활성화되어 있다. 병합 SHA의 운영 배포 레코드가 없고 운영 도메인은 이전 커밋을 제공한다.",
+      "productionUrl": "https://dearsince.vercel.app",
+      "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
+      "nextCheck": "일괄 운영 배포에 이전 대기 #351, #354, #358, #361, #366과 이번 #372가 포함되고 검색 카드 구매 버튼이 동작하는지 확인."
     }
   ]
 }
