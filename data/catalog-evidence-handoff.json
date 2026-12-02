@@ -6650,6 +6650,444 @@
         "nextReview": "브랜드 등록 담당은 새 유형별 공개 경로의 브랜드 분리 및 현행 파서에서 발견 가능한 단품을 검증한다. 확인된 단품 상품번호 1120·4216·5667·1391과 고시를 연결해 전달한다."
       },
       "limitations": "제품의 노출·전성분·추천 변경은 해당 검수에서 처리한다. 현재 공개 목록 경로와 네 단품만 대조했으며 공식 판매 단품과 검색 전수 일치는 미확인."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "6550",
+      "name": "[아울렛] 블레미쉬 케어 업 세럼(잡티로즈세럼) 35mL",
+      "volume": "35mL",
+      "formulaVersion": "공식몰 명시 리뉴얼 이전",
+      "checkedAt": "2026-12-02T12:31:54Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6550",
+          "kind": "official_domestic_product_and_rendered_legal_disclosure"
+        },
+        {
+          "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/6550_20261001114639.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=30",
+          "kind": "official_domestic_category"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18837701/",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=5378",
+          "kind": "related_distinct_domestic_formula"
+        }
+      ],
+      "findings": {
+        "brand": "아이소이",
+        "market": "KR",
+        "moistureFit": {
+          "target": "당김·유분별 수분감 적합 단계 미확인.",
+          "objective": "글리세린·베타인 표시를 확인했다. 동일 아울렛 처방의 완제품 보습 시험 미확인.",
+          "perceived": "개인별 체감 수분감·마무리 근거 미확인."
+        },
+        "actives": {
+          "observed": [
+            "알부틴(미백 기능성)",
+            "글리세린·베타인(보습 보조)",
+            "에탄올(전성분 표시)"
+          ],
+          "concentration": "알부틴·에탄올의 공식 개별 농도 미확인.",
+          "application": "얼굴에 바르고 유지하는 세럼.",
+          "trialEvidence": "알부틴 국소 젤 인체시험(PMID 18837701)은 별개 제형의 원료 참고 근거이며 이 세럼의 농도는 미확인이다. 이 세럼의 현행 처방 효과로 환산하지 않는다."
+        },
+        "category": "serum",
+        "issuer": "(주)자연인",
+        "manufacturer": "다비드화장품",
+        "manufacturingCountry": "대한민국",
+        "identityMatch": "공식몰 상품번호·구조화 데이터 SKU 6550와 같은 상세 상품정보의 35mL 전성분, 국내 제조업자와 책임판매업자를 대조했다.",
+        "saleStatus": "공식 국내 단품 상세 HTTP 200, KRW 및 InStock 표시 확인.",
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6550",
+            "kind": "official_domestic_store_rendered_text",
+            "section": "상세정보 > 상품정보 > 전성분"
+          },
+          "representativeImage": {
+            "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/6550_20261001114639.png",
+            "kind": "official_product_og_image"
+          },
+          "purchaseDetail": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6550",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "searchCatalog": "최신 main 검색 확장본과 접근한 운영 배포 카탈로그에서 이 SKU의 lookup ID를 찾지 못했다. 최신 완료 공식 수집 보고서는 아이소이 수집 0개.",
+        "reviewSamples": {
+          "accepted": 0,
+          "reason": "동일한 국내 SKU와 처방 버전으로 분리된 허용 비식별 표본을 확보하지 못했다."
+        },
+        "versionSignal": "상세가 리뉴얼 이전 잡티세럼이라고 직접 안내하고 사용기한은 2027-04-11이다. 6550의 표시에는 에탄올이 있고 5378의 표시에는 없다. 5378의 나이아신아마이드·소듐디엔에이는 6550 표시에서 확인되지 않는다.",
+        "nextReview": "구·현행 기록의 원본 ID와 사용 이력을 보존한 상태에서 서로 다른 처방으로 연결해 검수한다. 구버전의 추천 근거 부족은 최종 검수에서 보류 검토한다."
+      },
+      "limitations": "공식 아울렛에서 판매 중이며 동일 버전 단종 명시를 확인하지 않았다. 이 고시는 다른 용량이나 SKU에 적용하지 않는다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "5378",
+      "name": "브라이트닝 세럼(로즈PDRN 잡티세럼) 35mL",
+      "volume": "35mL",
+      "formulaVersion": "공식몰 현행 로즈PDRN 표시",
+      "checkedAt": "2026-12-02T12:31:54Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=5378",
+          "kind": "official_domestic_product_and_rendered_legal_disclosure"
+        },
+        {
+          "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/5378_20261116000200.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=30",
+          "kind": "official_domestic_category"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18837701/",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6550",
+          "kind": "related_distinct_domestic_formula"
+        }
+      ],
+      "findings": {
+        "brand": "아이소이",
+        "market": "KR",
+        "moistureFit": {
+          "target": "공식 설명은 건조함과 잡티 관리를 제시한다. 유분·당김 기준 단계 미확인.",
+          "objective": "글리세린·히알루론산 등의 공식 표시를 확인했다. 현행 SKU 완제품 보습 시험과 비교 기준 미확인.",
+          "perceived": "동일 처방 사용감 표본 미확인."
+        },
+        "actives": {
+          "observed": [
+            "알부틴(미백 기능성)",
+            "나이아신아마이드·소듐디엔에이(현행 처방 식별 성분)",
+            "글리세린·히알루론산류(보습 보조)"
+          ],
+          "concentration": "알부틴, 나이아신아마이드 및 핵심 보습 성분 농도 미확인.",
+          "application": "얼굴 잡티 관리용 도포 후 유지하는 세럼.",
+          "trialEvidence": "알부틴 국소 젤 인체시험(PMID 18837701)은 별개 제형의 원료 참고 근거이며 이 세럼의 농도는 미확인이다. 이 세럼의 현행 처방 효과로 환산하지 않는다. 나이아신아마이드 인체연구(PMID 12100180)의 배합·농도를 이 SKU에 적용할 근거는 미확인."
+        },
+        "category": "serum",
+        "issuer": "(주)자연인",
+        "manufacturer": "다비드화장품",
+        "manufacturingCountry": "대한민국",
+        "identityMatch": "공식몰 상품번호·구조화 데이터 SKU 5378와 같은 상세 상품정보의 35mL 전성분, 국내 제조업자와 책임판매업자를 대조했다.",
+        "saleStatus": "공식 국내 단품 상세 HTTP 200, KRW 및 InStock 표시 확인.",
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=5378",
+            "kind": "official_domestic_store_rendered_text",
+            "section": "상세정보 > 상품정보 > 전성분"
+          },
+          "representativeImage": {
+            "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/5378_20261116000200.png",
+            "kind": "official_product_og_image"
+          },
+          "purchaseDetail": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=5378",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "searchCatalog": "최신 main 검색 확장본과 접근한 운영 배포 카탈로그에서 이 SKU의 lookup ID를 찾지 못했다. 최신 완료 공식 수집 보고서는 아이소이 수집 0개.",
+        "reviewSamples": {
+          "accepted": 0,
+          "reason": "동일한 국내 SKU와 처방 버전으로 분리된 허용 비식별 표본을 확보하지 못했다."
+        },
+        "versionSignal": "리뉴얼 이전으로 명시된 6550과 같은 35mL이지만 공식 전성분이 다르다. 5378 전성분에는 나이아신아마이드와 소듐디엔에이가 표시된다. 6550의 에탄올은 5378 목록에서 확인되지 않는다.",
+        "nextReview": "신버전 처방을 별도로 검수하고 알부틴 사용 주의, 로즈 오일 유래 향 성분, 자극·병용 적합도를 검토한다."
+      },
+      "limitations": "현행 공식 판매 고시 기준이다. 개별 로트와 바코드, 농도 및 실제 수분감은 검수 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "3309",
+      "name": "모이스춰 닥터 크림(장수진 수분크림) 튜브형 70mL",
+      "volume": "70mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T12:31:54Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=3309",
+          "kind": "official_domestic_product_and_rendered_legal_disclosure"
+        },
+        {
+          "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/3309_20261116000020.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=31",
+          "kind": "official_domestic_category"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_trial"
+        }
+      ],
+      "findings": {
+        "brand": "아이소이",
+        "market": "KR",
+        "moistureFit": {
+          "target": "공식몰은 속당김이 있는 건성 및 수분 부족 지성 피부를 대상으로 안내한다. 당김·유분별 단계 검수 대기.",
+          "objective": "공식몰 목록에 속보습 지속 문구가 있으나 완제품 시험의 측정 조건·효과 크기 검수 대기.",
+          "perceived": "동일 튜브형 처방의 체감 수분감·마무리 미확인."
+        },
+        "actives": {
+          "observed": [
+            "글리세린·히알루론산류(보습 보조)",
+            "판테놀·세라마이드엔피(장벽 관리 검토 성분)"
+          ],
+          "concentration": "개별 공식 농도 미확인.",
+          "application": "얼굴에 도포 후 유지하는 보습 크림.",
+          "trialEvidence": "히알루론산 0.1% 얼굴용 크림 인체 비교 연구(PMID 22052267)는 해당 시험 제형의 근거다. 이 SKU의 농도·제형 일치와 완제품 효과는 미확인. 20% 글리세린 크림 인체시험(PMID 18498456)도 별도 제형의 자료다."
+        },
+        "category": "cream",
+        "issuer": "(주)자연인",
+        "manufacturer": "다비드화장품",
+        "manufacturingCountry": "대한민국",
+        "identityMatch": "공식몰 상품번호·구조화 데이터 SKU 3309와 같은 상세 상품정보의 70mL 전성분, 국내 제조업자와 책임판매업자를 대조했다.",
+        "saleStatus": "공식 국내 단품 상세 HTTP 200, KRW 및 InStock 표시 확인.",
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=3309",
+            "kind": "official_domestic_store_rendered_text",
+            "section": "상세정보 > 상품정보 > 전성분"
+          },
+          "representativeImage": {
+            "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/3309_20261116000020.png",
+            "kind": "official_product_og_image"
+          },
+          "purchaseDetail": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=3309",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "searchCatalog": "최신 main 검색 확장본과 접근한 운영 배포 카탈로그에서 이 SKU의 lookup ID를 찾지 못했다. 최신 완료 공식 수집 보고서는 아이소이 수집 0개.",
+        "reviewSamples": {
+          "accepted": 0,
+          "reason": "동일한 국내 SKU와 처방 버전으로 분리된 허용 비식별 표본을 확보하지 못했다."
+        },
+        "versionSignal": "70mL 튜브 단품의 공식 표시를 확인했다. 수분토너 130mL 또는 용기형·다른 용량의 처방 증거와 분리했다.",
+        "nextReview": "현행 튜브 고시와 제조 배치, 자몽껍질오일·리모넨 등 자극·병용 필터, 완제품 속보습 시험 연결을 검수한다."
+      },
+      "limitations": "튜브 단품의 공식 전성분은 확인했다. 농도·시험 조건·피부별 수분감 등급은 검수 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "6061",
+      "name": "모이스춰 닥터 선크림(각질 잡는 수분 선크림) 50mL",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T12:31:54Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6061",
+          "kind": "official_domestic_product_and_rendered_legal_disclosure"
+        },
+        {
+          "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/6061_20261116000452.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=187",
+          "kind": "official_domestic_category"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "kind": "ingredient_human_trial"
+        }
+      ],
+      "findings": {
+        "brand": "아이소이",
+        "market": "KR",
+        "moistureFit": {
+          "target": "공식몰은 메이크업 전 얼굴 각질 들뜸과 수분 보완을 안내한다. 당김·유분별 단계 미확인.",
+          "objective": "히알루론산류 및 세라마이드엔피의 전성분 표시 확인. 같은 완제품 보습 비교 근거 미확인.",
+          "perceived": "공식 설명의 사용감과 별도로 동일 처방 체감 수분감·마무리 표본 미확인."
+        },
+        "actives": {
+          "observed": [
+            "징크옥사이드·티타늄디옥사이드(자외선 차단)",
+            "히알루론산류·세라마이드엔피(보습 보조)"
+          ],
+          "concentration": "주요성분에 티트리잎수 1,300ppm 표시. 무기자차 성분과 개별 히알루론산 농도 미확인.",
+          "application": "얼굴에 도포해 유지하는 자외선 차단제.",
+          "trialEvidence": "히알루론산 0.1% 얼굴용 크림 인체 비교 연구(PMID 22052267)는 해당 시험 제형의 근거다. 이 SKU의 농도·제형 일치와 완제품 효과는 미확인."
+        },
+        "category": "sunscreen",
+        "issuer": "(주)자연인",
+        "manufacturer": "코스맥스(주)",
+        "manufacturingCountry": "대한민국",
+        "identityMatch": "공식몰 상품번호·구조화 데이터 SKU 6061와 같은 상세 상품정보의 50mL 전성분, 국내 제조업자와 책임판매업자를 대조했다.",
+        "saleStatus": "공식 국내 단품 상세 HTTP 200, KRW 및 InStock 표시 확인.",
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6061",
+            "kind": "official_domestic_store_rendered_text",
+            "section": "상세정보 > 상품정보 > 전성분"
+          },
+          "representativeImage": {
+            "url": "https://cfront.isoi.co.kr/img_isoi/product/thumb/6061_20261116000452.png",
+            "kind": "official_product_og_image"
+          },
+          "purchaseDetail": {
+            "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6061",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "searchCatalog": "최신 main 검색 확장본과 접근한 운영 배포 카탈로그에서 이 SKU의 lookup ID를 찾지 못했다. 최신 완료 공식 수집 보고서는 아이소이 수집 0개.",
+        "reviewSamples": {
+          "accepted": 0,
+          "reason": "동일한 국내 SKU와 처방 버전으로 분리된 허용 비식별 표본을 확보하지 못했다."
+        },
+        "spf": "SPF50+ PA+++, 공식 상세의 구조화 제품명과 자외선차단 기능성 고시를 대조했다.",
+        "versionSignal": "50mL 국내 단품 고시 확인. 다른 선크림, 다른 용량·버전과의 일치 근거 미확인.",
+        "nextReview": "공식 SPF·PA, 정유 성분(라벤더·베르가모트·티트리 등)과 자극·병용 필터, 버전별 보습 적합도 재검수."
+      },
+      "limitations": "공식 상세와 고시의 제품 연결을 확인했다. 실제 수분감과 크림·선크림 비교는 별도 검수."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "아이소이 공식 쇼핑 목록·유형별 필터와 사이트맵",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T12:31:54Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.isoi.co.kr/",
+          "kind": "official_domestic_menu"
+        },
+        {
+          "url": "https://www.isoi.co.kr/robots.txt",
+          "kind": "official_public_access_policy"
+        },
+        {
+          "url": "https://www.isoi.co.kr/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=118",
+          "kind": "main_configured_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=211",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=210",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=28",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=30",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=31",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=187",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46870693008",
+          "kind": "official_brand_discovery_artifact"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/b047bd8466bb98124593e95aea00dfd42b816732/scripts/sync-official-routine-catalog.mjs",
+          "kind": "main_collector_reference"
+        }
+      ],
+      "findings": {
+        "brand": "아이소이",
+        "market": "KR",
+        "officialPath": "https://www.isoi.co.kr/product/goods_list?ct=118",
+        "discoveredPaths": {
+          "all": "https://www.isoi.co.kr/product/goods_list",
+          "cleanser": "https://www.isoi.co.kr/product/goods_list?ct=211",
+          "makeupCleanser": "https://www.isoi.co.kr/product/goods_list?ct=210",
+          "toner": "https://www.isoi.co.kr/product/goods_list?ct=28",
+          "serum": "https://www.isoi.co.kr/product/goods_list?ct=30",
+          "cream": "https://www.isoi.co.kr/product/goods_list?ct=31",
+          "sunscreen": "https://www.isoi.co.kr/product/goods_list?ct=187"
+        },
+        "access": "기존 118과 공식 공개 목록 응답은 200이다. 초기 HTML에는 목록의 상품 상세 링크가 없으며 브라우저에서 유형 필터와 상품 카드가 표시된다. robots는 /api/를 제한한다. 비공개 API 호출 없이 공개 메뉴·스크롤·사이트맵만 확인했다.",
+        "pagination": "공개 전체상품 화면에서 스크롤에 따라 상세 링크가 60→120→180→219개로 늘었다. 공개 2쪽 이후 URL 링크는 확인되지 않았다. 사이트맵은 240개 URL의 단일 urlset(상품 상세 219개)이며 하위 사이트맵은 없다.",
+        "coverage": {
+          "runId": 46870693008,
+          "checkedPages": 1,
+          "usefulPages": 0,
+          "fetchedListings": 0,
+          "unavailablePaths": [],
+          "blockedPaths": [],
+          "unsupportedPaths": [],
+          "deferredPaths": [],
+          "emptyPages": [
+            "/product/goods_list?ct=118"
+          ],
+          "listedPathsExhausted": false,
+          "domAllProductLinks": 219,
+          "publicCategoryCount": {
+            "cleanser": 14,
+            "makeupCleanser": 4,
+            "toner": 23,
+            "serum": 37,
+            "cream": 34,
+            "sunscreen": 7
+          },
+          "wholeCatalogProductMatched": false
+        },
+        "brandScope": "공식몰 전체 화면에 티퍼런스·소이로움과 색조·헤어·바디, 세트가 섞인다. 썬크림 필터에도 쿠션 카드가 보이므로 성인 얼굴용 단품 확인과 분류가 필요하다.",
+        "collector": "현행 아이소이 수집기는 초기 HTML 공개 목록에서 /product/goods_detail?goods_no= 링크를 읽는다. 렌더링 후 카드와 동일 호스트 공개 사이트맵의 상품 상세는 확인했으며 실제 수집 연결 개선은 등록 담당에게 인계한다.",
+        "nextReview": "초기 HTML을 읽는 현재 등록 경로의 공백과 공개 사이트맵 및 공식 필터 발견 사실을 담당 작업으로 전달."
+      },
+      "limitations": "공식 공개 목록 링크가 모두 표시되는 것을 확인했다. 그중 성인 얼굴 단품 및 처방과 운영 검색의 전수 일치는 미확인."
     }
   ]
 }
