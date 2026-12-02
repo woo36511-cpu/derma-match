@@ -87,12 +87,13 @@ test("the search shows the current products and lets users remove and add them a
   fireEvent.change(search, { target: { value: "굿모닝 젤 클렌저" } });
   click(`${product} 추가`);
   const list = within(screen.getByRole("region", { name: /사용 중인 화장품/ }));
-  expect(list.getByText(product)).toBeVisible();
+  expect(list.getByText(`${product} · 150ml`)).toBeVisible();
   expect(screen.getByRole("button", { name: `${product} 사용 중` })).toBeDisabled();
-  fireEvent.click(list.getByRole("button", { name: `${product} 제거` }));
-  expect(list.queryByText(product)).not.toBeInTheDocument();
+  fireEvent.click(list.getByRole("button", { name: `${product} 150ml 제거` }));
+  expect(list.queryByText(`${product} · 150ml`)).not.toBeInTheDocument();
   expect(search).toHaveValue("굿모닝 젤 클렌저");
-  expect(screen.getByRole("button", { name: `${product} 추가` })).toBeEnabled();
+  click(`${product} 추가`);
+  expect(list.getByText(`${product} · 150ml`)).toBeVisible();
 });
 
 test("review saves actual reactions, accepts an unlisted product, and never suggests a change for a comfortable product", () => {
