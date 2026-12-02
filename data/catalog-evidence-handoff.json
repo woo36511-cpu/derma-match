@@ -5355,6 +5355,335 @@
         "nextAction": "현행 1299 40mL 전성분 및 재출시 분기일을 먼저 확인하고 사용 허용된 동일 처방 후기 출처에 연결."
       },
       "limitations": "외부 사용 허용이 확인된 공개 후기 또는 승인 API에서 동일 국내 용량·처방의 표본을 확보하지 못했다. 기간과 세부 제외 수, 가벼움·체감 보습 긍정/부정은 미산출이며 적합도 점수 후보는 아니다."
+    },
+    {
+      "lookupId": "lookup:iope:22",
+      "domesticSku": "111132105",
+      "name": "아이오페 맨 컴파운드 선 스크린",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T05:42:11.223Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001130&onlineProdSn=52299",
+          "kind": "manufacturer_public_product_review_listing_metadata"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "kind": "reused_trial_identity_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "latest_official_catalog_queue_and_formula_review"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "platform_terms_scope"
+        },
+        {
+          "url": "https://www.apgroup.com/int/ko/misc/legal-information/legal-information.html",
+          "kind": "manufacturer_rights_notice"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+          "kind": "amoremall_review_service_purpose"
+        }
+      ],
+      "findings": {
+        "identity": "브랜드 SKU 111132105와 제조사 아모레몰 52299의 50mL 단품·SPF50+ PA++++를 확인. 현재 출고 처방 및 개별 후기 대응 미확인. 2024년 과거 전성분을 후기에 연결하지 않는다.",
+        "identityEvidenceCheckedAt": "2026-12-02T05:34:10.076Z",
+        "platforms": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001130&onlineProdSn=52299",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공개 목록의 제품 메타데이터 확인. 외부 이용 허용 또는 승인 API 확인 불가. 후기 본문 미열람."
+          }
+        ],
+        "reviewScoringMatch": "최신 main 6550cce의 catalogRecommendationApprovals.json과 기존 추천 제품 파일에서 네 제품의 동일 SKU 승인·검수 일시가 확인되지 않았다. recommendationScoring.js는 추천 적격, 정확한 reviewExperience.formulaReviewedAt 및 용량, 채택 기간·표본과 속성별 20건을 요구한다.",
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "이용 허용과 현재 국내 동일 처방의 리뷰 집합을 확인할 수 없어 조회는 상품 메타데이터와 공개 정책 범위로 제한했다. 후기 본문 확인·채택 각 0건. 중복·제공·광고·버전 불명 제외 수와 의견 빈도는 산출할 수 없다."
+    },
+    {
+      "lookupId": "lookup:iope:29",
+      "domesticSku": "111131695",
+      "name": "아이오페 맨 퍼펙트 올인원 클렌저",
+      "volume": "125g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T05:42:11.223Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A0%80/29/",
+          "kind": "official_domestic_product_and_ingredients"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130000343&onlineProdSn=21020",
+          "kind": "manufacturer_public_product_review_listing_metadata"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "kind": "reused_trial_identity_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "latest_official_catalog_queue_and_formula_review"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "platform_terms_scope"
+        },
+        {
+          "url": "https://www.apgroup.com/int/ko/misc/legal-information/legal-information.html",
+          "kind": "manufacturer_rights_notice"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+          "kind": "amoremall_review_service_purpose"
+        }
+      ],
+      "findings": {
+        "identity": "브랜드 SKU 111131695, 아모레몰 21020, 아리따움 125g 국내 고시의 제품명과 용량 일치. 입수한 전성분 두 채널 표시 동일. 세정 후 당김·보습을 개별 후기의 출고 배치와 연결할 수 없다.",
+        "identityEvidenceCheckedAt": "2026-12-02T05:34:10.076Z",
+        "platforms": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130000343&onlineProdSn=21020",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공개 목록의 제품 메타데이터 확인. 외부 이용 허용 또는 승인 API 확인 불가. 후기 본문 미열람."
+          }
+        ],
+        "reviewScoringMatch": "최신 main 6550cce의 catalogRecommendationApprovals.json과 기존 추천 제품 파일에서 네 제품의 동일 SKU 승인·검수 일시가 확인되지 않았다. recommendationScoring.js는 추천 적격, 정확한 reviewExperience.formulaReviewedAt 및 용량, 채택 기간·표본과 속성별 20건을 요구한다.",
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "이용 허용과 현재 국내 동일 처방의 리뷰 집합을 확인할 수 없어 조회는 상품 메타데이터와 공개 정책 범위로 제한했다. 후기 본문 확인·채택 각 0건. 중복·제공·광고·버전 불명 제외 수와 의견 빈도는 산출할 수 없다."
+    },
+    {
+      "lookupId": "lookup:iope:30",
+      "domesticSku": "111131820",
+      "name": "아이오페 맨 바이오 컨디셔닝 에센스",
+      "volume": "145ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T05:42:11.223Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/detail.html?product_no=30",
+          "kind": "official_domestic_product_ingredients_and_test_claim"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130000191&onlineProdSn=18677",
+          "kind": "manufacturer_public_product_review_listing_metadata"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "kind": "reused_trial_identity_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "latest_official_catalog_queue_and_formula_review"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "platform_terms_scope"
+        },
+        {
+          "url": "https://www.apgroup.com/int/ko/misc/legal-information/legal-information.html",
+          "kind": "manufacturer_rights_notice"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+          "kind": "amoremall_review_service_purpose"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000000192.do",
+          "kind": "renewed_product_review_listing_scope"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?bnclick=jbp-j01_jbst01_JbpBestItems&iid=QbJz2Hnnx6ZoD&mseq=421964&prdid=55893282&rank=8",
+          "kind": "retail_packaging_transition_notice"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "platform_terms"
+        }
+      ],
+      "findings": {
+        "identity": "공식 구 SKU 111131820·145mL와 새 이름 포맨 퍼펙트솔루션 에센스 토너 111133006·145mL의 표시 21개 배열 일치. GS SHOP 패키지 리뉴얼 안내 확인. 리뷰 작성·구매 날짜와 신구 SKU별 표본이 확인되지 않아 합산하지 않는다.",
+        "identityEvidenceCheckedAt": "2026-12-02T05:34:10.076Z",
+        "platforms": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130000191&onlineProdSn=18677",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공개 목록의 제품 메타데이터 확인. 외부 이용 허용 또는 승인 API 확인 불가. 후기 본문 미열람."
+          },
+          {
+            "platform": "아리따움",
+            "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000000192.do",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "새 명칭의 제품 메타데이터만 확인. 외부 이용 허용과 신구 SKU 기간별 후기 구분 미확인."
+          },
+          {
+            "platform": "GS SHOP",
+            "url": "https://m.gsshop.com/prd/prd.gs?bnclick=jbp-j01_jbst01_JbpBestItems&iid=QbJz2Hnnx6ZoD&mseq=421964&prdid=55893282&rank=8",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "포장 변경 공지만 확인. 승인 후기 채널과 구·신 포장 기간별 리뷰 식별 미확인."
+          }
+        ],
+        "reviewScoringMatch": "최신 main 6550cce의 catalogRecommendationApprovals.json과 기존 추천 제품 파일에서 네 제품의 동일 SKU 승인·검수 일시가 확인되지 않았다. recommendationScoring.js는 추천 적격, 정확한 reviewExperience.formulaReviewedAt 및 용량, 채택 기간·표본과 속성별 20건을 요구한다.",
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "이용 허용과 현재 국내 동일 처방의 리뷰 집합을 확인할 수 없어 조회는 상품 메타데이터와 공개 정책 범위로 제한했다. 후기 본문 확인·채택 각 0건. 중복·제공·광고·버전 불명 제외 수와 의견 빈도는 산출할 수 없다."
+    },
+    {
+      "lookupId": "lookup:iope:62",
+      "domesticSku": "111132094",
+      "name": "아이오페 XMD스템3 클리니컬 리커버리 에멀전",
+      "volume": "130ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T05:42:11.223Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/xmd%EC%8A%A4%ED%85%9C3-%ED%81%B4%EB%A6%AC%EB%8B%88%EC%BB%AC-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EB%A9%80%EC%A0%84/62/",
+          "kind": "official_product_formula_and_subjective_trial_summary"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001691&onlineProdSn=65865",
+          "kind": "manufacturer_public_product_review_listing_metadata"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "kind": "reused_trial_identity_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "latest_official_catalog_queue_and_formula_review"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "platform_terms_scope"
+        },
+        {
+          "url": "https://www.apgroup.com/int/ko/misc/legal-information/legal-information.html",
+          "kind": "manufacturer_rights_notice"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+          "kind": "amoremall_review_service_purpose"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229488",
+          "kind": "retail_review_listing_metadata_only"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "platform_review_terms"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000842614085",
+          "kind": "conflicting_domestic_disclosure"
+        }
+      ],
+      "findings": {
+        "identity": "브랜드 코드 111132094·130mL와 공식 링크로 연결되는 아모레몰 65865를 확인. 올리브영 A000000229488과 이름·용량은 같으나 바코드/배치 미확인. SSG의 일부 표시 성분이 다르며 브랜드의 4주 체감 설문은 개별 공개 후기로 집계하지 않는다.",
+        "identityEvidenceCheckedAt": "2026-12-02T05:34:10.076Z",
+        "platforms": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001691&onlineProdSn=65865",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공개 목록의 제품 메타데이터 확인. 외부 이용 허용 또는 승인 API 확인 불가. 후기 본문 미열람."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229488",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공개 상품번호를 사진 인계에서 확인. 이용약관 제29조와 허용 범위를 대조했으나 승인된 외부 후기 이용 및 배치 확인 불가."
+          }
+        ],
+        "reviewScoringMatch": "최신 main 6550cce의 catalogRecommendationApprovals.json과 기존 추천 제품 파일에서 네 제품의 동일 SKU 승인·검수 일시가 확인되지 않았다. recommendationScoring.js는 추천 적격, 정확한 reviewExperience.formulaReviewedAt 및 용량, 채택 기간·표본과 속성별 20건을 요구한다.",
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "이용 허용과 현재 국내 동일 처방의 리뷰 집합을 확인할 수 없어 조회는 상품 메타데이터와 공개 정책 범위로 제한했다. 후기 본문 확인·채택 각 0건. 중복·제공·광고·버전 불명 제외 수와 의견 빈도는 산출할 수 없다."
     }
   ]
 }
