@@ -712,6 +712,139 @@
   ],
   "records": [
     {
+      "id": "lookup:yonka:13",
+      "name": "용카 젤 네또양",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "13 / LF몰 DUUHXX00003 / 컬리 1000431666",
+        "volume": "200ml",
+        "formulaSha256": "81f251dc62ad7d83e1132c22599cf7edc07820c51faf51c5e359811e5f04644b",
+        "label": "프랑스 제조, ㈜더말프로 책임판매의 국내 200mL 얼굴용 세안 젤 단품. 공개 표시 전성분 25개가 공식몰과 국내 고시 두 곳에서 순서까지 일치.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://yonka.co.kr/product/%EC%A0%A4-%EB%84%A4%EB%98%90%EC%96%91-200ml/13/",
+          "checkedAt": "2026-12-02",
+          "status": "kr_official_200ml_sku_and_selected_ingredients_same_order"
+        },
+        {
+          "url": "https://yonka.co.kr/product/%EC%A0%A4-%EB%84%A4%EB%98%90%EC%96%91-200ml/13/category/75/display/1/",
+          "checkedAt": "2026-12-02",
+          "status": "expanded_discovery_official_200ml_listing"
+        },
+        {
+          "url": "https://www.lfmall.co.kr/app/product/DUUHXX00003",
+          "checkedAt": "2026-12-02",
+          "status": "kr_dermalpro_authorized_200ml_full_25_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000431666",
+          "checkedAt": "2026-12-02",
+          "status": "kr_dermalpro_200ml_full_25_ingredient_disclosure_same_order"
+        },
+        {
+          "url": "https://yonka.co.kr/product/detail.html?cate_no=95&display_group=1&product_no=115",
+          "checkedAt": "2026-12-02",
+          "status": "older_separate_duo_disclosure_different_formula_excluded"
+        }
+      ],
+      "reason": "candidateId official-yonka-13, sourceKey brand_official:yonka.co.kr:13. 공식몰 국내 SKU 13의 이름·200mL와 국내 공식 판매처 LF몰의 책임판매업자 더말프로·프랑스 제조·물로 헹구는 얼굴용 젤 제형을 대조했다. 공식몰 주요성분 표의 배열은 LF몰의 전체 전성분 25개와 컬리의 전체 표시 배열에 일치한다. LF몰 고시의 기능성화장품 심사 표시는 해당 없음이다. 해시는 국내 200mL 단품 표시용이며, 표시 성분이 다른 SKU 115 클렌저 듀오와 별도 75mL 단품에는 승계하지 않는다. 제조 배치별 후면 라벨은 확인하지 않았다."
+    },
+    {
+      "id": "oy-A000000190395",
+      "name": "넘버즈인 1번 진정 맑게담은 청초토너 리필기획",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "A000000190395 / 비교 단품 24",
+        "volume": "300ml",
+        "formulaSha256": null,
+        "label": "올리브영 300mL 본품+300mL 리필 기획. 국내 공식 24 단품의 현행 19개 표시 배열은 확인했으나 기획 각 구성품의 출고 처방은 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000190395",
+          "checkedAt": "2026-12-02",
+          "status": "kr_300ml_with_300ml_refill_pack_identity_only"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
+          "checkedAt": "2026-12-02",
+          "status": "existing_verified_formula_for_kr_300ml_single_only"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1133558495",
+          "checkedAt": "2026-12-02",
+          "status": "kr_300ml_single_disclosure_matches_official_formula"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodscode=4375098399",
+          "checkedAt": "2026-12-02",
+          "status": "retail_300ml_disclosure_without_water_higher_extract_percentages_version_unconfirmed"
+        },
+        {
+          "url": "https://themaric.kr/p/A000000190395/",
+          "checkedAt": "2026-12-02",
+          "status": "unverified_package_gtin_lead_8809652582207"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=8809652582207",
+          "checkedAt": "2026-12-02",
+          "status": "gs1_public_product_company_volume_unavailable"
+        }
+      ],
+      "reason": "candidateId oy-A000000190395, sourceKey oliveyoung:A000000190395. 기존 lookup:numbuzin:24의 국내 300mL 단품 전성분 19개를 공식몰과 GS SHOP 단품 고시에 대조해 재사용했다. 올리브영의 리필 기획은 이름·용량·구성이 확인되지만 두 구성품의 후면 라벨을 확인하지 못했다. 비교 G마켓 고시에는 정제수가 빠지고 식물 추출물 표시 함량도 다르다. GS1의 공개 조회로 8809652582207의 상품·업체·용량을 확인하지 못했다. 단품 지문은 기획의 리필이나 본품 출고 배치에 승계하지 않는다. 두 구성품의 국내 라벨과 책임판매업자 자료가 다음 확인 대상이다."
+    },
+    {
+      "id": "oy-A000000256752",
+      "name": "이즈앤트리 초저분자 히아루론산 토너 리필기획",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "A000000256752 / 비교 단품 56",
+        "volume": "300ml",
+        "formulaSha256": null,
+        "label": "올리브영 300mL 본품+200mL 리필 기획. 공식 SKU 56은 국내 300mL 단품이며 기획 구성품의 전체 표시 처방 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000256752",
+          "checkedAt": "2026-12-02",
+          "status": "kr_300ml_with_200ml_refill_pack_identity_only"
+        },
+        {
+          "url": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/",
+          "checkedAt": "2026-12-02",
+          "status": "kr_official_300ml_single_no_readable_full_disclosure"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodscode=4178282272",
+          "checkedAt": "2026-12-02",
+          "status": "retail_300ml_disclosure_kolmar_manufacturer_unlinked"
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=E300550681",
+          "checkedAt": "2026-12-02",
+          "status": "retail_300ml_disclosure_icure_manufacturer_unlinked"
+        },
+        {
+          "url": "https://themaric.kr/p/A000000256752/",
+          "checkedAt": "2026-12-02",
+          "status": "unverified_package_gtin_lead_8809800942778"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=8809800942778",
+          "checkedAt": "2026-12-02",
+          "status": "gs1_public_product_company_volume_unavailable"
+        }
+      ],
+      "reason": "candidateId oy-A000000256752, sourceKey oliveyoung:A000000256752. 기존 lookup:isntree:56과 공식 SKU 56의 300mL 토너 명칭은 맞고 200mL 리필은 기획의 별도 구성이다. G마켓 300mL 고시와 옥션 300mL 페이지의 제조업자 이름이 각각 한국콜마와 아이큐어로 달랐다. GS1 공개 조회 결과도 확보하지 못했다. 기획의 300mL 본품과 200mL 리필 각각의 국내 라벨 또는 제조·책임판매업자 확인이 필요하다. 등록·성분 순서 차이만으로 처방 변경을 확정하지 않는다."
+    },
+    {
       "id": "oy-A000000258792",
       "name": "토니모리 세라마이드 모찌 토너",
       "checkedAt": "2026-12-02",
@@ -6177,9 +6310,14 @@
           "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
           "checkedAt": "2026-12-01T15:36:59Z",
           "status": "brand_supplied_public_trial_summary_and_current_kr_label"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4420796294",
+          "checkedAt": "2026-12-02",
+          "status": "legacy_150ml_retail_disclosure_20pct_current_lot_unconfirmed"
         }
       ],
-      "reason": "판매 상태 인계의 GS SHOP 한국콜마·엘오케이 150mL 고시를 재사용하고 컬리 단품 33개 배열과 대조했다. 기존 4421의 공식 공개 색인 및 공식 묶음 9450에서는 달팽이점액여과물이 2번째이며, 현행 두 판매처에서는 11번째에 11,000ppm을 표시한다. 직접 공식몰 조회·GS1·식약처 결과로 단품과 배치를 연결하지 못했다. 배열 차이만으로 처방 변경을 판정하지 않으며 기존 4421의 현행 처방은 미확인이다. 인체시험 인계 검토. 현행 국내 150mL에 2020년 시험 배치가 연결되지 않는다. 옴므 150mL SKU 9605는 이름·표시가 다른 별도 제품으로 제외했다.",
+      "reason": "판매 상태 인계의 GS SHOP 한국콜마·엘오케이 150mL 고시를 재사용하고 컬리 단품 33개 배열과 대조했다. 기존 4421의 공식 공개 색인 및 공식 묶음 9450에서는 달팽이점액여과물이 2번째이며, 현행 두 판매처에서는 11번째에 11,000ppm을 표시한다. 직접 공식몰 조회·GS1·식약처 결과로 단품과 배치를 연결하지 못했다. 배열 차이만으로 처방 변경을 판정하지 않으며 기존 4421의 현행 처방은 미확인이다. 인체시험 인계 검토. 현행 국내 150mL에 2020년 시험 배치가 연결되지 않는다. 옴므 150mL SKU 9605는 이름·표시가 다른 별도 제품으로 제외했다. G마켓 상품번호 4420796294의 한국콜마·고운세상코스메틱 150mL 고시에도 달팽이점액여과물 20%가 두 번째에 표시된다. 이 판매 고시는 과거 공식 색인의 배열을 보강하나 현행 11,000ppm 단품의 제조 배치·출고 라벨과 연결되지 않는다.",
       "moistureFit": {
         "target": "당김 및 유분 수준별 수분감 적합도 미확인.",
         "perceivedHydration": "현행 동일 처방에서의 체감 수분감 미확인.",
