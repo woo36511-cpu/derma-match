@@ -88,7 +88,10 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
     expect(p.evidence.priceVerified).toBe(false);
     expect(p.purchaseSource.liveStockVerified).toBe(false);
     const ordinary = getProductPurchaseLink(p, {});
-    const verifiedSingle = p.id === 54 ? "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589" : null;
+    const verifiedSingle = {
+      54: "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+      64: "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/",
+    }[p.id];
     const usesCoupang = !verifiedSingle && (coupangLinks[p.id] || p.marketplaceListing?.productName === p.name || p.link.includes("coupang.com"));
     const url = new URL(ordinary.url);
     const productName = expect.stringContaining(p.name);
