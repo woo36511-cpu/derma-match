@@ -381,6 +381,12 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   }
   // The expanded Belif list also contains a separate baby line, pads and sticks.
   if (storeKey === "belif" && (id === "1128" || /해피\s*보|패드|선\s*스틱/u.test(name))) return null;
+  // These Korean storefronts also list combinations, exfoliants and non-routine items.
+  if (storeKey === "swanicoco" && /\+|토너\s*\/\s*에멀[젼전]|[2-9]\s*개|필링\s*젤|백조\s*크림/u.test(name)) return null;
+  if (storeKey === "sungboon" && /패드|미스트|티슈|쿠션|괄사|스팟\s*크림/u.test(name)) return null;
+  if (storeKey === "milktouch" && (["578", "1341"].includes(id) || /패드|블러쉬/u.test(name))) return null;
+  // Hold the Korean Comfort Zone ampoule packs and specialist or ambiguous listings for item review.
+  if (storeKey === "comfortzone" && (["31", "33", "65", "74", "76", "129", "154"].includes(id) || /샤워|미스트/u.test(name))) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
   if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
@@ -409,12 +415,19 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     "96": /차가\s*젤리\s*약산성\s*클렌저/u.test(name) ? "120ml" : undefined,
     "98": /마이크로\s*드리즐\s*하이드로\s*토너/u.test(name) ? "155ml" : undefined,
   }[id] : undefined;
-  if (handoffDetailVolume && volumes.length && volumes[0] !== handoffDetailVolume) return null;
-  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume ?? glowpoolDetailVolume ?? handoffDetailVolume;
+  const koreanLabelVolume = storeKey === "milktouch" ? {
+    "1284": /서양송악\s*그린\s*히알루론.*수분\s*진정\s*세럼/u.test(name) ? "30ml" : undefined,
+    "1357": /서양송악\s*그린\s*히알루론.*보습\s*진정\s*크림/u.test(name) ? "50g" : undefined,
+  }[id] : storeKey === "swanicoco" && id === "1647" && /안티\s*더스트\s*클렌징\s*폼/u.test(name) ? "150ml" : undefined;
+  const detailVolume = handoffDetailVolume ?? koreanLabelVolume;
+  if (detailVolume && volumes.length && volumes[0] !== detailVolume) return null;
+  const volume = fraijourPowderWash ? "30g" : volumes[0] ?? fraijourDetailVolume ?? glowpoolDetailVolume ?? detailVolume;
   if (["lemieux", "oneoseven", "belif"].includes(storeKey) && !volume) return null;
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
+  if (storeKey === "embryolisse" && id === "15" && /미셀라\s*로션/u.test(name)) category = "cleanser";
+  if (storeKey === "comfortzone" && ["79", "85"].includes(id) && /크림\s*투\s*오일|페이스\s*워시/u.test(name)) category = "cleanser";
   if (storeKey === "pevonia" && ["21", "175", "666", "674"].includes(id) && /로션$/u.test(name))
     category = "toner";
   if (storeKey === "sebamed" && id === "393" && /클리어페이스\s*케어\s*젤/u.test(name))
