@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T19:55:38.865Z",
-  "baseCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
+  "updatedAt": "2026-12-02T19:56:37.343Z",
+  "baseCommit": "534c41906406241dc1129d38e4940c5e45084028",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,7 +2391,7 @@
     "brandsChecked": 11,
     "brandsFullyCovered": 0,
     "newCandidates": 5,
-    "pendingPublication": 5
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -4051,9 +4051,10 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 406,
-          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e"
+          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
+          "mergeCommit": "534c41906406241dc1129d38e4940c5e45084028"
         },
         {
           "id": "listed:e5f9f998b347a7482db89ff1",
@@ -4067,9 +4068,10 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 406,
-          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e"
+          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
+          "mergeCommit": "534c41906406241dc1129d38e4940c5e45084028"
         },
         {
           "id": "listed:df719b1346cffbe7e38d33ed",
@@ -4083,9 +4085,10 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 406,
-          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e"
+          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
+          "mergeCommit": "534c41906406241dc1129d38e4940c5e45084028"
         },
         {
           "id": "listed:24d5e1fc5df7ab7e60121a27",
@@ -4099,9 +4102,10 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 406,
-          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e"
+          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
+          "mergeCommit": "534c41906406241dc1129d38e4940c5e45084028"
         },
         {
           "id": "listed:b291af59cc3ca978a2959b5c",
@@ -4115,9 +4119,10 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 406,
-          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e"
+          "prHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
+          "mergeCommit": "534c41906406241dc1129d38e4940c5e45084028"
         }
       ],
       "unconfirmed": [
@@ -4189,16 +4194,16 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T19:55:38.865Z",
+    "checkedAt": "2026-12-02T19:56:37.343Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "f5363eac94f97e430ef9c777d1f05a531a8799df",
-    "newlyMerged": 46,
+    "mainCommit": "534c41906406241dc1129d38e4940c5e45084028",
+    "newlyMerged": 51,
     "productionVerified": 48,
     "deploymentStatus": "verified",
     "newPr": 406,
     "newPrHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
-    "newPrStatus": "awaiting_github_ci",
+    "newPrStatus": "merged_after_production",
     "newlySubmitted": 5,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
     "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
@@ -4227,7 +4232,8 @@
       "가히 율무 클렌징 브라이트너",
       "구달 청귤 비타C 토닝 세럼클렌저",
       "그레이멜린 아르간 폼클렌징"
-    ]
+    ],
+    "nextProductionPending": 5
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
