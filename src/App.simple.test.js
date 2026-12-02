@@ -71,23 +71,26 @@ function baseSurvey(overrides = {}, { setup } = {}) {
   const [, makeupRemoval] = getMakeupCleansingQuestions(answers);
   if (makeupRemoval) answers.makeupRemoval = makeupRemoval.options.find(option => option.value === (overrides.makeupRemoval ?? "unknown")).label;
   const questions = getObservationQuestions(answers);
-  for (const [index, question] of questions.entries()) {
+  for (const question of questions) {
     expect(screen.getByRole("heading", { name: question.question })).toBeInTheDocument();
     click(answers[question.id]);
-    click(index === questions.length - 1 ? "추가 고민 선택" : "다음");
+    if (question.type === "multi") click("다음");
   }
 }
 function extraCare(input) {
   const answers = { breakoutExtent: "local", ...input };
   const questions = getSimpleCareQuestions(answers);
-  for (const [index, q] of questions.entries()) {
+  for (const q of questions) {
     expect(screen.getByRole("heading", { name: q.q })).toBeInTheDocument();
-    const picked = q.multiple ? answers.shapes ?? [answers.shape] : [answers[q.id]];
-    for (const value of picked) fireEvent.click(screen.getByRole("button", { name: new RegExp(q.options.find(option => option.value === value).label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) }));
     if (q.locations) for (const [shape, area] of Object.entries(answers.locations ?? {})) {
       fireEvent.change(screen.getByLabelText(q.options.find(option => option.value === shape).label + " 부위"), { target: { value: area } });
     }
-    click(index === questions.length - 1 ? "기본 루틴과 추가 관리 보기" : "다음");
+    const picked = q.multiple ? answers.shapes ?? [answers.shape] : [answers[q.id]];
+    for (const value of picked) fireEvent.click(screen.getByRole("button", { name: new RegExp(q.options.find(option => option.value === value).label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) }));
+    if (q.multiple) {
+      expect(screen.getByRole("heading", { name: q.q })).toBeInTheDocument();
+      click("다음");
+    }
   }
 }
 
@@ -123,11 +126,10 @@ test("point makeup residue presents just the dedicated product and reopens the s
 test("changing what makeup is used clears the previous removal answer", () => {
   render(<App />);
   baseSurvey({ makeupUse: "base", makeupRemoval: "face" });
-  click("이전"); click("이전");
+  click("이전 질문"); click("이전 질문");
   click("얼굴 화장과 눈·입술 화장을 모두 해요");
-  click("다음");
   expect(screen.getByRole("button", { name: "쿠션·베이스 같은 얼굴 화장이 남아요" })).toHaveAttribute("aria-pressed", "false");
-  expect(screen.getByRole("button", { name: "추가 고민 선택" })).toBeDisabled();
+  expect(screen.queryByRole("button", { name: "다음" })).not.toBeInTheDocument();
 });
 test("current irritation holds a makeup remover even when base makeup is left over", () => {
   render(<App />);
@@ -204,13 +206,17 @@ test("active inflamed breakouts with old marks don't offer an elective procedure
 });
 
 test("blackheads show licensed visual references and the targeted OTC product beside the basic routine", () => {
-  render(<App />); baseSurvey(); extraCare({ concern: "acne", shape: "blackhead", areaState: "comfortable", medicine: "none" });
+  render(<App />); baseSurvey();
+  click(/여드름·좁쌀·블랙헤드 또는 자국·흉터가 있어요/);
+  expect(screen.getByRole("button", { name: "다음" })).toBeDisabled();
+  click("이전 질문");
+  extraCare({ concern: "acne", shape: "blackhead", areaState: "comfortable", medicine: "none" });
   const drug = screen.getByRole("region", { name: "일반의약품 후보" });
   expect(within(drug).getByRole("heading", { name: "클리어틴외용액 2%" })).toBeInTheDocument();
   expect(within(drug).getByText(/검은 면포/)).toBeInTheDocument();
   expect(records()[0].mainConcern).toBe("blackhead_sebum");
   click("추가 고민 답변 바꾸기");
-  click(/여드름·좁쌀·블랙헤드 또는 자국·흉터가 있어요/); click("다음");
+  click(/여드름·좁쌀·블랙헤드 또는 자국·흉터가 있어요/);
   expect(screen.getByText("실제 사진·구조 그림으로 비교하기")).toBeInTheDocument();
   expect(screen.getByAltText("면포성 여드름 실제 사진")).toHaveAttribute("src", "/skin-examples/closed-comedones.jpg");
 });
@@ -245,8 +251,8 @@ test("different acne appearances and traces retain priority and locations throug
   expect(records()[0].additionalCare).toMatchObject({ ...chosen, shape: "red" });
   cleanup(); render(<App />); click("최근 결과 다시 보기");
   expect(screen.getByRole("region", { name: "함께 선택한 고민" })).toHaveTextContent("살색·하얀 좁쌀 · 이마");
-  click("추가 고민 답변 바꾸기"); click("다음"); click("다음");
-  click(/평평한 갈색·회갈색 자국/); click("다음");
+  click("추가 고민 답변 바꾸기"); click(/여드름·좁쌀·블랙헤드 또는 자국·흉터가 있어요/); click("다음");
+  click(/평평한 갈색·회갈색 자국/);
   expect(screen.getByRole("button", { name: /심한 통증·따가움은 없어요/ })).toHaveAttribute("aria-pressed", "false");
 });
 test("folliculitis shows common care and folded cause-specific information, without a trial antibiotic", () => {
@@ -670,7 +676,7 @@ test("blackhead cosmetic observations are optional and stay outside the recommen
       productId, area: "nose", baselineValue: 3, analysisConsent: null, followUp: { value: 1, useDays: "28_plus" },
     });
     click("새 화장품 추천받기");
-    expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
+    expect(screen.getByRole("heading", { name: "피부 설문 시작하기" })).toBeVisible();
     click("사진 없이 설문 시작");
     expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
   } finally { jest.useRealTimers(); }

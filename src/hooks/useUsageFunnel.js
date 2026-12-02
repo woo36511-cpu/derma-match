@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import { getSupabaseClient } from "../services/supabaseClient";
 
 const VISIT_KEY = "dearsince:usage-visit:v1";
@@ -52,6 +52,9 @@ export function useUsageFunnel(step, surveyIndex, issueIndex) {
     mark(survey.current, "survey_entry");
   };
   const markSurveyStage = event => mark(survey.current, event);
+  const markRecommendationShown = useCallback(() => {
+    mark(survey.current, "survey_recommendation_shown");
+  }, []);
   const markFeature = event => mark(visit.current, event);
 
   useEffect(() => {
@@ -71,10 +74,9 @@ export function useUsageFunnel(step, surveyIndex, issueIndex) {
     if (step === "issueDetail" && issueIndex != null) {
       mark(survey.current, `issue_question_${issueIndex + 1}`);
     }
-    if (step === "simpleCare" || step === "surveyResult") {
-      mark(survey.current, "survey_result");
-    }
-  }, [step, surveyIndex, issueIndex]);
+    if (step === "simpleCare") mark(survey.current, "survey_concern_entry");
+    if (step === "surveyResult") markRecommendationShown();
+  }, [step, surveyIndex, issueIndex, markRecommendationShown]);
 
-  return { beginSurvey, markSurveyStage, markFeature };
+  return { beginSurvey, markSurveyStage, markFeature, markRecommendationShown };
 }

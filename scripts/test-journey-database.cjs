@@ -21,6 +21,18 @@ async function main() {
     await db.exec(fs.readFileSync("supabase/migrations/20261105052119_journey_records.sql", "utf8"));
     await db.exec(fs.readFileSync("supabase/migrations/20261105145141_username_accounts.sql", "utf8"));
     await db.exec(fs.readFileSync("supabase/migrations/20261115091320_product_review_requests.sql", "utf8"));
+    await db.exec(fs.readFileSync("supabase/migrations/20261129193000_usage_funnel.sql", "utf8"));
+    await db.exec(fs.readFileSync("supabase/migrations/20261130101600_usage_stage_daily.sql", "utf8"));
+    await db.query("insert into public.usage_funnel_events(event, event_id) values ('survey_result', $1)", [alice]);
+    await db.exec(fs.readFileSync("supabase/migrations/20261202040313_usage_recommendation_stages.sql", "utf8"));
+    await db.exec("set role anon;");
+    for (const event of ["survey_first_answer", "survey_concern_entry", "survey_recommendation_shown"]) {
+      await db.query("insert into public.usage_funnel_events(event, event_id) values ($1, $2)", [event, bob]);
+    }
+    await assert.rejects(db.query("select * from public.usage_stage_daily"), { code: "42501" });
+    await db.exec("reset role; set role service_role;");
+    assert.equal(Number((await db.query("select sum(results_reached) as results from public.usage_funnel_daily")).rows[0].results), 1);
+    assert.equal((await db.query("select stage from public.usage_stage_daily where event = 'survey_recommendation_shown'")).rows[0].stage, "최종 추천 화면 표시");
     const asUser = async (id) => {
       await db.exec("reset role; set role authenticated;");
       await db.query("select set_config('request.jwt.claim.sub', $1, false)", [id]);
