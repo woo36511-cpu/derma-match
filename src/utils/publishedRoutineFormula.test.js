@@ -122,7 +122,6 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
-});
 
 test.each([
   ["lookup:cosrx:249", "cleanser", "150ml", 24, "살리실릭애씨드"],
