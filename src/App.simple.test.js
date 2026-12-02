@@ -501,6 +501,20 @@ test("the verified Zeroid 240ml single item can be found by brand and added to t
   expect(screen.getByRole("button", { name: product + " 내 루틴에 담음" })).toBeDisabled();
 });
 
+test("Arencia's three verified 120g cleansers are distinct searchable single items", () => {
+  render(<App />);
+  click(/지금 쓰는 화장품 찾기/);
+  const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
+  const names = ["그린", "로즈힙", "블루 히솝"].map(variant => `아렌시아 프레시 ${variant} 클렌저 떡솝 120g`);
+  fireEvent.change(search, { target: { value: "아렌시아" } });
+  for (const name of names) {
+    expect(screen.getByRole("button", { name: name + " 내 루틴에 담기" })).toBeEnabled();
+  }
+  fireEvent.change(search, { target: { value: names[1] } });
+  click(names[1] + " 내 루틴에 담기");
+  expect(screen.getByRole("button", { name: names[1] + " 내 루틴에 담음" })).toBeDisabled();
+});
+
 test("current routine review reuses a completed survey and suggests only a different basic moisturizer", () => {
   render(<App />); baseSurvey(); extraCare({ concern: "none" });
   click("지금 쓰는 제품 점검하기");

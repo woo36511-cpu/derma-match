@@ -95,6 +95,27 @@ test("Fleef, Christina and Fromrier retain facial singles and hold ambiguous or 
   assert.deepEqual(catalog.christina.paths, [["list", "/product/list.html?cate_no=138"]]);
 });
 
+test("the new brand catalogs preserve the use and size of facial singles", async () => {
+  const catalog = await loadCatalogStores(stores);
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  for (const [key, html, expected] of [
+    ["swanicoco", row(1647, "안티 더스트 클렌징 폼") + row(1202, "허브 스네일 스킨토너/에멀젼"),
+      [["1647", "cleanser", "150ml"]]],
+    ["sungboon", row(2083, "블루아가베 히알이온 앰플 40ml") + row(2131, "블루아가베 히알이온 수분 패드"),
+      [["2083", "serum", "40ml"]]],
+    ["milktouch", row(1284, "서양송악 그린히알루론 6초 수분 진정 세럼") +
+      row(1357, "서양송악 그린 히알루론 올데이 보습 진정 크림") + row(578, "스노우 톤 필터 선크림"),
+      [["1284", "serum", "30ml"], ["1357", "moisturizer", "50g"]]],
+    ["embryolisse", row(15, "미셀라 로션 250ml") + row(30, "하이드라 세럼 30ml"),
+      [["15", "cleanser", "250ml"], ["30", "serum", "30ml"]]],
+    ["comfortzone", row(79, "레미디 크림 투 오일 150ml") + row(129, "트랜퀼리티 샤워 크림 200ml"),
+      [["79", "cleanser", "150ml"]]],
+  ]) {
+    assert.deepEqual(extractOfficialListings(html, key, catalog[key]).map(({ id, category, volume }) =>
+      [id.split(":").at(-1), category, volume]), expected, key);
+  }
+});
+
 test("Belif uses its public type catalog without scanning the baby line or sitemap", async () => {
   const { belif } = await loadCatalogStores(stores);
   assert.deepEqual(belif.paths, [["list", "/product/list.html?cate_no=642"]]);
