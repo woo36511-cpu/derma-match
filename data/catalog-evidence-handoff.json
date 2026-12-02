@@ -5717,6 +5717,475 @@
         "nextReview": "누락된 공식 유형별 주소와 공개 접근 상태를 전달한다. 확인한 현행 단품 표본 4개는 운영 공개 검색에 있었다."
       },
       "limitations": "공식 공개 목록 카드를 대조했으나 모든 제품의 성인 얼굴 사용·용량별 단품과 운영 검색 전수 일치는 미확인이다."
+    },
+    {
+      "lookupId": "lookup:rejuran:105",
+      "domesticSku": "105",
+      "name": "듀얼 이펙트 앰플 30mL",
+      "volume": "30mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T10:25:42Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=105",
+          "kind": "official_domestic_product"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/web/product/big/202604/ee236199977037fdcf90f1207ed3a05e.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1046/j.1365-2133.2002.04834.x",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "리쥬란 코스메틱",
+        "market": "KR",
+        "moistureFit": {
+          "target": "당김이 있는 피부의 보습 적합도 검토 대상. 당김·유분별 수분감 단계 미확인.",
+          "objective": "동일 제품명 공식 상세에 한국피부과학연구원 21명 시험(2021-08-13~09-29)의 보습·윤기 평가 요약이 있다. 현행 버전 일치·원자료, 배합이 다른 원료 인체시험의 이 제품 적용은 미확인.",
+          "perceived": "동일 처방의 체감 수분감·마무리 미확인."
+        },
+        "actives": {
+          "observed": [
+            "글리세린·소듐하이알루로네이트(보습 보조)",
+            "나이아신아마이드(공식 미백 기능성)",
+            "아데노신(공식 주름개선 기능성)"
+          ],
+          "concentration": "해당 기능성 성분의 공식 농도 미확인",
+          "application": "얼굴에 도포해 흡수시키는 앰플",
+          "trialEvidence": "PMID 12100180의 별도 5% 보습제와 2% 함유 선제형은 이 제품과 농도·제형 일치 미확인. PMID 18498456은 20% 글리세린 크림 시험으로 현행 앰플 효과에 합산하지 않는다."
+        },
+        "category": "serum",
+        "officialProductName": "리쥬란 힐러 턴오버 앰플 듀얼 이펙트",
+        "issuer": "(주)파마리서치",
+        "manufacturer": "콜마유엑스(주)",
+        "identityMatch": "main·운영 번들의 lookup ID, 공식 상세 상품번호 105·30mL·국내 제조 법정 고시 일치.",
+        "saleStatus": "공식 국내 단품 구매 상세 HTTP 200, KRW 및 재고 있음(InStock) 표시 확인.",
+        "versionSignal": "공식몰 상품번호로 현재 공개 고시를 연결했다. 바코드·제조 로트·구·신 처방 일치 여부 검수 대기. 동일 버전 국내 단종 또는 리뉴얼 공지는 확인되지 않았다.",
+        "ingredientTextFingerprint": {
+          "algorithm": "SHA-256",
+          "normalization": "공식 상세의 제품 전성분 단락에서 모든 공백 제거 후 UTF-8",
+          "value": "5450342bcc166f6e8d485ed84cf34fadee1fcf4526ddd23c0cc8d0919b4ab67d"
+        },
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=105",
+            "kind": "official_domestic_store_text"
+          },
+          "representativeImage": {
+            "url": "https://rejurancosmetics.co.kr/web/product/big/202604/ee236199977037fdcf90f1207ed3a05e.png",
+            "provenance": "공식 상세 Product 구조화 데이터"
+          },
+          "purchaseDetail": {
+            "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=105",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "reviews": {
+          "accepted": 0,
+          "reason": "공식 robots의 구매후기 수집 제한을 준수했다. 동일 국내 단품 버전의 허용된 비식별 집계 표본은 확보하지 못했다."
+        },
+        "nextReview": "현행 고시와 내부 처방·자극 및 병용 필터를 대조하고 보습 시험의 현행 처방 연결을 검수."
+      },
+      "limitations": "공식 텍스트의 전성분 출처를 확보했다. 현행 처방 버전, 공개 성분 농도, 안전 필터 및 추천 적합도는 별도 검수 대기."
+    },
+    {
+      "lookupId": "lookup:rejuran:231",
+      "domesticSku": "231",
+      "name": "워터 캡슐 선세럼 40mL",
+      "volume": "40mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T10:25:42Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=231",
+          "kind": "official_domestic_product"
+        },
+        {
+          "url": "https://ai.esmplus.com/prproducts/%EA%B2%80%EC%88%98%EC%99%84%EB%A3%8C_%EC%9B%8C%ED%84%B0%EC%BA%A1%EC%8A%90%EC%84%A0%EC%84%B8%EB%9F%BC_10%EC%9B%94%EB%B2%84%EC%A0%84/Water_Capsule_Sunserum_11.jpg",
+          "kind": "official_domestic_store_disclosure_image"
+        },
+        {
+          "url": "https://ai.esmplus.com/prproducts/%EA%B2%80%EC%88%98%EC%99%84%EB%A3%8C_%EC%9B%8C%ED%84%B0%EC%BA%A1%EC%8A%90%EC%84%A0%EC%84%B8%EB%9F%BC_10%EC%9B%94%EB%B2%84%EC%A0%84/Water_Capsule_Sunserum_01.jpg",
+          "kind": "official_domestic_store_package_image"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/web/product/big/202604/9f42fe2ef37d65a1b0390ee522c4c883.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1046/j.1365-2133.2002.04834.x",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "리쥬란 코스메틱",
+        "market": "KR",
+        "moistureFit": {
+          "target": "당김·유분별 선크림 수분감 단계 미확인.",
+          "objective": "동일 현행 처방의 수분 지표·비교군과 원자료 미확인.",
+          "perceived": "동일 버전 체감 수분감·마무리 미확인."
+        },
+        "actives": {
+          "observed": [
+            "호모살레이트·옥토크릴렌·에칠헥실살리실레이트·부틸메톡시디벤조일메탄(공식 자외선차단 기능성)",
+            "나이아신아마이드(공식 미백 기능성)",
+            "아데노신(공식 주름개선 기능성)"
+          ],
+          "concentration": "기능성 성분 농도 미확인",
+          "application": "피부에 골고루 펴 바르는 얼굴용 선세럼",
+          "trialEvidence": "PMID 12100180의 별도 나이아신아마이드 제형과 현행 선세럼 농도·제형 일치 미확인."
+        },
+        "category": "sunscreen",
+        "officialProductName": "리쥬란 워터 캡슐 선세럼",
+        "issuer": "(주)파마리서치",
+        "manufacturer": "(주)코스맥스",
+        "identityMatch": "main·운영 번들의 lookup ID와 국내 공식 상세 상품번호 231·40mL 일치. 동일 상세에 연결된 제품 이미지와 전체 고시에 이름·용량·국내 제조·책임판매업자 확인.",
+        "saleStatus": "공식 국내 단품 구매 상세 HTTP 200, KRW 및 재고 있음(InStock) 표시 확인.",
+        "versionSignal": "공식몰 상품번호로 현재 공개 고시를 연결했다. 바코드·제조 로트·구·신 처방 일치 여부 검수 대기. 동일 버전 국내 단종 또는 리뉴얼 공지는 확인되지 않았다.",
+        "spf": "SPF50+ PA+++ (공식 상세와 공식 포장 이미지)",
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://ai.esmplus.com/prproducts/%EA%B2%80%EC%88%98%EC%99%84%EB%A3%8C_%EC%9B%8C%ED%84%B0%EC%BA%A1%EC%8A%90%EC%84%A0%EC%84%B8%EB%9F%BC_10%EC%9B%94%EB%B2%84%EC%A0%84/Water_Capsule_Sunserum_11.jpg",
+            "kind": "official_domestic_store_disclosure_image"
+          },
+          "representativeImage": {
+            "url": "https://rejurancosmetics.co.kr/web/product/big/202604/9f42fe2ef37d65a1b0390ee522c4c883.png",
+            "provenance": "공식 상세 Product 구조화 데이터"
+          },
+          "purchaseDetail": {
+            "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=231",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "reviews": {
+          "accepted": 0,
+          "reason": "공식 robots의 구매후기 수집 제한을 준수했다. 동일 국내 단품 버전의 허용된 비식별 집계 표본은 확보하지 못했다."
+        },
+        "nextReview": "공식 이미지 전성분을 전사해 현행 국내 처방 및 향료 등 자극 필터를 대조."
+      },
+      "limitations": "전체 전성분은 국내 공식몰 상세의 고시 이미지에 있다. 바코드·배치, 완제품 효과 및 사용감 재검수 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "494",
+      "name": "모이스처 트리트먼트 토너 150mL",
+      "volume": "150mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T10:25:42Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=494",
+          "kind": "official_domestic_product"
+        },
+        {
+          "url": "https://ai.esmplus.com/prproducts/%EA%B2%80%EC%88%98%EC%99%84%EB%A3%8C_%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%20%ED%86%A0%EB%84%88/Moisture_Treatment_Toner_10.jpg",
+          "kind": "official_domestic_store_disclosure_image"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/web/product/big/202604/76d5c628a6d7479111f439ad87fa0616.png",
+          "kind": "official_same_sku_representative_image_candidate"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=256",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_trial"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46841397273",
+          "kind": "official_brand_discovery_artifact"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "리쥬란 코스메틱",
+        "market": "KR",
+        "moistureFit": {
+          "target": "공식 용기 이미지는 건조·민감 피부를 표기하며 법정 고시 주요 사양은 모든 피부. 당김·유분별 수분감 적합 단계는 미확인.",
+          "objective": "직접 비교 가능한 동일 처방 완제품 보습 시험 원자료 미확인.",
+          "perceived": "동일 처방 체감 수분감·마무리 미확인."
+        },
+        "actives": {
+          "observed": [
+            "글리세린·판테놀·하이알루로닉애씨드·소듐하이알루로네이트(보습 검토 성분)"
+          ],
+          "concentration": "공식 농도 미확인",
+          "application": "세안 후 얼굴에 바르고 흡수시키는 토너",
+          "trialEvidence": "PMID 18498456은 20% 글리세린 크림 시험이다. 이 토너의 농도·제형 및 효과는 별도 검수."
+        },
+        "category": "toner",
+        "officialProductName": "리쥬란 모이스처 트리트먼트 토너",
+        "issuer": "(주)파마리서치",
+        "manufacturer": "(주)웰메이드생활건강",
+        "officialPath": "https://rejurancosmetics.co.kr/product/list.html?cate_no=256",
+        "identityMatch": "토너 공식 카테고리와 전제품 4쪽의 상품번호 494. 단품 150mL 상세에 연결된 한국어 법정 전체 고시 일치. 641의 1+1 구성은 분리.",
+        "saleStatus": "공식 국내 단품 구매 상세 HTTP 200, KRW 및 재고 있음(InStock) 표시 확인.",
+        "versionSignal": "공식몰 상품번호로 현재 공개 고시를 연결했다. 바코드·제조 로트·구·신 처방 일치 여부 검수 대기. 동일 버전 국내 단종 또는 리뉴얼 공지는 확인되지 않았다.",
+        "searchCatalog": "조회한 최신 main과 운영 공개 번들의 정규 상품명 및 예상 소스 식별자, 최신 공식 수집 보고서에 해당 단품을 찾지 못했다. 기존 lookup ID 미확인.",
+        "sameSkuEvidence": {
+          "ingredientDisclosure": {
+            "url": "https://ai.esmplus.com/prproducts/%EA%B2%80%EC%88%98%EC%99%84%EB%A3%8C_%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%20%ED%86%A0%EB%84%88/Moisture_Treatment_Toner_10.jpg",
+            "kind": "official_domestic_store_disclosure_image"
+          },
+          "representativeImage": {
+            "url": "https://rejurancosmetics.co.kr/web/product/big/202604/76d5c628a6d7479111f439ad87fa0616.png",
+            "provenance": "공식 상세 Product 구조화 데이터"
+          },
+          "purchaseDetail": {
+            "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=494",
+            "publicSaleStatus": "InStock"
+          }
+        },
+        "reviews": {
+          "accepted": 0,
+          "reason": "공식 robots의 구매후기 수집 제한을 준수했다. 동일 국내 단품 버전의 허용된 비식별 집계 표본은 확보하지 못했다."
+        },
+        "nextReview": "토너 수집 누락 검토 및 공식 이미지 전성분의 현행 국내 처방 연결 검수."
+      },
+      "limitations": "공식 고시 이미지에서 얼굴 사용, 국내 책임판매업자와 전체 표시를 확인했다. 처방 버전과 추천 적합도는 검수 대기다."
+    },
+    {
+      "lookupId": "lookup:rejuran:1035",
+      "domesticSku": "1035",
+      "name": "g 듀얼 이펙트 앰플",
+      "volume": "30mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T10:25:42Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/product/g-%EB%93%80%EC%96%BC-%EC%9D%B4%ED%8E%99%ED%8A%B8-%EC%95%B0%ED%94%8C-30ml/1035/",
+          "kind": "production_catalog_official_link_grade_restricted"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=1035",
+          "kind": "restricted_domestic_official_product"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=105",
+          "kind": "related_distinct_official_sku"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "리쥬란 코스메틱",
+        "market": "KR",
+        "moistureFit": {
+          "target": "미확인",
+          "objective": "미확인",
+          "perceived": "미확인"
+        },
+        "actives": {
+          "observed": [],
+          "concentration": "미확인",
+          "application": "공식 상세 등급 제한으로 미확인"
+        },
+        "category": "serum",
+        "identityMatch": "내부 lookup과 운영 배포 번들에서 해당 상품번호 확인. 용량은 기존 카탈로그 기록이며 국내 실물 라벨 대응은 미확인.",
+        "saleStatus": "운영 카탈로그의 공식 주소와 같은 상품번호의 상세 주소 모두 HTTP 200 응답 본문에서 등급 제한을 안내하고 공식몰 첫 화면으로 이동한다. 국내 판매·재고·단종 확인 불가.",
+        "versionSignal": "공개 상품번호 105와 이름이 유사하나 현재 상품번호의 바코드·처방·용량 대응 미확인.",
+        "nextReview": "기존 ID와 사용 기록을 보존한 상태에서 정확한 공식 국내 구매 링크 및 노출 적정성 재검수.",
+        "productionCatalogName": "리쥬란 코스메틱 g 듀얼 이펙트 앰플"
+      },
+      "limitations": "등급 제한을 우회하지 않았다. 공개 상품번호의 고시·성분·SPF/PA를 이 상품에 적용할 근거가 없다."
+    },
+    {
+      "lookupId": "lookup:rejuran:1009",
+      "domesticSku": "1009",
+      "name": "g 워터 캡슐 선세럼",
+      "volume": "40mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T10:25:42Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/product/g-%EC%9B%8C%ED%84%B0-%EC%BA%A1%EC%8A%90-%EC%84%A0%EC%84%B8%EB%9F%BC-40ml/1009/",
+          "kind": "production_catalog_official_link_grade_restricted"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=1009",
+          "kind": "restricted_domestic_official_product"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/detail.html?product_no=231",
+          "kind": "related_distinct_official_sku"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "production_public_catalog_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "리쥬란 코스메틱",
+        "market": "KR",
+        "moistureFit": {
+          "target": "미확인",
+          "objective": "미확인",
+          "perceived": "미확인"
+        },
+        "actives": {
+          "observed": [],
+          "concentration": "미확인",
+          "application": "공식 상세 등급 제한으로 미확인"
+        },
+        "category": "sunscreen",
+        "identityMatch": "내부 lookup과 운영 배포 번들에서 해당 상품번호 확인. 용량은 기존 카탈로그 기록이며 국내 실물 라벨 대응은 미확인.",
+        "saleStatus": "운영 카탈로그의 공식 주소와 같은 상품번호의 상세 주소 모두 HTTP 200 응답 본문에서 등급 제한을 안내하고 공식몰 첫 화면으로 이동한다. 국내 판매·재고·단종 확인 불가.",
+        "versionSignal": "공개 상품번호 231와 이름이 유사하나 현재 상품번호의 바코드·처방·용량 대응 미확인.",
+        "nextReview": "기존 ID와 사용 기록을 보존한 상태에서 정확한 공식 국내 구매 링크 및 노출 적정성 재검수.",
+        "productionCatalogName": "리쥬란 코스메틱 g 워터 캡슐 선세럼"
+      },
+      "limitations": "등급 제한을 우회하지 않았다. 공개 상품번호의 고시·성분·SPF/PA를 이 상품에 적용할 근거가 없다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "리쥬란 코스메틱 공식 전제품·유형별 수집 경로",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T10:25:42Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/",
+          "kind": "official_domestic_menu"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=267",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=255",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=256",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=258",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=263",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=265",
+          "kind": "official_domestic_list"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=267&page=4",
+          "kind": "official_domestic_paginated_list"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46841397273",
+          "kind": "official_brand_discovery_artifact"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dd0e7419d525c150dafef89f4224f8ea5116c730/scripts/official-brand-directory.mjs",
+          "kind": "main_collector_reference"
+        }
+      ],
+      "findings": {
+        "brand": "리쥬란 코스메틱",
+        "market": "KR",
+        "officialPath": "https://rejurancosmetics.co.kr/product/list.html?cate_no=267",
+        "catalogUrls": [
+          "https://rejurancosmetics.co.kr/product/list.html?cate_no=267",
+          "https://rejurancosmetics.co.kr/product/list.html?cate_no=255",
+          "https://rejurancosmetics.co.kr/product/list.html?cate_no=256",
+          "https://rejurancosmetics.co.kr/product/list.html?cate_no=258",
+          "https://rejurancosmetics.co.kr/product/list.html?cate_no=263",
+          "https://rejurancosmetics.co.kr/product/list.html?cate_no=265"
+        ],
+        "menu": {
+          "all": "https://rejurancosmetics.co.kr/product/list.html?cate_no=267",
+          "cleanser": "https://rejurancosmetics.co.kr/product/list.html?cate_no=255",
+          "toner": "https://rejurancosmetics.co.kr/product/list.html?cate_no=256",
+          "serum": "https://rejurancosmetics.co.kr/product/list.html?cate_no=258",
+          "cream": "https://rejurancosmetics.co.kr/product/list.html?cate_no=263",
+          "sun": "https://rejurancosmetics.co.kr/product/list.html?cate_no=265"
+        },
+        "access": "국내 공개 전제품 및 유형별 목록 5개 HTTP 200. 전제품 공식 페이지 링크 1~6 모두 HTTP 200. 유형별 페이지 이동에는 1쪽만 확인했다. 공용 robots 규칙은 해당 일반 목록·상세를 제한하지 않으며 구매후기와 제한 경로를 제외한다.",
+        "coverage": {
+          "runId": 46841397273,
+          "checkedPages": 3,
+          "usefulPages": 3,
+          "fetchedListings": 23,
+          "unavailablePaths": [],
+          "blockedPaths": [],
+          "unsupportedPaths": [
+            "robots.txt sitemap directive"
+          ],
+          "deferredPaths": [],
+          "emptyPages": [],
+          "listedPathsExhausted": false,
+          "publicAllListPageCards": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            11
+          ],
+          "publicCategoryCards": {
+            "cleanser": 2,
+            "toner": 5,
+            "serum": 11,
+            "cream": 9,
+            "sun": 8
+          },
+          "wholeCatalogProductMatched": false
+        },
+        "sitemap": "공식 동일 호스트 /sitemap.xml HTTP 200, 230개 엔트리의 단일 urlset. 하위 사이트맵 없음. robots의 Bingbot 구간 타 호스트 지시문은 추가 수집에 사용하지 않았다.",
+        "currentMainCatalogUrl": "https://rejurancosmetics.co.kr/category/%ED%81%AC%EB%A6%BC/263/",
+        "collector": "현행 디렉터리는 listOnly가 아닌 Cafe24 소스에서 catalogUrls의 추가 경로와 동일 호스트 사이트맵 후보를 지원한다.",
+        "nextReview": "전제품 및 5개 전용 유형 경로의 접근 현황과 토너 494의 누락 근거를 브랜드 등록 작업에 전달."
+      },
+      "limitations": "확인한 공개 목록과 표본 5개에 대한 결과다. 목록에 키트·묶음 등이 포함되며 공식 목록 전체의 성인 얼굴 단품과 운영 검색의 전수 대조는 미완료."
     }
   ]
 }
