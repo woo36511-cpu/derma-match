@@ -1967,17 +1967,83 @@
         "availability": "공식 상세 HTTP 200, InStock 및 활성 단품 구매 확인. 올리브영 상세 soldOutFlag=false와 바로구매. 현행 쿠팡 단품 판매 상세 접근 제한."
       },
       "limitations": "사진과 구매 연결 근거만 확인."
+    },
+    {
+      "lookupId": "lookup:dalba:1000000069",
+      "candidateId": "oy-A000000165476",
+      "sourceKey": "oliveyoung:A000000165476",
+      "domesticSku": "1000000069 / NAVER_0124",
+      "name": "달바 워터풀 마일드 선크림",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T15:37:54+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000069",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://godomall-storage.cdn-nhncommerce.com/95803ed2b538f43d548bda9185c01365/goods/1000000069/image/main/1000000069_main_017.png",
+          "kind": "existing_official_single_product_front"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165476",
+          "kind": "domestic_retailer_candidate_listing"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://godomall-storage.cdn-nhncommerce.com/95803ed2b538f43d548bda9185c01365/goods/1000000069/image/main/1000000069_main_017.png",
+        "imageValidation": "기존 공식 단품 전면 PNG HTTP 200 및 1000×1000 디코딩 확인.",
+        "purchaseUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000069",
+        "purchaseType": "official",
+        "identityMatch": "달바 공식몰 상품 1000000069 / 자체코드 NAVER_0124의 워터풀 마일드 선크림 50mL 단품이 검색 카탈로그의 공식 URL·제품명·용량·전면과 일치. 올리브영 A000000165476의 본품 전면 MILD·50mL 일치. 올리브영 이미지에 소용량 증정품이 함께 표기돼 구매는 공식 단품 상세 연결.",
+        "availability": "공식몰 InStock 및 BUY NOW. 동일 쿠팡 단품 판매 상세는 접근 제한."
+      },
+      "limitations": "사진·구매 연결 근거만 확인."
+    },
+    {
+      "lookupId": "lookup:iope:22",
+      "candidateId": "oy-A000000208692",
+      "sourceKey": "oliveyoung:A000000208692",
+      "domesticSku": "22 / 111132105",
+      "name": "아이오페 맨 컴파운드 선 스크린",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T15:37:54+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.iope.com/web/product/medium/202604/68285f39ea0c164236a4b450804157af.png",
+          "kind": "existing_official_single_product_front"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208692",
+          "kind": "domestic_retailer_single_product_out_of_stock"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001130&onlineProdSn=52299",
+          "kind": "official_store_link_current_name_and_packaging_differ"
+        },
+        {
+          "url": "https://www.11st.co.kr/products/4831742035",
+          "kind": "domestic_retailer_not_for_sale"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.iope.com/web/product/medium/202604/68285f39ea0c164236a4b450804157af.png",
+        "imageValidation": "아이오페 기존 대표 PNG 및 올리브영 A000000208692의 앞면 이미지 HTTP 200 디코딩, 두 곳의 검은 COMPOUND SUN SCREEN 튜브 디자인 동일.",
+        "identityMatch": "검수 원장의 공식 SKU 22/111132105, 50mL 역참조. 공식 페이지 구매 연결인 아모레몰 52299가 상품 코드 이미지를 포함하나 현재 상품명은 포맨 퍼펙트 솔루션 선크림이고 대표 이미지는 다른 튜브로 표시됨.",
+        "availability": "아모레몰 구매 버튼은 있으나 표시 버전 일치 불확실. 올리브영 원본의 soldOutFlag=true. 11번가 동일명 상품은 판매중 아님.",
+        "reusedIdentitySource": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+        "reusedIdentityCheckedAt": "2026-12-02T05:51:43.197Z"
+      },
+      "limitations": "실제 출고 단품의 현재 제품명·국내 바코드와 같은 버전 확인 후 연결."
     }
   ],
   "nextTargets": [
-    {
-      "lookupId": "lookup:thepurelotus:1000000014",
-      "reason": "대표 사진 연결 완료. 국내 판매 단품의 출고분 사용기한과 현행 버전 확인 후 구매 링크 연결"
-    },
-    {
-      "lookupId": "lookup:thepurelotus:1000000016",
-      "reason": "대표 사진 연결 완료. 국내 판매 단품의 출고분 사용기한과 현행 버전 확인 후 구매 링크 연결"
-    },
     {
       "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
       "reason": "국내 SKU만 확인 시 처리. 미국 공식 판매와 국내 정식수입 SKU 구분."
@@ -1985,10 +2051,6 @@
     {
       "lookupId": "lookup:etude:31573",
       "reason": "80mL 국내 동일 표시 버전·현재 재고가 확인되는 단품 상세만 연결"
-    },
-    {
-      "lookupId": "lookup:etude:31625",
-      "reason": "네이버 공식 판매 상세 상태 또는 SSG 같은 국내 포장/처방과 현재 구매를 확인한 뒤 연결"
     },
     {
       "lookupId": "lookup:etude:31593",
@@ -2022,6 +2084,26 @@
       "lookupId": "lookup:theskinhouse:634",
       "reason": "공식 단품 상세 OutOfStock 재확인. 기존 공식 대표 사진 유지. 국내 동일 SKU·용량 판매처 재고 확인 후 연결.",
       "lastCheckedAt": "2026-12-02T14:36:43+09:00"
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000014",
+      "reason": "같은 공식 고시의 사용기한 2026-07-10 재확인. 현행 출고분 고시 확인 뒤 구매 연결.",
+      "lastCheckedAt": "2026-12-02T15:37:54+09:00"
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000016",
+      "reason": "같은 공식 고시의 사용기한 2026-11-26 재확인. 현행 출고분 고시 확인 뒤 구매 연결.",
+      "lastCheckedAt": "2026-12-02T15:37:54+09:00"
+    },
+    {
+      "lookupId": "lookup:etude:31625",
+      "reason": "SSG 단품 soldoutYn=N. 제품 대표 이미지 서버 403 및 판매 SKU의 동일 국내 포장·처방 미확인. 브랜드몰 또는 동일 국내 단품 재확인.",
+      "lastCheckedAt": "2026-12-02T15:37:54+09:00"
+    },
+    {
+      "lookupId": "lookup:iope:22",
+      "lastCheckedAt": "2026-12-02T15:37:54+09:00",
+      "reason": "현재 아모레몰 상품명이 다르고 대표 포장도 차이. 기존 맨 컴파운드 50mL 국내 SKU 및 판매 재확인."
     }
   ],
   "catalogDeployment": {
