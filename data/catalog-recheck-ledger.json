@@ -654,6 +654,24 @@
       "evidencePath": "data/catalog-recheck-ledger.json",
       "sourceUrl": "https://prmrbeauty.com/product/detail.html?product_no=104",
       "reason": "국내 30g SKU 104와 시험 로트·비교 기준·측정 방법을 연결하고, 동일 처방 민감 피부와 후기 표본을 확인한다."
+    },
+    {
+      "id": "lookup:carenology:365",
+      "name": "케어놀로지 베타시토스테롤 카밍 크림",
+      "volume": "50ml",
+      "version": "국내 공식 365, 50mL 얼굴용 크림, 표시 40개. 이전 승인 135, 검증 전성분 및 공식 수집 배열과 일치.",
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "sourceUrl": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+      "reason": "동일 50mL 처방의 비교 보습·자극 시험과 사용이 허용된 사용감 자료를 확인한다."
+    },
+    {
+      "id": "oy-A000000159921",
+      "name": "라로슈포제 시카플라스트 로션 B5",
+      "volume": "200ml",
+      "version": "엘오케이(유) 책임판매 프랑스산 200mL 얼굴 에센스 토너. 공식 4847의 200mL 본품 고시 14개, 판테놀 5% 표시. 4712 색인과 고시가 일치하며 올리브영 출고 버전은 미확인.",
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159921",
+      "reason": "공식 단품 4712 원문과 올리브영 본품 실제 출고 버전·GTIN을 확인한다."
     }
   ],
   "records": [
@@ -9581,6 +9599,285 @@
         "accepted": 0,
         "excluded": 0,
         "limit": "공식 상세·공개 시험 설문·판매 항목만 확인했다. 후기 집계 허용과 출고 버전별 후기 기간이 미확인이라 개별 후기는 검토하지 않았다."
+      }
+    },
+    {
+      "id": "lookup:carenology:365",
+      "name": "케어놀로지 베타시토스테롤 카밍 크림",
+      "checkedAt": "2026-12-02T02:50:26.866Z",
+      "result": "hold",
+      "version": {
+        "sku": "365",
+        "volume": "50ml",
+        "formulaSha256": "ddfec05a93ed0273adab3e43c7c38f00ba0c73938346ff2766b65496b339237e",
+        "label": "국내 공식 365, 50mL 얼굴용 크림, 표시 40개. 이전 승인 135, 검증 전성분 및 공식 수집 배열과 일치.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "official_single_50ml_domestic_full_40_order"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "checkedAt": "2026-12-02T01:17:48.710Z",
+          "status": "official_formula_analysis_ready_40_exact_display_no_change"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/cac7b691d0fb7dc8601ac3c5b851cf808871bd44/src/data/verifiedRoutineFormulas.json",
+          "checkedAt": "2026-12-01T04:59:48.855Z",
+          "status": "reused_exact_display_and_size"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T10:45:19+09:00",
+          "status": "same_365_50ml_tube_and_official_store_in_stock"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/cac7b691d0fb7dc8601ac3c5b851cf808871bd44/src/data/catalogRecommendationApprovals.json",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "existing_recommendation_135"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "ingredient_randomized_vehicle_controlled_trial"
+        },
+        {
+          "url": "https://www.yakup.com/news/index.html?cat=12&mode=view&nid=310124",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "launch_claims_no_public_protocol"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2141382",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "review_platform_identity_only"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "review_policy_permission_not_established"
+        }
+      ],
+      "reason": "국내 동일 얼굴 보습 크림의 50mL 단품·표시 처방과 판매 정황은 일치한다. 같은 완제품의 피시험자·비교군·수분량·TEWL 또는 자극 결과와 사용감 표본을 확인하지 못했다. 기존 승인에는 보습 마무리 비교 표현만 있고 민감 피부 효능 가산은 없다. 새 피부 적합도 근거와 보습 강도 판정은 보류한다.",
+      "moistureFit": {
+        "target": "중성·건성 성인의 얼굴 보습 마무리로 공식 크림 제형 사용 가능. 당김·유분에 맞는 보습 강도는 미확인.",
+        "objectiveHydration": "완제품 수분량·TEWL 및 지속시간 미확인. 덱스판테놀의 비교 인체시험은 성분 맥락이다.",
+        "perceivedHydration": "동일 50mL 배치에 연결되고 사용이 허용된 후기 표본 미확보.",
+        "textureAndFinish": "공식 크림 제형. 마른 뒤 묵직함·잔여감·따가움과 피부별 체감은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "판테놀",
+          "세라마이드엔피",
+          "베타-시토스테롤",
+          "병풀추출물",
+          "마데카소사이드"
+        ],
+        "purpose": "보습 마무리의 배합과 덱스판테놀 시험이 지지하는 성분 수준의 수분 유지 맥락. 현행 크림의 진정 정도 및 각 성분의 기여는 미확인.",
+        "concentration": "국내 표시에서 해당 활성 성분 농도 미공개.",
+        "application": "얼굴에 바르고 씻어내지 않는 크림. 시험 시료의 기제와 동일하지 않음."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "doi": "10.1055/s-0031-1300268",
+          "scope": "무작위 이중눈가림 기제 대조 인체시험. 지질친화적 기제 두 종류에 덱스판테놀을 배합해 7일 적용했고 기제 대조군보다 각질층 수분이 증가하고 TEWL이 감소했다.",
+          "limit": "공개 초록에는 표본수·부위·농도·일별 도포량·수치가 나오지 않는다. 비교 기제가 다른 완제품의 정량적 보습·민감 피부 적합도 또는 체감으로 승계할 수 없다."
+        }
+      ],
+      "caution": "마카다미아씨오일, 병풀 등 표시 성분에 과거 반응이 있는 사용자의 기존 주의를 보존한다. 민감 피부 적합성·병용 자극은 미확인.",
+      "reviews": {
+        "platforms": [
+          "케어놀로지 공식몰",
+          "화해"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "공개 상품 페이지와 정책에서 후기 외부 집계 허용 및 동일 처방·기간 표본을 확인하지 못했다. 개별 후기는 채택하지 않았고 중복·광고·제공·버전 불명 건의 수는 미산출."
+      }
+    },
+    {
+      "id": "lookup:etude:31593",
+      "name": "에뛰드 순정 디렉터 수분 선크림 SPF50+ PA++++",
+      "checkedAt": "2026-12-02T02:50:26.866Z",
+      "result": "passed",
+      "version": {
+        "sku": "31593",
+        "volume": "50ml",
+        "formulaSha256": "87d729ee9f16c75f72e53d3b08c64b1b94598e9b001cb3223253f58e6d1f8e1f",
+        "label": "국내 순정 디렉터 수분 선크림 SPF50+ PA++++, 2025 리뉴얼 50mL의 표시 47개. 기존 승인 141, 공식 수집 및 아모레몰 50mL 본품 고시 배열 일치.",
+        "changed": false
+      },
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "official_current_sun_protection_label_50ml"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "checkedAt": "2026-12-02T01:17:48.710Z",
+          "status": "official_formula_analysis_ready_47_exact_display_no_change"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/cac7b691d0fb7dc8601ac3c5b851cf808871bd44/src/data/verifiedRoutineFormulas.json",
+          "checkedAt": "2026-11-29T15:09:42.436Z",
+          "status": "reused_exact_47_display_and_size"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/cac7b691d0fb7dc8601ac3c5b851cf808871bd44/src/data/catalogRecommendationApprovals.json",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "reused_existing_141_domestic_sun_protection"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=58930",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "authorized_domestic_50ml_unit_in_kit_same_47_order"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1088925826",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "brand_supplied_separate_spf_uva_pf_and_uv_hydration_summary"
+        },
+        {
+          "url": "https://www.hankyung.com/article/202502244147P",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "manufacturer_2025_renewal_release"
+        }
+      ],
+      "reason": "성인 얼굴 자외선 차단 용도 범위에서 재검수 통과. 공식 국내 50mL의 SPF50+ PA++++, 47개 표시 배열 및 제조사 공급 SPF·UVA-PF 평가 요약을 대조했다. 톤업 선크림과 기획 구성은 처방 근거로 합치지 않았다. 보습 강도·민감 피부·미백 등 별도 효능 가산은 근거가 부족하다.",
+      "moistureFit": {
+        "target": "성인 얼굴의 낮 자외선 차단 단계. 피부 상태별 당김·유분에 적합한 수분 단계는 미확인.",
+        "objectiveHydration": "브랜드의 별도 성인 20명 시험은 자외선 유발 일시적 수분 손실을 조사했다. 일반 얼굴 보습 지속성·TEWL·피부 유형별 수분감은 미확인.",
+        "perceivedHydration": "국내 동일 출고 처방과 허용 조건에 맞는 후기 집계 미확보.",
+        "textureAndFinish": "공식 수분 선크림 제형. 피부 상태별 마무리·밀림·가벼움의 확인된 표본 없음."
+      },
+      "actives": {
+        "verified": [
+          "에칠헥실트리아존",
+          "디에칠아미노하이드록시벤조일헥실벤조에이트",
+          "비스-에칠헥실옥시페놀메톡시페닐트리아진",
+          "나이아신아마이드",
+          "글리세린",
+          "소듐하이알루로네이트"
+        ],
+        "purpose": "배합 내 자외선 흡수 성분의 사용 목적은 공식 차단 표시로 뒷받침된다. 나이아신아마이드·보습 성분의 완제품 효과 크기는 미확인.",
+        "concentration": "개별 농도 미공개.",
+        "application": "얼굴 노출부 피부에 바르고 남기는 자외선 차단제."
+      },
+      "sunProtection": {
+        "spf": "50+",
+        "pa": "++++"
+      },
+      "studies": [
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1088925826",
+          "scope": "공개 제조사 상세의 글로벌의학연구센터 SPF 평가 기간 2024-10-21~11-06, UVA-PF 2024-10-23~11-01. 2024-12-09~12-26 성인 남녀 20명, 만 20~40세 대상 별도 시험은 자외선 유발 일시적 수분 손실·붉은기 요약.",
+          "limit": "공개 요약에 보고서 번호 및 대상별 차단 시험 표본 수, 원자료, 시험 배치 코드, 보습 비교군과 적용 부위·도포량·측정 기기가 없다. 일반 지속 보습·TEWL·민감 피부 적합성에 적용할 수 없다."
+        }
+      ],
+      "caution": "상처 부위 및 전성분에 대한 과거 반응 주의를 유지한다. 자외선 유발 일시적 붉은기 결과를 민감 피부 저자극 인증이나 병용 안전성으로 적용하지 않았다.",
+      "reviews": {
+        "platforms": [
+          "아모레몰",
+          "GS SHOP"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "공개 기획·옵션 상세와 고시를 확인했다. 단품과 다른 용량·옵션·출고 처방을 분리하고, 허용 및 동일 버전 기간이 확보된 후기가 없어 점수 미산출. 중복·광고·제공·버전 불명 제외 수 미산출."
+      }
+    },
+    {
+      "id": "oy-A000000159921",
+      "name": "라로슈포제 시카플라스트 로션 B5",
+      "checkedAt": "2026-12-02T02:50:26.866Z",
+      "result": "hold",
+      "version": {
+        "sku": "공식 단품 4712 후보 / 공식 기획 4847 / 올리브영 A000000159921",
+        "volume": "200ml",
+        "formulaSha256": "85c4528e23ab960eaafe23a2089e5ec9f3370df64cac896c1dee701b3b7ade4d",
+        "label": "엘오케이(유) 책임판매 프랑스산 200mL 얼굴 에센스 토너. 공식 4847의 200mL 본품 고시 14개, 판테놀 5% 표시. 4712 색인과 고시가 일치하며 올리브영 출고 버전은 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159921",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "discovery_oliveyoung_single_200ml_listing_no_dispatch_batch"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4712.do",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "official_single_4712_index_matches_full_disclosure_live_body_unavailable"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4847.do",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "brand_official_kit_200ml_main_unit_french_and_lok_14_full_ingredients"
+        },
+        {
+          "url": "https://www.kurly.com/goods/5090397",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "korean_retailer_200ml_toner_crosscheck"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "ingredient_randomized_vehicle_controlled_trial"
+        },
+        {
+          "url": "https://www.glowpick.com/products/150132",
+          "checkedAt": "2026-12-02T02:50:26.866Z",
+          "status": "review_metadata_without_usage_permission_or_version_link"
+        }
+      ],
+      "reason": "candidateId oy-A000000159921, sourceKey oliveyoung:A000000159921. 국내 공식 분류는 세안 뒤 얼굴에 바르는 에센스 토너다. 4847 공식 200mL 본품의 전체 고시와 기존 단품 4712 공식 색인이 일치한다. 4712 원문과 올리브영 출고 본품 표시·바코드를 직접 연결하지 못했다. 현행 검색에 직접 일치하는 lookup ID는 확인되지 않아 발견 원장만 갱신한다.",
+      "moistureFit": {
+        "target": "세안 후 당김을 고민하는 성인 얼굴의 보습 보조 토너. 유분·민감도별 적합 강도 미확인.",
+        "objectiveHydration": "판테놀 성분 인체시험은 보습 방향의 근거다. 국내 200mL 완제품의 객관적 수분량·TEWL은 미확인.",
+        "perceivedHydration": "허용된 동일 처방 후기 표본 미확인.",
+        "textureAndFinish": "공식 에센스 토너. 가벼움과 끈적임, 피부별 체감은 미확인."
+      },
+      "actives": {
+        "verified": [
+          "판테놀",
+          "글리세린",
+          "프로판다이올",
+          "마데카소사이드"
+        ],
+        "purpose": "보습 보조 및 장벽 관리 용도. 5% 판테놀을 포함한 공식 고시와 성분 수준 인체 맥락을 확인했고, 완제품의 진정·자극 결과는 미확인.",
+        "concentration": "판테놀 5% 공식 표시. 다른 활성 성분 농도 미공개.",
+        "application": "세안 뒤 얼굴에 바르고 씻어내지 않는 에센스 토너."
+      },
+      "studies": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "doi": "10.1055/s-0031-1300268",
+          "scope": "무작위 이중눈가림 기제 대조 인체시험. 지질친화적 기제 두 종류에 덱스판테놀을 배합해 7일 적용했고 기제 대조군보다 각질층 수분이 증가하고 TEWL이 감소했다.",
+          "limit": "공개 초록에는 표본수·부위·농도·일별 도포량·수치가 나오지 않는다. 비교 기제가 다른 완제품의 정량적 보습·민감 피부 적합도 또는 체감으로 승계할 수 없다."
+        }
+      ],
+      "caution": "공식 고시의 사용 중 이상 반응 및 상처 부위 주의를 기록했다. 민감 피부와 병용 자극에 대한 동일 처방 자료는 미확인.",
+      "reviews": {
+        "platforms": [
+          "올리브영",
+          "글로우픽"
+        ],
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "공개 상품 식별만 확인했다. 개별 후기 검토·채택·제외는 0이고, 동의·기간·본품 처방 확인 전 점수 및 중복/광고/제공 건수 미산출."
       }
     }
   ]
