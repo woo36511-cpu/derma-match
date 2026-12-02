@@ -58,12 +58,17 @@ const expectCollapsed = name => expect(screen.getByText(name, { selector: "summa
 const records = () => JSON.parse(localStorage.getItem(JOURNEY_HISTORY_KEY) || "[]");
 const values = Object.fromEntries(skinSurveyQuestions.map(q => [q.id, q.type === "multi" ? [q.options[0].label] : q.options[0].label]));
 beforeEach(() => { localStorage.clear(); window.history.replaceState({}, "", "/"); });
-function baseSurvey(overrides = {}, { setup } = {}) {
+function baseSurvey(overrides = {}, { setup, allowSurveyReview } = {}) {
   if (setup) {
     click(/지금 쓰는 화장품 찾기/);
     setup();
   }
   click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
+  if (allowSurveyReview) {
+    const checkbox = screen.getByRole("checkbox", { name: "설문 자료 수집·이용에 동의해요 (선택)" });
+    expect(checkbox).not.toBeChecked();
+    fireEvent.click(checkbox);
+  }
   expect(screen.queryByRole("searchbox", { name: "브랜드나 제품명" })).not.toBeInTheDocument();
   const observed = { skinChange: "steady", observedOil: "tzone", routineOilTiming: overrides.observedOil ?? "tzone", routineDryTiming: "none", drynessArea: "none", moisturizerUse: "comfortable", reactionPattern: "none", washResponse: "comfortable", surfaceObservation: "normal", pricePreference: "any", ...overrides };
   const answers = Object.fromEntries([...observationQuestions, ...adaptiveSupportQuestions, pricePreferenceQuestion].map(q => [q.id, q.options.find(o => o.value === (observed[q.id] ?? "unknown"))?.label]));
@@ -147,11 +152,27 @@ test("main flow preserves skin-type survey, saves five basic categories, and reo
   expect(screen.queryByRole("region", { name: "일반의약품 후보" })).not.toBeInTheDocument();
   expect(Object.keys(records()[0].routine)).toEqual(["cleanser", "toner", "serum", "cream", "sunscreen"]);
   expect(records()[0].source).toBe("simple");
+  expect(records()[0]).not.toHaveProperty("surveyReviewConsent");
   expect(records()[0].result.observationAssessment.evidence).toContain("이마·코에 유분, 볼에는 적음");
   expect(records()[0].skinMeasurement.values.acneActivity).toBeNull();
   cleanup(); render(<App />); click("최근 결과 다시 보기");
   expect(screen.getByRole("heading", { name: "피부타입에 맞는 기본 루틴이면 충분해요." })).toBeInTheDocument();
   expect(records()).toHaveLength(1);
+});
+test("survey review consent is optional at the first question and can be withdrawn after reopening the result", () => {
+  render(<App />);
+  baseSurvey({}, { allowSurveyReview: true });
+  expect(screen.queryByRole("checkbox", { name: /설문 자료 수집/ })).not.toBeInTheDocument();
+  extraCare({ concern: "none" });
+  const saved = records()[0];
+  expect(saved.surveyReviewConsent).toMatchObject({
+    version: "survey-product-review-v1", grantedAt: expect.any(String), expiresAt: expect.any(String),
+  });
+  cleanup(); render(<App />); click("최근 결과 다시 보기");
+  click("설문 자료 활용 동의 철회");
+  expect(screen.getByText("설문 자료 활용 동의를 철회했어요.")).toBeInTheDocument();
+  expect(records()[0]).toMatchObject({ id: saved.id, surveyAnswers: saved.surveyAnswers,
+    surveyReviewConsent: { withdrawnAt: expect.any(String) } });
 });
 test("a first survey keeps a comfortable serum, prioritizes a heavy moisturizer and folds away the second choice", () => {
   render(<App />);

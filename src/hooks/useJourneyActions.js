@@ -20,6 +20,7 @@ import { buildUsageReliability } from "../utils/usageReliability";
 export function useJourneyActions({
   symptomAssessment, beginSymptomCheck, clearSymptomAssessment,
   surveyAnswers,
+  surveyReviewConsent,
   mainConcern,
   issueAnswers,
   surveyResult,
@@ -77,6 +78,7 @@ export function useJourneyActions({
       type: "initial_survey",
 
       surveyAnswers,
+      ...(surveyReviewConsent && { surveyReviewConsent }),
       mainConcern,
       issueAnswers,
 

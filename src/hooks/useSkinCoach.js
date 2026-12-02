@@ -75,6 +75,23 @@ export function useSkinCoach() {
   const isBrowserBackRef = useRef(false);
   const [baseLevel, setBaseLevel] = useState(5);
   const [surveyAnswers, setSurveyAnswers] = useState({});
+  const [surveyConsentDraft, setSurveyConsentDraft] = useState(null);
+  const [surveyConsentError, setSurveyConsentError] = useState("");
+  const surveyReviewConsent = surveyConsentDraft?.ownerKey === ownerKey ? surveyConsentDraft.grant : null;
+  const agreeToSurveyReview = checked => {
+    if (!checked) {
+      setSurveyConsentDraft(null);
+      return;
+    }
+    const grantedAt = new Date();
+    const expiresAt = new Date(grantedAt);
+    expiresAt.setUTCFullYear(grantedAt.getUTCFullYear() + 1);
+    setSurveyConsentDraft({ ownerKey, grant: {
+      version: "survey-product-review-v1",
+      grantedAt: grantedAt.toISOString(),
+      expiresAt: expiresAt.toISOString(),
+    } });
+  };
   const [surveyIndex, setSurveyIndex] = useState(0);
   const [skinPhotoFeatures, setSkinPhotoFeatures] = useState([]);
   const [simpleMode, setSimpleMode] = useState(false);
@@ -189,6 +206,8 @@ export function useSkinCoach() {
   useEffect(() => {
     setStep("start");
     setSimpleMode(false); setSimpleRecord(null);
+    setSurveyConsentDraft(null);
+    setSurveyConsentError("");
     setSkinPhotoFeatures([]);
     setActiveJourneyId(null);
     setViewJourneyId(null);
@@ -647,6 +666,8 @@ export function useSkinCoach() {
 
   const resetFlow = () => {
     setSimpleMode(false); setSimpleRecord(null);
+    setSurveyConsentDraft(null);
+    setSurveyConsentError("");
     setSkinPhotoFeatures([]);
     setFeedbackDraft(null);
     setAnswers({});
@@ -757,6 +778,7 @@ export function useSkinCoach() {
     beginSymptomCheck: symptomCheck.begin,
     clearSymptomAssessment: symptomCheck.clearAssessment,
     surveyAnswers,
+    surveyReviewConsent,
     mainConcern,
     issueAnswers,
     surveyResult,
@@ -802,12 +824,15 @@ export function useSkinCoach() {
 
   const startCheckedFlow = destination => {
     setSimpleMode(false); setSimpleRecord(null);
+    setSurveyConsentDraft(null);
     setSkinPhotoFeatures([]);
     symptomCheck.begin(destination);
   };
 
   const startSimpleSkinCare = () => {
     setSimpleMode(true); setSimpleRecord(null);
+    setSurveyConsentDraft(null);
+    setSurveyConsentError("");
     setSkinPhotoFeatures([]);
     setSurveyAnswers({}); setSurveyIndex(0); setMainConcern(""); setIssueAnswers({});
     setActiveJourneyId(null); setStep("skinPhotoStart");
@@ -818,14 +843,35 @@ export function useSkinCoach() {
     setStep("survey");
   };
   const saveSimpleSkinRecord = record => {
-    persistRecord(record);
-    setSimpleRecord(record); setActiveJourneyId(record.journeyId); setViewJourneyId(null);
+    const existing = simpleRecord?.id === record.id ? simpleRecord.surveyReviewConsent : null;
+    const consent = existing ?? surveyReviewConsent;
+    const updated = consent ? { ...record, surveyReviewConsent: consent } : record;
+    persistRecord(updated);
+    setSimpleRecord(updated); setActiveJourneyId(record.journeyId); setViewJourneyId(null);
+  };
+  const visibleSurveyConsentRecord = step === "simpleCare" ? simpleRecord :
+    ["surveyResult", "savedRecheck"].includes(step) ? savedSurvey : null;
+  const withdrawSurveyReview = () => {
+    if (!visibleSurveyConsentRecord?.surveyReviewConsent || visibleSurveyConsentRecord.surveyReviewConsent.withdrawnAt) return;
+    const updated = { ...visibleSurveyConsentRecord, surveyReviewConsent: {
+      ...visibleSurveyConsentRecord.surveyReviewConsent, withdrawnAt: new Date().toISOString(),
+    } };
+    try {
+      persistRecord(updated);
+      if (step === "simpleCare") setSimpleRecord(updated);
+      setSurveyConsentDraft(null);
+      setSurveyConsentError("");
+    } catch {
+      setSurveyConsentError("동의 철회를 저장하지 못했어요. 다시 시도해 주세요.");
+    }
   };
   const latestSavedRecheck = savedSurvey && sortJourneyRecords(storedHistory).reverse().find(record =>
     record.type === "feedback" && !record.assessmentOnly && record.nextState && record.routine &&
     record.journeyId === (savedSurvey.journeyId || savedSurvey.id) && record.savedAt >= savedSurvey.savedAt);
   const openSavedSurveyResult = () => {
     setSkinPhotoFeatures([]);
+    setSurveyConsentDraft(null);
+    setSurveyConsentError("");
     if (latestSavedRecheck) {
       setActiveJourneyId(latestSavedRecheck.journeyId);
       setStep("savedRecheck");
@@ -843,6 +889,8 @@ export function useSkinCoach() {
 
   return {
     skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
+    surveyReviewConsent, agreeToSurveyReview, withdrawSurveyReview, surveyConsentError,
+    savedSurveyReviewConsent: visibleSurveyConsentRecord?.surveyReviewConsent,
     symptomCheck, concernCheck, moisturizerObservation, routineSafety, feedbackSafety, quickSafety, startSymptomRecheck,
     continueFeedback: () => feedbackNeedsSymptomReview(answers) ? symptomCheck.begin("recheck") : setStep("recheck"),
     account,
