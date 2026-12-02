@@ -370,6 +370,8 @@ export default function App() {
 
         {step === "recheck" && (
           <RecheckScreen
+            key={account.user?.id ?? "guest"}
+            experienceUserId={account.user?.is_anonymous ? null : account.user?.id}
             questions={feedbackQuestionsForSkin}
             feedbackSurveyAnswers={feedbackSurveyAnswers}
             handleFeedbackSurveyAnswer={handleFeedbackSurveyAnswer}

@@ -4,7 +4,11 @@ import { DetailDisclosure } from "../components/DetailDisclosure";
 import { SectionTitle } from "../components/SectionTitle";
 import { skinSurveyQuestions } from "../data/skinSurvey";
 import { PrimaryButton } from "../components/PrimaryButton";
-import React from "react";
+import { useState } from "react";
+import { AesturaExperienceQuestions } from "../components/AesturaExperienceQuestions";
+import { saveAesturaExperience, withdrawAesturaExperience } from "../services/aesturaExperience";
+
+const emptyExperience = { used: "", purchaseSource: "unsure", lightweight: "", moisturizingFeel: "", consented: false };
 
 export function RecheckScreen({
   questions = skinSurveyQuestions,
@@ -12,7 +16,51 @@ export function RecheckScreen({
   handleFeedbackSurveyAnswer,
   saveFeedbackResult,
   feedbackSurveyComplete,
+  experienceUserId,
 }) {
+  const [draft, setDraft] = useState(emptyExperience);
+  const [busy, setBusy] = useState(false);
+  const [status, setStatus] = useState("");
+  const [failedToSave, setFailedToSave] = useState(false);
+
+  const changeExperience = (field, value) => {
+    setDraft(previous => ({ ...(field === "used" && value !== "yes" ? emptyExperience : previous), [field]: value }));
+    setStatus("");
+    setFailedToSave(false);
+  };
+
+  const saveWithExperience = async () => {
+    if (!feedbackSurveyComplete || busy) return;
+    if (experienceUserId && draft.used === "yes" && draft.consented && (draft.lightweight || draft.moisturizingFeel)) {
+      setBusy(true);
+      try {
+        if (!await saveAesturaExperience(experienceUserId, draft)) throw new Error("Could not save product experience");
+      } catch {
+        setStatus("사용감 답변을 저장하지 못했어요. 다시 시도하거나 사용감 없이 재검사를 저장할 수 있어요.");
+        setFailedToSave(true);
+        return;
+      } finally {
+        setBusy(false);
+      }
+    }
+    saveFeedbackResult();
+  };
+
+  const withdrawExperience = async () => {
+    if (!experienceUserId || busy) return;
+    setBusy(true);
+    try {
+      if (!await withdrawAesturaExperience(experienceUserId)) throw new Error("Could not withdraw product experience");
+      setDraft(emptyExperience);
+      setFailedToSave(false);
+      setStatus("이전에 보낸 사용감 답변을 철회했어요.");
+    } catch {
+      setStatus("철회 요청을 처리하지 못했어요. 다시 시도해 주세요.");
+    } finally {
+      setBusy(false);
+    }
+  };
+
   return (
     <section>
       <SectionTitle
@@ -77,15 +125,25 @@ export function RecheckScreen({
             </div>
           );
         })}
+        {experienceUserId && <AesturaExperienceQuestions
+          draft={draft}
+          onChange={changeExperience}
+          onWithdraw={withdrawExperience}
+          busy={busy}
+          status={status}
+        />}
       </div>
 
-      <div className="mt-10 flex justify-center">
+      <div className="mt-10 flex flex-wrap justify-center gap-3">
         <PrimaryButton
-          onClick={saveFeedbackResult}
-          disabled={!feedbackSurveyComplete}
+          onClick={saveWithExperience}
+          disabled={!feedbackSurveyComplete || busy}
         >
           변화 저장하고 다음 추천 보기
         </PrimaryButton>
+        {failedToSave && <button type="button" className="care-secondary" onClick={saveFeedbackResult} disabled={busy || !feedbackSurveyComplete}>
+          사용감 건너뛰고 재검사 저장
+        </button>}
       </div>
     </section>
   );
