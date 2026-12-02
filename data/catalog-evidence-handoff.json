@@ -5684,6 +5684,316 @@
         "scoringCandidate": false
       },
       "limitations": "이용 허용과 현재 국내 동일 처방의 리뷰 집합을 확인할 수 없어 조회는 상품 메타데이터와 공개 정책 범위로 제한했다. 후기 본문 확인·채택 각 0건. 중복·제공·광고·버전 불명 제외 수와 의견 빈도는 산출할 수 없다."
+    },
+    {
+      "lookupId": "lookup:medipeel:2687",
+      "domesticSku": "2687",
+      "name": "메디필 레드 락토 콜라겐 클리어 폼 클렌저 2.0",
+      "volume": "300ml",
+      "formulaVersion": "sha256:4586803fdb2df6d869e1a0f1fb189469e009430b4fda293d70b4f0b0751a39a7",
+      "checkedAt": "2026-12-02T06:38:01.453Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://medipeel.co.kr/product/detail.html?product_no=2687",
+          "kind": "official_domestic_listed_300ml_main_unit"
+        },
+        {
+          "url": "https://medipeel.co.kr/member/agreement.html",
+          "kind": "official_shop_terms"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
+          "kind": "public_retail_300ml_promotional_listing_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/legal.do",
+          "kind": "review_platform_rights_notice"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f7a4005108a8fd910c33f949c7816fea85ca4d4d/data/catalog-recheck-ledger.json",
+          "kind": "reused_main_identity_and_formula_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f7a4005108a8fd910c33f949c7816fea85ca4d4d/data/product-discovery-review-ledger.json",
+          "kind": "reused_product_discovery_review_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_catalog_queue_and_formula_review"
+        }
+      ],
+      "findings": {
+        "candidateId": "oy-A000000184643",
+        "sourceKey": "oliveyoung:A000000184643",
+        "identityEvidenceCheckedAt": "2026-12-02",
+        "identity": "2687 및 별도 공식 판매 고시에 적힌 300mL 본품의 표시 전성분 68개 배열을 원장에서 재사용했다. 공식 수집 큐의 lookup:medipeel:2687은 용량 300mL이고 자동 전성분 결과는 full_formula_or_identity_unconfirmed다. 올리브영 항목은 300mL+해면 기획으로 출고 GTIN·라벨 미확인. 15mL·120mL와 합치지 않는다.",
+        "platforms": [
+          {
+            "platform": "메디필 공식몰",
+            "url": "https://medipeel.co.kr/product/detail.html?product_no=2687",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "300mL 본품 고시만 확인. 공식몰 이용약관에서 외부 사용감 집계 허용 또는 승인 API를 확인하지 못했다. 판매 구성별 후기 분리 미확인."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "상품 식별 메타데이터만 확인. 법적고지의 사전 동의 범위 및 공개 정책에서 외부 집계 허용 또는 승인 API를 확인하지 못했다. 해당 기간의 출고 처방과 후기의 연결도 미확인."
+          }
+        ],
+        "reviewScoringMatch": {
+          "eligibleExactApproval": null,
+          "formulaReviewedAt": null,
+          "volume": "300ml",
+          "note": "최신 main에서 해당 lookup ID의 후기 연동 승인 및 검수 일시 미확인."
+        },
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "동일 국내 처방·용량과 이용 허용이 연결되는 후기 원문 미열람. 기간·중복·제공·광고·버전 불명 제외 수 미산출. 가벼움과 체감 보습감은 미확인. 기획과 단품의 후기 기간·형식·피부 상태 차이를 산출할 수 없다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "48589",
+      "name": "에스트라 테라크네365 클리어 딥 클렌징 폼",
+      "volume": "200g",
+      "formulaVersion": "sha256:800407d291a006763c06cf650f0972b71f7952937f0b2c55f97c14502ee23993",
+      "checkedAt": "2026-12-02T06:38:01.453Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+          "kind": "official_domestic_single_unit_48589"
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1077",
+          "kind": "official_domestic_brand_identity_1077"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+          "kind": "official_review_service_purpose"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767",
+          "kind": "public_retail_listing_metadata"
+        },
+        {
+          "url": "https://www.glowpick.com/products/147534",
+          "kind": "public_packaging_renewal_listing_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/legal.do",
+          "kind": "review_platform_rights_notice"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f7a4005108a8fd910c33f949c7816fea85ca4d4d/data/catalog-recheck-ledger.json",
+          "kind": "reused_main_identity_and_formula_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f7a4005108a8fd910c33f949c7816fea85ca4d4d/data/product-discovery-review-ledger.json",
+          "kind": "reused_product_discovery_review_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_catalog_queue_and_formula_review"
+        }
+      ],
+      "findings": {
+        "candidateId": "oy-A000000152767",
+        "sourceKey": "oliveyoung:A000000152767",
+        "identityEvidenceCheckedAt": "2026-12-02",
+        "identity": "아모레몰 공식 SKU 48589와 제조사 1077은 국내 200g 얼굴 세안제다. 카탈로그 이력 ID 54에 연결되는 공식 표시 전성분 17개 배열만 재사용했다. 올리브영 출고 로트와 연결되지 않는다.",
+        "renewalSignal": "글로우픽 공개 제품 설명은 포장 리뉴얼을 표시한다. 시행일·구신 처방·후기별 용량과 구매 제품 버전은 미확인이므로 기간을 나누거나 합산하지 않았다.",
+        "platforms": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공식 200g 상품 고시 및 리뷰서비스의 자체 이용 목적만 확인. 디얼신스 외부 집계 허용 또는 승인 API 미확인."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "상품 식별 메타데이터만 확인. 법적고지의 사전 동의 범위 및 공개 정책에서 외부 집계 허용 또는 승인 API를 확인하지 못했다. 해당 기간의 출고 처방과 후기의 연결도 미확인."
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/147534",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "포장 리뉴얼 표기만 확인. 외부 집계 허용·시행일·후기별 처방 기간 미확인."
+          }
+        ],
+        "reviewScoringMatch": {
+          "eligibleExactApproval": false,
+          "formulaReviewedAt": null,
+          "catalogAuditReviewedAt": "2026-12-01",
+          "volume": "200g",
+          "note": "최신 main 카탈로그 이력 ID 54는 recheck_hold. 기존 검수일은 후기 승인에 연결할 수 없다."
+        },
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "동일 국내 처방·용량과 이용 허용이 연결되는 후기 원문 미열람. 기간·중복·제공·광고·버전 불명 제외 수 미산출. 가벼움과 체감 보습감은 미확인. 포장 변경 표시는 처방 변경 여부를 확인하는 증거로 사용하지 않았다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "4712",
+      "name": "라로슈포제 시카플라스트 로션 B5",
+      "volume": "200ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T06:38:01.453Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4712.do",
+          "kind": "official_domestic_single_sku_4712_index_metadata"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/m/product/view/4847.do",
+          "kind": "official_domestic_200ml_main_unit_disclosure_with_50ml_gift"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/noDev/agreement.do",
+          "kind": "official_shop_terms"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159921",
+          "kind": "public_retail_200ml_listing_metadata"
+        },
+        {
+          "url": "https://www.glowpick.com/products/150132",
+          "kind": "public_product_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/legal.do",
+          "kind": "review_platform_rights_notice"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f7a4005108a8fd910c33f949c7816fea85ca4d4d/data/catalog-recheck-ledger.json",
+          "kind": "reused_main_identity_and_formula_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f7a4005108a8fd910c33f949c7816fea85ca4d4d/data/product-discovery-review-ledger.json",
+          "kind": "reused_product_discovery_review_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_catalog_queue_and_formula_review"
+        }
+      ],
+      "findings": {
+        "candidateId": "oy-A000000159921",
+        "sourceKey": "oliveyoung:A000000159921",
+        "identityEvidenceCheckedAt": "2026-12-02T02:50:26.866Z",
+        "identity": "국내 공식 단품 4712의 200mL 제품명과 용량은 공식 공개 색인에 있다. 공식 4847 기획의 200mL 본품 14개 고시는 재대조했다. 4712 데스크톱·모바일 재확인 때 읽을 수 있는 상세 본문을 확보하지 못했다. 당시 원장과 4847의 성분 연결은 식별 참고이며 4712 현행 출고와 후기의 처방 버전은 미연결이다. 50mL 증정품과 B5+ 밤을 분리한다.",
+        "referenceFormulaHash": "sha256:85c4528e23ab960eaafe23a2089e5ec9f3370df64cac896c1dee701b3b7ade4d",
+        "platforms": [
+          {
+            "platform": "라로슈포제 공식몰",
+            "url": "https://www.larocheposay.co.kr/product/view/4712.do",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "공식 단품 색인과 기획 본품 고시만 확인. 단품 원문 재확인 불가 및 외부 집계 허용 미확인."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159921",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "상품 식별 메타데이터만 확인. 법적고지의 사전 동의 범위 및 공개 정책에서 외부 집계 허용 또는 승인 API를 확인하지 못했다. 해당 기간의 출고 처방과 후기의 연결도 미확인."
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/150132",
+            "from": null,
+            "through": null,
+            "inspected": 0,
+            "accepted": 0,
+            "excluded": {
+              "duplicates": null,
+              "advertising": null,
+              "provided": null,
+              "unknownVersion": null
+            },
+            "reason": "제품명만 대조. 표시된 요약은 개별 후기의 처방·용량·기간과 연결되지 않으며 외부 집계 허용 미확인."
+          }
+        ],
+        "reviewScoringMatch": {
+          "eligibleExactApproval": null,
+          "formulaReviewedAt": null,
+          "volume": "200ml",
+          "note": "최신 main의 정확한 lookup ID·후기 승인 일시 미확인."
+        },
+        "lightweight": null,
+        "moisturizingFeel": null,
+        "scoringCandidate": false
+      },
+      "limitations": "동일 국내 처방·용량과 이용 허용이 연결되는 후기 원문 미열람. 기간·중복·제공·광고·버전 불명 제외 수 미산출. 가벼움과 체감 보습감은 미확인. 4847 본품 고시를 4712의 현행 처방 승인으로 사용하지 않았다."
     }
   ]
 }
