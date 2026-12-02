@@ -16,6 +16,13 @@ test("official listings can be found and recorded but do not imply formula verif
   for (const level of [2, 5, 8]) expect(Object.values(buildDynamicRoutine(level).products).every(p => p === null || typeof p.id === "number")).toBe(true);
 });
 
+test("Zeroid's manually sourced Korean 240ml single item resolves by its stable search ID", () => {
+  const result = getRoutineLookupProduct("lookup:zeroid:325");
+  expect(result).toMatchObject({ brand: "제로이드", category: "cleanser", volume: "240ml", listingOnly: true, formulaVerified: false });
+  expect(searchRoutineProducts("제로이드 포밍 클렌저 240ml").matches).toEqual([result]);
+  expect(getReviewedRoutineProduct(result)).toBeNull();
+});
+
 test.each([
   [116, "lookup:numbuzin:26", "넘버즈인 1번 판토텐산 액티브 수딩크림 80ml", "80ml", "cream", "넘버즈인"],
   [117, "lookup:numbuzin:28", "넘버즈인 1번 판토텐산 액티브업 수딩세럼 50ml", "50ml", "serum", "넘버즈인"],
