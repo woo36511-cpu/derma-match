@@ -140,3 +140,19 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:cosrx:375", "30ml", 24, "병풀뿌리추출물(8,104ppm)"],
+  ["lookup:cosrx:671", "20ml", 43, "소듐하이알루로네이트"],
+])("the Korean COSRX serum disclosure matches the existing lookup %s", (id, volume, count, marker) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "serum", volume });
+  expect(searchRoutineProducts(`${product.name} ${volume}`, 12, false, ["serum"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain(marker);
+  expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("serum", 5).some(candidate => candidate.id === id)).toBe(false);
+});
