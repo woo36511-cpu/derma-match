@@ -2802,29 +2802,307 @@
         "reusedIdentityCheckedAt": "2026-12-02"
       },
       "limitations": "공식 본품의 품절 해제 및 75mL 단품 주문 경로 확인. 기존 사진 유지."
-    }
-  ],
-  "nextTargets": [
+    },
+    {
+      "lookupId": "lookup:numbuzin:24",
+      "productId": 22,
+      "domesticSku": "24 / P000000Y000A",
+      "name": "넘버즈인 1번 진정 맑게담은 청초토너",
+      "volume": "300mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
+          "kind": "official_kr_single_item_detail",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1133558495",
+          "kind": "existing_ledger_single_item_comparison_source",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/product/big/20260713/2483863d86999bbe8a72c1ff8533e707.jpg",
+          "kind": "official_current_front_identity_reference",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://link.coupang.com/a/gmSZ7XALds",
+          "kind": "existing_affiliate_search_redirect_excluded",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "purchaseUrl": "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
+        "purchaseType": "official",
+        "identityMatch": "기존 제품 ID 22가 내부 lookup 24의 국내 공식 300mL 단품과 일치한다. 기존 검수 원장의 리필 기획과 비교한 공식·GS 단품 근거를 재사용했다.",
+        "imageValidation": "기존 카드에서 보이는 로컬 번들 /products/numbuzin-toner.webp 정상 디코딩 및 공식 앞면 디자인 일치. 변경 없음.",
+        "availability": "공식 HTTP 200, InStock, 품절 숨김 및 구매하기, 단일 옵션 P000000Y000A 재고 양수. 기존 제휴 단축 URL은 쿠팡 검색으로 리다이렉트.",
+        "reusedIdentitySource": "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
+        "reusedIdentityCheckedAt": "2026-12-02"
+      },
+      "limitations": "기록한 판매 상세는 국내 300mL 단품에 한정. 300mL 리필 기획은 출고 라벨 미확인 상태."
+    },
+    {
+      "lookupId": "lookup:isntree:56",
+      "productId": 64,
+      "domesticSku": "56 / P00000CE000D",
+      "name": "이즈앤트리 초저분자 히아루론산 토너",
+      "volume": "300mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/",
+          "kind": "official_kr_single_item_detail",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://isntree.com/web/product/extra/small/202608/06bb278bd0767f0a8dfc90d7c6bd9511.png",
+          "kind": "existing_manufacturer_front_identity_reference",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "purchaseUrl": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/",
+        "purchaseType": "official",
+        "identityMatch": "내부 lookup 56과 정규 검색 ID 64의 공식 300mL 국내 단품 이름·규격을 대조했다. 현행 공식 구매 옵션은 P00000CE000D 단일.",
+        "imageValidation": "운영 카드에 쓰이는 /products/catalog-64.webp는 640×640 정상 디코딩. 공식 자료와 같은 파란 용기 전면을 유지.",
+        "availability": "공식 HTTP 200, InStock, 일반 구매 버튼 및 단일 옵션 is_selling=T, is_display=T. 일반 쿠팡 판매 상세 현재 구매 확인 불가.",
+        "reusedIdentitySource": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/",
+        "reusedIdentityCheckedAt": "2026-12-02"
+      },
+      "limitations": "별도 200mL 리필 기획과 타 판매처 성분 고시 차이는 기존 인계에 따름."
+    },
+    {
+      "lookupId": "lookup:yonka:13",
+      "domesticSku": "13 / 1000431666",
+      "name": "용카 젤 네또양",
+      "volume": "200mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://yonka.co.kr/product/%EC%A0%A4-%EB%84%A4%EB%98%90%EC%96%91-200ml/13/",
+          "kind": "official_domestic_sku",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000431666",
+          "kind": "domestic_retailer_exact_single_offer",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://yonka.co.kr/web/product/medium/202503/0329fab2494cd06b02dc3bcdf722af1c.jpg",
+          "kind": "existing_manufacturer_front",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "purchaseUrl": "https://www.kurly.com/goods/1000431666",
+        "purchaseType": "retailer",
+        "identityMatch": "공식 13의 젤 타입 200mL 단품과 원장의 국내 책임판매업자 더말프로, 컬리 고시 1000431666, 200mL 및 같은 전면을 재확인.",
+        "imageValidation": "기존 공식 제품 전면 HTTP 200 JPEG 600×600 디코딩, 컬리 상품 사진과 용기·라벨 일치.",
+        "availability": "컬리 단품 HTTP 200, InStock, isSoldOut=false, isPurchaseStatus=true 및 장바구니 버튼. 공식몰은 사은품 선택 필수.",
+        "reusedIdentitySource": "https://yonka.co.kr/product/%EC%A0%A4-%EB%84%A4%EB%98%90%EC%96%91-200ml/13/",
+        "reusedIdentityCheckedAt": "2026-12-02"
+      },
+      "limitations": "75mL 및 래 네또양 밀크 클렌저와 별도."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000154644",
+      "sourceKey": "oliveyoung:A000000154644",
+      "domesticSku": "A000000154644 / 8809738608357",
+      "name": "라운드랩 1025 독도 클렌저",
+      "volume": "250mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644",
+          "kind": "domestic_retailer_exact_single_offer",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015464409ko.jpg?l=ko",
+          "kind": "retailer_single_front_gallery_photo",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015464409ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644",
+        "purchaseType": "retailer",
+        "identityMatch": "발견 대기열 및 원장 후보와 국내 판매처 상품번호·공개 표준코드·250mL 단품 일치. 150mL 공식 카드와 별개.",
+        "imageValidation": "구매 상세의 같은 SKU 갤러리에서 증정·수상 삽입이 없는 단품 전면 09 이미지 선정. HTTP 200 JPEG 1000×1000 디코딩.",
+        "availability": "올리브영 원문 HTTP 200과 soldOutFlag=false, 바로구매 표시.",
+        "reusedIdentitySource": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644",
+        "reusedIdentityCheckedAt": "2026-12-02"
+      },
+      "limitations": "운영에서 250mL 전용 SKU와 일치 확인 후 연결. 150mL나 기획 구성에 재사용하지 않는다."
+    },
     {
       "lookupId": "lookup:thepurelotus:1000000014",
-      "reason": "같은 공식 고시의 사용기한 2026-07-10 재확인. 현행 출고분 고시 확인 뒤 구매 연결.",
-      "lastCheckedAt": "2026-12-02T15:37:54+09:00"
+      "domesticSku": "1000000014",
+      "name": "더퓨어로터스 연꽃잎 알로에 진정세럼",
+      "volume": "70mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000014",
+          "kind": "official_single_domestic_offer_expiry_passed",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000014/image/detail/1000000014_detail_389.jpg",
+          "kind": "existing_official_single_front",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000564405662",
+          "kind": "domestic_alternate_availability_check",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000014/image/detail/1000000014_detail_389.jpg",
+        "imageValidation": "기존 공식 단품 정면 1000×1000 HTTP 200 디코딩 확인.",
+        "identityMatch": "기존 국내 공식 SKU와 용량·앞면 확인 기록을 재사용.",
+        "availability": "공식 고시 사용기한 2026-07-10 유지. 신세계몰 원문 soldoutYn=Y.",
+        "reusedIdentitySource": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000014",
+        "reusedIdentityCheckedAt": "2026-12-02T12:45:27+09:00"
+      },
+      "limitations": "공식 또는 국내 단품 판매 상세에 유효한 출고 기한과 재고가 함께 확인되면 구매 링크 연결."
     },
     {
       "lookupId": "lookup:thepurelotus:1000000016",
-      "reason": "같은 공식 고시의 사용기한 2026-11-26 재확인. 현행 출고분 고시 확인 뒤 구매 연결.",
-      "lastCheckedAt": "2026-12-02T15:37:54+09:00"
+      "domesticSku": "1000000016",
+      "name": "더퓨어로터스 제주 연꽃잎 에센스 로션",
+      "volume": "125mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000016",
+          "kind": "official_single_domestic_offer_expiry_passed",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000016/image/detail/1000000016_detail_284.jpg",
+          "kind": "existing_official_single_front",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000612419757",
+          "kind": "domestic_alternate_availability_check",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.29cm.co.kr/products/83946",
+          "kind": "domestic_alternate_same_past_expiry",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000016/image/detail/1000000016_detail_284.jpg",
+        "imageValidation": "기존 공식 단품 정면 1000×1000 HTTP 200 디코딩 확인.",
+        "identityMatch": "기존 국내 공식 SKU와 용량·앞면 확인 기록을 재사용.",
+        "availability": "공식 고시 사용기한 2026-11-26 유지. 신세계몰 soldoutYn=N이나 29CM·신세계몰 모두 같은 기한을 고시.",
+        "reusedIdentitySource": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000016",
+        "reusedIdentityCheckedAt": "2026-12-02T12:45:27+09:00"
+      },
+      "limitations": "공식몰·29CM·신세계몰의 새 출고 배치 사용기한 확인 후 구매 링크 연결."
     },
     {
       "lookupId": "lookup:etude:31625",
-      "reason": "SSG 단품 soldoutYn=N. 제품 대표 이미지 서버 403 및 판매 SKU의 동일 국내 포장·처방 미확인. 브랜드몰 또는 동일 국내 단품 재확인.",
-      "lastCheckedAt": "2026-12-02T15:37:54+09:00"
+      "domesticSku": "31625",
+      "name": "에뛰드 순정 약산성 클렌징 워터",
+      "volume": "320ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-%ed%81%b4%eb%a0%8c%ec%a7%95-%ec%9b%8c%ed%84%b0-320ml/",
+          "kind": "official_domestic_identity",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.etude.com/wp-content/uploads/2022/07/SJ_cleansing_water_01-430x430.jpg",
+          "kind": "existing_official_single_front",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000039856235",
+          "kind": "domestic_brand_retail_single_version_unconfirmed",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.etude.com/wp-content/uploads/2022/07/SJ_cleansing_water_01-430x430.jpg",
+        "identityMatch": "공식 원장 31625·320mL와 SSG 판매 상세의 이름·용량·코스비전/에뛰드 표기 및 앞면이 일치한다. 판매 고시는 전성분을 상세설명으로 표기하고 이 판매 품번을 국내 동일 표시 버전과 연결하는 코드·출고 라벨 미확인.",
+        "availability": "SSG soldoutYn=N 및 바로구매 표시. 기존 대표 사진과 SSG 대표 사진 HTTP 200 및 디코딩 확인.",
+        "reusedIdentitySource": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-%ed%81%b4%eb%a0%8c%ec%a7%95-%ec%9b%8c%ed%84%b0-320ml/",
+        "reusedIdentityCheckedAt": "2026-12-01"
+      },
+      "limitations": "국내 동일 표시 SKU의 바코드 또는 판매 출고 라벨 확인 뒤 연결. 기존 공식 대표 사진 유지."
     },
     {
       "lookupId": "lookup:iope:22",
-      "lastCheckedAt": "2026-12-02T15:37:54+09:00",
-      "reason": "현재 아모레몰 상품명이 다르고 대표 포장도 차이. 기존 맨 컴파운드 50mL 국내 SKU 및 판매 재확인."
-    },
+      "domesticSku": "22 / 111132105",
+      "name": "아이오페 맨 컴파운드 선 스크린",
+      "volume": "50mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T19:43:58+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+          "kind": "official_domestic_old_sku",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.iope.com/web/product/medium/202604/68285f39ea0c164236a4b450804157af.png",
+          "kind": "existing_manufacturer_old_sku_front",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208692",
+          "kind": "exact_old_package_retail_out_of_stock",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001130&onlineProdSn=52299",
+          "kind": "current_replacement_package",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000367425822&siteNo=6004",
+          "kind": "retailer_current_replacement_package",
+          "checkedAt": "2026-12-02T19:43:58+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.iope.com/web/product/medium/202604/68285f39ea0c164236a4b450804157af.png",
+        "imageValidation": "기존 동일 버전 PNG HTTP 200, 560×672 정상 디코딩.",
+        "identityMatch": "기존 공식 국내 50mL 맨 컴파운드 전면과 원장의 제품 ID 재사용. 아모레몰과 신세계몰은 모두 판매명을 포맨 퍼펙트 솔루션으로 변경했고 용기 전면도 다르다.",
+        "availability": "구형 올리브영 soldOutFlag=true. 아모레몰 및 SSG의 판매 가능 상세는 새 포장.",
+        "reusedIdentitySource": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+        "reusedIdentityCheckedAt": "2026-12-02T05:51:43.197Z"
+      },
+      "limitations": "구형 국내 50mL 판매 상세·용기 확인 후 구매 링크 연결. 기존 사진 유지."
+    }
+  ],
+  "nextTargets": [
     {
       "lookupId": "lookup:iope:29",
       "lastCheckedAt": "2026-12-02T16:46:04+09:00",
@@ -2896,20 +3174,50 @@
       "sourceKey": "oliveyoung:A000000258792",
       "lastCheckedAt": "2026-12-02T18:45:06+09:00",
       "reason": "국내 신규 코드 TM20260320000152821의 500mL 카드가 운영에 등록될 때 동일 라벨·코드 확인 후 공식 사진과 구매 링크 연결."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000014",
+      "lastCheckedAt": "2026-12-02T19:43:58+09:00",
+      "reason": "공식 또는 국내 단품 판매 상세에 유효한 출고 기한과 재고가 함께 확인되면 구매 링크 연결."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000016",
+      "lastCheckedAt": "2026-12-02T19:43:58+09:00",
+      "reason": "공식몰·29CM·신세계몰의 새 출고 배치 사용기한 확인 후 구매 링크 연결."
+    },
+    {
+      "lookupId": "lookup:etude:31625",
+      "lastCheckedAt": "2026-12-02T19:43:58+09:00",
+      "reason": "국내 동일 표시 SKU의 바코드 또는 판매 출고 라벨 확인 뒤 연결. 기존 공식 대표 사진 유지."
+    },
+    {
+      "lookupId": "lookup:iope:22",
+      "lastCheckedAt": "2026-12-02T19:43:58+09:00",
+      "reason": "구형 국내 50mL 판매 상세·용기 확인 후 구매 링크 연결. 기존 사진 유지."
+    },
+    {
+      "candidateId": "oy-A000000154644",
+      "sourceKey": "oliveyoung:A000000154644",
+      "lastCheckedAt": "2026-12-02T19:43:58+09:00",
+      "reason": "운영에서 맞는 250mL 전용 SKU 확인 후 단품 사진·상세 연결."
     }
   ],
   "catalogDeployment": {
-    "checkedAt": "2026-12-02T18:51:32+09:00",
-    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/383",
-    "mergedCommit": "dd0e7419d525c150dafef89f4224f8ea5116c730",
+    "checkedAt": "2026-12-02T19:45:00+09:00",
+    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/386",
+    "mergedCommit": "f485cf83b6d7cb0ea6adeb3ce532d2c851b689ec",
     "affectedLookupIds": [
-      "lookup:torriden:2469"
+      "lookup:yonka:13"
+    ],
+    "affectedProductIds": [
+      22,
+      64
     ],
     "status": "pending_batch",
-    "reason": "최종 GitHub 검사 성공 및 main 병합 확인. 운영은 자동 배포가 꺼진 일괄 배포 절차를 유지한다. 이번 병합 커밋의 운영 배포 레코드는 없고 운영 도메인은 이전 커밋을 제공한다.",
+    "reason": "GitHub 검사 통과·main 병합 확인. 운영은 이전 커밋을 제공 중이고 이번 병합 커밋의 운영 배포 레코드는 없다. 기존 일괄 배포 대기.",
     "productionUrl": "https://dearsince.vercel.app",
     "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
-    "nextCheck": "다음 일괄 배포가 이전 대기 변경과 #383을 포함하는지 확인하고 토리든 인텐시브 250mL 검색 카드에서 기존 사진과 공식몰 단품 구매 링크를 점검."
+    "nextCheck": "다음 일괄 배포가 이전 대기 커밋과 #386을 포함한 뒤 세 검색 카드의 단품 구매 버튼 및 기존 사진 확인."
   },
   "catalogDeploymentHistory": [
     {
@@ -3032,6 +3340,19 @@
       "productionUrl": "https://dearsince.vercel.app",
       "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
       "nextCheck": "다음 일괄 운영 배포가 앞선 대기 커밋과 #381을 포함하는지 확인하고 네 카드의 단품 구매 링크와 아렌시아 3종 사진을 확인."
+    },
+    {
+      "checkedAt": "2026-12-02T18:51:32+09:00",
+      "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/383",
+      "mergedCommit": "dd0e7419d525c150dafef89f4224f8ea5116c730",
+      "affectedLookupIds": [
+        "lookup:torriden:2469"
+      ],
+      "status": "pending_batch",
+      "reason": "최종 GitHub 검사 성공 및 main 병합 확인. 운영은 자동 배포가 꺼진 일괄 배포 절차를 유지한다. 이번 병합 커밋의 운영 배포 레코드는 없고 운영 도메인은 이전 커밋을 제공한다.",
+      "productionUrl": "https://dearsince.vercel.app",
+      "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
+      "nextCheck": "다음 일괄 배포가 이전 대기 변경과 #383을 포함하는지 확인하고 토리든 인텐시브 250mL 검색 카드에서 기존 사진과 공식몰 단품 구매 링크를 점검."
     }
   ]
 }
