@@ -4137,6 +4137,565 @@
         }
       },
       "limitations": "허용된 후기 집계 경로와 국내 공식 50mL 출고 처방 및 후기별 게시 기간의 연결이 필요하다. 현재 기록은 사용감 점수·효능·안전성 판정에 적용할 수 없다."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000118",
+      "domesticSku": "1000000118",
+      "name": "더퓨어로터스 유스바이오틱스 연꽃발효 오일투폼 클렌저",
+      "volume": "200ml",
+      "formulaVersion": "6fe64f1a494ef169c0a7cc7fc47f885f55c376d22fd34c8da9d67a39b0c90458",
+      "checkedAt": "2026-12-02T02:33:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
+          "kind": "official_domestic_sku"
+        },
+        {
+          "url": "https://m.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
+          "kind": "official_mobile_public_review_metadata"
+        },
+        {
+          "url": "https://www.thepurelotus.com/service/agreement.php",
+          "kind": "official_shop_terms"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/182bf4a840798c067f4ecbd0ae8ebeaa17cea46f/data/catalog-evidence-handoff.json",
+          "kind": "same_sku_media_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1b256a88a0bc9031c9a704a6f555dc7cbc998fd0/data/catalog-evidence-handoff.json",
+          "kind": "same_formula_trial_identity_handoff"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
+          "sourceCheckedAt": "2026-12-01",
+          "formulaMatch": "공식 국내 SKU 1000000118의 200mL 얼굴용 세정 단품과 표시 전성분 50개를 연결한 원장 해시를 재사용했다. 공식 모바일 후기 탭의 상품 번호가 같으나 개별 후기 출고 배치 및 기간은 확인하지 못했다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-01",
+              "scope": "같은 SKU·용량의 표시 처방"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/182bf4a840798c067f4ecbd0ae8ebeaa17cea46f/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T00:44:22+09:00",
+              "scope": "같은 SKU 200mL 상품 및 대표 사진"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/1b256a88a0bc9031c9a704a6f555dc7cbc998fd0/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T14:37:49Z",
+              "scope": "같은 국내 표시 해시 및 씻어내는 사용 방식"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "큐의 용량 공란을 원장·인계의 공식 단품 200mL로 대조.",
+          "officialFormulaReview": "full_formula_or_identity_unconfirmed. 공식 수집의 해당 행은 200mL이나 표시 처방은 원장의 별도 고시와 인체시험 인계에서 확인.",
+          "openProductsPR": "열린 검수 PR에서 동일 lookup ID·버전의 사용감 변경을 확인하지 못했다.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "200ml",
+          "reviewExperiencePresent": false,
+          "criteria": "해당 lookup ID의 정확한 용량으로 연결된 추천 승인 배열 항목이 없고, 후기 채택 표본도 0이다. 점수화에는 승인 검수일·정확한 용량·일치 속성별 최소 20개 비중복 후기가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "더퓨어로터스 공식 모바일몰",
+            "url": "https://m.thepurelotus.com/goods/goods_view.php?goodsNo=1000000118",
+            "policyUrl": "https://www.thepurelotus.com/service/agreement.php",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_unconfirmed",
+            "reason": "동일 200mL 상품의 후기 탭 전체 표시 1건이다. 공식 약관에서 이 외부 집계에 대한 허용을 확인하지 못했고, 개별 후기의 출고 처방·기간은 미확인이다. 데스크톱 상세 및 robots 응답은 이 회차에 확보하지 못했다.",
+            "publicListedCount": 1
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 단위 표시 건수만 기록했다. 사용 허용과 동일 출고 처방에 연결돼 본문 검토 대상으로 들어온 후기가 없어 속성 점수·기간·세부 제외 수는 미산출이다."
+        }
+      },
+      "limitations": "외부 집계 허용과 같은 출고 처방·기간이 확인되는 후기 표본 확보 전 사용감 점수에 연결할 수 없다."
+    },
+    {
+      "lookupId": "lookup:drg:9938",
+      "domesticSku": "9938",
+      "name": "닥터지 블랙 스네일 크림",
+      "volume": "50ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T02:33:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743302",
+          "kind": "domestic_retailer_single_review_metadata"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000565935676",
+          "kind": "domestic_other_bundle_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/e65b0fa692af418323c8b052df0e0cb2a4494b3c/data/catalog-evidence-handoff.json",
+          "kind": "market_status_version_conflict"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "retailer_terms"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleCafe.gs",
+          "kind": "retailer_board_terms"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2020890",
+          "kind": "public_review_product_page"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743302",
+          "sourceCheckedAt": "2026-12-02",
+          "formulaMatch": "기존 공식 9938과 GS SHOP 1103743302는 이름·50mL만 연결된다. 기존 SSG 50mL 기획과 성분 표시·배열이 달라, GS 후기에 기존 SKU 처방을 부여하지 않았다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "기존 9938과 현행 50mL 단품 간 처방·바코드 연결 미확인"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/e65b0fa692af418323c8b052df0e0cb2a4494b3c/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T14:25:59.274Z",
+              "scope": "현행 GS 국내 단품 고시 및 SSG 묶음과의 처방 표시 차이"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "기존 공식 9938·50mL. 현행 단품과 SKU 버전 연결 대기.",
+          "officialFormulaReview": "official_source_needs_review. main 공식 전성분 검증 배열에 해당 ID 없음.",
+          "openProductsPR": "열린 검수 PR에서 동일 lookup ID·버전의 사용감 변경을 확인하지 못했다.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "criteria": "해당 lookup ID의 정확한 용량으로 연결된 추천 승인 배열 항목이 없고, 후기 채택 표본도 0이다. 점수화에는 승인 검수일·정확한 용량·일치 속성별 최소 20개 비중복 후기가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "GS SHOP",
+            "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743302",
+            "policyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_version_unconfirmed",
+            "reason": "50mL 국내 단품 페이지 전체 후기 건수이며 현행 출고 버전이나 9938과 연결된 기간별 합계는 확인하지 못했다. 운영사 약관 및 게시물 관련 조항에 외부 집계 허용이 확인되지 않았다.",
+            "publicListedCount": 2068
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2020890",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_version_unconfirmed",
+            "reason": "동일 제품명 페이지의 배치·용량·기간 연결 미확인. 이 집계를 위한 허용 근거가 확인되지 않았다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 단위 표시 건수만 기록했다. 사용 허용과 동일 출고 처방에 연결돼 본문 검토 대상으로 들어온 후기가 없어 속성 점수·기간·세부 제외 수는 미산출이다."
+        }
+      },
+      "limitations": "기존 SKU와 GS의 현재 출고 포장에 표시된 바코드·전성분·배치를 연결한 뒤, 허용된 자료의 기간과 버전을 대조한다."
+    },
+    {
+      "lookupId": "lookup:drg:4421",
+      "domesticSku": "4421",
+      "name": "닥터지 블랙 스네일 에멀전",
+      "volume": "150ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T02:33:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+          "kind": "domestic_retailer_single_review_metadata"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1000317703",
+          "kind": "domestic_retailer_single_review_metadata"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+          "kind": "market_status_identity_boundary"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "retailer_terms"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleCafe.gs",
+          "kind": "retailer_board_terms"
+        },
+        {
+          "url": "https://www.kurly.com/user-terms/agreement",
+          "kind": "retailer_terms"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/75657",
+          "kind": "other_bundle_public_product_page"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+          "sourceCheckedAt": "2026-12-02",
+          "formulaMatch": "구 4421과 GS SHOP 1103743318·컬리 1000317703 국내 단품은 150mL로 표시된다. 현행 두 단품 고시의 배열은 서로 일치하지만 구 공식 고시와 순서·함량 표기가 다르다. 옴므 SKU 9605와 토너 포함 기획 리뷰는 분리했다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "구 4421과 현행 GS·컬리 단품의 표시 배열 차이"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/ab60c2882f57cb25399f1fcc9e01e9ff734c472f/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T12:20:44Z",
+              "scope": "국내 GS 150mL 단품 식별 및 기존 공식 SKU와 배치 연결 미확인"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "기존 공식 4421·150mL. 현행 단품과 SKU 버전 연결 대기.",
+          "officialFormulaReview": "official_source_needs_review. main 공식 전성분 검증 배열에 해당 ID 없음.",
+          "openProductsPR": "열린 검수 PR에서 동일 lookup ID·버전의 사용감 변경을 확인하지 못했다.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "150ml",
+          "reviewExperiencePresent": false,
+          "criteria": "해당 lookup ID의 정확한 용량으로 연결된 추천 승인 배열 항목이 없고, 후기 채택 표본도 0이다. 점수화에는 승인 검수일·정확한 용량·일치 속성별 최소 20개 비중복 후기가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "GS SHOP",
+            "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743318",
+            "policyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_version_unconfirmed",
+            "reason": "150mL 단품 페이지 전체 후기 건수. 구 4421과 실제 출고 처방의 연결 및 후기별 배치·기간·외부 집계 허용 미확인.",
+            "publicListedCount": 552
+          },
+          {
+            "platform": "컬리",
+            "url": "https://www.kurly.com/goods/1000317703",
+            "policyUrl": "https://www.kurly.com/user-terms/agreement",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_version_unconfirmed",
+            "reason": "150mL 판매 상세의 전체 후기 건수. 같은 출고 처방과 기간별 집계 및 외부 사용 허용 미확인.",
+            "publicListedCount": 166
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/75657",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "different_bundle_and_permission_unconfirmed",
+            "reason": "토너와 에멀전 150mL 기획의 합계는 단품 표본과 분리했다."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 단위 표시 건수만 기록했다. 사용 허용과 동일 출고 처방에 연결돼 본문 검토 대상으로 들어온 후기가 없어 속성 점수·기간·세부 제외 수는 미산출이다."
+        }
+      },
+      "limitations": "사이트 간 공개 표시 건수를 합산하지 않았다. 동일한 현행 출고 처방과 원본 SKU가 확인될 때 허용된 자료를 상품·기간별로 대조한다."
+    },
+    {
+      "lookupId": "lookup:hanyul:120",
+      "domesticSku": "111651399",
+      "name": "한율 어린쑥 클렌징 흡착 팩폼",
+      "volume": "120ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T02:33:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%9D%A1%EC%B0%A9-%ED%8C%A9%ED%8F%BC/120/",
+          "kind": "official_domestic_sku"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=61343",
+          "kind": "domestic_kit_public_review_metadata"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5d5bbcb0997a699a23425bb4917f54114bbf37ca/data/catalog-evidence-handoff.json",
+          "kind": "trial_identity_only"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/62599",
+          "kind": "public_review_listing_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006133",
+          "kind": "domestic_multi_option_source"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+          "kind": "retailer_terms"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%9D%A1%EC%B0%A9-%ED%8C%A9%ED%8F%BC/120/",
+          "sourceCheckedAt": "2026-12-02",
+          "formulaMatch": "한율 공식 120의 어린쑥 제품 코드 111651399·120mL와 아모레몰 기획의 본품 식별을 재사용했다. 다중 옵션 올리브영 A000001006133의 유자 버전과 증정품 및 발송 본품 처방은 분리했다. 국내 표시 처방 해시 미확인.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "공식 SKU·용량·아모레몰 기획 본품 및 올리브영 쑥 옵션 구분"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/5d5bbcb0997a699a23425bb4917f54114bbf37ca/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T19:32:10Z",
+              "scope": "공식 국내 제품 코드와 본품 사용 방식"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "큐의 용량 공란을 양쪽 공식 증거의 120mL로 대조.",
+          "officialFormulaReview": "full_formula_or_identity_unconfirmed. 공식 수집 해당 행의 용량은 120mL이며 현행 출고 처방 해시는 미확인.",
+          "openProductsPR": "열린 검수 PR에서 동일 lookup ID·버전의 사용감 변경을 확인하지 못했다.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/adaea1f37904134845abfc47ff61536c333cf474/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "120ml",
+          "reviewExperiencePresent": false,
+          "criteria": "해당 lookup ID의 정확한 용량으로 연결된 추천 승인 배열 항목이 없고, 후기 채택 표본도 0이다. 점수화에는 승인 검수일·정확한 용량·일치 속성별 최소 20개 비중복 후기가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=61343",
+            "policyUrl": null,
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_version_unconfirmed",
+            "reason": "120mL 본품이 포함된 기획 상세의 표시 합계. 같은 버전의 본품만 구분하는 기간 필터와 외부 집계 허용은 확인하지 못했다. 제조사 인체적용·만족도 자료는 후기에서 분리했다.",
+            "publicListedCount": 5648
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/62599",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_version_unconfirmed",
+            "reason": "120mL 상품 링크는 확인했다. 공식 정책에 별도 제공 동의 절차가 있으며 이번 집계 권한과 출고 배치·기간별 채택 자료는 확인하지 못했다."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006133",
+            "policyUrl": "https://image.oliveyoung.co.kr/uploads/member_rule/rule.html",
+            "checkedAt": "2026-12-02T02:33:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "listing_unavailable_permissions_unconfirmed",
+            "reason": "이번 요청에서 상품 페이지를 확보하지 못했다. 원장상 쑥·유자 복수 옵션이며 국내 출고 120mL 본품 전용 후기와 외부 집계 허용 미확인."
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 단위 표시 건수만 기록했다. 사용 허용과 동일 출고 처방에 연결돼 본문 검토 대상으로 들어온 후기가 없어 속성 점수·기간·세부 제외 수는 미산출이다."
+        }
+      },
+      "limitations": "현재 본품의 공식 처방을 개별 출고·후기와 연결할 수 없다. 쑥·유자 선택지와 기획 구성을 분리하고, 사용 허용 및 기간이 확인된 본품 후기만 다시 검수한다."
     }
   ]
 }
