@@ -1889,6 +1889,84 @@
         "identityMatch": "후보의 올리브영 A000000231089와 카탈로그/공식몰 1661의 판매명과 용량·용기 전면이 일치. 공식몰의 법정 제품명은 하이퍼 펩타이드 리페어 앰플 30mL로 표기돼 있어 같은 국내 표시 버전 확정 보류."
       },
       "limitations": "공식 판매명과 법정 제품명의 대응 또는 동일 국내 바코드를 확인한 뒤 운영 구매 연결."
+    },
+    {
+      "lookupId": "lookup:fation:398",
+      "candidateId": "oy-A000000170003",
+      "sourceKey": "oliveyoung:A000000170003",
+      "domesticSku": "398 / P00000PI000A",
+      "name": "파티온 노스카나인 클렌징 젤 튜브",
+      "volume": "200mL",
+      "checkedAt": "2026-12-02T14:36:43+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.fation.co.kr/product/%EB%85%B8%EC%8A%A4%EC%B9%B4%EB%82%98%EC%9D%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4-%ED%8A%9C%EB%B8%8C/398/",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://www.fation.co.kr/web/product/medium/202603/9b6aa47216a2feba5309e86b171d941c.png",
+          "kind": "existing_official_single_product_front"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000170003",
+          "kind": "domestic_retailer_candidate_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0017/A00000017000309ko.jpg?l=ko",
+          "kind": "retailer_single_product_label_reference"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.fation.co.kr/web/product/medium/202603/9b6aa47216a2feba5309e86b171d941c.png",
+        "imageValidation": "기존 공식 이미지 HTTP 200, 제품 단품 앞면 PNG 디코딩 성공.",
+        "purchaseUrl": "https://www.fation.co.kr/product/%EB%85%B8%EC%8A%A4%EC%B9%B4%EB%82%98%EC%9D%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4-%ED%8A%9C%EB%B8%8C/398/",
+        "purchaseType": "official",
+        "retailerSku": "A000000170003",
+        "retailerPurchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000170003",
+        "identityMatch": "공식 SKU 398의 상품 고시 200mL와 올리브영 상세 A000000170003의 200mL 제품명 및 NOSCA9 CLEANSING GEL 단품 튜브 전면 일치. 취급 옵션 한 개. 운영 검색 ID 398의 같은 공식 페이지와 기존 대표 이미지 사용.",
+        "availability": "공식 상세 HTTP 200, InStock 및 활성 단품 구매 확인. 올리브영 상세 soldOutFlag=false와 바로구매. 현행 쿠팡 단품 판매 상세 접근 제한."
+      },
+      "limitations": "사진과 구매 연결 근거만 확인."
+    },
+    {
+      "lookupId": "lookup:physiogel:1491",
+      "candidateId": "oy-A000000207141",
+      "sourceKey": "oliveyoung:A000000207141",
+      "domesticSku": "1491 / P0000CFJ000A",
+      "name": "피지오겔 시카밸런스 포어 컨트롤 모공 세럼",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T14:36:43+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://physiogel.co.kr/product/detail.html?product_no=1491",
+          "kind": "official_domestic_single_product_detail"
+        },
+        {
+          "url": "https://www.physiogel.co.kr/web/product/medium/202503/0c77e70a6e029244d0ca4f4d88bbce17.png",
+          "kind": "existing_official_single_product_front"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207141",
+          "kind": "domestic_retailer_candidate_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020714103ko.jpg?l=ko",
+          "kind": "retailer_single_product_label_reference"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.physiogel.co.kr/web/product/medium/202503/0c77e70a6e029244d0ca4f4d88bbce17.png",
+        "imageValidation": "기존 공식 이미지 HTTP 200, 제품 단품 앞면 PNG 디코딩 성공.",
+        "purchaseUrl": "https://physiogel.co.kr/product/detail.html?product_no=1491",
+        "purchaseType": "official",
+        "retailerSku": "A000000207141",
+        "retailerPurchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207141",
+        "identityMatch": "공식 SKU 1491의 50mL 단품과 올리브영 A000000207141의 50mL 단품이 동일 레드수딩 시카밸런스 포어 컨트롤 세럼 펌프 전면과 용량으로 일치. 운영 검색 ID 1491과 공식 제품번호 일치.",
+        "availability": "공식 상세 HTTP 200, InStock 및 활성 단품 구매 확인. 올리브영 상세 soldOutFlag=false와 바로구매. 현행 쿠팡 단품 판매 상세 접근 제한."
+      },
+      "limitations": "사진과 구매 연결 근거만 확인."
     }
   ],
   "nextTargets": [
@@ -1901,32 +1979,12 @@
       "reason": "대표 사진 연결 완료. 국내 판매 단품의 출고분 사용기한과 현행 버전 확인 후 구매 링크 연결"
     },
     {
-      "lookupId": "lookup:lemieux:122",
-      "reason": "기획 증정 표시 없는 단품 대표 사진과 재입고 여부 재확인"
-    },
-    {
       "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
       "reason": "국내 SKU만 확인 시 처리. 미국 공식 판매와 국내 정식수입 SKU 구분."
     },
     {
       "lookupId": "lookup:etude:31573",
       "reason": "80mL 국내 동일 표시 버전·현재 재고가 확인되는 단품 상세만 연결"
-    },
-    {
-      "lookupId": "lookup:theskinhouse:621",
-      "reason": "공식몰 품절. 국내 동일 버전 판매처 확인 대기"
-    },
-    {
-      "lookupId": "lookup:theskinhouse:628",
-      "reason": "공식몰 품절. 국내 동일 버전 판매처 확인 대기"
-    },
-    {
-      "lookupId": "lookup:theskinhouse:629",
-      "reason": "이번 회차 공식몰 품절. 다음 순환에서 국내 동일 70mL 단품 판매처 재확인"
-    },
-    {
-      "lookupId": "lookup:theskinhouse:634",
-      "reason": "이번 회차 공식몰 품절. 다음 순환에서 국내 동일 70mL 단품 판매처 재확인"
     },
     {
       "lookupId": "lookup:etude:31625",
@@ -1939,6 +1997,31 @@
     {
       "lookupId": "lookup:wellage:1661",
       "reason": "공식 판매명과 고시명이 다른 30mL 단품. 국내 바코드 또는 제조사 정식 명칭 대응 확인"
+    },
+    {
+      "lookupId": "lookup:lemieux:122",
+      "reason": "공식몰 품절 및 공식 목록·대표 사진에 증정 이미지 삽입. 국내 동일 P00000ES000A 단품의 증정 없는 대표 전면과 재입고 확인 후 연결.",
+      "lastCheckedAt": "2026-12-02T14:36:43+09:00"
+    },
+    {
+      "lookupId": "lookup:theskinhouse:621",
+      "reason": "공식 단품 상세 OutOfStock 재확인. 기존 공식 대표 사진 유지. 국내 동일 SKU·용량 판매처 재고 확인 후 연결.",
+      "lastCheckedAt": "2026-12-02T14:36:43+09:00"
+    },
+    {
+      "lookupId": "lookup:theskinhouse:628",
+      "reason": "공식 단품 상세 OutOfStock 재확인. 기존 공식 대표 사진 유지. 국내 동일 SKU·용량 판매처 재고 확인 후 연결.",
+      "lastCheckedAt": "2026-12-02T14:36:43+09:00"
+    },
+    {
+      "lookupId": "lookup:theskinhouse:629",
+      "reason": "공식 단품 상세 OutOfStock 재확인. 기존 공식 대표 사진 유지. 국내 동일 SKU·용량 판매처 재고 확인 후 연결.",
+      "lastCheckedAt": "2026-12-02T14:36:43+09:00"
+    },
+    {
+      "lookupId": "lookup:theskinhouse:634",
+      "reason": "공식 단품 상세 OutOfStock 재확인. 기존 공식 대표 사진 유지. 국내 동일 SKU·용량 판매처 재고 확인 후 연결.",
+      "lastCheckedAt": "2026-12-02T14:36:43+09:00"
     }
   ],
   "catalogDeployment": {
