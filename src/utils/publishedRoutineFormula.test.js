@@ -89,3 +89,19 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("cream", 5).map(candidate => candidate.id)).not.toContain(id);
 });
+
+test.each([
+  ["lookup:roundlab:286", "moisturizer", "80ml", 48],
+  ["lookup:roundlab:196", "sunscreen", "50ml", 47],
+  ["lookup:roundlab:199", "sunscreen", "50ml", 62],
+  ["lookup:roundlab:208", "sunscreen", "50ml", 35],
+])("the Round Lab disclosure for %s resolves the same Korean product and volume", (id, category, volume, count) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, volume, category });
+  expect(searchRoutineProducts(`${product.name} ${volume}`, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
+});
