@@ -4462,6 +4462,417 @@
         "nextReview": "최신 수집기의 Cafe24 목록 파서가 이 브랜드의 공식 상품명 마크업을 지원한다. 현재 7개 유형만 직접 읽는 구성에서 추가 전용 공식 목록의 접근·페이지 경로와 누락 표본의 재검수 근거를 다음 등록 작업에 넘긴다."
       },
       "limitations": "공식 메뉴와 추가 공개 목록을 직접 확인했다. 옵션·세트·색조·의약품·립·마스크 품목과 일부 에멀전 등은 상세 점검이 남아 있으며 한국 운영 검색과 공식 전체 SKU 전수 비교는 미완료다."
+    },
+    {
+      "lookupId": "lookup:pcalm:18",
+      "domesticSku": "18",
+      "name": "피캄 베리어사이클 토너",
+      "volume": "200mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T07:27:56Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://pcalm.co.kr/product/detail.html?product_no=18",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/01_Official_PDP/01_Signature/01_toner200ml(%2B30ml)/toner200ml_11.jpg",
+          "kind": "official_shop_product_disclosure_image"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/web/product/big/202606/541de52abeaec375a6db5061e7fbdcc2.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/web/upload/NNEditor/20230803/230727_ED86A0EB8488_500ml_09.jpg",
+          "kind": "official_other_volume_disclosure_image"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "kind": "ingredient_human_study"
+        }
+      ],
+      "findings": {
+        "moistureFit": "공식 상세는 여드름성 피부에 적합하다고 안내한다. 당김·유분별 수분 단계, 보습 지속시간과 마무리감 미확인.",
+        "actives": {
+          "listed": [
+            "판테놀",
+            "소듐하이알루로네이트",
+            "나이아신아마이드",
+            "마데카소사이드"
+          ],
+          "purpose": "보습 보조·피지 관리 검토. 바르고 두는 제형이나 2% 나이아신아마이드 및 별도 판테놀 제형의 결과를 현재 단품 효과량으로 적용할 수 없다.",
+          "concentration": "미확인"
+        },
+        "brand": "피캄",
+        "market": "KR",
+        "category": "toner",
+        "productUse": "얼굴에 바른 뒤 유지하는 토너. 공식몰의 단품 1개 옵션과 세트 옵션을 구분했다.",
+        "manufacturer": "그린코스㈜",
+        "responsibleSeller": "㈜라이프위드코퍼레이션",
+        "origin": "대한민국",
+        "identityMatch": "공식몰 상품번호 18, 200mL, 국내 생산 및 책임판매자를 상품정보 이미지와 상세에서 대조했다.",
+        "saleStatus": "공식몰 공개 상품 정보에 단품 1개 옵션과 Product Offer InStock 표시를 확인했다. 실제 결제나 출고는 확인하지 않았다.",
+        "versionSignal": "별도 공식 상품번호 116 용량의 이미지와 표시 전성분 순서 및 제조·책임판매업자가 일치한다. 두 용량은 각각의 제품 ID로 보존하며 농도·생산 배치 동일성 및 포장만 바뀌었다는 공지는 미확인.",
+        "objectiveHydration": "동일 국내 완제품의 계측 보습량, 지속시간, 시험 배치 미확인.",
+        "perceivedHydrationAndFinish": "허용된 동일 용량·처방 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main과 운영 검색 자료에 ID가 있다. 검색 용량은 공란이고 공식 상세의 법정 표시와 용량 탭에서 200mL를 확인했다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://cafe24img.poxo.com/pklm/01_Official_PDP/01_Signature/01_toner200ml(%2B30ml)/toner200ml_11.jpg",
+          "ingredientDisclosureKind": "official_shop_product_disclosure_image",
+          "ingredientDisclosureImageSha256": "75e447436f564205f1f053ed8cf1bdec87934310f9e78ac373ce52ddd3fed435",
+          "representativeImageUrl": "https://cafe24img.poxo.com/pklm/web/product/big/202606/541de52abeaec375a6db5061e7fbdcc2.jpg",
+          "purchaseDetailUrl": "https://pcalm.co.kr/product/detail.html?product_no=18"
+        },
+        "nextReview": "공식 표시 출처를 바탕으로 처방·현행 출고 배치, 피부 상태별 보습, 자극·병용 및 사용감 검수 대기."
+      },
+      "limitations": "국내 판매 단품과 표시 출처를 확인했다. 제품별 바코드·제조 배치 및 최종 추천 판단은 확인 대기다."
+    },
+    {
+      "lookupId": "lookup:pcalm:116",
+      "domesticSku": "116",
+      "name": "피캄 베리어사이클 토너 대용량",
+      "volume": "500mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T07:27:56Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://pcalm.co.kr/product/detail.html?product_no=116",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/web/upload/NNEditor/20230803/230727_ED86A0EB8488_500ml_09.jpg",
+          "kind": "official_shop_product_disclosure_image"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/web/product/big/202606/1663cda079eea5182754516c62958f09.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/01_Official_PDP/01_Signature/01_toner200ml(%2B30ml)/toner200ml_11.jpg",
+          "kind": "official_other_volume_disclosure_image"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10965426/",
+          "kind": "ingredient_human_study"
+        }
+      ],
+      "findings": {
+        "moistureFit": "공식 상세는 여드름성 피부에 적합하다고 안내한다. 세안 후 당김과 유분의 조합별 적합 단계, 피부 수분량과 마무리감 미확인.",
+        "actives": {
+          "listed": [
+            "판테놀",
+            "소듐하이알루로네이트",
+            "나이아신아마이드",
+            "마데카소사이드"
+          ],
+          "purpose": "보습 보조 및 유분 관리 검토. 공식 4주 인체시험 요약이 피지·각질성 모공 외관·진정 등의 지표를 제시하지만 계측 보습 시험 또는 이 국내 출고 배치의 결과로 연결되지 않았다.",
+          "concentration": "미확인"
+        },
+        "brand": "피캄",
+        "market": "KR",
+        "category": "toner",
+        "productUse": "얼굴에 바른 뒤 유지하는 토너. 500mL 단품 1개 옵션을 대조했다.",
+        "manufacturer": "그린코스㈜",
+        "responsibleSeller": "㈜라이프위드코퍼레이션",
+        "origin": "대한민국",
+        "identityMatch": "공식몰 상품번호 116, 500mL, 국내 생산 및 책임판매자를 상품정보 이미지와 상세에서 대조했다.",
+        "saleStatus": "공식몰 공개 상품 정보에 단품 1개 옵션과 Product Offer InStock 표시를 확인했다. 실제 결제나 출고는 확인하지 않았다.",
+        "versionSignal": "별도 공식 상품번호 18 용량의 이미지와 표시 전성분 순서 및 제조·책임판매업자가 일치한다. 두 용량은 각각의 제품 ID로 보존하며 농도·생산 배치 동일성 및 포장만 바뀌었다는 공지는 미확인.",
+        "objectiveHydration": "동일 국내 완제품의 계측 보습량, 지속시간, 시험 배치 미확인.",
+        "perceivedHydrationAndFinish": "허용된 동일 용량·처방 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main과 운영 검색 자료에 동일 ID와 500mL가 있다. 자동 전성분 보고서는 표시 또는 동일성 미확인 상태였다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://cafe24img.poxo.com/pklm/web/upload/NNEditor/20230803/230727_ED86A0EB8488_500ml_09.jpg",
+          "ingredientDisclosureKind": "official_shop_product_disclosure_image",
+          "ingredientDisclosureImageSha256": "2782162d0052826851a700b9901a1966fe1beb2aca419d4b3162fadd3f4f5dad",
+          "representativeImageUrl": "https://cafe24img.poxo.com/pklm/web/product/big/202606/1663cda079eea5182754516c62958f09.jpg",
+          "purchaseDetailUrl": "https://pcalm.co.kr/product/detail.html?product_no=116"
+        },
+        "nextReview": "공식 표시 출처를 바탕으로 처방·현행 출고 배치, 피부 상태별 보습, 자극·병용 및 사용감 검수 대기."
+      },
+      "limitations": "국내 판매 단품과 표시 출처를 확인했다. 제품별 바코드·제조 배치 및 최종 추천 판단은 확인 대기다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "93",
+      "name": "피캄 카토 수딩 로션 200ml (페이셜/바디 겸용)",
+      "volume": "200mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T07:27:56Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://pcalm.co.kr/product/detail.html?product_no=93",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/01_Official_PDP/01_Signature/08_lotion/lotion_F_100.jpg",
+          "kind": "official_shop_product_disclosure_image"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/web/product/big/202606/5ef39e8d36076f7f6b51039a87043b34.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=210",
+          "kind": "official_face_cream_and_lotion_category"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_study"
+        }
+      ],
+      "findings": {
+        "moistureFit": "브랜드는 속건조를 느끼는 피부용 수딩 로션으로 안내한다. 당김·유분별 수분감, 계측 보습과 마무리감은 검수 대기다.",
+        "actives": {
+          "listed": [
+            "글리세린",
+            "스쿠알란",
+            "세라마이드엔피",
+            "나이아신아마이드"
+          ],
+          "purpose": "보습·장벽과 피부결 관리 검토. 글리세린 20% 크림의 수분 계측 연구는 제형·농도가 이 제품과 같다고 확인되지 않았다.",
+          "concentration": "미확인"
+        },
+        "brand": "피캄",
+        "market": "KR",
+        "category": "moisturizer",
+        "productUse": "국내 공식 상세가 얼굴·바디 겸용으로 명시한다. 바르고 유지하는 로션으로 단품 1개 옵션을 확인했다.",
+        "manufacturer": "㈜한국화장품",
+        "responsibleSeller": "㈜라이프위드코퍼레이션",
+        "origin": "대한민국",
+        "identityMatch": "공식몰 상품번호 93, 200mL, 국내 생산 및 책임판매자를 상품정보 이미지와 상세에서 대조했다. 표시 제품명은 피캄 카토 로션이다.",
+        "saleStatus": "공식몰 공개 상품 정보에 단품 1개 옵션과 Product Offer InStock 표시를 확인했다. 실제 결제나 출고는 확인하지 않았다.",
+        "versionSignal": "구버전 또는 리뉴얼의 공식 연결과 배치 식별값 미확인.",
+        "functional": "공식 고시는 미백·주름개선 기능성을 표시한다.",
+        "objectiveHydration": "동일 국내 완제품의 계측 보습량, 지속시간, 시험 배치 미확인.",
+        "perceivedHydrationAndFinish": "허용된 동일 용량·처방 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main, 공식 수집 결과, 운영에 배포된 검색 자료에서 SKU 93이나 같은 공식 상품명을 확인하지 못했다. 최신 수집기의 공통 바디 제외 패턴에 페이셜/바디 겸용 제목도 맞는다. 얼굴 사용과 동일 SKU 고시를 근거로 품목별 분류 검수에 인계한다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://cafe24img.poxo.com/pklm/01_Official_PDP/01_Signature/08_lotion/lotion_F_100.jpg",
+          "ingredientDisclosureKind": "official_shop_product_disclosure_image",
+          "ingredientDisclosureImageSha256": "47c7ca06210226a4455fe27f9630d2ffc6889fbda997b88c9039f7a201f21f85",
+          "representativeImageUrl": "https://cafe24img.poxo.com/pklm/web/product/big/202606/5ef39e8d36076f7f6b51039a87043b34.jpg",
+          "purchaseDetailUrl": "https://pcalm.co.kr/product/detail.html?product_no=93"
+        },
+        "nextReview": "공식 표시 출처를 바탕으로 처방·현행 출고 배치, 피부 상태별 보습, 자극·병용 및 사용감 검수 대기."
+      },
+      "limitations": "국내 판매 단품과 표시 출처를 확인했다. 제품별 바코드·제조 배치 및 최종 추천 판단은 확인 대기다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "336",
+      "name": "피캄 워터베리어 선크림",
+      "volume": "50mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T07:27:56Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://pcalm.co.kr/product/detail.html?product_no=336",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/detail.html?product_no=336",
+          "kind": "official_shop_embedded_product_disclosure_image"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/pklm/web/product/big/202407/7115e2f0ed5de4e894df34abfacc7e87.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://pcalm.co.kr/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        }
+      ],
+      "findings": {
+        "moistureFit": "공식 고시는 모든 피부를 대상으로 표시한다. 당김·유분 조합별 수분감, 객관적 보습량과 선크림 마무리감 미확인.",
+        "actives": {
+          "listed": [
+            "에틸헥실트리아존",
+            "디에칠아미노하이드록시벤조일헥실벤조에이트",
+            "나이아신아마이드",
+            "세라마이드엔피",
+            "마데카소사이드"
+          ],
+          "purpose": "자외선 차단 용도. 부가 수분감·피부 고민별 적합성은 현행 제형 및 시험과 연결 검수 대기다.",
+          "concentration": "미확인"
+        },
+        "brand": "피캄",
+        "market": "KR",
+        "category": "sunscreen",
+        "productUse": "얼굴에 바르는 자외선차단제. 공식 상세에서 단품 1개 옵션 확인.",
+        "manufacturer": "㈜한국콜마",
+        "responsibleSeller": "㈜라이프위드코퍼레이션",
+        "origin": "대한민국",
+        "identityMatch": "공식몰 상품번호 336, 50mL, 국내 생산 및 책임판매자를 상품정보 이미지와 상세에서 대조했다.",
+        "saleStatus": "공식몰 공개 상품 정보에 단품 1개 옵션과 Product Offer InStock 표시를 확인했다. 실제 결제나 출고는 확인하지 않았다.",
+        "versionSignal": "구버전 또는 리뉴얼의 공식 연결과 배치 식별값 미확인.",
+        "functional": "공식 동일 SKU 대표 용기의 자외선 차단 표시 SPF50+ PA++++. 국내 고시는 미백·주름개선·자외선차단이며 개별 식약처 보고 번호와 현행 배치 연결은 미확인.",
+        "objectiveHydration": "동일 국내 완제품의 계측 보습량, 지속시간, 시험 배치 미확인.",
+        "perceivedHydrationAndFinish": "허용된 동일 용량·처방 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main, 공식 수집 결과, 운영 검색 자료에서 SKU 336이 확인되지 않았다. 선케어 276에는 1&1 묶음 407이 보이며, 단품 336은 같은 도메인의 공개 사이트맵에 별도로 기재돼 있다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://pcalm.co.kr/product/detail.html?product_no=336",
+          "ingredientDisclosureKind": "official_shop_embedded_product_disclosure_image",
+          "ingredientDisclosureImageSha256": "3e510283d4eab5275783edfa1e8e7b549f6425c47dd02e55f8164268c19aaf77",
+          "representativeImageUrl": "https://cafe24img.poxo.com/pklm/web/product/big/202407/7115e2f0ed5de4e894df34abfacc7e87.jpg",
+          "purchaseDetailUrl": "https://pcalm.co.kr/product/detail.html?product_no=336"
+        },
+        "nextReview": "공식 표시 출처를 바탕으로 처방·현행 출고 배치, 피부 상태별 보습, 자극·병용 및 사용감 검수 대기."
+      },
+      "limitations": "국내 판매 단품과 표시 출처를 확인했다. 제품별 바코드·제조 배치 및 최종 추천 판단은 확인 대기다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "피캄 공식 전제품·기초 5종 수집 누락",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T07:27:56Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://pcalm.co.kr/",
+          "kind": "official_domestic_menu"
+        },
+        {
+          "url": "https://pcalm.co.kr/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://pcalm.co.kr/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=24",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=78&page=1",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=206",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=207",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=209",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=210",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=276",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://pcalm.co.kr/product/list.html?cate_no=24&page=2",
+          "kind": "official_second_page"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "official_brand_discovery_artifact"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/2c309e08cdc9200819be3c8f755e1fac16ae127e/scripts/sync-official-routine-catalog.mjs",
+          "kind": "main_collector_reference"
+        },
+        {
+          "url": "https://dearsince.vercel.app/",
+          "kind": "production_public_search"
+        }
+      ],
+      "findings": {
+        "brand": "피캄",
+        "market": "KR",
+        "officialPath": "https://pcalm.co.kr/product/list.html?cate_no=24",
+        "catalogUrls": [
+          "https://pcalm.co.kr/product/list.html?cate_no=24",
+          "https://pcalm.co.kr/product/list.html?cate_no=206",
+          "https://pcalm.co.kr/product/list.html?cate_no=207",
+          "https://pcalm.co.kr/product/list.html?cate_no=209",
+          "https://pcalm.co.kr/product/list.html?cate_no=210",
+          "https://pcalm.co.kr/product/list.html?cate_no=276"
+        ],
+        "menu": {
+          "all": [
+            "https://pcalm.co.kr/product/list.html?cate_no=24",
+            "https://pcalm.co.kr/product/list.html?cate_no=78&page=1"
+          ],
+          "cleanser": "https://pcalm.co.kr/product/list.html?cate_no=206",
+          "toner": "https://pcalm.co.kr/product/list.html?cate_no=207",
+          "serum": "https://pcalm.co.kr/product/list.html?cate_no=209",
+          "creamAndLotion": "https://pcalm.co.kr/product/list.html?cate_no=210",
+          "sun": "https://pcalm.co.kr/product/list.html?cate_no=276"
+        },
+        "access": "일반 robots의 공개 목록 및 상세 경로 허용. 전제품 24의 1·2쪽과 78의 첫 페이지, 유형별 다섯 목록이 HTTP 200. 78과 유형별 목록에는 2쪽 이후의 공식 링크가 없었다. 회원전용 항목과 비공개 경로는 조회하지 않았다.",
+        "sitemap": "공개 /sitemap.xml HTTP 200. 같은 호스트의 urlset 216개 엔트리이며 하위 sitemap index는 없다. 공식 유형 206, 207, 209, 210, 276과 선크림 단품 336 발견에 사용했다.",
+        "coverage": {
+          "runId": 46825075133,
+          "checkedPages": 2,
+          "usefulPages": 2,
+          "fetchedListings": 21,
+          "unavailablePaths": [],
+          "blockedPaths": [],
+          "unsupportedPaths": [
+            "/product/list.html?cate_no=78&page=1"
+          ],
+          "deferredPaths": [],
+          "emptyPages": [],
+          "listedPathsExhausted": false,
+          "productLevelWholeCatalogMatched": false
+        },
+        "confirmedMissing": [
+          {
+            "domesticSku": "93",
+            "url": "https://pcalm.co.kr/product/detail.html?product_no=93",
+            "foundVia": "https://pcalm.co.kr/product/list.html?cate_no=210",
+            "reason": "성인 얼굴 겸용을 공식 상세로 확인했다. 공통 바디 제외 패턴에 해당하는 이름이라 해당 SKU 근거와 분류 검토를 인계한다."
+          },
+          {
+            "domesticSku": "336",
+            "url": "https://pcalm.co.kr/product/detail.html?product_no=336",
+            "foundVia": "https://pcalm.co.kr/sitemap.xml",
+            "reason": "공식몰 선케어 목록은 1&1 407만 보였으나 사이트맵과 공개 336 상세에 50mL 단품이 확인됐다."
+          }
+        ],
+        "nextReview": "main의 피캄 경로는 홈과 전제품 78 1쪽으로 구성돼 있다. 해당 Cafe24 수집기는 같은 브랜드 목록과 사이트맵 진입을 지원한다. 전제품 24의 페이지와 유형별 목록, 사이트맵에서 발견한 단품·겸용 SKU의 판정 근거를 다음 수집원 검토에 넘긴다."
+      },
+      "limitations": "공개 공식 메뉴·목록·페이지 링크와 근거 단품을 대조했다. 미니·기획·선케어 1&1·회원전용·헤어 등 혼합 품목의 개별 검증과 전체 공식 SKU의 운영 검색 전수 대조는 미완료다."
     }
   ]
 }
