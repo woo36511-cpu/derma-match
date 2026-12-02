@@ -124,6 +124,7 @@ export default function App() {
     nextRoutineInfo,
     isComplete,
     feedbackSurveyAnswers,
+    followUpSurveyResult,
     handleFeedbackSurveyAnswer,
     saveFeedbackResult,
     feedbackSurveyComplete,
@@ -370,6 +371,9 @@ export default function App() {
 
         {step === "recheck" && (
           <RecheckScreen
+            key={account.user?.id ?? "guest"}
+            experienceUserId={account.user?.is_anonymous ? null : account.user?.id}
+            experienceSkinProfile={followUpSurveyResult}
             questions={feedbackQuestionsForSkin}
             feedbackSurveyAnswers={feedbackSurveyAnswers}
             handleFeedbackSurveyAnswer={handleFeedbackSurveyAnswer}

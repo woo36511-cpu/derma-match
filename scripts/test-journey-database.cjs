@@ -96,6 +96,43 @@ async function main() {
     for (const expected of [true,true,false]) assert.equal((await db.query("select public.username_auth_limit('qa-bucket',2,60) as ok")).rows[0].ok, expected);
     await db.exec("update dearsince_private.username_rate_limits set resets_at=now()-interval '1 second' where bucket='qa-bucket'");
     assert.equal((await db.query("select public.username_auth_limit('qa-bucket',2,60) as ok")).rows[0].ok, true);
+    await db.exec("reset role;");
+    await db.exec(fs.readFileSync("supabase/migrations/20261202043920_product_experience_pilot.sql", "utf8"));
+    const saveExperience = (id, route, light, moist, consent = "aestura-experience-v2", tightness = null, dry = null, oil = null, measurement = null) => db.query(
+      "select public.save_aestura_experience($1::uuid, $2, $3::smallint, $4::smallint, $5::smallint, $6::smallint, $7::smallint, $8, $9)",
+      [id, route, light, moist, tightness, dry, oil, measurement, consent],
+    );
+    await asUser(alice);
+    await saveExperience(alice, "official_link", 1, null);
+    await saveExperience(alice, "official_link", -1, 1);
+    await assert.rejects(saveExperience(alice, "official_link", null, null), { code: "23514" });
+    await assert.rejects(saveExperience(alice, "other", 1, 1, "not-consented"), { code: "23514" });
+    await assert.rejects(saveExperience(bob, "official_link", 1, 1), { code: "42501" });
+    await assert.rejects(db.query("select * from public.aestura_experience_pilot_summary"), { code: "42501" });
+    await asUser(bob);
+    assert.equal((await db.query("select * from public.aestura_experience_pilot")).rows.length, 0);
+    await assert.rejects(saveExperience(bob, "coupang", null, null, undefined, 1, 0, 6), { code: "23514" });
+    await saveExperience(bob, "coupang", null, null, undefined, 1, 0, 6, "adaptive-skin-axes-v3");
+    await db.exec("reset role; set role anon;");
+    await assert.rejects(saveExperience(bob, "other", 1, 1), { code: "42501" });
+    await db.exec("reset role; set role service_role;");
+    const cohorts = (await db.query("select * from public.aestura_experience_pilot_summary where not profile_breakdown order by purchase_source desc")).rows;
+    assert.equal(cohorts.length, 2);
+    assert.equal(Number(cohorts[0].respondent_accounts), 1, "repeat responses update the original account response");
+    assert.equal(Number(cohorts[0].lightweight_negative), 1);
+    assert.equal(Number(cohorts[0].moisturizing_feel_positive), 1);
+    assert.equal(cohorts[0].verified_formula_version, null, "the linked official product does not assert the shipped formula");
+    const profile = (await db.query("select * from public.aestura_experience_pilot_summary where profile_breakdown and purchase_source = 'coupang'")).rows[0];
+    assert.equal(profile.dryness, 0, "recorded zero is different from unknown");
+    assert.equal(profile.oiliness, 6);
+    assert.equal(profile.skin_measurement_version, "adaptive-skin-axes-v3");
+    assert.equal(Number(profile.felt_tightness), 1);
+    await asUser(alice);
+    assert.equal((await db.query("delete from public.aestura_experience_pilot where user_id = $1 returning user_id", [bob])).rows.length, 0);
+    assert.equal((await db.query("delete from public.aestura_experience_pilot where user_id = $1 returning user_id", [alice])).rows.length, 1);
+    await db.exec("reset role; set role service_role;");
+    assert.deepEqual((await db.query("select purchase_source from public.aestura_experience_pilot_summary where not profile_breakdown")).rows, [{ purchase_source: "coupang" }]);
+
     const daysAgo = days => new Date(Date.now() - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({
       id, type: "feedback", source: "moisturizer_observation", assessmentOnly: true,
