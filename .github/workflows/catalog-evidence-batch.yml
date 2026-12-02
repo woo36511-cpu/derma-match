@@ -70,3 +70,51 @@ jobs:
           path: experience-batch.json
           if-no-files-found: error
           retention-days: 14
+
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Verify recheck rules
+        run: node --test scripts/build-catalog-recheck-queue.test.cjs
+      - name: Load latest successful official catalog evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [[ -z "$previous" ]]; then
+            echo "::warning::No successful official catalog run found"
+            exit 0
+          fi
+          gh run download "$previous" --name official-brand-discovery --name official-formula-review --dir official-evidence
+          echo "Official evidence run: $previous" >> "$GITHUB_STEP_SUMMARY"
+      - name: Build prioritized product recheck queue
+        run: |
+          node scripts/audit-product-catalog.cjs catalog-audit.json \
+            official-evidence/official-brand-discovery/official-brand-discovery.json \
+            official-evidence/official-formula-review/official-formula-review.json \
+            official-evidence/official-brand-discovery/oliveyoung-discovery.json \
+            catalog-recheck-queue.json
+          {
+            echo '### Product recheck counts'
+            echo '~~~json'
+            jq '.counts' catalog-recheck-queue.json
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-recheck
+          path: |
+            catalog-audit.json
+            catalog-recheck-queue.json
+          if-no-files-found: error
+          retention-days: 14
