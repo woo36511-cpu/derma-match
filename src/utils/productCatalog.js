@@ -117,6 +117,7 @@ export function isProductAllowedForContext(
   userContext = {},
 ) {
   if ((userContext.reactionProductId != null && product?.id === userContext.reactionProductId) || product?.recommendationScope === "addon_only" || userContext.personalProductFeedback?.avoided?.has(product?.id) || userContext.ownedProductIds?.has(product?.id)) return false;
+  if (product?.category === "cleansing_balm" || /클렌징\s*밤|\bcleansing[\s-]*balm\b/i.test(product?.name ?? "")) return false;
   if (!getProductEvidenceStatus(product).eligible) return false;
   if (userContext.basicOnly && (hasExfoliatingActive(product) || (["toner", "serum", "cream"].includes(category) && isSpecializedTreatmentProduct(product)))) return false;
 
