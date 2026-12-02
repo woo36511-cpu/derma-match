@@ -1371,7 +1371,7 @@
       "id": 56,
       "lookupIds": [],
       "name": "에스트라 아토베리어365 젠틀 포밍클렌저",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "68370",
@@ -1400,13 +1400,23 @@
           "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245096",
           "checkedAt": "2026-12-02",
           "status": "같은 150mL 공개 판매 옵션. 젠틀 표기가 없는 제목의 GTIN·출고 후면 라벨·공급사 전성분은 공개 응답에서 미확인."
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:29:05Z",
+          "status": "same_kr_sku_volume_formula_human_evidence_insufficient"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/378d9e83e6d85227dd17b4e4eba09fcec8a37c84/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:34:30Z",
+          "status": "same_kr_sku_volume_formula_permitted_experience_sample_unavailable"
         }
       ],
       "moistureFit": {
         "target": "손에서 거품을 따로 내지 않는 펌프 세안을 원하는 경우 제형 참고. 세안 후 당김·유분 상태별 권장 단계는 미확인.",
         "textureAndFinish": "제조사 안내의 펌프 미세거품 제형. 실제 잔여감과 개별 체감은 미확인.",
         "perceivedHydration": "체감 수분감 단계 미확인",
-        "objectiveHydration": "제조사 요약에서 보습량 증가를 보고했다. 비교·측정 시점과 현재 판매 처방의 시험 시료 동일성 미확인."
+        "objectiveHydration": "제조사 요약에서 20~39세 여성 30명의 보습량 29.7% 및 손상 장벽 지표 80.6% 개선을 보고했다. 비교군·측정기·시점·시험 로트와 TEWL 여부가 공개되지 않아 현행 국내 처방의 효과 크기나 체감 단계로 적용하지 않았다."
       },
       "actives": {
         "verified": [
@@ -1442,9 +1452,10 @@
         ],
         "checked": 0,
         "accepted": 0,
-        "limit": "상품 식별 및 공개 후기 페이지의 범위만 확인했다. 동일 처방과 광고·제공·중복을 판별하는 허용 표본 미확보."
+        "excluded": 0,
+        "limit": "아모레몰 표시 후기 1246건은 상품 페이지의 공개 숫자로만 확인했다. 외부 집계 허용, 후기별 국내 150mL 처방·기간, 광고·제공·중복 판별이 가능한 표본을 확보하지 못해 확인·채택·제외 수에는 포함하지 않았다."
       },
-      "reason": "현행 국내 단품 판매와 전성분은 확인했다. 정량 보습 시험은 제조사 공개 요약 수준이며 현재 처방 동일성과 피부별 체감 단계 근거가 부족해 추천을 보류한다."
+      "reason": "현행 국내 68370 단품과 전성분 28개는 확인했다. 제조사 시험은 정량 요약만 공개되어 시험 로트·비교군·측정 조건이 미확인이고, 사용 허용된 동일 처방 후기 표본도 0건이다. 피부별 체감 단계와 민감 피부 적합성 근거가 부족해 추천 보류를 유지한다."
     },
     {
       "id": 38,
@@ -5544,7 +5555,7 @@
     {
       "id": "lookup:thepurelotus:1000000118",
       "name": "더퓨어로터스 유스바이오틱스 연꽃발효 오일투폼 클렌저",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "1000000118",
@@ -5583,6 +5594,11 @@
           "url": "https://github.com/woo36511-cpu/derma-match/blob/182bf4a840798c067f4ecbd0ae8ebeaa17cea46f/data/catalog-evidence-handoff.json",
           "checkedAt": "2026-12-02T00:44:22+09:00",
           "status": "sku_volume_matched_photo_and_purchase_metadata_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/378d9e83e6d85227dd17b4e4eba09fcec8a37c84/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T02:33:46Z",
+          "status": "same_kr_sku_volume_formula_permitted_experience_sample_unavailable"
         }
       ],
       "reason": "국내 공식 200mL 단품 상품 페이지에 연결된 상세 이미지에서 제품명·얼굴에 사용하고 씻어내는 오일투폼 제형·용량·그린코스 제조·더로터스 책임판매 및 전성분 50개를 확인했다. 상세 이미지는 기능성 여부를 명시하지 않는다. 제품 적합도 및 추천 판단은 별도 검수다. 이번 적합도 검수에서 현행 처방과 인체시험 인계의 해시가 일치했으나 같은 처방의 공개 시험 결과는 미확인이다. 다른 세정 젤의 공개 2% 살리실릭애씨드 연구와 이 제품은 농도·기제·접촉 시간 일치 근거가 없다. 바르는 판테놀·글리세린 시험은 씻어내는 제형의 효과에 적용할 수 없다. CRIS 공식 등록 결과는 접속 장애로 미확인.",
@@ -5625,7 +5641,7 @@
         "checked": 0,
         "accepted": 0,
         "excluded": 0,
-        "limit": "후기 영역은 상품 식별에만 사용했다. 이 4개 제품의 현행 SKU·처방별 집계 허용 및 표본을 확인하지 못해 개별 후기 확인·채택 0건. 기간 미확인."
+        "limit": "공식 모바일몰은 동일 200mL 상품의 후기 표시 1건이지만 외부 집계 허용, 개별 후기의 출고 처방·기간을 확인하지 못했다. 개별 후기 확인·채택·제외는 모두 0건이며 사용감 점수에는 연결하지 않았다."
       },
       "mediaEvidence": {
         "url": "https://github.com/woo36511-cpu/derma-match/blob/182bf4a840798c067f4ecbd0ae8ebeaa17cea46f/data/catalog-evidence-handoff.json",
@@ -5687,7 +5703,7 @@
     {
       "id": "oy-A000000232081",
       "name": "제로이드 포밍 클렌저",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "네오팜 공식 325 / 올리브영 A000000209910",
@@ -5721,9 +5737,44 @@
           "url": "https://www.gomdolfarm.com/shop/shopdetail.html?branduid=936812",
           "checkedAt": "2026-12-01",
           "status": "retail_label_matches_17_ingredients"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/210d6bf8625984fe8ad08bd0771c3bc206fefe0d/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T00:44:22+09:00",
+          "status": "candidate_single_240ml_photo_and_purchase_metadata_ready_formula_version_unverified"
         }
       ],
-      "reason": "발견 후보 oy-A000000232081, sourceKey oliveyoung:A000000232081, oliveyoung:A000000209910. 네오팜 공식 상품 페이지의 전성분과 해당 페이지의 240mL 펌프 용기 이미지를 국내 단품 판매페이지의 동일 표기 및 소매 고시의 네오팜 전성분 배열과 대조했다. 공식 사용법은 얼굴 사용과 헹굼을 확인한다. 공식 단품의 표시만 검증했다. 리필·묶음 납품 처방과 기능성 여부는 미확인이다. 내부 lookup 연결과 제품 적합도는 최종 검수에서 판단한다."
+      "reason": "발견 후보 oy-A000000232081, sourceKey oliveyoung:A000000232081, oliveyoung:A000000209910. 네오팜 공식 325의 전성분 17개와 240mL 펌프 용기, 올리브영 단품 사진·구매 링크를 대조했다. 공식 사용법은 성인 얼굴 세정 후 헹굼이다. 글리세린·베타인·하이드록시에틸우레아·소듐피씨에이·소듐하이알루로네이트는 표시 성분이지만 농도와 씻어낸 뒤 보습 효과는 미확인이다. 리필·기획 출고 처방, 동일 처방의 수분·TEWL·자극 시험과 허용 후기 표본이 없어 신규 lookup 및 추천 승인은 보류한다.",
+      "moistureFit": {
+        "target": "건조하고 민감한 피부용이라는 제조사 안내는 확인했으나 세안 후 당김·유분별 적정 단계는 미확인.",
+        "objectiveHydration": "현행 국내 240mL 완제품의 각질층 수분·TEWL 자료 미확인.",
+        "perceivedHydration": "동일 처방의 사용 허용 후기 표본이 없어 체감 보습감 미확인.",
+        "textureAndFinish": "펌프 거품 제형. 잔여감·따가움·마무리감 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "베타인",
+          "하이드록시에틸우레아",
+          "소듐피씨에이",
+          "소듐하이알루로네이트"
+        ],
+        "purpose": "공식 표시에서 보습 보조 성분 포함을 확인했다. 씻어내는 제형이므로 성분명만으로 보습 효과나 민감 피부 적합도를 부여하지 않았다.",
+        "concentration": "공식 농도 미공개",
+        "application": "얼굴에 펌프 거품을 사용하고 물로 헹구는 세정제. 접촉 시간 미공개."
+      },
+      "caution": "동일 처방의 반복 사용 자극·병용 내약성 및 리필 처방 일치가 미확인이다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "platforms": [
+          "올리브영 A000000209910"
+        ],
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "상품과 단품 사진만 확인했다. 사용 허용과 국내 처방·기간이 연결된 후기 표본은 검수하지 않았다."
+      }
     },
     {
       "id": "lookup:beplain:43",
