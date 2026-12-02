@@ -2239,25 +2239,310 @@
         "availability": "올리브영 300mL 상세 HTTP 200, 바로구매 및 soldOutFlag=false 확인. 쿠팡은 원문 접근 제한으로 재고 확인 불가."
       },
       "limitations": "운영 검색 lookup:mamonde:83은 용량 없는 공식 상품 그룹이다. 300mL SKU로 운영 등록 또는 매칭했을 때만 연결. 500mL에 재사용하지 않음."
-    }
-  ],
-  "nextTargets": [
+    },
+    {
+      "lookupId": "lookup:arencia:78",
+      "domesticSku": "78 / P00000DA000A",
+      "name": "아렌시아 프레시 그린 클렌저 떡솝",
+      "volume": "120g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://arencia.com/product/detail.html?product_no=78",
+          "kind": "manufacturer_domestic_single_product_detail",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://arencia.com/web/product/big/202609/bb43f2940da98368fe04b9c5f1c74fb3.jpg",
+          "kind": "manufacturer_primary_product_photo",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://arencia.com/web/product/big/202609/bb43f2940da98368fe04b9c5f1c74fb3.jpg",
+        "purchaseUrl": "https://arencia.com/product/detail.html?product_no=78",
+        "purchaseType": "official",
+        "availability": "공식 국내몰 상품 상세 HTTP 200, InStock, 바로 구매 노출, 단일 옵션·품절 표시 숨김 확인. 일반 쿠팡 현재 상세 접근 제한.",
+        "imageValidation": "공식 상세 og:image 및 본품 대표 이미지에서 단일 용기 전면 일치. HTTP 200 JPEG 1000×1000 정상 디코딩. 공식 이미지에 순위 수상 배지가 함께 표시됨.",
+        "identityMatch": "카탈로그 78, 공식몰 단품 코드 P00000DA000A, 120g 및 전면 라벨 색상·제품명 일치."
+      },
+      "limitations": "올리브영 A000001002281 기획 페이지나 증정품 이미지는 운영 카드의 구매·대표 사진으로 사용하지 않았다."
+    },
+    {
+      "lookupId": "lookup:arencia:42",
+      "domesticSku": "42 / P00000BQ000A",
+      "name": "아렌시아 프레시 로즈힙 클렌저 떡솝",
+      "volume": "120g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://arencia.com/product/detail.html?product_no=42",
+          "kind": "manufacturer_domestic_single_product_detail",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://arencia.com/web/product/big/202609/2d389e1f18ddeff5330bff62589b9456.jpg",
+          "kind": "manufacturer_primary_product_photo",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://arencia.com/web/product/big/202609/2d389e1f18ddeff5330bff62589b9456.jpg",
+        "purchaseUrl": "https://arencia.com/product/detail.html?product_no=42",
+        "purchaseType": "official",
+        "availability": "공식 국내몰 상품 상세 HTTP 200, InStock, 바로 구매 노출, 단일 옵션·품절 표시 숨김 확인. 일반 쿠팡 현재 상세 접근 제한.",
+        "imageValidation": "공식 상세 og:image 및 본품 대표 이미지에서 단일 용기 전면 일치. HTTP 200 JPEG 1000×1000 정상 디코딩.",
+        "identityMatch": "카탈로그 42, 공식몰 단품 코드 P00000BQ000A, 120g 및 전면 라벨 색상·제품명 일치."
+      },
+      "limitations": "올리브영 A000001002281 기획 페이지나 증정품 이미지는 운영 카드의 구매·대표 사진으로 사용하지 않았다."
+    },
+    {
+      "lookupId": "lookup:arencia:48",
+      "domesticSku": "48 / P00000BW000A",
+      "name": "아렌시아 프레시 블루 히솝 클렌저 떡솝",
+      "volume": "120g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://arencia.com/product/detail.html?product_no=48",
+          "kind": "manufacturer_domestic_single_product_detail",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://arencia.com/web/product/big/202609/6dfb3b9df29b8724e5e9891048c1db3e.jpg",
+          "kind": "manufacturer_primary_product_photo",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://arencia.com/web/product/big/202609/6dfb3b9df29b8724e5e9891048c1db3e.jpg",
+        "purchaseUrl": "https://arencia.com/product/detail.html?product_no=48",
+        "purchaseType": "official",
+        "availability": "공식 국내몰 상품 상세 HTTP 200, InStock, 바로 구매 노출, 단일 옵션·품절 표시 숨김 확인. 일반 쿠팡 현재 상세 접근 제한.",
+        "imageValidation": "공식 상세 og:image 및 본품 대표 이미지에서 단일 용기 전면 일치. HTTP 200 JPEG 1000×1000 정상 디코딩.",
+        "identityMatch": "카탈로그 48, 공식몰 단품 코드 P00000BW000A, 120g 및 전면 라벨 색상·제품명 일치."
+      },
+      "limitations": "올리브영 A000001002281 기획 페이지나 증정품 이미지는 운영 카드의 구매·대표 사진으로 사용하지 않았다."
+    },
+    {
+      "lookupId": null,
+      "productId": 54,
+      "candidateId": "oy-A000000152767",
+      "sourceKey": "oliveyoung:A000000152767",
+      "domesticSku": "48589 / 150100607 / A000000152767",
+      "name": "에스트라 테라크네365 클리어 딥 클렌징 폼",
+      "volume": "200g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+          "kind": "manufacturer_authorized_single_product_offer",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1077",
+          "kind": "official_manufacturer_identity",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://images-kr.amoremall.com/unitproducts/150100607/150100607_01.png?1683508491172",
+          "kind": "manufacturer_unit_front_image",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767",
+          "kind": "domestic_candidate_single_product_detail",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://images-kr.amoremall.com/unitproducts/150100607/150100607_01.png?1683508491172",
+        "purchaseUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+        "purchaseType": "official",
+        "availability": "아모레몰 현재 상품 상세 HTTP 200, 단일 판매 제품, isOnSale=true 및 isOutOfStock=false. 올리브영 동일 용량 단품의 soldOutFlag=false.",
+        "identityMatch": "검수 원장 ID 54/48589와 아모레몰의 150100607 및 200g를 연결했다. 올리브영 발견 건의 판매 상품번호와 표준 코드 8809013343652, 국내 단품명, 용량, 전면을 대조했다.",
+        "reusedIdentitySource": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+        "reusedIdentityCheckedAt": "2026-12-02",
+        "imageValidation": "현행 아모레몰 JSON의 정확한 단품 코드에 연결된 제조사 전면 사진을 확인했다. HTTP 200 PNG 800×800 정상 디코딩. 기존 카드의 단품 전면 파일 유지."
+      },
+      "limitations": "아모레몰 유상 판매 목록은 본품 200g 한 품목이며 사은품은 별도 항목. 기존 61307은 2개 구성. 쿠팡 기존 일반 상세의 현재 판매 상태는 접근 제한으로 미확인. 미디어 인계에 한하며 추천·사용감 검수 상태는 기존 원장을 따른다."
+    },
+    {
+      "lookupId": null,
+      "productId": 56,
+      "candidateId": "oy-A000000245096",
+      "sourceKey": "oliveyoung:A000000245096",
+      "domesticSku": "68370 / 150100642 / A000000245096",
+      "name": "에스트라 아토베리어365 젠틀 포밍클렌저",
+      "volume": "150mL",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370",
+          "kind": "manufacturer_authorized_single_product_offer",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1144",
+          "kind": "official_manufacturer_identity",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://images-kr.amoremall.com/unitproducts/150100642/150100642_01.png?1768977128289",
+          "kind": "manufacturer_unit_front_image",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245096",
+          "kind": "domestic_candidate_single_product_detail",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://images-kr.amoremall.com/unitproducts/150100642/150100642_01.png?1768977128289",
+        "purchaseUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370",
+        "purchaseType": "official",
+        "availability": "아모레몰 현재 상품 상세 HTTP 200, 단일 판매 제품, isOnSale=true 및 isOutOfStock=false. 올리브영 동일 용량 단품의 soldOutFlag=false.",
+        "identityMatch": "검수 원장 ID 56/68370와 아모레몰의 150100642 및 150mL를 연결했다. 올리브영 발견 건의 판매 상품번호와 표준 코드 8800283637717, 국내 단품명, 용량, 전면을 대조했다.",
+        "reusedIdentitySource": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370",
+        "reusedIdentityCheckedAt": "2026-12-01",
+        "imageValidation": "현행 아모레몰 JSON의 정확한 단품 코드에 연결된 제조사 전면 사진을 확인했다. HTTP 200 PNG 800×800 정상 디코딩. 기존 카드의 단품 전면 파일 유지."
+      },
+      "limitations": "용량·펌프 용기 전면과 국내 판매 상세가 일치한다. 기존 카드의 아모레몰 단품 구매 경로와 대표 사진을 보존했다. 미디어 인계에 한하며 추천·사용감 검수 상태는 기존 원장을 따른다."
+    },
     {
       "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
-      "reason": "국내 SKU만 확인 시 처리. 미국 공식 판매와 국내 정식수입 SKU 구분."
+      "domesticSku": null,
+      "name": "세라비 Renewing SA Cleanser",
+      "volume": "237mL (미국 8 fl oz)",
+      "sources": [
+        {
+          "url": "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser",
+          "kind": "official_us_product_detail",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.11st.co.kr/products/2619349722",
+          "kind": "overseas_direct_purchase",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "identityMatch": "공식 원문 country US, 용량 8 fl oz, UPC 3606000537552. 11번가 같은 용량의 판매 상세는 해외직구로 분류."
+      },
+      "limitations": "한국 정식수입 SKU·한글 라벨이 확인되는 국내 단품 포장과 구매 원문부터 대조.",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "insufficient"
     },
     {
       "lookupId": "lookup:etude:31573",
-      "reason": "80mL 국내 동일 표시 버전·현재 재고가 확인되는 단품 상세만 연결"
+      "domesticSku": "31573",
+      "name": "에뛰드 수분가득 콜라겐 에센스",
+      "volume": "80mL",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+          "kind": "main_ledger_verified_identity_reused",
+          "checkedAt": "2026-12-02"
+        },
+        {
+          "url": "https://www.11st.co.kr/products/4067522419",
+          "kind": "retailer_formula_batch_unconfirmed",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=95985859",
+          "kind": "retailer_stock_and_formula_unconfirmed",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.etude.com/wp-content/uploads/2022/07/0210-MOISTFULL_COLLAGEN_ESSENCE_80ml-1-430x430.jpg",
+        "identityMatch": "기존 공식 버전 31573·80mL, 19개 표시 순서 및 기존 전면 근거를 재사용했다.",
+        "availability": "11번가 및 GS의 InStock 메타데이터는 확인했으나 GS 옵션 stockFlg=N과 혼재하며 두 판매처의 공식 표시 버전·현행 출고분 확인 불가."
+      },
+      "limitations": "80mL 단품의 국내 바코드 또는 판매처의 공식 라벨 고시와 출고 재고를 확인한 뒤 연결.",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "insufficient"
     },
     {
       "lookupId": "lookup:etude:31593",
-      "reason": "대표 사진 정상. 네이버 공식 상세 또는 현행 국내 50mL 단품 판매 및 버전 일치 재확인"
+      "domesticSku": "31593",
+      "name": "에뛰드 순정 디렉터 수분 선크림 SPF50+ PA++++",
+      "volume": "50mL",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/",
+          "kind": "main_ledger_verified_identity_reused",
+          "checkedAt": "2026-12-02T02:50:26.866Z"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000809297259",
+          "kind": "retailer_functional_disclosure_conflict",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219046",
+          "kind": "retailer_multipack",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://www.etude.com/wp-content/uploads/2022/07/01-4-430x430.jpg",
+        "identityMatch": "기존 공식 단품 31593 50mL 및 SPF50+ PA++++ 표시와 사진 근거 재사용. SSG 50mL 상품 고시는 기능성 해당 없음으로 여전히 충돌.",
+        "availability": "SSG soldoutYn=N이나 표시 충돌. 올리브영은 1+1 기획."
+      },
+      "limitations": "단품 상세의 자외선차단 기능성 표시와 동일 국내 SKU·구매 가능 상태를 재확인.",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "insufficient"
     },
     {
       "lookupId": "lookup:wellage:1661",
-      "reason": "공식 판매명과 고시명이 다른 30mL 단품. 국내 바코드 또는 제조사 정식 명칭 대응 확인"
-    },
+      "domesticSku": "1661",
+      "name": "웰라쥬 하이퍼 PDRN 리페어 앰플",
+      "volume": "30mL",
+      "sources": [
+        {
+          "url": "https://www.wellage.co.kr/product/detail.html?product_no=1661",
+          "kind": "manufacturer_disclosure_name_conflict",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231089",
+          "kind": "retailer_single_barcode_unlinked",
+          "checkedAt": "2026-12-02T17:40:59+09:00"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/hugelpharma/web/product/small/202507/2b1807ab140dff90e201f837b753c98a.jpg",
+          "kind": "official_front_existing",
+          "checkedAt": "2026-12-02T13:39:54+09:00"
+        }
+      ],
+      "findings": {
+        "existingImageUrl": "https://cafe24img.poxo.com/hugelpharma/web/product/small/202507/2b1807ab140dff90e201f837b753c98a.jpg",
+        "identityMatch": "기존 공식 사진과 30mL 전면 일치 근거 재사용. 공식몰은 판매명 PDRN, 법정 제품명 펩타이드로 상충. 올리브영 8809619273612를 법정명 또는 제조사 품번과 연결한 근거 미확보.",
+        "availability": "공식 InStock·올리브영 soldOutFlag=false. 국내 표시 버전 확인 보류."
+      },
+      "limitations": "공식 1661의 법정 제품명과 올리브영 표준코드 8809619273612를 연결하는 제조사 고시 또는 제품 뒷면 확인.",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T17:40:59+09:00",
+      "status": "insufficient"
+    }
+  ],
+  "nextTargets": [
     {
       "lookupId": "lookup:lemieux:122",
       "reason": "공식몰 품절 및 공식 목록·대표 사진에 증정 이미지 삽입. 국내 동일 P00000ES000A 단품의 증정 없는 대표 전면과 재입고 확인 후 연결.",
@@ -2318,21 +2603,45 @@
       "sourceKey": "oliveyoung:A000000221331",
       "lastCheckedAt": "2026-12-02T16:46:04+09:00",
       "reason": "300mL SKU P00000DF000B가 운영에서 별도 확인되면 동일 용량·포장 확인 후 사진과 단품 구매 상세를 연결."
+    },
+    {
+      "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
+      "lastCheckedAt": "2026-12-02T17:40:59+09:00",
+      "reason": "한국 정식수입 SKU·한글 라벨이 확인되는 국내 단품 포장과 구매 원문부터 대조."
+    },
+    {
+      "lookupId": "lookup:etude:31573",
+      "lastCheckedAt": "2026-12-02T17:40:59+09:00",
+      "reason": "80mL 단품의 국내 바코드 또는 판매처의 공식 라벨 고시와 출고 재고를 확인한 뒤 연결."
+    },
+    {
+      "lookupId": "lookup:etude:31593",
+      "lastCheckedAt": "2026-12-02T17:40:59+09:00",
+      "reason": "단품 상세의 자외선차단 기능성 표시와 동일 국내 SKU·구매 가능 상태를 재확인."
+    },
+    {
+      "lookupId": "lookup:wellage:1661",
+      "lastCheckedAt": "2026-12-02T17:40:59+09:00",
+      "reason": "공식 1661의 법정 제품명과 올리브영 표준코드 8809619273612를 연결하는 제조사 고시 또는 제품 뒷면 확인."
     }
   ],
   "catalogDeployment": {
-    "checkedAt": "2026-12-02T16:47:35+09:00",
-    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/377",
-    "mergedCommit": "7f51988b2a123de10a8bba601ba6a763aa87469d",
+    "checkedAt": "2026-12-02T17:50:37+09:00",
+    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/381",
+    "mergedCommit": "f67cecd0f581c01e94aa7c9aac15044b7c53e8c7",
     "affectedLookupIds": [
-      "lookup:zeroid:325",
-      "lookup:iope:62"
+      "lookup:arencia:78",
+      "lookup:arencia:42",
+      "lookup:arencia:48"
+    ],
+    "affectedProductIds": [
+      54
     ],
     "status": "pending_batch",
-    "reason": "PR 검사 성공 및 main 병합 확인. Git 자동 배포가 비활성화된 일괄 배포 절차를 사용 중이다. 병합 SHA의 운영 배포 레코드가 없으며 운영 도메인은 이전 커밋을 제공한다.",
+    "reason": "최종 PR 검사 통과·main 병합 확인. 자동 배포가 꺼져 있으며 운영에 이번 병합 커밋의 배포 레코드가 없다. 운영 도메인은 이전 커밋을 제공하고 있다.",
     "productionUrl": "https://dearsince.vercel.app",
     "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
-    "nextCheck": "다음 일괄 운영 배포가 이전 대기 PR #351, #354, #358, #361, #366, #372와 이번 #377을 포함하는지 확인하고 두 검색 카드에서 사진과 각 단품 구매 링크를 확인."
+    "nextCheck": "다음 일괄 운영 배포가 앞선 대기 커밋과 #381을 포함하는지 확인하고 네 카드의 단품 구매 링크와 아렌시아 3종 사진을 확인."
   },
   "catalogDeploymentHistory": [
     {
@@ -2423,6 +2732,20 @@
       "productionUrl": "https://dearsince.vercel.app",
       "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
       "nextCheck": "일괄 운영 배포에 이전 대기 #351, #354, #358, #361, #366과 이번 #372가 포함되고 검색 카드 구매 버튼이 동작하는지 확인."
+    },
+    {
+      "checkedAt": "2026-12-02T16:47:35+09:00",
+      "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/377",
+      "mergedCommit": "7f51988b2a123de10a8bba601ba6a763aa87469d",
+      "affectedLookupIds": [
+        "lookup:zeroid:325",
+        "lookup:iope:62"
+      ],
+      "status": "pending_batch",
+      "reason": "PR 검사 성공 및 main 병합 확인. Git 자동 배포가 비활성화된 일괄 배포 절차를 사용 중이다. 병합 SHA의 운영 배포 레코드가 없으며 운영 도메인은 이전 커밋을 제공한다.",
+      "productionUrl": "https://dearsince.vercel.app",
+      "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
+      "nextCheck": "다음 일괄 운영 배포가 이전 대기 PR #351, #354, #358, #361, #366, #372와 이번 #377을 포함하는지 확인하고 두 검색 카드에서 사진과 각 단품 구매 링크를 확인."
     }
   ]
 }
