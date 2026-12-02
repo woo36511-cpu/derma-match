@@ -104,6 +104,14 @@ test("adult facial search excludes child, scalp and hand products while preservi
   expect(searchRoutineProducts("포 맨 1025 독도 올인원 젤로션").matches.map(product => product.id)).toContain("lookup:roundlab:234");
 });
 
+test("the documented eye-area gel stays out of facial search without losing its saved ID", () => {
+  const id = "lookup:tocobo:51";
+  const saved = getRoutineLookupProduct(id);
+  expect(saved?.id).toBe(id);
+  expect(searchRoutineProducts(saved.name).matches.map(product => product.id)).not.toContain(id);
+  expect(getReviewedRoutineProduct(saved)).toBeNull();
+});
+
 test("the current COSRX clarifying mist SKU keeps its official title searchable after consolidation", () => {
   const matches = searchRoutineProducts("코스알엑스 아하바하 클래리파잉 토너 미스트 150ml").matches;
   expect(matches.map(product => product.id)).toEqual([49]);

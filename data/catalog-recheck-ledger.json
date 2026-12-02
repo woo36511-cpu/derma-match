@@ -672,6 +672,42 @@
       "evidencePath": "data/catalog-recheck-ledger.json",
       "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159921",
       "reason": "공식 단품 4712 원문과 올리브영 본품 실제 출고 버전·GTIN을 확인한다."
+    },
+    {
+      "id": "lookup:iope:22",
+      "name": "아이오페 맨 컴파운드 선 스크린",
+      "volume": "50ml",
+      "version": "국내 공식 상품 번호 22의 용량 후보 50ml. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "sourceUrl": "https://www.iope.com/product/detail.html?product_no=22",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+      "reason": "공식 수집 후 main 검색 데이터에 합류. 공식 SPF/PA·법정 고시와 동일 국내 단품 대조 확인 후 정확한 용량·처방을 원장에 기록한다."
+    },
+    {
+      "id": "lookup:iope:29",
+      "name": "아이오페 맨 퍼펙트 올인원 클렌저",
+      "volume": "125g",
+      "version": "국내 공식 상품 번호 29의 용량 후보 125g. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "sourceUrl": "https://www.iope.com/product/detail.html?product_no=29",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+      "reason": "공식 수집 후 main 검색 데이터에 합류. 얼굴용 사용법과 125g 국내 고시 및 세정 후 당김 확인 후 정확한 용량·처방을 원장에 기록한다."
+    },
+    {
+      "id": "lookup:iope:30",
+      "name": "아이오페 맨 바이오 컨디셔닝 에센스",
+      "volume": "145ml",
+      "version": "국내 공식 상품 번호 30의 용량 후보 145ml. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "sourceUrl": "https://www.iope.com/product/detail.html?product_no=30",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+      "reason": "공식 수집 후 main 검색 데이터에 합류. 에센스 분류·사용법과 145mL 국내 공식 처방 확인 후 정확한 용량·처방을 원장에 기록한다."
+    },
+    {
+      "id": "lookup:iope:62",
+      "name": "아이오페 XMD스템3 클리니컬 리커버리 에멀전",
+      "volume": "130ml",
+      "version": "국내 공식 상품 번호 62의 용량 후보 130ml. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "sourceUrl": "https://www.iope.com/product/detail.html?product_no=62",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+      "reason": "공식 수집 후 main 검색 데이터에 합류. 얼굴 보습 로션 분류와 130mL 국내 공식 처방 확인 후 정확한 용량·처방을 원장에 기록한다."
     }
   ],
   "records": [
@@ -10159,6 +10195,266 @@
         "accepted": 0,
         "excluded": 0,
         "limit": "공개 상품 식별만 확인했다. 개별 후기 검토·채택·제외는 0이고, 동의·기간·본품 처방 확인 전 점수 및 중복/광고/제공 건수 미산출."
+      }
+    },
+    {
+      "id": "lookup:tocobo:136",
+      "name": "토코보 프레쉬 베일 핸드 선 세럼",
+      "checkedAt": "2026-12-02T04:50:00.582Z",
+      "result": "hold",
+      "version": {
+        "sku": "136",
+        "volume": "40ml",
+        "formulaSha256": null,
+        "label": "픽톤·코스맥스 국내 40mL 손등 사용. 3가지 옵션의 처방은 개별 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://tocobo.co.kr/product/detail.html?product_no=136",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "official_domestic_designated_application_area"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5d340919498058e6751e7c899e991639259c4da3/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:22:11Z",
+          "status": "reused_same_domestic_identity_and_usage_area"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "official_catalog_review_and_audit"
+        }
+      ],
+      "moistureFit": {
+        "target": "얼굴 기초 5종의 수분감 분류 대상에서 제외.",
+        "objectiveHydration": "평가 대상 아님.",
+        "perceivedHydration": "평가 대상 아님."
+      },
+      "actives": {
+        "purpose": "손등에 바르는 비세정 자외선 차단 표시.",
+        "concentration": "미평가"
+      },
+      "caution": "정상 유통 여부와 얼굴 기초 분류는 별개. 단종 분류하지 않고 기존 lookup ID를 사용 기록에서 보존.",
+      "reason": "국내 40mL 손등용 공식 사용 설명은 판매 상태 인계에서 확인했다. 최신 공식 상세 페이지에서 동일 상품그룹과 손용 이름을 재조회했다. 기존 런타임의 핸드 선 검색 필터가 lookup:tocobo:136을 제외하고 기존 ID를 해석하는 것을 테스트로 확인한다."
+    },
+    {
+      "id": "lookup:tocobo:51",
+      "name": "토코보 콜라겐 브라이트닝 아이 젤 크림",
+      "checkedAt": "2026-12-02T04:50:00.582Z",
+      "result": "hold",
+      "version": {
+        "sku": "51",
+        "volume": "30ml",
+        "formulaSha256": null,
+        "label": "픽톤 국내 30mL, 공식 눈가 전용 아이 젤 크림.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://tocobo.co.kr/product/detail.html?product_no=51",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "official_domestic_designated_application_area"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5d340919498058e6751e7c899e991639259c4da3/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:22:11Z",
+          "status": "reused_same_domestic_identity_and_usage_area"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "official_catalog_review_and_audit"
+        }
+      ],
+      "moistureFit": {
+        "target": "얼굴 기초 5종의 수분감 분류 대상에서 제외.",
+        "objectiveHydration": "평가 대상 아님.",
+        "perceivedHydration": "평가 대상 아님."
+      },
+      "actives": {
+        "purpose": "눈가에 바르는 전용 비세정 케어.",
+        "concentration": "미평가"
+      },
+      "caution": "정상 유통 여부와 얼굴 기초 분류는 별개. 단종 분류하지 않고 기존 lookup ID를 사용 기록에서 보존.",
+      "reason": "공식 원문은 토너로 정리된 눈가에 직접 바르는 제품으로 표시한다. 얼굴 보습 크림 단계에 포함하지 않도록 해당 SKU만 기존 범위 필터에 추가한다. 얼굴 기초 검색·추천 범위 조정이며 보관 ID·과거 사용 기록 보존."
+    },
+    {
+      "id": "lookup:miguhara:1299",
+      "name": "미구하라 울트라 화이트닝 앰플",
+      "checkedAt": "2026-12-02T04:50:00.582Z",
+      "result": "hold",
+      "version": {
+        "sku": "1299",
+        "volume": "40ml",
+        "formulaSha256": null,
+        "label": "국내 별도 SKU 1299의 40mL 현행 표시 전성분과 시험 시료 처방 미확인. 35mL 오리진과 별도.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f1f2697dec82e816fab73a739a97fabce29d9b14/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "40mL SKU·공식 판매 상태·35mL와 별개라는 공식 안내 재사용."
+        },
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=1299",
+          "checkedAt": "2026-12-02",
+          "status": "40mL 국내 공식 판매 페이지, 재출시 문구 및 InStock 재확인. 공개 텍스트에 40mL 법정 전성분·화장품책임판매업자 고시 미노출."
+        },
+        {
+          "url": "https://www.miguhara.com/web/upload/NNEditor/20250305/4f32bce897d8dc115722b029e95e80eb.jpg",
+          "checkedAt": "2026-12-02",
+          "status": "공식 40mL 상세에 게시된 이미지. 미백 기능성 표시·얼굴용 비세정 도포·2018–2019년 시험 요약. 읽을 수 있는 전체 후면 라벨은 없음."
+        },
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=669",
+          "checkedAt": "2026-12-02",
+          "status": "별도 40mL 특가 669 원래 링크는 현재 공식몰 홈으로 이동. 1299 처방이나 단종의 근거로 쓰지 않음."
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46764629505",
+          "checkedAt": "2026-12-02",
+          "status": "공식 검수의 40mL SKU 일치, 전성분·동일 처방은 미확인."
+        },
+        {
+          "url": "https://miguhara.com/product/detail.html?cate_no=1&display_group=14&product_no=1299",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "current_domestic_1299_40ml_no_full_ingredient_text"
+        },
+        {
+          "url": "https://www.asianbeautywholesale.com/en/miguhara-ultra-whitening-ampoule-40ml/info.html/pid.1119583412",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "overseas_wholesaler_gtin_lead_domestic_unverified"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:29:05Z",
+          "status": "reused_exact_40ml_identity_historical_trial_only"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/309f5343549528e749b7117f4f9e2b7bf35388ed/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:34:30Z",
+          "status": "reused_same_40ml_review_scope_no_authorized_versioned_sample"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "official_formula_full_formula_or_identity_unconfirmed"
+        }
+      ],
+      "moistureFit": {
+        "target": "피부톤 관리용 얼굴 앰플로 공식 표시. 당김·유분별 보습 적합 대상과 단계는 미확인.",
+        "textureAndFinish": "공식 안내는 펴 발라 흡수시키는 비세정 사용. 마무리와 체감 수분감은 미확인.",
+        "perceivedHydration": "미확인",
+        "objectiveHydration": "브랜드 이미지가 시험 전후 보습 측정 증가 33%를 표시한다. 방금 확인한 국내 40mL 처방의 값으로 적용하지 않는다."
+      },
+      "actives": [
+        {
+          "ingredient": "나이아신아마이드",
+          "concentration": null,
+          "use": "해당 상세 이미지의 미백 목적 표시. 현행 40mL 법정 전성분·함량과 대조 대기. 35mL 오리진의 4% 및 그 성분 연구를 적용하지 않음."
+        }
+      ],
+      "studies": [
+        {
+          "url": "https://www.miguhara.com/web/upload/NNEditor/20250305/4f32bce897d8dc115722b029e95e80eb.jpg",
+          "scope": "㈜글로벌의학연구센터, 2018-12-21~2019-01-18, 21명, 약 4주. 브랜드 시험 그림에 보습 +33%, 기미·주근깨 −18%, 주름 −13%가 표시된다.",
+          "limit": "공개 전체 보고서·등록번호·비교군·참여자 피부 조건·측정 부위/기기·TEWL·자극·산식·시험 배치 미공개. 같은 이름이라도 현행 1299 40mL 시험 시료 연결이 없으며 피부 상태별 적합도와 크기를 외삽하지 않음."
+        }
+      ],
+      "caution": "현행 전체 표시 처방과 피부 자극 자료가 없어 민감 피부·병용 적합성을 미확인으로 둔다.",
+      "reviews": {
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "사용감 인계에서 허용과 현행 40mL 처방이 연결된 표본 미확보. 공식 도매 바코드 단서로 후기 세대를 연결하지 않음."
+      },
+      "reason": "국내 공식 1299 단품 40mL 본문에서 전체 전성분 재확인 불가. 해외 도매 후보 바코드 8809144071745는 국내 판매 1299의 라벨·배치·처방이나 재출시 날짜를 증명하지 않는다. 국내 후면 라벨과 책임판매업자 고시를 확보할 때까지 현행 전성분·농도·수분감 적합도 및 추천 보류. 35mL 오리진과 특가 669의 자료는 승계하지 않는다."
+    },
+    {
+      "id": "oy-A000000212703-v2",
+      "name": "풀리 레드 토마토 잼 팩 클렌저",
+      "checkedAt": "2026-12-02T04:50:00.582Z",
+      "result": "hold",
+      "version": {
+        "sku": "풀리 공식 135 / 올리브영 A000000212703 레드 옵션",
+        "volume": "120ml",
+        "formulaSha256": "a689b2aac0f61a5cbe83cb446659b1d00be6e598d4808697398340c6dec7f44e",
+        "label": "㈜어댑트 책임판매 국내 공식 레드 팩 클렌저 120mL 전성분 45개. 올리브영 옵션의 출고 처방은 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
+          "checkedAt": "2026-12-02",
+          "status": "official_kr_red_120ml_single_full_45_ingredients"
+        },
+        {
+          "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=129",
+          "checkedAt": "2026-12-02",
+          "status": "official_set_red_component_same_45_ingredient_order"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212703",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_red_option_formula_and_shipped_configuration_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:29:05Z",
+          "status": "reused_exact_official_135_120ml_trial_scope_unmatched"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/309f5343549528e749b7117f4f9e2b7bf35388ed/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T04:34:30Z",
+          "status": "reused_exact_official_135_120ml_no_eligible_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/3054e8c1c2a7f44815e3ba217df0c89d30222a6c/data/product-discovery-backlog.json",
+          "checkedAt": "2026-12-02T04:50:00.582Z",
+          "status": "same_discovery_source_key_red_variant_only"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1101052633",
+          "checkedAt": "2026-12-02T04:29:05Z",
+          "status": "supplier_reproduced_summary_conflicting_trial_dates"
+        }
+      ],
+      "reason": "기존과 같은 공식 레드 135 단품 120mL의 표시 지문을 유지한다. 추가 인체시험·사용감 인계의 공개 요약을 대조했다. 2023/2025 보습 시험일 충돌과 민감 피부 첩포 시료의 현행 처방 미확인으로 효능과 추천 보류. 발견 목록의 그린·쌀반죽 번호와 공유 sourceKey는 보존하고 레드 옵션만 기록한다.",
+      "moistureFit": {
+        "target": "세안 후 당김·유분별 적합 단계 미확인.",
+        "objectiveHydration": "판매처에 제공된 단회 수분량 +46% 요약은 2023-04-17과 2025-04-17 표시가 상충하고 시험 시료 일치 미확인.",
+        "perceivedHydration": "적격 동일 버전 후기 없음, 체감·마무리 미확인."
+      },
+      "actives": {
+        "verified": [
+          "토마토수",
+          "글루코만난",
+          "수크로오스",
+          "글리세린"
+        ],
+        "purpose": "얼굴용 워시오프 세안제이며 토마토수 10,088ppm 표시. 각질·피부결의 세정 목적과 보습 원료의 실제 완제품 효과는 별도.",
+        "concentration": "토마토수 이외 이 검수에 필요한 개별 농도 미확인.",
+        "application": "얼굴에 거품을 사용해 헹구거나 1분 워시오프팩. 시험 시료의 모드·접촉 시간 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1101052633",
+          "reportId": "CRS-PT25-533SK",
+          "scope": "공급사 재게시 요약, 한국인터텍테스팅서비스, 민감 피부 성인 31명, 2025-04-16~2025-04-18 첩포 평균 반응도 0.00.",
+          "limit": "시험 시료와 공식 135·출고 레드 옵션의 라벨·배치, 시험 부위·접촉 시간·비교군 미확인. 공용 판매 페이지의 그린·쌀반죽 후기는 분리."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "checked": 0,
+        "accepted": 0,
+        "excluded": 0,
+        "limit": "승인된 동일 제품·처방 후기 없음. 옵션 혼합·제공 및 접근 허용 불확실에 따라 원문 집계 없음."
       }
     }
   ]
