@@ -6,8 +6,9 @@ const rating = value => value === "1" ? 1 : value === "-1" ? -1 : null;
 export async function isProductExperienceAvailable() {
   const client = getSupabaseClient();
   if (!client) return false;
-  const { error } = await client.from("recheck_product_experiences").select("product_id", { head: true }).limit(0);
-  return !error;
+  const { error, status } = await client.from("recheck_product_experiences").select("product_id", { head: true }).limit(1);
+  // PostgREST's client can normalize an empty 404 HEAD response to 204.
+  return !error && (status === 200 || status === 206);
 }
 
 export async function saveProductExperiences(userId, responses, skinProfile) {
