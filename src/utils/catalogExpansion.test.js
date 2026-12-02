@@ -88,6 +88,14 @@ test("expanded catalog has stable unique identities, actual full ingredients, ph
     expect(p.evidence.priceVerified).toBe(false);
     expect(p.purchaseSource.liveStockVerified).toBe(false);
     const ordinary = getProductPurchaseLink(p, {});
+    if (p.id === 54) {
+      expect(ordinary).toEqual({
+        url: "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+        label: "공식몰에서 구매",
+        affiliate: false,
+      });
+      continue;
+    }
     const usesCoupang = coupangLinks[p.id] || p.marketplaceListing?.productName === p.name || p.link.includes("coupang.com");
     const url = new URL(ordinary.url);
     const productName = expect.stringContaining(p.name);
