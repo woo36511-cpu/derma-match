@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T21:53:43.955Z",
-  "baseCommit": "9c8881247f5d3ebda95f536669e9cf3e8486f7ac",
+  "updatedAt": "2026-12-02T22:52:14.111Z",
+  "baseCommit": "3eda3e9b8d01e7fc58e75e96a233e5eb581e63c1",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "나이팅게일",
+  "nextBrandKey": "넘버즈인",
   "counts": {
     "queue": 475,
-    "brandsChecked": 14,
+    "brandsChecked": 17,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
-    "pendingPublication": 0
+    "newCandidates": 18,
+    "pendingPublication": 18
   },
   "brands": {
     "비오투름": {
@@ -4553,20 +4553,574 @@
           "reason": "공식 3F 50ml 및 기존 lookup:narinfla:12와 구형·현행 관계 확인 필요. 쿠팡 직접 조회 제한."
         }
       ]
+    },
+    "나이팅게일": {
+      "brand": "나이팅게일",
+      "aliases": [
+        "NIGHTINGALE"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "전체상품 1~2쪽 및 클렌징 1쪽. 데일리 더마 클렌징패드 2종 누락. 기존 워터·폼 버전 대기.",
+        "toner": "세파시카·씨토닝 클리어·엑토 히알루로닉 토너 3종. 티트리 토너패드 제외.",
+        "serum": "세파시카·엑토 히알루로닉 앰플 및 씨토닝 세럼 3종.",
+        "moisturizer": "세파시카 및 엑토 히알루로닉 크림 2종."
+      },
+      "sources": [
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=82",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=89",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=106",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=95",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=116",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=96",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=97",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=98",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/product/list.html?cate_no=100",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nightingale.co.kr/sitemap.xml",
+          "status": "checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001712",
+          "status": "client_rendered_product_list_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관의 공개 응답에 상품 목록과 페이지 정보가 표시되지 않음.",
+        "공식 안내의 네이버 브랜드 스토어 전체 범위 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:4c40a6c8e0128f763690e9fc",
+          "name": "나이팅게일 씨토닝 비타민 C 세럼",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "serum",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=606",
+          "sourceProductId": "606",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:9d392f081a6b9eb329d4e19f",
+          "name": "나이팅게일 데일리 더마 클렌징패드 마일드",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "cleanser",
+          "volume": "70매",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=389",
+          "sourceProductId": "389",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:c5ff81b63bbbe33680ac52a8",
+          "name": "나이팅게일 엑토 히알루로닉 크림",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=592",
+          "sourceProductId": "592",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:59e0655fe97aa029b2c14ac0",
+          "name": "나이팅게일 데일리 더마 클렌징패드 마일드 애씨드",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "cleanser",
+          "volume": "70매",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=456",
+          "sourceProductId": "456",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:59647af0743b66b52e73befc",
+          "name": "나이팅게일 세파시카 앰플",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=491",
+          "sourceProductId": "491",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:ca37de38fd3c9b1375f7030a",
+          "name": "나이팅게일 세파시카 크림",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=492",
+          "sourceProductId": "492",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:fa03c344c976b805f207087b",
+          "name": "나이팅게일 세파시카 토너",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=564",
+          "sourceProductId": "564",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:960e3d9e424aa0a605299b01",
+          "name": "나이팅게일 씨토닝 클리어 토너",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=569",
+          "sourceProductId": "569",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:9994572052b8f7541201e5c4",
+          "name": "나이팅게일 엑토 히알루로닉 토너",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=590",
+          "sourceProductId": "590",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:3e98295bc7c8e11145424053",
+          "name": "나이팅게일 엑토 히알루로닉 앰플",
+          "brand": "나이팅게일",
+          "brandAlias": "NIGHTINGALE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=591",
+          "sourceProductId": "591",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "brand": "나이팅게일",
+          "name": "데일리 더마 클렌징워터 딥",
+          "category": "cleanser",
+          "sourceProductId": "370",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=370",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "기존 올리브영 기획 검색 ID listed:5a3910018c0fe0a1a2e16ab7와 단품 용량·버전 일치 여부 대조 대기."
+        },
+        {
+          "brand": "나이팅게일",
+          "name": "데일리 더마 클렌징폼 마일드 애씨드",
+          "category": "cleanser",
+          "sourceProductId": "462",
+          "listingUrl": "https://nightingale.co.kr/product/detail.html?product_no=462",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "기존 올리브영 기획 검색 ID listed:9c629c4a2083835d5357c7b5와 단품 용량·버전 일치 여부 대조 대기."
+        }
+      ],
+      "exclusions": [
+        {
+          "sourceProductIds": [
+            "271",
+            "326",
+            "329"
+          ],
+          "reason": "동일 공식몰에서 별도로 판매하는 잎스·잎스프리미엄 보토닉스 브랜드."
+        },
+        {
+          "sourceProductIds": [
+            "395",
+            "559",
+            "465",
+            "469"
+          ],
+          "reason": "토너·필링 전용 패드 또는 본품 중복 기획."
+        }
+      ]
+    },
+    "나인위시스": {
+      "brand": "나인위시스",
+      "aliases": [
+        "9wishes"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌징과 라이스 진열에서 라이스 파우더 폴리쉬 100ml 누락 1건. 기존 라이스 포밍·더마틱·하이드라 세안제 유지.",
+        "toner": "라이스·더마틱·하이드라 기존 단품 ID 유지.",
+        "serum": "앰플·세럼과 기능별 앰플 목록에서 기존 하이드라·PDRN 등 ID 유지.",
+        "moisturizer": "하이드라 판테톨 100ml SKU 280은 기존 listed:e054f6a2a4442d0d17596b0f와 동일 단품. 톤업 색조·선케어 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=23",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=86",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=96",
+          "lastPage": 3,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=76",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=83",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=78",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=121",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/product/list.html?cate_no=46",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.9wishes.co.kr/sitemap.xml",
+          "status": "checked_no_product_records"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002517",
+          "status": "client_rendered_product_list_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관 전체 페이지 정보 미확인.",
+        "공식 사이트맵에 제품 레코드 표시 없음."
+      ],
+      "candidates": [
+        {
+          "id": "listed:ef4d968fe2e79594706c6f62",
+          "name": "나인위시스 라이스 파우더 폴리쉬",
+          "brand": "나인위시스",
+          "brandAlias": "9wishes",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://9wishes.co.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%8C%8C%EC%9A%B0%EB%8D%94-%ED%8F%B4%EB%A6%AC%EC%89%AC/93/category/46/display/1/",
+          "sourceProductId": "93",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        }
+      ]
+    },
+    "낫츠": {
+      "brand": "낫츠",
+      "aliases": [
+        "NOTS",
+        "NoTS"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "28 레미디 아크네 포어 폼클렌저 1종.",
+        "toner": "28 레미디 밸런싱 토너와 포맨 2종.",
+        "serum": "오캄 콜라겐 세럼 1종.",
+        "moisturizer": "28 레미디 리페어 크림·모이스춰라이저 포맨·센텔라 트러블 케어 크림 3종. 기존 센텔라스카 연고와 구분."
+      },
+      "sources": [
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=27",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=25",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=26",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=24",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=28",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=32",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=33",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=44",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/product/list.html?cate_no=45",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nots.co.kr/sitemap.xml",
+          "status": "unresolved_sitemap_format"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003926",
+          "status": "client_rendered_product_list_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공식 사이트맵 형식으로 제품 목록을 확인하지 못함.",
+        "올리브영 브랜드관 전체 페이지 정보 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:64ac0219c3bc84b82fbb7eb6",
+          "name": "낫츠 오캄 콜라겐 세럼",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.nots.co.kr/product/%EB%82%AB%EC%B8%A0-%EC%98%A4%EC%BA%84-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%84%B8%EB%9F%BC/442/",
+          "sourceProductId": "442",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:590d08fc2454f009122f8536",
+          "name": "낫츠 센텔라 트러블 케어 크림",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.nots.co.kr/product/%EB%82%AB%EC%B8%A0-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC/438/",
+          "sourceProductId": "438",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:d0b204d21befef1b89b68f80",
+          "name": "낫츠 28 레미디 밸런싱 토너 포맨",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88-%ED%8F%AC%EB%A7%A8/20/",
+          "sourceProductId": "20",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:06e3f3ff32ea65d2124ffe68",
+          "name": "낫츠 28 레미디 밸런싱 토너",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88/12/",
+          "sourceProductId": "12",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:d74a54f36617e1dc41960103",
+          "name": "낫츠 28 레미디 리페어 크림",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "moisturizer",
+          "volume": "30g",
+          "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/16/",
+          "sourceProductId": "16",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:7392d7a6644859bf78871ff1",
+          "name": "낫츠 28 레미디 아크네 포어 폼클렌저",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EC%95%84%ED%81%AC%EB%84%A4-%ED%8F%AC%EC%96%B4-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/391/",
+          "sourceProductId": "391",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        },
+        {
+          "id": "listed:c6cfd5328a609f372c1f60fd",
+          "name": "낫츠 28 레미디 밸런싱 모이스춰라이저 포맨",
+          "brand": "낫츠",
+          "brandAlias": "NOTS",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0%EB%9D%BC%EC%9D%B4%EC%A0%80-%ED%8F%AC%EB%A7%A8/21/",
+          "sourceProductId": "21",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 411,
+          "prHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T21:52:58.815Z",
+    "checkedAt": "2026-12-02T22:52:14.111Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "9c8881247f5d3ebda95f536669e9cf3e8486f7ac",
-    "newlyMerged": 8,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 410,
-    "newPrHead": "873ffecc4f5172362a932dc043050510fa90dc64",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 8,
+    "newPr": 411,
+    "newPrHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4",
+    "newPrStatus": "pr_open",
+    "newlySubmitted": 18,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
     "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
     "mergeCommit": "9c8881247f5d3ebda95f536669e9cf3e8486f7ac",
@@ -4603,15 +5157,13 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "김정문알로에",
-      "나노레시피",
-      "나린플라"
+      "나이팅게일",
+      "나인위시스",
+      "낫츠"
     ],
-    "eligibleCandidates": 8,
-    "identityPending": 6,
-    "pr": 410,
-    "nextBrandKey": "나이팅게일",
-    "merged": 8,
-    "production": 0
+    "eligibleCandidates": 18,
+    "identityPending": 2,
+    "pr": 411,
+    "nextBrandKey": "넘버즈인"
   }
 }
