@@ -3669,6 +3669,474 @@
         }
       },
       "limitations": "공식몰/플랫폼의 집계 허용 또는 승인된 API와 후기별 국내 SKU·용량·처방·출고 기간의 연결이 필요하다. 이 기록은 승인 데이터가 아니며 사용감 점수 및 효능·안전성 판단에 적용할 수 없다."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000073",
+      "domesticSku": "1000000073",
+      "name": "더퓨어로터스 유스바이오틱스 연꽃발효 컨센트레이트 크림",
+      "volume": "50ml",
+      "formulaVersion": "ac44e8aa5e7f2fd996fb6e41b920248b7b3222a7682c6fcd096591cdbca31dc5",
+      "checkedAt": "2026-12-02T01:34:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000073",
+          "kind": "official_domestic_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/routineLookupExpansion.json",
+          "kind": "main_lookup_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/verifiedRoutineFormulas.json",
+          "kind": "checked_verified_formula_index"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-trials/data/catalog-evidence-handoff.json",
+          "kind": "reused_formula_identity_crosscheck"
+        },
+        {
+          "url": "https://thepurelotus.com/service/agreement.php",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/53396?goods_tab=review_ingredients",
+          "kind": "public_product_option_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_management_policy"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000332533304",
+          "kind": "historical_domestic_variant_metadata"
+        },
+        {
+          "url": "https://member.ssg.com/m/policies/terms.ssg",
+          "kind": "platform_review_use_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000073",
+          "sourceCheckedAt": "2026-12-01",
+          "ledgerCheckedAt": "2026-12-01",
+          "formulaMatch": "국내 공식 SKU 1000000073의 50ml 단품. 공식 고시 사용기한 2027-12-01 및 전성분 42개 확인. 원장 표시 해시가 기존 인체시험 인계의 제품 식별과 일치한다. 이는 공개 표시 처방의 대조이며 개별 후기 출고 배치 식별은 미확인이다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-trials/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T14:37:49Z",
+              "scope": "국내 SKU·용량·공식 표시 처방 해시"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T00:44:22+09:00",
+              "scope": "공식 SKU·용량·대표 이미지의 단품 식별"
+            }
+          ]
+        },
+        "comparison": {
+          "mainSha": "1f3c67a78fe3569bf002a14844661daff9d21f0a",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "lookup ID·공식 URL 일치, 자동 큐에서 용량 미표기. 최신 main과 기존 공식 표시 대조에서 50ml 확인.",
+          "officialFormulaReview": "50ml, full_formula_or_identity_unconfirmed, formulaHash 없음, formulaChanged=false. 변경 없음이 동일 출고 배치 확인을 뜻하지 않는다. main 검증 전성분 인덱스에 해당 ID가 없다.",
+          "openProductReview": "공개된 제품 검수 PR 목록과 관련 원장 변경에서 동일 제품의 후기를 집계 중인 작업 미확인.",
+          "productionBundle": "홈이 main.d314b7dc.js를 가리킴. 해당 파일 재조회도 연결 시간 초과로 운영 개별 ID·용량·승인 일시는 이번에 미확인."
+        },
+        "recommendation": {
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "reason": "main 승인 데이터에서 동일 lookup ID의 승인 레코드가 없다. 검수 일시와 용량이 일치하는 근거·승인 표본이 확보된 뒤 최종 검수자가 판정한다."
+        },
+        "reviewSources": [
+          {
+            "platform": "더퓨어로터스 공식몰",
+            "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000073",
+            "policyUrl": "https://thepurelotus.com/service/agreement.php",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공식 공개 상세의 제품 번호·용량과 표시 처방은 원장과 일치한다. 제22조는 몰 작성 저작물과 귀속 정보의 이용을 규정한다. 공개 약관에 외부 후기 집계를 허용하는 조항이나 디얼신스 승인 API가 확인되지 않았고 후기별 출고 처방·기간 연결도 미확인이다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/53396?goods_tab=review_ingredients",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 상품 색인의 공식 제품명·50mL를 확인했다. 최신 페이지 조회에서 처방별·기간별 표본을 확인할 수 없었다. 약관상 후기 권리는 저작자에게 있고 화해·제휴 사용이 설명된다. 이 외부 서비스에 유효한 승인이나 API는 미확인이다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "SSG.COM",
+            "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000332533304",
+            "policyUrl": "https://member.ssg.com/m/policies/terms.ssg",
+            "access": "historical_lot_and_permission_unconfirmed",
+            "reason": "원장의 2025-02-24 사용기한을 표시한 별도 국내 판매 고시다. 현재 50mL 공식 SKU의 현행 출고 처방 또는 후기별 매칭과 후기를 외부 집계할 승인 모두 미확인이다. 현재 제품 표본에 합류시키지 않았다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 식별 정보와 약관만 확인했다. 승인·처방·기간 대조가 되지 않아 개별 후기를 열어 분류하거나 채택하지 않았다. 표시 후기 전체 수·자동 요약은 사용감 표본에 들어가지 않는다."
+        }
+      },
+      "limitations": "허용된 후기 집계 경로와 국내 공식 50mL 출고 처방 및 후기별 게시 기간의 연결이 필요하다. 현재 기록은 사용감 점수·효능·안전성 판정에 적용할 수 없다."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000110",
+      "domesticSku": "1000000110",
+      "name": "더퓨어로터스 제주보태니컬 하이드로부스트 선스크린",
+      "volume": "50ml",
+      "formulaVersion": "e3ff06314232680b858cd1a16c530c7843ac1e3c8ced425210b5e91a296c39b6",
+      "checkedAt": "2026-12-02T01:34:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000110",
+          "kind": "official_domestic_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/routineLookupExpansion.json",
+          "kind": "main_lookup_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/verifiedRoutineFormulas.json",
+          "kind": "checked_verified_formula_index"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-trials/data/catalog-evidence-handoff.json",
+          "kind": "reused_formula_identity_crosscheck"
+        },
+        {
+          "url": "https://thepurelotus.com/service/agreement.php",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/63919?goods_tab=review_ingredients",
+          "kind": "public_product_option_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_management_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000110",
+          "sourceCheckedAt": "2026-12-01",
+          "ledgerCheckedAt": "2026-12-01",
+          "formulaMatch": "국내 공식 SKU 1000000110의 50ml 단품. 공식 고시 사용기한 2027-07-01 및 전성분 42개 확인. SPF50+ PA++++ 공식 표시. 공식 전성분 이미지 SHA-256 044bb52f0bc5ad719ea9b1c1ba8e76c4f90c3d281ee52b1967cb3c26da80b945. 원장 표시 해시가 기존 인체시험 인계의 제품 식별과 일치한다. 이는 공개 표시 처방의 대조이며 개별 후기 출고 배치 식별은 미확인이다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-trials/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T14:37:49Z",
+              "scope": "국내 SKU·용량·공식 표시 처방 해시"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T00:44:22+09:00",
+              "scope": "공식 SKU·용량·대표 이미지의 단품 식별"
+            }
+          ]
+        },
+        "comparison": {
+          "mainSha": "1f3c67a78fe3569bf002a14844661daff9d21f0a",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "lookup ID·공식 URL 일치, 자동 큐에서 용량 미표기. 최신 main과 기존 공식 표시 대조에서 50ml 확인.",
+          "officialFormulaReview": "50ml, full_formula_or_identity_unconfirmed, formulaHash 없음, formulaChanged=false. 변경 없음이 동일 출고 배치 확인을 뜻하지 않는다. main 검증 전성분 인덱스에 해당 ID가 없다.",
+          "openProductReview": "공개된 제품 검수 PR 목록과 관련 원장 변경에서 동일 제품의 후기를 집계 중인 작업 미확인.",
+          "productionBundle": "홈이 main.d314b7dc.js를 가리킴. 해당 파일 재조회도 연결 시간 초과로 운영 개별 ID·용량·승인 일시는 이번에 미확인."
+        },
+        "recommendation": {
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "reason": "main 승인 데이터에서 동일 lookup ID의 승인 레코드가 없다. 검수 일시와 용량이 일치하는 근거·승인 표본이 확보된 뒤 최종 검수자가 판정한다."
+        },
+        "reviewSources": [
+          {
+            "platform": "더퓨어로터스 공식몰",
+            "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000110",
+            "policyUrl": "https://thepurelotus.com/service/agreement.php",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공식 공개 상세의 제품 번호·용량과 표시 처방은 원장과 일치한다. 제22조는 몰 작성 저작물과 귀속 정보의 이용을 규정한다. 공개 약관에 외부 후기 집계를 허용하는 조항이나 디얼신스 승인 API가 확인되지 않았고 후기별 출고 처방·기간 연결도 미확인이다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/63919?goods_tab=review_ingredients",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 상품 색인의 공식 제품명·50mL를 확인했다. 최신 페이지 조회에서 처방별·기간별 표본을 확인할 수 없었다. 약관상 후기 권리는 저작자에게 있고 화해·제휴 사용이 설명된다. 이 외부 서비스에 유효한 승인이나 API는 미확인이다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 식별 정보와 약관만 확인했다. 승인·처방·기간 대조가 되지 않아 개별 후기를 열어 분류하거나 채택하지 않았다. 표시 후기 전체 수·자동 요약은 사용감 표본에 들어가지 않는다."
+        }
+      },
+      "limitations": "허용된 후기 집계 경로와 국내 공식 50mL 출고 처방 및 후기별 게시 기간의 연결이 필요하다. 현재 기록은 사용감 점수·효능·안전성 판정에 적용할 수 없다."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000111",
+      "domesticSku": "1000000111",
+      "name": "더퓨어로터스 제주보태니컬 데일리톤업 선스크린",
+      "volume": "50ml",
+      "formulaVersion": "c49a632460065545fac92f2d19de87bc157cc51e8a6397c02163431d16255fd8",
+      "checkedAt": "2026-12-02T01:34:46Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000111",
+          "kind": "official_domestic_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/data/catalog-recheck-ledger.json",
+          "kind": "main_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/routineLookupExpansion.json",
+          "kind": "main_lookup_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/verifiedRoutineFormulas.json",
+          "kind": "checked_verified_formula_index"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_audit"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "latest_official_catalog_review_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_product_media"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-trials/data/catalog-evidence-handoff.json",
+          "kind": "reused_formula_identity_crosscheck"
+        },
+        {
+          "url": "https://thepurelotus.com/service/agreement.php",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/63918?goods_tab=review_ingredients",
+          "kind": "public_product_option_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_review_use_policy"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_management_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000111",
+          "sourceCheckedAt": "2026-12-01",
+          "ledgerCheckedAt": "2026-12-01",
+          "formulaMatch": "국내 공식 SKU 1000000111의 50ml 단품. 공식 고시 사용기한 2028-03-10 및 전성분 46개 확인. SPF50+ PA++++ 공식 표시. 공식 전성분 이미지 SHA-256 4dd024d26249613dbf6b446f4aa0a1101abd75b918ea7b4bf37d15b185f2a1e8. 원장 표시 해시가 기존 인체시험 인계의 제품 식별과 일치한다. 이는 공개 표시 처방의 대조이며 개별 후기 출고 배치 식별은 미확인이다.",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-trials/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T14:37:49Z",
+              "scope": "국내 SKU·용량·공식 표시 처방 해시"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T00:44:22+09:00",
+              "scope": "공식 SKU·용량·대표 이미지의 단품 식별"
+            }
+          ]
+        },
+        "comparison": {
+          "mainSha": "1f3c67a78fe3569bf002a14844661daff9d21f0a",
+          "officialWorkflowUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueue": "lookup ID·공식 URL 일치, 자동 큐에서 용량 미표기. 최신 main과 기존 공식 표시 대조에서 50ml 확인.",
+          "officialFormulaReview": "50ml, full_formula_or_identity_unconfirmed, formulaHash 없음, formulaChanged=false. 변경 없음이 동일 출고 배치 확인을 뜻하지 않는다. main 검증 전성분 인덱스에 해당 ID가 없다.",
+          "openProductReview": "공개된 제품 검수 PR 목록과 관련 원장 변경에서 동일 제품의 후기를 집계 중인 작업 미확인.",
+          "productionBundle": "홈이 main.d314b7dc.js를 가리킴. 해당 파일 재조회도 연결 시간 초과로 운영 개별 ID·용량·승인 일시는 이번에 미확인."
+        },
+        "recommendation": {
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/1f3c67a78fe3569bf002a14844661daff9d21f0a/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "reason": "main 승인 데이터에서 동일 lookup ID의 승인 레코드가 없다. 검수 일시와 용량이 일치하는 근거·승인 표본이 확보된 뒤 최종 검수자가 판정한다."
+        },
+        "reviewSources": [
+          {
+            "platform": "더퓨어로터스 공식몰",
+            "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000111",
+            "policyUrl": "https://thepurelotus.com/service/agreement.php",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공식 공개 상세의 제품 번호·용량과 표시 처방은 원장과 일치한다. 제22조는 몰 작성 저작물과 귀속 정보의 이용을 규정한다. 공개 약관에 외부 후기 집계를 허용하는 조항이나 디얼신스 승인 API가 확인되지 않았고 후기별 출고 처방·기간 연결도 미확인이다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/63918?goods_tab=review_ingredients",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공개 상품 색인의 공식 제품명·50mL를 확인했다. 최신 페이지 조회에서 처방별·기간별 표본을 확인할 수 없었다. 약관상 후기 권리는 저작자에게 있고 화해·제휴 사용이 설명된다. 이 외부 서비스에 유효한 승인이나 API는 미확인이다.",
+            "checkedAt": "2026-12-02T01:34:46Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "공개 상품 식별 정보와 약관만 확인했다. 승인·처방·기간 대조가 되지 않아 개별 후기를 열어 분류하거나 채택하지 않았다. 표시 후기 전체 수·자동 요약은 사용감 표본에 들어가지 않는다."
+        }
+      },
+      "limitations": "허용된 후기 집계 경로와 국내 공식 50mL 출고 처방 및 후기별 게시 기간의 연결이 필요하다. 현재 기록은 사용감 점수·효능·안전성 판정에 적용할 수 없다."
     }
   ]
 }
