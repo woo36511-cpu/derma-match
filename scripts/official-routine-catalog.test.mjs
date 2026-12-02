@@ -58,6 +58,29 @@ test("new Korean brand listings use confirmed single-unit details and hold ambig
   assert.deepEqual(extractOfficialListings(row(96, "차가 젤리 약산성 클렌저 100ml"), "oneoseven", catalog.oneoseven), []);
 });
 
+test("Fleef, Christina and Fromrier retain facial singles and hold ambiguous or promotional SKUs", async () => {
+  const catalog = await loadCatalogStores(stores);
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const fleef = row(14, "시카 알로에 앰플 토너 200ml") + row(50, "시카 알로에 클렌징 젤 폼 200ml") +
+    row(78, "PDRN 포어엑스 선스틱 18.6g") + row(79, "PDRN 포어엑스 올인원 로션 200ml") +
+    row(80, "PDRN 포어엑스 차콜비드 팩클렌저 150ml");
+  const christina = row(61, "언스트레스 콤포트 클렌징 무스 200ml") + row(62, "언스트레스 스태빌라이징 토너 300ml") +
+    row(83, "모이스처라이징 미셀라 밀크 300ml") + row(139, "프로텍티브 데이 웨어 SPF 30 75ml") +
+    row(210, "임박할인 비오피토 앱솔루트 디톡스 세럼 30ml");
+  const fromrier = row(22, "비건 EGF 시카 워터 선앰플 56ml") + row(46, "5GF 톤업 선 앰플 비비 60g") +
+    row(66, "EGF 하이퍼 액티브 버블 앰플 60ml");
+  for (const [key, html, expected] of [
+    ["fleef", fleef, [["14", "toner", "200ml"], ["50", "cleanser", "200ml"]]],
+    ["christina", christina, [["61", "cleanser", "200ml"], ["62", "toner", "300ml"]]],
+    ["fromrier", fromrier, [["22", "sunscreen", "56ml"], ["66", "serum", "60ml"]]],
+  ]) {
+    assert.deepEqual(extractOfficialListings(html, key, catalog[key]).map(({ id, category, volume }) =>
+      [id.split(":").at(-1), category, volume]), expected);
+  }
+  assert.equal(catalog.christina.listOnly, true);
+  assert.deepEqual(catalog.christina.paths, [["list", "/product/list.html?cate_no=138"]]);
+});
+
 test("Belif uses its public type catalog without scanning the baby line or sitemap", async () => {
   const { belif } = await loadCatalogStores(stores);
   assert.deepEqual(belif.paths, [["list", "/product/list.html?cate_no=642"]]);

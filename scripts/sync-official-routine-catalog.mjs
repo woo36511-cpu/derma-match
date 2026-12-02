@@ -365,6 +365,13 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "efilow" && ["144", "153", "161", "162", "163"].includes(id)) return null;
   if (storeKey === "lemieux" && ["48", "143", "144", "675", "676", "677", "749", "750"].includes(id)) return null;
   if (storeKey === "oneoseven" && ["139", "155", "176"].includes(id)) return null;
+  // The Korean Fleef catalog separates sun sticks; the two hybrid items still need facial-use review.
+  if (storeKey === "fleef" && (["79", "80"].includes(id) || /선\s*스틱/u.test(name))) return null;
+  // Hold Christina's lotion/cream items until their official use and Korean SPF/PA category are clear.
+  // The dedicated near-expiry listings are separate promotional SKUs.
+  if (storeKey === "christina" && (["55", "83", "115", "139"].includes(id) || /임박\s*할인/u.test(name))) return null;
+  // The Korean Fromrier detail identifies 46 as a BB product despite its ampoule title.
+  if (storeKey === "fromrier" && (["34", "46"].includes(id) || /(?:^|\s)비비(?:\s|$)/u.test(name))) return null;
   // The expanded Belif list also contains a separate baby line, pads and sticks.
   if (storeKey === "belif" && (id === "1128" || /해피\s*보|패드|선\s*스틱/u.test(name))) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
@@ -407,6 +414,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
     category = "moisturizer";
   if (storeKey === "phymongshe" && /마일더 하이드로 썬 에센스|에어러블 썬 모이스처/u.test(name)) category = "sunscreen";
   if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
+  if (storeKey === "fromrier" && id === "22" && /시카 워터 선\s*앰플/u.test(name)) category = "sunscreen";
   if (storeKey === "logicallyskin" && /하이드로 멀티쉴드 선에센스|프로페셔널 선블록/u.test(name)) category = "sunscreen";
   if (storeKey === "dweather") {
     if (/레스큐리프 블루 레인 드롭$/u.test(name)) category = "serum";
