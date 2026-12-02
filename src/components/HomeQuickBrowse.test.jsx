@@ -3,6 +3,7 @@ import App from "../App";
 import { buildDynamicRoutine } from "../utils/routineRecommendation";
 import { quickSkinTypes, homeMedicineGroups } from "../data/homeQuickGuides";
 import { JOURNEY_HISTORY_KEY } from "../data/storageKeys";
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 
 const click = name => fireEvent.click(screen.getByRole("button", { name }));
 beforeEach(() => { localStorage.clear(); window.history.replaceState({}, "", "/"); });
@@ -66,9 +67,15 @@ test("the home lookup finds new and existing products without saving a routine",
   render(<App />); click(/지금 쓰는 화장품 찾기/);
   const lookup = within(screen.getByRole("region", { name: "지금 쓰는 화장품 찾기" }));
   const search = lookup.getByRole("searchbox", { name: "브랜드나 제품명" });
-  fireEvent.change(search, { target: { value: "COSRX good morning" } });
+  const formula = publishedFormulas["lookup:cosrx:201"];
+  const clock = jest.spyOn(Date, "now").mockReturnValue(Date.parse(formula.checkedAt));
+  try {
+    fireEvent.change(search, { target: { value: "COSRX good morning" } });
+  } finally {
+    clock.mockRestore();
+  }
   expect(lookup.getByText("코스알엑스 약산성 굿모닝 젤 클렌저")).toBeVisible();
-  expect(lookup.getByText("전성분 검수 전")).toBeVisible();
+  expect(lookup.getByText("국내 전성분 확인됨")).toBeVisible();
   expect(lookup.getByRole("link", { name: "공식 제품 정보" })).toHaveAttribute("href", expect.stringMatching(/^https:\/\/www\.cosrx\.co\.kr\//));
 
   fireEvent.change(search, { target: { value: "피지오겔 DMT" } });
