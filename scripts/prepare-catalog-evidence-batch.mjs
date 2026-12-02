@@ -6,32 +6,79 @@ const read = async path => JSON.parse(await readFile(path, 'utf8'));
 const write = (path, value) => writeFile(path, JSON.stringify(value, null, 2) + '\n');
 const normalize = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
+async function readHandoff(queue) {
+  try {
+    return (await read(`${queue}-handoff.json`)).candidates;
+  } catch (error) {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  }
+}
+
+function isPublicHttps(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password;
+  } catch {
+    return false;
+  }
+}
+
 async function prepareBrands() {
-  const domestic = await read('domestic-handoff.json');
+  const [requests, domestic, imports] = await Promise.all(
+    ['requests', 'domestic', 'imports'].map(readHandoff),
+  );
+  const byAge = (a, b) => String(a.checkedAt ?? '').localeCompare(String(b.checkedAt ?? ''));
+  const handoffs = [...requests.sort(byAge), ...[...domestic, ...imports].sort(byAge)];
   const registered = await loadCatalogStores(stores);
   const registeredNames = new Set(Object.values(registered).flatMap(store => [store.brand, store.alias].map(normalize)));
   const selected = [];
   const skipped = [];
-  for (const { candidate, products } of domestic.candidates) {
-    if (!candidate || products?.filter(product => product.url && product.name).length < 2) continue;
-    if (Object.hasOwn(registered, candidate.key) || registeredNames.has(normalize(candidate.brand)) ||
-        selected.some(row => row.key === candidate.key)) continue;
-    // Validate candidate rows individually so an unsupported catalog cannot block the batch.
-    await write('brand-candidate-check.json', [...selected, candidate]);
+  for (const { candidate, products, marketEvidenceUrl, accessEvidenceUrl } of handoffs) {
+    if (!candidate) continue;
+    const { key, brand, alias, catalogUrl, catalogUrls, listOnly } = candidate;
+    const samples = new Set((products ?? []).filter(product => product.name && isPublicHttps(product.url))
+      .map(product => new URL(product.url).href));
+    if (samples.size < 2 || !isPublicHttps(marketEvidenceUrl) || !isPublicHttps(accessEvidenceUrl)) {
+      skipped.push({ key, reason: 'missing_handoff_evidence' });
+      continue;
+    }
+    const names = [brand, alias].map(normalize);
+    if (Object.hasOwn(registered, key) || names.some(name => registeredNames.has(name)) ||
+        selected.some(row => row.key === key)) continue;
+    const row = { key, brand, alias, catalogUrl, catalogUrls, listOnly };
+    await write('brand-candidate-check.json', [...selected, row]);
     try {
       const trial = await loadCatalogStores(stores, 'brand-candidate-check.json');
-      if (!Object.hasOwn(trial, candidate.key)) {
-        skipped.push({ key: candidate.key, reason: 'duplicate_or_shared_store' });
+      if (!Object.hasOwn(trial, key)) {
+        skipped.push({ key, reason: 'duplicate_or_shared_store' });
         continue;
       }
-      selected.push(candidate);
+      selected.push(row);
+      names.filter(Boolean).forEach(name => registeredNames.add(name));
     } catch (error) {
-      skipped.push({ key: candidate.key, reason: error.message });
+      skipped.push({ key, reason: error.message });
     }
     if (selected.length === 30) break;
   }
   await write('brand-candidate-report.json', { selected: selected.map(row => row.key), skipped });
   await write('brand-candidates.json', selected);
+}
+
+async function prepareRegistration() {
+  const candidates = await read('brand-candidates.json');
+  const catalog = candidates.length ? await read('brand-catalog-check.json') : { coverage: {}, products: [] };
+  const verified = new Set();
+  const checked = candidates.map(candidate => {
+    const coverage = catalog.coverage[candidate.key];
+    const count = catalog.products.filter(product => product.brand === candidate.brand).length;
+    if (coverage?.usefulPages > 0 && count >= 2) verified.add(candidate.key);
+    return { key: candidate.key, count, coverage: coverage ?? null };
+  });
+  await write('brand-registration-ready.json', {
+    candidates: candidates.filter(candidate => verified.has(candidate.key)).slice(0, 5),
+    checked,
+  });
 }
 
 async function prepareExperience() {
@@ -62,5 +109,6 @@ async function prepareExperience() {
 
 const mode = process.argv[2];
 if (mode === 'brands') await prepareBrands();
+else if (mode === 'registration') await prepareRegistration();
 else if (mode === 'experience') await prepareExperience();
-else throw new Error('Expected brands or experience');
+else throw new Error('Expected brands, registration or experience');
