@@ -156,3 +156,22 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("serum", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:cosrx:763", "serum", "20g", 30,"아스코빅애씨드(23%)"],
+  ["lookup:cosrx:737", "moisturizer", "20ml", 51,"카프릴릭/카프릭트라이글리세라이드"],
+  ["lookup:cosrx:752", "moisturizer", "80ml", 49,"부틸렌글라이콜"],
+])("the current domestic COSRX disclosure matches SKU and size %s", (id, category, volume, count, marker) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(`${product.name} ${volume}`, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain(marker);
+  expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/product" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5)
+    .some(candidate => candidate.id === id)).toBe(false);
+});
