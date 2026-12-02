@@ -5786,7 +5786,7 @@
       "id": "oy-A000000232081",
       "name": "제로이드 포밍 클렌저",
       "checkedAt": "2026-12-02",
-      "result": "hold",
+      "result": "pass",
       "version": {
         "sku": "네오팜 공식 325 / 올리브영 A000000209910",
         "volume": "240ml",
@@ -5826,7 +5826,7 @@
           "status": "candidate_single_240ml_photo_and_purchase_metadata_ready_formula_version_unverified"
         }
       ],
-      "reason": "발견 후보 oy-A000000232081, sourceKey oliveyoung:A000000232081, oliveyoung:A000000209910. 네오팜 공식 325의 전성분 17개와 240mL 펌프 용기, 올리브영 단품 사진·구매 링크를 대조했다. 공식 사용법은 성인 얼굴 세정 후 헹굼이다. 글리세린·베타인·하이드록시에틸우레아·소듐피씨에이·소듐하이알루로네이트는 표시 성분이지만 농도와 씻어낸 뒤 보습 효과는 미확인이다. 리필·기획 출고 처방, 동일 처방의 수분·TEWL·자극 시험과 허용 후기 표본이 없어 신규 lookup 및 추천 승인은 보류한다.",
+      "reason": "발견 후보 oy-A000000232081과 sourceKey oliveyoung:A000000232081, oliveyoung:A000000209910을 공식 lookup:zeroid:325에 연결했다. 네오팜 공식 325의 240mL 펌프 단품, 표시 전성분 17개, 얼굴에 거품을 펴 바르고 미온수로 헹구는 사용법을 대조했다. 기본 얼굴 세안 슬롯은 통과했다. 수분감·세안 후 당김·민감 피부 적합성·트러블 관리 효능은 근거 부족으로 점수와 고민별 추천에서 제외한다. 리필·기획 처방은 별도 검수한다.",
       "moistureFit": {
         "target": "건조하고 민감한 피부용이라는 제조사 안내는 확인했으나 세안 후 당김·유분별 적정 단계는 미확인.",
         "objectiveHydration": "현행 국내 240mL 완제품의 각질층 수분·TEWL 자료 미확인.",
@@ -5856,6 +5856,17 @@
         "accepted": 0,
         "excluded": 0,
         "limit": "상품과 단품 사진만 확인했다. 사용 허용과 국내 처방·기간이 연결된 후기 표본은 검수하지 않았다."
+      },
+      "lookupId": "lookup:zeroid:325",
+      "recommendationReview": {
+        "basicRoutine": "pass",
+        "concernSpecific": "hold",
+        "reviewExperience": "unavailable",
+        "remainingEvidence": [
+          "same_formula_post_wash_tightness",
+          "same_formula_sensitive_skin_tolerability",
+          "same_version_review_sample"
+        ]
       }
     },
     {

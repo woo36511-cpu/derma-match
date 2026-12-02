@@ -16,11 +16,11 @@ test("official listings can be found and recorded but do not imply formula verif
   for (const level of [2, 5, 8]) expect(Object.values(buildDynamicRoutine(level).products).every(p => p === null || typeof p.id === "number")).toBe(true);
 });
 
-test("Zeroid's manually sourced Korean 240ml single item resolves by its stable search ID", () => {
+test("Zeroid's Korean 240ml single keeps its stable lookup ID after basic review", () => {
   const result = getRoutineLookupProduct("lookup:zeroid:325");
-  expect(result).toMatchObject({ brand: "제로이드", category: "cleanser", volume: "240ml", listingOnly: true, formulaVerified: false });
+  expect(result).toMatchObject({ id: 142, brand: "제로이드", category: "cleanser", volume: "240ml", formulaVerified: true });
   expect(searchRoutineProducts("제로이드 포밍 클렌저 240ml").matches).toEqual([result]);
-  expect(getReviewedRoutineProduct(result)).toBeNull();
+  expect(getReviewedRoutineProduct(result)?.catalog.id).toBe(142);
 });
 
 test.each([
@@ -150,4 +150,43 @@ test("finds the Senka low-pH cleanser separately from the original Perfect Whip"
     expect.arrayContaining([id, "lookup:senka:perfect-whip-fa-120g"])
   );
   expect(getRoutineLookupProduct(id)).toMatchObject({ volume: "100g", formulaVerified: false });
+});
+
+test("Zeroid 240ml enters only the evidence-neutral basic cleanser pool", () => {
+  const lookupId = "lookup:zeroid:325";
+  const result = getRoutineLookupProduct(lookupId);
+  const reviewed = getReviewedRoutineProduct(result);
+  expect(result).toMatchObject({
+    id: 142,
+    brand: "제로이드",
+    category: "cleanser",
+    volume: "240ml",
+    formulaVerified: true,
+  });
+  expect(reviewed?.catalog).toMatchObject({
+    id: 142,
+    legacyLookupIds: [lookupId],
+    concerns: ["cleansing"],
+    sensitivitySafe: false,
+    careProfile: {
+      hydrationSupport: 0,
+      lightweightFit: 0,
+      soothingSupport: 0,
+      congestionSupport: 0,
+      barrierSupport: 0,
+    },
+  });
+  expect(getRecommendationBreakdown(reviewed.catalog, 5, {
+    mainConcern: "inflammatory_acne",
+    careNeeds: { inflammationCareNeed: 8 },
+  }).parts.concernSupport).toBe(0);
+  expect(getRankedProductCandidates("cleanser", 5, {
+    mainConcern: "none",
+    basicOnly: true,
+  }).some(product => product.id === 142)).toBe(true);
+  expect(getRankedProductCandidates("cleanser", 5, {
+    mainConcern: "none",
+    basicOnly: true,
+    isSensitive: true,
+  }).some(product => product.id === 142)).toBe(false);
 });
