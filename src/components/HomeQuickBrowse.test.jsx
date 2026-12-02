@@ -80,11 +80,26 @@ test("the home lookup finds new and existing products without saving a routine",
   expect(JSON.parse(localStorage.getItem(JOURNEY_HISTORY_KEY) || "[]")).toHaveLength(0);
 });
 
+test("the search shows the current products and lets users remove and add them again", () => {
+  render(<App />); click(/지금 쓰는 화장품 찾기/);
+  const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
+  const product = "코스알엑스 약산성 굿모닝 젤 클렌저";
+  fireEvent.change(search, { target: { value: "굿모닝 젤 클렌저" } });
+  click(`${product} 추가`);
+  const list = within(screen.getByRole("region", { name: /사용 중인 화장품/ }));
+  expect(list.getByText(product)).toBeVisible();
+  expect(screen.getByRole("button", { name: `${product} 사용 중` })).toBeDisabled();
+  fireEvent.click(list.getByRole("button", { name: `${product} 제거` }));
+  expect(list.queryByText(product)).not.toBeInTheDocument();
+  expect(search).toHaveValue("굿모닝 젤 클렌저");
+  expect(screen.getByRole("button", { name: `${product} 추가` })).toBeEnabled();
+});
+
 test("review saves actual reactions, accepts an unlisted product, and never suggests a change for a comfortable product", () => {
   render(<App />); click(/지금 쓰는 화장품 찾기/);
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   fireEvent.change(search, { target: { value: "굿모닝 젤 클렌저" } });
-  click("코스알엑스 약산성 굿모닝 젤 클렌저 내 루틴에 담기");
+  click("코스알엑스 약산성 굿모닝 젤 클렌저 추가");
   const review = within(screen.getByRole("region", { name: "내 루틴 점검" }));
   fireEvent.change(review.getByRole("combobox", { name: "코스알엑스 약산성 굿모닝 젤 클렌저 사용 반응" }), { target: { value: "comfortable" } });
   expect(review.getByText("유지")).toBeVisible();
