@@ -712,6 +712,144 @@
   ],
   "records": [
     {
+      "id": "oy-A000000223627",
+      "name": "디오디너리 글리코릭 애시드 7% 엑스폴리에이팅 토너",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "A000000223627 / SSG 1000566486974 / 국내 표준코드 769915234053",
+        "volume": "100ml",
+        "formulaSha256": "5eef78eb296eb3b0f7e410bddae142516aa62a3eebd99e78b76c2bef9f4ec2fb",
+        "label": "캐나다 데시엠뷰티그룹·데시엠아시아퍼시픽 국내 100mL 판매 단품. 국내 고시의 전성분 43개 순서 확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000223627",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_retail_listing_display_standard_code_769915234053"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=769915234053",
+          "checkedAt": "2026-12-02",
+          "status": "gs1_lookup_http_503"
+        },
+        {
+          "url": "https://theordinary.com/en-kr/glycolic-acid-7-exfoliating-toner-100418.html",
+          "checkedAt": "2026-12-02",
+          "status": "manufacturer_kr_region_exact_100ml_option_identity"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000566486974",
+          "checkedAt": "2026-12-02",
+          "status": "kr_responsible_importer_100ml_43_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.kurly.com/goods/5058792",
+          "checkedAt": "2026-12-02",
+          "status": "kr_100ml_option_same_43_ingredient_order_except_ssg_spelling"
+        },
+        {
+          "url": "https://www.musinsa.com/products/5166166",
+          "checkedAt": "2026-12-02",
+          "status": "indexed_domestic_100ml_importer_disclosure_crosscheck"
+        }
+      ],
+      "reason": "candidateId oy-A000000223627, sourceKey oliveyoung:A000000223627. 국내 공식 판매 옵션 100mL와 올리브영 공개 상세의 단품 표준코드를 확인하고, 데시엠아시아퍼시픽 100mL SSG 고시의 43개 순서를 컬리와 대조했다. SSG의 트라이소듐에틸렌다이아민다이석시네이트 표기에 오기가 있어 컬리·무신사 표기를 기준으로 배열 지문을 생성했다. 고시상 기능성 해당 없음. 240mL 원장과 분리했다. GS1 응답 503으로 공개 등록값을 별도로 확인하지 못했으며 바코드는 처방 판정에 사용하지 않았다."
+    },
+    {
+      "id": "oy-A000000225217",
+      "name": "더마팩토리 나이아신아마이드 20% 세럼",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "A000000225217 / 국내 표준코드 8809563066797",
+        "volume": "30ml",
+        "formulaSha256": null,
+        "label": "비앤비코리아·제이엘벤처스 국내 30mL 세럼. 현행 출고 라벨 및 전성분 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225217",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_retail_listing_display_standard_code_8809563066797"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=8809563066797",
+          "checkedAt": "2026-12-02",
+          "status": "gs1_lookup_http_403"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1050014909",
+          "checkedAt": "2026-12-02",
+          "status": "kr_30ml_seller_disclosure_11_includes_water_nonfunctional_claim"
+        },
+        {
+          "url": "https://m.shinsegaetvshopping.com/display/detail/86814247",
+          "checkedAt": "2026-12-02",
+          "status": "kr_30ml_seller_disclosure_11_includes_water_functional_claim"
+        },
+        {
+          "url": "https://www.lfmall.co.kr/app/product/F6OVXX00001",
+          "checkedAt": "2026-12-02",
+          "status": "kr_30ml_seller_disclosure_10_without_water"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
+        }
+      ],
+      "reason": "candidateId oy-A000000225217, sourceKey oliveyoung:A000000225217. 올리브영 공개 상세의 30mL 단품 표준코드를 확인했다. 동일 제조·책임판매업자 표시의 GS SHOP·신세계쇼핑은 정제수를 포함한 11개이나 LF몰 표시에는 정제수가 없다. GS SHOP과 신세계쇼핑의 기능성 여부 표기도 상충한다. 현 출고 본품의 국내 후면 라벨과 책임판매업자의 고시, 식약처 심사·보고 번호가 필요하다. GS1 결과만으로도 처방 동일성은 판정하지 않는다."
+    },
+    {
+      "id": "oy-A000001005240",
+      "name": "일리윤 멀티베리어 페이셜 리페어 크림",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "A000001005240 / 국내 표준코드 8800283704211",
+        "volume": "80ml",
+        "formulaSha256": null,
+        "label": "아모레퍼시픽 공식 출시 및 올리브영 국내 80mL 크림 단품 확인. 공식 판매처 전체 고시 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005240",
+          "checkedAt": "2026-12-02",
+          "status": "domestic_retail_listing_display_standard_code_8800283704211"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=8800283704211",
+          "checkedAt": "2026-12-02",
+          "status": "gs1_lookup_http_403"
+        },
+        {
+          "url": "https://prd-ko-int.apgroup.com/int/ko/news/2026-11-16-3.html",
+          "checkedAt": "2026-12-02",
+          "status": "manufacturer_domestic_launch_oliveyoung_channel"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&fasterDeliveryYn=false&fromBottomLayer=true&goodsCode=4911001570&isNew=true",
+          "checkedAt": "2026-12-02",
+          "status": "third_party_retailer_80ml_disclosure_direct_version_unverified"
+        },
+        {
+          "url": "https://www.glowpick.com/products/193545/details?tab=ingredients",
+          "checkedAt": "2026-12-02",
+          "status": "aggregator_crosscheck_only"
+        }
+      ],
+      "reason": "candidateId oy-A000001005240, sourceKey oliveyoung:A000001005240. 공식 출시 자료와 공식 유통처 올리브영이 표시한 80mL 단품·표준코드를 대조했다. 독립 판매자 고시에 전체 성분이 표시되나 해당 판매자와 제조사 또는 공식 판매 페이지의 동일 고시·라벨을 연결하지 못했다. 글로우픽은 대조 자료에 한정했다. 아모레퍼시픽 또는 공식 판매처의 국내 80mL 전체 성분 고시나 후면 라벨이 필요하다."
+    },
+    {
       "id": "lookup:abib:133",
       "name": "아비브 어성초 카밍 토너 스킨 부스터",
       "checkedAt": "2026-12-02",
@@ -11446,13 +11584,13 @@
     {
       "id": "lookup:iope:22",
       "name": "아이오페 맨 컴파운드 선 스크린",
-      "checkedAt": "2026-12-02T05:51:43.197Z",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "111132105",
         "volume": "50ml",
         "formulaSha256": null,
-        "label": "공식 22/자체코드 111132105, 아모레몰 52299의 국내 얼굴용 50mL 단품 및 SPF50+ PA++++ 표시. 현재 전체 표시 처방 미확인.",
+        "label": "국내 공식 SKU 22/111132105 구 50mL와 아모레몰 52299 현행 새 포장을 분리. 공식 표시 SPF50+ PA++++. 현행 출고 처방 연결 미확인.",
         "changed": null
       },
       "sources": [
@@ -11480,9 +11618,39 @@
           "url": "https://github.com/woo36511-cpu/derma-match/blob/81b25d4430626fc25fc91df51da2c63707792809/data/catalog-evidence-handoff.json",
           "checkedAt": "2026-12-02T05:42:11.223Z",
           "status": "reused_same_sku_and_volume_review_unavailable"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T19:43:58+09:00",
+          "status": "reuse_domestic_old_sku_front_and_current_name_packaging_change"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000062920.do?i_sMobileCheck=N",
+          "checkedAt": "2026-12-02",
+          "status": "new_title_50ml_full_disclosure_and_functional_field_conflict"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?bnclick=prd-b02_prdb02A_apiPrdBrand&mseq=437159&prdid=1011911771",
+          "checkedAt": "2026-12-02",
+          "status": "indexed_prior_compound_50ml_spf_pa_and_formula_comparison"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001130&onlineProdSn=52299",
+          "checkedAt": "2026-12-02",
+          "status": "current_perfect_solution_50ml_spf_pa_new_sale_title"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_review_lookup_http_503"
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "functional_report_lookup_http_503"
         }
       ],
-      "reason": "공식 용량·국내 단품 판매 경로와 UV 표시를 확인했다. 브랜드 공식 상세의 전성분 본문은 공란이다. 과거 2024년 한국 50mL 시장 사례와 현재 출고 버전 또는 SPF·PA 시험 배치를 연결하지 못해 추천 검수를 보류한다.",
+      "reason": "공식 용량·국내 단품 판매 경로와 UV 표시를 확인했다. 브랜드 공식 상세의 전성분 본문은 공란이다. 과거 2024년 한국 50mL 시장 사례와 현재 출고 버전 또는 SPF·PA 시험 배치를 연결하지 못해 추천 검수를 보류한다. 2026-12-02 재확인에서 아모레몰 52299와 아리따움 62920은 현행 포맨 퍼펙트 솔루션 선크림 50mL를 표시한다. 공식 구 SKU 22와 현재 아모레몰 50mL 모두 SPF50+ PA++++ 표기가 있으나 포장 전면과 판매명이 다르다. 아리따움 전체 고시 39개 배열이 GS SHOP 구 상품 공개 색인과 일치하더라도 현행 출고 포장의 제조 배치·공식 SKU 연결을 확정할 수 없다. 아리따움 기능성 필드의 해당 없음과 공식 SPF·PA 표기도 상충한다. 식약처 심사·보고 조회는 503이고 품목 번호가 확인되지 않았다.",
       "moistureFit": {
         "target": "피부 당김·유분 상태별 적합 단계 미확인.",
         "objectiveHydration": "완제품 수분·TEWL 지표 미확인.",
@@ -11510,7 +11678,7 @@
         "excluded": null,
         "reason": "외부 이용이 허용되고 동일 국내 처방이 확인된 후기를 확보하지 못했다. 점수에 반영하지 않는다."
       },
-      "next": "현행 50mL 전체 고시와 국내 SPF·PA 시험의 같은 처방/배치 대응을 확인한다."
+      "next": "현행 포맨 퍼펙트 솔루션 50mL 후면 라벨·공식 SKU 및 기능성 심사·보고 번호로 구 111132105와 현 출고 처방의 연결을 확인한다."
     },
     {
       "id": "lookup:iope:29",
