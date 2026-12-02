@@ -58,6 +58,9 @@ test.each([
   ["lookup:roundlab:131", "400ml", 19],
   ["lookup:roundlab:202", "200ml", 44],
   ["lookup:roundlab:206", "150ml", 41],
+  ["lookup:roundlab:226", "150ml", 32],
+  ["lookup:roundlab:254", "150ml", 24],
+  ["lookup:roundlab:279", "200ml", 54],
 ])("the Round Lab disclosure stays tied to searchable domestic cleanser %s", (id, volume, ingredientCount) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
@@ -69,4 +72,20 @@ test.each([
   expect(formula.ingredients).toHaveLength(ingredientCount);
   expect(readOfficialFormula(null, { ...product, volume: "50ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["lookup:roundlab:200", "150ml", 32],
+  ["lookup:roundlab:220", "250ml", 33],
+  ["lookup:roundlab:245", "50ml", 35],
+])("the Round Lab moisturizer %s keeps its search identity and size-specific disclosure", (id, volume, count) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "moisturizer", volume });
+  expect(searchRoutineProducts(`${product.name} ${volume}`, 12, false, ["moisturizer"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("cream", 5).map(candidate => candidate.id)).not.toContain(id);
 });
