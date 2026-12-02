@@ -4,11 +4,9 @@ import { DetailDisclosure } from "../components/DetailDisclosure";
 import { SectionTitle } from "../components/SectionTitle";
 import { skinSurveyQuestions } from "../data/skinSurvey";
 import { PrimaryButton } from "../components/PrimaryButton";
-import { useState } from "react";
-import { AesturaExperienceQuestions } from "../components/AesturaExperienceQuestions";
-import { saveAesturaExperience, withdrawAesturaExperience } from "../services/aesturaExperience";
-
-const emptyExperience = { used: "", purchaseSource: "unsure", lightweight: "", moisturizingFeel: "", tightness: "", consented: false };
+import { useRef, useState } from "react";
+import { ProductExperienceQuestions, blankProductExperience } from "../components/ProductExperienceQuestions";
+import { saveProductExperiences, withdrawProductExperiences } from "../services/productExperience";
 
 export function RecheckScreen({
   questions = skinSurveyQuestions,
@@ -18,29 +16,53 @@ export function RecheckScreen({
   feedbackSurveyComplete,
   experienceUserId,
   experienceSkinProfile,
+  experienceProducts = [],
 }) {
-  const [draft, setDraft] = useState(emptyExperience);
+  const [drafts, setDrafts] = useState({});
+  const [consented, setConsented] = useState(false);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState("");
   const [failedToSave, setFailedToSave] = useState(false);
+  const pending = useRef(false);
 
-  const changeExperience = (field, value) => {
-    setDraft(previous => ({ ...(field === "used" && value !== "yes" ? emptyExperience : previous), [field]: value }));
+  const clearExperienceStatus = () => {
     setStatus("");
     setFailedToSave(false);
   };
 
+  const selectProduct = (id, used) => {
+    setDrafts(previous => {
+      if (used) return { ...previous, [id]: blankProductExperience };
+      const next = { ...previous };
+      delete next[id];
+      return next;
+    });
+    if (used) setConsented(false);
+    clearExperienceStatus();
+  };
+
+  const changeExperience = (id, field, value) => {
+    setDrafts(previous => ({ ...previous, [id]: { ...previous[id], [field]: value } }));
+    clearExperienceStatus();
+  };
+
   const saveWithExperience = async () => {
-    if (!feedbackSurveyComplete || busy) return;
-    if (experienceUserId && draft.used === "yes" && draft.consented && (draft.lightweight || draft.moisturizingFeel || draft.tightness)) {
+    if (!feedbackSurveyComplete || pending.current) return;
+    const responses = consented && experienceUserId ? experienceProducts.flatMap(product => {
+      const answer = drafts[product.id];
+      return answer && (answer.lightweight || answer.moisturizingFeel || answer.tightness) ? [{ product, answer }] : [];
+    }) : [];
+    if (responses.length) {
+      pending.current = true;
       setBusy(true);
       try {
-        if (!await saveAesturaExperience(experienceUserId, draft, experienceSkinProfile)) throw new Error("Could not save product experience");
+        if (!await saveProductExperiences(experienceUserId, responses, experienceSkinProfile)) throw new Error("Could not save product experiences");
       } catch {
         setStatus("사용감 답변을 저장하지 못했어요. 다시 시도하거나 사용감 없이 재검사를 저장할 수 있어요.");
         setFailedToSave(true);
         return;
       } finally {
+        pending.current = false;
         setBusy(false);
       }
     }
@@ -48,16 +70,19 @@ export function RecheckScreen({
   };
 
   const withdrawExperience = async () => {
-    if (!experienceUserId || busy) return;
+    if (!experienceUserId || pending.current) return;
+    pending.current = true;
     setBusy(true);
     try {
-      if (!await withdrawAesturaExperience(experienceUserId)) throw new Error("Could not withdraw product experience");
-      setDraft(emptyExperience);
+      if (!await withdrawProductExperiences(experienceUserId)) throw new Error("Could not withdraw product experiences");
+      setDrafts({});
+      setConsented(false);
       setFailedToSave(false);
       setStatus("이전에 보낸 사용감 답변을 철회했어요.");
     } catch {
       setStatus("철회 요청을 처리하지 못했어요. 다시 시도해 주세요.");
     } finally {
+      pending.current = false;
       setBusy(false);
     }
   };
@@ -126,9 +151,13 @@ export function RecheckScreen({
             </div>
           );
         })}
-        {experienceUserId && <AesturaExperienceQuestions
-          draft={draft}
-          onChange={changeExperience}
+        {experienceUserId && <ProductExperienceQuestions
+          products={experienceProducts}
+          drafts={drafts}
+          consented={consented}
+          onConsent={value => { setConsented(value); clearExperienceStatus(); }}
+          onSelect={selectProduct}
+          onAnswer={changeExperience}
           onWithdraw={withdrawExperience}
           busy={busy}
           status={status}
