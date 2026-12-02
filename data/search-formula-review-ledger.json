@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:50:37.693Z",
+  "updatedAt": "2026-12-02T15:53:36.414Z",
   "catalogCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
   "previousVerifiedFormulaRecords": 148,
   "lastCheckedLookupId": "lookup:arencia:48",
@@ -75,9 +75,10 @@
       "status": "verified_official_disclosure",
       "version": "국내 공식몰 고시의 동일 SKU 120g 얼굴용 단품 표시",
       "sourcePageSha256": "a5a325fcd92f8af7cce3d58d350fbb221dadfd9c70f26396a0c76dfe5bacd784",
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/399",
-      "priorReview": "기존 검수 원장의 한국 단품 SKU 78 및 전성분 수와 대조. 올리브영 기획 버전은 별개."
+      "priorReview": "기존 검수 원장의 한국 단품 SKU 78 및 전성분 수와 대조. 올리브영 기획 버전은 별개.",
+      "mergeCommit": "baa3bc584e01918aa66993831bc9ae851343d44c"
     },
     {
       "id": "lookup:arencia:42",
@@ -125,8 +126,9 @@
       "status": "verified_official_disclosure",
       "version": "국내 공식몰 고시의 동일 SKU 120g 얼굴용 단품 표시",
       "sourcePageSha256": "326f09914ea43692c78b3445c93c6708415a2b7e87c1800f209fe712be5550cf",
-      "publication": "pr_open",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/399"
+      "publication": "merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/399",
+      "mergeCommit": "baa3bc584e01918aa66993831bc9ae851343d44c"
     },
     {
       "id": "lookup:arencia:48",
@@ -166,8 +168,27 @@
       "status": "verified_official_disclosure",
       "version": "국내 공식몰 고시의 동일 SKU 120g 얼굴용 단품 표시",
       "sourcePageSha256": "eaa2d2b6edd447d3b878c5168857e4edb8a29ee0a55ffded3ed6e657a33e253b",
-      "publication": "pr_open",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/399"
+      "publication": "merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/399",
+      "mergeCommit": "baa3bc584e01918aa66993831bc9ae851343d44c"
+    },
+    {
+      "id": "listed:8aca351193c771355c6a4d89",
+      "name": "비오텀 클렌징밀크 어드밴스드 200ml",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sku": "A000000207641",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207641",
+      "checkedAt": "2026-12-02T15:52:47.891Z",
+      "status": "unverified",
+      "reason": "국내 판매 상세는 확인했으나 공개 상품 고시에서 어드밴스드 200ml의 전체 전성분을 판독하지 못했다. 비오투름 공식 FAQ가 구형과 업그레이드 상품을 구분하므로 다른 버전 처방을 승계하지 않는다.",
+      "nextAction": "같은 국내 판매 버전의 포장 뒷면 전체 또는 책임판매업자 고시 확보",
+      "versionEvidenceUrl": "https://bioturm.co.kr/article/qa/6/5728/"
     }
-  ]
+  ],
+  "counts": {
+    "searchEligible": 7410,
+    "verifiedInMain": 217,
+    "pendingInMain": 7193
+  }
 }
