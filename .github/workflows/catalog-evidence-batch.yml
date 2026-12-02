@@ -1,0 +1,72 @@
+name: Catalog evidence batch
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/catalog-evidence-batch.yml'
+      - 'scripts/prepare-catalog-evidence-batch.mjs'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-evidence-batch
+  cancel-in-progress: false
+
+jobs:
+  brands:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Read domestic candidate handoff
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/dearsince/brand-queue-domestic
+          git show FETCH_HEAD:data/brand-discovery-handoff.json > domestic-handoff.json
+          node scripts/prepare-catalog-evidence-batch.mjs brands
+      - name: Verify official listing candidates
+        timeout-minutes: 48
+        run: |
+          keys=$(jq -r 'map(.key) | join(",")' brand-candidates.json)
+          if [[ -z "$keys" ]]; then exit 0; fi
+          ROUTINE_BRAND_DIRECTORY="$PWD/brand-candidates.json" ROUTINE_CATALOG_OUTPUT=domestic-catalog-check.json \
+            node scripts/sync-official-routine-catalog.mjs "$RUNNER_TEMP/domestic-pages" --fetch --scheduled --brands="$keys"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: domestic-catalog-check
+          path: |
+            brand-candidate-report.json
+            domestic-catalog-check.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  experience:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Join product identities with earlier review evidence
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/dearsince/evidence-experience
+          git show FETCH_HEAD:data/catalog-evidence-handoff.json > experience-handoff.json
+          node scripts/prepare-catalog-evidence-batch.mjs experience
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experience-batch
+          path: experience-batch.json
+          if-no-files-found: error
+          retention-days: 14
