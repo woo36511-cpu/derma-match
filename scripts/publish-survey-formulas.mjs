@@ -4,18 +4,19 @@ const [reportPath, catalogPath = "src/data/routineLookupExpansion.json",
   outputPath = "src/data/verifiedRoutineFormulas.json"] = process.argv.slice(2);
 if (!reportPath) throw new Error("Provide an official formula review report");
 const read = async path => JSON.parse(await readFile(path, "utf8"));
-const [report, catalog, existing] = await Promise.all([read(reportPath), read(catalogPath),
+const [report, catalog, existing, base] = await Promise.all([read(reportPath), read(catalogPath),
   read(outputPath).catch(error => {
     if (error.code === "ENOENT") return {};
     throw error;
-  })]);
+  }), read(new URL("../src/data/routineLookupProducts.json", import.meta.url))]);
 if (report.scope !== "ingredient_signals_pending_product_fit_review") throw new Error("Unrecognized formula report");
 const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 // The Korean 100 mL product page shows squalane on the bottle, but its ingredient table omits it.
 // Hold this SKU until the brand confirms the full formula. The search listing can stay available.
 excluded.add("lookup:mediheal:1855");
 const formulas = {};
-for (const product of catalog.products) {
+const products = new Map([...catalog.products, ...base.products].map(product => [product.id, product]));
+for (const product of products.values()) {
   const review = report.products?.[product.id];
   if (excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR")) continue;
   const saved = existing[product.id];
