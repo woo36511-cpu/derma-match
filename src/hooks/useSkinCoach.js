@@ -932,6 +932,7 @@ export function useSkinCoach() {
     nextRoutineInfo,
     isComplete,
     feedbackSurveyAnswers,
+    followUpSurveyResult,
     handleFeedbackSurveyAnswer,
     saveFeedbackResult,
     feedbackSurveyComplete,

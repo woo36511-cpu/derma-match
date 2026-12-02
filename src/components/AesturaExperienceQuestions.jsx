@@ -1,6 +1,7 @@
 export const aesturaPilotProductUrl = "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370";
 
 const attributes = [
+  { id: "tightness", label: "미온수로 헹군 직후 피부가 당겼나요?", positive: "당겼어요", negative: "당기지 않았어요" },
   { id: "lightweight", label: "거품을 얼굴에 펴 바를 때 가볍게 느껴졌나요?", positive: "가벼웠어요", negative: "무겁게 느껴졌어요" },
   { id: "moisturizingFeel", label: "미온수로 헹군 직후 피부가 촉촉하게 느껴졌나요?", positive: "촉촉했어요", negative: "건조하게 느껴졌어요" },
 ];
@@ -24,6 +25,7 @@ export function AesturaExperienceQuestions({ draft, onChange, onWithdraw, busy, 
           <select value={draft.purchaseSource} onChange={event => onChange("purchaseSource", event.target.value)} className="mt-2 w-full rounded-xl border p-2 text-sm sm:w-auto">
             <option value="unsure">기억나지 않아요</option>
             <option value="official_link">디얼신스가 안내한 아모레몰 링크에서 구매했어요</option>
+            <option value="coupang">쿠팡에서 같은 150mL 단품을 구매했어요</option>
             <option value="other">다른 경로로 구매했어요</option>
           </select>
         </label>
@@ -40,7 +42,7 @@ export function AesturaExperienceQuestions({ draft, onChange, onWithdraw, busy, 
         ))}
         <label className="flex items-start gap-2 text-sm">
           <input type="checkbox" className="mt-1" checked={draft.consented} onChange={event => onChange("consented", event.target.checked)} />
-          <span>구매 경로와 사용감 답변을 계정당 한 건으로 저장하고, 디얼신스가 제품 검수용 통계에 사용하는 데 동의해요. 선택 사항이며, 이 화면에서 철회할 수 있어요.</span>
+          <span>구매 경로와 사용감, 이번 재검사의 건조함·유분 점수를 제품 검수용 통계에 사용하는 데 동의해요. 계정당 한 건이 저장되며 이 화면에서 철회할 수 있어요.</span>
         </label>
       </div>}
       {status && <p role="status" className="mt-3 text-sm">{status}</p>}

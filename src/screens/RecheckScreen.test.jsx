@@ -6,11 +6,12 @@ jest.mock("../services/aesturaExperience");
 
 const nextLabel = "변화 저장하고 다음 추천 보기";
 const useLabel = /젠틀 포밍클렌저 150mL를 써봤나요/;
+const existingProfile = { skinState: { dryness: 6, oiliness: 5 }, measurementVersion: "adaptive-skin-axes-v3" };
 
 function recheck(experienceUserId = "user-a") {
   const saveFeedbackResult = jest.fn();
   render(<RecheckScreen questions={[]} feedbackSurveyAnswers={{}} feedbackSurveyComplete
-    saveFeedbackResult={saveFeedbackResult} experienceUserId={experienceUserId} />);
+    saveFeedbackResult={saveFeedbackResult} experienceUserId={experienceUserId} experienceSkinProfile={existingProfile} />);
   return saveFeedbackResult;
 }
 
@@ -38,7 +39,7 @@ test("saves voluntary experience with the selected purchase route using the norm
   expect(screen.queryByText(/포장 표시/)).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("checkbox"));
   fireEvent.click(screen.getByRole("button", { name: nextLabel }));
-  expect(saveAesturaExperience).toHaveBeenCalledWith("user-a", expect.objectContaining({ purchaseSource: "official_link", lightweight: "1", moisturizingFeel: "", consented: true }));
+  expect(saveAesturaExperience).toHaveBeenCalledWith("user-a", expect.objectContaining({ purchaseSource: "official_link", lightweight: "1", moisturizingFeel: "", consented: true }), existingProfile);
   await waitFor(() => expect(save).toHaveBeenCalledTimes(1));
 });
 
@@ -68,4 +69,16 @@ test("the account can withdraw its prior experience response", async () => {
   fireEvent.click(screen.getByRole("button", { name: "이전에 보낸 사용감 답변 철회하기" }));
   expect(withdrawAesturaExperience).toHaveBeenCalledWith("user-a");
   expect(await screen.findByText("이전에 보낸 사용감 답변을 철회했어요.")).toBeInTheDocument();
+});
+
+test("Coupang is separate and a tightness response can be submitted by itself", async () => {
+  saveAesturaExperience.mockResolvedValue(true);
+  const save = recheck();
+  fireEvent.change(screen.getByLabelText(useLabel), { target: { value: "yes" } });
+  fireEvent.change(screen.getByLabelText("어디에서 구매했나요?"), { target: { value: "coupang" } });
+  fireEvent.change(screen.getByLabelText(/헹군 직후 피부가 당겼나요/), { target: { value: "1" } });
+  fireEvent.click(screen.getByRole("checkbox"));
+  fireEvent.click(screen.getByRole("button", { name: nextLabel }));
+  expect(saveAesturaExperience).toHaveBeenCalledWith("user-a", expect.objectContaining({ purchaseSource: "coupang", tightness: "1" }), existingProfile);
+  await waitFor(() => expect(save).toHaveBeenCalledTimes(1));
 });

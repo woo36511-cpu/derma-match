@@ -8,7 +8,7 @@ import { useState } from "react";
 import { AesturaExperienceQuestions } from "../components/AesturaExperienceQuestions";
 import { saveAesturaExperience, withdrawAesturaExperience } from "../services/aesturaExperience";
 
-const emptyExperience = { used: "", purchaseSource: "unsure", lightweight: "", moisturizingFeel: "", consented: false };
+const emptyExperience = { used: "", purchaseSource: "unsure", lightweight: "", moisturizingFeel: "", tightness: "", consented: false };
 
 export function RecheckScreen({
   questions = skinSurveyQuestions,
@@ -17,6 +17,7 @@ export function RecheckScreen({
   saveFeedbackResult,
   feedbackSurveyComplete,
   experienceUserId,
+  experienceSkinProfile,
 }) {
   const [draft, setDraft] = useState(emptyExperience);
   const [busy, setBusy] = useState(false);
@@ -31,10 +32,10 @@ export function RecheckScreen({
 
   const saveWithExperience = async () => {
     if (!feedbackSurveyComplete || busy) return;
-    if (experienceUserId && draft.used === "yes" && draft.consented && (draft.lightweight || draft.moisturizingFeel)) {
+    if (experienceUserId && draft.used === "yes" && draft.consented && (draft.lightweight || draft.moisturizingFeel || draft.tightness)) {
       setBusy(true);
       try {
-        if (!await saveAesturaExperience(experienceUserId, draft)) throw new Error("Could not save product experience");
+        if (!await saveAesturaExperience(experienceUserId, draft, experienceSkinProfile)) throw new Error("Could not save product experience");
       } catch {
         setStatus("사용감 답변을 저장하지 못했어요. 다시 시도하거나 사용감 없이 재검사를 저장할 수 있어요.");
         setFailedToSave(true);
