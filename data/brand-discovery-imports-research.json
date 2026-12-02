@@ -36,7 +36,7 @@
       "key": "theordinary",
       "brand": "디오디너리",
       "status": "blocked",
-      "checkedAt": "2026-12-01T22:12:38Z",
+      "checkedAt": "2026-12-02T03:19:04.111Z",
       "observations": [
         {
           "candidateId": "oy-A000000223625",
@@ -66,10 +66,16 @@
       "officialUrls": [
         "https://deciem.com/pages/operations",
         "https://linktr.ee/theordinarykorea",
-        "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003210"
+        "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003210",
+        "https://theordinary.com/robots.txt",
+        "https://theordinary.com/sitemap_index.xml",
+        "https://theordinary.com/sitemap-en_KR.xml",
+        "https://theordinary.com/en-kr/glycolic-acid-7-exfoliating-toner-100418.html",
+        "https://theordinary.com/en-kr/niacinamide-10-zinc-1-serum-100436.html",
+        "https://theordinary.com/en-kr/natural-moisturizing-factors-ha-moisturizer-100435.html"
       ],
-      "reason": "디오디너리 한국 안내가 네이버 공식 브랜드스토어와 올리브영 브랜드관을 연결한다. 올리브영에서 국내 토너 240mL·100mL 및 세럼 60mL 발견 행을 각각 확인했다. 네이버 공식 링크는 이 환경에서 접근 제한이다. 올리브영 전용 경로는 현행 수집기 미지원이다. 공식 한국몰의 전체·종류별 후속 페이지와 사이트맵·하위 범위 및 수집 허용은 미확인이다.",
-      "nextAction": "DECIEM이 안내하는 접근 허용 공개 호환 목록을 확인하고 용량별 제품과 처방을 각각 대조한다."
+      "reason": "디오디너리 한국 안내가 네이버 공식 브랜드스토어와 올리브영 브랜드관을 연결한다. 올리브영에서 국내 토너 240mL·100mL 및 세럼 60mL 발견 행을 각각 확인했다. 네이버 공식 링크는 이 환경에서 접근 제한이다. 올리브영 전용 경로는 현행 수집기 미지원이다. 공식 한국몰의 전체·종류별 후속 페이지와 사이트맵·하위 범위 및 수집 허용은 미확인이다. 제조사 한국 리전의 공개 robots와 사이트맵 인덱스 및 한국 하위 사이트맵을 확인했다. 한국 하위 지도에는 공개 URL 301개가 있으며 얼굴 토너·세럼·보습제 상세를 확인했다. 이 수에는 범위 밖 상품과 일반 페이지가 섞여 있다. 100418·100436은 제조사 상품 페이지 식별자이며 올리브영 용량별 국내 판매 단품 또는 처방 ID로 연결하지 않았다. /en-kr/ 공식 목록 및 상세 URL 형식은 현행 후보 수집기 미지원이다. 판매처의 국내 개별 용량·처방과 제조사 한국 리전 목록 전수 매칭, 범위 내 다섯 카테고리의 후속 목록은 미확인이다.",
+      "nextAction": "한국 리전 공식 목록이 지원되거나 공식 승인 피드가 확인되면 한국 하위 사이트맵에서 대상 카테고리와 SKU·용량을 국내 단품별로 대조한다."
     },
     {
       "key": "tiss",
@@ -147,6 +153,60 @@
       ],
       "reason": "카오가 한국 올리브영 출시를 공식 발표했다. 국내 브랜드관에서 얼굴용 UV 아쿠아 리치 워터리 에센스 50g(A000000249451)와 익스트림 프로텍션 50g(A000000249452)을 별개 상품으로 확인했다. 기획·증정 옵션은 단품과 분리했다. 올리브영 브랜드관 경로는 현행 수집기 미지원이며 수집 허용이 확인된 국내 전용 공식몰, 후속 목록 페이지와 사이트맵·하위 범위는 미확인이다.",
       "nextAction": "카오가 연결한 국내 전용 공개 호환 목록 또는 승인된 공식 피드가 확인되면 두 SKU와 다른 공식 카테고리를 대조한다."
+    },
+    {
+      "key": "guinot",
+      "brand": "기노",
+      "status": "blocked",
+      "checkedAt": "2026-12-02T03:19:04.111Z",
+      "observations": [],
+      "officialUrls": [
+        "https://jdcosmet.co.kr/company/ceo.html",
+        "https://jdcosmet.co.kr/guinot/products.html",
+        "https://planktos.co.kr/robots.txt",
+        "https://planktos.co.kr/product/list.html?cate_no=147",
+        "https://planktos.co.kr/product/list.html?cate_no=147&page=2",
+        "https://planktos.co.kr/product/list.html?cate_no=186",
+        "https://planktos.co.kr/product/detail.html?product_no=217",
+        "https://planktos.co.kr/product/detail.html?product_no=1205",
+        "https://www.beautenuvo.co.kr/category/GUINOT/64/",
+        "https://www.beautenuvo.co.kr/member/agreement.html"
+      ],
+      "reason": "정동화장품이 프랑스 기노의 국내 수입·유통을 명시한다. 수입사에 연결된 플랑크토스의 기노 전용 목록 147, 후속 2페이지 링크 및 별도 기노 목록 186을 확인했다. 전용 147에서 국내 토너 SKU 217 200mL와 세럼 SKU 1205 30mL를 확인했다. 플랑크토스 robots는 전용 목록을 차단하지 않지만, 같은 수입 인계의 딸고가 이 호스트를 사용하고 현행 수집기가 후보 간 호스트 중복을 제거한다. 별도 사업자 보떼누보의 기노 목록 64는 공식 수입사 지정과 데이터 사용 허용 근거를 확인하지 못했다. 플랑크토스의 호스트 전체 사이트맵, 비전용 유형별 메뉴 및 첫 페이지 이후 전체 품목의 전수 대조는 보류했다.",
+      "nextAction": "브랜드별 전용 경로를 같은 호스트에서 독립적으로 지원할 수 있게 된 경우, 기노 전용 147과 186의 범위를 대조하고 listOnly 기반으로 단품을 검증한다. 또는 수입사가 확인한 별도 전용몰과 수집 허용 근거가 있는지 확인한다."
+    },
+    {
+      "key": "babor",
+      "brand": "바버",
+      "status": "blocked",
+      "checkedAt": "2026-12-02T03:19:04.111Z",
+      "observations": [],
+      "officialUrls": [
+        "https://m.ineltree.co.kr/main/html.php?htmid=main%2Fbrand.html",
+        "https://www.ineltree.co.kr/goods/goods_list.php?cateCd=010002",
+        "https://www.ineltree.co.kr/goods/goods_list.php?cateCd=010002001002",
+        "https://www.ineltree.co.kr/goods/goods_view.php?goodsNo=1000000642",
+        "https://www.ineltree.co.kr/goods/goods_view.php?goodsNo=1000000691",
+        "https://www.ineltree.co.kr/robots.txt"
+      ],
+      "reason": "이넬화장품 공식몰이 독일 BABOR를 브랜드로 표시한다. 공개 검색에 노출된 공식 국내 목록에서 앰플 SKU 1000000642 2mL×7 및 클렌징 밤 SKU 1000000691 150mL의 원화 판매 표시를 확인했다. 2mL×7은 단일 앰플 품목의 정규 포장이다. 브랜드 전용 010002는 현행 고도몰 경로 형식에 맞지만 robots의 일반 사용자 에이전트 그룹이 전체 수집을 차단한다. 직접 수집 및 이후 목록·사이트맵·다섯 카테고리 전수 대조는 보류했다.",
+      "nextAction": "이넬화장품의 자동 수집 허용 전용 공개 경로나 승인된 피드가 확인되면 카테고리별 단품을 다시 대조한다."
+    },
+    {
+      "key": "martiderm",
+      "brand": "마티덤",
+      "status": "blocked",
+      "checkedAt": "2026-12-02T03:19:04.111Z",
+      "observations": [],
+      "officialUrls": [
+        "https://martidermkorea.com/",
+        "https://martidermkorea.com/robots.txt",
+        "https://martidermkorea.com/sitemap.xml",
+        "https://linktr.ee/martidermkorea",
+        "https://smartstore.naver.com/factory616"
+      ],
+      "reason": "마티덤코리아 공식 웹사이트와 아이오나인 운영 표기를 확인했다. 공개 사이트맵은 홈페이지·메인·네이버 공식 스토어만 연결하고 공개 상품 상세나 유형별 목록은 표시하지 않는다. 네이버 공식 스토어는 현재 접근 제한이 관측됐고 현행 수집기에서 지원하지 않는 경로다. 국내 공식 단품 2개 및 이후 페이지·공식 SKU·용량을 확인하지 못했다.",
+      "nextAction": "공식 수입·운영사가 공개하는 호환 카탈로그에 접근할 수 있을 때 동일 국내 단품 2개 이상과 범위 내 카테고리를 확인한다."
     }
   ]
 }
