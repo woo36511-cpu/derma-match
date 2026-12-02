@@ -333,10 +333,13 @@ async function main(source, output, previousPath) {
       (!(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl) ||
         !reports.get(product.id)?.productFitReview);
   });
-  addToBatch(pending, 48, 6);
-  addToBatch(eligible.filter(needsFirstCheck), batch.length + 48, 12);
-  addToBatch(pending, 96, 12);
-  addToBatch(eligible, 96, 12);
+  const batchLimit = 192;
+  const hostLimit = 12;
+  const priorityQuota = batchLimit / 2;
+  addToBatch(pending, priorityQuota, hostLimit / 2);
+  addToBatch(eligible.filter(needsFirstCheck), batch.length + priorityQuota, hostLimit);
+  addToBatch(pending, batchLimit, hostLimit);
+  addToBatch(eligible, batchLimit, hostLimit);
   const checkedAt = new Date().toISOString();
   const readSource = async (url, encoding = "utf8") => (await exec("curl", [
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
@@ -361,7 +364,7 @@ async function main(source, output, previousPath) {
     });
   }
   const queue = [...byHost.values()].filter(group => group.length);
-  await Promise.all(Array.from({ length: 8 }, async () => {
+  await Promise.all(Array.from({ length: Math.min(queue.length, 12) }, async () => {
     for (let group; (group = queue.shift()); ) {
       for (const item of group) await review(item);
     }

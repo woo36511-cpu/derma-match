@@ -1124,7 +1124,7 @@ async function main() {
     storesByHost.set(host, hostStores);
   }
   const queue = [...storesByHost.values()];
-  const workerCount = Math.min(queue.length, scheduled ? 8 : 4);
+  const workerCount = Math.min(queue.length, scheduled ? 12 : 4);
   const startedAt = Date.now();
   const collectBrand = async ([key, store]) => {
     let robots = "";
