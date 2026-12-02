@@ -2,6 +2,7 @@ import { isDiscontinued, pageIdentity } from "./discontinuedProducts";
 import lookup from "../data/routineLookupProducts.json";
 import officialProductPhotos from "../data/officialProductPhotos.json";
 import expansion from "../data/routineLookupExpansion.json";
+import retailLookup from "../data/retailRoutineLookup.json";
 import isFragranceProduct from "./isFragranceProduct.js";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue.js";
 import { products } from "../data/products";
@@ -82,7 +83,14 @@ for (const product of expansion.products) {
   }
   additional.push({ ...product, formulaVerified: false, listingOnly: true });
 }
-const entries = [...base, ...additional, {
+const existingListings = [...base, ...additional];
+const existingIdentities = new Set(existingListings.map(identity));
+const existingPages = new Set(existingListings.map(product => pageIdentity(product.officialUrl)).filter(Boolean));
+const retailEntries = retailLookup.filter(product => isSkincareListing(product) &&
+  !isDiscontinued({ ...product, link: product.listingUrl }) &&
+  !existingIdentities.has(identity(product)) && !existingPages.has(pageIdentity(product.listingUrl)),
+).map(product => ({ ...product, formulaVerified: false, listingOnly: true }));
+const entries = [...existingListings, ...retailEntries, {
   id: "lookup:iope:37", name: "아이오페 맨 올데이 퍼펙트 올인원", brand: "아이오페",
   brandAlias: "IOPE", category: "moisturizer", volume: "120ml", listingOnly: true,
   officialUrl: "https://iope.com/product/detail.html?product_no=37",
@@ -94,7 +102,7 @@ const searchWords = text => text.normalize("NFKC").toLowerCase().match(/[\p{L}\p
 
 const index = searchableEntries.map(product => {
   const labels = [product.name, ...(product.aliases ?? [])];
-  const names = [...labels, ...(product.volume ? [`${product.name} ${product.volume}`] : [])].map(normalize);
+  const names = [...labels, ...(product.volume ? labels.map(label => `${label} ${product.volume}`) : [])].map(normalize);
   const brands = [product.brand, product.brandAlias, brandAliases[product.brand]].filter(Boolean);
   const searchLabels = [...labels, ...brands, product.volume ?? ""];
   const description = [...names, ...searchLabels.map(normalize)].join(" ");
@@ -150,10 +158,12 @@ export function searchRoutineProducts(query, limit = 12, allInOneOnly = false, c
     if (unmatched.length === 1 && words.some(word => isOneEditAway(unmatched[0], word)))
       return [{ product, nameRank: 1 }];
     return [];
-  }).sort((a, b) => b.nameRank - a.nameRank || Number(b.product.formulaVerified) - Number(a.product.formulaVerified) ||
+  }).sort((a, b) => b.nameRank - a.nameRank || Number(Boolean(a.product.listingUrl && !a.product.officialUrl)) - Number(Boolean(b.product.listingUrl && !b.product.officialUrl)) || Number(b.product.formulaVerified) - Number(a.product.formulaVerified) ||
     a.product.name.localeCompare(b.product.name, "ko"));
-  const exact = ranked.filter(item => item.nameRank > 1);
-  const matches = exact.length ? exact : ranked;
+  const hasExistingExact = ranked.some(item => item.nameRank === 5 && !item.product.listingUrl);
+  const visible = hasExistingExact ? ranked.filter(item => !item.product.listingUrl) : ranked;
+  const exact = visible.filter(item => item.nameRank > 1);
+  const matches = exact.length ? exact : visible;
   return { total: matches.length, matches: matches.slice(0, limit).map(({ product }) => product) };
 }
 
