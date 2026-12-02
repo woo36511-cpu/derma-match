@@ -551,10 +551,10 @@
       "id": "lookup:etude:31573",
       "name": "에뛰드 수분가득 콜라겐 에센스",
       "volume": "80ml",
-      "version": "국내 공식 31573의 80mL 표시 처방 SHA-256 10b2d44c6c273a4f23b0bda655786f3e616b47ed0f30bc82da33755b4ae5e69e",
+      "version": "국내 SKU 31573, 표시 전성분 SHA-256 10b2d44c6c273a4f23b0bda655786f3e616b47ed0f30bc82da33755b4ae5e69e",
       "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/4cc298e6474b388aa1119f1f5784a525ccccc87f/data/catalog-evidence-handoff.json",
-      "reason": "동일 국내 처방의 얼굴 수분·내약성, 당김·유분별 적합도와 허용된 동일 버전 체감 보습·마무리감 자료를 확인한다."
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/0e803ed633154e3e2da4c8552a18dd46ace4adde/data/catalog-evidence-handoff.json",
+      "reason": "동일 국내 에센스 시험의 시료 코드, 기제·농도와 도포 조건, 당김·유분별 수분·자극 결과가 필요하다."
     },
     {
       "id": "oy-A000000250100",
@@ -591,6 +591,42 @@
       "evidencePath": "data/product-discovery-review-ledger.json",
       "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
       "reason": "올리브영 출고의 300mL 단품 후면 라벨과 GTIN을 2687의 국내 공식 고시 68개와 대조한다. 기존 15mL·120mL 및 해면은 별도다."
+    },
+    {
+      "id": "lookup:etude:31585",
+      "name": "에뛰드 수분가득 콜라겐 클렌징 폼",
+      "volume": "150ml",
+      "version": "국내 SKU 31585, 표시 전성분 SHA-256 9d32cc120e6f8d2e643cab9be08dac189aff58feba9f847c69b5dc7d468e475b",
+      "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-150ml/",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/0e803ed633154e3e2da4c8552a18dd46ace4adde/data/catalog-evidence-handoff.json",
+      "reason": "동일 국내 150mL 시험 처방·헹굼 조건에 연결되는 세안 후 수분, 당김, 홍반 또는 내약성 자료가 필요하다."
+    },
+    {
+      "id": "lookup:bioderma:1463",
+      "name": "바이오더마 세비엄 하이드라 클렌저",
+      "volume": "200ml",
+      "version": "국내 SKU 1463, 표시 전성분 SHA-256 10c06d23e6c697c7c71ae45c5f854d9462eae778ab07122c15c1de9351467aea",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1463",
+      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/0e803ed633154e3e2da4c8552a18dd46ace4adde/data/catalog-evidence-handoff.json",
+      "reason": "국내 1463 200mL의 처방 코드·시험 배치 대응과 성인 표본의 직접 비교가 필요하다."
+    },
+    {
+      "id": "oy-A000000152767",
+      "name": "에스트라 테라크네365 클리어 딥 클렌징 폼 200g",
+      "volume": "200g",
+      "version": "판매 항목의 국내 출고 처방·GTIN 미확인",
+      "evidencePath": "data/product-discovery-review-ledger.json",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767",
+      "reason": "올리브영 출고 200g의 GTIN 또는 후면 라벨을 공식 48589 단품의 17개 배열과 대조한다."
+    },
+    {
+      "id": "oy-A000000232913",
+      "name": "[30g추가증정] 이니스프리 화산송이 바하 모공 클렌징폼 130g 더블기획",
+      "volume": "130g",
+      "version": "판매 항목의 국내 출고 처방·GTIN 미확인",
+      "evidencePath": "data/product-discovery-review-ledger.json",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232913",
+      "reason": "국내 130g 출고 본품 후면·GTIN·책임판매업자 고시 및 기능성 심사·보고 품목 연결을 확인한다."
     }
   ],
   "records": [
@@ -768,7 +804,7 @@
       "id": 54,
       "lookupIds": [],
       "name": "에스트라 테라크네365 클리어 딥 클렌징 폼",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "48589",
@@ -780,8 +816,8 @@
       "sources": [
         {
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
-          "checkedAt": "2026-12-01",
-          "status": "국내 단품 200g 판매 중 표시, 공식 전성분 17개가 기존 배열과 순서까지 일치함"
+          "checkedAt": "2026-12-02",
+          "status": "공식 국내 48589, 200g. 표시 전성분 17개 순서를 재확인했다."
         },
         {
           "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=61307",
@@ -790,15 +826,20 @@
         },
         {
           "url": "https://www.aestura.com/m/product/view.do?prdSeq=1077",
-          "checkedAt": "2026-12-01",
-          "status": "제조사가 거품 제형, 세정 용도와 사용법을 안내함."
+          "checkedAt": "2026-12-02",
+          "status": "국내 제조사 얼굴 세안·헹굼 사용법 및 30명 단회 시험 요약을 확인했다."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767",
+          "checkedAt": "2026-12-02",
+          "status": "200g 동명 판매 항목의 공개 응답을 확인. 책임판매업자 전성분 및 출고 GTIN·후면 라벨은 미확인."
         }
       ],
       "moistureFit": {
-        "target": "거품형 세안을 원하는 경우 제형을 참고할 수 있음. 당김이나 유분에 맞는 추천 단계는 미확인.",
+        "target": "얼굴의 피지·노폐물을 씻는 거품 세안제. 당김·유분 조합별 보습 단계와 민감 피부 적합성 미확인.",
         "textureAndFinish": "거품형 세안제. 제조사의 마무리감 설명은 공식 설명으로만 기록.",
         "perceivedHydration": "동일 버전의 체감 수분감 단계 미확인",
-        "objectiveHydration": "정확한 판매 처방에서 세정 후 보습 효과와 지속 시간 미확인"
+        "objectiveHydration": "제조사 단회 세정 지표는 확인했다. 국내 200g 완제품의 세안 후 수분량·TEWL·보습 지속은 미확인."
       },
       "actives": {
         "verified": [
@@ -816,6 +857,11 @@
           "url": "https://doi.org/10.1111/j.1440-0960.1992.tb00100.x",
           "scope": "경증·중등도 여드름 참가자 150명의 이중눈가림 비교. 글루코노락톤 14% 용액, 기제, 벤조일퍼옥사이드 5% 용액을 비교해 염증성·비염증성 병변 수를 평가.",
           "limit": "농도가 공개된 바르는 용액 연구이며 이 국내 판매 처방과 다름. 세안 후 바로 헹구는 제품의 접촉 시간, 보습감, 여드름·피지 개선 효과에 적용하지 않음."
+        },
+        {
+          "url": "https://www.aestura.com/m/product/view.do?prdSeq=1077",
+          "scope": "제조사 요약. 트러블을 고민하는 남녀 30명이 1회 세정한 뒤 모공 노폐물 98.7% 감소, 모공 피지 69.3% 감소 및 각질 35.7% 개선을 표시했다.",
+          "limit": "표본의 연령·비교군·시험 시료와 현행 48589의 처방 일치·측정 기기·헹굼 시간·TEWL·민감 피부 자극·장기 효과 미공개. 단회 세정 지표를 보습이나 장기 여드름·피지 개선으로 적용하지 않았다."
         }
       ],
       "caution": "공식 안내의 이상 반응 시 사용 중단 및 상처 부위 회피를 따름. PHA 포함은 확인했으나 병용 자극 강도와 민감 피부 적합성은 미확인.",
@@ -830,7 +876,7 @@
         "accepted": 0,
         "limit": "공개 상품 식별 페이지만 확인. 정확한 처방 버전 및 중복·광고·제공 여부를 판별할 집계용 허용 표본을 확보하지 못해 개별 후기와 별점은 사용하지 않음."
       },
-      "reason": "국내 판매·용량·전성분은 확인함. 현행 완제품의 체감 수분감과 피부 고민 적합도에는 근거가 부족해 신규 추천을 보류하고 검색 및 ID를 유지한다."
+      "reason": "국내 단품과 표시 처방은 일치한다. 단회 세정 시험은 보습 및 현행 처방의 피부 상태별 체감·내약성을 뒷받침하지 않아 검색 ID 및 추천 보류 상태를 유지한다."
     },
     {
       "id": 55,
@@ -2641,7 +2687,7 @@
     {
       "id": "lookup:bioderma:1463",
       "name": "바이오더마 세비엄 하이드라 클렌저",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "1463",
@@ -2665,13 +2711,18 @@
           "url": "https://naos.dam-broadcast.com/medias/domain11863/media100363/109122-6rul95ah6i-75.pdf",
           "checkedAt": "2026-12-01",
           "status": "manufacturer_single_arm_hydration_report"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0e803ed633154e3e2da4c8552a18dd46ace4adde/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "동일 국내 SKU·용량·표시 처방 SHA-256로 시험·논문 적용 범위를 대조. 인계 자료의 처방 확인과 개별 시험 시료 일치는 별개."
         }
       ],
       "moistureFit": {
         "target": "세안 후 당김을 줄이고 싶은 피부가 비교할 헹굼형 클렌저. 국내 처방의 당김·유분 단계는 미확인.",
         "textureAndFinish": "제조사는 밤형으로 설명한다. 헹군 뒤 잔여감·당김의 일반 피부 자료는 미확인.",
-        "perceivedHydration": "제조사 설문은 약물 치료 중인 별도 집단에 한정된다. 동일 국내 버전 후기 집계가 없어 체감 수분감은 미확인.",
-        "objectiveHydration": "제조사 시험은 여드름 약물 사용군이 평소 크림도 바른 상태의 전후 수분량을 측정했다. 클렌저 단독 효과와 국내 처방의 일반 피부 적용은 미확인."
+        "perceivedHydration": "시험 설문에 당김 완화와 편안함이 보고됐지만 국내 1463의 당김·유분 수준별 체감 수분감과 마무리감 미확인.",
+        "objectiveHydration": "제조사 시험에서는 매우 건조한 여드름 치료군의 코르네오미터 수분량이 28일 뒤 증가했다. 평소 크림을 병행했고 현재 국내 1463의 같은 시험 처방은 미확인이다. TEWL 결과는 미보고다."
       },
       "actives": {
         "verified": [
@@ -2687,11 +2738,11 @@
       "studies": [
         {
           "url": "https://naos.dam-broadcast.com/medias/domain11863/media100363/109122-6rul95ah6i-75.pdf",
-          "scope": "제조사 인체시험 요약. 레티노이드 치료 중인 14–30세 30명이 평소 크림을 유지하며 아침·저녁 28일 사용했다. 코르네오미터 각질층 수분량과 세부미터 지질 지수의 사용 전후 및 당김 설문을 비교했다.",
-          "limit": "대조군, 국내 SKU 1463과 시험 처방·농도의 동일성, 독립 동료심사 연구를 확인하지 못했다. 일반 중성·복합성의 세안 후 보습감으로 확장하지 않았다."
+          "scope": "14~30세 30명, 치료로 매우 건조해진 경증~중등도 여드름. 국소 레티노산 50%, 경구 이소트레티노인 50%. 자체 전후 비교. 별도 대조군 미공개. 포르투갈 리스본, 얼굴 전면 2023년 시행, 28일±2일 아침·저녁 시험 세정제와 평소 크림 병용. 시험의 용량·접촉·헹굼 시간은 미기재. 코르네오미터 각질층 수분, 세부미터 표면 지질, 피부과·안과 검사와 설문. TEWL 결과 미보고. 각질층 수분 평균 31.5→48.2 A.U. (+53.1%, p<0.001). 지질 121.9→97.4 µg/cm² 차이는 유의하지 않았다. 당김이 덜하고 편안하다는 설문 및 28일 지속 보습 체감 응답을 별도 보고.",
+          "limit": "시험 로트·전성분표·농도와 국내 병원판매 SKU 1463의 연결 문서 없음. 평소 크림·여드름 치료의 영향을 분리하기 어려우며 일반 얼굴 보습이나 여드름 개선을 입증하지 않는다."
         }
       ],
-      "caution": "향료 포함을 확인했다. 향료 반응 이력과 눈가 자극을 확인하고 따가움이 지속되면 사용을 중단한다. 약물 사용군 수치로 병용 적합성을 판단하지 않았다.",
+      "caution": "제조사 시험은 피부과·안과 내약성을 평가했다. 연령·복용 치료·통상 크림 병행 및 시험 처방 미확인 때문에 국내 유통판의 민감 피부 안전성이나 자극률로 적용하지 않는다.",
       "reviews": {
         "from": null,
         "through": null,
@@ -2701,7 +2752,9 @@
         ],
         "checked": 0,
         "accepted": 0,
-        "limit": "동일 200ml의 상품 정보는 확인했다. 후기별 배치·제공·중복을 구별할 수 있는 허용 표본을 확보하지 못했다."
+        "limit": "같은 국내 버전의 사용감 인계에서도 집계 허용·개별 처방 대응 미확인. 후기 본문과 사용감 점수는 미수집.",
+        "excluded": 0,
+        "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json"
       },
       "reason": "국내 식별·처방이 일치해 검색과 ID 110을 유지한다. 기존 중성·복합성 추천에 필요한 국내 버전의 세안 후 사용감과 수분 적합도 근거가 부족해 추천을 보류한다."
     },
@@ -3440,7 +3493,7 @@
     {
       "id": "lookup:etude:31585",
       "name": "에뛰드 수분가득 콜라겐 클렌징 폼",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "result": "hold",
       "version": {
         "sku": "31585",
@@ -3453,13 +3506,18 @@
           "url": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-150ml/",
           "checkedAt": "2026-12-01",
           "status": "domestic_exact_22_ingredients_and_use"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0e803ed633154e3e2da4c8552a18dd46ace4adde/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "동일 국내 SKU·용량·표시 처방 SHA-256로 시험·논문 적용 범위를 대조. 인계 자료의 처방 확인과 개별 시험 시료 일치는 별개."
         }
       ],
       "moistureFit": {
         "target": "성인 얼굴의 헹굼형 폼 세안. 당김·유분별 수분감 단계 미확인.",
         "textureAndFinish": "공식 설명은 거품 폼 제형. 세안 후 장시간 마무리감과 피부 상태별 후기 미확인.",
         "perceivedHydration": "브랜드 설명을 확인했다. 동일 처방 비교 평가 미확인.",
-        "objectiveHydration": "동일 처방의 세안 후 각질층 수분 측정 미확인."
+        "objectiveHydration": "현행 국내 150mL를 쓴 뒤 수분량·TEWL, 당김·유분별 체감과 잔여감이 미확인."
       },
       "actives": {
         "verified": [
@@ -3474,11 +3532,16 @@
       "studies": [
         {
           "url": "https://doi.org/10.1111/jocd.14589",
-          "scope": "건강한 참가자 60명, 알칼리·크리미·글리세린 비누 및 합성세정제 각 15명. 전완을 7일간 하루 최소 네 번 씻긴 비맹검 비교로 경피수분손실·홍반·마찰·pH를 측정.",
-          "limit": "시험 제품과 적용 부위·반복 횟수가 다르다. 해당 국내 얼굴 세정의 당김·보습·안전성 수치로 적용하지 않았다."
+          "scope": "건강인 60명, 4군 각 15명 알칼리·크리미·글리세린 비누 및 합성세정제 좌측 전완 7일 하루 최소 4회 가정 세정, 비눈가림. TEWL·홍반·마찰·pH 첫 세정 후 전 군 TEWL 상승, 알칼리 비누군은 pH가 베이스라인보다 높고 평균 홍반은 글리세린·크리미 비누군보다 높았다.",
+          "limit": "피부 부위, 세정 횟수·기제와 국내 에뛰드 제형이 일치하지 않는다. 완제품 pH·보습·내약성 수치로 사용할 수 없다."
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.12758",
+          "scope": "건강 지원자 20명 4개 비누 8% 수용액, 물과 20% SDS 대조 전완 내측 단회 4시간 폐쇄 패치 후 24·72시간 폐쇄 패치, 일상 헹굼과 다른 노출. TEWL·홍반 24시간에 알칼리·크리미 비누 TEWL 증가, 72시간 유의한 증가는 알칼리 비누에서만 남았다.",
+          "limit": "이 폼의 피부 자극이나 세안 후 보습을 직접 나타내지 않는다."
         }
       ],
-      "caution": "향료나 루핀단백질에 반응한 적이 있으면 주의한다. 동일 처방의 민감 피부 적합성 미확인.",
+      "caution": "향료·락틱애씨드 표시는 검토 단서. 다른 비누의 연구를 보고 완제품 pH·자극·민감 피부 적합성을 판정할 수 없다.",
       "reviews": {
         "from": null,
         "through": null,
@@ -3488,7 +3551,9 @@
         ],
         "checked": 0,
         "accepted": 0,
-        "limit": "공식 상세에서 동일 생산 버전을 구별할 수 있는 후기 표본을 확보하지 못했다."
+        "limit": "같은 국내 버전의 사용감 인계에서도 집계 허용·개별 처방 대응 미확인. 후기 본문과 사용감 점수는 미수집.",
+        "excluded": 0,
+        "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json"
       },
       "reason": "현행 단품 처방은 일치한다. 기존 8단계 및 특정 피부 상태 적합도의 직접 근거가 부족해 기존 추천 ID 125를 보류한다."
     },
@@ -8852,13 +8917,18 @@
           "url": "https://doi.org/10.1111/jocd.71121",
           "checkedAt": "2026-12-02",
           "status": "oral_collagen_study_excluded_for_topical"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/0e803ed633154e3e2da4c8552a18dd46ace4adde/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "동일 국내 SKU·용량·표시 처방 SHA-256로 시험·논문 적용 범위를 대조. 인계 자료의 처방 확인과 개별 시험 시료 일치는 별개."
         }
       ],
       "moistureFit": {
         "target": "세안·토너 뒤 당김을 느끼는 성인이 비교할 비세정 보습 에센스 용도. 당김과 유분을 함께 고려한 피부 상태별 적정 단계 미확인.",
         "textureAndFinish": "공식 에센스 사용법과 제형은 확인. 얼굴 도포 후 가벼움·끈적임·잔여감 미확인.",
         "perceivedHydration": "현행 국내 80mL의 허용된 동일 처방 후기 표본 미확인.",
-        "objectiveHydration": "동일 완제품·처방의 얼굴 수분량·TEWL·지속시간 및 비교 시험 결과를 확인하지 못했다."
+        "objectiveHydration": "동일 국내 제형의 얼굴 수분량·TEWL 근거 미확인. 당김·유분별 체감 수분감과 마무리감도 미확인."
       },
       "actives": {
         "verified": [
@@ -8875,17 +8945,27 @@
       },
       "studies": [
         {
-          "url": "https://doi.org/10.1046/j.1467-2494.2001.00060.x",
-          "scope": "건강 성인 17명, 20% 글리세린 크림과 기제 크림의 양측 이중맹검 비교. 10일 후 코르네오미터 수분량 증가, TEWL·SLS 반응 차이는 확인되지 않았다. 공개 초록이 이 에센스의 얼굴 부위·도포량을 검증하지 않는다.",
-          "limit": "이 에센스의 글리세린 농도, 기제, 알코올 조성 및 실사용 조건은 시험과 대응하지 않아 완제품 수치와 민감 피부 적합성에 적용하지 않았다."
-        },
-        {
           "url": "https://doi.org/10.1111/jocd.71121",
           "scope": "경구 배합 콜라겐과 비교 음료의 12주 무작위 이중맹검 비교. 건강 성인 140명 모집, 135명 완료. 얼굴 수분량은 군간 차이가 없었다.",
           "limit": "경구 배합과 피부 도포 제형은 투여 경로가 다르므로 이 제품의 수분·탄력·안전성 근거에서 제외."
+        },
+        {
+          "url": "https://www.etude.co.kr/moistfull-collagen/",
+          "scope": "공식 라인의 즉시 수분·저자극 수치에 크림 한정 표기가 있다. 80mL 에센스에 적용하지 않는다.",
+          "limit": "공식 발표의 해당 제품 범위만 인정."
+        },
+        {
+          "url": "https://doi.org/10.1111/jocd.12893",
+          "scope": "40~50세 건강 여성 60명, 세 군 국소 디·트리펩타이드 제형, 경구 가수분해 콜라겐, 경구 위약. 공개 초록에 국소 기제 단독군 없음. 28일·90일 국소 펩타이드군. 초록에서 도포량·부위·접촉 조건·농도 미확인. 각질층 수분, 점탄성, 진피 에코, 모공 국소군에서 28일 각질층 수분·탄력 증가, 90일 진피 에코 변화.",
+          "limit": "디·트리펩타이드 제형·농도·기제와 이 국내 알코올 함유 에센스가 일치하지 않는다. TEWL과 민감 피부 내약성을 외삽하지 않는다."
+        },
+        {
+          "url": "https://doi.org/10.1046/j.1467-2494.2001.00060.x",
+          "scope": "건강 성인 17명 20% 글리세린 크림 vs 기제, 양측 이중눈가림 10일 코르네오미터 수분 증가, TEWL 및 SLS 반응 차이 미확인.",
+          "limit": "기제·농도·부위 및 알코올 조성이 국내 80mL 에센스와 연결되지 않는다."
         }
       ],
-      "caution": "공식 표시 변성알코올·에탄올과 상처 부위 사용 자제를 기록했다. 알코올 반응 이력이 있는 피부에 대한 내약성과 병용 자극 근거 미확인.",
+      "caution": "변성알코올·에탄올 표시를 검토했으나 완제품의 민감 피부 내약성·자극률은 미확인.",
       "reviews": {
         "platforms": [
           "에뛰드",
@@ -8896,7 +8976,8 @@
         "checked": 0,
         "accepted": 0,
         "excluded": 0,
-        "limit": "같은 표시 처방의 사용감 인계 재사용. 동명 두 품목의 후기 기간·처방 대응과 사용 허용 미확인. 본문 검수와 점수 반영 없음."
+        "limit": "같은 국내 버전의 사용감 인계에서도 집계 허용·개별 처방 대응 미확인. 후기 본문과 사용감 점수는 미수집.",
+        "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/85d6befd2646d40d7e010e6c686d7829fde2871f/data/catalog-evidence-handoff.json"
       },
       "reason": "국내 80mL 공식 전성분은 일치한다. 기존 보습 단계와 가벼움 평가를 뒷받침하는 동일 처방의 얼굴 도포 자료와 피부 상태별 마무리감·내약성 근거가 부족해 추천을 보류한다."
     },

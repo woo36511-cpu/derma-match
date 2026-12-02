@@ -303,6 +303,38 @@
         "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184643",
         "https://www.medipeel.co.kr/product/detail.html?product_no=2687"
       ]
+    },
+    {
+      "candidateId": "oy-A000000152767",
+      "sourceKeys": [
+        "oliveyoung:A000000152767"
+      ],
+      "lookupId": null,
+      "status": "reviewing",
+      "checkedAt": "2026-12-02T00:42:50Z",
+      "reason": "올리브영 200g 판매 항목과 에스트라 공식 1077·아모레몰 48589의 기존 추천 이력 ID 54 단품이 이름·용량에서 일치한다. 올리브영 출고의 법정 표시 전성분·GTIN은 미확인이라 공식 단품의 처방 및 시험 시료를 승계하지 않는다.",
+      "nextAction": "올리브영 출고 200g의 GTIN 또는 후면 라벨을 공식 48589 단품의 17개 배열과 대조한다.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152767",
+        "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=48589",
+        "https://www.aestura.com/m/product/view.do?prdSeq=1077"
+      ]
+    },
+    {
+      "candidateId": "oy-A000000232913",
+      "sourceKeys": [
+        "oliveyoung:A000000232913"
+      ],
+      "lookupId": null,
+      "status": "reviewing",
+      "checkedAt": "2026-12-02T00:42:50Z",
+      "reason": "앞선 #347 원장 검수의 올리브영 130g 두 개 기획 기록을 재사용했다. 공식 150g SKU 34513과 규격이 다르며, 130g 본품의 전성분 및 국내 출고 GTIN 미확인.",
+      "nextAction": "국내 130g 출고 본품 후면·GTIN·책임판매업자 고시 및 기능성 심사·보고 품목 연결을 확인한다.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232913",
+        "https://www.innisfree.com/kr/ko/dp/product/34513",
+        "https://github.com/woo36511-cpu/derma-match/pull/347"
+      ]
     }
   ]
 }
