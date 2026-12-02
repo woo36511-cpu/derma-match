@@ -58,12 +58,39 @@ const expectCollapsed = name => expect(screen.getByText(name, { selector: "summa
 const records = () => JSON.parse(localStorage.getItem(JOURNEY_HISTORY_KEY) || "[]");
 const values = Object.fromEntries(skinSurveyQuestions.map(q => [q.id, q.type === "multi" ? [q.options[0].label] : q.options[0].label]));
 beforeEach(() => { localStorage.clear(); window.history.replaceState({}, "", "/"); });
+test("photo comes first and only current product users see the registration search", () => {
+  render(<App />);
+  click("내 피부에 맞는 루틴 받기");
+  expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
+  click("사진 없이 계속");
+  expect(screen.queryByRole("searchbox")).not.toBeInTheDocument();
+  click("있어요");
+  fireEvent.change(screen.getByRole("searchbox", { name: "브랜드나 제품명" }), {
+    target: { value: "굿모닝 젤 클렌저" },
+  });
+  click("코스알엑스 약산성 굿모닝 젤 클렌저 내 루틴에 담기");
+  click("피부 상태 질문으로");
+  expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
+  click("시작 화면으로");
+  click(/지금 쓰는 화장품 찾기/);
+  expect(screen.getByRole("combobox", { name: "코스알엑스 약산성 굿모닝 젤 클렌저 사용 반응" })).toBeVisible();
+});
+
+test("users without current products continue straight to the skin questions", () => {
+  render(<App />);
+  click("내 피부에 맞는 루틴 받기");
+  click("사진 없이 계속");
+  click("없어요");
+  expect(screen.queryByRole("searchbox")).not.toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
+});
+
 function baseSurvey(overrides = {}, { setup, allowSurveyReview } = {}) {
   if (setup) {
     click(/지금 쓰는 화장품 찾기/);
     setup();
   }
-  click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
+  click("내 피부에 맞는 루틴 받기"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   if (allowSurveyReview) {
     const checkbox = screen.getByRole("checkbox", { name: "설문 자료 수집·이용에 동의해요 (선택)" });
     expect(checkbox).not.toBeChecked();
@@ -426,7 +453,7 @@ test("unknown follow-up observations suppress a new routine and do not crash on 
 });
 
 test("conflicting answers get a clarification instead of a forced type, and guidance starts folded", () => {
-  render(<App />); click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
+  render(<App />); click("내 피부에 맞는 루틴 받기"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expectCollapsed("답변 기준 자세히 보기");
   click("시작 화면으로");
   baseSurvey({ drynessArea: "cheeks", drynessTiming: "persistent", moisturizerUse: "comfortable", drynessContext: "unknown", contextDryArea: "unknown" }); extraCare({ concern: "none" });
@@ -442,7 +469,7 @@ test("historical simple results keep the historical scale until a fresh survey i
   render(<App />); click("최근 결과 다시 보기");
   expect(screen.getByText("예전 설문 기준으로 저장된 결과예요. 당시 답변과 점수를 유지했어요.")).toBeInTheDocument();
   expect(records()[0].skinMeasurement.measurementVersion).toBe("survey-8-axis-v1");
-  click("새 기준으로 다시 확인"); click("사진 없이 설문 시작");
+  click("새 기준으로 다시 확인"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
   expect(records()[0].skinMeasurement).toEqual(record.skinMeasurement);
 });
@@ -485,7 +512,7 @@ test("saved product IDs remain historical when recommendation rules change, and 
   expect(screen.getByText(/저장 당시의 제품 후보/)).toBeInTheDocument();
   expect(screen.getByText("닥터지 약산성 클렌징 젤 폼")).toBeInTheDocument();
   expect(records()[0].routine).toEqual(record.routine);
-  click("새 기준으로 다시 확인"); click("사진 없이 설문 시작");
+  click("새 기준으로 다시 확인"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
 });
 
@@ -718,7 +745,7 @@ test("blackhead cosmetic observations are optional and stay outside the recommen
     });
     click("새 화장품 추천받기");
     expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
-    click("사진 없이 설문 시작");
+    click("사진 없이 계속"); click("제품 등록 건너뛰기");
     expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
   } finally { jest.useRealTimers(); }
 });

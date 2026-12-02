@@ -840,7 +840,7 @@ export function useSkinCoach() {
   const continueFromSkinPhoto = features => {
     setSkinPhotoFeatures(features);
     setSurveyIndex(0);
-    setStep("survey");
+    setStep("currentProductsStart");
   };
   const saveSimpleSkinRecord = record => {
     const existing = simpleRecord?.id === record.id ? simpleRecord.surveyReviewConsent : null;
