@@ -4696,6 +4696,665 @@
         }
       },
       "limitations": "현재 본품의 공식 처방을 개별 출고·후기와 연결할 수 없다. 쑥·유자 선택지와 기획 구성을 분리하고, 사용 허용 및 기간이 확인된 본품 후기만 다시 검수한다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "68370",
+      "name": "에스트라 아토베리어365 젠틀 포밍클렌저",
+      "volume": "150ml",
+      "formulaVersion": "751ab0e06ab4df20de7fc272eda3ac8cc97e522d22b4985d3300cd3ce1d58571",
+      "checkedAt": "2026-12-02T04:34:30Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+          "kind": "trial_identity_only"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370",
+          "kind": "official_domestic_sku"
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1144",
+          "kind": "official_domestic_identity_crosscheck"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.aestura.com/m/membercorp/joinIntro.do",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/goods/75801",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245096",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_provider_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370",
+          "sourceCheckedAt": "2026-12-01",
+          "formulaMatch": "아모레몰 국내 150mL 단품 68370과 에스트라 공식 1144의 28개 표시 전성분 지문을 원장과 인체시험 인계에서 재사용했다. 올리브영 150mL 항목의 제목에는 젠틀 표기가 없으며 출고 포장·GTIN 연결은 미확인.",
+          "candidateId": "oy-A000000245096",
+          "sourceKey": "oliveyoung:A000000245096",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-01",
+              "scope": "국내 상품 번호·용량 및 확인된 표시 지문/보류 대조"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T04:29:05Z",
+              "scope": "국내 SKU·용량·표시 처방 대조값 또는 처방 미확인 상태만"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueueAndOfficialFormulaReview": "공식 수집 큐·전성분 산출물에 같은 국내 lookup 행은 미확인. 제품 감사의 카탈로그 56은 국내 공식 처방·150mL, 추천 자격 보류로 표시.",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 제품 사용감·승인 변경 미확인.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/utils/recommendationScoring.js",
+          "approvalsUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/data/catalogRecommendationApprovals.json",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": 56,
+          "catalogAuditReviewedAt": "2026-12-01",
+          "volume": "150ml",
+          "reviewExperiencePresent": false,
+          "status": "recheck_hold",
+          "criteria": "점수에는 추천 자격, 승인 처방 검수일 일치, 제품 용량 일치, 속성마다 20건 이상인 비중복 표본 및 채택 수 이내가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68370",
+            "policyUrl": "https://www.beautypoint.co.kr/agreement",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_review_version_unconfirmed",
+            "reason": "68370 국내 150mL 단품의 공개 표시 합계. 몰의 이용약관 링크는 뷰티포인트 약관 화면으로 연결되며 이번 외부 후기 집계에 대한 사용 허용을 확인하지 못했다. 출고 제형·배치·기간별 후기 분리 자료도 미확인.",
+            "publicListedCount": 1246
+          },
+          {
+            "platform": "에스트라 공식몰",
+            "url": "https://www.aestura.com/web/product/view.do?prdSeq=1144",
+            "policyUrl": "https://www.aestura.com/m/membercorp/joinIntro.do",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_review_version_unconfirmed",
+            "reason": "공식 제품 식별용. 공개 안내와 인체적용시험은 후기 표본에서 제외했으며 사용감 외부 집계 권한 및 후기별 처방을 확인하지 못했다.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/goods/75801",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "platform_challenge_and_permission_unconfirmed",
+            "reason": "공개 상품 링크 접속에 로봇 검증이 나타났다. 별도 제공 동의에 대한 정책은 확인했으나 이번 집계 권한과 같은 국내 150mL 처방의 후기 기간은 미확인.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245096",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_review_version_unconfirmed",
+            "reason": "같은 용량으로 공개 판매되나 국내 공식 젠틀 68370의 실제 출고품과 연결하는 포장·GTIN이 미확인. 외부 후기 집계에 대한 사전 허용도 확인하지 못했다.",
+            "publicListedCount": null
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사용 허용과 동일 국내 판매 처방이 연결된 본문 표본은 없다. 공개 표시 건수는 제품 페이지의 표시로만 기록했으며 확인·채택·제외에 포함하지 않았다."
+        },
+        "nextAction": "국내 68370과 후기 구매·사용시점의 처방/출고 용량을 연결할 수 있는 사업자 승인 집계 또는 별도 동의 수집 자료 확인."
+      },
+      "limitations": "외부 사용 허용이 확인된 공개 후기 또는 승인 API에서 동일 국내 용량·처방의 표본을 확보하지 못했다. 기간과 세부 제외 수, 가벼움·체감 보습 긍정/부정은 미산출이며 적합도 점수 후보는 아니다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "135",
+      "name": "풀리 레드 토마토 잼 팩 클렌저",
+      "volume": "120ml",
+      "formulaVersion": "a689b2aac0f61a5cbe83cb446659b1d00be6e598d4808697398340c6dec7f44e",
+      "checkedAt": "2026-12-02T04:34:30Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+          "kind": "trial_identity_only"
+        },
+        {
+          "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
+          "kind": "official_domestic_sku"
+        },
+        {
+          "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=129",
+          "kind": "official_domestic_identity_crosscheck"
+        },
+        {
+          "url": "https://full-y.co.kr/member/agreement.html",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212703",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2149040",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
+          "sourceCheckedAt": "2026-12-02",
+          "formulaMatch": "국내 SKU 135의 레드 120mL와 공식 129 레드 구성품의 표시 전성분 45개 배열을 재사용했다. 올리브영 공용 상품번호의 레드·그린·쌀반죽 및 증정/기획 후기는 분리해야 한다.",
+          "candidateId": "oy-A000000212703-v2",
+          "sourceKey": "oliveyoung:A000000212703",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "국내 상품 번호·용량 및 확인된 표시 지문/보류 대조"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T04:29:05Z",
+              "scope": "국내 SKU·용량·표시 처방 대조값 또는 처방 미확인 상태만"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueueAndOfficialFormulaReview": "공식 수집 큐·공식 전성분 산출물과 main 검증 전성분에서 동일 공식 135의 내부 lookup ID 미확인. 버전은 원장의 국내 공식 135 표시 지문만 기록.",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 제품 사용감·승인 변경 미확인.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/utils/recommendationScoring.js",
+          "approvalsUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/data/catalogRecommendationApprovals.json",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "120ml",
+          "reviewExperiencePresent": false,
+          "status": null,
+          "criteria": "점수에는 추천 자격, 승인 처방 검수일 일치, 제품 용량 일치, 속성마다 20건 이상인 비중복 표본 및 채택 수 이내가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "풀리 공식몰",
+            "url": "https://www.full-y.co.kr/product/detail.html?cate_no=49&display_group=1&product_no=135",
+            "policyUrl": "https://full-y.co.kr/member/agreement.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_review_version_unconfirmed",
+            "reason": "약관은 몰이 제3자에게 게시물 이용을 허락할 수 있다고 규정한다. 이번 허용은 확인되지 않았다. 별도 회원전용 120mL 판매 채널의 SKU·처방·기간을 정규 135에 연결하지 않았다.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212703",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "mixed_options_and_permission_unconfirmed",
+            "reason": "공개 목록은 그린·레드·쌀반죽 중 선택하는 상품이다. 레드 120mL 본품에 한정된 출고·후기 버전과 외부 집계 권한 미확인.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2149040",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "platform_challenge_and_permission_unconfirmed",
+            "reason": "유사 명칭의 공개 색인 링크다. 상세 로봇 검증으로 정확한 135 용량·처방 매칭 미확인. 외부 집계 허용도 확인하지 못했다.",
+            "publicListedCount": null
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사용 허용과 동일 국내 판매 처방이 연결된 본문 표본은 없다. 공개 표시 건수는 제품 페이지의 표시로만 기록했으며 확인·채택·제외에 포함하지 않았다."
+        },
+        "nextAction": "공식 135와 판매 옵션별 레드 후기의 SKU·용량·처방을 연결하고 이용 허용이 확인된 표본의 기간 및 증정·중복 정보를 확보."
+      },
+      "limitations": "외부 사용 허용이 확인된 공개 후기 또는 승인 API에서 동일 국내 용량·처방의 표본을 확보하지 못했다. 기간과 세부 제외 수, 가벼움·체감 보습 긍정/부정은 미산출이며 적합도 점수 후보는 아니다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "4419",
+      "name": "라로슈포제 에빠끌라 딥 클렌징 포밍 크림",
+      "volume": "125ml",
+      "formulaVersion": "4d9082a5fba0ac0c14e0d2b03595b973096b6d8c2cfec35af8678f3eca2f304a",
+      "checkedAt": "2026-12-02T04:34:30Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+          "kind": "trial_identity_only"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/4419.do",
+          "kind": "official_domestic_sku"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/product/view/5177.do",
+          "kind": "official_domestic_identity_crosscheck"
+        },
+        {
+          "url": "https://www.larocheposay.co.kr/noDev/agreement.do",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2003623",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1877505",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000250100",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "review_provider_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://www.larocheposay.co.kr/product/view/4419.do",
+          "sourceCheckedAt": "2026-12-02",
+          "formulaMatch": "엘오케이 국내 공식 4419 단품과 공식 5177 기획의 125mL 본품 표시 12개 배열을 인체시험 인계·원장에서 재사용했다. 증정 성분과 접속한 올리브영 출고 본품은 연결하지 않았다.",
+          "candidateId": "oy-A000000250100",
+          "sourceKey": "oliveyoung:A000000250100",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "국내 상품 번호·용량 및 확인된 표시 지문/보류 대조"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T04:29:05Z",
+              "scope": "국내 SKU·용량·표시 처방 대조값 또는 처방 미확인 상태만"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueueAndOfficialFormulaReview": "공식 수집 큐·공식 전성분 산출물이나 main 검증 전성분에서 동일 국내 4419의 내부 lookup ID 미확인. 국내 공식 단품의 표시 지문만 기록.",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 제품 사용감·승인 변경 미확인.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/utils/recommendationScoring.js",
+          "approvalsUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/data/catalogRecommendationApprovals.json",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "125ml",
+          "reviewExperiencePresent": false,
+          "status": null,
+          "criteria": "점수에는 추천 자격, 승인 처방 검수일 일치, 제품 용량 일치, 속성마다 20건 이상인 비중복 표본 및 채택 수 이내가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "라로슈포제 공식몰",
+            "url": "https://www.larocheposay.co.kr/product/view/4419.do",
+            "policyUrl": "https://www.larocheposay.co.kr/noDev/agreement.do",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_review_version_unconfirmed",
+            "reason": "125mL 국내 제품 페이지는 확인했다. 게시물 접근 및 외부 집계를 위한 사용 허용·현행 출고 버전·기간을 확인하지 못했다.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2003623",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "platform_challenge_and_permission_unconfirmed",
+            "reason": "색인에서 같은 125mL 상품 ID가 확인되나 상세는 로봇 검증을 표시했다. 1877505 및 국내 4419와 혼합하지 않았다.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1877505",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "platform_challenge_and_permission_unconfirmed",
+            "reason": "같은 제품명·용량이 별도 플랫폼 ID로 색인된다. 둘의 국내 처방과 교체일을 볼 수 없고 상세 접근에 로봇 검증 표시. 구·신 처방 또는 단종으로 단정하지 않았다.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000250100",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "permission_and_review_version_unconfirmed",
+            "reason": "125mL 본품과 에빠듀오·에빠세럼 증정품의 기획. 본품에 한정된 동일 처방 후기 분리 및 외부 집계 허용을 확인하지 못했다.",
+            "publicListedCount": null
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사용 허용과 동일 국내 판매 처방이 연결된 본문 표본은 없다. 공개 표시 건수는 제품 페이지의 표시로만 기록했으며 확인·채택·제외에 포함하지 않았다."
+        },
+        "nextAction": "화해 별도 ID들이 국내 공식 4419로 연결되는지 공개 라벨·버전·적용 시점과 대조. 승인된 동일 처방 후기를 별도 집계."
+      },
+      "limitations": "외부 사용 허용이 확인된 공개 후기 또는 승인 API에서 동일 국내 용량·처방의 표본을 확보하지 못했다. 기간과 세부 제외 수, 가벼움·체감 보습 긍정/부정은 미산출이며 적합도 점수 후보는 아니다."
+    },
+    {
+      "lookupId": "lookup:miguhara:1299",
+      "domesticSku": "1299",
+      "name": "미구하라 울트라 화이트닝 앰플",
+      "volume": "40ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T04:34:30Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "kind": "catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_catalog_and_formula_workflow"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+          "kind": "trial_identity_only"
+        },
+        {
+          "url": "https://miguhara.com/product/detail.html?cate_no=1&display_group=14&product_no=1299",
+          "kind": "official_domestic_sku"
+        },
+        {
+          "url": "https://www.miguhara.com/product/detail.html?product_no=670",
+          "kind": "official_separate_formula_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f1f2697dec82e816fab73a739a97fabce29d9b14/data/catalog-evidence-handoff.json",
+          "kind": "market_status_identity_only"
+        },
+        {
+          "url": "https://www.miguhara.com/member/agreement.html",
+          "kind": "review_provider_policy"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2005124",
+          "kind": "public_review_source_metadata"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "review_provider_policy"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "sourceUrl": "https://miguhara.com/product/detail.html?cate_no=1&display_group=14&product_no=1299",
+          "sourceCheckedAt": "2026-12-02",
+          "formulaMatch": "판매 상태 및 인체시험 인계에서 국내 공식 1299·40mL와 운영 lookup 식별을 재사용했다. 35mL 오리진 670은 공식 설명상 별도 제품. 재출시 40mL의 현행 전체 표시 전성분과 배치가 확인되지 않았다.",
+          "candidateId": null,
+          "sourceKey": "miguhara:1299",
+          "reusedIdentity": [
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+              "checkedAt": "2026-12-02",
+              "scope": "국내 상품 번호·용량 및 확인된 표시 지문/보류 대조"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/4abce33445bacbc42ea80fb80a14d226edec269e/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-02T04:29:05Z",
+              "scope": "국내 SKU·용량·표시 처방 대조값 또는 처방 미확인 상태만"
+            },
+            {
+              "url": "https://github.com/woo36511-cpu/derma-match/blob/f1f2697dec82e816fab73a739a97fabce29d9b14/data/catalog-evidence-handoff.json",
+              "checkedAt": "2026-12-01T23:23:34Z",
+              "scope": "국내 SKU 1299 판매 상세와 35mL 별도 제품 확인"
+            }
+          ]
+        },
+        "comparison": {
+          "ledgerUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/data/catalog-recheck-ledger.json",
+          "workflowRunUrl": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "catalogReviewQueueAndOfficialFormulaReview": "공식 수집 큐에는 동일 lookup 40mL가 있으며 전성분 산출물은 full_formula_or_identity_unconfirmed(2026-12-01T17:08:24.681Z).",
+          "openProductsPR": "열린 제품 검수 PR에서 동일 제품 사용감·승인 변경 미확인.",
+          "productionBundle": "https://dearsince.vercel.app/static/js/main.d314b7dc.js"
+        },
+        "recommendation": {
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/utils/recommendationScoring.js",
+          "approvalsUrl": "https://github.com/woo36511-cpu/derma-match/blob/5befcf2e31c7f7d60513b3cdb35dd5843643a1ec/src/data/catalogRecommendationApprovals.json",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false,
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "40ml",
+          "reviewExperiencePresent": false,
+          "status": null,
+          "criteria": "점수에는 추천 자격, 승인 처방 검수일 일치, 제품 용량 일치, 속성마다 20건 이상인 비중복 표본 및 채택 수 이내가 필요하다."
+        },
+        "reviewSources": [
+          {
+            "platform": "미구하라 공식몰",
+            "url": "https://miguhara.com/product/detail.html?cate_no=1&display_group=14&product_no=1299",
+            "policyUrl": "https://www.miguhara.com/member/agreement.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "policy_platform_challenge_and_review_version_unconfirmed",
+            "reason": "공식 40mL 상세 식별. 약관 원문 경로는 로봇 검증으로 접근 제한. 과거 사용후기와 현행 1299를 잇는 처방·기간 및 외부 집계 사용 허용 미확인.",
+            "publicListedCount": null
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2005124",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+            "checkedAt": "2026-12-02T04:34:30Z",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "access": "platform_challenge_and_permission_unconfirmed",
+            "reason": "공개 색인의 40mL는 확인했다. 상세는 로봇 검증을 표시했고 현재 1299의 표시 처방, 후기 작성시점과 외부 허용은 미확인. 35mL 오리진·다른 용량 제외.",
+            "publicListedCount": null
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "사용 허용과 동일 국내 판매 처방이 연결된 본문 표본은 없다. 공개 표시 건수는 제품 페이지의 표시로만 기록했으며 확인·채택·제외에 포함하지 않았다."
+        },
+        "nextAction": "현행 1299 40mL 전성분 및 재출시 분기일을 먼저 확인하고 사용 허용된 동일 처방 후기 출처에 연결."
+      },
+      "limitations": "외부 사용 허용이 확인된 공개 후기 또는 승인 API에서 동일 국내 용량·처방의 표본을 확보하지 못했다. 기간과 세부 제외 수, 가벼움·체감 보습 긍정/부정은 미산출이며 적합도 점수 후보는 아니다."
     }
   ]
 }
