@@ -105,3 +105,20 @@ test.each([
   expect(formula.ingredients).toHaveLength(count);
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
 });
+test.each([
+  ["lookup:roundlab:230", "serum", "50ml", 32, true, "판테놀(2,550ppm)"],
+  ["lookup:roundlab:265", "toner", "250ml", 43, true, "판테놀(510 ppm)"],
+  ["lookup:cosrx:162", "cleanser", "150ml", 24, false, "살리실릭애씨드"],
+  ["lookup:cosrx:201", "cleanser", "150ml", 25, false, "소듐클로라이드"],
+])("the domestic disclosure remains tied to the lookup SKU %s", (id, category, volume, count, hydrationSignal, ingredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(`${product.name} ${volume}`, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula).toMatchObject({ hydrationSignal, ingredients: expect.arrayContaining([ingredient]) });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
+});
