@@ -102,7 +102,7 @@ const searchWords = text => text.normalize("NFKC").toLowerCase().match(/[\p{L}\p
 
 const index = searchableEntries.map(product => {
   const labels = [product.name, ...(product.aliases ?? [])];
-  const names = [...labels, ...(product.volume ? [`${product.name} ${product.volume}`] : [])].map(normalize);
+  const names = [...labels, ...(product.volume ? labels.map(label => `${label} ${product.volume}`) : [])].map(normalize);
   const brands = [product.brand, product.brandAlias, brandAliases[product.brand]].filter(Boolean);
   const searchLabels = [...labels, ...brands, product.volume ?? ""];
   const description = [...names, ...searchLabels.map(normalize)].join(" ");
@@ -160,8 +160,10 @@ export function searchRoutineProducts(query, limit = 12, allInOneOnly = false, c
     return [];
   }).sort((a, b) => b.nameRank - a.nameRank || Number(Boolean(a.product.listingUrl && !a.product.officialUrl)) - Number(Boolean(b.product.listingUrl && !b.product.officialUrl)) || Number(b.product.formulaVerified) - Number(a.product.formulaVerified) ||
     a.product.name.localeCompare(b.product.name, "ko"));
-  const exact = ranked.filter(item => item.nameRank > 1);
-  const matches = exact.length ? exact : ranked;
+  const hasExistingExact = ranked.some(item => item.nameRank === 5 && !item.product.listingUrl);
+  const visible = hasExistingExact ? ranked.filter(item => !item.product.listingUrl) : ranked;
+  const exact = visible.filter(item => item.nameRank > 1);
+  const matches = exact.length ? exact : visible;
   return { total: matches.length, matches: matches.slice(0, limit).map(({ product }) => product) };
 }
 
