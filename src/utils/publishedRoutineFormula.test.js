@@ -58,6 +58,9 @@ test.each([
   ["lookup:roundlab:131", "400ml", 19],
   ["lookup:roundlab:202", "200ml", 44],
   ["lookup:roundlab:206", "150ml", 41],
+  ["lookup:roundlab:226", "150ml", 32],
+  ["lookup:roundlab:254", "150ml", 24],
+  ["lookup:roundlab:279", "200ml", 54],
 ])("the Round Lab disclosure stays tied to searchable domestic cleanser %s", (id, volume, ingredientCount) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
