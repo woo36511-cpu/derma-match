@@ -39,6 +39,7 @@ export default function App() {
   const openSupport = () => supportDialog.current?.showModal();
   const {
     skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
+    surveyReviewConsent, agreeToSurveyReview, savedSurveyReviewConsent, withdrawSurveyReview, surveyConsentError,
     symptomCheck, concernCheck, concernCheckHistory, moisturizerObservation, routineSafety, feedbackSafety, quickSafety, startSymptomRecheck, continueFeedback,
     account,
     resetFlow,
@@ -276,6 +277,8 @@ export default function App() {
             simpleMode={simpleMode}
             skinPhotoFeatures={skinPhotoFeatures}
             surveyIndex={surveyIndex}
+            surveyReviewConsent={Boolean(surveyReviewConsent)}
+            onSurveyReviewConsent={agreeToSurveyReview}
             surveyProgress={surveyProgress}
             questionsCount={activeSurveyQuestions.length}
             currentSurveyQuestion={currentSurveyQuestion}
@@ -409,6 +412,12 @@ export default function App() {
             resetFlow={resetFlow}
           />
         )}
+        {savedSurveyReviewConsent && <div className="mx-auto mt-6 max-w-2xl text-sm text-slate-600">
+          {savedSurveyReviewConsent.withdrawnAt
+            ? <p role="status">설문 자료 활용 동의를 철회했어요.</p>
+            : <button type="button" onClick={withdrawSurveyReview} className="underline underline-offset-2">설문 자료 활용 동의 철회</button>}
+          {surveyConsentError && <p role="alert">{surveyConsentError}</p>}
+        </div>}
       </main>
 
       <Footer onSupport={openSupport} />

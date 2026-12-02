@@ -19,6 +19,8 @@ export function SurveyScreen({
   isLastSurveyQuestion,
   simpleMode = false,
   skinPhotoFeatures,
+  surveyReviewConsent,
+  onSurveyReviewConsent,
   questionsCount = skinSurveyQuestions.length,
 }) {
   const heading = useScreenHeading(currentSurveyQuestion.id);
@@ -37,6 +39,18 @@ export function SurveyScreen({
             />
           </div>
         </div>
+
+        {surveyIndex === 0 && <div className="mb-4 rounded-2xl border border-slate-200 bg-white p-4">
+          <label className="flex items-start gap-2 text-sm font-semibold text-slate-800">
+            <input type="checkbox" checked={surveyReviewConsent} onChange={event => onSurveyReviewConsent(event.target.checked)}
+              aria-describedby="survey-review-consent-details" className="mt-1" />
+            설문 자료 수집·이용에 동의해요 (선택)
+          </label>
+          <p id="survey-review-consent-details" className="mt-2 text-xs leading-relaxed text-slate-600">
+            피부 당김·유분 관련 답변과 점수를 추천 개선과 제품 검수에 활용할 수 있어요. 동의는 1년 또는 철회할 때까지 적용돼요.
+            체크하지 않아도 설문과 추천을 이용할 수 있고, 저장한 결과에서 동의를 철회할 수 있어요.
+          </p>
+        </div>}
 
         <div className="care-panel">
           <p className="care-kicker mb-2">{currentSurveyQuestion.supplemental ? "답변을 돕는 추가 질문" : `질문 ${surveyIndex + 1}`}</p>
