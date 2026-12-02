@@ -1,7 +1,8 @@
 import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRoutineReview";
-import { getRoutineLookupProduct } from "./routineLookup";
+import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
+import { getRankedProductCandidates } from "./routineRecommendation";
 
 test("exact official formulas inform the user's existing routine without assigning a product-fit score", () => {
   const product = getRoutineLookupProduct("lookup:numbuzin:179");
@@ -50,4 +51,22 @@ test.each([
   expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toBe(formula);
   expect(formula.ingredients).toHaveLength(ingredientCount);
   expect(readOfficialFormula(null, { ...product, volume: "50g" }, Date.parse(formula.checkedAt))).toBeNull();
+});
+
+test.each([
+  ["lookup:roundlab:130", "200ml", 35],
+  ["lookup:roundlab:131", "400ml", 19],
+  ["lookup:roundlab:202", "200ml", 44],
+  ["lookup:roundlab:206", "150ml", 41],
+])("the Round Lab disclosure stays tied to searchable domestic cleanser %s", (id, volume, ingredientCount) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "cleanser", volume });
+  const query = `${product.name} ${volume}`;
+  expect(searchRoutineProducts(query, 12, false, ["cleanser"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+  expect(readOfficialFormula(null, { ...product, volume: "50ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
