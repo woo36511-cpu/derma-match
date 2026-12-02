@@ -151,3 +151,42 @@ test("finds the Senka low-pH cleanser separately from the original Perfect Whip"
   );
   expect(getRoutineLookupProduct(id)).toMatchObject({ volume: "100g", formulaVerified: false });
 });
+
+test("Zeroid 240ml enters only the evidence-neutral basic cleanser pool", () => {
+  const lookupId = "lookup:zeroid:325";
+  const result = getRoutineLookupProduct(lookupId);
+  const reviewed = getReviewedRoutineProduct(result);
+  expect(result).toMatchObject({
+    id: 142,
+    brand: "제로이드",
+    category: "cleanser",
+    volume: "240ml",
+    formulaVerified: true,
+  });
+  expect(reviewed?.catalog).toMatchObject({
+    id: 142,
+    legacyLookupIds: [lookupId],
+    concerns: ["cleansing"],
+    sensitivitySafe: false,
+    careProfile: {
+      hydrationSupport: 0,
+      lightweightFit: 0,
+      soothingSupport: 0,
+      congestionSupport: 0,
+      barrierSupport: 0,
+    },
+  });
+  expect(getRecommendationBreakdown(reviewed.catalog, 5, {
+    mainConcern: "inflammatory_acne",
+    careNeeds: { inflammationCareNeed: 8 },
+  }).parts.concernSupport).toBe(0);
+  expect(getRankedProductCandidates("cleanser", 5, {
+    mainConcern: "none",
+    basicOnly: true,
+  }).some(product => product.id === 142)).toBe(true);
+  expect(getRankedProductCandidates("cleanser", 5, {
+    mainConcern: "none",
+    basicOnly: true,
+    isSensitive: true,
+  }).some(product => product.id === 142)).toBe(false);
+});
