@@ -5994,6 +5994,367 @@
         "scoringCandidate": false
       },
       "limitations": "동일 국내 처방·용량과 이용 허용이 연결되는 후기 원문 미열람. 기간·중복·제공·광고·버전 불명 제외 수 미산출. 가벼움과 체감 보습감은 미확인. 4847 본품 고시를 4712의 현행 처방 승인으로 사용하지 않았다."
+    },
+    {
+      "lookupId": "lookup:carenology:365",
+      "domesticSku": "365",
+      "name": "케어놀로지 베타시토스테롤 카밍 크림",
+      "volume": "50ml",
+      "formulaVersion": "ddfec05a93ed0273adab3e43c7c38f00ba0c73938346ff2766b65496b339237e",
+      "checkedAt": "2026-12-02T07:42:53.849Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/data/catalog-recheck-ledger.json",
+          "kind": "reused_pinned_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "latest_completed_official_catalog_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_verified_display_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/src/data/catalogRecommendationApprovals.json",
+          "kind": "existing_recommendation_audit"
+        },
+        {
+          "url": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+          "kind": "official_domestic_50ml_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/210d6bf8625984fe8ad08bd0771c3bc206fefe0d/data/catalog-evidence-handoff.json",
+          "kind": "reused_exact_domestic_sku_and_photo"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "kind": "reused_domestic_identity_only"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2141382",
+          "kind": "public_review_product_metadata_only"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "platform_terms"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/review-management-policy.html",
+          "kind": "platform_review_policy"
+        },
+        {
+          "url": "https://carenology95.com/member/agreement.html",
+          "kind": "brand_store_use_terms_article_22"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+          "sourceCheckedAt": "2026-12-02T02:50:26.866Z",
+          "mediaCheckedAt": "2026-12-02T10:45:19+09:00",
+          "match": "공식 365 50mL 단품의 표시 전성분 40개 순서가 원장, 공식 검수, main 검증 전성분과 일치. 화해 2141382의 이름·표기 용량은 일치하나 후기별 실제 365 출고 처방의 연결 자료는 미확인."
+        },
+        "comparison": {
+          "officialCatalogQueue": "lookup:carenology:365의 50mL 일치",
+          "officialFormulaReview": "formula_analysis_ready_for_review, 동일 표시 해시",
+          "openReviewPR": "동일 제품의 사용감 작업 미확인"
+        },
+        "recommendation": {
+          "id": 135,
+          "catalogAuditReviewedAt": "2026-11-30",
+          "volume": "50ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2141382",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "checkedAt": "2026-12-02T07:42:53.849Z",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "화해에서 국내명과 50mL 표기를 확인했다. 공개 정책은 서비스 내 조회·관리 조건을 설명한다. 외부 추천용 집계 허용이나 승인 API, 후기별 처방·기간 연결은 확인되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "케어놀로지 공식몰",
+            "url": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+            "policyUrl": "https://carenology95.com/member/agreement.html",
+            "checkedAt": "2026-12-02T07:42:53.849Z",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "공식 365의 50mL 상세에 후기 탭을 확인했다. 공식몰 약관 제22조는 몰에 권리가 있는 정보의 무승낙 영리 이용을 제한한다. 공개 약관에서 후기 데이터의 외부 집계 허용 범위나 후기별 국내 처방 연결 자료를 확인하지 못했다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "집계가 허용된 동일 국내 처방·용량 표본 없음. 개별 후기 본문은 검토 집계에 포함하지 않았고, 평가 기간·제외 사유별 수·속성별 빈도는 산출하지 않았다."
+        },
+        "nextAction": "외부 집계가 승인된 경로와 후기별 50mL SKU 또는 해당 표시 처방을 특정할 날짜·옵션 근거를 확보할 때 다시 확인한다."
+      },
+      "limitations": "후기 확인·채택 각 0건. 기준을 통과한 가벼움·체감 보습 자료가 없어 승인 ID 135의 사용감 검수 일시와 연결할 수 없다."
+    },
+    {
+      "lookupId": "lookup:primera:104",
+      "domesticSku": "104",
+      "name": "프리메라 쓰리씨 히알루론산 하이드레이션 써지 세럼",
+      "volume": "30g",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T07:42:53.849Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/data/catalog-recheck-ledger.json",
+          "kind": "reused_pinned_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "latest_completed_official_catalog_and_formula_review"
+        },
+        {
+          "url": "https://prmrbeauty.com/product/detail.html?product_no=104",
+          "kind": "official_domestic_product_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/c05039fca7c54e255e52318fa48950be0e4832f4/data/catalog-evidence-handoff.json",
+          "kind": "reused_market_identity_handoff"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "kind": "reused_trial_identity_only"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110640001235&onlineProdSn=70429",
+          "kind": "official_30g_review_listing_metadata"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110640001236&onlineProdSn=70430",
+          "kind": "different_two_pack_listing"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=71542",
+          "kind": "different_50g_listing"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/agreement",
+          "kind": "platform_terms_scope"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://prmrbeauty.com/product/detail.html?product_no=104",
+          "sourceCheckedAt": "2026-12-02T00:22:11Z",
+          "match": "국내 브랜드 104, 자체 제품코드 110641672 및 아모레몰 70429의 30g 본품을 연결했다. 같은 아모레몰 페이지에서 10g 증정이 별도로 표시된다. 70430의 30g×2와 71542의 50g을 분리했다. 개별 후기를 현행 30g 생산 처방에 연결할 근거는 미확인."
+        },
+        "comparison": {
+          "officialCatalogQueue": "lookup:primera:104의 30g과 일치",
+          "officialFormulaReview": "full_formula_or_identity_unconfirmed",
+          "openReviewPR": "동일 제품의 사용감 작업 미확인"
+        },
+        "recommendation": {
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "30g",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110640001235&onlineProdSn=70429",
+            "policyUrl": "https://www.beautypoint.co.kr/agreement",
+            "checkedAt": "2026-12-02T07:42:53.849Z",
+            "access": "permission_and_formula_period_unconfirmed",
+            "reason": "본품 30g 판매 페이지와 리뷰 섹션을 확인했다. 해당 후기의 제품 옵션·처방 배치와 외부 집계 허용 또는 승인 API를 확인할 수 없었다. 증정 10g·별도 50g·다중 구성 표본을 합치지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "집계가 허용된 동일 국내 처방·용량 표본 없음. 개별 후기 본문은 검토 집계에 포함하지 않았고, 평가 기간·제외 사유별 수·속성별 빈도는 산출하지 않았다."
+        },
+        "nextAction": "현행 30g 출고 처방을 먼저 식별하고 외부 집계 허용과 후기별 본품·증정 구분을 보여 주는 후속 자료를 확인한다."
+      },
+      "limitations": "후기 확인·채택 각 0건. 처방 버전 미확인. 시험 참여자의 자가 응답과 제조사 제형 설명은 후기 집계에 포함하지 않았다."
+    },
+    {
+      "lookupId": "lookup:zeroid:325",
+      "domesticSku": "325",
+      "name": "제로이드 포밍 클렌저",
+      "volume": "240ml",
+      "formulaVersion": "900030cecf35860d935e1232bcc56b82fe41638276b43132e5f09a24724d8522",
+      "checkedAt": "2026-12-02T07:42:53.849Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/data/catalog-recheck-ledger.json",
+          "kind": "reused_pinned_catalog_recheck_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46825075133",
+          "kind": "latest_completed_official_catalog_and_formula_review"
+        },
+        {
+          "url": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+          "kind": "manufacturer_domestic_240ml_formula_and_review_listing"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/210d6bf8625984fe8ad08bd0771c3bc206fefe0d/data/catalog-evidence-handoff.json",
+          "kind": "reused_oliveyoung_domestic_single_identity"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/374",
+          "kind": "merged_domestic_lookup_identity"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209910",
+          "kind": "oliveyoung_240ml_single_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "platform_use_terms_article_29"
+        },
+        {
+          "url": "https://www.zeroid.co.kr/web/member/agreement.asp",
+          "kind": "manufacturer_site_use_terms_article_15"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+          "sourceCheckedAt": "2026-12-01",
+          "mediaCheckedAt": "2026-12-02T00:44:22+09:00",
+          "discoveryCandidateId": "oy-A000000232081",
+          "sourceKeys": [
+            "oliveyoung:A000000232081",
+            "oliveyoung:A000000209910"
+          ],
+          "match": "공식 325의 표시 전성분 17개와 240mL 펌프 단품, 올리브영 A000000209910의 제목·전면을 원장과 대조했다. A000000232081 기획과 리필은 표본 분리. 개별 출고 로트에서 동일한 17개 처방이었는지 미확인."
+        },
+        "comparison": {
+          "officialCatalogQueue": "최신 완료 아티팩트에서 325를 찾지 못함. main 검색 원본의 별도 240mL 항목으로 대조.",
+          "officialFormulaReview": "공식 자동 아티팩트에서 325 미확인. 해시는 원장에 기록된 제조사 표시 전성분의 지문.",
+          "openReviewPR": "동일 제품의 사용감 작업 미확인"
+        },
+        "recommendation": {
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "volume": "240ml",
+          "reviewExperiencePresent": false,
+          "scoringUrl": "https://github.com/woo36511-cpu/derma-match/blob/11a3b44154735a9497b6a525a201696534027dd3/src/utils/recommendationScoring.js",
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "네오팜 제로이드",
+            "url": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+            "policyUrl": "https://www.zeroid.co.kr/web/member/agreement.asp",
+            "checkedAt": "2026-12-02T07:42:53.849Z",
+            "access": "no_external_permission_confirmed",
+            "reason": "브랜드 상세의 리뷰 탭을 확인했다. 이용약관 제15조에 사전 승낙 없는 영리 이용·정보 활용 제한이 있고 별도 집계 허용은 확인하지 못했다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209910",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "checkedAt": "2026-12-02T07:42:53.849Z",
+            "access": "no_external_permission_or_lot_confirmed",
+            "reason": "공개 240mL 단품 페이지 및 이용약관 제29조의 별도 승낙 조건을 확인했다. 집계 승낙과 후기별 실제 처방·옵션·기간 연결은 확보되지 않았다.",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0
+          }
+        ],
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "집계가 허용된 동일 국내 처방·용량 표본 없음. 개별 후기 본문은 검토 집계에 포함하지 않았고, 평가 기간·제외 사유별 수·속성별 빈도는 산출하지 않았다."
+        },
+        "nextAction": "외부 집계가 승인된 리뷰에서 240mL 펌프 본품과 리필·기획을 구분할 수 있을 때 세안 후 당김·잔여감·체감 보습을 확인한다."
+      },
+      "limitations": "후기 확인·채택 각 0건. 제품 설명의 당김 관련 문구, 공식 시험 표시와 판매 페이지 정보는 사용감 점수의 원자료로 쓰지 않았다."
     }
   ]
 }
