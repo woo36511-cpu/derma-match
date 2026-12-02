@@ -1983,8 +1983,8 @@
           "kind": "official_domestic_single_product_detail"
         },
         {
-          "url": "https://godomall-storage.cdn-nhncommerce.com/95803ed2b538f43d548bda9185c01365/goods/1000000069/image/main/1000000069_main_017.png",
-          "kind": "existing_official_single_product_front"
+          "url": "https://godomall-storage.cdn-nhncommerce.com/95803ed2b538f43d548bda9185c01365/goods/1000000069/image/magnify/1000000069_magnify_092.png",
+          "kind": "existing_official_search_card_photo"
         },
         {
           "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165476",
@@ -1992,8 +1992,8 @@
         }
       ],
       "findings": {
-        "imageUrl": "https://godomall-storage.cdn-nhncommerce.com/95803ed2b538f43d548bda9185c01365/goods/1000000069/image/main/1000000069_main_017.png",
-        "imageValidation": "기존 공식 단품 전면 PNG HTTP 200 및 1000×1000 디코딩 확인.",
+        "imageUrl": "https://godomall-storage.cdn-nhncommerce.com/95803ed2b538f43d548bda9185c01365/goods/1000000069/image/magnify/1000000069_magnify_092.png",
+        "imageValidation": "기존 카드 우선 공식 전면 PNG HTTP 200, 500×500 디코딩. 같은 50mL SKU 상세의 구조화 대표 이미지와 실제 카드 렌더 확인.",
         "purchaseUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000069",
         "purchaseType": "official",
         "identityMatch": "달바 공식몰 상품 1000000069 / 자체코드 NAVER_0124의 워터풀 마일드 선크림 50mL 단품이 검색 카탈로그의 공식 URL·제품명·용량·전면과 일치. 올리브영 A000000165476의 본품 전면 MILD·50mL 일치. 올리브영 이미지에 소용량 증정품이 함께 표기돼 구매는 공식 단품 상세 연결.",
@@ -2107,18 +2107,17 @@
     }
   ],
   "catalogDeployment": {
-    "checkedAt": "2026-12-02T14:39:03+09:00",
-    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/366",
-    "mergedCommit": "6550cce01aab66d026e23efe8921b33e340d5e0c",
+    "checkedAt": "2026-12-02T15:39:58+09:00",
+    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/372",
+    "mergedCommit": "cf66b383cd184380f3a85c06b6e28da905fafaf5",
     "affectedLookupIds": [
-      "lookup:fation:398",
-      "lookup:physiogel:1491"
+      "lookup:dalba:1000000069"
     ],
     "status": "pending_batch",
-    "reason": "Git 자동 배포가 비활성화된 일괄 운영 배포 절차 사용 중. 해당 병합 커밋의 운영 배포 레코드가 없고 실제 운영 도메인은 이전 커밋을 제공.",
+    "reason": "Git 자동 배포는 일괄 운영 배포 절차에 따라 비활성화되어 있다. 병합 SHA의 운영 배포 레코드가 없고 운영 도메인은 이전 커밋을 제공한다.",
     "productionUrl": "https://dearsince.vercel.app",
     "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
-    "nextCheck": "다음 main 일괄 운영 배포가 앞선 대기 #351, #354, #358, #361 및 이번 #366을 포함하는지와 두 검색 카드의 구매 버튼 확인."
+    "nextCheck": "일괄 운영 배포에 이전 대기 #351, #354, #358, #361, #366과 이번 #372가 포함되고 검색 카드 구매 버튼이 동작하는지 확인."
   },
   "catalogDeploymentHistory": [
     {
@@ -2182,6 +2181,20 @@
       "productionUrl": "https://dearsince.vercel.app",
       "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
       "nextCheck": "다음 main 일괄 운영 배포에 이전 대기 PR #351, #354, #358과 이번 #361이 포함되었는지 및 운영 카드 구매 링크를 확인."
+    },
+    {
+      "checkedAt": "2026-12-02T14:39:03+09:00",
+      "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/366",
+      "mergedCommit": "6550cce01aab66d026e23efe8921b33e340d5e0c",
+      "affectedLookupIds": [
+        "lookup:fation:398",
+        "lookup:physiogel:1491"
+      ],
+      "status": "pending_batch",
+      "reason": "Git 자동 배포가 비활성화된 일괄 운영 배포 절차 사용 중. 해당 병합 커밋의 운영 배포 레코드가 없고 실제 운영 도메인은 이전 커밋을 제공.",
+      "productionUrl": "https://dearsince.vercel.app",
+      "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
+      "nextCheck": "다음 main 일괄 운영 배포가 앞선 대기 #351, #354, #358, #361 및 이번 #366을 포함하는지와 두 검색 카드의 구매 버튼 확인."
     }
   ]
 }
