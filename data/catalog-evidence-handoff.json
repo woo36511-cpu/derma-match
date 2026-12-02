@@ -2773,6 +2773,206 @@
         "handoff": "공식 클렌징 메뉴와 전체 페이지 2의 78 발견 경로 및 공개 접근 상태를 수집 검토에 인계."
       },
       "limitations": "링크와 운영 ID의 표본 비교. 별도 판매 채널, 한정 SKU 및 전체 브랜드 기초 5종의 얼굴 사용 적격성을 전수 확정하지 않음."
+    },
+    {
+      "lookupId": "lookup:mediheal:1731",
+      "domesticSku": "1731",
+      "name": "메디힐 마데카소사이드 수분 선세럼 흔적 리페어",
+      "volume": "50g",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T01:24:20Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/detail.html?product_no=1731",
+          "kind": "official_domestic_single_product_detail_and_disclosure"
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/big/202603/ac598c6dea5e23803caf54d27a57eeac.jpg",
+          "kind": "official_same_sku_front_spf_pa"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/detail.html?product_no=1758",
+          "kind": "official_domestic_other_volume_and_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f641ae2d418330d279b6c7405695dfbcf9ed58dd/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_formula_15g_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_formula_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "public_production_lookup_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "kind": "human_ingredient_context"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "수분 부족이 느껴질 때 검토할 바르고 두는 선세럼 후보. 공식 고시상 스킨케어 마지막에 사용하는 자외선차단제. 당김·유분별 수분감 단계 미확인.",
+        "keyIngredientsAndUse": "국내 고시에 보습 보조 성분 소듐하이알루로네이트·글리세린, 마데카소사이드, 자외선 필터 에칠헥실트리아존·옥토크릴렌을 확인. 보습·진정 성분의 농도 미확인.",
+        "hydrationEffect": "동일 국내 50g 완제품의 보습 측정 원문과 피부 타입별 결과 미확인. 히알루론산 0.1% 크림 인체 연구는 배합 농도·제형이 다른 성분 근거로만 검토.",
+        "sensoryFinish": "브랜드의 가볍고 촉촉한 마무리 설명 확인. 허용된 동일 50g 처방의 비식별 후기 집계 및 체감 단계 미확인.",
+        "brand": "메디힐",
+        "market": "KR",
+        "sourceKey": "mediheal:1731",
+        "identityMatch": "국내 공식 상세 상품번호 1731와 공식 고시 50g, 제조국 대한민국, 제조업자 코스맥스(주)·책임판매업자 엘앤피코스메틱(주) 확인. 운영 ID lookup:mediheal:1731의 공식 상세와 일치.",
+        "issuer": "엘앤피코스메틱(주)",
+        "sunProtection": "같은 공식 상품 상세가 직접 노출하는 대표 제품 전면에서 SPF50+·PA++++ 확인.",
+        "formulaComparison": "50g과 별도 15g SKU 1758의 현재 공식 고시 성분 64개 및 순서 일치. 기존 15g verified 원장의 첫 항목에 붙은 ‘전성분’은 표 머리말임을 원문에서 재확인.",
+        "officialDisplayedIngredientsSha256": "b88069c05764f26d66fedba40f3916f64b6e36668a0eed9773e6f1e34f346e21",
+        "formulaFingerprintFormat": "공식 표시 성분 머리말 제거 후 순서대로 LF로 연결한 UTF-8 지문. 제조 배치·배합비 식별자와 구분.",
+        "reusedEvidence": {
+          "lookupId": "lookup:mediheal:1758",
+          "domesticSku": "1758",
+          "volume": "15g",
+          "checkedAt": "2026-11-29T16:18:56.599Z",
+          "sourceUrl": "https://www.medihealshop.com/product/detail.html?product_no=1758",
+          "match": "기존 검수 원장의 15g 상품번호·용량과 현재 고시 목록을 연결해 비교 근거로 사용."
+        },
+        "saleStatus": "공식몰 구조화 데이터 InStock과 상세 접근 확인. 국내 단종·리뉴얼 공식 공지 미확인.",
+        "ingredientDisclosureUrl": "https://www.medihealshop.com/product/detail.html?product_no=1731",
+        "ingredientDisclosureKind": "국내 책임판매업자 공식몰 상품정보 제공고시 텍스트",
+        "representativeImageUrl": "https://www.medihealshop.com/web/product/big/202603/ac598c6dea5e23803caf54d27a57eeac.jpg",
+        "purchaseDetailUrl": "https://www.medihealshop.com/product/detail.html?product_no=1731",
+        "handoff": "최신 수집 보고서의 용량 미확인에 공식 50g과 동일 SKU 전면 SPF·PA 근거 인계. 별도 15g ID는 유지하고 50g 추천 자격은 개별 검수."
+      },
+      "limitations": "표시 성분 일치만 확인했다. 두 용량의 배합비·제조 배치 동일성, 체감 수분감 등급, 추천 적합도는 검수 대기."
+    },
+    {
+      "lookupId": "lookup:mediheal:1746",
+      "domesticSku": "1746",
+      "name": "메디힐 PDRN 수분 선세럼 매끈 톤업",
+      "volume": "50g",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T01:24:20Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/detail.html?product_no=1746",
+          "kind": "official_domestic_single_product_detail_and_disclosure"
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/big/202604/37b2c020d890d97732cbf455d20e428e.jpg",
+          "kind": "official_same_sku_front_spf_pa"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/detail.html?product_no=1759",
+          "kind": "official_domestic_other_volume_and_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/f641ae2d418330d279b6c7405695dfbcf9ed58dd/src/data/verifiedRoutineFormulas.json",
+          "kind": "verified_formula_15g_reference"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_formula_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "public_production_lookup_bundle"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "kind": "human_ingredient_context"
+        }
+      ],
+      "findings": {
+        "hydrationFit": "가벼운 수분감과 톤업을 원하는 경우 비교할 비세정형 선세럼 후보. 당김·유분별 수분감 단계와 톤업 적합 피부톤 미확인.",
+        "keyIngredientsAndUse": "국내 고시에 보습 보조 성분 글리세린·소듐하이알루로네이트, 소듐디엔에이 1ppm, 자외선 필터 티타늄디옥사이드·에칠헥실트리아존을 확인. 소듐디엔에이 1ppm 자체로 이 제형의 피부 효능을 판단하지 않음.",
+        "hydrationEffect": "동일 국내 50g 완제품의 보습 측정 원문과 피부 타입별 결과 미확인. 히알루론산 0.1% 크림 인체 연구는 배합 농도·제형이 다른 성분 근거로만 검토.",
+        "sensoryFinish": "브랜드의 매끈한 톤업 마무리 설명 확인. 허용된 동일 50g 처방의 비식별 후기 집계 및 체감 단계 미확인.",
+        "brand": "메디힐",
+        "market": "KR",
+        "sourceKey": "mediheal:1746",
+        "identityMatch": "국내 공식 상세 상품번호 1746와 공식 고시 50g, 제조국 대한민국, 제조업자 코스맥스(주)·책임판매업자 엘앤피코스메틱(주) 확인. 운영 ID lookup:mediheal:1746의 공식 상세와 일치.",
+        "issuer": "엘앤피코스메틱(주)",
+        "sunProtection": "같은 공식 상품 상세가 직접 노출하는 대표 제품 전면에서 SPF50+·PA++++ 확인.",
+        "formulaComparison": "50g과 별도 15g SKU 1759의 현재 공식 고시 성분 63개 및 순서 일치. 기존 15g verified 원장의 성분 순서도 현재 표시와 일치.",
+        "officialDisplayedIngredientsSha256": "f5358024ec78bfd49319c68bf5323bc3f10addd1e655101b9280f661f33cdfa3",
+        "formulaFingerprintFormat": "공식 표시 성분 머리말 제거 후 순서대로 LF로 연결한 UTF-8 지문. 제조 배치·배합비 식별자와 구분.",
+        "reusedEvidence": {
+          "lookupId": "lookup:mediheal:1759",
+          "domesticSku": "1759",
+          "volume": "15g",
+          "checkedAt": "2026-12-01T04:59:48.855Z",
+          "sourceUrl": "https://www.medihealshop.com/product/detail.html?product_no=1759",
+          "match": "기존 검수 원장의 15g 상품번호·용량과 현재 고시 목록을 연결해 비교 근거로 사용."
+        },
+        "saleStatus": "공식몰 구조화 데이터 InStock과 상세 접근 확인. 국내 단종·리뉴얼 공식 공지 미확인.",
+        "ingredientDisclosureUrl": "https://www.medihealshop.com/product/detail.html?product_no=1746",
+        "ingredientDisclosureKind": "국내 책임판매업자 공식몰 상품정보 제공고시 텍스트",
+        "representativeImageUrl": "https://www.medihealshop.com/web/product/big/202604/37b2c020d890d97732cbf455d20e428e.jpg",
+        "purchaseDetailUrl": "https://www.medihealshop.com/product/detail.html?product_no=1746",
+        "handoff": "최신 수집 보고서의 용량 미확인에 공식 50g과 동일 SKU 전면 SPF·PA 근거 인계. 별도 15g ID는 유지하고 50g 추천 자격은 개별 검수."
+      },
+      "limitations": "표시 성분 일치만 확인했다. 두 용량의 배합비·제조 배치 동일성, 체감 수분감 등급, 추천 적합도는 검수 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "메디힐 공식 클렌징·선케어 목록 수집 경로 대조",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T01:24:20Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=99",
+          "kind": "official_cleansing_listing"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=100",
+          "kind": "official_suncare_listing"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=91",
+          "kind": "official_all_products_listing"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=97",
+          "kind": "official_skincare_listing"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=92&page=3",
+          "kind": "official_new_third_page"
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=394",
+          "kind": "official_minis_listing"
+        },
+        {
+          "url": "https://www.medihealshop.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://www.medihealshop.com/sitemap.xml",
+          "kind": "official_sitemap_access_check"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46784185089",
+          "kind": "official_collection_run"
+        },
+        {
+          "url": "https://dearsince.vercel.app/static/js/main.d314b7dc.js",
+          "kind": "public_production_lookup_bundle"
+        }
+      ],
+      "findings": {
+        "brand": "메디힐",
+        "market": "KR",
+        "officialPath": "https://www.medihealshop.com/product/list.html?cate_no=99",
+        "discoveryPath": "공식 SHOP 메뉴에서 전 제품 91, NEW 92, 패드 95, 스킨케어 97, 클렌징 99, 선케어 100, 리필/미니 394 확인. 토너·앰플·크림이 공식 스킨케어·패드 메뉴에 분포하며 세부 단위 전수는 미확인.",
+        "access": "클렌징 99와 선케어 100은 공개 HTTPS에서 각각 12·8개 상품 링크(각 1페이지), 스킨케어 97은 공개 3페이지 12·12·7개 링크, 전체 91은 12페이지 링크를 노출. 전체 12페이지 전수 대조는 미실시. 일반 robots 규칙에서 해당 목록 금지 없음. sitemap.xml은 200 HTML으로 유효 XML/하위 사이트맵을 확인하지 못함.",
+        "coverage": "수집 보고서 검사 10·유효 8·수집 42, listedPathsExhausted=false. unsupportedPaths는 sitemap.xml, emptyPages는 sitemap.xml과 NEW 3페이지, unavailablePaths·blockedPaths·deferredPaths 없음. NEW 3페이지 자체는 접근 가능하며 마스크 SKU 1722가 표시됨.",
+        "catalogMatch": "공식 클렌징 목록의 120mL 단품 표시 1486·1487·1488 및 선케어의 50mL 단품 표시 909·910에 대응하는 정확 공식 상품번호가 최신 main와 운영 검색 자료에서 미확인. 1+1·패치와 구별했고 상세의 성인 얼굴 용도·현행 처방 확인은 다음 검수에 넘김.",
+        "handoff": "최신 main 기본 소스 97·92와 별도로 공개 99·100의 발견 경로 및 접근 상태를 공식 등록 담당에 인계."
+      },
+      "limitations": "공개 목록과 정확 SKU 일부 대조. 미일치 다섯 후보의 상세·공식 판매, 용도·버전 및 선크림 SPF·PA는 별도 검수 필요."
     }
   ]
 }
