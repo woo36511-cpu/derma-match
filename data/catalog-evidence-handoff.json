@@ -1134,6 +1134,183 @@
         "identityMatch": "올리브영 단일 상품번호·400mL·바로구매와 갤러리의 동일 SKU 단일 펌프 용기 전면, 이미지 디코딩 확인."
       },
       "limitations": "다른 판매처 SKU 또는 카탈로그와의 국내 바코드 매핑은 별도 확인."
+    },
+    {
+      "lookupId": "lookup:etude:31572",
+      "recommendationId": 127,
+      "domesticSku": "31572",
+      "name": "에뛰드 수분가득 콜라겐 에멀전",
+      "volume": "180ml",
+      "checkedAt": "2026-12-02T10:45:19+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%eb%a9%80%ec%a0%84-180ml/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.etude.com/wp-content/uploads/2022/07/0198-MOISTFULL_COLLAGEN_EMULSION_180ml-1-430x430.jpg",
+          "kind": "existing_official_single_item_front"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000027&onlineProdSn=53255",
+          "kind": "official_domestic_sales_detail"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.etude.com/wp-content/uploads/2022/07/0198-MOISTFULL_COLLAGEN_EMULSION_180ml-1-430x430.jpg",
+        "purchaseUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000027&onlineProdSn=53255",
+        "purchaseType": "official",
+        "imageValidation": "공식 이미지 HTTP 성공, 이미지 디코딩 및 단품 전면 확인. 기존 연결 유지.",
+        "identityMatch": "에뛰드 공식 상품 31572 및 180mL, 아모레몰 상품 53255·판매코드 110090000027·단품 SKU 184244의 180mL 고시와 하이드롤라이즈드콜라겐 186,800ppm을 포함한 성분 표기 순서 일치.",
+        "availability": "아모레몰 HTTP 200 및 OnSale, isOutOfStock=false, 구매하기와 단품 SKU 확인. 쿠팡 상세의 현재 구매 가능 여부는 접근 제한으로 확인 불가.",
+        "reusedIdentitySource": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%eb%a9%80%ec%a0%84-180ml/",
+        "reusedIdentityCheckedAt": "2026-11-29T15:09:42.436Z"
+      },
+      "limitations": "이미 등록된 동일 제품용 쿠팡 파트너스 링크 없음."
+    },
+    {
+      "lookupId": "lookup:theskinhouse:629",
+      "recommendationId": 131,
+      "domesticSku": "629",
+      "name": "더스킨하우스 플럼&판테놀 카밍 모이스처라이져",
+      "volume": "70ml",
+      "checkedAt": "2026-12-02T10:45:19+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.theskinhouse.co.kr/product/%EB%AF%BC%EA%B0%90%ED%95%9C-%ED%94%BC%EB%B6%80-%EB%A1%9C%EC%85%98%ED%94%8C%EB%9F%BC%ED%8C%90%ED%85%8C%EB%86%80-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%B8-70ml/629/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/web/product/medium/202509/21fa56c95d11f1c09c559dd772e28a83.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.theskinhouse.co.kr/web/product/medium/202509/21fa56c95d11f1c09c559dd772e28a83.jpg",
+        "imageValidation": "공식 이미지 HTTP 성공, 이미지 디코딩 및 단품 전면 확인. 기존 연결 유지.",
+        "identityMatch": "공식 고시와 상세 SKU 629, 이름·70mL·단품 튜브 일치.",
+        "availability": "공식몰 HTTP 200과 OutOfStock 확인. 정확히 같은 70mL 국내 단품 재고가 있는 판매처 미확인.",
+        "reusedIdentitySource": "https://www.theskinhouse.co.kr/product/%EB%AF%BC%EA%B0%90%ED%95%9C-%ED%94%BC%EB%B6%80-%EB%A1%9C%EC%85%98%ED%94%8C%EB%9F%BC%ED%8C%90%ED%85%8C%EB%86%80-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%B8-70ml/629/",
+        "reusedIdentityCheckedAt": "2026-12-01T08:00:21.612Z"
+      },
+      "limitations": "공식몰 재입고 또는 동일한 단품의 국내 판매 상세를 다시 확인."
+    },
+    {
+      "lookupId": "lookup:theskinhouse:634",
+      "recommendationId": 132,
+      "domesticSku": "634",
+      "name": "더스킨하우스 옴므 이노펙트 올인원 모이스처라이져",
+      "volume": "70ml",
+      "checkedAt": "2026-12-02T10:45:19+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.theskinhouse.co.kr/product/%EC%8A%A4%ED%82%A8%EC%97%90%EC%84%BC%EC%8A%A4%EB%A1%9C%EC%85%98%EC%9D%84-%ED%95%9C%EB%B2%88%EC%97%90%EC%98%B4%EB%AF%80-%EC%9D%B4%EB%85%B8%ED%8E%99%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%B8-70ml/634/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/web/product/medium/202607/3b0ea4b2e3340a4de59455de3407ff27.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.theskinhouse.co.kr/web/product/medium/202607/3b0ea4b2e3340a4de59455de3407ff27.jpg",
+        "imageValidation": "공식 이미지 HTTP 성공, 이미지 디코딩 및 단품 전면 확인. 기존 연결 유지.",
+        "identityMatch": "공식 고시와 상세 SKU 634, 이름·70mL·단품 튜브 일치. 별도 용량 상품 제외.",
+        "availability": "공식몰 HTTP 200과 OutOfStock 확인. 정확히 같은 70mL 국내 단품 재고가 있는 판매처 미확인.",
+        "reusedIdentitySource": "https://www.theskinhouse.co.kr/product/%EC%8A%A4%ED%82%A8%EC%97%90%EC%84%BC%EC%8A%A4%EB%A1%9C%EC%85%98%EC%9D%84-%ED%95%9C%EB%B2%88%EC%97%90%EC%98%B4%EB%AF%80-%EC%9D%B4%EB%85%B8%ED%8E%99%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%B8-70ml/634/",
+        "reusedIdentityCheckedAt": "2026-12-01T08:24:50.014Z"
+      },
+      "limitations": "공식몰 재입고 또는 동일한 단품의 국내 판매 상세를 다시 확인."
+    },
+    {
+      "lookupId": "lookup:carenology:365",
+      "recommendationId": 135,
+      "domesticSku": "365",
+      "name": "케어놀로지 베타시토스테롤 카밍 크림",
+      "volume": "50ml",
+      "checkedAt": "2026-12-02T10:45:19+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://ecimg.cafe24img.com/pg977b36115659031/doctoriam/web/product/big/20250627/405f49686a60566dbb752ba1bc1ef39b.png",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://ecimg.cafe24img.com/pg977b36115659031/doctoriam/web/product/big/20250627/405f49686a60566dbb752ba1bc1ef39b.png",
+        "purchaseUrl": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+        "purchaseType": "official",
+        "imageValidation": "공식 이미지 HTTP 성공, 이미지 디코딩 및 단품 전면 확인. 기존 연결 유지.",
+        "identityMatch": "공식 고시와 상세 SKU 365, 이름·50mL·단품 튜브, 같은 공식 페이지의 대표 PNG 일치.",
+        "availability": "공식몰 HTTP 200, InStock 및 구매 버튼 확인. 쿠팡 현행 판매 상세는 접근 제한으로 확인 불가.",
+        "reusedIdentitySource": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
+        "reusedIdentityCheckedAt": "2026-12-01T04:59:48.855Z"
+      },
+      "limitations": "현행 추천 자격 검사에서 승인 레코드의 링크 표현과 공식 전성분 출처 URL 문자열이 달라 검색 카드에만 연결. 추천 승인 검수는 담당 절차에서 확인."
+    },
+    {
+      "lookupId": "lookup:leaders:1515",
+      "recommendationId": 136,
+      "domesticSku": "1515",
+      "name": "리더스코스메틱 그린 콜라겐 모이스트 퍼밍 세럼",
+      "volume": "50ml",
+      "checkedAt": "2026-12-02T10:45:19+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://leaderscosmetics.com/product/detail.html?product_no=1515",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://cafe24img.poxo.com/leaderscos01/web/product/medium/202611/f3dfc0ac3586272aedabede901d8ca5d.jpg",
+          "kind": "existing_official_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://cafe24img.poxo.com/leaderscos01/web/product/medium/202611/f3dfc0ac3586272aedabede901d8ca5d.jpg",
+        "purchaseUrl": "https://leaderscosmetics.com/product/detail.html?product_no=1515",
+        "purchaseType": "official",
+        "imageValidation": "공식 이미지 HTTP 성공, 이미지 디코딩 및 단품 전면 확인. 기존 연결 유지.",
+        "identityMatch": "공식 고시와 상세 SKU 1515, 이름·50mL·단품 병 및 판매 상세 일치. 세트 상품 제외.",
+        "availability": "공식몰 HTTP 200, InStock 및 구매 버튼 확인. 쿠팡의 동일 단품 구매 가능 상세 미확인.",
+        "reusedIdentitySource": "https://leaderscosmetics.com/product/detail.html?product_no=1515",
+        "reusedIdentityCheckedAt": "2026-12-01T13:24:58.646Z"
+      },
+      "limitations": "이미 등록된 동일 제품용 쿠팡 파트너스 링크 없음."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000152286",
+      "sourceKey": "oliveyoung:A000000152286",
+      "domesticSku": "A000000152286",
+      "name": "마녀공장 비피다 바이옴 앰플 로션",
+      "volume": "300mL",
+      "checkedAt": "2026-12-02T10:45:19+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152286",
+          "kind": "domestic_retailer_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015228607ko.jpg?l=ko",
+          "kind": "retailer_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015228607ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152286",
+        "purchaseType": "retailer",
+        "identityMatch": "발견 후보와 올리브영 상세의 상품번호, 브랜드·제품명·300mL 단품이 일치. 바로구매, 동일 SKU 갤러리의 본품 전면 JPEG 1000×1000 응답·디코딩 확인."
+      },
+      "limitations": "운영 등록 후 국내 바코드/SKU·용량·버전을 다시 대조한 뒤 연결. 후보 발견 목록의 처방·추천 상태는 별도."
     }
   ],
   "nextTargets": [
@@ -1174,16 +1351,32 @@
       "reason": "추천 ID 126 단품 판매 상세·사진 확인"
     },
     {
-      "lookupId": "lookup:etude:31572",
-      "reason": "180mL 에멀전의 현행 판매·사진 확인"
-    },
-    {
       "lookupId": "lookup:theskinhouse:621",
       "reason": "공식몰 품절. 국내 동일 버전 판매처 확인 대기"
     },
     {
       "lookupId": "lookup:theskinhouse:628",
       "reason": "공식몰 품절. 국내 동일 버전 판매처 확인 대기"
+    },
+    {
+      "lookupId": "lookup:theskinhouse:629",
+      "reason": "이번 회차 공식몰 품절. 다음 순환에서 국내 동일 70mL 단품 판매처 재확인"
+    },
+    {
+      "lookupId": "lookup:theskinhouse:634",
+      "reason": "이번 회차 공식몰 품절. 다음 순환에서 국내 동일 70mL 단품 판매처 재확인"
+    },
+    {
+      "lookupId": "lookup:leaders:1516",
+      "reason": "다음 미처리 추천 ID 137. 동일 국내 단품 사진 및 구매 상세 확인"
+    },
+    {
+      "lookupId": "lookup:mediheal:1861",
+      "reason": "다음 미처리 추천 ID 138. 동일 국내 단품 사진 및 구매 상세 확인"
+    },
+    {
+      "lookupId": "lookup:mediheal:1586",
+      "reason": "다음 미처리 추천 ID 139. 동일 국내 단품 사진 및 구매 상세 확인"
     }
   ]
 }
