@@ -1,6 +1,6 @@
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { RecheckScreen } from "./RecheckScreen";
-import { saveProductExperiences, withdrawProductExperiences } from "../services/productExperience";
+import { isProductExperienceAvailable, saveProductExperiences, withdrawProductExperiences } from "../services/productExperience";
 import { makeManualRoutineEntry } from "../utils/currentRoutineReview";
 import { getRecheckExperienceProducts } from "../utils/recheckProductExperience";
 
@@ -18,8 +18,13 @@ function recheck(experienceUserId = "user-a") {
   render(<RecheckScreen questions={[]} feedbackSurveyAnswers={{}} feedbackSurveyComplete
     saveFeedbackResult={saveFeedbackResult} experienceUserId={experienceUserId} experienceSkinProfile={existingProfile}
     experienceProducts={[cleanser, cream, serum]} />);
-  if (experienceUserId) fireEvent.click(screen.getByText(experienceLabel));
   return saveFeedbackResult;
+}
+
+async function openExperience() {
+  const save = recheck();
+  fireEvent.click(await screen.findByText(experienceLabel));
+  return save;
 }
 
 function experienceGroup(product) {
@@ -36,10 +41,25 @@ function consent() {
   fireEvent.click(screen.getByRole("checkbox", { name: /제품 검수용 통계에 사용하는 데 동의/ }));
 }
 
-beforeEach(() => jest.resetAllMocks());
+beforeEach(() => {
+  jest.resetAllMocks();
+  isProductExperienceAvailable.mockResolvedValue(true);
+});
 
 test("guest recheck keeps the existing flow and does not collect usage answers", () => {
   const save = recheck(null);
+  expect(screen.queryByText(experienceLabel)).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: nextLabel }));
+  expect(save).toHaveBeenCalledTimes(1);
+  expect(saveProductExperiences).not.toHaveBeenCalled();
+  expect(isProductExperienceAvailable).not.toHaveBeenCalled();
+});
+
+test("a missing cloud migration leaves the recheck usable", async () => {
+  let finishAvailability;
+  isProductExperienceAvailable.mockReturnValue(new Promise(resolve => { finishAvailability = resolve; }));
+  const save = recheck();
+  await act(async () => finishAvailability(false));
   expect(screen.queryByText(experienceLabel)).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: nextLabel }));
   expect(save).toHaveBeenCalledTimes(1);
@@ -48,7 +68,7 @@ test("guest recheck keeps the existing flow and does not collect usage answers",
 
 test("saves only selected and rated products together, with cleanser-specific questions", async () => {
   saveProductExperiences.mockResolvedValue(true);
-  const save = recheck();
+  const save = await openExperience();
   const wash = selectProduct(cleanser);
   const leaveOn = selectProduct(cream);
   expect(experienceGroup(serum).queryByLabelText("어디에서 구매했나요?")).not.toBeInTheDocument();
@@ -67,8 +87,8 @@ test("saves only selected and rated products together, with cleanser-specific qu
   await waitFor(() => expect(save).toHaveBeenCalledTimes(1));
 });
 
-test("newly selected products require renewed batch consent", () => {
-  const save = recheck();
+test("newly selected products require renewed batch consent", async () => {
+  const save = await openExperience();
   const group = selectProduct(cleanser);
   fireEvent.change(group.getByLabelText(/가볍게 느껴졌나요/), { target: { value: "1" } });
   consent();
@@ -81,7 +101,7 @@ test("newly selected products require renewed batch consent", () => {
 
 test("an optional save failure offers a route to finish the recheck", async () => {
   saveProductExperiences.mockResolvedValue(false);
-  const save = recheck();
+  const save = await openExperience();
   const group = selectProduct(cleanser);
   fireEvent.change(group.getByLabelText(/가볍게 느껴졌나요/), { target: { value: "1" } });
   consent();
@@ -94,7 +114,7 @@ test("an optional save failure offers a route to finish the recheck", async () =
 
 test("the account can withdraw its experience responses", async () => {
   withdrawProductExperiences.mockResolvedValue(true);
-  recheck();
+  await openExperience();
   selectProduct(cleanser);
   fireEvent.click(screen.getByRole("button", { name: "이전에 보낸 사용감 답변 모두 철회하기" }));
   expect(withdrawProductExperiences).toHaveBeenCalledWith("user-a");

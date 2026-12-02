@@ -3,6 +3,13 @@ import { normalizeSkinState, SKIN_MEASUREMENT_VERSION } from "../utils/skinState
 
 const rating = value => value === "1" ? 1 : value === "-1" ? -1 : null;
 
+export async function isProductExperienceAvailable() {
+  const client = getSupabaseClient();
+  if (!client) return false;
+  const { error } = await client.from("recheck_product_experiences").select("product_id", { head: true }).limit(0);
+  return !error;
+}
+
 export async function saveProductExperiences(userId, responses, skinProfile) {
   const client = getSupabaseClient();
   if (!client) return false;

@@ -4,9 +4,9 @@ import { DetailDisclosure } from "../components/DetailDisclosure";
 import { SectionTitle } from "../components/SectionTitle";
 import { skinSurveyQuestions } from "../data/skinSurvey";
 import { PrimaryButton } from "../components/PrimaryButton";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ProductExperienceQuestions, blankProductExperience } from "../components/ProductExperienceQuestions";
-import { saveProductExperiences, withdrawProductExperiences } from "../services/productExperience";
+import { isProductExperienceAvailable, saveProductExperiences, withdrawProductExperiences } from "../services/productExperience";
 
 export function RecheckScreen({
   questions = skinSurveyQuestions,
@@ -23,7 +23,20 @@ export function RecheckScreen({
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState("");
   const [failedToSave, setFailedToSave] = useState(false);
+  const [availableFor, setAvailableFor] = useState(null);
   const pending = useRef(false);
+  const canCollect = Boolean(experienceUserId && availableFor === experienceUserId);
+
+  useEffect(() => {
+    if (!experienceUserId) return undefined;
+    let active = true;
+    isProductExperienceAvailable().then(available => {
+      if (active) setAvailableFor(available ? experienceUserId : null);
+    }).catch(() => {
+      if (active) setAvailableFor(null);
+    });
+    return () => { active = false; };
+  }, [experienceUserId]);
 
   const clearExperienceStatus = () => {
     setStatus("");
@@ -48,7 +61,7 @@ export function RecheckScreen({
 
   const saveWithExperience = async () => {
     if (!feedbackSurveyComplete || pending.current) return;
-    const responses = consented && experienceUserId ? experienceProducts.flatMap(product => {
+    const responses = consented && canCollect ? experienceProducts.flatMap(product => {
       const answer = drafts[product.id];
       return answer && (answer.lightweight || answer.moisturizingFeel || answer.tightness) ? [{ product, answer }] : [];
     }) : [];
@@ -70,7 +83,7 @@ export function RecheckScreen({
   };
 
   const withdrawExperience = async () => {
-    if (!experienceUserId || pending.current) return;
+    if (!canCollect || pending.current) return;
     pending.current = true;
     setBusy(true);
     try {
@@ -151,7 +164,7 @@ export function RecheckScreen({
             </div>
           );
         })}
-        {experienceUserId && <ProductExperienceQuestions
+        {canCollect && <ProductExperienceQuestions
           products={experienceProducts}
           drafts={drafts}
           consented={consented}
