@@ -317,9 +317,9 @@
       "id": "lookup:drg:9637",
       "name": "닥터지 그린 마일드 업 선 플러스",
       "volume": "50ml",
-      "version": "기존 국내 SKU 9637의 과거 공식 고시 36개 확인. 현재 국내 50mL 단품 실물 및 정확한 식약처 심사·보고 연결 대기.",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/blob/be2b44bf1f64ab57d708bf24bc5385c65c70c02d/data/catalog-evidence-handoff.json",
-      "reason": "이전 공식 상세 9637의 검색 색인에서 한국콜마와 공개 전성분 36개를 확보했다. 신라 REF 8809838651291·GS SHOP의 기존 국내 고시와 배열이 일치한다. 현행 공식 상세 503, GS1 403, 식약처 심사·보고 503이며 동일명 다른 처방도 있어 현재 출고되는 포장의 전체 라벨·공식 품목 번호를 확인한다.",
+      "version": "공식 판매처 표시상 한국콜마 제조, 고운세상코스메틱→엘오케이 책임판매 라벨 변경 전후 내용물 동일. 현행 실제 출고 단품의 바코드와 시험 처방 미확인.",
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "reason": "같은 단품의 배송 버전·전체 법정 표시와 국내 SPF·PA 심사 번호를 확인한다.",
       "sourceUrl": "https://www.dr-g.co.kr/item/9637"
     },
     {
@@ -677,37 +677,37 @@
       "id": "lookup:iope:22",
       "name": "아이오페 맨 컴파운드 선 스크린",
       "volume": "50ml",
-      "version": "국내 공식 상품 번호 22의 용량 후보 50ml. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "version": "공식 22/자체코드 111132105, 아모레몰 52299의 국내 얼굴용 50mL 단품 및 SPF50+ PA++++ 표시. 현재 전체 표시 처방 미확인.",
       "sourceUrl": "https://www.iope.com/product/detail.html?product_no=22",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
-      "reason": "공식 수집 후 main 검색 데이터에 합류. 공식 SPF/PA·법정 고시와 동일 국내 단품 대조 확인 후 정확한 용량·처방을 원장에 기록한다."
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "reason": "현행 50mL 전체 고시와 국내 SPF·PA 시험의 같은 처방/배치 대응을 확인한다."
     },
     {
       "id": "lookup:iope:29",
       "name": "아이오페 맨 퍼펙트 올인원 클렌저",
       "volume": "125g",
-      "version": "국내 공식 상품 번호 29의 용량 후보 125g. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "version": "공식 29/자체코드 111131695, 125g 얼굴용 단품. 공식과 아리따움 아모레퍼시픽 고시 전성분 26개 순서 일치.",
       "sourceUrl": "https://www.iope.com/product/detail.html?product_no=29",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
-      "reason": "공식 수집 후 main 검색 데이터에 합류. 얼굴용 사용법과 125g 국내 고시 및 세정 후 당김 확인 후 정확한 용량·처방을 원장에 기록한다."
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "reason": "국내 동일 125g 처방의 세정 후 당김과 수분·자극 자료를 확인한다."
     },
     {
       "id": "lookup:iope:30",
       "name": "아이오페 맨 바이오 컨디셔닝 에센스",
       "volume": "145ml",
-      "version": "국내 공식 상품 번호 30의 용량 후보 145ml. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "version": "공식 30/구 자체코드 111131820 145mL. 새 명칭 포맨 퍼펙트솔루션 에센스 토너 111133006 145mL와 전성분 21개 순서 동일.",
       "sourceUrl": "https://www.iope.com/product/detail.html?product_no=30",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
-      "reason": "공식 수집 후 main 검색 데이터에 합류. 에센스 분류·사용법과 145mL 국내 공식 처방 확인 후 정확한 용량·처방을 원장에 기록한다."
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "reason": "새 공식 SKU·카테고리를 기존 ID와 연결할 자료 및 동일 처방 시험과 사용감을 확보한다."
     },
     {
       "id": "lookup:iope:62",
       "name": "아이오페 XMD스템3 클리니컬 리커버리 에멀전",
       "volume": "130ml",
-      "version": "국내 공식 상품 번호 62의 용량 후보 130ml. 최신 공식 수집 큐의 확정 용량·처방 공란.",
+      "version": "공식 62/자체코드 111132094와 아모레몰 65865의 얼굴용 에멀전 130mL. 공식·아리따움 고시 일치, 다른 판매처 공개 성분 표기 상충.",
       "sourceUrl": "https://www.iope.com/product/detail.html?product_no=62",
-      "evidencePath": "https://github.com/woo36511-cpu/derma-match/actions/runs/46809652566",
-      "reason": "공식 수집 후 main 검색 데이터에 합류. 얼굴 보습 로션 분류와 130mL 국내 공식 처방 확인 후 정확한 용량·처방을 원장에 기록한다."
+      "evidencePath": "data/catalog-recheck-ledger.json",
+      "reason": "제조사 최신 배치와 상충하는 판매처 고시를 연결하고, 같은 처방의 시험 보고서와 자극 자료를 확인한다."
     }
   ],
   "records": [
@@ -10626,6 +10626,382 @@
         "excluded": 0,
         "limit": "승인된 동일 제품·처방 후기 없음. 옵션 혼합·제공 및 접근 허용 불확실에 따라 원문 집계 없음."
       }
+    },
+    {
+      "id": "lookup:drg:9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "checkedAt": "2026-12-02T05:51:43.197Z",
+      "result": "hold",
+      "version": {
+        "sku": "기존 공식 9637 / GS 국내 판매 단품 1103743433",
+        "volume": "50ml",
+        "formulaSha256": null,
+        "label": "공식 판매처 표시상 한국콜마 제조, 고운세상코스메틱→엘오케이 책임판매 라벨 변경 전후 내용물 동일. 현행 실제 출고 단품의 바코드와 시험 처방 미확인.",
+        "changed": "판매처 표시의 책임판매업자 변경"
+      },
+      "sources": [
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "authorized_retail_50ml_seller_transition_disclosure"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T12:45:27+09:00",
+          "status": "reused_official_retail_single_item_identity"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/item/9637",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "prior_official_source_current_access_unconfirmed"
+        },
+        {
+          "url": "https://m.shilladfs.com/estore/kr/ko/p/4937020",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "domestic_50ml_reference"
+        }
+      ],
+      "reason": "기존 장기 대기 SKU 9637과 공식 판매처 50mL 단품의 구매 경로를 새로 대조했다. 책임판매 라벨 전환을 단종이나 처방 변경으로 간주하지 않으며, 출고 동일 배치와 국내 심사·시험 연결 확인 전 보류한다.",
+      "moistureFit": {
+        "target": "피부 당김·유분 상태별 적합 단계 미확인.",
+        "objectiveHydration": "동일 국내 출고 처방의 수분 및 민감 피부 지표 미확인.",
+        "perceivedHydration": "종전 사용감 확인 불가 유지."
+      },
+      "actives": {
+        "verified": [
+          "국내 판매처 표시 징크옥사이드"
+        ],
+        "purpose": "판매처에서 표시한 자외선 차단 목적.",
+        "concentration": null,
+        "application": "얼굴용 leave-on."
+      },
+      "studies": [],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "inspected": 0,
+        "accepted": 0,
+        "excluded": null,
+        "reason": "외부 이용이 허용되고 동일 국내 처방이 확인된 후기를 확보하지 못했다. 점수에 반영하지 않는다."
+      },
+      "next": "같은 단품의 배송 버전·전체 법정 표시와 국내 SPF·PA 심사 번호를 확인한다."
+    },
+    {
+      "id": "lookup:iope:22",
+      "name": "아이오페 맨 컴파운드 선 스크린",
+      "checkedAt": "2026-12-02T05:51:43.197Z",
+      "result": "hold",
+      "version": {
+        "sku": "111132105",
+        "volume": "50ml",
+        "formulaSha256": null,
+        "label": "공식 22/자체코드 111132105, 아모레몰 52299의 국내 얼굴용 50mL 단품 및 SPF50+ PA++++ 표시. 현재 전체 표시 처방 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%EC%BB%B4%ED%8C%8C%EC%9A%B4%EB%93%9C-%EC%84%A0-%EC%8A%A4%ED%81%AC%EB%A6%B0/22/",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_domestic_sku_and_volume"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001130&onlineProdSn=52299",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "manufacturer_retail_same_50ml_spf_pa"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_queue_and_formula_review_exact_volume_needs_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:34:10.076Z",
+          "status": "reused_product_matched_trial_identity_and_limits"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/81b25d4430626fc25fc91df51da2c63707792809/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:42:11.223Z",
+          "status": "reused_same_sku_and_volume_review_unavailable"
+        }
+      ],
+      "reason": "공식 용량·국내 단품 판매 경로와 UV 표시를 확인했다. 브랜드 공식 상세의 전성분 본문은 공란이다. 과거 2024년 한국 50mL 시장 사례와 현재 출고 버전 또는 SPF·PA 시험 배치를 연결하지 못해 추천 검수를 보류한다.",
+      "moistureFit": {
+        "target": "피부 당김·유분 상태별 적합 단계 미확인.",
+        "objectiveHydration": "완제품 수분·TEWL 지표 미확인.",
+        "perceivedHydration": "가벼움과 쿨링은 공식 설명 수준. 체감 보습·민감 피부 내약성 미확인."
+      },
+      "actives": {
+        "verified": [],
+        "purpose": "공식 표시 SPF50+ PA++++의 얼굴용 자외선 차단제.",
+        "concentration": null,
+        "application": "얼굴에 바르고 남기는 제형."
+      },
+      "studies": [
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/order/supportDoc/OTC000039/1.3_Administrative_Information/rev_MFG%20400105%20Info%20Request%20on%20market%20data_090026f88e12cb6e.pdf#page=13",
+          "reportId": "OTC000039 / MFG 400105 p.13 / GNPD 11895666",
+          "scope": "2024년 한국 단품 시장 자료. 과거 나이아신아마이드·글리세린 및 자외선 필터 표시 사례.",
+          "limit": "현행 제품 시험 대상·인원·비교군·기간·지표가 공개된 시험 원문이 아니다."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "inspected": 0,
+        "accepted": 0,
+        "excluded": null,
+        "reason": "외부 이용이 허용되고 동일 국내 처방이 확인된 후기를 확보하지 못했다. 점수에 반영하지 않는다."
+      },
+      "next": "현행 50mL 전체 고시와 국내 SPF·PA 시험의 같은 처방/배치 대응을 확인한다."
+    },
+    {
+      "id": "lookup:iope:29",
+      "name": "아이오페 맨 퍼펙트 올인원 클렌저",
+      "checkedAt": "2026-12-02T05:51:43.197Z",
+      "result": "hold",
+      "version": {
+        "sku": "111131695",
+        "volume": "125g",
+        "formulaSha256": null,
+        "label": "공식 29/자체코드 111131695, 125g 얼굴용 단품. 공식과 아리따움 아모레퍼시픽 고시 전성분 26개 순서 일치.",
+        "changed": null,
+        "observedDisplayFormulaSha256": "64946b0f4a7311fb5f1a5386e8da34ec9645bb9360d51811e8cb4123678257ed",
+        "observedDisplayedIngredientCount": 26
+      },
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/%EB%A7%A8-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A0%80/29/",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_domestic_sku_and_volume"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000033865.do",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "manufacturer_retail_125g_formula_matches_official"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_queue_and_formula_review_exact_volume_needs_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:34:10.076Z",
+          "status": "reused_product_matched_trial_identity_and_limits"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/81b25d4430626fc25fc91df51da2c63707792809/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:42:11.223Z",
+          "status": "reused_same_sku_and_volume_review_unavailable"
+        }
+      ],
+      "reason": "공식 SKU 29의 125g 단품·얼굴 사용법·전성분을 대조했다. 동일 처방의 세안 뒤 당김·수분·자극 또는 피부 고민 적합 근거는 부족하다.",
+      "moistureFit": {
+        "target": "피부 당김·유분 상태별 적합 단계 미확인.",
+        "objectiveHydration": "같은 처방의 세안 후 수분과 TEWL 시험 미확인.",
+        "perceivedHydration": "헹군 직후의 실제 당김·마무리 미확인."
+      },
+      "actives": {
+        "verified": [
+          "글리세린",
+          "멘톨",
+          "향료"
+        ],
+        "purpose": "얼굴 세정 목적. 공식 표시에 피지·각질 제거가 있으나 이를 반복 사용 개선이나 민감 피부 적합도로 승계하지 않는다.",
+        "concentration": null,
+        "application": "거품을 얼굴에 마사지한 뒤 물로 씻어낸다. 접촉 시간 미공개."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1111/srt.12241",
+          "reportId": "PMID 26100540",
+          "scope": "한국 여성 22명의 얼굴 세정 전과 세정 후 180분 수분·피지·TEWL·pH 비교.",
+          "limit": "시험 세안제·제형·접촉 시간 동일 미확인. 계측 시점 참고."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "inspected": 0,
+        "accepted": 0,
+        "excluded": null,
+        "reason": "외부 이용이 허용되고 동일 국내 처방이 확인된 후기를 확보하지 못했다. 점수에 반영하지 않는다."
+      },
+      "next": "국내 동일 125g 처방의 세정 후 당김과 수분·자극 자료를 확인한다."
+    },
+    {
+      "id": "lookup:iope:30",
+      "name": "아이오페 맨 바이오 컨디셔닝 에센스",
+      "checkedAt": "2026-12-02T05:51:43.197Z",
+      "result": "hold",
+      "version": {
+        "sku": "111131820",
+        "volume": "145ml",
+        "formulaSha256": null,
+        "label": "공식 30/구 자체코드 111131820 145mL. 새 명칭 포맨 퍼펙트솔루션 에센스 토너 111133006 145mL와 전성분 21개 순서 동일.",
+        "changed": "포장·표기명 및 국내 코드 변경. 공개 판매 안내의 처방 동일.",
+        "observedDisplayFormulaSha256": "a9cb5c3a7bd8f7a4aefcf1ea0b32e3011b5cde223d4cd18c8c9d408d1b25d931",
+        "observedDisplayedIngredientCount": 21
+      },
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/detail.html?product_no=30",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_domestic_sku_and_volume"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000000192.do",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "new_official_sku_145ml_formula_order_matches"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?bnclick=jbp-j01_jbst01_JbpBestItems&iid=QbJz2Hnnx6ZoD&mseq=421964&prdid=55893282&rank=8",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "supplier_renewal_notice_unchanged_ingredients"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_queue_and_formula_review_exact_volume_needs_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:34:10.076Z",
+          "status": "reused_product_matched_trial_identity_and_limits"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/81b25d4430626fc25fc91df51da2c63707792809/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:42:11.223Z",
+          "status": "reused_same_sku_and_volume_review_unavailable"
+        }
+      ],
+      "reason": "제품명과 판매 코드가 바뀌었다. GS SHOP의 내용물 동일 포장 변경 고시와 제조사 채널의 신구 배열 일치를 확인했다. 조회용 기존 ID를 보존하고, 시험품이 해당 처방에 대응하는지와 신규 명칭의 공식 카테고리 연결은 대기한다.",
+      "moistureFit": {
+        "target": "피부 당김·유분 상태별 적합 단계 미확인.",
+        "objectiveHydration": "당김·유분 유형별 정량 수분 및 TEWL 미확인.",
+        "perceivedHydration": "워터 타입과 빠른 흡수는 공식 설명. 실제 마무리·민감 피부 자극 검증 미확인."
+      },
+      "actives": {
+        "verified": [
+          "나이아신아마이드",
+          "글리세린",
+          "아데노신",
+          "변성알코올",
+          "향료"
+        ],
+        "purpose": "얼굴 첫 단계 워터 에센스. 공식 미백·주름개선 표시가 있다.",
+        "concentration": "공식 BIO-REDOX α 원액 89.8%. 개별 나이아신아마이드 농도 미공개.",
+        "application": "세안 직후 흡수시키는 얼굴용 leave-on."
+      },
+      "studies": [
+        {
+          "url": "https://doi.org/10.1080/14764170600717704",
+          "reportId": "PMID 16766489",
+          "scope": "2% 나이아신아마이드 보습제와 기제, 일본인 100명 4주·미국 백인 30명 6주 분할 얼굴, 피지 지표.",
+          "limit": "이 워터 에센스 제형·농도·출고 처방 일치 미확인. 정량 보습·피부과 테스트 결과로 승계 불가."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "inspected": 0,
+        "accepted": 0,
+        "excluded": null,
+        "reason": "외부 이용이 허용되고 동일 국내 처방이 확인된 후기를 확보하지 못했다. 점수에 반영하지 않는다."
+      },
+      "next": "새 공식 SKU·카테고리를 기존 ID와 연결할 자료 및 동일 처방 시험과 사용감을 확보한다."
+    },
+    {
+      "id": "lookup:iope:62",
+      "name": "아이오페 XMD스템3 클리니컬 리커버리 에멀전",
+      "checkedAt": "2026-12-02T05:51:43.197Z",
+      "result": "hold",
+      "version": {
+        "sku": "111132094",
+        "volume": "130ml",
+        "formulaSha256": null,
+        "label": "공식 62/자체코드 111132094와 아모레몰 65865의 얼굴용 에멀전 130mL. 공식·아리따움 고시 일치, 다른 판매처 공개 성분 표기 상충.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.iope.com/product/xmd%EC%8A%A4%ED%85%9C3-%ED%81%B4%EB%A6%AC%EB%8B%88%EC%BB%AC-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EB%A9%80%EC%A0%84/62/",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_domestic_sku_and_volume"
+        },
+        {
+          "url": "https://www.aritaum.com/shop/pr/productView/P0000000000000065803.do",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "manufacturer_retail_130ml_disclosure"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000842614085",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "other_retail_disclosure_conflicts"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229488",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "retailer_same_display_name_volume_batch_unconfirmed"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "checkedAt": "2026-12-02T05:51:43.197Z",
+          "status": "official_queue_and_formula_review_exact_volume_needs_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:34:10.076Z",
+          "status": "reused_product_matched_trial_identity_and_limits"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/81b25d4430626fc25fc91df51da2c63707792809/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02T05:42:11.223Z",
+          "status": "reused_same_sku_and_volume_review_unavailable"
+        }
+      ],
+      "reason": "공식·아리따움의 130mL 표시와 비교해 SSG 고시에서 5·6번째 등 일부 성분명이 다르다. 제조사 4주 설문은 해당 이름의 체감 자료이나 시험 시료·배치·객관적 지표를 현행 국내 처방에 적용할 수 없어 보류한다.",
+      "moistureFit": {
+        "target": "피부 당김·유분 상태별 적합 단계 미확인.",
+        "objectiveHydration": "동일 처방의 각질층 수분량·TEWL과 건조·유분별 정량 적합도 미확인.",
+        "perceivedHydration": "제품 페이지의 글로벌의학연구센터 4주 설문은 주관적 요약이다. 대상·대조군·수치와 사용감 표본 미확인."
+      },
+      "actives": {
+        "verified": [
+          "공식 표시 PDRN",
+          "판테놀",
+          "글리세린",
+          "나이아신아마이드",
+          "하이알루로닉애씨드"
+        ],
+        "purpose": "남겨두는 얼굴용 보습 에멀전. 배치에 대응하는 완제품 효능은 미확인.",
+        "concentration": "PDRN 0.015% 공식 표시. 다른 개별 농도 미공개.",
+        "application": "얼굴에 1~2회 펌핑하여 부드럽게 흡수시키는 leave-on."
+      },
+      "studies": [
+        {
+          "url": "https://www.iope.com/product/xmd%EC%8A%A4%ED%85%9C3-%ED%81%B4%EB%A6%AC%EB%8B%88%EC%BB%AC-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EB%A9%80%EC%A0%84/62/",
+          "reportId": null,
+          "scope": "글로벌의학연구센터 4주 사용 후 설문, 주관적 피부 컨디션·수분탄력 관련.",
+          "limit": "비교군·인원·부위·보고서와 시험 로트 미확인."
+        },
+        {
+          "url": "https://doi.org/10.1055/s-0031-1300268",
+          "reportId": "PMID 10965426",
+          "scope": "덱스판테놀 지용성 2제형과 기제, 7일, 각질층 수분·TEWL.",
+          "limit": "이 제품의 농도·제형과 일치하지 않는다. 별도 XMD 세럼의 분할 얼굴 결과도 승계하지 않는다."
+        }
+      ],
+      "reviews": {
+        "from": null,
+        "through": null,
+        "inspected": 0,
+        "accepted": 0,
+        "excluded": null,
+        "reason": "외부 이용이 허용되고 동일 국내 처방이 확인된 후기를 확보하지 못했다. 점수에 반영하지 않는다."
+      },
+      "next": "제조사 최신 배치와 상충하는 판매처 고시를 연결하고, 같은 처방의 시험 보고서와 자극 자료를 확인한다."
     }
   ]
 }
