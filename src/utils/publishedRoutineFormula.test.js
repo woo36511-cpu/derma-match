@@ -38,3 +38,16 @@ test.each([
   });
   expect(readOfficialFormula(null, { ...product, volume: "100ml" }, checkedAt)).toBeNull();
 });
+
+test.each([
+  ["lookup:arencia:78", 40],
+  ["lookup:arencia:42", 29],
+  ["lookup:arencia:48", 21],
+])("the Arencia domestic 120 g disclosure resolves via the original lookup %s", (id, ingredientCount) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  expect(product).toMatchObject({ id, category: "cleanser", volume: "120g" });
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toBe(formula);
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+  expect(readOfficialFormula(null, { ...product, volume: "50g" }, Date.parse(formula.checkedAt))).toBeNull();
+});
