@@ -1378,5 +1378,20 @@
       "lookupId": "lookup:mediheal:1586",
       "reason": "다음 미처리 추천 ID 139. 동일 국내 단품 사진 및 구매 상세 확인"
     }
-  ]
+  ],
+  "catalogDeployment": {
+    "checkedAt": "2026-12-02T10:47:50+09:00",
+    "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/351",
+    "mergedCommit": "5046548d97650265f95254ac39b0d685d8627f76",
+    "affectedLookupIds": [
+      "lookup:etude:31572",
+      "lookup:carenology:365",
+      "lookup:leaders:1515"
+    ],
+    "status": "failed",
+    "reason": "GitHub Vercel 상태가 failure 및 build-rate-limit을 보고했고 해당 SHA의 운영 배포 레코드가 없음.",
+    "productionUrl": "https://dearsince.vercel.app",
+    "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
+    "nextCheck": "다음 성공한 main 배포가 병합 커밋을 포함하는지 확인하고 운영 카드 구매 링크 3건 검증."
+  }
 }
