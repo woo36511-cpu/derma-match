@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T19:56:37.343Z",
-  "baseCommit": "534c41906406241dc1129d38e4940c5e45084028",
+  "updatedAt": "2026-12-02T21:51:32.373Z",
+  "baseCommit": "526e36854ed93865cbe990b1881b5dcb8cd0d502",
   "queue": [
     {
       "key": "비오투름",
@@ -1899,11 +1899,6 @@
       "exampleLookupId": "listed:14a12d5f453fab9fa7e48b91"
     },
     {
-      "key": "큐어",
-      "brand": "큐어",
-      "exampleLookupId": "listed:dd707c9d321f08b8222fa606"
-    },
-    {
       "key": "큐어레스트",
       "brand": "큐어레스트",
       "exampleLookupId": "lookup:curest:100"
@@ -2385,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "김정문알로에",
+  "nextBrandKey": "나이팅게일",
   "counts": {
-    "queue": 476,
-    "brandsChecked": 11,
+    "queue": 475,
+    "brandsChecked": 14,
     "brandsFullyCovered": 0,
-    "newCandidates": 5,
-    "pendingPublication": 0
+    "newCandidates": 8,
+    "pendingPublication": 8
   },
   "brands": {
     "비오투름": {
@@ -4191,20 +4186,354 @@
         "www 홈페이지 응답 시간 초과. 지정 제품 목록은 끝까지 확인.",
         "별도 국내 유통처 브랜드관 및 사이트맵"
       ]
+    },
+    "김정문알로에": {
+      "brand": "김정문알로에",
+      "aliases": [
+        "큐어",
+        "CURE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "categories": {
+        "cleanser": "공식 스킨케어와 전제품에서 사포나리아·리알로에 폼 기존 ID 2개 확인.",
+        "toner": "모이스트·피토 그린·리알로에 2용량·하이드라 기존 ID. 미스트 분류 대기.",
+        "serum": "피토 그린 세럼 에스·알로에 콜라겐 세럼 누락 2개, 리알로에 포어앰플 기존 ID.",
+        "moisturizer": "릴리프 익스트림·배리어 릴리프·리알로에 젤리·큐어크림 플러스 누락 4개, 용량/버전 보류 별도."
+      },
+      "sources": [
+        {
+          "url": "https://www.cureofficial.com/product/detail.html?product_no=200",
+          "status": "seed_lookup:curealoe:200"
+        },
+        {
+          "url": "https://www.cureofficial.com/product/list.html?cate_no=106",
+          "status": "last_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.cureofficial.com/product/list.html?cate_no=42",
+          "status": "partial",
+          "lastPage": 6,
+          "nextUrl": "https://www.cureofficial.com/product/list.html?cate_no=42&page=7"
+        },
+        {
+          "url": "https://www.cureofficial.com/product/list.html?cate_no=112",
+          "status": "last_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.cureofficial.com/product/list.html?cate_no=105",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.cureofficial.com/sitemap.xml",
+          "status": "http_404"
+        },
+        {
+          "url": "https://minishop.gmarket.co.kr/neodevice/List?Category=100000005&DisplayType=None&SortType=NewlyListed",
+          "status": "last_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://minishop.gmarket.co.kr/neodevice/List?DisplayType=None&SortType=NewlyListed",
+          "lastPage": 1,
+          "status": "partial_total_scope"
+        },
+        {
+          "url": "https://with.gsshop.com/shop/jbp/grandJbp/prd/module.gs?gbn=GB&jbpBrandCd=1000003200&mseq=421964",
+          "status": "indexed_brand_subset"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전제품 7페이지 응답 시간 초과. 다음 조사에서는 새 접근 가능 신호가 생기면 확인.",
+        "공식몰 사이트맵 404.",
+        "G마켓 화장품/향수 2쪽 확인. 전체상품 나머지 목록 및 GS샵 브랜드관 전체 미확인."
+      ],
+      "candidates": [
+        {
+          "name": "김정문알로에 릴리프 크림 익스트림",
+          "brand": "김정문알로에",
+          "brandAlias": "CURE 큐어",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.cureofficial.com/product/50g-%EB%A6%B4%EB%A6%AC%ED%94%84-%ED%81%AC%EB%A6%BC-%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%A6%BC/304/",
+          "sourceProductId": "304",
+          "stockStatus": "listed",
+          "id": "listed:f6b276729eb139f9188546fd",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "name": "김정문알로에 리알로에 젤리 크림",
+          "brand": "김정문알로에",
+          "brandAlias": "CURE 큐어",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.cureofficial.com/product/100ml-%EB%A6%AC%EC%95%8C%EB%A1%9C%EC%97%90-%EC%A0%A4%EB%A6%AC-%ED%81%AC%EB%A6%BC/298/",
+          "sourceProductId": "298",
+          "stockStatus": "listed",
+          "id": "listed:0df2b3a474b8b8bc38a31865",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "name": "김정문알로에 배리어 릴리프 크림",
+          "brand": "김정문알로에",
+          "brandAlias": "CURE 큐어",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.cureofficial.com/product/100ml-%EB%B0%B0%EB%A6%AC%EC%96%B4-%EB%A6%B4%EB%A6%AC%ED%94%84-%ED%81%AC%EB%A6%BC/194/",
+          "sourceProductId": "194",
+          "stockStatus": "listed",
+          "id": "listed:f9e88170d52b1bd4dad75417",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "name": "김정문알로에 큐어크림 플러스",
+          "brand": "김정문알로에",
+          "brandAlias": "CURE 큐어",
+          "category": "moisturizer",
+          "volume": "80g",
+          "listingUrl": "https://www.cureofficial.com/product/80g-%ED%81%90%EC%96%B4%ED%81%AC%EB%A6%BC-%ED%94%8C%EB%9F%AC%EC%8A%A4/691/",
+          "sourceProductId": "691",
+          "stockStatus": "conflicting_official_stock_display",
+          "supportingUrl": "https://item.gmarket.co.kr/Item?goodsCode=4494725763",
+          "id": "listed:6bc49fd762a94972b01bfeef",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "name": "김정문알로에 피토 그린 세럼 에스",
+          "brand": "김정문알로에",
+          "brandAlias": "CURE 큐어",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.cureofficial.com/product/50ml-%ED%94%BC%ED%86%A0-%EA%B7%B8%EB%A6%B0-%EC%84%B8%EB%9F%BC-%EC%97%90%EC%8A%A4/226/",
+          "sourceProductId": "226",
+          "stockStatus": "listed",
+          "id": "listed:3757e8543c0879a531fa86d2",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "name": "김정문알로에 알로에 콜라겐 세럼",
+          "brand": "김정문알로에",
+          "brandAlias": "CURE 큐어",
+          "category": "serum",
+          "volume": "30g",
+          "listingUrl": "https://www.cureofficial.com/product/30g-%EC%95%8C%EB%A1%9C%EC%97%90-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%84%B8%EB%9F%BC/175/",
+          "sourceProductId": "175",
+          "stockStatus": "listed",
+          "id": "listed:c144e780209095d5fd9bf8d8",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "brand": "김정문알로에",
+          "category": "moisturizer",
+          "sourceProductId": "216",
+          "name": "큐어 안티에이징 크림S",
+          "listingUrl": "https://www.cureofficial.com/product/detail.html?product_no=216",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "공식몰 SKU 216의 50ml와 일부 유통처 50g 표기가 같은 버전인지 확인 필요. SKU 398은 2개 묶음."
+        },
+        {
+          "brand": "김정문알로에",
+          "category": "moisturizer",
+          "sourceProductId": "171",
+          "name": "리알로에 수딩젤 150ml",
+          "listingUrl": "https://www.cureofficial.com/product/detail.html?product_no=171",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "얼굴과 몸 사용은 국내 공식 판매처에서 확인. 공식몰의 페이지 요약과 본문에 알로에 함량 표기가 달라 현행 단품 버전 확인 필요."
+        },
+        {
+          "brand": "김정문알로에",
+          "category": "toner",
+          "sourceProductId": "860",
+          "name": "피토 PDRN 글로우 세럼 미스트 100ml",
+          "listingUrl": "https://www.cureofficial.com/product/detail.html?product_no=860",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "수집기는 토너로 분류했으나 공식 제품 유형은 세럼 미스트. 토너/세럼 범위 적합 근거 확인 필요."
+        },
+        {
+          "brand": "김정문알로에",
+          "category": "moisturizer",
+          "sourceProductId": "2510467873",
+          "name": "큐어 시그니처 3X 크림 50ml",
+          "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=2510467873",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "현행 시그니처 크림 및 기존 큐어 크림 SKU와 버전·제형 일치 여부 확인 필요."
+        },
+        {
+          "brand": "김정문알로에",
+          "category": "moisturizer",
+          "sourceProductId": "2511615365",
+          "name": "큐어 에센셜 크림 50ml",
+          "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=2511615365",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "판매자가 리뉴얼로 표시한 2개 구성. 동일 국내 본품과 단품의 제조 SKU 확인 필요."
+        }
+      ]
+    },
+    "나노레시피": {
+      "brand": "나노레시피",
+      "aliases": [
+        "NANO RECIPE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "categories": {
+        "cleanser": "공개 색인에서 확인된 단품 없음.",
+        "toner": "카밍 부스터 토너 100ml 누락.",
+        "serum": "카탈로그 앰플 5개는 기존 ID 유지. DIY 첨가 원료는 신규 후보에서 제외.",
+        "moisturizer": "카밍 부스터 로션 100ml 누락."
+      },
+      "sources": [
+        {
+          "url": "https://nanorecipe.com/category/all",
+          "status": "pagination_unconfirmed"
+        },
+        {
+          "url": "https://nanorecipe.com/category/%ED%86%A0%EB%84%88?type=category",
+          "status": "indexed_category"
+        },
+        {
+          "url": "https://nanorecipe.com/sitemap.xml",
+          "status": "access_unverified"
+        },
+        {
+          "url": "https://www.coupang.com/np/products/brand-shop?brandName=%EB%82%98%EB%85%B8%EB%A0%88%EC%8B%9C%ED%94%BC",
+          "status": "robots_blocked_public_index_only"
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 공개 색인에서 두 국내 단품 구매 페이지 확인. 공식 전체/분류 페이지의 마지막 페이지와 사이트맵 범위는 미확인.",
+        "쿠팡 브랜드관 직접 조회 제한."
+      ],
+      "candidates": [
+        {
+          "name": "나노레시피 카밍 부스터 토너",
+          "brand": "나노레시피",
+          "brandAlias": "NANO RECIPE",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://nanorecipe.com/products/%EC%B9%B4%EB%B0%8D-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%86%A0%EB%84%88-100ml",
+          "sourceProductId": "카밍-부스터-토너-100ml",
+          "stockStatus": "listed",
+          "id": "listed:64ac818ccf27123fcc59e56f",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        },
+        {
+          "name": "나노레시피 카밍 부스터 로션",
+          "brand": "나노레시피",
+          "brandAlias": "NANO RECIPE",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://nanorecipe.com/products/2227801966",
+          "sourceProductId": "2227801966",
+          "stockStatus": "listed",
+          "id": "listed:7b24d948aeda1299955b3120",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 410,
+          "prHead": "873ffecc4f5172362a932dc043050510fa90dc64"
+        }
+      ]
+    },
+    "나린플라": {
+      "brand": "나린플라",
+      "aliases": [
+        "NARINFLA"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "categories": {
+        "cleanser": "속건조 전용 보습 클렌징 젤 SKU 13 기존 ID.",
+        "toner": "공식몰 전체상품과 사이트맵에 해당 단품 없음.",
+        "serum": "3F 부스터·리페어 톤업·아쿠아 필링 기존 ID 12/72/65. 유통처 30ml 대조 대기.",
+        "moisturizer": "공식 SKU 24 인텐시브 테라피 3F 크림과 기존 이름 EGF 고밀도 크림 동일 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://narinfla.com/category/%EB%AA%A8%EB%93%A0%EC%A0%9C%ED%92%88/24/",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://narinfla.com/sitemap.xml",
+          "status": "checked"
+        },
+        {
+          "url": "https://www.coupang.com/np/search?q=%EB%82%98%EB%A6%B0%ED%94%8C%EB%9D%BC",
+          "status": "robots_blocked_public_index_only"
+        }
+      ],
+      "unconfirmed": [
+        "공식 목록·사이트맵 확인. 쿠팡 브랜드 범위는 직접 확인 제한. 정기배송 SKU 109~114 및 세트는 별도 제품으로 추가하지 않음."
+      ],
+      "candidates": [
+        {
+          "brand": "나린플라",
+          "category": "serum",
+          "sourceProductId": "8065669294",
+          "name": "리프팅 부스터 고함량 앰플 30ml",
+          "listingUrl": "https://www.coupang.com/vp/products/8065669294",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "공식 3F 50ml 및 기존 lookup:narinfla:12와 구형·현행 관계 확인 필요. 쿠팡 직접 조회 제한."
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T19:56:37.343Z",
+    "checkedAt": "2026-12-02T21:51:32.373Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "534c41906406241dc1129d38e4940c5e45084028",
-    "newlyMerged": 51,
-    "productionVerified": 48,
+    "newlyMerged": 0,
+    "productionVerified": 0,
     "deploymentStatus": "verified",
-    "newPr": 406,
-    "newPrHead": "f9d5bab5efc33587baf29efdc67b38caf2f9d20e",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 5,
+    "newPr": 410,
+    "newPrHead": "873ffecc4f5172362a932dc043050510fa90dc64",
+    "newPrStatus": "pr_open",
+    "newlySubmitted": 8,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
     "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
     "mergeCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b",
@@ -4238,5 +4567,16 @@
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
+  },
+  "lastBatch": {
+    "checkedBrands": [
+      "김정문알로에",
+      "나노레시피",
+      "나린플라"
+    ],
+    "eligibleCandidates": 8,
+    "identityPending": 6,
+    "pr": 410,
+    "nextBrandKey": "나이팅게일"
   }
 }
