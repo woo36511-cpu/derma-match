@@ -6737,6 +6737,139 @@
       "reason": "국내 공식 고시의 50mL 단품을 SKU 54에 연결해 전성분 28개를 기록했다. 전성분 지문에는 성분명 뒤의 유래 각주 별표를 제외했다. 국내 판매명에 세럼이 있으나 제품 용기에 별도 얼굴용 로션 제형 표기가 있어 제품 분류는 후속 검수 대상이다. SKU 568의 75mL와 해외 판매판은 이 기록에 합치지 않았다."
     },
     {
+      "id": "paulaschoice:118ml-kr",
+      "name": "폴라초이스 스킨퍼펙팅 바하 리퀴드 엑스폴리언트",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": null,
+        "volume": "118ml",
+        "formulaSha256": "909d11c2314202a2592af872c0baea31273cce08a3af0bc012670f714661fe95",
+        "label": "국내 118mL 단품의 잉글우드랩코리아 제조·폴라초이스 코리아 책임판매 표시 전성분 21개. 살리실릭애씨드 0.5%.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://www.kurly.com/goods/5056172",
+          "checkedAt": "2026-12-02",
+          "status": "국내 118mL 단품의 용량·얼굴용 리퀴드 각질제거제·전체 21개·기능성 해당 없음 고시."
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&fasterDeliveryYn=false&fromBottomLayer=true&goodsCode=4829575801&isNew=true",
+          "checkedAt": "2026-12-02",
+          "status": "동일 118mL 판매 고시의 제조국 대한민국·제조업자·책임판매업자·전성분 배열이 단품 고시와 일치."
+        },
+        {
+          "url": "https://www.paulaschoice.co.kr/paulas-choice-skincare/313-3131.html",
+          "checkedAt": "2026-12-02",
+          "status": "브랜드 국내 상품 식별 참고. 현재 공식 페이지 본문에서 전성분 고시를 읽지 못함."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245794",
+          "checkedAt": "2026-12-02",
+          "status": "관련 국내 판매 항목은 118mL 본품과 30mL 증정품 기획. 출고 본품 라벨은 미확인."
+        },
+        {
+          "url": "https://themaric.kr/p/A000000245794/",
+          "checkedAt": "2026-12-02",
+          "status": "판매 기획의 제3자 GTIN 후보 8809799481388. 단품 GTIN으로 사용하지 않음."
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1/results?gtin=8809799481388",
+          "checkedAt": "2026-12-02",
+          "status": "해당 기획 관측 코드의 공식 업체·용량 결과 미확인."
+        }
+      ],
+      "reason": "관련 candidateId=oy-A000000245794, sourceKey=oliveyoung:A000000245794. 국내 118mL 단품의 판매 고시 2곳을 대조해 제품명·용량·전성분 21개 배열을 확인했다. 해외판의 농도·배합, 30mL 증정품 및 개별 기획 출고 처방을 합치지 않는다. 본품 뒷면 라벨 또는 책임판매업자 매핑을 확보한 뒤 기획 판매 항목을 연결한다."
+    },
+    {
+      "id": "lookup:torriden:2269",
+      "name": "토리든 다이브인 저분자 히알루론산 토너",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "2269",
+        "volume": "300ml",
+        "formulaSha256": "e23b7a5dc884403818764f0ed337287cbfd4e83e273e38ce37b16e74a4fb328d",
+        "label": "토리든 공식 NEW 300mL 단품. ㈜에이텍 제조·㈜토리든 책임판매로 고시된 리뉴얼 전성분 23개.",
+        "changed": true
+      },
+      "sources": [
+        {
+          "url": "https://torriden.com/goods/goods_view.php?goodsNo=2269",
+          "checkedAt": "2026-12-02",
+          "status": "공식 국내 SKU 2269의 NEW 300mL 토너 단품 및 구매 상세 확인."
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000056812704&salestrNo=6005&siteNo=6004",
+          "checkedAt": "2026-12-02",
+          "status": "㈜토리든이 위탁판매자로 직접 올린 동일 NEW 300mL 단품의 23개 전체 고시, 제조·책임판매업자 및 기능성 해당 없음 확인."
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=66919058",
+          "checkedAt": "2026-12-02",
+          "status": "리뉴얼 안내와 주문 시점에 따라 리뉴얼 전 제품이 발송될 수 있다는 고지 확인."
+        },
+        {
+          "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=274848000018",
+          "checkedAt": "2026-12-02",
+          "status": "동일 이름·용량의 별도 표시에서 하이드롤라이즈드하이알루로닉애씨드 100ppm 목록 확인. NEW 단품의 200ppm 및 엑토인 표기와 다름."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000258293",
+          "checkedAt": "2026-12-02",
+          "status": "발견 판매 항목은 NEW 300mL 본품과 100mL 구성. 본품의 실제 출고 라벨과 증정품 처방은 미확인."
+        }
+      ],
+      "reason": "관련 candidateId=oy-A000000258293, sourceKey=oliveyoung:A000000258293. 토리든의 국내 공식 NEW 300mL 상품을 같은 브랜드가 위탁판매하는 NEW 300mL 전체 전성분 고시에 연결했다. 리뉴얼 전후 표기가 달라 새 단품에만 23개 배열을 기록했다. 100mL와 올리브영 기획의 실제 출고 처방은 확인 대기다."
+    },
+    {
+      "id": "lookup:mediheal:1731",
+      "name": "메디힐 마데카소사이드 수분 선세럼 흔적 리페어",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "1731",
+        "volume": "50g",
+        "formulaSha256": "c668801ecc77c30567b6b53c7ee64f3cfe1c8e9428655525a564bf075e0cec93",
+        "label": "엘앤피코스메틱 책임판매·코스맥스 제조 국내 50g 단품. 공식 전성분 64개 및 전면 SPF50+ PA++++.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%88%98%EB%B6%84-%EC%84%A0%EC%84%B8%EB%9F%BC-%ED%9D%94%EC%A0%81-%EB%A6%AC%ED%8E%98%EC%96%B4/1731/",
+          "checkedAt": "2026-12-02",
+          "status": "국내 공식 1731의 50g·국내 제조·책임판매업자·표시 전성분 64개와 미백·주름개선·자외선차단 기능성 고시 확인."
+        },
+        {
+          "url": "https://with.gsshop.com/prd/prd.gs?lseq=421970&prdid=1091208243",
+          "checkedAt": "2026-12-02",
+          "status": "동일 이름·용량·국내 제조 및 책임판매업자의 표시 전성분 64개 순서가 공식몰과 동일."
+        },
+        {
+          "url": "https://www.medihealshop.com/web/product/big/202603/ac598c6dea5e23803caf54d27a57eeac.jpg",
+          "checkedAt": "2026-12-02",
+          "status": "판매 상태 인계에 기록된 국내 SKU 1731의 공식 전면 SPF50+ PA++++ 표시 근거."
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/1b4a234182478a9db4b2a8e4d18ac0041a4ff697/data/catalog-evidence-handoff.json",
+          "checkedAt": "2026-12-02",
+          "status": "같은 50g SKU 식별 및 전면 표시 근거를 재사용. 원문 표시 64개의 LF 지문이 인계와 일치."
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDB01",
+          "checkedAt": "2026-12-02",
+          "status": "공개 기능성 심사에서 해당 국내 SKU에 연결되는 개별 품목 번호 미확인."
+        },
+        {
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBDC01",
+          "checkedAt": "2026-12-02",
+          "status": "공개 기능성 보고에서 해당 국내 SKU에 연결되는 개별 품목 번호 미확인."
+        }
+      ],
+      "reason": "공식 상세의 50g 1731과 국내 판매처 고시를 대조해 전체 64개와 공식 전면 SPF50+ PA++++ 표기를 연결했다. 별도 15g SKU 1758의 보조 비교 자료는 50g과 합치지 않는다. 식약처 개별 심사·보고 번호는 미확인이다."
+    },
+    {
       "id": "lookup:bioderma:1332",
       "name": "바이오더마 센시비오 디펜시브 세럼",
       "checkedAt": "2026-12-02",
