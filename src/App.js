@@ -29,6 +29,7 @@ import { SimpleCareScreen } from "./screens/SimpleCareScreen";
 import { RoutineProductLookup } from "./components/RoutineProductLookup";
 import { RoutineSafetyNotice } from "./components/RoutineSafetyNotice";
 import { requestedRoutineSlots } from "./data/routineSurveyContext";
+import { getRecheckExperienceProducts } from "./utils/recheckProductExperience";
 
 export default function App() {
   const supportDialog = useRef(null);
@@ -374,6 +375,8 @@ export default function App() {
             key={account.user?.id ?? "guest"}
             experienceUserId={account.user?.is_anonymous ? null : account.user?.id}
             experienceSkinProfile={followUpSurveyResult}
+            experienceProducts={account.user?.id && !account.user.is_anonymous
+              ? getRecheckExperienceProducts(currentRoutine.entries, feedbackTargetProducts, productUsageFeedback) : []}
             questions={feedbackQuestionsForSkin}
             feedbackSurveyAnswers={feedbackSurveyAnswers}
             handleFeedbackSurveyAnswer={handleFeedbackSurveyAnswer}

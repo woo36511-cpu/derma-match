@@ -15,6 +15,8 @@ async function main() {
       create table auth.users(id uuid primary key);
       create function auth.uid() returns uuid language sql stable as
         $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
+      create function auth.jwt() returns jsonb language sql stable as
+        $$ select coalesce(nullif(current_setting('request.jwt.claims', true), ''), '{}')::jsonb $$;
       grant usage on schema auth to authenticated;
       insert into auth.users values ('${alice}'), ('${bob}');
     `);
@@ -132,6 +134,56 @@ async function main() {
     assert.equal((await db.query("delete from public.aestura_experience_pilot where user_id = $1 returning user_id", [alice])).rows.length, 1);
     await db.exec("reset role; set role service_role;");
     assert.deepEqual((await db.query("select purchase_source from public.aestura_experience_pilot_summary where not profile_breakdown")).rows, [{ purchase_source: "coupang" }]);
+
+    await db.exec("reset role;");
+    await db.exec(fs.readFileSync("supabase/migrations/20261202052435_recheck_product_experiences.sql", "utf8"));
+    const saveProducts = (id, responses, consent = "product-experience-v1") => db.query(
+      "select public.save_product_experiences($1::uuid, $2::jsonb, 0::smallint, 6::smallint, 'adaptive-skin-axes-v3', $3)",
+      [id, JSON.stringify(responses), consent],
+    );
+    const withdrawProducts = id => db.query("select public.withdraw_product_experiences($1::uuid)", [id]);
+    const readProducts = () => db.query("select * from public.recheck_product_experiences order by product_id, volume");
+    const cleanser = { product_id: "56", volume: "150ml", category: "cleanser", purchase_source: "coupang", tightness: 1 };
+    const cream = { product_id: "lookup:somebrand:100", volume: "50ml", category: "moisturizer", purchase_source: "official_link",
+      lightweight: -1, catalog_formula_checked_at: "2026-12-02T00:00:00Z" };
+    await asUser(alice);
+    await saveProducts(alice, [cleanser, cream]);
+    await saveProducts(alice, [{ ...cleanser, tightness: -1 }, { ...cleanser, volume: "60ml" }]);
+    await assert.rejects(saveProducts(alice, [{ ...cream, volume: "30ml" }, { ...cream, tightness: 1 }]), { code: "23514" });
+    await assert.rejects(saveProducts(alice, [{ ...cleanser, product_id: "manual:my-product" }]), { code: "23514" });
+    await assert.rejects(saveProducts(alice, [cleanser], "not-consented"), { code: "23514" });
+    await assert.rejects(saveProducts(bob, [cleanser]), { code: "42501" });
+    await assert.rejects(withdrawProducts(bob), { code: "42501" });
+    await assert.rejects(db.query("select * from public.recheck_product_experience_summary"), { code: "42501" });
+    const ownProducts = (await readProducts()).rows;
+    assert.deepEqual(ownProducts.map(row => [row.product_id, row.volume, row.tightness]), [
+      ["56", "150ml", -1], ["56", "60ml", 1], ["lookup:somebrand:100", "50ml", null],
+    ], "batch failures leave prior rows intact, and corrections only replace the same product and volume");
+    await asUser(bob);
+    assert.equal((await readProducts()).rows.length, 0);
+    await db.query("select set_config('request.jwt.claims', $1, false)", ['{"is_anonymous":true}']);
+    await assert.rejects(saveProducts(bob, [cleanser]), { code: "42501" });
+    await assert.rejects(withdrawProducts(bob), { code: "42501" });
+    await db.query("select set_config('request.jwt.claims', '{}', false)");
+    await saveProducts(bob, [cleanser, { ...cream, volume: null, catalog_formula_checked_at: null }]);
+    await db.exec("reset role; set role anon;");
+    await assert.rejects(saveProducts(alice, [cleanser]), { code: "42501" });
+    await db.exec("reset role; set role service_role;");
+    const summaries = (await db.query("select * from public.recheck_product_experience_summary where profile_breakdown")).rows;
+    const shared = summaries.find(row => row.product_id === "56" && row.volume === "150ml");
+    assert.equal(Number(shared.respondent_accounts), 2);
+    assert.equal(Number(shared.felt_tightness), 1);
+    assert.equal(Number(shared.no_tightness), 1);
+    assert.equal(shared.dryness, 0);
+    assert.equal(shared.verified_formula_version, null);
+    assert.ok(summaries.some(row => row.product_id === cream.product_id && row.volume === null && row.catalog_formula_checked_at === null));
+    assert.ok(summaries.some(row => row.product_id === cream.product_id && row.volume === cream.volume && row.catalog_formula_checked_at));
+    await asUser(bob);
+    await withdrawProducts(bob);
+    assert.equal((await readProducts()).rows.length, 0);
+    assert.equal((await db.query("select * from public.aestura_experience_pilot")).rows.length, 0);
+    await asUser(alice);
+    assert.equal((await readProducts()).rows.length, 3);
 
     const daysAgo = days => new Date(Date.now() - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({
