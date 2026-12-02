@@ -372,6 +372,13 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "christina" && (["55", "83", "115", "139"].includes(id) || /임박\s*할인/u.test(name))) return null;
   // The Korean Fromrier detail identifies 46 as a BB product despite its ampoule title.
   if (storeKey === "fromrier" && (["34", "46"].includes(id) || /(?:^|\s)비비(?:\s|$)/u.test(name))) return null;
+  // Yon-Ka Korea separates face cleanser, toner and serum from eye care and gift sets.
+  if (storeKey === "yonka") {
+    if (["41", "75", "77", "100"].includes(id) || /듀오|트리오/u.test(name)) return null;
+    name = name.replace(/^(.*\d+(?:\.\d+)?\s*ml)\s+-\s+.*이미지$/iu, "$1");
+    name = name.replace(/^((?:래|젤) 네또양)(\s+\d+(?:\.\d+)?\s*ml)\s+-\s+.+$/iu, "$1$2");
+    if (id === "45") name = name.replace(/^(셀룰라 코드\s+30\s*ml)\s+세럼\s+-\s+.*이미지$/iu, "$1");
+  }
   // The expanded Belif list also contains a separate baby line, pads and sticks.
   if (storeKey === "belif" && (id === "1128" || /해피\s*보|패드|선\s*스틱/u.test(name))) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
@@ -415,6 +422,12 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   if (storeKey === "phymongshe" && /마일더 하이드로 썬 에센스|에어러블 썬 모이스처/u.test(name)) category = "sunscreen";
   if (storeKey === "theskinhouse" && /선블럭/u.test(name)) category = "sunscreen";
   if (storeKey === "fromrier" && id === "22" && /시카 워터 선\s*앰플/u.test(name)) category = "sunscreen";
+  if (storeKey === "yonka") {
+    if (["11", "12", "13", "14"].includes(id) && /^(?:래|젤)\s*네또양$/u.test(name)) category = "cleanser";
+    if (["28", "29", "30", "31", "32"].includes(id) && /^로션\s*(?:용카|yk)/iu.test(name)) category = "toner";
+    if (id === "42" && /^일릭서 바이탈$/u.test(name)) category = "serum";
+    if (id === "45" && /^셀룰라 코드$/u.test(name)) category = "serum";
+  }
   if (storeKey === "logicallyskin" && /하이드로 멀티쉴드 선에센스|프로페셔널 선블록/u.test(name)) category = "sunscreen";
   if (storeKey === "dweather") {
     if (/레스큐리프 블루 레인 드롭$/u.test(name)) category = "serum";

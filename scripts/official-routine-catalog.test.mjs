@@ -26,6 +26,20 @@ test("facial catalog rejects identifiable baby, scalp and diaper products", () =
   assert.deepEqual(extractOfficialListings(html, "goongbe", store).map(p => p.id), ["lookup:goongbe:1"]);
 });
 
+test("Yon-Ka follows the Korean facial categories for cleanser, toner and serum", async () => {
+  const store = (await loadCatalogStores(stores)).yonka;
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(11, "래 네또양 200ml - 얼굴 세정") + row(12, "래 네또양 75ml") +
+    row(28, "로션 용카 PS 200ml") + row(42, "일릭서 바이탈 30ml - 3중 보습 및 탄력 개선 세럼 이미지") +
+    row(45, "셀룰라 코드 30ml 세럼 - 프리미엄 패키지 이미지") +
+    row(41, "에멀전 퓨어 50ml") + row(75, "아이 크림 15ml") + row(109, "이드라 넘버원 세럼 크림 듀오");
+  assert.deepEqual(extractOfficialListings(html, "yonka", store).map(({ id, category, volume }) => [id, category, volume]), [
+    ["lookup:yonka:11", "cleanser", "200ml"], ["lookup:yonka:12", "cleanser", "75ml"],
+    ["lookup:yonka:28", "toner", "200ml"], ["lookup:yonka:42", "serum", "30ml"],
+    ["lookup:yonka:45", "serum", "30ml"],
+  ]);
+});
+
 test("Dr. Hauschka keeps individual facial SKUs and omits bundles and conflicting sizes", async () => {
   const store = (await loadCatalogStores(stores)).drhauschka;
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
