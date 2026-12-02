@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:40:46.379Z",
+  "updatedAt": "2026-12-02T18:48:30.098Z",
   "baseCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b",
   "queue": [
     {
@@ -32,11 +32,6 @@
       "key": "구달",
       "brand": "구달",
       "exampleLookupId": "lookup:goodal:0000005767"
-    },
-    {
-      "key": "궁중비책",
-      "brand": "궁중비책",
-      "exampleLookupId": "lookup:goongbe:126"
     },
     {
       "key": "그라펜",
@@ -882,11 +877,6 @@
       "key": "벤튼",
       "brand": "벤튼",
       "exampleLookupId": "lookup:benton:107"
-    },
-    {
-      "key": "벨라수",
-      "brand": "벨라수",
-      "exampleLookupId": "listed:11b2960a744591a1a6707411"
     },
     {
       "key": "벨프리모",
@@ -2382,16 +2372,26 @@
       "key": "vt",
       "brand": "VT",
       "exampleLookupId": "listed:3c1151c5175161045d57dc4e"
+    },
+    {
+      "key": "코스드바하",
+      "brand": "코스드바하",
+      "exampleLookupId": 13
+    },
+    {
+      "key": "바이위시트렌드",
+      "brand": "바이위시트렌드",
+      "exampleLookupId": 50
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "궁중비책",
+  "nextBrandKey": "글로오아시스",
   "counts": {
     "queue": 476,
-    "brandsChecked": 6,
+    "brandsChecked": 8,
     "brandsFullyCovered": 0,
-    "newCandidates": 17,
-    "pendingPublication": 17
+    "newCandidates": 29,
+    "pendingPublication": 46
   },
   "brands": {
     "비오투름": {
@@ -3012,22 +3012,682 @@
           "prHead": "5ed702cafcb64c1d6b34c0ba5ae10170295420df"
         }
       ]
+    },
+    "궁중비책": {
+      "brand": "궁중비책",
+      "status": "out_of_queue",
+      "checkedAt": "2026-12-03",
+      "reason": "카탈로그 원본 등록 상품은 유아·키즈용이며 성인 얼굴용 검색 필터 통과 상품 없음.",
+      "categories": {
+        "cleanser": "확인 범위의 버블 클렌저는 키즈용",
+        "toner": "맘·스킨케어 공개 목록에서 성인 얼굴용 토너 확인 근거 없음",
+        "serum": "기존 수딩 세럼은 프리뮨 유아용",
+        "moisturizer": "프리뮨·키즈 및 아기용 보습 라인"
+      },
+      "sources": [
+        {
+          "url": "https://goongbe.com/product/list.html?cate_no=57",
+          "lastPage": 1,
+          "status": "limited_list"
+        },
+        {
+          "url": "https://goongbe.com/sitemap.xml",
+          "lastPage": null,
+          "status": "330_xml_links_checked"
+        }
+      ],
+      "unconfirmed": [
+        "맘 필터의 동적 전체 상품은 미확인. 검색 등록 대기열에서는 제외."
+      ]
+    },
+    "그라펜": {
+      "brand": "그라펜",
+      "aliases": [
+        "GRAFEN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "sources": [
+        {
+          "url": "https://www.grafen.co.kr/product/list.html?cate_no=237",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.grafen.co.kr/product/list.html?cate_no=385",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.grafen.co.kr/product/list.html?cate_no=221",
+          "lastPage": null,
+          "status": "http_503"
+        },
+        {
+          "url": "https://www.grafen.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "103_xml_links_checked"
+        }
+      ],
+      "categories": {
+        "cleanser": "공개 스킨케어의 딥 클렌징 스크러버는 도구. 전제품 페이지 미확인.",
+        "toner": "포어 올킬 미스트 토너 120ml 기존 ID 확인.",
+        "serum": "포어 올킬 타이트닝 30ml·카밍 그린 50ml 기존 검색 확인.",
+        "moisturizer": "카밍 그린 150ml의 두 공식 SKU, 포어 올킬 95ml+50ml 기획 식별 대기."
+      },
+      "held": [
+        {
+          "name": "그라펜 카밍 그린 로션",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductIds": [
+            "375",
+            "759"
+          ],
+          "urls": [
+            "https://www.grafen.co.kr/product/detail.html?product_no=375",
+            "https://www.grafen.co.kr/product/detail.html?product_no=759"
+          ],
+          "status": "version_match_pending",
+          "reason": "동일 상품명·용량이나 공식 상세 이미지 경로가 다름."
+        },
+        {
+          "name": "그라펜 포어 올킬 로션",
+          "category": "moisturizer",
+          "sourceProductId": "850",
+          "url": "https://www.grafen.co.kr/product/detail.html?product_no=850",
+          "status": "set_only_seen",
+          "reason": "공식몰 95ml+50ml 기획. 본품 단품과 버전 대조 필요."
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 전체상품 503",
+        "국내 유통처 전수 목록"
+      ]
+    },
+    "그레이멜린": {
+      "brand": "그레이멜린",
+      "aliases": [
+        "GRAYMELIN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "sources": [
+        {
+          "url": "https://www.graymelin.com/category/product/54/",
+          "lastPage": 7
+        },
+        {
+          "url": "https://www.graymelin.com/category/클렌징/61/",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.graymelin.com/category/토너·에멀젼/55/",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.graymelin.com/category/세럼·앰플/56/",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.graymelin.com/category/크림/57/",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.graymelin.com/sitemap.xml",
+          "lastPage": null,
+          "status": "120_xml_links_checked"
+        }
+      ],
+      "categories": {
+        "cleanser": "아르간 폼클렌징 300ml 신규 확인. 카놀라·그린라이트 등 기존 ID 유지.",
+        "toner": "신규 8개 단품 확인.",
+        "serum": "신규 12개 단품 확인.",
+        "moisturizer": "신규 8개 크림·에멀젼 확인."
+      },
+      "candidates": [
+        {
+          "id": "listed:36303b3e7eae5e7cda677340",
+          "name": "그레이멜린 아르간 폼클렌징",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "cleanser",
+          "volume": "300ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%95%84%EB%A5%B4%EA%B0%84-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-300ml-%EA%B3%A0%EB%B3%B4%EC%8A%B5/541/",
+          "sourceProductId": "541",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:ae4de816b2e3675daca69770",
+          "name": "그레이멜린 아스타잔틴스템셀 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "130ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%95%84%EC%8A%A4%ED%83%80%EC%9E%94%ED%8B%B4%EC%8A%A4%ED%85%9C%EC%85%80-%ED%86%A0%EB%84%88-%ED%83%84%EB%A0%A5%EC%BC%80%EC%96%B4/148/",
+          "sourceProductId": "148",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:e5db32e20d0e3f407db21f9b",
+          "name": "그레이멜린 센텔라 리제너레이션 내추럴 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "130ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%84%BC%ED%85%94%EB%9D%BC-%EB%A6%AC%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%EC%85%98-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%86%A0%EB%84%88-%EA%B8%B4%EA%B8%89%EC%A7%84%EC%A0%95/207/",
+          "sourceProductId": "207",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:23e1fcdd4f9ebe72381b1633",
+          "name": "그레이멜린 옐로우푸드 대용량 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "500ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%98%90%EB%A1%9C%EC%9A%B0%ED%91%B8%EB%93%9C-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%86%A0%EB%84%88-500ml-%EB%AF%B8%EB%B0%B1%EA%B4%91%EC%B1%84/362/",
+          "sourceProductId": "362",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:ee3a602566f1a962e9a9a439",
+          "name": "그레이멜린 갈락토미세스 멀티 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.graymelin.com/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EB%AF%B8%EC%84%B8%EC%8A%A4-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-%EB%A7%A4%EB%81%88%EA%B2%B0%EA%B4%91/368/",
+          "sourceProductId": "368",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:4b739d0dd75e5cecf06084ec",
+          "name": "그레이멜린 비피다 밸런싱 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%B9%84%ED%94%BC%EB%8B%A4-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88-%EC%9E%A5%EB%B2%BD%EA%B0%95%ED%99%94/370/",
+          "sourceProductId": "370",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:48f4581f941c87d62bdc16cf",
+          "name": "그레이멜린 레드푸드 대용량 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "500ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%A0%88%EB%93%9C%ED%91%B8%EB%93%9C-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%86%A0%EB%84%88-500ml-%EB%AA%A8%EA%B3%B5%ED%83%84%EB%A0%A5/373/",
+          "sourceProductId": "373",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:67ed0599f2d57b982a375fa9",
+          "name": "그레이멜린 라이스 마일드 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%ED%86%A0%EB%84%88-%EC%8C%80%EC%95%8C%EA%B2%B0%EA%B4%91/526/",
+          "sourceProductId": "526",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:af1e2d75e6c4feb2a1d14392",
+          "name": "그레이멜린 시카 토너",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%8B%9C%EC%B9%B4-%ED%86%A0%EB%84%88-%EC%A7%84%EC%A0%95%EC%9E%A5%EB%B2%BD/558/",
+          "sourceProductId": "558",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:64a27466449275eede07dce1",
+          "name": "그레이멜린 비피다 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%B9%84%ED%94%BC%EB%8B%A4-%EC%84%B8%EB%9F%BC-%EC%9E%A5%EB%B2%BD%EA%B0%95%ED%99%94/124/",
+          "sourceProductId": "124",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:f7845a03adee0db588aa5abc",
+          "name": "그레이멜린 히알루론산 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%84%B8%EB%9F%BC-%EC%88%98%EB%B6%84%EB%B3%B4%EC%8A%B5/136/",
+          "sourceProductId": "136",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:d9ba95afc626acbaf295cbc4",
+          "name": "그레이멜린 아스타잔틴스템셀 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%95%84%EC%8A%A4%ED%83%80%EC%9E%94%ED%8B%B4%EC%8A%A4%ED%85%9C%EC%85%80-%EC%84%B8%EB%9F%BC-%ED%83%84%EB%A0%A5%EC%BC%80%EC%96%B4/138/",
+          "sourceProductId": "138",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:69b312ecb449199e12591e7c",
+          "name": "그레이멜린 그린푸드 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EA%B7%B8%EB%A6%B0%ED%91%B8%EB%93%9C-%EC%84%B8%EB%9F%BC-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95/338/",
+          "sourceProductId": "338",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:d028ff169931dbd490afc6be",
+          "name": "그레이멜린 옐로우푸드 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%98%90%EB%A1%9C%EC%9A%B0%ED%91%B8%EB%93%9C-%EC%84%B8%EB%9F%BC-%EB%AF%B8%EB%B0%B1%EA%B4%91%EC%B1%84/363/",
+          "sourceProductId": "363",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:09ed1532d83ace6cb45e23b4",
+          "name": "그레이멜린 마데카소사이드 앰플",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%A7%91%EC%A4%91%EC%A7%84%EC%A0%95/366/",
+          "sourceProductId": "366",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:2ba6ecf28357c4264b64efb8",
+          "name": "그레이멜린 멀티 펩타이드 앰플",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%A9%80%ED%8B%B0-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%ED%83%84%EB%A0%A5%EC%B6%A9%EC%A0%84/367/",
+          "sourceProductId": "367",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:a718b794bde2b2a549e3bded",
+          "name": "그레이멜린 레드푸드 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%A0%88%EB%93%9C%ED%91%B8%EB%93%9C-%EC%84%B8%EB%9F%BC-%EB%AA%A8%EA%B3%B5%ED%83%84%EB%A0%A5/374/",
+          "sourceProductId": "374",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:ec69f7f73671f44702606c0a",
+          "name": "그레이멜린 갈락토세라 리턴 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EC%84%B8%EB%9D%BC-%EB%A6%AC%ED%84%B4-%EC%84%B8%EB%9F%BC-%EB%B0%B8%EB%9F%B0%EC%8A%A4%EC%BC%80%EC%96%B4/389/",
+          "sourceProductId": "389",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:48c035fa8c66b607f7e5edcc",
+          "name": "그레이멜린 쑥 퓨어 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%91%A5-%ED%93%A8%EC%96%B4-%EC%84%B8%EB%9F%BC-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95/514/",
+          "sourceProductId": "514",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:adf6c705d60089fe06eb8284",
+          "name": "그레이멜린 레티놀 세럼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%A0%88%ED%8B%B0%EB%86%80-%EC%84%B8%EB%9F%BC-%EB%A7%A4%EB%81%88%ED%83%84%EB%A0%A5/534/",
+          "sourceProductId": "534",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:4e167f24737c0cad515770f6",
+          "name": "그레이멜린 쑥 퓨어 에센스",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%91%A5-%ED%93%A8%EC%96%B4-%EC%97%90%EC%84%BC%EC%8A%A4-%EC%A7%91%EC%A4%91%EC%A7%84%EC%A0%95/542/",
+          "sourceProductId": "542",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:82e41bbb26e8f5f8893b7322",
+          "name": "그레이멜린 스마일리 투나잇 달팽이 누트리 에멀젼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "130ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%8A%A4%EB%A7%88%EC%9D%BC%EB%A6%AC-%ED%88%AC%EB%82%98%EC%9E%87-%EB%8B%AC%ED%8C%BD%EC%9D%B4-%EB%88%84%ED%8A%B8%EB%A6%AC-%EC%97%90%EB%A9%80%EC%A0%BC-%EC%98%81%EC%96%91%EB%B3%B4%EC%8A%B5/23/",
+          "sourceProductId": "23",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:902a48df8da1c68bc259e437",
+          "name": "그레이멜린 트러블 솔루션 스페셜 젤크림",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.graymelin.com/product/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%86%94%EB%A3%A8%EC%85%98-%EC%8A%A4%ED%8E%98%EC%85%9C-%EC%A0%A4%ED%81%AC%EB%A6%BC-%ED%94%BC%EC%A7%80%EC%A1%B0%EC%A0%88/96/",
+          "sourceProductId": "96",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:0bf0f3941dc6832ed24c1a20",
+          "name": "그레이멜린 카렌듈라 카밍 크림",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.graymelin.com/product/%EC%B9%B4%EB%A0%8C%EB%93%88%EB%9D%BC-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-%EB%B3%B4%EC%8A%B5%EC%A7%84%EC%A0%95/225/",
+          "sourceProductId": "225",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:37b6370dbf02a564b2b921dd",
+          "name": "그레이멜린 데이 바이 데이 케어-모이스트 아이스크림",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%8D%B0%EC%9D%B4-%EB%B0%94%EC%9D%B4-%EB%8D%B0%EC%9D%B4-%EC%BC%80%EC%96%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-%EC%88%98%EB%B6%84%EB%B3%B4%EC%8A%B5/274/",
+          "sourceProductId": "274",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:c47019634cfc8f6eaac67724",
+          "name": "그레이멜린 데이 바이 데이 케어-V5 멀티 비타크림",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%8D%B0%EC%9D%B4-%EB%B0%94%EC%9D%B4-%EB%8D%B0%EC%9D%B4-%EC%BC%80%EC%96%B4-v5-%EB%A9%80%ED%8B%B0-%EB%B9%84%ED%83%80%ED%81%AC%EB%A6%BC-%EB%AF%B8%EB%B0%B1%EC%9C%A4%EA%B8%B0/275/",
+          "sourceProductId": "275",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:506f6a75fd79863110e300d0",
+          "name": "그레이멜린 데이 바이 데이 케어-콜라겐 리페어 크림",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%8D%B0%EC%9D%B4-%EB%B0%94%EC%9D%B4-%EB%8D%B0%EC%9D%B4-%EC%BC%80%EC%96%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-%ED%83%84%EB%A0%A5%EC%98%81%EC%96%91/276/",
+          "sourceProductId": "276",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:08e3b4de07c618df3fc63191",
+          "name": "그레이멜린 데이 바이 데이 케어-시카 솔루션 크림",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.graymelin.com/product/%EB%8D%B0%EC%9D%B4-%EB%B0%94%EC%9D%B4-%EB%8D%B0%EC%9D%B4-%EC%BC%80%EC%96%B4-%EC%8B%9C%EC%B9%B4-%EC%86%94%EB%A3%A8%EC%85%98-%ED%81%AC%EB%A6%BC-%EC%A7%91%EC%A4%91%EC%A7%84%EC%A0%95/277/",
+          "sourceProductId": "277",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        },
+        {
+          "id": "listed:519760ebe6ac2aa2d68884c1",
+          "name": "그레이멜린 시카 에멀젼",
+          "brand": "그레이멜린",
+          "brandAlias": "GRAYMELIN",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.graymelin.com/product/%EC%8B%9C%EC%B9%B4-%EC%97%90%EB%A9%80%EC%A0%BC-%EC%A7%84%EC%A0%95%EC%9E%A5%EB%B2%BD/559/",
+          "sourceProductId": "559",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 405,
+          "prHead": "dba1e731e429074144b134628bc380154c51d387"
+        }
+      ],
+      "unconfirmed": [
+        "허용 국내 유통처 전체 목록",
+        "공식 목록 밖 사이트맵 구상품의 유통 상태",
+        "라벤더·유자 클렌징오일 및 달팽이 토너 상세 응답 지연"
+      ],
+      "held": [
+        {
+          "sourceProductId": "441",
+          "name": "그레이멜린 퓨리파잉 라벤더 클렌징오일",
+          "category": "cleanser",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=441",
+          "status": "detail_timeout"
+        },
+        {
+          "sourceProductId": "442",
+          "name": "그레이멜린 비타 유자 클렌징오일",
+          "category": "cleanser",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=442",
+          "status": "detail_timeout"
+        },
+        {
+          "sourceProductId": "20",
+          "name": "그레이멜린 스마일리 투나잇 달팽이 누트리 토너",
+          "category": "toner",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=20",
+          "status": "detail_timeout"
+        },
+        {
+          "sourceProductId": "519",
+          "name": "그레이멜린 쑥 퓨어 클렌징 워터",
+          "category": "cleanser",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=519",
+          "status": "300ml·500ml 표기 대조"
+        },
+        {
+          "sourceProductId": "134",
+          "name": "그레이멜린 아스타잔틴스템셀 크림",
+          "category": "moisturizer",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=134",
+          "status": "50g·50ml 고시 불일치"
+        },
+        {
+          "sourceProductId": "364",
+          "name": "그레이멜린 옐로우푸드 대용량 크림",
+          "category": "moisturizer",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=364",
+          "status": "500g·500ml 고시 불일치"
+        },
+        {
+          "sourceProductId": "379",
+          "name": "그레이멜린 갈락토세라 리턴 크림",
+          "category": "moisturizer",
+          "url": "https://www.graymelin.com/product/detail.html?product_no=379",
+          "status": "15ml·50ml 옵션 별 동등품 및 주문 단위 대조"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T18:40:46.379Z",
+    "checkedAt": "2026-12-02T18:48:30.098Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b",
     "newlyMerged": 2,
     "productionVerified": 0,
     "deploymentStatus": "awaiting_main_workflow",
-    "newPr": 402,
-    "newPrHead": "5ed702cafcb64c1d6b34c0ba5ae10170295420df",
+    "newPr": 405,
+    "newPrHead": "dba1e731e429074144b134628bc380154c51d387",
     "newPrStatus": "awaiting_github_ci",
-    "newlySubmitted": 17,
+    "newlySubmitted": 29,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
     "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
-    "mergeCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b"
+    "mergeCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b",
+    "otherPendingPrs": [
+      402
+    ]
+  },
+  "queueExclusions": {
+    "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
+    "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   }
 }
