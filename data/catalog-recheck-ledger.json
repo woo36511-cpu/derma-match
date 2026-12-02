@@ -712,6 +712,88 @@
   ],
   "records": [
     {
+      "id": "lookup:laneige:65",
+      "name": "라네즈 크림 스킨 세라펩타이드 리파이너",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "65",
+        "volume": "170ml",
+        "formulaSha256": "30e38f3b83a4e23170d1ba8a8a09f329f8e43672c7c590f8a345fce592807fca",
+        "label": "라네즈 한국 SKU 65 토너 170mL 본품의 전성분 26종. 리필·증정 규격의 포장 버전 별도 확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://laneige.com/product/%ED%81%AC%EB%A6%BC-%EC%8A%A4%ED%82%A8-%EC%84%B8%EB%9D%BC%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%84%88/65/",
+          "checkedAt": "2026-12-02",
+          "status": "official_kr_sku65_170ml_toner_full_26_ingredient_disclosure"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=55982",
+          "checkedAt": "2026-12-02",
+          "status": "manufacturer_owned_kr_retail_170ml_body_identity"
+        },
+        {
+          "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=260908000205",
+          "checkedAt": "2026-12-02",
+          "status": "comparison_indexed_170ml_same_26_ingredients_direct_fetch_406"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002343",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_170ml_body_plus_170ml_refill_kit_labels_unverified"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000211003",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_170ml_body_plus_50ml_gift_kit_labels_unverified"
+        }
+      ],
+      "reason": "candidateId oy-A000001002343, sourceKey oliveyoung:A000001002343. 별도 발견 candidateId oy-A000000211003, sourceKey oliveyoung:A000000211003은 170mL 본품과 50mL 증정 구성으로 구분한다. 라네즈 한국 공식 65에서 국내용 표제, 170mL, 얼굴용 토너 제형, 전성분 26종을 확인했다. 아모레몰은 170mL 본품 표기를 확인했고 신세계면세점 검색 색인의 아모레퍼시픽 170mL 전성분 배열은 동일했다. 지문은 공식 국내 본품 고시를 기준으로 저장했다. 올리브영의 170mL 리필·50mL 증정품 및 기획 출고 본품 자체의 라벨 버전은 확인하지 못했다."
+    },
+    {
+      "id": "lookup:anua:442",
+      "name": "아누아 PDRN 100 히알루론산 부스터 토너",
+      "checkedAt": "2026-12-02",
+      "result": "hold",
+      "version": {
+        "sku": "442",
+        "volume": "250ml",
+        "formulaSha256": null,
+        "label": "코스맥스·더파운더즈 국내 SKU 442 토너 250mL. 브랜드 고시와 면세점 검색 색인 간 성분 표기 차이, 출고 라벨 미확인.",
+        "changed": null
+      },
+      "sources": [
+        {
+          "url": "https://anua.kr/product/pdrn-100-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%86%A0%EB%84%88/442/",
+          "checkedAt": "2026-12-02",
+          "status": "official_kr_sku442_250ml_current_ingredient_disclosure_presentation_conflicts"
+        },
+        {
+          "url": "https://m.anua.kr/product/detail.html?cate_no=88&display_group=1&product_no=442",
+          "checkedAt": "2026-12-02",
+          "status": "manufacturer_mobile_same_kr_250ml_sku_disclosure"
+        },
+        {
+          "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=271258000093",
+          "checkedAt": "2026-12-02",
+          "status": "comparison_indexed_250ml_ingredient_disclosure_differs_direct_fetch_406"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231891",
+          "checkedAt": "2026-12-02",
+          "status": "discovery_250ml_plus_40ml_gift_back_label_and_gtin_unconfirmed"
+        },
+        {
+          "url": "https://www.gs1.org/services/verified-by-gs1",
+          "checkedAt": "2026-12-02",
+          "status": "public_lookup_requires_confirmable_gtin_none_found_for_250ml"
+        }
+      ],
+      "reason": "candidateId oy-A000000231891, sourceKey oliveyoung:A000000231891. 국내 SKU 442의 250mL 토너, 코스맥스 제조·더파운더즈 책임판매 및 기능성 해당 없음 표시를 확인했다. 아누아 PC·모바일 고시에는 돌콩추출물·말라카이트추출물·소듐디엔에이(100ppm)가 표시되나, 신세계면세점 색인 고시에는 같은 업체·용량에 통동추출물 등의 다른 표기가 있고 소듐디엔에이는 확인되지 않았다. 면세점 원문 재확인은 406 응답을 받았다. 고시 오기와 처방·유통판 변경을 구별할 수 없어 현행 처방의 지문 입력을 보류했다. 올리브영 250mL+40mL 기획도 본품 및 증정품의 GTIN과 뒷면 라벨이 필요하다."
+    },
+    {
       "id": "oy-A000001002383",
       "name": "에스트라 아토베리어365 캡슐 토너",
       "checkedAt": "2026-12-02",
