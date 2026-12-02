@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T17:46:37.647Z",
-  "baseCommit": "f3be8b931cf7d61af45bdc236b0a499ecda61a99",
+  "updatedAt": "2026-12-02T18:40:46.379Z",
+  "baseCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,7 +2391,7 @@
     "brandsChecked": 6,
     "brandsFullyCovered": 0,
     "newCandidates": 17,
-    "pendingPublication": 19
+    "pendingPublication": 17
   },
   "brands": {
     "비오투름": {
@@ -2437,7 +2437,8 @@
       "existingAliasChange": {
         "id": "listed:8aca351193c771355c6a4d89",
         "sku": "A000000207641",
-        "pr": 400
+        "pr": 400,
+        "registration": "merged"
       },
       "candidates": [
         {
@@ -2452,8 +2453,9 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
-          "pr": 400
+          "registration": "merged",
+          "pr": 400,
+          "mergeCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b"
         },
         {
           "id": "listed:26a417f7e89af509fb469061",
@@ -2467,8 +2469,9 @@
           "checkedAt": "2026-12-03",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
-          "pr": 400
+          "registration": "merged",
+          "pr": 400,
+          "mergeCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b"
         }
       ]
     },
@@ -3012,18 +3015,19 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T17:46:37.647Z",
+    "checkedAt": "2026-12-02T18:40:46.379Z",
     "oldPendingPr": 400,
-    "oldPendingPrStatus": "awaiting_github_ci",
-    "mainCommit": "f3be8b931cf7d61af45bdc236b0a499ecda61a99",
-    "newlyMerged": 0,
+    "oldPendingPrStatus": "merged",
+    "mainCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b",
+    "newlyMerged": 2,
     "productionVerified": 0,
-    "deploymentStatus": "repository_workflow_not_confirmed",
+    "deploymentStatus": "awaiting_main_workflow",
     "newPr": 402,
     "newPrHead": "5ed702cafcb64c1d6b34c0ba5ae10170295420df",
     "newPrStatus": "awaiting_github_ci",
     "newlySubmitted": 17,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
-    "latestReadyProductionAt": "2026-12-02T14:33:16.894Z"
+    "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
+    "mergeCommit": "1ed845d1d6771df19592f0b25d3097c59cd9af2b"
   }
 }
