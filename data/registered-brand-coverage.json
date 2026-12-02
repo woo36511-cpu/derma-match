@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:53:09.789Z",
-  "baseCommit": "47eab14f16f4fa24a13a1b8a7c078c7f5accf2c4",
+  "updatedAt": "2026-12-02T23:47:42.646Z",
+  "baseCommit": "e04bfc0d56fdd5c3578ecdd63762bdf3eb6e7220",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "넘버즈인",
+  "nextBrandKey": "네오젠",
   "counts": {
     "queue": 475,
-    "brandsChecked": 17,
+    "brandsChecked": 20,
     "brandsFullyCovered": 0,
-    "newCandidates": 18,
-    "pendingPublication": 0
+    "newCandidates": 10,
+    "pendingPublication": 10
   },
   "brands": {
     "비오투름": {
@@ -5179,20 +5179,547 @@
           }
         }
       ]
+    },
+    "넘버즈인": {
+      "brand": "넘버즈인",
+      "aliases": [
+        "NUMBUZIN"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "2번 딥클린 생크림 클렌징폼 등 기존 ID 유지.",
+        "toner": "토너/패드 및 피부고민별 목록 대조. 패드와 혼합 기획 제외.",
+        "serum": "6번 푹잠 마스크팩 세럼 50ml 단품 누락. 80ml 기획은 기존 검색 상품. 로즈 2X 30ml는 기존 판매처 검색 상품과 일치.",
+        "moisturizer": "판토텐산 수딩크림·글루타치온 토닝 크림 등 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=24",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=56",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=50",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=94",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=57",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=61",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=71",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=73",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=72",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/sitemap.xml",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://www.numbuzin.com/product/list.html?cate_no=74",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003477",
+          "status": "client_rendered_product_list_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 공개 브랜드관에서 상단 행사 단품을 확인했지만 전체 상품과 마지막 페이지는 확인되지 않음."
+      ],
+      "candidates": [
+        {
+          "id": "listed:4d45c07f1146aea4ef67a5e7",
+          "name": "넘버즈인 6번 푹잠 마스크팩 세럼",
+          "brand": "넘버즈인",
+          "brandAlias": "NUMBUZIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://numbuzin.com/product/6%EB%B2%88-%ED%91%B9%EC%9E%A0-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-%EC%84%B8%EB%9F%BC-50ml/56/",
+          "sourceProductId": "56",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        }
+      ]
+    },
+    "넛세린": {
+      "brand": "넛세린",
+      "aliases": [
+        "NUTSELINE"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "민트 초코 클렌징 팩 폼 130g은 기존 ID listed:fc3d28ffa25bbd5a7ef13c12. 바디 오일워시 제외.",
+        "toner": "소이넛 프로틴 밀크 토너 300ml 1종.",
+        "serum": "버블 앰플·시카넛 히알 앰플·4D 페이스 괄사 세럼 3종. 같은 고시·용량의 677은 652 별칭으로 통합. 바디 괄사 제외.",
+        "moisturizer": "허니 밤 듀얼·시카넛 카밍 2용량·두부 푸딩·시어넛 배리어 크림 5개. 세라밤은 얼굴 사용 여부 보류."
+      },
+      "sources": [
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=86",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=25",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=85",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=166",
+          "lastPage": 1,
+          "status": "partial",
+          "unconfirmed": [
+            {
+              "url": "https://www.nutseline.com/product/list.html?cate_no=166&page=1",
+              "reason": "curl: (22) The requested URL returned error: 503"
+            }
+          ]
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=165",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=84",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nutseline.com/sitemap.xml",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=169",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nutseline.com/product/list.html?cate_no=167",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A013072",
+          "status": "client_rendered_product_list_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "보습 분류 166의 명시적 페이지 주소에 HTTP 503. 기본 URL만 확인.",
+        "올리브영 브랜드관 실제 마지막 페이지 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:2d3f31e996f95a413c5f699f",
+          "name": "넛세린 슈퍼넛 허니 밤 듀얼 크림",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8A%88%ED%8D%BC%EB%84%9B-%ED%97%88%EB%8B%88-%EB%B0%A4-%EB%93%80%EC%96%BC-%ED%81%AC%EB%A6%BC-60ml/620/",
+          "sourceProductId": "620",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:95200af737bf8b11e747b69a",
+          "name": "넛세린 소이넛 버블 앰플",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "serum",
+          "volume": "90ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%86%8C%EC%9D%B4%EB%84%9B-%EB%B2%84%EB%B8%94-%EC%95%B0%ED%94%8C-90ml/574/",
+          "sourceProductId": "574",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:4060eebf7fb1f5ecb848f911",
+          "name": "넛세린 펩타이드 4D 페이스 괄사 세럼",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "serum",
+          "volume": "35ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-4d-%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B4%84%EC%82%AC-%EC%84%B8%EB%9F%BC-35ml/652/",
+          "aliases": [
+            "넛세린 소이넛 프로틴 페이스 괄사 세럼",
+            "넛세린 소이 넛 프로틴 페이스 괄사 세럼"
+          ],
+          "sourceProductId": "652",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:575c5bd85906b5494230cf3b",
+          "name": "넛세린 시카넛 카밍 크림",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4%EB%84%9B-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-60ml/391/",
+          "sourceProductId": "391",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:86ee9e422d1944d1e637ad3c",
+          "name": "넛세린 소이넛 프로틴 밀크 토너",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "toner",
+          "volume": "300ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%86%8C%EC%9D%B4%EB%84%9B-%ED%94%84%EB%A1%9C%ED%8B%B4-%EB%B0%80%ED%81%AC-%ED%86%A0%EB%84%88-300ml/559/",
+          "sourceProductId": "559",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:0e150753b2da48f238d261eb",
+          "name": "넛세린 소이넛 두부 푸딩 크림",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%86%8C%EC%9D%B4%EB%84%9B-%EB%91%90%EB%B6%80-%ED%91%B8%EB%94%A9-%ED%81%AC%EB%A6%BC-50ml/560/",
+          "sourceProductId": "560",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:f1517ca0c17f864fe8e38526",
+          "name": "넛세린 시카넛 히알 앰플",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "serum",
+          "volume": "90ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4%EB%84%9B-%ED%9E%88%EC%95%8C-%EC%95%B0%ED%94%8C-90ml/460/",
+          "sourceProductId": "460",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:8031512c97561c94035377a9",
+          "name": "넛세린 시카넛 카밍 크림",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "moisturizer",
+          "volume": "25ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4%EB%84%9B-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-25ml/509/",
+          "sourceProductId": "509",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "id": "listed:d08cfa50c10137d281473f76",
+          "name": "넛세린 시어넛 배리어 크림",
+          "brand": "넛세린",
+          "brandAlias": "NUTSELINE",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8B%9C%EC%96%B4%EB%84%9B-%EB%B0%B0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-60ml/534/",
+          "sourceProductId": "534",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 414,
+          "prHead": "cadf3a0465319b0171d884485140325b9a375dea"
+        },
+        {
+          "brand": "넛세린",
+          "name": "넛세린 슈퍼넛 세라밤 크림",
+          "volume": "25ml",
+          "category": "moisturizer",
+          "sourceProductId": "433",
+          "listingUrl": "https://www.nutseline.com/product/detail.html?product_no=433",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "공식몰 직접 판매 확인. 사용방법이 부위 공통으로만 표시돼 성인 얼굴 보습 겸용 여부 추가 확인."
+        }
+      ]
+    },
+    "네시픽": {
+      "brand": "네시픽",
+      "aliases": [
+        "NACIFIC"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌징 확인. K-에디션 젤 클렌저 대기. 샤베트 클렌징 밤 제외.",
+        "toner": "일반판 기존 검색 ID 유지. K-에디션 토너 대기.",
+        "serum": "오리진·우유·히알 기존 검색 유지. K-에디션 세럼 대기.",
+        "moisturizer": "일반판 기존 ID 유지. K-에디션 배리어 크림 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=345",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=433",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=339",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=348",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=347",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=346",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=359",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=462",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=358",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=362",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=361",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=360",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/sitemap.xml",
+          "lastPage": null,
+          "status": "partial",
+          "unconfirmed": [
+            {
+              "url": "https://www.nacificcosmetics.com/sitemap.xml",
+              "reason": "curl: (22) The requested URL returned error: 503"
+            }
+          ]
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=366",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.nacificcosmetics.com/product/list.html?cate_no=365",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nacific.com/product/list.html?cate_no=346",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nacific.com/product/list.html?cate_no=347",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nacific.com/product/list.html?cate_no=345",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nacific.com/category/%241/98/",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nacific.com/sitemap.xml",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://nacific.com/product/list.html?cate_no=348",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://nacific.com/product/list.html?cate_no=361",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://m.gmarket.co.kr/n/brandshop/nacific",
+          "status": "storefront_checked"
+        },
+        {
+          "url": "https://m.gmarket.co.kr/n/brandshop/nacific/all",
+          "status": "first_sixty_visible",
+          "lastPage": null,
+          "visibleListings": 60
+        }
+      ],
+      "unconfirmed": [
+        "nacificcosmetics.com 공개 사이트맵 HTTP 503. 기존 nacific.com 경로 및 해당 사이트맵은 대조.",
+        "G마켓 전체상품의 첫 60개를 확인했고 후속 페이지 유무를 확정하지 못함."
+      ],
+      "candidates": [
+        {
+          "brand": "네시픽",
+          "name": "네시픽 K-에디션 새싹 시카 피디알엔 젤 클렌저",
+          "category": "cleanser",
+          "sourceProductId": "2253",
+          "listingUrl": "https://www.nacificcosmetics.com/product/k-에디션-새싹-시카-피디알엔-젤-클렌저/2253",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "일반판 lookup:nacific:2224와 포장 한정판 동일 여부 및 국내 버전 대조 대기."
+        },
+        {
+          "brand": "네시픽",
+          "name": "네시픽 K-에디션 새싹 시카 피디알엔 퍼스트 토너",
+          "category": "toner",
+          "sourceProductId": "2254",
+          "listingUrl": "https://www.nacificcosmetics.com/product/k-에디션-새싹-시카-피디알엔-퍼스트-토너/2254",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "일반판 lookup:nacific:2225와 포장 한정판 동일 여부 및 국내 버전 대조 대기."
+        },
+        {
+          "brand": "네시픽",
+          "name": "네시픽 K-에디션 새싹 시카 피디알엔 카밍 세럼",
+          "category": "serum",
+          "sourceProductId": "2255",
+          "listingUrl": "https://www.nacificcosmetics.com/product/k-에디션-새싹-시카-피디알엔-카밍-세럼/2255",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "일반판 lookup:nacific:2226와 포장 한정판 동일 여부 및 국내 버전 대조 대기."
+        },
+        {
+          "brand": "네시픽",
+          "name": "네시픽 K-에디션 새싹 시카 피디알엔 배리어 크림",
+          "category": "moisturizer",
+          "sourceProductId": "2256",
+          "listingUrl": "https://www.nacificcosmetics.com/product/k-에디션-새싹-시카-피디알엔-배리어-크림/2256",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "일반판 lookup:nacific:2227와 포장 한정판 동일 여부 및 국내 버전 대조 대기."
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T22:53:09.789Z",
+    "checkedAt": "2026-12-02T23:47:42.646Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "47eab14f16f4fa24a13a1b8a7c078c7f5accf2c4",
-    "newlyMerged": 18,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 411,
-    "newPrHead": "fa655ceaa38f81d0724f3a145460c47ad0599bd4",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 18,
+    "newPr": 414,
+    "newPrHead": "cadf3a0465319b0171d884485140325b9a375dea",
+    "newPrStatus": "pr_open",
+    "newlySubmitted": 10,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
     "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
     "mergeCommit": "47eab14f16f4fa24a13a1b8a7c078c7f5accf2c4",
@@ -5229,15 +5756,13 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "나이팅게일",
-      "나인위시스",
-      "낫츠"
+      "넘버즈인",
+      "넛세린",
+      "네시픽"
     ],
-    "eligibleCandidates": 18,
-    "identityPending": 2,
-    "pr": 411,
-    "nextBrandKey": "넘버즈인",
-    "merged": 18,
-    "production": 0
+    "eligibleCandidates": 10,
+    "identityPending": 5,
+    "pr": 414,
+    "nextBrandKey": "네오젠"
   }
 }
