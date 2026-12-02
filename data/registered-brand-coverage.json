@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T16:44:31.781Z",
-  "baseCommit": "baa3bc584e01918aa66993831bc9ae851343d44c",
+  "updatedAt": "2026-12-02T17:45:06.507Z",
+  "baseCommit": "f3be8b931cf7d61af45bdc236b0a499ecda61a99",
   "queue": [
     {
       "key": "비오투름",
@@ -2385,13 +2385,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "가쉬",
+  "nextBrandKey": "궁중비책",
   "counts": {
     "queue": 476,
-    "brandsChecked": 3,
+    "brandsChecked": 6,
     "brandsFullyCovered": 0,
-    "newCandidates": 2,
-    "pendingPublication": 2
+    "newCandidates": 17,
+    "pendingPublication": 19
   },
   "brands": {
     "비오투름": {
@@ -2517,6 +2517,471 @@
       "unconfirmed": [
         "전체상품과 국내 유통처 브랜드관·사이트맵 범위"
       ]
+    },
+    "가쉬": {
+      "brand": "가쉬",
+      "aliases": [
+        "GASH",
+        "GEAR BY GASH"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "categories": {
+        "cleanser": "뮤신 클렌저 210ml 기존 ID 확인. 딥클린 멜팅 밤 패드는 클렌징 밤류로 제외.",
+        "toner": "겔토너 100ml 3종 기존 ID 유지. 단품 판매 30ml 3종과 프렙 패드 10매 누락 확인.",
+        "serum": "공식 목록의 에어버블 세럼 마스크는 마스크로 분류.",
+        "moisturizer": "대조한 목록에서 얼굴 보습크림 단품 확인되지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.gearbygash.com/product/list.html?cate_no=85",
+          "lastPage": 1,
+          "visibleProductCards": 25
+        },
+        {
+          "url": "https://www.gearbygash.com/product/list.html?cate_no=81",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.gearbygash.com/product/list.html?cate_no=80",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.gearbygash.com/sitemap.xml",
+          "lastPage": null,
+          "status": "xml_checked",
+          "productLinks": 9
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A020056",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "제품 유형별 동적 소분류 수집 경로는 robots 제한. 공개 목록과 사이트맵은 확인.",
+        "올리브영 브랜드관 공개 전체 페이지 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:9a1d2ecb10ae7988e31d4fb5",
+          "brand": "가쉬",
+          "brandAlias": "GASH GEAR BY GASH",
+          "sourceProductId": "419",
+          "category": "toner",
+          "volume": "30ml",
+          "name": "가쉬 타겟티드 하이드로 리빌드 포어 겔토너",
+          "listingUrl": "https://gearbygash.com/product/%ED%83%80%EA%B2%9F%ED%8B%B0%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%A6%AC%EB%B9%8C%EB%93%9C-%ED%8F%AC%EC%96%B4-%EA%B2%94%ED%86%A0%EB%84%88-30ml/419/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:f5aa351f826ab8c820a61002",
+          "brand": "가쉬",
+          "brandAlias": "GASH GEAR BY GASH",
+          "sourceProductId": "420",
+          "category": "toner",
+          "volume": "30ml",
+          "name": "가쉬 타겟티드 하이드로 리빌드 블래미쉬 겔토너",
+          "listingUrl": "https://gearbygash.com/product/%ED%83%80%EA%B2%9F%ED%8B%B0%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%A6%AC%EB%B9%8C%EB%93%9C-%EB%B8%94%EB%9E%98%EB%AF%B8%EC%89%AC-%EA%B2%94%ED%86%A0%EB%84%88-30ml/420/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:2d7143b1ba0071665b7be058",
+          "brand": "가쉬",
+          "brandAlias": "GASH GEAR BY GASH",
+          "sourceProductId": "421",
+          "category": "toner",
+          "volume": "30ml",
+          "name": "가쉬 타겟티드 하이드로 리빌드 브라이트닝 겔토너",
+          "listingUrl": "https://gearbygash.com/product/%ED%83%80%EA%B2%9F%ED%8B%B0%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%A6%AC%EB%B9%8C%EB%93%9C-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EA%B2%94%ED%86%A0%EB%84%88-30ml/421/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:b2edcaa1256d698ed2de1537",
+          "brand": "가쉬",
+          "brandAlias": "GASH GEAR BY GASH",
+          "sourceProductId": "407",
+          "category": "toner",
+          "volume": "10매",
+          "name": "가쉬 더블 샷 프렙 패드",
+          "listingUrl": "https://gearbygash.com/product/%EB%8D%94%EB%B8%94-%EC%83%B7-%ED%94%84%EB%A0%99-%ED%8C%A8%EB%93%9C-10ea/407/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        }
+      ]
+    },
+    "가히": {
+      "brand": "가히",
+      "aliases": [
+        "KAHI"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "categories": {
+        "cleanser": "율무 브라이트너 확인. 클렌징 밤 형태 제외. 히트 딥 오일 명칭 대조 대기.",
+        "toner": "링클바운스 미스트앰플 확인. 캐비 블루 스킨 상세 503.",
+        "serum": "래디언스·캐비 글로우·캐비아 PDRN EGF 2ml/20ml 단품 확인.",
+        "moisturizer": "캐비 글로우 크림 단품 확인. 같은 쇼핑몰의 아방쥔·나튀에·아일롭 별도 브랜드 제외."
+      },
+      "sources": [
+        {
+          "url": "https://kahi.co.kr/product/list.html?cate_no=64",
+          "lastPage": 10,
+          "checkedPages": 10
+        },
+        {
+          "url": "https://kahi.co.kr/product/list.html?cate_no=59",
+          "lastPage": 4,
+          "checkedPages": 4
+        },
+        {
+          "url": "https://kahi.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "xml_checked",
+          "note": "정식 도메인 kahicosmetics.co.kr 목록과 상품 엔트리 확인"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003585",
+          "lastPage": 1,
+          "status": "partial_public_page"
+        },
+        {
+          "url": "https://www.happykahi.com/",
+          "lastPage": null,
+          "status": "partial_public_index"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관 전체 목록 및 행복가히 카테고리 확인 범위",
+        "사이트맵에서 목록 이외의 구상품 상세가 유통 중인지 미확인"
+      ],
+      "held": [
+        {
+          "name": "가히 캐비 블루 스킨",
+          "category": "toner",
+          "volume": "135ml",
+          "sourceProductId": "222",
+          "url": "https://kahi.co.kr/product/list.html?cate_no=64&page=7",
+          "status": "detail_unavailable",
+          "nextAction": "공식 상세 또는 국내 공식 판매처의 구매 표시 확인"
+        },
+        {
+          "name": "가히 히트 딥 클렌징 오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "215",
+          "url": "https://kahicosmetics.co.kr/product/가히-히트-딥-클렌징-오일-200ml/215/",
+          "existingId": "listed:ab5cbe89e0d5832b5b4bc7ea",
+          "status": "version_match_pending"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:aa714dc991862bd390c864dc",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "420",
+          "category": "cleanser",
+          "volume": "70g",
+          "name": "가히 율무 클렌징 브라이트너",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%9C%A8%EB%AC%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%84%88-70g/420/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:69f8220d617d1eaaae991261",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "416",
+          "category": "serum",
+          "volume": "30ml",
+          "name": "가히 캐비아 피디알엔 래디언스 세럼",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/416/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:d301540819347c5d5c01b115",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "177",
+          "category": "toner",
+          "volume": "120ml",
+          "name": "가히 링클바운스 콜라겐 미스트앰플",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EB%A7%81%ED%81%B4%EB%B0%94%EC%9A%B4%EC%8A%A4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%AF%B8%EC%8A%A4%ED%8A%B8%EC%95%B0%ED%94%8C-120ml/177/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:e662b9d3505c9f8feaf26c8f",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "390",
+          "category": "serum",
+          "volume": "20ml",
+          "name": "가히 캐비아 PDRN EGF 앰플",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-pdrn-egf-%EC%95%B0%ED%94%8C-20ml/390/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:c8fdda9a9cfab34d6be7c953",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "406",
+          "category": "serum",
+          "volume": "50ml",
+          "name": "가히 캐비 글로우 세럼",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC-50ml/406/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:4dc2713a2e25652cf65732f2",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "407",
+          "category": "moisturizer",
+          "volume": "50g",
+          "name": "가히 캐비 글로우 크림",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%81%AC%EB%A6%BC-50g/407/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:508e26b29db70b42406780b7",
+          "brand": "가히",
+          "brandAlias": "KAHI",
+          "sourceProductId": "396",
+          "category": "serum",
+          "volume": "2ml",
+          "name": "가히 캐비아 PDRN EGF 앰플",
+          "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-pdrn-egf-%EC%95%B0%ED%94%8C-2ml/396/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        }
+      ]
+    },
+    "구달": {
+      "brand": "구달",
+      "aliases": [
+        "goodal"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-03",
+      "categories": {
+        "cleanser": "공식 클렌징 목록(10건), 폼·오일/밤 공개 목록 및 단품 상세에서 신규 4건 확인. 어성초 오일·폼은 기존 ID 유지.",
+        "toner": "피오니 펩타이드 에센스 미스트 50ml 단품 추가 후보. 120ml 기존 ID 유지.",
+        "serum": "비타C 27 앰플 16g 단품 추가 후보. 15 앰플 기존 ID 유지.",
+        "moisturizer": "펩타이드 리프팅 코어 크림은 기존 ID와 PR #239 확인. 어성초 PDRN 크림 기획은 본품 단품 대기."
+      },
+      "sources": [
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/all/brand/3",
+          "lastPage": null,
+          "status": "category_cards_unavailable_in_response"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121072001000000/brand/3",
+          "lastPage": null,
+          "category": "cleanser",
+          "status": "category_cards_unavailable_in_response"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121731000000000/brand/3",
+          "lastPage": null,
+          "category": "toner",
+          "status": "category_cards_unavailable_in_response"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121732000000000/brand/3",
+          "lastPage": null,
+          "category": "serum",
+          "status": "category_cards_unavailable_in_response"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121733000000000/brand/3",
+          "lastPage": null,
+          "category": "moisturizer",
+          "status": "category_cards_unavailable_in_response"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/goodsList/147000000000000",
+          "lastPage": 1,
+          "status": "public_index_checked",
+          "listed": 10
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/goodsList/147001000000000",
+          "lastPage": 1,
+          "status": "public_index_checked",
+          "listed": 5
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/goodsList/147002000000000",
+          "lastPage": 1,
+          "status": "public_index_checked",
+          "listed": 4
+        },
+        {
+          "url": "https://clubclio.co.kr/event/eventDetail/736",
+          "lastPage": 1,
+          "status": "individual_items_checked"
+        },
+        {
+          "url": "https://clubclio.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "cross_host_urls"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001436",
+          "lastPage": 1,
+          "status": "partial_public_index"
+        }
+      ],
+      "unconfirmed": [
+        "클럽클리오 공개 브랜드관 응답에 카테고리별 본 상품 대신 공통 추천 카드가 표시됨. 브랜드관의 실제 페이지 수 미확인.",
+        "사이트맵 URL 도메인이 달라 구달 범위 미확인.",
+        "올리브영 브랜드관 전체 목록 미확인."
+      ],
+      "held": [
+        {
+          "name": "구달 어성초 PDRN 크림",
+          "category": "moisturizer",
+          "sourceProductId": "0000007887",
+          "url": "https://clubclio.co.kr/shop/goodsView/0000007887",
+          "status": "set_only_seen"
+        },
+        {
+          "name": "구달 피오니 펩타이드 콜라겐 물광 미스트",
+          "category": "toner",
+          "volume": "120ml",
+          "sourceProductId": "0000006437",
+          "url": "https://clubclio.co.kr/shop/goodsView/0000006437",
+          "existingId": "lookup:goodal:0000005767",
+          "status": "version_match_pending"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:2fb8110a7d98168e803597ee",
+          "brand": "구달",
+          "brandAlias": "goodal",
+          "sourceProductId": "0000007152",
+          "category": "cleanser",
+          "volume": "160ml",
+          "name": "구달 청귤 비타C 토닝 세럼클렌저",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000007152",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:8b7e8e578738eaac3f5342e5",
+          "brand": "구달",
+          "brandAlias": "goodal",
+          "sourceProductId": "0000007284",
+          "category": "cleanser",
+          "volume": "200ml",
+          "name": "구달 청귤 비타C 토닝 클렌징오일",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000007284",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:24b8ad8eb05d84963ede4719",
+          "brand": "구달",
+          "brandAlias": "goodal",
+          "sourceProductId": "0000004739",
+          "category": "cleanser",
+          "volume": "150ml",
+          "name": "구달 비건라이스 밀크 팩 클렌저",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000004739",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:f62774af9a9c25e4b97cf307",
+          "brand": "구달",
+          "brandAlias": "goodal",
+          "sourceProductId": "0000006568",
+          "category": "cleanser",
+          "volume": "150ml",
+          "name": "구달 청귤 비타C 딥클렌징폼",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000006568",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:ff0a20456ac872239a87512b",
+          "brand": "구달",
+          "brandAlias": "goodal",
+          "sourceProductId": "0000005076",
+          "category": "serum",
+          "volume": "16g",
+          "name": "구달 청귤 비타C 27 잡티케어 앰플",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000005076",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        },
+        {
+          "id": "listed:96eed3b55a31a67bba645dc3",
+          "brand": "구달",
+          "brandAlias": "goodal",
+          "sourceProductId": "0000005789",
+          "category": "toner",
+          "volume": "50ml",
+          "name": "구달 피오니 펩타이드 주름 흔적 에센스 미스트",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000005789",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "unknown",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "ready_for_pr"
+        }
+      ]
     }
+  },
+  "publication": {
+    "checkedAt": "2026-12-02T17:45:06.507Z",
+    "oldPendingPr": 400,
+    "oldPendingPrStatus": "awaiting_github_ci",
+    "mainCommit": "f3be8b931cf7d61af45bdc236b0a499ecda61a99",
+    "newlyMerged": 0,
+    "productionVerified": 0,
+    "deploymentStatus": "repository_workflow_not_confirmed"
   }
 }
