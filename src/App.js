@@ -37,7 +37,7 @@ export default function App() {
   const procedureTopic = useRef("");
   const openSupport = () => supportDialog.current?.showModal();
   const {
-    skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleMode, simpleRecord, startSimpleSkinCare, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
+    skinPhotoFeatures, continueFromSkinPhoto, personalProductFeedback, ownerKey, currentRoutine, currentRoutineContext, simpleRecord, startSimpleSkinCare, saveSimpleSkinRecord, startCheckedFlow, surveyAnswers,
     symptomCheck, concernCheck, concernCheckHistory, moisturizerObservation, routineSafety, feedbackSafety, quickSafety, startSymptomRecheck, continueFeedback,
     account,
     resetFlow,
@@ -82,10 +82,10 @@ export default function App() {
     surveyProgress,
     currentSurveyAnswer,
     handleSurveyAnswer,
+    selectSurveyAnswer,
     handlePrevSurvey,
     handleNextSurvey,
     isCurrentSurveyAnswered,
-    isLastSurveyQuestion,
     surveyResult,
     mainConcern,
     setIssueAnswers,
@@ -134,7 +134,7 @@ export default function App() {
     routineReason,
     ingredients,
   } = useSkinCoach();
-  const { beginSurvey, markSurveyStage, markFeature } = useUsageFunnel(
+  const { beginSurvey, markSurveyStage, markFeature, markRecommendationShown } = useUsageFunnel(
     step, currentSurveyQuestion ? surveyIndex : null, currentIssueQuestion ? issueIndex : null
   );
   const startTrackedSurvey = () => {
@@ -271,22 +271,23 @@ export default function App() {
         }} onBack={() => setStep("start")} />}
         {step === "survey" && currentSurveyQuestion && (
           <SurveyScreen
-            simpleMode={simpleMode}
             skinPhotoFeatures={skinPhotoFeatures}
             surveyIndex={surveyIndex}
             surveyProgress={surveyProgress}
             questionsCount={activeSurveyQuestions.length}
             currentSurveyQuestion={currentSurveyQuestion}
             currentSurveyAnswer={currentSurveyAnswer}
-            handleSurveyAnswer={handleSurveyAnswer}
+            handleSurveyAnswer={(question, option) => {
+              if (surveyIndex === 0) markSurveyStage("survey_first_answer");
+              selectSurveyAnswer(question, option);
+            }}
             handlePrevSurvey={handlePrevSurvey}
             handleNextSurvey={handleNextSurvey}
             isCurrentSurveyAnswered={isCurrentSurveyAnswered}
-            isLastSurveyQuestion={isLastSurveyQuestion}
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onResultShown={markRecommendationShown} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen

@@ -21,7 +21,7 @@ import { buildAcneCareReview } from "../utils/acneCareReview";
 import { ADAPTIVE_SURVEY_VERSION, adaptiveObservationQuestions } from "../data/adaptiveObservationSurvey";
 import { CosmeticAddOnSection } from "../components/CosmeticAddOnSection";
 import { buildCosmeticAddOnPlan, getSuggestedCosmeticGoal } from "../utils/cosmeticAddOnPlan";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { acneAreas, getSimpleCareQuestions, cleanSimpleCareAnswers } from "../data/simpleCare";
 import { buildSimpleCarePlan, SIMPLE_CARE_VERSION } from "../utils/simpleCarePlan";
 import { buildSimpleSkinRecord } from "../utils/simpleSkinRecord";
@@ -381,7 +381,7 @@ function updateCareAnswer(previous, id, value, options) {
   return cleanSimpleCareAnswers(next, options);
 }
 
-export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation, starterTrial }) {
+export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onResultShown, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation, starterTrial }) {
   const [legacyExtent, setLegacyExtent] = useState(() => Boolean(initialRecord &&
     initialRecord.symptomAssessment?.ruleVersion !== SIMPLE_CARE_VERSION && !initialRecord.additionalCare?.breakoutExtent));
   const priorReactionProduct = surveyAnswers?.reactionProduct ? getRoutineLookupProduct(surveyAnswers.reactionProductId) : null;
@@ -390,6 +390,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const [index, setIndex] = useState(0);
   const [record, setRecord] = useState(initialRecord ?? null);
   const [showResult, setShowResult] = useState(() => Boolean(initialRecord));
+  const resultRequested = useRef(false);
   const [saveError, setSaveError] = useState(false);
   const [reactionStatuses, setReactionStatuses] = useState({});
   const intake = readRoutineSurveyContext(surveyAnswers?.routineIntake);
@@ -585,6 +586,15 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     setRecord(next); setShowResult(true);
     try { onSave(next); setSaveError(false); } catch { setSaveError(true); }
   };
+  useEffect(() => {
+    if (!resultRequested.current) return;
+    resultRequested.current = false;
+    save();
+  });
+  const resultVisible = showResult && plan.complete;
+  useEffect(() => {
+    if (resultVisible) onResultShown?.();
+  }, [resultVisible, onResultShown]);
   const startProduct = (category, product) => {
     if (!record?.id || record.startedProducts?.some(item => item.productId === product.id)) return;
     const updated = { ...record, startedProducts: [...(record.startedProducts ?? []),
@@ -592,7 +602,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
     try { onSave(updated); setRecord(updated); setSaveError(false); } catch { setSaveError(true); }
   };
   const usageStart = record?.id && !saveError ? { products: record.startedProducts ?? [], onStart: startProduct } : undefined;
-  if (showResult && plan.complete) {
+  if (resultVisible) {
     const canTrackThisResult = !saveError && observation?.surveyId && observation.surveyId === record?.id;
     const offers = canTrackThisResult ? observation.offers : [];
     const tracked = canTrackThisResult ? observation.history.filter(item => (item.productObservation ?? item.moisturizerObservation)?.surveyId === record.id) : [];
@@ -691,12 +701,25 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
       setAnswers(next);
       setCosmeticAnswers(null);
     }
+    return next;
+  };
+  const advanceCare = next => {
+    const nextQuestions = getSimpleCareQuestions(next, careQuestionOptions);
+    if (index < nextQuestions.length - 1) setIndex(index + 1);
+    else {
+      // Save after the render has incorporated the final answer into the plan.
+      resultRequested.current = true;
+      setAnswers({ ...next });
+    }
   };
   return <SimpleCareQuestion skinPhotoFeatures={skinPhotoFeatures} question={question} index={index} total={questions.length} answer={answers[question.id]} locations={answers.locations}
-    onAnswer={value => changeAnswer(question.id, value)}
+    onAnswer={value => {
+      const next = changeAnswer(question.id, value);
+      if (!question.multiple) advanceCare(next);
+    }}
     onLocation={(shape, value) => changeAnswer("locations", { ...answers.locations, [shape]: value })}
     onPrev={() => index === 0 ? onBack() : setIndex(index - 1)}
-    onNext={() => index === questions.length - 1 ? save() : setIndex(index + 1)} />;
+    onNext={() => advanceCare(answers)} />;
 }
 
 export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, answer, locations, onAnswer, onLocation, onPrev, onNext }) {
@@ -721,11 +744,7 @@ export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, 
       }} /></>}
       {question.multiple && <p className="text-sm font-medium text-forest-700">여러 고민이 함께 있다면 해당하는 항목을 모두 골라주세요.</p>}
       {question.id === "concern" && <p className="text-sm text-slate-600">기초 관리에 더해 지금 필요한 관리가 있는지 확인해요.</p>}
-      <div className="grid gap-2.5 pt-2" role="group" aria-labelledby="care-question">{question.options.map(option => <SurveyChoice key={option.value} multiple={question.multiple} selected={isSelected(option.value)} onClick={() => select(option.value)}>
-        <span className="block">{option.label}</span>{option.detail && <span className="mt-0.5 block text-sm font-normal text-slate-600">{option.detail}</span>}
-      </SurveyChoice>)}</div>
-    </section>
-    {question.locations && <fieldset className="space-y-3 rounded-2xl border border-slate-200 p-4">
+      {question.locations && <fieldset className="space-y-3 rounded-2xl border border-slate-200 p-4">
       <legend className="px-1 text-sm font-semibold">고민별 부위 기록 (선택)</legend>
       {question.options.map(option => <label key={option.value} className="flex flex-wrap items-center justify-between gap-2 text-sm">
         <span>{option.label} 부위</span>
@@ -734,8 +753,12 @@ export function SimpleCareQuestion({ question, skinPhotoFeatures, index, total, 
           {acneAreas.map(area => <option key={area.value} value={area.value}>{area.label}</option>)}
         </select>
       </label>)}
-    </fieldset>}
-    <div className="care-step-actions"><button type="button" className="care-secondary" onClick={onPrev}>이전</button>
-      <PrimaryButton disabled={question.multiple ? !selected.length : !answer} onClick={onNext}>{index === total - 1 ? "기본 루틴과 추가 관리 보기" : "다음"}</PrimaryButton></div>
+      </fieldset>}
+      <div className="grid gap-2.5 pt-2" role="group" aria-labelledby="care-question">{question.options.map(option => <SurveyChoice key={option.value} multiple={question.multiple} selected={isSelected(option.value)} onClick={() => select(option.value)}>
+        <span className="block">{option.label}</span>{option.detail && <span className="mt-0.5 block text-sm font-normal text-slate-600">{option.detail}</span>}
+      </SurveyChoice>)}</div>
+    </section>
+    <div className="care-step-actions"><button type="button" className="care-secondary" onClick={onPrev}>이전 질문</button>
+      {question.multiple && <PrimaryButton disabled={!selected.length} onClick={onNext}>다음</PrimaryButton>}</div>
   </div>;
 }

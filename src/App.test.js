@@ -46,11 +46,7 @@ function completeSurvey() {
       screen.getByRole("heading", { name: question.question }),
     ).toBeInTheDocument();
     click(question.options[question.options.length - 1].label);
-    click(
-      question === skinSurveyQuestions[skinSurveyQuestions.length - 1]
-        ? "피부 고민 선택"
-        : "다음",
-    );
+    if (question.type === "multi") click("다음");
   }
 }
 

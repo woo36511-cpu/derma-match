@@ -16,8 +16,6 @@ export function SurveyScreen({
   handlePrevSurvey,
   handleNextSurvey,
   isCurrentSurveyAnswered,
-  isLastSurveyQuestion,
-  simpleMode = false,
   skinPhotoFeatures,
   questionsCount = skinSurveyQuestions.length,
 }) {
@@ -84,15 +82,15 @@ export function SurveyScreen({
             onClick={handlePrevSurvey}
             className="care-secondary"
           >
-            {surveyIndex === 0 ? "시작 화면으로" : "이전"}
+            {surveyIndex === 0 ? "시작 화면으로" : "이전 질문"}
           </button>
 
-          <PrimaryButton
+          {multiple && <PrimaryButton
             onClick={handleNextSurvey}
             disabled={!isCurrentSurveyAnswered}
           >
-            {isLastSurveyQuestion ? simpleMode ? "추가 고민 선택" : "피부 고민 선택" : "다음"}
-          </PrimaryButton>
+            다음
+          </PrimaryButton>}
         </div>
     </section>
   );

@@ -396,8 +396,6 @@ export function useSkinCoach() {
     ? surveyAnswers[currentSurveyQuestion.id]
     : null;
 
-  const isLastSurveyQuestion = surveyIndex === activeSurveyQuestions.length - 1;
-
   const isCurrentSurveyAnswered = currentSurveyQuestion
     ? currentSurveyQuestion.type === "multi"
       ? Array.isArray(currentSurveyAnswer) && currentSurveyAnswer.length > 0
@@ -542,62 +540,45 @@ export function useSkinCoach() {
       };
     });
   };
-  const handleSurveyAnswer = (question, option) => {
+  const updateSurveyAnswer = (prev, question, option) => {
     if (observationMode) {
-      setSurveyAnswers(prev => {
-        const next = { ...prev, [question.id]: option.label };
-        if (question.id === "changedProduct") {
-          if (option.productId == null) delete next.changedProductId;
-          else next.changedProductId = option.productId;
-          if (prev.changedProduct !== option.label || prev.changedProductId !== next.changedProductId) delete next.changedReaction;
-        }
-        if (question.id === "reactionProduct") {
-          if (option.productId == null) delete next.reactionProductId;
-          else next.reactionProductId = option.productId;
-        }
-        if (question.id === "changedReaction") {
-          const selected = Array.isArray(prev.changedReaction) ? prev.changedReaction : [];
-          const unknownLabel = question.options.find(item => item.value === "unknown").label;
-          next.changedReaction = selected.includes(option.label) ? selected.filter(label => label !== option.label)
-            : option.value === "unknown" ? [unknownLabel] : [...selected.filter(label => label !== unknownLabel), option.label];
-        }
-        if (question.id === "makeupUse" && prev.makeupUse !== option.label) delete next.makeupRemoval;
-        return cleanVersionedSurveyAnswers(surveyVersion, next);
-      });
-      return;
-    }
-    setSurveyAnswers((prev) => {
-      const currentAnswer = prev[question.id];
-
-      if (question.type === "multi") {
-        const currentList = Array.isArray(currentAnswer) ? currentAnswer : [];
-
-        if (option.lifestyle === "none" || option.lifestyle === "unknown") {
-          return {
-            ...prev,
-            [question.id]: [option.label],
-          };
-        }
-
-        const withoutNone = currentList.filter(
-          (item) =>
-            item !== "딱히 해당되는 게 없다" && item !== "잘 모르겠어요",
-        );
-        const alreadySelected = withoutNone.includes(option.label);
-
-        return {
-          ...prev,
-          [question.id]: alreadySelected
-            ? withoutNone.filter((item) => item !== option.label)
-            : [...withoutNone, option.label],
-        };
+      const next = { ...prev, [question.id]: option.label };
+      if (question.id === "changedProduct") {
+        if (option.productId == null) delete next.changedProductId;
+        else next.changedProductId = option.productId;
+        if (prev.changedProduct !== option.label || prev.changedProductId !== next.changedProductId) delete next.changedReaction;
       }
-
+      if (question.id === "reactionProduct") {
+        if (option.productId == null) delete next.reactionProductId;
+        else next.reactionProductId = option.productId;
+      }
+      if (question.id === "changedReaction") {
+        const selected = Array.isArray(prev.changedReaction) ? prev.changedReaction : [];
+        const unknownLabel = question.options.find(item => item.value === "unknown").label;
+        next.changedReaction = selected.includes(option.label) ? selected.filter(label => label !== option.label)
+          : option.value === "unknown" ? [unknownLabel] : [...selected.filter(label => label !== unknownLabel), option.label];
+      }
+      if (question.id === "makeupUse" && prev.makeupUse !== option.label) delete next.makeupRemoval;
+      return cleanVersionedSurveyAnswers(surveyVersion, next);
+    }
+    if (question.type === "multi") {
+      const currentAnswer = prev[question.id];
+      const currentList = Array.isArray(currentAnswer) ? currentAnswer : [];
+      if (option.lifestyle === "none" || option.lifestyle === "unknown") {
+        return { ...prev, [question.id]: [option.label] };
+      }
+      const withoutNone = currentList.filter(item => item !== "딱히 해당되는 게 없다" && item !== "잘 모르겠어요");
       return {
         ...prev,
-        [question.id]: option.label,
+        [question.id]: withoutNone.includes(option.label)
+          ? withoutNone.filter(item => item !== option.label)
+          : [...withoutNone, option.label],
       };
-    });
+    }
+    return { ...prev, [question.id]: option.label };
+  };
+  const handleSurveyAnswer = (question, option) => {
+    setSurveyAnswers(previous => updateSurveyAnswer(previous, question, option));
   };
   const handleIssueAnswer = (question, option) => {
     setIssueAnswers((prev) => {
@@ -672,17 +653,31 @@ export function useSkinCoach() {
     setSurveyIndex((prev) => Math.max(prev - 1, 0));
   };
 
-  const handleNextSurvey = () => {
-    if (!isCurrentSurveyAnswered) return;
-
-    if (isLastSurveyQuestion) {
+  const advanceSurvey = (answers, questionId) => {
+    const questions = questionsForSurveyVersion(surveyVersion, answers);
+    const currentIndex = questions.findIndex(question => question.id === questionId);
+    const nextIndex = currentIndex === -1 ? surveyIndex : currentIndex + 1;
+    if (nextIndex >= questions.length) {
       setStep(simpleMode ? "simpleCare" : "issueSelect");
+    } else {
+      setSurveyIndex(nextIndex);
+    }
+  };
+
+  const selectSurveyAnswer = (question, option) => {
+    if (question.id !== currentSurveyQuestion?.id) return;
+    if (question.type === "multi") {
+      handleSurveyAnswer(question, option);
       return;
     }
+    const next = updateSurveyAnswer(surveyAnswers, question, option);
+    setSurveyAnswers(next);
+    advanceSurvey(next, question.id);
+  };
 
-    setSurveyIndex((prev) =>
-      Math.min(prev + 1, activeSurveyQuestions.length - 1),
-    );
+  const handleNextSurvey = () => {
+    if (!isCurrentSurveyAnswered) return;
+    advanceSurvey(surveyAnswers, currentSurveyQuestion.id);
   };
 
   const {
@@ -890,10 +885,10 @@ export function useSkinCoach() {
     surveyProgress,
     currentSurveyAnswer,
     handleSurveyAnswer,
+    selectSurveyAnswer,
     handlePrevSurvey,
     handleNextSurvey,
     isCurrentSurveyAnswered,
-    isLastSurveyQuestion,
     surveyResult,
     mainConcern,
     setIssueAnswers,
