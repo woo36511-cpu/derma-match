@@ -3908,6 +3908,560 @@
         "nextReview": "현행·기존 라벨과 배치 식별 근거를 확보해 버전을 대조한다. 검색 4009와 추천 ID 27을 보존하고 최종 검수 보류를 유지한다."
       },
       "limitations": "동일 단품의 공식 판매표시·고시·대표 사진을 연결했다. 해당 판매처 번호를 과거 공식 상품번호 4009의 현행 바코드처럼 사용할 수 없다. 공식 단종·처방 변경의 확정 근거는 없다."
+    },
+    {
+      "lookupId": "lookup:paparecipe:1893",
+      "domesticSku": "1893",
+      "name": "파파레서피 가지 클리어링 포어 타이트닝 모이스처 크림",
+      "volume": "100mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T06:24:01Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1893",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1893",
+          "kind": "official_shop_statutory_disclosure_text"
+        },
+        {
+          "url": "https://www.paparecipe.com/web/product/big/202603/5336c8045f61dd19e1b109b783926af2.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1147",
+          "kind": "official_distinct_sku_comparison"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "kind": "ingredient_human_study"
+        }
+      ],
+      "findings": {
+        "moistureFit": "얼굴 보습용 크림. 당김·유분별 적합 단계, 마무리감 및 현행 처방의 객관적 보습 지속시간 미확인.",
+        "actives": {
+          "listed": [
+            "글리세린",
+            "세라마이드이오피·엔에스·엔피·에이피",
+            "나이아신아마이드",
+            "가지열매추출물"
+          ],
+          "purpose": "보습·피부 장벽 및 유분 고민 검토. 보습 성분의 포함과 적합 단계는 별도 판단. 20% 글리세린 크림과 2% 나이아신아마이드 제형 연구의 효과량은 국내 이 크림에 적용하지 않는다.",
+          "concentration": "공식 고시는 가지열매추출물 5,000ppm을 표시한다. 글리세린·세라마이드·나이아신아마이드의 농도 미공개.",
+          "officialFunctional": "기능성 고시 무"
+        },
+        "brand": "파파레서피",
+        "market": "KR",
+        "category": "moisturizer",
+        "formAndUse": "얼굴에 바른 뒤 흡수시키는 크림",
+        "manufacturer": "㈜유한코스메틱",
+        "responsibleSeller": "㈜에이비티아시아",
+        "identityMatch": "동일 국내 공식몰 상품번호 1893의 단품 100mL, 한국 제조 및 상품정보 고시를 대조했다. GS1 바코드와 배치 미확인.",
+        "saleStatus": "공식몰 구매 버튼 및 Product Offer InStock 표기 확인. 국내 공식 단종 공지 미확인.",
+        "versionSignal": {
+          "lookupId": "lookup:paparecipe:1147",
+          "domesticSku": "1147",
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1147",
+          "relation": "같은 100mL이나 공식 판매명·제조업자·책임판매업자·표시 전성분과 기능성 구분이 다름. 기존 루페올 크림의 동일 처방이나 후속 리뉴얼로 확정할 공지 미확인."
+        },
+        "objectiveHydration": "완제품의 계측 보습과 지속시간 미확인.",
+        "perceivedHydrationAndFinish": "동일 국내 배치로 매칭되는 허용된 비식별 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main과 운영 공개 검색에 동일 ID가 있다. 수집 보고서의 추천 자격은 처방 검수 대기였다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://www.paparecipe.com/product/detail.html?product_no=1893",
+          "ingredientDisclosureKind": "official_shop_statutory_disclosure_text",
+          "representativeImageUrl": "https://www.paparecipe.com/web/product/big/202603/5336c8045f61dd19e1b109b783926af2.jpg",
+          "purchaseDetailUrl": "https://www.paparecipe.com/product/detail.html?product_no=1893",
+          "ingredientListingSha256": "b30cb2f442bc54db6be67675dd96b617445d7b2317547ba548f4f0113581fb66",
+          "ingredientListingHashNormalization": "공식 전성분 행을 순서대로 쉼표로 나누고 항목의 양끝과 내부 연속 공백을 정규화한 뒤 쉼표로 연결한 UTF-8 SHA-256."
+        },
+        "nextReview": "양쪽 SKU와 과거 이력을 독립 보존한다. 공식 전성분·현행 출고 라벨과 처방 버전을 확정하고 해당 제형의 보습·자극·병용·관리 목적 적합성을 별도 검수한다."
+      },
+      "limitations": "공식 표시 내용과 현재 판매 상태를 비교했다. 배치, 공식 승계·리뉴얼 및 추천 승인 요건은 추가 검수 대기다."
+    },
+    {
+      "lookupId": "lookup:paparecipe:1147",
+      "domesticSku": "1147",
+      "name": "파파레서피 가지 클리어링 루페올 크림",
+      "volume": "100mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T06:24:01Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1147",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1147",
+          "kind": "official_shop_statutory_disclosure_text"
+        },
+        {
+          "url": "https://www.paparecipe.com/web/product/big/202202/9aef5263c7cb977423fdc38e5da617f6.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1893",
+          "kind": "official_distinct_sku_comparison"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "kind": "ingredient_human_study"
+        },
+        {
+          "url": "https://gi.esmplus.com/costory/paparecipe/page/2026_%EB%A6%AC%EB%89%B4%EC%96%BC/%EA%B0%80%EC%A7%80%20%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81%20%EB%A3%A8%ED%8E%98%EC%98%AC%20%ED%81%AC%EB%A6%BC/%EA%B0%80%EC%A7%80%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81%EB%A3%A8%ED%8E%98%EC%98%AC%ED%81%AC%EB%A6%BC_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.jpg",
+          "kind": "official_detail_use_and_target_image"
+        }
+      ],
+      "findings": {
+        "moistureFit": "공식몰은 유분이 있으면서 당김을 느끼는 피부를 대상으로 안내한다. 해당 피부의 당김·유분별 수분감 단계와 계측 보습·마무리감은 미확인.",
+        "actives": {
+          "listed": [
+            "글리세린",
+            "소듐하이알루로네이트",
+            "나이아신아마이드",
+            "루페올",
+            "아데노신"
+          ],
+          "purpose": "보습과 미백·주름개선 표기 근거를 검토한다. 20% 글리세린 크림 및 2% 나이아신아마이드 성분 시험의 효과량, 루페올의 관리 효능과 이 제품의 적용 근거는 확인 대기다.",
+          "concentration": "표시 목록에서 농도 미확인.",
+          "officialFunctional": "공식 고시에 미백·주름개선 표기. 개별 심사·보고 식별값 미확인."
+        },
+        "brand": "파파레서피",
+        "market": "KR",
+        "category": "moisturizer",
+        "formAndUse": "피부에 바른 뒤 흡수시키는 가지 라인 크림",
+        "manufacturer": "㈜이미인",
+        "responsibleSeller": "㈜코스토리",
+        "identityMatch": "동일 국내 공식몰 상품번호 1147의 단품 100mL, 한국 제조 및 상품정보 고시를 대조했다. GS1 바코드와 배치 미확인.",
+        "saleStatus": "공식몰 구매 버튼 및 Product Offer InStock 표기 확인. 국내 공식 단종 공지 미확인.",
+        "versionSignal": {
+          "lookupId": "lookup:paparecipe:1893",
+          "domesticSku": "1893",
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1893",
+          "relation": "같은 100mL의 포어 타이트닝 모이스처 크림은 다른 국내 상품번호·책임판매업자·처방 고시. 1147의 표시에는 루페올이 있고 별도 1893 고시에는 루페올이 없다. 두 공식 단품에 각각 구매 버튼이 있다."
+        },
+        "objectiveHydration": "완제품의 계측 보습과 지속시간 미확인.",
+        "perceivedHydrationAndFinish": "동일 국내 배치로 매칭되는 허용된 비식별 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main과 운영 공개 검색에 동일 ID가 있다. 수집 보고서의 추천 자격은 처방 검수 대기였다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://www.paparecipe.com/product/detail.html?product_no=1147",
+          "ingredientDisclosureKind": "official_shop_statutory_disclosure_text",
+          "representativeImageUrl": "https://www.paparecipe.com/web/product/big/202202/9aef5263c7cb977423fdc38e5da617f6.jpg",
+          "purchaseDetailUrl": "https://www.paparecipe.com/product/detail.html?product_no=1147",
+          "ingredientListingSha256": "5cd0fb6dff95d1d63dbed20d069b2d4c00fc7062be9aa28685370cdb9e699f89",
+          "ingredientListingHashNormalization": "공식 전성분 행을 순서대로 쉼표로 나누고 항목의 양끝과 내부 연속 공백을 정규화한 뒤 쉼표로 연결한 UTF-8 SHA-256."
+        },
+        "nextReview": "양쪽 SKU와 과거 이력을 독립 보존한다. 공식 전성분·현행 출고 라벨과 처방 버전을 확정하고 해당 제형의 보습·자극·병용·관리 목적 적합성을 별도 검수한다."
+      },
+      "limitations": "공식 표시 내용과 현재 판매 상태를 비교했다. 배치, 공식 승계·리뉴얼 및 추천 승인 요건은 추가 검수 대기다."
+    },
+    {
+      "lookupId": "lookup:paparecipe:1881",
+      "domesticSku": "1881",
+      "name": "파파레서피 가지 클리어링 포어 리파인 토너",
+      "volume": "150mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T06:24:01Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1881",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1881",
+          "kind": "official_shop_statutory_disclosure_text"
+        },
+        {
+          "url": "https://www.paparecipe.com/web/product/big/202601/ce3fe875ef19549de6e25ed29cfadafa.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=538",
+          "kind": "official_distinct_sku_comparison"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "kind": "ingredient_human_study"
+        }
+      ],
+      "findings": {
+        "moistureFit": "토너 단계. 건조·복합·유분별 단계와 현행 완제품 보습·마무리감 미확인.",
+        "actives": {
+          "listed": [
+            "글리세린",
+            "트레할로오스",
+            "나이아신아마이드",
+            "세라마이드이오피·엔에스·엔피·에이피"
+          ],
+          "purpose": "보습 보조 및 유분 관리 검토. 국소 2% 나이아신아마이드 인체시험이 있지만 이 토너의 공개 농도·같은 제형 결과는 미확인.",
+          "concentration": "공식 고시 농도 미확인.",
+          "officialFunctional": "기능성 고시 무"
+        },
+        "brand": "파파레서피",
+        "market": "KR",
+        "category": "toner",
+        "formAndUse": "얼굴에 바르고 흡수시키는 토너",
+        "manufacturer": "㈜코스온",
+        "responsibleSeller": "㈜에이비티아시아",
+        "identityMatch": "동일 국내 공식몰 상품번호 1881의 단품 150mL, 한국 제조 및 상품정보 고시를 대조했다. GS1 바코드와 배치 미확인.",
+        "saleStatus": "공식몰 구매 버튼 및 Product Offer InStock 표기 확인. 국내 공식 단종 공지 미확인.",
+        "versionSignal": {
+          "lookupId": "lookup:paparecipe:538",
+          "domesticSku": "538",
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=538",
+          "relation": "기존 가지 클리어링 스킨 200mL에 비해 SKU·용량·제조업자·책임판매업자·고시 처방이 다르다. 공식 승계·리뉴얼 표기 미확인."
+        },
+        "objectiveHydration": "완제품의 계측 보습과 지속시간 미확인.",
+        "perceivedHydrationAndFinish": "동일 국내 배치로 매칭되는 허용된 비식별 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main과 운영 공개 검색에 동일 ID가 있다. 수집 보고서의 추천 자격은 처방 검수 대기였다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://www.paparecipe.com/product/detail.html?product_no=1881",
+          "ingredientDisclosureKind": "official_shop_statutory_disclosure_text",
+          "representativeImageUrl": "https://www.paparecipe.com/web/product/big/202601/ce3fe875ef19549de6e25ed29cfadafa.jpg",
+          "purchaseDetailUrl": "https://www.paparecipe.com/product/detail.html?product_no=1881",
+          "ingredientListingSha256": "ffde69cc9bfdf4e5caa866eccf471f45f04442fd9db55413f6067595b8864d92",
+          "ingredientListingHashNormalization": "공식 전성분 행을 순서대로 쉼표로 나누고 항목의 양끝과 내부 연속 공백을 정규화한 뒤 쉼표로 연결한 UTF-8 SHA-256."
+        },
+        "nextReview": "양쪽 SKU와 과거 이력을 독립 보존한다. 공식 전성분·현행 출고 라벨과 처방 버전을 확정하고 해당 제형의 보습·자극·병용·관리 목적 적합성을 별도 검수한다."
+      },
+      "limitations": "공식 표시 내용과 현재 판매 상태를 비교했다. 배치, 공식 승계·리뉴얼 및 추천 승인 요건은 추가 검수 대기다."
+    },
+    {
+      "lookupId": "lookup:paparecipe:538",
+      "domesticSku": "538",
+      "name": "파파레서피 가지 클리어링 스킨",
+      "volume": "200mL",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T06:24:01Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=538",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://gi.esmplus.com/costory/paparecipe/page/2026_%EB%A6%AC%EB%89%B4%EC%96%BC/%EA%B0%80%EC%A7%80%20%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81%20%EC%8A%A4%ED%82%A8/paparecipe_eggplant_skin.jpg",
+          "kind": "official_shop_product_disclosure_image"
+        },
+        {
+          "url": "https://www.paparecipe.com/web/product/big/202602/4edcf4e14d4d91664ecd4ffbccaf6398.jpg",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1881",
+          "kind": "official_distinct_sku_comparison"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_discovery_and_formula_review_artifacts"
+        },
+        {
+          "url": "https://gi.esmplus.com/costory/paparecipe/page/2026_%EB%A6%AC%EB%89%B4%EC%96%BC/%EA%B0%80%EC%A7%80%20%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81%20%EC%8A%A4%ED%82%A8/01.jpg",
+          "kind": "official_detail_use_and_target_image"
+        }
+      ],
+      "findings": {
+        "moistureFit": "공식 상세는 건조함을 쉽게 느끼는 피부에 안내한다. 당김·유분별 단계와 마무리감 미확인. 에탄올 표기와 과거 자극·병용은 최종 필터 검토 대상으로 기록.",
+        "actives": {
+          "listed": [
+            "글리세린",
+            "프로판다이올",
+            "가지열매추출물",
+            "루페올"
+          ],
+          "purpose": "보습 보조 및 유분 고민 검토. 고시의 원료 비율만으로 완제품 적합도나 민감 피부의 체감을 추정하지 않는다.",
+          "concentration": "가지열매추출물 90% 표시. 글리세린·루페올·에탄올 농도 미확인.",
+          "officialFunctional": "기능성 고시 무"
+        },
+        "brand": "파파레서피",
+        "market": "KR",
+        "category": "toner",
+        "formAndUse": "스킨/토너 목록의 바르고 흡수시키는 얼굴 토너",
+        "manufacturer": "㈜이미인",
+        "responsibleSeller": "㈜코스토리",
+        "identityMatch": "동일 국내 공식몰 상품번호 538의 단품 200mL, 한국 제조 및 상품정보 고시를 대조했다. GS1 바코드와 배치 미확인.",
+        "saleStatus": "공식몰 구매 버튼 및 Product Offer InStock 표기 확인. 국내 공식 단종 공지 미확인.",
+        "versionSignal": {
+          "lookupId": "lookup:paparecipe:1881",
+          "domesticSku": "1881",
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1881",
+          "relation": "포어 리파인 토너 150mL와 별도 고시. 538은 가지열매추출물 90%, 에탄올·루페올을 표시하고 1881은 나이아신아마이드·세라마이드를 표시한다. 후속 제품이라는 공식 연결 미확인."
+        },
+        "objectiveHydration": "완제품의 계측 보습과 지속시간 미확인.",
+        "perceivedHydrationAndFinish": "동일 국내 배치로 매칭되는 허용된 비식별 후기 표본과 마무리감 미확인.",
+        "catalogMatch": "최신 main과 운영 공개 검색에 동일 ID가 있다. 수집 보고서의 추천 자격은 처방 검수 대기였다.",
+        "sameSkuEvidence": {
+          "ingredientDisclosureUrl": "https://gi.esmplus.com/costory/paparecipe/page/2026_%EB%A6%AC%EB%89%B4%EC%96%BC/%EA%B0%80%EC%A7%80%20%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81%20%EC%8A%A4%ED%82%A8/paparecipe_eggplant_skin.jpg",
+          "ingredientDisclosureKind": "official_shop_product_disclosure_image",
+          "representativeImageUrl": "https://www.paparecipe.com/web/product/big/202602/4edcf4e14d4d91664ecd4ffbccaf6398.jpg",
+          "purchaseDetailUrl": "https://www.paparecipe.com/product/detail.html?product_no=538",
+          "ingredientDisclosureImageSha256": "cfb48d55dbe0c3cf0984a87832747b8796093a643f01b9f780062c58c7647c94",
+          "disclosureDisplayedUseBy": "2027-02-12"
+        },
+        "nextReview": "양쪽 SKU와 과거 이력을 독립 보존한다. 공식 전성분·현행 출고 라벨과 처방 버전을 확정하고 해당 제형의 보습·자극·병용·관리 목적 적합성을 별도 검수한다."
+      },
+      "limitations": "공식 표시 내용과 현재 판매 상태를 비교했다. 배치, 공식 승계·리뉴얼 및 추천 승인 요건은 추가 검수 대기다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "1916",
+      "name": "파파레서피 봄비 허니 딥 모이스트 휩 효소 파우더 클렌저",
+      "volume": "50g",
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T06:24:01Z",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.paparecipe.com/product/detail.html?product_no=1916",
+          "kind": "official_domestic_single_product"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=257",
+          "kind": "official_domestic_all_products"
+        },
+        {
+          "url": "https://www.paparecipe.com/web/upload/NNEditor/20261006/EBB484EBB984ED9788EB8B88EB94A5EBAAA8EC9DB4EC8AA4ED8AB8ED9CA9ED9AA8EC868CED8C8CEC9AB0EB8D94ED81B4EBA08CECA080_EC8381EC84B8ED8E98EC9DB4ECA780.png",
+          "kind": "official_detail_claims_and_application_image"
+        },
+        {
+          "url": "https://www.paparecipe.com/web/product/big/202610/7dbe89c8825b32c2d7f5e1951a6c1040.png",
+          "kind": "official_primary_product_image"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_brand_discovery_artifact"
+        },
+        {
+          "url": "https://dearsince.vercel.app/",
+          "kind": "production_public_search"
+        }
+      ],
+      "findings": {
+        "moistureFit": "헹구는 얼굴 세안제. 세안 후 당김과 유분별 적합 단계 및 마무리감 미확인.",
+        "actives": {
+          "labelConfirmed": [],
+          "officialClaims": [
+            "호호바씨오일",
+            "세라마이드 복합체",
+            "셀룰로오스"
+          ],
+          "purpose": "공식 이미지의 소개와 사용법을 확인했다. 전체 국내 법정 고시를 확보한 뒤 실제 처방·효소 성분·자극 및 보습 적합성을 판단한다.",
+          "concentration": "공식 전체 고시와 농도 미확인."
+        },
+        "brand": "파파레서피",
+        "market": "KR",
+        "category": "cleanser",
+        "formAndUse": "효소 파우더에 물로 거품을 내어 쓰는 성인 얼굴용 2차 세안제.",
+        "saleStatus": "국내 공식몰 구매 버튼 및 Product Offer InStock 표기 확인.",
+        "identityMatch": "공식 전제품 257의 SKU 및 상세의 상품명·50g과 제품 사진이 일치. 내부 lookup ID 미배정.",
+        "catalogMatch": "최신 main, 수집 보고서 및 운영에 배포된 공개 검색 자료에서 SKU 1916을 확인하지 못했다.",
+        "objectiveHydration": "공식 완제품 시험 요약은 에이스피부임상연구소 만 19세 이상 성인 여성 22명, 2026-06-19~07-03, 세안 직후 및 30분 수분 유지와 2주 수분 손실량을 명시한다. 2주 그림의 수치와 표시 개선율은 단순 전후 계산과 일치하지 않아 효과량을 채택하지 않았다. 대조군·측정 단위·시험 배치와 원보고서 미확인.",
+        "perceivedHydrationAndFinish": "동일 버전 체감 표본 미확인.",
+        "sameSkuEvidence": {
+          "purchaseDetailUrl": "https://www.paparecipe.com/product/detail.html?product_no=1916",
+          "representativeImageUrl": "https://www.paparecipe.com/web/product/big/202610/7dbe89c8825b32c2d7f5e1951a6c1040.png",
+          "ingredientDisclosureUrl": null
+        },
+        "nextReview": "공식 목록 수집 후보로 넘긴다. 국내 실제 포장 전체와 책임판매업자·표시 성분을 확인하고, 공개 시험 원문·배치 연결을 최종 검수한다."
+      },
+      "limitations": "공식 상세 이미지에서 용량·사용 부위·제형을 확인했다. 같은 국내 SKU의 읽을 수 있는 법정 전성분 표시와 책임판매업자·처방 버전은 미확인이다."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": null,
+      "name": "파파레서피 공식 전제품·가지 라인 수집 누락",
+      "volume": null,
+      "formulaVersion": "검수 대기",
+      "checkedAt": "2026-12-02T06:24:01Z",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.paparecipe.com/",
+          "kind": "official_domestic_menu"
+        },
+        {
+          "url": "https://www.paparecipe.com/robots.txt",
+          "kind": "official_access_policy"
+        },
+        {
+          "url": "https://www.paparecipe.com/sitemap.xml",
+          "kind": "official_public_sitemap"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=282",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=257",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=298",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=288",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=289",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=297",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=292",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=293",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=295",
+          "kind": "official_domestic_catalog"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=282&page=2",
+          "kind": "official_list_second_page"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=282&page=3",
+          "kind": "official_list_third_page"
+        },
+        {
+          "url": "https://www.paparecipe.com/product/list.html?cate_no=257&page=2",
+          "kind": "official_list_second_page"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46813139028",
+          "kind": "official_brand_discovery_artifact"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/09b4beeea3e5dd18c28f50c4eadf28ff8cc2b91c/scripts/sync-official-routine-catalog.mjs",
+          "kind": "main_collector_reference"
+        },
+        {
+          "url": "https://dearsince.vercel.app/",
+          "kind": "production_public_search"
+        }
+      ],
+      "findings": {
+        "brand": "파파레서피",
+        "market": "KR",
+        "officialPath": "https://www.paparecipe.com/product/list.html?cate_no=282",
+        "catalogUrls": [
+          "https://www.paparecipe.com/product/list.html?cate_no=282",
+          "https://www.paparecipe.com/product/list.html?cate_no=257",
+          "https://www.paparecipe.com/product/list.html?cate_no=298",
+          "https://www.paparecipe.com/product/list.html?cate_no=288",
+          "https://www.paparecipe.com/product/list.html?cate_no=289",
+          "https://www.paparecipe.com/product/list.html?cate_no=297",
+          "https://www.paparecipe.com/product/list.html?cate_no=292",
+          "https://www.paparecipe.com/product/list.html?cate_no=293",
+          "https://www.paparecipe.com/product/list.html?cate_no=295"
+        ],
+        "menu": {
+          "all": [
+            "https://www.paparecipe.com/product/list.html?cate_no=282",
+            "https://www.paparecipe.com/product/list.html?cate_no=257"
+          ],
+          "cleanser": "https://www.paparecipe.com/product/list.html?cate_no=288",
+          "toner": "https://www.paparecipe.com/product/list.html?cate_no=289",
+          "lotion": "https://www.paparecipe.com/product/list.html?cate_no=297",
+          "serum": "https://www.paparecipe.com/product/list.html?cate_no=292",
+          "cream": "https://www.paparecipe.com/product/list.html?cate_no=293",
+          "sun": "https://www.paparecipe.com/product/list.html?cate_no=295",
+          "eggplantLine": "https://www.paparecipe.com/product/list.html?cate_no=298"
+        },
+        "access": "일반 robots에서 대상 목록·상세 경로 허용. 전제품 282의 공개 1~3쪽과 전제품 257의 1~2쪽, 기초 유형과 가지 라인의 공식 첫 페이지 모두 HTTP 200. 공식 메뉴의 로션 297은 템플릿 HTTP 200에 제품 카드 0개. 별도 전제품과 라인 목록에 에멀전이 보인다.",
+        "sitemap": "공개 /sitemap.xml 응답 200은 하위 목록 없는 urlset 124개 엔트리로, 65개 제품 링크가 표시된다. robots에는 사이트맵 지시가 없으며 sitemap loc 호스트는 메인 수집 설정 www.paparecipe.com과 다른 동일 서비스의 paparecipe.com이다. 수집기의 호스트 일치와 sitemap 지원 여부를 검토 인계한다.",
+        "coverage": {
+          "runId": 46813139028,
+          "artifact": {
+            "checkedPages": 7,
+            "usefulPages": 6,
+            "fetchedListings": 40,
+            "listedPathsExhausted": false,
+            "unavailablePaths": [],
+            "blockedPaths": [],
+            "unsupportedPaths": [
+              "/product/list.html?cate_no=288",
+              "/product/list.html?cate_no=289",
+              "/product/list.html?cate_no=297",
+              "/product/list.html?cate_no=292",
+              "/product/list.html?cate_no=293",
+              "/product/list.html?cate_no=346",
+              "/product/list.html?cate_no=295"
+            ],
+            "deferredPaths": [],
+            "emptyPages": [
+              "/product/list.html?cate_no=297"
+            ]
+          },
+          "separateOfficialListsWithObservedGaps": [
+            "https://www.paparecipe.com/product/list.html?cate_no=257",
+            "https://www.paparecipe.com/product/list.html?cate_no=282&page=2",
+            "https://www.paparecipe.com/product/list.html?cate_no=282&page=3",
+            "https://www.paparecipe.com/product/list.html?cate_no=298"
+          ],
+          "productLevelWholeCatalogMatched": false
+        },
+        "confirmedMissing": [
+          {
+            "domesticSku": "1916",
+            "name": "봄비 허니 딥 모이스트 휩 효소 파우더 클렌저",
+            "volume": "50g",
+            "url": "https://www.paparecipe.com/product/detail.html?product_no=1916",
+            "foundVia": "https://www.paparecipe.com/product/list.html?cate_no=257"
+          }
+        ],
+        "additionalUnverified": [
+          {
+            "domesticSku": "1212",
+            "url": "https://www.paparecipe.com/product/detail.html?product_no=1212",
+            "foundVia": "https://www.paparecipe.com/product/list.html?cate_no=282&page=2"
+          },
+          {
+            "domesticSku": "539",
+            "url": "https://www.paparecipe.com/product/detail.html?product_no=539",
+            "foundVia": "https://www.paparecipe.com/product/list.html?cate_no=298"
+          },
+          {
+            "domesticSku": "33",
+            "url": "https://www.paparecipe.com/product/detail.html?product_no=33",
+            "foundVia": "https://www.paparecipe.com/product/list.html?cate_no=257"
+          }
+        ],
+        "nextReview": "최신 수집기의 Cafe24 목록 파서가 이 브랜드의 공식 상품명 마크업을 지원한다. 현재 7개 유형만 직접 읽는 구성에서 추가 전용 공식 목록의 접근·페이지 경로와 누락 표본의 재검수 근거를 다음 등록 작업에 넘긴다."
+      },
+      "limitations": "공식 메뉴와 추가 공개 목록을 직접 확인했다. 옵션·세트·색조·의약품·립·마스크 품목과 일부 에멀전 등은 상세 점검이 남아 있으며 한국 운영 검색과 공식 전체 SKU 전수 비교는 미완료다."
     }
   ]
 }
