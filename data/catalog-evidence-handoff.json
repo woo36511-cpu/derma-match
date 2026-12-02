@@ -1528,16 +1528,189 @@
         "reusedIdentityCheckedAt": "2026-12-02"
       },
       "limitations": "증정 없는 공식 단품 전면 이미지와 동일 버전 재입고 확인 대기."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000014",
+      "domesticSku": "1000000014",
+      "name": "더퓨어로터스 연꽃잎 알로에 진정세럼",
+      "volume": "70mL",
+      "checkedAt": "2026-12-02T12:45:27+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000014",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000014/image/detail/1000000014_detail_389.jpg",
+          "kind": "official_single_item_front_and_carton"
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000564405662",
+          "kind": "domestic_retailer_out_of_stock"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000014/image/detail/1000000014_detail_389.jpg",
+        "imageValidation": "HTTP 200, 본문 JPEG 1000×1000 디코딩 성공. 공식 상세에서 같은 SKU의 단품 전면과 본품 상자를 보여주는 갤러리 이미지. 카탈로그 사진 맵에 연결.",
+        "identityMatch": "기존 검수 원장과 공식 원본의 상품번호 1000000014 및 70mL 국내 단품 일치. 해당 공식 상세에 표시된 포장 버전.",
+        "availability": "공식 상세에 InStock 표시가 있으나 같은 고시의 사용기한 2026-07-10 경과. 새 출고분 또는 재고 고시 미확인.",
+        "reusedIdentitySource": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000014",
+        "reusedIdentityCheckedAt": "2026-12-01"
+      },
+      "limitations": "사진은 기존 카탈로그와 연결. 현재 구입할 수 있는 동일 버전/기한 확인 후 구매 링크 연결."
+    },
+    {
+      "lookupId": "lookup:thepurelotus:1000000016",
+      "domesticSku": "1000000016",
+      "name": "더퓨어로터스 제주 연꽃잎 에센스 로션",
+      "volume": "125mL",
+      "checkedAt": "2026-12-02T12:45:27+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000016",
+          "kind": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000016/image/detail/1000000016_detail_284.jpg",
+          "kind": "official_single_item_front_and_carton"
+        },
+        {
+          "url": "https://www.29cm.co.kr/products/83946",
+          "kind": "domestic_retailer_past_batch"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://godomall-storage.cdn-nhncommerce.com/f2b9ba5c84cace66d9094168605c90ac/goods/1000000016/image/detail/1000000016_detail_284.jpg",
+        "imageValidation": "HTTP 200, 본문 JPEG 1000×1000 디코딩 성공. 공식 상세에서 같은 SKU의 단품 전면과 본품 상자를 보여주는 갤러리 이미지. 카탈로그 사진 맵에 연결.",
+        "identityMatch": "기존 검수 원장과 공식 원본의 상품번호 1000000016 및 125mL 국내 단품 일치. 해당 공식 상세에 표시된 포장 버전.",
+        "availability": "공식 상세에 InStock 표시가 있으나 같은 고시의 사용기한 2026-11-26 경과. 새 출고분 또는 재고 고시 미확인.",
+        "reusedIdentitySource": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000016",
+        "reusedIdentityCheckedAt": "2026-12-01"
+      },
+      "limitations": "사진은 기존 카탈로그와 연결. 현재 구입할 수 있는 동일 버전/기한 확인 후 구매 링크 연결."
+    },
+    {
+      "lookupId": "lookup:drg:9637",
+      "domesticSku": "9637",
+      "name": "닥터지 그린 마일드 업 선 플러스",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T12:45:27+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/9637",
+          "kind": "legacy_domestic_official_product"
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+          "kind": "official_domestic_retailer_single_product_detail"
+        },
+        {
+          "url": "https://m.shilladfs.com/estore/kr/ko/p/4937020",
+          "kind": "domestic_50ml_reference"
+        },
+        {
+          "url": "https://asset.m-gs.kr/prod/1103743433/1/550",
+          "kind": "official_domestic_retailer_single_item_front"
+        },
+        {
+          "url": "https://i.ebayimg.com/images/g/DLwAAOSwhUdnaFmC/s-l1200.jpg",
+          "kind": "existing_catalog_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://i.ebayimg.com/images/g/DLwAAOSwhUdnaFmC/s-l1200.jpg",
+        "imageValidation": "기존 단품 JPEG HTTP 200 및 1000×1000 디코딩, GS 정품 50mL 공식 판매 이미지와 전면 일치.",
+        "purchaseUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+        "purchaseType": "retailer",
+        "retailerSku": "1103743433",
+        "identityMatch": "기존 원장의 공식 9637 36개 공개 고시 배열·한국콜마 제조와 GS 50mL 공개 고시 일치. GS 브랜드 공지에서 책임판매업자 표기 전환 전후 내용물·전성분 동일을 명시. 기존 국내 공식 SKU와 GS SKU 각각 기록.",
+        "availability": "GS SHOP 공식 판매처 인증 상세에 판매중, InStock, 구매 버튼과 배송 예정 표시. 쿠팡 현행 동일 단품 재고 검증 불가.",
+        "reusedIdentitySource": "https://www.gsshop.com/prd/prd.gs?prdid=1103743433",
+        "reusedIdentityCheckedAt": "2026-12-01T12:20:44Z"
+      },
+      "limitations": "판매 링크와 대표 사진만 확인. 실제 출고 배치나 개별 바코드 검수, 추천 자격은 해당 검수에서 별도 판단."
+    },
+    {
+      "lookupId": "lookup:etude:31593",
+      "recommendationId": 141,
+      "domesticSku": "31593",
+      "name": "에뛰드 순정 디렉터 수분 선크림 SPF50+ PA++++",
+      "volume": "50mL",
+      "checkedAt": "2026-12-02T12:45:27+09:00",
+      "status": "insufficient",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/",
+          "kind": "official_domestic_product_disclosure"
+        },
+        {
+          "url": "https://www.etude.com/wp-content/uploads/2022/07/01-4-430x430.jpg",
+          "kind": "existing_official_single_item_front"
+        },
+        {
+          "url": "https://brand.naver.com/etude/products/6474058291",
+          "kind": "linked_official_brand_store_unconfirmed"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000809297259&salestrNo=6005&siteNo=7024",
+          "kind": "domestic_retailer_variant_disclosure_conflict"
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4314640945",
+          "kind": "domestic_retailer_out_of_stock"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://www.etude.com/wp-content/uploads/2022/07/01-4-430x430.jpg",
+        "imageValidation": "기존 공식 단품 JPEG HTTP 200 및 디코딩 확인.",
+        "identityMatch": "공식 상품 31593, 50mL 및 SPF50+ PA++++는 기존 공식 전성분 검수와 일치. SSG 단품은 법정 상세의 기능성 없음 표기와 공식 표시가 충돌.",
+        "availability": "네이버 공식 구매 상세 확인 불가, 확인한 쿠팡 단품 1건 품절 및 다른 후보 현행 접근 불가. G마켓 품절, 올리브영은 1+1 기획.",
+        "reusedIdentitySource": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-%eb%94%94%eb%a0%89%ed%84%b0-%ec%88%98%eb%b6%84-%ec%84%a0%ed%81%ac%eb%a6%bc-spf50-pa-50ml/",
+        "reusedIdentityCheckedAt": "2026-12-02T02:50:26.866Z"
+      },
+      "limitations": "실제 판매 중이고 동일 국내 버전이 확인되는 50mL 단품만 연결."
+    },
+    {
+      "lookupId": null,
+      "candidateId": "oy-A000000153859",
+      "sourceKey": "oliveyoung:A000000153859",
+      "domesticSku": "A000000153859",
+      "name": "아이소이 모이스춰닥터 장수진 수분토너",
+      "volume": "130mL",
+      "checkedAt": "2026-12-02T12:45:27+09:00",
+      "status": "ready",
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000153859",
+          "kind": "domestic_retailer_single_product_detail"
+        },
+        {
+          "url": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015385913ko.jpg?l=ko",
+          "kind": "retailer_single_item_front"
+        }
+      ],
+      "findings": {
+        "imageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015385913ko.jpg?l=ko",
+        "purchaseUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000153859",
+        "purchaseType": "retailer",
+        "identityMatch": "발견 후보와 올리브영의 상품번호·아이소이 브랜드·모이스춰닥터 수분토너·130mL 단품 일치.",
+        "imageValidation": "공식 판매처 상세 갤러리의 단품 전면 JPEG HTTP 200, 1000×1000 디코딩.",
+        "availability": "판매 상세 바로구매, soldOutFlag=false 확인."
+      },
+      "limitations": "운영 등록 후 동일 국내 SKU·용량·버전 재대조. 현재 후보 인계만 진행."
     }
   ],
   "nextTargets": [
     {
       "lookupId": "lookup:thepurelotus:1000000014",
-      "reason": "현재 국내 판매 버전 확인 뒤 단품 사진 및 판매 상세 확인"
+      "reason": "대표 사진 연결 완료. 국내 판매 단품의 출고분 사용기한과 현행 버전 확인 후 구매 링크 연결"
     },
     {
       "lookupId": "lookup:thepurelotus:1000000016",
-      "reason": "현재 국내 판매 버전 확인 뒤 단품 사진 및 판매 상세 확인"
+      "reason": "대표 사진 연결 완료. 국내 판매 단품의 출고분 사용기한과 현행 버전 확인 후 구매 링크 연결"
     },
     {
       "lookupId": "lookup:lemieux:122",
@@ -1546,10 +1719,6 @@
     {
       "lookupId": "lookup:ceraveus:renewing-sa-cleanser",
       "reason": "국내 SKU만 확인 시 처리. 미국 공식 판매와 국내 정식수입 SKU 구분."
-    },
-    {
-      "lookupId": "lookup:drg:9637",
-      "reason": "기존 검수 원장과 GS SHOP에 같은 명칭·용량 및 이미지 응답은 확인되지만 국내 현행 라벨과 실제 구매 가능 옵션 상태, 이전 공식 SKU 연결이 필요."
     },
     {
       "lookupId": "lookup:etude:31586",
@@ -1589,7 +1758,7 @@
     },
     {
       "lookupId": "lookup:etude:31593",
-      "reason": "다음 미처리 추천 ID 141. 순정 디렉터 수분 선크림 50mL의 동일 국내 단품 사진 및 판매 상세 확인"
+      "reason": "대표 사진 정상. 네이버 공식 상세 또는 현행 국내 50mL 단품 판매 및 버전 일치 재확인"
     }
   ],
   "catalogDeployment": {
