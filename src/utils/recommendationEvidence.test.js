@@ -1,4 +1,5 @@
 import { products } from "../data/products";
+import { isProductAllowedForContext } from "./productCatalog";
 import { getProductEvidenceStatus, PRODUCT_CARE_AXES } from "./productEvidence";
 import { getProductCareProfile } from "./productCareProfile";
 import { getConcernMatchScore, getRecommendationBreakdown } from "./recommendationScoring";
@@ -109,4 +110,13 @@ test("excludes body-only and uncertain products from facial recommendations", ()
   expect(getProductEvidenceStatus({ ...supported, name: "예시 바디 전용 크림", usageArea: "face_and_body" }).eligible).toBe(false);
   expect(getProductEvidenceStatus({ ...supported, name: "예시 베이비 페이셜 크림", usageArea: "face" }).eligible).toBe(false);
   expect(getProductEvidenceStatus({ ...supported, name: "예시 스칼프 세럼" }).eligible).toBe(false);
+});
+
+test("keeps cleansing balms out of the basic cleanser pool", () => {
+  const cleanser = getRankedProductCandidates("cleanser", 5)[0];
+  expect(isProductAllowedForContext(cleanser, "cleanser")).toBe(true);
+  for (const name of ["예시 클렌징밤", "예시 클렌징 밤", "Example Cleansing Balm"]) {
+    expect(isProductAllowedForContext({ ...cleanser, name }, "cleanser")).toBe(false);
+  }
+  expect(isProductAllowedForContext({ ...cleanser, category: "cleansing_balm" }, "cleanser")).toBe(false);
 });
