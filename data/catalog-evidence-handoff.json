@@ -6355,6 +6355,417 @@
         "nextAction": "외부 집계가 승인된 리뷰에서 240mL 펌프 본품과 리필·기획을 구분할 수 있을 때 세안 후 당김·잔여감·체감 보습을 확인한다."
       },
       "limitations": "후기 확인·채택 각 0건. 제품 설명의 당김 관련 문구, 공식 시험 표시와 판매 페이지 정보는 사용감 점수의 원자료로 쓰지 않았다."
+    },
+    {
+      "lookupId": "lookup:etude:31584",
+      "domesticSku": "31584",
+      "name": "에뛰드 수분가득 콜라겐 크림",
+      "volume": "75ml",
+      "formulaVersion": "sha256:f6925fd425367e6c1562d9af6c2506a702bb6a1df69649c9f54b6ea55c6d2ee9",
+      "checkedAt": "2026-12-02T08:36:44Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.etude.com/shop/category/skin-care/skin-care-all/%EC%88%98%EB%B6%84%EA%B0%80%EB%93%9D-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC-75ml/",
+          "kind": "official_domestic_75ml_formula"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000028&onlineProdSn=53257",
+          "kind": "official_single_item_review_listing_metadata"
+        },
+        {
+          "url": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+          "kind": "official_amoremall_review_service_purpose"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/3b24921365ef50f7dcccbdb8f5ee073d97a358ec/data/catalog-evidence-handoff.json",
+          "kind": "reused_product_media_and_domestic_sku"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/src/data/verifiedRoutineFormulas.json",
+          "kind": "main_verified_formula"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/src/data/catalogRecommendationApprovals.json",
+          "kind": "main_recommendation_approval"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/241",
+          "kind": "open_product_review_pr"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/data/catalog-recheck-ledger.json",
+          "kind": "pinned_main_review_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46832918755",
+          "kind": "latest_completed_official_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/src/utils/recommendationScoring.js",
+          "kind": "main_review_scoring_schema"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%EC%88%98%EB%B6%84%EA%B0%80%EB%93%9D-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC-75ml/",
+          "sourceCheckedAt": "2026-11-29T15:09:42.436Z",
+          "mediaCheckedAt": "2026-12-02T13:39:54+09:00",
+          "match": "lookup 31584 75mL과 아모레몰 판매상품 53257의 본품 이름·용량, 공식 사진과 표시 전성분 배열 29개 일치. 후기별 제조 배치나 처방 기간 연결은 미확인."
+        },
+        "comparison": {
+          "officialQueue": "lookup 31584·75mL 일치",
+          "officialFormulaReview": "공식 29개 표시 처방 지문과 main 일치",
+          "openReviewPR": "#241의 제품 검수와 구분"
+        },
+        "recommendation": {
+          "id": 126,
+          "catalogAuditReviewedAt": "2026-11-30",
+          "formulaReviewedAtForScore": null,
+          "volume": "75ml",
+          "reviewExperiencePresent": false,
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "아모레몰",
+            "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=110090000028&onlineProdSn=53257",
+            "policyUrl": "https://www.beautypoint.co.kr/privacy/popup/annex/ANNEX001_20250904_11",
+            "checkedAt": "2026-12-02T08:36:44Z",
+            "access": "external_aggregation_and_exact_review_version_unconfirmed",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "exclusionBreakdown": {
+              "duplicate": null,
+              "promotional": null,
+              "gifted": null,
+              "versionUnconfirmed": null
+            },
+            "reason": "동일 75mL 공식 상품의 공개 리뷰 섹션을 확인했다. 공개 리뷰 서비스 문서는 아모레몰 리뷰 프로필과 작성에 관한 용도를 명시하고 디얼신스의 외부 집계 허용이나 승인 API를 제시하지 않는다. 후기별 출고 처방이나 유효 날짜 구간도 확인되지 않았다."
+          }
+        ],
+        "nextAction": "집계가 승인된 75mL 후기에서 출고 제품의 동일 표시 처방과 날짜 범위를 확인한다.",
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 조건을 확인한 동일 국내 버전 후기가 없어 개별 후기 표본을 검수하지 않았다. 기간과 사유별 제외 수, 속성별 빈도는 미산출."
+        }
+      },
+      "limitations": "공식 국내 판매 규격 및 표시 처방은 연결했다. 제조사·유통사 표기, 표시 리뷰 수, 과거 제공 설문은 사용감 점수 표본으로 채택하지 않았다."
+    },
+    {
+      "lookupId": "lookup:drg:4009",
+      "domesticSku": "4009",
+      "name": "닥터지 약산성 클렌징 젤 폼",
+      "volume": "200ml",
+      "formulaVersion": null,
+      "checkedAt": "2026-12-02T08:36:44Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/item/4009",
+          "kind": "legacy_official_lookup_reference"
+        },
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743449",
+          "kind": "current_domestic_gs_disclosure_and_review_listing_metadata"
+        },
+        {
+          "url": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+          "kind": "gsshop_terms_article_23"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1913916",
+          "kind": "public_review_product_metadata_only"
+        },
+        {
+          "url": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+          "kind": "hwahae_review_licensing_terms"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/dcd450c7e104cb496310f512b6641782caafa48a/data/catalog-evidence-handoff.json",
+          "kind": "reused_market_identity_and_version_boundary"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/data/catalog-recheck-ledger.json",
+          "kind": "pinned_main_review_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46832918755",
+          "kind": "latest_completed_official_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/src/utils/recommendationScoring.js",
+          "kind": "main_review_scoring_schema"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103743449",
+          "sourceCheckedAt": "2026-12-02T05:31:42Z",
+          "match": "기존 공식 4009와 현행 GS 1103743449의 국내 제품명과 200mL는 일치한다. 현행 한국콜마·엘오케이 28개 표시를 재대조했다. 현재 GS의 책임판매업자 전환 공지는 그 전환 기간의 포장 표기만 달라진다고 안내한다. 더 오래된 4009·SSG 발췌와 현행 GS는 바코드·배치가 미연결이고 표시 성분에 차이가 있다."
+        },
+        "comparison": {
+          "officialQueue": "기존 4009 200mL",
+          "officialFormulaReview": "official_source_needs_review",
+          "openReviewPR": "동일 사용감 작업 미확인"
+        },
+        "recommendation": {
+          "legacyId": 27,
+          "eligibleExactApproval": null,
+          "catalogAuditReviewedAt": null,
+          "formulaReviewedAtForScore": null,
+          "volume": "200ml",
+          "reviewExperiencePresent": false,
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "GS SHOP",
+            "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103743449",
+            "policyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+            "checkedAt": "2026-12-02T08:36:44Z",
+            "access": "external_aggregation_and_exact_review_version_unconfirmed",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "exclusionBreakdown": {
+              "duplicate": null,
+              "promotional": null,
+              "gifted": null,
+              "versionUnconfirmed": null
+            },
+            "reason": "현행 200mL 공식 판매처 상세 및 포장 전환 안내가 확인된다. 4009와 동일 제조 배치를 구분할 후기 날짜·표시가 없고, 몰의 권리 정보 이용 제한 조항 외에 추천용 집계 허용이나 승인 API를 찾지 못했다."
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/1913916",
+            "policyUrl": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+            "checkedAt": "2026-12-02T08:36:44Z",
+            "access": "external_aggregation_and_exact_review_version_unconfirmed",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "exclusionBreakdown": {
+              "duplicate": null,
+              "promotional": null,
+              "gifted": null,
+              "versionUnconfirmed": null
+            },
+            "reason": "표기 용량 200mL의 리뷰 목록은 확인했다. 플랫폼 약관의 리뷰 활용은 화해 및 화해가 관리하는 제휴·협력 범위를 포함한다. 디얼신스에 적용되는 집계 승인 및 후기별 처방·기간 표시는 확인되지 않았다."
+          }
+        ],
+        "nextAction": "4009와 GS 1103743449의 바코드·생산 처방을 대조하고 외부 집계 권한 및 후기 귀속 날짜가 확인되면 다시 조사한다.",
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 조건을 확인한 동일 국내 버전 후기가 없어 개별 후기 표본을 검수하지 않았다. 기간과 사유별 제외 수, 속성별 빈도는 미산출."
+        }
+      },
+      "limitations": "책임판매 라벨 변경 공지를 구 SKU와 현행 SKU의 처방 일치·리뉴얼 확정으로 사용하지 않는다. 기존 버전이 불명하므로 사용감 근거 승인 대기."
+    },
+    {
+      "lookupId": null,
+      "domesticSku": "22",
+      "name": "아크웰 피에이치 밸런싱 버블 프리 클렌징 젤",
+      "volume": "160ml",
+      "formulaVersion": "sha256:ef2a794d6da7f382a09185bca4790b237e626c5b7547689d513ebdf769191b85",
+      "checkedAt": "2026-12-02T08:36:44Z",
+      "status": "unavailable",
+      "sources": [
+        {
+          "url": "https://e-giverny.com/product/detail.html?product_no=22",
+          "kind": "responsible_distributor_kr_160ml_disclosure"
+        },
+        {
+          "url": "https://e-giverny.com/member/agreement.html",
+          "kind": "official_store_article_22"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000055892400",
+          "kind": "domestic_same_named_160ml_identity_crosscheck"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000163444",
+          "kind": "oliveyoung_160ml_bundle_listing_metadata"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/company/terms.do",
+          "kind": "oliveyoung_terms"
+        },
+        {
+          "url": "https://www.glowpick.com/products/141526",
+          "kind": "glowpick_product_metadata_only"
+        },
+        {
+          "url": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+          "kind": "glowpick_published_review_licensing_offer"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/data/catalog-recheck-ledger.json",
+          "kind": "pinned_main_review_ledger"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/46832918755",
+          "kind": "latest_completed_official_queue_and_formula_review"
+        },
+        {
+          "url": "https://github.com/woo36511-cpu/derma-match/blob/d67e9c66b8270e4562d4b85b116819ac55bce712/src/utils/recommendationScoring.js",
+          "kind": "main_review_scoring_schema"
+        }
+      ],
+      "findings": {
+        "identity": {
+          "market": "KR",
+          "sourceUrl": "https://e-giverny.com/product/detail.html?product_no=22",
+          "sourceCheckedAt": "2026-12-02",
+          "candidateId": "oy-A000000163444",
+          "sourceKey": "oliveyoung:A000000163444",
+          "match": "비앤에이치코스메틱 공식 22의 160mL 얼굴 세안 젤, 공식·SSG 표시 전성분 배열 26개 일치는 원장에서 재사용했다. 올리브영은 같은 이름·용량의 1+1이고 개별 출고 본품 후면 라벨과 GTIN은 미확인. 글로우픽 141526의 160mL 표시만 확인했다."
+        },
+        "comparison": {
+          "officialQueue": "동일 내부 lookup ID 미확인",
+          "officialFormulaReview": "공식 자동 검수의 동일 lookup ID 미확인, 표시 처방은 원장 기준",
+          "openReviewPR": "동일 사용감 작업 미확인"
+        },
+        "recommendation": {
+          "id": null,
+          "catalogAuditReviewedAt": null,
+          "formulaReviewedAtForScore": null,
+          "volume": "160ml",
+          "reviewExperiencePresent": false,
+          "minimumPerAttribute": 20,
+          "scoreCandidate": false
+        },
+        "reviewSources": [
+          {
+            "platform": "아크웰 공식몰",
+            "url": "https://e-giverny.com/product/detail.html?product_no=22",
+            "policyUrl": "https://e-giverny.com/member/agreement.html",
+            "checkedAt": "2026-12-02T08:36:44Z",
+            "access": "external_aggregation_and_exact_review_version_unconfirmed",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "exclusionBreakdown": {
+              "duplicate": null,
+              "promotional": null,
+              "gifted": null,
+              "versionUnconfirmed": null
+            },
+            "reason": "공식 22의 공개 상품 고시를 열었다. 약관 제22조에서 몰에 권리가 있는 정보의 사전 승낙 없는 영리 이용을 제한한다. 별도 집계 승낙·동일 처방 후기 기간 미확인."
+          },
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000163444",
+            "policyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+            "checkedAt": "2026-12-02T08:36:44Z",
+            "access": "external_aggregation_and_exact_review_version_unconfirmed",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "exclusionBreakdown": {
+              "duplicate": null,
+              "promotional": null,
+              "gifted": null,
+              "versionUnconfirmed": null
+            },
+            "reason": "160mL 1+1 상품 식별만 재확인했다. 후기별 본품 배치와 외부 집계 허용 범위가 미확인이다."
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/141526",
+            "policyUrl": "https://glowpickad.oopy.io/1c343012-6b32-80e5-b8e5-e9d698333eb5",
+            "checkedAt": "2026-12-02T08:36:44Z",
+            "access": "external_aggregation_and_exact_review_version_unconfirmed",
+            "from": null,
+            "through": null,
+            "checked": 0,
+            "accepted": 0,
+            "excluded": 0,
+            "exclusionBreakdown": {
+              "duplicate": null,
+              "promotional": null,
+              "gifted": null,
+              "versionUnconfirmed": null
+            },
+            "reason": "동일 표기명·용량과 공개 요약이 확인된다. 공개 라이선스 안내만으로 디얼신스가 해당 후기들을 추천에 집계할 권한은 확인되지 않는다. 요약의 후기별 처방·날짜·제공 여부를 분리할 수 없다."
+          }
+        ],
+        "nextAction": "공식 22와 올리브영 160mL 본품의 GTIN·출고 기준을 먼저 대조하고 허용된 후기에서 당김·잔여감·체감 보습을 구분한다.",
+        "sample": {
+          "from": null,
+          "through": null,
+          "checked": 0,
+          "accepted": 0,
+          "excluded": 0,
+          "exclusionBreakdown": {
+            "duplicate": null,
+            "promotional": null,
+            "gifted": null,
+            "versionUnconfirmed": null
+          },
+          "lightweight": {
+            "positive": null,
+            "negative": null
+          },
+          "moisturizingFeel": {
+            "positive": null,
+            "negative": null
+          },
+          "note": "허용 조건을 확인한 동일 국내 버전 후기가 없어 개별 후기 표본을 검수하지 않았다. 기간과 사유별 제외 수, 속성별 빈도는 미산출."
+        }
+      },
+      "limitations": "국내 단품 표시 처방은 공식 22 기준이다. 기획 출고품 및 플랫폼 후기의 처방·권한 미확인."
     }
   ]
 }
