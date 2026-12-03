@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T04:51:07.683Z",
-  "baseCommit": "a6ef40951c0a838e2f1856882aa24f42038a5a0f",
+  "updatedAt": "2026-12-03T05:51:32.395Z",
+  "baseCommit": "da50f709c0efc5f7e197e9900f39d13ff2bd46fd",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "닥터엘시아",
+  "nextBrandKey": "닥터자르트",
   "counts": {
     "queue": 475,
-    "brandsChecked": 35,
+    "brandsChecked": 38,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
-    "pendingPublication": 0
+    "newCandidates": 6,
+    "pendingPublication": 7
   },
   "brands": {
     "비오투름": {
@@ -7787,7 +7787,10 @@
           "volume": "50ml",
           "stockStatus": "domestic_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-03",
+          "status": "confirmed_submitted",
+          "registrationPr": 427,
+          "lookupId": "listed:087d0df6617f89b7120d5e60"
         }
       ],
       "checkedAt": "2026-12-03",
@@ -7812,26 +7815,353 @@
             "status": "pending_daily_deploy"
           },
           "mergeCommit": "a6ef40951c0a838e2f1856882aa24f42038a5a0f"
+        },
+        {
+          "id": "listed:087d0df6617f89b7120d5e60",
+          "name": "닥터슈라클 AC 큐어 솔루션 핑크젤",
+          "brand": "닥터슈라클",
+          "brandAlias": "Dr.Ceuracle",
+          "category": "cleanser",
+          "volume": "50ml",
+          "listingUrl": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=964",
+          "sourceProductId": "964",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
         }
       ]
+    },
+    "닥터엘시아": {
+      "brand": "닥터엘시아",
+      "aliases": [
+        "Dr.Althea",
+        "Dr. Althea",
+        "Doctor Althea"
+      ],
+      "categories": {
+        "cleanser": "공식 전체 4페이지와 클렌징 목록 대조. 345 릴리프 데일리 젤 클렌저 올리브영 기존 ID 유지. 밤 제외.",
+        "toner": "Toner/Pad 및 미스트 메뉴 대조. 345 릴리프 크림 미스트는 별도 미스트 분류.",
+        "serum": "세럼 및 345 라인 확인. 345 세럼·비타민 C·아쿠아 마린 기존 SKU 유지.",
+        "moisturizer": "크림 및 345 라인에서 147·345·아쿠아 마린·멜라클리어 기존 ID 대조."
+      },
+      "sources": [
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=250&page=4",
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=277",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=162",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=264",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=197",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=275",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/product/list.html?cate_no=142",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.doctoralthea.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001325",
+          "lastPage": null,
+          "status": "featured_products_checked"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 추천 상품 확인. 전체상품 마지막 페이지 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": []
+    },
+    "닥터오라클": {
+      "brand": "닥터오라클",
+      "aliases": [
+        "Dr.Oracle",
+        "Dr. Oracle"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 및 21STAY 라인에서 에이테라 클렌징폼 100ml 신규.",
+        "toner": "공식 토너 및 21STAY 라인에서 에이테라 토너 120ml 신규.",
+        "serum": "공식 세럼/앰플·EPL·21STAY 대조. 히아루로닉 앰플과 EPL 큐어 세럼 신규. 1180 두 앰플 묶음 제외.",
+        "moisturizer": "로션·크림/멀티밤 2페이지·라인별 대조. 에이테라 크림과 EPL 큐어 크림 본품 신규."
+      },
+      "sources": [
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=361&page=6",
+          "lastPage": 6,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=439&page=5",
+          "lastPage": 5,
+          "status": "partial_paginated_list"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=102",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=103",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=104",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=281",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=105&page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=439&page=6",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.droracle.co.kr/product/list.html?cate_no=147",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://droracle.co.kr/product/list.html?cate_no=85&page=1",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.droracle.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A008851",
+          "lastPage": null,
+          "status": "visible_brand_page_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전제품 6페이지 연결 실패. 올리브영 브랜드관 전체상품과 마지막 페이지 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "name": "닥터오라클 EPL 이피엘 리메디 솔루션",
+          "volume": "30ml",
+          "listingUrl": "https://droracle.co.kr/product/list.html?cate_no=85&page=1",
+          "category": "serum",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "국내 공식 라인 목록에서 판매 확인. 성인 얼굴용 세럼 제형·용법 대조 대기."
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:54fcde6b0a660eb2b69f9006",
+          "name": "닥터오라클 21STAY 에이테라 클렌징폼",
+          "brand": "닥터오라클",
+          "brandAlias": "Dr.Oracle",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://www.droracle.co.kr/product/21stay%C2%AE%EC%97%90%EC%9D%B4%ED%85%8C%EB%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC100ml/419/category/147/display/1/)",
+          "sourceProductId": "419",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:75efa72d33f5b60ea3b971b3",
+          "name": "닥터오라클 21STAY 에이테라 토너",
+          "brand": "닥터오라클",
+          "brandAlias": "Dr.Oracle",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://www.droracle.co.kr/product/21stay%C2%AE%EC%97%90%EC%9D%B4%ED%85%8C%EB%9D%BC-%ED%86%A0%EB%84%88120ml/361/category/147/display/1/)",
+          "sourceProductId": "361",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:956b24777abb0d6cca9e2366",
+          "name": "닥터오라클 21STAY 히아루로닉 앰플",
+          "brand": "닥터오라클",
+          "brandAlias": "Dr.Oracle",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.droracle.co.kr/product/21stay%C2%AE%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%95%B0%ED%94%8C-30ml/367/category/147/display/1/)",
+          "sourceProductId": "367",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:4d9ffbf10934940ac2ea6ee0",
+          "name": "닥터오라클 21STAY 에이테라 크림",
+          "brand": "닥터오라클",
+          "brandAlias": "Dr.Oracle",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.droracle.co.kr/product/21stay%C2%AE%EC%97%90%EC%9D%B4%ED%85%8C%EB%9D%BC-%ED%81%AC%EB%A6%BC50ml/363/category/147/display/1/)",
+          "sourceProductId": "363",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:b1ef96d1f1df683c97e85344",
+          "name": "닥터오라클 EPL 이피엘 큐어 크림 XD",
+          "brand": "닥터오라클",
+          "brandAlias": "Dr.Oracle",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://droracle.co.kr/product/epl-%EC%9D%B4%ED%94%BC%EC%97%98%C2%AE%ED%81%90%EC%96%B4-%ED%81%AC%EB%A6%BC-xd-60ml-%ED%81%90%EC%96%B4%EC%84%B8%EB%9F%BC-%EC%83%98%ED%94%8C-5%EB%A7%A4-%EC%A6%9D%EC%A0%95/220/category/85/display/1/)",
+          "sourceProductId": "220",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:5e57372c0102ce40bb8ff851",
+          "name": "닥터오라클 EPL 이피엘 밸런싱 큐어 세럼 XD",
+          "brand": "닥터오라클",
+          "brandAlias": "Dr.Oracle",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://m.droracle.co.kr/product/epl-%EC%9D%B4%ED%94%BC%EC%97%98%C2%AE%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%90%EC%96%B4-%EC%84%B8%EB%9F%BC-xd-30ml/1124/category/104/display/1/",
+          "sourceProductId": "1124",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 427,
+          "prHead": "a78361d8668eade850a9812642c53215fc4a1154",
+          "production": {
+            "status": "pending_merge"
+          }
+        }
+      ]
+    },
+    "닥터이쿠아": {
+      "brand": "닥터이쿠아",
+      "aliases": [
+        "Dr.Equa",
+        "Dr. Equa",
+        "DREQUA"
+      ],
+      "categories": {
+        "cleanser": "공식 SHOP 1쪽과 공개 사이트맵에서 세안제 미발견.",
+        "toner": "공식 SHOP 1쪽과 공개 사이트맵에서 토너 미발견.",
+        "serum": "공식 SHOP과 공개 사이트맵의 세럼 3종 ID 52–54 모두 기존 공식 검색과 일치.",
+        "moisturizer": "공식 SHOP 1쪽 및 공개 사이트맵에서 얼굴용 크림·로션 미발견."
+      },
+      "sources": [
+        {
+          "url": "https://www.drequa.com/product/list.html?cate_no=147",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drequa.com/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 공개 목록 범위 완료. 허용 국내 판매처 브랜드관 추가 확인 필요."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T04:51:07.683Z",
+    "checkedAt": "2026-12-03T05:51:32.395Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "a6ef40951c0a838e2f1856882aa24f42038a5a0f",
-    "newlyMerged": 8,
+    "mainCommit": "da50f709c0efc5f7e197e9900f39d13ff2bd46fd",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 424,
-    "newPrHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 8,
+    "newPr": 427,
+    "newPrHead": "a78361d8668eade850a9812642c53215fc4a1154",
+    "newPrStatus": "open_waiting_ci",
+    "newlySubmitted": 7,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "a6ef40951c0a838e2f1856882aa24f42038a5a0f",
-    "otherPendingPrs": [],
+    "otherPendingPrs": [
+      427
+    ],
     "otherPendingPrStatus": {
       "402": {
         "status": "merged",
@@ -7868,15 +8198,16 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "닥터벨머",
-      "닥터브로너스",
-      "닥터슈라클"
+      "닥터엘시아",
+      "닥터오라클",
+      "닥터이쿠아"
     ],
-    "eligibleCandidates": 8,
-    "identityPending": 5,
-    "pr": 424,
-    "nextBrandKey": "닥터엘시아",
-    "merged": 8,
+    "eligibleCandidates": 6,
+    "previousCandidateSubmitted": 1,
+    "identityPending": 1,
+    "pr": 427,
+    "nextBrandKey": "닥터자르트",
+    "merged": 0,
     "production": 0
   }
 }
