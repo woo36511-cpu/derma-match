@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T18:56:00.885Z",
-  "baseCommit": "75e1e435b3a1a7039d5d2ce93c12977ae9ecf107",
+  "updatedAt": "2026-12-03T19:46:54.406Z",
+  "baseCommit": "12a6094ad4b11494e7bcc94c11693baf70463ea0",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "디퍼",
+  "nextBrandKey": "땡큐파머",
   "counts": {
     "queue": 475,
-    "brandsChecked": 77,
+    "brandsChecked": 80,
     "brandsFullyCovered": 0,
-    "newCandidates": 7,
-    "pendingPublication": 0
+    "newCandidates": 6,
+    "pendingPublication": 6
   },
   "brands": {
     "비오투름": {
@@ -16637,20 +16637,354 @@
       "checkedAt": "2026-12-04",
       "status": "partial",
       "candidates": []
+    },
+    "디퍼": {
+      "brand": "디퍼",
+      "aliases": [
+        "DPPR",
+        "디퍼 DPPR"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 카테고리와 전체상품에서 히알큐브 플러딩 클렌징 폼 150ml 신규. 기존 소이큐브 팩투폼 120ml 유지.",
+        "toner": "히알큐브 플러딩 동일 300ml 기존 ID 유지, 다량 구성 제외.",
+        "serum": "히알큐브 50ml·소이큐브 50ml·PDRN 미들샷 세럼 30ml는 기존 검색 품목 유지.",
+        "moisturizer": "히알큐브 플러딩 100ml 기존 검색 유지. PDRN 미들샷 크림 50ml 신규."
+      },
+      "sources": [
+        {
+          "url": "https://dpprskin.co.kr/category/all/24/",
+          "lastPage": 4,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/category/category/27/",
+          "lastPage": 1,
+          "status": "category_index_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/category/%ED%81%B4%EB%A0%8C%EC%A7%95/29/",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/category/%ED%86%A0%EB%84%88%EC%8A%A4%ED%82%A8/30/",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/category/%EC%84%B8%EB%9F%BC%EC%97%90%EC%84%BC%EC%8A%A4/31/",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/category/%ED%81%AC%EB%A6%BC%EB%A1%9C%EC%85%98/32/",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/category/line/55/",
+          "lastPage": 1,
+          "status": "line_index_checked"
+        },
+        {
+          "url": "https://dpprskin.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://dpprskin.co.kr/robots.txt",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A017540",
+          "lastPage": null,
+          "status": "retailer_brand_pagination_unconfirmed"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체상품 4페이지 및 네 개 분류별 공개 목록 확인. 사이트맵·직접 수집 요청과 올리브영 브랜드관 전체 페이지는 미확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:d2b7319069f0268f4be18337",
+          "name": "디퍼 히알큐브 플러딩 클렌징 폼",
+          "brand": "디퍼",
+          "brandAlias": "DPPR",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://dpprskin.co.kr/product/%ED%9E%88%EC%95%8C%ED%81%90%EB%B8%8C-%ED%94%8C%EB%9F%AC%EB%94%A9-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC/11/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "sourceProductId": "11",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 455,
+          "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:d99050e356f3f764dcf93c14",
+          "name": "디퍼 피디알엔큐브 PDRN 미들샷 크림",
+          "brand": "디퍼",
+          "brandAlias": "DPPR",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dpprskin.co.kr/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94%ED%81%90%EB%B8%8C-pdrn-%EB%AF%B8%EB%93%A4%EC%83%B7-%ED%81%AC%EB%A6%BC/72/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "sourceProductId": "72",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 455,
+          "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "딕셔니스트": {
+      "brand": "딕셔니스트",
+      "aliases": [
+        "DIXIONIST",
+        "DIXIONIST 딕셔니스트"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 목록 1개에서 아미노산 디판테놀 폼클렌저 100ml 확인.",
+        "toner": "공식 스킨케어 목록의 아미노산 토너 250ml는 기존 올리브영과 대응. 두 개 구성 제외.",
+        "serum": "공식 아미노산 앰플 30ml는 기존 검색 ID 유지. 세트 제외.",
+        "moisturizer": "공식몰에서 아미노산 로션 150ml와 크림 50ml 확인. 75ml는 공식 대용량 표기가 있는 동일 아미노산 크림으로 중복 ID를 만들지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=043003",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=043003001",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=043003002",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://www.itsskin.com/main/html.php?htmid=proc%2Fdictionist_shop.html",
+          "lastPage": 1,
+          "status": "official_brand_subshop_checked"
+        },
+        {
+          "url": "https://www.itsskin.com/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A015313",
+          "lastPage": null,
+          "status": "retailer_brand_pagination_unconfirmed"
+        }
+      ],
+      "unconfirmed": [
+        "잇츠한불 공식 브랜드 목록 총 10개 확인. 공개 사이트맵과 올리브영 브랜드관의 전체 페이지 미확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:496ef0b65094e77061088e19",
+          "name": "딕셔니스트 아미노산 디판테놀 폼클렌저",
+          "brand": "딕셔니스트",
+          "brandAlias": "DIXIONIST",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002435",
+          "sourceProductId": "1000002435",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 455,
+          "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:845563f92aed5c192fb4104c",
+          "name": "딕셔니스트 아미노산 로션",
+          "brand": "딕셔니스트",
+          "brandAlias": "DIXIONIST",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002334",
+          "sourceProductId": "1000002334",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 455,
+          "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:a1b769e45d21230703772609",
+          "name": "딕셔니스트 아미노산 크림",
+          "brand": "딕셔니스트",
+          "brandAlias": "DIXIONIST",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000001832",
+          "sourceProductId": "1000001832",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 455,
+          "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "딘시": {
+      "brand": "딘시",
+      "aliases": [
+        "DINSEE",
+        "Dinsee",
+        "유한양행 딘시"
+      ],
+      "categories": {
+        "cleanser": "유한양행 공식 브랜드 목록의 플로럴 오일·두 폼클렌저 기존 ID 유지. SSF 라이스 딥클렌징 오일 기획은 별도 본품 식별 대기.",
+        "toner": "유한양행 공식 브랜드 목록에 얼굴용 토너 없음. 올리브영 전체 범위는 미확인.",
+        "serum": "유한양행 공개 브랜드 목록에서 누락된 국내 판매 후보 세럼 3종을 SSF 개별 상세에서 확인. 허용된 출처로 추가 대조 대기.",
+        "moisturizer": "유한양행 공식몰 눈연꽃 히알루론산 수분크림 50ml 일시 품절 포함."
+      },
+      "sources": [
+        {
+          "url": "https://yuhanbeautycare.co.kr/category/dinsee/63/",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://www.dinsee.kr/",
+          "lastPage": 1,
+          "status": "manufacturer_home_checked"
+        },
+        {
+          "url": "https://yuhanbeautycare.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A012492",
+          "lastPage": null,
+          "status": "retailer_brand_pagination_unconfirmed"
+        },
+        {
+          "url": "https://www.ssfshop.com/dinsee/BEAUTY/list?brandShopNo=BDMA28AUU&brndShopId=RTDIS&dspCtgryNo=SFMA45",
+          "lastPage": 1,
+          "status": "supplemental_retailer_brand_page"
+        }
+      ],
+      "unconfirmed": [
+        "유한양행 브랜드관은 1페이지 공개 확인. 공개 사이트맵 및 올리브영 전체 마지막 페이지 미확인. SSF를 기존 허용 목록에서 확인하지 못해 판매 근거 확인 자료로만 남김."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "딘시",
+          "name": "비건 엔엠엔 레티날 슬로우에이징 핑크 볼륨세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "GRY826081981381",
+          "listingUrl": "https://www.ssfshop.com/DINSEE/GRY826081981381/good?brandShopNo=BDMA28AUU&brndShopId=RTDIS&dspCtgryNo=SFMA45",
+          "reason": "SSF 브랜드관 직접 상세로 국내 판매를 확인했으나 기존 승인 출처에 SSF가 포함되는지 확인되지 않음. 유한양행 공식몰 또는 올리브영의 동일 국내 단품으로 추가 대조 후 등록.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "딘시",
+          "name": "비건 히알루론산 판테놀 플럼핑 그린 수분세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "GRY826081981460",
+          "listingUrl": "https://www.ssfshop.com/DINSEE/GRY826081981460/good?brandShopNo=BDMA28AUU&brndShopId=RTDIS&dspCtgryNo=SFMA45",
+          "reason": "SSF 브랜드관 직접 상세로 국내 판매를 확인했으나 기존 승인 출처에 SSF가 포함되는지 확인되지 않음. 유한양행 공식몰 또는 올리브영의 동일 국내 단품으로 추가 대조 후 등록.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "딘시",
+          "name": "비건 트라넥사믹 블레미쉬 옐로우 잡티세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "GRY826081981477",
+          "listingUrl": "https://www.ssfshop.com/DINSEE/GRY826081981477/good?brandShopNo=BDMA28AUU&brndShopId=RTDIS&dspCtgryNo=SFMA45",
+          "reason": "SSF 브랜드관 직접 상세로 국내 판매를 확인했으나 기존 승인 출처에 SSF가 포함되는지 확인되지 않음. 유한양행 공식몰 또는 올리브영의 동일 국내 단품으로 추가 대조 후 등록.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "딘시",
+          "name": "프리미엄 비건 라이스 딥클렌징 오일",
+          "category": "cleanser",
+          "volume": null,
+          "sourceProductId": null,
+          "listingUrl": "https://www.ssfshop.com/dinsee/main?brandShopNo=BDMA28AUU&brndShopId=RTDIS",
+          "reason": "SSF 기획세트 이름만 확인. 기존 눈연꽃 오일과 동일 본품인지 및 라이스 오일 개별 SKU·용량 확인 필요.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:cf4f5b477f5a2227a770ba9d",
+          "name": "딘시 프리미엄 비건 눈연꽃 히알루론산 수분크림",
+          "brand": "딘시",
+          "brandAlias": "DINSEE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://yuhanbeautycare.co.kr/product/%EB%94%98%EC%8B%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EB%B9%84%EA%B1%B4-%EB%88%88%EC%97%B0%EA%BD%83-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-50ml/78/category/63/display/1/",
+          "sourceProductId": "78",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 455,
+          "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T18:56:00.885Z",
+    "checkedAt": "2026-12-03T19:46:54.406Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "12a6094ad4b11494e7bcc94c11693baf70463ea0",
-    "newlyMerged": 7,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 454,
-    "newPrHead": "01aee9c68080e5b293a779db887c1d6bc677b322",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 7,
+    "newPr": 455,
+    "newPrHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
+    "newPrStatus": "waiting_on_ci",
+    "newlySubmitted": 6,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
     "mergeCommit": "12a6094ad4b11494e7bcc94c11693baf70463ea0",
@@ -16704,15 +17038,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "디에이브",
-      "디오디너리",
-      "디웨더"
+      "디퍼",
+      "딕셔니스트",
+      "딘시"
     ],
-    "eligibleCandidates": 7,
-    "identityPending": 1,
-    "pr": 454,
-    "nextBrandKey": "디퍼",
-    "merged": 7,
+    "eligibleCandidates": 6,
+    "identityPending": 4,
+    "pr": 455,
+    "nextBrandKey": "땡큐파머",
+    "merged": 0,
     "production": 0
   }
 }
