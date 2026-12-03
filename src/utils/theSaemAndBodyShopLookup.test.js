@@ -16,6 +16,11 @@ test.each([
   ["listed:5c9c3963fdf65ff96bafe083","더바디샵 비타민E 모이스춰라이징토너","toner","250ml","https://api.thebodyshop.co.kr/item/26962?acode=MAIN01104"],
   ["listed:6eacc9660ee1b2e344c77a77","더바디샵 비타민E 바이 페이즈 모이스춰 세럼","serum","30ml","https://api.thebodyshop.co.kr/item/27033?acode=MAIN01104"],
   ["listed:d615624b12cbc0a9ccc25740","더바디샵 비타민E 모이스춰라이징 데이크림","moisturizer","100ml","https://api.thebodyshop.co.kr/item/26967?acode=MAIN01102"],
+  ["listed:1baddcf14f3cd754d0a70f64","더샘 씨앤소 에이씨 컨트롤 딥 클렌징 폼","cleanser","120ml","https://thesaem01.cafe24.com/product/%EC%94%A8%EC%95%A4%EC%86%8C-%EC%97%90%EC%9D%B4%EC%94%A8-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC/483/category/31/display/1/"],
+  ["listed:482334c064e5508fa642e918","더샘 내추럴 컨디션 클렌징 오일 [딥클린]","cleanser","180ml","https://thesaem01.cafe24.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EC%BB%A8%EB%94%94%EC%85%98-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%EB%94%A5%ED%81%B4%EB%A6%B0/447/category/31/display/1/"],
+  ["listed:66b4f493b192beb1d3fca56b","더샘 하라케케 크림","moisturizer","50ml","https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%81%AC%EB%A6%BC/207/category/29/display/1/"],
+  ["listed:c206b3fa9f31d14243ac47bd","더샘 트루 머쉬룸 엘엑스 트리트먼트 토너","toner","120ml","https://thesaem01.cafe24.com/product/%ED%8A%B8%EB%A3%A8-%EB%A8%B8%EC%89%AC%EB%A3%B8-%EC%97%98%EC%97%91%EC%8A%A4-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88/199/category/29/display/1/"],
+  ["listed:a5fcbc2a7dfb3682ed8ad3d1","더샘 내추럴 데일리 스킨 베리어 토너","toner","500ml","https://thesaem01.cafe24.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%86%A0%EB%84%88/362/category/29/display/1/"],
 ])("the domestic listing %s remains a stable search and routine entry", (id, name, category, volume, listingUrl) => {
   const entry = getRoutineLookupProduct(id);
   const query = name + " " + volume;
