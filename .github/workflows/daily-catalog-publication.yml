@@ -40,6 +40,8 @@ jobs:
           set -euo pipefail
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
           test -n "$previous"
+          updated=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$previous" --jq .updated_at)
+          test "$(date -u -d "$updated" +%s)" -ge "$(date -u -d '24 hours ago' +%s)"
           gh run download "$previous" --name official-brand-discovery --dir discovery
           gh run download "$previous" --name official-formula-review --dir formula
           test -s discovery/official-brand-discovery.json

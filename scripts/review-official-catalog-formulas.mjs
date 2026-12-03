@@ -1,4 +1,4 @@
-import { boundedInt, retryTransient, createCatalogCheckpoint } from "./catalog-resilience.mjs";
+import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
@@ -262,6 +262,7 @@ async function main(source, output, previousPath) {
   if (discovery.market !== "KR" || discovery.provenance !== "official_listing_identity_only" ||
       !Array.isArray(discovery.products)) throw new Error("Unrecognized official listing snapshot");
   const previous = previousPath ? await read(previousPath) : {};
+  const gate = createCrawlGate(previous.cooldowns, discovery.cooldowns);
   const existing = await read("src/data/routineLookupExpansion.json");
   const verified = await read("src/data/verifiedRoutineFormulas.json");
   const known = new Map(existing.products.map(product => [product.id, product]));
@@ -319,7 +320,7 @@ async function main(source, output, previousPath) {
   function addToBatch(rows, limit, hostLimit) {
     for (const row of rows) {
       if (batch.length >= limit) break;
-      if (batch.includes(row)) continue;
+      if (batch.includes(row) || !gate.allowed(row.url.href)) continue;
       const key = host(row.url.hostname);
       if (!byHost.has(key)) byHost.set(key, []);
       const group = byHost.get(key);
@@ -344,9 +345,9 @@ async function main(source, output, previousPath) {
   addToBatch(pending, batchLimit, hostLimit);
   addToBatch(eligible, batchLimit, hostLimit);
   const checkedAt = new Date().toISOString();
-  const readSource = async (url, encoding = "utf8") => (await retryTransient(() => exec("curl", [
+  const readSource = async (url, encoding = "utf8") => (await gate.request(url, headers => exec("curl", [
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
-    "-A", "DearSinceCatalog/1.0", "--", url,
+    "-A", "DearSinceCatalog/1.0", ...headers, "--", url,
   ], { encoding, maxBuffer: 3_000_000 }))).stdout;
   async function review({ product, url }) {
     let result = { status: "official_source_unavailable" };
@@ -372,11 +373,12 @@ async function main(source, output, previousPath) {
   const deadline = Date.now() + 20 * 60 * 1000;
   let completed = 0;
   const snapshot = () => ({ checkedAt, scope: "ingredient_signals_pending_product_fit_review",
-    products: Object.fromEntries(reports), resume: { remaining: [...remaining] } });
+    products: Object.fromEntries(reports), cooldowns: gate.snapshot(), resume: { remaining: [...remaining] } });
   await Promise.all(Array.from({ length: Math.min(queue.length, boundedInt(process.env.FORMULA_WORKERS, 12, 32)) }, async () => {
     for (let group; (group = queue.shift()); ) {
       for (const item of group) {
         if (process.env.CATALOG_CHECKPOINT_REF && Date.now() >= deadline) return;
+        if (!gate.allowed(item.url.href)) continue;
         await review(item);
         remaining.delete(item.product.id);
         if (process.env.CATALOG_CHECKPOINT_REF && ++completed % 10 === 0) await checkpoint(snapshot());
@@ -385,7 +387,7 @@ async function main(source, output, previousPath) {
   }));
   await checkpoint(snapshot());
   console.log(`${catalog.size - [...discontinued].filter(id => catalog.has(id)).length} active listings in review scope.`);
-  console.log(`${batch.filter(row => pending.includes(row)).length} existing unresolved listings rechecked.`);
+  console.log(`${batch.filter(row => pending.includes(row) && !remaining.has(row.product.id)).length} existing unresolved listings rechecked.`);
   console.log(`${batch.length - remaining.size} official product pages checked; ${batch.filter(({ product }) => !remaining.has(product.id) &&
     reports.get(product.id).status === "formula_analysis_ready_for_review").length} analyses ready for review.`);
 }

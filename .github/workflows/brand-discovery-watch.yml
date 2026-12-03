@@ -66,6 +66,9 @@ jobs:
           if [[ -s prior-discovery/official-brand-discovery.json ]]; then
             export ROUTINE_CATALOG_PRIOR_DISCOVERY=prior-discovery/official-brand-discovery.json
           fi
+          if [[ -s prior-review/official-formula-review.json ]]; then
+            export ROUTINE_CATALOG_PRIOR_FORMULA=prior-review/official-formula-review.json
+          fi
           ROUTINE_CATALOG_OUTPUT=official-brand-discovery.json node scripts/sync-official-routine-catalog.mjs "${RUNNER_TEMP}/dearsince-brand-pages" --fetch --scheduled
           node scripts/backfill-official-product-photos.mjs official-brand-discovery.json
           node scripts/build-catalog-review-queue.mjs official-brand-discovery.json catalog-review-queue.json

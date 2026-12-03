@@ -23,7 +23,7 @@ export async function retryTransient(task, wait = sleep) {
 }
 // An independent ref, no force pushes and no working-tree/index mutation.
 // Every successful push is recoverable after runner loss.
-export function createCatalogCheckpoint(output, kind, ref = process.env.CATALOG_CHECKPOINT_REF) {
+export function createCatalogCheckpoint(output, kind, ref = process.env.CATALOG_CHECKPOINT_REF, cwd = process.cwd()) {
   if (!["discovery", "formula"].includes(kind)) throw new Error("Invalid checkpoint kind");
   if (ref && ref !== "refs/heads/dearsince/catalog-checkpoints") throw new Error("Invalid checkpoint ref");
   let tail = Promise.resolve();
@@ -35,7 +35,7 @@ export function createCatalogCheckpoint(output, kind, ref = process.env.CATALOG_
     const env = { ...process.env, GIT_INDEX_FILE: join(dir, "index"),
       GIT_AUTHOR_NAME: "github-actions[bot]", GIT_AUTHOR_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com",
       GIT_COMMITTER_NAME: "github-actions[bot]", GIT_COMMITTER_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com" };
-    const git = async (...args) => (await exec("git", args, { env, timeout: 30000 })).stdout.trim();
+    const git = async (...args) => (await exec("git", args, { env, cwd, timeout: 30000 })).stdout.trim();
     try {
       const remote = await git("ls-remote", "--refs", "origin", ref);
       const parent = remote.split(/\s+/)[0];
@@ -56,4 +56,44 @@ export function createCatalogCheckpoint(output, kind, ref = process.env.CATALOG_
     tail = tail.then(() => persist(snapshot));
     return tail;
   };
+}
+
+export function retryAfterTime(value, now = Date.now()) {
+  const text = String(value ?? "").trim();
+  const target = /^\d+$/.test(text) ? now + Number(text) * 1000 : Date.parse(text);
+  return Number.isFinite(target) ? Math.max(now + 5000, target) : now + 60 * 60 * 1000;
+}
+const normalizedHost = url => new URL(url).hostname.toLowerCase().replace(/^(?:www|m)\./, "");
+// Respect server backoff across all requests to a host and subsequent runs.
+export function createCrawlGate(...saved) {
+  const blocked = new Map();
+  for (const state of saved) {
+    for (const [host, until] of Object.entries(state ?? {})) {
+      if (Number.isFinite(until) && until > Date.now()) blocked.set(host, Math.max(blocked.get(host) ?? 0, until));
+    }
+  }
+  const allowed = url => (blocked.get(normalizedHost(url)) ?? 0) <= Date.now();
+  const snapshot = () => Object.fromEntries([...blocked].filter(([, until]) => until > Date.now()));
+  async function request(url, task) {
+    if (!allowed(url)) throw new Error("Official source cooling down");
+    const dir = await mkdtemp(join(tmpdir(), "catalog-headers-"));
+    const header = join(dir, "headers");
+    try {
+      return await retryTransient(() => task(["--dump-header", header]));
+    } catch (error) {
+      const headers = await readFile(header, "utf8").catch(() => "");
+      const responses = headers.split(/\r?\n\r?\n/).filter(block => /^HTTP\/\S+\s+\d+/i.test(block));
+      const last = responses.at(-1) ?? "";
+      const status = /^HTTP\/\S+\s+(\d+)/i.exec(last)?.[1] ??
+        /returned error:\s*(403|429)\b/.exec(String(error.stderr ?? error.message))?.[1];
+      if (status === "429" || status === "403") {
+        const retryAfter = /^retry-after:\s*(.+)$/im.exec(last)?.[1];
+        const until = status === "403" ? Date.now() + 24 * 60 * 60 * 1000 : retryAfterTime(retryAfter);
+        const host = normalizedHost(url);
+        blocked.set(host, Math.max(blocked.get(host) ?? 0, until));
+      }
+      throw error;
+    } finally { await rm(dir, { recursive: true, force: true }); }
+  }
+  return { allowed, snapshot, request };
 }

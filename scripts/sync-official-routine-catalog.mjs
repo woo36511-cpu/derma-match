@@ -1,4 +1,4 @@
-import { boundedInt, retryTransient, createCatalogCheckpoint } from "./catalog-resilience.mjs";
+import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
@@ -1106,6 +1106,9 @@ async function main() {
   const prior = await readFile(process.env.ROUTINE_CATALOG_PREVIOUS ?? "src/data/routineLookupExpansion.json", "utf8").then(JSON.parse);
   const lastDiscovery = process.env.ROUTINE_CATALOG_PRIOR_DISCOVERY
     ? JSON.parse(await readFile(process.env.ROUTINE_CATALOG_PRIOR_DISCOVERY, "utf8")) : {};
+  const lastFormula = process.env.ROUTINE_CATALOG_PRIOR_FORMULA
+    ? JSON.parse(await readFile(process.env.ROUTINE_CATALOG_PRIOR_FORMULA, "utf8")) : {};
+  const gate = createCrawlGate(lastDiscovery.cooldowns, lastFormula.cooldowns);
   const knownIds = new Set(existing.map(p => p.id));
   const knownNames = new Set(existing.map(p => entryKey(p)));
   const durable = scheduled && !process.argv.some(arg => arg.startsWith("--brands=")) && Boolean(process.env.CATALOG_CHECKPOINT_REF);
@@ -1136,7 +1139,10 @@ async function main() {
   const collectBrand = async ([key, store]) => {
     let robots = "";
     if (scheduled) {
-      try { robots = (await exec("curl", ["-fsS", "--max-time", "10", "-A", "DearSinceCatalog/1.0", `https://${store.domain}/robots.txt`], { maxBuffer: 100000 })).stdout; }
+      try {
+        const url = `https://${store.domain}/robots.txt`;
+        robots = (await gate.request(url, headers => exec("curl", ["-fsS", "--proto", "=https", "--max-time", "10", ...headers, "-A", "DearSinceCatalog/1.0", url], { maxBuffer: 100000 }))).stdout;
+      }
       catch { /* An unavailable permission file cannot enable a scheduled crawl. */ }
       if (!/^\s*(user-agent|sitemap)\s*:/im.test(robots)) {
         coverageByBrand[key] = { name: store.brand, listedPathsExhausted: false, reason: "robots_unavailable_or_unrecognized" };
@@ -1146,10 +1152,12 @@ async function main() {
     }
     const readPage = async (kind, path) => {
       const file = resolve(input, `${key}-${kind}`);
+      const url = `https://${store.domain}${path}`;
+      if ((durable && Date.now() >= deadline) || !gate.allowed(url)) return null;
       if (scheduled) await new Promise(resolve => setTimeout(resolve, 5000));
       if (refresh) {
-        try { await retryTransient(() => exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000",
-          ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", `https://${store.domain}${path}`]));
+        try { await gate.request(url, headers => exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000", ...headers,
+          ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", url]));
           await writeFile(file, await readFile(file + ".new")); }
         catch { return null; }
       }
@@ -1182,7 +1190,7 @@ async function main() {
       for (const brand of hostStores) {
         if (durable && Date.now() >= deadline) return;
         await collectBrand(brand);
-        completed.add(brand[0]);
+        if (!durable || Date.now() < deadline) completed.add(brand[0]);
         if (durable && ++sinceSave % 10 === 0) await checkpoint(snapshot(true));
       }
     }
@@ -1200,7 +1208,7 @@ async function main() {
     provenance: "official_listing_identity_only", discontinued: [...discontinued.values()],
     coverage: Object.fromEntries(Object.entries(coverageByBrand).sort()),
     brands: Object.fromEntries(Object.entries(brands).sort()), products: list,
-    ...(durable && { resume: { incomplete, completed: [...completed] } }) };
+    ...(durable && { cooldowns: gate.snapshot(), resume: { incomplete, completed: [...completed] } }) };
   }
   const incomplete = durable && Object.keys(catalogStores).some(key => !completed.has(key));
   const state = snapshot(incomplete);
