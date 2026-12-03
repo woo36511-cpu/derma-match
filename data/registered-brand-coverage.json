@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T03:59:12.468Z",
+  "updatedAt": "2026-12-03T04:50:20.125Z",
   "baseCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "닥터벨머",
+  "nextBrandKey": "닥터엘시아",
   "counts": {
     "queue": 475,
-    "brandsChecked": 32,
+    "brandsChecked": 35,
     "brandsFullyCovered": 0,
-    "newCandidates": 6,
-    "pendingPublication": 0
+    "newCandidates": 8,
+    "pendingPublication": 8
   },
   "brands": {
     "비오투름": {
@@ -7439,24 +7439,393 @@
         "공식몰 전체와 관련 카테고리를 마지막 페이지까지 확인. 국내 추가 공식 판매처 전체의 마지막 페이지는 미확인."
       ],
       "candidates": []
+    },
+    "닥터벨머": {
+      "brand": "닥터벨머",
+      "aliases": [
+        "Dr.Belmeur",
+        "Dr. Belmeur",
+        "더페이스샵 닥터벨머"
+      ],
+      "categories": {
+        "cleanser": "공식 브랜드 검색 3쪽 확인. 데일리리페어 폼 클렌저 150ml 신규. 아미노클리어 클렌징 폼·버블 폼·젤 폼·클렌징 워터는 기존 검색 ID 유지. 필링젤·스왑 제외.",
+        "toner": "데일리리페어 토너 200ml 신규. 클래리파잉 200ml 및 어드밴스드 시카 150ml는 더페이스샵 명의 기존 검색 ID 유지.",
+        "serum": "공식 2쪽의 클래리파잉 스팟 진정 앰플 22ml 신규. 비타 세린 톤결 세럼·시카 펩타이트 앰플 기존 ID 유지.",
+        "moisturizer": "데일리리페어·클래리파잉 모이스처라이저 및 시카 에멀전 신규. 시카 수분 크림 100ml 기존 ID 유지. 60ml와 리커버리 크림 버전 대조 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.thefaceshop.com/mall/etc/search.jsp?searchWord=%EB%8B%A5%ED%84%B0%EB%B2%A8%EB%A8%B8",
+          "lastPage": 3,
+          "status": "official_search_all_33_cards_checked"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/detail/A50043833",
+          "lastPage": null,
+          "status": "domestic_manufacturer_product_disclosure"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/detail/A50043834",
+          "lastPage": null,
+          "status": "domestic_manufacturer_product_disclosure"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/detail/A50041230",
+          "lastPage": null,
+          "status": "domestic_manufacturer_product_disclosure"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000566483466",
+          "lastPage": null,
+          "status": "retailer_variant_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 상품 고시 일부 요청 시간 초과. 공식 33건 검색 범위 밖 전 제품 브랜드관·공개 사이트맵 및 승인된 타 판매처 전체 마지막 페이지 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "AF017896",
+          "name": "닥터벨머 어드밴스드 시카 리커버리 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF017896",
+          "reason": "판매처 50·60·100ml가 확인되어 공식 현재 SKU의 용량과 포장 식별 대기.",
+          "volume": "",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03"
+        },
+        {
+          "sourceProductId": "AF014998",
+          "name": "닥터벨머 어드밴스드 시카 수분 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF014998",
+          "reason": "기등록 100ml와 단순 용량 차이인지 대조.",
+          "volume": "60ml",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:7eb40fbdcebecbc7fa63acb8",
+          "name": "닥터벨머 데일리리페어 폼 클렌저",
+          "brand": "닥터벨머",
+          "brandAlias": "Dr.Belmeur",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF017447",
+          "sourceProductId": "AF017447",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:df91082f57f860fdf581aa0e",
+          "name": "닥터벨머 데일리리페어 토너",
+          "brand": "닥터벨머",
+          "brandAlias": "Dr.Belmeur",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF017401",
+          "sourceProductId": "AF017401",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:684d4f123da4a7bf93085a45",
+          "name": "닥터벨머 데일리리페어 모이스처라이저",
+          "brand": "닥터벨머",
+          "brandAlias": "Dr.Belmeur",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF017402",
+          "sourceProductId": "AF017402",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:ee1f352b0e9c8d089a2f5607",
+          "name": "닥터벨머 클래리파잉 모이스처라이저",
+          "brand": "닥터벨머",
+          "brandAlias": "Dr.Belmeur",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF016722",
+          "sourceProductId": "AF016722",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:6e7460b45ab2266704a5b287",
+          "name": "닥터벨머 어드밴스드 시카 에멀전",
+          "brand": "닥터벨머",
+          "brandAlias": "Dr.Belmeur",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF014600",
+          "sourceProductId": "AF014600",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:793393c024d128e82b6f75ab",
+          "name": "닥터벨머 클래리파잉 스팟 진정 앰플",
+          "brand": "닥터벨머",
+          "brandAlias": "Dr.Belmeur",
+          "category": "serum",
+          "volume": "22ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF016766",
+          "sourceProductId": "AF016766",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        }
+      ]
+    },
+    "닥터브로너스": {
+      "brand": "닥터브로너스",
+      "aliases": [
+        "닥터 브로너스",
+        "Dr. Bronner’s",
+        "DR BRONNER'S"
+      ],
+      "categories": {
+        "cleanser": "공식 STORE 4쪽 및 제품 라인 메뉴 확인. 다목적 캐스틸 솝의 성인 얼굴 전용 판매 분류 미확인.",
+        "toner": "스킨 소프트너 4 SKU 확인. 라벤더 240ml 품절 목록 신규. 로즈 240ml 기존 ID 유지. 475ml 2종은 현행 판매 페이지·용량 동일성 대기.",
+        "serum": "공식 STORE에서 성인 얼굴용 세럼/앰플/에센스 단품 확인되지 않음.",
+        "moisturizer": "공식 STORE 표시 로션은 핸드·바디용. 얼굴용 보습 단품 추가 근거 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.drbronnerskorea.com/category/store/75/?page=4",
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drbronnerskorea.com/category/%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%ED%8A%B8%EB%84%88/143/",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drbronnerskorea.com/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.drbronnerskorea.com/product/list.html?cate_no=43",
+          "lastPage": null,
+          "status": "upstream_connection_terminated"
+        }
+      ],
+      "unconfirmed": [
+        "제품 라인 43 목록 연결 종료. 승인된 국내 판매처 전체와 다목적 제품의 얼굴 세안 범위 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "155",
+          "name": "닥터브로너스 라벤더 발란싱 스킨 소프트너",
+          "category": "toner",
+          "listingUrl": "https://m.drbronnerskorea.com/product/detail.html?cate_no=143&display_group=1&product_no=155",
+          "reason": "공식 목록에 품절 표시, 데스크톱 상세는 홈으로 이동. 모바일 표시와 동일 용량·포장 SKU 추가 대조.",
+          "volume": "475ml",
+          "stockStatus": "listed_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03"
+        },
+        {
+          "sourceProductId": "156",
+          "name": "닥터브로너스 로즈 발란싱 스킨 소프트너",
+          "category": "toner",
+          "listingUrl": "https://m.drbronnerskorea.com/product/detail.html?cate_no=143&display_group=1&product_no=156",
+          "reason": "공식 목록에 품절 표시, 데스크톱 상세는 홈으로 이동. 모바일 표시와 동일 용량·포장 SKU 추가 대조.",
+          "volume": "475ml",
+          "stockStatus": "listed_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:23b37690a3bfd23fb1045395",
+          "name": "닥터브로너스 라벤더 발란싱 스킨 소프트너",
+          "brand": "닥터브로너스",
+          "brandAlias": "Dr. Bronner's",
+          "category": "toner",
+          "volume": "240ml",
+          "listingUrl": "https://drbronnerskorea.com/product/%EB%9D%BC%EB%B2%A4%EB%8D%94-%EB%B0%9C%EB%9E%80%EC%8B%B1%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%ED%8A%B8%EB%84%88-240ml/323/category/143/display/1/",
+          "sourceProductId": "323",
+          "stockStatus": "listed_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        }
+      ]
+    },
+    "닥터슈라클": {
+      "brand": "닥터슈라클",
+      "aliases": [
+        "닥터 슈라클",
+        "Dr.Ceuracle",
+        "DR CEURACLE"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 14건 및 라인별·마스크 범위에서 제주 말차 클레이 마스크 클렌저 120ml 신규. 포밍 밤·세안 밴드·세트 제외. 핑크젤 50ml 추가 대조.",
+        "toner": "공식 토너/미스트 9건 목록의 대표 단품과 올리브영 오알파 표시를 기존 공식·검색 ID와 대조.",
+        "serum": "공식 세럼/앰플 및 라인별을 기존 SKU 대조. 5알파 세럼 인 에멀전 기존 ID 유지.",
+        "moisturizer": "공식 로션/크림 및 라인별을 기존 SKU 대조. 기획 세트 및 아이크림 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013",
+          "lastPage": 1,
+          "status": "official_visible_all_products_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013001001",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013001002",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013001003",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013001004",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013003",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013001006",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lghmall.co.kr/goods/goods_list.php?cateCd=013001017",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체 목록 직접 HTTP 요청 일부 시간 초과. 공개 화면의 1쪽과 유형별·라인별 공개 목록으로 대조. 국내 판매처 브랜드관 마지막 페이지 및 사이트맵 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "964",
+          "name": "닥터슈라클 AC 큐어 솔루션 핑크젤",
+          "category": "cleanser",
+          "listingUrl": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=964",
+          "reason": "국내 공식 클렌징 카테고리 및 50ml 고시 확인. 등록 전 현재 검색 별칭·정확 조회와 루틴을 추가 대조.",
+          "volume": "50ml",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:5a955bba26849e5d21c4d93b",
+          "name": "닥터슈라클 제주 말차 클레이 마스크 클렌저",
+          "brand": "닥터슈라클",
+          "brandAlias": "Dr.Ceuracle",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1617",
+          "sourceProductId": "1617",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 424,
+          "prHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+          "production": {
+            "status": "pending_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T03:59:12.468Z",
+    "checkedAt": "2026-12-03T04:50:20.125Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
-    "newlyMerged": 6,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 423,
-    "newPrHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 6,
+    "newPr": 424,
+    "newPrHead": "06935c043559a9eed557f6fb20f79102e05d85e6",
+    "newPrStatus": "open_waiting_ci",
+    "newlySubmitted": 8,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
-    "otherPendingPrs": [],
+    "otherPendingPrs": [
+      424
+    ],
     "otherPendingPrStatus": {
       "402": {
         "status": "merged",
@@ -7493,15 +7862,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "다슈",
-      "닥터디퍼런트",
-      "닥터멜락신"
+      "닥터벨머",
+      "닥터브로너스",
+      "닥터슈라클"
     ],
-    "eligibleCandidates": 6,
-    "identityPending": 0,
-    "pr": 423,
-    "nextBrandKey": "닥터벨머",
-    "merged": 6,
+    "eligibleCandidates": 8,
+    "identityPending": 5,
+    "pr": 424,
+    "nextBrandKey": "닥터엘시아",
+    "merged": 0,
     "production": 0
   }
 }
