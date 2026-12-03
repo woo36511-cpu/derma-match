@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:57:53.071Z",
-  "baseCommit": "bb306d66641caca14f1fc07004e71cad6837634a",
+  "updatedAt": "2026-12-03T16:50:51.302Z",
+  "baseCommit": "523373bd3025fc28234e449c486d2c151911517a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "듀댑",
+  "nextBrandKey": "디마프",
   "counts": {
     "queue": 475,
-    "brandsChecked": 68,
+    "brandsChecked": 71,
     "brandsFullyCovered": 0,
-    "newCandidates": 18,
-    "pendingPublication": 0
+    "newCandidates": 13,
+    "pendingPublication": 13
   },
   "brands": {
     "비오투름": {
@@ -15399,23 +15399,519 @@
           "/category/fusidyne/65/?page=1"
         ]
       }
+    },
+    "듀댑": {
+      "brand": "듀댑",
+      "aliases": [
+        "DEWDAP",
+        "DEW.DAP"
+      ],
+      "categories": {
+        "cleanser": "전체·스킨케어·탄력·수분·결광 라인에서 시카티/듀톡스/바이틱스 150ml 팩클렌저 대조. 기존 올리브영 검색 ID 유지.",
+        "toner": "스킨케어 및 수분진정 목록에서 시카티 포어 클린 토너패드 70매 확인.",
+        "serum": "스킨케어·라인별 목록에서 브라이트닝 세럼과 두 앰플 확인.",
+        "moisturizer": "스킨케어·라인별 목록에서 브이핏 크림과 수분 레이어링 캡슐 크림 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.dewdap.com/",
+          "status": "homepage_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dewdap.com/product/list.html?cate_no=24",
+          "status": "first_page_checked_more_unresolved",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dewdap.com/product/list.html?cate_no=26",
+          "status": "first_page_checked_more_unresolved",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dewdap.com/category/%ED%83%84%EB%A0%A5%EC%AB%80%EC%AB%80%F0%9F%A9%B7/47/",
+          "status": "visible_line_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dewdap.com/category/%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95%F0%9F%92%9A/50/",
+          "status": "visible_line_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dewdap.com/category/%EA%B2%B0%EA%B4%91%ED%86%A4%EC%97%85%F0%9F%92%9B/51/",
+          "status": "visible_line_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dewdap.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A017173",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "전체·스킨케어는 표기된 상품 수보다 첫 화면의 카드가 적고 더보기는 같은 경로로 돌아옴. 라인별 확인 범위가 전체상품의 남은 범위를 모두 대신하는지는 미확인.",
+        "공식 사이트맵 및 올리브영 브랜드 전상품의 상세 분류·추가 페이지 미확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "듀댑",
+          "brandAlias": "DEWDAP",
+          "sourceProductId": "74",
+          "category": "serum",
+          "volume": "40ml",
+          "name": "듀댑 레몬 바이틱스 브라이트닝 세럼",
+          "listingUrl": "https://dewdap.com/product/%EB%A0%88%EB%AA%AC-%EB%B0%94%EC%9D%B4%ED%8B%B1%EC%8A%A4-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC/74/category/26/display/1/",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:dc597fba06df3b4277c7a2fc",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "듀댑",
+          "brandAlias": "DEWDAP",
+          "sourceProductId": "31",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "name": "듀댑 듀톡스 EX 액티브 브이핏 크림",
+          "listingUrl": "https://dewdap.com/product/%EB%93%80%ED%86%A1%EC%8A%A4-ex-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EB%B8%8C%EC%9D%B4%ED%95%8F-%ED%81%AC%EB%A6%BC/31/category/26/display/1/",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:575a317c6aa2ee0069fda372",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "듀댑",
+          "brandAlias": "DEWDAP",
+          "sourceProductId": "14",
+          "category": "moisturizer",
+          "volume": "50g",
+          "name": "듀댑 시카티 수분 레이어링 캡슐 크림",
+          "listingUrl": "https://dewdap.com/product/%EC%8B%9C%EC%B9%B4%ED%8B%B0-%EC%88%98%EB%B6%84-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%A7%81-%EC%BA%A1%EC%8A%90-%ED%81%AC%EB%A6%BC/14/category/26/display/1/",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:ac66ae0586bc240a5e1a5620",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "듀댑",
+          "brandAlias": "DEWDAP",
+          "sourceProductId": "37",
+          "category": "toner",
+          "volume": "70매",
+          "name": "듀댑 시카티 포어 클린 토너패드",
+          "listingUrl": "https://dewdap.com/product/%EC%8B%9C%EC%B9%B4%ED%8B%B0-%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A6%B0-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C/37/category/26/display/1/",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:b0fe84774e627aa27099b6e0",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "듀댑",
+          "brandAlias": "DEWDAP",
+          "sourceProductId": "32",
+          "category": "serum",
+          "volume": "50ml",
+          "name": "듀댑 듀톡스 EX 실샷 타이트닝 앰플",
+          "listingUrl": "https://dewdap.com/product/%EB%93%80%ED%86%A1%EC%8A%A4-ex-%EC%8B%A4%EC%83%B7-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%95%B0%ED%94%8C/32/category/26/display/1/",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:68f3f7763fedb8ee63085d1b",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "듀댑",
+          "brandAlias": "DEWDAP",
+          "sourceProductId": "13",
+          "category": "serum",
+          "volume": "50ml",
+          "name": "듀댑 시카티 수분 진정 앰플",
+          "listingUrl": "https://dewdap.com/product/%EC%8B%9C%EC%B9%B4%ED%8B%B0-%EC%88%98%EB%B6%84-%EC%A7%84%EC%A0%95-%EC%95%B0%ED%94%8C/13/category/26/display/1/",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:c208e2bbf32e66dd963fa900",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "듀이트리": {
+      "brand": "듀이트리",
+      "aliases": [
+        "DEWYTREE"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 카테고리와 전체상품에서 헬씨 폼 150ml 본품 확인. 동일 본품 2개 구성은 한 품목으로 처리. 하이 아미노·AC 기존 ID 유지.",
+        "toner": "토너/워터·전체상품의 기존 스네일 워터·아쿠아 콜라겐 토너·패드류 대조.",
+        "serum": "에센스/세럼·전체상품의 기존 앰플·세럼 대조. PDRN 데일리 세트 본품 식별 보류.",
+        "moisturizer": "에멀전/크림의 기존 크림·에멀전 대조. 애매한 올인원의 보습로션 동등 분류 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.dewytree.com/category/product/64/",
+          "status": "first_page_checked_next_returns_same_listing",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=54",
+          "status": "first_page_checked_next_returns_same_listing",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=55",
+          "status": "first_page_checked_next_returns_same_listing",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=56",
+          "status": "first_page_checked_next_returns_same_listing",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dewytree.com/product/list.html?cate_no=57",
+          "status": "first_page_checked_next_returns_same_listing",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dewytree.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000652",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공식 여러 목록의 ‘다음 페이지’가 같은 목록으로 돌아와 추가 상품 존재를 확인하지 못함. 수집기의 공식 전체 카테고리와 새로 찾은 유형별 카테고리를 각각 확인.",
+        "공식 사이트맵 및 올리브영 브랜드관의 추가 분류·페이지 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "듀이트리",
+          "name": "PDRN 배리어 데일리 세트",
+          "category": null,
+          "volume": null,
+          "sourceProductId": "1180",
+          "listingUrl": "https://www.dewytree.com/product/detail.html?product_no=1180",
+          "reason": "개별 본품의 국내 판매용명·용량과 상품 ID 확인 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "듀이트리",
+          "name": "AC 딥 맨즈 카밍 포어 올인원",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "sourceProductId": null,
+          "listingUrl": "https://www.dewytree.com/product/list.html?cate_no=57",
+          "reason": "공식 에멀전/크림과 올리브영 기획에서 확인. 얼굴 보습로션 제형 및 본품 ID 확인 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "듀이트리",
+          "brandAlias": "DEWYTREE",
+          "sourceProductId": "294",
+          "category": "cleanser",
+          "volume": "150ml",
+          "name": "듀이트리 더 클린 랩 헬씨 폼",
+          "listingUrl": "https://www.dewytree.com/product/detail.html?cate_no=54&display_group=1&product_no=294",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:e71ced3242b3c26fb5dab16c",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "디마르3": {
+      "brand": "디마르3",
+      "aliases": [
+        "DEMAR3",
+        "DE MAR3"
+      ],
+      "categories": {
+        "cleanser": "공식 홈페이지·정화/안티폴루션·전체상품 공개 경로에서 비트 로제 폼 클렌저 100ml 확인. 기존 시타 듀 젤 클렌저 2.0 ID 유지.",
+        "toner": "공식 토너 목록과 현재 유효한 상세에서 기존 두 토너 및 리듀 포·에트셀 멜라케어 토너 2개 확인. 2매씩 밀착시키는 마스크용 포어패드는 제외.",
+        "serum": "공식 앰플/세럼에서 알페 디 36 앰플 확인. 에트셀 멜라토닉 기존 ID 유지. 에스투드 5.2는 기존 올리브영 본품과 동일성 대기.",
+        "moisturizer": "공식 크림 카테고리에서 실트 벨 크렘·비트 로제 바이탈 크렘 확인. 에트셀 멜라케어·시타 듀 실드는 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.demar3.co.kr/main/index.php",
+          "status": "homepage_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/goods/shop.php",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.demar3.co.kr/goods/shop.php",
+          "status": "mobile_filter_shell_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/goods/shop.php?goodsType%5B%5D=010001&search=y&sno=8",
+          "status": "visible_single_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/goods/goods_list.php?cateCd=008001",
+          "status": "visible_category_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/goods/goods_list.php?cateCd=008003",
+          "status": "visible_category_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/goods/goods_list.php?cateCd=008002",
+          "status": "visible_category_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/goods/goods_list.php?cateCd=009010",
+          "status": "visible_category_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.demar3.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203876",
+          "status": "retailer_existing_item_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "데스크톱 전체상품 기본 경로와 사이트맵 직접 확인 불가. 공식 공개 검색 필터·유형별 목록·상세로 확인한 범위만 기록.",
+        "올리브영은 이미 등록된 품목의 직접 상세를 확인. 분류별 전체 브랜드관 미확인."
+      ],
+      "collectorCoverage": {
+        "checkedPages": 2,
+        "usefulPages": 2,
+        "emptyPages": [],
+        "blockedPaths": [],
+        "unavailablePaths": [
+          "/main/index.php",
+          "/goods/goods_list.php?cateCd=008003",
+          "/goods/goods_list.php?cateCd=008002"
+        ],
+        "unsupportedPaths": [
+          "/goods/goods_list.php?cateCd=008001",
+          "/goods/shop.php?goodsType%5B%5D=010001&search=y&sno=8"
+        ],
+        "deferredPaths": [],
+        "fetchedListings": 6,
+        "listedPathsExhausted": false
+      },
+      "comparisonPending": [
+        {
+          "brand": "디마르3",
+          "name": "시그니처 에스투드 프로텍터 5.2",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": null,
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_list.php?cateCd=008003",
+          "reason": "이미 검색되는 에스투드 30ml 및 대용량 버전의 같은 처방 여부 대조 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "디마르3",
+          "brandAlias": "DEMAR3",
+          "sourceProductId": "68",
+          "category": "serum",
+          "volume": "30ml",
+          "name": "디마르3 시그니처 알페 디 36 앰플",
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_view.php?goodsNo=68",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:ac5d99c6cdcd6271bb30b65c",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "디마르3",
+          "brandAlias": "DEMAR3",
+          "sourceProductId": "70",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "name": "디마르3 시그니처 실트 벨 크렘 2.7",
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_view.php?goodsNo=70",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:eb0528fc6c022593c5c3db12",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "디마르3",
+          "brandAlias": "DEMAR3",
+          "sourceProductId": "69",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "name": "디마르3 시그니처 비트 로제 바이탈 크렘",
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_view.php?goodsNo=69",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:81295db2ba34c912b189e2b5",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "디마르3",
+          "brandAlias": "DEMAR3",
+          "sourceProductId": "28",
+          "category": "cleanser",
+          "volume": "100ml",
+          "name": "디마르3 시그니처 비트 로제 폼 클렌저",
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_view.php?goodsNo=28",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:20e4ecb1642df9108b638698",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "디마르3",
+          "brandAlias": "DEMAR3",
+          "sourceProductId": "108",
+          "category": "toner",
+          "volume": "150ml",
+          "name": "디마르3 리듀 포 토너",
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_view.php?goodsNo=108",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:6204b8757ba4342c49205c83",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "디마르3",
+          "brandAlias": "DEMAR3",
+          "sourceProductId": "94",
+          "category": "toner",
+          "volume": "150ml",
+          "name": "디마르3 에트셀 멜라케어 토너",
+          "listingUrl": "https://www.demar3.co.kr/goods/goods_view.php?goodsNo=94",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "id": "listed:43a7d0357fc779b28e32696b",
+          "registration": "pr_open",
+          "pr": 449,
+          "prHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T15:57:52.685Z",
+    "checkedAt": "2026-12-03T16:50:51.299Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "8f41fa1f787d26877429dc567d1d868935e8176f",
-    "newlyMerged": 18,
+    "mainCommit": "523373bd3025fc28234e449c486d2c151911517a",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 447,
-    "newPrHead": "07a94c234a09a1bddd70ad2f20e04752f9427eb1",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 18,
+    "newPr": 449,
+    "newPrHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 13,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "8f41fa1f787d26877429dc567d1d868935e8176f",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -15466,15 +15962,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "동국제약",
-      "동아제약",
-      "동화약품"
+      "듀댑",
+      "듀이트리",
+      "디마르3"
     ],
-    "eligibleCandidates": 18,
-    "identityPending": 8,
-    "pr": 447,
-    "nextBrandKey": "듀댑",
-    "merged": 18,
+    "eligibleCandidates": 13,
+    "identityPending": 3,
+    "pr": 449,
+    "nextBrandKey": "디마프",
+    "merged": 0,
     "production": 0
   }
 }
