@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T01:52:07.946Z",
-  "baseCommit": "e29099d73ce0495aeb3d147af9908ff14ef8da11",
+  "updatedAt": "2026-12-03T02:50:04.549Z",
+  "baseCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "뉴트로지나",
+  "nextBrandKey": "다슈",
   "counts": {
     "queue": 475,
-    "brandsChecked": 26,
+    "brandsChecked": 29,
     "brandsFullyCovered": 0,
-    "newCandidates": 9,
-    "pendingPublication": 0
+    "newCandidates": 2,
+    "pendingPublication": 2
   },
   "brands": {
     "비오투름": {
@@ -6824,20 +6824,336 @@
         "제조사가 안내한 G마켓 세안제 상세를 확인. 네이버·쿠팡·G마켓·화해·카카오톡 판매관 전체 목록은 미확인."
       ],
       "candidates": []
+    },
+    "뉴트로지나": {
+      "brand": "뉴트로지나",
+      "aliases": [
+        "Neutrogena",
+        "켄뷰 뉴트로지나"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "켄뷰코리아 공식 제품·데일리 클렌징·트러블 케어·사이트맵에서 현행 딥클린 폼·오일·로션과 기존 검색 ID 대조. 사이트맵의 구형 클렌저 및 국내 수딩 폼 일부 판매 버전 대기.",
+        "toner": "공식 현재 목록에 토너 없음. 사이트맵의 파인 페어니스 트리트먼트 로션 상세는 홈으로 이동.",
+        "serum": "공식 현재 목록에 세럼 없음. 파인 페어니스 액티베이터 상세는 홈으로 이동.",
+        "moisturizer": "공식 현재 목록의 시카 에멀젼은 바디 라인. 파인 페어니스 젤 크림 및 하이드로 부스트 국내 수입·현행 제품 여부 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.neutrogena.co.kr/products",
+          "status": "public_korea_catalog_first_and_only_visible_page",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.neutrogena.co.kr/sitemap",
+          "status": "public_sitemap_checked",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.neutrogena.co.kr/where-to-buy",
+          "status": "official_stockist_information_checked",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000044",
+          "status": "featured_products_checked_full_listing_unconfirmed",
+          "lastPage": null
+        },
+        {
+          "url": "https://mg.gmarket.co.kr/SellerInfo/SellerInfo?alias=tcakorea07&goodscode=2253726849",
+          "status": "official_retailer_found_full_listing_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공식 사이트맵 구형 개별 URL의 홈 이동은 단종 확인으로 보지 않음.",
+        "올리브영·G마켓 전체 목록 마지막 페이지, 해외 판매·직구 상품의 국내 정식 수입 확인 미완료."
+      ],
+      "candidates": [
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-ultra-foam-cleanser",
+          "name": "뉴트로지나 딥클린 울트라 폼 클렌저",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/cleanser/deep-clean-ultra-foam-cleanser",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-energizing-foaming-cleanser",
+          "name": "뉴트로지나 딥클린 에너자이징 포밍 클렌저",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/cleanser/deep-clean-energizing-foaming-cleanser",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-hydrating-cleansing-oil",
+          "name": "뉴트로지나 딥클린 하이드레이팅 클렌징 오일",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/make-up-remover/deep-clean-hydrating-cleansing-oil",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-brightening-cleansing-oil",
+          "name": "뉴트로지나 딥클린 브라이트닝 클렌징 오일",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/make-up-remover/deep-clean-brightening-cleansing-oil",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-cleansing-oil-to-foam",
+          "name": "뉴트로지나 딥클린 클렌징 오일 투 폼",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/make-up-remover/deep-clean-cleansing-oil-to-foam",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-hydrating-clenasing-oil-to-foam",
+          "name": "뉴트로지나 딥클린 하이드레이팅 클렌징 오일 투 폼",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/make-up-remover/deep-clean-hydrating-clenasing-oil-to-foam",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "deep-clean-brightening-cleansing-oil-to-foam",
+          "name": "뉴트로지나 딥클린 브라이트닝 클렌징 오일 투 폼",
+          "category": "cleanser",
+          "listingUrl": "https://www.neutrogena.co.kr/products/make-up-remover/deep-clean-brightening-cleansing-oil-to-foam",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "ff-treatment-lotion-pre-essence",
+          "name": "뉴트로지나 파인 페어니스 트리트먼트 로션",
+          "category": "toner",
+          "listingUrl": "https://www.neutrogena.co.kr/products/ff-treatment-lotion-pre-essence",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "fine-fairness-activator",
+          "name": "뉴트로지나 파인 페어니스 액티베이터",
+          "category": "serum",
+          "listingUrl": "https://www.neutrogena.co.kr/products/fine-fairness/fine-fairness-activator",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "ff-gel-cream",
+          "name": "뉴트로지나 파인 페어니스 젤 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.neutrogena.co.kr/products/ff-gel-cream",
+          "reason": "공식 사이트맵에 표기되나 상품 상세는 홈페이지로 이동. 현행 국내 판매 및 버전 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "6637250166",
+          "name": "뉴트로지나 딥클린 수딩 포밍 클렌저",
+          "category": "cleanser",
+          "listingUrl": "https://www.coupang.com/vp/products/6637250166",
+          "reason": "국내 판매 페이지에 공식 단품의 용량과 구형·현행 SKU 연결 정보가 없어 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "뉴트로지나",
+          "sourceProductId": "1599464377",
+          "name": "뉴트로지나 하이드로 부스트 히알루론산 워터젤",
+          "category": "moisturizer",
+          "listingUrl": "https://item.gmarket.co.kr/Item?goodscode=1599464377",
+          "reason": "직접 판매 상세를 열 수 없어 국내 정식 수입과 해외판 동일성 미확인.",
+          "volume": "50g",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        }
+      ]
+    },
+    "니들리": {
+      "brand": "니들리",
+      "aliases": [
+        "NEEDLY"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌징 카테고리 마지막 페이지 및 전체 네 페이지 확인. 폼·젤·오일·워터·파우더 기존 ID 유지. 밤 제외.",
+        "toner": "전체·스킨케어·패드 목록에서 데일리 토너 패드 리뉴얼 80매 단품 SKU 78 확인. 올리브영 증정·리필은 별도 제품으로 세지 않음.",
+        "serum": "공식 스킨케어 2페이지까지 기존 판테놀 앰플·시카·비타C 앰플·필링 세럼 대조.",
+        "moisturizer": "공식 스킨케어에서 pH·에이 투·판테놀·크로스베리어 제품 대조. 눈가 전용 아이크림은 이번 얼굴 보습 분류에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://needly.co.kr/product/list.html?cate_no=55&page=4",
+          "status": "last_page_checked",
+          "lastPage": 4
+        },
+        {
+          "url": "https://needly.co.kr/product/list.html?cate_no=64&page=2",
+          "status": "last_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://needly.co.kr/product/list.html?cate_no=68",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://needly.co.kr/category/pad/149/",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://needly.co.kr/sitemap.xml",
+          "status": "public_sitemap_checked",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003264",
+          "status": "featured_products_checked_full_listing_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 전체상품과 추가 판매처의 실제 마지막 페이지 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:6c9a2dbf7f3a332ade41efed",
+          "name": "니들리 데일리 토너 패드",
+          "brand": "니들리",
+          "brandAlias": "NEEDLY",
+          "category": "toner",
+          "volume": "80매",
+          "listingUrl": "https://needly.co.kr/product/detail.html?product_no=78",
+          "sourceProductId": "78",
+          "stockStatus": "temporarily_out_of_stock",
+          "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225054",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 421,
+          "prHead": "580fd6213eb6fcdd31cb7191481ef8230851b6f7"
+        }
+      ]
+    },
+    "다룸": {
+      "brand": "다룸",
+      "aliases": [
+        "DahRuem",
+        "DR다룸",
+        "Dr. 다룸"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 국내 판매 단품 포어 퓨리파잉 폼 클렌저 SKU 51 확인.",
+        "toner": "확인된 공식 상품 5개와 올리브영에서 토너 없음.",
+        "serum": "릴리프 앰플 50ml 기존 ID 유지. 아크10 스팟젤 50ml는 기존 10ml와 동일 품목·처방 여부 대기.",
+        "moisturizer": "베리어 크림 75ml 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://dahruem.com/product/list.html?cate_no=46&page=1",
+          "status": "first_page_checked_only_numbered_page_visible",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dahruem.com/sitemap.xml",
+          "status": "public_sitemap_checked",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A003223",
+          "status": "public_brand_cards_checked_full_listing_unconfirmed",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공식 목록에서 품목 5개와 번호 페이지 1을 확인. 더보기 동작과 추가 판매처 마지막 페이지는 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:8b986d09be3dd9a142474056",
+          "name": "DR다룸 포어 퓨리파잉 폼 클렌저",
+          "brand": "다룸",
+          "brandAlias": "DahRuem DR다룸",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://dahruem.com/product/dr%EB%8B%A4%EB%A3%B8-%ED%8F%AC%EC%96%B4-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/51/",
+          "sourceProductId": "51",
+          "stockStatus": "retail_listing_confirmed",
+          "evidenceUrl": "https://unpa.me/brands/old/ebc6dba1-38ce-4607-b42e-91fdb6d6e542",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 421,
+          "prHead": "580fd6213eb6fcdd31cb7191481ef8230851b6f7"
+        },
+        {
+          "brand": "다룸",
+          "sourceProductId": "52",
+          "name": "DR다룸 아크10 스팟젤 50ml",
+          "category": "serum",
+          "listingUrl": "https://dahruem.com/product/detail.html?product_no=52",
+          "reason": "기존 10ml listed:ccace68c9158210f6d246cd9 단품과 같은 제품인지 공식 포장·버전 확인 대기.",
+          "volume": "50ml",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T01:52:07.946Z",
+    "checkedAt": "2026-12-03T02:50:04.549Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "e29099d73ce0495aeb3d147af9908ff14ef8da11",
-    "newlyMerged": 9,
+    "mainCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 418,
-    "newPrHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 9,
+    "newPr": 421,
+    "newPrHead": "580fd6213eb6fcdd31cb7191481ef8230851b6f7",
+    "newPrStatus": "open",
+    "newlySubmitted": 2,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "399d6ff2a7316f3862a443bad2a712959240339d",
@@ -6878,15 +7194,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "눅스",
-      "뉴라덤",
-      "뉴베리프"
+      "뉴트로지나",
+      "니들리",
+      "다룸"
     ],
-    "eligibleCandidates": 9,
-    "identityPending": 2,
-    "pr": 418,
-    "nextBrandKey": "뉴트로지나",
-    "merged": 9,
+    "eligibleCandidates": 2,
+    "identityPending": 13,
+    "pr": 421,
+    "nextBrandKey": "다슈",
+    "merged": 0,
     "production": 0
   }
 }
