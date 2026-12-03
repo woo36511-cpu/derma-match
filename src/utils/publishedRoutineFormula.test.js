@@ -369,6 +369,10 @@ test.each([
   ["lookup:abib:469","toner","100ml",49,"아세틸헥사펩타이드-8",true],
   ["lookup:abib:551","sunscreen","50ml",41,"셀룰로오스검",true],
   ["lookup:abib:442","serum","50ml",45,"솔비톨",true],
+  ["lookup:abib:552","sunscreen","50ml",52,"옥탄다이올",true],
+  ["lookup:abib:553","sunscreen","50ml",54,"세라마이드엔피",true],
+  ["lookup:abib:554","toner","200ml",42,"하이알루로닉애씨드",true],
+  ["lookup:abib:555","moisturizer","75ml",59,"포타슘하이알루로네이트",true],
 ])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
