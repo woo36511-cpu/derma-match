@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:57:26.339Z",
-  "baseCommit": "c4f222bf201c6048dfcae55d9e9ac4a69e7f2ddf",
+  "updatedAt": "2026-12-03T14:55:20.184Z",
+  "baseCommit": "9022c2f6f20d61a958adb625c56b273ba0dad8e0",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "데저트에센스",
+  "nextBrandKey": "동국제약",
   "counts": {
     "queue": 475,
-    "brandsChecked": 62,
+    "brandsChecked": 65,
     "brandsFullyCovered": 0,
-    "newCandidates": 35,
-    "pendingPublication": 0
+    "newCandidates": 15,
+    "pendingPublication": 15
   },
   "brands": {
     "비오투름": {
@@ -13435,23 +13435,533 @@
           "mergeCommit": "c4f222bf201c6048dfcae55d9e9ac4a69e7f2ddf"
         }
       ]
+    },
+    "데저트에센스": {
+      "brand": "데저트 에센스",
+      "aliases": [
+        "데저트에센스",
+        "Desert Essence"
+      ],
+      "categories": {
+        "cleanser": "공식 SKIN CARE·전체상품에서 세안제 4개 확인. 오리지널 페이스워시 기존 ID 유지.",
+        "toner": "공식 SKIN CARE와 전체상품에서 단품 미발견.",
+        "serum": "공식 SKIN CARE와 전체상품에서 단품 미발견. 페이스·바디 겸용 오일 제외.",
+        "moisturizer": "공식 SKIN CARE에서 세라마이드 크림 1개 확인."
+      },
+      "sources": [
+        {
+          "url": "https://desertessence.co.kr/product/list.html?cate_no=67",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://desertessence.co.kr/product/list.html?cate_no=25",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://desertessence.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "국내 쿠팡 브랜드 공개 화면은 일부 상품 대조에만 사용했고 전체 페이지 경계는 확인하지 못함.",
+        "공식 사이트맵 직접 열람 불가."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "데저트 에센스",
+          "brandAlias": "Desert Essence 데저트에센스",
+          "name": "데저트에센스 딥포어 클렌져",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://desertessence.co.kr/product/%EB%8D%B0%EC%A0%80%ED%8A%B8%EC%97%90%EC%84%BC%EC%8A%A4-%EB%94%A5%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A0%B8/137/category/25/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:b678aff44a0075f2366efc4c",
+          "sourceProductId": "137",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "데저트 에센스",
+          "brandAlias": "Desert Essence 데저트에센스",
+          "name": "데저트에센스 세라마이드 클렌저",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://desertessence.co.kr/product/%EB%8D%B0%EC%A0%80%ED%8A%B8%EC%97%90%EC%84%BC%EC%8A%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/140/category/25/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:d7673c17d30231f09480644d",
+          "sourceProductId": "140",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "데저트 에센스",
+          "brandAlias": "Desert Essence 데저트에센스",
+          "name": "데저트에센스 세라마이드 크림",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://desertessence.co.kr/product/%EB%8D%B0%EC%A0%80%ED%8A%B8%EC%97%90%EC%84%BC%EC%8A%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC/139/category/25/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:836f231926e8f4e6b319702c",
+          "sourceProductId": "139",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "데저트 에센스",
+          "brandAlias": "Desert Essence 데저트에센스",
+          "name": "데저트에센스 내추럴 티트리 오일 페이셜 클렌징 패드",
+          "category": "cleanser",
+          "volume": "50매",
+          "listingUrl": "https://desertessence.co.kr/product/%EB%8D%B0%EC%A0%80%ED%8A%B8%EC%97%90%EC%84%BC%EC%8A%A4-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%98%A4%EC%9D%BC-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C/63/category/25/display/1/",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:6f97e67349db322b94e8f6cd",
+          "sourceProductId": "63",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "데저트 에센스",
+          "brandAlias": "Desert Essence 데저트에센스",
+          "name": "데저트에센스 젠틀 너리싱 오가닉 클렌저",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://desertessence.co.kr/product/%EB%8D%B0%EC%A0%80%ED%8A%B8%EC%97%90%EC%84%BC%EC%8A%A4-%EC%A0%A0%ED%8B%80-%EB%84%88%EB%A6%AC%EC%8B%B1-%EC%98%A4%EA%B0%80%EB%8B%89-%ED%81%B4%EB%A0%8C%EC%A0%80/62/category/25/display/1/",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:c0ef110e8d951bc9e9de3c67",
+          "sourceProductId": "62",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "도미나스": {
+      "brand": "도미나스",
+      "aliases": [
+        "DOMINAS"
+      ],
+      "categories": {
+        "cleanser": "공식 전제품의 세안제 및 기존 공식 클렌저 ID 대조.",
+        "toner": "공식 전제품과 공개 검색에서 단품 미발견.",
+        "serum": "공식 전제품의 NMN 세럼·다크스팟 앰플 2개 확인. 포맨 및 부스팅 에센스 기존 ID 유지.",
+        "moisturizer": "공식 크림 목록과 기존 등록 대조. 시즌 5.0은 본품 옵션 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://dominas.co.kr/category/%EC%A0%84%EC%A0%9C%ED%92%88/65/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://m.dominas.co.kr/product/list.html?cate_no=42",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dominas.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003992",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관의 분류별 전체 상품 페이지 미확인.",
+        "공식 사이트맵 직접 열람 불가."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "도미나스",
+          "name": "도미나스 기미 크림 시즌 5.0",
+          "sourceProductId": "51",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://dominas.co.kr/product/detail.html?product_no=51",
+          "reason": "하나의 상품번호에 단품과 혼합 세트 옵션이 있어 단품 식별 및 기존 제품과 버전 대조 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "도미나스",
+          "name": "도미나스 앳클리닉 링클샷",
+          "sourceProductId": "97",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://dominas.co.kr/product/detail.html?product_no=97",
+          "reason": "기존 보르피린 링클샷과 국내 처방·패키지 동일성 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "도미나스",
+          "name": "도미나스 앳클리닉 플럼핑샷",
+          "sourceProductId": "93",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://dominas.co.kr/product/detail.html?product_no=93",
+          "reason": "현재 NMN 세럼과 리뉴얼 관계 및 국내 유통 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "도미나스",
+          "brandAlias": "DOMINAS",
+          "name": "도미나스 3X 플럼핑 NMN 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://dominas.co.kr/product/%EB%8F%84%EB%AF%B8%EB%82%98%EC%8A%A4-3x-%ED%94%8C%EB%9F%BC%ED%95%91-nmn-%EC%84%B8%EB%9F%BC/130/category/65/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:b57ec7cc145512140961b578",
+          "sourceProductId": "130",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "도미나스",
+          "brandAlias": "DOMINAS",
+          "name": "도미나스 다크스팟 트리트먼트 앰플 컨센트레이트",
+          "category": "serum",
+          "volume": "70ml",
+          "listingUrl": "https://dominas.co.kr/product/%EB%8F%84%EB%AF%B8%EB%82%98%EC%8A%A4-%EB%8B%A4%ED%81%AC%EC%8A%A4%ED%8C%9F-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%EC%95%B0%ED%94%8C-%EC%BB%A8%EC%84%BC%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8-70ml/128/category/65/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:0151368821ee3073bbc44104",
+          "sourceProductId": "128",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "동구밭": {
+      "brand": "동구밭",
+      "aliases": [
+        "DONGGUBAT"
+      ],
+      "categories": {
+        "cleanser": "페이스·클렌징 목록에서 다래/참마/수수 팩 클렌저와 성인 약산성 클렌징 바 2개 확인. 콜라겐·다시마 기존 ID 유지.",
+        "toner": "페이스·스킨케어 공개 목록에서 단품 미발견.",
+        "serum": "페이스·스킨케어에서 다래와 레드 히알루론산 PDRN 앰플 2개 확인.",
+        "moisturizer": "스킨케어에서 레드 히알루론산 PDRN 크림 1개 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.donggubat.co.kr/product/list.html?cate_no=91",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 4
+        },
+        {
+          "url": "https://www.donggubat.co.kr/product/list.html?cate_no=98",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.donggubat.co.kr/product/list.html?cate_no=99",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 3
+        },
+        {
+          "url": "https://www.donggubat.co.kr/product/list.html?cate_no=24",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.donggubat.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003345",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체상품·사이트맵 및 올리브영 브랜드관의 분류별 전체 페이지 미확인.",
+        "페이스 앤 바디바와 어린이 상품은 범위에서 제외."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "동구밭",
+          "name": "동구밭 가꿈비누 상추",
+          "sourceProductId": "225",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/detail.html?product_no=225",
+          "reason": "카테고리 상품 링크가 홈으로 이동. 단품 상세·얼굴 용도 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동구밭",
+          "name": "동구밭 가꿈비누 바질",
+          "sourceProductId": "226",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/detail.html?product_no=226",
+          "reason": "기획 구성품의 바질 클렌징 비누와 판매 본품 간 용량·용도 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동구밭",
+          "name": "동구밭 가꿈비누 오이가지",
+          "sourceProductId": "229",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/detail.html?product_no=229",
+          "reason": "세안 카테고리에 포함되나 단품의 성인 얼굴 용도 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동구밭",
+          "name": "동구밭 가꿈비누 페퍼민트",
+          "sourceProductId": "228",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/detail.html?product_no=228",
+          "reason": "세안 카테고리에 포함되나 단품의 성인 얼굴 용도 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동구밭",
+          "name": "동구밭 가꿈비누 케일",
+          "sourceProductId": "227",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/detail.html?product_no=227",
+          "reason": "세안 카테고리에 포함되나 단품의 성인 얼굴 용도 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 다래 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.donggubat.co.kr/product/%EB%8F%99%EA%B5%AC%EB%B0%AD-%EB%8B%A4%EB%9E%98-%EC%95%B0%ED%94%8C-30ml/525/category/91/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:7edfb4284346240be8d589d3",
+          "sourceProductId": "525",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 다래 팩 클렌저",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://www.donggubat.co.kr/product/%EB%8F%99%EA%B5%AC%EB%B0%AD-%EB%8B%A4%EB%9E%98-%ED%8C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80-100ml/528/category/91/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:80ded8ef6667f36a3391d3ee",
+          "sourceProductId": "528",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 레드 히알루론산 PDRN 500 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.donggubat.co.kr/product/new-%EB%8F%99%EA%B5%AC%EB%B0%AD-%EB%A0%88%EB%93%9C-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-pdrn-500-%EC%95%B0%ED%94%8C-50ml/682/category/88/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:cf435f589d349943806750e0",
+          "sourceProductId": "682",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 레드 히알루론산 PDRN 500 크림",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "listingUrl": "https://www.donggubat.co.kr/product/new-%EB%8F%99%EA%B5%AC%EB%B0%AD-%EB%A0%88%EB%93%9C-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-pdrn-500-%ED%81%AC%EB%A6%BC-70ml/680/category/98/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:774ad9d4140c2e47bcdef1b7",
+          "sourceProductId": "680",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 참마 팩 클렌저",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/%EB%8F%99%EA%B5%AC%EB%B0%AD-%EC%B0%B8%EB%A7%88-%ED%8C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80/515/category/91/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:9e2896980f9ab46a0821196c",
+          "sourceProductId": "515",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 수수 팩 클렌저",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/%EB%8F%99%EA%B5%AC%EB%B0%AD-%EC%88%98%EC%88%98-%ED%8C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80/514/category/91/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:fade8511add1e6ea90d8a09f",
+          "sourceProductId": "514",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 약산성 선 데이 클렌징 바 진정",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/new-%EB%8F%99%EA%B5%AC%EB%B0%AD-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%84%A0-%EB%8D%B0%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%94-%EC%A7%84%EC%A0%95/644/category/91/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:b41b23250bafc94072543552",
+          "sourceProductId": "644",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동구밭",
+          "brandAlias": "DONGGUBAT",
+          "name": "동구밭 약산성 선 데이 클렌징 바 수분",
+          "category": "cleanser",
+          "volume": null,
+          "listingUrl": "https://www.donggubat.co.kr/product/new-%EB%8F%99%EA%B5%AC%EB%B0%AD-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%84%A0-%EB%8D%B0%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%94-%EC%88%98%EB%B6%84/643/category/91/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:9a540ebd72b7a94d0841db0f",
+          "sourceProductId": "643",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 445,
+          "prHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T13:57:26.339Z",
+    "checkedAt": "2026-12-03T14:55:20.184Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "c4f222bf201c6048dfcae55d9e9ac4a69e7f2ddf",
-    "newlyMerged": 35,
+    "mainCommit": "9022c2f6f20d61a958adb625c56b273ba0dad8e0",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 443,
-    "newPrHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 35,
+    "newPr": 445,
+    "newPrHead": "5fc30549ddcd0e306213cfc3cd428d948ac27b41",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 15,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
-    "mergeCommit": "c4f222bf201c6048dfcae55d9e9ac4a69e7f2ddf",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -13489,15 +13999,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "더퓨어로터스",
-      "더하르나이",
-      "더후"
+      "데저트에센스",
+      "도미나스",
+      "동구밭"
     ],
-    "eligibleCandidates": 35,
-    "identityPending": 4,
-    "pr": 443,
-    "nextBrandKey": "데저트에센스",
-    "merged": 35,
+    "eligibleCandidates": 15,
+    "identityPending": 8,
+    "pr": 445,
+    "nextBrandKey": "동국제약",
+    "merged": 0,
     "production": 0
   }
 }
