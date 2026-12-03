@@ -1,3 +1,4 @@
+import { boundedInt, retryTransient, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
@@ -333,18 +334,20 @@ async function main(source, output, previousPath) {
       (!(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl) ||
         !reports.get(product.id)?.productFitReview);
   });
-  const batchLimit = 192;
+  const batchLimit = boundedInt(process.env.FORMULA_BATCH_LIMIT, 192, 768);
   const hostLimit = 12;
-  const priorityQuota = batchLimit / 2;
+  const priorityQuota = Math.floor(batchLimit / 2);
+  const unfinished = new Set(previous.resume?.remaining ?? []);
+  addToBatch(eligible.filter(row => unfinished.has(row.product.id)), batchLimit, hostLimit);
   addToBatch(pending, priorityQuota, hostLimit / 2);
   addToBatch(eligible.filter(needsFirstCheck), batch.length + priorityQuota, hostLimit);
   addToBatch(pending, batchLimit, hostLimit);
   addToBatch(eligible, batchLimit, hostLimit);
   const checkedAt = new Date().toISOString();
-  const readSource = async (url, encoding = "utf8") => (await exec("curl", [
+  const readSource = async (url, encoding = "utf8") => (await retryTransient(() => exec("curl", [
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
     "-A", "DearSinceCatalog/1.0", "--", url,
-  ], { encoding, maxBuffer: 3_000_000 })).stdout;
+  ], { encoding, maxBuffer: 3_000_000 }))).stdout;
   async function review({ product, url }) {
     let result = { status: "official_source_unavailable" };
     try {
@@ -364,16 +367,26 @@ async function main(source, output, previousPath) {
     });
   }
   const queue = [...byHost.values()].filter(group => group.length);
-  await Promise.all(Array.from({ length: Math.min(queue.length, 12) }, async () => {
+  const remaining = new Set(batch.map(row => row.product.id));
+  const checkpoint = createCatalogCheckpoint(output, "formula");
+  const deadline = Date.now() + 20 * 60 * 1000;
+  let completed = 0;
+  const snapshot = () => ({ checkedAt, scope: "ingredient_signals_pending_product_fit_review",
+    products: Object.fromEntries(reports), resume: { remaining: [...remaining] } });
+  await Promise.all(Array.from({ length: Math.min(queue.length, boundedInt(process.env.FORMULA_WORKERS, 12, 32)) }, async () => {
     for (let group; (group = queue.shift()); ) {
-      for (const item of group) await review(item);
+      for (const item of group) {
+        if (process.env.CATALOG_CHECKPOINT_REF && Date.now() >= deadline) return;
+        await review(item);
+        remaining.delete(item.product.id);
+        if (process.env.CATALOG_CHECKPOINT_REF && ++completed % 10 === 0) await checkpoint(snapshot());
+      }
     }
   }));
-  await writeFile(output, JSON.stringify({ checkedAt, scope: "ingredient_signals_pending_product_fit_review",
-    products: Object.fromEntries(reports) }, null, 2) + "\n");
+  await checkpoint(snapshot());
   console.log(`${catalog.size - [...discontinued].filter(id => catalog.has(id)).length} active listings in review scope.`);
   console.log(`${batch.filter(row => pending.includes(row)).length} existing unresolved listings rechecked.`);
-  console.log(`${batch.length} official product pages checked; ${batch.filter(({ product }) =>
+  console.log(`${batch.length - remaining.size} official product pages checked; ${batch.filter(({ product }) => !remaining.has(product.id) &&
     reports.get(product.id).status === "formula_analysis_ready_for_review").length} analyses ready for review.`);
 }
 

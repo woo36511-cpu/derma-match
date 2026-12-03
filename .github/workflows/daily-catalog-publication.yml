@@ -1,0 +1,89 @@
+name: Daily catalog publication
+on:
+  schedule:
+    - cron: '15 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: daily-catalog-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Check daily publication guard
+        id: guard
+        run: |
+          set -euo pipefail
+          day=$(TZ=Asia/Seoul date +%F)
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          if git log origin/main --format=%s --fixed-strings --grep="Catalog daily publication $day" | grep -Fxq "Catalog daily publication $day"; then
+            echo 'skip=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Restore latest successful collection
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          test -n "$previous"
+          gh run download "$previous" --name official-brand-discovery --dir discovery
+          gh run download "$previous" --name official-formula-review --dir formula
+          test -s discovery/official-brand-discovery.json
+          test -s formula/official-formula-review.json
+      - name: Load approved official brand directory
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          DIRECTORY_URL: ${{ vars.ROUTINE_BRAND_DIRECTORY_URL }}
+        run: |
+          if [[ -z "$DIRECTORY_URL" ]]; then exit 0; fi
+          directory="$RUNNER_TEMP/official-brand-directory.json"
+          curl --fail --silent --show-error --proto '=https' --max-time 20 --max-filesize 200000 --output "$directory" -- "$DIRECTORY_URL"
+          echo "ROUTINE_BRAND_DIRECTORY=$directory" >> "$GITHUB_ENV"
+      - if: steps.guard.outputs.skip != 'true'
+        run: npm ci
+      - name: Prepare publication with existing evidence gates
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
+          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          node scripts/audit-product-catalog.cjs product-catalog-audit.json discovery/official-brand-discovery.json formula/official-formula-review.json discovery/oliveyoung-discovery.json
+      - name: Regression and production build
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          CI: 'true'
+        run: |
+          node --test scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
+          npm run test:db
+          npm run test:auth
+          npm test -- --watchAll=false --runInBand
+          npx eslint src --max-warnings 0
+          npm run build
+      - name: Publish one validated catalog change to main
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          PUBLICATION_DAY: ${{ steps.guard.outputs.day }}
+        run: |
+          set -euo pipefail
+          test "$(TZ=Asia/Seoul date +%F)" = "$PUBLICATION_DAY"
+          if git diff --quiet -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json
+          git commit -m "Catalog daily publication $PUBLICATION_DAY"
+          # No force or rebase: a concurrent main change requires fresh validation.
+          git push origin HEAD:main

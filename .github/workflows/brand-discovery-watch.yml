@@ -1,21 +1,7 @@
 name: Brand catalog discovery watch
 on:
   schedule:
-    - cron: '0 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/brand-discovery-watch.yml'
-      - 'data/official-brand-candidates.json'
-      - 'scripts/official-brand-directory.mjs'
-      - 'scripts/sync-official-routine-catalog.mjs'
-      - 'scripts/publish-brand-search-snapshot.mjs'
-      - 'scripts/backfill-official-product-photos.mjs'
-      - 'scripts/review-official-catalog-formulas.mjs'
-      - 'scripts/audit-product-catalog.cjs'
-      - 'src/data/catalogRecommendationApprovals.json'
-      - 'src/utils/catalogQualification.js'
-      - 'src/utils/getAdultFacialScopeIssue.js'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -27,10 +13,15 @@ concurrency:
 
 jobs:
   discover:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
+      CATALOG_WORKERS: "20"
+      FORMULA_WORKERS: "20"
+      FORMULA_BATCH_LIMIT: "384"
+      CATALOG_CHECKPOINT_REF: refs/heads/dearsince/catalog-checkpoints
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,7 +29,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs
+      - run: node --test scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs
       - name: Load approved official brand directory
         env:
           DIRECTORY_URL: ${{ vars.ROUTINE_BRAND_DIRECTORY_URL }}
@@ -50,10 +41,29 @@ jobs:
           else
             echo "::warning::Approved brand directory unavailable; checking bundled candidates"
           fi
+      - name: Restore durable checkpoint
+        run: |
+          set -euo pipefail
+          ref="$CATALOG_CHECKPOINT_REF"
+          line=$(git ls-remote --refs origin "$ref")
+          if [[ -n "$line" ]]; then
+            sha=$(cut -f1 <<< "$line")
+            git fetch --no-tags --depth=1 origin "$sha"
+            mkdir -p prior-discovery prior-review
+            if git cat-file -e "$sha:discovery.json" 2>/dev/null; then
+              git show "$sha:discovery.json" > prior-discovery/official-brand-discovery.json
+            fi
+            if git cat-file -e "$sha:formula.json" 2>/dev/null; then
+              git show "$sha:formula.json" > prior-review/official-formula-review.json
+            fi
+          fi
       - name: Update official brand listing snapshot
         run: |
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
-          if [[ -n "$previous" ]] && gh run download "$previous" --name official-brand-discovery --dir prior-discovery 2>/dev/null && [[ -s prior-discovery/official-brand-discovery.json ]]; then
+          if [[ ! -s prior-discovery/official-brand-discovery.json && -n "$previous" ]]; then
+            gh run download "$previous" --name official-brand-discovery --dir prior-discovery 2>/dev/null || true
+          fi
+          if [[ -s prior-discovery/official-brand-discovery.json ]]; then
             export ROUTINE_CATALOG_PRIOR_DISCOVERY=prior-discovery/official-brand-discovery.json
           fi
           ROUTINE_CATALOG_OUTPUT=official-brand-discovery.json node scripts/sync-official-routine-catalog.mjs "${RUNNER_TEMP}/dearsince-brand-pages" --fetch --scheduled
@@ -77,7 +87,10 @@ jobs:
         run: |
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
           report=()
-          if [[ -n "$previous" ]] && gh run download "$previous" --name official-formula-review --dir prior-review 2>/dev/null; then
+          if [[ ! -s prior-review/official-formula-review.json && -n "$previous" ]]; then
+            gh run download "$previous" --name official-formula-review --dir prior-review 2>/dev/null || true
+          fi
+          if [[ -s prior-review/official-formula-review.json ]]; then
             report=(prior-review/official-formula-review.json)
           fi
           node scripts/review-official-catalog-formulas.mjs official-brand-discovery.json official-formula-review.json "${report[@]}"
@@ -87,23 +100,6 @@ jobs:
           path: official-formula-review.json
           if-no-files-found: error
           retention-days: 90
-      - name: Update product search when listings change
-        if: github.ref == 'refs/heads/main'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
-            git fetch --no-tags origin refs/heads/main
-            git switch --detach FETCH_HEAD
-            node scripts/publish-brand-search-snapshot.mjs official-brand-discovery.json src/data/routineLookupExpansion.json official-formula-review.json
-            node scripts/publish-survey-formulas.mjs official-formula-review.json
-            if git diff --quiet -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json; then exit 0; fi
-            git add src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json
-            git commit -m "Refresh verified-source search listings"
-            if git push origin HEAD:main; then exit 0; fi
-            if [[ "$attempt" != 3 ]]; then sleep 2; fi
-          done
-          exit 1
       - name: Audit the full catalog and this run's discoveries
         run: node scripts/audit-product-catalog.cjs product-catalog-audit.json official-brand-discovery.json official-formula-review.json oliveyoung-discovery.json
       - uses: actions/upload-artifact@v4
