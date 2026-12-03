@@ -49,3 +49,12 @@ test("the existing Graymelin Canola and Greenlight cleansers keep their IDs", ()
   expect(searchRoutineProducts(canola.name, 12, false, ["cleanser"]).matches[0]).toBe(canola);
   expect(searchRoutineProducts(greenlight.name, 12, false, ["cleanser"]).matches[0]).toBe(greenlight);
 });
+
+test.each([
+  ["lookup:graymelin:541", "listed:36303b3e7eae5e7cda677340", "그레이멜린 아르간 폼클렌징 고보습", "cleanser"],
+  ["lookup:graymelin:136", "listed:f7845a03adee0db588aa5abc", "그레이멜린 히알루론산 세럼 수분보습", "serum"],
+])("the official listing %s resolves to the originally published search ID", (officialId, retailId, officialName, category) => {
+  const entry = getRoutineLookupProduct(retailId);
+  expect(getRoutineLookupProduct(officialId)).toBe(entry);
+  expect(exactRoutineLookupProducts(officialName, category)).toEqual([entry]);
+});
