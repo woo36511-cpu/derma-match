@@ -191,3 +191,17 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:beplain:43","160ml","cleanser",37],
+  ["lookup:anua:463","150ml","cleanser",51],
+  ["lookup:anua:389","30g","moisturizer",67],
+])("the current Korean official disclosure for %s remains tied to the existing search ID", (id, volume, category, count) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))?.ingredients).toHaveLength(count);
+  expect(readOfficialFormula(null, { ...product, volume: "1ml" }, Date.parse(formula.checkedAt))).toBeNull();
+  expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).some(candidate => candidate.id === id)).toBe(false);
+});
