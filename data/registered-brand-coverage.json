@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:52:26.297Z",
+  "updatedAt": "2026-12-03T13:54:45.754Z",
   "baseCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081",
   "queue": [
     {
@@ -2385,8 +2385,8 @@
     "queue": 475,
     "brandsChecked": 62,
     "brandsFullyCovered": 0,
-    "newCandidates": 33,
-    "pendingPublication": 33
+    "newCandidates": 35,
+    "pendingPublication": 35
   },
   "brands": {
     "비오투름": {
@@ -12513,7 +12513,7 @@
       ],
       "categories": {
         "cleanser": "공식 클렌징 2개. 기존 오일투폼 ID 유지, 보태니컬 pH 밸런싱 200ml 단품 확인.",
-        "toner": "공식 토너 1개. 연꽃발효 토너 200ml 확인.",
+        "toner": "공식 토너 1개. 연꽃발효 토너 200ml 확인. 공식 미스트 2개와 신세계몰 브랜드관을 추가 대조해 연꽃잎 레몬·동백 미스트 80ml 단품도 확인.",
         "serum": "공식 에센스·세럼 3개. 연꽃발효 컨센트레이트 80ml 확인, 기존 에센스와 알로에 세럼 ID 유지.",
         "moisturizer": "공식 로션·크림 목록. 제주 연꽃잎 리바이탈라이징 크림 50ml 확인. 에센스 로션 및 연꽃발효 크림 기존 ID 유지."
       },
@@ -12557,12 +12557,34 @@
           "url": "https://www.thepurelotus.com/sitemap.xml",
           "status": "unavailable",
           "lastPage": null
+        },
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_list.php?cateCd=002002",
+          "status": "category_list_count_confirmed",
+          "lastPage": 1
+        },
+        {
+          "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=3000036907",
+          "status": "retailer_brand_listing_checked",
+          "lastPage": 1
         }
       ],
       "unconfirmed": [
-        "공개 사이트맵 응답 오류. 공식 전체·분류 목록 스냅샷 사이 상품 수 차이와 국내 판매처 브랜드관 범위 미확인."
+        "공식 공개 사이트맵 응답 오류. 공식 전체·분류 목록 스냅샷 사이 상품 수 차이와 국내 판매처 브랜드관의 마지막 범위 미확인. 신세계몰 본문 상품 목록을 대조함."
       ],
-      "comparisonPending": [],
+      "comparisonPending": [
+        {
+          "brand": "더퓨어로터스",
+          "name": "비체스킨 시카 셀 크림",
+          "sourceProductId": "1000000108",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000108",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 표시가 VICHESKIN이고 판매처 브랜드는 더퓨어로터스. 별도 브랜드 여부 및 동일 품목 검색 대조 대기."
+        }
+      ],
       "checkedAt": "2026-12-03",
       "status": "partial",
       "candidates": [
@@ -12580,7 +12602,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12599,7 +12621,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12618,7 +12640,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12637,7 +12659,45 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:c0da9d167df102041b61d2cb",
+          "name": "더퓨어로터스 제주 연꽃잎 & 레몬 미스트",
+          "brand": "더퓨어로터스",
+          "brandAlias": "THE PURE LOTUS",
+          "category": "toner",
+          "volume": "80ml",
+          "listingUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000018",
+          "sourceProductId": "1000000018",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:e13393c497454d05507af7be",
+          "name": "더퓨어로터스 제주 연꽃잎 & 동백 미스트",
+          "brand": "더퓨어로터스",
+          "brandAlias": "THE PURE LOTUS",
+          "category": "toner",
+          "volume": "80ml",
+          "listingUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000019",
+          "sourceProductId": "1000000019",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12706,7 +12766,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12821,7 +12881,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12840,7 +12900,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12859,7 +12919,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12878,7 +12938,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12897,7 +12957,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12916,7 +12976,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12935,7 +12995,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12954,7 +13014,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12973,7 +13033,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -12992,7 +13052,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13011,7 +13071,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13030,7 +13090,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13049,7 +13109,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13068,7 +13128,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13087,7 +13147,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13106,7 +13166,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13125,7 +13185,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13144,7 +13204,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13163,7 +13223,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13182,7 +13242,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13201,7 +13261,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13220,7 +13280,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13239,7 +13299,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13258,7 +13318,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13277,7 +13337,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13296,7 +13356,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13315,7 +13375,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13334,7 +13394,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 443,
-          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "prHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
           "production": {
             "status": "awaiting_merge"
           }
@@ -13351,9 +13411,9 @@
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
     "newPr": 443,
-    "newPrHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+    "newPrHead": "96e3df57ebcf9c359336115ff09cd2eaef8de800",
     "newPrStatus": "open_ci_pending",
-    "newlySubmitted": 33,
+    "newlySubmitted": 35,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": null,
@@ -13398,8 +13458,8 @@
       "더하르나이",
       "더후"
     ],
-    "eligibleCandidates": 33,
-    "identityPending": 3,
+    "eligibleCandidates": 35,
+    "identityPending": 4,
     "pr": 443,
     "nextBrandKey": "데저트에센스",
     "merged": 0,
