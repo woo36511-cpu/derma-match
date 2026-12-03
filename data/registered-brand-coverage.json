@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T03:55:44.072Z",
-  "baseCommit": "c3288aa5d0c52a891b75396b873ba42b781afdb9",
+  "updatedAt": "2026-12-03T03:59:12.468Z",
+  "baseCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 32,
     "brandsFullyCovered": 0,
     "newCandidates": 6,
-    "pendingPublication": 6
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -7207,9 +7207,13 @@
           "stockStatus": "retail_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-03",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 423,
-          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994"
+          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
+          "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:3f1c60a75a8977294f58b8d9",
@@ -7223,9 +7227,13 @@
           "stockStatus": "retail_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-03",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 423,
-          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994"
+          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
+          "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:a907a797f6eea019e8a89d23",
@@ -7239,9 +7247,13 @@
           "stockStatus": "retail_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-03",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 423,
-          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994"
+          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
+          "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:93476d0c2cd29b3e98d65b85",
@@ -7255,9 +7267,13 @@
           "stockStatus": "retail_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-03",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 423,
-          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994"
+          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
+          "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:b18ee38570d6296a2358663d",
@@ -7271,9 +7287,13 @@
           "stockStatus": "retail_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-03",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 423,
-          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994"
+          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
+          "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ]
     },
@@ -7354,9 +7374,13 @@
           "stockStatus": "retail_listing_confirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-03",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 423,
-          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994"
+          "prHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
+          "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ]
     },
@@ -7404,6 +7428,11 @@
           "url": "https://melaxin.com/sitemap.xml",
           "status": "public_sitemap_checked",
           "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A008711",
+          "lastPage": null,
+          "status": "brand_categories_checked_full_listing_unconfirmed"
         }
       ],
       "unconfirmed": [
@@ -7413,20 +7442,20 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T03:55:44.072Z",
+    "checkedAt": "2026-12-03T03:59:12.468Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "c3288aa5d0c52a891b75396b873ba42b781afdb9",
-    "newlyMerged": 0,
+    "mainCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
+    "newlyMerged": 6,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
     "newPr": 423,
     "newPrHead": "16b7d73004bc752d08eb6afce861f0008ebd6994",
-    "newPrStatus": "open",
+    "newPrStatus": "merged_after_production",
     "newlySubmitted": 6,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
-    "mergeCommit": "6d66cfdf6473ac717a2718b8f39764b97ae685e7",
+    "mergeCommit": "f8fcf63c425a91be8c8f556039843088af65f381",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -7452,7 +7481,7 @@
       "구달 청귤 비타C 토닝 세럼클렌저",
       "그레이멜린 아르간 폼클렌징"
     ],
-    "nextProductionPending": 69,
+    "nextProductionPending": 75,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -7472,7 +7501,7 @@
     "identityPending": 0,
     "pr": 423,
     "nextBrandKey": "닥터벨머",
-    "merged": 0,
+    "merged": 6,
     "production": 0
   }
 }
