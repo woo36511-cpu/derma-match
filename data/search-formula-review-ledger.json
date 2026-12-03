@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T02:43:01.087Z",
-  "catalogCommit": "e29099d73ce0495aeb3d147af9908ff14ef8da11",
+  "updatedAt": "2026-12-03T02:46:28.731Z",
+  "catalogCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:anua:359",
   "nextLookupIds": [
@@ -2486,7 +2486,14 @@
       "status": "unverified_evidence_pending",
       "publication": "ledger_only",
       "disclosureText": "정제수, 스쿠알란, 글리세린, 나이아신아마이드, 펜틸렌글라이콜, 1,2-산다이올, 소듐디엔에이,하이드롤라이즈드콜라겐, 소듐하이알루로네이트, 인도멀구슬나무잎추출물, 하이드롤라이즈드하이알루로닉애씨드, 인도멀구슬나무꽃추출물, 아이비고드열매추출물, 하이알루로닉애씨드, 알로에베라꽃추출물, 가지열매추출물, 홀리바질잎추출물, 참산호말추출물, 울금뿌리추출물, 병풀잎추출물, 다이페닐실록시페닐트라이메티콘, 피씨에이다이메티콘, 부틸렌글라이콜, 프로판다이올, 암모늄아크릴로일다이메틸타우레이트/브이피코폴리머, 다이글리세린, 하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머, 아크릴레이트/C10-30알킬아크릴레이트크로스폴리머, C12-20알킬글루코사이드, 메틸프로판다이올, 에틸헥실글리세린, 아데노신, 소듐파이테이트, 아미노메틸프로판다이올, 피브이엠/엠에이코폴리머, 마데카소사이드, C12-13알케스-9, 다이메틸실란올하이알루로네이트, 하이드롤라이즈드소듐하이알루로네이트, 아시아티코사이드, 포타슘하이알루로네이트, 하이드록시프로필트라이모늄하이알루로네이트, 소듐하이알루로네이트크로스폴리머, 소듐하이알루로네이트다이메틸실란올, 소듐아세틸레이티드하이알루로네이트, 베헤닐알코올, C14-22알코올, 카보머",
-      "nextAction": "현재 공식 60ml 고시에 ‘1,2-산다이올’로 표시된다. 국내 동일 제품 후면 라벨 또는 책임판매업자의 정정 고시로 해당 성분명을 대조."
+      "nextAction": "현재 공식 60ml 고시에 ‘1,2-산다이올’로 표시된다. 국내 동일 제품 후면 라벨 또는 책임판매업자의 정정 고시로 해당 성분명을 대조.",
+      "retailCrossCheck": {
+        "urls": [
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000222703",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231892"
+        ],
+        "result": "공개 텍스트에서 국내 60ml 본품의 해당 성분 표기를 확인하지 못함."
+      }
     },
     {
       "id": "lookup:anua:497",
@@ -2546,9 +2553,10 @@
         "카보머"
       ],
       "hydrationSignal": true,
-      "publication": "pr_open",
+      "publication": "merged",
       "prHead": "2864288afa8fda84d6e13c48861ea24779d96394",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/420"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/420",
+      "mergeCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f"
     },
     {
       "id": "lookup:anua:325",
@@ -2618,9 +2626,10 @@
         "잔탄검"
       ],
       "hydrationSignal": true,
-      "publication": "pr_open",
+      "publication": "merged",
       "prHead": "2864288afa8fda84d6e13c48861ea24779d96394",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/420"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/420",
+      "mergeCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f"
     },
     {
       "id": "lookup:anua:359",
@@ -2679,17 +2688,19 @@
   ],
   "counts": {
     "searchEligible": 7551,
-    "verifiedInMain": 248,
-    "pendingInMain": 7303,
+    "verifiedInMain": 250,
+    "pendingInMain": 7301,
     "verifiedLedgerOnly": 1
   },
-  "catalogCountCommit": "e29099d73ce0495aeb3d147af9908ff14ef8da11",
+  "catalogCountCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f",
   "lastBatch": {
     "newVerified": 2,
     "reused": 1,
     "unverified": 1,
-    "publication": "pr_open",
+    "publication": "merged",
     "prHead": "2864288afa8fda84d6e13c48861ea24779d96394",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/420"
-  }
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/420",
+    "mergeCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f"
+  },
+  "mergeCommit": "b9c471f75ee139d2da0a25c5536d470e90a1f50f"
 }
