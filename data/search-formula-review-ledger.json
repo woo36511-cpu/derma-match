@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:55:22.683Z",
-  "catalogCommit": "ffd6d4f865181d2f6d58a5cb808cc1f3efd39618",
+  "updatedAt": "2026-12-03T01:16:58.227Z",
+  "catalogCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:anua:330",
   "nextLookupIds": [
+    "lookup:beplain:43",
     "lookup:anua:348",
     "lookup:anua:463",
     "lookup:anua:363",
@@ -15,6 +16,11 @@
       "id": "lookup:zeroid:325",
       "reason": "기존 PR #378이 동일 국내 SKU와 전성분을 다루고 있어 중복 게시 보류.",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/378"
+    },
+    {
+      "id": "lookup:beplain:43",
+      "reason": "자동 카탈로그 갱신 ffd6d4f에서 공식 처방 항목이 빠졌으므로 국내 동일 160ml 단품 고시를 재검수 대기.",
+      "sourceUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=43"
     }
   ],
   "records": [
@@ -2108,9 +2114,10 @@
       ],
       "hydrationSignal": false,
       "status": "verified_official_disclosure",
-      "publication": "pr_open",
-      "prHead": "dearsince/search-formula-anua-cleansers-20261203",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/415"
+      "publication": "merged",
+      "prHead": "e39af1bbdfd0590b8b1e717ed0accf915ef19d38",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/415",
+      "mergeCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d"
     },
     {
       "id": "lookup:anua:252",
@@ -2206,24 +2213,27 @@
         "note": "국내 단품의 전체 고시를 기준으로 삼고, 같은 위치와 성분 순서를 가진 브랜드 영문 자료 및 국내 성분정보에서 '1,2-산다이올'을 '1,2-헥산다이올'로 대조했다.",
         "additionalUrl": "https://sungyesa.com/beauty/64861"
       },
-      "publication": "pr_open",
-      "prHead": "dearsince/search-formula-anua-cleansers-20261203",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/415"
+      "publication": "merged",
+      "prHead": "e39af1bbdfd0590b8b1e717ed0accf915ef19d38",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/415",
+      "mergeCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d"
     }
   ],
   "counts": {
-    "searchEligible": 7522,
-    "verifiedInMain": 244,
-    "pendingInMain": 7278,
+    "searchEligible": 7542,
+    "verifiedInMain": 245,
+    "pendingInMain": 7297,
     "verifiedLedgerOnly": 1
   },
-  "catalogCountCommit": "78cf691115e7afce846ff705b880dfcdf8ed989b",
+  "catalogCountCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d",
   "lastBatch": {
     "newVerified": 2,
     "reused": 0,
     "unverified": 2,
-    "publication": "pr_open",
-    "prHead": "dearsince/search-formula-anua-cleansers-20261203",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/415"
-  }
+    "publication": "merged",
+    "prHead": "e39af1bbdfd0590b8b1e717ed0accf915ef19d38",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/415",
+    "mergeCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d"
+  },
+  "mergeCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d"
 }
