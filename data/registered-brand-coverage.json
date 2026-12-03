@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T10:52:58.306Z",
-  "baseCommit": "0ca671f80e656beb09c62f16e8248b78e0d83665",
+  "updatedAt": "2026-12-03T11:56:43.625Z",
+  "baseCommit": "dc9f4451044876b0838a7cc8b250d6a95fc2372c",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "더모라",
+  "nextBrandKey": "더스킨하우스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 53,
+    "brandsChecked": 56,
     "brandsFullyCovered": 0,
-    "newCandidates": 34,
-    "pendingPublication": 0
+    "newCandidates": 17,
+    "pendingPublication": 17
   },
   "brands": {
     "비오투름": {
@@ -11500,23 +11500,570 @@
           "mergeCommit": "0ca671f80e656beb09c62f16e8248b78e0d83665"
         }
       ]
+    },
+    "더모라": {
+      "brand": "더모라",
+      "aliases": [
+        "DERMORA"
+      ],
+      "categories": {
+        "cleanser": "엔자임 파우더 클렌저 50g SKU 30 기존 검색과 동일.",
+        "toner": "하이드라 릴리프 토너 150ml SKU 27 기존 검색과 동일.",
+        "serum": "더마 리페어 세럼 50ml SKU 26과 비타 씨 글로우 앰플 50ml SKU 28 기존 검색과 동일.",
+        "moisturizer": "더마 코어 크림 50ml SKU 29 기존 검색과 동일."
+      },
+      "sources": [
+        {
+          "url": "https://www.dermora.co.kr/",
+          "status": "official_lineup_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermora.co.kr/product/list.html?cate_no=24",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermora.co.kr/product/list.html?cate_no=29",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermora.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 직접 응답과 국내 판매처 브랜드 전용 전체상품 목록은 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "comparisonPending": [],
+      "candidates": []
+    },
+    "더바디샵": {
+      "brand": "더바디샵",
+      "aliases": [
+        "The Body Shop",
+        "더 바디 샵"
+      ],
+      "categories": {
+        "cleanser": "공식 FACE 클렌저 첫 목록과 국내 신세계몰 브랜드관 표본 확인. 티트리 훼이셜 워시 기존 ID 유지.",
+        "toner": "공식몰 개별 판매 페이지에서 비타민E 토너 SKU 26962 확인. 국내 신세계몰 상품 코드와 일치. 공식 FACE 토너 목록 페이지 범위 미확인.",
+        "serum": "공식몰 비타민E 바이 페이즈 세럼 SKU 27033 확인. 에델바이스 50ml는 공식 SKU 두 개의 상품 동일성 대기.",
+        "moisturizer": "공식몰 비타민E 데이크림 100ml SKU 26967 확인. FACE 크림·남자 스킨로션 목록 전체 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://api.thebodyshop.co.kr/basic/site/map",
+          "status": "public_sitemap_navigation_indexed_full_page_unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://api.thebodyshop.co.kr/display/category/20",
+          "status": "first_listing_snapshot_pagination_unverified",
+          "lastPage": 1
+        },
+        {
+          "url": "https://api.thebodyshop.co.kr/display/category/24",
+          "status": "indexed_navigation_listing_unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.ssg.com/disp/brandShop.ssg?brandId=2000010927&ctgId=6000193713",
+          "status": "retailer_snapshot_pagination_unverified",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "더바디샵 공식 사이트맵 및 FACE 세럼 목록 직접 열기 오류. 토너·크림·남성 스킨로션의 마지막 페이지 미확인.",
+        "신세계몰 브랜드관의 얼굴 기초 필터와 전체 페이지 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "comparisonPending": [
+        {
+          "brand": "더바디샵",
+          "name": "더바디샵 에델바이스 데일리 세럼 컨센트레이트",
+          "sourceProductId": "17958",
+          "alternateSourceProductId": "17961",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://api.thebodyshop.co.kr/item/17958",
+          "alternateListingUrl": "https://api.thebodyshop.co.kr/item/17961?acode=MAIN00807",
+          "reason": "공식몰에 같은 제품명·용량으로 SKU 두 개가 노출. 판매 버전과 중복 확인 필요.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "sourceProductId": "26962",
+          "id": "listed:5c9c3963fdf65ff96bafe083",
+          "name": "더바디샵 비타민E 모이스춰라이징토너",
+          "brand": "더바디샵",
+          "brandAlias": "The Body Shop",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://api.thebodyshop.co.kr/item/26962?acode=MAIN01104",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "27033",
+          "id": "listed:6eacc9660ee1b2e344c77a77",
+          "name": "더바디샵 비타민E 바이 페이즈 모이스춰 세럼",
+          "brand": "더바디샵",
+          "brandAlias": "The Body Shop",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://api.thebodyshop.co.kr/item/27033?acode=MAIN01104",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "26967",
+          "id": "listed:d615624b12cbc0a9ccc25740",
+          "name": "더바디샵 비타민E 모이스춰라이징 데이크림",
+          "brand": "더바디샵",
+          "brandAlias": "The Body Shop",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://api.thebodyshop.co.kr/item/26967?acode=MAIN01102",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더샘": {
+      "brand": "더샘",
+      "aliases": [
+        "the SAEM",
+        "THE SAEM",
+        "더샘인터내셔날"
+      ],
+      "categories": {
+        "cleanser": "공식몰 클렌징 1쪽 마지막 확인. 피디알엔 폼, 씨앤소 딥 폼, 내추럴 컨디션 딥클린 오일 확인. 힐링 티 가든 500ml 버전 대기.",
+        "toner": "토너/패드 1쪽 마지막 확인. 피디알엔, 트루 머쉬룸, 스킨 베리어 토너의 단품 확인. 하라케케·더마 플랜·클리어링 토너는 기존 검색 버전과 비교 대기.",
+        "serum": "에센스/세럼/앰플 1쪽 및 스킨케어 1~4쪽 확인. 피디알엔 너리싱 앰플·플렉스 젤 세럼 출처 확인.",
+        "moisturizer": "에멀젼·크림/오일/아이크림 각 1쪽 및 스킨케어 1~4쪽 확인. 피디알엔 크림 3종과 에멀젼, 하라케케 크림, 스킨 프렙 밀크 로션 확인."
+      },
+      "sources": [
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=29",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 4
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=31",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=97",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=116",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=117",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=118",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=119",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=54",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem01.cafe24.com/product/list.html?cate_no=166",
+          "status": "first_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thesaemcosmetic.com/product/",
+          "status": "corporate_catalog_first_indexed_page_direct_unavailable",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thesaem.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 스킨케어 목록의 하라케케 외 구형 라인·남성·클렌징 나머지 상품 상세 및 기존 ID·버전 대조 대기.",
+        "공식 기업 제품목록 직접 열기 및 사이트맵 응답 오류. 기업 제품목록의 다음 페이지와 국내 판매처 전체 브랜드관 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "comparisonPending": [
+        {
+          "sourceProductId": "479",
+          "brand": "더샘",
+          "name": "더샘 힐링 티 가든 클렌징 워터",
+          "category": "cleanser",
+          "volume": "500ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%9E%90%EB%A7%81-%ED%8B%B0-%EA%B0%80%EB%93%A0-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0/479/category/31/display/1/",
+          "reason": "검색에 이미 있는 같은 이름의 300ml 버전과 처방·국내 용량 변형 대조 필요.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "sourceProductId": "205",
+          "brand": "더샘",
+          "name": "더샘 하라케케 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%86%A0%EB%84%88/205/category/29/display/1/",
+          "reason": "검색의 어반 에코 하라케케 토너 150ml와 동일 상품인지 확인 필요.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "sourceProductId": "94",
+          "brand": "더샘",
+          "name": "더샘 더마 플랜 수딩 토너",
+          "category": "toner",
+          "volume": "155ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%EB%8D%94%EB%A7%88-%ED%94%8C%EB%9E%9C-%EC%88%98%EB%94%A9-%ED%86%A0%EB%84%88/94/category/29/display/1/",
+          "reason": "기존 검색 ID의 2개 묶음 본품 및 리뉴얼 여부 대조.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "sourceProductId": "361",
+          "brand": "더샘",
+          "name": "더샘 내추럴 데일리 스킨 클리어링 토너",
+          "category": "toner",
+          "volume": "500ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8-%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81-%ED%86%A0%EB%84%88/361/category/29/display/1/",
+          "reason": "기존 검색 ID의 2개 묶음 본품과 비교. 같은 본품이면 기존 ID 유지.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "sourceProductId": "563",
+          "id": "listed:da7189650b8c81654d6a764b",
+          "name": "더샘 하라케케 피디알엔 너리싱 앰플",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%84%88%EB%A6%AC%EC%8B%B1-%EC%95%B0%ED%94%8C/563/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "562",
+          "id": "listed:0fbbbd25388d23d28eacb3d9",
+          "name": "더샘 하라케케 피디알엔 모이스처 크림",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%81%AC%EB%A6%BC/562/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "561",
+          "id": "listed:69ec970360fc8d2585bf14cf",
+          "name": "더샘 하라케케 피디알엔 밸런싱 에멀젼",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EB%A9%80%EC%A0%BC/561/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "560",
+          "id": "listed:198c0cada0e02b6fcc267144",
+          "name": "더샘 하라케케 피디알엔 폼 클렌저",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "cleanser",
+          "volume": "150g",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/560/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "559",
+          "id": "listed:7a30131d8d7518b52ab3014b",
+          "name": "더샘 하라케케 피디알엔 부스팅 토너",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88/559/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "544",
+          "id": "listed:73689e3ad05f5e1bcf036942",
+          "name": "더샘 하라케케 피디알엔 프레쉬 크림",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%94%84%EB%A0%88%EC%89%AC-%ED%81%AC%EB%A6%BC/544/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "543",
+          "id": "listed:16b9926665e087527b174ac7",
+          "name": "더샘 하라케케 피디알엔 딥 모이스처 크림",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%81%AC%EB%A6%BC/543/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "538",
+          "id": "listed:ebf09805d8ba72b4cb270e4f",
+          "name": "더샘 하라케케 피디알엔 플렉스 젤 세럼",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "serum",
+          "volume": "50g",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%A0%A4-%EC%84%B8%EB%9F%BC/538/category/54/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "549",
+          "id": "listed:25128a1a61e7212375409bd3",
+          "name": "더샘 스킨 프렙 밸런싱 밀크 로션",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "moisturizer",
+          "volume": "155ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%EC%8A%A4%ED%82%A8-%ED%94%84%EB%A0%99-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%B0%80%ED%81%AC-%EB%A1%9C%EC%85%98/549/category/166/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "483",
+          "id": "listed:1baddcf14f3cd754d0a70f64",
+          "name": "더샘 씨앤소 에이씨 컨트롤 딥 클렌징 폼",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%EC%94%A8%EC%95%A4%EC%86%8C-%EC%97%90%EC%9D%B4%EC%94%A8-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC/483/category/31/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "447",
+          "id": "listed:482334c064e5508fa642e918",
+          "name": "더샘 내추럴 컨디션 클렌징 오일 [딥클린]",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EC%BB%A8%EB%94%94%EC%85%98-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%EB%94%A5%ED%81%B4%EB%A6%B0/447/category/31/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "207",
+          "id": "listed:66b4f493b192beb1d3fca56b",
+          "name": "더샘 하라케케 크림",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%95%98%EB%9D%BC%EC%BC%80%EC%BC%80-%ED%81%AC%EB%A6%BC/207/category/29/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "199",
+          "id": "listed:c206b3fa9f31d14243ac47bd",
+          "name": "더샘 트루 머쉬룸 엘엑스 트리트먼트 토너",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%ED%8A%B8%EB%A3%A8-%EB%A8%B8%EC%89%AC%EB%A3%B8-%EC%97%98%EC%97%91%EC%8A%A4-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88/199/category/29/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "362",
+          "id": "listed:a5fcbc2a7dfb3682ed8ad3d1",
+          "name": "더샘 내추럴 데일리 스킨 베리어 토너",
+          "brand": "더샘",
+          "brandAlias": "the SAEM",
+          "category": "toner",
+          "volume": "500ml",
+          "listingUrl": "https://thesaem01.cafe24.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%86%A0%EB%84%88/362/category/29/display/1/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 439,
+          "prHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T10:52:58.306Z",
+    "checkedAt": "2026-12-03T11:56:43.625Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "0ca671f80e656beb09c62f16e8248b78e0d83665",
-    "newlyMerged": 34,
+    "mainCommit": "dc9f4451044876b0838a7cc8b250d6a95fc2372c",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 437,
-    "newPrHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 34,
+    "newPr": 439,
+    "newPrHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 17,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
-    "mergeCommit": "0ca671f80e656beb09c62f16e8248b78e0d83665",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -11554,15 +12101,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "더마펌",
-      "더마픽스",
-      "더말로지카"
+      "더모라",
+      "더바디샵",
+      "더샘"
     ],
-    "eligibleCandidates": 34,
-    "identityPending": 9,
-    "pr": 437,
-    "nextBrandKey": "더모라",
-    "merged": 34,
+    "eligibleCandidates": 17,
+    "identityPending": 5,
+    "pr": 439,
+    "nextBrandKey": "더스킨하우스",
+    "merged": 0,
     "production": 0
   }
 }
