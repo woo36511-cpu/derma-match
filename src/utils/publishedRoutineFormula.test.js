@@ -1,3 +1,4 @@
+import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRoutineReview";
@@ -253,4 +254,26 @@ test.each([
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["lookup:skin1004:419", "moisturizer", "75ml", 49, "프랑스해안송껍질추출물", true],
+  ["lookup:skin1004:289", "sunscreen", "50ml", 43, "리날룰", false],
+  ["lookup:skin1004:321", "sunscreen", "50ml", 35, "아시아틱애씨드", false],
+  ["lookup:skin1004:322", "sunscreen", "50ml", 42, "하이알루로닉애씨드", false],
+])("the Korean SKIN1004 disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula).toMatchObject({ hydrationSignal });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients[count - 1]).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+});
+
+test("the water-fit sun serum reuses the previously reviewed Korean formula", () => {
+  expect(publishedFormulas[reviewedSunscreen.id].ingredients).toEqual(reviewedSunscreen.fullIngredients);
 });
