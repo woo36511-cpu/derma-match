@@ -205,3 +205,16 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "1ml" }, Date.parse(formula.checkedAt))).toBeNull();
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:anua:497","200ml","moisturizer",41],
+  ["lookup:anua:325","30ml","serum",51],
+])("the Korean disclosure for %s remains tied to its existing search entry", (id, volume, category, count) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))?.ingredients).toHaveLength(count);
+  expect(readOfficialFormula(null, { ...product, volume: "1ml" }, Date.parse(formula.checkedAt))).toBeNull();
+  expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).some(candidate => candidate.id === id)).toBe(false);
+});
