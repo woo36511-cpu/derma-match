@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:53:58.413Z",
-  "baseCommit": "22cac063658ad090617ae5366b7efea3c768a105",
+  "updatedAt": "2026-12-03T09:48:15.629Z",
+  "baseCommit": "e063e0b20c6b0d38e52a13fea1ae8a6c15736d0c",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "더마젼시",
+  "nextBrandKey": "더마펌",
   "counts": {
     "queue": 475,
-    "brandsChecked": 47,
+    "brandsChecked": 50,
     "brandsFullyCovered": 0,
-    "newCandidates": 21,
-    "pendingPublication": 0
+    "newCandidates": 12,
+    "pendingPublication": 12
   },
   "brands": {
     "비오투름": {
@@ -9783,24 +9783,680 @@
           "reason": "미국 코스트코 입점 표기. 공식몰 국내 판매 처방과 수출 사양 동일성 대기."
         }
       ]
+    },
+    "더마젼시": {
+      "brand": "더마젼시",
+      "aliases": [
+        "DERMAGENCY"
+      ],
+      "categories": {
+        "cleanser": "공식 전체 2쪽 및 클렌저 1쪽에서 제로카 13 폼 120ml와 68 밀크 200ml 확인.",
+        "toner": "공식 제로카 86과 비타민씨 콜라겐 글로우 토너는 기존 검색으로 확인.",
+        "serum": "제로카 81 세럼 기존 ID 유지. 공식 비타민씨 트리플 캡슐 앰플 40ml 신규.",
+        "moisturizer": "제로카 81 크림 기존 ID 유지. 부스터 크림은 15ml×2만 확인."
+      },
+      "unconfirmed": [
+        "올리브영 브랜드관 추천·인기 상품은 확인. 동적 전체상품과 마지막 페이지 미확인."
+      ],
+      "sources": [
+        {
+          "url": "https://www.dermagency.co.kr/product/list.html?cate_no=63&page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dermagency.co.kr/product/list.html?cate_no=76",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dermagency.co.kr/product/list.html?cate_no=44",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dermagency.co.kr/product/list.html?cate_no=85",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dermagency.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A020731",
+          "lastPage": null,
+          "status": "featured_retail_products_only"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "sourceProductId": "14",
+          "id": "listed:2a0d239e4f2a55c98bd177ca",
+          "name": "더마젼시 제로카 13 클렌징폼",
+          "brand": "더마젼시",
+          "brandAlias": "DERMAGENCY",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://www.dermagency.co.kr/product/detail.html?product_no=14",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "15",
+          "id": "listed:ae3cb2f25799d9f3f5cd5402",
+          "name": "더마젼시 제로카 68 클렌징밀크",
+          "brand": "더마젼시",
+          "brandAlias": "DERMAGENCY",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://www.dermagency.co.kr/product/detail.html?product_no=15",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "60",
+          "id": "listed:401296a7aa6e1727d4cf34f1",
+          "name": "더마젼시 비타민씨 콜라겐 글로우 트리플 캡슐 앰플",
+          "brand": "더마젼시",
+          "brandAlias": "DERMAGENCY",
+          "category": "serum",
+          "volume": "40ml",
+          "listingUrl": "https://www.dermagency.co.kr/product/detail.html?product_no=60",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더마젼시",
+          "name": "더마젼시 비타민씨 콜라겐 글로우 부스터 크림",
+          "category": "moisturizer",
+          "volume": "15ml×2",
+          "sourceProductId": "61",
+          "listingUrl": "https://www.dermagency.co.kr/product/detail.html?product_no=61",
+          "reason": "국내 공식몰 15ml×2 구성 확인. 단품 용량·판매를 별도 대조.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ]
+    },
+    "더마토리": {
+      "brand": "더마토리",
+      "aliases": [
+        "Dermatory",
+        "DERMATORY"
+      ],
+      "categories": {
+        "cleanser": "클럽클리오 클렌징·행사 공개 목록에서 살리시닉 포어 클렌징 클레이 폼 150ml 확인.",
+        "toner": "클럽클리오 토너 카테고리 공개 목록과 기존 보습패드 비교. 패드·리필은 미등록.",
+        "serum": "클럽클리오 공식 30ml 단품 선택형 나이아샷 블랙 세럼 확인. 히알샷 앰플 기존 ID 유지.",
+        "moisturizer": "클럽클리오 70ml 세라 NMN 크림 본품 신규. 10ml 증정 제외. 히알샷 크림과 속광로션 기존 ID 유지."
+      },
+      "unconfirmed": [
+        "클럽클리오 브랜드관 분류별 공개 화면에서 신상품·베스트와 상품 상세를 대조. 동적 전체 목록과 페이지 제어 스크립트 응답 시간 초과로 최종 페이지 미확인.",
+        "올리브영 브랜드관 대표 상품만 확인."
+      ],
+      "sources": [
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/all/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121000000000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121072000000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121072001000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121731000000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121731001000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121732000000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121732001000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121732003000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121733000000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/shop/brandsList/121733002000000/brand/5",
+          "lastPage": null,
+          "status": "public_features_checked_pagination_unconfirmed"
+        },
+        {
+          "url": "https://clubclio.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002986",
+          "lastPage": null,
+          "status": "featured_retail_products_only"
+        },
+        {
+          "url": "https://clubclio.co.kr/event/eventDetail/658",
+          "lastPage": null,
+          "status": "featured_official_products_only"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "sourceProductId": "0000006464",
+          "id": "listed:32710f0940ec7b0ddde9de62",
+          "name": "더마토리 살리시닉 포어 클렌징 클레이 폼",
+          "brand": "더마토리",
+          "brandAlias": "Dermatory",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000006464",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "0000006918",
+          "id": "listed:fe5d226a4b054320f574c588",
+          "name": "더마토리 세라 NMN 리페어 크림",
+          "brand": "더마토리",
+          "brandAlias": "Dermatory",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000006918",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "0000007459",
+          "id": "listed:b89f76ef5547d970c2c57e20",
+          "name": "더마토리 나이아샷 아이피엠피 트러블 블랙 세럼",
+          "brand": "더마토리",
+          "brandAlias": "Dermatory",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://clubclio.co.kr/shop/goodsView/0000007459",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더마토리",
+          "name": "더마토리 나이아샷 플러스 아이피엠피 트러블 블랙 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": null,
+          "listingUrl": "https://m-shinsegaemall.ssg.com/mall/disp/brandMain?brandId=3000020037",
+          "reason": "플러스 표시 상품과 클럽클리오 SKU 0000007459의 국내 처방·포장 동일성 대기. 개별 SKU 미확인.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ]
+    },
+    "더마팩토리": {
+      "brand": "더마팩토리",
+      "aliases": [
+        "DERMA FACTORY",
+        "Derma Factory"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 목록 1쪽 및 국내 단품 판매에서 세안제 4개 확인. 기존 퍼펙트 모공 폼과 pH 밀크 대조.",
+        "toner": "공식 토너 목록 1쪽에서 워터에센스 1개 신규. 데일리 모공 토너·비제로 토너 기존.",
+        "serum": "공식 세럼·앰플 2쪽과 국내 판매를 대조해 글루타치온 6% 신규. EGF 30ml·PDRN 4% 기존.",
+        "moisturizer": "공식 크림 2쪽 대조. 레티날 300ppm·트라넥삼산 6%·아쿠아포린 등 기존. 추가 단품의 국내 판매 확인 대기."
+      },
+      "unconfirmed": [
+        "공식 전체상품 1~6쪽·네 카테고리 및 한국어 하위 사이트맵 확인. 공식 카탈로그 일부 상품의 국내 단품 판매 지속·버전은 미확인.",
+        "쿠팡 일부 상품 상세 접근 불가. 올리브영·쿠팡 브랜드 전체 목록과 마지막 페이지 미확인."
+      ],
+      "sources": [
+        {
+          "url": "https://dermafactory.net/ko/collections/all?page=6",
+          "lastPage": 6,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/collections/cleanser",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/collections/toner",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/collections/serum?page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/collections/moisturizer?page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://dermafactory.net/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/sitemap_products_1.xml?from=9636892016805&to=9931158782117",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/sitemap_collections_1.xml?from=329722069157&to=330141958309",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://dermafactory.net/ko/pages/shop",
+          "lastPage": null,
+          "status": "official_domestic_channel_page"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A017140",
+          "lastPage": null,
+          "status": "featured_retail_products_only"
+        },
+        {
+          "url": "https://www.coupang.com/np/products/brand-shop?brandName=%EB%8D%94%EB%A7%88%ED%8C%A9%ED%86%A0%EB%A6%AC",
+          "lastPage": null,
+          "status": "indexed_retail_brand_snapshot"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "sourceProductId": "1000578445836",
+          "id": "listed:6424eeaba64adb5a2e5f876e",
+          "name": "더마팩토리 티트리 59% 젤 클렌저",
+          "brand": "더마팩토리",
+          "brandAlias": "DERMA FACTORY",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578445836",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000676271247",
+          "id": "listed:2b5c3c5db7bc517a12887545",
+          "name": "더마팩토리 호호바 5% 클렌징 오일",
+          "brand": "더마팩토리",
+          "brandAlias": "DERMA FACTORY",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000676271247",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "8622338917",
+          "id": "listed:4388ce68ef9ece49240a6041",
+          "name": "더마팩토리 나이아신아마이드 10% 클렌징 폼",
+          "brand": "더마팩토리",
+          "brandAlias": "DERMA FACTORY",
+          "category": "cleanser",
+          "volume": "100g",
+          "listingUrl": "https://www.coupang.com/vp/products/8622338917?itemId=25382231092&vendorItemId=92376221163",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000578445823",
+          "id": "listed:23dc4a088eb43ed9061a7382",
+          "name": "더마팩토리 판테놀 2% pH 밸런싱 클렌징 폼",
+          "brand": "더마팩토리",
+          "brandAlias": "DERMA FACTORY",
+          "category": "cleanser",
+          "volume": "120g",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578445823",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000578440703",
+          "id": "listed:2d76dde06d20f3933b3db805",
+          "name": "더마팩토리 나이아신아마이드 11% 워터에센스",
+          "brand": "더마팩토리",
+          "brandAlias": "DERMA FACTORY",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578440703",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1115748754",
+          "id": "listed:659c17cbcf4eabfdb34a5283",
+          "name": "더마팩토리 글루타치온 6% 앰플",
+          "brand": "더마팩토리",
+          "brandAlias": "DERMA FACTORY",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1115748754",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 435,
+          "prHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 EDLP 어성초 24% 클렌징폼 120g",
+          "category": "cleanser",
+          "volume": "120g",
+          "sourceProductId": "heartleaf-24-cleansing-foam-120g",
+          "listingUrl": "https://dermafactory.net/ko/products/heartleaf-24-cleansing-foam-120g",
+          "reason": "쿠팡 단품 판매 상태 및 EDLP 라벨 동일성 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 EDLP 어성초 92% 클렌징 워터 300ml",
+          "category": "cleanser",
+          "volume": "300ml",
+          "sourceProductId": "edlp-heartleaf-92-cleansing-water-300ml",
+          "listingUrl": "https://dermafactory.net/ko/products/edlp-heartleaf-92-cleansing-water-300ml",
+          "reason": "쿠팡 묶음은 확인. 국내 단품 판매 상세 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 EDLP 비타민 C 10% 파우더 워시 50g",
+          "category": "cleanser",
+          "volume": "50g",
+          "sourceProductId": "edlp-vitamin-c-10-powder-wash-50g-1",
+          "listingUrl": "https://dermafactory.net/ko/products/edlp-vitamin-c-10-powder-wash-50g-1",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 클레이 2% 아크네 클렌징바 100g",
+          "category": "cleanser",
+          "volume": "100g",
+          "sourceProductId": "clay-2-acne-cleansing-bar-soap-100g",
+          "listingUrl": "https://dermafactory.net/ko/products/clay-2-acne-cleansing-bar-soap-100g",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 시카 90% 워터 에센스 150ml",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "cica-90-water-essence",
+          "listingUrl": "https://dermafactory.net/ko/products/cica-90-water-essence",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 트라넥삼산 1% 워터 에센스 150ml",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "tranexamic-acid-1-water-essence-150ml",
+          "listingUrl": "https://dermafactory.net/ko/products/tranexamic-acid-1-water-essence-150ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 EDLP 어성초 84% 에센스 토너 300ml",
+          "category": "toner",
+          "volume": "300ml",
+          "sourceProductId": "edlp-heartleaf-84-essence-toner-300ml",
+          "listingUrl": "https://dermafactory.net/ko/products/edlp-heartleaf-84-essence-toner-300ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 아데노신 7500ppm 워터에센스 150ml",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "adenosine-7500ppm-water-essence",
+          "listingUrl": "https://dermafactory.net/ko/products/adenosine-7500ppm-water-essence",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 바쿠치올 5% 앰플 20ml",
+          "category": "serum",
+          "volume": "20ml",
+          "sourceProductId": "bakuchiol-5-ampoule-20ml",
+          "listingUrl": "https://dermafactory.net/ko/products/bakuchiol-5-ampoule-20ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 세라판테놀 11% 인텐시브 앰플 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "cerapanthenol-11-intensive-ampoule-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/cerapanthenol-11-intensive-ampoule-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 시카 60.2% 앰플 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "cica-60-2-ampoule-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/cica-60-2-ampoule-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 레티날 시카 앰플 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "retinal-cica-ampoule-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/retinal-cica-ampoule-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 레티날 1000ppm 크림 30ml",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "retinal-1000ppm-cream-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/retinal-1000ppm-cream-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 시카 53.2% 크림 30ml",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "cica-53-2-cream-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/cica-53-2-cream-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 베타시토스테롤 3% 크림 30ml",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "beta-sitosterol-3-cream-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/beta-sitosterol-3-cream-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 PDRN 1% 마이크로 에센스 크림 30ml",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "pdrn-1-micro-essence-cream-30ml",
+          "listingUrl": "https://dermafactory.net/ko/products/pdrn-1-micro-essence-cream-30ml",
+          "reason": "한국어 공식 목록 확인. 국내 단품 판매 상세와 동일 버전 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T08:53:58.413Z",
+    "checkedAt": "2026-12-03T09:48:15.629Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "22cac063658ad090617ae5366b7efea3c768a105",
-    "newlyMerged": 21,
+    "mainCommit": "e063e0b20c6b0d38e52a13fea1ae8a6c15736d0c",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 433,
-    "newPrHead": "fdf2c74480005cc00b52c59ab363e098fe1e480f",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 21,
+    "newPr": 435,
+    "newPrHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
+    "newPrStatus": "ci_pending",
+    "newlySubmitted": 12,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "22cac063658ad090617ae5366b7efea3c768a105",
-    "otherPendingPrs": [],
+    "otherPendingPrs": [
+      435
+    ],
     "otherPendingPrStatus": {
       "402": {
         "status": "merged",
@@ -9837,15 +10493,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "더라",
-      "더랩바이블랑두",
-      "더마라인"
+      "더마젼시",
+      "더마토리",
+      "더마팩토리"
     ],
-    "eligibleCandidates": 21,
-    "identityPending": 11,
-    "pr": 433,
-    "nextBrandKey": "더마젼시",
-    "merged": 21,
+    "eligibleCandidates": 12,
+    "identityPending": 18,
+    "pr": 435,
+    "nextBrandKey": "더마펌",
+    "merged": 0,
     "production": 0
   }
 }
