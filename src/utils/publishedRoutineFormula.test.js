@@ -341,6 +341,9 @@ test.each([
   ["lookup:aestura:1027","toner","120ml",16,"토코페롤",true],
   ["lookup:aestura:1004","moisturizer","100ml",57,"하이드로제네이티드팜글리세라이즈시트레이트",true],
   ["lookup:aestura:1005","moisturizer","200ml",44,"실리카",true],
+  ["lookup:aestura:1007","cleanser","400ml",18,"토코페롤",false],
+  ["lookup:aestura:1012","moisturizer","60ml",34,"토코페롤",true],
+  ["lookup:aestura:1088","moisturizer","40ml",46,"벼에스에이치-올리고펩타이드-1",true],
 ])("the Korean Torriden and Aestura disclosures resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
