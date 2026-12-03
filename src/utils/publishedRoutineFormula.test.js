@@ -351,3 +351,21 @@ test.each([
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
+
+test.each([
+  ["lookup:abib:132","cleanser","150ml",20,"에틸헥실글리세린",false],
+  ["lookup:abib:133","toner","200ml",23,"파스향나무잎추출물",true],
+  ["lookup:abib:142","moisturizer","75ml",40,"블루아가베잎추출물",true],
+  ["lookup:abib:15","moisturizer","75ml",30,"잔탄검",true],
+])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula).toMatchObject({ hydrationSignal });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients[count - 1]).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+});
