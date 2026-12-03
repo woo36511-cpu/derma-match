@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T23:49:24.916Z",
-  "baseCommit": "68c4957e73c5190b1f37fb2d637c0cb9fb17e82e",
+  "updatedAt": "2026-12-03T01:00:07.828Z",
+  "baseCommit": "ffd6d4f865181d2f6d58a5cb808cc1f3efd39618",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "네오젠",
+  "nextBrandKey": "눅스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 20,
+    "brandsChecked": 23,
     "brandsFullyCovered": 0,
-    "newCandidates": 10,
-    "pendingPublication": 0
+    "newCandidates": 17,
+    "pendingPublication": 17
   },
   "brands": {
     "비오투름": {
@@ -5746,20 +5746,654 @@
           "reason": "일반판 lookup:nacific:2227와 포장 한정판 동일 여부 및 국내 버전 대조 대기."
         }
       ]
+    },
+    "네오젠": {
+      "brand": "네오젠",
+      "aliases": [
+        "NEOGEN",
+        "네오젠 더마로지",
+        "NEOGEN DERMALOGY"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "클렌징/워시·품목·더마로지 목록 확인. 1308은 619, 1301은 1100의 동일 본품으로 유지.",
+        "toner": "전체 및 관련 품목에서 확인 가능한 토너 대조. 안 열린 페이지는 미확인.",
+        "serum": "비타C 상세 109·527의 제목과 고시 용량 불일치. 써메딕 SKU 1183은 1085와 버전 대조 대기.",
+        "moisturizer": "공식 전체·브랜드 목록에서 얼굴용 단품 3개. 스트레치 크림 1102는 공식 사용법상 가슴·배·허벅지용으로 제외."
+      },
+      "sources": [
+        {
+          "url": "https://neogenlab.co.kr/product/list.html?cate_no=29",
+          "lastPage": 3,
+          "status": "partial",
+          "checkedPages": [
+            1,
+            3
+          ],
+          "unconfirmed": [
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=1",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 209602 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=2",
+              "reason": "curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=4",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 114667 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=5",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 172500 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=10",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 16511 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=6",
+              "reason": "이전 실제 페이지가 닫히거나 시간이 초과되어 다음 링크로 도달하지 못함"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=7",
+              "reason": "이전 실제 페이지가 닫히거나 시간이 초과되어 다음 링크로 도달하지 못함"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=8",
+              "reason": "이전 실제 페이지가 닫히거나 시간이 초과되어 다음 링크로 도달하지 못함"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=29&page=9",
+              "reason": "이전 실제 페이지가 닫히거나 시간이 초과되어 다음 링크로 도달하지 못함"
+            }
+          ]
+        },
+        {
+          "url": "https://neogenlab.co.kr/product/list.html?cate_no=223",
+          "lastPage": 9,
+          "status": "partial",
+          "checkedPages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "unconfirmed": [
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=223&page=1",
+              "reason": "curl: (22) The requested URL returned error: 503"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=223&page=6",
+              "reason": "curl: (28) Operation timed out after 12001 milliseconds with 13615 bytes received"
+            }
+          ]
+        },
+        {
+          "url": "https://neogenlab.co.kr/",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://neogenlab.co.kr/product/list.html?cate_no=47",
+          "lastPage": 5,
+          "status": "partial",
+          "checkedPages": [
+            1,
+            4,
+            5
+          ],
+          "unconfirmed": [
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=47&page=1",
+              "reason": "curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=47&page=2",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 136842 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=47&page=3",
+              "reason": "curl: (28) Operation timed out after 12001 milliseconds with 6376 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=47&page=7",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 50588 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=47&page=6",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 16962 bytes received"
+            }
+          ]
+        },
+        {
+          "url": "https://neogenlab.co.kr/product/list.html?cate_no=44",
+          "lastPage": 8,
+          "status": "partial",
+          "checkedPages": [
+            1,
+            2,
+            3,
+            4,
+            8
+          ],
+          "unconfirmed": [
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=44&page=5",
+              "reason": "curl: (28) Operation timed out after 12001 milliseconds with 116108 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=44&page=7",
+              "reason": "curl: (28) Operation timed out after 12000 milliseconds with 126229 bytes received"
+            },
+            {
+              "url": "https://neogenlab.co.kr/product/list.html?cate_no=44&page=6",
+              "reason": "curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received"
+            }
+          ]
+        },
+        {
+          "url": "https://neogenlab.co.kr/product/list.html?cate_no=240",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "checkedPages": [
+            1
+          ]
+        },
+        {
+          "url": "https://neogenlab.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://neogenlab.co.kr/product/list.html?cate_no=241",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "checkedPages": [
+            1
+          ]
+        }
+      ],
+      "unconfirmed": [
+        "전체상품 cate_no=223의 페이지 6 타임아웃. 1은 기본 URL 확인, 번호 URL HTTP 503.",
+        "cate_no=29·44·47의 누락 페이지 및 국내 판매처 브랜드관 마지막 페이지 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:cd15f9a7ea84195ef948a666",
+          "name": "네오젠 리얼 하트리프 수딩 크림",
+          "brand": "네오젠",
+          "brandAlias": "NEOGEN",
+          "category": "moisturizer",
+          "volume": "80g",
+          "listingUrl": "https://neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%95%98%ED%8A%B8%EB%A6%AC%ED%94%84-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-80g/615/",
+          "sourceProductId": "615",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:5f5eaf9e231a594255543e10",
+          "name": "네오젠 아줄렌 진정 크림",
+          "brand": "네오젠",
+          "brandAlias": "NEOGEN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://neogenlab.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%A7%84%EC%A0%95-%ED%81%AC%EB%A6%BC-50ml/675/",
+          "sourceProductId": "675",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:73f866eb90d29c51e74266c5",
+          "name": "네오젠 리얼 비타C 크림",
+          "brand": "네오젠",
+          "brandAlias": "NEOGEN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%83%80c-%ED%81%AC%EB%A6%BC-50ml/503/",
+          "sourceProductId": "503",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "brand": "네오젠",
+          "sourceProductId": "109",
+          "name": "네오젠 리얼 비타C 세럼",
+          "volume": "32g(고시)",
+          "category": "serum",
+          "reason": "109와 527의 제목 30ml와 고시 32g 불일치. 기존 listed:0f1cfd6ebed9a5b4de9562a8와 동일 포장 확인.",
+          "listingUrl": "https://neogenlab.co.kr/product/detail.html?product_no=109",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "네오젠",
+          "sourceProductId": "527",
+          "name": "네오젠 리얼 비타민C 세럼",
+          "volume": "32g(고시)",
+          "category": "serum",
+          "reason": "527과 109 및 기존 32g 상품의 판매 포장·리뉴얼 연결 확인.",
+          "listingUrl": "https://neogenlab.co.kr/product/detail.html?product_no=527",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        },
+        {
+          "brand": "네오젠",
+          "sourceProductId": "1183",
+          "name": "써메딕+ 슈퍼 글루타치온 1000 브라이트 앰플",
+          "volume": "32ml",
+          "category": "serum",
+          "reason": "기존 lookup:neogen:1085의 100 브라이트 앰플 32ml와 숫자 표기가 달라 포장·리뉴얼 대조.",
+          "listingUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1183",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        }
+      ]
+    },
+    "네이처리퍼블릭": {
+      "brand": "네이처리퍼블릭",
+      "aliases": [
+        "네이쳐리퍼블릭",
+        "NATURE REPUBLIC",
+        "NATUREREPUBLIC"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "클렌징 전체·폼/크림·오일/밤·티슈/패드 메뉴와 국내 공식 단품 2개 확인.",
+        "toner": "스킨·토너 메뉴와 공식 단품 4개 확인. 콜라겐 드림 스킨 부스터는 리뉴얼 대기.",
+        "serum": "에센스/세럼 메뉴와 국내 공식 앰플 단품 2개 확인.",
+        "moisturizer": "크림 및 로션/에멀전 메뉴와 국내 공식 크림 단품 6개 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=202&sctg2=212",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=208",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=202",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=202&sctg2=217",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=202&sctg2=214",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=208&sctg2=240",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/newarrival/list",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=208&sctg2=242",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=208&sctg2=241",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://www.naturerepublic.com/sitemap.xml",
+          "lastPage": null,
+          "status": "curl: (22) The requested URL returned error: 404"
+        },
+        {
+          "url": "https://www.naturerepublic.com/goods/goods/list?sclass=all&sctg1=202&sctg2=216",
+          "lastPage": null,
+          "status": "public_category_navigation_checked"
+        },
+        {
+          "url": "https://stores.auction.co.kr/naturerepublic/List",
+          "lastPage": 1,
+          "status": "public_brand_store_first_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A012192",
+          "lastPage": null,
+          "status": "client_rendered_product_list_unconfirmed"
+        }
+      ],
+      "unconfirmed": [
+        "공식 목록 더보기에는 공개 다음 페이지 링크가 없고 목록 스크립트 요청이 시간 초과. sitemap.xml HTTP 404.",
+        "공식몰 남성 얼굴용 토너·로션·세안제 하위 메뉴와 상품 라인별 및 국내 판매처 전체 마지막 페이지 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:98d136d151cb994eede27e15",
+          "name": "네이처리퍼블릭 어린녹차 순한 토너",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "toner",
+          "volume": "155ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=12508",
+          "sourceProductId": "12508",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:5df541906c6ae692dacef37e",
+          "name": "네이처리퍼블릭 진생 로얄 실크 토너",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "toner",
+          "volume": "130ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13209",
+          "sourceProductId": "13209",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:63216ec574724ab0044289b1",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 수분 토너",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13541",
+          "sourceProductId": "13541",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:c9b944757bf14c9d2fdd8482",
+          "name": "네이처리퍼블릭 스네일 솔루션 스킨 부스터",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "toner",
+          "volume": "130ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13388",
+          "sourceProductId": "13388",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:4f51f39cd737b00a6190a7ea",
+          "name": "네이처리퍼블릭 어린녹차 순한 크림",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "moisturizer",
+          "volume": "55ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=12510",
+          "sourceProductId": "12510",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:09d5a047f9e48106554bc457",
+          "name": "네이처리퍼블릭 진생 로얄 실크 워터리 크림",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13208",
+          "sourceProductId": "13208",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:29af9d50bcd4d5945255133e",
+          "name": "네이처리퍼블릭 콜라겐 드림 크림",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13239",
+          "sourceProductId": "13239",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:d430e32b67930e86f4a4b0fa",
+          "name": "네이처리퍼블릭 스네일 솔루션 크림",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "moisturizer",
+          "volume": "52ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13450",
+          "sourceProductId": "13450",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:17ecf2f3d671688ea9ed0b8c",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 모이스처 수분크림 (건성용)",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13544",
+          "sourceProductId": "13544",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:ca0c75cc85dd58de245b0033",
+          "name": "네이처리퍼블릭 히아테놀 하이드라 크림",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=14859",
+          "sourceProductId": "14859",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:99eef9951f0c1a55d9da6775",
+          "name": "네이처리퍼블릭 진생 로얄 실크 폼 클렌저",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13244",
+          "sourceProductId": "13244",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:fa66f7ac21bfa374328665d0",
+          "name": "네이처리퍼블릭 스네일 솔루션 폼클렌징",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13518",
+          "sourceProductId": "13518",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:5f17547ed6de8ef51da0b2eb",
+          "name": "네이처리퍼블릭 스네일 솔루션 앰플",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "serum",
+          "volume": "40ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=14974",
+          "sourceProductId": "14974",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "id": "listed:28340368abe7459195d9f89d",
+          "name": "네이처리퍼블릭 진생 로얄 실크 24K 골드 앰플",
+          "brand": "네이처리퍼블릭",
+          "brandAlias": "NATURE REPUBLIC 네이쳐리퍼블릭",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=15146",
+          "sourceProductId": "15146",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_listing_visible",
+          "registration": "pr_open",
+          "pr": 416,
+          "prHead": "61752fa3d602061dcef031aa56b699cc0892a191"
+        },
+        {
+          "brand": "네이처리퍼블릭",
+          "sourceProductId": "13240",
+          "name": "네이처리퍼블릭 콜라겐 드림 스킨 부스터",
+          "volume": "150ml",
+          "category": "toner",
+          "reason": "공식 상세가 용기 디자인과 주성분 리뉴얼을 명시. 구판·새판 SKU 및 기존 유통 목록과의 동일성 대조.",
+          "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13240",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending"
+        }
+      ]
+    },
+    "노마디아": {
+      "brand": "노마디아",
+      "aliases": [
+        "NOMADIA"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌저 목록에서 블루 진정 판테놀 1% 클렌징 밀크와 골든 호호바 약산성 버블 클렌저 기존 ID 확인.",
+        "toner": "확인한 공식 전체 메뉴에서 토너 후보 없음. 외부 공식 판매관 전수 미확인.",
+        "serum": "확인한 공식 전체 메뉴에서 세럼 후보 없음. 외부 공식 판매관 전수 미확인.",
+        "moisturizer": "확인한 공식 전체 메뉴에서 크림 후보 없음. 외부 공식 판매관 전수 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://nomadiaskin.kr/category/cleansers/43/",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://nomadiaskin.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://nomadiaskin.kr/product/list.html?cate_no=42",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        },
+        {
+          "url": "https://nomadiaskin.kr/sitemap-pages.xml",
+          "lastPage": null,
+          "status": "checked"
+        },
+        {
+          "url": "https://nomadiaskin.kr/stockists.html",
+          "lastPage": null,
+          "status": "pagination_or_sitemap_unresolved"
+        }
+      ],
+      "unconfirmed": [
+        "공식 클렌저·전체 목록에 명시적인 다음 페이지 없음. 공개 사이트맵과 판매처 안내를 확인했지만 네이버 공식 판매관 전체 및 실제 마지막 페이지는 미확인."
+      ],
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-02T23:49:24.916Z",
+    "checkedAt": "2026-12-03T01:00:07.828Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "68c4957e73c5190b1f37fb2d637c0cb9fb17e82e",
-    "newlyMerged": 10,
+    "mainCommit": "ffd6d4f865181d2f6d58a5cb808cc1f3efd39618",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 414,
-    "newPrHead": "cadf3a0465319b0171d884485140325b9a375dea",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 10,
+    "newPr": 416,
+    "newPrHead": "61752fa3d602061dcef031aa56b699cc0892a191",
+    "newPrStatus": "open",
+    "newlySubmitted": 17,
     "latestReadyProductionCommit": "1601a2071bffdbecc976cfc81d23d205c75d4190",
     "latestReadyProductionAt": "2026-12-02T14:33:16.894Z",
     "mergeCommit": "68c4957e73c5190b1f37fb2d637c0cb9fb17e82e",
@@ -5796,15 +6430,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "넘버즈인",
-      "넛세린",
-      "네시픽"
+      "네오젠",
+      "네이처리퍼블릭",
+      "노마디아"
     ],
-    "eligibleCandidates": 10,
-    "identityPending": 5,
-    "pr": 414,
-    "nextBrandKey": "네오젠",
-    "merged": 10,
+    "eligibleCandidates": 17,
+    "identityPending": 4,
+    "pr": 416,
+    "nextBrandKey": "눅스",
+    "merged": 0,
     "production": 0
   }
 }
