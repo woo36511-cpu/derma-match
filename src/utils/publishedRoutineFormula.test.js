@@ -333,3 +333,21 @@ test.each([
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
+
+test.each([
+  ["lookup:torriden:2361","serum","115ml",43,"치자추출물",true],
+  ["lookup:torriden:2393","toner","200ml",31,"무화과추출물",true],
+  ["lookup:aestura:1117","moisturizer","150ml",38,"올레익애씨드",true],
+  ["lookup:aestura:1027","toner","120ml",16,"토코페롤",true],
+])("the Korean Torriden and Aestura disclosures resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula).toMatchObject({ hydrationSignal });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients[count - 1]).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+});
