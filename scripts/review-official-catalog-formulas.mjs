@@ -341,7 +341,7 @@ async function main(source, output, previousPath) {
   const unfinished = new Set(previous.resume?.remaining ?? []);
   addToBatch(eligible.filter(row => unfinished.has(row.product.id)), batchLimit, hostLimit);
   addToBatch(pending, priorityQuota, hostLimit / 2);
-  addToBatch(eligible.filter(needsFirstCheck), batch.length + priorityQuota, hostLimit);
+  addToBatch(eligible.filter(needsFirstCheck), Math.min(batchLimit, batch.length + priorityQuota), hostLimit);
   addToBatch(pending, batchLimit, hostLimit);
   addToBatch(eligible, batchLimit, hostLimit);
   const checkedAt = new Date().toISOString();
