@@ -19,6 +19,9 @@ test.each([
   ["listed:878a7788133b90a2db45e7b5","후시덤 베리어 리페어 크림미스트","toner","100ml","https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8D%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/380/category/69/display/1/"],
   ["listed:e9b3fa88e8a5264b12673f0d","후시덤 베리어 리페어 수분크림","moisturizer","50ml","https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8D%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-50ml/378/category/69/display/1/"],
   ["listed:761bec952ab2fc6e5ec02678","후시다인 더마 트러블 밸런싱 크림","moisturizer","50ml","https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000191895"],
+  ["listed:cc3bb6244242db54d37d63bf","후시다인 8 베리어 스킨부스팅 에센스","serum","200ml","https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8B%A4%EC%9D%B8-8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%97%90%EC%84%BC%EC%8A%A4-200ml/365/category/56/display/1/"],
+  ["listed:b135e67488e399b15899c03c","파티온 노스카나인 트러블 모공탄력 세럼","serum","30ml","https://www.fation.co.kr/product/%ED%8C%8C%ED%8B%B0%EC%98%A8-%EB%85%B8%EC%8A%A4%EC%B9%B4%EB%82%98%EC%9D%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EB%AA%A8%EA%B3%B5%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-30ml/857/category/1/display/17/"],
+  ["listed:164885713d4369001f976e91","센텔리안24 엑스퍼트 마데카 멜라 캡처 앰플 Rx","serum","30ml","https://www.edkshop.com/product/detail.html?cate_no=901&display_group=1&product_no=4188"],
 ])("the domestic listing %s remains a stable search and routine entry", (id, name, category, volume, listingUrl) => {
   const entry = getRoutineLookupProduct(id);
   const query = volume ? name + " " + volume : name;
