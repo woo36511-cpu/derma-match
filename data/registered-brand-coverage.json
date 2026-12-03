@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:48:53.580Z",
+  "updatedAt": "2026-12-03T21:50:58.942Z",
   "baseCommit": "2315d884920863898709fc2cc2c8e2f7e7b67ddf",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 86,
     "brandsFullyCovered": 0,
     "newCandidates": 7,
-    "pendingPublication": 7
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -17502,6 +17502,11 @@
           "url": "https://www.amoremall.com/kr/ko/display/brand/detail?brandSn=31",
           "lastPage": null,
           "status": "official_brand_link_product_details_read"
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/laneige/all",
+          "lastPage": null,
+          "status": "all_products_route_cards_unavailable"
         }
       ],
       "unconfirmed": [
@@ -17523,12 +17528,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         },
         {
           "id": "listed:5e783839b0a3e4b2bc6b15e1",
@@ -17542,12 +17548,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         }
       ]
     },
@@ -17613,12 +17620,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         },
         {
           "id": "listed:13b74d3107a5730b4526268f",
@@ -17631,12 +17639,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         },
         {
           "id": "listed:bc433741cf89af8a66085f10",
@@ -17649,12 +17658,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         },
         {
           "id": "listed:82e40c84b2f4d708af00e06e",
@@ -17667,12 +17677,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         }
       ]
     },
@@ -17728,31 +17739,32 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 460,
           "prHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T20:51:02.279Z",
+    "checkedAt": "2026-12-03T21:50:58.942Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "2315d884920863898709fc2cc2c8e2f7e7b67ddf",
-    "newlyMerged": 0,
+    "mainCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01",
+    "newlyMerged": 7,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
     "newPr": 460,
     "newPrHead": "8777b07daf3f983406cc720459eb2f82b5c15185",
-    "newPrStatus": "open",
+    "newPrStatus": "merged_after_production",
     "newlySubmitted": 7,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "2315d884920863898709fc2cc2c8e2f7e7b67ddf",
+    "mergeCommit": "d91a8ee3f66e110c446a5b182fd3589f8649dc01",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -17788,7 +17800,7 @@
       "동구밭 약산성 선 데이 클렌징 바 수분",
       "더후 천기단 화현 밸런싱 토너"
     ],
-    "nextProductionPending": 66,
+    "nextProductionPending": 73,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -17811,7 +17823,7 @@
     "identityPending": 1,
     "pr": 460,
     "nextBrandKey": "라라레서피",
-    "merged": 0,
+    "merged": 7,
     "production": 0
   }
 }
