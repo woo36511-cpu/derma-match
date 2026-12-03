@@ -277,3 +277,22 @@ test.each([
 test("the water-fit sun serum reuses the previously reviewed Korean formula", () => {
   expect(publishedFormulas[reviewedSunscreen.id].ingredients).toEqual(reviewedSunscreen.fullIngredients);
 });
+
+test.each([
+  ["lookup:manyo:1867", "400ml", 50, "포타슘하이알루로네이트"],
+  ["lookup:manyo:1000000393", "120ml", 47, "에틸헥실글리세린"],
+  ["lookup:manyo:1000000395", "200ml", 38, "세라마이드에이피"],
+  ["lookup:manyo:1000000397", "200ml", 34, "리날룰"],
+])("the Korean ma:nyo cleanser disclosure remains attached to searchable SKU %s", (id, volume, count, lastIngredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "cleanser", volume });
+  expect(searchRoutineProducts(product.name, 12, false, ["cleanser"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.hydrationSignal).toBe(false);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients[count - 1]).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
+});
