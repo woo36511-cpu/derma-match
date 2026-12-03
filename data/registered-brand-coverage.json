@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:48:45Z",
-  "baseCommit": "e3f49572fcb4ee3d60fb09e48170535b249e2875",
+  "updatedAt": "2026-12-03T18:49:22Z",
+  "baseCommit": "75e1e435b3a1a7039d5d2ce93c12977ae9ecf107",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "디에이브",
+  "nextBrandKey": "디퍼",
   "counts": {
     "queue": 475,
-    "brandsChecked": 74,
+    "brandsChecked": 77,
     "brandsFullyCovered": 0,
-    "newCandidates": 10,
-    "pendingPublication": 0
+    "newCandidates": 7,
+    "pendingPublication": 7
   },
   "brands": {
     "비오투름": {
@@ -16315,20 +16315,330 @@
           "mergeCommit": "ae629483df9b1201bde77f371c6d0484a40b7cf2"
         }
       ]
+    },
+    "디에이브": {
+      "brand": "디에이브",
+      "aliases": [
+        "THE A'VVE",
+        "THEAVVE"
+      ],
+      "categories": {
+        "cleanser": "공식 전체·클렌징 목록에서 그린오트 클렌징 휩 105g 확인.",
+        "toner": "스킨케어에서 에센스 토너 200ml와 일시 품절 카밍패드 60매 확인.",
+        "serum": "바이옴 세럼 50ml 기존 ID 유지. 1+1 제외.",
+        "moisturizer": "공식 고시에 50ml에서 60ml로 변경된 바이옴 장벽 겔크림 확인. 과거 50ml의 신규 후보 생성 생략."
+      },
+      "sources": [
+        {
+          "url": "https://theavve.co.kr/product/list.html?cate_no=24",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://theavve.co.kr/product/list.html?cate_no=30",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://theavve.co.kr/product/list.html?cate_no=31",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://theavve.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A004511",
+          "lastPage": null,
+          "status": "retailer_brand_shell_without_products"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000170383",
+          "lastPage": null,
+          "status": "retailer_existing_detail_unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵과 올리브영 전체상품 목록을 직접 확인하지 못함. 공식 전체·스킨케어·클렌징의 끝 페이지 1 확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:fe9a6664a37fcdffe2c90d6f",
+          "name": "디에이브 그린오트 클렌징 휩",
+          "brand": "디에이브",
+          "brandAlias": "THE A'VVE",
+          "category": "cleanser",
+          "volume": "105g",
+          "listingUrl": "https://theavve.co.kr/product/detail.html?product_no=17",
+          "sourceProductId": "17",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:21c0b3d33c9b9485e643a5bc",
+          "name": "디에이브 더마-테카 바이옴 에센스 토너",
+          "brand": "디에이브",
+          "brandAlias": "THE A'VVE",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://theavve.co.kr/product/detail.html?product_no=13",
+          "sourceProductId": "13",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:963c53bf61ab34a2a6d71e6f",
+          "name": "디에이브 더마-테카 바이옴 카밍패드",
+          "brand": "디에이브",
+          "brandAlias": "THE A'VVE",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://theavve.co.kr/product/detail.html?product_no=15",
+          "sourceProductId": "15",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:9aa1e6c57f61c6a55a58a895",
+          "name": "디에이브 더마-테카 바이옴 크림",
+          "brand": "디에이브",
+          "brandAlias": "THE A'VVE",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://theavve.co.kr/product/detail.html?product_no=14",
+          "sourceProductId": "14",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "디오디너리": {
+      "brand": "디오디너리",
+      "aliases": [
+        "The Ordinary",
+        "THE ORDINARY",
+        "디 오디너리"
+      ],
+      "categories": {
+        "cleanser": "공식 한국 클렌징 카테고리에서 3개 확인. 포밍·크림은 기존 ID 유지, 스쿠알란은 국내 판매처가 클렌징밤으로 분류해 제외.",
+        "toner": "한국 공식 토너·에센스에서 글리코릭, 밀키 토너, 멀티-액티브 에센스가 기존 목록에 연결됨.",
+        "serum": "국내 판매처에서 레티놀 0.3% 에멀전 30ml 확인. 기존 스쿠알란형 레티놀 SKU와 구분. 한국 공식 세럼 목록은 첫 공개 묶음 확인.",
+        "moisturizer": "내추럴 모이스처라이징 팩터스 + HA 100ml와 피토세라마이드 제품 30ml 확인. 피토세라마이드 100ml 선택지는 한 제품의 용량 옵션으로 보아 추가 ID 미생성."
+      },
+      "sources": [
+        {
+          "url": "https://theordinary.com/en-kr/category/skincare/skincare-products",
+          "lastPage": 1,
+          "status": "first_batch_only_load_more"
+        },
+        {
+          "url": "https://theordinary.com/en-kr/category/skincare/serums",
+          "lastPage": 1,
+          "status": "first_batch_only_load_more"
+        },
+        {
+          "url": "https://theordinary.com/en-kr/category/skincare/facial-cleansers",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://theordinary.com/en-kr/category/skincare/toners",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://theordinary.com/en-kr/category/skincare/moisturizers",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://theordinary.com/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003210",
+          "lastPage": null,
+          "status": "retailer_brand_shell_without_products"
+        },
+        {
+          "url": "https://linktr.ee/theordinarykorea",
+          "lastPage": 1,
+          "status": "official_online_store_link_confirmed"
+        },
+        {
+          "url": "https://mkt.shopping.naver.com/link/68365bb362fffc0a4a4b118f",
+          "lastPage": null,
+          "status": "official_store_link_no_listing"
+        }
+      ],
+      "unconfirmed": [
+        "한국 공식몰 전체 및 세럼은 더보기 뒤의 목록 미확인. 공개 사이트맵, 네이버 공식 스토어 링크의 전체 목록, 올리브영 브랜드관 마지막 페이지도 미확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:b8846dd79c8f6f10c3834609",
+          "name": "디오디너리 레티놀 0.3% 에멀전",
+          "brand": "디오디너리",
+          "brandAlias": "The Ordinary",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005487",
+          "sourceProductId": "A000001005487",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:e96095818e767f7e14ee0549",
+          "name": "디오디너리 내추럴 모이스처라이징 팩터스 + HA",
+          "brand": "디오디너리",
+          "brandAlias": "The Ordinary",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000141309",
+          "sourceProductId": "A000000141309",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:8f8717bb677cc3983946435d",
+          "name": "디오디너리 내추럴 모이스처라이징 팩터스 + 피토세라마이드",
+          "brand": "디오디너리",
+          "brandAlias": "The Ordinary",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "listingUrl": "https://theordinary.com/en-kr/natural-moisturizing-factors-phytoceramides-moisturizer-100610.html",
+          "sourceProductId": "100610",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "pr": 454,
+          "prHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+          "registration": "pr_open",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "디웨더": {
+      "brand": "디웨더",
+      "aliases": [
+        "D:WEATHER",
+        "DWeather",
+        "D WEATHER"
+      ],
+      "categories": {
+        "cleanser": "공식 전 상품에서 해당 네 종류에 속하는 세안제 미발견.",
+        "toner": "워터 미스트와 스노우 마스크 패드 기존 검색 유지.",
+        "serum": "블루 레인 드롭 20ml 기존 공식 별칭이 연결되는 대표 ID 93 유지.",
+        "moisturizer": "아이시 크림 기존 미니 및 본품·리필 기획의 중복 상품 ID 미생성. 스팀 크림 40ml는 다른 제품이지만 본품·리필 기획만 확인."
+      },
+      "sources": [
+        {
+          "url": "https://dweather.kr/product/list.html?cate_no=48",
+          "lastPage": 1,
+          "status": "visible_last_page_checked"
+        },
+        {
+          "url": "https://dweather.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://dweather.kr/robots.txt",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://dweather.kr/product/detail.html?cate_no=48&display_group=1&product_no=19",
+          "lastPage": 1,
+          "status": "bundle_base_size_confirmed"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 직접 수집기 요청 미확인. 기존 수집기의 전체상품 경로를 공개 웹으로 열어 끝 페이지 1 확인. 허용된 다른 판매처의 독립 목록은 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "디웨더",
+          "name": "레스큐리프 스팀 크림",
+          "category": "moisturizer",
+          "volume": "40ml",
+          "sourceProductId": "19",
+          "listingUrl": "https://dweather.kr/product/detail.html?cate_no=48&display_group=1&product_no=19",
+          "reason": "공식몰에서 40ml 본품+40ml 리필 기획을 확인. 단품 상품 ID 또는 허용 국내 판매처의 개별 구성을 확인한 뒤 동일 제품을 한 건으로 등록.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T17:48:45Z",
+    "checkedAt": "2026-12-03T18:49:22Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "75e1e435b3a1a7039d5d2ce93c12977ae9ecf107",
-    "newlyMerged": 10,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 451,
-    "newPrHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 10,
+    "newPr": 454,
+    "newPrHead": "e15ef6c14ff71e04f24726e2db37cd515dc1a935",
+    "newPrStatus": "waiting_on_ci",
+    "newlySubmitted": 7,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
     "mergeCommit": "ae629483df9b1201bde77f371c6d0484a40b7cf2",
@@ -16382,15 +16692,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "디마프",
-      "디어도어",
-      "디어클레어스"
+      "디에이브",
+      "디오디너리",
+      "디웨더"
     ],
-    "eligibleCandidates": 10,
-    "identityPending": 2,
-    "pr": 451,
-    "nextBrandKey": "디에이브",
-    "merged": 10,
+    "eligibleCandidates": 7,
+    "identityPending": 1,
+    "pr": 454,
+    "nextBrandKey": "디퍼",
+    "merged": 0,
     "production": 0
   }
 }
