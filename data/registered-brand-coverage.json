@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T06:54:22.752Z",
-  "baseCommit": "692e0c2ec31f597553e51f2ff13bac050656b178",
+  "updatedAt": "2026-12-03T07:49:43.955Z",
+  "baseCommit": "891fbc55a373cb8429091ff3016d8256bfd68af8",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "닥터하스킨",
+  "nextBrandKey": "더라",
   "counts": {
     "queue": 475,
-    "brandsChecked": 41,
+    "brandsChecked": 44,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
-    "pendingPublication": 0
+    "newCandidates": 14,
+    "pendingPublication": 14
   },
   "brands": {
     "비오투름": {
@@ -8513,24 +8513,537 @@
       "checkedAt": "2026-12-03",
       "status": "partial",
       "candidates": []
+    },
+    "닥터하스킨": {
+      "brand": "닥터하스킨",
+      "aliases": [
+        "DR HASKIN",
+        "Dr.haskin"
+      ],
+      "categories": {
+        "cleanser": "공식 전체상품·스킨유형별에서 폼클렌저 단품 2개 확인.",
+        "toner": "에이씨 토너 신규. 하이드로 토너는 올리브영 기존 ID 유지.",
+        "serum": "공식 제품라인별·기능성케어에서 6개 확인. 포어세럼 100ml는 단품 동일성 대기.",
+        "moisturizer": "기능성케어·라인에서 크림 3개 확인. 하이드로 크림 기존 ID 유지."
+      },
+      "unconfirmed": [
+        "공식 사이트맵 접근 불가. 올리브영 하이드로 토너·크림은 기존 개별 상품 확인. 올리브영·공식 스마트스토어 전체상품 및 최종 페이지 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "닥터하스킨",
+          "name": "닥터하스킨 미라클아토 하이드로 에멀전",
+          "category": "moisturizer",
+          "volume": null,
+          "sourceProductId": "48",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%90%EB%A9%80%EC%A0%84/48/",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "같은 단품의 국내 용량 고시 확인 대기."
+        },
+        {
+          "brand": "닥터하스킨",
+          "name": "닥터하스킨 |극윤| 미라클아토 울트라 모이스처 크림",
+          "category": "moisturizer",
+          "volume": null,
+          "sourceProductId": "40",
+          "listingUrl": "https://drhaskin.co.kr/product/%EA%B7%B9%EC%9C%A4-%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%81%AC%EB%A6%BC/40/",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "성인 얼굴용 보습 크림인지 상품 용법 대조 대기."
+        },
+        {
+          "brand": "닥터하스킨",
+          "name": "닥터하스킨 미라클아토 에이씨 포어세럼",
+          "category": "serum",
+          "volume": "100ml",
+          "sourceProductId": "62",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%ED%8F%AC%EC%96%B4%EC%84%B8%EB%9F%BC-100ml/62/",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "50ml와 동일 처방의 용량 변형인지 SKU 38·62 대조 대기."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://drhaskin.co.kr/product/list.html?cate_no=27&page=4",
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhaskin.co.kr/product/list.html?cate_no=25&page=4",
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhaskin.co.kr/product/list.html?cate_no=66&page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhaskin.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://drhaskin.co.kr/category/%EA%B8%B0%EB%8A%A5%EC%84%B1%EC%BC%80%EC%96%B4/113/",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000171757",
+          "lastPage": null,
+          "status": "existing_retail_product_reference"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000171755",
+          "lastPage": null,
+          "status": "existing_retail_product_reference"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:c594a20a9732388695843de7",
+          "name": "닥터하스킨 미라클아토 에이씨 폼클렌저",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/39/",
+          "sourceProductId": "39",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:fe774f4c41e8d78600b89988",
+          "name": "닥터하스킨 아로마 에센셜 폼클렌저",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EC%95%84%EB%A1%9C%EB%A7%88-%EC%97%90%EC%84%BC%EC%85%9C-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/76/",
+          "sourceProductId": "76",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:8e28d4553e7f884091718bf0",
+          "name": "닥터하스킨 미라클아토 에이씨 토너",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%ED%86%A0%EB%84%88/37/",
+          "sourceProductId": "37",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:f14bcacd7bcc0ec6c60d5910",
+          "name": "닥터하스킨 미라클아토 에이씨 포어세럼",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%ED%8F%AC%EC%96%B4%EC%84%B8%EB%9F%BC-50ml/38/",
+          "sourceProductId": "38",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:c8791804a6b662c2e24a8efa",
+          "name": "닥터하스킨 미라클아토 에이씨 카밍 스팟 세럼",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "serum",
+          "volume": "20ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%EC%B9%B4%EB%B0%8D-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC/123/",
+          "sourceProductId": "123",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:3adac0de5075f859dcaf928b",
+          "name": "닥터하스킨 다카포 리멤버 트리플 밸런스 에센셜 세럼",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "serum",
+          "volume": "120ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%EB%A6%AC%EB%A9%A4%EB%B2%84-%ED%8A%B8%EB%A6%AC%ED%94%8C-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%97%90%EC%84%BC%EC%85%9C-%EC%84%B8%EB%9F%BC/30/",
+          "sourceProductId": "30",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:18c557fcbcc47c095026ebe4",
+          "name": "닥터하스킨 다카포 화이트닝 앰플",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%95%B0%ED%94%8C/77/",
+          "sourceProductId": "77",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:b25c558dee7f090a2bdccee5",
+          "name": "닥터하스킨 다카포 타임리스 리프팅 부스트 에센스",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "serum",
+          "volume": "130ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%ED%83%80%EC%9E%84%EB%A6%AC%EC%8A%A4-%EB%A6%AC%ED%94%84%ED%8C%85-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%90%EC%84%BC%EC%8A%A4/187/",
+          "sourceProductId": "187",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:c20f0ff639b94e9a04c56c4a",
+          "name": "닥터하스킨 다카포 타임리스 리프팅 앰플",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%ED%83%80%EC%9E%84%EB%A6%AC%EC%8A%A4-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%95%B0%ED%94%8C/188/",
+          "sourceProductId": "188",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:cd6b59e65b09154edb63e5ca",
+          "name": "닥터하스킨 다카포 타임리스 리프팅 크림",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%ED%83%80%EC%9E%84%EB%A6%AC%EC%8A%A4-%EB%A6%AC%ED%94%84%ED%8C%85-%ED%81%AC%EB%A6%BC/189/",
+          "sourceProductId": "189",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:08eff188031b832f31027d59",
+          "name": "닥터하스킨 다카포 리멤버 더블 이펙트 크림",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%EB%A6%AC%EB%A9%A4%EB%B2%84-%EB%8D%94%EB%B8%94-%EC%9D%B4%ED%8E%99%ED%8A%B8-%ED%81%AC%EB%A6%BC/31/",
+          "sourceProductId": "31",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:3705a9c37e104a8f641d3614",
+          "name": "닥터하스킨 루비어스 프리미엄 골드 리프팅 크림",
+          "brand": "닥터하스킨",
+          "brandAlias": "DR HASKIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://drhaskin.co.kr/product/%EB%A3%A8%EB%B9%84%EC%96%B4%EC%8A%A4-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EA%B3%A8%EB%93%9C-%EB%A6%AC%ED%94%84%ED%8C%85-%ED%81%AC%EB%A6%BC/32/",
+          "sourceProductId": "32",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "닥터하우쉬카": {
+      "brand": "닥터하우쉬카",
+      "aliases": [
+        "Dr. Hauschka",
+        "Dr.Hauschka"
+      ],
+      "categories": {
+        "cleanser": "공식 스킨케어 수딩 클렌징 밀크와 클렌징 크림 기존 ID 대조.",
+        "toner": "클레리파잉·페이셜 토너 기존 ID 대조.",
+        "serum": "나이트 리프팅·항산화 세럼 기존 ID 대조.",
+        "moisturizer": "얼굴용 로션·크림 기존 ID 대조. 공식몰 조사 대상 총 15개에 신규 없음."
+      },
+      "unconfirmed": [
+        "올리브영 크림 카테고리 공개 브랜드 필터에서 브랜드 표기 확인. 독립 브랜드관과 기타 판매처 전체 목록 및 마지막 페이지 미확인."
+      ],
+      "sources": [
+        {
+          "url": "https://drhauschka.kr/product/list.html?cate_no=23&page=5",
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhauschka.kr/product/list.html?cate_no=46&page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhauschka.kr/product/list.html?cate_no=53&page=5",
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhauschka.kr/product/list.html?cate_no=114",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhauschka.kr/product/list.html?cate_no=115",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://drhauschka.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getMCategoryList.do?dispCatNo=100000100010015",
+          "lastPage": null,
+          "status": "brand_filter_seen_only"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": []
+    },
+    "달바": {
+      "brand": "달바",
+      "aliases": [
+        "d'Alba",
+        "d’Alba"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저·전체상품 대조. 시그니처 클렌징 밤 범위 제외.",
+        "toner": "공식 시그니처의 탄력 에센스 토너 120ml 확인.",
+        "serum": "공식 세럼·앰플·시그니처에서 모공 탄력 앰플 50ml 확인.",
+        "moisturizer": "공식 크림·로션 목록과 기존 검색 ID 대조."
+      },
+      "unconfirmed": [
+        "올리브영 공개 브랜드관 대표 상품 확인. 동적으로 표시되는 전체 목록 및 마지막 페이지 미확인."
+      ],
+      "sources": [
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_search.php?page=2",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001010&page=4",
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001021",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001002",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001002002",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001002003",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001002004",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001005",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001005001",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001005002",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001006",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/goods/goods_list.php?cateCd=001030",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.dalba.co.kr/main/html.php?htmid=signature/product.html",
+          "lastPage": null,
+          "status": "brand_line_display_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?gateCd=Search&onlBrndCd=A002758",
+          "lastPage": null,
+          "status": "featured_retail_products_only"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:2dd96acdf4367b42673f8662",
+          "name": "달바 시그니처 화이트 트러플 90퍼센트 안티에이징 탄력 에센스 토너",
+          "brand": "달바",
+          "brandAlias": "d'Alba",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000830",
+          "sourceProductId": "1000000830",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:e92b829777525bc41a50a97f",
+          "name": "달바 시그니처 펩타이드 엑소좀 40퍼센트 안티에이징 모공 탄력 앰플",
+          "brand": "달바",
+          "brandAlias": "d'Alba",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000889",
+          "sourceProductId": "1000000889",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 431,
+          "prHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T06:54:22.752Z",
+    "checkedAt": "2026-12-03T07:49:43.955Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "692e0c2ec31f597553e51f2ff13bac050656b178",
-    "newlyMerged": 8,
+    "mainCommit": "891fbc55a373cb8429091ff3016d8256bfd68af8",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 429,
-    "newPrHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 8,
+    "newPr": 431,
+    "newPrHead": "5396222f0d7948c25b8fbaed842df4789318476c",
+    "newPrStatus": "ci_pending",
+    "newlySubmitted": 14,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "692e0c2ec31f597553e51f2ff13bac050656b178",
-    "otherPendingPrs": [],
+    "otherPendingPrs": [
+      431
+    ],
     "otherPendingPrStatus": {
       "402": {
         "status": "merged",
@@ -8567,15 +9080,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "닥터자르트",
-      "닥터지",
-      "닥터플리너스"
+      "닥터하스킨",
+      "닥터하우쉬카",
+      "달바"
     ],
-    "eligibleCandidates": 8,
-    "identityPending": 1,
-    "pr": 429,
-    "nextBrandKey": "닥터하스킨",
-    "merged": 8,
+    "eligibleCandidates": 14,
+    "identityPending": 3,
+    "pr": 431,
+    "nextBrandKey": "더라",
+    "merged": 0,
     "production": 0
   }
 }
