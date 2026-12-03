@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T19:46:54.406Z",
+  "updatedAt": "2026-12-03T19:49:21.591Z",
   "baseCommit": "12a6094ad4b11494e7bcc94c11693baf70463ea0",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 80,
     "brandsFullyCovered": 0,
     "newCandidates": 6,
-    "pendingPublication": 6
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -16723,10 +16723,11 @@
           "discontinuedStatus": "unconfirmed",
           "pr": 455,
           "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-          "registration": "pr_open",
+          "registration": "merged",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3"
         },
         {
           "id": "listed:d99050e356f3f764dcf93c14",
@@ -16742,10 +16743,11 @@
           "discontinuedStatus": "unconfirmed",
           "pr": 455,
           "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-          "registration": "pr_open",
+          "registration": "merged",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3"
         }
       ]
     },
@@ -16814,10 +16816,11 @@
           "discontinuedStatus": "unconfirmed",
           "pr": 455,
           "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-          "registration": "pr_open",
+          "registration": "merged",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3"
         },
         {
           "id": "listed:845563f92aed5c192fb4104c",
@@ -16833,10 +16836,11 @@
           "discontinuedStatus": "unconfirmed",
           "pr": 455,
           "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-          "registration": "pr_open",
+          "registration": "merged",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3"
         },
         {
           "id": "listed:a1b769e45d21230703772609",
@@ -16852,10 +16856,11 @@
           "discontinuedStatus": "unconfirmed",
           "pr": 455,
           "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-          "registration": "pr_open",
+          "registration": "merged",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3"
         }
       ]
     },
@@ -16867,7 +16872,7 @@
         "유한양행 딘시"
       ],
       "categories": {
-        "cleanser": "유한양행 공식 브랜드 목록의 플로럴 오일·두 폼클렌저 기존 ID 유지. SSF 라이스 딥클렌징 오일 기획은 별도 본품 식별 대기.",
+        "cleanser": "유한양행 공식 브랜드 목록의 눈연꽃 오일·두 폼클렌저 기존 ID 유지. SSF 라이스 딥클렌징 오일 기획은 별도 본품 식별 대기.",
         "toner": "유한양행 공식 브랜드 목록에 얼굴용 토너 없음. 올리브영 전체 범위는 미확인.",
         "serum": "유한양행 공개 브랜드 목록에서 누락된 국내 판매 후보 세럼 3종을 SSF 개별 상세에서 확인. 허용된 출처로 추가 대조 대기.",
         "moisturizer": "유한양행 공식몰 눈연꽃 히알루론산 수분크림 50ml 일시 품절 포함."
@@ -16965,29 +16970,30 @@
           "discontinuedStatus": "unconfirmed",
           "pr": 455,
           "prHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-          "registration": "pr_open",
+          "registration": "merged",
           "production": {
-            "status": "awaiting_merge"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T19:46:54.406Z",
+    "checkedAt": "2026-12-03T19:49:21.591Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "12a6094ad4b11494e7bcc94c11693baf70463ea0",
-    "newlyMerged": 0,
+    "mainCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3",
+    "newlyMerged": 6,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
     "newPr": 455,
     "newPrHead": "a9117aadada7ff702ed5241dfabaf5a5f293af8b",
-    "newPrStatus": "waiting_on_ci",
+    "newPrStatus": "merged_after_production",
     "newlySubmitted": 6,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "12a6094ad4b11494e7bcc94c11693baf70463ea0",
+    "mergeCommit": "01ed4af271c7cecfc0cce149debd5e8946c116c3",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -17023,7 +17029,7 @@
       "동구밭 약산성 선 데이 클렌징 바 수분",
       "더후 천기단 화현 밸런싱 토너"
     ],
-    "nextProductionPending": 48,
+    "nextProductionPending": 54,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -17046,7 +17052,7 @@
     "identityPending": 4,
     "pr": 455,
     "nextBrandKey": "땡큐파머",
-    "merged": 0,
+    "merged": 6,
     "production": 0
   }
 }
