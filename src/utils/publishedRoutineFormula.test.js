@@ -236,3 +236,21 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:skin1004:381", "cleanser", "200ml", 46, "테트라소듐글루타메이트다이아세테이트", false],
+  ["lookup:skin1004:292", "serum", "100ml", 26, "락토바실러스발효물", true],
+  ["lookup:skin1004:417", "toner", "210ml", 33, "사과세포배양추출물", true],
+])("the SKIN1004 disclosure resolves only for the matching searchable Korean SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula).toMatchObject({ hydrationSignal });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients[count - 1]).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
+});
