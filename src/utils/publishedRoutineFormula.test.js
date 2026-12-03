@@ -348,7 +348,11 @@ test.each([
   ["lookup:aestura:1106","moisturizer","100ml",35,"실리카",true],
   ["lookup:aestura:1111","sunscreen","40ml",24,"토코페롤",false],
   ["lookup:aestura:1138","serum","50ml",25,"실리카",true],
-])("the Korean Torriden and Aestura disclosures resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+  ["lookup:aestura:1139","toner","200ml",18,"창포추출물",true],
+  ["lookup:anua:123","toner","250ml",25,"글루코노락톤",true],
+  ["lookup:aestura:1152","cleanser","150ml",15,"병풀꽃/잎/줄기추출물",false],
+  ["lookup:aestura:1153","cleanser","400ml",15,"병풀꽃/잎/줄기추출물",false],
+])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
   const checkedAt = Date.parse(formula.checkedAt);
