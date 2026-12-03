@@ -296,3 +296,22 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:manyo:76","50ml",67,"세라마이드이오피"],
+  ["lookup:manyo:714","80ml",75,"잔탄검"],
+  ["lookup:manyo:1651","50ml",68,"에스에이치-폴리펩타이드-2"],
+  ["lookup:manyo:1906","60ml",57,"세라마이드이오피(0.0001ppm)"],
+])("the Korean ma:nyo moisturizer disclosure remains attached to searchable SKU %s", (id, volume, count, lastIngredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "moisturizer", volume });
+  expect(searchRoutineProducts(product.name, 12, false, ["moisturizer"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.hydrationSignal).toBe(true);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients[count - 1]).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("moisturizer", 5).some(candidate => candidate.id === id)).toBe(false);
+});
