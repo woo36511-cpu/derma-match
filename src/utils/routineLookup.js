@@ -86,11 +86,27 @@ for (const product of expansion.products) {
 const existingListings = [...base, ...additional];
 const existingIdentities = new Set(existingListings.map(identity));
 const existingPages = new Set(existingListings.map(product => pageIdentity(product.officialUrl)).filter(Boolean));
-const retailEntries = retailLookup.filter(product => isSkincareListing(product) &&
-  !isDiscontinued({ ...product, link: product.listingUrl }) &&
+const activeRetail = retailLookup.filter(product => isSkincareListing(product) &&
+  !isDiscontinued({ ...product, link: product.listingUrl }),
+);
+const retailByPage = new Map(activeRetail.flatMap(product => {
+  const page = pageIdentity(product.listingUrl);
+  return page && product.volume ? [[page, product]] : [];
+}));
+// Keep the saved routine ID when discovery adds an official row for the same domestic SKU.
+const officialEntries = additional.map(product => {
+  const page = pageIdentity(product.officialUrl);
+  const retail = retailByPage.get(page);
+  if (!retail || urlsInBase.has(page) || (product.sourceMarket && product.sourceMarket !== "KR") ||
+      retail.brand !== product.brand || retail.category !== product.category ||
+      (product.volume && normalize(retail.volume) !== normalize(product.volume))) return product;
+  backCompatLookupIds.set(product.id, retail.id);
+  return { ...product, ...retail, aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
+});
+const retailEntries = activeRetail.filter(product =>
   !existingIdentities.has(identity(product)) && !existingPages.has(pageIdentity(product.listingUrl)),
 ).map(product => ({ ...product, formulaVerified: false, listingOnly: true }));
-const entries = [...existingListings, ...retailEntries, {
+const entries = [...base, ...officialEntries, ...retailEntries, {
   id: "lookup:iope:37", name: "아이오페 맨 올데이 퍼펙트 올인원", brand: "아이오페",
   brandAlias: "IOPE", category: "moisturizer", volume: "120ml", listingOnly: true,
   officialUrl: "https://iope.com/product/detail.html?product_no=37",
