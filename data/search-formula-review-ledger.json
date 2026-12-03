@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T10:43:09.555Z",
-  "catalogCommit": "48c2ca95d48fb163308f294647d296f3a5c031f6",
+  "updatedAt": "2026-12-03T10:51:02.667Z",
+  "catalogCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aestura:1027",
   "nextLookupIds": [
-    "lookup:innisfree:103679",
     "lookup:abib:132",
     "lookup:abib:133",
-    "lookup:abib:142"
+    "lookup:abib:142",
+    "lookup:abib:15"
   ],
   "deferredLookupIds": [
     {
@@ -4408,9 +4408,10 @@
       "manufacturerAndDistributor": "코스맥스㈜ / ㈜토리든",
       "status": "verified_domestic_retailer_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prHead": "1c4a0796ea09977d3be4ed165a92658e608266a3",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436",
+      "mergeCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96"
     },
     {
       "id": "lookup:torriden:2393",
@@ -4460,9 +4461,10 @@
       "manufacturerAndDistributor": "한국콜마㈜ / ㈜토리든",
       "status": "verified_domestic_retailer_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prHead": "1c4a0796ea09977d3be4ed165a92658e608266a3",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436",
+      "mergeCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96"
     },
     {
       "id": "lookup:aestura:1117",
@@ -4518,9 +4520,10 @@
       "version": "에스트라 국내 공식 SKU 1117의 150ml 로션 전성분 고시",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prHead": "1c4a0796ea09977d3be4ed165a92658e608266a3",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436",
+      "mergeCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96"
     },
     {
       "id": "lookup:aestura:1027",
@@ -4554,27 +4557,29 @@
       "version": "에스트라 국내 공식 SKU 1027의 120ml 크림 미스트 전성분 고시",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prHead": "1c4a0796ea09977d3be4ed165a92658e608266a3",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436",
+      "mergeCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96"
     }
   ],
   "counts": {
     "searchEligible": 7620,
-    "verifiedInMain": 274,
-    "pendingInMain": 7346,
+    "verifiedInMain": 278,
+    "pendingInMain": 7342,
     "verifiedLedgerOnly": 1
   },
-  "catalogCountCommit": "48c2ca95d48fb163308f294647d296f3a5c031f6",
+  "catalogCountCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96",
   "lastBatch": {
     "newVerified": 4,
     "reused": 0,
     "unverified": 0,
-    "publication": "pr_open",
+    "publication": "merged",
     "prHead": "1c4a0796ea09977d3be4ed165a92658e608266a3",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436"
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/436",
+    "mergeCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96"
   },
-  "mergeCommit": "e063e0b20c6b0d38e52a13fea1ae8a6c15736d0c",
+  "mergeCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96",
   "countMethod": "최신 main에서 성인 얼굴용 검색 필터 5종의 정확 조회 가능한 ID를 중복 제거. 제품명에서 클렌징 밤·증정 전용·유아·바디·헤어·두피를 추가 제외. 기본 검수 플래그 또는 현재 앱에서 유효한 공개 전성분으로 확인 수 집계.",
   "outOfScopeLookupIds": [
     {
@@ -4585,6 +4590,10 @@
       "id": "lookup:mixsoon:615",
       "reason": "공식몰 미용소품에 분류된 공용 분사 펌프.",
       "evidenceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=615"
+    },
+    {
+      "id": "lookup:innisfree:103679",
+      "reason": "검색 범위에서 퍼프형 선 파우더로 이미 제외된 품목."
     }
   ]
 }
