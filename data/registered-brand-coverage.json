@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T05:52:49.255Z",
-  "baseCommit": "3a7bf6a39751715e29bbc0abb172d0822b8e7614",
+  "updatedAt": "2026-12-03T06:53:14.103Z",
+  "baseCommit": "8f32883456559ffc072db75913a2d58d7d601090",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "닥터자르트",
+  "nextBrandKey": "닥터하스킨",
   "counts": {
     "queue": 475,
-    "brandsChecked": 38,
+    "brandsChecked": 41,
     "brandsFullyCovered": 0,
-    "newCandidates": 6,
-    "pendingPublication": 0
+    "newCandidates": 8,
+    "pendingPublication": 8
   },
   "brands": {
     "비오투름": {
@@ -8149,24 +8149,382 @@
       "checkedAt": "2026-12-03",
       "status": "partial",
       "candidates": []
+    },
+    "닥터자르트": {
+      "brand": "닥터자르트",
+      "aliases": [
+        "Dr.Jart+",
+        "Dr. Jart+",
+        "DR JART"
+      ],
+      "categories": {
+        "cleanser": "공식 전체·클렌저에서 더마클리어 데일리 엑스폴리에이팅 및 하이드레이팅 pH 젤 단품 2개. 기존 pH 폼·포어레미디·시카페어 폼과 대조.",
+        "toner": "공식 토너와 올리브영 공개 상품에서 세라마이딘 세럼 토너·티트리먼트 토너 기존 ID 유지. 카밍 미스트는 별도 제품군.",
+        "serum": "공식 세럼에서 브라이타민·퍼밍 바쿠치올·시카페어 리페어·포어레미디 세럼 기존 ID 유지.",
+        "moisturizer": "공식 크림에서 오일 컨트롤 젤 크림, 엑토인 크림, 시카페어 밀키 로션 100ml, 세라마이딘 밀키로션 50ml를 식별. 기존 150ml 트리트먼트 로션과 다른 국내 판매명·SKU."
+      },
+      "sources": [
+        {
+          "url": "https://www.drjart.co.kr/shop-all",
+          "lastPage": 1,
+          "status": "visible_catalog_checked"
+        },
+        {
+          "url": "https://www.drjart.co.kr/cleansers-and-exfoliant",
+          "lastPage": 1,
+          "status": "visible_catalog_checked"
+        },
+        {
+          "url": "https://www.drjart.co.kr/toner",
+          "lastPage": 1,
+          "status": "visible_catalog_checked"
+        },
+        {
+          "url": "https://www.drjart.co.kr/serum",
+          "lastPage": 1,
+          "status": "visible_catalog_checked"
+        },
+        {
+          "url": "https://www.drjart.co.kr/creams",
+          "lastPage": 1,
+          "status": "visible_catalog_checked"
+        },
+        {
+          "url": "https://www.drjart.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000426",
+          "lastPage": 1,
+          "status": "visible_retail_products_only"
+        }
+      ],
+      "unconfirmed": [
+        "공식 HTML 및 사이트맵의 공개 목록을 대조. 올리브영 전체상품 페이지의 실제 다음 페이지 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "119653",
+          "name": "닥터자르트 시카페어 쏘 수딩 트리트먼트",
+          "category": "moisturizer",
+          "listingUrl": "https://www.drjart.co.kr/product/28259/119653/serums/tm-",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "트리트먼트 명칭과 기존 시카페어 크림과의 품목·용량 구분 대기."
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:920c8cf019701ec4954b10eb",
+          "name": "닥터자르트 에이클리어 솔루션 오일 컨트롤 젤 크림",
+          "brand": "닥터자르트",
+          "brandAlias": "Dr.Jart+",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.drjart.co.kr/product/28258/150506/moisturisers/--/-",
+          "sourceProductId": "150506",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:e710efa919a8733725a277b1",
+          "name": "닥터자르트 더마클리어 데일리 엑스폴리에이팅 클렌저",
+          "brand": "닥터자르트",
+          "brandAlias": "Dr.Jart+",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://www.drjart.co.kr/product/28253/147814/cleansers/tm-",
+          "sourceProductId": "147814",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:3a6ef81199990825fb96e854",
+          "name": "닥터자르트 더마클리어 하이드레이팅 pH 젤 클렌저",
+          "brand": "닥터자르트",
+          "brandAlias": "Dr.Jart+",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.drjart.co.kr/product/28253/143538/cleansers/tm-ph-",
+          "sourceProductId": "143538",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:50490fdcd9aef85ab30cdd58",
+          "name": "닥터자르트 세라마이딘 엑토인 인퓨즈드 크림",
+          "brand": "닥터자르트",
+          "brandAlias": "Dr.Jart+",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.drjart.co.kr/product/28258/115186/moisturisers/tm-",
+          "sourceProductId": "115186",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:49cb1bc6baf6c254bc9ecc50",
+          "name": "닥터자르트 시카페어 인텐시브 수딩 리페어 밀키 로션",
+          "brand": "닥터자르트",
+          "brandAlias": "Dr.Jart+",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.drjart.co.kr/product/35242/127404/cicapair/tm--",
+          "sourceProductId": "127404",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:6c044bc87a60a701c068c06f",
+          "name": "닥터자르트 세라마이딘 스킨 베리어 모이스처라이징 밀키로션",
+          "brand": "닥터자르트",
+          "brandAlias": "Dr.Jart+",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.drjart.co.kr/product/28258/125514/moisturisers/tm--",
+          "sourceProductId": "125514",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        }
+      ]
+    },
+    "닥터지": {
+      "brand": "닥터지",
+      "aliases": [
+        "Dr.G",
+        "닥터 G",
+        "고운세상"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 공개 검색 결과에 나타난 시카 폼과 약산성 수딩 폼의 기존 검색을 대조. 전체 목록 마지막 페이지 미확인.",
+        "toner": "공식 공개 카테고리의 10-시카 캡슐 수딩 토너 등 기존 검색을 대조.",
+        "serum": "공식 SKU 9912 판테놀 부스터와 9915 레티 부스터 30ml를 확인. 국내 직영 판매처 목록과 일치.",
+        "moisturizer": "공식 전제품 직접 응답 실패. 공개 올리브영 브랜드관의 레드 블레미쉬 수딩크림과 기획 구성 대조."
+      },
+      "sources": [
+        {
+          "url": "https://www.dr-g.co.kr/category/413",
+          "lastPage": null,
+          "status": "direct_http_503_indexed_snapshot_only"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/robots.txt",
+          "lastPage": null,
+          "status": "unavailable_http_503"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/category/14",
+          "lastPage": null,
+          "status": "indexed_category_snapshot"
+        },
+        {
+          "url": "https://www.dr-g.co.kr/category/16",
+          "lastPage": null,
+          "status": "indexed_category_snapshot"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000627",
+          "lastPage": null,
+          "status": "featured_retail_products_only"
+        },
+        {
+          "url": "https://m.gmarket.co.kr/n/brandshop/drg/all?p=2",
+          "lastPage": 2,
+          "status": "direct_sales_cross_check"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전제품 및 robots.txt 직접 요청 HTTP 503. 전체 공식 카테고리와 판매처 마지막 페이지 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:4d996a16c826b94b0aaf2dfd",
+          "name": "닥터지 판테놀 부스터 히알루론 세럼",
+          "brand": "닥터지",
+          "brandAlias": "Dr.G",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.dr-g.co.kr/item/9912",
+          "sourceProductId": "9912",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        },
+        {
+          "id": "listed:beb52ddf679833c93ccd4524",
+          "name": "닥터지 레티 부스터 퍼밍 세럼",
+          "brand": "닥터지",
+          "brandAlias": "Dr.G",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.dr-g.co.kr/item/9915",
+          "sourceProductId": "9915",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-03",
+          "registration": "pr_open",
+          "pr": 429,
+          "prHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+          "production": {
+            "status": "pending_merge"
+          }
+        }
+      ]
+    },
+    "닥터플리너스": {
+      "brand": "닥터플리너스",
+      "aliases": [
+        "Dr.Plinus",
+        "Dr. Plinus",
+        "DRPLINUS"
+      ],
+      "categories": {
+        "cleanser": "전체·클렌저에 제트 퓨어와 제트 아크네 두 단품이 기존 ID와 일치.",
+        "toner": "전체·토너·모공 라인에서 제트 포어 토너·제트 포어 미스트 기존 ID와 일치.",
+        "serum": "앰플 및 탄력 라인에서 터닝샷 콜라겐·PDRN 앰플 기존 ID와 일치.",
+        "moisturizer": "크림 및 보습 라인에서 제트 큐어·판테놀 풀업 크림 기존 ID와 일치."
+      },
+      "sources": [
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=115",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=116",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=117",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=118",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=119",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=125",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=126",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=127",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=128",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=129",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/product/list.html?cate_no=130",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.drplinus.com/sitemap.xml",
+          "lastPage": null,
+          "status": "public_sitemap_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 공개 목록은 끝까지 확인. 국내 유통처 브랜드관의 공개 전제품 링크 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T05:52:49.255Z",
+    "checkedAt": "2026-12-03T06:53:14.103Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "3a7bf6a39751715e29bbc0abb172d0822b8e7614",
-    "newlyMerged": 7,
+    "mainCommit": "8f32883456559ffc072db75913a2d58d7d601090",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 427,
-    "newPrHead": "a78361d8668eade850a9812642c53215fc4a1154",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 7,
+    "newPr": 429,
+    "newPrHead": "0a07e4d672c49abff45c9368a6725bcd9d621c1b",
+    "newPrStatus": "open_waiting_ci",
+    "newlySubmitted": 8,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "3a7bf6a39751715e29bbc0abb172d0822b8e7614",
-    "otherPendingPrs": [],
+    "otherPendingPrs": [
+      429
+    ],
     "otherPendingPrStatus": {
       "402": {
         "status": "merged",
@@ -8203,16 +8561,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "닥터엘시아",
-      "닥터오라클",
-      "닥터이쿠아"
+      "닥터자르트",
+      "닥터지",
+      "닥터플리너스"
     ],
-    "eligibleCandidates": 6,
-    "previousCandidateSubmitted": 1,
+    "eligibleCandidates": 8,
     "identityPending": 1,
-    "pr": 427,
-    "nextBrandKey": "닥터자르트",
-    "merged": 7,
+    "pr": 429,
+    "nextBrandKey": "닥터하스킨",
+    "merged": 0,
     "production": 0
   }
 }
