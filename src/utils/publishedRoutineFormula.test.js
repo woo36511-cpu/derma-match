@@ -339,6 +339,8 @@ test.each([
   ["lookup:torriden:2393","toner","200ml",31,"무화과추출물",true],
   ["lookup:aestura:1117","moisturizer","150ml",38,"올레익애씨드",true],
   ["lookup:aestura:1027","toner","120ml",16,"토코페롤",true],
+  ["lookup:aestura:1004","moisturizer","100ml",57,"하이드로제네이티드팜글리세라이즈시트레이트",true],
+  ["lookup:aestura:1005","moisturizer","200ml",44,"실리카",true],
 ])("the Korean Torriden and Aestura disclosures resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
@@ -386,6 +388,8 @@ test.each([
   ["lookup:abib:692","moisturizer","50ml",33,"피토스핑고신",true],
   ["lookup:abib:759","moisturizer","30ml",43,"소듐클로라이드",true],
   ["lookup:abib:788","toner","210ml",51,"팔미토일트라이펩타이드-1",true],
+  ["lookup:abib:792","moisturizer","50ml",23,"유비퀴논",true],
+  ["lookup:abib:796","serum","30ml",53,"팔미토일트라이펩타이드-1",true],
 ])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
