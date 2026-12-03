@@ -175,3 +175,19 @@ test.each([
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5)
     .some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:anua:214", "200ml", 22, "에틸헥실팔미테이트"],
+  ["lookup:anua:330", "150ml", 32, "1,2-헥산다이올"],
+])("the Korean Anua cleanser disclosure matches the existing product %s", (id, volume, count, ingredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "cleanser", volume });
+  expect(searchRoutineProducts(`${product.name} ${volume}`, 12, false, ["cleanser"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain(ingredient);
+  expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
+});
