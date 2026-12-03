@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:04:03.617Z",
-  "baseCommit": "9022c2f6f20d61a958adb625c56b273ba0dad8e0",
+  "updatedAt": "2026-12-03T15:55:14.627Z",
+  "baseCommit": "bb306d66641caca14f1fc07004e71cad6837634a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "동국제약",
+  "nextBrandKey": "듀댑",
   "counts": {
     "queue": 475,
-    "brandsChecked": 65,
+    "brandsChecked": 68,
     "brandsFullyCovered": 0,
-    "newCandidates": 15,
-    "pendingPublication": 0
+    "newCandidates": 18,
+    "pendingPublication": 18
   },
   "brands": {
     "비오투름": {
@@ -14742,23 +14742,650 @@
           "mergeCommit": "eeaf144b124181a619d733b82f391fcf46b281ef"
         }
       ]
+    },
+    "동국제약": {
+      "brand": "동국제약",
+      "aliases": [
+        "DK PHARM",
+        "동국제약㈜"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징·전체 화장품 목록에서 센텔리안24 세안제 5개 확인. 아미노산 폼 160g 기존 ID 유지. 모공팩 단품 및 패드의 용도 차이는 대기.",
+        "toner": "공식 토너·미스트에서 센텔리안24 미스트 1개 확인. 데일리 리페어·옴므 토너·마데카21 기획은 기존 기록 대조.",
+        "serum": "공식 에센스·앰플·세럼 및 전체 화장품 2쪽에서 센텔리안24 4개 확인. 동국제약 멜라-셋 크리미 에센스와 마데카 바이탈 캡슐 세럼의 기존 검색 ID 유지.",
+        "moisturizer": "공식 로션·크림에서 센텔리안24 2개 확인. 멜라-셋 크림 기존 ID 유지. 의료기기는 신규 조사에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=901",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=911",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=910",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=907",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=906",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=132&sort_method=1",
+          "status": "redirected_not_listing",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.edkshop.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002895",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "기존 수집기 센텔리안24 경로 132는 공식 오류 페이지로 이동. 공식 메뉴의 화장품·하위 분류로 확인.",
+        "공식 사이트맵 및 올리브영 브랜드 분류별 전체 페이지 미확인. 센텔리안24 별도 대기열에는 제조사 공유 출처를 재사용."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "센텔리안24",
+          "name": "마데카 파워 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "65",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?product_no=65",
+          "reason": "공식몰에 파워 앰플과 파워 앰플 리프팅 변형이 함께 나와 명칭·국내 버전 대조 필요.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "센텔리안24",
+          "name": "마데카 리얼 그린 포어 패드",
+          "category": "toner",
+          "volume": "60매",
+          "sourceProductId": "821",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?product_no=821",
+          "reason": "공식몰에서는 클렌징 목록. 단품 사용법 및 세안제·토너 분류 확인 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "센텔리안24",
+          "name": "마데카 아크니언스 모공팩 클렌저",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": null,
+          "listingUrl": "https://www.edkshop.com/product/list.html?cate_no=911",
+          "reason": "2개 상품 목록 확인. 단품의 직접 식별 및 국내 판매 페이지 대조 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 말차 포어 클렌징 오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "4000",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=911&display_group=1&product_no=4000",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:a7dc58b5270788fdd2272274",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 엔자임 클렌징 파우더",
+          "category": "cleanser",
+          "volume": "60g",
+          "sourceProductId": "1964",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=911&display_group=1&product_no=1964",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:b4e39f54a8b70e48b2514828",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 옴므 클렌징폼",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "274",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=911&display_group=1&product_no=274",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:0807cdee16d8dbab1ffaab11",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 병풀 딥 클렌징 오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "223",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=911&display_group=1&product_no=223",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:53c39a246925d15d8b1acb50",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 PHA 클렌징 패드",
+          "category": "cleanser",
+          "volume": "60매",
+          "sourceProductId": "4307",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=901&display_group=1&product_no=4307",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:2e47386b3a396d1230ab6754",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 병풀 미스트",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "187",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=910&display_group=1&product_no=187",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:a1f799dc481b9a538dc84823",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 리프팅 펩타이드 크림",
+          "category": "moisturizer",
+          "volume": "65ml",
+          "sourceProductId": "172",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=906&display_group=1&product_no=172",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:938ce179aa21a6f2d6604468",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 마데카 멜라 캡처 앰플 캡슐 크림",
+          "category": "moisturizer",
+          "volume": "55ml",
+          "sourceProductId": "4805",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=906&display_group=1&product_no=4805",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:52c34735423f788d1a7272e1",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 리바이탈라이징 콜라겐 에센스",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "176",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=907&display_group=1&product_no=176",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:af6cb9dcd1a15ac67dd57bd7",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 엑스퍼트 마데카 멜라 캡처 토닝샷 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "4417",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=901&display_group=1&product_no=4417",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:3ed898a46aaab7b87cb9aa6b",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 360도 샷 PDRN 액티브 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "4287",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=901&display_group=1&product_no=4287",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:1fabf16cac0741ad3c2d5f7b",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "센텔리안24",
+          "brandAlias": "Centellian24 동국제약",
+          "name": "센텔리안24 엑스퍼트 마데카 멜라 캡처 앰플 Rx",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "4188",
+          "listingUrl": "https://www.edkshop.com/product/detail.html?cate_no=901&display_group=1&product_no=4188",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:164885713d4369001f976e91",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "동아제약": {
+      "brand": "동아제약",
+      "aliases": [
+        "DONG-A PHARM",
+        "동아제약㈜"
+      ],
+      "categories": {
+        "cleanser": "파티온 All·Line·Category에 있는 폼·젤·워터·밀크 및 포도당 폼의 기존 검색 대조. 동아제약 직접 브랜드관에서 공개 목록상 추가 세안제 미발견.",
+        "toner": "파티온 노스카나인 토너·패드와 포도당 에센스 토너의 기존 검색 대조.",
+        "serum": "파티온 30ml 모공탄력 세럼 단품 1개 확인. 50ml 기존 검색 ID 및 동아제약 프로 액제 기존 ID 유지.",
+        "moisturizer": "동아제약 PRO 및 파티온 크림·로션 목록 확인. 딥-베리어 로션제는 얼굴용 사용 범위 대기."
+      },
+      "sources": [
+        {
+          "url": "https://dmall.co.kr/brand_main.html",
+          "status": "manufacturer_brand_directory_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.fation.co.kr/category/all/101/",
+          "status": "visible_numbered_pages_checked",
+          "lastPage": 5
+        },
+        {
+          "url": "https://www.fation.co.kr/category/line/102/",
+          "status": "visible_numbered_pages_checked",
+          "lastPage": 5
+        },
+        {
+          "url": "https://www.fation.co.kr/category/category/103/",
+          "status": "visible_numbered_pages_checked",
+          "lastPage": 5
+        },
+        {
+          "url": "https://www.fation.co.kr/category/glucose/160/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.fation.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A020740",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003335",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "파티온 Line·Category의 마지막 버튼이 이미지 리소스로만 열리고 5쪽 이후 경계는 확인되지 않음. 일부 조회본은 이전 시점의 목록.",
+        "동아제약·파티온 올리브영 브랜드관의 추가 분류·페이지 경계와 파티온 사이트맵을 확인하지 못함."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "동아제약",
+          "name": "딥-베리어 프로 로션제",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceProductId": "A000000263675",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263675",
+          "reason": "정식 출시는 확인. 국내 판매 정보에서 얼굴용 또는 얼굴·바디 겸용 표시 확인 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "파티온",
+          "brandAlias": "FATION 동아제약",
+          "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "857",
+          "listingUrl": "https://www.fation.co.kr/product/%ED%8C%8C%ED%8B%B0%EC%98%A8-%EB%85%B8%EC%8A%A4%EC%B9%B4%EB%82%98%EC%9D%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EB%AA%A8%EA%B3%B5%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-30ml/857/category/1/display/17/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:b135e67488e399b15899c03c",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "동화약품": {
+      "brand": "동화약품",
+      "aliases": [
+        "DONG WHA PHARM",
+        "동화약품㈜",
+        "후시다인",
+        "후시덤"
+      ],
+      "categories": {
+        "cleanser": "현행 공식몰의 후시다인·후시덤·비타비 확인. 구형 후시다인 세안제는 판매 상세를 재확인하지 못해 보류.",
+        "toner": "공식몰·제조사 화장품 안내에서 얼굴용 크림미스트 1개 확인. 구형 후시다인 밸런싱 토너의 판매 상세 보류.",
+        "serum": "공식 후시다인 브랜드 목록에서 스킨부스팅 에센스 단품 1개 확인.",
+        "moisturizer": "공식몰 수분크림 2개와 올리브영의 더마 트러블 크림 1개 확인. 비타비 크림·스팟 겔은 기존 검색 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.fusidyne.com/category/brand/56/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.fusidyne.com/category/fusidyne/65/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.fusidyne.com/category/fusiderm/69/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dw-cosmetic.com/category/%EB%B9%84%ED%83%80%EB%B9%84/67/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dw-cosmetic.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.fusidyne.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A021245",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dong-wha.co.kr/product/content.asp?b=50&s=99&t_idx=776",
+          "status": "manufacturer_line_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공식 사이트맵 및 올리브영 브랜드관의 분류별 전체 페이지 미확인.",
+        "과거 후시다인 더마 트러블 클렌저·토너의 올리브영 상세를 열었으나 일반 페이지가 나와 최근 판매 상태 및 단종 여부 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "동화약품",
+          "name": "후시다인 더마 트러블 버블 클렌저",
+          "category": "cleanser",
+          "volume": "155g",
+          "sourceProductId": "A000000189014",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189014",
+          "reason": "직접 열면 현재 상품 상세가 나오지 않아 국내 판매 상태 대조 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동화약품",
+          "name": "후시다인 더마 트러블 밸런싱 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "A000000191894",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000191894",
+          "reason": "직접 열면 현재 상품 상세가 나오지 않아 국내 판매 상태 대조 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동화약품",
+          "name": "후시드 크림",
+          "category": "moisturizer",
+          "volume": "45g",
+          "sourceProductId": "7310693011",
+          "listingUrl": "https://www.coupang.com/vp/products/7310693011",
+          "reason": "이전 국내 출시와 45g 2개 판매 기록을 확인. 최신 본품 판매 및 플러스와 리뉴얼 관계 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "동화약품",
+          "name": "후시드 크림 플러스",
+          "category": "moisturizer",
+          "volume": "45g",
+          "sourceProductId": "8862925794",
+          "listingUrl": "https://www.coupang.com/vp/products/8862925794",
+          "reason": "45g 2개 구성과 구형 후시드 크림의 리뉴얼·별도 버전 대조 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "동화약품",
+          "brandAlias": "후시다인 FUSIDYNE 후시덤 FUSIDERM",
+          "name": "후시다인 8 베리어 워터글로우 수분크림",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "364",
+          "listingUrl": "https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8B%A4%EC%9D%B8-8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%9B%8C%ED%84%B0%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-70ml/364/category/65/display/1/",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:ac05e52f447d6c80996f6a79",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동화약품",
+          "brandAlias": "후시다인 FUSIDYNE 후시덤 FUSIDERM",
+          "name": "후시덤 베리어 리페어 크림미스트",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "380",
+          "listingUrl": "https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8D%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/380/category/69/display/1/",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:878a7788133b90a2db45e7b5",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동화약품",
+          "brandAlias": "후시다인 FUSIDYNE 후시덤 FUSIDERM",
+          "name": "후시덤 베리어 리페어 수분크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "378",
+          "listingUrl": "https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8D%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-50ml/378/category/69/display/1/",
+          "stockStatus": "temporarily_out_of_stock",
+          "id": "listed:e9b3fa88e8a5264b12673f0d",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동화약품",
+          "brandAlias": "후시다인 FUSIDYNE 후시덤 FUSIDERM",
+          "name": "후시다인 더마 트러블 밸런싱 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "A000000191895",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000191895",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:761bec952ab2fc6e5ec02678",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "동화약품",
+          "brandAlias": "후시다인 FUSIDYNE 후시덤 FUSIDERM",
+          "name": "후시다인 8 베리어 스킨부스팅 에센스",
+          "category": "serum",
+          "volume": "200ml",
+          "sourceProductId": "365",
+          "listingUrl": "https://www.fusidyne.com/product/%ED%9B%84%EC%8B%9C%EB%8B%A4%EC%9D%B8-8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%97%90%EC%84%BC%EC%8A%A4-200ml/365/category/56/display/1/",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "id": "listed:cc3bb6244242db54d37d63bf",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 447,
+          "prHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T15:04:02.437Z",
+    "checkedAt": "2026-12-03T15:55:14.624Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
-    "newlyMerged": 15,
-    "productionVerified": 15,
-    "deploymentStatus": "production_verified",
-    "newPr": 445,
-    "newPrHead": "5c3923b6ca5d914e2e3c2be68432675fb9a58c86",
-    "newPrStatus": "merged_and_production_verified",
-    "newlySubmitted": 15,
+    "mainCommit": "bb306d66641caca14f1fc07004e71cad6837634a",
+    "newlyMerged": 0,
+    "productionVerified": 0,
+    "deploymentStatus": "daily_production_already_verified",
+    "newPr": 447,
+    "newPrHead": "2bc61755517934e62819fdec6eac7e6a89d98acf",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 18,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -14809,15 +15436,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "데저트에센스",
-      "도미나스",
-      "동구밭"
+      "동국제약",
+      "동아제약",
+      "동화약품"
     ],
-    "eligibleCandidates": 15,
+    "eligibleCandidates": 18,
     "identityPending": 8,
-    "pr": 445,
-    "nextBrandKey": "동국제약",
-    "merged": 15,
-    "production": 15
+    "pr": 447,
+    "nextBrandKey": "듀댑",
+    "merged": 0,
+    "production": 0
   }
 }
