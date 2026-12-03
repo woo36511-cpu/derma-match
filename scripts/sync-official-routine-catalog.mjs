@@ -1,3 +1,4 @@
+import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
@@ -1105,12 +1106,20 @@ async function main() {
   const prior = await readFile(process.env.ROUTINE_CATALOG_PREVIOUS ?? "src/data/routineLookupExpansion.json", "utf8").then(JSON.parse);
   const lastDiscovery = process.env.ROUTINE_CATALOG_PRIOR_DISCOVERY
     ? JSON.parse(await readFile(process.env.ROUTINE_CATALOG_PRIOR_DISCOVERY, "utf8")) : {};
+  const lastFormula = process.env.ROUTINE_CATALOG_PRIOR_FORMULA
+    ? JSON.parse(await readFile(process.env.ROUTINE_CATALOG_PRIOR_FORMULA, "utf8")) : {};
+  const gate = createCrawlGate(lastDiscovery.cooldowns, lastFormula.cooldowns);
   const knownIds = new Set(existing.map(p => p.id));
   const knownNames = new Set(existing.map(p => entryKey(p)));
-  const products = new Map(prior.products.map(p => [p.id, p]));
-  const brands = { ...prior.brands };
-  const discontinued = new Map();
-  const coverageByBrand = {};
+  const durable = scheduled && !process.argv.some(arg => arg.startsWith("--brands=")) && Boolean(process.env.CATALOG_CHECKPOINT_REF);
+  const products = new Map([...prior.products, ...(durable ? lastDiscovery.products ?? [] : [])].map(p => [p.id, p]));
+  const brands = { ...prior.brands, ...(durable ? lastDiscovery.brands : {}) };
+  const discontinued = new Map([...(prior.discontinued ?? []), ...(durable ? lastDiscovery.discontinued ?? [] : [])].map(p => [p.id, p]));
+  const coverageByBrand = durable ? { ...lastDiscovery.coverage } : {};
+  const completed = new Set(durable && lastDiscovery.resume?.incomplete ? lastDiscovery.resume.completed : []);
+  const checkpoint = createCatalogCheckpoint(output, "discovery", durable ? process.env.CATALOG_CHECKPOINT_REF : "");
+  let sinceSave = 0;
+  const deadline = Date.now() + 25 * 60 * 1000;
   const date = process.env.ROUTINE_CATALOG_DATE ?? new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
   const selection = process.argv.find(arg => arg.startsWith("--brands="))?.slice(9).split(",");
   const catalogStores = await loadCatalogStores(stores);
@@ -1118,18 +1127,22 @@ async function main() {
   const storesByHost = new Map();
   for (const [key, store] of Object.entries(catalogStores)) {
     if (selection && !selection.includes(key)) continue;
+    if (completed.has(key)) continue;
     const host = store.domain.toLowerCase().replace(/^(?:www|m)\./, "");
     const hostStores = storesByHost.get(host) ?? [];
     hostStores.push([key, store]);
     storesByHost.set(host, hostStores);
   }
   const queue = [...storesByHost.values()];
-  const workerCount = Math.min(queue.length, scheduled ? 12 : 4);
+  const workerCount = Math.min(queue.length, scheduled ? boundedInt(process.env.CATALOG_WORKERS, 12, 32) : 4);
   const startedAt = Date.now();
   const collectBrand = async ([key, store]) => {
     let robots = "";
     if (scheduled) {
-      try { robots = (await exec("curl", ["-fsS", "--max-time", "10", "-A", "DearSinceCatalog/1.0", `https://${store.domain}/robots.txt`], { maxBuffer: 100000 })).stdout; }
+      try {
+        const url = `https://${store.domain}/robots.txt`;
+        robots = (await gate.request(url, headers => exec("curl", ["-fsS", "--proto", "=https", "--max-time", "10", ...headers, "-A", "DearSinceCatalog/1.0", url], { maxBuffer: 100000 }))).stdout;
+      }
       catch { /* An unavailable permission file cannot enable a scheduled crawl. */ }
       if (!/^\s*(user-agent|sitemap)\s*:/im.test(robots)) {
         coverageByBrand[key] = { name: store.brand, listedPathsExhausted: false, reason: "robots_unavailable_or_unrecognized" };
@@ -1139,17 +1152,19 @@ async function main() {
     }
     const readPage = async (kind, path) => {
       const file = resolve(input, `${key}-${kind}`);
+      const url = `https://${store.domain}${path}`;
+      if ((durable && Date.now() >= deadline) || !gate.allowed(url)) return null;
       if (scheduled) await new Promise(resolve => setTimeout(resolve, 5000));
       if (refresh) {
-        try { await exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000",
-          ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", `https://${store.domain}${path}`]);
+        try { await gate.request(url, headers => exec("curl", ["-fsS", "--proto", "=https", "--max-time", "19", "--max-filesize", "10000000", ...headers,
+          ...(scheduled ? ["-A", "DearSinceCatalog/1.0"] : []), "-o", file + ".new", "--", url]));
           await writeFile(file, await readFile(file + ".new")); }
         catch { return null; }
       }
       return readFile(file).then(b => decodeBody(b, store)).catch(() => null);
     };
     const { products: fresh, coverage } = await collectStoreCatalog(key, store, readPage, robots,
-      product => discontinued.set(product.id, product), lastDiscovery.coverage?.[key]?.deferredPaths);
+      product => discontinued.set(product.id, product), [...(lastDiscovery.coverage?.[key]?.deferredPaths ?? []), ...(lastDiscovery.coverage?.[key]?.unavailablePaths ?? [])]);
     coverageByBrand[key] = { name: store.brand, ...coverage };
     if (!Object.hasOwn(stores, key) && !prior.brands?.[key]?.officialCatalogUrl && fresh.size < 2) {
       console.log(`${store.brand}: candidate pending, ${fresh.size} usable skincare listings`);
@@ -1172,22 +1187,33 @@ async function main() {
   // Brands sharing a storefront run sequentially to preserve its request pacing.
   await Promise.all(Array.from({ length: workerCount }, async () => {
     for (let hostStores; (hostStores = queue.shift()); ) {
-      for (const brand of hostStores) await collectBrand(brand);
+      for (const brand of hostStores) {
+        if (durable && Date.now() >= deadline) return;
+        await collectBrand(brand);
+        if (!durable || Date.now() < deadline) completed.add(brand[0]);
+        if (durable && ++sinceSave % 10 === 0) await checkpoint(snapshot(true));
+      }
     }
   }));
   console.log(`Official crawl: ${storesByHost.size} storefront hosts, ${workerCount} workers, ${Math.round((Date.now() - startedAt) / 1000)}s.`);
-  for (const id of discontinued.keys()) products.delete(id);
+  function snapshot(incomplete) {
   const canonical = new Map();
   for (const p of products.values()) {
-    if (getAdultFacialScopeIssue(p)) continue;
+    if (discontinued.has(p.id) || getAdultFacialScopeIssue(p)) continue;
     const key = entryKey(p);
     if (!knownIds.has(p.id) && !knownNames.has(key) && !canonical.has(key)) canonical.set(key, p);
   }
   const list = [...canonical.values()].sort((a, b) => a.id.localeCompare(b.id, "en"));
-  await writeFile(output, JSON.stringify({ market: "KR", checkedAt: date,
+  return { market: "KR", checkedAt: date,
     provenance: "official_listing_identity_only", discontinued: [...discontinued.values()],
     coverage: Object.fromEntries(Object.entries(coverageByBrand).sort()),
-    brands: Object.fromEntries(Object.entries(brands).sort()), products: list }, null, 2) + "\n");
+    brands: Object.fromEntries(Object.entries(brands).sort()), products: list,
+    ...(durable && { cooldowns: gate.snapshot(), resume: { incomplete, completed: [...completed] } }) };
+  }
+  const incomplete = durable && Object.keys(catalogStores).some(key => !completed.has(key));
+  const state = snapshot(incomplete);
+  await checkpoint(state);
+  const list = state.products;
   const indexedBrands = new Set(list.map(product => product.brand)).size;
   console.log(`${list.length} official listings across ${indexedBrands} indexed brands (${Object.keys(brands).length} with crawl metadata).`);
 }

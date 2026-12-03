@@ -1,0 +1,27 @@
+name: Catalog discovery watchdog
+on:
+  schedule:
+    - cron: '43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: catalog-discovery-watchdog
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Recover missing or failed scheduled run
+        run: |
+          set -euo pipefail
+          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/brand-discovery-watch.yml/runs?branch=main&per_page=30")
+          if jq -e 'any(.workflow_runs[]; .status != "completed")' <<< "$runs" >/dev/null; then exit 0; fi
+          cutoff=$(date -u -d '90 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          if jq -e --arg cutoff "$cutoff" 'any(.workflow_runs[]; .conclusion == "success" and .updated_at >= $cutoff)' <<< "$runs" >/dev/null; then exit 0; fi
+          gh workflow run brand-discovery-watch.yml --repo "$GITHUB_REPOSITORY" --ref main

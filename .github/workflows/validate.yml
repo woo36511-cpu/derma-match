@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: '22'
       - name: Check official and discovered product review inputs
-        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
+        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs scripts/catalog-resilience.test.mjs
 
   react-regression:
     runs-on: ubuntu-latest
