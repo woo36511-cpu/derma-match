@@ -23,7 +23,7 @@ test.each([
   const entry = getRoutineLookupProduct(id);
   const query = volume ? name + " " + volume : name;
   expect(entry).toMatchObject({ id, category, listingUrl, listingOnly: true, formulaVerified: false });
-  if (volume) expect(entry.volume).toBe(volume);
+  expect(entry.volume).toBe(volume ?? undefined);
   expect(exactRoutineLookupProducts(query, category)).toEqual([entry]);
   expect(searchRoutineProducts(query, 12, false, [category]).matches).toContain(entry);
   expect(searchRoutineProducts(query, 12, false, ["sunscreen"]).matches).not.toContain(entry);
