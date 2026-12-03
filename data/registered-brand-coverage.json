@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T01:13:27.454Z",
-  "baseCommit": "21f7108e007c4650cf0026ba1f2b25070aa8fb81",
+  "updatedAt": "2026-12-03T01:49:32.445Z",
+  "baseCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "눅스",
+  "nextBrandKey": "뉴트로지나",
   "counts": {
     "queue": 475,
-    "brandsChecked": 23,
+    "brandsChecked": 26,
     "brandsFullyCovered": 0,
-    "newCandidates": 17,
-    "pendingPublication": 0
+    "newCandidates": 9,
+    "pendingPublication": 9
   },
   "brands": {
     "비오투름": {
@@ -6463,20 +6463,340 @@
         "공식 클렌저·전체 목록에 명시적인 다음 페이지 없음. 공개 사이트맵과 판매처 안내를 확인했지만 네이버 공식 판매관 전체 및 실제 마지막 페이지는 미확인."
       ],
       "candidates": []
+    },
+    "눅스": {
+      "brand": "눅스",
+      "aliases": [
+        "NUXE"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "베리로즈 무스폼 150ml 확인. 기존 리뉴얼 오일 150ml·밀크 200ml·레브드미엘 젤 ID 유지. 이전 미셀라 오일은 동일성 대기.",
+        "toner": "베리로즈 리프레쉬 토너 200ml 본품 확인. 소형 오일 증정은 제외.",
+        "serum": "슈퍼 세럼 10 30ml 확인. 기존 프로디쥬스 부스트 30ml 검색 ID 유지.",
+        "moisturizer": "올리브영에서 기존 등록된 맨·부스트 크림·레브드미엘 상품과 대조. 크렘프레쉬의 현행 국내 SKU 및 전체 목록 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.nuxe.co.kr/",
+          "status": "http_503",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.knucos.com/",
+          "status": "http_503",
+          "lastPage": null
+        },
+        {
+          "url": "https://brand.naver.com/nuxe",
+          "status": "access_restricted",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000486",
+          "status": "brand_featured_products_checked_full_listing_unconfirmed",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.29cm.co.kr/store/brand/53789",
+          "status": "public_brand_page_no_products",
+          "lastPage": 1
+        },
+        {
+          "url": "https://emart.ssg.com/disp/brandShop.ssg?brandId=2011009145",
+          "status": "some_public_products_checked",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.gmarket.co.kr/n/minishop/uriage/sellerinfo",
+          "status": "local_importer_identity_checked",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "한국 공식 사이트와 수입사 사이트 응답 503. 네이버 브랜드몰 robots 차단.",
+        "올리브영 브랜드관 전체상품은 상품 목록과 다음 페이지가 공개 화면에서 확인되지 않음. SSG 전체 마지막 페이지 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:d2f835e8a15ac1a3b9a6faa5",
+          "name": "눅스 베리로즈 리프레쉬 토너",
+          "brand": "눅스",
+          "brandAlias": "NUXE",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000218716",
+          "sourceProductId": "A000000218716",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:b55e3f913259ba40c7a071f7",
+          "name": "눅스 슈퍼 세럼 10",
+          "brand": "눅스",
+          "brandAlias": "NUXE",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000181633",
+          "sourceProductId": "A000000181633",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:510a7df2b4d8f1786867399e",
+          "name": "눅스 베리로즈 무스폼 클렌저",
+          "brand": "눅스",
+          "brandAlias": "NUXE",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=2097001756416",
+          "sourceProductId": "2097001756416",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "out_of_stock_reason_unspecified",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://minishop.gmarket.co.kr/hmallcom/List?Category=200000310",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "brand": "눅스",
+          "sourceProductId": "A000000139961",
+          "name": "눅스 베리로즈 미셀라 클렌징 오일",
+          "volume": "150ml",
+          "category": "cleanser",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000139961",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "기존 리뉴얼 150ml A000000254329와 구판·리뉴얼 전후 동일성 확인 대기."
+        }
+      ]
+    },
+    "뉴라덤": {
+      "brand": "뉴라덤",
+      "aliases": [
+        "NEURADERM",
+        "메디톡스 뉴라덤"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 베이직더마 마지막 페이지에서 카밍 폼 클렌저, 국내 공식 판매관의 100ml 확인.",
+        "toner": "뉴로락토 토너와 국내 리뉴얼 딥카밍 미스트를 확인. 공식 사이트 카밍 미스트 32는 별도 추가하지 않음.",
+        "serum": "코어타임 앰플 50ml와 시너지 에센스 155ml 확인. 기존 15ml ID 유지. 락토 세럼은 실제 판매처 직접 단품 확인 대기.",
+        "moisturizer": "뉴로락토 모이스처라이저 80ml 확인. 기존 더마크림 100g ID 유지. 크림 MD는 의료기기로 제외. 페이셜밤은 얼굴 보습 크림 분류 재확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://neuraderm.kr/products",
+          "status": "public_product_index",
+          "lastPage": 1
+        },
+        {
+          "url": "https://neuraderm.kr/products/clinicderma?cate_no=45&page=2",
+          "status": "last_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://neuraderm.kr/products/basicderma?cate_no=47",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://neuraderm.kr/sitemap.xml",
+          "status": "public_sitemap_unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.gmarket.co.kr/n/brandshop/neuraderm",
+          "status": "visible_brand_grid_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://stores.auction.co.kr/NEURADERM/List?DisplayType=None&SortType=MostPopular",
+          "status": "public_store_first_page_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 응답을 확인하지 못함. 옥션 및 추가 판매처 전수 미확인.",
+        "클리닉 전용 스킨부스터는 얼굴에 바르는 성인 화장품·공개 국내 판매 조건이 확인되기 전 보류."
+      ],
+      "candidates": [
+        {
+          "id": "listed:bf7d0d64984b4ec5bb23a940",
+          "name": "뉴라덤 약산성 카밍 폼 클렌저",
+          "brand": "뉴라덤",
+          "brandAlias": "NEURADERM 메디톡스",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://neuraderm.kr/product/detail.html?product_no=31",
+          "sourceProductId": "31",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "retail_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://www.gmarket.co.kr/n/brandshop/neuraderm",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:3db19837923af8413b7a7473",
+          "name": "뉴라덤 뉴로락토 토너",
+          "brand": "뉴라덤",
+          "brandAlias": "NEURADERM 메디톡스",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://neuraderm.kr/product/detail.html?product_no=27",
+          "sourceProductId": "27",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "retail_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://www.coupang.com/vp/products/7232388323",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:6a1acba9574b67a08fd26b5d",
+          "name": "뉴라덤 딥카밍 미스트",
+          "brand": "뉴라덤",
+          "brandAlias": "NEURADERM 메디톡스",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://www.coupang.com/vp/products/7201530959",
+          "sourceProductId": "7201530959",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "retail_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://medytox.com/ko/media/news/1936",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:1fb79ca4e5a7c8e10ec30987",
+          "name": "뉴라덤 코어타임 앰플",
+          "brand": "뉴라덤",
+          "brandAlias": "NEURADERM 메디톡스",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.musinsa.com/products/7565653",
+          "sourceProductId": "7565653",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "retail_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://www.gmarket.co.kr/n/brandshop/neuraderm",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:11683c1c7e1fda13278057b3",
+          "name": "뉴라덤 코어타임 시너지 에센스",
+          "brand": "뉴라덤",
+          "brandAlias": "NEURADERM 메디톡스",
+          "category": "serum",
+          "volume": "155ml",
+          "listingUrl": "https://www.kurly.com/goods/1001529631",
+          "sourceProductId": "1001529631",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "retail_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://neuraderm.kr/product/detail.html?product_no=115",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "id": "listed:6cd5c0bb42c9634f92e199d3",
+          "name": "뉴라덤 뉴로락토 모이스처라이저",
+          "brand": "뉴라덤",
+          "brandAlias": "NEURADERM 메디톡스",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://www.musinsa.com/products/3787187",
+          "sourceProductId": "3787187",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "retail_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "evidenceUrl": "https://neuraderm.kr/product/detail.html?product_no=29",
+          "registration": "pr_open",
+          "pr": 418,
+          "prHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f"
+        },
+        {
+          "brand": "뉴라덤",
+          "sourceProductId": "28",
+          "name": "뉴라덤 뉴로락토 세럼",
+          "volume": "50ml",
+          "category": "serum",
+          "listingUrl": "https://neuraderm.kr/product/detail.html?product_no=28",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "identity_pending",
+          "reason": "제조사 제품은 확인했으나 현행 50ml 직접 판매 상품 고시 확인 대기."
+        }
+      ]
+    },
+    "뉴베리프": {
+      "brand": "뉴베리프",
+      "aliases": [
+        "NEUVELIF"
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "categories": {
+        "cleanser": "전체 제품 2개 중 말차 디퍼핑 클렌징 밀크 300ml는 기존 ID listed:2d86b91c5ed2f760613de7d5 유지.",
+        "toner": "공식 2개 목록에서 해당 없음.",
+        "serum": "공식 2개 목록에서 해당 없음.",
+        "moisturizer": "공식 2개 목록에서 해당 없음. 백합 리커버리 선크림 제외."
+      },
+      "sources": [
+        {
+          "url": "https://neuvelif.com/products/",
+          "status": "official_complete_product_list",
+          "lastPage": 1
+        },
+        {
+          "url": "https://neuvelif.com/sitemap.xml",
+          "status": "public_sitemap_unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://neuvelif.com/faq/",
+          "status": "official_domestic_stockists_identified",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "네이버·쿠팡·G마켓·화해·카카오톡 판매관의 전체 목록은 미확인. 공식 전체 상품 범위는 확인."
+      ],
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T01:13:27.454Z",
+    "checkedAt": "2026-12-03T01:49:32.445Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "21f7108e007c4650cf0026ba1f2b25070aa8fb81",
-    "newlyMerged": 17,
+    "mainCommit": "b3f028e06fa9e7ea739dd476b5fa4d14337b5e9d",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 416,
-    "newPrHead": "6289e2a37d3c61f0276cd236a2e053bd62d22894",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 17,
+    "newPr": 418,
+    "newPrHead": "4c50360bdc296467c95b4f2aa40c061dc5d2b84f",
+    "newPrStatus": "open",
+    "newlySubmitted": 9,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "21f7108e007c4650cf0026ba1f2b25070aa8fb81",
@@ -6517,15 +6837,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "네오젠",
-      "네이처리퍼블릭",
-      "노마디아"
+      "눅스",
+      "뉴라덤",
+      "뉴베리프"
     ],
-    "eligibleCandidates": 17,
-    "identityPending": 4,
-    "pr": 416,
-    "nextBrandKey": "눅스",
-    "merged": 17,
+    "eligibleCandidates": 9,
+    "identityPending": 2,
+    "pr": 418,
+    "nextBrandKey": "뉴트로지나",
+    "merged": 0,
     "production": 0
   }
 }
