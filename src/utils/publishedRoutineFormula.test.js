@@ -218,3 +218,14 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "1ml" }, Date.parse(formula.checkedAt))).toBeNull();
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test("the Korean SKIN1004 ampoule foam declaration remains attached to its existing 125ml lookup", () => {
+  const id = "lookup:skin1004:272";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  expect(product).toMatchObject({ id, category: "cleanser", volume: "125ml" });
+  expect(searchRoutineProducts(product.name, 12, false, ["cleanser"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))?.ingredients).toHaveLength(23);
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, Date.parse(formula.checkedAt))).toBeNull();
+  expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
+});
