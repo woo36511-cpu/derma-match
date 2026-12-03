@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T16:53:06.873Z",
-  "baseCommit": "523373bd3025fc28234e449c486d2c151911517a",
+  "updatedAt": "2026-12-03T17:45:54.667Z",
+  "baseCommit": "e3f49572fcb4ee3d60fb09e48170535b249e2875",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "디마프",
+  "nextBrandKey": "디에이브",
   "counts": {
     "queue": 475,
-    "brandsChecked": 71,
+    "brandsChecked": 74,
     "brandsFullyCovered": 0,
-    "newCandidates": 13,
-    "pendingPublication": 0
+    "newCandidates": 10,
+    "pendingPublication": 10
   },
   "brands": {
     "비오투름": {
@@ -15908,20 +15908,417 @@
           "mergeCommit": "1c00f6b669a5cd548037965c4f1554dd3f9d28bc"
         }
       ]
+    },
+    "디마프": {
+      "brand": "디마프",
+      "aliases": [
+        "DEMAF",
+        "De:maf"
+      ],
+      "categories": {
+        "cleanser": "공식 전체상품 및 세안 카테고리에서 라이스 젤·아임쏘젤리 오일·크리미 밀크 기존 검색 유지.",
+        "toner": "공식 전체상품에 독립 얼굴용 토너 고시 없음. 국내 유통처의 토너 전체 범위 미확인.",
+        "serum": "퍼스트 세럼·앰플 공식 카테고리에서 판테놀 10%, 그린 시카 포어, EGF 펩타이드 후보 확인. 30%와 오리지널은 기존 ID 유지.",
+        "moisturizer": "수분 잠금 장벽 크림 목록에서 크림스컴트루 라이트 50ml 신규 확인. 기존 일반 장벽 크림과 별도 SKU."
+      },
+      "sources": [
+        {
+          "url": "https://demaf.kr/product/list.html?cate_no=464",
+          "status": "visible_all_pages_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://demaf.kr/product/list.html?cate_no=465",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://demaf.kr/product/list.html?cate_no=470",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://demaf.kr/product/list.html?cate_no=471",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://demaf.kr/product/list.html?cate_no=472",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://demaf.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getMCategoryList.do?dispCatNo=90000010008&fltDispCatNo=A020151",
+          "status": "retailer_brand_pagination_unconfirmed",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263028",
+          "status": "retailer_existing_item_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 직접 수집기 robots 응답 미확인. 공개 공식 목록에서 끝 페이지를 확인.",
+        "올리브영 브랜드관의 끝 페이지 및 전체 네 종류 범위 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "디마프",
+          "name": "퍼스트 세럼 만능기초 라이트",
+          "category": "serum",
+          "volume": "155ml",
+          "sourceProductId": "10241",
+          "listingUrl": "https://demaf.kr/product/detail.html?product_no=10241",
+          "reason": "공식 라이트 SKU와 기존 올리브영 A000000263028 기획 본품의 버전 표기 대기. 공식 450ml 리필과 오리지널 본품은 기존 검색 유지.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": [
+        {
+          "id": "listed:f277261bf7d9361be2b8762d",
+          "name": "디마프 판테놀 10% 앰플",
+          "brand": "디마프",
+          "brandAlias": "De:maf DEMAF",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://demaf.kr/product/detail.html?product_no=10238",
+          "sourceProductId": "10238",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:89050d2565c21d63a1563b6e",
+          "name": "디마프 그린 시카 포어 앰플",
+          "brand": "디마프",
+          "brandAlias": "De:maf DEMAF",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://demaf.kr/product/detail.html?product_no=10190",
+          "sourceProductId": "10190",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:046a416f97e5d735303024b1",
+          "name": "디마프 EGF 펩타이드 앰플",
+          "brand": "디마프",
+          "brandAlias": "De:maf DEMAF",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://demaf.kr/product/detail.html?product_no=10071",
+          "sourceProductId": "10071",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:4a18ad450ade6f9713d843cc",
+          "name": "디마프 크림스컴트루 장벽 크림 라이트",
+          "brand": "디마프",
+          "brandAlias": "De:maf DEMAF",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://demaf.kr/product/detail.html?product_no=10255",
+          "sourceProductId": "10255",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "디어도어": {
+      "brand": "디어도어",
+      "aliases": [
+        "DEAR DOER",
+        "deardoer"
+      ],
+      "categories": {
+        "cleanser": "공식 FACE·팩/클렌징에서 율무 라이스 클레이 팩 클렌저 100ml 후보 확인. 기존 2종 택1과 겹칠 수 있는 대즐링·브레이크 클렌저 ID 유지.",
+        "toner": "공식 패드 카테고리 2건 확인. 대즐링 비타민C 패드 및 브레이크 PDRN 레티놀 패드.",
+        "serum": "공식 에센스/세럼 목록에서 대즐링 퀵 버블세럼 110ml 확인.",
+        "moisturizer": "공식 전체상품 및 FACE 7개에서 얼굴용 크림·보습로션 미발견. 바디로션 제외. 다른 국내 출처 범위 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://deardoer.kr/product/list.html?cate_no=60",
+          "status": "visible_all_pages_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://deardoer.kr/category/face/70/",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://deardoer.kr/product/list.html?cate_no=74",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://deardoer.kr/product/list.html?cate_no=75",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://deardoer.kr/product/list.html?cate_no=84",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://deardoer.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226689",
+          "status": "retailer_existing_item_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 직접 수집기 robots 응답 미확인. 공식 전체·FACE·관련 유형을 공개 목록으로 확인.",
+        "올리브영의 2종 옵션 상세 및 전체 브랜드관 범위 미확인."
+      ],
+      "comparisonPending": [],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": [
+        {
+          "id": "listed:46698bd6a59e54c81a31f0a5",
+          "name": "디어도어 더 히든 율무 라이스 클레이 팩 클렌저",
+          "brand": "디어도어",
+          "brandAlias": "deardoer",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://deardoer.kr/product/detail.html?product_no=164",
+          "sourceProductId": "164",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:5da0b965cefb32bb7140d248",
+          "name": "디어도어 대즐링 비타민 피디알엔 스킨부스터 퀵 버블세럼",
+          "brand": "디어도어",
+          "brandAlias": "deardoer",
+          "category": "serum",
+          "volume": "110ml",
+          "listingUrl": "https://deardoer.kr/product/detail.html?product_no=115",
+          "sourceProductId": "115",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:d7ab947b687007f1ec23f2b8",
+          "name": "디어도어 대즐링 비타트리 비타민C 세럼 패드",
+          "brand": "디어도어",
+          "brandAlias": "deardoer",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://deardoer.kr/product/detail.html?product_no=116",
+          "sourceProductId": "116",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:b66ca1f05ee059ff1f0bfd44",
+          "name": "디어도어 브레이크 PDRN 레티놀 세럼 패드",
+          "brand": "디어도어",
+          "brandAlias": "deardoer",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://deardoer.kr/product/detail.html?product_no=117",
+          "sourceProductId": "117",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "디어클레어스": {
+      "brand": "디어클레어스",
+      "aliases": [
+        "클레어스",
+        "Dear, Klairs",
+        "Klairs"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저와 전체상품에서 젠틀 블랙·리치 모이스트·비타민 팩 클렌저 기존 ID 유지. 소용량 기획 중복 제외.",
+        "toner": "공식 토너·패드·미스트 및 전체상품에서 기존 토너·패드·미스트 대조.",
+        "serum": "공식 세럼/에센스/팩 및 전체상품에서 프레쉴리 쥬스드 비타민 드롭 35ml, 펀더멘탈 워터리 오일 드롭 50ml 확인.",
+        "moisturizer": "공식 크림 및 전체상품에서 카밍·수딩·이지에프 프로 크림 등 기존 항목 확인. 마스크·묶음 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.klairs.co.kr/product/list.html?cate_no=23",
+          "status": "visible_all_pages_checked",
+          "lastPage": 5
+        },
+        {
+          "url": "https://www.klairs.co.kr/product/list.html?cate_no=25",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.klairs.co.kr/product/list.html?cate_no=43",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.klairs.co.kr/product/list.html?cate_no=26",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.klairs.co.kr/product/list.html?cate_no=27",
+          "status": "visible_category_pages_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.klairs.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005419",
+          "status": "retailer_existing_item_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 직접 수집기 robots 응답 미확인. 공개 공식 전체상품 5페이지와 네 유형의 목록을 확인.",
+        "허용 판매처 올리브영의 네 분류 전체 재고·옵션 및 브랜드관 마지막 페이지 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "디어클레어스",
+          "name": "미드나잇 블루 유스 액티베이팅 드롭",
+          "category": "serum",
+          "volume": "20ml×2",
+          "sourceProductId": null,
+          "listingUrl": "https://www.klairs.co.kr/product/list.html?cate_no=43",
+          "reason": "공식 20ml 2개 구성과 기존 올리브영 30ml 검색 품목의 버전 대조 및 20ml 단품 근거 대기.",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": [
+        {
+          "id": "listed:575701220b90a14c992aa79b",
+          "name": "클레어스 프레쉴리 쥬스드 비타민 드롭",
+          "brand": "디어클레어스",
+          "brandAlias": "클레어스 Dear, Klairs",
+          "category": "serum",
+          "volume": "35ml",
+          "listingUrl": "https://klairs.co.kr/product/detail.html?product_no=23",
+          "sourceProductId": "23",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:e37ab4399cd8ecfb9c0e1040",
+          "name": "클레어스 펀더멘탈 워터리 오일 드롭",
+          "brand": "디어클레어스",
+          "brandAlias": "클레어스 Dear, Klairs",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://klairs.co.kr/product/detail.html?product_no=39",
+          "sourceProductId": "39",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 451,
+          "prHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T16:53:06.870Z",
+    "checkedAt": "2026-12-03T17:45:54.667Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "1c00f6b669a5cd548037965c4f1554dd3f9d28bc",
-    "newlyMerged": 13,
+    "mainCommit": "e3f49572fcb4ee3d60fb09e48170535b249e2875",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 449,
-    "newPrHead": "17f69f6d8a23a484ad0b916ded2afec9eac91799",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 13,
+    "newPr": 451,
+    "newPrHead": "74c4bb316677d274a2946b2f04f287870ecf5b21",
+    "newPrStatus": "waiting_on_ci",
+    "newlySubmitted": 10,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
     "mergeCommit": "1c00f6b669a5cd548037965c4f1554dd3f9d28bc",
@@ -15975,15 +16372,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "듀댑",
-      "듀이트리",
-      "디마르3"
+      "디마프",
+      "디어도어",
+      "디어클레어스"
     ],
-    "eligibleCandidates": 13,
-    "identityPending": 3,
-    "pr": 449,
-    "nextBrandKey": "디마프",
-    "merged": 13,
+    "eligibleCandidates": 10,
+    "identityPending": 2,
+    "pr": 451,
+    "nextBrandKey": "디에이브",
+    "merged": 0,
     "production": 0
   }
 }
