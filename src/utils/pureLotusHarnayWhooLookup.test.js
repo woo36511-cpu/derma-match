@@ -37,6 +37,8 @@ test.each([
   ["listed:764bd84600c05755e695403a","더후 공진향설 브라이트닝 파워 크림","moisturizer","50ml","https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=659"],
   ["listed:3c4913928672b5d339fc37e3","더후 진율향 안티 링클 인리칭 크림","moisturizer","50ml","https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=711"],
   ["listed:86ec3fcd86ed2f47f805c307","더후 천율단 화율 크림","moisturizer","60ml","https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=211"],
+  ["listed:c0da9d167df102041b61d2cb","더퓨어로터스 제주 연꽃잎 & 레몬 미스트","toner","80ml","https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000018"],
+  ["listed:e13393c497454d05507af7be","더퓨어로터스 제주 연꽃잎 & 동백 미스트","toner","80ml","https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000019"],
 ])("the domestic listing %s remains a stable search and routine entry", (id, name, category, volume, listingUrl) => {
   const entry = getRoutineLookupProduct(id);
   const query = name + " " + volume;
