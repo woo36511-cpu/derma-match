@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T11:58:56.497Z",
+  "updatedAt": "2026-12-03T12:44:10.738Z",
   "baseCommit": "da11674d298110a0d6ccd2ff35e12ac9449f9ff8",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "더스킨하우스",
+  "nextBrandKey": "더퓨어로터스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 56,
+    "brandsChecked": 59,
     "brandsFullyCovered": 0,
-    "newCandidates": 17,
-    "pendingPublication": 0
+    "newCandidates": 8,
+    "pendingPublication": 8
   },
   "brands": {
     "비오투름": {
@@ -12064,23 +12064,445 @@
           "mergeCommit": "da11674d298110a0d6ccd2ff35e12ac9449f9ff8"
         }
       ]
+    },
+    "더스킨하우스": {
+      "brand": "더스킨하우스",
+      "aliases": [
+        "THE SKIN HOUSE",
+        "The Skin House",
+        "더 스킨하우스"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저 1쪽과 전체상품 1~3쪽 대조. 라이스 액티브 워터와 포어 퓨리파잉 폼은 기존 SKU 621·622.",
+        "toner": "공식 토너 1쪽의 엑소 피디알앤·링클 슈프림·마린 액티브·닥터 클리어 및 미스트는 기존 ID 유지.",
+        "serum": "공식 전체상품에서 히알루로닉 6000 앰플 595 단품 확인. 에센스/앰플 분류의 과거 로즈 헤븐·바이탈 브라이트 세럼 상세는 응답 불가.",
+        "moisturizer": "공식 크림·에멀전/로션·프리미엄 크림 확인. 그린티 콜라겐 크림 585 단품 누락. 마린 액티브 에멀전은 공식 세트에 표시되어 단품 여부 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.theskinhouse.co.kr/category/%EC%A0%84%EC%B2%B4%EB%B3%B4%EA%B8%B0/24/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 3
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=61",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=62",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=103",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=55",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=63",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=71",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=79",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=80",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/product/list.html?cate_no=78",
+          "status": "category_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.theskinhouse.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.coupang.com/np/products/brand-shop?brandName=%EB%8D%94%EC%8A%A4%ED%82%A8%ED%95%98%EC%9A%B0%EC%8A%A4",
+          "status": "indexed_snapshot_live_unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵과 쿠팡 브랜드관 직접 응답 오류. 쿠팡 전체 페이지 및 다른 국내 판매처 미확인.",
+        "로즈 헤븐 세럼 50ml·바이탈 브라이트 세럼 30ml은 과거 분류 페이지에 노출되나 상세 및 현재 국내 판매 상태 확인 불가. 새 공식 분류에는 보이지 않음.",
+        "마린 액티브 에멀전은 세트 본품 사진·정확한 단품 상품 ID·국내 판매처 대조 대기."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:ecff69d95feb6a6d2d665a4a",
+          "brand": "더스킨하우스",
+          "brandAlias": "THE SKIN HOUSE",
+          "name": "더스킨하우스 그린티 콜라겐 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.theskinhouse.co.kr/product/%ED%94%BC%EB%B6%80%EC%A7%84%EC%A0%95-%EC%A3%BC%EB%A6%84%EA%B0%9C%EC%84%A0%EA%B7%B8%EB%A6%B0%ED%8B%B0-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC-50ml/585/category/63/display/1/",
+          "sourceProductId": "585",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:7036fce673b1f6e07a3369d5",
+          "brand": "더스킨하우스",
+          "brandAlias": "THE SKIN HOUSE",
+          "name": "더스킨하우스 히알루로닉 6000 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.theskinhouse.co.kr/product/%EC%88%98%EB%B6%84-%EB%BF%9C%EB%BF%9C-%EC%95%B0%ED%94%8C%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-6000-%EC%95%B0%ED%94%8C-30ml/595/category/24/display/1/",
+          "sourceProductId": "595",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더파이에센셜": {
+      "brand": "더파이에센셜",
+      "aliases": [
+        "더파이",
+        "더파이 에센셜",
+        "THE PHI",
+        "The Phi Essential"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 1쪽의 선플라워 오일·시카베타 앰플투폼은 두 기존 올리브영 ID 유지.",
+        "toner": "공식 스킨케어·전체상품에서 별도 토너 확인되지 않음. 시카알란 퍼스트 에센스는 기존 에센스 ID 유지.",
+        "serum": "공식 스킨케어에서 레티노치올 타이트닝 세럼 75 단품 확인. 공식 품절 표기 및 단종 미확인.",
+        "moisturizer": "공식 스킨케어 베타시토 보습장벽 크림 79 단품 확인. 히알루론산 플러스는 기존 올리브영 수분 장벽 크림과 리뉴얼 동일성 대기."
+      },
+      "sources": [
+        {
+          "url": "https://thephi.co.kr/category/SHOP/63/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thephi.co.kr/category/CLEANSING/70/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thephi.co.kr/category/SKIN-CARE/77/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thephi.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003819",
+          "status": "retailer_brand_navigation_rendered_no_full_product_count",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 응답 오류. 올리브영 브랜드관 전체상품 목록은 동적이고 마지막 페이지 미확인.",
+        "공식 히알루론산 수분크림 플러스의 복수 스토어 SKU와 기존 올리브영 용량 일치 상품의 리뉴얼 관계 확인 필요."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더파이에센셜",
+          "name": "더파이 히알루론산 수분크림 플러스",
+          "sourceProductId": "154",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://thephi.co.kr/product/detail.html?product_no=154",
+          "reason": "공식 154·93과 기존 올리브영 A000000163761의 같은 용량 리뉴얼 여부 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "alternateSourceProductId": "93",
+          "existingLookupId": "listed:3c1af80d2d322dc58c323694"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:d9ef563ef41e568b7c1d0432",
+          "brand": "더파이에센셜",
+          "brandAlias": "더파이 THE PHI",
+          "name": "더파이 베타시토 보습장벽 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thephi.co.kr/product/%EB%94%94%EB%A0%89%ED%84%B0%ED%8C%8C%EC%9D%B4-made-%EB%8D%94%ED%8C%8C%EC%9D%B4-%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0-%EB%B3%B4%EC%8A%B5%EC%9E%A5%EB%B2%BD-%ED%81%AC%EB%A6%BC-50ml/79/category/77/display/1/",
+          "sourceProductId": "79",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:e336364fd9d3e27af6dc9070",
+          "brand": "더파이에센셜",
+          "brandAlias": "더파이 THE PHI",
+          "name": "더파이 레티노치올 타이트닝 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://thephi.co.kr/product/%EB%94%94%EB%A0%89%ED%84%B0%ED%8C%8C%EC%9D%B4-made-%EB%8D%94%ED%8C%8C%EC%9D%B4-%EB%A0%88%ED%8B%B0%EB%85%B8%EC%B9%98%EC%98%AC-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/75/category/77/display/1/",
+          "sourceProductId": "75",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더페이스샵": {
+      "brand": "더페이스샵",
+      "aliases": [
+        "THE FACE SHOP",
+        "The Face Shop",
+        "더 페이스 샵"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 상위 목록 24/36 및 폼·크림·오일·워터·밤/로션/젤 하위 목록 확인. 미감수 브라이트 클렌징 로션 AF018105 단품 확인. 클렌징 티슈 동일성 대기.",
+        "toner": "공식 스킨 16/16·미스트 목록 확인. 오트 판테놀 보습 장벽 토너 AF017840 신규.",
+        "serum": "공식 에센스/앰플 21/21 확인. 올티밋 판테놀 1% 세럼 AF016704 신규, 기존 나이아신아마이드 등 ID 유지.",
+        "moisturizer": "공식 로션 13/13·크림 20/20 확인. 오트 판테놀 보습 장벽 로션 AF017841 신규. 닥터벨머 데일리리페어 모이스처라이저는 기존 별도 브랜드 표기의 검색 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=7",
+          "status": "dynamic_load_more_not_retrieved",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=9",
+          "status": "dynamic_load_more_not_retrieved",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=49",
+          "status": "listed_count_matches_visible",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=50",
+          "status": "listed_count_matches_visible",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=51",
+          "status": "listed_count_matches_visible",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=52",
+          "status": "listed_count_matches_visible",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=83",
+          "status": "listed_count_matches_visible",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=55",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=77",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=79",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=80",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/mall/product/category.jsp?cate_seq=81",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thefaceshop.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A011912",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "공식 스킨케어·클렌징 ‘상품 더보기’에서 새 페이지가 반환되지 않음. 상위 목록 잔여 상품·공개 사이트맵과 올리브영 브랜드관 전체 범위 미확인.",
+        "공식 카테고리에 잡힌 판테놀 크림·알로에 세럼 등 개별 SKU, 판매 용량 및 기존 ID 후속 대조."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더페이스샵",
+          "name": "더페이스샵 석류 엔 콜라겐 볼륨탄력 크림",
+          "sourceProductId": "AF018056",
+          "category": "moisturizer",
+          "volume": null,
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF018056",
+          "reason": "공식 상품 상세의 용량이 본문에 없으며 50ml와 LG생활건강 100ml 판매 페이지가 별도로 확인됨. 공식 SKU의 용량 매칭 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더페이스샵",
+          "name": "더페이스샵 미감수 브라이트 클렌징 티슈",
+          "sourceProductId": "A000000267405",
+          "category": "cleanser",
+          "volume": "50매",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267405",
+          "reason": "올리브영 신·구 SKU의 리뉴얼/동일 품목 여부 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "alternateSourceProductId": "A000000200463"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:3b31f482e7ebe013ae6ab0ed",
+          "brand": "더페이스샵",
+          "brandAlias": "THE FACE SHOP",
+          "name": "더페이스샵 오트 판테놀 보습 장벽 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF017840",
+          "sourceProductId": "AF017840",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:1d606cf1a697c7a6385b3570",
+          "brand": "더페이스샵",
+          "brandAlias": "THE FACE SHOP",
+          "name": "더페이스샵 오트 판테놀 보습 장벽 로션",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.thefaceshop.com/m/mall/product/product-view.jsp?dpid=AF017841",
+          "sourceProductId": "AF017841",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:bedef48d349d7d6099e5fabd",
+          "brand": "더페이스샵",
+          "brandAlias": "THE FACE SHOP",
+          "name": "더페이스샵 올티밋 판테놀 1% 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF016704",
+          "sourceProductId": "AF016704",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:6c01a03a8331f17368a374a5",
+          "brand": "더페이스샵",
+          "brandAlias": "THE FACE SHOP",
+          "name": "더페이스샵 미감수 브라이트 클렌징 로션",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://www.thefaceshop.com/m/mall/product/product-view.jsp?dpid=AF018105",
+          "sourceProductId": "AF018105",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 441,
+          "prHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T11:58:56.497Z",
+    "checkedAt": "2026-12-03T12:44:10.738Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "da11674d298110a0d6ccd2ff35e12ac9449f9ff8",
-    "newlyMerged": 17,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 439,
-    "newPrHead": "8ab6edcce2636e171ccda8a29fdb0d9ca6cbe940",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 17,
+    "newPr": 441,
+    "newPrHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 8,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
-    "mergeCommit": "da11674d298110a0d6ccd2ff35e12ac9449f9ff8",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -12118,15 +12540,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "더모라",
-      "더바디샵",
-      "더샘"
+      "더스킨하우스",
+      "더파이에센셜",
+      "더페이스샵"
     ],
-    "eligibleCandidates": 17,
-    "identityPending": 5,
-    "pr": 439,
-    "nextBrandKey": "더스킨하우스",
-    "merged": 17,
+    "eligibleCandidates": 8,
+    "identityPending": 3,
+    "pr": 441,
+    "nextBrandKey": "더퓨어로터스",
+    "merged": 0,
     "production": 0
   }
 }
