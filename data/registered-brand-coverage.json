@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T12:46:40.774Z",
-  "baseCommit": "e10959808a5947681891c97c01a9ef118306cc44",
+  "updatedAt": "2026-12-03T13:52:26.297Z",
+  "baseCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "더퓨어로터스",
+  "nextBrandKey": "데저트에센스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 59,
+    "brandsChecked": 62,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
-    "pendingPublication": 0
+    "newCandidates": 33,
+    "pendingPublication": 33
   },
   "brands": {
     "비오투름": {
@@ -12504,23 +12504,859 @@
           "mergeCommit": "e10959808a5947681891c97c01a9ef118306cc44"
         }
       ]
+    },
+    "더퓨어로터스": {
+      "brand": "더퓨어로터스",
+      "aliases": [
+        "THE PURE LOTUS",
+        "더 퓨어 로터스"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 2개. 기존 오일투폼 ID 유지, 보태니컬 pH 밸런싱 200ml 단품 확인.",
+        "toner": "공식 토너 1개. 연꽃발효 토너 200ml 확인.",
+        "serum": "공식 에센스·세럼 3개. 연꽃발효 컨센트레이트 80ml 확인, 기존 에센스와 알로에 세럼 ID 유지.",
+        "moisturizer": "공식 로션·크림 목록. 제주 연꽃잎 리바이탈라이징 크림 50ml 확인. 에센스 로션 및 연꽃발효 크림 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_search.php",
+          "status": "all_product_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thepurelotus.com/goods/goods_list.php?cateCd=002",
+          "status": "skincare_listing_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thepurelotus.com/goods/goods_list.php?cateCd=002001",
+          "status": "category_list_count_confirmed",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thepurelotus.com/goods/goods_list.php?cateCd=002012",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thepurelotus.com/goods/goods_list.php?cateCd=002003",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thepurelotus.com/goods/goods_list.php?cateCd=002004",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thepurelotus.com/goods/goods_list.php?cateCd=002006",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.thepurelotus.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 응답 오류. 공식 전체·분류 목록 스냅샷 사이 상품 수 차이와 국내 판매처 브랜드관 범위 미확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:a90d3f150804b53d306a4ca0",
+          "brand": "더퓨어로터스",
+          "brandAlias": "THE PURE LOTUS",
+          "name": "더퓨어로터스 제주 보태니컬 pH 밸런싱 클렌저",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://thepurelotus.com/goods/goods_view.php?goodsNo=1000000022",
+          "sourceProductId": "1000000022",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:1effcf6e6b68c915b8cbf1bc",
+          "brand": "더퓨어로터스",
+          "brandAlias": "THE PURE LOTUS",
+          "name": "더퓨어로터스 유스바이오틱스 연꽃발효 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://thepurelotus.com/goods/goods_view.php?goodsNo=1000000103",
+          "sourceProductId": "1000000103",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:31ec2dac52b6b2163a19f61e",
+          "brand": "더퓨어로터스",
+          "brandAlias": "THE PURE LOTUS",
+          "name": "더퓨어로터스 유스바이오틱스 연꽃발효 컨센트레이트",
+          "category": "serum",
+          "volume": "80ml",
+          "listingUrl": "https://thepurelotus.com/goods/goods_view.php?goodsNo=1000000063",
+          "sourceProductId": "1000000063",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:ef029ffc0865ffc47cbbb001",
+          "brand": "더퓨어로터스",
+          "brandAlias": "THE PURE LOTUS",
+          "name": "더퓨어로터스 제주 연꽃잎 리바이탈라이징 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thepurelotus.com/goods/goods_view.php?goodsNo=1000000015",
+          "sourceProductId": "1000000015",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더하르나이": {
+      "brand": "더하르나이",
+      "aliases": [
+        "THE HARNAY",
+        "더 하르나이"
+      ],
+      "categories": {
+        "cleanser": "전체상품 1~2쪽에서 카밍퓨어 클렌저 130ml 기존 ID 확인.",
+        "toner": "하이줄렌 토너, 시카이드 미스트 30·80·120ml 기존 ID 확인.",
+        "serum": "시카이드 앰플 세럼 50ml 기존 쿠팡·올리브영 ID 유지. 과거 유자C 앰플샷 현 공식 단품 미확인.",
+        "moisturizer": "하이줄렌 크림 80ml 본품 SKU 14 확인. 샤쉐는 상품 수에서 제외. 100ml 시카이드 크림은 기존 올리브영 기획 본품과 일치."
+      },
+      "sources": [
+        {
+          "url": "https://theharnay.co.kr/category/%EC%83%81%ED%92%88/150/",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A010213",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://theharnay.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 응답 오류. 올리브영 브랜드관 전체상품 마지막 페이지 및 쿠팡 브랜드관 전 범위 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더하르나이",
+          "name": "더하르나이 시카이드 밤",
+          "sourceProductId": "19",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://theharnay.co.kr/product/detail.html?product_no=19",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "얼굴용 크림·보습로션·젤크림으로 볼 수 있는 제형인지 공식 용도 대조 대기."
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:2cca70e0931cbf39554f8106",
+          "brand": "더하르나이",
+          "brandAlias": "THE HARNAY",
+          "name": "더하르나이 하이줄렌 크림",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://theharnay.co.kr/product/%EB%8D%94%ED%95%98%EB%A5%B4%EB%82%98%EC%9D%B4-%ED%95%98%EC%9D%B4%EC%A4%84%EB%A0%8C-%ED%81%AC%EB%A6%BC-80ml%ED%95%98%EC%9D%B4%EC%A4%84%EB%A0%8C-%ED%81%AC%EB%A6%BC-%EC%83%A4%EC%89%90-5%EB%A7%A4/14/category/1/display/11/",
+          "sourceProductId": "14",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더후": {
+      "brand": "더후",
+      "aliases": [
+        "THE WHOO",
+        "후"
+      ],
+      "categories": {
+        "cleanser": "클렌징 및 스킨케어 1~6쪽에 나온 청안·천기단·공진향:수·진율향·공진향 오일·공진향군 세안제 6개 확인. 기존 공진향 폼 ID 유지.",
+        "toner": "공진향:수·공진향설·진율향·천기단·공진향군·환유·천율단 토너/밸런서 7개 확인.",
+        "serum": "천기단 프로 리페어 세럼·화현 리파이닝 에센스 2개 확인. 비첩은 기존 ID 및 용량 대조 대기.",
+        "moisturizer": "에멀젼·로션·크림과 상위 목록 대조로 13개 단품 확인. 공진향 탄력 크림과 공진향:수 수분 크림 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://thewhoo.com/product/list.html?cate_no=65",
+          "status": "terminal_listing_page_checked",
+          "lastPage": 6
+        },
+        {
+          "url": "https://thewhoo.com/category/%ED%86%A0%EB%84%88%EB%B0%B8%EB%9F%B0%EC%84%9C/82/",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thewhoo.com/category/%EC%97%90%EB%A9%80%EC%A0%BC%EB%A1%9C%EC%85%98/88/",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thewhoo.com/category/%EC%97%90%EC%84%BC%EC%8A%A4%EC%84%B8%EB%9F%BC/89/",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thewhoo.com/category/%ED%81%AC%EB%A6%BC/90/",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thewhoo.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/94/",
+          "status": "category_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thewhoo.com/category/%EA%B3%B5%EC%A7%84%ED%96%A5%EC%88%98/106/",
+          "status": "official_line_label_and_matching_items_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A012893",
+          "status": "retailer_brand_overview_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/list/10542",
+          "status": "manufacturer_retail_first_view_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://thewhoo.com/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 응답 오류. 올리브영·LG생활건강 가족몰 전체 페이지, 공식 스킨케어 상위 분류 밖 라인 전수 미확인. 환유 특판 세트의 독립 본품 여부 대기."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더후",
+          "name": "더후 비첩 순환 에센스",
+          "sourceProductId": "646",
+          "category": "serum",
+          "volume": "90ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?product_no=646",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "기존 검색 30ml 기획 및 공식 50/130ml 기획과 본품 버전·용량 변형 구분 대기."
+        },
+        {
+          "brand": "더후",
+          "name": "더후 천기단 화현 에이징-사인 솔루셔니스트",
+          "sourceProductId": "705",
+          "category": "serum",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?product_no=705",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "리파이닝 에센스 150ml와 제형·세대 관계 확인 대기."
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "candidates": [
+        {
+          "id": "listed:bdf74441ddb96e324c806a25",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향설 브라이트닝 청안 클렌징 폼",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=94&display_group=1&product_no=123",
+          "sourceProductId": "123",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:9d9d6cd5b3b31fcae08464b0",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천기단 화현 클렌징폼",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=94&display_group=1&product_no=198",
+          "sourceProductId": "198",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:7437e28ad68da923b12eaaa1",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향:수 수분 클렌징폼",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=94&display_group=1&product_no=650",
+          "sourceProductId": "650",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:85f4e1863ce1fa5147858d2f",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 진율향 진액 클렌징 폼",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=94&display_group=1&product_no=713",
+          "sourceProductId": "713",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:29e0f7934587db3168ace78e",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향 클렌징 오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=94&display_group=1&product_no=87",
+          "sourceProductId": "87",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:3ea0d0ea3d5fe990ceca2589",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향군 자양 폼 클렌져",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=94",
+          "sourceProductId": "94",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:9f74539751348070009f2479",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향:수 수분 밸런싱 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=651",
+          "sourceProductId": "651",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:afc406a10c0e3f76c9f71269",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향설 미백 밸런싱 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=657",
+          "sourceProductId": "657",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:b0d7a38887de2e8595d429c7",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 진율향 안티 링클 인리칭 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=709",
+          "sourceProductId": "709",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:babd569fdad648e52d695381",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천기단 화현 밸런싱 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=835",
+          "sourceProductId": "835",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:99c8345fc1eb5b8f2b953dd6",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향군 자양 스킨",
+          "category": "toner",
+          "volume": "140ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=93",
+          "sourceProductId": "93",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:5feacfb34dca361182772363",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 환유 밸런서",
+          "category": "toner",
+          "volume": "125ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=213",
+          "sourceProductId": "213",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:3a60bfae5b08645fe1f16857",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천율단 화율 밸런서",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=209",
+          "sourceProductId": "209",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:4e6569d642d1146735c90c4f",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천기단 프로 리페어 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=89&display_group=1&product_no=727",
+          "sourceProductId": "727",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:ab19d313549f268c8d17fa74",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천기단 화현 리파이닝 에센스",
+          "category": "serum",
+          "volume": "150ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=65&display_group=1&product_no=183",
+          "sourceProductId": "183",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:3508af44b9f38d58833f9121",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 진율향 안티 링클 에멀젼",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=710",
+          "sourceProductId": "710",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:deeb8d620d1f6afd11cc11df",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향 탄력 에멀젼",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=616",
+          "sourceProductId": "616",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:ecb2cc3291f58f73db20eeb9",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향설 미백 에멀젼",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=658",
+          "sourceProductId": "658",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:fa5f803faf65e78381c868c4",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천기단 화현 에멀젼",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=836",
+          "sourceProductId": "836",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:92369e865f292df818e57d99",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향:수 수분 에멀젼",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=652",
+          "sourceProductId": "652",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:7ec6e1f88766fd47cee0b2ab",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 환유 로션",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=214",
+          "sourceProductId": "214",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:cb3087b4aaa914430014da04",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천율단 화율 로션",
+          "category": "moisturizer",
+          "volume": "110ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=208",
+          "sourceProductId": "208",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:5ba39e689d5a9d90670dca70",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향군 자양 로션",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=92",
+          "sourceProductId": "92",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:f1eb3d97e66ffdabdc676d8f",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 비첩 자윤 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=160",
+          "sourceProductId": "160",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:5b0dfffdb44862481ce40fd8",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천기단 화현 래디언스 크림",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=837",
+          "sourceProductId": "837",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:764bd84600c05755e695403a",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 공진향설 브라이트닝 파워 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=659",
+          "sourceProductId": "659",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:3c4913928672b5d339fc37e3",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 진율향 안티 링클 인리칭 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=711",
+          "sourceProductId": "711",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "id": "listed:86ec3fcd86ed2f47f805c307",
+          "brand": "더후",
+          "brandAlias": "THE WHOO 후",
+          "name": "더후 천율단 화율 크림",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=90&display_group=1&product_no=211",
+          "sourceProductId": "211",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 443,
+          "prHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T12:46:40.774Z",
+    "checkedAt": "2026-12-03T13:52:26.297Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "e10959808a5947681891c97c01a9ef118306cc44",
-    "newlyMerged": 8,
+    "mainCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 441,
-    "newPrHead": "826fd454e4d3e3b46223b9589a11dc505b547feb",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 8,
+    "newPr": 443,
+    "newPrHead": "9c65113067f4d7779c1f48294fc77836c2911072",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 33,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
-    "mergeCommit": "e10959808a5947681891c97c01a9ef118306cc44",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -12558,15 +13394,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "더스킨하우스",
-      "더파이에센셜",
-      "더페이스샵"
+      "더퓨어로터스",
+      "더하르나이",
+      "더후"
     ],
-    "eligibleCandidates": 8,
+    "eligibleCandidates": 33,
     "identityPending": 3,
-    "pr": 441,
-    "nextBrandKey": "더퓨어로터스",
-    "merged": 8,
+    "pr": 443,
+    "nextBrandKey": "데저트에센스",
+    "merged": 0,
     "production": 0
   }
 }
