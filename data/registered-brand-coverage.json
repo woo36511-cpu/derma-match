@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T09:50:07.444Z",
-  "baseCommit": "48c2ca95d48fb163308f294647d296f3a5c031f6",
+  "updatedAt": "2026-12-03T10:51:02.667Z",
+  "baseCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "더마펌",
+  "nextBrandKey": "더모라",
   "counts": {
     "queue": 475,
-    "brandsChecked": 50,
+    "brandsChecked": 53,
     "brandsFullyCovered": 0,
-    "newCandidates": 12,
-    "pendingPublication": 0
+    "newCandidates": 34,
+    "pendingPublication": 34
   },
   "brands": {
     "비오투름": {
@@ -10449,24 +10449,1043 @@
           "discontinuedStatus": "unconfirmed"
         }
       ]
+    },
+    "더마펌": {
+      "brand": "더마펌",
+      "aliases": [
+        "DERMAFIRM",
+        "Dermafirm"
+      ],
+      "categories": {
+        "cleanser": "제품유형 클렌저와 전제품에서 클렌저·클렌징오일 4개 확인.",
+        "toner": "시카에이씨·수딩 리페어·포 옴므 토너 3개 확인. M4 기존 SKU 유지.",
+        "serum": "공식 세럼·앰플과 전제품에서 국내 단품 7개 확인. 기존 올리브영 R4·M4·레티노이드·PDRN 앰플 ID 유지.",
+        "moisturizer": "더 펩타이드 퍼밍 크림과 PDRN 리페어 크림 확인. R4 수분보습 크림은 기존 기획 본품과 대조 대기."
+      },
+      "unconfirmed": [
+        "공식 사이트맵 HTTP 500. 토너·크림 일부 카테고리 및 R4 세부 라인은 직접 목록 응답 시간 초과. 올리브영 브랜드관은 대표 상품만 확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025002",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025003",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025004",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025005",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025002003",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025004001",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/sitemap.xml",
+          "status": "500",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=031",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025002001",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025002002",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025002004",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025003008",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025005009",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025005005",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.dermafirm.com/goods/goods_list.php?cateCd=025005006",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003626",
+          "status": "featured_retail_products_only",
+          "lastPage": null
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더마펌",
+          "name": "더마펌 하이드라 클렌저 R4 페릴라 퍼플",
+          "sourceProductId": "1000000220",
+          "category": "cleanser",
+          "volume": "150g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000220",
+          "reason": "공식 SKU 0317과 같은 150g. 국내 리뉴얼인지 비교 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마펌",
+          "name": "더마펌 수딩 리페어 크림 R4",
+          "sourceProductId": "1000000234",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000234",
+          "reason": "기존 50ml+50ml 수분보습 진정크림의 단품인지 대조 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마펌",
+          "name": "더마펌 스킨 리프레싱 플루이드 포 옴므",
+          "sourceProductId": "1000000300",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000300",
+          "reason": "얼굴 보습로션 분류 또는 올인원 구성 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더마펌",
+          "name": "더마펌 시카에이씨 스팟 크림",
+          "sourceProductId": "1000000276",
+          "category": "moisturizer",
+          "volume": "15g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000276",
+          "reason": "국소 스팟 제형의 얼굴 보습 크림 분류 여부 확인 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "sourceProductId": "1000000317",
+          "id": "listed:74c954e6f3b6eb76d82ea1a1",
+          "name": "더마펌 하이드라 리페어 클렌저 R4 페릴라 퍼플",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "cleanser",
+          "volume": "150g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000317",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000279",
+          "id": "listed:a8b560b13dcd88fdcbb3bc70",
+          "name": "더마펌 하이드라 클렌징 오일 R4",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000279",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000275",
+          "id": "listed:cfe7d42f119b06d3ad42bc87",
+          "name": "더마펌 시카에이씨 클렌징 폼",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "cleanser",
+          "volume": "150g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000275",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000273",
+          "id": "listed:9596f11d559e6f6990fdd807",
+          "name": "더마펌 시카에이씨 에센스 토너",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000273",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000240",
+          "id": "listed:0e643372e054ef70e71e35f8",
+          "name": "더마펌 수딩 리페어 토너 R4",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000240",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000274",
+          "id": "listed:25e323fb6ef858074b4ebb60",
+          "name": "더마펌 시카에이씨 세럼",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000274",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000271",
+          "id": "listed:4a1f7cf7f16f66bd230e6d52",
+          "name": "더마펌 더 펩타이드 링클 세럼",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000271",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000272",
+          "id": "listed:43cf6bc076149912edac6836",
+          "name": "더마펌 더 펩타이드 퍼밍 크림",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000272",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000353",
+          "id": "listed:ed8bce91fd218e60709eae64",
+          "name": "더마펌 나이아신 비타씨 앰플",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000353",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000348",
+          "id": "listed:f78aa8278750b80050696c8f",
+          "name": "더마펌 피디알엔 콜라겐 앰플",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000348",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000344",
+          "id": "listed:2e85bcb0c651a8711c9ba93a",
+          "name": "더마펌 펩타이드 리포좀 앰플",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000344",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000343",
+          "id": "listed:902b7fbba45aaff2139e943d",
+          "name": "더마펌 자작나무 히알루로닉 앰플",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000343",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000342",
+          "id": "listed:67b07c0fab0b67db1ea60478",
+          "name": "더마펌 센텔라 징크 앰플",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000342",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000330",
+          "id": "listed:0672d30c4878efaca2335d1f",
+          "name": "더마펌 피디알엔 액티브 리페어 크림",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "moisturizer",
+          "volume": "40g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000330",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000301",
+          "id": "listed:bcad4033254b54419dc817be",
+          "name": "더마펌 스킨 리프레싱 클렌저 포 옴므",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "cleanser",
+          "volume": "120g",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000301",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "1000000299",
+          "id": "listed:887a55b68dd28021e32fc1d2",
+          "name": "더마펌 스킨 리프레싱 토너 포 옴므",
+          "brand": "더마펌",
+          "brandAlias": "DERMAFIRM",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.dermafirm.com/goods/goods_view.php?goodsNo=1000000299",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더마픽스": {
+      "brand": "더마픽스",
+      "aliases": [
+        "DERMAFIX",
+        "Dermafix"
+      ],
+      "categories": {
+        "cleanser": "공식 전체 2쪽과 스킨케어 카테고리에서 성인 얼굴 세안제 단품 미발견.",
+        "toner": "리얼콜라겐과 시카콜라겐 토너 본품 2개 확인.",
+        "serum": "시카콜라겐·비타콜라겐 단품 2개 확인. 리얼콜라겐 50ml 기존 ID 유지.",
+        "moisturizer": "시카콜라겐·비타콜라겐 크림 2개 확인. 리얼콜라겐 앰플크림은 판매처와 용량 단위 불일치."
+      },
+      "unconfirmed": [
+        "공식 사이트맵 HTTP 404. 공식 전체 2쪽은 공개 색인에서 확인. 올리브영 동적 전체 목록은 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://dermafix.co.kr/category/all/49/",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermafix.co.kr/category/%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4/147/",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermafix.co.kr/category/set/148/",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermafix.co.kr/product/list.html?cate_no=154",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermafix.co.kr/sitemap.xml",
+          "status": "404",
+          "lastPage": null
+        },
+        {
+          "url": "https://dermafix.co.kr/category/all/49/?page=2",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://dermafix.co.kr/category/%EC%84%A0%ED%81%AC%EB%A6%BC/146/",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://dermafix.co.kr/category/all/49/?page=2",
+          "status": "indexed_last_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003209",
+          "status": "featured_retail_products_only",
+          "lastPage": null
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더마픽스",
+          "name": "더마픽스 리얼콜라겐 텐션업 앰플크림",
+          "sourceProductId": "222",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermafix.co.kr/product/detail.html?product_no=222",
+          "reason": "기존 올리브영 검색 행의 표기 50g과 공식몰 50ml 사이 동일성 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "sourceProductId": "42",
+          "id": "listed:5d280d4ca9ff3c9c6d333969",
+          "name": "더마픽스 리얼콜라겐 텐션업 농축토너",
+          "brand": "더마픽스",
+          "brandAlias": "DERMAFIX",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.dermafix.co.kr/product/%EB%A6%AC%EC%96%BC%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%85%90%EC%85%98%EC%97%85-%EB%86%8D%EC%B6%95%ED%86%A0%EB%84%88-150ml/42/",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "239",
+          "id": "listed:5575ebadbfb7f2eed4fb26a1",
+          "name": "더마픽스 시카콜라겐 부스트업 토너",
+          "brand": "더마픽스",
+          "brandAlias": "DERMAFIX",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://dermafix.co.kr/product/detail.html?product_no=239",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "237",
+          "id": "listed:4cbd93550f7283d52fc649c8",
+          "name": "더마픽스 시카콜라겐 카밍 세럼",
+          "brand": "더마픽스",
+          "brandAlias": "DERMAFIX",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://dermafix.co.kr/product/detail.html?product_no=237",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "238",
+          "id": "listed:685a4839679839de5723d1f0",
+          "name": "더마픽스 시카콜라겐 S.O.S 크림",
+          "brand": "더마픽스",
+          "brandAlias": "DERMAFIX",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermafix.co.kr/product/detail.html?product_no=238",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "265",
+          "id": "listed:c41119b9c2ce275a6c011ef1",
+          "name": "더마픽스 비타콜라겐 브라이트닝 앰플",
+          "brand": "더마픽스",
+          "brandAlias": "DERMAFIX",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://dermafix.co.kr/product/detail.html?product_no=265",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "266",
+          "id": "listed:95788c615534acf92ad186fb",
+          "name": "더마픽스 비타콜라겐 브라이트닝 크림",
+          "brand": "더마픽스",
+          "brandAlias": "DERMAFIX",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermafix.co.kr/product/detail.html?product_no=266",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "더말로지카": {
+      "brand": "더말로지카",
+      "aliases": [
+        "Dermalogica",
+        "더말로지카 코리아"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저 분류에서 클레이·락틱 애씨드 클렌저·프리클렌즈 오일 3개 확인. 기존 울트라카밍 클렌저 유지.",
+        "toner": "공식 미스트/토너 분류에서 히알루로닉 세라마이드·울트라카밍 2개 확인. 멀티액티브 기존 ID 유지.",
+        "serum": "페이셜 세럼 분류에서 서큘라·바이오루민씨·파워브라이트 세럼 3개 확인.",
+        "moisturizer": "모이스처라이저에서 바이오루민씨·파워브라이트·액티브 모이스트·인텐시브 모이스처 4개 확인. 캄 워터 젤·스킨 스무딩 기존."
+      },
+      "unconfirmed": [
+        "공식 사이트맵 요청 시간 초과. 전체상품 2쪽은 공개 화면에서 확인. 프로 대용량과 관리용 구성은 소비자용 단품에서 분리. 올리브영 전체 목록 미확인."
+      ],
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://dermalogica.co.kr/collections/all",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/cleanser",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/mist-and-toner",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/facial-serum-and-oil",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/moisturizer",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/moisture-and-moisturizing-and-nutrition",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/pro-cleanser",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/pro-moisturizer",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/pro-mist-and-toner",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/%ED%94%84%EB%A1%9C%ED%8E%98%EC%85%94%EB%84%90-%EC%84%B8%EB%9F%BC-%EC%97%90%EC%84%BC%EC%85%9C",
+          "status": "listing_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://dermalogica.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/all?page=2",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://dermalogica.co.kr/collections/all?page=2",
+          "status": "indexed_page_checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003550",
+          "status": "featured_retail_products_only",
+          "lastPage": null
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "더말로지카",
+          "name": "더말로지카 프리클렌즈 클렌징 오일",
+          "sourceProductId": "44604412297431",
+          "category": "cleanser",
+          "volume": "30ml",
+          "listingUrl": "https://dermalogica.co.kr/products/precleanse-cleansing-oil?variant=44604412297431",
+          "reason": "30ml가 휴대용 본품인지 증정용인지 대조 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더말로지카",
+          "name": "더말로지카 바이오루민-씨 세럼",
+          "sourceProductId": "44604385231063",
+          "category": "serum",
+          "volume": "59ml",
+          "listingUrl": "https://dermalogica.co.kr/products/biolumin-c-vitamin-c-serum?variant=44604385231063",
+          "reason": "동일 상품의 다른 용량 옵션. 등록한 용량과 제품 동일성을 대조 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더말로지카",
+          "name": "더말로지카 인텐시브 모이스처 밸런스 고보습 크림",
+          "sourceProductId": "44604410167511",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://dermalogica.co.kr/products/intensive-moisture-balance-cream?variant=44604410167511",
+          "reason": "동일 상품의 다른 용량 옵션. 등록한 용량과 제품 동일성을 대조 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "brand": "더말로지카",
+          "name": "더말로지카 액티브 모이스트 수분 크림",
+          "sourceProductId": "44604393259223",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://dermalogica.co.kr/products/active-moist-cream?variant=44604393259223",
+          "reason": "동일 상품의 다른 용량 옵션. 등록한 용량과 제품 동일성을 대조 대기.",
+          "checkedAt": "2026-12-03",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "sourceProductId": "44491981488343",
+          "id": "listed:5947204331c3dc72f521cb86",
+          "name": "더말로지카 서큘라 하이드레이션 세럼",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://dermalogica.co.kr/products/circular-hydration-serum-30ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44491982373079",
+          "id": "listed:bdb3ffed1f18ca96f46f5b77",
+          "name": "더말로지카 히알루로닉 세라마이드 미스트",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://dermalogica.co.kr/products/hyaluronic-ceramide-mist-150ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44698416185559",
+          "id": "listed:8de9e7fb38c392b142ab62cb",
+          "name": "더말로지카 액티브 클레이 클렌저",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://dermalogica.co.kr/products/active-clay-cleanser-150ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44491981684951",
+          "id": "listed:1b7f890102a97481b5eb2cf7",
+          "name": "더말로지카 스킨 리설페이싱 락틱 애씨드 각질케어 클렌저",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://dermalogica.co.kr/products/skin-resurfacing-lactic-acid-cleanser-150ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44500527087831",
+          "id": "listed:bb3ec634579353706923a599",
+          "name": "더말로지카 바이오루민-씨 젤 모이스처라이저",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermalogica.co.kr/products/biolumin-c-vitamin-c-gel-moisturizer-50ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44500657209559",
+          "id": "listed:f51bb17b49b1b788801ef97e",
+          "name": "더말로지카 파워브라이트 다크 스팟 세럼",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://dermalogica.co.kr/products/powerbright-spot-serum-30ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44500651573463",
+          "id": "listed:ba5e5fccaed2c220e21c8723",
+          "name": "더말로지카 파워브라이트 오버나이트 크림",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermalogica.co.kr/products/powerbright-overnight-cream-50ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44698415726807",
+          "id": "listed:fafdf3ad910caf695f60cd29",
+          "name": "더말로지카 울트라카밍 미스트",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "toner",
+          "volume": "177ml",
+          "listingUrl": "https://dermalogica.co.kr/products/ultra-calming-mist-177ml",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44604410691799",
+          "id": "listed:8e918d17fecb83a8037bea1c",
+          "name": "더말로지카 프리클렌즈 클렌징 오일",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://dermalogica.co.kr/products/precleanse-cleansing-oil?variant=44604410691799",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44604385394903",
+          "id": "listed:6eab4c034cb60f55f406f125",
+          "name": "더말로지카 바이오루민-씨 세럼",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://dermalogica.co.kr/products/biolumin-c-vitamin-c-serum?variant=44604385394903",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44604410233047",
+          "id": "listed:c65948f9b57f3a9d086be0ed",
+          "name": "더말로지카 인텐시브 모이스처 밸런스 고보습 크림",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermalogica.co.kr/products/intensive-moisture-balance-cream?variant=44604410233047",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "sourceProductId": "44604398993623",
+          "id": "listed:5775c66f2d9addef18411c6f",
+          "name": "더말로지카 액티브 모이스트 수분 크림",
+          "brand": "더말로지카",
+          "brandAlias": "Dermalogica",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://dermalogica.co.kr/products/active-moist-cream?variant=44604398993623",
+          "checkedAt": "2026-12-03",
+          "stockStatus": "domestic_listing_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 437,
+          "prHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T09:50:07.444Z",
+    "checkedAt": "2026-12-03T10:51:02.667Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "48c2ca95d48fb163308f294647d296f3a5c031f6",
-    "newlyMerged": 12,
+    "mainCommit": "c1c6786c1bc4f5274383901603ba7557234cbd96",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 435,
-    "newPrHead": "de8406fe3b8f01a37f38d99f2cce97438066180e",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 12,
+    "newPr": 437,
+    "newPrHead": "c7fbf7fbb88c898cb9cbff49b8f399d15fe0f111",
+    "newPrStatus": "ci_pending",
+    "newlySubmitted": 34,
     "latestReadyProductionCommit": "b6d55ea41bf625ab1de5dc353a199ae9415abd22",
     "latestReadyProductionAt": "2026-12-02T19:51:07.322Z",
     "mergeCommit": "48c2ca95d48fb163308f294647d296f3a5c031f6",
-    "otherPendingPrs": [],
+    "otherPendingPrs": [
+      437
+    ],
     "otherPendingPrStatus": {
       "402": {
         "status": "merged",
@@ -10503,15 +11522,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "더마젼시",
-      "더마토리",
-      "더마팩토리"
+      "더마펌",
+      "더마픽스",
+      "더말로지카"
     ],
-    "eligibleCandidates": 12,
-    "identityPending": 18,
-    "pr": 435,
-    "nextBrandKey": "더마펌",
-    "merged": 12,
+    "eligibleCandidates": 34,
+    "identityPending": 9,
+    "pr": 437,
+    "nextBrandKey": "더모라",
+    "merged": 0,
     "production": 0
   }
 }
