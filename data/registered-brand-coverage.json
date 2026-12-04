@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T08:54:27.428Z",
-  "baseCommit": "d8529761cab1817c1cb63ba6cdb32eae5411ec2d",
+  "updatedAt": "2026-12-04T08:55:35.485Z",
+  "baseCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 112,
     "brandsFullyCovered": 0,
     "newCandidates": 8,
-    "pendingPublication": 5
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -24074,9 +24074,13 @@
               1
             ]
           ],
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 500,
-          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804"
+          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
+          "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:c2bb5076259a77f5b5de3386",
@@ -24100,9 +24104,13 @@
               1
             ]
           ],
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 500,
-          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804"
+          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
+          "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:a48b84e41acc3ecdd50b1ef9",
@@ -24138,9 +24146,13 @@
               1
             ]
           ],
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 500,
-          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804"
+          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
+          "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:6c5b1a4012ffc9e6db3f204a",
@@ -24168,9 +24180,13 @@
               2
             ]
           ],
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 500,
-          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804"
+          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
+          "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:30c907273d4912cf489ec21b",
@@ -24202,32 +24218,37 @@
               2
             ]
           ],
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 500,
-          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804"
+          "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
+          "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "publication": {
         "pr": 500,
         "prHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
-        "ciStatus": "in_progress",
+        "ciStatus": "success",
         "workflowRunId": 47301237698,
         "localBuild": "success",
-        "localTestCount": 161
+        "localTestCount": 161,
+        "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a"
       }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T08:54:27.428Z",
+    "checkedAt": "2026-12-04T08:55:35.485Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "d8529761cab1817c1cb63ba6cdb32eae5411ec2d",
-    "newlyMerged": 0,
+    "mainCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a",
+    "newlyMerged": 5,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
     "newPr": 500,
     "newPrHead": "f3df71c0713bf32fbbb72fe260dbb8b286154804",
-    "newPrStatus": "pr_open",
+    "newPrStatus": "merged",
     "newlySubmitted": 5,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:21.167Z",
@@ -24255,7 +24276,7 @@
       "로우퀘스트 에키네시아 토너 패드 60매",
       "록시땅 꺄드 에너자이징 페이스 플루이드 50ml"
     ],
-    "nextProductionPending": 36,
+    "nextProductionPending": 41,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -24281,7 +24302,8 @@
       "earliestAt": "2026-12-04T12:14:21.167Z",
       "verifiedCandidate": "d43564674d96276bd1e6c14567fb58642c1380a7",
       "verifiedCandidateWorkflowRunId": 47292744166
-    }
+    },
+    "mergeCommit": "7ae4c91aa4193e634c0cd744708636a3e9c52b1a"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -24296,7 +24318,7 @@
     "identityPending": 3,
     "pr": 500,
     "nextBrandKey": "리덴스",
-    "merged": 0,
+    "merged": 5,
     "production": 0,
     "workflowRunId": 47301237698
   }
