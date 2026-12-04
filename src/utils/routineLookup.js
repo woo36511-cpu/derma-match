@@ -186,3 +186,8 @@ export function searchRoutineProducts(query, limit = 12, allInOneOnly = false, c
 export function getRoutineLookupProduct(id) {
   return entriesById.get(getCanonicalRoutineProductId(backCompatLookupIds.get(id) ?? id)) ?? null;
 }
+
+// Read-only snapshot for the isolated photo audit; does not alter the search index.
+export function getSearchableRoutinePhotoAuditEntries() {
+  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));
+}
