@@ -45,6 +45,7 @@ test.each([
   ["listed:d2284589dfa618f7e96ff2f0","moisturizer","60ml"],
   ["listed:ea971401f3f479b7f6678497","moisturizer","100ml"],
   ["listed:347ce424f92eb6c421493ab6","moisturizer","50ml"],
+  ["listed:8da0ee841953f25b2f3c619b","serum","20ml"],
 ])("the domestic listing %s is searchable and available for routine recording", (id, category, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, listingOnly: true, formulaVerified: false });
