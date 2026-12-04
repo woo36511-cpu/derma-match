@@ -409,6 +409,10 @@ test.each([
   ["lookup:aplb:239","serum","40ml",39,"1,2-헥산다이올",true],
   ["lookup:aplb:240","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
   ["lookup:aplb:241","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:242","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:243","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:244","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:245","serum","40ml",38,"1,2-헥산다이올",true],
 ])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
