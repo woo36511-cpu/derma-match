@@ -356,6 +356,9 @@ test.each([
   ["lookup:anua:294","moisturizer","50ml",39,"향료",true],
   ["lookup:anua:494","moisturizer","80ml",42,"쿼세틴",true],
   ["lookup:anua:538","moisturizer","80ml",65,"올리고펩타이드-2",true],
+  ["lookup:aperire:12","toner","150ml",27,"향료",true],
+  ["lookup:aperire:13","moisturizer","45ml",39,"향료",true],
+  ["lookup:aperire:130","serum","30ml",37,"소듐포스페이트",true],
 ])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
