@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "0499c9b11f44787373db4cc6bd10e50053d3b76d",
+  "checkedAt": "2026-12-05",
+  "records": {
+    "lookup:anua:463": {
+      "lookupId": "lookup:anua:463",
+      "formulaHash": "a2ad8e58e8d9d9167b7e1f8bf908ff485f5074e1aaf8a779c4bf61b6e6d6393b",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=463",
+      "volume": "150ml",
+      "checkedAt": "2026-12-05",
+      "sourceClass": "국내 공식 동일 상품번호의 대체 URL 상품정보고시; 보조 관찰만",
+      "contact": "1688-9407",
+      "approvalEffect": "none",
+      "inquiryStatus": "제조사 문의 대기; 발송 안 함",
+      "alternativeOfficialUrls": [
+        "https://anua.kr/product/detail.html?cate_no=113&display_group=1&product_no=463",
+        "https://m.anua.kr/product/pdrn-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC/463/category/93/display/1/"
+      ],
+      "observation": "150mL, 씨엔에프/더파운더즈. 거품으로 세안 후 미온수 헹굼, 별도 팩 사용 시 눈·입가 제외 얼굴에 1분 적용 후 헹굼. 일반 세안과 팩 사용 구분.",
+      "identity": "공개 대체 상세에서 기존 기록의 일부 히알루론산 표시 농도가 생략되고 일부 표기 차이가 나타남. 검색 자료가 약 2개월 전 수집되어 현재 처방 동일성 확정 불가.",
+      "remaining": "현행 공식 라벨의 동일 농도/처방, 비교 제형, 세정 후 당김 및 내약성. 판매 여부 미확인.",
+      "retry": "현행 표시와 정확한 농도 확인 가능한 공식 라벨 또는 제조사 자료 확보 시."
+    },
+    "lookup:anua:497": {
+      "lookupId": "lookup:anua:497",
+      "formulaHash": "dfc4a30832b6adaa7b409311354fcc974919cacfa8322617ecd0e80dadb67db0",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=497",
+      "volume": "200ml",
+      "checkedAt": "2026-12-05",
+      "sourceClass": "국내 공식 동일 상품번호의 대체 URL 상품정보고시; 보조 관찰만",
+      "contact": "1688-9407",
+      "approvalEffect": "none",
+      "inquiryStatus": "제조사 문의 대기; 발송 안 함",
+      "alternativeOfficialUrls": [
+        "https://anua.kr/product/detail.html?cate_no=87&display_group=1&product_no=497",
+        "https://www.anua.kr/product/detail.html?cate_no=90&product_no=497"
+      ],
+      "observation": "리뉴얼 표시, 200mL 코스맥스/더파운더즈, 적당량을 피부에 고르게 바르는 사용법. 얼굴 전용이라는 명시는 확인하지 못함.",
+      "identity": "대체 공식 검색 결과와 기존 검수 기록에서 약모밀소포 함량 및 일부 성분 표기가 다름. 텍스트 추출 오류 또는 고시 차이 가능; 동일 처방 확정 불가.",
+      "remaining": "현행 표시 처방 및 리뉴얼 버전, 얼굴용도·제형·보습 적합·내약성. 기존 전성분 수정 금지.",
+      "retry": "현행 라벨 또는 공식 제조사 답변으로 농도와 표기 차이 해결 시."
+    }
+  },
+  "diagnostic": {
+    "baselineEvidenceRows": 63,
+    "formulaCount": 329,
+    "existingReviewed": 21,
+    "hold": 307,
+    "excluded": 1,
+    "source": "https://github.com/woo36511-cpu/derma-match/actions/runs/47433733564",
+    "pendingIntegration": 548,
+    "note": "아누아 330은 기존 동일 표기 차이 재확인에 그쳐 신규 집계 제외. 기존 승인/전성분/공유 근거 무변경."
+  }
+}
