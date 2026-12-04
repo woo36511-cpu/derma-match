@@ -1,7 +1,7 @@
-name: Daily catalog publication
+name: Six-hour catalog publication
 on:
   schedule:
-    - cron: '15 19 * * *'
+    - cron: '15 1,7,13,19 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,13 +25,14 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-      - name: Check daily publication guard
+      - name: Check six-hour publication guard
         id: guard
         run: |
           set -euo pipefail
-          day=$(TZ=Asia/Seoul date +%F)
-          echo "day=$day" >> "$GITHUB_OUTPUT"
-          if git log origin/main --format=%s --fixed-strings --grep="Catalog daily publication $day" | grep -Fxq "Catalog daily publication $day"; then
+          # UTC windows start at 01:15, 07:15, 13:15, 19:15.
+          slot=$(date -u -d "@$(( ($(date +%s) - 4500) / 21600 * 21600 + 4500 ))" +%Y-%m-%dT%H:%MZ)
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
+          if git log origin/main --format=%s --fixed-strings --grep="Catalog six-hour publication $slot" | grep -Fx "Catalog six-hour publication $slot" >/dev/null; then
             echo 'skip=true' >> "$GITHUB_OUTPUT"
           fi
       - name: Restore latest successful collection
@@ -78,14 +79,14 @@ jobs:
       - name: Publish one validated catalog change to main
         if: steps.guard.outputs.skip != 'true'
         env:
-          PUBLICATION_DAY: ${{ steps.guard.outputs.day }}
+          PUBLICATION_SLOT: ${{ steps.guard.outputs.slot }}
         run: |
           set -euo pipefail
-          test "$(TZ=Asia/Seoul date +%F)" = "$PUBLICATION_DAY"
+          test "$(date -u -d "@$(( ($(date +%s) - 4500) / 21600 * 21600 + 4500 ))" +%Y-%m-%dT%H:%MZ)" = "$PUBLICATION_SLOT"
           if git diff --quiet -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json
-          git commit -m "Catalog daily publication $PUBLICATION_DAY"
+          git commit -m "Catalog six-hour publication $PUBLICATION_SLOT"
           # No force or rebase: a concurrent main change requires fresh validation.
           git push origin HEAD:main
