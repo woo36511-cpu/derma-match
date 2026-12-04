@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:45:11.663Z",
+  "updatedAt": "2026-12-04T12:47:46.962Z",
   "baseCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "리얼베리어",
+  "nextBrandKey": "리엔케이",
   "counts": {
     "queue": 475,
-    "brandsChecked": 117,
+    "brandsChecked": 118,
     "brandsFullyCovered": 0,
-    "newCandidates": 6,
-    "pendingPublication": 0
+    "newCandidates": 3,
+    "pendingPublication": 2
   },
   "brands": {
     "비오투름": {
@@ -26774,6 +26774,245 @@
       "unconfirmed": [
         "올리브영 전체 브랜드 목록과 한섬 EQL 마지막 페이지 미확인."
       ]
+    },
+    "리얼베리어": {
+      "brand": "리얼베리어",
+      "aliases": [
+        "Real Barrier",
+        "REALBARRIER",
+        "마이리얼베리어"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "전체상품과 클렌징 마지막 1페이지, 기존 검색 ID와 대조. 올리브영 폼 150ml 및 공식몰 폼 120·220ml 기존 등록 유지.",
+        "toner": "전체상품·피부장벽·수분·트러블 목록 마지막 1페이지. 프로세라 토너 300ml 기존 판매처 ID 유지.",
+        "serum": "전체상품·탄력·수분·미백·트러블 목록 마지막 1페이지. 트라넥사믹애씨드 세럼 364 포함 기존 공식 ID 유지. 리필과 겔 마스크 제외.",
+        "moisturizer": "전체상품·피부장벽·수분 목록 마지막 1페이지. 공식몰 라이트 크림 65ml와 무신사 프로세라 로션 200ml 신규. 공식 ID 379의 65/75ml 충돌은 대기."
+      },
+      "sources": [
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=42",
+          "scope": "공식몰 전체상품",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 83,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=43",
+          "scope": "피부장벽케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 22,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=44",
+          "scope": "수분/쿨링케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 15,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=45",
+          "scope": "미백/흔적케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 13,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=46",
+          "scope": "트러블/모공케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=47",
+          "scope": "탄력케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 7,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=48",
+          "scope": "클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 12,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=49",
+          "scope": "선케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 8,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=50",
+          "scope": "마스크/팩",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=51",
+          "scope": "베스트",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 31,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/product/list.html?cate_no=95",
+          "scope": "첫구매딜",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 8,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://myrealbarrier.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵 상품 89개. 목록 밖 리필·첫 구매딜·과거 용량 교차 확인.",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.neopharm.co.kr/ko/brand-realbarrier.do",
+          "scope": "제조사 프로세라 라인과 공식몰 연결 확인",
+          "status": "brand_reference",
+          "lastPage": null
+        },
+        {
+          "url": "https://neopharmshop.co.kr/brandstory/realbarrier.html",
+          "scope": "네오팜몰 브랜드 소개 및 남아 있는 구 카테고리 확인",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001662",
+          "scope": "프로세라와 클렌징 판매 본품 확인. 전체 목록·마지막 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/products/7617575",
+          "scope": "프로세라 로션 200ml 단품 및 무신사 브랜드 목록 추가 범위 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:realbarrier:251",
+        "lookup:realbarrier:131",
+        "lookup:realbarrier:379",
+        "lookup:realbarrier:364",
+        "listed:4d930cde9707f055bae580aa",
+        "listed:f4fa71aff9f987e0b5fe5038"
+      ],
+      "candidates": [
+        {
+          "id": "listed:3731cd7d0245ee40af240c15",
+          "brand": "리얼베리어",
+          "brandAlias": "Real Barrier",
+          "name": "리얼베리어 익스트림 크림 라이트",
+          "category": "moisturizer",
+          "volume": "65ml",
+          "listingUrl": "https://myrealbarrier.co.kr/product/detail.html?product_no=382",
+          "sourceProductId": "382",
+          "sourcePages": [
+            [
+              42,
+              1
+            ],
+            [
+              43,
+              1
+            ]
+          ],
+          "alternateSourceUrl": null,
+          "checkedAt": "2026-12-04",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 510,
+          "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd"
+        },
+        {
+          "id": "listed:13005f9702a76136a1e68171",
+          "brand": "리얼베리어",
+          "brandAlias": "Real Barrier",
+          "name": "리얼베리어 익스트림 프로세라 로션",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "listingUrl": "https://www.musinsa.com/products/7617575",
+          "sourceProductId": "7617575",
+          "sourcePages": [],
+          "alternateSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268073",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "domestic_sale_confirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 510,
+          "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "379",
+          "id": "lookup:realbarrier:379",
+          "brand": "리얼베리어",
+          "name": "리얼베리어 익스트림 크림",
+          "category": "moisturizer",
+          "volume": "판매 65ml / 등록 75ml",
+          "listingUrl": "https://myrealbarrier.co.kr/product/detail.html?product_no=379",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "동일 공식 상품 ID가 현재 65ml를 판매하나 검색 저장 용량은 75ml. 과거 75ml 127·라이트 75ml 103은 공식 상세 404.",
+          "nextAction": "과거 75ml와 현재 65ml의 제품·처방 버전 연결 및 기존 조회 호환성 검증."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영·무신사 전체 브랜드관 끝 페이지와 네오팜몰 구 카테고리의 추가 판매 범위 미확인."
+      ],
+      "publication": {
+        "pr": 510,
+        "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
+        "ciStatus": "queued",
+        "workflowRunId": 47337473333,
+        "localTestCount": 195
+      }
     }
   },
   "publication": {
@@ -26781,13 +27020,13 @@
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "newlyMerged": 6,
+    "newlyMerged": 0,
     "productionVerified": 60,
     "deploymentStatus": "production_ready_and_search_verified",
-    "newPr": 507,
-    "newPrHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
-    "newPrStatus": "merged",
-    "newlySubmitted": 6,
+    "newPr": 510,
+    "newPrHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
+    "newPrStatus": "open",
+    "newlySubmitted": 2,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -26833,8 +27072,8 @@
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T12:45:11.663Z",
-    "workflowRunId": 47327370658,
-    "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+    "workflowRunId": 47337473333,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -26859,16 +27098,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "리브엠",
-      "리솔츠"
+      "리얼베리어"
     ],
-    "newCandidates": 6,
-    "eligibleCandidates": 6,
-    "identityPending": 0,
-    "pr": 507,
-    "nextBrandKey": "리얼베리어",
-    "merged": 6,
-    "production": 0,
-    "workflowRunId": 47327370658
+    "newCandidates": 3,
+    "eligibleCandidates": 2,
+    "identityPending": 1,
+    "pr": 510,
+    "nextBrandKey": "리엔케이",
+    "merged": 0,
+    "production": 60,
+    "workflowRunId": 47337473333
   }
 }
