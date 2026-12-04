@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:54:18.950Z",
+  "updatedAt": "2026-12-04T13:52:06.180Z",
   "baseCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "리엔케이",
+  "nextBrandKey": "리쥬덱스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 118,
+    "brandsChecked": 120,
     "brandsFullyCovered": 0,
-    "newCandidates": 3,
-    "pendingPublication": 0
+    "newCandidates": 40,
+    "pendingPublication": 29
   },
   "brands": {
     "비오투름": {
@@ -27023,20 +27023,2089 @@
         "mergeCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
         "localBuild": "success"
       }
+    },
+    "리엔케이": {
+      "brand": "리엔케이",
+      "aliases": [
+        "Re:NK",
+        "Re-NK",
+        "RENK"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "공식 클렌징 마지막 1페이지. 리엔케이 클렌징 4건 신규. AC 폼 상세 503 및 올빚은 별도 브랜드.",
+        "toner": "스킨 소프너 마지막 1페이지. 5건 신규. 하이퍼 히알 200ml 기존 ID 유지.",
+        "serum": "앰플 마지막 2페이지, 에센스/세럼 마지막 1페이지. 하이퍼 히알 앰플 기존 ID 유지. 글로벌 전용은 국내판 확인 대기.",
+        "moisturizer": "에멀젼 마지막 1페이지 및 크림 마지막 2페이지. 하이퍼 히알 크림 기존 ID 유지. 프로모션/묶음은 본품으로 확인될 때만 등록."
+      },
+      "sources": [
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=24",
+          "scope": "PRODUCT",
+          "pagesChecked": [],
+          "cards": 0,
+          "lastPage": null,
+          "status": "unavailable",
+          "failedPages": {
+            "1": "HTTP Error 404: Not Found"
+          }
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=28",
+          "scope": "Beauty 전체",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "cards": 56,
+          "lastPage": 8,
+          "status": "partial",
+          "failedPages": {
+            "5": "HTTP Error 503: Service Unavailable"
+          }
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=43",
+          "scope": "케어 단계별 전체",
+          "pagesChecked": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "cards": 52,
+          "lastPage": 8,
+          "status": "partial",
+          "failedPages": {
+            "2": "HTTP Error 503: Service Unavailable"
+          }
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=53",
+          "scope": "리엔케이 프리미엄",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cards": 28,
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=56",
+          "scope": "스킨 소프너",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 6,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=63",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 8,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=65",
+          "scope": "앰플",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 10,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=66",
+          "scope": "에멀젼",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=67",
+          "scope": "에센스/세럼",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=68",
+          "scope": "크림",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 9,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=69",
+          "scope": "클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 6,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=75",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 9,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=95",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [],
+          "cards": 0,
+          "lastPage": null,
+          "status": "unavailable",
+          "failedPages": {
+            "1": "HTTP Error 503: Service Unavailable"
+          }
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=96",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 7,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=260",
+          "scope": "전체 교차 목록",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cards": 40,
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=261",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=265",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=267",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=271",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=272",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=273",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [],
+          "cards": 0,
+          "lastPage": null,
+          "status": "unavailable",
+          "failedPages": {
+            "1": "HTTP Error 503: Service Unavailable"
+          }
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=275",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=280",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=281",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=283",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=284",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [],
+          "cards": 0,
+          "lastPage": null,
+          "status": "unavailable",
+          "failedPages": {
+            "1": "HTTP Error 503: Service Unavailable"
+          }
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=286",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=298",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=301",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=316",
+          "scope": "기미/잡티",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 12,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=317",
+          "scope": "주름/안티에이징",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 9,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=318",
+          "scope": "모공/탄력",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=319",
+          "scope": "건성/보습",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 12,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=320",
+          "scope": "트러블/진정",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=340",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=345",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=348",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 10,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=349",
+          "scope": "GLOBAL 국내판 대조 전용",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "cards": 23,
+          "lastPage": 3,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=351",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=363",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 9,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/product/list.html?cate_no=436",
+          "scope": "오늘의 특가",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.re-nk.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵 141개 상품",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A006651",
+          "scope": "하이퍼 히알 본품 3종 대조. 브랜드관 전체 끝 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/brand/renk",
+          "scope": "브랜드관 확인. 공개 상품 목록 끝 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:04643882ab6787f6c236b293",
+        "listed:c01e15200c212a7b9bc2efdd",
+        "listed:c403263e9d11efcbf52d472d"
+      ],
+      "candidates": [
+        {
+          "id": "listed:389709eb2673bf52bfaca274",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 브라이트닝 클렌징 앰플 리퀴드",
+          "category": "cleanser",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=10",
+          "sourceProductId": "10",
+          "stockStatus": "temporarily_out_of_stock",
+          "sourcePages": [
+            [
+              28,
+              8
+            ],
+            [
+              43,
+              8
+            ],
+            [
+              53,
+              4
+            ],
+            [
+              69,
+              1
+            ],
+            [
+              96,
+              1
+            ],
+            [
+              260,
+              5
+            ],
+            [
+              316,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:3bcf565abf2459adacd58dc8",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 알에스 링클 리페어 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=51",
+          "sourceProductId": "51",
+          "stockStatus": "temporarily_out_of_stock",
+          "sourcePages": [
+            [
+              28,
+              8
+            ],
+            [
+              43,
+              8
+            ],
+            [
+              68,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:a2b67ec25c1bc696bf09a6ec",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 얼티밋 페이스업 리프팅 에멀젼",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=60",
+          "sourceProductId": "60",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              8
+            ],
+            [
+              43,
+              7
+            ],
+            [
+              66,
+              1
+            ],
+            [
+              260,
+              5
+            ],
+            [
+              318,
+              1
+            ],
+            [
+              348,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:8fdc15eb8c7243836d0fd7cd",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 얼티밋 페이스업 리프팅 스킨",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=64",
+          "sourceProductId": "64",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              8
+            ],
+            [
+              43,
+              7
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              260,
+              5
+            ],
+            [
+              318,
+              1
+            ],
+            [
+              348,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:1e0bd4561d49ac544a1753cb",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 인텐스 브라이트닝 세럼 대용량",
+          "category": "serum",
+          "volume": "80ml",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=68",
+          "sourceProductId": "68",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              7
+            ],
+            [
+              43,
+              7
+            ],
+            [
+              67,
+              1
+            ],
+            [
+              260,
+              5
+            ],
+            [
+              280,
+              1
+            ],
+            [
+              316,
+              2
+            ],
+            [
+              348,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:9e69d6ee77bba3b7ac0b4baa",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 카밍 드래곤시카 앰플세럼",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=73",
+          "sourceProductId": "73",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              7
+            ],
+            [
+              43,
+              7
+            ],
+            [
+              65,
+              2
+            ],
+            [
+              260,
+              5
+            ],
+            [
+              320,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:8212ebbd17dc345ca4c1f7bd",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 카밍 드래곤시카 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=75",
+          "sourceProductId": "75",
+          "stockStatus": "temporarily_out_of_stock",
+          "sourcePages": [
+            [
+              28,
+              7
+            ],
+            [
+              43,
+              7
+            ],
+            [
+              68,
+              1
+            ],
+            [
+              260,
+              5
+            ],
+            [
+              320,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:794a96493c62d2f7c92440f6",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 카밍 드래곤시카 토너",
+          "category": "toner",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=78",
+          "sourceProductId": "78",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              7
+            ],
+            [
+              43,
+              7
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              260,
+              4
+            ],
+            [
+              320,
+              1
+            ],
+            [
+              348,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:0474c48f6ef5524c292df994",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 에센셜 하이드라 스킨 소프너",
+          "category": "toner",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=118",
+          "sourceProductId": "118",
+          "stockStatus": "temporarily_out_of_stock",
+          "sourcePages": [
+            [
+              28,
+              6
+            ],
+            [
+              43,
+              6
+            ],
+            [
+              53,
+              4
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              260,
+              4
+            ],
+            [
+              265,
+              1
+            ],
+            [
+              319,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:0ca310f12a7609be212875bf",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 에센셜 하이드라 앰플",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=122",
+          "sourceProductId": "122",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              6
+            ],
+            [
+              43,
+              5
+            ],
+            [
+              53,
+              4
+            ],
+            [
+              65,
+              1
+            ],
+            [
+              260,
+              4
+            ],
+            [
+              265,
+              1
+            ],
+            [
+              319,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:acb1c6d30985ce48a41c830e",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀투셀 스킨 소프너",
+          "category": "toner",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=124",
+          "sourceProductId": "124",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              6
+            ],
+            [
+              43,
+              5
+            ],
+            [
+              53,
+              3
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              75,
+              2
+            ],
+            [
+              260,
+              4
+            ],
+            [
+              317,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:074ac2865cb05df2f82857b0",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 펩타리프트 코어 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=136",
+          "sourceProductId": "136",
+          "stockStatus": "temporarily_out_of_stock",
+          "sourcePages": [
+            [
+              43,
+              5
+            ],
+            [
+              53,
+              3
+            ],
+            [
+              68,
+              1
+            ],
+            [
+              260,
+              4
+            ],
+            [
+              318,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:ab48354367ee6b8a70f390b5",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 펩타리프트 코어 앰플",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=137",
+          "sourceProductId": "137",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              43,
+              5
+            ],
+            [
+              53,
+              3
+            ],
+            [
+              65,
+              1
+            ],
+            [
+              260,
+              4
+            ],
+            [
+              318,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:004370017fd3353e92a36ab0",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 브라이트닝 익스트림 스킨 소프너",
+          "category": "toner",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=138",
+          "sourceProductId": "138",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              43,
+              5
+            ],
+            [
+              53,
+              3
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              96,
+              1
+            ],
+            [
+              260,
+              3
+            ],
+            [
+              316,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:62cf4f6275d9cce4a090228a",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 브라이트닝 익스트림 에멀젼",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=139",
+          "sourceProductId": "139",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              43,
+              5
+            ],
+            [
+              53,
+              3
+            ],
+            [
+              66,
+              1
+            ],
+            [
+              96,
+              1
+            ],
+            [
+              260,
+              3
+            ],
+            [
+              316,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:04f79430e7ec84222e18e3ba",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 브라이트닝 익스트림 파우더 앰플",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=141",
+          "sourceProductId": "141",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              43,
+              4
+            ],
+            [
+              53,
+              3
+            ],
+            [
+              65,
+              1
+            ],
+            [
+              96,
+              1
+            ],
+            [
+              260,
+              3
+            ],
+            [
+              316,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:d4b921c8b6126f11c071246d",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 브라이트닝 익스트림 필링 젤",
+          "category": "cleanser",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=145",
+          "sourceProductId": "145",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              4
+            ],
+            [
+              43,
+              4
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              69,
+              1
+            ],
+            [
+              96,
+              1
+            ],
+            [
+              260,
+              3
+            ],
+            [
+              316,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:ac94923265e444a4cc885d13",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 레미디 트리플 샷 앰플",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=147",
+          "sourceProductId": "147",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              4
+            ],
+            [
+              43,
+              4
+            ],
+            [
+              65,
+              1
+            ],
+            [
+              260,
+              3
+            ],
+            [
+              317,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:5503f0c87fb84c95897e7c24",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 레미디 화이트 토닝 인젝션 앰플",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=150",
+          "sourceProductId": "150",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              4
+            ],
+            [
+              43,
+              4
+            ],
+            [
+              65,
+              1
+            ],
+            [
+              260,
+              3
+            ],
+            [
+              316,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:01a74b0a363fbceed7368a9e",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀 브라이트닝 익스트림 클렌징 폼",
+          "category": "cleanser",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=162",
+          "sourceProductId": "162",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              4
+            ],
+            [
+              43,
+              4
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              69,
+              1
+            ],
+            [
+              96,
+              1
+            ],
+            [
+              260,
+              2
+            ],
+            [
+              316,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:f82289a6352d8aa25183858a",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀레스티얼 콜라겐 캡슐 앰플",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=181",
+          "sourceProductId": "181",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              53,
+              2
+            ],
+            [
+              340,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:b0341f9c13c0b54aa5abca1b",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 포도 피디알엔 샷 앰플",
+          "category": "serum",
+          "volume": "20ml",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=360",
+          "sourceProductId": "360",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              3
+            ],
+            [
+              43,
+              3
+            ],
+            [
+              261,
+              1
+            ],
+            [
+              267,
+              1
+            ],
+            [
+              271,
+              1
+            ],
+            [
+              272,
+              1
+            ],
+            [
+              275,
+              1
+            ],
+            [
+              281,
+              1
+            ],
+            [
+              283,
+              1
+            ],
+            [
+              286,
+              1
+            ],
+            [
+              298,
+              1
+            ],
+            [
+              301,
+              1
+            ],
+            [
+              345,
+              1
+            ],
+            [
+              351,
+              1
+            ],
+            [
+              363,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:24ee9613de8fa587070f73ae",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 에센셜 하이드라 에멀젼",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=447",
+          "sourceProductId": "447",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              2
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              66,
+              1
+            ],
+            [
+              260,
+              2
+            ],
+            [
+              265,
+              1
+            ],
+            [
+              319,
+              2
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:5fc5f8d48cbb803c9c73acea",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀투셀 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=449",
+          "sourceProductId": "449",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              2
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              68,
+              1
+            ],
+            [
+              75,
+              1
+            ],
+            [
+              260,
+              2
+            ],
+            [
+              317,
+              1
+            ],
+            [
+              363,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:d3c1d76006131327728bbf84",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀투셀 에멀젼",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=450",
+          "sourceProductId": "450",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              2
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              66,
+              1
+            ],
+            [
+              75,
+              1
+            ],
+            [
+              260,
+              2
+            ],
+            [
+              317,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:686a0c33475c9e9f4acfa778",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀투셀 에센스",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=451",
+          "sourceProductId": "451",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              2
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              67,
+              1
+            ],
+            [
+              75,
+              1
+            ],
+            [
+              260,
+              2
+            ],
+            [
+              317,
+              1
+            ],
+            [
+              363,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:97fca2f3119175d643bd779a",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 셀레스티얼 콜라겐 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=455",
+          "sourceProductId": "455",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              53,
+              1
+            ],
+            [
+              340,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        },
+        {
+          "id": "listed:e5ce0017f3431d65b80bcae4",
+          "brand": "리엔케이",
+          "brandAlias": "Re:NK",
+          "name": "리엔케이 인텐스 브라이트닝 비타스크럽 클렌징폼",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=457",
+          "sourceProductId": "457",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              28,
+              2
+            ],
+            [
+              69,
+              1
+            ],
+            [
+              280,
+              1
+            ],
+            [
+              348,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "9",
+          "name": "더마 클리닉 AC 클렌징 폼",
+          "category": "cleanser",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=9",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 목록 품절, 상세 503.",
+          "nextAction": "공개 본품 상세로 용량·구성 확인."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "45",
+          "name": "인텐스 브라이트닝 클리어 세럼",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=45",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "오특 45와 등록 후보 대용량 68의 용량·버전 관계 미확인.",
+          "nextAction": "45 공식 포장 용량과 본품 비교."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "270",
+          "name": "인텐스 브라이트닝 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=270",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "270 품절, 구매 가능한 오특 69와 이름 유사. 두 본품 용량·버전 미확인.",
+          "nextAction": "69·270의 본품 표기와 용량 확인 후 단일 기록 선택."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "235",
+          "name": "콜라겐 미드샷 앰플 플러스",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=235",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "거치대 증정 235, 품절 본품 290은 라벨 이미지가 다르며 본품 정확한 동일성 미확인.",
+          "nextAction": "235 및 290 본품 용량·버전 대조."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "448",
+          "name": "에센셜 하이드라 세럼",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=448",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 상세가 쿠폰 전용 로그인으로 이동.",
+          "nextAction": "공개 국내 판매처 단품 확인."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "452",
+          "name": "셀투셀 에센스 스노우화이트",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=452",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "452 상세의 공용 구매 상태와 코웨이쿠폰 177 관계 미확인.",
+          "nextAction": "공개 본품 구매·품절 상태와 177 버전 대조."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "453",
+          "name": "셀레스티얼 콜라겐 트리트먼트",
+          "category": null,
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=453",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식몰 상품은 확인했으나 토너·에센스 사용 단계 미확인.",
+          "nextAction": "국내 공개 본품 사용 단계 확인."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "282",
+          "name": "셀레스티얼 콜라겐 세럼",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=282",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 홈 및 색인에서 확인하나 연결된 국내 상세 404. 글로벌 214는 동일 국내판 근거 부족.",
+          "nextAction": "국내 공개 직접 판매 링크 확인."
+        },
+        {
+          "brand": "리엔케이",
+          "sourceProductId": "152",
+          "name": "더마 클리닉 앰플 15ml × 4",
+          "category": "serum",
+          "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=152",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "품절 묶음이 기본 판매 단위인지 별도 본품 옵션인지 불명확.",
+          "nextAction": "국내 표준 포장과 단품 여부 대조."
+        }
+      ],
+      "unconfirmed": [
+        "공식 Beauty 5페이지 및 케어 단계별 2페이지 등 5개 요청이 503. PRODUCT는 404. 올리브영·무신사 상품 목록 끝 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 513,
+        "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe",
+        "ciStatus": "in_progress",
+        "workflowRunId": 47347486893,
+        "localTestCount": 209,
+        "localBuild": "success"
+      }
+    },
+    "리우젤": {
+      "brand": "리우젤",
+      "aliases": [
+        "REUZEL",
+        "리우젤 코리아"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "수입사 전체상품 마지막 5페이지, 클렌징 마지막 1페이지. 수염·타투 전용 제외. 폼 토너 200ml 기존 조회 유지.",
+        "toner": "스킨케어 및 쉐이빙/스킨 마지막 1페이지. 기존 아스트리젠트 및 애프터쉐이브 ID 유지, 200ml 옵션 2건 대조 대기.",
+        "serum": "수입사 스킨케어·전체상품에서 얼굴 세럼 신규 없음. 비어드 전용 제외.",
+        "moisturizer": "스킨케어 마지막 1페이지의 페이스 모이스처라이저 100ml 1건 신규. 눈가 전용 474는 대조 범위에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=76",
+          "scope": "헤어/바디",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 11,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=77",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=92",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=111",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 7,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=112",
+          "scope": "쉐이브",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 6,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=116",
+          "scope": "전체상품",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cards": 78,
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=117",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 16,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=119",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 24,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=121",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 11,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=122",
+          "scope": "쉐이빙/스킨",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 13,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=123",
+          "scope": "타투",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=124",
+          "scope": "쉐이빙",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 1,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=125",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 8,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=126",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 13,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=135",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 9,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=139",
+          "scope": "공개 공식 카테고리",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cards": 77,
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=147",
+          "scope": "올인원",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=152",
+          "scope": "스킨케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 7,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/product/list.html?cate_no=155",
+          "scope": "비어드 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://reuzelkorea.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵 134개 상품",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002884",
+          "scope": "기존 제품 교차 확인. 브랜드관 전체 끝 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:ed1ca8b4b36d88432bdd843a",
+        "listed:724266a3bd6d5659afca35bd",
+        "listed:44ec6cff9e914cbd0aa97350"
+      ],
+      "candidates": [
+        {
+          "id": "listed:251d08935e47d65caf671415",
+          "brand": "리우젤",
+          "brandAlias": "REUZEL",
+          "name": "리우젤 하이드레이팅 페이스 모이스처라이저",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://reuzelkorea.co.kr/product/detail.html?product_no=476",
+          "sourceProductId": "476",
+          "stockStatus": "in_stock",
+          "sourcePages": [
+            [
+              116,
+              3
+            ],
+            [
+              122,
+              1
+            ],
+            [
+              139,
+              3
+            ],
+            [
+              152,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 513,
+          "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "리우젤",
+          "sourceProductId": "755",
+          "name": "에프터 쉐이브 스킨 200ml",
+          "category": "toner",
+          "listingUrl": "https://reuzelkorea.co.kr/product/detail.html?product_no=755",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식몰 100ml·200ml 개별 확인. 기존 올리브영 옵션 구성 확인 불가.",
+          "nextAction": "기존 등록 옵션이 200ml를 포함하는지 확인."
+        },
+        {
+          "brand": "리우젤",
+          "sourceProductId": "756",
+          "name": "에프터 쉐이브 우드&스파이스 스킨 200ml",
+          "category": "toner",
+          "listingUrl": "https://reuzelkorea.co.kr/product/detail.html?product_no=756",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "기존 올리브영 링크에 2종 표시, 200ml 버전 포함 여부 미확인.",
+          "nextAction": "공개 옵션의 용량과 수입사 본품 버전 대조."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관 공개 응답에 전체 상품 수·마지막 페이지 미표시."
+      ],
+      "publication": {
+        "pr": 513,
+        "prHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe",
+        "ciStatus": "in_progress",
+        "workflowRunId": 47347486893,
+        "localTestCount": 209,
+        "localBuild": "success"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T12:54:18.950Z",
+    "checkedAt": "2026-12-04T13:52:06.180Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5",
-    "newlyMerged": 2,
-    "productionVerified": 60,
-    "deploymentStatus": "production_ready_and_search_verified",
-    "newPr": 510,
-    "newPrHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
-    "newPrStatus": "merged",
-    "newlySubmitted": 2,
+    "newlyMerged": 0,
+    "productionVerified": 0,
+    "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
+    "newPr": 513,
+    "newPrHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe",
+    "newPrStatus": "open",
+    "newlySubmitted": 29,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -27082,8 +29151,8 @@
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T12:45:11.663Z",
-    "workflowRunId": 47337473333,
-    "mergeCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+    "workflowRunId": 47347486893,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -27117,15 +29186,16 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "리얼베리어"
+      "리엔케이",
+      "리우젤"
     ],
-    "newCandidates": 3,
-    "eligibleCandidates": 2,
-    "identityPending": 1,
-    "pr": 510,
-    "nextBrandKey": "리엔케이",
-    "merged": 2,
-    "production": 60,
-    "workflowRunId": 47337473333
+    "newCandidates": 40,
+    "eligibleCandidates": 29,
+    "identityPending": 11,
+    "pr": 513,
+    "nextBrandKey": "리쥬덱스",
+    "merged": 0,
+    "production": 0,
+    "workflowRunId": 47347486893
   }
 }
