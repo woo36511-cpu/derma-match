@@ -40,10 +40,14 @@ jobs:
             node -e 'const a=require(process.argv[1]);if(!Array.isArray(a.results)||!Number.isInteger(a.total))process.exit(1)' "$RUNNER_TEMP/photo-readiness.json"
           }
           cat "$RUNNER_TEMP/photo-readiness.json"
+      - name: Validate recorded official photo binaries (review only)
+        run: python scripts/product-photo-audit/verify_candidate_binaries.py --repo . --out "$RUNNER_TEMP/photo-binaries.json"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: photo-audit-read-only-report
           path: |
             ${{ runner.temp }}/photo-index.json
             ${{ runner.temp }}/photo-readiness.json
+            ${{ runner.temp }}/photo-binaries.json
           retention-days: 14
