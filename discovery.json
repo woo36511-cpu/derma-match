@@ -223,15 +223,8 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedPages": 7,
-      "usefulPages": 7,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 33,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "biodance": {
       "name": "바이오던스",
@@ -1123,7 +1116,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 22,
+      "fetchedListings": 21,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -2926,7 +2919,7 @@
       "name": "이니스프리",
       "checkedAt": "2026-12-05",
       "usefulPages": 5,
-      "fetchedListings": 22
+      "fetchedListings": 21
     },
     "inyoe": {
       "name": "인요에",
@@ -21045,6 +21038,15 @@
       "category": "serum",
       "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/37708",
       "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/03/77/08/aefc9162-b943-4195-a60f-5b92ed862658.webp"
+    },
+    {
+      "id": "lookup:innisfree:38024",
+      "name": "이니스프리 레티놀 PDRN 스킨부스터 토너",
+      "brand": "이니스프리",
+      "brandAlias": "innisfree",
+      "category": "toner",
+      "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/38024",
+      "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/03/80/24/aeb54720-2d95-4af0-a667-814437ba9ca5.webp"
     },
     {
       "id": "lookup:inyoe:11",
@@ -44503,7 +44505,17 @@
       "tocobo",
       "drdifferent",
       "kioskin",
-      "swanicoco"
+      "swanicoco",
+      "dermatory",
+      "innisfree",
+      "mediheal",
+      "isntree",
+      "thera",
+      "blancdoux",
+      "pyunkangyul",
+      "beplain",
+      "anua",
+      "dermora"
     ]
   }
 }
