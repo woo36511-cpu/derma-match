@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:43:30.876Z",
+  "updatedAt": "2026-12-04T14:48:24.234Z",
   "baseCommit": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 122,
     "brandsFullyCovered": 0,
     "newCandidates": 4,
-    "pendingPublication": 4
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -29264,9 +29264,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "in_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 517,
-          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+          "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "comparisonPending": [],
@@ -29276,10 +29280,11 @@
       "publication": {
         "pr": 517,
         "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-        "ciStatus": "in_progress",
-        "localBuild": "in_progress",
+        "ciStatus": "success",
+        "localBuild": "success",
         "workflowRunId": 47356638705,
-        "localTestCount": 218
+        "localTestCount": 218,
+        "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600"
       }
     },
     "리쥬란코스메틱": {
@@ -29922,9 +29927,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "in_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 517,
-          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+          "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:449ac1e9391a49ecd30b341e",
@@ -29972,9 +29981,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "in_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 517,
-          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+          "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:90e8c8fac67a61f160418727",
@@ -30030,9 +30043,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 517,
-          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+          "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "comparisonPending": [],
@@ -30042,10 +30059,11 @@
       "publication": {
         "pr": 517,
         "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-        "ciStatus": "in_progress",
-        "localBuild": "in_progress",
+        "ciStatus": "success",
+        "localBuild": "success",
         "workflowRunId": 47356638705,
-        "localTestCount": 218
+        "localTestCount": 218,
+        "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600"
       },
       "excluded": [
         {
@@ -30068,13 +30086,13 @@
     "checkedAt": "2026-12-04T14:42:21.828Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
-    "newlyMerged": 0,
+    "mainCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+    "newlyMerged": 4,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
     "newPr": 517,
     "newPrHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-    "newPrStatus": "open",
+    "newPrStatus": "merged",
     "newlySubmitted": 4,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
@@ -30100,7 +30118,7 @@
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 31,
+    "nextProductionPending": 35,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -30122,7 +30140,7 @@
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T14:42:21.828Z",
     "workflowRunId": 47356638705,
-    "mergeCommit": null,
+    "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -30143,10 +30161,10 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
-      "workflowRunId": 47348442991,
-      "ciStatus": "queued",
-      "searchCount": 31,
+      "sha": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+      "workflowRunId": 47357620839,
+      "ciStatus": "in_progress",
+      "searchCount": 35,
       "formulaCount": 8
     }
   },
@@ -30165,7 +30183,7 @@
     "pr": 517,
     "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
     "nextBrandKey": "리쥬베닐",
-    "merged": 0,
+    "merged": 4,
     "production": 0,
     "workflowRunId": 47356638705
   }
