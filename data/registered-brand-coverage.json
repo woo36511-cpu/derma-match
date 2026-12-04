@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T23:02:40.715Z",
-  "baseCommit": "b94f91baf5e82324bf42818fe06e6a23b6289a4f",
+  "updatedAt": "2026-12-04T23:57:14.252Z",
+  "baseCommit": "223d784bbe3619af875ff2331d5fa31fcf560cf6",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "메디힐",
+  "nextBrandKey": "메이영",
   "counts": {
     "queue": 475,
-    "brandsChecked": 138,
+    "brandsChecked": 140,
     "brandsFullyCovered": 0,
-    "newCandidates": 22,
-    "pendingPublication": 0
+    "newCandidates": 3,
+    "pendingPublication": 3
   },
   "brands": {
     "비오투름": {
@@ -36207,20 +36207,455 @@
         "ciStatus": "success",
         "mergeCommit": "b94f91baf5e82324bf42818fe06e6a23b6289a4f"
       }
+    },
+    "메디힐": {
+      "brand": "메디힐",
+      "aliases": [
+        "MEDIHEAL"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 99 마지막 p1·전체상품 p1–12, 올리브영 p1–3. 새 로제 피디알엔 팩 클렌저 120ml 확인. 마데카소사이드 팩 및 클렌저 3종은 기존 ID 유지.",
+        "toner": "공식 패드 95 p1–2, 스킨케어 97 p1–2와 전체·올리브영 목록 대조. 이미 등록된 7종 본품과 리필·미니어처 구성 확인.",
+        "serum": "공식 97 p1–2, 전제품 p1–12, 올리브영 p1–3. 티트리 진정 수분 세럼 40ml는 기존 50ml·100ml SKU와 공식 처방 차이를 확인해 신규.",
+        "moisturizer": "공식 97 p1–2, 전제품 p1–12, 올리브영 p1–3. 마데카소사이드 및 PDRN 더마 크림 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=91",
+          "scope": "전체상품",
+          "status": "checked",
+          "lastPage": 12,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "listed": 138
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=92",
+          "scope": "신상품",
+          "status": "partial",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 24,
+          "unconfirmedPages": [
+            3
+          ],
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=93",
+          "scope": "공식몰 전용",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 13
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=95",
+          "scope": "패드·토너",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 15
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=97",
+          "scope": "스킨케어(토너·세럼·크림)",
+          "status": "partial",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 24,
+          "unconfirmedPages": [
+            3
+          ],
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=99",
+          "scope": "클렌징",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 12
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=323",
+          "scope": "공식 연계 목록",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 22
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=394",
+          "scope": "리필·미니어처",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 17
+        },
+        {
+          "url": "https://www.medihealshop.com/product/list.html?cate_no=415",
+          "scope": "협업 상품",
+          "status": "access_blocked",
+          "lastPage": null,
+          "pagesChecked": [],
+          "listed": 0,
+          "unconfirmedPages": [
+            1
+          ],
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.medihealshop.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unavailable",
+          "lastPage": null,
+          "listed": 0,
+          "productLinks": 0,
+          "reason": "XML 요청은 HTML 상점 페이지를 반환하여 사이트맵 항목이 없음."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000688",
+          "scope": "올리브영 전체상품 브랜드관",
+          "status": "checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listed": 64
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/9423307798",
+          "scope": "기존 쿠팡 상품 출처",
+          "status": "partial",
+          "lastPage": null,
+          "reason": "기존 검색 출처를 대조. 쿠팡 브랜드 전체상품 마지막 페이지 미확인."
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:mediheal:1014",
+        "lookup:mediheal:1031",
+        "lookup:mediheal:1032",
+        "lookup:mediheal:1157",
+        "lookup:mediheal:1496",
+        "lookup:mediheal:1515",
+        "lookup:mediheal:1517",
+        "lookup:mediheal:1520",
+        "lookup:mediheal:1586",
+        "lookup:mediheal:1647",
+        "lookup:mediheal:1675",
+        "lookup:mediheal:1676",
+        "lookup:mediheal:1677",
+        "lookup:mediheal:1678",
+        "lookup:mediheal:1679",
+        "lookup:mediheal:1680",
+        "lookup:mediheal:1710",
+        "lookup:mediheal:1726",
+        "lookup:mediheal:1747",
+        "lookup:mediheal:1748",
+        "lookup:mediheal:1749",
+        "lookup:mediheal:1750",
+        "lookup:mediheal:1752",
+        "lookup:mediheal:1756",
+        "lookup:mediheal:1757",
+        "lookup:mediheal:1765",
+        "lookup:mediheal:1854",
+        "lookup:mediheal:1855",
+        "lookup:mediheal:1856",
+        "lookup:mediheal:1861",
+        "lookup:mediheal:1862",
+        "lookup:mediheal:1863",
+        "lookup:mediheal:502",
+        "lookup:mediheal:521",
+        "lookup:mediheal:617",
+        "lookup:mediheal:917",
+        "lookup:mediheal:955",
+        "listed:4ae85a61b52c9d1f4a80872d",
+        "listed:4f548d1f292a78c7cdd959dc",
+        "listed:1919d903bf44a992d315b494",
+        "listed:35ecc44d6ab876e05a114624",
+        "listed:086c76368b5d536ff83aa0f2",
+        "listed:34914ca8432b0d58d34d0ee0",
+        "listed:335496446946d9ef016340c4",
+        "listed:94d15b8aed4b20fc945d96de",
+        "listed:284e628c4caab2155a1f0167",
+        "listed:2dc4ba5f55952cd5954ff73f",
+        "listed:000d1a7ea882f8897c910984",
+        "listed:af19dc7db0fedaf4de5c043f",
+        "listed:fa231b53063b6ce056d90541",
+        "listed:41de34260ed4edd0a4ce0be9",
+        "listed:7e243326625624ef3f62c6f5",
+        "listed:cc6060d9e7c3feae83564522",
+        "listed:b97f0460db188d2822389125",
+        "listed:3afccffed32c3f11fae40260",
+        "listed:a85445ff721caeec6a040a20",
+        "listed:32550ef421b6d68567542790"
+      ],
+      "candidates": [
+        {
+          "id": "listed:116c658a32f5d920f6084954",
+          "name": "메디힐 더마 크림 팩 클렌저 로제 피디알엔",
+          "brand": "메디힐",
+          "brandAlias": "MEDIHEAL",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://medihealshop.com/product/detail.html?product_no=1660",
+          "sourceProductId": "1660",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 550,
+          "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab"
+        },
+        {
+          "id": "listed:19ded56a7521e3868cb1b574",
+          "name": "메디힐 티트리 진정 수분 세럼",
+          "brand": "메디힐",
+          "brandAlias": "MEDIHEAL",
+          "category": "serum",
+          "volume": "40ml",
+          "listingUrl": "https://medihealshop.com/product/detail.html?product_no=957",
+          "sourceProductId": "957",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 550,
+          "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab"
+        }
+      ],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "신상품·스킨케어 p3 및 협업 목록 p1 HTTP 503",
+        "공개 사이트맵 XML 미확인",
+        "쿠팡 브랜드 전체 페이지 미확인"
+      ],
+      "publication": {
+        "pr": 550,
+        "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab",
+        "status": "ci_pending",
+        "localTestCount": 30,
+        "localBuild": "success",
+        "workflowRunId": 47450588099,
+        "productionStatus": "pending_vercel_daily_quota"
+      }
+    },
+    "메리플래닛": {
+      "brand": "메리플래닛",
+      "aliases": [
+        "MERRYPLANET"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 전제품 65·스킨케어 52/62·쇼핑하우 연계 66의 마지막 p1 및 사이트맵. 120ml 기존 ID 유지, 150ml 39/46은 버전 대기.",
+        "toner": "공식 쇼핑하우 연계 카테고리 66 마지막 p1에서 국내 멜로우 LHA 토너 250ml 단품 확인, 공식 품절 표시.",
+        "serum": "공식 SHOP·스킨케어·전제품·쇼핑하우 연계와 사이트맵. 딥 에센스 67 기존 ID 유지, 49/62의 70ml 구상품은 버전 대기.",
+        "moisturizer": "공식 SHOP·스킨케어·전제품·쇼핑하우 연계와 사이트맵. 리뉴 크림 65 유지. 기존 80ml 구성에서 별도 본품 근거 대기."
+      },
+      "sources": [
+        {
+          "url": "https://merryplanet.co.kr/product/list.html?cate_no=42",
+          "scope": "공식 SHOP·전체 상품",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 5
+        },
+        {
+          "url": "https://merryplanet.co.kr/product/list.html?cate_no=52",
+          "scope": "스킨케어",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 6
+        },
+        {
+          "url": "https://merryplanet.co.kr/product/list.html?cate_no=62",
+          "scope": "스킨케어 별도 목록",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 6
+        },
+        {
+          "url": "https://merryplanet.co.kr/product/list.html?cate_no=65",
+          "scope": "전제품 보기",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 7
+        },
+        {
+          "url": "https://merryplanet.co.kr/product/list.html?cate_no=66",
+          "scope": "다음쇼핑하우 연계 목록",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 11
+        },
+        {
+          "url": "https://merryplanet.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "lastPage": 1,
+          "listed": 17,
+          "productLinks": 6
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:merryplanet:65",
+        "lookup:merryplanet:66",
+        "lookup:merryplanet:67"
+      ],
+      "candidates": [
+        {
+          "id": "listed:22a9bfd13edc7a9da63e2d16",
+          "name": "메리플래닛 멜로우 LHA 토너",
+          "brand": "메리플래닛",
+          "brandAlias": "MERRYPLANET",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://merryplanet.co.kr/product/detail.html?product_no=50",
+          "sourceProductId": "50",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 550,
+          "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "메리플래닛",
+          "sourceProductId": "39",
+          "name": "멜로우 약산성 폼클렌징 150ml",
+          "category": "cleanser",
+          "sourceUrl": "https://merryplanet.co.kr/product/detail.html?product_no=39",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "구형 39/46이 품절. 현재 120ml 66과 국내 리뉴얼·처방 버전 대기."
+        },
+        {
+          "brand": "메리플래닛",
+          "sourceProductId": "46",
+          "name": "멜로우 폼클렌징 150ml",
+          "category": "cleanser",
+          "sourceUrl": "https://merryplanet.co.kr/product/detail.html?product_no=46",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "39와 동일명·용량. 120ml 본품과 리뉴얼 여부 확인 대기."
+        },
+        {
+          "brand": "메리플래닛",
+          "sourceProductId": "49",
+          "name": "멜로우 LHA 에센스 70ml",
+          "category": "serum",
+          "sourceUrl": "https://merryplanet.co.kr/product/detail.html?product_no=49",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "구형 49/62의 본품 동일성과 현행 67과 처방 차이 확인 대기."
+        },
+        {
+          "brand": "메리플래닛",
+          "sourceProductId": "62",
+          "name": "멜로우 에센스 70ml",
+          "category": "serum",
+          "sourceUrl": "https://merryplanet.co.kr/product/detail.html?product_no=62",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "구형 49/62 사이 상품명 차이와 현행 67과 국내 처방 확인 대기."
+        },
+        {
+          "brand": "메리플래닛",
+          "sourceProductId": "16",
+          "name": "멜로우 라인 크림 80ml (세트 구성)",
+          "category": "moisturizer",
+          "sourceUrl": "https://merryplanet.co.kr/product/detail.html?product_no=16",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "현재 고객용 독립 본품 상품 ID 미확인. 65 리뉴 크림과 대응 확인 대기."
+        }
+      ],
+      "unconfirmed": [
+        "공식 쇼핑하우 연계 범위까지 확인. 별도 허용 판매처 브랜드 전체 목록 미확인"
+      ],
+      "publication": {
+        "pr": 550,
+        "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab",
+        "status": "ci_pending",
+        "localTestCount": 30,
+        "localBuild": "success",
+        "workflowRunId": 47450588099,
+        "productionStatus": "pending_vercel_daily_quota"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T23:02:40.715Z",
+    "checkedAt": "2026-12-04T23:57:14.252Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "b94f91baf5e82324bf42818fe06e6a23b6289a4f",
-    "newlyMerged": 22,
+    "mainCommit": "223d784bbe3619af875ff2331d5fa31fcf560cf6",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_vercel_retry_after",
-    "newPr": 549,
-    "newPrHead": "76c94c5ac79d89182e674abc822599fa9150ff95",
-    "newPrStatus": "merged",
-    "newlySubmitted": 22,
+    "newPr": 550,
+    "newPrHead": "6249bec35ea9da5223bf44347898e7831e95a3ab",
+    "newPrStatus": "ci_pending",
+    "newlySubmitted": 3,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -36266,8 +36701,8 @@
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T21:52:48.437Z",
-    "workflowRunId": 47442494585,
-    "mergeCommit": "b94f91baf5e82324bf42818fe06e6a23b6289a4f",
+    "workflowRunId": 47450588099,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -36288,11 +36723,11 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "b94f91baf5e82324bf42818fe06e6a23b6289a4f",
-      "workflowRunId": 47443383034,
+      "sha": "223d784bbe3619af875ff2331d5fa31fcf560cf6",
+      "workflowRunId": 47450674673,
       "ciStatus": "queued",
       "searchCount": 158,
-      "formulaCount": 40
+      "formulaCount": 44
     },
     "production": 0,
     "latestProductionAttempt": {
@@ -36336,17 +36771,17 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "메디테라피",
-      "메디필"
+      "메디힐",
+      "메리플래닛"
     ],
-    "newCandidates": 22,
-    "eligibleCandidates": 22,
-    "identityPending": 15,
-    "pr": 549,
-    "prHead": "76c94c5ac79d89182e674abc822599fa9150ff95",
-    "nextBrandKey": "메디힐",
-    "merged": 22,
+    "newCandidates": 3,
+    "eligibleCandidates": 3,
+    "identityPending": 5,
+    "pr": 550,
+    "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab",
+    "nextBrandKey": "메이영",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47442494585
+    "workflowRunId": 47450588099
   }
 }
