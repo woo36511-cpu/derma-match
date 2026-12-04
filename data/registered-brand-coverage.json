@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T04:59:48.866Z",
+  "updatedAt": "2026-12-04T05:02:26.739Z",
   "baseCommit": "9586c011beb2277c964532dea1a87c523904d802",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 106,
     "brandsFullyCovered": 0,
     "newCandidates": 2,
-    "pendingPublication": 2
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -21203,12 +21203,13 @@
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-04",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 482,
           "prHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb"
         }
       ]
     },
@@ -21280,31 +21281,32 @@
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-04",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 482,
           "prHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T04:59:48.860Z",
+    "checkedAt": "2026-12-04T05:02:26.733Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "9586c011beb2277c964532dea1a87c523904d802",
-    "newlyMerged": 0,
+    "mainCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb",
+    "newlyMerged": 2,
     "productionVerified": 0,
-    "deploymentStatus": "daily_production_already_verified",
+    "deploymentStatus": "six_hour_policy_pr_open_daily_production_already_verified",
     "newPr": 482,
     "newPrHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
-    "newPrStatus": "open_ci_pending",
+    "newPrStatus": "merged_awaiting_production",
     "newlySubmitted": 2,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": null,
+    "mergeCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -21340,7 +21342,7 @@
       "동구밭 약산성 선 데이 클렌징 바 수분",
       "더후 천기단 화현 밸런싱 토너"
     ],
-    "nextProductionPending": 180,
+    "nextProductionPending": 182,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -21348,7 +21350,7 @@
     "productionBatchVerified": 254,
     "productionLedgerRowsMarked": 254,
     "productionDeploymentId": "dpl_A1HMHMSiqfxQkg4EthbWueWNDR2t",
-    "workflowRunId": null
+    "workflowRunId": 47270343161
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -21363,8 +21365,8 @@
     "identityPending": 3,
     "pr": 482,
     "nextBrandKey": "록시땅",
-    "merged": 0,
+    "merged": 2,
     "production": 0,
-    "workflowRunId": null
+    "workflowRunId": 47270343161
   }
 }
