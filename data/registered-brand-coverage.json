@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:52:57.756Z",
-  "baseCommit": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
+  "updatedAt": "2026-12-04T15:47:44.279Z",
+  "baseCommit": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "리쥬베닐",
+  "nextBrandKey": "린제이",
   "counts": {
     "queue": 475,
-    "brandsChecked": 122,
+    "brandsChecked": 124,
     "brandsFullyCovered": 0,
-    "newCandidates": 4,
-    "pendingPublication": 0
+    "newCandidates": 9,
+    "pendingPublication": 6
   },
   "brands": {
     "비오투름": {
@@ -30080,20 +30080,479 @@
           "evidenceUrl": "https://rejurancosmetics.co.kr/article/%EC%83%81%ED%92%88-qa/6/10833/"
         }
       ]
+    },
+    "리쥬베닐": {
+      "brand": "리쥬베닐",
+      "aliases": [
+        "Re-juvenil",
+        "REJUVENIL"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 스킨케어 전체 4개 표시 중 세안제 없음. 별도 세안제 메뉴 미발견.",
+        "toner": "토너/미스트 1페이지 마지막. 샴페인 미스트앰플 53 기존 조회 유지.",
+        "serum": "공식 세럼/앰플 0개, 전체상품 표시 대조.",
+        "moisturizer": "크림/로션 1페이지 마지막. 공식 단품 51·52 기존 조회 유지."
+      },
+      "sources": [
+        {
+          "url": "https://rejuvenil.shop/product/list.html?cate_no=42",
+          "scope": "스킨케어 전체, 4개 중 기초 3종 세트 제외",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://rejuvenil.shop/product/list.html?cate_no=50",
+          "scope": "세럼/앰플, 0개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://rejuvenil.shop/product/list.html?cate_no=51",
+          "scope": "토너/미스트, 2개 중 세트 제외",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://rejuvenil.shop/product/list.html?cate_no=53",
+          "scope": "크림/로션, 3개 중 세트 제외",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://rejuvenil.shop/product/list.html?cate_no=149",
+          "scope": "이너케어, 0개 및 조사 범위 밖",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://shop3.vindemiacos.cafe24.com/sitemap.xml",
+          "scope": "공식 robots가 지정한 공개 사이트맵 HTTP 503",
+          "status": "blocked",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:rejuvenil:51",
+        "lookup:rejuvenil:52",
+        "lookup:rejuvenil:53"
+      ],
+      "candidates": [],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "공식 robots에 명시된 Cafe24 사이트맵 HTTP 503. 별도 허용 국내 판매처 브랜드관 미확인."
+      ]
+    },
+    "리터니티": {
+      "brand": "리터니티",
+      "aliases": [
+        "RETURNITY"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "클렌징 102 및 스킨힐러 목록에서 폼 161 신규 1건.",
+        "toner": "스킨/토너 104와 전제품에서 율무 토너 47 및 스킨힐러 162 신규 2건. 204 내 단품 옵션 3종 보류.",
+        "serum": "앰플/세럼 117 및 율무·스킨힐러 목록에서 앰플 겔 164와 버블 부스터 175 신규 2건. 율무 모공 앰플 77은 올리브영 등록 40ml와 동일.",
+        "moisturizer": "전제품·율무·앰플/세럼에 교차 표시된 모공-샷 크림 205 신규 1건. 전신 호호바 오일과 기기는 제외."
+      },
+      "sources": [
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=23",
+          "scope": "SHOP ALL 16개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=45",
+          "scope": "스킨힐러 보조 목록 4개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=49",
+          "scope": "율무 보조 목록 3개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=52",
+          "scope": "순환 보조 목록 5개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=76",
+          "scope": "스킨힐러 보조 목록 5개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=89",
+          "scope": "전제품 전체 27개, 표시 합계 일치",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=93",
+          "scope": "NEW 3개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=94",
+          "scope": "BEST 9개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=99",
+          "scope": "제품유형별 24개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=100",
+          "scope": "피부고민별 21개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=101",
+          "scope": "라인별 21개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=102",
+          "scope": "클렌징 2개, 본품 및 세트",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=104",
+          "scope": "스킨/토너 5개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=105",
+          "scope": "율무 라인 10개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=106",
+          "scope": "BODY 6개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=108",
+          "scope": "스킨힐러 6개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=109",
+          "scope": "요철/피부결 10개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=110",
+          "scope": "각질/모공 9개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=111",
+          "scope": "트러블/흔적 6개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=112",
+          "scope": "수분/보습 4개, 크림은 117·105·전체 목록으로 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=113",
+          "scope": "미백/광채 5개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=117",
+          "scope": "앰플/세럼 6개, 크림 포함",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=126",
+          "scope": "백복령 2개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=130",
+          "scope": "율무 루틴 11개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=131",
+          "scope": "백복령 루틴 2개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/product/list.html?cate_no=98",
+          "scope": "루틴 화면 상품 총 19 표시와 공개 문서 11개 불일치, 다음 링크 미노출",
+          "status": "partial",
+          "lastPage": 1
+        },
+        {
+          "url": "https://returnity.co.kr/sitemap.xml",
+          "scope": "공개 XML 78개 URL, 상품은 확인한 카테고리와 중복",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A009771",
+          "scope": "브랜드관 큐레이션 및 기존 40ml 앰플 대조. 전체 목록 마지막 페이지 미노출",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://smartstore.naver.com/returnity",
+          "scope": "브랜드 공개 링크, 목록 접근 불가",
+          "status": "blocked",
+          "lastPage": null
+        },
+        {
+          "url": "https://store.kakao.com/returnity",
+          "scope": "브랜드 공개 링크, 응답에 상품 없음",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/brand/returnity",
+          "scope": "브랜드 공개 링크, 상품 목록 미노출",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.kurly.com/search?sword=%EB%A6%AC%ED%84%B0%EB%8B%88%ED%8B%B0",
+          "scope": "브랜드 링크, 공식몰과 독립적인 전체 목록 마지막 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:5bf694594b5ef7df30ab0084"
+      ],
+      "candidates": [
+        {
+          "id": "listed:d582d8403a2125d847ec900a",
+          "brand": "리터니티",
+          "brandAlias": "RETURNITY",
+          "name": "리터니티 율무 97% 토너",
+          "category": "toner",
+          "volume": "255ml",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=47",
+          "sourceProductId": "47",
+          "sourcePages": [
+            "https://returnity.co.kr/product/list.html?cate_no=89",
+            "https://returnity.co.kr/product/list.html?cate_no=104",
+            "https://returnity.co.kr/product/list.html?cate_no=105"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 524,
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+        },
+        {
+          "id": "listed:fd5be9c293b7281f2b39048c",
+          "brand": "리터니티",
+          "brandAlias": "RETURNITY",
+          "name": "리터니티 스킨힐러 클렌징 폼",
+          "category": "cleanser",
+          "volume": "200g",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=161",
+          "sourceProductId": "161",
+          "sourcePages": [
+            "https://returnity.co.kr/product/list.html?cate_no=89",
+            "https://returnity.co.kr/product/list.html?cate_no=102",
+            "https://returnity.co.kr/product/list.html?cate_no=108"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 524,
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+        },
+        {
+          "id": "listed:c10e390f72cf5cfd43dde303",
+          "brand": "리터니티",
+          "brandAlias": "RETURNITY",
+          "name": "리터니티 스킨힐러 워터 토너",
+          "category": "toner",
+          "volume": "300ml",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=162",
+          "sourceProductId": "162",
+          "sourcePages": [
+            "https://returnity.co.kr/product/list.html?cate_no=89",
+            "https://returnity.co.kr/product/list.html?cate_no=104",
+            "https://returnity.co.kr/product/list.html?cate_no=108"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed_scheduled_dispatch",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 524,
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+        },
+        {
+          "id": "listed:188db470dc38990ca3e4962b",
+          "brand": "리터니티",
+          "brandAlias": "RETURNITY",
+          "name": "리터니티 스킨힐러 앰플 겔",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=164",
+          "sourceProductId": "164",
+          "sourcePages": [
+            "https://returnity.co.kr/product/list.html?cate_no=89",
+            "https://returnity.co.kr/product/list.html?cate_no=117",
+            "https://returnity.co.kr/product/list.html?cate_no=108"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 524,
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+        },
+        {
+          "id": "listed:1bf4bb299301792aae87d1cd",
+          "brand": "리터니티",
+          "brandAlias": "RETURNITY",
+          "name": "리터니티 율무 PDRN 버블 부스터팩",
+          "category": "serum",
+          "volume": "85ml",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=175",
+          "sourceProductId": "175",
+          "sourcePages": [
+            "https://returnity.co.kr/product/list.html?cate_no=89",
+            "https://returnity.co.kr/product/list.html?cate_no=117",
+            "https://returnity.co.kr/product/list.html?cate_no=105"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 524,
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+        },
+        {
+          "id": "listed:77ba94defbc8b97f358f3cd8",
+          "brand": "리터니티",
+          "brandAlias": "RETURNITY",
+          "name": "리터니티 율무 스킨클린 모공-샷 크림",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=205",
+          "sourceProductId": "205",
+          "sourcePages": [
+            "https://returnity.co.kr/product/list.html?cate_no=89",
+            "https://returnity.co.kr/product/list.html?cate_no=117",
+            "https://returnity.co.kr/product/list.html?cate_no=105"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 524,
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "리터니티",
+          "name": "리터니티 율무 요철 모공패드",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=204",
+          "sourceProductId": "204:P00000HW000E",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "개별 구매 옵션은 확인. 한 상품 번호 204의 공용 URL을 사용하므로 개별 판매 링크 또는 기존 중복 판정에 안전하게 연결할 수 있는 식별 근거 대기."
+        },
+        {
+          "brand": "리터니티",
+          "name": "리터니티 백복령 기미잡티 패드",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=204",
+          "sourceProductId": "204:P00000HW000F",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "개별 구매 옵션은 확인. 한 상품 번호 204의 공용 URL을 사용하므로 개별 판매 링크 또는 기존 중복 판정에 안전하게 연결할 수 있는 식별 근거 대기."
+        },
+        {
+          "brand": "리터니티",
+          "name": "리터니티 스킨힐러 안티트러블 패드",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://returnity.co.kr/product/detail.html?product_no=204",
+          "sourceProductId": "204:P00000HW000G",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "개별 구매 옵션은 확인. 한 상품 번호 204의 공용 URL을 사용하므로 개별 판매 링크 또는 기존 중복 판정에 안전하게 연결할 수 있는 식별 근거 대기."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceProductId": "14",
+          "name": "유기농 호호바 오일 50ml",
+          "reason": "온가족·전신 겸용 오일, 지정 얼굴 보습제 제형 밖"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 및 외부 브랜드관 전체 마지막 페이지 미확인.",
+        "공식 루틴 경로 98의 표시 수와 추출 수 불일치. 전제품 89, 개별 유형, 루틴 하위 분류 및 사이트맵 대조 완료."
+      ],
+      "publication": {
+        "pr": 524,
+        "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+        "ciStatus": "in_progress",
+        "localBuild": "awaiting_exact_pr_ci",
+        "workflowRunId": 47368476219,
+        "localTestCount": 191
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T14:42:21.828Z",
+    "checkedAt": "2026-12-04T15:47:44.279Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "b735ad100739c430a5c8032bf9609f03f5a55a5c",
-    "newlyMerged": 4,
+    "mainCommit": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
-    "newPr": 517,
-    "newPrHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-    "newPrStatus": "merged",
-    "newlySubmitted": 4,
+    "newPr": 524,
+    "newPrHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+    "newPrStatus": "open",
+    "newlySubmitted": 6,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -30138,9 +30597,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T14:52:04.239Z",
-    "workflowRunId": 47356638705,
-    "mergeCommit": "dbda2c98bb2c60e4f06f036a8188944cbf109600",
+    "aliasCheckedAt": "2026-12-04T15:47:44.279Z",
+    "workflowRunId": 47368476219,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -30161,9 +30620,9 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "b735ad100739c430a5c8032bf9609f03f5a55a5c",
-      "workflowRunId": 47358587213,
-      "ciStatus": "in_progress",
+      "sha": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
+      "workflowRunId": 47358785978,
+      "ciStatus": "success",
       "searchCount": 35,
       "formulaCount": 12
     }
@@ -30174,17 +30633,17 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "리쥬덱스",
-      "리쥬란코스메틱"
+      "리쥬베닐",
+      "리터니티"
     ],
-    "newCandidates": 4,
-    "eligibleCandidates": 4,
-    "identityPending": 0,
-    "pr": 517,
-    "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-    "nextBrandKey": "리쥬베닐",
-    "merged": 4,
+    "newCandidates": 9,
+    "eligibleCandidates": 6,
+    "identityPending": 3,
+    "pr": 524,
+    "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+    "nextBrandKey": "린제이",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47356638705
+    "workflowRunId": 47368476219
   }
 }
