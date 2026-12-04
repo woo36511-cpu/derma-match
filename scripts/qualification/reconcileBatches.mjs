@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { isDeepStrictEqual as equal } from 'node:util';
 import { fingerprint, evaluateBatch } from './evaluate.mjs';
 import { mergeEvidence } from './mergeEvidence.mjs';
+import { qualificationListings } from './qualificationListings.mjs';
 import { createRequire } from 'node:module';
 
 // Explicit reviewed inputs only. Conflicting IDs are isolated rather than choosing a winner.
@@ -43,7 +44,8 @@ async function run() {
     throw Error('Pass unique explicitly reviewed batch paths under scripts/qualification/evidence-batches/');
   }
   const read=async p=>JSON.parse(await readFile(resolve(p),'utf8'));
-  const [main,formulas,listings,approvals]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','routineLookupExpansion','catalogRecommendationApprovals'].map(n=>read('src/data/'+n+'.json')));
+  const [main,formulas,expansion,base,approvals]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','routineLookupExpansion','routineLookupProducts','catalogRecommendationApprovals'].map(n=>read('src/data/'+n+'.json')));
+  const listings=qualificationListings(base,expansion);
   const batches=await Promise.all(paths.map(async p=>({name:basename(p),rows:await read(p)})));
   const result=reconcileBatches({main,formulas,listings,batches});
   const scopeCheck=createRequire(import.meta.url)(resolve('src/utils/getAdultFacialScopeIssue.js'));

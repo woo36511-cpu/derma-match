@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
+import { qualificationListings } from './qualificationListings.mjs';
 import { buildShadowReport } from './tieredEvidencePilot.mjs';
 const read=async name=>JSON.parse(await readFile(new URL('../../src/data/'+name+'.json',import.meta.url),'utf8'));
 export const hypotheticalGeneralAdult=Object.freeze({
@@ -7,14 +8,14 @@ export const hypotheticalGeneralAdult=Object.freeze({
  activeSkinProblem:false,priorProductReaction:false,knownAllergies:Object.freeze([])
 });
 export async function loadPilotInputs() {
- const [listings,formulas,approvals,evidenceById,registry]=await Promise.all(
+ const [expansion,formulas,approvals,evidenceById,registry,base]=await Promise.all(
   ['routineLookupExpansion','verifiedRoutineFormulas','catalogRecommendationApprovals',
-   'catalogQualificationEvidence','externalReviewPermissions'].map(read));
+   'catalogQualificationEvidence','externalReviewPermissions','routineLookupProducts'].map(read));
  let reviewBatchesById={};
  try {reviewBatchesById=await read('externalReviewAggregates');}
  catch(e){if(e.code!=='ENOENT')throw e;}
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
- return {listings,formulas,approvals,evidenceById,scopeCheck,reviewBatchesById,permissions:registry.permissions};
+ return {listings:qualificationListings(base,expansion),formulas,approvals,evidenceById,scopeCheck,reviewBatchesById,permissions:registry.permissions};
 }
 export async function runPilot() {
  const inputs=await loadPilotInputs();

@@ -1,5 +1,8 @@
 import approvals from "../data/catalogRecommendationApprovals.json";
 import listings from "../data/routineLookupExpansion.json";
+import baseListings from "../data/routineLookupProducts.json";
+import qualificationListings from "./qualificationListings";
+import { getRoutineLookupProduct } from "./routineLookup";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import { qualifyCatalogProducts } from "./catalogQualification";
 import { getRankedProductCandidates } from "./routineRecommendation";
@@ -41,4 +44,25 @@ test("an approved sunscreen can be selected with domestic SPF and PA, subject to
   } finally {
     products.length = originalLength;
   }
+});
+
+
+test("legacy listing join preserves all current approved runtime products and enables exact future identity checks", () => {
+  const joined = qualificationListings(baseListings, listings);
+  const prior = qualifyCatalogProducts(approvals, listings, formulas);
+  expect(qualifyCatalogProducts(approvals, joined, formulas)).toEqual(prior);
+  const id = "lookup:roundlab:130";
+  const listing = baseListings.products.find(p => p.id === id);
+  const formula = formulas[id];
+  expect(listing).toBeDefined();
+  expect(getRoutineLookupProduct(id)).toBeDefined();
+  // Synthetic approval object only; no real profile is created or approved.
+  const fixture = { lookupId:id, id:999999, name:listing.name, brand:listing.brand,
+    category:listing.category, volume:listing.volume, link:listing.officialUrl,
+    fullIngredients:formula.ingredients, catalogAudit:{status:"reviewed"} };
+  expect(qualifyCatalogProducts([fixture], listings, formulas)).toEqual([]);
+  expect(qualifyCatalogProducts([fixture], joined, formulas)[0].legacyLookupIds).toEqual([id]);
+  expect(qualifyCatalogProducts([{...fixture,volume:"wrong"}], joined, formulas)).toEqual([]);
+  expect(qualifyCatalogProducts([fixture], joined, {...formulas,[id]:{...formula,ingredients:formula.ingredients.slice(1)}})).toEqual([]);
+  expect(qualifyCatalogProducts([fixture], {...joined,discontinued:[{id}]}, formulas)).toEqual([]);
 });

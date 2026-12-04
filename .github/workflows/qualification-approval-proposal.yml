@@ -4,6 +4,9 @@ on:
     paths:
       - 'scripts/qualification/**'
       - 'src/utils/catalogQualificationProposal.test.js'
+      - 'src/utils/qualificationListings.js'
+      - 'src/data/routineLookupProducts.json'
+      - 'src/data/routineLookupExpansion.json'
       - '.github/workflows/qualification-approval-proposal.yml'
       - 'src/data/catalogQualificationEvidence.json'
   workflow_dispatch:
