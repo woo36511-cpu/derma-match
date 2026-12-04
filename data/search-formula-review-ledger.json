@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:51:49.390Z",
-  "catalogCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+  "updatedAt": "2026-12-04T12:54:18.950Z",
+  "catalogCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:219",
   "nextLookupIds": [
@@ -10275,9 +10275,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/511",
-      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c"
+      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c",
+      "mergeCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5"
     },
     {
       "id": "lookup:aplb:217",
@@ -10337,9 +10338,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/511",
-      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c"
+      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c",
+      "mergeCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5"
     },
     {
       "id": "lookup:aplb:218",
@@ -10408,9 +10410,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/511",
-      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c"
+      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c",
+      "mergeCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5"
     },
     {
       "id": "lookup:aplb:219",
@@ -10481,34 +10484,38 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/511",
-      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c"
+      "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c",
+      "mergeCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5"
     }
   ],
   "counts": {
     "searchEligible": 7985,
-    "verifiedInMain": 359,
-    "pendingInMain": 7626,
+    "verifiedInMain": 363,
+    "pendingInMain": 7622,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+  "catalogCountCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5",
   "lastBatch": {
     "newVerified": 4,
     "reused": 0,
     "unverified": 0,
-    "publication": "pr_open",
+    "publication": "merged",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/511",
     "prHead": "ae30a08b83f95d3e5b33fa4da8ba6ce372e9188c",
-    "ciStatus": "in_progress",
+    "ciStatus": "success",
     "workflowRunId": 47337828898,
     "qualificationEvidenceWorkflowRunId": 47337828819,
     "localTargetedTestCount": 199,
-    "mainCiStatus": "success",
+    "mainCiStatus": "queued",
     "currentProductionDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
-    "localBuild": "success"
+    "localBuild": "success",
+    "mergeCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5",
+    "mainWorkflowRunId": 47338549902,
+    "productionStatus": "pending_next_eligible_production_request"
   },
-  "mergeCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
+  "mergeCommit": "190bf8653407b48b2ca20016216eaa6dd164bbd5",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
   "outOfScopeLookupIds": [
     {
