@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:53:59.000Z",
-  "baseCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
+  "updatedAt": "2026-12-04T20:59:38.000Z",
+  "baseCommit": "764b101c0e2a8ec51c499be63bbb84331fbb60f1",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 134,
     "brandsFullyCovered": 0,
     "newCandidates": 1,
-    "pendingPublication": 1
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -34226,9 +34226,10 @@
           "stockStatus": "unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "retailerCrossCheck": "https://www.musinsa.com/products/6009813",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 543,
-          "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8"
+          "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
+          "mergeCommit": "764b101c0e2a8ec51c499be63bbb84331fbb60f1"
         }
       ],
       "comparisonPending": [
@@ -34295,9 +34296,13 @@
       "publication": {
         "pr": 543,
         "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
-        "status": "pr_open",
+        "status": "merged",
         "localTestCount": 27,
-        "localBuild": "success"
+        "localBuild": "success",
+        "mergeCommit": "764b101c0e2a8ec51c499be63bbb84331fbb60f1",
+        "workflowRunId": 47423047877,
+        "ciStatus": "success",
+        "productionStatus": "pending_vercel_daily_quota"
       }
     }
   },
@@ -34305,13 +34310,13 @@
     "checkedAt": "2026-12-04T20:53:59.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
-    "newlyMerged": 0,
+    "mainCommit": "764b101c0e2a8ec51c499be63bbb84331fbb60f1",
+    "newlyMerged": 1,
     "productionVerified": 0,
     "deploymentStatus": "skipped_vercel_retry_after",
     "newPr": 543,
     "newPrHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
-    "newPrStatus": "open",
+    "newPrStatus": "merged",
     "newlySubmitted": 1,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
@@ -34337,7 +34342,7 @@
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 133,
+    "nextProductionPending": 134,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -34357,9 +34362,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T20:53:59.000Z",
-    "workflowRunId": 47413498295,
-    "mergeCommit": "585947705724e19c8cbdd3ccba6e1b7b5c126973",
+    "aliasCheckedAt": "2026-12-04T20:59:38.000Z",
+    "workflowRunId": 47423047877,
+    "mergeCommit": "764b101c0e2a8ec51c499be63bbb84331fbb60f1",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -34380,11 +34385,11 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "585947705724e19c8cbdd3ccba6e1b7b5c126973",
-      "workflowRunId": 47414405438,
+      "sha": "764b101c0e2a8ec51c499be63bbb84331fbb60f1",
+      "workflowRunId": 47423928630,
       "ciStatus": "in_progress",
-      "searchCount": 133,
-      "formulaCount": 28
+      "searchCount": 134,
+      "formulaCount": 32
     },
     "production": 0,
     "latestProductionAttempt": {
@@ -34403,6 +34408,23 @@
       "searchCount": 87,
       "formulaCount": 24,
       "operatingAliasUnchanged": true
+    },
+    "pipelineVerificationIssue": {
+      "status": "reproduced_unresolved",
+      "firstObservedAt": "2026-12-04T20:59:38.000Z",
+      "failedRunId": 47370488774,
+      "artifactSourceRunId": 47309025515,
+      "patchPr": 541,
+      "patchHead": "013069a1f47e2c20060808fe1fcf8f4f242bc2a9",
+      "replayBase": "b19193f103dd71df230c702db316032bc3eb3da9",
+      "existingExactRecords": 325,
+      "baselineDroppedExisting": 62,
+      "baselineFailedFormulaTests": 60,
+      "patchDroppedExisting": 61,
+      "patchFailedFormulaTests": 59,
+      "rootCause": "게시 단계가 최신 full_formula_or_identity_unconfirmed을 사유 구분 없이 기존 정확 검수 레코드 제외 신호로 처리. 수정 PR 적용 후 빠진 61개는 ID, 이름, 제형, 용량, URL이 일치.",
+      "resolution": "미확인 응답과 실제 리뉴얼·식별 불일치 및 명시 보류를 분리하고, 기존 증빙이 사라지는 경우 게시 전에 중단하는 회귀 검증 필요.",
+      "repoDataLossObserved": false
     }
   },
   "queueExclusions": {
@@ -34420,7 +34442,8 @@
     "pr": 543,
     "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
     "nextBrandKey": "메디큐브",
-    "merged": 0,
-    "production": 0
+    "merged": 1,
+    "production": 0,
+    "workflowRunId": 47423047877
   }
 }
