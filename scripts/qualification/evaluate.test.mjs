@@ -163,3 +163,28 @@ test('qualification listing join fails closed on duplicate IDs and preserves exc
   assert.throws(()=>qualificationListings(a,a),/Duplicate/);
   assert.throws(()=>qualificationListings({...a,market:'US'},b),/domestic/);
 });
+
+
+test('20261205 Manyo Torriden independent image/text evidence: actual hash and strict reconciler, no approval mutation', async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,batch]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261205-0656-manyo-torriden.json'].map(read));
+ const ids=["lookup:manyo:1000000395","lookup:manyo:1906","lookup:torriden:2361","lookup:torriden:2393"];
+ const listings=qualificationListings(base,expansion);
+ assert.deepEqual(Object.keys(batch).sort(),ids);
+ for(const id of ids){assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));assert.equal(Object.hasOwn(main,id),false);}
+ const snapshot=structuredClone({main,formulas,listings,approvals,batch});
+ const args={main,formulas,listings,batches:[{name:'manyo-torriden',rows:batch}]};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);assert.equal(result.approvalEffect,'none');
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(result.evidence),prior=new Map(before.map(x=>[x.lookupId,x]));
+ for(const x of after){if(!ids.includes(x.lookupId)){assert.deepEqual(x,prior.get(x.lookupId));continue;}assert.equal(x.status,'hold');assert.equal(x.draft,undefined);assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);assert.ok(x.gaps.length<prior.get(x.lookupId).gaps.length);}
+ const again=reconcileBatches({...args,main:result.evidence});assert.deepEqual(again.added,[]);assert.deepEqual(again.blocked,[]);assert.deepEqual(again.evidence,result.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batch},snapshot);
+ const summarize=rows=>{const counts={},gaps={};const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);for(const x of rows){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}return {counts,gaps};};
+ console.log('MANYO_TORRIDEN_BATCH '+JSON.stringify({before:summarize(before),after:summarize(after),targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps})),priority:after.filter(x=>x.status==='hold').sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,15).map(x=>({id:x.lookupId,gaps:x.gaps}))}));
+});
