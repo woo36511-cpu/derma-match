@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:47:44.279Z",
+  "updatedAt": "2026-12-04T15:50:40.501Z",
   "baseCommit": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 124,
     "brandsFullyCovered": 0,
     "newCandidates": 9,
-    "pendingPublication": 6
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -30372,9 +30372,13 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "domestic_order_listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 524,
-          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+          "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:fd5be9c293b7281f2b39048c",
@@ -30393,9 +30397,13 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "domestic_order_listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 524,
-          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+          "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:c10e390f72cf5cfd43dde303",
@@ -30414,9 +30422,13 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "domestic_order_listed_scheduled_dispatch",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 524,
-          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+          "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:188db470dc38990ca3e4962b",
@@ -30435,9 +30447,13 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "domestic_order_listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 524,
-          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+          "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:1bf4bb299301792aae87d1cd",
@@ -30456,9 +30472,13 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "domestic_order_listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 524,
-          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+          "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:77ba94defbc8b97f358f3cd8",
@@ -30477,9 +30497,13 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "domestic_order_listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 524,
-          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6"
+          "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
+          "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "comparisonPending": [
@@ -30534,10 +30558,11 @@
       "publication": {
         "pr": 524,
         "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
-        "ciStatus": "in_progress",
-        "localBuild": "awaiting_exact_pr_ci",
+        "ciStatus": "success",
+        "localBuild": "success",
         "workflowRunId": 47368476219,
-        "localTestCount": 191
+        "localTestCount": 191,
+        "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4"
       }
     }
   },
@@ -30545,13 +30570,13 @@
     "checkedAt": "2026-12-04T15:47:44.279Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
-    "newlyMerged": 0,
+    "mainCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+    "newlyMerged": 6,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
     "newPr": 524,
     "newPrHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
-    "newPrStatus": "open",
+    "newPrStatus": "merged",
     "newlySubmitted": 6,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
@@ -30577,7 +30602,7 @@
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 35,
+    "nextProductionPending": 41,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -30599,7 +30624,7 @@
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T15:47:44.279Z",
     "workflowRunId": 47368476219,
-    "mergeCommit": null,
+    "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -30620,11 +30645,11 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
-      "workflowRunId": 47358785978,
-      "ciStatus": "success",
-      "searchCount": 35,
-      "formulaCount": 12
+      "sha": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+      "workflowRunId": 47369199423,
+      "ciStatus": "in_progress",
+      "searchCount": 41,
+      "formulaCount": 16
     }
   },
   "queueExclusions": {
@@ -30642,7 +30667,7 @@
     "pr": 524,
     "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
     "nextBrandKey": "린제이",
-    "merged": 0,
+    "merged": 6,
     "production": 0,
     "workflowRunId": 47368476219
   }
