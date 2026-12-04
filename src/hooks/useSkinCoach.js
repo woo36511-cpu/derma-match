@@ -1,3 +1,4 @@
+import { useApprovedExperienceFit } from "./useApprovedExperienceFit";
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { sortJourneyRecords } from "../utils/journeyStorage";
 import { readPricePreference } from "../data/pricePreference";
@@ -67,6 +68,7 @@ export function useSkinCoach() {
 
   const personalProductFeedback = useMemo(() => collectPersonalProductFeedback(storedHistory), [storedHistory]);
   const [step, setStep] = useState("start");
+  const approvedExperience = useApprovedExperienceFit(["surveyResult","result","recheck","feedback"].includes(step));
   const moisturizerObservation = useMoisturizerObservation({ ownerId, savedSurvey, storedHistory, persistRecord, setStep });
   const symptomCheck = useSymptomCheck({ ownerId, storedHistory, persistRecord, setStep });
   const [answers, setAnswers] = useState({});
@@ -270,6 +272,7 @@ export function useSkinCoach() {
     ]);
   }, [feedbackTargetProducts, feedbackDraft?.savedRecordId, personalProductFeedback, productUsageFeedback, storedHistory]);
   const feedbackRecommendationContext = {
+    approvedExperience, experienceSkinProfile: feedbackProfile,
     ...routineFilter(feedbackProfile.observationAssessment?.resolvedObservations),
     basicOnly: feedbackSurveyVersion === ADAPTIVE_SURVEY_VERSION,
     mainConcern: feedbackMainConcern,
@@ -388,6 +391,7 @@ export function useSkinCoach() {
 
   const routineSafety = getRoutineSafety(symptomCheck.assessment, activeIssueGuide);
   const legacyRecommendationContext = {
+    approvedExperience, experienceSkinProfile: surveyResult,
     ...routineFilter(surveyResult.observationAssessment?.resolvedObservations),
     mainConcern,
     personalProductFeedback,
@@ -456,6 +460,7 @@ export function useSkinCoach() {
       : 0;
 
   const surveyUserContext = {
+    approvedExperience, experienceSkinProfile: surveyResult,
     mainConcern,
     level: surveyResult.hydrationLevel,
     careNeeds: adjustedSurveyCareNeeds,
@@ -486,6 +491,7 @@ export function useSkinCoach() {
   const levelChangeMessage = getLevelChangeMessage(baseLevel, nextLevel);
   const feedbackAdvice = getFeedbackAdvice(answers);
   const userContext = {
+    approvedExperience, experienceSkinProfile: feedbackProfile,
     mainConcern: feedbackMainConcern,
     personalProductFeedback: nextPersonalProductFeedback,
     level: nextLevel,
