@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T23:51:27.180Z",
-  "baseCommit": "83446fcf85bca215980b395bc81bfe0e102fa5fb",
+  "updatedAt": "2026-12-04T00:45:06.448Z",
+  "baseCommit": "3ef4ce734cc9942ef862d51e1b6bcd62c0858b55",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "라운드랩",
+  "nextBrandKey": "랑콤",
   "counts": {
     "queue": 475,
-    "brandsChecked": 92,
+    "brandsChecked": 95,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
-    "pendingPublication": 0
+    "newCandidates": 16,
+    "pendingPublication": 16
   },
   "brands": {
     "비오투름": {
@@ -18732,20 +18732,524 @@
           "mergeCommit": "f8939f4da4b38304f98a7f0ee86d20c008345a8c"
         }
       ]
+    },
+    "라운드랩": {
+      "brand": "라운드랩",
+      "aliases": [
+        "Round Lab",
+        "ROUND LAB"
+      ],
+      "categories": {
+        "cleanser": "전제품·클렌징 목록과 올리브영에서 독도 클렌저 250ml 확인. 150ml ID 59와 200ml lookup:roundlab:221은 유지.",
+        "toner": "전제품·토너·탄력 목록에서 동백 PDRN 듀얼 캡슐 미스트 100ml 확인. 동백 PDRN 밀키 토너 등 기존 품목 유지.",
+        "serum": "전제품 및 에센스·앰플 목록에서 동백 앰플, 다른 라인 세럼을 기존 ID와 대조.",
+        "moisturizer": "전제품 및 로션·크림 1~2페이지 대조. 포 맨 플루이드의 기존 젤 로션과 버전 관계는 대기."
+      },
+      "sources": [
+        {
+          "url": "https://roundlab.co.kr/product/list.html?cate_no=26",
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://roundlab.co.kr/product/list.html?cate_no=86",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://roundlab.co.kr/product/list.html?cate_no=56",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://roundlab.co.kr/product/list.html?cate_no=58",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://roundlab.co.kr/product/list.html?cate_no=59",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://roundlab.co.kr/product/list.html?cate_no=140",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002756",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        },
+        {
+          "url": "https://roundlab.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관에서 마지막 페이지를 확인하지 못함.",
+        "공식 공개 사이트맵에 접근하지 못함."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "라운드랩",
+          "name": "라운드랩 포 맨 1025 독도 올인원 플루이드",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "listingUrl": "https://roundlab.co.kr/product/detail.html?product_no=218",
+          "sourceProductId": "218",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "기존 #234 포 맨 올인원 젤 로션 200ml와 국내 버전 관계 미확인.",
+          "nextAction": "공식 제조사 구형 명칭 또는 제품 라벨의 바코드·처방 대조."
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "라운드랩",
+          "brandAlias": "Round Lab",
+          "name": "라운드랩 동백 딥 콜라겐 탄력 PDRN 듀얼 캡슐 미스트",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://roundlab.co.kr/product/%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%9E%A9-%EB%8F%99%EB%B0%B1-%EB%94%A5-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%83%84%EB%A0%A5-pdrn-%EB%93%80%EC%96%BC-%EC%BA%A1%EC%8A%90-%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/299/category/56/display/1/",
+          "sourceProductId": "299",
+          "id": "listed:7245cf88c4cf47c21d0ec965",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라운드랩",
+          "brandAlias": "Round Lab",
+          "name": "라운드랩 1025 독도 클렌저",
+          "category": "cleanser",
+          "volume": "250ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644",
+          "sourceProductId": "A000000154644",
+          "id": "listed:cfcbb74bd13c2020de4e5194",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "라타플랑": {
+      "brand": "라타플랑",
+      "aliases": [
+        "Rataplan"
+      ],
+      "categories": {
+        "cleanser": "전제품·브랜드 홈에서 미나리 진정 클렌저와 동해 오일 투 폼 본품 확인.",
+        "toner": "미나리 토너·패드, 동해 미스트 에센스 단품 확인. 세트와 1+1 중복 제외.",
+        "serum": "미나리 진정 세럼 및 별꽃 잡티 세럼 모모레이 한정 패키지의 50ml 본품 확인. 동일 일반 포장 중복 미등록.",
+        "moisturizer": "미나리 진정 크림 75ml 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://rataplan.co.kr/product/list.html?cate_no=82",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rataplan.co.kr/",
+          "lastPage": 1,
+          "status": "official_line_and_featured_products"
+        },
+        {
+          "url": "https://www.rataplan.co.kr/product/minari.html",
+          "lastPage": 1,
+          "status": "official_line_landing"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A005271",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        },
+        {
+          "url": "https://rataplan.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관의 마지막 페이지와 공식 공개 사이트맵 미확인."
+      ],
+      "comparisonPending": [],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 미나리 진정 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=114",
+          "sourceProductId": "114",
+          "id": "listed:655fa1c269f39e4b25e8a226",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 미나리 진정 토너",
+          "category": "toner",
+          "volume": "210ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=73",
+          "sourceProductId": "73",
+          "id": "listed:2f547fa686e7858972fa9490",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 미나리 진정 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=113",
+          "sourceProductId": "113",
+          "id": "listed:bc36173074b999eded82f9f4",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 동해 심층 보습 오일 투 폼 클렌저",
+          "category": "cleanser",
+          "volume": "210ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=290",
+          "sourceProductId": "290",
+          "id": "listed:6d6868d7e13cca1f99350905",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 동해 심층 보습 미스트 에센스",
+          "category": "toner",
+          "volume": "110ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=322",
+          "sourceProductId": "322",
+          "id": "listed:23e71e91524b6e89ecdb48c0",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 별꽃비타 잡티 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=408",
+          "sourceProductId": "408",
+          "id": "listed:4f8b144d072ad8fe989e6301",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "라타플랑",
+          "brandAlias": "Rataplan",
+          "name": "라타플랑 미나리 진정 패드",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://www.rataplan.co.kr/product/%EB%AF%B8%EB%82%98%EB%A6%AC-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C/151/category/92/display/1/",
+          "sourceProductId": "151",
+          "id": "listed:e521aca81c5dbd25f16fbf2f",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
+    },
+    "랑벨": {
+      "brand": "랑벨",
+      "aliases": [
+        "Lanbelle",
+        "LANBELLE"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저 목록에서 내츄럴 딥 포어 클렌저 확인. 기존 딥 클렌징 오일과 제품 구분.",
+        "toner": "공식 토너 목록에서 핑크 시카 및 밀크씨슬 PHA 토너 확인. 기존 수분 장벽 토너 ID 유지.",
+        "serum": "공식 에센스·앰플에서 EGF·밀크씨슬·수분 장벽 앰플 확인. EGF MAX 캡슐의 단독 사용 범위는 대기.",
+        "moisturizer": "공식 크림 목록에서 수분 장벽 크림 확인. 기존 핑크 시카 크림 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://lanbelle.com/",
+          "lastPage": 1,
+          "status": "official_navigation"
+        },
+        {
+          "url": "https://lanbelle.com/goods/goods_list.php?cateCd=001",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://lanbelle.com/goods/goods_list.php?cateCd=001001",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://lanbelle.com/goods/goods_list.php?cateCd=001002",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://lanbelle.com/goods/goods_list.php?cateCd=001009",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://lanbelle.com/goods/goods_list.php?cateCd=001005",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003389",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        },
+        {
+          "url": "https://lanbelle.com/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관의 마지막 페이지와 공식 공개 사이트맵 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "랑벨",
+          "name": "울트라 리프팅 EGF MAX 캡슐",
+          "category": "serum",
+          "volume": null,
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000210",
+          "sourceProductId": "1000000210",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "일반 앰플과 별도 제품 ID이지만 단독 사용 가능 여부와 성인 얼굴 세럼 분류를 공개 본문에서 확정하지 못함.",
+          "nextAction": "공식 사용법 이미지 또는 제조사 고시에서 단독 사용 여부와 용량 확인."
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "status": "partial",
+      "candidates": [
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 핑크 시카 진정 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000195",
+          "sourceProductId": "1000000195",
+          "id": "listed:fb9ed430d47bec1c979c88dd",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 내츄럴 딥 포어 클렌저",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000025",
+          "sourceProductId": "1000000025",
+          "id": "listed:5ad25b83cbdd72edf9cbce46",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 울트라 리프팅 EGF 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000019",
+          "sourceProductId": "1000000019",
+          "id": "listed:1affa3219f1c7d85880d2202",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 수분 장벽 크림",
+          "category": "moisturizer",
+          "volume": "75ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000160",
+          "sourceProductId": "1000000160",
+          "id": "listed:98cbce8d6d378b6ef12195f8",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 밀크씨슬 포어 캡슐 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000189",
+          "sourceProductId": "1000000189",
+          "id": "listed:4ec8185f4e88bfc343c8adaf",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 밀크씨슬 포어 PHA 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000188",
+          "sourceProductId": "1000000188",
+          "id": "listed:adc28dc8705d3b82e908889b",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        },
+        {
+          "brand": "랑벨",
+          "brandAlias": "Lanbelle",
+          "name": "랑벨 수분 장벽 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000029",
+          "sourceProductId": "1000000029",
+          "id": "listed:6d563b0a9104ec19fe53f8d9",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 465,
+          "prHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+          "production": {
+            "status": "awaiting_merge"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-03T23:51:27.180Z",
+    "checkedAt": "2026-12-04T00:45:06.448Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "f8939f4da4b38304f98a7f0ee86d20c008345a8c",
-    "newlyMerged": 8,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 463,
-    "newPrHead": "b86f2ad4da22dce87f6850581bee3263cb096ae2",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 8,
+    "newPr": 465,
+    "newPrHead": "7b169c52d807e9ca5cdf412de5b54a0c1daed56e",
+    "newPrStatus": "open_checks_pending",
+    "newlySubmitted": 16,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
     "mergeCommit": "f8939f4da4b38304f98a7f0ee86d20c008345a8c",
@@ -18799,15 +19303,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "라빠레뜨뷰티",
-      "라셀틱스",
-      "라씨엘르"
+      "라운드랩",
+      "라타플랑",
+      "랑벨"
     ],
-    "eligibleCandidates": 8,
-    "identityPending": 1,
-    "pr": 463,
-    "nextBrandKey": "라운드랩",
-    "merged": 8,
+    "eligibleCandidates": 16,
+    "identityPending": 2,
+    "pr": 465,
+    "nextBrandKey": "랑콤",
+    "merged": 0,
     "production": 0
   }
 }
