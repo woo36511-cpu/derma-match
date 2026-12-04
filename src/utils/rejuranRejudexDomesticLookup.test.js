@@ -6,6 +6,7 @@ import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProdu
 test.each([
   ["listed:1e283b75553d86cb1ac83d48","serum","2ml × 14개 (28ml)"],
   ["listed:449ac1e9391a49ecd30b341e","toner","220ml / 60매"],
+  ["listed:90e8c8fac67a61f160418727","serum","30ml"],
   ["listed:511ce7530fa02f7330bf2263","toner","100ml"],
 ])("the domestic listing %s is searchable and available for routine recording", (id, category, volume) => {
   const product = getRoutineLookupProduct(id);
