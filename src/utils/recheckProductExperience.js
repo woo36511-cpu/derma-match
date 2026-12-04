@@ -25,6 +25,7 @@ export function getRecheckExperienceProducts(entries, feedbackTargets, usage) {
       category: product.category,
       volume,
       officialUrl: product.officialUrl,
+      catalogFormula: officialFormula ?? null,
       catalogFormulaCheckedAt: volume && typeof checkedAt === "string" && Number.isFinite(Date.parse(checkedAt))
         ? new Date(checkedAt).toISOString() : null,
     });

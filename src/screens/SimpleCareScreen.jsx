@@ -272,7 +272,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
         userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
       {!routineBlocked && !barrierCareFirst && !routine.isHistorical && !routineHasIrritation &&
         !plan.blockNewBasics && !concernFirst && profile.observationAssessment?.canRecommendBasics === true &&
-        <ProvisionalCareCandidates context={recommendationContext} level={profile.hydrationLevel}
+        <ProvisionalCareCandidates context={recommendationContext} level={profile.hydrationLevel} skinProfile={profile}
           retained={retainedCards} slotReviews={slotReviews} onRegister={onReviewRoutine} />}
       {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
         context={recommendationContext} renderedComparison={compareHydration} />}

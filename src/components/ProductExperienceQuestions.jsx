@@ -56,7 +56,7 @@ export function ProductExperienceQuestions({ products, drafts, consented, onCons
       </fieldset>)}
       {hasSelection && <label className="flex items-start gap-2">
         <input type="checkbox" className="mt-1" checked={consented} onChange={event => onConsent(event.target.checked)} />
-        <span>선택한 제품의 구매 경로·사용감과 이번 재검사의 건조함·유분 점수를 제품 검수용 통계에 사용하는 데 동의해요. 재검사를 저장할 때 계정당 제품·용량별 한 건을 저장하며 언제든 철회할 수 있어요.</span>
+        <span>선택한 제품의 구매 경로·사용감과 이번 재검사의 건조함·유분 점수를 제품 검수 및 다른 사용자에게 제공하는 피부 상태별 비교 추천 통계에 사용하는 데 동의해요. 계정당 제품·용량별 한 건을 저장하며, 원본 답변과 개인별 피부 점수는 공개하지 않아요. 충분한 표본의 요약 통계만 사용하며 언제든 철회할 수 있어요. 철회 후 통계는 다음 시간별 집계에서 갱신돼요.</span>
       </label>}
       <button type="button" className="underline underline-offset-2" onClick={onWithdraw}>이전에 보낸 사용감 답변 모두 철회하기</button>
     </fieldset>

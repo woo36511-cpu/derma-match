@@ -1,5 +1,5 @@
 import { createHash } from "crypto";
-import { canShowProvisional,findProvisionalCareCandidates } from "./provisionalCareCandidates";
+import { canShowProvisional,findProvisionalCareCandidates,getCollectedExperienceAdjustment } from "./provisionalCareCandidates";
 const id="lookup:fixture:1";
 const now=Date.parse("2026-12-04T12:00:00Z");
 const f={name:"기본 보습 크림",category:"moisturizer",volume:"40ml",sourceUrl:"https://example.com/product",ingredients:["정제수","글리세린","스쿠알란","판테놀","잔탄검"],checkedAt:"2026-12-04",hydrationSignal:true};
@@ -45,4 +45,17 @@ test("reviewed aggregate only affects comparison with enough reports and matchin
   const a={lookupId:id,formulaHash:row.formulaHash,volume:f.volume,band:"dry",reviewedAt:"2026-12-04",reviewStatus:"reviewed",scope:"subjective_catalog_reference_only",moisturizingFeel:{positive:20,negative:0}};
   expect((await run({experience:[a]}))[0].experienceAdjustment).toBeGreaterThan(0);
   for(const patch of [{formulaHash:"bad"},{band:"oily"},{reviewStatus:"unreviewed"},{moisturizingFeel:{positive:19,negative:0}}])expect((await run({experience:[{...a,...patch}]}))[0].experienceAdjustment).toBe(0);
+});
+
+test("live consented aggregate requires exact catalog hash, reference date, version, skin band and freshness",()=>{
+  const p={id,volume:f.volume,category:f.category,formulaHash:row.formulaHash,formulaCheckedAt:f.checkedAt};
+  const profile={skinState:{dryness:8,oiliness:2},measurementVersion:"adaptive-skin-axes-v3"};
+  const x={product_id:id,volume:f.volume,category:f.category,catalog_formula_hash:row.formulaHash,catalog_formula_checked_at:f.checkedAt,measurement_version:profile.measurementVersion,skin_band:"dry",moisture_signal:1,light_signal:0,rinse_signal:0,refreshed_at:new Date(now).toISOString()};
+  expect(getCollectedExperienceAdjustment([x],p,profile,3,now)).toBeGreaterThan(0);
+  for(const patch of [{catalog_formula_hash:"bad"},{volume:"50ml"},{catalog_formula_checked_at:"2026-12-03"},{measurement_version:"survey-8-axis-v1"},{skin_band:"oily"},{refreshed_at:"2026-12-03"},{moisture_signal:2}])expect(getCollectedExperienceAdjustment([{...x,...patch}],p,profile,3,now)).toBe(0);
+  expect(getCollectedExperienceAdjustment([x,x],p,profile,3,now)).toBe(0);
+  expect(getCollectedExperienceAdjustment([x],p,{},3,now)).toBe(0);
+});
+test("live loader failure does not remove verified provisional candidates",async()=>{
+  expect((await run({loadExperience:async()=>{throw Error("unavailable");}}))[0]).toMatchObject({id,experienceAdjustment:0});
 });

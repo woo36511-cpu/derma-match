@@ -5,10 +5,10 @@ import listings from "../data/routineLookupExpansion.json";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
 import evidence from "../data/catalogQualificationEvidence.json";
-import experience from "../data/reviewedExperienceFit.json";
+import { loadProductExperienceFit } from "../services/productExperience";
 const labels={cleanser:"세안제",toner:"토너",serum:"세럼",cream:"크림",sunscreen:"선크림"};
 
-export function ProvisionalCareCandidates({context,level,retained,slotReviews,onRegister}) {
+export function ProvisionalCareCandidates({context,level,retained,slotReviews,onRegister,skinProfile}) {
   const [requested,setRequested]=useState(false);
   const [result,setResult]=useState(null);
   const allowed=canShowProvisional(context,level);
@@ -16,11 +16,11 @@ export function ProvisionalCareCandidates({context,level,retained,slotReviews,on
     if (!requested || !allowed) return undefined;
     let current=true;
     setResult(null);
-    findProvisionalCareCandidates({listings,formulas,approvals,evidence,experience,context,level,retained,slotReviews})
+    findProvisionalCareCandidates({listings,formulas,approvals,evidence,loadExperience:loadProductExperienceFit,skinProfile,context,level,retained,slotReviews})
       .then(rows=>{if(current)setResult({context,level,rows});})
       .catch(()=>{if(current)setResult({context,level,rows:[]});});
     return ()=>{current=false;};
-  },[requested,allowed,context,level,retained,slotReviews]);
+  },[requested,allowed,context,level,retained,slotReviews,skinProfile]);
   if (!allowed) return null;
   const rows=result?.context===context && result.level===level ? result.rows : null;
   return <DetailDisclosure title="사용감 확인 중인 화장품 비교 (선택)">
@@ -32,7 +32,7 @@ export function ProvisionalCareCandidates({context,level,retained,slotReviews,on
       <p className="text-xs font-semibold">C · 사용감 확인 중 / 정식 추천 아님</p>
       <h4 className="font-bold">{labels[p.slot]} · {p.name} · {p.volume}</h4>
       {p.sunProtection && <p className="text-sm">공식 표시 SPF {p.sunProtection.spf} / PA {p.sunProtection.pa}</p>}
-      {p.experienceAdjustment!==0 && <p className="text-xs">비슷한 피부 상태의 검수된 사용감 통계를 비교 순서에만 참고했어요.</p>}
+      {p.experienceAdjustment!==0 && <p className="text-xs">동의한 사용자의 비슷한 피부 상태별 사용감 통계를 비교 순서에만 참고했어요. 실제 구매 처방과 제품 효능은 확인된 것이 아니에요.</p>}
       {p.moisturizingIngredients.length>0 && <p className="text-sm">보습 관련 확인 성분: {p.moisturizingIngredients.join(", ")}</p>}
       <p className="text-sm">공식 사용법: {p.directions}</p>
       <p className="text-sm">실제 보습감·제형·자극은 미확인. 새 제품을 시도한다면 한 번에 하나만 좁은 부위에 소량 사용하고, 불편하면 중단하세요.</p>

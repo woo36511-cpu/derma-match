@@ -31,9 +31,9 @@ export function getExperienceAdjustment(row, candidate, level, now=Date.now()) {
 }
 
 export async function browserFingerprint(f) {
-  if (!globalThis.crypto?.subtle || typeof TextEncoder === "undefined") return null;
+  if (typeof window === "undefined" || !window.crypto?.subtle || typeof TextEncoder === "undefined") return null;
   const bytes = new TextEncoder().encode(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients]));
-  const digest = await globalThis.crypto.subtle.digest("SHA-256",bytes);
+  const digest = await window.crypto.subtle.digest("SHA-256",bytes);
   return Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,"0")).join("");
 }
 
@@ -48,7 +48,7 @@ export function canShowProvisional(context, level) {
   return true;
 }
 
-export async function findProvisionalCareCandidates({listings, formulas, approvals, evidence, context, level, retained=[], slotReviews={}, experience=[], fingerprint=browserFingerprint, now=Date.now()}) {
+export async function findProvisionalCareCandidates({listings, formulas, approvals, evidence, context, level, retained=[], slotReviews={}, experience=[], loadExperience, skinProfile, fingerprint=browserFingerprint, now=Date.now()}) {
   if (!canShowProvisional(context,level)) return [];
   const excluded = new Set((listings.discontinued ?? []).map(x=>x.id));
   // Include existing held profiles in the exclusion set. No bypass of recheck_hold.
@@ -58,7 +58,7 @@ export async function findProvisionalCareCandidates({listings, formulas, approva
     const f=formulas[p.id], e=evidence[p.id];
     if (!f || !e || e.lookupId!==p.id || approved.has(p.id) || excluded.has(p.id) ||
         p.isAvailable===false || isDiscontinued(p) || getAdultFacialScopeIssue(p) ||
-        p.sourceMarket && p.sourceMarket!=="KR" || !Object.hasOwn(slots,p.category) || !slotAllowed(context,slots[p.category],retained,slotReviews) ||
+        (p.sourceMarket && p.sourceMarket!=="KR") || !Object.hasOwn(slots,p.category) || !slotAllowed(context,slots[p.category],retained,slotReviews) ||
         context.ownedProductIds?.has(p.id) || context.personalProductFeedback?.avoided?.has(p.id) ||
         p.name!==f.name || p.category!==f.category || p.volume!==f.volume || p.officialUrl!==f.sourceUrl ||
         !/^https:\/\//.test(f.sourceUrl) || !Array.isArray(f.ingredients) || f.ingredients.length<5 ||
@@ -86,9 +86,39 @@ export async function findProvisionalCareCandidates({listings, formulas, approva
     if (level>=7 && ["toner","serum","moisturizer"].includes(p.category) && get("texture")!=="light") return null;
     return {id:p.id,name:p.name,volume:p.volume,officialUrl:p.officialUrl,directions,moisturizingIngredients,
       category:p.category,slot:slots[p.category],sunProtection:p.category==="sunscreen"?sun:null,
-      formulaHash:e.formulaHash,grade:"C",approvalEffect:"none",hydrationLevel:null,texture:null,sensitivitySafe:false};
+      formulaHash:e.formulaHash,formulaCheckedAt:f.checkedAt,grade:"C",approvalEffect:"none",hydrationLevel:null,texture:null,sensitivitySafe:false};
   }));
   // Stable ordering, no fabricated texture, hydration level, efficacy, or irritation score.
-  const candidates=results.filter(Boolean).map(p=>{const matched=experience.filter(x=>x.lookupId===p.id && x.band===band(level));return {...p,experienceAdjustment:matched.length===1?getExperienceAdjustment(matched[0],p,level,now):0};});
+  const valid=results.filter(Boolean);
+  let live=[];
+  if (typeof loadExperience==="function" && valid.length) {
+    try { live=await loadExperience(valid.map(p=>p.id)); } catch { live=[]; }
+  }
+  const candidates=valid.map(p=>{
+    const matched=experience.filter(x=>x.lookupId===p.id && x.band===band(level));
+    const reviewed=matched.length===1?getExperienceAdjustment(matched[0],p,level,now):0;
+    const collected=getCollectedExperienceAdjustment(live,p,skinProfile,level,now);
+    return {...p,experienceAdjustment:collected!==0?collected:reviewed};
+  });
   return Object.values(slots).flatMap(slot=>candidates.filter(p=>p.slot===slot).sort((a,b)=>b.experienceAdjustment-a.experienceAdjustment||a.id.localeCompare(b.id)).slice(0,3));
+}
+
+export function getCollectedExperienceAdjustment(rows,p,skinProfile,level,now=Date.now()) {
+  const dry=skinProfile?.skinState?.dryness,oil=skinProfile?.skinState?.oiliness;
+  const version=skinProfile?.measurementVersion ?? "survey-8-axis-v1";
+  if (!Number.isFinite(dry)||!Number.isFinite(oil)||dry<0||dry>10||oil<0||oil>10||!Array.isArray(rows)) return 0;
+  const delta=Math.round(dry)-Math.round(oil);
+  const b=delta>=3?"dry":delta<=-3?"oily":"balanced";
+  const matches=rows.filter(r=>r.product_id===p.id && r.volume===p.volume && r.category===p.category &&
+    r.catalog_formula_hash===p.formulaHash && Number.isFinite(Date.parse(r.catalog_formula_checked_at)) &&
+    Date.parse(r.catalog_formula_checked_at)===Date.parse(p.formulaCheckedAt) &&
+    r.measurement_version===version && r.skin_band===b &&
+    Number.isFinite(Date.parse(r.refreshed_at)) && Date.parse(r.refreshed_at)<=now &&
+    now-Date.parse(r.refreshed_at)<=2*3600000);
+  if(matches.length!==1)return 0;
+  const r=matches[0];
+  if(![r.moisture_signal,r.light_signal,r.rinse_signal].every(v=>[-1,0,1].includes(v)))return 0;
+  const moistureWeight=level<=4?0.75:level>=7?0.25:0.5;
+  return p.category==="cleanser"?0.25*(0.6*r.rinse_signal+0.4*r.moisture_signal):
+    0.25*(moistureWeight*r.moisture_signal+(1-moistureWeight)*r.light_signal);
 }
