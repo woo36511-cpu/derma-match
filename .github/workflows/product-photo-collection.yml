@@ -35,9 +35,20 @@ jobs:
           if test -f docs/dearsince-photo-collector-checkpoint.json; then
             cp docs/dearsince-photo-collector-checkpoint.json "$RUNNER_TEMP/photo-collection/state.json"
           fi
-          git config user.name 'photo-audit'
-          git config user.email 'photo-audit@users.noreply.github.com'
-          git merge --no-commit --no-ff origin/main
+          # Use the current main tree, not a merge of stale catalog files.
+          # Overlay only collection tooling and test-only instrumentation.
+          git checkout --detach origin/main
+          git checkout "$(cat "$GITHUB_OUTPUT" | sed -n 's/^base=//p')" -- scripts/product-photo-audit docs/dearsince-photo-audit-state.json src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('src/utils/routineLookup.js')
+          s=p.read_text()
+          if 'export function getSearchableRoutinePhotoAuditEntries(' not in s:
+              assert 'const searchableEntries =' in s
+              assert 'export const routineLookupCount = searchableEntries.length;' in s
+              s += '\nexport function getSearchableRoutinePhotoAuditEntries() {\n  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));\n}\n'
+              p.write_text(s)
+          PY
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -54,6 +65,19 @@ jobs:
       - name: Collect up to 60 candidates with review-only status
         run: |
           python scripts/product-photo-audit/collect_photos.py --repo . --out "$RUNNER_TEMP/photo-collection" --policy scripts/product-photo-audit/policy.seed.json --effective "$RUNNER_TEMP/photo-index.json" --ledger docs/dearsince-photo-audit-state.json --limit 60
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r=Path(os.environ['RUNNER_TEMP'])
+          rows=json.loads((r/'photo-index.json').read_text())
+          report=json.loads((r/'photo-collection/report.json').read_text())
+          photos=json.loads(Path('src/data/officialProductPhotos.json').read_text())
+          ids={str(x['id']) for x in rows}
+          report['effectiveRows']=len(rows)
+          report['missingImageReference']=sum(not x.get('image') and not photos.get(str(x['id'])) for x in rows)
+          report['checkpointCurrentIds']=sum(k in ids for k in json.loads((r/'photo-collection/state.json').read_text()))
+          (r/'photo-collection/report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          PY
           cat "$RUNNER_TEMP/photo-collection/report.json"
       - uses: actions/upload-artifact@v4
         with:
