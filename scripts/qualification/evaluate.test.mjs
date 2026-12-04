@@ -37,3 +37,42 @@ test('duplicate listing rejected, rerun deterministic, input untouched',()=>{con
 
 // Run evidence consolidation regressions in the existing qualification CI job.
 import './mergeEvidence.test.mjs';
+
+test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchanged holds', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const { mergeEvidence } = await import('./mergeEvidence.mjs');
+  const read = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
+  const [published, batch, formulas, listings, approvals] = await Promise.all([
+    read('../../src/data/catalogQualificationEvidence.json'),
+    read('./evidence-batches/bioderma-held-20261204-2350.json'),
+    read('../../src/data/verifiedRoutineFormulas.json'),
+    read('../../src/data/routineLookupExpansion.json'),
+    read('../../src/data/catalogRecommendationApprovals.json')
+  ]);
+  const ids = Object.keys(batch).sort();
+  assert.deepEqual(ids, ['lookup:bioderma:1391','lookup:bioderma:1422','lookup:bioderma:1475']);
+  const baseline = Object.fromEntries(Object.entries(published).filter(([id]) => !ids.includes(id)));
+  const args = { formulas, listings, fingerprint };
+  const integrated = mergeEvidence({ ...args, main: baseline, batches: [batch] });
+  assert.deepEqual(integrated.added, ids);
+  assert.deepEqual(integrated.evidence, published);
+  assert.equal(integrated.approvalEffect, 'none');
+  const repeat = mergeEvidence({ ...args, main: published, batches: [batch] });
+  assert.deepEqual(repeat.added, []);
+  assert.deepEqual(repeat.duplicates, ids);
+  assert.deepEqual(repeat.evidence, published);
+  const before = evaluateBatch({ listings, formulas, approvals, evidenceById: baseline });
+  const after = evaluateBatch({ listings, formulas, approvals, evidenceById: published });
+  assert.equal(after.length, before.length);
+  const original = new Map(before.map(row => [row.lookupId, row]));
+  for (const row of after) {
+    if (!ids.includes(row.lookupId)) assert.deepEqual(row, original.get(row.lookupId));
+    else {
+      assert.equal(original.get(row.lookupId).status, 'hold');
+      assert.equal(row.status, 'hold');
+      assert.equal(row.draft, undefined);
+      assert.equal(row.estimates.hydrationLevel, null);
+      assert.equal(row.estimates.sensitivitySafe, false);
+    }
+  }
+});
