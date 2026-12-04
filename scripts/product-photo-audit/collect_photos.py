@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only repository input; writes only a separate review/staging directory."""
-import argparse, hashlib, io, json, re, time, unicodedata
+import argparse, hashlib, io, json, re, time, unicodedata, fcntl
+from email.utils import parsedate_to_datetime
 from collections import Counter
 from pathlib import Path
 from html.parser import HTMLParser
@@ -19,7 +20,16 @@ PR465=['listed:'+x for x in PR465]
 VOL=re.compile(r'(?<![\d.])(\d+(?:\.\d+)?)\s*(ml|㎖|g|그램|밀리리터|매|ea|개)(?![a-z])', re.I)
 BAD=re.compile(r'placeholder|no[_-]?image|empty[_-]?thumb|default[_-]?image|(?:^|[/_-])logo(?:[./_-]|$)',re.I)
 class Hold(Exception): pass
-class Retry(Exception): pass
+class Retry(Exception):
+    def __init__(self, reason, retry_after=0):
+        super().__init__(reason); self.retry_after=retry_after
+
+def retry_delay(value, now=None):
+    if not value: return 0
+    try: return max(0, int(value))
+    except ValueError:
+        try: return max(0, parsedate_to_datetime(value).timestamp()-(time.time() if now is None else now))
+        except (ValueError, TypeError, OverflowError): return 0
 
 def read(p, default=None):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
@@ -100,7 +110,7 @@ class Redirect(HTTPRedirectHandler):
     def __init__(self,hosts): self.hosts=hosts
     def redirect_request(self,req,fp,code,msg,headers,newurl):
         if not allowed(newurl,self.hosts): raise Hold('redirect_not_allowed')
-        return super().redirect_request(req,fp,code,msg,headers,newurl)
+        raise Hold('redirect_requires_explicit_review')
 
 class Fetcher:
     def __init__(self): self.last={}; self.robots={}
@@ -113,7 +123,7 @@ class Fetcher:
                 if len(data)>limit: raise Hold('response_too_large')
                 return data,r.headers.get_content_type(),r.geturl()
         except HTTPError as e:
-            if e.code in (408,429,500,502,503,504): raise Retry('http_'+str(e.code)) from e
+            if e.code in (408,429,500,502,503,504): raise Retry('http_'+str(e.code),retry_delay(e.headers.get('Retry-After'))) from e
             raise Hold('http_'+str(e.code)) from e
         except (URLError,TimeoutError,OSError) as e: raise Retry(type(e).__name__) from e
     def get(self,url,hosts,limit):
@@ -156,12 +166,13 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
 
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:
-        return {"status":"retry","reason":str(error),"nextRetry":(time.time() if now is None else now)+min(86400,900*2**min(attempts,6))}
+        return {"status":"retry","reason":str(error),"nextRetry":(time.time() if now is None else now)+max(error.retry_after,min(86400,900*2**min(attempts,6)))}
     return {"status":"hold","reason":str(error)}
 
-def run(args):
+def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
     if out==repo or repo in out.parents: raise SystemExit('staging must be outside repo')
+    if not args.seed and not args.effective: raise SystemExit('full collection requires effective search index')
     photos=read(repo/'src/data/officialProductPhotos.json'); rows=read(repo/'src/data/retailRoutineLookup.json'); policy=read(Path(args.policy))
     if args.effective: rows=read(Path(args.effective))
     if len({str(x['id']) for x in rows})!=len(rows): raise SystemExit('duplicate input IDs')
@@ -183,7 +194,17 @@ def run(args):
         except (Retry, Hold) as e: v=failure(attempts,e)
         except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
         v['attempts']=attempts; state[k]=v; atomic(out/'state.json',state)
+    atomic(out/'state.json',state)
     atomic(out/'report.json',{'attempted':count,'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+
+def run(args):
+    repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
+    if out==repo or repo in out.parents: raise SystemExit('staging must be outside repo')
+    out.mkdir(parents=True,exist_ok=True)
+    with (out/'run.lock').open('a') as lock:
+        try: fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        except BlockingIOError: raise SystemExit('another collector holds staging lock')
+        run_locked(args)
 
 if __name__=='__main__':
     a=argparse.ArgumentParser(); a.add_argument('--repo',required=True); a.add_argument('--out',required=True); a.add_argument('--policy',required=True); a.add_argument('--effective'); a.add_argument('--limit',type=int,default=16); a.add_argument('--seed',action='store_true'); a.add_argument('--revisit-holds',action='store_true'); run(a.parse_args())
