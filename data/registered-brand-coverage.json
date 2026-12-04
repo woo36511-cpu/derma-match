@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:55:04.500Z",
+  "updatedAt": "2026-12-04T14:42:21.828Z",
   "baseCommit": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "리쥬덱스",
+  "nextBrandKey": "리쥬베닐",
   "counts": {
     "queue": 475,
-    "brandsChecked": 120,
+    "brandsChecked": 122,
     "brandsFullyCovered": 0,
-    "newCandidates": 40,
-    "pendingPublication": 0
+    "newCandidates": 5,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -29210,20 +29210,861 @@
         "localBuild": "success",
         "mergeCommit": "115a5d932b43ffb315b40e04077b7b48663c6258"
       }
+    },
+    "리쥬덱스": {
+      "brand": "리쥬덱스",
+      "aliases": [
+        "REJUDEX",
+        "리쥬더마 EX (리뉴얼 전 브랜드)"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "제조사 공식 론칭 4종과 올리브영 공개 큐레이션에서 세안제 없음.",
+        "toner": "공식 라인업 및 올리브영에서 크림 미스트 100ml 확인, 신규.",
+        "serum": "솔루션 앰플 10ml×2 기존 등록 유지.",
+        "moisturizer": "더마 리페어링 크림 20g 기존 단품·기획 조회 유지. 기존 리쥬더마 EX에서 리뉴얼한 제품으로 제조사가 명시. 드레싱 마스크 제외."
+      },
+      "sources": [
+        {
+          "url": "https://pharmaresearch.com/sub/product/list.html?code=4",
+          "scope": "제조사 공식 국내 코스메틱 브랜드 범위",
+          "status": "brand_reference",
+          "lastPage": null
+        },
+        {
+          "url": "https://pharmaresearch.com/sub/press/view.html?curpage=1&idx=442",
+          "scope": "제조사 공식 출시 4종 및 전국 올리브영 판매",
+          "status": "official_lineup",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A021112",
+          "scope": "올리브영 큐레이션 및 전체상품·스킨케어·더모 코스메틱. 동적 상품 목록의 마지막 페이지 미확인.",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:b1bfc2283d44bd4a8a236c63",
+        "listed:05ae2a92364eb88f81ca2529",
+        "listed:c8b303f900ed1883e33f4177"
+      ],
+      "candidates": [
+        {
+          "id": "listed:511ce7530fa02f7330bf2263",
+          "brand": "리쥬덱스",
+          "brandAlias": "REJUDEX",
+          "name": "리쥬덱스 더마 리페어링 크림 미스트",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260349",
+          "sourceProductId": "A000000260349",
+          "sourcePages": [],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 517,
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+        }
+      ],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "공식 별도 쇼핑몰·사이트맵 미확인. 올리브영 브랜드관 전체 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 517,
+        "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+        "ciStatus": "pending",
+        "localBuild": "in_progress"
+      }
+    },
+    "리쥬란코스메틱": {
+      "brand": "리쥬란 코스메틱",
+      "aliases": [
+        "리쥬란코스메틱",
+        "리쥬란",
+        "REJURAN",
+        "PDRN몰"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "공식 클렌징 마지막 1페이지. 리파이닝 폼, 어드밴스드 카밍 클렌저, 올리브영 버블 워터 기존 등록 유지. 클렌징 밤 제외.",
+        "toner": "공식 토너/에멀전 마지막 1페이지 및 더마 힐러·포어 LINE-UP 마지막 1페이지. 676 본품 누락, 727 리필 포함 구성은 동일 본품.",
+        "serum": "공식 앰플/에센스 마지막 1페이지, 리커버 힐러 및 어드밴스드 마지막 1페이지. 369 정규 소포장 앰플과 458 색소 코렉터 누락, 코렉터 일시 품절 포함.",
+        "moisturizer": "공식 크림 마지막 1페이지. 액티브 인핸스드·뉴트리티브·모이스처·유스 포뮬러·포어 크림 등 동일 등록 유지. 디바이스 부스팅 젤 241의 보습제 용도 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=84",
+          "scope": "리쥬리프",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=86",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=102",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 8,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=103",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=104",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=105",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=108",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=134",
+          "scope": "과거 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=135",
+          "scope": "과거 스킨/토너",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 1,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=136",
+          "scope": "과거 로션/에멀전",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=137",
+          "scope": "과거 에센스/앰플/세럼",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=138",
+          "scope": "과거 크림",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=159",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 12,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=175",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=177",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=178",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=182",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=194",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=195",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=196",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=197",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=198",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=199",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=229",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=233",
+          "scope": "기능별",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cards": 52,
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=234",
+          "scope": "유형별",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cards": 52,
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=235",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 7,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=237",
+          "scope": "힐러",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cards": 40,
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=238",
+          "scope": "더마 힐러",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=239",
+          "scope": "바이옴 힐러",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=240",
+          "scope": "리커버 힐러",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=241",
+          "scope": "어드밴스드",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=245",
+          "scope": "탄력/주름",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cards": 47,
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=246",
+          "scope": "민감/진정",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 12,
+          "lastPage": 1,
+          "status": "partial",
+          "failedPages": {
+            "2": "HTTP Error 503: Service Unavailable"
+          }
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=247",
+          "scope": "모공/피지",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=248",
+          "scope": "수분/보습",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cards": 38,
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=249",
+          "scope": "미백/톤",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=250",
+          "scope": "각질/피부결",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 17,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=255",
+          "scope": "클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=256",
+          "scope": "토너/에멀전",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=258",
+          "scope": "앰플/에센스",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 11,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=263",
+          "scope": "크림",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 9,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=267",
+          "scope": "모든제품",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "cards": 70,
+          "lastPage": 6,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=272",
+          "scope": "공개 라인·과거 카테고리",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=274",
+          "scope": "베스트",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cards": 43,
+          "lastPage": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=310",
+          "scope": "신제품",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 24,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=322",
+          "scope": "포어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=333",
+          "scope": "포어 LINE-UP",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/product/list.html?cate_no=337",
+          "scope": "병원유통 공개 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": 1,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵 상품 81개 교차 확인",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.pdrnmall.co.kr/product/list.html?cate_no=267",
+          "scope": "별칭 도메인의 1페이지 목록이 공식몰 첫 페이지와 동일",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003824",
+          "scope": "큐레이션과 기존 국내 판매 ID 확인, 전체 상품 마지막 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:rejuran:46",
+        "lookup:rejuran:45",
+        "lookup:rejuran:105",
+        "lookup:rejuran:558",
+        "lookup:rejuran:462",
+        "lookup:rejuran:954",
+        "listed:07e6b1511c7b5676446fa02e",
+        "listed:5c381d3a50c40e5ce901370d",
+        "listed:3b43fea3490ac6f9f3c9bf48"
+      ],
+      "candidates": [
+        {
+          "id": "listed:1e283b75553d86cb1ac83d48",
+          "brand": "리쥬란코스메틱",
+          "brandAlias": "REJURAN",
+          "name": "리쥬란 리커버 힐러 씨피디알엔 리프팅 앰플",
+          "category": "serum",
+          "volume": "2ml × 14개 (28ml)",
+          "listingUrl": "https://rejurancosmetics.co.kr/product/detail.html?product_no=369",
+          "sourceProductId": "369",
+          "sourcePages": [
+            [
+              84,
+              1
+            ],
+            [
+              137,
+              1
+            ],
+            [
+              159,
+              1
+            ],
+            [
+              229,
+              1
+            ],
+            [
+              233,
+              4
+            ],
+            [
+              234,
+              4
+            ],
+            [
+              240,
+              1
+            ],
+            [
+              245,
+              3
+            ],
+            [
+              246,
+              1
+            ],
+            [
+              248,
+              3
+            ],
+            [
+              250,
+              1
+            ],
+            [
+              258,
+              1
+            ],
+            [
+              267,
+              4
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 517,
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+        },
+        {
+          "id": "listed:449ac1e9391a49ecd30b341e",
+          "brand": "리쥬란코스메틱",
+          "brandAlias": "REJURAN",
+          "name": "리쥬란 더마 힐러 포어 타이트닝 토너 패드",
+          "category": "toner",
+          "volume": "220ml / 60매",
+          "listingUrl": "https://rejurancosmetics.co.kr/product/detail.html?product_no=676",
+          "sourceProductId": "676",
+          "sourcePages": [
+            [
+              233,
+              3
+            ],
+            [
+              234,
+              3
+            ],
+            [
+              238,
+              1
+            ],
+            [
+              247,
+              1
+            ],
+            [
+              250,
+              1
+            ],
+            [
+              267,
+              4
+            ],
+            [
+              274,
+              2
+            ],
+            [
+              333,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 517,
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+        },
+        {
+          "id": "listed:90e8c8fac67a61f160418727",
+          "brand": "리쥬란코스메틱",
+          "brandAlias": "REJURAN",
+          "name": "리쥬란 어드밴스드 인텐시브 피그먼트 코렉터",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://rejurancosmetics.co.kr/product/detail.html?product_no=458",
+          "sourceProductId": "458",
+          "sourcePages": [
+            [
+              108,
+              1
+            ],
+            [
+              136,
+              1
+            ],
+            [
+              137,
+              1
+            ],
+            [
+              233,
+              5
+            ],
+            [
+              234,
+              5
+            ],
+            [
+              241,
+              1
+            ],
+            [
+              245,
+              4
+            ],
+            [
+              249,
+              1
+            ],
+            [
+              258,
+              1
+            ],
+            [
+              267,
+              6
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 517,
+          "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "리쥬란 코스메틱",
+          "sourceProductId": "241",
+          "name": "리쥬란 리쥬리프 부스팅 젤",
+          "volume": "200ml",
+          "category": "moisturizer",
+          "listingUrl": "https://rejurancosmetics.co.kr/product/detail.html?product_no=241",
+          "checkedAt": "2026-12-04",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 상세 HTTP 503. 디바이스 전용 커플링 젤과 얼굴 보습 젤의 사용 범위 미확인.",
+          "nextAction": "공개 국내 상품 설명에서 독립 얼굴 보습 용도 확인."
+        }
+      ],
+      "unconfirmed": [
+        "공식 민감/진정 2페이지와 부스팅 젤 241 상세가 HTTP 503. 올리브영 전체 상품 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 517,
+        "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+        "ciStatus": "pending",
+        "localBuild": "in_progress"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T13:55:04.500Z",
+    "checkedAt": "2026-12-04T14:42:21.828Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
-    "newlyMerged": 29,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
-    "newPr": 513,
-    "newPrHead": "c2c35ae67502b088eb7f43dde064f41d40bbbfbe",
-    "newPrStatus": "merged",
-    "newlySubmitted": 29,
+    "newPr": 517,
+    "newPrHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+    "newPrStatus": "open",
+    "newlySubmitted": 4,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -29268,9 +30109,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T13:53:08.063Z",
-    "workflowRunId": 47347486893,
-    "mergeCommit": "115a5d932b43ffb315b40e04077b7b48663c6258",
+    "aliasCheckedAt": "2026-12-04T14:42:21.828Z",
+    "workflowRunId": null,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -29304,16 +30145,16 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "리엔케이",
-      "리우젤"
+      "리쥬덱스",
+      "리쥬란코스메틱"
     ],
-    "newCandidates": 40,
-    "eligibleCandidates": 29,
-    "identityPending": 11,
-    "pr": 513,
-    "nextBrandKey": "리쥬덱스",
-    "merged": 29,
-    "production": 0,
-    "workflowRunId": 47347486893
+    "newCandidates": 5,
+    "eligibleCandidates": 4,
+    "identityPending": 1,
+    "pr": 517,
+    "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+    "nextBrandKey": "리쥬베닐",
+    "merged": 0,
+    "production": 0
   }
 }
