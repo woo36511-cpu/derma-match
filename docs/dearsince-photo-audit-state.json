@@ -1,41 +1,44 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T15:20:24+09:00",
+  "checkedAt": "2026-12-04T16:16:48+09:00",
   "source": {
     "pr": 470,
     "verifiedHead": "0640c9c1bd70574923d87771f8eb92df91979dd6",
     "runId": 47262844515,
     "artifactId": 15807971738,
     "pilotEvidenceSha": "84ac328920d3f667c1dc8e3096a256fe4a07a41b",
-    "mainRetailLookupSha": "da847e53b8371fd95067ac4956f494fc52999554",
+    "mainRetailLookupSha": "07d330bc04549a62b8d9726556344fb4b9282562",
     "mainOfficialPhotosSha": "af5c6b3c88e3ad4841f2595b15dd19e9238d2af0",
-    "latestRegressionHead": "b1d2105c1701310339da4cf2360c0d1d009afdaf",
-    "latestPhotoCiRun": 47273573881,
-    "latestAppCiRun": 47273573839,
-    "latestPhotoCiArtifact": 15812306661,
+    "latestRegressionHead": "32f4a88ab95b5e2c36c208f7a7f148e89bb44252",
+    "latestPhotoCiRun": 47280888222,
+    "latestAppCiRun": 47280888230,
+    "latestPhotoCiArtifact": 15815641368,
     "publicationWorkflowSha": "4abc5253f7cb335f7b65b1879410faa0c5716cab",
-    "publicationGate": "PR 479 merged; current main schedules four catalog publication windows; actual Vercel release history and live slot enforcement not verified; no separate deploy",
-    "latestEffectiveIndexSource": "PR 470 CI run 47273573881 artifact 15812306661; not current main"
+    "publicationGate": "PR 479 merged; main cron 15 1,7,13,19 UTC; Vercel production history confirms READY deployment requested 2026-12-04 15:14:21 KST, preceding 2026-12-04 00:01:39 KST; >=6h apart, but future slot enforcement and live browser not proven; no deployment requested by this audit",
+    "latestEffectiveIndexSource": "PR 470 head 32f4a88 CI run 47280888222 artifact 15815641368; not latest main"
   },
   "counts": {
     "pilotReviewed": 16,
     "decodedReviewOnly": 14,
     "noAcceptedCandidate": 2,
     "readyToPublish": 0,
-    "rawMainRetailRows": 3647,
+    "rawMainRetailRows": 3663,
     "rawMainPhotoEntries": 466,
-    "rawMainRowsWithoutDirectImage": 3647,
-    "priorEffectiveIndexRows": 7976,
-    "priorEffectiveMissingImage": 3629,
+    "rawMainRowsWithoutDirectImage": 3663,
+    "priorEffectiveIndexRows": 7990,
+    "priorEffectiveMissingImage": 3643,
     "latestEffectiveMissingImage": null,
     "newNetworkCollectionThisRun": 0,
     "pilotIdentityRechecked": 16,
     "newAcceptedCandidatesThisRun": 0,
     "rawMainRowsWithPhotoMapEntry": 0,
     "latestEffectiveBrokenImage": null,
-    "priorCiReusedBinaries": 13,
-    "priorCiReprobedBinaries": 1,
-    "hashRecordsCorrected": 1
+    "priorCiReusedBinaries": 14,
+    "priorCiReprobedBinaries": 0,
+    "hashRecordsCorrected": 0,
+    "distinctVerifiedHashes": 14,
+    "pilotImageUrlMatchesExistingRawMap": 0,
+    "rightsConfirmed": 0
   },
   "records": {
     "listed:98cbce8d6d378b6ef12195f8": {
@@ -63,12 +66,13 @@
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "productionBrowserVerified": false,
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:bc36173074b999eded82f9f4": {
       "id": "listed:bc36173074b999eded82f9f4",
@@ -97,12 +101,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:cfcbb74bd13c2020de4e5194": {
       "id": "listed:cfcbb74bd13c2020de4e5194",
@@ -130,7 +135,7 @@
       "retryCondition": "Wait for exact official 250 ml asset or authorized retailer asset; no repeat failed binary request without new evidence.",
       "productionBrowserVerified": false,
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00"
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00"
     },
     "listed:fb9ed430d47bec1c979c88dd": {
       "id": "listed:fb9ed430d47bec1c979c88dd",
@@ -160,12 +165,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:5ad25b83cbdd72edf9cbce46": {
       "id": "listed:5ad25b83cbdd72edf9cbce46",
@@ -195,12 +201,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:1affa3219f1c7d85880d2202": {
       "id": "listed:1affa3219f1c7d85880d2202",
@@ -230,12 +237,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:4ec8185f4e88bfc343c8adaf": {
       "id": "listed:4ec8185f4e88bfc343c8adaf",
@@ -265,12 +273,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:adc28dc8705d3b82e908889b": {
       "id": "listed:adc28dc8705d3b82e908889b",
@@ -300,12 +309,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:6d563b0a9104ec19fe53f8d9": {
       "id": "listed:6d563b0a9104ec19fe53f8d9",
@@ -335,12 +345,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:7245cf88c4cf47c21d0ec965": {
       "id": "listed:7245cf88c4cf47c21d0ec965",
@@ -368,12 +379,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:655fa1c269f39e4b25e8a226": {
       "id": "listed:655fa1c269f39e4b25e8a226",
@@ -401,12 +413,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:2f547fa686e7858972fa9490": {
       "id": "listed:2f547fa686e7858972fa9490",
@@ -434,12 +447,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:6d6868d7e13cca1f99350905": {
       "id": "listed:6d6868d7e13cca1f99350905",
@@ -467,12 +481,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:23e71e91524b6e89ecdb48c0": {
       "id": "listed:23e71e91524b6e89ecdb48c0",
@@ -500,12 +515,13 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:e521aca81c5dbd25f16fbf2f": {
       "id": "listed:e521aca81c5dbd25f16fbf2f",
@@ -533,14 +549,15 @@
       "nextRetry": null,
       "retryCondition": "Do not re-fetch unchanged verified URL/hash; review rights and browser test separately",
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "previousRecordedHash": "a48d08b0a431692a6b69c0a1b1a2c53bb3fcea1b3649f4107048034ae49ec4",
       "hashCorrectionReason": "Compared original and latest CI artifact; both agree, prior persisted hash was transcribed incorrectly.",
       "binaryEvidenceReconciledAt": "2026-12-04T15:20:24+09:00",
       "binaryEvidenceReconciledAgainst": [
         15807971738,
         15812306661
-      ]
+      ],
+      "latestBinaryReuseEvidence": "GitHub Actions artifact 15815641368/photo-binaries.json (14 cached records, 0 new fetches)"
     },
     "listed:4f8b144d072ad8fe989e6301": {
       "id": "listed:4f8b144d072ad8fe989e6301",
@@ -569,7 +586,7 @@
       "retryCondition": "After brand confirmation of exact limited SKU asset and character reuse rights; do not retry same gallery blindly.",
       "productionBrowserVerified": false,
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T15:20:24+09:00",
+      "mainIdentityCheckedAt": "2026-12-04T16:16:48+09:00",
       "latestSourceCheck": {
         "checkedAt": "2026-12-04T14:21:48+09:00",
         "officialLimitedSku": "https://rataplan.co.kr/product/detail.html?cate_no=106&display_group=1&product_no=408",
@@ -583,6 +600,7 @@
     "Prior effective search index is from the verified PR head, not latest main; direct raw-row join is not a production missing-image count.",
     "Rights and browser checks remain unresolved. No main merge or deployment. State path outside photo CI path filter to avoid redundant binary probes.",
     "14:21 run: all 16 current raw listings matched exactly; previous PR head's photo CI and app regression completed success (18 Python +19 targeted Jest tests). CI unexpectedly re-probed unchanged candidates on prior state commit; changed isolated binary verifier to reuse persisted exact-ID/page/URL/hash evidence. New code CI pending. No fresh binary requests by this run, no browser or rights confirmation, no publication.",
-    "15:20 run: inspected original and latest CI ZIP artifacts directly. Their 14 hashes match; 13 latest binary records were reused, one pad image was fetched again by CI because the persisted hash had incorrect length. Corrected persisted hash using both artifacts. Latest photo and app regression checks passed (18 Python, 19 targeted Jest, full CI jobs including production build). PR CI exported 7976 effective rows, 3629 without image; latest main exact effective count and broken images not verified. Main six-hour catalog schedule is merged; production slot enforcement not verified. Read three permission inquiry threads; no replies in those threads. No new asset fetch by this run; no rights, packaging approval, or live browser validation; 2 holds await new evidence. Do not expand until initial 16 complete; no merge or deploy."
+    "15:20 run: inspected original and latest CI ZIP artifacts directly. Their 14 hashes match; 13 latest binary records were reused, one pad image was fetched again by CI because the persisted hash had incorrect length. Corrected persisted hash using both artifacts. Latest photo and app regression checks passed (18 Python, 19 targeted Jest, full CI jobs including production build). PR CI exported 7976 effective rows, 3629 without image; latest main exact effective count and broken images not verified. Main six-hour catalog schedule is merged; production slot enforcement not verified. Read three permission inquiry threads; no replies in those threads. No new asset fetch by this run; no rights, packaging approval, or live browser validation; 2 holds await new evidence. Do not expand until initial 16 complete; no merge or deploy.",
+    "16:16 run: downloaded and parsed CI artifact 15815641368; effective PR index 7990 rows, 3643 without image, readiness 0/16. All 14 decoded candidates reused cached evidence; no new binary probes, 2 holds. Photo CI (18 Python, 19 Jest) and app CI including build success at head 32f4a88. All three permission inquiry threads contain only original outgoing message as checked; no permission verified. Main raw data refreshed, exact latest main effective index and broken-image count remain unverified. Release gate CLI reads original pilot-evidence.json by default, not durable state map; CI readiness is conservative but integration needs reconciliation before publication. No browser session/render verification, no expansion past 16, no main merge or deployment."
   ]
 }
