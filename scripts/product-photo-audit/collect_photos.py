@@ -226,7 +226,7 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
         border=[sample.getpixel((x,y)) for x,y in ((0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(w//2,h-1))]
         light_border=sum(min(px)>=235 and max(px)-min(px)<=15 for px in border)>=5
     if img in seen_urls or img_final in seen_urls or digest in seen_hashes: raise Hold('duplicate_image_review')
-    return {'id':p['id'],'name':p['name'],'volume':p['volume'],'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:
@@ -236,11 +236,14 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
 
-MATCHER_REVISION=3
+MATCHER_REVISION=4
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v):
-    return (v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<MATCHER_REVISION and v.get('attempts',0)<5
+    # Retry a fixed missing-volume serialization bug once, not unrelated malformed records.
+    missing_volume_bug=(v.get('reason')=='invalid_record_or_metadata:KeyError' and v.get('matcherRevision')==3 and v.get('identity',{}).get('volume') is None)
+    old_matcher=(v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<3
+    return (missing_volume_bug or old_matcher) and v.get('attempts',0)<5
 
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
