@@ -50,9 +50,9 @@ def namekey(s,p):
         if b and k.startswith(b): return k[len(b):]
     return k
 
-def match(p,title,size=''):
+def match(p,title,size='',allow_missing_volume=False):
     expected=volumes(p.get('volume','')); observed=volumes(title)|volumes(size)
-    if len(expected)!=1 or observed!=expected: raise Hold('volume_missing_or_mismatch')
+    if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed): raise Hold('volume_missing_or_mismatch')
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
     keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
     if namekey(title,p) not in keys: raise Hold('name_mismatch')
@@ -66,9 +66,17 @@ def encoded_url(url):
     s=urlsplit(url)
     return urlunsplit((s.scheme,s.netloc,quote(s.path,safe="/%:@!$&'()*+,;=-._~"),quote(s.query,safe="%=&?/:+;,@!$'()*-._~"),''))
 
+def explicit_sku(url):
+    s=urlsplit(encoded_url(url)); q=parse_qs(s.query)
+    m=re.match(r'^/product/(?:[^/]+/)?(\d+)(?:/|$)',s.path)
+    candidates={m.group(1)} if m else set()
+    for k in ('product_no','goodsNo','branduid'):
+        candidates.update(x for x in q.get(k,[]) if re.fullmatch(r'\d+',x))
+    if re.fullmatch(r'/goods/goods/view/?',s.path): candidates.update(x for x in q.get('no',[]) if re.fullmatch(r'\d+',x))
+    return next(iter(candidates)) if len(candidates)==1 else None
+
 def page_key(url):
-    s=urlsplit(encoded_url(url)); q=parse_qs(s.query); m=re.match(r'^/product/[^/]+/(\d+)(?:/|$)',s.path)
-    sku=m.group(1) if m else next((q[k][0] for k in ['product_no','goodsNo','branduid'] if q.get(k)),None)
+    s=urlsplit(encoded_url(url)); sku=explicit_sku(url)
     return (re.sub(r'^(www|m)\.','',host(url)),sku or s.path+'?'+s.query)
 
 class Parser(HTMLParser):
@@ -104,11 +112,12 @@ def nodes(v):
         yield v
         for k in ('@graph','mainEntity'): yield from nodes(v.get(k))
 
-def candidate(p,html,url):
+def candidate(p,html,url,allow_missing_volume=False):
     h=Parser(); h.feed(html)
     if h.canonical and page_key(urljoin(url,h.canonical))!=page_key(url): raise Hold('canonical_mismatch')
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     found=[]; eligible=[]; mismatched_sku=False
+    relaxed=allow_missing_volume and bool(explicit_sku(url))
     names=h.fields.get('상품명',set())
     sizes=set().union(*(h.fields.get(k,set()) for k in ('용량','내용물의용량','내용물의용량또는중량','용량또는중량')))
     size=' '.join(sorted(sizes))
@@ -116,12 +125,14 @@ def candidate(p,html,url):
         if n.get('url') and page_key(urljoin(url,n['url']))!=page_key(url):
             mismatched_sku=True; continue
         eligible.append(n)
-        try: match(p,n.get('name',''),str(n.get('size') or '')+' '+size)
+        try: match(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed)
         except Hold: continue
         images=n.get('image',[]); images=images if isinstance(images,list) else [images]
         if images:
             img=images[0]; img=img.get('url') or img.get('contentUrl') if isinstance(img,dict) else img
-            if isinstance(img,str) and img: found.append((urljoin(url,img),n['name'],'jsonld_product'))
+            if isinstance(img,str) and img:
+                missing=not (volumes(n.get('name',''))|volumes(str(n.get('size') or '')+' '+size))
+                found.append((urljoin(url,img),n['name'],'jsonld_product_volume_pending' if missing else 'jsonld_product'))
     if len(set(found))==1: return found[0]
     if len(set(found))>1: raise Hold('product_identity_or_image_ambiguous')
     # Fallback only to a unique explicitly labelled product name and exact volume.
@@ -134,13 +145,13 @@ def candidate(p,html,url):
             if observed and observed!=volumes(p.get('volume','')): raise Hold('volume_missing_or_mismatch')
             if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|리필',str(n.get('name','')),re.I): raise Hold('bundle_or_variant')
             if namekey(n.get('name',''),p)!=namekey(title,p): raise Hold('product_identity_or_image_ambiguous')
-        match(p,title,size)
-        if img: return (urljoin(url,img),title,'labelled_product_og_review')
+        match(p,title,size,allow_missing_volume=relaxed)
+        if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
     if products: raise Hold('product_identity_or_image_ambiguous')
     title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
-    match(p,title,size)
+    match(p,title,size,allow_missing_volume=relaxed)
     if not img: raise Hold('no_representative_image')
-    return (urljoin(url,img),title,'og_manual_review')
+    return (urljoin(url,img),title,'og_volume_pending' if not (volumes(title)|volumes(size)) else 'og_manual_review')
 
 class Redirect(HTTPRedirectHandler):
     def __init__(self,hosts): self.hosts=hosts
@@ -174,12 +185,12 @@ class Fetcher:
         if not self.robots[h].can_fetch(UA,encoded_url(url)): raise Hold('robots_disallowed')
         return self.raw(url,hosts,limit)
 
-def inspect_image(data,ctype):
+def inspect_image(data,ctype,allow_mime_mismatch=False):
     if ctype not in ('image/jpeg','image/png','image/webp'): raise Hold('invalid_content_type')
     try:
         with Image.open(io.BytesIO(data)) as im:
             if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<120 or max(im.size)>6000 or im.width*im.height>20_000_000: raise Hold('image_size_or_format')
-            if im.format != {'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype]: raise Hold('image_mime_mismatch')
+            if im.format != {'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype] and not allow_mime_mismatch: raise Hold('image_mime_mismatch')
             im.verify()
         with Image.open(io.BytesIO(data)) as im: im.load()
     except Hold: raise
@@ -200,14 +211,22 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     if not url: raise Hold('official_source_needed_or_access_denied')
     html,ctype,final=fetch.get(url,hosts,MAX_HTML)
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
-    img,title,method=candidate(p,html.decode('utf-8','replace'),final)
+    img,title,method=candidate(p,html.decode('utf-8','replace'),final,allow_missing_volume=True)
     if BAD.search(img) or not allowed(img,cdns): raise Hold('image_host_or_placeholder')
     if img in seen_urls: raise Hold('duplicate_image_review')
     data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
     if BAD.search(img_final): raise Hold('placeholder_redirect')
-    digest=inspect_image(data,ctype)
+    digest=inspect_image(data,ctype,allow_mime_mismatch=True)
+    with Image.open(io.BytesIO(data)) as im:
+        actual_format=im.format
+        # A light border is only a review hint, not proof of a single product.
+        sample=im.convert('RGBA'); sample.thumbnail((80,80))
+        sample=Image.alpha_composite(Image.new('RGBA',sample.size,'white'),sample).convert('RGB')
+        w,h=sample.size
+        border=[sample.getpixel((x,y)) for x,y in ((0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(w//2,h-1))]
+        light_border=sum(min(px)>=235 and max(px)-min(px)<=15 for px in border)>=5
     if img in seen_urls or img_final in seen_urls or digest in seen_hashes: raise Hold('duplicate_image_review')
-    return {'id':p['id'],'name':p['name'],'volume':p['volume'],'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sha256':digest,'status':'review_required','rightsConfirmed':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+    return {'id':p['id'],'name':p['name'],'volume':p['volume'],'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:
@@ -217,11 +236,11 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
 
-MATCHER_REVISION=2
-REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder'}
+MATCHER_REVISION=3
+REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v):
-    return v.get('reason') in REVISIT_REASONS and v.get('matcherRevision',1)<MATCHER_REVISION and v.get('attempts',0)<5
+    return (v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<MATCHER_REVISION and v.get('attempts',0)<5
 
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
