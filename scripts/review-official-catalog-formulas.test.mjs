@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
-import { analyzeOfficialFormula, reviewOfficialFormulaPage } from "./review-official-catalog-formulas.mjs";
+import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch } from "./review-official-catalog-formulas.mjs";
 
 test("a manually read ingredient image keeps its existing formula only on the matching official detail", async () => {
   const url = "https://pevoniahomecare.com/product/클렌저-200ml/697/";
@@ -113,4 +113,49 @@ test("Leaders matches the single product title, SKU, disclosure size, and full f
   ]) {
     assert.equal(analyzeOfficialFormula(source, product).status, "full_formula_or_identity_unconfirmed");
   }
+});
+
+function schedulerFixture(id, hostname = "example.com", extra = {}) {
+  const url = new URL("https://" + hostname + "/" + id);
+  return { url, product: { id, name: id, volume: "100ml", category: "toner", officialUrl: url.href, ...extra } };
+}
+const schedulerSaved = row => ({ name: row.product.name, volume: row.product.volume,
+  category: row.product.category, sourceUrl: row.product.officialUrl,
+  ingredients: ["정제수"], checkedAt: "2026-12-04T00:00:00Z" });
+const schedulerOptions = overrides => ({ verified: {}, reports: new Map(), newlyDiscovered: new Set(),
+  unfinished: new Set(), allowed: () => true, batchLimit: 4, hostLimit: 12, ...overrides });
+
+test("formula scheduler reserves fresh work and does not drop periodic rechecks", () => {
+  const old = Array.from({length: 4}, (_, i) => schedulerFixture("old" + i));
+  const fresh = Array.from({length: 4}, (_, i) => schedulerFixture("fresh" + i));
+  const verified = Object.fromEntries(old.map(row => [row.product.id, schedulerSaved(row)]));
+  const { batch, freshIds } = selectFormulaReviewBatch([...old, ...fresh], schedulerOptions({ verified }));
+  assert.equal(batch.filter(row => freshIds.has(row.product.id)).length, 3);
+  assert.equal(batch.length, 4);
+  assert.equal(batch[3].product.id, "old0");
+});
+test("formula scheduler resumes first and respects cooldown, scope, and normalized host caps", () => {
+  const a = schedulerFixture("a", "www.example.com"), b = schedulerFixture("b", "m.example.com");
+  const c = schedulerFixture("c", "other.example"), blocked = schedulerFixture("blocked", "blocked.example");
+  const balm = schedulerFixture("balm", "third.example", { name: "클렌징 밤", category: "cleanser" });
+  const mask = schedulerFixture("mask", "third.example", { category: "mask" });
+  const { batch } = selectFormulaReviewBatch([a, b, c, blocked, balm, mask], schedulerOptions({
+    unfinished: new Set(["b"]), allowed: url => !url.includes("blocked.example"), hostLimit: 1 }));
+  assert.deepEqual(batch.map(row => row.product.id), ["b", "c"]);
+});
+test("formula scheduler avoids prioritizing unchanged extracted evidence and prioritizes changed formulas", () => {
+  const ready = schedulerFixture("ready"), changed = schedulerFixture("changed"), fresh = schedulerFixture("fresh");
+  const reports = new Map([["ready", { ...schedulerSaved(ready), officialUrl: ready.url.href,
+    status: "formula_analysis_ready_for_review" }]]);
+  const verified = { changed: { ...schedulerSaved(changed), volume: "50ml" } };
+  const { batch, freshIds } = selectFormulaReviewBatch([ready, changed, fresh], schedulerOptions({ reports, verified, batchLimit: 2 }));
+  assert.deepEqual([...freshIds], ["changed", "fresh"]);
+  assert.deepEqual(batch.map(row => row.product.id), ["changed", "fresh"]);
+});
+test("formula scheduler fills unused recheck capacity without duplicates", () => {
+  const rows = Array.from({length: 5}, (_, i) => schedulerFixture("new" + i));
+  const { batch } = selectFormulaReviewBatch([...rows, rows[0]], schedulerOptions({ newlyDiscovered: new Set(["new4"]) }));
+  assert.equal(batch.length, 4);
+  assert.equal(batch[0].product.id, "new4");
+  assert.equal(new Set(batch.map(row => row.product.id)).size, 4);
 });
