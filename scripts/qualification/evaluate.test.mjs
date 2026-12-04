@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { evaluate,evaluateBatch,fingerprint } from './evaluate.mjs';
+const fixtures=[
+['558','아비브 어성초 흔적 에센스 패드 클리어 터치','toner','250ml',true,'정제수|글리세린|부틸렌글라이콜|나이아신아마이드|흑효모발효물|약모밀추출물(7,150ppm)|1,2-헥산다이올|하이드록시아세토페논|판테놀|프로판다이올|알란토인|카페인|아크릴레이트/C10-30알킬아크릴레이트크로스폴리머|트로메타민|카프릴릴글라이콜|세틸에틸헥사노에이트|하이드록시에틸셀룰로오스|잔탄검|폴리글리세릴-10아이소스테아레이트|에틸헥실글리세린|스쿠알란|폴리글리세린-10올리에이트|녹두싹추출물|밀싹추출물|하이드로제네이티드레시틴|브로콜리싹추출물|카프릴릭/카프릭트라이글리세라이드|다이소듐이디티에이|셀룰로오스|석시닉애씨드|백미꽃추출물|셀룰로오스검|접시꽃추출물|호노키올|토코페롤|서양벌노랑이씨추출물|솔비톨|쿼세틴',38,'pad_routine_compatibility_review'],
+['573','아비브 하이퍼 유브이 선크림 퍼펙트 쉴드 SPF50+ PA++++','sunscreen','50ml',true,'정제수|부틸렌글라이콜|디에칠아미노하이드록시벤조일헥실벤조에이트|티타늄디옥사이드|C12-15알킬벤조에이트|에칠헥실살리실레이트|부틸옥틸살리실레이트|비스-에칠헥실옥시페놀메톡시페닐트리아진|다이프로필렌글라이콜|알루미나|알루미늄스테아레이트|폴리아크릴레이트-13|폴리하이드록시스테아릭애씨드|하이드록시아세토페논|폴리아이소부텐|카프릴릴글라이콜|알루미늄하이드록사이드|스테아릭애씨드|카보머|폴리솔베이트20|솔비탄아이소스테아레이트|티트리잎오일|글리세린|알란토인|소듐팔미토일프롤린|다이포타슘글리시리제이트|1,2-헥산다이올|하이드로제네이티드레시틴|꽃송이버섯추출물|폴리글리세릴-10스테아레이트|판테놀|글루타티온|황벽나무껍질추출물|황련뿌리추출물|소듐아스코빌포스페이트|소목껍질추출물|베타-글루칸|치자추출물|옥틸도데칸올|알바수련꽃추출물|아스코빅애씨드|나이아신아마이드|수국잎추출물|세라마이드엔피|피리독신|폴릭애씨드|바이오틴|사이아노코발아민|토코페롤|이노시톨|베타-카로틴|리보플라빈|티아민에이치씨엘|리놀레익애씨드|다이소듐이디티에이',55,'official_spf_pa_unconfirmed'],
+['597','아비브 포어 클레이 팩 클렌저 어성초 차콜 팩 투 폼','cleanser','120ml',false,'정제수|글리세린|카올린|벤토나이트|미리스틱애씨드|메틸프로판다이올|1,2-헥산다이올|옥수수전분|티타늄디옥사이드|포타슘하이드록사이드|부틸렌글라이콜|글리세릴스테아레이트|셀룰로오스|소듐코코일글라이시네이트|숯가루(7,744 ppm)|팔미틱애씨드|스테아릭애씨드|마그네슘알루미늄실리케이트|약모밀추출물(3,038 ppm)|잔탄검|하이드록시아세토페논|약모밀가루(2,550 ppm)|에틸헥실글리세린|다이프로필렌글라이콜|크로뮴옥사이드그린|아가|소듐파이테이트|다시마추출물|한련초잎추출물|아이리쉬모스추출물|프룩토올리고사카라이드|베타-글루칸|하이드로제네이티드레시틴|하이드롤라이즈드하이알루로닉애씨드|알란토인|4-터피네올|석시닉애씨드|캐나다콜로이달클레이|일라이트|아시아티코사이드|마데카식애씨드|아시아틱애씨드|몬모릴로나이트|소듐하이알루로네이트|하이알루로닉애씨드|감나무잎추출물|포도추출물|잇꽃꽃추출물|호장근뿌리추출물|커피콩추출물|녹차추출물|밤껍질추출물|초피나무열매추출물|소듐하이알루로네이트크로스폴리머|하이드록시프로필트라이모늄하이알루로네이트|소듐아세틸레이티드하이알루로네이트',56,'post_rinse_comfort_unconfirmed'],
+['612','아비브 브라이트 포스 세럼 13.0 펌프','serum','30ml',true,'정제수|나이아신아마이드|글리세린|트라넥사믹애씨드|하이드로제네이티드폴리(C6-14올레핀)|1,2-헥산다이올|베타인|폴리글리세린-3|카프릴릭/카프릭트라이글리세라이드|세테아릴알코올|알파-알부틴|펜틸렌글라이콜|글리세릴스테아레이트|알파-비사보롤|마그네슘아스코빌포스페이트|판테놀|소듐아스코빌포스페이트|하이드로제네이티드레시틴|암모늄아크릴로일다이메틸타우레이트/브이피코폴리머|클로렐라 불가리스추출물|글루코오스|카보머|트로메타민|부틸렌글라이콜|프룩토올리고사카라이드|프룩토오스|유비퀴논|잔탄검|팔미틱애씨드|스테아릭애씨드|소듐하이알루로네이트|베타-글루칸|에틸헥실글리세린|토코페롤',34,'functional_addon_review']];
+for(const [n,name,category,volume,hydrationSignal,raw,count,gap] of fixtures){
+  test(`PR #448 ${n} exact ingredient count and hold`,()=>{
+    const lookupId=`lookup:abib:${n}`, sourceUrl=`https://abib.com/product/detail.html?product_no=${n}`;
+    const formula={name,category,volume,sourceUrl,checkedAt:'2026-12-03T16:42:42Z',ingredients:raw.split('|'),hydrationSignal};
+    const listing={id:lookupId,name,category,volume,officialUrl:sourceUrl,brand:'아비브'};
+    const result=evaluate({lookupId,listing,formula});
+    assert.equal(result.facts.ingredientCount,count);assert.equal(result.status,'hold');assert.ok(result.gaps.includes(gap));assert.equal(result.estimates.hydrationLevel,null);assert.equal(result.draft,undefined);
+    if(n==='573') assert.ok(!result.facts.matchedIngredientNames.cautionSignals.includes('부틸옥틸살리실레이트'));
+    if(n==='597') assert.equal(result.facts.hydrationSignal,false);
+    if(n==='612') assert.equal(result.facts.disclosedAmounts.length,0);
+  });
+}
+const lookupId='lookup:test:1', sourceUrl='https://example.com/product/1';
+const formula={name:'테스트 보습 크림',category:'moisturizer',volume:'50ml',sourceUrl,checkedAt:'2026-12-04T00:00:00Z',ingredients:['정제수','글리세린']};
+const listing={id:lookupId,name:formula.name,category:formula.category,volume:formula.volume,officialUrl:sourceUrl,brand:'테스트'};
+const input={lookupId,formula,listing};
+// Synthetic reviewed-evidence fixture only; not a claim about any real product.
+const facts=Object.fromEntries(Object.entries({facialUse:'face',useDirections:'얼굴에 펴 바름',texture:'medium',tolerabilityReview:'general_use_no_unresolved_signal',role:'hydration',fitBand:'normal_medium'}).map(([k,value])=>[k,{value,sourceUrl,sourceType:'official_domestic_product_page',verification:'reviewed',checkedAt:'2026-12-04T00:00:00Z',quote:`synthetic ${k}`} ]));
+const evidence={lookupId,formulaHash:fingerprint(formula),facts};
+test('positive synthetic path produces draft, not published approval',()=>{const r=evaluate({...input,evidence});assert.equal(r.status,'ready_for_integration');assert.equal(r.draft.category,'cream');assert.equal(r.draft.id,undefined);assert.equal(r.draft.sensitivitySafe,false);assert.equal(r.draft.careProfile.soothingSupport,0);});
+test('missing evidence does not use midpoint or guess',()=>assert.equal(evaluate(input).estimates.hydrationLevel,null));
+test('reformulation invalidates evidence',()=>assert.equal(evaluate({...input,formula:{...formula,ingredients:['정제수','판테놀']},evidence}).status,'hold'));
+test('volume mismatch',()=>assert.ok(evaluate({...input,listing:{...listing,volume:'100ml'},evidence}).gaps.includes('formula_identity_mismatch')));
+test('discontinued and facial scope excluded',()=>{assert.equal(evaluate({...input,excluded:true,evidence}).status,'excluded');assert.equal(evaluate({...input,scopeIssue:'out of scope',evidence}).status,'excluded');});
+test('existing hold never silently upgraded',()=>assert.equal(evaluate({...input,evidence,existing:{catalogAudit:{status:'recheck_hold'}}}).status,'hold'));
+test('existing reviewed profile preserved and stale profile flagged',()=>{const existing={name:formula.name,brand:listing.brand,volume:formula.volume,category:'cream',link:sourceUrl,fullIngredients:formula.ingredients,catalogAudit:{status:'reviewed'}};assert.equal(evaluate({...input,existing}).status,'existing_reviewed');assert.equal(evaluate({...input,existing:{...existing,fullIngredients:['정제수']}}).status,'hold');});
+test('wrong SKU evidence rejected',()=>assert.equal(evaluate({...input,evidence:{...evidence,lookupId:'other'}}).status,'hold'));
+test('duplicate listing rejected, rerun deterministic, input untouched',()=>{const batch={listings:{products:[listing]},formulas:{[lookupId]:formula},evidenceById:{[lookupId]:evidence}};const before=JSON.stringify(batch);assert.deepEqual(evaluateBatch(batch),evaluateBatch(batch));assert.equal(JSON.stringify(batch),before);assert.throws(()=>evaluateBatch({...batch,listings:{products:[listing,listing]}}));});

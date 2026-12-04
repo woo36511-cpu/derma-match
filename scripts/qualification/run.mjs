@@ -1,0 +1,12 @@
+import { readFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { createRequire } from 'node:module';
+import { evaluateBatch } from './evaluate.mjs';
+const root=resolve(process.argv[2]??'.');
+const read=async path=>JSON.parse(await readFile(resolve(root,path),'utf8'));
+const [listings,formulas,approvals]=await Promise.all(['routineLookupExpansion','verifiedRoutineFormulas','catalogRecommendationApprovals'].map(n=>read(`src/data/${n}.json`)));
+const evidenceById=process.argv[3]?await read(process.argv[3]):{};
+const scopeCheck=createRequire(import.meta.url)(resolve(root,'src/utils/getAdultFacialScopeIssue.js'));
+const results=evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+const counts=results.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+console.log(JSON.stringify({counts,results},null,2));
