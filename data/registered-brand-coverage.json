@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:49:41.585Z",
-  "baseCommit": "cb765e8616c681f6cd926f0fbf99bcc58d38cf42",
+  "updatedAt": "2026-12-04T04:59:48.866Z",
+  "baseCommit": "9586c011beb2277c964532dea1a87c523904d802",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "로우퀘스트",
+  "nextBrandKey": "록시땅",
   "counts": {
     "queue": 475,
-    "brandsChecked": 104,
+    "brandsChecked": 106,
     "brandsFullyCovered": 0,
-    "newCandidates": 6,
-    "pendingPublication": 0
+    "newCandidates": 2,
+    "pendingPublication": 2
   },
   "brands": {
     "비오투름": {
@@ -21118,23 +21118,193 @@
           "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         }
       ]
+    },
+    "로우퀘스트": {
+      "brand": "로우퀘스트",
+      "aliases": [
+        "RAWQUEST",
+        "Rawquest"
+      ],
+      "categories": {
+        "cleanser": "올리브영 브랜드관의 베리어 인핸싱 클렌저 190ml는 현재 ID 유지. 필링 버블폼 150ml의 판매 근거는 대기.",
+        "toner": "올리브영 단품 에키네시아 토너 패드 60매 확인. 기존 토너 투 에센스의 검색 ID 유지.",
+        "serum": "에키네시아 카밍 모이스처 앰플 50ml의 기존 ID 유지. 과거 앰플·세럼 두 본품의 직접 판매 근거 미확인.",
+        "moisturizer": "베리어 리커버리 크림 80ml와 에키네시아 카밍 모이스처 젤 크림 50ml의 기존 ID 유지. 브랜드관 증정 25ml는 제외."
+      },
+      "sources": [
+        {
+          "url": "https://linktr.ee/rawquest",
+          "lastPage": 1,
+          "status": "official_directory_checked"
+        },
+        {
+          "url": "https://www.rawquest.co.kr/",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.rawquest.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A011434",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        }
+      ],
+      "unconfirmed": [
+        "공식몰이 열리지 않아 전체·4개 종류·사이트맵의 마지막 범위 미확인. 올리브영 공개 브랜드관의 전체상품 마지막 페이지도 확정하지 못함."
+      ],
+      "comparisonPending": [
+        {
+          "name": "에키네시아 카밍 모이스처 필링 버블폼",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.glowpick.com/products/162283",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "상품 흔적은 확인했으나 공식몰 또는 허용 국내 판매처의 직접 판매 페이지와 SKU를 확인할 수 없음.",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "밀크시슬 브라이트닝 스파 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.hwahae.co.kr/products/1922718",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "상품 흔적은 확인했으나 공식몰 또는 허용 국내 판매처의 직접 판매 페이지와 SKU를 확인할 수 없음.",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "인텐스 브라이트닝 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://prod.danawa.com/info/?pcode=95319989",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "상품 흔적은 확인했으나 공식몰 또는 허용 국내 판매처의 직접 판매 페이지와 SKU를 확인할 수 없음.",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": [
+        {
+          "id": "listed:a2aae044f2462ba277cb1472",
+          "brand": "로우퀘스트",
+          "brandAlias": "RAWQUEST",
+          "name": "로우퀘스트 에키네시아 토너 패드",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000215412",
+          "sourceProductId": "A000000215412",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 482,
+          "prHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
+    },
+    "로지컬리스킨": {
+      "brand": "로지컬리스킨",
+      "aliases": [
+        "Logically Skin",
+        "LogicallySkin"
+      ],
+      "categories": {
+        "cleanser": "전체 1~2페이지와 공식 클렌저 카테고리의 케어 클렌징 폼·레드 블레미쉬·아크네 클렌저는 기존 ID 유지.",
+        "toner": "토너/스킨 1페이지 아쿠아타이드 멀티퍼포스 토너 미스트는 기존 제품.",
+        "serum": "세럼/앰플/에센스 1페이지의 리서페이스·멀티비타민·브라이튜닝은 기존 제품. 샘플 파우치 제외.",
+        "moisturizer": "공식 전체 및 크림 카테고리의 A.C 타겟 크림 30ml 확인. 멀티 리프팅·B12 기존 ID 유지. 전신 톤업 크림과 아이·핸드·증정 구성 제외."
+      },
+      "sources": [
+        {
+          "url": "https://logicallyskin.com/product/list.html?cate_no=46",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://logicallyskin.com/product/list.html?cate_no=70",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://logicallyskin.com/product/list.html?cate_no=50",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://logicallyskin.com/category/%ED%81%AC%EB%A6%BC/71/",
+          "lastPage": 1,
+          "status": "cached_category_partial"
+        },
+        {
+          "url": "https://logicallyskin.com/category/%ED%81%B4%EB%A0%8C%EC%A0%80/84/",
+          "lastPage": 1,
+          "status": "cached_category_partial"
+        },
+        {
+          "url": "https://logicallyskin.com/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://smartstore.naver.com/logicallyskin",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전상품 1·2페이지의 끝은 확인했으나, 독립 크림·클렌저 분류의 최신 페이지와 공개 사이트맵·공식 스마트스토어 목록은 미확인."
+      ],
+      "comparisonPending": [],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": [
+        {
+          "id": "listed:ba4f8a54bb821b1c3a0a917d",
+          "brand": "로지컬리스킨",
+          "brandAlias": "Logically Skin",
+          "name": "로지컬리스킨 A.C 타겟 크림 (좁쌀스팟크림)",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "listingUrl": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC%EC%A2%81%EC%8C%80%EC%8A%A4%ED%8C%9F%ED%81%AC%EB%A6%BC/52/category/46/display/1/",
+          "sourceProductId": "52",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 482,
+          "prHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T03:49:41.585Z",
+    "checkedAt": "2026-12-04T04:59:48.860Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "22ba36702522210f40e263ff541a43101efcdd9b",
-    "newlyMerged": 6,
+    "mainCommit": "9586c011beb2277c964532dea1a87c523904d802",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 474,
-    "newPrHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
-    "newPrStatus": "merged_after_production",
-    "newlySubmitted": 6,
+    "newPr": 482,
+    "newPrHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 2,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -21178,7 +21348,7 @@
     "productionBatchVerified": 254,
     "productionLedgerRowsMarked": 254,
     "productionDeploymentId": "dpl_A1HMHMSiqfxQkg4EthbWueWNDR2t",
-    "workflowRunId": 47261527096
+    "workflowRunId": null
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -21186,16 +21356,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "레이지소사이어티",
-      "로레알맨",
-      "로벡틴"
+      "로우퀘스트",
+      "로지컬리스킨"
     ],
-    "eligibleCandidates": 6,
-    "identityPending": 4,
-    "pr": 474,
-    "nextBrandKey": "로우퀘스트",
-    "merged": 6,
+    "eligibleCandidates": 2,
+    "identityPending": 3,
+    "pr": 482,
+    "nextBrandKey": "록시땅",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47261527096
+    "workflowRunId": null
   }
 }
