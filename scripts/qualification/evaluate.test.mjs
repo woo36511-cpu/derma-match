@@ -123,3 +123,41 @@ test('20261205 verified sun and Mediheal batches: exact real integration, all un
  const priority=after.filter(x=>x.status==='hold'&&x.formulaHash).map(x=>({id:x.lookupId,formulaHash:x.formulaHash,name:x.facts.name,gaps:[...new Set(x.gaps.map(group))],url:x.facts.sourceUrl})).sort((a,b)=>a.gaps.length-b.gaps.length||a.id.localeCompare(b.id)).slice(0,12);
  console.log('SERIAL_EVIDENCE_VALIDATION '+JSON.stringify({formulas:after.length,unchanged:after.length-5,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,counts,gapCounts,priority,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog regression', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,listings,approvals,batch]=await Promise.all([
+  read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),
+  read('../../src/data/routineLookupExpansion.json'),read('../../src/data/catalogRecommendationApprovals.json'),
+  read('./evidence-batches/20261205-0250-aestura-numbuzin.json')
+ ]);
+ const ids=['lookup:aestura:1012','lookup:aestura:1111','lookup:numbuzin:20'];
+ assert.deepEqual(Object.keys(batch).sort(),ids);
+ const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
+ const args={main,formulas,listings,batches:[{name:'aestura-numbuzin',rows:batch}]};
+ const snapshot=structuredClone({published,formulas,listings,approvals,batch});
+ const r=reconcileBatches(args);
+ assert.deepEqual(r.blocked,[]);assert.deepEqual(r.added,ids);assert.equal(r.approvalEffect,'none');
+ assert.deepEqual(r.evidence,published);
+ assert.deepEqual(mergeEvidence({main,formulas,listings,fingerprint,batches:[batch]}).evidence,published);
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.equal(repeat.skipped.length,3);assert.deepEqual(repeat.evidence,published);
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(published),prior=new Map(before.map(x=>[x.lookupId,x]));
+ assert.equal(after.length,before.length);
+ for(const x of after){
+  if(!ids.includes(x.lookupId)){assert.deepEqual(x,prior.get(x.lookupId));continue;}
+  assert.equal(prior.get(x.lookupId).status,'hold');assert.equal(x.status,'hold');assert.equal(x.draft,undefined);
+  assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);
+  assert.ok(x.gaps.length<prior.get(x.lookupId).gaps.length);
+ }
+ assert.deepEqual({published,formulas,listings,approvals,batch},snapshot);
+ const counts={},gapCounts={},group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);
+ for(const x of after){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gapCounts[g]=(gapCounts[g]||0)+1;}
+ console.log('AESTURA_NUMBUZIN_SERIAL '+JSON.stringify({counts,gapCounts,formulas:after.length,unchanged:after.length-3,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+});
