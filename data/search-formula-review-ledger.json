@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:44:14.547Z",
+  "updatedAt": "2026-12-04T01:48:18.002Z",
   "catalogCommit": "4c4e34ad254ee4d19b4e2e8912e4fa6fa4152303",
   "previousVerifiedFormulaRecords": 161,
-  "lastCheckedLookupId": "lookup:anua:347",
+  "lastCheckedLookupId": "lookup:anua:395",
   "nextLookupIds": [
-    "lookup:anua:496",
-    "lookup:anua:349",
-    "lookup:anua:350",
-    "lookup:anua:395"
+    "lookup:anua:403",
+    "lookup:anua:404",
+    "lookup:anua:432",
+    "lookup:anua:434"
   ],
   "deferredLookupIds": [
     {
@@ -46,6 +46,24 @@
       "reason": "같은 250ml 표기에서 브랜드 공식몰은 코스메카코리아 제조와 ‘1,2-산다이올’을, 면세 판매처는 코스맥스 제조와 ‘1,2-헥산다이올’을 고시. 제조사·성분 차이의 국내 처방 버전 확인 필요.",
       "nextAction": "공식몰 SKU 347의 현재 국내 포장 뒷면 또는 책임판매업자 자료에서 제조사와 해당 성분을 확인하고 면세 버전과 분리.",
       "evidenceUrl": "https://anua.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-70-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B0%80%ED%82%A4-%ED%86%A0%EB%84%88/347/"
+    },
+    {
+      "id": "lookup:anua:349",
+      "reason": "공식 국내 50ml 고시에 ‘1,2-산다이올’과 비정상적인 쌀추출물 함량 표기가 남아 있음.",
+      "nextAction": "코스맥스·더파운더즈의 정정 고시 또는 국내 50ml 뒷면 라벨을 확보해 성분명과 원문 표기를 대조.",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=89&product_no=349"
+    },
+    {
+      "id": "lookup:anua:350",
+      "reason": "공식 국내 150ml 고시의 성분명 여러 곳이 신세계면세점 표기와 달라 국내 처방 버전 확인 필요.",
+      "nextAction": "한국콜마 또는 책임판매업자에 국내 150ml 고시·라벨 정정 확인. 면세점 SKU는 교차 대조에 사용.",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=113&display_group=1&product_no=350"
+    },
+    {
+      "id": "lookup:anua:395",
+      "reason": "공식 국내 60매(180ml) 고시의 ‘1,2-산다이올’이 여러 노출면에 동일하게 남아 있고 같은 국내 단품 라벨의 대조 근거가 부족.",
+      "nextAction": "코스메카코리아·더파운더즈의 정확한 전성분 고시나 국내 60매 포장 뒷면으로 확인.",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?cate_no=88&display_group=1&product_no=395"
     }
   ],
   "records": [
@@ -7732,6 +7750,105 @@
       "sku": "347",
       "status": "unverified",
       "reused": false
+    },
+    {
+      "id": "lookup:anua:496",
+      "name": "아누아 어성초 77 히알루론산 수분 진정 토너",
+      "category": "toner",
+      "volume": "250ml",
+      "sourceUrl": "https://m.anua.kr/product/detail.html?product_no=496",
+      "checkedAt": "2026-12-04T01:45:14.301Z",
+      "ingredients": [
+        "약모밀꽃/잎/줄기수",
+        "정제수",
+        "1,2-헥산다이올",
+        "글리세린",
+        "글리세레스-26",
+        "베타인",
+        "펜틸렌글라이콜",
+        "소듐시트레이트",
+        "아이소펜틸다이올",
+        "에틸헥실글리세린",
+        "다이포타슘글리시리제이트",
+        "시트릭애씨드",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "트로메타민",
+        "판테놀",
+        "소듐파이테이트",
+        "알란토인",
+        "소듐하이알루로네이트",
+        "약모밀소포",
+        "하이드롤라이즈드소듐하이알루로네이트",
+        "징크피씨에이",
+        "하이드록시프로필트라이모늄하이알루로네이트",
+        "락토바실러스발효물",
+        "소듐아세틸레이티드하이알루로네이트",
+        "하이드롤라이즈드하이알루로닉애씨드",
+        "아이소쿼시트린",
+        "쿼세틴",
+        "하이알루로닉애씨드",
+        "소듐하이알루로네이트크로스폴리머",
+        "포타슘하이알루로네이트"
+      ],
+      "hydrationSignal": true,
+      "market": "KR",
+      "sku": "496",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=84&product_no=496",
+      "version": "국내 공식 리뉴얼 단품 250ml (한국콜마·더파운더즈)",
+      "status": "verified_official_disclosure",
+      "reused": true,
+      "canonicalId": 9,
+      "lookupSourceUrl": "https://anua.kr/product/new%EB%A6%AC%EB%89%B4%EC%96%BC-%EC%96%B4%EC%84%B1%EC%B4%88-77-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EC%A7%84%EC%A0%95-%ED%86%A0%EB%84%88-250ml/496/",
+      "correction": "기존 국내 30개 배합과 순서 일치. 공식몰 최신 고시에서 성분명 한 항목의 표기만 정정 확인.",
+      "publication": "open_checks_pending",
+      "prHead": "7ca1c710cf398cfc5fdc1d0dc86c7ee3973bb306",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/468"
+    },
+    {
+      "id": "lookup:anua:349",
+      "name": "아누아 7 라이스 세라마이드 하이드레이팅 베리어 세럼",
+      "category": "serum",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=349",
+      "checkedAt": "2026-12-04T01:45:14.301Z",
+      "market": "KR",
+      "sku": "349",
+      "volume": "50ml",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=89&product_no=349",
+      "reason": "공식 국내 50ml 고시에 ‘1,2-산다이올’과 비정상적인 쌀추출물 함량 표기가 남아 있음.",
+      "nextAction": "코스맥스·더파운더즈의 정정 고시 또는 국내 50ml 뒷면 라벨을 확보해 성분명과 원문 표기를 대조.",
+      "reused": false,
+      "status": "unverified"
+    },
+    {
+      "id": "lookup:anua:350",
+      "name": "아누아 라이스 70 인텐시브 모이스처라이징 밀크",
+      "category": "moisturizer",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=350",
+      "checkedAt": "2026-12-04T01:45:14.301Z",
+      "market": "KR",
+      "sku": "350",
+      "volume": "150ml",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=113&display_group=1&product_no=350",
+      "reason": "공식 국내 150ml 고시의 성분명 여러 곳이 신세계면세점 표기와 달라 국내 처방 버전 확인 필요.",
+      "nextAction": "한국콜마 또는 책임판매업자에 국내 150ml 고시·라벨 정정 확인. 면세점 SKU는 교차 대조에 사용.",
+      "retailerUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=271258000086",
+      "reused": false,
+      "status": "unverified"
+    },
+    {
+      "id": "lookup:anua:395",
+      "name": "아누아 PDRN 100 히알루론산 글로우 패드",
+      "category": "toner",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=395",
+      "checkedAt": "2026-12-04T01:45:14.301Z",
+      "market": "KR",
+      "sku": "395",
+      "volume": "180ml",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?cate_no=88&display_group=1&product_no=395",
+      "reason": "공식 국내 60매(180ml) 고시의 ‘1,2-산다이올’이 여러 노출면에 동일하게 남아 있고 같은 국내 단품 라벨의 대조 근거가 부족.",
+      "nextAction": "코스메카코리아·더파운더즈의 정확한 전성분 고시나 국내 60매 포장 뒷면으로 확인.",
+      "reused": false,
+      "status": "unverified"
     }
   ],
   "counts": {
@@ -7742,14 +7859,19 @@
   },
   "catalogCountCommit": "4c4e34ad254ee4d19b4e2e8912e4fa6fa4152303",
   "lastBatch": {
-    "newVerified": 2,
-    "reused": 0,
-    "unverified": 2,
-    "publication": "merged",
-    "prHead": "0f462144a005d06e430725af10469af95d94f680",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/466",
-    "mergeCommit": "4c4e34ad254ee4d19b4e2e8912e4fa6fa4152303",
-    "workflowRunId": 47239477580
+    "newVerified": 0,
+    "reused": 1,
+    "corrected": 1,
+    "unverified": 3,
+    "publication": "open_checks_pending",
+    "prHead": "7ca1c710cf398cfc5fdc1d0dc86c7ee3973bb306",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/468",
+    "mergeCommit": null,
+    "carriedForwardMerge": {
+      "pr": 466,
+      "count": 2,
+      "mergeCommit": "4c4e34ad254ee4d19b4e2e8912e4fa6fa4152303"
+    }
   },
   "mergeCommit": "4c4e34ad254ee4d19b4e2e8912e4fa6fa4152303",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
