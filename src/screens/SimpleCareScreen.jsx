@@ -1,3 +1,4 @@
+import { ProvisionalCareCandidates } from "../components/ProvisionalCareCandidates";
 import { getRecordedRoutineCards, getRoutineSlot, getRoutineSlotReviews, RoutinePlan } from "../components/RoutinePlan";
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
@@ -269,6 +270,10 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
         retained={retainedCards} slotReviews={slotReviews} declaredSunscreen={recommendationContext.declaredSunscreen} blocked={routineBlocked}
         onRegister={onReviewRoutine} usageStart={usageStart} renderAfterProduct={compareHydration}
         userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
+      {!routineBlocked && !barrierCareFirst && !routine.isHistorical && !routineHasIrritation &&
+        !plan.blockNewBasics && !concernFirst && profile.observationAssessment?.canRecommendBasics === true &&
+        <ProvisionalCareCandidates context={recommendationContext} level={profile.hydrationLevel}
+          retained={retainedCards} slotReviews={slotReviews} onRegister={onReviewRoutine} />}
       {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
         context={recommendationContext} renderedComparison={compareHydration} />}
       {seasonalCream && <section className="care-panel space-y-3" aria-label="반대 계절 크림 추천">
