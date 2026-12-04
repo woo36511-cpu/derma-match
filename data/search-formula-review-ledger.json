@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:45:35.000Z",
-  "catalogCommit": "8342024033eb243f1e86d8ee74c9d1242398eef0",
+  "updatedAt": "2026-12-04T20:51:51.000Z",
+  "catalogCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:249",
   "nextLookupIds": [
@@ -12075,9 +12075,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/542",
-      "prHead": "553a3120315158408fbdfa28a940f2da03860eea"
+      "prHead": "553a3120315158408fbdfa28a940f2da03860eea",
+      "mergeCommit": "b19193f103dd71df230c702db316032bc3eb3da9"
     },
     {
       "id": "lookup:aplb:247",
@@ -12136,10 +12137,11 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/542",
       "prHead": "553a3120315158408fbdfa28a940f2da03860eea",
-      "evidenceNote": "함량 표시와 함량 미표기 항목이 원문에 각각 있어 두 행과 순서를 그대로 유지."
+      "evidenceNote": "함량 표시와 함량 미표기 항목이 원문에 각각 있어 두 행과 순서를 그대로 유지.",
+      "mergeCommit": "b19193f103dd71df230c702db316032bc3eb3da9"
     },
     {
       "id": "lookup:aplb:248",
@@ -12199,10 +12201,11 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/542",
       "prHead": "553a3120315158408fbdfa28a940f2da03860eea",
-      "evidenceNote": "함량 표시와 함량 미표기 항목이 원문에 각각 있어 두 행과 순서를 그대로 유지."
+      "evidenceNote": "함량 표시와 함량 미표기 항목이 원문에 각각 있어 두 행과 순서를 그대로 유지.",
+      "mergeCommit": "b19193f103dd71df230c702db316032bc3eb3da9"
     },
     {
       "id": "lookup:aplb:249",
@@ -12261,30 +12264,37 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/542",
-      "prHead": "553a3120315158408fbdfa28a940f2da03860eea"
+      "prHead": "553a3120315158408fbdfa28a940f2da03860eea",
+      "mergeCommit": "b19193f103dd71df230c702db316032bc3eb3da9"
     }
   ],
   "counts": {
     "searchEligible": 8116,
-    "verifiedInMain": 387,
-    "pendingInMain": 7729,
+    "verifiedInMain": 391,
+    "pendingInMain": 7725,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "8342024033eb243f1e86d8ee74c9d1242398eef0",
+  "catalogCountCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
   "lastBatch": {
     "newVerified": 4,
     "reused": 0,
     "unverified": 0,
-    "publication": "pr_open",
+    "publication": "merged",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/542",
     "prHead": "553a3120315158408fbdfa28a940f2da03860eea",
-    "ciStatus": "pending",
+    "ciStatus": "success",
     "localTargetedTestCount": 202,
-    "localBuild": "pending"
+    "localBuild": "pending",
+    "mergeCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
+    "workflowRunId": 47421722704,
+    "qualificationEvidenceWorkflowRunId": 47421722527,
+    "qualificationApprovalProposalRunId": 47421722592,
+    "productionStatus": "pending_vercel_daily_quota",
+    "productionEligibleAt": "2026-12-05T18:45:15.736Z"
   },
-  "mergeCommit": "544911eb4932e9ad3f45a7732fb280435826562a",
+  "mergeCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
   "outOfScopeLookupIds": [
     {
