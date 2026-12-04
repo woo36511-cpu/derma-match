@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:01:47.044Z",
-  "baseCommit": "8976913fda5a28bcc3c5625c47f91637d1c2290e",
+  "updatedAt": "2026-12-04T03:46:59.555Z",
+  "baseCommit": "cb765e8616c681f6cd926f0fbf99bcc58d38cf42",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "레이지소사이어티",
+  "nextBrandKey": "로우퀘스트",
   "counts": {
     "queue": 475,
-    "brandsChecked": 101,
+    "brandsChecked": 104,
     "brandsFullyCovered": 0,
-    "newCandidates": 42,
-    "pendingPublication": 0
+    "newCandidates": 6,
+    "pendingPublication": 6
   },
   "brands": {
     "비오투름": {
@@ -20797,23 +20797,338 @@
           "mergeCommit": "543bdddbd42f068c5ca23742831ae321030a0554"
         }
       ]
+    },
+    "레이지소사이어티": {
+      "brand": "레이지소사이어티",
+      "aliases": [
+        "Lazy Society",
+        "LAZYSOCIETY"
+      ],
+      "categories": {
+        "cleanser": "공식 전체·스킨케어에서 폼 120ml는 기존 판매처 ID와 일치. 얼굴·바디·두피 겸용 워시는 범위 밖.",
+        "toner": "공식 #17 시카 애프터쉐이브 토너 스프레이 120ml는 기존 ID 유지.",
+        "serum": "확인한 공식 전체·스킨케어 목록에서 얼굴용 세럼 단품을 발견하지 못함.",
+        "moisturizer": "공식 전체의 올인원 페이스 솔루션 150g 및 올리브영 시카 애프터쉐이브 로션 100ml를 신규 대조. 휴대용·정기배송 구성은 제외."
+      },
+      "unconfirmed": [
+        "공식 전체 2페이지의 상품과 공개 사이트맵, 올리브영 브랜드 전체 범위를 확인하지 못함."
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://www.lazysociety.co.kr/category/%EC%A0%84%EC%B2%B4/42/",
+          "lastPage": 1,
+          "status": "next_unconfirmed"
+        },
+        {
+          "url": "https://www.lazysociety.co.kr/product/list.html?cate_no=46",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://www.lazysociety.co.kr/product/list.html?cate_no=102",
+          "lastPage": 1,
+          "status": "cached_category_partial"
+        },
+        {
+          "url": "https://www.lazysociety.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "185",
+          "name": "올인원 크림 스프레이",
+          "volume": "120ml",
+          "category": "moisturizer",
+          "listingUrl": "https://www.lazysociety.co.kr/product/detail.html?product_no=185",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "이전 공식 목록과 가격 비교 흔적은 있으나 현재 공식 상세 및 직접 판매 근거가 열리지 않음.",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:2bfa6a87108d35fc3af2c9e4",
+          "brand": "레이지소사이어티",
+          "brandAlias": "LAZYSOCIETY",
+          "name": "레이지소사이어티 올인원 페이스 솔루션",
+          "category": "moisturizer",
+          "volume": "150g",
+          "listingUrl": "https://lazysociety.co.kr/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%86%94%EB%A3%A8%EC%85%98/24/",
+          "sourceProductId": "24",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 474,
+          "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:263fbdc77a75f93a5fb147cc",
+          "brand": "레이지소사이어티",
+          "brandAlias": "LAZYSOCIETY",
+          "name": "레이지소사이어티 시카 애프터쉐이브 로션",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180934",
+          "sourceProductId": "A000000180934",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 474,
+          "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
+    },
+    "로레알맨": {
+      "brand": "로레알맨",
+      "aliases": [
+        "로레알멘",
+        "로레알파리 맨",
+        "L'Oréal Paris Men Expert"
+      ],
+      "categories": {
+        "cleanser": "올리브영 아쿠아 폼과 숯파우더 클렌징폼 기존 ID 유지. SSG 오크 차콜 아이시 폼의 리뉴얼 동일성 대기.",
+        "toner": "국내 공식 웹사이트 및 접속 가능한 국내 브랜드 목록 범위에서 단품 미확인.",
+        "serum": "국내 공식 웹사이트 및 접속 가능한 국내 브랜드 목록 범위에서 단품 미확인.",
+        "moisturizer": "올리브영 단품에서 이드라파워 젤 크림·워터로션·밀키로션 확인."
+      },
+      "unconfirmed": [
+        "한국 공식몰에서 Men Expert 전체·카테고리와 공개 사이트맵을 확인하지 못함. 국내 판매처의 후속 목록도 미확인."
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://www.lorealparis.co.kr/",
+          "lastPage": null,
+          "status": "redirected_to_haircare"
+        },
+        {
+          "url": "https://www.lorealparis.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000084",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        },
+        {
+          "url": "https://emart.ssg.com/disp/brandShop.ssg?brandId=3000050932&ctgId=6000214658",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "1000890631713",
+          "name": "퓨어 앤 매트 오크 차콜 아이시 이펙트 폼",
+          "volume": "100ml",
+          "category": "cleanser",
+          "listingUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000890631713",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "국내 판매는 확인했으나 같은 라인의 검색 등록 숯파우더 클렌징폼 100ml와 버전 동일성 확인 필요.",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:5199f85662ec12618d323474",
+          "brand": "로레알맨",
+          "brandAlias": "L'Oréal Paris Men Expert",
+          "name": "로레알맨 이드라파워 오일 컨트롤 젤 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000237614",
+          "sourceProductId": "A000000237614",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 474,
+          "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:7c9b8de90a2d867ee8965c1a",
+          "brand": "로레알맨",
+          "brandAlias": "L'Oréal Paris Men Expert",
+          "name": "로레알맨 이드라파워 쿨링 올인원 워터로션",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208425",
+          "sourceProductId": "A000000208425",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 474,
+          "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:b75306f804124f6e0de8d234",
+          "brand": "로레알맨",
+          "brandAlias": "L'Oréal Paris Men Expert",
+          "name": "로레알맨 이드라파워 수분 올인원 밀키로션",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209130",
+          "sourceProductId": "A000000209130",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 474,
+          "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
+    },
+    "로벡틴": {
+      "brand": "로벡틴",
+      "aliases": [
+        "Rovectin",
+        "ROVECTIN"
+      ],
+      "categories": {
+        "cleanser": "세안 카테고리 및 전체 1~2페이지에서 공식 기존 클렌저를 대조.",
+        "toner": "토너 카테고리에서 닥터 마스크 시카 블레미쉬 20매 유료 본품 신규 확인. 포어케어 노세범 패드의 기존 ID 유지.",
+        "serum": "에센스·세럼과 별도 앰플·오일 목록에서 기존 에센스·앰플과 비교. 페이스 오일의 세럼 분류를 확정할 근거가 부족.",
+        "moisturizer": "크림 카테고리와 전체 1~2페이지, 기존 크림·로션 SKU 비교. 구형 앤티 이리턴트 표기의 동일성은 추가 확인."
+      },
+      "unconfirmed": [
+        "전체 3페이지 응답과 마지막 페이지, 사이트맵, 올리브영 전체 페이지 미확인."
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=56",
+          "lastPage": 2,
+          "status": "next_unconfirmed"
+        },
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=58",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=59",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=369",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=60",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=61",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://m.rovectin.co.kr/product/list.html?cate_no=355",
+          "lastPage": 1,
+          "status": "category_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001722",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        },
+        {
+          "url": "https://rovectin.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "940",
+          "name": "닥터 마스크 시카 블레미쉬 토너 패드",
+          "volume": "60매",
+          "category": "toner",
+          "listingUrl": "https://m.rovectin.co.kr/product/detail.html?product_no=940",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "60매+10매 증정 기획의 국내 60매 단독 판매 및 20매와 처방 버전 관계를 별도 확인.",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "앤티 이리턴트 울트라 크림",
+          "volume": "100ml",
+          "category": "moisturizer",
+          "listingUrl": "https://m.rovectin.co.kr/product/list.html?cate_no=61",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "기존 보습 크림의 이름 변경 여부와 동일 용량 본품의 공식 SKU 확인 필요.",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:6ac4dcd49ee893575cfb11a3",
+          "brand": "로벡틴",
+          "brandAlias": "Rovectin",
+          "name": "로벡틴 닥터 마스크 시카 블레미쉬 토너 패드",
+          "category": "toner",
+          "volume": "20매",
+          "listingUrl": "https://m.rovectin.co.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%A7%84%EC%A0%95-%EB%8B%A5%ED%84%B0-%EB%A7%88%EC%8A%A4%ED%81%AC-%EC%8B%9C%EC%B9%B4-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C-20%EB%A7%A4%EC%9E%85/964/category/59/display/1/",
+          "sourceProductId": "964",
+          "checkedAt": "2026-12-04",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 474,
+          "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T01:47:08.288Z",
+    "checkedAt": "2026-12-04T03:46:59.555Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "543bdddbd42f068c5ca23742831ae321030a0554",
-    "newlyMerged": 42,
+    "mainCommit": "cb765e8616c681f6cd926f0fbf99bcc58d38cf42",
+    "newlyMerged": 6,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
-    "newPr": 469,
-    "newPrHead": "b2ba3374a61bcb9ab69f47470ef02d70d659864a",
+    "newPr": 474,
+    "newPrHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
     "newPrStatus": "merged_after_production",
-    "newlySubmitted": 42,
+    "newlySubmitted": 6,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "543bdddbd42f068c5ca23742831ae321030a0554",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -20865,16 +21180,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "러븀",
-      "런드리유",
-      "레이어랩"
+      "레이지소사이어티",
+      "로레알맨",
+      "로벡틴"
     ],
-    "eligibleCandidates": 42,
-    "identityPending": 2,
-    "pr": 469,
-    "nextBrandKey": "레이지소사이어티",
-    "merged": 42,
-    "production": 0,
-    "workflowRunId": 47255571894
+    "eligibleCandidates": 6,
+    "identityPending": 4,
+    "pr": 474,
+    "nextBrandKey": "로우퀘스트",
+    "merged": 6,
+    "production": 0
   }
 }
