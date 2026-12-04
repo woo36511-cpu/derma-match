@@ -123,3 +123,33 @@ test('20261205 verified sun and Mediheal batches: exact real integration, all un
  const priority=after.filter(x=>x.status==='hold'&&x.formulaHash).map(x=>({id:x.lookupId,formulaHash:x.formulaHash,name:x.facts.name,gaps:[...new Set(x.gaps.map(group))],url:x.facts.sourceUrl})).sort((a,b)=>a.gaps.length-b.gaps.length||a.id.localeCompare(b.id)).slice(0,12);
  console.log('SERIAL_EVIDENCE_VALIDATION '+JSON.stringify({formulas:after.length,unchanged:after.length-5,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,counts,gapCounts,priority,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+test('20261205 independent Etude 300g evidence batch stays on hold', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,listings,approvals,rows]=await Promise.all([
+  read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),
+  read('../../src/data/routineLookupExpansion.json'),read('../../src/data/catalogRecommendationApprovals.json'),
+  read('./evidence-batches/20261205-0346-etude-cleanser.json')
+ ]);
+ const id='lookup:etude:31531';assert.deepEqual(Object.keys(rows),[id]);
+ assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+ assert.deepEqual(Object.keys(rows[id].facts).sort(),['role','useDirections']);
+ const snapshot=structuredClone({main,formulas,listings,approvals,rows});
+ const args={main,formulas,listings,batches:[{name:'etude-cleanser',rows}]};
+ const r=reconcileBatches(args);assert.deepEqual(r.blocked,[]);assert.deepEqual(r.added,[id]);
+ const again=reconcileBatches({...args,main:r.evidence});assert.deepEqual(again.added,[]);assert.equal(again.skipped.length,1);
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(r.evidence);
+ assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ const x=after.find(x=>x.lookupId===id);assert.equal(x.status,'hold');assert.equal(x.draft,undefined);
+ assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);
+ assert.ok(x.gaps.includes('post_rinse_comfort_unconfirmed'));assert.ok(x.gaps.includes('tolerability_review_incomplete'));
+ assert.ok(x.gaps.includes('ingredient_caution_review'));assert.ok(!x.gaps.includes('usage_unconfirmed'));
+ assert.ok(!x.gaps.includes('official_basic_role_unconfirmed'));
+ assert.deepEqual({main,formulas,listings,approvals,rows},snapshot);
+ console.log('ETUDE_CLEANSER_BATCH '+JSON.stringify({id,status:x.status,gaps:x.gaps,formulaHash:x.formulaHash}));
+});
