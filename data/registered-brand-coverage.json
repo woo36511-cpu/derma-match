@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:18:21.399Z",
-  "baseCommit": "9ee8110633c38b863adc4b71acb9a64dc3ccf2e3",
+  "updatedAt": "2026-12-04T06:22:51.621Z",
+  "baseCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "루온셀",
+  "nextBrandKey": "루트리",
   "counts": {
     "queue": 475,
-    "brandsChecked": 108,
+    "brandsChecked": 109,
     "brandsFullyCovered": 0,
-    "newCandidates": 14,
-    "pendingPublication": 0
+    "newCandidates": 4,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -22319,6 +22319,130 @@
       "status": "partial",
       "checkedAt": "2026-12-04",
       "candidates": []
+    },
+    "루온셀": {
+      "brand": "루온셀",
+      "aliases": [
+        "LUONCELL",
+        "동국제약 루온셀"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "공식 전체 1–2페이지에서 얼굴용 세안제 확인되지 않음. 별도 카테고리 미노출.",
+        "toner": "공식 전체와 에센스/세럼 확인 범위에서 독립 토너 미확인. 셀바이옴은 공식 에센스/세럼 분류 적용.",
+        "serum": "공식에서 셀바이옴 100ml, 비타C 30ml를 확인. PDRN 25ml는 올리브영 단품과 공식 예전 SKU 39·옵션 표시를 비교해 올리브영 본품 ID로 일원화.",
+        "moisturizer": "공식 로션/크림의 듀얼 아쿠아 크림 50ml 기존 ID 유지, 100ml 대용량 단품 SKU 120 추가. 마스크·세트 제외."
+      },
+      "sources": [
+        {
+          "url": "https://luoncell.com/category/all/44/",
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://luoncell.com/category/%EC%97%90%EC%84%BC%EC%8A%A4%EC%84%B8%EB%9F%BC/58/",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://luoncell.com/category/%EB%A1%9C%EC%85%98%ED%81%AC%EB%A6%BC/59/",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://luoncell.com/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263509",
+          "lastPage": 1,
+          "status": "retailer_product_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체 2페이지는 상품 카드 없이 1페이지로 돌아가는 끝 범위를 확인. 공개 사이트맵 미접근, 올리브영 브랜드관 전체 페이지 미확인."
+      ],
+      "comparisonPending": [],
+      "candidates": [
+        {
+          "id": "listed:69f0658646dc9dd97155c2d3",
+          "brand": "루온셀",
+          "brandAlias": "LUONCELL",
+          "name": "루온셀 셀바이옴 에센스",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://luoncell.com/product/detail.html?cate_no=1&display_group=2&product_no=37",
+          "sourceProductId": "37",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "registration": "pr_open",
+          "pr": 487,
+          "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:ed48a5045448cce9c793e6a5",
+          "brand": "루온셀",
+          "brandAlias": "LUONCELL",
+          "name": "루온셀 비타C 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://luoncell.com/product/detail.html?cate_no=1&display_group=2&product_no=38",
+          "sourceProductId": "38",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "registration": "pr_open",
+          "pr": 487,
+          "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:47d9fa6367604a32c30bc82c",
+          "brand": "루온셀",
+          "brandAlias": "LUONCELL",
+          "name": "루온셀 듀얼 아쿠아 크림",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://luoncell.com/product/detail.html?cate_no=1&display_group=2&product_no=120",
+          "sourceProductId": "120",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "registration": "pr_open",
+          "pr": 487,
+          "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:cc25b6fe24928795ceae4040",
+          "brand": "루온셀",
+          "brandAlias": "LUONCELL",
+          "name": "루온셀 PDRN 세럼",
+          "category": "serum",
+          "volume": "25ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263509",
+          "sourceProductId": "A000000263509",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "registration": "pr_open",
+          "pr": 487,
+          "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
     }
   },
   "publication": {
@@ -22326,16 +22450,16 @@
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
-    "newlyMerged": 14,
+    "newlyMerged": 0,
     "productionVerified": 196,
-    "deploymentStatus": "production_ready_and_search_verified",
-    "newPr": 485,
-    "newPrHead": "0a485d2c8645896f99f9b99de7eb799843525716",
-    "newPrStatus": "merged_awaiting_production",
-    "newlySubmitted": 14,
+    "deploymentStatus": "prior_production_request_within_six_hours",
+    "newPr": 487,
+    "newPrHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 4,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:55.836Z",
-    "mergeCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -22368,7 +22492,7 @@
     "productionBatchVerified": 196,
     "productionLedgerRowsMarked": 196,
     "productionDeploymentId": "dpl_ED3Q3b5oTzsmphxPDhxosUFkgJzV",
-    "workflowRunId": 47277907291,
+    "workflowRunId": 47280753317,
     "latestProductionRequest": {
       "id": "dpl_ED3Q3b5oTzsmphxPDhxosUFkgJzV",
       "commit": "d3a74bd731879f5331cabb9260b886b8075edae1",
@@ -22384,15 +22508,14 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "록시땅",
-      "루벨"
+      "루온셀"
     ],
-    "eligibleCandidates": 14,
-    "identityPending": 4,
-    "pr": 485,
-    "nextBrandKey": "루온셀",
-    "merged": 14,
-    "production": 14,
-    "workflowRunId": 47277907291
+    "eligibleCandidates": 4,
+    "identityPending": 0,
+    "pr": 487,
+    "nextBrandKey": "루트리",
+    "merged": 0,
+    "production": 0,
+    "workflowRunId": 47280753317
   }
 }
