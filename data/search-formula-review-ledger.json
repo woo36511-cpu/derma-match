@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T04:48:56.551Z",
+  "updatedAt": "2026-12-04T04:52:49.596Z",
   "catalogCommit": "a9c4a18a039737c1441ce036a33975be5976a7d0",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:anua:587",
@@ -8119,10 +8119,11 @@
       "versionNote": "최근 국내 공식 SKU 494의 카테고리 86·87에 같은 80ml 전성분 고시가 표시됨. 이전 공식 주소 색인에 남은 오기 표기와 분리하고 현재 국내 고시 버전으로 한정.",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/480",
       "prHead": "7d32693802f07fac9f15e05c3787158e4f4b1990",
-      "workflowRunId": 47268801370
+      "workflowRunId": 47268801370,
+      "mergeCommit": "9586c011beb2277c964532dea1a87c523904d802"
     },
     {
       "id": "lookup:anua:538",
@@ -8212,10 +8213,11 @@
       "versionNote": "PC·모바일 공식 SKU 538의 국내 80ml 단품 용량과 전성분 배열이 일치.",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/480",
       "prHead": "7d32693802f07fac9f15e05c3787158e4f4b1990",
-      "workflowRunId": 47268801370
+      "workflowRunId": 47268801370,
+      "mergeCommit": "9586c011beb2277c964532dea1a87c523904d802"
     },
     {
       "id": "lookup:anua:586",
@@ -8258,21 +8260,21 @@
   ],
   "counts": {
     "searchEligible": 7907,
-    "verifiedInMain": 328,
-    "pendingInMain": 7579,
+    "verifiedInMain": 330,
+    "pendingInMain": 7577,
     "verifiedLedgerOnly": 1
   },
-  "catalogCountCommit": "a9c4a18a039737c1441ce036a33975be5976a7d0",
+  "catalogCountCommit": "9586c011beb2277c964532dea1a87c523904d802",
   "lastBatch": {
     "newVerified": 2,
     "reused": 0,
     "unverified": 2,
-    "publication": "pr_open",
+    "publication": "merged",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/480",
-    "mergeCommit": null,
+    "mergeCommit": "9586c011beb2277c964532dea1a87c523904d802",
     "workflowRunId": 47268801370
   },
-  "mergeCommit": "8976913fda5a28bcc3c5625c47f91637d1c2290e",
+  "mergeCommit": "9586c011beb2277c964532dea1a87c523904d802",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
   "outOfScopeLookupIds": [
     {
