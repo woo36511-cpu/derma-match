@@ -178,6 +178,9 @@ def failure(attempts, error, now=None):
         return {"status":"retry","reason":str(error),"nextRetry":(time.time() if now is None else now)+max(error.retry_after,min(86400,900*2**min(attempts,6)))}
     return {"status":"hold","reason":str(error)}
 
+def checkpoint_identity(p):
+    return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
+
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
     if out==repo or repo in out.parents: raise SystemExit('staging must be outside repo')
@@ -197,8 +200,14 @@ def run_locked(args):
     # No manual per-brand approval flag: known official hosts can enter the queue.
     # Fetcher still enforces robots, redirects, HTTPS, throttling and host limits.
     if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
-    for k,v in state.items():
-        if v.get('status')=='review_required': seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
+    # Resume only matching product identities; never reuse stale SKU evidence.
+    current={str(p['id']):p for p in rows}
+    for k,v in list(state.items()):
+        p=current.get(k)
+        if p is not None and v.get('identity')!=checkpoint_identity(p):
+            del state[k]
+            continue
+        if p is not None and v.get('status')=='review_required': seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
     rank={id:i for i,id in enumerate(PR465)}; rows.sort(key=lambda p:(rank.get(p['id'],len(rank)),str(p['id'])))
     if args.seed: rows=[p for p in rows if p['id'] in rank]
     fetch=Fetcher(); count=0
@@ -213,7 +222,7 @@ def run_locked(args):
             v=collect(p,policy,fetch,seen_urls,seen_hashes); seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
         except (Retry, Hold) as e: v=failure(attempts,e)
         except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
-        v['attempts']=attempts; state[k]=v; atomic(out/'state.json',state)
+        v['attempts']=attempts; v['identity']=checkpoint_identity(p); state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
     atomic(out/'report.json',{'attempted':count,'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
