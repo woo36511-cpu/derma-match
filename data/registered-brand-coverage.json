@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:22:51.621Z",
+  "updatedAt": "2026-12-04T06:25:34.017Z",
   "baseCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 109,
     "brandsFullyCovered": 0,
     "newCandidates": 4,
-    "pendingPublication": 4
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -22378,12 +22378,13 @@
           "checkedAt": "2026-12-04",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "listed_stock_not_reconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 487,
           "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "7c9839924a9fdc30577b2f1fedcb67961c769570"
         },
         {
           "id": "listed:ed48a5045448cce9c793e6a5",
@@ -22397,12 +22398,13 @@
           "checkedAt": "2026-12-04",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "listed_stock_not_reconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 487,
           "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "7c9839924a9fdc30577b2f1fedcb67961c769570"
         },
         {
           "id": "listed:47d9fa6367604a32c30bc82c",
@@ -22416,12 +22418,13 @@
           "checkedAt": "2026-12-04",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "listed_stock_not_reconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 487,
           "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "7c9839924a9fdc30577b2f1fedcb67961c769570"
         },
         {
           "id": "listed:cc25b6fe24928795ceae4040",
@@ -22435,12 +22438,13 @@
           "checkedAt": "2026-12-04",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "listed_stock_not_reconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 487,
           "prHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "7c9839924a9fdc30577b2f1fedcb67961c769570"
         }
       ]
     }
@@ -22449,17 +22453,17 @@
     "checkedAt": "2026-12-04T06:12:24.722Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
-    "newlyMerged": 0,
+    "mainCommit": "7c9839924a9fdc30577b2f1fedcb67961c769570",
+    "newlyMerged": 4,
     "productionVerified": 196,
     "deploymentStatus": "prior_production_request_within_six_hours",
     "newPr": 487,
     "newPrHead": "f3a33b9bfc07382225daca348af9264a4e382ebf",
-    "newPrStatus": "open_ci_pending",
+    "newPrStatus": "merged_awaiting_production",
     "newlySubmitted": 4,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:55.836Z",
-    "mergeCommit": null,
+    "mergeCommit": "7c9839924a9fdc30577b2f1fedcb67961c769570",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -22484,7 +22488,7 @@
       "로우퀘스트 에키네시아 토너 패드 60매",
       "록시땅 꺄드 에너자이징 페이스 플루이드 50ml"
     ],
-    "nextProductionPending": 0,
+    "nextProductionPending": 4,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -22514,7 +22518,7 @@
     "identityPending": 0,
     "pr": 487,
     "nextBrandKey": "루트리",
-    "merged": 0,
+    "merged": 4,
     "production": 0,
     "workflowRunId": 47280753317
   }
