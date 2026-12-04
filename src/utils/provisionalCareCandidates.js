@@ -8,6 +8,27 @@ const humectant = /^(글리세린|부틸렌글라이콜|프로판다이올|베�
 const emollient = /^(스쿠알란|미네랄오일|카프릴릭\/카프릭트라이글리세라이드|세테아릴알코올|망고씨버터)$/u;
 const exactIngredient = s => s.normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|%)\)\s*$/iu,"");
 const unavailable = /sold\s*out|품절|단종|판매\s*중단/i;
+const slots={cleanser:"cleanser",toner:"toner",serum:"serum",moisturizer:"cream",sunscreen:"sunscreen"};
+const slotAllowed=(context,slot,retained=[],reviews={})=>!context.suppressedSlots?.has(slot) &&
+  (!context.requestedSlots?.length || context.requestedSlots.includes(slot)) &&
+  !retained.some(p=>(slots[p.category]??p.category)===slot) && !reviews[slot]?.items?.length && !reviews[slot]?.irritation;
+const band=level=>level<=4?"dry":level<=6?"balanced":"oily";
+// Reviewed, privacy-screened subjective aggregate only. Never qualifies an unverified product.
+// Counts and formula reference are required; shipped formula remains unverified.
+export function getExperienceAdjustment(row, candidate, level, now=Date.now()) {
+  if (!row || row.reviewStatus!=="reviewed" || row.scope!=="subjective_catalog_reference_only" ||
+      row.lookupId!==candidate.id || row.formulaHash!==candidate.formulaHash ||
+      row.volume!==candidate.volume || row.band!==band(level) ||
+      !Number.isFinite(Date.parse(row.reviewedAt)) || Date.parse(row.reviewedAt)>now ||
+      now-Date.parse(row.reviewedAt)>30*86400000) return 0;
+  const signal=metric=>{
+    const p=metric?.positive,n=metric?.negative;
+    if (!Number.isSafeInteger(p)||!Number.isSafeInteger(n)||p<0||n<0||p+n<20) return 0;
+    return (p-n)/(p+n+20); // shrink small samples
+  };
+  const weight=level<=4?0.75:level>=7?0.25:0.5;
+  return 0.5*(weight*signal(row.moisturizingFeel)+(1-weight)*signal(row.lightweight));
+}
 
 export async function browserFingerprint(f) {
   if (!globalThis.crypto?.subtle || typeof TextEncoder === "undefined") return null;
@@ -17,18 +38,18 @@ export async function browserFingerprint(f) {
 }
 
 export function canShowProvisional(context, level) {
-  if (!context || context.isSensitive !== false || !Number.isFinite(level) || level < 1 || level > 4 ||
+  if (!context || context.isSensitive !== false || !Number.isFinite(level) || level < 1 || level > 10 ||
       context.irritated?.length || context.reactionProductId != null || context.reactionIngredientFamilies?.length ||
-      context.uncertainActives?.length || context.suppressedSlots?.has("cream") ||
-      (context.requestedSlots?.length && !context.requestedSlots.includes("cream")) ||
+      context.uncertainActives?.length ||
+      !Object.values(slots).some(slot=>slotAllowed(context,slot)) ||
       !["normal","flakes"].includes(context.observedSkin?.surfaceObservation)) return false;
   if ((context.careNeeds?.inflammationCareNeed ?? 0) > 0 || (context.careNeeds?.soothingNeed ?? 0) >= 8 ||
       context.currentFamilies?.some(x=>["unknown","acid","retinoid","benzoyl","medicine"].includes(x))) return false;
   return true;
 }
 
-export async function findProvisionalCareCandidates({listings, formulas, approvals, evidence, context, level, retained=[], slotReviews={}, fingerprint=browserFingerprint, now=Date.now()}) {
-  if (!canShowProvisional(context,level) || retained.some(p=>["cream","moisturizer"].includes(p.category)) || slotReviews.cream?.items?.length || slotReviews.cream?.irritation) return [];
+export async function findProvisionalCareCandidates({listings, formulas, approvals, evidence, context, level, retained=[], slotReviews={}, experience=[], fingerprint=browserFingerprint, now=Date.now()}) {
+  if (!canShowProvisional(context,level)) return [];
   const excluded = new Set((listings.discontinued ?? []).map(x=>x.id));
   // Include existing held profiles in the exclusion set. No bypass of recheck_hold.
   const approved = new Set(approvals.map(x=>x.lookupId));
@@ -37,7 +58,7 @@ export async function findProvisionalCareCandidates({listings, formulas, approva
     const f=formulas[p.id], e=evidence[p.id];
     if (!f || !e || e.lookupId!==p.id || approved.has(p.id) || excluded.has(p.id) ||
         p.isAvailable===false || isDiscontinued(p) || getAdultFacialScopeIssue(p) ||
-        p.sourceMarket && p.sourceMarket!=="KR" || p.category!=="moisturizer" ||
+        p.sourceMarket && p.sourceMarket!=="KR" || !Object.hasOwn(slots,p.category) || !slotAllowed(context,slots[p.category],retained,slotReviews) ||
         context.ownedProductIds?.has(p.id) || context.personalProductFeedback?.avoided?.has(p.id) ||
         p.name!==f.name || p.category!==f.category || p.volume!==f.volume || p.officialUrl!==f.sourceUrl ||
         !/^https:\/\//.test(f.sourceUrl) || !Array.isArray(f.ingredients) || f.ingredients.length<5 ||
@@ -53,13 +74,21 @@ export async function findProvisionalCareCandidates({listings, formulas, approva
         Date.parse(x.checkedAt)<=now+300000 && now-Date.parse(x.checkedAt)<=90*86400000 ? x.value : null;
     };
     const directions=get("useDirections");
-    if (get("facialUse")!=="face" || typeof directions!=="string" || !directions.trim() || f.hydrationSignal!==true) return null;
+    if (get("facialUse")!=="face" || typeof directions!=="string" || !directions.trim()) return null;
+    const role=get("role");
+    if (p.category==="cleanser" && (role!=="cleansing" || !/헹구|씻어|rinse/i.test(directions))) return null;
+    const sun=get("sunProtection");
+    if (p.category==="sunscreen" && (role!=="uv_protection" || !/^(?:[1-9]|[1-4]\d|50\+?)$/.test(sun?.spf??"") || !/^\+{1,4}$/.test(sun?.pa??""))) return null;
     const ingredients=f.ingredients.map(exactIngredient);
     const moisturizingIngredients=[...new Set(ingredients.filter(i=>humectant.test(i)||emollient.test(i)))];
-    if (!ingredients.some(i=>humectant.test(i)) || !ingredients.some(i=>emollient.test(i))) return null;
+    if (["toner","serum","moisturizer"].includes(p.category) && (f.hydrationSignal!==true || !ingredients.some(i=>humectant.test(i)) || (p.category==="moisturizer" && !ingredients.some(i=>emollient.test(i))))) return null;
+    // No presumed lightweight finish in oily skin: require explicit reviewed texture.
+    if (level>=7 && ["toner","serum","moisturizer"].includes(p.category) && get("texture")!=="light") return null;
     return {id:p.id,name:p.name,volume:p.volume,officialUrl:p.officialUrl,directions,moisturizingIngredients,
+      category:p.category,slot:slots[p.category],sunProtection:p.category==="sunscreen"?sun:null,
       formulaHash:e.formulaHash,grade:"C",approvalEffect:"none",hydrationLevel:null,texture:null,sensitivitySafe:false};
   }));
   // Stable ordering, no fabricated texture, hydration level, efficacy, or irritation score.
-  return results.filter(Boolean).sort((a,b)=>a.id.localeCompare(b.id)).slice(0,3);
+  const candidates=results.filter(Boolean).map(p=>{const matched=experience.filter(x=>x.lookupId===p.id && x.band===band(level));return {...p,experienceAdjustment:matched.length===1?getExperienceAdjustment(matched[0],p,level,now):0};});
+  return Object.values(slots).flatMap(slot=>candidates.filter(p=>p.slot===slot).sort((a,b)=>b.experienceAdjustment-a.experienceAdjustment||a.id.localeCompare(b.id)).slice(0,3));
 }

@@ -13,9 +13,36 @@ const run=patch=>findProvisionalCareCandidates({...args,...patch});
 test("separate C candidate without approved score or false safety claim",async()=>{const [p]=await run();expect(p).toMatchObject({id,grade:"C",approvalEffect:"none",texture:null,hydrationLevel:null,sensitivitySafe:false});});
 test("missing or changed formula hash fails closed",async()=>{expect(await run({evidence:{[id]:{...row,formulaHash:"0".repeat(64)}}})).toEqual([]);expect(await run({formulas:{[id]:{...f,ingredients:[...f.ingredients].reverse()}}})).toEqual([]);});
 test("never bypass an existing recheck hold or reviewed approval",async()=>{for(const status of ["recheck_hold","reviewed"])expect(await run({approvals:[{lookupId:id,catalogAudit:{status}}]})).toEqual([]);});
-test("sensitive, unknown, irritated, injured, oily, or suppressed contexts excluded",async()=>{for(const patch of [{isSensitive:true},{isSensitive:undefined},{irritated:["a"]},{observedSkin:{surfaceObservation:"broken"}},{reactionProductId:id},{suppressedSlots:new Set(["cream"])}])expect(canShowProvisional({...context,...patch},3)).toBe(false);expect(canShowProvisional(context,8)).toBe(false);});
+test("sensitive, unknown, irritated, injured, oily, or suppressed contexts excluded",async()=>{for(const patch of [{isSensitive:true},{isSensitive:undefined},{irritated:["a"]},{observedSkin:{surfaceObservation:"broken"}},{reactionProductId:id},{suppressedSlots:new Set(["cleanser","toner","serum","cream","sunscreen"])}])expect(canShowProvisional({...context,...patch},3)).toBe(false);expect(canShowProvisional(context,8)).toBe(true);expect(await run({level:8})).toEqual([]);});
 test("no replacement of retained product and no display for irritation review",async()=>{expect(await run({retained:[{category:"cream"}]})).toEqual([]);expect(await run({slotReviews:{cream:{irritation:true}}})).toEqual([]);});
 test("explicit facial use and directions required",async()=>{expect(await run({evidence:{[id]:{...row,facts:{useDirections:fact("얼굴에 바름")}}}})).toEqual([]);});
 test("caution ingredients cannot enter pilot even with matching hash",async()=>{let changed={...f,ingredients:[...f.ingredients,"향료"]};expect(await run({formulas:{[id]:changed},evidence:{[id]:{...row,formulaHash:fingerprint(changed)}}})).toEqual([]);});
 test("unavailable, non-KR, wrong volume or source rejected",async()=>{for(const patch of [{isAvailable:false},{sourceMarket:"US"},{volume:"50ml"},{officialUrl:"https://other.example"}])expect(await run({listings:{products:[{...listing,...patch}]}})).toEqual([]);});
 test("previous adverse feedback or already owned is excluded",async()=>{expect(await run({context:{...context,ownedProductIds:new Set([id])}})).toEqual([]);expect(await run({context:{...context,personalProductFeedback:{avoided:new Set([id])}}})).toEqual([]);});
+
+test("toner and serum require face use and humectants but not cream emollients",async()=>{
+  for(const category of ["toner","serum"]){
+    const formula={...f,category,ingredients:["정제수","글리세린","판테놀","잔탄검","부틸렌글라이콜"]};
+    const result=await run({formulas:{[id]:formula},listings:{products:[{...listing,category}]},evidence:{[id]:{...row,formulaHash:fingerprint(formula)}}});
+    expect(result[0].slot).toBe(category);
+  }
+});
+test("cleanser requires verified cleansing role and rinse instructions",async()=>{
+  const formula={...f,category:"cleanser",hydrationSignal:false};
+  const evidence={...row,formulaHash:fingerprint(formula),facts:{...row.facts,role:fact("cleansing"),useDirections:fact("물로 헹구세요")}};
+  const patch={formulas:{[id]:formula},listings:{products:[{...listing,category:"cleanser"}]}};
+  expect((await run({...patch,evidence:{[id]:evidence}}))[0].slot).toBe("cleanser");
+  expect(await run({...patch,evidence:{[id]:{...evidence,facts:row.facts}}})).toEqual([]);
+});
+test("sunscreen requires verified SPF and PA plus UV role",async()=>{
+  const formula={...f,category:"sunscreen"};
+  const evidence={...row,formulaHash:fingerprint(formula),facts:{...row.facts,role:fact("uv_protection"),sunProtection:fact({spf:"50+",pa:"++++"})}};
+  const patch={formulas:{[id]:formula},listings:{products:[{...listing,category:"sunscreen"}]}};
+  expect((await run({...patch,evidence:{[id]:evidence}}))[0].sunProtection).toEqual({spf:"50+",pa:"++++"});
+  expect(await run({...patch,evidence:{[id]:{...evidence,facts:row.facts}}})).toEqual([]);
+});
+test("reviewed aggregate only affects comparison with enough reports and matching identity",async()=>{
+  const a={lookupId:id,formulaHash:row.formulaHash,volume:f.volume,band:"dry",reviewedAt:"2026-12-04",reviewStatus:"reviewed",scope:"subjective_catalog_reference_only",moisturizingFeel:{positive:20,negative:0}};
+  expect((await run({experience:[a]}))[0].experienceAdjustment).toBeGreaterThan(0);
+  for(const patch of [{formulaHash:"bad"},{band:"oily"},{reviewStatus:"unreviewed"},{moisturizingFeel:{positive:19,negative:0}}])expect((await run({experience:[{...a,...patch}]}))[0].experienceAdjustment).toBe(0);
+});
