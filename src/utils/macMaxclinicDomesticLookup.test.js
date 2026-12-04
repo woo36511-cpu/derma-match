@@ -4,6 +4,8 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 test.each([
+  ["listed:b807bb0d0b27f51776621406","cleanser","400ml"],
+  ["listed:bff8d0b3fd4f5b8d8c0d2bef","cleanser","110g"],
   ["listed:44fe5cc12278f5b2fe0982a2","cleanser","110g"],
   ["listed:e9538247a01f135f2e650c2b","cleanser","110g"],
   ["listed:6069554a534974bd92c9c912","cleanser","500ml"],
