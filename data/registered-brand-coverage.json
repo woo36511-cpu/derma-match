@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:42:21.828Z",
+  "updatedAt": "2026-12-04T14:43:30.876Z",
   "baseCommit": "e3fb8d6e756f9e02bd611749188fff02636fb69e",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     "queue": 475,
     "brandsChecked": 122,
     "brandsFullyCovered": 0,
-    "newCandidates": 5,
+    "newCandidates": 4,
     "pendingPublication": 4
   },
   "brands": {
@@ -29276,8 +29276,10 @@
       "publication": {
         "pr": 517,
         "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-        "ciStatus": "pending",
-        "localBuild": "in_progress"
+        "ciStatus": "in_progress",
+        "localBuild": "in_progress",
+        "workflowRunId": 47356638705,
+        "localTestCount": 218
       }
     },
     "리쥬란코스메틱": {
@@ -29294,7 +29296,7 @@
         "cleanser": "공식 클렌징 마지막 1페이지. 리파이닝 폼, 어드밴스드 카밍 클렌저, 올리브영 버블 워터 기존 등록 유지. 클렌징 밤 제외.",
         "toner": "공식 토너/에멀전 마지막 1페이지 및 더마 힐러·포어 LINE-UP 마지막 1페이지. 676 본품 누락, 727 리필 포함 구성은 동일 본품.",
         "serum": "공식 앰플/에센스 마지막 1페이지, 리커버 힐러 및 어드밴스드 마지막 1페이지. 369 정규 소포장 앰플과 458 색소 코렉터 누락, 코렉터 일시 품절 포함.",
-        "moisturizer": "공식 크림 마지막 1페이지. 액티브 인핸스드·뉴트리티브·모이스처·유스 포뮬러·포어 크림 등 동일 등록 유지. 디바이스 부스팅 젤 241의 보습제 용도 확인 대기."
+        "moisturizer": "공식 크림 마지막 1페이지. 액티브 인핸스드·뉴트리티브·모이스처·유스 포뮬러·포어 크림 등 동일 등록 유지. 부스팅 젤 241은 리쥬리프 초음파용 전용 젤로 분류해 제외."
       },
       "sources": [
         {
@@ -29834,6 +29836,12 @@
           "scope": "큐레이션과 기존 국내 판매 ID 확인, 전체 상품 마지막 페이지 미확인",
           "status": "partial",
           "lastPage": null
+        },
+        {
+          "url": "https://rejurancosmetics.co.kr/article/%EC%83%81%ED%92%88-qa/6/10833/",
+          "scope": "리쥬리프 전용 젤의 사용 목적을 제조사 답변에서 대조",
+          "status": "product_scope_reference",
+          "lastPage": null
         }
       ],
       "existingLookupIds": [
@@ -30027,30 +30035,33 @@
           "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8"
         }
       ],
-      "comparisonPending": [
+      "comparisonPending": [],
+      "unconfirmed": [
+        "공식 민감/진정 2페이지 HTTP 503. 올리브영 전체 상품 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 517,
+        "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
+        "ciStatus": "in_progress",
+        "localBuild": "in_progress",
+        "workflowRunId": 47356638705,
+        "localTestCount": 218
+      },
+      "excluded": [
         {
           "brand": "리쥬란 코스메틱",
           "sourceProductId": "241",
           "name": "리쥬란 리쥬리프 부스팅 젤",
           "volume": "200ml",
-          "category": "moisturizer",
+          "category": null,
           "listingUrl": "https://rejurancosmetics.co.kr/product/detail.html?product_no=241",
           "checkedAt": "2026-12-04",
-          "status": "identity_pending",
+          "status": "outside_scope",
           "discontinuedStatus": "unconfirmed",
-          "reason": "공식 상세 HTTP 503. 디바이스 전용 커플링 젤과 얼굴 보습 젤의 사용 범위 미확인.",
-          "nextAction": "공개 국내 상품 설명에서 독립 얼굴 보습 용도 확인."
+          "reason": "공식몰과 제조사 고객답변에서 리쥬리프 초음파용 전용 젤로 확인. 독립 얼굴 보습제로 판매되는 근거 없음.",
+          "evidenceUrl": "https://rejurancosmetics.co.kr/article/%EC%83%81%ED%92%88-qa/6/10833/"
         }
-      ],
-      "unconfirmed": [
-        "공식 민감/진정 2페이지와 부스팅 젤 241 상세가 HTTP 503. 올리브영 전체 상품 마지막 페이지 미확인."
-      ],
-      "publication": {
-        "pr": 517,
-        "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
-        "ciStatus": "pending",
-        "localBuild": "in_progress"
-      }
+      ]
     }
   },
   "publication": {
@@ -30110,7 +30121,7 @@
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T14:42:21.828Z",
-    "workflowRunId": null,
+    "workflowRunId": 47356638705,
     "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
@@ -30148,13 +30159,14 @@
       "리쥬덱스",
       "리쥬란코스메틱"
     ],
-    "newCandidates": 5,
+    "newCandidates": 4,
     "eligibleCandidates": 4,
-    "identityPending": 1,
+    "identityPending": 0,
     "pr": 517,
     "prHead": "b463f672d520a03641b40560ff6be2117c14ddc8",
     "nextBrandKey": "리쥬베닐",
     "merged": 0,
-    "production": 0
+    "production": 0,
+    "workflowRunId": 47356638705
   }
 }
