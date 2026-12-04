@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:50:59.904Z",
-  "baseCommit": "c97da5c59516555a500a216b396b586a6ed971ee",
+  "updatedAt": "2026-12-04T17:48:02.986Z",
+  "baseCommit": "462981e4a400e6545eabfef930d2700ce1882f5a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "마몽드",
+  "nextBrandKey": "마일드랩",
   "counts": {
     "queue": 475,
-    "brandsChecked": 126,
+    "brandsChecked": 128,
     "brandsFullyCovered": 0,
-    "newCandidates": 21,
-    "pendingPublication": 0
+    "newCandidates": 30,
+    "pendingPublication": 26
   },
   "brands": {
     "비오투름": {
@@ -31284,20 +31284,1032 @@
         "localTestCount": 213,
         "mergeCommit": "462981e4a400e6545eabfef930d2700ce1882f5a"
       }
+    },
+    "마몽드": {
+      "brand": "마몽드",
+      "aliases": [
+        "Mamonde",
+        "MAMONDE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징 7개, 세라마이드 아미노 폼은 기존 판매처 등록과 같은 품목으로 유지. 밤 제외.",
+        "toner": "공식 스킨·로션 및 아모레몰 비교. 스킨 소프너, 아줄렌 토너, 로즈 워터 토너 및 남성 토너 기존 등록 유지.",
+        "serum": "공식 에센스·앰플·세럼 4개 대조. 기존 포어 슈링커 바쿠치올 세럼 등 중복 유지.",
+        "moisturizer": "공식 스킨·로션·수분 및 아모레몰 대조에서 맨 리차징 올인원 플루이드 단품 180ml 신규 1건. 맨 리차징 로션 150ml와 별품."
+      },
+      "sources": [
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=25",
+          "scope": "스킨케어 전체 41개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=26",
+          "scope": "제품 유형별 전체 41개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=27",
+          "scope": "피부 고민별 전체 41개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=28",
+          "scope": "스킨·로션 10개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=29",
+          "scope": "에센스·앰플·세럼 4개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=30",
+          "scope": "크림 5개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=31",
+          "scope": "마스크 12개, 제외 교차",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=32",
+          "scope": "선케어 4개, 제외 교차",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=33",
+          "scope": "클렌징 7개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=34",
+          "scope": "수분·보습 29개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=35",
+          "scope": "안티에이징 5개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=36",
+          "scope": "모공 8개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=37",
+          "scope": "각질 6개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/product/list.html?cate_no=40",
+          "scope": "미백 1개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.mamonde.com/sitemap.xml",
+          "scope": "정상 공개 XML 58 URL, 상품 37개 공식 목록과 일치",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/mamonde",
+          "scope": "공식 제조사 직영 판매점 공개 화면 및 180ml 단품 판매 대조",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/mamonde/all?frontNo=98",
+          "scope": "전체·스킨케어·클렌징·남성 필터 페이지. 동적 목록 끝 미노출",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000031",
+          "scope": "공개 브랜드관·기획 큐레이션 대조. 전체 목록 끝 미노출",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:bd66135e63d6e67802c4e0e0",
+        "listed:c0ff65a2c645b6db9592f01e",
+        "lookup:mamonde:59",
+        "lookup:mamonde:60",
+        "lookup:mamonde:64",
+        "lookup:mamonde:65",
+        "lookup:mamonde:66",
+        "lookup:mamonde:67",
+        "lookup:mamonde:70",
+        "lookup:mamonde:73",
+        "lookup:mamonde:74",
+        "lookup:mamonde:75",
+        "lookup:mamonde:76",
+        "lookup:mamonde:79",
+        "lookup:mamonde:81",
+        "lookup:mamonde:82",
+        "lookup:mamonde:83",
+        "lookup:mamonde:85",
+        "lookup:mamonde:86",
+        "lookup:mamonde:87",
+        "lookup:mamonde:98",
+        "lookup:mamonde:101"
+      ],
+      "candidates": [
+        {
+          "id": "listed:433fe6d7e8a18bf01d79c137",
+          "brand": "마몽드",
+          "brandAlias": "Mamonde",
+          "name": "마몽드 맨 리차징 올인원 플루이드",
+          "category": "moisturizer",
+          "volume": "180ml",
+          "listingUrl": "https://www.mamonde.com/product/detail.html?product_no=80",
+          "sourceProductId": "80",
+          "sourcePages": [
+            "https://www.mamonde.com/product/list.html?cate_no=25&page=1",
+            "https://www.mamonde.com/product/list.html?cate_no=26&page=1",
+            "https://www.mamonde.com/product/list.html?cate_no=27&page=1",
+            "https://www.mamonde.com/product/list.html?cate_no=29&page=1",
+            "https://www.mamonde.com/product/list.html?cate_no=34&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        }
+      ],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "공식 마몽드 목록·사이트맵 확인. 아모레몰 및 올리브영 전체상품 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 530,
+        "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5",
+        "ciStatus": "in_progress",
+        "workflowRunId": 47390650408,
+        "localBuild": "success",
+        "localTestCount": 222
+      }
+    },
+    "마미케어": {
+      "brand": "마미케어",
+      "aliases": [
+        "MOMMY CARE",
+        "MOMMYCARE",
+        "MAMMYCARE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "스킨케어·바다포도·율무·애사비 목록에서 신규 4개. 바다포도 폼 971, 오일 973, 애사비 1090은 기존 등록 유지. 1090의 135ml/200ml는 공식몰 동일 처방 표시.",
+        "toner": "공식 스킨케어·바다포도·들깨·쥬베핏에서 신규 5개. 쿨링 스킨팩과 소프트너는 사용 단계 및 국내 채널판 대조 대기.",
+        "serum": "전체·스킨케어·라인·고민별 목록에서 단품 신규 7개. 기존 비타민C 앰플 및 바다포도 레티놀 모공앰플 ID 유지.",
+        "moisturizer": "공식 스킨케어·라인별 목록에서 단품 신규 9개. 율무크림 50g/80g은 한 공식 상세로 등록. 기존 모공크림과 그린 콜라겐 부스팅젤 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=220",
+          "scope": "전체 SHOP 108개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 6
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=221",
+          "scope": "제품 카테고리별 89개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 5
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=222",
+          "scope": "스킨케어 65개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 4
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=226",
+          "scope": "라인별 56개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 3
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=227",
+          "scope": "바다포도 21개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=229",
+          "scope": "오쏘타민 11개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=230",
+          "scope": "들깨 10개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=231",
+          "scope": "율무 4개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=232",
+          "scope": "애사비 7개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=233",
+          "scope": "연꽃잎 3개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=234",
+          "scope": "고민별 68개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 4
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=235",
+          "scope": "모공 20개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=236",
+          "scope": "탄력 20개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=237",
+          "scope": "기미·미백 21개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=238",
+          "scope": "요철·각질 4개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=239",
+          "scope": "트러블·진정 3개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=242",
+          "scope": "BEST 29개, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=263",
+          "scope": "단독 세트 15개, 본품 대조, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=270",
+          "scope": "디즈니 4개, 한정 구성 대조, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/product/list.html?cate_no=273",
+          "scope": "1+1 프로모션 4개, 본품 대조, 공개 페이지 끝까지 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://mommy-care.co.kr/sitemap.xml",
+          "scope": "공개 XML 145 URL, 상품 98개 공식 목록과 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A017039",
+          "scope": "공개 브랜드관 큐레이션·기존 SKU. 전체 동적 목록 끝 미노출",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://linktr.biz/mommycare_official",
+          "scope": "공식 채널의 다이소관 공개 링크 식별. 단축 링크 도구 접근 불가",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://prd.wonderpharm.co.kr/b/29",
+          "scope": "원더팜 공개 상품 참고. 1페이지 표시 39개, 2페이지는 결과 없음과 18개 표시가 불일치",
+          "status": "partial",
+          "lastPage": 1
+        }
+      ],
+      "existingLookupIds": [
+        "listed:af9868de937cc672376c71d8",
+        "listed:27815da67518d9cb702ea716",
+        "listed:40efbbf3558b5f3b0b117239",
+        "listed:d7cf725118ab691533e797c6",
+        "listed:387533a3c21022ba95e4be34",
+        "listed:8685becea642ec7049b4e5a3",
+        "listed:af45ba35abdccf438bc76481",
+        "listed:d98cf82799f8bd9788d26357"
+      ],
+      "candidates": [
+        {
+          "id": "listed:ebfc4533c9ba30d750412497",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 바다포도 약산성 젤 클렌저",
+          "category": "cleanser",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1745",
+          "sourceProductId": "1745",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=227&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=235&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:af1d7b65eebe7782ad95efe1",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 율무효소클렌저",
+          "category": "cleanser",
+          "volume": "50g",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=831",
+          "sourceProductId": "831",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=6",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=231&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=238&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:91716222d4b4925cfdc1502f",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 팥효소클렌저",
+          "category": "cleanser",
+          "volume": "50g",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=917",
+          "sourceProductId": "917",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=6",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=4"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:620d69ef1027ece2bfa3e33d",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 바다포도 클렌징티슈",
+          "category": "cleanser",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=927",
+          "sourceProductId": "927",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=227&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:1c13f06540eb031a677e842c",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 쌀뜨물스킨",
+          "category": "toner",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=585",
+          "sourceProductId": "585",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:8b5d4e29250d58e0216aa184",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 들깨크림스킨",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=788",
+          "sourceProductId": "788",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=6",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=230&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=2"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:ea8193a475b29f4ef2abe025",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 바다포도 모공패드",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1206",
+          "sourceProductId": "1206",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=6",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=227&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=235&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:cf0cd54a3503bcfe89dc9b82",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 바다포도 포어 쿨링 미스트",
+          "category": "toner",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1489",
+          "sourceProductId": "1489",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=227&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=235&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:89feaed098cfd5cfab086efa",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 쥬베핏 PDLLA 미스트",
+          "category": "toner",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1729",
+          "sourceProductId": "1729",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=236&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:bbfc3c038e5dc4618bd1f3be",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 들깨미백세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=591",
+          "sourceProductId": "591",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=6",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=230&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:3155c10f148d4f7cb0b46c41",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 ABC 콜라겐 광채앰플",
+          "category": "serum",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=955",
+          "sourceProductId": "955",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:fa58fff219794646411b73b3",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 연꽃잎 진정앰플",
+          "category": "serum",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1034",
+          "sourceProductId": "1034",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=233&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=239&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:ba8a622340aead990859f206",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 장미연어 PDRN 앰플",
+          "category": "serum",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1142",
+          "sourceProductId": "1142",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:1729a30c4897aa92ba5dc06b",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 쥬베핏 펩타이드 앰플",
+          "category": "serum",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1337",
+          "sourceProductId": "1337",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=236&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:f6b219039e7ef1795e31baa3",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 바다포도 모공앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1472",
+          "sourceProductId": "1472",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=227&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=235&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:8abe24d3de6afc555f0456b3",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 오쏘타민 비타민C 앰플 24",
+          "category": "serum",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1658",
+          "sourceProductId": "1658",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=229&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:227c9a07adeee8901d036a0b",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 흑자두 탄력크림",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=530",
+          "sourceProductId": "530",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=5",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=236&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:c9e4f0b515cac020daa538ce",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 율무크림",
+          "category": "moisturizer",
+          "volume": "50g / 80g",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1108",
+          "sourceProductId": "1108",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=231&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=238&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:6f4fe17447f20e1526ad490e",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 연꽃잎 진정크림",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1121",
+          "sourceProductId": "1121",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=4",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=233&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=239&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:927352d416cf164e05103a18",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 오쏘타민 비타민C 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1266",
+          "sourceProductId": "1266",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=229&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:23843523e9475fbd1e7ddc99",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 쥬베핏 펩타이드 캡슐크림",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1456",
+          "sourceProductId": "1456",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=236&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:297e6366dd48714053bf1c40",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 들깨 미백크림 TX+",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1607",
+          "sourceProductId": "1607",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=230&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:dbfff08ba159738efc42288c",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 바다포도 올인원 로션",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1614",
+          "sourceProductId": "1614",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=227&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=235&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:d97e61e05a6fea0c11a1fa2f",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 오쏘타민 비타민C 올인원 로션",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1618",
+          "sourceProductId": "1618",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=229&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        },
+        {
+          "id": "listed:2ef4e0d1f565878076da85ce",
+          "brand": "마미케어",
+          "brandAlias": "MOMMY CARE",
+          "name": "마미케어 들깨 미백크림 TX 액티브",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1689",
+          "sourceProductId": "1689",
+          "sourcePages": [
+            "https://mommy-care.co.kr/product/list.html?cate_no=220&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=221&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=222&page=3",
+            "https://mommy-care.co.kr/product/list.html?cate_no=226&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=230&page=1",
+            "https://mommy-care.co.kr/product/list.html?cate_no=234&page=2",
+            "https://mommy-care.co.kr/product/list.html?cate_no=237&page=1"
+          ],
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 530,
+          "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "마미케어",
+          "name": "마미케어 들깨기미크림",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=313",
+          "sourceProductId": "313",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "들깨 미백크림 TX+ 등과 이전 처방·리뉴얼 연결 확인 필요."
+        },
+        {
+          "brand": "마미케어",
+          "name": "마미케어 율무크림",
+          "category": "moisturizer",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=615",
+          "sourceProductId": "615",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "동일 상품명 1108의 50g/80g 본품 옵션과 별도 처방인지 불명확."
+        },
+        {
+          "brand": "마미케어",
+          "name": "마미케어 바다포도 아쿠아 세범 소프트너",
+          "category": "toner",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=974",
+          "sourceProductId": "974",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "토너인지 국소 코 피지 제거제인지 사용 범위를 더 확인해야 함."
+        },
+        {
+          "brand": "마미케어",
+          "name": "마미케어 바다포도 포어 쿨링 스킨팩",
+          "category": "toner",
+          "listingUrl": "https://mommy-care.co.kr/product/detail.html?product_no=1506",
+          "sourceProductId": "1506",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "스킨팩의 토너 패드 분류와 다이소판·행사판 개별 식별 대기."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceProductId": "1457",
+          "name": "퍼플 PDRN 부스팅젤",
+          "reason": "기기용 부스팅 제품. 성인 얼굴 보습제 단독 판매 범위 추가 확인 전 제외."
+        },
+        {
+          "sourceProductId": "1737",
+          "name": "바다포도 레티놀 앰플",
+          "reason": "별도 용량 및 처방이 확인되지 않은 행사성 판매 경로. 공식 단품 1130과 기존 ID 유지."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영·다이소·원더팜 전체 판매 범위 끝 미확인. 국내 공식 자사몰 전체와 카테고리·사이트맵 확인."
+      ],
+      "publication": {
+        "pr": 530,
+        "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5",
+        "ciStatus": "in_progress",
+        "workflowRunId": 47390650408,
+        "localBuild": "success",
+        "localTestCount": 222
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T16:47:49.765Z",
+    "checkedAt": "2026-12-04T17:48:02.986Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "462981e4a400e6545eabfef930d2700ce1882f5a",
-    "newlyMerged": 20,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
-    "newPr": 527,
-    "newPrHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1",
-    "newPrStatus": "merged",
-    "newlySubmitted": 20,
+    "newPr": 530,
+    "newPrHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5",
+    "newPrStatus": "open",
+    "newlySubmitted": 26,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -31342,9 +32354,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T16:47:49.765Z",
-    "workflowRunId": 47379758780,
-    "mergeCommit": "462981e4a400e6545eabfef930d2700ce1882f5a",
+    "aliasCheckedAt": "2026-12-04T17:48:02.986Z",
+    "workflowRunId": 47390650408,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -31367,7 +32379,7 @@
     "latestUnpublishedMain": {
       "sha": "462981e4a400e6545eabfef930d2700ce1882f5a",
       "workflowRunId": 47380456814,
-      "ciStatus": "in_progress",
+      "ciStatus": "success",
       "searchCount": 61,
       "formulaCount": 20
     }
@@ -31378,17 +32390,17 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "린제이",
-      "마녀공장"
+      "마몽드",
+      "마미케어"
     ],
-    "newCandidates": 21,
-    "eligibleCandidates": 20,
-    "identityPending": 1,
-    "pr": 527,
-    "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1",
-    "nextBrandKey": "마몽드",
-    "merged": 20,
+    "newCandidates": 30,
+    "eligibleCandidates": 26,
+    "identityPending": 4,
+    "pr": 530,
+    "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5",
+    "nextBrandKey": "마일드랩",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47379758780
+    "workflowRunId": 47390650408
   }
 }
