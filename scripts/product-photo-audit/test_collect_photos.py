@@ -48,6 +48,13 @@ class Tests(unittest.TestCase):
             def get(self,url,hosts,limit): return (html().encode(),'text/html',url) if url==U else (b.getvalue(),'image/png',url)
         p={**P,'listingUrl':U}; policy={'라타플랑':{'page_hosts':['rataplan.co.kr']}}
         v=collect(p,policy,Mock(),set(),set()); self.assertEqual(v['status'],'review_required'); self.assertFalse(v['rightsConfirmed'])
+    def test_collection_source_without_manual_approval(self):
+        p={**P,'listingUrl':U}; policy={'라타플랑':{'page_hosts':['rataplan.co.kr']}}
+        self.assertEqual(collection_source(p,policy),U)
+        policy['라타플랑']['collectionAccessDenied']=True
+        self.assertIsNone(collection_source(p,policy))
+        self.assertIsNone(collection_source(p,{}))
+        self.assertIsNone(collection_source({**p,'listingUrl':'https://untrusted.example/product'}, {'라타플랑':{'page_hosts':['rataplan.co.kr']}}))
     def test_retry_after_seconds(self):
         self.assertEqual(retry_delay('3600',100),3600)
         self.assertEqual(failure(1,Retry('http_429',3600),100)['nextRetry'],3700)
