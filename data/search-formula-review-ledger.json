@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:51:30.348Z",
+  "updatedAt": "2026-12-04T02:49:01.514Z",
   "catalogCommit": "8976913fda5a28bcc3c5625c47f91637d1c2290e",
   "previousVerifiedFormulaRecords": 161,
-  "lastCheckedLookupId": "lookup:anua:395",
+  "lastCheckedLookupId": "lookup:anua:434",
   "nextLookupIds": [
-    "lookup:anua:403",
-    "lookup:anua:404",
-    "lookup:anua:432",
-    "lookup:anua:434"
+    "lookup:anua:442",
+    "lookup:anua:450",
+    "lookup:anua:466",
+    "lookup:anua:468"
   ],
   "deferredLookupIds": [
     {
@@ -64,6 +64,30 @@
       "reason": "공식 국내 60매(180ml) 고시의 ‘1,2-산다이올’이 여러 노출면에 동일하게 남아 있고 같은 국내 단품 라벨의 대조 근거가 부족.",
       "nextAction": "코스메카코리아·더파운더즈의 정확한 전성분 고시나 국내 60매 포장 뒷면으로 확인.",
       "evidenceUrl": "https://m.anua.kr/product/detail.html?cate_no=88&display_group=1&product_no=395"
+    },
+    {
+      "id": "lookup:anua:403",
+      "reason": "공식 국내 60매/210ml 고시에 ‘1,2-산 다이올’과 펩타이드 성분명 띄어쓰기 이상이 함께 남아 있음.",
+      "nextAction": "씨엔에프·더파운더즈의 원문 정정 자료나 국내 60매 포장 뒷면으로 성분명 전체 확인.",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?product_no=403"
+    },
+    {
+      "id": "lookup:anua:404",
+      "reason": "공식몰의 매수 및 성분명 표기에 판독 오류가 있고, 면세 110매/185ml 고시와 성분 순서 및 표기가 다름.",
+      "nextAction": "한국콜마·더파운더즈의 국내 SKU 404 포장 또는 공식 정정 고시를 면세 SKU와 분리해 확인.",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=87&display_group=1&product_no=404"
+    },
+    {
+      "id": "lookup:anua:432",
+      "reason": "국내 공식 고시와 면세 150ml 고시의 다이올·일부 성분명 표기가 다름. 국내 일반 판매 단품 라벨로 대조되지 않음.",
+      "nextAction": "한국콜마·더파운더즈의 국내 150ml 튜브 표시 또는 정정 고시로 다이올·살리실산 유도체 등 성분명 확인.",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=113&display_group=1&product_no=432"
+    },
+    {
+      "id": "lookup:anua:434",
+      "reason": "공식 50ml 고시의 ‘1,2-산다이’ 및 자외선차단 성분명 등 복수 표기가 불완전. 국내 판매처 고시에서 같은 버전의 전체 목록을 읽지 못함.",
+      "nextAction": "한국콜마·더파운더즈의 국내 50ml 제품 라벨 또는 정정 고시를 확보해 자외선차단 성분명 포함 전성분 확인.",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?product_no=434"
     }
   ],
   "records": [
@@ -7851,6 +7875,70 @@
       "nextAction": "코스메카코리아·더파운더즈의 정확한 전성분 고시나 국내 60매 포장 뒷면으로 확인.",
       "reused": false,
       "status": "unverified"
+    },
+    {
+      "id": "lookup:anua:403",
+      "name": "아누아 나이아신아마이드 5 TXA 브라이트닝 패드",
+      "category": "toner",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=403",
+      "market": "KR",
+      "sku": "403",
+      "volume": "210ml",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?product_no=403",
+      "retailerUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=271258000082",
+      "checkedAt": "2026-12-04T02:49:01.137Z",
+      "reason": "공식 국내 60매/210ml 고시에 ‘1,2-산 다이올’과 펩타이드 성분명 띄어쓰기 이상이 함께 남아 있음.",
+      "nextAction": "씨엔에프·더파운더즈의 원문 정정 자료나 국내 60매 포장 뒷면으로 성분명 전체 확인.",
+      "status": "unverified",
+      "reused": false
+    },
+    {
+      "id": "lookup:anua:404",
+      "name": "아누아 8 히알루론산 카테킨 카밍 패드 - 아누아 Anua",
+      "category": "toner",
+      "sourceUrl": "https://anua.kr/product/detail.html?product_no=404",
+      "market": "KR",
+      "sku": "404",
+      "volume": "185ml",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=87&display_group=1&product_no=404",
+      "retailerUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=271258000083",
+      "checkedAt": "2026-12-04T02:49:01.137Z",
+      "reason": "공식몰의 매수 및 성분명 표기에 판독 오류가 있고, 면세 110매/185ml 고시와 성분 순서 및 표기가 다름.",
+      "nextAction": "한국콜마·더파운더즈의 국내 SKU 404 포장 또는 공식 정정 고시를 면세 SKU와 분리해 확인.",
+      "status": "unverified",
+      "reused": false
+    },
+    {
+      "id": "lookup:anua:432",
+      "name": "아누아 복숭아 나이아신 스프레드 클렌징 폼",
+      "category": "cleanser",
+      "sourceUrl": "https://anua.kr/product/%EB%B3%B5%EC%88%AD%EC%95%84-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EC%8A%A4%ED%94%84%EB%A0%88%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC/432/",
+      "market": "KR",
+      "sku": "432",
+      "volume": "150ml",
+      "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=113&display_group=1&product_no=432",
+      "retailerUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=271258000073",
+      "checkedAt": "2026-12-04T02:49:01.137Z",
+      "reason": "국내 공식 고시와 면세 150ml 고시의 다이올·일부 성분명 표기가 다름. 국내 일반 판매 단품 라벨로 대조되지 않음.",
+      "nextAction": "한국콜마·더파운더즈의 국내 150ml 튜브 표시 또는 정정 고시로 다이올·살리실산 유도체 등 성분명 확인.",
+      "status": "unverified",
+      "reused": false
+    },
+    {
+      "id": "lookup:anua:434",
+      "name": "아누아 제로캐스트 데일리 투명 수분 선크림",
+      "category": "sunscreen",
+      "sourceUrl": "https://anua.kr/product/%EC%A0%9C%EB%A1%9C%EC%BA%90%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%88%AC%EB%AA%85-%EC%88%98%EB%B6%84-%EC%84%A0%ED%81%AC%EB%A6%BC/434/",
+      "market": "KR",
+      "sku": "434",
+      "volume": "50ml",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?product_no=434",
+      "retailerUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229364",
+      "checkedAt": "2026-12-04T02:49:01.137Z",
+      "reason": "공식 50ml 고시의 ‘1,2-산다이’ 및 자외선차단 성분명 등 복수 표기가 불완전. 국내 판매처 고시에서 같은 버전의 전체 목록을 읽지 못함.",
+      "nextAction": "한국콜마·더파운더즈의 국내 50ml 제품 라벨 또는 정정 고시를 확보해 자외선차단 성분명 포함 전성분 확인.",
+      "status": "unverified",
+      "reused": false
     }
   ],
   "counts": {
@@ -7862,19 +7950,11 @@
   "catalogCountCommit": "8976913fda5a28bcc3c5625c47f91637d1c2290e",
   "lastBatch": {
     "newVerified": 0,
-    "reused": 1,
-    "corrected": 1,
-    "unverified": 3,
-    "publication": "merged",
-    "prHead": "7ca1c710cf398cfc5fdc1d0dc86c7ee3973bb306",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/468",
-    "mergeCommit": "8976913fda5a28bcc3c5625c47f91637d1c2290e",
-    "carriedForwardMerge": {
-      "pr": 466,
-      "count": 2,
-      "mergeCommit": "4c4e34ad254ee4d19b4e2e8912e4fa6fa4152303"
-    },
-    "workflowRunId": 47246496954
+    "reused": 0,
+    "unverified": 4,
+    "publication": "ledger_only",
+    "prUrl": null,
+    "mergeCommit": null
   },
   "mergeCommit": "8976913fda5a28bcc3c5625c47f91637d1c2290e",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
