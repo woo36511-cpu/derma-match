@@ -1,0 +1,38 @@
+name: Shared ingredient and review evidence report
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/**'
+      - 'src/data/ingredientResearchEvidence.json'
+      - 'src/data/externalReview*.json'
+      - '.github/workflows/shared-evidence-report.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '15 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: shared-evidence-report-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/qualification/sharedEvidence.test.mjs
+      - run: |
+          node scripts/qualification/sharedEvidenceReport.mjs > "$RUNNER_TEMP/shared-evidence-report.json"
+          node -e 'const r=require(process.argv[1]); console.log(JSON.stringify({formulaCount:r.research.formulaCount,coveredProducts:r.research.coveredProducts,uniqueNames:r.research.uniqueNames,remainingNames:r.research.queue.length,reviewReports:r.reviewReports.length},null,2))' "$RUNNER_TEMP/shared-evidence-report.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shared-evidence-report
+          path: ${{ runner.temp }}/shared-evidence-report.json
+          if-no-files-found: error
+          retention-days: 7
