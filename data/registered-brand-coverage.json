@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:12:24.726Z",
+  "updatedAt": "2026-12-04T06:15:37.409Z",
   "baseCommit": "9ee8110633c38b863adc4b71acb9a64dc3ccf2e3",
   "queue": [
     {
@@ -21740,7 +21740,7 @@
     "mainCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "newlyMerged": 14,
     "productionVerified": 0,
-    "deploymentStatus": "six_hour_policy_merged_waiting_for_exact_main_ci",
+    "deploymentStatus": "production_requested",
     "newPr": 485,
     "newPrHead": "0a485d2c8645896f99f9b99de7eb799843525716",
     "newPrStatus": "merged_awaiting_production",
@@ -21791,7 +21791,15 @@
     "productionBatchVerified": 254,
     "productionLedgerRowsMarked": 254,
     "productionDeploymentId": "dpl_A1HMHMSiqfxQkg4EthbWueWNDR2t",
-    "workflowRunId": 47277907291
+    "workflowRunId": 47277907291,
+    "latestProductionRequest": {
+      "id": "dpl_ED3Q3b5oTzsmphxPDhxosUFkgJzV",
+      "commit": "d3a74bd731879f5331cabb9260b886b8075edae1",
+      "createdAt": "2026-12-04T06:14:21.167Z",
+      "slotStartedAt": "2026-12-04T01:15:00.000Z",
+      "status": "production_requested",
+      "mainWorkflowRunId": 47279205659
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
