@@ -1,0 +1,95 @@
+name: Qualification approval proposal
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/**'
+      - 'src/utils/catalogQualificationProposal.test.js'
+      - '.github/workflows/qualification-approval-proposal.yml'
+      - 'src/data/catalogQualificationEvidence.json'
+  workflow_dispatch:
+  schedule:
+    - cron: '55 20 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qualification-approval-proposal-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      added: ${{ steps.count.outputs.added }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node --test scripts/qualification/evaluate.test.mjs
+      - name: Build and check append-only proposal
+        env:
+          CI: 'true'
+          QUALIFICATION_PROPOSAL_PATH: ${{ runner.temp }}/qualification-proposal.json
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/catalogQualificationProposal.test.js
+      - id: count
+        run: |
+          node -e 'const p=require(process.argv[1]);console.log("added="+p.added.length)' "$RUNNER_TEMP/qualification-proposal.json" >> "$GITHUB_OUTPUT"
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qualification-approval-proposal
+          path: ${{ runner.temp }}/qualification-proposal.json
+          if-no-files-found: error
+          retention-days: 7
+  propose:
+    needs: plan
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.added != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: qualification-approval-proposal
+          path: ${{ runner.temp }}
+      - name: Open a review PR only, never merge or deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
+            echo 'main changed; retry on next run'
+            exit 0
+          fi
+          if [[ -n "$(gh pr list --base main --state open --json headRefName --jq '.[] | select(.headRefName|startswith("automation/qualification-")) | .headRefName')" ]]; then
+            echo 'An approval proposal is already open'
+            exit 0
+          fi
+          branch="automation/qualification-${GITHUB_SHA:0:12}"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            echo 'Proposal branch already exists; inspect before retry'
+            exit 0
+          fi
+          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/catalogRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.approvals)!==JSON.stringify([...current,...p.added]))throw Error("Non-append proposal");fs.writeFileSync(file,JSON.stringify(p.approvals,null,2)+"\n")' "$RUNNER_TEMP/qualification-proposal.json"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data/catalogRecommendationApprovals.json
+          git commit -m "Propose evidence-qualified recommendation profiles"
+          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
+            echo 'main changed; no push'
+            exit 0
+          fi
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Evidence-qualified recommendation approval proposal" --body "Append-only approval proposals from the current verified formula and reviewed evidence inputs. Verify all repository checks and evidence before merging; no automatic merge or deployment."
