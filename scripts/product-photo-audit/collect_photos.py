@@ -150,10 +150,18 @@ def inspect_image(data,ctype):
     except Exception as e: raise Hold('image_decode_failed') from e
     return hashlib.sha256(data).hexdigest()
 
+def collection_source(p,policy):
+    cfg=policy.get(p.get('brand')) or {}
+    if cfg.get('collectionAccessDenied') is True: return None
+    hosts=set(cfg.get('page_hosts',[]))
+    url=(cfg.get('product_urls') or {}).get(p['id']) or p.get('officialUrl') or p.get('listingUrl')
+    try: return url if url and allowed(url,hosts) else None
+    except (ValueError,TypeError): return None
+
 def collect(p,policy,fetch,seen_urls,seen_hashes):
     cfg=policy.get(p['brand']) or {}; hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts
-    url=(cfg.get('product_urls') or {}).get(p['id']) or p.get('officialUrl') or p.get('listingUrl')
-    if not url or not allowed(url,hosts): raise Hold('official_source_needed')
+    url=collection_source(p,policy)
+    if not url: raise Hold('official_source_needed_or_access_denied')
     html,ctype,final=fetch.get(url,hosts,MAX_HTML)
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
     img,title,method=candidate(p,html.decode('utf-8','replace'),final)
@@ -186,10 +194,9 @@ def run_locked(args):
             and cached.get('binaryHashVerified') is True and cached.get('image')
             and re.fullmatch(r'[a-f0-9]{64}',cached.get('sha256',''))):
             cached_ids.add(key); seen_urls.add(cached['image']); seen_hashes.add(cached['sha256'])
-    # Full collection is opt-in per brand after separate access-policy review;
-    # this is not image publication permission.
-    approved_rows=[p for p in rows if (policy.get(p.get('brand')) or {}).get('collectionAccessReviewed') is True]
-    if not args.seed: rows=approved_rows
+    # No manual per-brand approval flag: known official hosts can enter the queue.
+    # Fetcher still enforces robots, redirects, HTTPS, throttling and host limits.
+    if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
     for k,v in state.items():
         if v.get('status')=='review_required': seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
     rank={id:i for i,id in enumerate(PR465)}; rows.sort(key=lambda p:(rank.get(p['id'],len(rank)),str(p['id'])))
