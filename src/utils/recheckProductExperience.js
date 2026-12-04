@@ -1,3 +1,4 @@
+import { getCatalogExperienceReference } from "./approvedExperienceFit";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct } from "./currentRoutineReview";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
@@ -13,7 +14,8 @@ export function getRecheckExperienceProducts(entries, feedbackTargets, usage) {
     if (!product || product.manual || !categories.has(product.category) ||
         getAdultFacialScopeIssue(product) || candidates.has(product.id)) return;
     const catalog = getProductById(product.id);
-    const officialFormula = readOfficialFormula(savedFormula, product);
+    const reference = getCatalogExperienceReference(catalog);
+    const officialFormula = reference?.formula ?? readOfficialFormula(savedFormula, product);
     const size = (product.volume ?? officialFormula?.volume)?.trim().match(/^(\d+(?:\.\d+)?)\s*(ml|g)$/i);
     const volume = size && Number(size[1]) > 0 ? `${Number(size[1])}${size[2].toLowerCase()}` : null;
     const audit = catalog?.evidence?.domesticFormulaVerified && catalog.evidence.fullIngredientsVerified &&
@@ -21,10 +23,12 @@ export function getRecheckExperienceProducts(entries, feedbackTargets, usage) {
     const checkedAt = officialFormula?.checkedAt ?? audit;
     candidates.set(product.id, {
       id: String(product.id),
+      ...(reference && { experienceLookupId: reference.id }),
       name: product.name,
       category: product.category,
       volume,
       officialUrl: product.officialUrl,
+      catalogFormula: officialFormula ?? null,
       catalogFormulaCheckedAt: volume && typeof checkedAt === "string" && Number.isFinite(Date.parse(checkedAt))
         ? new Date(checkedAt).toISOString() : null,
     });

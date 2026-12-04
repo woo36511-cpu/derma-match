@@ -185,6 +185,47 @@ async function main() {
     await asUser(alice);
     assert.equal((await readProducts()).rows.length, 3);
 
+    // Isolated PGlite fixtures only: no test responses enter production.
+    await db.exec("reset role;");
+    await db.exec(fs.readFileSync("supabase/migrations/20261204083611_product_experience_fit_v2.sql","utf8"));
+    const fitProduct={...cream,product_id:"lookup:fixture:99",catalog_formula_hash:"f".repeat(64),lightweight:1,moisturizing_feel:1};
+    const saveV2=(id,product)=>db.query("select public.save_product_experiences_v2($1::uuid,$2::jsonb,8::smallint,2::smallint,'adaptive-skin-axes-v3')",[id,JSON.stringify([product])]);
+    const refreshFit=()=>db.query("select dearsince_private.refresh_product_experience_fit()");
+    await asUser(alice);
+    await assert.rejects(saveV2(bob,fitProduct),{code:"42501"});
+    await assert.rejects(saveV2(alice,{...fitProduct,catalog_formula_hash:"invalid"}),{code:"22023"});
+    await saveV2(alice,fitProduct);
+    assert.equal((await db.query("select catalog_formula_hash from public.recheck_product_experiences where product_id='lookup:fixture:99'")).rows[0].catalog_formula_hash,fitProduct.catalog_formula_hash);
+    await assert.rejects(refreshFit(),{code:"42501"});
+    await db.exec("reset role;");
+    // 18 more v2 accounts (19 total) plus a v1 response: must not publish.
+    const fixtureId=i=>"33333333-3333-4333-8333-"+String(i).padStart(12,"0");
+    const seedFit=async(i,consent)=>{
+      const uid=fixtureId(i);
+      await db.query("insert into auth.users(id) values ($1::uuid)",[uid]);
+      await db.query("insert into public.recheck_product_experiences(user_id,product_id,volume,category,catalog_formula_checked_at,catalog_formula_hash,purchase_source,lightweight,moisturizing_feel,dryness,oiliness,skin_measurement_version,consent_version) values ($1::uuid,$2,$3,$4,$5::timestamptz,$6,'official_link',1,1,8,2,'adaptive-skin-axes-v3',$7)",[uid,fitProduct.product_id,fitProduct.volume,fitProduct.category,fitProduct.catalog_formula_checked_at,fitProduct.catalog_formula_hash,consent]);
+    };
+    for(let i=1;i<=18;i++)await seedFit(i,"product-experience-v2");
+    await seedFit(19,"product-experience-v1");
+    await refreshFit();
+    assert.equal((await db.query("select * from public.product_experience_fit")).rows.length,0);
+    await seedFit(20,"product-experience-v2");
+    await refreshFit();
+    await db.exec("set role anon;");
+    const fitRows=(await db.query("select * from public.product_experience_fit")).rows;
+    assert.equal(fitRows.length,1);
+    assert.equal(fitRows[0].skin_band,"dry");
+    assert.equal(fitRows[0].moisture_signal,1);
+    assert.equal(fitRows[0].light_signal,1);
+    assert.ok(!Object.hasOwn(fitRows[0],"user_id")&&!Object.hasOwn(fitRows[0],"respondent_accounts"));
+    await assert.rejects(db.query("select * from public.recheck_product_experiences"),{code:"42501"});
+    await assert.rejects(db.query("update public.product_experience_fit set moisture_signal=0"),{code:"42501"});
+    await asUser(alice);
+    await withdrawProducts(alice);
+    await db.exec("reset role;");
+    await refreshFit();
+    assert.equal((await db.query("select * from public.product_experience_fit")).rows.length,0,"withdrawal removes cohort when sample falls below 20");
+
     const daysAgo = days => new Date(Date.now() - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({
       id, type: "feedback", source: "moisturizer_observation", assessmentOnly: true,
