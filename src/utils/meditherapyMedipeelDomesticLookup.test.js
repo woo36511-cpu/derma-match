@@ -10,6 +10,7 @@ test.each([
   ["listed:2120fd9e68133adf1330e746","serum","100ml"],
   ["listed:97cd73bb119c03cabd1f34b6","moisturizer","100ml"],
   ["listed:2d67a61dafe9828b2471a55b","serum","30ml"],
+  ["listed:dd2107a745ea33a747da7754","serum","30ml"],
   ["listed:87f1aa3840801ced272a410e","serum","30ml"],
   ["listed:634b1db5dcab12ab45ff9378","moisturizer","50ml"],
   ["listed:7892a191c1f789785820e068","serum","30ml"],
