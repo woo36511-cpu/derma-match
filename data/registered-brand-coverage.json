@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T10:51:06.559Z",
+  "updatedAt": "2026-12-04T11:43:06.263Z",
   "baseCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "리브엠",
+  "nextBrandKey": "리얼베리어",
   "counts": {
     "queue": 475,
-    "brandsChecked": 115,
+    "brandsChecked": 117,
     "brandsFullyCovered": 0,
-    "newCandidates": 17,
-    "pendingPublication": 0
+    "newCandidates": 6,
+    "pendingPublication": 6
   },
   "brands": {
     "비오투름": {
@@ -25854,20 +25854,734 @@
         "localBuild": "success",
         "mergeCommit": "6ece87b376ddec17febb1641810a70786ad05acd"
       }
+    },
+    "리브엠": {
+      "brand": "리브엠",
+      "aliases": [
+        "REVE:AM",
+        "REVEAM"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "공식 클렌징 마지막 1페이지, 전제품 마지막 2페이지. 성인 본품 24·57 누락.",
+        "toner": "공식 토너/패드 마지막 1페이지. 닦아 쓰는 토너 패드 47·56 누락.",
+        "serum": "공식 에센스/앰플 마지막 1페이지. 34·26 누락, 공식 품절과 판매처 일시 품절 확인.",
+        "moisturizer": "공식 로션/크림 마지막 1페이지. 46·55 기존 동일 용량 등록 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=24",
+          "scope": "유형별 전체",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 12,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=42",
+          "scope": "전제품",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 15,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=45",
+          "scope": "클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=46",
+          "scope": "에센스/앰플",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=47",
+          "scope": "마스크팩",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": null,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=49",
+          "scope": "피부고민별 전체",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 15,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=50",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 11,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=51",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 4,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=52",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=53",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=56",
+          "scope": "로션/크림",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=57",
+          "scope": "토너/패드",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=59",
+          "scope": "어워드",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 12,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=62",
+          "scope": "라인별 전체",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 15,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=64",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 8,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=65",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=66",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=67",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=68",
+          "scope": "공식몰 전용",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/product/list.html?cate_no=70",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.reveam.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵의 상품 URL과 목록을 대조",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A020011",
+          "scope": "브랜드관 상품 목록과 마지막 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/brand/r2111/products",
+          "scope": "브랜드관 상품 목록과 마지막 페이지 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:6a864a5b52c87198f8c1e380",
+        "listed:3a6165e2510496303d6541cd"
+      ],
+      "candidates": [
+        {
+          "id": "listed:1582c9a97cbfd82cb675f2ac",
+          "brand": "리브엠",
+          "brandAlias": "REVE:AM",
+          "name": "리브엠 엔자임 클렌징 파우더",
+          "category": "cleanser",
+          "volume": "70g",
+          "listingUrl": "https://www.reveam.co.kr/product/detail.html?product_no=24",
+          "sourceProductId": "24",
+          "sourcePages": [
+            [
+              24,
+              1
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              49,
+              1
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              62,
+              2
+            ],
+            [
+              67,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 507,
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+        },
+        {
+          "id": "listed:88108ecf215d1c6cfbc24b5e",
+          "brand": "리브엠",
+          "brandAlias": "REVE:AM",
+          "name": "리브엠 시카좀 카밍 딥 클렌징폼",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.reveam.co.kr/product/detail.html?product_no=57",
+          "sourceProductId": "57",
+          "sourcePages": [
+            [
+              24,
+              1
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              49,
+              1
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              62,
+              1
+            ],
+            [
+              64,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 507,
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+        },
+        {
+          "id": "listed:e3da03981288d7526f6f12cf",
+          "brand": "리브엠",
+          "brandAlias": "REVE:AM",
+          "name": "리브엠 워터핏 8중 수분착붙 패드",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://www.reveam.co.kr/product/detail.html?product_no=47",
+          "sourceProductId": "47",
+          "sourcePages": [
+            [
+              24,
+              1
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              49,
+              1
+            ],
+            [
+              51,
+              1
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              57,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              62,
+              1
+            ],
+            [
+              65,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "restock_announced",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 507,
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+        },
+        {
+          "id": "listed:234c06b35bb9caa370f77bd3",
+          "brand": "리브엠",
+          "brandAlias": "REVE:AM",
+          "name": "리브엠 시카좀 카밍 클리어 패드",
+          "category": "toner",
+          "volume": "80매",
+          "listingUrl": "https://www.reveam.co.kr/product/detail.html?product_no=56",
+          "sourceProductId": "56",
+          "sourcePages": [
+            [
+              24,
+              1
+            ],
+            [
+              42,
+              1
+            ],
+            [
+              49,
+              1
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              57,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              62,
+              1
+            ],
+            [
+              64,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 507,
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+        },
+        {
+          "id": "listed:259caf3f637d161168a0e85f",
+          "brand": "리브엠",
+          "brandAlias": "REVE:AM",
+          "name": "리브엠 엑소코어 카밍 텐션 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.reveam.co.kr/product/detail.html?product_no=34",
+          "sourceProductId": "34",
+          "sourcePages": [
+            [
+              24,
+              1
+            ],
+            [
+              42,
+              2
+            ],
+            [
+              46,
+              1
+            ],
+            [
+              49,
+              2
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              62,
+              2
+            ],
+            [
+              66,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "stockNote": "공식몰 품절과 화해 판매처 일시 품절, 글로우픽 단종 표기가 상충. 국내 공식 단종 근거 미확인.",
+          "registration": "pr_open",
+          "pr": 507,
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+        },
+        {
+          "id": "listed:610ad82364c6cdcac693eb28",
+          "brand": "리브엠",
+          "brandAlias": "REVE:AM",
+          "name": "리브엠 엑소코어 워터풀 텐션 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.reveam.co.kr/product/detail.html?product_no=26",
+          "sourceProductId": "26",
+          "sourcePages": [
+            [
+              24,
+              1
+            ],
+            [
+              42,
+              2
+            ],
+            [
+              46,
+              1
+            ],
+            [
+              49,
+              2
+            ],
+            [
+              51,
+              1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              62,
+              2
+            ],
+            [
+              66,
+              1
+            ]
+          ],
+          "checkedAt": "2026-12-04",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 507,
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+        }
+      ],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "올리브영·무신사 브랜드관 목록·마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 507,
+        "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+        "ciStatus": "in_progress",
+        "workflowRunId": 47327370658,
+        "localTestCount": 187
+      }
+    },
+    "리솔츠": {
+      "brand": "리솔츠",
+      "aliases": [
+        "RESALTZ",
+        "ReSaltZ"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "공식 SHOP 마지막 2페이지, 솔트 마사지바 마지막 1페이지. 얼굴 세안 90g 3종 공식 ID 42·23·22는 기존 검색 유지. 74·105는 같은 본품 선택 또는 묶음.",
+        "toner": "공식 전제품과 사이트맵 및 스킨 케어 목록에서 확인된 대상 없음.",
+        "serum": "공식 전제품과 사이트맵 및 스킨 케어 목록에서 확인된 대상 없음.",
+        "moisturizer": "공식 전제품과 사이트맵 및 스킨 케어 목록에서 확인된 대상 없음."
+      },
+      "sources": [
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=23",
+          "scope": "SHOP 전체",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "cards": 35,
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=42",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 14,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=43",
+          "scope": "솔트 마사지바",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 10,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=44",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 5,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=45",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 7,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=46",
+          "scope": "스킨 케어",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 0,
+          "lastPage": null,
+          "status": "no_product_cards"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=47",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 3,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=48",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 2,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/product/list.html?cate_no=68",
+          "scope": "공식 관련 목록",
+          "pagesChecked": [
+            1
+          ],
+          "cards": 9,
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.resaltz.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵 상품·카테고리 대조",
+          "status": "last_page_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://m.eqlstore.com/brands/main?brndCategoryNumber=BDMA01P16&sortColumn=BEST_DC_SEQ",
+          "scope": "한섬 EQL 브랜드관 공개 목록 일부 대조",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:a3ec6fd4c9fbb0318b446e1a",
+        "listed:1fd1dc0990c2be1d7a657e6c",
+        "listed:e85b773c16acec8361b44039"
+      ],
+      "candidates": [],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "올리브영 전체 브랜드 목록과 한섬 EQL 마지막 페이지 미확인."
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T10:49:35.540Z",
+    "checkedAt": "2026-12-04T11:43:06.263Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
-    "newlyMerged": 12,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
-    "newPr": 504,
-    "newPrHead": "1057c628bf6970225d72dcc36261d5d2499d890b",
-    "newPrStatus": "merged",
-    "newlySubmitted": 12,
+    "newPr": 507,
+    "newPrHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+    "newPrStatus": "open",
+    "newlySubmitted": 6,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:21.167Z",
     "otherPendingPrs": [],
@@ -25917,17 +26631,17 @@
         494
       ],
       "earliestAt": "2026-12-04T12:14:21.167Z",
-      "verifiedCandidate": "3df373364302397b18c89368d6dbae24422bff7a",
-      "verifiedCandidateWorkflowRunId": 47310711395,
+      "verifiedCandidate": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
+      "verifiedCandidateWorkflowRunId": 47319690494,
       "latestObservedMain": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
       "latestObservedMainWorkflowRunId": 47319690494,
-      "latestObservedMainCiStatus": "in_progress"
+      "latestObservedMainCiStatus": "success"
     },
     "aliasDeploymentId": "dpl_ED3Q3b5oTzsmphxPDhxosUFkgJzV",
     "aliasCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
-    "aliasCheckedAt": "2026-12-04T10:49:35.540Z",
-    "workflowRunId": 47318992795,
-    "mergeCommit": "6ece87b376ddec17febb1641810a70786ad05acd"
+    "aliasCheckedAt": "2026-12-04T11:43:06.263Z",
+    "workflowRunId": 47327370658,
+    "mergeCommit": null
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -25935,16 +26649,16 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "리듀어",
-      "리바이포유"
+      "리브엠",
+      "리솔츠"
     ],
-    "newCandidates": 17,
-    "eligibleCandidates": 12,
-    "identityPending": 5,
-    "pr": 504,
-    "nextBrandKey": "리브엠",
-    "merged": 12,
+    "newCandidates": 6,
+    "eligibleCandidates": 6,
+    "identityPending": 0,
+    "pr": 507,
+    "nextBrandKey": "리얼베리어",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47318992795
+    "workflowRunId": 47327370658
   }
 }
