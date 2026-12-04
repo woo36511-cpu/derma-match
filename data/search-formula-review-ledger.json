@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:45:17.617Z",
-  "catalogCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
+  "updatedAt": "2026-12-04T11:49:29.359Z",
+  "catalogCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:215",
   "nextLookupIds": [
@@ -10223,12 +10223,12 @@
     }
   ],
   "counts": {
-    "searchEligible": 7977,
+    "searchEligible": 7983,
     "verifiedInMain": 355,
-    "pendingInMain": 7622,
+    "pendingInMain": 7628,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
+  "catalogCountCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
   "lastBatch": {
     "newVerified": 4,
     "reused": 0,
@@ -10236,10 +10236,14 @@
     "publication": "pr_open",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/508",
     "prHead": "a72c67eaa630d689e3ac336864c3f1cbd2e0de4f",
-    "ciStatus": "in_progress",
+    "ciStatus": "retrying_failed_job",
     "qualificationEvidenceWorkflowRunId": 47327969680,
     "localTargetedTestCount": 191,
-    "localBuild": "success"
+    "localBuild": "success",
+    "workflowRunId": 47327969522,
+    "failedJobId": 145025488854,
+    "failure": "npm run test:db, scripts/test-journey-database.cjs:283 (0 !== 1). 동일 범위 로컬 test:db 재현 안 됨. 실패 작업만 동일 PR 커밋으로 재실행.",
+    "localDatabaseCheck": "success"
   },
   "mergeCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
