@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T18:45:15.736Z",
-  "baseCommit": "462981e4a400e6545eabfef930d2700ce1882f5a",
+  "updatedAt": "2026-12-04T18:50:53.000Z",
+  "baseCommit": "544911eb4932e9ad3f45a7732fb280435826562a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "마일드랩",
+  "nextBrandKey": "맥",
   "counts": {
     "queue": 475,
-    "brandsChecked": 128,
+    "brandsChecked": 130,
     "brandsFullyCovered": 0,
-    "newCandidates": 30,
-    "pendingPublication": 0
+    "newCandidates": 2,
+    "pendingPublication": 2
   },
   "brands": {
     "비오투름": {
@@ -32403,20 +32403,499 @@
         "localTestCount": 222,
         "mergeCommit": "09222194f66f70ceb075ce7ba745bf74e4aed079"
       }
+    },
+    "마일드랩": {
+      "brand": "마일드랩",
+      "aliases": [
+        "MILD LAB",
+        "Mildlab"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징 목록 1건은 기존 961. 사이트맵의 같은 150ml SKU 966은 동일 여부 대기.",
+        "toner": "공식 토너/토너패드 목록 5개에서 기존 토너 SKU 674·675·883 유지.",
+        "serum": "공식 앰플·세럼 목록 3개 대조. 토너 SKU 675, 기존 698·1542 유지. 올리브영 30ml는 동일 처방 판별 대기.",
+        "moisturizer": "공식 겔·크림 9개와 라인 목록 대조. 기존 크림 유지. 공식 30ml 오인트겔과 올리브영 20ml 적용 부위·버전 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=155",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 8,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=173",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 7,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=192",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 20,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=278",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 5,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=279",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 4,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=280",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 5,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=281",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 3,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=282",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 7,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=292",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 20,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=293",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 5,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=294",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 3,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=295",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 9,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=298",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 19,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=300",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 20,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=301",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 6,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=302",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 7,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=303",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 5,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=305",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 6,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=316",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 3,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=340",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 2,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=341",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 1,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=501",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 2,
+          "hasNext": false
+        },
+        {
+          "url": "https://www.mildlab.co.kr/sitemap.xml",
+          "scope": "공개 상품 주소 26개",
+          "listed": 26,
+          "status": "checked"
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=304",
+          "scope": "피부고민별 수분·보습",
+          "status": "unavailable",
+          "reason": "HTTP 503"
+        },
+        {
+          "url": "https://www.mildlab.co.kr/product/list.html?cate_no=503",
+          "scope": "선케어",
+          "status": "unavailable",
+          "reason": "HTTP 503, 이번 조사 상품 범위 밖"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A007591",
+          "scope": "올리브영 공개 브랜드관",
+          "status": "partial",
+          "reason": "브랜드관 공개 소개와 진열 상품 대조. 전체상품 행과 페이지 끝은 확인 불가."
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:mildlab:961",
+        "lookup:mildlab:674",
+        "lookup:mildlab:675",
+        "lookup:mildlab:883",
+        "lookup:mildlab:698",
+        "lookup:mildlab:1542",
+        "lookup:mildlab:351",
+        "lookup:mildlab:401",
+        "lookup:mildlab:876",
+        "lookup:mildlab:1178",
+        "lookup:mildlab:1307",
+        "listed:bb57126be92619e624857d24"
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "sourceProductId": "966",
+          "name": "마일드랩 베타트리칸 트러블 진정 여드름 클렌징폼 150ml",
+          "category": "cleanser",
+          "sourceUrl": "https://www.mildlab.co.kr/product/detail.html?product_no=966",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "기존 961과 150ml·판매가가 일치하고 공개 클렌징 목록은 961만 노출. 966 별도 버전 근거 확인 필요."
+        },
+        {
+          "sourceProductId": "A000000210195",
+          "name": "마일드랩 딥 멜라케어 앰플 30ml",
+          "category": "serum",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000210195",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식몰 50ml SKU 698과 같은 제품명이지만 유통 용량 간 국내 버전·제품 동일성 확인 필요."
+        },
+        {
+          "sourceProductId": "699",
+          "name": "마일드랩 딥 멜라케어 스팟 트리트먼트 오인트겔 30ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.mildlab.co.kr/product/detail.html?product_no=699",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "기존 올리브영 20ml와 채널판 동일성 및 얼굴 보습제 분류 확인 필요."
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 피부고민별 수분·보습 304 HTTP 503",
+        "올리브영 전체상품 마지막 페이지"
+      ]
+    },
+    "매스티나": {
+      "brand": "매스티나",
+      "aliases": [
+        "MASTINA"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징 목록 두 품목. 모델링 팩 클렌저 320 기존 등록, 318은 공식 고시가 세안 뒤 주 1회 사용하는 필링으로 명시하여 제외.",
+        "toner": "전제품과 고민별에서 화이트매스틱 부스팅 토너 120ml(323) 신규 확인.",
+        "serum": "전제품과 유형별 앰플에서 피토 PDRN 부스팅 앰플 30ml(319) 신규 확인. 바쿠치올 앰플 94 기존 ID 유지.",
+        "moisturizer": "공식 크림 4개 대조. 바쿠치올 크림 96 기존 ID 유지. 250은 공식몰 크림 목록과 기존 검색의 세럼 분류 차이를 기록."
+      },
+      "sources": [
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=152",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 11,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=156",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 20,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=157",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 2,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=159",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 0,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=160",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 4,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=161",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 8,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=162",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 4,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=167",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 20,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=168",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 3,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=170",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 12,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=173",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 11,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=178",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 3,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=199",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 22,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/product/list.html?cate_no=247",
+          "scope": "공개 상품 목록",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 6,
+          "hasNext": false
+        },
+        {
+          "url": "https://m.mastina.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unavailable",
+          "reason": "HTTP 404. 공개 robots.txt에도 사이트맵 주소 없음."
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:mastina:94",
+        "lookup:mastina:96",
+        "lookup:mastina:191",
+        "lookup:mastina:250",
+        "lookup:mastina:254",
+        "lookup:mastina:284",
+        "lookup:mastina:296",
+        "lookup:mastina:314",
+        "lookup:mastina:320",
+        "lookup:mastina:330"
+      ],
+      "candidates": [
+        {
+          "id": "listed:12b09157214c66e421186dcb",
+          "brand": "매스티나",
+          "brandAlias": "MASTINA",
+          "name": "매스티나 피토 PDRN 부스팅 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://m.mastina.co.kr/product/detail.html?product_no=319",
+          "sourceProductId": "319",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 535,
+          "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a"
+        },
+        {
+          "id": "listed:9e9c84274d1e116184c499b1",
+          "brand": "매스티나",
+          "brandAlias": "MASTINA",
+          "name": "매스티나 화이트매스틱 부스팅 토너",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://m.mastina.co.kr/product/detail.html?product_no=323",
+          "sourceProductId": "323",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 535,
+          "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "333",
+          "name": "화이트매스틱 식스아워스 앰플 스포이드 15ml",
+          "category": "serum",
+          "sourceUrl": "https://m.mastina.co.kr/product/detail.html?product_no=333",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "마스크 팩과 묶음 판매. 15ml 본품 단독 SKU와 기존 191/254의 동일성 확인 필요."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceProductId": "318",
+          "sourceUrl": "https://m.mastina.co.kr/product/detail.html?product_no=318",
+          "evidenceUrl": "https://gi.esmplus.com/mastina77/ALL/bubble_peel/bubble_peel_4.jpg",
+          "reason": "공식 사용법상 세안 후 사용하는 필링."
+        }
+      ],
+      "unconfirmed": [
+        "모바일 공식몰 공개 사이트맵 HTTP 404",
+        "허용 유통처에서 해당 브랜드의 공개 전체 브랜드관 확인 불가"
+      ],
+      "publication": {
+        "pr": 535,
+        "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
+        "status": "pr_open",
+        "localTestCount": 63,
+        "localBuild": "pending"
+      }
     }
   },
   "publication": {
     "checkedAt": "2026-12-04T18:45:15.736Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "c9a9178312ee071afa05a64a166e355886447475",
-    "newlyMerged": 26,
+    "mainCommit": "544911eb4932e9ad3f45a7732fb280435826562a",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "rejected_vercel_daily_quota",
-    "newPr": 530,
-    "newPrHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5",
-    "newPrStatus": "merged",
-    "newlySubmitted": 26,
+    "newPr": 535,
+    "newPrHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
+    "newPrStatus": "open",
+    "newlySubmitted": 2,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -32484,11 +32963,11 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "c77eea933c1990edbbb7f428ec4c24b54dbb32fa",
-      "workflowRunId": 47397261758,
+      "sha": "544911eb4932e9ad3f45a7732fb280435826562a",
+      "workflowRunId": 47401318590,
       "ciStatus": "success",
       "searchCount": 87,
-      "formulaCount": 24
+      "formulaCount": 28
     },
     "production": 0,
     "latestProductionAttempt": {
@@ -32515,17 +32994,16 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "마몽드",
-      "마미케어"
+      "마일드랩",
+      "매스티나"
     ],
-    "newCandidates": 30,
-    "eligibleCandidates": 26,
+    "newCandidates": 2,
     "identityPending": 4,
-    "pr": 530,
-    "prHead": "0003b6d7b4ec22494737c389fb474bef2ed933b5",
-    "nextBrandKey": "마일드랩",
-    "merged": 26,
-    "production": 0,
-    "workflowRunId": 47390650408
+    "eligibleCandidates": 2,
+    "pr": 535,
+    "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
+    "nextBrandKey": "맥",
+    "merged": 0,
+    "production": 0
   }
 }
