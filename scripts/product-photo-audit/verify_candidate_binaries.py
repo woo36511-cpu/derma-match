@@ -1,5 +1,5 @@
 """Probe only previously recorded candidate assets; never approve or publish."""
-import argparse, hashlib, json, time
+import argparse, hashlib, json, time, re
 from pathlib import Path
 from collections import Counter
 from collect_photos import Fetcher, Hold, Retry, inspect_image, allowed, MAX_IMG, read, atomic, failure, BAD
@@ -14,6 +14,7 @@ def verify(repo, out):
     photos=read(repo/'src/data/officialProductPhotos.json')
     evidence=read(repo/'scripts/product-photo-audit/pilot-evidence.json')['records']
     previous=read(out,{})
+    persisted=read(repo/'docs/dearsince-photo-audit-state.json',{}).get('records',{})
     fetch=Fetcher(); urls=set(photos.values()); seen={}
     result={}
     for r in evidence:
@@ -22,7 +23,21 @@ def verify(repo, out):
             result[key]={'status':'hold','reason':'catalog_identity_changed_or_photo_present'}; continue
         if r.get('status')!='visual_match_rights_pending' or not img:
             result[key]={'status':'hold','reason':'no_accepted_candidate'}; continue
-        if old.get('image')==img and (old.get('status')=='hold' or old.get('nextRetry',0)>time.time()):
+        cached=persisted.get(key,{})
+        # Reuse prior decoded artifact evidence only for the unchanged exact listing and image.
+        if (cached.get('id')==key and cached.get('name')==row.get('name')
+            and cached.get('volume')==row.get('volume') and cached.get('listingUrl')==row.get('listingUrl')
+            and cached.get('image')==img and cached.get('page')==r.get('page')
+            and cached.get('status')=='decoded_review_only' and cached.get('binaryHashVerified') is True
+            and re.fullmatch(r'[0-9a-f]{64}',cached.get('sha256',''))
+            and isinstance(cached.get('bytes'),int) and 0<cached['bytes']<=MAX_IMG
+            and cached.get('contentType') in ('image/jpeg','image/png','image/webp')
+            and cached.get('binaryEvidence') and cached.get('binaryCheckedAt')
+            and allowed(img,HOSTS.get(row['brand'],set())) and not BAD.search(img) and img not in urls):
+            result[key]={**cached,'binaryReused':True,'rightsConfirmed':False,'productionBrowserVerified':False,'publicationAllowed':False}
+            seen.setdefault(cached['sha256'],[]).append(key)
+            continue
+        if old.get('image')==img and (old.get('status')=='hold' or (old.get('nextRetry') or 0)>time.time()):
             result[key]=old; continue
         n=old.get('attempts',0)+1 if old.get('image')==img else 1
         try:
