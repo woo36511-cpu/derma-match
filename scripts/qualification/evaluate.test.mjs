@@ -34,3 +34,6 @@ test('existing hold never silently upgraded',()=>assert.equal(evaluate({...input
 test('existing reviewed profile preserved and stale profile flagged',()=>{const existing={name:formula.name,brand:listing.brand,volume:formula.volume,category:'cream',link:sourceUrl,fullIngredients:formula.ingredients,catalogAudit:{status:'reviewed'}};assert.equal(evaluate({...input,existing}).status,'existing_reviewed');assert.equal(evaluate({...input,existing:{...existing,fullIngredients:['정제수']}}).status,'hold');});
 test('wrong SKU evidence rejected',()=>assert.equal(evaluate({...input,evidence:{...evidence,lookupId:'other'}}).status,'hold'));
 test('duplicate listing rejected, rerun deterministic, input untouched',()=>{const batch={listings:{products:[listing]},formulas:{[lookupId]:formula},evidenceById:{[lookupId]:evidence}};const before=JSON.stringify(batch);assert.deepEqual(evaluateBatch(batch),evaluateBatch(batch));assert.equal(JSON.stringify(batch),before);assert.throws(()=>evaluateBatch({...batch,listings:{products:[listing,listing]}}));});
+
+// Run evidence consolidation regressions in the existing qualification CI job.
+import './mergeEvidence.test.mjs';
