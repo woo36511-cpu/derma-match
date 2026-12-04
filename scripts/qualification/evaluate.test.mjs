@@ -41,6 +41,8 @@ import './mergeEvidence.test.mjs';
 test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchanged holds', async () => {
   const { readFile } = await import('node:fs/promises');
   const { mergeEvidence } = await import('./mergeEvidence.mjs');
+  const { createRequire } = await import('node:module');
+  const scopeCheck = createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
   const read = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
   const [published, batch, formulas, listings, approvals] = await Promise.all([
     read('../../src/data/catalogQualificationEvidence.json'),
@@ -61,8 +63,8 @@ test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchange
   assert.deepEqual(repeat.added, []);
   assert.deepEqual(repeat.duplicates, ids);
   assert.deepEqual(repeat.evidence, published);
-  const before = evaluateBatch({ listings, formulas, approvals, evidenceById: baseline });
-  const after = evaluateBatch({ listings, formulas, approvals, evidenceById: published });
+  const before = evaluateBatch({ listings, formulas, approvals, evidenceById: baseline, scopeCheck });
+  const after = evaluateBatch({ listings, formulas, approvals, evidenceById: published, scopeCheck });
   assert.equal(after.length, before.length);
   const original = new Map(before.map(row => [row.lookupId, row]));
   for (const row of after) {
