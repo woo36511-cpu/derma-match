@@ -158,6 +158,7 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
     img,title,method=candidate(p,html.decode('utf-8','replace'),final)
     if BAD.search(img) or not allowed(img,cdns): raise Hold('image_host_or_placeholder')
+    if img in seen_urls: raise Hold('duplicate_image_review')
     data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
     if BAD.search(img_final): raise Hold('placeholder_redirect')
     digest=inspect_image(data,ctype)
@@ -177,6 +178,18 @@ def run_locked(args):
     if args.effective: rows=read(Path(args.effective))
     if len({str(x['id']) for x in rows})!=len(rows): raise SystemExit('duplicate input IDs')
     state=read(out/'state.json',{}); seen_urls=set(photos.values())|{x['image'] for x in rows if x.get('image')}; seen_hashes=set()
+    ledger=read(Path(args.ledger),{}).get('records',{}) if args.ledger else {}
+    cached_ids=set()
+    for p in rows:
+        key=str(p['id']); cached=ledger.get(key,{})
+        if (cached.get('id')==key and all(cached.get(k)==p.get(k) for k in ('name','volume','listingUrl'))
+            and cached.get('binaryHashVerified') is True and cached.get('image')
+            and re.fullmatch(r'[a-f0-9]{64}',cached.get('sha256',''))):
+            cached_ids.add(key); seen_urls.add(cached['image']); seen_hashes.add(cached['sha256'])
+    # Full collection is opt-in per brand after separate access-policy review;
+    # this is not image publication permission.
+    approved_rows=[p for p in rows if (policy.get(p.get('brand')) or {}).get('collectionAccessReviewed') is True]
+    if not args.seed: rows=approved_rows
     for k,v in state.items():
         if v.get('status')=='review_required': seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
     rank={id:i for i,id in enumerate(PR465)}; rows.sort(key=lambda p:(rank.get(p['id'],len(rank)),str(p['id'])))
@@ -184,7 +197,7 @@ def run_locked(args):
     fetch=Fetcher(); count=0
     for p in rows:
         k=str(p['id']); prev=state.get(k,{})
-        if photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
+        if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
         if prev.get('status')=='hold' and not args.revisit_holds: continue
         if prev.get('nextRetry',0)>time.time(): continue
         if count>=args.limit: break
@@ -195,7 +208,7 @@ def run_locked(args):
         except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
         v['attempts']=attempts; state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
@@ -207,4 +220,4 @@ def run(args):
         run_locked(args)
 
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('--repo',required=True); a.add_argument('--out',required=True); a.add_argument('--policy',required=True); a.add_argument('--effective'); a.add_argument('--limit',type=int,default=16); a.add_argument('--seed',action='store_true'); a.add_argument('--revisit-holds',action='store_true'); run(a.parse_args())
+    a=argparse.ArgumentParser(); a.add_argument('--repo',required=True); a.add_argument('--out',required=True); a.add_argument('--policy',required=True); a.add_argument('--effective'); a.add_argument('--limit',type=int,default=60); a.add_argument('--ledger'); a.add_argument('--seed',action='store_true'); a.add_argument('--revisit-holds',action='store_true'); run(a.parse_args())
