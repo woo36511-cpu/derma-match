@@ -39,8 +39,12 @@ if (require.main === module) {
   const fs = require("node:fs"), path = require("node:path");
   const root = process.argv[2] || process.cwd();
   const read = p => JSON.parse(fs.readFileSync(p,"utf8"));
-  const evidence = read(process.argv[3] || path.join(root,"scripts/product-photo-audit/pilot-evidence.json"));
-  const report = assess(read(path.join(root,"src/data/retailRoutineLookup.json")),read(path.join(root,"src/data/officialProductPhotos.json")),evidence.records);
+  const evidence = read(process.argv[3] || path.join(root,"docs/dearsince-photo-audit-state.json"));
+  const records = Array.isArray(evidence.records) ? evidence.records : Object.entries(evidence.records || {}).map(([id, record]) => {
+    if (!record || String(record.id) !== id) throw new Error("ledger identity mismatch: " + id);
+    return record;
+  });
+  const report = assess(read(path.join(root,"src/data/retailRoutineLookup.json")),read(path.join(root,"src/data/officialProductPhotos.json")),records);
   console.log(JSON.stringify(report,null,2));
   if (report.ready !== report.total || !report.total) process.exitCode = 1;
 }
