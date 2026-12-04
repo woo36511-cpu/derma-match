@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:48:18.222Z",
+  "updatedAt": "2026-12-04T03:49:41.585Z",
   "baseCommit": "cb765e8616c681f6cd926f0fbf99bcc58d38cf42",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 104,
     "brandsFullyCovered": 0,
     "newCandidates": 6,
-    "pendingPublication": 6
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -20863,12 +20863,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 474,
           "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         },
         {
           "id": "listed:263fbdc77a75f93a5fb147cc",
@@ -20882,12 +20883,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 474,
           "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         }
       ]
     },
@@ -20957,12 +20959,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 474,
           "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         },
         {
           "id": "listed:7c9b8de90a2d867ee8965c1a",
@@ -20976,12 +20979,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 474,
           "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         },
         {
           "id": "listed:b75306f804124f6e0de8d234",
@@ -20995,12 +20999,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 474,
           "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         }
       ]
     },
@@ -21104,31 +21109,32 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "listed_stock_not_reconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 474,
           "prHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
           "production": {
-            "status": "not_merged"
-          }
+            "status": "pending_daily_deploy"
+          },
+          "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T03:48:18.222Z",
+    "checkedAt": "2026-12-04T03:49:41.585Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "cb765e8616c681f6cd926f0fbf99bcc58d38cf42",
-    "newlyMerged": 0,
+    "mainCommit": "22ba36702522210f40e263ff541a43101efcdd9b",
+    "newlyMerged": 6,
     "productionVerified": 0,
     "deploymentStatus": "daily_production_already_verified",
     "newPr": 474,
     "newPrHead": "c87b455ec98004db9427127274c9ca13ab00dfa5",
-    "newPrStatus": "open_ci_pending",
+    "newPrStatus": "merged_after_production",
     "newlySubmitted": 6,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": null,
+    "mergeCommit": "22ba36702522210f40e263ff541a43101efcdd9b",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -21164,7 +21170,7 @@
       "동구밭 약산성 선 데이 클렌징 바 수분",
       "더후 천기단 화현 밸런싱 토너"
     ],
-    "nextProductionPending": 174,
+    "nextProductionPending": 180,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -21188,7 +21194,7 @@
     "identityPending": 4,
     "pr": 474,
     "nextBrandKey": "로우퀘스트",
-    "merged": 0,
+    "merged": 6,
     "production": 0,
     "workflowRunId": 47261527096
   }
