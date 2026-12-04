@@ -64,5 +64,34 @@ class Tests(unittest.TestCase):
         from urllib.request import Request
         with self.assertRaisesRegex(Hold,'redirect_requires_explicit_review'):
             Redirect({'rataplan.co.kr'}).redirect_request(Request(U),None,302,'',{},U+'#new')
+    def test_labelled_volume_from_official_table(self):
+        page=html(name='미나리 진정 세럼')+'<table><tr><th>내용물의 용량</th><td>50ml</td></tr></table>'
+        self.assertEqual(candidate(P,page,U)[0],I)
+    def test_conflicting_volume_in_table_rejected(self):
+        page=html()+'<table><tr><th>용량</th><td>100ml</td></tr></table>'
+        with self.assertRaises(Hold): candidate(P,page,U)
+    def test_other_sku_even_with_labelled_metadata(self):
+        page=html(url=U.replace('113','114'))+'<table><tr><th>상품명</th><td>미나리 진정 세럼</td></tr><tr><th>용량</th><td>50ml</td></tr></table>'
+        page+='<meta property="og:image" content="'+I+'">'
+        with self.assertRaises(Hold): candidate(P,page,U)
+    def test_unicode_url_and_sku_preserved(self):
+        url='https://rataplan.co.kr/product/미나리-세럼/113/?product_no=113'
+        self.assertIn('%EB',encoded_url(url))
+        self.assertEqual(encoded_url(encoded_url(url)),encoded_url(url))
+        self.assertEqual(page_key(url),page_key(U))
+    def test_known_graymelin_label_not_variant(self):
+        p={**P,'brand':'그레이멜린','name':'그레이멜린 쑥 퓨어 세럼'}
+        match(p,'쑥 퓨어 세럼 50ml [수분진정]')
+        with self.assertRaises(Hold): match(p,'쑥 퓨어 세럼 50ml [리필]')
+        with self.assertRaises(Hold): match(p,'쑥 퓨어 세럼 100ml [수분진정]')
+    def test_mime_mismatch_is_held(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        with self.assertRaisesRegex(Hold,'image_mime_mismatch'):
+            inspect_image(b.getvalue(),'image/jpeg')
+    def test_parser_retry_not_access_bypass(self):
+        self.assertTrue(can_revisit({'reason':'name_mismatch','attempts':1,'matcherRevision':1}))
+        for reason in ('robots_disallowed','http_403','http_429','image_mime_mismatch'):
+            self.assertFalse(can_revisit({'reason':reason,'attempts':1,'matcherRevision':1}))
+        self.assertFalse(can_revisit({'reason':'name_mismatch','attempts':5,'matcherRevision':1}))
 if __name__=='__main__': unittest.main()
 
