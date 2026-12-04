@@ -124,6 +124,46 @@ test('20261205 verified sun and Mediheal batches: exact real integration, all un
  console.log('SERIAL_EVIDENCE_VALIDATION '+JSON.stringify({formulas:after.length,unchanged:after.length-5,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,counts,gapCounts,priority,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
 
+
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { qualificationListings } from './qualificationListings.mjs';
+
+test('official base and expansion catalogs join without changing existing evaluation rows',()=>{
+  const read=name=>JSON.parse(readFileSync(new URL('../../src/data/'+name+'.json',import.meta.url),'utf8'));
+  const base=read('routineLookupProducts'), expansion=read('routineLookupExpansion');
+  const formulas=read('verifiedRoutineFormulas'), approvals=read('catalogRecommendationApprovals');
+  const evidenceById=read('catalogQualificationEvidence');
+  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+  const listings=qualificationListings(base,expansion);
+  const before=evaluateBatch({listings:expansion,formulas,approvals,evidenceById,scopeCheck});
+  const after=evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+  const expanded=new Set(expansion.products.map(p=>p.id));
+  const original=new Map(base.products.map(p=>[p.id,p]));
+  const previous=new Map(before.map(row=>[row.lookupId,row]));
+  for (const row of after) {
+    const id=row.lookupId, prior=previous.get(id), p=original.get(id), f=formulas[id];
+    if (expanded.has(id)||!p) assert.deepEqual(row,prior);
+    else {
+      if (p.name===f.name && p.category===f.category && p.volume===f.volume && p.officialUrl===f.sourceUrl)
+        assert.ok(!row.gaps.includes('missing_listing_or_formula'));
+      if (!evidenceById[id] && !approvals.some(a=>a.lookupId===id)) {
+        assert.notEqual(row.status,'ready_for_integration');
+        assert.equal(row.draft,undefined);
+      }
+    }
+  }
+  assert.ok(original.has('lookup:roundlab:130'));
+  assert.ok(!after.find(x=>x.lookupId==='lookup:roundlab:130').gaps.includes('missing_listing_or_formula'));
+});
+test('qualification listing join fails closed on duplicate IDs and preserves exclusions',()=>{
+  const a={market:'KR',products:[{id:'a'}],discontinued:[{id:'a'}]};
+  const b={market:'KR',products:[{id:'b'}],discontinued:[{id:'b'}]};
+  assert.deepEqual(qualificationListings(a,b).discontinued,[{id:'b'},{id:'a'}]);
+  assert.throws(()=>qualificationListings(a,a),/Duplicate/);
+  assert.throws(()=>qualificationListings({...a,market:'US'},b),/domestic/);
+});
+
 test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog regression', async () => {
  const {readFile}=await import('node:fs/promises');
  const {createRequire}=await import('node:module');
@@ -131,11 +171,12 @@ test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog
  const {mergeEvidence}=await import('./mergeEvidence.mjs');
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
- const [published,formulas,listings,approvals,batch]=await Promise.all([
+ const [published,formulas,expansion,approvals,batch,baseListings]=await Promise.all([
   read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),
   read('../../src/data/routineLookupExpansion.json'),read('../../src/data/catalogRecommendationApprovals.json'),
-  read('./evidence-batches/20261205-0250-aestura-numbuzin.json')
+  read('./evidence-batches/20261205-0250-aestura-numbuzin.json'),read('../../src/data/routineLookupProducts.json')
  ]);
+ const listings=qualificationListings(baseListings,expansion);
  const ids=['lookup:aestura:1012','lookup:aestura:1111','lookup:numbuzin:20'];
  assert.deepEqual(Object.keys(batch).sort(),ids);
  const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
