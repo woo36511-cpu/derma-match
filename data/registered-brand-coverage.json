@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:58:25.520Z",
-  "baseCommit": "4e14fc88fe37a578914bac1b682b30ef6d2bec7f",
+  "updatedAt": "2026-12-04T07:44:11.212Z",
+  "baseCommit": "0f4bbfc706d8863f3d4b65856c101dd9104fe4a7",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "르뮤",
+  "nextBrandKey": "리더스코스메틱",
   "counts": {
     "queue": 475,
-    "brandsChecked": 110,
+    "brandsChecked": 111,
     "brandsFullyCovered": 0,
-    "newCandidates": 14,
-    "pendingPublication": 0
+    "newCandidates": 22,
+    "pendingPublication": 20
   },
   "brands": {
     "비오투름": {
@@ -22831,20 +22831,853 @@
         "localTestCount": 15,
         "localBuild": "success"
       }
+    },
+    "르뮤": {
+      "brand": "르뮤",
+      "aliases": [
+        "LE MIEUX",
+        "Le Mieux",
+        "르뮤 스킨케어"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "categories": {
+        "cleanser": "공식 클렌징 89 최종 1페이지. 브라이트닝 45, 엑스폴리에이팅 겔 423 누락. 펩타이드 폼 409 기존 검색 ID 유지.",
+        "toner": "공식 토너/미스트 91 최종 1페이지. 에센스 토너 54, 아이소-로즈 143·144, 아이소셀 788·145, 오 마이 글로우 액티베이터 246 누락. 246의 두 용량은 하나의 상품번호에 연결.",
+        "serum": "공식 세럼 92 최종 2페이지. 60·63·65·123·247·481·562 누락. 123의 두 용량은 하나의 상품번호에 연결. 122(품절)·482 기존 ID 유지. 스템셀 이지에프 3입은 본품 단위 확인 대기.",
+        "moisturizer": "공식 모이스처라이저 95 최종 1페이지. 41·48·49·218·563 누락. 바이오셀 41은 현재 공식 단품 52ml를 사용했고 기획세트 표시는 신규 품목으로 계산하지 않았다. 전체 목록의 오투카밍겔 86은 팩 겸용 여부 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=88",
+          "lastPage": 5,
+          "status": "last_page_checked",
+          "scope": "제품별 전체"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=201",
+          "lastPage": 5,
+          "status": "last_page_checked",
+          "scope": "ALL"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=89",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "scope": "클렌징"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=90",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "scope": "각질케어 경계 품목"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=91",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "scope": "토너/미스트"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=92",
+          "lastPage": 2,
+          "status": "last_page_checked",
+          "scope": "세럼"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=95",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "scope": "모이스처라이저"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/product/list.html?cate_no=107",
+          "lastPage": 4,
+          "status": "last_page_checked",
+          "scope": "피부타입별"
+        },
+        {
+          "url": "https://minishop.gmarket.co.kr/lemieuxkorea/List?DisplayType=None&SortType=None",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "scope": "공식 판매자 전체상품"
+        },
+        {
+          "url": "https://stores.auction.co.kr/lemieuxkorea/List?DisplayType=None&SortType=NewlyListed",
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "scope": "공식 판매자 전체상품"
+        },
+        {
+          "url": "https://www.lemieuxskincare.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "공식 공개 사이트맵 접근 불가. 전체·세안제·토너·세럼·크림은 각 마지막 페이지까지 확인."
+      ],
+      "comparisonPending": [
+        {
+          "brand": "르뮤",
+          "name": "르뮤 스템셀 이지에프",
+          "category": "serum",
+          "volume": "10ml × 3",
+          "listingUrl": "https://www.lemieuxskincare.co.kr/product/detail.html?product_no=139",
+          "sourceProductId": "139",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "status": "identity_pending",
+          "reason": "공식 표시가 동일 내용물 3입. 별도 판매 본품의 상품번호와 중복 여부 확인 필요."
+        },
+        {
+          "brand": "르뮤",
+          "name": "르뮤 오투카밍겔",
+          "category": "moisturizer",
+          "volume": "180ml",
+          "listingUrl": "https://www.lemieuxskincare.co.kr/product/detail.html?product_no=86",
+          "sourceProductId": "86",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "status": "identity_pending",
+          "reason": "국내 공식 모이스처라이저 카테고리에 미노출. 해외 브랜드 자료에서 모이스처라이저·마스크 겸용으로 표기. 국내 표시 용법 확인 필요."
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:lemieux:409",
+        "lookup:lemieux:122",
+        "lookup:lemieux:482"
+      ],
+      "candidates": [
+        {
+          "id": "listed:3ef8c8c8fa8e5a9fb62a00ca",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 브라이트닝 클렌저",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%ED%81%B4%EB%A0%8C%EC%A0%80/45/",
+          "sourceProductId": "45",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              5
+            ],
+            [
+              88,
+              1
+            ],
+            [
+              89,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:4ae65892dc5c723fdd053456",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 엑스폴리에이팅 클렌징 겔",
+          "category": "cleanser",
+          "volume": "180ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%97%91%EC%8A%A4%ED%8F%B4%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EA%B2%94/423/",
+          "sourceProductId": "423",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              1
+            ],
+            [
+              201,
+              1
+            ],
+            [
+              88,
+              1
+            ],
+            [
+              89,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:7b8fade0cf1bd49b9ef06ad1",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 에센스 토너",
+          "category": "toner",
+          "volume": "180ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88/54/",
+          "sourceProductId": "54",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              5
+            ],
+            [
+              88,
+              1
+            ],
+            [
+              91,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:16ea76a8bf67ec2e212bfaee",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 아이소-로즈 하이드레이팅 미스트",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%95%84%EC%9D%B4%EC%86%8C-%EB%A1%9C%EC%A6%88-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/143/",
+          "sourceProductId": "143",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              3
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              88,
+              1
+            ],
+            [
+              91,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:f54212d1471f504bcb3e9d4d",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 아이소-로즈 하이드레이팅 미스트",
+          "category": "toner",
+          "volume": "60ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%95%84%EC%9D%B4%EC%86%8C-%EB%A1%9C%EC%A6%88-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EB%AF%B8%EC%8A%A4%ED%8A%B8-60ml/144/",
+          "sourceProductId": "144",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              3
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              91,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:2d6d65c570c5944644f1474d",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 아이소셀 리커버리 솔루션",
+          "category": "toner",
+          "volume": "60ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%95%84%EC%9D%B4%EC%86%8C%EC%85%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%86%94%EB%A3%A8%EC%85%98-60ml/145/",
+          "sourceProductId": "145",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              2
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              88,
+              2
+            ],
+            [
+              91,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:2d9cb5ae0d3bda892d14e37b",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 오 마이 글로우 액티베이터",
+          "category": "toner",
+          "aliases": [
+            "르뮤 오 마이 글로우 액티베이터 240ml",
+            "르뮤 오 마이 글로우 액티베이터 480ml"
+          ],
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%98%A4-%EB%A7%88%EC%9D%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%84%B0/246/",
+          "volume": "240ml / 480ml",
+          "sourceProductId": "246",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              2
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              88,
+              1
+            ],
+            [
+              91,
+              1
+            ]
+          ],
+          "volumeOptions": [
+            {
+              "volume": "240ml",
+              "sourceOptionId": "cafe24_purerb_2_246_P00000JM000B",
+              "listingUrl": "https://www.lemieuxskincare.co.kr/product/%EC%98%A4-%EB%A7%88%EC%9D%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%84%B0/246/?item_code=P00000JM000B"
+            },
+            {
+              "volume": "480ml",
+              "sourceOptionId": "cafe24_purerb_2_246_P00000JM000C",
+              "listingUrl": "https://www.lemieuxskincare.co.kr/product/%EC%98%A4-%EB%A7%88%EC%9D%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%84%B0/246/?item_code=P00000JM000C"
+            }
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:3d4790fdd5ed31f4b2e7d972",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 아이소셀 리커버리 솔루션",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%95%84%EC%9D%B4%EC%86%8C%EC%85%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%86%94%EB%A3%A8%EC%85%98-120ml/788/",
+          "sourceProductId": "788",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              1
+            ],
+            [
+              201,
+              1
+            ],
+            [
+              88,
+              1
+            ],
+            [
+              91,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:d2404a5300de01842d9cd898",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 콜라겐 펩타이드 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC/60/",
+          "sourceProductId": "60",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              4
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              92,
+              2
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:31c15387050355ee2479bd0a",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 RX 컴플렉스 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/rx-%EC%BB%B4%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%84%B8%EB%9F%BC/63/",
+          "sourceProductId": "63",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              4
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              92,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:202f912f5e62cb938bf48a6c",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 더마 릴리프 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EB%8D%94%EB%A7%88-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%B8%EB%9F%BC/65/",
+          "sourceProductId": "65",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              3
+            ],
+            [
+              201,
+              4
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              92,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:f6d7b27227b13d60409527da",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 EGF-DNA 세럼",
+          "category": "serum",
+          "aliases": [
+            "르뮤 EGF-DNA 세럼 30ml",
+            "르뮤 EGF-DNA 세럼 60ml"
+          ],
+          "listingUrl": "https://lemieuxskincare.co.kr/product/egf-dna/123/",
+          "volume": "30ml / 60ml",
+          "sourceProductId": "123",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              3
+            ],
+            [
+              201,
+              4
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              92,
+              1
+            ]
+          ],
+          "volumeOptions": [
+            {
+              "volume": "30ml",
+              "sourceOptionId": "cafe24_purerb_2_123_P00000ET000E",
+              "listingUrl": "https://www.lemieuxskincare.co.kr/product/egf-dna/123/?item_code=P00000ET000E"
+            },
+            {
+              "volume": "60ml",
+              "sourceOptionId": "cafe24_purerb_2_123_P00000ET000F",
+              "listingUrl": "https://www.lemieuxskincare.co.kr/product/egf-dna/123/?item_code=P00000ET000F"
+            }
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:dec07517f53ae59221ec5574",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 오 마이 글로우 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%98%A4-%EB%A7%88%EC%9D%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC/247/",
+          "sourceProductId": "247",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              2
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              88,
+              2
+            ],
+            [
+              92,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:db0cc45cc5803719012974eb",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 유스 부스트 TGF-β 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%9C%A0%EC%8A%A4-%EB%B6%80%EC%8A%A4%ED%8A%B8-tgf-%CE%B2-%EC%84%B8%EB%9F%BC/481/",
+          "sourceProductId": "481",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              1
+            ],
+            [
+              201,
+              1
+            ],
+            [
+              88,
+              2
+            ],
+            [
+              92,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:4c192897e13465cecd8d6d1c",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 퓨어 레티놀 펩타이드 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%ED%93%A8%EC%96%B4-%EB%A0%88%ED%8B%B0%EB%86%80-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC/562/",
+          "sourceProductId": "562",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              1
+            ],
+            [
+              201,
+              1
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              92,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:9892e14a5ba58753bbcbd86a",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 바이오셀 레쥬베네이팅 크림",
+          "category": "moisturizer",
+          "volume": "52ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%85%80-%EB%A0%88%EC%A5%AC%EB%B2%A0%EB%84%A4%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/41/",
+          "sourceProductId": "41",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              5
+            ],
+            [
+              88,
+              4
+            ],
+            [
+              95,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:719b82a636ba338efccc6b6a",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 에센스 모이스처라이저",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80/48/",
+          "sourceProductId": "48",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              5
+            ],
+            [
+              88,
+              4
+            ],
+            [
+              95,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:ee7dcea7ccaacfae18d37a63",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 쉬어 하이드레이션",
+          "category": "moisturizer",
+          "volume": "75ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%89%AC%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98/49/",
+          "sourceProductId": "49",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              4
+            ],
+            [
+              201,
+              5
+            ],
+            [
+              88,
+              4
+            ],
+            [
+              95,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:8e9f4978219ce92f1409a8da",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 히아10+ 글로우 크림",
+          "category": "moisturizer",
+          "volume": "52ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%ED%9E%88%EC%95%8410-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%81%AC%EB%A6%BC/218/",
+          "sourceProductId": "218",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              2
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              88,
+              3
+            ],
+            [
+              95,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        },
+        {
+          "id": "listed:a01548d48a568e4ce751f877",
+          "brand": "르뮤",
+          "brandAlias": "Le Mieux",
+          "name": "르뮤 얼티밋 매트릭실 크림",
+          "category": "moisturizer",
+          "volume": "52ml",
+          "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%96%BC%ED%8B%B0%EB%B0%8B-%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8B%A4-%ED%81%AC%EB%A6%BC/563/",
+          "sourceProductId": "563",
+          "checkedAt": "2026-12-04",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "in_stock",
+          "registration": "pr_open",
+          "sourcePages": [
+            [
+              107,
+              1
+            ],
+            [
+              201,
+              1
+            ],
+            [
+              88,
+              4
+            ],
+            [
+              95,
+              1
+            ]
+          ],
+          "pr": 492,
+          "prHead": "ad0af4e90744d4531c0c4eef816050aade400e73"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T06:58:25.520Z",
+    "checkedAt": "2026-12-04T07:44:11.212Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "4e14fc88fe37a578914bac1b682b30ef6d2bec7f",
-    "newlyMerged": 12,
+    "mainCommit": "0f4bbfc706d8863f3d4b65856c101dd9104fe4a7",
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "skipped_existing_slot_request_and_6h_cooldown",
-    "newPr": 491,
-    "newPrHead": "40203c57d3008d32a6c476e0144a321330f2f7d1",
-    "newPrStatus": "merged",
-    "newlySubmitted": 12,
+    "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
+    "newPr": 492,
+    "newPrHead": "ad0af4e90744d4531c0c4eef816050aade400e73",
+    "newPrStatus": "open",
+    "newlySubmitted": 20,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:21.167Z",
     "mergeCommit": "4e14fc88fe37a578914bac1b682b30ef6d2bec7f",
@@ -22896,16 +23729,14 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "루트리"
+      "르뮤"
     ],
-    "newCandidates": 14,
-    "eligibleCandidates": 12,
+    "newCandidates": 22,
+    "eligibleCandidates": 20,
     "identityPending": 2,
-    "existingIdentityCheck": 1,
-    "pr": 491,
-    "nextBrandKey": "르뮤",
-    "merged": 12,
-    "production": 0,
-    "workflowRunId": 47284765388
+    "pr": 492,
+    "nextBrandKey": "리더스코스메틱",
+    "merged": 0,
+    "production": 0
   }
 }
