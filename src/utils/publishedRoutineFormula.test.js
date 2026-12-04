@@ -352,6 +352,8 @@ test.each([
   ["lookup:anua:123","toner","250ml",25,"글루코노락톤",true],
   ["lookup:aestura:1152","cleanser","150ml",15,"병풀꽃/잎/줄기추출물",false],
   ["lookup:aestura:1153","cleanser","400ml",15,"병풀꽃/잎/줄기추출물",false],
+  ["lookup:anua:231","sunscreen","50ml",41,"에틸헥실글리세린",false],
+  ["lookup:anua:294","moisturizer","50ml",39,"향료",true],
 ])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
