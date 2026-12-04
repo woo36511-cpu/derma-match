@@ -11,6 +11,7 @@ on:
       - 'src/data/routineLookupProducts.json'
       - 'src/data/catalogRecommendationApprovals.json'
       - 'src/utils/getAdultFacialScopeIssue.js'
+      - 'src/utils/qualificationListings.js'
   workflow_dispatch:
   schedule:
     - cron: '47 * * * *'

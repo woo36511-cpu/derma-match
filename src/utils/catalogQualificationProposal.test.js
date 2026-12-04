@@ -3,7 +3,9 @@ import path from "path";
 import { proposeApprovals } from "../../scripts/qualification/proposeApprovals.mjs";
 import { fingerprint } from "../../scripts/qualification/evaluate.mjs";
 import approvals from "../data/catalogRecommendationApprovals.json";
-import listings from "../data/routineLookupExpansion.json";
+import expansion from "../data/routineLookupExpansion.json";
+import baseListings from "../data/routineLookupProducts.json";
+import qualificationListings from "./qualificationListings";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import { products } from "../data/products";
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
@@ -11,6 +13,7 @@ import { qualifyCatalogProducts } from "./catalogQualification";
 import { getProductEvidenceStatus } from "./productEvidence";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 
+const listings = qualificationListings(baseListings, expansion);
 const occupiedProducts = [...products, reviewedSunscreen];
 const eligible = (p, l, f) => {
   const [runtime] = qualifyCatalogProducts([p], l, f);
