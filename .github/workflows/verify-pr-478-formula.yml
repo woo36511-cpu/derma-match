@@ -13,6 +13,7 @@ jobs:
         with:
           ref: 67a1ba8c1bd2a89254441215a8c9f5c16712aee6
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -26,6 +27,7 @@ jobs:
         run: |
           git fetch --no-tags origin main
           echo "Tested main: $(git rev-parse FETCH_HEAD)"
+          git merge-base HEAD FETCH_HEAD
           git -c user.name=verification -c user.email=verification@example.invalid merge --no-commit --no-ff FETCH_HEAD
           npm ci --ignore-scripts
           node --test scripts/review-official-catalog-formulas.test.mjs
