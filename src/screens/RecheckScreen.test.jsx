@@ -38,7 +38,7 @@ function selectProduct(product) {
 }
 
 function consent() {
-  fireEvent.click(screen.getByRole("checkbox", { name: /제품 검수용 통계에 사용하는 데 동의/ }));
+  fireEvent.click(screen.getByRole("checkbox", { name: /다른 사용자에게 제공하는 피부 상태별 비교 추천 통계에 사용하는 데 동의/ }));
 }
 
 beforeEach(() => {
@@ -93,7 +93,7 @@ test("newly selected products require renewed batch consent", async () => {
   fireEvent.change(group.getByLabelText(/가볍게 느껴졌나요/), { target: { value: "1" } });
   consent();
   selectProduct(cream);
-  expect(screen.getByRole("checkbox", { name: /제품 검수용 통계에 사용하는 데 동의/ })).not.toBeChecked();
+  expect(screen.getByRole("checkbox", { name: /다른 사용자에게 제공하는 피부 상태별 비교 추천 통계에 사용하는 데 동의/ })).not.toBeChecked();
   fireEvent.click(screen.getByRole("button", { name: nextLabel }));
   expect(save).toHaveBeenCalledTimes(1);
   expect(saveProductExperiences).not.toHaveBeenCalled();

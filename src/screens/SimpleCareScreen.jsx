@@ -1,3 +1,4 @@
+import { useApprovedExperienceFit } from "../hooks/useApprovedExperienceFit";
 import { ProvisionalCareCandidates } from "../components/ProvisionalCareCandidates";
 import { getRecordedRoutineCards, getRoutineSlot, getRoutineSlotReviews, RoutinePlan } from "../components/RoutinePlan";
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
@@ -395,6 +396,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const [index, setIndex] = useState(0);
   const [record, setRecord] = useState(initialRecord ?? null);
   const [showResult, setShowResult] = useState(() => Boolean(initialRecord));
+  const approvedExperience=useApprovedExperienceFit(showResult);
   const [saveError, setSaveError] = useState(false);
   const [reactionStatuses, setReactionStatuses] = useState({});
   const intake = readRoutineSurveyContext(surveyAnswers?.routineIntake);
@@ -451,6 +453,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const supportTonerForSerum = allowNewBasics && observedSkin?.drynessTiming !== "persistent" &&
     (observedSkin?.washResponse === "tight" || observedSkin?.drynessTiming === "wash") ? serumToKeep?.name : undefined;
   const recommendationContext = { ...currentRoutine, ...reactionContext, requestedSlots,
+    approvedExperience, experienceSkinProfile:profile,
     declaredSunscreen: ["with_sunscreen", "sunscreen_only"].includes(routineScope), suppressedSlots: preferences.suppressedSlots, mainConcern: "none",
     supportTonerForSerum,
     pricePreference: readPricePreference(surveyAnswers),

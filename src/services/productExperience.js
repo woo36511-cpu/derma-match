@@ -17,7 +17,7 @@ export async function saveProductExperiences(userId, responses, skinProfile) {
   if (!client) return false;
   const { dryness, oiliness } = normalizeSkinState(skinProfile?.skinState);
   const payload=await Promise.all(responses.map(async ({product,answer})=>({
-    product_id:product.id, category:product.category, volume:product.volume,
+    product_id:product.experienceLookupId ?? product.id, category:product.category, volume:product.volume,
     catalog_formula_checked_at:product.catalogFormulaCheckedAt,
     catalog_formula_hash:product.catalogFormula ? await browserFingerprint(product.catalogFormula).catch(()=>null) : null,
     purchase_source:answer.purchaseSource, lightweight:rating(answer.lightweight), moisturizing_feel:rating(answer.moisturizingFeel),
