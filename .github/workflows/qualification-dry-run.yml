@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/qualification/**'
       - '.github/workflows/qualification-dry-run.yml'
+      - 'src/data/catalogQualificationEvidence.json'
       - 'src/data/verifiedRoutineFormulas.json'
       - 'src/data/routineLookupExpansion.json'
       - 'src/data/catalogRecommendationApprovals.json'
@@ -32,7 +33,7 @@ jobs:
         with:
           node-version: '22'
       - name: Unit tests
-        run: node --test scripts/qualification/evaluate.test.mjs
+        run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/reconcileBatches.test.mjs
       - name: Evaluate verified formulas without writing catalog
         shell: bash
         run: |
