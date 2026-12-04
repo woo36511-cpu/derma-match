@@ -95,3 +95,43 @@ test('real current catalog: preserve strict status and gaps, no writes or publis
   verifiedReviewSources:report.verifiedReviewSources,blockedGaps:report.blockedGaps,
   B:report.rows.filter(r=>r.grade==='B').map(r=>({id:r.lookupId,name:r.name,range:r.texture.range,gaps:r.strictGaps}))}));
 });
+
+
+test('new verified basic-role observations: read-only overlay on existing rows, no approval or unrelated changes',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const delta=JSON.parse(await readFile(new URL('./supplemental-observations/20261205-0435-basic-role-pilot.json',import.meta.url),'utf8'));
+ const args=await loadPilotInputs();
+ const before=buildShadowReport({...args,context:hypotheticalGeneralAdult});
+ const snapshot=JSON.stringify(args.evidenceById);
+ const evidenceById=structuredClone(args.evidenceById);
+ const ids=Object.keys(delta.records).sort();
+ assert.deepEqual(ids,['lookup:bioderma:1204','lookup:bioderma:1262','lookup:bioderma:1271']);
+ for(const id of ids){
+  const d=delta.records[id],f=args.formulas[id],old=evidenceById[id];
+  assert.equal(d.lookupId,id);assert.equal(d.formulaHash,fingerprint(f));assert.equal(d.formulaHash,old.formulaHash);
+  assert.equal(d.volume,f.volume);assert.equal(d.approvalEffect,'none');
+  assert.deepEqual(Object.keys(d.newFacts),['role']);
+  assert.equal(d.newFacts.role.value,'hydration');assert.equal(d.newFacts.role.sourceUrl,f.sourceUrl);
+  assert.equal(d.newFacts.role.sourceType,'official_domestic_product_page');assert.equal(d.newFacts.role.verification,'reviewed');
+  assert.ok(d.newFacts.role.quote.trim());assert.ok(Number.isFinite(Date.parse(d.newFacts.role.checkedAt)));
+  assert.equal(Object.hasOwn(old.facts,'role'),false);
+  old.facts={...old.facts,...d.newFacts};
+ }
+ const after=buildShadowReport({...args,evidenceById,context:hypotheticalGeneralAdult});
+ const prior=new Map(before.rows.map(r=>[r.lookupId,r]));
+ for(const x of after.rows){
+  const p=prior.get(x.lookupId);
+  if(!ids.includes(x.lookupId)){assert.deepEqual(x,p);continue;}
+  assert.equal(p.grade,'C');assert.equal(p.strictStatus,'hold');
+  assert.ok(p.strictGaps.includes('official_basic_role_unconfirmed'));
+  assert.ok(!x.strictGaps.includes('official_basic_role_unconfirmed'));
+  assert.equal(x.grade,'B');assert.equal(x.strictStatus,'hold');assertNoPublish(x);
+  assert.equal(x.tolerability.individualRisk,'unknown');
+ }
+ assert.equal(after.counts.B,before.counts.B+ids.length);
+ assert.equal(after.counts.A,before.counts.A);
+ assert.equal(buildShadowReport({...args,evidenceById,context:{...hypotheticalGeneralAdult,sensitive:true}}).eligibleInternalComparisons,0);
+ assert.equal(buildShadowReport({...args,evidenceById}).eligibleInternalComparisons,0);
+ assert.equal(JSON.stringify(args.evidenceById),snapshot);
+ console.log('BASIC_ROLE_PILOT '+JSON.stringify({total:after.total,before:before.counts,after:after.counts,unchanged:after.total-ids.length,ids,approvalEffect:after.approvalEffect}));
+});
