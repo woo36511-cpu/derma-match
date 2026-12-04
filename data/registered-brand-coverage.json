@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:02:34.000Z",
-  "baseCommit": "585947705724e19c8cbdd3ccba6e1b7b5c126973",
+  "updatedAt": "2026-12-04T20:53:59.000Z",
+  "baseCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "메노킨",
+  "nextBrandKey": "메디큐브",
   "counts": {
     "queue": 475,
-    "brandsChecked": 132,
+    "brandsChecked": 134,
     "brandsFullyCovered": 0,
-    "newCandidates": 44,
-    "pendingPublication": 0
+    "newCandidates": 1,
+    "pendingPublication": 1
   },
   "brands": {
     "비오투름": {
@@ -34031,20 +34031,288 @@
         "localRecommendationExclusionTestCount": 44,
         "productionStatus": "pending_vercel_daily_quota"
       }
+    },
+    "메노킨": {
+      "brand": "메노킨",
+      "aliases": [
+        "MENOKIN",
+        "Menokin"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 버블클렌저 1쪽의 단품 다섯 SKU가 이미 등록. 4종 택1의 기획성 판매처 ID도 유지.",
+        "toner": "공식 전체상품과 사이트맵에서 대상 단품 미발견.",
+        "serum": "공식 전체와 버블팩 카테고리 대조. 상품 유형이 마스크인 버블팩은 집계에서 제외.",
+        "moisturizer": "공식 전체상품·사이트맵에서 얼굴 보습제 단품 미발견."
+      },
+      "sources": [
+        {
+          "url": "https://menokin.co.kr/product/list.html?cate_no=29",
+          "scope": "SHOP ALL",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "listed": 27
+        },
+        {
+          "url": "https://menokin.co.kr/product/list.html?cate_no=24",
+          "scope": "전제품",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "listed": 27
+        },
+        {
+          "url": "https://menokin.co.kr/product/list.html?cate_no=64",
+          "scope": "버블클렌저",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 6
+        },
+        {
+          "url": "https://menokin.co.kr/product/list.html?cate_no=68",
+          "scope": "버블팩",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 11
+        },
+        {
+          "url": "https://menokin.co.kr/product/list.html?cate_no=66",
+          "scope": "신제품",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 9
+        },
+        {
+          "url": "https://menokin.co.kr/product/list.html?cate_no=63",
+          "scope": "베스트",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 14
+        },
+        {
+          "url": "https://menokin.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "listed": 59
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231470",
+          "scope": "올리브영 기존 클렌저 상품 목록 교차 확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:menokin:22",
+        "lookup:menokin:155",
+        "lookup:menokin:158",
+        "lookup:menokin:159",
+        "lookup:menokin:160",
+        "listed:3618f2cd769e6206785b0bf6"
+      ],
+      "candidates": [],
+      "comparisonPending": [],
+      "excluded": [
+        {
+          "sourceProductId": "296",
+          "sourceUrl": "https://menokin.co.kr/product/detail.html?product_no=296",
+          "reason": "사이트맵 비밀 링크. 독립 본품으로 집계하지 않음."
+        },
+        {
+          "sourceProductId": "297",
+          "sourceUrl": "https://menokin.co.kr/product/detail.html?product_no=297",
+          "reason": "사이트맵 비밀 링크. 독립 본품으로 집계하지 않음."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 전용 브랜드관 전체 범위 미확인"
+      ]
+    },
+    "메디앤서": {
+      "brand": "메디앤서",
+      "aliases": [
+        "MEDIANSWER",
+        "MediAnswer"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식몰의 메디앤서 유형 메뉴와 국내 판매처 공개 목록에서 확인 가능한 세안제 미발견. 어바웃미 세안제는 타 브랜드.",
+        "toner": "크리스탈 유스 에센셜 워터 120ml 공식 직접 페이지 구매 불가. 포어 패드는 용도와 본품 SKU 대기.",
+        "serum": "공식 유형별 가격과 국내 판매처를 엮어 PDRN 브라이트닝 세럼 30ml 1건을 신규 확인. 레티노이드 리프트실 세럼, 비타 콜라겐 로직 앰플 기존 ID 유지.",
+        "moisturizer": "공개 공식 로션·크림 목록에 인리치드 크림·크리스탈 유스 크림 확인. 현재 판매 근거 또는 단품 SKU를 확정하지 못한 품목은 대기."
+      },
+      "sources": [
+        {
+          "url": "https://aboutmeshop.com/medianswer/index.php",
+          "scope": "국내 공식몰 메디앤서",
+          "status": "access_blocked",
+          "lastPage": null,
+          "httpStatus": 503
+        },
+        {
+          "url": "https://aboutmeshop.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "access_blocked",
+          "lastPage": null,
+          "httpStatus": 503
+        },
+        {
+          "url": "https://m.aboutmeshop.com/goods/goods_list.php?cateCd=016001",
+          "scope": "전체 유형",
+          "status": "indexed_partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.aboutmeshop.com/goods/goods_list.php?cateCd=016001002",
+          "scope": "마스크·패드",
+          "status": "indexed_partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.aboutmeshop.com/goods/goods_list.php?cateCd=016001004",
+          "scope": "스킨·미스트",
+          "status": "index_unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.aboutmeshop.com/goods/goods_list.php?cateCd=016001001",
+          "scope": "세럼·에센스",
+          "status": "index_unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://m.aboutmeshop.com/goods/goods_list.php?cateCd=016001003",
+          "scope": "로션·크림",
+          "status": "indexed_partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/brand/medianswer",
+          "scope": "무신사 브랜드 스토어",
+          "status": "partial",
+          "lastPage": null,
+          "reason": "브랜드 페이지 본문에 전체상품 행이 표시되지 않음. 개별 세럼 URL 직접 요청 403, 공개 제품·후기 인덱스에서 동일명·용량 확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003727",
+          "scope": "올리브영 브랜드관",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://minishop.gmarket.co.kr/medianswer/List?DisplayType=None&SortType=None",
+          "scope": "삼양사 공식 G마켓 미니샵",
+          "status": "partial",
+          "lastPage": null,
+          "reason": "요청 시간 초과. 공개 브랜드관에 업체는 표시되나 상품 행·페이지 끝 미노출."
+        }
+      ],
+      "existingLookupIds": [
+        "listed:df5eb1a46636cf4fcb9c4b4d",
+        "listed:67adbe5743e770428b1ec899"
+      ],
+      "candidates": [
+        {
+          "id": "listed:bad38a5ea5b72a5d6f3b130e",
+          "brand": "메디앤서",
+          "brandAlias": "MEDIANSWER",
+          "name": "메디앤서 PDRN 브라이트닝 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://m.aboutmeshop.com/goods/goods_view.php?goodsNo=1000000427",
+          "sourceProductId": "1000000427",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "retailerCrossCheck": "https://www.musinsa.com/products/6009813",
+          "registration": "pr_open",
+          "pr": 543,
+          "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "메디앤서",
+          "sourceProductId": "1000000147",
+          "name": "크리스탈 유스 에센셜 워터 120ml",
+          "category": "toner",
+          "sourceUrl": "https://m.aboutmeshop.com/goods/goods_view.php?goodsNo=1000000147",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 단품 페이지에 구매 불가가 표시되나 일시 품절 또는 단종 여부 미확인."
+        },
+        {
+          "brand": "메디앤서",
+          "sourceProductId": "1000000149",
+          "name": "크리스탈 유스 크림 50ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://m.aboutmeshop.com/goods/goods_view.php?goodsNo=1000000149",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 상세 인덱스와 이전 판매가 확인. 최신 공식 단품 판매 상태 추가 확인."
+        },
+        {
+          "brand": "메디앤서",
+          "sourceProductId": "1000000238",
+          "name": "비타 콜라겐 인리치드 크림 50ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://m.aboutmeshop.com/goods/goods_view.php?goodsNo=1000000238",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 단품 상세 공개 인덱스 접근 불안정, 과거 쿠팡 일시품절과 동일명 첫만남 전용 1000000377 사이 본품 대조 필요."
+        },
+        {
+          "brand": "메디앤서",
+          "sourceProductId": "1000000199",
+          "name": "크리스탈 유스 에멀전 120ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://m.aboutmeshop.com/goods/goods_view.php?goodsNo=1000000199",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 세트에서 구성 확인. 독립 단품 SKU 미확인."
+        },
+        {
+          "brand": "메디앤서",
+          "sourceProductId": "5300626",
+          "name": "포어 콜라겐 클리어 패드",
+          "category": "toner",
+          "sourceUrl": "https://www.shilladfs.com/estore/kr/ko/p/5300626",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "면세점 상품 단독으로 국내 일반 채널 판매·토너 패드 용도·용량을 확정하지 않음. 올리브영/공식몰 본품 상품 ID 확인 필요."
+        }
+      ],
+      "unconfirmed": [
+        "공식몰·사이트맵 503",
+        "공식 스킨/세럼 상세 및 판매처 전체상품 마지막 페이지 미확인"
+      ],
+      "publication": {
+        "pr": 543,
+        "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
+        "status": "pr_open",
+        "localTestCount": 27,
+        "localBuild": "success"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T19:50:50.000Z",
+    "checkedAt": "2026-12-04T20:53:59.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "585947705724e19c8cbdd3ccba6e1b7b5c126973",
-    "newlyMerged": 44,
+    "mainCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_vercel_retry_after",
-    "newPr": 539,
-    "newPrHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8",
-    "newPrStatus": "merged",
-    "newlySubmitted": 44,
+    "newPr": 543,
+    "newPrHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
+    "newPrStatus": "open",
+    "newlySubmitted": 1,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -34089,7 +34357,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T20:02:34.000Z",
+    "aliasCheckedAt": "2026-12-04T20:53:59.000Z",
     "workflowRunId": 47413498295,
     "mergeCommit": "585947705724e19c8cbdd3ccba6e1b7b5c126973",
     "productionFormulaBatchVerified": 26,
@@ -34143,17 +34411,16 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "맥",
-      "맥스클리닉"
+      "메노킨",
+      "메디앤서"
     ],
-    "newCandidates": 44,
-    "identityPending": 8,
-    "eligibleCandidates": 44,
-    "pr": 539,
-    "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8",
-    "nextBrandKey": "메노킨",
-    "merged": 44,
-    "production": 0,
-    "workflowRunId": 47413498295
+    "newCandidates": 1,
+    "eligibleCandidates": 1,
+    "identityPending": 5,
+    "pr": 543,
+    "prHead": "1d6be5b0034441ba9a753d2aeba29100d069d0c8",
+    "nextBrandKey": "메디큐브",
+    "merged": 0,
+    "production": 0
   }
 }
