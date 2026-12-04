@@ -359,6 +359,10 @@ test.each([
   ["lookup:aperire:12","toner","150ml",27,"향료",true],
   ["lookup:aperire:13","moisturizer","45ml",39,"향료",true],
   ["lookup:aperire:130","serum","30ml",37,"소듐포스페이트",true],
+  ["lookup:aperire:131","moisturizer","45ml",45,"폴리아크릴레이트크로스폴리머-6",true],
+  ["lookup:aperire:159","cleanser","120g",46,"달맞이꽃꽃추출물",false],
+  ["lookup:aperire:166","sunscreen","50ml",64,"시트릭애씨드",true],
+  ["lookup:aperire:176","serum","30ml",68,"리모넨",true],
 ])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
