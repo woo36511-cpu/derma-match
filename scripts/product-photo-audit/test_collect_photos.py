@@ -48,4 +48,14 @@ class Tests(unittest.TestCase):
             def get(self,url,hosts,limit): return (html().encode(),'text/html',url) if url==U else (b.getvalue(),'image/png',url)
         p={**P,'listingUrl':U}; policy={'라타플랑':{'page_hosts':['rataplan.co.kr']}}
         v=collect(p,policy,Mock(),set(),set()); self.assertEqual(v['status'],'review_required'); self.assertFalse(v['rightsConfirmed'])
+    def test_retry_after_seconds(self):
+        self.assertEqual(retry_delay('3600',100),3600)
+        self.assertEqual(failure(1,Retry('http_429',3600),100)['nextRetry'],3700)
+    def test_retry_after_date(self):
+        self.assertEqual(retry_delay('Thu, 01 Jan 1970 01:00:00 GMT',100),3500)
+    def test_redirect_stops_even_for_approved_host(self):
+        from urllib.request import Request
+        with self.assertRaisesRegex(Hold,'redirect_requires_explicit_review'):
+            Redirect({'rataplan.co.kr'}).redirect_request(Request(U),None,302,'',{},U+'#new')
 if __name__=='__main__': unittest.main()
+
