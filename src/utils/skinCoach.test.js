@@ -404,8 +404,9 @@ test("catalog audit preserves product identity corrections without borrowing for
   const anua = getProductById(9);
   expect(isProductAvailable(anua)).toBe(true);
   expect(anua.name).toContain("히알루론산");
-  expect(anua.fullIngredients).toContain("1,2-산다이올");
-  expect(anua.evidence.note).toContain("원문 그대로 보존");
+  expect(anua.fullIngredients).toContain("1,2-헥산다이올");
+  expect(anua.fullIngredients).toHaveLength(30);
+  expect(anua.evidence.note).toContain("동일 리뉴얼 250ml 고시");
 
   const b5Plus = getProductById(24);
   expect(isProductAvailable(b5Plus)).toBe(true);
