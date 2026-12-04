@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:50:40.501Z",
-  "baseCommit": "c85b2c427fd2148e03ab95fbdf1d40cc4a28503a",
+  "updatedAt": "2026-12-04T16:47:49.765Z",
+  "baseCommit": "c97da5c59516555a500a216b396b586a6ed971ee",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "린제이",
+  "nextBrandKey": "마몽드",
   "counts": {
     "queue": 475,
-    "brandsChecked": 124,
+    "brandsChecked": 126,
     "brandsFullyCovered": 0,
-    "newCandidates": 9,
-    "pendingPublication": 0
+    "newCandidates": 21,
+    "pendingPublication": 20
   },
   "brands": {
     "비오투름": {
@@ -30564,20 +30564,658 @@
         "localTestCount": 191,
         "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4"
       }
+    },
+    "린제이": {
+      "brand": "린제이",
+      "aliases": [
+        "LINDSAY",
+        "린제이샵",
+        "린제이앤코스",
+        "유:린제이"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 스킨케어 2페이지 및 카밍 아줄렌·퍼펙트·비타민에서 단품 6개 확인.",
+        "toner": "공식 스킨케어·카밍 아줄렌·비타민에서 토너 2개 및 토너 패드 1개 확인.",
+        "serum": "공식 고농축 세럼/오일 및 스킨케어에서 단품 5개 확인. 엄청 큰 멀티 앰플 3종 기존 올리브영 IDs 유지.",
+        "moisturizer": "공식 퍼펙트·카밍 아줄렌·비타민에서 크림·로션 4개 확인. 100g 소비자몰과 80g 에스테틱판은 별도 대조."
+      },
+      "sources": [
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=286",
+          "scope": "공식 소비자몰 스킨케어 전체 23개, 실제 1–2페이지",
+          "status": "checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=117",
+          "scope": "고농축 세럼/오일",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=331",
+          "scope": "카밍 아줄렌 스킨케어",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=328",
+          "scope": "퍼펙트 스킨케어",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=188",
+          "scope": "비타민 스킨케어",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=122",
+          "scope": "선제품·메이크업 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=183",
+          "scope": "바디 분류 제외 대조",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://lindsayshop.com/product/list.html?cate_no=172",
+          "scope": "마스크·팩 목록 58개, 실제 1–3페이지. 교차 등록 토너 패드 2350 확인",
+          "status": "checked",
+          "lastPage": 3
+        },
+        {
+          "url": "https://m.lindsaymall.com/product/list.html?cate_no=38",
+          "scope": "에스테틱 몰 스킨케어",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://m.lindsaymall.com/product/list.html?cate_no=41",
+          "scope": "에스테틱 몰 스킨케어 하위",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://m.lindsaymall.com/product/list.html?cate_no=72",
+          "scope": "에스테틱 몰 세럼/앰플",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://minishop.gmarket.co.kr/lindsay/List?DisplayType=None&SortType=None",
+          "scope": "제조사 판매 미니샵, 2페이지까지 확인",
+          "status": "checked",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001098",
+          "scope": "동적 전체 상품 페이지 끝 미확인",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://lindsayshop.com/sitemap.xml",
+          "scope": "공개 사이트맵 HTTP 404",
+          "status": "unavailable",
+          "lastPage": null
+        },
+        {
+          "url": "https://lindsaymall.com/sitemap.xml",
+          "scope": "공개 사이트맵 HTTP 404",
+          "status": "unavailable",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:bceab2ce22b30b5f633492b8",
+        "listed:e7537802136f7a32e4165c7a",
+        "listed:58147d0a5ecd03e58d5652fb"
+      ],
+      "candidates": [
+        {
+          "id": "listed:55db7b505942e67a0e181619",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 피에이치 솔루션 카밍 아줄렌 오일 투 폼 딥클렌저",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2364",
+          "sourceProductId": "2364",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=331"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:6de9d211cde8e882194d15b1",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 피에이치 솔루션 카밍 아줄렌 클렌징 워터",
+          "category": "cleanser",
+          "volume": "300ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2337",
+          "sourceProductId": "2337",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=331"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:39f767ea9d3882fe7ada7dd3",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 퍼펙트솔루션 클렌징폼",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2116",
+          "sourceProductId": "2116",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=328"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:423624f5fbf549f215df282f",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 퍼펙트솔루션 클렌징워터",
+          "category": "cleanser",
+          "volume": "300ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2177",
+          "sourceProductId": "2177",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=328"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:f4b6104073701d96edc013a4",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 비타민 모이스처 클렌징오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2002",
+          "sourceProductId": "2002",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=188"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:df942469c2bf862c6e7565fe",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 비타민 모이스처 폼클렌저",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=1364",
+          "sourceProductId": "1364",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=188"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:ea439f9b056b362d16787c02",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 피에이치 솔루션 카밍 아줄렌 토너 패드",
+          "category": "toner",
+          "volume": "220ml / 60매",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2350",
+          "sourceProductId": "2350",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=331",
+            "https://lindsayshop.com/product/list.html?cate_no=172"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:2f044f267a93888f5735c056",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 피에이치 솔루션 카밍 아줄렌 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2334",
+          "sourceProductId": "2334",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=331"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:6d305ce230b2fd6cd788568f",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 비타민 모이스처 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=1345",
+          "sourceProductId": "1345",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=188"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:c5402588c18c9a3dda4e8b3e",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 화이트닝 비타 오일 미스트 세럼",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2348",
+          "sourceProductId": "2348",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=117",
+            "https://lindsayshop.com/product/list.html?cate_no=188"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:c1cf2e64d08d5cdfdfe53aa2",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 글루타치온 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2303",
+          "sourceProductId": "2303",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=117"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:98040eb4b6b00841ce217c25",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 진주 단백질 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2302",
+          "sourceProductId": "2302",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=117"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:4d979d7a682ef3b1050cbac0",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 콜라겐 홀릭 85 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=589",
+          "sourceProductId": "589",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=117"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:329917e98add289067e883d4",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 비타민 홀릭 20 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=436",
+          "sourceProductId": "436",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=2",
+            "https://lindsayshop.com/product/list.html?cate_no=117"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:c2d1f76bf710479616dd3b3a",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 피에이치 솔루션 카밍 아줄렌 크림",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2332",
+          "sourceProductId": "2332",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=331"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:0581cf7acf153ecdae041deb",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 페이셜 트리트먼트 모이스처 랩 크림",
+          "category": "moisturizer",
+          "volume": "80g",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=2196",
+          "sourceProductId": "2196",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=328"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:19ece3efa920824002dfe848",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 비타민 모이스처 로션",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=1450",
+          "sourceProductId": "1450",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=188"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:bab8ccaf013bd60b5812557e",
+          "brand": "린제이",
+          "brandAlias": "LINDSAY",
+          "name": "린제이 비타민 수분크림",
+          "category": "moisturizer",
+          "volume": "100g",
+          "listingUrl": "https://lindsayshop.com/product/detail.html?product_no=1382",
+          "sourceProductId": "1382",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://lindsayshop.com/product/list.html?cate_no=286&page=1",
+            "https://lindsayshop.com/product/list.html?cate_no=188"
+          ],
+          "stockStatus": "official_sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "린제이",
+          "name": "린제이 비타민 수분크림 80g",
+          "category": "moisturizer",
+          "volume": "80g",
+          "listingUrl": "https://lindsaymall.com/product/detail.html?product_no=22",
+          "sourceProductId": "22",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_pending",
+          "reason": "에스테틱 전용 몰 80g, 소비자 공식몰 단품 1382는 100g. 별개 처방 및 현재 국내 일반 판매 여부 확인 필요."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 전체 마지막 페이지 미확인. 소비자몰·에스테틱 몰 공개 사이트맵 HTTP 404."
+      ],
+      "publication": {
+        "pr": 527,
+        "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1",
+        "ciStatus": "in_progress",
+        "localBuild": "awaiting_exact_pr_ci",
+        "workflowRunId": 47379758780,
+        "localTestCount": 213
+      }
+    },
+    "마녀공장": {
+      "brand": "마녀공장",
+      "aliases": [
+        "ma:nyo",
+        "MANYO",
+        "MANYO FACTORY"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징 1페이지 및 전체 4페이지 대조. 아줄렌 클렌저 2개와 퓨어 소이빈 기존 등록 유지. 갈락토미 리뉴얼 표기가 같은 공식 상품 ID인 기존 439와 연결됨.",
+        "toner": "공식 토너/패드/미스트 1페이지와 전체·올리브영 큐레이션 대조. 확정 누락 없음.",
+        "serum": "공식 앰플/세럼/에센스 1페이지와 전체·올리브영 큐레이션 대조. 확정 누락 없음.",
+        "moisturizer": "공식 로션/크림, 전체 및 아줄렌 라인에서 아줄렌 수딩 듀얼 크림과 남성 얼굴 보습 얼티밋 올인원 밀크 각 1개 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002001",
+          "scope": "공개 인덱스의 국내 공식몰 ALL 1–4페이지. 표시 합계 62·68 시점 차이",
+          "status": "partial",
+          "lastPage": 4
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002002",
+          "scope": "공개 인덱스 클렌징 10개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002003",
+          "scope": "공개 인덱스 토너·패드·미스트 7개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002004",
+          "scope": "공개 인덱스 앰플·세럼·에센스 7개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002005",
+          "scope": "공개 인덱스 로션·크림 15개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=003006",
+          "scope": "공개 인덱스 신규 아줄렌 라인 3개",
+          "status": "checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.manyo.co.kr/goods/goods_list.php?cateCd=006",
+          "scope": "직접 조회에서 Web Firewall 응답, 인덱스 판매 목록만 이용",
+          "status": "blocked",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001924",
+          "scope": "공개 브랜드 큐레이션·기획 구성, 동적 전체 목록 끝 미확인",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:manyo:1867",
+        "lookup:manyo:439",
+        "lookup:manyo:1906",
+        "listed:7d7c6485a957e1e9f8cbbc1a",
+        "listed:9be8c5040840f6a9ecbed6d6",
+        "listed:137095fc5e33f0d8419abbad"
+      ],
+      "candidates": [
+        {
+          "id": "listed:d39bc85638a4a96cf548a1f8",
+          "brand": "마녀공장",
+          "brandAlias": "ma:nyo",
+          "name": "마녀공장 아줄렌 히알루로닉 2X 수딩 듀얼 크림",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://www.manyo.co.kr/goods/goods_view.php?goodsNo=1000000518",
+          "sourceProductId": "1000000518",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002001",
+            "https://www.manyo.co.kr/goods/goods_list.php?cateCd=003006"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        },
+        {
+          "id": "listed:a4942f42e0dbb143882078e7",
+          "brand": "마녀공장",
+          "brandAlias": "ma:nyo",
+          "name": "마녀공장 얼티밋 올인원 밀크",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.manyo.co.kr/goods/goods_view.php?goodsNo=1000000031",
+          "sourceProductId": "1000000031",
+          "checkedAt": "2026-12-05",
+          "sourcePages": [
+            "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002001",
+            "https://www.manyo.co.kr/goods/goods_list.php?cateCd=002005"
+          ],
+          "stockStatus": "domestic_order_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 527,
+          "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1"
+        }
+      ],
+      "comparisonPending": [],
+      "excluded": [
+        {
+          "sourceProductId": "235",
+          "name": "리얼 후레쉬 알로에 수딩 젤",
+          "reason": "얼굴·몸 겸용 전신 젤, 지정 얼굴 보습 제품과 별도"
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 직접 접근 방화벽. 수집기 지정 검색 경로와 사이트맵의 최신 공개 범위 미확인. 올리브영 전체 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 527,
+        "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1",
+        "ciStatus": "in_progress",
+        "localBuild": "awaiting_exact_pr_ci",
+        "workflowRunId": 47379758780,
+        "localTestCount": 213
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T15:47:44.279Z",
+    "checkedAt": "2026-12-04T16:47:49.765Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
-    "newlyMerged": 6,
+    "mainCommit": "c97da5c59516555a500a216b396b586a6ed971ee",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
-    "newPr": 524,
-    "newPrHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
-    "newPrStatus": "merged",
-    "newlySubmitted": 6,
+    "newPr": 527,
+    "newPrHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1",
+    "newPrStatus": "open",
+    "newlySubmitted": 20,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -30622,9 +31260,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T15:47:44.279Z",
-    "workflowRunId": 47368476219,
-    "mergeCommit": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
+    "aliasCheckedAt": "2026-12-04T16:47:49.765Z",
+    "workflowRunId": 47379758780,
+    "mergeCommit": null,
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -30645,11 +31283,11 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "3df40a55171dca5051cc1eb77b74254d5ec570e4",
-      "workflowRunId": 47369199423,
+      "sha": "c97da5c59516555a500a216b396b586a6ed971ee",
+      "workflowRunId": 47379618903,
       "ciStatus": "in_progress",
       "searchCount": 41,
-      "formulaCount": 16
+      "formulaCount": 20
     }
   },
   "queueExclusions": {
@@ -30658,17 +31296,17 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "리쥬베닐",
-      "리터니티"
+      "린제이",
+      "마녀공장"
     ],
-    "newCandidates": 9,
-    "eligibleCandidates": 6,
-    "identityPending": 3,
-    "pr": 524,
-    "prHead": "e5e4bd0fd88932c135b1697ed340307b790498f6",
-    "nextBrandKey": "린제이",
-    "merged": 6,
+    "newCandidates": 21,
+    "eligibleCandidates": 20,
+    "identityPending": 1,
+    "pr": 527,
+    "prHead": "68674f96c35203e9f7bc3333dd5435df131cc4c1",
+    "nextBrandKey": "마몽드",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47368476219
+    "workflowRunId": 47379758780
   }
 }
