@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T18:50:53.000Z",
-  "baseCommit": "544911eb4932e9ad3f45a7732fb280435826562a",
+  "updatedAt": "2026-12-04T18:54:45.000Z",
+  "baseCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 130,
     "brandsFullyCovered": 0,
     "newCandidates": 2,
-    "pendingPublication": 2
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -32683,7 +32683,7 @@
         "cleanser": "공식 클렌징 목록 두 품목. 모델링 팩 클렌저 320 기존 등록, 318은 공식 고시가 세안 뒤 주 1회 사용하는 필링으로 명시하여 제외.",
         "toner": "전제품과 고민별에서 화이트매스틱 부스팅 토너 120ml(323) 신규 확인.",
         "serum": "전제품과 유형별 앰플에서 피토 PDRN 부스팅 앰플 30ml(319) 신규 확인. 바쿠치올 앰플 94 기존 ID 유지.",
-        "moisturizer": "공식 크림 4개 대조. 바쿠치올 크림 96 기존 ID 유지. 250은 공식몰 크림 목록과 기존 검색의 세럼 분류 차이를 기록."
+        "moisturizer": "공식 크림 4개 대조. 바쿠치올 크림 96 기존 ID 유지. 250은 공식몰 크림 목록과 기존 검색의 세럼 분류 차이를 기록. G마켓 본사 판매처에서 남성용 150ml 로션과 50ml 특별세트를 찾았으며 단품 판매 링크 또는 버전 확인까지 보류."
       },
       "sources": [
         {
@@ -32803,6 +32803,14 @@
           "scope": "공개 사이트맵",
           "status": "unavailable",
           "reason": "HTTP 404. 공개 robots.txt에도 사이트맵 주소 없음."
+        },
+        {
+          "url": "https://www.gmarket.co.kr/n/brandshop/mastina/all",
+          "scope": "본사 공식 판매처 공개 브랜드관",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "listed": 28,
+          "hasNext": false
         }
       ],
       "existingLookupIds": [
@@ -32830,9 +32838,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 535,
-          "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a"
+          "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
+          "mergeCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2"
         },
         {
           "id": "listed:9e9c84274d1e116184c499b1",
@@ -32846,9 +32855,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 535,
-          "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a"
+          "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
+          "mergeCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2"
         }
       ],
       "comparisonPending": [
@@ -32861,6 +32871,29 @@
           "discontinuedStatus": "unconfirmed",
           "status": "comparison_pending",
           "reason": "마스크 팩과 묶음 판매. 15ml 본품 단독 SKU와 기존 191/254의 동일성 확인 필요."
+        },
+        {
+          "sourceProductId": "257",
+          "retailerSourceProductId": "3688980610",
+          "name": "매스티나 화이트매스틱 올인원 로션 포 맨 150ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://m.mastina.co.kr/product/detail.html?product_no=257",
+          "retailerUrl": "https://item.gmarket.co.kr/Item?goodscode=3688980610",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "retailer_two_pack_sold_out",
+          "status": "comparison_pending",
+          "reason": "공식 단품 상세의 캐시와 G마켓 본사 2개 구성의 국내 얼굴용 150ml 고시는 확인. 현재 공식 단품은 모바일·데스크톱 404라 2개 구성만으로 새 검색 ID 생성 보류."
+        },
+        {
+          "sourceProductId": "4611576537",
+          "name": "매스티나 화이트매스틱 대용량 스페셜에디션 50ml 4개",
+          "category": "serum",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodscode=4611576537",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "구성품 본품의 독립 SKU 및 기존 20ml·25ml 앰플 버전과의 동일성 확인 필요."
         }
       ],
       "excluded": [
@@ -32873,14 +32906,18 @@
       ],
       "unconfirmed": [
         "모바일 공식몰 공개 사이트맵 HTTP 404",
-        "허용 유통처에서 해당 브랜드의 공개 전체 브랜드관 확인 불가"
+        "무신사에서 입점 공개 이력은 확인했으나 현재 전체 상품 페이지 확인 불가"
       ],
       "publication": {
         "pr": 535,
         "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
-        "status": "pr_open",
+        "status": "merged",
         "localTestCount": 63,
-        "localBuild": "pending"
+        "localBuild": "success",
+        "mergeCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2",
+        "workflowRunId": 47401923229,
+        "ciStatus": "success",
+        "productionStatus": "pending_vercel_daily_quota"
       }
     }
   },
@@ -32888,13 +32925,13 @@
     "checkedAt": "2026-12-04T18:45:15.736Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "544911eb4932e9ad3f45a7732fb280435826562a",
-    "newlyMerged": 0,
+    "mainCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2",
+    "newlyMerged": 2,
     "productionVerified": 0,
     "deploymentStatus": "rejected_vercel_daily_quota",
     "newPr": 535,
     "newPrHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
-    "newPrStatus": "open",
+    "newPrStatus": "merged",
     "newlySubmitted": 2,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
@@ -32920,7 +32957,7 @@
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 87,
+    "nextProductionPending": 89,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -32940,9 +32977,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T17:48:02.986Z",
-    "workflowRunId": 47390650408,
-    "mergeCommit": "09222194f66f70ceb075ce7ba745bf74e4aed079",
+    "aliasCheckedAt": "2026-12-04T18:54:45.000Z",
+    "workflowRunId": 47401923229,
+    "mergeCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -32963,10 +33000,10 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "544911eb4932e9ad3f45a7732fb280435826562a",
-      "workflowRunId": 47401318590,
-      "ciStatus": "success",
-      "searchCount": 87,
+      "sha": "121ce3e8265dd879361b1b4d506b7d21ab48caf2",
+      "workflowRunId": 47402557063,
+      "ciStatus": "in_progress",
+      "searchCount": 89,
       "formulaCount": 28
     },
     "production": 0,
@@ -32998,12 +33035,13 @@
       "매스티나"
     ],
     "newCandidates": 2,
-    "identityPending": 4,
+    "identityPending": 6,
     "eligibleCandidates": 2,
     "pr": 535,
     "prHead": "116e3b6c7ba4b08d6405b9dc56225ca5ac939a8a",
     "nextBrandKey": "맥",
-    "merged": 0,
-    "production": 0
+    "merged": 2,
+    "production": 0,
+    "workflowRunId": 47401923229
   }
 }
