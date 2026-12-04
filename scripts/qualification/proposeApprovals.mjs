@@ -1,0 +1,36 @@
+import { evaluateBatch } from './evaluate.mjs';
+
+// Recompute from the source inputs, never trust a previously exported draft.
+// occupiedProducts must include the complete runtime catalog, including the
+// separately reviewed sunscreen; approval IDs are reserved even when held.
+export function proposeApprovals({listings,formulas,approvals,evidenceById={},scopeCheck,occupiedProducts,eligibleCheck}) {
+  if(typeof scopeCheck!=='function'||typeof eligibleCheck!=='function'||!Array.isArray(occupiedProducts))
+    throw new Error('Runtime scope, eligibility and occupied catalog are required');
+  const used=new Set(occupiedProducts.map(p=>String(p.id)));
+  if(used.size!==occupiedProducts.length) throw new Error('Existing runtime ID collision');
+  const approvalIds=new Set();
+  const prior=new Set(approvals.map(p=>p.lookupId));
+  for(const p of approvals){
+    if(!Number.isSafeInteger(p.id)||p.id<1||approvalIds.has(p.id))throw new Error('Invalid approval ID');
+    approvalIds.add(p.id);used.add(String(p.id));
+  }
+  let next=Math.max(0,...[...used].filter(s=>/^\d+$/.test(s)).map(Number))+1;
+  const normalize=x=>String(x??'').normalize('NFKC').replace(/\s+/g,'').toLowerCase();
+  const identity=p=>[normalize(p.brand),normalize(p.name),normalize(p.volume)].join('|');
+  const identities=new Set([...occupiedProducts,...approvals].map(identity));
+  const aliases=new Set([...occupiedProducts,...approvals].flatMap(p=>[p.id,p.lookupId,...(p.legacyLookupIds??[])].filter(x=>typeof x==='string')));
+  const added=[],blocked=[];
+  for(const row of evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck})){
+    if(row.status!=='ready_for_integration')continue;
+    const d=row.draft;
+    if(prior.has(row.lookupId)||aliases.has(row.lookupId)||identities.has(identity(d))){
+      blocked.push({lookupId:row.lookupId,reason:'duplicate_or_existing_profile'});continue;
+    }
+    if(!Number.isSafeInteger(next))throw new Error('ID space exhausted');
+    const profile={id:next,...d};
+    if(!eligibleCheck(profile)){blocked.push({lookupId:row.lookupId,reason:'runtime_eligibility_rejected'});continue;}
+    added.push(profile);used.add(String(next));next++;
+    identities.add(identity(d));aliases.add(row.lookupId);
+  }
+  return {added,blocked,approvals:[...approvals,...added]};
+}
