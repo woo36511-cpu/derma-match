@@ -42,6 +42,10 @@ jobs:
           cat "$RUNNER_TEMP/photo-readiness.json"
       - name: Validate recorded official photo binaries (review only)
         run: python scripts/product-photo-audit/verify_candidate_binaries.py --repo . --out "$RUNNER_TEMP/photo-binaries.json"
+      - name: Bounded collection from the effective search index (review only)
+        run: |
+          python scripts/product-photo-audit/collect_photos.py --repo . --out "$RUNNER_TEMP/photo-collection" --policy scripts/product-photo-audit/policy.seed.json --effective "$RUNNER_TEMP/photo-index.json" --ledger docs/dearsince-photo-audit-state.json --limit 60
+          cat "$RUNNER_TEMP/photo-collection/report.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -50,4 +54,6 @@ jobs:
             ${{ runner.temp }}/photo-index.json
             ${{ runner.temp }}/photo-readiness.json
             ${{ runner.temp }}/photo-binaries.json
+            ${{ runner.temp }}/photo-collection/state.json
+            ${{ runner.temp }}/photo-collection/report.json
           retention-days: 14
