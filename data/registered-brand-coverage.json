@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T09:45:44.025Z",
-  "baseCommit": "28d3ff392e9aacf3a0430d8bbd7d699c203a346b",
+  "updatedAt": "2026-12-04T09:49:37.967Z",
+  "baseCommit": "5c30a8300b959aad60001788b467578b47f11a9e",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 113,
     "brandsFullyCovered": 0,
     "newCandidates": 4,
-    "pendingPublication": 1
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -24571,9 +24571,13 @@
               1
             ]
           ],
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 501,
-          "prHead": "d668cafac35bd6d1b210c9ecc26a65a0f63d04a9"
+          "prHead": "d668cafac35bd6d1b210c9ecc26a65a0f63d04a9",
+          "mergeCommit": "5c30a8300b959aad60001788b467578b47f11a9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "unconfirmed": [
@@ -24583,21 +24587,24 @@
         "pr": 501,
         "prHead": "d668cafac35bd6d1b210c9ecc26a65a0f63d04a9",
         "localTestCount": 163,
-        "ciStatus": "pending"
+        "ciStatus": "success",
+        "localBuild": "success",
+        "mergeCommit": "5c30a8300b959aad60001788b467578b47f11a9e",
+        "workflowRunId": 47309391912
       }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T09:45:44.025Z",
+    "checkedAt": "2026-12-04T09:49:37.967Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "28d3ff392e9aacf3a0430d8bbd7d699c203a346b",
-    "newlyMerged": 0,
+    "mainCommit": "5c30a8300b959aad60001788b467578b47f11a9e",
+    "newlyMerged": 1,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
     "newPr": 501,
     "newPrHead": "d668cafac35bd6d1b210c9ecc26a65a0f63d04a9",
-    "newPrStatus": "pr_open",
+    "newPrStatus": "merged",
     "newlySubmitted": 1,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:21.167Z",
@@ -24625,7 +24632,7 @@
       "로우퀘스트 에키네시아 토너 패드 60매",
       "록시땅 꺄드 에너자이징 페이스 플루이드 50ml"
     ],
-    "nextProductionPending": 41,
+    "nextProductionPending": 42,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -24656,7 +24663,9 @@
     },
     "aliasDeploymentId": "dpl_ED3Q3b5oTzsmphxPDhxosUFkgJzV",
     "aliasCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
-    "aliasCheckedAt": "2026-12-04T08:56:40.268Z"
+    "aliasCheckedAt": "2026-12-04T09:49:37.967Z",
+    "mergeCommit": "5c30a8300b959aad60001788b467578b47f11a9e",
+    "workflowRunId": 47309391912
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -24671,7 +24680,8 @@
     "identityPending": 3,
     "pr": 501,
     "nextBrandKey": "리듀어",
-    "merged": 0,
-    "production": 0
+    "merged": 1,
+    "production": 0,
+    "workflowRunId": 47309391912
   }
 }
