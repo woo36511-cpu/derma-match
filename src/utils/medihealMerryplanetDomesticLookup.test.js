@@ -6,6 +6,7 @@ import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProdu
 test.each([
   ["listed:116c658a32f5d920f6084954","cleanser","120ml"],
   ["listed:22a9bfd13edc7a9da63e2d16","toner","250ml"],
+  ["listed:19ded56a7521e3868cb1b574","serum","40ml"],
 ])("the domestic listing %s is searchable and available for routine recording", (id, category, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, listingOnly: true, formulaVerified: false });
