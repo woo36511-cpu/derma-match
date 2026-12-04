@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""Read-only repository input; writes only a separate review/staging directory."""
+import argparse, hashlib, io, json, re, time, unicodedata
+from collections import Counter
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlsplit, parse_qs
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.error import HTTPError, URLError
+from urllib.robotparser import RobotFileParser
+from PIL import Image
+
+UA='DearSincePhotoAudit/0.1'
+MAX_HTML=3_000_000
+MAX_IMG=8_000_000
+Image.MAX_IMAGE_PIXELS=20_000_000
+PR465=['7245cf88c4cf47c21d0ec965','cfcbb74bd13c2020de4e5194','655fa1c269f39e4b25e8a226','2f547fa686e7858972fa9490','bc36173074b999eded82f9f4','6d6868d7e13cca1f99350905','23e71e91524b6e89ecdb48c0','4f8b144d072ad8fe989e6301','e521aca81c5dbd25f16fbf2f','fb9ed430d47bec1c979c88dd','5ad25b83cbdd72edf9cbce46','1affa3219f1c7d85880d2202','98cbce8d6d378b6ef12195f8','4ec8185f4e88bfc343c8adaf','adc28dc8705d3b82e908889b','6d563b0a9104ec19fe53f8d9']
+PR465=['listed:'+x for x in PR465]
+VOL=re.compile(r'(?<![\d.])(\d+(?:\.\d+)?)\s*(ml|㎖|g|그램|밀리리터|매|ea|개)(?![a-z])', re.I)
+BAD=re.compile(r'placeholder|no[_-]?image|empty[_-]?thumb|default[_-]?image|(?:^|[/_-])logo(?:[./_-]|$)',re.I)
+class Hold(Exception): pass
+class Retry(Exception): pass
+
+def read(p, default=None):
+    return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
+
+def atomic(p, v):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    t=p.with_suffix(p.suffix+'.tmp'); t.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); t.replace(p)
+
+def norm(s): return ''.join(c for c in unicodedata.normalize('NFKC',str(s)).casefold() if c.isalnum())
+def volumes(s):
+    return {(float(n),{'㎖':'ml','밀리리터':'ml','그램':'g','ea':'개'}.get(u.lower(),u.lower())) for n,u in VOL.findall(unicodedata.normalize('NFKC',str(s)))}
+def namekey(s,p):
+    k=norm(VOL.sub('',unicodedata.normalize('NFKC',str(s))))
+    for b in sorted([norm(p.get('brand','')),norm(p.get('brandAlias',''))],key=len,reverse=True):
+        if b and k.startswith(b): return k[len(b):]
+    return k
+
+def match(p,title,size=''):
+    expected=volumes(p.get('volume','')); observed=volumes(title)|volumes(size)
+    if len(expected)!=1 or observed!=expected: raise Hold('volume_missing_or_mismatch')
+    if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
+    keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
+    if namekey(title,p) not in keys: raise Hold('name_mismatch')
+
+def host(url): return (urlsplit(url).hostname or '').lower()
+def allowed(url,hosts):
+    s=urlsplit(url)
+    return s.scheme=='https' and not s.username and not s.password and s.port in (None,443) and host(url) in hosts
+
+def page_key(url):
+    s=urlsplit(url); q=parse_qs(s.query); m=re.match(r'^/product/[^/]+/(\d+)(?:/|$)',s.path)
+    sku=m.group(1) if m else next((q[k][0] for k in ['product_no','goodsNo','branduid'] if q.get(k)),None)
+    return (re.sub(r'^(www|m)\.','',host(url)),sku or s.path+'?'+s.query)
+
+class Parser(HTMLParser):
+    def __init__(self): super().__init__(convert_charrefs=True); self.meta={}; self.ld=[]; self.capture=False; self.buf=[]; self.canonical=None
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='meta': self.meta.setdefault(a.get('property') or a.get('name'),a.get('content',''))
+        if tag=='link' and a.get('rel')=='canonical': self.canonical=a.get('href')
+        if tag=='script' and a.get('type','').lower()=='application/ld+json': self.capture=True; self.buf=[]
+    def handle_data(self,d):
+        if self.capture: self.buf.append(d)
+    def handle_endtag(self,tag):
+        if tag=='script' and self.capture:
+            self.capture=False
+            try: self.ld.append(json.loads(''.join(self.buf)))
+            except ValueError: pass
+
+def nodes(v):
+    if isinstance(v,list):
+        for x in v: yield from nodes(x)
+    elif isinstance(v,dict):
+        yield v
+        for k in ('@graph','mainEntity'): yield from nodes(v.get(k))
+
+def candidate(p,html,url):
+    h=Parser(); h.feed(html)
+    if h.canonical and page_key(urljoin(url,h.canonical))!=page_key(url): raise Hold('canonical_mismatch')
+    products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
+    found=[]
+    for n in products:
+        if n.get('url') and page_key(urljoin(url,n['url']))!=page_key(url): continue
+        try: match(p,n.get('name',''),n.get('size',''))
+        except Hold: continue
+        images=n.get('image',[]); images=images if isinstance(images,list) else [images]
+        if images:
+            img=images[0]; img=img.get('url') or img.get('contentUrl') if isinstance(img,dict) else img
+            if isinstance(img,str) and img: found.append((urljoin(url,img),n['name'],'jsonld_product'))
+    if len(set(found))==1: return found[0]
+    if products: raise Hold('product_identity_or_image_ambiguous')
+    title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
+    match(p,title)
+    if not img: raise Hold('no_representative_image')
+    return (urljoin(url,img),title,'og_manual_review')
+
+class Redirect(HTTPRedirectHandler):
+    def __init__(self,hosts): self.hosts=hosts
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        if not allowed(newurl,self.hosts): raise Hold('redirect_not_allowed')
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+
+class Fetcher:
+    def __init__(self): self.last={}; self.robots={}
+    def raw(self,url,hosts,limit):
+        if not allowed(url,hosts): raise Hold('host_not_approved')
+        h=host(url); time.sleep(max(0,2-(time.monotonic()-self.last.get(h,0)))); self.last[h]=time.monotonic()
+        try:
+            with build_opener(Redirect(hosts)).open(Request(url,headers={'User-Agent':UA}),timeout=15) as r:
+                data=r.read(limit+1)
+                if len(data)>limit: raise Hold('response_too_large')
+                return data,r.headers.get_content_type(),r.geturl()
+        except HTTPError as e:
+            if e.code in (408,429,500,502,503,504): raise Retry('http_'+str(e.code)) from e
+            raise Hold('http_'+str(e.code)) from e
+        except (URLError,TimeoutError,OSError) as e: raise Retry(type(e).__name__) from e
+    def get(self,url,hosts,limit):
+        h=host(url)
+        if not allowed(url,hosts): raise Hold('host_not_approved')
+        if h not in self.robots:
+            try: b,_,_=self.raw('https://'+h+'/robots.txt',hosts,500_000)
+            except Hold as e:
+                if str(e)!='http_404': raise
+                b=b'User-agent: *\nDisallow:'
+            rp=RobotFileParser(); rp.parse(b.decode('utf-8','replace').splitlines()); self.robots[h]=rp
+        if not self.robots[h].can_fetch(UA,url): raise Hold('robots_disallowed')
+        return self.raw(url,hosts,limit)
+
+def inspect_image(data,ctype):
+    if ctype not in ('image/jpeg','image/png','image/webp'): raise Hold('invalid_content_type')
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            if im.format not in ('JPEG','PNG','WEBP') or min(im.size)<120 or max(im.size)>6000 or im.width*im.height>20_000_000: raise Hold('image_size_or_format')
+            if im.format != {'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype]: raise Hold('image_mime_mismatch')
+            im.verify()
+        with Image.open(io.BytesIO(data)) as im: im.load()
+    except Hold: raise
+    except Exception as e: raise Hold('image_decode_failed') from e
+    return hashlib.sha256(data).hexdigest()
+
+def collect(p,policy,fetch,seen_urls,seen_hashes):
+    cfg=policy.get(p['brand']) or {}; hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts
+    url=(cfg.get('product_urls') or {}).get(p['id']) or p.get('officialUrl') or p.get('listingUrl')
+    if not url or not allowed(url,hosts): raise Hold('official_source_needed')
+    html,ctype,final=fetch.get(url,hosts,MAX_HTML)
+    if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
+    img,title,method=candidate(p,html.decode('utf-8','replace'),final)
+    if BAD.search(img) or not allowed(img,cdns): raise Hold('image_host_or_placeholder')
+    data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
+    if BAD.search(img_final): raise Hold('placeholder_redirect')
+    digest=inspect_image(data,ctype)
+    if img in seen_urls or img_final in seen_urls or digest in seen_hashes: raise Hold('duplicate_image_review')
+    return {'id':p['id'],'name':p['name'],'volume':p['volume'],'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sha256':digest,'status':'review_required','rightsConfirmed':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+
+def failure(attempts, error, now=None):
+    if isinstance(error, Retry) and attempts<5:
+        return {"status":"retry","reason":str(error),"nextRetry":(time.time() if now is None else now)+min(86400,900*2**min(attempts,6))}
+    return {"status":"hold","reason":str(error)}
+
+def run(args):
+    repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
+    if out==repo or repo in out.parents: raise SystemExit('staging must be outside repo')
+    photos=read(repo/'src/data/officialProductPhotos.json'); rows=read(repo/'src/data/retailRoutineLookup.json'); policy=read(Path(args.policy))
+    if args.effective: rows=read(Path(args.effective))
+    if len({str(x['id']) for x in rows})!=len(rows): raise SystemExit('duplicate input IDs')
+    state=read(out/'state.json',{}); seen_urls=set(photos.values())|{x['image'] for x in rows if x.get('image')}; seen_hashes=set()
+    for k,v in state.items():
+        if v.get('status')=='review_required': seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
+    rank={id:i for i,id in enumerate(PR465)}; rows.sort(key=lambda p:(rank.get(p['id'],len(rank)),str(p['id'])))
+    if args.seed: rows=[p for p in rows if p['id'] in rank]
+    fetch=Fetcher(); count=0
+    for p in rows:
+        k=str(p['id']); prev=state.get(k,{})
+        if photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
+        if prev.get('status')=='hold' and not args.revisit_holds: continue
+        if prev.get('nextRetry',0)>time.time(): continue
+        if count>=args.limit: break
+        count+=1; attempts=prev.get('attempts',0)+1
+        try:
+            v=collect(p,policy,fetch,seen_urls,seen_hashes); seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
+        except (Retry, Hold) as e: v=failure(attempts,e)
+        except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
+        v['attempts']=attempts; state[k]=v; atomic(out/'state.json',state)
+    atomic(out/'report.json',{'attempted':count,'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+
+if __name__=='__main__':
+    a=argparse.ArgumentParser(); a.add_argument('--repo',required=True); a.add_argument('--out',required=True); a.add_argument('--policy',required=True); a.add_argument('--effective'); a.add_argument('--limit',type=int,default=16); a.add_argument('--seed',action='store_true'); a.add_argument('--revisit-holds',action='store_true'); run(a.parse_args())
