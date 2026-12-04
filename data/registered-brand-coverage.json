@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:02:26.739Z",
-  "baseCommit": "9586c011beb2277c964532dea1a87c523904d802",
+  "updatedAt": "2026-12-04T06:09:03.655Z",
+  "baseCommit": "9ee8110633c38b863adc4b71acb9a64dc3ccf2e3",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "록시땅",
+  "nextBrandKey": "루온셀",
   "counts": {
     "queue": 475,
-    "brandsChecked": 106,
+    "brandsChecked": 108,
     "brandsFullyCovered": 0,
-    "newCandidates": 2,
-    "pendingPublication": 0
+    "newCandidates": 14,
+    "pendingPublication": 14
   },
   "brands": {
     "비오투름": {
@@ -21290,23 +21290,450 @@
           "mergeCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb"
         }
       ]
+    },
+    "록시땅": {
+      "brand": "록시땅",
+      "aliases": [
+        "L’Occitane",
+        "L'Occitane",
+        "L'OCCITANE en Provence"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저 5/5 및 공식 전체의 페이스 클렌징 크림, 프레셔스 클렌징 오일, 꺄드 클렌저 3단품 확인. 수르스 젤 상세 리다이렉트로 대기. 클렌징 밤 제외.",
+        "toner": "공식 토너·에센스 3/3에서 리셋 트리페이스 50·150ml와 수르스 150ml 확인. 과거 프레셔스 워터는 상세 리다이렉트로 대기.",
+        "serum": "공식 세럼·오일 목록의 리셋 오일 인 세럼 30·50·75ml와 시어 바이 오일 세럼 확인. 동일 리필 제외. 라인별 디바인 유스 오일은 독립 세럼 분류가 확인되지 않았고 상세는 공식 홈으로 이동.",
+        "moisturizer": "공식 크림·전체·라인에서 디바인 유스 크림 50ml, 쎄드라 크림 젤 75ml, 꺄드 페이스 플루이드 50ml, 프레셔스 에멀전 75ml 확인. 시어 버터 울트라 리치 페이스 크림 50ml는 기존 ID 유지. 넥·핸드 제품 제외."
+      },
+      "sources": [
+        {
+          "url": "https://kr.loccitane.com/plp_skincare_allproduct",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/skincare-cleanser",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/skincare-toner",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/skincare-serum-and-oil-treatment",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/skincare-moisturiser-cream",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/skincare_collections",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/skincare-collection-immortelle",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/new-immortelle_precieuse-plp",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://kr.loccitane.com/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002513",
+          "lastPage": 1,
+          "status": "retailer_brand_partial"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체 25/25 및 네 분류 마지막 범위를 확인했으나 공개 사이트맵과 올리브영 브랜드관 전체상품은 미확인. 일부 라인 한정 페이지의 상품 링크도 열리지 않음."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "11CG125R23",
+          "name": "수르스 레오티에 클렌징 젤",
+          "category": "cleanser",
+          "volume": "125ml",
+          "listingUrl": "https://kr.loccitane.com/skincare-cleanser",
+          "reason": "국내 공식 클렌저 목록에 남아 있으나 개별 상세가 카테고리로 연결돼 직접 판매 상태 미확인.",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "sourceProductId": "27ER200I22",
+          "name": "이모르뗄 프레셔스 인리치드 워터",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%ED%94%84%EB%A0%88%EC%85%94%EC%8A%A4-%EC%9D%B8%EB%A6%AC%EC%B9%98%EB%93%9C-%EC%9B%8C%ED%84%B0-27ER200I22.html",
+          "reason": "이전 공식 고시에 단품 표시가 있으나 현재 상세는 홈으로 이동.",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "sourceProductId": "27DIW015I26APAC",
+          "name": "이모르뗄 디바인 타겟티드 링클 케어",
+          "category": "moisturizer",
+          "volume": "15ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EB%94%94%EB%B0%94%EC%9D%B8-%ED%83%80%EA%B2%9F%ED%8B%B0%EB%93%9C-%EB%A7%81%ED%81%B4-%EC%BC%80%EC%96%B4%E2%80%8B-27DIW015I26APAC.html",
+          "reason": "국내 공식 제품은 확인했으나 주름 부위 전용 어플리케이터 품목으로 얼굴 보습 크림 또는 세럼 제형 구분 대기.",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": [
+        {
+          "id": "listed:61cb9d3c6a2415106537a5e3",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 오버나이트 리셋 오일 인 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EC%98%A4%EB%B2%84%EB%82%98%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%85%8B-%EC%98%A4%EC%9D%BC-%EC%9D%B8-%EC%84%B8%EB%9F%BC-27OR050I24.html",
+          "sourceProductId": "27OR050I24",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:8e6fb5c464b1fa66b3a31114",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 오버나이트 리셋 오일 인 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EC%98%A4%EB%B2%84%EB%82%98%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%85%8B-%EC%98%A4%EC%9D%BC-%EC%9D%B8-%EC%84%B8%EB%9F%BC-27OR030I24.html",
+          "sourceProductId": "27OR030I24",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:2c417c3269b95a9064bda8b3",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 오버나이트 리셋 오일 인 세럼",
+          "category": "serum",
+          "volume": "75ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EC%98%A4%EB%B2%84%EB%82%98%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%85%8B-%EC%98%A4%EC%9D%BC-%EC%9D%B8-%EC%84%B8%EB%9F%BC-27OR075I24.html",
+          "sourceProductId": "27OR075I24",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:d63780f7ee685502fb71bba7",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 디바인 유스 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EB%94%94%EB%B0%94%EC%9D%B8-%EC%9C%A0%EC%8A%A4-%ED%81%AC%EB%A6%BC-27DC050I23.html",
+          "sourceProductId": "27DC050I23",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:71782305418dcc68cab8d50f",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 리셋 트리페이스 에센스",
+          "category": "toner",
+          "volume": "50ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EB%A6%AC%EC%85%8B-%ED%8A%B8%EB%A6%AC%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%97%90%EC%84%BC%EC%8A%A4-27ER050I25.html",
+          "sourceProductId": "27ER050I25",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:7df2063c49aa202ba3596843",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 리셋 트리페이스 에센스",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%EB%A6%AC%EC%85%8B-%ED%8A%B8%EB%A6%AC%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%97%90%EC%84%BC%EC%8A%A4-27ER150I25.html",
+          "sourceProductId": "27ER150I25",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:5b61dde942324f261a960bce",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 꺄드 데일리 익스폴리에이팅 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://kr.loccitane.com/%EA%BA%84%EB%93%9C-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9D%B5%EC%8A%A4%ED%8F%B4%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A0%80-20NV150H23.html",
+          "sourceProductId": "20NV150H23",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:fef10e0b70fd7d0d37a33040",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 시어 클렌징 페이스 크림",
+          "category": "cleanser",
+          "volume": "125ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%8B%9C%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%BC-01CN125KV23.html",
+          "sourceProductId": "01CN125KV23",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:b2e30555d1e2f6ae5d164635",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 시어 바이 페이스 오일 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%8B%9C%EC%96%B4-%EB%B0%94%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-01HV030K23.html",
+          "sourceProductId": "01HV030K23",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:fb06ec75d40da5b1716df1e3",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 프레셔스 프로액티브 스킨케어 클렌징 오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%ED%94%84%EB%A0%88%EC%85%94%EC%8A%A4-%ED%94%84%EB%A1%9C%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-27HD200I23.html",
+          "sourceProductId": "27HD200I23",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:30d9c054382e306abbaca695",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 수르스 레오티에 에센스",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%88%98%EB%A5%B4%EC%8A%A4-%EB%A0%88%EC%98%A4%ED%8B%B0%EC%97%90-%EC%97%90%EC%84%BC%EC%8A%A4-11BE150R23.html",
+          "sourceProductId": "11BE150R23",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:dd631ec2e807c29249b3db86",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 쎄드라 진젬브르 애프터-쉐이브 크림 젤",
+          "category": "moisturizer",
+          "volume": "75ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%8E%84%EB%93%9C%EB%9D%BC-%EC%A7%84%EC%A0%AC%EB%B8%8C%EB%A5%B4-%EC%95%A0%ED%94%84%ED%84%B0-%EC%89%90%EC%9D%B4%EB%B8%8C-%ED%81%AC%EB%A6%BC-%EC%A0%A4-20AR075HCR25.html",
+          "sourceProductId": "20AR075HCR25",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:097b917ec63dd76cbadf4adc",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 꺄드 에너자이징 페이스 플루이드",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://kr.loccitane.com/%EA%BA%84%EB%93%9C-%EC%97%90%EB%84%88%EC%9E%90%EC%9D%B4%EC%A7%95-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C-20FE050H24.html",
+          "sourceProductId": "20FE050H24",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        },
+        {
+          "id": "listed:07c92f71d18c90b32cf234df",
+          "brand": "록시땅",
+          "brandAlias": "L'Occitane",
+          "name": "록시땅 이모르뗄 프레셔스 인리치드 에멀전",
+          "category": "moisturizer",
+          "volume": "75ml",
+          "listingUrl": "https://kr.loccitane.com/%EC%9D%B4%EB%AA%A8%EB%A5%B4%EB%97%84-%ED%94%84%EB%A0%88%EC%85%94%EC%8A%A4-%EC%9D%B8%EB%A6%AC%EC%B9%98%EB%93%9C-%EC%97%90%EB%A9%80%EC%A0%84-27SE075I22.html",
+          "sourceProductId": "27SE075I22",
+          "stockStatus": "listed_stock_not_reconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04",
+          "registration": "pr_open",
+          "pr": 485,
+          "prHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+          "production": {
+            "status": "not_merged"
+          }
+        }
+      ]
+    },
+    "루벨": {
+      "brand": "루벨",
+      "aliases": [
+        "Lubelle",
+        "LUBELLE"
+      ],
+      "categories": {
+        "cleanser": "공식 홈·Best·New의 글로우 클렌징 밀크와 퓨어 글로우 클렌징 패드는 기존 ID 유지. 블루밍 비올라 버블 워시는 용도·용량 대기.",
+        "toner": "NAD 더마 리바이탈 버블 토너와 PDRN 부스트 패드 기존 ID 유지. 토너 증정병과 듀오 구성 제외.",
+        "serum": "듀얼 PDRN 세럼 기존 ID 유지. 실크 선세럼 제외.",
+        "moisturizer": "리본 크림 및 알로에 수딩젤 기존 ID 유지. 동일 세트 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.lubelle.co.kr/product/list.html?cate_no=42",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://lubelle.co.kr/category/new/46/",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://lubelle.co.kr/",
+          "lastPage": 1,
+          "status": "home_product_cards_checked"
+        },
+        {
+          "url": "https://www.lubelle.co.kr/sitemap.xml",
+          "lastPage": null,
+          "status": "unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "공식 노출 Best·New와 홈 상품군 확인. 제품군별 독립 페이지, 공개 사이트맵 및 별도 국내 판매처 브랜드관 전체 범위 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "33",
+          "name": "블루밍 비올라 버블 워시",
+          "category": "cleanser",
+          "listingUrl": "https://www.lubelle.co.kr/product/detail.html?cate_no=1&display_group=2&product_no=33",
+          "reason": "국내 공식 단품 판매 페이지는 확인했으나 얼굴 전용 여부와 정확한 본품 용량이 공개 본문에서 불분명함.",
+          "status": "identity_pending",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-04",
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T05:02:26.733Z",
+    "checkedAt": "2026-12-04T06:09:03.651Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb",
-    "newlyMerged": 2,
+    "mainCommit": "9ee8110633c38b863adc4b71acb9a64dc3ccf2e3",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "six_hour_policy_pr_open_daily_production_already_verified",
-    "newPr": 482,
-    "newPrHead": "10aa9f07e646707c3a2e0eb03c74c523532f38cd",
-    "newPrStatus": "merged_awaiting_production",
-    "newlySubmitted": 2,
+    "newPr": 485,
+    "newPrHead": "0a485d2c8645896f99f9b99de7eb799843525716",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 14,
     "latestReadyProductionCommit": "eeaf144b124181a619d733b82f391fcf46b281ef",
     "latestReadyProductionAt": "2026-12-03T15:02:16.480Z",
-    "mergeCommit": "df5991ce533ab07beccfa4fc93ae4fcc287ea9cb",
+    "mergeCommit": null,
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -21350,7 +21777,7 @@
     "productionBatchVerified": 254,
     "productionLedgerRowsMarked": 254,
     "productionDeploymentId": "dpl_A1HMHMSiqfxQkg4EthbWueWNDR2t",
-    "workflowRunId": 47270343161
+    "workflowRunId": null
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -21358,15 +21785,15 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "로우퀘스트",
-      "로지컬리스킨"
+      "록시땅",
+      "루벨"
     ],
-    "eligibleCandidates": 2,
-    "identityPending": 3,
-    "pr": 482,
-    "nextBrandKey": "록시땅",
-    "merged": 2,
+    "eligibleCandidates": 14,
+    "identityPending": 4,
+    "pr": 485,
+    "nextBrandKey": "루온셀",
+    "merged": 0,
     "production": 0,
-    "workflowRunId": 47270343161
+    "workflowRunId": null
   }
 }
