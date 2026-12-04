@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:47:46.962Z",
-  "baseCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
+  "updatedAt": "2026-12-04T12:51:25.041Z",
+  "baseCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 118,
     "brandsFullyCovered": 0,
     "newCandidates": 3,
-    "pendingPublication": 2
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -26964,9 +26964,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "in_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 510,
-          "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd"
+          "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
+          "mergeCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:13005f9702a76136a1e68171",
@@ -26982,9 +26986,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "domestic_sale_confirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 510,
-          "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd"
+          "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
+          "mergeCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "comparisonPending": [
@@ -27009,23 +27017,25 @@
       "publication": {
         "pr": 510,
         "prHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
-        "ciStatus": "queued",
+        "ciStatus": "success",
         "workflowRunId": 47337473333,
-        "localTestCount": 195
+        "localTestCount": 195,
+        "mergeCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+        "localBuild": "success"
       }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T12:45:11.663Z",
+    "checkedAt": "2026-12-04T12:51:25.041Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "newlyMerged": 0,
+    "mainCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
+    "newlyMerged": 2,
     "productionVerified": 60,
     "deploymentStatus": "production_ready_and_search_verified",
     "newPr": 510,
     "newPrHead": "ee8038afc269489036d7442e47f30ea9641f7efd",
-    "newPrStatus": "open",
+    "newPrStatus": "merged",
     "newlySubmitted": 2,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
@@ -27045,13 +27055,13 @@
     "productionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "productionVerifiedAt": "2026-12-04T12:45:11.663Z",
     "productionDomain": "https://dearsince.vercel.app/",
-    "productionCatalogCount": null,
+    "productionCatalogCount": 8050,
     "productionSearchSample": [
       "르뮤 신규 검색 20건",
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 0,
+    "nextProductionPending": 2,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -27073,7 +27083,7 @@
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T12:45:11.663Z",
     "workflowRunId": 47337473333,
-    "mergeCommit": null,
+    "mergeCommit": "b332fc117246ffcd4346eccf366ecc75adb18078",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -27090,7 +27100,9 @@
       "deploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
       "searchCount": 20,
       "formulaCount": 4
-    }
+    },
+    "productionExactLookupVerified": 60,
+    "productionFormulaLookupVerified": 26
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -27105,7 +27117,7 @@
     "identityPending": 1,
     "pr": 510,
     "nextBrandKey": "리엔케이",
-    "merged": 0,
+    "merged": 2,
     "production": 60,
     "workflowRunId": 47337473333
   }
