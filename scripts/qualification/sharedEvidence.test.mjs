@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fingerprint } from './evaluate.mjs';
+import { buildResearchReport,summarizeReviewBatches } from './sharedEvidence.mjs';
+const research=JSON.parse(readFileSync(new URL('../../src/data/ingredientResearchEvidence.json',import.meta.url)));
+const formula={name:'fixture',category:'serum',volume:'30ml',sourceUrl:'https://example.com/item',ingredients:['글리세린','글리세린(2%)','판테놀','나이아신아마이드','트라넥사믹애씨드','unmatched']};
+const lookupId='lookup:fixture:1';
+const batch={batchId:'1',provider:'fixture',url:'https://example.com/item',lookupId,formulaHash:fingerprint(formula),volume:'30ml',sameFormulaVerified:true,deduplicated:true,incentivizedExcluded:true,from:'2026-11-01',through:'2026-11-30',collectedAt:'2026-12-01',count:25,metrics:{lightweight:{positive:16,negative:5}}};
+const permit={provider:'fixture',hostname:'example.com',status:'allowed',scope:'aggregate_review_analysis',evidenceUrl:'https://example.com/permission',reviewedAt:'2026-10-01',expiresAt:'2027-01-01'};
+const summary=(batches,permissions=[permit])=>summarizeReviewBatches({formula,lookupId,batches,permissions});
+test('normalized ingredient aliases match exactly and never create approval',()=>{const r=buildResearchReport({[lookupId]:formula},research);assert.equal(r.coveredProducts,1);assert.equal(r.products[0].researchKeys.length,4);assert.equal(r.products[0].approvalEffect,'none');assert.deepEqual(r.queue,[{ingredient:'unmatched',productCount:1}])});
+test('frequency ranks unresolved ingredients by product rather than occurrence',()=>{const r=buildResearchReport({a:{...formula,ingredients:['foo','foo','bar']},b:{...formula,ingredients:['foo']}},research);assert.deepEqual(r.queue,[{ingredient:'foo',productCount:2},{ingredient:'bar',productCount:1}])});
+test('no permission or expired permission means no ingestion',()=>{assert.equal(summary([batch],[]).sources.length,0);assert.equal(summary([batch],[{...permit,expiresAt:'2026-11-01'}]).sources.length,0)});
+test('matched reviewed aggregate remains subjective and not approval',()=>{const r=summary([batch]);assert.equal(r.sources.length,1);assert.equal(r.sources[0].metrics.lightweight.usable,true);assert.equal(r.approvalEffect,'none');assert.equal(r.scope,'subjective_reports_only')});
+test('wrong version, volume, SKU, domain, dates or invalid counts rejected',()=>{for(const patch of [{formulaHash:'bad'},{volume:'50ml'},{lookupId:'other'},{url:'https://other.example/item'},{from:'2026-02-30'},{metrics:{lightweight:{positive:30,negative:1}}},{sameFormulaVerified:false},{incentivizedExcluded:false}])assert.equal(summary([{...batch,...patch}]).sources.length,0)});
+test('duplicate batches or same-provider overlap cannot multiply evidence',()=>{const r=summary([batch,batch,{...batch,batchId:'2'}]);assert.equal(r.sources.length,1);assert.equal(r.rejected.length,2)});
+test('under 20 mentions stays below existing use-fit sample threshold',()=>{const r=summary([{...batch,metrics:{lightweight:{positive:10,negative:2}}}]);assert.equal(r.sources[0].metrics.lightweight.usable,false)});
