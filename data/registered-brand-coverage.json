@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:43:06.263Z",
-  "baseCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
+  "updatedAt": "2026-12-04T11:45:53.321Z",
+  "baseCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 117,
     "brandsFullyCovered": 0,
     "newCandidates": 6,
-    "pendingPublication": 6
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -26143,9 +26143,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 507,
-          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+          "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:88108ecf215d1c6cfbc24b5e",
@@ -26197,9 +26201,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "in_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 507,
-          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+          "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:e3da03981288d7526f6f12cf",
@@ -26251,9 +26259,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "restock_announced",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 507,
-          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+          "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:234c06b35bb9caa370f77bd3",
@@ -26305,9 +26317,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "in_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 507,
-          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+          "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:259caf3f637d161168a0e85f",
@@ -26364,9 +26380,13 @@
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
           "stockNote": "공식몰 품절과 화해 판매처 일시 품절, 글로우픽 단종 표기가 상충. 국내 공식 단종 근거 미확인.",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 507,
-          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+          "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         },
         {
           "id": "listed:610ad82364c6cdcac693eb28",
@@ -26422,9 +26442,13 @@
           "checkedAt": "2026-12-04",
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 507,
-          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646"
+          "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
+          "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+          "production": {
+            "status": "pending_daily_deploy"
+          }
         }
       ],
       "comparisonPending": [],
@@ -26434,9 +26458,11 @@
       "publication": {
         "pr": 507,
         "prHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
-        "ciStatus": "in_progress",
+        "ciStatus": "success",
         "workflowRunId": 47327370658,
-        "localTestCount": 187
+        "localTestCount": 187,
+        "localBuild": "success",
+        "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e"
       }
     },
     "리솔츠": {
@@ -26571,16 +26597,16 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-04T11:43:06.263Z",
+    "checkedAt": "2026-12-04T11:45:53.321Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
-    "newlyMerged": 0,
+    "mainCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+    "newlyMerged": 6,
     "productionVerified": 0,
     "deploymentStatus": "skipped_less_than_6h_since_latest_production_request",
     "newPr": 507,
     "newPrHead": "5d286a54b83d19ced2b42450df393e1c33f8a646",
-    "newPrStatus": "open",
+    "newPrStatus": "merged",
     "newlySubmitted": 6,
     "latestReadyProductionCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "latestReadyProductionAt": "2026-12-04T06:14:21.167Z",
@@ -26608,7 +26634,7 @@
       "로우퀘스트 에키네시아 토너 패드 60매",
       "록시땅 꺄드 에너자이징 페이스 플루이드 50ml"
     ],
-    "nextProductionPending": 54,
+    "nextProductionPending": 60,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -26633,15 +26659,15 @@
       "earliestAt": "2026-12-04T12:14:21.167Z",
       "verifiedCandidate": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
       "verifiedCandidateWorkflowRunId": 47319690494,
-      "latestObservedMain": "5bbc2648bfac464d9492174bdfc585bcab4e3b16",
-      "latestObservedMainWorkflowRunId": 47319690494,
-      "latestObservedMainCiStatus": "success"
+      "latestObservedMain": "f1f5783cc29115485b66f304896f29b3c2799b9e",
+      "latestObservedMainWorkflowRunId": 47328062851,
+      "latestObservedMainCiStatus": "in_progress"
     },
     "aliasDeploymentId": "dpl_ED3Q3b5oTzsmphxPDhxosUFkgJzV",
     "aliasCommit": "d3a74bd731879f5331cabb9260b886b8075edae1",
     "aliasCheckedAt": "2026-12-04T11:43:06.263Z",
     "workflowRunId": 47327370658,
-    "mergeCommit": null
+    "mergeCommit": "f1f5783cc29115485b66f304896f29b3c2799b9e"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -26657,7 +26683,7 @@
     "identityPending": 0,
     "pr": 507,
     "nextBrandKey": "리얼베리어",
-    "merged": 0,
+    "merged": 6,
     "production": 0,
     "workflowRunId": 47327370658
   }
