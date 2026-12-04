@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:51:51.000Z",
+  "updatedAt": "2026-12-04T20:59:38.000Z",
   "catalogCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:249",
@@ -12271,12 +12271,12 @@
     }
   ],
   "counts": {
-    "searchEligible": 8116,
+    "searchEligible": 8117,
     "verifiedInMain": 391,
-    "pendingInMain": 7725,
+    "pendingInMain": 7726,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "b19193f103dd71df230c702db316032bc3eb3da9",
+  "catalogCountCommit": "764b101c0e2a8ec51c499be63bbb84331fbb60f1",
   "lastBatch": {
     "newVerified": 4,
     "reused": 0,
@@ -12381,5 +12381,22 @@
       "evidenceUrl": "https://www.aestura.com/web/product/view.do?prdSeq=1101"
     },
     "lookup:aperire:58"
-  ]
+  ],
+  "publicationPipelineVerification": {
+    "status": "reproduced_unresolved",
+    "firstObservedAt": "2026-12-04T20:59:38.000Z",
+    "failedRunId": 47370488774,
+    "artifactSourceRunId": 47309025515,
+    "patchPr": 541,
+    "patchHead": "013069a1f47e2c20060808fe1fcf8f4f242bc2a9",
+    "replayBase": "b19193f103dd71df230c702db316032bc3eb3da9",
+    "existingExactRecords": 325,
+    "baselineDroppedExisting": 62,
+    "baselineFailedFormulaTests": 60,
+    "patchDroppedExisting": 61,
+    "patchFailedFormulaTests": 59,
+    "rootCause": "게시 단계가 최신 full_formula_or_identity_unconfirmed을 사유 구분 없이 기존 정확 검수 레코드 제외 신호로 처리. 수정 PR 적용 후 빠진 61개는 ID, 이름, 제형, 용량, URL이 일치.",
+    "resolution": "미확인 응답과 실제 리뉴얼·식별 불일치 및 명시 보류를 분리하고, 기존 증빙이 사라지는 경우 게시 전에 중단하는 회귀 검증 필요.",
+    "repoDataLossObserved": false
+  }
 }
