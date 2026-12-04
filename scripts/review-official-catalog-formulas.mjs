@@ -255,6 +255,56 @@ export async function reviewOfficialFormulaPage(html, product, saved, robots, re
     { status: "verified_official_ingredient_image_unchanged" } : result;
 }
 
+// Prefer fresh formula work over re-fetching unchanged evidence; reserve capacity for rechecks.
+// This changes only ordering, never the official-source or recommendation evidence gates.
+export function selectFormulaReviewBatch(eligible, { verified, reports, newlyDiscovered, unfinished, allowed, batchLimit, hostLimit }) {
+  const batch = [];
+  const byHost = new Map();
+  const chosen = new Set();
+  const categories = new Set(["cleanser", "toner", "serum", "moisturizer", "sunscreen"]);
+  const rows = eligible.filter(({ product }) => categories.has(product.category) &&
+    !/클렌징\s*밤|\bcleansing[\s-]*balm\b/iu.test(product.name));
+  const savedMatches = product => {
+    const saved = verified[product.id];
+    return saved?.name === product.name && saved.volume === product.volume &&
+      saved.category === product.category && saved.sourceUrl === product.officialUrl &&
+      Array.isArray(saved.ingredients) && saved.ingredients.length > 0 &&
+      Number.isFinite(Date.parse(saved.checkedAt));
+  };
+  const reportReady = ({ product, url }) => {
+    const report = reports.get(product.id);
+    return report?.name === product.name && report.volume === product.volume &&
+      report.officialUrl === url.href && report.status === "formula_analysis_ready_for_review" &&
+      Array.isArray(report.ingredients) && report.ingredients.length > 0;
+  };
+  const fresh = rows.filter(row => !savedMatches(row.product) && !reportReady(row));
+  const freshIds = new Set(fresh.map(row => row.product.id));
+  const rechecks = rows.filter(row => !freshIds.has(row.product.id));
+  function add(rows, limit, perHost = hostLimit) {
+    for (const row of rows) {
+      if (batch.length >= limit) break;
+      if (chosen.has(row.product.id) || !allowed(row.url.href)) continue;
+      const key = row.url.hostname.toLowerCase().replace(/^(?:www|m)\./, "");
+      const group = byHost.get(key) ?? [];
+      if (group.length >= perHost) continue;
+      group.push(row);
+      byHost.set(key, group);
+      chosen.add(row.product.id);
+      batch.push(row);
+    }
+  }
+  // Resume interrupted work first. Reserve one quarter of remaining slots for rechecks.
+  add(rows.filter(row => unfinished.has(row.product.id)), batchLimit);
+  const freshLimit = batch.length + Math.ceil((batchLimit - batch.length) * 0.75);
+  // Half of fresh capacity initially goes to new listings, then fill from the oldest backlog.
+  const newLimit = batch.length + Math.ceil((freshLimit - batch.length) / 2);
+  add(fresh.filter(row => newlyDiscovered.has(row.product.id)), newLimit, Math.max(1, Math.floor(hostLimit / 2)));
+  add(fresh, freshLimit);
+  add(rechecks, batchLimit);
+  add(fresh, batchLimit);
+  return { batch, byHost, freshIds };
+}
+
 async function main(source, output, previousPath) {
   if (!source || !output) throw new Error("Provide a discovery snapshot and output path");
   const read = async path => JSON.parse(await readFile(path, "utf8"));
@@ -314,36 +364,12 @@ async function main(source, output, previousPath) {
     return !old || old.name !== product.name || (product.volume && old.volume !== product.volume) ||
       old.officialUrl !== product.officialUrl;
   }).map(product => product.id));
-  const needsFirstCheck = ({ product }) => newlyDiscovered.has(product.id) && !reports.get(product.id).attemptedAt;
-  const byHost = new Map();
-  const batch = [];
-  function addToBatch(rows, limit, hostLimit) {
-    for (const row of rows) {
-      if (batch.length >= limit) break;
-      if (batch.includes(row) || !gate.allowed(row.url.href)) continue;
-      const key = host(row.url.hostname);
-      if (!byHost.has(key)) byHost.set(key, []);
-      const group = byHost.get(key);
-      if (group.length >= hostLimit) continue;
-      group.push(row);
-      batch.push(row);
-    }
-  }
-  const pending = eligible.filter(({ product }) => {
-    const saved = verified[product.id];
-    return known.has(product.id) && !newlyDiscovered.has(product.id) &&
-      (!(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl) ||
-        !reports.get(product.id)?.productFitReview);
-  });
   const batchLimit = boundedInt(process.env.FORMULA_BATCH_LIMIT, 192, 768);
   const hostLimit = 12;
-  const priorityQuota = Math.floor(batchLimit / 2);
   const unfinished = new Set(previous.resume?.remaining ?? []);
-  addToBatch(eligible.filter(row => unfinished.has(row.product.id)), batchLimit, hostLimit);
-  addToBatch(pending, priorityQuota, hostLimit / 2);
-  addToBatch(eligible.filter(needsFirstCheck), Math.min(batchLimit, batch.length + priorityQuota), hostLimit);
-  addToBatch(pending, batchLimit, hostLimit);
-  addToBatch(eligible, batchLimit, hostLimit);
+  const { batch, byHost, freshIds } = selectFormulaReviewBatch(eligible, {
+    verified, reports, newlyDiscovered, unfinished, allowed: gate.allowed, batchLimit, hostLimit,
+  });
   const checkedAt = new Date().toISOString();
   const readSource = async (url, encoding = "utf8") => (await gate.request(url, headers => exec("curl", [
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
@@ -387,7 +413,7 @@ async function main(source, output, previousPath) {
   }));
   await checkpoint(snapshot());
   console.log(`${catalog.size - [...discontinued].filter(id => catalog.has(id)).length} active listings in review scope.`);
-  console.log(`${batch.filter(row => pending.includes(row) && !remaining.has(row.product.id)).length} existing unresolved listings rechecked.`);
+  console.log(`${batch.filter(row => freshIds.has(row.product.id) && !remaining.has(row.product.id)).length} fresh or unresolved formula candidates checked.`);
   console.log(`${batch.length - remaining.size} official product pages checked; ${batch.filter(({ product }) => !remaining.has(product.id) &&
     reports.get(product.id).status === "formula_analysis_ready_for_review").length} analyses ready for review.`);
 }
