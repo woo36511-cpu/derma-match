@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T19:50:50.000Z",
+  "updatedAt": "2026-12-04T19:57:12.000Z",
   "baseCommit": "121ce3e8265dd879361b1b4d506b7d21ab48caf2",
   "queue": [
     {
@@ -2385,8 +2385,8 @@
     "queue": 475,
     "brandsChecked": 132,
     "brandsFullyCovered": 0,
-    "newCandidates": 42,
-    "pendingPublication": 42
+    "newCandidates": 44,
+    "pendingPublication": 44
   },
   "brands": {
     "비오투름": {
@@ -33010,7 +33010,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:b60320015d9c7d5fcb602d1f",
@@ -33026,7 +33026,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:443eb8e7437e160219249d2c",
@@ -33042,7 +33042,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:f60b1e59b3d0e993ab1d328c",
@@ -33058,7 +33058,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         }
       ],
       "comparisonPending": [],
@@ -33068,9 +33068,9 @@
       ],
       "publication": {
         "pr": 539,
-        "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3",
+        "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8",
         "status": "pr_open",
-        "localTestCount": 80,
+        "localTestCount": 82,
         "localBuild": "success"
       }
     },
@@ -33083,7 +33083,7 @@
       "checkedAt": "2026-12-05",
       "status": "partial",
       "categories": {
-        "cleanser": "클렌저 1·2쪽 공개 목록과 제품 상세에서 7건 확인. 다음/마지막 신호는 있으나 3쪽 응답에 상품 행이 없어 최신 마지막 범위 미확인. 기존 올리브영 ID 5개 유지.",
+        "cleanser": "클렌저 1·2쪽 공개 목록과 제품 상세에서 7건 확인. 다음/마지막 신호는 있으나 3쪽 응답에 상품 행이 없어 최신 마지막 범위 미확인. 기존 올리브영 ID 5개 유지. 포어리스·오일폼 라인에서 클렌징 워터 1건과 오일폼 1건을 추가 확인해 합계 9건.",
         "toner": "토너·패드·미스트 1쪽에서 토너 4건, 얼굴용 미스트 2건 확인.",
         "serum": "세럼 유형 1–2쪽에서 앰플·에센스·세럼 13건 확인. 글루타치온 샷 두 버전 보류.",
         "moisturizer": "보습제 유형 1–2쪽의 크림 12건 확인. 기본·프리미엄 멜라토닌 및 반반 제형 일부 보류."
@@ -33161,6 +33161,69 @@
           "status": "partial",
           "lastPage": null,
           "reason": "공개 브랜드관 확인. 전체상품 행과 실제 마지막 페이지 미노출."
+        },
+        {
+          "url": "https://maxclinic.com/product/list.html?cate_no=246",
+          "scope": "공식 라인별 포어리스",
+          "indexedPages": [
+            1
+          ],
+          "status": "indexed_last_page_observed",
+          "listed": 4,
+          "lastPage": 1
+        },
+        {
+          "url": "https://maxclinic.com/product/list.html?cate_no=182",
+          "scope": "공식 라인별 오일폼",
+          "indexedPages": [
+            1,
+            2
+          ],
+          "status": "indexed_last_page_observed",
+          "listed": 17,
+          "lastPage": 2
+        },
+        {
+          "url": "https://maxclinic.com/product/list.html?cate_no=201",
+          "scope": "공식 라인별 멜라토닌",
+          "indexedPages": [
+            1,
+            2
+          ],
+          "status": "indexed_last_page_observed",
+          "listed": null,
+          "lastPage": 2,
+          "reason": "1쪽/2쪽 표시 전체 개수가 19/17로 달라 인덱스 시점 차이 확인"
+        },
+        {
+          "url": "https://maxclinic.com/product/list.html?cate_no=199",
+          "scope": "공식 라인별 시너지 BTX",
+          "indexedPages": [
+            1
+          ],
+          "status": "indexed_last_page_observed",
+          "listed": 2,
+          "lastPage": 1
+        },
+        {
+          "url": "https://maxclinic.com/product/list.html?cate_no=206",
+          "scope": "공식 라인별 세라메딕스",
+          "indexedPages": [
+            1
+          ],
+          "status": "indexed_last_page_observed",
+          "listed": 3,
+          "lastPage": 1
+        },
+        {
+          "url": "https://maxclinic.com/product/list.html?cate_no=266",
+          "scope": "공식 라인별 엑소좀 PDRN",
+          "indexedPages": [
+            1
+          ],
+          "status": "indexed_last_page_observed",
+          "listed": 4,
+          "lastPage": 1
         }
       ],
       "existingLookupIds": [
@@ -33185,7 +33248,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:e9538247a01f135f2e650c2b",
@@ -33201,7 +33264,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:6069554a534974bd92c9c912",
@@ -33217,7 +33280,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:5b92ae9dcd95df7d5dac3a59",
@@ -33233,7 +33296,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:b8786d24dbbda26ace7aae4b",
@@ -33249,7 +33312,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:990709df1d17f9da6fb3113a",
@@ -33265,7 +33328,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:87673dbbe679fd6d7ca39e07",
@@ -33280,7 +33343,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:ea62f7b511152b15cc156503",
@@ -33296,7 +33359,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:943b4959beda20209fa9a68c",
@@ -33312,7 +33375,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:e9b77bb29408c9b380fccfd7",
@@ -33328,7 +33391,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:7c44f9d71b003aa9f74fa5f0",
@@ -33344,7 +33407,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:c560a184738f074f8a9bfe47",
@@ -33360,7 +33423,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:1f0b26b29282ea40fb4f7d5d",
@@ -33376,7 +33439,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:b905f994d748c9194b7fe6ba",
@@ -33392,7 +33455,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:46b08f9d756b645f213f6f86",
@@ -33408,7 +33471,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:7267e62b6a35fd56cd031fdf",
@@ -33424,7 +33487,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:0ff176724a007201e7200735",
@@ -33440,7 +33503,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:7add8cdb9b4eab158ad80da0",
@@ -33456,7 +33519,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:6de78202e8e60b036cf140fb",
@@ -33472,7 +33535,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:4c0de283e3d0e7ddd4c5739a",
@@ -33488,7 +33551,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:e899129cad83c4ac1d2b7a8e",
@@ -33504,7 +33567,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:c99ae94cc58512855a07b32b",
@@ -33520,7 +33583,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:5131a4470f0e72699833e607",
@@ -33536,7 +33599,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:8212953e1e1f8710e1591379",
@@ -33552,7 +33615,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:4b3597a019ebb01a858d8394",
@@ -33568,7 +33631,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:15dc143baae4fb531748cf33",
@@ -33584,7 +33647,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:073769a0cdce4045fc2cf22e",
@@ -33600,7 +33663,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:fba71296f42cef6eefbe8eba",
@@ -33616,7 +33679,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:12c1af99ac7fbacff28f828f",
@@ -33632,7 +33695,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:a125b3af5c4db397c02004c7",
@@ -33648,7 +33711,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:2d5195c7db12918f82a03d7a",
@@ -33664,7 +33727,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:bf513f833627c198067ea240",
@@ -33680,7 +33743,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:ee51b7f33eb91012162e6a59",
@@ -33696,7 +33759,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:8ab8a192ea3b3c8c1ff10af1",
@@ -33712,7 +33775,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:3f2803cc039299a92c478889",
@@ -33728,7 +33791,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:f8dc4957f66cfe49bd20298d",
@@ -33744,7 +33807,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:6aa813e29426a57041db277f",
@@ -33760,7 +33823,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         },
         {
           "id": "listed:a15c56a618d505f91cf1630d",
@@ -33776,7 +33839,39 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "pr_open",
           "pr": 539,
-          "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3"
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
+        },
+        {
+          "id": "listed:b807bb0d0b27f51776621406",
+          "brand": "맥스클리닉",
+          "brandAlias": "MAXCLINIC",
+          "name": "맥스클리닉 포어리스 딥 클렌징 워터",
+          "category": "cleanser",
+          "volume": "400ml",
+          "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=246&display_group=1&product_no=1621",
+          "sourceProductId": "1621",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 539,
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
+        },
+        {
+          "id": "listed:bff8d0b3fd4f5b8d8c0d2bef",
+          "brand": "맥스클리닉",
+          "brandAlias": "MAXCLINIC",
+          "name": "맥스클리닉 골드캐비어 오일폼",
+          "category": "cleanser",
+          "volume": "110g",
+          "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=182&display_group=1&product_no=1399",
+          "sourceProductId": "1399",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 539,
+          "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8"
         }
       ],
       "comparisonPending": [
@@ -33872,14 +33967,14 @@
       "unconfirmed": [
         "공식몰 직접 접근 403",
         "전체상품 6–7쪽, 클렌저 마지막 상품 행",
-        "공식 라인별·고민별 하위 목록과 공개 사이트맵",
+        "고민별 하위 목록과 사이트맵 직접 접근. 공식 라인별 6개는 공개 인덱스 마지막 페이지까지 확인.",
         "올리브영 전체상품 마지막 페이지"
       ],
       "publication": {
         "pr": 539,
-        "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3",
+        "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8",
         "status": "pr_open",
-        "localTestCount": 80,
+        "localTestCount": 82,
         "localBuild": "success"
       }
     }
@@ -33893,9 +33988,9 @@
     "productionVerified": 0,
     "deploymentStatus": "skipped_vercel_retry_after",
     "newPr": 539,
-    "newPrHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3",
+    "newPrHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8",
     "newPrStatus": "open",
-    "newlySubmitted": 42,
+    "newlySubmitted": 44,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -33997,11 +34092,11 @@
       "맥",
       "맥스클리닉"
     ],
-    "newCandidates": 42,
+    "newCandidates": 44,
     "identityPending": 8,
-    "eligibleCandidates": 42,
+    "eligibleCandidates": 44,
     "pr": 539,
-    "prHead": "5a1c6f9d650a774a5e41b88e194e1c8452b542b3",
+    "prHead": "8a0745c6d9aec0cb4bf181c58d88626a973b7be8",
     "nextBrandKey": "메노킨",
     "merged": 0,
     "production": 0
