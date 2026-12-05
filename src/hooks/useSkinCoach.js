@@ -460,7 +460,7 @@ export function useSkinCoach() {
       : 0;
 
   const surveyUserContext = {
-    approvedExperience, experienceSkinProfile: surveyResult,
+    ...legacyRecommendationContext,
     mainConcern,
     level: surveyResult.hydrationLevel,
     careNeeds: adjustedSurveyCareNeeds,

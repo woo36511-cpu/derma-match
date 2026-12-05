@@ -1,0 +1,22 @@
+name: Serial Bioderma evidence verification
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/serialBioderma0050.test.mjs'
+      - 'scripts/qualification/evidence-batches/20261206-0050-bioderma-cleanser-moisturizer.json'
+      - 'src/data/catalogQualificationEvidence.json'
+      - 'src/data/verifiedRoutineFormulas.json'
+      - 'src/data/routineLookupExpansion.json'
+      - 'src/data/routineLookupProducts.json'
+      - '.github/workflows/serial-bioderma-0050.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/qualification/serialBioderma0050.test.mjs

@@ -1,3 +1,4 @@
+import { BasicCareApprovalOptions } from "../components/BasicCareApprovalOptions";
 import { RoutineRecheckNotice } from "../components/RoutineRecheckNotice";
 import { SurveyResultOverview } from "../components/SurveyResultOverview";
 import { SkinIssueGuideCard } from "../components/SkinIssueGuideCard";
@@ -20,6 +21,7 @@ export function SurveyResultScreen({
   setSurveyIndex,
   setStep,
   startSavedFeedback,
+  routineReview,
 }) {
   if (safety?.blocked) return <section className="max-w-3xl mx-auto space-y-6">
     <SymptomCareSummary assessment={symptomAssessment} />
@@ -41,6 +43,7 @@ export function SurveyResultScreen({
         <RoutinePlan products={surveyRoutine.products} retained={retained} slotReviews={slotReviews} onRegister={onRegister} userContext={surveyUserContext} />
       </div>
 
+      <BasicCareApprovalOptions safety={safety} context={surveyUserContext} routineReview={routineReview} retained={retained} slotReviews={slotReviews} onRegister={onRegister} routine={surveyRoutine} />
       {activeIssueGuide?.careLevel === "basic_care" && <SkinIssueGuideCard guide={activeIssueGuide} />}
       <div className="max-w-3xl mx-auto space-y-3">
         {!activeIssueGuide && surveyResult.solution.length > 0 && (
