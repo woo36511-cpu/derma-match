@@ -54,8 +54,19 @@ def namekey(s,p):
         if b and k.startswith(b): return k[len(b):]
     return k
 
+def catalog_title_volume(p):
+    # Use a single explicit ml/g in the catalog title only as comparison evidence.
+    # Do not change the stored product volume, and never apply this to retailer matches.
+    title=p.get('name') or ''
+    if p.get('volume') or re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필|묶음|더블',title,re.I): return set()
+    sizes=volumes(title)
+    return sizes if len(sizes)==1 and next(iter(sizes))[1] in ('ml','g') else set()
+
+def expected_volume(p,relaxed=False):
+    return volumes(p.get('volume','')) or (catalog_title_volume(p) if relaxed else set())
+
 def match(p,title,size='',allow_missing_volume=False):
-    expected=volumes(p.get('volume','')); observed=volumes(title)|volumes(size)
+    expected=expected_volume(p,allow_missing_volume); observed=volumes(title)|volumes(size)
     if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed): raise Hold('volume_missing_or_mismatch')
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
     keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
@@ -86,6 +97,10 @@ def page_key(url):
     # Compare explicit SKU metadata only; this does NOT add any network host permission.
     if sku and domain in ('maxclinic.com','maxclinic.co.kr'):
         domain='maxclinic.com'
+    # Same LINDSAY operator and exact SKU 2332 confirmed on both storefronts.
+    # Metadata comparison only; does not grant permission to fetch the alternate domain.
+    if sku and domain in ('lindsayshop.com','lindsay.co.kr'):
+        domain='lindsayshop.com'
     return (domain,sku or s.path+'?'+s.query)
 
 class Parser(HTMLParser):
@@ -142,7 +157,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if images:
             img=images[0]; img=img.get('url') or img.get('contentUrl') if isinstance(img,dict) else img
             if isinstance(img,str) and img:
-                missing=not (volumes(n.get('name',''))|volumes(str(n.get('size') or '')+' '+size))
+                missing=not p.get('volume') or not (volumes(n.get('name',''))|volumes(str(n.get('size') or '')+' '+size))
                 found.append((urljoin(url,img),n['name'],'jsonld_product_volume_pending' if missing else 'jsonld_product'))
     if len(set(found))==1: return found[0]
     if len(set(found))>1: raise Hold('product_identity_or_image_ambiguous')
@@ -153,16 +168,16 @@ def candidate(p,html,url,allow_missing_volume=False):
         if eligible:
             n=eligible[0]
             observed=volumes(str(n.get('name','')))|volumes(str(n.get('size','')))
-            if observed and observed!=volumes(p.get('volume','')): raise Hold('volume_missing_or_mismatch')
+            if observed and observed!=expected_volume(p,relaxed): raise Hold('volume_missing_or_mismatch')
             if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|리필',str(n.get('name','')),re.I): raise Hold('bundle_or_variant')
             if namekey(n.get('name',''),p)!=namekey(title,p): raise Hold('product_identity_or_image_ambiguous')
         match(p,title,size,allow_missing_volume=relaxed)
-        if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
+        if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
     if products: raise Hold('product_identity_or_image_ambiguous')
     title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
     match(p,title,size,allow_missing_volume=relaxed)
     if not img: raise Hold('no_representative_image')
-    return (urljoin(url,img),title,'og_volume_pending' if not (volumes(title)|volumes(size)) else 'og_manual_review')
+    return (urljoin(url,img),title,'og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'og_manual_review')
 
 class Redirect(HTTPRedirectHandler):
     def __init__(self,hosts): self.hosts=hosts
@@ -333,7 +348,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
 
-MATCHER_REVISION=6
+MATCHER_REVISION=7
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -343,7 +358,16 @@ def can_revisit(v,policy=None):
     diagnostic_retry=v.get('reason') in ('canonical_mismatch','image_host_or_placeholder') and v.get('matcherRevision',1)<5 and not v.get('diagnostic')
     d=v.get('diagnostic',{}); cfg=(policy or {}).get(v.get('identity',{}).get('brand'),{})
     scoped_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<6 and d.get('observedImageHost') and d.get('observedImagePath') and not cfg.get('collectionAccessDenied') and allowed_image('https://'+d['observedImageHost']+d['observedImagePath'],cfg))
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry) and v.get('attempts',0)<5
+    identity=v.get('identity',{})
+    title_retry=(v.get('reason') in ('volume_missing_or_mismatch','product_identity_or_image_ambiguous') and v.get('matcherRevision',1)<7
+        and bool(catalog_title_volume(identity)) and bool(explicit_sku(identity.get('officialUrl') or identity.get('listingUrl') or ''))
+        and not cfg.get('collectionAccessDenied'))
+    lindsay_retry=(v.get('reason')=='canonical_mismatch' and v.get('matcherRevision',1)<7 and identity.get('brand')=='린제이'
+        and not cfg.get('collectionAccessDenied') and d.get('canonicalHost') in ('lindsay.co.kr','www.lindsay.co.kr')
+        and isinstance(d.get('requestedPageKey'),list) and len(d['requestedPageKey'])==2
+        and d['requestedPageKey'][0]=='lindsayshop.com' and bool(d.get('canonicalSku'))
+        and d['canonicalSku']==d['requestedPageKey'][1])
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry) and v.get('attempts',0)<5
 
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

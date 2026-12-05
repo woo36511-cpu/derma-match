@@ -219,5 +219,30 @@ class Tests(unittest.TestCase):
             with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
             n[key]=original
 
+    def test_catalog_title_size_requires_exact_sku_and_stays_pending(self):
+        p={**P,'name':P['name']+' 50ml','volume':None}
+        self.assertEqual(candidate(p,html(),U,allow_missing_volume=True)[2],'jsonld_product_volume_pending')
+        with self.assertRaises(Hold): candidate(p,html(name='미나리 진정 세럼 100ml'),U,allow_missing_volume=True)
+        with self.assertRaises(Hold): candidate(p,html(),U,allow_missing_volume=False)
+        for title in ('미나리 진정 세럼 50ml 100ml','미나리 진정 세럼 50ml 더블 기획'):
+            self.assertFalse(catalog_title_volume({**p,'name':title}))
+        row={'reason':'volume_missing_or_mismatch','attempts':1,'matcherRevision':6,'identity':{**p,'listingUrl':U}}
+        self.assertTrue(can_revisit(row))
+        self.assertFalse(can_revisit({**row,'matcherRevision':7}))
+        self.assertFalse(can_revisit({**row,'attempts':5}))
+        self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'}))
+        self.assertFalse(can_revisit(row,{'라타플랑':{'collectionAccessDenied':True}}))
+
+    def test_lindsay_canonical_alias_metadata_only(self):
+        u='https://lindsayshop.com/product/detail.html?product_no=2332'
+        v='https://lindsay.co.kr/product/아줄렌크림/2332/'
+        self.assertEqual(page_key(u),page_key(v))
+        self.assertNotEqual(page_key(u),page_key(v.replace('2332','2333')))
+        self.assertFalse(allowed(v,{'lindsayshop.com'}))
+        row={'reason':'canonical_mismatch','attempts':1,'matcherRevision':6,'identity':{'brand':'린제이'},'diagnostic':{'requestedPageKey':['lindsayshop.com','2332'],'canonicalHost':'lindsay.co.kr','canonicalSku':'2332'}}
+        self.assertTrue(can_revisit(row))
+        self.assertFalse(can_revisit({**row,'matcherRevision':7}))
+        self.assertFalse(can_revisit({**row,'diagnostic':{**row['diagnostic'],'canonicalSku':'2333'}}))
+
 if __name__=='__main__': unittest.main()
 
