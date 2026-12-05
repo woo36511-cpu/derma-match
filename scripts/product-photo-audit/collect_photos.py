@@ -403,7 +403,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=7
+MATCHER_REVISION=8
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -412,7 +412,7 @@ def can_revisit(v,policy=None):
     old_matcher=(v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<3
     diagnostic_retry=v.get('reason') in ('canonical_mismatch','image_host_or_placeholder') and v.get('matcherRevision',1)<5 and not v.get('diagnostic')
     d=v.get('diagnostic',{}); cfg=(policy or {}).get(v.get('identity',{}).get('brand'),{})
-    scoped_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<6 and d.get('observedImageHost') and d.get('observedImagePath') and not cfg.get('collectionAccessDenied') and allowed_image('https://'+d['observedImageHost']+d['observedImagePath'],cfg))
+    scoped_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<MATCHER_REVISION and d.get('observedImageHost') and d.get('observedImagePath') and not cfg.get('collectionAccessDenied') and allowed_image('https://'+d['observedImageHost']+d['observedImagePath'],cfg))
     identity=v.get('identity',{})
     title_retry=(v.get('reason') in ('volume_missing_or_mismatch','product_identity_or_image_ambiguous') and v.get('matcherRevision',1)<7
         and bool(catalog_title_volume(identity)) and bool(explicit_sku(identity.get('officialUrl') or identity.get('listingUrl') or ''))
@@ -423,6 +423,27 @@ def can_revisit(v,policy=None):
         and d['requestedPageKey'][0]=='lindsayshop.com' and bool(d.get('canonicalSku'))
         and d['canonicalSku']==d['requestedPageKey'][1])
     return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry) and v.get('attempts',0)<5
+
+def hold_recovery_plan(state):
+    # Offline review queue: never an access bypass or automatic approval.
+    groups={}
+    for key,v in state.items():
+        if v.get('status')!='hold' or v.get('auditOnly'): continue
+        reason=v.get('reason','unknown')
+        if reason in ('robots_disallowed','http_403','http_401','redirect_not_allowed','redirect_requires_explicit_review'):
+            action='find_independently_permitted_exact_sku_source'
+        elif reason in ('name_mismatch','product_identity_or_image_ambiguous','volume_missing_or_mismatch','canonical_mismatch'):
+            action='compare_exact_sku_title_volume_and_official_alias_evidence'
+        elif reason in ('image_host_or_placeholder','placeholder_redirect','no_representative_image'):
+            action='verify_official_image_path_or_alternate_single_product_image'
+        elif reason in ('image_size_or_format','image_decode_failed','invalid_content_type','image_mime_mismatch'):
+            action='find_valid_same_sku_representative_image'
+        elif reason=='bundle_or_variant':
+            action='exclude_bundle_or_verify_separate_exact_single_sku'
+        else:
+            action='review_record_without_relaxing_validation'
+        groups.setdefault(action,[]).append({'id':key,'reason':reason,'attempts':v.get('attempts',0),'identity':v.get('identity',{}),'diagnostic':v.get('diagnostic',{}),'publicationAllowed':False})
+    return [{'action':k,'count':len(v),'rows':v} for k,v in sorted(groups.items())]
 
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
@@ -492,7 +513,7 @@ def run_locked(args):
         if prev.get('photoHealth'): v['photoHealth']=prev['photoHealth']
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

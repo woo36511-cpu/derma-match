@@ -294,3 +294,26 @@ class ExistingSourceFallbackTests(unittest.TestCase):
     def test_official_source_remains_preferred(self):
         p={**P,'officialUrl':U,'listingUrl':U.replace('113','114')}
         self.assertEqual(collection_source(p,{P['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
+
+
+class HoldRecoveryTests(unittest.TestCase):
+    def test_revision_seven_cdn_recovery_with_scoped_policy_only(self):
+        row={'reason':'image_host_or_placeholder','attempts':2,'matcherRevision':7,'identity':{'brand':'린제이'},'diagnostic':{'observedImageHost':'cafe24img.poxo.com','observedImagePath':'/rimsworld/web/product/big/a.jpg'}}
+        cfg={'page_hosts':['lindsayshop.com'],'image_path_prefixes':{'cafe24img.poxo.com':['/rimsworld/web/product/big/']}}
+        self.assertTrue(can_revisit(row,{'린제이':cfg}))
+        self.assertFalse(can_revisit(row,{}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':8},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'attempts':5},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'reason':'http_403'},{'린제이':cfg}))
+        self.assertFalse(can_revisit(row,{'린제이':{**cfg,'collectionAccessDenied':True}}))
+    def test_recovery_plan_preserves_all_holds_without_approval(self):
+        reasons=['robots_disallowed','http_403','redirect_not_allowed','name_mismatch','volume_missing_or_mismatch','product_identity_or_image_ambiguous','image_host_or_placeholder','image_size_or_format','bundle_or_variant']
+        state={str(i):{'status':'hold','reason':r,'attempts':2} for i,r in enumerate(reasons)}
+        state['audit']={'status':'hold','auditOnly':True}
+        state['candidate']={'status':'review_required'}
+        plan=hold_recovery_plan(state)
+        self.assertEqual(sum(x['count'] for x in plan),len(reasons))
+        self.assertEqual({r['reason'] for x in plan for r in x['rows']},set(reasons))
+        self.assertTrue(all(r['publicationAllowed'] is False for x in plan for r in x['rows']))
+        self.assertEqual(next(x for x in plan if x['action']=='find_independently_permitted_exact_sku_source')['count'],3)
