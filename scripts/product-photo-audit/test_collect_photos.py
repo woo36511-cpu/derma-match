@@ -136,5 +136,23 @@ class Tests(unittest.TestCase):
         self.assertFalse(can_revisit({**previous,'identity':{'volume':'50ml'}}))
         self.assertFalse(can_revisit({**previous,'reason':'robots_disallowed'}))
 
+    def test_canonical_diagnostics_preserve_conflicting_sku_hold(self):
+        page=html()+'<link rel="canonical" href="'+U.replace('113','114')+'">'
+        with self.assertRaises(Hold) as caught: candidate(P,page,U)
+        self.assertEqual(str(caught.exception),'canonical_mismatch')
+        self.assertEqual(failure(1,caught.exception)['diagnostic']['canonicalSku'],'114')
+    def test_diagnostic_retries_once_and_never_bypass_access_denial(self):
+        self.assertTrue(can_revisit({'reason':'canonical_mismatch','attempts':2,'matcherRevision':4}))
+        self.assertFalse(can_revisit({'reason':'canonical_mismatch','attempts':2,'matcherRevision':5,'diagnostic':{'canonicalSku':'114'}}))
+        self.assertFalse(can_revisit({'reason':'http_403','attempts':1,'matcherRevision':4}))
+    def test_unknown_image_host_records_evidence_without_fetching(self):
+        external='https://unknown.example/product.jpg'
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url!=U: raise AssertionError('unapproved image host fetched')
+                return (html(image=external).encode(),'text/html',url)
+        with self.assertRaises(Hold) as caught:
+            collect({**P,'listingUrl':U},{'라타플랑':{'page_hosts':['rataplan.co.kr']}},Mock(),set(),set())
+        self.assertEqual(failure(1,caught.exception)['diagnostic']['observedImageHost'],'unknown.example')
 if __name__=='__main__': unittest.main()
 
