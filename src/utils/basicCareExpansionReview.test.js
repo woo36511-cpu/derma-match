@@ -1,0 +1,109 @@
+// Review-only expansion audit. No catalog writes, no scores, no runtime activation.
+import {createHash} from "crypto";
+import formulas from "../data/verifiedRoutineFormulas.json";
+import evidence from "../data/catalogQualificationEvidence.json";
+import approvals from "../data/catalogRecommendationApprovals.json";
+import basic from "../data/basicCareRecommendationApprovals.json";
+import base from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import {products} from "../data/products";
+import qualificationListings from "./qualificationListings";
+import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
+import {isDiscontinued} from "./discontinuedProducts";
+import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
+import {getProductById} from "./productCatalog";
+
+const hash=f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
+const normalized=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
+const categories=["cleanser","toner","serum","moisturizer"];
+const caution=/향료|fragrance|parfum|리모넨|리날룰|limonene|linalool|시트랄|제라니올|유제놀|쿠마린|에탄올|변성알코올|alcohol denat|레티놀|레티날|retinoid|retinol|retinal|살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|벤조일퍼옥사이드|트라넥사믹|알파-알부틴|아스코빅애씨드|멘톨|캄파|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질).*(?:오일|oil)/iu;
+const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
+const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이드로제네이티드폴리\(C6-14올레핀\)|카프릴릭\/카프릭트라이글리세라이드|해바라기씨오일|하이드로제네이티드식물성오일|세테아릴알코올|스쿠알란|미네랄오일)$/u;
+const surfactant=/코코일|라우로일|미리스토일|베타인|글루코사이드|설포석시네이트|이세티오네이트|글루타메이트|타우레이트|설페이트|코코암포|아미노프로필/iu;
+const special=/클렌징\s*밤|cleansing\s*balm|패드|마스크|필링|스크럽|딥\s*클렌징|모공|미백|레티|여드름|트러블|팩\s*투\s*폼|클레이|떡솝|미스트|버블/iu;
+const alternateCleanser=/클렌징\s*오일|미셀라|클렌징\s*워터|클렌징\s*밀크|리무버/iu;
+const listingData=qualificationListings(base,expansion);
+const listingMap=new Map(listingData.products.map(p=>[p.id,p]));
+const discontinued=new Set((listingData.discontinued??[]).map(p=>p.id));
+const strictIds=new Set(approvals.map(p=>p.lookupId));
+const proposedIds=new Set(basic.records.filter(p=>p.status==="reviewed_basic").map(p=>p.lookupId));
+const dateOK=(v,now)=>{const d=Date.parse(v);return Number.isFinite(d)&&d<=now&&now-d<=90*86400000;};
+function inspect({id,f,p,e,existing,duplicate,alreadyProposed,excluded,now=Date.now()}){
+ const blocked=[],missing=[];
+ if(existing)blocked.push("existing_approval_or_hold");
+ if(duplicate)blocked.push("existing_catalog_alias_or_identity");
+ if(alreadyProposed)blocked.push("existing_basic_proposal");
+ if(excluded||!p||p.isAvailable===false||p.sourceMarket&&p.sourceMarket!=="KR")blocked.push("inactive_or_out_of_scope");
+ if(!f||!categories.includes(f.category))blocked.push("category_not_in_first_wave");
+ if(!f||!p||p.id!==id||p.name!==f.name||p.category!==f.category||!f.volume||p.volume!==f.volume||
+ p.officialUrl!==f.sourceUrl||!/^https:\/\//.test(f.sourceUrl)||!dateOK(f.checkedAt,now)||
+ !Array.isArray(f.ingredients)||!f.ingredients.length||f.ingredients.some(x=>typeof x!=="string"||!x.trim()))
+  blocked.push("unconfirmed_current_domestic_formula");
+ const h=f&&Array.isArray(f.ingredients)?hash(f):null;
+ if(!h||e?.lookupId!==id||e?.formulaHash!==h)missing.push("current_hash_evidence");
+ const fact=k=>{const x=e?.facts?.[k];return e?.lookupId===id&&e?.formulaHash===h&&x?.sourceType==="official_domestic_product_page"&&
+ x.verification==="reviewed"&&x.sourceUrl===f?.sourceUrl&&typeof x.quote==="string"&&x.quote.trim()&&dateOK(x.checkedAt,now)?x.value:null;};
+ if(fact("facialUse")!=="face")missing.push("official_face_use");
+ if(typeof fact("useDirections")!=="string"||!fact("useDirections").trim())missing.push("official_use_directions");
+ if(fact("role")!==(f?.category==="cleanser"?"cleansing":"hydration"))missing.push("official_basic_role");
+ if(/품절|단종|sold\s*out/i.test(String(e?.observations?.availability??"")))blocked.push("availability_unresolved");
+ if(special.test(f?.name??""))blocked.push("special_use_requires_separate_review");
+ if(f?.category==="cleanser"&&alternateCleanser.test(f.name))blocked.push("alternate_cleanser_format_requires_separate_review");
+ const ingredients=Array.isArray(f?.ingredients)?f.ingredients.filter(x=>typeof x==="string"):[];
+ const signals=ingredients.filter(x=>caution.test(x));
+ if(signals.length)blocked.push("ingredient_caution_unresolved");
+ if(f?.category==="cleanser"){
+  if(!ingredients.some(x=>surfactant.test(x)))missing.push("basic_cleansing_formula_support");
+ }else{
+  if(!ingredients.some(x=>humectant.test(x))||f?.hydrationSignal!==true)missing.push("basic_hydration_formula_support");
+  if(f?.category==="moisturizer"&&!ingredients.some(x=>emollient.test(x)))missing.push("basic_emollient_support");
+ }
+ return {id,name:f?.name,volume:f?.volume,category:f?.category,formulaHash:h,sourceUrl:f?.sourceUrl,blocked,missing,
+  status:blocked.length?"blocked":missing.length?"needs_evidence":"manual_basic_review_candidate",
+  unknown:["actual_tolerability","measured_finish",f?.category==="cleanser"?"post_rinse_comfort":"measured_hydration"],
+  approvalEffect:"none",productionEffect:"none",sensitivitySafe:false,hydrationLevel:null};
+}
+function actual(id,f){
+ const p=listingMap.get(id);
+ const resolved=getRoutineLookupProduct(id);
+ const canonical=getCanonicalRoutineProductId(id);
+ const duplicate=Boolean(getProductById(id)||!resolved||String(resolved.id)!==id||
+  (canonical!=null&&String(canonical)!==id)||products.some(x=>
+   normalized(x.name)===normalized(f.name)&&normalized(x.volume)===normalized(f.volume)));
+ return inspect({id,f,p,e:evidence[id],existing:strictIds.has(id),duplicate,
+  alreadyProposed:proposedIds.has(id),excluded:discontinued.has(id)||!p||Boolean(p&&(isDiscontinued(p)||getAdultFacialScopeIssue(p)))});
+}
+test("real catalog four-category basic-care review queue: no approval or fabricated score",()=>{
+ const before=JSON.stringify({formulas,evidence,approvals,basic});
+ const rows=Object.entries(formulas).filter(([,f])=>categories.includes(f.category)).map(([id,f])=>actual(id,f));
+ const counts=Object.fromEntries(categories.map(c=>[c,{total:0,blocked:0,needs_evidence:0,manual_basic_review_candidate:0}]));
+ for(const x of rows){counts[x.category].total++;counts[x.category][x.status]++;
+  expect(x.approvalEffect).toBe("none");expect(x.productionEffect).toBe("none");expect(x.hydrationLevel).toBeNull();expect(x.sensitivitySafe).toBe(false);
+  if(x.status==="manual_basic_review_candidate"){expect(x.blocked).toEqual([]);expect(x.missing).toEqual([]);expect(x.unknown).toContain("actual_tolerability");}
+ }
+ for(const id of ["lookup:etude:42424","lookup:etude:42452"]){
+  const x=rows.find(r=>r.id===id);if(x)expect(x.blocked).toContain("existing_catalog_alias_or_identity");
+ }
+ const aestura=rows.find(r=>r.id==="lookup:aestura:1117");if(aestura)expect(aestura.blocked).toContain("existing_basic_proposal");
+ expect(JSON.stringify({formulas,evidence,approvals,basic})).toBe(before);
+ console.log("BASIC_CARE_EXPANSION_REVIEW "+JSON.stringify({counts,candidates:rows.filter(x=>x.status==="manual_basic_review_candidate"),
+  missingCounts:Object.fromEntries([...new Set(rows.flatMap(x=>x.missing))].map(k=>[k,rows.filter(x=>!x.blocked.length&&x.missing.includes(k)).length]))}));
+});
+test("hypothetical research candidates never grant approval; wrong formula, prior hold, contraindication and missing use fail closed",()=>{
+ const id="lookup:test:1",sourceUrl="https://example.com/item",now=Date.parse("2026-12-06T12:00:00Z"),checkedAt="2026-12-05T00:00:00Z";
+ for(const category of categories){
+  const f={name:"일반 기초 제품",category,volume:"100ml",sourceUrl,checkedAt,hydrationSignal:true,ingredients:category==="cleanser"?["정제수","소듐코코일글리시네이트"]:["정제수","글리세린","스쿠알란"]};
+  const p={id,name:f.name,category,volume:f.volume,officialUrl:sourceUrl};
+  const facts=Object.fromEntries(Object.entries({facialUse:"face",useDirections:"얼굴에 사용",role:category==="cleanser"?"cleansing":"hydration"}).map(([k,value])=>[k,{value,sourceUrl,checkedAt,sourceType:"official_domestic_product_page",verification:"reviewed",quote:"synthetic fixture"}]));
+  const e={lookupId:id,formulaHash:hash(f),facts};
+  const args={id,f,p,e,now};
+  expect(inspect(args).status).toBe("manual_basic_review_candidate");
+  expect(inspect({...args,existing:true}).status).toBe("blocked");
+  expect(inspect({...args,duplicate:true}).status).toBe("blocked");
+  expect(inspect({...args,excluded:true}).status).toBe("blocked");
+  expect(inspect({...args,e:{...e,formulaHash:"stale"}}).status).toBe("needs_evidence");
+  expect(inspect({...args,e:{...e,facts:{...facts,useDirections:null}}}).status).toBe("needs_evidence");
+  expect(inspect({...args,f:{...f,ingredients:[...f.ingredients,"향료"]}}).status).toBe("blocked");
+  expect(inspect(args).productionEffect).toBe("none");
+ }
+});
