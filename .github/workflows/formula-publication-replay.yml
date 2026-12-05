@@ -1,0 +1,104 @@
+name: Formula publication replay (read only)
+on:
+  push:
+    branches: [dearsince/formula-publication-recovery-20261205]
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/formula-publication-replay.yml'
+      - 'scripts/publish-brand-search-snapshot.mjs'
+      - 'scripts/publish-survey-formulas.mjs'
+      - 'scripts/publish-survey-formulas.test.mjs'
+      - 'src/utils/publishedRoutineFormula.test.js'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    if: github.repository == 'woo36511-cpu/derma-match'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reconcile current main locally only
+        run: |
+          set -euo pipefail
+          git config user.name 'publication-replay'
+          git config user.email 'publication-replay@users.noreply.github.com'
+          git merge --no-commit --no-ff origin/main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Restore current successful discovery snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          test -n "$previous"
+          echo "Replay snapshot run: $previous"
+          gh run download "$previous" --name official-brand-discovery --dir discovery
+          gh run download "$previous" --name official-formula-review --dir formula
+          test -s discovery/official-brand-discovery.json
+          test -s formula/official-formula-review.json
+      - name: Archive safety regression
+        run: node --test scripts/publish-survey-formulas.test.mjs
+      - name: Replay publication without any repository writes
+        run: |
+          set -euo pipefail
+          cp src/data/verifiedRoutineFormulas.json "$RUNNER_TEMP/formula-before.json"
+          node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
+          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          cp src/data/formulaRecheckArchive.json "$RUNNER_TEMP/formula-history.json"
+          node --input-type=module - <<'JS'
+          import fs from 'node:fs';
+          const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-before.json'));
+          const after=JSON.parse(fs.readFileSync('src/data/verifiedRoutineFormulas.json'));
+          const missing=Object.keys(before).filter(id=>!Object.hasOwn(after,id));
+          const catalog=JSON.parse(fs.readFileSync('src/data/routineLookupExpansion.json'));
+          const base=JSON.parse(fs.readFileSync('src/data/routineLookupProducts.json'));
+          const report=JSON.parse(fs.readFileSync('formula/official-formula-review.json'));
+          const products=new Map([...catalog.products,...base.products].map(p=>[p.id,p]));
+          const discontinued=new Set((catalog.discontinued||[]).map(x=>x.id));
+          const diagnostics=missing.map(id=>{
+            const p=products.get(id),s=before[id],r=report.products?.[id];
+            const changed=p?['name','volume','category'].filter(k=>p[k]!==s[k]):['missing_listing'];
+            if(p&&p.officialUrl!==s.sourceUrl)changed.push('officialUrl');
+            return {id,changed,discontinued:discontinued.has(id),market:p?.sourceMarket||'KR',reviewStatus:r?.status||'missing',reviewAttemptedAt:r?.attemptedAt||null,savedCheckedAt:s.checkedAt,reviewIdentityMatched:!!p&&r?.name===p.name&&r?.volume===p.volume&&r?.officialUrl===p.officialUrl,formulaChanged:r?.formulaChanged===true};
+          });
+          const groups={};
+          for(const d of diagnostics){const k=d.discontinued?'discontinued':d.changed.length?'listing_identity_changed':d.reviewStatus;groups[k]=(groups[k]||0)+1;}
+          console.log(JSON.stringify({before:Object.keys(before).length,after:Object.keys(after).length,missing:missing.length,groups,diagnostics}));
+          // Keep historical evidence for targeted rechecks; never use this archive for recommendations.
+          const pending=Object.fromEntries(diagnostics.map(d=>[d.id,{previousVerified:before[d.id],recheck:d,eligibleForAutomaticApproval:false}]));
+          fs.writeFileSync(process.env.RUNNER_TEMP+'/formula-recheck-pending.json',JSON.stringify({source:'publication-replay',before:Object.keys(before).length,after:Object.keys(after).length,pending},null,2)+'\n');
+          const archive=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-history.json'));
+          for(const id of missing){const row=archive.products[id];if(!row||row.currentlyActive||row.eligibility!=='review_only'||!Object.values(row.versions).some(v=>JSON.stringify(v.previousVerified)===JSON.stringify(before[id])))throw new Error('Historical evidence missing: '+id);}
+          // Expected safety holds are not a data-loss failure once exact historical evidence is verified.
+          // Fail on unrelated disappearance or identity drift; full regression and build still run.
+          if(diagnostics.some(d=>!d.discontinued&&(d.changed.length||d.reviewStatus!=="full_formula_or_identity_unconfirmed"||!d.reviewIdentityMatched))) process.exitCode=1;
+          JS
+      - name: Formula and catalog regression
+        env:
+          CI: 'true'
+        run: |
+          node --test scripts/official-routine-catalog.test.mjs
+          npm run test:db
+          npm run test:auth
+          npm test -- --watchAll=false --runInBand
+          npx eslint src --max-warnings 0
+          npm run build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: formula-recheck-pending-review-only
+          path: |
+            ${{ runner.temp }}/formula-recheck-pending.json
+            ${{ runner.temp }}/formula-history.json
+          if-no-files-found: warn
+          retention-days: 30
