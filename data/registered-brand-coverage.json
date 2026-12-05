@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T06:02:07Z",
-  "baseCommit": "f56befed9f053c7371a946833f33d0bfc5494e45",
+  "updatedAt": "2026-12-05T06:51:38.000Z",
+  "baseCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "미닉",
+  "nextBrandKey": "미프",
   "counts": {
     "queue": 475,
-    "brandsChecked": 152,
+    "brandsChecked": 154,
     "brandsFullyCovered": 0,
-    "newCandidates": 10,
+    "newCandidates": 3,
     "pendingPublication": 0
   },
   "brands": {
@@ -40922,20 +40922,294 @@
         "productionStatus": "pending_verified_merge_and_window",
         "mergeCommit": "f56befed9f053c7371a946833f33d0bfc5494e45"
       }
+    },
+    "미닉": {
+      "brand": "미닉",
+      "aliases": [
+        "MINIC"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 전제품·스킨케어·퍼펙트 진정 라인 및 올리브영 마지막 페이지 대조. 공식 42 원 스텝 클렌저 200ml 누락. 공식 100 딥 클린 클레이 모공 클렌저 150ml는 기존 ID 유지.",
+        "toner": "공식 전제품·스킨케어·노세범 수분 라인 끝까지 대조. 공식 60 수분 토너 200ml 누락. 공식 62는 토너·젤로션 묶음.",
+        "serum": "공식 전제품·스킨케어 및 양쪽 라인, 올리브영 브랜드관 마지막까지 독립 세럼·앰플·에센스 단품 미발견.",
+        "moisturizer": "공식 전제품·스킨케어 및 라인, 올리브영 대조. 공식 61 수분 젤로션 80ml 누락. 진정 장벽크림 80ml는 기존 진정 크림과 같은 라인·용량으로 ID 유지. 커버 로션은 색조."
+      },
+      "sources": [
+        {
+          "url": "https://minic.store/product/list.html?cate_no=24",
+          "scope": "공식 전제품",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            12,
+            6
+          ]
+        },
+        {
+          "url": "https://minic.store/product/list.html?cate_no=60",
+          "scope": "공식 스킨케어",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://minic.store/product/list.html?cate_no=63",
+          "scope": "공식 노세범 수분",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://minic.store/product/list.html?cate_no=65",
+          "scope": "공식 퍼펙트 진정",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://minic.store/product/list.html?cate_no=29",
+          "scope": "공식 커버로션 기획·본품 구성 대조",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://minic.store/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "status": "checked",
+          "listedUrls": 33,
+          "listedProductUrls": 20
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A016998",
+          "scope": "올리브영 브랜드관 전체",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            13
+          ]
+        },
+        {
+          "url": "https://www.musinsa.com/brand/minic?gf=A",
+          "scope": "기존 카탈로그 출처인 무신사의 미닉 브랜드숍",
+          "status": "access_blocked",
+          "httpStatus": 403,
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/products/5524208",
+          "scope": "원 스텝 클렌저 30ml 판매 단위 대조",
+          "status": "access_blocked",
+          "httpStatus": 403
+        }
+      ],
+      "existingLookupIds": [
+        "listed:22f3366bee2962aedeeb562e",
+        "listed:0f140ba39ec8abd93d8b1f70"
+      ],
+      "unconfirmed": [
+        "무신사 브랜드숍 전체 및 국내 유통처 추가 범위. 무신사 브랜드숍과 30ml 상세 직접 접근 403, 재시도 없음.",
+        "자료 검색의 무신사 150ml 다입·증정 기획은 동일 본품으로 신규 집계하지 않음."
+      ],
+      "candidates": [
+        {
+          "id": "listed:65c93560be351aec02a5e56a",
+          "name": "미닉 퍼펙트 콜라드 그린 진정 원 스텝 클렌저",
+          "brand": "미닉",
+          "brandAlias": "MINIC",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://minic.store/product/detail.html?product_no=42",
+          "sourceProductId": "42",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 579,
+          "prHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
+          "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8"
+        },
+        {
+          "id": "listed:3d8f873577b285dc08ecd69c",
+          "name": "미닉 노세범 블루 캐모마일 수분 토너",
+          "brand": "미닉",
+          "brandAlias": "MINIC",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://minic.store/product/detail.html?product_no=60",
+          "sourceProductId": "60",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 579,
+          "prHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
+          "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8"
+        },
+        {
+          "id": "listed:7f12a602b142a638b6d6c190",
+          "name": "미닉 노세범 블루 캐모마일 수분 젤로션",
+          "brand": "미닉",
+          "brandAlias": "MINIC",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://minic.store/product/detail.html?product_no=61",
+          "sourceProductId": "61",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 579,
+          "prHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
+          "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8"
+        }
+      ],
+      "scopeExcluded": [
+        {
+          "name": "퍼펙트 콜라드 그린 진정 올인원 200ml",
+          "sourceProductId": "19",
+          "sourceUrl": "https://minic.store/product/detail.html?product_no=19",
+          "reason": "공식 단독 분류가 올인원으로 네 품목 중 얼굴 보습로션에 직접 연결할 근거 미확인."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "미닉 퍼펙트 콜라드 그린 진정 메이크업 선크림 원 스텝 클렌저 30ml",
+          "brand": "미닉",
+          "category": "cleanser",
+          "volume": "30ml",
+          "sourceProductId": "5524208",
+          "sourceUrl": "https://www.musinsa.com/products/5524208",
+          "checkedAt": "2026-12-05",
+          "reason": "공식몰 판매 본품은 200ml 확인. 공개 검색은 별도 30ml 상품명을 표시하지만 상세 403으로 정규 단독 판매, 증정·체험용 여부와 용량 버전 연결을 직접 대조하지 못함.",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        }
+      ],
+      "publication": {
+        "pr": 579,
+        "prHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
+        "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
+        "status": "merged",
+        "ciStatus": "success",
+        "workflowRunId": 47490742651,
+        "localTestCount": 27,
+        "localBuild": "success",
+        "productionStatus": "pending_window"
+      }
+    },
+    "미샤": {
+      "brand": "미샤",
+      "aliases": [
+        "MISSHA"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "올리브영 공개 전체 19개에서 신규 세안 단품 미확인. 공식몰 클렌징 목록 마지막 페이지 미확인.",
+        "toner": "올리브영 앰플 패드 1건 확인. 공식몰의 톤업 210g·80매 표기와 동일 버전으로 연결되지 않아 제품 대조 대기.",
+        "serum": "올리브영 비타비 PDRN 30ml·비타씨 앰플 40ml 기존 ID 확인. 공식몰 앰플·에센스 전체 미확인.",
+        "moisturizer": "올리브영 브랜드관 성인 얼굴 보습제 단품 미확인. 공식몰 로션·크림·남성 케어 전체 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.ableshop.kr/brand/missha",
+          "scope": "국내 공식 브랜드관",
+          "status": "access_blocked",
+          "httpStatus": 403,
+          "lastPage": null
+        },
+        {
+          "url": "https://www.ableshop.kr/product/goods/main?disCateId=20000101&brndId=1",
+          "scope": "공식 클렌징·토너·앰플·로션·크림으로 이어지는 스킨케어 분류",
+          "status": "access_blocked",
+          "httpStatus": 403,
+          "lastPage": null
+        },
+        {
+          "url": "https://www.ableshop.kr/robots.txt",
+          "scope": "공식 공개 사이트맵 경로 확인",
+          "status": "access_blocked",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003266",
+          "scope": "올리브영 브랜드관 전체",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            19
+          ]
+        }
+      ],
+      "existingLookupIds": [
+        "listed:9f8d23202d4c3751528cff0b",
+        "listed:118fe3a85504b189de40f72a"
+      ],
+      "comparisonPending": [
+        {
+          "name": "미샤 비타씨 플러스 잡티씨 앰플 패드",
+          "brand": "미샤",
+          "category": "toner",
+          "sourceProductId": "A000000160785",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000160785",
+          "officialComparisonUrl": "https://www.ableshop.kr/product/goods/main?disCateId=20000125",
+          "reason": "공식몰이 210g·80매 톤업으로 표기. 올리브영 ID의 국내 본품 용량과 리뉴얼 동일성 직접 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        }
+      ],
+      "unconfirmed": [
+        "에이블샵 공식 상품 목록, 각 카테고리와 사이트맵. 공개 검색 자료의 스킨케어 브랜드 필터 표기 145는 조사 대상 수나 누락 수로 확정할 수 없음."
+      ],
+      "nextAction": "공식 상품 목록 및 사이트맵의 공개 접근이 가능해지면 전체·카테고리 종점부터 확인. 또는 이미 허용된 판매처의 다른 브랜드관 및 본품 표시로 미확인 범위를 보완."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T06:02:07Z",
+    "checkedAt": "2026-12-05T06:51:38.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "f56befed9f053c7371a946833f33d0bfc5494e45",
-    "newlyMerged": 10,
+    "mainCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
+    "newlyMerged": 3,
     "productionVerified": 0,
     "deploymentStatus": "skipped_existing_request_and_six_hour_interval",
-    "newPr": 576,
-    "newPrHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2",
+    "newPr": 579,
+    "newPrHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
     "newPrStatus": "merged",
-    "newlySubmitted": 10,
+    "newlySubmitted": 3,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -40960,7 +41234,7 @@
       "APLB PDRN 비타민C 앰플 세럼 40ml 국내 전성분 확인",
       "르뮤 검색 23개 확인"
     ],
-    "nextProductionPending": 41,
+    "nextProductionPending": 44,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -40980,9 +41254,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T05:41:00Z",
-    "workflowRunId": 47486219994,
-    "mergeCommit": "f56befed9f053c7371a946833f33d0bfc5494e45",
+    "aliasCheckedAt": "2026-12-05T06:51:38.000Z",
+    "workflowRunId": 47490742651,
+    "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
     "productionFormulaBatchVerified": 51,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -41002,7 +41276,7 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "f56befed9f053c7371a946833f33d0bfc5494e45",
+    "latestUnpublishedMain": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
@@ -41255,7 +41529,21 @@
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-05T08:52:26.452Z",
-    "newProductionRequested": false
+    "newProductionRequested": false,
+    "productionFormula": 0,
+    "nextFormulaPending": 19,
+    "eligibleMainBeforeMerge": {
+      "commit": "f56befed9f053c7371a946833f33d0bfc5494e45",
+      "workflowRunId": 47486763715,
+      "regression": "success",
+      "build": "success"
+    },
+    "currentMainWorkflow": {
+      "commit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
+      "workflowRunId": 47491077431,
+      "status": "queued",
+      "conclusion": null
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -41263,21 +41551,27 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "뮤스템",
-      "미구하라"
+      "미닉",
+      "미샤"
     ],
-    "newCandidates": 10,
-    "eligibleCandidates": 10,
-    "identityPending": 6,
-    "pr": 576,
-    "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2",
-    "nextBrandKey": "미닉",
-    "merged": 10,
+    "newCandidates": 3,
+    "eligibleCandidates": 3,
+    "identityPending": 2,
+    "pr": 579,
+    "prHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
+    "nextBrandKey": "미프",
+    "merged": 3,
     "production": 0,
     "productionFormula": 0,
-    "workflowRunId": 47486219994,
+    "workflowRunId": 47490742651,
     "existingCorrectionsMerged": 0,
-    "checkedPercent": 32,
-    "totalUnpublishedFormula": 19
+    "checkedPercent": 32.4,
+    "totalUnpublishedFormula": 19,
+    "totalUnpublishedSearch": 44,
+    "checkedQueueCommit": "f56befed9f053c7371a946833f33d0bfc5494e45",
+    "blockedSources": [
+      "미샤 에이블샵 공식몰 HTTP 403",
+      "미닉 무신사 브랜드숍 HTTP 403"
+    ]
   }
 }
