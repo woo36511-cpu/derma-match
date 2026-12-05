@@ -1,3 +1,4 @@
+import { getExperienceComparisonListings } from "../utils/routineLookup";
 import { useEffect,useState } from "react";
 import { DetailDisclosure } from "./DetailDisclosure";
 import { canShowProvisional,findProvisionalCareCandidates } from "../utils/provisionalCareCandidates";
@@ -16,7 +17,7 @@ export function ProvisionalCareCandidates({context,level,retained,slotReviews,on
     if (!requested || !allowed) return undefined;
     let current=true;
     setResult(null);
-    findProvisionalCareCandidates({listings,formulas,approvals,evidence,loadExperience:loadProductExperienceFit,skinProfile,context,level,retained,slotReviews})
+    findProvisionalCareCandidates({listings:getExperienceComparisonListings(listings,approvals,context),formulas,approvals,evidence,loadExperience:loadProductExperienceFit,skinProfile,context,level,retained,slotReviews})
       .then(rows=>{if(current)setResult({context,level,rows});})
       .catch(()=>{if(current)setResult({context,level,rows:[]});});
     return ()=>{current=false;};

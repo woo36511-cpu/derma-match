@@ -31,3 +31,12 @@ test("approved fit uses only eligible exact linked product and fresh matching ag
   expect(getApprovedExperienceFit(product,{eligible:true},3,{...ctx,reactionProductId:product.id},now)).toBe(0);
   expect(getApprovedExperienceFit(product,{eligible:true},3,ctx,now+3*3600000)).toBe(0);
 });
+
+test("listed reference is eligible only with an exact reviewed formula; existing alias wins if identical",()=>{
+  const listed="listed:4a1746fcbf0c2a0dbbe98e18";
+  const product={...p,id:listed,legacyLookupIds:[]};
+  expect(getCatalogExperienceReference(product,{[listed]:f},now)).toEqual({id:listed,formula:f});
+  expect(getCatalogExperienceReference({...product,legacyLookupIds:[id]},{[id]:f,[listed]:f},now)).toEqual({id,formula:f});
+  expect(getCatalogExperienceReference({...product,legacyLookupIds:[id]},{[id]:f,[listed]:{...f,checkedAt:"2026-12-03"}},now)).toBeNull();
+  expect(getCatalogExperienceReference({...product,evidence:{}},{[listed]:f},now)).toBeNull();
+});

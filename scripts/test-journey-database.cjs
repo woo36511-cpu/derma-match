@@ -226,6 +226,38 @@ async function main() {
     await refreshFit();
     assert.equal((await db.query("select * from public.product_experience_fit")).rows.length,0,"withdrawal removes cohort when sample falls below 20");
 
+    await db.exec(fs.readFileSync("supabase/migrations/20261205123100_listed_product_experience_ids.sql","utf8"));
+    const listedFit={...fitProduct,product_id:"listed:4a1746fcbf0c2a0dbbe98e18"};
+    const readListedFit=()=>db.query("select * from public.product_experience_fit where product_id=$1",[listedFit.product_id]);
+    await asUser(alice);
+    await assert.rejects(saveV2(alice,{...listedFit,product_id:"listed:invalid"}),{code:"23514"});
+    await assert.rejects(saveV2(bob,listedFit),{code:"42501"});
+    await saveV2(alice,{...listedFit,catalog_formula_hash:null,catalog_formula_checked_at:null});
+    await db.exec("reset role");
+    await refreshFit();
+    assert.equal((await readListedFit()).rows.length,0);
+    for(let i=1;i<=19;i++){
+      await asUser(fixtureId(i));
+      await saveV2(fixtureId(i),listedFit);
+    }
+    await asUser(fixtureId(1));
+    await saveV2(fixtureId(1),listedFit);
+    await db.exec("reset role");
+    await refreshFit();
+    assert.equal((await readListedFit()).rows.length,0,"19 distinct consented accounts; repeat submission does not count");
+    await asUser(alice);
+    await saveV2(alice,listedFit);
+    await db.exec("reset role");
+    await refreshFit();
+    assert.equal((await readListedFit()).rows.length,1);
+    assert.equal((await readListedFit()).rows[0].moisture_signal,1);
+    await asUser(alice);
+    await withdrawProducts(alice);
+    await db.exec("reset role");
+    await refreshFit();
+    assert.equal((await readListedFit()).rows.length,0);
+    await db.query("delete from public.recheck_product_experiences where product_id=$1",[listedFit.product_id]);
+
     const daysAgo = days => new Date(Date.now() - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({
       id, type: "feedback", source: "moisturizer_observation", assessmentOnly: true,

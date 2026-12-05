@@ -1,0 +1,29 @@
+name: Listed experience database and build
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/services/productExperience*'
+      - 'src/utils/*Experience*'
+      - 'src/utils/routineLookup.js'
+      - 'src/components/ProvisionalCareCandidates.jsx'
+      - 'scripts/test-journey-database.cjs'
+      - 'supabase/migrations/**'
+      - '.github/workflows/listed-experience-regression.yml'
+permissions:
+  contents: read
+jobs:
+  experience-db-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run test:db
+      - run: npm run build
+        env:
+          CI: 'true'
