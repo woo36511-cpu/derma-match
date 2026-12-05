@@ -10,6 +10,7 @@ import { isDiscontinued } from "./discontinuedProducts";
 import { browserFingerprint } from "./provisionalCareCandidates";
 import { getRoutineLookupProduct } from "./routineLookup";
 import { getProductById } from "./productCatalog";
+import { relatedBasicCareApprovalConflict } from "./relatedBasicCareApprovalConflict";
 
 export const hasReviewedBasicCareRecords = registry.records.some(r=>r.status==="reviewed_basic");
 
@@ -73,6 +74,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    !f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||
    f.hydrationSignal!==true||e.lookupId!==id||e.formulaHash!==r.formulaHash||
    /품절|단종|sold\s*out/i.test(String(e.observations?.availability??'')))continue;
+  if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;
   const fact=k=>{const x=e.facts?.[k];return x?.sourceType==='official_domestic_product_page'&&x.verification==='reviewed'&&

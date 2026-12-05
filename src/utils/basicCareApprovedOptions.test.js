@@ -60,3 +60,11 @@ test("real Aestura recommendation keeps exact SKU and formula in existing-produc
   expect(getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}})).toEqual([]);
  }finally{clock.mockRestore();}
 });
+
+
+test("related held pack size blocks an otherwise eligible independent basic product",async()=>{
+ const id="lookup:aestura:1117",f=formulas[id];
+ const prior={lookupId:"lookup:aestura:historical-pack-fixture",name:f.name,brand:"에스트라",category:"cream",volume:"300ml",fullIngredients:[...f.ingredients],catalogAudit:{status:"recheck_hold"}};
+ expect((await select()).map(x=>x.id)).toContain(id);
+ expect((await select({strictApprovals:[prior]})).map(x=>x.id)).not.toContain(id);
+});
