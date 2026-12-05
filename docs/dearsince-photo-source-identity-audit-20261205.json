@@ -1,20 +1,26 @@
 {
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-06",
   "scope": "photo-only, no publishing; raw input counts are not unique effective search counts",
   "latestCollection": {
-    "runId": 47473326083,
-    "effectiveRows": 8251,
-    "missingImageReference": 3904,
-    "missingWithoutRegisteredSource": 3636,
-    "attempted": 0,
-    "firstAttempts": 0,
-    "newOfficialCandidates": 0,
+    "runId": 47553333740,
+    "checkpointCommit": "fdc53f5e11a007c4f021497c5a07417b42d40cd8",
+    "checkpointSha": "626339f3b9980ce0a447e9dc0a4abd94d8858db8",
+    "missingWithoutRegisteredSource": 3524,
+    "attempted": 3,
+    "firstAttempts": 3,
+    "newOfficialCandidates": 2,
     "newRetailerCandidates": 0,
-    "checkpointCount": 254,
-    "reviewRequired": 183,
-    "hold": 71,
+    "newHold": 1,
+    "checkpointCount": 672,
+    "reviewRequired": 293,
+    "hold": 122,
+    "existingAuditCount": 257,
+    "existingPhotoHealth": {
+      "unknown": 188,
+      "healthy": 69
+    },
     "publishedApproved": 0,
-    "checkpointSha": "8c1c9fcafbc12e0be96026d41e56ec5afd199313"
+    "persistVerified": true
   },
   "catalogInputs": [
     {
@@ -103,11 +109,77 @@
       "source": "https://aespia.co.kr/shopinfo/guide.html",
       "termsStatus": "not_retrievable_by_web_reader",
       "publicationAllowed": false
+    },
+    {
+      "brand": "닥터슈라클",
+      "potentialDirectRowsInLatestReport": 2,
+      "source": "https://www.lghmall.co.kr/",
+      "terms": "https://www.lghmall.co.kr/service/agreement.php",
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "publicationAllowed": false
     }
   ],
   "notes": [
     "No verified GTIN field in the three raw input files; this is not a claim that every effective product has no barcode in all sources.",
     "Do not derive barcode from storefront product number, infer exact variant from marketing title, or assume CC BY-SA covers packaging artwork.",
     "Potential official rows are not successful image candidates. Existing collector must check robots separately for product page and image CDN and hold unresolved redirects. No new CDN approved."
-  ]
+  ],
+  "productSourceReviews": {
+    "listed:5a955bba26849e5d21c4d93b": {
+      "id": "listed:5a955bba26849e5d21c4d93b",
+      "brand": "닥터슈라클",
+      "name": "닥터슈라클 제주 말차 클레이 마스크 클렌저",
+      "volume": "120ml",
+      "page": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1617",
+      "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/1617/image/detail/thumb/1617_detail_026.png",
+      "alternateImage": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/1617/image/magnify/1617_magnify_011.png",
+      "visualEvidence": "Tube with separate applicator; no person or added promotional text. Applicator inclusion not established, so single-product visual approval withheld.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official page product name, size and goodsNo verified; manufacturer/brand storefront operated by (주)이지함화장품.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.lghmall.co.kr/service/agreement.php",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Find independently permitted exact-SKU alternative; do not approve this source or hash from preview."
+    },
+    "listed:087d0df6617f89b7120d5e60": {
+      "id": "listed:087d0df6617f89b7120d5e60",
+      "brand": "닥터슈라클",
+      "name": "닥터슈라클 AC 큐어 솔루션 핑크젤",
+      "volume": "50ml",
+      "page": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=964",
+      "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/detail/thumb/964_detail_050.png",
+      "alternateImage": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/magnify/964_magnify_085.png",
+      "visualEvidence": "Product bottle with separate circular promotional claim at upper right. Both displayed versions unsuitable; find ad-free alternative.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official page product name, size and goodsNo verified; manufacturer/brand storefront operated by (주)이지함화장품.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.lghmall.co.kr/service/agreement.php",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Find independently permitted exact-SKU alternative; do not approve this source or hash from preview."
+    }
+  },
+  "unverifiedVisualFollowup": {
+    "checkedAt": "2026-12-06",
+    "ids": [
+      "listed:8ba269da160e035c8b091079",
+      "listed:ccf042dab47cc72cc3ae0c20"
+    ],
+    "status": "image_url_preview_inaccessible_binary_evidence_retained",
+    "notes": "New collector hash evidence retained. Web reader cannot display these exact image URLs; no visual or browser approval asserted."
+  }
 }
