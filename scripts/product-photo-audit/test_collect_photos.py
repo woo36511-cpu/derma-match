@@ -173,5 +173,15 @@ class Tests(unittest.TestCase):
         self.assertTrue(can_revisit(row,{'낫츠':cfg}))
         self.assertFalse(can_revisit({**row,'attempts':5},{'낫츠':cfg}))
         self.assertFalse(can_revisit(row,{'낫츠':{**cfg,'collectionAccessDenied':True}}))
+    def test_source_gap_report_does_not_trust_retail_hosts_or_count_existing_images(self):
+        a={**P,'id':'listed:a','brand':'미등록','listingUrl':'https://retailer.example/item/1'}
+        b={**a,'id':'listed:b','officialUrl':'https://brand.example/product/1'}
+        c={**a,'id':'listed:c','image':'https://existing.example/photo.jpg'}
+        d={**a,'id':'listed:d'}
+        report=source_gap_report([a,b,c,d],{}, {}, {'listed:d'})
+        self.assertEqual(report[0]['count'],2)
+        self.assertEqual(report[0]['officialUrlCandidates'],{'brand.example':1})
+        self.assertEqual(report[0]['listingHosts'],{'retailer.example':2})
+        self.assertIsNone(collection_source(b,{}))
 if __name__=='__main__': unittest.main()
 

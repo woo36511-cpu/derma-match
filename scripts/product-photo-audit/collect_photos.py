@@ -216,6 +216,27 @@ def collection_source(p,policy):
     try: return url if url and allowed(url,hosts) else None
     except (ValueError,TypeError): return None
 
+def source_gap_report(rows,photos,policy,cached_ids):
+    # Report actual effective search rows, not raw catalog counts.
+    # A retailer listing URL is not evidence of an official brand domain.
+    groups={}
+    for p in rows:
+        k=str(p['id'])
+        if p.get('image') or photos.get(k) or k in cached_ids or collection_source(p,policy): continue
+        brand=p.get('brand') or '(브랜드 미확인)'
+        cfg=policy.get(brand) or {}
+        g=groups.setdefault(brand,{'count':0,'officialUrlCandidates':{},'listingHosts':{},'samples':[],'accessDenied':bool(cfg.get('collectionAccessDenied'))})
+        g['count']+=1
+        for field,target in (('officialUrl','officialUrlCandidates'),('listingUrl','listingHosts')):
+            try:
+                u=p.get(field) or ''; h=host(u)
+                if h and allowed(u,{h}):
+                    g[target][h]=g[target].get(h,0)+1
+            except (ValueError,TypeError): pass
+        if len(g['samples'])<3:
+            g['samples'].append({k:p.get(k) for k in ('id','name','volume','officialUrl','listingUrl')})
+    return sorted(({'brand':brand,**g} for brand,g in groups.items()),key=lambda g:(-g['count'],g['brand']))
+
 def allowed_image(url,cfg):
     hosts=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))
     scoped=cfg.get('image_path_prefixes',{})
@@ -289,6 +310,7 @@ def run_locked(args):
             cached_ids.add(key); seen_urls.add(cached['image']); seen_hashes.add(cached['sha256'])
     # No manual per-brand approval flag: known official hosts can enter the queue.
     # Fetcher still enforces robots, redirects, HTTPS, throttling and host limits.
+    gaps=source_gap_report(rows,photos,policy,cached_ids)
     if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
     # Resume only matching product identities; never reuse stale SKU evidence.
     current={str(p['id']):p for p in rows}
@@ -328,7 +350,7 @@ def run_locked(args):
         v['attempts']=attempts; v['identity']=checkpoint_identity(p); v['matcherRevision']=MATCHER_REVISION
         outcomes[v['status']]+=1; state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
