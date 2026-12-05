@@ -216,15 +216,26 @@ def collection_source(p,policy):
     try: return url if url and allowed(url,hosts) else None
     except (ValueError,TypeError): return None
 
+def allowed_image(url,cfg):
+    hosts=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))
+    scoped=cfg.get('image_path_prefixes',{})
+    h=host(url)
+    if not allowed(url,hosts|set(scoped)): return False
+    if h in scoped:
+        path=urlsplit(url).path
+        if re.search(r'(?i)%2e|%2f|%5c|\\\\',path) or any(part in ('.','..') for part in path.split('/')): return False
+        return any(path.startswith(prefix) for prefix in scoped[h])
+    return True
+
 def collect(p,policy,fetch,seen_urls,seen_hashes):
-    cfg=policy.get(p['brand']) or {}; hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts
+    cfg=policy.get(p['brand']) or {}; hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts|set(cfg.get('image_path_prefixes',{}))
     url=collection_source(p,policy)
     if not url: raise Hold('official_source_needed_or_access_denied')
     html,ctype,final=fetch.get(url,hosts,MAX_HTML)
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
     img,title,method=candidate(p,html.decode('utf-8','replace'),final,allow_missing_volume=True)
     if BAD.search(img): raise Hold('image_host_or_placeholder',{'placeholderHint':True})
-    if not allowed(img,cdns): raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':urlsplit(img).path,'sourcePageKey':list(page_key(final))})
+    if not allowed_image(img,cfg): raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':urlsplit(img).path,'sourcePageKey':list(page_key(final))})
     if img in seen_urls: raise Hold('duplicate_image_review')
     data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
     if BAD.search(img_final): raise Hold('placeholder_redirect')
@@ -248,15 +259,17 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
 
-MATCHER_REVISION=5
+MATCHER_REVISION=6
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
-def can_revisit(v):
+def can_revisit(v,policy=None):
     # Retry a fixed missing-volume serialization bug once, not unrelated malformed records.
     missing_volume_bug=(v.get('reason')=='invalid_record_or_metadata:KeyError' and v.get('matcherRevision')==3 and v.get('identity',{}).get('volume') is None)
     old_matcher=(v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<3
     diagnostic_retry=v.get('reason') in ('canonical_mismatch','image_host_or_placeholder') and v.get('matcherRevision',1)<5 and not v.get('diagnostic')
-    return (missing_volume_bug or old_matcher or diagnostic_retry) and v.get('attempts',0)<5
+    d=v.get('diagnostic',{}); cfg=(policy or {}).get(v.get('identity',{}).get('brand'),{})
+    scoped_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<6 and d.get('observedImageHost') and d.get('observedImagePath') and not cfg.get('collectionAccessDenied') and allowed_image('https://'+d['observedImageHost']+d['observedImagePath'],cfg))
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry) and v.get('attempts',0)<5
 
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
@@ -292,7 +305,7 @@ def run_locked(args):
         k=str(p['id']); prev=state.get(k,{})
         if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': return False
         if prev.get('attempts',0)>=5: return False
-        if prev.get('status')=='hold' and not can_revisit(prev): return False
+        if prev.get('status')=='hold' and not can_revisit(prev,policy): return False
         return prev.get('nextRetry',0)<=time.time()
     queue=[p for p in rows if eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
@@ -302,7 +315,7 @@ def run_locked(args):
         k=str(p['id']); prev=state.get(k,{})
         if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
         if prev.get('attempts',0)>=5: continue
-        if prev.get('status')=='hold' and not can_revisit(prev): continue
+        if prev.get('status')=='hold' and not can_revisit(prev,policy): continue
         if prev.get('nextRetry',0)>time.time(): continue
         if count>=args.limit: break
         count+=1; attempts=prev.get('attempts',0)+1

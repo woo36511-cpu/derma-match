@@ -164,5 +164,14 @@ class Tests(unittest.TestCase):
         p={**P,'brand':'맥스클리닉','name':'맥스클리닉 타임리턴 멜라토닌 크림','volume':'50g'}
         match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 50g')
         with self.assertRaises(Hold): match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 25g')
+    def test_scoped_cdn_allows_only_observed_store_path(self):
+        cfg={'page_hosts':['nots.co.kr'],'image_path_prefixes':{'ecimg.cafe24img.com':['/tenant/nots/web/product/']}}
+        self.assertTrue(allowed_image('https://ecimg.cafe24img.com/tenant/nots/web/product/big/a.png',cfg))
+        for path in ('/tenant/other/web/product/a.png','/tenant/nots/web/product/../a.png','/tenant/nots/web/product/%2e%2e/a.png'):
+            self.assertFalse(allowed_image('https://ecimg.cafe24img.com'+path,cfg))
+        row={'reason':'image_host_or_placeholder','attempts':4,'matcherRevision':5,'identity':{'brand':'낫츠'},'diagnostic':{'observedImageHost':'ecimg.cafe24img.com','observedImagePath':'/tenant/nots/web/product/big/a.png'}}
+        self.assertTrue(can_revisit(row,{'낫츠':cfg}))
+        self.assertFalse(can_revisit({**row,'attempts':5},{'낫츠':cfg}))
+        self.assertFalse(can_revisit(row,{'낫츠':{**cfg,'collectionAccessDenied':True}}))
 if __name__=='__main__': unittest.main()
 
