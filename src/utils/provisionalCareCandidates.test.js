@@ -59,3 +59,15 @@ test("live consented aggregate requires exact catalog hash, reference date, vers
 test("live loader failure does not remove verified provisional candidates",async()=>{
   expect((await run({loadExperience:async()=>{throw Error("unavailable");}}))[0]).toMatchObject({id,experienceAdjustment:0});
 });
+
+test("verified listed candidate uses only its exact live cohort and cannot bypass approval",async()=>{
+  const listed="listed:4a1746fcbf0c2a0dbbe98e18";
+  const profile={skinState:{dryness:8,oiliness:2},measurementVersion:"adaptive-skin-axes-v3"};
+  const aggregate={product_id:listed,volume:f.volume,category:f.category,catalog_formula_hash:row.formulaHash,catalog_formula_checked_at:f.checkedAt,measurement_version:profile.measurementVersion,skin_band:"dry",moisture_signal:1,light_signal:1,rinse_signal:0,refreshed_at:new Date(now).toISOString()};
+  const loadExperience=jest.fn().mockResolvedValue([aggregate]);
+  const patch={listings:{products:[{...listing,id:listed}]},formulas:{[listed]:f},evidence:{[listed]:{...row,lookupId:listed}},skinProfile:profile,loadExperience};
+  expect((await run(patch))[0]).toMatchObject({id:listed,grade:"C",approvalEffect:"none",experienceAdjustment:0.25});
+  expect(loadExperience).toHaveBeenCalledWith([listed]);
+  expect((await run({...patch,loadExperience:async()=>[{...aggregate,product_id:id}]}))[0].experienceAdjustment).toBe(0);
+  expect(await run({...patch,approvals:[{lookupId:listed,catalogAudit:{status:"recheck_hold"}}]})).toEqual([]);
+});

@@ -230,3 +230,35 @@ test('20261205 Manyo Torriden independent image/text evidence: actual hash and s
  const summarize=rows=>{const counts={},gaps={};const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);for(const x of rows){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}return {counts,gaps};};
  console.log('MANYO_TORRIDEN_BATCH '+JSON.stringify({before:summarize(before),after:summarize(after),targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps})),priority:after.filter(x=>x.status==='hold').sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,15).map(x=>({id:x.lookupId,gaps:x.gaps}))}));
 });
+
+
+test('20261205 combined five independently reviewed batches: exact reconciliation, hashes and unchanged approvals', async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,expansion,base,approvals]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json'].map(read));
+ const names=["20261205-0346-etude-cleanser.json","20261205-0950-manyo-creams.json","20261205-1050-beplain.json","20261205-1153-mediheal-vitamin.json","20261205-1254-arencia.json"];
+ const batches=await Promise.all(names.map(async name=>({name,rows:await read('./evidence-batches/'+name)})));
+ const ids=["lookup:arencia:42","lookup:arencia:48","lookup:arencia:78","lookup:beplain:43","lookup:etude:31531","lookup:manyo:714","lookup:manyo:76","lookup:mediheal:1031"];
+ assert.deepEqual(batches.flatMap(b=>Object.keys(b.rows)).sort(),ids);
+ const listings=qualificationListings(base,expansion);
+ const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
+ for(const {rows} of batches)for(const [id,row] of Object.entries(rows))assert.equal(row.formulaHash,fingerprint(formulas[id]));
+ const snapshot=structuredClone({published,main,formulas,listings,approvals,batches});
+ const args={main,batches,formulas,listings};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ assert.deepEqual(mergeEvidence({main,batches:batches.map(b=>b.rows),formulas,listings,fingerprint}).evidence,published);
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(published),previous=new Map(before.map(x=>[x.lookupId,x]));
+ assert.equal(before.length,after.length);
+ for(const row of after){if(!ids.includes(row.lookupId)){assert.deepEqual(row,previous.get(row.lookupId));continue;}assert.equal(previous.get(row.lookupId).status,'hold');assert.equal(row.status,'hold');assert.equal(row.draft,undefined);assert.ok(row.gaps.length<previous.get(row.lookupId).gaps.length);}
+ const repeat=reconcileBatches({...args,main:published});assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.equal(repeat.skipped.length,ids.length);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({published,main,formulas,listings,approvals,batches},snapshot);
+ const counts={},gaps={};const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);
+ for(const row of after){counts[row.status]=(counts[row.status]||0)+1;for(const g of new Set(row.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}
+ console.log('FIVE_BATCH_SERIAL '+JSON.stringify({formulas:after.length,mainCount:Object.keys(main).length,publishedCount:Object.keys(published).length,counts,gaps,ids}));
+});

@@ -1,3 +1,6 @@
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
+import { readOfficialFormula } from "../services/officialCosmetics";
+import { LISTED_EXPERIENCE_ID, LOOKUP_EXPERIENCE_ID, chooseExperienceReference } from "./productExperienceIdentity";
 import { isDiscontinued, pageIdentity } from "./discontinuedProducts";
 import lookup from "../data/routineLookupProducts.json";
 import officialProductPhotos from "../data/officialProductPhotos.json";
@@ -185,6 +188,59 @@ export function searchRoutineProducts(query, limit = 12, allInOneOnly = false, c
 
 export function getRoutineLookupProduct(id) {
   return entriesById.get(getCanonicalRoutineProductId(backCompatLookupIds.get(id) ?? id)) ?? null;
+}
+
+const listedAliases = new Map();
+for (const [alias, id] of backCompatLookupIds) {
+  if (!LISTED_EXPERIENCE_ID.test(id) || !LOOKUP_EXPERIENCE_ID.test(alias)) continue;
+  listedAliases.set(id, [...(listedAliases.get(id) ?? []), alias]);
+}
+
+// Only explicit SKU links from the existing catalog resolver; no name-based statistical joins.
+export function getListedExperienceReference(product, sourceFormulas = verifiedFormulas, now = Date.now()) {
+  if (!LISTED_EXPERIENCE_ID.test(product?.id ?? "") || getAdultFacialScopeIssue(product) ||
+      (product.sourceMarket && product.sourceMarket !== "KR")) return null;
+  const url = product.officialUrl ?? product.listingUrl;
+  if (!url?.startsWith("https://")) return null;
+  const ids = [...(listedAliases.get(product.id) ?? []), product.id];
+  const candidates = [];
+  for (const id of ids) {
+    const f = sourceFormulas[id];
+    if (!f) continue;
+    if (f.name !== product.name || f.category !== product.category || f.volume !== product.volume ||
+        f.sourceUrl !== url) return null;
+    // Use the same published formula validation as the original path; no dynamic brand fallback.
+    if (!Number.isFinite(Date.parse(f.checkedAt)) || Date.parse(f.checkedAt) > now + 300000 ||
+        now - Date.parse(f.checkedAt) > 90 * 86400000 ||
+        !/^\d+(?:\.\d+)?(?:ml|g)$/.test(f.volume) || typeof f.hydrationSignal !== "boolean" ||
+        !Array.isArray(f.ingredients) || f.ingredients.length < 5 || f.ingredients.length > 135 ||
+        !f.ingredients.every(i => typeof i === "string" && i.length >= 2 && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
+    if (sourceFormulas === verifiedFormulas && readOfficialFormula(null, {...product,id,officialUrl:url}, now) !== f) return null;
+    candidates.push({id, formula:f});
+  }
+  return chooseExperienceReference(candidates);
+}
+
+// Include only the canonical, published listed candidate, never duplicate an old lookup
+// or bypass an approval/hold attached to either identity.
+export function getExperienceComparisonListings(listings, approvals, context = {}, sourceFormulas = verifiedFormulas, now = Date.now()) {
+  const blocked = new Set(approvals.map(x => x.lookupId));
+  const byId = new Map(listings.products.map(p => [p.id,p]));
+  for (const row of retailLookup) {
+    const product = getRoutineLookupProduct(row.id);
+    if (!product || product.id !== row.id) continue;
+    const aliases = listedAliases.get(row.id) ?? [];
+    const ids = [row.id, ...aliases];
+    const ref = getListedExperienceReference(product, sourceFormulas, now);
+    if (ids.some(id => blocked.has(id) || context.ownedProductIds?.has(id) || context.personalProductFeedback?.avoided?.has(id))) {
+      for (const id of ids) byId.delete(id);
+      continue;
+    }
+    if (!ref || ref.id !== row.id) continue;
+    for (const alias of aliases) byId.delete(alias);
+    byId.set(row.id,{...product, officialUrl:ref.formula.sourceUrl});
+  }
+  return {...listings, products:[...byId.values()]};
 }
 
 // Read-only snapshot for the isolated photo audit; does not alter the search index.

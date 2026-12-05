@@ -1,3 +1,4 @@
+import { isExperienceReferenceId, LISTED_EXPERIENCE_ID, chooseExperienceReference } from "./productExperienceIdentity";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import { getCollectedExperienceAdjustment } from "./provisionalCareCandidates";
 
@@ -5,7 +6,7 @@ import { getCollectedExperienceAdjustment } from "./provisionalCareCandidates";
 export function getCatalogExperienceReference(product, sourceFormulas=formulas, now=Date.now()) {
   if (!product?.evidence?.domesticFormulaVerified || !product.evidence.fullIngredientsVerified ||
       !Array.isArray(product.fullIngredients)) return null;
-  const candidates=[...new Set(product.legacyLookupIds??[])].flatMap(id=>{
+  const candidates=[...new Set([...(product.legacyLookupIds??[]), ...(LISTED_EXPERIENCE_ID.test(product.id) ? [product.id] : [])])].filter(isExperienceReferenceId).flatMap(id=>{
     const f=sourceFormulas[id];
     if (!f || f.name!==product.name || f.volume!==product.volume ||
         f.category!==(product.category==="cream"?"moisturizer":product.category) ||
@@ -15,7 +16,7 @@ export function getCatalogExperienceReference(product, sourceFormulas=formulas, 
         now-Date.parse(f.checkedAt)>90*86400000) return [];
     return [{id,formula:f}];
   });
-  return candidates.length===1?candidates[0]:null;
+  return candidates.length===1?candidates[0]:candidates.some(x=>LISTED_EXPERIENCE_ID.test(x.id))?chooseExperienceReference(candidates):null;
 }
 
 export function getApprovedExperienceFit(product,evidence,level,context,now=Date.now()) {

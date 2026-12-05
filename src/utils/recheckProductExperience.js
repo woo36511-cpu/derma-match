@@ -1,9 +1,10 @@
+import { LISTED_EXPERIENCE_ID } from "./productExperienceIdentity";
 import { getCatalogExperienceReference } from "./approvedExperienceFit";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct } from "./currentRoutineReview";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { getProductById } from "./productCatalog";
-import { getRoutineLookupProduct } from "./routineLookup";
+import { getRoutineLookupProduct, getListedExperienceReference } from "./routineLookup";
 
 const categories = new Set(["cleanser", "toner", "serum", "moisturizer", "sunscreen"]);
 const usedStatuses = new Set(["consistent", "occasional", "stopped"]);
@@ -14,8 +15,9 @@ export function getRecheckExperienceProducts(entries, feedbackTargets, usage) {
     if (!product || product.manual || !categories.has(product.category) ||
         getAdultFacialScopeIssue(product) || candidates.has(product.id)) return;
     const catalog = getProductById(product.id);
-    const reference = getCatalogExperienceReference(catalog);
-    const officialFormula = reference?.formula ?? readOfficialFormula(savedFormula, product);
+    const isListed = LISTED_EXPERIENCE_ID.test(product.id);
+    const reference = getCatalogExperienceReference(catalog) ?? (isListed ? getListedExperienceReference(product) : null);
+    const officialFormula = reference?.formula ?? (isListed ? null : readOfficialFormula(savedFormula, product));
     const size = (product.volume ?? officialFormula?.volume)?.trim().match(/^(\d+(?:\.\d+)?)\s*(ml|g)$/i);
     const volume = size && Number(size[1]) > 0 ? `${Number(size[1])}${size[2].toLowerCase()}` : null;
     const audit = catalog?.evidence?.domesticFormulaVerified && catalog.evidence.fullIngredientsVerified &&
@@ -27,7 +29,7 @@ export function getRecheckExperienceProducts(entries, feedbackTargets, usage) {
       name: product.name,
       category: product.category,
       volume,
-      officialUrl: product.officialUrl,
+      officialUrl: reference?.formula.sourceUrl ?? product.officialUrl,
       catalogFormula: officialFormula ?? null,
       catalogFormulaCheckedAt: volume && typeof checkedAt === "string" && Number.isFinite(Date.parse(checkedAt))
         ? new Date(checkedAt).toISOString() : null,
