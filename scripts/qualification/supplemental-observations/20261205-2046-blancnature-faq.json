@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+  "checkedAt": "2026-12-05",
+  "records": {
+    "lookup:blancnature:13": {
+      "lookupId": "lookup:blancnature:13",
+      "formulaHash": "a33adbe07da5f74128cffb2d066ec708c9c215fbd6c38420f433b8b2c406c110",
+      "sourceUrl": "https://www.blancnature.co.kr/product/%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4%EC%97%AC%EB%93%9C%EB%A6%84%EA%B7%A0-%ED%96%A5%EA%B7%A0-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/13/",
+      "volume": "150ml",
+      "checkedAt": "2026-12-05",
+      "identity": "공식 상품번호 13, 상품명·150ml 표시 확인. FAQ 답변의 처방 버전과 기존 검수 처방 동일성 미확인. 성분 재수집 없음.",
+      "observations": [
+        {
+          "sourceType": "official_brand_faq",
+          "url": "https://blancnature.co.kr/article/qa/6/43661/",
+          "sourceDate": "2026-01-12",
+          "kind": "manufacturer_usage_guidance",
+          "quote": "거품을 충분히 내어 부드럽게 세안 후 미온수로 헹궈주세요.",
+          "summary": "아침·저녁 세안 방법 안내. 처방 동일성 확인 전 정식 승격 금지."
+        },
+        {
+          "sourceType": "official_brand_faq",
+          "url": "https://m.blancnature.co.kr/board/product/read.html?board_no=6&no=43666&spread_flag=T",
+          "sourceDate": "2026-01-12",
+          "kind": "manufacturer_claim",
+          "quote": "약알칼리성 고세정 제품",
+          "summary": "세안 후 보습 권고. pH 실측, 세정력 시험, 당김과 내약성 미확인."
+        }
+      ],
+      "existingIngredientCautionSignals": [
+        "살리실릭애씨드",
+        "에탄올",
+        "4-터피네올",
+        "티트리잎오일"
+      ],
+      "remaining": "FAQ와 현행 처방 동일성, 실제 pH, 세정 후 당김 및 잔여감, 내약성, 시험 조건",
+      "retry": "동일 SKU 현행 라벨 또는 제조사 답변/시험자료 확보 시",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "priorIntegration": "https://github.com/woo36511-cpu/derma-match/pull/567",
+    "priorSuccessfulRun": "https://github.com/woo36511-cpu/derma-match/actions/runs/47511188707",
+    "currentIntegrationHead": "aa5613edd9ecbb46af06f0fb48876f2c04ce9cf0",
+    "note": "이전 CI의 363개 평가: hold 341, excluded 1, existing_reviewed 21. 최신 main에서 APLB 처방 4건 변경; 통합 대상 8건 불변, 기존 67행 보존. 최신 CI 필요. 기존 추천 승인 및 배포 설정 변경 없음."
+  }
+}
