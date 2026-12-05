@@ -429,6 +429,9 @@ test.each([
   ["lookup:aplb:259","cleanser","105ml",28,"가지열매추출물",false],
   ["lookup:aplb:261","cleanser","160ml",28,"가지열매추출물",false],
   ["lookup:aplb:262","toner","100ml",31,"가지열매추출물",true],
+  ["lookup:aplb:265","sunscreen","40ml",58,"소듐아세틸레이티드하이알루로네이트",true],
+  ["lookup:aplb:266","sunscreen","40ml",54,"소듐아세틸레이티드하이알루로네이트",true],
+  ["lookup:aplb:268","moisturizer","55ml",42,"소듐디엔에이 (1,000ppt)",true],
 ])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
