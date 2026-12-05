@@ -1,3 +1,4 @@
+import { isExperienceReferenceId } from "../utils/productExperienceIdentity";
 import { browserFingerprint } from "../utils/provisionalCareCandidates";
 import { getSupabaseClient } from "./supabaseClient";
 import { normalizeSkinState, SKIN_MEASUREMENT_VERSION } from "../utils/skinStateMeasurement";
@@ -44,7 +45,7 @@ export async function withdrawProductExperiences(userId) {
 export async function loadProductExperienceFit(ids) {
   const client=getSupabaseClient();
   if(!client || !Array.isArray(ids))return [];
-  const unique=[...new Set(ids.filter(id=>typeof id==="string" && /^lookup:[a-z0-9]+:[a-z0-9-]{1,120}$/.test(id)))];
+  const unique=[...new Set(ids.filter(isExperienceReferenceId))];
   const output=[];
   for(let i=0;i<unique.length;i+=25){
     const {data,error}=await client.from("product_experience_fit")
