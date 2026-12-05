@@ -60,6 +60,8 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             tasks.append('verify_source_and_document_lawful_reuse_basis')
         if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing','volume_evidence_missing')):
             tasks.append('visually_check_exact_product_packaging_and_volume')
+        if 'advertising_text_unverified_or_present' in reasons:
+            tasks.append('visually_check_no_added_advertising_text_or_find_replacement')
         if any(x in reasons for x in ('binaryHashVerified_missing','binary_identity_unverified','duplicate_image','invalid_image')):
             tasks.append('reconcile_verified_binary_and_image_identity')
         if 'browser_unverified' in reasons: tasks.append('verify_actual_browser_loading')

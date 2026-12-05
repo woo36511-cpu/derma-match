@@ -45,6 +45,10 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
             bad.append('source_reuse_restricted')
         for flag in ('binaryHashVerified','variantVerified','singleProductVerified'):
             if a.get(flag) is not True: bad.append(flag+'_missing')
+        # A product label is allowed; added sales/event/advertising overlays are not.
+        # Require a specific visual review of this exact image, not metadata or border color.
+        if a.get('advertisingTextFreeVerified') is not True or not isinstance(a.get('advertisingTextEvidence'),str) or not a['advertisingTextEvidence'].strip():
+            bad.append('advertising_text_unverified_or_present')
         if a.get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not isinstance(a.get('rightsEvidence'),str) or not a['rightsEvidence'].strip():
             bad.append('reuse_basis_unverified')
         if a.get('productionBrowserVerified') is not True or not isinstance(a.get('browserEvidence'),str) or not a['browserEvidence'].strip():

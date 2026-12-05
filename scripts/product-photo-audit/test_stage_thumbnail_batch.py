@@ -5,7 +5,7 @@ class StageTests(unittest.TestCase):
     def setUp(self):
         self.p={'id':'p','name':'Cream','brand':'B','volume':'50ml','listingUrl':'https://example.com/product/1'}
         self.c={'status':'review_required','identity':checkpoint_identity(self.p),'page':self.p['listingUrl'],'image':'https://example.com/p.jpg','sha256':'a'*64}
-        self.a={**self.c,'status':'approved','sourceName':'B','sourcePage':self.c['page'],'sourceTermsEvidence':'fixture terms','reuseBasis':'license','rightsEvidence':'fixture license','productionBrowserVerified':True,'browserEvidence':'fixture browser','binaryHashVerified':True,'variantVerified':True,'singleProductVerified':True,'visualEvidence':'fixture packaging','reviewedAt':'2026-12-05'}
+        self.a={**self.c,'status':'approved','sourceName':'B','sourcePage':self.c['page'],'sourceTermsEvidence':'fixture terms','reuseBasis':'license','rightsEvidence':'fixture license','productionBrowserVerified':True,'browserEvidence':'fixture browser','binaryHashVerified':True,'variantVerified':True,'singleProductVerified':True,'advertisingTextFreeVerified':True,'advertisingTextEvidence':'fixture: product label only','visualEvidence':'fixture packaging','reviewedAt':'2026-12-05'}
     def run_stage(self,approval,ledger=None,candidates=None):
         return stage([self.p],{'old':'https://old.example/a.jpg'},{},{'p':self.c} if candidates is None else candidates,ledger or {},approval,{}, {})
     def test_source_map_and_no_unreviewed_publish(self):
@@ -60,3 +60,9 @@ class StageTests(unittest.TestCase):
         p,s,r=self.run_stage({'p':{**a,'sha256':'b'*64}})
         self.assertNotIn('p',p)
         self.assertIn('visually_check_exact_product_packaging_and_volume',r['reviewQueue'][0]['tasks'])
+
+    def test_advertising_text_review_is_separate_and_required(self):
+        p,s,r=self.run_stage({'p':{**self.a,'advertisingTextFreeVerified':False}})
+        self.assertNotIn('p',p)
+        self.assertNotIn('p',s)
+        self.assertIn('visually_check_no_added_advertising_text_or_find_replacement',r['reviewQueue'][0]['tasks'])

@@ -6,7 +6,7 @@ class PublicationTests(unittest.TestCase):
         self.p={'id':'p','brand':'Brand','name':'Product','volume':'50ml','listingUrl':'https://example.com/product/1'}
         self.identity=checkpoint_identity(self.p)
         self.c={'status':'review_required','identity':self.identity,'image':'https://example.com/photo.jpg','sha256':'a'*64}
-        self.a={**self.c,'status':'approved','reuseBasis':'license',**{x:True for x in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified')},**{x:'fixture evidence' for x in ('rightsEvidence','browserEvidence','visualEvidence','reviewedAt')}}
+        self.a={**self.c,'status':'approved','reuseBasis':'license',**{x:True for x in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified','advertisingTextFreeVerified')},**{x:'fixture evidence' for x in ('rightsEvidence','browserEvidence','visualEvidence','reviewedAt','advertisingTextEvidence')}}
     def check(self,p=None,c=None,a=None,photos=None):
         return prepare([p or self.p],photos or {},{'p':c or self.c},{'p':a or self.a})
     def test_review_only_never_publishes(self):
@@ -53,3 +53,10 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('reuse_basis_unverified',r['holds']['p'])
         self.assertIn('browser_unverified',r['holds']['p'])
         self.assertNotIn('identity_changed',r['holds']['p'])
+
+    def test_added_advertising_text_or_missing_visual_evidence_blocks(self):
+        for a in ({**self.a,'advertisingTextFreeVerified':False},{**self.a,'advertisingTextFreeVerified':None},{**self.a,'advertisingTextEvidence':' '}):
+            m,r=self.check(a=a)
+            self.assertNotIn('p',m)
+            self.assertIn('advertising_text_unverified_or_present',r['holds']['p'])
+        self.assertEqual(self.check()[1]['readyCount'],1)
