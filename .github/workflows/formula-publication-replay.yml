@@ -1,0 +1,66 @@
+name: Formula publication replay (read only)
+on:
+  push:
+    branches: [dearsince/preserve-verified-formula-publication-20261205]
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/formula-publication-replay.yml'
+      - 'scripts/publish-brand-search-snapshot.mjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    if: github.repository == 'woo36511-cpu/derma-match'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reconcile current main locally only
+        run: |
+          set -euo pipefail
+          git config user.name 'publication-replay'
+          git config user.email 'publication-replay@users.noreply.github.com'
+          git merge --no-commit --no-ff origin/main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Restore current successful discovery snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          test -n "$previous"
+          echo "Replay snapshot run: $previous"
+          gh run download "$previous" --name official-brand-discovery --dir discovery
+          gh run download "$previous" --name official-formula-review --dir formula
+          test -s discovery/official-brand-discovery.json
+          test -s formula/official-formula-review.json
+      - name: Replay publication without any repository writes
+        run: |
+          set -euo pipefail
+          cp src/data/verifiedRoutineFormulas.json "$RUNNER_TEMP/formula-before.json"
+          node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
+          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          node --input-type=module - <<'JS'
+          import fs from 'node:fs';
+          const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-before.json'));
+          const after=JSON.parse(fs.readFileSync('src/data/verifiedRoutineFormulas.json'));
+          const missing=Object.keys(before).filter(id=>!Object.hasOwn(after,id));
+          console.log(JSON.stringify({before:Object.keys(before).length,after:Object.keys(after).length,missing}));
+          if(missing.length) process.exitCode=1;
+          JS
+      - name: Formula and catalog regression
+        env:
+          CI: 'true'
+        run: |
+          node --test scripts/official-routine-catalog.test.mjs
+          npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/publishedRoutineFormula.test.js
+          npm run build
