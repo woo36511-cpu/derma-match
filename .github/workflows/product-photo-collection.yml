@@ -38,7 +38,9 @@ jobs:
           # Use the current main tree, not a merge of stale catalog files.
           # Overlay only collection tooling and test-only instrumentation.
           git checkout --detach origin/main
-          git checkout "$(cat "$GITHUB_OUTPUT" | sed -n 's/^base=//p')" -- scripts/product-photo-audit docs/dearsince-photo-audit-state.json src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx
+          git checkout "$(cat "$GITHUB_OUTPUT" | sed -n 's/^base=//p')" -- scripts/product-photo-audit docs/dearsince-photo-audit-state.json src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx src/components/ProductPhotoSource.jsx src/components/ProductPhotoSource.test.jsx src/components/ProductPhoto.jsx
+          # Preserve main's published attribution map when present.
+          if ! test -f src/data/productPhotoSources.json; then printf '{}\\n' > src/data/productPhotoSources.json; fi
           python - <<'PY'
           from pathlib import Path
           p=Path('src/utils/routineLookup.js')
@@ -61,7 +63,7 @@ jobs:
       - run: npm ci
       - name: Export actual searchable products
         run: |
-          PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx
+          PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx src/components/ProductPhotoSource.test.jsx src/components/ProductPhoto.test.jsx
       - name: Collect up to 60 candidates with review-only status
         run: |
           python scripts/product-photo-audit/collect_photos.py --repo . --out "$RUNNER_TEMP/photo-collection" --policy scripts/product-photo-audit/policy.seed.json --effective "$RUNNER_TEMP/photo-index.json" --ledger docs/dearsince-photo-audit-state.json --limit 60
@@ -79,12 +81,19 @@ jobs:
           (r/'photo-collection/report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
           PY
           cat "$RUNNER_TEMP/photo-collection/report.json"
+      - name: Dry-run the same photo publication proposal; no live writes
+        run: |
+          set -euo pipefail
+          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-collection/state.json" --ledger docs/dearsince-photo-audit-state.json --approvals scripts/product-photo-audit/approved-thumbnail-evidence.json --policy scripts/product-photo-audit/policy.seed.json --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
+          cat "$RUNNER_TEMP/photo-proposal/publication-report.json"
+          cp "$RUNNER_TEMP/photo-proposal/publication-report.json" "$RUNNER_TEMP/photo-collection/publication-report.json"
       - uses: actions/upload-artifact@v4
         with:
           name: durable-photo-checkpoint
           path: |
             ${{ runner.temp }}/photo-collection/state.json
             ${{ runner.temp }}/photo-collection/report.json
+            ${{ runner.temp }}/photo-collection/publication-report.json
           if-no-files-found: error
           retention-days: 14
   persist:
