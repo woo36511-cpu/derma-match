@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:53:44.820Z",
-  "baseCommit": "f081f4440138caea4d4d7b1c31207c9d18b34934",
+  "updatedAt": "2026-12-05T22:52:19.812Z",
+  "baseCommit": "16e67ebbbf40eda19dd149db496764eff423c802",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "바이오더마",
+  "nextBrandKey": "바이오힐보",
   "counts": {
     "queue": 475,
-    "brandsChecked": 166,
+    "brandsChecked": 168,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
-    "pendingPublication": 0
+    "newCandidates": 4,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -45348,6 +45348,614 @@
         "소용량의 처방·버전 동일성",
         "패드 팩 분류"
       ]
+    },
+    "바이오더마": {
+      "brand": "바이오더마",
+      "aliases": [
+        "BIODERMA"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 615,
+        "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
+        "previousPrHead": "890d7ecf41e5f3bfd81830aabfd48360e53dfd47",
+        "status": "open_ci_pending",
+        "localSearchTestCount": 42,
+        "latestBaseSearchAndPolicyTests": 38,
+        "localBuild": "success",
+        "checkedBase": "16e67ebbbf40eda19dd149db496764eff423c802"
+      },
+      "categories": {
+        "cleanser": "공식 세안 3페이지 대조. 젤 두쉬·윌 드 두쉬 및 얼굴·바디 겸용 세정제는 본품 용도를 분리. 기존 클렌징 밤 검색과 루틴의 ID 확인.",
+        "toner": "로션 5행 대조. 하이드라비오 토너 듀오와 에센스 로션 기획은 기존 단품 유지.",
+        "serum": "공식 6행 대조. 기존 세비엄·하이드라비오·센시비오 단품 유지.",
+        "moisturizer": "아토덤 뉴트리티브 1346 및 세비엄 매트 컨트롤 1424 성인 얼굴 보습 본품 확인. 페이스&바디 겸용 젤 크림 200ml 및 하이드라비오와 세비엄 센서티브 기존 판매처 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=94",
+          "scope": "공식 브랜드 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lastPage": 7,
+          "listedPerPage": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            12
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=99",
+          "scope": "공식 세안",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listedPerPage": [
+            16,
+            16,
+            7
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=100",
+          "scope": "공식 토너·로션",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=101",
+          "scope": "공식 세럼·에센스",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=102",
+          "scope": "공식 크림",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listedPerPage": [
+            16,
+            16,
+            8
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=120",
+          "scope": "공식 스킨케어 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lastPage": 7,
+          "listedPerPage": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            12
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=121",
+          "scope": "공식 제품 라인별",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lastPage": 7,
+          "listedPerPage": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            12
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/product/list_bioderma.html?cate_no=129",
+          "scope": "공식 피부전문가용",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            16
+          ]
+        },
+        {
+          "url": "https://naosmall.kr/sitemap.xml",
+          "scope": "공개 사이트맵에서 바이오더마 상품 경로 대조",
+          "status": "checked",
+          "httpStatus": 200,
+          "publishedUrls": 609
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000451",
+          "scope": "올리브영 공개 브랜드관 진열 상품",
+          "status": "brand_content_partial",
+          "httpStatus": 200
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:bioderma:1474",
+        "lookup:bioderma:1032",
+        "listed:6ae3cbdec70f15e0cf5ba640",
+        "listed:1bb65047060ed5931c1e09d8",
+        "listed:4eab41e3747e4a10a69947d8",
+        "listed:36180951fcea6dfd513b8b64",
+        "listed:9153be053e705d59b2157f9b"
+      ],
+      "existingScopeObservations": [
+        {
+          "id": "lookup:bioderma:1032",
+          "sourceProductId": "1032",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1032",
+          "observation": "공식 상품명이 시카비오 클렌징 밤. 성인 얼굴용 세안제 검색에 노출되는 기존 등록 범위 재대조 대상.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        },
+        {
+          "id": "listed:6ae3cbdec70f15e0cf5ba640",
+          "sourceProductId": "105",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=105",
+          "observation": "공식 사용법이 아기 입 주변에 바르는 제품으로 명시. 기존 보습제 검색에서 노출 확인. 기존 루틴 ID 유지.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:1d4511701c475d9518abcfee",
+          "name": "바이오더마 아토덤 뉴트리티브",
+          "brand": "바이오더마",
+          "brandAlias": "BIODERMA",
+          "category": "moisturizer",
+          "volume": "40ml",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1346",
+          "sourceProductId": "1346",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "official_detail_in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 615,
+          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+        },
+        {
+          "id": "listed:5ec24debdfbeb8c24bbb7818",
+          "name": "바이오더마 세비엄 매트 컨트롤",
+          "brand": "바이오더마",
+          "brandAlias": "BIODERMA",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1424",
+          "sourceProductId": "1424",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "official_detail_in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 615,
+          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+        }
+      ],
+      "identityPending": [
+        {
+          "id": "lookup:bioderma:1032",
+          "sourceProductId": "1032",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1032",
+          "observation": "공식 상품명이 시카비오 클렌징 밤. 성인 얼굴용 세안제 검색에 노출되는 기존 등록 범위 재대조 대상.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        },
+        {
+          "id": "listed:6ae3cbdec70f15e0cf5ba640",
+          "sourceProductId": "105",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=105",
+          "observation": "공식 사용법이 아기 입 주변에 바르는 제품으로 명시. 기존 보습제 검색에서 노출 확인. 기존 루틴 ID 유지.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        },
+        {
+          "sourceProductId": "70",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=70",
+          "checkedAt": "2026-12-06",
+          "status": "existing_overlap_or_facial_scope_pending",
+          "observation": "공식 보습·세안 본품. 얼굴·바디 혼용 또는 부분 케어 용도와 기존 소용량·동명 행 여부를 더 확인."
+        },
+        {
+          "sourceProductId": "84",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=84",
+          "checkedAt": "2026-12-06",
+          "status": "existing_overlap_or_facial_scope_pending",
+          "observation": "공식 보습·세안 본품. 얼굴·바디 혼용 또는 부분 케어 용도와 기존 소용량·동명 행 여부를 더 확인."
+        },
+        {
+          "sourceProductId": "1473",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1473",
+          "checkedAt": "2026-12-06",
+          "status": "existing_overlap_or_facial_scope_pending",
+          "observation": "공식 보습·세안 본품. 얼굴·바디 혼용 또는 부분 케어 용도와 기존 소용량·동명 행 여부를 더 확인."
+        },
+        {
+          "sourceProductId": "1390",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1390",
+          "checkedAt": "2026-12-06",
+          "status": "existing_overlap_or_facial_scope_pending",
+          "observation": "공식 보습·세안 본품. 얼굴·바디 혼용 또는 부분 케어 용도와 기존 소용량·동명 행 여부를 더 확인."
+        },
+        {
+          "sourceProductId": "1421",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1421",
+          "checkedAt": "2026-12-06",
+          "status": "existing_overlap_or_facial_scope_pending",
+          "observation": "공식 보습·세안 본품. 얼굴·바디 혼용 또는 부분 케어 용도와 기존 소용량·동명 행 여부를 더 확인."
+        },
+        {
+          "sourceProductId": "1359",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1359",
+          "checkedAt": "2026-12-06",
+          "status": "existing_overlap_or_facial_scope_pending",
+          "observation": "공식 보습·세안 본품. 얼굴·바디 혼용 또는 부분 케어 용도와 기존 소용량·동명 행 여부를 더 확인."
+        }
+      ],
+      "unconfirmedScope": [
+        "허용 국내 유통처 전 페이지",
+        "얼굴·바디 겸용 제형과 부분 케어 범위 판단"
+      ]
+    },
+    "바이오던스": {
+      "brand": "바이오던스",
+      "aliases": [
+        "BIODANCE",
+        "Biodance"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 615,
+        "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
+        "previousPrHead": "890d7ecf41e5f3bfd81830aabfd48360e53dfd47",
+        "status": "open_ci_pending",
+        "localSearchTestCount": 42,
+        "latestBaseSearchAndPolicyTests": 38,
+        "localBuild": "success",
+        "checkedBase": "16e67ebbbf40eda19dd149db496764eff423c802"
+      },
+      "categories": {
+        "cleanser": "공식 세안 1페이지에서 4행 확인. 174·335·336 기존 본품과 337 기획 중복.",
+        "toner": "265 콜라겐 겔 토너 패드 60매 공식 첫 단계 사용 확인. 818은 기존 시너지 토너 특가 동일명 옵션으로 보류.",
+        "serum": "671 씨 켈프 세럼 30ml 확인. 기존 미스트 568·570 분류 및 679·680 리포좀 버블팩은 상세 용도에 따라 재검토.",
+        "moisturizer": "공식 크림 10행에서 기획과 기존 단품을 구분. 새 정규 본품 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=28",
+          "scope": "기존 수집기 지정 제품 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lastPage": 6,
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            5
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=69",
+          "scope": "공식 유형별 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lastPage": 6,
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            9
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=107",
+          "scope": "공식 토너·패드",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            17
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=108",
+          "scope": "공식 세럼·앰플",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            19
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=109",
+          "scope": "공식 크림",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=110",
+          "scope": "공식 세안",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=120",
+          "scope": "공식 Best",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4,
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            8
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/product/list.html?cate_no=122",
+          "scope": "공식 New",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listedPerPage": [
+            20,
+            20,
+            8
+          ]
+        },
+        {
+          "url": "https://www.biodance.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵 확인",
+          "status": "returned_storefront_html",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.biodance.co.kr/robots.txt",
+          "scope": "공개 사이트맵 경로 확인",
+          "status": "no_sitemap_directive",
+          "httpStatus": 200
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:biodance:22",
+        "lookup:biodance:568",
+        "lookup:biodance:570"
+      ],
+      "existingScopeObservations": [
+        {
+          "id": "lookup:biodance:568",
+          "sourceProductId": "568",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=568",
+          "observation": "공식 목록은 세럼·앰플, 상세 상품명은 젤리 세럼 미스트, 디얼신스 표시 분류는 토너. 사용 단계·제형 기준 재확인 필요.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        },
+        {
+          "id": "lookup:biodance:570",
+          "sourceProductId": "570",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=570",
+          "observation": "공식 상세 상품명에 ‘뿌리는 겔마스크’ 표기, 디얼신스는 토너. 기존 정확 조회와 루틴 유지 확인.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:7bd669ad8aa31d63ecd38075",
+          "name": "바이오던스 콜라겐 겔 토너 패드",
+          "brand": "바이오던스",
+          "brandAlias": "Biodance",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://www.biodance.co.kr/product/detail.html?product_no=265",
+          "sourceProductId": "265",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "official_detail_in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 615,
+          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+        },
+        {
+          "id": "listed:eb43b208f1bdc9c46fc270fc",
+          "name": "바이오던스 리프레싱 씨 켈프 세럼",
+          "brand": "바이오던스",
+          "brandAlias": "Biodance",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.biodance.co.kr/product/detail.html?product_no=671",
+          "sourceProductId": "671",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "official_detail_in_stock",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 615,
+          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+        }
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "id": "listed:eb43b208f1bdc9c46fc270fc",
+          "sourceProductId": "671",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=671",
+          "checkedAt": "2026-12-06",
+          "market": "KR",
+          "version": "국내 공식 30ml",
+          "status": "official_disclosure_text_needs_review",
+          "observation": "공식 단품 30ml 상세의 전성분 원문에 ‘호스테일켈프수호스테일켈프수(9,800ppb)’가 이어서 표시됨. 반복 표기의 정확한 원문과 처방 동일성은 국내 포장 고시로 재확인. 검색 등록 전성분은 미검수 상태.",
+          "nextAction": "판독 가능한 국내 30ml 포장 또는 책임판매업자의 정확한 고시를 대조."
+        }
+      ],
+      "identityPending": [
+        {
+          "id": "lookup:biodance:568",
+          "sourceProductId": "568",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=568",
+          "observation": "공식 목록은 세럼·앰플, 상세 상품명은 젤리 세럼 미스트, 디얼신스 표시 분류는 토너. 사용 단계·제형 기준 재확인 필요.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        },
+        {
+          "id": "lookup:biodance:570",
+          "sourceProductId": "570",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=570",
+          "observation": "공식 상세 상품명에 ‘뿌리는 겔마스크’ 표기, 디얼신스는 토너. 기존 정확 조회와 루틴 유지 확인.",
+          "checkedAt": "2026-12-06",
+          "exactSearchObservedOnMain": true,
+          "existingRoutineLookupVerified": true,
+          "currentRecommendationApproval": false
+        },
+        {
+          "sourceProductId": "679",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=679",
+          "checkedAt": "2026-12-06",
+          "status": "ambiguous_leave_on_pack",
+          "observation": "공식 상세에서 씻어냄 없이 얼굴에 흡수시키는 버블팩. 세럼 또는 토너 단계 분류가 확정되지 않아 보류."
+        },
+        {
+          "sourceProductId": "680",
+          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=680",
+          "checkedAt": "2026-12-06",
+          "status": "ambiguous_leave_on_pack",
+          "observation": "공식 상세에서 씻어냄 없이 얼굴에 흡수시키는 버블팩. 세럼 또는 토너 단계 분류가 확정되지 않아 보류."
+        }
+      ],
+      "unconfirmedScope": [
+        "공개 XML 사이트맵 미확인",
+        "허용 국내 유통처 전 페이지",
+        "버블팩 분류"
+      ]
     }
   },
   "publication": {
@@ -45891,7 +46499,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-05T21:53:44.820Z",
+    "lastProductionRequestCheckAt": "2026-12-05T22:52:19.812Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "969e85f93207988ee590502eda89a97fcc530143",
@@ -45923,23 +46531,23 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-05T21:53:44.820Z",
+      "checkedAt": "2026-12-05T22:52:19.812Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "f081f4440138caea4d4d7b1c31207c9d18b34934",
+      "latestSeenMain": "16e67ebbbf40eda19dd149db496764eff423c802",
       "nextEligibleAt": "2026-12-06T09:45:17.257Z",
       "slotStartedAt": "2026-12-05T19:15:00.000Z",
       "status": "quota_wait_no_request",
       "exactEarlierMainWorkflow": {
-        "commit": "f3b020333f92ea3864df91dabec9916925d77e9b",
-        "runId": 47568621219,
+        "commit": "e939f6241766e79023ba348093ea8a7fa926e260",
+        "runId": 47577069313,
         "status": "success",
         "build": "success"
       },
       "mergedMainWorkflow": {
-        "commit": "f081f4440138caea4d4d7b1c31207c9d18b34934",
-        "runId": 47573719498,
+        "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
+        "runId": 47578923705,
         "status": "in_progress"
       },
       "knownFormulaActivationComparison": {
@@ -45960,39 +46568,33 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "바비브라운",
-      "바엘"
+      "바이오더마",
+      "바이오던스"
     ],
     "revisitedBrands": [
       "비오투름"
     ],
-    "newCandidates": 8,
-    "eligibleCandidates": 8,
-    "pr": 613,
-    "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be",
-    "ciStatus": "success",
-    "merged": 8,
+    "newCandidates": 4,
+    "eligibleCandidates": 4,
+    "pr": 615,
+    "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
+    "ciStatus": "in_progress",
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "바이오더마",
-    "checkedPercent": 34.9,
-    "checkedQueueCommit": "f081f4440138caea4d4d7b1c31207c9d18b34934",
+    "nextBrandKey": "바이오힐보",
+    "checkedPercent": 35.4,
+    "checkedQueueCommit": "16e67ebbbf40eda19dd149db496764eff423c802",
     "newNormalizedBrands": 0,
-    "localSearchTestCount": 43,
+    "localSearchTestCount": 42,
+    "latestBaseSearchAndPolicyTests": 38,
     "localBuild": "success",
     "blockedSources": [
       {
-        "brand": "바비브라운",
-        "source": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002693",
-        "status": "public_brand_shell_without_complete_product_pages"
-      },
-      {
-        "brand": "바엘",
-        "source": "https://www.baell.kr/product/detail.html?product_no=83",
-        "status": 404
+        "brand": "바이오던스",
+        "source": "https://www.biodance.co.kr/sitemap.xml",
+        "status": "returned_storefront_html"
       }
     ],
-    "rawNewCatalogIdsVsProduction": 127,
-    "regressionRunId": 47573152320,
-    "mergeCommit": "f081f4440138caea4d4d7b1c31207c9d18b34934"
+    "rawNewCatalogIdsVsProduction": 127
   }
 }
