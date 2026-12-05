@@ -210,6 +210,29 @@ class Tests(unittest.TestCase):
         p={**p,'officialUrl':U}
         self.assertEqual(collection_source(p,{**policy,p['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
         self.assertIsNone(collection_source(p,{**policy,p['brand']:{'collectionAccessDenied':True}}))
+    def test_denied_official_host_allows_only_independently_verified_retailer(self):
+        p,e,n=self.retailer_fixture()
+        p={**p,'officialUrl':U}
+        e={**e,'identity':checkpoint_identity(p)}
+        denied={'page_hosts':['rataplan.co.kr'],'image_hosts':['assets.rataplan.co.kr'],'collectionAccessDenied':True}
+        policy={p['brand']:denied,'__retailer_products__':{p['id']:e}}
+        self.assertEqual(collection_source(p,policy),e['page'])
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        requested=[]
+        class Mock:
+            def get(self,url,hosts,limit):
+                requested.append(url)
+                if url==e['page']:
+                    return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                return buf.getvalue(),'image/png',url
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(requested,[e['page'],e['image_urls'][0]])
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed'])
+        for bad in ({**e,'accessAllowed':False},{**e,'image_urls':['https://assets.rataplan.co.kr/p.png']},
+                    {**e,'page':'https://m.rataplan.co.kr/product/123'}):
+            self.assertIsNone(collection_source(p,{**policy,'__retailer_products__':{p['id']:bad}}))
+
     def test_retailer_exact_identity_and_decode_without_publication(self):
         p,e,n=self.retailer_fixture()
         policy={'__retailer_products__':{p['id']:e}}

@@ -271,10 +271,31 @@ def retailer_candidate(p,html,url,cfg):
     if not isinstance(image,str) or not image: raise Hold('no_representative_image')
     return urljoin(url,image),title,'retailer_gtin_jsonld_review'
 
+def independent_retailer_config(p,policy):
+    """Allow separately verified sources without accessing the denied origin."""
+    retailer=retailer_config(p,policy)
+    if not retailer: return None
+    cfg=policy.get(p.get('brand')) or {}
+    if not cfg.get('collectionAccessDenied'): return retailer
+    denied=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))|set(cfg.get('image_path_prefixes',{}))
+    try:
+        if cfg.get('officialSource'): denied.add(host(cfg['officialSource']))
+        if p.get('officialUrl'): denied.add(host(p['officialUrl']))
+        denied={h.lower().removeprefix('www.') for h in denied if h}
+        if not denied: return None
+        def overlaps(h):
+            h=h.lower().removeprefix('www.')
+            return any(h==d or h.endswith('.'+d) or d.endswith('.'+h) for d in denied)
+        if any(overlaps(h) for h in retailer['page_hosts']+retailer['image_hosts']): return None
+    except (ValueError,TypeError,AttributeError): return None
+    return retailer
+
 def collection_source(p,policy):
     if explicit_non_single_offer(p.get('name')): return None
     cfg=policy.get(p.get('brand')) or {}
-    if cfg.get('collectionAccessDenied') is True: return None
+    if cfg.get('collectionAccessDenied') is True:
+        alternate=independent_retailer_config(p,policy)
+        return alternate['page'] if alternate else None
     hosts=set(cfg.get('page_hosts',[]))
     # An explicit reviewed override is authoritative; never silently bypass it.
     override=(cfg.get('product_urls') or {}).get(p['id'])
@@ -367,8 +388,8 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     url=collection_source(p,policy)
     if not url: raise Hold('official_source_needed_or_access_denied')
     retailer=None
-    if not allowed(url,set(cfg.get('page_hosts',[]))):
-        retailer=retailer_config(p,policy)
+    if cfg.get('collectionAccessDenied') or not allowed(url,set(cfg.get('page_hosts',[]))):
+        retailer=independent_retailer_config(p,policy)
         if not retailer or url!=retailer['page']: raise Hold('retailer_source_not_approved')
         cfg=retailer
     hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts|set(cfg.get('image_path_prefixes',{}))
