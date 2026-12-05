@@ -265,7 +265,7 @@ export function buildDynamicRoutine(level, userContext = {}) {
     const compatible = ranked.filter(candidate => candidate.id !== product.id && (!hasExfoliatingActive(candidate) ||
       !Object.entries(chosen).some(([other, selected]) => other !== category && hasExfoliatingActive(selected))));
     return [category, { productId: product.id, ...assessment,
-      ...(category === "cream" && { comparisonCandidateIds: [product.id, ...compatible.map(candidate => candidate.id)] }),
+      comparisonCandidateIds: [product.id, ...compatible.map(candidate => candidate.id)],
       selectionPath: priceOrdered ? "comparable_official_price" : ranked[0]?.id === product.id ? "highest_fit_in_eligible_pool" : "compatibility_substitution",
       alternatives: compatible.slice(0, 2).map(candidate => ({ productId: candidate.id, ...getRecommendationBreakdown(candidate, level, context) })),
     }];

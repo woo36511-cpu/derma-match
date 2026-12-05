@@ -11,8 +11,12 @@ import { browserFingerprint } from "./provisionalCareCandidates";
 import { getRoutineLookupProduct } from "./routineLookup";
 import { getProductById } from "./productCatalog";
 import { relatedBasicCareApprovalConflict } from "./relatedBasicCareApprovalConflict";
+import { basicCareSlots, slotForBasicCareScope, formulaCategoryForSlot, expandedBasicCareGate } from "./basicCareSlotPolicy";
 
 export const hasReviewedBasicCareRecords = registry.records.some(r=>r.status==="reviewed_basic");
+export function availableBasicCareSlots(records=registry.records){
+ return basicCareSlots.filter(slot=>records.some(r=>r.status==="reviewed_basic"&&slotForBasicCareScope(r.scope)===slot));
+}
 
 // Separate reviewed basic-care policy. Never feed unknown scores into the
 // existing ranking engine or present unknown tolerability as low irritation.
@@ -23,16 +27,18 @@ const currentListings=qualificationListings(base,expansion);
 // Date-only reviewer records refer to the domestic (KST) calendar day.
 const parseReviewDate=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
 const validDate=(x,now)=>Number.isFinite(parseReviewDate(x)) && parseReviewDate(x)<=now && now-parseReviewDate(x)<=90*86400000;
-export function canOfferBasicCare({safety,context,routineReview,retained,slotReviews}={}){
+export function canOfferBasicCare({safety,context,routineReview,retained,slotReviews}={},slot="cream"){
+ if(!basicCareSlots.includes(slot))return false;
+ const category=formulaCategoryForSlot(slot);
  return safety?.blocked===false && routineReview?.safetyBlocked===false &&
  context?.isSensitive===false && context?.troubleScore===0 &&
  ['none','dehydration'].includes(context?.mainConcern) &&
  Number.isFinite(context?.level) && context.level>=1 && context.level<=4 &&
- Array.isArray(retained) && !retained.some(p=>['cream','moisturizer'].includes(p.category)) &&
- slotReviews && !slotReviews.cream?.items?.length && !slotReviews.cream?.irritation &&
+ Array.isArray(retained) && !retained.some(p=>p.category===slot||p.category===category) &&
+ slotReviews && !slotReviews[slot]?.items?.length && !slotReviews[slot]?.irritation &&
  !context.irritated?.length && context.reactionProductId==null &&
- !context.reactionIngredientFamilies?.length && !context.suppressedSlots?.has("cream") &&
- (!context.requestedSlots?.length || context.requestedSlots.includes("cream")) &&
+ !context.reactionIngredientFamilies?.length && !context.suppressedSlots?.has(slot) &&
+ (!context.requestedSlots?.length || context.requestedSlots.includes(slot)) &&
  !context.currentFamilies?.some(x=>["unknown","acid","retinoid","benzoyl","medicine"].includes(x));
 }
 export function confirmationAllowsBasicCare(c){
@@ -51,10 +57,11 @@ export function rankBasicCareOptions(rows, context={}){
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
  listingData=currentListings,formulaData=formulas,evidenceData=evidence,strictApprovals=approvals,
  fingerprint=browserFingerprint,resolveProduct=getRoutineLookupProduct,catalogProduct=getProductById,now=Date.now()}={}){
- if(!canOfferBasicCare(inputs)||!confirmationAllowsBasicCare(confirmation))return [];
+ if(!confirmationAllowsBasicCare(confirmation))return [];
  const results=[];
  for(const r of records){
-  const id=r.lookupId;
+  const id=r.lookupId,slot=slotForBasicCareScope(r.scope);
+  if(!slot||!canOfferBasicCare(inputs,slot))continue;
   if(records.filter(x=>x.lookupId===id).length!==1||strictApprovals.some(x=>x.lookupId===id)||r.status!=='reviewed_basic'||
    r.hydrationLevel!==null||r.texture!==null||r.tolerability!=='unconfirmed'||r.sensitivitySafe!==false||
    !validDate(r.checkedAt,now)||r.sourceClass!=='official_domestic_product_page'||
@@ -66,13 +73,12 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const matches=listingData.products.filter(p=>p.id===id),p=matches[0],f=formulaData[id],e=evidenceData[id];
   if(matches.length!==1||!p||!f||!e||p.isAvailable===false||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
    (listingData.discontinued??[]).some(x=>x.id===id)||(p.sourceMarket&&p.sourceMarket!=='KR')||
-   f.category!=='moisturizer'||p.category!==f.category||p.name!==f.name||r.name!==f.name||
+   f.category!==formulaCategoryForSlot(slot)||p.category!==f.category||p.name!==f.name||r.name!==f.name||
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
    resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
    !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
    f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
-   !f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||
-   f.hydrationSignal!==true||e.lookupId!==id||e.formulaHash!==r.formulaHash||
+   (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||e.lookupId!==id||e.formulaHash!==r.formulaHash||
    /품절|단종|sold\s*out/i.test(String(e.observations?.availability??'')))continue;
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
@@ -80,10 +86,11 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const fact=k=>{const x=e.facts?.[k];return x?.sourceType==='official_domestic_product_page'&&x.verification==='reviewed'&&
    x.sourceUrl===f.sourceUrl&&typeof x.quote==='string'&&x.quote.trim()&&validDate(x.checkedAt,now)?x.value:null;};
   const directions=fact('useDirections');
-  if(fact('facialUse')!=='face'||fact('role')!=='hydration'||typeof directions!=='string'||!directions.trim())continue;
+  if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
+  if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,evidence:e,directions,now}))continue;
   const officialFinish=fact('texture');
-  const manufacturerFinish=['light','medium','rich'].includes(officialFinish)?officialFinish:null;
-  results.push({id,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
+  const manufacturerFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)?officialFinish:null;
+  results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
    formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
  return rankBasicCareOptions(results,inputs.context);
