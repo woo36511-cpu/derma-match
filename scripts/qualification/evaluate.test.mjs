@@ -230,3 +230,30 @@ test('20261205 Manyo Torriden independent image/text evidence: actual hash and s
  const summarize=rows=>{const counts={},gaps={};const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);for(const x of rows){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}return {counts,gaps};};
  console.log('MANYO_TORRIDEN_BATCH '+JSON.stringify({before:summarize(before),after:summarize(after),targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps})),priority:after.filter(x=>x.status==='hold').sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,15).map(x=>({id:x.lookupId,gaps:x.gaps}))}));
 });
+
+
+test('Aestura lotion and mist independent evidence: exact hash, unchanged holds and no implicit fit assignment', async()=>{
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,base,expansion,approvals,batch]=['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupProducts.json','../../src/data/routineLookupExpansion.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261205-1450-aestura-lotion-mist.json'].map(read);
+ const listings=qualificationListings(base,expansion), scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const ids=Object.keys(batch).sort(), snapshot=structuredClone({main,formulas,listings,approvals,batch});
+ assert.deepEqual(ids,['lookup:aestura:1027','lookup:aestura:1117']);
+ for(const id of ids){assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));assert.equal(Object.hasOwn(main,id),false);}
+ const args={main,formulas,listings,batches:[{name:'aestura-lotion-mist',rows:batch}]};
+ const r=reconcileBatches(args);assert.deepEqual(r.added,ids);assert.deepEqual(r.blocked,[]);assert.equal(r.approvalEffect,'none');
+ for(const [id,row] of Object.entries(main))assert.deepEqual(r.evidence[id],row);
+ const evalWith=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evalWith(main),after=evalWith(r.evidence),prior=new Map(before.map(x=>[x.lookupId,x]));
+ for(const x of after){if(!ids.includes(x.lookupId)){assert.deepEqual(x,prior.get(x.lookupId));continue;}
+  assert.equal(prior.get(x.lookupId).status,'hold');assert.equal(x.status,'hold');assert.equal(x.draft,undefined);
+  assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);
+  assert.ok(x.gaps.length<prior.get(x.lookupId).gaps.length);assert.ok(x.gaps.includes('hydration_and_finish_fit'));assert.ok(x.gaps.includes('tolerability_review_incomplete'));
+  assert.ok(!x.gaps.includes('usage_unconfirmed'));assert.ok(!x.gaps.includes('adult_face_use_unconfirmed'));assert.ok(!x.gaps.includes('official_basic_role_unconfirmed'));
+ }
+ assert.ok(!after.find(x=>x.lookupId===ids[1]).gaps.includes('texture_fit_unconfirmed'));
+ assert.ok(after.find(x=>x.lookupId===ids[0]).gaps.includes('texture_fit_unconfirmed'));
+ const again=reconcileBatches({...args,main:r.evidence});assert.deepEqual(again.added,[]);assert.deepEqual(again.blocked,[]);assert.deepEqual(again.evidence,r.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batch},snapshot);
+ console.log('AESTURA_LOTION_MIST '+JSON.stringify({targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),mainCount:Object.keys(main).length,proposedCount:Object.keys(r.evidence).length}));
+});
