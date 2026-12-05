@@ -1,0 +1,24 @@
+name: Photo queue diagnostics checks
+on:
+  push:
+    branches: [dearsince/photo-queue-diagnostics-20261205]
+  pull_request:
+    branches: [dearsince/photo-collection-pilot-20261204]
+    paths:
+      - 'scripts/product-photo-audit/**'
+      - '.github/workflows/photo-queue-diagnostics-check.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install Pillow==12.0.0
+      - run: python -m unittest discover -s scripts/product-photo-audit -p 'test_*.py' -v

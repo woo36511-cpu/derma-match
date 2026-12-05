@@ -242,3 +242,8 @@ export function getExperienceComparisonListings(listings, approvals, context = {
   }
   return {...listings, products:[...byId.values()]};
 }
+
+// Read-only snapshot for the isolated photo audit; does not alter the search index.
+export function getSearchableRoutinePhotoAuditEntries() {
+  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));
+}

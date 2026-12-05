@@ -1,8 +1,9 @@
 import { useState } from "react";
 import bundledProductPhotos from "../data/bundledProductPhotos.json";
 import officialProductPhotos from "../data/officialProductPhotos.json";
+import { getProductPhotoSource } from "./ProductPhotoSource";
 
-function Photo({ sources, alt, width, height, className, name }) {
+function Photo({ sources, alt, width, height, className, name, attribution }) {
   const [index, setIndex] = useState(0);
   const source = sources[index];
   if (!source) return <div aria-hidden="true" className={`grid content-center justify-items-center gap-1 overflow-hidden rounded-xl bg-stone-50 p-2 text-center text-stone-600 ${className ?? ""}`}>
@@ -13,7 +14,7 @@ function Photo({ sources, alt, width, height, className, name }) {
     <span className="max-w-full truncate text-[10px] leading-tight" title={name}>사진 없음</span>
   </div>;
 
-  return <img key={source} src={source} alt={alt} width={width} height={height} loading="lazy"
+  return <img key={source} src={source} alt={alt} title={attribution?.image === source ? `사진 출처: ${attribution.sourceName}` : undefined} width={width} height={height} loading="lazy"
     referrerPolicy="no-referrer" onError={() => setIndex(current => current === index ? current + 1 : current)} className={className} />;
 }
 
@@ -25,5 +26,5 @@ export function ProductPhoto({ product, alt = product.name, width, height, class
     !/empty[_-]?thumb|placeholder|no[_-]?image|default[_-]?image/i.test(source)))];
   // Bundled, identity-checked photos avoid retailer hotlink failures.
   sources.sort((a, b) => Number(b.startsWith("/")) - Number(a.startsWith("/")));
-  return <Photo key={JSON.stringify(sources)} name={product.name} {...{ sources, alt, width, height, className }} />;
+  return <Photo key={JSON.stringify(sources)} name={product.name} attribution={getProductPhotoSource(product)} {...{ sources, alt, width, height, className }} />;
 }

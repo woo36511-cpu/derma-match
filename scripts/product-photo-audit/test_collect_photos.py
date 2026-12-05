@@ -1,0 +1,357 @@
+import io,json,unittest
+from PIL import Image
+from collect_photos import *
+P={'id':'listed:1','brand':'라타플랑','name':'라타플랑 미나리 진정 세럼','volume':'50ml'}
+U='https://rataplan.co.kr/product/detail.html?product_no=113'
+I='https://rataplan.co.kr/product.jpg'
+def html(name='미나리 진정 세럼 50ml',image=I, url=U):
+    return '<script type="application/ld+json">'+json.dumps({'@type':'Product','name':name,'image':image,'url':url},ensure_ascii=False)+'</script>'
+class Tests(unittest.TestCase):
+    def test_name_volume(self): match(P,'라타플랑 미나리 진정 세럼 50 ml')
+    def test_other_volume(self):
+        with self.assertRaises(Hold): match(P,'미나리 진정 세럼 100ml')
+    def test_missing_volume(self):
+        with self.assertRaises(Hold): match(P,'미나리 진정 세럼')
+    def test_other_name(self):
+        with self.assertRaises(Hold): match(P,'미나리 진정 토너 50ml')
+    def test_bundle(self):
+        with self.assertRaises(Hold): match(P,'미나리 진정 세럼 50ml x 2')
+    def test_explicit_non_single_catalog_offers_are_not_collected(self):
+        for title in ('미나리 진정 세럼 50ml x 2','[1+1] 미나리 진정 세럼 50ml','미나리 진정 세럼 50ml, 2개','미나리 진정 세럼 50ml 기획','미나리 진정 세럼 50ml + 증정'):
+            p={**P,'name':title,'listingUrl':U}
+            with self.assertRaisesRegex(Hold,'bundle_or_variant'): match(p,title,allow_missing_volume=True)
+            self.assertIsNone(collection_source(p,{P['brand']:{'page_hosts':['rataplan.co.kr']}}))
+            with self.assertRaisesRegex(Hold,'bundle_or_variant'): collect(p,{},None,set(),set())
+        for title in ('더블 콜라겐 에센스 50ml','미나리 진정 세럼 50ml, 1개','선크림 SPF50+ 50ml','토너 패드 60매'):
+            self.assertFalse(explicit_non_single_offer(title))
+    def test_product(self): self.assertEqual(candidate(P,html(),U),(I,'미나리 진정 세럼 50ml','jsonld_product'))
+    def test_other_sku(self):
+        with self.assertRaises(Hold): candidate(P,html(url=U.replace('113','114')),U)
+    def test_og_manual(self): self.assertEqual(candidate(P,'<meta property="og:title" content="미나리 진정 세럼 50ml"><meta property="og:image" content="'+I+'">',U)[2],'og_manual_review')
+    def test_allowed(self):
+        self.assertFalse(allowed('https://rataplan.co.kr.evil.test/a',{'rataplan.co.kr'})); self.assertFalse(allowed('http://rataplan.co.kr/a',{'rataplan.co.kr'}))
+    def test_decode(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG'); self.assertEqual(len(inspect_image(b.getvalue(),'image/png')),64)
+    def test_fake_image(self):
+        with self.assertRaises(Hold): inspect_image(b'<html>oops</html>','image/png')
+    def test_duplicate(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit): return (html().encode(),'text/html',url) if url==U else (b.getvalue(),'image/png',url)
+        p={**P,'listingUrl':U}; policy={'라타플랑':{'page_hosts':['rataplan.co.kr']}}
+        with self.assertRaisesRegex(Hold,'duplicate'): collect(p,policy,Mock(),{I},set())
+        with self.assertRaisesRegex(Hold,'duplicate'): collect(p,policy,Mock(),set(),{hashlib.sha256(b.getvalue()).hexdigest()})
+    def test_retry_backoff(self):
+        self.assertEqual(failure(1,Retry('http_429'),100)['nextRetry'],1900)
+        self.assertEqual(failure(5,Retry('http_503'),100)['status'],'hold')
+    def test_checkpoint(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'state.json'; atomic(p,{'listed:1':{'status':'retry'}})
+            self.assertEqual(read(p)['listed:1']['status'],'retry')
+            self.assertFalse(p.with_suffix('.json.tmp').exists())
+    def test_no_autoapproval(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit): return (html().encode(),'text/html',url) if url==U else (b.getvalue(),'image/png',url)
+        p={**P,'listingUrl':U}; policy={'라타플랑':{'page_hosts':['rataplan.co.kr']}}
+        v=collect(p,policy,Mock(),set(),set()); self.assertEqual(v['status'],'review_required'); self.assertFalse(v['rightsConfirmed'])
+    def test_collection_source_without_manual_approval(self):
+        p={**P,'listingUrl':U}; policy={'라타플랑':{'page_hosts':['rataplan.co.kr']}}
+        self.assertEqual(collection_source(p,policy),U)
+        policy['라타플랑']['collectionAccessDenied']=True
+        self.assertIsNone(collection_source(p,policy))
+        self.assertIsNone(collection_source(p,{}))
+        self.assertIsNone(collection_source({**p,'listingUrl':'https://untrusted.example/product'}, {'라타플랑':{'page_hosts':['rataplan.co.kr']}}))
+    def test_retry_after_seconds(self):
+        self.assertEqual(retry_delay('3600',100),3600)
+        self.assertEqual(failure(1,Retry('http_429',3600),100)['nextRetry'],3700)
+    def test_retry_after_date(self):
+        self.assertEqual(retry_delay('Thu, 01 Jan 1970 01:00:00 GMT',100),3500)
+    def test_redirect_stops_even_for_approved_host(self):
+        from urllib.request import Request
+        with self.assertRaisesRegex(Hold,'redirect_requires_explicit_review'):
+            Redirect({'rataplan.co.kr'}).redirect_request(Request(U),None,302,'',{},U+'#new')
+    def test_labelled_volume_from_official_table(self):
+        page=html(name='미나리 진정 세럼')+'<table><tr><th>내용물의 용량</th><td>50ml</td></tr></table>'
+        self.assertEqual(candidate(P,page,U)[0],I)
+    def test_conflicting_volume_in_table_rejected(self):
+        page=html()+'<table><tr><th>용량</th><td>100ml</td></tr></table>'
+        with self.assertRaises(Hold): candidate(P,page,U)
+    def test_other_sku_even_with_labelled_metadata(self):
+        page=html(url=U.replace('113','114'))+'<table><tr><th>상품명</th><td>미나리 진정 세럼</td></tr><tr><th>용량</th><td>50ml</td></tr></table>'
+        page+='<meta property="og:image" content="'+I+'">'
+        with self.assertRaises(Hold): candidate(P,page,U)
+    def test_unicode_url_and_sku_preserved(self):
+        url='https://rataplan.co.kr/product/미나리-세럼/113/?product_no=113'
+        self.assertIn('%EB',encoded_url(url))
+        self.assertEqual(encoded_url(encoded_url(url)),encoded_url(url))
+        self.assertEqual(page_key(url),page_key(U))
+    def test_known_graymelin_label_not_variant(self):
+        p={**P,'brand':'그레이멜린','name':'그레이멜린 쑥 퓨어 세럼'}
+        match(p,'쑥 퓨어 세럼 50ml [수분진정]')
+        with self.assertRaises(Hold): match(p,'쑥 퓨어 세럼 50ml [리필]')
+        with self.assertRaises(Hold): match(p,'쑥 퓨어 세럼 100ml [수분진정]')
+    def test_mime_mismatch_is_held(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        with self.assertRaisesRegex(Hold,'image_mime_mismatch'):
+            inspect_image(b.getvalue(),'image/jpeg')
+    def test_parser_retry_not_access_bypass(self):
+        self.assertTrue(can_revisit({'reason':'name_mismatch','attempts':1,'matcherRevision':1}))
+        for reason in ('robots_disallowed','http_403','http_429','image_mime_mismatch'):
+            self.assertFalse(can_revisit({'reason':reason,'attempts':1,'matcherRevision':1}))
+        self.assertFalse(can_revisit({'reason':'name_mismatch','attempts':5,'matcherRevision':1}))
+
+    def test_relaxed_missing_volume_stays_review_candidate(self):
+        self.assertEqual(candidate(P,html(name='미나리 진정 세럼'),U,allow_missing_volume=True),
+                         (I,'미나리 진정 세럼','jsonld_product_volume_pending'))
+        for title in ('미나리 진정 세럼 100ml','미나리 진정 토너','미나리 진정 세럼 세트'):
+            with self.assertRaises(Hold):
+                candidate(P,html(name=title),U,allow_missing_volume=True)
+
+    def test_relaxed_volume_requires_explicit_same_product(self):
+        unknown='https://rataplan.co.kr/special/serum'
+        with self.assertRaises(Hold):
+            candidate(P,html(name='미나리 진정 세럼',url=unknown),unknown,allow_missing_volume=True)
+        with self.assertRaises(Hold):
+            candidate(P,html(name='미나리 진정 세럼',url=U.replace('113','114')),U,allow_missing_volume=True)
+        self.assertEqual(page_key(U),page_key('https://rataplan.co.kr/product/serum/113/'))
+        self.assertNotEqual(page_key(U),page_key('https://rataplan.co.kr/product/serum/114/'))
+        self.assertIsNone(explicit_sku('https://rataplan.co.kr/product/serum/113/?product_no=114'))
+
+    def test_no_catalog_volume_and_mime_discrepancy_are_recorded(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200),'white').save(b,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                return (html(name='미나리 진정 세럼').encode(),'text/html',url) if url==U else (b.getvalue(),'image/jpeg',url)
+        p={k:v for k,v in P.items() if k!='volume'}
+        p['listingUrl']=U
+        v=collect(p,{'라타플랑':{'page_hosts':['rataplan.co.kr']}},Mock(),set(),set())
+        self.assertIsNone(v['volume'])
+        self.assertTrue(v['volumeEvidencePending'])
+        self.assertTrue(v['mimeMismatch'])
+        self.assertEqual(v['decodedFormat'],'PNG')
+        self.assertTrue(v['lightBorderHint'])
+        self.assertFalse(v['visualProductVerified'])
+        self.assertFalse(v['rightsConfirmed'])
+        self.assertEqual(v['status'],'review_required')
+
+    def test_missing_volume_bug_revisit_is_bounded(self):
+        previous={'reason':'invalid_record_or_metadata:KeyError','matcherRevision':3,'identity':{'volume':None},'attempts':2}
+        self.assertTrue(can_revisit(previous))
+        self.assertFalse(can_revisit({**previous,'matcherRevision':4}))
+        self.assertFalse(can_revisit({**previous,'attempts':5}))
+        self.assertFalse(can_revisit({**previous,'identity':{'volume':'50ml'}}))
+        self.assertFalse(can_revisit({**previous,'reason':'robots_disallowed'}))
+
+    def test_canonical_diagnostics_preserve_conflicting_sku_hold(self):
+        page=html()+'<link rel="canonical" href="'+U.replace('113','114')+'">'
+        with self.assertRaises(Hold) as caught: candidate(P,page,U)
+        self.assertEqual(str(caught.exception),'canonical_mismatch')
+        self.assertEqual(failure(1,caught.exception)['diagnostic']['canonicalSku'],'114')
+    def test_diagnostic_retries_once_and_never_bypass_access_denial(self):
+        self.assertTrue(can_revisit({'reason':'canonical_mismatch','attempts':2,'matcherRevision':4}))
+        self.assertFalse(can_revisit({'reason':'canonical_mismatch','attempts':2,'matcherRevision':5,'diagnostic':{'canonicalSku':'114'}}))
+        self.assertFalse(can_revisit({'reason':'http_403','attempts':1,'matcherRevision':4}))
+    def test_unknown_image_host_records_evidence_without_fetching(self):
+        external='https://unknown.example/product.jpg'
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url!=U: raise AssertionError('unapproved image host fetched')
+                return (html(image=external).encode(),'text/html',url)
+        with self.assertRaises(Hold) as caught:
+            collect({**P,'listingUrl':U},{'라타플랑':{'page_hosts':['rataplan.co.kr']}},Mock(),set(),set())
+        self.assertEqual(failure(1,caught.exception)['diagnostic']['observedImageHost'],'unknown.example')
+    def test_maxclinic_verified_alias_metadata_only(self):
+        a='https://maxclinic.com/product/detail.html?product_no=1074'
+        b='https://www.maxclinic.co.kr/product/detail.html?product_no=1074'
+        self.assertEqual(page_key(a),page_key(b))
+        self.assertNotEqual(page_key(a),page_key(b.replace('1074','1076')))
+        self.assertFalse(allowed(b,{'maxclinic.com'}))
+        self.assertNotEqual(page_key(a),page_key('https://example.com/product/detail.html?product_no=1074'))
+        p={**P,'brand':'맥스클리닉','name':'맥스클리닉 타임리턴 멜라토닌 크림','volume':'50g'}
+        match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 50g')
+        with self.assertRaises(Hold): match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 25g')
+    def test_scoped_cdn_allows_only_observed_store_path(self):
+        cfg={'page_hosts':['nots.co.kr'],'image_path_prefixes':{'ecimg.cafe24img.com':['/tenant/nots/web/product/']}}
+        self.assertTrue(allowed_image('https://ecimg.cafe24img.com/tenant/nots/web/product/big/a.png',cfg))
+        for path in ('/tenant/other/web/product/a.png','/tenant/nots/web/product/../a.png','/tenant/nots/web/product/%2e%2e/a.png'):
+            self.assertFalse(allowed_image('https://ecimg.cafe24img.com'+path,cfg))
+        row={'reason':'image_host_or_placeholder','attempts':4,'matcherRevision':5,'identity':{'brand':'낫츠'},'diagnostic':{'observedImageHost':'ecimg.cafe24img.com','observedImagePath':'/tenant/nots/web/product/big/a.png'}}
+        self.assertTrue(can_revisit(row,{'낫츠':cfg}))
+        self.assertFalse(can_revisit({**row,'attempts':5},{'낫츠':cfg}))
+        self.assertFalse(can_revisit(row,{'낫츠':{**cfg,'collectionAccessDenied':True}}))
+    def test_source_gap_report_does_not_trust_retail_hosts_or_count_existing_images(self):
+        a={**P,'id':'listed:a','brand':'미등록','listingUrl':'https://retailer.example/item/1'}
+        b={**a,'id':'listed:b','officialUrl':'https://brand.example/product/1'}
+        c={**a,'id':'listed:c','image':'https://existing.example/photo.jpg'}
+        d={**a,'id':'listed:d'}
+        report=source_gap_report([a,b,c,d],{}, {}, {'listed:d'})
+        self.assertEqual(report[0]['count'],2)
+        self.assertEqual(report[0]['officialUrlCandidates'],{'brand.example':1})
+        self.assertEqual(report[0]['listingHosts'],{'retailer.example':2})
+        self.assertIsNone(collection_source(b,{}))
+
+    def retailer_fixture(self):
+        page='https://shop.example/product/serum/123/'
+        image='https://cdn.example/assets/123.png'
+        p={**P,'listingUrl':page}
+        e={'identity':checkpoint_identity(p),'page':page,'image_urls':[image],'gtin':'8801234567893','sourceType':'retailer','accessAllowed':True,'accessEvidence':'https://shop.example/terms','identityEvidence':'https://brand.example/barcode','checkedAt':'2026-12-05','publicationAllowed':False}
+        n={'@type':'Product','url':page,'brand':{'name':p['brand']},'gtin13':e['gtin'],'name':p['name']+' 50ml','image':image}
+        return p,e,n
+    def test_retailer_scope_and_official_priority(self):
+        p,e,n=self.retailer_fixture()
+        policy={'__retailer_products__':{p['id']:e}}
+        self.assertEqual(collection_source(p,policy),e['page'])
+        self.assertIsNone(collection_source({**p,'id':'listed:other'},policy))
+        self.assertIsNone(collection_source({**p,'volume':'100ml'},policy))
+        self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'accessAllowed':False}}}))
+        self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'gtin':'8801234567890'}}}))
+        p={**p,'officialUrl':U}
+        self.assertEqual(collection_source(p,{**policy,p['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
+        self.assertIsNone(collection_source(p,{**policy,p['brand']:{'collectionAccessDenied':True}}))
+    def test_denied_official_host_allows_only_independently_verified_retailer(self):
+        p,e,n=self.retailer_fixture()
+        p={**p,'officialUrl':U}
+        e={**e,'identity':checkpoint_identity(p)}
+        denied={'page_hosts':['rataplan.co.kr'],'image_hosts':['assets.rataplan.co.kr'],'collectionAccessDenied':True}
+        policy={p['brand']:denied,'__retailer_products__':{p['id']:e}}
+        self.assertEqual(collection_source(p,policy),e['page'])
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        requested=[]
+        class Mock:
+            def get(self,url,hosts,limit):
+                requested.append(url)
+                if url==e['page']:
+                    return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                return buf.getvalue(),'image/png',url
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(requested,[e['page'],e['image_urls'][0]])
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed'])
+        for bad in ({**e,'accessAllowed':False},{**e,'image_urls':['https://assets.rataplan.co.kr/p.png']},
+                    {**e,'page':'https://m.rataplan.co.kr/product/123'}):
+            self.assertIsNone(collection_source(p,{**policy,'__retailer_products__':{p['id']:bad}}))
+
+    def test_retailer_exact_identity_and_decode_without_publication(self):
+        p,e,n=self.retailer_fixture()
+        policy={'__retailer_products__':{p['id']:e}}
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']: return ('<script type="application/ld+json">'+json.dumps(n,ensure_ascii=False)+'</script>').encode(),'text/html',url
+                if url!=e['image_urls'][0]: raise AssertionError('unapproved image fetched')
+                return buf.getvalue(),'image/png',url
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(v['sourceType'],'retailer'); self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed']); self.assertFalse(v['visualProductVerified'])
+        for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml 기획'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
+            original=n[key]; n[key]=value
+            with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
+            n[key]=original
+
+    def test_catalog_title_size_requires_exact_sku_and_stays_pending(self):
+        p={**P,'name':P['name']+' 50ml','volume':None}
+        self.assertEqual(candidate(p,html(),U,allow_missing_volume=True)[2],'jsonld_product_volume_pending')
+        with self.assertRaises(Hold): candidate(p,html(name='미나리 진정 세럼 100ml'),U,allow_missing_volume=True)
+        with self.assertRaises(Hold): candidate(p,html(),U,allow_missing_volume=False)
+        for title in ('미나리 진정 세럼 50ml 100ml','미나리 진정 세럼 50ml 더블 기획'):
+            self.assertFalse(catalog_title_volume({**p,'name':title}))
+        row={'reason':'volume_missing_or_mismatch','attempts':1,'matcherRevision':6,'identity':{**p,'listingUrl':U}}
+        self.assertTrue(can_revisit(row))
+        self.assertFalse(can_revisit({**row,'matcherRevision':7}))
+        self.assertFalse(can_revisit({**row,'attempts':5}))
+        self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'}))
+        self.assertFalse(can_revisit(row,{'라타플랑':{'collectionAccessDenied':True}}))
+
+    def test_lindsay_canonical_alias_metadata_only(self):
+        u='https://lindsayshop.com/product/detail.html?product_no=2332'
+        v='https://lindsay.co.kr/product/아줄렌크림/2332/'
+        self.assertEqual(page_key(u),page_key(v))
+        self.assertNotEqual(page_key(u),page_key(v.replace('2332','2333')))
+        self.assertFalse(allowed(v,{'lindsayshop.com'}))
+        row={'reason':'canonical_mismatch','attempts':1,'matcherRevision':6,'identity':{'brand':'린제이'},'diagnostic':{'requestedPageKey':['lindsayshop.com','2332'],'canonicalHost':'lindsay.co.kr','canonicalSku':'2332'}}
+        self.assertTrue(can_revisit(row))
+        self.assertFalse(can_revisit({**row,'matcherRevision':7}))
+        self.assertFalse(can_revisit({**row,'diagnostic':{**row['diagnostic'],'canonicalSku':'2333'}}))
+
+if __name__=='__main__': unittest.main()
+
+
+class SourceDiscoveryPlanTests(unittest.TestCase):
+    def test_offline_plan_is_not_host_permission(self):
+        p={**P,'listingUrl':U,'category':'serum'}
+        registry={'market':'KR','provenance':'official_listing_identity_only','products':[{'id':'lookup:rataplan:113','brand':P['brand'],'officialUrl':U}]}
+        policy={}
+        plan=source_discovery_plan([p],{},policy,set(),registry,[])
+        self.assertEqual(plan[0]['rows'][0]['id'],p['id'])
+        self.assertEqual(plan[0]['count'],1)
+        self.assertFalse(plan[0]['publicationAllowed'])
+        self.assertIsNone(collection_source(p,policy))
+        self.assertEqual(source_discovery_plan([p],{}, {P['brand']:{'collectionAccessDenied':True}},set(),registry,[]),[])
+        self.assertEqual(source_discovery_plan([{**p,'listingUrl':'https://retailer.example/product/113/'}],{},policy,set(),registry,[]),[])
+        self.assertEqual(source_discovery_plan([p],{},policy,{p['id']},registry,[]),[])
+        self.assertEqual(source_discovery_plan([{**p,'image':I}],{},policy,set(),registry,[]),[])
+    def test_plan_excludes_explicit_non_single_offer(self):
+        p={**P,'name':'[1+1] 미나리 진정 세럼 50ml','listingUrl':U}
+        directory=[{'brand':P['brand'],'catalogUrl':'https://rataplan.co.kr/product/list.html?cate_no=5'}]
+        self.assertEqual(source_discovery_plan([p],{}, {},set(),{},directory),[])
+    def test_registry_hint_needs_explicit_product_page(self):
+        p={**P,'listingUrl':'https://rataplan.co.kr/category/serum/5/'}
+        directory=[{'brand':P['brand'],'catalogUrl':'https://rataplan.co.kr/product/list.html?cate_no=5'}]
+        self.assertEqual(source_discovery_plan([p],{}, {},set(),{},directory),[])
+
+
+class ExistingSourceFallbackTests(unittest.TestCase):
+    def test_existing_approved_listing_not_masked_by_unapproved_official_url(self):
+        p={**P,'officialUrl':'https://unknown.example/item/113','listingUrl':U}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        self.assertEqual(collection_source(p,policy),U)
+        self.assertIsNone(collection_source(p,{}))
+        policy[P['brand']]['collectionAccessDenied']=True
+        self.assertIsNone(collection_source(p,policy))
+    def test_explicit_override_is_authoritative(self):
+        p={**P,'listingUrl':U}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr'],'product_urls':{P['id']:'https://unknown.example/item/113'}}}
+        self.assertIsNone(collection_source(p,policy))
+    def test_official_source_remains_preferred(self):
+        p={**P,'officialUrl':U,'listingUrl':U.replace('113','114')}
+        self.assertEqual(collection_source(p,{P['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
+
+
+class HoldRecoveryTests(unittest.TestCase):
+    def test_revision_seven_cdn_recovery_with_scoped_policy_only(self):
+        row={'reason':'image_host_or_placeholder','attempts':2,'matcherRevision':7,'identity':{'brand':'린제이'},'diagnostic':{'observedImageHost':'cafe24img.poxo.com','observedImagePath':'/rimsworld/web/product/big/a.jpg'}}
+        cfg={'page_hosts':['lindsayshop.com'],'image_path_prefixes':{'cafe24img.poxo.com':['/rimsworld/web/product/big/']}}
+        self.assertTrue(can_revisit(row,{'린제이':cfg}))
+        self.assertFalse(can_revisit(row,{}))
+        self.assertTrue(can_revisit({**row,'matcherRevision':8},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':9},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':8,'reason':'robots_disallowed'},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':8},{'린제이':{**cfg,'collectionAccessDenied':True}}))
+        self.assertFalse(can_revisit({**row,'attempts':5},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'reason':'http_403'},{'린제이':cfg}))
+        self.assertFalse(can_revisit(row,{'린제이':{**cfg,'collectionAccessDenied':True}}))
+    def test_recovery_plan_preserves_all_holds_without_approval(self):
+        reasons=['robots_disallowed','http_403','redirect_not_allowed','name_mismatch','volume_missing_or_mismatch','product_identity_or_image_ambiguous','image_host_or_placeholder','image_size_or_format','bundle_or_variant']
+        state={str(i):{'status':'hold','reason':r,'attempts':2} for i,r in enumerate(reasons)}
+        state['audit']={'status':'hold','auditOnly':True}
+        state['candidate']={'status':'review_required'}
+        plan=hold_recovery_plan(state)
+        self.assertEqual(sum(x['count'] for x in plan),len(reasons))
+        self.assertEqual({r['reason'] for x in plan for r in x['rows']},set(reasons))
+        self.assertTrue(all(r['publicationAllowed'] is False for x in plan for r in x['rows']))
+        self.assertEqual(next(x for x in plan if x['action']=='find_independently_permitted_exact_sku_source')['count'],3)
+
+
+class ProductPriorityTests(unittest.TestCase):
+    def test_core_categories_equal_and_sunscreen_last(self):
+        core=[{'id':x,'category':x} for x in ('cleanser','toner','serum','moisturizer')]
+        sun={'id':'sun','category':'sunscreen'}
+        self.assertEqual([product_priority(p) for p in core],[0,0,0,0])
+        self.assertEqual(prioritized_queue([sun,*core[:2]],core[2:],lambda p:False),core+[sun])
+    def test_existing_sunscreen_repair_not_deferred(self):
+        a={'id':'a','category':'sunscreen'}
+        b={'id':'b','category':'toner'}
+        self.assertEqual(prioritized_queue([a,b],[],lambda p:p['id']=='a'),[a,b])
