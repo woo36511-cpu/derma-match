@@ -499,6 +499,9 @@ verifiedFixtureEach([
   ["lookup:aplb:298","serum","40ml",41,"가지열매추출물",true],
   ["lookup:aplb:299","moisturizer","55ml",43,"가지열매추출물",true],
   ["lookup:aplb:301","moisturizer","55ml",42,"가지열매추출물",true],
+  ["lookup:aplb:303","moisturizer","55ml",41,"가지열매추출물",true],
+  ["lookup:aprilskin:1009","moisturizer","60ml",44,"리날룰",true],
+  ["lookup:aprilskin:1014","cleanser","120ml",41,"리모넨",false],
   ["lookup:aplb:265","sunscreen","40ml",58,"소듐아세틸레이티드하이알루로네이트",true],
   ["lookup:aplb:266","sunscreen","40ml",54,"소듐아세틸레이티드하이알루로네이트",true],
   ["lookup:aplb:268","moisturizer","55ml",42,"소듐디엔에이 (1,000ppt)",true],
@@ -513,6 +516,17 @@ verifiedFixtureEach([
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+});
+
+verifiedFixtureEach([
+  ["lookup:aplb:259"],
+  ["lookup:aplb:261"],
+  ["lookup:aplb:262"],
+])("the Korean disclosure specifies lotus flower extract for %s", id => {
+  const formula = publishedFormulas[id];
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id), Date.parse(formula.checkedAt))).toBe(formula);
+  expect(formula.ingredients).toContain("연꽃꽃추출물");
+  expect(formula.ingredients).not.toContain("연꽃추출물");
 });
 
 verifiedFixtureEach([
