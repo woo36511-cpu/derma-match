@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: qualification-dry-run-${{ github.ref }}
@@ -35,7 +36,7 @@ jobs:
         with:
           node-version: '22'
       - name: Unit tests
-        run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/reconcileBatches.test.mjs
+        run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/reconcileBatches.test.mjs scripts/qualification/evidenceWorkQueue.test.mjs
       - name: Evaluate verified formulas without writing catalog
         shell: bash
         run: |
@@ -47,6 +48,27 @@ jobs:
           fi
           node -e 'const r=require(process.argv[1]);console.log(JSON.stringify(r.counts,null,2))' "$RUNNER_TEMP/qualification-report.json" >> "$GITHUB_STEP_SUMMARY"
           git diff --exit-code
+      - name: Build brand research queue and measure actual scheduled intervals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for workflow in brand-discovery-watch qualification-dry-run; do
+            if ! gh run list --workflow "$workflow.yml" --branch main --event schedule --limit 30 --json event,createdAt,status,conclusion > "$RUNNER_TEMP/$workflow.json"; then
+              echo null > "$RUNNER_TEMP/$workflow.json"
+            fi
+          done
+          node -e 'const fs=require("fs");const dir=process.argv[1];const names=["brand-discovery-watch","qualification-dry-run"];console.log(JSON.stringify(Object.fromEntries(names.map(n=>[n,JSON.parse(fs.readFileSync(dir+"/"+n+".json","utf8"))]))))' "$RUNNER_TEMP" > "$RUNNER_TEMP/cadence.json"
+          node scripts/qualification/runEvidenceWorkQueue.mjs "$RUNNER_TEMP/qualification-report.json" "$RUNNER_TEMP/cadence.json" > "$RUNNER_TEMP/evidence-work-queue.json"
+          node -e 'const r=require(process.argv[1]);console.log(JSON.stringify({queue:r.queue.counts,cadence:r.cadence},null,2))' "$RUNNER_TEMP/evidence-work-queue.json" >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
+      - name: Upload research work queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidence-work-queue
+          path: ${{ runner.temp }}/evidence-work-queue.json
+          retention-days: 7
       - name: Upload evaluation report
         uses: actions/upload-artifact@v4
         with:
