@@ -1,3 +1,5 @@
+import bridge from "../src/utils/listedFormulaBridge.js";
+import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { dirname, resolve } from "node:path";
@@ -24,7 +26,13 @@ const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 // Hold this SKU until the brand confirms the full formula. The search listing can stay available.
 excluded.add("lookup:mediheal:1855");
 const formulas = {};
-const products = new Map([...catalog.products, ...base.products].map(product => [product.id, product]));
+const [retail, sources] = await Promise.all([
+  read(new URL("../src/data/retailRoutineLookup.json", import.meta.url)),
+  read(new URL("../src/data/listedFormulaSources.json", import.meta.url)),
+]);
+const listed = bridge.buildListedBridge(retail, [...catalog.products, ...base.products],
+  [...(catalog.discontinued ?? []), ...(base.discontinued ?? [])], sources, getAdultFacialScopeIssue);
+const products = new Map([...catalog.products, ...base.products, ...listed.ready].map(product => [product.id, product]));
 for (const product of products.values()) {
   const review = report.products?.[product.id];
   if (excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR")) continue;
@@ -42,7 +50,12 @@ for (const product of products.values()) {
     !Number.isFinite(holdTime) || !sameReview || Date.parse(review.attemptedAt) <= holdTime
   );
   if (historicalApprovalBlocked) continue;
-  if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
+  // New listed IDs must carry the exact parser-generated ingredient hash; do not accept partial reports.
+  const listedReviewValid = !product.id.startsWith("listed:") || (
+    Array.isArray(review?.ingredients) && review.ingredients.length >= 5 && review.ingredients.length <= 135 &&
+    review.ingredients.every(i => typeof i === "string" && i.length >= 2 && i.length < 100) &&
+    review.hash === createHash("sha256").update(JSON.stringify(review.ingredients)).digest("hex"));
+  if (!listedReviewValid || !newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
     if (currentSaved && !(newerReview && review.status === "full_formula_or_identity_unconfirmed")) {
       formulas[product.id] = saved;
