@@ -1,0 +1,83 @@
+{
+  "schema": "supplemental-observation-v1",
+  "baseSha": "918ad5caac16642c0302974621e3fbb72d4edb56",
+  "checkedAt": "2026-12-05",
+  "scope": "Research only; no recommendation, score, evidence contract or approval change.",
+  "observations": [
+    {
+      "lookupId": "lookup:torriden:2361",
+      "formulaHash": "f2beced7184676e8238f997e8058b1d300af63ab079d6988816229b83da7a3ed",
+      "name": "토리든 다이브인 저분자 히알루론산 수분 버블 세럼",
+      "volume": "115ml",
+      "domesticSource": "https://torriden.com/goods/goods_view.php?goodsNo=2361",
+      "sourceUrl": "https://torriden.us/products/dive-in-bubble-serum",
+      "sourceClass": "manufacturer_official_overseas_product_page",
+      "identity": "US product 115ml; 43 ingredient names and order correspond on manual INCI/Korean-name comparison, but US label omits domestic sodium hyaluronate 350 ppm disclosure; concentrations, lot, test sample version and Korean-market equivalence are unverified.",
+      "newObservations": [
+        {
+          "kind": "manufacturer_descriptive_claim",
+          "quote": "lightweight, non-sticky essence",
+          "meaning": "Manufacturer describes a light nonsticky essence; not a measured texture grade."
+        },
+        {
+          "kind": "manufacturer_reported_study",
+          "endpoint": "sensitive skin irritation",
+          "reportedOutcome": "non-irritant",
+          "sample": 30,
+          "duration": "3 days",
+          "limitations": "No numerical irritation score, scale, population details, protocol, testing institution, test date or domestic sample version."
+        },
+        {
+          "kind": "manufacturer_reported_study",
+          "endpoint": "moisture at 10th stratum corneum layer",
+          "reportedChangePercent": 195.213,
+          "sample": 20,
+          "timepoint": "immediate after use",
+          "limitations": "No baseline absolute units, measurement method, comparison group, institution, test date, source report or confirmed domestic sample."
+        },
+        {
+          "kind": "manufacturer_reported_study",
+          "endpoint": "skin radiance",
+          "reportedChangePercent": 80.657,
+          "sample": 20,
+          "timepoint": "immediate after use",
+          "limitations": "No baseline, method, comparator, source report, institution, date or confirmed domestic sample."
+        }
+      ],
+      "status": "supplemental_only_hold",
+      "remaining": [
+        "domestic test sample identity and concentration",
+        "test protocol/date/institution/full report",
+        "reviewed general-use tolerability",
+        "verified hydration and finish fit"
+      ],
+      "contact": "1600-3584 / info@torriden.com",
+      "inquiryStatus": "queued only; not sent",
+      "strictEvidenceItemsAdded": 0
+    },
+    {
+      "lookupId": "lookup:etude:42424",
+      "formulaHash": "3e1589509691f28ea4266c71a54dcdbdca3d0f05b1a0a7d39dd2c8bc31ddcc5c",
+      "name": "에뛰드 순정 수분 베리어 크림",
+      "volume": "75ml",
+      "domesticSource": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%88%98%eb%b6%84-%eb%b2%a0%eb%a6%ac%ec%96%b4-%ed%81%ac%eb%a6%bc-75ml-2/",
+      "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000526425692",
+      "additionalSource": "https://emart.ssg.com/item/itemView.ssg?itemId=1000883893238&salestrNo=6005&siteNo=6001",
+      "sourceClass": "domestic_retail_listing_not_authoritative_for_formula",
+      "identity": "Same nominal 75ml and manufacturer listed; retailer list contains trehalose, glucose, ammonium acryloyldimethyltaurate/VP copolymer absent from verified domestic list, which instead contains carbomer and tromethamine. Do not combine.",
+      "status": "formula_identity_mismatch_retail_source_excluded",
+      "remaining": [
+        "current formula-specific texture/test data"
+      ],
+      "strictEvidenceItemsAdded": 0
+    }
+  ],
+  "metrics": {
+    "productsInvestigated": 3,
+    "productsWithNewSupplementalObservations": 2,
+    "newStrictFacts": 0,
+    "newApprovalProposals": 0,
+    "approvedIncrease": 0,
+    "notes": "Torriden 2393 search did not provide new reliable evidence. No duplicate prior study or retailer URL found in nine prior supplemental files and main Torriden batch; no external message sent."
+  }
+}
