@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T03:52:03Z",
-  "baseCommit": "b08dbb6e2a34705bf9ac7797e08b98fb13d622c1",
+  "updatedAt": "2026-12-05T04:53:35.000Z",
+  "baseCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "무무키",
+  "nextBrandKey": "뮤스템",
   "counts": {
     "queue": 475,
-    "brandsChecked": 148,
+    "brandsChecked": 150,
     "brandsFullyCovered": 0,
-    "newCandidates": 8,
+    "newCandidates": 3,
     "pendingPublication": 0
   },
   "brands": {
@@ -39722,20 +39722,410 @@
         "productionStatus": "pending_verified_merge_and_window",
         "mergeCommit": "944ef3982adb753abb8bdc6daf66d79a102ebafd"
       }
+    },
+    "무무키": {
+      "brand": "무무키",
+      "aliases": [
+        "MUMUKI"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 ALL p1–3 및 SKINCARE p1–2에서 해당 세안제 미확인. 버블 마스크 41은 씻어내지 않는 마스크.",
+        "toner": "독립 토너 미확인. 크림 미스트 28은 공식 사용 단계 대기.",
+        "serum": "공식 ALL, SKINCARE, ALOE p1의 앰플 73 확인. 허니 바나나 40은 기존 30ml ID 유지.",
+        "moisturizer": "공식 ALL p1·p2, SKINCARE 및 BDRN·ALOE에서 캡슐 크림 24 및 젤 크림 74 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=23",
+          "scope": "공식 ALL",
+          "status": "checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listedPerPage": [
+            12,
+            12,
+            1
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=24",
+          "scope": "NEW",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=25",
+          "scope": "BEST",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            12,
+            3
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=51",
+          "scope": "SKINCARE",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            12,
+            6
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=52",
+          "scope": "SET",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=55",
+          "scope": "BDRN",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            12,
+            2
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/product/list.html?cate_no=56",
+          "scope": "ALOE",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://www.mumuki.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "listed": 25
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A020338",
+          "scope": "올리브영 브랜드관",
+          "status": "unconfirmed",
+          "reason": "상품 상세에 나온 브랜드 코드의 공개 브랜드관에 상품 목록 분류 ID가 없음. 마지막 페이지 미확인."
+        }
+      ],
+      "existingLookupIds": [
+        "listed:863ae9932d5b132aad9506eb"
+      ],
+      "candidates": [
+        {
+          "id": "listed:4a1746fcbf0c2a0dbbe98e18",
+          "name": "무무키 허니 바나나 BDRN 캡슐 크림",
+          "brand": "무무키",
+          "brandAlias": "MUMUKI",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.mumuki.kr/product/detail.html?product_no=24",
+          "sourceProductId": "24",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 569,
+          "prHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
+          "mergeCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf"
+        },
+        {
+          "id": "listed:bb7046999dd2be33b48dd625",
+          "name": "무무키 알로에 시카 테카 진정 앰플",
+          "brand": "무무키",
+          "brandAlias": "MUMUKI",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.mumuki.kr/product/detail.html?product_no=73",
+          "sourceProductId": "73",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 569,
+          "prHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
+          "mergeCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf"
+        },
+        {
+          "id": "listed:77dddeab43378220aab13146",
+          "name": "무무키 알로에 시카 테카 진정 젤 크림",
+          "brand": "무무키",
+          "brandAlias": "MUMUKI",
+          "category": "moisturizer",
+          "volume": "110g",
+          "listingUrl": "https://www.mumuki.kr/product/detail.html?product_no=74",
+          "sourceProductId": "74",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 569,
+          "prHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
+          "mergeCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "무무키",
+          "sourceProductId": "28",
+          "name": "허니 바나나 BDRN 크림 미스트 100ml",
+          "category": "toner",
+          "sourceUrl": "https://www.mumuki.kr/product/detail.html?product_no=28",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 고시는 수시 분사 얼굴 미스트로 표시. 토너·크림과 같은 사용 단계인지 대기."
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 전제품과 관련 카테고리 종점 확인. 올리브영 브랜드관의 전체 목록과 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 569,
+        "prHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
+        "status": "merged",
+        "ciStatus": "success",
+        "localTestCount": 28,
+        "localBuild": "success",
+        "workflowRunId": 47480449622,
+        "productionStatus": "pending_verified_merge_and_window",
+        "mergeCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf"
+      }
+    },
+    "무슈제이": {
+      "brand": "무슈제이",
+      "aliases": [
+        "MONSIEUR J",
+        "MONSIEURJ"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 SHOP p1·올리브영 브랜드관 p1에서 젠틀 클레이 클렌저 150ml 기존 ID 대조.",
+        "toner": "공식 스킨·로션 p1에 토너처럼 쓰는 흔적 모공 에센스 표시. 검색 품목과 버전 대조 대기.",
+        "serum": "공식 스킨·로션 p1 에센스 130. 올리브영 로션/에센스 선택형 기존 ID 유지.",
+        "moisturizer": "공식 스킨·로션 p1의 129와 ALL-IN-ONE p1의 152·78·44 확인. 기존 옵션, 보습 제형 또는 단품 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=90",
+          "scope": "공식 SHOP",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            11
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=81",
+          "scope": "ALL-IN-ONE",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=83",
+          "scope": "스킨·로션",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=79",
+          "scope": "BEST",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=99",
+          "scope": "SET",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=109",
+          "scope": "상품 행사",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/product/list.html?cate_no=111",
+          "scope": "상품 행사",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://monsieurj.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "listed": 18
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003741",
+          "scope": "올리브영 브랜드관",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 8
+        }
+      ],
+      "existingLookupIds": [
+        "listed:030d7f9a480e20549dd7ff11",
+        "listed:36d719f95cdb351bef13e294"
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "brand": "무슈제이",
+          "sourceProductId": "129",
+          "name": "레티놀로지 흔적 모공 로션",
+          "category": "moisturizer",
+          "sourceUrl": "https://monsieurj.co.kr/product/detail.html?product_no=129",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "기존 올리브영 데일리 리페어 로션/에센스 선택형 ID와 동일 버전·용량 확인 대기."
+        },
+        {
+          "brand": "무슈제이",
+          "sourceProductId": "130",
+          "name": "레티놀로지 흔적 모공 에센스",
+          "category": "serum",
+          "sourceUrl": "https://monsieurj.co.kr/product/detail.html?product_no=130",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "기존 올리브영 에센스 옵션과 제품명·용량·국내 버전 관계 및 사용 단계 대기."
+        },
+        {
+          "brand": "무슈제이",
+          "sourceProductId": "78",
+          "name": "베이직 아쿠아 올인원 200ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://monsieurj.co.kr/product/detail.html?product_no=78",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 200ml+120ml, 올리브영 200ml+200ml 기획을 확인. 동일 보습 단품 판매 버전 확인 대기."
+        },
+        {
+          "brand": "무슈제이",
+          "sourceProductId": "152",
+          "name": "세라 부스트 올인원 200ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://monsieurj.co.kr/product/detail.html?product_no=152",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 단품과 일시품절 표시 확인. 얼굴 보습로션·젤크림 제형 또는 사용 단계의 직접 근거 대기."
+        },
+        {
+          "brand": "무슈제이",
+          "sourceProductId": "44",
+          "name": "굿 페이스 올인원",
+          "category": "moisturizer",
+          "sourceUrl": "https://monsieurj.co.kr/product/detail.html?product_no=44",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 더블 세트만 확인. 개별 본품·용량 및 보습로션·젤크림 제형 근거 대기."
+        }
+      ],
+      "unconfirmed": [
+        "공식몰과 올리브영의 관련 목록 종점 확인. 기존 옵션과 국내 버전·제형 관계 일부 미확인."
+      ],
+      "publication": {
+        "status": "no_eligible_candidates"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T03:52:03Z",
+    "checkedAt": "2026-12-05T04:53:35.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "b08dbb6e2a34705bf9ac7797e08b98fb13d622c1",
-    "newlyMerged": 8,
-    "productionVerified": 181,
+    "mainCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
+    "newlyMerged": 3,
+    "productionVerified": 0,
     "deploymentStatus": "skipped_existing_request_and_six_hour_interval",
-    "newPr": 564,
-    "newPrHead": "721d244eda4f815d5e78a070d577229fcf8796f0",
+    "newPr": 569,
+    "newPrHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
     "newPrStatus": "merged",
-    "newlySubmitted": 8,
+    "newlySubmitted": 3,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -39760,7 +40150,7 @@
       "APLB PDRN 비타민C 앰플 세럼 40ml 국내 전성분 확인",
       "르뮤 검색 23개 확인"
     ],
-    "nextProductionPending": 28,
+    "nextProductionPending": 31,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -39780,9 +40170,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T03:47:42Z",
-    "workflowRunId": 47470230422,
-    "mergeCommit": "944ef3982adb753abb8bdc6daf66d79a102ebafd",
+    "aliasCheckedAt": "2026-12-05T04:52:43.000Z",
+    "workflowRunId": 47480449622,
+    "mergeCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
     "productionFormulaBatchVerified": 51,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -39802,15 +40192,8 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": {
-      "sha": "b08dbb6e2a34705bf9ac7797e08b98fb13d622c1",
-      "workflowRunId": 47475520995,
-      "ciStatus": "in_progress",
-      "searchCount": 28,
-      "formulaCount": 8,
-      "existingFacetCorrections": 1
-    },
-    "production": 181,
+    "latestUnpublishedMain": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
+    "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
       "sha": "c77eea933c1990edbbb7f428ec4c24b54dbb32fa",
@@ -39846,10 +40229,10 @@
       "repoDataLossObserved": false,
       "recoveryPr": 559,
       "recoveryMergeCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "replayRunId": 47475016434,
-      "replayAt": "2026-12-05T03:52:03Z",
-      "activeBefore": 352,
-      "replayedActive": 233,
+      "replayRunId": 47480204436,
+      "replayAt": "2026-12-05T04:53:35.000Z",
+      "activeBefore": 355,
+      "replayedActive": 236,
       "proposedReviewOnly": 120,
       "sameLookupIdentity": 120,
       "explicitFormulaChange": 0,
@@ -39867,19 +40250,21 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "모토몬트",
-      "몰바니"
+      "무무키",
+      "무슈제이"
     ],
-    "newCandidates": 8,
-    "eligibleCandidates": 8,
-    "identityPending": 3,
-    "pr": 564,
-    "prHead": "721d244eda4f815d5e78a070d577229fcf8796f0",
-    "nextBrandKey": "무무키",
-    "merged": 8,
-    "production": 181,
-    "productionFormula": 51,
-    "workflowRunId": 47474938796,
-    "existingCorrectionsMerged": 1
+    "newCandidates": 3,
+    "eligibleCandidates": 3,
+    "identityPending": 6,
+    "pr": 569,
+    "prHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
+    "nextBrandKey": "뮤스템",
+    "merged": 3,
+    "production": 0,
+    "productionFormula": 0,
+    "workflowRunId": 47480449622,
+    "existingCorrectionsMerged": 0,
+    "checkedPercent": 31.58,
+    "totalUnpublishedFormula": 11
   }
 }
