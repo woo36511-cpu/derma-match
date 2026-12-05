@@ -13,7 +13,7 @@ const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.
 const now=Date.parse("2026-12-06T12:00:00Z");
 const select=(extra={})=>selectReviewedBasicCare({inputs,confirmation,fingerprint,now,...extra});
 // Hypothetical non-duplicate catalog resolver only: do not count as live products.
-const hypotheticalRecords=registry.records.map(r=>({...r,status:"reviewed_basic"}));
+const hypotheticalRecords=registry.records.map(r=>({...r,status:"reviewed_basic",scope:"general_adult_dry_basic_moisturizing_only"}));
 const independent={records:hypotheticalRecords,resolveProduct:id=>({...formulas[id],id,officialUrl:formulas[id].sourceUrl}),catalogProduct:()=>undefined};
 const simulate=(extra={})=>select({...independent,...extra});
 test("actual catalog: both Etude lookup aliases resolve to existing reviewed products, no new approvals",async()=>{
