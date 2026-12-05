@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T00:03:00.390Z",
-  "baseCommit": "2e8186575996064555998def0103bc5122cbbe11",
+  "updatedAt": "2026-12-05T00:58:51Z",
+  "baseCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "메이영",
+  "nextBrandKey": "멘톨로지",
   "counts": {
     "queue": 475,
-    "brandsChecked": 140,
+    "brandsChecked": 142,
     "brandsFullyCovered": 0,
-    "newCandidates": 3,
+    "newCandidates": 15,
     "pendingPublication": 0
   },
   "brands": {
@@ -36651,20 +36651,619 @@
         "mergeCommit": "2e8186575996064555998def0103bc5122cbbe11",
         "combinedLocalTestCount": 224
       }
+    },
+    "메이영": {
+      "brand": "메이영",
+      "aliases": [
+        "MAY YOUNG"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 Cleansing 44 마지막 p1, ALL p1–3 및 사이트맵. 오일 투 폼 195ml 기존 올리브영 ID와 연결.",
+        "toner": "공식 ALL 43·Skincare 45 및 사이트맵에서 비건 모이스트 에센스 토너 150ml 발견.",
+        "serum": "공식 ALL 43·Skincare 45 및 사이트맵에서 앰플 1종·세럼 2종 확인. 레티놀 품목은 같은 ID의 공식 모바일 상세 확인.",
+        "moisturizer": "공식 ALL·Skincare·사이트맵. 크림 앰플은 공식 제형명에 따라 세럼에 1회 계상했고, 독립 보습 크림은 확인한 목록에서 발견되지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://mayyoung.kr/product/list.html?cate_no=43",
+          "scope": "국내 공식 전체",
+          "status": "checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listed": 13,
+          "listedPerPage": [
+            6,
+            6,
+            1
+          ]
+        },
+        {
+          "url": "https://mayyoung.kr/product/list.html?cate_no=44",
+          "scope": "Cleansing",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://mayyoung.kr/product/list.html?cate_no=45",
+          "scope": "Skincare",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ]
+        },
+        {
+          "url": "https://mayyoung.kr/product/list.html?cate_no=46",
+          "scope": "Best",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://mayyoung.kr/product/list.html?cate_no=51",
+          "scope": "Set",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://mayyoung.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "productLinks": 16
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000244706",
+          "scope": "올리브영 기존 상품",
+          "status": "product_only",
+          "sourceProductId": "A000000244706"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:899dfa3cdd575f10623a44bd"
+      ],
+      "candidates": [
+        {
+          "id": "listed:152c25f3337157130119e8cd",
+          "name": "메이영 비건 모이스트 에센스 토너",
+          "brand": "메이영",
+          "brandAlias": "MAY YOUNG",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://mayyoung.kr/product/detail.html?product_no=22",
+          "sourceProductId": "22",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:6c2fec654c5a7f481c596ba9",
+          "name": "메이영 비건 모이스트 크림 앰플",
+          "brand": "메이영",
+          "brandAlias": "MAY YOUNG",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mayyoung.kr/product/detail.html?product_no=24",
+          "sourceProductId": "24",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:82dbfc158edc036787c41524",
+          "name": "메이영 나이아신 토닝 세럼",
+          "brand": "메이영",
+          "brandAlias": "MAY YOUNG",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://mayyoung.kr/product/detail.html?product_no=59",
+          "sourceProductId": "59",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:2b10204e0ad74ceb9cb79b71",
+          "name": "메이영 레티놀 콜라겐 부스팅 세럼",
+          "brand": "메이영",
+          "brandAlias": "MAY YOUNG",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://m.mayyoung.kr/product/detail.html?cate_no=42&display_group=1&product_no=60",
+          "sourceProductId": "60",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "메이영",
+          "sourceProductId": "72",
+          "name": "모공 리페어 스피큘 필링 앰플 50ml",
+          "category": "serum",
+          "sourceUrl": "https://mayyoung.kr/product/detail.html?product_no=72",
+          "reason": "공식 사용법에서 바르고 두는 기초 앰플인지 필링 제품인지 구분 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "메이영",
+          "sourceProductId": "75",
+          "name": "블랙헤드 원스텝 클리어 패드 30매",
+          "category": "toner",
+          "sourceUrl": "https://mayyoung.kr/product/detail.html?product_no=75",
+          "reason": "얼굴용 토너 패드인지 국소 피지 관리 제품인지 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        }
+      ],
+      "unconfirmed": [
+        "허용 판매처의 독립 브랜드관 및 마지막 페이지 미확인.",
+        "수집기에서 60 데스크톱 응답 503. 동일 국내 상품 ID의 공개 모바일 상세에서 식별."
+      ],
+      "publication": {
+        "pr": 553,
+        "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+        "status": "merged",
+        "localTestCount": 40,
+        "localBuild": "success",
+        "workflowRunId": 47457587138,
+        "ciStatus": "success",
+        "productionStatus": "pending_vercel_daily_quota",
+        "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+      }
+    },
+    "메이크프렘": {
+      "brand": "메이크프렘",
+      "aliases": [
+        "make p:rem",
+        "메이크프램"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징, Safe Me·Inteca 라인 및 올리브영 p1–2. 소다 폼은 공식 상세, 인테카 폼은 본사 공식 G마켓 상세로 본품 확인.",
+        "toner": "공식 토너·라인별 공개 목록 및 올리브영 p1–2에서 에센스 토너·라이스·PDRN 단품을 대조.",
+        "serum": "공식 세럼·라인별 공개 목록 및 올리브영 p1–2. 인테카 수딩과 탱자C 단품 확인.",
+        "moisturizer": "공식 크림·라인별 공개 목록 및 올리브영 p1–2. 4종의 공식 상세 본품 확인, 인테카 용량/버전은 대기."
+      },
+      "sources": [
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001003",
+          "scope": "공식 전제품",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastCheckedPage": 2
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001001001",
+          "scope": "공식 카테고리 전체",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastCheckedPage": 2
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001001002",
+          "scope": "공식 클렌징",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001001003",
+          "scope": "공식 토너",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001001004",
+          "scope": "공식 세럼",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001001006",
+          "scope": "공식 크림",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001002014",
+          "scope": "Inteca 라인",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001002001",
+          "scope": "Safe Me 라인",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://makeprem.com/goods/goods_list.php?cateCd=001002016",
+          "scope": "Rice 라인",
+          "status": "indexed_partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastCheckedPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002310",
+          "scope": "올리브영 브랜드관",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listed": 42,
+          "listedPerPage": [
+            24,
+            18
+          ]
+        },
+        {
+          "url": "https://minishop.gmarket.co.kr/makeprem/List",
+          "scope": "G마켓 메이크프렘 본사 공식 스토어",
+          "status": "indexed_partial",
+          "productId": "2958180532"
+        },
+        {
+          "url": "https://makeprem.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "blocked",
+          "httpStatus": 403
+        }
+      ],
+      "existingLookupIds": [
+        "listed:659ed525381c2f1b533db6b7",
+        "listed:b8cd006266f3ba2728b1574b",
+        "listed:4b21c9bbb29ef3720c2ecdb8",
+        "listed:02465c009715740f15b89e6a",
+        "listed:80074eed12f96eba3eab9fae",
+        "listed:9b2aa180f218e69b5fcbc0fc",
+        "listed:d03c592e6de85ab59a3e083a",
+        "listed:68c60856853a7d6161a0cd1f",
+        "listed:4913136a1e3eb386bde45637",
+        "listed:4da14b04cbb7792890cb49ba",
+        "listed:4d8605f7f474ee71a871fe76",
+        "listed:e4f09262e0ceda07dcbb5fbb",
+        "listed:62cc3dd483b5f27330c32e91",
+        "listed:a092e0017352d2507bd69187",
+        "listed:6ec0511f431fc33473e4ea94",
+        "listed:38b214c89eff3031dbf43618",
+        "listed:b2c1984c873b5f249d52d515",
+        "listed:679135b8df2bd0050c9a0a44",
+        "listed:49783cd79a650a8c9b97436a",
+        "listed:f9958e8276723260147d725f",
+        "listed:704ac5420f9c2af1b30f197d",
+        "listed:7886298cdab7985f5782b9dd"
+      ],
+      "candidates": [
+        {
+          "id": "listed:522422b06fa9cf0aae96cf43",
+          "name": "메이크프렘 소다 포어 클렌징 폼",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000475",
+          "sourceProductId": "1000000475",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:74d1833c12f8c1c79d575129",
+          "name": "메이크프렘 인테카 수딩 클렌징 폼",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=2958180532",
+          "sourceProductId": "2958180532",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:5e0e20b5e550ee5c4dc4b2c1",
+          "name": "메이크프렘 세이프 미 릴리프 에센스 토너",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000404",
+          "sourceProductId": "1000000404",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:17f207113832f29d8e621de2",
+          "name": "메이크프렘 라이스 리포좀 판테놀 모이스처 토너",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000432",
+          "sourceProductId": "1000000432",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:26a889b65f6576d788b700f9",
+          "name": "메이크프렘 글루타치온 PDRN 글로우 토너",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000457",
+          "sourceProductId": "1000000457",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:e6af6a4ae176f0e6bc71e0ab",
+          "name": "메이크프렘 인테카 트러블 수딩 세럼",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000271",
+          "sourceProductId": "1000000271",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:ad1958f8cd8911a47ae20332",
+          "name": "메이크프렘 탱자C 잡티 세럼",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "serum",
+          "volume": "40ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=2178",
+          "sourceProductId": "2178",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:f96b8c5f7b28e0cb2705687a",
+          "name": "메이크프렘 세이프 미 릴리프 모이스처 크림12",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1031",
+          "sourceProductId": "1031",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:a554827fb4684064ff2d27ed",
+          "name": "메이크프렘 글루타치온 PDRN 글로우 크림",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000456",
+          "sourceProductId": "1000000456",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:5d7cb4626b557d4164aa3111",
+          "name": "메이크프렘 라이스 리포좀 세라마이드 배리어 크림",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000434",
+          "sourceProductId": "1000000434",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        },
+        {
+          "id": "listed:675eb816c50b9d1de440609e",
+          "name": "메이크프렘 이온 스플래쉬 수분 캡슐 크림",
+          "brand": "메이크프렘",
+          "brandAlias": "make p:rem",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000459",
+          "sourceProductId": "1000000459",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 553,
+          "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+          "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "메이크프렘",
+          "sourceProductId": "1000000299",
+          "name": "글루타치온 글로우 세럼 50ml+10ml",
+          "category": "serum",
+          "sourceUrl": "https://makeprem.com/goods/goods_view.php?goodsNo=1000000299",
+          "reason": "단독 본품 SKU와 소용량 동봉 기획 관계 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "메이크프렘",
+          "sourceProductId": "A000001008987",
+          "name": "이온 스플래쉬 미스트 100ml",
+          "category": "serum",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001008987",
+          "reason": "세럼 필터에 해당하는지 미스트 제품 제형과 사용 위치 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "메이크프렘",
+          "sourceProductId": null,
+          "name": "프로틴 클렌저 30ml",
+          "category": "cleanser",
+          "sourceUrl": "https://makeprem.com/",
+          "reason": "공식 홈의 증정용 소용량. 정규 완제품 상품 ID 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "메이크프렘",
+          "sourceProductId": "70ml/80ml",
+          "name": "인테카 수딩크림 70ml·80ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://makeprem.com/goods/goods_list.php?cateCd=001002014",
+          "reason": "기존 올리브영과 쿠팡 검색 상품의 70ml·80ml 단품/기획 및 국내 처방 버전 대응 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        }
+      ],
+      "unconfirmed": [
+        "공식 홈페이지·사이트맵 직접 요청 403. 공개 검색에서 읽힌 공식 카테고리 범위만 기록했고 일부 마지막 페이지 미확인.",
+        "G마켓 브랜드관 직접 요청 시간 초과. 공개 본사 상품 상세 확인, 브랜드관 마지막 페이지 미확인."
+      ],
+      "publication": {
+        "pr": 553,
+        "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+        "status": "merged",
+        "localTestCount": 40,
+        "localBuild": "success",
+        "workflowRunId": 47457587138,
+        "ciStatus": "success",
+        "productionStatus": "pending_vercel_daily_quota",
+        "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T00:03:00.390Z",
+    "checkedAt": "2026-12-05T00:58:51Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "2e8186575996064555998def0103bc5122cbbe11",
-    "newlyMerged": 3,
+    "mainCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
+    "newlyMerged": 15,
     "productionVerified": 0,
     "deploymentStatus": "skipped_vercel_retry_after",
-    "newPr": 550,
-    "newPrHead": "6249bec35ea9da5223bf44347898e7831e95a3ab",
+    "newPr": 553,
+    "newPrHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
     "newPrStatus": "merged",
-    "newlySubmitted": 3,
+    "newlySubmitted": 15,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -36689,7 +37288,7 @@
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 161,
+    "nextProductionPending": 176,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -36710,8 +37309,8 @@
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "aliasCheckedAt": "2026-12-04T21:52:48.437Z",
-    "workflowRunId": 47450588099,
-    "mergeCommit": "2e8186575996064555998def0103bc5122cbbe11",
+    "workflowRunId": 47457587138,
+    "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -36732,11 +37331,11 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "2e8186575996064555998def0103bc5122cbbe11",
-      "workflowRunId": 47451294530,
-      "ciStatus": "queued",
-      "searchCount": 161,
-      "formulaCount": 44
+      "sha": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
+      "workflowRunId": 47458171162,
+      "ciStatus": "in_progress",
+      "searchCount": 176,
+      "formulaCount": 47
     },
     "production": 0,
     "latestProductionAttempt": {
@@ -36780,17 +37379,17 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "메디힐",
-      "메리플래닛"
+      "메이영",
+      "메이크프렘"
     ],
-    "newCandidates": 3,
-    "eligibleCandidates": 3,
-    "identityPending": 5,
-    "pr": 550,
-    "prHead": "6249bec35ea9da5223bf44347898e7831e95a3ab",
-    "nextBrandKey": "메이영",
-    "merged": 3,
+    "newCandidates": 15,
+    "eligibleCandidates": 15,
+    "identityPending": 6,
+    "pr": 553,
+    "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+    "nextBrandKey": "멘톨로지",
+    "merged": 15,
     "production": 0,
-    "workflowRunId": 47450588099
+    "workflowRunId": 47457587138
   }
 }
