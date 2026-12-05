@@ -10,10 +10,14 @@ const f={name:"fixture",category:"moisturizer",volume:"40ml",sourceUrl:"https://
 const p={id:99,name:f.name,category:"cream",volume:f.volume,link:f.sourceUrl,fullIngredients:f.ingredients,legacyLookupIds:[id],evidence:{domesticFormulaVerified:true,fullIngredientsVerified:true}};
 test("canonical alias must exactly match formula and is never guessed from name",()=>{
   expect(getCatalogExperienceReference(p,{[id]:f},now)).toEqual({id,formula:f});
+  expect(getCatalogExperienceReference(p,{[id]:{...f,checkedAt:new Date(now+3600000).toISOString()}},now)).toBeNull();
   for(const patch of [{volume:"50ml"},{link:"https://other.example"},{fullIngredients:["정제수"]},{legacyLookupIds:[]}])expect(getCatalogExperienceReference({...p,...patch},{[id]:f},now)).toBeNull();
   expect(getCatalogExperienceReference({...p,legacyLookupIds:[id,"lookup:fixture:2"]},{[id]:f,"lookup:fixture:2":f},now)).toBeNull();
 });
 test("approved fit uses only eligible exact linked product and fresh matching aggregate",()=>{
+  // The replay refreshes actual catalog timestamps. Evaluate live data at execution time,
+  // not the fixed clock for the synthetic identity fixture above.
+  const now=Date.now();
   const product=products.find(p=>getProductEvidenceStatus(p).eligible && getCatalogExperienceReference(p,formulas,now));
   expect(product).toBeDefined();
   const {id,formula}=getCatalogExperienceReference(product,formulas,now);
