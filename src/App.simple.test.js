@@ -58,12 +58,39 @@ const expectCollapsed = name => expect(screen.getByText(name, { selector: "summa
 const records = () => JSON.parse(localStorage.getItem(JOURNEY_HISTORY_KEY) || "[]");
 const values = Object.fromEntries(skinSurveyQuestions.map(q => [q.id, q.type === "multi" ? [q.options[0].label] : q.options[0].label]));
 beforeEach(() => { localStorage.clear(); window.history.replaceState({}, "", "/"); });
+test("photo comes first and only current product users see the registration search", () => {
+  render(<App />);
+  click("내 피부에 맞는 루틴 받기");
+  expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
+  click("사진 없이 계속");
+  expect(screen.queryByRole("searchbox")).not.toBeInTheDocument();
+  click("있어요");
+  fireEvent.change(screen.getByRole("searchbox", { name: "브랜드나 제품명" }), {
+    target: { value: "굿모닝 젤 클렌저" },
+  });
+  click("코스알엑스 약산성 굿모닝 젤 클렌저 추가");
+  click("피부 상태 질문으로");
+  expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
+  click("시작 화면으로");
+  click(/지금 쓰는 화장품 찾기/);
+  expect(screen.getByRole("combobox", { name: "코스알엑스 약산성 굿모닝 젤 클렌저 사용 반응" })).toBeVisible();
+});
+
+test("users without current products continue straight to the skin questions", () => {
+  render(<App />);
+  click("내 피부에 맞는 루틴 받기");
+  click("사진 없이 계속");
+  click("없어요");
+  expect(screen.queryByRole("searchbox")).not.toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
+});
+
 function baseSurvey(overrides = {}, { setup, allowSurveyReview } = {}) {
   if (setup) {
     click(/지금 쓰는 화장품 찾기/);
     setup();
   }
-  click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
+  click("내 피부에 맞는 루틴 받기"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   if (allowSurveyReview) {
     const checkbox = screen.getByRole("checkbox", { name: "설문 자료 수집·이용에 동의해요 (선택)" });
     expect(checkbox).not.toBeChecked();
@@ -180,7 +207,7 @@ test("a first survey keeps a comfortable serum, prioritizes a heavy moisturizer 
   const cream = "피지오겔 DMT 데일리 모이스쳐 테라피 페이셜 크림";
   const add = (query, name, reaction) => {
     fireEvent.change(screen.getByRole("searchbox", { name: "브랜드나 제품명" }), { target: { value: query } });
-    click(name + " 내 루틴에 담기");
+    click(name + " 추가");
     fireEvent.change(screen.getByRole("combobox", { name: name + " 사용 반응" }), { target: { value: reaction } });
   };
   baseSurvey({ moisturizerUse: "heavy" }, { setup: () => {
@@ -426,7 +453,7 @@ test("unknown follow-up observations suppress a new routine and do not crash on 
 });
 
 test("conflicting answers get a clarification instead of a forced type, and guidance starts folded", () => {
-  render(<App />); click("내 피부에 맞는 루틴 받기"); click("사진 없이 설문 시작");
+  render(<App />); click("내 피부에 맞는 루틴 받기"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expectCollapsed("답변 기준 자세히 보기");
   click("시작 화면으로");
   baseSurvey({ drynessArea: "cheeks", drynessTiming: "persistent", moisturizerUse: "comfortable", drynessContext: "unknown", contextDryArea: "unknown" }); extraCare({ concern: "none" });
@@ -442,7 +469,7 @@ test("historical simple results keep the historical scale until a fresh survey i
   render(<App />); click("최근 결과 다시 보기");
   expect(screen.getByText("예전 설문 기준으로 저장된 결과예요. 당시 답변과 점수를 유지했어요.")).toBeInTheDocument();
   expect(records()[0].skinMeasurement.measurementVersion).toBe("survey-8-axis-v1");
-  click("새 기준으로 다시 확인"); click("사진 없이 설문 시작");
+  click("새 기준으로 다시 확인"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
   expect(records()[0].skinMeasurement).toEqual(record.skinMeasurement);
 });
@@ -485,7 +512,7 @@ test("saved product IDs remain historical when recommendation rules change, and 
   expect(screen.getByText(/저장 당시의 제품 후보/)).toBeInTheDocument();
   expect(screen.getByText("닥터지 약산성 클렌징 젤 폼")).toBeInTheDocument();
   expect(records()[0].routine).toEqual(record.routine);
-  click("새 기준으로 다시 확인"); click("사진 없이 설문 시작");
+  click("새 기준으로 다시 확인"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeInTheDocument();
 });
 
@@ -495,10 +522,10 @@ test("the verified Zeroid 240ml single item can be found by brand and added to t
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   const product = "제로이드 포밍 클렌저 240ml";
   fireEvent.change(search, { target: { value: "제로이드" } });
-  expect(screen.getByRole("button", { name: product + " 내 루틴에 담기" })).toBeEnabled();
+  expect(screen.getByRole("button", { name: product + " 추가" })).toBeEnabled();
   fireEvent.change(search, { target: { value: product } });
-  click(product + " 내 루틴에 담기");
-  expect(screen.getByRole("button", { name: product + " 내 루틴에 담음" })).toBeDisabled();
+  click(product + " 추가");
+  expect(screen.getByRole("button", { name: product + " 사용 중" })).toBeDisabled();
 });
 
 test("Arencia's three verified 120g cleansers are distinct searchable single items", () => {
@@ -508,11 +535,11 @@ test("Arencia's three verified 120g cleansers are distinct searchable single ite
   const names = ["그린", "로즈힙", "블루 히솝"].map(variant => `아렌시아 프레시 ${variant} 클렌저 떡솝 120g`);
   fireEvent.change(search, { target: { value: "아렌시아" } });
   for (const name of names) {
-    expect(screen.getByRole("button", { name: name + " 내 루틴에 담기" })).toBeEnabled();
+    expect(screen.getByRole("button", { name: name + " 추가" })).toBeEnabled();
   }
   fireEvent.change(search, { target: { value: names[1] } });
-  click(names[1] + " 내 루틴에 담기");
-  expect(screen.getByRole("button", { name: names[1] + " 내 루틴에 담음" })).toBeDisabled();
+  click(names[1] + " 추가");
+  expect(screen.getByRole("button", { name: names[1] + " 사용 중" })).toBeDisabled();
 });
 
 test("current routine review reuses a completed survey and suggests only a different basic moisturizer", () => {
@@ -521,7 +548,7 @@ test("current routine review reuses a completed survey and suggests only a diffe
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   fireEvent.change(search, { target: { value: "피지오겔 DMT" } });
   const product = "피지오겔 DMT 데일리 모이스쳐 테라피 페이셜 크림";
-  click(product + " 내 루틴에 담기");
+  click(product + " 추가");
   const review = within(screen.getByRole("region", { name: "내 루틴 점검" }));
   expect(review.getByText(/지난 피부 설문.*복합성 성향/)).toBeVisible();
   expect(review.getByRole("button", { name: /같은 제품이라면 지난 설문 답변 적용/ })).toBeVisible();
@@ -534,7 +561,7 @@ test("current routine review reuses a completed survey and suggests only a diffe
 
   fireEvent.change(search, { target: { value: "굿모닝 젤 클렌저" } });
   const cleanser = "코스알엑스 약산성 굿모닝 젤 클렌저";
-  click(cleanser + " 내 루틴에 담기");
+  click(cleanser + " 추가");
   fireEvent.change(review.getByRole("combobox", { name: cleanser + " 사용 반응" }), { target: { value: "irritation" } });
   expect(review.getByText("자극 먼저 확인")).toBeVisible();
   expect(review.getByText(/새 제품 후보는 잠시 보류할게요/)).toBeVisible();
@@ -718,7 +745,7 @@ test("blackhead cosmetic observations are optional and stay outside the recommen
     });
     click("새 화장품 추천받기");
     expect(screen.getByRole("heading", { name: "설문 전에 피부 사진 찍기" })).toBeVisible();
-    click("사진 없이 설문 시작");
+    click("사진 없이 계속"); click("제품 등록 건너뛰기");
     expect(screen.getByRole("heading", { name: observationQuestions[0].question })).toBeVisible();
   } finally { jest.useRealTimers(); }
 });
@@ -754,7 +781,7 @@ test("first survey keeps the two comfortable serums entered before the result", 
   render(<App />); baseSurvey({ observedOil: "whole" }, { setup: () => {
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   fireEvent.change(search, { target: { value: "코스알엑스 나이아신아마이드 15 세럼" } });
-  click("코스알엑스 나이아신아마이드 15 세럼 내 루틴에 담기");
+  click("코스알엑스 나이아신아마이드 15 세럼 추가");
   fireEvent.change(screen.getByRole("combobox", { name: "코스알엑스 나이아신아마이드 15 세럼 사용 반응" }), { target: { value: "comfortable" } });
   fireEvent.change(search, { target: { value: "테스트 재생 세럼" } });
   fireEvent.change(screen.getByRole("combobox", { name: "제품 종류" }), { target: { value: "serum" } });
@@ -777,7 +804,7 @@ test("a previous sunscreen reaction offers a verified alternative only after the
   render(<App />);
   baseSurvey({}, { setup: () => {
     fireEvent.change(screen.getByRole("searchbox", { name: "브랜드나 제품명" }), { target: { value: original } });
-    click(original + " 내 루틴에 담기");
+    click(original + " 추가");
     fireEvent.change(screen.getByRole("combobox", { name: original + " 사용 반응" }), { target: { value: "irritation" } });
   } });
   extraCare({ concern: "none" });

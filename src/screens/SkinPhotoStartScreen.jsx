@@ -10,13 +10,13 @@ export function SkinPhotoStartScreen({ onContinue, onBack }) {
       <p>먼저 얼굴을 찍으면 사진에서 보인 특징을 설문에서 함께 확인할 수 있어요.</p>
       <GuidedFacePhoto renderConfirmation={features => features.length > 0 &&
         <button type="button" className="care-secondary" onClick={() => onContinue(features)}>
-          사진 분석 결과와 함께 설문 시작
+          사진 분석 결과로 계속
         </button>
       } />
     </section>
     <div className="care-step-actions">
       <button type="button" className="care-secondary" onClick={onBack}>시작 화면으로</button>
-      <button type="button" className="care-secondary" onClick={() => onContinue([])}>사진 없이 설문 시작</button>
+      <button type="button" className="care-secondary" onClick={() => onContinue([])}>사진 없이 계속</button>
     </div>
   </div>;
 }

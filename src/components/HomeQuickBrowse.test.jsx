@@ -57,7 +57,7 @@ test("malassezia information keeps off-label use distinct from Korean Nizoral in
   click("주사·모낭충 관련 돌기"); expect(screen.getByText("전문의약품 · 처방 필요")).toBeVisible();
 });
 test("quick browsing can start the existing type survey and selected routine recording keeps its safety check", () => {
-  render(<App />); click(/피부타입별 화장품/); click("피부타입을 잘 모르겠어요 · 설문으로 확인"); click("사진 없이 설문 시작");
+  render(<App />); click(/피부타입별 화장품/); click("피부타입을 잘 모르겠어요 · 설문으로 확인"); click("사진 없이 계속"); click("제품 등록 건너뛰기");
   expect(screen.getByRole("heading", { name: "최근 2주, 피부 상태가 평소와 비슷했나요?" })).toBeInTheDocument();
   click("시작 화면으로"); click(/피부타입별 화장품/); click(/^건성/); click("이 루틴으로 기록하기");
   expect(screen.getByRole("heading", { name: "지금 피부 상태부터 확인할게요" })).toBeInTheDocument();
@@ -87,11 +87,27 @@ test("the home lookup finds new and existing products without saving a routine",
   expect(JSON.parse(localStorage.getItem(JOURNEY_HISTORY_KEY) || "[]")).toHaveLength(0);
 });
 
+test("the search shows the current products and lets users remove and add them again", () => {
+  render(<App />); click(/지금 쓰는 화장품 찾기/);
+  const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
+  const product = "코스알엑스 약산성 굿모닝 젤 클렌저";
+  fireEvent.change(search, { target: { value: "굿모닝 젤 클렌저" } });
+  click(`${product} 추가`);
+  const list = within(screen.getByRole("region", { name: /사용 중인 화장품/ }));
+  expect(list.getByText(`${product} · 150ml`)).toBeVisible();
+  expect(screen.getByRole("button", { name: `${product} 사용 중` })).toBeDisabled();
+  fireEvent.click(list.getByRole("button", { name: `${product} 150ml 제거` }));
+  expect(list.queryByText(`${product} · 150ml`)).not.toBeInTheDocument();
+  expect(search).toHaveValue("굿모닝 젤 클렌저");
+  click(`${product} 추가`);
+  expect(list.getByText(`${product} · 150ml`)).toBeVisible();
+});
+
 test("review saves actual reactions, accepts an unlisted product, and never suggests a change for a comfortable product", () => {
   render(<App />); click(/지금 쓰는 화장품 찾기/);
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   fireEvent.change(search, { target: { value: "굿모닝 젤 클렌저" } });
-  click("코스알엑스 약산성 굿모닝 젤 클렌저 내 루틴에 담기");
+  click("코스알엑스 약산성 굿모닝 젤 클렌저 추가");
   const review = within(screen.getByRole("region", { name: "내 루틴 점검" }));
   fireEvent.change(review.getByRole("combobox", { name: "코스알엑스 약산성 굿모닝 젤 클렌저 사용 반응" }), { target: { value: "comfortable" } });
   expect(review.getByText("유지")).toBeVisible();
