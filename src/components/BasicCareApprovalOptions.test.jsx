@@ -1,0 +1,17 @@
+import React from "react";
+import {render,screen,fireEvent} from "@testing-library/react";
+import {BasicCareApprovalOptions} from "./BasicCareApprovalOptions";
+import {selectReviewedBasicCare} from "../utils/basicCareApprovedOptions";
+jest.mock("../utils/basicCareApprovedOptions",()=>({canOfferBasicCare:({safety})=>safety?.blocked===false,selectReviewedBasicCare:jest.fn()}));
+const props={safety:{blocked:false},context:{},routineReview:{},retained:[],slotReviews:{}};
+test("does not expose products before opt-in; registration uses existing cream flow and no numerical claims",async()=>{
+ const onRegister=jest.fn();selectReviewedBasicCare.mockResolvedValue([{id:"x",name:"테스트 보습 크림",volume:"75ml",manufacturerPurpose:"보습",directions:"소량 바름",sourceUrl:"https://example.com"}]);
+ const {rerender}=render(<BasicCareApprovalOptions {...props} onRegister={onRegister}/>);
+ expect(screen.queryByText(/테스트 보습 크림/)).toBeNull();
+ fireEvent.click(screen.getByRole("checkbox"));
+ expect(await screen.findByText(/테스트 보습 크림/)).toBeTruthy();
+ fireEvent.click(screen.getByRole("button",{name:/이미 사용 중인 제품 등록/}));expect(onRegister).toHaveBeenCalledWith("cream");
+ expect(screen.getByText(/실제 수분감·제형·자극 정도 미확인/)).toBeTruthy();
+ rerender(<BasicCareApprovalOptions {...props} safety={{blocked:true}} onRegister={onRegister}/>);
+ expect(screen.queryByText(/테스트 보습 크림/)).toBeNull();
+});

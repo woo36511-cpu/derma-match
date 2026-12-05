@@ -15,7 +15,9 @@ const caution=/향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니�
 const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
 const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이드로제네이티드폴리\(C6-14올레핀\)|카프릴릭\/카프릭트라이글리세라이드|해바라기씨오일|하이드로제네이티드식물성오일|세테아릴알코올|스쿠알란|미네랄오일)$/u;
 const currentListings=qualificationListings(base,expansion);
-const validDate=(x,now)=>Number.isFinite(Date.parse(x)) && Date.parse(x)<=now && now-Date.parse(x)<=90*86400000;
+// Date-only reviewer records refer to the domestic (KST) calendar day.
+const parseReviewDate=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
+const validDate=(x,now)=>Number.isFinite(parseReviewDate(x)) && parseReviewDate(x)<=now && now-parseReviewDate(x)<=90*86400000;
 export function canOfferBasicCare({safety,context,routineReview,retained,slotReviews}={}){
  return safety?.blocked===false && routineReview?.safetyBlocked===false &&
  context?.isSensitive===false && context?.troubleScore===0 &&
