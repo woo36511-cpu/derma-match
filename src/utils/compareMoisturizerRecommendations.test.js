@@ -1,0 +1,21 @@
+import {compareMoisturizerRecommendations} from "./compareMoisturizerRecommendations";
+import {getProductById} from "./productCatalog";
+const light=getProductById(72),rich=getProductById(73);
+const newLight={id:"lookup:aestura:1117",name:"에스트라 아토베리어365 로션",volume:"150ml",manufacturerFinish:"light"};
+const unknown={id:"new:unknown",name:"미확인",manufacturerFinish:null};
+const routine={products:{cream:rich},selectionEvidence:{cream:{alternatives:[{productId:72}]}}};
+test("new and established products share a preference comparison; same-attribute ties keep established order",()=>{
+ const rows=compareMoisturizerRecommendations({routine,newOptions:[newLight,unknown],context:{finishPreference:"light"}});
+ expect(rows.map(r=>r.id)).toEqual([72,newLight.id,73,unknown.id]);
+ expect(rows[0].finishBasis).toBe("internal_reviewed_profile");expect(rows[1].finishBasis).toBe("manufacturer_description");
+ expect(rows.at(-1).comparison).toBe("not_comparable");
+ const reverse=compareMoisturizerRecommendations({routine,newOptions:[newLight],context:{finishPreference:"rich"}});
+ expect(reverse[0].id).toBe(73);
+});
+test("without preference keep actual routine ranking; avoid excluded or held products and do not show duplicate",()=>{
+ const rows=compareMoisturizerRecommendations({routine,newOptions:[newLight,{...newLight,id:72}]});
+ expect(rows.map(x=>x.id)).toEqual([73,72,newLight.id]);
+ const avoided=compareMoisturizerRecommendations({routine,newOptions:[newLight],context:{personalProductFeedback:{avoided:new Set([72,newLight.id])}}});
+ expect(avoided.map(x=>x.id)).toEqual([73]);
+ expect(compareMoisturizerRecommendations({routine,newOptions:[]})).toEqual([]);
+});

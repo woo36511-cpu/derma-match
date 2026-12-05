@@ -9,7 +9,8 @@ test("does not expose products before opt-in; registration uses existing cream f
  const {rerender}=render(<BasicCareApprovalOptions {...props} onRegister={onRegister}/>);
  expect(screen.queryByText(/테스트 보습 크림/)).toBeNull();
  fireEvent.click(screen.getByRole("checkbox"));
- expect(await screen.findByText(/테스트 보습 크림/)).toBeTruthy();
+ expect(await screen.findByText("기존 추천과 기본 보습 후보 비교")).toBeTruthy();
+ expect(screen.getAllByText(/테스트 보습 크림/).length).toBeGreaterThan(0);
  fireEvent.click(screen.getByRole("button",{name:/이미 사용 중인 제품 등록/}));expect(onRegister).toHaveBeenCalledWith("cream");
  expect(screen.getByText(/실제 수분감·제형·자극 정도 미확인/)).toBeTruthy();
  rerender(<BasicCareApprovalOptions {...props} safety={{blocked:true}} onRegister={onRegister}/>);

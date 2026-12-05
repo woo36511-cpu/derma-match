@@ -43,7 +43,7 @@ export function SurveyResultScreen({
         <RoutinePlan products={surveyRoutine.products} retained={retained} slotReviews={slotReviews} onRegister={onRegister} userContext={surveyUserContext} />
       </div>
 
-      <BasicCareApprovalOptions safety={safety} context={surveyUserContext} routineReview={routineReview} retained={retained} slotReviews={slotReviews} onRegister={onRegister} />
+      <BasicCareApprovalOptions safety={safety} context={surveyUserContext} routineReview={routineReview} retained={retained} slotReviews={slotReviews} onRegister={onRegister} routine={surveyRoutine} />
       {activeIssueGuide?.careLevel === "basic_care" && <SkinIssueGuideCard guide={activeIssueGuide} />}
       <div className="max-w-3xl mx-auto space-y-3">
         {!activeIssueGuide && surveyResult.solution.length > 0 && (
