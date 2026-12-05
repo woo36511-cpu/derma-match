@@ -33,3 +33,14 @@ class ExistingPhotoTests(unittest.TestCase):
         self.assertFalse(repair_needed(self.p,photos,{},v))
     def test_source_order(self):
         self.assertEqual(sources_for(self.p,{}, {self.p['image']:'/photos/a.jpg'}),['/photos/a.jpg',self.p['image']])
+
+    def test_numeric_legacy_id_persistence_contract(self):
+        p={**self.p,'id':123}
+        state={}
+        with tempfile.TemporaryDirectory() as root:
+            audit([p],{}, {},self.policy,Path(root),state,fetch=Mock(Hold('http_404')),now=100)
+        self.assertEqual(state['123']['identity']['id'],'123')
+        self.assertTrue(repair_needed(p,{}, {},state['123']))
+        for k,v in state.items():
+            self.assertEqual(v['identity']['id'],k)
+            self.assertIn(v['status'],('hold','retry','review_required'))

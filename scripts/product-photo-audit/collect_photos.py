@@ -401,7 +401,7 @@ def failure(attempts, error, now=None):
     return {"status":"hold","reason":str(error),**({'diagnostic':error.evidence} if isinstance(error,Hold) and error.evidence else {})}
 
 def checkpoint_identity(p):
-    return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
+    return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
 MATCHER_REVISION=7
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
