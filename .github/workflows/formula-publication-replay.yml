@@ -9,6 +9,9 @@ on:
       - 'scripts/publish-brand-search-snapshot.mjs'
       - 'scripts/publish-survey-formulas.mjs'
       - 'scripts/publish-survey-formulas.test.mjs'
+      - 'src/utils/listedFormulaBridge.js'
+      - 'src/data/listedFormulaSources.json'
+      - 'scripts/listedFormulaPipeline.test.mjs'
       - 'src/utils/publishedRoutineFormula.test.js'
 permissions:
   contents: read
@@ -57,13 +60,18 @@ jobs:
           cp src/data/formulaRecheckArchive.json "$RUNNER_TEMP/formula-history.json"
           node --input-type=module - <<'JS'
           import fs from 'node:fs';
+          import bridge from './src/utils/listedFormulaBridge.js';
+          import scopeCheck from './src/utils/getAdultFacialScopeIssue.js';
           const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-before.json'));
           const after=JSON.parse(fs.readFileSync('src/data/verifiedRoutineFormulas.json'));
           const missing=Object.keys(before).filter(id=>!Object.hasOwn(after,id));
           const catalog=JSON.parse(fs.readFileSync('src/data/routineLookupExpansion.json'));
           const base=JSON.parse(fs.readFileSync('src/data/routineLookupProducts.json'));
           const report=JSON.parse(fs.readFileSync('formula/official-formula-review.json'));
-          const products=new Map([...catalog.products,...base.products].map(p=>[p.id,p]));
+          const retail=JSON.parse(fs.readFileSync('src/data/retailRoutineLookup.json'));
+          const sources=JSON.parse(fs.readFileSync('src/data/listedFormulaSources.json'));
+          const listed=bridge.buildListedBridge(retail,[...catalog.products,...base.products],[...(catalog.discontinued??[]),...(base.discontinued??[])],sources,scopeCheck);
+          const products=new Map([...catalog.products,...base.products,...listed.ready].map(p=>[p.id,p]));
           const discontinued=new Set((catalog.discontinued||[]).map(x=>x.id));
           const diagnostics=missing.map(id=>{
             const p=products.get(id),s=before[id],r=report.products?.[id];

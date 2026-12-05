@@ -1,3 +1,5 @@
+import retailLookup from "../data/retailRoutineLookup.json";
+import listedFormulaSources from "../data/listedFormulaSources.json";
 import fs from "fs";
 import path from "path";
 import { proposeApprovals } from "../../scripts/qualification/proposeApprovals.mjs";
@@ -13,7 +15,7 @@ import { qualifyCatalogProducts } from "./catalogQualification";
 import { getProductEvidenceStatus } from "./productEvidence";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 
-const listings = qualificationListings(baseListings, expansion);
+const listings = qualificationListings(baseListings, expansion, retailLookup, listedFormulaSources);
 const occupiedProducts = [...products, reviewedSunscreen];
 const eligible = (p, l, f) => {
   const [runtime] = qualifyCatalogProducts([p], l, f);

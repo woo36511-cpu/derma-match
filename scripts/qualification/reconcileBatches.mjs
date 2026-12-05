@@ -45,7 +45,8 @@ async function run() {
   }
   const read=async p=>JSON.parse(await readFile(resolve(p),'utf8'));
   const [main,formulas,expansion,base,approvals]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','routineLookupExpansion','routineLookupProducts','catalogRecommendationApprovals'].map(n=>read('src/data/'+n+'.json')));
-  const listings=qualificationListings(base,expansion);
+  const [retail,sources]=await Promise.all([read('src/data/retailRoutineLookup.json'),read('src/data/listedFormulaSources.json')]);
+  const listings=qualificationListings(base,expansion,retail,sources);
   const batches=await Promise.all(paths.map(async p=>({name:basename(p),rows:await read(p)})));
   const result=reconcileBatches({main,formulas,listings,batches});
   const scopeCheck=createRequire(import.meta.url)(resolve('src/utils/getAdultFacialScopeIssue.js'));
