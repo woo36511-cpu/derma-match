@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:52:19.812Z",
+  "updatedAt": "2026-12-05T22:58:22.442Z",
   "baseCommit": "16e67ebbbf40eda19dd149db496764eff423c802",
   "queue": [
     {
@@ -45358,13 +45358,14 @@
       "checkedAt": "2026-12-06",
       "publication": {
         "pr": 615,
-        "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
+        "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d",
         "previousPrHead": "890d7ecf41e5f3bfd81830aabfd48360e53dfd47",
         "status": "open_ci_pending",
         "localSearchTestCount": 42,
         "latestBaseSearchAndPolicyTests": 38,
         "localBuild": "success",
-        "checkedBase": "16e67ebbbf40eda19dd149db496764eff423c802"
+        "checkedBase": "16e67ebbbf40eda19dd149db496764eff423c802",
+        "rebasedPrHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
       },
       "categories": {
         "cleanser": "공식 세안 3페이지 대조. 젤 두쉬·윌 드 두쉬 및 얼굴·바디 겸용 세정제는 본품 용도를 분리. 기존 클렌징 밤 검색과 루틴의 ID 확인.",
@@ -45581,7 +45582,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "open_ci_pending",
           "pr": 615,
-          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+          "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d"
         },
         {
           "id": "listed:5ec24debdfbeb8c24bbb7818",
@@ -45597,7 +45598,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "open_ci_pending",
           "pr": 615,
-          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+          "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d"
         }
       ],
       "identityPending": [
@@ -45679,13 +45680,14 @@
       "checkedAt": "2026-12-06",
       "publication": {
         "pr": 615,
-        "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
+        "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d",
         "previousPrHead": "890d7ecf41e5f3bfd81830aabfd48360e53dfd47",
         "status": "open_ci_pending",
         "localSearchTestCount": 42,
         "latestBaseSearchAndPolicyTests": 38,
         "localBuild": "success",
-        "checkedBase": "16e67ebbbf40eda19dd149db496764eff423c802"
+        "checkedBase": "16e67ebbbf40eda19dd149db496764eff423c802",
+        "rebasedPrHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
       },
       "categories": {
         "cleanser": "공식 세안 1페이지에서 4행 확인. 174·335·336 기존 본품과 337 기획 중복.",
@@ -45839,6 +45841,13 @@
           "scope": "공개 사이트맵 경로 확인",
           "status": "no_sitemap_directive",
           "httpStatus": 200
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A007391",
+          "scope": "올리브영 브랜드관의 공개 진열",
+          "httpStatus": 200,
+          "status": "brand_content_partial",
+          "observedProductTiles": 7
         }
       ],
       "existingLookupIds": [
@@ -45883,7 +45892,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "open_ci_pending",
           "pr": 615,
-          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+          "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d"
         },
         {
           "id": "listed:eb43b208f1bdc9c46fc270fc",
@@ -45899,7 +45908,7 @@
           "discontinuedStatus": "unconfirmed",
           "registration": "open_ci_pending",
           "pr": 615,
-          "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e"
+          "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d"
         }
       ],
       "ingredientReviewHandoffs": [
@@ -45941,14 +45950,18 @@
           "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=679",
           "checkedAt": "2026-12-06",
           "status": "ambiguous_leave_on_pack",
-          "observation": "공식 상세에서 씻어냄 없이 얼굴에 흡수시키는 버블팩. 세럼 또는 토너 단계 분류가 확정되지 않아 보류."
+          "observation": "공식 상세에서 씻어냄 없이 얼굴에 흡수시키는 버블팩. 세럼 또는 토너 단계 분류가 확정되지 않아 보류.",
+          "retailDetailUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254466",
+          "additionalObservation": "올리브영은 95ml 기획/단품 2종의 ‘리포좀 버블 부스터’로 표기. 공식 사용법은 얼굴에 펴 발라 흡수. 공식 제형 분류와 옵션별 용량 대조 대기."
         },
         {
           "sourceProductId": "680",
           "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=680",
           "checkedAt": "2026-12-06",
           "status": "ambiguous_leave_on_pack",
-          "observation": "공식 상세에서 씻어냄 없이 얼굴에 흡수시키는 버블팩. 세럼 또는 토너 단계 분류가 확정되지 않아 보류."
+          "observation": "공식 상세에서 씻어냄 없이 얼굴에 흡수시키는 버블팩. 세럼 또는 토너 단계 분류가 확정되지 않아 보류.",
+          "retailDetailUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254466",
+          "additionalObservation": "올리브영은 95ml 기획/단품 2종의 ‘리포좀 버블 부스터’로 표기. 공식 사용법은 얼굴에 펴 발라 흡수. 공식 제형 분류와 옵션별 용량 대조 대기."
         }
       ],
       "unconfirmedScope": [
@@ -46540,8 +46553,8 @@
       "slotStartedAt": "2026-12-05T19:15:00.000Z",
       "status": "quota_wait_no_request",
       "exactEarlierMainWorkflow": {
-        "commit": "e939f6241766e79023ba348093ea8a7fa926e260",
-        "runId": 47577069313,
+        "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
+        "runId": 47578923705,
         "status": "success",
         "build": "success"
       },
@@ -46577,8 +46590,8 @@
     "newCandidates": 4,
     "eligibleCandidates": 4,
     "pr": 615,
-    "prHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
-    "ciStatus": "in_progress",
+    "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d",
+    "ciStatus": "database_fixture_corrected_ci_pending",
     "merged": 0,
     "production": 0,
     "nextBrandKey": "바이오힐보",
@@ -46595,6 +46608,21 @@
         "status": "returned_storefront_html"
       }
     ],
-    "rawNewCatalogIdsVsProduction": 127
+    "rawNewCatalogIdsVsProduction": 127,
+    "ciIssue": {
+      "reason": "database_test_fixture_uses_multiple_reference_instants_at_exact_14_day_boundary",
+      "failedHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
+      "failedRunId": 47579155556,
+      "failedJobId": 145860879515,
+      "failedAssertion": "post-wash-tightness-v1 unknown_outcomes expected 1 actual 0",
+      "baseCommit": "16e67ebbbf40eda19dd149db496764eff423c802",
+      "baseSucceededRunId": 47578923705,
+      "localReproduction": "공통 기준 시각에 테스트 호출마다 1ms 차이를 넣으면 같은 0 !== 1 실패. 시작과 응답 시각이 정확한 14일 경계를 벗어남.",
+      "retryRequested": true,
+      "correctedHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d",
+      "correction": "DB 픽스처의 상대 날짜를 한 번 캡처한 시각으로 계산. SQL과 실제 기록 쓰기 코드는 소스 변경 없음.",
+      "localResult": "corrected_test_db_passed",
+      "status": "corrected_commit_ci_pending"
+    }
   }
 }
