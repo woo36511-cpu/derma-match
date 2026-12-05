@@ -33,3 +33,5 @@ test('invalid input and unknown ID fail closed',()=>{
 
 // Shadow-only research regression suite; no production integration.
 import './tieredEvidencePilot.test.mjs';
+
+import './alternativeEvidencePilot.test.mjs';
