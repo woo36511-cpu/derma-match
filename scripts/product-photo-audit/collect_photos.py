@@ -296,6 +296,45 @@ def source_gap_report(rows,photos,policy,cached_ids):
             g['samples'].append({k:p.get(k) for k in ('id','name','volume','officialUrl','listingUrl')})
     return sorted(({'brand':brand,**g} for brand,g in groups.items()),key=lambda g:(-g['count'],g['brand']))
 
+def source_discovery_plan(rows,photos,policy,cached_ids,expansion,directory):
+    # Offline discovery only: a catalog record does not authorize any new host,
+    # image use, cross-ID merge, or publication. No requests are made here.
+    registry={}
+    def add(brand,url,origin):
+        try:
+            h=host(url or '')
+            if brand and h and allowed(url,{h}):
+                registry.setdefault(norm(brand),{}).setdefault(h,set()).add(origin)
+        except (ValueError,TypeError): pass
+    if isinstance(expansion,dict) and expansion.get('market')=='KR' and expansion.get('provenance')=='official_listing_identity_only':
+        for p in expansion.get('products',[]):
+            if str(p.get('id','')).startswith('lookup:') and p.get('sourceMarket','KR')=='KR':
+                add(p.get('brand'),p.get('officialUrl'),'official_expansion')
+        for b in expansion.get('brands',{}).values():
+            add(b.get('name'),b.get('officialCatalogUrl'),'official_expansion_brand')
+    for b in directory if isinstance(directory,list) else []:
+        add(b.get('brand'),b.get('catalogUrl'),'brand_directory')
+    buckets={}
+    for p in rows:
+        key=str(p['id'])
+        if p.get('image') or photos.get(key) or key in cached_ids or collection_source(p,policy): continue
+        brand=p.get('brand') or ''
+        if not brand or (policy.get(brand) or {}).get('collectionAccessDenied'): continue
+        candidates=registry.get(norm(brand),{})
+        for field in ('officialUrl','listingUrl'):
+            url=p.get(field)
+            try:
+                h=host(url or '')
+                if h not in candidates or not allowed(url,{h}) or not explicit_sku(url): continue
+            except (ValueError,TypeError): continue
+            g=buckets.setdefault((brand,h),{'brand':brand,'host':h,'evidence':sorted(candidates[h]),'rows':{}})
+            g['rows'][key]={'id':key,'name':p.get('name'),'volume':p.get('volume'),'sourceUrl':url}
+            break
+    groups=[{**g,'count':len(g['rows']),'rows':list(g['rows'].values()),
+             'status':'access_and_identity_review_required','publicationAllowed':False}
+            for g in buckets.values()]
+    return sorted(groups,key=lambda g:(-g['count'],g['brand'],g['host']))
+
 def allowed_image(url,cfg):
     hosts=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))
     scoped=cfg.get('image_path_prefixes',{})
@@ -388,6 +427,7 @@ def run_locked(args):
     # No manual per-brand approval flag: known official hosts can enter the queue.
     # Fetcher still enforces robots, redirects, HTTPS, throttling and host limits.
     gaps=source_gap_report(rows,photos,policy,cached_ids)
+    discovery_plan=source_discovery_plan(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),read(repo/'data/official-brand-candidates.json',[]))
     if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
     # Resume only matching product identities; never reuse stale SKU evidence.
     current={str(p['id']):p for p in rows}
@@ -429,7 +469,7 @@ def run_locked(args):
         if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

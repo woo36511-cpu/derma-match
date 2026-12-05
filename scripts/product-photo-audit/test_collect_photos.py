@@ -246,3 +246,22 @@ class Tests(unittest.TestCase):
 
 if __name__=='__main__': unittest.main()
 
+
+class SourceDiscoveryPlanTests(unittest.TestCase):
+    def test_offline_plan_is_not_host_permission(self):
+        p={**P,'listingUrl':U,'category':'serum'}
+        registry={'market':'KR','provenance':'official_listing_identity_only','products':[{'id':'lookup:rataplan:113','brand':P['brand'],'officialUrl':U}]}
+        policy={}
+        plan=source_discovery_plan([p],{},policy,set(),registry,[])
+        self.assertEqual(plan[0]['rows'][0]['id'],p['id'])
+        self.assertEqual(plan[0]['count'],1)
+        self.assertFalse(plan[0]['publicationAllowed'])
+        self.assertIsNone(collection_source(p,policy))
+        self.assertEqual(source_discovery_plan([p],{}, {P['brand']:{'collectionAccessDenied':True}},set(),registry,[]),[])
+        self.assertEqual(source_discovery_plan([{**p,'listingUrl':'https://retailer.example/product/113/'}],{},policy,set(),registry,[]),[])
+        self.assertEqual(source_discovery_plan([p],{},policy,{p['id']},registry,[]),[])
+        self.assertEqual(source_discovery_plan([{**p,'image':I}],{},policy,set(),registry,[]),[])
+    def test_registry_hint_needs_explicit_product_page(self):
+        p={**P,'listingUrl':'https://rataplan.co.kr/category/serum/5/'}
+        directory=[{'brand':P['brand'],'catalogUrl':'https://rataplan.co.kr/product/list.html?cate_no=5'}]
+        self.assertEqual(source_discovery_plan([p],{}, {},set(),{},directory),[])
