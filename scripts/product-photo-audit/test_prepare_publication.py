@@ -1,0 +1,31 @@
+import unittest
+from prepare_publication import prepare
+from collect_photos import checkpoint_identity
+class PublicationTests(unittest.TestCase):
+    def setUp(self):
+        self.p={'id':'p','brand':'Brand','name':'Product','volume':'50ml','listingUrl':'https://example.com/product/1'}
+        self.identity=checkpoint_identity(self.p)
+        self.c={'status':'review_required','identity':self.identity,'image':'https://example.com/photo.jpg','sha256':'a'*64}
+        self.a={**self.c,'status':'approved',**{x:True for x in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified')},**{x:'fixture evidence' for x in ('rightsEvidence','browserEvidence','visualEvidence','reviewedAt')}}
+    def check(self,p=None,c=None,a=None,photos=None):
+        return prepare([p or self.p],photos or {},{'p':c or self.c},{'p':a or self.a})
+    def test_review_only_never_publishes(self):
+        m,r=prepare([self.p],{}, {'p':self.c},{})
+        self.assertEqual(m,{})
+        self.assertEqual(r['readyCount'],0)
+    def test_all_gates_and_exact_identity(self):
+        m,r=self.check()
+        self.assertEqual(m,{'p':self.c['image']})
+        self.assertEqual(r['readyCount'],1)
+        self.assertFalse(r['publicationPerformed'])
+        for field in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified','rightsEvidence','browserEvidence','visualEvidence'):
+            self.assertEqual(self.check(a={**self.a,field:False})[1]['readyCount'],0)
+        self.assertEqual(self.check(p={**self.p,'volume':'100ml'})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**self.a,'sha256':'b'*64})[1]['readyCount'],0)
+    def test_existing_and_duplicate_preserved(self):
+        self.assertEqual(self.check(photos={'p':'https://example.com/old.jpg'})[0],{'p':'https://example.com/old.jpg'})
+        self.assertEqual(self.check(p={**self.p,'image':'https://example.com/old.jpg'})[1]['readyCount'],0)
+        self.assertEqual(self.check(photos={'other':self.c['image']})[1]['readyCount'],0)
+    def test_pending_volume_needs_evidence(self):
+        self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True})[1]['readyCount'],0)
+        self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True},a={**self.a,'volumeEvidence':'fixture'})[1]['readyCount'],1)

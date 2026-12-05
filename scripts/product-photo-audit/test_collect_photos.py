@@ -277,3 +277,20 @@ class SourceDiscoveryPlanTests(unittest.TestCase):
         p={**P,'listingUrl':'https://rataplan.co.kr/category/serum/5/'}
         directory=[{'brand':P['brand'],'catalogUrl':'https://rataplan.co.kr/product/list.html?cate_no=5'}]
         self.assertEqual(source_discovery_plan([p],{}, {},set(),{},directory),[])
+
+
+class ExistingSourceFallbackTests(unittest.TestCase):
+    def test_existing_approved_listing_not_masked_by_unapproved_official_url(self):
+        p={**P,'officialUrl':'https://unknown.example/item/113','listingUrl':U}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        self.assertEqual(collection_source(p,policy),U)
+        self.assertIsNone(collection_source(p,{}))
+        policy[P['brand']]['collectionAccessDenied']=True
+        self.assertIsNone(collection_source(p,policy))
+    def test_explicit_override_is_authoritative(self):
+        p={**P,'listingUrl':U}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr'],'product_urls':{P['id']:'https://unknown.example/item/113'}}}
+        self.assertIsNone(collection_source(p,policy))
+    def test_official_source_remains_preferred(self):
+        p={**P,'officialUrl':U,'listingUrl':U.replace('113','114')}
+        self.assertEqual(collection_source(p,{P['brand']:{'page_hosts':['rataplan.co.kr']}}),U)

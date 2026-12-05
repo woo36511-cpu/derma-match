@@ -276,12 +276,19 @@ def collection_source(p,policy):
     cfg=policy.get(p.get('brand')) or {}
     if cfg.get('collectionAccessDenied') is True: return None
     hosts=set(cfg.get('page_hosts',[]))
-    url=(cfg.get('product_urls') or {}).get(p['id']) or p.get('officialUrl') or p.get('listingUrl')
-    try:
-        if url and allowed(url,hosts): return url
-        retailer=retailer_config(p,policy)
-        return retailer['page'] if retailer else None
-    except (ValueError,TypeError): return None
+    # An explicit reviewed override is authoritative; never silently bypass it.
+    override=(cfg.get('product_urls') or {}).get(p['id'])
+    if override:
+        try: return override if allowed(override,hosts) else None
+        except (ValueError,TypeError): return None
+    # An unapproved legacy official URL must not mask an already approved
+    # exact product listing. No new host or cross-product inference is allowed.
+    for url in (p.get('officialUrl'),p.get('listingUrl')):
+        try:
+            if url and allowed(url,hosts): return url
+        except (ValueError,TypeError): continue
+    retailer=retailer_config(p,policy)
+    return retailer['page'] if retailer else None
 
 def source_gap_report(rows,photos,policy,cached_ids):
     # Report actual effective search rows, not raw catalog counts.
