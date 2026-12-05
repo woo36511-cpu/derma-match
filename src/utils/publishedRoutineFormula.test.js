@@ -497,6 +497,8 @@ verifiedFixtureEach([
   ["lookup:aplb:296","serum","40ml",40,"가지열매추출물",true],
   ["lookup:aplb:297","moisturizer","55ml",42,"가지열매추출물",true],
   ["lookup:aplb:298","serum","40ml",41,"가지열매추출물",true],
+  ["lookup:aplb:299","moisturizer","55ml",43,"가지열매추출물",true],
+  ["lookup:aplb:301","moisturizer","55ml",42,"가지열매추출물",true],
   ["lookup:aplb:265","sunscreen","40ml",58,"소듐아세틸레이티드하이알루로네이트",true],
   ["lookup:aplb:266","sunscreen","40ml",54,"소듐아세틸레이티드하이알루로네이트",true],
   ["lookup:aplb:268","moisturizer","55ml",42,"소듐디엔에이 (1,000ppt)",true],
