@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T13:50:00.000Z",
+  "updatedAt": "2026-12-05T13:54:42.000Z",
   "catalogCommit": "d02552c1868b75e76d8f4a7bd277c9e97cbd57d3",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:298",
@@ -15303,12 +15303,12 @@
     }
   ],
   "counts": {
-    "searchEligible": 8215,
+    "searchEligible": 8234,
     "verifiedInMain": 429,
-    "pendingInMain": 7786,
+    "pendingInMain": 7805,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+  "catalogCountCommit": "d02552c1868b75e76d8f4a7bd277c9e97cbd57d3",
   "lastBatch": {
     "newVerified": 0,
     "reused": 4,
@@ -15316,7 +15316,7 @@
     "publication": "open_validate_pending",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/593",
     "prHead": "4500cf43b5707c4356b441984a4ecb5be0114b0c",
-    "localTargetedTestCount": 224,
+    "localTargetedTestCount": 262,
     "localPublisherTestCount": 12,
     "localBuild": "success",
     "productionStatus": "pending_brand_publication",
@@ -15327,10 +15327,18 @@
       "lookup:aplb:300",
       "lookup:aplb:301",
       "lookup:aplb:302"
+    ],
+    "workflowRunId": 47527088906,
+    "ciStatus": "in_progress",
+    "priorityGroups": [
+      "cleanser",
+      "toner",
+      "serum",
+      "moisturizer"
     ]
   },
   "mergeCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
-  "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
+  "countMethod": "기본·공식 확장·판매처 ID를 앱의 기존 ID 조회와 분류별 정확 상품명 조회로 연결한 뒤 품목 ID로 중복 제거. 성인 얼굴용 5개 검색 분류 내에서 이름과 기존 제외 ID를 대조했다. 확인 수에는 기본 카탈로그의 검수 완료 또는 실제 앱의 유효한 공식 전성분 원문이 연결된 품목을 포함한다.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -16541,16 +16549,42 @@
       "heldAplbIdentityOutcome": "unchecked_per_product",
       "nextAction": "보류 국내 상품의 공식 고시를 우선 판독하고, 반복 검수에 공식 상세와 직접 연결된 고시 이미지 검증 경로를 적용할 수 있는지 상품 ID·용량·공개 접근·이미지 변경 검사를 유지해 평가한다.",
       "latestRepeat": {
-        "observedAt": "2026-12-05T10:44:10.000Z",
-        "sourceCommit": "0f9dfb483e99856eefe15c46f9f193c7a1c947c2",
+        "observedAt": "2026-12-05T13:54:00.000Z",
+        "sourceCommit": "d02552c1868b75e76d8f4a7bd277c9e97cbd57d3",
         "lookupIds": [
-          "lookup:aplb:270",
-          "lookup:aplb:271",
-          "lookup:aplb:272",
-          "lookup:aplb:273"
+          "lookup:aplb:274",
+          "lookup:aplb:275",
+          "lookup:aplb:276",
+          "lookup:aplb:277"
         ],
         "observedFailureReason": "identity_fields_mismatch",
-        "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable"
+        "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable",
+        "observed": [
+          {
+            "id": "lookup:aplb:274",
+            "observedFailureReason": "identity_fields_mismatch",
+            "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable",
+            "officialDisclosureImage": true
+          },
+          {
+            "id": "lookup:aplb:275",
+            "observedFailureReason": "identity_fields_mismatch",
+            "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable",
+            "officialDisclosureImage": true
+          },
+          {
+            "id": "lookup:aplb:276",
+            "observedFailureReason": "identity_fields_mismatch",
+            "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable",
+            "officialDisclosureImage": true
+          },
+          {
+            "id": "lookup:aplb:277",
+            "observedFailureReason": "identity_fields_mismatch",
+            "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable",
+            "officialDisclosureImage": true
+          }
+        ]
       }
     }
   },
@@ -16567,7 +16601,9 @@
     "status": "open_validate_pending",
     "mergeMethod": "merge",
     "source": "official_domestic_disclosure_image",
-    "checkedAt": "2026-12-05T13:48:15.000Z"
+    "checkedAt": "2026-12-05T13:48:15.000Z",
+    "workflowRunId": 47527088906,
+    "ciStatus": "in_progress"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -16598,5 +16634,27 @@
     "lookup:aplb:297",
     "lookup:aplb:298"
   ],
-  "lastRecheckedLookupId": "lookup:aplb:277"
+  "lastRecheckedLookupId": "lookup:aplb:277",
+  "countByCategory": {
+    "cleanser": {
+      "eligible": 1746,
+      "verified": 93
+    },
+    "toner": {
+      "eligible": 1421,
+      "verified": 56
+    },
+    "serum": {
+      "eligible": 2405,
+      "verified": 108
+    },
+    "moisturizer": {
+      "eligible": 2250,
+      "verified": 140
+    },
+    "sunscreen": {
+      "eligible": 412,
+      "verified": 32
+    }
+  }
 }
