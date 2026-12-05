@@ -36,6 +36,14 @@ export function confirmationAllowsBasicCare(c){
  c?.irritated===false && c?.barrierCompromised===false && c?.priorProductReaction===false &&
  Array.isArray(c?.knownAllergies) && c.knownAllergies.length===0;
 }
+// Compare only a verified, relevant attribute. An unknown is not a score.
+// A descriptive match may be highlighted; it does not establish global superiority.
+export function rankBasicCareOptions(rows, context={}){
+ const preference=Number.isFinite(context.careNeeds?.lightTextureNeed)&&context.careNeeds.lightTextureNeed>=7?"light":null;
+ const classified=rows.map(row=>({...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"}));
+ const order={description_matches_preference:0,not_comparable:1,description_differs:2,not_requested:0};
+ return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||String(a.id).localeCompare(String(b.id)));
+}
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
  listingData=currentListings,formulaData=formulas,evidenceData=evidence,strictApprovals=approvals,
  fingerprint=browserFingerprint,resolveProduct=getRoutineLookupProduct,catalogProduct=getProductById,now=Date.now()}={}){
@@ -68,8 +76,10 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    x.sourceUrl===f.sourceUrl&&typeof x.quote==='string'&&x.quote.trim()&&validDate(x.checkedAt,now)?x.value:null;};
   const directions=fact('useDirections');
   if(fact('facialUse')!=='face'||fact('role')!=='hydration'||typeof directions!=='string'||!directions.trim())continue;
-  results.push({id,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,
+  const officialFinish=fact('texture');
+  const manufacturerFinish=['light','medium','rich'].includes(officialFinish)?officialFinish:null;
+  results.push({id,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
    formulaHash:hash,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
- return results;
+ return rankBasicCareOptions(results,inputs.context);
 }

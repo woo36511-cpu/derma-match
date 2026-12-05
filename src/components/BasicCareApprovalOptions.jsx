@@ -30,6 +30,7 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
   {visible.map(p=><article key={p.id} className="rounded-xl border p-3 space-y-1">
    <p className="font-medium">{p.name} {p.volume}</p>
    <p className="text-sm">{p.manufacturerPurpose} · 전성분 및 공식 사용법 확인</p>
+   {p.comparison==="description_matches_preference"&&<p className="text-sm font-medium">가벼운 제형 선호와 공식 설명이 일치해요.</p>}
    <p className="text-sm">{p.directions}</p>
    <p className="text-sm">실제 수분감·제형·자극 정도 미확인. 좁은 부위에 소량 사용하고 이상 반응이 생기면 중단하세요.</p>
    <a className="underline text-sm" href={p.sourceUrl} target="_blank" rel="noreferrer">공식 제품 정보</a>
