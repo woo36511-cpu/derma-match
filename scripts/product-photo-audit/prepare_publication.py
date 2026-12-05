@@ -41,6 +41,10 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
             bad.append('source_reuse_restricted')
         for flag in ('binaryHashVerified','variantVerified','singleProductVerified'):
             if a.get(flag) is not True: bad.append(flag+'_missing')
+        if a.get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not isinstance(a.get('rightsEvidence'),str) or not a['rightsEvidence'].strip():
+            bad.append('reuse_basis_unverified')
+        if a.get('productionBrowserVerified') is not True or not isinstance(a.get('browserEvidence'),str) or not a['browserEvidence'].strip():
+            bad.append('browser_unverified')
         for field in ('visualEvidence','reviewedAt'):
             if not isinstance(a.get(field),str) or not a[field].strip(): bad.append(field+'_missing')
         if c.get('volumeEvidencePending') and not a.get('volumeEvidence'):

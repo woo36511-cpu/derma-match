@@ -6,7 +6,7 @@ class PublicationTests(unittest.TestCase):
         self.p={'id':'p','brand':'Brand','name':'Product','volume':'50ml','listingUrl':'https://example.com/product/1'}
         self.identity=checkpoint_identity(self.p)
         self.c={'status':'review_required','identity':self.identity,'image':'https://example.com/photo.jpg','sha256':'a'*64}
-        self.a={**self.c,'status':'approved',**{x:True for x in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified')},**{x:'fixture evidence' for x in ('rightsEvidence','browserEvidence','visualEvidence','reviewedAt')}}
+        self.a={**self.c,'status':'approved','reuseBasis':'license',**{x:True for x in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified')},**{x:'fixture evidence' for x in ('rightsEvidence','browserEvidence','visualEvidence','reviewedAt')}}
     def check(self,p=None,c=None,a=None,photos=None):
         return prepare([p or self.p],photos or {},{'p':c or self.c},{'p':a or self.a})
     def test_review_only_never_publishes(self):
@@ -31,8 +31,10 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True},a={**self.a,'volumeEvidence':'fixture'})[1]['readyCount'],1)
 
     def test_no_separate_permission_flag_for_unrestricted_visual_match(self):
-        a={**self.a,'status':'visual_verified','rightsConfirmed':False,'rightsEvidence':None,'productionBrowserVerified':False}
+        a={**self.a,'status':'visual_verified','rightsConfirmed':False,'reuseBasis':'documented_fair_use'}
         self.assertEqual(self.check(a=a)[1]['readyCount'],1)
+        self.assertEqual(self.check(a={**a,'rightsEvidence':None})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'productionBrowserVerified':False})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'rightsStatus':'prior_permission_needed'})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'takedownRequested':True})[1]['readyCount'],0)
         self.assertEqual(prepare([self.p],{}, {'p':self.c},{'p':a},{'Brand':{'rightsStatus':'explicit_unauthorized_reproduction'}})[1]['readyCount'],0)

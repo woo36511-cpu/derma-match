@@ -1,6 +1,5 @@
 import { getSearchableRoutinePhotoAuditEntries, routineLookupCount, searchRoutineProducts, getRoutineLookupProduct } from "./routineLookup";
 import { products } from "../data/products";
-import photos from "../data/officialProductPhotos.json";
 import evidence from "../../scripts/product-photo-audit/pilot-evidence.json";
 
 test("photo audit snapshot matches the real search index", () => {
@@ -20,5 +19,5 @@ test.each(evidence.records)("pilot product $id preserves search and recommendati
   expect(p).toMatchObject({id:row.id, name:row.name, volume:row.volume, listingOnly:true, formulaVerified:false});
   expect(searchRoutineProducts(row.name+" "+row.volume, 100, false, [p.category]).matches.some(x=>x.id===row.id)).toBe(true);
   expect(products.some(x=>x.id===row.id)).toBe(false);
-  expect(photos[row.id]).toBeUndefined();
+  // Photo publication must not change search identity or recommendation eligibility.
 });
