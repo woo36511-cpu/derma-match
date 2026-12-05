@@ -6,7 +6,7 @@ import {createRequire} from 'node:module';
 import {evaluateBatch,fingerprint} from './evaluate.mjs';
 import {qualificationListings} from './qualificationListings.mjs';
 import {mergeEvidence,extractAdditions} from './mergeEvidence.mjs';
-const baseline='13d2a1b5d51345ca53ec3cc03b2cb3367f33d772',id='lookup:numbuzin:24';
+const baseline='b9bb4228d9b39ca12843cac258fe8ad44b76b70f',id='lookup:numbuzin:24';
 const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
 const previous=n=>JSON.parse(execFileSync('git',['show',baseline+':src/data/'+n+'.json'],{encoding:'utf8',maxBuffer:50*1024*1024}));
 test('serial integration exact baseline and actual evaluator, only two new facts',async()=>{
