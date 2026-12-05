@@ -30,3 +30,5 @@ test('invalid input and unknown ID fail closed',()=>{
  assert.throws(()=>go([batch('bad',[])]));
  assert.equal(go([batch('bad',{'lookup:test:999':row(id)})]).blocked.length,1);
 });
+
+import './independentFitShadow.test.mjs';
