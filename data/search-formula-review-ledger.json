@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T16:49:51.000Z",
+  "updatedAt": "2026-12-05T17:01:34.000Z",
   "catalogCommit": "cd3880ae25a3ccac4b1ab0fa7e3746e1eea6c196",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:298",
@@ -15032,7 +15032,7 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": true,
-      "publication": "open_validate_pending_archive_reactivation",
+      "publication": "open_qualification_ci_failed_on_base_and_pr",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/601",
       "prHead": "1451d756e022b154756512d8b67635f7236a77d5",
       "evidenceSourceType": "official_disclosure_image",
@@ -15180,7 +15180,7 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "official_disclosure_image",
       "reused": true,
-      "publication": "open_validate_pending_archive_reactivation",
+      "publication": "open_qualification_ci_failed_on_base_and_pr",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/601",
       "prHead": "1451d756e022b154756512d8b67635f7236a77d5",
       "mergeCommit": "1d06ca4ddaca0da6fa86e9d14a12badde45bf644",
@@ -15412,7 +15412,7 @@
       "lookup:aplb:294",
       "lookup:aplb:296"
     ],
-    "publication": "open_validate_pending",
+    "publication": "open_qualification_ci_failed_on_base_and_pr",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/601",
     "prHead": "1451d756e022b154756512d8b67635f7236a77d5",
     "productionStatus": "pending_brand_publication_and_formula_recovery",
@@ -15426,7 +15426,44 @@
       "toner",
       "serum",
       "moisturizer"
-    ]
+    ],
+    "actualMerge": false,
+    "ci": {
+      "validationRunId": 47544328252,
+      "validationConclusion": "success",
+      "qualificationRunId": 47544328261,
+      "qualificationJobId": 145749422316,
+      "qualificationConclusion": "failure",
+      "baseLocalPassed": 34,
+      "baseLocalFailed": 3,
+      "prLocalPassed": 34,
+      "prLocalFailed": 3,
+      "identicalFailureDetails": true,
+      "failures": [
+        {
+          "test": "20261205 verified sun and Mediheal batches",
+          "lookupIds": [
+            "lookup:logicallyskin:48"
+          ],
+          "reason": "missing or inactive domestic identity"
+        },
+        {
+          "test": "20261205 Aestura and Numbuzin",
+          "lookupIds": [
+            "lookup:aestura:1012",
+            "lookup:aestura:1111"
+          ],
+          "reason": "missing or inactive domestic identity"
+        },
+        {
+          "test": "20261205 combined five independently reviewed batches",
+          "lookupIds": [
+            "lookup:beplain:43"
+          ],
+          "reason": "The formula is absent from the active map, so fingerprint receives undefined."
+        }
+      ]
+    }
   },
   "mergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
   "countMethod": "기본·공식 확장·판매처 ID를 앱의 기존 ID 조회와 분류별 정확 상품명 조회로 연결한 뒤 품목 ID로 중복 제거. 성인 얼굴용 5개 검색 분류 내에서 이름과 기존 제외 ID를 대조했다. 확인 수에는 기본 카탈로그의 검수 완료 또는 실제 앱의 유효한 공식 전성분 원문이 연결된 품목을 포함한다.",
@@ -16910,7 +16947,7 @@
       "latestMainDisposition": "exclude_this_commit_and_descendants_until_verified_incident_resolution",
       "fallbackCandidate": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "fallbackPreservesOperatingActiveRecords": true,
-      "followUp": "전성분 검수 자동실행에서 실제 변경 커밋과 실행을 대조해 최신 공식 고시, 리뉴얼·식별 불일치, 미확인 응답을 구분한다. 복구 또는 안전한 후보가 검증되고 운영 재개 조건을 충족한 경우에만 배포한다.",
+      "followUp": "Keep #601 open until the qualification gate passes. Review the archive candidates against domestic SKU/version evidence, including the four products implicated by the same baseline and PR failures. Preserve the prior archive and avoid a production release that would reduce active verified coverage.",
       "checkedAt": "2026-12-05T16:49:51.000Z",
       "priorReplayRunId": 47535786903,
       "priorReplayTargetMain": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
@@ -17061,6 +17098,51 @@
         "baselineActive": 233,
         "afterTwoConfirmedReactivations": 235,
         "additionalActiveRemoved": 0
+      },
+      "qualificationRegression": {
+        "validationRunId": 47544328252,
+        "validationConclusion": "success",
+        "qualificationRunId": 47544328261,
+        "qualificationJobId": 145749422316,
+        "qualificationConclusion": "failure",
+        "baseLocalPassed": 34,
+        "baseLocalFailed": 3,
+        "prLocalPassed": 34,
+        "prLocalFailed": 3,
+        "identicalFailureDetails": true,
+        "failures": [
+          {
+            "test": "20261205 verified sun and Mediheal batches",
+            "lookupIds": [
+              "lookup:logicallyskin:48"
+            ],
+            "reason": "missing or inactive domestic identity"
+          },
+          {
+            "test": "20261205 Aestura and Numbuzin",
+            "lookupIds": [
+              "lookup:aestura:1012",
+              "lookup:aestura:1111"
+            ],
+            "reason": "missing or inactive domestic identity"
+          },
+          {
+            "test": "20261205 combined five independently reviewed batches",
+            "lookupIds": [
+              "lookup:beplain:43"
+            ],
+            "reason": "The formula is absent from the active map, so fingerprint receives undefined."
+          }
+        ]
+      },
+      "notificationEvidence": {
+        "change": "actual_main_publication_after_prior_read_only_reproduction",
+        "targetCommit": "cd3880ae25a3ccac4b1ab0fa7e3746e1eea6c196",
+        "publicationRunId": 47541611115,
+        "activeVerificationRemoved": 131,
+        "priorReplayOverlap": 131,
+        "novelLookupIds": 0,
+        "qualificationRunId": 47544328261
       }
     }
   },
@@ -17072,9 +17154,46 @@
       "lookup:aplb:293",
       "lookup:aplb:295"
     ],
-    "status": "open_validate_pending",
+    "status": "open_qualification_ci_failed_on_base_and_pr",
     "checkedAt": "2026-12-05T16:49:51.000Z",
-    "mergeMethod": "merge"
+    "mergeMethod": "merge",
+    "ciCheckedAt": "2026-12-05T17:01:34.000Z",
+    "ci": {
+      "validationRunId": 47544328252,
+      "validationConclusion": "success",
+      "qualificationRunId": 47544328261,
+      "qualificationJobId": 145749422316,
+      "qualificationConclusion": "failure",
+      "baseLocalPassed": 34,
+      "baseLocalFailed": 3,
+      "prLocalPassed": 34,
+      "prLocalFailed": 3,
+      "identicalFailureDetails": true,
+      "failures": [
+        {
+          "test": "20261205 verified sun and Mediheal batches",
+          "lookupIds": [
+            "lookup:logicallyskin:48"
+          ],
+          "reason": "missing or inactive domestic identity"
+        },
+        {
+          "test": "20261205 Aestura and Numbuzin",
+          "lookupIds": [
+            "lookup:aestura:1012",
+            "lookup:aestura:1111"
+          ],
+          "reason": "missing or inactive domestic identity"
+        },
+        {
+          "test": "20261205 combined five independently reviewed batches",
+          "lookupIds": [
+            "lookup:beplain:43"
+          ],
+          "reason": "The formula is absent from the active map, so fingerprint receives undefined."
+        }
+      ]
+    }
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
