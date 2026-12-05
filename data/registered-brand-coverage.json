@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:51:44.000Z",
+  "updatedAt": "2026-12-05T12:45:29.000Z",
   "baseCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "밀리밀리",
+  "nextBrandKey": "바노바기",
   "counts": {
     "queue": 475,
-    "brandsChecked": 156,
+    "brandsChecked": 158,
     "brandsFullyCovered": 0,
-    "newCandidates": 15,
-    "pendingPublication": 0
+    "newCandidates": 5,
+    "pendingPublication": 5
   },
   "brands": {
     "비오투름": {
@@ -42548,6 +42548,749 @@
         "rootCause": "공식 검색 대상의 용도 제외 규칙이 이 세 SKU에 적용되지 않는다. 미스트 펌프 615에는 기존 SKU 예외가 있다.",
         "recommendedFix": "출처를 확인한 SKU의 용도를 분류해 성인 얼굴용 제품 검색에서 제외하는 변경을 별도로 검증한다. 저장된 루틴의 ID 조회와 신규 검색 등록 회귀를 재검사한다."
       }
+    },
+    "밀리밀리": {
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "publication": {
+        "pr": 590,
+        "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+        "status": "pr_open_ci_pending"
+      },
+      "brand": "밀리밀리",
+      "aliases": [
+        "millimilli",
+        "milli²"
+      ],
+      "categories": {
+        "cleanser": "공식 젤클렌저 SKU 309 단품·얼굴 세안·90ml 확인. 기획 중복 제외.",
+        "toner": "공식 SKU 283 프로틴 미스트 55ml와 371 비타 미스트 55ml 별도 본품. 올리브영 콜라겐 미스트·더블 기획은 283과 중복.",
+        "serum": "공식 SKU 287 30ml와 기존 올리브영 앰플 ID 대조 후 유지.",
+        "moisturizer": "공식 스킨케어 및 전체 3페이지·올리브영에서 얼굴 보습 단품 미발견. 비비·선크림 제외."
+      },
+      "sources": [
+        {
+          "url": "https://millimakemall.com/product/list.html?cate_no=42",
+          "scope": "전체 상품",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listedPerPage": [
+            12,
+            12,
+            1
+          ]
+        },
+        {
+          "url": "https://millimakemall.com/product/list.html?cate_no=140",
+          "scope": "스킨케어",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://millimakemall.com/product/list.html?cate_no=148",
+          "scope": "3개 기획",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://millimakemall.com/product/list.html?cate_no=149",
+          "scope": "5개 기획",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://millimakemall.com/product/list.html?cate_no=150",
+          "scope": "2개 기획",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://millimakemall.com/sitemap.xml",
+          "scope": "공식 사이트맵 및 동일 canonical 도메인",
+          "status": "checked",
+          "listedUrls": 41
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A017779",
+          "scope": "허용 국내 판매처 전체 브랜드관",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:a693e7be19f09ae790609356",
+          "name": "밀리밀리 500달톤 프로틴 미스트",
+          "brand": "밀리밀리",
+          "brandAlias": "millimilli",
+          "category": "toner",
+          "volume": "55ml",
+          "listingUrl": "https://millimakemall.com/product/detail.html?product_no=283",
+          "sourceProductId": "283",
+          "officialName": "[팔자슥삭] 밀리밀리 500달톤 프로틴 미스트 55ml - 밀리밀리",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "capacityEvidenceUrl": "https://millimakemall.com/product/detail.html?product_no=283",
+          "registration": "pr_open_ci_pending",
+          "pr": 590,
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+        },
+        {
+          "id": "listed:17053ebb2e70637fa4084c0f",
+          "name": "밀리밀리 500달톤 프로틴 젤클렌저",
+          "brand": "밀리밀리",
+          "brandAlias": "millimilli",
+          "category": "cleanser",
+          "volume": "90ml",
+          "listingUrl": "https://millimakemall.com/product/detail.html?product_no=309",
+          "sourceProductId": "309",
+          "officialName": "[모공속싹] 밀리밀리 500달톤 프로틴 젤클렌저 피지 케어 - 밀리밀리",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "capacityEvidenceUrl": "https://millimakemall.com/web/upload/NNEditor/20260623/fa7b4b2d10afce5aa9ace232d21c14f4.jpg",
+          "registration": "pr_open_ci_pending",
+          "pr": 590,
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+        },
+        {
+          "id": "listed:aa150eb1262727487ae06008",
+          "name": "밀리밀리 500달톤 비타 미스트",
+          "brand": "밀리밀리",
+          "brandAlias": "millimilli",
+          "category": "toner",
+          "volume": "55ml",
+          "listingUrl": "https://millimakemall.com/product/detail.html?product_no=371",
+          "sourceProductId": "371",
+          "officialName": "500달톤 비타 미스트 - 밀리밀리",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "capacityEvidenceUrl": "https://millimakemall.com/web/upload/NNEditor/20260626/70ed598821c985ac332dd24cacfb5095.jpg",
+          "registration": "pr_open_ci_pending",
+          "pr": 590,
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:70fc7f5a3d76bbea8c5a8ee3"
+      ],
+      "unconfirmed": [
+        "공식몰 및 올리브영 외 국내 판매처 전체 범위."
+      ]
+    },
+    "밀크터치": {
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "publication": {
+        "pr": 590,
+        "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+        "status": "pr_open_ci_pending"
+      },
+      "brand": "밀크터치",
+      "aliases": [
+        "Milk Touch",
+        "MILKTOUCH"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 및 전체 스킨케어에서 얼굴 세안제 미발견. 모공왁싱 마스크와 화장솜 제외.",
+        "toner": "SKU 1341 공식 용기·국내 판매처 100ml. SKU 967 공식 단품 상세 및 올리브영 60매 대조.",
+        "serum": "공식 세럼·앰플·에센스·관련 라인 기존 ID 대조. 신규 본품 미발견.",
+        "moisturizer": "공식 크림 및 하위 라인과 올리브영에서 기존 본품 대조."
+      },
+      "sources": [
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=60",
+          "scope": "SKIN CARE 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            15
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=69",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=72",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=73",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=74",
+          "scope": "패드",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=75",
+          "scope": "세럼·앰플",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=76",
+          "scope": "크림",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=77",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=84",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=90",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=112",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=113",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=114",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=115",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=116",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=117",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=118",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=119",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=120",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=121",
+          "scope": "패드 이전 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=122",
+          "scope": "에센스 이전 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=123",
+          "scope": "세럼·앰플 이전 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=124",
+          "scope": "크림 이전 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=125",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=137",
+          "scope": "클렌징 이전 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=145",
+          "scope": "라인별",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=147",
+          "scope": "제품별",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=155",
+          "scope": "트러블 라인",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=157",
+          "scope": "에센스",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=166",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=198",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=210",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=211",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=213",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=214",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/product/list.html?cate_no=217",
+          "scope": "스킨케어 관련 공개 하위 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://milktouch.co.kr/sitemap.xml",
+          "scope": "공식 사이트맵",
+          "status": "checked",
+          "listedUrls": 138
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003258",
+          "scope": "허용 국내 판매처 전체 브랜드관",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            9
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:d3b42f07a1fb598ef8cf6c46",
+          "name": "밀크터치 산삼 골드 PDRN 듀얼 토너 미스트",
+          "brand": "밀크터치",
+          "brandAlias": "Milk Touch",
+          "category": "toner",
+          "volume": "100ml",
+          "listingUrl": "https://milktouch.co.kr/product/detail.html?product_no=1341",
+          "sourceProductId": "1341",
+          "officialName": "[밀크터치] 산삼 골드 PDRN 듀얼 토너 미스트",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "capacityEvidenceUrl": "https://milktouch.co.kr/web/product/big/202601/70b61cfd5f6ca75b00a008880086ee35.jpg",
+          "registration": "pr_open_ci_pending",
+          "pr": 590,
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+        },
+        {
+          "id": "listed:552e28f07d3d1aa878a5430e",
+          "name": "밀크터치 서양송악 그린히알루론 6초 수분 진정 패드",
+          "brand": "밀크터치",
+          "brandAlias": "Milk Touch",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://milktouch.co.kr/product/detail.html?product_no=967",
+          "sourceProductId": "967",
+          "officialName": "[밀크터치] 서양송악 그린히알루론 6초 수분 진정 패드",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "capacityEvidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224648",
+          "registration": "pr_open_ci_pending",
+          "pr": 590,
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:milktouch:1272",
+        "lookup:milktouch:1284",
+        "lookup:milktouch:1331",
+        "lookup:milktouch:1343",
+        "lookup:milktouch:1357",
+        "lookup:milktouch:261",
+        "lookup:milktouch:503",
+        "lookup:milktouch:966"
+      ],
+      "comparisonPending": [
+        {
+          "name": "서양송악 그린히알루론 6초 수분 진정 패드",
+          "category": "toner",
+          "volume": "10매",
+          "sourceProductId": "1066",
+          "sourceUrl": "https://milktouch.co.kr/product/detail.html?product_no=1066",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 별도 가격 확인. 60매와 별도 정규 규격인지 체험·미니 구성인지 추가 대조."
+        }
+      ],
+      "unconfirmed": [
+        "공식·올리브영 외 국내 판매처 전체 범위. 과거 카테고리 빈 목록은 단종으로 보지 않음."
+      ]
     }
   },
   "publication": {
@@ -42555,13 +43298,13 @@
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
-    "newlyMerged": 15,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "deferred_existing_request_and_vercel_daily_quota",
-    "newPr": 587,
-    "newPrHead": "ee42b927e5eb99243a75529290053b1f7355f852",
-    "newPrStatus": "merged",
-    "newlySubmitted": 15,
+    "newPr": 590,
+    "newPrHead": "eae8855c09720c98b354111308bb12cda9636802",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 5,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -42606,7 +43349,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T11:48:10.000Z",
+    "aliasCheckedAt": "2026-12-05T12:45:29.000Z",
     "workflowRunId": 47516103466,
     "mergeCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
     "productionFormulaBatchVerified": 51,
@@ -42886,16 +43629,16 @@
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": {
-      "commit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
-      "workflowRunId": 47511364706,
+      "commit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
+      "workflowRunId": 47516606757,
       "regression": "success",
       "build": "success"
     },
     "currentMainWorkflow": {
       "commit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
       "workflowRunId": 47516606757,
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success"
     },
     "rejectedAttemptHistory": [
       {
@@ -42934,7 +43677,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-05T11:48:10.000Z",
+    "lastProductionRequestCheckAt": "2026-12-05T12:45:29.000Z",
     "productionSearchVerifiedThisRun": 0
   },
   "queueExclusions": {
@@ -42943,33 +43686,25 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "미프",
-      "믹순"
+      "밀리밀리",
+      "밀크터치"
     ],
     "fallbackRecheckedBrands": [
-      "미샤"
+      "미닉"
     ],
-    "newCandidates": 15,
-    "eligibleCandidates": 15,
-    "identityPending": 5,
-    "pr": 587,
-    "prHead": "ee42b927e5eb99243a75529290053b1f7355f852",
-    "nextBrandKey": "밀리밀리",
-    "merged": 15,
+    "fallbackResult": "기존 무신사 403 경로는 재요청하지 않고 독립 공개 검색. 30ml 정규 단품 직접 확인할 새 출처 미확인.",
+    "newCandidates": 5,
+    "eligibleCandidates": 5,
+    "identityPending": 1,
+    "pr": 590,
+    "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+    "nextBrandKey": "바노바기",
+    "merged": 0,
     "production": 0,
-    "checkedPercent": 32.8,
+    "checkedPercent": 33.3,
     "totalUnpublishedSearch": 66,
-    "checkedQueueCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+    "checkedQueueCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
     "blockedSources": [],
-    "localSearchTestCount": 48,
-    "localBuild": "success",
-    "existingSearchScopeObservations": [
-      "lookup:mixsoon:199",
-      "lookup:mixsoon:204",
-      "lookup:mixsoon:925",
-      "lookup:mixsoon:776"
-    ],
-    "workflowRunId": 47516103466,
-    "mergeCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289"
+    "localSearchTestCount": 46
   }
 }
