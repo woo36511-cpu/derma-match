@@ -2,6 +2,7 @@ import {createHash} from "crypto";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import {getRoutineLookupProduct} from "./routineLookup";
+import {getRecheckExperienceProducts} from "./recheckProductExperience";
 import {getProductById} from "./productCatalog";
 import {getProductEvidenceStatus} from "./productEvidence";
 import {canOfferBasicCare,selectReviewedBasicCare,rankBasicCareOptions} from "./basicCareApprovedOptions";
@@ -35,7 +36,7 @@ test("hypothetical independent products can pass without invented ratings",async
 });
 test("unknown, adverse context, existing routine or allergy excludes the separate recommendation",async()=>{
  for(const c of [undefined,{}, {...confirmation,adult:false},{...confirmation,sensitive:true},{...confirmation,activeSkinProblem:true},{...confirmation,knownAllergies:["example"]}])expect(await simulate({confirmation:c})).toEqual([]);
- for(const i of [{...inputs,safety:{blocked:true}},{...inputs,routineReview:{safetyBlocked:true}},{...inputs,context:{...inputs.context,isSensitive:true}},{...inputs,context:{...inputs.context,troubleScore:1}},{...inputs,retained:[{category:"cream"}]},{...inputs,slotReviews:{cream:{irritation:true}}}]){expect(canOfferBasicCare(i)).toBe(false);expect(await simulate({inputs:i})).toEqual([]);}
+ for(const i of [{...inputs,context:{...inputs.context,suppressedSlots:new Set(["cream"])}},{...inputs,context:{...inputs.context,currentFamilies:["retinoid"]}},{...inputs,safety:{blocked:true}},{...inputs,routineReview:{safetyBlocked:true}},{...inputs,context:{...inputs.context,isSensitive:true}},{...inputs,context:{...inputs.context,troubleScore:1}},{...inputs,retained:[{category:"cream"}]},{...inputs,slotReviews:{cream:{irritation:true}}}]){expect(canOfferBasicCare(i)).toBe(false);expect(await simulate({inputs:i})).toEqual([]);}
 });
 test("changed formula, existing held approval, hash failure, duplicate record and avoided product fail closed",async()=>{
  const id=registry.records[0].lookupId;
@@ -49,3 +50,13 @@ test("changed formula, existing held approval, hash failure, duplicate record an
 
 test("new independent Aestura product has a verified descriptive finish and no invented score",async()=>{const rows=await select();const x=rows.find(r=>r.id==="lookup:aestura:1117");expect(x?.manufacturerFinish).toBe("light");expect(x?.hydrationLevel).toBeNull();expect(x?.tolerability).toBe("unconfirmed");expect(getRoutineLookupProduct(x.id)?.id).toBe(x.id);expect(getProductById(x.id)).toBeUndefined();});
 test("compare relevant verified attributes, never convert unknown to a score",()=>{const rows=[{id:"a",manufacturerFinish:null},{id:"b",manufacturerFinish:"rich"},{id:"c",manufacturerFinish:"light"}];expect(rankBasicCareOptions(rows,{careNeeds:{lightTextureNeed:8}}).map(r=>r.id)).toEqual(["c","a","b"]);expect(rankBasicCareOptions(rows,{careNeeds:{lightTextureNeed:2}}).map(r=>r.id)).toEqual(["a","b","c"]);expect(rankBasicCareOptions(rows,{careNeeds:{lightTextureNeed:8}})[1].comparison).toBe("not_comparable");});
+
+test("real Aestura recommendation keeps exact SKU and formula in existing-product experience collection",async()=>{
+ const rows=await select();const p=rows.find(r=>r.id==="lookup:aestura:1117");expect(p).toBeTruthy();
+ const clock=jest.spyOn(Date,"now").mockReturnValue(now);
+ try{const collected=getRecheckExperienceProducts([{id:p.id,reaction:"comfortable"}],[],{[p.id]:{status:"consistent"}});
+  expect(collected).toHaveLength(1);expect(collected[0].id).toBe(p.id);expect(collected[0].volume).toBe("150ml");
+  expect(await fingerprint(collected[0].catalogFormula)).toBe(p.formulaHash);
+  expect(getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}})).toEqual([]);
+ }finally{clock.mockRestore();}
+});

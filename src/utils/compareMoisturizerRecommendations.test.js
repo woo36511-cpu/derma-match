@@ -23,3 +23,11 @@ test("without preference keep actual routine ranking; avoid excluded or held pro
  expect(avoided.map(x=>x.id)).toEqual([73]);
  expect(compareMoisturizerRecommendations({routine,newOptions:[]})).toEqual([]);
 });
+
+test("uses the full eligible candidate list, preserving its original order when no preference is selected",()=>{
+ const source={products:{cream:rich},selectionEvidence:{cream:{alternatives:[],comparisonCandidateIds:[73,72]}}};
+ const rows=compareMoisturizerRecommendations({routine:source,newOptions:[newLight],context:{level:3}});
+ expect(rows.map(x=>x.id)).toEqual([73,72,newLight.id]);
+ expect(rows[0].overallFit).not.toBeNull();expect(rows[0].ingredientSignals.length).toBeGreaterThan(0);
+ expect(rows[2].overallFit).toBeNull();expect(rows[2].hydrationSupport).toBeNull();
+});

@@ -29,7 +29,10 @@ export function canOfferBasicCare({safety,context,routineReview,retained,slotRev
  Number.isFinite(context?.level) && context.level>=1 && context.level<=4 &&
  Array.isArray(retained) && !retained.some(p=>['cream','moisturizer'].includes(p.category)) &&
  slotReviews && !slotReviews.cream?.items?.length && !slotReviews.cream?.irritation &&
- !context.irritated?.length && context.reactionProductId==null;
+ !context.irritated?.length && context.reactionProductId==null &&
+ !context.reactionIngredientFamilies?.length && !context.suppressedSlots?.has("cream") &&
+ (!context.requestedSlots?.length || context.requestedSlots.includes("cream")) &&
+ !context.currentFamilies?.some(x=>["unknown","acid","retinoid","benzoyl","medicine"].includes(x));
 }
 export function confirmationAllowsBasicCare(c){
  return c?.adult===true && c?.dry===true && c?.sensitive===false && c?.activeSkinProblem===false &&
@@ -79,7 +82,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const officialFinish=fact('texture');
   const manufacturerFinish=['light','medium','rich'].includes(officialFinish)?officialFinish:null;
   results.push({id,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
-   formulaHash:hash,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
+   formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
  return rankBasicCareOptions(results,inputs.context);
 }
