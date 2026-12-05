@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T16:48:13.000Z",
-  "baseCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
+  "updatedAt": "2026-12-05T17:47:08.000Z",
+  "baseCommit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "바르테라",
+  "nextBrandKey": "바버",
   "counts": {
     "queue": 475,
-    "brandsChecked": 160,
+    "brandsChecked": 162,
     "brandsFullyCovered": 0,
-    "newCandidates": 5,
-    "pendingPublication": 0
+    "newCandidates": 7,
+    "pendingPublication": 7
   },
   "brands": {
     "비오투름": {
@@ -44043,21 +44043,333 @@
       "unconfirmedScope": [
         "홈 추가 링크 520은 요청 시간 초과. 전체상품 214와 스킨케어 202 및 제품별 카테고리의 마지막 페이지는 확인.",
         "공식몰·올리브영 밖 독립 허용 판매처 전체 상품 목록 미확인."
+      ],
+      "officialCatalogIdentityCheck": {
+        "checkedAt": "2026-12-05T17:47:08.000Z",
+        "mainCommit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
+        "linkedIds": [
+          [
+            "lookup:banila:1321",
+            "listed:0d6e653712c472052bb24c3c"
+          ],
+          [
+            "lookup:banila:885",
+            "listed:ddd4a853b968836ec305f344"
+          ]
+        ],
+        "status": "stable_listed_id_exact_lookup_and_saved_routine_verified"
+      }
+    },
+    "바르테라": {
+      "brand": "바르테라",
+      "aliases": [
+        "BARTERA"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 606,
+        "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+        "status": "open_ci_pending",
+        "localSearchTestCount": 25,
+        "localBuild": "success"
+      },
+      "categories": {
+        "cleanser": "SKU 9 150ml 기존 ID 유지, 면도용 제품 제외.",
+        "toner": "FACE SKU 104 면도 후 보습 제품의 일반 토너 또는 얼굴 보습제 분류 보류.",
+        "serum": "확인한 공식 목록과 사이트맵에 별도 본품 표시 없음.",
+        "moisturizer": "FACE SKU 13 올인원 젤 100ml 확인."
+      },
+      "sources": [
+        {
+          "url": "https://bartera.co.kr/category/all/24/",
+          "scope": "공식 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            12
+          ]
+        },
+        {
+          "url": "https://bartera.co.kr/category/face/73/",
+          "scope": "공식 FACE",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://bartera.co.kr/sitemap.xml",
+          "status": "checked",
+          "listedUrls": 25
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000137478",
+          "status": "public_view_unconfirmed"
+        }
+      ],
+      "unconfirmedScope": [
+        "독립 국내 판매처 브랜드관 전체 및 SKU 104 정규 분류"
+      ],
+      "existingLookupIds": [
+        "listed:5b5173bc6c4786b0b4ea2744"
+      ],
+      "candidates": [
+        {
+          "id": "listed:2dccb26db414d9b88470c3e4",
+          "name": "바르테라 올인원 젤 모이스춰라이저",
+          "brand": "바르테라",
+          "brandAlias": "BARTERA",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://bartera.co.kr/product/detail.html?product_no=13",
+          "sourceProductId": "13",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7"
+        }
+      ],
+      "identityPending": [
+        {
+          "name": "애프터 쉐이브 카밍 밸런서",
+          "sourceProductId": "104",
+          "sourceUrl": "https://bartera.co.kr/product/detail.html?product_no=104",
+          "checkedAt": "2026-12-06",
+          "volume": "100ml",
+          "status": "classification_pending",
+          "reason": "공식 상세는 면도 후 보습·진정을 명시. 별도 국내 토너 또는 얼굴 보습 분류 미확인."
+        }
+      ]
+    },
+    "바를": {
+      "brand": "바를",
+      "aliases": [
+        "BARLE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 606,
+        "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+        "status": "open_ci_pending",
+        "localSearchTestCount": 25,
+        "localBuild": "success"
+      },
+      "categories": {
+        "cleanser": "공식 120 유자 밀크 인 젤 200ml는 올리브영과 같은 기존 ID 유지. 클렌징밤·기획 제외.",
+        "toner": "공식 111 세안 후 토너 단계, 70매.",
+        "serum": "공식 112·119·168, 50ml·50ml·145ml.",
+        "moisturizer": "공식 116·123, 80ml·50ml."
+      },
+      "sources": [
+        {
+          "url": "https://www.barle.co.kr/product/list.html?cate_no=24",
+          "scope": "공식 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            15
+          ]
+        },
+        {
+          "url": "https://www.barle.co.kr/category/all/87/",
+          "scope": "공식 All",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            13
+          ]
+        },
+        {
+          "url": "https://www.barle.co.kr/category/skincare/99/",
+          "scope": "공식 Skincare",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://barle.co.kr/category/cleansing/51/",
+          "scope": "공식 Cleansing",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://www.barle.co.kr/sitemap.xml",
+          "status": "unavailable",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A017363",
+          "scope": "올리브영 국내 브랜드관",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            5
+          ]
+        }
+      ],
+      "unconfirmedScope": [
+        "공식 사이트맵 404 및 공식몰·올리브영 밖 국내 판매처 범위"
+      ],
+      "existingLookupIds": [
+        "listed:6cc0b6599bd7bbcf65054936"
+      ],
+      "candidates": [
+        {
+          "id": "listed:4194cb4f243e69219be4f6ed",
+          "name": "바를 시카 밤부 토너패드",
+          "brand": "바를",
+          "brandAlias": "BARLE",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://www.barle.co.kr/product/detail.html?product_no=111",
+          "sourceProductId": "111",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+          "specEvidenceUrl": "https://ecimg.cafe24img.com/pg933b32729799022/barle/web/upload/NNEditor/20260515/toner/260515_B_cica%20bamboo%20toner%20pad03.webp",
+          "packageDetails": "200ml 에센스 70매 본품"
+        },
+        {
+          "id": "listed:34da8dbcc06fb6a403df332c",
+          "name": "바를 수딩 베리어 세럼",
+          "brand": "바를",
+          "brandAlias": "BARLE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.barle.co.kr/product/detail.html?product_no=112",
+          "sourceProductId": "112",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+          "specEvidenceUrl": "https://ecimg.cafe24img.com/pg933b32729799022/barle/web/upload/NNEditor/20260515/serum/260515_B_soothing%20barrier%20serum03_02.webp"
+        },
+        {
+          "id": "listed:06e51f5d5dd6af1cbd2077b2",
+          "name": "바를 하이드로 모이스쳐 크림",
+          "brand": "바를",
+          "brandAlias": "BARLE",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://www.barle.co.kr/product/detail.html?product_no=116",
+          "sourceProductId": "116",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+          "specEvidenceUrl": "https://ecimg.cafe24img.com/pg933b32729799022/barle/web/upload/NNEditor/20260515/HMcream/260515_B_HMcream09.webp"
+        },
+        {
+          "id": "listed:a58154cc2f86c21b8af1cf13",
+          "name": "바를 하이 리페어 에센스",
+          "brand": "바를",
+          "brandAlias": "BARLE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.barle.co.kr/product/detail.html?product_no=119",
+          "sourceProductId": "119",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+          "specEvidenceUrl": "https://ecimg.cafe24img.com/pg933b32729799022/barle/web/upload/NNEditor/20260515/HRessence/260601_B_HRessence15.webp"
+        },
+        {
+          "id": "listed:38fde51f40793f9838a4a6ea",
+          "name": "바를 너리싱 베리어 크림",
+          "brand": "바를",
+          "brandAlias": "BARLE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.barle.co.kr/product/detail.html?product_no=123",
+          "sourceProductId": "123",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+          "specEvidenceUrl": "https://ecimg.cafe24img.com/pg933b32729799022/barle/web/upload/NNEditor/20260515/NBcream/260601_B_NBcream2_07.webp"
+        },
+        {
+          "id": "listed:e6e559a67a038316959fae67",
+          "name": "바를 퍼스트 밸런싱 버블 세럼",
+          "brand": "바를",
+          "brandAlias": "BARLE",
+          "category": "serum",
+          "volume": "145ml",
+          "listingUrl": "https://www.barle.co.kr/product/detail.html?product_no=168",
+          "sourceProductId": "168",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "retail_listed_discontinuation_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 606,
+          "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+          "specEvidenceUrl": "https://ecimg.cafe24img.com/pg933b32729799022/barle/web/upload/NNEditor/20260917/30.jpg"
+        }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T16:48:13.000Z",
+    "checkedAt": "2026-12-05T17:47:08.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "cd3880ae25a3ccac4b1ab0fa7e3746e1eea6c196",
-    "newlyMerged": 5,
+    "mainCommit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_quota_and_latest_main_formula_loss",
-    "newPr": 597,
-    "newPrHead": "add465140efd772463d3f815231ec07fa49dbad0",
-    "newPrStatus": "merged",
-    "newlySubmitted": 5,
+    "deploymentStatus": "deferred_vercel_quota_and_latest_main_formula_impact",
+    "newPr": 606,
+    "newPrHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 7,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -44102,7 +44414,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T16:48:13.000Z",
+    "aliasCheckedAt": "2026-12-05T17:47:08.000Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
     "productionFormulaBatchVerified": 51,
@@ -44124,7 +44436,7 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "cd3880ae25a3ccac4b1ab0fa7e3746e1eea6c196",
+    "latestUnpublishedMain": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
@@ -44544,10 +44856,11 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "918ad5caac16642c0302974621e3fbb72d4edb56",
-      "workflowRunId": 47521665160,
-      "status": "in_progress_at_check",
-      "conclusion": null
+      "commit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
+      "workflowRunId": 47548436449,
+      "status": "completed",
+      "conclusion": "success",
+      "build": "success"
     },
     "rejectedAttemptHistory": [
       {
@@ -44586,7 +44899,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-05T12:45:29.000Z",
+    "lastProductionRequestCheckAt": "2026-12-05T17:47:08.000Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "969e85f93207988ee590502eda89a97fcc530143",
@@ -44595,14 +44908,28 @@
       "conclusion": null
     },
     "latestVerifiedMainCandidate": {
-      "commit": "947c64ace342c6a6ff80c8e2f6e5a60ecc17acdd",
-      "workflowRunId": 47536668748,
+      "commit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "workflowRunId": 47538765138,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "searchAddedSinceProduction": 71
+      "rawSearchCatalogIdsAddedSinceProduction": 76,
+      "operatingActiveFormulasMissing": 0
     },
-    "requestCreatedThisBatch": false
+    "requestCreatedThisBatch": false,
+    "latestMainProductionComparison": {
+      "commit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
+      "ciRunId": 47548436449,
+      "operatingActiveFormulasMissing": 124,
+      "rawSearchCatalogIdsAbsentFromProduction": 107,
+      "sameSkuAliasPairsVerifiedInRuntime": 2
+    },
+    "latestVercelRequestChecked": {
+      "id": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
+      "requestedAt": "2026-12-05T02:52:26.452Z",
+      "state": "READY",
+      "totalChecked": 16
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -44610,41 +44937,30 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "바노바기",
-      "바닐라코"
+      "바르테라",
+      "바를"
     ],
-    "fallbackRecheckedBrands": [
-      "미닉"
-    ],
-    "fallbackResult": "공식 스킨케어 공개 자료에서 정규 클렌저 200ml 확인. 독립 공개 색인에서 30ml는 증정 기획 단서만 확인되어 등록 보류.",
-    "newCandidates": 5,
-    "eligibleCandidates": 5,
+    "newCandidates": 7,
+    "eligibleCandidates": 7,
     "identityPending": 1,
-    "pr": 597,
-    "prHead": "add465140efd772463d3f815231ec07fa49dbad0",
-    "workflowRunId": 47537472528,
-    "nextBrandKey": "바르테라",
-    "merged": 5,
+    "pr": 606,
+    "prHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
+    "ciStatus": "in_progress",
+    "merged": 0,
     "production": 0,
-    "checkedPercent": 33.7,
-    "totalUnpublishedSearch": 76,
-    "checkedQueueCommit": "947c64ace342c6a6ff80c8e2f6e5a60ecc17acdd",
+    "nextBrandKey": "바버",
+    "checkedPercent": 34.1,
+    "checkedQueueCommit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
+    "newNormalizedBrands": 0,
+    "localSearchTestCount": 25,
+    "localBuild": "success",
     "blockedSources": [
       {
-        "brand": "바노바기",
-        "source": "https://www.banobagicosmetic.com/product/list.html?cate_no=312",
-        "status": 503
-      },
-      {
-        "brand": "바닐라코",
-        "source": "https://www.banila.com/product/list.html?cate_no=520",
-        "status": "timeout"
+        "brand": "바를",
+        "source": "https://www.barle.co.kr/sitemap.xml",
+        "status": 404
       }
     ],
-    "localSearchTestCount": 45,
-    "localBuild": "success",
-    "mergeCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
-    "ciStatus": "success",
-    "fallbackAccessNote": "503 및 시간 초과 경로의 재요청은 자동 검토에서 차단됐다. 이미 확인한 독립 공식 전체·제품별 목록, 사이트맵, 올리브영 페이지를 사용했고 두 경로는 일부 확인으로 유지한다."
+    "rawNewCatalogIdsVsProduction": 107
   }
 }
