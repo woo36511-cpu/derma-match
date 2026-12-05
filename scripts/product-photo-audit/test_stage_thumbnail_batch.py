@@ -43,3 +43,20 @@ class StageTests(unittest.TestCase):
         p,s,r=stage([self.p],{}, {},{'p':self.c},{},{'p':self.a},{'B':{'rightsStatus':'prior_permission_needed'}},{})
         self.assertNotIn('p',p)
         self.assertIn('find_permitted_alternative_or_obtain_specific_permission',r['reviewQueue'][0]['tasks'])
+
+    def test_missing_terms_keeps_exact_verified_facts_without_publication(self):
+        a={**self.a,'sourceTermsEvidence':None,'productionBrowserVerified':False}
+        p,s,r=self.run_stage({'p':a})
+        self.assertNotIn('p',p)
+        self.assertNotIn('p',s)
+        self.assertEqual(r['readyCount'],0)
+        self.assertIn('source_terms_unverified',r['holds']['p'])
+        self.assertIn('reuse_basis_unverified',r['holds']['p'])
+        tasks=r['reviewQueue'][0]['tasks']
+        self.assertIn('verify_source_and_document_lawful_reuse_basis',tasks)
+        self.assertIn('verify_actual_browser_loading',tasks)
+        self.assertNotIn('visually_check_exact_product_packaging_and_volume',tasks)
+        self.assertNotIn('reconcile_verified_binary_and_image_identity',tasks)
+        p,s,r=self.run_stage({'p':{**a,'sha256':'b'*64}})
+        self.assertNotIn('p',p)
+        self.assertIn('visually_check_exact_product_packaging_and_volume',r['reviewQueue'][0]['tasks'])

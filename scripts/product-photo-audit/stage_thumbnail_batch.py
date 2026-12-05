@@ -31,6 +31,13 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             if not isinstance(a.get('sourceTermsEvidence'),str) or not a['sourceTermsEvidence'].strip(): raise ValueError('source_terms_unverified')
         except (ValueError,TypeError) as e:
             rejected[k]=[str(e)]
+            # A missing reuse document is not a reason to discard separately
+            # verified visual/variant/binary facts for this exact candidate.
+            # Strip the reuse basis so prepare() cannot stage this record.
+            if (str(e)=='source_terms_unverified' and p and
+                    a.get('identity')==c.get('identity')==checkpoint_identity(p) and
+                    a.get('image')==c.get('image') and a.get('sha256')==c.get('sha256')):
+                approved[k]={**a,'reuseBasis':None}
             continue
         approved[k]=a
     proposed,report=prepare(rows,photos,candidates,approved,policy,bundled)
