@@ -30,3 +30,8 @@ test('invalid input and unknown ID fail closed',()=>{
  assert.throws(()=>go([batch('bad',[])]));
  assert.equal(go([batch('bad',{'lookup:test:999':row(id)})]).blocked.length,1);
 });
+
+// Shadow-only research regression suite; no production integration.
+import './tieredEvidencePilot.test.mjs';
+
+import './alternativeEvidencePilot.test.mjs';
