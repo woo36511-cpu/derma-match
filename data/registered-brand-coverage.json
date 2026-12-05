@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:53:35.000Z",
-  "baseCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
+  "updatedAt": "2026-12-05T05:58:57Z",
+  "baseCommit": "1d06ca4ddaca0da6fa86e9d14a12badde45bf644",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "뮤스템",
+  "nextBrandKey": "미닉",
   "counts": {
     "queue": 475,
-    "brandsChecked": 150,
+    "brandsChecked": 152,
     "brandsFullyCovered": 0,
-    "newCandidates": 3,
-    "pendingPublication": 0
+    "newCandidates": 10,
+    "pendingPublication": 10
   },
   "brands": {
     "비오투름": {
@@ -40112,20 +40112,818 @@
       "publication": {
         "status": "no_eligible_candidates"
       }
+    },
+    "뮤스템": {
+      "brand": "뮤스템",
+      "aliases": [
+        "MU:STEM",
+        "MUSTEM",
+        "MU-STEM"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 전체·스킨케어 p1–p2에서 200g·480g 기존 ID와 1000g 단독 상품 대조.",
+        "toner": "공식 스킨케어 p1에서 시카-바이옴 에센스 패드 60매를 토너 단계로 확인. 리필 제외, 분사 미스트 분류 대기.",
+        "serum": "공식 전체·스킨케어 및 미백·탄력 p1에서 루핀 세럼·안티-옥시던트 세럼·비피다 에센스·PDRN 앰플 본품을 확인. PDRN은 일반 10개입만 반영 대상.",
+        "moisturizer": "공식 스킨케어와 보습·진정 p1에서 수딩 & 리페어 크림의 얼굴 사용법 확인. 로션과 인텐시브 크림 범위·버전 대기."
+      },
+      "sources": [
+        {
+          "url": "https://mu-stem.com/mustem-all",
+          "scope": "공식 SHOP ALL",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            16,
+            6
+          ]
+        },
+        {
+          "url": "https://mu-stem.com/mustem-skincare",
+          "scope": "스킨케어",
+          "status": "checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            16,
+            1
+          ]
+        },
+        {
+          "url": "https://mu-stem.com/mustem-functionala",
+          "scope": "수분·보습",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            9
+          ]
+        },
+        {
+          "url": "https://mu-stem.com/mustem-functionalb",
+          "scope": "지성·트러블",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://mu-stem.com/mustem-functionalc",
+          "scope": "민감·진정",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://mu-stem.com/mustem-functionald",
+          "scope": "미백·탄력",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://mu-stem.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "listed": 12
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267402",
+          "scope": "올리브영 기존 단품 공개 목록",
+          "status": "partial",
+          "reason": "올리브영 공개 색인에서 200g·480g을 대조. 브랜드관의 소속 코드·마지막 페이지 미확인."
+        }
+      ],
+      "existingLookupIds": [
+        "listed:90e57f92d65f6d849da8c391",
+        "listed:62ce0efe1812a8ba9a86eae4"
+      ],
+      "comparisonPending": [
+        {
+          "brand": "뮤스템",
+          "sourceProductId": "150597",
+          "name": "수딩 & 리페어 로션 200g",
+          "category": "moisturizer",
+          "sourceUrl": "https://mu-stem.com/products/150597",
+          "reason": "공식몰 단품 확인. 공식 사용방법이 상세 이미지 참조여서 얼굴 보습용 범위 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "뮤스템",
+          "sourceProductId": "150589",
+          "name": "인텐시브 리페어 컨센트레이트 크림 50g",
+          "category": "moisturizer",
+          "sourceUrl": "https://mu-stem.com/products/150589",
+          "reason": "용량 변경 표기가 있는 국내 단품. 전후 버전 및 공식 얼굴 사용 범위 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "뮤스템",
+          "sourceProductId": "129164",
+          "name": "카멜리아 블라썸 듀얼 미스트 100ml",
+          "category": "toner",
+          "sourceUrl": "https://mu-stem.com/products/129164",
+          "reason": "공식몰 얼굴 미스트로 표시. 토너 사용 단계 근거 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관 마지막 페이지 미확인. 공식 SHOP ALL·스킨케어와 기능별 네 목록은 확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:693fe157dff170056cb71009",
+          "name": "뮤스템 퍼펙트 클렌저",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "cleanser",
+          "volume": "1000g",
+          "listingUrl": "https://mu-stem.com/products/670422",
+          "sourceProductId": "670422",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:c11a70429175627b033d8137",
+          "name": "뮤스템 시카-바이옴 카밍 에센스 패드",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://mu-stem.com/products/150592",
+          "sourceProductId": "150592",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:e6cd8910be01cb051e46ebe2",
+          "name": "뮤스템 루핀 펩타이드 리바운드 세럼",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mu-stem.com/products/738347",
+          "sourceProductId": "738347",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:4f0305136b0124ccd6bd3df3",
+          "name": "뮤스템 안티-옥시던트 레디언스 세럼",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mu-stem.com/products/150591",
+          "sourceProductId": "150591",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:47e7859956282f0a1ddc3870",
+          "name": "뮤스템 비피다-바이옴 부스팅 에센스",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "serum",
+          "volume": "200ml",
+          "listingUrl": "https://mu-stem.com/products/150594",
+          "sourceProductId": "150594",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "out_of_stock_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:49008cd90aa4db9ffbd9b258",
+          "name": "뮤스템 PDRN 셀 리커버리 프로그램 앰플 (10개입)",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "serum",
+          "volume": "5ml",
+          "listingUrl": "https://mu-stem.com/products/178920",
+          "sourceProductId": "178920",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:1cf21ad0845f0e42373664b9",
+          "name": "뮤스템 수딩 & 리페어 크림",
+          "brand": "뮤스템",
+          "brandAlias": "MU:STEM",
+          "category": "moisturizer",
+          "volume": "100g",
+          "listingUrl": "https://mu-stem.com/products/150588",
+          "sourceProductId": "150588",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        }
+      ],
+      "publication": {
+        "pr": 576,
+        "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2",
+        "status": "pr_open_ci_pending",
+        "ciStatus": "in_progress",
+        "localTestCount": 36,
+        "localBuild": "success",
+        "workflowRunId": 47486219994,
+        "productionStatus": "awaiting_merge"
+      }
+    },
+    "미구하라": {
+      "brand": "미구하라",
+      "aliases": [
+        "MIGUHARA"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징 10개와 전체 107개 대조. 데일리 애플 버블 폼 200ml 품절 상품 추가 대상. 507은 특가 구성 및 상세 대기.",
+        "toner": "공식 토너 6개 대조. 비타 인텐시브 스킨 오리진 400ml 확인. 울트라 화이트닝 스킨 400ml 올리브영 ID 유지.",
+        "serum": "공식 앰플 9개·에센스 6개와 라인별 목록 대조. 시카 바쿠치올 블레미쉬 앰플 35ml 단품 확인. 공식 화이트닝 에센스 기존 ID 유지.",
+        "moisturizer": "공식 크림 12개와 보습 목록 대조. 아이크림 제외, 알로에 젤의 공식 얼굴 사용 범위 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=167",
+          "scope": "공식 전체",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            107
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=166",
+          "scope": "공식 전체상품",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            107
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=172",
+          "scope": "카테고리별",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            107
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=174",
+          "scope": "라인별",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            102
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=175",
+          "scope": "앰플",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            9
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=176",
+          "scope": "클렌징",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=177",
+          "scope": "토너",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=178",
+          "scope": "미스트·패드",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=179",
+          "scope": "에센스",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=180",
+          "scope": "크림",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            12
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=186",
+          "scope": "미백·광채",
+          "status": "blocked",
+          "httpStatus": 503
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=23",
+          "scope": "스킨케어",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=116",
+          "scope": "구 라인별",
+          "status": "empty_listing_observed",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=117",
+          "scope": "울트라 화이트닝",
+          "status": "empty_listing_observed",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=129",
+          "scope": "구 전체",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=187",
+          "scope": "안티에이징",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            17
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=188",
+          "scope": "수분·보습",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            11
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=189",
+          "scope": "민감·진정",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=191",
+          "scope": "트러블·각질",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            9
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=193",
+          "scope": "미백",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            19
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=194",
+          "scope": "주름·탄력",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=195",
+          "scope": "수분",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            11
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=196",
+          "scope": "진정",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=198",
+          "scope": "트러블",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            11
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=199",
+          "scope": "프리미엄",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=201",
+          "scope": "데일리",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            20
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=247",
+          "scope": "특가",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            12
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=169",
+          "scope": "신상품",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=301",
+          "scope": "베스트",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            20
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=324",
+          "scope": "바이탈 샤인",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=390",
+          "scope": "로즈콜라겐",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=392",
+          "scope": "안티링클",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://www.miguhara.com/product/list.html?cate_no=394",
+          "scope": "히아루콜라겐",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://www.miguhara.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "listed": 161
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003080",
+          "scope": "올리브영 브랜드관",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 8
+        }
+      ],
+      "existingLookupIds": [
+        "listed:98549cc86ab041f7f6f49af3",
+        "listed:6cce5f425619b7ba697083fe",
+        "listed:603d6ead594b53916bccc608",
+        "lookup:miguhara:668"
+      ],
+      "comparisonPending": [
+        {
+          "brand": "미구하라",
+          "sourceProductId": "1115",
+          "name": "알로에 수딩 젤 오리진 200ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.miguhara.com/product/detail.html?product_no=1115",
+          "reason": "일반 수딩 젤 공식 목록을 확인. 성인 얼굴 보습제 사용 방식 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "미구하라",
+          "sourceProductId": "507",
+          "name": "컴포트 모이스처 클렌징 워터 400ml",
+          "category": "cleanser",
+          "sourceUrl": "https://www.miguhara.com/product/detail.html?product_no=507",
+          "reason": "공식 전체·클렌징 목록은 패드 증정 기획으로 표기. 상세 503으로 본품/기획 버전 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        },
+        {
+          "brand": "미구하라",
+          "sourceProductId": "312",
+          "name": "아크 블레미쉬 스팟젤 30ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.miguhara.com/product/detail.html?product_no=312",
+          "reason": "공식 전체 목록은 스팟젤로 표기. 공식 상세 503으로 얼굴 보습제 분류 확인 대기.",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending"
+        }
+      ],
+      "unconfirmed": [
+        "사이트맵 미백·광채 카테고리 186 및 일부 상세 503. 공식 전체와 네 품목 및 확인 가능한 관련 목록, 올리브영 브랜드관 종점 확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:ccbd503e6dc86e1b28aa7501",
+          "name": "미구하라 데일리 애플 버블 폼 오리진",
+          "brand": "미구하라",
+          "brandAlias": "MIGUHARA",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://www.miguhara.com/product/detail.html?product_no=289",
+          "sourceProductId": "289",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "out_of_stock_listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:390291cdc53f1597d722883d",
+          "name": "미구하라 비타 인텐시브 스킨 오리진",
+          "brand": "미구하라",
+          "brandAlias": "MIGUHARA",
+          "category": "toner",
+          "volume": "400ml",
+          "listingUrl": "https://www.miguhara.com/product/detail.html?product_no=1053",
+          "sourceProductId": "1053",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        },
+        {
+          "id": "listed:a7d9ad60ef4107f63c8974ed",
+          "name": "미구하라 시카 바쿠치올 블레미쉬 앰플",
+          "brand": "미구하라",
+          "brandAlias": "MIGUHARA",
+          "category": "serum",
+          "volume": "35ml",
+          "listingUrl": "https://www.miguhara.com/product/detail.html?product_no=362",
+          "sourceProductId": "362",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 576,
+          "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2"
+        }
+      ],
+      "publication": {
+        "pr": 576,
+        "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2",
+        "status": "pr_open_ci_pending",
+        "ciStatus": "in_progress",
+        "localTestCount": 36,
+        "localBuild": "success",
+        "workflowRunId": 47486219994,
+        "productionStatus": "awaiting_merge"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T04:53:35.000Z",
+    "checkedAt": "2026-12-05T05:58:57Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
-    "newlyMerged": 3,
+    "mainCommit": "1d06ca4ddaca0da6fa86e9d14a12badde45bf644",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "skipped_existing_request_and_six_hour_interval",
-    "newPr": 569,
-    "newPrHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
-    "newPrStatus": "merged",
-    "newlySubmitted": 3,
+    "newPr": 576,
+    "newPrHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 10,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -40166,12 +40964,12 @@
       "status": "production_ready_and_search_verified",
       "mainWorkflowRunId": 47468880260
     },
-    "nextProductionEligibleAt": "2026-12-05T18:45:15.736Z",
+    "nextProductionEligibleAt": "2026-12-05T08:52:26.452Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T04:52:43.000Z",
-    "workflowRunId": 47480449622,
+    "aliasCheckedAt": "2026-12-05T05:41:00Z",
+    "workflowRunId": 47486219994,
     "mergeCommit": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
     "productionFormulaBatchVerified": 51,
     "priorityProductionCompleted": {
@@ -40192,7 +40990,7 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "3f3577f7ed5e0f14f6b86116006331613a7fbfcf",
+    "latestUnpublishedMain": "1d06ca4ddaca0da6fa86e9d14a12badde45bf644",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
@@ -40212,7 +41010,7 @@
       "operatingAliasUnchanged": true
     },
     "pipelineVerificationIssue": {
-      "status": "archive_preservation_verified_review_block_remaining",
+      "status": "expanded_read_only_recheck_hold",
       "firstObservedAt": "2026-12-04T20:59:38.000Z",
       "failedRunId": 47370488774,
       "artifactSourceRunId": 47309025515,
@@ -40229,16 +41027,169 @@
       "repoDataLossObserved": false,
       "recoveryPr": 559,
       "recoveryMergeCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "replayRunId": 47480204436,
-      "replayAt": "2026-12-05T04:53:35.000Z",
-      "activeBefore": 355,
-      "replayedActive": 236,
-      "proposedReviewOnly": 120,
-      "sameLookupIdentity": 120,
+      "replayRunId": 47485607570,
+      "replayAt": "2026-12-05T05:58:57Z",
+      "activeBefore": 363,
+      "replayedActive": 232,
+      "proposedReviewOnly": 132,
+      "sameLookupIdentity": 132,
       "explicitFormulaChange": 0,
-      "retainedInCurrentMain": 120,
-      "currentImpact": "이번 읽기 전용 재현에서도 동일한 120건을 보류 목록으로 분류. 운영 배포 검수 파일의 활성 전성분은 293건에서 344건으로 증가했고 삭제된 기존 행 0건.",
-      "nextAction": "보류 목록의 오래된 공식 국내 표시를 순차 재검수하고 다음 게시 결과에서 활성 목록 이동 여부 확인. 기존 제품 식별과 근거 원문은 그대로 유지."
+      "retainedInCurrentMain": 132,
+      "currentImpact": "새 자동 검수 스냅샷에서 국내 동일 ID 12건의 최신 확인이 미확인으로 바뀌어 읽기 전용 재현 보류가 120건에서 132건으로 증가. 최신 main 및 실제 운영 전성분 변경과 별개.",
+      "nextAction": "추가된 12건에 대해 기존 국내 고시·용량·버전을 먼저 다시 대조. 자료 공백과 실제 처방 변경을 구분해 재검수 후 게시 단계에 전달.",
+      "sourceSnapshotRunId": 47481793740,
+      "previousProposedReviewOnly": 120,
+      "newlyReviewOnly": 12,
+      "newlyReviewOnlyLookupIds": [
+        "lookup:aplb:254",
+        "lookup:aplb:255",
+        "lookup:aplb:256",
+        "lookup:aplb:257",
+        "lookup:aplb:258",
+        "lookup:aplb:259",
+        "lookup:aplb:261",
+        "lookup:aplb:262",
+        "lookup:aplb:265",
+        "lookup:aplb:266",
+        "lookup:aplb:268",
+        "lookup:aplb:269"
+      ],
+      "newlyReviewOnlyDiagnostics": [
+        {
+          "id": "lookup:aplb:254",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T22:44:06.943Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:255",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T22:44:06.943Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:256",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T22:44:06.943Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:257",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T22:44:06.943Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:258",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T23:49:48.972Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:259",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T23:49:48.972Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:261",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T23:49:48.972Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:262",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-04T23:49:48.972Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:265",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-05T00:43:18.292Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:266",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-05T00:43:18.292Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:268",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-05T00:43:18.292Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:269",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-05T05:11:52.342Z",
+          "savedCheckedAt": "2026-12-05T01:53:32.997Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false
+        }
+      ],
+      "independentFormulaPr": 574,
+      "independentFormulaPrMergeCommit": "1d06ca4ddaca0da6fa86e9d14a12badde45bf644"
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-05T08:52:26.452Z",
@@ -40250,21 +41201,21 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "무무키",
-      "무슈제이"
+      "뮤스템",
+      "미구하라"
     ],
-    "newCandidates": 3,
-    "eligibleCandidates": 3,
+    "newCandidates": 10,
+    "eligibleCandidates": 10,
     "identityPending": 6,
-    "pr": 569,
-    "prHead": "dada007fa1c727fdd2fb5648b4fbb90d5e8ebdd2",
-    "nextBrandKey": "뮤스템",
-    "merged": 3,
+    "pr": 576,
+    "prHead": "f8462a67fc35d4d7432216e1be2cd26047fc29e2",
+    "nextBrandKey": "미닉",
+    "merged": 0,
     "production": 0,
     "productionFormula": 0,
-    "workflowRunId": 47480449622,
+    "workflowRunId": 47486219994,
     "existingCorrectionsMerged": 0,
-    "checkedPercent": 31.58,
-    "totalUnpublishedFormula": 11
+    "checkedPercent": 32,
+    "totalUnpublishedFormula": 19
   }
 }
