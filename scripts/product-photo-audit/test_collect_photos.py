@@ -154,5 +154,15 @@ class Tests(unittest.TestCase):
         with self.assertRaises(Hold) as caught:
             collect({**P,'listingUrl':U},{'라타플랑':{'page_hosts':['rataplan.co.kr']}},Mock(),set(),set())
         self.assertEqual(failure(1,caught.exception)['diagnostic']['observedImageHost'],'unknown.example')
+    def test_maxclinic_verified_alias_metadata_only(self):
+        a='https://maxclinic.com/product/detail.html?product_no=1074'
+        b='https://www.maxclinic.co.kr/product/detail.html?product_no=1074'
+        self.assertEqual(page_key(a),page_key(b))
+        self.assertNotEqual(page_key(a),page_key(b.replace('1074','1076')))
+        self.assertFalse(allowed(b,{'maxclinic.com'}))
+        self.assertNotEqual(page_key(a),page_key('https://example.com/product/detail.html?product_no=1074'))
+        p={**P,'brand':'맥스클리닉','name':'맥스클리닉 타임리턴 멜라토닌 크림','volume':'50g'}
+        match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 50g')
+        with self.assertRaises(Hold): match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 25g')
 if __name__=='__main__': unittest.main()
 
