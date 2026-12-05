@@ -7,6 +7,7 @@ import {independentFitShadow} from './independentFitShadow.mjs';
 import {fingerprint} from './evaluate.mjs';
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
 const [base,expansion,formulas,approvals,evidenceById,observationsById]=['../../src/data/routineLookupProducts.json','../../src/data/routineLookupExpansion.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/catalogRecommendationApprovals.json','../../src/data/catalogQualificationEvidence.json','./shadow-observations/20261205-independent-fit.json'].map(read);
+const additions=read('./shadow-observations/20261205-aestura-four-axis.json');
 const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
 const args={listings:qualificationListings(base,expansion),formulas,approvals,evidenceById,scopeCheck};
 test('dry and light can coexist without changing actual strict outcomes or generating scores',()=>{
@@ -26,4 +27,16 @@ test('stale hash, wrong source, unknown audience and exclusions fail closed',()=
  const row=independentFitShadow({...args,observationsById:{[id]:changed}}).rows.find(x=>x.lookupId===id);assert.equal(row.hydration,null);assert.equal(row.templateMismatch,false);assert.equal(row.routineEligible,false);}
  const row=independentFitShadow({...args,scopeCheck:p=>p?.id===id?'test exclusion':scopeCheck(p),observationsById}).rows.find(x=>x.lookupId===id);
  assert.equal(row.strictStatus,'excluded');assert.equal(row.texture,null);assert.equal(row.hydration,null);assert.equal(row.routineEligible,false);
+});
+
+test('four evidence axes remain independent for new manufacturer observations',()=>{
+ const records={...observationsById,...additions};
+ for(const [id,o] of Object.entries(records))assert.equal(o.formulaHash,fingerprint(formulas[id]));
+ const baseline=independentFitShadow({...args,observationsById}),pilot=independentFitShadow({...args,observationsById:records});
+ assert.deepEqual(pilot.strictCounts,baseline.strictCounts);
+ assert.deepEqual(pilot.rows.filter(x=>!Object.hasOwn(additions,x.lookupId)),baseline.rows.filter(x=>!Object.hasOwn(additions,x.lookupId)));
+ for(const id of Object.keys(additions)){const row=pilot.rows.find(x=>x.lookupId===id);assert.equal(row.strictStatus,'hold');assert.ok(row.axes.activeRoles.manufacturerClaim);assert.equal(row.axes.activeRoles.verifiedFinishedProductEfficacy,null);assert.equal(row.axes.hydration.measuredSupport,null);assert.equal(row.axes.texture.description,null);assert.equal(row.axes.tolerability.individualRisk,'unknown');assert.equal(row.routineEligible,false);}
+ const toner=pilot.rows.find(x=>x.lookupId==='lookup:aestura:1139');assert.ok(toner.axes.tolerability.cautionSignals.includes('락틱애씨드'));assert.equal(toner.hydration.audience,'oily_or_combination');assert.equal(toner.templateMismatch,false);
+ assert.equal(pilot.counts.manufacturerCareClaims,baseline.counts.manufacturerCareClaims+4);assert.equal(pilot.counts.additionalApprovals,0);
+ console.log('FOUR_AXIS_SHADOW '+JSON.stringify({baseline:baseline.counts,pilot:pilot.counts,strictCounts:pilot.strictCounts,newIds:Object.keys(additions)}));
 });
