@@ -16,6 +16,14 @@ class Tests(unittest.TestCase):
         with self.assertRaises(Hold): match(P,'미나리 진정 토너 50ml')
     def test_bundle(self):
         with self.assertRaises(Hold): match(P,'미나리 진정 세럼 50ml x 2')
+    def test_explicit_non_single_catalog_offers_are_not_collected(self):
+        for title in ('미나리 진정 세럼 50ml x 2','[1+1] 미나리 진정 세럼 50ml','미나리 진정 세럼 50ml, 2개','미나리 진정 세럼 50ml 기획','미나리 진정 세럼 50ml + 증정'):
+            p={**P,'name':title,'listingUrl':U}
+            with self.assertRaisesRegex(Hold,'bundle_or_variant'): match(p,title,allow_missing_volume=True)
+            self.assertIsNone(collection_source(p,{P['brand']:{'page_hosts':['rataplan.co.kr']}}))
+            with self.assertRaisesRegex(Hold,'bundle_or_variant'): collect(p,{},None,set(),set())
+        for title in ('더블 콜라겐 에센스 50ml','미나리 진정 세럼 50ml, 1개','선크림 SPF50+ 50ml','토너 패드 60매'):
+            self.assertFalse(explicit_non_single_offer(title))
     def test_product(self): self.assertEqual(candidate(P,html(),U),(I,'미나리 진정 세럼 50ml','jsonld_product'))
     def test_other_sku(self):
         with self.assertRaises(Hold): candidate(P,html(url=U.replace('113','114')),U)
@@ -261,6 +269,10 @@ class SourceDiscoveryPlanTests(unittest.TestCase):
         self.assertEqual(source_discovery_plan([{**p,'listingUrl':'https://retailer.example/product/113/'}],{},policy,set(),registry,[]),[])
         self.assertEqual(source_discovery_plan([p],{},policy,{p['id']},registry,[]),[])
         self.assertEqual(source_discovery_plan([{**p,'image':I}],{},policy,set(),registry,[]),[])
+    def test_plan_excludes_explicit_non_single_offer(self):
+        p={**P,'name':'[1+1] 미나리 진정 세럼 50ml','listingUrl':U}
+        directory=[{'brand':P['brand'],'catalogUrl':'https://rataplan.co.kr/product/list.html?cate_no=5'}]
+        self.assertEqual(source_discovery_plan([p],{}, {},set(),{},directory),[])
     def test_registry_hint_needs_explicit_product_page(self):
         p={**P,'listingUrl':'https://rataplan.co.kr/category/serum/5/'}
         directory=[{'brand':P['brand'],'catalogUrl':'https://rataplan.co.kr/product/list.html?cate_no=5'}]

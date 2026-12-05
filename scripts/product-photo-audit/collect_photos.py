@@ -54,6 +54,12 @@ def namekey(s,p):
         if b and k.startswith(b): return k[len(b):]
     return k
 
+def explicit_non_single_offer(title):
+    # A product title containing "double collagen" or SPF50+ is not a bundle.
+    # Only reject explicit offer/package markers; do not alter the catalog row.
+    title=unicodedata.normalize('NFKC',str(title or ''))
+    return bool(re.search(r'세트|증정|기획|묶음|리필|(?<!\d)1\s*\+\s*1(?!\d)|\d+(?:\.\d+)?\s*(?:ml|g)\s*[x×*]\s*(?:[2-9]|\d{2,})(?!\d)|(?:^|[\s,(])(?:[2-9]|\d{2,})\s*(?:개|입|병)(?=$|[\s,)/\]])',title,re.I))
+
 def catalog_title_volume(p):
     # Use a single explicit ml/g in the catalog title only as comparison evidence.
     # Do not change the stored product volume, and never apply this to retailer matches.
@@ -66,6 +72,7 @@ def expected_volume(p,relaxed=False):
     return volumes(p.get('volume','')) or (catalog_title_volume(p) if relaxed else set())
 
 def match(p,title,size='',allow_missing_volume=False):
+    if explicit_non_single_offer(p.get('name')) or explicit_non_single_offer(title): raise Hold('bundle_or_variant')
     expected=expected_volume(p,allow_missing_volume); observed=volumes(title)|volumes(size)
     if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed): raise Hold('volume_missing_or_mismatch')
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
@@ -265,6 +272,7 @@ def retailer_candidate(p,html,url,cfg):
     return urljoin(url,image),title,'retailer_gtin_jsonld_review'
 
 def collection_source(p,policy):
+    if explicit_non_single_offer(p.get('name')): return None
     cfg=policy.get(p.get('brand')) or {}
     if cfg.get('collectionAccessDenied') is True: return None
     hosts=set(cfg.get('page_hosts',[]))
@@ -319,7 +327,7 @@ def source_discovery_plan(rows,photos,policy,cached_ids,expansion,directory):
         key=str(p['id'])
         if p.get('image') or photos.get(key) or key in cached_ids or collection_source(p,policy): continue
         brand=p.get('brand') or ''
-        if not brand or (policy.get(brand) or {}).get('collectionAccessDenied'): continue
+        if not brand or explicit_non_single_offer(p.get('name')) or (policy.get(brand) or {}).get('collectionAccessDenied'): continue
         candidates=registry.get(norm(brand),{})
         for field in ('officialUrl','listingUrl'):
             url=p.get(field)
@@ -347,6 +355,7 @@ def allowed_image(url,cfg):
     return True
 
 def collect(p,policy,fetch,seen_urls,seen_hashes):
+    if explicit_non_single_offer(p.get('name')): raise Hold('bundle_or_variant')
     cfg=policy.get(p['brand']) or {}
     url=collection_source(p,policy)
     if not url: raise Hold('official_source_needed_or_access_denied')
@@ -469,7 +478,7 @@ def run_locked(args):
         if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
