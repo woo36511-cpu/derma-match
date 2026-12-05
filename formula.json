@@ -2021,7 +2021,7 @@
       "name": "바이오더마 센시비오 젤 무쌍",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1330",
       "volume": "200ml",
-      "attemptedAt": "2026-12-05T01:59:45.277Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -2069,7 +2069,7 @@
       "name": "바이오더마 센시비오 디펜시브 세럼",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1332",
       "volume": "30ml",
-      "attemptedAt": "2026-12-05T01:59:45.277Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -4973,8 +4973,10 @@
       "name": "아비브 딥 클린 폼 클렌저 수분초 히알루론 폼",
       "officialUrl": "https://abib.com/product/detail.html?product_no=306",
       "volume": "150ml",
-      "attemptedAt": "2026-12-05T05:11:52.342Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:abib:328": {
@@ -5215,8 +5217,10 @@
       "name": "에스트라 아토베리어 포밍클렌저 EX",
       "officialUrl": "https://www.aestura.com/web/product/view.do?prdSeq=1007",
       "volume": "400ml",
-      "attemptedAt": "2026-12-05T08:15:47.862Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:aestura:1012": {
@@ -5481,8 +5485,10 @@
       "name": "에이피엘비 aplb 레티놀 비타민c 비타민e 페이셜 토너",
       "officialUrl": "https://aplb.co.kr/product/aplb-%EB%A0%88%ED%8B%B0%EB%86%80-%EB%B9%84%ED%83%80%EB%AF%BCc-%EB%B9%84%ED%83%80%EB%AF%BCe-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%86%A0%EB%84%88/204/",
       "volume": "160ml",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_mismatch",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:aplb:205": {
@@ -10888,7 +10894,7 @@
       "name": "에뛰드 순정 2x 베리어 보습 크림",
       "officialUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-2x-%eb%b2%a0%eb%a6%ac%ec%96%b4-%eb%b3%b4%ec%8a%b5-%ed%81%ac%eb%a6%bc-60ml-2/",
       "volume": "60ml",
-      "attemptedAt": "2026-12-05T06:45:40.175Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -15767,7 +15773,7 @@
       "name": "메디힐 마데카소사이드 수분 선세럼 흔적 리페어",
       "officialUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%88%98%EB%B6%84-%EC%84%A0%EC%84%B8%EB%9F%BC-%ED%9D%94%EC%A0%81-%EB%A6%AC%ED%8E%98%EC%96%B4-15g/1758/",
       "volume": "15g",
-      "attemptedAt": "2026-12-05T06:45:40.175Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "전성분 정제수",
@@ -29131,8 +29137,10 @@
       "name": "웰라쥬 하이퍼 펩타이드 스킨 부스터 토너",
       "officialUrl": "https://www.wellage.co.kr/product/%ED%95%98%EC%9D%B4%ED%8D%BC-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%8A%A4%ED%82%A8-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%86%A0%EB%84%88-200ml/1584/",
       "volume": "200ml",
-      "attemptedAt": "2026-12-04T09:26:26.812Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "complete_ingredient_text_missing",
+      "retryAction": "inspect_official_label_or_authorized_source",
       "formulaChanged": false
     },
     "lookup:wellage:1591": {
@@ -37767,7 +37775,7 @@
       "name": "리더스코스메틱 그린 콜라겐 모이스트 퍼밍 세럼",
       "officialUrl": "https://leaderscosmetics.com/product/detail.html?product_no=840",
       "volume": "30ml",
-      "attemptedAt": "2026-12-05T06:45:40.175Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -40629,8 +40637,10 @@
       "name": "아리얼 엑스퍼트 나이아신아마이드 20% 앰플",
       "officialUrl": "https://ariul.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-20-%EC%95%B0%ED%94%8C-30ml/478/",
       "volume": "30ml",
-      "attemptedAt": "2026-12-04T09:50:47.969Z",
+      "attemptedAt": "2026-12-05T09:45:34.092Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:ariul:483": {
@@ -43046,20 +43056,14 @@
   },
   "resume": {
     "remaining": [
-      "lookup:wellage:1584",
       "lookup:wellage:1591",
       "lookup:wellage:1636",
-      "lookup:ariul:478",
       "lookup:ariul:483",
       "lookup:ariul:518",
       "lookup:ariul:522",
-      "lookup:aplb:204",
       "lookup:aplb:205",
       "lookup:aplb:206",
       "lookup:aplb:207",
-      "lookup:bioderma:1330",
-      "lookup:bioderma:1332",
-      "lookup:abib:306",
       "lookup:abib:328",
       "lookup:abib:330",
       "lookup:abib:366",
@@ -43074,20 +43078,16 @@
       "lookup:carenology:358",
       "lookup:carenology:365",
       "lookup:carenology:431",
-      "lookup:etude:42452",
       "lookup:etude:44061",
       "lookup:etude:47271",
       "lookup:etude:47277",
-      "lookup:leaders:840",
       "lookup:leaders:851",
       "lookup:leaders:908",
-      "lookup:mediheal:1758",
       "lookup:mediheal:1759",
       "lookup:mediheal:1765",
       "lookup:mediheal:1854",
       "lookup:mediheal:1855",
       "lookup:mediheal:1861",
-      "lookup:aestura:1007",
       "lookup:aestura:1012",
       "lookup:aestura:1088"
     ]
