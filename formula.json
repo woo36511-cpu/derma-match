@@ -1422,7 +1422,7 @@
       "name": "바이오더마 센시비오 H2O",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1257",
       "volume": "500ml",
-      "attemptedAt": "2026-12-05T10:56:14.699Z",
+      "attemptedAt": "2026-12-05T15:30:24.632Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -5130,7 +5130,7 @@
       "name": "아비브 어성초 카밍 토너 스킨 부스터",
       "officialUrl": "https://abib.com/product/detail.html?product_no=133",
       "volume": "200ml",
-      "attemptedAt": "2026-12-05T12:30:37.496Z",
+      "attemptedAt": "2026-12-05T15:30:24.632Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
@@ -6283,8 +6283,10 @@
       "name": "에이피엘비 aplb 페룰산 비타민c 앰플 세럼",
       "officialUrl": "https://aplb.co.kr/product/aplb-%ED%8E%98%EB%A3%B0%EC%82%B0-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/257/",
       "volume": "40ml",
-      "attemptedAt": "2026-12-05T05:11:52.342Z",
+      "attemptedAt": "2026-12-05T15:30:24.632Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_mismatch",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:aplb:258": {
@@ -35515,7 +35517,7 @@
       "name": "케어놀로지 리블루 부스팅 멀티 토너",
       "officialUrl": "https://carenology95.com/product/new%EB%8C%80%EC%9A%A9%EB%9F%89%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B6%80%EC%8A%A4%ED%8C%85-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-400ml/431/",
       "volume": "400ml",
-      "attemptedAt": "2026-12-05T12:30:37.496Z",
+      "attemptedAt": "2026-12-05T15:30:24.632Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -45355,11 +45357,6 @@
     "laroche-posay.us": 1796550029298
   },
   "resume": {
-    "remaining": [
-      "lookup:aplb:257",
-      "lookup:bioderma:1257",
-      "lookup:abib:133",
-      "lookup:carenology:431"
-    ]
+    "remaining": []
   }
 }
