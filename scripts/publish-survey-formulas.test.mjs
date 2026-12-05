@@ -26,6 +26,9 @@ test("unconfirmed formula is archived losslessly but never becomes active from a
     await setReport({});run();
     assert.equal((await read(output))[id],undefined);
     assert.deepEqual((await read(archive)).products[id].versions,first.versions);
+    await setReport({[id]:{name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:"2026-12-04T00:00:00Z",status:"formula_analysis_ready_for_review",ingredients:["정제수","글리세린","판테놀","알란토인","부틸렌글라이콜"]}});
+    run();
+    assert.equal((await read(output))[id],undefined,"older successful report must not clear newer hold");
     await setReport({[id]:{name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:"2026-12-05T01:00:00Z",status:"formula_analysis_ready_for_review",ingredients:["정제수","글리세린","판테놀","알란토인","부틸렌글라이콜"]}});
     run();
     assert.equal((await read(output))[id].ingredients.length,5);

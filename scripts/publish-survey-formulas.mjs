@@ -35,6 +35,13 @@ for (const product of products.values()) {
     saved.category === product.category && saved.sourceUrl === product.officialUrl &&
     Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
   const newerReview = sameReview && (!currentSaved || Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt));
+  // A historical hold is never cleared by an older cached discovery report.
+  const historicHold = archive?.products?.[product.id]?.latestRecheck;
+  const holdTime = Date.parse(historicHold?.attemptedAt);
+  const historicalApprovalBlocked = historicHold && !currentSaved && (
+    !Number.isFinite(holdTime) || !sameReview || Date.parse(review.attemptedAt) <= holdTime
+  );
+  if (historicalApprovalBlocked) continue;
   if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
     if (currentSaved && !(newerReview && review.status === "full_formula_or_identity_unconfirmed")) {
