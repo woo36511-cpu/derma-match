@@ -3045,7 +3045,7 @@
       "name": "바이오더마 세비엄 젤 무쌍",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1410",
       "volume": "100ml",
-      "attemptedAt": "2026-12-05T06:45:40.175Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -5341,8 +5341,10 @@
       "name": "아비브 PDRN 인텐시브 크림 1.5 튜브",
       "officialUrl": "https://abib.com/product/detail.html?product_no=659",
       "volume": "75ml",
-      "attemptedAt": "2026-12-05T08:15:47.862Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:abib:66": {
@@ -5883,8 +5885,10 @@
       "name": "에이피엘비 aplb 히알루론산 세라마이드 ha b5 페이셜 토너",
       "officialUrl": "https://aplb.co.kr/product/aplb-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-ha-b5-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%86%A0%EB%84%88/220/",
       "volume": "160ml",
-      "attemptedAt": "2026-12-04T19:18:07.056Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_mismatch",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:aplb:223": {
@@ -8617,8 +8621,10 @@
       "name": "듀이트리 하이 아미노 올 수분 탄력 크림",
       "officialUrl": "https://www.dewytree.com/product/detail.html?product_no=1152",
       "volume": "80ml",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:dewytree:1161": {
@@ -9411,8 +9417,10 @@
       "name": "닥터디퍼런트 레티날 1500 시그니처 크림",
       "officialUrl": "https://drdifferent.com/product/%EB%A0%88%ED%8B%B0%EB%82%A0-1500-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%ED%81%AC%EB%A6%BC-30g/268/",
       "volume": "30g",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:drdifferent:269": {
@@ -10041,8 +10049,10 @@
       "name": "닥터오라클 에스벨® 그린티 리프레싱 토너",
       "officialUrl": "https://www.droracle.co.kr/product/%EC%97%90%EC%8A%A4%EB%B2%A8%C2%AE%EA%B7%B8%EB%A6%B0%ED%8B%B0-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%B1-%ED%86%A0%EB%84%88-1000ml/181/",
       "volume": "1000ml",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:droracle:205": {
@@ -11931,8 +11941,10 @@
       "name": "그레이멜린 그린푸드 대용량 크림 수분진정",
       "officialUrl": "https://m.graymelin.com/product/%EA%B7%B8%EB%A6%B0%ED%91%B8%EB%93%9C-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%81%AC%EB%A6%BC-500g-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95/339/",
       "volume": "500g",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_conflicting",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:graymelin:361": {
@@ -34999,8 +35011,10 @@
       "name": "리더스코스메틱 그린 콜라겐 밸런싱 에멀전",
       "officialUrl": "https://leaderscosmetics.com/product/detail.html?product_no=1514",
       "volume": "200ml",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "ingredient_text_rejected_by_parser",
+      "retryAction": "inspect_full_ingredient_text",
       "formulaChanged": false
     },
     "lookup:leaders:1515": {
@@ -41927,7 +41941,7 @@
       "name": "페보니아 히알루로닉 애시드 하이드라 세럼",
       "officialUrl": "https://pevoniahomecare.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%95%A0%EC%8B%9C%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%84%B8%EB%9F%BC-15ml/616/",
       "volume": "15ml",
-      "attemptedAt": "2026-12-05T08:15:47.862Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "verified_official_ingredient_image_unchanged",
       "formulaChanged": false
     },
@@ -42173,8 +42187,10 @@
       "name": "닥터하우쉬카 모공 탄력 세럼",
       "officialUrl": "https://www.drhauschka.kr/product/detail.html?product_no=568",
       "volume": "75ml",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T12:30:37.496Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_mismatch",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:drhauschka:602": {
@@ -44130,15 +44146,11 @@
   },
   "resume": {
     "remaining": [
-      "lookup:dewytree:1152",
       "lookup:dewytree:1161",
       "lookup:doctoralthea:542",
-      "lookup:drdifferent:268",
       "lookup:drdifferent:28",
-      "lookup:drhauschka:568",
       "lookup:drhauschka:602",
       "lookup:drhauschka:605",
-      "lookup:droracle:181",
       "lookup:droracle:205",
       "lookup:droracle:210",
       "lookup:droracle:327",
@@ -44148,7 +44160,6 @@
       "lookup:fraijour:183",
       "lookup:fraijour:190",
       "lookup:fraijour:195",
-      "lookup:graymelin:339",
       "lookup:graymelin:361",
       "lookup:graymelin:492",
       "lookup:graymelin:551",
@@ -44158,7 +44169,6 @@
       "lookup:heimish:47",
       "lookup:heimish:50",
       "lookup:heimish:70",
-      "lookup:leaders:1514",
       "lookup:torriden:416",
       "lookup:torriden:449",
       "lookup:torriden:462",
@@ -44166,7 +44176,6 @@
       "lookup:torriden:467",
       "lookup:tyf:45",
       "lookup:tyf:47",
-      "lookup:aplb:220",
       "lookup:aplb:223",
       "lookup:aplb:224",
       "lookup:aplb:225",
@@ -44178,7 +44187,6 @@
       "lookup:aplb:231",
       "lookup:aplb:232",
       "lookup:aplb:233",
-      "lookup:bioderma:1410",
       "lookup:bioderma:1422",
       "lookup:bioderma:1425",
       "lookup:bioderma:1433",
@@ -44187,7 +44195,6 @@
       "lookup:bioderma:1439",
       "lookup:bioderma:1462",
       "lookup:bioderma:1463",
-      "lookup:abib:659",
       "lookup:abib:660",
       "lookup:abib:665",
       "lookup:abib:689",
@@ -44207,7 +44214,6 @@
       "lookup:numbuzin:51",
       "lookup:numbuzin:53",
       "lookup:numbuzin:59",
-      "lookup:pevonia:616",
       "lookup:pevonia:697",
       "lookup:abib:133",
       "lookup:aestura:1004",
