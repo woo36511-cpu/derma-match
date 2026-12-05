@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T15:46:51.000Z",
-  "catalogCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
+  "updatedAt": "2026-12-05T15:53:20.000Z",
+  "catalogCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:298",
   "nextLookupIds": [
@@ -160,7 +160,9 @@
       "alternateRetailCheck": {
         "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F628988505",
         "seller": "㈜유엘코퍼레이션",
-        "status": "domestic_sale_listing_full_formula_unconfirmed"
+        "status": "domestic_sale_listing_full_formula_unconfirmed",
+        "visibleGalleryImages": 5,
+        "visibleGalleryShows": "전면 제품명과 패키지, 전체 전성분 또는 뒷면 라벨 없음"
       },
       "domesticListingUrl": "https://www.coupang.com/vp/products/8950218876",
       "checkedAt": "2026-12-05T15:46:51.000Z",
@@ -14716,10 +14718,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": true,
-      "publication": "open_validate_pending",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
       "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
-      "mergeCommit": "5f41a6c8ad9750b63b5536f3b08dfc0f19c92b91",
+      "mergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "evidenceSourceType": "official_disclosure_image",
       "evidenceImageSha256": "60f312b4baff843498fe78559fcaa063b3a2d51fe7c3640bcc0817c0bbd7cdcc"
     },
@@ -14785,10 +14787,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": true,
-      "publication": "open_validate_pending",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
       "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
-      "mergeCommit": "5f41a6c8ad9750b63b5536f3b08dfc0f19c92b91",
+      "mergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "evidenceSourceType": "official_disclosure_image",
       "evidenceImageSha256": "a4b9c74c74611e40f61622ea2330065645e9cb188afa56207eb459d634748c1b"
     },
@@ -14855,11 +14857,11 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": true,
-      "publication": "open_validate_pending",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
       "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
       "evidenceSourceType": "official_disclosure_image",
-      "mergeCommit": "d1f19fd64f16d85724d092d3ed362b5aeb789cfd",
+      "mergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "evidenceImageSha256": "0a88a96908e2208cb958c70172a7e6c0ae8e6095a8af388a180cdcb6c907a687"
     },
     {
@@ -15349,7 +15351,7 @@
     "pendingInMain": 7809,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
+  "catalogCountCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
   "lastBatch": {
     "newVerified": 0,
     "reused": 3,
@@ -15357,12 +15359,12 @@
     "unverifiedLookupIds": [
       "lookup:aplb:292"
     ],
-    "publication": "open_validate_pending",
+    "publication": "merged",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
     "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
     "productionStatus": "pending_brand_publication",
     "remainingPriorityRechecks": 6,
-    "priorityRechecksAwaitingMerge": 3,
+    "priorityRechecksAwaitingMerge": 0,
     "remainingReplayedHolds": 131,
     "nextPriorityLookupIds": [
       "lookup:aplb:293",
@@ -15384,9 +15386,12 @@
     ],
     "localTargetedTestCount": 267,
     "localPublisherTestCount": 12,
-    "localBuild": "success"
+    "localBuild": "success",
+    "mergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+    "ciStatus": "success",
+    "workflowRunId": 47538241765
   },
-  "mergeCommit": "d120db6f513770f42ead25e8959b021b40d70b15",
+  "mergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
   "countMethod": "기본·공식 확장·판매처 ID를 앱의 기존 ID 조회와 분류별 정확 상품명 조회로 연결한 뒤 품목 ID로 중복 제거. 성인 얼굴용 5개 검색 분류 내에서 이름과 기존 제외 ID를 대조했다. 확인 수에는 기본 카탈로그의 검수 완료 또는 실제 앱의 유효한 공식 전성분 원문이 연결된 품목을 포함한다.",
   "outOfScopeLookupIds": [
     {
@@ -15850,7 +15855,7 @@
       }
     ],
     "latestLocalReplay": {
-      "status": "next_checkpoint_four_previous_holds_recurred_three_recovered",
+      "status": "four_previous_holds_recurred_three_liposome_rechecks_merged",
       "targetMainCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
       "recheckedAt": "2026-12-05T15:46:51.000Z",
       "prior": {
@@ -16160,11 +16165,11 @@
       },
       "sourceMechanism": "공식 상품명은 영문 브랜드만 기재하고 용량 및 전체 고시는 이미지에 있다. 최근 스냅샷에서 같은 국내 상품 ID·이름·용량·URL인 이전 해소 네 건을 다시 보류한 원인으로 재현했다."
     },
-    "latestObservedStatus": "next_checkpoint_four_previous_holds_recurred_three_recovered",
+    "latestObservedStatus": "four_previous_holds_recurred_three_liposome_rechecks_merged",
     "latestDiagnosticPrReplayMatchedPriorIds": true,
-    "latestRecoveryPr": 595,
-    "latestRecoveryMergeCommit": "d120db6f513770f42ead25e8959b021b40d70b15",
-    "latestEffectivePriorityCount": 10,
+    "latestRecoveryPr": 598,
+    "latestRecoveryMergeCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+    "latestEffectivePriorityCount": 6,
     "localReplayHistory": [
       {
         "status": "new_checkpoint_expanded_read_only_holds",
@@ -16699,21 +16704,23 @@
           }
         ]
       }
+    },
+    "recurrenceNotificationEvidence": {
+      "reportedAt": "2026-12-05T15:53:20.000Z",
+      "sourceRunId": 47535786903,
+      "sourceRunHead": "d120db6f513770f42ead25e8959b021b40d70b15",
+      "replayTarget": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
+      "lookupIds": [
+        "lookup:aplb:254",
+        "lookup:aplb:255",
+        "lookup:aplb:256",
+        "lookup:aplb:257"
+      ],
+      "reason": "같은 국내 제품의 이름 표기 진단으로 보류 재발",
+      "observedMainLoss": 0
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
-    "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
-    "baseCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
-    "lookupIds": [
-      "lookup:aplb:288",
-      "lookup:aplb:289",
-      "lookup:aplb:291"
-    ],
-    "status": "open_validate_pending",
-    "workflowRunId": 47538241765,
-    "checkedAt": "2026-12-05T15:46:51.000Z"
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -16724,9 +16731,6 @@
     "aliasRecheckedAt": "2026-12-05T04:52:43.000Z"
   },
   "priorityRecheckLookupIds": [
-    "lookup:aplb:288",
-    "lookup:aplb:289",
-    "lookup:aplb:291",
     "lookup:aplb:293",
     "lookup:aplb:294",
     "lookup:aplb:295",
