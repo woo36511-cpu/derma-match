@@ -538,11 +538,13 @@ test("directory candidates are published only after their official catalog yield
     const sitemap = join(dir, "fixturebrand-site");
     const snapshot = join(dir, "snapshot.json");
     const published = join(dir, "published.json");
+    const verified = join(dir, "verified.json");
+    await writeFile(verified, "{}");
     await writeFile(published, '{"products":[],"brands":{}}');
     const run = (script, formulaReport) => execFileSync(process.execPath, script === "sync"
       ? ["scripts/sync-official-routine-catalog.mjs", dir, "--brands=fixturebrand"]
       : ["scripts/publish-brand-search-snapshot.mjs", snapshot, published, ...(formulaReport ? [formulaReport] : [])], {
-      env: { ...process.env, ROUTINE_BRAND_DIRECTORY: directory, ROUTINE_CATALOG_OUTPUT: snapshot, ROUTINE_CATALOG_PREVIOUS: published },
+      env: { ...process.env, ROUTINE_BRAND_DIRECTORY: directory, ROUTINE_CATALOG_OUTPUT: snapshot, ROUTINE_CATALOG_PREVIOUS: published, ROUTINE_EXISTING_FORMULAS: verified },
     });
     const readPublished = async () => JSON.parse(await readFile(published, "utf8"));
     const list = names => `<urlset>${names.map((name, i) =>
@@ -576,6 +578,18 @@ test("directory candidates are published only after their official catalog yield
     assert.deepEqual(result.brands.fixturebrand.catalogUrls, ["https://fixturebrand.com/category/suncare/15/"]);
     run("publish");
     assert.deepEqual(await readPublished(), result);
+
+    // Listing title/URL drift must not orphan an exact, verified formula.
+    const original = result.products[0];
+    await writeFile(verified, JSON.stringify({ [original.id]: {
+      name: original.name, volume: original.volume, category: original.category,
+      sourceUrl: original.officialUrl, checkedAt: "2026-11-29T16:00:00Z", ingredients: ["정제수"],
+    } }));
+    const drift = JSON.parse(await readFile(snapshot, "utf8"));
+    drift.products[0] = { ...drift.products[0], name: "테스트 브랜드 수분 토너 리뉴얼", officialUrl: "https://fixturebrand.com/product/detail.html?product_no=1" };
+    await writeFile(snapshot, JSON.stringify(drift));
+    run("publish");
+    assert.deepEqual((await readPublished()).products[0], original);
 
     await writeFile(sitemap, list(["수분-토너-120ml", "보습-세럼-30ml", "바디미스트-100ml"]));
     run("sync");
