@@ -202,3 +202,34 @@ test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog
  for(const x of after){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gapCounts[g]=(gapCounts[g]||0)+1;}
  console.log('AESTURA_NUMBUZIN_SERIAL '+JSON.stringify({counts,gapCounts,formulas:after.length,unchanged:after.length-3,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261205 independent Beplain evidence uses exact current hash and leaves all other decisions unchanged',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,batch,supplement]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261205-1050-beplain.json','./supplemental-observations/20261205-1050-cosrx-alias.json'].map(read));
+ const id='lookup:beplain:43',other='lookup:cosrx:341';
+ const listings=qualificationListings(base,expansion);
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ assert.equal(supplement.records[other].formulaHash,fingerprint(formulas[other]));
+ assert.equal(Object.hasOwn(main,id),false);
+ const snapshot=structuredClone({main,formulas,listings,approvals,batch});
+ const args={main,formulas,listings,batches:[{name:'beplain-1050',rows:batch}]};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.equal(result.approvalEffect,'none');
+ const evalAll=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evalAll(main),after=evalAll(result.evidence);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const row=after.find(x=>x.lookupId===id);
+ assert.equal(row.status,'hold');assert.equal(row.draft,undefined);assert.equal(row.estimates.hydrationLevel,null);assert.equal(row.estimates.sensitivitySafe,false);
+ assert.ok(row.gaps.includes('ingredient_caution_review'));assert.ok(row.gaps.includes('tolerability_review_incomplete'));
+ assert.ok(row.gaps.length<before.find(x=>x.lookupId===id).gaps.length);
+ const repeat=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batch},snapshot);
+ const counts={},gapCounts={},group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);
+ for(const x of after){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gapCounts[g]=(gapCounts[g]||0)+1;}
+ console.log('BEPLAIN_1050 '+JSON.stringify({counts,gapCounts,formulas:after.length,mainCount:Object.keys(main).length,proposedCount:Object.keys(result.evidence).length,target:{id,gaps:row.gaps}}));
+});
