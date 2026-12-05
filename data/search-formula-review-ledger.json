@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T18:44:42.000Z",
-  "catalogCommit": "13d2a1b5d51345ca53ec3cc03b2cb3367f33d772",
+  "updatedAt": "2026-12-05T18:54:29.000Z",
+  "catalogCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:302",
   "nextLookupIds": [
@@ -15643,9 +15643,10 @@
       "evidenceSourceType": "official_disclosure_image",
       "evidenceImageSha256": "73c3496f8dd31e80521d5b4f707db1ae2d56bbb29778cc10078cc81d2b618a7b",
       "reused": false,
-      "publication": "open_ci_pending",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/608",
-      "prHead": "809ce1977e5321eced6b32a31adae41a4beea7dc"
+      "prHead": "809ce1977e5321eced6b32a31adae41a4beea7dc",
+      "mergeCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f"
     },
     {
       "id": "lookup:aplb:301",
@@ -15709,18 +15710,19 @@
       "evidenceSourceType": "official_disclosure_image",
       "evidenceImageSha256": "27d109dd876c45476e5552fa7d43272c544d38cd87b1f7ecd90bc71e113df80f",
       "reused": false,
-      "publication": "open_ci_pending",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/608",
-      "prHead": "809ce1977e5321eced6b32a31adae41a4beea7dc"
+      "prHead": "809ce1977e5321eced6b32a31adae41a4beea7dc",
+      "mergeCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f"
     }
   ],
   "counts": {
     "searchEligible": 8257,
-    "verifiedInMain": 306,
-    "pendingInMain": 7951,
+    "verifiedInMain": 308,
+    "pendingInMain": 7949,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "13d2a1b5d51345ca53ec3cc03b2cb3367f33d772",
+  "catalogCountCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f",
   "lastBatch": {
     "newVerified": 2,
     "reused": 0,
@@ -15733,23 +15735,41 @@
       "lookup:aplb:300",
       "lookup:aplb:302"
     ],
-    "publication": "open_ci_pending",
-    "actualMerge": false,
+    "publication": "merged_and_main_verified",
+    "actualMerge": true,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/608",
     "prHead": "809ce1977e5321eced6b32a31adae41a4beea7dc",
     "ci": {
       "localSearchAndFormulaTests": 224,
       "localQualificationAndPublisherTests": 41,
-      "localBuild": "success"
+      "localBuild": "success",
+      "regressionRunId": 47555704567,
+      "publicationReplayRunId": 47555704562,
+      "checkedHead": "809ce1977e5321eced6b32a31adae41a4beea7dc",
+      "githubActionRuns": [
+        47555704525,
+        47555704565,
+        47555704552,
+        47555704570,
+        47555704583,
+        47555704516,
+        47555704567,
+        47555704562
+      ],
+      "conclusion": "success",
+      "productionBuild": "success",
+      "mainPushWorkflowRunId": 47556382762,
+      "mainPushWorkflowStatus": "in_progress"
     },
     "priorityGroups": [
       "cleanser",
       "toner",
       "serum",
       "moisturizer"
-    ]
+    ],
+    "mergeCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f"
   },
-  "mergeCommit": "13d2a1b5d51345ca53ec3cc03b2cb3367f33d772",
+  "mergeCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f",
   "countMethod": "기본·공식 확장·판매처 ID를 앱의 기존 ID 조회와 분류별 정확 상품명 조회로 연결한 뒤 품목 ID로 중복 제거. 성인 얼굴용 5개 검색 분류 내에서 이름과 기존 제외 ID를 대조했다. 확인 수에는 기본 카탈로그의 검수 완료 또는 실제 앱의 유효한 공식 전성분 원문이 연결된 품목을 포함한다.",
   "outOfScopeLookupIds": [
     {
@@ -16018,7 +16038,7 @@
       "lookup:aplb:269"
     ],
     "currentImpact": "수동 재현에서 보였던 131개 ID가 실제 게시 커밋에서는 활성 전성분에서 검수 보관 기록으로 이동했다. 같은 131개 검색 ID가 유지됐으며 이전 전성분은 보관되어 있다. 최신 main으로 배포하면 현재 운영 활성 전성분 중 124건이 빠지는 것으로 대조됐다.",
-    "nextAction": "Continue ordinary APLB rechecks at 299–302 and incident archive review. Production eligibility is verified in the separate publishing workflow.",
+    "nextAction": "Continue with queued APLB and APRILSKIN adult facial products. Revisit deferred EX serums only when a new public same-version disclosure or packaging source is available.",
     "sourceSnapshotRunId": 47481793740,
     "previousProposedReviewOnly": 120,
     "newlyReviewOnly": 12,
@@ -17581,7 +17601,8 @@
         ],
         "prBuild": "success",
         "mainPushWorkflowRunId": 47550712704,
-        "mainPushWorkflowStatus": "queued"
+        "mainPushWorkflowStatus": "completed",
+        "mainPushWorkflowConclusion": "success"
       },
       "failedRecheckReasons": {
         "identity_fields_missing_or_unparseable": 62,
@@ -17590,24 +17611,25 @@
         "unclassified": 8
       },
       "latestMainCompared": "a4dce8b2178b52a572f53503c6a23bc7d89de48f"
+    },
+    "latestIndependentNewFormulaPublication": {
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/608",
+      "head": "809ce1977e5321eced6b32a31adae41a4beea7dc",
+      "base": "13d2a1b5d51345ca53ec3cc03b2cb3367f33d772",
+      "mergeCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f",
+      "checkedAt": "2026-12-05T18:54:29.000Z",
+      "beforeActiveFormulaCount": 241,
+      "afterActiveFormulaCount": 243,
+      "newlyActiveIds": [
+        "lookup:aplb:299",
+        "lookup:aplb:301"
+      ],
+      "previousArchiveIncidentIdsNewlyAffected": [],
+      "readOnlyReplayWorkflowRunId": 47555704562,
+      "readOnlyReplayConclusion": "success"
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/608",
-    "prHead": "809ce1977e5321eced6b32a31adae41a4beea7dc",
-    "baseCommit": "13d2a1b5d51345ca53ec3cc03b2cb3367f33d772",
-    "lookupIds": [
-      "lookup:aplb:299",
-      "lookup:aplb:301"
-    ],
-    "status": "open_ci_pending",
-    "checkedAt": "2026-12-05T18:44:42.000Z",
-    "ci": {
-      "localSearchAndFormulaTests": 224,
-      "localQualificationAndPublisherTests": 41,
-      "localBuild": "success"
-    }
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -17634,7 +17656,7 @@
     },
     "moisturizer": {
       "eligible": 2259,
-      "verified": 96
+      "verified": 98
     },
     "sunscreen": {
       "eligible": 414,
