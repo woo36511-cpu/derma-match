@@ -1241,6 +1241,29 @@
     "sourceCheckedAt": "2026-12-06",
     "rightsStatus": "unverified",
     "publicationAllowed": false,
-    "collectionNotes": "Official Korean storefront self-identification and 200ml micellar water exact catalog title independently confirmed; product number 57 from the current catalog source-discovery plan. Detail page and robots not retrievable by web reader, so SKU and image not yet verified. Runtime must check robots and stop on access restriction; no external CDN or publication approved. Second catalog row requires independent title verification."
+    "collectionNotes": "Official Korean storefront self-identification and 200ml micellar water exact catalog title independently confirmed; product number 57 from the current catalog source-discovery plan. Detail page and robots not retrievable by web reader, so SKU and image not yet verified. Runtime must check robots and stop on access restriction; no external CDN or publication approved. Second catalog row requires independent title verification. Two official detail pages yielded matching product metadata and the same storefront-specific Cafe24 product image path in the persisted checkpoint. Scope only this storefront path; actual CDN robots, decoding, visual and reuse verification remain pending.",
+    "image_path_prefixes": {
+      "ecimg.cafe24img.com": [
+        "/pg2520b03905489046/comzonekr/web/product/"
+      ]
+    },
+    "image_source_evidence": [
+      {
+        "id": "listed:0387272ad9f4eead526becf4",
+        "officialPage": "https://comfortzone.kr/product/%EC%84%9C%EB%B8%8C%EB%9D%BC%EC%9E%84-%EC%8A%A4%ED%82%A8-%ED%94%84%EB%A1%9C-%EC%8A%A4%ED%82%A8-%EB%B0%B0%EB%A6%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A0%80-100ml/31/category/46/display/1/",
+        "host": "ecimg.cafe24img.com",
+        "path": "/pg2520b03905489046/comzonekr/web/product/big/20261203/b4538215258fbc3d0cc29e984988a5de.png",
+        "checkpointCommit": "4bfc82a90524b8ca8aa5c871d633b4953f87f511",
+        "workflowRun": 47570786872
+      },
+      {
+        "id": "listed:1a25fa687a5462e129368eae",
+        "officialPage": "https://comfortzone.kr/product/%EC%97%90%EC%84%BC%EC%85%9C-%EB%AF%B8%EC%85%80%EB%9D%BC-%EC%9B%8C%ED%84%B0-200ml/57/category/24/display/1/",
+        "host": "ecimg.cafe24img.com",
+        "path": "/pg2520b03905489046/comzonekr/web/product/big/20261203/0eeb817faea7130bca24922d1973bda9.png",
+        "checkpointCommit": "4bfc82a90524b8ca8aa5c871d633b4953f87f511",
+        "workflowRun": 47570786872
+      }
+    ]
   }
 }
