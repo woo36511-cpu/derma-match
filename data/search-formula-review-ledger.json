@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T01:54:20Z",
-  "catalogCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49",
+  "updatedAt": "2026-12-05T01:59:47Z",
+  "catalogCommit": "220e7176d1957428fb7663dacf82eec5dd01850c",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:272",
   "nextLookupIds": [
@@ -13286,9 +13286,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/557",
-      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8"
+      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8",
+      "mergeCommit": "220e7176d1957428fb7663dacf82eec5dd01850c"
     },
     {
       "id": "lookup:aplb:270",
@@ -13350,9 +13351,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/557",
-      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8"
+      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8",
+      "mergeCommit": "220e7176d1957428fb7663dacf82eec5dd01850c"
     },
     {
       "id": "lookup:aplb:271",
@@ -13416,9 +13418,10 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/557",
-      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8"
+      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8",
+      "mergeCommit": "220e7176d1957428fb7663dacf82eec5dd01850c"
     },
     {
       "id": "lookup:aplb:272",
@@ -13478,32 +13481,37 @@
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
       "reused": false,
-      "publication": "pr_open",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/557",
-      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8"
+      "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8",
+      "mergeCommit": "220e7176d1957428fb7663dacf82eec5dd01850c"
     }
   ],
   "counts": {
     "searchEligible": 8164,
-    "verifiedInMain": 406,
-    "pendingInMain": 7758,
+    "verifiedInMain": 410,
+    "pendingInMain": 7754,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49",
+  "catalogCountCommit": "220e7176d1957428fb7663dacf82eec5dd01850c",
   "lastBatch": {
     "newVerified": 4,
     "reused": 0,
     "unverified": 0,
-    "publication": "pr_open",
+    "publication": "merged",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/557",
     "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8",
-    "ciStatus": "waiting_for_exact_head",
+    "ciStatus": "success",
     "localTargetedTestCount": 231,
     "localBuild": "success",
     "productionStatus": "pending_vercel_daily_quota",
-    "productionEligibleAt": "2026-12-05T18:45:15.736Z"
+    "productionEligibleAt": "2026-12-05T18:45:15.736Z",
+    "mergeCommit": "220e7176d1957428fb7663dacf82eec5dd01850c",
+    "workflowRunId": 47464247322,
+    "qualificationEvidenceWorkflowRunId": 47464247265,
+    "qualificationApprovalProposalRunId": 47464247269
   },
-  "mergeCommit": "8f917787b4330704fb4b4bffa0cf19820a0ed99a",
+  "mergeCommit": "220e7176d1957428fb7663dacf82eec5dd01850c",
   "countMethod": "최신 main에서 기본·공식 확장·판매처 ID의 앱 정확 조회 결과를 합쳐 중복을 제거하고 성인 얼굴용 검색 필터 5종을 집계. 상품명에서 클렌징 밤, 바디·헤어·두피 유형, 증정품·전용 샘플을 추가 제외. 기본 검수 플래그 또는 앱에서 현재 유효한 공식 전성분이 연결되면 확인 처리. 공식 분류 의료기기 10개 제외.",
   "outOfScopeLookupIds": [
     {
@@ -13613,19 +13621,5 @@
     "resolution": "미확인 응답과 실제 리뉴얼·식별 불일치 및 명시 보류를 분리하고, 기존 증빙이 사라지는 경우 게시 전에 중단하는 회귀 검증 필요.",
     "repoDataLossObserved": false
   },
-  "pendingPublication": {
-    "pr": 557,
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/557",
-    "prHead": "4aa28da3e154f7e25eb27d01dcacaf59b4f18ee8",
-    "lookupIds": [
-      "lookup:aplb:269",
-      "lookup:aplb:270",
-      "lookup:aplb:271",
-      "lookup:aplb:272"
-    ],
-    "workflowRunIds": [
-      47464247265
-    ],
-    "status": "waiting_for_exact_head"
-  }
+  "pendingPublication": null
 }
