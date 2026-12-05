@@ -480,6 +480,7 @@ def run_locked(args):
     def needs_repair(p): return repair_needed(p,photos,bundled,state.get(str(p['id']),{}))
     gaps=source_gap_report(rows,photos,policy,cached_ids)
     discovery_plan=source_discovery_plan(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),read(repo/'data/official-brand-candidates.json',[]))
+    effective_rows=rows
     if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
     # Resume only matching product identities; never reuse stale SKU evidence.
     current={str(p['id']):p for p in rows}
@@ -523,7 +524,13 @@ def run_locked(args):
         if prev.get('photoHealth'): v['photoHealth']=prev['photoHealth']
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    # Re-run publication eligibility over the complete effective catalog after every collection.
+    # Only emit diagnostics; never write the proposed photo map or grant approvals.
+    from stage_thumbnail_batch import stage
+    approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
+    _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled)
+    publication_summary={'readyCount':publication['readyCount'],'candidateCount':publication['candidateCount'],'unreviewedCandidates':publication['unreviewedCandidates'],'reviewQueueCount':len(publication['reviewQueue']),'taskCounts':dict(Counter(task for row in publication['reviewQueue'] for task in row['tasks'])),'publicationPerformed':False}
+    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

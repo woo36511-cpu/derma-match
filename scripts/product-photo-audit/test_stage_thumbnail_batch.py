@@ -25,3 +25,21 @@ class StageTests(unittest.TestCase):
         p,s,r=self.run_stage({}, {'records':{'p':old}}, {})
         self.assertNotIn('p',p)
         self.assertEqual(r['unreviewedCandidates'],1)
+
+    def test_all_candidate_review_tasks_and_source_gate_preserved(self):
+        p,s,r=self.run_stage({})
+        self.assertNotIn('p',p)
+        self.assertEqual(len(r['reviewQueue']),1)
+        self.assertIn('verify_source_and_document_lawful_reuse_basis',r['reviewQueue'][0]['tasks'])
+        self.assertIn('verify_actual_browser_loading',r['reviewQueue'][0]['tasks'])
+        self.assertFalse(r['reviewQueue'][0]['publicationAllowed'])
+        p,s,r=self.run_stage({'p':{**self.a,'sourcePage':'https://example.com/product/2'}})
+        self.assertIn('source_page_mismatch',r['holds']['p'])
+        self.assertNotIn('p',p)
+        p,s,r=self.run_stage({'p':self.a})
+        self.assertEqual(r['readyCount'],1)
+        self.assertEqual(r['reviewQueue'],[])
+    def test_restricted_source_requires_alternative_not_autoapproval(self):
+        p,s,r=stage([self.p],{}, {},{'p':self.c},{},{'p':self.a},{'B':{'rightsStatus':'prior_permission_needed'}},{})
+        self.assertNotIn('p',p)
+        self.assertIn('find_permitted_alternative_or_obtain_specific_permission',r['reviewQueue'][0]['tasks'])

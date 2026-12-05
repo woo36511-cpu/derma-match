@@ -17,15 +17,19 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
     candidate_urls=Counter(v.get('image') for v in candidates.values() if v.get('image'))
     reasons={}
     ready=[]
-    for key,a in approvals.items():
+    # Diagnose every collected candidate, including those with no review record yet.
+    review_ids={k for k,v in candidates.items() if v.get('status')=='review_required'}
+    for key in sorted(review_ids | set(approvals)):
+        a=approvals.get(key,{})
         p=byid.get(key); c=candidates.get(key,{})
         bad=[]
-        if not p or c.get('identity')!=checkpoint_identity(p) or a.get('identity')!=checkpoint_identity(p):
+        if not a: bad.append('approval_evidence_missing')
+        if not p or c.get('identity')!=checkpoint_identity(p) or (a and a.get('identity')!=checkpoint_identity(p)):
             bad.append('identity_changed')
         if c.get('status')!='review_required' or a.get('status') not in ('approved','visual_verified'):
             bad.append('visual_identity_unverified')
         image=c.get('image'); digest=c.get('sha256')
-        if a.get('image')!=image or a.get('sha256')!=digest or not re.fullmatch(r'[a-f0-9]{64}',str(digest or '')):
+        if (a and (a.get('image')!=image or a.get('sha256')!=digest)) or not re.fullmatch(r'[a-f0-9]{64}',str(digest or '')):
             bad.append('binary_identity_unverified')
         try:
             if not image or not allowed(image,{host(image)}) or BAD.search(image):

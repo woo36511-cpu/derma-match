@@ -44,3 +44,12 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(p=p,c=c)[0],{'p':self.c['image']})
         c['photoHealth']['sources']=['https://example.com/different.jpg']
         self.assertEqual(self.check(p=p,c=c)[1]['readyCount'],0)
+
+    def test_every_unreviewed_candidate_is_diagnosed_not_approved(self):
+        m,r=prepare([self.p],{}, {'p':self.c},{})
+        self.assertEqual(m,{})
+        self.assertEqual(r['readyCount'],0)
+        self.assertIn('approval_evidence_missing',r['holds']['p'])
+        self.assertIn('reuse_basis_unverified',r['holds']['p'])
+        self.assertIn('browser_unverified',r['holds']['p'])
+        self.assertNotIn('identity_changed',r['holds']['p'])
