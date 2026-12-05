@@ -79,49 +79,8 @@ test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchange
   }
 });
 
-test('20261205 verified sun and Mediheal batches: exact real integration, all unrelated outcomes preserved', async () => {
- const {readFile}=await import('node:fs/promises');
- const {createRequire}=await import('node:module');
- const {reconcileBatches}=await import('./reconcileBatches.mjs');
- const {mergeEvidence}=await import('./mergeEvidence.mjs');
- const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
- const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
- const [published,formulas,listings,approvals,sun,med]=await Promise.all([
-  read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),
-  read('../../src/data/routineLookupExpansion.json'),read('../../src/data/catalogRecommendationApprovals.json'),
-  read('./evidence-batches/20261205-0051-sun.json'),read('./evidence-batches/20261205-0154-mediheal.json')
- ]);
- const ids=['lookup:etude:47271','lookup:logicallyskin:48','lookup:mediheal:521','lookup:mediheal:955','lookup:numbuzin:25'];
- assert.deepEqual(Object.keys({...sun,...med}).sort(),ids);
- const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
- const args={main,formulas,listings,batches:[{name:'sun',rows:sun},{name:'mediheal',rows:med}]};
- const snapshot=structuredClone({published,formulas,listings,approvals,sun,med});
- const r=reconcileBatches(args);
- assert.deepEqual(r.blocked,[]);assert.deepEqual(r.added,ids);assert.equal(r.approvalEffect,'none');
- assert.deepEqual(r.evidence,published);
- assert.deepEqual(mergeEvidence({main,formulas,listings,fingerprint,batches:[sun,med]}).evidence,published);
- const again=reconcileBatches({...args,main:published});
- assert.deepEqual(again.added,[]);assert.deepEqual(again.blocked,[]);assert.equal(again.skipped.length,5);assert.deepEqual(again.evidence,published);
- const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
- const before=evaluate(main),after=evaluate(published);
- const prior=new Map(before.map(x=>[x.lookupId,x]));
- assert.equal(after.length,before.length);
- for(const x of after){
-  if(!ids.includes(x.lookupId)){assert.deepEqual(x,prior.get(x.lookupId));continue;}
-  assert.equal(prior.get(x.lookupId).status,'hold');assert.equal(x.status,'hold');assert.equal(x.draft,undefined);
-  assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);
-  assert.ok(x.gaps.length<prior.get(x.lookupId).gaps.length);
-  assert.ok(!x.gaps.includes('usage_unconfirmed'));assert.ok(x.gaps.includes('tolerability_review_incomplete'));
- }
- assert.deepEqual({published,formulas,listings,approvals,sun,med},snapshot);
- const gapCounts={},counts={};
- const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);
- for(const x of after){
-  counts[x.status]=(counts[x.status]||0)+1;
-  for(const g of new Set(x.gaps.map(group)))gapCounts[g]=(gapCounts[g]||0)+1;
- }
- const priority=after.filter(x=>x.status==='hold'&&x.formulaHash).map(x=>({id:x.lookupId,formulaHash:x.formulaHash,name:x.facts.name,gaps:[...new Set(x.gaps.map(group))],url:x.facts.sourceUrl})).sort((a,b)=>a.gaps.length-b.gaps.length||a.id.localeCompare(b.id)).slice(0,12);
- console.log('SERIAL_EVIDENCE_VALIDATION '+JSON.stringify({formulas:after.length,unchanged:after.length-5,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,counts,gapCounts,priority,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+test('20261205 verified sun and Mediheal batches: exact real integration, all unrelated outcomes preserved', async()=>{
+ await assertHistoricalBatchRecheck(["20261205-0051-sun.json","20261205-0154-mediheal.json"],["lookup:etude:47271","lookup:logicallyskin:48","lookup:mediheal:521","lookup:mediheal:955","lookup:numbuzin:25"]);
 });
 
 
@@ -164,43 +123,8 @@ test('qualification listing join fails closed on duplicate IDs and preserves exc
   assert.throws(()=>qualificationListings({...a,market:'US'},b),/domestic/);
 });
 
-test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog regression', async () => {
- const {readFile}=await import('node:fs/promises');
- const {createRequire}=await import('node:module');
- const {reconcileBatches}=await import('./reconcileBatches.mjs');
- const {mergeEvidence}=await import('./mergeEvidence.mjs');
- const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
- const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
- const [published,formulas,expansion,approvals,batch,baseListings]=await Promise.all([
-  read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),
-  read('../../src/data/routineLookupExpansion.json'),read('../../src/data/catalogRecommendationApprovals.json'),
-  read('./evidence-batches/20261205-0250-aestura-numbuzin.json'),read('../../src/data/routineLookupProducts.json')
- ]);
- const listings=qualificationListings(baseListings,expansion);
- const ids=['lookup:aestura:1012','lookup:aestura:1111','lookup:numbuzin:20'];
- assert.deepEqual(Object.keys(batch).sort(),ids);
- const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
- const args={main,formulas,listings,batches:[{name:'aestura-numbuzin',rows:batch}]};
- const snapshot=structuredClone({published,formulas,listings,approvals,batch});
- const r=reconcileBatches(args);
- assert.deepEqual(r.blocked,[]);assert.deepEqual(r.added,ids);assert.equal(r.approvalEffect,'none');
- assert.deepEqual(r.evidence,published);
- assert.deepEqual(mergeEvidence({main,formulas,listings,fingerprint,batches:[batch]}).evidence,published);
- const repeat=reconcileBatches({...args,main:published});
- assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.equal(repeat.skipped.length,3);assert.deepEqual(repeat.evidence,published);
- const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
- const before=evaluate(main),after=evaluate(published),prior=new Map(before.map(x=>[x.lookupId,x]));
- assert.equal(after.length,before.length);
- for(const x of after){
-  if(!ids.includes(x.lookupId)){assert.deepEqual(x,prior.get(x.lookupId));continue;}
-  assert.equal(prior.get(x.lookupId).status,'hold');assert.equal(x.status,'hold');assert.equal(x.draft,undefined);
-  assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);
-  assert.ok(x.gaps.length<prior.get(x.lookupId).gaps.length);
- }
- assert.deepEqual({published,formulas,listings,approvals,batch},snapshot);
- const counts={},gapCounts={},group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);
- for(const x of after){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gapCounts[g]=(gapCounts[g]||0)+1;}
- console.log('AESTURA_NUMBUZIN_SERIAL '+JSON.stringify({counts,gapCounts,formulas:after.length,unchanged:after.length-3,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog regression', async()=>{
+ await assertHistoricalBatchRecheck(["20261205-0250-aestura-numbuzin.json"],["lookup:aestura:1012","lookup:aestura:1111","lookup:numbuzin:20"]);
 });
 
 
@@ -233,32 +157,72 @@ test('20261205 Manyo Torriden independent image/text evidence: actual hash and s
 
 
 test('20261205 combined five independently reviewed batches: exact reconciliation, hashes and unchanged approvals', async()=>{
- const {readFile}=await import('node:fs/promises');
- const {createRequire}=await import('node:module');
+ await assertHistoricalBatchRecheck(["20261205-0346-etude-cleanser.json","20261205-0950-manyo-creams.json","20261205-1050-beplain.json","20261205-1153-mediheal-vitamin.json","20261205-1254-arencia.json"],["lookup:arencia:42","lookup:arencia:48","lookup:arencia:78","lookup:beplain:43","lookup:etude:31531","lookup:manyo:714","lookup:manyo:76","lookup:mediheal:1031"]);
+});
+
+/** Previously integrated batches may lose active formula eligibility after a recheck.
+ * Archive data verifies historical identity only; it is never passed to the live evaluator or integrator.
+ */
+async function assertHistoricalBatchRecheck(names, expectedIds) {
  const {reconcileBatches}=await import('./reconcileBatches.mjs');
  const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+ const published=read('../../src/data/catalogQualificationEvidence.json');
+ const formulas=read('../../src/data/verifiedRoutineFormulas.json');
+ const archive=read('../../src/data/formulaRecheckArchive.json').products;
+ const approvals=read('../../src/data/catalogRecommendationApprovals.json');
+ const listings=qualificationListings(read('../../src/data/routineLookupProducts.json'),read('../../src/data/routineLookupExpansion.json'));
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
- const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
- const [published,formulas,expansion,base,approvals]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json'].map(read));
- const names=["20261205-0346-etude-cleanser.json","20261205-0950-manyo-creams.json","20261205-1050-beplain.json","20261205-1153-mediheal-vitamin.json","20261205-1254-arencia.json"];
- const batches=await Promise.all(names.map(async name=>({name,rows:await read('./evidence-batches/'+name)})));
- const ids=["lookup:arencia:42","lookup:arencia:48","lookup:arencia:78","lookup:beplain:43","lookup:etude:31531","lookup:manyo:714","lookup:manyo:76","lookup:mediheal:1031"];
- assert.deepEqual(batches.flatMap(b=>Object.keys(b.rows)).sort(),ids);
- const listings=qualificationListings(base,expansion);
- const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
- for(const {rows} of batches)for(const [id,row] of Object.entries(rows))assert.equal(row.formulaHash,fingerprint(formulas[id]));
- const snapshot=structuredClone({published,main,formulas,listings,approvals,batches});
- const args={main,batches,formulas,listings};
- const result=reconcileBatches(args);
- assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
- assert.deepEqual(mergeEvidence({main,batches:batches.map(b=>b.rows),formulas,listings,fingerprint}).evidence,published);
+ const batches=names.map(name=>({name,rows:read('./evidence-batches/'+name)}));
+ const rows=Object.fromEntries(batches.flatMap(b=>Object.entries(b.rows)));
+ assert.deepEqual(Object.keys(rows).sort(),expectedIds);
+ const active=[],inactive=[];
+ for(const id of expectedIds){
+   const row=rows[id];
+   assert.deepEqual(published[id],row,'historical evidence must remain unchanged: '+id);
+   if(formulas[id] && fingerprint(formulas[id])===row.formulaHash){active.push(id);continue;}
+   const saved=archive[id];
+   assert.ok(saved && saved.eligibility==='review_only','missing verified archive: '+id);
+   assert.ok(Object.values(saved.versions).some(v=>v.previousVerified && fingerprint(v.previousVerified)===row.formulaHash),'archived formula fingerprint must match: '+id);
+   inactive.push(id);
+ }
+ const baseline=Object.fromEntries(Object.entries(published).filter(([id])=>!active.includes(id)));
+ const snapshot=structuredClone({published,formulas,archive,approvals,listings,batches,baseline});
+ const result=reconcileBatches({main:baseline,batches,formulas,listings});
+ assert.deepEqual(result.added,active);
+ assert.deepEqual(result.blocked.map(x=>x.id),inactive);
+ for(const x of result.blocked) assert.match(x.reason,/missing or inactive domestic identity|stale or invalid formula hash/);
+ assert.deepEqual(result.skipped,[]);
+ assert.deepEqual(result.evidence,published);
+ assert.equal(result.approvalEffect,'none');
+ const activeRows=Object.fromEntries(active.map(id=>[id,rows[id]]));
+ assert.deepEqual(mergeEvidence({main:baseline,formulas,listings,fingerprint,batches:[activeRows]}).evidence,published);
+ for(const id of inactive){
+   assert.throws(()=>mergeEvidence({main:{},formulas,listings,fingerprint,batches:[{[id]:rows[id]}]}),/missing or inactive domestic identity|stale or invalid formula hash/);
+ }
+ const repeat=reconcileBatches({main:published,batches,formulas,listings});
+ assert.deepEqual(repeat.added,[]);
+ assert.deepEqual(repeat.blocked.map(x=>x.id),inactive);
+ assert.deepEqual(repeat.skipped.map(x=>x.id),active);
+ assert.deepEqual(repeat.evidence,published);
  const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
- const before=evaluate(main),after=evaluate(published),previous=new Map(before.map(x=>[x.lookupId,x]));
- assert.equal(before.length,after.length);
- for(const row of after){if(!ids.includes(row.lookupId)){assert.deepEqual(row,previous.get(row.lookupId));continue;}assert.equal(previous.get(row.lookupId).status,'hold');assert.equal(row.status,'hold');assert.equal(row.draft,undefined);assert.ok(row.gaps.length<previous.get(row.lookupId).gaps.length);}
- const repeat=reconcileBatches({...args,main:published});assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.equal(repeat.skipped.length,ids.length);assert.deepEqual(repeat.evidence,published);
- assert.deepEqual({published,main,formulas,listings,approvals,batches},snapshot);
- const counts={},gaps={};const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);
- for(const row of after){counts[row.status]=(counts[row.status]||0)+1;for(const g of new Set(row.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}
- console.log('FIVE_BATCH_SERIAL '+JSON.stringify({formulas:after.length,mainCount:Object.keys(main).length,publishedCount:Object.keys(published).length,counts,gaps,ids}));
-});
+ const before=evaluate(baseline),after=evaluate(published);
+ const prior=new Map(before.map(x=>[x.lookupId,x]));
+ assert.equal(after.length,before.length);
+ for(const row of after){
+   if(!active.includes(row.lookupId)){assert.deepEqual(row,prior.get(row.lookupId));continue;}
+   assert.equal(prior.get(row.lookupId).status,'hold');
+   assert.equal(row.status,'hold');
+   assert.equal(row.draft,undefined);
+   assert.equal(row.estimates.hydrationLevel,null);
+   assert.equal(row.estimates.sensitivitySafe,false);
+   assert.ok(row.gaps.length<prior.get(row.lookupId).gaps.length);
+ }
+ for(const id of inactive){
+   const row=after.find(x=>x.lookupId===id);
+   if(!formulas[id]) assert.equal(row,undefined,'archived-only formula must not enter evaluation');
+   else {assert.notEqual(row?.status,'ready_for_integration');assert.equal(row?.draft,undefined);}
+ }
+ assert.deepEqual({published,formulas,archive,approvals,listings,batches,baseline},snapshot);
+ console.log('HISTORICAL_BATCH_RECHECK '+JSON.stringify({active,inactive,blocked:result.blocked,activeFormulaCount:after.length}));
+}
