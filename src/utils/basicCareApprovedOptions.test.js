@@ -1,0 +1,62 @@
+import {createHash} from "crypto";
+import registry from "../data/basicCareRecommendationApprovals.json";
+import formulas from "../data/verifiedRoutineFormulas.json";
+import {getRoutineLookupProduct} from "./routineLookup";
+import {getRecheckExperienceProducts} from "./recheckProductExperience";
+import {getProductById} from "./productCatalog";
+import {getProductEvidenceStatus} from "./productEvidence";
+import {canOfferBasicCare,selectReviewedBasicCare,rankBasicCareOptions} from "./basicCareApprovedOptions";
+const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},
+ routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
+const now=Date.parse("2026-12-06T12:00:00Z");
+const select=(extra={})=>selectReviewedBasicCare({inputs,confirmation,fingerprint,now,...extra});
+// Hypothetical non-duplicate catalog resolver only: do not count as live products.
+const hypotheticalRecords=registry.records.map(r=>({...r,status:"reviewed_basic"}));
+const independent={records:hypotheticalRecords,resolveProduct:id=>({...formulas[id],id,officialUrl:formulas[id].sourceUrl}),catalogProduct:()=>undefined};
+const simulate=(extra={})=>select({...independent,...extra});
+test("actual catalog: both Etude lookup aliases resolve to existing reviewed products, no new approvals",async()=>{
+ expect((await select()).map(x=>x.id)).toEqual(["lookup:aestura:1117"]);
+ for(const r of registry.records.filter(x=>x.status==='existing_catalog_duplicate')){
+  const resolved=getRoutineLookupProduct(r.lookupId),p=getProductById(r.existingCatalogId),f=formulas[r.lookupId];
+  expect(resolved?.id).toBe(r.existingCatalogId);
+  expect(p.name).toBe(f.name);expect(p.volume).toBe(f.volume);
+  expect(p.fullIngredients).toEqual(f.ingredients);
+  expect(p.evidence.sources.some(s=>s.url===f.sourceUrl)).toBe(true);
+  expect(getProductEvidenceStatus(p).eligible).toBe(true);
+ }
+ // Even if someone relabels the duplicate record as reviewed, the resolver blocks it.
+ expect((await select({records:hypotheticalRecords})).map(x=>x.id)).toEqual(['lookup:aestura:1117']);
+});
+test("hypothetical independent products can pass without invented ratings",async()=>{
+ const rows=await simulate();
+ expect(rows.map(x=>x.id).sort()).toEqual(registry.records.map(x=>x.lookupId).sort());
+ for(const r of rows){expect(r.hydrationLevel).toBeNull();expect(r.texture).toBeNull();expect(r.tolerability).toBe("unconfirmed");expect(r.sensitivitySafe).toBe(false);}
+});
+test("unknown, adverse context, existing routine or allergy excludes the separate recommendation",async()=>{
+ for(const c of [undefined,{}, {...confirmation,adult:false},{...confirmation,sensitive:true},{...confirmation,activeSkinProblem:true},{...confirmation,knownAllergies:["example"]}])expect(await simulate({confirmation:c})).toEqual([]);
+ for(const i of [{...inputs,context:{...inputs.context,suppressedSlots:new Set(["cream"])}},{...inputs,context:{...inputs.context,currentFamilies:["retinoid"]}},{...inputs,safety:{blocked:true}},{...inputs,routineReview:{safetyBlocked:true}},{...inputs,context:{...inputs.context,isSensitive:true}},{...inputs,context:{...inputs.context,troubleScore:1}},{...inputs,retained:[{category:"cream"}]},{...inputs,slotReviews:{cream:{irritation:true}}}]){expect(canOfferBasicCare(i)).toBe(false);expect(await simulate({inputs:i})).toEqual([]);}
+});
+test("changed formula, existing held approval, hash failure, duplicate record and avoided product fail closed",async()=>{
+ const id=registry.records[0].lookupId;
+ const changed={...formulas,[id]:{...formulas[id],ingredients:[...formulas[id].ingredients,"향료"]}};
+ expect((await simulate({formulaData:changed})).map(x=>x.id)).not.toContain(id);
+ expect((await simulate({strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]})).map(x=>x.id)).not.toContain(id);
+ expect(await simulate({fingerprint:async()=>null})).toEqual([]);
+ expect((await simulate({records:[...hypotheticalRecords,hypotheticalRecords[0]]})).map(x=>x.id)).not.toContain(id);
+ expect((await simulate({inputs:{...inputs,routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set([id])}}}})).map(x=>x.id)).not.toContain(id);
+});
+
+test("new independent Aestura product has a verified descriptive finish and no invented score",async()=>{const rows=await select();const x=rows.find(r=>r.id==="lookup:aestura:1117");expect(x?.manufacturerFinish).toBe("light");expect(x?.hydrationLevel).toBeNull();expect(x?.tolerability).toBe("unconfirmed");expect(getRoutineLookupProduct(x.id)?.id).toBe(x.id);expect(getProductById(x.id)).toBeUndefined();});
+test("compare relevant verified attributes, never convert unknown to a score",()=>{const rows=[{id:"a",manufacturerFinish:null},{id:"b",manufacturerFinish:"rich"},{id:"c",manufacturerFinish:"light"}];expect(rankBasicCareOptions(rows,{careNeeds:{lightTextureNeed:8}}).map(r=>r.id)).toEqual(["c","a","b"]);expect(rankBasicCareOptions(rows,{careNeeds:{lightTextureNeed:2}}).map(r=>r.id)).toEqual(["a","b","c"]);expect(rankBasicCareOptions(rows,{careNeeds:{lightTextureNeed:8}})[1].comparison).toBe("not_comparable");});
+
+test("real Aestura recommendation keeps exact SKU and formula in existing-product experience collection",async()=>{
+ const rows=await select();const p=rows.find(r=>r.id==="lookup:aestura:1117");expect(p).toBeTruthy();
+ const clock=jest.spyOn(Date,"now").mockReturnValue(now);
+ try{const collected=getRecheckExperienceProducts([{id:p.id,reaction:"comfortable"}],[],{[p.id]:{status:"consistent"}});
+  expect(collected).toHaveLength(1);expect(collected[0].id).toBe(p.id);expect(collected[0].volume).toBe("150ml");
+  expect(await fingerprint(collected[0].catalogFormula)).toBe(p.formulaHash);
+  expect(getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}})).toEqual([]);
+ }finally{clock.mockRestore();}
+});

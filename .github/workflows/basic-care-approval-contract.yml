@@ -1,0 +1,19 @@
+name: Basic care approval contract review
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/basicCareApprovalContract*'
+      - 'scripts/qualification/supplemental-observations/20261205-etude-basic-care-approval-review.json'
+      - 'src/data/**'
+      - '.github/workflows/basic-care-approval-contract.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/qualification/basicCareApprovalContract.test.mjs
