@@ -68,6 +68,9 @@ jobs:
           const groups={};
           for(const d of diagnostics){const k=d.discontinued?'discontinued':d.changed.length?'listing_identity_changed':d.reviewStatus;groups[k]=(groups[k]||0)+1;}
           console.log(JSON.stringify({before:Object.keys(before).length,after:Object.keys(after).length,missing:missing.length,groups,diagnostics}));
+          // Keep historical evidence for targeted rechecks; never use this archive for recommendations.
+          const pending=Object.fromEntries(diagnostics.map(d=>[d.id,{previousVerified:before[d.id],recheck:d,eligibleForAutomaticApproval:false}]));
+          fs.writeFileSync(process.env.RUNNER_TEMP+'/formula-recheck-pending.json',JSON.stringify({source:'publication-replay',before:Object.keys(before).length,after:Object.keys(after).length,pending},null,2)+'\n');
           if(missing.length) process.exitCode=1;
           JS
       - name: Formula and catalog regression
@@ -77,3 +80,10 @@ jobs:
           node --test scripts/official-routine-catalog.test.mjs
           npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/publishedRoutineFormula.test.js
           npm run build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: formula-recheck-pending-review-only
+          path: ${{ runner.temp }}/formula-recheck-pending.json
+          if-no-files-found: warn
+          retention-days: 30
