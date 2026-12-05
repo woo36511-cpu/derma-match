@@ -1696,7 +1696,7 @@
       "name": "바이오더마 하이드라비오 토너",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1272",
       "volume": "500ml",
-      "attemptedAt": "2026-12-05T09:45:34.092Z",
+      "attemptedAt": "2026-12-05T14:00:39.118Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -5118,7 +5118,7 @@
       "name": "아비브 아크네 폼 클렌저 어성초 폼",
       "officialUrl": "https://abib.com/product/detail.html?product_no=132",
       "volume": "150ml",
-      "attemptedAt": "2026-12-05T10:56:14.699Z",
+      "attemptedAt": "2026-12-05T14:00:39.118Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
@@ -6161,8 +6161,10 @@
       "name": "에이피엘비 aplb 글리세린 비타민c 앰플 세럼",
       "officialUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A6%AC%EC%84%B8%EB%A6%B0-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/245/",
       "volume": "40ml",
-      "attemptedAt": "2026-12-05T01:59:45.277Z",
+      "attemptedAt": "2026-12-05T14:00:39.118Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_mismatch",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:aplb:246": {
@@ -16131,7 +16133,7 @@
       "name": "메디힐 콜라겐 탄력 볼륨 세럼",
       "officialUrl": "https://www.medihealshop.com/product/%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%83%84%EB%A0%A5-%EB%B3%BC%EB%A5%A8-%EC%84%B8%EB%9F%BC-40ml/1517/",
       "volume": "40ml",
-      "attemptedAt": "2026-12-05T10:56:14.699Z",
+      "attemptedAt": "2026-12-05T14:00:39.118Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -44797,11 +44799,6 @@
     "laroche-posay.us": 1796550029298
   },
   "resume": {
-    "remaining": [
-      "lookup:aplb:245",
-      "lookup:bioderma:1272",
-      "lookup:abib:132",
-      "lookup:mediheal:1517"
-    ]
+    "remaining": []
   }
 }
