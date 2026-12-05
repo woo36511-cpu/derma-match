@@ -581,28 +581,33 @@
     "matcherRevision": 2
   },
   "listed:0bf0f3941dc6832ed24c1a20": {
-    "id": "listed:0bf0f3941dc6832ed24c1a20",
-    "name": "그레이멜린 카렌듈라 카밍 크림",
-    "volume": "50g",
-    "brand": "그레이멜린",
-    "page": "https://www.graymelin.com/product/%EC%B9%B4%EB%A0%8C%EB%93%88%EB%9D%BC-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-%EB%B3%B4%EC%8A%B5%EC%A7%84%EC%A0%95/225/",
-    "image": "https://www.graymelin.com/web/product/big/202612/227e16a486465dd8e9cf4b499f89c435.jpg",
-    "observedName": "카렌듈라 카밍 크림 [보습진정]",
-    "method": "jsonld_product",
-    "sha256": "0342c3e45d4d56abd93cf23e8ee7af67dd68c231cafcf40b5ce0cad6ec2d1d03",
-    "status": "review_required",
-    "rightsConfirmed": false,
-    "checkedAt": "2026-12-04T16:21:34Z",
-    "attempts": 2,
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
     "identity": {
-      "id": "listed:0bf0f3941dc6832ed24c1a20",
       "brand": "그레이멜린",
       "name": "그레이멜린 카렌듈라 카밍 크림",
       "volume": "50g",
       "listingUrl": "https://www.graymelin.com/product/%EC%B9%B4%EB%A0%8C%EB%93%88%EB%9D%BC-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-%EB%B3%B4%EC%8A%B5%EC%A7%84%EC%A0%95/225/",
-      "officialUrl": null
+      "officialUrl": "https://m.graymelin.com/product/%EC%B9%B4%EB%A0%8C%EB%93%88%EB%9D%BC-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-%EB%B3%B4%EC%8A%B5%EC%A7%84%EC%A0%95/225/",
+      "id": "listed:0bf0f3941dc6832ed24c1a20"
     },
-    "matcherRevision": 2
+    "photoHealth": {
+      "sources": [
+        "https://m.graymelin.com/web/product/medium/202612/81d00087d3421bb78c289767c77dcf8f.jpg"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://m.graymelin.com/web/product/medium/202612/81d00087d3421bb78c289767c77dcf8f.jpg",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
   },
   "listed:23b37690a3bfd23fb1045395": {
     "status": "hold",
@@ -9020,20 +9025,32 @@
   },
   "listed:3152bc8b54a754ccb496ad44": {
     "status": "hold",
-    "reason": "image_host_or_placeholder",
-    "diagnostic": {
-      "placeholderHint": true
-    },
-    "attempts": 1,
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
     "identity": {
-      "id": "listed:3152bc8b54a754ccb496ad44",
       "brand": "메디필",
       "name": "메디필 레드 락토 콜라겐 타이트닝 앰플",
       "volume": "50ml",
       "listingUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=3198",
-      "officialUrl": null
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A0%88%EB%93%9C-%EB%9D%BD%ED%86%A0-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%95%B0%ED%94%8C-50ml/3198/",
+      "id": "listed:3152bc8b54a754ccb496ad44"
     },
-    "matcherRevision": 7
+    "photoHealth": {
+      "sources": [
+        "https://www.medipeel.co.kr/web/product/big/202611/bdd829615171262b4bf58b0d5700aa9f.jpg"
+      ],
+      "status": "healthy",
+      "checks": [
+        {
+          "source": "https://www.medipeel.co.kr/web/product/big/202611/bdd829615171262b4bf58b0d5700aa9f.jpg",
+          "status": "healthy",
+          "reason": "decoded"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
   },
   "listed:332ffa713259ae6e401a0e43": {
     "status": "hold",
@@ -10143,18 +10160,18 @@
     },
     "photoHealth": {
       "sources": [
-        "https://naosmall.kr/web/product/medium/202606/9bd0ff39d07d6f229d82832391de200b.jpg"
+        "https://naosmall.kr/web/product/medium/202612/8649907f594595a79a154f68214d639a.jpg"
       ],
       "status": "unknown",
       "checks": [
         {
-          "source": "https://naosmall.kr/web/product/medium/202606/9bd0ff39d07d6f229d82832391de200b.jpg",
+          "source": "https://naosmall.kr/web/product/medium/202612/8649907f594595a79a154f68214d639a.jpg",
           "status": "unknown",
           "reason": "source_not_approved"
         }
       ],
       "attempts": 1,
-      "checkedAt": 1796471588.0847363
+      "checkedAt": 1796491268.7012172
     }
   },
   "108": {
@@ -10527,18 +10544,18 @@
     },
     "photoHealth": {
       "sources": [
-        "https://medihealshop.com/web/product/medium/202503/d72216f1276cf2c3590020493154b97c.jpg"
+        "https://www.medihealshop.com/web/product/medium/202503/d72216f1276cf2c3590020493154b97c.jpg"
       ],
       "status": "unknown",
       "checks": [
         {
-          "source": "https://medihealshop.com/web/product/medium/202503/d72216f1276cf2c3590020493154b97c.jpg",
+          "source": "https://www.medihealshop.com/web/product/medium/202503/d72216f1276cf2c3590020493154b97c.jpg",
           "status": "unknown",
           "reason": "source_not_approved"
         }
       ],
       "attempts": 1,
-      "checkedAt": 1796472474.8843079
+      "checkedAt": 1796491268.7012172
     }
   },
   "123": {
@@ -10876,18 +10893,18 @@
     },
     "photoHealth": {
       "sources": [
-        "https://medihealshop.com/web/product/medium/202503/640d0da1de0bab9fe8f99db493bfaaa8.jpg"
+        "https://www.medihealshop.com/web/product/medium/202503/640d0da1de0bab9fe8f99db493bfaaa8.jpg"
       ],
       "status": "unknown",
       "checks": [
         {
-          "source": "https://medihealshop.com/web/product/medium/202503/640d0da1de0bab9fe8f99db493bfaaa8.jpg",
+          "source": "https://www.medihealshop.com/web/product/medium/202503/640d0da1de0bab9fe8f99db493bfaaa8.jpg",
           "status": "unknown",
           "reason": "source_not_approved"
         }
       ],
       "attempts": 1,
-      "checkedAt": 1796472474.8843079
+      "checkedAt": 1796491268.7012172
     }
   },
   "134": {
@@ -13767,36 +13784,33 @@
     "matcherRevision": 7
   },
   "listed:a7d9ad60ef4107f63c8974ed": {
-    "id": "listed:a7d9ad60ef4107f63c8974ed",
-    "name": "미구하라 시카 바쿠치올 블레미쉬 앰플",
-    "volume": "35ml",
-    "brand": "미구하라",
-    "page": "https://www.miguhara.com/product/detail.html?product_no=362",
-    "image": "https://www.miguhara.com/web/product/big/202405/4aea8e334ad10b632e5b95de365249f7.jpg",
-    "observedName": "시카 바쿠치올 블레미쉬 앰플 35ml",
-    "method": "jsonld_product",
-    "sourceType": "official",
-    "sourceEvidence": null,
-    "sha256": "9ed70fca713e496a2eb1c256395fb625cd41ee34f1dc872c4b162497f68e937d",
-    "status": "review_required",
-    "rightsConfirmed": false,
-    "volumeEvidencePending": false,
-    "declaredContentType": "image/jpeg",
-    "decodedFormat": "JPEG",
-    "mimeMismatch": false,
-    "lightBorderHint": false,
-    "visualProductVerified": false,
-    "checkedAt": "2026-12-05T13:17:41Z",
-    "attempts": 1,
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
     "identity": {
       "brand": "미구하라",
       "name": "미구하라 시카 바쿠치올 블레미쉬 앰플",
       "volume": "35ml",
       "listingUrl": "https://www.miguhara.com/product/detail.html?product_no=362",
-      "officialUrl": null,
+      "officialUrl": "https://www.miguhara.com/product/%EC%8B%9C%EC%B9%B4-%EB%B0%94%EC%BF%A0%EC%B9%98%EC%98%AC-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EC%95%B0%ED%94%8C-35ml/362/",
       "id": "listed:a7d9ad60ef4107f63c8974ed"
     },
-    "matcherRevision": 7
+    "photoHealth": {
+      "sources": [
+        "https://www.miguhara.com/web/product/big/202405/4aea8e334ad10b632e5b95de365249f7.jpg"
+      ],
+      "status": "healthy",
+      "checks": [
+        {
+          "source": "https://www.miguhara.com/web/product/big/202405/4aea8e334ad10b632e5b95de365249f7.jpg",
+          "status": "healthy",
+          "reason": "decoded"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
   },
   "listed:b1ef96d1f1df683c97e85344": {
     "status": "hold",
@@ -16254,6 +16268,412 @@
       ],
       "attempts": 1,
       "checkedAt": 1796487970.8614376
+    }
+  },
+  "listed:0d6e653712c472052bb24c3c": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "바닐라코",
+      "name": "바닐라코 클린 잇 제로 미셀라 젤리 클렌징 워터",
+      "volume": "200ml",
+      "listingUrl": "https://www.banila.com/product/detail.html?product_no=1321",
+      "officialUrl": "https://www.banila.com/product/detail.html?product_no=1321",
+      "id": "listed:0d6e653712c472052bb24c3c"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/banilacom/web/product/medium/202612/030d24480ef6267dc52dfa996a7278e6.jpg"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/banilacom/web/product/medium/202612/030d24480ef6267dc52dfa996a7278e6.jpg",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "listed:19ded56a7521e3868cb1b574": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "메디힐",
+      "name": "메디힐 티트리 진정 수분 세럼",
+      "volume": "40ml",
+      "listingUrl": "https://medihealshop.com/product/detail.html?product_no=957",
+      "officialUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-40ml/957/",
+      "id": "listed:19ded56a7521e3868cb1b574"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://www.medihealshop.com/web/product/medium/202504/c1792b81d836ab3452e7ff0c59518fe8.jpg"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://www.medihealshop.com/web/product/medium/202504/c1792b81d836ab3452e7ff0c59518fe8.jpg",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "listed:3731cd7d0245ee40af240c15": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "리얼베리어",
+      "name": "리얼베리어 익스트림 크림 라이트",
+      "volume": "65ml",
+      "listingUrl": "https://myrealbarrier.co.kr/product/detail.html?product_no=382",
+      "officialUrl": "https://myrealbarrier.co.kr/product/detail.html?product_no=382",
+      "id": "listed:3731cd7d0245ee40af240c15"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://ecimg.cafe24img.com/pg1840b55012418095/realbarrier/web/product/medium/20261204/27c213666707e3c5610cbb51f6e24663.jpg"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://ecimg.cafe24img.com/pg1840b55012418095/realbarrier/web/product/medium/20261204/27c213666707e3c5610cbb51f6e24663.jpg",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "listed:ddd4a853b968836ec305f344": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "바닐라코",
+      "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+      "volume": "180g",
+      "listingUrl": "https://www.banila.com/product/detail.html?product_no=885",
+      "officialUrl": "https://www.banila.com/product/detail.html?product_no=885",
+      "id": "listed:ddd4a853b968836ec305f344"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://www.banila.com/web/product/medium/202606/28a7dc6d5369be0407866cc2d1ed705f.jpg"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://www.banila.com/web/product/medium/202606/28a7dc6d5369be0407866cc2d1ed705f.jpg",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:252": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 어성초 석시닉 모이스처 클렌징 폼",
+      "volume": "150ml",
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=252",
+      "id": "lookup:anua:252"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/757db5cbac23e0e4a5cdd4fc066cda4e.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/757db5cbac23e0e4a5cdd4fc066cda4e.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:253": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 어성초 LHA 모이스처 필링젤",
+      "volume": null,
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=253",
+      "id": "lookup:anua:253"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://anua.kr/web/product/big/202412/d7ea424ec0c17269819c3a301d459294.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://anua.kr/web/product/big/202412/d7ea424ec0c17269819c3a301d459294.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:254": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 어성초 퀘르세티놀 모공 딥 클렌징 폼",
+      "volume": "150ml",
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=254",
+      "id": "lookup:anua:254"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202507/ec3c026bc7ca2f21800ca0a5d49792db.jpg"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202507/ec3c026bc7ca2f21800ca0a5d49792db.jpg",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:294": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 복숭아 77 나이아신 인리치드 크림",
+      "volume": "50ml",
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=294",
+      "id": "lookup:anua:294"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://anua.kr/web/product/big/202412/2bafb7073909608ac3fe64a388b9e718.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://anua.kr/web/product/big/202412/2bafb7073909608ac3fe64a388b9e718.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:297": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 복숭아 77 나이아신 에센스 토너",
+      "volume": null,
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=297",
+      "id": "lookup:anua:297"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/c1d21acb2978686d3d3e1266f3402500.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/c1d21acb2978686d3d3e1266f3402500.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:325": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 나이아신아마이드 10 TXA 4 다크 스팟 코렉팅 세럼",
+      "volume": "30ml",
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=325",
+      "id": "lookup:anua:325"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202505/9fa287ec4f8c0aa7480e2035b9be7814.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202505/9fa287ec4f8c0aa7480e2035b9be7814.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:330": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 8 히알루론산 하이드레이팅 젠틀 포밍 클렌저",
+      "volume": "150ml",
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=330",
+      "id": "lookup:anua:330"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/f05dd26f47d9e003f16eaa0211b207c2.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/f05dd26f47d9e003f16eaa0211b207c2.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:347": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 라이스 70 글로우 밀키 토너",
+      "volume": null,
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-70-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B0%80%ED%82%A4-%ED%86%A0%EB%84%88/347/",
+      "id": "lookup:anua:347"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://anua.kr/web/product/big/202412/48ece2a420b5fecb4150f468553772ed.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://anua.kr/web/product/big/202412/48ece2a420b5fecb4150f468553772ed.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:348": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 라이스 효소 브라이트닝 클렌징 파우더",
+      "volume": null,
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=348",
+      "id": "lookup:anua:348"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/006d94a10c021b249b08c7b41e279e03.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://cafe24img.poxo.com/anuaskincare/web/product/medium/202412/006d94a10c021b249b08c7b41e279e03.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
+    }
+  },
+  "lookup:anua:349": {
+    "status": "hold",
+    "reason": "existing_photo_audit_only",
+    "auditOnly": true,
+    "attempts": 0,
+    "identity": {
+      "brand": "아누아",
+      "name": "아누아 7 라이스 세라마이드 하이드레이팅 베리어 세럼",
+      "volume": null,
+      "listingUrl": null,
+      "officialUrl": "https://anua.kr/product/detail.html?product_no=349",
+      "id": "lookup:anua:349"
+    },
+    "photoHealth": {
+      "sources": [
+        "https://anua.kr/web/product/big/202412/4d9facdda7a49744a53e257e1edd6073.png"
+      ],
+      "status": "unknown",
+      "checks": [
+        {
+          "source": "https://anua.kr/web/product/big/202412/4d9facdda7a49744a53e257e1edd6073.png",
+          "status": "unknown",
+          "reason": "source_not_approved"
+        }
+      ],
+      "attempts": 1,
+      "checkedAt": 1796491268.7012172
     }
   }
 }
