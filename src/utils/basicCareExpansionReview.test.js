@@ -33,7 +33,7 @@ function inspect({id,f,p,e,existing,duplicate,alreadyProposed,excluded,now=Date.
  if(existing)blocked.push("existing_approval_or_hold");
  if(duplicate)blocked.push("existing_catalog_alias_or_identity");
  if(alreadyProposed)blocked.push("existing_basic_proposal");
- if(excluded||!p||p.isAvailable===false||p.sourceMarket&&p.sourceMarket!=="KR")blocked.push("inactive_or_out_of_scope");
+ if(excluded||!p||p.isAvailable===false||(p.sourceMarket&&p.sourceMarket!=="KR"))blocked.push("inactive_or_out_of_scope");
  if(!f||!categories.includes(f.category))blocked.push("category_not_in_first_wave");
  if(!f||!p||p.id!==id||p.name!==f.name||p.category!==f.category||!f.volume||p.volume!==f.volume||
  p.officialUrl!==f.sourceUrl||!/^https:\/\//.test(f.sourceUrl)||!dateOK(f.checkedAt,now)||
@@ -79,15 +79,22 @@ test("real catalog four-category basic-care review queue: no approval or fabrica
  const counts=Object.fromEntries(categories.map(c=>[c,{total:0,blocked:0,needs_evidence:0,manual_basic_review_candidate:0}]));
  for(const x of rows){counts[x.category].total++;counts[x.category][x.status]++;
   expect(x.approvalEffect).toBe("none");expect(x.productionEffect).toBe("none");expect(x.hydrationLevel).toBeNull();expect(x.sensitivitySafe).toBe(false);
-  if(x.status==="manual_basic_review_candidate"){expect(x.blocked).toEqual([]);expect(x.missing).toEqual([]);expect(x.unknown).toContain("actual_tolerability");}
+
  }
- for(const id of ["lookup:etude:42424","lookup:etude:42452"]){
-  const x=rows.find(r=>r.id===id);if(x)expect(x.blocked).toContain("existing_catalog_alias_or_identity");
+ const candidates=rows.filter(x=>x.status==="manual_basic_review_candidate");
+ for(const x of candidates){
+  expect(x.blocked).toEqual([]);
+  expect(x.missing).toEqual([]);
+  expect(x.unknown).toContain("actual_tolerability");
  }
- const aestura=rows.find(r=>r.id==="lookup:aestura:1117");if(aestura)expect(aestura.blocked).toContain("existing_basic_proposal");
+ const aliases=rows.filter(r=>["lookup:etude:42424","lookup:etude:42452"].includes(r.id));
+ expect(aliases.every(x=>x.blocked.includes("existing_catalog_alias_or_identity"))).toBe(true);
+ const proposed=rows.filter(r=>r.id==="lookup:aestura:1117");
+ expect(proposed).toHaveLength(1);
+ expect(proposed[0].blocked).toContain("existing_basic_proposal");
  expect(JSON.stringify({formulas,evidence,approvals,basic})).toBe(before);
  console.log("BASIC_CARE_EXPANSION_REVIEW "+JSON.stringify({counts,candidates:rows.filter(x=>x.status==="manual_basic_review_candidate"),
-  missingCounts:Object.fromEntries([...new Set(rows.flatMap(x=>x.missing))].map(k=>[k,rows.filter(x=>!x.blocked.length&&x.missing.includes(k)).length]))}));
+  missingCounts:Object.fromEntries([...new Set(rows.flatMap(x=>x.missing))].map(k=>[k,rows.filter(x=>!x.blocked.length&&x.missing.includes(k)).length])),nextCandidates:rows.filter(x=>x.status==="needs_evidence").sort((a,b)=>a.missing.length-b.missing.length||a.id.localeCompare(b.id)).map(({id,name,category,volume,formulaHash,sourceUrl,missing})=>({id,name,category,volume,formulaHash,sourceUrl,missing}))}));
 });
 test("hypothetical research candidates never grant approval; wrong formula, prior hold, contraindication and missing use fail closed",()=>{
  const id="lookup:test:1",sourceUrl="https://example.com/item",now=Date.parse("2026-12-06T12:00:00Z"),checkedAt="2026-12-05T00:00:00Z";
