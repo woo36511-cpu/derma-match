@@ -43,12 +43,14 @@ jobs:
           gh run download "$previous" --name official-formula-review --dir formula
           test -s discovery/official-brand-discovery.json
           test -s formula/official-formula-review.json
+      - name: Archive safety regression
+        run: node --test scripts/publish-survey-formulas.test.mjs
       - name: Replay publication without any repository writes
         run: |
           set -euo pipefail
           cp src/data/verifiedRoutineFormulas.json "$RUNNER_TEMP/formula-before.json"
           node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
-          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          ROUTINE_FORMULA_RECHECK_ARCHIVE="$RUNNER_TEMP/formula-history.json" node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
           node --input-type=module - <<'JS'
           import fs from 'node:fs';
           const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-before.json'));
@@ -71,6 +73,8 @@ jobs:
           // Keep historical evidence for targeted rechecks; never use this archive for recommendations.
           const pending=Object.fromEntries(diagnostics.map(d=>[d.id,{previousVerified:before[d.id],recheck:d,eligibleForAutomaticApproval:false}]));
           fs.writeFileSync(process.env.RUNNER_TEMP+'/formula-recheck-pending.json',JSON.stringify({source:'publication-replay',before:Object.keys(before).length,after:Object.keys(after).length,pending},null,2)+'\n');
+          const archive=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-history.json'));
+          for(const id of missing){const row=archive.products[id];if(!row||row.currentlyActive||row.eligibility!=='review_only'||!Object.values(row.versions).some(v=>JSON.stringify(v.previousVerified)===JSON.stringify(before[id])))throw new Error('Historical evidence missing: '+id);}
           if(missing.length) process.exitCode=1;
           JS
       - name: Formula and catalog regression
@@ -84,6 +88,8 @@ jobs:
         if: always()
         with:
           name: formula-recheck-pending-review-only
-          path: ${{ runner.temp }}/formula-recheck-pending.json
+          path: |
+            ${{ runner.temp }}/formula-recheck-pending.json
+            ${{ runner.temp }}/formula-history.json
           if-no-files-found: warn
           retention-days: 30

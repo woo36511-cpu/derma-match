@@ -1,9 +1,18 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { dirname, resolve } from "node:path";
 
 const [reportPath, catalogPath = "src/data/routineLookupExpansion.json",
   outputPath = "src/data/verifiedRoutineFormulas.json"] = process.argv.slice(2);
 if (!reportPath) throw new Error("Provide an official formula review report");
 const read = async path => JSON.parse(await readFile(path, "utf8"));
+const archivePath = process.env.ROUTINE_FORMULA_RECHECK_ARCHIVE;
+if (archivePath && resolve(archivePath) === resolve(outputPath)) throw new Error("Archive must be separate from live formulas");
+const archive = archivePath ? await read(archivePath).catch(error => {
+  if (error.code === "ENOENT") return { schemaVersion: 1, purpose: "review_only_not_recommendation", products: {} };
+  throw error;
+}) : null;
+if (archive && (archive.schemaVersion !== 1 || archive.purpose !== "review_only_not_recommendation" || !archive.products || Array.isArray(archive.products))) throw new Error("Unrecognized recheck archive");
 const [report, catalog, existing, base] = await Promise.all([read(reportPath), read(catalogPath),
   read(outputPath).catch(error => {
     if (error.code === "ENOENT") return {};
@@ -39,6 +48,27 @@ for (const product of products.values()) {
     hydrationSignal: product.category !== "cleanser" && review.ingredients.some(ingredient =>
       /^(?:글리세린|판테놀|히알루론산|소듐하이알루로네이트|glycerin|panthenol|hyaluronic acid|sodium hyaluronate)$/iu.test(ingredient.trim())),
   };
+}
+if (archive) {
+  for (const [id, saved] of Object.entries(existing)) {
+    if (Object.hasOwn(formulas, id)) continue;
+    const product = products.get(id), review = report.products?.[id];
+    const hash = createHash("sha256").update(JSON.stringify(saved)).digest("hex");
+    const row = archive.products[id] ??= { eligibility: "review_only", versions: {} };
+    row.versions[hash] ??= { previousVerified: saved };
+    const reason = excluded.has(id) ? "excluded_or_discontinued" : !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" : review?.status ?? "identity_or_evidence_unconfirmed";
+    row.latestRecheck = { reason, attemptedAt: review?.attemptedAt ?? null, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash };
+  }
+  for (const [id, row] of Object.entries(archive.products)) {
+    row.currentlyActive = Object.hasOwn(formulas, id);
+    row.eligibility = "review_only";
+  }
+  // Save history first: archive failure aborts before changing active formulas.
+  await mkdir(dirname(archivePath), { recursive: true });
+  const temporary = archivePath + "." + process.pid + ".tmp";
+  await writeFile(temporary, JSON.stringify(archive, null, 2) + "\n");
+  await rename(temporary, archivePath);
+  console.log(`${Object.keys(archive.products).length} historical formula records archived for recheck only`);
 }
 await writeFile(outputPath, JSON.stringify(formulas, null, 2) + "\n");
 console.log(`${Object.keys(formulas).length} exact-match official formulas available for routine surveys`);
