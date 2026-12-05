@@ -93,5 +93,48 @@ class Tests(unittest.TestCase):
         for reason in ('robots_disallowed','http_403','http_429','image_mime_mismatch'):
             self.assertFalse(can_revisit({'reason':reason,'attempts':1,'matcherRevision':1}))
         self.assertFalse(can_revisit({'reason':'name_mismatch','attempts':5,'matcherRevision':1}))
+
+    def test_relaxed_missing_volume_stays_review_candidate(self):
+        self.assertEqual(candidate(P,html(name='미나리 진정 세럼'),U,allow_missing_volume=True),
+                         (I,'미나리 진정 세럼','jsonld_product_volume_pending'))
+        for title in ('미나리 진정 세럼 100ml','미나리 진정 토너','미나리 진정 세럼 세트'):
+            with self.assertRaises(Hold):
+                candidate(P,html(name=title),U,allow_missing_volume=True)
+
+    def test_relaxed_volume_requires_explicit_same_product(self):
+        unknown='https://rataplan.co.kr/special/serum'
+        with self.assertRaises(Hold):
+            candidate(P,html(name='미나리 진정 세럼',url=unknown),unknown,allow_missing_volume=True)
+        with self.assertRaises(Hold):
+            candidate(P,html(name='미나리 진정 세럼',url=U.replace('113','114')),U,allow_missing_volume=True)
+        self.assertEqual(page_key(U),page_key('https://rataplan.co.kr/product/serum/113/'))
+        self.assertNotEqual(page_key(U),page_key('https://rataplan.co.kr/product/serum/114/'))
+        self.assertIsNone(explicit_sku('https://rataplan.co.kr/product/serum/113/?product_no=114'))
+
+    def test_no_catalog_volume_and_mime_discrepancy_are_recorded(self):
+        b=io.BytesIO(); Image.new('RGB',(200,200),'white').save(b,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                return (html(name='미나리 진정 세럼').encode(),'text/html',url) if url==U else (b.getvalue(),'image/jpeg',url)
+        p={k:v for k,v in P.items() if k!='volume'}
+        p['listingUrl']=U
+        v=collect(p,{'라타플랑':{'page_hosts':['rataplan.co.kr']}},Mock(),set(),set())
+        self.assertIsNone(v['volume'])
+        self.assertTrue(v['volumeEvidencePending'])
+        self.assertTrue(v['mimeMismatch'])
+        self.assertEqual(v['decodedFormat'],'PNG')
+        self.assertTrue(v['lightBorderHint'])
+        self.assertFalse(v['visualProductVerified'])
+        self.assertFalse(v['rightsConfirmed'])
+        self.assertEqual(v['status'],'review_required')
+
+    def test_missing_volume_bug_revisit_is_bounded(self):
+        previous={'reason':'invalid_record_or_metadata:KeyError','matcherRevision':3,'identity':{'volume':None},'attempts':2}
+        self.assertTrue(can_revisit(previous))
+        self.assertFalse(can_revisit({**previous,'matcherRevision':4}))
+        self.assertFalse(can_revisit({**previous,'attempts':5}))
+        self.assertFalse(can_revisit({**previous,'identity':{'volume':'50ml'}}))
+        self.assertFalse(can_revisit({**previous,'reason':'robots_disallowed'}))
+
 if __name__=='__main__': unittest.main()
 
