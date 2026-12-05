@@ -20,3 +20,9 @@ No edits to product records, recommendation eligibility, ingredients, existing w
 4. Add independent hourly workflow after validation; use the existing daily publication gate for a reviewed, photo-only merge. Never trigger an extra production deploy.
  
 No automatic schedule, photo-map writes, or production deploy are enabled by this pilot.
+
+
+### Review-only retailer fallback (2026-12-05)
+Official source remains preferred. An empty `__retailer_products__` registry deliberately enables no retailer. Each entry must be tied to the exact current checkpoint identity, reviewed permitted access evidence, exact detail URL, independent manufacturer GTIN evidence, verified exact image URLs, and a source type (authorized_distributor, retailer, affiliate_asset). Live structured Product must match URL, brand, GTIN, name and volume; bundles, redirects, unknown image URLs and missing barcode/volume fail closed. Robots, retry limits, decoding, hashes and review-only status remain mandatory. Do not add arbitrary marketplace host allowlists. Affiliate APIs require a separate approved adapter and credentials; no credentials are included here. No publication approval is granted.
+
+Access review: Olive Young terms (https://www.oliveyoung.co.kr/store/company/terms.do, v4.1 effective 2026-08-20) restrict unauthorized reuse/replication and use outside purpose; no automatic collection permission confirmed. Legacy NAVER shopping search API ended 2026-07-31 (https://developers.naver.com/notice/article/32564); new API terms/permission must be checked. Coupang Partners API access and current permitted image use must be verified separately. No retailer network candidate is claimed by this change.

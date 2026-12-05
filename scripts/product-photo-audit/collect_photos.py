@@ -208,12 +208,56 @@ def inspect_image(data,ctype,allow_mime_mismatch=False):
     except Exception as e: raise Hold('image_decode_failed') from e
     return hashlib.sha256(data).hexdigest()
 
+def gtin_key(value):
+    v=str(value or '')
+    if not re.fullmatch(r'(?:\d{8}|\d{12}|\d{13}|\d{14})',v): return None
+    if (sum(int(n)*(3 if i%2==0 else 1) for i,n in enumerate(reversed(v[:-1])))+int(v[-1]))%10: return None
+    return v.zfill(14)
+
+def retailer_config(p,policy):
+    # No domain-wide retailer trust. A reviewed, exact per-product record is required.
+    e=(policy.get('__retailer_products__') or {}).get(str(p['id']))
+    if not isinstance(e,dict) or e.get('accessAllowed') is not True or e.get('collectionAccessDenied') or e.get('publicationAllowed') is True: return None
+    if e.get('sourceType') not in ('authorized_distributor','retailer','affiliate_asset'): return None
+    if e.get('identity')!=checkpoint_identity(p) or len(volumes(p.get('volume','')))!=1 or not gtin_key(e.get('gtin')): return None
+    if not p.get('brand') or not all(isinstance(e.get(k),str) and e[k].strip() for k in ('accessEvidence','identityEvidence','checkedAt','page')): return None
+    urls=e.get('image_urls')
+    if not isinstance(urls,list) or not urls or not all(isinstance(u,str) for u in urls): return None
+    try:
+        if not all(allowed(u,{host(u)}) and host(u) for u in [e['page'],*urls,e['accessEvidence'],e['identityEvidence']]): return None
+    except (ValueError,TypeError): return None
+    return {**e,'page_hosts':[host(e['page'])],'image_hosts':sorted({host(u) for u in urls})}
+
+def retailer_candidate(p,html,url,cfg):
+    h=Parser(); h.feed(html)
+    if h.canonical and encoded_url(urljoin(url,h.canonical))!=encoded_url(url): raise Hold('retailer_canonical_mismatch')
+    products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
+    # Only a unique structured product with independently established manufacturer barcode.
+    if len(products)!=1: raise Hold('retailer_identity_ambiguous')
+    n=products[0]
+    if not isinstance(n.get('url'),str) or encoded_url(urljoin(url,n['url']))!=encoded_url(url): raise Hold('retailer_sku_mismatch')
+    brand=n.get('brand'); brand=brand.get('name') if isinstance(brand,dict) else brand
+    if not brand or norm(brand) not in {norm(p.get('brand','')),norm(p.get('brandAlias',''))}: raise Hold('retailer_brand_mismatch')
+    barcodes=[n[k] for k in ('gtin','gtin8','gtin12','gtin13','gtin14') if n.get(k)]
+    if not barcodes or any(gtin_key(x)!=gtin_key(cfg['gtin']) for x in barcodes): raise Hold('retailer_gtin_mismatch')
+    title=n.get('name','')
+    if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I): raise Hold('retailer_bundle_or_variant')
+    match(p,title,str(n.get('size') or ''),allow_missing_volume=False)
+    images=n.get('image',[]); images=images if isinstance(images,list) else [images]
+    if not images: raise Hold('no_representative_image')
+    image=images[0]; image=image.get('url') or image.get('contentUrl') if isinstance(image,dict) else image
+    if not isinstance(image,str) or not image: raise Hold('no_representative_image')
+    return urljoin(url,image),title,'retailer_gtin_jsonld_review'
+
 def collection_source(p,policy):
     cfg=policy.get(p.get('brand')) or {}
     if cfg.get('collectionAccessDenied') is True: return None
     hosts=set(cfg.get('page_hosts',[]))
     url=(cfg.get('product_urls') or {}).get(p['id']) or p.get('officialUrl') or p.get('listingUrl')
-    try: return url if url and allowed(url,hosts) else None
+    try:
+        if url and allowed(url,hosts): return url
+        retailer=retailer_config(p,policy)
+        return retailer['page'] if retailer else None
     except (ValueError,TypeError): return None
 
 def source_gap_report(rows,photos,policy,cached_ids):
@@ -249,17 +293,26 @@ def allowed_image(url,cfg):
     return True
 
 def collect(p,policy,fetch,seen_urls,seen_hashes):
-    cfg=policy.get(p['brand']) or {}; hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts|set(cfg.get('image_path_prefixes',{}))
+    cfg=policy.get(p['brand']) or {}
     url=collection_source(p,policy)
     if not url: raise Hold('official_source_needed_or_access_denied')
+    retailer=None
+    if not allowed(url,set(cfg.get('page_hosts',[]))):
+        retailer=retailer_config(p,policy)
+        if not retailer or url!=retailer['page']: raise Hold('retailer_source_not_approved')
+        cfg=retailer
+    hosts=set(cfg.get('page_hosts',[])); cdns=set(cfg.get('image_hosts',[]))|hosts|set(cfg.get('image_path_prefixes',{}))
     html,ctype,final=fetch.get(url,hosts,MAX_HTML)
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
-    img,title,method=candidate(p,html.decode('utf-8','replace'),final,allow_missing_volume=True)
+    if retailer and encoded_url(final)!=encoded_url(url): raise Hold('retailer_sku_mismatch')
+    img,title,method=retailer_candidate(p,html.decode('utf-8','replace'),final,cfg) if retailer else candidate(p,html.decode('utf-8','replace'),final,allow_missing_volume=True)
+    if retailer and encoded_url(img) not in {encoded_url(u) for u in cfg['image_urls']}: raise Hold('retailer_image_url_not_approved')
     if BAD.search(img): raise Hold('image_host_or_placeholder',{'placeholderHint':True})
     if not allowed_image(img,cfg): raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':urlsplit(img).path,'sourcePageKey':list(page_key(final))})
     if img in seen_urls: raise Hold('duplicate_image_review')
     data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
     if BAD.search(img_final): raise Hold('placeholder_redirect')
+    if retailer and encoded_url(img_final)!=encoded_url(img): raise Hold('retailer_image_redirect')
     digest=inspect_image(data,ctype,allow_mime_mismatch=True)
     with Image.open(io.BytesIO(data)) as im:
         actual_format=im.format
@@ -270,7 +323,7 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
         border=[sample.getpixel((x,y)) for x,y in ((0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(w//2,h-1))]
         light_border=sum(min(px)>=235 and max(px)-min(px)<=15 for px in border)>=5
     if img in seen_urls or img_final in seen_urls or digest in seen_hashes: raise Hold('duplicate_image_review')
-    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sourceType':retailer['sourceType'] if retailer else 'official','sourceEvidence':{'access':retailer['accessEvidence'],'identity':retailer['identityEvidence'],'gtin':retailer['gtin'],'checkedAt':retailer['checkedAt']} if retailer else None,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:
@@ -332,7 +385,7 @@ def run_locked(args):
     queue=[p for p in rows if eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
     retries=[p for p in queue if state.get(str(p['id']),{}).get('attempts',0)]
-    fetch=Fetcher(); count=0; outcomes=Counter(); first_attempts=0; reattempts=0
+    fetch=Fetcher(); count=0; outcomes=Counter(); source_outcomes=Counter(); first_attempts=0; reattempts=0
     for p in fresh+retries:
         k=str(p['id']); prev=state.get(k,{})
         if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
@@ -348,9 +401,11 @@ def run_locked(args):
         except (Retry, Hold) as e: v=failure(attempts,e)
         except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
         v['attempts']=attempts; v['identity']=checkpoint_identity(p); v['matcherRevision']=MATCHER_REVISION
-        outcomes[v['status']]+=1; state[k]=v; atomic(out/'state.json',state)
+        outcomes[v['status']]+=1
+        if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
+        state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

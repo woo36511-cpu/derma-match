@@ -183,5 +183,41 @@ class Tests(unittest.TestCase):
         self.assertEqual(report[0]['officialUrlCandidates'],{'brand.example':1})
         self.assertEqual(report[0]['listingHosts'],{'retailer.example':2})
         self.assertIsNone(collection_source(b,{}))
+
+    def retailer_fixture(self):
+        page='https://shop.example/product/serum/123/'
+        image='https://cdn.example/assets/123.png'
+        p={**P,'listingUrl':page}
+        e={'identity':checkpoint_identity(p),'page':page,'image_urls':[image],'gtin':'8801234567893','sourceType':'retailer','accessAllowed':True,'accessEvidence':'https://shop.example/terms','identityEvidence':'https://brand.example/barcode','checkedAt':'2026-12-05','publicationAllowed':False}
+        n={'@type':'Product','url':page,'brand':{'name':p['brand']},'gtin13':e['gtin'],'name':p['name']+' 50ml','image':image}
+        return p,e,n
+    def test_retailer_scope_and_official_priority(self):
+        p,e,n=self.retailer_fixture()
+        policy={'__retailer_products__':{p['id']:e}}
+        self.assertEqual(collection_source(p,policy),e['page'])
+        self.assertIsNone(collection_source({**p,'id':'listed:other'},policy))
+        self.assertIsNone(collection_source({**p,'volume':'100ml'},policy))
+        self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'accessAllowed':False}}}))
+        self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'gtin':'8801234567890'}}}))
+        p={**p,'officialUrl':U}
+        self.assertEqual(collection_source(p,{**policy,p['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
+        self.assertIsNone(collection_source(p,{**policy,p['brand']:{'collectionAccessDenied':True}}))
+    def test_retailer_exact_identity_and_decode_without_publication(self):
+        p,e,n=self.retailer_fixture()
+        policy={'__retailer_products__':{p['id']:e}}
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']: return ('<script type="application/ld+json">'+json.dumps(n,ensure_ascii=False)+'</script>').encode(),'text/html',url
+                if url!=e['image_urls'][0]: raise AssertionError('unapproved image fetched')
+                return buf.getvalue(),'image/png',url
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(v['sourceType'],'retailer'); self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed']); self.assertFalse(v['visualProductVerified'])
+        for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml 기획'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
+            original=n[key]; n[key]=value
+            with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
+            n[key]=original
+
 if __name__=='__main__': unittest.main()
 
