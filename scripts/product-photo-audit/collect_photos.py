@@ -442,6 +442,11 @@ def run_locked(args):
             cached_ids.add(key); seen_urls.add(cached['image']); seen_hashes.add(cached['sha256'])
     # No manual per-brand approval flag: known official hosts can enter the queue.
     # Fetcher still enforces robots, redirects, HTTPS, throttling and host limits.
+    from audit_existing_photos import audit, repair_needed
+    bundled=read(repo/'src/data/bundledProductPhotos.json',{})
+    audited=audit(rows,photos,bundled,policy,repo,state,limit=20) if not args.seed else 0
+    atomic(out/'state.json',state)
+    def needs_repair(p): return repair_needed(p,photos,bundled,state.get(str(p['id']),{}))
     gaps=source_gap_report(rows,photos,policy,cached_ids)
     discovery_plan=source_discovery_plan(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),read(repo/'data/official-brand-candidates.json',[]))
     if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
@@ -458,9 +463,10 @@ def run_locked(args):
     if args.seed: rows=[p for p in rows if p['id'] in rank]
     def eligible(p):
         k=str(p['id']); prev=state.get(k,{})
-        if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': return False
+        if prev.get('status')=='review_required': return False
+        if not needs_repair(p) and (k in cached_ids or photos.get(k) or p.get('image')): return False
         if prev.get('attempts',0)>=5: return False
-        if prev.get('status')=='hold' and not can_revisit(prev,policy): return False
+        if prev.get('status')=='hold' and not prev.get('auditOnly') and not can_revisit(prev,policy): return False
         return prev.get('nextRetry',0)<=time.time()
     queue=[p for p in rows if eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
@@ -468,9 +474,9 @@ def run_locked(args):
     fetch=Fetcher(); count=0; outcomes=Counter(); source_outcomes=Counter(); first_attempts=0; reattempts=0
     for p in fresh+retries:
         k=str(p['id']); prev=state.get(k,{})
-        if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
+        if not eligible(p): continue
         if prev.get('attempts',0)>=5: continue
-        if prev.get('status')=='hold' and not can_revisit(prev,policy): continue
+        if prev.get('status')=='hold' and not prev.get('auditOnly') and not can_revisit(prev,policy): continue
         if prev.get('nextRetry',0)>time.time(): continue
         if count>=args.limit: break
         count+=1; attempts=prev.get('attempts',0)+1
@@ -483,9 +489,10 @@ def run_locked(args):
         v['attempts']=attempts; v['identity']=checkpoint_identity(p); v['matcherRevision']=MATCHER_REVISION
         outcomes[v['status']]+=1
         if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
+        if prev.get('photoHealth'): v['photoHealth']=prev['photoHealth']
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

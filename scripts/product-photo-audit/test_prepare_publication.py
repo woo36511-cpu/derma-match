@@ -18,7 +18,7 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(m,{'p':self.c['image']})
         self.assertEqual(r['readyCount'],1)
         self.assertFalse(r['publicationPerformed'])
-        for field in ('rightsConfirmed','binaryHashVerified','productionBrowserVerified','variantVerified','singleProductVerified','rightsEvidence','browserEvidence','visualEvidence'):
+        for field in ('binaryHashVerified','variantVerified','singleProductVerified','visualEvidence'):
             self.assertEqual(self.check(a={**self.a,field:False})[1]['readyCount'],0)
         self.assertEqual(self.check(p={**self.p,'volume':'100ml'})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**self.a,'sha256':'b'*64})[1]['readyCount'],0)
@@ -29,3 +29,16 @@ class PublicationTests(unittest.TestCase):
     def test_pending_volume_needs_evidence(self):
         self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True})[1]['readyCount'],0)
         self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True},a={**self.a,'volumeEvidence':'fixture'})[1]['readyCount'],1)
+
+    def test_no_separate_permission_flag_for_unrestricted_visual_match(self):
+        a={**self.a,'status':'visual_verified','rightsConfirmed':False,'rightsEvidence':None,'productionBrowserVerified':False}
+        self.assertEqual(self.check(a=a)[1]['readyCount'],1)
+        self.assertEqual(self.check(a={**a,'rightsStatus':'prior_permission_needed'})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'takedownRequested':True})[1]['readyCount'],0)
+        self.assertEqual(prepare([self.p],{}, {'p':self.c},{'p':a},{'Brand':{'rightsStatus':'explicit_unauthorized_reproduction'}})[1]['readyCount'],0)
+    def test_replace_only_confirmed_broken_exact_current_sources(self):
+        p={**self.p,'image':'https://example.com/old.jpg'}
+        c={**self.c,'photoHealth':{'status':'broken','sources':[p['image']]}}
+        self.assertEqual(self.check(p=p,c=c)[0],{'p':self.c['image']})
+        c['photoHealth']['sources']=['https://example.com/different.jpg']
+        self.assertEqual(self.check(p=p,c=c)[1]['readyCount'],0)
