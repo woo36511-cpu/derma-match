@@ -8,6 +8,10 @@ import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
 import { browserFingerprint } from "./provisionalCareCandidates";
+import { getRoutineLookupProduct } from "./routineLookup";
+import { getProductById } from "./productCatalog";
+
+export const hasReviewedBasicCareRecords = registry.records.some(r=>r.status==="reviewed_basic");
 
 // Separate reviewed basic-care policy. Never feed unknown scores into the
 // existing ranking engine or present unknown tolerability as low irritation.
@@ -34,7 +38,7 @@ export function confirmationAllowsBasicCare(c){
 }
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
  listingData=currentListings,formulaData=formulas,evidenceData=evidence,strictApprovals=approvals,
- fingerprint=browserFingerprint,now=Date.now()}={}){
+ fingerprint=browserFingerprint,resolveProduct=getRoutineLookupProduct,catalogProduct=getProductById,now=Date.now()}={}){
  if(!canOfferBasicCare(inputs)||!confirmationAllowsBasicCare(confirmation))return [];
  const results=[];
  for(const r of records){
@@ -43,11 +47,16 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    r.hydrationLevel!==null||r.texture!==null||r.tolerability!=='unconfirmed'||r.sensitivitySafe!==false||
    !validDate(r.checkedAt,now)||r.sourceClass!=='official_domestic_product_page'||
    inputs.routineReview.personalProductFeedback?.avoided?.has(id)||inputs.context.ownedProductIds?.has(id))continue;
+  // The lookup ID may be a historical alias of an existing recommendation.
+  // A separate basic-care approval cannot duplicate or bypass that catalog entry.
+  const resolved=resolveProduct(id);
+  if(!resolved||resolved.id!==id||catalogProduct(id))continue;
   const matches=listingData.products.filter(p=>p.id===id),p=matches[0],f=formulaData[id],e=evidenceData[id];
   if(matches.length!==1||!p||!f||!e||p.isAvailable===false||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
    (listingData.discontinued??[]).some(x=>x.id===id)||(p.sourceMarket&&p.sourceMarket!=='KR')||
    f.category!=='moisturizer'||p.category!==f.category||p.name!==f.name||r.name!==f.name||
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
+   resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
    !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
    f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
    !f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||

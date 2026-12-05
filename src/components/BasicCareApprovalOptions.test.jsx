@@ -2,7 +2,7 @@ import React from "react";
 import {render,screen,fireEvent} from "@testing-library/react";
 import {BasicCareApprovalOptions} from "./BasicCareApprovalOptions";
 import {selectReviewedBasicCare} from "../utils/basicCareApprovedOptions";
-jest.mock("../utils/basicCareApprovedOptions",()=>({canOfferBasicCare:({safety})=>safety?.blocked===false,selectReviewedBasicCare:jest.fn()}));
+jest.mock("../utils/basicCareApprovedOptions",()=>({hasReviewedBasicCareRecords:true,canOfferBasicCare:({safety})=>safety?.blocked===false,selectReviewedBasicCare:jest.fn()}));
 const props={safety:{blocked:false},context:{},routineReview:{},retained:[],slotReviews:{}};
 test("does not expose products before opt-in; registration uses existing cream flow and no numerical claims",async()=>{
  const onRegister=jest.fn();selectReviewedBasicCare.mockResolvedValue([{id:"x",name:"테스트 보습 크림",volume:"75ml",manufacturerPurpose:"보습",directions:"소량 바름",sourceUrl:"https://example.com"}]);

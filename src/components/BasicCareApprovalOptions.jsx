@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { canOfferBasicCare, selectReviewedBasicCare } from "../utils/basicCareApprovedOptions";
+import { canOfferBasicCare, selectReviewedBasicCare, hasReviewedBasicCareRecords } from "../utils/basicCareApprovedOptions";
 
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,
  barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
@@ -8,7 +8,7 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
  const [confirmed,setConfirmed]=useState(false);
  const [options,setOptions]=useState([]);
  const inputs={safety,context,routineReview,retained,slotReviews};
- const eligible=canOfferBasicCare(inputs);
+ const eligible=hasReviewedBasicCareRecords && canOfferBasicCare(inputs);
  // The confirmation is temporary and is not a research-data consent or saved health record.
  // Re-evaluate whenever the inputs change; no stale asynchronous result is rendered.
  useEffect(()=>{
