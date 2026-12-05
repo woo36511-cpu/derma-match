@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:00:35.591Z",
+  "updatedAt": "2026-12-05T21:48:18.360Z",
   "baseCommit": "f3b020333f92ea3864df91dabec9916925d77e9b",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "바비브라운",
+  "nextBrandKey": "바이오더마",
   "counts": {
     "queue": 475,
-    "brandsChecked": 164,
+    "brandsChecked": 166,
     "brandsFullyCovered": 0,
-    "newCandidates": 5,
-    "pendingPublication": 0
+    "newCandidates": 8,
+    "pendingPublication": 8
   },
   "brands": {
     "비오투름": {
@@ -2480,7 +2480,21 @@
             "verifiedAt": "2026-12-02T19:55:38.865Z"
           }
         }
-      ]
+      ],
+      "faceCareRecheck": {
+        "checkedAt": "2026-12-06",
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "httpStatus": 200,
+        "lastPage": 1,
+        "sourceProductIds": [
+          "793",
+          "797",
+          "950",
+          "951",
+          "957"
+        ],
+        "status": "same_five_no_new_candidate"
+      }
     },
     "프랭클리": {
       "brand": "프랭클리",
@@ -44895,6 +44909,431 @@
         "더블클렌저 국내 판매·단종 상태",
         "허용 국내 유통처 브랜드관 전체"
       ]
+    },
+    "바비브라운": {
+      "brand": "바비브라운",
+      "aliases": [
+        "바비 브라운",
+        "BOBBI BROWN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 613,
+        "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be",
+        "status": "open_ci_pending",
+        "localSearchTestCount": 43,
+        "localBuild": "success"
+      },
+      "categories": {
+        "cleanser": "144291 리치 클렌징 오일과 7748 폼 클렌저 추가 대상. 기존 123703 수딩 클렌징 오일 200ml 유지. 400ml 동일 제품 옵션 및 패키지 기획 중복 제외.",
+        "toner": "12768 200ml는 기존 올리브영 ID와 일치. 109942 미스트는 공식 선택과 고시 용량 불일치 및 명확한 토너 용도 미확인.",
+        "serum": "116664 스킨 모이스춰 솔루션, 124182 스킨 다음 단계 얼굴용 세럼 확인.",
+        "moisturizer": "93885 50ml 기존 ID 유지. 공식 판매 상세에서 페이스 베이스+는 메이크업 프라이머, 8100은 페이스 오일로 확인해 크림·보습로션 등록 보류."
+      },
+      "sources": [
+        {
+          "url": "https://www.bobbibrown.co.kr/products/14006/skincare",
+          "scope": "공식 스킨케어 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.bobbibrown.co.kr/products/14013/skincare/cleansers-toners",
+          "scope": "공식 클렌저·토너",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.bobbibrown.co.kr/products/14015/skincare/serums-treatment",
+          "scope": "공식 세럼·트리트먼트",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.bobbibrown.co.kr/products/14015/skincare/serumstreatments",
+          "scope": "공식 메뉴 연동 세럼 경로",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.bobbibrown.co.kr/products/14007/skincare/moisturizer",
+          "scope": "공식 모이스춰라이저",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.bobbibrown.co.kr/sitemap.xml",
+          "scope": "공식 사이트맵 스킨케어 상품 경로 대조",
+          "status": "checked",
+          "httpStatus": 200,
+          "publishedUrls": 419
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002693",
+          "scope": "올리브영 브랜드관 분류",
+          "status": "brand_shell_only",
+          "httpStatus": 200
+        }
+      ],
+      "existingLookupIds": [
+        "listed:9d374101ee55cd813b344865",
+        "listed:6ec96baf440b707f926e893d",
+        "listed:ffd676ed52df2e409699c89b",
+        "listed:4677164d864b1cad605ab12c"
+      ],
+      "candidates": [
+        {
+          "id": "listed:8b2cd05f8b6c66d19d27fc22",
+          "name": "바비브라운 리치 수딩 클렌징 오일",
+          "brand": "바비브라운",
+          "brandAlias": "BOBBI BROWN",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://www.bobbibrown.co.kr/product/14013/144291/skincare/cleansers-toners/--200ml",
+          "sourceProductId": "144291",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        },
+        {
+          "id": "listed:97aade459f1cbe96ef37f0f2",
+          "name": "바비브라운 레더링 튜브 솝",
+          "brand": "바비브라운",
+          "brandAlias": "BOBBI BROWN",
+          "category": "cleanser",
+          "volume": "125ml",
+          "listingUrl": "https://www.bobbibrown.co.kr/product/14013/7748/skincare/cleansers-toners/-125ml-fy24-reno",
+          "sourceProductId": "7748",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        },
+        {
+          "id": "listed:09a77c626d324604f9d175b8",
+          "name": "바비브라운 스킨 모이스춰 솔루션",
+          "brand": "바비브라운",
+          "brandAlias": "BOBBI BROWN",
+          "category": "serum",
+          "volume": "14ml",
+          "listingUrl": "https://www.bobbibrown.co.kr/product/14015/116664/skincare/serums-treatment/-14ml",
+          "sourceProductId": "116664",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        },
+        {
+          "id": "listed:2614b6c14ace00cb1a479711",
+          "name": "바비브라운 비타민 인리치드 스무딩 세럼",
+          "brand": "바비브라운",
+          "brandAlias": "BOBBI BROWN",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.bobbibrown.co.kr/product/14015/124182/skincare/serums-treatment/--30ml",
+          "sourceProductId": "124182",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        }
+      ],
+      "identityPending": [
+        {
+          "sourceProductId": "109942",
+          "sourceUrl": "https://www.bobbibrown.co.kr/product/14006/109942/skincare/--50ml",
+          "checkedAt": "2026-12-06",
+          "status": "domestic_sku_identity_pending",
+          "observation": "공식 상품명과 구매 선택은 50ml, 동일 URL의 상세 고시 용량은 30ml. 현재 검색 등록 없음. 50ml 포장 또는 정정 고시와 사용 단계 확인 후 판단."
+        },
+        {
+          "id": "listed:6ec96baf440b707f926e893d",
+          "sourceProductId": "77812",
+          "sourceUrl": "https://www.bobbibrown.co.kr/product/14008/77812/skincare/eye-care/-",
+          "existingListingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000156837",
+          "checkedAt": "2026-12-06",
+          "observation": "검색 분류는 보습제, 공식 분류와 상세 설명은 15ml 눈가용 프라이머. 기존 정확 검색 및 저장 루틴 복원 확인. 새 등록 대상에서 제외하고 분류 재대조 대기."
+        }
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "sourceProductId": "109942",
+          "sourceUrl": "https://www.bobbibrown.co.kr/product/14006/109942/skincare/--50ml",
+          "checkedAt": "2026-12-06",
+          "status": "domestic_sku_identity_pending",
+          "observation": "공식 상품명과 구매 선택은 50ml, 동일 URL의 상세 고시 용량은 30ml. 현재 검색 등록 없음. 50ml 포장 또는 정정 고시와 사용 단계 확인 후 판단."
+        }
+      ],
+      "unconfirmedScope": [
+        "허용 국내 유통처 전체 상품 페이지",
+        "미스트 50ml와 상세 고시 30ml 동일성",
+        "기존 아이 베이스의 범위 분류"
+      ]
+    },
+    "바엘": {
+      "brand": "바엘",
+      "aliases": [
+        "BAELL"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 613,
+        "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be",
+        "status": "open_ci_pending",
+        "localSearchTestCount": 43,
+        "localBuild": "success"
+      },
+      "categories": {
+        "cleanser": "파로 진정 폼 150ml 본품 37 확인. 별도 SKU 38 30ml도 판매 상세에 표시되나 동일명 소용량으로 증분 등록 보류.",
+        "toner": "파로 광채 버블 에센스토너 150ml SKU 39. 30ml SKU 56 별도 기록. 진정 패드 팩은 공식 스킨팩 용도.",
+        "serum": "22, 23 공식 50ml는 올리브영 기존 두 ID 유지. 19, 25는 같은 이름의 20ml. 83은 공식 시크릿 링크 동일명 상품.",
+        "moisturizer": "59 광채 크림 및 91 진정 크림 70ml 본품 확인. 60·82의 동명 20ml 소용량은 별도 기록."
+      },
+      "sources": [
+        {
+          "url": "https://www.baell.kr/category/all/45/",
+          "scope": "공식 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            18
+          ]
+        },
+        {
+          "url": "https://www.baell.kr/product/list.html?cate_no=44",
+          "scope": "공식 Shop 전체",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            18
+          ]
+        },
+        {
+          "url": "https://www.baell.kr/category/skin-care/46/",
+          "scope": "공식 Skin Care",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            12
+          ]
+        },
+        {
+          "url": "https://www.baell.kr/category/cleansing/55/",
+          "scope": "공식 Cleansing",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://www.baell.kr/sitemap.xml",
+          "scope": "공식 사이트맵",
+          "status": "checked",
+          "httpStatus": 200,
+          "publishedUrls": 23,
+          "note": "공식 전체에는 사이트맵에 미표시된 SKU 91도 있음."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006551",
+          "scope": "올리브영 기존 광채 크림 앰플 단품",
+          "status": "product_detail_checked",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006552",
+          "scope": "올리브영 기존 진정 앰플 단품",
+          "status": "product_detail_checked",
+          "httpStatus": 200
+        }
+      ],
+      "existingLookupIds": [
+        "listed:caf420d97f559c42ba00ea4a",
+        "listed:d3efc89158c24a2639f26733"
+      ],
+      "candidates": [
+        {
+          "id": "listed:3d1368b02876dc43c21a7d4c",
+          "name": "바엘 파로 진정 클렌징 폼",
+          "brand": "바엘",
+          "brandAlias": "BAELL",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.baell.kr/product/detail.html?product_no=37",
+          "sourceProductId": "37",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        },
+        {
+          "id": "listed:c2cc475e00b45524fd61fc3d",
+          "name": "바엘 파로 광채 버블 에센스토너",
+          "brand": "바엘",
+          "brandAlias": "BAELL",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://www.baell.kr/product/detail.html?product_no=39",
+          "sourceProductId": "39",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        },
+        {
+          "id": "listed:526e61ff554e6d44b12c3f06",
+          "name": "바엘 파로 광채 크림",
+          "brand": "바엘",
+          "brandAlias": "BAELL",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "listingUrl": "https://www.baell.kr/product/detail.html?product_no=59",
+          "sourceProductId": "59",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        },
+        {
+          "id": "listed:97ab64ba88beabfa0c810ab1",
+          "name": "바엘 파로 진정 크림",
+          "brand": "바엘",
+          "brandAlias": "BAELL",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "listingUrl": "https://www.baell.kr/product/detail.html?product_no=91",
+          "sourceProductId": "91",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "in_stock_official_structured_offer",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 613,
+          "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be"
+        }
+      ],
+      "identityPending": [
+        {
+          "sourceProductId": "28",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=28",
+          "checkedAt": "2026-12-06",
+          "status": "facial_category_pending",
+          "observation": "공식 상세 팁은 얼굴 부위에 붙이는 스킨팩 용도. 토너 단계 사용 근거 미확인으로 150매 패드 팩 신규 등록 대기."
+        },
+        {
+          "sourceProductId": "38",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=38",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "37",
+          "status": "size_or_duplicate_pending",
+          "observation": "공식 별도 소용량. 동일 제품 여부 및 기획·정규 본품 구분 재확인."
+        },
+        {
+          "sourceProductId": "56",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=56",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "39",
+          "status": "size_or_duplicate_pending",
+          "observation": "공식 별도 소용량. 동일 제품 여부 및 기획·정규 본품 구분 재확인."
+        },
+        {
+          "sourceProductId": "19",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=19",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "22",
+          "status": "size_or_duplicate_pending",
+          "observation": "공식 별도 소용량. 동일 제품 여부 및 기획·정규 본품 구분 재확인."
+        },
+        {
+          "sourceProductId": "25",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=25",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "23",
+          "status": "size_or_duplicate_pending",
+          "observation": "공식 별도 소용량. 동일 제품 여부 및 기획·정규 본품 구분 재확인."
+        },
+        {
+          "sourceProductId": "60",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=60",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "59",
+          "status": "size_or_duplicate_pending",
+          "observation": "공식 별도 소용량. 동일 제품 여부 및 기획·정규 본품 구분 재확인."
+        },
+        {
+          "sourceProductId": "82",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=82",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "91",
+          "status": "size_or_duplicate_pending",
+          "observation": "공식 별도 소용량. 동일 제품 여부 및 기획·정규 본품 구분 재확인."
+        },
+        {
+          "sourceProductId": "83",
+          "sourceUrl": "https://www.baell.kr/product/detail.html?product_no=83",
+          "checkedAt": "2026-12-06",
+          "possibleCanonicalSourceProductId": "22",
+          "status": "size_or_duplicate_pending",
+          "observation": "동명·동일 용량 시크릿 링크. 일반 판매 본품과 관계 재확인."
+        }
+      ],
+      "unconfirmedScope": [
+        "허용 국내 유통처의 브랜드 전체",
+        "소용량의 처방·버전 동일성",
+        "패드 팩 분류"
+      ]
     }
   },
   "publication": {
@@ -45438,7 +45877,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-05T21:00:35.591Z",
+    "lastProductionRequestCheckAt": "2026-12-05T21:48:18.360Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "969e85f93207988ee590502eda89a97fcc530143",
@@ -45470,7 +45909,7 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-05T21:00:35.591Z",
+      "checkedAt": "2026-12-05T21:48:18.360Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -45479,15 +45918,15 @@
       "slotStartedAt": "2026-12-05T19:15:00.000Z",
       "status": "quota_wait_no_request",
       "exactEarlierMainWorkflow": {
-        "commit": "77ce8ee36361f6e77ccd295ef1d1bb6e005dec5d",
-        "runId": 47567942678,
+        "commit": "f3b020333f92ea3864df91dabec9916925d77e9b",
+        "runId": 47568621219,
         "status": "success",
         "build": "success"
       },
       "mergedMainWorkflow": {
         "commit": "f3b020333f92ea3864df91dabec9916925d77e9b",
         "runId": 47568621219,
-        "status": "in_progress"
+        "status": "success"
       },
       "knownFormulaActivationComparison": {
         "baselineCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -45507,49 +45946,32 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "바버",
-      "바버501"
+      "바비브라운",
+      "바엘"
     ],
-    "newCandidates": 5,
-    "eligibleCandidates": 5,
-    "identityPending": 6,
-    "pr": 612,
-    "prHead": "de02f78322a33ad32fb2f0cf1ae4fe18c034ba16",
-    "ciStatus": "success",
-    "merged": 12,
-    "mergedPr": 606,
-    "mergeCommit": "f3b020333f92ea3864df91dabec9916925d77e9b",
+    "revisitedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 8,
+    "eligibleCandidates": 8,
+    "pr": 613,
+    "prHead": "6e2569c4ab6b5afeb6fe067753c5d5662f76a1be",
+    "ciStatus": "in_progress",
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "바비브라운",
-    "checkedPercent": 34.5,
+    "nextBrandKey": "바이오더마",
+    "checkedPercent": 34.9,
     "checkedQueueCommit": "f3b020333f92ea3864df91dabec9916925d77e9b",
     "newNormalizedBrands": 0,
-    "localSearchTestCount": 38,
+    "localSearchTestCount": 43,
     "localBuild": "success",
     "blockedSources": [
       {
-        "brand": "바버",
-        "source": "https://www.ineltree.co.kr/sitemap.xml",
-        "status": 500
-      },
-      {
-        "brand": "바버501",
-        "source": "https://barber501.com/product/detail.html?product_no=24",
-        "status": 404
+        "brand": "바비브라운",
+        "source": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002693",
+        "status": "public_brand_shell_without_complete_product_pages"
       }
     ],
-    "revisit": {
-      "bioturm": "앞선 Face Care 119 마지막 페이지 및 PR #400 2종 등록 확인. 새 공개 국내 유통처 범위 미확인.",
-      "missha": "공개 에이블샵과 올리브영 브랜드관 단서 재확인에서 새 국내 단품 상세 근거 없음."
-    },
-    "rawNewCatalogIdsVsProduction": 119,
-    "queueMembershipNote": "최신 main에 등록된 정규화 브랜드만 분모·분자에 반영. 원장의 과거 궁중비책 기록은 진행률에서 제외.",
-    "regressionRunId": 47568039069,
-    "mergedCurrentCandidates": 5,
-    "mergedPreviousCandidates": 7,
-    "mergedPrs": [
-      606,
-      612
-    ]
+    "rawNewCatalogIdsVsProduction": 119
   }
 }
