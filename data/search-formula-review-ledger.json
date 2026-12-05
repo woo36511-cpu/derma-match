@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T23:46:16.512Z",
+  "updatedAt": "2026-12-05T23:49:08.031Z",
   "catalogCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aprilskin:1373",
@@ -16394,7 +16394,30 @@
       "localSearchAndFormulaTests": 239,
       "localBuild": "success",
       "checkedHead": "47e4d6e8d08a6630a1978d1fce0005ee6eaa8e1e",
-      "status": "pending"
+      "status": "pending",
+      "localPublisherAndOfficialCatalogTests": 69,
+      "regressionRunId": 47584060680,
+      "publicationReplayRunId": 47584060640
+    },
+    "inventory": {
+      "baseCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
+      "base": {
+        "searchEligible": 8338,
+        "verifiedInMain": 312,
+        "pendingInMain": 8026
+      },
+      "proposal": {
+        "searchEligible": 8338,
+        "verifiedInMain": 316,
+        "pendingInMain": 8022
+      },
+      "previousComparableCommit": "44bb98a5340fa1743dc786b9e60082f8a7fdade3",
+      "previousComparable": {
+        "searchEligible": 8314,
+        "verifiedInMain": 312,
+        "pendingInMain": 8002
+      },
+      "method": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교."
     }
   },
   "mergeCommit": "44bb98a5340fa1743dc786b9e60082f8a7fdade3",
@@ -18255,6 +18278,54 @@
       "previousArchiveIncidentIdsNewlyAffected": [],
       "readOnlyReplayWorkflowRunId": 47555704562,
       "readOnlyReplayConclusion": "success"
+    },
+    "catalogVolumeEligibility": {
+      "firstObservedAt": "2026-12-05T23:49:08.031Z",
+      "observedMain": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
+      "byCategory": {
+        "cleanser": {
+          "eligible": 1813,
+          "verified": 84,
+          "officialWithoutVolume": 202,
+          "officialUnsupportedVolume": 27,
+          "volumeProblemWithStoredFormula": 0
+        },
+        "toner": {
+          "eligible": 1428,
+          "verified": 34,
+          "officialWithoutVolume": 229,
+          "officialUnsupportedVolume": 115,
+          "volumeProblemWithStoredFormula": 0
+        },
+        "serum": {
+          "eligible": 2416,
+          "verified": 70,
+          "officialWithoutVolume": 354,
+          "officialUnsupportedVolume": 1,
+          "volumeProblemWithStoredFormula": 0
+        },
+        "moisturizer": {
+          "eligible": 2267,
+          "verified": 100,
+          "officialWithoutVolume": 284,
+          "officialUnsupportedVolume": 2,
+          "volumeProblemWithStoredFormula": 0
+        },
+        "sunscreen": {
+          "eligible": 414,
+          "verified": 24,
+          "officialWithoutVolume": 151,
+          "officialUnsupportedVolume": 0,
+          "volumeProblemWithStoredFormula": 0
+        }
+      },
+      "missingVolume": 1220,
+      "unsupportedVolumeFormat": 145,
+      "storedFormulaWithVolumeIssue": 0,
+      "sourceScope": "공식 HTTPS 상세 연결이 있고 해외 전용으로 명시되지 않은 분류별 검색 ID 중 기존 범위 제외 적용. 판매처 전용과 목록 수준 수치 제외.",
+      "observedImpact": "PR에 포함한 네 상품에서 고시 원문이 있어도 카탈로그의 기존 용량 칸이 비어 실제 조회에 실패하는 것을 회귀 테스트로 재현. 기존 공식 상세와 ID·용도를 대조하고 숫자 ml·g 규격을 기입하여 네 건 조회를 검증. 전체 수치는 용량 보완 대상이며 전성분을 찾을 수 있는 건수는 미확인.",
+      "nextAction": "기존 공식몰 수집 경로에서 국내 본품의 구조화된 표시 중량·용량을 같은 ID에 쓰는 방식을 브랜드별로 재사용한다. 매수는 증빙에 보존하고, ml·g 고시가 확인되는 항목부터 채우며 리필·세트·리뉴얼은 별도 대조.",
+      "firstCorrectedPr": "https://github.com/woo36511-cpu/derma-match/pull/616"
     }
   },
   "pendingPublication": {
