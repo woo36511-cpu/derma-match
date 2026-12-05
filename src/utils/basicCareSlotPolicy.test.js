@@ -72,3 +72,18 @@ test("same-slot comparison excludes other product groups and keeps cleanser perf
  const t=compareBasicCareRecommendations({slot:"toner",newOptions:rows,context:{finishPreference:"rich"}});
  expect(t.map(x=>x.id)).toEqual(["t"]);expect(t[0].comparison).toBe("matches");
 });
+
+// Explicit special-use cues and no-rinse statements must not pass just because
+// the ordinary cleansing or hydration label was also present.
+test("special-use directions, functional labels and spicule signals fail closed",async()=>{
+ const {f,e,r}=await fixture("cleanser");
+ const pass={slot:"cleanser",record:r,formula:f,evidence:e,directions:e.facts.useDirections.value,now};
+ expect(expandedBasicCareGate(pass)).toBe(true);
+ for(const variant of [
+ {...pass,directions:"얼굴에 물로 마사지하며 헹굴 필요 없이 닦아냅니다"},
+ {...pass,directions:"물로 헹굼. 팩으로 사용 가능"},
+ {...pass,evidence:{...e,observations:{officialFunctionality:"미백 기능성"}}},
+ {...pass,formula:{...f,ingredients:[...f.ingredients,"하이드롤라이즈드해면"]}},
+ {...pass,formula:{...f,name:"스피큘 젤 클렌저"}}
+ ])expect(expandedBasicCareGate(variant)).toBe(false);
+});
