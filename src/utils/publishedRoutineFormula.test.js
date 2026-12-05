@@ -28,17 +28,15 @@ function withVerifiedOrArchivedFixture(id, callback) {
   }
 }
 
-const verifiedFixtureEach = cases => (title, callback) => test.each(cases)(title, (id, ...args) =>
-  withVerifiedOrArchivedFixture(id, () => callback(id, ...args)));
+const verifiedFixtureEach = cases => (title, callback) =>
+  test.each(cases.map(([id, ...args]) => [title.replace("%s", id), id, ...args]))("%s", (_title, id, ...args) =>
+    withVerifiedOrArchivedFixture(id, () => callback(id, ...args)));
 
 test("review-only archive is never used by active formula or qualification lookup", () => {
   for (const [id, row] of Object.entries(recheckArchive.products)) {
     expect(row.eligibility).toBe("review_only");
-    if (row.currentlyActive) {
-      expect(publishedFormulas[id]).toBeDefined();
-      continue;
-    }
-    expect(publishedFormulas[id]).toBeUndefined();
+    expect(publishedFormulas[id] !== undefined).toBe(row.currentlyActive);
+    if (row.currentlyActive) continue;
     const historical = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
     const product = getRoutineLookupProduct(id);
     if (!product) continue;
@@ -475,6 +473,10 @@ verifiedFixtureEach([
   ["lookup:aplb:259","cleanser","105ml",28,"가지열매추출물",false],
   ["lookup:aplb:261","cleanser","160ml",28,"가지열매추출물",false],
   ["lookup:aplb:262","toner","100ml",31,"가지열매추출물",true],
+  ["lookup:aplb:269","serum","40ml",40,"소듐디엔에이 (1,000ppt)",true],
+  ["lookup:aplb:270","serum","40ml",42,"에스에이치-올리고펩타이드-1 (1,000ppt)",true],
+  ["lookup:aplb:271","moisturizer","55ml",44,"에스에이치-올리고펩타이드-1 (1,000ppt)",true],
+  ["lookup:aplb:272","serum","40ml",40,"가지열매추출물",true],
   ["lookup:aplb:265","sunscreen","40ml",58,"소듐아세틸레이티드하이알루로네이트",true],
   ["lookup:aplb:266","sunscreen","40ml",54,"소듐아세틸레이티드하이알루로네이트",true],
   ["lookup:aplb:268","moisturizer","55ml",42,"소듐디엔에이 (1,000ppt)",true],
