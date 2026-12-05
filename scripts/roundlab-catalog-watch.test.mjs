@@ -42,3 +42,20 @@ test("official detail image changes are tracked without treating them as verifie
   assert.equal(product.detailImages.length, 1);
   assert.deepEqual(after.events, [{ id: "lookup:roundlab:22", type: "detail_images_changed" }]);
 });
+
+test("explicit repeated official label-value pairs in tables and definition lists are supported", () => {
+  const product = {name:"라운드랩 독도 토너",volume:"200ml"};
+  const table = '<table><tr><th>제품명</th><td>독도 토너</td><th>내용물의 용량 또는 중량</th><td>200 ml</td></tr><tr><th>전성분</th><td>'+initial+'</td></tr></table>';
+  const dl = '<dl><dt>제품명</dt><dd>독도 토너</dd><dt>용량</dt><dd>200ml</dd><dt>전성분</dt><dd>'+initial+'</dd></dl>';
+  for (const html of [table,dl]) {
+    assert.deepEqual(readRoundLabFormula(html,product)?.ingredients,initial.split(", "));
+    assert.equal(readRoundLabFormula(html,{...product,volume:"150ml"}),null);
+    assert.equal(readRoundLabFormula(html.replace("전성분","주요성분"),product),null);
+    assert.equal(readRoundLabFormula(html+'<table><tr><th>전성분</th><td>정제수, 에탄올, 글리세린, 판테놀, 베타인</td></tr></table>',product),null);
+  }
+});
+test("malformed multi-field cells do not imply an official ingredient disclosure", () => {
+  const product={name:"라운드랩 독도 토너",volume:"200ml"};
+  const invalid='<table><tr><th>제품명</th><td>독도 토너</td><td>용량</td><td>200ml</td><th>전성분</th><td>'+initial+'</td></tr></table>';
+  assert.equal(readRoundLabFormula(invalid,product),null);
+});

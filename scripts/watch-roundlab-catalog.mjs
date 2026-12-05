@@ -38,19 +38,32 @@ function getDetailImages(html) {
   return [...images].slice(0, 40);
 }
 
+// Read explicitly paired fields, including multi-field tables and repeated dt/dd groups.
+// Do not infer fields from arbitrary marketing text or merge ambiguous declarations.
 export function readOfficialProductFields(html) {
   const fields = new Map();
-  for (const row of walk(parse5.parse(html))) {
-    const [label, value, extra] = (row.childNodes ?? []).filter(node =>
-      row.nodeName === "tr" ? ["th", "td"].includes(node.nodeName) : row.nodeName === "dl" && ["dt", "dd"].includes(node.nodeName));
-    if (!label || !value || extra) continue;
+  function record(label,value) {
     const key = normalize(text(label)).replace(/\s/gu, "");
+    if (!key) return;
     const values = fields.get(key) ?? new Set();
     values.add(normalize(text(value)));
     fields.set(key, values);
   }
+  for (const row of walk(parse5.parse(html))) {
+    const tags = row.nodeName === "tr" ? ["th", "td"] : row.nodeName === "dl" ? ["dt", "dd"] : null;
+    if (!tags) continue;
+    const cells = (row.childNodes ?? []).filter(node => tags.includes(node.nodeName));
+    if (!cells.length || cells.length % 2) continue;
+    // Preserve the previous two-cell table behavior; larger rows must alternate semantic labels/values.
+    if (row.nodeName === "tr" && cells.length === 2) {
+      record(...cells);
+    } else if (cells.every((cell,i) => cell.nodeName === tags[i%2])) {
+      for (let i=0;i<cells.length;i+=2) record(cells[i],cells[i+1]);
+    }
+  }
   return fields;
 }
+
 function oneField(fields, pattern) {
   const values = new Set([...fields].filter(([key]) => pattern.test(key)).flatMap(([, set]) => [...set]));
   return values.size === 1 ? [...values][0] : "";

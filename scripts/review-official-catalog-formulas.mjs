@@ -193,6 +193,35 @@ export function analyzeOfficialFormula(html, product) {
   return { status: "formula_analysis_ready_for_review", ...formula, ingredientSignals, productFitReview };
 }
 
+// Explicit ingredient-label images only. These are review leads, never verified formulas.
+// Do not fetch additional URLs here; the reviewer must check source policy and exact identity first.
+export function ingredientImageReviewLeads(html, product) {
+  let page;
+  try { page = new URL(product.officialUrl); } catch { return []; }
+  if (page.protocol !== "https:" || page.username || page.password || page.port) return [];
+  const tree = parse5.parse(html);
+  const attr=(node,key)=>node?.attrs?.find(a=>a.name===key)?.value;
+  const nodeText=node=>[...descendants(node)].filter(n=>n.nodeName==="#text").map(n=>n.value).join("").replace(/\s/gu,"");
+  const candidates=new Set();
+  for(const row of descendants(tree)){
+    if(!["tr","dl"].includes(row.nodeName))continue;
+    const tags=row.nodeName==="tr"?["th","td"]:["dt","dd"];
+    const cells=(row.childNodes??[]).filter(n=>tags.includes(n.nodeName));
+    if(cells.length%2)continue;
+    for(let i=0;i<cells.length;i+=2){
+      if(!/^(?:전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u.test(nodeText(cells[i])))continue;
+      for(const img of descendants(cells[i+1])){
+        if(img.nodeName!=="img")continue;
+        try{
+          const u=new URL(attr(img,"ec-data-src")??attr(img,"data-src")??attr(img,"src"),page);
+          if(u.protocol==="https:"&&!u.username&&!u.password&&!u.port&&u.origin===page.origin&&/\.(?:png|jpe?g|webp)$/iu.test(u.pathname))candidates.add(u.href);
+        }catch{/* not a reviewable link */}
+      }
+    }
+  }
+  return [...candidates].slice(0,10);
+}
+
 export async function reviewOfficialFormulaPage(html, product, saved, robots, readImage) {
   const result = analyzeOfficialFormula(html, product);
   const image = saved?.officialIngredientImage;
@@ -382,8 +411,13 @@ async function main(source, output, previousPath) {
       const robots = allowed.get(url.origin);
       if (/^\s*(?:user-agent|sitemap)\s*:/im.test(robots) && allowsPublicCatalogPath(robots, url.pathname + url.search)) {
         await new Promise(resolve => setTimeout(resolve, 5000));
-        result = await reviewOfficialFormulaPage(await readSource(url.href), product, verified[product.id],
+        const html = await readSource(url.href);
+        result = await reviewOfficialFormulaPage(html, product, verified[product.id],
           robots, imageUrl => readSource(imageUrl, "buffer"));
+        if (result.status === "full_formula_or_identity_unconfirmed") {
+          const imageReviewLeads = ingredientImageReviewLeads(html, product).filter(link => allowsPublicCatalogPath(robots, new URL(link).pathname + new URL(link).search));
+          if (imageReviewLeads.length) result = { ...result, imageReviewLeads, imageEvidenceStatus: "unverified_manual_review_only" };
+        }
       }
     } catch { /* Retry unavailable pages on their next turn. */ }
     const lastFormulaHash = reports.get(product.id)?.lastFormulaHash;
