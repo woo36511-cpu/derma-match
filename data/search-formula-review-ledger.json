@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T17:48:50.000Z",
+  "updatedAt": "2026-12-05T17:51:12.000Z",
   "catalogCommit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:298",
@@ -15567,8 +15567,84 @@
       "localQualificationAndPublisherTestsPassed": 41,
       "localExactSearchAndFormulaLookupPassed": 8,
       "localBuild": "success",
-      "githubStatus": "pending",
-      "verificationCommit": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+      "githubStatus": "full_regression_pending",
+      "verificationCommit": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50",
+      "latestGitHubRuns": [
+        {
+          "id": 47550100233,
+          "name": "Serial evidence three batches verification",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100176,
+          "name": "Basic care approval contract review",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100206,
+          "name": "Serial Bioderma evidence verification",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100201,
+          "name": "Product and app regression checks",
+          "event": "pull_request",
+          "status": "in_progress",
+          "conclusion": null,
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100172,
+          "name": "Serial Manyo evidence verification",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100292,
+          "name": "Qualification evidence dry run",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        }
+      ],
+      "latestJobs": [
+        {
+          "name": "discovery-review-queue",
+          "status": "completed",
+          "conclusion": "success",
+          "build": []
+        },
+        {
+          "name": "react-regression (adaptive-survey)",
+          "status": "in_progress",
+          "conclusion": null,
+          "build": []
+        },
+        {
+          "name": "react-regression (app)",
+          "status": "in_progress",
+          "conclusion": null,
+          "build": []
+        },
+        {
+          "name": "react-regression (remaining)",
+          "status": "in_progress",
+          "conclusion": null,
+          "build": []
+        }
+      ]
     },
     "priorityGroups": [
       "cleanser",
@@ -17342,31 +17418,37 @@
           "safeRepair": "Keep the full-map invariant across the two immutable Manyo publication commits. Keep both Manyo live formula hashes and the original reconciliation, unrelated outcomes and approval assertions. Verify the scoped fixture change independently before rerunning the complete CI of #601."
         },
         "restorationReplay": {
-          "sourceAttemptedAt": "2026-12-05T15:30:24.632Z",
+          "sourceReportAttemptedAt": "2026-12-05T15:30:24.632Z",
           "activeBefore": 233,
-          "activeAfter": 239,
-          "newlyDeactivated": 0,
-          "recoveredLookupIds": [
+          "activeAfter": 241,
+          "newlyInactiveIds": [],
+          "reactivatedLookupIds": [
             "lookup:aplb:293",
             "lookup:aplb:295",
             "lookup:logicallyskin:48",
             "lookup:aestura:1012",
             "lookup:aestura:1111",
-            "lookup:beplain:43"
+            "lookup:beplain:43",
+            "lookup:aplb:297",
+            "lookup:aplb:298"
           ]
         },
         "localBuildPassedOnEquivalentFormulaData": true,
         "activeBefore": 233,
         "previousGateDisposition": {
-          "status": "interval_main_update_resolved_prior_manyo_gate_locally",
+          "status": "resolved_on_current_pr_head",
           "priorCandidateSha": "65970b1ce15520fdc4f225aae5903ff52b1749e1",
           "priorFailureRunId": 47546424548,
           "checkedMain": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
           "changedTestCommit": "d9ded5a",
           "localPassingTests": 41,
-          "unchangedEvidenceAndApprovalCriteria": true
+          "unchangedEvidenceAndApprovalCriteria": true,
+          "passingRunId": 47550100172,
+          "passingHead": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50",
+          "userActionRequired": false
         },
-        "localBuildPassed": true
+        "localBuildPassed": true,
+        "qualificationDryRunId": 47550100292
       },
       "failedRecheckReasons": {
         "identity_fields_missing_or_unparseable": 62,
@@ -17394,13 +17476,89 @@
     "status": "open_ci_pending_on_latest_main",
     "checkedAt": "2026-12-05T17:48:50.000Z",
     "mergeMethod": "merge",
-    "ciCheckedAt": "2026-12-05T17:13:43.000Z",
+    "ciCheckedAt": "2026-12-05T17:51:12.000Z",
     "ci": {
       "localQualificationAndPublisherTestsPassed": 41,
       "localExactSearchAndFormulaLookupPassed": 8,
       "localBuild": "success",
-      "githubStatus": "pending",
-      "verificationCommit": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+      "githubStatus": "full_regression_pending",
+      "verificationCommit": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50",
+      "latestGitHubRuns": [
+        {
+          "id": 47550100233,
+          "name": "Serial evidence three batches verification",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100176,
+          "name": "Basic care approval contract review",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100206,
+          "name": "Serial Bioderma evidence verification",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100201,
+          "name": "Product and app regression checks",
+          "event": "pull_request",
+          "status": "in_progress",
+          "conclusion": null,
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100172,
+          "name": "Serial Manyo evidence verification",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        },
+        {
+          "id": 47550100292,
+          "name": "Qualification evidence dry run",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "c3a40c6b25ebc02da0fd809074f7a97ed48e5f50"
+        }
+      ],
+      "latestJobs": [
+        {
+          "name": "discovery-review-queue",
+          "status": "completed",
+          "conclusion": "success",
+          "build": []
+        },
+        {
+          "name": "react-regression (adaptive-survey)",
+          "status": "in_progress",
+          "conclusion": null,
+          "build": []
+        },
+        {
+          "name": "react-regression (app)",
+          "status": "in_progress",
+          "conclusion": null,
+          "build": []
+        },
+        {
+          "name": "react-regression (remaining)",
+          "status": "in_progress",
+          "conclusion": null,
+          "build": []
+        }
+      ]
     },
     "initialHeadCi": {
       "validationRunId": 47544328252,
