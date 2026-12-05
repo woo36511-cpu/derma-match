@@ -1,0 +1,21 @@
+name: Serial evidence three batches verification
+on:
+  pull_request:
+    paths:
+      - 'src/data/catalogQualificationEvidence.json'
+      - 'src/data/verifiedRoutineFormulas.json'
+      - 'scripts/qualification/serialThreeBatches.test.mjs'
+      - '.github/workflows/serial-three-batches.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/qualification/serialThreeBatches.test.mjs
