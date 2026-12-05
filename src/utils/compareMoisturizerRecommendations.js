@@ -4,6 +4,10 @@ import {getRecommendationBreakdown} from "./recommendationScoring";
 import {basicCareSlots} from "./basicCareSlotPolicy";
 
 const finishes=new Set(["light","medium","rich"]);
+// Mirror the existing recommendation pool's cleanser subcategories. This does
+// not add candidates outside the actual context-compatible pool.
+export const isEstablishedProductInComparisonSlot=(product,slot)=>slot==="cleanser"
+ ?["cleanser","gel_cleanser","cleansing_milk"].includes(product?.category):product?.category===slot;
 // Ingredient presence is comparable when the formula is verified; it is not a potency ranking.
 const relevantIngredient=/^(글리세린|부틸렌글라이콜|프로판다이올|베타인|판테놀|소듐하이알루로네이트|하이알루로닉애씨드|스쿠알란|다이메티콘|미네랄오일|카프릴릭\/카프릭트라이글리세라이드|콜레스테롤|피토스핑고신|세라마이드[\p{L}]+|나이아신아마이드|알란토인)$/u;
 const ingredientsFor=p=>[...new Set((Array.isArray(p.fullIngredients)?p.fullIngredients:[]).map(s=>typeof s==="string"?s.normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|%)\)\s*$/iu,""):"").filter(s=>relevantIngredient.test(s)))];
@@ -26,7 +30,7 @@ export function compareBasicCareRecommendations({routine,newOptions=[],context={
  const seen=new Set(), rows=[];
  const avoids=id=>context.ownedProductIds?.has(id)||context.personalProductFeedback?.avoided?.has(id)||context.reactionProductId===id;
  for(const p of existing){
-  if(seen.has(String(p.id))||p.category!==slot||avoids(p.id)||p.legacyLookupIds?.some(avoids)||!getProductEvidenceStatus(p).eligible||!isProductAllowedForContext(p,slot,context)||
+  if(seen.has(String(p.id))||!isEstablishedProductInComparisonSlot(p,slot)||avoids(p.id)||p.legacyLookupIds?.some(avoids)||!getProductEvidenceStatus(p).eligible||!isProductAllowedForContext(p,slot,context)||
    (context.isSensitive===true&&!p.sensitivitySafe))continue;
   seen.add(String(p.id));for(const id of p.legacyLookupIds??[])seen.add(String(id));
   const scored=scoreFor(p,context,slot);
