@@ -6,7 +6,7 @@ const [reportPath, catalogPath = "src/data/routineLookupExpansion.json",
   outputPath = "src/data/verifiedRoutineFormulas.json"] = process.argv.slice(2);
 if (!reportPath) throw new Error("Provide an official formula review report");
 const read = async path => JSON.parse(await readFile(path, "utf8"));
-const archivePath = process.env.ROUTINE_FORMULA_RECHECK_ARCHIVE;
+const archivePath = process.env.ROUTINE_FORMULA_RECHECK_ARCHIVE || (resolve(outputPath) === resolve("src/data/verifiedRoutineFormulas.json") ? "src/data/formulaRecheckArchive.json" : null);
 if (archivePath && resolve(archivePath) === resolve(outputPath)) throw new Error("Archive must be separate from live formulas");
 const archive = archivePath ? await read(archivePath).catch(error => {
   if (error.code === "ENOENT") return { schemaVersion: 1, purpose: "review_only_not_recommendation", products: {} };
@@ -64,7 +64,8 @@ if (archive) {
     const row = archive.products[id] ??= { eligibility: "review_only", versions: {} };
     row.versions[hash] ??= { previousVerified: saved };
     const reason = excluded.has(id) ? "excluded_or_discontinued" : !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" : review?.status ?? "identity_or_evidence_unconfirmed";
-    row.latestRecheck = { reason, attemptedAt: review?.attemptedAt ?? null, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash };
+    const attemptedAt = [review?.attemptedAt, report.checkedAt, saved.checkedAt].filter(value => Number.isFinite(Date.parse(value))).sort((a,b) => Date.parse(b)-Date.parse(a))[0] ?? null;
+    row.latestRecheck = { reason, attemptedAt, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash };
   }
   for (const [id, row] of Object.entries(archive.products)) {
     row.currentlyActive = Object.hasOwn(formulas, id);

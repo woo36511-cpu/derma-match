@@ -1,9 +1,55 @@
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import publishedFormulas from "../data/verifiedRoutineFormulas.json";
+import recheckArchive from "../data/formulaRecheckArchive.json";
+import { qualifyCatalogProducts } from "./catalogQualification";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRoutineReview";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
+
+// Keep exact historical fixture assertions, but never treat a review-only record as live evidence.
+function withVerifiedOrArchivedFixture(id, callback) {
+  if (Object.hasOwn(publishedFormulas, id)) return callback();
+  const row = recheckArchive.products[id];
+  expect(row).toBeDefined();
+  expect(row).toMatchObject({ eligibility: "review_only", currentlyActive: false });
+  expect(row.latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
+  const historical = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, name: historical.name, volume: historical.volume, category: historical.category, officialUrl: historical.sourceUrl });
+  // Check production lookup with the real active map before exercising old fixture assertions.
+  expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
+  // Test-only injection: verify historical formula invariants without publishing it.
+  publishedFormulas[id] = historical;
+  try { return callback(); }
+  finally {
+    delete publishedFormulas[id];
+    expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
+  }
+}
+
+const verifiedFixtureEach = cases => (title, callback) => test.each(cases)(title, (id, ...args) =>
+  withVerifiedOrArchivedFixture(id, () => callback(id, ...args)));
+
+test("review-only archive is never used by active formula or qualification lookup", () => {
+  for (const [id, row] of Object.entries(recheckArchive.products)) {
+    expect(row.eligibility).toBe("review_only");
+    if (row.currentlyActive) {
+      expect(publishedFormulas[id]).toBeDefined();
+      continue;
+    }
+    expect(publishedFormulas[id]).toBeUndefined();
+    const historical = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
+    const product = getRoutineLookupProduct(id);
+    if (!product) continue;
+    expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
+    const profile = { lookupId: id, name: product.name, brand: product.brand,
+      category: product.category === "moisturizer" ? "cream" : product.category,
+      volume: historical.volume, link: historical.sourceUrl, fullIngredients: historical.ingredients,
+      sunProtection: { spf: "50+", pa: "++++" } };
+    expect(qualifyCatalogProducts([profile], { products: [product] }, publishedFormulas)).toEqual([]);
+  }
+});
 
 test("exact official formulas inform the user's existing routine without assigning a product-fit score", () => {
   const product = getRoutineLookupProduct("lookup:numbuzin:179");
@@ -27,7 +73,7 @@ test("exact official formulas inform the user's existing routine without assigni
   }
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:logicallyskin:48", "70g", "징크옥사이드", false],
   ["lookup:pevonia:616", "15ml", "소듐하이알루로네이트", true],
 ])("the direct domestic disclosure for %s applies only to the matching lookup size", (id, volume, ingredient, hydrationSignal) => {
@@ -41,7 +87,7 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "100ml" }, checkedAt)).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:arencia:78", 40],
   ["lookup:arencia:42", 29],
   ["lookup:arencia:48", 21],
@@ -54,7 +100,7 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "50g" }, Date.parse(formula.checkedAt))).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:roundlab:130", "200ml", 35],
   ["lookup:roundlab:131", "400ml", 19],
   ["lookup:roundlab:202", "200ml", 44],
@@ -75,7 +121,7 @@ test.each([
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:roundlab:200", "150ml", 32],
   ["lookup:roundlab:220", "250ml", 33],
   ["lookup:roundlab:245", "50ml", 35],
@@ -91,7 +137,7 @@ test.each([
   expect(getRankedProductCandidates("cream", 5).map(candidate => candidate.id)).not.toContain(id);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:roundlab:286", "moisturizer", "80ml", 48],
   ["lookup:roundlab:196", "sunscreen", "50ml", 47],
   ["lookup:roundlab:199", "sunscreen", "50ml", 62],
@@ -106,7 +152,7 @@ test.each([
   expect(formula.ingredients).toHaveLength(count);
   expect(readOfficialFormula(null, { ...product, volume: "75ml" }, checkedAt)).toBeNull();
 });
-test.each([
+verifiedFixtureEach([
   ["lookup:roundlab:230", "serum", "50ml", 32, true, "판테놀(2,550ppm)"],
   ["lookup:roundlab:265", "toner", "250ml", 43, true, "판테놀(510 ppm)"],
   ["lookup:cosrx:162", "cleanser", "150ml", 24, false, "살리실릭애씨드"],
@@ -124,7 +170,7 @@ test.each([
   expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:cosrx:249", "cleanser", "150ml", 24, "살리실릭애씨드"],
   ["lookup:cosrx:403", "cleanser", "150ml", 27, "하이알루로닉애씨드(83 ppb)"],
   ["lookup:cosrx:717", "cleanser", "400ml", 16, "나이아신아마이드"],
@@ -142,7 +188,7 @@ test.each([
   expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:cosrx:375", "30ml", 24, "병풀뿌리추출물(8,104ppm)"],
   ["lookup:cosrx:671", "20ml", 43, "소듐하이알루로네이트"],
 ])("the Korean COSRX serum disclosure matches the existing lookup %s", (id, volume, count, marker) => {
@@ -158,7 +204,7 @@ test.each([
   expect(getRankedProductCandidates("serum", 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:cosrx:763", "serum", "20g", 30,"아스코빅애씨드(23%)"],
   ["lookup:cosrx:737", "moisturizer", "20ml", 51,"카프릴릭/카프릭트라이글리세라이드"],
   ["lookup:cosrx:752", "moisturizer", "80ml", 49,"부틸렌글라이콜"],
@@ -177,7 +223,7 @@ test.each([
     .some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:anua:214", "200ml", 22, "에틸헥실팔미테이트"],
   ["lookup:anua:330", "150ml", 32, "1,2-헥산다이올"],
 ])("the Korean Anua cleanser disclosure matches the existing product %s", (id, volume, count, ingredient) => {
@@ -193,7 +239,7 @@ test.each([
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:beplain:43","160ml","cleanser",37],
   ["lookup:anua:463","150ml","cleanser",51],
   ["lookup:anua:389","30g","moisturizer",67],
@@ -207,7 +253,7 @@ test.each([
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:anua:497","200ml","moisturizer",41],
   ["lookup:anua:325","30ml","serum",51],
 ])("the Korean disclosure for %s remains tied to its existing search entry", (id, volume, category, count) => {
@@ -219,7 +265,7 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "1ml" }, Date.parse(formula.checkedAt))).toBeNull();
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
-test.each([
+verifiedFixtureEach([
   ["lookup:skin1004:272", "125ml", 23, "포타슘코코일글리시네이트"],
   ["lookup:skin1004:274", "200ml", 14, "솔베스-30테트라올리에이트"],
   ["lookup:skin1004:290", "125ml", 33, "3-O-에틸아스코빅애씨드"],
@@ -238,7 +284,7 @@ test.each([
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:skin1004:381", "cleanser", "200ml", 46, "테트라소듐글루타메이트다이아세테이트", false],
   ["lookup:skin1004:292", "serum", "100ml", 26, "락토바실러스발효물", true],
   ["lookup:skin1004:417", "toner", "210ml", 33, "사과세포배양추출물", true],
@@ -256,7 +302,7 @@ test.each([
   expect(getRankedProductCandidates(category, 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:skin1004:419", "moisturizer", "75ml", 49, "프랑스해안송껍질추출물", true],
   ["lookup:skin1004:289", "sunscreen", "50ml", 43, "리날룰", false],
   ["lookup:skin1004:321", "sunscreen", "50ml", 35, "아시아틱애씨드", false],
@@ -278,7 +324,7 @@ test("the water-fit sun serum reuses the previously reviewed Korean formula", ()
   expect(publishedFormulas[reviewedSunscreen.id].ingredients).toEqual(reviewedSunscreen.fullIngredients);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:manyo:1867", "400ml", 50, "포타슘하이알루로네이트"],
   ["lookup:manyo:1000000393", "120ml", 47, "에틸헥실글리세린"],
   ["lookup:manyo:1000000395", "200ml", 38, "세라마이드에이피"],
@@ -297,7 +343,7 @@ test.each([
   expect(getRankedProductCandidates("cleanser", 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:manyo:76","50ml",67,"세라마이드이오피"],
   ["lookup:manyo:714","80ml",75,"잔탄검"],
   ["lookup:manyo:1651","50ml",68,"에스에이치-폴리펩타이드-2"],
@@ -316,7 +362,7 @@ test.each([
   expect(getRankedProductCandidates("moisturizer", 5).some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:torriden:136","sunscreen","60ml",51,"말라카이트추출물",false],
   ["lookup:torriden:212","serum","30ml",38,"울금뿌리추출물",true],
   ["lookup:torriden:383","cleanser","120g",51,"말라카이트추출물",false],
@@ -334,7 +380,7 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:torriden:2361","serum","115ml",43,"치자추출물",true],
   ["lookup:torriden:2393","toner","200ml",31,"무화과추출물",true],
   ["lookup:aestura:1117","moisturizer","150ml",38,"올레익애씨드",true],
@@ -413,6 +459,25 @@ test.each([
   ["lookup:aplb:243","serum","40ml",39,"1,2-헥산다이올",true],
   ["lookup:aplb:244","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
   ["lookup:aplb:245","serum","40ml",38,"1,2-헥산다이올",true],
+  ["lookup:aplb:246","moisturizer","55ml",40,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:247","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:248","moisturizer","55ml",40,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:249","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:250","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:251","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:252","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:253","serum","40ml",41,"1,2-헥산다이올",true],
+  ["lookup:aplb:254","moisturizer","55ml",43,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:255","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:256","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:257","serum","40ml",39,"1,2-헥산다이올",true],
+  ["lookup:aplb:258","moisturizer","55ml",41,"다이포타슘글리시리제이트",true],
+  ["lookup:aplb:259","cleanser","105ml",28,"가지열매추출물",false],
+  ["lookup:aplb:261","cleanser","160ml",28,"가지열매추출물",false],
+  ["lookup:aplb:262","toner","100ml",31,"가지열매추출물",true],
+  ["lookup:aplb:265","sunscreen","40ml",58,"소듐아세틸레이티드하이알루로네이트",true],
+  ["lookup:aplb:266","sunscreen","40ml",54,"소듐아세틸레이티드하이알루로네이트",true],
+  ["lookup:aplb:268","moisturizer","55ml",42,"소듐디엔에이 (1,000ppt)",true],
 ])("an official Korean disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
@@ -426,7 +491,7 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:abib:132","cleanser","150ml",20,"에틸헥실글리세린",false],
   ["lookup:abib:133","toner","200ml",23,"파스향나무잎추출물",true],
   ["lookup:abib:142","moisturizer","75ml",40,"블루아가베잎추출물",true],

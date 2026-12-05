@@ -50,7 +50,8 @@ jobs:
           set -euo pipefail
           cp src/data/verifiedRoutineFormulas.json "$RUNNER_TEMP/formula-before.json"
           node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
-          ROUTINE_FORMULA_RECHECK_ARCHIVE="$RUNNER_TEMP/formula-history.json" node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          cp src/data/formulaRecheckArchive.json "$RUNNER_TEMP/formula-history.json"
           node --input-type=module - <<'JS'
           import fs from 'node:fs';
           const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-before.json'));
@@ -75,14 +76,19 @@ jobs:
           fs.writeFileSync(process.env.RUNNER_TEMP+'/formula-recheck-pending.json',JSON.stringify({source:'publication-replay',before:Object.keys(before).length,after:Object.keys(after).length,pending},null,2)+'\n');
           const archive=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-history.json'));
           for(const id of missing){const row=archive.products[id];if(!row||row.currentlyActive||row.eligibility!=='review_only'||!Object.values(row.versions).some(v=>JSON.stringify(v.previousVerified)===JSON.stringify(before[id])))throw new Error('Historical evidence missing: '+id);}
-          if(missing.length) process.exitCode=1;
+          // Expected safety holds are not a data-loss failure once exact historical evidence is verified.
+          // Fail on unrelated disappearance or identity drift; full regression and build still run.
+          if(diagnostics.some(d=>!d.discontinued&&(d.changed.length||d.reviewStatus!=="full_formula_or_identity_unconfirmed"||!d.reviewIdentityMatched))) process.exitCode=1;
           JS
       - name: Formula and catalog regression
         env:
           CI: 'true'
         run: |
           node --test scripts/official-routine-catalog.test.mjs
-          npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/publishedRoutineFormula.test.js
+          npm run test:db
+          npm run test:auth
+          npm test -- --watchAll=false --runInBand
+          npx eslint src --max-warnings 0
           npm run build
       - uses: actions/upload-artifact@v4
         if: always()
