@@ -445,6 +445,16 @@ def hold_recovery_plan(state):
         groups.setdefault(action,[]).append({'id':key,'reason':reason,'attempts':v.get('attempts',0),'identity':v.get('identity',{}),'diagnostic':v.get('diagnostic',{}),'publicationAllowed':False})
     return [{'action':k,'count':len(v),'rows':v} for k,v in sorted(groups.items())]
 
+def product_priority(p):
+    # All four core product groups are equal. Only sunscreen is deferred.
+    category=norm(p.get('category',''))
+    return 1 if category in ('sunscreen','suncream','sunblock','suncare','sun','선크림','자외선차단제') else 0
+
+def prioritized_queue(fresh,retries,needs_repair):
+    # Preserve the existing fresh/retry and ID ordering within each priority.
+    # Existing image repair must not be postponed merely because it is sunscreen.
+    return sorted(fresh+retries,key=lambda p: 0 if needs_repair(p) else product_priority(p))
+
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
     if out==repo or repo in out.parents: raise SystemExit('staging must be outside repo')
@@ -493,7 +503,7 @@ def run_locked(args):
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
     retries=[p for p in queue if state.get(str(p['id']),{}).get('attempts',0)]
     fetch=Fetcher(); count=0; outcomes=Counter(); source_outcomes=Counter(); first_attempts=0; reattempts=0
-    for p in fresh+retries:
+    for p in prioritized_queue(fresh,retries,needs_repair):
         k=str(p['id']); prev=state.get(k,{})
         if not eligible(p): continue
         if prev.get('attempts',0)>=5: continue

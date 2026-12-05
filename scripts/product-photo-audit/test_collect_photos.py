@@ -317,3 +317,15 @@ class HoldRecoveryTests(unittest.TestCase):
         self.assertEqual({r['reason'] for x in plan for r in x['rows']},set(reasons))
         self.assertTrue(all(r['publicationAllowed'] is False for x in plan for r in x['rows']))
         self.assertEqual(next(x for x in plan if x['action']=='find_independently_permitted_exact_sku_source')['count'],3)
+
+
+class ProductPriorityTests(unittest.TestCase):
+    def test_core_categories_equal_and_sunscreen_last(self):
+        core=[{'id':x,'category':x} for x in ('cleanser','toner','serum','moisturizer')]
+        sun={'id':'sun','category':'sunscreen'}
+        self.assertEqual([product_priority(p) for p in core],[0,0,0,0])
+        self.assertEqual(prioritized_queue([sun,*core[:2]],core[2:],lambda p:False),core+[sun])
+    def test_existing_sunscreen_repair_not_deferred(self):
+        a={'id':'a','category':'sunscreen'}
+        b={'id':'b','category':'toner'}
+        self.assertEqual(prioritized_queue([a,b],[],lambda p:p['id']=='a'),[a,b])
