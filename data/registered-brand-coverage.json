@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:12:36.419Z",
+  "updatedAt": "2026-12-05T09:45:29.000Z",
   "baseCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
   "queue": [
     {
@@ -41372,7 +41372,7 @@
     "mainCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
     "newlyMerged": 3,
     "productionVerified": 0,
-    "deploymentStatus": "skipped_existing_request_and_six_hour_interval",
+    "deploymentStatus": "rejected_vercel_daily_quota",
     "newPr": 579,
     "newPrHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
     "newPrStatus": "merged",
@@ -41417,11 +41417,11 @@
       "status": "production_ready_and_search_verified",
       "mainWorkflowRunId": 47468880260
     },
-    "nextProductionEligibleAt": "2026-12-05T08:52:26.452Z",
+    "nextProductionEligibleAt": "2026-12-06T09:45:17.257Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T06:51:38.000Z",
+    "aliasCheckedAt": "2026-12-05T09:45:29.000Z",
     "workflowRunId": 47490742651,
     "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
     "productionFormulaBatchVerified": 51,
@@ -41443,23 +41443,24 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
+    "latestUnpublishedMain": "cda372cd4b5b24cd229381020387030c242a3a5f",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
-      "sha": "c77eea933c1990edbbb7f428ec4c24b54dbb32fa",
+      "sha": "cda372cd4b5b24cd229381020387030c242a3a5f",
       "target": "production",
-      "checkedAt": "2026-12-04T18:45:15.736Z",
-      "requestedAt": "2026-12-04T18:45:07.000Z",
-      "slotStartedAt": "2026-12-04T13:15:00.000Z",
+      "checkedAt": "2026-12-05T09:45:29.000Z",
+      "requestedAt": "2026-12-05T09:45:17.257Z",
+      "slotStartedAt": "2026-12-05T07:15:00.000Z",
       "httpStatus": 402,
       "resource": "api-deployments-free-per-day",
-      "requestId": "iad1:cle1:iad1:sfo1::9z4s9-1796409915736-1444114392c0",
+      "requestId": "iad1:iad1:iad1:sfo1::66sxq-1796463917257-a48d9b0edc5d",
       "retryAfterSeconds": 86400,
-      "nextProductionEligibleAt": "2026-12-05T18:45:15.736Z",
-      "mainWorkflowRunId": 47397261758,
-      "searchCount": 87,
-      "formulaCount": 24,
+      "intervalEligibleAt": "2026-12-05T15:45:17.257Z",
+      "quotaRetryAt": "2026-12-06T09:45:17.257Z",
+      "nextProductionEligibleAt": "2026-12-06T09:45:17.257Z",
+      "mainWorkflowRunId": 47503998650,
+      "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
     "pipelineVerificationIssue": {
@@ -41695,13 +41696,13 @@
       ]
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
-    "nextSixHourIntervalEligibleAt": "2026-12-05T08:52:26.452Z",
-    "newProductionRequested": false,
+    "nextSixHourIntervalEligibleAt": "2026-12-05T15:45:17.257Z",
+    "newProductionRequested": true,
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": {
-      "commit": "f56befed9f053c7371a946833f33d0bfc5494e45",
-      "workflowRunId": 47486763715,
+      "commit": "cda372cd4b5b24cd229381020387030c242a3a5f",
+      "workflowRunId": 47503998650,
       "regression": "success",
       "build": "success"
     },
@@ -41710,7 +41711,45 @@
       "workflowRunId": 47491077431,
       "status": "queued",
       "conclusion": null
-    }
+    },
+    "rejectedAttemptHistory": [
+      {
+        "status": "rejected_vercel_daily_quota",
+        "sha": "c77eea933c1990edbbb7f428ec4c24b54dbb32fa",
+        "target": "production",
+        "checkedAt": "2026-12-04T18:45:15.736Z",
+        "requestedAt": "2026-12-04T18:45:07.000Z",
+        "slotStartedAt": "2026-12-04T13:15:00.000Z",
+        "httpStatus": 402,
+        "resource": "api-deployments-free-per-day",
+        "requestId": "iad1:cle1:iad1:sfo1::9z4s9-1796409915736-1444114392c0",
+        "retryAfterSeconds": 86400,
+        "nextProductionEligibleAt": "2026-12-05T18:45:15.736Z",
+        "mainWorkflowRunId": 47397261758,
+        "searchCount": 87,
+        "formulaCount": 24,
+        "operatingAliasUnchanged": true
+      }
+    ],
+    "latestFailedProductionRequest": {
+      "status": "rejected_vercel_daily_quota",
+      "sha": "cda372cd4b5b24cd229381020387030c242a3a5f",
+      "target": "production",
+      "checkedAt": "2026-12-05T09:45:29.000Z",
+      "requestedAt": "2026-12-05T09:45:17.257Z",
+      "slotStartedAt": "2026-12-05T07:15:00.000Z",
+      "httpStatus": 402,
+      "resource": "api-deployments-free-per-day",
+      "requestId": "iad1:iad1:iad1:sfo1::66sxq-1796463917257-a48d9b0edc5d",
+      "retryAfterSeconds": 86400,
+      "intervalEligibleAt": "2026-12-05T15:45:17.257Z",
+      "quotaRetryAt": "2026-12-06T09:45:17.257Z",
+      "nextProductionEligibleAt": "2026-12-06T09:45:17.257Z",
+      "mainWorkflowRunId": 47503998650,
+      "deploymentCreated": false,
+      "operatingAliasUnchanged": true
+    },
+    "lastProductionRequestCheckAt": "2026-12-05T09:45:29.000Z"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
