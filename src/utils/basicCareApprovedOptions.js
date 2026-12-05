@@ -1,0 +1,88 @@
+import registry from "../data/basicCareRecommendationApprovals.json";
+import formulas from "../data/verifiedRoutineFormulas.json";
+import evidence from "../data/catalogQualificationEvidence.json";
+import approvals from "../data/catalogRecommendationApprovals.json";
+import base from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import qualificationListings from "./qualificationListings";
+import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
+import { isDiscontinued } from "./discontinuedProducts";
+import { browserFingerprint } from "./provisionalCareCandidates";
+import { getRoutineLookupProduct } from "./routineLookup";
+import { getProductById } from "./productCatalog";
+
+export const hasReviewedBasicCareRecords = registry.records.some(r=>r.status==="reviewed_basic");
+
+// Separate reviewed basic-care policy. Never feed unknown scores into the
+// existing ranking engine or present unknown tolerability as low irritation.
+const caution=/향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|에탄올|변성알코올|alcohol denat|레티놀|레티날|retinoid|retinol|retinal|살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|벤조일퍼옥사이드|트라넥사믹|알파-알부틴|아스코빅애씨드|멘톨|캄파|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질).*(?:오일|oil)/iu;
+const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
+const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이드로제네이티드폴리\(C6-14올레핀\)|카프릴릭\/카프릭트라이글리세라이드|해바라기씨오일|하이드로제네이티드식물성오일|세테아릴알코올|스쿠알란|미네랄오일)$/u;
+const currentListings=qualificationListings(base,expansion);
+// Date-only reviewer records refer to the domestic (KST) calendar day.
+const parseReviewDate=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
+const validDate=(x,now)=>Number.isFinite(parseReviewDate(x)) && parseReviewDate(x)<=now && now-parseReviewDate(x)<=90*86400000;
+export function canOfferBasicCare({safety,context,routineReview,retained,slotReviews}={}){
+ return safety?.blocked===false && routineReview?.safetyBlocked===false &&
+ context?.isSensitive===false && context?.troubleScore===0 &&
+ ['none','dehydration'].includes(context?.mainConcern) &&
+ Number.isFinite(context?.level) && context.level>=1 && context.level<=4 &&
+ Array.isArray(retained) && !retained.some(p=>['cream','moisturizer'].includes(p.category)) &&
+ slotReviews && !slotReviews.cream?.items?.length && !slotReviews.cream?.irritation &&
+ !context.irritated?.length && context.reactionProductId==null &&
+ !context.reactionIngredientFamilies?.length && !context.suppressedSlots?.has("cream") &&
+ (!context.requestedSlots?.length || context.requestedSlots.includes("cream")) &&
+ !context.currentFamilies?.some(x=>["unknown","acid","retinoid","benzoyl","medicine"].includes(x));
+}
+export function confirmationAllowsBasicCare(c){
+ return c?.adult===true && c?.dry===true && c?.sensitive===false && c?.activeSkinProblem===false &&
+ c?.irritated===false && c?.barrierCompromised===false && c?.priorProductReaction===false &&
+ Array.isArray(c?.knownAllergies) && c.knownAllergies.length===0;
+}
+// Compare only a verified, relevant attribute. An unknown is not a score.
+// A descriptive match may be highlighted; it does not establish global superiority.
+export function rankBasicCareOptions(rows, context={}){
+ const preference=Number.isFinite(context.careNeeds?.lightTextureNeed)&&context.careNeeds.lightTextureNeed>=7?"light":null;
+ const classified=rows.map(row=>({...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"}));
+ const order={description_matches_preference:0,not_comparable:1,description_differs:2,not_requested:0};
+ return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||String(a.id).localeCompare(String(b.id)));
+}
+export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
+ listingData=currentListings,formulaData=formulas,evidenceData=evidence,strictApprovals=approvals,
+ fingerprint=browserFingerprint,resolveProduct=getRoutineLookupProduct,catalogProduct=getProductById,now=Date.now()}={}){
+ if(!canOfferBasicCare(inputs)||!confirmationAllowsBasicCare(confirmation))return [];
+ const results=[];
+ for(const r of records){
+  const id=r.lookupId;
+  if(records.filter(x=>x.lookupId===id).length!==1||strictApprovals.some(x=>x.lookupId===id)||r.status!=='reviewed_basic'||
+   r.hydrationLevel!==null||r.texture!==null||r.tolerability!=='unconfirmed'||r.sensitivitySafe!==false||
+   !validDate(r.checkedAt,now)||r.sourceClass!=='official_domestic_product_page'||
+   inputs.routineReview.personalProductFeedback?.avoided?.has(id)||inputs.context.ownedProductIds?.has(id))continue;
+  // The lookup ID may be a historical alias of an existing recommendation.
+  // A separate basic-care approval cannot duplicate or bypass that catalog entry.
+  const resolved=resolveProduct(id);
+  if(!resolved||resolved.id!==id||catalogProduct(id))continue;
+  const matches=listingData.products.filter(p=>p.id===id),p=matches[0],f=formulaData[id],e=evidenceData[id];
+  if(matches.length!==1||!p||!f||!e||p.isAvailable===false||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
+   (listingData.discontinued??[]).some(x=>x.id===id)||(p.sourceMarket&&p.sourceMarket!=='KR')||
+   f.category!=='moisturizer'||p.category!==f.category||p.name!==f.name||r.name!==f.name||
+   p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
+   resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
+   !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
+   f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
+   !f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||
+   f.hydrationSignal!==true||e.lookupId!==id||e.formulaHash!==r.formulaHash||
+   /품절|단종|sold\s*out/i.test(String(e.observations?.availability??'')))continue;
+  let hash=null;try{hash=await fingerprint(f);}catch{continue;}
+  if(!hash||hash!==r.formulaHash)continue;
+  const fact=k=>{const x=e.facts?.[k];return x?.sourceType==='official_domestic_product_page'&&x.verification==='reviewed'&&
+   x.sourceUrl===f.sourceUrl&&typeof x.quote==='string'&&x.quote.trim()&&validDate(x.checkedAt,now)?x.value:null;};
+  const directions=fact('useDirections');
+  if(fact('facialUse')!=='face'||fact('role')!=='hydration'||typeof directions!=='string'||!directions.trim())continue;
+  const officialFinish=fact('texture');
+  const manufacturerFinish=['light','medium','rich'].includes(officialFinish)?officialFinish:null;
+  results.push({id,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
+   formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
+ }
+ return rankBasicCareOptions(results,inputs.context);
+}
