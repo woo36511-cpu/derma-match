@@ -19,7 +19,7 @@ const categories=["cleanser","toner","serum","moisturizer"];
 const caution=/향료|fragrance|parfum|리모넨|리날룰|limonene|linalool|시트랄|제라니올|유제놀|쿠마린|에탄올|변성알코올|alcohol denat|레티놀|레티날|retinoid|retinol|retinal|살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|벤조일퍼옥사이드|트라넥사믹|알파-알부틴|아스코빅애씨드|멘톨|캄파|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질).*(?:오일|oil)/iu;
 const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
 const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이드로제네이티드폴리\(C6-14올레핀\)|카프릴릭\/카프릭트라이글리세라이드|해바라기씨오일|하이드로제네이티드식물성오일|세테아릴알코올|스쿠알란|미네랄오일)$/u;
-const surfactant=/코코일|라우로일|미리스토일|베타인|글루코사이드|설포석시네이트|이세티오네이트|글루타메이트|타우레이트|설페이트|코코암포|아미노프로필/iu;
+const surfactant=/코코일|라우로일|미리스토일|코카미도프로필베타인|코코베타인|라우릴베타인|글루코사이드|설포석시네이트|이세티오네이트|글루타메이트|타우레이트|설페이트|코코암포|아미노프로필/iu;
 const special=/클렌징\s*밤|cleansing\s*balm|패드|마스크|필링|스크럽|딥\s*클렌징|모공|미백|레티|여드름|트러블|팩\s*투\s*폼|클레이|떡솝|미스트|버블/iu;
 const alternateCleanser=/클렌징\s*오일|미셀라|클렌징\s*워터|클렌징\s*밀크|리무버/iu;
 const listingData=qualificationListings(base,expansion);
@@ -67,11 +67,11 @@ function actual(id,f){
  const p=listingMap.get(id);
  const resolved=getRoutineLookupProduct(id);
  const canonical=getCanonicalRoutineProductId(id);
- const duplicate=Boolean(getProductById(id)||!resolved||String(resolved.id)!==id||
+ const duplicate=Boolean(getProductById(id)||(resolved&&String(resolved.id)!==id)||
   (canonical!=null&&String(canonical)!==id)||products.some(x=>
    normalized(x.name)===normalized(f.name)&&normalized(x.volume)===normalized(f.volume)));
  return inspect({id,f,p,e:evidence[id],existing:strictIds.has(id),duplicate,
-  alreadyProposed:proposedIds.has(id),excluded:discontinued.has(id)||!p||Boolean(p&&(isDiscontinued(p)||getAdultFacialScopeIssue(p)))});
+  alreadyProposed:proposedIds.has(id),excluded:discontinued.has(id)||!p||!resolved||Boolean(p&&(isDiscontinued(p)||getAdultFacialScopeIssue(p)))});
 }
 test("real catalog four-category basic-care review queue: no approval or fabricated score",()=>{
  const before=JSON.stringify({formulas,evidence,approvals,basic});
