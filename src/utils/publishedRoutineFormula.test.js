@@ -1,3 +1,4 @@
+import { products } from "../data/products";
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 import recheckArchive from "../data/formulaRecheckArchive.json";
@@ -576,4 +577,22 @@ verifiedFixtureEach([
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+});
+
+test.each([
+  ["lookup:aprilskin:1034", "37ml", 48, "serum"],
+  ["lookup:aprilskin:1057", "135g", 48, "toner"],
+  ["lookup:aprilskin:1316", "250ml", 30, "toner"],
+  ["lookup:aprilskin:1373", "120g", 64, "cleanser"],
+])("publishes the exact Korean Aprilskin disclosure for %s", (id, volume, count, category) => {
+  const product = getRoutineLookupProduct(id);
+  const saved = publishedFormulas[id];
+  const checkedAt = Date.parse(saved.checkedAt);
+  expect(product).toMatchObject({ id, category, volume });
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(saved);
+  expect(saved.ingredients).toHaveLength(count);
+  expect(saved.ingredients).toContain("1,2-헥산다이올");
+  expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
