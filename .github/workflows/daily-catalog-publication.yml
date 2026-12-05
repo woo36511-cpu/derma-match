@@ -70,7 +70,7 @@ jobs:
         env:
           CI: 'true'
         run: |
-          node --test scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
+          node --test scripts/publish-survey-formulas.test.mjs scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
           npm run test:db
           npm run test:auth
           npm test -- --watchAll=false --runInBand
@@ -83,10 +83,10 @@ jobs:
         run: |
           set -euo pipefail
           test "$(date -u -d "@$(( ($(date +%s) - 4500) / 21600 * 21600 + 4500 ))" +%Y-%m-%dT%H:%MZ)" = "$PUBLICATION_SLOT"
-          if git diff --quiet -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json; then exit 0; fi
+          if git diff --quiet -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json src/data/formulaRecheckArchive.json; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json
+          git add src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json src/data/formulaRecheckArchive.json
           git commit -m "Catalog six-hour publication $PUBLICATION_SLOT"
           # No force or rebase: a concurrent main change requires fresh validation.
           git push origin HEAD:main
