@@ -272,7 +272,7 @@
   "listed:c25ccc6292bc0d823a9bac77": {
     "status": "hold",
     "reason": "product_identity_or_image_ambiguous",
-    "attempts": 2,
+    "attempts": 3,
     "identity": {
       "id": "listed:c25ccc6292bc0d823a9bac77",
       "brand": "라운드랩",
@@ -281,12 +281,12 @@
       "listingUrl": "https://www.roundlab.co.kr/product/동백-딥-콜라겐-리프팅-괄사-크림-60ml/293/category/56/display/1/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:c6cfd5328a609f372c1f60fd": {
     "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 2,
+    "reason": "image_host_or_placeholder",
+    "attempts": 3,
     "identity": {
       "id": "listed:c6cfd5328a609f372c1f60fd",
       "brand": "낫츠",
@@ -295,7 +295,7 @@
       "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0%EB%9D%BC%EC%9D%B4%EC%A0%80-%ED%8F%AC%EB%A7%A8/21/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:cd15f9a7ea84195ef948a666": {
     "id": "listed:cd15f9a7ea84195ef948a666",
@@ -346,8 +346,8 @@
   },
   "listed:d0b204d21befef1b89b68f80": {
     "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 2,
+    "reason": "image_host_or_placeholder",
+    "attempts": 3,
     "identity": {
       "id": "listed:d0b204d21befef1b89b68f80",
       "brand": "낫츠",
@@ -356,12 +356,12 @@
       "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88-%ED%8F%AC%EB%A7%A8/20/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:d74a54f36617e1dc41960103": {
     "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 2,
+    "reason": "image_host_or_placeholder",
+    "attempts": 3,
     "identity": {
       "id": "listed:d74a54f36617e1dc41960103",
       "brand": "낫츠",
@@ -370,12 +370,12 @@
       "listingUrl": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/16/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:f1517ca0c17f864fe8e38526": {
     "status": "hold",
     "reason": "name_mismatch",
-    "attempts": 2,
+    "attempts": 3,
     "identity": {
       "id": "listed:f1517ca0c17f864fe8e38526",
       "brand": "넛세린",
@@ -384,7 +384,7 @@
       "listingUrl": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4%EB%84%9B-%ED%9E%88%EC%95%8C-%EC%95%B0%ED%94%8C-90ml/460/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:08e3b4de07c618df3fc63191": {
     "id": "listed:08e3b4de07c618df3fc63191",
@@ -989,9 +989,25 @@
     "matcherRevision": 2
   },
   "listed:d9ba95afc626acbaf295cbc4": {
-    "status": "hold",
-    "reason": "image_mime_mismatch",
-    "attempts": 2,
+    "id": "listed:d9ba95afc626acbaf295cbc4",
+    "name": "그레이멜린 아스타잔틴스템셀 세럼",
+    "volume": "50ml",
+    "brand": "그레이멜린",
+    "page": "https://www.graymelin.com/product/%EC%95%84%EC%8A%A4%ED%83%80%EC%9E%94%ED%8B%B4%EC%8A%A4%ED%85%9C%EC%85%80-%EC%84%B8%EB%9F%BC-%ED%83%84%EB%A0%A5%EC%BC%80%EC%96%B4/138/",
+    "image": "https://www.graymelin.com/web/product/big/202607/87acad4b1f9b9e86ddc23316b83d5d9f.jpg",
+    "observedName": "아스타잔틴스템셀 세럼 [탄력케어]",
+    "method": "jsonld_product",
+    "sha256": "0943b9813d4cf94164d67ee3911bf0768c35f03c2cb031c0179f3bd9cfd38fb8",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": false,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "PNG",
+    "mimeMismatch": true,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:16Z",
+    "attempts": 3,
     "identity": {
       "id": "listed:d9ba95afc626acbaf295cbc4",
       "brand": "그레이멜린",
@@ -1000,12 +1016,28 @@
       "listingUrl": "https://www.graymelin.com/product/%EC%95%84%EC%8A%A4%ED%83%80%EC%9E%94%ED%8B%B4%EC%8A%A4%ED%85%9C%EC%85%80-%EC%84%B8%EB%9F%BC-%ED%83%84%EB%A0%A5%EC%BC%80%EC%96%B4/138/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:e5db32e20d0e3f407db21f9b": {
-    "status": "hold",
-    "reason": "image_mime_mismatch",
-    "attempts": 2,
+    "id": "listed:e5db32e20d0e3f407db21f9b",
+    "name": "그레이멜린 센텔라 리제너레이션 내추럴 토너",
+    "volume": "130ml",
+    "brand": "그레이멜린",
+    "page": "https://www.graymelin.com/product/%EC%84%BC%ED%85%94%EB%9D%BC-%EB%A6%AC%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%EC%85%98-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%86%A0%EB%84%88-%EA%B8%B4%EA%B8%89%EC%A7%84%EC%A0%95/207/",
+    "image": "https://www.graymelin.com/web/product/big/202607/c7ec5a9af91c3b1598484afca890049e.jpg",
+    "observedName": "센텔라 리제너레이션 내추럴 토너 [긴급진정]",
+    "method": "jsonld_product",
+    "sha256": "b1dbc3599f53d66aa37e73cd81f4d45e110cb5d239c296a416e1860c225aa4a1",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": false,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "PNG",
+    "mimeMismatch": true,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:29Z",
+    "attempts": 3,
     "identity": {
       "id": "listed:e5db32e20d0e3f407db21f9b",
       "brand": "그레이멜린",
@@ -1014,12 +1046,28 @@
       "listingUrl": "https://www.graymelin.com/product/%EC%84%BC%ED%85%94%EB%9D%BC-%EB%A6%AC%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%EC%85%98-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%86%A0%EB%84%88-%EA%B8%B4%EA%B8%89%EC%A7%84%EC%A0%95/207/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:ec69f7f73671f44702606c0a": {
-    "status": "hold",
-    "reason": "image_mime_mismatch",
-    "attempts": 2,
+    "id": "listed:ec69f7f73671f44702606c0a",
+    "name": "그레이멜린 갈락토세라 리턴 세럼",
+    "volume": "50ml",
+    "brand": "그레이멜린",
+    "page": "https://www.graymelin.com/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EC%84%B8%EB%9D%BC-%EB%A6%AC%ED%84%B4-%EC%84%B8%EB%9F%BC-%EB%B0%B8%EB%9F%B0%EC%8A%A4%EC%BC%80%EC%96%B4/389/",
+    "image": "https://www.graymelin.com/web/product/big/202607/f46fb2de38f39d667e679a40f62fd31c.jpg",
+    "observedName": "갈락토세라 리턴 세럼 [밸런스케어]",
+    "method": "jsonld_product",
+    "sha256": "2ef249c767fa97a4d67bbd92eba7d60039188abff738efc72bf93308f696d196",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": false,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "PNG",
+    "mimeMismatch": true,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:42Z",
+    "attempts": 3,
     "identity": {
       "id": "listed:ec69f7f73671f44702606c0a",
       "brand": "그레이멜린",
@@ -1028,12 +1076,28 @@
       "listingUrl": "https://www.graymelin.com/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EC%84%B8%EB%9D%BC-%EB%A6%AC%ED%84%B4-%EC%84%B8%EB%9F%BC-%EB%B0%B8%EB%9F%B0%EC%8A%A4%EC%BC%80%EC%96%B4/389/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:ee3a602566f1a962e9a9a439": {
-    "status": "hold",
-    "reason": "image_mime_mismatch",
-    "attempts": 2,
+    "id": "listed:ee3a602566f1a962e9a9a439",
+    "name": "그레이멜린 갈락토미세스 멀티 토너",
+    "volume": "200ml",
+    "brand": "그레이멜린",
+    "page": "https://www.graymelin.com/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EB%AF%B8%EC%84%B8%EC%8A%A4-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-%EB%A7%A4%EB%81%88%EA%B2%B0%EA%B4%91/368/",
+    "image": "https://www.graymelin.com/web/product/big/202607/ad8168f3697e247b3a1ad6d848415744.jpg",
+    "observedName": "갈락토미세스 멀티 토너 [매끈결광]",
+    "method": "jsonld_product",
+    "sha256": "0379a117b51d2bd1a4d91068afd24a8a2753448877131934b768450ec2741adb",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": false,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "PNG",
+    "mimeMismatch": true,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:48Z",
+    "attempts": 3,
     "identity": {
       "id": "listed:ee3a602566f1a962e9a9a439",
       "brand": "그레이멜린",
@@ -1042,7 +1106,7 @@
       "listingUrl": "https://www.graymelin.com/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EB%AF%B8%EC%84%B8%EC%8A%A4-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-%EB%A7%A4%EB%81%88%EA%B2%B0%EA%B4%91/368/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:09d5a047f9e48106554bc457": {
     "status": "hold",
@@ -1283,7 +1347,7 @@
   "listed:c9b944757bf14c9d2fdd8482": {
     "status": "hold",
     "reason": "image_host_or_placeholder",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:c9b944757bf14c9d2fdd8482",
       "brand": "네이처리퍼블릭",
@@ -1292,12 +1356,12 @@
       "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13388",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:ca0c75cc85dd58de245b0033": {
     "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "reason": "image_host_or_placeholder",
+    "attempts": 2,
     "identity": {
       "id": "listed:ca0c75cc85dd58de245b0033",
       "brand": "네이처리퍼블릭",
@@ -1306,12 +1370,12 @@
       "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=14859",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:d430e32b67930e86f4a4b0fa": {
     "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "reason": "image_host_or_placeholder",
+    "attempts": 2,
     "identity": {
       "id": "listed:d430e32b67930e86f4a4b0fa",
       "brand": "네이처리퍼블릭",
@@ -1320,7 +1384,7 @@
       "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13450",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:f6b276729eb139f9188546fd": {
     "id": "listed:f6b276729eb139f9188546fd",
@@ -1372,8 +1436,8 @@
   },
   "listed:fa66f7ac21bfa374328665d0": {
     "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "reason": "image_host_or_placeholder",
+    "attempts": 2,
     "identity": {
       "id": "listed:fa66f7ac21bfa374328665d0",
       "brand": "네이처리퍼블릭",
@@ -1382,7 +1446,7 @@
       "listingUrl": "https://www.naturerepublic.com/goods/goods/view?no=13518",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:08eff188031b832f31027d59": {
     "id": "listed:08eff188031b832f31027d59",
@@ -1609,9 +1673,25 @@
     "matcherRevision": 4
   },
   "listed:c594a20a9732388695843de7": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:c594a20a9732388695843de7",
+    "name": "닥터하스킨 미라클아토 에이씨 폼클렌저",
+    "volume": "120ml",
+    "brand": "닥터하스킨",
+    "page": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/39/",
+    "image": "https://drhaskin.co.kr/web/product/big/202610/03563f0c39017598d454e66b81702951.jpg",
+    "observedName": "미라클아토 에이씨 폼클렌저",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "557c25f7aa84ec8de3a0638e518f8ae01cabfcbb40050c6681e3769193ffef6e",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:22:37Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:c594a20a9732388695843de7",
       "brand": "닥터하스킨",
@@ -1620,12 +1700,28 @@
       "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/39/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:c8791804a6b662c2e24a8efa": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:c8791804a6b662c2e24a8efa",
+    "name": "닥터하스킨 미라클아토 에이씨 카밍 스팟 세럼",
+    "volume": "20ml",
+    "brand": "닥터하스킨",
+    "page": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%EC%B9%B4%EB%B0%8D-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC/123/",
+    "image": "https://drhaskin.co.kr/web/product/big/202601/1bb04e66d7abf3f5dbd4d4f0db378ca8.jpg",
+    "observedName": "미라클아토 에이씨 카밍 스팟 세럼",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "1a2adb52f37ab12f9f7ad8467244fd2132c0e5f400df48d238f516b2d6dcca54",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:22:43Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:c8791804a6b662c2e24a8efa",
       "brand": "닥터하스킨",
@@ -1634,12 +1730,28 @@
       "listingUrl": "https://drhaskin.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4%EC%95%84%ED%86%A0-%EC%97%90%EC%9D%B4%EC%94%A8-%EC%B9%B4%EB%B0%8D-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC/123/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:cd6b59e65b09154edb63e5ca": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:cd6b59e65b09154edb63e5ca",
+    "name": "닥터하스킨 다카포 타임리스 리프팅 크림",
+    "volume": "50ml",
+    "brand": "닥터하스킨",
+    "page": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%ED%83%80%EC%9E%84%EB%A6%AC%EC%8A%A4-%EB%A6%AC%ED%94%84%ED%8C%85-%ED%81%AC%EB%A6%BC/189/",
+    "image": "https://drhaskin.co.kr/web/product/big/202608/7271d07325e693b2a4bce2bc7a9186c1.jpg",
+    "observedName": "다카포 타임리스 리프팅 크림",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "4f2497da405498571d1ffbc11352a976f81ffe6ce822e97710ad77cdd9f1b12a",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:22:54Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:cd6b59e65b09154edb63e5ca",
       "brand": "닥터하스킨",
@@ -1648,12 +1760,12 @@
       "listingUrl": "https://drhaskin.co.kr/product/%EB%8B%A4%EC%B9%B4%ED%8F%AC-%ED%83%80%EC%9E%84%EB%A6%AC%EC%8A%A4-%EB%A6%AC%ED%94%84%ED%8C%85-%ED%81%AC%EB%A6%BC/189/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:e92b829777525bc41a50a97f": {
     "status": "hold",
     "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:e92b829777525bc41a50a97f",
       "brand": "달바",
@@ -1662,7 +1774,7 @@
       "listingUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000889",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:f14bcacd7bcc0ec6c60d5910": {
     "id": "listed:f14bcacd7bcc0ec6c60d5910",
@@ -1689,9 +1801,25 @@
     "matcherRevision": 2
   },
   "listed:fe774f4c41e8d78600b89988": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:fe774f4c41e8d78600b89988",
+    "name": "닥터하스킨 아로마 에센셜 폼클렌저",
+    "volume": "150ml",
+    "brand": "닥터하스킨",
+    "page": "https://drhaskin.co.kr/product/%EC%95%84%EB%A1%9C%EB%A7%88-%EC%97%90%EC%84%BC%EC%85%9C-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/76/",
+    "image": "https://drhaskin.co.kr/web/product/big/202612/2b606e096b8bb8bb5df564a6c875399f.jpg",
+    "observedName": "아로마 에센셜 폼클렌저",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "c6ff5aee91e4000a0512a235f3d9848afbab97df5c0c0a8a6ba57658b9f01246",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:24:09Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:fe774f4c41e8d78600b89988",
       "brand": "닥터하스킨",
@@ -1700,7 +1828,7 @@
       "listingUrl": "https://drhaskin.co.kr/product/%EC%95%84%EB%A1%9C%EB%A7%88-%EC%97%90%EC%84%BC%EC%85%9C-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80/76/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:004370017fd3353e92a36ab0": {
     "id": "listed:004370017fd3353e92a36ab0",
@@ -2933,9 +3061,25 @@
     "matcherRevision": 2
   },
   "listed:d3c1d76006131327728bbf84": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:d3c1d76006131327728bbf84",
+    "name": "리엔케이 셀투셀 에멀젼",
+    "volume": null,
+    "brand": "리엔케이",
+    "page": "https://www.re-nk.co.kr/product/detail.html?product_no=450",
+    "image": "https://www.re-nk.co.kr/web/product/big/202606/b323891e0595e02db77c5a914921dabf.png",
+    "observedName": "셀투셀 에멀젼",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "1830c106e3acfcccad052cee7221ceb1e5fb8f1d70071a997cb2f86f76e85acd",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/png",
+    "decodedFormat": "PNG",
+    "mimeMismatch": false,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:06Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:d3c1d76006131327728bbf84",
       "brand": "리엔케이",
@@ -2944,12 +3088,12 @@
       "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=450",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:d4b921c8b6126f11c071246d": {
     "status": "hold",
     "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:d4b921c8b6126f11c071246d",
       "brand": "리엔케이",
@@ -2958,12 +3102,12 @@
       "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=145",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:deeb8d620d1f6afd11cc11df": {
     "status": "hold",
     "reason": "image_host_or_placeholder",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:deeb8d620d1f6afd11cc11df",
       "brand": "더후",
@@ -2972,7 +3116,7 @@
       "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=616",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:e5ce0017f3431d65b80bcae4": {
     "id": "listed:e5ce0017f3431d65b80bcae4",
@@ -2999,9 +3143,25 @@
     "matcherRevision": 2
   },
   "listed:ecb2cc3291f58f73db20eeb9": {
-    "status": "hold",
-    "reason": "image_mime_mismatch",
-    "attempts": 1,
+    "id": "listed:ecb2cc3291f58f73db20eeb9",
+    "name": "더후 공진향설 미백 에멀젼",
+    "volume": "110ml",
+    "brand": "더후",
+    "page": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=658",
+    "image": "https://thewhoo.com/web/product/big/202409/195ee51be7ee3e6a92f02efd25183e0b.jpg",
+    "observedName": "[더후] 공진향설 미백 에멀젼 110ml",
+    "method": "jsonld_product",
+    "sha256": "f19dfdf30aa028c8bccb41314d3c8ba2964da396383ad6a496f58ce4b36b0d33",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": false,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "PNG",
+    "mimeMismatch": true,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:45Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:ecb2cc3291f58f73db20eeb9",
       "brand": "더후",
@@ -3010,7 +3170,7 @@
       "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=658",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:f1eb3d97e66ffdabdc676d8f": {
     "id": "listed:f1eb3d97e66ffdabdc676d8f",
@@ -3039,7 +3199,7 @@
   "listed:f82289a6352d8aa25183858a": {
     "status": "hold",
     "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:f82289a6352d8aa25183858a",
       "brand": "리엔케이",
@@ -3048,12 +3208,28 @@
       "listingUrl": "https://www.re-nk.co.kr/product/detail.html?product_no=181",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:fa5f803faf65e78381c868c4": {
-    "status": "hold",
-    "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "id": "listed:fa5f803faf65e78381c868c4",
+    "name": "더후 천기단 화현 에멀젼",
+    "volume": "110ml",
+    "brand": "더후",
+    "page": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=836",
+    "image": "https://thewhoo.com/web/product/big/202609/af3254a875bcd89535f18d987f37e79c.jpg",
+    "observedName": "[더후] 천기단 화현 에멀젼",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "888d51e2c83ac922cc45083b4b74ac4c9dedd381af0fe36a7c6f54dabf538a39",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": true,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:24:04Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:fa5f803faf65e78381c868c4",
       "brand": "더후",
@@ -3062,7 +3238,7 @@
       "listingUrl": "https://thewhoo.com/product/detail.html?cate_no=88&display_group=1&product_no=836",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:073769a0cdce4045fc2cf22e": {
     "status": "hold",
@@ -3871,7 +4047,7 @@
   "listed:c560a184738f074f8a9bfe47": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:c560a184738f074f8a9bfe47",
       "brand": "맥스클리닉",
@@ -3880,12 +4056,12 @@
       "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=228&display_group=1&product_no=1512",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:c99ae94cc58512855a07b32b": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:c99ae94cc58512855a07b32b",
       "brand": "맥스클리닉",
@@ -3894,12 +4070,28 @@
       "listingUrl": "https://www.maxclinic.com/product/detail.html?cate_no=229&display_group=1&product_no=1404",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:d2404a5300de01842d9cd898": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:d2404a5300de01842d9cd898",
+    "name": "르뮤 콜라겐 펩타이드 세럼",
+    "volume": "30ml",
+    "brand": "르뮤",
+    "page": "https://lemieuxskincare.co.kr/product/%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC/60/",
+    "image": "https://lemieuxskincare.co.kr/web/product/big/202612/4f1ad30e49a70fe25948a71a6b760b2d.jpg",
+    "observedName": "콜라겐 펩타이드 세럼",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "ec545155a88948af6be848aeb15b780d6564116121e11b9a3e057b101ca02c4c",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": false,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:01Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:d2404a5300de01842d9cd898",
       "brand": "르뮤",
@@ -3908,12 +4100,28 @@
       "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC/60/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:db0cc45cc5803719012974eb": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:db0cc45cc5803719012974eb",
+    "name": "르뮤 유스 부스트 TGF-β 세럼",
+    "volume": "30ml",
+    "brand": "르뮤",
+    "page": "https://lemieuxskincare.co.kr/product/%EC%9C%A0%EC%8A%A4-%EB%B6%80%EC%8A%A4%ED%8A%B8-tgf-%CE%B2-%EC%84%B8%EB%9F%BC/481/",
+    "image": "https://lemieuxskincare.co.kr/web/product/big/202612/d8bae5385e326c0134e312f70a627ea2.jpg",
+    "observedName": "유스 부스트 TGF-β 세럼",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "2ed4cde55354f0498adcda714c92379c52878062bcc7375578b4ecb733680ab2",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": false,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:19Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:db0cc45cc5803719012974eb",
       "brand": "르뮤",
@@ -3922,12 +4130,28 @@
       "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%9C%A0%EC%8A%A4-%EB%B6%80%EC%8A%A4%ED%8A%B8-tgf-%CE%B2-%EC%84%B8%EB%9F%BC/481/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:dec07517f53ae59221ec5574": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:dec07517f53ae59221ec5574",
+    "name": "르뮤 오 마이 글로우 세럼",
+    "volume": "30ml",
+    "brand": "르뮤",
+    "page": "https://lemieuxskincare.co.kr/product/%EC%98%A4-%EB%A7%88%EC%9D%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC/247/",
+    "image": "https://lemieuxskincare.co.kr/web/product/big/202612/2750d414250a99bceaa9ba8915935709.jpg",
+    "observedName": "오 마이 글로우 세럼",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "5b58b5c8e55faecce6857a6e07517caaf1a74ac62b37f94241d8a751b25e8d5a",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": false,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:22Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:dec07517f53ae59221ec5574",
       "brand": "르뮤",
@@ -3936,12 +4160,12 @@
       "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%98%A4-%EB%A7%88%EC%9D%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC/247/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:e899129cad83c4ac1d2b7a8e": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:e899129cad83c4ac1d2b7a8e",
       "brand": "맥스클리닉",
@@ -3950,12 +4174,12 @@
       "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=189&display_group=1&product_no=1400",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:e9538247a01f135f2e650c2b": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:e9538247a01f135f2e650c2b",
       "brand": "맥스클리닉",
@@ -3964,12 +4188,12 @@
       "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=180&display_group=1&product_no=1188",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:e9b77bb29408c9b380fccfd7": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:e9b77bb29408c9b380fccfd7",
       "brand": "맥스클리닉",
@@ -3978,12 +4202,12 @@
       "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=228&display_group=1&product_no=1216",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:ea62f7b511152b15cc156503": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:ea62f7b511152b15cc156503",
       "brand": "맥스클리닉",
@@ -3992,12 +4216,12 @@
       "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=228&display_group=1&product_no=1142",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:ee51b7f33eb91012162e6a59": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:ee51b7f33eb91012162e6a59",
       "brand": "맥스클리닉",
@@ -4006,12 +4230,28 @@
       "listingUrl": "https://www.maxclinic.com/product/detail.html?cate_no=229&display_group=1&product_no=1234",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:ee7dcea7ccaacfae18d37a63": {
-    "status": "hold",
-    "reason": "product_identity_or_image_ambiguous",
-    "attempts": 1,
+    "id": "listed:ee7dcea7ccaacfae18d37a63",
+    "name": "르뮤 쉬어 하이드레이션",
+    "volume": "75ml",
+    "brand": "르뮤",
+    "page": "https://lemieuxskincare.co.kr/product/%EC%89%AC%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98/49/",
+    "image": "https://lemieuxskincare.co.kr/web/product/big/202612/69a5378cb5fb1b14dcc0dea5f035c1d1.jpg",
+    "observedName": "쉬어 하이드레이션",
+    "method": "jsonld_product_volume_pending",
+    "sha256": "73f27561e16d394eb159136d31f85e45f3f8b0ac848041cb8b771d1a24300f89",
+    "status": "review_required",
+    "rightsConfirmed": false,
+    "volumeEvidencePending": true,
+    "declaredContentType": "image/jpeg",
+    "decodedFormat": "JPEG",
+    "mimeMismatch": false,
+    "lightBorderHint": false,
+    "visualProductVerified": false,
+    "checkedAt": "2026-12-05T00:23:53Z",
+    "attempts": 2,
     "identity": {
       "id": "listed:ee7dcea7ccaacfae18d37a63",
       "brand": "르뮤",
@@ -4020,7 +4260,7 @@
       "listingUrl": "https://lemieuxskincare.co.kr/product/%EC%89%AC%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98/49/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:f54212d1471f504bcb3e9d4d": {
     "id": "listed:f54212d1471f504bcb3e9d4d",
@@ -4049,7 +4289,7 @@
   "listed:f6d7b27227b13d60409527da": {
     "status": "hold",
     "reason": "volume_missing_or_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:f6d7b27227b13d60409527da",
       "brand": "르뮤",
@@ -4058,12 +4298,12 @@
       "listingUrl": "https://lemieuxskincare.co.kr/product/egf-dna/123/",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:f8dc4957f66cfe49bd20298d": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:f8dc4957f66cfe49bd20298d",
       "brand": "맥스클리닉",
@@ -4072,12 +4312,12 @@
       "listingUrl": "https://maxclinic.com/product/detail.html?cate_no=200&display_group=1&product_no=1605",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "listed:fba71296f42cef6eefbe8eba": {
     "status": "hold",
     "reason": "canonical_mismatch",
-    "attempts": 1,
+    "attempts": 2,
     "identity": {
       "id": "listed:fba71296f42cef6eefbe8eba",
       "brand": "맥스클리닉",
@@ -4086,7 +4326,7 @@
       "listingUrl": "https://www.maxclinic.com/product/detail.html?cate_no=229&display_group=1&product_no=1077",
       "officialUrl": null
     },
-    "matcherRevision": 2
+    "matcherRevision": 4
   },
   "lookup:lemieux:122": {
     "id": "lookup:lemieux:122",
