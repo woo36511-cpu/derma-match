@@ -258,7 +258,8 @@ async function main() {
     assert.equal((await readListedFit()).rows.length,0);
     await db.query("delete from public.recheck_product_experiences where product_id=$1",[listedFit.product_id]);
 
-    const daysAgo = days => new Date(Date.now() - days * 86400000).toISOString();
+    const fixtureNow = Date.now();
+    const daysAgo = days => new Date(fixtureNow - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({
       id, type: "feedback", source: "moisturizer_observation", assessmentOnly: true,
       moisturizerObservation: { protocol: "cheek-tightness-v1", productId: 68, formulaVerifiedAt: "2026-11-09",
