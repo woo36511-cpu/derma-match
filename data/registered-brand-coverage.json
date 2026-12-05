@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:08:02.740Z",
+  "updatedAt": "2026-12-05T07:12:36.419Z",
   "baseCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
   "queue": [
     {
@@ -41223,7 +41223,7 @@
       "unconfirmed": [
         "에이블샵 공식 상품 목록, 각 카테고리와 사이트맵. 공개 검색 자료의 스킨케어 브랜드 필터 표기 145는 조사 대상 수나 누락 수로 확정할 수 없음."
       ],
-      "nextAction": "SSG와 올리브영의 개별 국내 상품 상세 및 에이블샵 공개 카테고리의 색인에서 추가 단품을 찾아 대조. 공식몰 전체 목록·마지막 페이지는 미확인으로 유지. PR #581의 7개를 기존 검증·배포 경로에서 확인.",
+      "nextAction": "SSG와 올리브영의 개별 국내 상품 상세 및 에이블샵 공개 카테고리의 색인에서 추가 단품을 찾아 대조. 공식몰 전체 목록·마지막 페이지는 미확인으로 유지. 병합된 7개는 다음 허용 배포에서 실제 검색을 확인.",
       "candidates": [
         {
           "id": "listed:c8c2b40573c7b5e98b476bfa",
@@ -41237,9 +41237,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         },
         {
           "id": "listed:3e39481d98077e7122a83abb",
@@ -41253,9 +41254,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         },
         {
           "id": "listed:67fdeea95371d0950a408c5f",
@@ -41269,9 +41271,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         },
         {
           "id": "listed:d69f5a018b3e5df5fa9a1ea4",
@@ -41285,9 +41288,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         },
         {
           "id": "listed:b00adf5ae2a30682015702e6",
@@ -41301,9 +41305,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         },
         {
           "id": "listed:1d11ff4480bee443637721f3",
@@ -41317,9 +41322,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         },
         {
           "id": "listed:110beb90b8263bbb27ab4687",
@@ -41333,9 +41339,10 @@
           "checkedAt": "2026-12-05",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open",
+          "registration": "merged",
           "pr": 581,
-          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af"
+          "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+          "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
         }
       ],
       "sourceFallback": {
@@ -41344,6 +41351,17 @@
         "eligibleCandidates": 7,
         "pr": 581,
         "ciRunId": 47492293083
+      },
+      "publication": {
+        "pr": 581,
+        "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
+        "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57",
+        "status": "merged",
+        "ciStatus": "success",
+        "workflowRunId": 47492293083,
+        "localTestCount": 1699,
+        "localBuild": "success",
+        "productionStatus": "pending_window"
       }
     }
   },
