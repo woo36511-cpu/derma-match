@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_only_no_approval_effect",
+  "baseMain": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f",
+  "checkedAt": "2026-12-06",
+  "records": {
+    "lookup:leaders:840": {
+      "lookupId": "lookup:leaders:840",
+      "formulaHash": "0191d3ab7f6e1323fa50c5b4eee71503322fa4b2aa008c6d33e381061ec1454c",
+      "name": "리더스코스메틱 그린 콜라겐 모이스트 퍼밍 세럼",
+      "volume": "30ml",
+      "sourceUrl": "https://leaderscosmetics.com/product/detail.html?product_no=840",
+      "checkedAt": "2026-12-06",
+      "identity": "공식 상품번호 840, 30ml, 기존 표시 처방 순서 일치. 원본 전성분 수정·재수집 없음. 제조 로트와 시험 시료 동일성은 미확인.",
+      "sources": [
+        {
+          "url": "https://leaderscosmetics.com/product/detail.html?product_no=840",
+          "type": "official_domestic_product_page_observation",
+          "observations": [
+            {
+              "kind": "functional_label",
+              "quote": "주름 개선 기능성",
+              "limit": "표시 확인만, 시험 결과와 효과 크기 미확인."
+            },
+            {
+              "kind": "caution",
+              "summary": "이상 증상 발생 시 상담 및 상처 부위 사용 자제."
+            }
+          ]
+        },
+        {
+          "url": "https://m.leaderseshop.com/product/detail.html?cate_no=1&display_group=17&product_no=840",
+          "type": "official_same_sku_alias_supplement_only",
+          "observations": [
+            {
+              "kind": "availability",
+              "quote": "품절",
+              "limit": "모바일 공식몰 표시; 정확한 현재 판매 가능성 별도 확인 필요."
+            }
+          ]
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000613403021",
+          "type": "retailer_disclosure_supplement_only",
+          "observations": [
+            {
+              "kind": "useDirections",
+              "quote": "적당량을 손에 덜어 피부에 부드럽게 흡수시켜 줍니다.",
+              "limit": "30ml, 책임판매업자 및 기존 표시 처방 일치. 판매처 정보로만 보존. 얼굴 사용부위 분류는 판매처 표기."
+            },
+            {
+              "kind": "conflicting_functional_label",
+              "quote": "해당사항 없음",
+              "limit": "공식 주름 개선 표시와 상충. 추가로 스틱 제품용 보관 주의 문구가 혼재해 판매처 고시 신뢰도 제한."
+            }
+          ]
+        },
+        {
+          "url": "https://www.gsshop.com/prd/prd.gs?lsectid=1660621&lseq=405302&prdid=1060973595&rank=5&sectid=1660621",
+          "type": "retailer_disclosure_supplement_only",
+          "observations": [
+            {
+              "kind": "useDirections_crosscheck",
+              "summary": "같은 30ml 제조/책임판매업자 및 기존 표시 처방, 세안 후 흡수 사용법 대조. 공식 상세 사용법으로 승격하지 않음."
+            }
+          ]
+        }
+      ],
+      "existingIngredientCautions": "기존 처방의 방향성 오일 여러 종 및 아스코빅애씨드. 농도·개별 내약성 미확인; 안전성 평가 완료 아님.",
+      "remaining": "현행 기능성 표시의 공식 확인, 공식 얼굴 사용법, 보습 역할·비교 제형·내약성, 재고, 시험 시료 동일성.",
+      "contact": "080-399-2233",
+      "inquiryStatus": "동일 30ml SKU/처방 버전, 기능성 표시, 공식 사용법·제형·보습·내약성 자료 요청 대기; 미발송.",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "sourceAttempts": 6,
+    "formalFactsAdded": 0,
+    "newSupplementalProducts": 1,
+    "excludedFromApproval": "판매처 고시 상충, 모바일 품절, 성분 주의 신호, 제형/내약성 미확인",
+    "existingPr609": "c82b282f926f6e1fb5f03912e406eac7c2c573e4"
+  }
+}
