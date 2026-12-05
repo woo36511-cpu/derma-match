@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
-import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch } from "./review-official-catalog-formulas.mjs";
+import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, ingredientImageReviewLeads } from "./review-official-catalog-formulas.mjs";
 
 test("a manually read ingredient image keeps its existing formula only on the matching official detail", async () => {
   const url = "https://pevoniahomecare.com/product/클렌저-200ml/697/";
@@ -158,4 +158,11 @@ test("formula scheduler fills unused recheck capacity without duplicates", () =>
   assert.equal(batch.length, 4);
   assert.equal(batch[0].product.id, "new4");
   assert.equal(new Set(batch.map(row => row.product.id)).size, 4);
+});
+
+test("image-only exact-label leads stay unverified and exclude external or marketing images", async () => {
+  const product={name:"테스트 토너",brand:"테스트",volume:"50ml",category:"toner",officialUrl:"https://example.com/product/1"};
+  const html='<table><tr><th>제품명</th><td>테스트 토너</td></tr><tr><th>용량</th><td>50ml</td></tr><tr><th>전성분</th><td><img src="/label.png"><img src="https://other.example/label.png"></td></tr><tr><th>주요성분</th><td><img src="/marketing.png"></td></tr></table>';
+  assert.deepEqual(ingredientImageReviewLeads(html,product),["https://example.com/label.png"]);
+  assert.equal((await reviewOfficialFormulaPage(html,product,null,"User-agent: *",async()=>{throw Error("must not fetch unverified image")})).status,"full_formula_or_identity_unconfirmed");
 });
