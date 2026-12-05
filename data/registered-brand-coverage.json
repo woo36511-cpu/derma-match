@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:45:29.000Z",
-  "baseCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
+  "updatedAt": "2026-12-05T12:50:34.000Z",
+  "baseCommit": "918ad5caac16642c0302974621e3fbb72d4edb56",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 158,
     "brandsFullyCovered": 0,
     "newCandidates": 5,
-    "pendingPublication": 5
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -42546,7 +42546,17 @@
         ],
         "checkedAt": "2026-12-05T11:51:44.000Z",
         "rootCause": "공식 검색 대상의 용도 제외 규칙이 이 세 SKU에 적용되지 않는다. 미스트 펌프 615에는 기존 SKU 예외가 있다.",
-        "recommendedFix": "출처를 확인한 SKU의 용도를 분류해 성인 얼굴용 제품 검색에서 제외하는 변경을 별도로 검증한다. 저장된 루틴의 ID 조회와 신규 검색 등록 회귀를 재검사한다."
+        "recommendedFix": "출처를 확인한 SKU의 용도를 분류해 성인 얼굴용 제품 검색에서 제외하는 변경을 별도로 검증한다. 저장된 루틴의 ID 조회와 신규 검색 등록 회귀를 재검사한다.",
+        "lastRoutineResolutionCheck": {
+          "checkedAt": "2026-12-05T12:50:34.000Z",
+          "commit": "918ad5caac16642c0302974621e3fbb72d4edb56",
+          "verifiedLookupIds": [
+            "lookup:mixsoon:199",
+            "lookup:mixsoon:204",
+            "lookup:mixsoon:925"
+          ],
+          "result": "existing_saved_ids_resolve"
+        }
       }
     },
     "밀리밀리": {
@@ -42555,7 +42565,13 @@
       "publication": {
         "pr": 590,
         "prHead": "eae8855c09720c98b354111308bb12cda9636802",
-        "status": "pr_open_ci_pending"
+        "status": "merged",
+        "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143",
+        "ciStatus": "success",
+        "workflowRunId": 47521193330,
+        "localSearchTestCount": 46,
+        "localBuild": "success",
+        "productionStatus": "pending_window_and_quota"
       },
       "brand": "밀리밀리",
       "aliases": [
@@ -42672,9 +42688,10 @@
           "checkedAt": "2026-12-05",
           "discontinuedStatus": "unconfirmed",
           "capacityEvidenceUrl": "https://millimakemall.com/product/detail.html?product_no=283",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "pr": 590,
-          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+          "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143"
         },
         {
           "id": "listed:17053ebb2e70637fa4084c0f",
@@ -42690,9 +42707,10 @@
           "checkedAt": "2026-12-05",
           "discontinuedStatus": "unconfirmed",
           "capacityEvidenceUrl": "https://millimakemall.com/web/upload/NNEditor/20260623/fa7b4b2d10afce5aa9ace232d21c14f4.jpg",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "pr": 590,
-          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+          "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143"
         },
         {
           "id": "listed:aa150eb1262727487ae06008",
@@ -42708,9 +42726,10 @@
           "checkedAt": "2026-12-05",
           "discontinuedStatus": "unconfirmed",
           "capacityEvidenceUrl": "https://millimakemall.com/web/upload/NNEditor/20260626/70ed598821c985ac332dd24cacfb5095.jpg",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "pr": 590,
-          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+          "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143"
         }
       ],
       "existingLookupIds": [
@@ -42726,7 +42745,13 @@
       "publication": {
         "pr": 590,
         "prHead": "eae8855c09720c98b354111308bb12cda9636802",
-        "status": "pr_open_ci_pending"
+        "status": "merged",
+        "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143",
+        "ciStatus": "success",
+        "workflowRunId": 47521193330,
+        "localSearchTestCount": 46,
+        "localBuild": "success",
+        "productionStatus": "pending_window_and_quota"
       },
       "brand": "밀크터치",
       "aliases": [
@@ -43242,9 +43267,10 @@
           "checkedAt": "2026-12-05",
           "discontinuedStatus": "unconfirmed",
           "capacityEvidenceUrl": "https://milktouch.co.kr/web/product/big/202601/70b61cfd5f6ca75b00a008880086ee35.jpg",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "pr": 590,
-          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+          "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143"
         },
         {
           "id": "listed:552e28f07d3d1aa878a5430e",
@@ -43260,9 +43286,10 @@
           "checkedAt": "2026-12-05",
           "discontinuedStatus": "unconfirmed",
           "capacityEvidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224648",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "pr": 590,
-          "prHead": "eae8855c09720c98b354111308bb12cda9636802"
+          "prHead": "eae8855c09720c98b354111308bb12cda9636802",
+          "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143"
         }
       ],
       "existingLookupIds": [
@@ -43297,13 +43324,13 @@
     "checkedAt": "2026-12-05T06:51:38.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
-    "newlyMerged": 0,
+    "mainCommit": "918ad5caac16642c0302974621e3fbb72d4edb56",
+    "newlyMerged": 5,
     "productionVerified": 0,
     "deploymentStatus": "deferred_existing_request_and_vercel_daily_quota",
     "newPr": 590,
     "newPrHead": "eae8855c09720c98b354111308bb12cda9636802",
-    "newPrStatus": "open_ci_pending",
+    "newPrStatus": "merged",
     "newlySubmitted": 5,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
@@ -43329,7 +43356,7 @@
       "APLB PDRN 비타민C 앰플 세럼 40ml 국내 전성분 확인",
       "르뮤 검색 23개 확인"
     ],
-    "nextProductionPending": 66,
+    "nextProductionPending": 71,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -43350,8 +43377,8 @@
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "aliasCheckedAt": "2026-12-05T12:45:29.000Z",
-    "workflowRunId": 47516103466,
-    "mergeCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
+    "workflowRunId": 47521193330,
+    "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143",
     "productionFormulaBatchVerified": 51,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -43371,7 +43398,7 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
+    "latestUnpublishedMain": "918ad5caac16642c0302974621e3fbb72d4edb56",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
@@ -43635,10 +43662,10 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
-      "workflowRunId": 47516606757,
-      "status": "completed",
-      "conclusion": "success"
+      "commit": "918ad5caac16642c0302974621e3fbb72d4edb56",
+      "workflowRunId": 47521665160,
+      "status": "in_progress_at_check",
+      "conclusion": null
     },
     "rejectedAttemptHistory": [
       {
@@ -43678,7 +43705,13 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-05T12:45:29.000Z",
-    "productionSearchVerifiedThisRun": 0
+    "productionSearchVerifiedThisRun": 0,
+    "searchMergeMainWorkflow": {
+      "commit": "969e85f93207988ee590502eda89a97fcc530143",
+      "workflowRunId": 47521638398,
+      "status": "in_progress_at_check",
+      "conclusion": null
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -43699,12 +43732,21 @@
     "pr": 590,
     "prHead": "eae8855c09720c98b354111308bb12cda9636802",
     "nextBrandKey": "바노바기",
-    "merged": 0,
+    "merged": 5,
     "production": 0,
     "checkedPercent": 33.3,
-    "totalUnpublishedSearch": 66,
+    "totalUnpublishedSearch": 71,
     "checkedQueueCommit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
     "blockedSources": [],
-    "localSearchTestCount": 46
+    "localSearchTestCount": 46,
+    "workflowRunId": 47521193330,
+    "mergeCommit": "969e85f93207988ee590502eda89a97fcc530143",
+    "localBuild": "success",
+    "latestMainSearchVerification": {
+      "commit": "918ad5caac16642c0302974621e3fbb72d4edb56",
+      "tests": 55,
+      "guardChecks": 4,
+      "newListingsInExperienceComparison": 0
+    }
   }
 }
