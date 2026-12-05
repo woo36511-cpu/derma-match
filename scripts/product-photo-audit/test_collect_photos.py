@@ -136,5 +136,33 @@ class Tests(unittest.TestCase):
         self.assertFalse(can_revisit({**previous,'identity':{'volume':'50ml'}}))
         self.assertFalse(can_revisit({**previous,'reason':'robots_disallowed'}))
 
+    def test_canonical_diagnostics_preserve_conflicting_sku_hold(self):
+        page=html()+'<link rel="canonical" href="'+U.replace('113','114')+'">'
+        with self.assertRaises(Hold) as caught: candidate(P,page,U)
+        self.assertEqual(str(caught.exception),'canonical_mismatch')
+        self.assertEqual(failure(1,caught.exception)['diagnostic']['canonicalSku'],'114')
+    def test_diagnostic_retries_once_and_never_bypass_access_denial(self):
+        self.assertTrue(can_revisit({'reason':'canonical_mismatch','attempts':2,'matcherRevision':4}))
+        self.assertFalse(can_revisit({'reason':'canonical_mismatch','attempts':2,'matcherRevision':5,'diagnostic':{'canonicalSku':'114'}}))
+        self.assertFalse(can_revisit({'reason':'http_403','attempts':1,'matcherRevision':4}))
+    def test_unknown_image_host_records_evidence_without_fetching(self):
+        external='https://unknown.example/product.jpg'
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url!=U: raise AssertionError('unapproved image host fetched')
+                return (html(image=external).encode(),'text/html',url)
+        with self.assertRaises(Hold) as caught:
+            collect({**P,'listingUrl':U},{'라타플랑':{'page_hosts':['rataplan.co.kr']}},Mock(),set(),set())
+        self.assertEqual(failure(1,caught.exception)['diagnostic']['observedImageHost'],'unknown.example')
+    def test_maxclinic_verified_alias_metadata_only(self):
+        a='https://maxclinic.com/product/detail.html?product_no=1074'
+        b='https://www.maxclinic.co.kr/product/detail.html?product_no=1074'
+        self.assertEqual(page_key(a),page_key(b))
+        self.assertNotEqual(page_key(a),page_key(b.replace('1074','1076')))
+        self.assertFalse(allowed(b,{'maxclinic.com'}))
+        self.assertNotEqual(page_key(a),page_key('https://example.com/product/detail.html?product_no=1074'))
+        p={**P,'brand':'맥스클리닉','name':'맥스클리닉 타임리턴 멜라토닌 크림','volume':'50g'}
+        match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 50g')
+        with self.assertRaises(Hold): match(p,'[만족도 1위/기미잡티 케어] 타임리턴 멜라토닌 크림 25g')
 if __name__=='__main__': unittest.main()
 

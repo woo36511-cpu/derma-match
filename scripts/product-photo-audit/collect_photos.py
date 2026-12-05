@@ -19,7 +19,9 @@ PR465=['7245cf88c4cf47c21d0ec965','cfcbb74bd13c2020de4e5194','655fa1c269f39e4b25
 PR465=['listed:'+x for x in PR465]
 VOL=re.compile(r'(?<![\d.])(\d+(?:\.\d+)?)\s*(ml|㎖|g|그램|밀리리터|매|ea|개)(?![a-z])', re.I)
 BAD=re.compile(r'placeholder|no[_-]?image|empty[_-]?thumb|default[_-]?image|(?:^|[/_-])logo(?:[./_-]|$)',re.I)
-class Hold(Exception): pass
+class Hold(Exception):
+    def __init__(self, reason, evidence=None):
+        super().__init__(reason); self.evidence=evidence or {}
 class Retry(Exception):
     def __init__(self, reason, retry_after=0):
         super().__init__(reason); self.retry_after=retry_after
@@ -43,6 +45,8 @@ def volumes(s):
     return {(float(n),{'㎖':'ml','밀리리터':'ml','그램':'g','ea':'개'}.get(u.lower(),u.lower())) for n,u in VOL.findall(unicodedata.normalize('NFKC',str(s)))}
 def namekey(s,p):
     s=unicodedata.normalize('NFKC',str(s))
+    if p.get('brand')=='맥스클리닉':
+        s=re.sub(r'^\s*\[만족도 1위/기미잡티 케어\]\s*','',s)
     if p.get('brand')=='그레이멜린':
         s=re.sub(r'\s*\[(?:집중진정|수분진정|보습진정|긴급진정|탄력충전|수분보습|미백광채|모공탄력|장벽강화|쌀알결광|영양보습|피지조절|매끈탄력|탄력케어|진정장벽|미백윤기|밸런스케어|매끈결광|탄력영양)\]\s*$', '', s)
     k=norm(VOL.sub('',s))
@@ -77,7 +81,12 @@ def explicit_sku(url):
 
 def page_key(url):
     s=urlsplit(encoded_url(url)); sku=explicit_sku(url)
-    return (re.sub(r'^(www|m)\.','',host(url)),sku or s.path+'?'+s.query)
+    domain=re.sub(r'^(www|m)\.','',host(url))
+    # Verified same Korean storefront (NNB Lab, same operator and product 1074).
+    # Compare explicit SKU metadata only; this does NOT add any network host permission.
+    if sku and domain in ('maxclinic.com','maxclinic.co.kr'):
+        domain='maxclinic.com'
+    return (domain,sku or s.path+'?'+s.query)
 
 class Parser(HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=True); self.meta={}; self.ld=[]; self.capture=False; self.buf=[]; self.canonical=None; self.row=None; self.cell=None; self.fields={}
@@ -114,7 +123,9 @@ def nodes(v):
 
 def candidate(p,html,url,allow_missing_volume=False):
     h=Parser(); h.feed(html)
-    if h.canonical and page_key(urljoin(url,h.canonical))!=page_key(url): raise Hold('canonical_mismatch')
+    if h.canonical and page_key(urljoin(url,h.canonical))!=page_key(url):
+        canonical=urljoin(url,h.canonical)
+        raise Hold('canonical_mismatch',{'requestedPageKey':list(page_key(url)),'canonicalHost':host(canonical),'canonicalPath':urlsplit(canonical).path,'canonicalSku':explicit_sku(canonical)})
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     found=[]; eligible=[]; mismatched_sku=False
     relaxed=allow_missing_volume and bool(explicit_sku(url))
@@ -212,7 +223,8 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     html,ctype,final=fetch.get(url,hosts,MAX_HTML)
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
     img,title,method=candidate(p,html.decode('utf-8','replace'),final,allow_missing_volume=True)
-    if BAD.search(img) or not allowed(img,cdns): raise Hold('image_host_or_placeholder')
+    if BAD.search(img): raise Hold('image_host_or_placeholder',{'placeholderHint':True})
+    if not allowed(img,cdns): raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':urlsplit(img).path,'sourcePageKey':list(page_key(final))})
     if img in seen_urls: raise Hold('duplicate_image_review')
     data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
     if BAD.search(img_final): raise Hold('placeholder_redirect')
@@ -231,19 +243,20 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:
         return {"status":"retry","reason":str(error),"nextRetry":(time.time() if now is None else now)+max(error.retry_after,min(86400,900*2**min(attempts,6)))}
-    return {"status":"hold","reason":str(error)}
+    return {"status":"hold","reason":str(error),**({'diagnostic':error.evidence} if isinstance(error,Hold) and error.evidence else {})}
 
 def checkpoint_identity(p):
     return {k:p.get(k) for k in ('id','brand','name','volume','listingUrl','officialUrl')}
 
-MATCHER_REVISION=4
+MATCHER_REVISION=5
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v):
     # Retry a fixed missing-volume serialization bug once, not unrelated malformed records.
     missing_volume_bug=(v.get('reason')=='invalid_record_or_metadata:KeyError' and v.get('matcherRevision')==3 and v.get('identity',{}).get('volume') is None)
     old_matcher=(v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<3
-    return (missing_volume_bug or old_matcher) and v.get('attempts',0)<5
+    diagnostic_retry=v.get('reason') in ('canonical_mismatch','image_host_or_placeholder') and v.get('matcherRevision',1)<5 and not v.get('diagnostic')
+    return (missing_volume_bug or old_matcher or diagnostic_retry) and v.get('attempts',0)<5
 
 def run_locked(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
@@ -272,10 +285,20 @@ def run_locked(args):
             del state[k]
             continue
         if p is not None and v.get('status')=='review_required': seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
-    rank={id:i for i,id in enumerate(PR465)}; rows.sort(key=lambda p:(rank.get(p['id'],len(rank)),str(p['id']) in state,str(p['id'])))
+    rank={id:i for i,id in enumerate(PR465)}
+    rows.sort(key=lambda p:(bool(state.get(str(p['id']),{}).get('attempts',0)),rank.get(p['id'],len(rank)),str(p['id'])))
     if args.seed: rows=[p for p in rows if p['id'] in rank]
+    def eligible(p):
+        k=str(p['id']); prev=state.get(k,{})
+        if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': return False
+        if prev.get('attempts',0)>=5: return False
+        if prev.get('status')=='hold' and not can_revisit(prev): return False
+        return prev.get('nextRetry',0)<=time.time()
+    queue=[p for p in rows if eligible(p)]
+    fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
+    retries=[p for p in queue if state.get(str(p['id']),{}).get('attempts',0)]
     fetch=Fetcher(); count=0; outcomes=Counter(); first_attempts=0; reattempts=0
-    for p in rows:
+    for p in fresh+retries:
         k=str(p['id']); prev=state.get(k,{})
         if k in cached_ids or photos.get(k) or p.get('image') or prev.get('status')=='review_required': continue
         if prev.get('attempts',0)>=5: continue
@@ -292,7 +315,7 @@ def run_locked(args):
         v['attempts']=attempts; v['identity']=checkpoint_identity(p); v['matcherRevision']=MATCHER_REVISION
         outcomes[v['status']]+=1; state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
-    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'statuses':dict(Counter(v['status'] for v in state.values())),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
