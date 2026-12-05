@@ -325,7 +325,10 @@ class HoldRecoveryTests(unittest.TestCase):
         cfg={'page_hosts':['lindsayshop.com'],'image_path_prefixes':{'cafe24img.poxo.com':['/rimsworld/web/product/big/']}}
         self.assertTrue(can_revisit(row,{'린제이':cfg}))
         self.assertFalse(can_revisit(row,{}))
-        self.assertFalse(can_revisit({**row,'matcherRevision':8},{'린제이':cfg}))
+        self.assertTrue(can_revisit({**row,'matcherRevision':8},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':9},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':8,'reason':'robots_disallowed'},{'린제이':cfg}))
+        self.assertFalse(can_revisit({**row,'matcherRevision':8},{'린제이':{**cfg,'collectionAccessDenied':True}}))
         self.assertFalse(can_revisit({**row,'attempts':5},{'린제이':cfg}))
         self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'},{'린제이':cfg}))
         self.assertFalse(can_revisit({**row,'reason':'http_403'},{'린제이':cfg}))

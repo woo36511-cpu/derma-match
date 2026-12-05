@@ -424,7 +424,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=8
+MATCHER_REVISION=9  # Revisit newly scoped CDN paths from revision 8, once.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
