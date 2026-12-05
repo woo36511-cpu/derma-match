@@ -28,7 +28,16 @@ const listingMap=new Map(listingData.products.map(p=>[p.id,p]));
 const discontinued=new Set((listingData.discontinued??[]).map(p=>p.id));
 const strictIds=new Set(approvals.map(p=>p.lookupId));
 const proposedIds=new Set(basic.records.filter(p=>p.status==="reviewed_basic").map(p=>p.lookupId));
-const dateOK=(v,now)=>{const d=Date.parse(v);return Number.isFinite(d)&&d<=now&&now-d<=90*86400000;};
+// Date-only official checks use the same KST day as the runtime policy.
+const dateOK=(v,now)=>{const d=Date.parse(typeof v==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v+"T00:00:00+09:00":v);return Number.isFinite(d)&&d<=now&&now-d<=90*86400000;};
+test("official domestic review date is current from KST midnight, not UTC midnight",()=>{
+ const now=Date.parse("2026-12-06T07:00:00+09:00");
+ expect(dateOK("2026-12-06",now)).toBe(true);
+ expect(dateOK("2026-12-07",now)).toBe(false);
+ expect(dateOK("2026-12-06T08:00:00+09:00",now)).toBe(false);
+ expect(dateOK("2026-08-01",now)).toBe(false);
+ expect(dateOK("invalid",now)).toBe(false);
+});
 function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,excluded,now=Date.now()}){
  const blocked=[],missing=[];
  if(existing)blocked.push("existing_approval_or_hold");
