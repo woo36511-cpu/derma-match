@@ -7,7 +7,7 @@ import { evaluateBatch, fingerprint } from './evaluate.mjs';
 import { reconcileBatches } from './reconcileBatches.mjs';
 import { qualificationListings } from './qualificationListings.mjs';
 
-const baseSha='a51d7c3b396d0b345ad40b3458388cabce1b79fc';
+const baseSha='cd3880ae25a3ccac4b1ab0fa7e3746e1eea6c196';
 const read=async path=>JSON.parse(await readFile(new URL(path,import.meta.url),'utf8'));
 const old=name=>JSON.parse(execFileSync('git',['show',baseSha+':src/data/'+name+'.json'],{encoding:'utf8',maxBuffer:64*1024*1024}));
 const readData=name=>read('../../src/data/'+name+'.json');
