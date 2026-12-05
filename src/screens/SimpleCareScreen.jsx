@@ -1,3 +1,5 @@
+import { useApprovedExperienceFit } from "../hooks/useApprovedExperienceFit";
+import { ProvisionalCareCandidates } from "../components/ProvisionalCareCandidates";
 import { getRecordedRoutineCards, getRoutineSlot, getRoutineSlotReviews, RoutinePlan } from "../components/RoutinePlan";
 import { applyRequestedRoutine } from "../utils/requestedRoutine";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
@@ -269,6 +271,10 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
         retained={retainedCards} slotReviews={slotReviews} declaredSunscreen={recommendationContext.declaredSunscreen} blocked={routineBlocked}
         onRegister={onReviewRoutine} usageStart={usageStart} renderAfterProduct={compareHydration}
         userContext={{ ...recommendationContext, level: profile.hydrationLevel, acneSupport: plan.answers.concern === "acne" }} />
+      {!routineBlocked && !barrierCareFirst && !routine.isHistorical && !routineHasIrritation &&
+        !plan.blockNewBasics && !concernFirst && profile.observationAssessment?.canRecommendBasics === true &&
+        <ProvisionalCareCandidates context={recommendationContext} level={profile.hydrationLevel} skinProfile={profile}
+          retained={retainedCards} slotReviews={slotReviews} onRegister={onReviewRoutine} />}
       {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
         context={recommendationContext} renderedComparison={compareHydration} />}
       {seasonalCream && <section className="care-panel space-y-3" aria-label="반대 계절 크림 추천">
@@ -390,6 +396,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const [index, setIndex] = useState(0);
   const [record, setRecord] = useState(initialRecord ?? null);
   const [showResult, setShowResult] = useState(() => Boolean(initialRecord));
+  const approvedExperience=useApprovedExperienceFit(showResult);
   const [saveError, setSaveError] = useState(false);
   const [reactionStatuses, setReactionStatuses] = useState({});
   const intake = readRoutineSurveyContext(surveyAnswers?.routineIntake);
@@ -446,6 +453,7 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
   const supportTonerForSerum = allowNewBasics && observedSkin?.drynessTiming !== "persistent" &&
     (observedSkin?.washResponse === "tight" || observedSkin?.drynessTiming === "wash") ? serumToKeep?.name : undefined;
   const recommendationContext = { ...currentRoutine, ...reactionContext, requestedSlots,
+    approvedExperience, experienceSkinProfile:profile,
     declaredSunscreen: ["with_sunscreen", "sunscreen_only"].includes(routineScope), suppressedSlots: preferences.suppressedSlots, mainConcern: "none",
     supportTonerForSerum,
     pricePreference: readPricePreference(surveyAnswers),

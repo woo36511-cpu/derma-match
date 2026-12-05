@@ -143,6 +143,43 @@ const signals = [
   [/^(?:살리실릭애씨드|salicylicacid)$/, "BHA"],
 ];
 
+// Diagnostic only: never relax readOfficialFormula's acceptance criteria.
+function unresolvedFormula(reason, retryAction) {
+  return { status: "full_formula_or_identity_unconfirmed", failureReason: reason, retryAction };
+}
+function diagnoseFormulaFields(fields, product, identity) {
+  const values = pattern => new Set([...fields].filter(([key]) => pattern.test(key)).flatMap(([, set]) => [...set]));
+  const names = values(/^(제품명|상품명)$/u);
+  const sizes = values(/^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u);
+  const formulas = values(/^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u);
+  if (names.size > 1 || sizes.size > 1) return unresolvedFormula("identity_fields_conflicting", "verify_exact_sku");
+  const name = [...names][0], size = [...sizes][0];
+  if ((name && identity(name) !== identity(product.name)) ||
+      (size && /^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size) && size.replace(/\s/gu, "").toLowerCase() !== product.volume?.toLowerCase()))
+    return unresolvedFormula("identity_fields_mismatch", "verify_exact_sku");
+  if (!name || !size || !/^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size))
+    return unresolvedFormula("identity_fields_missing_or_unparseable", "inspect_official_identity");
+  if (formulas.size > 1) return unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations");
+  const formula = [...formulas][0];
+  if (!formula || /주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(formula.replace(/\s/gu, "")))
+    return unresolvedFormula("complete_ingredient_text_missing", "inspect_official_label_or_authorized_source");
+  return unresolvedFormula("ingredient_text_rejected_by_parser", "inspect_full_ingredient_text");
+}
+
+// A transient access failure must not erase an earlier unresolved safety hold.
+export function retainUnresolvedHold(previous, result, identity, attemptedAt) {
+  if (previous?.status === "full_formula_or_identity_unconfirmed" &&
+      result.status === "official_source_unavailable" &&
+      previous.name === identity.name && previous.volume === identity.volume &&
+      previous.officialUrl === identity.officialUrl) {
+    return { status: previous.status, failureReason: previous.failureReason ?? "legacy_unresolved",
+      retryAction: previous.retryAction ?? "inspect_official_label_or_authorized_source",
+      lastAttemptStatus: result.status, lastAttemptFailureReason: result.failureReason ?? "source_request_failed",
+      lastAttemptAt: attemptedAt, unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt };
+  }
+  return result;
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -157,9 +194,9 @@ export function analyzeOfficialFormula(html, product) {
   if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
   if (product.brand === "리더스코스메틱") fields = leadersProductFields(html, product, identity, standardFields);
-  if (!fields) return { status: "full_formula_or_identity_unconfirmed" };
+  if (!fields) return unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "inspect_brand_parser_and_exact_sku");
   const formula = readOfficialFormula(html, product, identity, fields);
-  if (!formula) return { status: "full_formula_or_identity_unconfirmed" };
+  if (!formula) return diagnoseFormulaFields(fields, product, identity);
 
   const ingredientSignals = formula.ingredients.flatMap(ingredient => {
     const match = signals.find(([pattern]) => pattern.test(normalize(ingredient)));
@@ -249,10 +286,60 @@ export async function reviewOfficialFormulaPage(html, product, saved, robots, re
   try {
     bytes = await readImage(imageUrl.href);
   } catch {
-    return { status: "official_source_unavailable" };
+    return { status: "official_source_unavailable", failureReason: "ingredient_image_request_failed", retryAction: "retry_official_source" };
   }
   return createHash("sha256").update(bytes).digest("hex") === image.sha256 ?
-    { status: "verified_official_ingredient_image_unchanged" } : result;
+    { status: "verified_official_ingredient_image_unchanged" } : unresolvedFormula("ingredient_image_hash_changed", "reverify_current_label");
+}
+
+// Prefer fresh formula work over re-fetching unchanged evidence; reserve capacity for rechecks.
+// This changes only ordering, never the official-source or recommendation evidence gates.
+export function selectFormulaReviewBatch(eligible, { verified, reports, newlyDiscovered, unfinished, allowed, batchLimit, hostLimit }) {
+  const batch = [];
+  const byHost = new Map();
+  const chosen = new Set();
+  const categories = new Set(["cleanser", "toner", "serum", "moisturizer", "sunscreen"]);
+  const rows = eligible.filter(({ product }) => categories.has(product.category) &&
+    !/클렌징\s*밤|\bcleansing[\s-]*balm\b/iu.test(product.name));
+  const savedMatches = product => {
+    const saved = verified[product.id];
+    return saved?.name === product.name && saved.volume === product.volume &&
+      saved.category === product.category && saved.sourceUrl === product.officialUrl &&
+      Array.isArray(saved.ingredients) && saved.ingredients.length > 0 &&
+      Number.isFinite(Date.parse(saved.checkedAt));
+  };
+  const reportReady = ({ product, url }) => {
+    const report = reports.get(product.id);
+    return report?.name === product.name && report.volume === product.volume &&
+      report.officialUrl === url.href && report.status === "formula_analysis_ready_for_review" &&
+      Array.isArray(report.ingredients) && report.ingredients.length > 0;
+  };
+  const fresh = rows.filter(row => !savedMatches(row.product) && !reportReady(row));
+  const freshIds = new Set(fresh.map(row => row.product.id));
+  const rechecks = rows.filter(row => !freshIds.has(row.product.id));
+  function add(rows, limit, perHost = hostLimit) {
+    for (const row of rows) {
+      if (batch.length >= limit) break;
+      if (chosen.has(row.product.id) || !allowed(row.url.href)) continue;
+      const key = row.url.hostname.toLowerCase().replace(/^(?:www|m)\./, "");
+      const group = byHost.get(key) ?? [];
+      if (group.length >= perHost) continue;
+      group.push(row);
+      byHost.set(key, group);
+      chosen.add(row.product.id);
+      batch.push(row);
+    }
+  }
+  // Resume interrupted work first. Reserve one quarter of remaining slots for rechecks.
+  add(rows.filter(row => unfinished.has(row.product.id)), batchLimit);
+  const freshLimit = batch.length + Math.ceil((batchLimit - batch.length) * 0.75);
+  // Half of fresh capacity initially goes to new listings, then fill from the oldest backlog.
+  const newLimit = batch.length + Math.ceil((freshLimit - batch.length) / 2);
+  add(fresh.filter(row => newlyDiscovered.has(row.product.id)), newLimit, Math.max(1, Math.floor(hostLimit / 2)));
+  add(fresh, freshLimit);
+  add(rechecks, batchLimit);
+  add(fresh, batchLimit);
+  return { batch, byHost, freshIds };
 }
 
 async function main(source, output, previousPath) {
@@ -314,52 +401,33 @@ async function main(source, output, previousPath) {
     return !old || old.name !== product.name || (product.volume && old.volume !== product.volume) ||
       old.officialUrl !== product.officialUrl;
   }).map(product => product.id));
-  const needsFirstCheck = ({ product }) => newlyDiscovered.has(product.id) && !reports.get(product.id).attemptedAt;
-  const byHost = new Map();
-  const batch = [];
-  function addToBatch(rows, limit, hostLimit) {
-    for (const row of rows) {
-      if (batch.length >= limit) break;
-      if (batch.includes(row) || !gate.allowed(row.url.href)) continue;
-      const key = host(row.url.hostname);
-      if (!byHost.has(key)) byHost.set(key, []);
-      const group = byHost.get(key);
-      if (group.length >= hostLimit) continue;
-      group.push(row);
-      batch.push(row);
-    }
-  }
-  const pending = eligible.filter(({ product }) => {
-    const saved = verified[product.id];
-    return known.has(product.id) && !newlyDiscovered.has(product.id) &&
-      (!(saved && saved.name === product.name && saved.volume === product.volume && saved.sourceUrl === product.officialUrl) ||
-        !reports.get(product.id)?.productFitReview);
-  });
   const batchLimit = boundedInt(process.env.FORMULA_BATCH_LIMIT, 192, 768);
   const hostLimit = 12;
-  const priorityQuota = Math.floor(batchLimit / 2);
   const unfinished = new Set(previous.resume?.remaining ?? []);
-  addToBatch(eligible.filter(row => unfinished.has(row.product.id)), batchLimit, hostLimit);
-  addToBatch(pending, priorityQuota, hostLimit / 2);
-  addToBatch(eligible.filter(needsFirstCheck), Math.min(batchLimit, batch.length + priorityQuota), hostLimit);
-  addToBatch(pending, batchLimit, hostLimit);
-  addToBatch(eligible, batchLimit, hostLimit);
+  const { batch, byHost, freshIds } = selectFormulaReviewBatch(eligible, {
+    verified, reports, newlyDiscovered, unfinished, allowed: gate.allowed, batchLimit, hostLimit,
+  });
   const checkedAt = new Date().toISOString();
   const readSource = async (url, encoding = "utf8") => (await gate.request(url, headers => exec("curl", [
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
     "-A", "DearSinceCatalog/1.0", ...headers, "--", url,
   ], { encoding, maxBuffer: 3_000_000 }))).stdout;
   async function review({ product, url }) {
-    let result = { status: "official_source_unavailable" };
+    let result = { status: "official_source_unavailable", failureReason: "robots_unavailable_or_invalid", retryAction: "retry_official_source" };
     try {
       if (!allowed.has(url.origin)) allowed.set(url.origin, await readSource(new URL("/robots.txt", url).href).catch(() => ""));
       const robots = allowed.get(url.origin);
+      if (/^\s*(?:user-agent|sitemap)\s*:/im.test(robots) && !allowsPublicCatalogPath(robots, url.pathname + url.search)) {
+        result = { status: "official_source_unavailable", failureReason: "robots_path_disallowed", retryAction: "inspect_permitted_alternative_source" };
+      }
       if (/^\s*(?:user-agent|sitemap)\s*:/im.test(robots) && allowsPublicCatalogPath(robots, url.pathname + url.search)) {
         await new Promise(resolve => setTimeout(resolve, 5000));
         result = await reviewOfficialFormulaPage(await readSource(url.href), product, verified[product.id],
           robots, imageUrl => readSource(imageUrl, "buffer"));
       }
-    } catch { /* Retry unavailable pages on their next turn. */ }
+    } catch { result = { status: "official_source_unavailable", failureReason: "official_page_request_or_processing_failed", retryAction: "retry_official_source" }; }
+    result = retainUnresolvedHold(reports.get(product.id), result,
+      { name: product.name, volume: product.volume, officialUrl: url.href }, checkedAt);
     const lastFormulaHash = reports.get(product.id)?.lastFormulaHash;
     const formulaChanged = Boolean(lastFormulaHash && result.hash && result.hash !== lastFormulaHash);
     reports.set(product.id, { name: product.name, officialUrl: url.href, volume: product.volume, attemptedAt: checkedAt, ...result,
@@ -387,7 +455,7 @@ async function main(source, output, previousPath) {
   }));
   await checkpoint(snapshot());
   console.log(`${catalog.size - [...discontinued].filter(id => catalog.has(id)).length} active listings in review scope.`);
-  console.log(`${batch.filter(row => pending.includes(row) && !remaining.has(row.product.id)).length} existing unresolved listings rechecked.`);
+  console.log(`${batch.filter(row => freshIds.has(row.product.id) && !remaining.has(row.product.id)).length} fresh or unresolved formula candidates checked.`);
   console.log(`${batch.length - remaining.size} official product pages checked; ${batch.filter(({ product }) => !remaining.has(product.id) &&
     reports.get(product.id).status === "formula_analysis_ready_for_review").length} analyses ready for review.`);
 }

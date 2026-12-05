@@ -1,0 +1,55 @@
+name: Qualification evidence dry run
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/**'
+      - '.github/workflows/qualification-dry-run.yml'
+      - 'src/data/catalogQualificationEvidence.json'
+      - 'src/data/verifiedRoutineFormulas.json'
+      - 'src/data/routineLookupExpansion.json'
+      - 'src/data/routineLookupProducts.json'
+      - 'src/data/catalogRecommendationApprovals.json'
+      - 'src/utils/getAdultFacialScopeIssue.js'
+      - 'src/utils/qualificationListings.js'
+  workflow_dispatch:
+  schedule:
+    - cron: '47 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qualification-dry-run-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unit tests
+        run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/reconcileBatches.test.mjs
+      - name: Evaluate verified formulas without writing catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -f src/data/catalogQualificationEvidence.json ]]; then
+            node scripts/qualification/run.mjs . src/data/catalogQualificationEvidence.json > "$RUNNER_TEMP/qualification-report.json"
+          else
+            node scripts/qualification/run.mjs . > "$RUNNER_TEMP/qualification-report.json"
+          fi
+          node -e 'const r=require(process.argv[1]);console.log(JSON.stringify(r.counts,null,2))' "$RUNNER_TEMP/qualification-report.json" >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
+      - name: Upload evaluation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: qualification-report
+          path: ${{ runner.temp }}/qualification-report.json
+          retention-days: 7

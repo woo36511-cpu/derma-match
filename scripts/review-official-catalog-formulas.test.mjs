@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
-import { analyzeOfficialFormula, reviewOfficialFormulaPage } from "./review-official-catalog-formulas.mjs";
+import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 
 test("a manually read ingredient image keeps its existing formula only on the matching official detail", async () => {
   const url = "https://pevoniahomecare.com/product/클렌저-200ml/697/";
@@ -87,7 +87,7 @@ test("ingredient signals require matching official product, size, and full ingre
     activeIngredients: { concentrations: [{ ingredient: "나이아신아마이드", value: 5, unit: "%" }], concentrationStatus: "official_amounts_found" },
   });
   for (const page of [html.replace("30 ml", "50 ml"), html.replace("TEST 보습 세럼", "TEST 수분 세럼"), html.replace("전성분", "주요성분")]) {
-    assert.deepEqual(analyzeOfficialFormula(page, product), { status: "full_formula_or_identity_unconfirmed" });
+    assert.equal(analyzeOfficialFormula(page, product).status, "full_formula_or_identity_unconfirmed");
   }
 });
 
@@ -113,4 +113,80 @@ test("Leaders matches the single product title, SKU, disclosure size, and full f
   ]) {
     assert.equal(analyzeOfficialFormula(source, product).status, "full_formula_or_identity_unconfirmed");
   }
+});
+
+function schedulerFixture(id, hostname = "example.com", extra = {}) {
+  const url = new URL("https://" + hostname + "/" + id);
+  return { url, product: { id, name: id, volume: "100ml", category: "toner", officialUrl: url.href, ...extra } };
+}
+const schedulerSaved = row => ({ name: row.product.name, volume: row.product.volume,
+  category: row.product.category, sourceUrl: row.product.officialUrl,
+  ingredients: ["정제수"], checkedAt: "2026-12-04T00:00:00Z" });
+const schedulerOptions = overrides => ({ verified: {}, reports: new Map(), newlyDiscovered: new Set(),
+  unfinished: new Set(), allowed: () => true, batchLimit: 4, hostLimit: 12, ...overrides });
+
+test("formula scheduler reserves fresh work and does not drop periodic rechecks", () => {
+  const old = Array.from({length: 4}, (_, i) => schedulerFixture("old" + i));
+  const fresh = Array.from({length: 4}, (_, i) => schedulerFixture("fresh" + i));
+  const verified = Object.fromEntries(old.map(row => [row.product.id, schedulerSaved(row)]));
+  const { batch, freshIds } = selectFormulaReviewBatch([...old, ...fresh], schedulerOptions({ verified }));
+  assert.equal(batch.filter(row => freshIds.has(row.product.id)).length, 3);
+  assert.equal(batch.length, 4);
+  assert.equal(batch[3].product.id, "old0");
+});
+test("formula scheduler resumes first and respects cooldown, scope, and normalized host caps", () => {
+  const a = schedulerFixture("a", "www.example.com"), b = schedulerFixture("b", "m.example.com");
+  const c = schedulerFixture("c", "other.example"), blocked = schedulerFixture("blocked", "blocked.example");
+  const balm = schedulerFixture("balm", "third.example", { name: "클렌징 밤", category: "cleanser" });
+  const mask = schedulerFixture("mask", "third.example", { category: "mask" });
+  const { batch } = selectFormulaReviewBatch([a, b, c, blocked, balm, mask], schedulerOptions({
+    unfinished: new Set(["b"]), allowed: url => !url.includes("blocked.example"), hostLimit: 1 }));
+  assert.deepEqual(batch.map(row => row.product.id), ["b", "c"]);
+});
+test("formula scheduler avoids prioritizing unchanged extracted evidence and prioritizes changed formulas", () => {
+  const ready = schedulerFixture("ready"), changed = schedulerFixture("changed"), fresh = schedulerFixture("fresh");
+  const reports = new Map([["ready", { ...schedulerSaved(ready), officialUrl: ready.url.href,
+    status: "formula_analysis_ready_for_review" }]]);
+  const verified = { changed: { ...schedulerSaved(changed), volume: "50ml" } };
+  const { batch, freshIds } = selectFormulaReviewBatch([ready, changed, fresh], schedulerOptions({ reports, verified, batchLimit: 2 }));
+  assert.deepEqual([...freshIds], ["changed", "fresh"]);
+  assert.deepEqual(batch.map(row => row.product.id), ["changed", "fresh"]);
+});
+test("formula scheduler fills unused recheck capacity without duplicates", () => {
+  const rows = Array.from({length: 5}, (_, i) => schedulerFixture("new" + i));
+  const { batch } = selectFormulaReviewBatch([...rows, rows[0]], schedulerOptions({ newlyDiscovered: new Set(["new4"]) }));
+  assert.equal(batch.length, 4);
+  assert.equal(batch[0].product.id, "new4");
+  assert.equal(new Set(batch.map(row => row.product.id)).size, 4);
+});
+
+test("formula failure diagnostics distinguish identity, missing disclosure and parser rejection without approval", () => {
+  const product = { brand: "테스트", name: "테스트 세럼", volume: "30ml" };
+  const html = '<table><tr><th>제품명</th><td>테스트 세럼</td></tr><tr><th>용량</th><td>30ml</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 베타인, 향료</td></tr></table>';
+  assert.equal(analyzeOfficialFormula(html, product).status, "formula_analysis_ready_for_review");
+  for (const [page, reason] of [
+    [html.replace("30ml", "50ml"), "identity_fields_mismatch"],
+    [html.replace("제품명", "기타"), "identity_fields_missing_or_unparseable"],
+    [html.replace("전성분", "주요성분"), "complete_ingredient_text_missing"],
+    [html.replace("정제수, 글리세린, 판테놀, 베타인, 향료", "정제수, 글리세린"), "ingredient_text_rejected_by_parser"],
+    [html.replace("</table>", "<tr><th>전성분</th><td>판테놀</td></tr></table>"), "ingredient_declarations_conflicting"],
+  ]) {
+    const result = analyzeOfficialFormula(page, product);
+    assert.equal(result.status, "full_formula_or_identity_unconfirmed");
+    assert.equal(result.failureReason, reason);
+    assert.equal(result.ingredients, undefined);
+  }
+});
+test("a transient retry cannot clear an exact unresolved hold", () => {
+  const identity = { name: "세럼", volume: "30ml", officialUrl: "https://example.com/product/1" };
+  const previous = { ...identity, status: "full_formula_or_identity_unconfirmed", attemptedAt: "2026-12-01T00:00:00Z", failureReason: "identity_fields_mismatch" };
+  const failure = { status: "official_source_unavailable", failureReason: "source_request_failed" };
+  const result = retainUnresolvedHold(previous, failure, identity, "2026-12-05T00:00:00Z");
+  assert.equal(result.status, previous.status);
+  assert.equal(result.failureReason, previous.failureReason);
+  assert.equal(result.lastAttemptStatus, failure.status);
+  assert.equal(result.unresolvedSince, previous.attemptedAt);
+  assert.equal(retainUnresolvedHold(previous, failure, { ...identity, volume: "50ml" }, "2026-12-05T00:00:00Z"), failure);
+  const success = { status: "formula_analysis_ready_for_review" };
+  assert.equal(retainUnresolvedHold(previous, success, identity, "2026-12-05T00:00:00Z"), success);
 });

@@ -5,10 +5,11 @@ import { readFile, writeFile } from "node:fs/promises";
 import { officialListingImage, stores } from "./sync-official-routine-catalog.mjs";
 
 const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
+const formulaPath = process.env.ROUTINE_EXISTING_FORMULAS || new URL("../src/data/verifiedRoutineFormulas.json", import.meta.url);
 if (!source) throw new Error("Expected a discovery snapshot path");
 const read = async path => JSON.parse(await readFile(path, "utf8"));
-const [fresh, existing, formulaReport] = await Promise.all([
-  read(source), read(destination), formulaReportPath ? read(formulaReportPath) : null,
+const [fresh, existing, formulaReport, verifiedFormulas] = await Promise.all([
+  read(source), read(destination), formulaReportPath ? read(formulaReportPath) : null, read(formulaPath),
 ]);
 if (fresh.market !== "KR" || fresh.provenance !== "official_listing_identity_only" || !Array.isArray(fresh.products))
   throw new Error("Unrecognized official listing snapshot");
@@ -45,6 +46,22 @@ for (const candidate of fresh.products) {
   const { id, name, brand, category } = candidate;
   const old = items.get(id);
   if (old && (old.brand !== brand || old.category !== category)) continue;
+  // A listing-only refresh must not silently invalidate a verified formula's exact identity.
+  // A genuine discontinued listing is handled above; a fresh exact formula review can update identity.
+  const saved = verifiedFormulas[id];
+  const oldVerified = old && saved?.name === old.name && saved.volume === old.volume &&
+    saved.category === old.category && saved.sourceUrl === old.officialUrl &&
+    Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
+  const nextVolume = candidate.volume === undefined ? old?.volume : candidate.volume;
+  if (oldVerified && (name !== old.name || nextVolume !== old.volume || url.href !== old.officialUrl)) {
+    const review = formulaReport?.products?.[id];
+    const freshExact = review?.status === "formula_analysis_ready_for_review" && review.name === name &&
+      review.volume === nextVolume && review.officialUrl === url.href &&
+      Number.isFinite(Date.parse(formulaReport?.checkedAt)) && review.attemptedAt === formulaReport.checkedAt &&
+      Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt) &&
+      Array.isArray(review.ingredients) && review.ingredients.length > 0;
+    if (!freshExact) continue;
+  }
   if (old?.volume && candidate.volume && old.volume !== candidate.volume) {
     // A listing-only size change can describe an option or bundle. Require a fresh, exact detail review.
     const review = formulaReport?.products?.[id];
