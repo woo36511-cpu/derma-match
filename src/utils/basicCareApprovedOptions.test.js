@@ -17,7 +17,7 @@ const hypotheticalRecords=registry.records.map(r=>({...r,status:"reviewed_basic"
 const independent={records:hypotheticalRecords,resolveProduct:id=>({...formulas[id],id,officialUrl:formulas[id].sourceUrl}),catalogProduct:()=>undefined};
 const simulate=(extra={})=>select({...independent,...extra});
 test("actual catalog: both Etude lookup aliases resolve to existing reviewed products, no new approvals",async()=>{
- expect((await select()).map(x=>x.id)).toEqual(["lookup:aestura:1117"]);
+ expect((await select()).map(x=>x.id)).toEqual(["lookup:aestura:1117","lookup:bioderma:1474"]);
  for(const r of registry.records.filter(x=>x.status==='existing_catalog_duplicate')){
   const resolved=getRoutineLookupProduct(r.lookupId),p=getProductById(r.existingCatalogId),f=formulas[r.lookupId];
   expect(resolved?.id).toBe(r.existingCatalogId);
@@ -27,7 +27,7 @@ test("actual catalog: both Etude lookup aliases resolve to existing reviewed pro
   expect(getProductEvidenceStatus(p).eligible).toBe(true);
  }
  // Even if someone relabels the duplicate record as reviewed, the resolver blocks it.
- expect((await select({records:hypotheticalRecords})).map(x=>x.id)).toEqual(['lookup:aestura:1117']);
+ expect((await select({records:hypotheticalRecords})).map(x=>x.id)).toEqual(['lookup:aestura:1117','lookup:bioderma:1474']);
 });
 test("hypothetical independent products can pass without invented ratings",async()=>{
  const rows=await simulate();
@@ -61,6 +61,24 @@ test("real Aestura recommendation keeps exact SKU and formula in existing-produc
  }finally{clock.mockRestore();}
 });
 
+
+test("Bioderma 1474 basic moisturizing proposal: exact current identity, no fabricated fit and original option retained",async()=>{
+ const id="lookup:bioderma:1474",r=registry.records.find(x=>x.lookupId===id),f=formulas[id];
+ const rows=await select(),p=rows.find(x=>x.id===id);
+ expect(rows.map(x=>x.id)).toContain("lookup:aestura:1117");
+ expect(p).toBeTruthy();expect(p.name).toBe(f.name);expect(p.volume).toBe("200ml");expect(p.formulaHash).toBe(await fingerprint(f));
+ expect(p.formulaHash).toBe(r.formulaHash);expect(p.manufacturerFinish).toBeNull();expect(p.hydrationLevel).toBeNull();expect(p.tolerability).toBe("unconfirmed");expect(p.sensitivitySafe).toBe(false);
+ expect(getRoutineLookupProduct(id)?.id).toBe(id);expect(getProductById(id)).toBeUndefined();
+ const light=await select({inputs:{...inputs,context:{...inputs.context,careNeeds:{lightTextureNeed:8}}}});
+ expect(light[0].id).toBe("lookup:aestura:1117");expect(light.find(x=>x.id===id)?.comparison).toBe("not_comparable");
+ expect((await select({strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]})).map(x=>x.id)).not.toContain(id);
+ expect((await select({inputs:{...inputs,context:{...inputs.context,isSensitive:true}}}))).toEqual([]);
+ const clock=jest.spyOn(Date,"now").mockReturnValue(now);
+ try{const collected=getRecheckExperienceProducts([{id,reaction:"comfortable"}],[],{[id]:{status:"consistent"}});
+  expect(collected).toHaveLength(1);expect(collected[0].id).toBe(id);expect(collected[0].volume).toBe("200ml");expect(await fingerprint(collected[0].catalogFormula)).toBe(r.formulaHash);
+  expect(getRecheckExperienceProducts([{id}],[],{[id]:{status:"never_used"}})).toEqual([]);
+ }finally{clock.mockRestore();}
+});
 
 test("related held pack size blocks an otherwise eligible independent basic product",async()=>{
  const id="lookup:aestura:1117",f=formulas[id];
