@@ -1,0 +1,90 @@
+name: Photo collection schedule recovery
+on:
+  pull_request:
+    paths: ['.github/workflows/photo-collection-recovery.yml']
+  workflow_run:
+    workflows: ['Product and app regression checks', 'Brand catalog discovery watch', 'Catalog discovery watchdog', 'Catalog evidence batch']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dearsince-photo-schedule-recovery
+  cancel-in-progress: false
+env:
+  RECOVERY_FILTER: >-
+    (.workflow_runs | type == "array") and
+    (all(.workflow_runs[]; .status == "completed")) and
+    (all(.workflow_runs[]; (.conclusion != "success" or .updated_at < $success_cutoff))) and
+    (all(.workflow_runs[]; .created_at < $attempt_cutoff))
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test recovery decisions without dispatch or writes
+        shell: bash
+        run: |
+          set -euo pipefail
+          decide() {
+            jq -e --arg success_cutoff '2026-12-05T01:00:00Z' --arg attempt_cutoff '2026-12-05T02:00:00Z' "$RECOVERY_FILTER" >/dev/null
+          }
+          echo '{"workflow_runs":[]}' | decide
+          echo '{"workflow_runs":[{"status":"completed","conclusion":"success","updated_at":"2026-12-05T00:59:00Z","created_at":"2026-12-05T00:50:00Z"}]}' | decide
+          if echo '{"workflow_runs":[{"status":"completed","conclusion":"success","updated_at":"2026-12-05T01:01:00Z","created_at":"2026-12-05T00:50:00Z"}]}' | decide; then exit 1; fi
+          if echo '{"workflow_runs":[{"status":"completed","conclusion":"failure","updated_at":"2026-12-05T02:05:00Z","created_at":"2026-12-05T02:01:00Z"}]}' | decide; then exit 1; fi
+          for status in queued in_progress waiting requested pending; do
+            if jq -n --arg status "$status" '{workflow_runs:[{status:$status}]}' | decide; then exit 1; fi
+          done
+          if echo '{"workflow_runs":null}' | decide; then exit 1; fi
+          echo 'Recovery decision fixtures passed; no dispatch performed.'
+  recover:
+    if: >-
+      github.repository == 'woo36511-cpu/derma-match' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'workflow_run' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        (github.event.workflow_run.event == 'push' ||
+         github.event.workflow_run.event == 'schedule' ||
+         github.event.workflow_run.event == 'workflow_dispatch')))
+    permissions:
+      contents: read
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Recover overdue photo collection only
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/product-photo-collection.yml"
+          state=$(gh api "$endpoint" --jq .state)
+          test "$state" = active || { echo "Collector not active; refusing dispatch"; exit 1; }
+          success_cutoff=$(date -u -d '75 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          attempt_cutoff=$(date -u -d '30 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          runs=$(gh api "$endpoint/runs?per_page=100")
+          jq -e '(.workflow_runs | type == "array")' <<< "$runs" >/dev/null
+          if ! jq -e --arg success_cutoff "$success_cutoff" --arg attempt_cutoff "$attempt_cutoff" "$RECOVERY_FILTER" <<< "$runs" >/dev/null; then
+            echo 'Recent or active collection; no recovery needed.'
+            exit 0
+          fi
+          for status in in_progress queued waiting requested pending; do
+            n=$(gh api "$endpoint/runs?status=$status&per_page=1" --jq .total_count)
+            test "$n" = 0 || { echo "Collector $status; no dispatch"; exit 0; }
+          done
+          # Recheck both branches immediately before dispatch. The collector's
+          # existing concurrency group serializes collection/persistence.
+          runs=$(gh api "$endpoint/runs?per_page=100")
+          jq -e '(.workflow_runs | type == "array")' <<< "$runs" >/dev/null
+          if ! jq -e --arg success_cutoff "$success_cutoff" --arg attempt_cutoff "$attempt_cutoff" "$RECOVERY_FILTER" <<< "$runs" >/dev/null; then
+            echo 'Collection state changed; no dispatch.'
+            exit 0
+          fi
+          gh workflow run product-photo-collection.yml --repo "$GITHUB_REPOSITORY" --ref main
+          echo 'Requested review-only collection; verify actual completion and checkpoint separately.'

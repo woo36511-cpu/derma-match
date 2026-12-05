@@ -65,7 +65,8 @@ if (archive) {
     row.versions[hash] ??= { previousVerified: saved };
     const reason = excluded.has(id) ? "excluded_or_discontinued" : !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" : review?.status ?? "identity_or_evidence_unconfirmed";
     const attemptedAt = [review?.attemptedAt, report.checkedAt, saved.checkedAt].filter(value => Number.isFinite(Date.parse(value))).sort((a,b) => Date.parse(b)-Date.parse(a))[0] ?? null;
-    row.latestRecheck = { reason, attemptedAt, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash };
+    row.latestRecheck = { reason, attemptedAt, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash,
+      ...(reason === "full_formula_or_identity_unconfirmed" && review?.failureReason ? { failureReason: review.failureReason, retryAction: review.retryAction ?? null } : {}) };
   }
   for (const [id, row] of Object.entries(archive.products)) {
     row.currentlyActive = Object.hasOwn(formulas, id);
