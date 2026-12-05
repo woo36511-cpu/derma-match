@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:45:29.000Z",
-  "baseCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
+  "updatedAt": "2026-12-05T11:48:10.000Z",
+  "baseCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "미프",
+  "nextBrandKey": "밀리밀리",
   "counts": {
     "queue": 475,
-    "brandsChecked": 154,
+    "brandsChecked": 156,
     "brandsFullyCovered": 0,
-    "newCandidates": 3,
-    "pendingPublication": 0
+    "newCandidates": 15,
+    "pendingPublication": 15
   },
   "brands": {
     "비오투름": {
@@ -41217,7 +41217,13 @@
           "reason": "공식몰이 210g·80매 톤업으로 표기. 올리브영 ID의 국내 본품 용량과 리뉴얼 동일성 직접 확인 대기.",
           "checkedAt": "2026-12-05",
           "discontinuedStatus": "unconfirmed",
-          "status": "comparison_pending"
+          "status": "comparison_pending",
+          "alternateEvidence": [
+            {
+              "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000572140062",
+              "observed": "공개 상세에서 잡티씨 톤업 앰플패드 210g·80매 판매번호 1000572140062 확인. 올리브영 상세 용량과 버전 일치 근거는 미확인."
+            }
+          ]
         }
       ],
       "unconfirmed": [
@@ -41363,20 +41369,1160 @@
         "localBuild": "success",
         "productionStatus": "pending_window"
       }
+    },
+    "미프": {
+      "brand": "미프",
+      "aliases": [
+        "MIP",
+        "미남프로젝트"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징 및 올리브영에서 비타에너지 폼 150ml의 기존 ID 확인. 3입은 같은 본품.",
+        "toner": "국내 독립 판매 토너는 확인한 하위 목록에서 미발견. 사이트맵의 예전 스킨 상세에는 상품 내용 없음.",
+        "serum": "공식 스킨케어 및 전체 최종 페이지에서 독립 얼굴 세럼 미발견. UV 에센스는 범위 제외.",
+        "moisturizer": "공식 스킨케어·올인원 로션에서 비타맥스 스킨로션 200ml 단독 SKU 497 확인. 같은 200ml와 리필 묶음은 중복 제외."
+      },
+      "sources": [
+        {
+          "url": "https://mipkorea.com/product/list.html?cate_no=86",
+          "scope": "전제품",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            16
+          ]
+        },
+        {
+          "url": "https://mipkorea.com/product/list.html?cate_no=87",
+          "scope": "베스트",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://mipkorea.com/product/list.html?cate_no=128",
+          "scope": "스킨케어",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            9
+          ]
+        },
+        {
+          "url": "https://mipkorea.com/product/list.html?cate_no=129",
+          "scope": "올인원 로션",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://mipkorea.com/product/list.html?cate_no=143",
+          "scope": "첫구매",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://mipkorea.com/product/list.html?cate_no=148",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://mipkorea.com/sitemap.xml",
+          "scope": "공식 사이트맵",
+          "status": "checked",
+          "listedProductUrls": 64
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001680",
+          "scope": "올리브영 브랜드관",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:3366cd19b7a70aeb7210cdef",
+          "name": "미프 비타맥스 남자 올인원 로션",
+          "brand": "미프",
+          "brandAlias": "MIP",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "listingUrl": "https://mipkorea.com/product/detail.html?product_no=497",
+          "sourceProductId": "497",
+          "officialName": "비타맥스 남자 올인원 로션 스킨 본품 200ml",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:5293c122c6c5190529f095ec",
+        "listed:6cefaa09f95976cbf31a8d23",
+        "listed:bb531167b7b754064ac5a25e"
+      ],
+      "unconfirmed": [
+        "공개 사이트맵의 기존 SKU 38, 39, 50, 62, 63, 322, 364는 HTTP 200 일반 브랜드 화면만 반환. 현재 국내 단품 유통·단종·리뉴얼 연결 미확인.",
+        "올리브영 시카맥스·모이스처는 본품과 리필 구성. 별도 단품과 버전 동일성은 추가 확인."
+      ],
+      "publication": {
+        "pr": 587,
+        "prHead": "ee42b927e5eb99243a75529290053b1f7355f852",
+        "status": "pr_open_ci_pending"
+      }
+    },
+    "믹순": {
+      "brand": "믹순",
+      "aliases": [
+        "MIXSOON"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 클렌징, 스킨케어 및 올리브영에서 병풀 폼·워터, 콩 오일, PDRN 젤 클렌저 등의 기존 검색 ID 확인. 세트·밤 제외.",
+        "toner": "공식 토너·패드와 발효 라인의 토너 패드 6개 확인.",
+        "serum": "공식 에센스·세럼 세 페이지 및 관련 라인에서 프리미엄 세럼 2개, 시카 히알샷 2개 확인.",
+        "moisturizer": "공식 크림 및 갈락토미세스·비피다·병풀 라인에서 프리미엄 크림 3개와 비타민 C 크림 1개 확인."
+      },
+      "sources": [
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=65",
+          "scope": "공식 전제품",
+          "status": "last_page_checked",
+          "lastPage": 9,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            5
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=67",
+          "scope": "베스트",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            8
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=80",
+          "scope": "토너·패드",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            20
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=83",
+          "scope": "에센스·세럼",
+          "status": "last_page_checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            3
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=104",
+          "scope": "신상품",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            17
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=106",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=108",
+          "scope": "크림",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            18
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=109",
+          "scope": "브랜드·라인 목록",
+          "status": "last_page_checked",
+          "lastPage": 7,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            11
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=116",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            10
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=151",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=169",
+          "scope": "스킨케어 전체",
+          "status": "last_page_checked",
+          "lastPage": 7,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            12
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=170",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            6
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=171",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            14
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=172",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            14
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=173",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            11
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=176",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=183",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=195",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            13
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=228",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            1
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=231",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=235",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=238",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            14
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=239",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            4
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=240",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            5
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=241",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            6
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=266",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            10
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=268",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=295",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=317",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=324",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            5
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=382",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=419",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=420",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=421",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=422",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=429",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=430",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=431",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=432",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            0
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=461",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=464",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=465",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/product/list.html?cate_no=466",
+          "scope": "공식 추가 카테고리·라인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://mixsoon.co.kr/sitemap.xml",
+          "scope": "공식 사이트맵",
+          "status": "checked",
+          "listedUrls": 252,
+          "listedProductUrls": 155
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003666",
+          "scope": "올리브영 브랜드관",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            24,
+            7
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:e9ac5f03c2af78ad44e77772",
+          "name": "믹순 콩 토너 패드",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "toner",
+          "volume": "180ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=586",
+          "sourceProductId": "586",
+          "officialName": "콩 토너 패드 (70매입/180ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:34fc11639ec5a074a2f61ee8",
+          "name": "믹순 병풀 토너 패드",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "toner",
+          "volume": "180ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=590",
+          "sourceProductId": "590",
+          "officialName": "병풀 토너 패드 (120매입/180ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:55660eb89fffd62a6cc6d347",
+          "name": "믹순 비피다 토너 패드",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=591",
+          "sourceProductId": "591",
+          "officialName": "비피다 토너 패드 (120매입/250ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:ed33cb51cca56ad7113e62e5",
+          "name": "믹순 갈락토미세스 토너 패드",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "toner",
+          "volume": "210ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=592",
+          "sourceProductId": "592",
+          "officialName": "갈락토미세스 토너 패드 (60매입/210ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:465bf8f92dd5f0b108154af8",
+          "name": "믹순 히알루론산 토너 패드",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "toner",
+          "volume": "180ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=737",
+          "sourceProductId": "737",
+          "officialName": "히알루론산 토너 패드 (80매입/180ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:4fe58b37b96d3723b28c35d2",
+          "name": "믹순 콜라겐 토너 패드",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "toner",
+          "volume": "170ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=738",
+          "sourceProductId": "738",
+          "officialName": "콜라겐 토너 패드 (110매입/170ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:312e912836487b7d7aca20b9",
+          "name": "믹순 프리미엄 갈락토미세스 크림",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=549",
+          "sourceProductId": "549",
+          "officialName": "프리미엄 갈락토미세스 크림 50ml (유통기한: 27-07-30)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:bbeb229c5c4b88272daf08b0",
+          "name": "믹순 프리미엄 비피다 크림",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=550",
+          "sourceProductId": "550",
+          "officialName": "프리미엄 비피다 크림 50ml (유통기한: 27-07-31)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:7bbdbe561776768ce3570407",
+          "name": "믹순 프리미엄 병풀 크림",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=551",
+          "sourceProductId": "551",
+          "officialName": "프리미엄 병풀 크림 50ml (유통기한: 27-07-31)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:67a27c9b49a27ca29b96362a",
+          "name": "믹순 비타민 C 크림",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=840",
+          "sourceProductId": "840",
+          "officialName": "비타민 C 크림 30ml",
+          "stockStatus": "temporarily_out_of_stock",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:cd89e28f90293a9c969f7c6a",
+          "name": "믹순 프리미엄 비피다 세럼",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=580",
+          "sourceProductId": "580",
+          "officialName": "프리미엄 비피다 세럼 50ml (유통기한: 27-11-26)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:2c9af63d142ea21a6f17af8c",
+          "name": "믹순 프리미엄 병풀 세럼",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=581",
+          "sourceProductId": "581",
+          "officialName": "프리미엄 병풀 세럼 50ml (유통기한: 27-11-27)",
+          "stockStatus": "temporarily_out_of_stock",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:db33313be890ec9b75ee961d",
+          "name": "믹순 펩타이드 시카 히알샷 150",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=833",
+          "sourceProductId": "833",
+          "officialName": "펩타이드 시카 히알샷 150 (50ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        },
+        {
+          "id": "listed:204a1301243cc54271db6e9d",
+          "name": "믹순 펩타이드 시카 히알샷 350",
+          "brand": "믹순",
+          "brandAlias": "MIXSOON",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://mixsoon.co.kr/product/detail.html?product_no=834",
+          "sourceProductId": "834",
+          "officialName": "펩타이드 시카 히알샷 350 (30ml)",
+          "stockStatus": "listed",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 587,
+          "prHead": "ee42b927e5eb99243a75529290053b1f7355f852"
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:mixsoon:282",
+        "lookup:mixsoon:338",
+        "lookup:mixsoon:445",
+        "lookup:mixsoon:211",
+        "lookup:mixsoon:304",
+        "lookup:mixsoon:579",
+        "lookup:mixsoon:271",
+        "lookup:mixsoon:215"
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "821",
+          "name": "믹순 콩 에센스",
+          "category": "serum",
+          "volume": "20ml",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=821",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 상세와 별도 가격 확인. 기존 콩 에센스·미니 구성과 판매 단위 및 버전 동일성 대기."
+        },
+        {
+          "sourceProductId": "822",
+          "name": "믹순 콩 크림",
+          "category": "moisturizer",
+          "volume": "25ml",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=822",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 상세와 별도 가격 확인. 기존 50ml·65ml와 미니 세트 구성의 동일 버전 대조 대기."
+        },
+        {
+          "sourceProductId": "607",
+          "name": "믹순 스파 콩 에센스",
+          "category": "serum",
+          "volume": "500ml",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=607",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공식 상세는 품절. 기존 콩 에센스와 스파 용도·처방 버전 대조 대기."
+        },
+        {
+          "sourceProductId": "1063",
+          "name": "앤드바이믹순 마그네슘 버블 세럼",
+          "category": "serum",
+          "volume": "200ml",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=1063",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "제목과 용량이 공식 메타 설명의 히알레배 포어 버블 세럼과 달라 제형·얼굴용 본품 대조 필요."
+        },
+        {
+          "sourceProductId": "977",
+          "name": "믹순 에센스 9종 택1",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=977",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "하나의 공용 SKU에서 여러 에센스를 선택. 기존 등록 SKU 및 각 판매 버전 대조 전 보류."
+        }
+      ],
+      "searchScopeObservations": [
+        {
+          "id": "lookup:mixsoon:199",
+          "name": "믹순 스킨 패드",
+          "category": "toner",
+          "exact": true,
+          "filtered": true,
+          "recommended": false,
+          "checkedAt": "2026-12-05",
+          "baseCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=199",
+          "categorySource": "https://mixsoon.co.kr/product/list.html?cate_no=82",
+          "observed": "공식 미용소품이 토너·패드·미스트에서 조회됨."
+        },
+        {
+          "id": "lookup:mixsoon:204",
+          "name": "믹순 미스트 스프레이 용기",
+          "category": "toner",
+          "exact": true,
+          "filtered": true,
+          "recommended": false,
+          "checkedAt": "2026-12-05",
+          "baseCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=204",
+          "categorySource": "https://mixsoon.co.kr/product/list.html?cate_no=82",
+          "observed": "공식 미용소품이 토너·패드·미스트에서 조회됨."
+        },
+        {
+          "id": "lookup:mixsoon:615",
+          "name": "믹순 에센스 미스트 펌프",
+          "category": "toner",
+          "exact": false,
+          "filtered": false,
+          "recommended": false,
+          "checkedAt": "2026-12-05",
+          "baseCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=615",
+          "categorySource": "https://mixsoon.co.kr/product/list.html?cate_no=82",
+          "observed": "공식 미용소품. 기존 ID 직접 조회는 가능하고 검색에는 노출되지 않음."
+        },
+        {
+          "id": "lookup:mixsoon:925",
+          "name": "믹순 앤드 바이 믹순 티트리 모이스처 컨디셔너",
+          "category": "moisturizer",
+          "exact": true,
+          "filtered": true,
+          "recommended": false,
+          "checkedAt": "2026-12-05",
+          "baseCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=925",
+          "categorySource": "https://mixsoon.co.kr/category/and-by-mixsoon/406/",
+          "observed": "공식 헤어 제품 라인의 컨디셔너가 로션·크림에서 조회됨."
+        },
+        {
+          "id": "lookup:mixsoon:776",
+          "name": "믹순 갈아쓰는 클렌징밤 콜라겐 클렌징 밤",
+          "category": "cleanser",
+          "exact": true,
+          "filtered": true,
+          "recommended": false,
+          "checkedAt": "2026-12-05",
+          "baseCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+          "sourceUrl": "https://mixsoon.co.kr/product/detail.html?product_no=776",
+          "categorySource": "https://mixsoon.co.kr/product/list.html?cate_no=106",
+          "observed": "조사 제외 대상인 클렌징 밤이 세안제에서 조회됨."
+        }
+      ],
+      "unconfirmed": [
+        "공식 전제품 cate_no=65의 종전 503 구간은 9페이지까지 재확인. 해당 페이지의 신규 행은 소품·헤어·바디·기획 등으로 제외.",
+        "공식 사이트맵 및 올리브영 외 국내 유통처 전체 범위는 미확인. 공개 상세 본품 조건을 충족한 14건만 PR 제출."
+      ],
+      "publication": {
+        "pr": 587,
+        "prHead": "ee42b927e5eb99243a75529290053b1f7355f852",
+        "status": "pr_open_ci_pending"
+      }
     }
   },
   "publication": {
     "checkedAt": "2026-12-05T06:51:38.000Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
-    "newlyMerged": 3,
+    "mainCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "rejected_vercel_daily_quota",
-    "newPr": 579,
-    "newPrHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
-    "newPrStatus": "merged",
-    "newlySubmitted": 3,
+    "deploymentStatus": "deferred_existing_request_and_vercel_daily_quota",
+    "newPr": 587,
+    "newPrHead": "ee42b927e5eb99243a75529290053b1f7355f852",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 15,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -41401,7 +42547,7 @@
       "APLB PDRN 비타민C 앰플 세럼 40ml 국내 전성분 확인",
       "르뮤 검색 23개 확인"
     ],
-    "nextProductionPending": 44,
+    "nextProductionPending": 51,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -41421,7 +42567,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-05T09:45:29.000Z",
+    "aliasCheckedAt": "2026-12-05T11:48:10.000Z",
     "workflowRunId": 47490742651,
     "mergeCommit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
     "productionFormulaBatchVerified": 51,
@@ -41443,7 +42589,7 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "cda372cd4b5b24cd229381020387030c242a3a5f",
+    "latestUnpublishedMain": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
@@ -41697,20 +42843,20 @@
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-05T15:45:17.257Z",
-    "newProductionRequested": true,
+    "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": {
-      "commit": "cda372cd4b5b24cd229381020387030c242a3a5f",
-      "workflowRunId": 47503998650,
+      "commit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+      "workflowRunId": 47511364706,
       "regression": "success",
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "888ce81fe3640a3fbc1f68da492f4b669939fbf8",
-      "workflowRunId": 47491077431,
-      "status": "queued",
-      "conclusion": null
+      "commit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+      "workflowRunId": 47511364706,
+      "status": "completed",
+      "conclusion": "success"
     },
     "rejectedAttemptHistory": [
       {
@@ -41749,7 +42895,8 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-05T09:45:29.000Z"
+    "lastProductionRequestCheckAt": "2026-12-05T11:48:10.000Z",
+    "productionSearchVerifiedThisRun": 0
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -41757,27 +42904,31 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "미닉",
+      "미프",
+      "믹순"
+    ],
+    "fallbackRecheckedBrands": [
       "미샤"
     ],
-    "newCandidates": 3,
-    "eligibleCandidates": 3,
-    "identityPending": 2,
-    "pr": 579,
-    "prHead": "0b937b017ea4ef5e8141b2c84b75749a40e2ffec",
-    "nextBrandKey": "미프",
-    "merged": 3,
+    "newCandidates": 15,
+    "eligibleCandidates": 15,
+    "identityPending": 5,
+    "pr": 587,
+    "prHead": "ee42b927e5eb99243a75529290053b1f7355f852",
+    "nextBrandKey": "밀리밀리",
+    "merged": 0,
     "production": 0,
-    "productionFormula": 0,
-    "workflowRunId": 47490742651,
-    "existingCorrectionsMerged": 0,
-    "checkedPercent": 32.4,
-    "totalUnpublishedFormula": 19,
-    "totalUnpublishedSearch": 44,
-    "checkedQueueCommit": "f56befed9f053c7371a946833f33d0bfc5494e45",
-    "blockedSources": [
-      "미샤 에이블샵 공식몰 HTTP 403",
-      "미닉 무신사 브랜드숍 HTTP 403"
+    "checkedPercent": 32.8,
+    "totalUnpublishedSearch": 51,
+    "checkedQueueCommit": "94b6dbfb51824e030a3a900a0153e622ff1e7ef5",
+    "blockedSources": [],
+    "localSearchTestCount": 48,
+    "localBuild": "success",
+    "existingSearchScopeObservations": [
+      "lookup:mixsoon:199",
+      "lookup:mixsoon:204",
+      "lookup:mixsoon:925",
+      "lookup:mixsoon:776"
     ]
   }
 }
