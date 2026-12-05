@@ -54,7 +54,20 @@ jobs:
           const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/formula-before.json'));
           const after=JSON.parse(fs.readFileSync('src/data/verifiedRoutineFormulas.json'));
           const missing=Object.keys(before).filter(id=>!Object.hasOwn(after,id));
-          console.log(JSON.stringify({before:Object.keys(before).length,after:Object.keys(after).length,missing}));
+          const catalog=JSON.parse(fs.readFileSync('src/data/routineLookupExpansion.json'));
+          const base=JSON.parse(fs.readFileSync('src/data/routineLookupProducts.json'));
+          const report=JSON.parse(fs.readFileSync('formula/official-formula-review.json'));
+          const products=new Map([...catalog.products,...base.products].map(p=>[p.id,p]));
+          const discontinued=new Set((catalog.discontinued||[]).map(x=>x.id));
+          const diagnostics=missing.map(id=>{
+            const p=products.get(id),s=before[id],r=report.products?.[id];
+            const changed=p?['name','volume','category'].filter(k=>p[k]!==s[k]):['missing_listing'];
+            if(p&&p.officialUrl!==s.sourceUrl)changed.push('officialUrl');
+            return {id,changed,discontinued:discontinued.has(id),market:p?.sourceMarket||'KR',reviewStatus:r?.status||'missing',reviewAttemptedAt:r?.attemptedAt||null,savedCheckedAt:s.checkedAt,reviewIdentityMatched:!!p&&r?.name===p.name&&r?.volume===p.volume&&r?.officialUrl===p.officialUrl,formulaChanged:r?.formulaChanged===true};
+          });
+          const groups={};
+          for(const d of diagnostics){const k=d.discontinued?'discontinued':d.changed.length?'listing_identity_changed':d.reviewStatus;groups[k]=(groups[k]||0)+1;}
+          console.log(JSON.stringify({before:Object.keys(before).length,after:Object.keys(after).length,missing:missing.length,groups,diagnostics}));
           if(missing.length) process.exitCode=1;
           JS
       - name: Formula and catalog regression
