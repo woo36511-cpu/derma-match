@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T00:58:51Z",
-  "baseCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
+  "updatedAt": "2026-12-05T01:52:50Z",
+  "baseCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "멘톨로지",
+  "nextBrandKey": "멜로스킨",
   "counts": {
     "queue": 475,
-    "brandsChecked": 142,
+    "brandsChecked": 144,
     "brandsFullyCovered": 0,
-    "newCandidates": 15,
+    "newCandidates": 5,
     "pendingPublication": 0
   },
   "brands": {
@@ -37250,20 +37250,353 @@
         "productionStatus": "pending_vercel_daily_quota",
         "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b"
       }
+    },
+    "멘톨로지": {
+      "brand": "멘톨로지",
+      "aliases": [
+        "MENTHOLOGY"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "공식 전체·FACIAL과 올리브영 마지막 p1. 슈퍼쿨 140ml 기존 ID 유지, 마일드쿨 150ml 공식 101 신규.",
+        "toner": "공식 FACIAL의 피부결 정돈용 슈퍼쿨 카밍패드 60매 확인. 첫구매 87은 동일 본품.",
+        "serum": "공식 전체·FACIAL·사이트맵 및 올리브영 마지막 p1에서 해당 제품 발견되지 않음.",
+        "moisturizer": "공식 FACIAL에서 슈퍼쿨 로션 100ml, 엑스트라쿨 콜라겐 모공크림 60ml, 마일드쿨 클리어 수딩크림 60ml 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.menthology.com/category/all-products/46/",
+          "scope": "공식 ALL PRODUCTS",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 12
+        },
+        {
+          "url": "https://www.menthology.com/category/facial/67/",
+          "scope": "공식 FACIAL",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 8
+        },
+        {
+          "url": "https://www.menthology.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 27,
+          "productLinks": 16
+        },
+        {
+          "url": "https://www.menthology.com/product/list.html?cate_no=73",
+          "scope": "첫만남혜택",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 5
+        },
+        {
+          "url": "https://www.menthology.com/category/타임세일/68/",
+          "scope": "타임세일",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 0
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A006694",
+          "scope": "올리브영 브랜드관",
+          "status": "checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": 1
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/8633922256",
+          "scope": "기존 쿠팡 등록 근거",
+          "status": "catalog_duplicate"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:5a84f1d612f6b4f567ccaad9",
+        "listed:cdc6fa9d6de842bbde2940ff"
+      ],
+      "candidates": [
+        {
+          "id": "listed:6411445a377ff2d0bb709862",
+          "name": "멘톨로지 슈퍼쿨 로션",
+          "brand": "멘톨로지",
+          "brandAlias": "MENTHOLOGY",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.menthology.com/product/detail.html?product_no=16",
+          "sourceProductId": "16",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 556,
+          "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+          "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49"
+        },
+        {
+          "id": "listed:aa4193f882f2ac9232715fb5",
+          "name": "멘톨로지 슈퍼쿨 카밍패드",
+          "brand": "멘톨로지",
+          "brandAlias": "MENTHOLOGY",
+          "category": "toner",
+          "volume": "60매",
+          "listingUrl": "https://www.menthology.com/product/detail.html?product_no=26",
+          "sourceProductId": "26",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 556,
+          "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+          "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49"
+        },
+        {
+          "id": "listed:c43aa7fdd78308823111080e",
+          "name": "멘톨로지 마일드쿨 아이스크림 클렌저",
+          "brand": "멘톨로지",
+          "brandAlias": "MENTHOLOGY",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://www.menthology.com/product/detail.html?product_no=101",
+          "sourceProductId": "101",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 556,
+          "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+          "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49"
+        },
+        {
+          "id": "listed:284c09d8adbe923ff66f4d50",
+          "name": "멘톨로지 엑스트라쿨 콜라겐 모공크림",
+          "brand": "멘톨로지",
+          "brandAlias": "MENTHOLOGY",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://www.menthology.com/product/detail.html?product_no=102",
+          "sourceProductId": "102",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 556,
+          "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+          "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49"
+        },
+        {
+          "id": "listed:55acefaf69b1aa969cb81b8b",
+          "name": "멘톨로지 마일드쿨 클리어 수딩크림",
+          "brand": "멘톨로지",
+          "brandAlias": "MENTHOLOGY",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://www.menthology.com/product/detail.html?product_no=109",
+          "sourceProductId": "109",
+          "checkedAt": "2026-12-05",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 556,
+          "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+          "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49"
+        }
+      ],
+      "comparisonPending": [],
+      "unconfirmed": [
+        "쿠팡의 공식 브랜드관 전체 페이지 및 별도 허용 판매처 범위 미확인."
+      ],
+      "publication": {
+        "pr": 556,
+        "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+        "status": "merged",
+        "ciStatus": "success",
+        "workflowRunId": 47463559078,
+        "localTestCount": 227,
+        "localBuild": "success",
+        "productionStatus": "pending_vercel_daily_quota",
+        "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49"
+      }
+    },
+    "멜라노cc": {
+      "brand": "멜라노CC",
+      "aliases": [
+        "MELANO CC",
+        "メラノCC",
+        "멜라노 씨씨",
+        "로토 멜라노CC"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-05",
+      "categories": {
+        "cleanser": "올리브영 국내 배송·픽업 130g 기존 ID 유지. 일본 로토 효소 세안과 대조.",
+        "toner": "일본 로토 일반·촉촉한 화장수. 허용 국내 판매처 또는 수입사 단품 미확인.",
+        "serum": "일본 로토 일반·프리미엄 및 쿠팡 공개 색인 1건. 현행 국내 유통 상세 미확인.",
+        "moisturizer": "일본 로토 유액·젤 및 일본 직구 보습크림 확인. 국내 단품 근거 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A021060",
+          "scope": "올리브영 브랜드 경로",
+          "status": "redirect_search_unconfirmed",
+          "lastCheckedPage": 1,
+          "reason": "공개 상품의 온라인 브랜드 코드. 브랜드 검색으로 이동하며 HTML 0건은 개별 국내 판매와 불일치. 실제 마지막 페이지 미확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000258348",
+          "scope": "국내 세안 제품",
+          "status": "product_checked",
+          "sourceProductId": "A000000258348"
+        },
+        {
+          "url": "https://jp.rohto.com/melanocc/",
+          "scope": "일본 제조사 공식 LINE UP",
+          "status": "comparison_foreign",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listed": null
+        },
+        {
+          "url": "https://jpcosme.co.kr/product/list.html?cate_no=359",
+          "scope": "일본 직구 브랜드 별칭 비교",
+          "status": "comparison_foreign",
+          "listed": 16
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/1638726440",
+          "scope": "쿠팡 상품 색인",
+          "status": "indexed_partial"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:5a998d5a75b574eaee83649a",
+        "listed:b09627de58777f74fa9664ca",
+        "listed:11618c2b9daa59eb1818ff20"
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "brand": "멜라노CC",
+          "name": "약용 기미 대책 미백 화장수",
+          "category": "toner",
+          "sourceProductId": "lotion",
+          "sourceUrl": "https://jp.rohto.com/melanocc/lotion",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "일본 제조사 LINE UP. 국내 공식 판매 및 처방·용량 버전 연결 미확인."
+        },
+        {
+          "brand": "멜라노CC",
+          "name": "약용 기미 대책 미백 화장수 촉촉한 타입",
+          "category": "toner",
+          "sourceProductId": "lotion-rich",
+          "sourceUrl": "https://jp.rohto.com/melanocc/lotion-rich",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "일본 제조사 LINE UP. 국내 공식 판매 및 처방·용량 버전 연결 미확인."
+        },
+        {
+          "brand": "멜라노CC",
+          "name": "약용 기미 집중 대책 미용액",
+          "category": "serum",
+          "sourceProductId": "essence",
+          "sourceUrl": "https://jp.rohto.com/melanocc/essence",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "일본 제조사 LINE UP. 국내 공식 판매 및 처방·용량 버전 연결 미확인."
+        },
+        {
+          "brand": "멜라노CC",
+          "name": "약용 기미 집중 대책 프리미엄 미용액",
+          "category": "serum",
+          "sourceProductId": "premium-essence",
+          "sourceUrl": "https://jp.rohto.com/melanocc/premium-essence",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "일본 제조사 LINE UP. 국내 공식 판매 및 처방·용량 버전 연결 미확인."
+        },
+        {
+          "brand": "멜라노CC",
+          "name": "약용 기미 대책 미백 유액",
+          "category": "moisturizer",
+          "sourceProductId": "milk",
+          "sourceUrl": "https://jp.rohto.com/melanocc/milk",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "일본 제조사 LINE UP. 국내 공식 판매 및 처방·용량 버전 연결 미확인."
+        },
+        {
+          "brand": "멜라노CC",
+          "name": "약용 기미 대책 미백 젤",
+          "category": "moisturizer",
+          "sourceProductId": "gel",
+          "sourceUrl": "https://jp.rohto.com/melanocc/gel",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "일본 제조사 LINE UP. 국내 공식 판매 및 처방·용량 버전 연결 미확인."
+        },
+        {
+          "brand": "멜라노CC",
+          "name": "안티스팟 화이트닝 에센스",
+          "category": "serum",
+          "sourceProductId": "1638726440",
+          "sourceUrl": "https://www.coupang.com/vp/products/1638726440",
+          "checkedAt": "2026-12-05",
+          "discontinuedStatus": "unconfirmed",
+          "status": "comparison_pending",
+          "reason": "공개 색인은 확인했으나 현행 상세와 국내 유통 버전 미확인. 로토 일반/프리미엄과도 대조 필요."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드 검색의 마지막 페이지 미확인.",
+        "국내 공식몰·수입사 전체 상품 및 사이트맵 미식별."
+      ],
+      "publication": {
+        "status": "no_eligible_candidates"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T00:58:51Z",
+    "checkedAt": "2026-12-05T01:52:50Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
-    "newlyMerged": 15,
+    "mainCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49",
+    "newlyMerged": 5,
     "productionVerified": 0,
     "deploymentStatus": "skipped_vercel_retry_after",
-    "newPr": 553,
-    "newPrHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
+    "newPr": 556,
+    "newPrHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
     "newPrStatus": "merged",
-    "newlySubmitted": 15,
+    "newlySubmitted": 5,
     "latestReadyProductionCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
     "latestReadyProductionAt": "2026-12-04T12:42:31.987Z",
     "otherPendingPrs": [],
@@ -37288,7 +37621,7 @@
       "리브엠 신규 검색 6건",
       "APLB 글루타치온 나이아신아마이드 전성분 표시 4건"
     ],
-    "nextProductionPending": 176,
+    "nextProductionPending": 181,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -37308,9 +37641,9 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_6K5hdwUvbX3GV3kX1vGxNoiodB1Q",
     "aliasCommit": "ba0265aee8f2e7edf4ed4111d19b1d22fab3004d",
-    "aliasCheckedAt": "2026-12-04T21:52:48.437Z",
-    "workflowRunId": 47457587138,
-    "mergeCommit": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
+    "aliasCheckedAt": "2026-12-05T01:51:24Z",
+    "workflowRunId": 47463559078,
+    "mergeCommit": "36a4b96fb2014483c96e67cce11aad92b490cb49",
     "productionFormulaBatchVerified": 26,
     "priorityProductionCompleted": {
       "pullRequests": [
@@ -37331,10 +37664,10 @@
     "productionExactLookupVerified": 60,
     "productionFormulaLookupVerified": 26,
     "latestUnpublishedMain": {
-      "sha": "e618d2fc98aba9be802ef6d9abc11e8ed8658d3b",
-      "workflowRunId": 47458171162,
+      "sha": "36a4b96fb2014483c96e67cce11aad92b490cb49",
+      "workflowRunId": 47464086813,
       "ciStatus": "in_progress",
-      "searchCount": 176,
+      "searchCount": 181,
       "formulaCount": 47
     },
     "production": 0,
@@ -37379,17 +37712,17 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "메이영",
-      "메이크프렘"
+      "멘톨로지",
+      "멜라노CC"
     ],
-    "newCandidates": 15,
-    "eligibleCandidates": 15,
-    "identityPending": 6,
-    "pr": 553,
-    "prHead": "4bcc7c71297942a49721b9ae1c4519a2632491be",
-    "nextBrandKey": "멘톨로지",
-    "merged": 15,
+    "newCandidates": 5,
+    "eligibleCandidates": 5,
+    "identityPending": 7,
+    "pr": 556,
+    "prHead": "5074beaf7e0145d8612642cbdba243fe3fac1669",
+    "nextBrandKey": "멜로스킨",
+    "merged": 5,
     "production": 0,
-    "workflowRunId": 47457587138
+    "workflowRunId": 47463559078
   }
 }
