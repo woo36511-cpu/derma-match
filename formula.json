@@ -2495,7 +2495,7 @@
       "name": "바이오더마 하이드라비오 H2O",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1362",
       "volume": "500ml",
-      "attemptedAt": "2026-12-05T05:11:52.342Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -5675,8 +5675,10 @@
       "name": "에이피엘비 aplb 아하 바하 파하 센텔라 미스트 에센스",
       "officialUrl": "https://aplb.co.kr/product/aplb-%EC%95%84%ED%95%98-%EB%B0%94%ED%95%98-%ED%8C%8C%ED%95%98-%EC%84%BC%ED%85%94%EB%9D%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EC%97%90%EC%84%BC%EC%8A%A4/209/",
       "volume": "105ml",
-      "attemptedAt": "2026-12-04T18:30:21.301Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_mismatch",
+      "retryAction": "verify_exact_sku",
       "formulaChanged": false
     },
     "lookup:aplb:210": {
@@ -9982,7 +9984,7 @@
       "name": "에뛰드 베이킹 파우더 B.B 딥 클렌징 폼",
       "officialUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%eb%b2%a0%ec%9d%b4%ed%82%b9-%ed%8c%8c%ec%9a%b0%eb%8d%94-b-b-%eb%94%a5-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-160ml/",
       "volume": "160ml",
-      "attemptedAt": "2026-12-05T08:15:47.862Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -13411,8 +13413,10 @@
       "name": "카이네 로즈마리 아하 나이트 세럼",
       "officialUrl": "https://kaine.co.kr/product/%EC%B9%B4%EC%9D%B4%EB%84%A4-%EB%A1%9C%EC%A6%88%EB%A7%88%EB%A6%AC-%EC%95%84%ED%95%98-%EB%82%98%EC%9D%B4%ED%8A%B8-%EC%84%B8%EB%9F%BC/26/",
       "volume": "30ml",
-      "attemptedAt": "2026-12-04T09:50:47.969Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:kaine:30": {
@@ -27573,8 +27577,10 @@
       "name": "썸바이미 아하 바하 파하 30 데이즈 미라클 토너",
       "officialUrl": "https://www.somebymi.co.kr/product/%EC%95%84%ED%95%98-%EB%B0%94%ED%95%98-%ED%8C%8C%ED%95%98-30-%EB%8D%B0%EC%9D%B4%EC%A6%88-%EB%AF%B8%EB%9D%BC%ED%81%B4-%ED%86%A0%EB%84%88-150ml/73/",
       "volume": "150ml",
-      "attemptedAt": "2026-12-04T09:50:47.969Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:somebymi:74": {
@@ -28681,8 +28687,10 @@
       "name": "땡큐파머 미라클 에이지 리페어 크림",
       "officialUrl": "https://tyfmall.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/21/",
       "volume": "50ml",
-      "attemptedAt": "2026-12-04T09:50:47.969Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:tyf:210": {
@@ -29513,8 +29521,10 @@
       "name": "웰라쥬 리얼 히알루로닉 100 토너",
       "officialUrl": "https://www.wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-100-%ED%86%A0%EB%84%88-500ml/1768/",
       "volume": "500ml",
-      "attemptedAt": "2026-12-04T09:50:47.969Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "complete_ingredient_text_missing",
+      "retryAction": "inspect_official_label_or_authorized_source",
       "formulaChanged": false
     },
     "lookup:wellage:1769": {
@@ -29605,8 +29615,10 @@
       "name": "야다 안티 티 에멀전",
       "officialUrl": "https://www.yadah.co.kr/product/%EC%95%88%ED%8B%B0-%ED%8B%B0-%EC%97%90%EB%A9%80%EC%A0%84-100ml/14/",
       "volume": "100ml",
-      "attemptedAt": "2026-12-04T09:50:47.969Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
       "formulaChanged": false
     },
     "lookup:yadah:15": {
@@ -32525,7 +32537,7 @@
       "name": "케어놀로지 리블루 리제너레이팅 세럼",
       "officialUrl": "https://carenology95.com/product/%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%A6%AC%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/182/",
       "volume": "50ml",
-      "attemptedAt": "2026-12-05T08:15:47.862Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "버지니아풍년화수",
@@ -34736,7 +34748,7 @@
       "name": "파티온 try 포도당 하이드로 에센스 토너",
       "officialUrl": "https://www.fation.co.kr/product/try-%ED%8F%AC%EB%8F%84%EB%8B%B9-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-20ml/1021/",
       "volume": "20ml",
-      "attemptedAt": "2026-12-05T08:15:47.862Z",
+      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -43545,7 +43557,6 @@
   "resume": {
     "remaining": [
       "lookup:fraijour:135",
-      "lookup:kaine:26",
       "lookup:kaine:30",
       "lookup:kaine:36",
       "lookup:pevonia:461",
@@ -43554,7 +43565,6 @@
       "lookup:skinfood:1796",
       "lookup:skinfood:676",
       "lookup:skinfood:699",
-      "lookup:somebymi:73",
       "lookup:somebymi:78",
       "lookup:somebymi:79",
       "lookup:somebymi:87",
@@ -43565,7 +43575,6 @@
       "lookup:torriden:250",
       "lookup:torriden:251",
       "lookup:torriden:252",
-      "lookup:tyf:21",
       "lookup:tyf:210",
       "lookup:tyf:211",
       "lookup:tyf:212",
@@ -43573,11 +43582,9 @@
       "lookup:tyf:28",
       "lookup:tyf:29",
       "lookup:tyf:43",
-      "lookup:wellage:1768",
       "lookup:wellage:1769",
       "lookup:wellage:1842",
       "lookup:wellage:1878",
-      "lookup:yadah:14",
       "lookup:yadah:420",
       "lookup:yadah:427",
       "lookup:yadah:428",
@@ -43586,7 +43593,6 @@
       "lookup:yadah:542",
       "lookup:yadah:572",
       "lookup:yadah:575",
-      "lookup:aplb:209",
       "lookup:aplb:210",
       "lookup:aplb:211",
       "lookup:aplb:212",
@@ -43597,7 +43603,6 @@
       "lookup:aplb:217",
       "lookup:aplb:218",
       "lookup:aplb:219",
-      "lookup:bioderma:1362",
       "lookup:bioderma:1365",
       "lookup:bioderma:1368",
       "lookup:bioderma:1391",
@@ -43627,12 +43632,10 @@
       "lookup:abib:132",
       "lookup:aestura:1106",
       "lookup:aestura:1111",
-      "lookup:carenology:182",
       "lookup:carenology:183",
       "lookup:carenology:446",
       "lookup:carenology:457",
       "lookup:carenology:470",
-      "lookup:etude:31527",
       "lookup:etude:31530",
       "lookup:etude:31531",
       "lookup:etude:31565",
@@ -43642,7 +43645,6 @@
       "lookup:etude:31585",
       "lookup:etude:31586",
       "lookup:etude:31587",
-      "lookup:fation:1021",
       "lookup:fation:1022",
       "lookup:fation:878",
       "lookup:fation:879",
