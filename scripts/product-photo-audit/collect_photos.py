@@ -45,6 +45,8 @@ def volumes(s):
     return {(float(n),{'㎖':'ml','밀리리터':'ml','그램':'g','ea':'개'}.get(u.lower(),u.lower())) for n,u in VOL.findall(unicodedata.normalize('NFKC',str(s)))}
 def namekey(s,p):
     s=unicodedata.normalize('NFKC',str(s))
+    if p.get('brand')=='맥스클리닉':
+        s=re.sub(r'^\s*\[만족도 1위/기미잡티 케어\]\s*','',s)
     if p.get('brand')=='그레이멜린':
         s=re.sub(r'\s*\[(?:집중진정|수분진정|보습진정|긴급진정|탄력충전|수분보습|미백광채|모공탄력|장벽강화|쌀알결광|영양보습|피지조절|매끈탄력|탄력케어|진정장벽|미백윤기|밸런스케어|매끈결광|탄력영양)\]\s*$', '', s)
     k=norm(VOL.sub('',s))
@@ -79,7 +81,12 @@ def explicit_sku(url):
 
 def page_key(url):
     s=urlsplit(encoded_url(url)); sku=explicit_sku(url)
-    return (re.sub(r'^(www|m)\.','',host(url)),sku or s.path+'?'+s.query)
+    domain=re.sub(r'^(www|m)\.','',host(url))
+    # Verified same Korean storefront (NNB Lab, same operator and product 1074).
+    # Compare explicit SKU metadata only; this does NOT add any network host permission.
+    if sku and domain in ('maxclinic.com','maxclinic.co.kr'):
+        domain='maxclinic.com'
+    return (domain,sku or s.path+'?'+s.query)
 
 class Parser(HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=True); self.meta={}; self.ld=[]; self.capture=False; self.buf=[]; self.canonical=None; self.row=None; self.cell=None; self.fields={}
