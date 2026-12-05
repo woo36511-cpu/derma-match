@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T14:53:56.000Z",
-  "catalogCommit": "d120db6f513770f42ead25e8959b021b40d70b15",
+  "updatedAt": "2026-12-05T15:46:51.000Z",
+  "catalogCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aplb:298",
   "nextLookupIds": [
@@ -152,6 +152,19 @@
         "status": "http_403",
         "sellerStoreUrl": "https://stores.auction.co.kr/lephinol"
       }
+    },
+    {
+      "id": "lookup:aplb:292",
+      "reason": "카탈로그에 연결된 공식 상품 URL은 임직원 등급·로그인을 요구한다. 책임판매업자가 판매하는 옥션 공개 상세 및 쿠팡 국내 40ml 표시를 확인했으나 동일 처방의 전체 성분을 판독할 수 없었다.",
+      "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%B9%84%ED%83%80%EB%AF%BCc-lx-%EC%84%B8%EB%9F%BC/292/",
+      "alternateRetailCheck": {
+        "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F628988505",
+        "seller": "㈜유엘코퍼레이션",
+        "status": "domestic_sale_listing_full_formula_unconfirmed"
+      },
+      "domesticListingUrl": "https://www.coupang.com/vp/products/8950218876",
+      "checkedAt": "2026-12-05T15:46:51.000Z",
+      "nextAction": "㈜유엘코퍼레이션 공식 판매처의 공개 전성분 고시 또는 국내 40ml 정규 포장의 판독 가능한 뒷면을 확보해 최신 처방 동일성을 검증."
     }
   ],
   "records": [
@@ -14649,7 +14662,7 @@
       "category": "serum",
       "volume": "40ml",
       "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-lx-%EC%84%B8%EB%9F%BC/288/",
-      "checkedAt": "2026-12-05T04:53:35.000Z",
+      "checkedAt": "2026-12-05T15:46:51.000Z",
       "ingredients": [
         "정제수",
         "병풀잎수 (38.2%)",
@@ -14702,11 +14715,13 @@
       "responsibleDistributor": "(주)유엘코퍼레이션",
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
-      "reused": false,
-      "publication": "merged",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/568",
-      "prHead": "3c27e23f82390c70df53df1506e33effd13c9685",
-      "mergeCommit": "5f41a6c8ad9750b63b5536f3b08dfc0f19c92b91"
+      "reused": true,
+      "publication": "open_validate_pending",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
+      "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
+      "mergeCommit": "5f41a6c8ad9750b63b5536f3b08dfc0f19c92b91",
+      "evidenceSourceType": "official_disclosure_image",
+      "evidenceImageSha256": "60f312b4baff843498fe78559fcaa063b3a2d51fe7c3640bcc0817c0bbd7cdcc"
     },
     {
       "id": "lookup:aplb:289",
@@ -14714,7 +14729,7 @@
       "category": "moisturizer",
       "volume": "55ml",
       "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-lx-%ED%81%AC%EB%A6%BC/289/",
-      "checkedAt": "2026-12-05T04:53:35.000Z",
+      "checkedAt": "2026-12-05T15:46:51.000Z",
       "ingredients": [
         "정제수",
         "병풀잎수 (33.4%)",
@@ -14769,11 +14784,13 @@
       "responsibleDistributor": "(주)유엘코퍼레이션",
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
-      "reused": false,
-      "publication": "merged",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/568",
-      "prHead": "3c27e23f82390c70df53df1506e33effd13c9685",
-      "mergeCommit": "5f41a6c8ad9750b63b5536f3b08dfc0f19c92b91"
+      "reused": true,
+      "publication": "open_validate_pending",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
+      "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
+      "mergeCommit": "5f41a6c8ad9750b63b5536f3b08dfc0f19c92b91",
+      "evidenceSourceType": "official_disclosure_image",
+      "evidenceImageSha256": "a4b9c74c74611e40f61622ea2330065645e9cb188afa56207eb459d634748c1b"
     },
     {
       "id": "lookup:aplb:291",
@@ -14781,7 +14798,7 @@
       "category": "moisturizer",
       "volume": "55ml",
       "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%A0%88%ED%8B%B0%EB%86%80-lx-%ED%81%AC%EB%A6%BC/291/",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-05T15:46:51.000Z",
       "ingredients": [
         "정제수",
         "병풀잎수 (22.8%)",
@@ -14837,12 +14854,13 @@
       "responsibleDistributor": "(주)유엘코퍼레이션",
       "manufacturer": "(주)비알코스",
       "status": "verified_official_disclosure",
-      "reused": false,
-      "publication": "merged",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/572",
-      "prHead": "ce2149c0086aa5a2b18aab81f353688b647428d7",
-      "evidenceSourceType": "domestic_official_store",
-      "mergeCommit": "d1f19fd64f16d85724d092d3ed362b5aeb789cfd"
+      "reused": true,
+      "publication": "open_validate_pending",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
+      "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
+      "evidenceSourceType": "official_disclosure_image",
+      "mergeCommit": "d1f19fd64f16d85724d092d3ed362b5aeb789cfd",
+      "evidenceImageSha256": "0a88a96908e2208cb958c70172a7e6c0ae8e6095a8af388a180cdcb6c907a687"
     },
     {
       "id": "lookup:aplb:292",
@@ -14909,7 +14927,22 @@
       "prHead": "ce2149c0086aa5a2b18aab81f353688b647428d7",
       "disclosureListingUrl": "https://item.gmarket.co.kr/Item?goodsCode=4821406063",
       "evidenceSourceType": "responsible_distributor_retail_disclosure",
-      "mergeCommit": "d1f19fd64f16d85724d092d3ed362b5aeb789cfd"
+      "mergeCommit": "d1f19fd64f16d85724d092d3ed362b5aeb789cfd",
+      "latestRecheck": {
+        "id": "lookup:aplb:292",
+        "reason": "카탈로그에 연결된 공식 상품 URL은 임직원 등급·로그인을 요구한다. 책임판매업자가 판매하는 옥션 공개 상세 및 쿠팡 국내 40ml 표시를 확인했으나 동일 처방의 전체 성분을 판독할 수 없었다.",
+        "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%B9%84%ED%83%80%EB%AF%BCc-lx-%EC%84%B8%EB%9F%BC/292/",
+        "alternateRetailCheck": {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F628988505",
+          "seller": "㈜유엘코퍼레이션",
+          "status": "domestic_sale_listing_full_formula_unconfirmed"
+        },
+        "domesticListingUrl": "https://www.coupang.com/vp/products/8950218876",
+        "checkedAt": "2026-12-05T15:46:51.000Z",
+        "nextAction": "㈜유엘코퍼레이션 공식 판매처의 공개 전성분 고시 또는 국내 40ml 정규 포장의 판독 가능한 뒷면을 확보해 최신 처방 동일성을 검증.",
+        "status": "current_domestic_full_formula_unconfirmed",
+        "priorVerifiedRecordPreserved": true
+      }
     },
     {
       "id": "lookup:aplb:293",
@@ -15311,34 +15344,37 @@
     }
   ],
   "counts": {
-    "searchEligible": 8234,
+    "searchEligible": 8238,
     "verifiedInMain": 429,
-    "pendingInMain": 7805,
+    "pendingInMain": 7809,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "d120db6f513770f42ead25e8959b021b40d70b15",
+  "catalogCountCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
   "lastBatch": {
     "newVerified": 0,
-    "reused": 4,
-    "unverified": 0,
-    "publication": "merged",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/595",
-    "prHead": "46f22d416719324389f05afc20e5af3fb9537250",
+    "reused": 3,
+    "unverified": 1,
+    "unverifiedLookupIds": [
+      "lookup:aplb:292"
+    ],
+    "publication": "open_validate_pending",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
+    "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
     "productionStatus": "pending_brand_publication",
-    "remainingPriorityRechecks": 10,
-    "priorityRechecksAwaitingMerge": 0,
-    "remainingReplayedHolds": 130,
+    "remainingPriorityRechecks": 6,
+    "priorityRechecksAwaitingMerge": 3,
+    "remainingReplayedHolds": 131,
+    "nextPriorityLookupIds": [
+      "lookup:aplb:293",
+      "lookup:aplb:294",
+      "lookup:aplb:295",
+      "lookup:aplb:296"
+    ],
     "ordinaryNextLookupIds": [
       "lookup:aplb:299",
       "lookup:aplb:300",
       "lookup:aplb:301",
       "lookup:aplb:302"
-    ],
-    "nextPriorityLookupIds": [
-      "lookup:aplb:288",
-      "lookup:aplb:289",
-      "lookup:aplb:291",
-      "lookup:aplb:292"
     ],
     "priorityGroups": [
       "cleanser",
@@ -15346,10 +15382,7 @@
       "serum",
       "moisturizer"
     ],
-    "mergeCommit": "d120db6f513770f42ead25e8959b021b40d70b15",
-    "workflowRunId": 47532573687,
-    "ciStatus": "success",
-    "localTargetedTestCount": 259,
+    "localTargetedTestCount": 267,
     "localPublisherTestCount": 12,
     "localBuild": "success"
   },
@@ -15444,6 +15477,11 @@
       "id": "lookup:aplb:260",
       "reason": "클렌징 밤으로 사용자가 정한 성인 얼굴용 전성분 검수 범위에서 제외.",
       "evidenceUrl": "https://aplb.co.kr/product/detail.html?product_no=260"
+    },
+    {
+      "id": "listed:04c6af9db86c4262af69aab8",
+      "reason": "공식 국내 상세의 속눈썹·속눈썹 연장 전용으로 성인 얼굴 기초 전성분 검수 범위 밖. 기존 검색·루틴 ID는 등록 브랜드 원장에서 확인.",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=1258"
     }
   ],
   "publicationPipelineVerification": {
@@ -15606,8 +15644,8 @@
       "lookup:aplb:268",
       "lookup:aplb:269"
     ],
-    "currentImpact": "직전 보류 ID 134건과 같은 집합이다. 확인일 네 건을 갱신한 로컬 재현에서 130건이 남았고 main 기록 삭제는 관찰되지 않았다.",
-    "nextAction": "우선 재검수 288·289·291·292의 국내 공식 고시를 대조한다. 이후에도 같은 원인의 보류는 실행 ID와 상품 ID 차이를 확인한 뒤 같은 기록에 갱신한다.",
+    "currentImpact": "직전 재현의 130건에 과거에 해소했던 APLB 254·255·256·257이 다시 포함되어 134건. 이번 고시를 재대조한 288·289·291의 확인일을 반영한 재현은 131건. 네 건은 신규 제품·처방 이슈가 아니고, 최신 main의 활성 기록 손실은 관찰되지 않았다.",
+    "nextAction": "반복되는 254·255·256·257을 재현 원장에 유지하고 브랜드 접두어 및 공식 고시 이미지 경로를 안전하게 보완할 수 있는지 기존 관련 PR과 대조한다. 292는 공개 국내 전성분 근거를 재확보하기 전까지 재검수 보류. 다음 묶음은 293·294·295·296.",
     "sourceSnapshotRunId": 47481793740,
     "previousProposedReviewOnly": 120,
     "newlyReviewOnly": 12,
@@ -15812,30 +15850,30 @@
       }
     ],
     "latestLocalReplay": {
-      "status": "latest_checkpoint_same_held_ids_four_recovered",
-      "targetMainCommit": "84f7e289101f598db579eeae0ca717a2e8e8ab47",
-      "recheckedAt": "2026-12-05T14:47:53.000Z",
+      "status": "next_checkpoint_four_previous_holds_recurred_three_recovered",
+      "targetMainCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
+      "recheckedAt": "2026-12-05T15:46:51.000Z",
       "prior": {
-        "sourceRunId": 47519265524,
-        "sourceRunHead": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
-        "snapshotAt": "2026-12-05T12:30:37.496Z",
-        "targetMainCommit": "d02552c1868b75e76d8f4a7bd277c9e97cbd57d3",
-        "afterHeld": 134,
-        "previousAfterHeldMatched": true
-      },
-      "latest": {
         "sourceRunId": 47527319609,
         "sourceRunHead": "d02552c1868b75e76d8f4a7bd277c9e97cbd57d3",
-        "formulaArtifactId": 15935938163,
-        "discoveryArtifactId": 15935384643,
-        "checkpointCommit": "973e536449bd7d16eb16254522a080254afef96f",
-        "formulaFileSha": "99f77e9b9da8e94a2f53d824fb1b705de489cc1d",
-        "discoveryFileSha": "36a2c28634a4c31354513b9455d28bcff09619a1",
         "snapshotAt": "2026-12-05T14:00:39.118Z",
-        "beforeActive": 230,
-        "afterActive": 234,
-        "beforeHeld": 134,
+        "targetMainCommit": "84f7e289101f598db579eeae0ca717a2e8e8ab47",
         "afterHeld": 130,
+        "previousAfterHeldMatched": false
+      },
+      "latest": {
+        "sourceRunId": 47535786903,
+        "sourceRunHead": "d120db6f513770f42ead25e8959b021b40d70b15",
+        "formulaArtifactId": 15940135637,
+        "discoveryArtifactId": 15938689487,
+        "checkpointCommit": "daf25dba64efc5bb58c987402c8d1826ce0ac847",
+        "formulaFileSha": "4af854e451e7bf11bab28c506f52c9881dd955de",
+        "discoveryFileSha": "be52528ca25c350b4c01b94f2f17df7803be02b9",
+        "snapshotAt": "2026-12-05T15:30:24.632Z",
+        "beforeActive": 230,
+        "afterActive": 233,
+        "beforeHeld": 134,
+        "afterHeld": 131,
         "beforeHeldLookupIds": [
           "lookup:abib:132",
           "lookup:abib:133",
@@ -15953,10 +15991,10 @@
           "lookup:aplb:251",
           "lookup:aplb:252",
           "lookup:aplb:253",
-          "lookup:aplb:278",
-          "lookup:aplb:279",
-          "lookup:aplb:280",
-          "lookup:aplb:281",
+          "lookup:aplb:254",
+          "lookup:aplb:255",
+          "lookup:aplb:256",
+          "lookup:aplb:257",
           "lookup:aplb:288",
           "lookup:aplb:289",
           "lookup:aplb:291",
@@ -16089,9 +16127,10 @@
           "lookup:aplb:251",
           "lookup:aplb:252",
           "lookup:aplb:253",
-          "lookup:aplb:288",
-          "lookup:aplb:289",
-          "lookup:aplb:291",
+          "lookup:aplb:254",
+          "lookup:aplb:255",
+          "lookup:aplb:256",
+          "lookup:aplb:257",
           "lookup:aplb:292",
           "lookup:aplb:293",
           "lookup:aplb:294",
@@ -16105,25 +16144,23 @@
           "lookup:logicallyskin:48"
         ],
         "recovered": [
-          "lookup:aplb:278",
-          "lookup:aplb:279",
-          "lookup:aplb:280",
-          "lookup:aplb:281"
+          "lookup:aplb:288",
+          "lookup:aplb:289",
+          "lookup:aplb:291"
         ],
         "adverse": [],
-        "changedLookupIds": [],
-        "newHeldLookupIdsComparedToPrevious": [],
-        "observedMainLoss": 0,
-        "recoveredReviewAttemptedAt": {
-          "lookup:aplb:278": "2026-12-05T06:45:40.175Z",
-          "lookup:aplb:279": "2026-12-05T06:45:40.175Z",
-          "lookup:aplb:280": "2026-12-05T06:45:40.175Z",
-          "lookup:aplb:281": "2026-12-05T06:45:40.175Z"
-        }
+        "restoredHoldsFromEarlierRounds": [
+          "lookup:aplb:254",
+          "lookup:aplb:255",
+          "lookup:aplb:256",
+          "lookup:aplb:257"
+        ],
+        "newHeldLookupIdsFirstObserved": [],
+        "observedMainLoss": 0
       },
-      "sourceMechanism": "공식 HTML의 상품명은 영문 브랜드만 포함하고 용량·전성분 원문은 직접 연결된 고시 이미지에 있어서 기존 파서에서 미확인으로 남는다. 고시의 정규 국내 용량과 전체 성분 순서를 수동 대조했다."
+      "sourceMechanism": "공식 상품명은 영문 브랜드만 기재하고 용량 및 전체 고시는 이미지에 있다. 최근 스냅샷에서 같은 국내 상품 ID·이름·용량·URL인 이전 해소 네 건을 다시 보류한 원인으로 재현했다."
     },
-    "latestObservedStatus": "latest_checkpoint_same_held_ids_four_recovered",
+    "latestObservedStatus": "next_checkpoint_four_previous_holds_recurred_three_recovered",
     "latestDiagnosticPrReplayMatchedPriorIds": true,
     "latestRecoveryPr": 595,
     "latestRecoveryMergeCommit": "d120db6f513770f42ead25e8959b021b40d70b15",
@@ -16550,6 +16587,23 @@
           "lookup:aplb:277"
         ],
         "observedMainLoss": 0
+      },
+      {
+        "status": "latest_checkpoint_same_held_ids_four_recovered",
+        "recheckedAt": "2026-12-05T14:47:53.000Z",
+        "targetMainCommit": "84f7e289101f598db579eeae0ca717a2e8e8ab47",
+        "sourceRunId": 47527319609,
+        "sourceRunHead": "d02552c1868b75e76d8f4a7bd277c9e97cbd57d3",
+        "checkpointCommit": "973e536449bd7d16eb16254522a080254afef96f",
+        "beforeHeld": 134,
+        "afterHeld": 130,
+        "recovered": [
+          "lookup:aplb:278",
+          "lookup:aplb:279",
+          "lookup:aplb:280",
+          "lookup:aplb:281"
+        ],
+        "observedMainLoss": 0
       }
     ],
     "latestDiagnosticPrReplayMatchedLatestIds": true,
@@ -16574,40 +16628,92 @@
       "heldAplbIdentityOutcome": "unchecked_per_product",
       "nextAction": "보류 국내 상품의 공식 고시를 우선 판독하고, 반복 검수에 공식 상세와 직접 연결된 고시 이미지 검증 경로를 적용할 수 있는지 상품 ID·용량·공개 접근·이미지 변경 검사를 유지해 평가한다.",
       "latestRepeat": {
-        "observedAt": "2026-12-05T14:47:53.000Z",
-        "sourceCommit": "84f7e289101f598db579eeae0ca717a2e8e8ab47",
+        "observedAt": "2026-12-05T15:46:51.000Z",
+        "sourceCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
         "lookupIds": [
-          "lookup:aplb:278",
-          "lookup:aplb:279",
-          "lookup:aplb:280",
-          "lookup:aplb:281"
+          "lookup:aplb:288",
+          "lookup:aplb:289",
+          "lookup:aplb:291"
         ],
         "observed": [
           {
-            "id": "lookup:aplb:278",
+            "id": "lookup:aplb:288",
             "observedFailureReason": "identity_fields_mismatch",
             "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable"
           },
           {
-            "id": "lookup:aplb:279",
+            "id": "lookup:aplb:289",
             "observedFailureReason": "identity_fields_mismatch",
             "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable"
           },
           {
-            "id": "lookup:aplb:280",
+            "id": "lookup:aplb:291",
             "observedFailureReason": "identity_fields_mismatch",
             "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable"
+          }
+        ],
+        "recurrenceDiagnostics": [
+          {
+            "id": "lookup:aplb:254",
+            "http": 200,
+            "exactStoredIdentity": true,
+            "recordSameIdentity": true,
+            "latestAttemptedAt": "2026-12-05T15:30:24.632Z",
+            "latestFailureReason": "identity_fields_mismatch",
+            "currentParser": "identity_fields_mismatch",
+            "brandPrefixControl": "identity_fields_missing_or_unparseable",
+            "restricted": false
           },
           {
-            "id": "lookup:aplb:281",
-            "observedFailureReason": "identity_fields_mismatch",
-            "isolatedBrandPrefixControlFailureReason": "identity_fields_missing_or_unparseable"
+            "id": "lookup:aplb:255",
+            "http": 200,
+            "exactStoredIdentity": true,
+            "recordSameIdentity": true,
+            "latestAttemptedAt": "2026-12-05T15:30:24.632Z",
+            "latestFailureReason": "identity_fields_mismatch",
+            "currentParser": "identity_fields_mismatch",
+            "brandPrefixControl": "identity_fields_missing_or_unparseable",
+            "restricted": false
+          },
+          {
+            "id": "lookup:aplb:256",
+            "http": 200,
+            "exactStoredIdentity": true,
+            "recordSameIdentity": true,
+            "latestAttemptedAt": "2026-12-05T15:30:24.632Z",
+            "latestFailureReason": "identity_fields_mismatch",
+            "currentParser": "identity_fields_mismatch",
+            "brandPrefixControl": "identity_fields_missing_or_unparseable",
+            "restricted": false
+          },
+          {
+            "id": "lookup:aplb:257",
+            "http": 200,
+            "exactStoredIdentity": true,
+            "recordSameIdentity": true,
+            "latestAttemptedAt": "2026-12-05T15:30:24.632Z",
+            "latestFailureReason": "identity_fields_mismatch",
+            "currentParser": "identity_fields_mismatch",
+            "brandPrefixControl": "identity_fields_missing_or_unparseable",
+            "restricted": false
           }
         ]
       }
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/598",
+    "prHead": "b6ecb6c8cea2b082d4be4b2f2bc53e7772731b9b",
+    "baseCommit": "9d548bda4ffb166dbc55d7ff133c31407b85125b",
+    "lookupIds": [
+      "lookup:aplb:288",
+      "lookup:aplb:289",
+      "lookup:aplb:291"
+    ],
+    "status": "open_validate_pending",
+    "workflowRunId": 47538241765,
+    "checkedAt": "2026-12-05T15:46:51.000Z"
+  },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -16621,7 +16727,6 @@
     "lookup:aplb:288",
     "lookup:aplb:289",
     "lookup:aplb:291",
-    "lookup:aplb:292",
     "lookup:aplb:293",
     "lookup:aplb:294",
     "lookup:aplb:295",
@@ -16629,14 +16734,14 @@
     "lookup:aplb:297",
     "lookup:aplb:298"
   ],
-  "lastRecheckedLookupId": "lookup:aplb:281",
+  "lastRecheckedLookupId": "lookup:aplb:292",
   "countByCategory": {
     "cleanser": {
-      "eligible": 1746,
+      "eligible": 1748,
       "verified": 93
     },
     "toner": {
-      "eligible": 1421,
+      "eligible": 1423,
       "verified": 56
     },
     "serum": {
