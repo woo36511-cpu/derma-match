@@ -12,6 +12,7 @@ import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import {isDiscontinued} from "./discontinuedProducts";
 import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
 import {getProductById} from "./productCatalog";
+import {relatedBasicCareApprovalConflict} from "./relatedBasicCareApprovalConflict";
 
 const hash=f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
 const normalized=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
@@ -28,10 +29,11 @@ const discontinued=new Set((listingData.discontinued??[]).map(p=>p.id));
 const strictIds=new Set(approvals.map(p=>p.lookupId));
 const proposedIds=new Set(basic.records.filter(p=>p.status==="reviewed_basic").map(p=>p.lookupId));
 const dateOK=(v,now)=>{const d=Date.parse(v);return Number.isFinite(d)&&d<=now&&now-d<=90*86400000;};
-function inspect({id,f,p,e,existing,duplicate,alreadyProposed,excluded,now=Date.now()}){
+function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,excluded,now=Date.now()}){
  const blocked=[],missing=[];
  if(existing)blocked.push("existing_approval_or_hold");
  if(duplicate)blocked.push("existing_catalog_alias_or_identity");
+ if(relatedConflict)blocked.push(relatedConflict);
  if(alreadyProposed)blocked.push("existing_basic_proposal");
  if(excluded||!p||p.isAvailable===false||(p.sourceMarket&&p.sourceMarket!=="KR"))blocked.push("inactive_or_out_of_scope");
  if(!f||!categories.includes(f.category))blocked.push("category_not_in_first_wave");
@@ -71,6 +73,7 @@ function actual(id,f){
   (canonical!=null&&String(canonical)!==id)||products.some(x=>
    normalized(x.name)===normalized(f.name)&&normalized(x.volume)===normalized(f.volume)));
  return inspect({id,f,p,e:evidence[id],existing:strictIds.has(id),duplicate,
+  relatedConflict:relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals,formulas}),
   alreadyProposed:proposedIds.has(id),excluded:discontinued.has(id)||!p||!resolved||Boolean(p&&(isDiscontinued(p)||getAdultFacialScopeIssue(p)))});
 }
 test("real catalog four-category basic-care review queue: no approval or fabricated score",()=>{
