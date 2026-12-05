@@ -202,3 +202,37 @@ test('20261205 Aestura and Numbuzin: actual strict reconciler and latest catalog
  for(const x of after){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gapCounts[g]=(gapCounts[g]||0)+1;}
  console.log('AESTURA_NUMBUZIN_SERIAL '+JSON.stringify({counts,gapCounts,formulas:after.length,unchanged:after.length-3,mainCount:Object.keys(main).length,proposedCount:Object.keys(published).length,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261205 Arencia legacy official facial cleansing directions: actual strict reconciliation and unchanged holds',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,batch]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261205-1254-arencia.json'].map(read));
+ const listings=qualificationListings(base,expansion);
+ const ids=['lookup:arencia:42','lookup:arencia:48','lookup:arencia:78'];
+ assert.deepEqual(Object.keys(batch).sort(),ids);
+ for(const id of ids){assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));assert.ok(!Object.hasOwn(main,id));assert.ok(!approvals.some(p=>p.lookupId===id));}
+ const snapshot=structuredClone({main,formulas,listings,approvals,batch});
+ const args={main,formulas,listings,batches:[{name:'arencia',rows:batch}]};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);assert.equal(result.approvalEffect,'none');
+ assert.deepEqual(mergeEvidence({main,formulas,listings,fingerprint,batches:[batch]}).evidence,result.evidence);
+ for(const [id,row] of Object.entries(main))assert.deepEqual(result.evidence[id],row);
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(result.evidence),prior=new Map(before.map(x=>[x.lookupId,x]));
+ assert.equal(before.length,after.length);
+ for(const row of after){if(!ids.includes(row.lookupId)){assert.deepEqual(row,prior.get(row.lookupId));continue;}
+  assert.equal(prior.get(row.lookupId).status,'hold');assert.equal(row.status,'hold');assert.equal(row.draft,undefined);
+  assert.equal(row.estimates.hydrationLevel,null);assert.equal(row.estimates.sensitivitySafe,false);
+  for(const gap of ['adult_face_use_unconfirmed','usage_unconfirmed','official_basic_role_unconfirmed'])assert.ok(!row.gaps.includes(gap));
+  for(const gap of ['texture_fit_unconfirmed','tolerability_review_incomplete','ingredient_caution_review','hydration_and_finish_fit','post_rinse_comfort_unconfirmed'])assert.ok(row.gaps.includes(gap));
+ }
+ const repeat=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batch},snapshot);
+ const summary=rows=>{const counts={},gaps={},group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);for(const x of rows){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}return {counts,gaps};};
+ console.log('ARENCIA_BATCH '+JSON.stringify({before:summary(before),after:summary(after),targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps})),priority:after.filter(x=>x.status==='hold').sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,12).map(x=>({id:x.lookupId,gaps:x.gaps}))}));
+});
