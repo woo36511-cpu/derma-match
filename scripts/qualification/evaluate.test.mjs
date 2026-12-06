@@ -232,3 +232,46 @@ async function assertHistoricalBatchRecheck(names, expectedIds) {
  assert.deepEqual({published,formulas,archive,approvals,listings,batches,baseline},snapshot);
  console.log('HISTORICAL_BATCH_RECHECK '+JSON.stringify({active,inactive,blocked:result.blocked,activeFormulaCount:after.length}));
 }
+
+
+test('20261206 1551 new Numbuzin fact and exact reused Fation batch: actual evaluator, provenance and idempotence',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,fation,numbuzin,observations]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/fation-basic-20261206-1256.json','./evidence-batches/20261206-1551-numbuzin59.json','./supplemental-observations/20261206-1551-four-slot-followup.json'].map(read));
+ const ids=['lookup:fation:1021','lookup:fation:1022','lookup:numbuzin:59'];
+ const batches=[{name:'fation-basic-20261206-1256',rows:fation},{name:'20261206-1551-numbuzin59',rows:numbuzin}];
+ const rows={...fation,...numbuzin};
+ assert.deepEqual(Object.keys(rows).sort(),ids);
+ for(const [id,row] of Object.entries(rows)){
+  assert.equal(row.formulaHash,fingerprint(formulas[id]));
+  if(main[id])assert.deepEqual(main[id],row);
+ }
+ for(const row of Object.values(observations.records)){
+  assert.equal(row.formulaHash,fingerprint(formulas[row.lookupId]));
+  assert.equal(row.approvalEffect,'none');
+ }
+ for(const row of observations.accessFailures)assert.equal(row.formulaHash,fingerprint(formulas[row.lookupId]));
+ const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const snapshot=structuredClone({main,formulas,listings,approvals,batches,observations});
+ const args={main,formulas,listings,batches},merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);
+ assert.deepEqual(merged.added,ids.filter(id=>!main[id]));
+ assert.equal(merged.approvalEffect,'none');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(merged.evidence),prior=new Map(before.map(x=>[x.lookupId,x]));
+ assert.equal(after.length,before.length);
+ for(const row of after){
+  if(!merged.added.includes(row.lookupId)){assert.deepEqual(row,prior.get(row.lookupId));continue;}
+  assert.equal(row.status,'hold');assert.equal(row.draft,undefined);
+  assert.equal(row.estimates.hydrationLevel,null);assert.equal(row.estimates.sensitivitySafe,false);
+  assert.ok(row.gaps.length<prior.get(row.lookupId).gaps.length);
+ }
+ const repeat=reconcileBatches({...args,main:merged.evidence});
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,merged.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batches,observations},snapshot);
+ const summarize=rows=>{const counts={},gaps={};for(const row of rows){counts[row.status]=(counts[row.status]||0)+1;for(const gap of row.gaps)gaps[gap]=(gaps[gap]||0)+1;}return {counts,gaps};};
+ console.log('FATION_NUMBUZIN_1551 '+JSON.stringify({before:summarize(before),after:summarize(after),added:merged.added,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),newApprovalCount:after.filter(x=>x.status==='ready_for_integration').length}));
+});
