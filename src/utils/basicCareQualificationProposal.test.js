@@ -4,6 +4,7 @@ import {createHash} from "crypto";
 import {proposeBasicCareApprovals} from "../../scripts/qualification/proposeBasicCareApprovals.mjs";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
+import factContract from "./basicCareEvidenceFacts";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -48,6 +49,29 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  });
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
  result.priorityQueue=groups;
+ // Count actual field grades from the shared contract, never convert partial
+ // evidence or fixture tests into production approvals.
+ const grades={},gaps={};
+ for(const [id,f] of Object.entries(formulas)){
+  const c=grades[f.category]??={verifiedIds:0,S:0,A:0,B:0,C:0,D:0,limitedDescriptions:0,conflicts:0,sourceReviewPending:0};
+  c.verifiedIds++;
+  const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash:await fingerprint(f),evidence:evidence[id],alternate:alternateEvidence[id],now});
+  for(const items of Object.values(resolved.graded.fields))for(const x of items){c[x.tier]++;if(x.use==="limited_product_description"||x.link==="product_only")c.limitedDescriptions++;}
+  if(["canonical_identity_mismatch","declared_formula_conflict","existing_fact_conflict"].includes(resolved.reason)||resolved.graded.conflicts.length)c.conflicts++;
+  if(resolved.reason==="source_review_pending")c.sourceReviewPending++;
+ }
+ for(const x of result.needsEvidence){const g=gaps[x.category]??={};for(const field of x.missing)g[field]=(g[field]??0)+1;}
+ const comparisons=await selectReviewedBasicCare({inputs:{...inputs,context:{...inputs.context,careNeeds:{lightTextureNeed:8}}},confirmation,records:result.registry.records,fingerprint,now});
+ expect(new Set(comparisons.map(x=>x.id)).size).toBe(comparisons.length);
+ expect(comparisons.map(x=>x.id).sort()).toEqual(after.map(x=>x.id).sort());
+ for(const p of comparisons){
+  expect(await experienceCheck(p,formulas[p.id])).toBe(true);
+  expect(p.hydrationLevel).toBeNull();expect(p.texture).toBeNull();expect(p.sensitivitySafe).toBe(false);
+  if(p.comparison==="description_matches_preference")expect(p.manufacturerFinish).toBe("light");
+ }
+ const gradeAudit={grades,gaps,existingEligible:old.map(x=>x.id),proposed:result.added.map(x=>x.lookupId),comparison:comparisons.map(x=>({id:x.id,slot:x.slot,comparison:x.comparison,evidenceGrades:x.evidenceGrades})),mainApprovalEffect:"none",productionEffect:"none"};
+ console.log("FIELD_EVIDENCE_INTEGRATED_AUDIT "+JSON.stringify(gradeAudit));
+ result.fieldEvidenceAudit=gradeAudit;
  const output=process.env.BASIC_CARE_PROPOSAL_PATH;
  console.log("BASIC_CARE_APPROVAL_PROPOSAL "+JSON.stringify({added:result.added.map(x=>({id:x.lookupId,name:x.name,formulaHash:x.formulaHash})),blocked:result.blocked.length,needsEvidence:result.needsEvidence.length,existing:old.length}));
  if(output){const resolved=path.resolve(output),relative=path.relative(process.cwd(),resolved);if(!relative.startsWith(".."+path.sep)||path.isAbsolute(relative))throw Error("Output must be outside checkout");fs.writeFileSync(resolved,JSON.stringify(result,null,2)+"\n",{flag:"wx"});}
