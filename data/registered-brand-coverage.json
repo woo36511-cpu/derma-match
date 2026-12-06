@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:48:28Z",
+  "updatedAt": "2026-12-06T14:51:28Z",
   "baseCommit": "82661e99574881c517ad8e84d44e1ba81b62c004",
   "queue": [
     {
@@ -2380,10 +2380,10 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "브링그린",
+  "nextBrandKey": "브이앤에이뷰티",
   "counts": {
     "queue": 475,
-    "brandsChecked": 182,
+    "brandsChecked": 183,
     "brandsFullyCovered": 0,
     "newCandidates": 7,
     "pendingPublication": 7
@@ -49706,6 +49706,104 @@
           "nextAction": "공식 사용설명·포장 또는 브랜드 공식 안내에서 눈가 외 얼굴용 보습 용도 확인."
         }
       ]
+    },
+    "브링그린": {
+      "brand": "브링그린",
+      "aliases": [
+        "BRINGGREEN",
+        "BRING GREEN"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-06",
+      "categories": {
+        "cleanser": "CJ올리브영 브랜드관의 클렌징 분류와 티트리 딥클렌징폼 기획 기등록 ID 확인. 밤투폼 92ml 기존 검색·루틴 조회 확인. 전체 클렌징 페이지 미확인.",
+        "toner": "브랜드관의 티트리 수딩 토너 옵션은 동일 판매처 ID. 90매 토너패드 후보는 별도 대조 대기.",
+        "serum": "징크테카 트러블 세럼 기획 상세는 기존 판매처 ID. 대나무 수분 부스팅 세럼 50ml의 국내 단품 상세 미확인.",
+        "moisturizer": "티트리 시카 수딩 크림 플러스 100ml 판매처 상품 ID는 기존 ID. 전체 보습제 페이지 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://corp.oliveyoung.com/ko/business/brand/bringgreen",
+          "scope": "브랜드 소유사 소개·대표 상품",
+          "status": "checked",
+          "checkedAt": "2026-12-06",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253",
+          "scope": "공식 올리브영 브랜드관 대표 상품·전체/클렌징/스킨케어 분류",
+          "status": "partially_checked",
+          "checkedAt": "2026-12-06",
+          "lastPage": null,
+          "observation": "대표 상품의 개별 상세 접근 가능. 공개 응답에서 전체·클렌징·스킨케어 목록 본문이 동적으로 비어 있어 마지막 페이지를 세지 않음."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영의 공식 브랜드관 전체·클렌징·스킨케어 실제 페이지 순회",
+        "독립된 허용 국내 판매처의 동일 브랜드 전체 목록",
+        "토너패드 동일 용량의 정규 본품 공식 사용법과 용기/리필 구분"
+      ],
+      "existingAndExcluded": [
+        {
+          "id": "listed:74b58aec41a39e0e2863694e",
+          "sourceProductId": "A000000248626",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248626",
+          "reason": "동일 국내 판매 상세의 딥클렌징폼 기획 ID 유지."
+        },
+        {
+          "id": "listed:1db1a908e70e87960ca2dc27",
+          "sourceProductId": "A000000189181",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189181",
+          "reason": "수딩 토너 500/250ml가 같은 상위 판매처 상품 ID로 노출되어 옵션을 신규 등록하지 않음."
+        },
+        {
+          "id": "listed:8ae5167143d4e9021b4070f6",
+          "sourceProductId": "A000000200646",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200646",
+          "reason": "징크테카 트러블 세럼 대표 기획에 쓰인 같은 상위 상품 ID 유지."
+        },
+        {
+          "id": "listed:0f0c200dffc9a04b3a4f1e1d",
+          "sourceProductId": "A000000226553",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226553",
+          "reason": "크림 100ml 단품/2입의 동일 상위 상품 ID 유지."
+        },
+        {
+          "id": "listed:1ee5fe04c06d14193090acb7",
+          "sourceProductId": "A000000252178",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000252178",
+          "usageLabelUrl": "https://m.shillaipark.com/estore/kr/ko/Skin-Care/Cleansing/Cleansing-Foam/p/4890550",
+          "checkedAt": "2026-12-06",
+          "reason": "책임판매업자는 CJ올리브영. 92ml 밤투폼은 스패출러로 덜어 마른 얼굴에 메이크업을 녹인 뒤 물을 더해 거품을 내는 유형. 올리브영 국내 상세는 실리콘 패드 증정 기획으로 표시.",
+          "existingMainExactIdLookup": "passed",
+          "existingMainSearch": "passed",
+          "existingMainRoutineLookup": "passed",
+          "action": "같은 제품 신규 등록 제외. 기존 ID는 유지."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "티트리 시카 트러블 수딩 토너패드",
+          "volume": "90매",
+          "category": "toner",
+          "sourceProductId": "A000000185115",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000185115",
+          "checkedAt": "2026-12-06",
+          "status": "official_listed_identity_pending",
+          "nextAction": "국내 상세의 단품 옵션과 사용법을 확인해 토너 용도 및 리필과의 구분을 확정."
+        },
+        {
+          "name": "대나무 히알루 수분 부스팅 세럼",
+          "volume": "50ml",
+          "category": "serum",
+          "sourceProductId": "2096290",
+          "sourceUrl": "https://www.hwahae.co.kr/products/2096290",
+          "checkedAt": "2026-12-06",
+          "status": "search_lead_only",
+          "nextAction": "현행 국내 단품 공식 판매 상세 확인."
+        }
+      ],
+      "candidates": []
     }
   },
   "publication": {
@@ -50588,7 +50686,8 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "브리올옴므"
+      "브리올옴므",
+      "브링그린"
     ],
     "revisitedBrands": [
       "비오투름"
@@ -50605,24 +50704,31 @@
     ],
     "newCandidates": 7,
     "eligibleCandidates": 7,
-    "identityPending": 1,
+    "identityPending": 3,
     "pr": 653,
     "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
     "ciStatus": "in_progress",
     "validationRunId": 47662864097,
     "merged": 0,
     "production": 0,
-    "nextBrandKey": "브링그린",
-    "checkedPercent": 38.3,
+    "nextBrandKey": "브이앤에이뷰티",
+    "checkedPercent": 38.5,
     "checkedQueueCommit": "82661e99574881c517ad8e84d44e1ba81b62c004",
     "queueBasis": "직전 대기열 기준 커밋 이후 공식 확장에 기존 브랜드 상품 2건 추가, 기본 및 판매처 카탈로그의 새로운 브랜드 없음.",
     "blockedSources": [
       {
         "url": "https://m.gmarket.co.kr/n/minishop/briall?all=true",
         "reason": "색인 공개 목록 확인. 마지막 페이지는 미확인."
+      },
+      {
+        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253",
+        "reason": "공개 전체/클렌징/스킨케어 분류 목록이 동적으로 비어 마지막 페이지 미확인."
       }
     ],
     "localSearchTestCount": 34,
-    "localBuild": "success"
+    "localBuild": "success",
+    "priorityRevisit": [
+      "브링그린"
+    ]
   }
 }
