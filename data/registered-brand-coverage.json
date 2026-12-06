@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:48:58Z",
+  "updatedAt": "2026-12-06T15:51:01Z",
   "baseCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
   "queue": [
     {
@@ -49926,12 +49926,14 @@
           "existingListingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224880",
           "checkedAt": "2026-12-07",
           "status": "renewal_identity_pending",
-          "nextAction": "같은 용량·제조사이며 공개 자료에서 성분 순서가 같은 단서가 있어 새 ID를 보류. 공식 자료로 리뉴얼 전후 동일성 확정."
+          "nextAction": "같은 용량·제조사이며 공개 자료에서 성분 순서가 같은 단서가 있어 새 ID를 보류. 공식 자료로 리뉴얼 전후 동일성 확정.",
+          "corroboratingSourceUrl": "https://themaric.kr/p/A000000224880/?from=related",
+          "observation": "공식 하이드레이션 크림 50mL 고시의 전체 성분 순서가 올리브영 시너지 크림 판매 상세를 인용한 공개 자료와 일치. 기존 ID 보존, 공식 리뉴얼 명칭의 연결 확인 대기."
         }
       ],
       "existingAndExcluded": [
         {
-          "sourceProductId": "1000000681",
+          "sourceProductId": "1000000675",
           "id": "listed:bca7a3af320227c64074affe",
           "reason": "리뉴얼 래디언스 앰플 50ml 기등록 상세와 대응."
         },
@@ -50071,24 +50073,22 @@
         {
           "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=218",
           "scope": "리들샷",
-          "status": "partially_checked",
-          "pagesChecked": [
-            1
-          ],
-          "announcedLastPage": 9,
-          "lastPage": null,
-          "checkedAt": "2026-12-07"
+          "status": "last_page_checked",
+          "lastPage": 9,
+          "checkedAt": "2026-12-07",
+          "firstPage": 1,
+          "listedRows": 105,
+          "lastPageProof": "1~9쪽 상품 카드와 마지막 쪽 활성 페이지 번호, 비활성 다음 링크 확인."
         },
         {
           "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=326",
           "scope": "피디알엔",
-          "status": "partially_checked",
-          "pagesChecked": [
-            1
-          ],
-          "announcedLastPage": 4,
-          "lastPage": null,
-          "checkedAt": "2026-12-07"
+          "status": "last_page_checked",
+          "lastPage": 4,
+          "checkedAt": "2026-12-07",
+          "firstPage": 1,
+          "listedRows": 44,
+          "lastPageProof": "1~4쪽 상품 카드와 마지막 쪽 활성 페이지 번호, 비활성 다음 링크 확인."
         },
         {
           "url": "https://www.vt-cosmetics.com/sitemap.xml",
@@ -50098,10 +50098,18 @@
           "listedProductUrls": 240,
           "checkedAt": "2026-12-07",
           "observation": "사이트맵에 있으나 전제품 목록에 없는 35개 ID 대조. 가입·행사 목록, 범위 밖 제형, 기존 상품 및 국내 단품 비교 대기가 섞여 있음."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001873",
+          "scope": "올리브영 VT 공식 브랜드관",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "대표 상품과 스킨케어·클렌징 분류 확인. 동적 전체 목록 페이지 미확인.",
+          "checkedAt": "2026-12-07"
         }
       ],
       "unconfirmed": [
-        "NEW·BEST·리들샷·PDRN 개별 분류 첫 페이지 이후",
+        "NEW·BEST 개별 분류 추가 페이지 검증 중.",
         "국내 허용 판매처 브랜드관 전체·분류 마지막 페이지",
         "전제품 미노출 사이트맵 ID의 일부 국내 단품 상세"
       ],
@@ -50125,10 +50133,15 @@
         {
           "sourceProductId": "1320",
           "name": "피디알엔 크림 100",
-          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1320",
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=114&display_group=1&product_no=1320",
           "checkedAt": "2026-12-07",
           "status": "identity_pending",
-          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+          "nextAction": "정확한 본품 용량과 기등록 캡슐 크림 동일성, 증정 구성 확인 후 등록 여부 결정.",
+          "relatedLookupIds": [
+            "listed:cae67a67a71e6af10da626bb",
+            "lookup:vt:2399"
+          ],
+          "observation": "공식 판매와 상품정보 고시 본품 50ml, 동일 상세의 결제 안내에는 30ml. 푸른 캡슐 제형을 표시하여 기등록 PDRN 캡슐 크림과 중복 가능."
         },
         {
           "sourceProductId": "2301",
