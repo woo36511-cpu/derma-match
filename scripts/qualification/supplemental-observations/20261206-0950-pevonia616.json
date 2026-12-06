@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+  "checkedAt": "2026-12-06",
+  "records": {
+    "lookup:pevonia:616": {
+      "lookupId": "lookup:pevonia:616",
+      "formulaHash": "40f6741f21e8dd67709cc407e159ea927f048b11dd328ad84296e12b7937a514",
+      "name": "페보니아 히알루로닉 애시드 하이드라 세럼",
+      "volume": "15ml",
+      "canonicalUrl": "https://pevoniahomecare.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%95%A0%EC%8B%9C%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%84%B8%EB%9F%BC-15ml/616/",
+      "identity": "기존 검수 원장의 공식 라벨 이미지 파일명에 1728-11 표기; 해외 공식 전문가 카탈로그 동일 제품 코드·15ml 및 9개 표시 성분 순서 번역 대조 일치. 국내 수입 라벨과 해외 시험 시료/제조 로트 동일성은 미확인. 기존 원장 전성분 수정 없음.",
+      "sources": [
+        {
+          "url": "https://www.pevoniapro.com/component/easystore/product/power-repair-hyaluronic-acid-hydra-serum?Itemid=101&catid=6",
+          "type": "foreign_manufacturer_catalog_supplement_only",
+          "observations": [
+            {
+              "kind": "face_use_and_directions",
+              "quote": "Apply two to three drops on clean skin all over face and neck.",
+              "summary": "아침 또는 저녁 세안 후 얼굴·목에 2~3방울 사용, 크림 전 사용 가능이라는 해외 제조사 설명",
+              "limit": "국내 상세 URL 계약에 해당하지 않으며 피부 적합·자극도 검증 아님"
+            }
+          ]
+        },
+        {
+          "url": "https://www.pevonia.com/p/hyaluronic-acid-hydra-serum/15447467/",
+          "type": "foreign_manufacturer_claim_supplement_only",
+          "observations": [
+            {
+              "kind": "descriptive_finish",
+              "summary": "제조사의 가벼운 제형 및 빠른 흡수·보습 역할 설명. 해당 판매 페이지의 성분 배열은 기존 국내 원장과 번역 대조 일치하나 본문에 원장에 없는 식물 추출물 설명도 있어 내용 불일치. 농도·임상 효과·마무리 등급 승인 근거로 사용하지 않음."
+            }
+          ]
+        },
+        {
+          "url": "https://pevoniakorea.com/",
+          "type": "domestic_official_contact",
+          "summary": "공식 국내 연락처 02-569-0789. 국내 동일 제품 사용법·비교 제형·시험 조건/처방 자료 요청 대기; 외부 발송 안 함."
+        }
+      ],
+      "approvalEffect": "none",
+      "remaining": "국내 공식 상세의 명시적 얼굴용도·사용법·보습 역할, 실제 비교 제형·내약성, 현행 수입 처방 및 재고 확인",
+      "inquiryStatus": "not_sent",
+      "retry": "국내 공식 동일 SKU 상세/라벨 또는 제조사 확인 자료 확보 시"
+    }
+  },
+  "diagnostic": {
+    "mainFormulaCount": 250,
+    "mainEvidenceRows": 86,
+    "basicCareAudit": {
+      "source": "https://github.com/woo36511-cpu/derma-match/actions/runs/47584628303",
+      "counts": {
+        "cleanser": {
+          "total": 71,
+          "blocked": 60,
+          "needs_evidence": 11
+        },
+        "toner": {
+          "total": 23,
+          "blocked": 20,
+          "needs_evidence": 3
+        },
+        "serum": {
+          "total": 55,
+          "blocked": 46,
+          "needs_evidence": 9
+        },
+        "moisturizer": {
+          "total": 77,
+          "blocked": 56,
+          "needs_evidence": 21
+        }
+      },
+      "manual_basic_review_candidate": 0
+    },
+    "reviewedExistingNoNew": [
+      "lookup:anua:463",
+      "lookup:numbuzin:183",
+      "lookup:manyo:1651",
+      "lookup:torriden:2393",
+      "lookup:leaders:1117"
+    ],
+    "sourceFailures": [
+      {
+        "lookupId": "lookup:aplb:270",
+        "url": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%9D%BC%EC%9D%B4%EC%BD%94%EB%A6%AC%ED%94%BC%EB%93%9C-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/270/",
+        "reason": "공개 공식 본문에 제품명 외 용량·사용법·제형 확인할 상세 설명 없음",
+        "retry": "공개 상세 이미지 또는 공식 제품 카탈로그 확보 시"
+      },
+      {
+        "lookupId": "lookup:pevonia:616",
+        "url": "https://pevoniahomecare.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%95%A0%EC%8B%9C%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%84%B8%EB%9F%BC-15ml/616/",
+        "reason": "공개 국내 상세 열람 실패",
+        "retry": "공식 카탈로그 또는 국내 라벨 확인 시"
+      }
+    ],
+    "newStrictFacts": 0,
+    "newSupplementalProducts": 1,
+    "newApprovals": 0,
+    "serialIntegration": {
+      "pr": 609,
+      "head": "acf9916085b9dd774ef09214f0cf4831a9fe6b95",
+      "status": "latest-main validation pending"
+    },
+    "note": "이미 기록된 후보 문구는 신규 건수에서 제외. 공유 근거·승인·전성분 무변경."
+  }
+}
