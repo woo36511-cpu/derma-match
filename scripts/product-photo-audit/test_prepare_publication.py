@@ -55,8 +55,16 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn('identity_changed',r['holds']['p'])
 
     def test_added_advertising_text_or_missing_visual_evidence_blocks(self):
-        for a in ({**self.a,'advertisingTextFreeVerified':False},{**self.a,'advertisingTextFreeVerified':None},{**self.a,'advertisingTextEvidence':' '}):
+        for a in ({**self.a,'advertisingTextFreeVerified':False},{**self.a,'advertisingTextFreeVerified':None},{**self.a,'advertisingTextEvidence':' ','visualEvidence':None}):
             m,r=self.check(a=a)
             self.assertNotIn('p',m)
             self.assertIn('advertising_text_unverified_or_present',r['holds']['p'])
         self.assertEqual(self.check()[1]['readyCount'],1)
+
+    def test_reuse_decoded_bytes_and_preview_browser(self):
+        a={**self.a,'binaryHashVerified':False,'productionBrowserVerified':False,'previewBrowserVerified':True,'advertisingTextEvidence':None}
+        c={**self.c,'decodedFormat':'PNG'}
+        self.assertEqual(self.check(a=a,c=c)[1]['readyCount'],1)
+        self.assertEqual(self.check(a=a,c={**c,'decodedFormat':None})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'previewBrowserVerified':False},c=c)[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'reuseBasis':None},c=c)[1]['readyCount'],0)

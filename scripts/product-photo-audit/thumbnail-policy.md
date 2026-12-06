@@ -8,3 +8,5 @@
 - Check existing rendered alternatives before replacement; transient errors or unknown access do not prove a photo is broken. Replace only an identified broken image with a verified same-product candidate.
 - Stage changes for existing six-hour publication, with full regression and browser checks. Never initiate an additional production deployment. Keep product IDs and recommendation logic unchanged.
 - References: https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029423587 ; https://www.law.go.kr/precStmdInfoP.do?precSeq=167819
+
+- One exact-image visual review may cover both product identity and absence of added advertising. Reuse the collector's decoded bytes and SHA-256 for the same candidate; no duplicate binary approval is required. A separate terms document is not mandatory when a concrete applicable reuse basis is already recorded. Verify real browser loading in a preview or test environment before staging, and verify actual production loading after the existing gated release. Do not treat a public URL as an affirmative reuse grant.

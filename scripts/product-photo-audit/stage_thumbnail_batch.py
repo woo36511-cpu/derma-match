@@ -28,16 +28,8 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             if not p or not source or not original or not allowed(source,{host(source)}) or page_key(source)!=page_key(original):
                 raise ValueError('source_page_mismatch')
             if not isinstance(a.get('sourceName'),str) or not a['sourceName'].strip(): raise ValueError('source_name_missing')
-            if not isinstance(a.get('sourceTermsEvidence'),str) or not a['sourceTermsEvidence'].strip(): raise ValueError('source_terms_unverified')
         except (ValueError,TypeError) as e:
             rejected[k]=[str(e)]
-            # A missing reuse document is not a reason to discard separately
-            # verified visual/variant/binary facts for this exact candidate.
-            # Strip the reuse basis so prepare() cannot stage this record.
-            if (str(e)=='source_terms_unverified' and p and
-                    a.get('identity')==c.get('identity')==checkpoint_identity(p) and
-                    a.get('image')==c.get('image') and a.get('sha256')==c.get('sha256')):
-                approved[k]={**a,'reuseBasis':None}
             continue
         approved[k]=a
     proposed,report=prepare(rows,photos,candidates,approved,policy,bundled)
@@ -56,7 +48,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         tasks=[]
         if 'source_reuse_restricted' in reasons:
             tasks.append('find_permitted_alternative_or_obtain_specific_permission')
-        elif 'reuse_basis_unverified' in reasons or 'source_terms_unverified' in reasons or not a.get('sourceTermsEvidence'):
+        elif 'reuse_basis_unverified' in reasons or 'source_terms_unverified' in reasons:
             tasks.append('verify_source_and_document_lawful_reuse_basis')
         if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing','volume_evidence_missing')):
             tasks.append('visually_check_exact_product_packaging_and_volume')
