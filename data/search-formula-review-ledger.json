@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:02:32Z",
+  "updatedAt": "2026-12-06T08:04:34Z",
   "catalogCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aromatica:2421",
@@ -18570,9 +18570,9 @@
         "리모넨"
       ],
       "status": "verified_official_disclosure",
-      "publication": "blocked_by_formula_replay",
+      "publication": "awaiting_recovery_ci",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
-      "prHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+      "prHead": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
       "reused": false
     },
     {
@@ -18636,9 +18636,9 @@
         "리모넨"
       ],
       "status": "verified_official_disclosure",
-      "publication": "blocked_by_formula_replay",
+      "publication": "awaiting_recovery_ci",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
-      "prHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+      "prHead": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
       "reused": false
     },
     {
@@ -18695,9 +18695,9 @@
         "리날룰"
       ],
       "status": "verified_official_disclosure",
-      "publication": "blocked_by_formula_replay",
+      "publication": "awaiting_recovery_ci",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
-      "prHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+      "prHead": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
       "reused": false
     },
     {
@@ -18766,9 +18766,9 @@
         "리날룰"
       ],
       "status": "verified_official_disclosure",
-      "publication": "blocked_by_formula_replay",
+      "publication": "awaiting_recovery_ci",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
-      "prHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+      "prHead": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
       "reused": false
     }
   ],
@@ -18781,7 +18781,7 @@
   "catalogCountCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
   "lastBatch": {
     "newVerified": 4,
-    "reused": 0,
+    "reused": 11,
     "unverified": 1,
     "unverifiedLookupIds": [
       "lookup:aromatica:2044"
@@ -18793,10 +18793,10 @@
       "lookup:aromatica:2420",
       "lookup:aromatica:2421"
     ],
-    "publication": "blocked_by_formula_replay",
+    "publication": "awaiting_recovery_ci",
     "actualMerge": false,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
-    "prHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+    "prHead": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
     "baseCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
     "priorityGroups": [
       "cleanser",
@@ -18806,21 +18806,35 @@
     ],
     "ci": {
       "localSearchAndFormulaTests": 264,
-      "localReplaySourceRunId": 47616300210,
+      "localReplaySourceRunId": 47623745992,
       "localReplayBefore": 279,
       "localReplayAfter": 249,
       "localReplayExistingReviewOnly": 30,
-      "status": "failure",
-      "regressionRunId": 47625167862,
+      "status": "in_progress",
+      "regressionRunId": 47625958436,
       "regressionConclusion": "success",
-      "publicationReplayRunId": 47625167876,
+      "publicationReplayRunId": 47625958388,
       "publicationReplayJobId": 146004885683,
       "publicationReplayConclusion": "failure",
       "currentReplaySourceRunId": 47623745992,
       "currentReplayBefore": 279,
       "currentReplayAfter": 238,
-      "currentReplayReviewOnly": 41
-    }
+      "currentReplayReviewOnly": 41,
+      "previousFailedReplayRunId": 47625167876
+    },
+    "reusedLookupIds": [
+      "lookup:ariul:330",
+      "lookup:ariul:331",
+      "lookup:ariul:332",
+      "lookup:ariul:349",
+      "lookup:ariul:372",
+      "lookup:ariul:388",
+      "lookup:ariul:579",
+      "lookup:ariul:586",
+      "lookup:aromatica:1146",
+      "lookup:aromatica:1305",
+      "lookup:aromatica:1954"
+    ]
   },
   "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
@@ -21538,7 +21552,7 @@
       ],
       "latestPublicationRecurrence": {
         "observedAt": "2026-12-06T08:02:32Z",
-        "status": "current_snapshot_blocks_merge",
+        "status": "locally_recovered_awaiting_remote_ci",
         "targetMainCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
         "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
         "failedHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
@@ -21591,13 +21605,111 @@
           "lookup:aromatica:2420",
           "lookup:aromatica:2421"
         ],
-        "nextAction": "기존 국내 공식 고시 또는 정확히 일치하는 국내 판매 본품 고시를 다시 대조한 뒤 동일한 기록만 보존하고 CI에서 재현한다."
+        "nextAction": "보존한 11개와 신규 4개를 최신 보고서에서 다시 검증한다. 동일 브랜드 공시를 원천 구조에서 읽고 같은 상품 ID·용량·전성분 상충 검사를 적용하도록 보완할 필요가 있다.",
+        "recovery": {
+          "head": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
+          "checkedAt": "2026-12-06T08:03:36Z",
+          "references": [
+            {
+              "id": "lookup:ariul:330",
+              "evidenceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000825834095&salestrNo=6005&siteNo=6004",
+              "ingredientCount": 104,
+              "ok": true
+            },
+            {
+              "id": "lookup:ariul:331",
+              "evidenceUrl": "https://m.ssg.com/item/itemView.ssg?itemId=1000566193669",
+              "ingredientCount": 24,
+              "ok": true
+            },
+            {
+              "id": "lookup:ariul:332",
+              "evidenceUrl": "https://zigzag.kr/catalog/products/122648657",
+              "ingredientCount": 13,
+              "ok": true
+            },
+            {
+              "id": "lookup:ariul:349",
+              "evidenceUrl": "https://ariul.co.kr/web/upload/NNEditor/20260108/toning20serum_17.jpg",
+              "ingredientCount": 28,
+              "ok": true,
+              "evidenceSha256": "b03323dc7444c29e52ee1fadee2a1002443620cb877fa07ab580b460cf94b650"
+            },
+            {
+              "id": "lookup:ariul:372",
+              "evidenceUrl": "https://zigzag.kr/catalog/products/123653069",
+              "ingredientCount": 53,
+              "ok": true
+            },
+            {
+              "id": "lookup:ariul:388",
+              "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000566147999",
+              "ingredientCount": 27,
+              "ok": true
+            },
+            {
+              "id": "lookup:ariul:579",
+              "evidenceUrl": "https://ariul.co.kr/web/upload/NNEditor/20260108/EC9584EBA6ACEC96BC_EB8D94ED8DBCED8E99ED8AB8_ED98B8EBB095ED81B4EBA08CECA080_ECBFA0ED8CA1_4_v1_250912.jpg",
+              "ingredientCount": 52,
+              "ok": true,
+              "evidenceSha256": "ec4458d05289ed9f875ebf8b12b31254c16b49f893b8b311baa36b94b58984e4"
+            },
+            {
+              "id": "lookup:ariul:586",
+              "evidenceUrl": "https://ariul.co.kr/web/upload/NNEditor/20260402/copy-1775091084-EB8D94EC9790EC84BCEC859CEBB094EC9DB4EC9584EBA6ACEC96BC_ED9E88EC958CEBA3A8EBA19CEB8B8913EC84B8EB9FBC_EC8381EC84B8ED8E98EC9DB4ECA780_3_v2_250825.jpg",
+              "ingredientCount": 34,
+              "ok": true,
+              "evidenceSha256": "430bce035fe771b65aa32d70898dc9a49cd327c95e2120c8593a1f3df192f9a5"
+            },
+            {
+              "id": "lookup:aromatica:1146",
+              "evidenceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+              "ingredientCount": 6,
+              "ok": true
+            },
+            {
+              "id": "lookup:aromatica:1305",
+              "evidenceUrl": "https://aromatica.co.kr/product/detail.html?cate_no=984&display_group=1&product_no=1305",
+              "ingredientCount": 13,
+              "ok": true
+            },
+            {
+              "id": "lookup:aromatica:1954",
+              "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1201&display_group=1&product_no=1954",
+              "ingredientCount": 41,
+              "ok": true
+            }
+          ],
+          "regressionRunId": 47625958436,
+          "publicationReplayRunId": 47625958388,
+          "sourceRunId": 47623745992,
+          "localBefore": 279,
+          "localAfter": 249,
+          "previousReviewOnly": 30,
+          "allRetainedCheckIds": [
+            "lookup:ariul:330",
+            "lookup:ariul:331",
+            "lookup:ariul:332",
+            "lookup:ariul:349",
+            "lookup:ariul:372",
+            "lookup:ariul:388",
+            "lookup:ariul:579",
+            "lookup:ariul:586",
+            "lookup:aromatica:1146",
+            "lookup:aromatica:1305",
+            "lookup:aromatica:1954",
+            "lookup:aromatica:2202",
+            "lookup:aromatica:2243",
+            "lookup:aromatica:2420",
+            "lookup:aromatica:2421"
+          ]
+        }
       }
     }
   },
   "pendingPublication": {
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/638",
-    "prHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+    "prHead": "c94bcc8aa0354c12e1bcd78e883955b07d97ab37",
     "lookupIds": [
       "lookup:aromatica:2202",
       "lookup:aromatica:2243",
@@ -21605,9 +21717,22 @@
       "lookup:aromatica:2421"
     ],
     "openedAt": "2026-12-06T07:55:07Z",
-    "status": "blocked_by_formula_replay",
-    "regressionRunId": 47625167862,
-    "publicationReplayRunId": 47625167876
+    "status": "awaiting_recovery_ci",
+    "regressionRunId": 47625958436,
+    "publicationReplayRunId": 47625958388,
+    "revalidatedLookupIds": [
+      "lookup:ariul:330",
+      "lookup:ariul:331",
+      "lookup:ariul:332",
+      "lookup:ariul:349",
+      "lookup:ariul:372",
+      "lookup:ariul:388",
+      "lookup:ariul:579",
+      "lookup:ariul:586",
+      "lookup:aromatica:1146",
+      "lookup:aromatica:1305",
+      "lookup:aromatica:1954"
+    ]
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
