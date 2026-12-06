@@ -625,6 +625,9 @@ test.each([
   ["lookup:ariul:448", "55g", "cleanser", 22, "옥수수전분", "1,2-헥산다이올"],
   ["lookup:ariul:478", "30ml", "serum", 20, "정제수", "징크피씨에이"],
   ["lookup:ariul:483", "30ml", "serum", 40, "정제수", "트리스(테트라메틸하이드록시피페리딘올)시트레이트"],
+  ["lookup:ariul:525", "50ml", "serum", 28, "정제수", "수용성콜라겐"],
+  ["lookup:ariul:526", "120ml", "moisturizer", 41, "정제수", "세라마이드이오피"],
+  ["lookup:ariul:527", "60ml", "moisturizer", 59, "정제수", "포타슘하이알루로네이트"],
 ])("publishes the exact Korean Ariul disclosure for %s", (id, volume, category, count, first, last) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
