@@ -163,7 +163,7 @@ test("preserves exact Blanc Nature image-reviewed formula on absence, but archiv
     assert.equal(parsed.failureReason, "identity_fields_missing_or_unparseable");
     assert.equal(parsed.declarationState, "absent");
     const review = { ...parsed, name: product.name, volume: product.volume, officialUrl: product.officialUrl,
-      attemptedAt: "2026-12-06T21:00:00Z", formulaChanged: false };
+      attemptedAt: new Date(Date.parse(saved.checkedAt) + 60000).toISOString(), formulaChanged: false };
     const output = join(dir, "active.json"), report = join(dir, "report.json"), catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
     const read = async path => JSON.parse(await readFile(path, "utf8"));
     const run = async (previous, latest, listing = product, reset = true) => {
@@ -183,7 +183,7 @@ test("preserves exact Blanc Nature image-reviewed formula on absence, but archiv
     assert.deepEqual(preserved.audit.removed, []);
     assert.equal(preserved.audit.retainedParserMisses[0].verificationRefreshed, false);
     assert.equal(preserved.audit.retainedParserMisses[0].id, id);
-    assert.deepEqual((await run(saved, { ...review, attemptedAt: "2026-12-06T20:00:00Z", formulaChanged: true })).active, saved);
+    assert.deepEqual((await run(saved, { ...review, attemptedAt: new Date(Date.parse(saved.checkedAt) - 60000).toISOString(), formulaChanged: true })).active, saved);
     assert.deepEqual((await run(saved, { ...review, status: "official_source_unavailable" })).active, saved);
     for (const conflicting of [
       { ...review, declarationState: "conflicting" },
@@ -207,6 +207,6 @@ test("preserves exact Blanc Nature image-reviewed formula on absence, but archiv
     assert.equal((await run({ ...saved, evidenceUrl: undefined }, review)).active, undefined);
     assert.equal((await run(saved, review, { ...product, volume: "50ml" })).active, undefined);
     await run(saved, { ...review, declarationState: "conflicting" });
-    assert.equal((await run(null, { ...review, attemptedAt: "2026-12-06T22:00:00Z" }, product, false)).active, undefined);
+    assert.equal((await run(null, { ...review, attemptedAt: new Date(Date.parse(saved.checkedAt) + 120000).toISOString() }, product, false)).active, undefined);
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
