@@ -13,6 +13,8 @@ import {isDiscontinued} from "./discontinuedProducts";
 import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
 import {getProductById} from "./productCatalog";
 import {relatedBasicCareApprovalConflict} from "./relatedBasicCareApprovalConflict";
+import {expandedBasicCareGate,basicCareScopeBySlot} from "./basicCareSlotPolicy";
+import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 
 const hash=f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
 const normalized=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
@@ -74,6 +76,11 @@ function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,ex
   unknown:["actual_tolerability","measured_finish",f?.category==="cleanser"?"post_rinse_comfort":"measured_hydration"],
   approvalEffect:"none",productionEffect:"none",sensitivitySafe:false,hydrationLevel:null};
 }
+function sameApprovedBasicFormula(id,f){
+ return basic.records.some(r=>r.status==="reviewed_basic"&&r.lookupId!==id&&formulas[r.lookupId]&&
+ normalized(formulas[r.lookupId].name)===normalized(f.name)&&formulas[r.lookupId].category===f.category&&
+ JSON.stringify(formulas[r.lookupId].ingredients)===JSON.stringify(f.ingredients));
+}
 function actual(id,f){
  const p=listingMap.get(id);
  const resolved=getRoutineLookupProduct(id);
@@ -81,9 +88,23 @@ function actual(id,f){
  const duplicate=Boolean(getProductById(id)||(resolved&&String(resolved.id)!==id)||
   (canonical!=null&&String(canonical)!==id)||products.some(x=>
    normalized(x.name)===normalized(f.name)&&normalized(x.volume)===normalized(f.volume)));
- return inspect({id,f,p,e:evidence[id],existing:strictIds.has(id),duplicate,
+ const row=inspect({id,f,p,e:evidence[id],existing:strictIds.has(id),duplicate,
   relatedConflict:relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals,formulas}),
   alreadyProposed:proposedIds.has(id),excluded:discontinued.has(id)||!p||!resolved||Boolean(p&&(isDiscontinued(p)||getAdultFacialScopeIssue(p)))});
+ // Same-formula alternate pack sizes are not new products for the approval queue.
+ if(sameApprovedBasicFormula(id,f))row.blocked.push("existing_basic_formula_other_pack");
+ const slot=f.category==="moisturizer"?"cream":f.category;
+ const e=evidence[id],directions=e?.facts?.useDirections?.value;
+ // A synthetic declaration is used only to exercise the production gate, never
+ // to assert availability or actual reviewer decisions.
+ if(!row.blocked.length&&!row.missing.length&&slot!=="cream"){
+  const format=slot==="cleanser"?(/폼|거품|foam/iu.test(f.name)?"foam":/젤|gel/iu.test(f.name)?"gel":null):"leave_on";
+  const hypothetical={formulaHash:row.formulaHash,categoryReview:{formulaHash:row.formulaHash,reviewedAt:new Date().toISOString(),ordinaryUseConfirmed:true,unresolvedCautions:false,availabilityConfirmed:true,format,rinseOff:slot==="cleanser"}};
+  if(!expandedBasicCareGate({slot,record:hypothetical,formula:f,evidence:e,directions}))row.blocked.push("actual_runtime_slot_gate_rejects_even_hypothetical_review");
+ }
+ if(!row.blocked.length&&slot!=="cream")row.missing.push("explicit_category_safety_and_availability_review");
+ row.status=row.blocked.length?"blocked":row.missing.length?"needs_evidence":"manual_basic_review_candidate";
+ return row;
 }
 test("real catalog four-category basic-care review queue: no approval or fabricated score",()=>{
  const before=JSON.stringify({formulas,evidence,approvals,basic});
@@ -125,4 +146,18 @@ test("hypothetical research candidates never grant approval; wrong formula, prio
   expect(inspect({...args,f:{...f,ingredients:[...f.ingredients,"향료"]}}).status).toBe("blocked");
   expect(inspect(args).productionEffect).toBe("none");
  }
+});
+
+// Actual selector validation of the existing approved catalog; not a synthetic approval.
+test("runtime review audit preserves actual approved options and excludes same-formula alternate pack from new work",async()=>{
+ const now=Date.now(),inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+ const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+ const fingerprint=async f=>hash(f);
+ const live=await selectReviewedBasicCare({inputs,confirmation,fingerprint,now});
+ for(const p of live){expect(basic.records.some(r=>r.lookupId===p.id&&r.status==="reviewed_basic")).toBe(true);expect(p.hydrationLevel).toBeNull();expect(p.tolerability).toBe("unconfirmed");}
+ const candidates=Object.entries(formulas).filter(([,f])=>categories.includes(f.category)).map(([id,f])=>actual(id,f));
+ const alternate=candidates.find(r=>r.id==="lookup:bioderma:1503");
+ if(alternate&&sameApprovedBasicFormula(alternate.id,formulas[alternate.id]))expect(alternate.blocked).toContain("existing_basic_formula_other_pack");
+ const queueBySlot=Object.fromEntries(Object.keys(basicCareScopeBySlot).map(slot=>[slot,candidates.filter(r=>r.category===(slot==="cream"?"moisturizer":slot)&&r.status==="needs_evidence").sort((a,b)=>a.missing.length-b.missing.length||a.id.localeCompare(b.id)).slice(0,5)]));
+ console.log("BASIC_CARE_RUNTIME_READINESS "+JSON.stringify({actualReviewedIds:live.map(x=>x.id),queueBySlot,approvalEffect:"none",productionEffect:"none"}));
 });
