@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { dirname, resolve } from "node:path";
+import { formulaHash, safetyReason, hardReasons, archivedBaseline } from "./formula-review-safety.mjs";
 
 const [reportPath, catalogPath = "src/data/routineLookupExpansion.json",
   outputPath = "src/data/verifiedRoutineFormulas.json"] = process.argv.slice(2);
@@ -24,6 +25,7 @@ const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 // Hold this SKU until the brand confirms the full formula. The search listing can stay available.
 excluded.add("lookup:mediheal:1855");
 const formulas = {};
+const safetyHolds = new Map();
 const products = new Map([...catalog.products, ...base.products].map(product => [product.id, product]));
 
 function aprilskinOfficialSku(value) {
@@ -55,20 +57,37 @@ for (const product of products.values()) {
     Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
   const newerReview = sameReview && (!currentSaved || Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt));
   // A historical hold is never cleared by an older cached discovery report.
-  const historicHold = archive?.products?.[product.id]?.latestRecheck;
+  const historicRow = archive?.products?.[product.id];
+  const historicHold = historicRow?.latestRecheck;
   const holdTime = Date.parse(historicHold?.attemptedAt);
   const historicalApprovalBlocked = historicHold && !currentSaved && (
     !Number.isFinite(holdTime) || !sameReview || Date.parse(review.attemptedAt) <= holdTime
   );
+  const historicHard = hardReasons.has(historicHold?.failureReason);
+  if (historicHard && !(currentSaved && Date.parse(saved.checkedAt) > holdTime)) {
+    safetyHolds.set(product.id, historicHold.failureReason);
+    continue;
+  }
   if (historicalApprovalBlocked) continue;
+  const safety = newerReview && safetyReason(review, currentSaved ? saved : archivedBaseline(product, historicRow));
+  if (safety) {
+    safetyHolds.set(product.id, safety);
+    continue;
+  }
   if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
     // The Aprilskin report can fail to read labels that a domestic official detail discloses publicly.
     // Preserve exact prior evidence for this parser failure, while retaining conflicts and explicit holds.
     const unresolved = newerReview && review.status === "full_formula_or_identity_unconfirmed";
-    if (currentSaved && (!unresolved || wasAprilskinIdentityUnreadable(product, saved, review))) {
-      formulas[product.id] = saved;
-    }
+    const matchingDeclaration = unresolved && review.failureReason === "identity_fields_missing_or_unparseable" &&
+      review.declarationState === "single" && review.observedIngredientHash === formulaHash(saved?.ingredients);
+    const safeAprilskin = unresolved && currentSaved && review.declarationState === "absent" &&
+      wasAprilskinIdentityUnreadable(product, saved, review);
+    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin)) formulas[product.id] = saved;
+    continue;
+  }
+  if (currentSaved && formulaHash(review.ingredients) === formulaHash(saved.ingredients)) {
+    formulas[product.id] = saved;
     continue;
   }
   formulas[product.id] = {
@@ -85,10 +104,22 @@ if (archive) {
     const hash = createHash("sha256").update(JSON.stringify(saved)).digest("hex");
     const row = archive.products[id] ??= { eligibility: "review_only", versions: {} };
     row.versions[hash] ??= { previousVerified: saved };
-    const reason = excluded.has(id) ? "excluded_or_discontinued" : !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" : review?.status ?? "identity_or_evidence_unconfirmed";
+    const reason = safetyHolds.has(id) ? "full_formula_or_identity_unconfirmed" : excluded.has(id) ? "excluded_or_discontinued" : !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" : review?.status ?? "identity_or_evidence_unconfirmed";
     const attemptedAt = [review?.attemptedAt, report.checkedAt, saved.checkedAt].filter(value => Number.isFinite(Date.parse(value))).sort((a,b) => Date.parse(b)-Date.parse(a))[0] ?? null;
     row.latestRecheck = { reason, attemptedAt, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash,
-      ...(reason === "full_formula_or_identity_unconfirmed" && review?.failureReason ? { failureReason: review.failureReason, retryAction: review.retryAction ?? null } : {}) };
+      ...(reason === "full_formula_or_identity_unconfirmed" && (safetyHolds.get(id) ?? review?.failureReason) ? { failureReason: safetyHolds.get(id) ?? review.failureReason, retryAction: safetyHolds.has(id) ? "reverify_current_label" : review.retryAction ?? null } : {}) };
+  }
+  // A newly detected conflict for an already inactive SKU must not disappear merely
+  // because there is no current live record to archive.
+  for (const [id, reason] of safetyHolds) {
+    if (Object.hasOwn(existing, id)) continue;
+    const row = archive.products[id], product = products.get(id), review = report.products?.[id];
+    if (!row || !product || !review || row.latestRecheck?.failureReason === reason) continue;
+    if (!Number.isFinite(Date.parse(review.attemptedAt)) ||
+        Date.parse(review.attemptedAt) <= Date.parse(row.latestRecheck?.attemptedAt)) continue;
+    row.latestRecheck = { ...row.latestRecheck, reason: "full_formula_or_identity_unconfirmed",
+      attemptedAt: review.attemptedAt, sourceUrl: product.officialUrl, failureReason: reason,
+      retryAction: "reverify_current_label" };
   }
   for (const [id, row] of Object.entries(archive.products)) {
     row.currentlyActive = Object.hasOwn(formulas, id);

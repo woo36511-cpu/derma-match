@@ -1,4 +1,7 @@
 import registry from "../data/basicCareRecommendationApprovals.json";
+import alternateEvidence from "../data/basicCareAlternateEvidence.json";
+import factContract from "./basicCareEvidenceFacts";
+import tiers from "./fieldEvidenceTiers";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -7,6 +10,7 @@ import expansion from "../data/routineLookupExpansion.json";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
+import qualificationAvailabilityBlocked from "./qualificationAvailabilityBlocked";
 import { browserFingerprint } from "./provisionalCareCandidates";
 import { getRoutineLookupProduct } from "./routineLookup";
 import { getProductById } from "./productCatalog";
@@ -50,12 +54,12 @@ export function confirmationAllowsBasicCare(c){
 // A descriptive match may be highlighted; it does not establish global superiority.
 export function rankBasicCareOptions(rows, context={}){
  const preference=Number.isFinite(context.careNeeds?.lightTextureNeed)&&context.careNeeds.lightTextureNeed>=7?"light":null;
- const classified=rows.map(row=>({...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"}));
+ const classified=rows.map(row=>{if(row.comparisonEvidence){const [result]=tiers.compareDescriptivePreference([{eligible:true,evidence:row.comparisonEvidence}],"texture",preference);return {...row,comparison:result.comparison};}return {...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"};});
  const order={description_matches_preference:0,not_comparable:1,description_differs:2,not_requested:0};
  return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||String(a.id).localeCompare(String(b.id)));
 }
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
- listingData=currentListings,formulaData=formulas,evidenceData=evidence,strictApprovals=approvals,
+ listingData=currentListings,formulaData=formulas,evidenceData=evidence,alternateData=alternateEvidence,strictApprovals=approvals,
  fingerprint=browserFingerprint,resolveProduct=getRoutineLookupProduct,catalogProduct=getProductById,now=Date.now()}={}){
  if(!confirmationAllowsBasicCare(confirmation))return [];
  const results=[];
@@ -64,33 +68,37 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(!slot||!canOfferBasicCare(inputs,slot))continue;
   if(records.filter(x=>x.lookupId===id).length!==1||strictApprovals.some(x=>x.lookupId===id)||r.status!=='reviewed_basic'||
    r.hydrationLevel!==null||r.texture!==null||r.tolerability!=='unconfirmed'||r.sensitivitySafe!==false||
-   !validDate(r.checkedAt,now)||r.sourceClass!=='official_domestic_product_page'||
+   !validDate(r.checkedAt,now)||!['official_domestic_product_page','reviewed_domestic_alternate_sources'].includes(r.sourceClass)||
    inputs.routineReview.personalProductFeedback?.avoided?.has(id)||inputs.context.ownedProductIds?.has(id))continue;
   // The lookup ID may be a historical alias of an existing recommendation.
   // A separate basic-care approval cannot duplicate or bypass that catalog entry.
   const resolved=resolveProduct(id);
   if(!resolved||resolved.id!==id||catalogProduct(id))continue;
   const matches=listingData.products.filter(p=>p.id===id),p=matches[0],f=formulaData[id],e=evidenceData[id];
-  if(matches.length!==1||!p||!f||!e||p.isAvailable===false||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
+  if(matches.length!==1||!p||!f||qualificationAvailabilityBlocked(p,e)||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
    (listingData.discontinued??[]).some(x=>x.id===id)||(p.sourceMarket&&p.sourceMarket!=='KR')||
    f.category!==formulaCategoryForSlot(slot)||p.category!==f.category||p.name!==f.name||r.name!==f.name||
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
    resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
    !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
    f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
-   (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||e.lookupId!==id||e.formulaHash!==r.formulaHash||
-   /품절|단종|sold\s*out/i.test(String(e.observations?.availability??'')))continue;
+   (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||(e&&(e.lookupId!==id||e.formulaHash!==r.formulaHash)) )continue;
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;
-  const fact=k=>{const x=e.facts?.[k];return x?.sourceType==='official_domestic_product_page'&&x.verification==='reviewed'&&
-   x.sourceUrl===f.sourceUrl&&typeof x.quote==='string'&&x.quote.trim()&&validDate(x.checkedAt,now)?x.value:null;};
+  const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
+  if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
+  if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;
+  const fact=k=>resolvedFacts.facts[k]?.value??null;
   const directions=fact('useDirections');
   if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
-  if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,evidence:e,directions,now}))continue;
-  const officialFinish=fact('texture');
-  const manufacturerFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)?officialFinish:null;
-  results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
+  if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,evidence:{...e,facts:resolvedFacts.facts,observations:resolvedFacts.observations},directions,now}))continue;
+  const officialFinish=fact('texture'),descriptor=resolvedFacts.graded.descriptive.texture;
+  const verifiedFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)&&descriptor?.value===officialFinish&&['A','B'].includes(descriptor.tier)&&['canonical_record','declared_formula_match'].includes(descriptor.link);
+  const manufacturerFinish=verifiedFinish?officialFinish:null;
+  const comparisonEvidence={descriptive:verifiedFinish?{texture:descriptor}:{},conflicts:resolvedFacts.graded.conflicts};
+  const evidenceGrades=Object.fromEntries(Object.entries(resolvedFacts.graded.fields).map(([key,values])=>[key,[...new Set(values.map(x=>x.tier))]]));
+  results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,
    formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
  return rankBasicCareOptions(results,inputs.context);

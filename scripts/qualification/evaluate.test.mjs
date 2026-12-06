@@ -30,6 +30,12 @@ test('missing evidence does not use midpoint or guess',()=>assert.equal(evaluate
 test('reformulation invalidates evidence',()=>assert.equal(evaluate({...input,formula:{...formula,ingredients:['정제수','판테놀']},evidence}).status,'hold'));
 test('volume mismatch',()=>assert.ok(evaluate({...input,listing:{...listing,volume:'100ml'},evidence}).gaps.includes('formula_identity_mismatch')));
 test('discontinued and facial scope excluded',()=>{assert.equal(evaluate({...input,excluded:true,evidence}).status,'excluded');assert.equal(evaluate({...input,scopeIssue:'out of scope',evidence}).status,'excluded');});
+test('stock status alone does not block qualification; confirmed discontinuation and explicit exclusions do',()=>{
+ for(const availability of ['SOLD OUT','품절; 단종 여부 미확인','재고 미확인'])assert.equal(evaluate({...input,listing:{...listing,isAvailable:false,availabilityReason:'out_of_stock'},evidence:{...evidence,observations:{availability}}}).status,'ready_for_integration');
+ assert.equal(evaluate({...input,listing:{...listing,isAvailable:false,availabilityReason:'official_discontinued_confirmed'},evidence}).status,'excluded');
+ assert.equal(evaluate({...input,listing:{...listing,isAvailable:false,availabilityReason:'manual_safety_hold'},evidence}).status,'excluded');
+ assert.equal(evaluate({...input,evidence:{...evidence,observations:{availabilityStatus:'discontinued'}}}).status,'excluded');
+});
 test('existing hold never silently upgraded',()=>assert.equal(evaluate({...input,evidence,existing:{catalogAudit:{status:'recheck_hold'}}}).status,'hold'));
 test('existing reviewed profile preserved and stale profile flagged',()=>{const existing={name:formula.name,brand:listing.brand,volume:formula.volume,category:'cream',link:sourceUrl,fullIngredients:formula.ingredients,catalogAudit:{status:'reviewed'}};assert.equal(evaluate({...input,existing}).status,'existing_reviewed');assert.equal(evaluate({...input,existing:{...existing,fullIngredients:['정제수']}}).status,'hold');});
 test('wrong SKU evidence rejected',()=>assert.equal(evaluate({...input,evidence:{...evidence,lookupId:'other'}}).status,'hold'));
@@ -226,3 +232,38 @@ async function assertHistoricalBatchRecheck(names, expectedIds) {
  assert.deepEqual({published,formulas,archive,approvals,listings,batches,baseline},snapshot);
  console.log('HISTORICAL_BATCH_RECHECK '+JSON.stringify({active,inactive,blocked:result.blocked,activeFormulaCount:after.length}));
 }
+
+
+test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-only and idempotent',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,expansion,base,approvals,fation,numbuzin]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/fation-basic-20261206-1256.json','./evidence-batches/20261206-1551-numbuzin59.json'].map(read));
+ const ids=['lookup:fation:1021','lookup:fation:1022','lookup:numbuzin:59'];
+ const batches=[{name:'fation-basic-20261206-1256',rows:fation},{name:'20261206-1551-numbuzin59',rows:numbuzin}];
+ const rows={...fation,...numbuzin};
+ assert.deepEqual(Object.keys(rows).sort(),ids);
+ const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
+ for(const id of ids){assert.deepEqual(published[id],rows[id]);assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));}
+ const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const snapshot=structuredClone({published,main,formulas,listings,approvals,batches});
+ const args={main,formulas,listings,batches},merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,ids);
+ assert.deepEqual(merged.evidence,published);assert.equal(merged.approvalEffect,'none');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published),prior=new Map(before.map(x=>[x.lookupId,x]));
+ assert.equal(after.length,before.length);
+ for(const row of after){
+  if(!ids.includes(row.lookupId)){assert.deepEqual(row,prior.get(row.lookupId));continue;}
+  assert.equal(row.status,'hold');assert.equal(row.draft,undefined);
+  assert.equal(row.estimates.hydrationLevel,null);assert.equal(row.estimates.sensitivitySafe,false);
+  assert.ok(row.gaps.length<prior.get(row.lookupId).gaps.length);
+ }
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({published,main,formulas,listings,approvals,batches},snapshot);
+ const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+ console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+});

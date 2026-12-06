@@ -30,7 +30,8 @@ test.each(["cleanser","toner","serum"])("reviewed %s scope admits only matching 
  const attempts=[
   {...args,records:[{...r,scope:undefined}]},
   {...args,records:[{...r,categoryReview:{...r.categoryReview,unresolvedCautions:true}}]},
-  {...args,records:[{...r,categoryReview:{...r.categoryReview,availabilityConfirmed:false}}]},
+  {...args,listingData:{products:[{...args.listingData.products[0],availabilityReason:"official_discontinued_confirmed"}]}},
+  {...args,evidenceData:{[id]:{...e,observations:{availabilityStatus:"discontinued"}}}},
   {...args,records:[{...r,categoryReview:undefined}]},
   {...args,strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]},
   {...args,evidenceData:{[id]:{...e,formulaHash:"stale"}}},
@@ -44,6 +45,9 @@ test.each(["cleanser","toner","serum"])("reviewed %s scope admits only matching 
   {...args,catalogProduct:()=>({id:15})}
  ];
  for(const a of attempts)expect(await selectReviewedBasicCare(a)).toEqual([]);
+ for(const availability of ["일시 품절","SOLD OUT","품절; 단종 여부 미확인","구매 가능 여부 미확인"]){
+  expect(await selectReviewedBasicCare({...args,records:[{...r,categoryReview:{...r.categoryReview,availabilityConfirmed:false}}],listingData:{products:[{...args.listingData.products[0],isAvailable:false,availabilityReason:"out_of_stock"}]},evidenceData:{[id]:{...e,observations:{availability}}}})).toHaveLength(1);
+ }
  expect(canOfferBasicCare({...inputs,context:{...inputs.context,requestedSlots:[slot]}},slot)).toBe(true);
 });
 test("rinse-off and leave-on are never interchangeable; AHA caution, deep cleansing and other formats fail closed",async()=>{
@@ -86,4 +90,21 @@ test("special-use directions, functional labels and spicule signals fail closed"
  {...pass,formula:{...f,ingredients:[...f.ingredients,"하이드롤라이즈드해면"]}},
  {...pass,formula:{...f,name:"스피큘 젤 클렌저"}}
  ])expect(expandedBasicCareGate(variant)).toBe(false);
+});
+
+test("reviewed standalone milk is allowed only with explicit same-SKU ordinary rinse-off evidence",async()=>{
+ const {id,f,e,r}=await fixture("cleanser");
+ const formula={...f,name:"테스트 클렌징 밀크",ingredients:["정제수","글리세린","데실글루코사이드"]};
+ const record={...r,categoryReview:{...r.categoryReview,lookupId:id,sourceUrl:f.sourceUrl,format:"milk",standaloneUseConfirmed:true,standaloneEvidence:{sourceUrl:f.sourceUrl,imageUrl:"https://example.com/detail.jpg",quote:"이중 세안 없이 한 번에",checkedAt}}};
+ const pass={slot:"cleanser",record,formula,evidence:e,directions:"얼굴에 마사지하고 미온수로 헹굼",now};
+ expect(expandedBasicCareGate(pass)).toBe(true);
+ for(const v of [
+ {...pass,record:{...record,categoryReview:{...record.categoryReview,standaloneUseConfirmed:false}}},
+ {...pass,record:{...record,categoryReview:{...record.categoryReview,standaloneEvidence:{...record.categoryReview.standaloneEvidence,sourceUrl:"https://example.com/other"}}}},
+ {...pass,record:{...record,categoryReview:{...record.categoryReview,standaloneEvidence:{...record.categoryReview.standaloneEvidence,quote:"부드러운 밀크"}}}},
+ {...pass,directions:"미온수 없이 닦고 헹굼"},
+ {...pass,directions:"미온수로 헹굼. 2차 세안 필수"},
+ {...pass,formula:{...formula,name:"테스트 미셀라 클렌징 밀크"}},
+ {...pass,formula:{...formula,ingredients:[...formula.ingredients,"향료"]}}
+ ])expect(expandedBasicCareGate(v)).toBe(false);
 });

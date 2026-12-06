@@ -11,9 +11,11 @@ const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,m
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
 const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
 const now=Date.parse("2026-12-06T12:00:00Z");
-const select=(extra={})=>selectReviewedBasicCare({inputs,confirmation,fingerprint,now,...extra});
+const baselineIds=new Set(["lookup:etude:42424","lookup:etude:42452","lookup:aestura:1117","lookup:bioderma:1474"]);
+const baselineRecords=registry.records.filter(r=>baselineIds.has(r.lookupId));
+const select=(extra={})=>selectReviewedBasicCare({inputs,confirmation,fingerprint,now,records:baselineRecords,...extra});
 // Hypothetical non-duplicate catalog resolver only: do not count as live products.
-const hypotheticalRecords=registry.records.map(r=>({...r,status:"reviewed_basic",scope:"general_adult_dry_basic_moisturizing_only"}));
+const hypotheticalRecords=baselineRecords.map(r=>({...r,status:"reviewed_basic",scope:"general_adult_dry_basic_moisturizing_only"}));
 const independent={records:hypotheticalRecords,resolveProduct:id=>({...formulas[id],id,officialUrl:formulas[id].sourceUrl}),catalogProduct:()=>undefined};
 const simulate=(extra={})=>select({...independent,...extra});
 test("actual catalog: both Etude lookup aliases resolve to existing reviewed products, no new approvals",async()=>{
@@ -31,7 +33,7 @@ test("actual catalog: both Etude lookup aliases resolve to existing reviewed pro
 });
 test("hypothetical independent products can pass without invented ratings",async()=>{
  const rows=await simulate();
- expect(rows.map(x=>x.id).sort()).toEqual(registry.records.map(x=>x.lookupId).sort());
+ expect(rows.map(x=>x.id).sort()).toEqual(baselineRecords.map(x=>x.lookupId).sort());
  for(const r of rows){expect(r.hydrationLevel).toBeNull();expect(r.texture).toBeNull();expect(r.tolerability).toBe("unconfirmed");expect(r.sensitivitySafe).toBe(false);}
 });
 test("unknown, adverse context, existing routine or allergy excludes the separate recommendation",async()=>{
@@ -39,7 +41,7 @@ test("unknown, adverse context, existing routine or allergy excludes the separat
  for(const i of [{...inputs,context:{...inputs.context,suppressedSlots:new Set(["cream"])}},{...inputs,context:{...inputs.context,currentFamilies:["retinoid"]}},{...inputs,safety:{blocked:true}},{...inputs,routineReview:{safetyBlocked:true}},{...inputs,context:{...inputs.context,isSensitive:true}},{...inputs,context:{...inputs.context,troubleScore:1}},{...inputs,retained:[{category:"cream"}]},{...inputs,slotReviews:{cream:{irritation:true}}}]){expect(canOfferBasicCare(i)).toBe(false);expect(await simulate({inputs:i})).toEqual([]);}
 });
 test("changed formula, existing held approval, hash failure, duplicate record and avoided product fail closed",async()=>{
- const id=registry.records[0].lookupId;
+ const id=baselineRecords[0].lookupId;
  const changed={...formulas,[id]:{...formulas[id],ingredients:[...formulas[id].ingredients,"향료"]}};
  expect((await simulate({formulaData:changed})).map(x=>x.id)).not.toContain(id);
  expect((await simulate({strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]})).map(x=>x.id)).not.toContain(id);

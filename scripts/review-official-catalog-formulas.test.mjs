@@ -3,6 +3,28 @@ import { createHash } from "node:crypto";
 import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 
+test("Aprilskin binds the Korean formula popup to the legal name, size and official SKU", () => {
+  const product = {
+    id: "lookup:aprilskin:1531", brand: "에이프릴스킨", name: "에이프릴스킨 레티날 볼륨 세럼",
+    category: "serum", volume: "30ml", officialUrl: "https://www.aprilskin.com/product/detail.html?product_no=1531",
+  };
+  const ingredients = ["정제수", "글리세린", "부틸렌글라이콜", "1,2-헥산다이올", "판테놀"];
+  const html = `<meta property="og:url" content="https://aprilskin.com/product/레티날-볼륨-세럼/1531/">
+    <table><tr><th>상품명</th><td>[NEW] 레티날 볼륨 세럼</td></tr></table>
+    <ul class="dePrdInfo"><li><span>제품명</span>에이프릴스킨 레티날 볼륨 세럼</li>
+      <li><span>내용물 용량 또는 중량</span>30 ml | 1.01 fl. oz.</li></ul>
+    <div id="cpopBody1"><div class="pp_header">전성분 보기</div>
+      <div class="depContent">${ingredients.join(", ")}</div></div>`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+  for (const stale of [
+    html.replace("/1531/", "/1532/"), html.replace("30 ml", "50 ml"),
+    html.replace("[NEW] 레티날 볼륨 세럼", "[NEW] 다른 제품"),
+    html.replace("전성분 보기", "주의사항 보기"),
+  ]) {
+    assert.equal(analyzeOfficialFormula(stale, product).status, "full_formula_or_identity_unconfirmed");
+  }
+});
+
 test("a manually read ingredient image keeps its existing formula only on the matching official detail", async () => {
   const url = "https://pevoniahomecare.com/product/클렌저-200ml/697/";
   const imagePath = "/web/upload/NNEditor/ingredient-label.png";
@@ -189,4 +211,31 @@ test("a transient retry cannot clear an exact unresolved hold", () => {
   assert.equal(retainUnresolvedHold(previous, failure, { ...identity, volume: "50ml" }, "2026-12-05T00:00:00Z"), failure);
   const success = { status: "formula_analysis_ready_for_review" };
   assert.equal(retainUnresolvedHold(previous, success, identity, "2026-12-05T00:00:00Z"), success);
+});
+
+test("missing identity never masks a conflicting declaration on any brand", () => {
+  const row = (k,v) => '<tr><th>'+k+'</th><td>'+v+'</td></tr>';
+  const a = "정제수, 글리세린, 판테놀, 베타인, 향료";
+  const b = "정제수, 글리세린, 판테놀, 베타인, 알란토인";
+  for (const brand of ["에이프릴스킨","케어놀로지","더스킨하우스","리더스코스메틱","테스트"]) {
+    const p = { id: "lookup:aprilskin:1034", brand, name: brand+" 세럼", volume: "37ml", category: "serum",
+      officialUrl: "https://www.aprilskin.com/product/detail.html?product_no=1034" };
+    const html = "<table>"+row("용량","37ml")+row("전성분",a)+row("화장품법에따라기재해야하는모든성분",b)+"</table>";
+    const r = analyzeOfficialFormula(html,p);
+    assert.equal(r.failureReason,"ingredient_declarations_conflicting");
+    assert.equal(r.declarationState,"conflicting");
+    assert.equal(r.ingredients,undefined);
+  }
+});
+
+test("priority recheck lane respects host caps and skips already attempted guard-version targets", () => {
+  const old = [schedulerFixture("old0"),schedulerFixture("old1"),schedulerFixture("old2","other.example")];
+  const fresh = [schedulerFixture("fresh0","fresh.example"),schedulerFixture("fresh1","other.example")];
+  const reports = new Map([["old0",{formulaGuardVersion:1}]]);
+  const priorityRechecks = new Set(old.map(row=>row.product.id));
+  const verified = Object.fromEntries(old.map(row=>[row.product.id,schedulerSaved(row)]));
+  const {batch} = selectFormulaReviewBatch([...old,...fresh],schedulerOptions({verified,reports,priorityRechecks,batchLimit:4,hostLimit:1}));
+  assert.equal(batch[0].product.id,"old1");
+  assert.equal(batch.some(row=>row.product.id==="old0"),false);
+  assert.equal(batch.some(row=>row.product.id==="fresh0"),true);
 });
