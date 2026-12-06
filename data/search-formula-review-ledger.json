@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:03:46Z",
+  "updatedAt": "2026-12-06T07:07:55Z",
   "catalogCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:ariul:605",
@@ -18182,9 +18182,9 @@
       "version": "국내 공식 200g 본품",
       "status": "verified_official_disclosure",
       "evidenceSourceType": "domestic_brand_linked_full_declaration_image",
-      "publication": "blocked_by_formula_replay",
+      "publication": "awaiting_recovery_ci",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/633",
-      "prHead": "5ec9ed3d24b1b013f5d1570879ec9b024e0db091",
+      "prHead": "ec74a199f5e4346ea9bec3f45f468943cdd3c387",
       "reused": false
     },
     {
@@ -18241,9 +18241,9 @@
       "version": "국내 공식 60ml 본품",
       "status": "verified_official_disclosure",
       "evidenceSourceType": "domestic_brand_linked_full_declaration_image",
-      "publication": "blocked_by_formula_replay",
+      "publication": "awaiting_recovery_ci",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/633",
-      "prHead": "5ec9ed3d24b1b013f5d1570879ec9b024e0db091",
+      "prHead": "ec74a199f5e4346ea9bec3f45f468943cdd3c387",
       "reused": false
     }
   ],
@@ -18256,7 +18256,7 @@
   "catalogCountCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
   "lastBatch": {
     "newVerified": 2,
-    "reused": 0,
+    "reused": 14,
     "unverified": 7,
     "unverifiedLookupIds": [
       "lookup:ariul:544",
@@ -18272,10 +18272,10 @@
       "lookup:ariul:579",
       "lookup:ariul:586"
     ],
-    "publication": "blocked_by_formula_replay",
+    "publication": "awaiting_recovery_ci",
     "actualMerge": false,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/633",
-    "prHead": "5ec9ed3d24b1b013f5d1570879ec9b024e0db091",
+    "prHead": "ec74a199f5e4346ea9bec3f45f468943cdd3c387",
     "baseCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
     "priorityGroups": [
       "cleanser",
@@ -18285,22 +18285,31 @@
     ],
     "ci": {
       "localSearchAndFormulaTests": 257,
-      "localReplaySourceRunId": 47609090522,
+      "localReplaySourceRunId": 47616300210,
       "localReplayBefore": 272,
       "localReplayAfter": 242,
       "localReplayExistingReviewOnly": 30,
-      "status": "failure",
-      "regressionRunId": 47619944902,
-      "publicationReplayRunId": 47619944878,
-      "regressionConclusion": "success",
-      "productionBuild": "success",
-      "publicationReplayConclusion": "failure",
-      "publicationReplayJobId": 145988531078,
-      "currentReplaySourceRunId": 47616300210,
-      "currentReplayBefore": 272,
-      "currentReplayAfter": 228,
-      "currentReplayReviewOnly": 44
-    }
+      "status": "in_progress",
+      "regressionRunId": 47621197407,
+      "publicationReplayRunId": 47621197414,
+      "previousFailedReplayRunId": 47619944878
+    },
+    "reusedLookupIds": [
+      "lookup:aplb:259",
+      "lookup:aplb:261",
+      "lookup:ariul:330",
+      "lookup:ariul:331",
+      "lookup:ariul:332",
+      "lookup:ariul:349",
+      "lookup:ariul:372",
+      "lookup:ariul:388",
+      "lookup:ariul:448",
+      "lookup:ariul:478",
+      "lookup:ariul:483",
+      "lookup:ariul:525",
+      "lookup:ariul:526",
+      "lookup:ariul:527"
+    ]
   },
   "mergeCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
@@ -20734,7 +20743,7 @@
       },
       "latestRecurrence": {
         "observedAt": "2026-12-06T07:03:46Z",
-        "status": "current_snapshot_blocks_merge",
+        "status": "locally_recovered_awaiting_remote_ci",
         "targetBase": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
         "head": "5ec9ed3d24b1b013f5d1570879ec9b024e0db091",
         "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/633",
@@ -20836,23 +20845,139 @@
           "aplb": "identity_fields_mismatch"
         },
         "impact": "기존 활성 전성분 14개가 직전 통과 재현보다 추가로 보관 전용으로 분류되고 공식 아리얼 전성분 회귀 12개가 실패했다. 신규로 확인한 2개는 재현에서 유지됐지만 PR 병합은 보류 상태다.",
-        "nextAction": "같은 국내 제품·용량의 기존 근거를 남은 ID별로 재확인한 뒤 동일 판본의 전성분만 재검수한다. 근거가 불충분하거나 처방이 충돌하는 경우 보류를 유지하며 최신 보고서로 재현 CI를 다시 확인한다."
+        "nextAction": "같은 판본 재검수로 14개 기존 기록과 신규 2개를 최신 스냅샷에서 보존했다. 갱신한 PR head의 전체 회귀·빌드와 읽기 전용 게시 재현을 확인한 뒤 병합한다. 다음 스냅샷에서 미판독을 되풀이하는 원천 경로는 기존 이슈에서 추적한다.",
+        "recovery": {
+          "head": "ec74a199f5e4346ea9bec3f45f468943cdd3c387",
+          "checkedAt": "2026-12-06T07:05:48Z",
+          "lookupEvidence": [
+            {
+              "id": "lookup:aplb:259",
+              "evidenceUrl": "https://gi.esmplus.com/lephinol/%EC%97%90%EC%9D%B4%ED%94%8C%EB%B9%84_%ED%99%94%EC%9E%A5%ED%92%88%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%EC%97%90%EC%9D%B4%ED%94%8C%EB%B9%84_%ED%81%B4%EB%A0%8C%EC%A7%954%EC%A2%85/APLB%20%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8%20%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C%20%ED%81%B4%EB%A0%8C%EC%A7%95%20%EC%98%A4%EC%9D%BC_%EC%83%81%EC%84%B8full.jpg",
+              "ingredientCount": 28,
+              "result": "same_current_public_disclosure_file_and_catalog_identity",
+              "evidenceSha256": "de45da8afca950d282caab42ed0970cc679c9c8298a76f6f8d81e011cffcb795"
+            },
+            {
+              "id": "lookup:aplb:261",
+              "evidenceUrl": "https://gi.esmplus.com/lephinol/%EC%97%90%EC%9D%B4%ED%94%8C%EB%B9%84_%ED%99%94%EC%9E%A5%ED%92%88%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%EC%97%90%EC%9D%B4%ED%94%8C%EB%B9%84_%ED%81%B4%EB%A0%8C%EC%A7%954%EC%A2%85/APLB%20%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8%20%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C%20%ED%81%B4%EB%A0%8C%EC%A7%95%20%EC%9B%8C%ED%84%B0_%EC%83%81%EC%84%B8full.jpg",
+              "ingredientCount": 28,
+              "result": "same_current_public_disclosure_file_and_catalog_identity",
+              "evidenceSha256": "820c5db548c9ab5225b25f7772a9d269af99068b80eb626368ea47f78c9b6498"
+            },
+            {
+              "id": "lookup:ariul:330",
+              "evidenceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000825834095&salestrNo=6005&siteNo=6004",
+              "ingredientCount": 104,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:331",
+              "evidenceUrl": "https://m.ssg.com/item/itemView.ssg?itemId=1000566193669",
+              "ingredientCount": 24,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:332",
+              "evidenceUrl": "https://zigzag.kr/catalog/products/122648657",
+              "ingredientCount": 13,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:349",
+              "evidenceUrl": "https://ariul.co.kr/web/upload/NNEditor/20260108/toning20serum_17.jpg",
+              "ingredientCount": 28,
+              "result": "same_current_public_disclosure_file_and_catalog_identity",
+              "evidenceSha256": "b03323dc7444c29e52ee1fadee2a1002443620cb877fa07ab580b460cf94b650"
+            },
+            {
+              "id": "lookup:ariul:372",
+              "evidenceUrl": "https://zigzag.kr/catalog/products/123653069",
+              "ingredientCount": 53,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:388",
+              "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000566147999",
+              "ingredientCount": 27,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:448",
+              "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000704744598&salestrNo=6005&siteNo=6200",
+              "ingredientCount": 22,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:478",
+              "evidenceUrl": "https://store.ohou.se/goods/3890511",
+              "ingredientCount": 20,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:483",
+              "evidenceUrl": "https://store.ohou.se/goods/3890512",
+              "ingredientCount": 40,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:525",
+              "evidenceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000765648994&salestrNo=6005&siteNo=6004",
+              "ingredientCount": 28,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:526",
+              "evidenceUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000765649026&salestrNo=6005&siteNo=6001",
+              "ingredientCount": 41,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            },
+            {
+              "id": "lookup:ariul:527",
+              "evidenceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000765652366&salestrNo=6005&siteNo=6004",
+              "ingredientCount": 59,
+              "result": "same_domestic_statutory_ingredient_order_and_identity"
+            }
+          ],
+          "sourceRunId": 47616300210,
+          "localBefore": 272,
+          "localAfter": 242,
+          "existingReviewOnly": 30,
+          "retainedExactRecords": 16,
+          "regressionRunId": 47621197407,
+          "replayRunId": 47621197414
+        }
       }
     }
   },
   "pendingPublication": {
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/633",
-    "prHead": "5ec9ed3d24b1b013f5d1570879ec9b024e0db091",
+    "prHead": "ec74a199f5e4346ea9bec3f45f468943cdd3c387",
     "lookupIds": [
       "lookup:ariul:579",
       "lookup:ariul:586"
     ],
     "openedAt": "2026-12-06T06:53:31Z",
-    "regressionRunId": 47619944902,
-    "publicationReplayRunId": 47619944878,
-    "status": "blocked_by_formula_replay",
+    "regressionRunId": 47621197407,
+    "publicationReplayRunId": 47621197414,
+    "status": "awaiting_recovery_ci",
     "failedCheckRunId": 47619944878,
-    "failedCheckJobId": 145988531078
+    "failedCheckJobId": 145988531078,
+    "revalidatedLookupIds": [
+      "lookup:aplb:259",
+      "lookup:aplb:261",
+      "lookup:ariul:330",
+      "lookup:ariul:331",
+      "lookup:ariul:332",
+      "lookup:ariul:349",
+      "lookup:ariul:372",
+      "lookup:ariul:388",
+      "lookup:ariul:448",
+      "lookup:ariul:478",
+      "lookup:ariul:483",
+      "lookup:ariul:525",
+      "lookup:ariul:526",
+      "lookup:ariul:527"
+    ]
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
