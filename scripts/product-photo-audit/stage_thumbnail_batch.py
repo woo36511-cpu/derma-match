@@ -36,7 +36,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
     result_sources=dict(sources)
     for k in report['ready']:
         a=approved[k]
-        result_sources[k]={'image':proposed[k],'sourceName':a['sourceName'],'sourcePage':a['sourcePage'],'reuseBasis':a['reuseBasis']}
+        result_sources[k]={'image':proposed[k],'sourceName':a['sourceName'],'sourcePage':a['sourcePage'],'reuseBasis':a.get('reuseBasis') if a.get('reuseBasis') in ('license','permission','affiliate_asset','public_domain','documented_fair_use') and a.get('rightsEvidence') else 'unverified'}
     for k,reasons in rejected.items():
         report['holds'][k]=sorted(set(report['holds'].get(k,[])+reasons))
     # Keep actionable, exact-ID review tasks even without an approval entry.
@@ -48,8 +48,6 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         tasks=[]
         if 'source_reuse_restricted' in reasons:
             tasks.append('find_permitted_alternative_or_obtain_specific_permission')
-        elif 'reuse_basis_unverified' in reasons or 'source_terms_unverified' in reasons:
-            tasks.append('verify_source_and_document_lawful_reuse_basis')
         if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing','volume_evidence_missing')):
             tasks.append('visually_check_exact_product_packaging_and_volume')
         if 'advertising_text_unverified_or_present' in reasons:

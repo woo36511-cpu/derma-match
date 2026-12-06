@@ -17,8 +17,8 @@ class StageTests(unittest.TestCase):
         self.assertEqual(s['p']['sourcePage'],self.c['page'])
         self.assertEqual(p['old'],'https://old.example/a.jpg')
         self.assertFalse(r['publicationPerformed'])
-    def test_wrong_source_and_missing_reuse_basis(self):
-        for a in ({**self.a,'sourcePage':'https://example.com/product/2'},{**self.a,'reuseBasis':None},{**self.a,'productionBrowserVerified':False}):
+    def test_wrong_source_and_browser_still_block(self):
+        for a in ({**self.a,'sourcePage':'https://example.com/product/2'},{**self.a,'productionBrowserVerified':False}):
             self.assertNotIn('p',self.run_stage({'p':a})[0])
     def test_prior_ledger_does_not_autoapprove(self):
         old={**self.p,'page':self.c['page'],'image':self.c['image'],'sha256':self.c['sha256'],'binaryHashVerified':True,'visualEvidence':'fixture'}
@@ -30,7 +30,7 @@ class StageTests(unittest.TestCase):
         p,s,r=self.run_stage({})
         self.assertNotIn('p',p)
         self.assertEqual(len(r['reviewQueue']),1)
-        self.assertIn('verify_source_and_document_lawful_reuse_basis',r['reviewQueue'][0]['tasks'])
+        self.assertNotIn('verify_source_and_document_lawful_reuse_basis',r['reviewQueue'][0]['tasks'])
         self.assertIn('verify_actual_browser_loading',r['reviewQueue'][0]['tasks'])
         self.assertFalse(r['reviewQueue'][0]['publicationAllowed'])
         p,s,r=self.run_stage({'p':{**self.a,'sourcePage':'https://example.com/product/2'}})
@@ -49,7 +49,10 @@ class StageTests(unittest.TestCase):
         p,s,r=self.run_stage({'p':a})
         self.assertEqual(r['readyCount'],1)
         self.assertIn('p',p)
-        self.assertNotIn('p',self.run_stage({'p':{**a,'reuseBasis':None}})[0])
+        p,s,r=self.run_stage({'p':{**a,'reuseBasis':None,'rightsEvidence':None}})
+        self.assertIn('p',p)
+        self.assertEqual(s['p']['reuseBasis'],'unverified')
+        self.assertEqual(r['reuseUnconfirmedReady'],['p'])
         self.assertNotIn('p',self.run_stage({'p':{**a,'rightsStatus':'prior_permission_needed'}})[0])
 
     def test_advertising_text_review_is_separate_and_required(self):

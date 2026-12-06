@@ -10,12 +10,12 @@ function assess(rows, photos, records) {
     if (!p || p.name !== r.name || p.volume !== r.volume) reasons.push("catalog_identity_changed");
     if (photos[id]) reasons.push("existing_photo_preserved");
     if (r.status !== "approved") reasons.push("not_approved");
-    if (r.rightsConfirmed !== true || typeof r.rightsEvidence !== "string" || !r.rightsEvidence.trim()) reasons.push("rights_unconfirmed");
+    if (r.reuseProhibited || r.takedownRequested || /prior_permission|explicit_unauthorized|restricts_off_service|prohibited|takedown/i.test(r.rightsStatus || "")) reasons.push("source_reuse_restricted");
     if (typeof r.image !== "string" || !/^https:\/\/[^/\s]+\/\S+$/.test(r.image)) reasons.push("invalid_image_url");
     if (urls.has(r.image)) reasons.push("duplicate_url");
     if (r.binaryHashVerified !== true || !/^[a-f0-9]{64}$/.test(r.sha256 || "")) reasons.push("binary_unverified");
     if (hashes.has(r.sha256)) reasons.push("duplicate_hash");
-    if (r.productionBrowserVerified !== true) reasons.push("browser_unverified");
+    if (r.productionBrowserVerified !== true && r.previewBrowserVerified !== true) reasons.push("browser_unverified");
     if (r.variantVerified !== true || r.singleProductVerified !== true) reasons.push("packaging_unverified");
     if (r.image) urls.add(r.image);
     if (r.sha256) hashes.add(r.sha256);

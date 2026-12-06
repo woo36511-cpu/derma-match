@@ -52,8 +52,8 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         # Require a specific visual review of this exact image, not metadata or border color.
         if a.get('advertisingTextFreeVerified') is not True or not isinstance(a.get('advertisingTextEvidence') or a.get('visualEvidence'),str) or not (a.get('advertisingTextEvidence') or a.get('visualEvidence')).strip():
             bad.append('advertising_text_unverified_or_present')
-        if a.get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not isinstance(a.get('rightsEvidence'),str) or not a['rightsEvidence'].strip():
-            bad.append('reuse_basis_unverified')
+        # Unknown reuse status is recorded separately, not a technical eligibility gate.
+        # Explicit restrictions and takedowns above remain blocking; never infer a license.
         if (a.get('productionBrowserVerified') is not True and a.get('previewBrowserVerified') is not True) or not isinstance(a.get('browserEvidence'),str) or not a['browserEvidence'].strip():
             bad.append('browser_unverified')
         for field in ('visualEvidence','reviewedAt'):
@@ -68,7 +68,7 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         else:
             result[key]=image
             ready.append(key)
-    return result, {'ready':ready,'readyCount':len(ready),'candidateCount':sum(v.get('status')=='review_required' for v in candidates.values()),'approvalCount':len(approvals),'holds':reasons,'publicationPerformed':False}
+    return result, {'ready':ready,'readyCount':len(ready),'candidateCount':sum(v.get('status')=='review_required' for v in candidates.values()),'approvalCount':len(approvals),'holds':reasons,'publicationPerformed':False,'reuseUnconfirmedReady':[k for k in ready if approvals[k].get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not approvals[k].get('rightsEvidence')]}
 
 if __name__=='__main__':
     a=argparse.ArgumentParser()

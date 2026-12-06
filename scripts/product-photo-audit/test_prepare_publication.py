@@ -33,7 +33,7 @@ class PublicationTests(unittest.TestCase):
     def test_no_separate_permission_flag_for_unrestricted_visual_match(self):
         a={**self.a,'status':'visual_verified','rightsConfirmed':False,'reuseBasis':'documented_fair_use'}
         self.assertEqual(self.check(a=a)[1]['readyCount'],1)
-        self.assertEqual(self.check(a={**a,'rightsEvidence':None})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'rightsEvidence':None})[1]['reuseUnconfirmedReady'],['p'])
         self.assertEqual(self.check(a={**a,'productionBrowserVerified':False})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'rightsStatus':'prior_permission_needed'})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'takedownRequested':True})[1]['readyCount'],0)
@@ -50,7 +50,7 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(m,{})
         self.assertEqual(r['readyCount'],0)
         self.assertIn('approval_evidence_missing',r['holds']['p'])
-        self.assertIn('reuse_basis_unverified',r['holds']['p'])
+        self.assertNotIn('reuse_basis_unverified',r['holds']['p'])
         self.assertIn('browser_unverified',r['holds']['p'])
         self.assertNotIn('identity_changed',r['holds']['p'])
 
@@ -67,4 +67,5 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(a=a,c=c)[1]['readyCount'],1)
         self.assertEqual(self.check(a=a,c={**c,'decodedFormat':None})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'previewBrowserVerified':False},c=c)[1]['readyCount'],0)
-        self.assertEqual(self.check(a={**a,'reuseBasis':None},c=c)[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'reuseBasis':None},c=c)[1]['readyCount'],1)
+        self.assertEqual(self.check(a={**a,'reuseBasis':None},c=c)[1]['reuseUnconfirmedReady'],['p'])
