@@ -19,3 +19,5 @@ jobs:
         with:
           node-version: '22'
       - run: node --test scripts/qualification/serialNumbuzin24Evidence.test.mjs
+        env:
+          QUALIFICATION_BASE_SHA: ${{ github.event.pull_request.base.sha }}

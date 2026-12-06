@@ -6,12 +6,16 @@ import {createRequire} from 'node:module';
 import {evaluateBatch,fingerprint} from './evaluate.mjs';
 import {qualificationListings} from './qualificationListings.mjs';
 import {mergeEvidence,extractAdditions} from './mergeEvidence.mjs';
-const baseline='af725f17d3ba04ab9dfbab007b84b1e0808a8009',id='lookup:numbuzin:24';
+// The PR event supplies the exact base of the tested merge; local review is pinned to the last verified base.
+const baseline=process.env.QUALIFICATION_BASE_SHA??'8ff6c55276c264419760c58f0b1b3e47488aff2d',id='lookup:numbuzin:24';
+assert.match(baseline,/^[a-f0-9]{40}$/i,'baseline must be an immutable commit SHA');
 const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
 const previous=n=>JSON.parse(execFileSync('git',['show',baseline+':src/data/'+n+'.json'],{encoding:'utf8',maxBuffer:50*1024*1024}));
 test('serial integration exact baseline and actual evaluator, only two new facts',async()=>{
  const [base,expansion,formulas,approvals,current]=await Promise.all(['routineLookupProducts','routineLookupExpansion','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence'].map(read));
  const old=previous('catalogQualificationEvidence');
+ assert.deepEqual(base,previous('routineLookupProducts'));
+ assert.deepEqual(expansion,previous('routineLookupExpansion'));
  assert.deepEqual(formulas,previous('verifiedRoutineFormulas'));
  assert.deepEqual(approvals,previous('catalogRecommendationApprovals'));
  const rows=JSON.parse(await readFile(new URL('./evidence-batches/20261206-0250-numbuzin24.json',import.meta.url),'utf8'));
