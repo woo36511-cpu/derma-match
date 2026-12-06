@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T18:56:55Z",
+  "updatedAt": "2026-12-06T19:50:15Z",
   "baseCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "블리브유",
+  "nextBrandKey": "비건이펙트",
   "counts": {
     "queue": 475,
-    "brandsChecked": 189,
+    "brandsChecked": 191,
     "brandsFullyCovered": 0,
-    "newCandidates": 2,
-    "pendingPublication": 0
+    "newCandidates": 11,
+    "pendingPublication": 11
   },
   "brands": {
     "비오투름": {
@@ -50947,21 +50947,414 @@
           "mergeCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
           "validationRunId": 47687566749
         }
+      ],
+      "latestAlternateRevisit": {
+        "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000223927",
+        "scope": "블랙몬스터 쉐이빙 수분 밤 SKU 215",
+        "status": "domestic_public_product_detail_category_unconfirmed",
+        "observation": "올리브영 국내 개별 판매 상세를 확인했으나 얼굴 보습제와 면도 제품 용도 구분은 미확인.",
+        "checkedAt": "2026-12-07",
+        "newCandidates": 0
+      }
+    },
+    "블리브유": {
+      "brand": "블리브유",
+      "aliases": [
+        "BLIV:U",
+        "BLIVU"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 SHOP 전제품 및 공개 사이트맵에 해당 성인 얼굴용 세안제 미표시.",
+        "toner": "사이트맵 45 세럼 패드는 상세 404. 분류 확인 대기.",
+        "serum": "78·79 국내 정규 30mL 확인. 74 비타 C 앰플 기존 ID.",
+        "moisturizer": "77 국내 정규 80mL 얼굴 크림 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.blivu.com/product/list.html?cate_no=23",
+          "scope": "공식 SHOP 전제품",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 10,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.blivu.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "sitemap_checked",
+          "listedProducts": 7,
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "별도 국내 판매처 브랜드관의 전체 페이지는 미확인.",
+        "사이트맵에는 45가 남아 있으나 직접 상세가 404여서 국내 단종 및 분류 미확인."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "45",
+          "name": "콜라겐 바운싱 세럼 패드 50매",
+          "sourceUrl": "https://www.blivu.com/product/detail.html?product_no=45",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "공식 판매처 동일 국내 본품 상세 확인."
+        }
+      ],
+      "existingAndExcluded": {
+        "existingIds": [
+          "listed:baf9638bb06b80019936d043"
+        ],
+        "excluded": {
+          "61": "선크림",
+          "73": "눈가 전용",
+          "75": "마스크",
+          "76": "마스크",
+          "80": "마스크",
+          "82": "비비",
+          "83": "비비",
+          "84": "비비"
+        }
+      },
+      "candidates": [
+        {
+          "id": "listed:41902962307f7e8861eb9",
+          "name": "블리브유 콜라겐 바운싱 탄력 크림",
+          "brand": "블리브유",
+          "brandAlias": "BLIV:U BLIVU",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://www.blivu.com/product/detail.html?cate_no=1&display_group=2&product_no=77",
+          "sourceProductId": "77",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_sold_out",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:79baa7c9cbb512b6589df",
+          "name": "블리브유 콜라겐 바운싱 PDRN 탄력 세럼",
+          "brand": "블리브유",
+          "brandAlias": "BLIV:U BLIVU",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.blivu.com/product/detail.html?cate_no=1&display_group=2&product_no=78",
+          "sourceProductId": "78",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_sold_out",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:30e0ea328bf6ab0984834",
+          "name": "블리브유 글라이콜릭 애씨드 10 부스트 엑스폴리에이팅 세럼",
+          "brand": "블리브유",
+          "brandAlias": "BLIV:U BLIVU",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.blivu.com/product/detail.html?cate_no=1&display_group=2&product_no=79",
+          "sourceProductId": "79",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_sold_out",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        }
+      ]
+    },
+    "블리블리": {
+      "brand": "블리블리",
+      "aliases": [
+        "VELY VELY",
+        "VELYVELY"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 스킨케어 전체에서 신규 정규 세안제 상세 미확인. 기등록 올리브영 찹쌀떡 딥 클렌저 유지.",
+        "toner": "724에서 핑크 부스팅 20284 및 세안 뒤 피부 정돈용 수분 패드 22108 확인.",
+        "serum": "725·731에서 단백질 앰플 18101과 바쿠치올 앰플 22086 확인. 인진쑥 20808은 기존.",
+        "moisturizer": "727 및 공식 상세에서 18214·19460·22050·22136 확인."
+      },
+      "sources": [
+        {
+          "url": "https://imvely.com/product/list.html?cate_no=304",
+          "scope": "공식 기존 스킨케어",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 14,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://imvely.com/product/list.html?cate_no=723",
+          "scope": "공식 스킨케어 전체",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 18,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://imvely.com/product/list.html?cate_no=724",
+          "scope": "공식 스킨·토너",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 2,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://imvely.com/product/list.html?cate_no=725",
+          "scope": "공식 에센스·세럼",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 7,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://imvely.com/product/list.html?cate_no=731",
+          "scope": "공식 앰플",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 4,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://imvely.com/product/list.html?cate_no=727",
+          "scope": "공식 크림·밤",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 5,
+          "lastPageProof": "페이지 1을 열고 다음 페이지 링크가 없는 것을 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://imvely.com/sitemap.xml",
+          "status": "not_an_xml_sitemap",
+          "scope": "공개 사이트맵",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 세안제 전용 분류 및 별도 국내 판매처 전체 범위 미확인.",
+        "19458 20mL 두 병 구성의 단품 판매 미확인.",
+        "21891·22148의 용도 및 현행 본품 확인 대기."
+      ],
+      "existingAndExcluded": {
+        "existingIds": [
+          "listed:bd610d1b7f635fcce6615c8c",
+          "listed:a56b6e27441692dbe41c1574",
+          "listed:e93c30473b16b32f5dc2fd98",
+          "listed:41884241372306919cf3c92b",
+          "listed:101fcefc1dbb6a49fd83e1a0"
+        ],
+        "excluded": {
+          "21076": "팩",
+          "21874": "선세럼",
+          "22052": "선세럼",
+          "22137": "트라이얼 키트",
+          "22211": "트라이얼 키트",
+          "22212": "선크림"
+        }
+      },
+      "comparisonPending": [
+        {
+          "sourceProductId": "19458",
+          "name": "프레스티지 콜라겐 에이지 앰플",
+          "sourceUrl": "https://imvely.com/product/detail.html?product_no=19458",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "20mL 단품 판매 확인."
+        },
+        {
+          "sourceProductId": "21891",
+          "name": "프레스티지 콜라겐 에이지 크림 미스트",
+          "sourceUrl": "https://imvely.com/product/detail.html?product_no=21891",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "독립 보습크림 또는 미스트의 공식용도 확인."
+        },
+        {
+          "sourceProductId": "22148",
+          "name": "바쿠치올 슈퍼바이옴 리프팅 세럼 미스트",
+          "sourceUrl": "https://imvely.com/product/detail.html?product_no=22148",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "유통기한 표기 옵션과 정규 본품 여부 확인."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:a0c07cf4b52c3c383d64d",
+          "name": "블리블리 단백질 실크 스킨 앰플",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "serum",
+          "volume": "35ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=18101",
+          "sourceProductId": "18101",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:c97cb73410920c28c3ef1",
+          "name": "블리블리 단백질 실크 스킨 크림",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=18214",
+          "sourceProductId": "18214",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:eb7baa3a5eb2c5db403c5",
+          "name": "블리블리 프레스티지 콜라겐 에이지 크림",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=19460",
+          "sourceProductId": "19460",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:336f5717a519dc98ae9bd",
+          "name": "블리블리 핑크 부스팅 토너",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "toner",
+          "volume": "300ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=20284",
+          "sourceProductId": "20284",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:5c5a9fe9d50d437b4d16e",
+          "name": "블리블리 L22 베리어 크림",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=22050",
+          "sourceProductId": "22050",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:0ea34a0aa93ea32025ef5",
+          "name": "블리블리 바쿠치올 앰플",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=22086",
+          "sourceProductId": "22086",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:0a8c5b446a8fcea2d07a9",
+          "name": "블리블리 밀싹 수분 진정 패드 60매",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "toner",
+          "volume": "165ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=22108",
+          "sourceProductId": "22108",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        },
+        {
+          "id": "listed:14c545eaa7e48f91f4696",
+          "name": "블리블리 나노 스피큘 1200 리프팅 크림",
+          "brand": "블리블리",
+          "brandAlias": "VELY VELY",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://imvely.com/product/detail.html?product_no=22136",
+          "sourceProductId": "22136",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세·옵션 및 고시",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 661,
+          "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2"
+        }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T18:56:55Z",
+    "checkedAt": "2026-12-06T19:50:15Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
-    "newlyMerged": 2,
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "same_operating_window_and_six_hour_wait",
-    "newPr": 659,
-    "newPrHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
-    "newPrStatus": "merged_main",
-    "newlySubmitted": 2,
+    "deploymentStatus": "minimum_six_hour_interval",
+    "newPr": 661,
+    "newPrHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2",
+    "newPrStatus": "ci_pending",
+    "newlySubmitted": 11,
     "latestReadyProductionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
     "latestReadyProductionAt": "2026-12-06T16:48:18.516Z",
     "otherPendingPrs": [],
@@ -51750,7 +52143,7 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T18:56:55Z",
+      "checkedAt": "2026-12-06T19:50:15Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -51758,8 +52151,8 @@
       "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
       "latestSeenMain": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
-      "slotStartedAt": "2026-12-06T13:15:00.000Z",
-      "status": "same_operating_window_and_six_hour_wait",
+      "slotStartedAt": "2026-12-06T19:15:00.000Z",
+      "status": "minimum_six_hour_interval",
       "latestProductionRequest": {
         "status": "READY",
         "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -51821,12 +52214,12 @@
       "latestMainCi": {
         "commit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
         "runId": 47688290027,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       "latestValidatedMain": {
-        "commit": "d482e298c2375980742be21c8b64da5befc5219c",
-        "runId": 47684986734,
+        "commit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+        "runId": 47688290027,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
@@ -52043,48 +52436,46 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "블랑드비",
-      "블랙몬스터"
+      "블리브유",
+      "블리블리"
     ],
     "revisitedBrands": [
-      "블라이드"
+      "블랙몬스터"
     ],
     "revisitSources": [
       {
+        "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000223927",
+        "scope": "블랙몬스터 쉐이빙 수분 밤 SKU 215",
+        "status": "domestic_public_product_detail_category_unconfirmed",
+        "observation": "올리브영 국내 개별 판매 상세를 확인했으나 얼굴 보습제와 면도 제품 용도 구분은 미확인.",
         "checkedAt": "2026-12-07",
-        "source": "https://www.blithecosmetic.com/products/blithe-vital-treatment-9-essential-seeds",
-        "sourceProductId": "530",
-        "status": "overseas_official_classification_only",
-        "observation": "공식 글로벌 150mL 상세에 토너·에센스 겸용 표기. 국내 530의 판매 본품 식별과 분류는 보류 유지.",
         "newCandidates": 0
       }
     ],
-    "checkedQueueCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
-    "checkedPercent": 39.8,
-    "nextBrandKey": "블리브유",
-    "newCandidates": 2,
-    "eligibleCandidates": 2,
-    "identityPending": 2,
-    "priorBioturmFaceCareStatus": "기존 마지막 페이지 확인 및 후보 기록 유지.",
-    "pr": 659,
-    "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
-    "ciStatus": "passed_and_merged",
-    "merged": 2,
+    "newCandidates": 11,
+    "eligibleCandidates": 11,
+    "identityPending": 4,
+    "pr": 661,
+    "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2",
+    "ciStatus": "in_progress",
+    "merged": 0,
     "production": 0,
     "productionSearchVerifiedThisRun": 0,
     "newlyMergedProductsVerifiedInProduction": 0,
-    "localSearchTestCount": 23,
+    "checkedQueueCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+    "nextBrandKey": "비건이펙트",
+    "checkedPercent": 40.2,
+    "localSearchTestCount": 32,
     "localBuild": "success",
     "blockedSources": [
       {
-        "url": "https://blackmonster.kr/sitemap.xml",
-        "reason": "XML 사이트맵으로 열리지 않았음. 공식 전체·스킨케어 및 하위 카테고리 목록으로 보완."
+        "url": "https://imvely.com/sitemap.xml",
+        "reason": "공개 응답이 HTML. 카테고리로 보완."
+      },
+      {
+        "url": "https://www.blivu.com/product/detail.html?product_no=45",
+        "reason": "사이트맵의 개별 상세에서 404."
       }
-    ],
-    "validationRunId": 47687566749,
-    "mergedByPr": {
-      "659": 2
-    },
-    "lastMergeCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d"
+    ]
   }
 }
