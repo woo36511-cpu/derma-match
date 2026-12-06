@@ -35,6 +35,7 @@ const verifiedFixtureEach = cases => (title, callback) => {
 };
 
 test("review-only archive is never used by active formula or qualification lookup", () => {
+  const positiveControls = [];
   for (const [id, row] of Object.entries(recheckArchive.products)) {
     expect(row.eligibility).toBe("review_only");
     expect(Object.hasOwn(publishedFormulas, id)).toBe(row.currentlyActive);
@@ -53,9 +54,10 @@ test("review-only archive is never used by active formula or qualification looku
     if (product.name === historical.name && product.category === historical.category &&
         product.volume === historical.volume && product.officialUrl === historical.sourceUrl &&
         (!product.sourceMarket || product.sourceMarket === "KR")) {
-      expect(qualifyCatalogProducts([profile], { products: [product] }, { [id]: historical })).toHaveLength(1);
+      positiveControls.push({ id, count: qualifyCatalogProducts([profile], { products: [product] }, { [id]: historical }).length });
     }
   }
+  expect(positiveControls.filter(({ count }) => count !== 1)).toEqual([]);
 });
 
 test("exact official formulas inform the user's existing routine without assigning a product-fit score", () => {
