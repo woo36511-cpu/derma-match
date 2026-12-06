@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T23:05:19.843Z",
-  "baseCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
+  "updatedAt": "2026-12-06T00:48:14.452Z",
+  "baseCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "바이오힐보",
+  "nextBrandKey": "반코르",
   "counts": {
     "queue": 475,
-    "brandsChecked": 168,
+    "brandsChecked": 170,
     "brandsFullyCovered": 0,
-    "newCandidates": 4,
-    "pendingPublication": 0
+    "newCandidates": 17,
+    "pendingPublication": 17
   },
   "brands": {
     "비오투름": {
@@ -45979,6 +45979,543 @@
         "허용 국내 유통처 전 페이지",
         "버블팩 분류"
       ]
+    },
+    "바이유어": {
+      "brand": "바이유어",
+      "aliases": [
+        "ByUR",
+        "BYUR"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 617,
+        "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+        "previousPrHead": "c96f0530916194958e658146f3e9b039e30cf350",
+        "status": "open_ci_pending",
+        "checkedBase": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+        "localSearchTestCount": 54
+      },
+      "categories": {
+        "cleanser": "130 밀키 클렌징 워터 추가. 젤 스크럽 워시 기존 판매처 ID 보존.",
+        "toner": "정규 토너 4개·패드 2개 추가. 35 국내 처방 차이 보류.",
+        "serum": "정규 세럼 4개 추가. 구형·회원 전용 대조 대기.",
+        "moisturizer": "크림 V1 3개·글로우 부스트 1개 추가. 구형 47 동일성 대기."
+      },
+      "sources": [
+        {
+          "url": "https://byur.com/page/product/all.html",
+          "httpStatus": 200,
+          "scope": "all",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            70
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/skincare.html",
+          "httpStatus": 200,
+          "scope": "skincare",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            27
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/cleansing.html",
+          "httpStatus": 200,
+          "scope": "cleansing",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            7
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/toner.html",
+          "httpStatus": 200,
+          "scope": "toner",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            4
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/tonerpad.html",
+          "httpStatus": 200,
+          "scope": "tonerpad",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            3
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/serum.html",
+          "httpStatus": 200,
+          "scope": "serum",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            8
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/cream.html",
+          "httpStatus": 200,
+          "scope": "cream",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            7
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/special-care.html",
+          "httpStatus": 200,
+          "scope": "special-care",
+          "status": "last_page_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            2
+          ],
+          "basis": "공개 상품 행 후 페이지 이동 링크 없음"
+        },
+        {
+          "url": "https://byur.com/page/product/skincare-series.html",
+          "httpStatus": 200,
+          "status": "series_links_pending_cross_check"
+        },
+        {
+          "url": "https://byur.com/sitemap.xml",
+          "httpStatus": 200,
+          "status": "checked_wrong_storefront",
+          "scope": "XML 9개 URL 모두 Cafe24 데모 상품"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A013952",
+          "httpStatus": 200,
+          "status": "brand_content_partial",
+          "scope": "공개 진열 및 클렌징 분류. 전체 동적 페이지 미확인"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:5d96714ba3adf9db64ee4f43"
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "id": "listed:0abc87c3935e63fe74d76797",
+          "sourceProductId": "35",
+          "sourceUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=35",
+          "alternateSourceUrl": "https://byur.com/product/%EB%B0%94%EC%9D%B4%EC%9C%A0%EC%96%B4-%EB%B9%84%ED%83%80%EA%B8%B0%EB%B9%99-%ED%82%B5%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C/35/",
+          "name": "바이유어 비타기빙 킵래디언스 토너패드",
+          "volume": "70매 / 170ml",
+          "market": "KR",
+          "checkedAt": "2026-12-06",
+          "status": "formula_version_needs_review",
+          "registration": "held_unregistered",
+          "observation": "공식 35 상세의 현재 공개 페이지에서 정제수 첫 표기, 날짜가 다른 공식 35 상세에서 비타민나무추출물 첫 표기를 확인. 국내 동일 버전 확인 후 재검토."
+        }
+      ],
+      "identityPending": [
+        {
+          "id": "listed:0abc87c3935e63fe74d76797",
+          "sourceProductId": "35",
+          "sourceUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=35",
+          "alternateSourceUrl": "https://byur.com/product/%EB%B0%94%EC%9D%B4%EC%9C%A0%EC%96%B4-%EB%B9%84%ED%83%80%EA%B8%B0%EB%B9%99-%ED%82%B5%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C/35/",
+          "name": "바이유어 비타기빙 킵래디언스 토너패드",
+          "volume": "70매 / 170ml",
+          "market": "KR",
+          "checkedAt": "2026-12-06",
+          "status": "formula_version_needs_review",
+          "registration": "held_unregistered",
+          "observation": "공식 35 상세의 현재 공개 페이지에서 정제수 첫 표기, 날짜가 다른 공식 35 상세에서 비타민나무추출물 첫 표기를 확인. 국내 동일 버전 확인 후 재검토."
+        },
+        {
+          "sourceProductId": "47",
+          "sourceUrl": "https://byur.com/product/detail.html?product_no=47",
+          "observation": "허니 고저스 구형 50mL와 V1 140의 50g 동일 처방 미확인."
+        }
+      ],
+      "unconfirmedScope": [
+        "스킨케어 시리즈 네 링크 및 별도 판매처 전체"
+      ],
+      "candidates": [
+        {
+          "id": "listed:65cea858d2e310beffcc1365",
+          "name": "바이유어 클린 리셋 밀키 클렌징 워터",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=130",
+          "sourceProductId": "130",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:2417d9b56b2d5a4f1a54efd1",
+          "name": "바이유어 그린 원더 킵 피스 토너",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "toner",
+          "volume": "145ml",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=113",
+          "sourceProductId": "113",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:113e26d16cd9cc39ca6b7eef",
+          "name": "바이유어 허니 고저스 킵 모이스처라이징 토너",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "toner",
+          "volume": "145ml",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=114",
+          "sourceProductId": "114",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:8fda58f6555bdcc5fb361ba5",
+          "name": "바이유어 비타 기빙 킵 래디언스 토너",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "toner",
+          "volume": "145ml",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=115",
+          "sourceProductId": "115",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:acd07e9c58f7721608f4630f",
+          "name": "바이유어 글로우 부스트 멀티 브이 토너",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "toner",
+          "volume": "145ml",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=111",
+          "sourceProductId": "111",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:f480d870ee83e0eb3ba536e0",
+          "name": "바이유어 비타 기빙 킵 래디언스 세럼 V1",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "serum",
+          "volume": "30g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=136",
+          "sourceProductId": "136",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:b28347ae0de78bd08ce8a91c",
+          "name": "바이유어 그린 원더 킵 피스 세럼 V1",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "serum",
+          "volume": "30g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=137",
+          "sourceProductId": "137",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:49c9c36b0a1ccb97e1418805",
+          "name": "바이유어 허니 고저스 킵 모이스처라이징 세럼 V1",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "serum",
+          "volume": "30g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=138",
+          "sourceProductId": "138",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:9c49af8aafbe8a435f27509a",
+          "name": "바이유어 글로우 부스트 멀티 브이 세럼",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "serum",
+          "volume": "30g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=112",
+          "sourceProductId": "112",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:7ebb15cba4a4b1f0ecbb89f7",
+          "name": "바이유어 그린 원더 킵 피스 크림 V1",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=139",
+          "sourceProductId": "139",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:8a7e2ec55a24f228a2fc812b",
+          "name": "바이유어 허니 고저스 킵 모이스처라이징 크림 V1",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=140",
+          "sourceProductId": "140",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:cb64aa9cec1208d8e367180d",
+          "name": "바이유어 비타 기빙 킵 래디언스 크림 V1",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=141",
+          "sourceProductId": "141",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:24b3565081bad751ff326560",
+          "name": "바이유어 글로우 부스트 멀티 브이 크림",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=110",
+          "sourceProductId": "110",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:a42de81e7bc8d3d190e7d7a6",
+          "name": "바이유어 그린원더 킵피스 토너패드",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=34",
+          "sourceProductId": "34",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:495eb99a7fc3cce25b79437a",
+          "name": "바이유어 허니고저스 킵모이스처라이징 토너패드",
+          "brand": "바이유어",
+          "brandAlias": "ByUR",
+          "category": "toner",
+          "volume": "70매",
+          "listingUrl": "https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=36",
+          "sourceProductId": "36",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ]
+    },
+    "바이오힐보": {
+      "brand": "바이오힐보",
+      "aliases": [
+        "바이오힐 보",
+        "BIOHEAL BOH",
+        "BIO HEAL BOH"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "publication": {
+        "pr": 617,
+        "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+        "previousPrHead": "c96f0530916194958e658146f3e9b039e30cf350",
+        "status": "open_ci_pending",
+        "checkedBase": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+        "localSearchTestCount": 54
+      },
+      "categories": {
+        "cleanser": "판테셀 버블·수딩 기존 ID. 클렌징 밤 제외.",
+        "toner": "에센셜 토너 기존 ID. 겔링·세럼 패드 및 버블 토너팩은 상세 사용법 보류.",
+        "serum": "콜라겐·NAD·시카좀 기존과 세트 중복. 앰플미스트 분류 대기.",
+        "moisturizer": "에멀전 150mL·판테셀 로션 100mL 신규. 토닝 크림 50mL 연결 불가."
+      },
+      "sources": [
+        {
+          "url": "https://corp.oliveyoung.com/ko/business/brand/boh",
+          "status": "official_brand_scope_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000897",
+          "httpStatus": 200,
+          "status": "brand_content_partial",
+          "scope": "공개 전체·스킨케어·클렌징 진열에서 공개 상세를 대조. 실제 동적 끝 페이지 미확인"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?dispCatNo=90000020008&fltDispCatNo=10000010002&onlBrndCd=A000897&pageIdx=2&prdSort=03&rowsPerPage=24&searchTypeSort=btn_thumb",
+          "status": "next_page_unconfirmed"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:5bd20c3d7b441bd8d2e5c53a",
+        "listed:e5b517ed6c147f0552821d79",
+        "listed:4d2cd77beddc0c23ebafe62a"
+      ],
+      "existingScopeObservations": [
+        {
+          "id": "listed:e5b517ed6c147f0552821d79",
+          "sourceProductId": "A000000224147",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224147",
+          "observation": "토너·에멀전·크림 세트가 기존 보습제 ID로 묶여 있고 기존 루틴 조회는 테스트로 확인.",
+          "checkedAt": "2026-12-06"
+        }
+      ],
+      "identityPending": [
+        {
+          "sourceProductId": "A000000216618",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=9000002&goodsNo=A000000216618",
+          "name": "바이오힐보 비타시너지 기미잡티 토닝 크림 50ml",
+          "observation": "과거 공개 상세와 달리 현재 HTTP 200 응답 본문에 상품을 찾을 수 없다는 안내. 국내 단종과 일시 중지 구별 미확인. 최종 PR에서 제외.",
+          "checkedAt": "2026-12-06"
+        }
+      ],
+      "unconfirmedScope": [
+        "브랜드관의 동적 전체 상품 및 독립 판매처"
+      ],
+      "candidates": [
+        {
+          "id": "listed:1da18001ef49b960e8700b55",
+          "name": "바이오힐보 프로바이오덤 3D 리프팅 에멀전",
+          "brand": "바이오힐보",
+          "brandAlias": "BIOHEAL BOH",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203247",
+          "sourceProductId": "A000000203247",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        },
+        {
+          "id": "listed:e718daabaf3264e59b21a8b1",
+          "name": "바이오힐보 판테셀 리페어시카 수분 로션",
+          "brand": "바이오힐보",
+          "brandAlias": "BIOHEAL BOH",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=100000100010016&goodsNo=A000000252600",
+          "sourceProductId": "A000000252600",
+          "checkedAt": "2026-12-06",
+          "registration": "open_ci_pending",
+          "pr": 617,
+          "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed"
+        }
+      ]
     }
   },
   "publication": {
@@ -46059,7 +46596,7 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": 51,
-    "latestUnpublishedMain": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
+    "latestUnpublishedMain": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
     "production": 0,
     "latestProductionAttempt": {
       "status": "rejected_vercel_daily_quota",
@@ -46522,7 +47059,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-05T23:05:19.843Z",
+    "lastProductionRequestCheckAt": "2026-12-06T00:48:14.452Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "969e85f93207988ee590502eda89a97fcc530143",
@@ -46554,11 +47091,11 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-05T23:05:19.843Z",
+      "checkedAt": "2026-12-06T00:48:14.452Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
+      "latestSeenMain": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
       "nextEligibleAt": "2026-12-06T09:45:17.257Z",
       "slotStartedAt": "2026-12-05T19:15:00.000Z",
       "status": "quota_wait_no_request",
@@ -46569,8 +47106,10 @@
         "build": "success"
       },
       "mergedMainWorkflow": {
-        "commit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
-        "status": "not_yet_listed"
+        "commit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+        "runId": 47584628303,
+        "status": "success",
+        "build": "success"
       },
       "knownFormulaActivationComparison": {
         "baselineCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -46580,9 +47119,15 @@
         "missingActiveFormulaRecords": 120,
         "newMissingIds": 0,
         "method": "활성 검수 파일 키 차집합. 운영 실제 화면 수 미집계.",
-        "reconfirmedAtCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
+        "reconfirmedAtCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
         "formulaBlobSha": "7a291ab10723f5d33b10aa79b2b1e664b153bd00",
-        "sameAsComparedCommit": true
+        "sameAsComparedCommit": true,
+        "main": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+        "build": "success",
+        "absentOperatingKeys": 120,
+        "newAbsent": 0,
+        "restored": 0,
+        "formulaBlob": "73c3c9f49db2e602d5a7c1e6a4e191915caabd5f"
       },
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -46597,128 +47142,39 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "바이오더마",
-      "바이오던스"
+      "바이오힐보",
+      "바이유어"
     ],
     "revisitedBrands": [
-      "비오투름"
+      "비오투름",
+      "미닉",
+      "미샤"
     ],
-    "newCandidates": 4,
-    "eligibleCandidates": 4,
-    "pr": 615,
-    "prHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d",
-    "ciStatus": "success",
-    "merged": 4,
+    "newCandidates": 17,
+    "eligibleCandidates": 17,
+    "pr": 617,
+    "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
+    "ciStatus": "pending",
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "바이오힐보",
-    "checkedPercent": 35.4,
-    "checkedQueueCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
-    "newNormalizedBrands": 0,
-    "localSearchTestCount": 42,
-    "latestBaseSearchAndPolicyTests": 38,
-    "localBuild": "success",
+    "nextBrandKey": "반코르",
+    "checkedPercent": 35.8,
+    "checkedQueueCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+    "localSearchTestCount": 54,
     "blockedSources": [
       {
-        "brand": "바이오던스",
-        "source": "https://www.biodance.co.kr/sitemap.xml",
-        "status": "returned_storefront_html"
+        "url": "https://byur.com/sitemap.xml",
+        "status": "public_xml_points_only_to_demo_store"
+      },
+      {
+        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000897",
+        "status": "last_dynamic_page_unconfirmed"
       }
     ],
-    "rawNewCatalogIdsVsProduction": 131,
-    "ciIssue": {
-      "reason": "database_test_fixture_uses_multiple_reference_instants_at_exact_14_day_boundary",
-      "failedHead": "165780bd693bef1bf27ed2afb3c5e906aca87a1e",
-      "failedRunId": 47579155556,
-      "failedJobId": 145860879515,
-      "failedAssertion": "post-wash-tightness-v1 unknown_outcomes expected 1 actual 0",
-      "baseCommit": "16e67ebbbf40eda19dd149db496764eff423c802",
-      "baseSucceededRunId": 47578923705,
-      "localReproduction": "공통 기준 시각에 테스트 호출마다 1ms 차이를 넣으면 같은 0 !== 1 실패. 시작과 응답 시각이 정확한 14일 경계를 벗어남.",
-      "retryRequested": true,
-      "correctedHead": "63e77db17bf009ffec98ef64af7cbc2b9700d75d",
-      "correction": "DB 픽스처의 상대 날짜를 한 번 캡처한 시각으로 계산. SQL과 실제 기록 쓰기 코드는 소스 변경 없음.",
-      "localResult": "corrected_test_db_passed",
-      "status": "corrected_and_ci_verified",
-      "correctedRunId": 47579806293,
-      "mergeCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
-      "originalRetryConclusion": "success"
-    },
-    "existingSearchScopeCheck": {
-      "checkedAt": "2026-12-05T23:00:25.933Z",
-      "baseCommit": "16e67ebbbf40eda19dd149db496764eff423c802",
-      "method": "기본·공식 확장·판매처의 ID에서 실제 카테고리별 정확 검색과 동일 ID가 연결되는지 대조. ‘클렌징 밤/cleansing balm’ 제목 패턴의 기존 세안제 ID 중복 제거. 신규 후보 4건에는 해당 표기 없음.",
-      "confirmedInfantLookupIds": [
-        "listed:6ae3cbdec70f15e0cf5ba640"
-      ],
-      "confirmedInfantSourceUrl": "https://naosmall.kr/product/detail.html?product_no=105",
-      "legacyCleansingBalmNameMatchedIds": [
-        "lookup:roundlab:274",
-        "lookup:manyo:1000000480",
-        "lookup:anua:420",
-        "lookup:aplb:260",
-        "lookup:aprilskin:1172",
-        "lookup:banila:1486",
-        "lookup:banila:1491",
-        "lookup:banila:1498",
-        "lookup:banila:1552",
-        "lookup:banila:658",
-        "lookup:banila:665",
-        "lookup:banila:666",
-        "lookup:banila:667",
-        "lookup:banila:668",
-        "lookup:banila:669",
-        "lookup:banila:670",
-        "lookup:banila:671",
-        "lookup:banila:673",
-        "lookup:banila:676",
-        "lookup:banila:677",
-        "lookup:banila:917",
-        "lookup:banila:918",
-        "lookup:banila:966",
-        "lookup:beautyofjoseon:16",
-        "lookup:beplain:10739010",
-        "lookup:bioderma:1032",
-        "lookup:blab:125",
-        "lookup:cellfusionc:708",
-        "lookup:cellfusionc:709",
-        "lookup:doctoralthea:481",
-        "lookup:doctoralthea:497",
-        "lookup:fraijour:209",
-        "lookup:fraijour:52",
-        "lookup:heimish:14",
-        "lookup:heimish:32",
-        "lookup:imfrom:202",
-        "lookup:imfrom:248",
-        "lookup:innisfree:105478",
-        "lookup:isntree:337",
-        "lookup:kaine:40",
-        "lookup:mamonde:100",
-        "lookup:mamonde:58",
-        "lookup:mamonde:97",
-        "lookup:medipeel:3240",
-        "lookup:medipeel:3868",
-        "lookup:mixsoon:776",
-        "lookup:nacific:2189",
-        "lookup:needly:108",
-        "lookup:onedaysyou:249",
-        "lookup:ongredients:288",
-        "lookup:pyunkangyul:225",
-        "lookup:rejuran:801",
-        "lookup:rejuran:998",
-        "lookup:skinnlab:110",
-        "lookup:snature:106",
-        "lookup:vt:1954",
-        "lookup:yadah:125",
-        "lookup:yadah:311",
-        "lookup:yadah:579"
-      ],
-      "legacyCleansingBalmNameMatchedCount": 59,
-      "qualificationImpact": "아기용 사례 및 조사한 바이오더마 밤, 바이오던스 미스트 두 건에 추천 승인 기록 없음.",
-      "nextAction": "기존 검색 필터와 저장된 루틴 조회의 분리 조건을 검토하고, 공식 상품 범위 검증 후 기존 상품 보정 범위를 결정."
-    },
-    "regressionRunId": 47579806293,
-    "mergeCommit": "af725f17d3ba04ab9dfbab007b84b1e0808a8009",
-    "mainRegistrationVerified": 4,
-    "operatingSearchVerified": 0
+    "revisitNotes": [
+      "비오투름 Face Care 공개 5행 기존 유지",
+      "미닉 공식 스킨케어 1페이지와 200mL 본품 대조. 30mL 독립 판매 근거 미확인",
+      "미샤 SSG 공개 인덱스의 묶음·범위 밖 제외, 새 단품 미확인"
+    ]
   }
 }
