@@ -30,4 +30,8 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  for(const [k,x] of Object.entries(alternate.facts))if(!Object.hasOwn(original,k)){facts[k]=x;alternateUsed=true;}
  return {facts,alternateUsed,reason:null,observations:evidence?.observations??{}};
 }
-module.exports={validateAlternateRecord,resolveBasicCareFacts};
+// Pin the facts actually used, so later source changes require re-review.
+function basicCareFactProvenance(facts){
+ return ["facialUse","useDirections","role"].map(key=>{const x=facts[key];return x?{key,sourceUrl:x.sourceUrl,sourceType:x.sourceType,checkedAt:x.checkedAt,value:x.value,quote:x.quote}:null;});
+}
+module.exports={validateAlternateRecord,resolveBasicCareFacts,basicCareFactProvenance};
