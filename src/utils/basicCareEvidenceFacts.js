@@ -11,9 +11,9 @@ const validValue=(k,v,f)=>k==="facialUse"?v==="face":k==="role"?v===(f.category=
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const linked=(row,id,f,hash)=>!!row&&row.lookupId===id&&row.formulaHash===hash&&row.canonicalUrl===f.sourceUrl&&row.name===f.name&&row.volume===f.volume&&row.category===f.category&&row.market==="KR";
 function gradeAlternate({id,formula,hash,row,now}){
- if(!row||!linked(row,id,formula,hash)||!["reviewed","description_reviewed"].includes(row.status))return [];
+ if(!row||!linked(row,id,formula,hash)||!["reviewed","description_reviewed"].includes(row.status)||!current(row.checkedAt,now)||!https(row.sourceUrl)||!([...sourceTypes,"retailer_product_description"].includes(row.sourceType)))return [];
  const identity={lookupId:id,name:row.name,volume:row.volume,category:row.category,market:row.market,reviewed:row.sameDomesticSkuVerified===true,unresolvedConflict:row.unresolvedVersionConflict,basis:row.identityBasis,proofUrl:row.identityProofUrl,proof:row.identityProof,formulaHash:row.displayedFormulaHash,observedIngredients:row.observedIngredients,formulaProofUrl:row.formulaProofUrl};
- return Object.entries(row.facts??{}).map(([field,claim])=>tiers.assessEvidence({id,formula,hash,now,claim:{...claim,field,lookupId:id,formulaHash:hash,identity,directAccessVerified:row.directAccessVerified,authorityProofUrl:row.authorityProofUrl,authorityProof:row.authorityProof}}));
+ return Object.entries(row.facts??{}).filter(([field,claim])=>allowed.has(field)&&claim?.sourceUrl===row.sourceUrl&&claim?.sourceType===row.sourceType).map(([field,claim])=>tiers.assessEvidence({id,formula,hash,now,claim:{...claim,field,lookupId:id,formulaHash:hash,identity,directAccessVerified:row.directAccessVerified,authorityProofUrl:row.authorityProofUrl,authorityProof:row.authorityProof}}));
 }
 function validateAlternateRecord({id,formula,hash,row,now=Date.now()}){
  if(!row)return "no_alternate_record";
@@ -38,7 +38,7 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  const inferred=tiers.auditCanonicalFields({id,formula,hash,evidence,now}).fields.hydrationRoleSignal??[];
  const altGrades=gradeAlternate({id,formula,hash,row:alternate,now});
  // Structured supplementary claims do not fill missing eligibility facts.
- const supplemental=(Array.isArray(alternate?.supplementalClaims)?alternate.supplementalClaims:[]).map(claim=>tiers.assessEvidence({id,formula,hash,now,claim}));
+ const supplemental=(Array.isArray(alternate?.supplementalClaims)?alternate.supplementalClaims:[]).map(claim=>tiers.assessEvidence({id,formula,hash,now,claim})).filter(x=>x.accepted&&["S","C","D"].includes(x.tier));
  const graded=tiers.summarizeFields([...canonical,...inferred,...altGrades,...supplemental]);
  const versionConflict=linked(alternate,id,formula,hash)&&alternate.directAccessVerified===true&&alternate.sameDomesticSkuVerified===true&&https(alternate.identityProofUrl)&&nonempty(alternate.identityProof)&&
   (alternate.unresolvedVersionConflict===true||Array.isArray(alternate.observedIngredients)&&!same(alternate.observedIngredients,formula.ingredients));
@@ -47,13 +47,13 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  if(reason)return result(facts,reason,graded);
  // Never overwrite an existing fact, even a stale one; reviewed disagreement
  // blocks the basic recommendation pending review, rather than picking a source.
- for(const [k,x] of Object.entries(alternate.facts))if(Object.hasOwn(original,k)&&!same(original[k]?.value,x.value))return result({},"existing_fact_conflict",graded);
+ for(const [k,x] of Object.entries(alternate.facts))if(required.includes(k)&&Object.hasOwn(original,k)&&!same(original[k]?.value,x.value))return result({},"existing_fact_conflict",graded);
  let alternateUsed=false;
- for(const [k,x] of Object.entries(alternate.facts))if(!Object.hasOwn(original,k)){facts[k]=x;alternateUsed=true;}
+ for(const [k,x] of Object.entries(alternate.facts))if(!Object.hasOwn(original,k)){facts[k]=x;if(required.includes(k))alternateUsed=true;}
  return result(facts,null,graded,alternateUsed);
 }
-// Pin actual grade and source for all approval and comparative fields.
+// Pin actual grade and source for eligibility facts; optional descriptive updates do not rewrite approvals.
 function basicCareFactProvenance(facts,graded){
- return [...required,...(facts.texture?["texture"]:[])].map(key=>{const x=facts[key];if(!x)return null;const g=graded?.fields?.[key]?.find(y=>y.sourceUrl===x.sourceUrl&&same(y.value,x.value)&&y.quote===x.quote);return {key,sourceUrl:x.sourceUrl,sourceType:x.sourceType,checkedAt:x.checkedAt,value:x.value,quote:x.quote,tier:g?.tier??null,link:g?.link??null};});
+ return required.map(key=>{const x=facts[key];if(!x)return null;const g=graded?.fields?.[key]?.find(y=>y.sourceUrl===x.sourceUrl&&same(y.value,x.value)&&y.quote===x.quote);return {key,sourceUrl:x.sourceUrl,sourceType:x.sourceType,checkedAt:x.checkedAt,value:x.value,quote:x.quote,tier:g?.tier??null,link:g?.link??null};});
 }
 module.exports={validateAlternateRecord,resolveBasicCareFacts,basicCareFactProvenance};
