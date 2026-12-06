@@ -242,13 +242,16 @@
       "formulaChanged": false
     },
     "lookup:aromatica:2421": {
-      "name": "아로마티카 슈퍼 티트리 클레이 마스크 클렌저",
-      "officialUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2421",
-      "volume": "150ml",
-      "attemptedAt": "2026-12-06T09:15:18.586Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "아로마티카 슈퍼 티트리 클레이 마스크 클렌저",
+      "volume": "150ml",
+      "officialUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2421",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
+      "lastFormulaHash": "0d44217e2470930b58969522b31a2a5299367a2e7f6e097e66364e8e944bea79",
       "formulaChanged": false
     },
     "lookup:aromatica:2697": {
@@ -3425,10 +3428,6 @@
       "formulaChanged": false
     },
     "lookup:bioderma:1437": {
-      "name": "바이오더마 하이드라비오 에센스 로션",
-      "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1437",
-      "volume": "200ml",
-      "attemptedAt": "2026-12-06T04:45:54.828Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -3455,6 +3454,8 @@
         "토코페롤"
       ],
       "hash": "cbd7e68c628b734b376b83fc6ff0b3744410fd23f67f5ba649cb32655ede7478",
+      "declarationState": "single",
+      "observedIngredientHash": "cbd7e68c628b734b376b83fc6ff0b3744410fd23f67f5ba649cb32655ede7478",
       "ingredientSignals": [
         {
           "ingredient": "나이아신아마이드",
@@ -3509,6 +3510,11 @@
           "concentrationStatus": "unconfirmed"
         }
       },
+      "name": "바이오더마 하이드라비오 에센스 로션",
+      "volume": "200ml",
+      "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1437",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "lastFormulaHash": "cbd7e68c628b734b376b83fc6ff0b3744410fd23f67f5ba649cb32655ede7478",
       "formulaChanged": false
     },
@@ -5026,13 +5032,15 @@
       "formulaChanged": false
     },
     "lookup:celimax:36": {
-      "name": "셀리맥스 노니 앰플 미스트",
-      "officialUrl": "https://celimax.co.kr/product/%EB%85%B8%EB%8B%88-%EC%95%B0%ED%94%8C-%EB%AF%B8%EC%8A%A4%ED%8A%B8-50ml/36/",
-      "volume": "50ml",
-      "attemptedAt": "2026-12-05T22:30:49.019Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "셀리맥스 노니 앰플 미스트",
+      "volume": "50ml",
+      "officialUrl": "https://celimax.co.kr/product/%EB%85%B8%EB%8B%88-%EC%95%B0%ED%94%8C-%EB%AF%B8%EC%8A%A4%ED%8A%B8-50ml/36/",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:celimax:37": {
@@ -6894,14 +6902,19 @@
       "status": "exact_volume_needs_review"
     },
     "lookup:aprilskin:1371": {
-      "name": "에이프릴스킨 트라넥삼산 스피큘 앰플",
-      "officialUrl": "https://www.aprilskin.com/product/detail.html?product_no=1371",
-      "volume": "30ml",
-      "attemptedAt": "2026-12-06T09:15:18.586Z",
       "status": "full_formula_or_identity_unconfirmed",
-      "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "formulaChanged": false
+      "failureReason": "formula_hash_changed",
+      "retryAction": "reverify_current_label",
+      "declarationState": "single",
+      "observedIngredientHash": "cd1d59e95ae54adc327d299b4ee576b09155097c79a8d288319f852eed52690a",
+      "formulaChanged": true,
+      "unresolvedSince": "2026-12-06T10:36:06.205Z",
+      "name": "에이프릴스킨 트라넥삼산 스피큘 앰플",
+      "volume": "30ml",
+      "officialUrl": "https://www.aprilskin.com/product/detail.html?product_no=1371",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
+      "lastFormulaHash": "447268821b0e455b646cff142dc13f264f817abead82c46da1f05db309183441"
     },
     "lookup:aprilskin:1372": {
       "name": "에이프릴스킨 트라넥삼산 밀키토너",
@@ -7807,13 +7820,15 @@
       "formulaChanged": false
     },
     "lookup:cellfusionc:245": {
-      "name": "셀퓨전씨 레이저 리쥬버네이션 앰플",
-      "officialUrl": "https://cellfusionc.co.kr/product/%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%A6%AC%EC%A5%AC%EB%B2%84%EB%84%A4%EC%9D%B4%EC%85%98-%EC%95%B0%ED%94%8C-30ml/245/",
-      "volume": "30ml",
-      "attemptedAt": "2026-12-05T22:30:49.019Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "셀퓨전씨 레이저 리쥬버네이션 앰플",
+      "volume": "30ml",
+      "officialUrl": "https://cellfusionc.co.kr/product/%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%A6%AC%EC%A5%AC%EB%B2%84%EB%84%A4%EC%9D%B4%EC%85%98-%EC%95%B0%ED%94%8C-30ml/245/",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:cellfusionc:254": {
@@ -19260,13 +19275,16 @@
       "formulaChanged": false
     },
     "lookup:medipeel:3318": {
-      "name": "메디필 멜라논엑스 앰플 클렌저",
-      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A9%9C%EB%9D%BC%EB%85%BC%EC%97%91%EC%8A%A4-%EC%95%B0%ED%94%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/3318/",
-      "volume": "150ml",
-      "attemptedAt": "2026-12-05T22:30:49.019Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_mismatch",
-      "retryAction": "verify_exact_sku",
+      "retryAction": "reverify_current_label",
+      "declarationState": "absent",
+      "unresolvedSince": "2026-12-06T10:36:06.205Z",
+      "name": "메디필 멜라논엑스 앰플 클렌저",
+      "volume": "150ml",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A9%9C%EB%9D%BC%EB%85%BC%EC%97%91%EC%8A%A4-%EC%95%B0%ED%94%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/3318/",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:medipeel:3373": {
@@ -21831,13 +21849,17 @@
       "formulaChanged": false
     },
     "lookup:neogen:98": {
-      "name": "네오젠 프로바이오틱스 유스 리페어 크림",
-      "officialUrl": "https://www.neogenlab.co.kr/product/%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4-%EC%9C%A0%EC%8A%A4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-50g/98/",
-      "volume": "50g",
-      "attemptedAt": "2026-12-05T22:30:49.019Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_mismatch",
-      "retryAction": "verify_exact_sku",
+      "retryAction": "reverify_current_label",
+      "declarationState": "single",
+      "observedIngredientHash": "12347a7ee7c4497927f615f2b84534eeaf3db6a953ab823ad33a2df3470e6a31",
+      "unresolvedSince": "2026-12-06T10:36:06.205Z",
+      "name": "네오젠 프로바이오틱스 유스 리페어 크림",
+      "volume": "50g",
+      "officialUrl": "https://www.neogenlab.co.kr/product/%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4-%EC%9C%A0%EC%8A%A4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-50g/98/",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:neogen:99": {
@@ -28811,13 +28833,15 @@
       "formulaChanged": false
     },
     "lookup:sidmool:77334": {
-      "name": "시드물 멜라바이 아쿠아 무기자차 썬로션",
-      "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77334",
-      "volume": "50g",
-      "attemptedAt": "2026-12-05T10:56:14.699Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "시드물 멜라바이 아쿠아 무기자차 썬로션",
+      "volume": "50g",
+      "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77334",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:sidmool:77335": {
@@ -40111,13 +40135,16 @@
       "formulaChanged": false
     },
     "lookup:aperire:130": {
-      "name": "아페리레 비 프로즌 포어 앰플",
-      "officialUrl": "https://aperire.co.kr/product/%EB%B9%84-%ED%94%84%EB%A1%9C%EC%A6%8C-%ED%8F%AC%EC%96%B4-%EC%95%B0%ED%94%8C/130/",
-      "volume": "30ml",
-      "attemptedAt": "2026-12-06T01:52:26.260Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "아페리레 비 프로즌 포어 앰플",
+      "volume": "30ml",
+      "officialUrl": "https://aperire.co.kr/product/%EB%B9%84-%ED%94%84%EB%A1%9C%EC%A6%8C-%ED%8F%AC%EC%96%B4-%EC%95%B0%ED%94%8C/130/",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
+      "lastFormulaHash": "5a0339ea290ad2e7b4bebb704379857007fcc0405d5dd7538f30d411e6268150",
       "formulaChanged": false
     },
     "lookup:aperire:58": {
@@ -44576,13 +44603,15 @@
       "formulaChanged": false
     },
     "lookup:logicallyskin:225": {
-      "name": "로지컬리스킨 B12 배리어핏 크림",
-      "officialUrl": "https://logicallyskin.com/product/b12-%EB%B0%B0%EB%A6%AC%EC%96%B4%ED%95%8F-%ED%81%AC%EB%A6%BC/225/",
-      "volume": "80g",
-      "attemptedAt": "2026-12-05T22:30:49.019Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "로지컬리스킨 B12 배리어핏 크림",
+      "volume": "80g",
+      "officialUrl": "https://logicallyskin.com/product/b12-%EB%B0%B0%EB%A6%AC%EC%96%B4%ED%95%8F-%ED%81%AC%EB%A6%BC/225/",
+      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:logicallyskin:24": {
@@ -48198,11 +48227,9 @@
       "lookup:aestura:1139",
       "lookup:aestura:1152",
       "lookup:aestura:1153",
-      "lookup:aperire:130",
       "lookup:aestura:1012",
       "lookup:aestura:1111",
       "lookup:aperire:176",
-      "lookup:aprilskin:1371",
       "lookup:aprilskin:1372",
       "lookup:aprilskin:1373",
       "lookup:aprilskin:1510",
@@ -48215,12 +48242,10 @@
       "lookup:ariul:478",
       "lookup:ariul:483",
       "lookup:ariul:525",
-      "lookup:aromatica:2421",
       "lookup:aromatica:2697",
       "lookup:aromatica:2730",
       "lookup:avca:131",
       "lookup:avca:144",
-      "lookup:sidmool:77334",
       "lookup:sidmool:77335",
       "lookup:sidmool:77336",
       "lookup:sidmool:77342",
@@ -48231,11 +48256,9 @@
       "lookup:bonajour:235",
       "lookup:bonajour:24",
       "lookup:bonajour:248",
-      "lookup:celimax:36",
       "lookup:celimax:37",
       "lookup:celimax:38",
       "lookup:celimax:39",
-      "lookup:cellfusionc:245",
       "lookup:cellfusionc:254",
       "lookup:cellfusionc:255",
       "lookup:cellfusionc:264",
@@ -48256,13 +48279,11 @@
       "lookup:jmsolution:2944",
       "lookup:jmsolution:2945",
       "lookup:jmsolution:2964",
-      "lookup:logicallyskin:225",
       "lookup:logicallyskin:24",
       "lookup:logicallyskin:28",
       "lookup:logicallyskin:31",
       "lookup:logicallyskin:61",
       "lookup:logicallyskin:88",
-      "lookup:medipeel:3318",
       "lookup:medipeel:3373",
       "lookup:medipeel:3404",
       "lookup:medipeel:3745",
@@ -48278,7 +48299,6 @@
       "lookup:mixsoon:944",
       "lookup:mixsoon:984",
       "lookup:mixsoon:999",
-      "lookup:neogen:98",
       "lookup:neogen:99",
       "lookup:physiogel:401",
       "lookup:physiogel:502",
@@ -48401,7 +48421,6 @@
       "lookup:aplb:273",
       "lookup:aplb:274",
       "lookup:aplb:303",
-      "lookup:bioderma:1437",
       "lookup:bioderma:1439",
       "lookup:bioderma:1462",
       "lookup:bioderma:1463",
