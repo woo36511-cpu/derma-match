@@ -267,3 +267,49 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261207 0846 current catalog field observations remain independent and evaluate actual gaps',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,notes]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./supplemental-observations/20261207-0846-etude-bioderma-fields.json'].map(read));
+ const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const snapshot=structuredClone({main,formulas,listings,approvals,notes});
+ for(const row of [...notes.records,...notes.followup]){
+  assert.equal(row.formulaHash,fingerprint(formulas[row.lookupId]),row.lookupId);
+ }
+ for(const row of notes.records){
+  assert.equal(row.approvalEffect,'none');
+  assert.equal(Object.hasOwn(main[row.lookupId].facts,row.field),false);
+ }
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main);
+ // Only the exact canonical official textual role is eligible for this isolated
+ // what-if. The face-use image and uncalibrated texture remain observations.
+ const role=notes.records.find(x=>x.field==='role'),id=role.lookupId;
+ const row=structuredClone(main[id]);
+ row.facts.role={value:role.value,quote:role.quote,sourceUrl:role.canonicalUrl,sourceType:role.sourceClass,checkedAt:role.checkedAt,verification:'reviewed'};
+ const merged=reconcileBatches({main,formulas,listings,batches:[{name:'existing-id-review',rows:{[id]:row}}]});
+ assert.deepEqual(merged.added,[]);assert.deepEqual(merged.evidence,main);
+ assert.ok(merged.blocked.some(x=>x.id===id));
+ const after=run({...main,[id]:row});
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const target=after.find(x=>x.lookupId===id);
+ assert.equal(target.status,'hold');assert.equal(target.draft,undefined);
+ assert.equal(target.estimates.sensitivitySafe,false);
+ assert.equal(target.estimates.hydrationLevel,null);
+ assert.ok(!target.gaps.includes('official_basic_role_unconfirmed'));
+ const counts={},gaps={},byCategory={};
+ for(const row of before){
+  counts[row.status]=(counts[row.status]||0)+1;
+  for(const gap of row.gaps)gaps[gap]=(gaps[gap]||0)+1;
+  const category=formulas[row.lookupId].category;
+  const c=byCategory[category]??={evaluated:0,hold:0,ready:0};
+  c.evaluated++;if(row.status==='hold')c.hold++;if(row.status==='ready_for_integration')c.ready++;
+ }
+ assert.deepEqual({main,formulas,listings,approvals,notes},snapshot);
+ console.log('QUALIFICATION_20261207_0846 '+JSON.stringify({counts,gaps,byCategory,ready:before.filter(x=>x.status==='ready_for_integration').map(x=>({id:x.lookupId,name:formulas[x.lookupId].name,hash:x.formulaHash})),shadowRole:{id,status:target.status,beforeGaps:before.find(x=>x.lookupId===id)?.gaps,afterGaps:target.gaps},approvalEffect:'none'}));
+});

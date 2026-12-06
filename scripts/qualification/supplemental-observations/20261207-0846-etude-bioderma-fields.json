@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "2406adb6d45ff8e46acbf77c21d0922534186904",
+  "checkedAt": "2026-12-07",
+  "status": "independent_existing_id_field_evidence_no_approval_effect",
+  "records": [
+    {
+      "lookupId": "lookup:etude:31587",
+      "formulaHash": "6fb232edc52bef9fad9d2abccf00c03998f1c3d56658ca52648dfd8d4990776f",
+      "name": "에뛰드 순정 10무 수분 에멀전",
+      "volume": "130ml",
+      "category": "moisturizer",
+      "canonicalUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-10%eb%ac%b4-%ec%88%98%eb%b6%84-%ec%97%90%eb%a9%80%ec%a0%84-130ml/",
+      "checkedAt": "2026-12-07",
+      "field": "facialUse",
+      "value": "face",
+      "sourceClass": "official_linked_visual_usage_demonstration",
+      "proofUrl": "https://191981945491ece1.kinxzone.com/webcatalogue/2023/09/soonjung/emulsion/img/SJ_Emulsion04.jpg",
+      "quote": "적당량을 취해 부드럽게 펴 바른 후",
+      "observation": "공식 동일 130ml 상세의 사용법 이미지가 볼에 도포하는 얼굴 사용을 시각적으로 명시한다. 문구 자체에는 얼굴 단어가 없음. 공식 상세 25개 기존 성분 배열 일치. 동일 페이지의 패키지 변경 공지(01 이미지)는 구/신 디자인 혼합 배송 표기이며 시험 로트 동일성은 미확인. 얼굴용도 근거의 이미지 증명 인정 여부를 검토해야 함.",
+      "reviewStatus": "visual_fact_pending_contract_review",
+      "approvalEffect": "none"
+    },
+    {
+      "lookupId": "lookup:etude:31587",
+      "formulaHash": "6fb232edc52bef9fad9d2abccf00c03998f1c3d56658ca52648dfd8d4990776f",
+      "name": "에뛰드 순정 10무 수분 에멀전",
+      "volume": "130ml",
+      "category": "moisturizer",
+      "canonicalUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%9c%ec%a0%95-10%eb%ac%b4-%ec%88%98%eb%b6%84-%ec%97%90%eb%a9%80%ec%a0%84-130ml/",
+      "checkedAt": "2026-12-07",
+      "field": "descriptiveTexture",
+      "value": "light lotion",
+      "sourceClass": "official_product_description_not_measurement",
+      "proofUrl": "https://191981945491ece1.kinxzone.com/webcatalogue/2023/09/soonjung/emulsion/img/SJ_Emulsion03.jpg",
+      "quote": "가벼운 로션 제형의 에멀전",
+      "observation": "제조사 표현으로만 보존. 수분감·내약성 점수나 피부 적합 밴드 산정 금지. 시험 보고서 이미지(02)는 작은 글씨로 시험 방법/현행 로트 확인 불가.",
+      "reviewStatus": "supplemental_description",
+      "approvalEffect": "none"
+    },
+    {
+      "lookupId": "lookup:bioderma:1439",
+      "formulaHash": "0f71c0b1e9fc43a1500a32d1fabebf4d0295bc5fa57895840d4ba78a05fa5a48",
+      "name": "바이오더마 하이드라비오 세럼",
+      "volume": "40ml",
+      "category": "serum",
+      "canonicalUrl": "https://naosmall.kr/product/detail.html?product_no=1439",
+      "checkedAt": "2026-12-07",
+      "field": "role",
+      "value": "hydration",
+      "sourceClass": "official_domestic_product_page",
+      "proofUrl": "https://naosmall.kr/product/detail.html?product_no=1439",
+      "quote": "수분 광채 세럼",
+      "observation": "국내 동일 40ml 공식 상세 상품 요약에 보습 역할 표현, 기존 33개 성분 배열 일치. 기존 향료 주의 및 내약성 미확인 유지. 정량 효능·안전성 보장 아님.",
+      "reviewStatus": "new_fact_pending_existing_row_integration",
+      "approvalEffect": "none"
+    }
+  ],
+  "followup": [
+    {
+      "lookupId": "lookup:bioderma:1263",
+      "formulaHash": "32f35b8bf8e16ef4a4098299164a477b0aa113aac81d0cb93a7a91f383ce0002",
+      "category": "cleanser",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1263",
+      "result": "기존 물 헹굼/유화·용도 근거와 동일. 단독 세안 적합/세안 후 당김 신규 확인 못 함; 기존 근거 재등록 없음."
+    },
+    {
+      "lookupId": "lookup:numbuzin:24",
+      "formulaHash": "fd1b82549779b68415e16a0dda61a7d70b324049665e33720b80399eb286d520",
+      "category": "toner",
+      "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
+      "result": "수분/진정 브랜드 카테고리 근거는 기존 기록과 중복. 신규 상세 보습 역할 없음; 별도 역할 승격 안 함."
+    }
+  ],
+  "metrics": {
+    "reviewedDistinctProducts": 4,
+    "newFieldObservations": 3,
+    "newProductsWithEvidence": 2,
+    "newSharedEvidenceRows": 0,
+    "approvalEffect": "none",
+    "mainFormulaCount": 247,
+    "mainEvidenceRows": 90,
+    "priorApprovalPlanRun": 47713285091,
+    "priorPlanBaseFormulaCount": 244,
+    "productionIncrease": "unverified"
+  },
+  "notes": "기존 행에 대한 신규 필드만 독립 기록. 공식 이미지에 얼굴 단어가 없으므로 기존 승인 계약의 필수 얼굴용도는 아직 변경하지 않는다. 동일 ID 덮어쓰기 금지. 기존 전성분/승인 데이터 및 DB 변경 없음."
+}
