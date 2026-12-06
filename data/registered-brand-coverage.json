@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:43:19Z",
-  "baseCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
+  "updatedAt": "2026-12-06T09:45:03Z",
+  "baseCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "보나메두사",
+  "nextBrandKey": "보나쥬르",
   "counts": {
     "queue": 475,
-    "brandsChecked": 177,
+    "brandsChecked": 178,
     "brandsFullyCovered": 0,
-    "newCandidates": 3,
-    "pendingPublication": 3
+    "newCandidates": 4,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -48578,9 +48578,10 @@
           "stockStatus": "public_domestic_single_listing",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 641,
-          "prHead": "ab21d56a317022c98d8050885214ef320febc1fb"
+          "prHead": "ab21d56a317022c98d8050885214ef320febc1fb",
+          "mergeCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58"
         },
         {
           "id": "listed:6ee9ce825d65b656530fa6",
@@ -48596,9 +48597,10 @@
           "stockStatus": "official_listing_temporarily_sold_out",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 641,
-          "prHead": "ab21d56a317022c98d8050885214ef320febc1fb"
+          "prHead": "ab21d56a317022c98d8050885214ef320febc1fb",
+          "mergeCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58"
         },
         {
           "id": "listed:aff11229bf1c9588151b51",
@@ -48614,25 +48616,293 @@
           "stockStatus": "official_listing_temporarily_sold_out",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 641,
-          "prHead": "ab21d56a317022c98d8050885214ef320febc1fb"
+          "prHead": "ab21d56a317022c98d8050885214ef320febc1fb",
+          "mergeCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58"
+        }
+      ],
+      "publication": {
+        "pr": 641,
+        "mergeCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+        "registeredOnMain": 3,
+        "confirmedInProduction": 0,
+        "localCombinedTests": 289,
+        "ciRunId": 47629269074,
+        "build": "success"
+      }
+    },
+    "보나메두사": {
+      "brand": "보나메두사",
+      "aliases": [
+        "BONA MEDUSA",
+        "Bonamedusa"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-06T09:45:03Z",
+      "categories": {
+        "cleanser": "공식 클렌징/스킨 6행. 클렌저 3개 기존 등록, 스틱 클렌징 밤 1개 제외.",
+        "toner": "클렌징/스킨 내 기존 필링스킨 SKU 13 및 부스터 세트 517 대조.",
+        "serum": "공식 세럼/에센스와 로션/크림/오일의 앰플 고시에서 3개 후보.",
+        "moisturizer": "로션/크림/오일 및 트러블/흔적관리에서 크림 1개 후보."
+      },
+      "sources": [
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=4",
+          "scope": "클렌징/스킨",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            6
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=12",
+          "scope": "로션/크림/오일",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            9
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=25",
+          "scope": "전체 카테고리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            47
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=39",
+          "scope": "세럼/에센스",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=57",
+          "scope": "트러블/흔적관리",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=93",
+          "scope": "선케어/베이스 혼합",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            18
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=111",
+          "scope": "주름개선",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            16
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/product/list.html?cate_no=113",
+          "scope": "공식 전제품",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            52
+          ]
+        },
+        {
+          "url": "https://www.bonamedusa.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "not_found",
+          "httpStatus": 404,
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:bonamedusa:13",
+        "lookup:bonamedusa:110",
+        "lookup:bonamedusa:313",
+        "lookup:bonamedusa:317",
+        "lookup:bonamedusa:484",
+        "lookup:bonamedusa:485",
+        "lookup:bonamedusa:599",
+        "lookup:bonamedusa:600",
+        "lookup:bonamedusa:601"
+      ],
+      "existingAndExcluded": [
+        {
+          "sourceProductId": "768",
+          "reason": "직접 확인 설명이 스틱형 클렌징 밤."
+        },
+        {
+          "sourceProductId": "378",
+          "reason": "목 전용."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "339",
+          "sourceUrl": "https://www.bonamedusa.com/product/detail.html?product_no=339",
+          "reason": "보습 오일밤으로 확인. 얼굴 보습크림·로션·젤형과 일치 여부 확인 대기."
+        },
+        {
+          "sourceProductId": "379",
+          "sourceUrl": "https://www.bonamedusa.com/product/detail.html?product_no=379",
+          "reason": "얼굴의 팔자·미간 집중 제품. 크림 제형 직접 확인 대기."
+        },
+        {
+          "sourceProductId": "444",
+          "sourceUrl": "https://www.bonamedusa.com/product/detail.html?product_no=444",
+          "reason": "공식 로션/크림/오일 혼합 카테고리와 100ml는 확인. 세안 후 사용 단계와 제형 확인 대기."
+        },
+        {
+          "sourceProductId": "453",
+          "sourceUrl": "https://www.bonamedusa.com/product/detail.html?product_no=453",
+          "reason": "아이세럼과 속눈썹용을 함께 표방해 성인 얼굴용 단독 식별 대기."
+        },
+        {
+          "sourceProductId": "517",
+          "sourceUrl": "https://www.bonamedusa.com/product/detail.html?product_no=517",
+          "reason": "토너 부스터와 앰플 세트. 각각의 공식 국내 단품 판매 SKU 확인 대기."
+        },
+        {
+          "sourceProductId": "621",
+          "sourceUrl": "https://www.bonamedusa.com/product/detail.html?product_no=621",
+          "reason": "이마 집중 관리 30g. 얼굴용 크림 제형 직접 확인 대기."
+        }
+      ],
+      "unconfirmed": [
+        "국내 판매처 전체 범위 미확인. 공식 공개 사이트맵 HTTP 404로 전제품 분류와 목적별 목록을 대조."
+      ],
+      "candidates": [
+        {
+          "id": "listed:4c0325b152494616e4a849",
+          "name": "보나메두사 드라이 페이스 딜리트 오일 시너지",
+          "brand": "보나메두사",
+          "brandAlias": "BONA MEDUSA",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.bonamedusa.com/product/detail.html?product_no=439",
+          "sourceProductId": "439",
+          "identityEvidenceUrl": "https://bonamedusa.com/product/드라이-페이스-딜리트-오일-시너지/439/",
+          "catalogCategoryUrl": "https://www.bonamedusa.com/product/list.html?cate_no=12",
+          "stockStatus": "public_domestic_single_listing",
+          "checkedAt": "2026-12-06",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_ci",
+          "pr": 643,
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+        },
+        {
+          "id": "listed:5e10bcc5b99085d67e7676",
+          "name": "보나메두사 다크 페이스 딜리트",
+          "brand": "보나메두사",
+          "brandAlias": "BONA MEDUSA",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.bonamedusa.com/product/detail.html?product_no=440",
+          "sourceProductId": "440",
+          "identityEvidenceUrl": "https://bonamedusa.com/product/다크-페이스-딜리트/440/",
+          "catalogCategoryUrl": "https://www.bonamedusa.com/product/list.html?cate_no=39",
+          "stockStatus": "public_domestic_single_listing",
+          "checkedAt": "2026-12-06",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_ci",
+          "pr": 643,
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+        },
+        {
+          "id": "listed:cd97257a57ff6a810e0916",
+          "name": "보나메두사 얼리 모닝 페이스 딜리트",
+          "brand": "보나메두사",
+          "brandAlias": "BONA MEDUSA",
+          "category": "serum",
+          "volume": "60ml",
+          "listingUrl": "https://www.bonamedusa.com/product/detail.html?product_no=554",
+          "sourceProductId": "554",
+          "identityEvidenceUrl": "https://bonamedusa.com/product/얼리-모닝-페이스-딜리트/554/",
+          "catalogCategoryUrl": "https://www.bonamedusa.com/product/list.html?cate_no=39",
+          "stockStatus": "public_domestic_single_listing",
+          "checkedAt": "2026-12-06",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_ci",
+          "pr": 643,
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+        },
+        {
+          "id": "listed:74d1ae4eaf09c71ec69ea0",
+          "name": "보나메두사 레드 페이스 딜리트",
+          "brand": "보나메두사",
+          "brandAlias": "BONA MEDUSA",
+          "category": "moisturizer",
+          "volume": "100g",
+          "listingUrl": "https://www.bonamedusa.com/product/detail.html?product_no=561",
+          "sourceProductId": "561",
+          "identityEvidenceUrl": "https://bonamedusa.com/product/레드-페이스-딜리트/561/",
+          "catalogCategoryUrl": "https://www.bonamedusa.com/product/list.html?cate_no=12",
+          "stockStatus": "public_domestic_single_listing",
+          "checkedAt": "2026-12-06",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_ci",
+          "pr": 643,
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T08:43:19Z",
+    "checkedAt": "2026-12-06T09:45:03Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
-    "newlyMerged": 7,
+    "mainCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+    "newlyMerged": 3,
     "productionVerified": 0,
     "deploymentStatus": "deferred_vercel_quota",
-    "newPr": 641,
-    "newPrHead": "ab21d56a317022c98d8050885214ef320febc1fb",
+    "newPr": 643,
+    "newPrHead": "48fe9100556d6c127561009e02122ef89e1ec815",
     "newPrStatus": "awaiting_ci",
-    "newlySubmitted": 3,
+    "newlySubmitted": 4,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -49194,11 +49464,11 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T08:43:19Z",
+      "checkedAt": "2026-12-06T09:45:03Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
+      "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
       "nextEligibleAt": "2026-12-06T09:45:17.257Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "status": "quota_wait_no_request",
@@ -49228,8 +49498,8 @@
       "requestCreatedThisBatch": false,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
-        "commit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
-        "runId": 47628642915,
+        "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
+        "runId": 47631413067,
         "regression": "success",
         "operatingActiveFormulasMissing": 120
       },
@@ -49238,8 +49508,8 @@
         "runId": 47538765138,
         "regression": "success",
         "build": "success",
-        "firstParentContainsProductionCommit": true,
-        "operatingActiveFormulasMissing": 0
+        "operatingActiveFormulasMissing": 0,
+        "containsProductionCommit": true
       },
       "currentOperationsWindowStart": "2026-12-06T07:15:00.000Z",
       "latestMainCi": {
@@ -49256,11 +49526,11 @@
       "productionRequestHistoryLatestCreatedAt": "2026-12-05T02:52:26.452Z"
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T08:43:19Z",
+      "checkedAt": "2026-12-06T09:45:03Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
+      "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
       "nextEligibleAt": "2026-12-06T09:45:17.257Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "status": "quota_wait_no_request",
@@ -49290,8 +49560,8 @@
       "requestCreatedThisBatch": false,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
-        "commit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
-        "runId": 47628642915,
+        "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
+        "runId": 47631413067,
         "regression": "success",
         "operatingActiveFormulasMissing": 120
       },
@@ -49300,8 +49570,8 @@
         "runId": 47538765138,
         "regression": "success",
         "build": "success",
-        "firstParentContainsProductionCommit": true,
-        "operatingActiveFormulasMissing": 0
+        "operatingActiveFormulasMissing": 0,
+        "containsProductionCommit": true
       },
       "currentOperationsWindowStart": "2026-12-06T07:15:00.000Z",
       "latestMainCi": {
@@ -49324,35 +49594,35 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "벨플라워"
+      "보나메두사"
     ],
     "revisitedBrands": [
       "비오투름",
+      "미닉",
       "미샤"
     ],
-    "newCandidates": 3,
-    "eligibleCandidates": 3,
-    "identityPending": 5,
-    "pr": 641,
+    "newCandidates": 4,
+    "eligibleCandidates": 4,
+    "identityPending": 6,
+    "pr": 643,
     "ciStatus": "awaiting_ci",
-    "merged": 7,
+    "merged": 3,
     "mergedByPr": {
-      "639": 7
+      "641": 3
     },
     "production": 0,
-    "nextBrandKey": "보나메두사",
-    "checkedPercent": 37.3,
-    "checkedQueueCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
+    "nextBrandKey": "보나쥬르",
+    "checkedPercent": 37.5,
+    "checkedQueueCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
     "blockedSources": [
       {
-        "url": "https://www.bellflowercos.com/sitemap.xml",
+        "url": "https://www.bonamedusa.com/sitemap.xml",
         "scope": "공개 사이트맵",
-        "status": "unusable_demo_catalog",
-        "httpStatus": 200,
-        "lastPage": null,
-        "unconfirmed": "9개 URL 모두 Cafe24 데모 의류 상품. 해당 경로는 수집에 사용하지 않고 실제 국내 브랜드 상품 목록을 대조."
+        "status": "not_found",
+        "httpStatus": 404,
+        "lastPage": null
       }
     ],
-    "localSearchTestCount": 14
+    "localSearchTestCount": 11
   }
 }
