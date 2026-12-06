@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T10:52:22Z",
-  "baseCommit": "cd3d50f555fb4f525f05c4694560af862d54729a",
+  "updatedAt": "2026-12-06T12:46:49Z",
+  "baseCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "불독",
+  "nextBrandKey": "브리올옴므",
   "counts": {
     "queue": 475,
-    "brandsChecked": 179,
+    "brandsChecked": 181,
     "brandsFullyCovered": 0,
-    "newCandidates": 1,
-    "pendingPublication": 0
+    "newCandidates": 4,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -49084,20 +49084,302 @@
         }
       ],
       "comparisonPending": []
+    },
+    "뷰티레시피": {
+      "brand": "뷰티레시피",
+      "aliases": [
+        "BeautyRecipe",
+        "뷰티 레시피"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-06",
+      "categories": {
+        "cleanser": "공식 전제품·세안제 끝쪽 대조, 워터 42 및 오일 112 후보. 폼 46과 밀크 121 기등록.",
+        "toner": "공식 86 목록 0건. 히알루로닉토너 500ml 색인 단서의 현행 국내 단품 상세 미확인.",
+        "serum": "공식 82 마지막 쪽 1건은 헤어 에센스.",
+        "moisturizer": "공식 81 끝쪽 대조, 스노우화이트 크림 83과 네버우드 크림 116 후보."
+      },
+      "sources": [
+        {
+          "url": "https://brecipe.com/product/list.html?cate_no=80",
+          "scope": "전체상품",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "lastPageProof": "현재 페이지 1, 처음·이전·다음·마지막 이동 비활성",
+          "listedRows": 14,
+          "checkedAt": "2026-12-06",
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://brecipe.com/product/list.html?cate_no=87",
+          "scope": "세안제",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "lastPageProof": "현재 페이지 1, 처음·이전·다음·마지막 이동 비활성",
+          "listedRows": 10,
+          "checkedAt": "2026-12-06",
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://brecipe.com/product/list.html?cate_no=86",
+          "scope": "토너",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "lastPageProof": "공식 스킨/토너 목록 0건, 이동 안내 없음",
+          "listedRows": 0,
+          "checkedAt": "2026-12-06",
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://brecipe.com/product/list.html?cate_no=82",
+          "scope": "세럼·앰플·에센스",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "lastPageProof": "현재 페이지 1, 처음·이전·다음·마지막 이동 비활성",
+          "listedRows": 1,
+          "checkedAt": "2026-12-06",
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://brecipe.com/product/list.html?cate_no=81",
+          "scope": "크림·보습제",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "lastPageProof": "현재 페이지 1, 처음·이전·다음·마지막 이동 비활성",
+          "listedRows": 2,
+          "checkedAt": "2026-12-06",
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://brecipe.com/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "httpStatus": 200,
+          "listedProductUrls": 13,
+          "lastPage": 1,
+          "status": "checked",
+          "observation": "전제품 목록에 없는 대상 상품을 발견하지 않음.",
+          "checkedAt": "2026-12-06"
+        }
+      ],
+      "unconfirmed": [
+        "허용 국내 판매처의 전체 브랜드 목록",
+        "히알루로닉토너 500ml 국내 단품의 현행 판매 상세"
+      ],
+      "existingAndExcluded": [
+        {
+          "sourceProductId": "46",
+          "id": "listed:f23b33111b77eb3339da0290",
+          "reason": "동일 180g 검색 등록 유지."
+        },
+        {
+          "sourceProductId": "121",
+          "id": "listed:c517baa267484c556c46b109",
+          "reason": "동일 클렌징밀크 검색 등록 유지."
+        },
+        {
+          "sourceProductIds": [
+            "61",
+            "68"
+          ],
+          "reason": "동일 본품의 2개·3개 구성."
+        },
+        {
+          "sourceProductId": "118",
+          "reason": "공식 사용방법에 세안 후 쓰는 각질관리 필링젤로 표기."
+        },
+        {
+          "sourceProductIds": [
+            "47",
+            "113",
+            "119",
+            "120",
+            "122"
+          ],
+          "reason": "헤어, 여성청결제, 왁싱 후 스크럽, 머드팩 등 범위 밖."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:9e13d6da74dff6f5742df",
+          "name": "뷰티레시피 리틀머메이드 디스 이즈 프린세스 클렌징워터",
+          "brand": "뷰티레시피",
+          "brandAlias": "BeautyRecipe",
+          "category": "cleanser",
+          "volume": "500ml",
+          "listingUrl": "https://brecipe.com/product/detail.html?product_no=42",
+          "sourceProductId": "42",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "awaiting_ci",
+          "pr": 650,
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+        },
+        {
+          "id": "listed:98be3241e286a6d0d8d71",
+          "name": "뷰티레시피 리틀머메이드 디스 이즈 프린세스 클렌징오일",
+          "brand": "뷰티레시피",
+          "brandAlias": "BeautyRecipe",
+          "category": "cleanser",
+          "volume": "300ml",
+          "listingUrl": "https://brecipe.com/product/detail.html?product_no=112",
+          "sourceProductId": "112",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "awaiting_ci",
+          "pr": 650,
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+        },
+        {
+          "id": "listed:13584a35bd6e2234b57b6",
+          "name": "뷰티레시피 스노우화이트 멜라스탑 화이트닝크림",
+          "brand": "뷰티레시피",
+          "brandAlias": "BeautyRecipe",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://brecipe.com/product/detail.html?product_no=83",
+          "sourceProductId": "83",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "awaiting_ci",
+          "pr": 650,
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+        },
+        {
+          "id": "listed:97a7e59a27094284faf92",
+          "name": "뷰티레시피 네버우드 펩타이드 앤 시카 리페어 크림",
+          "brand": "뷰티레시피",
+          "brandAlias": "BeautyRecipe",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://brecipe.com/product/detail.html?product_no=116",
+          "sourceProductId": "116",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "awaiting_ci",
+          "pr": 650,
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "리틀머메이드 히알루로닉토너 500ml",
+          "category": "toner",
+          "sourceUrl": "https://www.hwahae.co.kr/goods/6373",
+          "sourceProductId": "6373",
+          "checkedAt": "2026-12-06",
+          "status": "search_lead_only",
+          "nextAction": "공식 상세 또는 허용 국내 판매처 단품 상세 대조."
+        }
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "id": "listed:13584a35bd6e2234b57b6",
+          "sourceProductId": "83",
+          "sourceUrl": "https://brecipe.com/product/detail.html?product_no=83",
+          "market": "KR",
+          "version": "국내 공식 80ml 본품",
+          "checkedAt": "2026-12-06",
+          "status": "official_disclosure_text_needs_review",
+          "registration": "awaiting_search_ci",
+          "observation": "공식 상세 80ml 법정 고시에 ‘부틸렌글라이콜 사이클로헥사실록세인’이 쉼표 없이 이어서 표기됨.",
+          "nextAction": "검색 등록 이후 국내 동일 80ml 포장 또는 책임판매업자 고시로 표기 확인."
+        }
+      ]
+    },
+    "불독": {
+      "brand": "불독",
+      "aliases": [
+        "BULLDOG",
+        "Bulldog"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06",
+      "categories": {
+        "cleanser": "올리브영 오리지널 페이스워시 150ml 기존 검색 ID 확인. 센시티브 150ml는 현재 국내 단품 상세 미확인.",
+        "toner": "올리브영 스킨케어 필터 확인. 동적 목록 전수 미확인.",
+        "serum": "올리브영 스킨케어 필터 확인. 동적 목록 전수 미확인.",
+        "moisturizer": "오리지널 100ml 기존 ID 확인. 센시티브 단품 장기 판매 상태 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000774",
+          "httpStatus": 200,
+          "scope": "올리브영 브랜드관",
+          "lastPage": null,
+          "status": "partial",
+          "observation": "공개 응답 추천상품 3건은 면도기·면도날·쉐이브젤. 스킨케어·클렌징 필터 확인, 동적 전체 목록 끝 미확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000101749",
+          "sourceProductId": "A000000101749",
+          "id": "listed:9d3462154718e2f96c208f99",
+          "status": "existing"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000007088",
+          "sourceProductId": "A000000007088",
+          "id": "listed:6bb29e17daddb572c83089c2",
+          "status": "existing"
+        },
+        {
+          "url": "https://m.ssfshop.com/BULLDOG/main?brandShopNo=BDMA28AX6&brndShopId=RTBUL",
+          "scope": "대체 브랜드관 단서",
+          "lastPage": null,
+          "status": "redirected_to_store_home"
+        },
+        {
+          "url": "https://www.ssfshop.com/BULLDOG/GR6F25032198336/good?brandShopNo=&brndShopId=&dspCtgryNo=SFMA45A12A01",
+          "scope": "센서티브 모이스처라이저 100ml",
+          "status": "seller_listing_unavailable",
+          "observation": "현재 판매중인 상품이 아니라는 판매처 응답. 국내 단종·일시품절 미확인."
+        }
+      ],
+      "unconfirmed": [
+        "국내 공식몰·수입사몰 전체 및 공개 사이트맵",
+        "올리브영 동적 전체상품과 네 제품군 끝쪽"
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "name": "불독 센시티브 모이스처라이저 100ml",
+          "category": "moisturizer",
+          "sourceProductId": "A000000208871",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208871",
+          "status": "domestic_status_unverified",
+          "checkedAt": "2026-12-06",
+          "nextAction": "독립 공개 국내 상품 상세에서 현행 본품 또는 일시품절 확인."
+        },
+        {
+          "name": "불독 센시티브 페이스 워시 150ml",
+          "category": "cleanser",
+          "sourceUrl": "https://www.glowpick.com/brands/391?cate1Id=19&monthTerm=24",
+          "status": "search_lead_only",
+          "checkedAt": "2026-12-06",
+          "nextAction": "공식 수입사 또는 허용 국내 판매처의 단품 상세 확인."
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T10:52:22Z",
+    "checkedAt": "2026-12-06T12:46:49Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-    "newlyMerged": 1,
+    "mainCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+    "newlyMerged": 0,
     "productionVerified": 1,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 645,
-    "newPrHead": "9d5c85aeef77de42a4f55522086653fe76048420",
-    "newPrStatus": "passed_and_merged",
-    "newlySubmitted": 1,
+    "newPr": 650,
+    "newPrHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+    "newPrStatus": "awaiting_ci",
+    "newlySubmitted": 4,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
     "otherPendingPrs": [],
@@ -49171,7 +49453,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T10:52:22Z",
+    "aliasCheckedAt": "2026-12-06T12:46:49Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -49677,7 +49959,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T10:52:22Z",
+    "lastProductionRequestCheckAt": "2026-12-06T12:46:49Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "cd3d50f555fb4f525f05c4694560af862d54729a",
@@ -49696,9 +49978,9 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T10:52:22Z",
+      "checkedAt": "2026-12-06T12:46:49Z",
       "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "latestMain": "cd3d50f555fb4f525f05c4694560af862d54729a",
+      "latestMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
       "currentlyOperatingActiveFormulaCount": 363,
       "previousOperatingFormulaGap": 120,
       "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49730,14 +50012,14 @@
       "totalChecked": 5
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T10:52:22Z",
+      "checkedAt": "2026-12-06T12:46:49Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "cd3d50f555fb4f525f05c4694560af862d54729a",
+      "latestSeenMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "status": "same_operating_window_and_six_hour_wait",
       "latestProductionRequest": {
@@ -49749,10 +50031,10 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-        "runId": 47640641376,
-        "status": "in_progress",
-        "conclusion": null
+        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+        "runId": 47645817286,
+        "status": "completed",
+        "conclusion": "success"
       },
       "latestValidatedMain": {
         "commit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
@@ -49774,9 +50056,9 @@
         "combinedLocalBuild": "success"
       },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T10:52:22Z",
+        "checkedAt": "2026-12-06T12:46:49Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "cd3d50f555fb4f525f05c4694560af862d54729a",
+        "latestMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 120,
         "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49805,14 +50087,14 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T10:52:22Z",
+      "checkedAt": "2026-12-06T12:46:49Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "cd3d50f555fb4f525f05c4694560af862d54729a",
+      "latestSeenMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "status": "same_operating_window_and_six_hour_wait",
       "latestProductionRequest": {
@@ -49824,10 +50106,10 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-        "runId": 47640641376,
-        "status": "in_progress",
-        "conclusion": null
+        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+        "runId": 47645817286,
+        "status": "completed",
+        "conclusion": "success"
       },
       "latestValidatedMain": {
         "commit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
@@ -49849,9 +50131,9 @@
         "combinedLocalBuild": "success"
       },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T10:52:22Z",
+        "checkedAt": "2026-12-06T12:46:49Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "cd3d50f555fb4f525f05c4694560af862d54729a",
+        "latestMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 120,
         "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49910,8 +50192,8 @@
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
     },
-    "newPrValidationRunId": 47639996009,
-    "newPrMergeCommit": "cd3d50f555fb4f525f05c4694560af862d54729a"
+    "newPrValidationRunId": 47650987117,
+    "newPrMergeCommit": null
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -49919,41 +50201,41 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "보나쥬르"
+      "불독",
+      "뷰티레시피"
     ],
     "revisitedBrands": [
-      "비오투름",
-      "미닉"
+      "비오투름"
     ],
-    "newCandidates": 1,
-    "eligibleCandidates": 1,
-    "identityPending": 0,
-    "pr": 645,
-    "ciStatus": "passed_and_merged",
-    "merged": 1,
-    "mergedByPr": {
-      "645": 1
-    },
-    "production": 0,
-    "nextBrandKey": "불독",
-    "checkedPercent": 37.7,
-    "checkedQueueCommit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-    "blockedSources": [
+    "revisitSources": [
       {
-        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003788",
-        "scope": "국내 올리브영 브랜드관",
-        "status": "partial",
-        "httpStatus": 200,
-        "lastPage": null,
-        "directObservedGoods": [
-          "A000000162589",
-          "A000000258379"
-        ],
-        "unconfirmed": "공개 응답의 추천상품 2개는 검색 등록 본품과 같음. 동적 전체 목록의 마지막 페이지 미확인."
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "status": "public_list_reconfirmed",
+        "newCandidates": 0
       }
     ],
-    "localSearchTestCount": 11,
-    "validationRunId": 47639996009,
-    "lastMergeCommit": "cd3d50f555fb4f525f05c4694560af862d54729a"
+    "newCandidates": 4,
+    "eligibleCandidates": 4,
+    "identityPending": 3,
+    "pr": 650,
+    "ciStatus": "awaiting_ci",
+    "merged": 0,
+    "mergedByPr": {},
+    "production": 0,
+    "nextBrandKey": "브리올옴므",
+    "checkedPercent": 38.1,
+    "checkedQueueCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+    "blockedSources": [
+      {
+        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000774",
+        "reason": "올리브영 브랜드관 동적 전체 목록 마지막 페이지 미확인"
+      },
+      {
+        "url": "https://m.ssfshop.com/BULLDOG/main?brandShopNo=BDMA28AX6&brndShopId=RTBUL",
+        "reason": "SSF 브랜드관 홈페이지 리디렉션"
+      }
+    ],
+    "localSearchTestCount": 29,
+    "validationRunId": 47650987117
   }
 }
