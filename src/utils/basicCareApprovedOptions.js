@@ -87,6 +87,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(!hash||hash!==r.formulaHash)continue;
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
+  if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts)))continue;
   const fact=k=>resolvedFacts.facts[k]?.value??null;
   const directions=fact('useDirections');
   if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
