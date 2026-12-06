@@ -23,6 +23,7 @@ export async function proposeBasicCareApprovals({registry,formulas,evidenceById,
   if(specialName.test(f.name)){stop('special_use_needs_separate_policy');continue;}
   const hash=fingerprint(f),e=evidenceById[id];
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
+  if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)){stop(resolvedFacts.reason);continue;}
   const fact=k=>resolvedFacts.facts[k]??null;
   const face=fact('facialUse'),directions=fact('useDirections'),role=fact('role');
   const missing=[];
@@ -35,9 +36,9 @@ export async function proposeBasicCareApprovals({registry,formulas,evidenceById,
   // positive declaration just because a product name suggests a format.
   const review=categoryReviews[id];
   if(f.category!=='moisturizer'&&(!review||review.lookupId!==id||review.formulaHash!==hash||review.sourceUrl!==f.sourceUrl||!current(review.reviewedAt,now)||review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||typeof review.reviewNote!=='string'||!review.reviewNote.trim()))missing.push('explicit_category_safety_review');
-  if(missing.length){needsEvidence.push({lookupId:id,formulaHash:hash,category:f.category,missing,alternateReason:resolvedFacts.reason});continue;}
+  if(missing.length){needsEvidence.push({lookupId:id,formulaHash:hash,category:f.category,missing,alternateReason:resolvedFacts.reason,evidenceGrades:Object.fromEntries(Object.entries(resolvedFacts.graded.fields).map(([key,values])=>[key,[...new Set(values.map(x=>x.tier))]]))});continue;}
   const checkedAt=[face.checkedAt,directions.checkedAt,role.checkedAt].sort((a,b)=>date(b)-date(a))[0];
-  const candidate={lookupId:id,formulaHash:hash,status:'reviewed_basic',name:f.name,volume:f.volume,sourceUrl:f.sourceUrl,checkedAt,sourceClass:resolvedFacts.alternateUsed?'reviewed_domestic_alternate_sources':'official_domestic_product_page',manufacturerPurpose:role.quote,...(resolvedFacts.alternateUsed?{evidenceSources:factContract.basicCareFactProvenance(resolvedFacts.facts)}:{}),hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false,scope,limitations:'공식 용도·사용법과 현행 처방에 근거한 제한적 일반 건조 피부 기본관리. 측정된 사용감·개인 내약성 및 임상 효능 보장 없음.',...(f.category!=='moisturizer'?{categoryReview:{...review}}:{})};
+  const candidate={lookupId:id,formulaHash:hash,status:'reviewed_basic',name:f.name,volume:f.volume,sourceUrl:f.sourceUrl,checkedAt,sourceClass:resolvedFacts.alternateUsed?'reviewed_domestic_alternate_sources':'official_domestic_product_page',manufacturerPurpose:role.quote,...(resolvedFacts.alternateUsed?{evidenceSources:factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)}:{}),hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false,scope,limitations:'공식 용도·사용법과 현행 처방에 근거한 제한적 일반 건조 피부 기본관리. 측정된 사용감·개인 내약성 및 임상 효능 보장 없음.',...(f.category!=='moisturizer'?{categoryReview:{...review}}:{})};
   const trial=await select([...records,...added,candidate]);
   const selected=trial.find(x=>x.id===id&&x.formulaHash===hash&&x.hydrationLevel===null&&x.texture===null&&x.tolerability==='unconfirmed'&&x.sensitivitySafe===false);
   if(!selected){stop('runtime_eligibility_rejected');continue;}
