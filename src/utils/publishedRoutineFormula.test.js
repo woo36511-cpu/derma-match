@@ -710,6 +710,9 @@ verifiedFixtureEach([
   ["lookup:avca:245", "serum", "100ml", 22, "레티놀"],
   ["lookup:avca:246", "serum", "100ml", 41, "에스에이치-폴리펩타이드-3"],
   ["lookup:avca:254", "moisturizer", "100ml", 48, "하이드록시시트로넬알"],
+  ["lookup:avca:257", "toner", "1000ml", 30, "캐모마일꽃추출물"],
+  ["lookup:avca:260", "serum", "8g", 32, "리모넨"],
+  ["lookup:avca:261", "cleanser", "500ml", 26, "당느릅나무뿌리추출물"],
 ])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
