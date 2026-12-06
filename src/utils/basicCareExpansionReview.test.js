@@ -157,7 +157,9 @@ test("runtime review audit preserves actual approved options and excludes same-f
  for(const p of live){expect(basic.records.some(r=>r.lookupId===p.id&&r.status==="reviewed_basic")).toBe(true);expect(p.hydrationLevel).toBeNull();expect(p.tolerability).toBe("unconfirmed");}
  const candidates=Object.entries(formulas).filter(([,f])=>categories.includes(f.category)).map(([id,f])=>actual(id,f));
  const alternate=candidates.find(r=>r.id==="lookup:bioderma:1503");
- if(alternate&&sameApprovedBasicFormula(alternate.id,formulas[alternate.id]))expect(alternate.blocked).toContain("existing_basic_formula_other_pack");
+ expect(alternate).toBeDefined();
+ expect(sameApprovedBasicFormula(alternate.id,formulas[alternate.id])).toBe(true);
+ expect(alternate.blocked).toContain("existing_basic_formula_other_pack");
  const queueBySlot=Object.fromEntries(Object.keys(basicCareScopeBySlot).map(slot=>[slot,candidates.filter(r=>r.category===(slot==="cream"?"moisturizer":slot)&&r.status==="needs_evidence").sort((a,b)=>a.missing.length-b.missing.length||a.id.localeCompare(b.id)).slice(0,5)]));
  console.log("BASIC_CARE_RUNTIME_READINESS "+JSON.stringify({actualReviewedIds:live.map(x=>x.id),queueBySlot,approvalEffect:"none",productionEffect:"none"}));
 });
