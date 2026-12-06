@@ -13,12 +13,24 @@ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json
 const previous=n=>JSON.parse(execFileSync('git',['show',baseline+':src/data/'+n+'.json'],{encoding:'utf8',maxBuffer:50*1024*1024}));
 test('serial integration exact baseline and actual evaluator, only two new facts',async()=>{
  const [base,expansion,formulas,approvals,current]=await Promise.all(['routineLookupProducts','routineLookupExpansion','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence'].map(read));
- const old=previous('catalogQualificationEvidence');
- assert.deepEqual(base,previous('routineLookupProducts'));
- assert.deepEqual(expansion,previous('routineLookupExpansion'));
- assert.deepEqual(formulas,previous('verifiedRoutineFormulas'));
- assert.deepEqual(approvals,previous('catalogRecommendationApprovals'));
+ const eventBase=previous('catalogQualificationEvidence');
  const rows=JSON.parse(await readFile(new URL('./evidence-batches/20261206-0250-numbuzin24.json',import.meta.url),'utf8'));
+ // An unrelated later evidence PR must not be mistaken for the original
+ // Numbuzin24 integration. Preserve the historical row exactly, then replay
+ // only that row against the current catalog with other additions retained.
+ // The original-integration path still checks the complete exact base delta.
+ const alreadyPublished=Object.hasOwn(eventBase,id);
+ let old=eventBase;
+ if(alreadyPublished){
+   assert.deepEqual(eventBase[id],rows[id]);
+   assert.deepEqual(current[id],eventBase[id]);
+   old=Object.fromEntries(Object.entries(current).filter(([key])=>key!==id));
+ }else{
+   assert.deepEqual(base,previous('routineLookupProducts'));
+   assert.deepEqual(expansion,previous('routineLookupExpansion'));
+   assert.deepEqual(formulas,previous('verifiedRoutineFormulas'));
+   assert.deepEqual(approvals,previous('catalogRecommendationApprovals'));
+ }
  assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
  const listings=qualificationListings(base,expansion), scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  assert.deepEqual(extractAdditions(old,current,[id]),rows);
