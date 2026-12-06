@@ -5,7 +5,7 @@ import recheckArchive from "../data/formulaRecheckArchive.json";
 import { qualifyCatalogProducts } from "./catalogQualification";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRoutineReview";
-import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
+import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
 
 // Keep exact historical fixture assertions, but never treat a review-only record as live evidence.
@@ -601,6 +601,16 @@ test.each([
   expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
   expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["lookup:ariul:219", "30매"],
+  ["lookup:ariul:335", "60매"],
+])("keeps sheet-count search available for %s after confirming the contents size", (id, quantity) => {
+  const product = getRoutineLookupProduct(id);
+  const query = product.name + " " + quantity;
+  expect(exactRoutineLookupProducts(query, product.category)).toContain(product);
+  expect(searchRoutineProducts(query, 12, false, [product.category]).matches).toContain(product);
 });
 
 test.each([

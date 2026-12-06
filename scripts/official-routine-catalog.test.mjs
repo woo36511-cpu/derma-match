@@ -579,6 +579,12 @@ test("directory candidates are published only after their official catalog yield
     run("publish");
     assert.deepEqual(await readPublished(), result);
 
+    const aliases = ["테스트 브랜드 수분 토너 30매"];
+    result.products[0].aliases = aliases;
+    await writeFile(published, JSON.stringify(result));
+    run("publish");
+    assert.deepEqual((await readPublished()).products[0].aliases, aliases);
+
     // Listing title/URL drift must not orphan an exact, verified formula.
     const original = result.products[0];
     await writeFile(verified, JSON.stringify({ [original.id]: {
@@ -609,6 +615,7 @@ test("directory candidates are published only after their official catalog yield
     await writeReview(review);
     run("publish", report);
     assert.equal((await readPublished()).products[0].volume, "120ml");
+    assert.equal((await readPublished()).products[0].aliases, undefined);
 
     await writeFile(sitemap, '<urlset><url><loc>https://fixturebrand.com/product/워터-선크림-50ml/4/</loc></url></urlset>');
     run("sync");
