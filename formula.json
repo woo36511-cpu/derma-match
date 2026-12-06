@@ -2083,10 +2083,6 @@
       "formulaChanged": false
     },
     "lookup:bioderma:1306": {
-      "name": "바이오더마 센시비오 H2O AR",
-      "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1306",
-      "volume": "250ml",
-      "attemptedAt": "2026-12-06T07:45:45.109Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -2107,6 +2103,8 @@
         "시트릭애씨드"
       ],
       "hash": "dbec82e248369c9e8c725c65c5e6adca11cc1f44e68f81434c6f52761c3a10e5",
+      "declarationState": "single",
+      "observedIngredientHash": "dbec82e248369c9e8c725c65c5e6adca11cc1f44e68f81434c6f52761c3a10e5",
       "ingredientSignals": [],
       "productFitReview": {
         "texture": {
@@ -2127,6 +2125,11 @@
           "concentrationStatus": "unconfirmed"
         }
       },
+      "name": "바이오더마 센시비오 H2O AR",
+      "volume": "250ml",
+      "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1306",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
+      "formulaGuardVersion": 1,
       "lastFormulaHash": "dbec82e248369c9e8c725c65c5e6adca11cc1f44e68f81434c6f52761c3a10e5",
       "formulaChanged": false
     },
@@ -5889,7 +5892,7 @@
       "name": "에스트라 테라크네 수딩크림",
       "volume": "60ml",
       "officialUrl": "https://www.aestura.com/web/product/view.do?prdSeq=1012",
-      "attemptedAt": "2026-12-06T12:00:53.475Z",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "bced793177269404639e8698b47f6ad0cd51aa4902ecfbba9af29b18ebd86ba6",
       "formulaChanged": false
@@ -14167,13 +14170,15 @@
       "formulaChanged": false
     },
     "lookup:illiyoon:168": {
-      "name": "일리윤 울트라 리페어 로션",
-      "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A1%9C%EC%85%98-528ml/168/",
-      "volume": "528ml",
-      "attemptedAt": "2026-12-06T01:30:22.452Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "일리윤 울트라 리페어 로션",
+      "volume": "528ml",
+      "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A1%9C%EC%85%98-528ml/168/",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:illiyoon:169": {
@@ -20265,13 +20270,16 @@
       "formulaChanged": false
     },
     "lookup:medipeel:3475": {
-      "name": "메디필 히알루론산 레이어 물톡스 토너",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=3475",
-      "volume": "300ml",
-      "attemptedAt": "2026-12-06T01:30:22.452Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_mismatch",
-      "retryAction": "verify_exact_sku",
+      "retryAction": "reverify_current_label",
+      "declarationState": "absent",
+      "unresolvedSince": "2026-12-06T13:30:37.840Z",
+      "name": "메디필 히알루론산 레이어 물톡스 토너",
+      "volume": "300ml",
+      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=3475",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:medipeel:3592": {
@@ -23652,7 +23660,7 @@
       "name": "넘버즈인 1번 말끔 순삭 클렌징오일",
       "volume": "200ml",
       "officialUrl": "https://numbuzin.com/product/1%EB%B2%88-%EB%A7%90%EB%81%94-%EC%88%9C%EC%82%AD-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-200ml/20/",
-      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "98a5c0444b366a0e39563aeab83fbd361160c0e6f18aa046f3479678d48662b0",
       "formulaChanged": false
@@ -41971,7 +41979,7 @@
       "name": "아브카 링클 케어 콜라겐 앰플",
       "volume": "100ml",
       "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%A7%81%ED%81%B4-%EC%BC%80%EC%96%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%95%B0%ED%94%8C-100ml/235/",
-      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "29ab93f802e5ff438a6b1983a8f092358ff36960e44dcbd879a716b3b7a9f7b6",
       "formulaChanged": false
@@ -45117,10 +45125,6 @@
       "formulaChanged": false
     },
     "lookup:mediheal:617": {
-      "name": "메디힐 티트리 진정 장벽 앰플",
-      "officialUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%9E%A5%EB%B2%BD-%EC%95%B0%ED%94%8C-50ml/617/",
-      "volume": "50ml",
-      "attemptedAt": "2026-12-06T09:15:18.586Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -45165,6 +45169,8 @@
         "치자추출물"
       ],
       "hash": "c2160dbf36a196eed874fe0cc67070fcf8359e62f3975264f09d8eb102b2c342",
+      "declarationState": "single",
+      "observedIngredientHash": "c2160dbf36a196eed874fe0cc67070fcf8359e62f3975264f09d8eb102b2c342",
       "ingredientSignals": [
         {
           "ingredient": "판테놀",
@@ -45222,6 +45228,11 @@
           "concentrationStatus": "unconfirmed"
         }
       },
+      "name": "메디힐 티트리 진정 장벽 앰플",
+      "volume": "50ml",
+      "officialUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%9E%A5%EB%B2%BD-%EC%95%B0%ED%94%8C-50ml/617/",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
+      "formulaGuardVersion": 1,
       "lastFormulaHash": "c2160dbf36a196eed874fe0cc67070fcf8359e62f3975264f09d8eb102b2c342",
       "formulaChanged": false
     },
@@ -46915,13 +46926,15 @@
       "formulaChanged": false
     },
     "lookup:fraijour:195": {
-      "name": "프레쥬 프로 모이스처 버블 클렌저",
-      "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%ED%94%84%EB%A1%9C-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80-200g/195/",
-      "volume": "200g",
-      "attemptedAt": "2026-12-06T01:30:22.452Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "프레쥬 프로 모이스처 버블 클렌저",
+      "volume": "200g",
+      "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%ED%94%84%EB%A1%9C-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80-200g/195/",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:fraijour:198": {
@@ -47407,7 +47420,7 @@
       "name": "아리얼 콤부차 퍼밍 앰플",
       "volume": "50ml",
       "officialUrl": "https://ariul.co.kr/product/%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%8D%BC%EB%B0%8D-%EC%95%B0%ED%94%8C-50-ml/525/",
-      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ebd04fec9f11bd7ab537a82aac79e1a80ee299051c240423e7613bc0d0542a18",
       "formulaChanged": false
@@ -47710,7 +47723,7 @@
       "name": "페보니아 히알루로닉 애시드 하이드라 세럼",
       "volume": "15ml",
       "officialUrl": "https://pevoniahomecare.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%95%A0%EC%8B%9C%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%84%B8%EB%9F%BC-15ml/616/",
-      "attemptedAt": "2026-12-06T10:36:06.205Z",
+      "attemptedAt": "2026-12-06T13:30:37.840Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "f8ae26a2a9a436a1a9df3622b475a1f939629acdbe10d5c7b864186dda62c807",
       "formulaChanged": false
@@ -50337,19 +50350,16 @@
   },
   "resume": {
     "remaining": [
-      "lookup:fraijour:195",
       "lookup:graymelin:551",
       "lookup:heimish:50",
       "lookup:heimish:70",
       "lookup:heimish:71",
       "lookup:heimish:72",
-      "lookup:illiyoon:168",
       "lookup:illiyoon:169",
       "lookup:illiyoon:170",
       "lookup:illiyoon:171",
       "lookup:illiyoon:174",
       "lookup:leaders:1514",
-      "lookup:medipeel:3475",
       "lookup:medipeel:3744",
       "lookup:medipeel:4056",
       "lookup:medipeel:4077",
@@ -50364,7 +50374,6 @@
       "lookup:torriden:467",
       "lookup:tyf:47",
       "lookup:banila:885",
-      "lookup:bioderma:1306",
       "lookup:bioderma:1329",
       "lookup:bioderma:1330",
       "lookup:bioderma:1332",
@@ -50375,11 +50384,8 @@
       "lookup:bioderma:1262",
       "lookup:bioderma:1263",
       "lookup:bioderma:1267",
-      "lookup:mediheal:617",
-      "lookup:ariul:525",
       "lookup:ariul:579",
       "lookup:ariul:586",
-      "lookup:avca:235",
       "lookup:avca:236",
       "lookup:avca:237",
       "lookup:avca:238",
@@ -50405,7 +50411,6 @@
       "lookup:mediheal:1854",
       "lookup:mediheal:1855",
       "lookup:mediheal:1861",
-      "lookup:numbuzin:20",
       "lookup:numbuzin:24",
       "lookup:numbuzin:25",
       "lookup:numbuzin:26",
@@ -50414,9 +50419,7 @@
       "lookup:numbuzin:51",
       "lookup:numbuzin:53",
       "lookup:numbuzin:59",
-      "lookup:pevonia:616",
       "lookup:pevonia:697",
-      "lookup:aestura:1012",
       "lookup:aestura:1111",
       "lookup:aprilskin:1009",
       "lookup:aprilskin:1014",
