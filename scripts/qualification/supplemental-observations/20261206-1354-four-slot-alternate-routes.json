@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "80006cfb0511e0aef0342569afe8799a20ddeeaa",
+  "checkedAt": "2026-12-06",
+  "formulaBlob": "f5cd3bc771127892bec63792044f4db59f84bb2c",
+  "evidenceBlob": "cb0d0496d427f1da529dcd3ee4212444152d6d40",
+  "evaluator": {
+    "run": 47608726332,
+    "head": "070be89fee073608ca62f317ea729def005be837",
+    "artifact": 15970720919,
+    "strictCounts": {
+      "hold": 242,
+      "excluded": 1,
+      "existing_reviewed": 21,
+      "ready_for_integration": 0
+    },
+    "strictGaps": {
+      "tolerability_review_incomplete": 241,
+      "texture_fit_unconfirmed": 240,
+      "hydration_and_finish_fit": 218,
+      "adult_face_use_unconfirmed": 206,
+      "official_basic_role_unconfirmed": 178,
+      "usage_unconfirmed": 167,
+      "ingredient_caution_review": 74,
+      "post_rinse_comfort_unconfirmed": 72,
+      "existing_recheck_hold_requires_explicit_resolution": 11
+    },
+    "qualificationInputChangesInPr625": false,
+    "basicPolicyExperiment": {
+      "pr": 625,
+      "run": 47608726374,
+      "artifact": 15970391530,
+      "added": 1,
+      "needsEvidence": 136,
+      "blocked": 67,
+      "queue": {
+        "cleanser": 51,
+        "toner": 14,
+        "serum": 31,
+        "moisturizer": 40
+      },
+      "approvalEffect": "proposal_only; not counted as new this run"
+    }
+  },
+  "records": {
+    "lookup:beplain:43": {
+      "formulaHash": "b9ddf371e8783260059bd397a9e73df611bea642dc0513c3b3273b1e3311d62b",
+      "attempts": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000871963159&salestrNo=6005&siteNo=7024",
+          "sourceClass": "retailer_metadata",
+          "finding": "160ml 1+1 판매처 분류에 얼굴 사용 부위 명시. 위탁판매자 직접 등록 정보이며 표시 처방은 상세 참조만 있어 동일 국내 처방 및 제조사 제공 문구인지 미확인. 얼굴용도 보조 관찰만."
+        },
+        {
+          "url": "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&fasterDeliveryYn=false&fromBottomLayer=true&goodsCode=4477954937&isNew=true",
+          "sourceClass": "retailer_disclosure",
+          "finding": "160ml+40ml 구성 고시에 한국콜마/모먼츠컴퍼니, 기존 검수 37개 표시 성분 배열 일치. 기존 세안법과 중복, 명시 얼굴 용도 및 내약성 정보 없음. 두 판매자 자료를 하나의 제조사 근거로 합치지 않음."
+        }
+      ],
+      "remaining": [
+        "official_face_use",
+        "explicit_category_safety_review",
+        "에탄올 주의·세안 후 당김"
+      ],
+      "next": "160ml 본사 상세 이미지의 명시적 얼굴 적용 및 세안 후 당김 시험 정보 확인; 이미 확보한 거품/헹굼 문구 반복 조사 금지.",
+      "contact": "1644-3228",
+      "lookupId": "lookup:beplain:43",
+      "name": "비플레인 녹두 약산성 클렌징폼",
+      "volume": "160ml",
+      "canonicalUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=43",
+      "checkedAt": "2026-12-06",
+      "approvalEffect": "none",
+      "inquiryStatus": "자료 요청 대기; 외부 발송 없음"
+    },
+    "lookup:bioderma:1272": {
+      "formulaHash": "78e5c25e8cdbc5c1df4d1b84db8152e9617ed685c1db5d174f59ec58b3619c9d",
+      "attempts": [
+        {
+          "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=104508000016",
+          "sourceClass": "retailer_search_snapshot",
+          "finding": "500ml, 상품 참조번호 3701129805053 및 수분 장벽 관련 토너 홍보 문구 확인. 직접 열기 실패. 면세점 상품과 국내 책임판매업자 SKU의 처방 동일성/설명 작성 주체 미확인. 사용감 집계·후기 사용 안 함."
+        }
+      ],
+      "remaining": [
+        "official_face_use",
+        "official_basic_role",
+        "explicit_category_safety_review",
+        "향료 주의"
+      ],
+      "next": "동일 국내 SKU의 라벨 바코드와 면세점 참조번호 대조, 공식 수분 역할·얼굴 적용 확인. 직접 열기 실패 URL 반복 금지.",
+      "contact": "02-523-7676",
+      "lookupId": "lookup:bioderma:1272",
+      "name": "바이오더마 하이드라비오 토너",
+      "volume": "500ml",
+      "canonicalUrl": "https://naosmall.kr/product/detail.html?product_no=1272",
+      "checkedAt": "2026-12-06",
+      "approvalEffect": "none",
+      "inquiryStatus": "자료 요청 대기; 외부 발송 없음"
+    },
+    "lookup:mediheal:502": {
+      "formulaHash": "7244fbed3f1378334a9706fa14f0b7431a9fd9fb94658b2e6daf9fca51e7d598",
+      "attempts": [
+        {
+          "url": "https://medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-%EC%95%B0%ED%94%8C-50ml/502/category/213/display/1/",
+          "sourceClass": "official_detail_image_discovery",
+          "finding": "검색 제공 본문에서 티트리카밍 모이스처앰플 상세 이미지 21장 표기 확인. 직접 열기/찾기에서는 해당 이미지 링크 미노출. 기존 공식 사용법·성분표만 동일, 신규 사실 없음. 후기 접근 제한 준수."
+        },
+        {
+          "url": "https://www.medihealshop.com/product/detail.html?product_no=617",
+          "sourceClass": "official_other_sku",
+          "finding": "유사 티트리 진정 장벽 앰플 50ml는 코스맥스 제조·티트리잎오일 800ppm으로 502 한국콜마 10ppm 처방과 명백히 다름. 617 자료 전용 금지."
+        }
+      ],
+      "remaining": [
+        "official_face_use",
+        "official_basic_role",
+        "explicit_category_safety_review",
+        "티트리잎오일·4-터피네올 주의"
+      ],
+      "next": "502 상세 원본 이미지의 얼굴/보습 역할과 동일 처방 시험 결과 확인; 617과 분리.",
+      "contact": "080-860-8400",
+      "lookupId": "lookup:mediheal:502",
+      "name": "메디힐 더마 앰플 티트리 진정 수분",
+      "volume": "50ml",
+      "canonicalUrl": "https://www.medihealshop.com/product/%EB%8D%94%EB%A7%88-%EC%95%B0%ED%94%8C-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-50ml/502/",
+      "checkedAt": "2026-12-06",
+      "approvalEffect": "none",
+      "inquiryStatus": "자료 요청 대기; 외부 발송 없음"
+    },
+    "lookup:roundlab:200": {
+      "formulaHash": "cd0f5e2ce2a8bdcaeb939792b1d83897620cca41c07751e31cc70d59d132dcee",
+      "attempts": [
+        {
+          "url": "https://roundlab.co.kr/product/%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EB%B6%84-%EC%88%98%EB%94%A9%EC%A0%A4-150ml/200/",
+          "sourceClass": "official_same_sku_alternate_pc",
+          "finding": "200번 150ml 상세의 이미지 직접 링크 확인. 상품정보고시 본문은 미노출."
+        },
+        {
+          "url": "https://ai.esmplus.com/roundlab/LOCAL/B/LSG_B/LSG_B_01.jpg",
+          "sourceClass": "official_linked_detail_image",
+          "finding": "브랜드 공식 상세 연결 이미지 실제 열람. 수분 진정 및 산뜻한 워터젤 홍보 확인. 시험 표·세부 조건은 축소로 판독 불충분. 객관적 보습감/자극도 보장 아님."
+        },
+        {
+          "url": "https://ai.esmplus.com/roundlab/LOCAL/B/LSG_B/LSG_B_03.jpg",
+          "sourceClass": "official_linked_detail_image",
+          "finding": "공식 이미지에서 별도 활용법과 팔에 바르는 사용 예시 확인. 얼굴 사용 원문·시험 세부표·표시 처방은 해상도상 확정하지 않음."
+        },
+        {
+          "url": "https://ai.esmplus.com/roundlab/LOCAL/B/LSG_B/LSG_B_02.gif",
+          "sourceClass": "official_linked_detail_image",
+          "finding": "접근 실패. 반복 열기 금지."
+        },
+        {
+          "url": "https://k-sale.com/kr/round-lab-birch-juice-moisturizing-soothing-gel-150ml.html",
+          "sourceClass": "retailer_claim",
+          "finding": "150ml·기존 검수 32개 표시 성분 배열 일치, 얼굴·바디 겸용과 진정 팩 활용 설명. 자극 지수 0.00 및 독일 시험 30명 주장 있으나 원보고서·시험 조건·현행 처방 시료 동일성 미확인. 특수 팩 활용 별도 범위 검토; 공식 시험 결과로 승격하지 않음."
+        }
+      ],
+      "remaining": [
+        "official_face_use",
+        "official_use_directions",
+        "official_basic_role",
+        "겸용/팩 범위 및 안전성 검토"
+      ],
+      "next": "공식 03 이미지 원문 고해상도와 현행 국내 얼굴 사용법, 팩 겸용 여부 확인 후 분류. 시험 상세 결과와 시료 동일성 요청 대기.",
+      "contact": "070-7717-0675",
+      "lookupId": "lookup:roundlab:200",
+      "name": "라운드랩 자작나무 수분 수딩젤",
+      "volume": "150ml",
+      "canonicalUrl": "https://m.roundlab.co.kr/product/%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EB%B6%84-%EC%88%98%EB%94%A9%EC%A0%A4-150ml/200/",
+      "checkedAt": "2026-12-06",
+      "approvalEffect": "none",
+      "inquiryStatus": "자료 요청 대기; 외부 발송 없음"
+    }
+  },
+  "metrics": {
+    "productsAttempted": 4,
+    "byCategory": {
+      "cleanser": 1,
+      "toner": 1,
+      "serum": 1,
+      "moisturizer": 1
+    },
+    "newStrictFacts": 0,
+    "strictGapsResolved": 0,
+    "newApprovalProposals": 0,
+    "newFormalApprovals": 0,
+    "productionIncreaseVerified": 0,
+    "manufacturerRequestsSent": 0
+  },
+  "notes": [
+    "Existing PR 558/580 evidence rows retained; no duplicate fact collected. Main formula/approval/evidence files unchanged. #625 policy remains unmerged and requires separate approval; CI 4 workflows success, ESLint and production build success.",
+    "Exact latest main strict inputs match #625, but its basic-care proposal uses an experimental slot policy; no main basic-care result is inferred from it. This run did not perform a fresh main-only CI run.",
+    "Source text and images limited to relevant publicly accessible material. No review data stored.",
+    "Previously preserved Fation batch 1021/1022 still not in main; separate reconciliation testing needed before integration. No duplicate batch created."
+  ]
+}
