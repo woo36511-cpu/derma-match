@@ -685,14 +685,18 @@ test.each([
 ])("keeps the Korean Aromatica variant %s independently searchable", (variantId, referenceId) => {
   const variant = getRoutineLookupProduct(variantId);
   const reference = getRoutineLookupProduct(referenceId);
-  const formula = publishedFormulas[variantId];
   expect(exactRoutineLookupProducts(`${variant.name} ${variant.volume}`, variant.category)).toContain(variant);
-  expect(formula.ingredients).toEqual(publishedFormulas[referenceId].ingredients);
-  expect(formula.sourceUrl).not.toBe(reference.officialUrl);
-  expect(readOfficialFormula(null, { ...variant, officialUrl: reference.officialUrl }, Date.parse(formula.checkedAt))).toBeNull();
+  expect(exactRoutineLookupProducts(`${reference.name} ${reference.volume}`, reference.category)).toContain(reference);
+  withVerifiedOrArchivedFixture(variantId, () =>
+    withVerifiedOrArchivedFixture(referenceId, () => {
+      const formula = publishedFormulas[variantId];
+      expect(formula.ingredients).toEqual(publishedFormulas[referenceId].ingredients);
+      expect(formula.sourceUrl).not.toBe(reference.officialUrl);
+      expect(readOfficialFormula(null, { ...variant, officialUrl: reference.officialUrl }, Date.parse(formula.checkedAt))).toBeNull();
+    }));
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:avca:130", "cleanser", "200ml", 20, "병풀추출물"],
   ["lookup:avca:131", "cleanser", "200ml", 42, "포타슘하이알루로네이트"],
   ["lookup:avca:144", "cleanser", "300ml", 24, "제라니올"],
