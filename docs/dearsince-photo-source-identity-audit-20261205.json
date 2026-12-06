@@ -406,5 +406,41 @@
       "reason": "Official product 294 is 150ml x 2 promotional set, not a verified single SKU; old and renewed names also exist. Do not register as single-product source.",
       "publicationAllowed": false
     }
+  },
+  "latestSourceReview20261207": {
+    "checkedAt": "2026-12-07",
+    "sourceRun": 47682954779,
+    "sourceCheckpoint": "9936f22a44fb8fa16e92a9468bd33eaeee602841",
+    "latestMeasured": {
+      "effectiveRows": 8433,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3575,
+      "attempted": 0,
+      "reviewRequired": 339,
+      "hold": 125,
+      "existingAuditCount": 726,
+      "existingHealthy": 171,
+      "existingUnknown": 555
+    },
+    "reviews": [
+      {
+        "id": "listed:4c0325b152494616e4a849",
+        "brand": "보나메두사",
+        "page": "https://www.bonamedusa.com/product/detail.html?product_no=439",
+        "robots": "https://www.bonamedusa.com/robots.txt",
+        "status": "web_reader_unavailable",
+        "nextAction": "Verify official single SKU page and robots using authorized collection environment; do not bypass restrictions."
+      },
+      {
+        "id": "listed:c8b0b4d616a50acd767f55",
+        "brand": "벨플라워",
+        "page": "https://www.bellflowercos.com/product/detail.html?product_no=96",
+        "robots": "https://www.bellflowercos.com/robots.txt",
+        "status": "web_reader_unavailable",
+        "nextAction": "Verify official single SKU page and robots using authorized collection environment; do not bypass restrictions."
+      }
+    ],
+    "publicationAllowed": false,
+    "notes": "No new host or image approval. Reader failures do not prove origin rejection. Latest read-only full publication replay 47678420081 confirmed 466 to 467 map entries; technical readiness is distinct from production publication."
   }
 }
