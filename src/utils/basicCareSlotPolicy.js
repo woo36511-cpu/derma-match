@@ -16,9 +16,9 @@ const cautionSignal=/향료|fragrance|parfum|리모넨|리날룰|시트랄|제�
 const specialClaim=/\b(?:AHA|BHA|PHA|LHA)\b|각질\s*제거|필링|스크럽|딥\s*클렌징|미백|주름\s*개선|여드름|트러블\s*치료|팩\s*사용|팩으로|팩\s*겸용|팩\s*클렌저|팩\s*투\s*폼|스피큘|spicule|리들\s*샷|리무버/iu;
 const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
 const rinseSurfactant=/코코일|라우로일|미리스토일|코카미도프로필베타인|코코베타인|라우릴베타인|글루코사이드|설포석시네이트|이세티오네이트|글루타메이트|타우레이트|설페이트|코코암포|아미노프로필/iu;
-const directionsWater=/물|water/iu;
+const directionsWater=/미온수|온수|물|water/iu;
 const directionsRinse=/헹구|헹굼|헹궈|헹굴|씻어|씻음|씻기|rinse/iu;
-const noRinse=/헹굴\s*필요\s*(?:없|없이)|헹구지\s*(?:않|말)|물\s*없이|씻어내지\s*(?:않|말)|no\s*rinse|without\s*rinsing/iu;
+const noRinse=/헹굴\s*필요\s*(?:없|없이)|헹구지\s*(?:않|말)|(?:물|미온수|온수)\s*없이|씻어내지\s*(?:않|말)|no\s*rinse|without\s*rinsing/iu;
 const cleanIngredient=x=>String(x).normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,"");
 const validDate=(value,now)=>{
  const d=Date.parse(typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)?value+"T00:00:00+09:00":value);
@@ -36,8 +36,19 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
  const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
  if(specialClaim.test(claims))return false;
  if(slot==="cleanser"){
-  if(alternateCleanser.test(formula.name)||!["foam","gel"].includes(review.format)||review.rinseOff!==true||
+  if(!["foam","gel","milk"].includes(review.format)||review.rinseOff!==true||
     !directionsWater.test(directions)||!directionsRinse.test(directions)||noRinse.test(directions)||!formula.ingredients.some(x=>rinseSurfactant.test(x)))return false;
+  if(review.format==="milk"){
+   const proof=review.standaloneEvidence;
+   // A reviewed water-rinse milk is not automatically an oil, remover, or no-rinse cleanser.
+   // Require an explicit same-SKU manufacturer statement that double cleansing is not required.
+   return /클렌징\s*밀크|cleansing\s*milk/iu.test(formula.name)&&!(/클렌징\s*오일|미셀라|클렌징\s*워터|리무버|cleansing\s*(oil|water)|micellar/iu.test(formula.name))&&
+    review.lookupId===record.lookupId&&review.sourceUrl===formula.sourceUrl&&review.standaloneUseConfirmed===true&&
+    proof?.sourceUrl===formula.sourceUrl&&/^https:\/\//.test(proof?.imageUrl??"")&&validDate(proof?.checkedAt,now)&&
+    /이중\s*세안\s*없이|without\s*double\s*cleansing/iu.test(proof?.quote??"")&&
+    !/1차\s*세안\s*(?:전용|후)|2차\s*세안\s*(?:필수|권장)|follow\s*with\s*a\s*second/iu.test(claims);
+  }
+  if(alternateCleanser.test(formula.name))return false;
   return review.format==="foam"?/폼|거품|foam/iu.test(formula.name):/젤|gel/iu.test(formula.name);
  }
  return review.format==="leave_on"&&review.rinseOff===false&&typeof directions==="string"&&directions.trim().length>0&&
