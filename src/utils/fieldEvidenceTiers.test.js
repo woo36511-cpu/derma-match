@@ -17,7 +17,7 @@ test("retailer SKU-only information is distinct from a matching declaration and 
  expect(assess(base)).toMatchObject({accepted:true,tier:"B",link:"product_only",use:"limited_product_description"});
  expect(assess({...base,identity:exact})).toMatchObject({accepted:true,tier:"B",link:"declared_formula_match"});
  for(const change of [{identity:{...identity,volume:"100ml"}},{identity:{...identity,unresolvedConflict:true}},{identity:{...identity,market:"US"}},{directAccessVerified:false},{verification:"pending"},{checkedAt:"2025-01-01"},{formulaHash:"old"},{field:"irritationMeasurement"},{field:"sunProtection"}])expect(assess({...base,...change}).accepted).toBe(false);
- expect(assess({...base,identity:{...exact,observedIngredients:["글리세린","정제수"]}})).toMatchObject({link:"product_only"});
+ expect(assess({...base,identity:{...exact,observedIngredients:["글리세린","정제수"]}})).toMatchObject({accepted:false,reason:"declared_formula_conflict"});
  const s={...base,sourceType:"same_finished_product_study",identity:exact,field:"hydrationMeasurement",value:{measurement:10,unit:"instrument units"},study:{versionVerified:true,versionProofUrl:"https://example.com/version",versionProof:"Fixture batch mapping",institution:"Fixture lab",sampleSize:20,population:"adults",duration:"2 weeks",conditions:"controlled",endpoint:"hydration",method:"instrument",limitations:"fixture"}};
  expect(assess(s)).toMatchObject({tier:"S",use:"endpoint_specific_measurement"});
  expect(assess({...s,study:{...s.study,versionVerified:false}}).accepted).toBe(false);
