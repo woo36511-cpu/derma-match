@@ -684,14 +684,19 @@ test.each([
 });
 
 test.each([
-  ["lookup:avca:130", 20, "병풀추출물"],
-  ["lookup:avca:131", 42, "포타슘하이알루로네이트"],
-])("publishes the official Korean AVCA 200 ml disclosure for %s", (id, count, last) => {
+  ["lookup:avca:130", "cleanser", "200ml", 20, "병풀추출물"],
+  ["lookup:avca:131", "cleanser", "200ml", 42, "포타슘하이알루로네이트"],
+  ["lookup:avca:144", "cleanser", "300ml", 24, "제라니올"],
+  ["lookup:avca:235", "serum", "100ml", 29, "팔미토일펜타펩타이드-4"],
+  ["lookup:avca:236", "serum", "100ml", 31, "포타슘하이알루로네이트"],
+  ["lookup:avca:237", "toner", "1000ml", 23, "마데카식애씨드(0.022ppb)"],
+  ["lookup:avca:238", "toner", "1000ml", 14, "소듐아세틸레이티드하이알루로네이트(500ppb)"],
+])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
   const checkedAt = Date.parse(formula.checkedAt);
-  expect(product).toMatchObject({ id, volume: "200ml", category: "cleanser", officialUrl: formula.sourceUrl });
-  expect(exactRoutineLookupProducts(`${product.name} 200ml`, "cleanser")).toContain(product);
+  expect(product).toMatchObject({ id, volume, category, officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} ${volume}`, category)).toContain(product);
   expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients.at(-1)).toBe(last);
