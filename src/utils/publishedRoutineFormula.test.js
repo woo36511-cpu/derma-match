@@ -644,3 +644,22 @@ test.each([
   expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:aromatica:1146", "100ml", "serum", 6, "정제수", "에틸헥실글리세린"],
+  ["lookup:aromatica:1305", "110g", "cleanser", 13, "코코넛야자오일", "리모넨"],
+  ["lookup:aromatica:1954", "90g", "moisturizer", 41, "정제수", "리보플라빈(1ppb)"],
+])("publishes the exact Korean Aromatica disclosure for %s", (id, volume, category, count, first, last) => {
+  const product = getRoutineLookupProduct(id);
+  const saved = publishedFormulas[id];
+  const checkedAt = Date.parse(saved.checkedAt);
+  expect(product).toMatchObject({ id, volume, category, officialUrl: saved.sourceUrl });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(saved);
+  expect(saved.ingredients).toHaveLength(count);
+  expect(saved.ingredients[0]).toBe(first);
+  expect(saved.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
