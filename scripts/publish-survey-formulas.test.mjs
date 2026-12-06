@@ -4,6 +4,8 @@ import { mkdtemp, readFile, writeFile, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { execFileSync } from "node:child_process";
+import { analyzeOfficialFormula } from "./review-official-catalog-formulas.mjs";
+import { formulaHash } from "./formula-review-safety.mjs";
 
 test("keeps exact Aprilskin public evidence when only the automated identity fields are unreadable", async () => {
   const dir = await mkdtemp(join(tmpdir(), "aprilskin-recheck-"));
@@ -17,7 +19,7 @@ test("keeps exact Aprilskin public evidence when only the automated identity fie
       ingredients: ["정제수", "글리세린", "부틸렌글라이콜", "1,2-헥산다이올", "나이아신아마이드"] };
     const review = { name: product.name, volume: product.volume, officialUrl: product.officialUrl,
       attemptedAt: "2026-12-06T00:00:24Z", status: "full_formula_or_identity_unconfirmed",
-      failureReason: "identity_fields_missing_or_unparseable", formulaChanged: false };
+      failureReason: "identity_fields_missing_or_unparseable", formulaChanged: false, declarationState: "absent" };
     const output = join(dir, "active.json"), report = join(dir, "report.json"), catalog = join(dir, "catalog.json");
     await writeFile(catalog, JSON.stringify({ products: [product] }));
     const publish = async (saved, latest) => {
@@ -28,6 +30,20 @@ test("keeps exact Aprilskin public evidence when only the automated identity fie
       return JSON.parse(await readFile(output, "utf8"))[id];
     };
     assert.deepEqual(await publish(previous, review), previous);
+    assert.deepEqual(await publish(previous, { ...review, declarationState: "single", observedIngredientHash: formulaHash(previous.ingredients) }), previous);
+    assert.deepEqual(await publish(previous, { ...review, status: "official_source_unavailable" }), previous);
+    assert.equal(await publish(previous, { ...review, declarationState: undefined }), undefined);
+    await rm(join(dir, "archive.json"), { force: true });
+    const row = (k,v) => `<tr><th>${k}</th><td>${v}</td></tr>`;
+    const html = `<table>${row("용량","37ml")}${row("전성분",previous.ingredients.join(", "))}${row("전성분","정제수, 글리세린, 판테놀, 베타인, 향료")}</table>`;
+    const conflict = analyzeOfficialFormula(html, { ...product, brand: "에이프릴스킨" });
+    assert.equal(conflict.failureReason, "ingredient_declarations_conflicting");
+    assert.equal(await publish(previous, { ...review, ...conflict }), undefined);
+    await rm(join(dir, "archive.json"), { force: true });
+    assert.equal(await publish(previous, { ...review, status: "formula_analysis_ready_for_review", ingredients: ["정제수","글리세린","판테놀","베타인","향료"], observedIngredientHash: formulaHash(previous.ingredients) }), undefined);
+    await rm(join(dir, "archive.json"), { force: true });
+    assert.equal(await publish(previous, { ...review, status: "formula_analysis_ready_for_review", ingredients: ["정제수","글리세린","판테놀","베타인","향료"] }), undefined);
+    await rm(join(dir, "archive.json"), { force: true });
     assert.equal(await publish(previous, { ...review, failureReason: "identity_fields_conflicting" }), undefined);
     assert.equal(await publish(previous, { ...review, formulaChanged: true }), undefined);
     assert.equal(await publish({ ...previous, evidenceUrl: previous.evidenceUrl.replace("1034", "1009") }, review), undefined);
@@ -40,7 +56,7 @@ test("unconfirmed formula is archived losslessly but never becomes active from a
   const dir=await mkdtemp(join(tmpdir(),"formula-recheck-"));
   try {
     const id="lookup:fixture:987654321", p={id,name:"테스트 토너",category:"toner",volume:"100ml",officialUrl:"https://fixture.example/product/987654321"};
-    const old={name:p.name,category:p.category,volume:p.volume,sourceUrl:p.officialUrl,checkedAt:"2026-12-01T00:00:00Z",ingredients:["정제수","글리세린"]};
+    const old={name:p.name,category:p.category,volume:p.volume,sourceUrl:p.officialUrl,checkedAt:"2026-12-01T00:00:00Z",ingredients:["정제수","글리세린","판테놀","알란토인","부틸렌글라이콜"]};
     const output=join(dir,"active.json"), report=join(dir,"report.json"), catalog=join(dir,"catalog.json"), archive=join(dir,"archive.json");
     const read=async path=>JSON.parse(await readFile(path,"utf8"));
     const setReport=async products=>writeFile(report,JSON.stringify({scope:"ingredient_signals_pending_product_fit_review",products}));
@@ -65,5 +81,17 @@ test("unconfirmed formula is archived losslessly but never becomes active from a
     assert.equal((await read(output))[id].ingredients.length,5);
     assert.equal((await read(archive)).products[id].currentlyActive,true);
     assert.deepEqual((await read(archive)).products[id].versions,first.versions);
+    // An archived baseline is not an authorization to activate a changed formula.
+    await setReport({[id]:{name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:"2026-12-05T02:00:00Z",status:"full_formula_or_identity_unconfirmed",failureReason:"identity_fields_missing_or_unparseable"}});
+    run();
+    assert.equal((await read(output))[id],undefined);
+    await setReport({[id]:{name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:"2026-12-05T03:00:00Z",status:"formula_analysis_ready_for_review",ingredients:["정제수","글리세린","판테놀","알란토인","향료"]}});
+    run();
+    assert.equal((await read(output))[id],undefined);
+    assert.equal((await read(archive)).products[id].latestRecheck.failureReason,"formula_hash_changed");
+    await setReport({[id]:{name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:"2026-12-05T04:00:00Z",status:"official_source_unavailable"}});
+    run();
+    assert.equal((await read(output))[id],undefined);
+    assert.equal((await read(archive)).products[id].latestRecheck.failureReason,"formula_hash_changed");
   } finally { await rm(dir,{recursive:true,force:true}); }
 });

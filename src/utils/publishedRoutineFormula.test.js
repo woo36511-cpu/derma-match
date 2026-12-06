@@ -35,6 +35,7 @@ const verifiedFixtureEach = cases => (title, callback) => {
 };
 
 test("review-only archive is never used by active formula or qualification lookup", () => {
+  const positiveControls = [];
   for (const [id, row] of Object.entries(recheckArchive.products)) {
     expect(row.eligibility).toBe("review_only");
     expect(Object.hasOwn(publishedFormulas, id)).toBe(row.currentlyActive);
@@ -48,7 +49,15 @@ test("review-only archive is never used by active formula or qualification looku
       volume: historical.volume, link: historical.sourceUrl, fullIngredients: historical.ingredients,
       sunProtection: { spf: "50+", pa: "++++" } };
     expect(qualifyCatalogProducts([profile], { products: [product] }, publishedFormulas)).toEqual([]);
+    // A positive control proves rejection is due to the missing active formula,
+    // not a malformed profile or mismatched identity.
+    if (product.name === historical.name && product.category === historical.category &&
+        product.volume === historical.volume && product.officialUrl === historical.sourceUrl &&
+        (!product.sourceMarket || product.sourceMarket === "KR")) {
+      positiveControls.push({ id, count: qualifyCatalogProducts([profile], { products: [product] }, { [id]: historical }).length });
+    }
   }
+  expect(positiveControls.filter(({ count }) => count !== 1)).toEqual([]);
 });
 
 test("exact official formulas inform the user's existing routine without assigning a product-fit score", () => {
@@ -579,7 +588,7 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:aprilskin:1034", "37ml", 48, "serum"],
   ["lookup:aprilskin:1057", "135g", 48, "toner"],
   ["lookup:aprilskin:1316", "250ml", 30, "toner"],
@@ -613,7 +622,7 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [product.category]).matches).toContain(product);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:ariul:219", "57g", "toner", 37, "병풀추출물", "리날룰"],
   ["lookup:ariul:330", "15ml", "serum", 104, "정제수", "벤질살리실레이트"],
   ["lookup:ariul:331", "150ml", "cleanser", 24, "정제수", "향료"],
@@ -645,7 +654,7 @@ test.each([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:aromatica:1146", "100ml", "serum", 6, "정제수", "에틸헥실글리세린"],
   ["lookup:aromatica:1305", "110g", "cleanser", 13, "코코넛야자오일", "리모넨"],
   ["lookup:aromatica:1954", "90g", "moisturizer", 41, "정제수", "리보플라빈(1ppb)"],
@@ -653,6 +662,8 @@ test.each([
   ["lookup:aromatica:2243", "50ml", "moisturizer", 44, "정제수", "리모넨"],
   ["lookup:aromatica:2420", "200ml", "toner", 37, "정제수", "리날룰"],
   ["lookup:aromatica:2421", "150ml", "cleanser", 49, "정제수", "리날룰"],
+  ["lookup:aromatica:2697", "300ml", "serum", 6, "정제수", "에틸헥실글리세린"],
+  ["lookup:aromatica:2730", "150ml", "cleanser", 49, "정제수", "리날룰"],
 ])("publishes the exact Korean Aromatica disclosure for %s", (id, volume, category, count, first, last) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
@@ -665,5 +676,39 @@ test.each([
   expect(saved.ingredients.at(-1)).toBe(last);
   expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
   expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["lookup:aromatica:2697", "lookup:aromatica:1146"],
+  ["lookup:aromatica:2730", "lookup:aromatica:2421"],
+])("keeps the Korean Aromatica variant %s independently searchable", (variantId, referenceId) => {
+  const variant = getRoutineLookupProduct(variantId);
+  const reference = getRoutineLookupProduct(referenceId);
+  const formula = publishedFormulas[variantId];
+  expect(exactRoutineLookupProducts(`${variant.name} ${variant.volume}`, variant.category)).toContain(variant);
+  expect(formula.ingredients).toEqual(publishedFormulas[referenceId].ingredients);
+  expect(formula.sourceUrl).not.toBe(reference.officialUrl);
+  expect(readOfficialFormula(null, { ...variant, officialUrl: reference.officialUrl }, Date.parse(formula.checkedAt))).toBeNull();
+});
+
+test.each([
+  ["lookup:avca:130", "cleanser", "200ml", 20, "병풀추출물"],
+  ["lookup:avca:131", "cleanser", "200ml", 42, "포타슘하이알루로네이트"],
+  ["lookup:avca:144", "cleanser", "300ml", 24, "제라니올"],
+  ["lookup:avca:235", "serum", "100ml", 29, "팔미토일펜타펩타이드-4"],
+  ["lookup:avca:236", "serum", "100ml", 31, "포타슘하이알루로네이트"],
+  ["lookup:avca:237", "toner", "1000ml", 23, "마데카식애씨드(0.022ppb)"],
+  ["lookup:avca:238", "toner", "1000ml", 14, "소듐아세틸레이티드하이알루로네이트(500ppb)"],
+])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, volume, category, officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} ${volume}`, category)).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "120ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
