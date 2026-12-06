@@ -365,5 +365,46 @@
     "previousScheduleRun": 47559308280,
     "scheduleGapMinutes": 383,
     "notes": "Scheduled workflow cron is hourly but observed trigger gap exceeds six hours. Main publication schedule remains separate. No new deployment."
+  },
+  "bulkPhotoSourceFollowup": {
+    "checkedAt": "2026-12-06",
+    "sourceRun": 47615229323,
+    "rawCatalogRows": 4020,
+    "previousMeasuredCombinedSourceRows": 8340,
+    "previousMeasuredRowsWithNonemptyBarcodeField": 0,
+    "notes": "Counts are raw source rows, not effective unique search index. A missing GTIN is a source-discovery gap, not permission to guess an exact SKU. No publication performed.",
+    "sothys": {
+      "brand": "소티스",
+      "source": "https://aespia.co.kr/shopinfo/company.html",
+      "missingListingRows": 35,
+      "scopedCollectionRows": 31,
+      "rowsWithExplicitVolume": 0,
+      "sourceType": "official_importer_store",
+      "productPagesReviewed": [
+        {
+          "id": "listed:5c1fe9ec294cedd50cdb41a4",
+          "url": "https://aespia.co.kr/product/리컨스트럭티브-유스-세럼/35/category/62/display/1/",
+          "observedVolume": "30ml"
+        },
+        {
+          "id": "listed:55433419fd095fbca7c85b31",
+          "url": "https://aespia.co.kr/product/컴포트-클렌징-밀크/201/category/1/display/5/",
+          "observedVolume": "500ml",
+          "differentVariant": "product 21 is 200ml; do not conflate"
+        },
+        {
+          "id": "listed:78be34277b96e359d3b3c53b",
+          "url": "https://aespia.co.kr/product/글로우-디펜스-크림/251/category/1/display/3/",
+          "observedVolume": "50ml"
+        }
+      ],
+      "publicationAllowed": false
+    },
+    "dewytree": {
+      "id": "listed:e71ced3242b3c26fb5dab16c",
+      "url": "https://dewytree.com/product/더-클린-랩-헬씨-폼-11-기획세트/294/",
+      "reason": "Official product 294 is 150ml x 2 promotional set, not a verified single SKU; old and renewed names also exist. Do not register as single-product source.",
+      "publicationAllowed": false
+    }
   }
 }
