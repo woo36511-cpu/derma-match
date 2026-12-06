@@ -442,5 +442,74 @@
     ],
     "publicationAllowed": false,
     "notes": "No new host or image approval. Reader failures do not prove origin rejection. Latest read-only full publication replay 47678420081 confirmed 466 to 467 map entries; technical readiness is distinct from production publication."
+  },
+  "latestSourceReview20261207_0516": {
+    "checkedAt": "2026-12-07T05:16:09+09:00",
+    "sourceRun": 47691072346,
+    "sourceCheckpoint": "ec1ae1936f47afab1dc82710d839c1e39915a695",
+    "latestMeasured": {
+      "effectiveRows": 8435,
+      "missingImageReference": 4055,
+      "missingWithoutRegisteredSource": 3577,
+      "attempted": 0,
+      "reviewRequired": 339,
+      "hold": 125,
+      "existingAuditCount": 729,
+      "existingHealthy": 160,
+      "existingUnknown": 569,
+      "existingHealth": {
+        "healthy": 160,
+        "unknown": 569
+      }
+    },
+    "integration": {
+      "pr": 652,
+      "head": "d20e20027ab8e59d0584f0f4d43c0bfe28d96939",
+      "mergeCommit": "33a14a28acf68d9ae8e0188edb4354b970a55b69",
+      "replayRun": 47691069180,
+      "regressionTests": 2024,
+      "readyCount": 1,
+      "previousPhotoCount": 466,
+      "proposedPhotoCount": 467,
+      "actualMainPhotoCount": 466,
+      "publicationPerformed": false
+    },
+    "reviews": {
+      "listed:5a955bba26849e5d21c4d93b": {
+        "brand": "닥터슈라클",
+        "name": "제주 말차 클레이 마스크 클렌저",
+        "volume": "120ml",
+        "sku": "1617",
+        "sourceType": "official_brand",
+        "page": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1617",
+        "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/1617/image/magnify/1617_magnify_011.png",
+        "visualEvidence": "Official product disclosure states 120ml, actual linked image depicts named tube plus applicator; no person or separate text. Whether applicator is included in exact SKU is unverified. No SHA or independent decoder receipt.",
+        "status": "alternate_source_needed",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": "https://www.lghmall.co.kr/service/agreement.php Article 22(1)-(2): commercial or third-party reuse of mall-owned material requires prior consent.",
+        "robotsStatus": "web_reader_unavailable",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independent permitted product-only image and verify same Korean SKU, volume and hash."
+      },
+      "listed:087d0df6617f89b7120d5e60": {
+        "brand": "닥터슈라클",
+        "name": "AC 큐어 솔루션 핑크젤",
+        "volume": "50ml",
+        "sku": "964",
+        "sourceType": "official_brand",
+        "page": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=964",
+        "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/magnify/964_magnify_085.png",
+        "visualEvidence": "Official title and product disclosure state 50ml; linked image depicts corresponding bottle with separate pink acne-relief advertising badge, not printed on container.",
+        "status": "advertising_overlay_rejected",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": "https://www.lghmall.co.kr/service/agreement.php Article 22(1)-(2)",
+        "robotsStatus": "web_reader_unavailable",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independent permitted same-SKU photograph without overlay; verify actual bytes and browser."
+      }
+    },
+    "notes": "No new verified collection candidate or host admitted. Prior 16 pilot records preserved. Integration-only merge after successful tested head checks and no overlapping intervening main changes; six-hour guard unchanged; no separate deployment. Current source audit has zero new automated attempts. No user action required."
   }
 }
