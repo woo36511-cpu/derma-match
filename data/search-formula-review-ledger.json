@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T18:11:36Z",
-  "catalogCommit": "0a87415ae1269b0992cbf2af8de8c03342f49569",
+  "updatedAt": "2026-12-06T18:26:15Z",
+  "catalogCommit": "d482e298c2375980742be21c8b64da5befc5219c",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:261",
   "nextLookupIds": [
@@ -20221,7 +20221,7 @@
       "nextAction": "현행 공식 261 검색 ID용 전성분 PR에서 검증.",
       "handoffSource": "dearsince/registered-brand-coverage",
       "handoffFileSha": "f5858fcd7aab314a42c221266a5f752bf817e95c",
-      "publication": "ci_pending",
+      "publication": "merged_and_main_verified",
       "evidenceSourceType": "official_domestic_product_statutory_disclosure_image",
       "officialIdentityDisclosureUrl": "https://blancnature.co.kr/web/upload/NNEditor/20251027/07e76e74e9f337cea340afe5aeb11c06.jpg",
       "evidenceSha256": "310dc9f9555902972bbd757bbb91568603e94cf0534899397e92f0592515d49a",
@@ -20279,16 +20279,18 @@
         "evidenceUrl": "https://blancnature.co.kr/article/qa/6/40274/"
       },
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/658",
-      "prHead": "724640796457195a6ef3d046902171c06ad503e2"
+      "prHead": "724640796457195a6ef3d046902171c06ad503e2",
+      "mergeCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+      "ciRunId": 47683631874
     }
   ],
   "counts": {
     "searchEligible": 8352,
-    "verifiedInMain": 299,
-    "pendingInMain": 8053,
+    "verifiedInMain": 300,
+    "pendingInMain": 8052,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "0a87415ae1269b0992cbf2af8de8c03342f49569",
+  "catalogCountCommit": "d482e298c2375980742be21c8b64da5befc5219c",
   "lastBatch": {
     "newVerified": 5,
     "reused": 15,
@@ -20322,7 +20324,7 @@
     ],
     "readyForFollowUpPr": [],
     "actualMerge": true,
-    "publication": "two_prs_merged_blanc_nature_ci_pending",
+    "publication": "three_prs_merged_and_main_verified",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/656",
     "prHead": "8ce5eaa0ee05bdba4aa1b1adb689d9e8cfbe8383",
     "baseCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
@@ -20368,7 +20370,7 @@
         "lookup:blancnature:261"
       ]
     },
-    "mergedThisBatch": 4,
+    "mergedThisBatch": 5,
     "replay": {
       "targetBase": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
       "targetHead": "8ce5eaa0ee05bdba4aa1b1adb689d9e8cfbe8383",
@@ -20411,7 +20413,7 @@
       "exactMergedTree": "8c67986b8c2696dfa903744a24f763b7279cc10b"
     },
     "reactivatedInMain": 9,
-    "mergeCommit": "0a87415ae1269b0992cbf2af8de8c03342f49569",
+    "mergeCommit": "d482e298c2375980742be21c8b64da5befc5219c",
     "followUp": {
       "pr": 657,
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/657",
@@ -20455,17 +20457,48 @@
       "head": "724640796457195a6ef3d046902171c06ad503e2",
       "base": "0a87415ae1269b0992cbf2af8de8c03342f49569",
       "lookupId": "lookup:blancnature:261",
-      "sourceRunId": 47672590604,
+      "sourceRunId": 47681707724,
       "localTests": 305,
       "localBuild": "success",
       "localReplayBefore": 235,
       "localReplayAfter": 235,
       "regressionRunId": 47683631874,
       "publicationReplayRunId": 47683631856,
-      "status": "ci_pending"
+      "status": "merged_and_main_verified",
+      "mergeCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+      "testedMergeCommit": "a64f96dc78035719677b386f88ee214c84c9e0c3",
+      "exactMergedTree": "88eee968dd2e3706812abf9064981b575f221887",
+      "archiveReplayJobId": 146190142433,
+      "replayArtifactId": 16001999932,
+      "remoteBefore": 235,
+      "remoteAfter": 227,
+      "remoteHeldIdsMatchBase": true,
+      "regressionConclusion": "success",
+      "productionBuildConclusion": "success",
+      "productionBuildJobId": 146191994241,
+      "publicationReplayConclusion": "success",
+      "mainPushRunId": 47684986734
+    },
+    "nextBatchPrecheck": {
+      "checkedAt": "2026-12-06T18:26:15Z",
+      "officialAvcaIds": [
+        "lookup:avca:263",
+        "lookup:avca:264",
+        "lookup:avca:265",
+        "lookup:avca:266",
+        "lookup:avca:267"
+      ],
+      "publicOfficialDetailsAccessible": 5,
+      "nextEvidenceLead": {
+        "id": "lookup:avca:265",
+        "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1088835047",
+        "officialPackagingUrl": "https://hpcnco12.speedgabia.com/Skincare/Hyaluronic_low_cream.jpg",
+        "status": "domestic_full_disclosure_found_version_match_pending"
+      },
+      "countedInCompletedBatch": false
     }
   },
-  "mergeCommit": "0a87415ae1269b0992cbf2af8de8c03342f49569",
+  "mergeCommit": "d482e298c2375980742be21c8b64da5befc5219c",
   "countMethod": "기본·확장·판매처·기본 추천 입력 ID를 실제 앱의 ID 해석 및 분류별 정확 검색에 대조해 중복 제거. 기존 제외 ID와 클렌징밤·증정품·샘플·사은품 제목을 제외하고 공식 기본 검수 표시 또는 활성 전성분 조회만 확인으로 집계. 제목 제외를 엄격히 적용해 지난 기록의 전체 건수와 직접 증감 비교하지 않음.",
   "outOfScopeLookupIds": [
     {
@@ -24299,20 +24332,96 @@
         "publicationReplayConclusion": "success",
         "mainPushRunId": 47683480901,
         "actualLossInMain": false
+      },
+      "latestRecurrence": {
+        "checkedAt": "2026-12-06T18:26:15Z",
+        "targetBase": "0a87415ae1269b0992cbf2af8de8c03342f49569",
+        "targetHead": "724640796457195a6ef3d046902171c06ad503e2",
+        "mergedCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+        "sourceRunId": 47681707724,
+        "sourceRunHead": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+        "formulaArtifactId": 16002225522,
+        "discoveryArtifactId": 16001336850,
+        "snapshotAt": "2026-12-06T18:00:58.584Z",
+        "replayRunId": 47683631856,
+        "replayJobId": 146190142433,
+        "baseActiveBefore": 234,
+        "baseActiveAfter": 226,
+        "candidateActiveBefore": 235,
+        "candidateActiveAfter": 227,
+        "heldIds": [
+          "lookup:aplb:259",
+          "lookup:aplb:261",
+          "lookup:avca:240",
+          "lookup:avca:243",
+          "lookup:avca:244",
+          "lookup:avca:245",
+          "lookup:avca:246",
+          "lookup:avca:254"
+        ],
+        "repeatedAvcaIds": [
+          "lookup:avca:240",
+          "lookup:avca:243",
+          "lookup:avca:244",
+          "lookup:avca:245",
+          "lookup:avca:246",
+          "lookup:avca:254"
+        ],
+        "returningAplbIds": [
+          "lookup:aplb:259",
+          "lookup:aplb:261"
+        ],
+        "additionalCandidateHolds": [],
+        "firstHistoricalAffectedIds": [],
+        "diagnostics": {
+          "lookup:aplb:259": [
+            "identity_fields_mismatch",
+            false,
+            "absent"
+          ],
+          "lookup:aplb:261": [
+            "identity_fields_mismatch",
+            false,
+            "absent"
+          ],
+          "lookup:avca:240": [
+            "identity_fields_missing_or_unparseable",
+            false,
+            "absent"
+          ],
+          "lookup:avca:243": [
+            "identity_fields_missing_or_unparseable",
+            false,
+            "absent"
+          ],
+          "lookup:avca:244": [
+            "identity_fields_missing_or_unparseable",
+            false,
+            "absent"
+          ],
+          "lookup:avca:245": [
+            "identity_fields_missing_or_unparseable",
+            false,
+            "absent"
+          ],
+          "lookup:avca:246": [
+            "identity_fields_missing_or_unparseable",
+            false,
+            "absent"
+          ],
+          "lookup:avca:254": [
+            "identity_fields_missing_or_unparseable",
+            false,
+            "absent"
+          ]
+        },
+        "actualLatestMainLoss": false,
+        "impact": "이전 배치의 아브카 6건은 같은 원천 스냅샷에서 복구됐지만 새 스냅샷에서 다시 보류 대상으로 재현. 이전에 원장을 갱신했던 에이플비 2건도 재발. 모두 현재 main에 활성으로 남아 있으며 다음 자동 게시 검증 시 같은 원천을 쓰면 보관으로 이동할 수 있음.",
+        "nextAction": "새 원천에서의 공식 이미지 고시와 국내 SKU의 연결, 에이플비 영문 상품명 식별 근거를 자동 판독에서 보완한 뒤 충돌 고시는 계속 보류하도록 같은 8개 ID를 재현 비교."
       }
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/658",
-    "head": "724640796457195a6ef3d046902171c06ad503e2",
-    "base": "0a87415ae1269b0992cbf2af8de8c03342f49569",
-    "lookupIds": [
-      "lookup:blancnature:261"
-    ],
-    "retainedExisting": [],
-    "regressionRunId": 47683631874,
-    "publicationReplayRunId": 47683631856
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -24323,6 +24432,8 @@
     "aliasRecheckedAt": "2026-12-05T04:52:43.000Z"
   },
   "priorityRecheckLookupIds": [
+    "lookup:aplb:259",
+    "lookup:aplb:261",
     "lookup:avca:240",
     "lookup:avca:243",
     "lookup:avca:244",
@@ -24342,7 +24453,7 @@
     },
     "serum": {
       "eligible": 2433,
-      "verified": 70
+      "verified": 71
     },
     "moisturizer": {
       "eligible": 2298,
