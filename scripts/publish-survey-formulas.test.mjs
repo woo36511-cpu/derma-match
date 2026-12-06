@@ -5,6 +5,37 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { execFileSync } from "node:child_process";
 
+test("keeps exact Aprilskin public evidence when only the automated identity fields are unreadable", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "aprilskin-recheck-"));
+  try {
+    const id = "lookup:aprilskin:1034";
+    const product = { id, name: "에이프릴스킨 당근 진정 세럼", category: "serum", volume: "37ml",
+      officialUrl: "https://www.aprilskin.com/product/detail.html?product_no=1034" };
+    const previous = { name: product.name, category: product.category, volume: product.volume,
+      sourceUrl: product.officialUrl, evidenceUrl: "https://aprilskin.com/product/detail.html?cate_no=28&product_no=1034",
+      checkedAt: "2026-12-05T23:43:00Z", hydrationSignal: true,
+      ingredients: ["정제수", "글리세린", "부틸렌글라이콜", "1,2-헥산다이올", "나이아신아마이드"] };
+    const review = { name: product.name, volume: product.volume, officialUrl: product.officialUrl,
+      attemptedAt: "2026-12-06T00:00:24Z", status: "full_formula_or_identity_unconfirmed",
+      failureReason: "identity_fields_missing_or_unparseable", formulaChanged: false };
+    const output = join(dir, "active.json"), report = join(dir, "report.json"), catalog = join(dir, "catalog.json");
+    await writeFile(catalog, JSON.stringify({ products: [product] }));
+    const publish = async (saved, latest) => {
+      await writeFile(output, JSON.stringify({ [id]: saved }));
+      await writeFile(report, JSON.stringify({ scope: "ingredient_signals_pending_product_fit_review", products: { [id]: latest } }));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+        { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: join(dir, "archive.json") } });
+      return JSON.parse(await readFile(output, "utf8"))[id];
+    };
+    assert.deepEqual(await publish(previous, review), previous);
+    assert.equal(await publish(previous, { ...review, failureReason: "identity_fields_conflicting" }), undefined);
+    assert.equal(await publish(previous, { ...review, formulaChanged: true }), undefined);
+    assert.equal(await publish({ ...previous, evidenceUrl: previous.evidenceUrl.replace("1034", "1009") }, review), undefined);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test("unconfirmed formula is archived losslessly but never becomes active from archive alone", async () => {
   const dir=await mkdtemp(join(tmpdir(),"formula-recheck-"));
   try {
