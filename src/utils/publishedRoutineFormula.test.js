@@ -48,6 +48,13 @@ test("review-only archive is never used by active formula or qualification looku
       volume: historical.volume, link: historical.sourceUrl, fullIngredients: historical.ingredients,
       sunProtection: { spf: "50+", pa: "++++" } };
     expect(qualifyCatalogProducts([profile], { products: [product] }, publishedFormulas)).toEqual([]);
+    // A positive control proves rejection is due to the missing active formula,
+    // not a malformed profile or mismatched identity.
+    if (product.name === historical.name && product.category === historical.category &&
+        product.volume === historical.volume && product.officialUrl === historical.sourceUrl &&
+        (!product.sourceMarket || product.sourceMarket === "KR")) {
+      expect(qualifyCatalogProducts([profile], { products: [product] }, { [id]: historical })).toHaveLength(1);
+    }
   }
 });
 
@@ -579,7 +586,7 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:aprilskin:1034", "37ml", 48, "serum"],
   ["lookup:aprilskin:1057", "135g", 48, "toner"],
   ["lookup:aprilskin:1316", "250ml", 30, "toner"],
@@ -613,7 +620,7 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [product.category]).matches).toContain(product);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:ariul:219", "57g", "toner", 37, "병풀추출물", "리날룰"],
   ["lookup:ariul:330", "15ml", "serum", 104, "정제수", "벤질살리실레이트"],
   ["lookup:ariul:331", "150ml", "cleanser", 24, "정제수", "향료"],
@@ -628,7 +635,28 @@ test.each([
   ["lookup:ariul:525", "50ml", "serum", 28, "정제수", "수용성콜라겐"],
   ["lookup:ariul:526", "120ml", "moisturizer", 41, "정제수", "세라마이드이오피"],
   ["lookup:ariul:527", "60ml", "moisturizer", 59, "정제수", "포타슘하이알루로네이트"],
+  ["lookup:ariul:579", "200g", "cleanser", 52, "정제수", "리모넨"],
+  ["lookup:ariul:586", "60ml", "serum", 34, "정제수", "소듐아세틸레이티드하이알루로네이트(4ppb)"],
 ])("publishes the exact Korean Ariul disclosure for %s", (id, volume, category, count, first, last) => {
+  const product = getRoutineLookupProduct(id);
+  const saved = publishedFormulas[id];
+  const checkedAt = Date.parse(saved.checkedAt);
+  expect(product).toMatchObject({ id, volume, category, officialUrl: saved.sourceUrl });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(saved);
+  expect(saved.ingredients).toHaveLength(count);
+  expect(saved.ingredients[0]).toBe(first);
+  expect(saved.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+verifiedFixtureEach([
+  ["lookup:aromatica:1146", "100ml", "serum", 6, "정제수", "에틸헥실글리세린"],
+  ["lookup:aromatica:1305", "110g", "cleanser", 13, "코코넛야자오일", "리모넨"],
+  ["lookup:aromatica:1954", "90g", "moisturizer", 41, "정제수", "리보플라빈(1ppb)"],
+])("publishes the exact Korean Aromatica disclosure for %s", (id, volume, category, count, first, last) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
   const checkedAt = Date.parse(saved.checkedAt);

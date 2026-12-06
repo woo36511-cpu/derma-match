@@ -34,6 +34,10 @@ export function exactSaved(product, saved) {
     saved.category === product.category && saved.sourceUrl === product.officialUrl &&
     Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
 }
+export function archivedBaseline(product, row) {
+  const evidence = row?.versions?.[row.latestRecheck?.previousEvidenceHash]?.previousVerified;
+  return exactSaved(product, evidence) ? evidence : null;
+}
 export function retainHardHold(previous, result, identity, attemptedAt, saved) {
   const reason = safetyReason(previous, saved);
   const holdTime = Date.parse(previous?.unresolvedSince ?? previous?.attemptedAt);

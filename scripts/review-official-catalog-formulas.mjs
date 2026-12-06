@@ -1,7 +1,7 @@
 import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
-import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold } from "./formula-review-safety.mjs";
+import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline } from "./formula-review-safety.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -431,8 +431,12 @@ async function main(source, output, previousPath) {
   });
   const priorityRechecks = new Set([
     ...Object.keys(verified).filter(id => id.startsWith("lookup:aprilskin:")),
-    ...Object.entries(archive.products ?? {}).filter(([, row]) =>
+    ...Object.entries(archive.products ?? {}).filter(([id, row]) =>
+      id.startsWith("lookup:aprilskin:") ||
       row.latestRecheck?.failureReason === "identity_fields_missing_or_unparseable").map(([id]) => id),
+    ...Object.entries(previous.products ?? {}).filter(([id, row]) => Object.hasOwn(verified, id) &&
+      row.status === "full_formula_or_identity_unconfirmed" &&
+      row.failureReason === "identity_fields_missing_or_unparseable").map(([id]) => id),
   ]);
   const known = new Map(existing.products.map(product => [product.id, product]));
   const catalogStores = await loadCatalogStores(stores);
@@ -511,18 +515,20 @@ async function main(source, output, previousPath) {
     const prior = reports.get(product.id);
     const identity = { name: product.name, volume: product.volume, officialUrl: url.href };
     const saved = exactSaved(product, verified[product.id]) ? verified[product.id] : null;
-    const oldHash = formulaHash(saved?.ingredients) ?? prior?.lastFormulaHash;
+    const baseline = saved ?? archivedBaseline(product, archive.products?.[product.id]);
+    const oldHash = formulaHash(baseline?.ingredients) ?? prior?.lastFormulaHash;
+    const sourceObserved = result.status !== "official_source_unavailable";
     const observedHash = result.observedIngredientHash ?? result.hash;
     const changed = Boolean(oldHash && observedHash && oldHash !== observedHash);
     if (changed) result = { ...result, formulaChanged: true };
-    const reason = safetyReason(result, saved);
+    const reason = safetyReason(result, baseline);
     if (reason) result = { ...result, status: "full_formula_or_identity_unconfirmed", failureReason: reason,
       retryAction: "reverify_current_label", ingredients: undefined, hash: undefined, unresolvedSince: checkedAt };
     result = retainHardHold(prior, result, identity, checkedAt, saved);
     if (!(Date.parse(saved?.checkedAt) > Date.parse(prior?.unresolvedSince ?? prior?.attemptedAt)))
       result = retainUnresolvedHold(prior, result, identity, checkedAt);
-    reports.set(product.id, { ...identity, attemptedAt: checkedAt, ...result,
-      formulaGuardVersion: 1,
+    reports.set(product.id, { ...result, ...identity, attemptedAt: checkedAt,
+      formulaGuardVersion: sourceObserved ? 1 : prior?.formulaGuardVersion,
       lastFormulaHash: result.hash ?? oldHash,
       formulaChanged: result.formulaChanged === true || result.failureReason === "formula_hash_changed",
     });
