@@ -41,7 +41,7 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  const supplemental=(Array.isArray(alternate?.supplementalClaims)?alternate.supplementalClaims:[]).map(claim=>tiers.assessEvidence({id,formula,hash,now,claim})).filter(x=>x.accepted&&["S","C","D"].includes(x.tier));
  const graded=tiers.summarizeFields([...canonical,...inferred,...altGrades,...supplemental]);
  const versionConflict=linked(alternate,id,formula,hash)&&alternate.directAccessVerified===true&&alternate.sameDomesticSkuVerified===true&&https(alternate.identityProofUrl)&&nonempty(alternate.identityProof)&&
-  (alternate.unresolvedVersionConflict===true||Array.isArray(alternate.observedIngredients)&&!same(alternate.observedIngredients,formula.ingredients));
+  (alternate.unresolvedVersionConflict===true&&https(alternate.formulaProofUrl)||Array.isArray(alternate.observedIngredients)&&alternate.observedIngredients.length>0&&alternate.observedIngredients.every(nonempty)&&https(alternate.formulaProofUrl)&&!same(alternate.observedIngredients,formula.ingredients));
  if(versionConflict)return result({},"declared_formula_conflict",graded);
  const reason=validateAlternateRecord({id,formula,hash,row:alternate,now});
  if(reason)return result(facts,reason,graded);
