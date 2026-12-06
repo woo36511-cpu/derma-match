@@ -4,6 +4,12 @@ on:
     paths:
       - 'scripts/qualification/**'
       - 'src/utils/catalogQualificationProposal.test.js'
+      - 'src/utils/basicCareQualificationProposal.test.js'
+      - 'src/utils/basicCareApprovedOptions.js'
+      - 'src/utils/basicCareSlotPolicy.js'
+      - 'src/utils/qualificationAvailabilityBlocked.js'
+      - 'src/data/basicCareRecommendationApprovals.json'
+      - 'src/data/verifiedRoutineFormulas.json'
       - 'src/utils/qualificationListings.js'
       - 'src/data/routineLookupProducts.json'
       - 'src/data/routineLookupExpansion.json'
@@ -26,6 +32,7 @@ jobs:
     timeout-minutes: 20
     outputs:
       added: ${{ steps.count.outputs.added }}
+      basic_added: ${{ steps.count.outputs.basic_added }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,14 +48,26 @@ jobs:
           CI: 'true'
           QUALIFICATION_PROPOSAL_PATH: ${{ runner.temp }}/qualification-proposal.json
         run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/catalogQualificationProposal.test.js
+      - name: Build and check basic-care append-only proposal
+        env:
+          CI: 'true'
+          BASIC_CARE_PROPOSAL_PATH: ${{ runner.temp }}/basic-care-proposal.json
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/basicCareQualificationProposal.test.js
       - id: count
         run: |
           node -e 'const p=require(process.argv[1]);console.log("added="+p.added.length)' "$RUNNER_TEMP/qualification-proposal.json" >> "$GITHUB_OUTPUT"
+          node -e 'const p=require(process.argv[1]);console.log("basic_added="+p.added.length)' "$RUNNER_TEMP/basic-care-proposal.json" >> "$GITHUB_OUTPUT"
           git diff --exit-code
       - uses: actions/upload-artifact@v4
         with:
           name: qualification-approval-proposal
           path: ${{ runner.temp }}/qualification-proposal.json
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: basic-care-approval-proposal
+          path: ${{ runner.temp }}/basic-care-proposal.json
           if-no-files-found: error
           retention-days: 7
   propose:
@@ -96,3 +115,49 @@ jobs:
           fi
           git push origin "$branch"
           gh pr create --base main --head "$branch" --title "Evidence-qualified recommendation approval proposal" --body "Append-only approval proposals from the current verified formula and reviewed evidence inputs. Verify all repository checks and evidence before merging; no automatic merge or deployment."
+
+  propose-basic:
+    needs: plan
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.added == '0' && needs.plan.outputs.basic_added != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: basic-care-approval-proposal
+          path: ${{ runner.temp }}
+      - name: Open separate basic-care approval review PR, never merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
+            echo 'main changed; retry on next run'
+            exit 0
+          fi
+          if [[ -n "$(gh pr list --base main --state open --json headRefName --jq '.[] | select(.headRefName|startswith("automation/qualification-")) | .headRefName')" ]]; then
+            echo 'An approval proposal is already open'
+            exit 0
+          fi
+          branch="automation/qualification-basic-${GITHUB_SHA:0:12}"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            echo 'Proposal branch already exists; inspect before retry'
+            exit 0
+          fi
+          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/basicCareRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.registry)!==JSON.stringify({...current,records:[...current.records,...p.added]}))throw Error("Non-append basic proposal");fs.writeFileSync(file,JSON.stringify(p.registry,null,2)+"\n")' "$RUNNER_TEMP/basic-care-proposal.json"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data/basicCareRecommendationApprovals.json
+          git commit -m "Propose reviewed basic-care recommendation records"
+          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
+            echo 'main changed; no push'
+            exit 0
+          fi
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Reviewed basic-care recommendation approval proposal" --body "Append-only basic-care proposal; actual runtime and experience identity checked. Unknown measurements stay unknown. Verify source evidence, CI and obtain user approval before merging. No automatic merge or deployment."
