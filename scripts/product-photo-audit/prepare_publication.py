@@ -54,7 +54,11 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
             bad.append('advertising_text_unverified_or_present')
         # Unknown reuse status is recorded separately, not a technical eligibility gate.
         # Explicit restrictions and takedowns above remain blocking; never infer a license.
-        if (a.get('productionBrowserVerified') is not True and a.get('previewBrowserVerified') is not True) or not isinstance(a.get('browserEvidence'),str) or not a['browserEvidence'].strip():
+        # Browser receipts are tied to the actual current candidate and collected digest.
+        receipt=c.get('browserVerification') or {}
+        receipt_ok=(receipt.get('status')=='verified' and receipt.get('image')==image and receipt.get('sha256')==digest and bool(receipt.get('checkedAt')) and isinstance(receipt.get('width'),int) and receipt['width']>0 and isinstance(receipt.get('height'),int) and receipt['height']>0)
+        legacy_ok=((a.get('productionBrowserVerified') is True or a.get('previewBrowserVerified') is True) and isinstance(a.get('browserEvidence'),str) and bool(a['browserEvidence'].strip()))
+        if not (receipt_ok or legacy_ok):
             bad.append('browser_unverified')
         for field in ('visualEvidence','reviewedAt'):
             if not isinstance(a.get(field),str) or not a[field].strip(): bad.append(field+'_missing')

@@ -81,6 +81,11 @@ jobs:
           (r/'photo-collection/report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
           PY
           cat "$RUNNER_TEMP/photo-collection/report.json"
+      - name: Verify otherwise-ready photos in real Chromium; review-only receipts
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+          python scripts/product-photo-audit/verify_preview_browser.py --repo . --state "$RUNNER_TEMP/photo-collection/state.json" --effective "$RUNNER_TEMP/photo-index.json"
       - name: Dry-run the same photo publication proposal; no live writes
         run: |
           set -euo pipefail

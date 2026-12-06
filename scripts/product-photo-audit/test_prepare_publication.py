@@ -69,3 +69,11 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(a={**a,'previewBrowserVerified':False},c=c)[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'reuseBasis':None},c=c)[1]['readyCount'],1)
         self.assertEqual(self.check(a={**a,'reuseBasis':None},c=c)[1]['reuseUnconfirmedReady'],['p'])
+
+    def test_browser_receipt_only_for_exact_candidate(self):
+        a={**self.a,'productionBrowserVerified':False,'previewBrowserVerified':False,'browserEvidence':None}
+        receipt={'status':'verified','image':self.c['image'],'sha256':self.c['sha256'],'checkedAt':'2026-12-06','width':800,'height':800}
+        self.assertEqual(self.check(a=a,c={**self.c,'browserVerification':receipt})[1]['readyCount'],1)
+        for bad in ({'sha256':'b'*64},{'image':'https://example.com/other.png'},{'status':'failed'},{'width':0}):
+            self.assertEqual(self.check(a=a,c={**self.c,'browserVerification':{**receipt,**bad}})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'reuseProhibited':True},c={**self.c,'browserVerification':receipt})[1]['readyCount'],0)
