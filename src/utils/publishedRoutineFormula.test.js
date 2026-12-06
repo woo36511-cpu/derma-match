@@ -8,6 +8,19 @@ import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRo
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
 
+test("reads the statutory Korean disclosure for the exact Blanc Nature Calming Serum listing", () => {
+  const id = "lookup:blancnature:261";
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ category: "serum", volume: "30ml" });
+  expect(exactRoutineLookupProducts(product.name, "serum")).toContain(product);
+  const saved = publishedFormulas[id];
+  expect(readOfficialFormula(null, product, Date.parse(saved.checkedAt))).toBe(saved);
+  expect(saved.sourceUrl).toBe(product.officialUrl);
+  expect(saved.ingredients).toHaveLength(44);
+  expect(saved.ingredients.at(-1)).toBe("포타슘하이알루로네이트");
+});
+
+
 // Keep exact historical fixture assertions, but never treat a review-only record as live evidence.
 function withVerifiedOrArchivedFixture(id, callback) {
   if (Object.hasOwn(publishedFormulas, id)) return callback();
