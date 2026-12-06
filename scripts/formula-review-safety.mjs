@@ -24,8 +24,10 @@ export function safetyReason(review, saved) {
   if (hardReasons.has(review.failureReason)) return review.failureReason;
   if (review.formulaChanged === true) return "formula_hash_changed";
   const prior = formulaHash(saved?.ingredients);
-  const observed = review.observedIngredientHash ?? formulaHash(review.ingredients);
-  return prior && observed && prior !== observed ? "formula_hash_changed" : null;
+  const parsed = formulaHash(review.ingredients);
+  const observed = review.observedIngredientHash;
+  if (observed && parsed && observed !== parsed) return "ingredient_declarations_conflicting";
+  return prior && [observed, parsed].some(hash => hash && hash !== prior) ? "formula_hash_changed" : null;
 }
 export function exactSaved(product, saved) {
   return saved?.name === product.name && saved.volume === product.volume &&

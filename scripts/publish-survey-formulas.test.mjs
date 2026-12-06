@@ -40,6 +40,8 @@ test("keeps exact Aprilskin public evidence when only the automated identity fie
     assert.equal(conflict.failureReason, "ingredient_declarations_conflicting");
     assert.equal(await publish(previous, { ...review, ...conflict }), undefined);
     await rm(join(dir, "archive.json"), { force: true });
+    assert.equal(await publish(previous, { ...review, status: "formula_analysis_ready_for_review", ingredients: ["정제수","글리세린","판테놀","베타인","향료"], observedIngredientHash: formulaHash(previous.ingredients) }), undefined);
+    await rm(join(dir, "archive.json"), { force: true });
     assert.equal(await publish(previous, { ...review, status: "formula_analysis_ready_for_review", ingredients: ["정제수","글리세린","판테놀","베타인","향료"] }), undefined);
     await rm(join(dir, "archive.json"), { force: true });
     assert.equal(await publish(previous, { ...review, failureReason: "identity_fields_conflicting" }), undefined);

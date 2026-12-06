@@ -227,3 +227,15 @@ test("missing identity never masks a conflicting declaration on any brand", () =
     assert.equal(r.ingredients,undefined);
   }
 });
+
+test("priority recheck lane respects host caps and skips already attempted guard-version targets", () => {
+  const old = [schedulerFixture("old0"),schedulerFixture("old1"),schedulerFixture("old2","other.example")];
+  const fresh = [schedulerFixture("fresh0","fresh.example"),schedulerFixture("fresh1","other.example")];
+  const reports = new Map([["old0",{formulaGuardVersion:1}]]);
+  const priorityRechecks = new Set(old.map(row=>row.product.id));
+  const verified = Object.fromEntries(old.map(row=>[row.product.id,schedulerSaved(row)]));
+  const {batch} = selectFormulaReviewBatch([...old,...fresh],schedulerOptions({verified,reports,priorityRechecks,batchLimit:4,hostLimit:1}));
+  assert.equal(batch[0].product.id,"old1");
+  assert.equal(batch.some(row=>row.product.id==="old0"),false);
+  assert.equal(batch.some(row=>row.product.id==="fresh0"),true);
+});

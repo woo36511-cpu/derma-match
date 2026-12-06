@@ -362,7 +362,7 @@ export async function reviewOfficialFormulaPage(html, product, saved, robots, re
 
 // Prefer fresh formula work over re-fetching unchanged evidence; reserve capacity for rechecks.
 // This changes only ordering, never the official-source or recommendation evidence gates.
-export function selectFormulaReviewBatch(eligible, { verified, reports, newlyDiscovered, unfinished, allowed, batchLimit, hostLimit }) {
+export function selectFormulaReviewBatch(eligible, { verified, reports, newlyDiscovered, unfinished, priorityRechecks = new Set(), allowed, batchLimit, hostLimit }) {
   const batch = [];
   const byHost = new Map();
   const chosen = new Set();
@@ -400,6 +400,11 @@ export function selectFormulaReviewBatch(eligible, { verified, reports, newlyDis
   }
   // Resume interrupted work first. Reserve one quarter of remaining slots for rechecks.
   add(rows.filter(row => unfinished.has(row.product.id)), batchLimit);
+  // Recheck affected evidence using the existing crawler, without a parallel collection job.
+  // Cap the priority lane and retain the normal per-host limits and fresh work allocation.
+  const priorityLimit = batch.length + Math.ceil((batchLimit - batch.length) * 0.25);
+  add(rows.filter(row => priorityRechecks.has(row.product.id) &&
+    reports.get(row.product.id)?.formulaGuardVersion !== 1), priorityLimit);
   const freshLimit = batch.length + Math.ceil((batchLimit - batch.length) * 0.75);
   // Half of fresh capacity initially goes to new listings, then fill from the oldest backlog.
   const newLimit = batch.length + Math.ceil((freshLimit - batch.length) / 2);
@@ -420,6 +425,15 @@ async function main(source, output, previousPath) {
   const gate = createCrawlGate(previous.cooldowns, discovery.cooldowns);
   const existing = await read("src/data/routineLookupExpansion.json");
   const verified = await read("src/data/verifiedRoutineFormulas.json");
+  const archive = await read("src/data/formulaRecheckArchive.json").catch(error => {
+    if (error.code === "ENOENT") return { products: {} };
+    throw error;
+  });
+  const priorityRechecks = new Set([
+    ...Object.keys(verified).filter(id => id.startsWith("lookup:aprilskin:")),
+    ...Object.entries(archive.products ?? {}).filter(([, row]) =>
+      row.latestRecheck?.failureReason === "identity_fields_missing_or_unparseable").map(([id]) => id),
+  ]);
   const known = new Map(existing.products.map(product => [product.id, product]));
   const catalogStores = await loadCatalogStores(stores);
   const allowed = new Map();
@@ -473,7 +487,7 @@ async function main(source, output, previousPath) {
   const hostLimit = 12;
   const unfinished = new Set(previous.resume?.remaining ?? []);
   const { batch, byHost, freshIds } = selectFormulaReviewBatch(eligible, {
-    verified, reports, newlyDiscovered, unfinished, allowed: gate.allowed, batchLimit, hostLimit,
+    verified, reports, newlyDiscovered, unfinished, priorityRechecks, allowed: gate.allowed, batchLimit, hostLimit,
   });
   const checkedAt = new Date().toISOString();
   const readSource = async (url, encoding = "utf8") => (await gate.request(url, headers => exec("curl", [
@@ -508,6 +522,7 @@ async function main(source, output, previousPath) {
     if (!(Date.parse(saved?.checkedAt) > Date.parse(prior?.unresolvedSince ?? prior?.attemptedAt)))
       result = retainUnresolvedHold(prior, result, identity, checkedAt);
     reports.set(product.id, { ...identity, attemptedAt: checkedAt, ...result,
+      formulaGuardVersion: 1,
       lastFormulaHash: result.hash ?? oldHash,
       formulaChanged: result.formulaChanged === true || result.failureReason === "formula_hash_changed",
     });
@@ -531,6 +546,12 @@ async function main(source, output, previousPath) {
     }
   }));
   await checkpoint(snapshot());
+  console.log(JSON.stringify({ formulaGuardVersion: 1, priorityRechecks: priorityRechecks.size,
+    attempted: [...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion === 1).length,
+    pendingIds: [...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion !== 1),
+    attemptedStatuses: Object.fromEntries([...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion === 1)
+      .map(id => [id, { status: reports.get(id).status, failureReason: reports.get(id).failureReason ?? null,
+        attemptedAt: reports.get(id).attemptedAt }])) }));
   console.log(`${catalog.size - [...discontinued].filter(id => catalog.has(id)).length} active listings in review scope.`);
   console.log(`${batch.filter(row => freshIds.has(row.product.id) && !remaining.has(row.product.id)).length} fresh or unresolved formula candidates checked.`);
   console.log(`${batch.length - remaining.size} official product pages checked; ${batch.filter(({ product }) => !remaining.has(product.id) &&

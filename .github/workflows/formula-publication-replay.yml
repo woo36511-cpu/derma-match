@@ -9,6 +9,9 @@ on:
       - 'scripts/publish-brand-search-snapshot.mjs'
       - 'scripts/publish-survey-formulas.mjs'
       - 'scripts/publish-survey-formulas.test.mjs'
+      - 'scripts/review-official-catalog-formulas.mjs'
+      - 'scripts/review-official-catalog-formulas.test.mjs'
+      - 'scripts/formula-review-safety.mjs'
       - 'src/utils/publishedRoutineFormula.test.js'
 permissions:
   contents: read
@@ -47,7 +50,7 @@ jobs:
           test -s discovery/official-brand-discovery.json
           test -s formula/official-formula-review.json
       - name: Archive safety regression
-        run: node --test scripts/publish-survey-formulas.test.mjs
+        run: node --test scripts/publish-survey-formulas.test.mjs scripts/review-official-catalog-formulas.test.mjs
       - name: Replay publication without any repository writes
         run: |
           set -euo pipefail
