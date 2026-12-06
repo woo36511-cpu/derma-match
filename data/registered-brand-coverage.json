@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:46:49Z",
-  "baseCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+  "updatedAt": "2026-12-06T12:51:59Z",
+  "baseCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 181,
     "brandsFullyCovered": 0,
     "newCandidates": 4,
-    "pendingPublication": 4
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -49212,9 +49212,11 @@
           "source": "국내 공식몰 직접 상세",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 650,
-          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+          "mergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+          "validationRunId": 47650987117
         },
         {
           "id": "listed:98be3241e286a6d0d8d71",
@@ -49229,9 +49231,11 @@
           "source": "국내 공식몰 직접 상세",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 650,
-          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+          "mergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+          "validationRunId": 47650987117
         },
         {
           "id": "listed:13584a35bd6e2234b57b6",
@@ -49246,9 +49250,11 @@
           "source": "국내 공식몰 직접 상세",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 650,
-          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+          "mergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+          "validationRunId": 47650987117
         },
         {
           "id": "listed:97a7e59a27094284faf92",
@@ -49263,9 +49269,11 @@
           "source": "국내 공식몰 직접 상세",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 650,
-          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689"
+          "prHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+          "mergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+          "validationRunId": 47650987117
         }
       ],
       "comparisonPending": [
@@ -49288,9 +49296,10 @@
           "version": "국내 공식 80ml 본품",
           "checkedAt": "2026-12-06",
           "status": "official_disclosure_text_needs_review",
-          "registration": "awaiting_search_ci",
+          "registration": "merged_main",
           "observation": "공식 상세 80ml 법정 고시에 ‘부틸렌글라이콜 사이클로헥사실록세인’이 쉼표 없이 이어서 표기됨.",
-          "nextAction": "검색 등록 이후 국내 동일 80ml 포장 또는 책임판매업자 고시로 표기 확인."
+          "nextAction": "검색 등록 이후 국내 동일 80ml 포장 또는 책임판매업자 고시로 표기 확인.",
+          "searchMergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6"
         }
       ]
     },
@@ -49369,16 +49378,16 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T12:46:49Z",
+    "checkedAt": "2026-12-06T12:51:59Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
-    "newlyMerged": 0,
+    "mainCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+    "newlyMerged": 4,
     "productionVerified": 1,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 650,
     "newPrHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
-    "newPrStatus": "awaiting_ci",
+    "newPrStatus": "passed_and_merged",
     "newlySubmitted": 4,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
@@ -49453,7 +49462,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T12:46:49Z",
+    "aliasCheckedAt": "2026-12-06T12:51:59Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -49917,8 +49926,8 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-      "runId": 47640641376,
+      "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+      "runId": 47651593188,
       "status": "in_progress",
       "conclusion": null
     },
@@ -49959,11 +49968,11 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T12:46:49Z",
+    "lastProductionRequestCheckAt": "2026-12-06T12:51:59Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
-      "commit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-      "runId": 47640641376,
+      "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+      "runId": 47651593188,
       "status": "in_progress",
       "conclusion": null
     },
@@ -49978,9 +49987,9 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T12:46:49Z",
+      "checkedAt": "2026-12-06T12:51:59Z",
       "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "latestMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+      "latestMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
       "currentlyOperatingActiveFormulaCount": 363,
       "previousOperatingFormulaGap": 120,
       "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49989,7 +49998,7 @@
         "lookup:aplb:294",
         "lookup:aplb:296"
       ],
-      "newerMainRetailIdsNotInOperatingBuild": 78,
+      "newerMainRetailIdsNotInOperatingBuild": 82,
       "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
       "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
       "runtimeBadgeComparison": {
@@ -50001,25 +50010,27 @@
         "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
         "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
         "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인.",
-        "applicableThroughCommit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-        "applicability": "이전 화면 판정 비교 이후 검색·전성분 표시 코드는 동일하며, 검색 데이터 변경은 보나쥬르 신규 SKU 한 건. 활성 데이터의 기존 차이 123건을 커밋 간 다시 대조."
-      }
+        "applicableThroughCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+        "applicability": "이전 화면 판정 비교 이후 표시 코드는 동일. 검색 데이터만 4건 추가됐고 운영과 main의 기존 활성 ID 차이는 123건으로 유지."
+      },
+      "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
+      "mainFirstParentCommitsCompared": 40
     },
     "latestVercelRequestChecked": {
       "id": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "requestedAt": "2026-12-06T09:45:26.655Z",
       "state": "READY",
-      "totalChecked": 5
+      "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T12:46:49Z",
+      "checkedAt": "2026-12-06T12:51:59Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+      "latestSeenMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "status": "same_operating_window_and_six_hour_wait",
       "latestProductionRequest": {
@@ -50031,34 +50042,34 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
-        "runId": 47645817286,
-        "status": "completed",
-        "conclusion": "success"
+        "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+        "runId": 47651593188,
+        "status": "in_progress",
+        "conclusion": null
       },
       "latestValidatedMain": {
-        "commit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
-        "runId": 47639729707,
+        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+        "runId": 47645817286,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
       },
       "mergedSearchPr": {
-        "number": 645,
-        "head": "9d5c85aeef77de42a4f55522086653fe76048420",
-        "runId": 47639996009,
+        "number": 650,
+        "head": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+        "runId": 47650987117,
         "status": "completed",
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146053431886,
-        "combinedTree": "7510dae70b6a4e3f2e188b1bb20709a821b4a98d",
-        "combinedLocalTests": 23,
-        "combinedLocalBuild": "success"
+        "buildJobId": 146088266923,
+        "combinedTree": "22e5387bae2937af270dd63fdf2572c9bd6a180a",
+        "localTests": 29,
+        "localBuild": "success"
       },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T12:46:49Z",
+        "checkedAt": "2026-12-06T12:51:59Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+        "latestMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 120,
         "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -50067,7 +50078,7 @@
           "lookup:aplb:294",
           "lookup:aplb:296"
         ],
-        "newerMainRetailIdsNotInOperatingBuild": 78,
+        "newerMainRetailIdsNotInOperatingBuild": 82,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
         "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
         "runtimeBadgeComparison": {
@@ -50079,22 +50090,24 @@
           "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
           "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
           "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인.",
-          "applicableThroughCommit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-          "applicability": "이전 화면 판정 비교 이후 검색·전성분 표시 코드는 동일하며, 검색 데이터 변경은 보나쥬르 신규 SKU 한 건. 활성 데이터의 기존 차이 123건을 커밋 간 다시 대조."
-        }
+          "applicableThroughCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+          "applicability": "이전 화면 판정 비교 이후 표시 코드는 동일. 검색 데이터만 4건 추가됐고 운영과 main의 기존 활성 ID 차이는 123건으로 유지."
+        },
+        "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
+        "mainFirstParentCommitsCompared": 40
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T12:46:49Z",
+      "checkedAt": "2026-12-06T12:51:59Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+      "latestSeenMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "status": "same_operating_window_and_six_hour_wait",
       "latestProductionRequest": {
@@ -50106,34 +50119,34 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
-        "runId": 47645817286,
-        "status": "completed",
-        "conclusion": "success"
+        "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+        "runId": 47651593188,
+        "status": "in_progress",
+        "conclusion": null
       },
       "latestValidatedMain": {
-        "commit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
-        "runId": 47639729707,
+        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+        "runId": 47645817286,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
       },
       "mergedSearchPr": {
-        "number": 645,
-        "head": "9d5c85aeef77de42a4f55522086653fe76048420",
-        "runId": 47639996009,
+        "number": 650,
+        "head": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
+        "runId": 47650987117,
         "status": "completed",
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146053431886,
-        "combinedTree": "7510dae70b6a4e3f2e188b1bb20709a821b4a98d",
-        "combinedLocalTests": 23,
-        "combinedLocalBuild": "success"
+        "buildJobId": 146088266923,
+        "combinedTree": "22e5387bae2937af270dd63fdf2572c9bd6a180a",
+        "localTests": 29,
+        "localBuild": "success"
       },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T12:46:49Z",
+        "checkedAt": "2026-12-06T12:51:59Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+        "latestMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 120,
         "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -50142,7 +50155,7 @@
           "lookup:aplb:294",
           "lookup:aplb:296"
         ],
-        "newerMainRetailIdsNotInOperatingBuild": 78,
+        "newerMainRetailIdsNotInOperatingBuild": 82,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
         "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
         "runtimeBadgeComparison": {
@@ -50154,9 +50167,11 @@
           "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
           "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
           "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인.",
-          "applicableThroughCommit": "cd3d50f555fb4f525f05c4694560af862d54729a",
-          "applicability": "이전 화면 판정 비교 이후 검색·전성분 표시 코드는 동일하며, 검색 데이터 변경은 보나쥬르 신규 SKU 한 건. 활성 데이터의 기존 차이 123건을 커밋 간 다시 대조."
-        }
+          "applicableThroughCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+          "applicability": "이전 화면 판정 비교 이후 표시 코드는 동일. 검색 데이터만 4건 추가됐고 운영과 main의 기존 활성 ID 차이는 123건으로 유지."
+        },
+        "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
+        "mainFirstParentCommitsCompared": 40
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false
@@ -50193,7 +50208,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 47650987117,
-    "newPrMergeCommit": null
+    "newPrMergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -50218,13 +50233,15 @@
     "eligibleCandidates": 4,
     "identityPending": 3,
     "pr": 650,
-    "ciStatus": "awaiting_ci",
-    "merged": 0,
-    "mergedByPr": {},
+    "ciStatus": "passed_and_merged",
+    "merged": 4,
+    "mergedByPr": {
+      "650": 4
+    },
     "production": 0,
     "nextBrandKey": "브리올옴므",
     "checkedPercent": 38.1,
-    "checkedQueueCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+    "checkedQueueCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
     "blockedSources": [
       {
         "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000774",
@@ -50236,6 +50253,7 @@
       }
     ],
     "localSearchTestCount": 29,
-    "validationRunId": 47650987117
+    "validationRunId": 47650987117,
+    "lastMergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6"
   }
 }
