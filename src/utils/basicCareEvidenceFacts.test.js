@@ -74,3 +74,21 @@ test("real selector rejects a B approval when its source declaration changes, wh
  expect(await selectReviewedBasicCare({...opts,records:result.added,confirmation:{...confirmation,knownAllergies:["example"]}})).toEqual([]);
  expect(await selectReviewedBasicCare({...opts,records:result.added,catalogProduct:()=>p})).toEqual([]);
 });
+
+test("supplementary grades do not fill missing facts or alter runtime eligibility or fit",async()=>{
+ const p={id,name:f.name,category:f.category,volume:f.volume,officialUrl:canonicalUrl,brand:"fixture"};
+ const e={lookupId:id,formulaHash:hash,facts:Object.fromEntries(Object.entries(row.facts).map(([k,x])=>[k,{...x,sourceUrl:canonicalUrl,sourceType:"official_domestic_product_page"}]))};
+ const limited={...row,status:"description_reviewed",sourceType:"retailer_product_description",displayedFormulaHash:undefined,observedIngredients:undefined,formulaProofUrl:undefined,facts:{texture:{...fact("light","fixture limited description"),sourceType:"retailer_product_description"}},supplementalClaims:[{lookupId:id,formulaHash:hash,sourceType:"public_review_observation",sourceUrl:"https://example.com/review",field:"finish",value:"light",quote:"fixture observation only",checkedAt,verification:"reviewed",directAccessVerified:true,identity:{lookupId:id,name:f.name,volume:f.volume,category:f.category,market:"KR",reviewed:true,unresolvedConflict:false,basis:"matched_gtin",proofUrl:"https://example.com/proof",proof:"fixture identity"}}]};
+ const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3,careNeeds:{lightTextureNeed:8}},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+ const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+ const opts={inputs,confirmation,listingData:{products:[p]},formulaData:{[id]:f},evidenceData:{[id]:e},strictApprovals:[],fingerprint:async()=>hash,resolveProduct:()=>p,catalogProduct:()=>undefined,now};
+ const result=await proposeBasicCareApprovals({registry:{records:[]},formulas:{[id]:f},evidenceById:{[id]:e},occupiedCheck:()=>false,select:records=>selectReviewedBasicCare({...opts,records}),experienceCheck:async()=>true,now});
+ expect(result.added).toHaveLength(1);
+ const original=await selectReviewedBasicCare({...opts,records:result.added,alternateData:{}});
+ const enriched=await selectReviewedBasicCare({...opts,records:result.added,alternateData:{[id]:limited}});
+ expect(enriched.map(x=>[x.id,x.comparison,x.hydrationLevel,x.tolerability])).toEqual(original.map(x=>[x.id,x.comparison,x.hydrationLevel,x.tolerability]));
+ expect(enriched[0].supplementaryEvidence.map(x=>x.tier)).toEqual(expect.arrayContaining(["B","C","D"]));
+ expect(enriched[0].manufacturerFinish).toBeNull();
+ expect(await selectReviewedBasicCare({...opts,evidenceData:{},records:result.added,alternateData:{[id]:limited}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...opts,records:result.added,alternateData:{[id]:limited},confirmation:{...confirmation,sensitive:true}})).toEqual([]);
+});

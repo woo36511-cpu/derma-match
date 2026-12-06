@@ -1,4 +1,6 @@
 // Review-only field-level evidence. This module never grants eligibility or writes approvals.
+const {matchIngredientSignals}=require("./qualificationIngredientSignals");
+const ingredientFields=Object.freeze({humectants:"humectantIngredients",emollients:"emollientIngredients",barrierRelated:"barrierRelatedIngredients",soothingRelated:"soothingRelatedIngredients",toneRelated:"toneRelatedIngredients",cleansingAbsorbents:"cleansingAbsorbentIngredients",cautionSignals:"cautionSignalIngredients"});
 const basicFields=new Set(["facialUse","useDirections","role","format","texture"]);
 const trialFields=new Set(["hydrationMeasurement","irritationMeasurement","cleansingMeasurement"]);
 const experienceFields=new Set(["absorption","spread","finish","tightness","irritationObserved"]);
@@ -48,11 +50,14 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
   return ok("S","endpoint_specific_measurement","trial_version_reviewed");
  }
  if(sourceType==="internal_verified_formula_analysis"){
-  if(sourceUrl!==formula.sourceUrl||field!=="hydrationRoleSignal"||value!==true||formula.hydrationSignal!==true)return reject("unsupported_internal_inference");
+  const group=Object.keys(ingredientFields).find(k=>ingredientFields[k]===field);
+  const expected=group?matchIngredientSignals(formula.ingredients)[group]:null;
+  const valid=field==="hydrationRoleSignal"?value===true&&formula.hydrationSignal===true:Array.isArray(expected)&&expected.length>0&&same(value,expected);
+  if(sourceUrl!==formula.sourceUrl||!valid)return reject("unsupported_internal_inference");
   return ok("C","inference_only","canonical_record");
  }
  if(sourceType==="public_review_observation"){
-  if(!sku||!experienceFields.has(field)||!nonempty(value))return reject("review_identity_or_field_unverified");
+  if(!sku||claim.directAccessVerified!==true||!experienceFields.has(field)||!nonempty(value))return reject("review_identity_or_field_unverified");
   return ok("D","observation_only",declaration?"declared_formula_match":"product_only");
  }
  // Actual consent-based aggregate validation stays in the existing experience service.
@@ -89,6 +94,13 @@ function auditCanonicalFields({id,formula,hash,evidence,now=Date.now()}){
  if(evidence&&(evidence.lookupId!==id||evidence.formulaHash!==hash))return {identityConflict:true,...summarizeFields([])};
  const claims=Object.entries(evidence?.facts??{}).map(([field,fact])=>({...fact,field,lookupId:id,formulaHash:hash}));
  if(formula.hydrationSignal===true)claims.push({field:"hydrationRoleSignal",value:true,lookupId:id,formulaHash:hash,sourceType:"internal_verified_formula_analysis",sourceUrl:formula.sourceUrl,checkedAt:formula.checkedAt,verification:"reviewed",quote:"Existing verified formula hydration-role signal (internal inference, not measured efficacy)."});
+ for(const [group,ingredients] of Object.entries(matchIngredientSignals(formula.ingredients))){
+  if(ingredients.length)claims.push({field:ingredientFields[group],value:ingredients,lookupId:id,formulaHash:hash,sourceType:"internal_verified_formula_analysis",sourceUrl:formula.sourceUrl,checkedAt:formula.checkedAt,verification:"reviewed",quote:"Declared ingredient-name match only; no concentration, clinical efficacy or measured tolerance inferred."});
+ }
  return {identityConflict:false,...summarizeFields(claims.map(claim=>assessEvidence({id,formula,hash,claim,now})))};
 }
-module.exports={assessEvidence,summarizeFields,compareDescriptivePreference,auditCanonicalFields};
+function summarizeSupplementaryEvidence(graded){
+ const rows=Object.entries(graded.fields??{}).flatMap(([field,items])=>items.filter(x=>!graded.conflicts?.includes(field)&&(["S","C","D"].includes(x.tier)||x.use==="limited_product_description"||x.link==="product_only")).map(x=>({field,tier:x.tier,use:x.use,link:x.link,value:x.value,sourceUrl:x.sourceUrl,checkedAt:x.checkedAt,formulaHash:x.formulaHash})));
+ return rows.filter((x,i)=>rows.findIndex(y=>same(x,y))===i);
+}
+module.exports={assessEvidence,summarizeFields,compareDescriptivePreference,auditCanonicalFields,summarizeSupplementaryEvidence};
