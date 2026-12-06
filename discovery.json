@@ -223,8 +223,15 @@
     },
     "beplain": {
       "name": "비플레인",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 7,
+      "usefulPages": 7,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 33,
+      "listedPathsExhausted": true
     },
     "biodance": {
       "name": "바이오던스",
@@ -1116,7 +1123,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 20,
+      "fetchedListings": 21,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -2129,11 +2136,10 @@
     "swanicoco": {
       "name": "스와니코코",
       "checkedPages": 29,
-      "usefulPages": 24,
+      "usefulPages": 25,
       "emptyPages": [
         "/product/list.html?cate_no=394",
         "/sitemap.xml",
-        "/product/list.html?cate_no=358&page=4",
         "/product/list.html?cate_no=362&page=2",
         "/product/list.html?cate_no=394&page=1"
       ],
@@ -2452,7 +2458,7 @@
     },
     "anua": {
       "name": "아누아",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 10,
       "fetchedListings": 32
     },
@@ -2536,7 +2542,7 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 7,
       "fetchedListings": 33
     },
@@ -2554,7 +2560,7 @@
     },
     "bioturm": {
       "name": "비오투름",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 4,
       "fetchedListings": 5
     },
@@ -2572,7 +2578,7 @@
     },
     "blancdoux": {
       "name": "더랩바이블랑두",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 5,
       "fetchedListings": 20
     },
@@ -2916,9 +2922,9 @@
     },
     "innisfree": {
       "name": "이니스프리",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 5,
-      "fetchedListings": 20
+      "fetchedListings": 21
     },
     "inyoe": {
       "name": "인요에",
@@ -2940,7 +2946,7 @@
     },
     "isntree": {
       "name": "이즈앤트리",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 7,
       "fetchedListings": 50
     },
@@ -3066,7 +3072,7 @@
     },
     "mediheal": {
       "name": "메디힐",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 8,
       "fetchedListings": 43
     },
@@ -3222,7 +3228,7 @@
     },
     "pyunkangyul": {
       "name": "편강율",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 15,
       "fetchedListings": 58
     },
@@ -3342,8 +3348,8 @@
     },
     "swanicoco": {
       "name": "스와니코코",
-      "checkedAt": "2026-12-06",
-      "usefulPages": 24,
+      "checkedAt": "2026-12-07",
+      "usefulPages": 25,
       "fetchedListings": 17
     },
     "theharnay": {
@@ -3360,7 +3366,7 @@
     },
     "thera": {
       "name": "더라",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "usefulPages": 1,
       "fetchedListings": 5
     },
@@ -20708,7 +20714,7 @@
       "brandAlias": "innisfree",
       "category": "cleanser",
       "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/34513",
-      "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/03/45/13/ed5756ac-10cd-4f05-8644-5a3da08c53c9.webp"
+      "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/03/45/13/8f55f936-ec1c-47e2-971b-113de6a9c339.webp"
     },
     {
       "id": "lookup:innisfree:34514",
@@ -20780,7 +20786,7 @@
       "brandAlias": "innisfree",
       "category": "serum",
       "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/35097",
-      "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/03/50/97/84e36353-e8a9-4a31-b7f7-acfbf4080b0d.webp"
+      "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/03/50/97/a0aac10c-2cb3-4cf8-bf2b-97ba36ba231b.webp"
     },
     {
       "id": "lookup:innisfree:35098",
@@ -44554,7 +44560,17 @@
       "neogen",
       "drdifferent",
       "kioskin",
-      "dermatory"
+      "dermatory",
+      "swanicoco",
+      "innisfree",
+      "mediheal",
+      "isntree",
+      "thera",
+      "blancdoux",
+      "pyunkangyul",
+      "anua",
+      "beplain",
+      "bioturm"
     ]
   }
 }
