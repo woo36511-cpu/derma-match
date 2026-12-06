@@ -19,7 +19,8 @@ test.each([
   ["listed:24b3565081bad751ff326560","moisturizer","50g","https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=110"],
   ["listed:a42de81e7bc8d3d190e7d7a6","toner","70매","https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=34"],
   ["listed:495eb99a7fc3cce25b79437a","toner","70매","https://byur.com/product/detail.html?cate_no=1&display_group=23&product_no=36"],
-  ["listed:13045f63fb453bc6fb502648","moisturizer","50ml","https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=9000002&goodsNo=A000000216618"],
+  ["listed:1da18001ef49b960e8700b55","moisturizer","150ml","https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203247"],
+  ["listed:e718daabaf3264e59b21a8b1","moisturizer","100ml","https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=100000100010016&goodsNo=A000000252600"],
 ])("registers %s for its Korean size and search category", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
