@@ -43,12 +43,23 @@ def atomic(p, v):
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFKC',str(s)).casefold() if c.isalnum())
 def volumes(s):
     return {(float(n),{'㎖':'ml','밀리리터':'ml','그램':'g','ea':'개'}.get(u.lower(),u.lower())) for n,u in VOL.findall(unicodedata.normalize('NFKC',str(s)))}
+def merryplanet_sku50(p):
+    # Official product 50 labels the same 250ml toner with a longer marketing title.
+    # Evidence: https://merryplanet.co.kr/product/detail.html?product_no=50
+    url=p.get('listingUrl') or p.get('officialUrl') or ''
+    return (p.get('id')=='listed:22a9bfd13edc7a9da63e2d16' and p.get('brand')=='메리플래닛'
+        and norm(p.get('name',''))==norm('메리플래닛 멜로우 LHA 토너')
+        and volumes(p.get('volume',''))=={(250.0,'ml')}
+        and allowed(url,{'merryplanet.co.kr'}) and explicit_sku(url)=='50')
+
 def namekey(s,p):
     s=unicodedata.normalize('NFKC',str(s))
     if p.get('brand')=='맥스클리닉':
         s=re.sub(r'^\s*\[만족도 1위/기미잡티 케어\]\s*','',s)
     if p.get('brand')=='그레이멜린':
         s=re.sub(r'\s*\[(?:집중진정|수분진정|보습진정|긴급진정|탄력충전|수분보습|미백광채|모공탄력|장벽강화|쌀알결광|영양보습|피지조절|매끈탄력|탄력케어|진정장벽|미백윤기|밸런스케어|매끈결광|탄력영양)\]\s*$', '', s)
+    if merryplanet_sku50(p) and norm(VOL.sub('',s))==norm('merryplanet 메리플래닛 멜로우 비건화장품 LHA 토너'):
+        s='메리플래닛 멜로우 LHA 토너'
     k=norm(VOL.sub('',s))
     for b in sorted([norm(p.get('brand','')),norm(p.get('brandAlias',''))],key=len,reverse=True):
         if b and k.startswith(b): return k[len(b):]
@@ -424,7 +435,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=9  # Revisit newly scoped CDN paths from revision 8, once.
+MATCHER_REVISION=10  # Exact SKU 50 alias recovery; prior CDN recovery boundary remains 9.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -433,7 +444,7 @@ def can_revisit(v,policy=None):
     old_matcher=(v.get('reason') in REVISIT_REASONS or (v.get('reason')=='image_mime_mismatch' and v.get('matcherRevision',1)>=2)) and v.get('matcherRevision',1)<3
     diagnostic_retry=v.get('reason') in ('canonical_mismatch','image_host_or_placeholder') and v.get('matcherRevision',1)<5 and not v.get('diagnostic')
     d=v.get('diagnostic',{}); cfg=(policy or {}).get(v.get('identity',{}).get('brand'),{})
-    scoped_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<MATCHER_REVISION and d.get('observedImageHost') and d.get('observedImagePath') and not cfg.get('collectionAccessDenied') and allowed_image('https://'+d['observedImageHost']+d['observedImagePath'],cfg))
+    scoped_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<9 and d.get('observedImageHost') and d.get('observedImagePath') and not cfg.get('collectionAccessDenied') and allowed_image('https://'+d['observedImageHost']+d['observedImagePath'],cfg))
     identity=v.get('identity',{})
     title_retry=(v.get('reason') in ('volume_missing_or_mismatch','product_identity_or_image_ambiguous') and v.get('matcherRevision',1)<7
         and bool(catalog_title_volume(identity)) and bool(explicit_sku(identity.get('officialUrl') or identity.get('listingUrl') or ''))
@@ -443,7 +454,9 @@ def can_revisit(v,policy=None):
         and isinstance(d.get('requestedPageKey'),list) and len(d['requestedPageKey'])==2
         and d['requestedPageKey'][0]=='lindsayshop.com' and bool(d.get('canonicalSku'))
         and d['canonicalSku']==d['requestedPageKey'][1])
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry) and v.get('attempts',0)<5
+    merry_retry=(v.get('reason')=='name_mismatch' and v.get('matcherRevision',1)<10
+        and merryplanet_sku50(identity) and not cfg.get('collectionAccessDenied'))
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry) and v.get('attempts',0)<5
 
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.

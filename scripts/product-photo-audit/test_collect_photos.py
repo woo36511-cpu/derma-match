@@ -355,3 +355,22 @@ class ProductPriorityTests(unittest.TestCase):
         a={'id':'a','category':'sunscreen'}
         b={'id':'b','category':'toner'}
         self.assertEqual(prioritized_queue([a,b],[],lambda p:p['id']=='a'),[a,b])
+
+
+class MerryplanetExactAliasTests(unittest.TestCase):
+    def test_exact_official_sku_alias_only(self):
+        u='https://merryplanet.co.kr/product/detail.html?product_no=50'
+        p={'id':'listed:22a9bfd13edc7a9da63e2d16','brand':'메리플래닛','name':'메리플래닛 멜로우 LHA 토너','volume':'250ml','listingUrl':u}
+        title='merryplanet 메리플래닛 멜로우 비건화장품 LHA 토너(250ml)'
+        match(p,title)
+        for bad in (title.replace('250','200'),title+' 증정',title.replace('토너','크림')):
+            with self.assertRaises(Hold): match(p,bad)
+        for other in ({**p,'id':'listed:other'},{**p,'listingUrl':u.replace('50','51')}):
+            with self.assertRaises(Hold): match(other,title)
+        self.assertEqual(candidate(p,html(name=title,image='https://merryplanet.co.kr/a.jpg',url=u),u)[1],title)
+        row={'reason':'name_mismatch','attempts':1,'matcherRevision':9,'identity':p}
+        self.assertTrue(can_revisit(row))
+        self.assertFalse(can_revisit({**row,'matcherRevision':10}))
+        self.assertFalse(can_revisit({**row,'attempts':5}))
+        self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'}))
+        self.assertFalse(can_revisit(row,{'메리플래닛':{'collectionAccessDenied':True}}))
