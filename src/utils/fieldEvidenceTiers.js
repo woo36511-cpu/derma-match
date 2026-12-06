@@ -8,7 +8,7 @@ const https=x=>{try{const u=new URL(x);return u.protocol==="https:"&&!u.username
 const date=x=>Date.parse(typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+"T00:00:00+09:00":x);
 const current=(x,now)=>Number.isFinite(date(x))&&date(x)<=now&&now-date(x)<=90*86400000;
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-const goodValue=(key,v,f)=>key==="facialUse"?v==="face":key==="role"?v===(f.category==="cleanser"?"cleansing":f.category==="sunscreen"?"uv_protection":"hydration"):key==="sunProtection"?!!v&&/^(?:[1-9]\d?\+?)$/.test(v.spf)&&/^\+{1,4}$/.test(v.pa):nonempty(v);
+const goodValue=(key,v,f)=>key==="facialUse"?v==="face":key==="role"?v===(f.category==="cleanser"?"cleansing":f.category==="sunscreen"?"uv_protection":"hydration"):key==="sunProtection"?!!v&&/^(?:[1-9]\d?\+?)$/.test(v.spf)&&/^\+{1,4}$/.test(v.pa):key==="texture"?["light","medium","rich"].includes(v):key==="format"?["foam","gel","milk","cream","lotion","leave_on","rinse_off","liquid","essence","serum","balm","oil","water"].includes(v):nonempty(v);
 function reviewedIdentity(link,formula,id){
  return !!link&&link.lookupId===id&&link.market==="KR"&&norm(link.name)===norm(formula.name)&&norm(link.volume)===norm(formula.volume)&&link.category===formula.category&&link.reviewed===true&&link.unresolvedConflict===false&&https(link.proofUrl)&&nonempty(link.proof)&&["official_sku_cross_reference","matched_gtin","reviewed_package_and_option"].includes(link.basis);
 }
@@ -23,6 +23,7 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
  if(claim.verification!=="reviewed"||!current(checkedAt,now)||!https(sourceUrl)||!nonempty(quote)||claim.unresolvedConflict===true)return reject("source_pending_stale_or_conflicting");
  const canonical=sourceType==="official_domestic_product_page"&&sourceUrl===formula.sourceUrl;
  const sku=canonical||reviewedIdentity(identity,formula,id);
+ if(!canonical&&identity?.observedIngredients!=null&&(!Array.isArray(identity.observedIngredients)||!same(identity.observedIngredients,formula.ingredients)))return reject("declared_formula_conflict");
  const declaration=canonical||declaredFormulaMatch(identity,formula,hash);
  const ok=(tier,use,link)=>({accepted:true,tier,use,link,field,value,sourceUrl,checkedAt,quote,sourceType,formulaHash:hash});
  if(sourceType==="official_domestic_product_page"){
@@ -80,7 +81,7 @@ function compareDescriptivePreference(rows,field,preference){
  return rows.map(x=>{
   const fact=x.evidence?.descriptive?.[field];
   const comparable=x.eligible===true&&!x.evidence?.conflicts?.includes(field)&&fact&&
-    (fact.tier==="A"||fact.tier==="B"&&fact.link==="declared_formula_match");
+    ((fact.tier==="A"||fact.tier==="B")&&["canonical_record","declared_formula_match"].includes(fact.link));
   return {...x,comparison:!comparable?"not_comparable":same(fact.value,preference)?"description_matches_preference":"description_differs"};
  });
 }
