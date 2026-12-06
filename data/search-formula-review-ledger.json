@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:46:15.469Z",
+  "updatedAt": "2026-12-06T00:55:28.430Z",
   "catalogCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aprilskin:1510",
   "nextLookupIds": [
     "lookup:aprilskin:1531",
     "lookup:aprilskin:837",
-    "lookup:aprilskin:857",
-    "lookup:aprilskin:866"
+    "lookup:aprilskin:957",
+    "lookup:ariul:164",
+    "lookup:ariul:189"
   ],
   "deferredLookupIds": [
     {
@@ -16405,9 +16406,9 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "matching_official_domestic_full_disclosures",
       "reused": false,
-      "publication": "pull_request_ci_pending",
+      "publication": "corrected_pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/618",
-      "prHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed"
+      "prHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975"
     },
     {
       "id": "lookup:aprilskin:1372",
@@ -16474,9 +16475,9 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "matching_official_domestic_full_disclosures",
       "reused": false,
-      "publication": "pull_request_ci_pending",
+      "publication": "corrected_pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/618",
-      "prHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed"
+      "prHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975"
     },
     {
       "id": "lookup:aprilskin:1510",
@@ -16529,9 +16530,9 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "matching_official_domestic_full_disclosures",
       "reused": false,
-      "publication": "pull_request_ci_pending",
+      "publication": "corrected_pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/618",
-      "prHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed"
+      "prHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975"
     }
   ],
   "counts": {
@@ -16555,10 +16556,10 @@
       "lookup:aprilskin:1372",
       "lookup:aprilskin:1510"
     ],
-    "publication": "pull_request_ci_pending",
+    "publication": "corrected_pull_request_ci_pending",
     "actualMerge": false,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/618",
-    "prHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed",
+    "prHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975",
     "baseCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
     "priorityGroups": [
       "cleanser",
@@ -16569,9 +16570,83 @@
     "ci": {
       "localSearchAndFormulaTests": 242,
       "localBuild": "success",
-      "checkedHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed",
-      "status": "pending"
-    }
+      "checkedHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975",
+      "status": "pending",
+      "localPublisherTests": 2,
+      "priorFailedHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed",
+      "priorFailedRunId": 47589496144,
+      "regressionRunId": 47590318008,
+      "publicationReplayRunId": 47590317967
+    },
+    "replayIssue": {
+      "checkedAt": "2026-12-06T00:55:28.430Z",
+      "failedHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed",
+      "failedRunId": 47589496144,
+      "failedJobId": 145892255638,
+      "sourceRunId": 47584689842,
+      "sourceReviewArtifactId": 15961100036,
+      "replayPendingArtifactId": 15962147769,
+      "beforeActiveCount": 253,
+      "unpatchedReplayedActiveCount": 217,
+      "missingInUnpatchedReplay": 36,
+      "affectedDomesticAprilskinIds": [
+        "lookup:aprilskin:1009",
+        "lookup:aprilskin:1014",
+        "lookup:aprilskin:1034",
+        "lookup:aprilskin:1057",
+        "lookup:aprilskin:1316",
+        "lookup:aprilskin:1373"
+      ],
+      "reason": "같은 국내 검색 ID·상품명·용량·공식 URL의 자동 대조가 identity_fields_missing_or_unparseable로 끝나 기존 공식 고시 기록이 활성 목록에서 제외됨.",
+      "correctedHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975",
+      "correctedReplayRunId": 47590317967,
+      "correctedRegressionRunId": 47590318008,
+      "localCorrectedActiveCount": 223,
+      "preservedExactIds": [
+        "lookup:aprilskin:1009",
+        "lookup:aprilskin:1014",
+        "lookup:aprilskin:1034",
+        "lookup:aprilskin:1057",
+        "lookup:aprilskin:1316",
+        "lookup:aprilskin:1373"
+      ],
+      "remainingReplayHolds": {
+        "lookup:aplb:258": "identity_fields_mismatch",
+        "lookup:aplb:265": "identity_fields_mismatch",
+        "lookup:aplb:266": "identity_fields_mismatch",
+        "lookup:aplb:268": "identity_fields_mismatch",
+        "lookup:aplb:269": "identity_fields_mismatch",
+        "lookup:aplb:270": "identity_fields_mismatch",
+        "lookup:aplb:271": "identity_fields_mismatch",
+        "lookup:aplb:272": "identity_fields_mismatch",
+        "lookup:aplb:273": "identity_fields_mismatch",
+        "lookup:aplb:274": "identity_fields_mismatch",
+        "lookup:aplb:275": "identity_fields_mismatch",
+        "lookup:aplb:276": "identity_fields_mismatch",
+        "lookup:aplb:277": "identity_fields_mismatch",
+        "lookup:aplb:278": "identity_fields_mismatch",
+        "lookup:aplb:279": "identity_fields_mismatch",
+        "lookup:aplb:280": "identity_fields_mismatch",
+        "lookup:aplb:281": "identity_fields_mismatch",
+        "lookup:aplb:288": "identity_fields_mismatch",
+        "lookup:aplb:289": "identity_fields_mismatch",
+        "lookup:aplb:291": "identity_fields_mismatch",
+        "lookup:aplb:293": "identity_fields_mismatch",
+        "lookup:aplb:295": "identity_fields_mismatch",
+        "lookup:logicallyskin:48": "identity_fields_conflicting",
+        "lookup:aestura:1012": "identity_fields_missing_or_unparseable",
+        "lookup:aestura:1111": "identity_fields_missing_or_unparseable",
+        "lookup:beplain:43": "identity_fields_missing_or_unparseable",
+        "lookup:aplb:297": "identity_fields_mismatch",
+        "lookup:aplb:298": "identity_fields_missing_or_unparseable",
+        "lookup:aplb:299": "identity_fields_mismatch",
+        "lookup:aplb:301": "identity_fields_mismatch"
+      },
+      "correctedLocalResult": "same_artifacts_exact_formula_records_and_timestamps_retained",
+      "status": "corrected_head_ci_pending",
+      "actualMainRemovalObserved": false
+    },
+    "remainingCorrectionCoverage": 30
   },
   "mergeCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
@@ -18498,19 +18573,88 @@
       "nextAction": "기존 공식몰 수집 경로에서 국내 본품의 구조화된 표시 중량·용량을 같은 ID에 쓰는 방식을 브랜드별로 재사용한다. 매수는 증빙에 보존하고, ml·g 고시가 확인되는 항목부터 채우며 리필·세트·리뉴얼은 별도 대조.",
       "firstCorrectedPr": "https://github.com/woo36511-cpu/derma-match/pull/616",
       "firstCorrectedMerge": "8ff6c55276c264419760c58f0b1b3e47488aff2d"
+    },
+    "latestAprilskinMissingIdentityReplay": {
+      "checkedAt": "2026-12-06T00:55:28.430Z",
+      "failedHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed",
+      "failedRunId": 47589496144,
+      "failedJobId": 145892255638,
+      "sourceRunId": 47584689842,
+      "sourceReviewArtifactId": 15961100036,
+      "replayPendingArtifactId": 15962147769,
+      "beforeActiveCount": 253,
+      "unpatchedReplayedActiveCount": 217,
+      "missingInUnpatchedReplay": 36,
+      "affectedDomesticAprilskinIds": [
+        "lookup:aprilskin:1009",
+        "lookup:aprilskin:1014",
+        "lookup:aprilskin:1034",
+        "lookup:aprilskin:1057",
+        "lookup:aprilskin:1316",
+        "lookup:aprilskin:1373"
+      ],
+      "reason": "같은 국내 검색 ID·상품명·용량·공식 URL의 자동 대조가 identity_fields_missing_or_unparseable로 끝나 기존 공식 고시 기록이 활성 목록에서 제외됨.",
+      "correctedHead": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975",
+      "correctedReplayRunId": 47590317967,
+      "correctedRegressionRunId": 47590318008,
+      "localCorrectedActiveCount": 223,
+      "preservedExactIds": [
+        "lookup:aprilskin:1009",
+        "lookup:aprilskin:1014",
+        "lookup:aprilskin:1034",
+        "lookup:aprilskin:1057",
+        "lookup:aprilskin:1316",
+        "lookup:aprilskin:1373"
+      ],
+      "remainingReplayHolds": {
+        "lookup:aplb:258": "identity_fields_mismatch",
+        "lookup:aplb:265": "identity_fields_mismatch",
+        "lookup:aplb:266": "identity_fields_mismatch",
+        "lookup:aplb:268": "identity_fields_mismatch",
+        "lookup:aplb:269": "identity_fields_mismatch",
+        "lookup:aplb:270": "identity_fields_mismatch",
+        "lookup:aplb:271": "identity_fields_mismatch",
+        "lookup:aplb:272": "identity_fields_mismatch",
+        "lookup:aplb:273": "identity_fields_mismatch",
+        "lookup:aplb:274": "identity_fields_mismatch",
+        "lookup:aplb:275": "identity_fields_mismatch",
+        "lookup:aplb:276": "identity_fields_mismatch",
+        "lookup:aplb:277": "identity_fields_mismatch",
+        "lookup:aplb:278": "identity_fields_mismatch",
+        "lookup:aplb:279": "identity_fields_mismatch",
+        "lookup:aplb:280": "identity_fields_mismatch",
+        "lookup:aplb:281": "identity_fields_mismatch",
+        "lookup:aplb:288": "identity_fields_mismatch",
+        "lookup:aplb:289": "identity_fields_mismatch",
+        "lookup:aplb:291": "identity_fields_mismatch",
+        "lookup:aplb:293": "identity_fields_mismatch",
+        "lookup:aplb:295": "identity_fields_mismatch",
+        "lookup:logicallyskin:48": "identity_fields_conflicting",
+        "lookup:aestura:1012": "identity_fields_missing_or_unparseable",
+        "lookup:aestura:1111": "identity_fields_missing_or_unparseable",
+        "lookup:beplain:43": "identity_fields_missing_or_unparseable",
+        "lookup:aplb:297": "identity_fields_mismatch",
+        "lookup:aplb:298": "identity_fields_missing_or_unparseable",
+        "lookup:aplb:299": "identity_fields_mismatch",
+        "lookup:aplb:301": "identity_fields_mismatch"
+      },
+      "correctedLocalResult": "same_artifacts_exact_formula_records_and_timestamps_retained",
+      "status": "corrected_head_ci_pending",
+      "actualMainRemovalObserved": false
     }
   },
   "pendingPublication": {
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/618",
     "prNumber": 618,
-    "head": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed",
+    "head": "9b4073b5e4953762a498ca0ccfdcefc3f69ff975",
     "baseCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
     "lookupIds": [
       "lookup:aprilskin:1371",
       "lookup:aprilskin:1372",
       "lookup:aprilskin:1510"
     ],
-    "requestedAt": "2026-12-06T00:46:15.469Z"
+    "requestedAt": "2026-12-06T00:46:15.469Z",
+    "previousHead": "cb36dd7e14fafb61fbd0fc7490db58b8305df4ed"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
