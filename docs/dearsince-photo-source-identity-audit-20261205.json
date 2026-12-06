@@ -2,25 +2,30 @@
   "checkedAt": "2026-12-06",
   "scope": "photo-only, no publishing; raw input counts are not unique effective search counts",
   "latestCollection": {
-    "runId": 47553333740,
-    "checkpointCommit": "fdc53f5e11a007c4f021497c5a07417b42d40cd8",
-    "checkpointSha": "626339f3b9980ce0a447e9dc0a4abd94d8858db8",
-    "missingWithoutRegisteredSource": 3524,
-    "attempted": 3,
-    "firstAttempts": 3,
+    "runId": 47603147604,
+    "checkpointCommit": "d33dfe80fc0138f59acbb553f424114af23ad100",
+    "checkpointSha": "f7d65f129601fa85ed75bd8abd706d1eb390326e",
+    "missingWithoutRegisteredSource": 3560,
+    "attempted": 2,
+    "firstAttempts": 0,
+    "reattempts": 2,
     "newOfficialCandidates": 2,
     "newRetailerCandidates": 0,
-    "newHold": 1,
-    "checkpointCount": 672,
-    "reviewRequired": 293,
+    "newHold": 0,
+    "checkpointCount": 848,
+    "reviewRequired": 298,
     "hold": 122,
-    "existingAuditCount": 257,
+    "existingAuditCount": 428,
     "existingPhotoHealth": {
-      "unknown": 188,
+      "unknown": 359,
       "healthy": 69
     },
     "publishedApproved": 0,
-    "persistVerified": true
+    "persistVerified": true,
+    "effectiveRows": 8372,
+    "missingImageReference": 3994,
+    "testsPassed": 75,
+    "metricsNote": "Latest completed collection export, not a fresh export after later main commits; 122 collection holds excludes 428 existing-photo audit-only holds."
   },
   "catalogInputs": [
     {
@@ -228,15 +233,21 @@
       "sourceType": "official",
       "identityEvidence": "Official product page SKU, name and volume matched to catalog and visible retail label.",
       "previewRendered": true,
-      "sha256": null,
-      "binaryHashVerified": false,
+      "sha256": "195734906ce3933ed94c95317618fc2c73b9f906a0183284ef301975a9d94817",
+      "binaryHashVerified": true,
       "productionBrowserVerified": false,
       "robotsStatus": "not_retrievable_by_web_reader",
       "terms": "https://www.biodance.co.kr/member/agreement.html",
-      "rightsStatus": "no_affirmative_reuse_basis_verified",
+      "rightsStatus": "article_25_4_5_prior_permission_for_mall_owned_commercial_or_third_party_reuse",
       "collectionApproved": false,
       "publicationAllowed": false,
-      "nextAction": "Resolve permitted access and reuse basis or exact-SKU alternate source; hash and production browser validation remain required."
+      "nextAction": "Seek independently permitted same-SKU photo. Reuse saved hash and prior URL-level visual review; exact visual-to-binary link and browser validation pending.",
+      "binaryEvidence": "Actions run 47603147604, persist d33dfe80fc0138f59acbb553f424114af23ad100; matched ID, page, image URL, name and volume in saved checkpoint",
+      "binaryCheckedAt": "2026-12-06T03:26:17Z",
+      "visualAndBinarySameBytesVerified": false,
+      "volumeEvidencePending": true,
+      "rightsEvidence": "Biodance official terms article 25 paragraphs 4–5, effective 2022-10-07; checked 2026-12-06. Mall-owned materials restricted for commercial or third-party use without prior permission.",
+      "rightsConfirmed": false
     },
     "listed:eb43b208f1bdc9c46fc270fc": {
       "id": "listed:eb43b208f1bdc9c46fc270fc",
@@ -250,15 +261,44 @@
       "sourceType": "official",
       "identityEvidence": "Official product page SKU, name and volume matched to catalog and visible retail label.",
       "previewRendered": true,
+      "sha256": "d8c076ebe2120596d806b0ea08559c69e0f657df4c8c1d94bffcc0e0ecfb0330",
+      "binaryHashVerified": true,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.biodance.co.kr/member/agreement.html",
+      "rightsStatus": "article_25_4_5_prior_permission_for_mall_owned_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Seek independently permitted same-SKU photo. Reuse saved hash and prior URL-level visual review; exact visual-to-binary link and browser validation pending.",
+      "binaryEvidence": "Actions run 47603147604, persist d33dfe80fc0138f59acbb553f424114af23ad100; matched ID, page, image URL, name and volume in saved checkpoint",
+      "binaryCheckedAt": "2026-12-06T03:26:21Z",
+      "visualAndBinarySameBytesVerified": false,
+      "volumeEvidencePending": false,
+      "rightsEvidence": "Biodance official terms article 25 paragraphs 4–5, effective 2022-10-07; checked 2026-12-06. Mall-owned materials restricted for commercial or third-party use without prior permission.",
+      "rightsConfirmed": false
+    },
+    "listed:b135e67488e399b15899c03c": {
+      "id": "listed:b135e67488e399b15899c03c",
+      "brand": "파티온",
+      "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+      "volume": "30ml",
+      "page": "https://www.fation.co.kr/product/파티온-노스카나인-트러블-모공탄력-세럼-30ml/857/category/1/display/17/",
+      "image": "https://www.fation.co.kr/web/product/small/202408/6da90880cbf1c53ccf4abc97fbd40ec6.png",
+      "sourceType": "official",
+      "checkedAt": "2026-12-06",
+      "identityEvidence": "Official product 857; product disclosure specifies FATION NOSCA9 PORE ENHANCING SERUM 30 ml, Cosmax / Dong-A Pharmaceutical, Korea. Listing currently includes a free 5 ml cream; photo itself shows only the matching serum.",
+      "visualEvidence": "Actual web preview: one white dropper bottle with purple collar, NOSCA9 PORE ENHANCING SERUM, Vol. 30 ml; no person, gift or added advertisement. Reflection only.",
+      "previewRendered": true,
       "sha256": null,
       "binaryHashVerified": false,
       "productionBrowserVerified": false,
       "robotsStatus": "not_retrievable_by_web_reader",
-      "terms": "https://www.biodance.co.kr/member/agreement.html",
-      "rightsStatus": "no_affirmative_reuse_basis_verified",
+      "terms": "https://www.fation.co.kr/member/agreement.html",
+      "rightsStatus": "article_22_1_2_prior_permission_for_mall_owned_commercial_or_third_party_reuse",
+      "rightsConfirmed": false,
       "collectionApproved": false,
       "publicationAllowed": false,
-      "nextAction": "Resolve permitted access and reuse basis or exact-SKU alternate source; hash and production browser validation remain required."
+      "nextAction": "No publication from this restricted source; find permitted independent identical SKU photo. No automated fetch until access established."
     }
   },
   "unverifiedVisualFollowup": {
@@ -269,5 +309,28 @@
     ],
     "status": "image_url_preview_inaccessible_binary_evidence_retained",
     "notes": "New collector hash evidence retained. Web reader cannot display these exact image URLs; no visual or browser approval asserted."
+  },
+  "latestSourceFollowup": {
+    "checkedAt": "2026-12-06",
+    "sourcePlanRun": 47603147604,
+    "unconfirmedPages": [
+      {
+        "id": "listed:e71ced3242b3c26fb5dab16c",
+        "page": "https://www.dewytree.com/product/detail.html?cate_no=54&display_group=1&product_no=294"
+      },
+      {
+        "id": "listed:ba4f8a54bb821b1c3a0a917d",
+        "page": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC%EC%A2%81%EC%8C%80%EC%8A%A4%ED%8C%9F%ED%81%AC%EB%A6%BC/52/category/46/display/1/"
+      },
+      {
+        "id": "listed:433fe6d7e8a18bf01d79c137",
+        "page": "https://www.mamonde.com/product/detail.html?product_no=80"
+      }
+    ],
+    "reason": "Reader could not access these pages; no verification or access bypass; look for permitted independent sources next run.",
+    "latestScheduleRun": 47594808626,
+    "previousScheduleRun": 47559308280,
+    "scheduleGapMinutes": 383,
+    "notes": "Scheduled workflow cron is hourly but observed trigger gap exceeds six hours. Main publication schedule remains separate. No new deployment."
   }
 }
