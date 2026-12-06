@@ -1,0 +1,85 @@
+name: Product photo audit pilot checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/product-photo-audit/**'
+      - 'src/utils/routineLookup.photoAudit.test.js'
+      - 'src/components/ProductPhoto.audit.test.jsx'
+      - '.github/workflows/product-photo-audit-pilot.yml'
+permissions:
+  contents: read
+concurrency:
+  group: photo-audit-pilot-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install Pillow==12.0.0
+      - run: python -m unittest discover -s scripts/product-photo-audit -p 'test_*.py' -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Search and photo fallback regression
+        run: |
+          PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx
+      - name: Reproduce photo staging with immutable actual evidence (read only)
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/dearsince/photo-collection-pilot-20261204
+          evidence_sha=$(git rev-parse FETCH_HEAD)
+          echo "Evidence SHA: $evidence_sha"
+          mkdir -p "$RUNNER_TEMP/photo-evidence"
+          git show "$evidence_sha:docs/dearsince-photo-collector-checkpoint.json" > "$RUNNER_TEMP/photo-evidence/state.json"
+          git show "$evidence_sha:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-evidence/ledger.json"
+          git show "$evidence_sha:scripts/product-photo-audit/approved-thumbnail-evidence.json" > "$RUNNER_TEMP/photo-evidence/approvals.json"
+          git show "$evidence_sha:scripts/product-photo-audit/policy.seed.json" > "$RUNNER_TEMP/photo-evidence/policy.json"
+          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-evidence/state.json" --ledger "$RUNNER_TEMP/photo-evidence/ledger.json" --approvals "$RUNNER_TEMP/photo-evidence/approvals.json" --policy "$RUNNER_TEMP/photo-evidence/policy.json" --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'photo-proposal'
+          report=json.loads((out/'publication-report.json').read_text())
+          old=json.loads(Path('src/data/officialProductPhotos.json').read_text())
+          new=json.loads((out/'officialProductPhotos.json').read_text())
+          sources=json.loads((out/'productPhotoSources.json').read_text())
+          ready=set(report['ready'])
+          assert report['publicationPerformed'] is False
+          assert set(old)<=set(new)
+          assert {k for k in new if old.get(k)!=new[k]}==ready
+          assert all(sources[k]['image']==new[k] for k in ready)
+          print(json.dumps({'readyCount':len(ready),'ready':sorted(ready),'oldCount':len(old),'proposedCount':len(new),'reuseUnconfirmedReady':report.get('reuseUnconfirmedReady',[])},ensure_ascii=False))
+          PY
+          git diff --exit-code -- src/data/officialProductPhotos.json src/data/productPhotoSources.json
+      - name: Report readiness without publishing
+        run: |
+          node scripts/product-photo-audit/release-gate.cjs . > "$RUNNER_TEMP/photo-readiness.json" || {
+            test "$?" -eq 1
+            node -e 'const a=require(process.argv[1]);if(!Array.isArray(a.results)||!Number.isInteger(a.total))process.exit(1)' "$RUNNER_TEMP/photo-readiness.json"
+          }
+          cat "$RUNNER_TEMP/photo-readiness.json"
+      - name: Validate recorded official photo binaries (review only)
+        run: python scripts/product-photo-audit/verify_candidate_binaries.py --repo . --out "$RUNNER_TEMP/photo-binaries.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: photo-audit-read-only-report
+          path: |
+            ${{ runner.temp }}/photo-index.json
+            ${{ runner.temp }}/photo-readiness.json
+            ${{ runner.temp }}/photo-binaries.json
+            ${{ runner.temp }}/photo-proposal/publication-report.json
+          retention-days: 14

@@ -1,4 +1,5 @@
 import { ProductPhoto } from "./ProductPhoto";
+import { ProductPhotoSource } from "./ProductPhotoSource";
 import { CopyProductName } from "./CopyProductName";
 import { BrandDiscoveryRequest } from "./BrandDiscoveryRequest";
 import { readOfficialFormula } from "../services/officialCosmetics";
@@ -109,6 +110,7 @@ function RoutineLookupContent({ ownerKey, profile, savedAt, safetyBlocked, onSta
               {added ? "내 루틴에 담음" : "내 루틴에 담기"}
             </button>
             <CopyProductName name={product.name} />
+            <ProductPhotoSource product={product} />
             {purchase && <a href={purchase.url} data-usage-feature="feature_product_purchase" target="_blank" rel={purchase.affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"} className="text-xs font-semibold text-emerald-800 underline underline-offset-2">{purchase.label}</a>}
             {product.officialUrl && product.officialUrl !== purchase?.url && <a href={product.officialUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">공식 제품 정보</a>}
             {product.listingUrl && product.listingUrl !== purchase?.url && <a href={product.listingUrl} target="_blank" rel="noreferrer" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">판매처 제품 정보</a>}
