@@ -7,6 +7,7 @@ import expansion from "../data/routineLookupExpansion.json";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
+import qualificationAvailabilityBlocked from "./qualificationAvailabilityBlocked";
 import { browserFingerprint } from "./provisionalCareCandidates";
 import { getRoutineLookupProduct } from "./routineLookup";
 import { getProductById } from "./productCatalog";
@@ -71,15 +72,14 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const resolved=resolveProduct(id);
   if(!resolved||resolved.id!==id||catalogProduct(id))continue;
   const matches=listingData.products.filter(p=>p.id===id),p=matches[0],f=formulaData[id],e=evidenceData[id];
-  if(matches.length!==1||!p||!f||!e||p.isAvailable===false||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
+  if(matches.length!==1||!p||!f||!e||qualificationAvailabilityBlocked(p,e)||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
    (listingData.discontinued??[]).some(x=>x.id===id)||(p.sourceMarket&&p.sourceMarket!=='KR')||
    f.category!==formulaCategoryForSlot(slot)||p.category!==f.category||p.name!==f.name||r.name!==f.name||
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
    resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
    !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
    f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
-   (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||e.lookupId!==id||e.formulaHash!==r.formulaHash||
-   /품절|단종|sold\s*out/i.test(String(e.observations?.availability??'')))continue;
+   (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||e.lookupId!==id||e.formulaHash!==r.formulaHash )continue;
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;

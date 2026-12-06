@@ -10,6 +10,7 @@ import {products} from "../data/products";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import {isDiscontinued} from "./discontinuedProducts";
+import qualificationAvailabilityBlocked from "./qualificationAvailabilityBlocked";
 import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
 import {getProductById} from "./productCatalog";
 import {relatedBasicCareApprovalConflict} from "./relatedBasicCareApprovalConflict";
@@ -46,7 +47,7 @@ function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,ex
  if(duplicate)blocked.push("existing_catalog_alias_or_identity");
  if(relatedConflict)blocked.push(relatedConflict);
  if(alreadyProposed)blocked.push("existing_basic_proposal");
- if(excluded||!p||p.isAvailable===false||(p.sourceMarket&&p.sourceMarket!=="KR"))blocked.push("inactive_or_out_of_scope");
+ if(excluded||!p||qualificationAvailabilityBlocked(p,e)||(p.sourceMarket&&p.sourceMarket!=="KR"))blocked.push("inactive_or_out_of_scope");
  if(!f||!categories.includes(f.category))blocked.push("category_not_in_first_wave");
  if(!f||!p||p.id!==id||p.name!==f.name||p.category!==f.category||!f.volume||p.volume!==f.volume||
  p.officialUrl!==f.sourceUrl||!/^https:\/\//.test(f.sourceUrl)||!dateOK(f.checkedAt,now)||
@@ -59,7 +60,6 @@ function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,ex
  if(fact("facialUse")!=="face")missing.push("official_face_use");
  if(typeof fact("useDirections")!=="string"||!fact("useDirections").trim())missing.push("official_use_directions");
  if(fact("role")!==(f?.category==="cleanser"?"cleansing":"hydration"))missing.push("official_basic_role");
- if(/품절|단종|sold\s*out/i.test(String(e?.observations?.availability??"")))blocked.push("availability_unresolved");
  if(special.test(f?.name??""))blocked.push("special_use_requires_separate_review");
  if(f?.category==="cleanser"&&alternateCleanser.test(f.name))blocked.push("alternate_cleanser_format_requires_separate_review");
  const ingredients=Array.isArray(f?.ingredients)?f.ingredients.filter(x=>typeof x==="string"):[];
@@ -96,13 +96,13 @@ function actual(id,f){
  const slot=f.category==="moisturizer"?"cream":f.category;
  const e=evidence[id],directions=e?.facts?.useDirections?.value;
  // A synthetic declaration is used only to exercise the production gate, never
- // to assert availability or actual reviewer decisions.
+ // to assert actual reviewer decisions.
  if(!row.blocked.length&&!row.missing.length&&slot!=="cream"){
   const format=slot==="cleanser"?(/폼|거품|foam/iu.test(f.name)?"foam":/젤|gel/iu.test(f.name)?"gel":null):"leave_on";
-  const hypothetical={formulaHash:row.formulaHash,categoryReview:{formulaHash:row.formulaHash,reviewedAt:new Date().toISOString(),ordinaryUseConfirmed:true,unresolvedCautions:false,availabilityConfirmed:true,format,rinseOff:slot==="cleanser"}};
+  const hypothetical={formulaHash:row.formulaHash,categoryReview:{formulaHash:row.formulaHash,reviewedAt:new Date().toISOString(),ordinaryUseConfirmed:true,unresolvedCautions:false,format,rinseOff:slot==="cleanser"}};
   if(!expandedBasicCareGate({slot,record:hypothetical,formula:f,evidence:e,directions}))row.blocked.push("actual_runtime_slot_gate_rejects_even_hypothetical_review");
  }
- if(!row.blocked.length&&slot!=="cream")row.missing.push("explicit_category_safety_and_availability_review");
+ if(!row.blocked.length&&slot!=="cream")row.missing.push("explicit_category_safety_review");
  row.status=row.blocked.length?"blocked":row.missing.length?"needs_evidence":"manual_basic_review_candidate";
  return row;
 }

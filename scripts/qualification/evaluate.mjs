@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
@@ -42,7 +43,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const base = {lookupId,ruleVersion:RULE_VERSION};
   const stop = (status,gaps,extra={}) => ({...base,status,gaps,...extra});
   if (!listing || !f) return stop('hold',['missing_listing_or_formula']);
-  if (excluded || scopeIssue || excludedName.test(listing.name) || listing.isAvailable === false ||
+  if (excluded || scopeIssue || excludedName.test(listing.name) || qualificationAvailabilityBlocked(listing,e) ||
       (listing.sourceMarket && listing.sourceMarket !== 'KR') || !categories.has(listing.category))
     return stop('excluded',['out_of_scope_or_discontinued']);
   if (listing.id !== lookupId || listing.name !== f.name || listing.category !== f.category ||
