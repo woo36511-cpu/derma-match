@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:54:04Z",
+  "updatedAt": "2026-12-06T15:48:58Z",
   "baseCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "브이앤에이뷰티",
+  "nextBrandKey": "블라이드",
   "counts": {
     "queue": 475,
-    "brandsChecked": 183,
+    "brandsChecked": 185,
     "brandsFullyCovered": 0,
-    "newCandidates": 7,
-    "pendingPublication": 0
+    "newCandidates": 5,
+    "pendingPublication": 5
   },
   "brands": {
     "비오투름": {
@@ -49810,21 +49810,429 @@
           "nextAction": "현행 국내 단품 공식 판매 상세 확인."
         }
       ],
-      "candidates": []
+      "candidates": [],
+      "latestRevisit": {
+        "url": "https://shillaipark.com/estore/kr/ko/b/BRINGGREEN",
+        "status": "alternative_public_brand_page_checked",
+        "lastPage": null,
+        "checkedAt": "2026-12-07",
+        "newCandidates": 0,
+        "observation": "면세 브랜드관 공개 목록 대조. 국내 판매 토너패드 본품·대나무 세럼의 보완 근거는 미확인."
+      }
+    },
+    "브이앤에이뷰티": {
+      "aliases": [
+        "V&A Beauty",
+        "브이앤에이 뷰티"
+      ],
+      "categories": {
+        "cleanser": "공식 135ml 상세 1000000039와 GS SHOP 단품 고시 대조.",
+        "toner": "공식 리뉴얼 120ml 1000000676 직접 상세 확인. 구형 판매처 색인과 별도 ID 부여하지 않음.",
+        "serum": "공식 하이드로 글루 에센스 68ml 확인. 래디언스 앰플과 미스트는 기존 ID 유지.",
+        "moisturizer": "공식 하이드로 프로텍션 크림 100ml 확인. 안티옥시던트 하이드레이션 크림 50ml는 기등록 시너지 크림과 중복 대기."
+      },
+      "sources": [
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001",
+          "scope": "공식 전체상품 첫 공개 목록",
+          "status": "partially_checked",
+          "firstPageChecked": true,
+          "lastPage": null,
+          "observation": "공개 목록에서 더보기 확인. robots.txt의 기본 사용자 에이전트 규칙으로 자동 수집은 중단.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001001",
+          "scope": "공식 스킨케어·세부 분류 또는 신규상품",
+          "status": "public_index_and_list_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001001001",
+          "scope": "공식 스킨케어·세부 분류 또는 신규상품",
+          "status": "public_index_and_list_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001001002",
+          "scope": "공식 스킨케어·세부 분류 또는 신규상품",
+          "status": "public_index_and_list_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001001003",
+          "scope": "공식 스킨케어·세부 분류 또는 신규상품",
+          "status": "public_index_and_list_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001001004",
+          "scope": "공식 스킨케어·세부 분류 또는 신규상품",
+          "status": "public_index_and_list_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001007",
+          "scope": "공식 스킨케어·세부 분류 또는 신규상품",
+          "status": "public_index_and_list_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.va-beauty.com/sitemap.xml",
+          "scope": "공식 사이트맵",
+          "status": "unavailable",
+          "observation": "XML 대신 서비스 오류 안내 HTML.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A007211",
+          "scope": "공식 유통 브랜드관",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "대표 상품 및 기존 ID 대조, 동적 전체 목록 마지막 페이지 미확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://stores.auction.co.kr/VABEAUTY",
+          "scope": "옥션 공식 판매자 브랜드관",
+          "status": "partially_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.gsshop.com/section/brandSect/250181",
+          "scope": "GS SHOP 브랜드관과 클렌징 폼 135ml 단품",
+          "status": "partially_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체·스킨케어 더보기와 허용 국내 판매처 브랜드관 마지막 페이지."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "1000000677",
+          "name": "안티옥시던트 하이드레이션 크림",
+          "volume": "50ml",
+          "sourceUrl": "https://m.va-beauty.com/goods/goods_view.php?goodsNo=1000000677",
+          "existingLookupId": "listed:45e2f606be26cf60e93efb23",
+          "existingListingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224880",
+          "checkedAt": "2026-12-07",
+          "status": "renewal_identity_pending",
+          "nextAction": "같은 용량·제조사이며 공개 자료에서 성분 순서가 같은 단서가 있어 새 ID를 보류. 공식 자료로 리뉴얼 전후 동일성 확정."
+        }
+      ],
+      "existingAndExcluded": [
+        {
+          "sourceProductId": "1000000681",
+          "id": "listed:bca7a3af320227c64074affe",
+          "reason": "리뉴얼 래디언스 앰플 50ml 기등록 상세와 대응."
+        },
+        {
+          "sourceProductId": "1000000665",
+          "id": "listed:b850ba47fdb1cae0ebaeb297",
+          "reason": "안티옥시던트 미스트 100ml 기등록 상세 유지."
+        }
+      ],
+      "brand": "브이앤에이뷰티",
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "candidates": [
+        {
+          "id": "listed:cfa39c3a850ae0351e144",
+          "name": "브이앤에이뷰티 클래리파잉 클렌징 폼",
+          "brand": "브이앤에이뷰티",
+          "brandAlias": "V&A Beauty",
+          "category": "cleanser",
+          "volume": "135ml",
+          "listingUrl": "https://www.va-beauty.com/goods/goods_view.php?goodsNo=1000000039",
+          "sourceProductId": "1000000039",
+          "retailEvidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1002689807",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 상세",
+          "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 654,
+          "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+          "validationRunId": 47669062596
+        },
+        {
+          "id": "listed:78ff9f4de4c1409a5bdbe",
+          "name": "브이앤에이뷰티 안티옥시던트 에센스 토너",
+          "brand": "브이앤에이뷰티",
+          "brandAlias": "V&A Beauty",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://m.va-beauty.com/goods/goods_view.php?goodsNo=1000000676",
+          "sourceProductId": "1000000676",
+          "retailEvidenceUrl": null,
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 상세",
+          "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 654,
+          "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+          "validationRunId": 47669062596
+        },
+        {
+          "id": "listed:7fb3400fac460cdd7d447",
+          "name": "브이앤에이뷰티 하이드로 글루 에센스",
+          "brand": "브이앤에이뷰티",
+          "brandAlias": "V&A Beauty",
+          "category": "serum",
+          "volume": "68ml",
+          "listingUrl": "https://m.va-beauty.com/goods/goods_view.php?goodsNo=1000000678",
+          "sourceProductId": "1000000678",
+          "retailEvidenceUrl": null,
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 상세",
+          "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 654,
+          "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+          "validationRunId": 47669062596
+        },
+        {
+          "id": "listed:a1cf808333cc8fcbb83b8",
+          "name": "브이앤에이뷰티 하이드로 프로텍션 크림",
+          "brand": "브이앤에이뷰티",
+          "brandAlias": "V&A Beauty",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://m.va-beauty.com/goods/goods_view.php?goodsNo=1000000679",
+          "sourceProductId": "1000000679",
+          "retailEvidenceUrl": null,
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 상세",
+          "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 654,
+          "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+          "validationRunId": 47669062596
+        }
+      ]
+    },
+    "브이티": {
+      "aliases": [
+        "브이티코스메틱",
+        "VT Cosmetics",
+        "VT"
+      ],
+      "categories": {
+        "cleanser": "전제품 20쪽 및 사이트맵에서 세안제 카드를 대조. 리들샷 클렌저 981은 기등록 제품과 용량 대기.",
+        "toner": "전제품 20쪽 및 사이트맵에서 토너·패드 대조. 신규회원 판매행과 기등록 동일명은 별도 등록 보류.",
+        "serum": "레티날 펩타이드 세럼 30ml 국내 본품 공식 상세 2472 확인.",
+        "moisturizer": "전제품과 사이트맵에서 크림 확인. 약국 전용, 스팟용 및 행사 표기 묶음의 식별과 용도 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=583",
+          "scope": "공식 전제품 페이지 및 네 제품군 카드",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 20,
+          "listedRows": 232,
+          "checkedAt": "2026-12-07",
+          "lastPageProof": "페이지 1~20 국내 상품 카드 모두 수신. 20쪽 번호 활성, 다음·마지막 링크 비활성."
+        },
+        {
+          "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=72",
+          "scope": "NEW",
+          "status": "partially_checked",
+          "pagesChecked": [
+            1
+          ],
+          "announcedLastPage": 7,
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=119",
+          "scope": "BEST",
+          "status": "partially_checked",
+          "pagesChecked": [
+            1
+          ],
+          "announcedLastPage": 18,
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=218",
+          "scope": "리들샷",
+          "status": "partially_checked",
+          "pagesChecked": [
+            1
+          ],
+          "announcedLastPage": 9,
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=326",
+          "scope": "피디알엔",
+          "status": "partially_checked",
+          "pagesChecked": [
+            1
+          ],
+          "announcedLastPage": 4,
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.vt-cosmetics.com/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "status": "checked",
+          "lastPage": 1,
+          "listedProductUrls": 240,
+          "checkedAt": "2026-12-07",
+          "observation": "사이트맵에 있으나 전제품 목록에 없는 35개 ID 대조. 가입·행사 목록, 범위 밖 제형, 기존 상품 및 국내 단품 비교 대기가 섞여 있음."
+        }
+      ],
+      "unconfirmed": [
+        "NEW·BEST·리들샷·PDRN 개별 분류 첫 페이지 이후",
+        "국내 허용 판매처 브랜드관 전체·분류 마지막 페이지",
+        "전제품 미노출 사이트맵 ID의 일부 국내 단품 상세"
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "981",
+          "name": "리들샷 클렌저",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=981",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "기존 1979 및 판매처 등록과 본품 용량 및 버전 대조."
+        },
+        {
+          "sourceProductId": "2486",
+          "name": "레티날 펩타이드 스팟 크림",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2486",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "일반 얼굴 보습제에 해당하는지 공식 사용법 확인."
+        },
+        {
+          "sourceProductId": "1320",
+          "name": "피디알엔 크림 100",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1320",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2301",
+          "name": "레티날 펩타이드 캡슐 크림",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2301",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2275",
+          "name": "비타민 C 아스타잔틴 세럼",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2275",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2305",
+          "name": "비타민C 아스타잔틴 캡슐 크림",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2305",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2308",
+          "name": "라이스 세라마이드 세럼",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2308",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2164",
+          "name": "리들샷 포 맨 올인원",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2164",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2379",
+          "name": "레티날 프로 크림 0.1",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2379",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2380",
+          "name": "레티날 프로 크림 0.05",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2380",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        },
+        {
+          "sourceProductId": "2381",
+          "name": "레티날 프로 크림 0.025",
+          "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2381",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 정규 본품 상세, 용량 및 동종 기등록·약국용/행사 SKU 대조."
+        }
+      ],
+      "brand": "브이티",
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "candidates": [
+        {
+          "id": "listed:10be02daf5b129a074122",
+          "name": "브이티 레티날 펩타이드 세럼",
+          "brand": "브이티",
+          "brandAlias": "VT Cosmetics",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=0&display_group=1&product_no=2472",
+          "sourceProductId": "2472",
+          "retailEvidenceUrl": null,
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 상세",
+          "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 654,
+          "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+          "validationRunId": 47669062596
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T14:54:04Z",
+    "checkedAt": "2026-12-06T15:48:58Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-    "newlyMerged": 7,
+    "newlyMerged": 0,
     "productionVerified": 1,
-    "deploymentStatus": "six_hour_wait_and_active_formula_display_regression",
-    "newPr": 653,
-    "newPrHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
-    "newPrStatus": "passed_and_merged",
-    "newlySubmitted": 7,
+    "deploymentStatus": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
+    "newPr": 654,
+    "newPrHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+    "newPrStatus": "in_progress",
+    "newlySubmitted": 5,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
     "otherPendingPrs": [],
@@ -49898,7 +50306,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T14:48:28Z",
+    "aliasCheckedAt": "2026-12-06T15:48:58Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -50364,8 +50772,9 @@
     "currentMainWorkflow": {
       "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
       "runId": 47663522515,
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success",
+      "build": "success"
     },
     "rejectedAttemptHistory": [
       {
@@ -50404,7 +50813,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T14:48:28Z",
+    "lastProductionRequestCheckAt": "2026-12-06T15:48:58Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
@@ -50484,7 +50893,7 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T14:54:04Z",
+      "checkedAt": "2026-12-06T15:48:58Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
@@ -50493,7 +50902,7 @@
       "productionState": "READY",
       "latestSeenMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
-      "status": "six_hour_wait_and_active_formula_display_regression",
+      "status": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
       "latestProductionRequest": {
         "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
         "createdAt": "2026-12-06T09:45:26.655Z",
@@ -50505,8 +50914,9 @@
       "latestMainCi": {
         "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
         "runId": 47663522515,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "build": "success"
       },
       "latestValidatedMain": {
         "commit": "16a752e8acbda10663c8412332427ed3831f43c0",
@@ -50583,10 +50993,11 @@
         "combinedTree": "38a900f0343683bcb6e8f733fcf177213af42ca2",
         "localTests": 34,
         "localBuild": "success"
-      }
+      },
+      "earliestIntervalHasElapsed": true
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T14:54:04Z",
+      "checkedAt": "2026-12-06T15:48:58Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
@@ -50595,7 +51006,7 @@
       "productionState": "READY",
       "latestSeenMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
-      "status": "six_hour_wait_and_active_formula_display_regression",
+      "status": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
       "latestProductionRequest": {
         "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
         "createdAt": "2026-12-06T09:45:26.655Z",
@@ -50607,8 +51018,9 @@
       "latestMainCi": {
         "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
         "runId": 47663522515,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "build": "success"
       },
       "latestValidatedMain": {
         "commit": "16a752e8acbda10663c8412332427ed3831f43c0",
@@ -50685,7 +51097,8 @@
         "combinedTree": "38a900f0343683bcb6e8f733fcf177213af42ca2",
         "localTests": 34,
         "localBuild": "success"
-      }
+      },
+      "earliestIntervalHasElapsed": true
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -50718,7 +51131,7 @@
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
     },
-    "newPrValidationRunId": 47662864097,
+    "newPrValidationRunId": 47669062596,
     "newPrMergeCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1"
   },
   "queueExclusions": {
@@ -50727,53 +51140,41 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "브리올옴므",
-      "브링그린"
+      "브이앤에이뷰티",
+      "브이티"
     ],
     "revisitedBrands": [
-      "비오투름"
+      "브링그린"
     ],
     "revisitSources": [
       {
-        "url": "https://www.bioturm.co.kr/category/face-care/119/",
-        "status": "public_list_reconfirmed",
-        "lastPage": 1,
-        "listedRows": 5,
+        "url": "https://shillaipark.com/estore/kr/ko/b/BRINGGREEN",
+        "status": "alternative_public_brand_page_checked",
+        "lastPage": null,
+        "checkedAt": "2026-12-07",
         "newCandidates": 0,
-        "checkedAt": "2026-12-06"
+        "observation": "면세 브랜드관 공개 목록 대조. 국내 판매 토너패드 본품·대나무 세럼의 보완 근거는 미확인."
       }
     ],
-    "newCandidates": 7,
-    "eligibleCandidates": 7,
-    "identityPending": 3,
-    "pr": 653,
-    "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
-    "ciStatus": "passed_and_merged",
-    "validationRunId": 47662864097,
-    "merged": 7,
+    "newCandidates": 5,
+    "eligibleCandidates": 5,
+    "identityPending": 12,
+    "pr": 654,
+    "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
+    "ciStatus": "in_progress",
+    "validationRunId": 47669062596,
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "브이앤에이뷰티",
-    "checkedPercent": 38.5,
+    "nextBrandKey": "블라이드",
+    "checkedPercent": 38.9,
     "checkedQueueCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-    "queueBasis": "직전 대기열 기준 커밋 이후 공식 확장에 기존 브랜드 상품 2건 추가, 기본 및 판매처 카탈로그의 새로운 브랜드 없음.",
     "blockedSources": [
       {
-        "url": "https://m.gmarket.co.kr/n/minishop/briall?all=true",
-        "reason": "색인 공개 목록 확인. 마지막 페이지는 미확인."
-      },
-      {
-        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253",
-        "reason": "공개 전체/클렌징/스킨케어 분류 목록이 동적으로 비어 마지막 페이지 미확인."
+        "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001",
+        "reason": "기본 robots 제한으로 공개 목록 표본만 확인. 마지막 페이지 미확인."
       }
     ],
-    "localSearchTestCount": 34,
-    "localBuild": "success",
-    "priorityRevisit": [
-      "브링그린"
-    ],
-    "mergedByPr": {
-      "653": 7
-    },
-    "lastMergeCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1"
+    "localSearchTestCount": 35,
+    "localBuild": "success"
   }
 }
