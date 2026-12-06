@@ -100,7 +100,7 @@ function auditCanonicalFields({id,formula,hash,evidence,now=Date.now()}){
  return {identityConflict:false,...summarizeFields(claims.map(claim=>assessEvidence({id,formula,hash,claim,now})))};
 }
 function summarizeSupplementaryEvidence(graded){
- const rows=Object.entries(graded.fields??{}).flatMap(([field,items])=>items.filter(x=>!graded.conflicts?.includes(field)&&(["S","C","D"].includes(x.tier)||x.use==="limited_product_description"||x.link==="product_only")).map(x=>({field,tier:x.tier,use:x.use,link:x.link,value:x.value,sourceUrl:x.sourceUrl,checkedAt:x.checkedAt,formulaHash:x.formulaHash})));
+ const rows=Object.entries(graded.fields??{}).flatMap(([field,items])=>items.filter(x=>!graded.conflicts?.includes(field)&&(["C","D"].includes(x.tier)||x.use==="limited_product_description"||x.link==="product_only")).map(x=>({field,tier:x.tier,use:x.use,link:x.link,value:x.value,sourceUrl:x.sourceUrl,checkedAt:x.checkedAt,formulaHash:x.formulaHash})));
  return rows.filter((x,i)=>rows.findIndex(y=>same(x,y))===i);
 }
 module.exports={assessEvidence,summarizeFields,compareDescriptivePreference,auditCanonicalFields,summarizeSupplementaryEvidence};

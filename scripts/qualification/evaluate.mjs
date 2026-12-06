@@ -4,7 +4,6 @@ import ingredientSignals from '../../src/utils/qualificationIngredientSignals.js
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
-const normalize = s => String(s).normalize('NFKC').trim();
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 const https = s => { try { return new URL(s).protocol === 'https:'; } catch { return false; } };
 export const fingerprint = f => createHash('sha256').update(JSON.stringify([
