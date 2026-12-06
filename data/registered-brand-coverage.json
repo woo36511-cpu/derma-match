@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:55:09Z",
+  "updatedAt": "2026-12-06T16:53:27Z",
   "baseCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "블라이드",
+  "nextBrandKey": "블랑드비",
   "counts": {
     "queue": 475,
-    "brandsChecked": 185,
+    "brandsChecked": 187,
     "brandsFullyCovered": 0,
-    "newCandidates": 5,
-    "pendingPublication": 0
+    "newCandidates": 6,
+    "pendingPublication": 6
   },
   "brands": {
     "비오투름": {
@@ -50027,7 +50027,14 @@
           "validationRunId": 47669062596,
           "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         }
-      ]
+      ],
+      "latestRevisit": {
+        "url": "https://www.musinsa.com/products/2705636",
+        "scope": "브이앤에이뷰티 클렌징 폼 135mL 추가 국내 판매 상세",
+        "status": "public_product_detail_reconfirmed",
+        "checkedAt": "2026-12-07",
+        "newCandidates": 0
+      }
     },
     "브이티": {
       "aliases": [
@@ -50234,20 +50241,426 @@
           "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         }
       ]
+    },
+    "블라이드": {
+      "brand": "블라이드",
+      "aliases": [
+        "BLITHE",
+        "블라이드코스메틱"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 전제품 158와 클렌징 164 대조. 486 신규, 기존 팩투폼 및 팩클렌저 ID 유지.",
+        "toner": "전제품 및 Pressed 대조. 토너스킨 165와 바이탈 트리트먼트의 세부 분류 확인 대기.",
+        "serum": "공식 전체와 앰플·세럼, Pressed 및 Targeted 대조. 프레스드 4종과 히알루론산 1종 상세 확인.",
+        "moisturizer": "전제품과 수분보습 173 확인. 프라이밍 SKU 337 제외. 세트 내 비타민 크림의 정규 단품 상세 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=158",
+          "scope": "공식 전제품",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 3,
+          "listedRows": 41,
+          "lastPageProof": "총 3쪽, 실제 페이지별 카드 20·20·1개.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=164",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 6,
+          "lastPageProof": "공개 분류 목록에서 추가 페이지 또는 더보기 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=173",
+          "scope": "수분·보습",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 12,
+          "lastPageProof": "공개 분류 목록에서 추가 페이지 또는 더보기 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=177",
+          "scope": "Pressed",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 16,
+          "lastPageProof": "공개 분류 목록에서 추가 페이지 또는 더보기 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=477",
+          "scope": "Targeted",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 6,
+          "lastPageProof": "공개 분류 목록에서 추가 페이지 또는 더보기 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=484",
+          "scope": "앰플·세럼",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 15,
+          "lastPageProof": "공개 분류 목록에서 추가 페이지 또는 더보기 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=165",
+          "scope": "토너스킨",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "공식 사이트맵의 카테고리 확인, 공개 목록 조회 시간 초과.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blithecosmetic.co.kr/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "status": "checked",
+          "lastPage": 1,
+          "listedProductUrls": 53,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002359",
+          "scope": "올리브영 브랜드관",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "대표 품목·분류 확인. 동적 목록 마지막 페이지 미확인.",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "공식 토너스킨 카테고리의 실제 마지막 페이지",
+        "허용 국내 판매처 브랜드관 전체 및 일부 상품의 본품 상세"
+      ],
+      "existingAndExcluded": [
+        {
+          "id": "listed:eea4114673b6564e747d2309",
+          "reason": "기등록 머드팩투폼 120ml."
+        },
+        {
+          "id": "listed:1c9f1307109d29c92c0830c4",
+          "reason": "기등록 PDRN 팩클렌저."
+        },
+        {
+          "sourceProductId": "337",
+          "reason": "메이크업 프라이머."
+        },
+        {
+          "sourceProductId": "522",
+          "reason": "클렌징 밤."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "34",
+          "name": "바이탈 에센스 8 너리싱 빈스 123ml 리뉴얼",
+          "nextAction": "리뉴얼 정규 본품의 공식 상세 직접 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=34",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        },
+        {
+          "sourceProductId": "467",
+          "name": "바이탈 트리트먼트 6 카밍 리브스",
+          "nextAction": "국내 정규 본품의 용량 및 토너/에센스 분류 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=467",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        },
+        {
+          "sourceProductId": "530",
+          "name": "바이탈 트리트먼트 9 에센셜 시즈 150ml",
+          "nextAction": "공식 고시의 세안 후 첫 단계 사용을 확인. 토너스킨 분류 또는 에센스 분류 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=530",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        },
+        {
+          "sourceProductId": "453",
+          "name": "타겟티드 블레미쉬 세럼 트라넥사믹애씨드 3.0",
+          "nextAction": "국내 본품 공식 상세와 용량 직접 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=453",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        },
+        {
+          "sourceProductId": "574",
+          "name": "타겟티드 포어 세럼 나이아신아마이드 22",
+          "nextAction": "국내 본품 공식 상세와 용량 직접 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=574",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        },
+        {
+          "sourceProductId": "581",
+          "name": "타겟티드 타이트닝 세럼 레티놀 0.1 30ml",
+          "nextAction": "앰플세럼 분류와 상품 카드 목주름 안내가 함께 표시. 얼굴용 사용 범위 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=581",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        },
+        {
+          "sourceProductId": "128",
+          "name": "인비트윈 오로라 미스트 세럼",
+          "nextAction": "공식 상세 용도와 정규 본품 용량 확인.",
+          "sourceUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=128",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:91952b178a414bf812f78",
+          "name": "블라이드 프레스드 세럼 툰드라 차가",
+          "brand": "블라이드",
+          "brandAlias": "BLITHE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=12",
+          "sourceProductId": "12",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 655,
+          "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+          "validationRunId": 47675497659
+        },
+        {
+          "id": "listed:6239dbdedba5d6d63466d",
+          "name": "블라이드 프레스드 세럼 크리스탈 아이스플랜트",
+          "brand": "블라이드",
+          "brandAlias": "BLITHE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=23",
+          "sourceProductId": "23",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 655,
+          "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+          "validationRunId": 47675497659
+        },
+        {
+          "id": "listed:be8041a234edf809ef670",
+          "name": "블라이드 프레스드 세럼 벨벳 얌",
+          "brand": "블라이드",
+          "brandAlias": "BLITHE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=35",
+          "sourceProductId": "35",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 655,
+          "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+          "validationRunId": 47675497659
+        },
+        {
+          "id": "listed:6ad72cae0ae1189b04a63",
+          "name": "블라이드 안티폴루에이징 포어 클렌징 폼 바하 0.5",
+          "brand": "블라이드",
+          "brandAlias": "BLITHE",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=486",
+          "sourceProductId": "486",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 655,
+          "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+          "validationRunId": 47675497659
+        },
+        {
+          "id": "listed:5cffb0511e2072e30723a",
+          "name": "블라이드 타겟티드 하이드레이팅 세럼 히알루론산 2.0",
+          "brand": "블라이드",
+          "brandAlias": "BLITHE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=505",
+          "sourceProductId": "505",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 655,
+          "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+          "validationRunId": 47675497659
+        },
+        {
+          "id": "listed:f44b260a51f8f137a4243",
+          "name": "블라이드 프레스드 세럼 골드 애프리콧",
+          "brand": "블라이드",
+          "brandAlias": "BLITHE",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://blithecosmetic.co.kr/product/detail.html?product_no=59",
+          "sourceProductId": "59",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 655,
+          "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+          "validationRunId": 47675497659
+        }
+      ]
+    },
+    "블랑네이처": {
+      "brand": "블랑네이처",
+      "aliases": [
+        "Blanc Nature",
+        "블랑 네이처"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 전제품과 BEST의 본품 244·13·204를 기등록 ID와 대조.",
+        "toner": "공식 전제품 175·231 기등록 대조.",
+        "serum": "공식 262 기등록. 카밍 세럼 30ml 264와 261 동일 버전 확인 대기.",
+        "moisturizer": "스네일 크림 11 기등록. 263은 마스크팩."
+      },
+      "sources": [
+        {
+          "url": "https://blancnature.co.kr/category/shop/45/",
+          "scope": "공식 전제품",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 2,
+          "listedRows": 19,
+          "lastPageProof": "실제 두 번째 페이지 및 종점 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blancnature.co.kr/product/list.html?cate_no=46",
+          "scope": "공식 BEST",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 2,
+          "listedRows": 13,
+          "lastPageProof": "실제 두 번째 페이지 및 종점 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blancnature.co.kr/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "status": "unavailable",
+          "httpStatus": 404,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blancnature.co.kr/product/list.html?cate_no=49",
+          "scope": "피부과전용",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "전제품 HTML에서 숨김 목록. 공개 경로 요청 시간 초과.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A008671",
+          "scope": "올리브영 브랜드관",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "공개 브랜드 페이지 확인, 동적 목록 종점 미확인.",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "피부과전용 경로와 국내 판매처 전체 목록",
+        "카밍 세럼 261·264 동일 처방 및 정규 본품 관계"
+      ],
+      "existingAndExcluded": [
+        {
+          "sourceProductIds": [
+            "11",
+            "13",
+            "175",
+            "204",
+            "231",
+            "244",
+            "262"
+          ],
+          "reason": "이미 등록된 본품."
+        },
+        {
+          "sourceProductId": "263",
+          "reason": "마스크팩."
+        },
+        {
+          "sourceProductIds": [
+            "12",
+            "200"
+          ],
+          "reason": "티트리 스팟 오일·롤온."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "264",
+          "sourceUrl": "https://blancnature.co.kr/product/detail.html?product_no=264",
+          "existingLookupId": "lookup:blancnature:261",
+          "checkedAt": "2026-12-07",
+          "status": "domestic_version_identity_pending",
+          "nextAction": "두 SKU의 동일 국내 본품 포장 또는 책임판매업자 전성분 고시 대조."
+        }
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "id": "lookup:blancnature:261",
+          "sourceProductId": "264",
+          "sourceUrl": "https://blancnature.co.kr/product/detail.html?product_no=264",
+          "existingListingUrl": "https://blancnature.co.kr/product/detail.html?product_no=261",
+          "supplementaryUrl": "https://blancnature.co.kr/article/qa/6/40274/",
+          "market": "KR",
+          "version": "시카클리어 카밍 세럼 30ml 국내 본품",
+          "checkedAt": "2026-12-07",
+          "status": "domestic_version_identity_pending",
+          "observation": "공식 현행 목록에는 카밍 세럼 30ml SKU 264, 디얼신스 공식 검색에는 같은 이름·용량의 SKU 261이 있음. 264 정규 단품 옵션 확인. 공식 게시판에 리뉴얼 전후 성분 동일 문의가 있으나 공개 답변은 확인되지 않음. 261 검색·루틴 ID 유지 앱 테스트 통과.",
+          "nextAction": "두 SKU의 동일 국내 본품 포장 또는 책임판매업자 전성분 고시 대조."
+        }
+      ],
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T15:55:09Z",
+    "checkedAt": "2026-12-06T16:53:27Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-    "newlyMerged": 5,
+    "newlyMerged": 0,
     "productionVerified": 1,
     "deploymentStatus": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
-    "newPr": 654,
-    "newPrHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-    "newPrStatus": "passed_and_merged",
-    "newlySubmitted": 5,
+    "newPr": 655,
+    "newPrHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+    "newPrStatus": "in_progress",
+    "newlySubmitted": 6,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
     "otherPendingPrs": [],
@@ -50321,7 +50734,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T15:55:09Z",
+    "aliasCheckedAt": "2026-12-06T16:53:27Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -50787,8 +51200,9 @@
     "currentMainWorkflow": {
       "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "runId": 47669717446,
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success",
+      "build": "success"
     },
     "rejectedAttemptHistory": [
       {
@@ -50827,7 +51241,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T15:55:09Z",
+    "lastProductionRequestCheckAt": "2026-12-06T16:53:27Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -50908,7 +51322,7 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T15:55:09Z",
+      "checkedAt": "2026-12-06T16:53:27Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
@@ -50929,12 +51343,13 @@
       "latestMainCi": {
         "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
         "runId": 47669717446,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "build": "success"
       },
       "latestValidatedMain": {
-        "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-        "runId": 47663522515,
+        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "runId": 47669717446,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
@@ -51012,7 +51427,7 @@
       "earliestIntervalHasElapsed": true
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T15:55:09Z",
+      "checkedAt": "2026-12-06T16:53:27Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
@@ -51033,12 +51448,13 @@
       "latestMainCi": {
         "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
         "runId": 47669717446,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "build": "success"
       },
       "latestValidatedMain": {
-        "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-        "runId": 47663522515,
+        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "runId": 47669717446,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
@@ -51146,7 +51562,7 @@
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
     },
-    "newPrValidationRunId": 47669062596,
+    "newPrValidationRunId": 47675497659,
     "newPrMergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
   },
   "queueExclusions": {
@@ -51155,52 +51571,44 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "브이앤에이뷰티",
-      "브이티"
+      "블라이드",
+      "블랑네이처"
     ],
     "revisitedBrands": [
-      "브링그린"
+      "브이앤에이뷰티"
     ],
     "revisitSources": [
       {
-        "url": "https://shillaipark.com/estore/kr/ko/b/BRINGGREEN",
-        "status": "alternative_public_brand_page_checked",
-        "lastPage": null,
+        "url": "https://www.musinsa.com/products/2705636",
+        "scope": "브이앤에이뷰티 클렌징 폼 135mL 추가 국내 판매 상세",
+        "status": "public_product_detail_reconfirmed",
         "checkedAt": "2026-12-07",
-        "newCandidates": 0,
-        "observation": "면세 브랜드관 공개 목록 대조. 국내 판매 토너패드 본품·대나무 세럼의 보완 근거는 미확인."
+        "newCandidates": 0
       }
     ],
-    "newCandidates": 5,
-    "eligibleCandidates": 5,
-    "identityPending": 12,
-    "pr": 654,
-    "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-    "ciStatus": "passed_and_merged",
-    "validationRunId": 47669062596,
-    "merged": 5,
+    "newCandidates": 6,
+    "eligibleCandidates": 6,
+    "identityPending": 8,
+    "pr": 655,
+    "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+    "ciStatus": "in_progress",
+    "validationRunId": 47675497659,
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "블라이드",
-    "checkedPercent": 38.9,
+    "nextBrandKey": "블랑드비",
+    "checkedPercent": 39.4,
     "checkedQueueCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
     "blockedSources": [
       {
-        "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001",
-        "reason": "기본 robots 제한으로 공개 목록 표본만 확인. 마지막 페이지 미확인."
+        "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=165",
+        "reason": "공개 토너·스킨 목록 시간 초과."
+      },
+      {
+        "url": "https://blancnature.co.kr/product/list.html?cate_no=49",
+        "reason": "공개 피부과전용 경로 시간 초과."
       }
     ],
-    "localSearchTestCount": 35,
-    "localBuild": "success",
-    "mergedByPr": {
-      "654": 5
-    },
-    "lastMergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-    "vtOfficialLastPages": {
-      "all": 20,
-      "new": 7,
-      "best": 18,
-      "reedle": 9,
-      "pdrn": 4
-    }
+    "localSearchTestCount": 34,
+    "localBuild": "success"
   }
 }
