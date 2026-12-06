@@ -15,13 +15,11 @@ test("reads the statutory Korean disclosure for the exact Blanc Nature Calming S
   expect(exactRoutineLookupProducts(product.name, "serum")).toContain(product);
   const active = publishedFormulas[id];
   const archive = recheckArchive.products[id];
-  // A genuine recheck hold may archive this fixture. Keep its exact historical
-  // assertions and verify that the production reader never treats it as active.
-  if (!active) {
-    expect(archive).toBeDefined();
-    expect(archive).toMatchObject({ eligibility: "review_only", currentlyActive: false });
-    expect(archive.latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
-  }
+  // A genuine hold may archive the fixture, but it cannot become active evidence.
+  const archiveIsValid = archive?.eligibility === "review_only" &&
+    archive?.currentlyActive === false &&
+    archive?.latestRecheck?.reason === "full_formula_or_identity_unconfirmed";
+  expect(Boolean(active) || archiveIsValid).toBe(true);
   const saved = active ?? archive.versions[archive.latestRecheck.previousEvidenceHash].previousVerified;
   expect(readOfficialFormula(null, product, Date.parse(saved.checkedAt))).toBe(active ?? null);
   expect(saved.sourceUrl).toBe(product.officialUrl);
@@ -745,6 +743,9 @@ verifiedFixtureEach([
   ["lookup:avca:298", "moisturizer", "500ml", 36, "마데카소사이드"],
   ["lookup:avca:299", "toner", "1000ml", 42, "세라마이드이오피"],
   ["lookup:avca:301", "toner", "400ml", 38, "티아민에이치씨엘"],
+  ["lookup:avca:303", "toner", "120ml", 29, "세라마이드이오피"],
+  ["lookup:avca:306", "serum", "50ml", 38, "리모넨"],
+  ["lookup:avca:307", "moisturizer", "120ml", 35, "포타슘하이알루로네이트"],
 ])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
@@ -754,6 +755,6 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients.at(-1)).toBe(last);
-  expect(readOfficialFormula(null, { ...product, volume: "120ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, volume: volume === "120ml" ? "50ml" : "120ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });

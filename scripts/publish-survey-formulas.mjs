@@ -14,11 +14,12 @@ const archive = archivePath ? await read(archivePath).catch(error => {
   throw error;
 }) : null;
 if (archive && (archive.schemaVersion !== 1 || archive.purpose !== "review_only_not_recommendation" || !archive.products || Array.isArray(archive.products))) throw new Error("Unrecognized recheck archive");
-const [report, catalog, existing, base] = await Promise.all([read(reportPath), read(catalogPath),
+const [report, catalog, existing, base, retailerDisclosures] = await Promise.all([read(reportPath), read(catalogPath),
   read(outputPath).catch(error => {
     if (error.code === "ENOENT") return {};
     throw error;
-  }), read(new URL("../src/data/routineLookupProducts.json", import.meta.url))]);
+  }), read(new URL("../src/data/routineLookupProducts.json", import.meta.url)),
+  read(new URL("../data/reviewed-retailer-formula-disclosures.json", import.meta.url))]);
 if (report.scope !== "ingredient_signals_pending_product_fit_review") throw new Error("Unrecognized formula report");
 const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 // The Korean 100 mL product page shows squalane on the bottle, but its ingredient table omits it.
@@ -44,6 +45,21 @@ function wasAprilskinIdentityUnreadable(product, saved, review) {
       typeof saved.hydrationSignal !== "boolean") return false;
   const sku = aprilskinOfficialSku(product.officialUrl);
   return sku !== null && product.id === `lookup:aprilskin:${sku}` && aprilskinOfficialSku(saved.evidenceUrl) === sku;
+}
+
+// A reviewed disclosure can retain an exact active record through a parser miss.
+// It cannot activate an archived formula or renew its verification date.
+function hasReviewedRetailerDisclosure(product, saved, review, lastHold) {
+  if (review.failureReason !== "identity_fields_missing_or_unparseable" ||
+      review.declarationState !== "absent" || review.formulaChanged !== false ||
+      review.observedIngredientHash != null || review.hash != null || review.ingredients != null ||
+      hardReasons.has(review.lastAttemptFailureReason)) return false;
+  const proof = retailerDisclosures[product.id];
+  if (!proof || proof.officialUrl !== product.officialUrl || proof.volume !== product.volume ||
+      proof.evidenceUrl !== saved.evidenceUrl || proof.ingredientHash !== formulaHash(saved.ingredients)) return false;
+  const checked = Date.parse(proof.checkedAt);
+  return Number.isFinite(checked) && checked <= Date.parse(saved.checkedAt) &&
+    (!lastHold || checked > Date.parse(lastHold.attemptedAt));
 }
 
 // Previously reviewed, exact domestic records with a separately recorded official
@@ -103,16 +119,21 @@ for (const product of products.values()) {
       review.declarationState === "single" && review.observedIngredientHash === formulaHash(saved?.ingredients);
     const safeAprilskin = unresolved && currentSaved && review.declarationState === "absent" &&
       wasAprilskinIdentityUnreadable(product, saved, review);
+    const retainedRetailerDisclosure = unresolved && currentSaved &&
+      hasReviewedRetailerDisclosure(product, saved, review, historicHold);
     const safeOfficialImage = unresolved && currentSaved &&
       isUncontradictedOfficialImageParserMiss(product, saved, review, historicRow);
-    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin || safeOfficialImage)) {
+    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin || safeOfficialImage || retainedRetailerDisclosure)) {
       formulas[product.id] = saved;
-      if (safeOfficialImage || safeAprilskin || matchingDeclaration) retainedParserMisses.push({
+      if (safeOfficialImage || safeAprilskin || matchingDeclaration || retainedRetailerDisclosure) retainedParserMisses.push({
         id: product.id, reason: review.failureReason, checkedAt: saved.checkedAt,
         attemptedAt: review.attemptedAt, formulaHash: formulaHash(saved.ingredients),
+        retentionBasis: retainedRetailerDisclosure ? "reviewed_retailer_disclosure" : safeOfficialImage ? "official_image" : safeAprilskin ? "aprilskin_exact_sku" : "matching_declaration",
         verificationRefreshed: false,
       });
     }
+    if (retainedRetailerDisclosure)
+      console.log(`Retained ${product.id} using the reviewed retailer disclosure from ${retailerDisclosures[product.id].checkedAt}`);
     continue;
   }
   if (currentSaved && formulaHash(review.ingredients) === formulaHash(saved.ingredients)) {

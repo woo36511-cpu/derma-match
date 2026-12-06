@@ -7,6 +7,56 @@ import { execFileSync } from "node:child_process";
 import { analyzeOfficialFormula } from "./review-official-catalog-formulas.mjs";
 import { formulaHash } from "./formula-review-safety.mjs";
 
+test("retains exact AVCA disclosures through absent fields while blocking changes and archive-only recovery", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "retailer-formula-recheck-"));
+  try {
+    const ids = ["237", "238", "294", "298", "299", "301"].map(sku => `lookup:avca:${sku}`);
+    const saved = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+    const catalogSource = JSON.parse(await readFile("src/data/routineLookupExpansion.json", "utf8"));
+    const products = catalogSource.products.filter(product => ids.includes(product.id));
+    const active = Object.fromEntries(ids.map(id => [id, saved[id]]));
+    const reviews = Object.fromEntries(products.map(({ id, name, volume, officialUrl }) => [id, {
+      name, volume, officialUrl,
+      attemptedAt: "2026-12-07T00:00:00Z",
+      status: "full_formula_or_identity_unconfirmed",
+      failureReason: "identity_fields_missing_or_unparseable",
+      declarationState: "absent",
+      formulaChanged: false,
+    }]));
+    const output = join(dir, "active.json"), report = join(dir, "report.json");
+    const catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
+    await writeFile(catalog, JSON.stringify({ products }));
+    const publish = async (existing, selectedReviews) => {
+      await writeFile(output, JSON.stringify(existing));
+      await writeFile(report, JSON.stringify({
+        scope: "ingredient_signals_pending_product_fit_review", products: selectedReviews,
+      }));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+        { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive } });
+      return JSON.parse(await readFile(output, "utf8"));
+    };
+    assert.deepEqual(await publish(active, reviews), active);
+    const [unreadable, conflict, changed, wrongSource, wrongIdentity, wrongFormula] = ids;
+    const disputed = {
+      ...reviews,
+      [unreadable]: { ...reviews[unreadable], declarationState: "unparseable" },
+      [conflict]: { ...reviews[conflict], declarationState: "conflicting" },
+      [changed]: { ...reviews[changed], formulaChanged: true },
+      [wrongIdentity]: { ...reviews[wrongIdentity], failureReason: "identity_fields_mismatch" },
+    };
+    const invalid = {
+      ...active,
+      [wrongSource]: { ...active[wrongSource], evidenceUrl: active[unreadable].evidenceUrl },
+      [wrongFormula]: { ...active[wrongFormula], ingredients: [...active[wrongFormula].ingredients].reverse() },
+    };
+    assert.deepEqual(await publish(invalid, disputed), {});
+    assert.deepEqual(await publish(active, reviews), {}, "a newer unresolved hold blocks stale reviewed evidence");
+    assert.deepEqual(await publish({}, reviews), {}, "an archived formula cannot be activated by retention");
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test("keeps exact Aprilskin public evidence when only the automated identity fields are unreadable", async () => {
   const dir = await mkdtemp(join(tmpdir(), "aprilskin-recheck-"));
   try {

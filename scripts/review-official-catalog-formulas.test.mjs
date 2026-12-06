@@ -57,6 +57,44 @@ test("a manually read ingredient image keeps its existing formula only on the ma
     "official_source_unavailable");
 });
 
+test("Blanc Nature 261 requires the reviewed rename, exact SKU and linked ingredient image", async () => {
+  const officialUrl = "https://www.blancnature.co.kr/product/original-name/261/";
+  const title = "[클렌징 집중케어][시너지템] 시카클리어 카밍 진정 장벽 세럼 30ml";
+  const oldImage = "https://blancnature.co.kr/web/upload/NNEditor/20251027/aaaa.jpg";
+  const renderedImage = "https://blancnature.co.kr/web/upload/NNEditor/20260513/bbbb.webp";
+  const bytes = Buffer.from("reviewed 44-ingredient artwork");
+  const product = { id: "lookup:blancnature:261", brand: "블랑네이처", name: "블랑네이처 진정장벽세럼 시카클리어 카밍 세럼",
+    category: "serum", volume: "30ml", officialUrl };
+  const saved = { name: product.name, volume: product.volume, category: product.category, sourceUrl: officialUrl,
+    checkedAt: "2026-12-06T22:50:24Z", ingredients: ["정제수", "글리세린", "판테놀", "알란토인", "부틸렌글라이콜"],
+    evidenceUrl: oldImage, officialIngredientImage: { url: renderedImage, sha256: createHash("sha256").update(bytes).digest("hex") } };
+  const html = `<meta property="og:url" content="https://blancnature.co.kr/product/renamed/261/">
+    <meta property="og:title" content="블랑네이처"><meta property="og:title" content="${title}">
+    <table><tr><th>상품명</th><td>${title}</td></tr></table>
+    <div id="prdDetail"><img data-origin-src="${oldImage}" ec-data-src="${renderedImage}"></div>`;
+  const robots = "User-agent: *\nDisallow: /admin/";
+  const read = async url => {
+    assert.equal(url, renderedImage.replace("://", "://www."));
+    return bytes;
+  };
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, robots, read)).status,
+    "verified_official_ingredient_image_unchanged");
+  let unexpectedFetches = 0;
+  const noFetch = async () => { unexpectedFetches += 1; return bytes; };
+  for (const changed of [html.replace("/261/", "/264/"), html.replaceAll("30ml", "50ml"),
+    html.replace(oldImage, oldImage.replace("aaaa", "cccc")), html.replace(renderedImage, renderedImage.replace("bbbb", "cccc")),
+    html + "<table><tr><th>용량</th><td>50ml</td></tr></table>",
+    html + "<table><tr><th>전성분</th><td>상세페이지 참조</td></tr></table>"]) {
+    assert.equal((await reviewOfficialFormulaPage(changed, product, saved, robots, noFetch)).status,
+      "full_formula_or_identity_unconfirmed");
+  }
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, "User-agent: *\nDisallow: /web/", noFetch)).status,
+    "full_formula_or_identity_unconfirmed");
+  assert.equal(unexpectedFetches, 0);
+  assert.equal((await reviewOfficialFormulaPage(html, product, saved, robots, async () => Buffer.from("changed"))).failureReason,
+    "ingredient_image_hash_changed");
+});
+
 test("Carenology reads a single complete disclosure for the exact product and size", () => {
   const product = { id: "lookup:carenology:365", brand: "케어놀로지", name: "케어놀로지 베타시토스테롤 카밍 크림", volume: "50ml" };
   const details = '<div class="ingred-wrap"><div class="title">판테놀</div><div class="desc"><strong>전성분</strong> 정제수,다이메티콘,2,3-부탄다이올,1,2-헥산다이올,판테놀</div></div>';
