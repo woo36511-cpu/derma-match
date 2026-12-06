@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:48:01Z",
-  "baseCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+  "updatedAt": "2026-12-06T09:52:25Z",
+  "baseCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 178,
     "brandsFullyCovered": 0,
     "newCandidates": 4,
-    "pendingPublication": 4
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -48830,9 +48830,11 @@
           "stockStatus": "public_domestic_single_listing",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 643,
-          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815",
+          "mergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+          "validationRunId": 47634703343
         },
         {
           "id": "listed:5e10bcc5b99085d67e7676",
@@ -48848,9 +48850,11 @@
           "stockStatus": "public_domestic_single_listing",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 643,
-          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815",
+          "mergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+          "validationRunId": 47634703343
         },
         {
           "id": "listed:cd97257a57ff6a810e0916",
@@ -48866,9 +48870,11 @@
           "stockStatus": "public_domestic_single_listing",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 643,
-          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815",
+          "mergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+          "validationRunId": 47634703343
         },
         {
           "id": "listed:74d1ae4eaf09c71ec69ea0",
@@ -48884,24 +48890,36 @@
           "stockStatus": "public_domestic_single_listing",
           "checkedAt": "2026-12-06",
           "discontinuedStatus": "unconfirmed",
-          "registration": "awaiting_ci",
+          "registration": "merged_main",
           "pr": 643,
-          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815"
+          "prHead": "48fe9100556d6c127561009e02122ef89e1ec815",
+          "mergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+          "validationRunId": 47634703343
         }
-      ]
+      ],
+      "publication": {
+        "pr": 643,
+        "mergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+        "registeredOnMain": 4,
+        "confirmedInProduction": 0,
+        "localTests": 11,
+        "ciRunId": 47634703343,
+        "buildJobId": 146036509935,
+        "build": "success"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T09:47:26Z",
+    "checkedAt": "2026-12-06T09:52:25Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
-    "newlyMerged": 3,
+    "mainCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+    "newlyMerged": 7,
     "productionVerified": 1,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 643,
     "newPrHead": "48fe9100556d6c127561009e02122ef89e1ec815",
-    "newPrStatus": "in_progress",
+    "newPrStatus": "passed_and_merged",
     "newlySubmitted": 4,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
@@ -49486,9 +49504,9 @@
     "lastProductionRequestCheckAt": "2026-12-06T05:39:25Z",
     "productionSearchVerifiedThisRun": 1,
     "searchMergeMainWorkflow": {
-      "commit": "969e85f93207988ee590502eda89a97fcc530143",
-      "workflowRunId": 47521638398,
-      "status": "in_progress_at_check",
+      "commit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+      "runId": 47635364428,
+      "status": "in_progress",
       "conclusion": null
     },
     "latestVerifiedMainCandidate": {
@@ -49502,9 +49520,9 @@
     },
     "requestCreatedThisBatch": true,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T09:48:01Z",
+      "checkedAt": "2026-12-06T09:52:25Z",
       "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "latestMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+      "latestMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
       "currentlyOperatingActiveFormulaCount": 363,
       "previousOperatingFormulaGap": 120,
       "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49513,9 +49531,19 @@
         "lookup:aplb:294",
         "lookup:aplb:296"
       ],
-      "newerMainRetailIdsNotInOperatingBuild": 73,
+      "newerMainRetailIdsNotInOperatingBuild": 77,
       "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-      "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음."
+      "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
+      "runtimeBadgeComparison": {
+        "scope": 123,
+        "currentOperatingSearchIdCount": 123,
+        "latestMainSearchIdCount": 123,
+        "currentOperatingConfirmationBadgeCount": 123,
+        "latestMainConfirmationBadgeCount": 0,
+        "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
+        "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인."
+      }
     },
     "latestVercelRequestChecked": {
       "id": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -49524,14 +49552,14 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T09:47:26Z",
+      "checkedAt": "2026-12-06T09:52:25Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+      "latestSeenMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "ready_alias_and_representative_ui_verified",
+      "status": "ready_alias_verified_next_request_ineligible",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49556,7 +49584,7 @@
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "productionSearchVerifiedThisRun": 1,
       "requestCreatedThisBatch": true,
-      "postMergeQuotaCheck": "request_deferred",
+      "postMergeQuotaCheck": "one request already created in current 6-hour slot",
       "latestValidatedMain": {
         "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
         "runId": 47631413067,
@@ -49573,9 +49601,10 @@
       },
       "currentOperationsWindowStart": "2026-12-06T07:15:00.000Z",
       "latestMainCi": {
-        "commit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
-        "runId": 47628979352,
-        "status": "in_progress"
+        "commit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+        "runId": 47635364428,
+        "status": "in_progress",
+        "conclusion": null
       },
       "mergedSearchPr": {
         "number": 639,
@@ -49620,9 +49649,9 @@
       "historicalQuotaPauseResolved": true,
       "latestMainStillDeferredOperatingFormulaGap": 120,
       "newDeploymentBaselineComparison": {
-        "checkedAt": "2026-12-06T09:48:01Z",
+        "checkedAt": "2026-12-06T09:52:25Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+        "latestMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 120,
         "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49631,20 +49660,30 @@
           "lookup:aplb:294",
           "lookup:aplb:296"
         ],
-        "newerMainRetailIdsNotInOperatingBuild": 73,
+        "newerMainRetailIdsNotInOperatingBuild": 77,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음."
+        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
+        "runtimeBadgeComparison": {
+          "scope": 123,
+          "currentOperatingSearchIdCount": 123,
+          "latestMainSearchIdCount": 123,
+          "currentOperatingConfirmationBadgeCount": 123,
+          "latestMainConfirmationBadgeCount": 0,
+          "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+          "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
+          "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인."
+        }
       }
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T09:47:26Z",
+      "checkedAt": "2026-12-06T09:52:25Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+      "latestSeenMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "ready_alias_and_representative_ui_verified",
+      "status": "ready_alias_verified_next_request_ineligible",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49669,7 +49708,7 @@
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "productionSearchVerifiedThisRun": 1,
       "requestCreatedThisBatch": true,
-      "postMergeQuotaCheck": "request_deferred",
+      "postMergeQuotaCheck": "one request already created in current 6-hour slot",
       "latestValidatedMain": {
         "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
         "runId": 47631413067,
@@ -49686,9 +49725,10 @@
       },
       "currentOperationsWindowStart": "2026-12-06T07:15:00.000Z",
       "latestMainCi": {
-        "commit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
-        "runId": 47628979352,
-        "status": "in_progress"
+        "commit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+        "runId": 47635364428,
+        "status": "in_progress",
+        "conclusion": null
       },
       "mergedSearchPr": {
         "number": 639,
@@ -49733,9 +49773,9 @@
       "historicalQuotaPauseResolved": true,
       "latestMainStillDeferredOperatingFormulaGap": 120,
       "newDeploymentBaselineComparison": {
-        "checkedAt": "2026-12-06T09:48:01Z",
+        "checkedAt": "2026-12-06T09:52:25Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+        "latestMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 120,
         "operatingActiveFormulasMissingFromLatestMain": 123,
@@ -49744,9 +49784,19 @@
           "lookup:aplb:294",
           "lookup:aplb:296"
         ],
-        "newerMainRetailIdsNotInOperatingBuild": 73,
+        "newerMainRetailIdsNotInOperatingBuild": 77,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음."
+        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
+        "runtimeBadgeComparison": {
+          "scope": 123,
+          "currentOperatingSearchIdCount": 123,
+          "latestMainSearchIdCount": 123,
+          "currentOperatingConfirmationBadgeCount": 123,
+          "latestMainConfirmationBadgeCount": 0,
+          "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+          "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
+          "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인."
+        }
       }
     },
     "productionReactivation": {
@@ -49780,7 +49830,8 @@
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
     },
-    "newPrValidationRunId": 47634703343
+    "newPrValidationRunId": 47634703343,
+    "newPrMergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -49799,15 +49850,16 @@
     "eligibleCandidates": 4,
     "identityPending": 6,
     "pr": 643,
-    "ciStatus": "in_progress",
-    "merged": 3,
+    "ciStatus": "passed_and_merged",
+    "merged": 7,
     "mergedByPr": {
-      "641": 3
+      "641": 3,
+      "643": 4
     },
     "production": 1,
     "nextBrandKey": "보나쥬르",
     "checkedPercent": 37.5,
-    "checkedQueueCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+    "checkedQueueCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
     "blockedSources": [
       {
         "url": "https://www.bonamedusa.com/sitemap.xml",
@@ -49818,6 +49870,7 @@
       }
     ],
     "localSearchTestCount": 11,
-    "validationRunId": 47634703343
+    "validationRunId": 47634703343,
+    "lastMergeCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df"
   }
 }
