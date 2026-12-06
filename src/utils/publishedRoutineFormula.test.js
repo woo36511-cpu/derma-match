@@ -736,6 +736,9 @@ verifiedFixtureEach([
   ["lookup:avca:298", "moisturizer", "500ml", 36, "마데카소사이드"],
   ["lookup:avca:299", "toner", "1000ml", 42, "세라마이드이오피"],
   ["lookup:avca:301", "toner", "400ml", 38, "티아민에이치씨엘"],
+  ["lookup:avca:303", "toner", "120ml", 29, "세라마이드이오피"],
+  ["lookup:avca:306", "serum", "50ml", 38, "리모넨"],
+  ["lookup:avca:307", "moisturizer", "120ml", 35, "포타슘하이알루로네이트"],
 ])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
@@ -745,6 +748,6 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients.at(-1)).toBe(last);
-  expect(readOfficialFormula(null, { ...product, volume: "120ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, volume: volume === "120ml" ? "50ml" : "120ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
