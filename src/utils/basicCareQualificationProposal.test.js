@@ -67,7 +67,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  for(const p of comparisons){
   expect(await experienceCheck(p,formulas[p.id])).toBe(true);
   expect(p.hydrationLevel).toBeNull();expect(p.texture).toBeNull();expect(p.sensitivitySafe).toBe(false);
-  if(p.comparison==="description_matches_preference")expect(p.manufacturerFinish).toBe("light");
+  expect(p.comparison!=="description_matches_preference"||p.manufacturerFinish==="light").toBe(true);
  }
  const gradeAudit={grades,gaps,existingEligible:old.map(x=>x.id),proposed:result.added.map(x=>x.lookupId),comparison:comparisons.map(x=>({id:x.id,slot:x.slot,comparison:x.comparison,evidenceGrades:x.evidenceGrades})),mainApprovalEffect:"none",productionEffect:"none"};
  console.log("FIELD_EVIDENCE_INTEGRATED_AUDIT "+JSON.stringify(gradeAudit));
