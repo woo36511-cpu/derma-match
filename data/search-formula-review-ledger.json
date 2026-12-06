@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:19:50Z",
+  "updatedAt": "2026-12-06T07:21:38Z",
   "catalogCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aromatica:1954",
@@ -18546,7 +18546,8 @@
       "localReplayAfter": 245,
       "localReplayExistingReviewOnly": 30,
       "status": "in_progress",
-      "publicationReplayRunId": 47622263396
+      "publicationReplayRunId": 47622263396,
+      "regressionRunId": 47622263384
     }
   },
   "mergeCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
@@ -21203,6 +21204,54 @@
           "verifiedInMainAt": "2026-12-06T07:16:57Z"
         }
       }
+    },
+    "aromaticaOfficialDisclosureParsing": {
+      "observedAt": "2026-12-06T07:21:38Z",
+      "targetMainCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
+      "sourceRunId": 47616300210,
+      "sourceFormulaArtifactId": 15973334912,
+      "reason": "identity_fields_missing_or_unparseable",
+      "reproducedLookupIds": [
+        "lookup:aromatica:1146",
+        "lookup:aromatica:1305",
+        "lookup:aromatica:1954"
+      ],
+      "reproducedOfficialPages": [
+        {
+          "id": "lookup:aromatica:1146",
+          "evidenceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+          "declaredVolume": "100ml",
+          "ingredientCount": 6,
+          "matchedOfficialSource": true
+        },
+        {
+          "id": "lookup:aromatica:1305",
+          "evidenceUrl": "https://aromatica.co.kr/product/detail.html?cate_no=984&display_group=1&product_no=1305",
+          "declaredVolume": "145g(수분포함) ㅣ 110g(건조시)",
+          "ingredientCount": 13,
+          "matchedOfficialSource": true
+        },
+        {
+          "id": "lookup:aromatica:1954",
+          "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1201&display_group=1&product_no=1954",
+          "declaredVolume": "90g",
+          "ingredientCount": 41,
+          "matchedOfficialSource": true
+        }
+      ],
+      "sourceReportBrandLookupScope": {
+        "inScopeOfficialExpansionRows": 11,
+        "identityMissingOrUnparseable": 10,
+        "identityMismatch": 1
+      },
+      "affectedNewAutomationScopeConfirmed": 3,
+      "observedCause": "국내 공식 상세의 상품 고시가 ul.prdt_info_cont_target 내부 li/span에 있는데 기존 상품고시 필드 추출기는 해당 구조를 읽지 못한다. 확인한 페이지의 og:url도 브랜드 홈페이지를 가리키므로 SKU 식별용으로 사용할 수 없다.",
+      "currentMitigation": "국내 공식 SKU와 제품명·용량이 맞는 전체 전성분 3건을 직접 대조해 같은 판본으로 기록했다.",
+      "nextAction": "공식 상품 상세 URL과 페이지의 상품번호를 대조하여 고시 영역을 읽는 구조를 검토한다. 건조중량과 수분 포함 중량, 별도 SKU 고시, 서로 다른 전성분을 테스트해 제품명·용량·전체 고시 기준을 유지한다.",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
+      "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
+      "ciRunId": 47622263384,
+      "replayRunId": 47622263396
     }
   },
   "pendingPublication": {
@@ -21215,7 +21264,8 @@
     ],
     "openedAt": "2026-12-06T07:19:50Z",
     "status": "awaiting_ci",
-    "publicationReplayRunId": 47622263396
+    "publicationReplayRunId": 47622263396,
+    "regressionRunId": 47622263384
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
