@@ -46,6 +46,26 @@ function wasAprilskinIdentityUnreadable(product, saved, review) {
   return sku !== null && product.id === `lookup:aprilskin:${sku}` && aprilskinOfficialSku(saved.evidenceUrl) === sku;
 }
 
+// Previously reviewed, exact domestic records with a separately recorded official
+// image can outlive a text-only parser miss. This is retention, never new verification.
+function isUncontradictedOfficialImageParserMiss(product, saved, review, historicRow) {
+  if (!["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(review.failureReason) ||
+      review.declarationState !== "absent" || review.formulaChanged !== false ||
+      review.observedIngredientHash != null || review.hash != null || review.ingredients != null ||
+      hardReasons.has(review.lastAttemptFailureReason) ||
+      saved.ingredients.length < 5 || typeof saved.hydrationSignal !== "boolean" ||
+      typeof saved.evidenceUrl !== "string") return false;
+  const hold = historicRow?.latestRecheck;
+  if (hold && !(Date.parse(saved.checkedAt) > Date.parse(hold.attemptedAt))) return false;
+  if (!URL.canParse(saved.evidenceUrl) || !URL.canParse(product.officialUrl)) return false;
+  const evidence = new URL(saved.evidenceUrl), official = new URL(product.officialUrl);
+  const host = url => url.hostname.replace(/^(?:www|m)\./iu, "");
+  return [evidence, official].every(url => url.protocol === "https:" && !url.username && !url.password && !url.port) &&
+    host(evidence) === host(official) && /\.(?:jpe?g|png|webp)$/iu.test(evidence.pathname);
+}
+
+const retainedParserMisses = [];
+
 for (const product of products.values()) {
   const review = report.products?.[product.id];
   if (excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR")) continue;
@@ -83,7 +103,16 @@ for (const product of products.values()) {
       review.declarationState === "single" && review.observedIngredientHash === formulaHash(saved?.ingredients);
     const safeAprilskin = unresolved && currentSaved && review.declarationState === "absent" &&
       wasAprilskinIdentityUnreadable(product, saved, review);
-    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin)) formulas[product.id] = saved;
+    const safeOfficialImage = unresolved && currentSaved &&
+      isUncontradictedOfficialImageParserMiss(product, saved, review, historicRow);
+    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin || safeOfficialImage)) {
+      formulas[product.id] = saved;
+      if (safeOfficialImage || safeAprilskin || matchingDeclaration) retainedParserMisses.push({
+        id: product.id, reason: review.failureReason, checkedAt: saved.checkedAt,
+        attemptedAt: review.attemptedAt, formulaHash: formulaHash(saved.ingredients),
+        verificationRefreshed: false,
+      });
+    }
     continue;
   }
   if (currentSaved && formulaHash(review.ingredients) === formulaHash(saved.ingredients)) {
@@ -132,5 +161,25 @@ if (archive) {
   await rename(temporary, archivePath);
   console.log(`${Object.keys(archive.products).length} historical formula records archived for recheck only`);
 }
+// Expose each transition before publication; net counts alone hide removals and additions.
+const removed = Object.entries(existing).filter(([id]) => !Object.hasOwn(formulas, id)).map(([id, saved]) => {
+  const product = products.get(id), review = report.products?.[id];
+  const row = archive?.products?.[id];
+  const identityMatches = !!product && saved.name === product.name && saved.volume === product.volume &&
+    saved.category === product.category && saved.sourceUrl === product.officialUrl;
+  const reason = safetyHolds.get(id) ?? (excluded.has(id) ? "excluded_or_discontinued" :
+    !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" :
+    !identityMatches ? "catalog_identity_changed" : review?.failureReason ?? review?.status ?? "identity_or_evidence_unconfirmed");
+  return { id, reason, checkedAt: saved.checkedAt, attemptedAt: review?.attemptedAt ?? null,
+    declarationState: review?.declarationState ?? null, observedIngredientHash: review?.observedIngredientHash ?? null,
+    formulaHash: formulaHash(saved.ingredients), archived: row?.currentlyActive === false };
+});
+const added = Object.keys(formulas).filter(id => !Object.hasOwn(existing, id));
+const changed = Object.keys(formulas).filter(id => Object.hasOwn(existing, id) &&
+  formulaHash(existing[id].ingredients) !== formulaHash(formulas[id].ingredients));
+console.log("FORMULA_PUBLICATION_TRANSITIONS " + JSON.stringify({
+  before: Object.keys(existing).length, after: Object.keys(formulas).length,
+  added, removed, changed, retainedParserMisses,
+}));
 await writeFile(outputPath, JSON.stringify(formulas, null, 2) + "\n");
 console.log(`${Object.keys(formulas).length} exact-match official formulas available for routine surveys`);
