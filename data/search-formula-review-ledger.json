@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:47:14Z",
-  "catalogCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
+  "updatedAt": "2026-12-06T08:55:13Z",
+  "catalogCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:238",
   "nextLookupIds": [
@@ -19039,10 +19039,12 @@
         "제라니올"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
       "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
+      "ciRunId": 47629622222
     },
     {
       "id": "lookup:avca:235",
@@ -19092,10 +19094,12 @@
         "팔미토일펜타펩타이드-4"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
       "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
+      "ciRunId": 47629622222
     },
     {
       "id": "lookup:avca:236",
@@ -19148,10 +19152,12 @@
         "포타슘하이알루로네이트"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
       "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
+      "ciRunId": 47629622222
     },
     {
       "id": "lookup:avca:237",
@@ -19195,10 +19201,12 @@
         "마데카식애씨드(0.022ppb)"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
       "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
+      "ciRunId": 47629622222
     },
     {
       "id": "lookup:avca:238",
@@ -19234,19 +19242,21 @@
         "소듐아세틸레이티드하이알루로네이트(500ppb)"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
       "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
+      "ciRunId": 47629622222
     }
   ],
   "counts": {
     "searchEligible": 8381,
-    "verifiedInMain": 349,
-    "pendingInMain": 8032,
+    "verifiedInMain": 354,
+    "pendingInMain": 8027,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
+  "catalogCountCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
   "lastBatch": {
     "newVerified": 5,
     "reused": 0,
@@ -19259,8 +19269,8 @@
       "lookup:avca:237",
       "lookup:avca:238"
     ],
-    "publication": "awaiting_ci",
-    "actualMerge": false,
+    "publication": "merged_and_main_verified",
+    "actualMerge": true,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
     "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
     "baseCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
@@ -19271,17 +19281,32 @@
       "moisturizer"
     ],
     "ci": {
-      "status": "awaiting_ci",
+      "status": "completed",
       "localSearchAndFormulaTests": 295,
       "regressionRunId": 47629622222,
-      "publicationReplayRunId": 47629622259
+      "publicationReplayRunId": 47629622259,
+      "regressionConclusion": "success",
+      "productionBuildJobId": 146019799286,
+      "productionBuildConclusion": "success",
+      "localBuildConclusion": "success",
+      "publicationReplayJobId": 146018900713,
+      "publicationReplayConclusion": "success",
+      "remoteReplaySourceRunId": 47623745992,
+      "remoteReplayBefore": 288,
+      "remoteReplayAfter": 258,
+      "remoteReplayReviewOnly": 30,
+      "priorHoldIdsMatched": true,
+      "newlyReviewOnlyComparedWithPriorSuccessfulRun": 0,
+      "exactMergedTreeMatched": true,
+      "localReplayFormulaTests": 275
     },
     "brandHandoffCheck": {
       "brandLedgerFileSha": "172ab0f687656278a4d30803236162f9f27cace4",
       "newFormulaHandoffs": 0
-    }
+    },
+    "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce"
   },
-  "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+  "mergeCommit": "4b0d5ff2e002c4d403d297bab15f96d9770234ce",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
   "outOfScopeLookupIds": [
     {
@@ -22241,22 +22266,7 @@
       }
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/642",
-    "prHead": "bee26298cac65361a18949876ab24c6794d3826a",
-    "baseCommit": "fd73ba4f392abc7cae82acd49484116b0d6013b6",
-    "lookupIds": [
-      "lookup:avca:144",
-      "lookup:avca:235",
-      "lookup:avca:236",
-      "lookup:avca:237",
-      "lookup:avca:238"
-    ],
-    "openedAt": "2026-12-06T08:46:35Z",
-    "status": "awaiting_ci",
-    "regressionRunId": 47629622222,
-    "publicationReplayRunId": 47629622259
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -22277,15 +22287,15 @@
   "countByCategory": {
     "cleanser": {
       "eligible": 1820,
-      "verified": 98
+      "verified": 99
     },
     "toner": {
       "eligible": 1441,
-      "verified": 41
+      "verified": 43
     },
     "serum": {
       "eligible": 2426,
-      "verified": 82
+      "verified": 84
     },
     "moisturizer": {
       "eligible": 2280,
