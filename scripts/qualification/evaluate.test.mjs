@@ -267,3 +267,49 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261207 current catalog independent Cicapio usage and four-slot gap audit',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,batch,notes]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261207-0754-bioderma86.json','./supplemental-observations/20261207-0754-four-slot-followup.json'].map(read));
+ const id='lookup:bioderma:86';
+ assert.deepEqual(Object.keys(batch),[id]);
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ assert.equal(Object.hasOwn(main,id),false);
+ for(const row of notes.records){
+  assert.equal(row.formulaHash,fingerprint(formulas[row.lookupId]),row.lookupId);
+  assert.equal(row.approvalEffect,'none');
+ }
+ const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const snapshot=structuredClone({main,formulas,listings,approvals,batch,notes});
+ const args={main,formulas,listings,batches:[{name:'20261207-0754-bioderma86',rows:batch}]};
+ const merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);
+ assert.deepEqual(merged.added,[id]);
+ assert.equal(merged.approvalEffect,'none');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(merged.evidence);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const target=after.find(x=>x.lookupId===id);
+ assert.ok(target);
+ assert.notEqual(target.status,'ready_for_integration');
+ assert.equal(target.draft,undefined);
+ const repeat=reconcileBatches({...args,main:merged.evidence});
+ assert.deepEqual(repeat.added,[]);
+ assert.deepEqual(repeat.blocked,[]);
+ assert.deepEqual(repeat.evidence,merged.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batch,notes},snapshot);
+ const counts={},gaps={},byCategory={};
+ for(const row of before){
+  counts[row.status]=(counts[row.status]||0)+1;
+  for(const gap of row.gaps)gaps[gap]=(gaps[gap]||0)+1;
+  const category=formulas[row.lookupId]?.category??'unknown';
+  const c=byCategory[category]??={evaluated:0,ready:0,hold:0};
+  c.evaluated++;if(row.status==='ready_for_integration')c.ready++;if(row.status==='hold')c.hold++;
+ }
+ console.log('QUALIFICATION_20261207_0754 '+JSON.stringify({counts,gaps,byCategory,ready:before.filter(x=>x.status==='ready_for_integration').map(x=>({id:x.lookupId,name:formulas[x.lookupId]?.name,formulaHash:fingerprint(formulas[x.lookupId])})),target:{id,status:target.status,beforeGaps:before.find(x=>x.lookupId===id)?.gaps,afterGaps:target.gaps},approvalEffect:'none'}));
+});
