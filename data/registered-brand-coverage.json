@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T16:59:26Z",
-  "baseCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+  "updatedAt": "2026-12-06T18:50:27Z",
+  "baseCommit": "d482e298c2375980742be21c8b64da5befc5219c",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "블랑드비",
+  "nextBrandKey": "블리브유",
   "counts": {
     "queue": 475,
-    "brandsChecked": 187,
+    "brandsChecked": 189,
     "brandsFullyCovered": 0,
-    "newCandidates": 6,
-    "pendingPublication": 0
+    "newCandidates": 2,
+    "pendingPublication": 2
   },
   "brands": {
     "비오투름": {
@@ -50545,7 +50545,15 @@
           "validationRunId": 47675497659,
           "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         }
-      ]
+      ],
+      "latestAlternateRevisit": {
+        "checkedAt": "2026-12-07",
+        "source": "https://www.blithecosmetic.com/products/blithe-vital-treatment-9-essential-seeds",
+        "sourceProductId": "530",
+        "status": "overseas_official_classification_only",
+        "observation": "공식 글로벌 150mL 상세에 토너·에센스 겸용 표기. 국내 530의 판매 본품 식별과 분류는 보류 유지.",
+        "newCandidates": 0
+      }
     },
     "블랑네이처": {
       "brand": "블랑네이처",
@@ -50661,20 +50669,294 @@
         }
       ],
       "candidates": []
+    },
+    "블랑드비": {
+      "brand": "블랑드비",
+      "aliases": [
+        "Blanc de Vie",
+        "BLANC DE VIE"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 ALL·SHOP·사이트맵에서 대상 본품 미표시.",
+        "toner": "공식 10 모이스처라이징 토너 기존 검색 ID 확인.",
+        "serum": "별도 세럼 본품 미표시. 10은 에센스 토너로 기존 토너 ID 유지.",
+        "moisturizer": "11 프로텍티브 및 13 리페어 겔 크림 기존 ID 확인."
+      },
+      "sources": [
+        {
+          "url": "https://bdvcosmetics.com/product/list.html?cate_no=27",
+          "scope": "공식 ALL",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 8,
+          "lastPageProof": "공개 페이지의 상품 카드 및 1쪽 페이저에 다음 페이지 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bdvcosmetics.com/product/list.html?cate_no=44",
+          "scope": "공식 SHOP",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 8,
+          "lastPageProof": "공개 페이지의 상품 카드 및 1쪽 페이저에 다음 페이지 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bdvcosmetics.com/product/list.html?cate_no=28",
+          "scope": "공식 BEST SELLER",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 3,
+          "lastPageProof": "공개 페이지의 상품 카드 및 1쪽 페이저에 다음 페이지 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bdvcosmetics.com/product/list.html?cate_no=43",
+          "scope": "공식 GIFT SETS",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 0,
+          "lastPageProof": "공개 페이지의 상품 카드 및 1쪽 페이저에 다음 페이지 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blancdvcosmetics.cafe24.com/sitemap.xml",
+          "scope": "robots.txt가 안내한 공개 사이트맵",
+          "status": "sitemap_checked",
+          "listedProducts": 8,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.hankyung.com/article/202609143751O",
+          "scope": "국내 리뉴얼 발표 및 유통 경로 확인 단서",
+          "status": "secondary_scope_lead_only",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "연계 의원과 공식 네이버 스마트스토어의 전제품 목록은 미확인.",
+        "이전 판본과 리뉴얼 동일성은 새 등록에 사용하지 않음."
+      ],
+      "existingAndExcluded": {
+        "existingIds": [
+          "lookup:blancdevie:10",
+          "lookup:blancdevie:11",
+          "lookup:blancdevie:13"
+        ],
+        "excluded": {
+          "12": "마스크",
+          "14": "선크림",
+          "18": "동일 본품 듀오",
+          "19": "동일 본품 듀오",
+          "20": "동일 본품 듀오"
+        }
+      },
+      "existingListingObservations": [
+        "10·11·13의 공식 상품번호가 일치한다. 기존 검색 표시명 끝에 이미지 설명 문구가 남아 있고 용량 미기재. 해당 조사에서는 기존 검색 제품 ID를 유지."
+      ],
+      "candidates": []
+    },
+    "블랙몬스터": {
+      "brand": "블랙몬스터",
+      "aliases": [
+        "BLACK MONSTER",
+        "BLACKMONSTER"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "전체와 클렌징 79에서 머드 팩앤폼 157을 기존 ID로 대조.",
+        "toner": "공식 스킨케어 및 하위 제품군에 별도 토너 없음.",
+        "serum": "화이트닝 77 및 올인원 104의 화이트 더블 세럼 147, 단일 150mL 본품 확인.",
+        "moisturizer": "올인원 104의 보습 올인원 226 확인. 기존 나이트 크림 141과 중복 아님."
+      },
+      "sources": [
+        {
+          "url": "https://blackmonster.kr/product/list.html?cate_no=24&page=2",
+          "scope": "공식 전체상품",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 2,
+          "listedRows": 17,
+          "lastPageProof": "1쪽에서 표시된 2쪽을 직접 열고 마지막 번호와 종점 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blackmonster.kr/product/list.html?cate_no=72",
+          "scope": "공식 스킨케어",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 7,
+          "lastPageProof": "공개 목록과 페이지 네비게이션에 다음 페이지 미표시.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blackmonster.kr/product/list.html?cate_no=104",
+          "scope": "공식 올인원",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 5,
+          "lastPageProof": "공개 목록과 페이지 네비게이션에 다음 페이지 미표시.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blackmonster.kr/product/list.html?cate_no=77",
+          "scope": "공식 화이트닝",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 1,
+          "lastPageProof": "공개 목록과 페이지 네비게이션에 다음 페이지 미표시.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blackmonster.kr/product/list.html?cate_no=78",
+          "scope": "공식 피지케어",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 0,
+          "lastPageProof": "공개 목록과 페이지 네비게이션에 다음 페이지 미표시.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blackmonster.kr/product/list.html?cate_no=79",
+          "scope": "공식 클렌징",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 1,
+          "lastPageProof": "공개 목록과 페이지 네비게이션에 다음 페이지 미표시.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://blackmonster.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "not_an_xml_sitemap",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000223873",
+          "scope": "올리브영 국내 개별 상세 교차 확인 147",
+          "status": "detail_checked",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000232976",
+          "scope": "올리브영 국내 개별 상세 교차 확인 226",
+          "status": "detail_checked",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영·무신사의 독립 브랜드관 마지막 페이지는 미확인. 국내 개별 상세만 대조.",
+        "215는 면도용과 얼굴 보습 용도가 혼재해 조사 대기.",
+        "159는 SPF50+ 데이·나이트 복합 제품으로 범위 확인 대기."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "215",
+          "name": "블랙몬스터 쉐이빙 수분 밤",
+          "volume": "70ml",
+          "sourceUrl": "https://blackmonster.kr/product/detail.html?product_no=215",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "면도 전용품인지 독립적인 얼굴 보습 크림인지 공식 분류와 용도를 확인."
+        },
+        {
+          "sourceProductId": "159",
+          "name": "블랙몬스터 커스텀 올인원",
+          "volume": "150ml",
+          "sourceUrl": "https://blackmonster.kr/product/detail.html?product_no=159",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "데이 SPF 제품과 나이트 보습제의 별도 정규 SKU 판매 여부 확인."
+        }
+      ],
+      "existingAndExcluded": {
+        "existingIds": [
+          "listed:c9fb9a9b2d4c7b05a1570c79",
+          "listed:0fc5d8a136c38fdd8ae0f753"
+        ],
+        "excluded": {
+          "181": "159 동일 본품 구성 세트"
+        }
+      },
+      "ingredientReviewHandoffs": [
+        {
+          "id": "listed:30004c6fbdfa498c83c2c",
+          "sourceProductId": "147",
+          "sourceUrl": "https://blackmonster.kr/product/detail.html?product_no=147",
+          "evidenceUrl": "https://shop-blackmonster.imgblank.kr/2023_without_model/whitedoubleserum.png",
+          "market": "KR",
+          "checkedAt": "2026-12-07",
+          "status": "official_disclosure_text_needs_review",
+          "registration": "pr_pending_ci",
+          "observation": "한 본품의 두 챔버에 워터세럼 75mL 및 화이트세럼 75mL 전성분이 각각 별도 고시됨. 단일 처방으로 병합하지 말고 두 고시와 해당 규격을 확인."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:30004c6fbdfa498c83c2c",
+          "name": "블랙몬스터 화이트 올인원 더블 세럼",
+          "brand": "블랙몬스터",
+          "brandAlias": "BLACK MONSTER BLACKMONSTER",
+          "category": "serum",
+          "volume": "150ml",
+          "listingUrl": "https://blackmonster.kr/product/detail.html?product_no=147",
+          "sourceProductId": "147",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 본품 상세 및 공식 상품정보 고시 이미지",
+          "evidenceUrl": "https://shop-blackmonster.imgblank.kr/2023_without_model/whitedoubleserum.png",
+          "alternateSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000223873",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 659,
+          "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994"
+        },
+        {
+          "id": "listed:7a16fbe5140c3fdb40ba8",
+          "name": "블랙몬스터 올데이 보습 올인원",
+          "brand": "블랙몬스터",
+          "brandAlias": "BLACK MONSTER BLACKMONSTER",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://blackmonster.kr/product/detail.html?product_no=226",
+          "sourceProductId": "226",
+          "checkedAt": "2026-12-07",
+          "source": "국내 공식몰 본품 상세 및 공식 상품정보 고시 이미지",
+          "evidenceUrl": "https://shop-blackmonster.imgblank.kr/Allinone_Moisture/Allinone_Moisture_08.jpg",
+          "alternateSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000232976",
+          "stockStatus": "official_domestic_single_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_pending_ci",
+          "pr": 659,
+          "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T16:59:26Z",
+    "checkedAt": "2026-12-06T18:50:27Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
-    "newlyMerged": 6,
-    "productionVerified": 2,
-    "deploymentStatus": "same_operating_window_and_six_hour_wait_with_observed_formula_display_regression",
-    "newPr": 655,
-    "newPrHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-    "newPrStatus": "passed_and_merged",
-    "newlySubmitted": 6,
+    "mainCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+    "newlyMerged": 0,
+    "productionVerified": 0,
+    "deploymentStatus": "same_operating_window_and_six_hour_wait",
+    "newPr": 659,
+    "newPrHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
+    "newPrStatus": "ci_pending",
+    "newlySubmitted": 2,
     "latestReadyProductionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
     "latestReadyProductionAt": "2026-12-06T16:48:18.516Z",
     "otherPendingPrs": [],
@@ -51463,16 +51745,16 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T16:59:26Z",
+      "checkedAt": "2026-12-06T18:50:27Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
-      "latestSeenMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+      "latestSeenMain": "d482e298c2375980742be21c8b64da5befc5219c",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
-      "status": "same_operating_window_and_six_hour_wait_with_observed_formula_display_regression",
+      "status": "same_operating_window_and_six_hour_wait",
       "latestProductionRequest": {
         "status": "READY",
         "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -51532,14 +51814,14 @@
       "nextEligibleAt": "2026-12-06T22:47:41.651Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
-        "runId": 47676148473,
-        "status": "in_progress",
-        "conclusion": null
+        "commit": "d482e298c2375980742be21c8b64da5befc5219c",
+        "runId": 47684986734,
+        "status": "completed",
+        "conclusion": "success"
       },
       "latestValidatedMain": {
-        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "runId": 47669717446,
+        "commit": "d482e298c2375980742be21c8b64da5befc5219c",
+        "runId": 47684986734,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
@@ -51588,8 +51870,11 @@
         },
         "method": "새 Vercel 운영 alias 대상 및 이전 운영·최신 main의 활성 전성분/검색 ID를 정확한 SHA로 대조. 운영 카드에서 표시 표본 확인."
       },
-      "productionSearchVerifiedThisRun": 2,
-      "requestCreatedThisBatch": false
+      "productionSearchVerifiedThisRun": 0,
+      "requestCreatedThisBatch": false,
+      "pendingSearchRows": 6,
+      "pendingFormulaChanges": true,
+      "operatingFormulaLossFromCandidate": 0
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -51745,50 +52030,43 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "블라이드",
-      "블랑네이처"
+      "블랑드비",
+      "블랙몬스터"
     ],
     "revisitedBrands": [
-      "브이앤에이뷰티"
+      "블라이드"
     ],
     "revisitSources": [
       {
-        "url": "https://www.musinsa.com/products/2705636",
-        "scope": "브이앤에이뷰티 클렌징 폼 135mL 추가 국내 판매 상세",
-        "status": "public_product_detail_reconfirmed",
         "checkedAt": "2026-12-07",
+        "source": "https://www.blithecosmetic.com/products/blithe-vital-treatment-9-essential-seeds",
+        "sourceProductId": "530",
+        "status": "overseas_official_classification_only",
+        "observation": "공식 글로벌 150mL 상세에 토너·에센스 겸용 표기. 국내 530의 판매 본품 식별과 분류는 보류 유지.",
         "newCandidates": 0
       }
     ],
-    "newCandidates": 6,
-    "eligibleCandidates": 6,
-    "identityPending": 8,
-    "pr": 655,
-    "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-    "ciStatus": "passed_and_merged",
-    "validationRunId": 47675497659,
-    "merged": 6,
-    "production": 2,
-    "nextBrandKey": "블랑드비",
-    "checkedPercent": 39.4,
-    "checkedQueueCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+    "checkedQueueCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+    "checkedPercent": 39.8,
+    "nextBrandKey": "블리브유",
+    "newCandidates": 2,
+    "eligibleCandidates": 2,
+    "identityPending": 2,
+    "priorBioturmFaceCareStatus": "기존 마지막 페이지 확인 및 후보 기록 유지.",
+    "pr": 659,
+    "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
+    "ciStatus": "in_progress",
+    "merged": 0,
+    "production": 0,
+    "productionSearchVerifiedThisRun": 0,
+    "newlyMergedProductsVerifiedInProduction": 0,
+    "localSearchTestCount": 23,
+    "localBuild": "success",
     "blockedSources": [
       {
-        "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=165",
-        "reason": "공개 토너·스킨 목록 시간 초과."
-      },
-      {
-        "url": "https://blancnature.co.kr/product/list.html?cate_no=49",
-        "reason": "공개 피부과전용 경로 시간 초과."
+        "url": "https://blackmonster.kr/sitemap.xml",
+        "reason": "XML 사이트맵으로 열리지 않았음. 공식 전체·스킨케어 및 하위 카테고리 목록으로 보완."
       }
-    ],
-    "localSearchTestCount": 34,
-    "localBuild": "success",
-    "mergedByPr": {
-      "655": 6
-    },
-    "lastMergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
-    "productionSearchVerifiedThisRun": 2,
-    "newlyMergedProductsVerifiedInProduction": 0
+    ]
   }
 }
