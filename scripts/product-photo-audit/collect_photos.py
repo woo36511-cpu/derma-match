@@ -99,7 +99,7 @@ def catalog_title_volume(p):
 def expected_volume(p,relaxed=False):
     return volumes(p.get('volume','')) or (catalog_title_volume(p) if relaxed else set())
 
-def match(p,title,size='',allow_missing_volume=False):
+def match(p,title,size='',allow_missing_volume=False,allow_unrecorded_volume=False):
     if explicit_non_single_offer(p.get('name')) or explicit_non_single_offer(title): raise Hold('bundle_or_variant')
     expected=expected_volume(p,allow_missing_volume); observed=volumes(title)|volumes(size)
     # Exact SKU 265 lists the number of pads and the net weight together.
@@ -107,7 +107,13 @@ def match(p,title,size='',allow_missing_volume=False):
     gallery=biodance_gallery(p)
     if gallery and gallery[0]=='265' and observed in ({(60.0,'개')},{(60.0,'개'),(140.0,'g')},{(60.0,'매'),(140.0,'g')}):
         observed={(60.0,'매')}
-    if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed): raise Hold('volume_missing_or_mismatch')
+    # An independently registered exact official SKU can have a missing catalog
+    # size even though its product page supplies one. Keep that photo in review,
+    # not publication; a known or ambiguous size never gets this exception.
+    pending_observed=(allow_missing_volume and allow_unrecorded_volume and not expected
+                      and len(observed)==1 and next(iter(observed))[1] in ('ml','g'))
+    if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed) and not pending_observed:
+        raise Hold('volume_missing_or_mismatch')
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
     keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
     if namekey(title,p) not in keys: raise Hold('name_mismatch')
@@ -129,6 +135,14 @@ def explicit_sku(url):
         candidates.update(x for x in q.get(k,[]) if re.fullmatch(r'\d+',x))
     if re.fullmatch(r'/goods/goods/view/?',s.path): candidates.update(x for x in q.get('no',[]) if re.fullmatch(r'\d+',x))
     return next(iter(candidates)) if len(candidates)==1 else None
+
+def exact_registered_sku(p,url):
+    # Same host and same unambiguous SKU, not a name-only or cross-store match.
+    sku=explicit_sku(url)
+    if not sku or not allowed(url,{host(url)}): return False
+    for original in (p.get('officialUrl'),p.get('listingUrl')):
+        if original and allowed(original,{host(url)}) and explicit_sku(original)==sku: return True
+    return False
 
 def page_key(url):
     s=urlsplit(encoded_url(url)); sku=explicit_sku(url)
@@ -186,6 +200,8 @@ def candidate(p,html,url,allow_missing_volume=False):
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     found=[]; eligible=[]; mismatched_sku=False
     relaxed=allow_missing_volume and bool(explicit_sku(url))
+    unrecorded=(relaxed and len(products)<=1 and exact_registered_sku(p,url)
+                and not expected_volume(p,True) and not volumes(p.get('name','')))
     names=h.fields.get('상품명',set())
     sizes=set().union(*(h.fields.get(k,set()) for k in ('용량','내용물의용량','내용물의용량또는중량','용량또는중량')))
     size=' '.join(sorted(sizes))
@@ -193,7 +209,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if n.get('url') and page_key(urljoin(url,n['url']))!=page_key(url):
             mismatched_sku=True; continue
         eligible.append(n)
-        try: match(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed)
+        try: match(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
         except Hold: continue
         images=n.get('image',[]); images=images if isinstance(images,list) else [images]
         if images:
@@ -210,14 +226,18 @@ def candidate(p,html,url,allow_missing_volume=False):
         if eligible:
             n=eligible[0]
             observed=volumes(str(n.get('name','')))|volumes(str(n.get('size','')))
-            if observed and observed!=expected_volume(p,relaxed): raise Hold('volume_missing_or_mismatch')
+            if observed and observed!=expected_volume(p,relaxed):
+                if not (unrecorded and len(observed)==1 and next(iter(observed))[1] in ('ml','g')):
+                    raise Hold('volume_missing_or_mismatch')
+                # Combine independent size declarations before matching the label.
+                size+=' '+str(n.get('name',''))+' '+str(n.get('size') or '')
             if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|리필',str(n.get('name','')),re.I): raise Hold('bundle_or_variant')
             if namekey(n.get('name',''),p)!=namekey(title,p): raise Hold('product_identity_or_image_ambiguous')
-        match(p,title,size,allow_missing_volume=relaxed)
+        match(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
         if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
     if products: raise Hold('product_identity_or_image_ambiguous')
     title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
-    match(p,title,size,allow_missing_volume=relaxed)
+    match(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
     if not img: raise Hold('no_representative_image')
     return (urljoin(url,img),title,'og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'og_manual_review')
 
@@ -468,7 +488,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=11  # Scoped Biodance alias and gallery recovery.
+MATCHER_REVISION=12  # Review exact official SKU with missing catalog volume.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -491,7 +511,15 @@ def can_revisit(v,policy=None):
         and merryplanet_sku50(identity) and not cfg.get('collectionAccessDenied'))
     biodance_retry=(v.get('reason')=='name_mismatch' and v.get('matcherRevision',1)<11
         and biodance_gallery(identity) and not cfg.get('collectionAccessDenied'))
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry) and v.get('attempts',0)<5
+    # Only retry affected identity failures for registered exact official
+    # storefront URLs; denied sources, known sizes and access failures stay held.
+    source=collection_source(identity,policy or {}) if identity.get('id') and identity.get('brand') else None
+    missing_catalog_retry=(v.get('reason') in ('volume_missing_or_mismatch','product_identity_or_image_ambiguous')
+        and v.get('matcherRevision',1)<12 and not expected_volume(identity,True)
+        and not volumes(identity.get('name','')) and not cfg.get('collectionAccessDenied')
+        and bool(source) and allowed(source,set(cfg.get('page_hosts',[])))
+        and exact_registered_sku(identity,source))
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry) and v.get('attempts',0)<5
 
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.

@@ -147,6 +147,30 @@ class Tests(unittest.TestCase):
         self.assertNotEqual(page_key(U),page_key('https://rataplan.co.kr/product/serum/114/'))
         self.assertIsNone(explicit_sku('https://rataplan.co.kr/product/serum/113/?product_no=114'))
 
+    def test_exact_registered_official_sku_can_record_observed_size_pending(self):
+        p={**P,'volume':None,'listingUrl':U}
+        self.assertEqual(candidate(p,html(),U,allow_missing_volume=True)[2],'jsonld_product_volume_pending')
+        # An exact SKU without catalog size is not a verified size for publication.
+        for bad in ('미나리 진정 세럼 50ml 100ml','미나리 진정 토너 50ml','미나리 진정 세럼 50ml 세트'):
+            with self.assertRaises(Hold): candidate(p,html(name=bad),U,allow_missing_volume=True)
+        for other in ({**p,'listingUrl':U.replace('113','114')},{**p,'listingUrl':None},{**p,'volume':'100ml'},{**p,'name':P['name']+' 25ml'}):
+            with self.assertRaises(Hold): candidate(other,html(),U,allow_missing_volume=True)
+        with self.assertRaises(Hold): candidate(p,html(),U,allow_missing_volume=False)
+        with self.assertRaises(Hold): candidate(p,html(url=U.replace('113','114')),U,allow_missing_volume=True)
+        # Labelled and OG-only pages may supply the missing size; contradicting
+        # JSON-LD and table sizes must remain held.
+        meta='<meta property="og:title" content="미나리 진정 세럼"><meta property="og:image" content="'+I+'">'
+        table='<table><tr><th>상품명</th><td>미나리 진정 세럼</td></tr><tr><th>용량</th><td>50ml</td></tr></table>'
+        self.assertTrue(candidate(p,meta+table,U,allow_missing_volume=True)[2].endswith('volume_pending'))
+        with self.assertRaises(Hold): candidate(p,html(name='미나리 진정 세럼 100ml')+meta+table,U,allow_missing_volume=True)
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        row={'reason':'volume_missing_or_mismatch','attempts':1,'matcherRevision':11,'identity':p}
+        self.assertTrue(can_revisit(row,policy))
+        self.assertFalse(can_revisit({**row,'matcherRevision':12},policy))
+        self.assertFalse(can_revisit({**row,'attempts':5},policy))
+        self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'},policy))
+        self.assertFalse(can_revisit(row,{p['brand']:{'page_hosts':['rataplan.co.kr'],'collectionAccessDenied':True}}))
+
     def test_no_catalog_volume_and_mime_discrepancy_are_recorded(self):
         b=io.BytesIO(); Image.new('RGB',(200,200),'white').save(b,'PNG')
         class Mock:
