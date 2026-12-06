@@ -52,6 +52,20 @@ def merryplanet_sku50(p):
         and volumes(p.get('volume',''))=={(250.0,'ml')}
         and allowed(url,{'merryplanet.co.kr'}) and explicit_sku(url)=='50')
 
+# Scoped aliases and gallery choices verified on the two official Biodance SKU pages.
+BIODANCE_GALLERY={
+    'listed:7bd669ad8aa31d63ecd38075':('265','바이오던스 콜라겐 겔 토너 패드','60매','[5초 모닝팩]','https://www.biodance.co.kr/web/product/small/202606/c78c4867aa12efb5ecb893697a798929.png'),
+    'listed:eb43b208f1bdc9c46fc270fc':('671','바이오던스 리프레싱 씨 켈프 세럼','30ml','[다시마 진정강화]','https://www.biodance.co.kr/web/product/small/202607/f13dc084fc957e7e3da25fc557668d7c.png'),
+}
+def biodance_gallery(p):
+    record=BIODANCE_GALLERY.get(p.get('id'))
+    url=p.get('listingUrl') or p.get('officialUrl') or ''
+    if (record and p.get('brand')=='바이오던스' and norm(p.get('name',''))==norm(record[1])
+        and volumes(p.get('volume',''))==volumes(record[2])
+        and allowed(url,{'www.biodance.co.kr'}) and explicit_sku(url)==record[0]):
+        return record
+    return None
+
 def namekey(s,p):
     s=unicodedata.normalize('NFKC',str(s))
     if p.get('brand')=='맥스클리닉':
@@ -60,6 +74,9 @@ def namekey(s,p):
         s=re.sub(r'\s*\[(?:집중진정|수분진정|보습진정|긴급진정|탄력충전|수분보습|미백광채|모공탄력|장벽강화|쌀알결광|영양보습|피지조절|매끈탄력|탄력케어|진정장벽|미백윤기|밸런스케어|매끈결광|탄력영양)\]\s*$', '', s)
     if merryplanet_sku50(p) and norm(VOL.sub('',s))==norm('merryplanet 메리플래닛 멜로우 비건화장품 LHA 토너'):
         s='메리플래닛 멜로우 LHA 토너'
+    gallery=biodance_gallery(p)
+    if gallery and s.strip().startswith(gallery[3]):
+        s=s.strip()[len(gallery[3]):]
     k=norm(VOL.sub('',s))
     for b in sorted([norm(p.get('brand','')),norm(p.get('brandAlias',''))],key=len,reverse=True):
         if b and k.startswith(b): return k[len(b):]
@@ -85,6 +102,11 @@ def expected_volume(p,relaxed=False):
 def match(p,title,size='',allow_missing_volume=False):
     if explicit_non_single_offer(p.get('name')) or explicit_non_single_offer(title): raise Hold('bundle_or_variant')
     expected=expected_volume(p,allow_missing_volume); observed=volumes(title)|volumes(size)
+    # Exact SKU 265 lists the number of pads and the net weight together.
+    # Do not generalize ea/g equivalence to other products.
+    gallery=biodance_gallery(p)
+    if gallery and gallery[0]=='265' and observed in ({(60.0,'개')},{(60.0,'개'),(140.0,'g')},{(60.0,'매'),(140.0,'g')}):
+        observed={(60.0,'매')}
     if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed): raise Hold('volume_missing_or_mismatch')
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
     keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
@@ -122,9 +144,11 @@ def page_key(url):
     return (domain,sku or s.path+'?'+s.query)
 
 class Parser(HTMLParser):
-    def __init__(self): super().__init__(convert_charrefs=True); self.meta={}; self.ld=[]; self.capture=False; self.buf=[]; self.canonical=None; self.row=None; self.cell=None; self.fields={}
+    def __init__(self): super().__init__(convert_charrefs=True); self.meta={}; self.ld=[]; self.capture=False; self.buf=[]; self.canonical=None; self.row=None; self.cell=None; self.fields={}; self.images=set()
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag=='img':
+            self.images.update(a[k] for k in ('src','data-src','data-original') if a.get(k))
         if tag=='tr': self.row=[]; self.cell=None
         elif tag in ('th','td') and self.row is not None: self.cell=[]
         if tag=='meta': self.meta.setdefault(a.get('property') or a.get('name'),a.get('content',''))
@@ -408,6 +432,15 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
     if retailer and encoded_url(final)!=encoded_url(url): raise Hold('retailer_sku_mismatch')
     img,title,method=retailer_candidate(p,html.decode('utf-8','replace'),final,cfg) if retailer else candidate(p,html.decode('utf-8','replace'),final,allow_missing_volume=True)
+    gallery=biodance_gallery(p) if not retailer else None
+    if gallery and page_key(final)==('biodance.co.kr',gallery[0]):
+        # Only use the exact visually reviewed alternative when it is still
+        # present as an image on the live official SKU page.
+        parser=Parser(); parser.feed(html.decode('utf-8','replace'))
+        if encoded_url(gallery[4]) not in {encoded_url(urljoin(final,u)) for u in parser.images}:
+            raise Hold('reviewed_gallery_image_missing')
+        img=gallery[4]
+        method='official_gallery_volume_pending' if method.endswith('volume_pending') else 'official_gallery_review'
     if retailer and encoded_url(img) not in {encoded_url(u) for u in cfg['image_urls']}: raise Hold('retailer_image_url_not_approved')
     if BAD.search(img): raise Hold('image_host_or_placeholder',{'placeholderHint':True})
     if not allowed_image(img,cfg): raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':urlsplit(img).path,'sourcePageKey':list(page_key(final))})
@@ -435,7 +468,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=10  # Exact SKU 50 alias recovery; prior CDN recovery boundary remains 9.
+MATCHER_REVISION=11  # Scoped Biodance alias and gallery recovery.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -456,7 +489,9 @@ def can_revisit(v,policy=None):
         and d['canonicalSku']==d['requestedPageKey'][1])
     merry_retry=(v.get('reason')=='name_mismatch' and v.get('matcherRevision',1)<10
         and merryplanet_sku50(identity) and not cfg.get('collectionAccessDenied'))
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry) and v.get('attempts',0)<5
+    biodance_retry=(v.get('reason')=='name_mismatch' and v.get('matcherRevision',1)<11
+        and biodance_gallery(identity) and not cfg.get('collectionAccessDenied'))
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry) and v.get('attempts',0)<5
 
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.

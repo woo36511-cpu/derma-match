@@ -7,6 +7,34 @@ I='https://rataplan.co.kr/product.jpg'
 def html(name='미나리 진정 세럼 50ml',image=I, url=U):
     return '<script type="application/ld+json">'+json.dumps({'@type':'Product','name':name,'image':image,'url':url},ensure_ascii=False)+'</script>'
 class Tests(unittest.TestCase):
+    def test_biodance_exact_sku_alias_and_gallery(self):
+        for pid,(sku,name,volume,prefix,image) in BIODANCE_GALLERY.items():
+            url='https://www.biodance.co.kr/product/detail.html?product_no='+sku
+            p={'id':pid,'brand':'바이오던스','name':name,'volume':volume,'listingUrl':url}
+            title=prefix+' '+name.removeprefix('바이오던스 ') + (' 30ml' if sku=='671' else '')
+            match(p,title,allow_missing_volume=True)
+            if sku=='265': match(p,title,'60ea/140g')
+            for wrong in ('100ml','20매'):
+                with self.assertRaises(Hold): match(p,title,wrong)
+            with self.assertRaises(Hold): match({**p,'id':'listed:unrelated'},title,allow_missing_volume=True)
+            with self.assertRaises(Hold): match(p,title+' 증정',allow_missing_volume=True)
+            body=html(title,'https://www.biodance.co.kr/hero.png',url)+'<img src="'+image+'">'
+            b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+            class Mock:
+                def get(self,u,hosts,limit):
+                    if u==url: return body.encode(),'text/html',u
+                    if u!=image: raise AssertionError('wrong gallery image')
+                    return b.getvalue(),'image/png',u
+            policy={'바이오던스':{'page_hosts':['www.biodance.co.kr']}}
+            v=collect(p,policy,Mock(),set(),set())
+            self.assertEqual(v['image'],image)
+            self.assertEqual(v['status'],'review_required')
+            self.assertFalse(v['rightsConfirmed'])
+            self.assertFalse(v['visualProductVerified'])
+            self.assertTrue(can_revisit({'reason':'name_mismatch','matcherRevision':10,'identity':p,'attempts':1},policy))
+            self.assertFalse(can_revisit({'reason':'name_mismatch','matcherRevision':11,'identity':p,'attempts':1},policy))
+            body=html(title,'https://www.biodance.co.kr/hero.png',url)
+            with self.assertRaisesRegex(Hold,'reviewed_gallery_image_missing'): collect(p,policy,Mock(),set(),set())
     def test_name_volume(self): match(P,'라타플랑 미나리 진정 세럼 50 ml')
     def test_other_volume(self):
         with self.assertRaises(Hold): match(P,'미나리 진정 세럼 100ml')
