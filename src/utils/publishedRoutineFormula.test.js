@@ -607,6 +607,11 @@ test.each([
   ["lookup:ariul:219", "57g", "toner", 37, "병풀추출물", "리날룰"],
   ["lookup:ariul:330", "15ml", "serum", 104, "정제수", "벤질살리실레이트"],
   ["lookup:ariul:331", "150ml", "cleanser", 24, "정제수", "향료"],
+  ["lookup:ariul:332", "200ml", "cleanser", 13, "아이소프로필미리스테이트", "향료"],
+  ["lookup:ariul:335", "150ml", "cleanser", 20, "정제수", "향료"],
+  ["lookup:ariul:349", "70ml", "serum", 28, "정제수", "소듐아세틸레이티드하이알루로네이트"],
+  ["lookup:ariul:372", "150ml", "toner", 53, "정제수", "향료"],
+  ["lookup:ariul:388", "120ml", "cleanser", 27, "정제수", "향료"],
 ])("publishes the exact Korean Ariul disclosure for %s", (id, volume, category, count, first, last) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
