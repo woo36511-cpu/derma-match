@@ -602,3 +602,22 @@ test.each([
   expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:ariul:219", "57g", "toner", 37, "병풀추출물", "리날룰"],
+  ["lookup:ariul:330", "15ml", "serum", 104, "정제수", "벤질살리실레이트"],
+  ["lookup:ariul:331", "150ml", "cleanser", 24, "정제수", "향료"],
+])("publishes the exact Korean Ariul disclosure for %s", (id, volume, category, count, first, last) => {
+  const product = getRoutineLookupProduct(id);
+  const saved = publishedFormulas[id];
+  const checkedAt = Date.parse(saved.checkedAt);
+  expect(product).toMatchObject({ id, volume, category, officialUrl: saved.sourceUrl });
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(saved);
+  expect(saved.ingredients).toHaveLength(count);
+  expect(saved.ingredients[0]).toBe(first);
+  expect(saved.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
