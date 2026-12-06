@@ -649,6 +649,10 @@ test.each([
   ["lookup:aromatica:1146", "100ml", "serum", 6, "정제수", "에틸헥실글리세린"],
   ["lookup:aromatica:1305", "110g", "cleanser", 13, "코코넛야자오일", "리모넨"],
   ["lookup:aromatica:1954", "90g", "moisturizer", 41, "정제수", "리보플라빈(1ppb)"],
+  ["lookup:aromatica:2202", "150ml", "cleanser", 29, "에틸헥실팔미테이트", "리모넨"],
+  ["lookup:aromatica:2243", "50ml", "moisturizer", 44, "정제수", "리모넨"],
+  ["lookup:aromatica:2420", "200ml", "toner", 37, "정제수", "리날룰"],
+  ["lookup:aromatica:2421", "150ml", "cleanser", 49, "정제수", "리날룰"],
 ])("publishes the exact Korean Aromatica disclosure for %s", (id, volume, category, count, first, last) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
