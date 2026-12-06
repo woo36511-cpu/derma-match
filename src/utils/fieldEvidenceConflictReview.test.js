@@ -24,10 +24,14 @@ test("crawl dates, unverified dates, impossible dates and tied revision dates ca
  expect(run([{...base,checkedAt:"2026-12-05"},alt]).status).toBe("unresolved_source_date_missing");
  expect(run([dated(base,"2026-11-01"),{...dated(alt,"2026-12-06"),sourceDateVerified:false}]).selected).toBeNull();
  expect(run([dated(base,"2026-11-01"),dated(alt,"2026-11-31")]).selected).toBeNull();
+ expect(run([dated(base,"2026-11-01"),dated(alt,"2026-12-08")]).selected).toBeNull();
+ expect(run([dated(base,"2026-11-01"),{...dated(alt,"2026-12-06"),sourceDateProofUrl:base.sourceUrl}]).selected).toBeNull();
  expect(run([dated(base,"2026-12-06"),dated(alt,"2026-12-06")]).status).toBe("unresolved_equal_revision_date");
 });
 test("formula conflict, required usage conflict and observation cannot authorize eligibility",()=>{
  expect(run([base,{...alt,identity:{...identity,observedIngredients:["향료"]}}]).status).toBe("identity_or_version_review_required");
+ expect(run([base,{...base,identity:{...identity,observedIngredients:["향료"]}}]).status).toBe("identity_or_version_review_required");
+ expect(run([base,{...alt,field:"useDirections",value:"Apply",identity:{...identity,observedIngredients:["향료"]}}]).status).toBe("identity_or_version_review_required");
  const a=dated({...base,field:"useDirections",value:"Apply once"},"2026-11-01");
  const b=dated({...alt,field:"useDirections",value:"Apply twice"},"2026-12-06");
  expect(run([a,b],"useDirections")).toMatchObject({status:"required_fact_review_required",comparisonCandidate:null,approvalEffect:"none"});
