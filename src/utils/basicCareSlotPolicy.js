@@ -29,7 +29,7 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
  if(!["cleanser","toner","serum"].includes(slot))return false;
  const review=record?.categoryReview;
  if(!review||review.formulaHash!==record.formulaHash||!validDate(review.reviewedAt,now)||
-  review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||review.availabilityConfirmed!==true||
+  review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||
   formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length||
   ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>cautionSignal.test(x)))return false;
  const o=evidence?.observations??{};

@@ -1,4 +1,5 @@
 import { isDeepStrictEqual as equal } from 'node:util';
+import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 
 const own = (o, k) => Object.hasOwn(o, k);
 const object = o => o !== null && typeof o === 'object' && !Array.isArray(o);
@@ -35,7 +36,7 @@ export function mergeEvidence({main,batches,formulas,listings,fingerprint}) {
       const f = own(formulas,id) ? formulas[id] : undefined;
       const p = index.get(id);
       if (!idPattern.test(id) || !object(e) || e.lookupId !== id) fail(id,'ID mismatch');
-      if (!p || !f || excluded.has(id) || p.isAvailable === false || (p.sourceMarket && p.sourceMarket !== 'KR')) fail(id,'missing or inactive domestic identity');
+      if (!p || !f || excluded.has(id) || qualificationAvailabilityBlocked(p,e) || (p.sourceMarket && p.sourceMarket !== 'KR')) fail(id,'missing or inactive domestic identity');
       if (p.name !== f.name || p.category !== f.category || !p.volume || p.volume !== f.volume || p.officialUrl !== f.sourceUrl || !/^https:\/\//.test(f.sourceUrl) || !Number.isFinite(Date.parse(f.checkedAt)) || !Array.isArray(f.ingredients) || !f.ingredients.length || f.ingredients.some(x=>typeof x !== 'string' || !x.trim())) fail(id,'formula identity mismatch');
       if (!/^[a-f0-9]{64}$/.test(e.formulaHash) || e.formulaHash !== fingerprint(f)) fail(id,'stale or invalid formula hash');
       if (!object(e.facts) || !object(e.observations) || e.observations.sourceUrl !== f.sourceUrl || !Number.isFinite(Date.parse(e.observations.checkedAt))) fail(id,'invalid evidence metadata');

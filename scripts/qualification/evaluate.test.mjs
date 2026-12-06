@@ -30,6 +30,12 @@ test('missing evidence does not use midpoint or guess',()=>assert.equal(evaluate
 test('reformulation invalidates evidence',()=>assert.equal(evaluate({...input,formula:{...formula,ingredients:['정제수','판테놀']},evidence}).status,'hold'));
 test('volume mismatch',()=>assert.ok(evaluate({...input,listing:{...listing,volume:'100ml'},evidence}).gaps.includes('formula_identity_mismatch')));
 test('discontinued and facial scope excluded',()=>{assert.equal(evaluate({...input,excluded:true,evidence}).status,'excluded');assert.equal(evaluate({...input,scopeIssue:'out of scope',evidence}).status,'excluded');});
+test('stock status alone does not block qualification; confirmed discontinuation and explicit exclusions do',()=>{
+ for(const availability of ['SOLD OUT','품절; 단종 여부 미확인','재고 미확인'])assert.equal(evaluate({...input,listing:{...listing,isAvailable:false,availabilityReason:'out_of_stock'},evidence:{...evidence,observations:{availability}}}).status,'ready_for_integration');
+ assert.equal(evaluate({...input,listing:{...listing,isAvailable:false,availabilityReason:'official_discontinued_confirmed'},evidence}).status,'excluded');
+ assert.equal(evaluate({...input,listing:{...listing,isAvailable:false,availabilityReason:'manual_safety_hold'},evidence}).status,'excluded');
+ assert.equal(evaluate({...input,evidence:{...evidence,observations:{availabilityStatus:'discontinued'}}}).status,'excluded');
+});
 test('existing hold never silently upgraded',()=>assert.equal(evaluate({...input,evidence,existing:{catalogAudit:{status:'recheck_hold'}}}).status,'hold'));
 test('existing reviewed profile preserved and stale profile flagged',()=>{const existing={name:formula.name,brand:listing.brand,volume:formula.volume,category:'cream',link:sourceUrl,fullIngredients:formula.ingredients,catalogAudit:{status:'reviewed'}};assert.equal(evaluate({...input,existing}).status,'existing_reviewed');assert.equal(evaluate({...input,existing:{...existing,fullIngredients:['정제수']}}).status,'hold');});
 test('wrong SKU evidence rejected',()=>assert.equal(evaluate({...input,evidence:{...evidence,lookupId:'other'}}).status,'hold'));

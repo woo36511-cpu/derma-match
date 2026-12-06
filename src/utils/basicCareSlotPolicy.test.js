@@ -30,7 +30,8 @@ test.each(["cleanser","toner","serum"])("reviewed %s scope admits only matching 
  const attempts=[
   {...args,records:[{...r,scope:undefined}]},
   {...args,records:[{...r,categoryReview:{...r.categoryReview,unresolvedCautions:true}}]},
-  {...args,records:[{...r,categoryReview:{...r.categoryReview,availabilityConfirmed:false}}]},
+  {...args,listingData:{products:[{...args.listingData.products[0],availabilityReason:"official_discontinued_confirmed"}]}},
+  {...args,evidenceData:{[id]:{...e,observations:{availabilityStatus:"discontinued"}}}},
   {...args,records:[{...r,categoryReview:undefined}]},
   {...args,strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]},
   {...args,evidenceData:{[id]:{...e,formulaHash:"stale"}}},
@@ -44,6 +45,9 @@ test.each(["cleanser","toner","serum"])("reviewed %s scope admits only matching 
   {...args,catalogProduct:()=>({id:15})}
  ];
  for(const a of attempts)expect(await selectReviewedBasicCare(a)).toEqual([]);
+ for(const availability of ["일시 품절","SOLD OUT","품절; 단종 여부 미확인","구매 가능 여부 미확인"]){
+  expect(await selectReviewedBasicCare({...args,records:[{...r,categoryReview:{...r.categoryReview,availabilityConfirmed:false}}],listingData:{products:[{...args.listingData.products[0],isAvailable:false,availabilityReason:"out_of_stock"}]},evidenceData:{[id]:{...e,observations:{availability}}}})).toHaveLength(1);
+ }
  expect(canOfferBasicCare({...inputs,context:{...inputs.context,requestedSlots:[slot]}},slot)).toBe(true);
 });
 test("rinse-off and leave-on are never interchangeable; AHA caution, deep cleansing and other formats fail closed",async()=>{

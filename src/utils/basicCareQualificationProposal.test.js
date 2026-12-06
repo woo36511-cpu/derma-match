@@ -1,0 +1,60 @@
+import fs from "fs";
+import path from "path";
+import {createHash} from "crypto";
+import {proposeBasicCareApprovals} from "../../scripts/qualification/proposeBasicCareApprovals.mjs";
+import registry from "../data/basicCareRecommendationApprovals.json";
+import formulas from "../data/verifiedRoutineFormulas.json";
+import evidence from "../data/catalogQualificationEvidence.json";
+import approvals from "../data/catalogRecommendationApprovals.json";
+import reviews from "../../scripts/qualification/basic-care-category-reviews.json";
+import {products} from "../data/products";
+import {getProductById} from "./productCatalog";
+import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
+import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
+import {getRecheckExperienceProducts} from "./recheckProductExperience";
+
+const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
+const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
+const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+test("actual catalog: append-only basic proposals pass real runtime and exact experience identity",async()=>{
+ const now=Date.now(),before=JSON.stringify({registry,formulas,evidence,approvals,reviews});
+ const select=records=>selectReviewedBasicCare({inputs,confirmation,records,fingerprint,now});
+ const occupiedCheck=(id,f)=>{
+  const resolved=getRoutineLookupProduct(id),canonical=getCanonicalRoutineProductId(id);
+  return Boolean(getProductById(id)||!resolved||String(resolved.id)!==id||(canonical!=null&&String(canonical)!==id)||products.some(x=>norm(x.name)===norm(f.name)&&norm(x.volume)===norm(f.volume)));
+ };
+ const experienceCheck=async (p,f)=>{
+  const used=getRecheckExperienceProducts([{id:p.id,reaction:"comfortable"}],[],{[p.id]:{status:"consistent"}});
+  const never=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}});
+  return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash&&never.length===0;
+ };
+ const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,occupiedCheck,select,experienceCheck,now});
+ expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
+ expect(JSON.stringify({registry,formulas,evidence,approvals,reviews})).toBe(before);
+ const old=await select(registry.records),after=await select(result.registry.records);
+ expect(old.every(p=>after.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
+ for(const p of result.added){expect(after.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
+ expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
+ const output=process.env.BASIC_CARE_PROPOSAL_PATH;
+ console.log("BASIC_CARE_APPROVAL_PROPOSAL "+JSON.stringify({added:result.added.map(x=>({id:x.lookupId,name:x.name,formulaHash:x.formulaHash})),blocked:result.blocked.length,needsEvidence:result.needsEvidence.length,existing:old.length}));
+ if(output){const resolved=path.resolve(output),relative=path.relative(process.cwd(),resolved);if(!relative.startsWith(".."+path.sep)||path.isAbsolute(relative))throw Error("Output must be outside checkout");fs.writeFileSync(resolved,JSON.stringify(result,null,2)+"\n",{flag:"wx"});}
+});
+test("synthetic reviewed facts open a proposal only after runtime and experience checks",async()=>{
+ const id="lookup:fixture:basic",sourceUrl="https://example.com/basic",checkedAt="2026-12-05",now=Date.parse("2026-12-06T12:00:00Z");
+ const f={name:"기본 보습 크림",category:"moisturizer",volume:"50ml",sourceUrl,checkedAt,ingredients:["정제수","글리세린","스쿠알란"],hydrationSignal:true};
+ const h=await fingerprint(f),fact=value=>({value,quote:"synthetic fixture",sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",checkedAt});
+ const e={lookupId:id,formulaHash:h,facts:{facialUse:fact("face"),useDirections:fact("얼굴에 펴 바름"),role:fact("hydration")}};
+ const args={registry:{records:[]},formulas:{[id]:f},evidenceById:{[id]:e},occupiedCheck:()=>false,select:async records=>records.map(x=>({...x,id:x.lookupId})),experienceCheck:async()=>true,now};
+ const result=await proposeBasicCareApprovals(args);expect(result.added).toHaveLength(1);
+ expect((await proposeBasicCareApprovals({...args,registry:result.registry})).added).toHaveLength(0);
+ expect((await proposeBasicCareApprovals({...args,select:async()=>[]})).added).toHaveLength(0);
+ expect((await proposeBasicCareApprovals({...args,experienceCheck:async()=>false})).added).toHaveLength(0);
+ expect((await proposeBasicCareApprovals({...args,occupiedCheck:()=>true})).added).toHaveLength(0);
+ expect((await proposeBasicCareApprovals({...args,strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]})).added).toHaveLength(0);
+ expect((await proposeBasicCareApprovals({...args,evidenceById:{[id]:{...e,formulaHash:"stale"}}})).added).toHaveLength(0);
+ const toner={...f,category:"toner"},th=await fingerprint(toner);
+ const tArgs={...args,formulas:{[id]:toner},evidenceById:{[id]:{...e,formulaHash:th}}};
+ expect((await proposeBasicCareApprovals(tArgs)).added).toHaveLength(0);
+ expect((await proposeBasicCareApprovals({...tArgs,categoryReviews:{[id]:{lookupId:id,formulaHash:th,sourceUrl,reviewedAt:checkedAt,ordinaryUseConfirmed:true,unresolvedCautions:false,format:"leave_on",rinseOff:false,reviewNote:"Synthetic test only"}}})).added).toHaveLength(1);
+});
