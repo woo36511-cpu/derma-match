@@ -25,6 +25,25 @@ const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 excluded.add("lookup:mediheal:1855");
 const formulas = {};
 const products = new Map([...catalog.products, ...base.products].map(product => [product.id, product]));
+
+function aprilskinOfficialSku(value) {
+  if (typeof value !== "string" || !URL.canParse(value)) return null;
+  const link = new URL(value);
+  if (link.protocol !== "https:" || link.username || link.password || link.port ||
+      !["aprilskin.com", "www.aprilskin.com", "m.aprilskin.com"].includes(link.hostname) ||
+      link.pathname !== "/product/detail.html") return null;
+  const ids = link.searchParams.getAll("product_no");
+  return ids.length === 1 && /^\d+$/u.test(ids[0]) ? ids[0] : null;
+}
+
+function wasAprilskinIdentityUnreadable(product, saved, review) {
+  if (review.failureReason !== "identity_fields_missing_or_unparseable" || review.formulaChanged !== false ||
+      !product.id.startsWith("lookup:aprilskin:") || saved.ingredients.length < 5 ||
+      typeof saved.hydrationSignal !== "boolean") return false;
+  const sku = aprilskinOfficialSku(product.officialUrl);
+  return sku !== null && product.id === `lookup:aprilskin:${sku}` && aprilskinOfficialSku(saved.evidenceUrl) === sku;
+}
+
 for (const product of products.values()) {
   const review = report.products?.[product.id];
   if (excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR")) continue;
@@ -44,7 +63,10 @@ for (const product of products.values()) {
   if (historicalApprovalBlocked) continue;
   if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
-    if (currentSaved && !(newerReview && review.status === "full_formula_or_identity_unconfirmed")) {
+    // The Aprilskin report can fail to read labels that a domestic official detail discloses publicly.
+    // Preserve exact prior evidence for this parser failure, while retaining conflicts and explicit holds.
+    const unresolved = newerReview && review.status === "full_formula_or_identity_unconfirmed";
+    if (currentSaved && (!unresolved || wasAprilskinIdentityUnreadable(product, saved, review))) {
       formulas[product.id] = saved;
     }
     continue;
