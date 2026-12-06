@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T18:50:27Z",
-  "baseCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+  "updatedAt": "2026-12-06T18:56:55Z",
+  "baseCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 189,
     "brandsFullyCovered": 0,
     "newCandidates": 2,
-    "pendingPublication": 2
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -50899,8 +50899,9 @@
           "market": "KR",
           "checkedAt": "2026-12-07",
           "status": "official_disclosure_text_needs_review",
-          "registration": "pr_pending_ci",
-          "observation": "한 본품의 두 챔버에 워터세럼 75mL 및 화이트세럼 75mL 전성분이 각각 별도 고시됨. 단일 처방으로 병합하지 말고 두 고시와 해당 규격을 확인."
+          "registration": "merged_main",
+          "observation": "한 본품의 두 챔버에 워터세럼 75mL 및 화이트세럼 75mL 전성분이 각각 별도 고시됨. 단일 처방으로 병합하지 말고 두 고시와 해당 규격을 확인.",
+          "mergeCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d"
         }
       ],
       "candidates": [
@@ -50919,9 +50920,11 @@
           "alternateSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000223873",
           "stockStatus": "official_domestic_single_listed",
           "discontinuedStatus": "not_observed",
-          "registration": "pr_pending_ci",
+          "registration": "merged_main",
           "pr": 659,
-          "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994"
+          "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
+          "mergeCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+          "validationRunId": 47687566749
         },
         {
           "id": "listed:7a16fbe5140c3fdb40ba8",
@@ -50938,24 +50941,26 @@
           "alternateSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000232976",
           "stockStatus": "official_domestic_single_listed",
           "discontinuedStatus": "not_observed",
-          "registration": "pr_pending_ci",
+          "registration": "merged_main",
           "pr": 659,
-          "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994"
+          "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
+          "mergeCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+          "validationRunId": 47687566749
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T18:50:27Z",
+    "checkedAt": "2026-12-06T18:56:55Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "d482e298c2375980742be21c8b64da5befc5219c",
-    "newlyMerged": 0,
+    "mainCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+    "newlyMerged": 2,
     "productionVerified": 0,
     "deploymentStatus": "same_operating_window_and_six_hour_wait",
     "newPr": 659,
     "newPrHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
-    "newPrStatus": "ci_pending",
+    "newPrStatus": "merged_main",
     "newlySubmitted": 2,
     "latestReadyProductionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
     "latestReadyProductionAt": "2026-12-06T16:48:18.516Z",
@@ -50983,7 +50988,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 6,
+    "nextProductionPending": 8,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -51745,14 +51750,14 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T18:50:27Z",
+      "checkedAt": "2026-12-06T18:56:55Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
-      "latestSeenMain": "d482e298c2375980742be21c8b64da5befc5219c",
+      "latestSeenMain": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
       "status": "same_operating_window_and_six_hour_wait",
       "latestProductionRequest": {
@@ -51814,10 +51819,10 @@
       "nextEligibleAt": "2026-12-06T22:47:41.651Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "d482e298c2375980742be21c8b64da5befc5219c",
-        "runId": 47684986734,
-        "status": "completed",
-        "conclusion": "success"
+        "commit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+        "runId": 47688290027,
+        "status": "in_progress",
+        "conclusion": null
       },
       "latestValidatedMain": {
         "commit": "d482e298c2375980742be21c8b64da5befc5219c",
@@ -51827,19 +51832,19 @@
         "build": "success"
       },
       "mergedSearchPr": {
-        "number": 655,
-        "head": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-        "runId": 47675497659,
+        "number": 659,
+        "head": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
+        "runId": 47687566749,
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146165637557,
-        "combinedTree": "85f78f164b7f51ba935559cebb2b9c5fdf915757"
+        "buildJobId": 146203874863,
+        "combinedTree": "f766d01ba3f5783d2a3b188f65857e09e4ead524"
       },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T16:59:26Z",
+        "checkedAt": "2026-12-06T18:56:55Z",
         "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "latestMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
-        "newerMainRetailIdsNotInOperatingBuild": 6,
+        "latestMain": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
+        "newerMainRetailIdsNotInOperatingBuild": 8,
         "operatingActiveFormulasMissingFromLatestMain": 0,
         "previousProductionComparison": {
           "previousOperatingActiveIdsMissingFromNewDeployment": 152,
@@ -51868,13 +51873,21 @@
           },
           "previousActiveEvidencePresentInGitHistory": true
         },
-        "method": "새 Vercel 운영 alias 대상 및 이전 운영·최신 main의 활성 전성분/검색 ID를 정확한 SHA로 대조. 운영 카드에서 표시 표본 확인."
+        "method": "현재 운영 alias의 정확한 SHA, 검증된 main, 새 검색 PR의 파일 변경 범위를 비교. 운영에서 활성인 기록의 삭제는 관찰되지 않았고 실제 운영 표본은 변경된 배포에서 확인 후 집계."
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false,
-      "pendingSearchRows": 6,
+      "pendingSearchRows": 8,
       "pendingFormulaChanges": true,
-      "operatingFormulaLossFromCandidate": 0
+      "operatingFormulaLossFromCandidate": 0,
+      "postMergeProductionRecheck": {
+        "checkedAt": "2026-12-06T18:56:55Z",
+        "productionRequestAt": "2026-12-06T16:47:41.651Z",
+        "deploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "state": "READY",
+        "reason": "현재 6시간 구간에 이미 요청되었으며 직전 요청으로부터 최소 6시간 경과 전."
+      }
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -52046,7 +52059,7 @@
         "newCandidates": 0
       }
     ],
-    "checkedQueueCommit": "d482e298c2375980742be21c8b64da5befc5219c",
+    "checkedQueueCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
     "checkedPercent": 39.8,
     "nextBrandKey": "블리브유",
     "newCandidates": 2,
@@ -52055,8 +52068,8 @@
     "priorBioturmFaceCareStatus": "기존 마지막 페이지 확인 및 후보 기록 유지.",
     "pr": 659,
     "prHead": "a261b26e4a936ea2ba7afb40fe2b4f94ec2f8994",
-    "ciStatus": "in_progress",
-    "merged": 0,
+    "ciStatus": "passed_and_merged",
+    "merged": 2,
     "production": 0,
     "productionSearchVerifiedThisRun": 0,
     "newlyMergedProductsVerifiedInProduction": 0,
@@ -52067,6 +52080,11 @@
         "url": "https://blackmonster.kr/sitemap.xml",
         "reason": "XML 사이트맵으로 열리지 않았음. 공식 전체·스킨케어 및 하위 카테고리 목록으로 보완."
       }
-    ]
+    ],
+    "validationRunId": 47687566749,
+    "mergedByPr": {
+      "659": 2
+    },
+    "lastMergeCommit": "285485ea82b47340d45bea3b90e2a55b1fcc339d"
   }
 }
