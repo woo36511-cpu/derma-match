@@ -584,6 +584,9 @@ test.each([
   ["lookup:aprilskin:1057", "135g", 48, "toner"],
   ["lookup:aprilskin:1316", "250ml", 30, "toner"],
   ["lookup:aprilskin:1373", "120g", 64, "cleanser"],
+  ["lookup:aprilskin:1371", "30ml", 27, "serum"],
+  ["lookup:aprilskin:1372", "150ml", 46, "toner"],
+  ["lookup:aprilskin:1510", "110g", 32, "serum"],
 ])("publishes the exact Korean Aprilskin disclosure for %s", (id, volume, count, category) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
