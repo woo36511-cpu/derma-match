@@ -22,6 +22,49 @@ function* descendants(node) {
   for (const child of node.childNodes ?? []) yield* descendants(child);
 }
 
+function aprilskinPopupFields(html, product, identity, fields) {
+  const sku = /^lookup:aprilskin:(\d+)$/u.exec(product.id)?.[1];
+  if (!sku || !URL.canParse(product.officialUrl)) return null;
+  const page = new URL(product.officialUrl);
+  if (page.protocol !== "https:" || page.username || page.password || page.port ||
+      !["aprilskin.com", "www.aprilskin.com", "m.aprilskin.com"].includes(page.hostname) ||
+      page.pathname !== "/product/detail.html" || page.searchParams.getAll("product_no").length !== 1 ||
+      page.searchParams.get("product_no") !== sku) return null;
+
+  const nodes = [...descendants(parse5.parse(html))];
+  const attribute = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+  const hasClass = (node, name) => attribute(node, "class")?.split(/\s+/u).includes(name);
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text").map(child => child.value).join("").trim();
+  const [canonical, otherCanonical] = nodes.filter(node => attribute(node, "property") === "og:url")
+    .map(node => attribute(node, "content"));
+  if (otherCanonical !== undefined || !/^https:\/\/(?:www\.|m\.)?aprilskin\.com\/product\/[^/]+\/\d+\/$/u.test(canonical) ||
+      !canonical.endsWith(`/${sku}/`)) return null;
+  const [disclosure, otherDisclosure] = nodes.filter(node => node.nodeName === "ul" && hasClass(node, "dePrdInfo"));
+  const [popup, otherPopup] = nodes.filter(node => attribute(node, "id") === "cpopBody1");
+  if (!disclosure || otherDisclosure || !popup || otherPopup) return null;
+  const row = label => disclosure.childNodes.filter(node => node.nodeName === "li" &&
+    node.childNodes.some(child => child.nodeName === "span" && normalize(text(child)) === label))
+    .map(node => node.childNodes.filter(child => child.nodeName !== "span").map(text).join(" ").trim());
+  const [name, otherName] = row("제품명");
+  const [amount, otherAmount] = row("내용물용량또는중량");
+  const size = /^(\d+(?:\.\d+)?\s*(?:ml|g))(?:\s*\|\s*\d+(?:\.\d+)?\s*fl\.\s*oz\.)?$/iu.exec(amount ?? "")?.[1];
+  const popupNodes = [...descendants(popup)];
+  const [header, otherHeader] = popupNodes.filter(node => hasClass(node, "pp_header"));
+  const [body, otherBody] = popupNodes.filter(node => hasClass(node, "depContent"));
+  if (!name || otherName || otherAmount || !size || !header || otherHeader || normalize(text(header)) !== "전성분보기" ||
+      !body || otherBody ||
+      identity(name) !== identity(product.name) || size.replace(/\s+/gu, "").toLowerCase() !== product.volume ||
+      /전성분|모든성분/u.test([...fields.keys()].join(" "))) return null;
+  const commercialNames = [...(fields.get("상품명") ?? [])];
+  if (commercialNames.some(value => identity(value.replace(/^\[NEW\]\s*/iu, "")) !== identity(name))) return null;
+  const result = new Map(fields);
+  result.delete("상품명");
+  result.set("제품명", new Set([name]));
+  result.set("용량", new Set([size]));
+  result.set("전성분", new Set([text(body)]));
+  return result;
+}
+
 function carenologyProductFields(html, product, identity, fields) {
   const sku = /^lookup:carenology:(\d+)$/.exec(product.id)?.[1];
   if (!sku) return null;
@@ -191,6 +234,7 @@ export function analyzeOfficialFormula(html, product) {
   };
   const standardFields = readOfficialProductFields(html);
   let fields = standardFields;
+  if (product.brand === "에이프릴스킨") fields = aprilskinPopupFields(html, product, identity, standardFields) ?? standardFields;
   if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
   if (product.brand === "리더스코스메틱") fields = leadersProductFields(html, product, identity, standardFields);

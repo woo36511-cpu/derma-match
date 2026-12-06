@@ -3,6 +3,28 @@ import { createHash } from "node:crypto";
 import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 
+test("Aprilskin binds the Korean formula popup to the legal name, size and official SKU", () => {
+  const product = {
+    id: "lookup:aprilskin:1531", brand: "에이프릴스킨", name: "에이프릴스킨 레티날 볼륨 세럼",
+    category: "serum", volume: "30ml", officialUrl: "https://www.aprilskin.com/product/detail.html?product_no=1531",
+  };
+  const ingredients = ["정제수", "글리세린", "부틸렌글라이콜", "1,2-헥산다이올", "판테놀"];
+  const html = `<meta property="og:url" content="https://aprilskin.com/product/레티날-볼륨-세럼/1531/">
+    <table><tr><th>상품명</th><td>[NEW] 레티날 볼륨 세럼</td></tr></table>
+    <ul class="dePrdInfo"><li><span>제품명</span>에이프릴스킨 레티날 볼륨 세럼</li>
+      <li><span>내용물 용량 또는 중량</span>30 ml | 1.01 fl. oz.</li></ul>
+    <div id="cpopBody1"><div class="pp_header">전성분 보기</div>
+      <div class="depContent">${ingredients.join(", ")}</div></div>`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+  for (const stale of [
+    html.replace("/1531/", "/1532/"), html.replace("30 ml", "50 ml"),
+    html.replace("[NEW] 레티날 볼륨 세럼", "[NEW] 다른 제품"),
+    html.replace("전성분 보기", "주의사항 보기"),
+  ]) {
+    assert.equal(analyzeOfficialFormula(stale, product).status, "full_formula_or_identity_unconfirmed");
+  }
+});
+
 test("a manually read ingredient image keeps its existing formula only on the matching official detail", async () => {
   const url = "https://pevoniahomecare.com/product/클렌저-200ml/697/";
   const imagePath = "/web/upload/NNEditor/ingredient-label.png";
