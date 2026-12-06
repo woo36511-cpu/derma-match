@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:21:38Z",
-  "catalogCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
+  "updatedAt": "2026-12-06T07:28:04Z",
+  "catalogCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:aromatica:1954",
   "nextLookupIds": [
@@ -18401,10 +18401,12 @@
         "에틸헥실글리세린"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
       "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
+      "ciRunId": 47622263384
     },
     {
       "id": "lookup:aromatica:1305",
@@ -18436,10 +18438,12 @@
         "리모넨"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
       "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
+      "ciRunId": 47622263384
     },
     {
       "id": "lookup:aromatica:1954",
@@ -18499,19 +18503,21 @@
         "리보플라빈(1ppb)"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
       "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
+      "ciRunId": 47622263384
     }
   ],
   "counts": {
     "searchEligible": 8367,
-    "verifiedInMain": 338,
-    "pendingInMain": 8029,
+    "verifiedInMain": 341,
+    "pendingInMain": 8026,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
+  "catalogCountCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
   "lastBatch": {
     "newVerified": 3,
     "reused": 0,
@@ -18528,8 +18534,8 @@
       "lookup:aromatica:1305",
       "lookup:aromatica:1954"
     ],
-    "publication": "awaiting_ci",
-    "actualMerge": false,
+    "publication": "merged_and_main_verified",
+    "actualMerge": true,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
     "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
     "baseCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
@@ -18545,12 +18551,22 @@
       "localReplayBefore": 275,
       "localReplayAfter": 245,
       "localReplayExistingReviewOnly": 30,
-      "status": "in_progress",
+      "status": "success",
       "publicationReplayRunId": 47622263396,
-      "regressionRunId": 47622263384
-    }
+      "regressionRunId": 47622263384,
+      "regressionConclusion": "success",
+      "productionBuild": "success",
+      "publicationReplayConclusion": "success",
+      "publicationReplayJobId": 145995774167,
+      "currentReplaySourceRunId": 47616300210,
+      "currentReplayBefore": 275,
+      "currentReplayAfter": 245,
+      "currentReplayExistingReviewOnly": 30,
+      "exactMergedTreeMatched": true
+    },
+    "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870"
   },
-  "mergeCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
+  "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
   "outOfScopeLookupIds": [
     {
@@ -21251,22 +21267,22 @@
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
       "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
       "ciRunId": 47622263384,
-      "replayRunId": 47622263396
+      "replayRunId": 47622263396,
+      "status": "manual_records_merged_parser_gap_open",
+      "mergeCommit": "db195850f2760f253330b7ba5d20b99fc01bb870",
+      "replayJobId": 145995774167,
+      "replayBefore": 275,
+      "replayAfter": 245,
+      "replayReviewOnly": 30,
+      "remoteReplayVerified": true,
+      "newMainDisclosures": [
+        "lookup:aromatica:1146",
+        "lookup:aromatica:1305",
+        "lookup:aromatica:1954"
+      ]
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
-    "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
-    "lookupIds": [
-      "lookup:aromatica:1146",
-      "lookup:aromatica:1305",
-      "lookup:aromatica:1954"
-    ],
-    "openedAt": "2026-12-06T07:19:50Z",
-    "status": "awaiting_ci",
-    "publicationReplayRunId": 47622263396,
-    "regressionRunId": 47622263384
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -21287,7 +21303,7 @@
   "countByCategory": {
     "cleanser": {
       "eligible": 1817,
-      "verified": 92
+      "verified": 93
     },
     "toner": {
       "eligible": 1435,
@@ -21295,11 +21311,11 @@
     },
     "serum": {
       "eligible": 2424,
-      "verified": 80
+      "verified": 81
     },
     "moisturizer": {
       "eligible": 2277,
-      "verified": 102
+      "verified": 103
     },
     "sunscreen": {
       "eligible": 414,
