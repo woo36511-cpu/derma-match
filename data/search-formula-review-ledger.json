@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:49:48Z",
+  "updatedAt": "2026-12-06T03:52:28Z",
   "catalogCommit": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:ariul:388",
@@ -17151,7 +17151,7 @@
       "reused": false,
       "publication": "pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-      "prHead": "024b8f9508c5ab761634131cc42fff835183eb42"
+      "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2"
     },
     {
       "id": "lookup:ariul:335",
@@ -17199,7 +17199,7 @@
       "reused": false,
       "publication": "pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-      "prHead": "024b8f9508c5ab761634131cc42fff835183eb42"
+      "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2"
     },
     {
       "id": "lookup:ariul:349",
@@ -17254,7 +17254,7 @@
       "reused": false,
       "publication": "pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-      "prHead": "024b8f9508c5ab761634131cc42fff835183eb42",
+      "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2",
       "identityNote": "현재 공식 349 본문·제품 이미지와 국내 상품명이 70mL로 일치한다. 페이지의 과거 별칭 URL에 남은 20mL는 별도 판본에 대한 근거로 재사용하지 않았다."
     },
     {
@@ -17336,7 +17336,7 @@
       "reused": false,
       "publication": "pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-      "prHead": "024b8f9508c5ab761634131cc42fff835183eb42"
+      "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2"
     },
     {
       "id": "lookup:ariul:388",
@@ -17391,7 +17391,7 @@
       "reused": false,
       "publication": "pull_request_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-      "prHead": "024b8f9508c5ab761634131cc42fff835183eb42"
+      "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2"
     }
   ],
   "counts": {
@@ -17419,7 +17419,7 @@
     "publication": "pull_request_ci_pending",
     "actualMerge": false,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-    "prHead": "024b8f9508c5ab761634131cc42fff835183eb42",
+    "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2",
     "baseCommit": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
     "priorityGroups": [
       "cleanser",
@@ -17428,12 +17428,13 @@
       "moisturizer"
     ],
     "ci": {
-      "localSearchAndFormulaTests": 253,
+      "localSearchAndFormulaTests": 255,
+      "localCatalogPublisherTests": 68,
       "localBuild": "success",
-      "checkedHead": "024b8f9508c5ab761634131cc42fff835183eb42",
+      "checkedHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2",
       "status": "in_progress",
-      "regressionRunId": 47605164036,
-      "publicationReplayRunId": 47605164055
+      "regressionRunId": 47605392796,
+      "publicationReplayRunId": 47605392841
     }
   },
   "mergeCommit": "9311bcc360974ce301c6b9737bf050248fcc5966",
@@ -19525,11 +19526,25 @@
         "lookup:ariul:331"
       ],
       "classification": "same_existing_review_only_ids"
+    },
+    "sheetCountSearchContinuity": {
+      "checkedAt": "2026-12-06T03:52:28Z",
+      "previousMain": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
+      "previousCandidateHead": "024b8f9508c5ab761634131cc42fff835183eb42",
+      "correctionHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
+      "impact": "매 단위 검색이 용량 칸에 의존해 표시 중량·부피를 입력할 때 매수 검색이 사라진다. 이미 병합된 아리얼 219에서 30매, 이번 335에서 60매 검색을 검증했다.",
+      "outcome": "두 기존 ID의 제품명 매수 별칭을 선택했다. 검색 카탈로그 게시에서 제품명·용량·공식 링크가 모두 같은 경우에만 기존 별칭을 유지하고 다른 판본에는 전달하지 않는다.",
+      "affectedLookupIds": [
+        "lookup:ariul:219",
+        "lookup:ariul:335"
+      ],
+      "status": "local_verified_ci_pending"
     }
   },
   "pendingPublication": {
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/623",
-    "prHead": "024b8f9508c5ab761634131cc42fff835183eb42",
+    "prHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2",
     "baseCommit": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
     "lookupIds": [
       "lookup:ariul:332",
@@ -19540,12 +19555,13 @@
     ],
     "status": "pull_request_ci_pending",
     "ci": {
-      "localSearchAndFormulaTests": 253,
+      "localSearchAndFormulaTests": 255,
+      "localCatalogPublisherTests": 68,
       "localBuild": "success",
-      "checkedHead": "024b8f9508c5ab761634131cc42fff835183eb42",
+      "checkedHead": "dcf220004c7e03e1ce7286a68d6dbf9ee5e356a2",
       "status": "in_progress",
-      "regressionRunId": 47605164036,
-      "publicationReplayRunId": 47605164055
+      "regressionRunId": 47605392796,
+      "publicationReplayRunId": 47605392841
     }
   },
   "latestObservedProduction": {
