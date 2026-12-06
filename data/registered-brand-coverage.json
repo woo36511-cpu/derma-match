@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T21:43:23Z",
-  "baseCommit": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
+  "updatedAt": "2026-12-06T22:42:02Z",
+  "baseCommit": "fab1b14b71ce5acb7310bea156dbc36bfab98aba",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "비긴스바이정샘물",
+  "nextBrandKey": "비디비치",
   "counts": {
     "queue": 475,
-    "brandsChecked": 194,
+    "brandsChecked": 195,
     "brandsFullyCovered": 0,
-    "newCandidates": 3,
-    "pendingPublication": 3
+    "newCandidates": 10,
+    "pendingPublication": 13
   },
   "brands": {
     "비오투름": {
@@ -51429,8 +51429,10 @@
           "source": "올리브영 상품 직접 확인. 옵션의 상품 ID·국내 배송 및 정면 이미지의 140ml·60매 라벨을 서로 대조.",
           "stockStatus": "buyable",
           "checkedAt": "2026-12-07",
-          "registration": "verified_pending_pr",
-          "discontinuedStatus": "not_observed"
+          "registration": "pr_ci_pending",
+          "discontinuedStatus": "not_observed",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
         },
         {
           "id": "listed:7bf949b9e66fe4caee885",
@@ -51444,8 +51446,10 @@
           "source": "쿠팡 개별 페이지에서 얼굴용 페이셜크림 50g 1개, 국내 배송과 판매처 상품번호 확인. 조회 가능 자료의 판매 표시 기준.",
           "stockStatus": "last_public_detail_buyable",
           "checkedAt": "2026-12-07",
-          "registration": "verified_pending_pr",
-          "discontinuedStatus": "not_observed"
+          "registration": "pr_ci_pending",
+          "discontinuedStatus": "not_observed",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
         }
       ],
       "comparisonPending": [
@@ -51575,8 +51579,10 @@
           "source": "쿠팡 개별 상세에 국내 책임판매업체 땡큐네이처, 얼굴 세럼 50ml 본품 및 상품번호 표시. 공식 별도 제품인 무향 시카 세럼과 구분.",
           "stockStatus": "last_public_detail_buyable",
           "checkedAt": "2026-12-07",
-          "registration": "verified_pending_pr",
-          "discontinuedStatus": "not_observed"
+          "registration": "pr_ci_pending",
+          "discontinuedStatus": "not_observed",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
         }
       ],
       "comparisonPending": [
@@ -51603,12 +51609,366 @@
       "unconfirmed": [
         "이전 모바일 목록에 보였으나 현행 공식 목록/사이트맵에서 빠진 제품은 단종 미확인. 대체 판매처 전체 목록은 미확인."
       ]
+    },
+    "비긴스바이정샘물": {
+      "brand": "비긴스 바이 정샘물",
+      "aliases": [
+        "BeginS",
+        "비긴스바이정샘물"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "팩 투 폼 2259870은 공식 사용법에 데일리 세안이 명시됨.",
+        "toner": "2265955(진정 패드), 2254028(수국), 2253371(구아바) 확인.",
+        "serum": "2241962 모공 세럼 추가. 수국·구아바 기존 검색 ID 유지.",
+        "moisturizer": "2241963 모공 크림 추가. 수국 크림 기존 ID, 구아바 크림 구명칭 대조 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.jsmbeauty.com/shop/shopbrand.html?xcode=015",
+          "scope": "국내 공식 브랜드 전제품",
+          "listedRows": 22,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.jsmbeauty.com/shop/shopbrand.html?type=X&xcode=015&mcode=001",
+          "scope": "국내 공식 SKINCARE",
+          "listedRows": 22,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "existingAndExcluded": {
+        "existingIds": [
+          "listed:db3b65fed35fe68c402c3153",
+          "listed:be1e98308ec22ed7d47bf829",
+          "listed:8d69506c4d264d0f0ccd1dcd"
+        ],
+        "excluded": "선 제품, 립 케어, 마스크, 아이 겔 및 스팟 패치 제외."
+      },
+      "comparisonPending": [
+        {
+          "sourceProductId": "2250011",
+          "name": "핑크 구아바 글루타치온 흔적 크림 50ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2250011",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "기존 나이아신아마이드10 흔적크림 50ml와 구·신 버전 대조."
+        },
+        {
+          "sourceProductId": "2260324",
+          "name": "블루 수국 히알루론산 100 피디알엔 수분 플럼핑 미스트 100ml",
+          "category": "toner",
+          "sourceUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2260324",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "얼굴 분사용을 확인. 공식 사용 단계상 토너 대체 가능 여부 추가 확인."
+        },
+        {
+          "sourceProductId": "2241961",
+          "name": "포어 클리어 패드 220g / 70매",
+          "category": "toner",
+          "sourceUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2241961",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "공식 목록 품절. 그린 시카 엑소 신형 패드와 별도 SKU의 국내 버전 연결 확인."
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 robots.txt에 별도 사이트맵 링크가 없고 국내 판매처 브랜드관 전체는 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:6297d78b437cb7664c27b",
+          "name": "비긴스 바이 정샘물 그린 시카 엑소 진정 토너 패드 70매",
+          "brand": "비긴스 바이 정샘물",
+          "brandAlias": "BeginS by JUNG SAEM MOOL",
+          "category": "toner",
+          "volume": "210g",
+          "listingUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2265955",
+          "sourceProductId": "2265955",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세에서 성인 얼굴 용도와 본품 용량 및 branduid 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:bad94e9fe8f13de7e4c0e",
+          "name": "비긴스 바이 정샘물 블루 수국 히알루론산 수분 토너",
+          "brand": "비긴스 바이 정샘물",
+          "brandAlias": "BeginS by JUNG SAEM MOOL",
+          "category": "toner",
+          "volume": "300ml",
+          "listingUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2254028",
+          "sourceProductId": "2254028",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세에서 성인 얼굴 용도와 본품 용량 및 branduid 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:a45e8ea25fec932ba490b",
+          "name": "비긴스 바이 정샘물 핑크 구아바 글루타치온 흔적 토닝 팩 클렌저",
+          "brand": "비긴스 바이 정샘물",
+          "brandAlias": "BeginS by JUNG SAEM MOOL",
+          "category": "cleanser",
+          "volume": "130ml",
+          "listingUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2259870",
+          "sourceProductId": "2259870",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세에서 성인 얼굴 용도와 본품 용량 및 branduid 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:f163ab7fd2e6e969a7f9e",
+          "name": "비긴스 바이 정샘물 핑크 구아바 글루타치온 흔적 토너",
+          "brand": "비긴스 바이 정샘물",
+          "brandAlias": "BeginS by JUNG SAEM MOOL",
+          "category": "toner",
+          "volume": "300ml",
+          "listingUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2253371",
+          "sourceProductId": "2253371",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세에서 성인 얼굴 용도와 본품 용량 및 branduid 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:22dddcffddb4d8f4ac16f",
+          "name": "비긴스 바이 정샘물 포어 퍼펙팅 세럼",
+          "brand": "비긴스 바이 정샘물",
+          "brandAlias": "BeginS by JUNG SAEM MOOL",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2241962",
+          "sourceProductId": "2241962",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세에서 성인 얼굴 용도와 본품 용량 및 branduid 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:012320c6bb56c7ad81d32",
+          "name": "비긴스 바이 정샘물 포어 타이트닝 크림",
+          "brand": "비긴스 바이 정샘물",
+          "brandAlias": "BeginS by JUNG SAEM MOOL",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.jsmbeauty.com/shop/shopdetail.html?branduid=2241963",
+          "sourceProductId": "2241963",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세에서 성인 얼굴 용도와 본품 용량 및 branduid 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        }
+      ]
+    },
+    "비노트": {
+      "brand": "비노트",
+      "aliases": [
+        "b'note",
+        "BNOTE"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 전제품과 사이트맵에 성인 얼굴 세안제 미표시.",
+        "toner": "공식 전제품과 사이트맵에 토너 미표시.",
+        "serum": "밀크 앰플 31·32·33 국내 30ml 본품 확인. 부스터 앰플 24 기존 ID 유지.",
+        "moisturizer": "액티브 레스큐 38 국내 30ml 본품 확인. 별도 물톡스 크림 21과 리필 22는 버전 대조 대기."
+      },
+      "sources": [
+        {
+          "url": "https://bnote.co.kr/product/list.html?cate_no=23",
+          "scope": "국내 공식 전제품",
+          "listedRows": 10,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bnote.co.kr/product/list.html?cate_no=57",
+          "scope": "국내 공식 All",
+          "listedRows": 10,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bnote.co.kr/product/list.html?cate_no=59",
+          "scope": "국내 공식 Multox",
+          "listedRows": 4,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bnote.co.kr/product/list.html?cate_no=63",
+          "scope": "국내 공식 Milk Ampoule",
+          "listedRows": 3,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bnote.co.kr/product/list.html?cate_no=64",
+          "scope": "국내 공식 Active Rescue",
+          "listedRows": 1,
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 페이지 1과 다음 페이지가 없는 탐색 표시를 확인.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://bnote.co.kr/sitemap.xml",
+          "scope": "robots.txt에 포함된 공개 사이트맵",
+          "status": "sitemap_checked",
+          "listedProducts": 11,
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "existingAndExcluded": {
+        "existingIds": [
+          "listed:3631510bd4ba54bc136d486e"
+        ],
+        "excluded": "마스크 35·36 및 마스크 묶음 48 제외."
+      },
+      "comparisonPending": [
+        {
+          "sourceProductId": "21",
+          "name": "물톡스 트리플 리피드 242 크림 본품",
+          "category": "moisturizer",
+          "sourceUrl": "https://bnote.co.kr/product/detail.html?product_no=21",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "공식 상세 텍스트에 본품 용량이 없어 포장과 액티브 레스큐 38의 국내 버전을 대조."
+        },
+        {
+          "sourceProductId": "25",
+          "name": "물톡스 부스터 데일리샷 15ml(1.5ml 10개)",
+          "category": "serum",
+          "sourceUrl": "https://bnote.co.kr/product/detail.html?product_no=25",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "소포장 10개 구성과 기존 30ml 본품의 동일 처방·형태를 확인."
+        }
+      ],
+      "unconfirmed": [
+        "공식 전제품 및 관련 카테고리·사이트맵 확인. 독립 판매처 브랜드관 전체는 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:1408912b782e4787efdc9",
+          "name": "비노트 잡티 토닝 밀크 앰플",
+          "brand": "비노트",
+          "brandAlias": "b'note BNOTE",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://bnote.co.kr/product/detail.html?product_no=31",
+          "sourceProductId": "31",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세의 30ml 본품 SKU 및 원화 결제 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:b7f7af9b0c6eb1774e1e3",
+          "name": "비노트 장벽 리페어 밀크 앰플",
+          "brand": "비노트",
+          "brandAlias": "b'note BNOTE",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://bnote.co.kr/product/detail.html?product_no=32",
+          "sourceProductId": "32",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세의 30ml 본품 SKU 및 원화 결제 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:e0965a5d85e6251d28a74",
+          "name": "비노트 광채 탄력 밀크 앰플",
+          "brand": "비노트",
+          "brandAlias": "b'note BNOTE",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://bnote.co.kr/product/detail.html?product_no=33",
+          "sourceProductId": "33",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세의 30ml 본품 SKU 및 원화 결제 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        },
+        {
+          "id": "listed:6eba3a7f8ef2323a7c16a",
+          "name": "비노트 액티브 레스큐 242 크림",
+          "brand": "비노트",
+          "brandAlias": "b'note BNOTE",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "listingUrl": "https://bnote.co.kr/product/detail.html?product_no=38",
+          "sourceProductId": "38",
+          "checkedAt": "2026-12-07",
+          "source": "공식 국내 상세의 30ml 본품 SKU 및 원화 결제 확인.",
+          "stockStatus": "official_domestic_listed",
+          "discontinuedStatus": "not_observed",
+          "registration": "pr_ci_pending",
+          "pr": 666,
+          "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b"
+        }
+      ]
     }
   },
   "publication": {
     "checkedAt": "2026-12-06T19:56:51Z",
-    "oldPendingPr": 400,
-    "oldPendingPrStatus": "merged",
+    "oldPendingPr": 666,
+    "oldPendingPrStatus": "ci_pending",
     "mainCommit": "708f3a30181628d0490577e60403b86cdc73b9b5",
     "newlyMerged": 11,
     "productionVerified": 0,
@@ -52405,15 +52765,15 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T21:43:23Z",
+      "checkedAt": "2026-12-06T22:42:02Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
-      "latestSeenMain": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
-      "slotStartedAt": "2026-12-06T19:15:00.000Z",
+      "latestSeenMain": "fab1b14b71ce5acb7310bea156dbc36bfab98aba",
+      "slotStartedAt": "2026-12-06T19:15:00Z",
       "status": "minimum_six_hour_interval",
       "latestProductionRequest": {
         "status": "READY",
@@ -52474,14 +52834,14 @@
       "nextEligibleAt": "2026-12-06T22:47:41.651Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
-        "runId": 47701377895,
+        "commit": "fab1b14b71ce5acb7310bea156dbc36bfab98aba",
+        "runId": 47707704609,
         "status": "completed",
         "conclusion": "success"
       },
       "latestValidatedMain": {
-        "commit": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
-        "runId": 47701377895,
+        "commit": "fab1b14b71ce5acb7310bea156dbc36bfab98aba",
+        "runId": 47707704609,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
@@ -52682,21 +53042,35 @@
   },
   "lastBatch": {
     "checkedBrands": [
+      "비긴스 바이 정샘물",
+      "비노트"
+    ],
+    "revisitedBrands": [
       "비건이펙트",
       "비그린"
     ],
-    "revisitedBrands": [
-      "블리브유"
-    ],
-    "newCandidates": 3,
-    "eligibleCandidates": 3,
-    "mergedSearchCount": 0,
+    "newCandidates": 10,
+    "eligibleCandidates": 13,
+    "previouslyRecordedCandidates": 3,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
-    "registration": "evidence_checkpointed",
-    "resumePendingIds": [
+    "registration": "pr_ci_pending",
+    "pr": 666,
+    "prHead": "7928912b1fe7cb3b140c7670dc1642d47273a07b",
+    "pendingIds": [
       "listed:913eeaed9ca885844c33c",
       "listed:7bf949b9e66fe4caee885",
-      "listed:51e3f0c2ca98ac552d9e0"
+      "listed:51e3f0c2ca98ac552d9e0",
+      "listed:6297d78b437cb7664c27b",
+      "listed:bad94e9fe8f13de7e4c0e",
+      "listed:a45e8ea25fec932ba490b",
+      "listed:f163ab7fd2e6e969a7f9e",
+      "listed:22dddcffddb4d8f4ac16f",
+      "listed:012320c6bb56c7ad81d32",
+      "listed:1408912b782e4787efdc9",
+      "listed:b7f7af9b0c6eb1774e1e3",
+      "listed:e0965a5d85e6251d28a74",
+      "listed:6eba3a7f8ef2323a7c16a"
     ]
   }
 }
