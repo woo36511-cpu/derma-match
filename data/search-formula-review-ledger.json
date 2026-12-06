@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:49:46Z",
+  "updatedAt": "2026-12-06T20:52:26Z",
   "catalogCommit": "33a14a28acf68d9ae8e0188edb4354b970a55b69",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:292",
@@ -20169,7 +20169,7 @@
       "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1091469120",
       "evidenceSourceType": "domestic_retailer_statutory_disclosure_and_brand_confirmation",
       "officialPackagingUrl": "https://hpcnco12.speedgabia.com/Skincare/Ampoule_rice_niacinamide.jpg",
-      "checkedAt": "2026-12-06T17:56:23Z",
+      "checkedAt": "2026-12-06T20:50:43Z",
       "ingredients": [
         "정제수",
         "부틸렌글라이콜",
@@ -20202,7 +20202,13 @@
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/657",
       "prHead": "efa47da878862d88d300d4bef2b44899f3de57aa",
       "mergeCommit": "0a87415ae1269b0992cbf2af8de8c03342f49569",
-      "ciRunId": 47682416830
+      "ciRunId": 47682416830,
+      "recheckEvidence": {
+        "market": "KR",
+        "storeProductId": "1091469120",
+        "url": "https://m.gsshop.com/prd/prd.gs?prdid=1091469120",
+        "observation": "같은 100ml 제품의 국내 전체 법정 고시 24개 항목이 기존 기록과 순서까지 일치. 다음 PR에서 확인 시점을 갱신할 예정."
+      }
     },
     {
       "id": "lookup:avca:259",
@@ -20870,7 +20876,7 @@
   "lastBatch": {
     "newVerified": 3,
     "newVerifiedLedgerOnly": 0,
-    "reused": 1,
+    "reused": 2,
     "unverified": 2,
     "lookupIds": [
       "lookup:avca:277",
@@ -20878,7 +20884,8 @@
       "lookup:avca:279"
     ],
     "reusedLookupIds": [
-      "lookup:blancnature:261"
+      "lookup:blancnature:261",
+      "lookup:avca:258"
     ],
     "unconfirmedLookupIds": [
       "lookup:avca:273",
@@ -24926,7 +24933,26 @@
         "build": "success"
       },
       "regressionRunId": 47699537290,
-      "replayRunId": 47699537297
+      "replayRunId": 47699537297,
+      "liveReproduction": {
+        "commit": "33a14a28acf68d9ae8e0188edb4354b970a55b69",
+        "readings": [
+          "blancnature:261 identity_fields_mismatch absent 0",
+          "avca:273 identity_fields_missing_or_unparseable absent 0",
+          "avca:277 identity_fields_missing_or_unparseable absent 0",
+          "avca:278 identity_fields_missing_or_unparseable absent 0",
+          "avca:279 identity_fields_missing_or_unparseable absent 0",
+          "avca:292 identity_fields_missing_or_unparseable absent 0"
+        ],
+        "blancObservedTitle": "[클렌징 집중케어][시너지템] 시카클리어 카밍 진정 장벽 세럼 30ml",
+        "blancReason": "자동 검수기가 261 공식몰의 현재 상품명 표기를 카탈로그 제품명과 정확히 연결하지 못했고 이미지 고시를 텍스트에서 찾지 못했다."
+      },
+      "manuallyReconfirmedForNextCandidate": {
+        "id": "lookup:avca:258",
+        "localBefore": 240,
+        "localAfter": 225,
+        "action": "같은 100ml 공식 상품과 GS SHOP의 100ml 전성분 24개 재대조"
+      }
     }
   },
   "pendingPublication": {
