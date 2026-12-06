@@ -8,6 +8,19 @@ import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRo
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
 
+test("reads the statutory Korean disclosure for the exact Blanc Nature Calming Serum listing", () => {
+  const id = "lookup:blancnature:261";
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ category: "serum", volume: "30ml" });
+  expect(exactRoutineLookupProducts(product.name, "serum")).toContain(product);
+  const saved = publishedFormulas[id];
+  expect(readOfficialFormula(null, product, Date.parse(saved.checkedAt))).toBe(saved);
+  expect(saved.sourceUrl).toBe(product.officialUrl);
+  expect(saved.ingredients).toHaveLength(44);
+  expect(saved.ingredients.at(-1)).toBe("포타슘하이알루로네이트");
+});
+
+
 // Keep exact historical fixture assertions, but never treat a review-only record as live evidence.
 function withVerifiedOrArchivedFixture(id, callback) {
   if (Object.hasOwn(publishedFormulas, id)) return callback();
@@ -710,6 +723,10 @@ verifiedFixtureEach([
   ["lookup:avca:245", "serum", "100ml", 22, "레티놀"],
   ["lookup:avca:246", "serum", "100ml", 41, "에스에이치-폴리펩타이드-3"],
   ["lookup:avca:254", "moisturizer", "100ml", 48, "하이드록시시트로넬알"],
+  ["lookup:avca:257", "toner", "1000ml", 30, "캐모마일꽃추출물"],
+  ["lookup:avca:258", "serum", "100ml", 24, "바이오플라보노이드"],
+  ["lookup:avca:260", "serum", "8g", 32, "리모넨"],
+  ["lookup:avca:261", "cleanser", "500ml", 26, "당느릅나무뿌리추출물"],
 ])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
