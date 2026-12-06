@@ -2771,10 +2771,6 @@
       "formulaChanged": false
     },
     "lookup:bioderma:1368": {
-      "name": "바이오더마 세비엄 H2O",
-      "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1368",
-      "volume": "500ml",
-      "attemptedAt": "2026-12-06T09:15:18.586Z",
       "status": "formula_analysis_ready_for_review",
       "ingredients": [
         "정제수",
@@ -2794,6 +2790,8 @@
         "향료"
       ],
       "hash": "668f935f7544648c5b24568d2f1bba63bcdddef90703e8c730fc8519916e4726",
+      "declarationState": "single",
+      "observedIngredientHash": "668f935f7544648c5b24568d2f1bba63bcdddef90703e8c730fc8519916e4726",
       "ingredientSignals": [],
       "productFitReview": {
         "texture": {
@@ -2821,6 +2819,11 @@
           "concentrationStatus": "unconfirmed"
         }
       },
+      "name": "바이오더마 세비엄 H2O",
+      "volume": "500ml",
+      "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1368",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
+      "formulaGuardVersion": 1,
       "lastFormulaHash": "668f935f7544648c5b24568d2f1bba63bcdddef90703e8c730fc8519916e4726",
       "formulaChanged": false
     },
@@ -12413,7 +12416,7 @@
       "name": "에뛰드 수분가득 콜라겐 에센스",
       "volume": "80ml",
       "officialUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
-      "attemptedAt": "2026-12-06T12:00:53.475Z",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "10b2d44c6c273a4f23b0bda655786f3e616b47ed0f30bc82da33755b4ae5e69e",
       "formulaChanged": false
@@ -15688,13 +15691,15 @@
       "formulaChanged": false
     },
     "lookup:jumiso:25": {
-      "name": "주미소 워터풀 히알루론산 토너",
-      "officialUrl": "https://jumiso.co.kr/product/%EC%9B%8C%ED%84%B0%ED%92%80-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-250ml/25/",
-      "volume": "250ml",
-      "attemptedAt": "2026-12-06T01:52:26.260Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "주미소 워터풀 히알루론산 토너",
+      "volume": "250ml",
+      "officialUrl": "https://jumiso.co.kr/product/%EC%9B%8C%ED%84%B0%ED%92%80-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-250ml/25/",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:jumiso:26": {
@@ -16219,13 +16224,16 @@
       "formulaChanged": false
     },
     "lookup:klairs:32": {
-      "name": "클레어스 서플 프레퍼레이션 언센티드 토너",
-      "officialUrl": "https://www.klairs.co.kr/product/%EC%84%9C%ED%94%8C-%ED%94%84%EB%A0%88%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C-%ED%86%A0%EB%84%88-180ml/32/",
-      "volume": "180ml",
-      "attemptedAt": "2026-12-06T01:52:26.260Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_mismatch",
-      "retryAction": "verify_exact_sku",
+      "retryAction": "reverify_current_label",
+      "declarationState": "absent",
+      "unresolvedSince": "2026-12-06T15:00:43.228Z",
+      "name": "클레어스 서플 프레퍼레이션 언센티드 토너",
+      "volume": "180ml",
+      "officialUrl": "https://www.klairs.co.kr/product/%EC%84%9C%ED%94%8C-%ED%94%84%EB%A0%88%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C-%ED%86%A0%EB%84%88-180ml/32/",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:klairs:321": {
@@ -24053,7 +24061,7 @@
       "name": "넘버즈인 3번 보들보들 퍼스트결 부스팅 토너",
       "volume": "200ml",
       "officialUrl": "https://numbuzin.com/product/3%EB%B2%88-%EB%B3%B4%EB%93%A4%EB%B3%B4%EB%93%A4-%ED%8D%BC%EC%8A%A4%ED%8A%B8%EA%B2%B0-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-200ml/183/",
-      "attemptedAt": "2026-12-06T12:00:53.475Z",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "cf576e5422a9af1dfad9cf289e6034c809152b1555ba3a595a66965f89c63773",
       "formulaChanged": false
@@ -34079,13 +34087,15 @@
       "formulaChanged": false
     },
     "lookup:tyf:64": {
-      "name": "땡큐파머 피토 릴리풀TM 시카 크림",
-      "officialUrl": "https://tyfmall.co.kr/product/%ED%94%BC%ED%86%A0-%EB%A6%B4%EB%A6%AC%ED%92%80-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-80ml/64/",
-      "volume": "80ml",
-      "attemptedAt": "2026-12-06T01:52:26.260Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "땡큐파머 피토 릴리풀TM 시카 크림",
+      "volume": "80ml",
+      "officialUrl": "https://tyfmall.co.kr/product/%ED%94%BC%ED%86%A0-%EB%A6%B4%EB%A6%AC%ED%92%80-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-80ml/64/",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:tyf:65": {
@@ -40175,7 +40185,7 @@
       "name": "케어놀로지 리본 프로바이오틱스 밸런싱 폼 클렌저",
       "volume": "195ml",
       "officialUrl": "https://carenology95.com/product/new%EB%A6%AC%EB%B3%B8-%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1%EC%8A%A4-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-195ml/446/",
-      "attemptedAt": "2026-12-06T12:00:53.475Z",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "e3d91cddfec1c5cb4c7d22871365d5dcf86c1850b4a9f2ccf62a466d6d49b741",
       "formulaChanged": false
@@ -44663,7 +44673,7 @@
       "name": "리더스코스메틱 카밍 바이오틱스 인텐시브 크림",
       "volume": "50ml",
       "officialUrl": "https://leaderscosmetics.com/product/detail.html?product_no=1117",
-      "attemptedAt": "2026-12-06T12:00:53.475Z",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "fb08a53b6ae8a1455d05da553d34196d963b1b7d5f2d5bf66a9ed7e3cceadb9f",
       "formulaChanged": false
@@ -49430,13 +49440,15 @@
       "formulaChanged": false
     },
     "lookup:christina:119": {
-      "name": "크리스티나 비오피토 앱솔루트 디톡스 세럼",
-      "officialUrl": "https://baquerohouse.com/product/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EB%82%98-%EB%B9%84%EC%98%A4%ED%94%BC%ED%86%A0-%EC%95%B1%EC%86%94%EB%A3%A8%ED%8A%B8-%EB%94%94%ED%86%A1%EC%8A%A4-%EC%84%B8%EB%9F%BC-30-ml/119/",
-      "volume": "30ml",
-      "attemptedAt": "2026-12-06T03:15:34.321Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "크리스티나 비오피토 앱솔루트 디톡스 세럼",
+      "volume": "30ml",
+      "officialUrl": "https://baquerohouse.com/product/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EB%82%98-%EB%B9%84%EC%98%A4%ED%94%BC%ED%86%A0-%EC%95%B1%EC%86%94%EB%A3%A8%ED%8A%B8-%EB%94%94%ED%86%A1%EC%8A%A4-%EC%84%B8%EB%9F%BC-30-ml/119/",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:christina:123": {
@@ -49600,13 +49612,15 @@
       "formulaChanged": false
     },
     "lookup:fleef:14": {
-      "name": "플리프 시카 알로에 앰플 토너",
-      "officialUrl": "https://fleef.co.kr/product/%ED%94%8C%EB%A6%AC%ED%94%84-%EC%8B%9C%EC%B9%B4-%EC%95%8C%EB%A1%9C%EC%97%90-%EC%95%B0%ED%94%8C-%ED%86%A0%EB%84%88-200ml/14/",
-      "volume": "200ml",
-      "attemptedAt": "2026-12-06T03:15:34.321Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "플리프 시카 알로에 앰플 토너",
+      "volume": "200ml",
+      "officialUrl": "https://fleef.co.kr/product/%ED%94%8C%EB%A6%AC%ED%94%84-%EC%8B%9C%EC%B9%B4-%EC%95%8C%EB%A1%9C%EC%97%90-%EC%95%B0%ED%94%8C-%ED%86%A0%EB%84%88-200ml/14/",
+      "attemptedAt": "2026-12-06T15:00:43.228Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:fleef:50": {
@@ -51038,19 +51052,15 @@
     "remaining": [
       "lookup:isntree:25",
       "lookup:jmsolution:3264",
-      "lookup:jumiso:25",
       "lookup:jumiso:26",
-      "lookup:klairs:32",
       "lookup:klairs:337",
       "lookup:klavuu:807",
       "lookup:klavuu:888",
       "lookup:lagom:454",
       "lookup:lagom:484",
       "lookup:lagom:611",
-      "lookup:tyf:64",
       "lookup:tyf:65",
       "lookup:tyf:70",
-      "lookup:christina:119",
       "lookup:christina:123",
       "lookup:christina:128",
       "lookup:christina:135",
@@ -51061,7 +51071,6 @@
       "lookup:curest:34",
       "lookup:curest:35",
       "lookup:curest:38",
-      "lookup:bioderma:1368",
       "lookup:bioderma:1391",
       "lookup:bioderma:1398",
       "lookup:bioderma:1400",
@@ -51071,17 +51080,14 @@
       "lookup:bioderma:1204",
       "lookup:bioderma:1271",
       "lookup:bioderma:1272",
-      "lookup:carenology:446",
       "lookup:carenology:457",
       "lookup:carenology:470",
-      "lookup:etude:31573",
       "lookup:etude:31584",
       "lookup:etude:31585",
       "lookup:etude:31586",
       "lookup:etude:31587",
       "lookup:etude:31591",
       "lookup:etude:31593",
-      "lookup:leaders:1117",
       "lookup:leaders:1515",
       "lookup:leaders:1516",
       "lookup:leaders:840",
@@ -51095,7 +51101,6 @@
       "lookup:mediheal:1759",
       "lookup:mediheal:1862",
       "lookup:mediheal:1863",
-      "lookup:numbuzin:183",
       "lookup:theskinhouse:604",
       "lookup:theskinhouse:621",
       "lookup:theskinhouse:624",
@@ -51126,7 +51131,6 @@
       "lookup:pevonia:697",
       "lookup:essenciel:70",
       "lookup:essenciel:71",
-      "lookup:fleef:14",
       "lookup:fleef:50",
       "lookup:fleef:67",
       "lookup:fromrier:22"
