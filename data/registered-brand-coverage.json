@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:51:01Z",
-  "baseCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+  "updatedAt": "2026-12-06T15:55:09Z",
+  "baseCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 185,
     "brandsFullyCovered": 0,
     "newCandidates": 5,
-    "pendingPublication": 5
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -49961,10 +49961,11 @@
           "source": "국내 공식몰 상품 상세",
           "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 654,
           "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-          "validationRunId": 47669062596
+          "validationRunId": 47669062596,
+          "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         },
         {
           "id": "listed:78ff9f4de4c1409a5bdbe",
@@ -49980,10 +49981,11 @@
           "source": "국내 공식몰 상품 상세",
           "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 654,
           "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-          "validationRunId": 47669062596
+          "validationRunId": 47669062596,
+          "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         },
         {
           "id": "listed:7fb3400fac460cdd7d447",
@@ -49999,10 +50001,11 @@
           "source": "국내 공식몰 상품 상세",
           "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 654,
           "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-          "validationRunId": 47669062596
+          "validationRunId": 47669062596,
+          "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         },
         {
           "id": "listed:a1cf808333cc8fcbb83b8",
@@ -50018,10 +50021,11 @@
           "source": "국내 공식몰 상품 상세",
           "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 654,
           "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-          "validationRunId": 47669062596
+          "validationRunId": 47669062596,
+          "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         }
       ]
     },
@@ -50051,24 +50055,22 @@
         {
           "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=72",
           "scope": "NEW",
-          "status": "partially_checked",
-          "pagesChecked": [
-            1
-          ],
-          "announcedLastPage": 7,
-          "lastPage": null,
-          "checkedAt": "2026-12-07"
+          "status": "last_page_checked",
+          "lastPage": 7,
+          "checkedAt": "2026-12-07",
+          "firstPage": 1,
+          "listedRows": 78,
+          "lastPageProof": "첫 페이지부터 마지막 쪽까지 실제 카드 대조, 마지막 쪽 활성 번호 및 비활성 다음 링크 확인."
         },
         {
           "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=119",
           "scope": "BEST",
-          "status": "partially_checked",
-          "pagesChecked": [
-            1
-          ],
-          "announcedLastPage": 18,
-          "lastPage": null,
-          "checkedAt": "2026-12-07"
+          "status": "last_page_checked",
+          "lastPage": 18,
+          "checkedAt": "2026-12-07",
+          "firstPage": 1,
+          "listedRows": 214,
+          "lastPageProof": "첫 페이지부터 마지막 쪽까지 실제 카드 대조, 마지막 쪽 활성 번호 및 비활성 다음 링크 확인."
         },
         {
           "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=218",
@@ -50078,7 +50080,7 @@
           "checkedAt": "2026-12-07",
           "firstPage": 1,
           "listedRows": 105,
-          "lastPageProof": "1~9쪽 상품 카드와 마지막 쪽 활성 페이지 번호, 비활성 다음 링크 확인."
+          "lastPageProof": "첫 페이지부터 마지막 쪽까지 실제 카드 대조, 마지막 쪽 활성 번호 및 비활성 다음 링크 확인."
         },
         {
           "url": "https://www.vt-cosmetics.com/product/list.html?cate_no=326",
@@ -50088,7 +50090,7 @@
           "checkedAt": "2026-12-07",
           "firstPage": 1,
           "listedRows": 44,
-          "lastPageProof": "1~4쪽 상품 카드와 마지막 쪽 활성 페이지 번호, 비활성 다음 링크 확인."
+          "lastPageProof": "첫 페이지부터 마지막 쪽까지 실제 카드 대조, 마지막 쪽 활성 번호 및 비활성 다음 링크 확인."
         },
         {
           "url": "https://www.vt-cosmetics.com/sitemap.xml",
@@ -50109,7 +50111,6 @@
         }
       ],
       "unconfirmed": [
-        "NEW·BEST 개별 분류 추가 페이지 검증 중.",
         "국내 허용 판매처 브랜드관 전체·분류 마지막 페이지",
         "전제품 미노출 사이트맵 ID의 일부 국내 단품 상세"
       ],
@@ -50226,25 +50227,26 @@
           "source": "국내 공식몰 상품 상세",
           "stockStatus": "public_domestic_single_listing_availability_not_separately_verified",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 654,
           "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-          "validationRunId": 47669062596
+          "validationRunId": 47669062596,
+          "mergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T15:48:58Z",
+    "checkedAt": "2026-12-06T15:55:09Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-    "newlyMerged": 0,
+    "mainCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "newlyMerged": 5,
     "productionVerified": 1,
     "deploymentStatus": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
     "newPr": 654,
     "newPrHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-    "newPrStatus": "in_progress",
+    "newPrStatus": "passed_and_merged",
     "newlySubmitted": 5,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
@@ -50273,7 +50275,7 @@
       "result": "판매 목록 확인 · 전성분 검수 전",
       "addToRoutineButtonVisible": true
     },
-    "nextProductionPending": 89,
+    "nextProductionPending": 94,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -50319,7 +50321,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T15:48:58Z",
+    "aliasCheckedAt": "2026-12-06T15:55:09Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -50347,7 +50349,7 @@
       "category": "moisturizer",
       "result": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+    "latestUnpublishedMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -50783,11 +50785,10 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-      "runId": 47663522515,
-      "status": "completed",
-      "conclusion": "success",
-      "build": "success"
+      "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "runId": 47669717446,
+      "status": "in_progress",
+      "conclusion": null
     },
     "rejectedAttemptHistory": [
       {
@@ -50826,11 +50827,11 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T15:48:58Z",
+    "lastProductionRequestCheckAt": "2026-12-06T15:55:09Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
-      "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-      "runId": 47663522515,
+      "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "runId": 47669717446,
       "status": "in_progress",
       "conclusion": null
     },
@@ -50845,9 +50846,9 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T14:54:04Z",
+      "checkedAt": "2026-12-06T15:55:09Z",
       "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "latestMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+      "latestMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "currentlyOperatingActiveFormulaCount": 363,
       "previousOperatingFormulaGap": 123,
       "operatingActiveFormulasMissingFromLatestMain": 152,
@@ -50882,7 +50883,7 @@
         "lookup:beplain:43",
         "lookup:logicallyskin:48"
       ],
-      "newerMainRetailIdsNotInOperatingBuild": 89,
+      "newerMainRetailIdsNotInOperatingBuild": 94,
       "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
       "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
       "runtimeBadgeComparison": {
@@ -50893,11 +50894,12 @@
         "latestMainConfirmationBadgeCount": 0,
         "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
         "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a",
-        "applicableThroughCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-        "applicability": "병합된 검색 JSON에는 브리올옴므 신규 7행만 추가되었으며 표시 판정식, 기존 검색 ID 및 전성분 자료는 동일."
+        "applicableThroughCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "applicability": "검색 상품 5개만 추가되고 운영 표시 판정식·전성분·기존 검색 데이터는 최신 확인 커밋과 동일."
       },
       "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-      "mainFirstParentCommitsCompared": 45
+      "mainFirstParentCommitsCompared": 46,
+      "operatingFormulaGapChangeSinceLastRound": 0
     },
     "latestVercelRequestChecked": {
       "id": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
@@ -50906,14 +50908,14 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T15:48:58Z",
+      "checkedAt": "2026-12-06T15:55:09Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+      "latestSeenMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
       "status": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
       "latestProductionRequest": {
@@ -50925,23 +50927,22 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
+        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "runId": 47669717446,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "latestValidatedMain": {
         "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
         "runId": 47663522515,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
       },
-      "latestValidatedMain": {
-        "commit": "16a752e8acbda10663c8412332427ed3831f43c0",
-        "runId": 47658265806,
-        "status": "completed",
-        "conclusion": "success",
-        "build": "success"
-      },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T14:54:04Z",
+        "checkedAt": "2026-12-06T15:55:09Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+        "latestMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 123,
         "operatingActiveFormulasMissingFromLatestMain": 152,
@@ -50976,7 +50977,7 @@
           "lookup:beplain:43",
           "lookup:logicallyskin:48"
         ],
-        "newerMainRetailIdsNotInOperatingBuild": 89,
+        "newerMainRetailIdsNotInOperatingBuild": 94,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
         "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
         "runtimeBadgeComparison": {
@@ -50987,37 +50988,38 @@
           "latestMainConfirmationBadgeCount": 0,
           "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
           "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a",
-          "applicableThroughCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-          "applicability": "병합된 검색 JSON에는 브리올옴므 신규 7행만 추가되었으며 표시 판정식, 기존 검색 ID 및 전성분 자료는 동일."
+          "applicableThroughCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+          "applicability": "검색 상품 5개만 추가되고 운영 표시 판정식·전성분·기존 검색 데이터는 최신 확인 커밋과 동일."
         },
         "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-        "mainFirstParentCommitsCompared": 45
+        "mainFirstParentCommitsCompared": 46,
+        "operatingFormulaGapChangeSinceLastRound": 0
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false,
       "mergedSearchPr": {
-        "number": 653,
-        "head": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
-        "runId": 47662864097,
+        "number": 654,
+        "head": "27a394c7a4a3981e0e2981303a311b3853d46063",
+        "runId": 47669062596,
         "status": "completed",
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146125484801,
-        "combinedTree": "38a900f0343683bcb6e8f733fcf177213af42ca2",
-        "localTests": 34,
+        "buildJobId": 146145104034,
+        "combinedTree": "9613d1800d748506ea323db143ddb5b05a4bf6a9",
+        "localTests": 35,
         "localBuild": "success"
       },
       "earliestIntervalHasElapsed": true
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T15:48:58Z",
+      "checkedAt": "2026-12-06T15:55:09Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+      "latestSeenMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
       "status": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
       "latestProductionRequest": {
@@ -51029,23 +51031,22 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
+        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "runId": 47669717446,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "latestValidatedMain": {
         "commit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
         "runId": 47663522515,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
       },
-      "latestValidatedMain": {
-        "commit": "16a752e8acbda10663c8412332427ed3831f43c0",
-        "runId": 47658265806,
-        "status": "completed",
-        "conclusion": "success",
-        "build": "success"
-      },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T14:54:04Z",
+        "checkedAt": "2026-12-06T15:55:09Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+        "latestMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
         "currentlyOperatingActiveFormulaCount": 363,
         "previousOperatingFormulaGap": 123,
         "operatingActiveFormulasMissingFromLatestMain": 152,
@@ -51080,7 +51081,7 @@
           "lookup:beplain:43",
           "lookup:logicallyskin:48"
         ],
-        "newerMainRetailIdsNotInOperatingBuild": 89,
+        "newerMainRetailIdsNotInOperatingBuild": 94,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
         "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
         "runtimeBadgeComparison": {
@@ -51091,24 +51092,25 @@
           "latestMainConfirmationBadgeCount": 0,
           "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
           "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a",
-          "applicableThroughCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
-          "applicability": "병합된 검색 JSON에는 브리올옴므 신규 7행만 추가되었으며 표시 판정식, 기존 검색 ID 및 전성분 자료는 동일."
+          "applicableThroughCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+          "applicability": "검색 상품 5개만 추가되고 운영 표시 판정식·전성분·기존 검색 데이터는 최신 확인 커밋과 동일."
         },
         "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-        "mainFirstParentCommitsCompared": 45
+        "mainFirstParentCommitsCompared": 46,
+        "operatingFormulaGapChangeSinceLastRound": 0
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false,
       "mergedSearchPr": {
-        "number": 653,
-        "head": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
-        "runId": 47662864097,
+        "number": 654,
+        "head": "27a394c7a4a3981e0e2981303a311b3853d46063",
+        "runId": 47669062596,
         "status": "completed",
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146125484801,
-        "combinedTree": "38a900f0343683bcb6e8f733fcf177213af42ca2",
-        "localTests": 34,
+        "buildJobId": 146145104034,
+        "combinedTree": "9613d1800d748506ea323db143ddb5b05a4bf6a9",
+        "localTests": 35,
         "localBuild": "success"
       },
       "earliestIntervalHasElapsed": true
@@ -51145,7 +51147,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 47669062596,
-    "newPrMergeCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1"
+    "newPrMergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -51174,13 +51176,13 @@
     "identityPending": 12,
     "pr": 654,
     "prHead": "27a394c7a4a3981e0e2981303a311b3853d46063",
-    "ciStatus": "in_progress",
+    "ciStatus": "passed_and_merged",
     "validationRunId": 47669062596,
-    "merged": 0,
+    "merged": 5,
     "production": 0,
     "nextBrandKey": "블라이드",
     "checkedPercent": 38.9,
-    "checkedQueueCommit": "205d4d672011bc857a5c62d400f3c754c798a6f1",
+    "checkedQueueCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
     "blockedSources": [
       {
         "url": "https://m.va-beauty.com/goods/goods_list.php?cateCd=001",
@@ -51188,6 +51190,17 @@
       }
     ],
     "localSearchTestCount": 35,
-    "localBuild": "success"
+    "localBuild": "success",
+    "mergedByPr": {
+      "654": 5
+    },
+    "lastMergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "vtOfficialLastPages": {
+      "all": 20,
+      "new": 7,
+      "best": 18,
+      "reedle": 9,
+      "pdrn": 4
+    }
   }
 }
