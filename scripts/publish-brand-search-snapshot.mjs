@@ -77,6 +77,7 @@ for (const candidate of fresh.products) {
   items.set(id, { id, name, brand, brandAlias: store.alias, category,
     ...(candidate.volume === undefined ? (old?.volume ? { volume: old.volume } : {}) :
       typeof candidate.volume === "string" && /^\d+(?:\.\d+)?(?:ml|g|매)$/.test(candidate.volume) ? { volume: candidate.volume } : {}),
+    ...(old?.aliases && old.name === name && old.volume === nextVolume && old.officialUrl === url.href ? { aliases: old.aliases } : {}),
     officialUrl: url.href, ...(store.sourceMarket && { sourceMarket: store.sourceMarket }), ...(image && { image }) });
 }
 const publishedKeys = new Set([...items.values()].filter(item => !getAdultFacialScopeIssue(item)).map(item => item.id.split(":")[1]));
