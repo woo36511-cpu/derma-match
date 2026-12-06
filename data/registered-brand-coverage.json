@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:45:24.000Z",
+  "updatedAt": "2026-12-06T09:47:26Z",
   "baseCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
   "queue": [
     {
@@ -48892,19 +48892,19 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T09:45:03Z",
+    "checkedAt": "2026-12-06T09:47:26Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
     "newlyMerged": 3,
-    "productionVerified": 0,
-    "deploymentStatus": "deferred_vercel_quota",
+    "productionVerified": 1,
+    "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 643,
     "newPrHead": "48fe9100556d6c127561009e02122ef89e1ec815",
     "newPrStatus": "awaiting_ci",
     "newlySubmitted": 4,
-    "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
+    "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+    "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -48918,15 +48918,18 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "productionVerifiedAt": "2026-12-05T03:47:42Z",
-    "productionDomain": "https://dearsince.vercel.app/",
+    "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+    "productionVerifiedAt": "2026-12-06T09:47:26Z",
+    "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8231,
-    "productionSearchSample": [
-      "멘톨로지 마일드쿨 아이스크림 클렌저 150ml",
-      "APLB PDRN 비타민C 앰플 세럼 40ml 국내 전성분 확인",
-      "르뮤 검색 23개 확인"
-    ],
+    "productionSearchSample": {
+      "id": "listed:ddd4a853b968836ec305f344",
+      "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+      "volume": "180g",
+      "category": "cleanser",
+      "result": "판매 목록 확인 · 전성분 검수 전",
+      "addToRoutineButtonVisible": true
+    },
     "nextProductionPending": 131,
     "lookupCompatibility": {
       "pr": 417,
@@ -48934,9 +48937,9 @@
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
+    "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "latestProductionRequest": {
-      "status": "initializing",
+      "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-06T09:45:24.000Z",
       "createdAt": "2026-12-06T09:45:26.655Z",
       "target": "production",
@@ -48945,13 +48948,35 @@
       "deploymentCreated": true,
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "mainWorkflowRunId": 47538765138
+      "mainWorkflowRunId": 47538765138,
+      "readyAt": "2026-12-06T09:46:04.106Z",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-06T09:47:26Z",
+      "representativeSearch": {
+        "id": "listed:ddd4a853b968836ec305f344",
+        "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+        "volume": "180g",
+        "category": "cleanser",
+        "result": "판매 목록 확인 · 전성분 검수 전",
+        "addToRoutineButtonVisible": true
+      },
+      "representativeFormulaStatus": {
+        "id": "lookup:aplb:289",
+        "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
+        "volume": "55ml",
+        "category": "moisturizer",
+        "result": "국내 전성분 확인됨"
+      },
+      "productionSearchVerifiedThisRun": 1,
+      "productionFormulaStatusSamples": 1,
+      "historicalQuotaPauseResolved": true,
+      "latestMainStillDeferredOperatingFormulaGap": 120
     },
     "nextProductionEligibleAt": "2026-12-06T15:45:26.655Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
-    "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-    "aliasCheckedAt": "2026-12-06T08:14:27Z",
+    "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+    "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+    "aliasCheckedAt": "2026-12-06T09:47:26Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -48972,11 +48997,17 @@
       "formulaCount": 4
     },
     "productionExactLookupVerified": 181,
-    "productionFormulaLookupVerified": 51,
+    "productionFormulaLookupVerified": {
+      "id": "lookup:aplb:289",
+      "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
+      "volume": "55ml",
+      "category": "moisturizer",
+      "result": "국내 전성분 확인됨"
+    },
     "latestUnpublishedMain": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
     "production": 0,
     "latestProductionAttempt": {
-      "status": "initializing",
+      "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-06T09:45:24.000Z",
       "createdAt": "2026-12-06T09:45:26.655Z",
       "target": "production",
@@ -48985,7 +49016,29 @@
       "deploymentCreated": true,
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
       "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "mainWorkflowRunId": 47538765138
+      "mainWorkflowRunId": 47538765138,
+      "readyAt": "2026-12-06T09:46:04.106Z",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-06T09:47:26Z",
+      "representativeSearch": {
+        "id": "listed:ddd4a853b968836ec305f344",
+        "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+        "volume": "180g",
+        "category": "cleanser",
+        "result": "판매 목록 확인 · 전성분 검수 전",
+        "addToRoutineButtonVisible": true
+      },
+      "representativeFormulaStatus": {
+        "id": "lookup:aplb:289",
+        "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
+        "volume": "55ml",
+        "category": "moisturizer",
+        "result": "국내 전성분 확인됨"
+      },
+      "productionSearchVerifiedThisRun": 1,
+      "productionFormulaStatusSamples": 1,
+      "historicalQuotaPauseResolved": true,
+      "latestMainStillDeferredOperatingFormulaGap": 120
     },
     "pipelineVerificationIssue": {
       "status": "actual_main_active_formula_records_moved_to_review_archive",
@@ -49431,7 +49484,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-06T05:39:25Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 1,
     "searchMergeMainWorkflow": {
       "commit": "969e85f93207988ee590502eda89a97fcc530143",
       "workflowRunId": 47521638398,
@@ -49462,14 +49515,14 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T09:45:24.000Z",
+      "checkedAt": "2026-12-06T09:47:26Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "safe_main_candidate_requested",
+      "status": "ready_alias_and_representative_ui_verified",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49492,7 +49545,7 @@
       },
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "productionSearchVerifiedThisRun": 0,
+      "productionSearchVerifiedThisRun": 1,
       "requestCreatedThisBatch": true,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
@@ -49534,17 +49587,39 @@
         "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
         "mainWorkflowRunId": 47538765138
       },
-      "newestMainStillDeferredReason": "운영의 활성 전성분 ID 120건이 최신 main에서 빠짐. 해당 ID가 유지되고 동일 CI가 성공한 최신 main 이력 커밋으로 요청."
+      "newestMainStillDeferredReason": "운영의 활성 전성분 ID 120건이 최신 main에서 빠짐. 해당 ID가 유지되고 동일 CI가 성공한 최신 main 이력 커밋으로 요청.",
+      "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+      "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "readyAt": "2026-12-06T09:46:04.106Z",
+      "deploymentCreated": true,
+      "representativeSearch": {
+        "id": "listed:ddd4a853b968836ec305f344",
+        "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+        "volume": "180g",
+        "category": "cleanser",
+        "result": "판매 목록 확인 · 전성분 검수 전",
+        "addToRoutineButtonVisible": true
+      },
+      "representativeFormulaStatus": {
+        "id": "lookup:aplb:289",
+        "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
+        "volume": "55ml",
+        "category": "moisturizer",
+        "result": "국내 전성분 확인됨"
+      },
+      "productionFormulaStatusSamples": 1,
+      "historicalQuotaPauseResolved": true,
+      "latestMainStillDeferredOperatingFormulaGap": 120
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T09:45:24.000Z",
+      "checkedAt": "2026-12-06T09:47:26Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "safe_main_candidate_requested",
+      "status": "ready_alias_and_representative_ui_verified",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49567,7 +49642,7 @@
       },
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "productionSearchVerifiedThisRun": 0,
+      "productionSearchVerifiedThisRun": 1,
       "requestCreatedThisBatch": true,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
@@ -49609,7 +49684,60 @@
         "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
         "mainWorkflowRunId": 47538765138
       },
-      "newestMainStillDeferredReason": "운영의 활성 전성분 ID 120건이 최신 main에서 빠짐. 해당 ID가 유지되고 동일 CI가 성공한 최신 main 이력 커밋으로 요청."
+      "newestMainStillDeferredReason": "운영의 활성 전성분 ID 120건이 최신 main에서 빠짐. 해당 ID가 유지되고 동일 CI가 성공한 최신 main 이력 커밋으로 요청.",
+      "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+      "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "readyAt": "2026-12-06T09:46:04.106Z",
+      "deploymentCreated": true,
+      "representativeSearch": {
+        "id": "listed:ddd4a853b968836ec305f344",
+        "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+        "volume": "180g",
+        "category": "cleanser",
+        "result": "판매 목록 확인 · 전성분 검수 전",
+        "addToRoutineButtonVisible": true
+      },
+      "representativeFormulaStatus": {
+        "id": "lookup:aplb:289",
+        "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
+        "volume": "55ml",
+        "category": "moisturizer",
+        "result": "국내 전성분 확인됨"
+      },
+      "productionFormulaStatusSamples": 1,
+      "historicalQuotaPauseResolved": true,
+      "latestMainStillDeferredOperatingFormulaGap": 120
+    },
+    "productionReactivation": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+      "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "readyAt": "2026-12-06T09:46:04.106Z",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-06T09:47:26Z",
+      "deploymentCreated": true,
+      "representativeSearch": {
+        "id": "listed:ddd4a853b968836ec305f344",
+        "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+        "volume": "180g",
+        "category": "cleanser",
+        "result": "판매 목록 확인 · 전성분 검수 전",
+        "addToRoutineButtonVisible": true
+      },
+      "representativeFormulaStatus": {
+        "id": "lookup:aplb:289",
+        "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
+        "volume": "55ml",
+        "category": "moisturizer",
+        "result": "국내 전성분 확인됨"
+      },
+      "productionSearchVerifiedThisRun": 1,
+      "productionFormulaStatusSamples": 1,
+      "historicalQuotaPauseResolved": true,
+      "latestMainStillDeferredOperatingFormulaGap": 120,
+      "priorFailedRequestAt": "2026-12-05T09:45:17.257Z",
+      "listedLookupIdsAddedByDataDiff": 76,
+      "fullOperatingUiEnumeration": false
     }
   },
   "queueExclusions": {
@@ -49634,7 +49762,7 @@
     "mergedByPr": {
       "641": 3
     },
-    "production": 0,
+    "production": 1,
     "nextBrandKey": "보나쥬르",
     "checkedPercent": 37.5,
     "checkedQueueCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
