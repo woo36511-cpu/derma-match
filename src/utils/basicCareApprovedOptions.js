@@ -1,6 +1,7 @@
 import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
+import tiers from "./fieldEvidenceTiers";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -53,7 +54,7 @@ export function confirmationAllowsBasicCare(c){
 // A descriptive match may be highlighted; it does not establish global superiority.
 export function rankBasicCareOptions(rows, context={}){
  const preference=Number.isFinite(context.careNeeds?.lightTextureNeed)&&context.careNeeds.lightTextureNeed>=7?"light":null;
- const classified=rows.map(row=>({...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"}));
+ const classified=rows.map(row=>{if(row.comparisonEvidence){const [result]=tiers.compareDescriptivePreference([{eligible:true,evidence:row.comparisonEvidence}],"texture",preference);return {...row,comparison:result.comparison};}return {...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"};});
  const order={description_matches_preference:0,not_comparable:1,description_differs:2,not_requested:0};
  return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||String(a.id).localeCompare(String(b.id)));
 }
@@ -87,14 +88,17 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(!hash||hash!==r.formulaHash)continue;
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
-  if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts)))continue;
+  if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;
   const fact=k=>resolvedFacts.facts[k]?.value??null;
   const directions=fact('useDirections');
   if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
   if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,evidence:{...e,facts:resolvedFacts.facts,observations:resolvedFacts.observations},directions,now}))continue;
-  const officialFinish=fact('texture');
-  const manufacturerFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)?officialFinish:null;
-  results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,
+  const officialFinish=fact('texture'),descriptor=resolvedFacts.graded.descriptive.texture;
+  const verifiedFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)&&descriptor?.value===officialFinish&&['A','B'].includes(descriptor.tier)&&['canonical_record','declared_formula_match'].includes(descriptor.link);
+  const manufacturerFinish=verifiedFinish?officialFinish:null;
+  const comparisonEvidence={descriptive:verifiedFinish?{texture:descriptor}:{},conflicts:resolvedFacts.graded.conflicts};
+  const evidenceGrades=Object.fromEntries(Object.entries(resolvedFacts.graded.fields).map(([key,values])=>[key,[...new Set(values.map(x=>x.tier))]]));
+  results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,
    formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
  return rankBasicCareOptions(results,inputs.context);
