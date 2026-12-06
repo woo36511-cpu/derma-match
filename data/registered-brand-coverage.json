@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:45:03Z",
+  "updatedAt": "2026-12-06T09:45:24.000Z",
   "baseCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
   "queue": [
     {
@@ -48936,14 +48936,18 @@
     "productionLedgerRowsMarked": 94,
     "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "latestProductionRequest": {
-      "id": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
-      "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "createdAt": "2026-12-05T02:52:26.452Z",
-      "slotStartedAt": "2026-12-05T01:15:00.000Z",
-      "status": "production_ready_and_search_verified",
-      "mainWorkflowRunId": 47468880260
+      "status": "initializing",
+      "requestedAt": "2026-12-06T09:45:24.000Z",
+      "createdAt": "2026-12-06T09:45:26.655Z",
+      "target": "production",
+      "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+      "deploymentCreated": true,
+      "slotStartedAt": "2026-12-06T07:15:00.000Z",
+      "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
+      "mainWorkflowRunId": 47538765138
     },
-    "nextProductionEligibleAt": "2026-12-06T09:45:17.257Z",
+    "nextProductionEligibleAt": "2026-12-06T15:45:26.655Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
     "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -48972,22 +48976,16 @@
     "latestUnpublishedMain": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
     "production": 0,
     "latestProductionAttempt": {
-      "status": "rejected_vercel_daily_quota",
-      "sha": "cda372cd4b5b24cd229381020387030c242a3a5f",
+      "status": "initializing",
+      "requestedAt": "2026-12-06T09:45:24.000Z",
+      "createdAt": "2026-12-06T09:45:26.655Z",
       "target": "production",
-      "checkedAt": "2026-12-05T09:45:29.000Z",
-      "requestedAt": "2026-12-05T09:45:17.257Z",
-      "slotStartedAt": "2026-12-05T07:15:00.000Z",
-      "httpStatus": 402,
-      "resource": "api-deployments-free-per-day",
-      "requestId": "iad1:iad1:iad1:sfo1::66sxq-1796463917257-a48d9b0edc5d",
-      "retryAfterSeconds": 86400,
-      "intervalEligibleAt": "2026-12-05T15:45:17.257Z",
-      "quotaRetryAt": "2026-12-06T09:45:17.257Z",
-      "nextProductionEligibleAt": "2026-12-06T09:45:17.257Z",
-      "mainWorkflowRunId": 47503998650,
-      "deploymentCreated": false,
-      "operatingAliasUnchanged": true
+      "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+      "deploymentCreated": true,
+      "slotStartedAt": "2026-12-06T07:15:00.000Z",
+      "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
+      "mainWorkflowRunId": 47538765138
     },
     "pipelineVerificationIssue": {
       "status": "actual_main_active_formula_records_moved_to_review_archive",
@@ -49379,7 +49377,7 @@
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-05T15:45:17.257Z",
-    "newProductionRequested": false,
+    "newProductionRequested": true,
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": {
@@ -49449,7 +49447,7 @@
       "rawSearchCatalogIdsAddedSinceProduction": 76,
       "operatingActiveFormulasMissing": 0
     },
-    "requestCreatedThisBatch": false,
+    "requestCreatedThisBatch": true,
     "latestMainProductionComparison": {
       "commit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
       "ciRunId": 47548436449,
@@ -49464,14 +49462,14 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T09:45:03Z",
+      "checkedAt": "2026-12-06T09:45:24.000Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
-      "nextEligibleAt": "2026-12-06T09:45:17.257Z",
+      "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "quota_wait_no_request",
+      "status": "safe_main_candidate_requested",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49495,7 +49493,7 @@
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "productionSearchVerifiedThisRun": 0,
-      "requestCreatedThisBatch": false,
+      "requestCreatedThisBatch": true,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
         "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
@@ -49523,17 +49521,30 @@
         "runId": 47626790725,
         "build": "success"
       },
-      "productionRequestHistoryLatestCreatedAt": "2026-12-05T02:52:26.452Z"
+      "productionRequestHistoryLatestCreatedAt": "2026-12-05T02:52:26.452Z",
+      "latestProductionRequest": {
+        "status": "initializing",
+        "requestedAt": "2026-12-06T09:45:24.000Z",
+        "createdAt": "2026-12-06T09:45:26.655Z",
+        "target": "production",
+        "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+        "deploymentCreated": true,
+        "slotStartedAt": "2026-12-06T07:15:00.000Z",
+        "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
+        "mainWorkflowRunId": 47538765138
+      },
+      "newestMainStillDeferredReason": "운영의 활성 전성분 ID 120건이 최신 main에서 빠짐. 해당 ID가 유지되고 동일 CI가 성공한 최신 main 이력 커밋으로 요청."
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T09:45:03Z",
+      "checkedAt": "2026-12-06T09:45:24.000Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "latestSeenMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
-      "nextEligibleAt": "2026-12-06T09:45:17.257Z",
+      "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "quota_wait_no_request",
+      "status": "safe_main_candidate_requested",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49557,7 +49568,7 @@
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
       "productionSearchVerifiedThisRun": 0,
-      "requestCreatedThisBatch": false,
+      "requestCreatedThisBatch": true,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
         "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
@@ -49585,7 +49596,20 @@
         "runId": 47626790725,
         "build": "success"
       },
-      "productionRequestHistoryLatestCreatedAt": "2026-12-05T02:52:26.452Z"
+      "productionRequestHistoryLatestCreatedAt": "2026-12-05T02:52:26.452Z",
+      "latestProductionRequest": {
+        "status": "initializing",
+        "requestedAt": "2026-12-06T09:45:24.000Z",
+        "createdAt": "2026-12-06T09:45:26.655Z",
+        "target": "production",
+        "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+        "deploymentCreated": true,
+        "slotStartedAt": "2026-12-06T07:15:00.000Z",
+        "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
+        "mainWorkflowRunId": 47538765138
+      },
+      "newestMainStillDeferredReason": "운영의 활성 전성분 ID 120건이 최신 main에서 빠짐. 해당 ID가 유지되고 동일 CI가 성공한 최신 main 이력 커밋으로 요청."
     }
   },
   "queueExclusions": {
