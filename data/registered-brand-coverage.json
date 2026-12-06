@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T16:53:27Z",
-  "baseCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+  "updatedAt": "2026-12-06T16:59:26Z",
+  "baseCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 187,
     "brandsFullyCovered": 0,
     "newCandidates": 6,
-    "pendingPublication": 6
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -50340,6 +50340,14 @@
           "lastPage": null,
           "observation": "대표 품목·분류 확인. 동적 목록 마지막 페이지 미확인.",
           "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.musinsa.com/brand/blithe",
+          "scope": "무신사 블라이드 브랜드관",
+          "status": "partially_checked",
+          "lastPage": null,
+          "observation": "브랜드관 기본 페이지 확인, 공개 응답 상품 목록 미확인.",
+          "checkedAt": "2026-12-07"
         }
       ],
       "unconfirmed": [
@@ -50436,10 +50444,11 @@
           "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 655,
           "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-          "validationRunId": 47675497659
+          "validationRunId": 47675497659,
+          "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         },
         {
           "id": "listed:6239dbdedba5d6d63466d",
@@ -50454,10 +50463,11 @@
           "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 655,
           "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-          "validationRunId": 47675497659
+          "validationRunId": 47675497659,
+          "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         },
         {
           "id": "listed:be8041a234edf809ef670",
@@ -50472,10 +50482,11 @@
           "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 655,
           "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-          "validationRunId": 47675497659
+          "validationRunId": 47675497659,
+          "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         },
         {
           "id": "listed:6ad72cae0ae1189b04a63",
@@ -50490,10 +50501,11 @@
           "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 655,
           "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-          "validationRunId": 47675497659
+          "validationRunId": 47675497659,
+          "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         },
         {
           "id": "listed:5cffb0511e2072e30723a",
@@ -50508,10 +50520,11 @@
           "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 655,
           "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-          "validationRunId": 47675497659
+          "validationRunId": 47675497659,
+          "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         },
         {
           "id": "listed:f44b260a51f8f137a4243",
@@ -50526,10 +50539,11 @@
           "source": "국내 공식몰 상품 본품 상세 및 상품정보 고시",
           "stockStatus": "official_domestic_single_in_stock",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 655,
           "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-          "validationRunId": 47675497659
+          "validationRunId": 47675497659,
+          "mergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9"
         }
       ]
     },
@@ -50650,19 +50664,19 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T16:53:27Z",
+    "checkedAt": "2026-12-06T16:59:26Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-    "newlyMerged": 0,
-    "productionVerified": 1,
-    "deploymentStatus": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
+    "mainCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+    "newlyMerged": 6,
+    "productionVerified": 2,
+    "deploymentStatus": "same_operating_window_and_six_hour_wait_with_observed_formula_display_regression",
     "newPr": 655,
     "newPrHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-    "newPrStatus": "in_progress",
+    "newPrStatus": "passed_and_merged",
     "newlySubmitted": 6,
-    "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
+    "latestReadyProductionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "latestReadyProductionAt": "2026-12-06T16:48:18.516Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -50676,65 +50690,86 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "productionVerifiedAt": "2026-12-06T09:47:26Z",
+    "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "productionVerifiedAt": "2026-12-06T16:59:26Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8231,
     "productionSearchSample": {
-      "id": "listed:ddd4a853b968836ec305f344",
-      "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
-      "volume": "180g",
-      "category": "cleanser",
-      "result": "판매 목록 확인 · 전성분 검수 전",
-      "addToRoutineButtonVisible": true
+      "name": "브리올옴므 브라이트닝 클렌징 오일",
+      "volume": "200ml",
+      "sourceProductId": "23",
+      "status": "search_and_add_button_visible",
+      "pr": 653
     },
-    "nextProductionPending": 94,
+    "nextProductionPending": 6,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+    "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
     "latestProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-06T09:45:24.000Z",
-      "createdAt": "2026-12-06T09:45:26.655Z",
+      "status": "READY",
+      "requestedAt": "2026-12-06T16:47:41.651Z",
+      "createdAt": "2026-12-06T16:47:41.651Z",
       "target": "production",
-      "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
+      "sha": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "deploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "previousReadySha": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "mainWorkflowRunId": 47538765138,
-      "readyAt": "2026-12-06T09:46:04.106Z",
+      "slotStartedAt": "2026-12-06T13:15:00.000Z",
+      "previousReadySha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "mainWorkflowRunId": 47669717446,
+      "readyAt": "2026-12-06T16:48:18.516Z",
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-06T09:47:26Z",
-      "representativeSearch": {
-        "id": "listed:ddd4a853b968836ec305f344",
-        "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
-        "volume": "180g",
-        "category": "cleanser",
-        "result": "판매 목록 확인 · 전성분 검수 전",
-        "addToRoutineButtonVisible": true
-      },
-      "representativeFormulaStatus": {
-        "id": "lookup:aplb:289",
-        "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
-        "volume": "55ml",
-        "category": "moisturizer",
-        "result": "국내 전성분 확인됨"
-      },
-      "productionSearchVerifiedThisRun": 1,
-      "productionFormulaStatusSamples": 1,
-      "historicalQuotaPauseResolved": true,
-      "latestMainStillDeferredOperatingFormulaGap": 120
+      "checkedAt": "2026-12-06T16:59:26Z",
+      "observedExistingRequest": true,
+      "createdByThisRound": false,
+      "representativeSearchSamples": [
+        {
+          "name": "브리올옴므 브라이트닝 클렌징 오일",
+          "volume": "200ml",
+          "sourceProductId": "23",
+          "status": "search_and_add_button_visible",
+          "pr": 653
+        },
+        {
+          "name": "브이앤에이뷰티 하이드로 프로텍션 크림",
+          "volume": "100ml",
+          "sourceProductId": "1000000679",
+          "status": "search_and_add_button_visible",
+          "pr": 654
+        }
+      ],
+      "representativeFormulaStatus": [
+        {
+          "id": "lookup:beplain:43",
+          "name": "비플레인 녹두 약산성 클렌징폼",
+          "volume": "160ml",
+          "previous": "국내 전성분 확인됨",
+          "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+        },
+        {
+          "id": "lookup:aestura:1012",
+          "name": "에스트라 테라크네 수딩크림",
+          "volume": "60ml",
+          "previous": "국내 전성분 확인됨",
+          "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+        },
+        {
+          "id": "lookup:avca:254",
+          "name": "아브카 멜라프리 비타민 미백 크림",
+          "volume": "100ml",
+          "operating": "국내 전성분 확인됨"
+        }
+      ],
+      "productionSearchVerifiedThisRun": 2
     },
-    "nextProductionEligibleAt": "2026-12-06T15:45:26.655Z",
+    "nextProductionEligibleAt": "2026-12-06T22:47:41.651Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-    "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T16:53:27Z",
+    "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+    "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "aliasCheckedAt": "2026-12-06T16:59:26Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -50756,13 +50791,12 @@
     },
     "productionExactLookupVerified": 181,
     "productionFormulaLookupVerified": {
-      "id": "lookup:aplb:289",
-      "name": "에이피엘비 aplb 리포좀 나이아신아마이드 lx 크림",
-      "volume": "55ml",
-      "category": "moisturizer",
-      "result": "국내 전성분 확인됨"
+      "id": "lookup:avca:254",
+      "name": "아브카 멜라프리 비타민 미백 크림",
+      "volume": "100ml",
+      "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "latestUnpublishedMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -51187,7 +51221,7 @@
       }
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
-    "nextSixHourIntervalEligibleAt": "2026-12-06T15:45:26.655Z",
+    "nextSixHourIntervalEligibleAt": "2026-12-06T22:47:41.651Z",
     "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
@@ -51198,11 +51232,10 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-      "runId": 47669717446,
-      "status": "completed",
-      "conclusion": "success",
-      "build": "success"
+      "commit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+      "runId": 47676148473,
+      "status": "in_progress",
+      "conclusion": null
     },
     "rejectedAttemptHistory": [
       {
@@ -51241,11 +51274,11 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T16:53:27Z",
-    "productionSearchVerifiedThisRun": 0,
+    "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
-      "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-      "runId": 47669717446,
+      "commit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+      "runId": 47676148473,
       "status": "in_progress",
       "conclusion": null
     },
@@ -51260,60 +51293,39 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T15:55:09Z",
-      "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "latestMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-      "currentlyOperatingActiveFormulaCount": 363,
-      "previousOperatingFormulaGap": 123,
-      "operatingActiveFormulasMissingFromLatestMain": 152,
-      "additionalActiveOnlyOnCurrentOperatingBuildIds": [
-        "lookup:aestura:1012",
-        "lookup:aestura:1111",
-        "lookup:aplb:258",
-        "lookup:aplb:262",
-        "lookup:aplb:265",
-        "lookup:aplb:266",
-        "lookup:aplb:268",
-        "lookup:aplb:269",
-        "lookup:aplb:270",
-        "lookup:aplb:271",
-        "lookup:aplb:272",
-        "lookup:aplb:273",
-        "lookup:aplb:274",
-        "lookup:aplb:275",
-        "lookup:aplb:276",
-        "lookup:aplb:277",
-        "lookup:aplb:278",
-        "lookup:aplb:279",
-        "lookup:aplb:280",
-        "lookup:aplb:281",
-        "lookup:aplb:288",
-        "lookup:aplb:289",
-        "lookup:aplb:291",
-        "lookup:aplb:293",
-        "lookup:aplb:295",
-        "lookup:aplb:297",
-        "lookup:aplb:298",
-        "lookup:beplain:43",
-        "lookup:logicallyskin:48"
-      ],
-      "newerMainRetailIdsNotInOperatingBuild": 94,
-      "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-      "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
-      "runtimeBadgeComparison": {
-        "scope": 152,
-        "currentOperatingSearchIdCount": 152,
-        "latestMainSearchIdCount": 152,
-        "currentOperatingConfirmationBadgeCount": 152,
-        "latestMainConfirmationBadgeCount": 0,
-        "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a",
-        "applicableThroughCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "applicability": "검색 상품 5개만 추가되고 운영 표시 판정식·전성분·기존 검색 데이터는 최신 확인 커밋과 동일."
+      "checkedAt": "2026-12-06T16:59:26Z",
+      "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "latestMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+      "newerMainRetailIdsNotInOperatingBuild": 6,
+      "operatingActiveFormulasMissingFromLatestMain": 0,
+      "previousProductionComparison": {
+        "previousOperatingActiveIdsMissingFromNewDeployment": 152,
+        "priorDetection": "predicted_from_exact_ui_logic_on_both_commits",
+        "representativeSearchCardsObserved": [
+          {
+            "id": "lookup:beplain:43",
+            "name": "비플레인 녹두 약산성 클렌징폼",
+            "volume": "160ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          },
+          {
+            "id": "lookup:aestura:1012",
+            "name": "에스트라 테라크네 수딩크림",
+            "volume": "60ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          }
+        ],
+        "positiveFormulaControl": {
+          "id": "lookup:avca:254",
+          "name": "아브카 멜라프리 비타민 미백 크림",
+          "volume": "100ml",
+          "operating": "국내 전성분 확인됨"
+        },
+        "previousActiveEvidencePresentInGitHistory": true
       },
-      "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-      "mainFirstParentCommitsCompared": 46,
-      "operatingFormulaGapChangeSinceLastRound": 0
+      "method": "새 Vercel 운영 alias 대상 및 이전 운영·최신 main의 활성 전성분/검색 ID를 정확한 SHA로 대조. 운영 카드에서 표시 표본 확인."
     },
     "latestVercelRequestChecked": {
       "id": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
@@ -51322,30 +51334,79 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T16:53:27Z",
+      "checkedAt": "2026-12-06T16:59:26Z",
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-      "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-      "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+      "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+      "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
-      "latestSeenMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "latestSeenMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
-      "status": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
+      "status": "same_operating_window_and_six_hour_wait_with_observed_formula_display_regression",
       "latestProductionRequest": {
-        "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-        "createdAt": "2026-12-06T09:45:26.655Z",
-        "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "status": "READY"
+        "status": "READY",
+        "requestedAt": "2026-12-06T16:47:41.651Z",
+        "createdAt": "2026-12-06T16:47:41.651Z",
+        "target": "production",
+        "sha": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "deploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+        "deploymentCreated": true,
+        "slotStartedAt": "2026-12-06T13:15:00.000Z",
+        "previousReadySha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "mainWorkflowRunId": 47669717446,
+        "readyAt": "2026-12-06T16:48:18.516Z",
+        "alias": "dearsince.vercel.app",
+        "checkedAt": "2026-12-06T16:59:26Z",
+        "observedExistingRequest": true,
+        "createdByThisRound": false,
+        "representativeSearchSamples": [
+          {
+            "name": "브리올옴므 브라이트닝 클렌징 오일",
+            "volume": "200ml",
+            "sourceProductId": "23",
+            "status": "search_and_add_button_visible",
+            "pr": 653
+          },
+          {
+            "name": "브이앤에이뷰티 하이드로 프로텍션 크림",
+            "volume": "100ml",
+            "sourceProductId": "1000000679",
+            "status": "search_and_add_button_visible",
+            "pr": 654
+          }
+        ],
+        "representativeFormulaStatus": [
+          {
+            "id": "lookup:beplain:43",
+            "name": "비플레인 녹두 약산성 클렌징폼",
+            "volume": "160ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          },
+          {
+            "id": "lookup:aestura:1012",
+            "name": "에스트라 테라크네 수딩크림",
+            "volume": "60ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          },
+          {
+            "id": "lookup:avca:254",
+            "name": "아브카 멜라프리 비타민 미백 크림",
+            "volume": "100ml",
+            "operating": "국내 전성분 확인됨"
+          }
+        ],
+        "productionSearchVerifiedThisRun": 2
       },
-      "nextEligibleAt": "2026-12-06T15:45:26.655Z",
+      "nextEligibleAt": "2026-12-06T22:47:41.651Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "runId": 47669717446,
-        "status": "completed",
-        "conclusion": "success",
-        "build": "success"
+        "commit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+        "runId": 47676148473,
+        "status": "in_progress",
+        "conclusion": null
       },
       "latestValidatedMain": {
         "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -51354,103 +51415,127 @@
         "conclusion": "success",
         "build": "success"
       },
-      "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T15:55:09Z",
-        "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "currentlyOperatingActiveFormulaCount": 363,
-        "previousOperatingFormulaGap": 123,
-        "operatingActiveFormulasMissingFromLatestMain": 152,
-        "additionalActiveOnlyOnCurrentOperatingBuildIds": [
-          "lookup:aestura:1012",
-          "lookup:aestura:1111",
-          "lookup:aplb:258",
-          "lookup:aplb:262",
-          "lookup:aplb:265",
-          "lookup:aplb:266",
-          "lookup:aplb:268",
-          "lookup:aplb:269",
-          "lookup:aplb:270",
-          "lookup:aplb:271",
-          "lookup:aplb:272",
-          "lookup:aplb:273",
-          "lookup:aplb:274",
-          "lookup:aplb:275",
-          "lookup:aplb:276",
-          "lookup:aplb:277",
-          "lookup:aplb:278",
-          "lookup:aplb:279",
-          "lookup:aplb:280",
-          "lookup:aplb:281",
-          "lookup:aplb:288",
-          "lookup:aplb:289",
-          "lookup:aplb:291",
-          "lookup:aplb:293",
-          "lookup:aplb:295",
-          "lookup:aplb:297",
-          "lookup:aplb:298",
-          "lookup:beplain:43",
-          "lookup:logicallyskin:48"
-        ],
-        "newerMainRetailIdsNotInOperatingBuild": 94,
-        "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-        "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
-        "runtimeBadgeComparison": {
-          "scope": 152,
-          "currentOperatingSearchIdCount": 152,
-          "latestMainSearchIdCount": 152,
-          "currentOperatingConfirmationBadgeCount": 152,
-          "latestMainConfirmationBadgeCount": 0,
-          "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-          "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a",
-          "applicableThroughCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-          "applicability": "검색 상품 5개만 추가되고 운영 표시 판정식·전성분·기존 검색 데이터는 최신 확인 커밋과 동일."
-        },
-        "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-        "mainFirstParentCommitsCompared": 46,
-        "operatingFormulaGapChangeSinceLastRound": 0
-      },
-      "productionSearchVerifiedThisRun": 0,
-      "requestCreatedThisBatch": false,
       "mergedSearchPr": {
-        "number": 654,
-        "head": "27a394c7a4a3981e0e2981303a311b3853d46063",
-        "runId": 47669062596,
-        "status": "completed",
+        "number": 655,
+        "head": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+        "runId": 47675497659,
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146145104034,
-        "combinedTree": "9613d1800d748506ea323db143ddb5b05a4bf6a9",
-        "localTests": 35,
-        "localBuild": "success"
+        "buildJobId": 146165637557,
+        "combinedTree": "85f78f164b7f51ba935559cebb2b9c5fdf915757"
       },
-      "earliestIntervalHasElapsed": true
+      "knownFormulaActivationComparison": {
+        "checkedAt": "2026-12-06T16:59:26Z",
+        "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "latestMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+        "newerMainRetailIdsNotInOperatingBuild": 6,
+        "operatingActiveFormulasMissingFromLatestMain": 0,
+        "previousProductionComparison": {
+          "previousOperatingActiveIdsMissingFromNewDeployment": 152,
+          "priorDetection": "predicted_from_exact_ui_logic_on_both_commits",
+          "representativeSearchCardsObserved": [
+            {
+              "id": "lookup:beplain:43",
+              "name": "비플레인 녹두 약산성 클렌징폼",
+              "volume": "160ml",
+              "previous": "국내 전성분 확인됨",
+              "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+            },
+            {
+              "id": "lookup:aestura:1012",
+              "name": "에스트라 테라크네 수딩크림",
+              "volume": "60ml",
+              "previous": "국내 전성분 확인됨",
+              "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+            }
+          ],
+          "positiveFormulaControl": {
+            "id": "lookup:avca:254",
+            "name": "아브카 멜라프리 비타민 미백 크림",
+            "volume": "100ml",
+            "operating": "국내 전성분 확인됨"
+          },
+          "previousActiveEvidencePresentInGitHistory": true
+        },
+        "method": "새 Vercel 운영 alias 대상 및 이전 운영·최신 main의 활성 전성분/검색 ID를 정확한 SHA로 대조. 운영 카드에서 표시 표본 확인."
+      },
+      "productionSearchVerifiedThisRun": 2,
+      "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T16:53:27Z",
+      "checkedAt": "2026-12-06T16:59:26Z",
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-      "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-      "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+      "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+      "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
-      "latestSeenMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "latestSeenMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
       "slotStartedAt": "2026-12-06T13:15:00.000Z",
-      "status": "six_hour_window_open_no_verified_candidate_preserves_current_operating_formula_display",
+      "status": "same_operating_window_and_six_hour_wait_with_observed_formula_display_regression",
       "latestProductionRequest": {
-        "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-        "createdAt": "2026-12-06T09:45:26.655Z",
-        "sha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "status": "READY"
+        "status": "READY",
+        "requestedAt": "2026-12-06T16:47:41.651Z",
+        "createdAt": "2026-12-06T16:47:41.651Z",
+        "target": "production",
+        "sha": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "deploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+        "deploymentCreated": true,
+        "slotStartedAt": "2026-12-06T13:15:00.000Z",
+        "previousReadySha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "mainWorkflowRunId": 47669717446,
+        "readyAt": "2026-12-06T16:48:18.516Z",
+        "alias": "dearsince.vercel.app",
+        "checkedAt": "2026-12-06T16:59:26Z",
+        "observedExistingRequest": true,
+        "createdByThisRound": false,
+        "representativeSearchSamples": [
+          {
+            "name": "브리올옴므 브라이트닝 클렌징 오일",
+            "volume": "200ml",
+            "sourceProductId": "23",
+            "status": "search_and_add_button_visible",
+            "pr": 653
+          },
+          {
+            "name": "브이앤에이뷰티 하이드로 프로텍션 크림",
+            "volume": "100ml",
+            "sourceProductId": "1000000679",
+            "status": "search_and_add_button_visible",
+            "pr": 654
+          }
+        ],
+        "representativeFormulaStatus": [
+          {
+            "id": "lookup:beplain:43",
+            "name": "비플레인 녹두 약산성 클렌징폼",
+            "volume": "160ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          },
+          {
+            "id": "lookup:aestura:1012",
+            "name": "에스트라 테라크네 수딩크림",
+            "volume": "60ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          },
+          {
+            "id": "lookup:avca:254",
+            "name": "아브카 멜라프리 비타민 미백 크림",
+            "volume": "100ml",
+            "operating": "국내 전성분 확인됨"
+          }
+        ],
+        "productionSearchVerifiedThisRun": 2
       },
-      "nextEligibleAt": "2026-12-06T15:45:26.655Z",
+      "nextEligibleAt": "2026-12-06T22:47:41.651Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "runId": 47669717446,
-        "status": "completed",
-        "conclusion": "success",
-        "build": "success"
+        "commit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+        "runId": 47676148473,
+        "status": "in_progress",
+        "conclusion": null
       },
       "latestValidatedMain": {
         "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -51459,77 +51544,52 @@
         "conclusion": "success",
         "build": "success"
       },
-      "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T15:55:09Z",
-        "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "currentlyOperatingActiveFormulaCount": 363,
-        "previousOperatingFormulaGap": 123,
-        "operatingActiveFormulasMissingFromLatestMain": 152,
-        "additionalActiveOnlyOnCurrentOperatingBuildIds": [
-          "lookup:aestura:1012",
-          "lookup:aestura:1111",
-          "lookup:aplb:258",
-          "lookup:aplb:262",
-          "lookup:aplb:265",
-          "lookup:aplb:266",
-          "lookup:aplb:268",
-          "lookup:aplb:269",
-          "lookup:aplb:270",
-          "lookup:aplb:271",
-          "lookup:aplb:272",
-          "lookup:aplb:273",
-          "lookup:aplb:274",
-          "lookup:aplb:275",
-          "lookup:aplb:276",
-          "lookup:aplb:277",
-          "lookup:aplb:278",
-          "lookup:aplb:279",
-          "lookup:aplb:280",
-          "lookup:aplb:281",
-          "lookup:aplb:288",
-          "lookup:aplb:289",
-          "lookup:aplb:291",
-          "lookup:aplb:293",
-          "lookup:aplb:295",
-          "lookup:aplb:297",
-          "lookup:aplb:298",
-          "lookup:beplain:43",
-          "lookup:logicallyskin:48"
-        ],
-        "newerMainRetailIdsNotInOperatingBuild": 94,
-        "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-        "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
-        "runtimeBadgeComparison": {
-          "scope": 152,
-          "currentOperatingSearchIdCount": 152,
-          "latestMainSearchIdCount": 152,
-          "currentOperatingConfirmationBadgeCount": 152,
-          "latestMainConfirmationBadgeCount": 0,
-          "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-          "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a",
-          "applicableThroughCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-          "applicability": "검색 상품 5개만 추가되고 운영 표시 판정식·전성분·기존 검색 데이터는 최신 확인 커밋과 동일."
-        },
-        "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-        "mainFirstParentCommitsCompared": 46,
-        "operatingFormulaGapChangeSinceLastRound": 0
-      },
-      "productionSearchVerifiedThisRun": 0,
-      "requestCreatedThisBatch": false,
       "mergedSearchPr": {
-        "number": 654,
-        "head": "27a394c7a4a3981e0e2981303a311b3853d46063",
-        "runId": 47669062596,
-        "status": "completed",
+        "number": 655,
+        "head": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
+        "runId": 47675497659,
         "conclusion": "success",
         "build": "success",
-        "buildJobId": 146145104034,
-        "combinedTree": "9613d1800d748506ea323db143ddb5b05a4bf6a9",
-        "localTests": 35,
-        "localBuild": "success"
+        "buildJobId": 146165637557,
+        "combinedTree": "85f78f164b7f51ba935559cebb2b9c5fdf915757"
       },
-      "earliestIntervalHasElapsed": true
+      "knownFormulaActivationComparison": {
+        "checkedAt": "2026-12-06T16:59:26Z",
+        "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+        "latestMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+        "newerMainRetailIdsNotInOperatingBuild": 6,
+        "operatingActiveFormulasMissingFromLatestMain": 0,
+        "previousProductionComparison": {
+          "previousOperatingActiveIdsMissingFromNewDeployment": 152,
+          "priorDetection": "predicted_from_exact_ui_logic_on_both_commits",
+          "representativeSearchCardsObserved": [
+            {
+              "id": "lookup:beplain:43",
+              "name": "비플레인 녹두 약산성 클렌징폼",
+              "volume": "160ml",
+              "previous": "국내 전성분 확인됨",
+              "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+            },
+            {
+              "id": "lookup:aestura:1012",
+              "name": "에스트라 테라크네 수딩크림",
+              "volume": "60ml",
+              "previous": "국내 전성분 확인됨",
+              "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+            }
+          ],
+          "positiveFormulaControl": {
+            "id": "lookup:avca:254",
+            "name": "아브카 멜라프리 비타민 미백 크림",
+            "volume": "100ml",
+            "operating": "국내 전성분 확인됨"
+          },
+          "previousActiveEvidencePresentInGitHistory": true
+        },
+        "method": "새 Vercel 운영 alias 대상 및 이전 운영·최신 main의 활성 전성분/검색 ID를 정확한 SHA로 대조. 운영 카드에서 표시 표본 확인."
+      },
+      "productionSearchVerifiedThisRun": 2,
+      "requestCreatedThisBatch": false
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -51563,7 +51623,121 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 47675497659,
-    "newPrMergeCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd"
+    "newPrMergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+    "latestObservedProductionRequest": {
+      "status": "READY",
+      "requestedAt": "2026-12-06T16:47:41.651Z",
+      "createdAt": "2026-12-06T16:47:41.651Z",
+      "target": "production",
+      "sha": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "deploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+      "deploymentCreated": true,
+      "slotStartedAt": "2026-12-06T13:15:00.000Z",
+      "previousReadySha": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "mainWorkflowRunId": 47669717446,
+      "readyAt": "2026-12-06T16:48:18.516Z",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-06T16:59:26Z",
+      "observedExistingRequest": true,
+      "createdByThisRound": false,
+      "representativeSearchSamples": [
+        {
+          "name": "브리올옴므 브라이트닝 클렌징 오일",
+          "volume": "200ml",
+          "sourceProductId": "23",
+          "status": "search_and_add_button_visible",
+          "pr": 653
+        },
+        {
+          "name": "브이앤에이뷰티 하이드로 프로텍션 크림",
+          "volume": "100ml",
+          "sourceProductId": "1000000679",
+          "status": "search_and_add_button_visible",
+          "pr": 654
+        }
+      ],
+      "representativeFormulaStatus": [
+        {
+          "id": "lookup:beplain:43",
+          "name": "비플레인 녹두 약산성 클렌징폼",
+          "volume": "160ml",
+          "previous": "국내 전성분 확인됨",
+          "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+        },
+        {
+          "id": "lookup:aestura:1012",
+          "name": "에스트라 테라크네 수딩크림",
+          "volume": "60ml",
+          "previous": "국내 전성분 확인됨",
+          "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+        },
+        {
+          "id": "lookup:avca:254",
+          "name": "아브카 멜라프리 비타민 미백 크림",
+          "volume": "100ml",
+          "operating": "국내 전성분 확인됨"
+        }
+      ],
+      "productionSearchVerifiedThisRun": 2
+    },
+    "latestProductionDisplayRegression": {
+      "observedAt": "2026-12-06T16:59:26Z",
+      "productionDomain": "dearsince.vercel.app",
+      "status": "previously_projected_regression_now_observed_in_production",
+      "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
+      "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+      "previousReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "requestCreatedAt": "2026-12-06T16:47:41.651Z",
+      "requestOrigin": "not_attributed_copied_no_audit_evidence",
+      "repoAutomaticGitDeployEnabled": false,
+      "createdByThisRound": false,
+      "displayImpact": {
+        "previousOperatingActiveIdsMissingFromNewDeployment": 152,
+        "priorDetection": "predicted_from_exact_ui_logic_on_both_commits",
+        "representativeSearchCardsObserved": [
+          {
+            "id": "lookup:beplain:43",
+            "name": "비플레인 녹두 약산성 클렌징폼",
+            "volume": "160ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          },
+          {
+            "id": "lookup:aestura:1012",
+            "name": "에스트라 테라크네 수딩크림",
+            "volume": "60ml",
+            "previous": "국내 전성분 확인됨",
+            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
+          }
+        ],
+        "positiveFormulaControl": {
+          "id": "lookup:avca:254",
+          "name": "아브카 멜라프리 비타민 미백 크림",
+          "volume": "100ml",
+          "operating": "국내 전성분 확인됨"
+        },
+        "previousActiveEvidencePresentInGitHistory": true
+      },
+      "newSearchRowsInDeployedCode": 94,
+      "representativeNewSearchCardsObserved": [
+        {
+          "name": "브리올옴므 브라이트닝 클렌징 오일",
+          "volume": "200ml",
+          "sourceProductId": "23",
+          "status": "search_and_add_button_visible",
+          "pr": 653
+        },
+        {
+          "name": "브이앤에이뷰티 하이드로 프로텍션 크림",
+          "volume": "100ml",
+          "sourceProductId": "1000000679",
+          "status": "search_and_add_button_visible",
+          "pr": 654
+        }
+      ],
+      "latestSearchRowsPendingProduction": 6,
+      "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -51591,13 +51765,13 @@
     "identityPending": 8,
     "pr": 655,
     "prHead": "e3fc25f0cd65cfb7404992f4c0b2ee8669b8d452",
-    "ciStatus": "in_progress",
+    "ciStatus": "passed_and_merged",
     "validationRunId": 47675497659,
-    "merged": 0,
-    "production": 0,
+    "merged": 6,
+    "production": 2,
     "nextBrandKey": "블랑드비",
     "checkedPercent": 39.4,
-    "checkedQueueCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
+    "checkedQueueCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
     "blockedSources": [
       {
         "url": "https://blithecosmetic.co.kr/product/list.html?cate_no=165",
@@ -51609,6 +51783,12 @@
       }
     ],
     "localSearchTestCount": 34,
-    "localBuild": "success"
+    "localBuild": "success",
+    "mergedByPr": {
+      "655": 6
+    },
+    "lastMergeCommit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+    "productionSearchVerifiedThisRun": 2,
+    "newlyMergedProductsVerifiedInProduction": 0
   }
 }
