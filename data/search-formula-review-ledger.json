@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T13:51:41Z",
-  "catalogCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
+  "updatedAt": "2026-12-06T14:01:13Z",
+  "catalogCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:256",
   "nextLookupIds": [
@@ -19760,7 +19760,7 @@
         "하이드록시시트로넬알"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "hydrationSignal": true,
       "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1080232132",
       "evidenceSourceType": "domestic_authorized_retailer_statutory_disclosure",
@@ -19769,7 +19769,10 @@
       "manufacturer": "(주)씨엔에프",
       "responsibleDistributor": "(주)에이치피씨앤컴퍼니",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/651",
-      "prHead": "fd2f41498a5ab127b5ed4d9014a71b33a888621e"
+      "prHead": "fd2f41498a5ab127b5ed4d9014a71b33a888621e",
+      "mergeCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
+      "ciRunId": 47657395212,
+      "publicationReplayRunId": 47657395255
     },
     {
       "id": "lookup:avca:256",
@@ -19846,11 +19849,11 @@
   ],
   "counts": {
     "searchEligible": 8318,
-    "verifiedInMain": 358,
-    "pendingInMain": 7960,
+    "verifiedInMain": 359,
+    "pendingInMain": 7959,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
+  "catalogCountCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
   "lastBatch": {
     "newVerified": 1,
     "reused": 4,
@@ -19872,7 +19875,7 @@
     ],
     "readyForFollowUpPr": [],
     "actualMerge": true,
-    "publication": "previous_batch_merged_current_pr_awaiting_ci",
+    "publication": "merged_and_main_verified",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/651",
     "prHead": "fd2f41498a5ab127b5ed4d9014a71b33a888621e",
     "baseCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
@@ -19883,9 +19886,18 @@
       "moisturizer"
     ],
     "ci": {
-      "status": "in_progress",
+      "status": "completed",
       "localSearchAndFormulaTests": 300,
-      "localBuildConclusion": "success"
+      "localBuildConclusion": "success",
+      "regressionRunId": 47657395212,
+      "regressionConclusion": "success",
+      "productionBuildJobId": 146108662367,
+      "productionBuildConclusion": "success",
+      "publicationReplayRunId": 47657395255,
+      "publicationReplayJobId": 146106875419,
+      "publicationReplayConclusion": "success",
+      "sourceSnapshotRunId": 47654559370,
+      "priorHoldIdsMatched": true
     },
     "brandHandoffCheck": {
       "brandLedgerFileSha": "9291b6bbebb58cc11af316ba8bc960e3ba32f02b",
@@ -19901,7 +19913,7 @@
       "pr": 648,
       "head": "d39b886f267e6503c53ec0246557d880a68f33f6",
       "base": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
-      "testedMergeCommit": "3bc361af",
+      "testedMergeCommit": "3bc361afbd58d52aea61e7ed1539af639b69fd85",
       "mergeCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
       "regressionRunId": 47656470010,
       "buildJobId": 146105178139,
@@ -19930,9 +19942,51 @@
         "lookup:avca:246"
       ],
       "exactMergedTree": "77030df4d824f65f2a05676f1694aae3bd69679c"
+    },
+    "mergedThisBatch": 1,
+    "totalMergedIncludingPreviousBatch": 6,
+    "mergeCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
+    "replay": {
+      "checkedAt": "2026-12-06T14:01:13Z",
+      "pr": 651,
+      "head": "fd2f41498a5ab127b5ed4d9014a71b33a888621e",
+      "base": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
+      "testedMergeCommit": "f5e3c09cc5d4f22b2f0947cfd6a8106295c9871e",
+      "mergeCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
+      "regressionRunId": 47657395212,
+      "buildJobId": 146108662367,
+      "publicationReplayRunId": 47657395255,
+      "replayJobId": 146106875419,
+      "baselineRunId": 47656469975,
+      "baselineSourceSnapshotRunId": 47654559370,
+      "currentSourceSnapshotRunId": 47654559370,
+      "before": 294,
+      "after": 221,
+      "reviewOnly": 73,
+      "addedHoldIds": [],
+      "removedHoldIds": [],
+      "candidateFormulaIds": [
+        "lookup:avca:254"
+      ],
+      "candidatesRetained": [
+        "lookup:avca:254"
+      ],
+      "exactMergedTree": "bb0761ad6a99e356cd7f76aa4ca502884d2a4e2a",
+      "verifiedLocalSameSnapshot": {
+        "baselineBefore": 293,
+        "baselineAfter": 220,
+        "candidateBefore": 294,
+        "candidateAfter": 221,
+        "sameHoldIds": true
+      },
+      "mainPostMergeWorkflow": {
+        "id": 47658265806,
+        "status": "queued",
+        "conclusion": null
+      }
     }
   },
-  "mergeCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
+  "mergeCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
   "countMethod": "기본·확장·판매처·기본 추천 입력 ID를 실제 앱의 ID 해석 및 분류별 정확 검색에 대조해 중복 제거. 기존 제외 ID와 클렌징밤·증정품·샘플·사은품 제목을 제외하고 공식 기본 검수 표시 또는 활성 전성분 조회만 확인으로 집계. 제목 제외를 엄격히 적용해 지난 기록의 전체 건수와 직접 증감 비교하지 않음.",
   "outOfScopeLookupIds": [
     {
@@ -21819,39 +21873,43 @@
       "latestMainCompared": "a4dce8b2178b52a572f53503c6a23bc7d89de48f"
     },
     "latestIndependentNewFormulaPublication": {
-      "checkedAt": "2026-12-06T13:51:41Z",
-      "pr": 648,
-      "head": "d39b886f267e6503c53ec0246557d880a68f33f6",
-      "base": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
-      "testedMergeCommit": "3bc361af",
-      "mergeCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
-      "regressionRunId": 47656470010,
-      "buildJobId": 146105178139,
-      "publicationReplayRunId": 47656469975,
-      "replayJobId": 146103927710,
-      "baselineRunId": 47648417552,
-      "baselineSourceSnapshotRunId": 47646082748,
+      "checkedAt": "2026-12-06T14:01:13Z",
+      "pr": 651,
+      "head": "fd2f41498a5ab127b5ed4d9014a71b33a888621e",
+      "base": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
+      "testedMergeCommit": "f5e3c09cc5d4f22b2f0947cfd6a8106295c9871e",
+      "mergeCommit": "16a752e8acbda10663c8412332427ed3831f43c0",
+      "regressionRunId": 47657395212,
+      "buildJobId": 146108662367,
+      "publicationReplayRunId": 47657395255,
+      "replayJobId": 146106875419,
+      "baselineRunId": 47656469975,
+      "baselineSourceSnapshotRunId": 47654559370,
       "currentSourceSnapshotRunId": 47654559370,
-      "before": 293,
-      "after": 220,
+      "before": 294,
+      "after": 221,
       "reviewOnly": 73,
       "addedHoldIds": [],
       "removedHoldIds": [],
       "candidateFormulaIds": [
-        "lookup:avca:240",
-        "lookup:avca:243",
-        "lookup:avca:244",
-        "lookup:avca:245",
-        "lookup:avca:246"
+        "lookup:avca:254"
       ],
       "candidatesRetained": [
-        "lookup:avca:240",
-        "lookup:avca:243",
-        "lookup:avca:244",
-        "lookup:avca:245",
-        "lookup:avca:246"
+        "lookup:avca:254"
       ],
-      "exactMergedTree": "77030df4d824f65f2a05676f1694aae3bd69679c"
+      "exactMergedTree": "bb0761ad6a99e356cd7f76aa4ca502884d2a4e2a",
+      "verifiedLocalSameSnapshot": {
+        "baselineBefore": 293,
+        "baselineAfter": 220,
+        "candidateBefore": 294,
+        "candidateAfter": 221,
+        "sameHoldIds": true
+      },
+      "mainPostMergeWorkflow": {
+        "id": 47658265806,
+        "status": "queued",
+        "conclusion": null
+      }
     },
     "catalogVolumeEligibility": {
       "firstObservedAt": "2026-12-05T23:49:08.031Z",
@@ -22772,7 +22830,7 @@
         "pr": 648,
         "head": "d39b886f267e6503c53ec0246557d880a68f33f6",
         "base": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
-        "testedMergeCommit": "3bc361af",
+        "testedMergeCommit": "3bc361afbd58d52aea61e7ed1539af639b69fd85",
         "mergeCommit": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
         "regressionRunId": 47656470010,
         "buildJobId": 146105178139,
@@ -23665,17 +23723,7 @@
       "nextAction": "기존 별칭 보존 검증을 재사용하고 국내 고시의 내용물 ml/g와 매수를 각각 유지하는 방식으로 범위를 비교 검증. 검수 기준과 추천 승인 기준 유지."
     }
   },
-  "pendingPublication": {
-    "pr": 651,
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/651",
-    "head": "fd2f41498a5ab127b5ed4d9014a71b33a888621e",
-    "base": "ba51bda89b9ed395ad9e0e36e115f26c1367f098",
-    "lookupIds": [
-      "lookup:avca:254"
-    ],
-    "combinedTree": "bb0761ad6a99e356cd7f76aa4ca502884d2a4e2a",
-    "status": "awaiting_ci"
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -23708,7 +23756,7 @@
     },
     "moisturizer": {
       "eligible": 2281,
-      "verified": 106
+      "verified": 107
     },
     "sunscreen": {
       "eligible": 414,
