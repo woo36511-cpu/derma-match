@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:28:07Z",
+  "updatedAt": "2026-12-06T08:30:13Z",
   "catalogCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:131",
@@ -19023,8 +19023,27 @@
       "moisturizer"
     ],
     "ci": {
-      "status": "awaiting_ci",
-      "localSearchAndFormulaTests": 280
+      "status": "in_progress",
+      "localSearchAndFormulaTests": 280,
+      "regressionRunId": 47627991214,
+      "regressionConclusion": null,
+      "publicationReplayRunId": 47627991158,
+      "publicationReplayJobId": 146013755987,
+      "publicationReplayConclusion": null,
+      "localReplaySourceRunId": 47623745992,
+      "localReplayBefore": 283,
+      "localReplayAfter": 253,
+      "localReplayExistingReviewOnly": 30,
+      "localReplayFormulaTests": 270,
+      "localReplayNewLookupIdsRetained": true
+    },
+    "brandHandoffCheck": {
+      "brandLedgerFileSha": "93a5254c24bc24a93051f6bebaa748f61d1ece2d",
+      "eligibleExistingHandoffsAlreadyRecorded": 7,
+      "outsideLatestMainSearch": [
+        "listed:0abc87c3935e63fe74d76797"
+      ],
+      "checkedMain": "41d4aa8cd12ac3dadbb18447d97b251b61f485df"
     }
   },
   "mergeCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
@@ -21942,6 +21961,24 @@
             "exactMergedTreeMatched": true
           }
         }
+      },
+      "followingBatchAutomaticCheck": {
+        "checkedAt": "2026-12-06T08:30:13Z",
+        "mainCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
+        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
+        "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
+        "status": "existing_parser_reproduced_on_live_official_sources",
+        "reason": "identity_fields_missing_or_unparseable",
+        "structuredStatutoryDisclosureIds": [
+          "lookup:aromatica:2697",
+          "lookup:aromatica:2730"
+        ],
+        "officialImageDisclosureIds": [
+          "lookup:avca:130",
+          "lookup:avca:131"
+        ],
+        "manualSourceVerificationCompleted": true,
+        "notes": "아로마티카는 상품 ID·용량과 일치하는 목록형 법정 고시를 자동 검수기가 읽지 못한다. 아브카 2건은 공식 상세의 SKU별 이미지에 국내 전성분 고시가 있으며 현재 텍스트 파서는 읽지 못한다. 새 제품 4건은 로컬 재현에서 유지됐다."
       }
     }
   },
@@ -21956,7 +21993,9 @@
       "lookup:avca:131"
     ],
     "openedAt": "2026-12-06T08:27:36Z",
-    "status": "awaiting_ci"
+    "status": "awaiting_ci",
+    "regressionRunId": 47627991214,
+    "publicationReplayRunId": 47627991158
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
