@@ -212,3 +212,18 @@ test("a transient retry cannot clear an exact unresolved hold", () => {
   const success = { status: "formula_analysis_ready_for_review" };
   assert.equal(retainUnresolvedHold(previous, success, identity, "2026-12-05T00:00:00Z"), success);
 });
+
+test("missing identity never masks a conflicting declaration on any brand", () => {
+  const row = (k,v) => '<tr><th>'+k+'</th><td>'+v+'</td></tr>';
+  const a = "정제수, 글리세린, 판테놀, 베타인, 향료";
+  const b = "정제수, 글리세린, 판테놀, 베타인, 알란토인";
+  for (const brand of ["에이프릴스킨","케어놀로지","더스킨하우스","리더스코스메틱","테스트"]) {
+    const p = { id: "lookup:aprilskin:1034", brand, name: brand+" 세럼", volume: "37ml", category: "serum",
+      officialUrl: "https://www.aprilskin.com/product/detail.html?product_no=1034" };
+    const html = "<table>"+row("용량","37ml")+row("전성분",a)+row("화장품법에따라기재해야하는모든성분",b)+"</table>";
+    const r = analyzeOfficialFormula(html,p);
+    assert.equal(r.failureReason,"ingredient_declarations_conflicting");
+    assert.equal(r.declarationState,"conflicting");
+    assert.equal(r.ingredients,undefined);
+  }
+});

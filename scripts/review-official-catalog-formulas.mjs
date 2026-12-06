@@ -1,6 +1,7 @@
 import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
+import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold } from "./formula-review-safety.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -200,9 +201,9 @@ function diagnoseFormulaFields(fields, product, identity) {
   if ((name && identity(name) !== identity(product.name)) ||
       (size && /^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size) && size.replace(/\s/gu, "").toLowerCase() !== product.volume?.toLowerCase()))
     return unresolvedFormula("identity_fields_mismatch", "verify_exact_sku");
+  if (formulas.size > 1) return unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations");
   if (!name || !size || !/^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size))
     return unresolvedFormula("identity_fields_missing_or_unparseable", "inspect_official_identity");
-  if (formulas.size > 1) return unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations");
   const formula = [...formulas][0];
   if (!formula || /주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(formula.replace(/\s/gu, "")))
     return unresolvedFormula("complete_ingredient_text_missing", "inspect_official_label_or_authorized_source");
@@ -216,6 +217,7 @@ export function retainUnresolvedHold(previous, result, identity, attemptedAt) {
       previous.name === identity.name && previous.volume === identity.volume &&
       previous.officialUrl === identity.officialUrl) {
     return { status: previous.status, failureReason: previous.failureReason ?? "legacy_unresolved",
+      declarationState: previous.declarationState, observedIngredientHash: previous.observedIngredientHash, formulaChanged: previous.formulaChanged,
       retryAction: previous.retryAction ?? "inspect_official_label_or_authorized_source",
       lastAttemptStatus: result.status, lastAttemptFailureReason: result.failureReason ?? "source_request_failed",
       lastAttemptAt: attemptedAt, unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt };
@@ -233,14 +235,36 @@ export function analyzeOfficialFormula(html, product) {
     return prefix ? name.slice(prefix.length) : name;
   };
   const standardFields = readOfficialProductFields(html);
+  const standardEvidence = declarationEvidence(standardFields);
+  if (standardEvidence.declarationState === "conflicting")
+    return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = standardFields;
   if (product.brand === "에이프릴스킨") fields = aprilskinPopupFields(html, product, identity, standardFields) ?? standardFields;
   if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
   if (product.brand === "리더스코스메틱") fields = leadersProductFields(html, product, identity, standardFields);
-  if (!fields) return unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "inspect_brand_parser_and_exact_sku");
+  if (!fields) return { ...unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "inspect_brand_parser_and_exact_sku"), ...standardEvidence };
+  const observed = declarationEvidence(fields);
+  // An unreadable Aprilskin popup is not proof that no declaration exists.
+  if (product.brand === "에이프릴스킨" && fields === standardFields) {
+    const nodes = [...descendants(parse5.parse(html))];
+    const attr = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+    const popups = nodes.filter(node => attr(node, "id") === "cpopBody1");
+    const bodies = popups.flatMap(node => [...descendants(node)].filter(child =>
+      attr(child, "class")?.split(/\s+/u).includes("depContent")));
+    const disclosures = bodies.map(node => [...descendants(node)].filter(child => child.nodeName === "#text")
+      .map(child => child.value).join("").normalize("NFKC").replace(/\s+/gu, " ").trim()).filter(Boolean);
+    const combined = new Map(standardFields);
+    combined.set("전성분", new Set([...(standardFields.get("전성분") ?? []), ...disclosures]));
+    const combinedEvidence = declarationEvidence(combined);
+    if (combinedEvidence.declarationState === "conflicting")
+      return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...combinedEvidence };
+    if (popups.length) return { ...unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "inspect_brand_parser_and_exact_sku"),
+      declarationState: combinedEvidence.declarationState === "absent" ? "unparseable" : combinedEvidence.declarationState,
+      observedIngredientHash: combinedEvidence.observedIngredientHash };
+  }
   const formula = readOfficialFormula(html, product, identity, fields);
-  if (!formula) return diagnoseFormulaFields(fields, product, identity);
+  if (!formula) return { ...diagnoseFormulaFields(fields, product, identity), ...observed };
 
   const ingredientSignals = formula.ingredients.flatMap(ingredient => {
     const match = signals.find(([pattern]) => pattern.test(normalize(ingredient)));
@@ -271,13 +295,13 @@ export function analyzeOfficialFormula(html, product) {
     irritation: { markers, sensitiveSkinFit: "unconfirmed" },
     activeIngredients: { concentrations, concentrationStatus: concentrations.length ? "official_amounts_found" : "unconfirmed" },
   };
-  return { status: "formula_analysis_ready_for_review", ...formula, ingredientSignals, productFitReview };
+  return { status: "formula_analysis_ready_for_review", ...formula, ...observed, ingredientSignals, productFitReview };
 }
 
 export async function reviewOfficialFormulaPage(html, product, saved, robots, readImage) {
   const result = analyzeOfficialFormula(html, product);
   const image = saved?.officialIngredientImage;
-  if (result.status !== "full_formula_or_identity_unconfirmed" ||
+  if (result.status !== "full_formula_or_identity_unconfirmed" || safetyReason(result, saved) ||
       !/^[a-f0-9]{64}$/u.test(image?.sha256 ?? "") ||
       !saved?.ingredients?.length || saved.name !== product.name ||
       saved.volume !== product.volume || saved.category !== product.category ||
@@ -470,13 +494,22 @@ async function main(source, output, previousPath) {
           robots, imageUrl => readSource(imageUrl, "buffer"));
       }
     } catch { result = { status: "official_source_unavailable", failureReason: "official_page_request_or_processing_failed", retryAction: "retry_official_source" }; }
-    result = retainUnresolvedHold(reports.get(product.id), result,
-      { name: product.name, volume: product.volume, officialUrl: url.href }, checkedAt);
-    const lastFormulaHash = reports.get(product.id)?.lastFormulaHash;
-    const formulaChanged = Boolean(lastFormulaHash && result.hash && result.hash !== lastFormulaHash);
-    reports.set(product.id, { name: product.name, officialUrl: url.href, volume: product.volume, attemptedAt: checkedAt, ...result,
-      lastFormulaHash: result.hash ?? lastFormulaHash,
-      formulaChanged: formulaChanged || reports.get(product.id)?.formulaChanged === true,
+    const prior = reports.get(product.id);
+    const identity = { name: product.name, volume: product.volume, officialUrl: url.href };
+    const saved = exactSaved(product, verified[product.id]) ? verified[product.id] : null;
+    const oldHash = formulaHash(saved?.ingredients) ?? prior?.lastFormulaHash;
+    const observedHash = result.observedIngredientHash ?? result.hash;
+    const changed = Boolean(oldHash && observedHash && oldHash !== observedHash);
+    if (changed) result = { ...result, formulaChanged: true };
+    const reason = safetyReason(result, saved);
+    if (reason) result = { ...result, status: "full_formula_or_identity_unconfirmed", failureReason: reason,
+      retryAction: "reverify_current_label", ingredients: undefined, hash: undefined, unresolvedSince: checkedAt };
+    result = retainHardHold(prior, result, identity, checkedAt, saved);
+    if (!(Date.parse(saved?.checkedAt) > Date.parse(prior?.unresolvedSince ?? prior?.attemptedAt)))
+      result = retainUnresolvedHold(prior, result, identity, checkedAt);
+    reports.set(product.id, { ...identity, attemptedAt: checkedAt, ...result,
+      lastFormulaHash: result.hash ?? oldHash,
+      formulaChanged: result.formulaChanged === true || result.failureReason === "formula_hash_changed",
     });
   }
   const queue = [...byHost.values()].filter(group => group.length);
