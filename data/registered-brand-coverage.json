@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T19:56:51Z",
-  "baseCommit": "708f3a30181628d0490577e60403b86cdc73b9b5",
+  "updatedAt": "2026-12-06T21:43:23Z",
+  "baseCommit": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "비건이펙트",
+  "nextBrandKey": "비긴스바이정샘물",
   "counts": {
     "queue": 475,
-    "brandsChecked": 191,
+    "brandsChecked": 194,
     "brandsFullyCovered": 0,
-    "newCandidates": 11,
-    "pendingPublication": 0
+    "newCandidates": 3,
+    "pendingPublication": 3
   },
   "brands": {
     "비오투름": {
@@ -51007,7 +51007,12 @@
           "sourceUrl": "https://www.blivu.com/product/detail.html?product_no=45",
           "checkedAt": "2026-12-07",
           "status": "identity_pending",
-          "nextAction": "공식 판매처 동일 국내 본품 상세 확인."
+          "nextAction": "공식 판매처 동일 국내 본품 상세 확인.",
+          "alternateReview": {
+            "checkedAt": "2026-12-07",
+            "url": "https://www.hwahae.co.kr/products/2016999",
+            "observation": "50매 세럼 패드로 색인되나 판매처 단품 상세를 확인하지 못함."
+          }
         }
       ],
       "existingAndExcluded": {
@@ -51368,6 +51373,235 @@
           "mergeCommit": "708f3a30181628d0490577e60403b86cdc73b9b5",
           "validationRunId": 47693689692
         }
+      ]
+    },
+    "비건이펙트": {
+      "brand": "비건이펙트",
+      "aliases": [
+        "VEGANIFECT"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "기존 젤·폼 ID 유지. 오일의 허용 판매처 상품 상세와 버전 대조 대기.",
+        "toner": "올리브영 A000000224712 본품 60매/140ml 확인.",
+        "serum": "기존 올리브영 NMN 및 청보리 징크 ID 확인. 나머지 공식 목록 미확인.",
+        "moisturizer": "쿠팡 무화밤 포어 벨벳 크림 50g 단품 확인. 수분초는 직접 공개 판매 상세 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.veganifect.com/",
+          "status": "access_denied",
+          "scope": "공식 국내몰",
+          "checkedAt": "2026-12-07",
+          "observation": "국가별 접근 차단 안내를 확인. 이후 해당 공식 경로에 요청하지 않음."
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A003836",
+          "scope": "국내 브랜드관, 전체상품·스킨케어·클렌징",
+          "status": "partially_checked",
+          "checkedAt": "2026-12-07",
+          "observation": "공개 화면에 브랜드·카테고리만 로드되어 상품 목록의 마지막 페이지 미확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224712",
+          "scope": "토너 패드 상세",
+          "status": "detail_checked",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/7737785771",
+          "scope": "얼굴 크림 단품 상세",
+          "status": "detail_checked",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:913eeaed9ca885844c33c",
+          "name": "비건이펙트 청보리 퍼스트 라하 토너패드 60매",
+          "brand": "비건이펙트",
+          "brandAlias": "VEGANIFECT",
+          "category": "toner",
+          "volume": "140ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224712",
+          "sourceProductId": "A000000224712",
+          "source": "올리브영 상품 직접 확인. 옵션의 상품 ID·국내 배송 및 정면 이미지의 140ml·60매 라벨을 서로 대조.",
+          "stockStatus": "buyable",
+          "checkedAt": "2026-12-07",
+          "registration": "verified_pending_pr",
+          "discontinuedStatus": "not_observed"
+        },
+        {
+          "id": "listed:7bf949b9e66fe4caee885",
+          "name": "비건이펙트 리프팅 앤 밸런싱 무화밤 포어 벨벳 크림",
+          "brand": "비건이펙트",
+          "brandAlias": "VEGANIFECT",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.coupang.com/vp/products/7737785771",
+          "sourceProductId": "7737785771",
+          "source": "쿠팡 개별 페이지에서 얼굴용 페이셜크림 50g 1개, 국내 배송과 판매처 상품번호 확인. 조회 가능 자료의 판매 표시 기준.",
+          "stockStatus": "last_public_detail_buyable",
+          "checkedAt": "2026-12-07",
+          "registration": "verified_pending_pr",
+          "discontinuedStatus": "not_observed"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "클린 앤 글로우 청보리 라하 딥 클렌징오일",
+          "volume": "205ml",
+          "category": "cleanser",
+          "sourceProductId": "7507818792",
+          "sourceUrl": "https://www.coupang.com/vp/products/7507818792",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "이용 가능한 다른 국내 판매처의 정규 단품 상세와 올리브영 기획 본품을 대조. 쿠팡 직접 상세는 조회 불가."
+        },
+        {
+          "name": "클린 앤 글로우 수분초 크림",
+          "volume": "50g",
+          "category": "moisturizer",
+          "sourceProductId": "148050",
+          "sourceUrl": "https://www.glowpick.com/products/148050",
+          "checkedAt": "2026-12-07",
+          "status": "identity_pending",
+          "nextAction": "국내 판매처 상품 상세 확인."
+        }
+      ],
+      "unconfirmed": [
+        "공식 국내 전제품 및 사이트맵 마지막 페이지 미확인.",
+        "대체 판매처의 브랜드 전체 페이지 미확인."
+      ]
+    },
+    "비그린": {
+      "brand": "비그린",
+      "aliases": [
+        "VEGREEN"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 34는 기등록. 면세점 라이스 페이셜 워시 150ml의 일반 국내 유통 버전 확인 대기.",
+        "toner": "공식 11 기존 ID 유지.",
+        "serum": "공식 19·33 기존 ID 유지. 제조사 명의 쿠팡 네이처 뮤신 50ml 신규 확인.",
+        "moisturizer": "공식 18 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://vegreen.co.kr/product/list.html?cate_no=25",
+          "scope": "공식 전체",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 5,
+          "lastPageProof": "현재 페이지 1만 표시되거나 다음 페이지 링크 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://vegreen.co.kr/category/cleansing/46/",
+          "scope": "공식 세안제",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 1,
+          "lastPageProof": "현재 페이지 1만 표시되거나 다음 페이지 링크 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://vegreen.co.kr/category/toner/32/",
+          "scope": "공식 토너",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 1,
+          "lastPageProof": "현재 페이지 1만 표시되거나 다음 페이지 링크 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://vegreen.co.kr/category/serum/33/",
+          "scope": "공식 세럼",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 2,
+          "lastPageProof": "현재 페이지 1만 표시되거나 다음 페이지 링크 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://vegreen.co.kr/category/cream/42/",
+          "scope": "공식 크림",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 1,
+          "lastPageProof": "현재 페이지 1만 표시되거나 다음 페이지 링크 없음.",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://m.vegreen.co.kr/product/list_gallery.html?cate_no=25&sort_method=1",
+          "scope": "공식 모바일 목록",
+          "status": "last_page_checked",
+          "firstPage": 1,
+          "lastPage": 1,
+          "listedRows": 5,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://vegreen.co.kr/sitemap.xml",
+          "scope": "robots.txt에서 찾은 현재 사이트맵",
+          "status": "sitemap_checked",
+          "listedProducts": 5,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/8272604638",
+          "scope": "네이처 뮤신 50ml 상세",
+          "status": "detail_checked",
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:51e3f0c2ca98ac552d9e0",
+          "name": "비그린 무향 네이처 뮤신 세럼",
+          "brand": "비그린",
+          "brandAlias": "VEGREEN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.coupang.com/vp/products/8272604638",
+          "sourceProductId": "8272604638",
+          "source": "쿠팡 개별 상세에 국내 책임판매업체 땡큐네이처, 얼굴 세럼 50ml 본품 및 상품번호 표시. 공식 별도 제품인 무향 시카 세럼과 구분.",
+          "stockStatus": "last_public_detail_buyable",
+          "checkedAt": "2026-12-07",
+          "registration": "verified_pending_pr",
+          "discontinuedStatus": "not_observed"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "라이스 페이셜 워시 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "270878001198",
+          "sourceUrl": "https://www.ssgdfs.com/kr/goos/view/Vegreen/beauty/skincare/270878001198",
+          "checkedAt": "2026-12-07",
+          "status": "domestic_version_identity_pending",
+          "nextAction": "면세점 상세는 확인. 국내 공식몰 SKU 24의 404와 일반 국내 판매처 상세를 별도 대조."
+        },
+        {
+          "name": "스킨 베리어 영지 세럼·스킨 퓨리파잉 티트리 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceUrl": "https://greyd.app/shop",
+          "checkedAt": "2026-12-07",
+          "status": "domestic_version_identity_pending",
+          "nextAction": "검색 인덱스와 과거 목록에만 남은 두 제품의 국내 본품 상세·상품 ID 및 품절 여부 확인."
+        }
+      ],
+      "unconfirmed": [
+        "이전 모바일 목록에 보였으나 현행 공식 목록/사이트맵에서 빠진 제품은 단종 미확인. 대체 판매처 전체 목록은 미확인."
       ]
     }
   },
@@ -52171,14 +52405,14 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T19:56:51Z",
+      "checkedAt": "2026-12-06T21:43:23Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "aliasCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionDeploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
       "productionCommit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
       "productionState": "READY",
-      "latestSeenMain": "708f3a30181628d0490577e60403b86cdc73b9b5",
+      "latestSeenMain": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
       "slotStartedAt": "2026-12-06T19:15:00.000Z",
       "status": "minimum_six_hour_interval",
       "latestProductionRequest": {
@@ -52240,26 +52474,17 @@
       "nextEligibleAt": "2026-12-06T22:47:41.651Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "708f3a30181628d0490577e60403b86cdc73b9b5",
-        "runId": 47694477829,
-        "status": "in_progress",
-        "conclusion": null
+        "commit": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
+        "runId": 47701377895,
+        "status": "completed",
+        "conclusion": "success"
       },
       "latestValidatedMain": {
-        "commit": "285485ea82b47340d45bea3b90e2a55b1fcc339d",
-        "runId": 47688290027,
+        "commit": "8c0d788c0162c7b001a5c15eca1fa65a9d94b845",
+        "runId": 47701377895,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
-      },
-      "mergedSearchPr": {
-        "number": 661,
-        "head": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2",
-        "runId": 47693689692,
-        "conclusion": "success",
-        "build": "success",
-        "buildJobId": 146223613259,
-        "combinedTree": "f67032ca48aa142afee5d09af07f902ca95fabcd"
       },
       "knownFormulaActivationComparison": {
         "checkedAt": "2026-12-06T19:56:51Z",
@@ -52301,15 +52526,7 @@
       "pendingSearchRows": 19,
       "pendingFormulaChanges": true,
       "operatingFormulaLossFromCandidate": 0,
-      "postMergeProductionRecheck": {
-        "checkedAt": "2026-12-06T19:56:51Z",
-        "productionRequestAt": "2026-12-06T16:47:41.651Z",
-        "deploymentId": "dpl_CiHkgMSg2JdACHRfpJtGNv4xLh5h",
-        "commit": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-        "state": "READY",
-        "reason": "직전 운영 요청으로부터 6시간 경과 전.",
-        "nextEligibleAt": "2026-12-06T22:47:41.651Z"
-      }
+      "postMergeProductionRecheck": null
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -52465,51 +52682,21 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "블리브유",
-      "블리블리"
+      "비건이펙트",
+      "비그린"
     ],
     "revisitedBrands": [
-      "블랙몬스터"
+      "블리브유"
     ],
-    "revisitSources": [
-      {
-        "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000223927",
-        "scope": "블랙몬스터 쉐이빙 수분 밤 SKU 215",
-        "status": "domestic_public_product_detail_category_unconfirmed",
-        "observation": "올리브영 국내 개별 판매 상세를 확인했으나 얼굴 보습제와 면도 제품 용도 구분은 미확인.",
-        "checkedAt": "2026-12-07",
-        "newCandidates": 0
-      }
-    ],
-    "newCandidates": 11,
-    "eligibleCandidates": 11,
-    "identityPending": 4,
-    "pr": 661,
-    "prHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2",
-    "ciStatus": "passed_and_merged",
-    "merged": 11,
-    "production": 0,
-    "productionSearchVerifiedThisRun": 0,
-    "newlyMergedProductsVerifiedInProduction": 0,
-    "checkedQueueCommit": "708f3a30181628d0490577e60403b86cdc73b9b5",
-    "nextBrandKey": "비건이펙트",
-    "checkedPercent": 40.2,
-    "localSearchTestCount": 32,
-    "localBuild": "success",
-    "blockedSources": [
-      {
-        "url": "https://imvely.com/sitemap.xml",
-        "reason": "공개 응답이 HTML. 카테고리로 보완."
-      },
-      {
-        "url": "https://www.blivu.com/product/detail.html?product_no=45",
-        "reason": "사이트맵의 개별 상세에서 404."
-      }
-    ],
-    "validationRunId": 47693689692,
-    "mergedByPr": {
-      "661": 11
-    },
-    "lastMergeCommit": "708f3a30181628d0490577e60403b86cdc73b9b5"
+    "newCandidates": 3,
+    "eligibleCandidates": 3,
+    "mergedSearchCount": 0,
+    "productionSearchVerified": 0,
+    "registration": "evidence_checkpointed",
+    "resumePendingIds": [
+      "listed:913eeaed9ca885844c33c",
+      "listed:7bf949b9e66fe4caee885",
+      "listed:51e3f0c2ca98ac552d9e0"
+    ]
   }
 }
