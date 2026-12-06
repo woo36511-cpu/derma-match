@@ -6,6 +6,9 @@ on:
       - 'src/utils/catalogQualificationProposal.test.js'
       - 'src/utils/basicCareQualificationProposal.test.js'
       - 'src/utils/basicCareApprovedOptions.js'
+      - 'src/utils/basicCareEvidenceFacts.js'
+      - 'src/utils/basicCareEvidenceFacts.test.js'
+      - 'src/data/basicCareAlternateEvidence.json'
       - 'src/utils/basicCareSlotPolicy.js'
       - 'src/utils/qualificationAvailabilityBlocked.js'
       - 'src/data/basicCareRecommendationApprovals.json'
@@ -48,6 +51,8 @@ jobs:
           CI: 'true'
           QUALIFICATION_PROPOSAL_PATH: ${{ runner.temp }}/qualification-proposal.json
         run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/catalogQualificationProposal.test.js
+      - name: Check alternate source provenance contract
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/basicCareEvidenceFacts.test.js
       - name: Build and check basic-care append-only proposal
         env:
           CI: 'true'
