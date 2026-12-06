@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:41:34Z",
-  "baseCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+  "updatedAt": "2026-12-06T03:45:09Z",
+  "baseCommit": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "반코르",
+  "nextBrandKey": "베리홉",
   "counts": {
     "queue": 475,
-    "brandsChecked": 170,
+    "brandsChecked": 172,
     "brandsFullyCovered": 0,
-    "newCandidates": 17,
-    "pendingPublication": 0
+    "newCandidates": 10,
+    "pendingPublication": 10
   },
   "brands": {
     "비오투름": {
@@ -41238,6 +41238,17 @@
               "observed": "공개 상세에서 잡티씨 톤업 앰플패드 210g·80매 판매번호 1000572140062 확인. 올리브영 상세 용량과 버전 일치 근거는 미확인."
             }
           ]
+        },
+        {
+          "sourceProductId": "BO00084187",
+          "name": "미샤 비폴렌 리뉴 앰풀 스킨",
+          "volume": "150ml",
+          "category": "toner",
+          "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00084187",
+          "sourceCategoryUrl": "https://www.ableshop.kr/product/goods/main?disCateId=20000125",
+          "checkedAt": "2026-12-06",
+          "status": "single_pack_version_held",
+          "reason": "공개 상세 상품 ID와 150mL 이름을 확인했으나 카테고리 1+1 표기와 현재 단품 판매 판본 추가 확인 필요."
         }
       ],
       "unconfirmed": [
@@ -46537,20 +46548,550 @@
           "mergeCommit": "50add32ea9f1d74304235771de64da2e34702d39"
         }
       ]
+    },
+    "반코르": {
+      "brand": "반코르",
+      "aliases": [
+        "반코르",
+        "VANCOR"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06T03:45:09Z",
+      "publication": {
+        "pr": 622,
+        "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53",
+        "status": "open_ci_pending",
+        "checkedBase": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
+        "localSearchTestCount": 13,
+        "localBuild": "passed",
+        "workflowRunId": 47604695964
+      },
+      "categories": {
+        "cleanser": {
+          "status": "official_last_page_checked",
+          "newCandidates": 1
+        },
+        "toner": {
+          "status": "official_last_page_checked",
+          "newCandidates": 1
+        },
+        "serum": {
+          "status": "official_last_page_checked",
+          "newCandidates": 1
+        },
+        "moisturizer": {
+          "status": "official_last_page_checked",
+          "newCandidates": 1
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=24",
+          "scope": "전체상품",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listedPerPage": [
+            16,
+            5
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=29",
+          "scope": "전체상품 양쪽 경로",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listedPerPage": [
+            16,
+            5
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=25",
+          "scope": "제품 유형별",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listedPerPage": [
+            16,
+            5
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=32",
+          "scope": "토너·세럼",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=62",
+          "scope": "로션·크림",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            3
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=61",
+          "scope": "헤어·바디·클렌징에서 얼굴용만 확인",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            7
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/product/list.html?cate_no=72",
+          "scope": "피부 고민별 추가 경로",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            12
+          ]
+        },
+        {
+          "url": "https://vancor.co.kr/sitemap.xml",
+          "status": "not_published_404",
+          "httpStatus": 404
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A015094",
+          "status": "public_brand_view_dynamic_last_page_unconfirmed"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:93243d112130e67a098c7985",
+        "listed:c1ee45440edc88e820a20a96",
+        "listed:19cb3b4ac1b3d2f78e84af81",
+        "listed:cdd01649ab1a164db5c3766c",
+        "listed:ee9fd1bdb045349973cb9f92",
+        "listed:9d0f4d03e5f539e181d83698"
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "id": "listed:93243d112130e67a098c7985",
+          "sourceProductId": "139",
+          "sourceUrl": "https://vancor.co.kr/product/detail.html?product_no=139",
+          "evidenceUrl": "https://vancor.co.kr/web/detail/bakuchiol/261117/product-2.jpg",
+          "status": "formula_version_needs_review",
+          "registration": "existing_search",
+          "market": "KR",
+          "checkedAt": "2026-12-06",
+          "observation": "공식 139 현재 이미지 바쿠치올 4,950ppm, 검색 원 출처 올리브영 5000ppm 표기. 동일 국내 처방 또는 표시 기준 차이 미확인."
+        }
+      ],
+      "identityPending": [
+        {
+          "sourceProductId": "139",
+          "sourceUrl": "https://vancor.co.kr/product/detail.html?product_no=139",
+          "existingLookupId": "listed:93243d112130e67a098c7985",
+          "reason": "공식몰 표기 4,950ppm과 올리브영 상품명 5,000ppm. 표기 반올림인지 국내 판본이 다른지 확인 전 동일·신규 판정 보류."
+        },
+        {
+          "sourceProductId": "161",
+          "sourceUrl": "https://vancor.co.kr/product/detail.html?product_no=161",
+          "existingLookupId": "listed:c1ee45440edc88e820a20a96",
+          "reason": "공식 40mL와 기존 Ollyoung 30mL가 같은 상품군이다. 공식 1+1 과거 표시와 별개 단품 판본을 추가 대조."
+        },
+        {
+          "sourceProductId": "258",
+          "sourceUrl": "https://vancor.co.kr/product/detail.html?product_no=258",
+          "volume": "100ml",
+          "reason": "모이스트 바하겔의 얼굴 보습젤인지 국소 각질 관리인지 상세 용도와 기획 본품 확인 후 분류."
+        }
+      ],
+      "existingAndExcludedSourceRows": [
+        [
+          "135",
+          "닥터 세라마이드 토너 150mL"
+        ],
+        [
+          "143",
+          "덱스판테놀 장벽 크림 60mL"
+        ],
+        [
+          "158",
+          "닥터 스쿠알란 속보습 앰플 50mL"
+        ],
+        [
+          "255",
+          "닥터 세라마이드 크림 60mL"
+        ],
+        [
+          "257",
+          "159와 같은 상품 고시인 회원 특가"
+        ]
+      ],
+      "unconfirmedScope": [
+        "VANCOR 사이트맵 404 및 독립 판매처 마지막 페이지 미확인. 공식 라인·피부 고민별 변형 목록의 배타적 상품 및 공식 스마트스토어 범위 추가 대조."
+      ],
+      "candidates": [
+        {
+          "id": "listed:32e4939cba070194e9932302",
+          "name": "반코르 오레가노 토너 모이스트",
+          "brand": "반코르",
+          "brandAlias": "VANCOR",
+          "category": "toner",
+          "volume": "150ml",
+          "listingUrl": "https://vancor.co.kr/product/detail.html?product_no=9",
+          "sourceProductId": "9",
+          "identityEvidenceUrl": "https://cafe24.poxo.com/ec01/maskofzo009/PqYAeXr9cC3ewV7j5+hciyZbW3dDelDe6M7g+CLcNkSP071moaWb10AXrDRWwCv9RE5vLLlIshZ7mnLV3TInQQ==/_/web/detail/moist/toner/250627/product.jpg",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:bd1cc46deaec8e5d6d6a3024",
+          "name": "반코르 오레가노 수분로션 모이스트",
+          "brand": "반코르",
+          "brandAlias": "VANCOR",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://vancor.co.kr/product/detail.html?product_no=10",
+          "sourceProductId": "10",
+          "identityEvidenceUrl": "https://cafe24.poxo.com/ec01/maskofzo009/PqYAeXr9cC3ewV7j5+hciyZbW3dDelDe6M7g+CLcNkSP071moaWb10AXrDRWwCv9RE5vLLlIshZ7mnLV3TInQQ==/_/web/detail/moist/lotion/250627/product.jpg",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:9f67cb9c71b507430280c369",
+          "name": "반코르 아크네 바하 폼 클렌저 닥터",
+          "brand": "반코르",
+          "brandAlias": "VANCOR",
+          "category": "cleanser",
+          "volume": "120ml",
+          "listingUrl": "https://vancor.co.kr/product/detail.html?product_no=94",
+          "sourceProductId": "94",
+          "identityEvidenceUrl": "https://cafe24.poxo.com/ec01/maskofzo009/PqYAeXr9cC3ewV7j5+hciyZbW3dDelDe6M7g+CLcNkSP071moaWb10AXrDRWwCv9RE5vLLlIshZ7mnLV3TInQQ==/_/web/detail/dr/dr_acne_foamcleanser/250214/product-1.jpg",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:9614590bd7eee89f5ebe5312",
+          "name": "반코르 아몬드 발효 윤광 세럼",
+          "brand": "반코르",
+          "brandAlias": "VANCOR",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://vancor.co.kr/product/detail.html?product_no=159",
+          "sourceProductId": "159",
+          "identityEvidenceUrl": "https://cafe24.poxo.com/ec01/maskofzo009/PqYAeXr9cC3ewV7j5+hciyZbW3dDelDe6M7g+CLcNkSP071moaWb10AXrDRWwCv9RE5vLLlIshZ7mnLV3TInQQ==/_/web/detail/almond/260918/product.jpg",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        }
+      ]
+    },
+    "배드스킨": {
+      "brand": "배드스킨",
+      "aliases": [
+        "배드스킨",
+        "BADSKIN",
+        "BAD SKIN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-06T03:45:09Z",
+      "publication": {
+        "pr": 622,
+        "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53",
+        "status": "open_ci_pending",
+        "checkedBase": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
+        "localSearchTestCount": 13,
+        "localBuild": "passed",
+        "workflowRunId": 47604695964
+      },
+      "categories": {
+        "cleanser": {
+          "status": "official_last_page_checked",
+          "newCandidates": 2
+        },
+        "toner": {
+          "status": "official_last_page_checked",
+          "newCandidates": 0
+        },
+        "serum": {
+          "status": "official_last_page_checked",
+          "newCandidates": 2
+        },
+        "moisturizer": {
+          "status": "official_last_page_checked",
+          "newCandidates": 2
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.badskin.co.kr/product/list.html?cate_no=59",
+          "scope": "전체상품",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listedPerPage": [
+            12,
+            5
+          ]
+        },
+        {
+          "url": "https://www.badskin.co.kr/category/shop/45/",
+          "scope": "전체상품 SHOP",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listedPerPage": [
+            12,
+            5
+          ]
+        },
+        {
+          "url": "https://www.badskin.co.kr/product/list.html?cate_no=47",
+          "scope": "토너·앰플·세럼",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            5
+          ]
+        },
+        {
+          "url": "https://www.badskin.co.kr/product/list.html?cate_no=48",
+          "scope": "크림",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            4
+          ]
+        },
+        {
+          "url": "https://www.badskin.co.kr/product/list.html?cate_no=49",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedPerPage": [
+            2
+          ]
+        },
+        {
+          "url": "https://www.badskin.co.kr/sitemap.xml",
+          "status": "public_sitemap_checked",
+          "locations": 30
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003582",
+          "status": "public_brand_view_dynamic_last_page_unconfirmed"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:e1ae31fe8287322bb0dd1fe0",
+        "listed:019ba15d23b5af2100ac7e7a",
+        "listed:3ccc6033005e10a922ac4969",
+        "listed:8159d87b5fdec69f806ffa38"
+      ],
+      "ingredientReviewHandoffs": [],
+      "identityPending": [],
+      "existingAndExcludedSourceRows": [
+        [
+          "20",
+          "기존 400mL 기획 검색에 동일 본품 포함"
+        ],
+        [
+          "23",
+          "기존 하이리프팅 크림 100mL"
+        ],
+        [
+          "28",
+          "기존 스파 토너 500mL"
+        ],
+        [
+          "121",
+          "눈가 전용 90mL로 얼굴 보습제 범위 제외"
+        ]
+      ],
+      "unconfirmedScope": [
+        "올리브영 브랜드 목록의 동적 마지막 페이지 및 공식몰 외 국내 판매 범위 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:b05053fa2ad9b862f229c6ea",
+          "name": "배드스킨 히알루로닉 수딩 크림",
+          "brand": "배드스킨",
+          "brandAlias": "BADSKIN",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.badskin.co.kr/product/detail.html?product_no=128",
+          "sourceProductId": "128",
+          "identityEvidenceUrl": "https://badskin0330.diskn.com/J7ONIVTlyS",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:b5f0f6e93a575d3d2c81e9d9",
+          "name": "배드스킨 밀크필 아하 나이트 세럼",
+          "brand": "배드스킨",
+          "brandAlias": "BADSKIN",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.badskin.co.kr/product/detail.html?product_no=130",
+          "sourceProductId": "130",
+          "identityEvidenceUrl": "https://badskin0330.diskn.com/E7Tohp1xOp",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:25028040a30970fbd16c3124",
+          "name": "배드스킨 우유 폭탄 지우개",
+          "brand": "배드스킨",
+          "brandAlias": "BADSKIN",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://www.badskin.co.kr/product/detail.html?product_no=131",
+          "sourceProductId": "131",
+          "identityEvidenceUrl": "https://badskin0330.diskn.com/h7V6LTG2rY",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:904e553c2accc5d323e33483",
+          "name": "배드스킨 아르테미시아 릴리프 모이스처 크림",
+          "brand": "배드스킨",
+          "brandAlias": "BADSKIN",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "listingUrl": "https://www.badskin.co.kr/product/detail.html?product_no=133",
+          "sourceProductId": "133",
+          "identityEvidenceUrl": "https://badskin0330.diskn.com/R7TNK5rucE",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:2beb4805aeeb655401749e96",
+          "name": "배드스킨 아르테미시아 페이스트 폼 클렌저",
+          "brand": "배드스킨",
+          "brandAlias": "BADSKIN",
+          "category": "cleanser",
+          "volume": "100ml",
+          "listingUrl": "https://www.badskin.co.kr/product/detail.html?product_no=134",
+          "sourceProductId": "134",
+          "identityEvidenceUrl": "https://badskin0330.diskn.com/H81szYZLN1",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        },
+        {
+          "id": "listed:dd4bbf3568ea26227bf83887",
+          "name": "배드스킨 콜라겐 3X 액티브 캡슐 앰플",
+          "brand": "배드스킨",
+          "brandAlias": "BADSKIN",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.badskin.co.kr/product/detail.html?product_no=151",
+          "sourceProductId": "151",
+          "identityEvidenceUrl": "https://badskin0330.diskn.com/n8d8LjcdOg",
+          "checkedAt": "2026-12-06",
+          "stockStatus": "public_domestic_single_listing",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 622,
+          "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-05T17:47:08.000Z",
+    "checkedAt": "2026-12-06T03:45:09Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
     "mainCommit": "50add32ea9f1d74304235771de64da2e34702d39",
-    "newlyMerged": 17,
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "deferred_vercel_quota_and_latest_main_formula_impact",
-    "newPr": 617,
-    "newPrHead": "9a88a91b9dc3a3e0b764cbf3cf876207568aa9d7",
-    "newPrStatus": "merged_main_verified",
-    "newlySubmitted": 7,
+    "newPr": 622,
+    "newPrHead": "a6246ce1ef7497f1888f967ae845daf03c691d53",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": 10,
     "latestReadyProductionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "latestReadyProductionAt": "2026-12-05T02:52:26.452Z",
     "otherPendingPrs": [],
@@ -47080,7 +47621,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T02:41:34Z",
+    "lastProductionRequestCheckAt": "2026-12-06T03:45:09Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "969e85f93207988ee590502eda89a97fcc530143",
@@ -47112,11 +47653,11 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T02:41:34Z",
+      "checkedAt": "2026-12-06T03:45:09Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "50add32ea9f1d74304235771de64da2e34702d39",
+      "latestSeenMain": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
       "nextEligibleAt": "2026-12-06T09:45:17.257Z",
       "slotStartedAt": "2026-12-06T01:15:00.000Z",
       "status": "quota_wait_no_request",
@@ -47155,12 +47696,20 @@
       "requestCreatedThisBatch": false,
       "postMergeQuotaCheck": "request_deferred",
       "latestValidatedMain": {
-        "commit": "49e169b7de3872f221fb5121b9e37bb0329d392c",
-        "runId": 47595226838,
+        "commit": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
+        "runId": 47602963032,
         "regression": "success",
         "build": "success",
         "operatingActiveFormulasMissing": 120,
         "newAbsentVsPreviousComparison": 0
+      },
+      "latestVerifiedFallback": {
+        "commit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "runId": 47538765138,
+        "regression": "success",
+        "build": "success",
+        "firstParentContainsProductionCommit": true,
+        "operatingActiveFormulasMissing": 0
       }
     }
   },
@@ -47170,40 +47719,44 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "바이오힐보",
-      "바이유어"
+      "반코르",
+      "배드스킨"
     ],
     "revisitedBrands": [
       "비오투름",
       "미닉",
       "미샤"
     ],
-    "newCandidates": 17,
-    "eligibleCandidates": 17,
-    "pr": 617,
-    "prHead": "89733696dddd678790d7c727fabe5891ff0f75ba",
-    "ciStatus": "completed_success",
-    "merged": 17,
+    "newCandidates": 10,
+    "eligibleCandidates": 10,
+    "identityPending": 4,
+    "pr": 622,
+    "prHead": "a6246ce1ef7497f1888f967ae845daf03c691d53",
+    "ciStatus": "pending",
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "반코르",
-    "checkedPercent": 35.8,
-    "checkedQueueCommit": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
-    "localSearchTestCount": 54,
+    "nextBrandKey": "베리홉",
+    "checkedPercent": 36.2,
+    "checkedQueueCommit": "99ef4c84e9a07d98c190a19c8fd58df59ffee88c",
+    "localSearchTestCount": 13,
     "blockedSources": [
       {
-        "url": "https://byur.com/sitemap.xml",
-        "status": "public_xml_points_only_to_demo_store"
+        "url": "https://vancor.co.kr/sitemap.xml",
+        "status": "http_404"
       },
       {
-        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000897",
-        "status": "last_dynamic_page_unconfirmed"
+        "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A015094",
+        "status": "dynamic_last_page_unconfirmed"
+      },
+      {
+        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003582",
+        "status": "dynamic_last_page_unconfirmed"
       }
     ],
     "revisitNotes": [
-      "비오투름 Face Care 공개 5행 기존 유지",
-      "미닉 공식 스킨케어 1페이지와 200mL 본품 대조. 30mL 독립 판매 근거 미확인",
-      "미샤 SSG 공개 인덱스의 묶음·범위 밖 제외, 새 단품 미확인"
-    ],
-    "mainMerge": "50add32ea9f1d74304235771de64da2e34702d39"
+      "비오투름 모바일 Face Care 공개 3행 직접 확인. 기존 데스크톱 5행 기록 유지하며 차분을 단종이나 누락으로 집계하지 않음.",
+      "미닉 공식 60 스킨케어 실제 1페이지에서 7행 확인. 30mL는 무신사 외 국내 정규 단품 확인 근거 미확보.",
+      "미샤 에이블샵 토너 카테고리와 개별 상세, SSG 브랜드 공개 조회 및 올리브영 브랜드 확인. 150mL 1건 단품 판본 대기."
+    ]
   }
 }
