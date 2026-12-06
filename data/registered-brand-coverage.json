@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:52:25Z",
-  "baseCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+  "updatedAt": "2026-12-06T10:44:27Z",
+  "baseCommit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "보나쥬르",
+  "nextBrandKey": "불독",
   "counts": {
     "queue": 475,
-    "brandsChecked": 178,
+    "brandsChecked": 179,
     "brandsFullyCovered": 0,
-    "newCandidates": 4,
-    "pendingPublication": 0
+    "newCandidates": 1,
+    "pendingPublication": 1
   },
   "brands": {
     "비오투름": {
@@ -48907,20 +48907,195 @@
         "buildJobId": 146036509935,
         "build": "success"
       }
+    },
+    "보나쥬르": {
+      "brand": "보나쥬르",
+      "aliases": [
+        "BONAJOUR"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-06T10:44:27Z",
+      "categories": {
+        "cleanser": "공개 클렌징 카테고리의 본품 5건 기존 ID 확인.",
+        "toner": "공개 토너/패드의 대상 4건 기존 ID 확인.",
+        "serum": "세럼/앰플 2페이지 모두 대조. 유자 비타 스킨 부스터 100ml 공식 단품 후보 1건.",
+        "moisturizer": "크림/로션 2페이지 모두 대조. 기존 단품 이후 새 후보 없음."
+      },
+      "sources": [
+        {
+          "url": "https://www.bonajour.com/product/list.html?cate_no=331",
+          "scope": "전제품",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 6,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            11
+          ]
+        },
+        {
+          "url": "https://www.bonajour.com/product/list.html?cate_no=337",
+          "scope": "품목별 상위 목록",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 5,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "listedPerPage": [
+            20,
+            20,
+            20,
+            20,
+            2
+          ]
+        },
+        {
+          "url": "https://www.bonajour.com/product/list.html?cate_no=338",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://www.bonajour.com/product/list.html?cate_no=340",
+          "scope": "토너/패드",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "listedPerPage": [
+            8
+          ]
+        },
+        {
+          "url": "https://www.bonajour.com/product/list.html?cate_no=342",
+          "scope": "세럼/앰플",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            6
+          ]
+        },
+        {
+          "url": "https://www.bonajour.com/product/list.html?cate_no=344",
+          "scope": "크림/로션",
+          "status": "last_page_checked",
+          "httpStatus": 200,
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedPerPage": [
+            20,
+            1
+          ]
+        },
+        {
+          "url": "https://www.bonajour.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "checked",
+          "httpStatus": 200,
+          "productUrls": 117,
+          "exclusiveObservedUrls": 6,
+          "exclusiveResults": "첫구매 동일본품, 증정 체험품 또는 이미지 행."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003788",
+          "scope": "국내 올리브영 브랜드관",
+          "status": "partial",
+          "httpStatus": 200,
+          "lastPage": null,
+          "directObservedGoods": [
+            "A000000162589",
+            "A000000258379"
+          ],
+          "unconfirmed": "공개 응답의 추천상품 2개는 검색 등록 본품과 같음. 동적 전체 목록의 마지막 페이지 미확인."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 동적 전체 목록의 마지막 페이지 및 다른 국내 유통처 범위 미확인."
+      ],
+      "existingAndExcluded": [
+        {
+          "sourceProductId": "811",
+          "reason": "첫구매 혜택 SKU이고 766과 동일한 100ml 본품."
+        },
+        {
+          "sourceProductId": "790",
+          "reason": "기존 91의 첫구매 혜택 SKU."
+        },
+        {
+          "sourceProductId": "861",
+          "reason": "기존 453의 첫구매 혜택 SKU."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:8f0fe71f510aea63f4bbb5",
+          "name": "보나쥬르 유자 비타 스킨 부스터",
+          "brand": "보나쥬르",
+          "brandAlias": "BONAJOUR",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://www.bonajour.com/product/detail.html?product_no=766",
+          "sourceProductId": "766",
+          "identityEvidenceUrl": "https://www.bonajour.com/product/detail.html?product_no=766",
+          "catalogCategoryUrl": "https://www.bonajour.com/product/list.html?cate_no=342",
+          "stockStatus": "official_domestic_single_in_stock",
+          "checkedAt": "2026-12-06",
+          "discontinuedStatus": "not_observed",
+          "registration": "awaiting_ci",
+          "pr": 645,
+          "prHead": "9d5c85aeef77de42a4f55522086653fe76048420"
+        }
+      ],
+      "comparisonPending": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T09:52:25Z",
+    "checkedAt": "2026-12-06T10:44:27Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
-    "newlyMerged": 7,
+    "mainCommit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
+    "newlyMerged": 0,
     "productionVerified": 1,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 643,
-    "newPrHead": "48fe9100556d6c127561009e02122ef89e1ec815",
-    "newPrStatus": "passed_and_merged",
-    "newlySubmitted": 4,
+    "newPr": 645,
+    "newPrHead": "9d5c85aeef77de42a4f55522086653fe76048420",
+    "newPrStatus": "awaiting_ci",
+    "newlySubmitted": 1,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
     "otherPendingPrs": [],
@@ -49448,7 +49623,7 @@
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-05T15:45:17.257Z",
-    "newProductionRequested": true,
+    "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": {
@@ -49502,7 +49677,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-06T05:39:25Z",
-    "productionSearchVerifiedThisRun": 1,
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
       "runId": 47635364428,
@@ -49518,7 +49693,7 @@
       "rawSearchCatalogIdsAddedSinceProduction": 76,
       "operatingActiveFormulasMissing": 0
     },
-    "requestCreatedThisBatch": true,
+    "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-06T09:52:25Z",
       "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
@@ -49552,14 +49727,14 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T09:52:25Z",
+      "checkedAt": "2026-12-06T10:44:27Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+      "latestSeenMain": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "ready_alias_verified_next_request_ineligible",
+      "status": "same_operating_window_and_six_hour_wait",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49582,8 +49757,8 @@
       },
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "productionSearchVerifiedThisRun": 1,
-      "requestCreatedThisBatch": true,
+      "productionSearchVerifiedThisRun": 0,
+      "requestCreatedThisBatch": false,
       "postMergeQuotaCheck": "one request already created in current 6-hour slot",
       "latestValidatedMain": {
         "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
@@ -49601,10 +49776,10 @@
       },
       "currentOperationsWindowStart": "2026-12-06T07:15:00.000Z",
       "latestMainCi": {
-        "commit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+        "commit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
         "runId": 47635364428,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       "mergedSearchPr": {
         "number": 639,
@@ -49673,17 +49848,19 @@
           "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
           "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인."
         }
-      }
+      },
+      "oldQuotaFailureSupersededByReadyDeployment": true,
+      "activeProductionGapStill": 123
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T09:52:25Z",
+      "checkedAt": "2026-12-06T10:44:27Z",
       "alias": "dearsince.vercel.app",
       "productionDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "productionCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "latestSeenMain": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+      "latestSeenMain": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "ready_alias_verified_next_request_ineligible",
+      "status": "same_operating_window_and_six_hour_wait",
       "exactEarlierMainWorkflow": {
         "commit": "16e67ebbbf40eda19dd149db496764eff423c802",
         "runId": 47578923705,
@@ -49706,8 +49883,8 @@
       },
       "aliasDeploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
       "aliasCommit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
-      "productionSearchVerifiedThisRun": 1,
-      "requestCreatedThisBatch": true,
+      "productionSearchVerifiedThisRun": 0,
+      "requestCreatedThisBatch": false,
       "postMergeQuotaCheck": "one request already created in current 6-hour slot",
       "latestValidatedMain": {
         "commit": "6a147e806cdbe450e25142ff37eb64187bc9baa2",
@@ -49725,10 +49902,10 @@
       },
       "currentOperationsWindowStart": "2026-12-06T07:15:00.000Z",
       "latestMainCi": {
-        "commit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+        "commit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
         "runId": 47635364428,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       "mergedSearchPr": {
         "number": 639,
@@ -49797,7 +49974,9 @@
           "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
           "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인."
         }
-      }
+      },
+      "oldQuotaFailureSupersededByReadyDeployment": true,
+      "activeProductionGapStill": 123
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -49839,34 +50018,35 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "보나메두사"
+      "보나쥬르"
     ],
     "revisitedBrands": [
       "비오투름",
-      "미닉",
-      "미샤"
+      "미닉"
     ],
-    "newCandidates": 4,
-    "eligibleCandidates": 4,
-    "identityPending": 6,
-    "pr": 643,
-    "ciStatus": "passed_and_merged",
-    "merged": 7,
-    "mergedByPr": {
-      "641": 3,
-      "643": 4
-    },
-    "production": 1,
-    "nextBrandKey": "보나쥬르",
-    "checkedPercent": 37.5,
-    "checkedQueueCommit": "08217c435e2c7bd22a6573cf482b2ee4fc94d6df",
+    "newCandidates": 1,
+    "eligibleCandidates": 1,
+    "identityPending": 0,
+    "pr": 645,
+    "ciStatus": "awaiting_ci",
+    "merged": 0,
+    "mergedByPr": {},
+    "production": 0,
+    "nextBrandKey": "불독",
+    "checkedPercent": 37.7,
+    "checkedQueueCommit": "bdddf722a5a66313ab54df05ad97f06dc819cf25",
     "blockedSources": [
       {
-        "url": "https://www.bonamedusa.com/sitemap.xml",
-        "scope": "공개 사이트맵",
-        "status": "not_found",
-        "httpStatus": 404,
-        "lastPage": null
+        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003788",
+        "scope": "국내 올리브영 브랜드관",
+        "status": "partial",
+        "httpStatus": 200,
+        "lastPage": null,
+        "directObservedGoods": [
+          "A000000162589",
+          "A000000258379"
+        ],
+        "unconfirmed": "공개 응답의 추천상품 2개는 검색 등록 본품과 같음. 동적 전체 목록의 마지막 페이지 미확인."
       }
     ],
     "localSearchTestCount": 11,
