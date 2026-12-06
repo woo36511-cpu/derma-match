@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T05:46:07Z",
-  "catalogCommit": "4deacb021a5778d39134d67223f754e2cacdb274",
+  "updatedAt": "2026-12-06T05:56:25Z",
+  "catalogCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:ariul:527",
   "nextLookupIds": [
@@ -445,9 +445,12 @@
       "sourceUrl": "https://ariul.co.kr/product/%EC%84%B8%EB%B8%90%EB%8D%B0%EC%9D%B4%EC%A6%88-%EC%8B%9C%EC%B9%B4-%ED%8C%90%ED%85%8C%EB%86%80-%EC%B9%B4%EB%B0%8D-%ED%8C%A8%EB%93%9C-100%EB%A7%A4/511/",
       "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000338177950",
       "market": "KR",
-      "reason": "동일 100매로 판매된 과거 비파이브 고시의 판테놀 함량이 현행 카밍 패드와 연결되지 않았고 공식 페이지에는 현재 내용물 중량과 전체 고시가 없다.",
-      "nextAction": "100매 현재 포장 뒷면에서 제조판본·내용물·판테놀 표기와 전체 전성분을 확인한다.",
-      "checkedAt": "2026-12-06T05:46:07Z"
+      "reason": "공식명과 같은 국내 판매처는 100매·135mL와 전체 고시를 제공한다. 이전 비파이브 100매 고시는 성분 순서가 달라 공식 511의 출고 판본과 연결할 근거를 추가 확인해야 한다.",
+      "nextAction": "국내 100매·135mL 포장 또는 책임판매업자 확인으로 두 고시의 판본을 구분한다. 일치 시 기존 100매 검색을 보존하면서 중량·부피를 연결한다.",
+      "checkedAt": "2026-12-06T05:56:25Z",
+      "additionalEvidenceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000788976272&salestrNo=6005&siteNo=6004",
+      "candidateVolume": "135ml",
+      "officialEmbeddedAssetStatus": "redirected_to_error_page"
     },
     {
       "id": "lookup:ariul:518",
@@ -460,7 +463,9 @@
       "market": "KR",
       "reason": "동일 180mL 고시에 글리이신이라는 비표준 표기가 있고 전체 고시를 다른 공식 원문에서 재확인하지 못했다.",
       "nextAction": "국내 판매 포장 뒷면이나 책임판매업자의 전성분 고시에서 해당 표기와 순서를 재검증한다.",
-      "checkedAt": "2026-12-06T05:46:07Z"
+      "checkedAt": "2026-12-06T05:56:25Z",
+      "additionalEvidenceUrl": "https://www.kurly.com/goods/1001138652",
+      "officialEmbeddedAssetStatus": "redirected_to_error_page"
     }
   ],
   "records": [
@@ -17839,10 +17844,12 @@
       "version": "국내 50ml 본품",
       "status": "verified_official_disclosure",
       "evidenceSourceType": "domestic_retail_statutory_declaration_matching_official_sku",
-      "publication": "pull_request_ci_pending",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/629",
       "prHead": "5bb6e44c70a437711820c5a211d610ac7edaa554",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
+      "ciRunId": 47614616343
     },
     {
       "sku": "526",
@@ -17905,10 +17912,12 @@
       "version": "국내 120ml 본품",
       "status": "verified_official_disclosure",
       "evidenceSourceType": "domestic_retail_statutory_declaration_matching_official_sku",
-      "publication": "pull_request_ci_pending",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/629",
       "prHead": "5bb6e44c70a437711820c5a211d610ac7edaa554",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
+      "ciRunId": 47614616343
     },
     {
       "sku": "527",
@@ -17989,19 +17998,21 @@
       "version": "국내 60ml 본품",
       "status": "verified_official_disclosure",
       "evidenceSourceType": "domestic_retail_statutory_declaration_matching_official_sku",
-      "publication": "pull_request_ci_pending",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/629",
       "prHead": "5bb6e44c70a437711820c5a211d610ac7edaa554",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
+      "ciRunId": 47614616343
     }
   ],
   "counts": {
     "searchEligible": 8368,
-    "verifiedInMain": 333,
-    "pendingInMain": 8035,
+    "verifiedInMain": 336,
+    "pendingInMain": 8032,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "4deacb021a5778d39134d67223f754e2cacdb274",
+  "catalogCountCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
   "lastBatch": {
     "newVerified": 3,
     "reused": 0,
@@ -18016,8 +18027,8 @@
       "lookup:ariul:526",
       "lookup:ariul:527"
     ],
-    "publication": "pull_request_ci_pending",
-    "actualMerge": false,
+    "publication": "merged_and_main_verified",
+    "actualMerge": true,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/629",
     "prHead": "5bb6e44c70a437711820c5a211d610ac7edaa554",
     "baseCommit": "4deacb021a5778d39134d67223f754e2cacdb274",
@@ -18033,10 +18044,21 @@
       "localReplayBefore": 270,
       "localReplayAfter": 240,
       "localReplayExistingReviewOnly": 30,
-      "status": "pending"
-    }
+      "status": "success",
+      "regressionRunId": 47614616343,
+      "publicationReplayRunId": 47614616349,
+      "publicationReplayJobId": 145971803600,
+      "publicationReplayConclusion": "success",
+      "currentReplaySourceRunId": 47609090522,
+      "currentReplayBefore": 270,
+      "currentReplayAfter": 240,
+      "currentReplayExistingReviewOnly": 30,
+      "productionBuild": "success",
+      "localExactMergedMainTests": 256
+    },
+    "mergeCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82"
   },
-  "mergeCommit": "4deacb021a5778d39134d67223f754e2cacdb274",
+  "mergeCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
   "outOfScopeLookupIds": [
     {
@@ -20468,25 +20490,7 @@
       }
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/629",
-    "prHead": "5bb6e44c70a437711820c5a211d610ac7edaa554",
-    "baseCommit": "4deacb021a5778d39134d67223f754e2cacdb274",
-    "lookupIds": [
-      "lookup:ariul:525",
-      "lookup:ariul:526",
-      "lookup:ariul:527"
-    ],
-    "status": "pull_request_ci_pending",
-    "ci": {
-      "localSearchAndFormulaTests": 255,
-      "localReplaySourceRunId": 47609090522,
-      "localReplayBefore": 270,
-      "localReplayAfter": 240,
-      "localReplayExistingReviewOnly": 30,
-      "status": "pending"
-    }
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -20496,7 +20500,9 @@
     "productionCatalogCount": 8231,
     "aliasRecheckedAt": "2026-12-05T04:52:43.000Z"
   },
-  "priorityRecheckLookupIds": [],
+  "priorityRecheckLookupIds": [
+    "lookup:ariul:511"
+  ],
   "lastRecheckedLookupId": "lookup:ariul:388",
   "countByCategory": {
     "cleanser": {
@@ -20509,11 +20515,11 @@
     },
     "serum": {
       "eligible": 2424,
-      "verified": 78
+      "verified": 79
     },
     "moisturizer": {
       "eligible": 2278,
-      "verified": 100
+      "verified": 102
     },
     "sunscreen": {
       "eligible": 414,
