@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:04:30Z",
-  "catalogCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+  "updatedAt": "2026-12-06T13:45:16Z",
+  "catalogCommit": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
   "previousVerifiedFormulaRecords": 161,
-  "lastCheckedLookupId": "lookup:avca:246",
+  "lastCheckedLookupId": "lookup:avca:256",
   "nextLookupIds": [
-    "lookup:avca:254",
-    "lookup:avca:256",
     "lookup:avca:257",
     "lookup:avca:258",
-    "lookup:avca:259"
+    "lookup:avca:259",
+    "lookup:avca:260",
+    "lookup:avca:261"
   ],
   "deferredLookupIds": [
     {
@@ -604,7 +604,11 @@
     "listed:25582b7667e712004009543f",
     "listed:9481c7218d697118b89b92ce",
     "listed:7008621f141ad5e5a0744f2d",
-    "listed:3c5c0e8c91069e2e511a2456"
+    "listed:3c5c0e8c91069e2e511a2456",
+    "lookup:avca:256",
+    "listed:eb43b208f1bdc9c46fc270fc",
+    "listed:93243d112130e67a098c7985",
+    "listed:13584a35bd6e2234b57b6"
   ],
   "records": [
     {
@@ -18808,7 +18812,15 @@
       "reused": true,
       "reusedFromLookupId": "lookup:aromatica:1146",
       "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
-      "ciRunId": 47627991214
+      "ciRunId": 47627991214,
+      "latestRecheck": {
+        "checkedAt": "2026-12-06T13:45:16Z",
+        "status": "domestic_disclosure_reconfirmed",
+        "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1232&display_group=1&product_no=2697",
+        "ingredientCount": 6,
+        "previousIngredientsRetained": true,
+        "observation": "공식 국내 300ml 고시의 6개 전성분과 순서가 저장 내용과 일치."
+      }
     },
     {
       "id": "lookup:aromatica:2730",
@@ -18882,7 +18894,15 @@
       "reused": true,
       "reusedFromLookupId": "lookup:aromatica:2421",
       "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
-      "ciRunId": 47627991214
+      "ciRunId": 47627991214,
+      "latestRecheck": {
+        "checkedAt": "2026-12-06T13:45:16Z",
+        "status": "domestic_disclosure_reconfirmed",
+        "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=943&display_group=1&product_no=2730",
+        "ingredientCount": 49,
+        "previousIngredientsRetained": true,
+        "observation": "공식 상세에 150ml 슈퍼 티트리 클레이 마스크 클렌저 및 별도 180ml 티트리 밸런싱 포밍 클렌져 고시가 각각 표시됨. 150ml 고시에서 리모넨·리날룰의 각주만 분리한 순서가 저장된 49개와 일치."
+      }
     },
     {
       "id": "lookup:avca:130",
@@ -19644,38 +19664,186 @@
       "status": "unconfirmed",
       "reason": "수입사 리뉴얼 표시 및 올리브영 단품의 이름·용량은 이어지지만 해당 국내 포장 버전의 전체 고시 원문이 공개 페이지 텍스트에서 확인되지 않음.",
       "nextAction": "이넬화장품 리뉴얼 동일 박스의 뒷면 전성분·국내 라벨 또는 공식 전체 고시를 대조. listed ID 근거는 검수 원장에 유지."
+    },
+    {
+      "id": "lookup:avca:254",
+      "name": "아브카 멜라프리 비타민 미백 크림",
+      "brand": "아브카",
+      "brandAlias": "AVCA",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%A9%9C%EB%9D%BC%ED%94%84%EB%A6%AC-%EB%B9%84%ED%83%80%EB%AF%BC-%EB%AF%B8%EB%B0%B1-%ED%81%AC%EB%A6%BC-100ml/254/",
+      "image": "https://ecimg.cafe24img.com/pg155b20638708057/avca/web/product/medium/20250416/e997880b6f7f3a1983e3ccb3be99a8ec.jpg",
+      "sourceUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%A9%9C%EB%9D%BC%ED%94%84%EB%A6%AC-%EB%B9%84%ED%83%80%EB%AF%BC-%EB%AF%B8%EB%B0%B1-%ED%81%AC%EB%A6%BC-100ml/254/",
+      "sku": "254",
+      "market": "KR",
+      "version": "국내 공식 100ml 본품",
+      "checkedAt": "2026-12-06T13:45:16Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "아이소노닐아이소노나노에이트",
+        "나이아신아마이드",
+        "아이소프로필미리스테이트",
+        "카프릴릭/카프릭트라이글리세라이드,1,2-헥산다이올",
+        "세테아릴알코올",
+        "소듐폴리아크릴레이트",
+        "세테아릴올리베이트",
+        "글리세릴스테아레이트에스이",
+        "하이드록시아세토페논",
+        "알지닌",
+        "카보머",
+        "솔비탄올리베이트",
+        "황련뿌리추출물",
+        "부틸렌글라이콜",
+        "향료",
+        "세테아릴글루코사이드",
+        "팔미틱애씨드",
+        "에틸헥실글리세린",
+        "스테아릭애씨드",
+        "다이소듐이디티에이",
+        "글루코오스",
+        "미리스틱애씨드",
+        "아라키딕애씨드",
+        "마트리카리아꽃추출물",
+        "라벤더꽃추출물",
+        "프리지아추출물",
+        "라우릭애씨드",
+        "페퍼민트잎추출물",
+        "베르가못잎추출물",
+        "로즈마리잎추출물",
+        "하이드로제네이티드레시틴",
+        "비타민나무수",
+        "세라마이드엔피",
+        "콜레스테롤",
+        "쌀추출물",
+        "보리지추출물",
+        "수레국화꽃추출물",
+        "히아신스전초추출물",
+        "클레리추출물",
+        "리모넨",
+        "벤질벤조에이트",
+        "리날룰",
+        "헥실신남알",
+        "알파-아이소메틸아이오논",
+        "벤질살리실레이트",
+        "하이드록시시트로넬알"
+      ],
+      "status": "verified_official_disclosure",
+      "publication": "ready_for_follow_up_pr",
+      "hydrationSignal": true,
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1080232132",
+      "evidenceSourceType": "domestic_authorized_retailer_statutory_disclosure",
+      "officialPackagingUrl": "https://hpcnco12.speedgabia.com/Skincare/Skin_Vitamin_cream.jpg",
+      "officialPackagingSha256": "9a9555f2e31b2c326807229c533792dd4480c69ba2d49988f47fd8aa2ef14c7a",
+      "manufacturer": "(주)씨엔에프",
+      "responsibleDistributor": "(주)에이치피씨앤컴퍼니"
+    },
+    {
+      "id": "lookup:avca:256",
+      "name": "아브카 딥 모이스처 세라마이드 크림 대용량 토너",
+      "brand": "아브카",
+      "brandAlias": "AVCA",
+      "category": "toner",
+      "volume": "1000ml",
+      "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%86%A0%EB%84%88-1000ml/256/",
+      "image": "https://ecimg.cafe24img.com/pg155b20638708057/avca/web/product/medium/20251209/6408725603d393f7c944314632b179c9.png",
+      "sourceUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%86%A0%EB%84%88-1000ml/256/",
+      "sku": "256",
+      "market": "KR",
+      "version": "국내 공식 1000ml 본품",
+      "checkedAt": "2026-12-06T13:45:16Z",
+      "status": "unconfirmed",
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?mseq=BEAUTY-TDPRD_1-20&prdid=1092862564",
+      "reason": "공식 SKU 및 1000ml 본품 확인. 책임판매자 판매 상세의 현행 공개 원문에서 전체 전성분 고시를 읽지 못함. 이전 공개 검색 발췌는 목록 끝을 증명하지 못함.",
+      "nextAction": "현행 국내 1000ml 포장 뒷면 또는 책임판매업자가 등록한 전체 고시를 다시 대조."
+    },
+    {
+      "id": "listed:eb43b208f1bdc9c46fc270fc",
+      "sourceProductId": "671",
+      "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=671",
+      "checkedAt": "2026-12-06T13:45:16Z",
+      "market": "KR",
+      "version": "국내 공식 30ml",
+      "status": "unconfirmed",
+      "observation": "공식 단품 30ml 상세의 전성분 원문에 ‘호스테일켈프수호스테일켈프수(9,800ppb)’가 이어서 표시됨. 반복 표기의 정확한 원문과 처방 동일성은 국내 포장 고시로 재확인. 검색 등록 전성분은 미검수 상태.",
+      "nextAction": "판독 가능한 국내 30ml 포장 또는 책임판매업자의 정확한 고시를 대조.",
+      "name": "바이오던스 리프레싱 씨 켈프 세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "reason": "공식 단품 및 공식 세트의 30ml 세럼 고시에 ‘호스테일켈프수호스테일켈프수(9,800ppb)’가 동일하게 반복. 판독 가능한 국내 본품 라벨 대기.",
+      "additionalEvidenceUrl": "https://biodance.co.kr/product/detail.html?product_no=689",
+      "publication": "ledger_only_unconfirmed"
+    },
+    {
+      "id": "listed:93243d112130e67a098c7985",
+      "sourceProductId": "139",
+      "sourceUrl": "https://vancor.co.kr/product/detail.html?product_no=139",
+      "evidenceUrl": "https://vancor.co.kr/web/detail/bakuchiol/261117/product-2.jpg",
+      "status": "unconfirmed",
+      "registration": "existing_search",
+      "market": "KR",
+      "checkedAt": "2026-12-06T13:45:16Z",
+      "observation": "공식 139 현재 이미지 바쿠치올 4,950ppm, 검색 원 출처 올리브영 5000ppm 표기. 동일 국내 처방 또는 표시 기준 차이 미확인.",
+      "name": "반코르 바쿠치올 세럼",
+      "category": "serum",
+      "volume": "40ml",
+      "reason": "공식 SKU 139의 국내 40ml 법정 고시 이미지에서 4,950ppm을 확인. 검색 출처인 올리브영 단품 제목에 5000ppm 표기. 같은 공식 상품의 판매명에도 5000ppm을 사용하므로 버전 변경과 표시 차이를 구분할 본품 라벨 대기.",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000211084",
+      "secondaryEvidenceSha256": "cfdeafe328045d9281ba5bfef99a6b67a11b11d50376eac1ef400f0f37c6974b",
+      "publication": "ledger_only_unconfirmed"
+    },
+    {
+      "id": "listed:13584a35bd6e2234b57b6",
+      "sourceProductId": "83",
+      "sourceUrl": "https://brecipe.com/product/detail.html?product_no=83",
+      "market": "KR",
+      "version": "국내 공식 80ml 본품",
+      "checkedAt": "2026-12-06T13:45:16Z",
+      "status": "unconfirmed",
+      "registration": "merged_main",
+      "observation": "공식 상세 80ml 법정 고시에 ‘부틸렌글라이콜 사이클로헥사실록세인’이 쉼표 없이 이어서 표기됨.",
+      "nextAction": "검색 등록 이후 국내 동일 80ml 포장 또는 책임판매업자 고시로 표기 확인.",
+      "searchMergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+      "name": "뷰티레시피 스노우화이트 멜라스탑 화이트닝크림",
+      "category": "moisturizer",
+      "volume": "80ml",
+      "reason": "국내 80ml 공식 전체 고시에서 ‘부틸렌글라이콜 사이클로헥사실록세인’ 구분자 누락 재현. 두 원료 표기를 임의로 보정하지 않고 본품 라벨 또는 책임판매업자 정정 고시 대기.",
+      "publication": "ledger_only_unconfirmed"
     }
   ],
   "counts": {
-    "searchEligible": 8314,
+    "searchEligible": 8318,
     "verifiedInMain": 353,
-    "pendingInMain": 7961,
+    "pendingInMain": 7965,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+  "catalogCountCommit": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
   "lastBatch": {
-    "newVerified": 5,
-    "reused": 0,
-    "unverified": 5,
+    "newVerified": 1,
+    "reused": 2,
+    "unverified": 4,
     "lookupIds": [
-      "lookup:avca:240",
-      "lookup:avca:243",
-      "lookup:avca:244",
-      "lookup:avca:245",
-      "lookup:avca:246"
+      "lookup:avca:254"
+    ],
+    "confirmedReuseLookupIds": [
+      "lookup:aromatica:2697",
+      "lookup:aromatica:2730"
     ],
     "unconfirmedLookupIds": [
-      "lookup:ariul:511",
-      "listed:25582b7667e712004009543f",
-      "listed:9481c7218d697118b89b92ce",
-      "listed:7008621f141ad5e5a0744f2d",
-      "listed:3c5c0e8c91069e2e511a2456"
+      "lookup:avca:256",
+      "listed:eb43b208f1bdc9c46fc270fc",
+      "listed:93243d112130e67a098c7985",
+      "listed:13584a35bd6e2234b57b6"
+    ],
+    "readyForFollowUpPr": [
+      "lookup:avca:254"
     ],
     "actualMerge": false,
-    "publication": "blocked_by_existing_snapshot_replay_regression",
+    "publication": "reconciled_with_latest_main_awaiting_ci",
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/648",
-    "prHead": "7f5714faef4c66b1c91ca659488a64fd39c66cb3",
-    "baseCommit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+    "prHead": "d39b886f267e6503c53ec0246557d880a68f33f6",
+    "baseCommit": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -19683,59 +19851,18 @@
       "moisturizer"
     ],
     "ci": {
-      "status": "completed",
+      "status": "in_progress",
       "localSearchAndFormulaTests": 299,
-      "localPublicationSafetyTests": 16,
       "localBuildConclusion": "success",
-      "regressionRunId": 47646128065,
-      "publicationReplayRunId": 47646128337,
-      "regressionConclusion": "success",
-      "productionBuildConclusion": "success",
-      "productionBuildJobId": 146072583836,
-      "publicationReplayConclusion": "failure",
-      "publicationReplayJobId": 146071364781,
-      "remoteReplaySourceRunId": 47638554709,
-      "mainSameSnapshotFailedTests": 9,
-      "remoteFailedTests": 9,
-      "remoteReviewOnly": 73,
-      "newlyReviewOnlyComparedWithPriorSuccessfulRun": 43,
-      "candidateOnlyNewHolds": 0
+      "regressionRunId": 47656470010,
+      "publicationReplayRunId": 47656469975
     },
     "brandHandoffCheck": {
-      "brandLedgerFileSha": "7fd393b91a233ad52d3546af4b763f94c04203d1",
+      "brandLedgerFileSha": "9291b6bbebb58cc11af316ba8bc960e3ba32f02b",
       "checkedExistingListedIds": [
-        "listed:25582b7667e712004009543f",
-        "listed:9481c7218d697118b89b92ce",
-        "listed:7008621f141ad5e5a0744f2d",
-        "listed:3c5c0e8c91069e2e511a2456"
-      ],
-      "queuedNext": [
-        {
-          "id": "listed:eb43b208f1bdc9c46fc270fc",
-          "sourceProductId": "671",
-          "sourceUrl": "https://www.biodance.co.kr/product/detail.html?product_no=671",
-          "checkedAt": "2026-12-06",
-          "market": "KR",
-          "version": "국내 공식 30ml",
-          "status": "official_disclosure_text_needs_review",
-          "observation": "공식 단품 30ml 상세의 전성분 원문에 ‘호스테일켈프수호스테일켈프수(9,800ppb)’가 이어서 표시됨. 반복 표기의 정확한 원문과 처방 동일성은 국내 포장 고시로 재확인. 검색 등록 전성분은 미검수 상태.",
-          "nextAction": "판독 가능한 국내 30ml 포장 또는 책임판매업자의 정확한 고시를 대조."
-        },
-        {
-          "id": "listed:93243d112130e67a098c7985",
-          "sourceProductId": "139",
-          "sourceUrl": "https://vancor.co.kr/product/detail.html?product_no=139",
-          "evidenceUrl": "https://vancor.co.kr/web/detail/bakuchiol/261117/product-2.jpg",
-          "status": "formula_version_needs_review",
-          "registration": "existing_search",
-          "market": "KR",
-          "checkedAt": "2026-12-06",
-          "observation": "공식 139 현재 이미지 바쿠치올 4,950ppm, 검색 원 출처 올리브영 5000ppm 표기. 동일 국내 처방 또는 표시 기준 차이 미확인."
-        }
-      ],
-      "excludedUnregistered": [
-        "listed:0abc87c3935e63fe74d76797",
-        "bobbi-brown:109942"
+        "listed:eb43b208f1bdc9c46fc270fc",
+        "listed:93243d112130e67a098c7985",
+        "listed:13584a35bd6e2234b57b6"
       ]
     }
   },
@@ -23417,8 +23544,8 @@
   "pendingPublication": {
     "pr": 648,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/648",
-    "head": "7f5714faef4c66b1c91ca659488a64fd39c66cb3",
-    "base": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
+    "head": "d39b886f267e6503c53ec0246557d880a68f33f6",
+    "base": "72e689f5cd0a0bbcd8730110529a6f678ba32009",
     "lookupIds": [
       "lookup:avca:240",
       "lookup:avca:243",
@@ -23426,12 +23553,13 @@
       "lookup:avca:245",
       "lookup:avca:246"
     ],
-    "regressionRunId": 47646128065,
-    "publicationReplayRunId": 47646128337,
-    "combinedTree": "16e7105bd272fc92c1019fe3ad22b61c841915a7",
-    "status": "blocked_by_existing_snapshot_replay_regression",
+    "regressionRunId": 47656470010,
+    "publicationReplayRunId": 47656469975,
+    "combinedTree": "77030df4d824f65f2a05676f1694aae3bd69679c",
+    "status": "reconciled_with_latest_main_awaiting_ci",
     "reason": "동일 최신 스냅샷에서 기준 main과 PR 모두 이전 활성 73개가 보류됐고 제품 테스트 9개가 실패함. PR의 신규 5개와 기존 레코드 변경 없음.",
-    "latestCheckedAt": "2026-12-06T12:04:30Z"
+    "latestCheckedAt": "2026-12-06T12:04:30Z",
+    "previousHead": "7f5714faef4c66b1c91ca659488a64fd39c66cb3"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -23443,22 +23571,18 @@
     "aliasRecheckedAt": "2026-12-05T04:52:43.000Z"
   },
   "priorityRecheckLookupIds": [
-    "lookup:aromatica:2697",
-    "lookup:aromatica:2730",
     "lookup:avca:130",
     "lookup:avca:131",
     "lookup:avca:144",
     "lookup:avca:235",
     "lookup:avca:236",
     "lookup:avca:237",
-    "lookup:avca:238",
-    "listed:eb43b208f1bdc9c46fc270fc",
-    "listed:93243d112130e67a098c7985"
+    "lookup:avca:238"
   ],
-  "lastRecheckedLookupId": "lookup:ariul:511",
+  "lastRecheckedLookupId": "lookup:aromatica:2730",
   "countByCategory": {
     "cleanser": {
-      "eligible": 1757,
+      "eligible": 1759,
       "verified": 98
     },
     "toner": {
@@ -23470,7 +23594,7 @@
       "verified": 84
     },
     "moisturizer": {
-      "eligible": 2279,
+      "eligible": 2281,
       "verified": 104
     },
     "sunscreen": {
