@@ -1,0 +1,188 @@
+name: Product photo audit pilot checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/product-photo-audit/**'
+      - 'src/utils/routineLookup.photoAudit.test.js'
+      - 'src/components/ProductPhoto.audit.test.jsx'
+      - '.github/workflows/product-photo-audit-pilot.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: photo-audit-pilot-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install Pillow==12.0.0
+      - run: python -m unittest discover -s scripts/product-photo-audit -p 'test_*.py' -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Search and photo fallback regression
+        run: |
+          PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhoto.audit.test.jsx
+      - name: Reproduce photo staging with immutable actual evidence (read only)
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/dearsince/photo-collection-pilot-20261204
+          evidence_sha=$(git rev-parse FETCH_HEAD)
+          echo "Evidence SHA: $evidence_sha"
+          mkdir -p "$RUNNER_TEMP/photo-evidence"
+          git show "$evidence_sha:docs/dearsince-photo-collector-checkpoint.json" > "$RUNNER_TEMP/photo-evidence/state.json"
+          git show "$evidence_sha:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-evidence/ledger.json"
+          git show "$evidence_sha:scripts/product-photo-audit/approved-thumbnail-evidence.json" > "$RUNNER_TEMP/photo-evidence/approvals.json"
+          git show "$evidence_sha:scripts/product-photo-audit/policy.seed.json" > "$RUNNER_TEMP/photo-evidence/policy.json"
+          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-evidence/state.json" --ledger "$RUNNER_TEMP/photo-evidence/ledger.json" --approvals "$RUNNER_TEMP/photo-evidence/approvals.json" --policy "$RUNNER_TEMP/photo-evidence/policy.json" --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'photo-proposal'
+          report=json.loads((out/'publication-report.json').read_text())
+          old=json.loads(Path('src/data/officialProductPhotos.json').read_text())
+          new=json.loads((out/'officialProductPhotos.json').read_text())
+          sources=json.loads((out/'productPhotoSources.json').read_text())
+          ready=set(report['ready'])
+          assert report['publicationPerformed'] is False
+          assert set(old)<=set(new)
+          assert {k for k in new if old.get(k)!=new[k]}==ready
+          assert all(sources[k]['image']==new[k] for k in ready)
+          print(json.dumps({'readyCount':len(ready),'ready':sorted(ready),'oldCount':len(old),'proposedCount':len(new),'reuseUnconfirmedReady':report.get('reuseUnconfirmedReady',[])},ensure_ascii=False))
+          PY
+          git diff --exit-code -- src/data/officialProductPhotos.json src/data/productPhotoSources.json
+      - name: Report readiness without publishing
+        run: |
+          node scripts/product-photo-audit/release-gate.cjs . > "$RUNNER_TEMP/photo-readiness.json" || {
+            test "$?" -eq 1
+            node -e 'const a=require(process.argv[1]);if(!Array.isArray(a.results)||!Number.isInteger(a.total))process.exit(1)' "$RUNNER_TEMP/photo-readiness.json"
+          }
+          cat "$RUNNER_TEMP/photo-readiness.json"
+      - name: Validate recorded official photo binaries (review only)
+        run: python scripts/product-photo-audit/verify_candidate_binaries.py --repo . --out "$RUNNER_TEMP/photo-binaries.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: photo-audit-read-only-report
+          path: |
+            ${{ runner.temp }}/photo-index.json
+            ${{ runner.temp }}/photo-readiness.json
+            ${{ runner.temp }}/photo-binaries.json
+            ${{ runner.temp }}/photo-proposal/publication-report.json
+          retention-days: 14
+
+  replay-six-hour-publication:
+    # Reproduce the existing production preparation and full regression in a disposable checkout.
+    # No commit, push, deployment, or extra publication window.
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Record original photo map and verify the unchanged six-hour guard
+        run: |
+          set -euo pipefail
+          cp src/data/officialProductPhotos.json "$RUNNER_TEMP/photos-before.json"
+          grep -F "cron: '15 1,7,13,19 * * *'" .github/workflows/daily-catalog-publication.yml
+          grep -F 'Catalog six-hour publication $slot' .github/workflows/daily-catalog-publication.yml
+          node -e 'if(require("./vercel.json").git.deploymentEnabled!==false)process.exit(1)'
+      - name: Restore latest successful collection
+        run: |
+          set -euo pipefail
+          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          test -n "$previous"
+          updated=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$previous" --jq .updated_at)
+          test "$(date -u -d "$updated" +%s)" -ge "$(date -u -d '24 hours ago' +%s)"
+          gh run download "$previous" --name official-brand-discovery --dir discovery
+          gh run download "$previous" --name official-formula-review --dir formula
+          test -s discovery/official-brand-discovery.json
+          test -s formula/official-formula-review.json
+      - name: Load approved official brand directory
+        env:
+          DIRECTORY_URL: ${{ vars.ROUTINE_BRAND_DIRECTORY_URL }}
+        run: |
+          if [[ -z "$DIRECTORY_URL" ]]; then exit 0; fi
+          directory="$RUNNER_TEMP/official-brand-directory.json"
+          curl --fail --silent --show-error --proto '=https' --max-time 20 --max-filesize 200000 --output "$directory" -- "$DIRECTORY_URL"
+          echo "ROUTINE_BRAND_DIRECTORY=$directory" >> "$GITHUB_ENV"
+      - run: npm ci
+      - name: Prepare publication with existing evidence gates
+        run: |
+          set -euo pipefail
+          node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
+          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
+          node scripts/audit-product-catalog.cjs product-catalog-audit.json discovery/official-brand-discovery.json formula/official-formula-review.json discovery/oliveyoung-discovery.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Stage approved thumbnail additions and repairs within this publication slot
+        run: |
+          set -euo pipefail
+          python -m pip install Pillow==12.0.0
+          python -m unittest discover -s scripts/product-photo-audit -p 'test_*.py' -v
+          # Pin all evidence to one immutable branch commit; execute only main's reviewed code.
+          git fetch --no-tags origin refs/heads/dearsince/photo-collection-pilot-20261204
+          evidence_sha=$(git rev-parse FETCH_HEAD)
+          mkdir -p "$RUNNER_TEMP/photo-evidence"
+          git show "$evidence_sha:docs/dearsince-photo-collector-checkpoint.json" > "$RUNNER_TEMP/photo-evidence/state.json"
+          git show "$evidence_sha:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-evidence/ledger.json"
+          git show "$evidence_sha:scripts/product-photo-audit/approved-thumbnail-evidence.json" > "$RUNNER_TEMP/photo-evidence/approvals.json"
+          git show "$evidence_sha:scripts/product-photo-audit/policy.seed.json" > "$RUNNER_TEMP/photo-evidence/policy.json"
+          PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhotoSource.test.jsx
+          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-evidence/state.json" --ledger "$RUNNER_TEMP/photo-evidence/ledger.json" --approvals "$RUNNER_TEMP/photo-evidence/approvals.json" --policy "$RUNNER_TEMP/photo-evidence/policy.json" --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
+          cat "$RUNNER_TEMP/photo-proposal/publication-report.json"
+          # Do not rewrite unchanged photo maps or publish unapproved candidates.
+          if python -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1]))["readyCount"] else 1)' "$RUNNER_TEMP/photo-proposal/publication-report.json"; then
+            cp "$RUNNER_TEMP/photo-proposal/officialProductPhotos.json" src/data/officialProductPhotos.json
+            cp "$RUNNER_TEMP/photo-proposal/productPhotoSources.json" src/data/productPhotoSources.json
+          fi
+      - name: Regression and production build
+        env:
+          CI: 'true'
+        run: |
+          node --test scripts/publish-survey-formulas.test.mjs scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
+          npm run test:db
+          npm run test:auth
+          npm test -- --watchAll=false --runInBand
+          npx eslint src --max-warnings 0
+          npm run build
+      - name: Verify actual staged photo delta and keep replay read-only
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP'])
+          before=json.loads((tmp/'photos-before.json').read_text())
+          after=json.loads(Path('src/data/officialProductPhotos.json').read_text())
+          sources=json.loads(Path('src/data/productPhotoSources.json').read_text())
+          report=json.loads((tmp/'photo-proposal/publication-report.json').read_text())
+          changed={k for k in after if before.get(k)!=after[k]}
+          assert set(before)<=set(after)
+          assert changed==set(report['ready'])
+          assert all(sources[k]['image']==after[k] for k in changed)
+          assert report['publicationPerformed'] is False
+          print(json.dumps({'readyCount':len(changed),'oldCount':len(before),'proposedCount':len(after),'ready':sorted(changed)},ensure_ascii=False))
+          PY
