@@ -173,7 +173,7 @@ test("preserves exact Blanc Nature image-reviewed formula on absence, but archiv
       await writeFile(report, JSON.stringify({ scope: "ingredient_signals_pending_product_fit_review", products: { [id]: latest } }));
       const log = execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
         { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive }, encoding: "utf8" });
-      const transitionLine = log.split("\\n").find(line => line.startsWith("FORMULA_PUBLICATION_TRANSITIONS "));
+      const transitionLine = log.split("\n").find(line => line.startsWith("FORMULA_PUBLICATION_TRANSITIONS "));
       assert.ok(transitionLine, "publication must log product-level transitions");
       return { active: (await read(output))[id], row: (await read(archive)).products[id],
         audit: JSON.parse(transitionLine.slice("FORMULA_PUBLICATION_TRANSITIONS ".length)) };
