@@ -653,6 +653,8 @@ test.each([
   ["lookup:aromatica:2243", "50ml", "moisturizer", 44, "정제수", "리모넨"],
   ["lookup:aromatica:2420", "200ml", "toner", 37, "정제수", "리날룰"],
   ["lookup:aromatica:2421", "150ml", "cleanser", 49, "정제수", "리날룰"],
+  ["lookup:aromatica:2697", "300ml", "serum", 6, "정제수", "에틸헥실글리세린"],
+  ["lookup:aromatica:2730", "150ml", "cleanser", 49, "정제수", "리날룰"],
 ])("publishes the exact Korean Aromatica disclosure for %s", (id, volume, category, count, first, last) => {
   const product = getRoutineLookupProduct(id);
   const saved = publishedFormulas[id];
@@ -665,5 +667,34 @@ test.each([
   expect(saved.ingredients.at(-1)).toBe(last);
   expect(readOfficialFormula(null, { ...product, volume: "5ml" }, checkedAt)).toBeNull();
   expect(readOfficialFormula(null, { ...product, officialUrl: "https://example.com/other" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["lookup:aromatica:2697", "lookup:aromatica:1146"],
+  ["lookup:aromatica:2730", "lookup:aromatica:2421"],
+])("keeps the Korean Aromatica variant %s independently searchable", (variantId, referenceId) => {
+  const variant = getRoutineLookupProduct(variantId);
+  const reference = getRoutineLookupProduct(referenceId);
+  const formula = publishedFormulas[variantId];
+  expect(exactRoutineLookupProducts(`${variant.name} ${variant.volume}`, variant.category)).toContain(variant);
+  expect(formula.ingredients).toEqual(publishedFormulas[referenceId].ingredients);
+  expect(formula.sourceUrl).not.toBe(reference.officialUrl);
+  expect(readOfficialFormula(null, { ...variant, officialUrl: reference.officialUrl }, Date.parse(formula.checkedAt))).toBeNull();
+});
+
+test.each([
+  ["lookup:avca:130", 20, "병풀추출물"],
+  ["lookup:avca:131", 42, "포타슘하이알루로네이트"],
+])("publishes the official Korean AVCA 200 ml disclosure for %s", (id, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, volume: "200ml", category: "cleanser", officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} 200ml`, "cleanser")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "120ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
