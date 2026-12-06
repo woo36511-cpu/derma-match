@@ -36,6 +36,17 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(old.every(p=>after.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
  for(const p of result.added){expect(after.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
+ // Report actual resolver-filtered candidates, not another name-based catalog estimate.
+ const groups=["cleanser","toner","serum","moisturizer"].map(category=>{
+  const pending=result.needsEvidence.filter(x=>x.category===category).sort((a,b)=>a.missing.length-b.missing.length||a.lookupId.localeCompare(b.lookupId));
+  const brands=new Map();
+  for(const x of pending){const brand=x.lookupId.split(":")[1];if(!brands.has(brand))brands.set(brand,[]);brands.get(brand).push({...x,name:formulas[x.lookupId].name,sourceUrl:formulas[x.lookupId].sourceUrl});}
+  const queues=[...brands.values()].sort((a,b)=>a[0].missing.length-b[0].missing.length||a[0].lookupId.localeCompare(b[0].lookupId));
+  const next=[];for(let index=0;queues.some(q=>q.length>index)&&next.length<12;index++){for(const q of queues){if(q[index]&&next.length<12)next.push(q[index]);}}
+  return {category,pending:pending.length,added:result.added.filter(x=>formulas[x.lookupId].category===category).length,next};
+ });
+ console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
+ result.priorityQueue=groups;
  const output=process.env.BASIC_CARE_PROPOSAL_PATH;
  console.log("BASIC_CARE_APPROVAL_PROPOSAL "+JSON.stringify({added:result.added.map(x=>({id:x.lookupId,name:x.name,formulaHash:x.formulaHash})),blocked:result.blocked.length,needsEvidence:result.needsEvidence.length,existing:old.length}));
  if(output){const resolved=path.resolve(output),relative=path.relative(process.cwd(),resolved);if(!relative.startsWith(".."+path.sep)||path.isAbsolute(relative))throw Error("Output must be outside checkout");fs.writeFileSync(resolved,JSON.stringify(result,null,2)+"\n",{flag:"wx"});}
