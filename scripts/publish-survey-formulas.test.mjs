@@ -95,3 +95,118 @@ test("unconfirmed formula is archived losslessly but never becomes active from a
     assert.equal((await read(archive)).products[id].latestRecheck.failureReason,"formula_hash_changed");
   } finally { await rm(dir,{recursive:true,force:true}); }
 });
+
+// Snapshot from the already verified main record at the failing publication's base.
+// The HTML below is a deliberately incomplete synthetic parser fixture, not a new source review.
+test("preserves exact Blanc Nature image-reviewed formula on absence, but archives conflicts and audits every transition", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "blancnature-publication-"));
+  try {
+    const product = {"id":"lookup:blancnature:261","name":"블랑네이처 진정장벽세럼 시카클리어 카밍 세럼","category":"serum","volume":"30ml","officialUrl":"https://www.blancnature.co.kr/product/%EC%A7%84%EC%A0%95%EC%9E%A5%EB%B2%BD%EC%84%B8%EB%9F%BC-%EC%8B%9C%EC%B9%B4%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%B9%B4%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/261/","brand":"블랑네이처","brandAlias":"Blanc Nature"};
+    const id = product.id;
+    const saved = {
+  "name": "블랑네이처 진정장벽세럼 시카클리어 카밍 세럼",
+  "category": "serum",
+  "volume": "30ml",
+  "sourceUrl": "https://www.blancnature.co.kr/product/%EC%A7%84%EC%A0%95%EC%9E%A5%EB%B2%BD%EC%84%B8%EB%9F%BC-%EC%8B%9C%EC%B9%B4%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%B9%B4%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/261/",
+  "checkedAt": "2026-12-06T21:52:34Z",
+  "ingredients": [
+    "정제수",
+    "글리세린",
+    "프로판다이올",
+    "부틸렌글라이콜",
+    "판테놀",
+    "1,2-헥산다이올",
+    "하이드록시에틸우레아",
+    "소듐폴리아크릴로일다이메틸타우레이트",
+    "알란토인",
+    "소듐시트레이트",
+    "다이포타슘글리시리제이트",
+    "에틸헥실글리세린",
+    "폴리쿼터늄-51",
+    "치자추출물",
+    "덱스트린",
+    "시트릭애씨드",
+    "오레가노잎추출물",
+    "다이소듐이디티에이",
+    "요엽후박나무껍질추출물",
+    "소듐하이알루로네이트",
+    "광곽향잎추출물",
+    "백미꽃추출물",
+    "시어버터",
+    "카프릴릭/카프릭트라이글리세라이드",
+    "올리브오일",
+    "하이드로제네이티드레시틴",
+    "스쿠알란",
+    "토코페롤",
+    "쇠비름추출물",
+    "병풀추출물",
+    "세라마이드엔피",
+    "콜레스테롤",
+    "하이드록시프로필트라이모늄하이알루로네이트",
+    "피토스핑고신",
+    "마데카소사이드",
+    "하이드롤라이즈드하이알루로닉애씨드",
+    "소듐아세틸레이티드하이알루로네이트",
+    "하이알루로닉애씨드",
+    "하이드롤라이즈드소듐하이알루로네이트",
+    "마데카식애씨드",
+    "아시아티코사이드",
+    "아시아틱애씨드",
+    "소듐하이알루로네이트크로스폴리머",
+    "포타슘하이알루로네이트"
+  ],
+  "hydrationSignal": true,
+  "evidenceUrl": "https://blancnature.co.kr/web/upload/NNEditor/20251027/fc19c183c378a4f27fc959fdcd3d20b4.jpg"
+};
+    const parsed = analyzeOfficialFormula("<html><body><p>상품 상세</p></body></html>", product);
+    assert.equal(parsed.status, "full_formula_or_identity_unconfirmed");
+    assert.equal(parsed.failureReason, "identity_fields_missing_or_unparseable");
+    assert.equal(parsed.declarationState, "absent");
+    const review = { ...parsed, name: product.name, volume: product.volume, officialUrl: product.officialUrl,
+      attemptedAt: "2026-12-06T21:00:00Z", formulaChanged: false };
+    const output = join(dir, "active.json"), report = join(dir, "report.json"), catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
+    const read = async path => JSON.parse(await readFile(path, "utf8"));
+    const run = async (previous, latest, listing = product, reset = true) => {
+      if (reset) await rm(archive, { force: true });
+      await writeFile(output, JSON.stringify(previous ? { [id]: previous } : {}));
+      await writeFile(catalog, JSON.stringify({ products: [listing] }));
+      await writeFile(report, JSON.stringify({ scope: "ingredient_signals_pending_product_fit_review", products: { [id]: latest } }));
+      const log = execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+        { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive }, encoding: "utf8" });
+      const transitionLine = log.split("\\n").find(line => line.startsWith("FORMULA_PUBLICATION_TRANSITIONS "));
+      assert.ok(transitionLine, "publication must log product-level transitions");
+      return { active: (await read(output))[id], row: (await read(archive)).products[id],
+        audit: JSON.parse(transitionLine.slice("FORMULA_PUBLICATION_TRANSITIONS ".length)) };
+    };
+    const preserved = await run(saved, review);
+    assert.deepEqual(preserved.active, saved);
+    assert.deepEqual(preserved.audit.removed, []);
+    assert.equal(preserved.audit.retainedParserMisses[0].verificationRefreshed, false);
+    assert.equal(preserved.audit.retainedParserMisses[0].id, id);
+    assert.deepEqual((await run(saved, { ...review, attemptedAt: "2026-12-06T20:00:00Z", formulaChanged: true })).active, saved);
+    assert.deepEqual((await run(saved, { ...review, status: "official_source_unavailable" })).active, saved);
+    for (const conflicting of [
+      { ...review, declarationState: "conflicting" },
+      { ...review, failureReason: "identity_fields_mismatch" },
+      { ...review, failureReason: "ingredient_image_hash_changed" },
+      { ...review, formulaChanged: true },
+      { ...review, declarationState: "single", observedIngredientHash: formulaHash(["향료"]) },
+      { ...review, declarationState: "unparseable" },
+      { ...review, declarationState: undefined },
+    ]) {
+      const held = await run(saved, conflicting);
+      assert.equal(held.active, undefined);
+      assert.equal(held.row.currentlyActive, false);
+      assert.deepEqual(Object.values(held.row.versions)[0].previousVerified, saved);
+      assert.equal(held.audit.removed[0].id, id);
+      assert.equal(held.audit.removed[0].archived, true);
+      assert.equal(held.audit.removed[0].formulaHash, formulaHash(saved.ingredients));
+      assert.ok(held.audit.removed[0].reason);
+    }
+    assert.equal((await run({ ...saved, evidenceUrl: "https://other.example/label.jpg" }, review)).active, undefined);
+    assert.equal((await run({ ...saved, evidenceUrl: undefined }, review)).active, undefined);
+    assert.equal((await run(saved, review, { ...product, volume: "50ml" })).active, undefined);
+    await run(saved, { ...review, declarationState: "conflicting" });
+    assert.equal((await run(null, { ...review, attemptedAt: "2026-12-06T22:00:00Z" }, product, false)).active, undefined);
+  } finally { await rm(dir, { recursive: true, force: true }); }
+});
