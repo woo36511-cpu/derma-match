@@ -69,7 +69,7 @@ function summarizeFields(rows){
   const facts=items.filter(x=>["descriptive_fact","limited_product_description"].includes(x.use));
   if(!facts.length)continue;
   if(facts.some(x=>!same(x.value,facts[0].value))){conflicts.push(field);continue;}
-  descriptive[field]=facts.find(x=>x.tier==="A")??facts.find(x=>x.link==="declared_formula_match")??facts[0];
+  descriptive[field]=facts.find(x=>x.link==="canonical_record")??facts.find(x=>x.tier==="A"&&x.link==="declared_formula_match")??facts.find(x=>x.link==="declared_formula_match")??facts.find(x=>x.tier==="A")??facts[0];
  }
  return {fields,descriptive,conflicts};
 }
