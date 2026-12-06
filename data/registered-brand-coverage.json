@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:47:26Z",
+  "updatedAt": "2026-12-06T09:48:01Z",
   "baseCommit": "4a667013b8350763999fe91ba4a82aba3ad73d58",
   "queue": [
     {
@@ -48901,7 +48901,7 @@
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 643,
     "newPrHead": "48fe9100556d6c127561009e02122ef89e1ec815",
-    "newPrStatus": "awaiting_ci",
+    "newPrStatus": "in_progress",
     "newlySubmitted": 4,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
@@ -49502,11 +49502,20 @@
     },
     "requestCreatedThisBatch": true,
     "latestMainProductionComparison": {
-      "commit": "0cf6a6c97e682684d515bd533c35540c9e6ad0ab",
-      "ciRunId": 47548436449,
-      "operatingActiveFormulasMissing": 124,
-      "rawSearchCatalogIdsAbsentFromProduction": 107,
-      "sameSkuAliasPairsVerifiedInRuntime": 2
+      "checkedAt": "2026-12-06T09:48:01Z",
+      "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+      "latestMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+      "currentlyOperatingActiveFormulaCount": 363,
+      "previousOperatingFormulaGap": 120,
+      "operatingActiveFormulasMissingFromLatestMain": 123,
+      "additionalActiveOnlyOnCurrentOperatingBuildIds": [
+        "lookup:aplb:292",
+        "lookup:aplb:294",
+        "lookup:aplb:296"
+      ],
+      "newerMainRetailIdsNotInOperatingBuild": 73,
+      "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
+      "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음."
     },
     "latestVercelRequestChecked": {
       "id": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -49609,7 +49618,23 @@
       },
       "productionFormulaStatusSamples": 1,
       "historicalQuotaPauseResolved": true,
-      "latestMainStillDeferredOperatingFormulaGap": 120
+      "latestMainStillDeferredOperatingFormulaGap": 120,
+      "newDeploymentBaselineComparison": {
+        "checkedAt": "2026-12-06T09:48:01Z",
+        "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "latestMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+        "currentlyOperatingActiveFormulaCount": 363,
+        "previousOperatingFormulaGap": 120,
+        "operatingActiveFormulasMissingFromLatestMain": 123,
+        "additionalActiveOnlyOnCurrentOperatingBuildIds": [
+          "lookup:aplb:292",
+          "lookup:aplb:294",
+          "lookup:aplb:296"
+        ],
+        "newerMainRetailIdsNotInOperatingBuild": 73,
+        "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
+        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음."
+      }
     },
     "latestProductionCheck": {
       "checkedAt": "2026-12-06T09:47:26Z",
@@ -49706,7 +49731,23 @@
       },
       "productionFormulaStatusSamples": 1,
       "historicalQuotaPauseResolved": true,
-      "latestMainStillDeferredOperatingFormulaGap": 120
+      "latestMainStillDeferredOperatingFormulaGap": 120,
+      "newDeploymentBaselineComparison": {
+        "checkedAt": "2026-12-06T09:48:01Z",
+        "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
+        "latestMain": "4a667013b8350763999fe91ba4a82aba3ad73d58",
+        "currentlyOperatingActiveFormulaCount": 363,
+        "previousOperatingFormulaGap": 120,
+        "operatingActiveFormulasMissingFromLatestMain": 123,
+        "additionalActiveOnlyOnCurrentOperatingBuildIds": [
+          "lookup:aplb:292",
+          "lookup:aplb:294",
+          "lookup:aplb:296"
+        ],
+        "newerMainRetailIdsNotInOperatingBuild": 73,
+        "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
+        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음."
+      }
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -49734,11 +49775,12 @@
       "productionSearchVerifiedThisRun": 1,
       "productionFormulaStatusSamples": 1,
       "historicalQuotaPauseResolved": true,
-      "latestMainStillDeferredOperatingFormulaGap": 120,
+      "latestMainStillDeferredOperatingFormulaGap": 123,
       "priorFailedRequestAt": "2026-12-05T09:45:17.257Z",
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
-    }
+    },
+    "newPrValidationRunId": 47634703343
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -49757,7 +49799,7 @@
     "eligibleCandidates": 4,
     "identityPending": 6,
     "pr": 643,
-    "ciStatus": "awaiting_ci",
+    "ciStatus": "in_progress",
     "merged": 3,
     "mergedByPr": {
       "641": 3
@@ -49775,6 +49817,7 @@
         "lastPage": null
       }
     ],
-    "localSearchTestCount": 11
+    "localSearchTestCount": 11,
+    "validationRunId": 47634703343
   }
 }
