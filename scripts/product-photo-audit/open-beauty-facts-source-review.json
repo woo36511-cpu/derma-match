@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-05",
+  "sourceType": "open_data_review_only",
+  "docs": [
+    "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/scanning-cosmetics-pet-food-and-other-products.md",
+    "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/license-be-on-the-legal-side.md",
+    "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/index.md"
+  ],
+  "databaseLicense": "ODbL",
+  "individualContentsLicense": "DbCL",
+  "imageLicense": "CC BY-SA; verify individual image attribution and additional packaging/artwork rights",
+  "apiReadLimitPerMinute": 15,
+  "apiSearchLimitPerMinute": 10,
+  "limitsNote": "Documented shared API limits; cosmetics behavior may differ, use conservative limits and Retry-After.",
+  "requiredIdentity": [
+    "independent Korean SKU/GTIN evidence",
+    "exact brand, name, size",
+    "single product front image"
+  ],
+  "status": "source_documentation_verified_no_live_sku_matches",
+  "publicationAllowed": false,
+  "records": [],
+  "notes": "Keep separate source layer. Do not assume country tag alone proves a domestic SKU. API usage conditions/form and individual image rights still need review before activation.",
+  "bulkExportResearch": {
+    "checkedAt": "2026-12-06",
+    "officialDownloadDocumentation": "https://support.openfoodfacts.org/help/en-gb/11-open-beauty-facts/70-where-can-i-download-open-beauty-facts-data",
+    "documentedCsvUrl": "https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv",
+    "downloadStatus": "not_retrievable_by_web_reader",
+    "imageGuidance": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/how-to-download-images.md",
+    "licenseGuidance": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/license-be-on-the-legal-side.md",
+    "otherPublicExportDocumentation": "https://thekindestindex.com/data-license",
+    "otherCatalog": "https://thekindestindex.com/skincare",
+    "otherCatalogReportedSkincareProducts": 849,
+    "otherDownloadLinkStatus": "not_retrievable_by_web_reader",
+    "liveRowsImported": 0,
+    "verifiedMatches": 0,
+    "publicationAllowed": false,
+    "notes": "Use official permitted bulk export or independently published licensed export only, separate ODbL layer. No access bypass; do not infer image rights for third-party image URLs. Confirm Korean SKU, exact volume, image attribution, packaging rights and actual browser loading. Raw catalog rows currently have no nonempty barcode fields."
+  }
+}

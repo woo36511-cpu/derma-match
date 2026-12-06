@@ -1,0 +1,446 @@
+{
+  "checkedAt": "2026-12-06",
+  "scope": "photo-only, no publishing; raw input counts are not unique effective search counts",
+  "latestCollection": {
+    "runId": 47603147604,
+    "checkpointCommit": "d33dfe80fc0138f59acbb553f424114af23ad100",
+    "checkpointSha": "f7d65f129601fa85ed75bd8abd706d1eb390326e",
+    "missingWithoutRegisteredSource": 3560,
+    "attempted": 2,
+    "firstAttempts": 0,
+    "reattempts": 2,
+    "newOfficialCandidates": 2,
+    "newRetailerCandidates": 0,
+    "newHold": 0,
+    "checkpointCount": 848,
+    "reviewRequired": 298,
+    "hold": 122,
+    "existingAuditCount": 428,
+    "existingPhotoHealth": {
+      "unknown": 359,
+      "healthy": 69
+    },
+    "publishedApproved": 0,
+    "persistVerified": true,
+    "effectiveRows": 8372,
+    "missingImageReference": 3994,
+    "testsPassed": 75,
+    "metricsNote": "Latest completed collection export, not a fresh export after later main commits; 122 collection holds excludes 428 existing-photo audit-only holds."
+  },
+  "catalogInputs": [
+    {
+      "path": "src/data/retailRoutineLookup.json",
+      "sha": "791da1f9bceea239c1c968edd203da482a2f2391",
+      "rows": 3916,
+      "explicitTopLevelGtinBarcodeEanUpcRows": 0,
+      "missingStructuredVolume": 3209
+    },
+    {
+      "path": "src/data/routineLookupExpansion.json",
+      "sha": "006788855bec408a22fd92d735f4fc4869841340",
+      "rows": 4289,
+      "explicitTopLevelGtinBarcodeEanUpcRows": 0,
+      "missingStructuredVolume": 1274
+    },
+    {
+      "path": "src/data/routineLookupProducts.json",
+      "sha": "42f5936fd3946ee1f6c250ac73aa01e0dc59d9d0",
+      "rows": 86,
+      "explicitTopLevelGtinBarcodeEanUpcRows": 0,
+      "missingStructuredVolume": 6
+    }
+  ],
+  "openBeautyFacts": {
+    "status": "blocked_in_web_reader_no_api_payload_verified",
+    "apiDocs": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/tutorials/scanning-cosmetics-pet-food-and-other-products/",
+    "barcodeDocs": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/v3/products/get-api-v3-product-code/",
+    "licenseDocs": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/tutorials/license-be-on-the-legal-side/",
+    "officialPublisherDataListing": "https://www.data.gouv.fr/datasets/open-beauty-facts",
+    "publisherListingLicense": "ODbL",
+    "publisherResourceUpdated": "2026-11-25",
+    "publisherResourceReportedSize": "72.1 KB TSV; contents not verified",
+    "imageLicense": "project documentation describes CC BY-SA with possible third-party rights; specific OBF image terms and attribution unverified",
+    "matchingSkuCount": null,
+    "verifiedPhotoCount": 0,
+    "publicationAllowed": false,
+    "nextAction": "Obtain independent manufacturer barcode/quantity evidence for exact Korean SKU. Only use documented permitted endpoints or explicitly distributed dumps; do not bypass robots/access blocks. Keep source and license records separate."
+  },
+  "gs1Korea": {
+    "source": "https://www.koreannet.or.kr/front/koreannet/dbApply.do",
+    "status": "contract_required_api_not_authorized",
+    "provides": [
+      "GTIN",
+      "name",
+      "brand",
+      "size",
+      "image",
+      "manufacturer"
+    ],
+    "minimumContractMonths": 12,
+    "accessAllowed": false,
+    "publicationAllowed": false
+  },
+  "officialSourceResearch": [
+    {
+      "brand": "아렌시아",
+      "potentialDirectRowsInLatestReport": 6,
+      "source": "https://www.arencia.co.kr/shopinfo/company.html",
+      "terms": "https://www.arencia.co.kr/member/mall_agreement.html",
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "publicationAllowed": false
+    },
+    {
+      "brand": "모나이트",
+      "potentialDirectRowsInLatestReport": 18,
+      "source": "https://www.yourmornight.com/member/agreement.html",
+      "terms": "https://www.yourmornight.com/member/agreement.html",
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "publicationAllowed": false
+    },
+    {
+      "brand": "레이어랩",
+      "potentialDirectRowsInLatestReport": 15,
+      "source": "https://layerlab.co.kr/shopinfo/company.html",
+      "terms": "https://www.layerlab.co.kr/member/agreement.html",
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "publicationAllowed": false
+    },
+    {
+      "brand": "소티스",
+      "potentialDirectRowsInLatestReport": 35,
+      "source": "https://aespia.co.kr/shopinfo/guide.html",
+      "termsStatus": "not_retrievable_by_web_reader",
+      "publicationAllowed": false
+    },
+    {
+      "brand": "닥터슈라클",
+      "potentialDirectRowsInLatestReport": 2,
+      "source": "https://www.lghmall.co.kr/",
+      "terms": "https://www.lghmall.co.kr/service/agreement.php",
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "publicationAllowed": false
+    }
+  ],
+  "notes": [
+    "No verified GTIN field in the three raw input files; this is not a claim that every effective product has no barcode in all sources.",
+    "Do not derive barcode from storefront product number, infer exact variant from marketing title, or assume CC BY-SA covers packaging artwork.",
+    "Potential official rows are not successful image candidates. Existing collector must check robots separately for product page and image CDN and hold unresolved redirects. No new CDN approved."
+  ],
+  "productSourceReviews": {
+    "listed:5a955bba26849e5d21c4d93b": {
+      "id": "listed:5a955bba26849e5d21c4d93b",
+      "brand": "닥터슈라클",
+      "name": "닥터슈라클 제주 말차 클레이 마스크 클렌저",
+      "volume": "120ml",
+      "page": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1617",
+      "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/1617/image/detail/thumb/1617_detail_026.png",
+      "alternateImage": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/1617/image/magnify/1617_magnify_011.png",
+      "visualEvidence": "Tube with separate applicator; no person or added promotional text. Applicator inclusion not established, so single-product visual approval withheld.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official page product name, size and goodsNo verified; manufacturer/brand storefront operated by (주)이지함화장품.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.lghmall.co.kr/service/agreement.php",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Find independently permitted exact-SKU alternative; do not approve this source or hash from preview."
+    },
+    "listed:087d0df6617f89b7120d5e60": {
+      "id": "listed:087d0df6617f89b7120d5e60",
+      "brand": "닥터슈라클",
+      "name": "닥터슈라클 AC 큐어 솔루션 핑크젤",
+      "volume": "50ml",
+      "page": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=964",
+      "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/detail/thumb/964_detail_050.png",
+      "alternateImage": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/magnify/964_magnify_085.png",
+      "visualEvidence": "Product bottle with separate circular promotional claim at upper right. Both displayed versions unsuitable; find ad-free alternative.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official page product name, size and goodsNo verified; manufacturer/brand storefront operated by (주)이지함화장품.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.lghmall.co.kr/service/agreement.php",
+      "rightsStatus": "article_22_prior_permission_for_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Find independently permitted exact-SKU alternative; do not approve this source or hash from preview."
+    },
+    "listed:1d4511701c475d9518abcfee": {
+      "id": "listed:1d4511701c475d9518abcfee",
+      "brand": "바이오더마",
+      "name": "바이오더마 아토덤 뉴트리티브",
+      "volume": "40ml",
+      "page": "https://naosmall.kr/product/detail.html?product_no=1346",
+      "image": "https://naosmall.kr/web/product/small/202606/2d6ec78a85c6728c449680d9427ba3a8.jpg",
+      "visualEvidence": "Single tube on blue background; label Atoderm Nutritive 40ml, no person or added ad text.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official NAOS Korea product 1346, 40ml; responsible distributor NAOS Korea; visible 40ml and matching name.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://naosmall.kr/member/agreement.html",
+      "rightsStatus": "article_22_2_restricts_mall_owned_commercial_reuse_without_prior_consent",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Do not publish this source; find independently licensed same-version image.",
+      "rightsConfirmed": false
+    },
+    "listed:5ec24debdfbeb8c24bbb7818": {
+      "id": "listed:5ec24debdfbeb8c24bbb7818",
+      "brand": "바이오더마",
+      "name": "바이오더마 세비엄 매트 컨트롤",
+      "volume": "30ml",
+      "page": "https://naosmall.kr/product/detail.html?product_no=1424",
+      "image": "https://naosmall.kr/web/product/small/202607/09a433bb0451fbde6b711b997d88d0eb.jpg",
+      "visualEvidence": "Single tube on mint background, Sebium Mat Control 30ml label, no person or added ad text.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official NAOS Korea product 1424, 30ml; responsible distributor NAOS Korea; visible 30ml and matching name.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://naosmall.kr/member/agreement.html",
+      "rightsStatus": "article_22_2_restricts_mall_owned_commercial_reuse_without_prior_consent",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Do not publish this source; alternative pages match name and size only; check same renewal, GTIN, image rights and robots before automated access.",
+      "alternateProductPages": [
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000600995441&salestrNo=6005&siteNo=6004",
+        "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=10138250004601"
+      ],
+      "rightsConfirmed": false
+    },
+    "listed:7bd669ad8aa31d63ecd38075": {
+      "id": "listed:7bd669ad8aa31d63ecd38075",
+      "brand": "바이오던스",
+      "name": "바이오던스 콜라겐 겔 토너 패드",
+      "volume": "60매",
+      "page": "https://www.biodance.co.kr/product/detail.html?product_no=265",
+      "image": "https://www.biodance.co.kr/web/product/small/202606/c78c4867aa12efb5ecb893697a798929.png",
+      "visualEvidence": "Gallery image shows single jar, COLLAGEN GEL TONER PADS 60 pads; no person or added ad text. First image is BEST graphic, excluded.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official product page SKU, name and volume matched to catalog and visible retail label.",
+      "previewRendered": true,
+      "sha256": "195734906ce3933ed94c95317618fc2c73b9f906a0183284ef301975a9d94817",
+      "binaryHashVerified": true,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.biodance.co.kr/member/agreement.html",
+      "rightsStatus": "article_25_4_5_prior_permission_for_mall_owned_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Seek independently permitted same-SKU photo. Reuse saved hash and prior URL-level visual review; exact visual-to-binary link and browser validation pending.",
+      "binaryEvidence": "Actions run 47603147604, persist d33dfe80fc0138f59acbb553f424114af23ad100; matched ID, page, image URL, name and volume in saved checkpoint",
+      "binaryCheckedAt": "2026-12-06T03:26:17Z",
+      "visualAndBinarySameBytesVerified": false,
+      "volumeEvidencePending": true,
+      "rightsEvidence": "Biodance official terms article 25 paragraphs 4–5, effective 2022-10-07; checked 2026-12-06. Mall-owned materials restricted for commercial or third-party use without prior permission.",
+      "rightsConfirmed": false
+    },
+    "listed:eb43b208f1bdc9c46fc270fc": {
+      "id": "listed:eb43b208f1bdc9c46fc270fc",
+      "brand": "바이오던스",
+      "name": "바이오던스 리프레싱 씨 켈프 세럼",
+      "volume": "30ml",
+      "page": "https://www.biodance.co.kr/product/detail.html?product_no=671",
+      "image": "https://www.biodance.co.kr/web/product/small/202607/f13dc084fc957e7e3da25fc557668d7c.png",
+      "visualEvidence": "Gallery image shows single bottle, REFRESHING SEA KELP SERUM 30ml, no person or added ad text. First image is BEST graphic, excluded.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "identityEvidence": "Official product page SKU, name and volume matched to catalog and visible retail label.",
+      "previewRendered": true,
+      "sha256": "d8c076ebe2120596d806b0ea08559c69e0f657df4c8c1d94bffcc0e0ecfb0330",
+      "binaryHashVerified": true,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.biodance.co.kr/member/agreement.html",
+      "rightsStatus": "article_25_4_5_prior_permission_for_mall_owned_commercial_or_third_party_reuse",
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "Seek independently permitted same-SKU photo. Reuse saved hash and prior URL-level visual review; exact visual-to-binary link and browser validation pending.",
+      "binaryEvidence": "Actions run 47603147604, persist d33dfe80fc0138f59acbb553f424114af23ad100; matched ID, page, image URL, name and volume in saved checkpoint",
+      "binaryCheckedAt": "2026-12-06T03:26:21Z",
+      "visualAndBinarySameBytesVerified": false,
+      "volumeEvidencePending": false,
+      "rightsEvidence": "Biodance official terms article 25 paragraphs 4–5, effective 2022-10-07; checked 2026-12-06. Mall-owned materials restricted for commercial or third-party use without prior permission.",
+      "rightsConfirmed": false
+    },
+    "listed:b135e67488e399b15899c03c": {
+      "id": "listed:b135e67488e399b15899c03c",
+      "brand": "파티온",
+      "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+      "volume": "30ml",
+      "page": "https://www.fation.co.kr/product/파티온-노스카나인-트러블-모공탄력-세럼-30ml/857/category/1/display/17/",
+      "image": "https://www.fation.co.kr/web/product/small/202408/6da90880cbf1c53ccf4abc97fbd40ec6.png",
+      "sourceType": "official",
+      "checkedAt": "2026-12-06",
+      "identityEvidence": "Official product 857; product disclosure specifies FATION NOSCA9 PORE ENHANCING SERUM 30 ml, Cosmax / Dong-A Pharmaceutical, Korea. Listing currently includes a free 5 ml cream; photo itself shows only the matching serum.",
+      "visualEvidence": "Actual web preview: one white dropper bottle with purple collar, NOSCA9 PORE ENHANCING SERUM, Vol. 30 ml; no person, gift or added advertisement. Reflection only.",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "robotsStatus": "not_retrievable_by_web_reader",
+      "terms": "https://www.fation.co.kr/member/agreement.html",
+      "rightsStatus": "article_22_1_2_prior_permission_for_mall_owned_commercial_or_third_party_reuse",
+      "rightsConfirmed": false,
+      "collectionApproved": false,
+      "publicationAllowed": false,
+      "nextAction": "No publication from this restricted source; find permitted independent identical SKU photo. No automated fetch until access established."
+    },
+    "listed:433fe6d7e8a18bf01d79c137": {
+      "id": "listed:433fe6d7e8a18bf01d79c137",
+      "brand": "마몽드",
+      "name": "마몽드 맨 리차징 올인원 플루이드",
+      "volume": "180ml",
+      "page": "https://www.mamonde.com/product/%EB%A7%A8-%EB%A6%AC%EC%B0%A8%EC%A7%95-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/80/category/25/display/1/",
+      "image": "https://www.mamonde.com/web/product/big/202609/64a2f1a07931f22c98ed5d24cfb994f0.jpg",
+      "identityEvidence": "Brand page product 80 explicitly states 180ml, item code 110652506; links to manufacturer store onlineProdSn 64186, onlineProdCode 110650001283. Brand page notes renewal; verify catalog version before publication.",
+      "visualEvidence": "Web preview: one dark navy pump bottle, Men Recharge All In One Fluid, plain white background, no people or added advertising; volume not legible in image.",
+      "robotsStatus": "Public robots.txt reviewed; generic rules do not disallow product or web/product paths; runtime checks still required.",
+      "robotsUrl": "https://www.mamonde.com/robots.txt",
+      "terms": "https://www.mamonde.com/member/agreement.html",
+      "rightsStatus": "terms_not_retrievable_no_reuse_basis_verified",
+      "collectionApproved": true,
+      "alternateProductPages": [
+        "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=64186"
+      ],
+      "nextAction": "Collect via exact official product path; verify hash, renewal/volume and reuse basis separately. Manufacturer store is metadata alternative only; its robots and image rights unverified.",
+      "checkedAt": "2026-12-06",
+      "sourceType": "official",
+      "previewRendered": true,
+      "sha256": null,
+      "binaryHashVerified": false,
+      "productionBrowserVerified": false,
+      "rightsConfirmed": false,
+      "publicationAllowed": false
+    }
+  },
+  "unverifiedVisualFollowup": {
+    "checkedAt": "2026-12-06",
+    "ids": [
+      "listed:8ba269da160e035c8b091079",
+      "listed:ccf042dab47cc72cc3ae0c20"
+    ],
+    "status": "image_url_preview_inaccessible_binary_evidence_retained",
+    "notes": "New collector hash evidence retained. Web reader cannot display these exact image URLs; no visual or browser approval asserted."
+  },
+  "latestSourceFollowup": {
+    "checkedAt": "2026-12-06",
+    "sourcePlanRun": 47603147604,
+    "unconfirmedPages": [
+      {
+        "id": "listed:e71ced3242b3c26fb5dab16c",
+        "page": "https://www.dewytree.com/product/detail.html?cate_no=54&display_group=1&product_no=294"
+      },
+      {
+        "id": "listed:ba4f8a54bb821b1c3a0a917d",
+        "page": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC%EC%A2%81%EC%8C%80%EC%8A%A4%ED%8C%9F%ED%81%AC%EB%A6%BC/52/category/46/display/1/"
+      },
+      {
+        "id": "listed:433fe6d7e8a18bf01d79c137",
+        "page": "https://www.mamonde.com/product/detail.html?product_no=80"
+      }
+    ],
+    "reason": "Reader could not access these pages; no verification or access bypass; look for permitted independent sources next run.",
+    "latestScheduleRun": 47594808626,
+    "previousScheduleRun": 47559308280,
+    "scheduleGapMinutes": 383,
+    "notes": "Scheduled workflow cron is hourly but observed trigger gap exceeds six hours. Main publication schedule remains separate. No new deployment."
+  },
+  "bulkPhotoSourceFollowup": {
+    "checkedAt": "2026-12-06",
+    "sourceRun": 47615229323,
+    "rawCatalogRows": 4020,
+    "previousMeasuredCombinedSourceRows": 8340,
+    "previousMeasuredRowsWithNonemptyBarcodeField": 0,
+    "notes": "Counts are raw source rows, not effective unique search index. A missing GTIN is a source-discovery gap, not permission to guess an exact SKU. No publication performed.",
+    "sothys": {
+      "brand": "소티스",
+      "source": "https://aespia.co.kr/shopinfo/company.html",
+      "missingListingRows": 35,
+      "scopedCollectionRows": 31,
+      "rowsWithExplicitVolume": 0,
+      "sourceType": "official_importer_store",
+      "productPagesReviewed": [
+        {
+          "id": "listed:5c1fe9ec294cedd50cdb41a4",
+          "url": "https://aespia.co.kr/product/리컨스트럭티브-유스-세럼/35/category/62/display/1/",
+          "observedVolume": "30ml"
+        },
+        {
+          "id": "listed:55433419fd095fbca7c85b31",
+          "url": "https://aespia.co.kr/product/컴포트-클렌징-밀크/201/category/1/display/5/",
+          "observedVolume": "500ml",
+          "differentVariant": "product 21 is 200ml; do not conflate"
+        },
+        {
+          "id": "listed:78be34277b96e359d3b3c53b",
+          "url": "https://aespia.co.kr/product/글로우-디펜스-크림/251/category/1/display/3/",
+          "observedVolume": "50ml"
+        }
+      ],
+      "publicationAllowed": false
+    },
+    "dewytree": {
+      "id": "listed:e71ced3242b3c26fb5dab16c",
+      "url": "https://dewytree.com/product/더-클린-랩-헬씨-폼-11-기획세트/294/",
+      "reason": "Official product 294 is 150ml x 2 promotional set, not a verified single SKU; old and renewed names also exist. Do not register as single-product source.",
+      "publicationAllowed": false
+    }
+  },
+  "latestSourceReview20261207": {
+    "checkedAt": "2026-12-07",
+    "sourceRun": 47682954779,
+    "sourceCheckpoint": "9936f22a44fb8fa16e92a9468bd33eaeee602841",
+    "latestMeasured": {
+      "effectiveRows": 8433,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3575,
+      "attempted": 0,
+      "reviewRequired": 339,
+      "hold": 125,
+      "existingAuditCount": 726,
+      "existingHealthy": 171,
+      "existingUnknown": 555
+    },
+    "reviews": [
+      {
+        "id": "listed:4c0325b152494616e4a849",
+        "brand": "보나메두사",
+        "page": "https://www.bonamedusa.com/product/detail.html?product_no=439",
+        "robots": "https://www.bonamedusa.com/robots.txt",
+        "status": "web_reader_unavailable",
+        "nextAction": "Verify official single SKU page and robots using authorized collection environment; do not bypass restrictions."
+      },
+      {
+        "id": "listed:c8b0b4d616a50acd767f55",
+        "brand": "벨플라워",
+        "page": "https://www.bellflowercos.com/product/detail.html?product_no=96",
+        "robots": "https://www.bellflowercos.com/robots.txt",
+        "status": "web_reader_unavailable",
+        "nextAction": "Verify official single SKU page and robots using authorized collection environment; do not bypass restrictions."
+      }
+    ],
+    "publicationAllowed": false,
+    "notes": "No new host or image approval. Reader failures do not prove origin rejection. Latest read-only full publication replay 47678420081 confirmed 466 to 467 map entries; technical readiness is distinct from production publication."
+  }
+}
