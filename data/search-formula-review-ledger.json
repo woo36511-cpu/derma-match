@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:16:57Z",
+  "updatedAt": "2026-12-06T07:19:50Z",
   "catalogCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
   "previousVerifiedFormulaRecords": 161,
-  "lastCheckedLookupId": "lookup:ariul:605",
+  "lastCheckedLookupId": "lookup:aromatica:1954",
   "nextLookupIds": [
-    "lookup:aromatica:1146",
-    "lookup:aromatica:1203",
-    "lookup:aromatica:1305",
-    "lookup:aromatica:1469",
-    "lookup:aromatica:1954"
+    "lookup:aromatica:2044",
+    "lookup:aromatica:2202",
+    "lookup:aromatica:2243",
+    "lookup:aromatica:2420",
+    "lookup:aromatica:2421"
   ],
   "deferredLookupIds": [
     {
@@ -571,6 +571,20 @@
       "nextAction": "올리브영 국내 본품의 포장 식별자와 수입사 리뉴얼의 동일 버전 근거 및 전체 고시를 대조.",
       "handoffSource": "dearsince/registered-brand-coverage",
       "checkedAt": "2026-12-06T06:53:31Z"
+    },
+    {
+      "id": "lookup:aromatica:1203",
+      "sku": "1203",
+      "name": "아로마티카 수딩 알로에 아쿠아 크림",
+      "volume": "150ml",
+      "category": "moisturizer",
+      "market": "KR",
+      "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1203",
+      "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1230&display_group=1&product_no=1203",
+      "additionalEvidenceUrl": "https://ai.esmplus.com/thearomatica/html/A0619.html",
+      "checkedAt": "2026-12-06T07:19:50Z",
+      "reason": "공식 1203 150ml 고시는 정제수부터 시작하며 알로에베라잎추출물을 3,962ppm으로 표기한다. 같은 제품명의 과거 제조사 고시 페이지는 알로에베라잎추출물 79.2%부터 시작한다.",
+      "nextAction": "국내 150ml 출고 판본 포장이나 책임판매업자가 확인한 리뉴얼 코드로 두 고시를 구분한다."
     }
   ],
   "records": [
@@ -18363,38 +18377,162 @@
       "reused": false,
       "mergeCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
       "ciRunId": 47621197407
+    },
+    {
+      "id": "lookup:aromatica:1146",
+      "sku": "1146",
+      "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1146",
+      "market": "KR",
+      "version": "국내 공식 100ml 본품",
+      "evidenceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+      "evidenceSourceType": "domestic_brand_statutory_disclosure",
+      "manufacturer": "(주) 아로마티카",
+      "responsibleDistributor": "(주) 아로마티카",
+      "checkedAt": "2026-12-06T07:18:13Z",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "로즈마리잎추출물(17,000ppm)",
+        "1,2-헥산다이올",
+        "에틸헥실글리세린"
+      ],
+      "status": "verified_official_disclosure",
+      "publication": "awaiting_ci",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
+      "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
+      "reused": false
+    },
+    {
+      "id": "lookup:aromatica:1305",
+      "sku": "1305",
+      "name": "아로마티카 티트리 밸런싱 클렌징 바",
+      "category": "cleanser",
+      "volume": "110g",
+      "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1305",
+      "market": "KR",
+      "version": "국내 공식 110g 건조중량 (수분 포함 145g) 본품",
+      "evidenceUrl": "https://aromatica.co.kr/product/detail.html?cate_no=984&display_group=1&product_no=1305",
+      "evidenceSourceType": "domestic_brand_statutory_disclosure",
+      "manufacturer": "(주) 아로마티카",
+      "responsibleDistributor": "(주) 아로마티카",
+      "checkedAt": "2026-12-06T07:18:13Z",
+      "ingredients": [
+        "코코넛야자오일",
+        "정제수",
+        "해바라기씨오일",
+        "올리브껍질오일",
+        "소듐하이드록사이드",
+        "올리브오일",
+        "시어버터",
+        "스위트아몬드오일",
+        "티트리잎오일(10,000ppm)",
+        "티트리잎(2,000ppm)",
+        "살리실릭애씨드",
+        "토코페롤",
+        "리모넨"
+      ],
+      "status": "verified_official_disclosure",
+      "publication": "awaiting_ci",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
+      "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
+      "reused": false
+    },
+    {
+      "id": "lookup:aromatica:1954",
+      "sku": "1954",
+      "name": "아로마티카 글로우 비타 굿나잇 크림 오렌지 앤 네롤리",
+      "category": "moisturizer",
+      "volume": "90g",
+      "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1954",
+      "market": "KR",
+      "version": "국내 공식 90g 본품",
+      "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1201&display_group=1&product_no=1954",
+      "evidenceSourceType": "domestic_brand_statutory_disclosure",
+      "manufacturer": "(주) 아로마티카",
+      "responsibleDistributor": "(주) 아로마티카",
+      "checkedAt": "2026-12-06T07:18:13Z",
+      "ingredients": [
+        "정제수",
+        "부틸렌글라이콜",
+        "글리세린",
+        "나이아신아마이드(50,000ppm)",
+        "에틸헥실팔미테이트",
+        "다이카프릴릴카보네이트",
+        "1,2-헥산다이올",
+        "C13-15알케인",
+        "라벤더추출물",
+        "세테아릴올리베이트",
+        "솔비탄올리베이트",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "알지닌",
+        "폴리글리세릴-6올리에이트",
+        "리모넨",
+        "오렌지껍질오일(1,700ppm)",
+        "락토바실러스/아세로라체리발효물",
+        "에틸헥실글리세린",
+        "글리세릴아크릴레이트/아크릴릭애씨드코폴리머",
+        "피브이엠/엠에이코폴리머",
+        "인도멀구슬나무꽃추출물",
+        "다이소듐이디티에이",
+        "홀리바질잎추출물",
+        "인도멀구슬나무잎추출물",
+        "만다린껍질오일",
+        "울금뿌리추출물",
+        "세라마이드엔피",
+        "클레리오일",
+        "참산호말추출물",
+        "리날룰",
+        "비터오렌지꽃오일(50ppm)",
+        "비터오렌지잎/잔가지오일",
+        "토코페롤(7ppm)",
+        "티아민에이치씨엘(1ppm)",
+        "벤질글라이콜",
+        "피리독신에이치씨엘(500ppb)",
+        "아스코빅애씨드(10ppb)",
+        "바이오틴(1ppb)",
+        "메나다이온(1ppb)",
+        "리보플라빈(1ppb)"
+      ],
+      "status": "verified_official_disclosure",
+      "publication": "awaiting_ci",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
+      "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
+      "reused": false
     }
   ],
   "counts": {
-    "searchEligible": 8368,
+    "searchEligible": 8367,
     "verifiedInMain": 338,
-    "pendingInMain": 8030,
+    "pendingInMain": 8029,
     "verifiedLedgerOnly": 2
   },
   "catalogCountCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
   "lastBatch": {
-    "newVerified": 2,
-    "reused": 14,
-    "unverified": 7,
+    "newVerified": 3,
+    "reused": 0,
+    "unverified": 1,
     "unverifiedLookupIds": [
-      "lookup:ariul:544",
-      "lookup:ariul:587",
-      "lookup:ariul:605",
-      "listed:25582b7667e712004009543f",
-      "listed:9481c7218d697118b89b92ce",
-      "listed:7008621f141ad5e5a0744f2d",
-      "listed:3c5c0e8c91069e2e511a2456"
+      "lookup:aromatica:1203"
     ],
-    "outOfScope": 0,
+    "outOfScope": 1,
+    "outOfScopeLookupIds": [
+      "lookup:aromatica:1469"
+    ],
     "lookupIds": [
-      "lookup:ariul:579",
-      "lookup:ariul:586"
+      "lookup:aromatica:1146",
+      "lookup:aromatica:1305",
+      "lookup:aromatica:1954"
     ],
-    "publication": "merged_and_main_verified",
-    "actualMerge": true,
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/633",
-    "prHead": "ec74a199f5e4346ea9bec3f45f468943cdd3c387",
-    "baseCommit": "10b07864e6d57de60ebc63a3b24e86d9f1768c82",
+    "publication": "awaiting_ci",
+    "actualMerge": false,
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
+    "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
+    "baseCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -18402,43 +18540,14 @@
       "moisturizer"
     ],
     "ci": {
-      "localSearchAndFormulaTests": 257,
+      "localSearchAndFormulaTests": 260,
       "localReplaySourceRunId": 47616300210,
-      "localReplayBefore": 272,
-      "localReplayAfter": 242,
+      "localReplayBefore": 275,
+      "localReplayAfter": 245,
       "localReplayExistingReviewOnly": 30,
-      "status": "success",
-      "regressionRunId": 47621197407,
-      "publicationReplayRunId": 47621197414,
-      "previousFailedReplayRunId": 47619944878,
-      "regressionConclusion": "success",
-      "productionBuild": "success",
-      "publicationReplayConclusion": "success",
-      "publicationReplayJobId": 145992434023,
-      "currentReplaySourceRunId": 47616300210,
-      "currentReplayBefore": 272,
-      "currentReplayAfter": 242,
-      "currentReplayExistingReviewOnly": 30,
-      "exactMergedTreeMatched": true,
-      "localActualReplayPassedTests": 257
-    },
-    "reusedLookupIds": [
-      "lookup:aplb:259",
-      "lookup:aplb:261",
-      "lookup:ariul:330",
-      "lookup:ariul:331",
-      "lookup:ariul:332",
-      "lookup:ariul:349",
-      "lookup:ariul:372",
-      "lookup:ariul:388",
-      "lookup:ariul:448",
-      "lookup:ariul:478",
-      "lookup:ariul:483",
-      "lookup:ariul:525",
-      "lookup:ariul:526",
-      "lookup:ariul:527"
-    ],
-    "mergeCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a"
+      "status": "in_progress",
+      "publicationReplayRunId": 47622263396
+    }
   },
   "mergeCommit": "16b97c6aea8ce8c49457f04b4a91592b57ac799a",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
@@ -18564,6 +18673,15 @@
       "reason": "공식 고시 사용법은 얼굴에 3~5분 붙였다 떼는 팩 전용. 동일 고시명의 1167과 용량·포장 단위가 달라 하나의 판매 ID로 병합하지 않음.",
       "evidenceUrl": "https://aprilskin.com/product/detail.html?item_code=P0000BZT000Q&product_no=1345",
       "checkedAt": "2026-12-06T00:46:15.469Z"
+    },
+    {
+      "id": "lookup:aromatica:1469",
+      "name": "아로마티카 바이탈라이징 로즈마리 올인원 로션",
+      "market": "KR",
+      "volume": "300ml",
+      "reason": "공식 300ml 상세의 사용법은 샤워 후 온몸에 마사지하는 바디 로션이다. 검색 데이터의 보습제 분류를 확인했으며 얼굴용 전성분 검수 범위에서 제외했다.",
+      "evidenceUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1469",
+      "checkedAt": "2026-12-06T07:19:50Z"
     }
   ],
   "publicationPipelineVerification": {
@@ -21087,7 +21205,18 @@
       }
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/635",
+    "prHead": "e715b5506b1ad4552b975afafadbbb4aaf547f43",
+    "lookupIds": [
+      "lookup:aromatica:1146",
+      "lookup:aromatica:1305",
+      "lookup:aromatica:1954"
+    ],
+    "openedAt": "2026-12-06T07:19:50Z",
+    "status": "awaiting_ci",
+    "publicationReplayRunId": 47622263396
+  },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -21119,7 +21248,7 @@
       "verified": 80
     },
     "moisturizer": {
-      "eligible": 2278,
+      "eligible": 2277,
       "verified": 102
     },
     "sunscreen": {
