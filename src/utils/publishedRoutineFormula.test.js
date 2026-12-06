@@ -13,8 +13,17 @@ test("reads the statutory Korean disclosure for the exact Blanc Nature Calming S
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ category: "serum", volume: "30ml" });
   expect(exactRoutineLookupProducts(product.name, "serum")).toContain(product);
-  const saved = publishedFormulas[id];
-  expect(readOfficialFormula(null, product, Date.parse(saved.checkedAt))).toBe(saved);
+  const active = publishedFormulas[id];
+  const archive = recheckArchive.products[id];
+  // A genuine recheck hold may archive this fixture. Keep its exact historical
+  // assertions and verify that the production reader never treats it as active.
+  if (!active) {
+    expect(archive).toBeDefined();
+    expect(archive).toMatchObject({ eligibility: "review_only", currentlyActive: false });
+    expect(archive.latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
+  }
+  const saved = active ?? archive.versions[archive.latestRecheck.previousEvidenceHash].previousVerified;
+  expect(readOfficialFormula(null, product, Date.parse(saved.checkedAt))).toBe(active ?? null);
   expect(saved.sourceUrl).toBe(product.officialUrl);
   expect(saved.ingredients).toHaveLength(44);
   expect(saved.ingredients.at(-1)).toBe("포타슘하이알루로네이트");
