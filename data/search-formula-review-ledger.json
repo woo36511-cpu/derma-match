@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:30:13Z",
-  "catalogCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
+  "updatedAt": "2026-12-06T08:35:43Z",
+  "catalogCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:131",
   "nextLookupIds": [
@@ -18797,11 +18797,13 @@
         "에틸헥실글리세린"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
       "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
       "reused": true,
-      "reusedFromLookupId": "lookup:aromatica:1146"
+      "reusedFromLookupId": "lookup:aromatica:1146",
+      "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+      "ciRunId": 47627991214
     },
     {
       "id": "lookup:aromatica:2730",
@@ -18869,11 +18871,13 @@
         "리날룰"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
       "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
       "reused": true,
-      "reusedFromLookupId": "lookup:aromatica:2421"
+      "reusedFromLookupId": "lookup:aromatica:2421",
+      "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+      "ciRunId": 47627991214
     },
     {
       "id": "lookup:avca:130",
@@ -18914,10 +18918,13 @@
         "병풀추출물"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
       "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+      "ciRunId": 47627991214,
+      "identityNote": "공식 130 상품 상세의 판매명은 여드름케어 클렌징폼이며 같은 상세의 200ml 법정 고시 이미지는 아크네 클리어 저자극 클렌징 폼으로 표기했다. 공식 이미지와 책임판매업자 판매 고시의 20개 전성분 순서가 일치했다."
     },
     {
       "id": "lookup:avca:131",
@@ -18980,19 +18987,22 @@
         "포타슘하이알루로네이트"
       ],
       "status": "verified_official_disclosure",
-      "publication": "awaiting_ci",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
       "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
-      "reused": false
+      "reused": false,
+      "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+      "ciRunId": 47627991214,
+      "identityNote": "공식 131 상품 상세의 200ml 법정 고시 이미지와 책임판매업자 판매 고시의 42개 전성분 순서가 일치했다. GS SHOP에 더 이전에 색인된 고시는 동일 42개 성분을 일부 다른 순서로 표기해, 게시 배열은 현재 공식 SKU 이미지의 순서를 사용했다."
     }
   ],
   "counts": {
     "searchEligible": 8374,
-    "verifiedInMain": 345,
-    "pendingInMain": 8029,
+    "verifiedInMain": 349,
+    "pendingInMain": 8025,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
+  "catalogCountCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
   "lastBatch": {
     "newVerified": 2,
     "reused": 2,
@@ -19011,8 +19021,8 @@
     "outOfScopeLookupIds": [
       "lookup:avca:127"
     ],
-    "publication": "awaiting_ci",
-    "actualMerge": false,
+    "publication": "merged_and_main_verified",
+    "actualMerge": true,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
     "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
     "baseCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
@@ -19023,19 +19033,27 @@
       "moisturizer"
     ],
     "ci": {
-      "status": "in_progress",
+      "status": "completed",
       "localSearchAndFormulaTests": 280,
       "regressionRunId": 47627991214,
-      "regressionConclusion": null,
+      "regressionConclusion": "success",
       "publicationReplayRunId": 47627991158,
       "publicationReplayJobId": 146013755987,
-      "publicationReplayConclusion": null,
+      "publicationReplayConclusion": "success",
       "localReplaySourceRunId": 47623745992,
       "localReplayBefore": 283,
       "localReplayAfter": 253,
       "localReplayExistingReviewOnly": 30,
       "localReplayFormulaTests": 270,
-      "localReplayNewLookupIdsRetained": true
+      "localReplayNewLookupIdsRetained": true,
+      "productionBuildJobId": 146015138926,
+      "productionBuildConclusion": "success",
+      "remoteReplaySourceRunId": 47623745992,
+      "remoteReplayBefore": 283,
+      "remoteReplayAfter": 253,
+      "remoteReplayReviewOnly": 30,
+      "newlyReviewOnlyComparedWithPriorSuccessfulRun": 0,
+      "exactMergedTreeMatched": true
     },
     "brandHandoffCheck": {
       "brandLedgerFileSha": "93a5254c24bc24a93051f6bebaa748f61d1ece2d",
@@ -19044,9 +19062,10 @@
         "listed:0abc87c3935e63fe74d76797"
       ],
       "checkedMain": "41d4aa8cd12ac3dadbb18447d97b251b61f485df"
-    }
+    },
+    "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0"
   },
-  "mergeCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
+  "mergeCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
   "outOfScopeLookupIds": [
     {
@@ -21960,6 +21979,18 @@
             "localIntegratedTests": 274,
             "exactMergedTreeMatched": true
           }
+        },
+        "notificationEvidence": {
+          "status": "recovered_and_merged_matched_snapshot",
+          "observedAt": "2026-12-06T08:35:43Z",
+          "failedRunId": 47625167876,
+          "failedTargetHead": "d3c5bacc3fa3d747e6f913fbec58d0002b9f6180",
+          "recoveryRunId": 47625958388,
+          "firstObservedAffectedCount": 5,
+          "repeatAffectedCount": 6,
+          "followingBatchNewParserCaseCount": 4,
+          "followingBatchMergedCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+          "userActionRequired": false
         }
       },
       "followingBatchAutomaticCheck": {
@@ -21978,25 +22009,16 @@
           "lookup:avca:131"
         ],
         "manualSourceVerificationCompleted": true,
-        "notes": "아로마티카는 상품 ID·용량과 일치하는 목록형 법정 고시를 자동 검수기가 읽지 못한다. 아브카 2건은 공식 상세의 SKU별 이미지에 국내 전성분 고시가 있으며 현재 텍스트 파서는 읽지 못한다. 새 제품 4건은 로컬 재현에서 유지됐다."
+        "notes": "아로마티카는 상품 ID·용량과 일치하는 목록형 법정 고시를 자동 검수기가 읽지 못한다. 아브카 2건은 공식 상세의 SKU별 이미지에 국내 전성분 고시가 있으며 현재 텍스트 파서는 읽지 못한다. 새 제품 4건은 로컬 재현에서 유지됐다.",
+        "manualPublicationMergedCommit": "48713ec1f0450f37d04532386ac7d72338f1e2d0",
+        "publicationReplayRunId": 47627991158,
+        "publicationReplayJobId": 146013755987,
+        "allFourRetainedInRemoteReplay": true,
+        "remainingAction": "아로마티카 고시 블록과 제품 SKU를 직접 연결해 자동 확인하고, 아브카의 명시된 공식 CDN 경로는 원본 페이지와 이미지 해시가 모두 일치할 때 검토를 재사용하도록 검증한다. 현재 이미지 재사용 경로의 동일 출처 요건과 상충 고시 보류 조건이 적용된다."
       }
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/640",
-    "prHead": "2dd35cd63c5ae4adc0f0127e56a237774593c54e",
-    "baseCommit": "41d4aa8cd12ac3dadbb18447d97b251b61f485df",
-    "lookupIds": [
-      "lookup:aromatica:2697",
-      "lookup:aromatica:2730",
-      "lookup:avca:130",
-      "lookup:avca:131"
-    ],
-    "openedAt": "2026-12-06T08:27:36Z",
-    "status": "awaiting_ci",
-    "regressionRunId": 47627991214,
-    "publicationReplayRunId": 47627991158
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -22017,7 +22039,7 @@
   "countByCategory": {
     "cleanser": {
       "eligible": 1818,
-      "verified": 95
+      "verified": 98
     },
     "toner": {
       "eligible": 1439,
@@ -22025,7 +22047,7 @@
     },
     "serum": {
       "eligible": 2424,
-      "verified": 81
+      "verified": 82
     },
     "moisturizer": {
       "eligible": 2279,
