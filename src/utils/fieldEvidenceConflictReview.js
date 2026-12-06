@@ -28,16 +28,25 @@ function band(grade){
 // The bands represent provenance, not product performance or probabilities.
 // Only equal bands are close enough to use a verified document revision date.
 function reviewFieldConflict({id,formula,hash,field,claims=[],now=Date.now()}){
- const reviewed=claims.filter(c=>c?.field===field).map(claim=>{
+ // Explicit verified formula contradictions are product-wide, not merely a
+ // disputed description. A different field cannot hide a version conflict.
+ const allReviewed=claims.filter(Boolean).map(claim=>{
   const grade=assessEvidence({id,formula,hash,claim,now});
   return {claim,grade,band:grade.accepted?band(grade):null,sourceDay:verifiedSourceDay(claim,now)};
  });
+ const reviewed=allReviewed.filter(x=>x.claim.field===field);
  const accepted=reviewed.filter(x=>x.grade.accepted);
  const candidates=accepted.filter(x=>x.band!==null&&descriptiveFields.has(field));
  const base={field,reviewed,selected:null,comparisonCandidate:null,approvalEffect:"none"};
- if(reviewed.some(x=>["declared_formula_conflict","canonical_identity_mismatch"].includes(x.grade.reason)||
-   (x.claim.unresolvedConflict===true&&x.claim.lookupId===id&&x.claim.formulaHash===hash)))
-  return {...base,status:"identity_or_version_review_required"};
+ if(allReviewed.some(({claim,grade})=>{
+  const related=claim.lookupId===id&&claim.formulaHash===hash;
+  if(!related)return claim.field===field&&grade.reason==="canonical_identity_mismatch";
+  if(grade.reason==="declared_formula_conflict"||claim.unresolvedConflict===true)return true;
+  // Do not let canonical-source status conceal a contradictory declaration.
+  const observed=claim.identity?.observedIngredients;
+  return grade.accepted&&((observed!=null&&!same(observed,formula.ingredients))||
+    (nonempty(claim.identity?.formulaHash)&&claim.identity.formulaHash!==hash));
+ }))return {...base,status:"identity_or_version_review_required"};
  if(!candidates.length)return {...base,status:"no_comparable_description"};
  const topBand=Math.max(...candidates.map(x=>x.band));
  const top=candidates.filter(x=>x.band===topBand);
