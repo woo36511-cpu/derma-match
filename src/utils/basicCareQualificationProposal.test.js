@@ -3,6 +3,8 @@ import path from "path";
 import {createHash} from "crypto";
 import {proposeBasicCareApprovals} from "../../scripts/qualification/proposeBasicCareApprovals.mjs";
 import registry from "../data/basicCareRecommendationApprovals.json";
+import alternateEvidence from "../data/basicCareAlternateEvidence.json";
+import factContract from "./basicCareEvidenceFacts";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -18,7 +20,7 @@ const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{
 const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
 test("actual catalog: append-only basic proposals pass real runtime and exact experience identity",async()=>{
- const now=Date.now(),before=JSON.stringify({registry,formulas,evidence,approvals,reviews});
+ const now=Date.now(),before=JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence});
  const select=records=>selectReviewedBasicCare({inputs,confirmation,records,fingerprint,now});
  const occupiedCheck=(id,f)=>{
   const resolved=getRoutineLookupProduct(id),canonical=getCanonicalRoutineProductId(id);
@@ -29,13 +31,47 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   const never=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}});
   return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash&&never.length===0;
  };
- const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,occupiedCheck,select,experienceCheck,now});
+ const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,experienceCheck,now});
  expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
- expect(JSON.stringify({registry,formulas,evidence,approvals,reviews})).toBe(before);
+ expect(JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence})).toBe(before);
  const old=await select(registry.records),after=await select(result.registry.records);
  expect(old.every(p=>after.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
  for(const p of result.added){expect(after.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
+ // Report actual resolver-filtered candidates, not another name-based catalog estimate.
+ const groups=["cleanser","toner","serum","moisturizer"].map(category=>{
+  const pending=result.needsEvidence.filter(x=>x.category===category).sort((a,b)=>a.missing.length-b.missing.length||a.lookupId.localeCompare(b.lookupId));
+  const brands=new Map();
+  for(const x of pending){const brand=x.lookupId.split(":")[1];if(!brands.has(brand))brands.set(brand,[]);brands.get(brand).push({...x,name:formulas[x.lookupId].name,sourceUrl:formulas[x.lookupId].sourceUrl});}
+  const queues=[...brands.values()].sort((a,b)=>a[0].missing.length-b[0].missing.length||a[0].lookupId.localeCompare(b[0].lookupId));
+  const next=[];for(let index=0;queues.some(q=>q.length>index)&&next.length<12;index++){for(const q of queues){if(q[index]&&next.length<12)next.push(q[index]);}}
+  return {category,pending:pending.length,added:result.added.filter(x=>formulas[x.lookupId].category===category).length,next};
+ });
+ console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
+ result.priorityQueue=groups;
+ // Count actual field grades from the shared contract, never convert partial
+ // evidence or fixture tests into production approvals.
+ const grades={},gaps={};
+ for(const [id,f] of Object.entries(formulas)){
+  const c=grades[f.category]??={verifiedIds:0,S:0,A:0,B:0,C:0,D:0,limitedDescriptions:0,conflicts:0,sourceReviewPending:0};
+  c.verifiedIds++;
+  const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash:await fingerprint(f),evidence:evidence[id],alternate:alternateEvidence[id],now});
+  for(const items of Object.values(resolved.graded.fields))for(const x of items){c[x.tier]++;if(x.use==="limited_product_description"||x.link==="product_only")c.limitedDescriptions++;}
+  if(["canonical_identity_mismatch","declared_formula_conflict","existing_fact_conflict"].includes(resolved.reason)||resolved.graded.conflicts.length)c.conflicts++;
+  if(resolved.reason==="source_review_pending")c.sourceReviewPending++;
+ }
+ for(const x of result.needsEvidence){const g=gaps[x.category]??={};for(const field of x.missing)g[field]=(g[field]??0)+1;}
+ const comparisons=await selectReviewedBasicCare({inputs:{...inputs,context:{...inputs.context,careNeeds:{lightTextureNeed:8}}},confirmation,records:result.registry.records,fingerprint,now});
+ expect(new Set(comparisons.map(x=>x.id)).size).toBe(comparisons.length);
+ expect(comparisons.map(x=>x.id).sort()).toEqual(after.map(x=>x.id).sort());
+ for(const p of comparisons){
+  expect(await experienceCheck(p,formulas[p.id])).toBe(true);
+  expect(p.hydrationLevel).toBeNull();expect(p.texture).toBeNull();expect(p.sensitivitySafe).toBe(false);
+  expect(p.comparison!=="description_matches_preference"||p.manufacturerFinish==="light").toBe(true);
+ }
+ const gradeAudit={grades,gaps,existingEligible:old.map(x=>x.id),proposed:result.added.map(x=>x.lookupId),comparison:comparisons.map(x=>({id:x.id,slot:x.slot,comparison:x.comparison,evidenceGrades:x.evidenceGrades})),mainApprovalEffect:"none",productionEffect:"none"};
+ console.log("FIELD_EVIDENCE_INTEGRATED_AUDIT "+JSON.stringify(gradeAudit));
+ result.fieldEvidenceAudit=gradeAudit;
  const output=process.env.BASIC_CARE_PROPOSAL_PATH;
  console.log("BASIC_CARE_APPROVAL_PROPOSAL "+JSON.stringify({added:result.added.map(x=>({id:x.lookupId,name:x.name,formulaHash:x.formulaHash})),blocked:result.blocked.length,needsEvidence:result.needsEvidence.length,existing:old.length}));
  if(output){const resolved=path.resolve(output),relative=path.relative(process.cwd(),resolved);if(!relative.startsWith(".."+path.sep)||path.isAbsolute(relative))throw Error("Output must be outside checkout");fs.writeFileSync(resolved,JSON.stringify(result,null,2)+"\n",{flag:"wx"});}
