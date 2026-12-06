@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:51:59Z",
-  "baseCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+  "updatedAt": "2026-12-06T14:48:28Z",
+  "baseCommit": "82661e99574881c517ad8e84d44e1ba81b62c004",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "브리올옴므",
+  "nextBrandKey": "브링그린",
   "counts": {
     "queue": 475,
-    "brandsChecked": 181,
+    "brandsChecked": 182,
     "brandsFullyCovered": 0,
-    "newCandidates": 4,
-    "pendingPublication": 0
+    "newCandidates": 7,
+    "pendingPublication": 7
   },
   "brands": {
     "비오투름": {
@@ -2495,6 +2495,14 @@
         ],
         "status": "same_five_no_new_candidate",
         "reconfirmedAt": "2026-12-06T08:14:27Z"
+      },
+      "latestRevisit": {
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "status": "public_list_reconfirmed",
+        "lastPage": 1,
+        "listedRows": 5,
+        "newCandidates": 0,
+        "checkedAt": "2026-12-06"
       }
     },
     "프랭클리": {
@@ -49375,20 +49383,343 @@
           "nextAction": "공식 수입사 또는 허용 국내 판매처의 단품 상세 확인."
         }
       ]
+    },
+    "브리올옴므": {
+      "brand": "브리올옴므",
+      "aliases": [
+        "Briall Homme",
+        "브리올 옴므"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-06",
+      "categories": {
+        "cleanser": "공식 전체와 클렌징 분류 대조. 오일 23 신규, 폼 22 기존 ID 유지.",
+        "toner": "공식 기초·수분·진정과 옥션 단품 상세 대조. 30·32 신규.",
+        "serum": "공식 미백·집중 관리와 옥션 단품 상세 대조. 에센스 52 신규.",
+        "moisturizer": "공식 기초·수분·진정과 옥션 단품 상세 대조. 31·33·62 신규, 수분크림 34 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=24",
+          "scope": "공식 전제품",
+          "httpStatus": 200,
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedRows": 29,
+          "lastPageProof": "공식 더보기 총 페이지가 2이고 실제 둘째 페이지에 중복 없는 상품 9건이 표시됨.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=25",
+          "scope": "공식 클렌징",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 6,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=26",
+          "scope": "공식 기초 스킨케어",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 16,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=27",
+          "scope": "톤업·비비",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 6,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=52",
+          "scope": "베스트",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 12,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=56",
+          "scope": "스페셜 케어",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 9,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=73",
+          "scope": "세안",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 3,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=75",
+          "scope": "수분",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 10,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=76",
+          "scope": "진정",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 8,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/product/list.html?cate_no=78",
+          "scope": "미백",
+          "httpStatus": 200,
+          "lastPage": 1,
+          "listedRows": 3,
+          "lastPageProof": "목록과 페이지 이동·더보기 표시 대조. 추가 페이지 링크 없음.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://www.briall.co.kr/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "listedProductUrls": 30,
+          "status": "checked",
+          "lastPage": 1,
+          "checkedAt": "2026-12-06",
+          "observation": "목록에 없던 기획 96과 구강 97은 조사 범위 밖."
+        },
+        {
+          "url": "https://stores.auction.co.kr/briall/List",
+          "scope": "옥션 공식 판매자 전체상품",
+          "lastPage": 1,
+          "lastPageProof": "공개 목록 하단 페이지 번호 1만 표시.",
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "url": "https://m.gmarket.co.kr/n/minishop/briall?all=true",
+          "scope": "G마켓 공식 판매자 공개 목록",
+          "firstPageChecked": true,
+          "lastPage": null,
+          "status": "partially_checked",
+          "checkedAt": "2026-12-06"
+        }
+      ],
+      "unconfirmed": [
+        "G마켓 및 기타 허용 국내 판매처 전체 브랜드 목록의 마지막 페이지",
+        "화이트닝 프레시 아이크림 53의 눈가 외 일반 얼굴 보습용 사용 범위"
+      ],
+      "existingAndExcluded": [
+        {
+          "sourceProductId": "22",
+          "id": "listed:70078933706f066a7228acfb",
+          "reason": "기존 폼클렌징 500ml와 동일."
+        },
+        {
+          "sourceProductId": "34",
+          "id": "listed:1797f8b1b27239efe8557b8b",
+          "reason": "기존 수분크림 50ml와 동일."
+        },
+        {
+          "sourceProductId": "24",
+          "reason": "클렌징 분류에도 표시되나 국내 판매 상세의 용도는 각질 제거 필링젤."
+        },
+        {
+          "sourceProductId": "29",
+          "reason": "공식 톤업·BB 카테고리의 즉각 톤업 제품."
+        },
+        {
+          "sourceProductId": "35",
+          "reason": "공식 스페셜 케어 슬리핑팩."
+        },
+        {
+          "reason": "동일 본품 묶음과 증정 구성, 선크림·BB·구강 제품은 범위 제외."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:0942c250bc7a4afcbb295",
+          "name": "브리올옴므 브라이트닝 클렌징 오일",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=23",
+          "sourceProductId": "23",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B276019891",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        },
+        {
+          "id": "listed:ea95d409182bf8b94c0b5",
+          "name": "브리올옴므 퍼펙트 화이트닝 스킨토너 중건성",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=30",
+          "sourceProductId": "30",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B277711365",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        },
+        {
+          "id": "listed:389424c4fa3fc1a913dad",
+          "name": "브리올옴므 퍼펙트 화이트닝 로션 중건성",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=31",
+          "sourceProductId": "31",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B277711661",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        },
+        {
+          "id": "listed:d4354d13e6cbda4d8c8cc",
+          "name": "브리올옴므 안티세범 화이트닝 남자 스킨토너 지복합성",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=32",
+          "sourceProductId": "32",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B277709998",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        },
+        {
+          "id": "listed:ffd5de7134c3300f2e27d",
+          "name": "브리올옴므 안티세범 화이트닝 남자 로션 지복합성",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=33",
+          "sourceProductId": "33",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B277711079",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        },
+        {
+          "id": "listed:f10c92502ebe7d8206579",
+          "name": "브리올옴므 인텐시브 10% 화이트닝 에센스",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=52",
+          "sourceProductId": "52",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B463572461",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        },
+        {
+          "id": "listed:f713fce9f2320d2c3ce03",
+          "name": "브리올옴므 더 이지 화이트닝 남자 스킨 로션 올인원",
+          "brand": "브리올옴므",
+          "brandAlias": "Briall Homme",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "listingUrl": "https://www.briall.co.kr/product/detail.html?product_no=62",
+          "sourceProductId": "62",
+          "retailEvidenceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C310149121",
+          "checkedAt": "2026-12-06",
+          "source": "국내 공식몰 직접 상품 상세·옥션 브랜드 판매자 상품 상세",
+          "stockStatus": "official_domestic_single_in_stock",
+          "discontinuedStatus": "not_observed",
+          "registration": "pending_ci",
+          "pr": 653,
+          "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+          "validationRunId": 47662864097
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "화이트닝 프레시 아이크림 포 페이스",
+          "volume": "70ml",
+          "sourceProductId": "53",
+          "sourceUrl": "https://www.briall.co.kr/product/detail.html?product_no=53",
+          "checkedAt": "2026-12-06",
+          "status": "use_area_pending",
+          "nextAction": "공식 사용설명·포장 또는 브랜드 공식 안내에서 눈가 외 얼굴용 보습 용도 확인."
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-06T12:51:59Z",
+    "checkedAt": "2026-12-06T14:48:28Z",
     "oldPendingPr": 400,
     "oldPendingPrStatus": "merged",
-    "mainCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-    "newlyMerged": 4,
+    "mainCommit": "82661e99574881c517ad8e84d44e1ba81b62c004",
+    "newlyMerged": 0,
     "productionVerified": 1,
-    "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 650,
-    "newPrHead": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
-    "newPrStatus": "passed_and_merged",
-    "newlySubmitted": 4,
+    "deploymentStatus": "six_hour_wait_and_active_formula_display_regression",
+    "newPr": 653,
+    "newPrHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+    "newPrStatus": "in_progress",
+    "newlySubmitted": 7,
     "latestReadyProductionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
     "latestReadyProductionAt": "2026-12-06T09:46:04.106Z",
     "otherPendingPrs": [],
@@ -49416,7 +49747,7 @@
       "result": "판매 목록 확인 · 전성분 검수 전",
       "addToRoutineButtonVisible": true
     },
-    "nextProductionPending": 131,
+    "nextProductionPending": 82,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -49462,7 +49793,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
     "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-    "aliasCheckedAt": "2026-12-06T12:51:59Z",
+    "aliasCheckedAt": "2026-12-06T14:48:28Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -49490,7 +49821,7 @@
       "category": "moisturizer",
       "result": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+    "latestUnpublishedMain": "82661e99574881c517ad8e84d44e1ba81b62c004",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -49968,7 +50299,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T12:51:59Z",
+    "lastProductionRequestCheckAt": "2026-12-06T14:48:28Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
@@ -49987,34 +50318,57 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T12:51:59Z",
+      "checkedAt": "2026-12-06T14:48:28Z",
       "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "latestMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+      "latestMain": "82661e99574881c517ad8e84d44e1ba81b62c004",
       "currentlyOperatingActiveFormulaCount": 363,
-      "previousOperatingFormulaGap": 120,
-      "operatingActiveFormulasMissingFromLatestMain": 123,
+      "previousOperatingFormulaGap": 123,
+      "operatingActiveFormulasMissingFromLatestMain": 152,
       "additionalActiveOnlyOnCurrentOperatingBuildIds": [
-        "lookup:aplb:292",
-        "lookup:aplb:294",
-        "lookup:aplb:296"
+        "lookup:aestura:1012",
+        "lookup:aestura:1111",
+        "lookup:aplb:258",
+        "lookup:aplb:262",
+        "lookup:aplb:265",
+        "lookup:aplb:266",
+        "lookup:aplb:268",
+        "lookup:aplb:269",
+        "lookup:aplb:270",
+        "lookup:aplb:271",
+        "lookup:aplb:272",
+        "lookup:aplb:273",
+        "lookup:aplb:274",
+        "lookup:aplb:275",
+        "lookup:aplb:276",
+        "lookup:aplb:277",
+        "lookup:aplb:278",
+        "lookup:aplb:279",
+        "lookup:aplb:280",
+        "lookup:aplb:281",
+        "lookup:aplb:288",
+        "lookup:aplb:289",
+        "lookup:aplb:291",
+        "lookup:aplb:293",
+        "lookup:aplb:295",
+        "lookup:aplb:297",
+        "lookup:aplb:298",
+        "lookup:beplain:43",
+        "lookup:logicallyskin:48"
       ],
       "newerMainRetailIdsNotInOperatingBuild": 82,
       "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-      "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
+      "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
       "runtimeBadgeComparison": {
-        "scope": 123,
-        "currentOperatingSearchIdCount": 123,
-        "latestMainSearchIdCount": 123,
-        "currentOperatingConfirmationBadgeCount": 123,
+        "scope": 152,
+        "currentOperatingSearchIdCount": 152,
+        "latestMainSearchIdCount": 152,
+        "currentOperatingConfirmationBadgeCount": 152,
         "latestMainConfirmationBadgeCount": 0,
         "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
-        "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인.",
-        "applicableThroughCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-        "applicability": "이전 화면 판정 비교 이후 표시 코드는 동일. 검색 데이터만 4건 추가됐고 운영과 main의 기존 활성 ID 차이는 123건으로 유지."
+        "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a"
       },
       "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-      "mainFirstParentCommitsCompared": 40
+      "mainFirstParentCommitsCompared": 44
     },
     "latestVercelRequestChecked": {
       "id": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
@@ -50023,16 +50377,16 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-06T12:51:59Z",
+      "checkedAt": "2026-12-06T14:48:28Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-      "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "same_operating_window_and_six_hour_wait",
+      "latestSeenMain": "82661e99574881c517ad8e84d44e1ba81b62c004",
+      "slotStartedAt": "2026-12-06T13:15:00.000Z",
+      "status": "six_hour_wait_and_active_formula_display_regression",
       "latestProductionRequest": {
         "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
         "createdAt": "2026-12-06T09:45:26.655Z",
@@ -50042,74 +50396,83 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-        "runId": 47651593188,
-        "status": "in_progress",
-        "conclusion": null
+        "commit": "82661e99574881c517ad8e84d44e1ba81b62c004",
+        "status": "no_push_run_found"
       },
       "latestValidatedMain": {
-        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
-        "runId": 47645817286,
+        "commit": "16a752e8acbda10663c8412332427ed3831f43c0",
+        "runId": 47658265806,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
       },
-      "mergedSearchPr": {
-        "number": 650,
-        "head": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
-        "runId": 47650987117,
-        "status": "completed",
-        "conclusion": "success",
-        "build": "success",
-        "buildJobId": 146088266923,
-        "combinedTree": "22e5387bae2937af270dd63fdf2572c9bd6a180a",
-        "localTests": 29,
-        "localBuild": "success"
-      },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T12:51:59Z",
+        "checkedAt": "2026-12-06T14:48:28Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+        "latestMain": "82661e99574881c517ad8e84d44e1ba81b62c004",
         "currentlyOperatingActiveFormulaCount": 363,
-        "previousOperatingFormulaGap": 120,
-        "operatingActiveFormulasMissingFromLatestMain": 123,
+        "previousOperatingFormulaGap": 123,
+        "operatingActiveFormulasMissingFromLatestMain": 152,
         "additionalActiveOnlyOnCurrentOperatingBuildIds": [
-          "lookup:aplb:292",
-          "lookup:aplb:294",
-          "lookup:aplb:296"
+          "lookup:aestura:1012",
+          "lookup:aestura:1111",
+          "lookup:aplb:258",
+          "lookup:aplb:262",
+          "lookup:aplb:265",
+          "lookup:aplb:266",
+          "lookup:aplb:268",
+          "lookup:aplb:269",
+          "lookup:aplb:270",
+          "lookup:aplb:271",
+          "lookup:aplb:272",
+          "lookup:aplb:273",
+          "lookup:aplb:274",
+          "lookup:aplb:275",
+          "lookup:aplb:276",
+          "lookup:aplb:277",
+          "lookup:aplb:278",
+          "lookup:aplb:279",
+          "lookup:aplb:280",
+          "lookup:aplb:281",
+          "lookup:aplb:288",
+          "lookup:aplb:289",
+          "lookup:aplb:291",
+          "lookup:aplb:293",
+          "lookup:aplb:295",
+          "lookup:aplb:297",
+          "lookup:aplb:298",
+          "lookup:beplain:43",
+          "lookup:logicallyskin:48"
         ],
         "newerMainRetailIdsNotInOperatingBuild": 82,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
+        "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
         "runtimeBadgeComparison": {
-          "scope": 123,
-          "currentOperatingSearchIdCount": 123,
-          "latestMainSearchIdCount": 123,
-          "currentOperatingConfirmationBadgeCount": 123,
+          "scope": 152,
+          "currentOperatingSearchIdCount": 152,
+          "latestMainSearchIdCount": 152,
+          "currentOperatingConfirmationBadgeCount": 152,
           "latestMainConfirmationBadgeCount": 0,
           "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-          "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
-          "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인.",
-          "applicableThroughCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-          "applicability": "이전 화면 판정 비교 이후 표시 코드는 동일. 검색 데이터만 4건 추가됐고 운영과 main의 기존 활성 ID 차이는 123건으로 유지."
+          "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a"
         },
         "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-        "mainFirstParentCommitsCompared": 40
+        "mainFirstParentCommitsCompared": 44
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-06T12:51:59Z",
+      "checkedAt": "2026-12-06T14:48:28Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "aliasCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionDeploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
       "productionCommit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
       "productionState": "READY",
-      "latestSeenMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-      "slotStartedAt": "2026-12-06T07:15:00.000Z",
-      "status": "same_operating_window_and_six_hour_wait",
+      "latestSeenMain": "82661e99574881c517ad8e84d44e1ba81b62c004",
+      "slotStartedAt": "2026-12-06T13:15:00.000Z",
+      "status": "six_hour_wait_and_active_formula_display_regression",
       "latestProductionRequest": {
         "deploymentId": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
         "createdAt": "2026-12-06T09:45:26.655Z",
@@ -50119,59 +50482,68 @@
       "nextEligibleAt": "2026-12-06T15:45:26.655Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
       "latestMainCi": {
-        "commit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-        "runId": 47651593188,
-        "status": "in_progress",
-        "conclusion": null
+        "commit": "82661e99574881c517ad8e84d44e1ba81b62c004",
+        "status": "no_push_run_found"
       },
       "latestValidatedMain": {
-        "commit": "91475f0b2b8cae347a0a364ae5847ab01e3947d5",
-        "runId": 47645817286,
+        "commit": "16a752e8acbda10663c8412332427ed3831f43c0",
+        "runId": 47658265806,
         "status": "completed",
         "conclusion": "success",
         "build": "success"
       },
-      "mergedSearchPr": {
-        "number": 650,
-        "head": "e2a0c3466de10a66ca8df5444e76f3e548f20689",
-        "runId": 47650987117,
-        "status": "completed",
-        "conclusion": "success",
-        "build": "success",
-        "buildJobId": 146088266923,
-        "combinedTree": "22e5387bae2937af270dd63fdf2572c9bd6a180a",
-        "localTests": 29,
-        "localBuild": "success"
-      },
       "knownFormulaActivationComparison": {
-        "checkedAt": "2026-12-06T12:51:59Z",
+        "checkedAt": "2026-12-06T14:48:28Z",
         "operatingBaseline": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-        "latestMain": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+        "latestMain": "82661e99574881c517ad8e84d44e1ba81b62c004",
         "currentlyOperatingActiveFormulaCount": 363,
-        "previousOperatingFormulaGap": 120,
-        "operatingActiveFormulasMissingFromLatestMain": 123,
+        "previousOperatingFormulaGap": 123,
+        "operatingActiveFormulasMissingFromLatestMain": 152,
         "additionalActiveOnlyOnCurrentOperatingBuildIds": [
-          "lookup:aplb:292",
-          "lookup:aplb:294",
-          "lookup:aplb:296"
+          "lookup:aestura:1012",
+          "lookup:aestura:1111",
+          "lookup:aplb:258",
+          "lookup:aplb:262",
+          "lookup:aplb:265",
+          "lookup:aplb:266",
+          "lookup:aplb:268",
+          "lookup:aplb:269",
+          "lookup:aplb:270",
+          "lookup:aplb:271",
+          "lookup:aplb:272",
+          "lookup:aplb:273",
+          "lookup:aplb:274",
+          "lookup:aplb:275",
+          "lookup:aplb:276",
+          "lookup:aplb:277",
+          "lookup:aplb:278",
+          "lookup:aplb:279",
+          "lookup:aplb:280",
+          "lookup:aplb:281",
+          "lookup:aplb:288",
+          "lookup:aplb:289",
+          "lookup:aplb:291",
+          "lookup:aplb:293",
+          "lookup:aplb:295",
+          "lookup:aplb:297",
+          "lookup:aplb:298",
+          "lookup:beplain:43",
+          "lookup:logicallyskin:48"
         ],
         "newerMainRetailIdsNotInOperatingBuild": 82,
         "latestMainDeploymentStatus": "held_to_preserve_operating_verified_formula_status",
-        "method": "운영 배포와 main 활성 검색용 전성분/판매처 ID 대조. 전성분 원문 재검수 건수는 집계하지 않음.",
+        "method": "운영과 최신 main에서 검색 ID 및 국내 전성분 확인 표시 판정식을 동일하게 실행.",
         "runtimeBadgeComparison": {
-          "scope": 123,
-          "currentOperatingSearchIdCount": 123,
-          "latestMainSearchIdCount": 123,
-          "currentOperatingConfirmationBadgeCount": 123,
+          "scope": 152,
+          "currentOperatingSearchIdCount": 152,
+          "latestMainSearchIdCount": 152,
+          "currentOperatingConfirmationBadgeCount": 152,
           "latestMainConfirmationBadgeCount": 0,
           "currentOperatingTree": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-          "latestMainCheckedTree": "f13dab2ec1f0f1e4f3ef1a38342e873451dcd117",
-          "source": "정확한 두 코드 트리에서 검색 ID와 UI 배지 판정식 실행. Vercel 실제 화면은 별도 표본으로 확인.",
-          "applicableThroughCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
-          "applicability": "이전 화면 판정 비교 이후 표시 코드는 동일. 검색 데이터만 4건 추가됐고 운영과 main의 기존 활성 ID 차이는 123건으로 유지."
+          "latestMainCheckedTree": "647ae9b27d672b248a23aa63c8b5b11e258afe2a"
         },
         "eligibleNewerMainCommitsPreservingOperatingActiveIds": 0,
-        "mainFirstParentCommitsCompared": 40
+        "mainFirstParentCommitsCompared": 44
       },
       "productionSearchVerifiedThisRun": 0,
       "requestCreatedThisBatch": false
@@ -50207,7 +50579,7 @@
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
     },
-    "newPrValidationRunId": 47650987117,
+    "newPrValidationRunId": 47662864097,
     "newPrMergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6"
   },
   "queueExclusions": {
@@ -50216,8 +50588,7 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "불독",
-      "뷰티레시피"
+      "브리올옴므"
     ],
     "revisitedBrands": [
       "비오투름"
@@ -50226,34 +50597,32 @@
       {
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "status": "public_list_reconfirmed",
-        "newCandidates": 0
+        "lastPage": 1,
+        "listedRows": 5,
+        "newCandidates": 0,
+        "checkedAt": "2026-12-06"
       }
     ],
-    "newCandidates": 4,
-    "eligibleCandidates": 4,
-    "identityPending": 3,
-    "pr": 650,
-    "ciStatus": "passed_and_merged",
-    "merged": 4,
-    "mergedByPr": {
-      "650": 4
-    },
+    "newCandidates": 7,
+    "eligibleCandidates": 7,
+    "identityPending": 1,
+    "pr": 653,
+    "prHead": "6b6c08c295da0c093180ff5ee96f8ac0285ccc77",
+    "ciStatus": "in_progress",
+    "validationRunId": 47662864097,
+    "merged": 0,
     "production": 0,
-    "nextBrandKey": "브리올옴므",
-    "checkedPercent": 38.1,
-    "checkedQueueCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6",
+    "nextBrandKey": "브링그린",
+    "checkedPercent": 38.3,
+    "checkedQueueCommit": "82661e99574881c517ad8e84d44e1ba81b62c004",
+    "queueBasis": "직전 대기열 기준 커밋 이후 공식 확장에 기존 브랜드 상품 2건 추가, 기본 및 판매처 카탈로그의 새로운 브랜드 없음.",
     "blockedSources": [
       {
-        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000774",
-        "reason": "올리브영 브랜드관 동적 전체 목록 마지막 페이지 미확인"
-      },
-      {
-        "url": "https://m.ssfshop.com/BULLDOG/main?brandShopNo=BDMA28AX6&brndShopId=RTBUL",
-        "reason": "SSF 브랜드관 홈페이지 리디렉션"
+        "url": "https://m.gmarket.co.kr/n/minishop/briall?all=true",
+        "reason": "색인 공개 목록 확인. 마지막 페이지는 미확인."
       }
     ],
-    "localSearchTestCount": 29,
-    "validationRunId": 47650987117,
-    "lastMergeCommit": "3d8202fded5ef3d9d88cf5f9c5627076a728b3d6"
+    "localSearchTestCount": 34,
+    "localBuild": "success"
   }
 }
