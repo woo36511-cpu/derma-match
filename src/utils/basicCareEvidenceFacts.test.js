@@ -11,7 +11,7 @@ const id="lookup:fixture:alternate",sourceUrl="https://example.com/brand",canoni
 const f={name:"테스트 보습 크림",category:"moisturizer",volume:"50ml",sourceUrl:canonicalUrl,checkedAt,ingredients:["정제수","글리세린","스쿠알란"],hydrationSignal:true};
 const hash=hashOf(f),sourceType="responsible_seller_store";
 const fact=(value,quote)=>({value,quote,sourceUrl,sourceType,verification:"reviewed",checkedAt});
-const row={status:"reviewed",lookupId:id,formulaHash:hash,canonicalUrl,name:f.name,volume:f.volume,category:f.category,market:"KR",sourceType,sourceUrl,authorityProofUrl:"https://example.com/operator",identityProofUrl:"https://example.com/mapping",authorityProof:"synthetic authority fixture",identityProof:"synthetic identity fixture",manufacturer:"fixture",responsibleSeller:"fixture",observedSku:"fixture",directAccessVerified:true,sameDomesticSkuVerified:true,displayedFormulaHash:hash,unresolvedVersionConflict:false,checkedAt,functionalStatus:"none",ordinaryUseReviewed:true,unresolvedCautions:false,cautionReview:"synthetic review fixture",facts:{facialUse:fact("face","fixture face"),useDirections:fact("얼굴에 펴 바름","fixture use"),role:fact("hydration","fixture hydration")}};
+const row={status:"reviewed",lookupId:id,formulaHash:hash,canonicalUrl,name:f.name,volume:f.volume,category:f.category,market:"KR",sourceType,sourceUrl,authorityProofUrl:"https://example.com/operator",identityProofUrl:"https://example.com/mapping",authorityProof:"synthetic authority fixture",identityProof:"synthetic identity fixture",manufacturer:"fixture",responsibleSeller:"fixture",observedSku:"fixture",directAccessVerified:true,sameDomesticSkuVerified:true,displayedFormulaHash:hash,observedIngredients:[...f.ingredients],formulaProofUrl:"https://example.com/declaration",identityBasis:"official_sku_cross_reference",unresolvedVersionConflict:false,checkedAt,functionalStatus:"none",ordinaryUseReviewed:true,unresolvedCautions:false,cautionReview:"synthetic review fixture",facts:{facialUse:fact("face","fixture face"),useDirections:fact("얼굴에 펴 바름","fixture use"),role:fact("hydration","fixture hydration")}};
 test("pending actual source rows cannot create facts even when formula hash matches",()=>{
  for(const [lookupId,alternate] of Object.entries(pending)){
  const formula=formulas[lookupId];expect(hashOf(formula)).toBe(alternate.formulaHash);
@@ -22,7 +22,8 @@ test("pending actual source rows cannot create facts even when formula hash matc
 test("reviewed alternate fact contract rejects stale, conflicting, unauthorized and unsafe records",()=>{
  const resolve=alternate=>contract.resolveBasicCareFacts({id,formula:f,hash,alternate,now});
  expect(resolve(row).alternateUsed).toBe(true);
- for(const bad of [{status:"pending"},{volume:"100ml"},{displayedFormulaHash:"different"},{directAccessVerified:false},{sameDomesticSkuVerified:false},{unresolvedVersionConflict:true},{sourceType:"review"},{authorityProof:""},{functionalStatus:"unknown"},{unresolvedCautions:true},{checkedAt:"2025-01-01"},{facts:{...row.facts,texture:fact("light","fixture")}}])expect(resolve({...row,...bad}).alternateUsed).toBe(false);
+ expect(resolve(row).graded.fields.role[0]).toMatchObject({tier:"A",link:"declared_formula_match"});
+ for(const bad of [{status:"pending"},{volume:"100ml"},{displayedFormulaHash:"different"},{directAccessVerified:false},{sameDomesticSkuVerified:false},{unresolvedVersionConflict:true},{sourceType:"review"},{authorityProof:""},{functionalStatus:"unknown"},{unresolvedCautions:true},{checkedAt:"2025-01-01"},{facts:{...row.facts,irritationMeasurement:fact("low","fixture")}}])expect(resolve({...row,...bad}).alternateUsed).toBe(false);
  const conflict={lookupId:id,formulaHash:hash,facts:{role:{value:"treatment",quote:"existing",sourceType:"official_domestic_product_page",sourceUrl:canonicalUrl,verification:"reviewed",checkedAt}}};
  expect(contract.resolveBasicCareFacts({id,formula:f,hash,evidence:conflict,alternate:row,now}).reason).toBe("existing_fact_conflict");
 });
@@ -32,8 +33,44 @@ test("actual selector and planner share alternate evidence contract; no fake sco
  const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
  const opts={inputs,confirmation,listingData:{products:[p]},formulaData:{[id]:f},evidenceData:{},alternateData:{[id]:row},strictApprovals:[],fingerprint:async()=>hash,resolveProduct:()=>p,catalogProduct:()=>undefined,now};
  const result=await proposeBasicCareApprovals({registry:{records:[]},formulas:{[id]:f},evidenceById:{},alternateEvidenceById:{[id]:row},occupiedCheck:()=>false,select:records=>selectReviewedBasicCare({...opts,records}),experienceCheck:async()=>true,now});
- expect(result.added).toHaveLength(1);expect(result.added[0]).toMatchObject({sourceClass:"reviewed_domestic_alternate_sources",hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+ expect(result.added).toHaveLength(1);expect(result.added[0].evidenceSources.every(x=>x.tier==="A"&&x.link==="declared_formula_match")).toBe(true);expect(result.added[0]).toMatchObject({sourceClass:"reviewed_domestic_alternate_sources",hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
  expect(await selectReviewedBasicCare({...opts,records:result.added,confirmation:{...confirmation,sensitive:true}})).toEqual([]);
  expect(await selectReviewedBasicCare({...opts,records:result.added,alternateData:{}})).toEqual([]);
  expect(await selectReviewedBasicCare({...opts,records:result.added,strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]})).toEqual([]);
+});
+
+test("SKU-only B can be retained as information but cannot fill a missing approval fact",()=>{
+ const retailer={...row,status:"description_reviewed",sourceType:"retailer_product_description",displayedFormulaHash:undefined,observedIngredients:undefined,formulaProofUrl:undefined,authorityProof:undefined,authorityProofUrl:undefined,facts:Object.fromEntries(Object.entries(row.facts).map(([k,x])=>[k,{...x,sourceType:"retailer_product_description"}]))};
+ const r=contract.resolveBasicCareFacts({id,formula:f,hash,alternate:retailer,now});
+ expect(r.graded.fields.role[0]).toMatchObject({tier:"B",link:"product_only",use:"limited_product_description"});
+ expect(r.facts).toEqual({});expect(r.alternateUsed).toBe(false);
+ const reviewedRetailer={...row,sourceType:"authorized_retailer_disclosure",facts:Object.fromEntries(Object.entries(row.facts).map(([k,x])=>[k,{...x,sourceType:"authorized_retailer_disclosure"}]))};
+ const b=contract.resolveBasicCareFacts({id,formula:f,hash,alternate:reviewedRetailer,now});
+ expect(b.alternateUsed).toBe(true);expect(b.graded.fields.role[0]).toMatchObject({tier:"B",link:"declared_formula_match"});
+ const noRaw=contract.resolveBasicCareFacts({id,formula:f,hash,alternate:{...reviewedRetailer,observedIngredients:undefined},now});
+ expect(noRaw.alternateUsed).toBe(false);expect(noRaw.reason).toBe("declared_formula_unverified");
+});
+test("confirmed formula conflict holds an existing canonical recommendation; texture-only update preserves canonical approval",()=>{
+ const e={lookupId:id,formulaHash:hash,facts:Object.fromEntries(Object.entries(row.facts).map(([k,x])=>[k,{...x,sourceUrl:canonicalUrl,sourceType:"official_domestic_product_page"}]))};
+ const conflict=contract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:{...row,observedIngredients:[...f.ingredients,"향료"]},now});
+ expect(conflict.facts).toEqual({});expect(conflict.reason).toBe("declared_formula_conflict");
+ const t=contract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:{...row,facts:{texture:fact("light","fixture texture")}},now});
+ expect(t.alternateUsed).toBe(false);expect(t.facts.texture.value).toBe("light");expect(t.graded.descriptive.texture.tier).toBe("A");
+ const disagree=contract.resolveBasicCareFacts({id,formula:f,hash,evidence:{...e,facts:{...e.facts,texture:{...fact("rich","fixture official"),sourceUrl:canonicalUrl,sourceType:"official_domestic_product_page"}}},alternate:{...row,facts:{texture:fact("light","fixture texture")}},now});
+ expect(disagree.facts.facialUse.value).toBe("face");expect(disagree.graded.conflicts).toContain("texture");expect(disagree.graded.descriptive.texture).toBeUndefined();
+});
+test("real selector rejects a B approval when its source declaration changes, while an exact reviewed B is a descriptive comparison only",async()=>{
+ const p={id,name:f.name,category:f.category,volume:f.volume,officialUrl:canonicalUrl,brand:"fixture"};
+ const b={...row,sourceType:"authorized_retailer_disclosure",facts:Object.fromEntries(Object.entries({...row.facts,texture:fact("light","fixture light")}).map(([k,x])=>[k,{...x,sourceType:"authorized_retailer_disclosure"}]))};
+ const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3,careNeeds:{lightTextureNeed:8}},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+ const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+ const opts={inputs,confirmation,listingData:{products:[p]},formulaData:{[id]:f},evidenceData:{},alternateData:{[id]:b},strictApprovals:[],fingerprint:async()=>hash,resolveProduct:()=>p,catalogProduct:()=>undefined,now};
+ const result=await proposeBasicCareApprovals({registry:{records:[]},formulas:{[id]:f},evidenceById:{},alternateEvidenceById:{[id]:b},occupiedCheck:()=>false,select:records=>selectReviewedBasicCare({...opts,records}),experienceCheck:async()=>true,now});
+ expect(result.added).toHaveLength(1);
+ const selected=await selectReviewedBasicCare({...opts,records:result.added});
+ expect(selected[0]).toMatchObject({manufacturerFinish:"light",comparison:"description_matches_preference",hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+ expect(selected[0].evidenceGrades.texture).toEqual(["B"]);
+ for(const alternate of [{...b,observedIngredients:undefined},{...b,observedIngredients:[...f.ingredients,"향료"]},{...b,unresolvedVersionConflict:true},{...b,facts:{...b.facts,role:{...b.facts.role,quote:"changed provenance"}}}])expect(await selectReviewedBasicCare({...opts,records:result.added,alternateData:{[id]:alternate}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...opts,records:result.added,confirmation:{...confirmation,knownAllergies:["example"]}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...opts,records:result.added,catalogProduct:()=>p})).toEqual([]);
 });
