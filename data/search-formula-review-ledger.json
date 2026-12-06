@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:50:41Z",
-  "catalogCommit": "15b9e0adca8df0a3ed257873d25fefcf47a5e3a2",
+  "updatedAt": "2026-12-06T01:52:18Z",
+  "catalogCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:ariul:189",
   "nextLookupIds": [
@@ -16706,9 +16706,10 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "matching_official_domestic_full_disclosures",
       "reused": false,
-      "publication": "pull_request_ci_pending",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/619",
-      "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d"
+      "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
+      "mergeCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c"
     },
     {
       "id": "lookup:aprilskin:837",
@@ -16758,9 +16759,10 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "matching_official_domestic_full_disclosures",
       "reused": false,
-      "publication": "pull_request_ci_pending",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/619",
-      "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d"
+      "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
+      "mergeCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c"
     },
     {
       "id": "lookup:aprilskin:957",
@@ -16810,18 +16812,19 @@
       "status": "verified_official_disclosure",
       "evidenceSourceType": "matching_official_domestic_full_disclosures",
       "reused": false,
-      "publication": "pull_request_ci_pending",
+      "publication": "merged_and_main_verified",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/619",
-      "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d"
+      "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
+      "mergeCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c"
     }
   ],
   "counts": {
     "searchEligible": 8336,
-    "verifiedInMain": 319,
-    "pendingInMain": 8017,
+    "verifiedInMain": 322,
+    "pendingInMain": 8014,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "15b9e0adca8df0a3ed257873d25fefcf47a5e3a2",
+  "catalogCountCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c",
   "lastBatch": {
     "newVerified": 3,
     "reused": 0,
@@ -16836,8 +16839,8 @@
       "lookup:aprilskin:837",
       "lookup:aprilskin:957"
     ],
-    "publication": "pull_request_ci_pending",
-    "actualMerge": false,
+    "publication": "merged_and_main_verified",
+    "actualMerge": true,
     "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/619",
     "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
     "baseCommit": "15b9e0adca8df0a3ed257873d25fefcf47a5e3a2",
@@ -16851,12 +16854,31 @@
       "localSearchAndFormulaTests": 245,
       "localBuild": "success",
       "checkedHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
-      "status": "in_progress",
+      "status": "completed",
       "regressionRunId": 47594665357,
-      "publicationReplayRunId": 47594665307
-    }
+      "publicationReplayRunId": 47594665307,
+      "conclusion": "success",
+      "productionBuild": "success",
+      "publicationReplayArtifactId": 15964362249,
+      "replayedBeforeActiveCount": 256,
+      "replayedActiveCount": 226,
+      "replayedReviewOnlyCount": 30,
+      "githubActionRuns": [
+        47594665271,
+        47594665290,
+        47594665299,
+        47594665265,
+        47594665274,
+        47594665277,
+        47594665357,
+        47594665307
+      ],
+      "mainPushWorkflowRunId": 47595226838,
+      "mainPushWorkflowStatus": "in_progress"
+    },
+    "mergeCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c"
   },
-  "mergeCommit": "15b9e0adca8df0a3ed257873d25fefcf47a5e3a2",
+  "mergeCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c",
   "countMethod": "앱의 정확 검색과 기존 ID 조회에서 확인한 기본·공식 확장·판매처·추천 카탈로그의 실제 ID를 중복 제거. 성인 얼굴용 5개 분류, 기존 제외 ID 및 상품명에서 확인되는 클렌징밤·유아·두피·증정품 등을 제외. 기본 공식 검수 표시 또는 앱의 활성 전성분 조회 성공 품목만 확인 수로 계산. 이 집계는 이전 기록과 제목 제외 조건이 일부 다르므로 재집계한 이전 시점과 비교.",
   "outOfScopeLookupIds": [
     {
@@ -18718,20 +18740,16 @@
       "latestMainCompared": "a4dce8b2178b52a572f53503c6a23bc7d89de48f"
     },
     "latestIndependentNewFormulaPublication": {
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/608",
-      "head": "809ce1977e5321eced6b32a31adae41a4beea7dc",
-      "base": "13d2a1b5d51345ca53ec3cc03b2cb3367f33d772",
-      "mergeCommit": "b9bb4228d9b39ca12843cac258fe8ad44b76b70f",
-      "checkedAt": "2026-12-05T18:54:29.000Z",
-      "beforeActiveFormulaCount": 241,
-      "afterActiveFormulaCount": 243,
-      "newlyActiveIds": [
-        "lookup:aplb:299",
-        "lookup:aplb:301"
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/619",
+      "head": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
+      "mergeCommit": "49e169b7de3872f221fb5121b9e37bb0329d392c",
+      "newVerifiedLookupIds": [
+        "lookup:aprilskin:1531",
+        "lookup:aprilskin:837",
+        "lookup:aprilskin:957"
       ],
-      "previousArchiveIncidentIdsNewlyAffected": [],
-      "readOnlyReplayWorkflowRunId": 47555704562,
-      "readOnlyReplayConclusion": "success"
+      "ci": "success",
+      "checkedAt": "2026-12-06T01:52:18Z"
     },
     "catalogVolumeEligibility": {
       "firstObservedAt": "2026-12-05T23:49:08.031Z",
@@ -18896,28 +18914,35 @@
       "mergeCommit": "15b9e0adca8df0a3ed257873d25fefcf47a5e3a2",
       "correctedReplayArtifactId": 15962756592,
       "correctedRemoteReplayedActiveCount": 223,
-      "correctedRemoteRemainingHolds": 30
+      "correctedRemoteRemainingHolds": 30,
+      "scheduledFailureOnEarlierHead": {
+        "observedAt": "2026-12-06T01:52:18Z",
+        "runId": 47590569388,
+        "jobId": 145895726199,
+        "head": "8ff6c55276c264419760c58f0b1b3e47488aff2d",
+        "affectedLookupIds": [
+          "lookup:aprilskin:1034",
+          "lookup:aprilskin:1057",
+          "lookup:aprilskin:1316",
+          "lookup:aprilskin:1373"
+        ],
+        "mainPublicationStep": "skipped",
+        "classification": "same_pre_fix_aprilskin_identity_hold"
+      },
+      "latestReadOnlyReplay": {
+        "head": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
+        "runId": 47594665307,
+        "artifactId": 15964362249,
+        "existingActiveCount": 256,
+        "replayedActiveCount": 226,
+        "remainingReviewOnlyCount": 30,
+        "missingAprilskinIds": [],
+        "conclusion": "success",
+        "checkedAt": "2026-12-06T01:52:18Z"
+      }
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/619",
-    "prHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
-    "baseCommit": "15b9e0adca8df0a3ed257873d25fefcf47a5e3a2",
-    "lookupIds": [
-      "lookup:aprilskin:1531",
-      "lookup:aprilskin:837",
-      "lookup:aprilskin:957"
-    ],
-    "status": "pull_request_ci_pending",
-    "ci": {
-      "localSearchAndFormulaTests": 245,
-      "localBuild": "success",
-      "checkedHead": "1c6052d8e9f87beaba4d2473d9cc8c68317bff9d",
-      "status": "in_progress",
-      "regressionRunId": 47594665357,
-      "publicationReplayRunId": 47594665307
-    }
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -18932,15 +18957,15 @@
   "countByCategory": {
     "cleanser": {
       "eligible": 1813,
-      "verified": 85
+      "verified": 86
     },
     "toner": {
       "eligible": 1426,
-      "verified": 37
+      "verified": 38
     },
     "serum": {
       "eligible": 2416,
-      "verified": 73
+      "verified": 74
     },
     "moisturizer": {
       "eligible": 2267,
