@@ -35,6 +35,7 @@ const verifiedFixtureEach = cases => (title, callback) => {
 };
 
 test("review-only archive is never used by active formula or qualification lookup", () => {
+  const positiveControls = [];
   for (const [id, row] of Object.entries(recheckArchive.products)) {
     expect(row.eligibility).toBe("review_only");
     expect(Object.hasOwn(publishedFormulas, id)).toBe(row.currentlyActive);
@@ -48,7 +49,15 @@ test("review-only archive is never used by active formula or qualification looku
       volume: historical.volume, link: historical.sourceUrl, fullIngredients: historical.ingredients,
       sunProtection: { spf: "50+", pa: "++++" } };
     expect(qualifyCatalogProducts([profile], { products: [product] }, publishedFormulas)).toEqual([]);
+    // A positive control proves rejection is due to the missing active formula,
+    // not a malformed profile or mismatched identity.
+    if (product.name === historical.name && product.category === historical.category &&
+        product.volume === historical.volume && product.officialUrl === historical.sourceUrl &&
+        (!product.sourceMarket || product.sourceMarket === "KR")) {
+      positiveControls.push({ id, count: qualifyCatalogProducts([profile], { products: [product] }, { [id]: historical }).length });
+    }
   }
+  expect(positiveControls.filter(({ count }) => count !== 1)).toEqual([]);
 });
 
 test("exact official formulas inform the user's existing routine without assigning a product-fit score", () => {
@@ -579,7 +588,7 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:aprilskin:1034", "37ml", 48, "serum"],
   ["lookup:aprilskin:1057", "135g", 48, "toner"],
   ["lookup:aprilskin:1316", "250ml", 30, "toner"],
@@ -613,7 +622,7 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [product.category]).matches).toContain(product);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:ariul:219", "57g", "toner", 37, "병풀추출물", "리날룰"],
   ["lookup:ariul:330", "15ml", "serum", 104, "정제수", "벤질살리실레이트"],
   ["lookup:ariul:331", "150ml", "cleanser", 24, "정제수", "향료"],
@@ -645,7 +654,7 @@ test.each([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
-test.each([
+verifiedFixtureEach([
   ["lookup:aromatica:1146", "100ml", "serum", 6, "정제수", "에틸헥실글리세린"],
   ["lookup:aromatica:1305", "110g", "cleanser", 13, "코코넛야자오일", "리모넨"],
   ["lookup:aromatica:1954", "90g", "moisturizer", 41, "정제수", "리보플라빈(1ppb)"],
