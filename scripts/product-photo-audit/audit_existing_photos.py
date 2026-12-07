@@ -8,11 +8,12 @@ def sources_for(p, photos, bundled):
     for src in (photos.get(str(p['id'])),p.get('image')):
         if not isinstance(src,str): continue
         for candidate in (bundled.get(src),src):
-            if isinstance(candidate,str) and re.match(r'^(?:/(?!/)|https://)',candidate) and not BAD.search(candidate) and candidate not in sources:
+            if isinstance(candidate,str) and re.match(r'^(?:/(?!/)|https://)',candidate) and candidate not in sources:
                 sources.append(candidate)
     return sorted(sources,key=lambda v:not v.startswith('/'))
 
 def probe(src,p,policy,repo,fetch):
+    if BAD.search(src): return 'unknown','placeholder_needs_visual_review'
     if src.startswith('/'):
         root=(repo/'public').resolve()
         path=(root/unquote(urlsplit(src).path).lstrip('/')).resolve()

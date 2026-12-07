@@ -86,3 +86,13 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(p=p,c=c,a={**self.a,'singleProductVerified':False})[1]['readyCount'],0)
         self.assertEqual(self.check(p=p,c=c,a={**self.a,'reuseProhibited':True})[1]['readyCount'],0)
         self.assertEqual(self.check(p=p,c=c,photos={'p':'https://example.com/changed.jpg'})[1]['readyCount'],0)
+
+    def test_direct_image_review_needs_no_duplicate_hash_or_browser_record(self):
+        c={**self.c,'sha256':None,'volumeEvidencePending':True}
+        a={**self.a,'sha256':None,'directImageReviewed':True,'binaryHashVerified':False,'productionBrowserVerified':False,'browserEvidence':None}
+        self.assertEqual(self.check(c=c,a=a)[1]['readyCount'],1)
+        for field in ('directImageReviewed','singleProductVerified','variantVerified','advertisingTextFreeVerified','visualEvidence'):
+            self.assertEqual(self.check(c=c,a={**a,field:False})[1]['readyCount'],0)
+        self.assertEqual(self.check(c=c,a={**a,'image':'https://example.com/wrong.jpg'})[1]['readyCount'],0)
+        self.assertEqual(self.check(c=self.c,a={**a,'sha256':'b'*64})[1]['readyCount'],0)
+        self.assertEqual(self.check(c=c,a={**a,'reuseProhibited':True})[1]['readyCount'],0)

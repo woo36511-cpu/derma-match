@@ -18,6 +18,20 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         candidates[k]={**v,'status':'review_required','identity':checkpoint_identity(p)}
         if previous.get('photoHealth'): candidates[k]['photoHealth']=previous['photoHealth']
         if previous.get('photoVisualDefect'): candidates[k]['photoVisualDefect']=previous['photoVisualDefect']
+    # A direct image review is itself a candidate, without requiring a second
+    # automated collection of the same bytes. Keep any previous defect evidence.
+    for k,a in approvals.items():
+        p=by_id.get(k)
+        if not p or a.get('directImageReviewed') is not True or a.get('identity')!=checkpoint_identity(p): continue
+        if a.get('status') not in ('approved','visual_verified') or not a.get('image') or not a.get('sourcePage'): continue
+        old=candidates.get(k,{})
+        if old.get('status')=='review_required' and old.get('image')!=a['image']: continue
+        if old.get('identity') not in (None,a['identity']): continue
+        if old.get('sha256') and a.get('sha256') and old['sha256']!=a['sha256']: continue
+        if old.get('status')=='review_required': continue
+        candidates[k]={**a,'status':'review_required','page':a['sourcePage']}
+        for field in ('photoHealth','photoVisualDefect'):
+            if old.get(field): candidates[k][field]=old[field]
     approved={}
     rejected={}
     for k,a in approvals.items():
