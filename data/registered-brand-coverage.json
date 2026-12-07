@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:30:00.000Z",
-  "baseCommit": "07dbcec698538e2e902c7f7799fe6de797c16b39",
+  "updatedAt": "2026-12-07T05:46:09.906Z",
+  "baseCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,10 +2380,10 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "비알머드",
+  "nextBrandKey": "비오레",
   "counts": {
     "queue": 475,
-    "brandsChecked": 200,
+    "brandsChecked": 202,
     "brandsFullyCovered": 1,
     "newCandidates": 4,
     "pendingPublication": 4
@@ -52653,18 +52653,208 @@
           }
         }
       ]
+    },
+    "비알머드": {
+      "brand": "비알머드",
+      "aliases": [
+        "BRMUD"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "기존 검색 등록된 릴리프 머드 팩투폼 클렌저 310ml와 딥 멜팅 머드 포어 클렌징오일 200ml를 대조. 공식몰의 남은 세안제·다른 용량 범위는 미확인.",
+        "toner": "공식몰 전체 토너 범위의 마지막 페이지 미확인.",
+        "serum": "국내 공식몰에서 로즈 엑소좀 PDRN 세럼 미스트 100ml(상품 273)를 직접 확인해 검색 등록.",
+        "moisturizer": "공식몰 전체 크림·얼굴 보습제 범위의 마지막 페이지 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://brmudkorea.com/product/detail.html?cate_no=1&display_group=2&product_no=273",
+          "scope": "국내 공식몰 로즈 엑소좀 PDRN 세럼 미스트 100ml 상품 상세",
+          "status": "product_detail_checked_temporarily_sold_out",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:3026fd2e4ab580be563b60aa",
+        "listed:048f9d8eef68b6762621fb26"
+      ],
+      "unconfirmed": [
+        "국내 공식몰의 세안제·토너·세럼·크림 전체 목록 및 실제 마지막 페이지",
+        "팩투폼 클렌저의 다른 용량·리뉴얼 여부와 기존 310ml 행의 동일 버전 범위"
+      ],
+      "candidates": [
+        {
+          "id": "listed:b17db50f82ed41b742dd7f6d",
+          "name": "비알머드 로즈 엑소좀 PDRN 세럼 미스트",
+          "brand": "비알머드",
+          "brandAlias": "BRMUD",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://brmudkorea.com/product/detail.html?cate_no=1&display_group=2&product_no=273",
+          "sourceProductId": "273",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "temporarily_sold_out",
+          "discontinuedStatus": "not_discontinued",
+          "photoEvidence": "국내 공식몰 상품 상세에서 동일 제품 식별 가능한 사진 확인",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "formulaVerified": false,
+          "registration": "merged_main_verified",
+          "pr": 687,
+          "prHead": "4c7eff896300145f7399008c4f5f8208f0714d0b",
+          "mergeCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+          "production": {
+            "status": "pending_deployment"
+          }
+        }
+      ]
+    },
+    "비알티씨": {
+      "brand": "비알티씨",
+      "aliases": [
+        "BRTC"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "국내 공식 카테고리에서 7개 행을 관찰하고 기존 검색 등록 3개를 대조했으나, 바디·남성·마사지크림 등 제외·대상 분류와 나머지 상세 확인이 남음.",
+        "toner": "공식 카테고리의 토너 3개 신호 중 하이드라 데일리 토너 120ml(상품 920)를 직접 확인해 검색 등록. 나머지 2개 상세·현행 판매 범위 미확인.",
+        "serum": "공식 카테고리의 앰플·에센스·세럼 9개 신호 중 멜라이트C-20 앰플 15ml(상품 982)를 직접 확인해 검색 등록. 나머지 상세 미확인.",
+        "moisturizer": "공식 카테고리의 크림·아이크림 9개 신호 중 에브리데이 퀵 멀티 크림 60ml(상품 981)를 직접 확인해 검색 등록. 아이크림·슬리핑팩 제외 및 나머지 얼굴 보습제 상세 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://brtc.co.kr/product/list.html?cate_no=43",
+          "scope": "국내 공식몰 카테고리 전체 목록",
+          "status": "category_inventory_partially_checked",
+          "lastPage": null,
+          "pagesChecked": [
+            1
+          ],
+          "observedCounts": {
+            "cleanser": 7,
+            "toner": 3,
+            "serum": 9,
+            "moisturizerAndEyeCream": 9
+          },
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://brtc.co.kr/product/%EB%B9%84%EC%95%8C%ED%8B%B0%EC%94%A8-%EC%97%90%EB%B8%8C%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%80%B5-%EB%A9%80%ED%8B%B0-%ED%81%AC%EB%A6%BC-60ml/981/",
+          "scope": "국내 공식몰 에브리데이 퀵 멀티 크림 60ml 상품 상세",
+          "status": "product_detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://brtc.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%86%A0%EB%84%88-120ml/920/category/206/display/1/",
+          "scope": "국내 공식몰 하이드라 데일리 토너 120ml 상품 상세",
+          "status": "product_detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://brtc.co.kr/product/brtc-%EB%A9%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8c-20-%EC%95%B0%ED%94%8C-15ml/982/",
+          "scope": "국내 공식몰 멜라이트C-20 앰플 15ml 상품 상세",
+          "status": "product_detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:7f5d92068cc505af08c63659",
+        "listed:72d42a44e484394b3daec993",
+        "listed:c37155ddbb7905b696f3911b"
+      ],
+      "unconfirmed": [
+        "공식 카테고리 네 제품군의 실제 마지막 페이지와 남은 개별 상품 상세",
+        "남성용·바디용·아이크림·슬리핑팩·마사지크림을 제외한 성인 얼굴용 대상의 최종 분류",
+        "품절 제품의 단종 여부와 리뉴얼·중복 버전"
+      ],
+      "candidates": [
+        {
+          "id": "listed:3e1a4a442dda2a5f604acf65",
+          "name": "비알티씨 에브리데이 퀵 멀티 크림",
+          "brand": "비알티씨",
+          "brandAlias": "BRTC",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "listingUrl": "https://brtc.co.kr/product/%EB%B9%84%EC%95%8C%ED%8B%B0%EC%94%A8-%EC%97%90%EB%B8%8C%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%80%B5-%EB%A9%80%ED%8B%B0-%ED%81%AC%EB%A6%BC-60ml/981/",
+          "sourceProductId": "981",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_official_sale_visible",
+          "discontinuedStatus": "not_discontinued",
+          "photoEvidence": "국내 공식몰 상품 상세에서 동일 제품 식별 가능한 사진 확인",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "formulaVerified": false,
+          "registration": "merged_main_verified",
+          "pr": 687,
+          "prHead": "4c7eff896300145f7399008c4f5f8208f0714d0b",
+          "mergeCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+          "production": {
+            "status": "pending_deployment"
+          }
+        },
+        {
+          "id": "listed:54af56481c1f5c894a33b800",
+          "name": "비알티씨 하이드라 데일리 토너",
+          "brand": "비알티씨",
+          "brandAlias": "BRTC",
+          "category": "toner",
+          "volume": "120ml",
+          "listingUrl": "https://brtc.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%86%A0%EB%84%88-120ml/920/category/206/display/1/",
+          "sourceProductId": "920",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_official_sale_visible",
+          "discontinuedStatus": "not_discontinued",
+          "photoEvidence": "국내 공식몰 상품 상세에서 동일 제품 식별 가능한 사진 확인",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "formulaVerified": false,
+          "registration": "merged_main_verified",
+          "pr": 687,
+          "prHead": "4c7eff896300145f7399008c4f5f8208f0714d0b",
+          "mergeCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+          "production": {
+            "status": "pending_deployment"
+          }
+        },
+        {
+          "id": "listed:f30f00e4cf5c176f2ade6c6b",
+          "name": "비알티씨 멜라이트C-20 앰플",
+          "brand": "비알티씨",
+          "brandAlias": "BRTC",
+          "category": "serum",
+          "volume": "15ml",
+          "listingUrl": "https://brtc.co.kr/product/brtc-%EB%A9%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8c-20-%EC%95%B0%ED%94%8C-15ml/982/",
+          "sourceProductId": "982",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_official_sale_visible",
+          "discontinuedStatus": "not_discontinued",
+          "photoEvidence": "국내 공식몰 상품 상세에서 동일 제품 식별 가능한 사진 확인",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "formulaVerified": false,
+          "registration": "merged_main_verified",
+          "pr": 687,
+          "prHead": "4c7eff896300145f7399008c4f5f8208f0714d0b",
+          "mergeCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+          "production": {
+            "status": "pending_deployment"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-07T04:30:00.000Z",
+    "checkedAt": "2026-12-07T05:46:09.906Z",
     "oldPendingPr": 666,
     "oldPendingPrStatus": "merged_main",
-    "mainCommit": "07dbcec698538e2e902c7f7799fe6de797c16b39",
+    "mainCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
     "newlyMerged": 4,
     "productionVerified": 0,
     "deploymentStatus": "minimum_six_hours_pending",
-    "newPr": 684,
-    "newPrHead": "bdc32180d3bc1f39b125a565aa3dff4c5e8928fe",
+    "newPr": 687,
+    "newPrHead": "4c7eff896300145f7399008c4f5f8208f0714d0b",
     "newPrStatus": "merged_main",
     "newlySubmitted": 4,
     "latestReadyProductionCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
@@ -52693,7 +52883,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 24,
+    "nextProductionPending": 28,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -52738,7 +52928,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
     "aliasCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
-    "aliasCheckedAt": "2026-12-07T04:30:00.000Z",
+    "aliasCheckedAt": "2026-12-07T05:46:09.906Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -52765,7 +52955,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "07dbcec698538e2e902c7f7799fe6de797c16b39",
+    "latestUnpublishedMain": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -53246,8 +53436,8 @@
     "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
-      "commit": "ea5725590401233db7809dd8abff640051c1c929",
-      "runId": 47724806597,
+      "commit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+      "runId": 47758457265,
       "status": "in_progress",
       "conclusion": null
     },
@@ -53432,12 +53622,12 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-07T02:56:39.000Z",
+      "checkedAt": "2026-12-07T05:46:09.906Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
       "aliasCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
       "productionState": "READY",
-      "latestSeenMain": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+      "latestSeenMain": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
       "slotStartedAt": "2026-12-07T01:15:00.000Z",
       "status": "minimum_six_hours_pending",
       "nextEligibleAt": "2026-12-07T06:38:20.125Z",
@@ -53479,15 +53669,28 @@
         "productionBuild": "success"
       },
       "currentMainWorkflow": {
-        "commit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
-        "runId": 47738911528,
+        "commit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+        "runId": 47758457265,
         "status": "in_progress",
         "conclusion": null
       },
       "mergeCommits": [
         "f7a5b4812515f1601c2a66d332f66256e07622d9",
         "ed6bdf0a59831e64a06a8dd84067116994644b22"
-      ]
+      ],
+      "mergedSearchPr": {
+        "number": 687,
+        "head": "4c7eff896300145f7399008c4f5f8208f0714d0b",
+        "mergeCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+        "pullRequestChecks": [
+          47755030442,
+          47755030467,
+          47755030514,
+          47755030436
+        ],
+        "conclusion": "success",
+        "mainPushRunId": 47758457265
+      }
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -53640,8 +53843,8 @@
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "직전 운영 요청 2026-12-07T00:38:20.125Z 이후 최소 6시간 전. 다음 허용 시각 2026-12-07T06:38:20.125Z(15:38:20 KST).",
     "mainExactLookupVerified": 4,
-    "mainCatalogCount": 4101,
-    "mainWorkflowRunId": 47749566313,
+    "mainCatalogCount": 4105,
+    "mainWorkflowRunId": 47758457265,
     "mainWorkflowStatus": "in_progress"
   },
   "queueExclusions": {
@@ -53650,52 +53853,49 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "비마이셀프",
-      "비브리즈"
+      "비알머드",
+      "비알티씨"
     ],
     "revisitedBrands": [],
     "newCandidates": 4,
     "eligibleCandidates": 4,
     "mainSearchRegistered": 4,
     "productionSearchVerified": 0,
-    "mergedPr": 684,
-    "mergedPrHead": "bdc32180d3bc1f39b125a565aa3dff4c5e8928fe",
-    "mergeCommit": "07dbcec698538e2e902c7f7799fe6de797c16b39",
+    "mergedPr": 687,
+    "mergedPrHead": "4c7eff896300145f7399008c4f5f8208f0714d0b",
+    "mergeCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
     "validationRunIds": [
-      47748161228,
-      47748161262,
-      47748161277,
-      47748161212
+      47755030442,
+      47755030467,
+      47755030514,
+      47755030436
     ],
     "pendingPr": null,
     "pendingPrHead": null,
     "pendingValidation": [
       {
-        "id": 47749566313,
+        "id": 47758457265,
         "name": "Product and app regression checks",
         "status": "in_progress",
         "conclusion": null,
         "event": "push",
-        "commit": "07dbcec698538e2e902c7f7799fe6de797c16b39"
+        "commit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df"
       }
     ],
-    "nextBrandKey": "비알머드",
-    "blockedSources": [
-      "비마이셀프 과거 공식몰 접근 불가 또는 비활성.",
-      "올리브영 비마이셀프 공개 브랜드관에서 상품 행·총량·마지막 페이지 확인 불가."
-    ],
+    "nextBrandKey": "비오레",
+    "blockedSources": [],
     "queueValidation": {
       "count": 475,
       "unchangedBrandSet": true,
       "baseline": 475,
-      "mainCommit": "07dbcec698538e2e902c7f7799fe6de797c16b39",
-      "method": "비브리즈 4개 신규 행은 이미 대기열에 있던 비브리즈로 정규화되어 브랜드 집합은 동일."
+      "mainCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+      "method": "비알머드·비알티씨 신규 행은 기존 대기열 브랜드로 정규화되어 브랜드 집합은 동일."
     },
     "mergedSearchPrs": [
       {
-        "number": 684,
+        "number": 687,
         "count": 4,
-        "commit": "07dbcec698538e2e902c7f7799fe6de797c16b39"
+        "commit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df"
       }
     ],
     "deployment": {
