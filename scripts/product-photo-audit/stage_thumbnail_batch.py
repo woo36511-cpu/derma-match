@@ -25,10 +25,26 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         if not p or a.get('directImageReviewed') is not True or a.get('identity')!=checkpoint_identity(p): continue
         if a.get('status') not in ('approved','visual_verified') or not a.get('image') or not a.get('sourcePage'): continue
         old=candidates.get(k,{})
-        if old.get('status')=='review_required' and old.get('image')!=a['image']: continue
         if old.get('identity') not in (None,a['identity']): continue
-        if old.get('sha256') and a.get('sha256') and old['sha256']!=a['sha256']: continue
-        if old.get('status')=='review_required': continue
+        if old.get('status')=='review_required':
+            if old.get('image')==a['image']:
+                # Preserve collected bytes; prepare rejects conflicting same-URL hashes.
+                continue
+            # A collector-selected gallery image must not displace a directly
+            # reviewed alternate from the same exact product page.
+            try:
+                if not old.get('page') or page_key(old['page'])!=page_key(a['sourcePage']): continue
+            except (ValueError,TypeError):
+                continue
+            if old.get('takedownRequested') or old.get('reuseProhibited'): continue
+            if any(x in str(old.get('rightsStatus') or '').lower() for x in
+                   ('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown')): continue
+            if not (a.get('variantVerified') is True and a.get('singleProductVerified') is True
+                    and a.get('advertisingTextFreeVerified') is True
+                    and isinstance(a.get('visualEvidence'),str) and a['visualEvidence'].strip()
+                    and a.get('reviewedAt')): continue
+        elif old.get('sha256') and a.get('sha256') and old['sha256']!=a['sha256']:
+            continue
         candidates[k]={**a,'status':'review_required','page':a['sourcePage']}
         for field in ('photoHealth','photoVisualDefect'):
             if old.get(field): candidates[k][field]=old[field]
