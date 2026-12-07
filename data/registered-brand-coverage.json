@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:42:20.004Z",
-  "baseCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+  "updatedAt": "2026-12-07T21:49:08.472Z",
+  "baseCommit": "3d164c75ab35dfb4a1dce3d727c1add9ce4207b0",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "샤이샤이샤이",
+  "nextBrandKey": "설화수",
   "counts": {
     "queue": 475,
-    "brandsChecked": 215,
+    "brandsChecked": 216,
     "brandsFullyCovered": 6,
-    "newCandidates": 0,
-    "pendingPublication": 0
+    "newCandidates": 7,
+    "pendingPublication": 7
   },
   "brands": {
     "비오투름": {
@@ -2508,12 +2508,19 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-08",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "observedRows": 5,
         "lastPage": 1,
         "newConfirmedMissing": 0,
-        "status": "existing_face_care_comparison_rechecked"
+        "status": "existing_face_care_comparison_rechecked",
+        "lookupIds": [
+          "lookup:bioturm:950",
+          "lookup:bioturm:951",
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061",
+          "lookup:bioturm:957"
+        ]
       }
     },
     "프랭클리": {
@@ -54037,6 +54044,32 @@
           "formulaReviewHandoff": "pending_separate_formula_review",
           "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232"
         }
+      ],
+      "ingredientReviewHandoffs": [
+        {
+          "id": "listed:a9aab40ed5d299ca2f7f9328",
+          "sourceProductId": "18",
+          "sourceUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=18",
+          "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1081437945",
+          "market": "KR",
+          "version": "국내 120ml 본품",
+          "checkedAt": "2026-12-08",
+          "status": "domestic_formula_version_conflict",
+          "observation": "GS SHOP 상세의 에센스 전성분과 구성상품별 법정 고시에 서로 다른 항목이 함께 표시됨. 검색 명칭·용량은 공식 SKU 18과 일치.",
+          "nextAction": "현행 국내 동일 용량 포장 또는 책임판매업자 정정 고시 확인"
+        },
+        {
+          "id": "listed:c3b452caf07365fba14cb1a2",
+          "sourceProductId": "17",
+          "sourceUrl": "https://jmer.co.kr/product/detail.html?cate_no=43&display_group=1&product_no=17",
+          "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1080661841",
+          "market": "KR",
+          "version": "국내 50ml 본품",
+          "checkedAt": "2026-12-08",
+          "status": "domestic_formula_version_conflict",
+          "observation": "GS SHOP 상세의 전성분에는 세테아릴올리베이트·펙틴과 제이케어, 필수고시에는 세테아릴알코올·엑토인과 제이메르가 표시됨.",
+          "nextAction": "현행 국내 동일 용량 포장 또는 책임판매업자 정정 고시 확인"
+        }
       ]
     },
     "생블랑쉬": {
@@ -54285,6 +54318,192 @@
         }
       ],
       "candidates": []
+    },
+    "샤이샤이샤이": {
+      "brand": "샤이샤이샤이",
+      "aliases": [
+        "SHAISHAISHAI",
+        "SHAI SHAI SHAI"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전제품과 클렌징 1페이지의 5개를 대조. 본품 66·156·307 누락. 156은 젖은 얼굴 세안 지침이 명시된 얼굴·몸 겸용. 밤 두 종 제외.",
+        "toner": "공식 전제품·스킨케어에서 153·294 누락. 153은 공식 고시에서 ‘토닝 부스터’가 동일 200ml임을 확인.",
+        "serum": "공식 전제품·스킨케어에서 비타 씨 토닝 세럼 30ml SKU 142 누락. 버블 세럼 110ml 두 종 및 알로에 PDRN 50ml 앰플은 기존 ID 유지.",
+        "moisturizer": "공식 전제품·스킨케어에서 알로에 PDRN 수분 크림과 쿨링 리페어 크림은 동일 50ml SKU 226으로 확인. 밀키크림 50ml 기존 ID 유지. 100ml SKU 190 별도 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.shaishaishai.kr/category/%EC%A0%84%EC%A0%9C%ED%92%88/107/",
+          "scope": "공식 전제품 36개 표시, 1페이지 말미까지 확인. 추가 페이지 링크 미표시.",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.shaishaishai.kr/category/%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4/164/",
+          "scope": "공식 스킨케어 15개, 토너·세럼·크림 대조",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.shaishaishai.kr/category/%ED%81%B4%EB%A0%8C%EC%A7%95/109/",
+          "scope": "공식 클렌징 5개",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A004791",
+          "scope": "공개 브랜드관의 대표 행과 main에 있는 단품 판매처 행 대조. 동적 전체 목록과 마지막 페이지 미확인.",
+          "status": "partial",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.shaishaishai.kr/sitemap.xml",
+          "scope": "공개 사이트맵, 상품 목록 독립 열거 미확인",
+          "status": "unconfirmed",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:33a59c0b81355cbf16f18ac7",
+        "listed:df8feba4b049e0c3e6f48cb3",
+        "listed:402e31047cca2a061920e1b4",
+        "listed:17607bd195b4ce6ca90f4591",
+        "listed:e6c7bdbccf6010e0712907db",
+        "listed:3c883fe1663d005dbc211445"
+      ],
+      "candidates": [
+        {
+          "id": "listed:01fcd9b731680a78c1024194",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 카페인 샷 비타 씨 토닝 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%83%B7-%EB%B9%84%ED%83%80-%EC%94%A8-%ED%86%A0%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/142/category/107/display/1/",
+          "sourceProductId": "142",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/60012093394fbb6bfb6bde2cedcaad21.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719"
+        },
+        {
+          "id": "listed:f47e5f60905bd9aadf2dbd9e",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 카페인 샷 수분 미백 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%83%B7-%EC%88%98%EB%B6%84-%EB%AF%B8%EB%B0%B1-%ED%86%A0%EB%84%88-200ml/153/category/107/display/1/",
+          "sourceProductId": "153",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/541734ba8aa21eb20871a2f3748aad31.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719"
+        },
+        {
+          "id": "listed:09afcc0834036dab6aed0500",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 리페어 밀키 마일드 선 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%B0%80%ED%82%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%84%A0-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/307/category/107/display/1/",
+          "sourceProductId": "307",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/96612aaaccec175acea5423a2014a730.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719"
+        },
+        {
+          "id": "listed:e4c0a4e19a73dab326b5986c",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 알로에 PDRN 쿨링 리페어 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EC%95%8C%EB%A1%9C%EC%97%90-pdrn-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/226/category/107/display/1/",
+          "sourceProductId": "226",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/df338199dd53aa16d0cd774c9bc23fb3.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719"
+        },
+        {
+          "id": "listed:120274d081f27744b043c0f5",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 알로에 PDRN 쿨링 세범 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EC%95%8C%EB%A1%9C%EC%97%90-pdrn-%EC%BF%A8%EB%A7%81-%EC%84%B8%EB%B2%94-%ED%86%A0%EB%84%88-200ml/294/category/107/display/1/",
+          "sourceProductId": "294",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/b4a3da8ba70143de4a83c08c7c0c7817.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719"
+        },
+        {
+          "id": "listed:d63ecb9acc6a9210909ab72d",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 그린파파야 pH 밸런스드 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EA%B7%B8%EB%A6%B0%ED%8C%8C%ED%8C%8C%EC%95%BC-ph-%EB%B0%B8%EB%9F%B0%EC%8A%A4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/66/category/109/display/1/",
+          "sourceProductId": "66",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/249782a494034c500f059197fdbf7ca1.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719"
+        },
+        {
+          "id": "listed:5254f278f0c9ba468595d324",
+          "brand": "샤이샤이샤이",
+          "name": "샤이샤이샤이 그린파파야 바디앤페이스 필링 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EA%B7%B8%EB%A6%B0%ED%8C%8C%ED%8C%8C%EC%95%BC-%EB%B0%94%EB%94%94%EC%95%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%95%84%EB%A7%81-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/156/category/109/display/1/",
+          "sourceProductId": "156",
+          "image": "https://cafe24img.poxo.com/finecross/web/product/big/202607/9c42327848777d13c037f21c5c604221.jpg",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "status": "pull_request_pending_ci",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/719",
+          "usageArea": "face_and_body"
+        }
+      ],
+      "unconfirmed": [
+        {
+          "name": "리포좀 리페어 밀키 크림 100ml",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "190",
+          "checkedAt": "2026-12-08",
+          "discontinued": "unknown",
+          "reason": "별도 100ml 용기는 과거 공식 설명으로 확인. 현행 공식 전제품에서 빠졌으며 직접 링크는 홈으로 이동. 국내 단종·현재 단품 상태 미확인.",
+          "nextAction": "동일 100ml 국내 정식 판매처 상세와 제품 사진 재확인"
+        }
+      ],
+      "excluded": [
+        "클렌징 밤 2종",
+        "눈가 전용 및 컬러 보정 제품",
+        "팩·패드·세트·미용소품",
+        "선크림·태닝 제품"
+      ]
     }
   },
   "publication": {
@@ -54903,8 +55122,8 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
-    "productionSearchVerifiedThisRun": 2,
+    "lastProductionRequestCheckAt": "2026-12-07T21:49:08.472Z",
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
       "runId": 47908330870,
@@ -54919,9 +55138,12 @@
       "productionBuild": "success",
       "includesProductionCommit": true,
       "rawSearchCatalogIdsAddedSinceProduction": 7,
-      "operatingActiveFormulasMissing": 0
+      "operatingActiveFormulasMissing": 0,
+      "sha": "3d164c75ab35dfb4a1dce3d727c1add9ce4207b0",
+      "mainWorkflowRunId": 47922201337,
+      "checkedAt": "2026-12-07T21:49:08.472Z"
     },
-    "requestCreatedThisBatch": true,
+    "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-06T16:59:26Z",
       "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -54964,17 +55186,16 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-07T20:42:20.004Z",
+      "status": "waiting_minimum_six_hour_interval",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "productionState": "READY",
-      "latestSeenMain": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-      "slotStartedAt": "2026-12-07T19:15:00.000Z",
-      "status": "waiting_minimum_six_hour_interval",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
       "requestCreatedThisBatch": false,
-      "oldQuotaFailureSupersededByReadyDeployment": true
+      "checkedAt": "2026-12-07T21:49:08.472Z",
+      "candidateCommit": "3d164c75ab35dfb4a1dce3d727c1add9ce4207b0",
+      "mainWorkflowRunId": 47922201337,
+      "mainWorkflowStatus": "success"
     },
     "latestProductionCheck": {
       "status": "READY",
@@ -55202,16 +55423,33 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "샤르드"
+      "샤이샤이샤이"
     ],
-    "revisitedBrands": [],
-    "newCandidates": 0,
-    "eligibleCandidates": 0,
+    "revisitedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 7,
+    "eligibleCandidates": 7,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
     "mergedPrs": [],
-    "pendingValidation": [],
-    "nextBrandKey": "샤이샤이샤이",
+    "pendingValidation": [
+      {
+        "pr": 719,
+        "url": "https://github.com/woo36511-cpu/derma-match/pull/719",
+        "head": "eb4a096807f50fc0f037d5e3b8da60e2e6d8a826",
+        "lookupIds": [
+          "listed:01fcd9b731680a78c1024194",
+          "listed:f47e5f60905bd9aadf2dbd9e",
+          "listed:09afcc0834036dab6aed0500",
+          "listed:e4c0a4e19a73dab326b5986c",
+          "listed:120274d081f27744b043c0f5",
+          "listed:d63ecb9acc6a9210909ab72d",
+          "listed:5254f278f0c9ba468595d324"
+        ]
+      }
+    ],
+    "nextBrandKey": "설화수",
     "blockedSources": [],
     "deployment": {
       "status": "waiting_minimum_six_hour_interval",
@@ -55220,12 +55458,15 @@
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
       "requestCreatedThisBatch": false,
-      "checkedAt": "2026-12-07T20:42:20.004Z"
+      "checkedAt": "2026-12-07T21:49:08.472Z",
+      "candidateCommit": "3d164c75ab35dfb4a1dce3d727c1add9ce4207b0",
+      "mainWorkflowRunId": 47922201337,
+      "mainWorkflowStatus": "success"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-      "brandsChecked": 215,
+      "mainCommit": "3d164c75ab35dfb4a1dce3d727c1add9ce4207b0",
+      "brandsChecked": 216,
       "brandsFullyCovered": 6
     }
   }
