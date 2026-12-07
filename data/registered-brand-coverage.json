@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T06:49:07.300Z",
-  "baseCommit": "2d932efa9304819ef5ecea6b991ac5cf60775490",
+  "updatedAt": "2026-12-07T12:52:06.510Z",
+  "baseCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "비욘드",
+  "nextBrandKey": "비티티알",
   "counts": {
     "queue": 475,
-    "brandsChecked": 204,
+    "brandsChecked": 206,
     "brandsFullyCovered": 1,
-    "newCandidates": 2,
-    "pendingPublication": 2
+    "newCandidates": 1,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -2511,9 +2511,9 @@
         "checkedAt": "2026-12-07",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "observedRows": 5,
+        "lastPage": 1,
         "newConfirmedMissing": 0,
-        "status": "existing_face_care_comparison_rechecked",
-        "notes": "이전에 대조한 Face Care의 같은 5개 상품이 확인되어 기존 등록·부분 확인 기록 유지."
+        "status": "existing_face_care_comparison_rechecked"
       }
     },
     "프랭클리": {
@@ -44119,7 +44119,17 @@
           ]
         ],
         "status": "stable_listed_id_exact_lookup_and_saved_routine_verified"
-      }
+      },
+      "existingSearchScopeObservations": [
+        {
+          "id": "lookup:banila:691",
+          "status": "existing_search_category_needs_review",
+          "sourceUrl": "https://www.banila.com/product/detail.html?product_no=691",
+          "evidenceUrl": "https://store.zigzag.kr/catalog/products/142396237?browsing_type=DETAIL_BROWSER",
+          "checkedAt": "2026-12-07",
+          "observation": "공식 분류 필링젤/마스크 및 세안 후 각질 제거 용도. 기존 검색 분류 cleanser."
+        }
+      ]
     },
     "바르테라": {
       "brand": "바르테라",
@@ -53097,13 +53107,17 @@
           "discontinuedStatus": "not_discontinued",
           "photoEvidence": "동일 올리브영 상품 상세의 제품 이미지와 단품 용량 확인",
           "formulaVerified": false,
-          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged",
           "pr": 692,
           "prHead": "4005e5b42a01a685f5970db1442a4f85a3534562",
           "production": {
-            "status": "pending_main"
-          }
+            "status": "verified",
+            "commit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+            "deploymentId": "dpl_BGWitXokgMdGFN4HxLoM11PBYsYJ",
+            "verifiedAt": "2026-12-07T12:52:06.510Z"
+          },
+          "mergeCommit": "a84557b0cf68afc250aa316da1bfc1091dfbe9aa"
         },
         {
           "id": "listed:1bcec4c8a9edc162690ad9d9",
@@ -53119,31 +53133,219 @@
           "discontinuedStatus": "not_discontinued",
           "photoEvidence": "동일 올리브영 상품 상세의 제품 이미지와 단품 용량 확인",
           "formulaVerified": false,
-          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged",
           "pr": 692,
           "prHead": "4005e5b42a01a685f5970db1442a4f85a3534562",
           "production": {
-            "status": "pending_main"
-          }
+            "status": "verified",
+            "commit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+            "deploymentId": "dpl_BGWitXokgMdGFN4HxLoM11PBYsYJ",
+            "verifiedAt": "2026-12-07T12:52:06.510Z"
+          },
+          "mergeCommit": "a84557b0cf68afc250aa316da1bfc1091dfbe9aa"
+        }
+      ]
+    },
+    "비욘드": {
+      "brand": "비욘드",
+      "aliases": [
+        "Beyond",
+        "BEYOND"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "피토가닉 페이셜 폼 200ml 누락 1개. 기존 리퀴드·엔젤아쿠아 세안제는 기존 기록 유지.",
+        "toner": "엔젤아쿠아 기존 제품 확인. 아크네이처 힐링토너 상세·사진 대기.",
+        "serum": "피토 아쿠아 세럼 40ml의 제목과 고시명의 관계를 확인하기 전 보류.",
+        "moisturizer": "엔젤아쿠아 크림 더블기획과 기존 행 비교. 아크네이처 힐링에멀전 상세·사진 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.beyond.co.kr/",
+          "status": "public_fetch_unavailable"
+        },
+        {
+          "url": "https://www.beyond.co.kr/sitemap.xml",
+          "status": "public_fetch_unavailable"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/list/10073",
+          "status": "pagination_reached_partial_row_review",
+          "pagesOpened": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4
+        }
+      ],
+      "unconfirmed": [
+        "비욘드 독립 공식몰 및 사이트맵 공개 조회 불가. LG생활건강 가족몰 대체 확인.",
+        "가족몰 아크네이처 두 상품의 공개 개별 상세를 읽을 수 없었음.",
+        "가족몰 네 제품군의 전 행 및 개별 상세 비교 미완료."
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "A50000558",
+          "name": "비욘드 아크네이처 힐링토너",
+          "category": "toner",
+          "volume": "150ml",
+          "status": "direct_detail_unconfirmed",
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50000558"
+        },
+        {
+          "sourceProductId": "A50000910",
+          "name": "비욘드 아크네이처 힐링에멀전",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "status": "direct_detail_unconfirmed",
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50000910"
+        },
+        {
+          "sourceProductId": "A50020599",
+          "name": "비욘드 피토 아쿠아 세럼",
+          "category": "serum",
+          "volume": "40ml",
+          "status": "product_name_version_needs_comparison",
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50020599"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:1d5a48f8d0be2ef49a115fee",
+          "name": "비욘드 피토가닉 페이셜 폼",
+          "brand": "비욘드",
+          "brandAlias": "Beyond BEYOND",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://www.lgcaremall.com/product/detail/A50019246",
+          "sourceProductId": "A50019246",
+          "checkedAt": "2026-12-07",
+          "discontinuedStatus": "not_discontinued",
+          "stockStatus": "domestic_sale_visible",
+          "photoEvidenceUrl": "https://gdimg.gmarket.co.kr/2491766941/still/600?ver=1793088953",
+          "registration": "pending_ci",
+          "formulaVerified": false,
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "pr": 696,
+          "prHead": "fd20309b58b9aa4c1c6d72e310bc36bddbe1a4fa"
+        }
+      ]
+    },
+    "비원츠": {
+      "brand": "비원츠",
+      "aliases": [
+        "Bewants",
+        "BEWANTS"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "이노엔몰 1~2페이지에서 대상 확인 없음.",
+        "toner": "200ml 에센스 토너 상세 확인.",
+        "serum": "40ml 및 30ml 단품 상세 확인. 동일 제품 10ml 소용량은 별도 신규 제외.",
+        "moisturizer": "리프팅크림 50ml 기존 ID listed:27821d624e65b02406dfc2db 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.inno-n.com/pr/brands/bewants/",
+          "status": "official_brand_and_basic_care_checked"
+        },
+        {
+          "url": "https://www.mynutine.com/goods/goods_list.php?brandCd=013",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.mynutine.com/goods/goods_list.php?cateCd=008001",
+          "status": "public_beauty_category_cross_check"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 전체 브랜드 페이지 및 독립 사이트맵 범위."
+      ],
+      "candidates": [
+        {
+          "id": "listed:99b66fed3599a272f04f3a29",
+          "name": "비원츠 시카 콜라겐 에센스 토너",
+          "brand": "비원츠",
+          "brandAlias": "Bewants BEWANTS",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000000931",
+          "sourceProductId": "1000000931",
+          "checkedAt": "2026-12-07",
+          "discontinuedStatus": "not_discontinued",
+          "stockStatus": "domestic_sale_visible",
+          "photoEvidenceUrl": "https://hkinnotr7596.cdn-nhncommerce.com/data/goods/23/03/11/1000000931/1000000931_detail_022.jpg",
+          "registration": "pending_ci",
+          "formulaVerified": false,
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "pr": 696,
+          "prHead": "fd20309b58b9aa4c1c6d72e310bc36bddbe1a4fa"
+        },
+        {
+          "id": "listed:faa1c154bd2ba161e671301a",
+          "name": "비원츠 시카 콜라겐 모이스처 세럼",
+          "brand": "비원츠",
+          "brandAlias": "Bewants BEWANTS",
+          "category": "serum",
+          "volume": "40ml",
+          "listingUrl": "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000000930",
+          "sourceProductId": "1000000930",
+          "checkedAt": "2026-12-07",
+          "discontinuedStatus": "not_discontinued",
+          "stockStatus": "domestic_sale_visible",
+          "photoEvidenceUrl": "https://hkinnotr7596.cdn-nhncommerce.com/data/goods/23/03/11/1000000930/1000000930_detail_094.jpg",
+          "registration": "pending_ci",
+          "formulaVerified": false,
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "pr": 696,
+          "prHead": "fd20309b58b9aa4c1c6d72e310bc36bddbe1a4fa"
+        },
+        {
+          "id": "listed:9411269106dfa9d09978c49f",
+          "name": "비원츠 딥 토닝 글루타치온 앰플 세럼",
+          "brand": "비원츠",
+          "brandAlias": "Bewants BEWANTS",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000001598",
+          "sourceProductId": "1000001598",
+          "checkedAt": "2026-12-07",
+          "discontinuedStatus": "not_discontinued",
+          "stockStatus": "domestic_sale_visible",
+          "photoEvidenceUrl": "https://hkinnotr7596.cdn-nhncommerce.com/data/goods/24/07/31/1000001598/1000001598_detail_048.jpg",
+          "registration": "pending_ci",
+          "formulaVerified": false,
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "pr": 696,
+          "prHead": "fd20309b58b9aa4c1c6d72e310bc36bddbe1a4fa"
         }
       ]
     }
   },
   "publication": {
     "checkedAt": "2026-12-07T06:49:07.300Z",
-    "oldPendingPr": 666,
-    "oldPendingPrStatus": "merged_main",
-    "mainCommit": "2d932efa9304819ef5ecea6b991ac5cf60775490",
+    "oldPendingPr": 692,
+    "oldPendingPrStatus": "merged_and_production_search_verified",
+    "mainCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
     "newlyMerged": 0,
     "productionVerified": 4,
     "deploymentStatus": "ready_alias_and_representative_search_verified",
-    "newPr": 692,
-    "newPrHead": "4005e5b42a01a685f5970db1442a4f85a3534562",
+    "newPr": 696,
+    "newPrHead": "fd20309b58b9aa4c1c6d72e310bc36bddbe1a4fa",
     "newPrStatus": "pending_ci",
-    "newlySubmitted": 2,
-    "latestReadyProductionCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
-    "latestReadyProductionAt": "2026-12-07T06:49:07.300Z",
+    "newlySubmitted": 4,
+    "latestReadyProductionCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+    "latestReadyProductionAt": "2026-12-07T12:47:16.105Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -53157,10 +53359,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
-    "productionVerifiedAt": "2026-12-07T06:49:07.300Z",
+    "productionCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+    "productionVerifiedAt": "2026-12-07T12:52:06.510Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8474,
+    "productionCatalogCount": 8476,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -53175,69 +53377,53 @@
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_GKFfQfuTpLZkEjeAeyNWwWExXkBq",
+    "productionDeploymentId": "dpl_BGWitXokgMdGFN4HxLoM11PBYsYJ",
     "latestProductionRequest": {
       "status": "READY",
-      "requestedAt": "2026-12-07T06:45:32.787Z",
-      "createdAt": "2026-12-07T06:45:32.787Z",
+      "requestedAt": "2026-12-07T12:46:37.592Z",
+      "createdAt": "2026-12-07T12:46:37.592Z",
       "target": "production",
-      "sha": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
-      "deploymentId": "dpl_GKFfQfuTpLZkEjeAeyNWwWExXkBq",
+      "sha": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+      "deploymentId": "dpl_BGWitXokgMdGFN4HxLoM11PBYsYJ",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-07T01:15:00.000Z",
-      "previousReadySha": "7f99191624f92a16b4d756fafe6a57264241be70",
-      "mainWorkflowRunId": 47758457265,
-      "readyAtObserved": "2026-12-07T06:49:07.300Z",
+      "slotStartedAt": "2026-12-07T07:15:00.000Z",
+      "previousReadySha": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
+      "mainWorkflowRunId": 47820000447,
+      "readyAtObserved": "2026-12-07T12:47:16.105Z",
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-07T06:49:07.300Z",
+      "checkedAt": "2026-12-07T12:52:06.510Z",
       "createdByThisRound": true,
       "representativeSearchSamples": [
         {
-          "id": "listed:b17db50f82ed41b742dd7f6d",
-          "name": "비알머드 로즈 엑소좀 PDRN 세럼 미스트",
+          "id": "listed:d370a4eb1f2a88479abe1ddc",
+          "name": "비오템 라이프 플랑크톤 세럼",
           "category": "serum",
-          "volume": "100ml",
+          "volume": "50ml",
           "status": "search_and_add_button_visible",
           "display": "판매 목록 확인 · 전성분 검수 전"
         },
         {
-          "id": "listed:3e1a4a442dda2a5f604acf65",
-          "name": "비알티씨 에브리데이 퀵 멀티 크림",
+          "id": "listed:1bcec4c8a9edc162690ad9d9",
+          "name": "비오템 옴므 아쿠아파워 어드밴스드 젤 PRO",
           "category": "moisturizer",
-          "volume": "60ml",
-          "status": "search_and_add_button_visible",
-          "display": "판매 목록 확인 · 전성분 검수 전"
-        },
-        {
-          "id": "listed:54af56481c1f5c894a33b800",
-          "name": "비알티씨 하이드라 데일리 토너",
-          "category": "toner",
-          "volume": "120ml",
-          "status": "search_and_add_button_visible",
-          "display": "판매 목록 확인 · 전성분 검수 전"
-        },
-        {
-          "id": "listed:f30f00e4cf5c176f2ade6c6b",
-          "name": "비알티씨 멜라이트C-20 앰플",
-          "category": "serum",
-          "volume": "15ml",
+          "volume": "100ml",
           "status": "search_and_add_button_visible",
           "display": "판매 목록 확인 · 전성분 검수 전"
         }
       ],
       "representativeFormulaDisplaySample": {
-        "id": "lookup:avene:3282770146394",
-        "name": "아벤느 클리낭스 아쿠아 크림-인-젤",
-        "volume": "50ml",
+        "id": "lookup:banila:687",
+        "name": "바닐라코 클린 잇 제로 폼 클렌저",
+        "volume": "150ml",
         "operating": "국내 전성분 확인됨"
       },
-      "productionSearchVerifiedThisRun": 4
+      "productionSearchVerifiedThisRun": 2
     },
-    "nextProductionEligibleAt": "2026-12-07T12:45:32.787Z",
+    "nextProductionEligibleAt": "2026-12-07T18:46:37.592Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_GKFfQfuTpLZkEjeAeyNWwWExXkBq",
-    "aliasCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
-    "aliasCheckedAt": "2026-12-07T06:49:07.300Z",
+    "aliasDeploymentId": "dpl_BGWitXokgMdGFN4HxLoM11PBYsYJ",
+    "aliasCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+    "aliasCheckedAt": "2026-12-07T12:52:06.510Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -53264,7 +53450,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "2d932efa9304819ef5ecea6b991ac5cf60775490",
+    "latestUnpublishedMain": null,
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -53689,7 +53875,7 @@
       }
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
-    "nextSixHourIntervalEligibleAt": "2026-12-06T22:47:41.651Z",
+    "nextSixHourIntervalEligibleAt": "2026-12-07T18:46:37.592Z",
     "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
@@ -53743,7 +53929,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
-    "productionSearchVerifiedThisRun": 4,
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
       "commit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
       "runId": 47758457265,
@@ -54135,13 +54321,13 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 4,
+    "currentRoundProductionSearchVerified": 2,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "배포 요청 후 6시간 간격 재적용. 최신 main은 이번 단계에서 배포 대상으로 확정된 SHA 이후 커밋.",
+    "pendingReason": "PR #696 CI 진행 중. 다음 운영 배포는 최소 간격 및 현재 구간 요청 여부를 재확인.",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4105,
-    "mainWorkflowRunId": 47758457265,
-    "mainWorkflowStatus": "in_progress"
+    "mainWorkflowRunId": 47820000447,
+    "mainWorkflowStatus": "success"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -54149,68 +54335,82 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "비오레",
-      "비오템"
+      "비욘드",
+      "비원츠"
     ],
     "revisitedBrands": [
       "비오투름"
     ],
-    "newCandidates": 2,
-    "eligibleCandidates": 2,
+    "newCandidates": 1,
+    "existingPrCandidatesReconfirmed": 3,
+    "eligibleCandidates": 4,
     "mainSearchRegistered": 0,
+    "previousPrMainRegistrationReconciled": 2,
     "mainExactLookupVerified": 0,
-    "productionSearchVerified": 4,
+    "productionSearchVerified": 2,
     "mergedPr": null,
-    "mergedPrHead": null,
-    "mergeCommit": null,
-    "validationRunIds": [],
-    "pendingPr": 692,
-    "pendingPrHead": "4005e5b42a01a685f5970db1442a4f85a3534562",
+    "pendingPr": 696,
+    "pendingPrHead": "fd20309b58b9aa4c1c6d72e310bc36bddbe1a4fa",
     "pendingValidation": [
       {
-        "id": 47766545518,
+        "id": 47824143444,
         "name": "Basic care approval contract review",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "run_number": 210,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143444/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143444/logs",
+        "workflow_id": 442089547
       },
       {
-        "id": 47766545548,
-        "name": "Qualification evidence dry run",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 47766545539,
-        "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 47766545537,
+        "id": 47824143371,
         "name": "Qualification approval proposal",
         "status": "in_progress",
-        "conclusion": null
+        "conclusion": null,
+        "run_number": 266,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143371/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143371/logs",
+        "workflow_id": 440422813
+      },
+      {
+        "id": 47824143324,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null,
+        "run_number": 1790,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143324/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143324/logs",
+        "workflow_id": 381143775
+      },
+      {
+        "id": 47824143386,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 300,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143386/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143386/logs",
+        "workflow_id": 440418488
       }
     ],
-    "nextBrandKey": "비욘드",
+    "nextBrandKey": "비티티알",
     "blockedSources": [
-      "올리브영 비오레·비오템 브랜드관의 공개 목록에서 전체 행·마지막 페이지가 노출되지 않음.",
-      "비오템 공식 네이버 스토어 전체 목록 확인 불가."
+      "비욘드 독립 공식몰 및 사이트맵 공개 조회 불가. LG생활건강 가족몰 대체 확인.",
+      "가족몰 아크네이처 두 상품의 공개 개별 상세를 읽을 수 없었음."
     ],
     "queueValidation": {
       "count": 475,
-      "unchangedBrandSet": true,
       "baseline": 475,
-      "mainCommit": "2d932efa9304819ef5ecea6b991ac5cf60775490",
-      "method": "새 검색 후보는 기존 비오템으로 정규화되며 신규 브랜드가 없음. 기존 큐는 유지."
+      "mainCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+      "method": "직전 조사 이후 검색 변경에 새 브랜드가 있는지 대조. 비오템 추가는 기존 브랜드에 대응."
     },
     "mergedSearchPrs": [],
     "deployment": {
       "requested": true,
       "reason": "ready_alias_and_representative_search_verified",
-      "nextEligibleAt": "2026-12-07T12:45:32.787Z",
-      "latestReadyDeploymentId": "dpl_GKFfQfuTpLZkEjeAeyNWwWExXkBq",
-      "latestReadyCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df"
+      "nextEligibleAt": "2026-12-07T18:46:37.592Z",
+      "latestReadyDeploymentId": "dpl_BGWitXokgMdGFN4HxLoM11PBYsYJ",
+      "latestReadyCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695"
     }
   }
 }
