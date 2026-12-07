@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:45:43.427Z",
-  "catalogCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
+  "updatedAt": "2026-12-07T17:48:28.000Z",
+  "catalogCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
   "previousVerifiedFormulaRecords": 333,
-  "lastCheckedLookupId": "lookup:banobagi:201",
+  "lastCheckedLookupId": "lookup:banobagi:274",
   "nextLookupIds": [
-    "lookup:banobagi:268"
+    "lookup:banobagi:302"
   ],
   "deferredLookupIds": [
     {
@@ -699,6 +699,18 @@
       "domesticIdentityUrl": "https://lottemartzetta.com/products/OS8809486365960/details",
       "domesticEan": "8809486365960",
       "checkedAt": "2026-12-07T16:45:43.427Z"
+    },
+    {
+      "id": "lookup:banobagi:268",
+      "reason": "공식 국내 50ml 상세의 주요 성분은 밀크 씨슬 20,000ppm(흰무늬엉겅퀴추출물)로 표시되지만, 동일 제품명·50ml·더마밀 제조·바노바기 책임판매업자를 고시한 현대면세점 전체 전성분은 흰무늬엉겅퀴씨추출물 100ppm으로 표시한다. 원료 부위와 함량이 달라 같은 현행 국내 처방으로 확정할 수 없다.",
+      "nextAction": "현행 국내 50ml 포장 뒷면 또는 더마밀·바노바기의 정정 전체 고시로 흰무늬엉겅퀴 원료명과 함량을 대조한다.",
+      "evidenceUrl": "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56826250001001"
+    },
+    {
+      "id": "lookup:banobagi:273",
+      "reason": "공식 단품 SKU 273은 120ml·나우코스 제조로 확인되지만, 전체 전성분 원문은 공식 4 Step Kit의 30ml 미니어처 고시에만 공개되어 있다. 제품명은 같아도 120ml 본품과 동일 처방이라는 직접 근거가 없어 재사용하지 않았다.",
+      "nextAction": "공식 국내 120ml 전성분 고시 또는 120ml 포장 뒷면을 확보해 미니어처 30ml 목록과 처방 동일성을 확인한다.",
+      "evidenceUrl": "https://banobagicosmetic.co.kr/product/%EC%95%8C%ED%8C%8C-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-4-%EC%8A%A4%ED%85%9D-%ED%82%A4%ED%8A%B8/275/category/83/display/1/"
     }
   ],
   "records": [
@@ -22729,6 +22741,54 @@
       "nextAction": "씨앤텍 제조 현행 국내 120ml/EAN 8809486365960 포장 뒷면 또는 바노바기 한국 공식 전체 전성분 고시로 39개 목록과 제조사를 직접 연결한다.",
       "candidateIngredientCount": 39,
       "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banobagi:268",
+      "name": "바노바기 밀크 씨슬 리페어 크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceUrl": "https://www.banobagicosmetic.com/product/%EB%B0%80%ED%81%AC-%EC%94%A8%EC%8A%AC-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/268/",
+      "evidenceUrl": "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56826250001001",
+      "market": "KR",
+      "checkedAt": "2026-12-07T17:48:28.000Z",
+      "status": "unverified_domestic_formula_version_conflict",
+      "reason": "공식 국내 50ml 상세의 주요 성분은 밀크 씨슬 20,000ppm(흰무늬엉겅퀴추출물)로 표시되지만, 동일 제품명·50ml·더마밀 제조·바노바기 책임판매업자를 고시한 현대면세점 전체 전성분은 흰무늬엉겅퀴씨추출물 100ppm으로 표시한다. 원료 부위와 함량이 달라 같은 현행 국내 처방으로 확정할 수 없다.",
+      "nextAction": "현행 국내 50ml 포장 뒷면 또는 더마밀·바노바기의 정정 전체 고시로 흰무늬엉겅퀴 원료명과 함량을 대조한다.",
+      "candidateIngredientCount": 43,
+      "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banobagi:273",
+      "name": "바노바기 알파 래디언스10 히알 토너",
+      "category": "toner",
+      "volume": "120ml",
+      "sourceUrl": "https://www.banobagicosmetic.com/product/%EC%95%8C%ED%8C%8C-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A410-%ED%9E%88%EC%95%8C-%ED%86%A0%EB%84%88/273/",
+      "evidenceUrl": "https://banobagicosmetic.co.kr/product/%EC%95%8C%ED%8C%8C-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-4-%EC%8A%A4%ED%85%9D-%ED%82%A4%ED%8A%B8/275/category/83/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-07T17:48:28.000Z",
+      "status": "unverified_exact_volume_formula_link_pending",
+      "reason": "공식 단품 SKU 273은 120ml·나우코스 제조로 확인되지만, 전체 전성분 원문은 공식 4 Step Kit의 30ml 미니어처 고시에만 공개되어 있다. 제품명은 같아도 120ml 본품과 동일 처방이라는 직접 근거가 없어 재사용하지 않았다.",
+      "nextAction": "공식 국내 120ml 전성분 고시 또는 120ml 포장 뒷면을 확보해 미니어처 30ml 목록과 처방 동일성을 확인한다.",
+      "candidateIngredientCount": 30,
+      "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banobagi:274",
+      "name": "바노바기 알파 래디언스 멜라클리어 크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceUrl": "https://www.banobagicosmetic.com/product/%EC%95%8C%ED%8C%8C-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EB%A9%9C%EB%9D%BC%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC/274/",
+      "evidenceUrl": "https://item.gmarket.co.kr/Item?goodscode=4819490976",
+      "market": "KR",
+      "checkedAt": "2026-12-07T17:48:28.000Z",
+      "version": "국내 공식 SKU 274 50ml, 나우코스 제조·바노바기 책임판매, 바노바기 공식 판매자 G마켓 전체 고시",
+      "status": "verified_official_identity_and_official_seller_full_disclosure_pending_ci",
+      "candidateIngredientCount": 37,
+      "ingredientHash": "62019de1dbc19f574e22bc67ec19f46b6a103d3817ce2c2ba7ec3f5c426aa72f",
+      "publication": "pull_request_pending_ci",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/712",
+      "prHead": "2445d35fa12a10164650e3053b19b44aeb4b9567",
+      "recommendationApprovalEffect": "none"
     }
   ],
   "counts": {
@@ -22740,23 +22800,28 @@
   "catalogCountCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
   "lastBatch": {
     "previousBatchMerge": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
-    "newVerified": 0,
+    "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 1,
+    "unverified": 2,
     "outOfScope": 0,
     "lookupIds": [
-      "lookup:banobagi:201"
+      "lookup:banobagi:268",
+      "lookup:banobagi:273",
+      "lookup:banobagi:274"
     ],
     "reusedLookupIds": [],
     "unconfirmedLookupIds": [
-      "lookup:banobagi:201"
+      "lookup:banobagi:268",
+      "lookup:banobagi:273"
     ],
     "outOfScopeLookupIds": [],
     "actualMerge": false,
     "mergedThisBatch": 0,
-    "publication": "ledger_only_no_formula_merge",
-    "prUrls": [],
+    "publication": "pull_request_pending_ci",
+    "prUrls": [
+      "https://github.com/woo36511-cpu/derma-match/pull/712"
+    ],
     "mergeCommits": [],
     "priorityGroups": [
       "cleanser",
@@ -22765,18 +22830,20 @@
       "moisturizer"
     ],
     "ci": {
-      "latestMain": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
-      "finalizedPreviousPublication": {
-        "pr": 710,
-        "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
-        "regressionRunId": 47857506426,
-        "regressionConclusion": "success",
-        "replayRunId": 47857506592,
-        "replayConclusion": "success",
-        "postMergeRunId": 47859790948,
-        "postMergeStatus": "completed",
-        "postMergeConclusion": "success"
-      }
+      "latestMain": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
+      "pr": 712,
+      "prHead": "2445d35fa12a10164650e3053b19b44aeb4b9567",
+      "workflowRunIds": [
+        47883185228,
+        47883185668,
+        47883185267,
+        47883185347,
+        47883185184,
+        47883185168,
+        47883185264,
+        47883185180
+      ],
+      "status": "in_progress"
     },
     "listedFormulaBridgeRecheck": {
       "supersededPr": 588,
@@ -22784,22 +22851,13 @@
       "pr": 676,
       "head": "32499591d445bcdc996fdd44d14330850ccdfc32",
       "mergeCommit": "04c5df51e42e91fb2e47b6c94981bf91b2e26585",
-      "pullRequestWorkflowRunIds": [
-        47725197178,
-        47725197197,
-        47725197146,
-        47725197174,
-        47725197138,
-        47725197153,
-        47725197223
-      ],
       "pullRequestConclusions": "all_success",
       "postMergeRegressionRunId": 47731551528,
       "postMergeRegressionConclusion": "success"
     },
     "remainingPending": 8010,
     "nextLookupIds": [
-      "lookup:banobagi:268"
+      "lookup:banobagi:302"
     ],
     "userActionRequired": false
   },
@@ -27681,19 +27739,15 @@
     }
   },
   "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/710",
-    "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/712",
+    "prHead": "2445d35fa12a10164650e3053b19b44aeb4b9567",
     "lookupIds": [
-      "lookup:banobagi:195"
+      "lookup:banobagi:274"
     ],
-    "regressionRunId": 47857506426,
-    "replayRunId": 47857506592,
-    "status": "merged_after_full_ci_readonly_replay_and_post_merge_ci",
-    "mergeCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
-    "mergedAt": "2026-12-07T15:57:32.277Z",
-    "postMergeRunId": 47859790948,
-    "postMergeStatus": "completed",
-    "postMergeConclusion": "success"
+    "regressionRunId": 47883185168,
+    "replayRunId": 47883185668,
+    "status": "pending_ci",
+    "productionDeploymentRequested": false
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
