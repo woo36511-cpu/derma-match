@@ -828,6 +828,21 @@ verifiedFixtureEach([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
+test("publishes the exact official Korean Banobagi glow serum formula without recommendation approval", () => {
+  const id = "lookup:banobagi:195";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "serum", volume: "30ml", officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} 30ml`, "serum")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(14);
+  expect(formula.ingredients.at(0)).toBe("빙하수");
+  expect(formula.ingredients.at(-1)).toBe("에틸헥실글리세린");
+  expect(readOfficialFormula(null, { ...product, volume: "50ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("publishes the exact domestic 150ml Avene thermal water disclosure without recommendation approval", () => {
   const id = "lookup:avene:3282779003131";
   const product = getRoutineLookupProduct(id);
