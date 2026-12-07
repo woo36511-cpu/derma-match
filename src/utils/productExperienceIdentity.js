@@ -1,5 +1,5 @@
 export const LOOKUP_EXPERIENCE_ID = /^lookup:[a-z0-9]+:[a-z0-9-]{1,120}$/;
-export const LISTED_EXPERIENCE_ID = /^listed:[a-f0-9]{24}$/;
+export const LISTED_EXPERIENCE_ID = /^listed:[a-f0-9]{20,24}$/;
 
 export function isExperienceReferenceId(id) {
   return typeof id === "string" && (LOOKUP_EXPERIENCE_ID.test(id) || LISTED_EXPERIENCE_ID.test(id));

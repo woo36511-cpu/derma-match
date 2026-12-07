@@ -8,7 +8,8 @@ export function supportsOfficialFormula(product) {
 }
 
 export function readOfficialFormula(evidence, product, now = Date.now()) {
-  const published = product && Object.hasOwn(publishedFormulas, product.id) ? publishedFormulas[product.id] : null;
+  const formulaId = product?.experienceLookupId ?? product?.id;
+  const published = formulaId && Object.hasOwn(publishedFormulas, formulaId) ? publishedFormulas[formulaId] : null;
   const fromCatalog = published && published.sourceUrl === product.officialUrl && published.volume === product.volume &&
     (!product.sourceMarket || product.sourceMarket === "KR");
   if (fromCatalog) evidence = published;
