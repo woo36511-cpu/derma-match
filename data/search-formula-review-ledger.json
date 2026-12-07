@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:12:42Z",
-  "catalogCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7",
-  "previousVerifiedFormulaRecords": 161,
-  "lastCheckedLookupId": "lookup:avca:329",
+  "updatedAt": "2026-12-07T05:11:35.420Z",
+  "catalogCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8",
+  "previousVerifiedFormulaRecords": 320,
+  "lastCheckedLookupId": "lookup:avene:3282770144130",
   "nextLookupIds": [
-    "lookup:avene:3282770037111",
-    "lookup:avene:3282770074734",
-    "lookup:avene:3282770138801",
-    "lookup:avene:3282770144130"
+    "lookup:avene:3282770146394",
+    "lookup:avene:3282770152371",
+    "lookup:avene:3282770209150",
+    "lookup:avene:3282770388954"
   ],
   "deferredLookupIds": [
     {
@@ -557,6 +557,16 @@
       "reason": "공식 국내 200ml 상세 설명은 BHA 5,500ppm으로 표시하지만, 동일 공식 이미지 안의 제품 전면 표기와 신세계몰 일부 고시는 살리실릭애씨드 5,000ppm으로 일치. 공식 설명 문구의 의미와 현행 국내 전체 전성분 고시는 확인되지 않아 보류.",
       "nextAction": "현행 국내 200ml 제품 포장 뒷면이나 책임판매업자의 전체 전성분 고시를 확보한다. 필요 시 공식 상세의 함량 문구 범위를 확인한다.",
       "officialEvidenceImageSha256": "e3256fdd45216938d54c9072d73b4075c89525b5e5c3babc9cd1d984b8496007"
+    },
+    {
+      "id": "lookup:avene:3282770037111",
+      "name": "아벤느 클리낭스 클렌징 젤",
+      "category": "cleanser",
+      "volume": "100ml",
+      "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-keulrenjing-jel-3282770037111-dc3af3fd",
+      "checkedAt": "2026-12-07T05:11:35.420Z",
+      "reason": "국내 공식 100ml 상세에서 정확한 EAN·제품은 확인했으나 전체 전성분이 노출되지 않는다. 다른 EAN 용량의 공식·판매처 처방은 확인됐지만 동일 국내 100ml 처방 근거로 재사용하지 않음.",
+      "nextAction": "동일 EAN 3282770037111의 국내 책임판매업자 전체 고시 또는 판독 가능한 국내 100ml 포장 뒷면 확인."
     }
   ],
   "records": [
@@ -21874,34 +21884,121 @@
       "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/682",
       "mergeCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7"
+    },
+    {
+      "id": "lookup:avene:3282770138801",
+      "name": "아벤느 컨트롤 크림",
+      "category": "moisturizer",
+      "volume": "40ml",
+      "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/ddolrerangseu-keonteurol-keurim-3282770138801-dc3af3fd",
+      "checkedAt": "2026-12-07T04:49:40.972Z",
+      "ingredients": [
+        "AVENE THERMAL SPRING WATER (AVENE AQUA)",
+        "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+        "ETHYLHEXYL PALMITATE",
+        "GLYCERIN",
+        "CETEARYL ALCOHOL",
+        "SQUALANE",
+        "CETEARYL GLUCOSIDE",
+        "CETYL ESTERS",
+        "AQUAPHILUS DOLOMIAE EXTRACT FILTRATE",
+        "ARGININE",
+        "BEESWAX (CERA ALBA)",
+        "CITRIC ACID",
+        "TROMETHAMINE",
+        "WATER (AQUA)",
+        "XANTHAN GUM"
+      ],
+      "hydrationSignal": true,
+      "evidenceUrl": "https://kz.eau-thermale-avene.com/p/vosstanavlivayuschij-uspokaivayuschij-krem-tolerance-control-sterile-cosmetics-r-3282770138801-3897ea8e",
+      "evidenceProductId": "3282770138801",
+      "market": "KR",
+      "version": "국내 공식 40ml 상세의 EAN·제품명·얼굴용 크림을 제조사 공식 동일 EAN 전성분 자료와 직접 대조.",
+      "status": "verified_official_manufacturer_disclosure",
+      "publication": "merged_main",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/685",
+      "mergeCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8"
+    },
+    {
+      "id": "lookup:avene:3282770144130",
+      "name": "아벤느 이드랑스 아쿠아 크림-인-젤 EX",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/ideurangseu-akua-keurim-in-jel-ex-3282770144130-dc3af3fd",
+      "checkedAt": "2026-12-07T04:49:40.972Z",
+      "ingredients": [
+        "AVENE THERMAL SPRING WATER (AVENE AQUA)",
+        "GLYCERIN",
+        "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+        "HYDROXYETHYL ACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER",
+        "ISOCETYL STEAROYL STEARATE",
+        "TRIETHYLHEXANOIN",
+        "POLYGLYCERYL-10 MYRISTATE",
+        "1,2-HEXANEDIOL",
+        "ASCORBYL GLUCOSIDE",
+        "BEHENYL ALCOHOL",
+        "BETAINE",
+        "CAPRYLYL GLYCOL",
+        "CARAMEL",
+        "CITRIC ACID",
+        "CUCURBITA PEPO (PUMPKIN) SEED OIL (CUCURBITA PEPO SEED OIL)",
+        "FRAGRANCE (PARFUM)",
+        "PERSEA GRATISSIMA (AVOCADO) OIL (PERSEA GRATISSIMA OIL)",
+        "PHYTOSTEROLS",
+        "POLYSORBATE 60",
+        "POTASSIUM HYDROXIDE",
+        "PROPANEDIOL",
+        "SODIUM CITRATE",
+        "SODIUM HYALURONATE",
+        "SORBITAN ISOSTEARATE",
+        "SQUALANE",
+        "TOCOPHERYL GLUCOSIDE",
+        "WATER (AQUA)",
+        "XANTHAN GUM"
+      ],
+      "hydrationSignal": true,
+      "evidenceUrl": "https://www.eau-thermale-avene.co.kr/p/ideurangseu-akua-keurim-in-jel-ex-3282770144130-dc3af3fd",
+      "evidenceProductId": "3282770144130",
+      "market": "KR",
+      "version": "국내 공식 50ml 상세의 EAN·제품명·성인 얼굴용 크림과 같은 페이지의 전체 INCI를 직접 대조.",
+      "status": "verified_official_manufacturer_disclosure",
+      "publication": "merged_main",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/685",
+      "mergeCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8"
     }
   ],
   "counts": {
-    "searchEligible": 8366,
-    "verifiedInMain": 320,
-    "pendingInMain": 8046,
+    "searchEligible": 8370,
+    "verifiedInMain": 322,
+    "pendingInMain": 8048,
     "verifiedLedgerOnly": 4
   },
-  "catalogCountCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
+  "catalogCountCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8",
   "lastBatch": {
-    "newVerified": 4,
+    "newVerified": 2,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 0,
+    "unverified": 1,
+    "outOfScope": 1,
     "lookupIds": [
-      "lookup:avca:318",
-      "lookup:avca:326",
-      "lookup:avca:327",
-      "lookup:avca:329"
+      "lookup:avene:3282770037111",
+      "lookup:avene:3282770074734",
+      "lookup:avene:3282770138801",
+      "lookup:avene:3282770144130"
     ],
     "reusedLookupIds": [],
-    "unconfirmedLookupIds": [],
+    "unconfirmedLookupIds": [
+      "lookup:avene:3282770037111"
+    ],
+    "outOfScopeLookupIds": [
+      "lookup:avene:3282770074734"
+    ],
     "actualMerge": true,
-    "mergedThisBatch": 4,
+    "mergedThisBatch": 2,
     "publication": "merged_main_verified",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/682",
-    "prHead": "8c6cc3ab895a5f75dd666500783b58a5686a60c7",
-    "baseCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/685",
+    "prHead": "c62d54a30d449070389c36128334f3efe3ca0fc2",
+    "baseCommit": "07dbcec698538e2e902c7f7799fe6de797c16b39",
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -21909,18 +22006,18 @@
       "moisturizer"
     ],
     "ci": {
-      "requiredRegressionRunId": 47745199444,
-      "requiredPublicationReplayRunId": 47745199512,
+      "requiredRegressionRunId": 47752050481,
+      "requiredPublicationReplayRunId": 47752050385,
       "status": "completed_success",
       "regressionConclusion": "success",
       "buildConclusion": "success",
       "publicationReplayConclusion": "success",
-      "testedHead": "8c6cc3ab895a5f75dd666500783b58a5686a60c7",
-      "postMergeRegressionRunId": 47746442868,
+      "testedHead": "c62d54a30d449070389c36128334f3efe3ca0fc2",
+      "postMergeRegressionRunId": 47753324084,
       "postMergeRegressionConclusion": "success",
-      "postMergeCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7"
+      "postMergeCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8"
     },
-    "mergedCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7"
+    "mergedCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8"
   },
   "mergeCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
   "countMethod": "기본·확장·판매처·기본 추천 입력 ID를 실제 앱의 ID 해석 및 분류별 정확 검색에 대조해 중복 제거. 기존 제외 ID와 클렌징밤·증정품·샘플·사은품 제목을 제외하고 공식 기본 검수 표시 또는 활성 전성분 조회만 확인으로 집계. 제목 제외를 엄격히 적용해 지난 기록의 전체 건수와 직접 증감 비교하지 않음.",
@@ -22071,6 +22168,15 @@
       "name": "아브카 프로페셔널 링클 퍼밍 넥크림",
       "reason": "판매명·카탈로그 분류를 대조해 목 전용 제품은 얼굴용 검수 대기에서 제외했다.",
       "checkedAt": "2026-12-06T08:47:14Z"
+    },
+    {
+      "id": "lookup:avene:3282770074734",
+      "name": "아벤느 트릭세라 뉴트리-플루이드 로션",
+      "market": "KR",
+      "volume": "200ml",
+      "reason": "정확한 EAN 3282770074734 제조사·판매 자료가 가족용 바디 보습 로션(Partie du corps: Corps)으로 분류한다. 성인 얼굴용 전성분 검수 대기에서 제외하고 기존 검색 ID는 보존.",
+      "evidenceUrl": "https://www.eau-thermale-avene.co.kr/p/teurigsera-nyuteurisyeon-nyuteuri-peulruideu-rosyeon-3282770074734-dc3af3fd",
+      "checkedAt": "2026-12-07T05:11:35.420Z"
     }
   ],
   "publicationPipelineVerification": {
@@ -26410,6 +26516,32 @@
       "productionDeploymentRequested": false,
       "postMergeRegressionRunId": 47746442868,
       "postMergeRegressionConclusion": "success"
+    },
+    "latestAvene685Review": {
+      "checkedAt": "2026-12-07T05:11:35.420Z",
+      "status": "merged_pr_ci_replay_and_post_merge_ci_success",
+      "pr": 685,
+      "baseCommit": "07dbcec698538e2e902c7f7799fe6de797c16b39",
+      "head": "c62d54a30d449070389c36128334f3efe3ca0fc2",
+      "mergeCommit": "e8d039078ac4e1c48e7c823927a343ccdb8ce6d8",
+      "regressionRunId": 47752050481,
+      "publicationReplayRunId": 47752050385,
+      "newlyVerified": [
+        "lookup:avene:3282770138801",
+        "lookup:avene:3282770144130"
+      ],
+      "held": [
+        "lookup:avene:3282770037111"
+      ],
+      "outOfScope": [
+        "lookup:avene:3282770074734"
+      ],
+      "postMergeRegressionRunId": 47753324084,
+      "postMergeRegressionConclusion": "success",
+      "recommendationApprovalEffect": "none",
+      "userRecordEffect": "none",
+      "productionDeploymentRequested": false,
+      "userActionRequired": false
     }
   },
   "pendingPublication": null,
@@ -26440,19 +26572,19 @@
       "pendingInMain": 1676
     },
     "toner": {
-      "searchEligible": 1446,
+      "searchEligible": 1448,
       "verifiedInMain": 44,
-      "pendingInMain": 1402
+      "pendingInMain": 1404
     },
     "serum": {
-      "searchEligible": 2438,
+      "searchEligible": 2439,
       "verifiedInMain": 75,
-      "pendingInMain": 2363
+      "pendingInMain": 2364
     },
     "moisturizer": {
-      "searchEligible": 2304,
-      "verifiedInMain": 93,
-      "pendingInMain": 2211
+      "searchEligible": 2305,
+      "verifiedInMain": 95,
+      "pendingInMain": 2210
     },
     "sunscreen": {
       "searchEligible": 414,
