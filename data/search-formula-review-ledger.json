@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:03:55Z",
+  "updatedAt": "2026-12-07T04:12:42Z",
   "catalogCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7",
   "previousVerifiedFormulaRecords": 161,
   "lastCheckedLookupId": "lookup:avca:329",
@@ -21915,7 +21915,10 @@
       "regressionConclusion": "success",
       "buildConclusion": "success",
       "publicationReplayConclusion": "success",
-      "testedHead": "8c6cc3ab895a5f75dd666500783b58a5686a60c7"
+      "testedHead": "8c6cc3ab895a5f75dd666500783b58a5686a60c7",
+      "postMergeRegressionRunId": 47746442868,
+      "postMergeRegressionConclusion": "success",
+      "postMergeCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7"
     },
     "mergedCommit": "f9a7965a2d83dc491c97dd18579cd16c13e1ead7"
   },
@@ -26389,8 +26392,8 @@
       "userActionRequired": false
     },
     "latestAvca682Review": {
-      "checkedAt": "2026-12-07T04:03:55Z",
-      "status": "merged_pr_ci_and_read_only_replay_success",
+      "checkedAt": "2026-12-07T04:12:42Z",
+      "status": "merged_pr_ci_replay_and_post_merge_ci_success",
       "pr": 682,
       "baseCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
       "head": "8c6cc3ab895a5f75dd666500783b58a5686a60c7",
@@ -26404,7 +26407,9 @@
         "lookup:avca:329"
       ],
       "userActionRequired": false,
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "postMergeRegressionRunId": 47746442868,
+      "postMergeRegressionConclusion": "success"
     }
   },
   "pendingPublication": null,
