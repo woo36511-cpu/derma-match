@@ -300,3 +300,25 @@ test('20261207 Cicapio serial integration matches native reconciler and preserve
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('CICAPIO_SERIAL_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),id,formulaHash:batch[id].formulaHash,beforeGaps:old.gaps,afterGaps:target.gaps,approvalEffect:'none'}));
 });
+
+
+test('20261207 AVCA milk supplier answer and conflicting retailer directions do not open qualification',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,retail,sources,batch]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','../../src/data/retailRoutineLookup.json','../../src/data/listedFormulaSources.json','./supplemental-observations/20261207-1050-avca277.json'].map(read));
+ const row=batch.rows[0],id=row.lookupId,f=formulas[id];
+ assert.equal(fingerprint(f),row.formulaHash);
+ assert.equal(f.sourceUrl,row.canonicalUrl);assert.equal(f.volume,row.volume);
+ assert.equal(main[id],undefined);assert.equal(row.approvalEffect,'none');
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),target=before.find(x=>x.lookupId===id);assert.ok(target);assert.notEqual(target.status,'ready_for_integration');assert.equal(target.draft,undefined);
+ const proposed={lookupId:id,formulaHash:row.formulaHash,facts:{useDirections:{value:row.quote,quote:row.quote,sourceUrl:row.sourceUrl,sourceType:row.sourceType,checkedAt:row.checkedAt,verification:'reviewed'}}};
+ assert.deepEqual(run({...main,[id]:proposed}),before);
+ const counts=before.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+ const gaps=before.flatMap(x=>x.gaps??[]).reduce((a,k)=>(a[k]=(a[k]??0)+1,a),{});
+ console.log('AVCA277_REVIEW '+JSON.stringify({counts,gaps,id,status:target.status,targetGaps:target.gaps,approvalEffect:'none'}));
+});
