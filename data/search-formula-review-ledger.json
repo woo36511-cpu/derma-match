@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T10:54:30.000Z",
-  "catalogCommit": "358206704ac6005172057bf4818dbbd1008286e8",
-  "previousVerifiedFormulaRecords": 325,
+  "updatedAt": "2026-12-07T11:33:43.027Z",
+  "catalogCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
+  "previousVerifiedFormulaRecords": 326,
   "lastCheckedLookupId": "lookup:avene:3282779003131",
   "nextLookupIds": [
     "lookup:banila:682"
@@ -22351,18 +22351,40 @@
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/698",
       "prHead": "154d57f534e816427ccfbfe4791a0e9ce39d602c",
       "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1"
+    },
+    {
+      "id": "lookup:avene:3282779003131",
+      "name": "아벤느 오 떼르말",
+      "category": "toner",
+      "volume": "150ml",
+      "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
+      "checkedAt": "2026-12-07T10:54:30.000Z",
+      "ingredients": [
+        "아벤느 온천수(아쿠아)"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
+      "evidenceProductId": "3282779003131",
+      "market": "KR",
+      "version": "국내 공식 EAN 3282779003131, 150ml 에어로졸 미스트",
+      "status": "verified_official_identity_and_domestic_retailer_full_disclosure",
+      "publication": "merged_main",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/702",
+      "prHead": "584eadf32e67a15454adf985cbbc2bc27014578f",
+      "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
+      "recommendationApprovalEffect": "none"
     }
   ],
   "counts": {
     "searchEligible": 8343,
-    "verifiedInMain": 328,
-    "pendingInMain": 8015,
+    "verifiedInMain": 329,
+    "pendingInMain": 8014,
     "verifiedLedgerOnly": 4
   },
   "catalogCountCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "lastBatch": {
     "previousBatchMerge": "358206704ac6005172057bf4818dbbd1008286e8",
-    "newVerified": 0,
+    "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
     "unverified": 0,
@@ -22407,14 +22429,15 @@
       "lookup:banila:677"
     ],
     "actualMerge": true,
-    "mergedThisBatch": 0,
-    "publication": "listed_experience_constraint_repair_merged; avene_formula_pr_pending_ci_and_readonly_replay",
+    "mergedThisBatch": 1,
+    "publication": "avene_formula_merged_after_full_ci_and_readonly_replay; listed_experience_constraint_repair_merged",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/699",
       "https://github.com/woo36511-cpu/derma-match/pull/702"
     ],
     "mergeCommits": [
-      "358206704ac6005172057bf4818dbbd1008286e8"
+      "358206704ac6005172057bf4818dbbd1008286e8",
+      "b1df722c3f12cc1866f93dfb210f7042e6b68441"
     ],
     "priorityGroups": [
       "cleanser",
@@ -22429,10 +22452,24 @@
       "listedExperienceDatabaseAndBuildConclusion": "success",
       "listedExperienceRegressionRunId": 47793426264,
       "listedExperienceRegressionConclusion": "success",
-      "formulaHead": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
-      "formulaStatus": "in_progress",
-      "formulaRegressionRunId": 47803590863,
-      "formulaReplayRunId": 47803590716
+      "formulaHead": "584eadf32e67a15454adf985cbbc2bc27014578f",
+      "formulaStatus": "success_and_merged",
+      "formulaRegressionRunId": 47808959152,
+      "formulaReplayRunId": 47808959273,
+      "formulaRegressionConclusion": "success",
+      "formulaReplayConclusion": "success",
+      "priorFailedRuns": [
+        {
+          "runId": 47803590863,
+          "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
+          "cause": "single_ingredient_formula_runtime_floor"
+        },
+        {
+          "runId": 47805361161,
+          "head": "ca4d3ac6940cd341584afb1e5f59423c530458cb",
+          "cause": "banila_canonical_formula_not_retained_during_replay"
+        }
+      ]
     },
     "reproduction": {
       "listedBridgePr": 676,
@@ -22464,10 +22501,19 @@
       "recommendationApprovalEffect": "none",
       "userRecordEffect": "none"
     },
-    "newVerifiedEvidence": [],
-    "remainingPending": 8015
+    "newVerifiedEvidence": [
+      {
+        "id": "lookup:avene:3282779003131",
+        "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
+        "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
+        "ingredientCount": 1,
+        "pr": 702,
+        "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441"
+      }
+    ],
+    "remainingPending": 8014
   },
-  "mergeCommit": "358206704ac6005172057bf4818dbbd1008286e8",
+  "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -27289,37 +27335,44 @@
       }
     },
     "latestAveneThermalWaterReview": {
-      "checkedAt": "2026-12-07T10:54:30.000Z",
-      "status": "pr_open_ci_and_readonly_replay_in_progress",
+      "checkedAt": "2026-12-07T11:33:43.027Z",
+      "status": "merged_pr_full_ci_and_readonly_replay_success",
       "pr": 702,
       "baseCommit": "358206704ac6005172057bf4818dbbd1008286e8",
-      "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
+      "head": "584eadf32e67a15454adf985cbbc2bc27014578f",
+      "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
       "lookupId": "lookup:avene:3282779003131",
       "volume": "150ml",
       "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
       "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
       "ingredientCount": 1,
+      "regressionRunId": 47808959152,
+      "publicationReplayRunId": 47808959273,
+      "priorFailures": [
+        {
+          "runId": 47803590863,
+          "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
+          "reason": "single_ingredient_formula_runtime_floor"
+        },
+        {
+          "runId": 47805361161,
+          "head": "ca4d3ac6940cd341584afb1e5f59423c530458cb",
+          "reason": "existing_banila_canonical_formula_dropped_on_parser_miss"
+        }
+      ],
+      "banilaPreservationRepair": {
+        "canonicalLookupId": "lookup:banila:1321",
+        "listedAliasId": "listed:0d6e653712c472052bb24c3c",
+        "evidenceHash": "9bd1493defb846a65d5654aa33a1eb54b9d6da7c39c4ac821368fa53079becad",
+        "result": "retained_in_readonly_replay"
+      },
       "recommendationApprovalEffect": "none",
       "userRecordEffect": "none",
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "userActionRequired": false
     }
   },
-  "pendingPublication": {
-    "pr": 702,
-    "url": "https://github.com/woo36511-cpu/derma-match/pull/702",
-    "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
-    "lookupIds": [
-      "lookup:avene:3282779003131"
-    ],
-    "status": "ci_and_readonly_replay_in_progress",
-    "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
-    "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
-    "domesticVersion": "EAN 3282779003131, 150ml, 에어로졸 미스트",
-    "ingredients": [
-      "아벤느 온천수(아쿠아)"
-    ],
-    "checkedAt": "2026-12-07T10:54:30.000Z"
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -27348,8 +27401,8 @@
     },
     "toner": {
       "searchEligible": 1450,
-      "verifiedInMain": 44,
-      "pendingInMain": 1406
+      "verifiedInMain": 45,
+      "pendingInMain": 1405
     },
     "serum": {
       "searchEligible": 2429,
