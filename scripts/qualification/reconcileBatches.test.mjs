@@ -30,3 +30,35 @@ test('invalid input and unknown ID fail closed',()=>{
  assert.throws(()=>go([batch('bad',[])]));
  assert.equal(go([batch('bad',{'lookup:test:999':row(id)})]).blocked.length,1);
 });
+
+test('same ID and hash accumulate independent reviewed facts without changing sources',()=>{
+ const old=row(id);
+ const fact=(value)=>({value,quote:'official description',sourceUrl:f.sourceUrl,sourceType:'official_domestic_product_page',verification:'reviewed',checkedAt:'2026-12-07'});
+ const role={...old,facts:{role:fact('hydration')}};
+ const face={...old,facts:{facialUse:fact('face')}};
+ const main={[id]:old};
+ const batches=[batch('role',{[id]:role}),batch('face',{[id]:face})];
+ const r=go(batches,main);
+ assert.deepEqual(r.added,[]);assert.deepEqual(r.updated,[id]);assert.equal(r.addedFacts.length,2);assert.deepEqual(r.blocked,[]);
+ assert.deepEqual(r.evidence[id].facts,{facialUse:face.facts.facialUse,role:role.facts.role});
+ assert.deepEqual(r.evidence[id].observations,old.observations);assert.deepEqual(main[id],old);
+ assert.deepEqual(go([...batches].reverse(),main),r);
+ const again=go(batches,r.evidence);assert.deepEqual(again.updated,[]);assert.deepEqual(again.evidence,r.evidence);
+ const wrong=structuredClone(role);wrong.facts.role.value='cleansing';
+ const conflict=go([...batches,batch('wrong',{[id]:wrong,[id2]:row(id2)})],main);
+ assert.deepEqual(conflict.updated,[]);assert.deepEqual(conflict.added,[id2]);assert.match(conflict.blocked[0].reason,/fact_value_conflict/);
+ const provenance=structuredClone(role);provenance.facts.role.checkedAt='2026-12-08';
+ const other=go([batch('other',{[id]:provenance})],r.evidence);
+ assert.match(other.blocked[0].reason,/same_value_different_provenance/);assert.deepEqual(other.evidence,r.evidence);
+ const stale=structuredClone(role);stale.formulaHash='0'.repeat(64);
+ assert.match(go([batch('stale',{[id]:stale})],main).blocked[0].reason,/formula hash/);
+ const retailer=structuredClone(role);retailer.facts.role.sourceUrl='https://retailer.example/1';
+ assert.match(go([batch('retailer',{[id]:retailer})],main).blocked[0].reason,/invalid fact/);
+});
+test('explicit amendment manifest permits only additive facts',async()=>{
+ const {extractAdditions}=await import('./mergeEvidence.mjs');
+ const old=row(id),next={...old,facts:{role:{value:'hydration'}}};
+ assert.deepEqual(extractAdditions({[id]:old},{[id]:next},[],{[id]:['role']}),{[id]:next});
+ assert.throws(()=>extractAdditions({[id]:old},{[id]:next},[]));
+ assert.throws(()=>extractAdditions({[id]:next},{[id]:old},[],{[id]:['role']}));
+});
