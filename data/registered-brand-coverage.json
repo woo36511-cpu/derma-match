@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T00:49:21.771Z",
+  "updatedAt": "2026-12-07T00:49:39.505Z",
   "baseCommit": "ea5725590401233db7809dd8abff640051c1c929",
   "queue": [
     {
@@ -52165,7 +52165,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 19,
+    "nextProductionPending": 13,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -52237,7 +52237,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+    "latestUnpublishedMain": "ea5725590401233db7809dd8abff640051c1c929",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -52718,8 +52718,8 @@
     "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
     "productionSearchVerifiedThisRun": 1,
     "searchMergeMainWorkflow": {
-      "commit": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
-      "runId": 47676148473,
+      "commit": "ea5725590401233db7809dd8abff640051c1c929",
+      "runId": 47724806597,
       "status": "in_progress",
       "conclusion": null
     },
@@ -52926,6 +52926,16 @@
         "approvalRunId": 47724038433,
         "conclusion": "success",
         "build": "success"
+      },
+      "postMergeProductionRecheck": {
+        "checkedAt": "2026-12-07T00:49:39.505Z",
+        "mainCommit": "ea5725590401233db7809dd8abff640051c1c929",
+        "mainWorkflowRunId": 47724806597,
+        "mainWorkflowStatus": "in_progress",
+        "pendingSearchRows": 13,
+        "requestSkippedReason": "current_04_15_kst_window_already_used_and_minimum_six_hour_interval",
+        "existingRequestDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
+        "nextEligibleAt": "2026-12-07T06:38:20.125Z"
       }
     },
     "productionReactivation": {
