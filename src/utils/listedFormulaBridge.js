@@ -18,7 +18,7 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
   for(const [id,s] of Object.entries(sources)) { const k=page(s.officialUrl); if(k)sourcePages.set(k,[...(sourcePages.get(k)??[]),id]); }
   const rows=[], ready=[];
   for(const p of retail) {
-    if(!/^listed:[a-f0-9]{24}$/.test(p.id) || ids.has(p.id) || legacyIds.has(p.id)) throw Error('Invalid or duplicate listed ID: '+p.id);
+    if(!/^listed:[a-f0-9]{20,24}$/.test(p.id) || ids.has(p.id) || legacyIds.has(p.id)) throw Error('Invalid or duplicate listed ID: '+p.id);
     ids.add(p.id);
     const s=sources[p.id], u=safeUrl(s?.officialUrl), listingPage=page(p.listingUrl), sourcePage=page(s?.officialUrl);
     let status='ready';
