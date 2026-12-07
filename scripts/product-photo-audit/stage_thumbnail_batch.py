@@ -17,6 +17,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         previous=candidates.get(k,{})
         candidates[k]={**v,'status':'review_required','identity':checkpoint_identity(p)}
         if previous.get('photoHealth'): candidates[k]['photoHealth']=previous['photoHealth']
+        if previous.get('photoVisualDefect'): candidates[k]['photoVisualDefect']=previous['photoVisualDefect']
     approved={}
     rejected={}
     for k,a in approvals.items():

@@ -44,3 +44,15 @@ class ExistingPhotoTests(unittest.TestCase):
         for k,v in state.items():
             self.assertEqual(v['identity']['id'],k)
             self.assertIn(v['status'],('hold','retry','review_required'))
+
+    def test_decodable_logo_can_be_replaced_only_with_exact_visual_evidence(self):
+        from collect_photos import checkpoint_identity
+        src=self.p['image']
+        defect={'status':'verified_unsuitable','sources':[src],'checks':[{'source':src,'reason':'brand_logo_not_product','visualEvidence':'fixture: lettering only, no product','reviewedAt':'2026-12-07'}]}
+        entry={'identity':checkpoint_identity(self.p),'photoHealth':{'status':'healthy','sources':[src]},'photoVisualDefect':defect}
+        self.assertTrue(repair_needed(self.p,{},{},entry))
+        self.assertFalse(repair_needed(self.p,{'p':'https://shop.example/new.jpg'},{},entry))
+        self.assertFalse(repair_needed(self.p,{}, {src:'/photos/new.jpg'},entry))
+        self.assertFalse(repair_needed({**self.p,'volume':'100ml'},{},{},entry))
+        for changed in ({'checks':[]},{'checks':[{'source':src,'reason':'duplicate_url','visualEvidence':'same URL','reviewedAt':'2026-12-07'}]},{'checks':[{'source':src,'reason':'brand_logo_not_product'}]}):
+            self.assertFalse(repair_needed(self.p,{},{},{**entry,'photoVisualDefect':{**defect,**changed}}))

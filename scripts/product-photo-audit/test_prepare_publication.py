@@ -77,3 +77,12 @@ class PublicationTests(unittest.TestCase):
         for bad in ({'sha256':'b'*64},{'image':'https://example.com/other.png'},{'status':'failed'},{'width':0}):
             self.assertEqual(self.check(a=a,c={**self.c,'browserVerification':{**receipt,**bad}})[1]['readyCount'],0)
         self.assertEqual(self.check(a={**a,'reuseProhibited':True},c={**self.c,'browserVerification':receipt})[1]['readyCount'],0)
+
+    def test_visual_defect_replacement_still_requires_approved_new_photo(self):
+        old='https://example.com/logo.jpg'
+        p={**self.p,'image':old}
+        c={**self.c,'photoVisualDefect':{'status':'verified_unsuitable','sources':[old],'checks':[{'source':old,'reason':'brand_logo_not_product','visualEvidence':'fixture logo','reviewedAt':'2026-12-07'}]}}
+        self.assertEqual(self.check(p=p,c=c)[0],{'p':self.c['image']})
+        self.assertEqual(self.check(p=p,c=c,a={**self.a,'singleProductVerified':False})[1]['readyCount'],0)
+        self.assertEqual(self.check(p=p,c=c,a={**self.a,'reuseProhibited':True})[1]['readyCount'],0)
+        self.assertEqual(self.check(p=p,c=c,photos={'p':'https://example.com/changed.jpg'})[1]['readyCount'],0)
