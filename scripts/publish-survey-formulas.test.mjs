@@ -57,6 +57,37 @@ test("retains exact AVCA disclosures through absent fields while blocking change
   }
 });
 
+test("retains the exact Avene thermal water disclosure through an absent automated declaration", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "avene-retailer-formula-recheck-"));
+  try {
+    const id = "lookup:avene:3282779003131";
+    const saved = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"))[id];
+    const catalogSource = JSON.parse(await readFile("src/data/routineLookupExpansion.json", "utf8"));
+    const product = catalogSource.products.find(candidate => candidate.id === id);
+    assert.ok(product);
+    const output = join(dir, "active.json"), report = join(dir, "report.json");
+    const catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
+    await writeFile(output, JSON.stringify({ [id]: saved }));
+    await writeFile(catalog, JSON.stringify({ products: [product] }));
+    await writeFile(report, JSON.stringify({
+      scope: "ingredient_signals_pending_product_fit_review",
+      products: { [id]: {
+        name: product.name, volume: product.volume, officialUrl: product.officialUrl,
+        attemptedAt: "2026-12-07T11:47:41.764Z",
+        status: "full_formula_or_identity_unconfirmed",
+        failureReason: "identity_fields_missing_or_unparseable",
+        declarationState: "absent",
+        formulaChanged: false,
+      } },
+    }));
+    execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+      { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive } });
+    assert.deepEqual(JSON.parse(await readFile(output, "utf8"))[id], saved);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test("keeps exact Aprilskin public evidence when only the automated identity fields are unreadable", async () => {
   const dir = await mkdtemp(join(tmpdir(), "aprilskin-recheck-"));
   try {
