@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-07",
+  "baseMain": "07dbcec698538e2e902c7f7799fe6de797c16b39",
+  "classification": "supplemental_observation_only",
+  "observations": [
+    {
+      "lookupId": "lookup:manyo:1906",
+      "formulaHash": "18e1c71adc9d5f483a3fe19aed447acf04b74d136cd2c2cf0a6154ba9889a7dc",
+      "sourceUrls": [
+        "https://manyo.co.kr/goods/goods_view.php?goodsNo=1906",
+        "https://manyo.co.kr/goods/goods_list.php?cateCd=007002"
+      ],
+      "observation": "공식 상품 분류/내비게이션의 보습크림 및 수분/보습 분류. 현행 60ml 상품과 연결되는 제조사 판매 분류이며 완제품 측정 효능 또는 명시적 공식 용도 근거 승격 아님.",
+      "unresolved": [
+        "명시적 얼굴 사용과 기본 보습 역할 문구",
+        "현행 상세 이미지 원문 판독 제한",
+        "동일 처방의 제형 및 내약성 자료"
+      ],
+      "existingDirectionsReused": true
+    }
+  ],
+  "audit": {
+    "head": "8ff4951dd56b61cba2d1a25903cbfd58347e2306",
+    "runId": 47751708513,
+    "queue": [
+      {
+        "slot": "cleanser",
+        "pending": 47,
+        "actionable": 6,
+        "deferred": 41
+      },
+      {
+        "slot": "toner",
+        "pending": 15,
+        "actionable": 4,
+        "deferred": 11
+      },
+      {
+        "slot": "serum",
+        "pending": 32,
+        "actionable": 8,
+        "deferred": 24
+      },
+      {
+        "slot": "moisturizer",
+        "pending": 39,
+        "actionable": 39,
+        "deferred": 0
+      }
+    ],
+    "newBasicApprovals": 0,
+    "existingBasic": 3,
+    "issue": "expandedBasicCareKnownBlocker returns null outside cleanser/toner/serum; moisturizer queue does not mirror existing runtime caution checks.",
+    "sample": {
+      "examined": 12,
+      "knownRuntimeCautionExcluded": 4,
+      "examples": [
+        {
+          "lookupId": "lookup:bioderma:1237",
+          "signals": [
+            "salicylic acid",
+            "fragrance"
+          ]
+        },
+        {
+          "lookupId": "lookup:bioderma:52",
+          "signals": [
+            "fragrance",
+            "salicylic acid"
+          ]
+        },
+        {
+          "lookupId": "lookup:avca:240",
+          "signals": [
+            "tranexamic acid"
+          ]
+        },
+        {
+          "lookupId": "lookup:carenology:183",
+          "signals": [
+            "gluconolactone",
+            "limonene",
+            "linalool",
+            "geraniol"
+          ]
+        }
+      ]
+    },
+    "scope": "queue audit only; 4/12 not extrapolated to full 39; no eligibility relaxation",
+    "next": "Share existing runtime caution and hydration blockers with moisturizer queue without changing recommendation eligibility; separate review after #683."
+  },
+  "effects": {
+    "formalEvidenceAdded": 0,
+    "approvalAdded": 0,
+    "sharedFilesChanged": false,
+    "deployment": false
+  }
+}
