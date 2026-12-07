@@ -1,3 +1,5 @@
+import bridge from "../src/utils/listedFormulaBridge.js";
+import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { dirname, resolve } from "node:path";
@@ -27,7 +29,13 @@ const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 excluded.add("lookup:mediheal:1855");
 const formulas = {};
 const safetyHolds = new Map();
-const products = new Map([...catalog.products, ...base.products].map(product => [product.id, product]));
+const [retail, sources] = await Promise.all([
+  read(new URL("../src/data/retailRoutineLookup.json", import.meta.url)),
+  read(new URL("../src/data/listedFormulaSources.json", import.meta.url)),
+]);
+const listed = bridge.buildListedBridge(retail, [...catalog.products, ...base.products],
+  [...(catalog.discontinued ?? []), ...(base.discontinued ?? [])], sources, getAdultFacialScopeIssue);
+const products = new Map([...catalog.products, ...base.products, ...listed.ready].map(product => [product.id, product]));
 
 function aprilskinOfficialSku(value) {
   if (typeof value !== "string" || !URL.canParse(value)) return null;
@@ -90,7 +98,12 @@ for (const product of products.values()) {
     safetyHolds.set(product.id, safety);
     continue;
   }
-  if (!newerReview || review.status !== "formula_analysis_ready_for_review" ||
+  // Validate new listed formula publications without bypassing the preceding safety and history gates.
+  const listedReviewValid = !product.id.startsWith("listed:") || (
+    Array.isArray(review?.ingredients) && review.ingredients.length >= 5 && review.ingredients.length <= 135 &&
+    review.ingredients.every(i => typeof i === "string" && i.length >= 2 && i.length < 100) &&
+    review.hash === formulaHash(review.ingredients));
+  if (!listedReviewValid || !newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
     // The Aprilskin report can fail to read labels that a domestic official detail discloses publicly.
     // Preserve exact prior evidence for this parser failure, while retaining conflicts and explicit holds.

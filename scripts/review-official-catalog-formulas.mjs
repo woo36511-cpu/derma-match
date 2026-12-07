@@ -1,3 +1,4 @@
+import bridge from "../src/utils/listedFormulaBridge.js";
 import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -500,10 +501,26 @@ async function main(source, output, previousPath) {
     const prior = known.get(product.id);
     catalog.set(product.id, { ...prior, ...product });
   }
+  const [base, retail, sources] = await Promise.all([
+    read("src/data/routineLookupProducts.json"), read("src/data/retailRoutineLookup.json"),
+    read("src/data/listedFormulaSources.json"),
+  ]);
+  const listed = bridge.buildListedBridge(retail, [...catalog.values(), ...base.products],
+    [...(existing.discontinued ?? []), ...(discovery.discontinued ?? []), ...(base.discontinued ?? [])],
+    sources, getAdultFacialScopeIssue);
+  const listedReady = new Map(listed.ready.map(p => [p.id, p]));
+  const listedStatus = new Map(listed.rows.map(p => [p.id, p]));
+  for (const p of retail) catalog.set(p.id, listedReady.get(p.id) ?? p);
   for (const id of reports.keys()) {
     if (!catalog.has(id)) reports.delete(id);
   }
   const eligible = [...catalog.values()].flatMap(product => {
+    if (listedStatus.has(product.id) && !listedReady.has(product.id)) {
+      const state = listedStatus.get(product.id);
+      reports.set(product.id, { name: product.name, volume: product.volume,
+        listingUrl: product.listingUrl, status: state.status, retryAction: state.status });
+      return [];
+    }
     if (discontinued.has(product.id) || getAdultFacialScopeIssue(product)) {
       reports.delete(product.id);
       return [];
@@ -515,7 +532,9 @@ async function main(source, output, previousPath) {
       return [];
     }
     const key = /^lookup:([a-z0-9]+):[a-z0-9-]+$/.exec(product.id)?.[1];
-    const store = key && Object.hasOwn(catalogStores, key) && catalogStores[key];
+    const approvedListed = listedReady.get(product.id);
+    const store = approvedListed ? { brand: approvedListed.brand, domain: new URL(approvedListed.officialUrl).hostname }
+      : key && Object.hasOwn(catalogStores, key) && catalogStores[key];
     if (!store || product.brand !== store.brand) {
       reports.set(product.id, { name: product.name, officialUrl: product.officialUrl, volume: product.volume, status: "official_source_needs_review" });
       return [];
