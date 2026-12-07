@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T11:33:43.027Z",
-  "catalogCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
+  "updatedAt": "2026-12-07T12:28:11.379Z",
+  "catalogCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
   "previousVerifiedFormulaRecords": 326,
-  "lastCheckedLookupId": "lookup:avene:3282779003131",
+  "lastCheckedLookupId": "lookup:banila:687",
   "nextLookupIds": [
-    "lookup:banila:682"
+    "lookup:banila:688"
   ],
   "deferredLookupIds": [
     {
@@ -636,6 +636,45 @@
       "volume": "50ml",
       "reason": "국내 공식 페이지에서 EAN 3282770203493, 성인 얼굴용 50ml 젤크림과 국내 판매 상태는 확인했으나 전체 전성분 고시가 공개되지 않음. 해외 동일 EAN의 전체 INCI는 발견했지만 국내 처방 원문으로 간주하지 않음.",
       "nextAction": "동일 EAN 50ml 국내 판매 본품의 판독 가능한 포장 뒷면 또는 국내 책임판매업자·공식 판매처 전체 고시 확인."
+    },
+    {
+      "id": "lookup:banila:682",
+      "name": "바닐라코 클린 잇 제로 포어 클래리파잉 폼 클렌저",
+      "category": "cleanser",
+      "market": "KR",
+      "volume": "150ml",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=682",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=682",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "status": "unverified_formula_version_conflict",
+      "reason": "국내 공식 상품은 150ml로 확인했지만 브랜드가 리뉴얼을 고지한 상태에서 구·현행 전성분 고시가 함께 관찰되어 현재 출고 국내 처방을 안전하게 확정할 수 없음.",
+      "nextAction": "현행 국내 150ml 포장 뒷면 또는 책임판매업자의 리뉴얼 이후 전체 전성분 고시로 처방 버전을 분리 확인."
+    },
+    {
+      "id": "lookup:banila:683",
+      "name": "바닐라코 클린 잇 제로 퓨어 클렌징워터",
+      "category": "cleanser",
+      "market": "KR",
+      "volume": null,
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=683",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=683",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "status": "unverified_exact_volume_and_full_formula_pending",
+      "reason": "국내 공식 상품 정체성은 확인했으나 검색 ID에 연결할 정확한 용량과 동일 국내 버전의 판독 가능한 전체 전성분을 함께 확인하지 못함.",
+      "nextAction": "정확한 국내 판매 용량이 표시된 공식 고시 또는 동일 본품 포장 뒷면에서 용량과 전체 전성분을 함께 대조."
+    },
+    {
+      "id": "lookup:banila:685",
+      "name": "바닐라코 클린 잇 제로 리치 비타 클렌징 티슈",
+      "category": "cleanser",
+      "market": "KR",
+      "volume": "30매",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=685",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=685",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "reason": "국내 공식 30매 상품 정체성은 확인했으나 현행 출고 버전과 연결되는 판독 가능한 전체 전성분 원문을 확보하지 못함.",
+      "nextAction": "국내 30매 정규 본품의 판독 가능한 포장 뒷면 또는 책임판매업자·공식 판매처 전체 전성분 고시 확인."
     }
   ],
   "records": [
@@ -22373,71 +22412,128 @@
       "prHead": "584eadf32e67a15454adf985cbbc2bc27014578f",
       "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
       "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banila:682",
+      "name": "바닐라코 클린 잇 제로 포어 클래리파잉 폼 클렌저",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=682",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=682",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "market": "KR",
+      "status": "unverified_formula_version_conflict",
+      "reason": "국내 공식 상품은 150ml로 확인했지만 브랜드가 리뉴얼을 고지한 상태에서 구·현행 전성분 고시가 함께 관찰되어 현재 출고 국내 처방을 안전하게 확정할 수 없음.",
+      "nextAction": "현행 국내 150ml 포장 뒷면 또는 책임판매업자의 리뉴얼 이후 전체 전성분 고시로 처방 버전을 분리 확인.",
+      "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banila:683",
+      "name": "바닐라코 클린 잇 제로 퓨어 클렌징워터",
+      "category": "cleanser",
+      "volume": null,
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=683",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=683",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "market": "KR",
+      "status": "unverified_exact_volume_and_full_formula_pending",
+      "reason": "국내 공식 상품 정체성은 확인했으나 검색 ID에 연결할 정확한 용량과 동일 국내 버전의 판독 가능한 전체 전성분을 함께 확인하지 못함.",
+      "nextAction": "정확한 국내 판매 용량이 표시된 공식 고시 또는 동일 본품 포장 뒷면에서 용량과 전체 전성분을 함께 대조.",
+      "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banila:685",
+      "name": "바닐라코 클린 잇 제로 리치 비타 클렌징 티슈",
+      "category": "cleanser",
+      "volume": "30매",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=685",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=685",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "market": "KR",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "reason": "국내 공식 30매 상품 정체성은 확인했으나 현행 출고 버전과 연결되는 판독 가능한 전체 전성분 원문을 확보하지 못함.",
+      "nextAction": "국내 30매 정규 본품의 판독 가능한 포장 뒷면 또는 책임판매업자·공식 판매처 전체 전성분 고시 확인.",
+      "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banila:687",
+      "name": "바닐라코 클린 잇 제로 폼 클렌저",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=687",
+      "checkedAt": "2026-12-07T11:50:00Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "미리스틱애씨드",
+        "포타슘하이드록사이드",
+        "글라이콜다이스테아레이트",
+        "라우릭애씨드",
+        "라우레스-7",
+        "팔미틱애씨드",
+        "피이지-8",
+        "소듐메틸스테아로일타우레이트",
+        "솔비탄올리베이트",
+        "부틸렌글라이콜",
+        "삼칠뿌리추출물",
+        "향료",
+        "토코페릴아세테이트",
+        "다이소듐이디티에이",
+        "하이드록시에틸셀룰로오스",
+        "아세로라추출물",
+        "루이보스잎추출물",
+        "적색504호"
+      ],
+      "hydrationSignal": true,
+      "evidenceUrl": "https://www.kurly.com/goods/1000452902",
+      "market": "KR",
+      "version": "국내 공식 150ml 본품",
+      "status": "verified_official_identity_and_domestic_retailer_full_disclosure",
+      "publication": "merged_main",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/704",
+      "prHead": "d782f8a2f2668707dacc2360503b5717834bcdc7",
+      "mergeCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+      "recommendationApprovalEffect": "none"
     }
   ],
   "counts": {
     "searchEligible": 8343,
-    "verifiedInMain": 329,
-    "pendingInMain": 8014,
+    "verifiedInMain": 330,
+    "pendingInMain": 8013,
     "verifiedLedgerOnly": 4
   },
   "catalogCountCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "lastBatch": {
-    "previousBatchMerge": "358206704ac6005172057bf4818dbbd1008286e8",
+    "previousBatchMerge": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
     "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
-    "reused": 0,
-    "unverified": 0,
-    "outOfScope": 16,
+    "reused": 1,
+    "unverified": 3,
+    "outOfScope": 0,
     "lookupIds": [
-      "lookup:avene:3282779003131",
-      "lookup:banila:1486",
-      "lookup:banila:1491",
-      "lookup:banila:1498",
-      "lookup:banila:1552",
-      "lookup:banila:652",
-      "lookup:banila:658",
-      "lookup:banila:665",
-      "lookup:banila:666",
-      "lookup:banila:667",
-      "lookup:banila:668",
-      "lookup:banila:669",
-      "lookup:banila:670",
-      "lookup:banila:671",
-      "lookup:banila:673",
-      "lookup:banila:676",
-      "lookup:banila:677"
+      "lookup:banila:682",
+      "lookup:banila:683",
+      "lookup:banila:685",
+      "lookup:banila:687",
+      "lookup:avene:3282779003131"
     ],
-    "reusedLookupIds": [],
-    "unconfirmedLookupIds": [],
-    "outOfScopeLookupIds": [
-      "lookup:banila:1486",
-      "lookup:banila:1491",
-      "lookup:banila:1498",
-      "lookup:banila:1552",
-      "lookup:banila:652",
-      "lookup:banila:658",
-      "lookup:banila:665",
-      "lookup:banila:666",
-      "lookup:banila:667",
-      "lookup:banila:668",
-      "lookup:banila:669",
-      "lookup:banila:670",
-      "lookup:banila:671",
-      "lookup:banila:673",
-      "lookup:banila:676",
-      "lookup:banila:677"
+    "reusedLookupIds": [
+      "lookup:avene:3282779003131"
     ],
+    "unconfirmedLookupIds": [
+      "lookup:banila:682",
+      "lookup:banila:683",
+      "lookup:banila:685"
+    ],
+    "outOfScopeLookupIds": [],
     "actualMerge": true,
     "mergedThisBatch": 1,
-    "publication": "avene_formula_merged_after_full_ci_and_readonly_replay; listed_experience_constraint_repair_merged",
+    "publication": "banila_formula_merged_and_avene_replay_preserved",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/699",
-      "https://github.com/woo36511-cpu/derma-match/pull/702"
+      "https://github.com/woo36511-cpu/derma-match/pull/704"
     ],
     "mergeCommits": [
-      "358206704ac6005172057bf4818dbbd1008286e8",
-      "b1df722c3f12cc1866f93dfb210f7042e6b68441"
+      "1ccfc858c29deab200e0e2ab5e167249bedb6695"
     ],
     "priorityGroups": [
       "cleanser",
@@ -22446,28 +22542,16 @@
       "moisturizer"
     ],
     "ci": {
-      "listedExperienceRepairHead": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
-      "listedExperienceRepairStatus": "success_and_merged",
-      "listedExperienceDatabaseAndBuildRunId": 47793426129,
-      "listedExperienceDatabaseAndBuildConclusion": "success",
-      "listedExperienceRegressionRunId": 47793426264,
-      "listedExperienceRegressionConclusion": "success",
-      "formulaHead": "584eadf32e67a15454adf985cbbc2bc27014578f",
+      "formulaHead": "d782f8a2f2668707dacc2360503b5717834bcdc7",
       "formulaStatus": "success_and_merged",
-      "formulaRegressionRunId": 47808959152,
-      "formulaReplayRunId": 47808959273,
+      "formulaRegressionRunId": 47818121988,
+      "formulaReplayRunId": 47818122005,
       "formulaRegressionConclusion": "success",
       "formulaReplayConclusion": "success",
       "priorFailedRuns": [
         {
-          "runId": 47803590863,
-          "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
-          "cause": "single_ingredient_formula_runtime_floor"
-        },
-        {
-          "runId": 47805361161,
-          "head": "ca4d3ac6940cd341584afb1e5f59423c530458cb",
-          "cause": "banila_canonical_formula_not_retained_during_replay"
+          "runId": 47815596215,
+          "cause": "avene_active_formula_would_have_been_removed_before_reviewed_retailer_proof_was_added"
         }
       ]
     },
@@ -22475,15 +22559,6 @@
       "listedBridgePr": 676,
       "listedBridgeHead": "32499591d445bcdc996fdd44d14330850ccdfc32",
       "listedBridgeMerge": "04c5df51e42e91fb2e47b6c94981bf91b2e26585",
-      "bridgePullRequestRuns": [
-        47725197178,
-        47725197197,
-        47725197146,
-        47725197174,
-        47725197138,
-        47725197153,
-        47725197223
-      ],
       "retailRows": 4107,
       "uniqueRetailIds": 4107,
       "directActiveListedFormulaRecords": 0,
@@ -22503,15 +22578,15 @@
     },
     "newVerifiedEvidence": [
       {
-        "id": "lookup:avene:3282779003131",
-        "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
-        "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
-        "ingredientCount": 1,
-        "pr": 702,
-        "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441"
+        "id": "lookup:banila:687",
+        "sourceUrl": "https://www.banila.com/product/detail.html?product_no=687",
+        "evidenceUrl": "https://www.kurly.com/goods/1000452902",
+        "ingredientCount": 20,
+        "pr": 704,
+        "mergeCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695"
       }
     ],
-    "remainingPending": 8014
+    "remainingPending": 8013
   },
   "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
