@@ -300,3 +300,5 @@ test('20261207 Cicapio serial integration matches native reconciler and preserve
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('CICAPIO_SERIAL_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),id,formulaHash:batch[id].formulaHash,beforeGaps:old.gaps,afterGaps:target.gaps,approvalEffect:'none'}));
 });
+
+import './atoderm1301Independent.test.mjs';
