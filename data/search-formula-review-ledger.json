@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:57:32.277Z",
+  "updatedAt": "2026-12-07T16:45:43.427Z",
   "catalogCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
   "previousVerifiedFormulaRecords": 333,
-  "lastCheckedLookupId": "lookup:banobagi:195",
+  "lastCheckedLookupId": "lookup:banobagi:201",
   "nextLookupIds": [
-    "lookup:banobagi:201"
+    "lookup:banobagi:268"
   ],
   "deferredLookupIds": [
     {
@@ -688,6 +688,17 @@
       "reason": "국내 공식 180g 상품 정체성은 확인했으나 전체 전성분은 해외·글로벌 판매 자료에서만 확인되어 국내 현행 처방 출처가 부족함.",
       "nextAction": "㈜에프앤코·국내 공식 판매처의 180g 전체 고시 또는 현행 국내 포장 뒷면 확인.",
       "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=885"
+    },
+    {
+      "id": "lookup:banobagi:201",
+      "reason": "현행 국내 공식 SKU 201과 EAN 8809486365960 판매 고시는 씨앤텍 제조로 표시되지만, 39개 전체 한국어 전성분을 공개한 현대면세점 고시는 제조사를 더마밀로 표시한다. 공식 영문 SKU 201의 39개 목록은 면세점 목록과 일치하지만 현재 국내 씨앤텍 처방과 동일하다고 확정할 수 없다.",
+      "nextAction": "씨앤텍 제조 현행 국내 120ml/EAN 8809486365960 포장 뒷면 또는 바노바기 한국 공식 전체 전성분 고시로 39개 목록과 제조사를 직접 연결한다.",
+      "sourceUrl": "https://www.banobagicosmetic.com/product/%EB%B0%80%ED%81%AC-%EC%94%A8%EC%8A%AC-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%8B%9C%EC%B9%B4-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/201/",
+      "evidenceUrl": "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56826250001501",
+      "alternateOfficialUrl": "https://en.banobagicosmetic.com/product/milk-thistle-repair-cica-foam-cleanser-plus/201",
+      "domesticIdentityUrl": "https://lottemartzetta.com/products/OS8809486365960/details",
+      "domesticEan": "8809486365960",
+      "checkedAt": "2026-12-07T16:45:43.427Z"
     }
   ],
   "records": [
@@ -22699,6 +22710,25 @@
       "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
       "recommendationApprovalEffect": "none",
       "mergeCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987"
+    },
+    {
+      "id": "lookup:banobagi:201",
+      "name": "바노바기 밀크 씨슬 리페어 시카 폼 클렌저",
+      "officialProductName": "바노바기 밀크 씨슬 리페어 시카 폼 클렌저 플러스",
+      "category": "cleanser",
+      "volume": "120ml",
+      "sourceUrl": "https://www.banobagicosmetic.com/product/%EB%B0%80%ED%81%AC-%EC%94%A8%EC%8A%AC-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%8B%9C%EC%B9%B4-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/201/",
+      "evidenceUrl": "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56826250001501",
+      "alternateOfficialUrl": "https://en.banobagicosmetic.com/product/milk-thistle-repair-cica-foam-cleanser-plus/201",
+      "domesticIdentityUrl": "https://lottemartzetta.com/products/OS8809486365960/details",
+      "domesticEan": "8809486365960",
+      "market": "KR",
+      "checkedAt": "2026-12-07T16:45:43.427Z",
+      "status": "unverified_domestic_formula_version_conflict",
+      "reason": "현행 국내 공식 SKU 201과 EAN 8809486365960 판매 고시는 씨앤텍 제조로 표시되지만, 39개 전체 한국어 전성분을 공개한 현대면세점 고시는 제조사를 더마밀로 표시한다. 공식 영문 SKU 201의 39개 목록은 면세점 목록과 일치하지만 현재 국내 씨앤텍 처방과 동일하다고 확정할 수 없다.",
+      "nextAction": "씨앤텍 제조 현행 국내 120ml/EAN 8809486365960 포장 뒷면 또는 바노바기 한국 공식 전체 전성분 고시로 39개 목록과 제조사를 직접 연결한다.",
+      "candidateIngredientCount": 39,
+      "recommendationApprovalEffect": "none"
     }
   ],
   "counts": {
@@ -22709,27 +22739,25 @@
   },
   "catalogCountCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
   "lastBatch": {
-    "previousBatchMerge": "22370a312c001bf28e34be9c28445427ce30db60",
-    "newVerified": 1,
+    "previousBatchMerge": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
+    "newVerified": 0,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 0,
+    "unverified": 1,
     "outOfScope": 0,
     "lookupIds": [
-      "lookup:banobagi:195"
+      "lookup:banobagi:201"
     ],
     "reusedLookupIds": [],
-    "unconfirmedLookupIds": [],
+    "unconfirmedLookupIds": [
+      "lookup:banobagi:201"
+    ],
     "outOfScopeLookupIds": [],
-    "actualMerge": true,
-    "mergedThisBatch": 1,
-    "publication": "merged_main_after_full_ci_and_readonly_replay",
-    "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/710"
-    ],
-    "mergeCommits": [
-      "67945c7cd1e444b0bafc77946d31bde51bdb4987"
-    ],
+    "actualMerge": false,
+    "mergedThisBatch": 0,
+    "publication": "ledger_only_no_formula_merge",
+    "prUrls": [],
+    "mergeCommits": [],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22737,26 +22765,18 @@
       "moisturizer"
     ],
     "ci": {
-      "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
-      "pullRequestWorkflowRunIds": [
-        47857506472,
-        47857506592,
-        47857506519,
-        47857506474,
-        47857506688,
-        47857506500,
-        47857506426,
-        47857506586
-      ],
-      "pullRequestConclusions": "all_success",
-      "regressionRunId": 47857506426,
-      "regressionConclusion": "success",
-      "replayRunId": 47857506592,
-      "replayConclusion": "success",
       "latestMain": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
-      "postMergeRunId": 47859790948,
-      "postMergeStatus": "in_progress",
-      "postMergeConclusion": null
+      "finalizedPreviousPublication": {
+        "pr": 710,
+        "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
+        "regressionRunId": 47857506426,
+        "regressionConclusion": "success",
+        "replayRunId": 47857506592,
+        "replayConclusion": "success",
+        "postMergeRunId": 47859790948,
+        "postMergeStatus": "completed",
+        "postMergeConclusion": "success"
+      }
     },
     "listedFormulaBridgeRecheck": {
       "supersededPr": 588,
@@ -22779,7 +22799,7 @@
     },
     "remainingPending": 8010,
     "nextLookupIds": [
-      "lookup:banobagi:201"
+      "lookup:banobagi:268"
     ],
     "userActionRequired": false
   },
@@ -27668,12 +27688,12 @@
     ],
     "regressionRunId": 47857506426,
     "replayRunId": 47857506592,
-    "status": "merged_after_full_ci_and_readonly_replay_post_merge_ci_running",
+    "status": "merged_after_full_ci_readonly_replay_and_post_merge_ci",
     "mergeCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
     "mergedAt": "2026-12-07T15:57:32.277Z",
     "postMergeRunId": 47859790948,
-    "postMergeStatus": "in_progress",
-    "postMergeConclusion": null
+    "postMergeStatus": "completed",
+    "postMergeConclusion": "success"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
