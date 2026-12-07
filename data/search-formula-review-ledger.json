@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:51:32.020Z",
-  "catalogCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
+  "updatedAt": "2026-12-07T10:54:30.000Z",
+  "catalogCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "previousVerifiedFormulaRecords": 325,
-  "lastCheckedLookupId": "lookup:avene:3282770203493",
+  "lastCheckedLookupId": "lookup:avene:3282779003131",
   "nextLookupIds": [
-    "lookup:avene:3282770204667"
+    "lookup:banila:682"
   ],
   "deferredLookupIds": [
     {
@@ -22359,29 +22359,63 @@
     "pendingInMain": 8015,
     "verifiedLedgerOnly": 4
   },
-  "catalogCountCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
+  "catalogCountCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "lastBatch": {
-    "previousBatchMerge": "9168124a08a9128f15010bba77c8a5159b1305c1",
+    "previousBatchMerge": "358206704ac6005172057bf4818dbbd1008286e8",
     "newVerified": 0,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 1,
-    "outOfScope": 0,
+    "unverified": 0,
+    "outOfScope": 16,
     "lookupIds": [
-      "lookup:avene:3282770203493"
+      "lookup:avene:3282779003131",
+      "lookup:banila:1486",
+      "lookup:banila:1491",
+      "lookup:banila:1498",
+      "lookup:banila:1552",
+      "lookup:banila:652",
+      "lookup:banila:658",
+      "lookup:banila:665",
+      "lookup:banila:666",
+      "lookup:banila:667",
+      "lookup:banila:668",
+      "lookup:banila:669",
+      "lookup:banila:670",
+      "lookup:banila:671",
+      "lookup:banila:673",
+      "lookup:banila:676",
+      "lookup:banila:677"
     ],
     "reusedLookupIds": [],
-    "unconfirmedLookupIds": [
-      "lookup:avene:3282770203493"
+    "unconfirmedLookupIds": [],
+    "outOfScopeLookupIds": [
+      "lookup:banila:1486",
+      "lookup:banila:1491",
+      "lookup:banila:1498",
+      "lookup:banila:1552",
+      "lookup:banila:652",
+      "lookup:banila:658",
+      "lookup:banila:665",
+      "lookup:banila:666",
+      "lookup:banila:667",
+      "lookup:banila:668",
+      "lookup:banila:669",
+      "lookup:banila:670",
+      "lookup:banila:671",
+      "lookup:banila:673",
+      "lookup:banila:676",
+      "lookup:banila:677"
     ],
-    "outOfScopeLookupIds": [],
-    "actualMerge": false,
+    "actualMerge": true,
     "mergedThisBatch": 0,
-    "publication": "no_formula_change; listed_experience_constraint_repair_pr_pending_ci",
+    "publication": "listed_experience_constraint_repair_merged; avene_formula_pr_pending_ci_and_readonly_replay",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/699"
+      "https://github.com/woo36511-cpu/derma-match/pull/699",
+      "https://github.com/woo36511-cpu/derma-match/pull/702"
     ],
-    "mergeCommits": [],
+    "mergeCommits": [
+      "358206704ac6005172057bf4818dbbd1008286e8"
+    ],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22389,24 +22423,43 @@
       "moisturizer"
     ],
     "ci": {
-      "testedHead": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
-      "status": "in_progress",
+      "listedExperienceRepairHead": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
+      "listedExperienceRepairStatus": "success_and_merged",
       "listedExperienceDatabaseAndBuildRunId": 47793426129,
       "listedExperienceDatabaseAndBuildConclusion": "success",
-      "productAndAppRegressionRunId": 47793426264,
-      "productAndAppRegressionConclusion": null
+      "listedExperienceRegressionRunId": 47793426264,
+      "listedExperienceRegressionConclusion": "success",
+      "formulaHead": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
+      "formulaStatus": "in_progress",
+      "formulaRegressionRunId": 47803590863,
+      "formulaReplayRunId": 47803590716
     },
     "reproduction": {
-      "targetCommit": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
-      "beforeAcceptedListedSuffixLength": "24",
-      "afterProposedListedSuffixLength": "20-24",
-      "affectedCurrentCatalogIds": 72,
+      "listedBridgePr": 676,
+      "listedBridgeHead": "32499591d445bcdc996fdd44d14330850ccdfc32",
+      "listedBridgeMerge": "04c5df51e42e91fb2e47b6c94981bf91b2e26585",
+      "bridgePullRequestRuns": [
+        47725197178,
+        47725197197,
+        47725197146,
+        47725197174,
+        47725197138,
+        47725197153,
+        47725197223
+      ],
+      "retailRows": 4107,
+      "uniqueRetailIds": 4107,
+      "directActiveListedFormulaRecords": 0,
+      "exactSourceMappingsReadyForReview": 7,
+      "diagnosticOnlyWithoutRegisteredExactSource": 4100,
       "currentLengthCounts": {
         "21": 48,
         "22": 15,
         "23": 9,
         "24": 4035
       },
+      "databaseConstraintAfterRepair": "20-24",
+      "currentShorterThan24Ids": 72,
       "existingRowsRewritten": false,
       "recommendationApprovalEffect": "none",
       "userRecordEffect": "none"
@@ -22414,7 +22467,7 @@
     "newVerifiedEvidence": [],
     "remainingPending": 8015
   },
-  "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
+  "mergeCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -22572,7 +22625,23 @@
       "reason": "정확한 EAN 3282770074734 제조사·판매 자료가 가족용 바디 보습 로션(Partie du corps: Corps)으로 분류한다. 성인 얼굴용 전성분 검수 대기에서 제외하고 기존 검색 ID는 보존.",
       "evidenceUrl": "https://www.eau-thermale-avene.co.kr/p/teurigsera-nyuteurisyeon-nyuteuri-peulruideu-rosyeon-3282770074734-dc3af3fd",
       "checkedAt": "2026-12-07T05:11:35.420Z"
-    }
+    },
+    "lookup:banila:1486",
+    "lookup:banila:1491",
+    "lookup:banila:1498",
+    "lookup:banila:1552",
+    "lookup:banila:652",
+    "lookup:banila:658",
+    "lookup:banila:665",
+    "lookup:banila:666",
+    "lookup:banila:667",
+    "lookup:banila:668",
+    "lookup:banila:669",
+    "lookup:banila:670",
+    "lookup:banila:671",
+    "lookup:banila:673",
+    "lookup:banila:676",
+    "lookup:banila:677"
   ],
   "publicationPipelineVerification": {
     "status": "confirmed_actual_main_formula_archive_transition",
@@ -26892,8 +26961,8 @@
       "productionDeploymentRequested": false,
       "userActionRequired": false,
       "latestCatalogCheck": {
-        "checkedAt": "2026-12-07T09:51:32.020Z",
-        "mainCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
+        "checkedAt": "2026-12-07T10:54:30.000Z",
+        "mainCommit": "358206704ac6005172057bf4818dbbd1008286e8",
         "retailRows": 4107,
         "uniqueIds": 4107,
         "listedIdLengthCounts": {
@@ -26909,11 +26978,12 @@
         "existingExperienceReferenceCheck": {
           "clientSupportedListedSuffixLength": "20-24",
           "shorterCatalogIds": 72,
-          "repoConstraintPath": "supabase/migrations/20261205123100_listed_product_experience_ids.sql",
-          "databaseConstraintBeforeRepair": "24-only",
+          "repoConstraintPath": "supabase/migrations/20261207185000_listed_product_experience_id_lengths.sql",
+          "databaseConstraintAfterRepair": "20-24",
           "repairPr": 699,
           "repairHead": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
-          "repairStatus": "ci_in_progress",
+          "repairMergeCommit": "358206704ac6005172057bf4818dbbd1008286e8",
+          "repairStatus": "merged_after_full_ci",
           "databaseWrites": false,
           "productionUserImpactCount": "unknown"
         }
@@ -27193,8 +27263,8 @@
       "userActionRequired": false
     },
     "latestListedExperienceIdRepair": {
-      "checkedAt": "2026-12-07T09:51:32.020Z",
-      "status": "pr_open_ci_in_progress",
+      "checkedAt": "2026-12-07T10:54:30.000Z",
+      "status": "merged_after_full_ci",
       "pr": 699,
       "head": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
       "currentMain": "9168124a08a9128f15010bba77c8a5159b1305c1",
@@ -27211,10 +27281,45 @@
         "productAndAppRegression": 47793426264
       },
       "userRecordsChanged": false,
+      "productionDeploymentRequested": false,
+      "mergeCommit": "358206704ac6005172057bf4818dbbd1008286e8",
+      "ciConclusions": {
+        "listedExperienceDatabaseAndBuild": "success",
+        "productAndAppRegression": "success"
+      }
+    },
+    "latestAveneThermalWaterReview": {
+      "checkedAt": "2026-12-07T10:54:30.000Z",
+      "status": "pr_open_ci_and_readonly_replay_in_progress",
+      "pr": 702,
+      "baseCommit": "358206704ac6005172057bf4818dbbd1008286e8",
+      "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
+      "lookupId": "lookup:avene:3282779003131",
+      "volume": "150ml",
+      "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
+      "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
+      "ingredientCount": 1,
+      "recommendationApprovalEffect": "none",
+      "userRecordEffect": "none",
       "productionDeploymentRequested": false
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "pr": 702,
+    "url": "https://github.com/woo36511-cpu/derma-match/pull/702",
+    "head": "8d47b7bedc4095c0a256822e0eaf82f42f029334",
+    "lookupIds": [
+      "lookup:avene:3282779003131"
+    ],
+    "status": "ci_and_readonly_replay_in_progress",
+    "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
+    "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=103998000045",
+    "domesticVersion": "EAN 3282779003131, 150ml, 에어로졸 미스트",
+    "ingredients": [
+      "아벤느 온천수(아쿠아)"
+    ],
+    "checkedAt": "2026-12-07T10:54:30.000Z"
+  },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
