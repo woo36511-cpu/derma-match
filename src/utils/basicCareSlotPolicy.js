@@ -1,3 +1,4 @@
+import {matchesBasicCareCaution} from "./basicCareIngredientContext";
 // Four-slot initial policy: adult dry basic care only. Unknown measures stay unknown.
 export const basicCareScopeBySlot=Object.freeze({
  cream:"general_adult_dry_basic_moisturizing_only",
@@ -31,7 +32,7 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
  if(!review||review.formulaHash!==record.formulaHash||!validDate(review.reviewedAt,now)||
   review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||
   formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length||
-  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>cautionSignal.test(x)))return false;
+  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>matchesBasicCareCaution(x,cautionSignal)))return false;
  const o=evidence?.observations??{};
  const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
  if(specialClaim.test(claims))return false;
@@ -49,7 +50,18 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
     !/1차\s*세안\s*(?:전용|후)|2차\s*세안\s*(?:필수|권장)|follow\s*with\s*a\s*second/iu.test(claims);
   }
   if(alternateCleanser.test(formula.name))return false;
-  return review.format==="foam"?/폼|거품|foam/iu.test(formula.name):/젤|gel/iu.test(formula.name);
+  const expected=review.format==="foam"?/폼|거품|foam/iu:/젤|gel/iu;
+  const other=review.format==="foam"?/젤|gel/iu:/폼|거품|foam/iu;
+  if(expected.test(formula.name))return true;
+  if(other.test(formula.name))return false;
+  // An ordinary generic cleanser can use explicit same-SKU manufacturer
+  // format evidence; its name alone is not evidence. All rinse/safety gates above remain.
+  const proof=review.formatEvidence;
+  return review.lookupId===record.lookupId&&review.sourceUrl===formula.sourceUrl&&
+   proof?.sourceUrl===formula.sourceUrl&&proof?.formulaHash===record.formulaHash&&
+   proof?.sourceType==="official_domestic_product_page"&&proof?.verification==="reviewed"&&
+   proof?.value===review.format&&validDate(proof?.checkedAt,now)&&
+   typeof proof?.quote==="string"&&expected.test(proof.quote)&&!other.test(proof.quote);
  }
  return review.format==="leave_on"&&review.rinseOff===false&&typeof directions==="string"&&directions.trim().length>0&&
   !directionsRinse.test(directions)&&formula.hydrationSignal===true&&formula.ingredients.some(x=>humectant.test(cleanIngredient(x)));

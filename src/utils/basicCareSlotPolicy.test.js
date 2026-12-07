@@ -1,3 +1,4 @@
+import {isExactPhenoxyethanol, contextualIngredientReview, cleansingInvestigationRoute} from "./basicCareIngredientContext";
 import {createHash} from "crypto";
 import {basicCareScopeBySlot,expandedBasicCareGate} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare,canOfferBasicCare} from "./basicCareApprovedOptions";
@@ -107,4 +108,46 @@ test("reviewed standalone milk is allowed only with explicit same-SKU ordinary r
  {...pass,formula:{...formula,name:"테스트 미셀라 클렌징 밀크"}},
  {...pass,formula:{...formula,ingredients:[...formula.ingredients,"향료"]}}
  ])expect(expandedBasicCareGate(v)).toBe(false);
+});
+
+test("exact preservative identity is not ethanol, without allowing a real alcohol or unrelated caution",async()=>{
+ const {id,f,p,e,r,args}=await fixture("cleanser");
+ const make=async ingredient=>{
+  const formula={...f,ingredients:[...f.ingredients,ingredient]},h=await fingerprint(formula);
+  return {...args,formulaData:{[id]:formula},evidenceData:{[id]:{...e,formulaHash:h}},records:[{...r,formulaHash:h,categoryReview:{...r.categoryReview,formulaHash:h}}],resolveProduct:()=>p};
+ };
+ expect(isExactPhenoxyethanol("페녹시에탄올")).toBe(true);
+ expect(isExactPhenoxyethanol("페녹시에탄올(0.5%)")).toBe(true);
+ expect(isExactPhenoxyethanol("에탄올")).toBe(false);
+ for(const x of ["페녹시에탄올","페녹시에탄올(0.5%)"])expect(await selectReviewedBasicCare(await make(x))).toHaveLength(1);
+ for(const x of ["에탄올","변성알코올","향료","글루코노락톤","파파인"])expect(await selectReviewedBasicCare(await make(x))).toEqual([]);
+ expect(await selectReviewedBasicCare({...await make("페녹시에탄올"),confirmation:{...confirmation,sensitive:true}})).toEqual([]);
+});
+test("generic cleanser requires reviewed exact format proof; cannot bypass oil, water, usage or hash",async()=>{
+ const {id,f,e,r}=await fixture("cleanser");
+ const formula={...f,name:"테스트 클렌저"},h=await fingerprint(formula);
+ const review={...r.categoryReview,formulaHash:h,lookupId:id,sourceUrl:f.sourceUrl,formatEvidence:{sourceUrl:f.sourceUrl,formulaHash:h,sourceType:"official_domestic_product_page",verification:"reviewed",value:"gel",quote:"젤 제형",checkedAt}};
+ const record={...r,formulaHash:h,categoryReview:review};
+ const pass={slot:"cleanser",record,formula,evidence:{...e,formulaHash:h},directions:e.facts.useDirections.value,now};
+ expect(expandedBasicCareGate(pass)).toBe(true);
+ expect(expandedBasicCareGate({...pass,record:{...record,categoryReview:{...review,formatEvidence:undefined}}})).toBe(false);
+ expect(expandedBasicCareGate({...pass,record:{...record,categoryReview:{...review,formatEvidence:{...review.formatEvidence,formulaHash:"wrong"}}}})).toBe(false);
+ expect(expandedBasicCareGate({...pass,record:{...record,categoryReview:{...review,formatEvidence:{...review.formatEvidence,sourceUrl:"https://example.com/other"}}}})).toBe(false);
+ expect(expandedBasicCareGate({...pass,formula:{...formula,name:"테스트 클렌징 오일"}})).toBe(false);
+ expect(expandedBasicCareGate({...pass,formula:{...formula,name:"테스트 클렌징 워터"}})).toBe(false);
+ expect(expandedBasicCareGate({...pass,directions:"얼굴에 펴 바름"})).toBe(false);
+});
+test("real held products: context separates identities, concentrations and oil roles without approving",()=>{
+ const p=formulas["lookup:pevonia:697"],v=formulas["lookup:numbuzin:59"];
+ const flags=contextualIngredientReview(p.ingredients,/에탄올/iu,"unknown");
+ expect(flags).toHaveLength(1);expect(flags[0]).toMatchObject({family:"distinct_preservative",quantity:null,approvalEffect:"none"});
+ expect(contextualIngredientReview(v.ingredients,/아스코빅애씨드/iu,"leave_on")[0].family).toBe("vitamin_c_derivative_review");
+ const rows=contextualIngredientReview(["티트리잎오일(200ppm)","살리실릭애씨드"],/티트리|살리실/iu,"unknown");
+ expect(rows[0].quantity).toEqual({value:200,unit:"ppm"});expect(rows[1].quantity).toBeNull();
+ for(const id of ["lookup:bioderma:1263","lookup:bioderma:1329"]){
+  expect(cleansingInvestigationRoute(formulas[id],evidence[id].facts)).toBe("oil_rinse_role_review");
+  expect(registry.records.some(x=>x.lookupId===id&&x.status==="reviewed_basic")).toBe(false);
+ }
+ expect(cleansingInvestigationRoute({name:"클렌징 워터"})).toBe("micellar_water_role_review");
+ expect(registry.records.some(x=>x.lookupId==="lookup:pevonia:697"&&x.status==="reviewed_basic")).toBe(false);
 });
