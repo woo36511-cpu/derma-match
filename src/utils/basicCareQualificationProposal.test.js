@@ -50,9 +50,8 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  }
  const groups=buildPriorityQueue(result,formulas,12,knownBlockers);
  expect(groups.every(g=>g.pending===g.actionable+g.deferredCount&&g.next.every(x=>!knownBlockers[x.lookupId]))).toBe(true);
- for(const id of ["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"]){
-  if(result.needsEvidence.some(x=>x.lookupId===id))expect(knownBlockers[id]).toBeTruthy();
- }
+ const knownCases=["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"].filter(id=>result.needsEvidence.some(x=>x.lookupId===id));
+ expect(knownCases.filter(id=>!knownBlockers[id])).toEqual([]);
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
  result.priorityQueue=groups;
  // Count actual field grades from the shared contract, never convert partial
