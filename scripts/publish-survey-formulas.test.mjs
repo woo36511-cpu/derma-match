@@ -23,6 +23,7 @@ test("retains exact AVCA disclosures through absent fields while blocking change
       declarationState: "absent",
       formulaChanged: false,
     }]));
+    reviews[ids[0]].failureReason = "complete_ingredient_text_missing";
     const output = join(dir, "active.json"), report = join(dir, "report.json");
     const catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
     await writeFile(catalog, JSON.stringify({ products }));
