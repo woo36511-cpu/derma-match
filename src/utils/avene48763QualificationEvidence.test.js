@@ -1,3 +1,4 @@
+/** @jest-environment node */
 import {createHash} from "crypto";
 import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
 import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
