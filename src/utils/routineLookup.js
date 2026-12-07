@@ -1,6 +1,8 @@
 import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { LISTED_EXPERIENCE_ID, LOOKUP_EXPERIENCE_ID, chooseExperienceReference } from "./productExperienceIdentity";
+import listedFormulaSources from "../data/listedFormulaSources.json";
+import listedFormulaBridge from "./listedFormulaBridge";
 import { isDiscontinued, pageIdentity } from "./discontinuedProducts";
 import lookup from "../data/routineLookupProducts.json";
 import officialProductPhotos from "../data/officialProductPhotos.json";
@@ -106,9 +108,12 @@ const officialEntries = additional.map(product => {
   backCompatLookupIds.set(product.id, retail.id);
   return { ...product, ...retail, aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
 });
+const listedReadyById = new Map(listedFormulaBridge.buildListedBridge(retailLookup,
+  [...expansion.products, ...lookup.products], [...(expansion.discontinued ?? []), ...(lookup.discontinued ?? [])],
+  listedFormulaSources, getAdultFacialScopeIssue).ready.map(p => [p.id, p]));
 const retailEntries = activeRetail.filter(product =>
   !existingIdentities.has(identity(product)) && !existingPages.has(pageIdentity(product.listingUrl)),
-).map(product => ({ ...product, formulaVerified: false, listingOnly: true }));
+).map(product => ({ ...(listedReadyById.get(product.id) ?? product), formulaVerified: false, listingOnly: true }));
 const entries = [...base, ...officialEntries, ...retailEntries, {
   id: "lookup:iope:37", name: "아이오페 맨 올데이 퍼펙트 올인원", brand: "아이오페",
   brandAlias: "IOPE", category: "moisturizer", volume: "120ml", listingOnly: true,
