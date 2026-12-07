@@ -812,6 +812,7 @@ verifiedFixtureEach([
   ["lookup:banila:1321", "listed:0d6e653712c472052bb24c3c", "200ml", 29, "마데카식애씨드"],
   ["lookup:banila:679", "lookup:banila:679", "200ml", 50, "소듐스테아로일글루타메이트"],
   ["lookup:banila:680", "lookup:banila:680", "150ml", 37, "구아이아줄렌"],
+  ["lookup:banila:687", "lookup:banila:687", "150ml", 21, "적색504호"],
 ])("publishes the exact official formula for Korean Banila cleanser %s", (id, resolvedId, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
