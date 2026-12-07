@@ -65,7 +65,7 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
   return {descriptive:selected?{texture:selected}:{},
    conflicts:resolved?graded.conflicts.filter(field=>field!=="texture"):graded.conflicts,
    status:resolved?textureReview.status:graded.conflicts.includes("texture")?"unresolved_description_conflict":selected?"no_conflict":"no_comparable_description",
-   reason:resolved?textureReview.reason:null};
+   reason:resolved?textureReview.reason:graded.conflicts.includes("texture")?(reason?"alternate_source_not_validated":textureReview.status):null};
  }
  if(reason)return result(facts,reason,graded,false,comparisonFor(facts));
  // Never overwrite an existing fact, even a stale one; reviewed disagreement

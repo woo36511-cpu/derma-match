@@ -104,6 +104,8 @@ test("shared planner and runtime resolve only optional exact descriptions; no ch
  const read=alternate=>selectReviewedBasicCare({...opts,records:result.added,alternateData:{[id]:alternate}});
  expect((await read(unknown))[0]).toMatchObject({manufacturerFinish:null,comparison:"not_comparable"});
  expect((await read(tie))[0]).toMatchObject({manufacturerFinish:null,comparison:"not_comparable"});
+ expect(resolve(unknown).comparison.reason).toBe("unresolved_source_date_missing");
+ expect(resolve(tie).comparison.reason).toBe("unresolved_equal_revision_date");
  expect((await read(lower))[0]).toMatchObject({manufacturerFinish:"rich",comparison:"description_differs"});
  const pendingRow={...exact,status:"description_reviewed"};
  expect((await read(pendingRow))[0]).toMatchObject({manufacturerFinish:null,comparison:"not_comparable"});
@@ -116,4 +118,30 @@ test("shared planner and runtime resolve only optional exact descriptions; no ch
  expect(refused.added).toEqual([]);expect(refused.comparisonReviews).toEqual([]);
  const ordered=rankBasicCareOptions([{...selected[0],id:"z"},{...selected[0],id:"a"},{...(await read(lower))[0],id:"c"},{...(await read(tie))[0],id:"b"}],inputs.context);
  expect(ordered.map(x=>x.id)).toEqual(["a","z","b","c"]);
+});
+
+test("audit actual canonical and alternate rows together without writing data",()=>{
+ const before=JSON.stringify({formulas,canonical,pending});
+ const counts={formulas:0,canonicalRows:0,alternateRows:0,alternatePending:0,validatedAlternateRows:0,textureConflicts:0,resolved:0,unresolved:0,comparable:0,versionOrRequiredHolds:0};
+ const asOf=Date.now();
+ for(const [lookupId,formula] of Object.entries(formulas)){
+  const evidence=canonical[lookupId],alternate=pending[lookupId];
+  counts.formulas++;
+  if(evidence)counts.canonicalRows++;
+  if(alternate){
+   counts.alternateRows++;
+   if(alternate.status==="pending"||alternate.status==="source_review_pending")counts.alternatePending++;
+   if(contract.validateAlternateRecord({id:lookupId,formula,hash:hashOf(formula),row:alternate,now:asOf})===null)counts.validatedAlternateRows++;
+  }
+  const r=contract.resolveBasicCareFacts({id:lookupId,formula,hash:hashOf(formula),evidence,alternate,now:asOf});
+  if(r.graded.conflicts.includes("texture"))counts.textureConflicts++;
+  if(r.comparison?.status==="descriptive_preference_proposal")counts.resolved++;
+  if(r.comparison?.status==="unresolved_description_conflict")counts.unresolved++;
+  if(r.comparison?.descriptive.texture)counts.comparable++;
+  if(["canonical_identity_mismatch","declared_formula_conflict","existing_fact_conflict"].includes(r.reason))counts.versionOrRequiredHolds++;
+ }
+ expect(counts.formulas).toBe(Object.keys(formulas).length);
+ expect(counts.resolved+counts.unresolved).toBeLessThanOrEqual(counts.textureConflicts);
+ expect(JSON.stringify({formulas,canonical,pending})).toBe(before);
+ console.log("SHARED_CONFLICT_INTEGRATION_AUDIT",JSON.stringify(counts));
 });
