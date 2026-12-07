@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+  "checkedAt": "2026-12-08",
+  "records": {
+    "lookup:roundlab:206": {
+      "lookupId": "lookup:roundlab:206",
+      "formulaHash": "3ba5f840c84e8df0869d7095f05b4c3f7cf4429897e05151c16fb997ecb3c0bd",
+      "name": "라운드랩 1025 독도 버블 폼",
+      "volume": "150ml",
+      "canonicalUrl": "https://m.roundlab.co.kr/product/1025-%EB%8F%85%EB%8F%84-%EB%B2%84%EB%B8%94-%ED%8F%BC-150ml/206/",
+      "sources": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000329238278",
+          "type": "retailer_disclosure_supplement_only",
+          "checkedAt": "2026-12-08",
+          "quote": "얼굴 전체를 부드럽게 마사지하고 미온수로 깨끗이 씻어냅니다.",
+          "observation": "아침·저녁 펌프형 얼굴 물세안 사용법, 코스맥스/서린컴퍼니 표시 및 41개 기존 검수 성분의 배열 일치. 판매처 고시에는 2022년 2월 제조분부터 순차 출고 문구가 있어 현재 제조 로트·판매자 권한 및 처방 개정 시점은 미확정. 기존 원장 성분 재수집 또는 변경 없음."
+        },
+        {
+          "url": "https://zigzag.kr/catalog/products/142712988",
+          "type": "retailer_disclosure_supplement_only",
+          "checkedAt": "2026-12-08",
+          "observation": "동일 명칭/용량, 얼굴 마사지 후 미온수 헹굼 및 동일 제조업자/책임판매업자 표시. 성분은 상세 참조로 직접 대조 불가. 후기 미수집."
+        }
+      ],
+      "limitations": "공식 국내 상세 본문에는 제품명·용량 외 필요한 사실 미노출. 판매처 자료는 엄격한 evaluator 공식 사실로 승격하지 않음. 기존 살리실릭애씨드 주의 및 버블 형식·세안 후 당김/내약성 미확인.",
+      "remaining": [
+        "현행 국내 공식 상세 사용법/역할",
+        "일반 물세안 후보 형식 적합 여부",
+        "살리실릭애씨드 개별 주의 검토",
+        "세정 후 당김·제형·내약성"
+      ],
+      "contact": "070-7717-0675",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "sourceReviewCount": 4,
+    "newSupplementalProducts": 1,
+    "newStrictFacts": 0,
+    "newApprovalProposals": 0,
+    "notCounted": [
+      {
+        "id": "lookup:anua:497",
+        "reason": "동일 공식 대체 검색본 표기 충돌 및 기존 20261206-anua497-current-identity 기록 중복"
+      },
+      {
+        "id": "lookup:pevonia:616",
+        "reason": "해외 제조사 카탈로그와 국내 상세 실패 기존 20261206-0950-pevonia616 중복"
+      },
+      {
+        "id": "lookup:roundlab:265",
+        "reason": "공식 본문 정보 부족 기존 기록 중복; 글루코노락톤/카프릴로일살리실릭애씨드 개별 주의 검토 필요"
+      }
+    ],
+    "strictEvaluator": {
+      "run": "https://github.com/woo36511-cpu/derma-match/actions/runs/47905254596",
+      "counts": {
+        "hold": 245,
+        "excluded": 1,
+        "existing_reviewed": 21
+      },
+      "tests": 46,
+      "passed": 45,
+      "failed": 0,
+      "skipped": 1,
+      "scope": "PR715 current-main merge candidate; not production"
+    },
+    "basicCareLastCompleted": {
+      "run": "https://github.com/woo36511-cpu/derma-match/actions/runs/47895854711",
+      "needsEvidence": 142,
+      "added": 0,
+      "existing": 3,
+      "categoryPending": {
+        "cleanser": 52,
+        "toner": 16,
+        "serum": 33,
+        "moisturizer": 41
+      },
+      "scope": "prior base; current run pending"
+    },
+    "serialIntegration": {
+      "pr": 715,
+      "head": "c312ca87448653711cd37cbe3adbcfa69a953cb6",
+      "status": "current-main full CI not completed"
+    },
+    "policyFollowup": {
+      "pr": 694,
+      "head": "497eaa7147fb1fc0f22605bb55fdb0170c23ef49",
+      "status": "current-main full CI pending"
+    },
+    "abib448": "4 IDs retained in evidence JSON but inactive in current verified formula file; not recollected; formula review owns restoration",
+    "dedupLimit": "Checked current shared evidence, open PR metadata and relevant prior supplemental branches including generic four-slot records; full historical branch inventory not exhaustively inspected.",
+    "deploymentEffect": "none"
+  }
+}
