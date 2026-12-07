@@ -1,6 +1,3 @@
-import {readFileSync} from 'node:fs';
-import {pathToFileURL} from 'node:url';
-
 const registries=new Set(['src/data/catalogRecommendationApprovals.json','src/data/basicCareRecommendationApprovals.json']);
 
 // Fail closed on potentially truncated GraphQL file or PR lists. Do not
@@ -40,9 +37,4 @@ export function buildPriorityQueue(result,formulas,limit=12){
    reviewOnly:pending.filter(x=>x.missing.length===1&&x.missing[0]==='explicit_category_safety_review').length,
    missingCounts,blockedReasons,next};
  });
-}
-
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
- const prs=JSON.parse(readFileSync(process.argv[2],'utf8'));
- console.log(approvalRegistryBlockers(prs).join(','));
 }

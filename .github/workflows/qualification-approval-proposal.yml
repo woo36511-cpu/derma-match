@@ -103,7 +103,7 @@ jobs:
             exit 0
           fi
           gh pr list --base main --state open --limit 1000 --json number,files > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/approvalQueue.mjs "$RUNNER_TEMP/open-approval-prs.json")"
+          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json")"
           if [[ -n "$blockers" ]]; then
             echo "Approval registry PR already open: $blockers"
             exit 0
@@ -151,7 +151,7 @@ jobs:
             exit 0
           fi
           gh pr list --base main --state open --limit 1000 --json number,files > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/approvalQueue.mjs "$RUNNER_TEMP/open-approval-prs.json")"
+          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json")"
           if [[ -n "$blockers" ]]; then
             echo "Approval registry PR already open: $blockers"
             exit 0
