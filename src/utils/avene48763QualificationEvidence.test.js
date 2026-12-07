@@ -1,6 +1,5 @@
 /** @jest-environment node */
 import {createHash} from "crypto";
-import {serialize,deserialize} from "v8";
 
 import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
 import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
@@ -15,9 +14,10 @@ import approvals from "../data/catalogRecommendationApprovals.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import batch from "../../scripts/qualification/evidence-batches/avene48763-20261207-1850.json";
 import supplement from "../../scripts/qualification/supplemental-observations/20261207-1850-banila-skin1004-cosrx.json";
-// Jest VM does not expose Node structuredClone even in its node environment.
+// JSON-only fixture data must be cloned in the Jest realm; V8 deserialize creates
+// different-realm prototypes that node:util isDeepStrictEqual rejects.
 const nativeClone=globalThis.structuredClone;
-beforeAll(()=>{if(!nativeClone)globalThis.structuredClone=value=>deserialize(serialize(value));});
+beforeAll(()=>{if(!nativeClone)globalThis.structuredClone=value=>JSON.parse(JSON.stringify(value));});
 afterAll(()=>{if(!nativeClone)delete globalThis.structuredClone;});
 
 test("exact independently reviewed Avene facial-use evidence does not promote special-care product",()=>{
