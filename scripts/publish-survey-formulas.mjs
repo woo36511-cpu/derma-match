@@ -58,7 +58,7 @@ function wasAprilskinIdentityUnreadable(product, saved, review) {
 // A reviewed disclosure can retain an exact active record through a parser miss.
 // It cannot activate an archived formula or renew its verification date.
 function hasReviewedRetailerDisclosure(product, saved, review, lastHold) {
-  if (review.failureReason !== "identity_fields_missing_or_unparseable" ||
+  if (!["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(review.failureReason) ||
       review.declarationState !== "absent" || review.formulaChanged !== false ||
       review.observedIngredientHash != null || review.hash != null || review.ingredients != null ||
       hardReasons.has(review.lastAttemptFailureReason)) return false;
