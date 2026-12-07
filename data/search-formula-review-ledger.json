@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:54:44.052Z",
-  "catalogCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-  "previousVerifiedFormulaRecords": 334,
+  "updatedAt": "2026-12-07T20:57:46.551Z",
+  "catalogCommit": "9c20c219abf6addd39fd919eaee6d55cc23b36c3",
+  "previousVerifiedFormulaRecords": 335,
   "lastCheckedLookupId": "lookup:banobagi:302",
   "nextLookupIds": [
     "listed:6fe529bf9c0c46ecad2c29ef",
@@ -22865,21 +22865,22 @@
         "트라이펩타이드-3"
       ],
       "hydrationSignal": true,
-      "status": "verified_official_identity_and_official_full_disclosure_pending_ci",
+      "status": "verified_official_identity_and_official_full_disclosure",
       "candidateIngredientCount": 53,
-      "publication": "pull_request_pending_ci",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/718",
       "prHead": "2abe7ea6f21e3076c68d2a8e401a67bb4a23aac3",
-      "recommendationApprovalEffect": "none"
+      "recommendationApprovalEffect": "none",
+      "mergeCommit": "9c20c219abf6addd39fd919eaee6d55cc23b36c3"
     }
   ],
   "counts": {
     "searchEligible": 8349,
-    "verifiedInMain": 334,
-    "pendingInMain": 8015,
+    "verifiedInMain": 335,
+    "pendingInMain": 8014,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+  "catalogCountCommit": "9c20c219abf6addd39fd919eaee6d55cc23b36c3",
   "lastBatch": {
     "previousBatchMerge": "cf01a3a3a731d26be064fe012ec213ef6f44d9a6",
     "newVerified": 1,
@@ -22893,13 +22894,15 @@
     "reusedLookupIds": [],
     "unconfirmedLookupIds": [],
     "outOfScopeLookupIds": [],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "pull_request_pending_ci",
+    "actualMerge": true,
+    "mergedThisBatch": 1,
+    "publication": "merged_main_after_all_ci_success",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/718"
     ],
-    "mergeCommits": [],
+    "mergeCommits": [
+      "9c20c219abf6addd39fd919eaee6d55cc23b36c3"
+    ],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22907,7 +22910,7 @@
       "moisturizer"
     ],
     "ci": {
-      "latestMain": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+      "latestMainBeforeMerge": "2821b014a6f3275b250d00e843d5fc290a5cb232",
       "pr": 718,
       "prHead": "2abe7ea6f21e3076c68d2a8e401a67bb4a23aac3",
       "workflowRunIds": [
@@ -22919,11 +22922,12 @@
         47915261188,
         47915261333
       ],
-      "status": "in_progress",
-      "completedSuccess": 6,
-      "pending": [
-        "Product and app regression checks"
-      ]
+      "status": "all_success",
+      "regressionRunId": 47915260839,
+      "regressionConclusion": "success",
+      "listedFormulaPublicationStep": "success",
+      "eslint": "success",
+      "productionBundleBuild": "success"
     },
     "listedFormulaBridgeRecheck": {
       "supersededPr": 588,
@@ -22942,7 +22946,7 @@
       },
       "acceptedLengthRange": "20-24"
     },
-    "remainingPending": 8015,
+    "remainingPending": 8014,
     "nextLookupIds": [
       "listed:6fe529bf9c0c46ecad2c29ef",
       "listed:27aea88ce80ff59ed9f7a743",
@@ -22952,7 +22956,7 @@
     ],
     "userActionRequired": false
   },
-  "mergeCommit": "cf01a3a3a731d26be064fe012ec213ef6f44d9a6",
+  "mergeCommit": "9c20c219abf6addd39fd919eaee6d55cc23b36c3",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -27829,16 +27833,7 @@
       "userActionRequired": false
     }
   },
-  "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/718",
-    "prHead": "2abe7ea6f21e3076c68d2a8e401a67bb4a23aac3",
-    "lookupIds": [
-      "lookup:banobagi:302"
-    ],
-    "regressionRunId": 47915260839,
-    "status": "pending_ci",
-    "productionDeploymentRequested": false
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -27872,8 +27867,8 @@
     },
     "serum": {
       "searchEligible": 2432,
-      "verifiedInMain": 77,
-      "pendingInMain": 2355
+      "verifiedInMain": 78,
+      "pendingInMain": 2354
     },
     "moisturizer": {
       "searchEligible": 2305,
