@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:22:03.343Z",
+  "updatedAt": "2026-12-07T09:51:32.020Z",
   "catalogCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
   "previousVerifiedFormulaRecords": 325,
-  "lastCheckedLookupId": "lookup:banila:680",
+  "lastCheckedLookupId": "lookup:avene:3282770203493",
   "nextLookupIds": [
-    "lookup:avene:3282770203493"
+    "lookup:avene:3282770204667"
   ],
   "deferredLookupIds": [
     {
@@ -623,6 +623,19 @@
       "nextAction": "EAN과 한글 전성분이 같은 국내 본품에 표시된 라벨 또는 책임판매업자의 정확한 EAN 고시를 확인.",
       "alternateSourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1105089596",
       "possibleListedAlias": "listed:9a31f4ee4d33f449605dc1be"
+    },
+    {
+      "id": "lookup:avene:3282770203493",
+      "name": "아벤느 이드랑스 아쿠아 크림-인-젤",
+      "category": "moisturizer",
+      "market": "KR",
+      "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/ideurangseu-akua-keurim-in-jel-3282770203493-dc3af3fd",
+      "evidenceUrl": "https://www.eau-thermale-avene.co.kr/p/ideurangseu-akua-keurim-in-jel-3282770203493-dc3af3fd",
+      "checkedAt": "2026-12-07T09:51:32.020Z",
+      "status": "unverified_evidence_pending",
+      "volume": "50ml",
+      "reason": "국내 공식 페이지에서 EAN 3282770203493, 성인 얼굴용 50ml 젤크림과 국내 판매 상태는 확인했으나 전체 전성분 고시가 공개되지 않음. 해외 동일 EAN의 전체 INCI는 발견했지만 국내 처방 원문으로 간주하지 않음.",
+      "nextAction": "동일 EAN 50ml 국내 판매 본품의 판독 가능한 포장 뒷면 또는 국내 책임판매업자·공식 판매처 전체 고시 확인."
     }
   ],
   "records": [
@@ -22348,29 +22361,27 @@
   },
   "catalogCountCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
   "lastBatch": {
-    "previousBatchMerge": "903a3486839d84660661d96c682eb44bb03641ae",
-    "newVerified": 3,
+    "previousBatchMerge": "9168124a08a9128f15010bba77c8a5159b1305c1",
+    "newVerified": 0,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 0,
+    "unverified": 1,
     "outOfScope": 0,
     "lookupIds": [
-      "lookup:banila:1321",
-      "lookup:banila:679",
-      "lookup:banila:680"
+      "lookup:avene:3282770203493"
     ],
     "reusedLookupIds": [],
-    "unconfirmedLookupIds": [],
+    "unconfirmedLookupIds": [
+      "lookup:avene:3282770203493"
+    ],
     "outOfScopeLookupIds": [],
-    "actualMerge": true,
-    "mergedThisBatch": 3,
-    "publication": "merged_main_pr_ci_and_readonly_replay_success",
+    "actualMerge": false,
+    "mergedThisBatch": 0,
+    "publication": "no_formula_change; listed_experience_constraint_repair_pr_pending_ci",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/698"
+      "https://github.com/woo36511-cpu/derma-match/pull/699"
     ],
-    "mergeCommits": [
-      "9168124a08a9128f15010bba77c8a5159b1305c1"
-    ],
+    "mergeCommits": [],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22378,224 +22389,29 @@
       "moisturizer"
     ],
     "ci": {
-      "testedHead": "154d57f534e816427ccfbfe4791a0e9ce39d602c",
-      "status": "completed_success",
-      "productAndAppRegressionRunId": 47786207907,
-      "requiredPublicationReplayRunId": 47786208104,
-      "allWorkflowRunIds": [
-        47786207984,
-        47786208021,
-        47786208091,
-        47786208213,
-        47786208063,
-        47786207925,
-        47786207907,
-        47786208104
-      ]
+      "testedHead": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
+      "status": "in_progress",
+      "listedExperienceDatabaseAndBuildRunId": 47793426129,
+      "listedExperienceDatabaseAndBuildConclusion": "success",
+      "productAndAppRegressionRunId": 47793426264,
+      "productAndAppRegressionConclusion": null
     },
     "reproduction": {
-      "targetCommit": "154d57f534e816427ccfbfe4791a0e9ce39d602c",
-      "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
-      "runIds": [
-        47786207907,
-        47786208104
-      ],
-      "beforeProductIds": [
-        "lookup:banila:1321",
-        "lookup:banila:679",
-        "lookup:banila:680"
-      ],
-      "afterProductIds": [
-        "lookup:banila:1321",
-        "lookup:banila:679",
-        "lookup:banila:680"
-      ],
-      "listedAlias": {
-        "beforeProductId": "listed:0d6e653712c472052bb24c3c",
-        "afterProductId": "lookup:banila:1321"
+      "targetCommit": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
+      "beforeAcceptedListedSuffixLength": "24",
+      "afterProposedListedSuffixLength": "20-24",
+      "affectedCurrentCatalogIds": 72,
+      "currentLengthCounts": {
+        "21": 48,
+        "22": 15,
+        "23": 9,
+        "24": 4035
       },
-      "result": "국내 공식몰 3개 SKU의 전체 전성분을 동일 lookup ID로 게시했고 SKU 1321 listed ID는 정확한 canonical 전성분만 재사용. 추천 승인·설문·사용자 기록 변경 및 운영 배포 요청 없음."
+      "existingRowsRewritten": false,
+      "recommendationApprovalEffect": "none",
+      "userRecordEffect": "none"
     },
-    "newVerifiedEvidence": [
-      {
-        "id": "lookup:banila:1321",
-        "name": "바닐라코 클린 잇 제로 미셀라 젤리 클렌징 워터",
-        "category": "cleanser",
-        "volume": "200ml",
-        "sourceUrl": "https://www.banila.com/product/detail.html?product_no=1321",
-        "checkedAt": "2026-12-07T08:48:00Z",
-        "ingredients": [
-          "알로에베라잎수",
-          "부틸렌글라이콜",
-          "글리세린",
-          "폴리글리세릴-4카프레이트",
-          "폴리글리세릴-10라우레이트",
-          "폴리글리세릴-4라우레이트",
-          "다이프로필렌글라이콜",
-          "정제수",
-          "알지닌",
-          "카보머",
-          "카프릴릴글라이콜",
-          "펜틸렌글라이콜",
-          "베타인",
-          "생강추출물",
-          "오미자추출물",
-          "녹차추출물",
-          "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
-          "소듐파이테이트",
-          "아시아티코사이드",
-          "알란토인",
-          "판테놀",
-          "세라마이드엔피",
-          "엑토인",
-          "1,2-헥산다이올",
-          "하이알루로닉애씨드",
-          "에틸헥실글리세린",
-          "마데카소사이드",
-          "아시아틱애씨드",
-          "마데카식애씨드"
-        ],
-        "hydrationSignal": true,
-        "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=1321",
-        "evidenceProductId": "1321",
-        "market": "KR",
-        "version": "국내 공식몰 SKU 1321, 200ml 단품",
-        "status": "verified_official_domestic_full_disclosure",
-        "publication": "merged_main",
-        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/698",
-        "prHead": "154d57f534e816427ccfbfe4791a0e9ce39d602c",
-        "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
-        "listedAliasId": "listed:0d6e653712c472052bb24c3c",
-        "aliasStatus": "exact_domestic_sku_alias_to_canonical_formula"
-      },
-      {
-        "id": "lookup:banila:679",
-        "name": "바닐라코 클린 잇 제로 카밍 젤 클렌저",
-        "category": "cleanser",
-        "volume": "200ml",
-        "sourceUrl": "https://www.banila.com/product/detail.html?product_no=679",
-        "checkedAt": "2026-12-07T08:48:00Z",
-        "ingredients": [
-          "정제수",
-          "글리세린",
-          "다이소듐코코암포다이아세테이트",
-          "소듐코코일알라니네이트",
-          "소듐클로라이드",
-          "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
-          "라우릴하이드록시설테인",
-          "1,2-헥산다이올",
-          "소듐메틸코코일타우레이트",
-          "부틸렌글라이콜",
-          "카프릴릴글라이콜",
-          "시트릭애씨드",
-          "에틸헥실글리세린",
-          "C12-14알케스-12",
-          "향료",
-          "코코-글루코사이드",
-          "병풀추출물",
-          "데실글루코사이드",
-          "소듐파이테이트",
-          "토코페롤",
-          "엑토인",
-          "카프릴릭/카프릭트라이글리세라이드",
-          "프로판다이올",
-          "하이드로제네이티드레시틴",
-          "글라이신",
-          "세린",
-          "글루타믹애씨드",
-          "세라마이드엔피",
-          "아스파틱애씨드",
-          "류신",
-          "알라닌",
-          "라이신",
-          "알지닌",
-          "병풀잎추출물",
-          "타이로신",
-          "페닐알라닌",
-          "병풀뿌리추출물",
-          "프롤린",
-          "트레오닌",
-          "발린",
-          "아이소류신",
-          "히스티딘",
-          "시스테인",
-          "메티오닌",
-          "효모발효물",
-          "아시아틱애씨드",
-          "아시아티코사이드",
-          "마데카식애씨드",
-          "마데카소사이드",
-          "소듐스테아로일글루타메이트"
-        ],
-        "hydrationSignal": true,
-        "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=679",
-        "evidenceProductId": "679",
-        "market": "KR",
-        "version": "국내 공식몰 SKU 679, 200ml 단품",
-        "status": "verified_official_domestic_full_disclosure",
-        "publication": "merged_main",
-        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/698",
-        "prHead": "154d57f534e816427ccfbfe4791a0e9ce39d602c",
-        "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1"
-      },
-      {
-        "id": "lookup:banila:680",
-        "name": "바닐라코 클린 잇 제로 카밍 폼 클렌저",
-        "category": "cleanser",
-        "volume": "150ml",
-        "sourceUrl": "https://www.banila.com/product/detail.html?product_no=680",
-        "checkedAt": "2026-12-07T08:48:00Z",
-        "ingredients": [
-          "정제수",
-          "글리세린",
-          "미리스틱애씨드",
-          "메틸프로판다이올",
-          "포타슘하이드록사이드",
-          "라우릭애씨드",
-          "팔미틱애씨드",
-          "스테아릭애씨드",
-          "포타슘코코일글리시네이트",
-          "피이지-40스테아레이트",
-          "코카미도프로필베타인",
-          "글리세릴스테아레이트",
-          "피이지-100스테아레이트",
-          "소듐메틸코코일타우레이트",
-          "베타인",
-          "소듐클로라이드",
-          "토코페릴아세테이트",
-          "폴리쿼터늄-39",
-          "알란토인",
-          "향료",
-          "소듐파이테이트",
-          "피이지-14M",
-          "폴리쿼터늄-7",
-          "소듐벤조에이트",
-          "다이소듐이디티에이",
-          "실리카",
-          "비에이치티",
-          "판테놀",
-          "스쿠알란",
-          "부틸렌글라이콜",
-          "1,2-헥산다이올",
-          "펜틸렌글라이콜",
-          "마데카소사이드",
-          "병풀추출물",
-          "피버퓨추출물",
-          "마트리카리아추출물",
-          "구아이아줄렌"
-        ],
-        "hydrationSignal": true,
-        "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=680",
-        "evidenceProductId": "680",
-        "market": "KR",
-        "version": "국내 공식몰 SKU 680, 150ml 단품",
-        "status": "verified_official_domestic_full_disclosure",
-        "publication": "merged_main",
-        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/698",
-        "prHead": "154d57f534e816427ccfbfe4791a0e9ce39d602c",
-        "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1"
-      }
-    ],
+    "newVerifiedEvidence": [],
     "remainingPending": 8015
   },
   "mergeCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
@@ -27076,30 +26892,28 @@
       "productionDeploymentRequested": false,
       "userActionRequired": false,
       "latestCatalogCheck": {
-        "checkedAt": "2026-12-07T05:54:39.181Z",
-        "mainCommit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
-        "retailRows": 4105,
-        "uniqueIds": 4105,
+        "checkedAt": "2026-12-07T09:51:32.020Z",
+        "mainCommit": "9168124a08a9128f15010bba77c8a5159b1305c1",
+        "retailRows": 4107,
+        "uniqueIds": 4107,
         "listedIdLengthCounts": {
           "21": 48,
           "22": 15,
           "23": 9,
-          "24": 4033
+          "24": 4035
         },
         "registeredExactSourceMappings": 7,
-        "diagnosticOnlyWithoutRegisteredExactSource": 4098,
+        "diagnosticOnlyWithoutRegisteredExactSource": 4100,
         "directActiveListedFormulaRecords": 0,
         "alternateOfficialIdMatching": "not_enumerated",
         "existingExperienceReferenceCheck": {
-          "supportedListedSuffixLength": 24,
+          "clientSupportedListedSuffixLength": "20-24",
           "shorterCatalogIds": 72,
-          "priorOutputLengthCounts": {
-            "21": 48,
-            "22": 15,
-            "24": 4027
-          },
           "repoConstraintPath": "supabase/migrations/20261205123100_listed_product_experience_ids.sql",
-          "clientConstraintPath": "src/utils/productExperienceIdentity.js",
+          "databaseConstraintBeforeRepair": "24-only",
+          "repairPr": 699,
+          "repairHead": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
+          "repairStatus": "ci_in_progress",
           "databaseWrites": false,
           "productionUserImpactCount": "unknown"
         }
@@ -27377,6 +27191,27 @@
       "userRecordEffect": "none",
       "productionDeploymentRequested": false,
       "userActionRequired": false
+    },
+    "latestListedExperienceIdRepair": {
+      "checkedAt": "2026-12-07T09:51:32.020Z",
+      "status": "pr_open_ci_in_progress",
+      "pr": 699,
+      "head": "064b75cae3b8c984014c4c333bd620a887d1e5b9",
+      "currentMain": "9168124a08a9128f15010bba77c8a5159b1305c1",
+      "rootCause": "클라이언트 ID 검증은 20~24자리를 허용하지만 적용 대상 Supabase 테이블 제약은 listed ID를 24자리로만 제한.",
+      "confirmedCatalogImpact": {
+        "21": 48,
+        "22": 15,
+        "23": 9,
+        "totalShorterThan24": 72
+      },
+      "change": "기존 행·권한·RLS·동의·추천 기준을 변경하지 않고 product_id 제약만 20~24자리로 확장.",
+      "ciRuns": {
+        "listedExperienceDatabaseAndBuild": 47793426129,
+        "productAndAppRegression": 47793426264
+      },
+      "userRecordsChanged": false,
+      "productionDeploymentRequested": false
     }
   },
   "pendingPublication": null,
