@@ -118,6 +118,29 @@ def match(p,title,size='',allow_missing_volume=False,allow_unrecorded_volume=Fal
     keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
     if namekey(title,p) not in keys: raise Hold('name_mismatch')
 
+def same_item_offer_title(p,title,size=''):
+    # Review-only: remove bounded offer labels, never a product name or mixed variant.
+    raw=unicodedata.normalize('NFKC',str(title or ''))
+    expected=volumes(p.get('volume',''))
+    if len(expected)!=1 or next(iter(expected))[1] not in ('ml','g'): return None
+    if not explicit_non_single_offer(raw) or explicit_non_single_offer(p.get('name')): return None
+    if re.search(r'증정|리필|본품\s*\+',raw,re.I): return None
+    marker=r'(?:1\s*\+\s*1|기획\s*세트|기획|묶음|세트)'
+    clean=re.sub(r'^\s*(?:\[\s*'+marker+r'\s*\]|\(\s*'+marker+r'\s*\)|'+marker+r'\s+)\s*','',raw)
+    clean=re.sub(r'\s*(?:\[\s*'+marker+r'\s*\]|\(\s*'+marker+r'\s*\)|'+marker+r')\s*$','',clean)
+    clean=re.sub(r'(?i)(\d+(?:\.\d+)?\s*(?:ml|g))\s*[x×*]\s*(?:[2-9]|\d{2,})\s*$',r'\1',clean)
+    clean=re.sub(r'[\s,]+\s*(?:[2-9]|\d{2,})\s*(?:개|입|병)\s*$','',clean)
+    if raw==clean or explicit_non_single_offer(clean): return None
+    if volumes(clean)|volumes(size)!=expected: return None
+    try: match(p,clean,size)
+    except Hold: return None
+    return clean
+
+def match_photo_page(p,title,size='',allow_missing_volume=False,allow_unrecorded_volume=False,offer_review=False):
+    if offer_review and same_item_offer_title(p,title,size) is not None:
+        return
+    match(p,title,size,allow_missing_volume,allow_unrecorded_volume)
+
 def host(url): return (urlsplit(url).hostname or '').lower()
 def allowed(url,hosts):
     s=urlsplit(url)
@@ -200,6 +223,7 @@ def candidate(p,html,url,allow_missing_volume=False):
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     found=[]; eligible=[]; mismatched_sku=False
     relaxed=allow_missing_volume and bool(explicit_sku(url))
+    offer_review=exact_registered_sku(p,url)
     unrecorded=(relaxed and len(products)<=1 and exact_registered_sku(p,url)
                 and not expected_volume(p,True) and not volumes(p.get('name','')))
     names=h.fields.get('상품명',set())
@@ -209,7 +233,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if n.get('url') and page_key(urljoin(url,n['url']))!=page_key(url):
             mismatched_sku=True; continue
         eligible.append(n)
-        try: match(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
+        try: match_photo_page(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded,offer_review=offer_review)
         except Hold: continue
         images=n.get('image',[]); images=images if isinstance(images,list) else [images]
         if images:
@@ -237,7 +261,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
     if products: raise Hold('product_identity_or_image_ambiguous')
     title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
-    match(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
+    match_photo_page(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded,offer_review=offer_review)
     if not img: raise Hold('no_representative_image')
     return (urljoin(url,img),title,'og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'og_manual_review')
 
@@ -488,7 +512,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=12  # Review exact official SKU with missing catalog volume.
+MATCHER_REVISION=13  # Review exact registered same-item offers; never auto-approve.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -519,7 +543,11 @@ def can_revisit(v,policy=None):
         and not volumes(identity.get('name','')) and not cfg.get('collectionAccessDenied')
         and bool(source) and allowed(source,set(cfg.get('page_hosts',[])))
         and exact_registered_sku(identity,source))
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry) and v.get('attempts',0)<5
+    offer_retry=(v.get('reason')=='bundle_or_variant' and v.get('matcherRevision',1)<13
+        and not explicit_non_single_offer(identity.get('name')) and not cfg.get('collectionAccessDenied')
+        and bool(source) and allowed(source,set(cfg.get('page_hosts',[])))
+        and exact_registered_sku(identity,source))
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry) and v.get('attempts',0)<5
 
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.

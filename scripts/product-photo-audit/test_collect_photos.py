@@ -42,6 +42,30 @@ class Tests(unittest.TestCase):
         with self.assertRaises(Hold): match(P,'미나리 진정 세럼')
     def test_other_name(self):
         with self.assertRaises(Hold): match(P,'미나리 진정 토너 50ml')
+    def test_same_item_offer_only_exact_registered_page_is_reviewable(self):
+        p={**P,'listingUrl':U}
+        for title in ('[1+1] 미나리 진정 세럼 50ml','미나리 진정 세럼 50ml x 2','미나리 진정 세럼 50ml, 2개','미나리 진정 세럼 50ml 기획세트'):
+            self.assertEqual(candidate(p,html(name=title),U)[0],I)
+            with self.assertRaises(Hold): candidate(P,html(name=title),U)
+        for title in ('[1+1] 미나리 진정 세럼 100ml','[1+1] 미나리 진정 세럼','미나리 진정 세럼 50ml + 토너 50ml 세트','미나리 진정 세럼 50ml 리필','미나리 진정 세럼 50ml 증정'):
+            with self.assertRaises(Hold): candidate(p,html(name=title),U)
+        with self.assertRaises(Hold): candidate({**p,'volume':None},html(name='[1+1] 미나리 진정 세럼 50ml'),U,allow_missing_volume=True)
+        with self.assertRaises(Hold): candidate(p,html(name='[1+1] 미나리 진정 세럼 50ml',url=U.replace('113','114')),U)
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        class Mock:
+            def get(self,u,hosts,limit):
+                if u==U: return html(name='[1+1] 미나리 진정 세럼 50ml').encode(),'text/html',u
+                return b.getvalue(),'image/png',u
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['visualProductVerified'])
+        self.assertFalse(v['rightsConfirmed'])
+        old={'identity':p,'reason':'bundle_or_variant','attempts':1,'matcherRevision':12}
+        self.assertTrue(can_revisit(old,policy))
+        self.assertFalse(can_revisit({**old,'matcherRevision':13},policy))
+        self.assertFalse(can_revisit({**old,'reason':'http_403'},policy))
+        self.assertFalse(can_revisit(old,{P['brand']:{'collectionAccessDenied':True}}))
     def test_bundle(self):
         with self.assertRaises(Hold): match(P,'미나리 진정 세럼 50ml x 2')
     def test_explicit_non_single_catalog_offers_are_not_collected(self):
