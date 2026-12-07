@@ -36,6 +36,7 @@ test.each([
   ["listed:faa1c154bd2ba161e671301a", "serum", "40ml", "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000000930"],
   ["listed:9411269106dfa9d09978c49f", "serum", "30ml", "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000001598"],
   ["listed:1d5a48f8d0be2ef49a115fee", "cleanser", "200ml", "https://www.lgcaremall.com/product/detail/A50019246"],
+  ["listed:09d6b9f4e89e3f23c14b2ad6", "moisturizer", "50ml", "https://www.bepanthol.co.kr/ko/bepanthol-night-face-cream/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
