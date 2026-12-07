@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T02:48:24.000Z",
-  "baseCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+  "updatedAt": "2026-12-07T02:56:39.000Z",
+  "baseCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 198,
     "brandsFullyCovered": 0,
     "newCandidates": 5,
-    "pendingPublication": 5
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -52366,10 +52366,14 @@
           "stockStatus": "domestic_purchase_option_visible",
           "discontinuedStatus": "unconfirmed",
           "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
-          "formulaReviewHandoff": "after_main_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged_main_verified",
           "pr": 681,
-          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+          "mergeCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+          "production": {
+            "status": "pending_deployment"
+          }
         },
         {
           "id": "listed:e45172f9818e3288fc942ce",
@@ -52384,10 +52388,14 @@
           "stockStatus": "manufacturer_sold_out_other_channel_sale_ended",
           "discontinuedStatus": "unconfirmed",
           "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
-          "formulaReviewHandoff": "after_main_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged_main_verified",
           "pr": 681,
-          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+          "mergeCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+          "production": {
+            "status": "pending_deployment"
+          }
         },
         {
           "id": "listed:39a12fb9fbe25fd674234f4",
@@ -52402,10 +52410,14 @@
           "stockStatus": "domestic_purchase_option_visible",
           "discontinuedStatus": "unconfirmed",
           "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
-          "formulaReviewHandoff": "after_main_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged_main_verified",
           "pr": 681,
-          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+          "mergeCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+          "production": {
+            "status": "pending_deployment"
+          }
         },
         {
           "id": "listed:c88226589c05a40cb6ada20",
@@ -52420,10 +52432,14 @@
           "stockStatus": "domestic_purchase_option_visible",
           "discontinuedStatus": "unconfirmed",
           "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
-          "formulaReviewHandoff": "after_main_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged_main_verified",
           "pr": 681,
-          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+          "mergeCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+          "production": {
+            "status": "pending_deployment"
+          }
         },
         {
           "id": "listed:5f7265c7e38c06d752fe260",
@@ -52438,25 +52454,29 @@
           "stockStatus": "domestic_purchase_option_visible",
           "discontinuedStatus": "unconfirmed",
           "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
-          "formulaReviewHandoff": "after_main_merge",
-          "registration": "pending_ci",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "registration": "merged_main_verified",
           "pr": 681,
-          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+          "mergeCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+          "production": {
+            "status": "pending_deployment"
+          }
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-07T02:48:24.000Z",
+    "checkedAt": "2026-12-07T02:56:39.000Z",
     "oldPendingPr": 666,
     "oldPendingPrStatus": "merged_main",
-    "mainCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
-    "newlyMerged": 2,
+    "mainCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+    "newlyMerged": 7,
     "productionVerified": 0,
     "deploymentStatus": "minimum_six_hours_pending",
     "newPr": 681,
     "newPrHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
-    "newPrStatus": "pending_ci",
+    "newPrStatus": "merged_main",
     "newlySubmitted": 5,
     "latestReadyProductionCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
     "latestReadyProductionAt": "2026-12-07T00:38:56.726Z",
@@ -52484,7 +52504,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 15,
+    "nextProductionPending": 20,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -52529,7 +52549,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
     "aliasCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
-    "aliasCheckedAt": "2026-12-07T02:48:24.000Z",
+    "aliasCheckedAt": "2026-12-07T02:56:39.000Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -52556,7 +52576,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+    "latestUnpublishedMain": "ed6bdf0a59831e64a06a8dd84067116994644b22",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -53223,12 +53243,12 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-07T02:48:24.000Z",
+      "checkedAt": "2026-12-07T02:56:39.000Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
       "aliasCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
       "productionState": "READY",
-      "latestSeenMain": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+      "latestSeenMain": "ed6bdf0a59831e64a06a8dd84067116994644b22",
       "slotStartedAt": "2026-12-07T01:15:00.000Z",
       "status": "minimum_six_hours_pending",
       "nextEligibleAt": "2026-12-07T06:38:20.125Z",
@@ -53252,24 +53272,33 @@
           "listed:e0965a5d85e6251d28a74",
           "listed:6eba3a7f8ef2323a7c16a",
           "listed:8fdbf271e8b7a62fdbad229e",
-          "listed:43bf2b1c092cf094db40ec30"
+          "listed:43bf2b1c092cf094db40ec30",
+          "listed:ce225982091ecb2e6dcf765",
+          "listed:e45172f9818e3288fc942ce",
+          "listed:39a12fb9fbe25fd674234f4",
+          "listed:c88226589c05a40cb6ada20",
+          "listed:5f7265c7e38c06d752fe260"
         ],
         "formulaFileBlobUnchanged": true,
         "expansionBlobUnchanged": true,
-        "branchComparisonCheckedThrough": "6d5bc20d233d0be04bbb161b958ecc764cdaafe0"
+        "branchComparisonCheckedThrough": "ed6bdf0a59831e64a06a8dd84067116994644b22"
       },
       "latestValidatedMain": {
-        "commit": "6d5bc20d233d0be04bbb161b958ecc764cdaafe0",
-        "runId": 47734688956,
+        "commit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+        "runId": 47737599277,
         "conclusion": "success",
         "productionBuild": "success"
       },
       "currentMainWorkflow": {
-        "commit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
-        "runId": 47737599277,
+        "commit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+        "runId": 47738911528,
         "status": "in_progress",
         "conclusion": null
-      }
+      },
+      "mergeCommits": [
+        "f7a5b4812515f1601c2a66d332f66256e07622d9",
+        "ed6bdf0a59831e64a06a8dd84067116994644b22"
+      ]
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -53433,7 +53462,7 @@
     ],
     "newCandidates": 5,
     "eligibleCandidates": 5,
-    "mainSearchRegistered": 2,
+    "mainSearchRegistered": 7,
     "productionSearchVerified": 0,
     "mergedPr": 678,
     "mergedPrHead": "6ebd52a4553b476ba0a99d217ee4a5d817787a73",
@@ -53442,21 +53471,34 @@
       47731156750,
       47731156681
     ],
-    "pendingPr": 681,
-    "pendingPrHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
-    "pendingValidation": [
+    "pendingPr": null,
+    "pendingPrHead": null,
+    "pendingValidation": [],
+    "nextBrandKey": "비마이셀프",
+    "blockedSources": [
+      "비레디 네이버 브랜드관 및 갤러리아 토너 상세 조회 제한. HTTP 상태 미확인.",
+      "비랩·비레디 공개 사이트맵 조회 불가. HTTP 상태 미확인."
+    ],
+    "queueValidation": {
+      "count": 475,
+      "unchangedBrandSet": true,
+      "baseline": 475,
+      "mainCommit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+      "method": "직전 원장 main의 기본·공식 확장·판매처 파일 SHA를 대조. 추가 판매처 7행은 기존 비디비치·비레디로 정규화되어 대기열 브랜드 집합은 동일."
+    },
+    "mergedSearchPrs": [
       {
-        "id": 47737853248,
-        "name": "Qualification approval proposal",
-        "status": "in_progress",
-        "conclusion": null
+        "number": 678,
+        "count": 2,
+        "commit": "f7a5b4812515f1601c2a66d332f66256e07622d9"
       },
       {
-        "id": 47737853299,
-        "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
-      },
+        "number": 681,
+        "count": 5,
+        "commit": "ed6bdf0a59831e64a06a8dd84067116994644b22"
+      }
+    ],
+    "bereadyValidation": [
       {
         "id": 47737853253,
         "name": "Basic care approval contract review",
@@ -53468,19 +53510,25 @@
         "name": "Qualification evidence dry run",
         "status": "completed",
         "conclusion": "success"
+      },
+      {
+        "id": 47737853248,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47737853299,
+        "name": "Product and app regression checks",
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
-    "nextBrandKey": "비마이셀프",
-    "blockedSources": [
-      "비레디 네이버 브랜드관 및 갤러리아 토너 상세 조회 제한. HTTP 상태 미확인.",
-      "비랩·비레디 공개 사이트맵 조회 불가. HTTP 상태 미확인."
-    ],
-    "queueValidation": {
-      "count": 475,
-      "unchangedBrandSet": true,
-      "baseline": 475,
-      "mainCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
-      "method": "이전 main 기준 기본·공식 확장·판매처 파일 SHA 비교. 그 뒤 추가된 판매처 두 행은 기존 비디비치로 동일 브랜드."
+    "mergedHeadValidation": {
+      "commit": "ed6bdf0a59831e64a06a8dd84067116994644b22",
+      "runId": 47738911528,
+      "status": "in_progress",
+      "conclusion": null
     }
   }
 }
