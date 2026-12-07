@@ -21,21 +21,17 @@ export function reconcileBatches({main, batches, formulas, listings, fingerprint
   for (const id of [...groups.keys()].sort()) {
     const rows = groups.get(id);
     const sources = rows.map(x=>x.name).sort();
-    if (rows.some(x=>!equal(x.row,rows[0].row))) {
-      blocked.push({id,sources,reason:'different evidence for same ID; review all variants'});
-      continue;
-    }
     try {
       // Reuse the existing strict validator, including current identity and formula fingerprint.
-      const result = mergeEvidence({main:Object.hasOwn(main,id)?{[id]:main[id]}:{},batches:[{[id]:rows[0].row}],formulas,listings,fingerprint:hash});
-      if(result.added.length) accepted.push({[id]:rows[0].row});
+      const result = mergeEvidence({main:Object.hasOwn(main,id)?{[id]:main[id]}:{},batches:rows.map(x=>({[id]:x.row})),formulas,listings,fingerprint:hash});
+      if(result.added.length||result.updated.length) accepted.push({[id]:result.evidence[id]});
       else skipped.push({id,sources,reason:'already identical'});
     } catch(err) {
-      blocked.push({id,sources,reason:String(err.message)});
+      blocked.push({id,sources,reason:String(err.message),variants:structuredClone([...rows].sort((a,b)=>a.name.localeCompare(b.name)))});
     }
   }
   const merged = mergeEvidence({main,batches:accepted,formulas,listings,fingerprint:hash});
-  return {evidence:merged.evidence,added:merged.added,skipped,blocked,approvalEffect:'none'};
+  return {evidence:merged.evidence,added:merged.added,updated:merged.updated,addedFacts:merged.addedFacts,skipped,blocked,approvalEffect:'none'};
 }
 
 async function run() {
@@ -51,12 +47,12 @@ async function run() {
   const result=reconcileBatches({main,formulas,listings,batches});
   const scopeCheck=createRequire(import.meta.url)(resolve('src/utils/getAdultFacialScopeIssue.js'));
   const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
-  const before=evaluate(main),after=evaluate(result.evidence),targets=new Set(result.added);
+  const before=evaluate(main),after=evaluate(result.evidence),targets=new Set([...result.added,...result.updated]);
   if(!equal(before.filter(r=>!targets.has(r.lookupId)),after.filter(r=>!targets.has(r.lookupId)))) throw Error('Unrelated evaluation changed');
   const evaluation=after.filter(r=>targets.has(r.lookupId)).map(({lookupId,status,gaps})=>({lookupId,status,gaps}));
   if(evaluation.length!==targets.size) throw Error('Missing evaluation');
   const repeat=reconcileBatches({main:result.evidence,formulas,listings,batches});
-  if(repeat.added.length||!equal(repeat.evidence,result.evidence)) throw Error('Not idempotent');
+  if(repeat.added.length||repeat.updated.length||!equal(repeat.evidence,result.evidence)) throw Error('Not idempotent');
   console.log(JSON.stringify({...result,evaluation,mainCount:Object.keys(main).length,proposedCount:Object.keys(result.evidence).length},null,2));
   // A blocked record requires explicit review. Never write catalog or approval data here.
   if(result.blocked.length) process.exitCode=2;
