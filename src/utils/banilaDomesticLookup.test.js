@@ -1,4 +1,5 @@
 import { products } from "../data/products";
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
@@ -37,7 +38,8 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 12, false, [category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  const expectedFormula = id === "listed:0d6e653712c472052bb24c3c" ? publishedFormulas["lookup:banila:1321"] : null;
+  expect(readOfficialFormula(null, product)).toBe(expectedFormula);
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
