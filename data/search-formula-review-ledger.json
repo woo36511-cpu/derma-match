@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T14:43:58.131Z",
-  "catalogCommit": "22370a312c001bf28e34be9c28445427ce30db60",
-  "previousVerifiedFormulaRecords": 326,
-  "lastCheckedLookupId": "lookup:banila:885",
+  "updatedAt": "2026-12-07T15:57:32.277Z",
+  "catalogCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
+  "previousVerifiedFormulaRecords": 333,
+  "lastCheckedLookupId": "lookup:banobagi:195",
   "nextLookupIds": [
-    "lookup:banobagi:195"
+    "lookup:banobagi:201"
   ],
   "deferredLookupIds": [
     {
@@ -22664,42 +22664,72 @@
       "reason": "국내 공식몰에서 180g 성인 얼굴용 팩 겸용 클렌저의 정체성과 국내 판매는 확인했다. K-SALE과 Kurly Global에는 전체 전성분이 공개되어 있으나 국내 공식 판매처·책임판매업자 고시 또는 현행 국내 포장 원문임을 확인할 수 없어 국내 처방 검수 완료로 승격하지 않음.",
       "nextAction": "㈜에프앤코의 국내 180g 전체 전성분 고시, 국내 공식 판매처 상품정보 고시 또는 현행 국내 180g 포장 뒷면으로 동일 목록을 확인.",
       "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banobagi:195",
+      "name": "바노바기 알파 래디언스 글로우 세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceUrl": "https://www.banobagicosmetic.com/product/%EC%95%8C%ED%8C%8C-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC/195/",
+      "checkedAt": "2026-12-07T15:42:50.747Z",
+      "ingredients": [
+        "빙하수",
+        "정제수",
+        "글리세린",
+        "다이프로필렌글라이콜",
+        "1,2-헥산다이올",
+        "알파-알부틴",
+        "나이아신아마이드",
+        "프로판다이올",
+        "트로메타민",
+        "카보머",
+        "다이소듐이디티에이",
+        "베타인",
+        "하이알루로닉애씨드",
+        "에틸헥실글리세린"
+      ],
+      "hydrationSignal": true,
+      "evidenceUrl": "https://banobagicosmetic.com/product/%EC%95%8C%ED%8C%8C-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-4-%EC%8A%A4%ED%85%9D-%ED%82%A4%ED%8A%B8/275/category/82/display/1/",
+      "crossCheckUrl": "https://item.gmarket.co.kr/Item?goodscode=4172467995",
+      "market": "KR",
+      "version": "국내 공식 SKU 195 30ml, 공식 4 Step Kit의 제품별 전체 전성분 원문",
+      "status": "verified_official_identity_and_official_full_disclosure",
+      "publication": "merged_main",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/710",
+      "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
+      "recommendationApprovalEffect": "none",
+      "mergeCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987"
     }
   ],
   "counts": {
     "searchEligible": 8343,
-    "verifiedInMain": 332,
-    "pendingInMain": 8011,
+    "verifiedInMain": 333,
+    "pendingInMain": 8010,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "358206704ac6005172057bf4818dbbd1008286e8",
+  "catalogCountCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
   "lastBatch": {
     "previousBatchMerge": "22370a312c001bf28e34be9c28445427ce30db60",
-    "newVerified": 0,
+    "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 1,
-    "outOfScope": 3,
+    "unverified": 0,
+    "outOfScope": 0,
     "lookupIds": [
-      "lookup:banila:885",
-      "lookup:banila:917",
-      "lookup:banila:918",
-      "lookup:banila:966"
+      "lookup:banobagi:195"
     ],
     "reusedLookupIds": [],
-    "unconfirmedLookupIds": [
-      "lookup:banila:885"
+    "unconfirmedLookupIds": [],
+    "outOfScopeLookupIds": [],
+    "actualMerge": true,
+    "mergedThisBatch": 1,
+    "publication": "merged_main_after_full_ci_and_readonly_replay",
+    "prUrls": [
+      "https://github.com/woo36511-cpu/derma-match/pull/710"
     ],
-    "outOfScopeLookupIds": [
-      "lookup:banila:917",
-      "lookup:banila:918",
-      "lookup:banila:966"
+    "mergeCommits": [
+      "67945c7cd1e444b0bafc77946d31bde51bdb4987"
     ],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "ledger_only_no_formula_merge",
-    "prUrls": [],
-    "mergeCommits": [],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22707,10 +22737,26 @@
       "moisturizer"
     ],
     "ci": {
-      "latestMain": "22370a312c001bf28e34be9c28445427ce30db60",
-      "postMergeRunId": 47833012777,
-      "postMergeStatus": "completed",
-      "postMergeConclusion": "success"
+      "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
+      "pullRequestWorkflowRunIds": [
+        47857506472,
+        47857506592,
+        47857506519,
+        47857506474,
+        47857506688,
+        47857506500,
+        47857506426,
+        47857506586
+      ],
+      "pullRequestConclusions": "all_success",
+      "regressionRunId": 47857506426,
+      "regressionConclusion": "success",
+      "replayRunId": 47857506592,
+      "replayConclusion": "success",
+      "latestMain": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
+      "postMergeRunId": 47859790948,
+      "postMergeStatus": "in_progress",
+      "postMergeConclusion": null
     },
     "listedFormulaBridgeRecheck": {
       "supersededPr": 588,
@@ -22731,13 +22777,13 @@
       "postMergeRegressionRunId": 47731551528,
       "postMergeRegressionConclusion": "success"
     },
-    "remainingPending": 8011,
+    "remainingPending": 8010,
     "nextLookupIds": [
-      "lookup:banobagi:195"
+      "lookup:banobagi:201"
     ],
     "userActionRequired": false
   },
-  "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60",
+  "mergeCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -27615,19 +27661,19 @@
     }
   },
   "pendingPublication": {
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/705",
-    "prHead": "70c84afcdf203b5596432d38d2f515d9a847e1fc",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/710",
+    "prHead": "7dc74f954e9a6641816e8caeedbec9cbc1cd56ea",
     "lookupIds": [
-      "lookup:banila:688",
-      "lookup:banila:689"
+      "lookup:banobagi:195"
     ],
-    "regressionRunId": 47822997056,
-    "replayRunId": 47822996628,
-    "status": "merged_after_full_ci_readonly_replay_and_post_merge_ci",
-    "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60",
-    "mergedAt": "2026-12-07T13:42:47.958Z",
-    "postMergeRunId": 47833012777,
-    "postMergeConclusion": "success"
+    "regressionRunId": 47857506426,
+    "replayRunId": 47857506592,
+    "status": "merged_after_full_ci_and_readonly_replay_post_merge_ci_running",
+    "mergeCommit": "67945c7cd1e444b0bafc77946d31bde51bdb4987",
+    "mergedAt": "2026-12-07T15:57:32.277Z",
+    "postMergeRunId": 47859790948,
+    "postMergeStatus": "in_progress",
+    "postMergeConclusion": null
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -27662,8 +27708,8 @@
     },
     "serum": {
       "searchEligible": 2429,
-      "verifiedInMain": 76,
-      "pendingInMain": 2353
+      "verifiedInMain": 77,
+      "pendingInMain": 2352
     },
     "moisturizer": {
       "searchEligible": 2303,
