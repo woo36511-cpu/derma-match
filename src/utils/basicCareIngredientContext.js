@@ -64,18 +64,19 @@ export function matchesBasicCareCaution(x,pattern){
 // Investigation routing only. Unknown concentration stays unknown. No route
 // is a new eligibility rule or a statement of finished-product tolerability.
 export function contextualIngredientReview(ingredients,pattern,exposure="unknown"){
- return ingredients.filter(x=>pattern.test(x)||hasAdditionalFunctionalActive(x)).map(label=>{
+ return ingredients.filter(x=>matchesBasicCareSupport(x,pattern)||hasAdditionalFunctionalActive(x)).map(label=>{
   const name=labelName(label);
+  const canonical=basicCareInciAlias(label)??name;
   const explicit=label.normalize("NFKC").match(/\(([\d,.]+)\s*(ppm|ppb|ppt|%)\)\s*$/iu);
   const quantity=explicit?{value:Number(explicit[1].replace(/,/g,"")),unit:explicit[2].toLowerCase()}:null;
   const family=isExactPhenoxyethanol(label)?"distinct_preservative":
    hasAdditionalFunctionalActive(label)?"functional_active_review":
-   /^(?:에탄올|ethanol|변성알코올|alcohol denat\.?)$/iu.test(name)?"alcohol":
-   /향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질|장미꽃).*(?:오일|oil)/iu.test(name)?"fragrance_or_sensitization_signal":
-   /레티놀|레티날|retinoid|retinol|retinal|벤조일퍼옥사이드|하이드롤라이즈드해면|스피큘|spicule/iu.test(name)?"special_active":
-   /살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|파파인|브로멜라인|석시닉애씨드/iu.test(name)?"exfoliation_or_ph_review":
-   /아스코빅애씨드폴리펩타이드|3-O-에틸아스코빅애씨드/iu.test(name)?"vitamin_c_derivative_review":
-   /트라넥사믹|알파-알부틴|아스코빅애씨드/iu.test(name)?"functional_active_review":"other_caution_review";
+   /^(?:에탄올|ethanol|변성알코올|alcohol denat\.?)$/iu.test(canonical)?"alcohol":
+   /향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질|장미꽃).*(?:오일|oil)/iu.test(canonical)?"fragrance_or_sensitization_signal":
+   /레티놀|레티날|retinoid|retinol|retinal|벤조일퍼옥사이드|하이드롤라이즈드해면|스피큘|spicule/iu.test(canonical)?"special_active":
+   /살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|파파인|브로멜라인|석시닉애씨드/iu.test(canonical)?"exfoliation_or_ph_review":
+   /아스코빅애씨드폴리펩타이드|3-O-에틸아스코빅애씨드/iu.test(canonical)?"vitamin_c_derivative_review":
+   /트라넥사믹|알파-알부틴|아스코빅애씨드/iu.test(canonical)?"functional_active_review":"other_caution_review";
   return {label,name,family,quantity:Number.isFinite(quantity?.value)?quantity:null,exposure,
    needs:family==="distinct_preservative"?["ordinary_identity_and_product_review"]:
    ["individual_cautions","formulation_purpose","finished_product_context",...(family==="exfoliation_or_ph_review"?["concentration_and_ph"]:[])],
