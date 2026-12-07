@@ -267,3 +267,50 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261207 0953 supplemental role and retailer usage cannot bypass existing row and source gates',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,basic,batch]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','../../src/data/basicCareRecommendationApprovals.json','./supplemental-observations/20261207-0953-bioderma1272-avca265.json'].map(read));
+ const [toner,cream]=batch.rows;
+ const snapshot=structuredClone({main,formulas,approvals,basic,batch});
+ const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ for(const row of batch.rows){
+  const f=formulas[row.lookupId];
+  assert.ok(f);assert.equal(fingerprint(f),row.formulaHash);
+  assert.equal(f.sourceUrl,row.canonicalUrl);assert.equal(f.name,row.name);assert.equal(f.volume,row.volume);assert.equal(f.category,row.category);assert.equal(row.approvalEffect,'none');
+ }
+ const before=run(main),id=toner.lookupId;
+ assert.equal(main[id].formulaHash,toner.formulaHash);
+ assert.equal(main[id].facts.role,undefined,'already integrated; do not duplicate');
+ const {field,...newFact}=toner.newFact;
+ assert.equal(field,'role');assert.equal(newFact.sourceUrl,formulas[id].sourceUrl);
+ const candidate={...main[id],facts:{...main[id].facts,[field]:newFact}};
+ // Only test in memory. The current append-only reconciler must reject this replacement.
+ const blocked=reconcileBatches({main,formulas,listings,batches:[{name:'field-amendment-review-only',rows:{[id]:candidate}}]});
+ assert.deepEqual(blocked.added,[]);assert.equal(blocked.blocked.length,1);assert.deepEqual(blocked.evidence,main);
+ const after=run({...main,[id]:candidate});
+ const old=before.find(x=>x.lookupId===id),next=after.find(x=>x.lookupId===id);
+ assert.equal(old.status,'hold');assert.equal(next.status,'hold');
+ assert.ok(old.gaps.includes('official_basic_role_unconfirmed'));
+ assert.ok(!next.gaps.includes('official_basic_role_unconfirmed'));
+ assert.equal(next.draft,undefined);assert.equal(next.estimates.sensitivitySafe,false);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ // Negative fixture: actual retailer quote is kept on its real retailer URL, never passed off as canonical.
+ const cid=cream.lookupId;
+ assert.equal(main[cid],undefined,'already integrated; do not duplicate');
+ const original=before.find(x=>x.lookupId===cid);
+ assert.equal(original.status,'hold');
+ const invalidRow={lookupId:cid,formulaHash:cream.formulaHash,facts:{useDirections:{value:cream.quote,quote:cream.quote,sourceUrl:cream.sourceUrl,sourceType:cream.sourceType,checkedAt:cream.checkedAt,verification:'reviewed'}}};
+ assert.deepEqual(run({...main,[cid]:invalidRow}).find(x=>x.lookupId===cid),original);
+ assert.deepEqual({main,formulas,approvals,basic,batch},snapshot);
+ const counts=before.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+ const gaps=before.flatMap(x=>x.gaps??[]).reduce((a,x)=>(a[x]=(a[x]??0)+1,a),{});
+ const slotCounts=Object.values(formulas).reduce((a,x)=>(a[x.category]=(a[x.category]??0)+1,a),{});
+ console.log('SOURCE_SUPPLEMENT_0953 '+JSON.stringify({counts,gaps,slotCounts,role:{id,before:old.gaps,after:next.gaps},retailer:{id:cid,remaining:original.gaps},formalAdditions:0,approvalEffect:'none'}));
+});
