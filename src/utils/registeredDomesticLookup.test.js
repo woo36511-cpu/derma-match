@@ -26,6 +26,10 @@ test.each([
   ["listed:1864e8b3ef3f025e7b0a805", "toner", "120ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%84%9C%EC%9A%B8-%EC%84%B8%EB%9F%BC-%ED%86%A0%EB%8B%89-120ml/13/category/42/display/1/"],
   ["listed:28647c5a60cb250d066a3e6", "moisturizer", "40ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%84%9C%EC%9A%B8-3%EB%94%94-%EB%A6%AC%ED%80%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-40ml/12/category/42/display/1/"],
   ["listed:f3a76bec4a024257b123f71", "serum", "30ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%84%9C%EC%9A%B8-3%EB%94%94-%EC%95%B0%ED%94%8C-30ml/11/category/42/display/1/"],
+  ["listed:b17db50f82ed41b742dd7f6d", "serum", "100ml", "https://brmudkorea.com/product/detail.html?cate_no=1&display_group=2&product_no=273"],
+  ["listed:3e1a4a442dda2a5f604acf65", "moisturizer", "60ml", "https://brtc.co.kr/product/%EB%B9%84%EC%95%8C%ED%8B%B0%EC%94%A8-%EC%97%90%EB%B8%8C%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%80%B5-%EB%A9%80%ED%8B%B0-%ED%81%AC%EB%A6%BC-60ml/981/"],
+  ["listed:54af56481c1f5c894a33b800", "toner", "120ml", "https://brtc.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%86%A0%EB%84%88-120ml/920/category/206/display/1/"],
+  ["listed:f30f00e4cf5c176f2ade6c6b", "serum", "15ml", "https://brtc.co.kr/product/brtc-%EB%A9%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8c-20-%EC%95%B0%ED%94%8C-15ml/982/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
