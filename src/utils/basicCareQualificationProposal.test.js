@@ -16,6 +16,7 @@ import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLoo
 import {expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare,basicCareFormulaBlocker} from "./basicCareApprovedOptions";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
+import {relatedBasicCareApprovalConflict} from "./relatedBasicCareApprovalConflict";
 
 const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
 const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
@@ -42,18 +43,25 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
  // Report actual resolver-filtered candidates, not another name-based catalog estimate.
  const knownBlockers={};
+ const relatedBlocker=(id,f)=>relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:getRoutineLookupProduct(id),approvals,formulas});
  for(const x of result.needsEvidence){
   const id=x.lookupId,f=formulas[id],e=evidence[id];
   const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash:await fingerprint(f),evidence:e,alternate:alternateEvidence[id],now});
   const slot=x.category==="moisturizer"?"cream":x.category;
-  const reason=basicCareFormulaBlocker(f,slot)??expandedBasicCareKnownBlocker({slot,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
+  const reason=relatedBlocker(id,f)??basicCareFormulaBlocker(f,slot)??expandedBasicCareKnownBlocker({slot,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
   if(reason)knownBlockers[id]=reason;
  }
  const groups=buildPriorityQueue(result,formulas,12,knownBlockers);
  expect(groups.every(g=>g.pending===g.actionable+g.deferredCount&&g.next.every(x=>!knownBlockers[x.lookupId]))).toBe(true);
  const creams=groups.find(g=>g.category==="moisturizer");
- expect(creams.deferred.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===x.reason)).toBe(true);
- expect(creams.next.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===null)).toBe(true);
+ expect(creams.deferred.every(x=>knownBlockers[x.lookupId]===x.reason)).toBe(true);
+ expect(creams.next.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===null&&!relatedBlocker(x.lookupId,formulas[x.lookupId]))).toBe(true);
+ // The actual 500ml SKU must not jump the queue past its held 200ml sibling.
+ const relatedId="lookup:bioderma:1301";
+ if(result.needsEvidence.some(x=>x.lookupId===relatedId)&&relatedBlocker(relatedId,formulas[relatedId])){
+  expect(creams.deferred.find(x=>x.lookupId===relatedId)?.reason).toBe(relatedBlocker(relatedId,formulas[relatedId]));
+  expect(creams.next.some(x=>x.lookupId===relatedId)).toBe(false);
+ }
  const knownCases=["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"].filter(id=>result.needsEvidence.some(x=>x.lookupId===id));
  expect(knownCases.filter(id=>!knownBlockers[id])).toEqual([]);
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
