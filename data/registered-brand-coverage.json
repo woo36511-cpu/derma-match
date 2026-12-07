@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T00:49:39.505Z",
-  "baseCommit": "ea5725590401233db7809dd8abff640051c1c929",
+  "updatedAt": "2026-12-07T02:48:24.000Z",
+  "baseCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "비랩",
+  "nextBrandKey": "비마이셀프",
   "counts": {
     "queue": 475,
-    "brandsChecked": 196,
+    "brandsChecked": 198,
     "brandsFullyCovered": 0,
-    "newCandidates": 2,
-    "pendingPublication": 2
+    "newCandidates": 5,
+    "pendingPublication": 5
   },
   "brands": {
     "비오투름": {
@@ -2482,7 +2482,7 @@
         }
       ],
       "faceCareRecheck": {
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "httpStatus": 200,
         "lastPage": 1,
@@ -2494,7 +2494,10 @@
           "957"
         ],
         "status": "same_five_no_new_candidate",
-        "reconfirmedAt": "2026-12-06T08:14:27Z"
+        "reconfirmedAt": "2026-12-07T02:48:24.000Z",
+        "cleanserSourceUrl": "https://www.bioturm.co.kr/product/list.html?cate_no=116",
+        "cleanserLastPage": 1,
+        "cleanserListedRows": 2
       },
       "latestRevisit": {
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
@@ -52060,7 +52063,14 @@
           "source": "SSG 공개 개별 상세에서 120ml, 세안 후 얼굴 사용법, 국내 제조·책임판매업자와 판매 단품을 직접 확인.",
           "stockStatus": "domestic_detail_listed",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_stable_search_id"
+          "registration": "merged_main_verified",
+          "id": "listed:8fdbf271e8b7a62fdbad229e",
+          "pr": 678,
+          "mergeCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "production": {
+            "status": "pending_deployment"
+          }
         },
         {
           "name": "비디비치 블루 베리어 에센스 인 토너",
@@ -52074,7 +52084,14 @@
           "source": "신세계몰 공개 개별 상세에서 국내 200ml 토너 단품과 상품 ID를 직접 확인.",
           "stockStatus": "domestic_detail_listed",
           "discontinuedStatus": "not_observed",
-          "registration": "pending_stable_search_id"
+          "registration": "merged_main_verified",
+          "id": "listed:43bf2b1c092cf094db40ec30",
+          "pr": 678,
+          "mergeCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+          "formulaReviewHandoff": "ready_by_listed_id",
+          "production": {
+            "status": "pending_deployment"
+          }
         }
       ],
       "comparisonPending": [
@@ -52125,20 +52142,322 @@
       "unconfirmed": [
         "브랜드관 6개 범위와 공개 검색에서 추가 SKU가 달라 전체상품 마지막 범위는 미확인. 비디비치를 전수 완료로 집계하지 않음."
       ]
+    },
+    "비랩": {
+      "brand": "비랩",
+      "aliases": [
+        "B.LAB"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 Cleanser 4개에서 폼·오일 3개는 기존 ID 123/124/126, 125는 기존 클렌징 밤.",
+        "toner": "공식 Skin Care에서 율무 토너 145, 에센스 토너 패드 160 기존 등록 확인.",
+        "serum": "공식 Skin Care에서 지치·유자·로즈힙 146/147/148 기존 등록 확인.",
+        "moisturizer": "공식 애플 세라 크림 149 기존 등록 확인."
+      },
+      "sources": [
+        {
+          "url": "https://b-labskincare.com/product/shop.html",
+          "scope": "공식 전체상품",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "checkedAt": "2026-12-07",
+          "listedRows": 12
+        },
+        {
+          "url": "https://b-labskincare.com/category/cleanser/163/",
+          "scope": "공식 Cleanser",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "checkedAt": "2026-12-07",
+          "listedRows": 4
+        },
+        {
+          "url": "https://b-labskincare.com/category/skin-care/168/",
+          "scope": "공식 Skin Care",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "checkedAt": "2026-12-07",
+          "listedRows": 6
+        },
+        {
+          "url": "https://b-labskincare.com/product/list.html?cate_no=142",
+          "scope": "하위 Skin Care 별도 경로",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "checkedAt": "2026-12-07",
+          "listedRows": 6
+        },
+        {
+          "url": "https://www.b-labskincare.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed_lookup_error",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:blab:123",
+        "lookup:blab:124",
+        "lookup:blab:125",
+        "lookup:blab:126",
+        "lookup:blab:145",
+        "lookup:blab:146",
+        "lookup:blab:147",
+        "lookup:blab:148",
+        "lookup:blab:149",
+        "lookup:blab:160"
+      ],
+      "existingOutOfScope": [
+        {
+          "id": "lookup:blab:125",
+          "classification": "클렌징 밤",
+          "officialUrl": "https://b-labskincare.com/product/detail.html?cate_no=1&display_group=13&product_no=125",
+          "observation": "공식 확장 카탈로그의 기존 cleanser 행. 현재 코드의 검색 및 루틴 조회 필터에 이 유형의 제외 규칙이 없으며 동 ID를 유지했다. 운영 조회 표본은 미확인."
+        }
+      ],
+      "unconfirmed": [
+        "별도 국내 판매처 브랜드관 및 사이트맵 범위"
+      ],
+      "candidates": []
+    },
+    "비레디": {
+      "brand": "비레디",
+      "aliases": [
+        "B.READY",
+        "B:READY",
+        "바이비레디"
+      ],
+      "status": "partially_checked",
+      "checkedAt": "2026-12-07",
+      "categories": {
+        "cleanser": "공식 두 제품 중 원 샷 오일 폼은 기존 ID 유지. 시카페인 폼 150g은 아모레몰 단품 발견.",
+        "toner": "공식 250ml 단품 품절 확인. 아모레몰의 해당 판매 건은 판매종료 표시, 국내 단종 미확인.",
+        "serum": "공식 시카페인 리셋 세럼은 기존 올리브영 등록 동일 라인.",
+        "moisturizer": "공식 시카페인 크림 70ml, 아모레몰 얼굴용 올인원 로션 2종 150ml 발견. 트루톤 색조 로션은 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.brdy-official.com/product/list.html?cate_no=43",
+          "scope": "공식 전체상품 1페이지",
+          "status": "page_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.brdy-official.com/product/list.html?cate_no=43&page=2",
+          "scope": "공식 전체상품 2페이지·다음 없음",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "checkedAt": "2026-12-07",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "listedRows": 21
+        },
+        {
+          "url": "https://www.brdy-official.com/product/list.html?cate_no=48",
+          "scope": "공식 스킨케어 전체",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "checkedAt": "2026-12-07",
+          "pagesChecked": [
+            1
+          ],
+          "listedRows": 7
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/beready/all",
+          "scope": "아모레몰 전체 공개 화면",
+          "status": "partial_dynamic_list",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/beready",
+          "scope": "아모레몰 브랜드관 랭킹·신상품 및 상세 링크",
+          "status": "partial",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.brdy-official.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed_lookup_error",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/community/feed/detail?feedId=673ea1e884c509023cbf89c3",
+          "scope": "토너 과거 채널 판매종료 표시",
+          "status": "channel_sales_ended",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.galleria.co.kr/goods/initDetailGoods.action?goods_no=2312433279",
+          "scope": "토너 대체 국내 판매처 색인, 직접 상세 조회 실패",
+          "status": "unconfirmed_lookup_error",
+          "lastPage": null,
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=60520",
+          "scope": "비레디 시카페인 트러블리셋 클렌징폼",
+          "status": "detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07",
+          "sourceProductId": "60520"
+        },
+        {
+          "url": "https://www.brdy-official.com/product/detail.html?cate_no=48&display_group=1&product_no=32",
+          "scope": "비레디 시카페인 트러블 리셋 토너",
+          "status": "detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07",
+          "sourceProductId": "32"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=177770000185&onlineProdSn=60518",
+          "scope": "비레디 시카페인 트러블리셋 크림",
+          "status": "detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07",
+          "sourceProductId": "60518"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68698",
+          "scope": "비레디 오일캡처 올인원 로션",
+          "status": "detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07",
+          "sourceProductId": "68698"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=69531",
+          "scope": "비레디 하이드로 카밍 올인원 로션",
+          "status": "detail_checked",
+          "lastPage": null,
+          "checkedAt": "2026-12-07",
+          "sourceProductId": "69531"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:027395dfa0ab50e5d4bd2519",
+        "listed:1a16074985bead6f47152e53"
+      ],
+      "unconfirmed": [
+        "아모레몰 동적 전체상품의 마지막 페이지와 공식 네이버 브랜드관 및 사이트맵 범위 미확인",
+        "토너 아모레몰 판매 건 판매종료 확인. 제조사 품절 표시는 확인했고 국내 단종 공지는 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:ce225982091ecb2e6dcf765",
+          "name": "비레디 시카페인 트러블리셋 클렌징폼",
+          "brand": "비레디",
+          "brandAlias": "B.READY",
+          "category": "cleanser",
+          "volume": "150g",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=60520",
+          "sourceProductId": "60520",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_purchase_option_visible",
+          "discontinuedStatus": "unconfirmed",
+          "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
+          "formulaReviewHandoff": "after_main_merge",
+          "registration": "pending_ci",
+          "pr": 681,
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+        },
+        {
+          "id": "listed:e45172f9818e3288fc942ce",
+          "name": "비레디 시카페인 트러블 리셋 토너",
+          "brand": "비레디",
+          "brandAlias": "B.READY",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://www.brdy-official.com/product/detail.html?cate_no=48&display_group=1&product_no=32",
+          "sourceProductId": "32",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "manufacturer_sold_out_other_channel_sale_ended",
+          "discontinuedStatus": "unconfirmed",
+          "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
+          "formulaReviewHandoff": "after_main_merge",
+          "registration": "pending_ci",
+          "pr": 681,
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+        },
+        {
+          "id": "listed:39a12fb9fbe25fd674234f4",
+          "name": "비레디 시카페인 트러블리셋 크림",
+          "brand": "비레디",
+          "brandAlias": "B.READY",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=177770000185&onlineProdSn=60518",
+          "sourceProductId": "60518",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_purchase_option_visible",
+          "discontinuedStatus": "unconfirmed",
+          "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
+          "formulaReviewHandoff": "after_main_merge",
+          "registration": "pending_ci",
+          "pr": 681,
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+        },
+        {
+          "id": "listed:c88226589c05a40cb6ada20",
+          "name": "비레디 오일캡처 올인원 로션",
+          "brand": "비레디",
+          "brandAlias": "B.READY",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68698",
+          "sourceProductId": "68698",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_purchase_option_visible",
+          "discontinuedStatus": "unconfirmed",
+          "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
+          "formulaReviewHandoff": "after_main_merge",
+          "registration": "pending_ci",
+          "pr": 681,
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+        },
+        {
+          "id": "listed:5f7265c7e38c06d752fe260",
+          "name": "비레디 하이드로 카밍 올인원 로션",
+          "brand": "비레디",
+          "brandAlias": "B.READY",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=69531",
+          "sourceProductId": "69531",
+          "checkedAt": "2026-12-07",
+          "stockStatus": "domestic_purchase_option_visible",
+          "discontinuedStatus": "unconfirmed",
+          "photoEvidence": "동일 제품의 판매처 상품 이미지 확인",
+          "formulaReviewHandoff": "after_main_merge",
+          "registration": "pending_ci",
+          "pr": 681,
+          "prHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-07T00:49:21.771Z",
+    "checkedAt": "2026-12-07T02:48:24.000Z",
     "oldPendingPr": 666,
     "oldPendingPrStatus": "merged_main",
-    "mainCommit": "ea5725590401233db7809dd8abff640051c1c929",
-    "newlyMerged": 13,
-    "productionVerified": 1,
-    "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 661,
-    "newPrHead": "78de70d3f2ae22ceaf9a0cf0994db44cd1a24be2",
-    "newPrStatus": "merged_main",
-    "newlySubmitted": 11,
+    "mainCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+    "newlyMerged": 2,
+    "productionVerified": 0,
+    "deploymentStatus": "minimum_six_hours_pending",
+    "newPr": 681,
+    "newPrHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+    "newPrStatus": "pending_ci",
+    "newlySubmitted": 5,
     "latestReadyProductionCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
     "latestReadyProductionAt": "2026-12-07T00:38:56.726Z",
     "otherPendingPrs": [],
@@ -52165,7 +52484,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 13,
+    "nextProductionPending": 15,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -52210,7 +52529,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
     "aliasCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
-    "aliasCheckedAt": "2026-12-07T00:49:21.771Z",
+    "aliasCheckedAt": "2026-12-07T02:48:24.000Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -52237,7 +52556,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "ea5725590401233db7809dd8abff640051c1c929",
+    "latestUnpublishedMain": "f7a5b4812515f1601c2a66d332f66256e07622d9",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -52716,7 +53035,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
-    "productionSearchVerifiedThisRun": 1,
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "ea5725590401233db7809dd8abff640051c1c929",
       "runId": 47724806597,
@@ -52732,7 +53051,7 @@
       "rawSearchCatalogIdsAddedSinceProduction": 76,
       "operatingActiveFormulasMissing": 0
     },
-    "requestCreatedThisBatch": true,
+    "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-06T16:59:26Z",
       "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -52904,38 +53223,52 @@
       "requestCreatedThisBatch": false
     },
     "latestProductionCheck": {
-      "checkedAt": "2026-12-07T00:49:21.771Z",
+      "checkedAt": "2026-12-07T02:48:24.000Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
       "aliasCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
-      "productionDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
-      "productionCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
       "productionState": "READY",
-      "latestSeenMain": "ea5725590401233db7809dd8abff640051c1c929",
-      "slotStartedAt": "2026-12-06T19:15:00.000Z",
-      "status": "ready_alias_and_representative_ui_verified",
+      "latestSeenMain": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+      "slotStartedAt": "2026-12-07T01:15:00.000Z",
+      "status": "minimum_six_hours_pending",
       "nextEligibleAt": "2026-12-07T06:38:20.125Z",
+      "latestProductionRequestedAt": "2026-12-07T00:38:20.125Z",
       "oldQuotaFailureSupersededByReadyDeployment": true,
-      "productionSearchVerifiedThisRun": 1,
-      "requestCreatedThisBatch": true,
-      "mergedSearchPr": {
-        "number": 666,
-        "head": "db4540a15823a2f214b0e45f2a4f429d23326d78",
-        "mergeCommit": "ea5725590401233db7809dd8abff640051c1c929",
-        "regressionRunId": 47724038421,
-        "approvalRunId": 47724038433,
-        "conclusion": "success",
-        "build": "success"
+      "productionSearchVerifiedThisRun": 0,
+      "requestCreatedThisBatch": false,
+      "operatingVsMain": {
+        "newRetailIds": [
+          "listed:913eeaed9ca885844c33c",
+          "listed:7bf949b9e66fe4caee885",
+          "listed:51e3f0c2ca98ac552d9e0",
+          "listed:6297d78b437cb7664c27b",
+          "listed:bad94e9fe8f13de7e4c0e",
+          "listed:a45e8ea25fec932ba490b",
+          "listed:f163ab7fd2e6e969a7f9e",
+          "listed:22dddcffddb4d8f4ac16f",
+          "listed:012320c6bb56c7ad81d32",
+          "listed:1408912b782e4787efdc9",
+          "listed:b7f7af9b0c6eb1774e1e3",
+          "listed:e0965a5d85e6251d28a74",
+          "listed:6eba3a7f8ef2323a7c16a",
+          "listed:8fdbf271e8b7a62fdbad229e",
+          "listed:43bf2b1c092cf094db40ec30"
+        ],
+        "formulaFileBlobUnchanged": true,
+        "expansionBlobUnchanged": true,
+        "branchComparisonCheckedThrough": "6d5bc20d233d0be04bbb161b958ecc764cdaafe0"
       },
-      "postMergeProductionRecheck": {
-        "checkedAt": "2026-12-07T00:49:39.505Z",
-        "mainCommit": "ea5725590401233db7809dd8abff640051c1c929",
-        "mainWorkflowRunId": 47724806597,
-        "mainWorkflowStatus": "in_progress",
-        "pendingSearchRows": 13,
-        "requestSkippedReason": "current_04_15_kst_window_already_used_and_minimum_six_hour_interval",
-        "existingRequestDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
-        "nextEligibleAt": "2026-12-07T06:38:20.125Z"
+      "latestValidatedMain": {
+        "commit": "6d5bc20d233d0be04bbb161b958ecc764cdaafe0",
+        "runId": 47734688956,
+        "conclusion": "success",
+        "productionBuild": "success"
+      },
+      "currentMainWorkflow": {
+        "commit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+        "runId": 47737599277,
+        "status": "in_progress",
+        "conclusion": null
       }
     },
     "productionReactivation": {
@@ -53092,29 +53425,62 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "비디비치"
+      "비랩",
+      "비레디"
     ],
-    "revisitedBrands": [],
-    "newCandidates": 2,
-    "eligibleCandidates": 2,
-    "previouslyRecordedCandidates": 0,
-    "mainSearchRegistered": 13,
-    "productionSearchVerified": 1,
-    "registration": "two_confirmed_candidates_pending_next_small_pr",
-    "mergedPr": 666,
-    "mergedPrHead": "db4540a15823a2f214b0e45f2a4f429d23326d78",
-    "mergeCommit": "ea5725590401233db7809dd8abff640051c1c929",
+    "revisitedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 5,
+    "eligibleCandidates": 5,
+    "mainSearchRegistered": 2,
+    "productionSearchVerified": 0,
+    "mergedPr": 678,
+    "mergedPrHead": "6ebd52a4553b476ba0a99d217ee4a5d817787a73",
+    "mergeCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
     "validationRunIds": [
-      47724038421,
-      47724038433
+      47731156750,
+      47731156681
     ],
-    "productionDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
-    "productionCommit": "7f99191624f92a16b4d756fafe6a57264241be70",
-    "nextBrandKey": "비랩",
-    "blockedSources": [],
-    "notes": [
-      "비디비치 브랜드관 6개 범위와 추가 공개 검색 SKU가 달라 부분 확인으로 기록.",
-      "토너 2개는 직접 확인했지만 신규 PR 식별자·중복 대조를 다음 작은 묶음으로 인계."
-    ]
+    "pendingPr": 681,
+    "pendingPrHead": "620e19ac2c0052b9d37d51f67ce1c749eaedcf0e",
+    "pendingValidation": [
+      {
+        "id": 47737853248,
+        "name": "Qualification approval proposal",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 47737853299,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 47737853253,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47737853331,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "nextBrandKey": "비마이셀프",
+    "blockedSources": [
+      "비레디 네이버 브랜드관 및 갤러리아 토너 상세 조회 제한. HTTP 상태 미확인.",
+      "비랩·비레디 공개 사이트맵 조회 불가. HTTP 상태 미확인."
+    ],
+    "queueValidation": {
+      "count": 475,
+      "unchangedBrandSet": true,
+      "baseline": 475,
+      "mainCommit": "f7a5b4812515f1601c2a66d332f66256e07622d9",
+      "method": "이전 main 기준 기본·공식 확장·판매처 파일 SHA 비교. 그 뒤 추가된 판매처 두 행은 기존 비디비치로 동일 브랜드."
+    }
   }
 }
