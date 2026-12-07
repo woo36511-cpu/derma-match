@@ -775,4 +775,17 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, { ...product, volume: volume === "40ml" ? "50ml" : "40ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
-
+verifiedFixtureEach([
+  ["lookup:avene:3282770146394", "moisturizer", "50ml", 27, "TRIDECETH-6"],
+])("publishes the exact official formula for Korean Avene listing %s", (id, category, volume, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, volume, category, officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} ${volume}`, category)).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "40ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
