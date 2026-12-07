@@ -1,5 +1,7 @@
 import { isProductExperienceAvailable, loadProductExperienceFit } from "./productExperience";
 import { getSupabaseClient } from "./supabaseClient";
+import fs from "fs";
+import path from "path";
 
 jest.mock("./supabaseClient");
 
@@ -44,4 +46,11 @@ test("listed and lookup IDs share the existing fit query across live 20-24 chara
     listed23,
     listed24,
   ]);
+});
+
+
+test("database accepts every live listed ID length without rewriting existing records", () => {
+  const sql = fs.readFileSync(path.join(process.cwd(), "supabase/migrations/20261207185000_listed_product_experience_id_lengths.sql"), "utf8");
+  expect(sql).toContain("listed:[a-f0-9]{20,24}");
+  expect(sql).not.toMatch(/\b(update|delete|truncate)\b/i);
 });
