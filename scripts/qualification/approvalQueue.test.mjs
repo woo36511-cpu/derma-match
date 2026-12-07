@@ -23,3 +23,12 @@ test('prioritize fewer gaps within each slot, rotate brands within equal gaps',(
  assert.deepEqual(groups[0].blockedReasons,{fixture:1});
  assert.deepEqual(groups.map(g=>g.next.length),[3,1,1,1]);
 });
+
+test('known policy blockers are retained in a separate queue and cannot consume actionable slots',()=>{
+ const a={lookupId:'lookup:a:1',category:'cleanser',missing:['explicit_category_safety_review']};
+ const b={lookupId:'lookup:b:1',category:'cleanser',missing:['x','y']};
+ const formulas=Object.fromEntries([a,b].map(x=>[x.lookupId,{category:x.category,name:x.lookupId,sourceUrl:'https://example.com'}]));
+ const [g]=buildPriorityQueue({needsEvidence:[a,b],blocked:[],added:[]},formulas,1,{[a.lookupId]:'ingredient_caution'});
+ assert.equal(g.pending,2);assert.equal(g.actionable,1);assert.equal(g.deferredCount,1);assert.equal(g.reviewOnly,0);
+ assert.equal(g.deferred[0].lookupId,a.lookupId);assert.equal(g.next[0].lookupId,b.lookupId);
+});

@@ -13,6 +13,7 @@ import reviews from "../../scripts/qualification/basic-care-category-reviews.jso
 import {products} from "../data/products";
 import {getProductById} from "./productCatalog";
 import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
+import {expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
 
@@ -40,7 +41,18 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  for(const p of result.added){expect(after.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
  // Report actual resolver-filtered candidates, not another name-based catalog estimate.
- const groups=buildPriorityQueue(result,formulas);
+ const knownBlockers={};
+ for(const x of result.needsEvidence){
+  const id=x.lookupId,f=formulas[id],e=evidence[id];
+  const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash:await fingerprint(f),evidence:e,alternate:alternateEvidence[id],now});
+  const reason=expandedBasicCareKnownBlocker({slot:x.category,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
+  if(reason)knownBlockers[id]=reason;
+ }
+ const groups=buildPriorityQueue(result,formulas,12,knownBlockers);
+ expect(groups.every(g=>g.pending===g.actionable+g.deferredCount&&g.next.every(x=>!knownBlockers[x.lookupId]))).toBe(true);
+ for(const id of ["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"]){
+  if(result.needsEvidence.some(x=>x.lookupId===id))expect(knownBlockers[id]).toBeTruthy();
+ }
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
  result.priorityQueue=groups;
  // Count actual field grades from the shared contract, never convert partial

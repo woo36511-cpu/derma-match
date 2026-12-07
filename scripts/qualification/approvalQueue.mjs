@@ -13,12 +13,16 @@ export function approvalRegistryBlockers(prs){
  return blockers;
 }
 
-export function buildPriorityQueue(result,formulas,limit=12){
+export function buildPriorityQueue(result,formulas,limit=12,knownBlockers={}){
  return ['cleanser','toner','serum','moisturizer'].map(category=>{
   const pending=result.needsEvidence.filter(x=>x.category===category);
+  const actionable=pending.filter(x=>!knownBlockers[x.lookupId]);
+  const deferred=pending.filter(x=>knownBlockers[x.lookupId]).map(x=>({...x,name:formulas[x.lookupId].name,reason:knownBlockers[x.lookupId]}));
   const byGap=new Map(),missingCounts={};
   for(const x of pending){
    for(const field of x.missing)missingCounts[field]=(missingCounts[field]??0)+1;
+  }
+  for(const x of actionable){
    const count=x.missing.length,brand=x.lookupId.split(':')[1];
    if(!byGap.has(count))byGap.set(count,new Map());
    const brands=byGap.get(count);
@@ -34,7 +38,8 @@ export function buildPriorityQueue(result,formulas,limit=12){
   const blockedReasons={};
   for(const x of result.blocked)if(formulas[x.lookupId]?.category===category)blockedReasons[x.reason]=(blockedReasons[x.reason]??0)+1;
   return {category,pending:pending.length,added:result.added.filter(x=>formulas[x.lookupId].category===category).length,
-   reviewOnly:pending.filter(x=>x.missing.length===1&&x.missing[0]==='explicit_category_safety_review').length,
+   actionable:actionable.length,deferredCount:deferred.length,deferred,
+   reviewOnly:actionable.filter(x=>x.missing.length===1&&x.missing[0]==='explicit_category_safety_review').length,
    missingCounts,blockedReasons,next};
  });
 }
