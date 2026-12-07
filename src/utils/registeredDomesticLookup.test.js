@@ -30,6 +30,8 @@ test.each([
   ["listed:3e1a4a442dda2a5f604acf65", "moisturizer", "60ml", "https://brtc.co.kr/product/%EB%B9%84%EC%95%8C%ED%8B%B0%EC%94%A8-%EC%97%90%EB%B8%8C%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%80%B5-%EB%A9%80%ED%8B%B0-%ED%81%AC%EB%A6%BC-60ml/981/"],
   ["listed:54af56481c1f5c894a33b800", "toner", "120ml", "https://brtc.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%86%A0%EB%84%88-120ml/920/category/206/display/1/"],
   ["listed:f30f00e4cf5c176f2ade6c6b", "serum", "15ml", "https://brtc.co.kr/product/brtc-%EB%A9%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8c-20-%EC%95%B0%ED%94%8C-15ml/982/"],
+  ["listed:d370a4eb1f2a88479abe1ddc", "serum", "50ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000137833"],
+  ["listed:1bcec4c8a9edc162690ad9d9", "moisturizer", "100ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000215009"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
