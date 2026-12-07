@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: '22'
       - name: Check official and discovered product review inputs
-        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs scripts/catalog-resilience.test.mjs
+        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs scripts/catalog-resilience.test.mjs scripts/listedFormulaBridge.test.cjs
 
   react-regression:
     runs-on: ubuntu-latest
@@ -60,6 +60,8 @@ jobs:
           cache: npm
       - name: Install
         run: npm ci
+      - name: Check listed formula review and publication
+        run: node --test scripts/listedFormulaPipeline.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/publish-survey-formulas.test.mjs scripts/qualification/evaluate.test.mjs
       - name: Check database migration and account isolation
         run: npm run test:db
       - name: Check username authentication server

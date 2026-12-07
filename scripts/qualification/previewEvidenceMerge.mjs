@@ -1,3 +1,4 @@
+import { qualificationListings } from './qualificationListings.mjs';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { isDeepStrictEqual as equal } from 'node:util';
@@ -13,7 +14,7 @@ const snapshot=git('rev-parse','--verify',ref+'^{commit}');
 const read=(sha,name)=>JSON.parse(git('show',sha+':src/data/'+name+'.json'));
 const main=read(snapshot,'catalogQualificationEvidence');
 const formulas=read(snapshot,'verifiedRoutineFormulas');
-const listings=read(snapshot,'routineLookupExpansion');
+const listings=qualificationListings(read(snapshot,'routineLookupProducts'),read(snapshot,'routineLookupExpansion'),read(snapshot,'retailRoutineLookup'),read(snapshot,'listedFormulaSources'));
 const approvals=read(snapshot,'catalogRecommendationApprovals');
 for (const file of ['scripts/qualification/evaluate.mjs','src/utils/getAdultFacialScopeIssue.js']) {
   if (git('hash-object',resolve(root,file))!==git('rev-parse',snapshot+':'+file)) throw Error('Checkout differs from snapshot: '+file);

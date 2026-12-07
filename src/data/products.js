@@ -1,3 +1,5 @@
+import retailRoutineLookup from "./retailRoutineLookup.json";
+import listedFormulaSources from "./listedFormulaSources.json";
 import catalogExpansion from "./catalogExpansion.json";
 import catalogRecommendationApprovals from "./catalogRecommendationApprovals.json";
 import routineLookupExpansion from "./routineLookupExpansion.json";
@@ -8239,5 +8241,5 @@ export const products = [
   }
 },
   ...catalogExpansion,
-  ...qualifyCatalogProducts(catalogRecommendationApprovals, qualificationListings(routineLookupProducts, routineLookupExpansion), verifiedRoutineFormulas),
+  ...qualifyCatalogProducts(catalogRecommendationApprovals, qualificationListings(routineLookupProducts, routineLookupExpansion, retailRoutineLookup, listedFormulaSources), verifiedRoutineFormulas),
 ];
