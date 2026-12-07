@@ -48,7 +48,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
@@ -102,8 +102,10 @@ jobs:
             echo 'main changed; retry on next run'
             exit 0
           fi
-          if [[ -n "$(gh pr list --base main --state open --json headRefName --jq '.[] | select(.headRefName|startswith("automation/qualification-")) | .headRefName')" ]]; then
-            echo 'An approval proposal is already open'
+          gh pr list --base main --state open --limit 1000 --json number,files > "$RUNNER_TEMP/open-approval-prs.json"
+          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json")"
+          if [[ -n "$blockers" ]]; then
+            echo "Approval registry PR already open: $blockers"
             exit 0
           fi
           branch="automation/qualification-${GITHUB_SHA:0:12}"
@@ -148,8 +150,10 @@ jobs:
             echo 'main changed; retry on next run'
             exit 0
           fi
-          if [[ -n "$(gh pr list --base main --state open --json headRefName --jq '.[] | select(.headRefName|startswith("automation/qualification-")) | .headRefName')" ]]; then
-            echo 'An approval proposal is already open'
+          gh pr list --base main --state open --limit 1000 --json number,files > "$RUNNER_TEMP/open-approval-prs.json"
+          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json")"
+          if [[ -n "$blockers" ]]; then
+            echo "Approval registry PR already open: $blockers"
             exit 0
           fi
           branch="automation/qualification-basic-${GITHUB_SHA:0:12}"

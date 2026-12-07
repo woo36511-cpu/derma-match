@@ -1,6 +1,6 @@
 import {isExactPhenoxyethanol, contextualIngredientReview, cleansingInvestigationRoute} from "./basicCareIngredientContext";
 import {createHash} from "crypto";
-import {basicCareScopeBySlot,expandedBasicCareGate} from "./basicCareSlotPolicy";
+import {basicCareScopeBySlot,expandedBasicCareGate,expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare,canOfferBasicCare} from "./basicCareApprovedOptions";
 import {compareBasicCareRecommendations} from "./compareMoisturizerRecommendations";
 import formulas from "../data/verifiedRoutineFormulas.json";
@@ -150,4 +150,13 @@ test("real held products: context separates identities, concentrations and oil r
  }
  expect(cleansingInvestigationRoute({name:"클렌징 워터"})).toBe("micellar_water_role_review");
  expect(registry.records.some(x=>x.lookupId==="lookup:pevonia:697"&&x.status==="reviewed_basic")).toBe(false);
+});
+
+test("audit and actual policy distinguish generic format from known oil/water and preservative from alcohol",()=>{
+ const f=formulas["lookup:anua:330"];
+ expect(expandedBasicCareKnownBlocker({slot:"cleanser",formula:f})).toBeNull();
+ const g={name:"테스트 젤 클렌저",category:"cleanser",ingredients:["정제수","데실글루코사이드","페녹시에탄올"]};
+ expect(expandedBasicCareKnownBlocker({slot:"cleanser",formula:g})).toBeNull();
+ expect(expandedBasicCareKnownBlocker({slot:"cleanser",formula:{...g,ingredients:[...g.ingredients,"에탄올"]}})).toBe("ingredient_caution");
+ for(const name of ["클렌징 오일","클렌징 워터","센시비오 H2O"])expect(expandedBasicCareKnownBlocker({slot:"cleanser",formula:{...g,name}})).toBe("cleanser_format_outside_policy");
 });

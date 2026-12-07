@@ -25,6 +25,30 @@ const validDate=(value,now)=>{
  const d=Date.parse(typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)?value+"T00:00:00+09:00":value);
  return Number.isFinite(d)&&d<=now&&now-d<=90*86400000;
 };
+// Audit only: identify known blockers before spending time on missing evidence.
+// A null result is not approval; the real selector must still validate every gate.
+export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions}={}){
+ if(!["cleanser","toner","serum"].includes(slot))return null;
+ if(formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length)return "formula_or_category_invalid";
+ if(ordinaryNameExclusion.test(formula.name))return "special_use_name";
+ if(formula.ingredients.some(x=>matchesBasicCareCaution(x,cautionSignal)))return "ingredient_caution";
+ const o=evidence?.observations??{};
+ const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
+ if(specialClaim.test(claims))return "special_use_claim";
+ if(slot==="cleanser"){
+  const milk=/클렌징\s*밀크|cleansing\s*milk/iu.test(formula.name);
+  if((alternateCleanser.test(formula.name)&&!milk)||(milk&&/클렌징\s*오일|미셀라|클렌징\s*워터|리무버|cleansing\s*(oil|water)|micellar/iu.test(formula.name)))return "cleanser_format_outside_policy";
+  if(/\bH2O\b/iu.test(formula.name))return "cleanser_format_outside_policy";
+  if(!formula.ingredients.some(x=>rinseSurfactant.test(x)))return "rinse_surfactant_not_confirmed";
+  if(typeof directions==="string"&&directions.trim()&&noRinse.test(directions))return "no_rinse_use";
+  if(milk&&/1차\s*세안\s*(?:전용|후)|2차\s*세안\s*(?:필수|권장)|follow\s*with\s*a\s*second/iu.test(claims))return "second_cleanse_required";
+ }else{
+  if(formula.hydrationSignal!==true||!formula.ingredients.some(x=>humectant.test(cleanIngredient(x))))return "hydration_formula_support_missing";
+  if(typeof directions==="string"&&directions.trim()&&directionsRinse.test(directions))return "rinse_off_not_leave_on";
+ }
+ return null;
+}
+
 // Reviewed declaration does not substitute for identity, official usage, or a caution review.
 export function expandedBasicCareGate({slot,record,formula,evidence,directions,now=Date.now()}={}){
  if(!["cleanser","toner","serum"].includes(slot))return false;
