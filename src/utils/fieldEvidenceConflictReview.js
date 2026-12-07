@@ -10,12 +10,23 @@ function day(value){
  const time=Date.parse(value+"T00:00:00Z");
  return Number.isFinite(time)&&new Date(time).toISOString().slice(0,10)===value?time:null;
 }
+function kstCalendarDay(time){
+ return Number.isFinite(time)?Math.floor((time+9*60*60*1000)/86400000)*86400000:null;
+}
+function checkedCalendarDay(value){
+ if(typeof value!=="string")return null;
+ if(/^\d{4}-\d{2}-\d{2}$/.test(value))return day(value);
+ // An instant must specify its timezone before it can establish a Korean date.
+ if(!/^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/i.test(value))return null;
+ return kstCalendarDay(Date.parse(value));
+}
 function verifiedSourceDay(claim,now){
- // A fresh crawl is not a fresh product description. Only explicit reviewed
- // publication/revision dates on the source itself may break a tie.
+ // A fresh crawl is not a fresh product description. Compare explicit reviewed
+ // document revision dates on the Korean calendar, including early KST hours.
  const source=day(claim.sourceUpdatedOn);
- const checked=typeof claim.checkedAt==="string"?day(claim.checkedAt.slice(0,10)):null;
- return source!==null&&checked!==null&&source<=checked&&source<=now&&
+ const checked=checkedCalendarDay(claim.checkedAt);
+ const today=kstCalendarDay(now);
+ return source!==null&&checked!==null&&today!==null&&source<=checked&&source<=today&&
   claim.sourceDateVerified===true&&claim.sourceDateProofUrl===claim.sourceUrl&&
   nonempty(claim.sourceDateQuote)?source:null;
 }

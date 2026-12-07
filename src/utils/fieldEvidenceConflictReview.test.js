@@ -28,6 +28,14 @@ test("crawl dates, unverified dates, impossible dates and tied revision dates ca
  expect(run([dated(base,"2026-11-01"),{...dated(alt,"2026-12-06"),sourceDateProofUrl:base.sourceUrl}]).selected).toBeNull();
  expect(run([dated(base,"2026-12-06"),dated(alt,"2026-12-06")]).status).toBe("unresolved_equal_revision_date");
 });
+test("verified source dates use the domestic calendar instead of UTC crawl dates",()=>{
+ const previous=dated(base,"2026-12-06");
+ const sameKstDay=dated({...alt,checkedAt:"2026-12-06T21:00:00Z"},"2026-12-07");
+ expect(run([previous,sameKstDay])).toMatchObject({reason:"newer_verified_revision",selected:{value:"rich"}});
+ expect(run([previous,dated({...alt,checkedAt:"2026-12-07"},"2026-12-07")]).selected.value).toBe("rich");
+ expect(run([previous,dated({...alt,checkedAt:"2026-12-06T14:59:00Z"},"2026-12-07")]).selected).toBeNull();
+ expect(run([previous,dated({...alt,checkedAt:"2026-12-06T20:00:00"},"2026-12-07")]).selected).toBeNull();
+});
 test("formula conflict, required usage conflict and observation cannot authorize eligibility",()=>{
  expect(run([base,{...alt,identity:{...identity,observedIngredients:["향료"]}}]).status).toBe("identity_or_version_review_required");
  expect(run([base,{...base,identity:{...identity,observedIngredients:["향료"]}}]).status).toBe("identity_or_version_review_required");
