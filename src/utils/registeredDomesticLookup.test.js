@@ -44,6 +44,13 @@ test.each([
   ["listed:a9aab40ed5d299ca2f7f9328", "serum", "120ml", "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=18"],
   ["listed:20d005cb1e8a190fd238db7b", "serum", "50ml", "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16"],
   ["listed:c3b452caf07365fba14cb1a2", "moisturizer", "50ml", "https://jmer.co.kr/product/detail.html?cate_no=43&display_group=1&product_no=17"],
+  ["listed:01fcd9b731680a78c1024194", "serum", "30ml", "https://www.shaishaishai.kr/product/%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%83%B7-%EB%B9%84%ED%83%80-%EC%94%A8-%ED%86%A0%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/142/category/107/display/1/"],
+  ["listed:f47e5f60905bd9aadf2dbd9e", "toner", "200ml", "https://www.shaishaishai.kr/product/%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%83%B7-%EC%88%98%EB%B6%84-%EB%AF%B8%EB%B0%B1-%ED%86%A0%EB%84%88-200ml/153/category/107/display/1/"],
+  ["listed:09afcc0834036dab6aed0500", "cleanser", "150ml", "https://www.shaishaishai.kr/product/%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%B0%80%ED%82%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%84%A0-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/307/category/107/display/1/"],
+  ["listed:e4c0a4e19a73dab326b5986c", "moisturizer", "50ml", "https://www.shaishaishai.kr/product/%EC%95%8C%EB%A1%9C%EC%97%90-pdrn-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/226/category/107/display/1/"],
+  ["listed:120274d081f27744b043c0f5", "toner", "200ml", "https://www.shaishaishai.kr/product/%EC%95%8C%EB%A1%9C%EC%97%90-pdrn-%EC%BF%A8%EB%A7%81-%EC%84%B8%EB%B2%94-%ED%86%A0%EB%84%88-200ml/294/category/107/display/1/"],
+  ["listed:d63ecb9acc6a9210909ab72d", "cleanser", "150ml", "https://www.shaishaishai.kr/product/%EA%B7%B8%EB%A6%B0%ED%8C%8C%ED%8C%8C%EC%95%BC-ph-%EB%B0%B8%EB%9F%B0%EC%8A%A4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/66/category/109/display/1/"],
+  ["listed:5254f278f0c9ba468595d324", "cleanser", "150ml", "https://www.shaishaishai.kr/product/%EA%B7%B8%EB%A6%B0%ED%8C%8C%ED%8C%8C%EC%95%BC-%EB%B0%94%EB%94%94%EC%95%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%95%84%EB%A7%81-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/156/category/109/display/1/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
