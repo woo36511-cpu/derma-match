@@ -3,6 +3,12 @@ import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
+const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:6fe529bf9c0c46ecad2c29ef",
+  "listed:27aea88ce80ff59ed9f7a743",
+  "listed:20d005cb1e8a190fd238db7b",
+]);
+
 test.each([
   ["listed:913eeaed9ca885844c33c", "toner", "140ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224712"],
   ["listed:7bf949b9e66fe4caee885", "moisturizer", "50g", "https://www.coupang.com/vp/products/7737785771"],
@@ -59,7 +65,7 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
