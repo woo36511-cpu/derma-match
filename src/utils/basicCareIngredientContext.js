@@ -2,11 +2,55 @@
 // SCCS/1575/16 identifies phenoxyethanol as a distinct preservative.
 // https://pubmed.ncbi.nlm.nih.gov/27825833/
 const labelName=x=>typeof x==="string"?x.normalize("NFKC").trim().replace(/\s*\([\d,.]+\s*(?:ppm|ppb|ppt|%)\)\s*$/iu,"").trim():"";
+// Evaluation-only aliases; never rewrite label arrays or formula fingerprints.
+// Exact ingredient names, not fuzzy substring matches. Standard names reference:
+// https://kcia.or.kr/cid/search/ingd_list.php (Korean cosmetic ingredient dictionary).
+const inciAliases=new Map(Object.entries({
+ "glycerin":"글리세린","propanediol":"프로판다이올","butylene glycol":"부틸렌글라이콜",
+ "panthenol":"판테놀","betaine":"베타인","sodium hyaluronate":"소듐하이알루로네이트",
+ "squalane":"스쿠알란","cetearyl alcohol":"세테아릴알코올",
+ "caprylic/capric triglyceride":"카프릴릭/카프릭트라이글리세라이드",
+ "pentaerythrityl tetraethylhexanoate":"펜타에리스리틸테트라에틸헥사노에이트",
+ "hydrogenated poly(c6-14 olefin)":"하이드로제네이티드폴리(C6-14올레핀)",
+ "helianthus annuus (sunflower) seed oil":"해바라기씨오일","helianthus annuus seed oil":"해바라기씨오일",
+ "hydrogenated vegetable oil":"하이드로제네이티드식물성오일","mineral oil":"미네랄오일","paraffinum liquidum":"미네랄오일",
+ "sodium cocoyl glycinate":"소듐코코일글라이시네이트","sodium cocoyl isethionate":"소듐코코일이세티오네이트",
+ "sodium lauroyl glutamate":"소듐라우로일글루타메이트","sodium methyl cocoyl taurate":"소듐메틸코코일타우레이트",
+ "cocamidopropyl betaine":"코카미도프로필베타인","coco-betaine":"코코베타인","lauryl betaine":"라우릴베타인",
+ "decyl glucoside":"데실글루코사이드","coco-glucoside":"코코-글루코사이드","lauryl glucoside":"라우릴글루코사이드",
+ "alcohol":"에탄올","ethanol":"에탄올","alcohol denat.":"변성알코올","denatured alcohol":"변성알코올","ethyl alcohol":"에탄올",
+ "glycolic acid":"글라이콜릭애씨드","lactic acid":"락틱애씨드","mandelic acid":"만델릭애씨드","gluconolactone":"글루코노락톤",
+ "benzoyl peroxide":"벤조일퍼옥사이드","tranexamic acid":"트라넥사믹애씨드","alpha-arbutin":"알파-알부틴",
+ "ascorbic acid":"아스코빅애씨드","3-o-ethyl ascorbic acid":"3-O-에틸아스코빅애씨드","ascorbic acid polypeptide":"아스코빅애씨드폴리펩타이드",
+ "menthol":"멘톨","camphor":"캄파","papain":"파파인","bromelain":"브로멜라인","terpinen-4-ol":"4-터피네올",
+ "succinic acid":"석시닉애씨드","hydrolyzed sponge":"하이드롤라이즈드해면","t-butyl alcohol":"t-부틸알코올",
+ "citral":"시트랄","geraniol":"제라니올","eugenol":"유제놀","coumarin":"쿠마린",
+ "melaleuca alternifolia (tea tree) leaf oil":"티트리잎오일","melaleuca alternifolia leaf oil":"티트리잎오일",
+ "lavandula angustifolia (lavender) oil":"라벤더오일","lavandula angustifolia oil":"라벤더오일",
+ "rosmarinus officinalis (rosemary) leaf oil":"로즈마리잎오일","rosmarinus officinalis leaf oil":"로즈마리잎오일",
+ "mentha piperita (peppermint) oil":"페퍼민트오일","mentha piperita oil":"페퍼민트오일",
+ "citrus aurantium bergamia (bergamot) fruit oil":"베르가모트오일","citrus aurantium bergamia fruit oil":"베르가모트오일",
+ "citrus limon (lemon) peel oil":"레몬껍질오일","citrus limon peel oil":"레몬껍질오일",
+ "citrus aurantium dulcis (orange) peel oil":"오렌지껍질오일","citrus aurantium dulcis peel oil":"오렌지껍질오일",
+ "rosa damascena flower oil":"다마스크장미꽃오일"
+}));
+export function basicCareInciAlias(x){
+ const key=labelName(x).toLowerCase().replace(/\s+/gu," ");
+ return inciAliases.get(key)??null;
+}
+export function matchesBasicCareSupport(x,pattern){
+ // Preserve existing exact Korean support rules; only explicitly mapped
+ // INCI labels extend them. A mixture or unknown identity is not a match.
+ if(typeof x!=="string")return false;
+ const alias=basicCareInciAlias(x);
+ return pattern.test(x)||(alias!==null&&pattern.test(alias));
+}
+
 export function isExactPhenoxyethanol(x){
  return /^(?:페녹시에탄올|phenoxyethanol|2-phenoxyethanol)$/iu.test(labelName(x));
 }
 export function matchesBasicCareCaution(x,pattern){
- return !isExactPhenoxyethanol(x)&&pattern.test(x);
+ return !isExactPhenoxyethanol(x)&&matchesBasicCareSupport(x,pattern);
 }
 // Investigation routing only. Unknown concentration stays unknown. No route
 // is a new eligibility rule or a statement of finished-product tolerability.

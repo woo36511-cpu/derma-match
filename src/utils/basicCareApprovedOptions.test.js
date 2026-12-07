@@ -1,3 +1,4 @@
+import {basicCareInciAlias,matchesBasicCareCaution,matchesBasicCareSupport} from "./basicCareIngredientContext";
 import {createHash} from "crypto";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import formulas from "../data/verifiedRoutineFormulas.json";
@@ -100,4 +101,25 @@ test("cream queue uses identical formula-only gates, without converting a missin
  expect(basicCareFormulaBlocker({...f,ingredients:["정제수","글리세린"]},"cream")).toBe("emollient_support_missing");
  expect(basicCareFormulaBlocker({...f,ingredients:["정제수",""]},"cream")).toBe("formula_ingredients_invalid");
  for(const id of ["lookup:aestura:1117","lookup:bioderma:1474"])expect(basicCareFormulaBlocker(formulas[id],"cream")).toBeNull();
+});
+
+test("INCI support uses exact aliases, not fuzzy name matching; original formula stays unchanged",async()=>{
+ const ids=["lookup:avene:3282770138801","lookup:avene:3282770144130","lookup:avene:3282770146394"];
+ const snapshots=ids.map(id=>JSON.stringify(formulas[id]));
+ const hashes=await Promise.all(ids.map(id=>fingerprint(formulas[id])));
+ expect(basicCareFormulaBlocker(formulas[ids[0]],"cream")).toBeNull();
+ for(const id of ids.slice(1))expect(basicCareFormulaBlocker(formulas[id],"cream")).toBe("ingredient_caution");
+ expect(ids.map(id=>JSON.stringify(formulas[id]))).toEqual(snapshots);
+ expect(await Promise.all(ids.map(id=>fingerprint(formulas[id])))).toEqual(hashes);
+ expect(basicCareInciAlias("GLYCERIN")).toBe("글리세린");
+ expect(basicCareInciAlias("CETEARYL ALCOHOL")).toBe("세테아릴알코올");
+ expect(basicCareInciAlias("SQUALENE")).toBeNull();
+ expect(basicCareInciAlias("GLYCERIN/OTHER INGREDIENT")).toBeNull();
+ expect(matchesBasicCareSupport("SODIUM COCOYL ISETHIONATE",/코코일/u)).toBe(true);
+ expect(matchesBasicCareSupport("GLYCERIN/OTHER",/^글리세린$/u)).toBe(false);
+ for(const x of ["ALCOHOL","ETHANOL","ALCOHOL DENAT.","GLYCOLIC ACID","TRANEXAMIC ACID","LAVANDULA ANGUSTIFOLIA OIL"])
+  expect(matchesBasicCareCaution(x,/에탄올|변성알코올|글라이콜릭애씨드|트라넥사믹애씨드|라벤더오일/iu)).toBe(true);
+ expect(matchesBasicCareCaution("CETEARYL ALCOHOL",/에탄올|변성알코올/iu)).toBe(false);
+ expect(matchesBasicCareCaution("PHENOXYETHANOL",/ethanol|에탄올/iu)).toBe(false);
+ expect(registry.records.some(x=>ids.includes(x.lookupId)&&x.status==="reviewed_basic")).toBe(false);
 });

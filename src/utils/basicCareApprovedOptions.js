@@ -1,4 +1,4 @@
-import {matchesBasicCareCaution} from "./basicCareIngredientContext";
+import {matchesBasicCareCaution,matchesBasicCareSupport} from "./basicCareIngredientContext";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
@@ -35,8 +35,8 @@ export function basicCareFormulaBlocker(formula,slot){
  if(formula.ingredients.some(x=>matchesBasicCareCaution(x,caution)))return "ingredient_caution";
  if(slot==="cream"){
   if(formula.hydrationSignal!==true)return "hydration_formula_support_missing";
-  if(!formula.ingredients.some(x=>humectant.test(x)))return "humectant_support_missing";
-  if(!formula.ingredients.some(x=>emollient.test(x)))return "emollient_support_missing";
+  if(!formula.ingredients.some(x=>matchesBasicCareSupport(x,humectant)))return "humectant_support_missing";
+  if(!formula.ingredients.some(x=>matchesBasicCareSupport(x,emollient)))return "emollient_support_missing";
  }
  return null;
 }
