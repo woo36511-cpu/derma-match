@@ -93,10 +93,10 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const directions=fact('useDirections');
   if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
   if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,evidence:{...e,facts:resolvedFacts.facts,observations:resolvedFacts.observations},directions,now}))continue;
-  const officialFinish=fact('texture'),descriptor=resolvedFacts.graded.descriptive.texture;
-  const verifiedFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)&&descriptor?.value===officialFinish&&['A','B'].includes(descriptor.tier)&&['canonical_record','declared_formula_match'].includes(descriptor.link);
-  const manufacturerFinish=verifiedFinish?officialFinish:null;
-  const comparisonEvidence={descriptive:verifiedFinish?{texture:descriptor}:{},conflicts:resolvedFacts.graded.conflicts};
+  const descriptor=resolvedFacts.comparison?.descriptive.texture;
+  const verifiedFinish=slot!=='cleanser'&&['light','medium','rich'].includes(descriptor?.value)&&['A','B'].includes(descriptor.tier)&&['canonical_record','declared_formula_match'].includes(descriptor.link);
+  const manufacturerFinish=verifiedFinish?descriptor.value:null;
+  const comparisonEvidence={descriptive:verifiedFinish?{texture:descriptor}:{},conflicts:resolvedFacts.comparison?.conflicts??resolvedFacts.graded.conflicts};
   const evidenceGrades=Object.fromEntries(Object.entries(resolvedFacts.graded.fields).map(([key,values])=>[key,[...new Set(values.map(x=>x.tier))]]));
   results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,
    formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});

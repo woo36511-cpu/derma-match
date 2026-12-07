@@ -12,7 +12,7 @@ const specialClaim=/\b(?:AHA|BHA|PHA|LHA)\b|각질\s*제거|필링|스크럽|딥
 export async function proposeBasicCareApprovals({registry,formulas,evidenceById,strictApprovals=[],categoryReviews={},alternateEvidenceById={},occupiedCheck,select,experienceCheck,now=Date.now()}){
  if(!Array.isArray(registry?.records)||typeof occupiedCheck!=='function'||typeof select!=='function'||typeof experienceCheck!=='function')throw Error('Runtime identity, selector and experience checks required');
  const records=registry.records, seen=new Set([...records,...strictApprovals].map(x=>x.lookupId));
- const added=[],blocked=[],needsEvidence=[];
+ const added=[],blocked=[],needsEvidence=[],comparisonReviews=[];
  const byId=new Map(records.map(x=>[x.lookupId,x]));
  if(byId.size!==records.length)throw Error('Duplicate basic approval ID');
  for(const id of Object.keys(formulas).sort()){
@@ -43,7 +43,11 @@ export async function proposeBasicCareApprovals({registry,formulas,evidenceById,
   const selected=trial.find(x=>x.id===id&&x.formulaHash===hash&&x.hydrationLevel===null&&x.texture===null&&x.tolerability==='unconfirmed'&&x.sensitivitySafe===false);
   if(!selected){stop('runtime_eligibility_rejected');continue;}
   if(!await experienceCheck(selected,f)){stop('experience_identity_rejected');continue;}
+  // Diagnostic only, after both existing gates. Never persist it in an approval.
+  const comparison=resolvedFacts.comparison;
+  comparisonReviews.push({lookupId:id,formulaHash:hash,status:comparison?.status??"no_comparable_description",reason:comparison?.reason??null,
+   texture:f.category==="cleanser"?null:comparison?.descriptive.texture?.value??null});
   added.push(candidate);seen.add(id);
  }
- return {added,blocked,needsEvidence,registry:{...registry,records:[...records,...added]},approvalEffect:'proposal_only',productionEffect:'none'};
+ return {added,blocked,needsEvidence,comparisonReviews,registry:{...registry,records:[...records,...added]},approvalEffect:'proposal_only',productionEffect:'none'};
 }
