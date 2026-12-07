@@ -1,3 +1,4 @@
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 import { products } from "../data/products";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
@@ -16,7 +17,8 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 12, false, ["sunscreen"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  const expectedFormula = id === "listed:19ded56a7521e3868cb1b574" ? publishedFormulas["lookup:mediheal:957"] : null;
+  expect(readOfficialFormula(null, product)).toBe(expectedFormula);
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
