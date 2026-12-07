@@ -1,0 +1,35 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createRequire} from 'node:module';
+import {evaluateBatch,fingerprint} from './evaluate.mjs';
+import {qualificationListings} from './qualificationListings.mjs';
+import {reconcileBatches} from './reconcileBatches.mjs';
+test('independent Atoderm 500ml hydration role preserves every other field and evaluation',async()=>{
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(read));
+ const rows=JSON.parse(await readFile(new URL('./evidence-batches/atoderm1301-role-20261208-0250.json',import.meta.url),'utf8'));
+ const supplemental=JSON.parse(await readFile(new URL('./supplemental-observations/20261208-0250-four-slots.json',import.meta.url),'utf8'));
+ const id='lookup:bioderma:1301';
+ assert.equal(fingerprint(formulas[id]),rows[id].formulaHash);
+ assert.equal(formulas[id].volume,'500ml');
+ for(const row of supplemental.rows){assert.equal(fingerprint(formulas[row.lookupId]),row.formulaHash);assert.equal(row.approvalEffect,'none');assert.equal(Object.hasOwn(row,'facts'),false);}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const snapshot=JSON.stringify({main,formulas,approvals});
+ const batches=[{name:'atoderm-1301-role',rows}];
+ const result=reconcileBatches({main,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[]);assert.deepEqual(result.updated,[id]);assert.deepEqual(result.addedFacts,[{id,field:'role'}]);
+ assert.equal(result.approvalEffect,'none');assert.deepEqual(result.evidence[id].observations,main[id].observations);
+ for(const [key,val] of Object.entries(main[id].facts))assert.deepEqual(result.evidence[id].facts[key],val);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence),prior=before.find(x=>x.lookupId===id),target=after.find(x=>x.lookupId===id);
+ assert.equal(prior.status,'hold');assert.equal(target.status,'hold');
+ assert.ok(prior.gaps.includes('official_basic_role_unconfirmed'));assert.deepEqual(target.gaps,prior.gaps.filter(g=>g!=='official_basic_role_unconfirmed'));
+ assert.ok(target.gaps.includes('tolerability_review_incomplete'));assert.equal(target.draft,undefined);assert.equal(target.estimates.sensitivitySafe,false);
+ assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.equal(JSON.stringify({main,formulas,approvals}),snapshot);
+ console.log('ATODERM_1301_ROLE_REVIEW '+JSON.stringify({id,priorGaps:prior.gaps,afterGaps:target.gaps,status:target.status,approvalEffect:'none'}));
+});

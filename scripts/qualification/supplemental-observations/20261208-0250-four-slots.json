@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-12-08",
+  "baseSha": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
+  "sourceClass": "research_only_not_approval_facts",
+  "rows": [
+    {
+      "lookupId": "lookup:anua:463",
+      "formulaHash": "a2ad8e58e8d9d9167b7e1f8bf908ff485f5074e1aaf8a779c4bf61b6e6d6393b",
+      "category": "cleanser",
+      "url": "https://anua.kr/product/detail.html?product_no=463",
+      "alternateUrl": "https://m.anua.kr/product/detail.html?cate_no=93&product_no=463",
+      "observation": "동일 상품번호 150ml 공식 변형 페이지에 거품 세안 후 미온수 헹굼 및 눈·입가 제외 1분 팩 사용법 표시. 하지만 기존 검수 1,2-헥산다이올과 변형 페이지 1,2-산다이올 표기가 다르고 기존 농도 표기도 일부 없음. 동일 처방 자동 인정 금지.",
+      "status": "identity_review_pending",
+      "access": "정확 원 URL 접근 실패; 같은 상품번호 모바일 변형 검색 자료 확인",
+      "remaining": "현행 정확 표기·처방은 전성분 검수 작업에 인계; 일반 세안/팩 범위와 내약성 미확인",
+      "contact": "1688-9407",
+      "approvalEffect": "none"
+    },
+    {
+      "lookupId": "lookup:roundlab:230",
+      "formulaHash": "acf4bd1f86bb8768c7718a097b3d913ed936c0dab2a0abcb5b1b1ad07746a9ef",
+      "category": "serum",
+      "url": "https://m.roundlab.co.kr/product/%EC%95%BD%EC%BD%A9-%ED%8C%90%ED%85%8C%EB%86%80-%EC%95%B0%ED%94%8C-50ml/230/",
+      "linkedImage": "https://gi.esmplus.com/roundlab/LOCAL/PA/LA_PA/LA_PA_03.jpg",
+      "observation": "공식 상세 50ml에 연결된 이미지에서 피부 자극 테스트 완료 홍보 표시 확인. 시험 종류·대상·조건·수치·척도 및 현행 처방 연결은 이미지 해상도상 확인 불가. 제형 강도나 민감성 적합으로 해석하지 않음.",
+      "failedUrl": "https://gi.esmplus.com/roundlab/LOCAL/PA/LA_PA/LA_PA_02.gif",
+      "status": "supplemental_only",
+      "remaining": "읽을 수 있는 공식 상품고시 및 시험 원문/시료 버전, 명시적 얼굴 사용법·보습 역할·개별 안전 검토",
+      "contact": "070-7717-0675",
+      "approvalEffect": "none"
+    }
+  ],
+  "queueReview": [
+    {
+      "lookupId": "lookup:numbuzin:183",
+      "formulaHash": "9c34c6194c8c3d2e4af233082a8fd8d3b9856788d5f4d1e134a6c39000523925",
+      "category": "toner",
+      "url": "https://numbuzin.com/product/3%EB%B2%88-%EB%B3%B4%EB%93%A4%EB%B3%B4%EB%93%A4-%ED%8D%BC%EC%8A%A4%ED%8A%B8%EA%B2%B0-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-200ml/183/category/57/display/1/",
+      "status": "duplicate_not_counted",
+      "remaining": "기존 사용법·기능성 표시 중복; 코직애씨드 등 주의 검토 및 현행 시험/명시적 얼굴 용도·보습 역할 미확인"
+    },
+    {
+      "lookupId": "lookup:bioderma:1301",
+      "formulaHash": "ace64745a0f655d90c6a8f580c6abcbd32e7a39c5d6a1f56710d879999b359bf",
+      "category": "moisturizer",
+      "url": "https://naosmall.kr/product/detail.html?product_no=1301",
+      "status": "independent_role_fact_only",
+      "identity": "공식 500ml 고시, 기존 24개 순서 일치; 제조 로트 미확인",
+      "remaining": "보습 역할 표시만 추가; 저자극 보장·내약성·제형/적합도 점수 미산정; 다른 용량/기존 보류 유지"
+    }
+  ],
+  "counts": {
+    "reviewedProducts": 4,
+    "newEvaluatorFields": 1,
+    "supplementalProducts": 2,
+    "duplicateProducts": 1,
+    "proposedApprovals": 0
+  },
+  "sourceQueueBaseline": {
+    "head": "07893f42481f5344caf666a812d02f5222307bc2",
+    "run": 47870881530,
+    "needsEvidence": 143,
+    "cleanser": 52,
+    "toner": 16,
+    "serum": 33,
+    "moisturizer": 42,
+    "existingBasic": 3,
+    "added": 0
+  },
+  "inquirySent": false
+}
