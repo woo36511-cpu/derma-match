@@ -347,5 +347,47 @@
       "actual_browser_loading"
     ],
     "browserAttemptEvidence": "Local Chromium normal navigation returned net::ERR_BLOCKED_BY_ADMINISTRATOR; not an origin-server rejection or broken-photo finding."
+  },
+  "lookup:sidmool:219": {
+    "status": "visual_verified",
+    "identity": {
+      "brand": "시드물",
+      "name": "시드물 민중기 EGF 앰플",
+      "volume": "11ml",
+      "listingUrl": null,
+      "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=219",
+      "id": "lookup:sidmool:219"
+    },
+    "image": "https://image.makewebeasy.net/makeweb/0/S3M3eCgZP/SIDMOOL/JM1452_10.jpg",
+    "sha256": null,
+    "sourceName": "테스터코리아 (Kmall export)",
+    "sourcePage": "https://www.testerkorea.net/product/36004-47184/sidmool-min-jung-gi-egf-ampoule-11ml",
+    "directImageReviewed": true,
+    "variantVerified": true,
+    "singleProductVerified": true,
+    "advertisingTextFreeVerified": true,
+    "visualEvidence": "2026-12-07 directly opened exact 600x600 image linked from retailer product detail (image link 7). One amber dropper bottle with gold label MIN JUNG GI E.G.F AMPOULE SIDMOOL, no person, added advertising or other product. Retailer explicitly names SIDMOOL Min Jung Gi EGF Ampoule 11ml and 시드물 민중기 EGF 앰플 11ml; official SKU 219 confirms same name and volume. Volume not legible on bottle; current official packaging image not exposed by reader; identity based on actual product label and both exact product pages, not a claim of visually identical packaging version.",
+    "reviewedAt": "2026-12-07",
+    "volumeEvidence": "https://www.sidmool.com/shop/shopdetail.html?branduid=219; retailer page title and detail confirm 11ml",
+    "rightsStatus": "unverified",
+    "rightsConfirmed": false,
+    "sourceTermsEvidence": "Retailer page footer displays copyright notice; no affirmative reuse license established. Public product page and linked image opened normally; no automated access approval claimed.",
+    "binaryHashVerified": false,
+    "productionBrowserVerified": false,
+    "previewBrowserVerified": false,
+    "photoVisualDefect": {
+      "status": "verified_unsuitable",
+      "sources": [
+        "https://www.sidmool.com/shopimages/sidmool/all_og__20250115171711phpSXZVAC.jpg"
+      ],
+      "checks": [
+        {
+          "source": "https://www.sidmool.com/shopimages/sidmool/all_og__20250115171711phpSXZVAC.jpg",
+          "reason": "brand_logo_not_product",
+          "visualEvidence": "Directly opened exact current map URL: white background THE ORIGIN OF SKIN SIDMOOL text and leaf logo only; no product container. Raw ID and main photo map verified, no bundled override. Staging must recheck actual effective identity and fallbacks.",
+          "reviewedAt": "2026-12-07"
+        }
+      ]
+    }
   }
 }
