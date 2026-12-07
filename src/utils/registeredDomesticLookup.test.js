@@ -32,6 +32,10 @@ test.each([
   ["listed:f30f00e4cf5c176f2ade6c6b", "serum", "15ml", "https://brtc.co.kr/product/brtc-%EB%A9%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8c-20-%EC%95%B0%ED%94%8C-15ml/982/"],
   ["listed:d370a4eb1f2a88479abe1ddc", "serum", "50ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000137833"],
   ["listed:1bcec4c8a9edc162690ad9d9", "moisturizer", "100ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000215009"],
+  ["listed:99b66fed3599a272f04f3a29", "toner", "200ml", "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000000931"],
+  ["listed:faa1c154bd2ba161e671301a", "serum", "40ml", "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000000930"],
+  ["listed:9411269106dfa9d09978c49f", "serum", "30ml", "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000001598"],
+  ["listed:1d5a48f8d0be2ef49a115fee", "cleanser", "200ml", "https://www.lgcaremall.com/product/detail/A50019246"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
