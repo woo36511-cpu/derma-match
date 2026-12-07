@@ -2,10 +2,6 @@
 import {createHash} from "crypto";
 import {serialize,deserialize} from "v8";
 
-// Jest VM does not expose Node structuredClone even in its node environment.
-const nativeClone=globalThis.structuredClone;
-beforeAll(()=>{if(!nativeClone)globalThis.structuredClone=value=>deserialize(serialize(value));});
-afterAll(()=>{if(!nativeClone)delete globalThis.structuredClone;});
 import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
 import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
 import {qualificationListings} from "../../scripts/qualification/qualificationListings.mjs";
@@ -19,6 +15,11 @@ import approvals from "../data/catalogRecommendationApprovals.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import batch from "../../scripts/qualification/evidence-batches/avene48763-20261207-1850.json";
 import supplement from "../../scripts/qualification/supplemental-observations/20261207-1850-banila-skin1004-cosrx.json";
+// Jest VM does not expose Node structuredClone even in its node environment.
+const nativeClone=globalThis.structuredClone;
+beforeAll(()=>{if(!nativeClone)globalThis.structuredClone=value=>deserialize(serialize(value));});
+afterAll(()=>{if(!nativeClone)delete globalThis.structuredClone;});
+
 test("exact independently reviewed Avene facial-use evidence does not promote special-care product",()=>{
  const id="lookup:avene:3282770148763";
  const listings=qualificationListings(base,expansion,retail,sources);
