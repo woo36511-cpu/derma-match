@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:46:09Z",
-  "baseCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+  "updatedAt": "2026-12-07T20:14:33.326Z",
+  "baseCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "생블랑쉬",
+  "nextBrandKey": "샤르드",
   "counts": {
     "queue": 475,
-    "brandsChecked": 213,
+    "brandsChecked": 214,
     "brandsFullyCovered": 5,
-    "newCandidates": 5,
-    "pendingPublication": 5
+    "newCandidates": 0,
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -53955,10 +53955,11 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 716,
           "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_separate_formula_review",
+          "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232"
         },
         {
           "id": "listed:27aea88ce80ff59ed9f7a743",
@@ -53973,10 +53974,11 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 716,
           "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_separate_formula_review",
+          "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232"
         },
         {
           "id": "listed:a9aab40ed5d299ca2f7f9328",
@@ -53991,10 +53993,11 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 716,
           "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_separate_formula_review",
+          "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232"
         },
         {
           "id": "listed:20d005cb1e8a190fd238db7b",
@@ -54009,10 +54012,11 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 716,
           "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_separate_formula_review",
+          "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232"
         },
         {
           "id": "listed:c3b452caf07365fba14cb1a2",
@@ -54027,25 +54031,117 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
-          "registration": "pending_ci",
+          "registration": "merged_main",
           "pr": 716,
           "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_separate_formula_review",
+          "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232"
         }
       ]
+    },
+    "생블랑쉬": {
+      "brand": "생블랑쉬",
+      "aliases": [
+        "SAINT BLANCHE",
+        "SAINTBLANCHE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식몰 전체 목록은 서비스 종료로 접근 불가. 공개 판매처 브랜드관에는 현재 상품이 없고 타임캡슐클렌저는 공식판매 중단 표시를 교차 확인해 신규 후보에서 제외.",
+        "toner": "올리브영 퓨어토너 300ml 상세와 기존 검색 ID를 직접 대조해 기존 등록을 유지.",
+        "serum": "공식몰 서비스 종료 및 허용 판매처의 현재 세럼·앰플 단품 목록 부재. 과거 타임캡슐 앰플은 현재 국내 판매 버전을 직접 확인하지 못해 대조 대기로 유지.",
+        "moisturizer": "올리브영 바이탈부스트크림 30ml 상세와 기존 검색 ID를 직접 대조. 호랑이크림은 텐바이텐 상세의 사용기한이 2018년이고 공식판매 중단 표시가 있어 신규 등록에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://saintblanche.com/index.html",
+          "scope": "국내 공식몰 전체상품 및 얼굴용 세안제·토너·세럼·크림",
+          "status": "official_site_service_ended_access_unavailable",
+          "lastPage": null,
+          "checkedAt": "2026-12-08",
+          "observation": "운영하지 않는 쇼핑몰 안내와 도메인 만료·복구 가능 기간 안내가 표시되어 현재 상품 목록을 확인할 수 없음."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000151890",
+          "scope": "퓨어토너 300ml 국내 판매 상세",
+          "status": "current_domestic_detail_checked",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000147164",
+          "scope": "바이탈부스트크림 30ml 국내 판매 상세",
+          "status": "current_domestic_detail_checked",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.10x10.co.kr/street/street_brand_sub06.asp?makerid=sdnetworks",
+          "scope": "국내 판매처 생블랑쉬 브랜드관",
+          "status": "current_filter_zero_results",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.10x10.co.kr/shopping/category_prd.asp?itemid=1471454",
+          "scope": "호랑이크림 50ml 상품 상세",
+          "status": "stale_detail_not_current_sale_evidence",
+          "checkedAt": "2026-12-08",
+          "observation": "상품코드와 사진은 보이나 고시 사용기한이 2018-03-21까지여서 현재 국내 판매 본품 근거로 사용하지 않음."
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/1761186",
+          "scope": "호랑이크림 공식판매 중단 교차 확인",
+          "status": "crosscheck_only_official_sale_discontinued",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/%EC%83%9D%EB%B8%94%EB%9E%91%EC%89%AC-%ED%83%80%EC%9E%84%EC%BA%A1%EC%8A%90%ED%81%B4%EB%A0%8C%EC%A0%80/1964213",
+          "scope": "타임캡슐클렌저 공식판매 중단 교차 확인",
+          "status": "crosscheck_only_official_sale_discontinued",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:84eed254ec377ceefd495b70",
+        "listed:e583532ea065ea4fb47002a9"
+      ],
+      "excluded": [
+        {
+          "name": "생블랑쉬 호랑이크림",
+          "sourceProductId": "1471454",
+          "reason": "공식판매 중단 표시 및 판매처 고시 사용기한 2018년으로 현재 국내 판매 버전 아님"
+        },
+        {
+          "name": "생블랑쉬 타임캡슐클렌저",
+          "reason": "공식판매 중단 표시"
+        },
+        {
+          "name": "생블랑쉬 바이탈 부스트 선크림",
+          "reason": "선크림은 네 1순위 제품군 신규 조사보다 후순위"
+        }
+      ],
+      "unconfirmed": [
+        "공식몰 서비스 종료로 전체상품·카테고리 마지막 페이지 확인 불가",
+        "과거 타임캡슐 앰플의 현재 국내 판매 단품 여부",
+        "독립된 현재 국내 판매처에 남은 얼굴용 세럼·앰플·에센스 범위"
+      ],
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-07T19:46:09Z",
+    "checkedAt": "2026-12-07T20:14:33.326Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
-    "newlyMerged": 2,
+    "mainCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+    "newlyMerged": 7,
     "productionVerified": 0,
-    "deploymentStatus": "ready_alias_and_representative_search_verified",
+    "deploymentStatus": "waiting_minimum_six_hour_interval_and_main_ci",
     "newPr": 716,
     "newPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-    "newPrStatus": "pending_ci",
+    "newPrStatus": "merged_pr_ci_success_main_push_in_progress",
     "newlySubmitted": 5,
     "latestReadyProductionCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
     "latestReadyProductionAt": "2026-12-07T18:47:25.396Z",
@@ -54073,7 +54169,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 2,
+    "nextProductionPending": 7,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -54172,7 +54268,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+    "latestUnpublishedMain": "2821b014a6f3275b250d00e843d5fc290a5cb232",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -54654,8 +54750,8 @@
     "lastProductionRequestCheckAt": "2026-12-06T16:59:26Z",
     "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
-      "commit": "d828d1f94e1f1c119aaeb183b30f7fc36ea753df",
-      "runId": 47758457265,
+      "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+      "runId": 47908330870,
       "status": "in_progress",
       "conclusion": null
     },
@@ -54711,14 +54807,14 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-07T19:46:09Z",
+      "checkedAt": "2026-12-07T20:14:33.326Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
       "productionState": "READY",
-      "latestSeenMain": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+      "latestSeenMain": "2821b014a6f3275b250d00e843d5fc290a5cb232",
       "slotStartedAt": "2026-12-07T19:15:00.000Z",
-      "status": "waiting_minimum_six_hour_interval",
+      "status": "waiting_minimum_six_hour_interval_and_main_ci",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
       "requestCreatedThisBatch": false,
       "oldQuotaFailureSupersededByReadyDeployment": true
@@ -54932,18 +55028,19 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T00:46:52.585Z",
+    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T00:46:52.585Z_and_main_ci_in_progress",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4105,
     "mainWorkflowRunId": 47820000447,
     "mainWorkflowStatus": "success",
     "newlyMergedSearchPrs": [
-      709
+      714,
+      716
     ],
     "reconciledMergedSearchPrs": [
       696
     ],
-    "mainSearchRegisteredThisRun": 2
+    "mainSearchRegisteredThisRun": 7
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -54951,41 +55048,55 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "빌리프",
-      "빛클",
-      "살사랑"
+      "생블랑쉬"
     ],
     "revisitedBrands": [],
-    "newCandidates": 5,
-    "eligibleCandidates": 5,
-    "mainSearchRegistered": 2,
+    "newCandidates": 0,
+    "eligibleCandidates": 0,
+    "mainSearchRegistered": 7,
     "productionSearchVerified": 0,
-    "mergedPr": 714,
-    "mergedPrHead": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
-    "mergeCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
-    "pendingPr": 716,
-    "pendingPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-    "pendingValidation": [
+    "mergedPrs": [
       {
+        "pr": 714,
+        "head": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
+        "mergeCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+        "count": 2
+      },
+      {
+        "pr": 716,
         "head": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-        "status": "workflow_not_yet_indexed"
+        "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+        "count": 5
       }
     ],
-    "nextBrandKey": "생블랑쉬",
-    "blockedSources": [],
+    "pendingValidation": [
+      {
+        "head": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+        "runId": 47908330870,
+        "status": "in_progress"
+      }
+    ],
+    "nextBrandKey": "샤르드",
+    "blockedSources": [
+      {
+        "brand": "생블랑쉬",
+        "url": "https://saintblanche.com/index.html",
+        "reason": "official_site_service_ended"
+      }
+    ],
     "deployment": {
-      "status": "waiting_minimum_six_hour_interval",
+      "status": "waiting_minimum_six_hour_interval_and_main_ci",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
       "requestCreatedThisBatch": false,
-      "checkedAt": "2026-12-07T19:46:09Z"
+      "checkedAt": "2026-12-07T20:14:33.326Z"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
-      "brandsChecked": 213,
+      "mainCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+      "brandsChecked": 214,
       "brandsFullyCovered": 5
     }
   }
