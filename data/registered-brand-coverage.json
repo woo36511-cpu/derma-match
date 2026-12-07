@@ -54894,7 +54894,7 @@
     "mainCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
     "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "waiting_current_slot_already_requested_and_minimum_six_hour_interval",
+    "deploymentStatus": "waiting_minimum_six_hour_interval",
     "newPr": 716,
     "newPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
     "newPrStatus": "merged_pr_ci_success_main_push_in_progress",
@@ -55565,7 +55565,7 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "status": "waiting_current_slot_already_requested_and_minimum_six_hour_interval",
+      "status": "waiting_minimum_six_hour_interval",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
@@ -55578,7 +55578,10 @@
       "mainWorkflowStatus": "success",
       "productionBuild": "success",
       "operatingActiveFormulaIdsMissing": 0,
-      "newRetailIdsSinceProduction": 14
+      "newRetailIdsSinceProduction": 14,
+      "currentSlotStartedAt": "2026-12-07T19:15:00.000Z",
+      "latestRequestSlotStartedAt": "2026-12-07T13:15:00.000Z",
+      "currentSlotRequestFound": false
     },
     "latestProductionCheck": {
       "status": "READY",
@@ -55849,7 +55852,29 @@
           47947786458,
           47947786477
         ],
-        "status": "in_progress"
+        "status": "in_progress",
+        "workflowStatuses": [
+          {
+            "id": 47947786546,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 47947786477,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 47947786458,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 47947786545,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       }
     ],
     "nextBrandKey": "성분에디터",
@@ -55859,7 +55884,7 @@
       "아모레몰 브랜드관 전체 범위"
     ],
     "deployment": {
-      "status": "waiting_current_slot_already_requested_and_minimum_six_hour_interval",
+      "status": "waiting_minimum_six_hour_interval",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
@@ -55872,7 +55897,10 @@
       "mainWorkflowStatus": "success",
       "productionBuild": "success",
       "operatingActiveFormulaIdsMissing": 0,
-      "newRetailIdsSinceProduction": 14
+      "newRetailIdsSinceProduction": 14,
+      "currentSlotStartedAt": "2026-12-07T19:15:00.000Z",
+      "latestRequestSlotStartedAt": "2026-12-07T13:15:00.000Z",
+      "currentSlotRequestFound": false
     },
     "queueValidation": {
       "count": 475,
