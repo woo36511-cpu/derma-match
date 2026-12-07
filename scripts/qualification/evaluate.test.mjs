@@ -267,3 +267,36 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261207 Cicapio serial integration matches native reconciler and preserves all other decisions',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,expansion,base,approvals,batch]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261207-0754-bioderma86.json'].map(read));
+ const id='lookup:bioderma:86';
+ assert.deepEqual(Object.keys(batch),[id]);
+ assert.deepEqual(published[id],batch[id]);
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ const main=Object.fromEntries(Object.entries(published).filter(([key])=>key!==id));
+ const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={main,formulas,listings,batches:[{name:'20261207-0754-bioderma86',rows:batch}]};
+ const snapshot=structuredClone({published,args,approvals});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);
+ assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const old=before.find(x=>x.lookupId===id),target=after.find(x=>x.lookupId===id);
+ assert.equal(old.status,'hold');assert.equal(target.status,'hold');assert.equal(target.draft,undefined);
+ assert.equal(target.estimates.sensitivitySafe,false);assert.equal(target.estimates.hydrationLevel,null);
+ assert.ok(target.gaps.length<old.gaps.length);
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({published,args,approvals},snapshot);
+ const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+ console.log('CICAPIO_SERIAL_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),id,formulaHash:batch[id].formulaHash,beforeGaps:old.gaps,afterGaps:target.gaps,approvalEffect:'none'}));
+});
