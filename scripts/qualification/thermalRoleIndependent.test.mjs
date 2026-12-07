@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createRequire} from 'node:module';
+import {evaluateBatch,fingerprint} from './evaluate.mjs';
+import {qualificationListings} from './qualificationListings.mjs';
+import {reconcileBatches} from './reconcileBatches.mjs';
+test('independent thermal mist role and supplemental identity observations preserve approval gates',async()=>{
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(read));
+ const rows=JSON.parse(await readFile(new URL('./evidence-batches/avene-thermal-role-20261208-0050.json',import.meta.url),'utf8'));
+ const supplemental=JSON.parse(await readFile(new URL('./supplemental-observations/20261208-0050-four-slots.json',import.meta.url),'utf8'));
+ const id='lookup:avene:3282779003131';
+ assert.equal(fingerprint(formulas[id]),rows[id].formulaHash);
+ for(const row of supplemental.rows){assert.equal(fingerprint(formulas[row.lookupId]),row.formulaHash);assert.equal(row.approvalEffect,'none');assert.equal(Object.hasOwn(row,'facts'),false);}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const snapshot=JSON.stringify({main,formulas,approvals});
+ const batches=[{name:'thermal-role',rows}];
+ const result=reconcileBatches({main,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence),prior=before.find(x=>x.lookupId===id),target=after.find(x=>x.lookupId===id);
+ assert.equal(prior.status,'hold');assert.equal(target.status,'hold');
+ assert.ok(prior.gaps.includes('official_basic_role_unconfirmed'));assert.ok(!target.gaps.includes('official_basic_role_unconfirmed'));
+ assert.ok(target.gaps.includes('hydration_formula_support'));assert.ok(target.gaps.includes('tolerability_review_incomplete'));
+ assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.equal(JSON.stringify({main,formulas,approvals}),snapshot);
+ console.log('THERMAL_ROLE_REVIEW '+JSON.stringify({id,priorGaps:prior.gaps,afterGaps:target.gaps,status:target.status,approvalEffect:'none'}));
+});
