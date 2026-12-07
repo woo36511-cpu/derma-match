@@ -824,3 +824,22 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, { ...product, volume: "999ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+test("publishes the exact domestic 150ml Avene thermal water disclosure without recommendation approval", () => {
+  const id = "lookup:avene:3282779003131";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({
+    id,
+    category: "toner",
+    volume: "150ml",
+    officialUrl: formula.sourceUrl,
+  });
+  expect(exactRoutineLookupProducts(`${product.name} 150ml`, "toner")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toEqual(["아벤느 온천수(아쿠아)"]);
+  expect(readOfficialFormula(null, { ...product, volume: "300ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
