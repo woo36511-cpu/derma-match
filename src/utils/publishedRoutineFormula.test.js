@@ -807,3 +807,40 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, { ...product, volume: "30ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+verifiedFixtureEach([
+  ["lookup:banila:1321", "listed:0d6e653712c472052bb24c3c", "200ml", 29, "마데카식애씨드"],
+  ["lookup:banila:679", "lookup:banila:679", "200ml", 50, "소듐스테아로일글루타메이트"],
+  ["lookup:banila:680", "lookup:banila:680", "150ml", 37, "구아이아줄렌"],
+  ["lookup:banila:687", "lookup:banila:687", "150ml", 20, "적색504호"],
+])("publishes the exact official formula for Korean Banila cleanser %s", (id, resolvedId, volume, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id: resolvedId, category: "cleanser", volume, officialUrl: formula.sourceUrl });
+  if (resolvedId !== id) expect(product.experienceLookupId).toBe(id);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "999ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test("publishes the exact domestic 150ml Avene thermal water disclosure without recommendation approval", () => {
+  const id = "lookup:avene:3282779003131";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({
+    id,
+    category: "toner",
+    volume: "150ml",
+    officialUrl: formula.sourceUrl,
+  });
+  expect(exactRoutineLookupProducts(`${product.name} 150ml`, "toner")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toEqual(["아벤느 온천수(아쿠아)"]);
+  expect(readOfficialFormula(null, { ...product, volume: "300ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
