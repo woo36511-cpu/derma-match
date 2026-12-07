@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-07",
+  "baseMain": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
+  "classification": "supplemental_observation_only",
+  "records": [
+    {
+      "lookupId": "lookup:banila:680",
+      "name": "바닐라코 클린 잇 제로 카밍 폼 클렌저",
+      "volume": "150ml",
+      "category": "cleanser",
+      "formulaHash": "2902541556023dc496cd77e528350c2552dce7b0302a1e78e22ce22735e06a2c",
+      "canonicalUrl": "https://www.banila.com/product/detail.html?product_no=680",
+      "canonicalAccess": "failed direct access",
+      "sources": [
+        {
+          "url": "https://banila.com/product/%ED%81%B4%EB%A6%B0-%EC%9E%87-%EC%A0%9C%EB%A1%9C-%EC%B9%B4%EB%B0%8D-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/680/",
+          "type": "official_same_SKU_product_page",
+          "access": "direct",
+          "identity": "SKU 680, 150ml; current verified record reused; no new ingredient collection"
+        },
+        {
+          "url": "https://d1pjg2vnt1wxyj.cloudfront.net/static/front/resources/product/clean_it_zero_relif_calming_foam_cleanser_240315_3.jpg",
+          "type": "official linked detail image",
+          "manufacturerClaim": "약알칼리성 포뮬러; 딥 클렌징; dense foam",
+          "limitations": "numeric pH and independently measured post-rinse tightness not verified"
+        },
+        {
+          "url": "https://d1pjg2vnt1wxyj.cloudfront.net/static/front/resources/product/clean_it_zero_relif_calming_foam_cleanser_240315_9.jpg",
+          "type": "official linked test claim image",
+          "manufacturerClaim": "skin irritation/sensitive-skin test completion",
+          "limitations": "sample size, scale, duration, full result, trial formula identity not reliably readable; no general low-irritation conclusion"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1002035618",
+          "type": "retailer supplementary disclosure",
+          "observation": "150ml facial rinse usage and nonfunctional disclosure; manufacturer Korean Kolmar, responsible seller F&Co",
+          "limitations": "complete formula identity not independently established; not promoted to canonical evaluator fact"
+        }
+      ],
+      "existingFormulaCaution": "fragrance, potassium hydroxide and fatty acids in existing verified record; no measured pH or individual tolerability inferred",
+      "decision": "retain ingredient_caution; do not propose basic dry-skin approval, numeric hydration, texture fit or tolerability; separate cleansing context review required",
+      "manufacturerInquiry": {
+        "contact": "080-225-6500",
+        "status": "not sent",
+        "requested": "current domestic formula version, measured pH, test sample/scale/period, post-rinse tightness and residual feel"
+      }
+    }
+  ],
+  "otherRoutes": [
+    {
+      "id": "lookup:skin1004:272",
+      "result": "alternate domestic category accessible; no new exact usage evidence; avoid repeated direct failures"
+    },
+    {
+      "id": "lookup:avca:237",
+      "result": "low-resolution image; existing supplemental role/use and concentration conflict retained"
+    },
+    {
+      "id": "lookup:numbuzin:183",
+      "result": "previous use evidence reused; no new verified field"
+    },
+    {
+      "id": "lookup:aromatica:2697",
+      "result": "existing 0550 supplemental branch already records guide, claims, trial and renewal uncertainty; excluded duplicate"
+    },
+    {
+      "id": "lookup:blancnature:261",
+      "result": "existing 0350 supplemental official video observations; no new verified field"
+    },
+    {
+      "id": "lookup:fation:1022",
+      "result": "5ml identity link to launch claim unresolved; no larger-size transfer"
+    },
+    {
+      "id": "lookup:anua:497",
+      "result": "existing alternate mobile identity observations; excluded duplicate"
+    }
+  ],
+  "metrics": {
+    "reviewedIds": 8,
+    "newSupplementalProducts": 1,
+    "newEvaluatorFacts": 0,
+    "newApprovalProposals": 0,
+    "newApprovals": 0
+  },
+  "verification": {
+    "formulaHashSource": "https://github.com/woo36511-cpu/derma-match/actions/runs/47813747178",
+    "sharedIntegrationPR": 703,
+    "scope": "independent record only; no approval, ingredient, evaluator or deployment changes"
+  }
+}
