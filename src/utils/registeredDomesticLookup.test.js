@@ -17,6 +17,11 @@ test.each([
   ["listed:b7f7af9b0c6eb1774e1e3", "serum", "30ml", "https://bnote.co.kr/product/detail.html?product_no=32"],
   ["listed:e0965a5d85e6251d28a74", "serum", "30ml", "https://bnote.co.kr/product/detail.html?product_no=33"],
   ["listed:6eba3a7f8ef2323a7c16a", "moisturizer", "30ml", "https://bnote.co.kr/product/detail.html?product_no=38"],
+  ["listed:ce225982091ecb2e6dcf765", "cleanser", "150g", "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=60520"],
+  ["listed:e45172f9818e3288fc942ce", "toner", "250ml", "https://www.brdy-official.com/product/detail.html?cate_no=48&display_group=1&product_no=32"],
+  ["listed:39a12fb9fbe25fd674234f4", "moisturizer", "70ml", "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=177770000185&onlineProdSn=60518"],
+  ["listed:c88226589c05a40cb6ada20", "moisturizer", "150ml", "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68698"],
+  ["listed:5f7265c7e38c06d752fe260", "moisturizer", "150ml", "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=69531"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
