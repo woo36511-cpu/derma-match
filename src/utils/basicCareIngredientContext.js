@@ -49,17 +49,27 @@ export function matchesBasicCareSupport(x,pattern){
 export function isExactPhenoxyethanol(x){
  return /^(?:페녹시에탄올|phenoxyethanol|2-phenoxyethanol)$/iu.test(labelName(x));
 }
+// Functional-active review routing, not a claim that these ingredients are
+// inherently unsafe or that bakuchiol is chemically a retinoid. Product-specific
+// concentration, purpose and tolerance remain unconfirmed. References:
+// https://health.ec.europa.eu/publications/kojic-acid_en (SCCS/1637/21 corrigendum)
+// https://pubmed.ncbi.nlm.nih.gov/29947134/ (bakuchiol photoageing trial)
+// https://pubmed.ncbi.nlm.nih.gov/38564402/ (limitations of clinical literature).
+export function hasAdditionalFunctionalActive(x){
+ return /^(?:코직애씨드|kojic acid|바쿠치올|bakuchiol)$/iu.test(labelName(x));
+}
 export function matchesBasicCareCaution(x,pattern){
- return !isExactPhenoxyethanol(x)&&matchesBasicCareSupport(x,pattern);
+ return !isExactPhenoxyethanol(x)&&(hasAdditionalFunctionalActive(x)||matchesBasicCareSupport(x,pattern));
 }
 // Investigation routing only. Unknown concentration stays unknown. No route
 // is a new eligibility rule or a statement of finished-product tolerability.
 export function contextualIngredientReview(ingredients,pattern,exposure="unknown"){
- return ingredients.filter(x=>pattern.test(x)).map(label=>{
+ return ingredients.filter(x=>pattern.test(x)||hasAdditionalFunctionalActive(x)).map(label=>{
   const name=labelName(label);
   const explicit=label.normalize("NFKC").match(/\(([\d,.]+)\s*(ppm|ppb|ppt|%)\)\s*$/iu);
   const quantity=explicit?{value:Number(explicit[1].replace(/,/g,"")),unit:explicit[2].toLowerCase()}:null;
   const family=isExactPhenoxyethanol(label)?"distinct_preservative":
+   hasAdditionalFunctionalActive(label)?"functional_active_review":
    /^(?:에탄올|ethanol|변성알코올|alcohol denat\.?)$/iu.test(name)?"alcohol":
    /향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질|장미꽃).*(?:오일|oil)/iu.test(name)?"fragrance_or_sensitization_signal":
    /레티놀|레티날|retinoid|retinol|retinal|벤조일퍼옥사이드|하이드롤라이즈드해면|스피큘|spicule/iu.test(name)?"special_active":

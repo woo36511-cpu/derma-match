@@ -123,3 +123,16 @@ test("INCI support uses exact aliases, not fuzzy name matching; original formula
  expect(matchesBasicCareCaution("PHENOXYETHANOL",/ethanol|에탄올/iu)).toBe(false);
  expect(registry.records.some(x=>ids.includes(x.lookupId)&&x.status==="reviewed_basic")).toBe(false);
 });
+
+test("functional actives missing from old regex are routed to individual review in every slot",()=>{
+ for(const id of ["lookup:numbuzin:178","lookup:numbuzin:179","lookup:numbuzin:183","lookup:skin1004:419"]){
+  const f=formulas[id];
+  const slot=f.category==="moisturizer"?"cream":f.category;
+  expect(basicCareFormulaBlocker(f,slot)).toBe("ingredient_caution");
+  expect(registry.records.some(r=>r.lookupId===id&&r.status==="reviewed_basic")).toBe(false);
+ }
+ for(const label of ["코직애씨드","KOJIC ACID","바쿠치올","BAKUCHIOL","바쿠치올 (100 ppm)"]){
+  expect(matchesBasicCareCaution(label,/never-match/u)).toBe(true);
+ }
+ expect(matchesBasicCareCaution("KOJIC DIPALMITATE",/never-match/u)).toBe(false);
+});
