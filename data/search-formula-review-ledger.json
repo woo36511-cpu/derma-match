@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:44:11.522Z",
-  "catalogCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+  "updatedAt": "2026-12-07T13:42:47.958Z",
+  "catalogCommit": "22370a312c001bf28e34be9c28445427ce30db60",
   "previousVerifiedFormulaRecords": 326,
-  "lastCheckedLookupId": "lookup:banila:691",
+  "lastCheckedLookupId": "lookup:banila:883",
   "nextLookupIds": [
-    "lookup:banila:883"
+    "lookup:banila:885"
   ],
   "deferredLookupIds": [
     {
@@ -675,6 +675,13 @@
       "status": "unverified_full_formula_and_current_version_pending",
       "reason": "국내 공식 30매 상품 정체성은 확인했으나 현행 출고 버전과 연결되는 판독 가능한 전체 전성분 원문을 확보하지 못함.",
       "nextAction": "국내 30매 정규 본품의 판독 가능한 포장 뒷면 또는 책임판매업자·공식 판매처 전체 전성분 고시 확인."
+    },
+    {
+      "id": "lookup:banila:883",
+      "reason": "공식몰은 제품·용량만 확인되며 전체 전성분은 이미지 범위에 있다. 제3자 수출 판매처의 33개 목록은 확인했지만 국내 공식 판매처·책임판매업자 근거 여부가 불명확함.",
+      "nextAction": "국내 공식 판매처의 정확한 300ml 전성분 고시 또는 현행 포장 라벨 확인.",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=883",
+      "alternateSourceUrl": "https://k-sale.com/kr/banila-co-clean-it-zero-bubble-cleanser-300ml.html"
     }
   ],
   "records": [
@@ -22546,10 +22553,11 @@
       "market": "KR",
       "version": "국내 공식 180g 단품, ㈜에프앤코 전성분 고시",
       "status": "verified_official_identity_and_domestic_retailer_full_disclosure",
-      "publication": "pr_pending_ci_and_replay",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/705",
       "prHead": "70c84afcdf203b5596432d38d2f515d9a847e1fc",
-      "recommendationApprovalEffect": "none"
+      "recommendationApprovalEffect": "none",
+      "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60"
     },
     {
       "id": "lookup:banila:689",
@@ -22600,10 +22608,11 @@
       "market": "KR",
       "version": "국내 공식 180g 단품, ㈜에프앤코 전성분 고시",
       "status": "verified_official_identity_and_domestic_retailer_full_disclosure",
-      "publication": "pr_pending_ci_and_replay",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/705",
       "prHead": "70c84afcdf203b5596432d38d2f515d9a847e1fc",
-      "recommendationApprovalEffect": "none"
+      "recommendationApprovalEffect": "none",
+      "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60"
     },
     {
       "id": "lookup:banila:691",
@@ -22618,39 +22627,55 @@
       "checkedAt": "2026-12-07T12:44:11.522Z",
       "status": "out_of_scope_post_cleanse_exfoliant",
       "reason": "공식 분류는 필링젤/마스크이며 국내 책임판매업자 사용 안내는 세안 후 각질을 제거하는 별도 단계다. 기존 검색에는 cleanser로 표시되어 검수 대상에서만 제외하고 기존 검색 분류 대조용 근거를 남김."
+    },
+    {
+      "id": "lookup:banila:883",
+      "name": "바닐라코 클린 잇 제로 버블 클렌저",
+      "category": "cleanser",
+      "volume": "300ml",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=883",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=883",
+      "alternateSourceUrl": "https://k-sale.com/kr/banila-co-clean-it-zero-bubble-cleanser-300ml.html",
+      "possibleListedAlias": "listed:81aa5d2abcf30a681724d81e",
+      "checkedAt": "2026-12-07T13:42:47.958Z",
+      "market": "KR",
+      "status": "unverified_domestic_formula_provenance_pending",
+      "reason": "국내 공식몰에서 300ml 성인 얼굴용 버블 클렌저의 정체성과 국내 판매를 확인했다. K-SALE에는 대한민국 제조·300ml와 33개 전성분 전체가 공개되어 에누리 성분표와도 일치하지만, 공식 국내 판매처 또는 책임판매업자 자료임을 확인할 수 없어 국내 현행 처방 완료 근거로 승격하지 않음.",
+      "nextAction": "㈜에프앤코 또는 국내 공식 판매처의 300ml 전체 전성분 고시, 혹은 현행 국내 300ml 포장 뒷면으로 동일 목록을 확인.",
+      "recommendationApprovalEffect": "none"
     }
   ],
   "counts": {
     "searchEligible": 8343,
-    "verifiedInMain": 330,
-    "pendingInMain": 8013,
-    "verifiedLedgerOnly": 4
+    "verifiedInMain": 332,
+    "pendingInMain": 8011,
+    "verifiedLedgerOnly": 2
   },
   "catalogCountCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "lastBatch": {
     "previousBatchMerge": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
-    "newVerified": 2,
+    "newVerified": 0,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 0,
-    "outOfScope": 1,
+    "unverified": 1,
+    "outOfScope": 0,
     "lookupIds": [
-      "lookup:banila:688",
-      "lookup:banila:689",
-      "lookup:banila:691"
+      "lookup:banila:883"
     ],
     "reusedLookupIds": [],
-    "unconfirmedLookupIds": [],
-    "outOfScopeLookupIds": [
-      "lookup:banila:691"
+    "unconfirmedLookupIds": [
+      "lookup:banila:883"
     ],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "awaiting_full_ci_and_readonly_replay",
+    "outOfScopeLookupIds": [],
+    "actualMerge": true,
+    "mergedThisBatch": 2,
+    "publication": "merged_after_full_ci_and_readonly_replay",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/705"
     ],
-    "mergeCommits": [],
+    "mergeCommits": [
+      "22370a312c001bf28e34be9c28445427ce30db60"
+    ],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22660,27 +22685,17 @@
     "ci": {
       "formulaHead": "70c84afcdf203b5596432d38d2f515d9a847e1fc",
       "formulaRegressionRunId": 47822997056,
+      "formulaRegressionConclusion": "success",
       "formulaReplayRunId": 47822996628,
-      "previousMainRegressionRunId": 47820000447,
-      "previousMainRegressionConclusion": "success"
+      "formulaReplayConclusion": "success"
     },
-    "remainingPending": 8013,
-    "handoffReview": {
-      "coverageLedgerSha": "9eaac1d72d735e70508e3b86c8120718e7bc3360",
-      "alreadyRecorded": [
-        "listed:25582b7667e712004009543f",
-        "listed:9481c7218d697118b89b92ce",
-        "listed:7008621f141ad5e5a0744f2d",
-        "listed:3c5c0e8c91069e2e511a2456",
-        "listed:eb43b208f1bdc9c46fc270fc",
-        "listed:93243d112130e67a098c7985",
-        "listed:13584a35bd6e2234b57b6",
-        "lookup:blancnature:261",
-        "listed:30004c6fbdfa498c83c2c"
-      ]
-    }
+    "remainingPending": 8011,
+    "nextLookupIds": [
+      "lookup:banila:885"
+    ],
+    "userActionRequired": false
   },
-  "mergeCommit": "b1df722c3f12cc1866f93dfb210f7042e6b68441",
+  "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -27549,7 +27564,9 @@
     ],
     "regressionRunId": 47822997056,
     "replayRunId": 47822996628,
-    "status": "awaiting_full_ci_and_readonly_replay"
+    "status": "merged_after_full_ci_and_readonly_replay",
+    "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60",
+    "mergedAt": "2026-12-07T13:42:47.958Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -27574,8 +27591,8 @@
   "countByCategory": {
     "cleanser": {
       "searchEligible": 1747,
-      "verifiedInMain": 91,
-      "pendingInMain": 1656
+      "verifiedInMain": 93,
+      "pendingInMain": 1654
     },
     "toner": {
       "searchEligible": 1450,
