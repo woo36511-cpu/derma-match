@@ -23,7 +23,7 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, ["sunscreen"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(product.officialUrl).toBe(listedFormulaSources[id].officialUrl);
-  if (!publishedFormulas[id]) expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toEqual(publishedFormulas[id] ?? null);
   // The synthetic fixture tests the reader without publishing fabricated ingredients.
   const saved=publishedFormulas[id];
   const fixture={name:product.name,category:product.category,volume,sourceUrl:product.officialUrl,
