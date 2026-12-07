@@ -22,6 +22,10 @@ test.each([
   ["listed:39a12fb9fbe25fd674234f4", "moisturizer", "70ml", "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=177770000185&onlineProdSn=60518"],
   ["listed:c88226589c05a40cb6ada20", "moisturizer", "150ml", "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68698"],
   ["listed:5f7265c7e38c06d752fe260", "moisturizer", "150ml", "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=69531"],
+  ["listed:3a35f50576d645f6f9725d9", "toner", "150ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%A0%9C%EC%A3%BC-%EB%A7%90%EC%B0%A8%EC%88%98-84-%ED%8D%BC%EC%84%BC%ED%8A%B8-%ED%81%B4%EB%9E%98%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%86%A0%EB%84%88-150ml/40/category/42/display/1/"],
+  ["listed:1864e8b3ef3f025e7b0a805", "toner", "120ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%84%9C%EC%9A%B8-%EC%84%B8%EB%9F%BC-%ED%86%A0%EB%8B%89-120ml/13/category/42/display/1/"],
+  ["listed:28647c5a60cb250d066a3e6", "moisturizer", "40ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%84%9C%EC%9A%B8-3%EB%94%94-%EB%A6%AC%ED%80%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-40ml/12/category/42/display/1/"],
+  ["listed:f3a76bec4a024257b123f71", "serum", "30ml", "https://www.bebreeze.co.kr/product/%EB%B9%84%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%84%9C%EC%9A%B8-3%EB%94%94-%EC%95%B0%ED%94%8C-30ml/11/category/42/display/1/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
