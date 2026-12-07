@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T18:49:11Z",
-  "baseCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
+  "updatedAt": "2026-12-07T19:46:09Z",
+  "baseCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "빌리프",
+  "nextBrandKey": "생블랑쉬",
   "counts": {
     "queue": 475,
-    "brandsChecked": 210,
-    "brandsFullyCovered": 3,
-    "newCandidates": 2,
-    "pendingPublication": 2
+    "brandsChecked": 213,
+    "brandsFullyCovered": 5,
+    "newCandidates": 5,
+    "pendingPublication": 5
   },
   "brands": {
     "비오투름": {
@@ -53644,10 +53644,11 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible",
-          "registration": "pending_ci",
+          "registration": "merged",
           "pr": 714,
           "prHead": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "mergeCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1"
         },
         {
           "id": "listed:66f0f394af1e7fbc7ebf0aaf",
@@ -53662,10 +53663,11 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_domestic_listing_visible",
-          "registration": "pending_ci",
+          "registration": "merged",
           "pr": 714,
           "prHead": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "mergeCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1"
         }
       ]
     },
@@ -53741,20 +53743,310 @@
         "시카테롤 올인원 200ml 본품 상세의 분류와 기존 등록 여부"
       ],
       "candidates": []
+    },
+    "빌리프": {
+      "brand": "빌리프",
+      "aliases": [
+        "belif",
+        "BELIF"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 클렌징 10개 공개 목록을 확인. 클렌징 밤 1개는 범위 제외, 나머지는 기존 검색 카탈로그와 대조 중.",
+        "toner": "공식 토너/미스트 15개 공개 목록과 기존 검색 등록을 대조. 세트·남성 전용 표기·워터 트리트먼트의 동일품 연결을 추가 확인할 범위로 남김.",
+        "serum": "공식 에센스/세럼/앰플 23개 공개 목록과 기존 lookup·판매처 등록을 대조. 세트 및 용량별 중복을 제거한 최신 단품 대조가 남음.",
+        "moisturizer": "공식 로션/크림 36개 공개 목록과 기존 lookup·판매처 등록을 대조. 대용량·홀리데이·세트와 동일 본품 연결을 추가 확인할 범위로 남김."
+      },
+      "sources": [
+        {
+          "url": "https://m.belifmall.com/product/list.html?cate_no=660",
+          "scope": "에센스/세럼/앰플 23개 공개 목록",
+          "status": "category_page_checked_dynamic_more_scope_pending",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://m.belifmall.com/product/list.html?cate_no=661",
+          "scope": "로션/크림 36개 공개 목록",
+          "status": "category_page_checked_dynamic_more_scope_pending",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://m.belifmall.com/product/list.html?cate_no=662",
+          "scope": "토너/미스트 15개 공개 목록",
+          "status": "category_page_checked_dynamic_more_scope_pending",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://m.belifmall.com/product/list.html?cate_no=664",
+          "scope": "클렌징 10개 공개 목록",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://belifmall.com/category/belif/24/",
+          "scope": "브랜드 전체 5페이지",
+          "status": "pages_2_to_5_unconfirmed",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": null,
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "unconfirmed": [
+        "브랜드 전체 목록 2~5페이지의 실제 행과 유형별 동적 더보기 뒤 전체 행",
+        "공식몰 기획·대용량·홀리데이 상품의 기존 본품 ID 동일성",
+        "공식 단품 중 최신 검색 등록과 이름이 다른 항목의 용량·버전 연결"
+      ],
+      "candidates": []
+    },
+    "빛클": {
+      "brand": "빛클",
+      "aliases": [
+        "Vitkle",
+        "VITKLE"
+      ],
+      "status": "completed",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전체 1페이지에서 얼굴용 세안제 단품 없음.",
+        "toner": "공식 전체 1페이지에서 토너 단품 없음. 살구콜라겐 젤세럼 미스트는 미스트라 범위 제외.",
+        "serum": "공식 전체 1페이지에서 성인 얼굴용 세럼·앰플·에센스 단품 없음.",
+        "moisturizer": "공식 전체 1페이지에서 얼굴용 크림·보습제 단품 없음."
+      },
+      "sources": [
+        {
+          "url": "https://vitkle.co.kr/product/list.html?cate_no=24",
+          "scope": "공식 Shop all 3개 행",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://vitkle.co.kr/product/%EB%B9%9B%ED%81%B4-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EA%B7%B8%EB%A6%BD-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%ED%94%84%EB%A0%99/33",
+          "scope": "기존 검색 상품 공식 상세",
+          "status": "official_makeup_primer_detail_checked",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:7215d762526adf7e3339511a"
+      ],
+      "catalogIssues": [
+        {
+          "id": "listed:7215d762526adf7e3339511a",
+          "name": "빛클 오로라 글로우 그립 프라이머 프렙",
+          "observedCatalogCategory": "serum",
+          "officialClassification": "메이크업 전 프라이머 베이스",
+          "sourceProductId": "33",
+          "sourceUrl": "https://vitkle.co.kr/product/%EB%B9%9B%ED%81%B4-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EA%B7%B8%EB%A6%BD-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%ED%94%84%EB%A0%99/33",
+          "observation": "현재 검색 원장에 serum으로 있으나 공식 상세는 파운데이션 전 사용하는 메이크업 프라이머로 설명.",
+          "action": "기존 ID·사용자 루틴 연결을 유지한 채 검색 범위 교정 여부를 별도 확인"
+        }
+      ],
+      "excluded": [
+        {
+          "name": "빛클 살구콜라겐 젤세럼 미스트",
+          "reason": "미스트"
+        },
+        {
+          "name": "빛클 리본 선물박스",
+          "reason": "미용소품"
+        }
+      ],
+      "candidates": []
+    },
+    "살사랑": {
+      "brand": "살사랑",
+      "aliases": [
+        "SAL SARANG",
+        "SALSARANG"
+      ],
+      "status": "completed",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 클렌징 3개 행을 마지막 페이지까지 확인. 120ml 본품은 기존 검색 ID 유지, 4ml 묶음은 샘플, 2개 구성은 동일 본품 세트로 제외.",
+        "toner": "공식 스킨/토너/미스트 3개 행을 마지막 페이지까지 확인. 토너 단품 1개를 신규 후보로 확인, 세트와 토너패드는 제외.",
+        "serum": "공식 앰플/에센스 4개 행을 마지막 페이지까지 확인. 세트 1개를 제외하고 세럼·앰플·에센스 단품 3개를 신규 후보로 확인.",
+        "moisturizer": "공식 크림 1개 행을 마지막 페이지까지 확인하고 신규 후보 1개를 확인."
+      },
+      "sources": [
+        {
+          "url": "https://jmer.co.kr/product/list.html?cate_no=29",
+          "scope": "클렌징 3개 행",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://jmer.co.kr/product/list.html?cate_no=30",
+          "scope": "스킨/토너/미스트 3개 행",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://jmer.co.kr/product/list.html?cate_no=31",
+          "scope": "앰플/에센스 4개 행",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://jmer.co.kr/product/list.html?cate_no=43",
+          "scope": "크림 1개 행",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:0cbca027353571647a3baebb"
+      ],
+      "excluded": [
+        {
+          "name": "라이스 밸런스 클렌저 4ml x 10ea",
+          "reason": "샘플 묶음"
+        },
+        {
+          "name": "라이스 밸런스 클렌저(OY) 120ml x 2개",
+          "reason": "기존 본품 세트"
+        },
+        {
+          "name": "살사랑 라이스 토닝앰플 + 브라이트닝 토너 세트",
+          "reason": "동일 본품 세트"
+        },
+        {
+          "name": "살사랑 알 클리어 토너패드 60매",
+          "reason": "패드"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:6fe529bf9c0c46ecad2c29ef",
+          "name": "살사랑 라이스 브라이트닝 토너",
+          "brand": "살사랑",
+          "brandAlias": "SAL SARANG SALSARANG",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://jmer.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=15",
+          "image": "https://ecimg.cafe24img.com/pg1436b71368212077/jmer2021/web/product/small/20250519/81ef73c01169e8ac0aeadd58ccfc1217.jpg",
+          "sourceProductId": "15",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
+          "registration": "pending_ci",
+          "pr": 716,
+          "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:27aea88ce80ff59ed9f7a743",
+          "name": "살사랑 라이스 알 세럼",
+          "brand": "살사랑",
+          "brandAlias": "SAL SARANG SALSARANG",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=50",
+          "image": "https://ecimg.cafe24img.com/pg1436b71368212077/jmer2021/web/product/small/20260206/16a5284d0e0263f92530cba0950e7b81.jpg",
+          "sourceProductId": "50",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
+          "registration": "pending_ci",
+          "pr": 716,
+          "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:a9aab40ed5d299ca2f7f9328",
+          "name": "살사랑 라이스 밸런스 퍼스널 글로우",
+          "brand": "살사랑",
+          "brandAlias": "SAL SARANG SALSARANG",
+          "category": "serum",
+          "volume": "120ml",
+          "listingUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=18",
+          "image": "https://ecimg.cafe24img.com/pg1436b71368212077/jmer2021/web/product/small/20250519/9b91af87a456dde9dffdc0bb5195eb87.jpg",
+          "sourceProductId": "18",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
+          "registration": "pending_ci",
+          "pr": 716,
+          "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:20d005cb1e8a190fd238db7b",
+          "name": "살사랑 라이스 토닝 앰플",
+          "brand": "살사랑",
+          "brandAlias": "SAL SARANG SALSARANG",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+          "image": "https://ecimg.cafe24img.com/pg1436b71368212077/jmer2021/web/product/small/20250519/90569610a0db4d76279721d863af02c4.jpg",
+          "sourceProductId": "16",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
+          "registration": "pending_ci",
+          "pr": 716,
+          "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:c3b452caf07365fba14cb1a2",
+          "name": "살사랑 라이스 밸런스 리질리언스 크림",
+          "brand": "살사랑",
+          "brandAlias": "SAL SARANG SALSARANG",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://jmer.co.kr/product/detail.html?cate_no=43&display_group=1&product_no=17",
+          "image": "https://ecimg.cafe24img.com/pg1436b71368212077/jmer2021/web/product/small/20250519/4d46533807a1d092a0dbb54b1f21407b.jpg",
+          "sourceProductId": "17",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_domestic_listing_visible_temporarily_sold_out",
+          "registration": "pending_ci",
+          "pr": 716,
+          "prHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
+          "formulaReviewHandoff": "pending_main_merge"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-07T18:49:11Z",
+    "checkedAt": "2026-12-07T19:46:09Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-    "newlyMerged": 0,
-    "productionVerified": 5,
+    "mainCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+    "newlyMerged": 2,
+    "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_search_verified",
-    "newPr": 714,
-    "newPrHead": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
+    "newPr": 716,
+    "newPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
     "newPrStatus": "pending_ci",
-    "newlySubmitted": 2,
+    "newlySubmitted": 5,
     "latestReadyProductionCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
     "latestReadyProductionAt": "2026-12-07T18:47:25.396Z",
     "otherPendingPrs": [],
@@ -53781,7 +54073,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 0,
+    "nextProductionPending": 2,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -53880,7 +54172,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": null,
+    "latestUnpublishedMain": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -54419,16 +54711,16 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-07T18:49:11Z",
+      "checkedAt": "2026-12-07T19:46:09Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
       "productionState": "READY",
-      "latestSeenMain": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "slotStartedAt": "2026-12-07T13:15:00.000Z",
-      "status": "ready_and_alias_verified",
+      "latestSeenMain": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+      "slotStartedAt": "2026-12-07T19:15:00.000Z",
+      "status": "waiting_minimum_six_hour_interval",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
-      "requestCreatedThisBatch": true,
+      "requestCreatedThisBatch": false,
       "oldQuotaFailureSupersededByReadyDeployment": true
     },
     "latestProductionCheck": {
@@ -54638,9 +54930,9 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 5,
+    "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": null,
+    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T00:46:52.585Z",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4105,
     "mainWorkflowRunId": 47820000447,
@@ -54650,7 +54942,8 @@
     ],
     "reconciledMergedSearchPrs": [
       696
-    ]
+    ],
+    "mainSearchRegisteredThisRun": 2
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -54658,112 +54951,42 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "비페스타",
-      "비플레인"
+      "빌리프",
+      "빛클",
+      "살사랑"
     ],
-    "revisitedBrands": [
-      "비오투름"
-    ],
-    "newCandidates": 2,
-    "eligibleCandidates": 2,
-    "mainSearchRegistered": 0,
-    "productionSearchVerified": 5,
-    "mergedPr": null,
-    "pendingPr": 714,
-    "pendingPrHead": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
+    "revisitedBrands": [],
+    "newCandidates": 5,
+    "eligibleCandidates": 5,
+    "mainSearchRegistered": 2,
+    "productionSearchVerified": 0,
+    "mergedPr": 714,
+    "mergedPrHead": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
+    "mergeCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+    "pendingPr": 716,
+    "pendingPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
     "pendingValidation": [
       {
-        "id": 47894482649,
-        "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 47894482768,
-        "name": "Qualification evidence dry run",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 47894482605,
-        "name": "Basic care approval contract review",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 47894482546,
-        "name": "Qualification approval proposal",
-        "status": "completed",
-        "conclusion": "success"
+        "head": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
+        "status": "workflow_not_yet_indexed"
       }
     ],
-    "nextBrandKey": "빌리프",
+    "nextBrandKey": "생블랑쉬",
     "blockedSources": [],
     "deployment": {
-      "status": "READY",
-      "requestedAt": "2026-12-07T18:46:52.585Z",
-      "createdAt": "2026-12-07T18:46:52.585Z",
-      "target": "production",
-      "sha": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "deploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
-      "deploymentCreated": true,
-      "slotStartedAt": "2026-12-07T13:15:00.000Z",
-      "previousReadySha": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
-      "mainWorkflowRunId": 47881218381,
-      "readyAtObserved": "2026-12-07T18:47:25.396Z",
+      "status": "waiting_minimum_six_hour_interval",
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-07T18:49:11Z",
-      "createdByThisRound": true,
-      "representativeSearchSamples": [
-        {
-          "id": "listed:09d6b9f4e89e3f23c14b2ad6",
-          "name": "비판톨 더마 리제너레이팅 나이트 페이스 크림",
-          "volume": "50ml",
-          "category": "moisturizer",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:1d5a48f8d0be2ef49a115fee",
-          "name": "비욘드 피토가닉 페이셜 폼",
-          "volume": "200ml",
-          "category": "cleanser",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:99b66fed3599a272f04f3a29",
-          "name": "비원츠 시카 콜라겐 에센스 토너",
-          "volume": "200ml",
-          "category": "toner",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:faa1c154bd2ba161e671301a",
-          "name": "비원츠 시카 콜라겐 모이스처 세럼",
-          "volume": "40ml",
-          "category": "serum",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:9411269106dfa9d09978c49f",
-          "name": "비원츠 딥 토닝 글루타치온 앰플 세럼",
-          "volume": "30ml",
-          "category": "serum",
-          "status": "search_and_add_button_visible"
-        }
-      ],
-      "representativeFormulaDisplaySample": {
-        "id": "lookup:banobagi:195",
-        "name": "바노바기 알파 래디언스 글로우 세럼",
-        "volume": "30ml",
-        "display": "국내 전성분 확인됨"
-      },
-      "productionSearchVerifiedThisRun": 5
+      "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
+      "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
+      "nextEligibleAt": "2026-12-08T00:46:52.585Z",
+      "requestCreatedThisBatch": false,
+      "checkedAt": "2026-12-07T19:46:09Z"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "brandsChecked": 210,
-      "brandsFullyCovered": 3
+      "mainCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
+      "brandsChecked": 213,
+      "brandsFullyCovered": 5
     }
   }
 }
