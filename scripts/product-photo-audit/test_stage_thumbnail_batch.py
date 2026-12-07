@@ -68,3 +68,19 @@ class StageTests(unittest.TestCase):
         self.assertEqual(r['readyCount'],1)
         self.assertNotIn('p',self.run_stage({'p':{**a,'directImageReviewed':False}},candidates={})[0])
         self.assertNotIn('p',self.run_stage({'p':{**a,'reuseProhibited':True}},candidates={})[0])
+
+    def test_direct_review_same_sku_alternate_not_displaced_by_collector(self):
+        a={**self.a,'directImageReviewed':True,'image':'https://example.com/alternate.jpg',
+           'sha256':None,'binaryHashVerified':False,'productionBrowserVerified':False,'browserEvidence':None}
+        checkpoint={'p':dict(self.c)}
+        p,s,r=self.run_stage({'p':a},candidates=checkpoint)
+        self.assertEqual(p['p'],a['image'])
+        self.assertEqual(s['p']['image'],a['image'])
+        self.assertEqual(r['readyCount'],1)
+        self.assertEqual(checkpoint['p'],self.c)
+        for old in ({**self.c,'reuseProhibited':True},{**self.c,'takedownRequested':True},
+                    {**self.c,'rightsStatus':'prior_permission_needed'},
+                    {**self.c,'page':'https://example.com/product/2'}):
+            self.assertNotIn('p',self.run_stage({'p':a},candidates={'p':old})[0])
+        self.assertNotIn('p',self.run_stage({'p':{**a,'advertisingTextFreeVerified':False}})[0])
+        self.assertNotIn('p',self.run_stage({'p':{**a,'image':self.c['image'],'sha256':'b'*64}})[0])
