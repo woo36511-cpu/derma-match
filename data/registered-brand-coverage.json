@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:52:06.510Z",
+  "updatedAt": "2026-12-07T12:52:53.736Z",
   "baseCommit": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
   "queue": [
     {
@@ -53194,7 +53194,10 @@
           "category": "toner",
           "volume": "150ml",
           "status": "direct_detail_unconfirmed",
-          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50000558"
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50000558",
+          "alternateSourceUrl": "https://www.lgcaremall.com/product/detail/A50020580",
+          "secondAlternateSourceUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000522500512&siteNo=6001&salestrNo=6005",
+          "observation": "가족몰 별도 SKU가 같은 이름·150ml로 확인됨. 기존 A50000558과 유통 버전 및 사진 대조 대기."
         },
         {
           "sourceProductId": "A50000910",
@@ -53202,7 +53205,9 @@
           "category": "moisturizer",
           "volume": "120ml",
           "status": "direct_detail_unconfirmed",
-          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50000910"
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50000910",
+          "alternateSourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000037487835&salestrNo=6005&siteNo=6004",
+          "observation": "공개 국내 판매처 상세에서 120ml 단품과 품절 표시 확인. 가족몰 SKU와 제품 사진 동일성 대조 대기."
         },
         {
           "sourceProductId": "A50020599",
@@ -53210,7 +53215,9 @@
           "category": "serum",
           "volume": "40ml",
           "status": "product_name_version_needs_comparison",
-          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50020599"
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50020599",
+          "alternateSourceUrl": "https://item.gmarket.co.kr/Item?goodscode=4228129212",
+          "observation": "대체 검색 색인은 40ml 흔적 리페어 세럼으로 표시하지만 공개 개별 상세 본문을 읽지 못했음."
         }
       ],
       "candidates": [
@@ -54363,14 +54370,14 @@
         "workflow_id": 442089547
       },
       {
-        "id": 47824143371,
-        "name": "Qualification approval proposal",
-        "status": "in_progress",
-        "conclusion": null,
-        "run_number": 266,
-        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143371/jobs",
-        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143371/logs",
-        "workflow_id": 440422813
+        "id": 47824143386,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 300,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143386/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143386/logs",
+        "workflow_id": 440418488
       },
       {
         "id": 47824143324,
@@ -54383,14 +54390,14 @@
         "workflow_id": 381143775
       },
       {
-        "id": 47824143386,
-        "name": "Qualification evidence dry run",
+        "id": 47824143371,
+        "name": "Qualification approval proposal",
         "status": "completed",
         "conclusion": "success",
-        "run_number": 300,
-        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143386/jobs",
-        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143386/logs",
-        "workflow_id": 440418488
+        "run_number": 266,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143371/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/47824143371/logs",
+        "workflow_id": 440422813
       }
     ],
     "nextBrandKey": "비티티알",
