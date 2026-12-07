@@ -23,3 +23,14 @@ test('scope and discontinued ID/page block review',()=>{const p=seed[0];for(cons
 test('existing identity overlap held, no overwrite',()=>{const p=seed[0],old={...p,id:'lookup:missha:1',officialUrl:p.listingUrl};assert.equal(run([p],[old]).rows[0].status,'identity_overlap_needs_review');assert.throws(()=>run([p,p]));assert.throws(()=>run([p],[p]));});
 test('duplicate and unsafe sources fail closed',()=>{const p=seed[0];assert.equal(run([p],[],[],{...sources,'listed:aaaaaaaaaaaaaaaaaaaaaaaa':sources[p.id]}).ready.length,0);assert.equal(run([p],[],[],{[p.id]:{...sources[p.id],officialUrl:'http://example.com'}}).ready.length,0);});
 test('repeat is deterministic without input mutation',()=>{const before=JSON.stringify(seed);assert.deepEqual(run(),run());assert.equal(JSON.stringify(seed),before);});
+
+test('historical variable-length listed IDs remain in the review inventory',()=>{
+  for(const length of [20,21,22,24]){
+    const id='listed:'+ 'a'.repeat(length), p={...seed[0],id};
+    const result=run([p],[],[],{});
+    assert.equal(result.rows[0].id,id);
+    assert.equal(result.rows[0].status,'official_source_needs_review');
+    assert.equal(result.ready.length,0);
+  }
+  assert.throws(()=>run([{...seed[0],id:'listed:invalid'}]));
+});
