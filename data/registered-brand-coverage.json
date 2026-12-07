@@ -53638,7 +53638,11 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "직전 운영 요청 2026-12-07T00:38:20.125Z 이후 최소 6시간 전. 다음 허용 시각 2026-12-07T06:38:20.125Z(15:38:20 KST)."
+    "pendingReason": "직전 운영 요청 2026-12-07T00:38:20.125Z 이후 최소 6시간 전. 다음 허용 시각 2026-12-07T06:38:20.125Z(15:38:20 KST).",
+    "mainExactLookupVerified": 4,
+    "mainCatalogCount": 4101,
+    "mainWorkflowRunId": 47749566313,
+    "mainWorkflowStatus": "in_progress"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -53665,7 +53669,16 @@
     ],
     "pendingPr": null,
     "pendingPrHead": null,
-    "pendingValidation": [],
+    "pendingValidation": [
+      {
+        "id": 47749566313,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "push",
+        "commit": "07dbcec698538e2e902c7f7799fe6de797c16b39"
+      }
+    ],
     "nextBrandKey": "비알머드",
     "blockedSources": [
       "비마이셀프 과거 공식몰 접근 불가 또는 비활성.",
@@ -53691,6 +53704,7 @@
       "nextEligibleAt": "2026-12-07T06:38:20.125Z",
       "latestReadyDeploymentId": "dpl_Fs5fJrcGwTdx2JaktSs5ynmzK23A",
       "latestReadyCommit": "7f99191624f92a16b4d756fafe6a57264241be70"
-    }
+    },
+    "mainExactLookupVerified": 4
   }
 }
