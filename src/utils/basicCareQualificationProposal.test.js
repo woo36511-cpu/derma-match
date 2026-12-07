@@ -58,10 +58,10 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(creams.next.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===null&&!relatedBlocker(x.lookupId,formulas[x.lookupId]))).toBe(true);
  // The actual 500ml SKU must not jump the queue past its held 200ml sibling.
  const relatedId="lookup:bioderma:1301";
- if(result.needsEvidence.some(x=>x.lookupId===relatedId)&&relatedBlocker(relatedId,formulas[relatedId])){
-  expect(creams.deferred.find(x=>x.lookupId===relatedId)?.reason).toBe(relatedBlocker(relatedId,formulas[relatedId]));
-  expect(creams.next.some(x=>x.lookupId===relatedId)).toBe(false);
- }
+ const relatedReason=relatedBlocker(relatedId,formulas[relatedId]);
+ const expectedRelatedReason=result.needsEvidence.some(x=>x.lookupId===relatedId)&&relatedReason?relatedReason:undefined;
+ expect(creams.deferred.find(x=>x.lookupId===relatedId)?.reason).toBe(expectedRelatedReason);
+ expect(Boolean(expectedRelatedReason&&creams.next.some(x=>x.lookupId===relatedId))).toBe(false);
  const knownCases=["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"].filter(id=>result.needsEvidence.some(x=>x.lookupId===id));
  expect(knownCases.filter(id=>!knownBlockers[id])).toEqual([]);
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
