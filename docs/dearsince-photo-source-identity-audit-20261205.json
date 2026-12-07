@@ -5346,7 +5346,15 @@
         "visualEvidence": "Search preview visibly shows single white tube, green cap, SIDMOOL, GREEN TEA FOAM CLEANSING, 120 ml; no person or added ad. Official title and size agree; current official package image not rendered. Global page robot challenge; no bypass or automated source approval.",
         "alternativePage": "https://catalog.11st.co.kr/mw/4170889?trCtgrNo=950076&trTypeCd=MAS05",
         "alternativeImage": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/cat/21/1/7/0/8/8/9/iZIxV/4170889_1.jpg",
-        "alternativeVisual": "direct image unavailable"
+        "alternativeVisual": "direct image unavailable",
+        "directImageRenderedThisReview": true,
+        "existingMapLogoDirectlyViewed": true,
+        "currentMainOfficialPhotoMapEntryVerified": true,
+        "currentMainRawCatalogIdVerified": true,
+        "currentMainBundledOverride": null,
+        "currentEffectiveSearchIdentityVerified": false,
+        "robotsStatus": "unverified_web_reader_unavailable",
+        "directImageEvidence": "720x720 displayed image: white tube, mint cap, SIDMOOL GREEN TEA FOAM CLEANSING, 녹차 퓨어 스킨 폼 클렌징, 120 ml, no added advertising/person. Both Hwahae product pages require robot verification; no bypass. Official page names Korean and English product and 120ml; official image inaccessible."
       },
       "lookup:sidmool:219": {
         "id": "lookup:sidmool:219",
@@ -5373,11 +5381,25 @@
         "retailerPage": "https://www.testerkorea.net/product/36004-47184/sidmool-min-jung-gi-egf-ampoule-11ml",
         "image": "https://image.makewebeasy.net/makeweb/0/S3M3eCgZP/SIDMOOL/JM1452_10.jpg",
         "visualEvidence": "Search preview visibly shows single amber dropper bottle, gold label MIN JUNG GI E.G.F AMPOULE SIDMOOL, no person or added ad. Retailer explicitly names Korean product and 11ml, matching official title and size. Volume not legible on image; current official package not rendered. Retailer copyright notice present; reuse/access not determined.",
-        "independentIdentityPage": "https://www.hwahae.co.kr/goods/50904?goods_tab=goods_info"
+        "independentIdentityPage": "https://www.hwahae.co.kr/goods/50904?goods_tab=goods_info",
+        "directImageRenderedThisReview": true,
+        "existingMapLogoDirectlyViewed": true,
+        "currentMainOfficialPhotoMapEntryVerified": true,
+        "currentMainRawCatalogIdVerified": true,
+        "currentMainBundledOverride": null,
+        "currentEffectiveSearchIdentityVerified": false,
+        "robotsStatus": "unverified_web_reader_unavailable",
+        "directImageEvidence": "600x600 displayed image: amber dropper bottle, gold label MIN JUNG GI E.G.F AMPOULE SIDMOOL, no added advertising/person. Retailer product page explicitly labels 11ml in both languages; small retailer-linked image matches bottle. Official page confirms 11ml; exact current official image and volume on bottle not verified."
       }
     },
     "visualPreviewCount": 2,
     "verifiedReplacementCount": 0,
-    "notes": "Official page text retrieved, actual official image not exposed. Search preview not verified binary. Preserve existing records and find permitted image access."
+    "notes": "Official page text retrieved, actual official image not exposed. Search preview not verified binary. Preserve existing records and find permitted image access.",
+    "replacementGateFollowup": {
+      "pr": 673,
+      "head": "ba1c9cf1de568754d79a91df8c0db445807d1ac5",
+      "status": "CI_pending",
+      "reason": "repair_needed currently accepts only technically broken sources, not visually unsuitable decodable logos; separate exact source visual evidence support added in proposed PR."
+    }
   }
 }
