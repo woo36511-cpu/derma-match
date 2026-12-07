@@ -1,4 +1,4 @@
-import {basicCareInciAlias,matchesBasicCareCaution,matchesBasicCareSupport} from "./basicCareIngredientContext";
+import {basicCareInciAlias,contextualIngredientReview,matchesBasicCareCaution,matchesBasicCareSupport} from "./basicCareIngredientContext";
 import {createHash} from "crypto";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import formulas from "../data/verifiedRoutineFormulas.json";
@@ -135,4 +135,17 @@ test("functional actives missing from old regex are routed to individual review 
   expect(matchesBasicCareCaution(label,/never-match/u)).toBe(true);
  }
  expect(matchesBasicCareCaution("KOJIC DIPALMITATE",/never-match/u)).toBe(false);
+});
+
+
+test("contextual queue recognizes exact INCI caution aliases like the runtime without rewriting labels",()=>{
+ const labels=["GLYCOLIC ACID (100 ppm)","ALCOHOL DENAT.","LAVANDULA ANGUSTIFOLIA OIL","GLYCERIN/OTHER","BAKUCHIOL"];
+ const snapshot=[...labels];
+ const rows=contextualIngredientReview(labels,/글라이콜릭애씨드|변성알코올|라벤더오일/u,"leave_on");
+ expect(rows.map(x=>[x.label,x.family])).toEqual([
+  [labels[0],"exfoliation_or_ph_review"],[labels[1],"alcohol"],[labels[2],"fragrance_or_sensitization_signal"],[labels[4],"functional_active_review"]
+ ]);
+ expect(rows[0].quantity).toEqual({value:100,unit:"ppm"});
+ expect(rows.every(x=>x.approvalEffect==="none"&&x.exposure==="leave_on")).toBe(true);
+ expect(labels).toEqual(snapshot);
 });
