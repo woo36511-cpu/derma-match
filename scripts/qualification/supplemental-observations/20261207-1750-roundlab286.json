@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "903a3486839d84660661d96c682eb44bb03641ae",
+  "checkedAt": "2026-12-07",
+  "status": "supplemental_only_no_approval_effect",
+  "records": [
+    {
+      "lookupId": "lookup:roundlab:286",
+      "formulaHash": "d8f785c7d5d577d2eae0309cae552d4dff5ff5857ab114b4aae1bd5b0fa2878b",
+      "name": "라운드랩 약콩 QLA 베리어 크림",
+      "volume": "80ml",
+      "canonicalUrl": "https://m.roundlab.co.kr/product/%EC%95%BD%EC%BD%A9-qla-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-80ml/286/",
+      "sources": [
+        {
+          "url": "https://mobile.a-bly.com/goods/55617253",
+          "type": "brand_operator_marketplace_supplemental",
+          "quote": "본품 적당량을 취해 피부에 골고루 펴 바른다.",
+          "observation": "판매자 서린컴퍼니, 동일 제품명 및 80ml, 기능성 심사 여부 예 표시. 가려움 개선 태그; 성분표는 상세 참조, 현행 처방 연결 미완료."
+        },
+        {
+          "url": "https://pibudap.vercel.app/p/roundlab-soybean-qla-barrier-cream/",
+          "type": "secondary_public_data_reference_unverified_primary",
+          "observation": "2025-08-22 피부장벽 기능 회복·가려움 개선 심사 기록이라는 2차 조회 자료. 식약처 원문 및 해당 SKU 확인 전 기능성 확정 금지."
+        },
+        {
+          "url": "https://k-sale.com/kr/round-lab-soybean-qla-barrier-cream-80ml.html",
+          "type": "retailer_supplemental",
+          "observation": "동일 명칭·80ml·코스맥스, 표시 48개 성분 순서 및 ppm 공백 제외 기존 기록과 육안 일치. 집중 가려움 관리 부위 사용 안내 및 2/4주 가려움·장벽·보습 결과 광고, 30명 피부자극 시험 주장. 시험기관 원문, 측정 척도·표본·현행 시험 처방 연결 및 판매권한 미확인. 객관적 효과/저자극으로 승격 금지."
+        }
+      ],
+      "remaining": [
+        "식약처 심사 원문과 정확한 국내 SKU/처방 버전 연결",
+        "일반 보습과 가려움 개선 기능성 전용 경로 분리 검토",
+        "공식 얼굴 용도와 시험 조건/원보고서"
+      ],
+      "contact": "070-7717-0675",
+      "inquiryStatus": "not sent",
+      "approvalEffect": "none"
+    }
+  ],
+  "routeLog": [
+    {
+      "id": "lookup:skin1004:381",
+      "result": "기존 1616 배치 글로벌 자료 중복 제외"
+    },
+    {
+      "id": "lookup:avca:237",
+      "result": "기존 0650 배치 공급사 답변/표시 충돌 중복 제외"
+    },
+    {
+      "id": "lookup:roundlab:230",
+      "result": "기존 230-254 배치 판매자 고시 및 공식 페이지 중복 제외"
+    }
+  ],
+  "metrics": {
+    "productsInvestigated": 4,
+    "newSupplementalProducts": 1,
+    "newFormalFacts": 0,
+    "newApprovalProposals": 0,
+    "mainApprovalIncrease": 0,
+    "productionIncrease": "unverified"
+  },
+  "dedup": "main 근거 및 해당 후보 관련 PR/보조 배치 브랜치 확인. QLA 관련 검색 결과 기존 배치 미발견; 역사 전체 미확인. 기존 실제 evaluator 47775142500의 해시와 최신 formula record 완전 동일 확인. 전성분 재수집/수정 없음."
+}
