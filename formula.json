@@ -8072,10 +8072,17 @@
       "status": "exact_volume_needs_review"
     },
     "lookup:avene:3282770138801": {
+      "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "name": "아벤느 컨트롤 크림",
-      "officialUrl": "https://www.eau-thermale-avene.co.kr/p/ddolrerangseu-keonteurol-keurim-3282770138801-dc3af3fd",
       "volume": "40ml",
-      "status": "queued_for_formula_review"
+      "officialUrl": "https://www.eau-thermale-avene.co.kr/p/ddolrerangseu-keonteurol-keurim-3282770138801-dc3af3fd",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
+      "formulaGuardVersion": 1,
+      "lastFormulaHash": "6ae56f56889c3a0f263205497d9cecc254a85327fcca9e083358ad65f93d5a37",
+      "formulaChanged": false
     },
     "lookup:avene:3282770144130": {
       "name": "아벤느 이드랑스 아쿠아 크림-인-젤 EX",
@@ -15829,7 +15836,7 @@
       "name": "이즈앤트리 어니언 뉴페어 버블 토너",
       "volume": "100ml",
       "officialUrl": "https://isntree.com/product/%EC%96%B4%EB%8B%88%EC%96%B8-%EB%89%B4%ED%8E%98%EC%96%B4-%EB%B2%84%EB%B8%94-%ED%86%A0%EB%84%88-100ml/600/",
-      "attemptedAt": "2026-12-06T16:30:47.468Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -16049,7 +16056,7 @@
       "name": "제이엠솔루션 윤광 플라워 퍼밍 클렌징 워터 로즈",
       "volume": "500ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3422",
-      "attemptedAt": "2026-12-06T16:30:47.468Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -16348,7 +16355,7 @@
       "name": "주미소 포어 클리어링 클렌징 오일",
       "volume": "200ml",
       "officialUrl": "https://jumiso.co.kr/product/%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/83/",
-      "attemptedAt": "2026-12-06T16:30:47.468Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -25294,7 +25301,7 @@
       "name": "넘버즈인 3번 보들보들 모공결 세럼",
       "volume": "30ml",
       "officialUrl": "https://numbuzin.com/product/3%EB%B2%88-%EB%B3%B4%EB%93%A4%EB%B3%B4%EB%93%A4-%EB%AA%A8%EA%B3%B5%EA%B2%B0-%EC%84%B8%EB%9F%BC-30ml/179/",
-      "attemptedAt": "2026-12-07T05:00:41.812Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "bffc821fd9330dbde5925b71514cbc48a3e58a29c89f842adbdbaf85fbb26855",
       "formulaChanged": false
@@ -26838,7 +26845,7 @@
       "name": "원씽 HA 히알루론산 에센스",
       "volume": "150ml",
       "officialUrl": "https://www.onething.kr/product/ha-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%97%90%EC%84%BC%EC%8A%A4-150ml/207/",
-      "attemptedAt": "2026-12-06T18:00:58.584Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -32381,13 +32388,15 @@
       "formulaChanged": false
     },
     "lookup:sidmool:77207": {
-      "name": "시드물 호장근 앰플",
-      "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77207",
-      "volume": "210ml",
-      "attemptedAt": "2026-12-06T06:15:50.936Z",
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "시드물 호장근 앰플",
+      "volume": "210ml",
+      "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77207",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
+      "formulaGuardVersion": 1,
       "formulaChanged": false
     },
     "lookup:sidmool:77208": {
@@ -36780,7 +36789,7 @@
       "name": "땡큐파머 바쿠비타 리바이탈라이징 앰플",
       "volume": "50ml",
       "officialUrl": "https://tyfmall.co.kr/product/%EB%B0%94%EC%BF%A0%EB%B9%84%ED%83%80-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95-%EC%95%B0%ED%94%8C-50ml/98/",
-      "attemptedAt": "2026-12-06T16:30:47.468Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38961,7 +38970,7 @@
       "name": "아로마티카 슈퍼 티트리 클레이 마스크 클렌저 2개",
       "volume": "150ml",
       "officialUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2730",
-      "attemptedAt": "2026-12-07T05:00:41.812Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "0d44217e2470930b58969522b31a2a5299367a2e7f6e097e66364e8e944bea79",
       "formulaChanged": false
@@ -50984,7 +50993,7 @@
       "name": "프레쥬 어성초 블레미쉬 크림",
       "volume": "100ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%96%B4%EC%84%B1%EC%B4%88-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%ED%81%AC%EB%A6%BC-100ml/67/",
-      "attemptedAt": "2026-12-06T16:30:47.468Z",
+      "attemptedAt": "2026-12-07T06:30:31.215Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -80110,24 +80119,19 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:77207",
       "lookup:sidmool:77208",
       "lookup:sidmool:77215",
       "lookup:sidmool:77220",
       "lookup:sidmool:77224",
-      "lookup:fraijour:67",
       "lookup:fraijour:70",
       "lookup:fraijour:76",
       "lookup:fraijour:77",
       "lookup:fraijour:82",
-      "lookup:isntree:600",
       "lookup:isntree:610",
-      "lookup:jmsolution:3422",
       "lookup:jmsolution:3444",
       "lookup:jmsolution:3445",
       "lookup:jmsolution:3446",
       "lookup:jmsolution:3447",
-      "lookup:jumiso:83",
       "lookup:jumiso:95",
       "lookup:jumiso:96",
       "lookup:jumiso:99",
@@ -80146,7 +80150,6 @@
       "lookup:onedaysyou:290",
       "lookup:onedaysyou:472",
       "lookup:onedaysyou:473",
-      "lookup:tyf:98",
       "lookup:aplb:297",
       "lookup:aplb:299",
       "lookup:aplb:301",
@@ -80231,7 +80234,6 @@
       "lookup:nacific:278",
       "lookup:nacific:28",
       "lookup:onedaysyou:492",
-      "lookup:onething:207",
       "lookup:onething:221",
       "lookup:onething:222",
       "lookup:onething:233",
@@ -80240,7 +80242,6 @@
       "lookup:ongredients:108",
       "lookup:ongredients:109",
       "lookup:ongredients:168",
-      "lookup:avene:3282770138801",
       "lookup:avene:3282770144130",
       "lookup:avene:3282770146394",
       "lookup:aplb:261",
@@ -80294,7 +80295,6 @@
       "lookup:mediheal:1758",
       "lookup:mediheal:1759",
       "lookup:aprilskin:1531",
-      "lookup:aromatica:2730",
       "lookup:blancnature:261",
       "lookup:carenology:182",
       "lookup:carenology:183",
@@ -80320,7 +80320,6 @@
       "lookup:leaders:840",
       "lookup:leaders:851",
       "lookup:leaders:908",
-      "lookup:numbuzin:179",
       "lookup:numbuzin:183",
       "lookup:numbuzin:20",
       "lookup:numbuzin:24",
