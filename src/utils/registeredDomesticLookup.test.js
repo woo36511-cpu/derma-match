@@ -37,6 +37,8 @@ test.each([
   ["listed:9411269106dfa9d09978c49f", "serum", "30ml", "https://www.innonmall.com/goods/goods_view.php?goodsNo=1000001598"],
   ["listed:1d5a48f8d0be2ef49a115fee", "cleanser", "200ml", "https://www.lgcaremall.com/product/detail/A50019246"],
   ["listed:09d6b9f4e89e3f23c14b2ad6", "moisturizer", "50ml", "https://www.bepanthol.co.kr/ko/bepanthol-night-face-cream/"],
+  ["listed:2f86094060cc8cde9f1511bb", "cleanser", "200g", "https://www.mandom.co.kr/product/%EB%B9%84%ED%8E%98%EC%8A%A4%ED%83%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%AC%B4%EC%8A%A4%ED%8F%BC-%EB%94%A5-%ED%81%B4%EB%A6%AC%EC%96%B4-200g/977/category/38/display/1/"],
+  ["listed:66f0f394af1e7fbc7ebf0aaf", "cleanser", "200g", "https://www.mandom.co.kr/product/%EB%B9%84%ED%8E%98%EC%8A%A4%ED%83%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%AC%B4%EC%8A%A4%ED%8F%BC-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-200g/965/category/38/display/1/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
