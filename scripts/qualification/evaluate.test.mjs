@@ -300,3 +300,41 @@ test('20261207 Cicapio serial integration matches native reconciler and preserve
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('CICAPIO_SERIAL_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),id,formulaHash:batch[id].formulaHash,beforeGaps:old.gaps,afterGaps:target.gaps,approvalEffect:'none'}));
 });
+
+
+test('serial December 8 thermal and Atoderm role fields replay through native reconciler',async(t)=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const names=["avene-thermal-role-20261208-0050.json","atoderm1301-role-20261208-0250.json"];
+ const main=structuredClone(published),batches=[],ids=[];
+ for(const name of names){
+  const rows=await read('./evidence-batches/'+name);
+  for(const [id,row] of Object.entries(rows)){
+   if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash||published[id]?.formulaHash!==row.formulaHash){t.diagnostic(id+' historical formula no longer active');continue;}
+   assert.deepEqual(published[id].facts.role,row.facts.role);
+   assert.deepEqual(published[id].observations,row.observations);
+   if(id==='lookup:avene:3282779003131')delete main[id];else delete main[id].facts.role;
+   batches.push({name,rows:{[id]:row}});ids.push(id);
+  }
+ }
+ if(!ids.length){t.skip('Historical formulas no longer active');return;}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const args={main,formulas,listings,batches};
+ const snapshot=structuredClone({published,args,approvals});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.equal(result.added.length+result.updated.length,ids.length);
+ assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published),targets=new Set(ids);
+ assert.deepEqual(before.filter(x=>!targets.has(x.lookupId)),after.filter(x=>!targets.has(x.lookupId)));
+ for(const id of ids){const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);assert.ok(a.gaps.includes('official_basic_role_unconfirmed'));assert.deepEqual(z.gaps,a.gaps.filter(g=>g!=='official_basic_role_unconfirmed'));assert.equal(z.estimates.sensitivitySafe,false);}
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({published,args,approvals},snapshot);
+ console.log('THERMAL_ATODERM_SERIAL '+JSON.stringify({ids,added:result.added,updated:result.updated,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
+});
