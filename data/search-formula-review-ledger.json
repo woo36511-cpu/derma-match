@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T23:03:23.384Z",
-  "catalogCommit": "65b807625c3877324e00b1bd5527aee87046ad39",
-  "previousVerifiedFormulaRecords": 335,
+  "updatedAt": "2026-12-07T23:26:40.263Z",
+  "catalogCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
+  "previousVerifiedFormulaRecords": 338,
   "lastCheckedLookupId": "listed:c3b452caf07365fba14cb1a2",
   "nextLookupIds": [
     "listed:01fcd9b731680a78c1024194",
@@ -22914,11 +22914,12 @@
         "글루타티온"
       ],
       "hydrationSignal": true,
-      "status": "verified_pending_ci_and_merge",
-      "publication": "pr_720_pending",
+      "status": "verified_merged_main",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/720",
-      "prHead": "3a422eff5244c69d894f1c1f64e1bb420ebf42e5",
-      "reason": "국내 공식몰 SKU 15 상세 이미지의 제품명·200ml 용량·전체 전성분을 직접 판독. 추천 자격은 변경하지 않음."
+      "prHead": "a99d5ea7c22df4118cca8fe428b3f04b2464ec2f",
+      "reason": "국내 공식몰 SKU 15 상세 이미지의 제품명·200ml 용량·전체 전성분을 직접 판독. 추천 자격은 변경하지 않음.",
+      "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84"
     },
     {
       "id": "listed:27aea88ce80ff59ed9f7a743",
@@ -22991,13 +22992,14 @@
         "카퍼트라이펩타이드-1"
       ],
       "hydrationSignal": true,
-      "status": "verified_pending_ci_and_merge",
-      "publication": "pr_720_pending",
+      "status": "verified_merged_main",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/720",
-      "prHead": "3a422eff5244c69d894f1c1f64e1bb420ebf42e5",
+      "prHead": "a99d5ea7c22df4118cca8fe428b3f04b2464ec2f",
       "manufacturer": "(주)해피엘앤비",
       "responsibleDistributor": "(주)제이메르",
-      "reason": "국내 공식몰 SKU 50 법정 고시 이미지에서 제품명·100ml 용량·전체 전성분을 직접 판독. 추천 자격은 변경하지 않음."
+      "reason": "국내 공식몰 SKU 50 법정 고시 이미지에서 제품명·100ml 용량·전체 전성분을 직접 판독. 추천 자격은 변경하지 않음.",
+      "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84"
     },
     {
       "id": "listed:20d005cb1e8a190fd238db7b",
@@ -23051,13 +23053,14 @@
         "아시아틱애씨드"
       ],
       "hydrationSignal": true,
-      "status": "verified_pending_ci_and_merge",
-      "publication": "pr_720_pending",
+      "status": "verified_merged_main",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/720",
-      "prHead": "3a422eff5244c69d894f1c1f64e1bb420ebf42e5",
+      "prHead": "a99d5ea7c22df4118cca8fe428b3f04b2464ec2f",
       "manufacturer": "(주)해피엘앤비",
       "responsibleDistributor": "(주)제이메르",
-      "reason": "국내 공식 SKU 16·50ml와 일치하는 GS SHOP 법정 전체 전성분 고시를 확인. 추천 자격은 변경하지 않음."
+      "reason": "국내 공식 SKU 16·50ml와 일치하는 GS SHOP 법정 전체 전성분 고시를 확인. 추천 자격은 변경하지 않음.",
+      "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84"
     },
     {
       "id": "listed:a9aab40ed5d299ca2f7f9328",
@@ -23098,11 +23101,11 @@
   ],
   "counts": {
     "searchEligible": 8356,
-    "verifiedInMain": 335,
-    "pendingInMain": 8021,
+    "verifiedInMain": 338,
+    "pendingInMain": 8018,
     "verifiedLedgerOnly": 2
   },
-  "catalogCountCommit": "65b807625c3877324e00b1bd5527aee87046ad39",
+  "catalogCountCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
   "lastBatch": {
     "previousBatchMerge": "9c20c219abf6addd39fd919eaee6d55cc23b36c3",
     "newVerified": 3,
@@ -23123,13 +23126,15 @@
       "listed:c3b452caf07365fba14cb1a2"
     ],
     "outOfScopeLookupIds": [],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "pr_720_pending_preservation_pr_664",
+    "actualMerge": true,
+    "mergedThisBatch": 3,
+    "publication": "merged_main_after_full_ci_and_readonly_replay",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/720"
     ],
-    "mergeCommits": [],
+    "mergeCommits": [
+      "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84"
+    ],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -23139,16 +23144,16 @@
     "ci": {
       "latestMainBeforeMerge": "65b807625c3877324e00b1bd5527aee87046ad39",
       "pr": 720,
-      "prHead": "3a422eff5244c69d894f1c1f64e1bb420ebf42e5",
+      "prHead": "a99d5ea7c22df4118cca8fe428b3f04b2464ec2f",
       "firstHead": "ddbf2964f8af4439c0e6ca81776f4926e230772c",
       "firstReplayRunId": 47939641628,
       "firstReplayConclusion": "failure",
       "firstReplayCause": "32 existing parser-miss holds plus lookup:banobagi:302 missing catalog volume; no candidate formula hash conflict observed",
       "banobagiVolumeRepairCommit": "3a422eff5244c69d894f1c1f64e1bb420ebf42e5",
-      "latestHeadStatus": "workflows_running",
+      "latestHeadStatus": "all_workflows_success_and_merged",
       "relatedPreservationPr": {
         "pr": 664,
-        "state": "open_draft",
+        "state": "open_draft_not_merged",
         "head": "1678444bdcc34affd05dfe90af9e9bb0db15f7be",
         "mergeable": true,
         "workflowRuns": [
@@ -23156,9 +23161,24 @@
           47729326950
         ],
         "conclusions": "success",
-        "overlapAvoided": true
+        "overlapAvoided": true,
+        "requiredForPr720Merge": false,
+        "note": "PR #720 current-main read-only replay passed without merging #664; no overlap introduced."
       },
-      "userActionRequired": "PR #664 is draft and explicitly disallows automatic merge; PR #720 cannot pass replay until its preservation fix is merged or otherwise authorized."
+      "userActionRequired": false,
+      "regressionRunId": 47941829875,
+      "regressionConclusion": "success",
+      "readOnlyReplayRunId": 47941829799,
+      "readOnlyReplayConclusion": "success",
+      "otherWorkflowRunIds": [
+        47941829894,
+        47941829965,
+        47941829795,
+        47941829777,
+        47941829792,
+        47941829810
+      ],
+      "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84"
     },
     "listedFormulaBridgeRecheck": {
       "supersededPr": 588,
@@ -23186,7 +23206,7 @@
       },
       "acceptedLengthRange": "20-24"
     },
-    "remainingPending": 8021,
+    "remainingPending": 8018,
     "nextLookupIds": [
       "listed:01fcd9b731680a78c1024194",
       "listed:f47e5f60905bd9aadf2dbd9e",
@@ -23196,9 +23216,9 @@
       "listed:d63ecb9acc6a9210909ab72d",
       "listed:5254f278f0c9ba468595d324"
     ],
-    "userActionRequired": true
+    "userActionRequired": false
   },
-  "mergeCommit": "9c20c219abf6addd39fd919eaee6d55cc23b36c3",
+  "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -28082,19 +28102,7 @@
       "userActionRequired": false
     }
   },
-  "pendingPublication": {
-    "pr": 720,
-    "head": "3a422eff5244c69d894f1c1f64e1bb420ebf42e5",
-    "verifiedLookupIds": [
-      "listed:6fe529bf9c0c46ecad2c29ef",
-      "listed:27aea88ce80ff59ed9f7a743",
-      "listed:20d005cb1e8a190fd238db7b"
-    ],
-    "blockedByDraftPr": 664,
-    "blockedReason": "read-only publication replay requires the non-overlapping preservation fix in draft PR #664",
-    "banobagiVolumeRepairIncluded": true,
-    "productionDeploymentRequested": false
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -28123,13 +28131,13 @@
     },
     "toner": {
       "searchEligible": 1453,
-      "verifiedInMain": 45,
-      "pendingInMain": 1408
+      "verifiedInMain": 46,
+      "pendingInMain": 1407
     },
     "serum": {
       "searchEligible": 2433,
-      "verifiedInMain": 78,
-      "pendingInMain": 2355
+      "verifiedInMain": 80,
+      "pendingInMain": 2353
     },
     "moisturizer": {
       "searchEligible": 2306,
