@@ -94,3 +94,19 @@ test("synthetic reviewed facts open a proposal only after runtime and experience
  expect((await proposeBasicCareApprovals(tArgs)).added).toHaveLength(0);
  expect((await proposeBasicCareApprovals({...tArgs,categoryReviews:{[id]:{lookupId:id,formulaHash:th,sourceUrl,reviewedAt:checkedAt,ordinaryUseConfirmed:true,unresolvedCautions:false,format:"leave_on",rinseOff:false,reviewNote:"Synthetic test only"}}})).added).toHaveLength(1);
 });
+
+test("published Manyo milk proposal equals actual planner output and retains exact experience identity",async()=>{
+ const id="lookup:manyo:1000000395",f=formulas[id],now=Date.now(),record=registry.records.find(x=>x.lookupId===id);
+ expect(record).toBeDefined();
+ const previous={...registry,records:registry.records.filter(x=>x.lookupId!==id)};
+ const select=records=>selectReviewedBasicCare({inputs,confirmation,records,fingerprint,now});
+ const occupiedCheck=(key,formula)=>{const resolved=getRoutineLookupProduct(key),canonical=getCanonicalRoutineProductId(key);return Boolean(getProductById(key)||!resolved||String(resolved.id)!==key||(canonical!=null&&String(canonical)!==key)||products.some(x=>norm(x.name)===norm(formula.name)&&norm(x.volume)===norm(formula.volume)));};
+ const experienceCheck=async (p,formula)=>{const used=getRecheckExperienceProducts([{id:p.id,reaction:"comfortable"}],[],{[p.id]:{status:"consistent"}});const never=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}});return used.length===1&&used[0].id===p.id&&used[0].volume===formula.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash&&never.length===0;};
+ const result=await proposeBasicCareApprovals({registry:previous,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,experienceCheck,now});
+ expect(result.added.find(x=>x.lookupId===id)).toEqual(record);
+ const before=await select(previous.records),after=await select(registry.records),p=after.find(x=>x.id===id);
+ expect(p).toMatchObject({slot:"cleanser",formulaHash:await fingerprint(f),hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+ expect(before.every(x=>after.some(y=>y.id===x.id&&y.formulaHash===x.formulaHash))).toBe(true);
+ expect(await experienceCheck(p,f)).toBe(true);
+ expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:registry.records,fingerprint,now})).toEqual([]);
+});
