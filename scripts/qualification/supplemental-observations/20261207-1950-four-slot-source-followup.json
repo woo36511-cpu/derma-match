@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-07",
+  "baseSha": "9c8d4e1c29aef6ccf4dc2042de89021b4a24373e",
+  "sourceEvaluation": "PR #703 candidate evaluator run 47803635188 (not main publication); four slots equal priority",
+  "records": [
+    {
+      "lookupId": "lookup:blancnature:261",
+      "formulaHash": "095f3f6072104a7f241f51e4dc36d3ef342aca4eacf2ef6376066ba1de74fad5",
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://blancnature.co.kr/article/qa/6/28044/",
+      "sourceType": "official_brand_qa_historical",
+      "sourceSnapshot": "search index collected about two months earlier; published about 1.5 years earlier per search result",
+      "observation": "브랜드 운영팀 답변: 진정·보습·장벽 강화에 초점이라는 제조사 설명. 공개 답변의 저자극 표현은 안전 근거로 인정하지 않음.",
+      "identity": "현행 261 30ml의 기존 성분표에 언급된 대표 성분은 있으나 답변 당시 SKU·용량·처방 버전 특정 불가. #658에서 261/264 동일 표시 이미지 확인 이력은 별개.",
+      "next": "261 공식 상세 사용법 이미지 또는 현재 처방과 연결되는 브랜드 공식 답변 필요. 공식 연락처 information@blancnature.co.kr; 외부 발송 없음.",
+      "status": "supplement_only_hold"
+    },
+    {
+      "lookupId": "lookup:fation:1022",
+      "formulaHash": "0ec9c274bb43354217fd55797eb8e05c0a229a60039a2735a8e2a018f1e284e9",
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://fation.co.kr/product/%ED%8F%AC%EB%8F%84%EB%8B%B9-%EC%88%98%EB%B6%84-3%EC%A2%85-%EC%84%B8%ED%8A%B8%ED%86%A0%EB%84%88%ED%81%AC%EB%A6%BC%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A910%EB%A7%A4/1032/%7B",
+      "sourceType": "official_domestic_other_pack",
+      "sourceSnapshot": "search index collected about two months earlier",
+      "observation": "공식 수분 3종 세트에 포도당 하이드로 크림 90ml 명시. 수분 라인 분류의 제조사 설명이며 정량 보습 시험이 아님. 기존 5ml 얼굴용도·사용법은 반복 집계 제외.",
+      "identity": "90ml는 5ml SKU 1022와 용량이 다름. 제조업자 및 책임판매업자 명칭, 공개 고시 처방의 순서가 기존 기록과 부합하나 제조 배치 및 동일 완제품 성능 확인 불가.",
+      "next": "5ml 직접 상세 이미지/공식 설명에서 보습 역할 확인 또는 공식 제조사 확인(080-920-3003); 외부 발송 없음.",
+      "status": "supplement_only_hold"
+    }
+  ],
+  "attempts": [
+    {
+      "lookupId": "lookup:anua:463",
+      "formulaHash": "a2ad8e58e8d9d9167b7e1f8bf908ff485f5074e1aaf8a779c4bf61b6e6d6393b",
+      "url": "https://www.anua.kr/product/detail.html?cate_no=87&product_no=463",
+      "outcome": "#668의 동일 표기 차이·팩 겸용 주의 재확인, 신규 근거 0; 전성분 검수 인계 유지, 다음 공식 현행 포장/제조사 자료 필요"
+    },
+    {
+      "lookupId": "lookup:numbuzin:183",
+      "formulaHash": "9c34c6194c8c3d2e4af233082a8fd8d3b9856788d5f4d1e134a6c39000523925",
+      "url": "https://numbuzin.com/product/3%EB%B2%88-%EB%B3%B4%EB%93%A4%EB%B3%B4%EB%93%A4-%ED%8D%BC%EC%8A%A4%ED%8A%B8%EA%B2%B0-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-200ml/183/category/57/display/1/",
+      "outcome": "기존 공식 사용법·기능성 표시 반복 확인, 신규 근거 0; 얼굴 용도 및 보습 역할, 기능성 상세·주의 확인 필요"
+    }
+  ],
+  "counts": {
+    "attempted": 4,
+    "newSupplementProducts": 2,
+    "newCanonicalFacts": 0,
+    "approvalProposals": 0
+  },
+  "approvalEffect": "none",
+  "productionEffect": "none"
+}
