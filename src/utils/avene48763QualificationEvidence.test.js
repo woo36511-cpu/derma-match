@@ -1,4 +1,5 @@
 /** @jest-environment node */
+/* global globalThis */
 import {createHash} from "crypto";
 
 import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
