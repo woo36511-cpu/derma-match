@@ -106,7 +106,7 @@ const officialEntries = additional.map(product => {
       retail.brand !== product.brand || retail.category !== product.category ||
       (product.volume && normalize(retail.volume) !== normalize(product.volume))) return product;
   backCompatLookupIds.set(product.id, retail.id);
-  return { ...product, ...retail, aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
+  return { ...product, ...retail, experienceLookupId: product.id, aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
 });
 const listedReadyById = new Map(listedFormulaBridge.buildListedBridge(retailLookup,
   [...expansion.products, ...lookup.products], [...(expansion.discontinued ?? []), ...(lookup.discontinued ?? [])],

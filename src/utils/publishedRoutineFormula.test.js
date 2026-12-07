@@ -8,6 +8,23 @@ import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRo
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
 
+test("reuses the exact Mediheal SKU 957 formula for its listed search ID without duplicating the formula", () => {
+  const id = "listed:19ded56a7521e3868cb1b574";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas["lookup:mediheal:957"];
+  expect(product).toMatchObject({
+    id,
+    experienceLookupId: "lookup:mediheal:957",
+    name: "메디힐 티트리 진정 수분 세럼",
+    category: "serum",
+    volume: "40ml",
+    officialUrl: "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-40ml/957/",
+  });
+  expect(Object.hasOwn(publishedFormulas, id)).toBe(false);
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toBe(formula);
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("reads the statutory Korean disclosure for the exact Blanc Nature Calming Serum listing", () => {
   const id = "lookup:blancnature:261";
   const product = getRoutineLookupProduct(id);
