@@ -619,6 +619,7 @@ def run_locked(args):
         outcomes[v['status']]+=1
         if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
         if prev.get('photoHealth'): v['photoHealth']=prev['photoHealth']
+        if prev.get('photoVisualDefect'): v['photoVisualDefect']=prev['photoVisualDefect']
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
     # Re-run publication eligibility over the complete effective catalog after every collection.
