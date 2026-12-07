@@ -739,6 +739,10 @@ verifiedFixtureEach([
   ["lookup:avca:303", "toner", "120ml", 29, "세라마이드이오피"],
   ["lookup:avca:306", "serum", "50ml", 38, "리모넨"],
   ["lookup:avca:307", "moisturizer", "120ml", 35, "포타슘하이알루로네이트"],
+  ["lookup:avca:308", "moisturizer", "100ml", 60, "마데카식애씨드"],
+  ["lookup:avca:309", "moisturizer", "50ml", 46, "세라마이드이오피"],
+  ["lookup:avca:310", "moisturizer", "100ml", 50, "메티오닌"],
+  ["lookup:avca:311", "moisturizer", "100ml", 38, "세라마이드이오피"],
 ])("publishes the exact Korean AVCA disclosure for %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
