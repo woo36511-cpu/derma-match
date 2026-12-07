@@ -1,5 +1,11 @@
 /** @jest-environment node */
 import {createHash} from "crypto";
+import {serialize,deserialize} from "v8";
+
+// Jest VM does not expose Node structuredClone even in its node environment.
+const nativeClone=globalThis.structuredClone;
+beforeAll(()=>{if(!nativeClone)globalThis.structuredClone=value=>deserialize(serialize(value));});
+afterAll(()=>{if(!nativeClone)delete globalThis.structuredClone;});
 import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
 import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
 import {qualificationListings} from "../../scripts/qualification/qualificationListings.mjs";
