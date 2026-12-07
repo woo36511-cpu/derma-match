@@ -8,7 +8,24 @@
       "ecimg.cafe24img.com",
       "cafe24.poxo.com"
     ],
-    "product_urls": {}
+    "product_urls": {},
+    "visualReviewEvidence": [
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "reviewedAt": "2026-12-07",
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644",
+        "volumeEvidence": "250ml confirmed by exact listing SKU and current main; official 150ml SKU 36 is NOT the same volume",
+        "imageCandidates": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015464408ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015464409ko.jpg?l=ko"
+        ],
+        "visualStatus": "Both direct URLs inaccessible via reader; no visual review, no alternate URL guessing, no automated access authorization or reuse basis asserted",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "locate exact 250ml standalone photo from another permitted source; do not use 150ml photo"
+      }
+    ]
   },
   "라타플랑": {
     "page_hosts": [
@@ -1542,6 +1559,48 @@
         "visualStatus": "direct URL not accessible in web reader; no visual verification",
         "binaryHashVerified": false,
         "publicationAllowed": false
+      }
+    ]
+  },
+  "닥터슈라클": {
+    "page_hosts": [
+      "www.lghmall.co.kr"
+    ],
+    "image_hosts": [],
+    "product_urls": {},
+    "officialSource": "https://www.lghmall.co.kr/service/agreement.php",
+    "officialSourceType": "official_brand_store",
+    "sourceCheckedAt": "2026-12-07",
+    "robotsUrl": "https://www.lghmall.co.kr/robots.txt",
+    "robotsStatus": "not_retrievable_by_web_reader_runtime_check_required",
+    "termsUrl": "https://www.lghmall.co.kr/service/agreement.php",
+    "termsStatus": "article_22_restricts_commercial_or_third_party_reuse_without_prior_permission",
+    "rightsStatus": "prior_permission_needed_for_this_source",
+    "publicationAllowed": false,
+    "collectionNotes": "Manufacturer's responsible distributor and official shop operator match (이지함화장품). Exact effective IDs from run 47748926267 and current raw main name/volume/SKU verified. Both primary thumbnails visually unsuitable and reuse explicitly restricted. Retain as reference only; no product URL whitelist or image host added for automatic collection. Seek independently permissible exact-product photo, no access bypass. SHA and production loading unverified.",
+    "visualReviewEvidence": [
+      {
+        "id": "listed:5a955bba26849e5d21c4d93b",
+        "officialPage": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1617",
+        "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/1617/image/detail/thumb/1617_detail_026.png",
+        "reviewedAt": "2026-12-07",
+        "volumeEvidence": "120ml in official product notice; exact SKU 1617",
+        "visualStatus": "direct image rendered: tube plus smaller accessory/container, not clean standalone product; restricted source",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "find independent exact 120ml standalone image"
+      },
+      {
+        "id": "listed:087d0df6617f89b7120d5e60",
+        "officialPage": "https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=964",
+        "image": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/detail/thumb/964_detail_050.png",
+        "alternateImage": "https://godomall.speedycdn.net/62b8849f60935a272884ea142c8a4b09/goods/964/image/magnify/thumb/964_magnify_085.png",
+        "reviewedAt": "2026-12-07",
+        "volumeEvidence": "50ml official product title and notice; exact SKU 964",
+        "visualStatus": "both direct images rendered with separate pink promotional badge; unsuitable and restricted source",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "find independent exact 50ml image without overlay"
       }
     ]
   }
