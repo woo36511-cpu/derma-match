@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:44:04.630Z",
+  "updatedAt": "2026-12-07T14:43:58.131Z",
   "catalogCommit": "22370a312c001bf28e34be9c28445427ce30db60",
   "previousVerifiedFormulaRecords": 326,
-  "lastCheckedLookupId": "lookup:banila:883",
+  "lastCheckedLookupId": "lookup:banila:885",
   "nextLookupIds": [
-    "lookup:banila:885"
+    "lookup:banobagi:195"
   ],
   "deferredLookupIds": [
     {
@@ -682,6 +682,12 @@
       "nextAction": "국내 공식 판매처의 정확한 300ml 전성분 고시 또는 현행 포장 라벨 확인.",
       "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=883",
       "alternateSourceUrl": "https://k-sale.com/kr/banila-co-clean-it-zero-bubble-cleanser-300ml.html"
+    },
+    {
+      "id": "lookup:banila:885",
+      "reason": "국내 공식 180g 상품 정체성은 확인했으나 전체 전성분은 해외·글로벌 판매 자료에서만 확인되어 국내 현행 처방 출처가 부족함.",
+      "nextAction": "㈜에프앤코·국내 공식 판매처의 180g 전체 고시 또는 현행 국내 포장 뒷면 확인.",
+      "evidenceUrl": "https://www.banila.com/product/detail.html?product_no=885"
     }
   ],
   "records": [
@@ -22643,6 +22649,21 @@
       "reason": "국내 공식몰에서 300ml 성인 얼굴용 버블 클렌저의 정체성과 국내 판매를 확인했다. K-SALE에는 대한민국 제조·300ml와 33개 전성분 전체가 공개되어 에누리 성분표와도 일치하지만, 공식 국내 판매처 또는 책임판매업자 자료임을 확인할 수 없어 국내 현행 처방 완료 근거로 승격하지 않음.",
       "nextAction": "㈜에프앤코 또는 국내 공식 판매처의 300ml 전체 전성분 고시, 혹은 현행 국내 300ml 포장 뒷면으로 동일 목록을 확인.",
       "recommendationApprovalEffect": "none"
+    },
+    {
+      "id": "lookup:banila:885",
+      "name": "바닐라코 클린 잇 제로 라이스 토닝 팩 클렌저",
+      "category": "cleanser",
+      "volume": "180g",
+      "sourceUrl": "https://www.banila.com/product/detail.html?product_no=885",
+      "evidenceUrl": "https://k-sale.com/kr/banila-co-clean-it-zero-rice-toning-pack-cleanser-180g.html",
+      "alternateSourceUrl": "https://www.kurlyglobal.com/products/m00000656780",
+      "checkedAt": "2026-12-07T14:43:58.131Z",
+      "market": "KR",
+      "status": "unverified_domestic_formula_provenance_pending",
+      "reason": "국내 공식몰에서 180g 성인 얼굴용 팩 겸용 클렌저의 정체성과 국내 판매는 확인했다. K-SALE과 Kurly Global에는 전체 전성분이 공개되어 있으나 국내 공식 판매처·책임판매업자 고시 또는 현행 국내 포장 원문임을 확인할 수 없어 국내 처방 검수 완료로 승격하지 않음.",
+      "nextAction": "㈜에프앤코의 국내 180g 전체 전성분 고시, 국내 공식 판매처 상품정보 고시 또는 현행 국내 180g 포장 뒷면으로 동일 목록을 확인.",
+      "recommendationApprovalEffect": "none"
     }
   ],
   "counts": {
@@ -22653,29 +22674,32 @@
   },
   "catalogCountCommit": "358206704ac6005172057bf4818dbbd1008286e8",
   "lastBatch": {
-    "previousBatchMerge": "1ccfc858c29deab200e0e2ab5e167249bedb6695",
+    "previousBatchMerge": "22370a312c001bf28e34be9c28445427ce30db60",
     "newVerified": 0,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
     "unverified": 1,
-    "outOfScope": 0,
+    "outOfScope": 3,
     "lookupIds": [
-      "lookup:banila:883"
+      "lookup:banila:885",
+      "lookup:banila:917",
+      "lookup:banila:918",
+      "lookup:banila:966"
     ],
     "reusedLookupIds": [],
     "unconfirmedLookupIds": [
-      "lookup:banila:883"
+      "lookup:banila:885"
     ],
-    "outOfScopeLookupIds": [],
-    "actualMerge": true,
-    "mergedThisBatch": 2,
-    "publication": "merged_after_full_ci_and_readonly_replay",
-    "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/705"
+    "outOfScopeLookupIds": [
+      "lookup:banila:917",
+      "lookup:banila:918",
+      "lookup:banila:966"
     ],
-    "mergeCommits": [
-      "22370a312c001bf28e34be9c28445427ce30db60"
-    ],
+    "actualMerge": false,
+    "mergedThisBatch": 0,
+    "publication": "ledger_only_no_formula_merge",
+    "prUrls": [],
+    "mergeCommits": [],
     "priorityGroups": [
       "cleanser",
       "toner",
@@ -22683,23 +22707,33 @@
       "moisturizer"
     ],
     "ci": {
-      "formulaHead": "70c84afcdf203b5596432d38d2f515d9a847e1fc",
-      "formulaRegressionRunId": 47822997056,
-      "formulaRegressionConclusion": "success",
-      "formulaReplayRunId": 47822996628,
-      "formulaReplayConclusion": "success",
+      "latestMain": "22370a312c001bf28e34be9c28445427ce30db60",
       "postMergeRunId": 47833012777,
-      "postMergeStatus": "in_progress",
-      "postMergeCompletedJobs": [
-        "discovery-review-queue",
-        "react-regression (app)",
-        "react-regression (adaptive-survey)"
+      "postMergeStatus": "completed",
+      "postMergeConclusion": "success"
+    },
+    "listedFormulaBridgeRecheck": {
+      "supersededPr": 588,
+      "supersededPrStatus": "closed_without_merge_after_replacement",
+      "pr": 676,
+      "head": "32499591d445bcdc996fdd44d14330850ccdfc32",
+      "mergeCommit": "04c5df51e42e91fb2e47b6c94981bf91b2e26585",
+      "pullRequestWorkflowRunIds": [
+        47725197178,
+        47725197197,
+        47725197146,
+        47725197174,
+        47725197138,
+        47725197153,
+        47725197223
       ],
-      "postMergePendingJob": "react-regression (remaining)"
+      "pullRequestConclusions": "all_success",
+      "postMergeRegressionRunId": 47731551528,
+      "postMergeRegressionConclusion": "success"
     },
     "remainingPending": 8011,
     "nextLookupIds": [
-      "lookup:banila:885"
+      "lookup:banobagi:195"
     ],
     "userActionRequired": false
   },
@@ -22878,7 +22912,10 @@
     "lookup:banila:673",
     "lookup:banila:676",
     "lookup:banila:677",
-    "lookup:banila:691"
+    "lookup:banila:691",
+    "lookup:banila:917",
+    "lookup:banila:918",
+    "lookup:banila:966"
   ],
   "publicationPipelineVerification": {
     "status": "confirmed_actual_main_formula_archive_transition",
@@ -27224,6 +27261,20 @@
           "databaseWrites": false,
           "productionUserImpactCount": "unknown"
         }
+      },
+      "latestFreshCheck": {
+        "checkedAt": "2026-12-07T14:43:58.131Z",
+        "currentMain": "22370a312c001bf28e34be9c28445427ce30db60",
+        "pr676State": "merged",
+        "pr588State": "closed_without_merge",
+        "pullRequestWorkflowRuns": "7_of_7_success",
+        "postMergeRegressionRunId": 47731551528,
+        "postMergeRegressionConclusion": "success",
+        "retailInventoryAtBridgeMerge": 4090,
+        "exactSourceMappingsReadyForReview": 7,
+        "newlyVerifiedFormulaRecords": 0,
+        "userRecordEffect": "none",
+        "productionDeploymentRequested": false
       }
     },
     "latestAvca682Review": {
@@ -27572,9 +27623,11 @@
     ],
     "regressionRunId": 47822997056,
     "replayRunId": 47822996628,
-    "status": "merged_after_full_ci_and_readonly_replay",
+    "status": "merged_after_full_ci_readonly_replay_and_post_merge_ci",
     "mergeCommit": "22370a312c001bf28e34be9c28445427ce30db60",
-    "mergedAt": "2026-12-07T13:42:47.958Z"
+    "mergedAt": "2026-12-07T13:42:47.958Z",
+    "postMergeRunId": 47833012777,
+    "postMergeConclusion": "success"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
