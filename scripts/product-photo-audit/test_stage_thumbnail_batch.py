@@ -60,3 +60,11 @@ class StageTests(unittest.TestCase):
         self.assertNotIn('p',p)
         self.assertNotIn('p',s)
         self.assertIn('visually_check_no_added_advertising_text_or_find_replacement',r['reviewQueue'][0]['tasks'])
+
+    def test_direct_review_stages_without_duplicate_collector_record(self):
+        a={**self.a,'directImageReviewed':True,'sha256':None,'binaryHashVerified':False,'productionBrowserVerified':False,'browserEvidence':None}
+        p,s,r=self.run_stage({'p':a},candidates={})
+        self.assertEqual(p['p'],a['image'])
+        self.assertEqual(r['readyCount'],1)
+        self.assertNotIn('p',self.run_stage({'p':{**a,'directImageReviewed':False}},candidates={})[0])
+        self.assertNotIn('p',self.run_stage({'p':{**a,'reuseProhibited':True}},candidates={})[0])

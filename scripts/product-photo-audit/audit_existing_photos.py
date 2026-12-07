@@ -8,11 +8,12 @@ def sources_for(p, photos, bundled):
     for src in (photos.get(str(p['id'])),p.get('image')):
         if not isinstance(src,str): continue
         for candidate in (bundled.get(src),src):
-            if isinstance(candidate,str) and re.match(r'^(?:/(?!/)|https://)',candidate) and not BAD.search(candidate) and candidate not in sources:
+            if isinstance(candidate,str) and re.match(r'^(?:/(?!/)|https://)',candidate) and candidate not in sources:
                 sources.append(candidate)
     return sorted(sources,key=lambda v:not v.startswith('/'))
 
 def probe(src,p,policy,repo,fetch):
+    if BAD.search(src): return 'unknown','placeholder_needs_visual_review'
     if src.startswith('/'):
         root=(repo/'public').resolve()
         path=(root/unquote(urlsplit(src).path).lstrip('/')).resolve()
@@ -72,5 +73,16 @@ def audit(rows,photos,bundled,policy,repo,state,limit=20,now=None,fetch=None):
 
 def repair_needed(p,photos,bundled,entry):
     h=entry.get('photoHealth',{})
-    return (entry.get('identity')==checkpoint_identity(p) and h.get('status')=='broken'
-            and h.get('sources')==sources_for(p,photos,bundled))
+    current=sources_for(p,photos,bundled)
+    if entry.get('identity')!=checkpoint_identity(p) or not current: return False
+    if h.get('status')=='broken' and h.get('sources')==current: return True
+    # A decodable logo, model or unrelated image is still unsuitable.
+    # Never treat a failed network request or duplicate URL alone as visual evidence.
+    v=entry.get('photoVisualDefect') or {}
+    checks=v.get('checks') or []
+    if v.get('sources')!=current or v.get('status')!='verified_unsuitable' or not isinstance(checks,list): return False
+    if len(checks)!=len(current) or not all(isinstance(x,dict) for x in checks): return False
+    return ({x.get('source') for x in checks}==set(current)
+            and all(x.get('reason') in ('brand_logo_not_product','person_not_product','wrong_product','added_advertising','bundle_not_product')
+                    and isinstance(x.get('visualEvidence'),str) and bool(x['visualEvidence'].strip())
+                    and bool(x.get('reviewedAt')) for x in checks))

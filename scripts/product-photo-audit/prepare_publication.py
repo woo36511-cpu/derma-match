@@ -29,7 +29,13 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         if c.get('status')!='review_required' or a.get('status') not in ('approved','visual_verified'):
             bad.append('visual_identity_unverified')
         image=c.get('image'); digest=c.get('sha256')
-        if (a and (a.get('image')!=image or a.get('sha256')!=digest)) or not re.fullmatch(r'[a-f0-9]{64}',str(digest or '')):
+        # Direct review means the reviewer actually opened the exact image URL,
+        # identified this product and confirmed it renders. Not a search snippet.
+        direct=(a.get('directImageReviewed') is True and a.get('image')==image
+                and isinstance(a.get('visualEvidence'),str) and bool(a['visualEvidence'].strip())
+                and bool(a.get('reviewedAt')) and a.get('variantVerified') is True
+                and a.get('singleProductVerified') is True)
+        if (a and a.get('image')!=image) or (a.get('sha256') and digest and a['sha256']!=digest) or (not direct and (a.get('sha256')!=digest or not re.fullmatch(r'[a-f0-9]{64}',str(digest or '')))):
             bad.append('binary_identity_unverified')
         try:
             if not image or not allowed(image,{host(image)}) or BAD.search(image):
@@ -44,7 +50,7 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         if cfg.get('collectionAccessDenied') or a.get('takedownRequested') or c.get('takedownRequested') or a.get('reuseProhibited') or c.get('reuseProhibited') or any(x in restriction for x in ('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown')):
             bad.append('source_reuse_restricted')
         # Reuse the exact bytes already decoded and hashed by the collector.
-        if a.get('binaryHashVerified') is not True and not (c.get('decodedFormat') in ('JPEG','PNG','WEBP') and re.fullmatch(r'[a-f0-9]{64}',str(digest or ''))):
+        if not direct and a.get('binaryHashVerified') is not True and not (c.get('decodedFormat') in ('JPEG','PNG','WEBP') and re.fullmatch(r'[a-f0-9]{64}',str(digest or ''))):
             bad.append('binaryHashVerified_missing')
         for flag in ('variantVerified','singleProductVerified'):
             if a.get(flag) is not True: bad.append(flag+'_missing')
@@ -58,14 +64,13 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         receipt=c.get('browserVerification') or {}
         receipt_ok=(receipt.get('status')=='verified' and receipt.get('image')==image and receipt.get('sha256')==digest and bool(receipt.get('checkedAt')) and isinstance(receipt.get('width'),int) and receipt['width']>0 and isinstance(receipt.get('height'),int) and receipt['height']>0)
         legacy_ok=((a.get('productionBrowserVerified') is True or a.get('previewBrowserVerified') is True) and isinstance(a.get('browserEvidence'),str) and bool(a['browserEvidence'].strip()))
-        if not (receipt_ok or legacy_ok):
+        if not (direct or receipt_ok or legacy_ok):
             bad.append('browser_unverified')
         for field in ('visualEvidence','reviewedAt'):
             if not isinstance(a.get(field),str) or not a[field].strip(): bad.append(field+'_missing')
-        if c.get('volumeEvidencePending') and not a.get('volumeEvidence'):
+        if not direct and c.get('volumeEvidencePending') and not a.get('volumeEvidence'):
             bad.append('volume_evidence_missing')
-        # Existing images are never replaced here; a separate broken-source
-        # repair must verify all actual rendered fallbacks and their identity.
+        # Preserve good images; allow exact-source visual defect or broken-source repair.
         if p and (p.get('image') or photos.get(key)) and not repair_needed(p,photos,bundled,c): bad.append('existing_photo_preserved')
         if bad:
             reasons[key]=bad
