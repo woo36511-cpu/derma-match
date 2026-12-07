@@ -14,7 +14,7 @@ import {products} from "../data/products";
 import {getProductById} from "./productCatalog";
 import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
 import {expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
-import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
+import {selectReviewedBasicCare,basicCareFormulaBlocker} from "./basicCareApprovedOptions";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
 
 const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
@@ -45,11 +45,15 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  for(const x of result.needsEvidence){
   const id=x.lookupId,f=formulas[id],e=evidence[id];
   const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash:await fingerprint(f),evidence:e,alternate:alternateEvidence[id],now});
-  const reason=expandedBasicCareKnownBlocker({slot:x.category,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
+  const slot=x.category==="moisturizer"?"cream":x.category;
+  const reason=basicCareFormulaBlocker(f,slot)??expandedBasicCareKnownBlocker({slot,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
   if(reason)knownBlockers[id]=reason;
  }
  const groups=buildPriorityQueue(result,formulas,12,knownBlockers);
  expect(groups.every(g=>g.pending===g.actionable+g.deferredCount&&g.next.every(x=>!knownBlockers[x.lookupId]))).toBe(true);
+ const creams=groups.find(g=>g.category==="moisturizer");
+ expect(creams.deferred.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===x.reason)).toBe(true);
+ expect(creams.next.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===null)).toBe(true);
  const knownCases=["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"].filter(id=>result.needsEvidence.some(x=>x.lookupId===id));
  expect(knownCases.filter(id=>!knownBlockers[id])).toEqual([]);
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));

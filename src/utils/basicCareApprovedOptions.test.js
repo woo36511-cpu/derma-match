@@ -5,7 +5,7 @@ import {getRoutineLookupProduct} from "./routineLookup";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
 import {getProductById} from "./productCatalog";
 import {getProductEvidenceStatus} from "./productEvidence";
-import {canOfferBasicCare,selectReviewedBasicCare,rankBasicCareOptions} from "./basicCareApprovedOptions";
+import {canOfferBasicCare,selectReviewedBasicCare,rankBasicCareOptions,basicCareFormulaBlocker} from "./basicCareApprovedOptions";
 const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},
  routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
@@ -87,4 +87,17 @@ test("related held pack size blocks an otherwise eligible independent basic prod
  const prior={lookupId:"lookup:aestura:historical-pack-fixture",name:f.name,brand:"에스트라",category:"cream",volume:"300ml",fullIngredients:[...f.ingredients],catalogAudit:{status:"recheck_hold"}};
  expect((await select()).map(x=>x.id)).toContain(id);
  expect((await select({strictApprovals:[prior]})).map(x=>x.id)).not.toContain(id);
+});
+
+test("cream queue uses identical formula-only gates, without converting a missing caution to safety",()=>{
+ const f={ingredients:["정제수","글리세린","스쿠알란"],hydrationSignal:true};
+ expect(basicCareFormulaBlocker(f,"cream")).toBeNull();
+ expect(basicCareFormulaBlocker({...f,ingredients:[...f.ingredients,"향료"]},"cream")).toBe("ingredient_caution");
+ expect(basicCareFormulaBlocker({...f,ingredients:[...f.ingredients,"페녹시에탄올"]},"cream")).toBeNull();
+ expect(basicCareFormulaBlocker({...f,ingredients:[...f.ingredients,"에탄올"]},"cream")).toBe("ingredient_caution");
+ expect(basicCareFormulaBlocker({...f,hydrationSignal:false},"cream")).toBe("hydration_formula_support_missing");
+ expect(basicCareFormulaBlocker({...f,ingredients:["정제수","스쿠알란"]},"cream")).toBe("humectant_support_missing");
+ expect(basicCareFormulaBlocker({...f,ingredients:["정제수","글리세린"]},"cream")).toBe("emollient_support_missing");
+ expect(basicCareFormulaBlocker({...f,ingredients:["정제수",""]},"cream")).toBe("formula_ingredients_invalid");
+ for(const id of ["lookup:aestura:1117","lookup:bioderma:1474"])expect(basicCareFormulaBlocker(formulas[id],"cream")).toBeNull();
 });
