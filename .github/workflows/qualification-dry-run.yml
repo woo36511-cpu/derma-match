@@ -12,6 +12,10 @@ on:
       - 'src/data/catalogRecommendationApprovals.json'
       - 'src/utils/getAdultFacialScopeIssue.js'
       - 'src/utils/qualificationListings.js'
+      - 'src/utils/listedFormulaBridge.js'
+      - 'src/data/retailRoutineLookup.json'
+      - 'src/data/listedFormulaSources.json'
+      - 'src/data/verifiedRoutineFormulas.json'
   workflow_dispatch:
   schedule:
     - cron: '47 * * * *'
