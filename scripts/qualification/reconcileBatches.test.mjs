@@ -127,3 +127,37 @@ test('published Bioderma role field batch replays without changing existing fact
  const again=reconcileBatches({main:published,batches,formulas,listings});
  assert.deepEqual(again.updated,[]);assert.deepEqual(again.blocked,[]);assert.deepEqual(again.evidence,published);
 });
+
+test('serial replay of three reviewed December 7 evidence fields preserves existing facts and eligibility',async(t)=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {evaluateBatch}=await import('./evaluate.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(read));
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const before=structuredClone(published),batches=[],ids=[];
+ for(const name of ["avene48763-20261207-1850.json","bioderma52-role-20261207-2150.json","avene4130-role-20261207-2250.json"]){
+  const rows=JSON.parse(await readFile(new URL('./evidence-batches/'+name,import.meta.url),'utf8'));
+  for(const [id,row] of Object.entries(rows)){
+   if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash||published[id]?.formulaHash!==row.formulaHash){t.diagnostic(id+' historical hash no longer current');continue;}
+   for(const [k,v] of Object.entries(row.facts))assert.deepEqual(published[id].facts[k],v);
+   const remaining=Object.keys(before[id].facts).filter(k=>!Object.hasOwn(row.facts,k));
+   if(!remaining.length){assert.deepEqual(published[id].observations,row.observations);delete before[id];}
+   else{for(const k of Object.keys(row.facts))delete before[id].facts[k];}
+   batches.push({name,rows:{[id]:{...row,observations:published[id].observations}}});ids.push(id);
+  }
+ }
+ if(!ids.length){t.skip('Historical formula versions no longer active');return;}
+ const result=reconcileBatches({main:before,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.equal(result.added.length+result.updated.length,ids.length);
+ assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const prior=run(before),after=run(result.evidence),targets=new Set(ids);
+ assert.deepEqual(prior.filter(x=>!targets.has(x.lookupId)),after.filter(x=>!targets.has(x.lookupId)));
+ const report=after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}));
+ const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ console.log('THREE_REVIEWED_FIELDS_REPLAY '+JSON.stringify({added:result.added,updated:result.updated,report,approvalEffect:'none'}));
+});
