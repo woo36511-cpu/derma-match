@@ -1,4 +1,5 @@
 /** @jest-environment node */
+/* global globalThis */
 import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
 import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
 import {qualificationListings} from "../../scripts/qualification/qualificationListings.mjs";
