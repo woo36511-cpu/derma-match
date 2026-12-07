@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:14:33.326Z",
+  "updatedAt": "2026-12-07T20:42:20.004Z",
   "baseCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
   "queue": [
     {
@@ -2380,11 +2380,11 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "샤르드",
+  "nextBrandKey": "샤이샤이샤이",
   "counts": {
     "queue": 475,
-    "brandsChecked": 214,
-    "brandsFullyCovered": 5,
+    "brandsChecked": 215,
+    "brandsFullyCovered": 6,
     "newCandidates": 0,
     "pendingPublication": 0
   },
@@ -54129,16 +54129,172 @@
         "독립된 현재 국내 판매처에 남은 얼굴용 세럼·앰플·에센스 범위"
       ],
       "candidates": []
+    },
+    "샤르드": {
+      "brand": "샤르드",
+      "aliases": [
+        "CHARDE"
+      ],
+      "status": "completed",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전체상품 1~2페이지와 클렌징·필링 유형을 대조. 데일리 프렙 폼 클렌저(product_no=526)는 기존 검색 ID를 유지하고 일시 품절을 허용. 다크토닝 버블 필링은 각질 필링 제품으로 세안제 신규 범위에서 제외.",
+        "toner": "공식 전체상품과 상품 유형별 목록에 토너 단품 없음. 구름 미스트 세럼은 공식 명칭·용도가 미스트라 신규 토너 범위에서 제외.",
+        "serum": "공식 전체상품 2페이지와 앰플·세럼 유형을 마지막 페이지까지 확인. 스노우 앰플, 버블 젝션 세럼, 피디알엔 볼륨샷 앰플, 구름앰플 및 전체상품의 히알 플럼핑·파이브 레티노·멜라레이징 제품은 기존 검색 ID와 대조 완료.",
+        "moisturizer": "공식 전체상품과 크림 유형을 마지막 페이지까지 확인. 히알 플럼핑 더블 캡슐 크림, 멜라레이징 앰플 크림, 포어 본딩 크림, 구름크림은 기존 검색 ID와 대조 완료. 아이크림 3종은 눈가 전용으로 얼굴 보습제 신규 범위에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://charde.co.kr/product/list.html?cate_no=52",
+          "scope": "공식 모든 제품 30개 중 1페이지 20개",
+          "status": "page_checked",
+          "pagesOpened": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/list.html?cate_no=52&page=2",
+          "scope": "공식 모든 제품 2페이지 10개 및 마지막 페이지",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            2
+          ],
+          "lastPage": 2,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/list.html?cate_no=92",
+          "scope": "공식 상품 유형별 24개",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/list.html?cate_no=94",
+          "scope": "공식 앰플·세럼 5개",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/list.html?cate_no=89",
+          "scope": "공식 크림·아이크림 7개",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/list.html?cate_no=95",
+          "scope": "공식 클렌징·필링 1개",
+          "status": "last_page_checked",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/detail.html?cate_no=52&display_group=1&product_no=526",
+          "scope": "데일리 프렙 폼 클렌저 공식 상세·사진·구매 상태",
+          "status": "official_detail_checked_temporarily_sold_out",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://charde.co.kr/product/detail.html?cate_no=52&display_group=1&product_no=367",
+          "scope": "다크토닝 버블 필링 공식 분류·상세 용도",
+          "status": "official_peeling_detail_checked_excluded",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:charde:132",
+        "lookup:charde:191",
+        "lookup:charde:195",
+        "lookup:charde:229",
+        "lookup:charde:233",
+        "lookup:charde:257",
+        "lookup:charde:323",
+        "lookup:charde:378",
+        "lookup:charde:389",
+        "lookup:charde:448",
+        "lookup:charde:449",
+        "lookup:charde:450",
+        "lookup:charde:451",
+        "lookup:charde:453",
+        "lookup:charde:458",
+        "lookup:charde:476",
+        "lookup:charde:501",
+        "lookup:charde:502",
+        "lookup:charde:511",
+        "lookup:charde:519",
+        "lookup:charde:520",
+        "lookup:charde:526"
+      ],
+      "excluded": [
+        {
+          "name": "샤르드 구름 미스트 세럼",
+          "sourceProductId": "257",
+          "reason": "미스트"
+        },
+        {
+          "name": "샤르드 다크토닝 버블 필링",
+          "sourceProductId": "367",
+          "reason": "세안제가 아닌 각질 필링 케어"
+        },
+        {
+          "name": "NMN 플러스 리프트 아이크림",
+          "reason": "눈가 전용 아이크림"
+        },
+        {
+          "name": "보르피린 볼륨 아이크림",
+          "reason": "눈가 전용 아이크림"
+        },
+        {
+          "name": "글루타치온 토닝 아이크림",
+          "reason": "눈가 전용 아이크림"
+        },
+        {
+          "name": "레티날좀 필크림 마스크 외 마스크·패치·패드",
+          "reason": "마스크·패치·패드"
+        },
+        {
+          "name": "하와이 해양심층수 순간쿠션",
+          "reason": "색조 쿠션"
+        },
+        {
+          "name": "시카 엑소좀 20 마이크로샷 롤러·육각 루비셀 퍼프",
+          "reason": "미용소품"
+        },
+        {
+          "name": "샤르드 피디알엔 톤업 선크림",
+          "sourceProductId": "229",
+          "reason": "선크림은 네 1순위 제품군 신규 작업보다 후순위이며 기존 검색 ID 유지"
+        }
+      ],
+      "candidates": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-07T20:14:33.326Z",
+    "checkedAt": "2026-12-07T20:42:20.004Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-    "newlyMerged": 7,
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "waiting_minimum_six_hour_interval_and_main_ci",
+    "deploymentStatus": "waiting_minimum_six_hour_interval",
     "newPr": 716,
     "newPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
     "newPrStatus": "merged_pr_ci_success_main_push_in_progress",
@@ -54704,8 +54860,8 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "runId": 47881218381,
+      "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+      "runId": 47908330870,
       "status": "completed",
       "conclusion": "success",
       "productionBuild": "success"
@@ -54752,16 +54908,17 @@
     "searchMergeMainWorkflow": {
       "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
       "runId": 47908330870,
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success",
+      "productionBuild": "success"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "a51d7c3b396d0b345ad40b3458388cabce1b79fc",
-      "workflowRunId": 47538765138,
+      "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
+      "workflowRunId": 47908330870,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "rawSearchCatalogIdsAddedSinceProduction": 76,
+      "rawSearchCatalogIdsAddedSinceProduction": 7,
       "operatingActiveFormulasMissing": 0
     },
     "requestCreatedThisBatch": true,
@@ -54807,14 +54964,14 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-07T20:14:33.326Z",
+      "checkedAt": "2026-12-07T20:42:20.004Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
       "productionState": "READY",
       "latestSeenMain": "2821b014a6f3275b250d00e843d5fc290a5cb232",
       "slotStartedAt": "2026-12-07T19:15:00.000Z",
-      "status": "waiting_minimum_six_hour_interval_and_main_ci",
+      "status": "waiting_minimum_six_hour_interval",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
       "requestCreatedThisBatch": false,
       "oldQuotaFailureSupersededByReadyDeployment": true
@@ -55028,19 +55185,16 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T00:46:52.585Z_and_main_ci_in_progress",
+    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T00:46:52.585Z",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4105,
     "mainWorkflowRunId": 47820000447,
     "mainWorkflowStatus": "success",
-    "newlyMergedSearchPrs": [
-      714,
-      716
-    ],
+    "newlyMergedSearchPrs": [],
     "reconciledMergedSearchPrs": [
       696
     ],
-    "mainSearchRegisteredThisRun": 7
+    "mainSearchRegisteredThisRun": 0
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -55048,56 +55202,31 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "생블랑쉬"
+      "샤르드"
     ],
     "revisitedBrands": [],
     "newCandidates": 0,
     "eligibleCandidates": 0,
-    "mainSearchRegistered": 7,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
-    "mergedPrs": [
-      {
-        "pr": 714,
-        "head": "69f06a5c0c5a47f965999d15f262e6c38fb27007",
-        "mergeCommit": "8cfa91b592b1597703ad2b872b22f3f5682a68f1",
-        "count": 2
-      },
-      {
-        "pr": 716,
-        "head": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-        "mergeCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-        "count": 5
-      }
-    ],
-    "pendingValidation": [
-      {
-        "head": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-        "runId": 47908330870,
-        "status": "in_progress"
-      }
-    ],
-    "nextBrandKey": "샤르드",
-    "blockedSources": [
-      {
-        "brand": "생블랑쉬",
-        "url": "https://saintblanche.com/index.html",
-        "reason": "official_site_service_ended"
-      }
-    ],
+    "mergedPrs": [],
+    "pendingValidation": [],
+    "nextBrandKey": "샤이샤이샤이",
+    "blockedSources": [],
     "deployment": {
-      "status": "waiting_minimum_six_hour_interval_and_main_ci",
+      "status": "waiting_minimum_six_hour_interval",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_BV6Abd3bW6U8pKV4J4yPDF7QGkwU",
       "aliasCommit": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
       "nextEligibleAt": "2026-12-08T00:46:52.585Z",
       "requestCreatedThisBatch": false,
-      "checkedAt": "2026-12-07T20:14:33.326Z"
+      "checkedAt": "2026-12-07T20:42:20.004Z"
     },
     "queueValidation": {
       "count": 475,
       "mainCommit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-      "brandsChecked": 214,
-      "brandsFullyCovered": 5
+      "brandsChecked": 215,
+      "brandsFullyCovered": 6
     }
   }
 }
