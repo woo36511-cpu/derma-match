@@ -21,7 +21,16 @@ test('historical Manyo batch remains intact; later evidence and formula rechecks
  const ids=['lookup:manyo:1651','lookup:manyo:1867'];
  assert.deepEqual(Object.keys(batch).sort(),ids);
  const snapshot=JSON.stringify({published,formulas,approvals,archive,listings,batch});
- for(const [id,row] of Object.entries(historical))assert.deepEqual(published[id],row,'preserve historical evidence '+id);
+ for(const [id,row] of Object.entries(historical)){
+  const current=published[id];
+  assert.ok(current,'missing historical evidence '+id);
+  const {facts:oldFacts,...oldMeta}=row,{facts:newFacts,...newMeta}=current;
+  assert.deepEqual(newMeta,oldMeta,'historical metadata changed '+id);
+  for(const [key,value] of Object.entries(oldFacts)){
+   assert.ok(Object.hasOwn(newFacts,key),'historical fact missing '+id+':'+key);
+   assert.deepEqual(newFacts[key],value,'historical fact changed '+id+':'+key);
+  }
+ }
  const active=[],inactive=[];
  for(const id of ids){
   const row=batch[id];

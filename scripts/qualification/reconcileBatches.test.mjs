@@ -104,3 +104,26 @@ test('actual reviewed Bioderma role amendments preserve all unrelated evaluation
  assert.deepEqual({main,formulas,approvals},snapshot);
  console.log('ADDITIVE_ROLE_REVIEW '+JSON.stringify({mainRows:Object.keys(main).length,updated:result.updated,report,approvalEffect:'none'}));
 });
+
+test('published Bioderma role field batch replays without changing existing facts or approvals',async(t)=>{
+ const {readFile}=await import('node:fs/promises');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [published,formulas,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(read));
+ const historical=JSON.parse(await readFile(new URL('./evidence-batches/20261207-bioderma-role-amendments.json',import.meta.url),'utf8'));
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const before=structuredClone(published),batch={};
+ for(const [id,row] of Object.entries(historical)){
+  if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash||published[id]?.formulaHash!==row.formulaHash){t.diagnostic(id+' historical hash no longer current');continue;}
+  assert.deepEqual(published[id].facts.role,row.facts.role);
+  delete before[id].facts.role;
+  batch[id]={...before[id],facts:row.facts};
+ }
+ if(!Object.keys(batch).length){t.skip('historical formulas no longer current');return;}
+ const batches=[{name:'reviewed-role-fields',rows:batch}];
+ const result=reconcileBatches({main:before,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[]);assert.equal(result.updated.length,Object.keys(batch).length);
+ assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const again=reconcileBatches({main:published,batches,formulas,listings});
+ assert.deepEqual(again.updated,[]);assert.deepEqual(again.blocked,[]);assert.deepEqual(again.evidence,published);
+});
