@@ -338,3 +338,40 @@ test('serial December 8 thermal and Atoderm role fields replay through native re
  assert.deepEqual({published,args,approvals},snapshot);
  console.log('THERMAL_ATODERM_SERIAL '+JSON.stringify({ids,added:result.added,updated:result.updated,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+
+test('serial listed SKU evidence integration preserves prior evaluations and replays native reconciliation',async(t)=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const name='listed-four-slot-20261208-1250.json';
+ const batch=await read('./evidence-batches/'+name);
+ assert.equal(Object.keys(batch).length,4);
+ assert.equal(Object.values(batch).reduce((n,x)=>n+Object.keys(x.facts).length,0),11);
+ const main=structuredClone(published),rows={};
+ for(const [id,row] of Object.entries(batch)){
+  if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash||published[id]?.formulaHash!==row.formulaHash){t.diagnostic(id+' historical formula no longer active');continue;}
+  assert.deepEqual(published[id],row);
+  delete main[id];rows[id]=row;
+ }
+ const ids=Object.keys(rows).sort();
+ if(!ids.length){t.skip('Historical formulas no longer active');return;}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const args={main,formulas,listings,batches:[{name,rows}]};
+ const snapshot=structuredClone({args,approvals,published});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);
+ assert.deepEqual(result.updated,[]);assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published),targets=new Set(ids);
+ assert.deepEqual(before.filter(x=>!targets.has(x.lookupId)),after.filter(x=>!targets.has(x.lookupId)));
+ for(const id of ids){const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);assert.equal(z.estimates.sensitivitySafe,false);assert.equal(z.estimates.hydrationLevel,null);assert.ok(z.gaps.length<a.gaps.length);}
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({args,approvals,published},snapshot);
+ console.log('LISTED_SERIAL_INTEGRATION '+JSON.stringify({ids,added:result.added,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
+});
