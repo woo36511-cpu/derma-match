@@ -6408,5 +6408,365 @@
     "newDirectVerified": 0,
     "newPublicationApproved": 0,
     "notes": "Reference-only research; no automatic access allowlist additions; no candidate approval or product mutation. Existing same-item offer review already implemented; mixed gift offer requires separate actual image review."
+  },
+  "photoReferenceResearch20261208_15": {
+    "checkedAt": "2026-12-08T15:22:38+09:00",
+    "mainObserved": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
+    "checkpointBlob": "1915a9e4aaa1cd0a4e45ea9659e64041d9ab418f",
+    "collectionRun": 47993375702,
+    "collectionCommit": "1af0f9e802ad4358b2a6231b24154dd685ab08c6",
+    "report": {
+      "effectiveRows": 8505,
+      "missingImageReference": 4101,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "readyCount": 20,
+      "reviewQueueCount": 371,
+      "candidateCount": 391,
+      "missingWithoutRegisteredSource": 3586,
+      "sourceGapBrands": 424,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "officialPhotoMapCount": 466,
+      "newDirectImageApproved": 0,
+      "newVisualPreviewFailures": 5
+    },
+    "pilotSummary": {
+      "total": 16,
+      "visualMatchReferenceOnly": 14,
+      "officialSourceNeeded": 1,
+      "skuVariantHold": 1
+    },
+    "sourceGapAnalysis": "Automatic queue has zero fresh/retry ready entries, despite 3586 missing references without registered collection source. 12 source-discovery-plan rows are not new collection. Existing directly approved Missha/Mumuki 10 IDs are all in actual ready list; no re-collection needed.",
+    "publication": {
+      "lastObservedRun": 47975118488,
+      "conclusion": "failure",
+      "mainPhotoMapCount": 466,
+      "operationalDisplay": "unverified",
+      "gateCron": "15 1,7,13,19 * * *",
+      "autoDeployDisabled": true,
+      "separateDeployment": false
+    },
+    "scheduleRecovery": {
+      "run": 47999465652,
+      "result": "success_no_dispatch_recent_collection",
+      "schedulePR529Merged": true
+    },
+    "records": {
+      "listed:c8c2b40573c7b5e98b476bfa": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 비타씨플러스 지우개 클렌징 폼",
+          "volume": "120ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00084427",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00084427",
+          "id": "listed:c8c2b40573c7b5e98b476bfa"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00084427",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00084427/500/500/0000292288.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:3e39481d98077e7122a83abb": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 개똥쑥 팩 폼 클렌저",
+          "volume": "150ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112432",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112432",
+          "id": "listed:3e39481d98077e7122a83abb"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112432",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/24/08/06/11/BO00112432/500/500/0000349784.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:67fdeea95371d0950a408c5f": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 팥티놀 모공 필 투 폼",
+          "volume": "120ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00113960",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00113960",
+          "id": "listed:67fdeea95371d0950a408c5f"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00113960",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/25/01/24/10/BO00113960/500/500/0000362116.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:d69f5a018b3e5df5fa9a1ea4": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 수퍼 아쿠아 울트라 히알론 클렌징 크림",
+          "volume": "200ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00081725",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00081725",
+          "id": "listed:d69f5a018b3e5df5fa9a1ea4"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00081725",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00081725/500/500/0000292296.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:b00adf5ae2a30682015702e6": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
+          "volume": "200ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "id": "listed:b00adf5ae2a30682015702e6"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00112031/500/500/0000292268.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:1d11ff4480bee443637721f3": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 타임 레볼루션 프라임스템100 리프팅 세럼",
+          "volume": "50ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+          "id": "listed:1d11ff4480bee443637721f3"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00112473/500/500/0000292248.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:110beb90b8263bbb27ab4687": {
+        "identity": {
+          "brand": "미샤",
+          "name": "미샤 아텔로콜라겐 500 파워풀럼핑 크림",
+          "volume": "40ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054",
+          "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054",
+          "id": "listed:110beb90b8263bbb27ab4687"
+        },
+        "sourcePage": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00103054/500/500/0000292254.jpg",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:4a1746fcbf0c2a0dbbe98e18": {
+        "identity": {
+          "brand": "무무키",
+          "name": "무무키 허니 바나나 BDRN 캡슐 크림",
+          "volume": "50ml",
+          "listingUrl": "https://www.mumuki.kr/product/detail.html?product_no=24",
+          "officialUrl": null,
+          "id": "listed:4a1746fcbf0c2a0dbbe98e18"
+        },
+        "sourcePage": "https://www.mumuki.kr/product/detail.html?product_no=24",
+        "image": "https://ecimg.cafe24img.com/pg2084b72974659002/creer0563/web/product/small/20260831/da0aa48b8bf5b35563df66d9367e4270.png",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:bb7046999dd2be33b48dd625": {
+        "identity": {
+          "brand": "무무키",
+          "name": "무무키 알로에 시카 테카 진정 앰플",
+          "volume": "30ml",
+          "listingUrl": "https://www.mumuki.kr/product/detail.html?product_no=73",
+          "officialUrl": null,
+          "id": "listed:bb7046999dd2be33b48dd625"
+        },
+        "sourcePage": "https://www.mumuki.kr/product/detail.html?product_no=73",
+        "image": "https://ecimg.cafe24img.com/pg2084b72974659002/creer0563/web/product/extra/small/20260910/9d675007309349be70aa2172b5854f27.png",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:77dddeab43378220aab13146": {
+        "identity": {
+          "brand": "무무키",
+          "name": "무무키 알로에 시카 테카 진정 젤 크림",
+          "volume": "110g",
+          "listingUrl": "https://www.mumuki.kr/product/detail.html?product_no=74",
+          "officialUrl": null,
+          "id": "listed:77dddeab43378220aab13146"
+        },
+        "sourcePage": "https://www.mumuki.kr/product/detail.html?product_no=74",
+        "image": "https://ecimg.cafe24img.com/pg2084b72974659002/creer0563/web/product/small/20260910/4319dd79d6bc0350a319a7d1cecb9ddd.png",
+        "sourceType": "existing_direct_review_reused",
+        "evidenceRun": 47993375702,
+        "technicalStage": "ready_in_dry_run",
+        "newCollection": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "operationalDisplay": "unverified",
+        "nextAction": "Retain existing verified evidence; use normal six-hour publication after full regression and verify live rendering; no repeated image collection."
+      },
+      "listed:5589133fecc1a7c455c71853": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 포어 리셋 타이트닝 앰플",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%ED%8F%AC%EC%96%B4-%EB%A6%AC%EC%85%8B-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%95%B0%ED%94%8C-30ml/236/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:5589133fecc1a7c455c71853"
+        },
+        "sourcePage": "https://www.luvum.co.kr/product/%ED%8F%AC%EC%96%B4-%EB%A6%AC%EC%85%8B-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%95%B0%ED%94%8C-30ml/236/category/265/display/1/",
+        "image": "https://www.luvum.co.kr/web/product/big/202609/1542c2459e40e62ea331785afc39ad8e.jpg",
+        "sourceType": "official",
+        "collectorSha256": "c711fb00c10d7a47871d743d82df7849ea5c8a9a5c6c033f33ee511c17b3ce7b",
+        "collectorDecodedFormat": "JPEG",
+        "collectorCheckedAt": "2026-12-07T14:28:43Z",
+        "visualStatus": "web_preview_unavailable",
+        "visualVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Use authorized existing exact-image artifact or preview for visual verification; do not repeatedly recollect bytes or bypass access restrictions.",
+        "observation": "Direct web image preview unavailable in this round; origin image health is not established by this error; existing collector hash preserved."
+      },
+      "listed:5bc3afcc8b5bbd482af4c603": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 애프터 글로우 유자 비타C 캡슐 세럼",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%95%A0%ED%94%84%ED%84%B0-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%9C%A0%EC%9E%90-%EB%B9%84%ED%83%80c-%EC%BA%A1%EC%8A%90-%EC%84%B8%EB%9F%BC-30ml/699/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:5bc3afcc8b5bbd482af4c603"
+        },
+        "sourcePage": "https://www.luvum.co.kr/product/%EC%95%A0%ED%94%84%ED%84%B0-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%9C%A0%EC%9E%90-%EB%B9%84%ED%83%80c-%EC%BA%A1%EC%8A%90-%EC%84%B8%EB%9F%BC-30ml/699/category/265/display/1/",
+        "image": "https://www.luvum.co.kr/web/product/big/202609/34c8724cc524ea94f63c066e823b0a28.jpg",
+        "sourceType": "official",
+        "collectorSha256": "3b378de9ca449c34afd019a0a2d218c455a54822cf78ee95c89e58e9a8757f29",
+        "collectorDecodedFormat": "JPEG",
+        "collectorCheckedAt": "2026-12-07T14:28:51Z",
+        "visualStatus": "web_preview_unavailable",
+        "visualVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Use authorized existing exact-image artifact or preview for visual verification; do not repeatedly recollect bytes or bypass access restrictions.",
+        "observation": "Direct web image preview unavailable in this round; origin image health is not established by this error; existing collector hash preserved."
+      },
+      "listed:71a16856307b1d166dc1d5b1": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 대나무 히알루론산 수분 세럼",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EB%8C%80%EB%82%98%EB%AC%B4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-30ml/106/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:71a16856307b1d166dc1d5b1"
+        },
+        "sourcePage": "https://www.luvum.co.kr/product/%EB%8C%80%EB%82%98%EB%AC%B4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-30ml/106/category/265/display/1/",
+        "image": "https://www.luvum.co.kr/web/product/big/202608/ff24da5b995f0621e75ed93d9ddd3c48.jpg",
+        "sourceType": "official",
+        "collectorSha256": "12bc360010ae0397ef9347d7ec60b8b9aed6e76a6d734acc5bf6e65cbd3d6d44",
+        "collectorDecodedFormat": "JPEG",
+        "collectorCheckedAt": "2026-12-07T14:28:57Z",
+        "visualStatus": "web_preview_unavailable",
+        "visualVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Use authorized existing exact-image artifact or preview for visual verification; do not repeatedly recollect bytes or bypass access restrictions.",
+        "observation": "Direct web image preview unavailable in this round; origin image health is not established by this error; existing collector hash preserved."
+      },
+      "listed:d0675af2c343c97a3e1f7b62": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 카밍 리페어 어린시카 겔 세럼 미스트",
+          "volume": "80ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EA%B2%94-%EC%84%B8%EB%9F%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-80ml/366/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:d0675af2c343c97a3e1f7b62"
+        },
+        "sourcePage": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EA%B2%94-%EC%84%B8%EB%9F%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-80ml/366/category/265/display/1/",
+        "image": "https://www.luvum.co.kr/web/product/big/202510/e0945d6a26d912f637714796371dcb46.jpg",
+        "sourceType": "official",
+        "collectorSha256": "2520f17b9d9540fef85b2d08775e72838aca6c86e2159080e9a3e7fa5a456a2b",
+        "collectorDecodedFormat": "JPEG",
+        "collectorCheckedAt": "2026-12-07T14:29:32Z",
+        "visualStatus": "web_preview_unavailable",
+        "visualVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Use authorized existing exact-image artifact or preview for visual verification; do not repeatedly recollect bytes or bypass access restrictions.",
+        "observation": "Direct web image preview unavailable in this round; origin image health is not established by this error; existing collector hash preserved."
+      },
+      "listed:ee76ff34727a1e3f611d0b65": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 카밍 리페어 어린시카 크림",
+          "volume": "50ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/191/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:ee76ff34727a1e3f611d0b65"
+        },
+        "sourcePage": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/191/category/265/display/1/",
+        "image": "https://www.luvum.co.kr/web/product/big/202510/9392ad1f655728ab570600d86fb16901.jpg",
+        "sourceType": "official",
+        "collectorSha256": "247da9aa9df173e3df34081ba06e9dfd2fc9a0b327d94b9034a0a6a0a28d5bc1",
+        "collectorDecodedFormat": "JPEG",
+        "collectorCheckedAt": "2026-12-07T14:29:40Z",
+        "visualStatus": "web_preview_unavailable",
+        "visualVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Use authorized existing exact-image artifact or preview for visual verification; do not repeatedly recollect bytes or bypass access restrictions.",
+        "observation": "Direct web image preview unavailable in this round; origin image health is not established by this error; existing collector hash preserved."
+      }
+    }
   }
 }
