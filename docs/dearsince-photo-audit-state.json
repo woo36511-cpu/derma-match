@@ -6768,5 +6768,122 @@
         "observation": "Direct web image preview unavailable in this round; origin image health is not established by this error; existing collector hash preserved."
       }
     }
+  },
+  "photoReferenceResearch20261208_16": {
+    "checkedAt": "2026-12-08T16:22:15+09:00",
+    "mainObserved": "0a9839308e80fa813f360fbdf12ffe67937627be",
+    "checkpointBlob": "70d24e797c0f322704862ff1e80a3f9b489bf7b8",
+    "collectionRun": 48005414434,
+    "collectionCommit": "e93b3f18962c4cdb99c1c4d59df936aad3af02ae",
+    "report": {
+      "effectiveRows": 8506,
+      "missingImageReference": 4101,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "readyCount": 20,
+      "reviewQueueCount": 371,
+      "candidateCount": 391,
+      "missingWithoutRegisteredSource": 3586,
+      "sourceGapBrands": 424,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "officialPhotoMapCount": 466,
+      "newDirectImageApproved": 0,
+      "newVisualReferenceMatches": 1,
+      "newVisualPreviewFailures": 2
+    },
+    "pilotSummary": {
+      "total": 16,
+      "visualMatchReferenceOnly": 14,
+      "officialSourceNeeded": 1,
+      "skuVariantHold": 1
+    },
+    "publication": {
+      "lastObservedRun": 47975118488,
+      "conclusion": "failure",
+      "mainPhotoMapCount": 466,
+      "operationalDisplay": "unverified",
+      "separateDeployment": false,
+      "autoDeployDisabled": true
+    },
+    "scheduleRecovery": {
+      "run": 48005998833,
+      "result": "success_no_dispatch_recent_collection",
+      "schedulePR529Merged": true
+    },
+    "records": {
+      "listed:2cca70e0931cbf39554f8106": {
+        "identity": {
+          "id": "listed:2cca70e0931cbf39554f8106",
+          "brand": "더하르나이",
+          "name": "더하르나이 하이줄렌 크림",
+          "volume": "80ml"
+        },
+        "officialSku": "14",
+        "officialPage": "https://harnay.co.kr/product/%EB%8D%94%ED%95%98%EB%A5%B4%EB%82%98%EC%9D%B4-%ED%95%98%EC%9D%B4%EC%A4%84%EB%A0%8C-%ED%81%AC%EB%A6%BC-80ml%ED%95%98%EC%9D%B4%EC%A4%84%EB%A0%8C-%ED%81%AC%EB%A6%BC-%EC%83%A4%EC%89%90-5%EB%A7%A4/14/category/1/display/14/?icid=MAIN.product_listmain_13",
+        "officialImage": "https://harnay.co.kr/web/product/small/202606/7e16381b77e045e98339a94ff827c5b9.png",
+        "officialReferenceOnly": true,
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://www.hemekolab.com/store/products/637",
+        "retailerSku": "637",
+        "image": "https://d1cnx04b8cgzcv.cloudfront.net/media/products/products/d4f0cff0c5354229ab65272390bc8617.jpg?quality=95&width=720",
+        "visualVerified": true,
+        "visualEvidence": "Both directly rendered in web reader. Official image shows blue translucent Hyzulene collagen cream jar, white lid, leaf logo and 80ml label with sachet inset; retailer image shows the same label, jar, lid and 80ml with plain white background and shadow, no person or added advertising text. Matching visible packaging; retailer product title agrees. GTIN and photographer unknown.",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "sourceTermsUrl": "https://www.hemekolab.com/terms-of-service",
+        "sourceTermsEvidence": "Article 27(3)-(4) reserves rights and prohibits reuse of service information without advance consent. Official restriction already recorded in 11th-hour ledger; neither image is eligible for publication.",
+        "robotsStatus": "robots.txt could not be accessed in web reader; no automated access authorization asserted",
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "publicationAllowed": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "nextAction": "Retain visual reference only; locate independent permitted exact product image or direct photography. Do not repeat retrieval or register these hosts for automatic collection."
+      },
+      "listed:d3b42f07a1fb598ef8cf6c46": {
+        "identity": {
+          "brand": "밀크터치",
+          "name": "밀크터치 산삼 골드 PDRN 듀얼 토너 미스트",
+          "volume": "100ml",
+          "listingUrl": "https://milktouch.co.kr/product/detail.html?product_no=1341",
+          "officialUrl": null,
+          "id": "listed:d3b42f07a1fb598ef8cf6c46"
+        },
+        "sourcePage": "https://milktouch.co.kr/product/detail.html?product_no=1341",
+        "image": "https://milktouch.co.kr/web/product/big/202601/70b61cfd5f6ca75b00a008880086ee35.jpg",
+        "collectorSha256": "cd6cc16ba8bf1d2337f9be04258a2b6bbffb1caee0fc4271c1e03f1890374ec3",
+        "collectorCheckedAt": "2026-12-05T15:26:55Z",
+        "collectorDecodedFormat": "JPEG",
+        "visualVerified": false,
+        "visualStatus": "web_reader_page_and_image_unavailable",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Preserve prior binary evidence; no assertion of broken origin; use existing authorized visual artifact or alternative exact source in later review."
+      },
+      "listed:433fe6d7e8a18bf01d79c137": {
+        "identity": {
+          "brand": "마몽드",
+          "name": "마몽드 맨 리차징 올인원 플루이드",
+          "volume": "180ml",
+          "listingUrl": "https://www.mamonde.com/product/detail.html?product_no=80",
+          "officialUrl": null,
+          "id": "listed:433fe6d7e8a18bf01d79c137"
+        },
+        "sourcePage": "https://www.mamonde.com/product/%EB%A7%A8-%EB%A6%AC%EC%B0%A8%EC%A7%95-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/80/category/25/display/1/",
+        "image": "https://www.mamonde.com/web/product/big/202609/64a2f1a07931f22c98ed5d24cfb994f0.jpg",
+        "collectorSha256": "223f44e80d4296e4917d08c34464200cfd23646c2051d75b04c9a7834d2ff8a9",
+        "collectorCheckedAt": "2026-12-06T05:54:30Z",
+        "collectorDecodedFormat": "JPEG",
+        "visualVerified": false,
+        "visualStatus": "web_reader_page_and_image_unavailable",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Preserve prior binary evidence; no assertion of broken origin; use existing authorized visual artifact or alternative exact source in later review."
+      }
+    }
   }
 }
