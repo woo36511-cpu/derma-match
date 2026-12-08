@@ -6,7 +6,7 @@ import {getRoutineLookupProduct} from "./routineLookup";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
 import {getProductById} from "./productCatalog";
 import {getProductEvidenceStatus} from "./productEvidence";
-import {canOfferBasicCare,selectReviewedBasicCare,rankBasicCareOptions,basicCareFormulaBlocker} from "./basicCareApprovedOptions";
+import {canOfferBasicCare,selectReviewedBasicCare,rankBasicCareOptions,basicCareFormulaBlocker,getBasicCareQualificationListings} from "./basicCareApprovedOptions";
 const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},
  routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
@@ -148,4 +148,30 @@ test("contextual queue recognizes exact INCI caution aliases like the runtime wi
  expect(rows[0].quantity).toEqual({value:100,unit:"ppm"});
  expect(rows.every(x=>x.approvalEffect==="none"&&x.exposure==="leave_on")).toBe(true);
  expect(labels).toEqual(snapshot);
+});
+
+
+test("verified listed SKU is reachable in the default basic-care listing view; real fragrance hold remains",async()=>{
+ const id="listed:e4c0a4e19a73dab326b5986c",actual=formulas[id];
+ // A historical fixture can disappear after a verified catalog revision.
+ if(!actual)return;
+ const p=getBasicCareQualificationListings().products.find(x=>x.id===id);
+ expect(p).toBeDefined();
+ expect(p).toMatchObject({id,name:actual.name,volume:actual.volume,category:actual.category,officialUrl:actual.sourceUrl});
+ const resolved=getRoutineLookupProduct(id);
+ expect(resolved).toMatchObject({id,name:actual.name,volume:actual.volume,category:actual.category,officialUrl:actual.sourceUrl});
+ expect(basicCareFormulaBlocker(actual,"cream")).toBe("ingredient_caution");
+ // Hypothetical inputs only: prove the listing gate no longer rejects an
+ // otherwise eligible listed identity. Never write synthetic data or approval.
+ const date=Date.parse("2026-12-08T12:00:00Z"),checkedAt="2026-12-08";
+ const synthetic={...actual,checkedAt,ingredients:["정제수","글리세린","스쿠알란"],hydrationSignal:true};
+ const hash=await fingerprint(synthetic),fact=value=>({value,quote:"synthetic fixture only",sourceUrl:actual.sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",checkedAt});
+ const evidenceData={[id]:{lookupId:id,formulaHash:hash,facts:{facialUse:fact("face"),role:fact("hydration"),useDirections:fact("얼굴에 펴 바름")}}};
+ const record={lookupId:id,name:actual.name,volume:actual.volume,sourceUrl:actual.sourceUrl,formulaHash:hash,checkedAt,sourceClass:"official_domestic_product_page",manufacturerPurpose:"synthetic fixture only",status:"reviewed_basic",scope:"general_adult_dry_basic_moisturizing_only",hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false};
+ const args={inputs,confirmation,records:[record],fingerprint,now:date,formulaData:{[id]:synthetic},evidenceData,alternateData:{}};
+ expect((await selectReviewedBasicCare(args)).map(x=>x.id)).toEqual([id]);
+ expect(await selectReviewedBasicCare({...args,confirmation:{...confirmation,sensitive:true}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...args,formulaData:{[id]:actual}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...args,strictApprovals:[{lookupId:id,catalogAudit:{status:"recheck_hold"}}]})).toEqual([]);
+ expect(await selectReviewedBasicCare({...args,listingData:{products:[]}})).toEqual([]);
 });
