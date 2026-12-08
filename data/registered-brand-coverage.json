@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:18:09.154Z",
-  "baseCommit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+  "updatedAt": "2026-12-08T18:51:59.487Z",
+  "baseCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "셀퓨전씨",
+  "nextBrandKey": "소본",
   "counts": {
     "queue": 475,
-    "brandsChecked": 232,
+    "brandsChecked": 234,
     "brandsFullyCovered": 8,
-    "newCandidates": 0,
+    "newCandidates": 8,
     "pendingPublication": 3
   },
   "brands": {
@@ -2538,6 +2538,17 @@
             "lookup:bioturm:992"
           ]
         }
+      },
+      "latestSourceRecheck": {
+        "checkedAt": "2026-12-08T18:51:59.487Z",
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "status": "last_page_checked",
+        "pagesChecked": [
+          1
+        ],
+        "productsObserved": 5,
+        "newCandidates": 0,
+        "note": "Face Care 기존 5개 재확인. 이전 후보 2개 ID 유지. 독립 국내 브랜드관 전수는 기존 미확인 그대로."
       }
     },
     "프랭클리": {
@@ -56183,9 +56194,10 @@
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
           "photo": "https://cellbn.co.kr/web/product/big/202610/1cd299e14c699ba5d2be61999972d7dd.jpg",
-          "registration": "pending_ci",
+          "registration": "merged_main_verified",
           "pr": 742,
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_main_merge",
+          "mergeCommit": "ac780d8fcc82064973ef130f92982023eed70adc"
         },
         {
           "brand": "셀비엔",
@@ -56201,9 +56213,10 @@
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
           "photo": "https://cellbn.co.kr/web/product/big/202604/ebcf2a7df274541791265cf655c83a62.png",
-          "registration": "pending_ci",
+          "registration": "merged_main_verified",
           "pr": 742,
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_main_merge",
+          "mergeCommit": "ac780d8fcc82064973ef130f92982023eed70adc"
         },
         {
           "brand": "셀비엔",
@@ -56219,9 +56232,10 @@
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
           "photo": "https://cellbn.co.kr/web/product/big/202505/5a3d0ccdd6892d6641cb518ed1525a42.jpg",
-          "registration": "pending_ci",
+          "registration": "merged_main_verified",
           "pr": 742,
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "pending_main_merge",
+          "mergeCommit": "ac780d8fcc82064973ef130f92982023eed70adc"
         }
       ],
       "comparisonPending": [
@@ -56462,13 +56476,383 @@
         "아이크림·디바이스 세트"
       ],
       "unconfirmed": []
+    },
+    "셀퓨전씨": {
+      "brand": "셀퓨전씨",
+      "aliases": [
+        "Cell Fusion C"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-09",
+      "categories": {
+        "cleanser": "공식 클렌징 1~2쪽 마지막까지. 공식 단품 592 파우더 세안제 누락. 기존 클렌징 밤은 별도 기록.",
+        "toner": "공식 토너 1쪽 마지막까지. 패리어·글래스 스킨·래디언스 비타는 기존 ID 일치.",
+        "serum": "공식 앰플/세럼 1~2쪽 마지막까지. 50ml 토닝 C는 기존 554 동일 본품, 선세럼 제외. 서로 다른 날짜의 목록 스냅샷에 일부 중복이 있어 전체 목록과 대조 계속.",
+        "moisturizer": "공식 크림 1~3쪽 마지막까지. 120ml 기획·아이크림·연고 제외. 리헤르츠 펄스 젤의 기기용 여부 별도 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://cellfusionc.co.kr/category/%EC%9C%A0%ED%98%95%EB%B3%84/24/",
+          "scope": "공식 유형별 전체",
+          "status": "partial",
+          "lastCheckedPage": 5,
+          "lastPageConfirmed": false,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "unconfirmed": "페이지 6 이후 및 최종 페이지. 웹 조회에서 6 이후 본문을 반환하지 않음. HTTP 401/403 미확인."
+        },
+        {
+          "url": "https://cellfusionc.co.kr/product/list.html?cate_no=30",
+          "scope": "클렌징",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ]
+        },
+        {
+          "url": "https://cellfusionc.co.kr/product/list.html?cate_no=31",
+          "scope": "토너",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://cellfusionc.co.kr/product/list.html?cate_no=58",
+          "scope": "앰플/세럼",
+          "status": "last_page_checked",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ]
+        },
+        {
+          "url": "https://cellfusionc.co.kr/product/list.html?cate_no=49",
+          "scope": "크림",
+          "status": "last_page_checked",
+          "lastPage": 3,
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "url": "https://www.cellfusioncexpert.co.kr/",
+          "scope": "병의원 전용 엑스퍼트 공개 첫 화면",
+          "status": "partial",
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://www.cellfusionc.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "not_retrievable"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:8372030c388d8aefecf0422e",
+          "brand": "셀퓨전씨",
+          "brandAlias": "Cell Fusion C",
+          "name": "셀퓨전씨 파하 엔자임 그레뉼 필스 파우더",
+          "category": "cleanser",
+          "volume": "60g",
+          "listingUrl": "https://cellfusionc.co.kr/product/%ED%8C%8C%ED%95%98-%EC%97%94%EC%9E%90%EC%9E%84-%EA%B7%B8%EB%A0%88%EB%89%BC-%ED%95%84%EC%8A%A4-%ED%8C%8C%EC%9A%B0%EB%8D%94-60g/592/category/30/display/1/",
+          "image": "https://cellfusionc.co.kr/web/product/big/202509/ead8e230f6622fe984be475887c439c1.jpg",
+          "sourceProductId": "592",
+          "sourceUrl": "https://cellfusionc.co.kr/product/%ED%8C%8C%ED%95%98-%EC%97%94%EC%9E%90%EC%9E%84-%EA%B7%B8%EB%A0%88%EB%89%BC-%ED%95%84%EC%8A%A4-%ED%8C%8C%EC%9A%B0%EB%8D%94-60g/592/category/30/display/1/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        }
+      ],
+      "existingScopeIssues": [
+        {
+          "id": "lookup:cellfusionc:567",
+          "sourceUrl": "https://www.cellfusionc.co.kr/surl/P/567",
+          "catalogCategory": "serum",
+          "sourceCategory": "자외선 차단 선세럼",
+          "liveDisplay": "세럼·앰플·에센스",
+          "liveAddButtonVisible": true,
+          "localRoutineLookupVerified": true,
+          "checkedAt": "2026-12-08T18:51:59.487Z",
+          "disposition": "scope_review_preserve_saved_routine_id"
+        },
+        {
+          "id": "lookup:cellfusionc:636",
+          "sourceUrl": "https://cellfusionc.co.kr/product/%EB%82%98%EC%9D%B4%EC%95%A0%EC%8B%A0-%EC%9E%A1%ED%8B%B0-%EC%8D%AC-%EC%84%B8%EB%9F%BC-40ml/636/",
+          "catalogCategory": "serum",
+          "sourceCategory": "자외선 차단 선세럼",
+          "localRoutineLookupVerified": true,
+          "checkedAt": "2026-12-08T18:51:59.487Z",
+          "disposition": "scope_review_preserve_saved_routine_id"
+        },
+        {
+          "id": "lookup:cellfusionc:647",
+          "sourceUrl": "https://m.cellfusionc.co.kr/surl/P/647",
+          "catalogCategory": "moisturizer",
+          "sourceCategory": "BB크림/베이스 색조",
+          "localRoutineLookupVerified": true,
+          "checkedAt": "2026-12-08T18:51:59.487Z",
+          "disposition": "scope_review_preserve_saved_routine_id"
+        },
+        {
+          "id": "lookup:cellfusionc:708",
+          "sourceUrl": "https://www.cellfusionc.co.kr/product/%ED%8C%8C%ED%95%98-%EC%97%94%EC%9E%90%EC%9E%84-%EB%8D%94%EB%B8%94-%ED%95%84-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%A4-100ml/708/category/1/display/2/",
+          "catalogCategory": "cleanser",
+          "sourceCategory": "클렌징 밤",
+          "localRoutineLookupVerified": true,
+          "checkedAt": "2026-12-08T18:51:59.487Z",
+          "disposition": "scope_review_preserve_saved_routine_id"
+        },
+        {
+          "id": "lookup:cellfusionc:709",
+          "sourceUrl": "https://www.cellfusionc.co.kr/product/11-%ED%8C%8C%ED%95%98-%EC%97%94%EC%9E%90%EC%9E%84-%EB%8D%94%EB%B8%94-%ED%95%84-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%A4-100ml/709/category/1/display/19/",
+          "catalogCategory": "cleanser",
+          "sourceCategory": "708 동일 클렌징 밤 1+1 판매행",
+          "checkedAt": "2026-12-08T18:51:59.487Z",
+          "disposition": "scope_review_preserve_saved_routine_id"
+        },
+        {
+          "id": "listed:3b54f49300a0763953e6a296",
+          "sourceUrl": "https://cellfusionc.co.kr/product/%EC%84%BC%ED%85%8C%EC%B9%B4%EC%86%94-%EC%97%B0%EA%B3%A0-40ml/229",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000119839",
+          "catalogCategory": "moisturizer",
+          "sourceCategory": "상처용 의약외품",
+          "liveDisplay": "로션·크림",
+          "liveAddButtonVisible": true,
+          "checkedAt": "2026-12-08T18:51:59.487Z",
+          "disposition": "scope_review_preserve_saved_routine_id"
+        }
+      ],
+      "unconfirmed": [
+        "공식 유형별 전체 6쪽 이후",
+        "사이트맵",
+        "공식 유통처 및 엑스퍼트 일반화장품 전수",
+        "리헤르츠 펄스 젤 용도"
+      ]
+    },
+    "션리": {
+      "brand": "션리",
+      "aliases": [
+        "SHIONLE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-09",
+      "categories": {
+        "cleanser": "공식 ALL·FACE 및 다시마 라인 대조. 다시마 앰플 폼은 기존, 필링젤·리무버 패드는 일상 얼굴 세안제로 단정하지 않고 용도 보류.",
+        "toner": "공식 781·809 두 본품 누락. 781의 미스트용기는 증정품으로 미집계.",
+        "serum": "810·784·835 세 본품 누락. 835의 마스크 증정 미집계. 다시마 그리너리는 기존 ID 유지.",
+        "moisturizer": "812·783 두 본품 누락. 다시마 글레이즈드는 기존 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.shionle.co.kr/product/list.html?cate_no=96",
+          "scope": "공식 ALL",
+          "status": "last_page_checked",
+          "lastPage": 5,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "url": "https://www.shionle.co.kr/product/list.html?cate_no=104",
+          "scope": "공식 FACE",
+          "status": "last_page_checked",
+          "lastPage": 4,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "url": "https://www.shionle.co.kr/collection/collection02.html",
+          "scope": "공식 알파나이아신",
+          "status": "single_collection_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.shionle.co.kr/collection/collection05.html",
+          "scope": "공식 순수 다시마",
+          "status": "single_collection_checked",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.musinsa.com/products/2906105",
+          "scope": "다시마 토너 250ml 단품·사진 교차 확인",
+          "status": "product_detail_checked"
+        },
+        {
+          "url": "https://www.shionle.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "not_retrievable"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:def0cbeeec675ad8d5b06b00",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 다시마 프레쉬 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://www.shionle.co.kr/product/%EB%8B%A4%EC%8B%9C%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8%EC%9A%A9%EA%B8%B0-%EC%A6%9D%EC%A0%95/781/category/96/display/1/",
+          "image": "https://image.msscdn.net/thumbnails/images/goods_img/20221031/2906105/2906105_17646529489936_big.jpg?w=1200",
+          "sourceProductId": "781",
+          "sourceUrl": "https://www.shionle.co.kr/product/%EB%8B%A4%EC%8B%9C%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8%EC%9A%A9%EA%B8%B0-%EC%A6%9D%EC%A0%95/781/category/96/display/1/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:5420aa9f3486858ba26abe32",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 알파나이아신 부스트 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "listingUrl": "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%8A%B8-%ED%86%A0%EB%84%88/809/category/96/display/1/",
+          "image": "https://cafe24img.poxo.com/shionle/web/product/big/202612/ce2cc58dde0cb8bbb0962e4a46e76e5f.webp",
+          "sourceProductId": "809",
+          "sourceUrl": "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%8A%B8-%ED%86%A0%EB%84%88/809/category/96/display/1/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:241df81493bf9b7ee4428d88",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 알파나이아신 스무딩 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%84%B8%EB%9F%BC/810/category/1/display/18/",
+          "image": "https://cafe24img.poxo.com/shionle/web/product/big/202612/b662f9e81863f2dc6858bd737b9c49fb.webp",
+          "sourceProductId": "810",
+          "sourceUrl": "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%84%B8%EB%9F%BC/810/category/1/display/18/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:8a4b55cbeb9694da751c5e80",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 알파나이아신 딥 모이스트 크림",
+          "category": "moisturizer",
+          "volume": "50g",
+          "listingUrl": "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-%ED%81%AC%EB%A6%BC/812/category/1/display/18/",
+          "image": "https://cafe24img.poxo.com/shionle/web/product/big/202612/134183c8a949f53f49dc91d44354e98c.webp",
+          "sourceProductId": "812",
+          "sourceUrl": "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-%ED%81%AC%EB%A6%BC/812/category/1/display/18/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:e540f0ccfa44f39aef918f80",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 블루타이드 밸런싱 세럼",
+          "category": "serum",
+          "volume": "100ml",
+          "listingUrl": "https://www.shionle.co.kr/product/new-%EB%B8%94%EB%A3%A8%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%84%B8%EB%9F%BC/784/category/96/display/1/",
+          "image": "https://cafe24img.poxo.com/shionle/web/product/big/202612/bb944e405781a883aecc15d726621c48.webp",
+          "sourceProductId": "784",
+          "sourceUrl": "https://www.shionle.co.kr/product/new-%EB%B8%94%EB%A3%A8%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%84%B8%EB%9F%BC/784/category/96/display/1/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:f2911f03a10ff39c403c2dd8",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 블루타이드 밸런싱 크림",
+          "category": "moisturizer",
+          "volume": "200g",
+          "listingUrl": "https://www.shionle.co.kr/product/new-%EB%B8%94%EB%A3%A8%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%AC%EB%A6%BC/783/category/96/display/1/",
+          "image": "https://cafe24img.poxo.com/shionle/web/product/big/202612/50fb0faaf702622f98421a214973ad85.webp",
+          "sourceProductId": "783",
+          "sourceUrl": "https://www.shionle.co.kr/product/new-%EB%B8%94%EB%A3%A8%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%AC%EB%A6%BC/783/category/96/display/1/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "id": "listed:0cb9cde55bff44fc78e1b5c3",
+          "brand": "션리",
+          "brandAlias": "SHIONLE",
+          "name": "션리 나이아 빔 바이탈 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.shionle.co.kr/product/%EB%82%98%EC%9D%B4%EC%95%84-%EB%B9%94-%EB%B0%94%EC%9D%B4%ED%83%88-%EC%95%B0%ED%94%8C%EB%82%98%EC%9D%B4%EC%95%84-%EB%B9%94-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-10%EB%A7%A4-%EC%A6%9D%EC%A0%95/835/category/1/display/16/",
+          "image": "https://cafe24img.poxo.com/shionle/web/product/big/202512/ef6eb4ad0815ed25516aa00be6a7fb68.jpg",
+          "sourceProductId": "835",
+          "sourceUrl": "https://www.shionle.co.kr/product/%EB%82%98%EC%9D%B4%EC%95%84-%EB%B9%94-%EB%B0%94%EC%9D%B4%ED%83%88-%EC%95%B0%ED%94%8C%EB%82%98%EC%9D%B4%EC%95%84-%EB%B9%94-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-10%EB%A7%A4-%EC%A6%9D%EC%A0%95/835/category/1/display/16/",
+          "checkedAt": "2026-12-09",
+          "discontinued": "not_confirmed",
+          "registration": "pending_ci",
+          "status": "pending_ci",
+          "pr": 761,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+          "formulaReviewHandoff": "pending_main_merge"
+        }
+      ],
+      "unconfirmed": [
+        "독립 국내 판매처 브랜드관 전체·사이트맵",
+        "리무버 패드·필링젤·미스트의 대상 분류"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T18:18:09.154Z",
+    "checkedAt": "2026-12-08T18:51:59.487Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+    "mainCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
     "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "deferred_existing_request_in_current_slot_and_minimum_six_hour_interval",
@@ -56494,7 +56878,7 @@
     "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
     "productionVerifiedAt": "2026-12-08T08:50:19.000Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8506,
+    "productionCatalogCount": 8519,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -57039,34 +57423,32 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-08T08:46:44.767Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 3,
     "searchMergeMainWorkflow": {
       "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
       "runId": 48023026215,
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
-      "workflowRunId": 48121306840,
+      "commit": "b00708d4d52a99469ea38047eb070141b9692c17",
+      "workflowRunId": 48128630126,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
       "pendingRetailIds": 3,
-      "checkedAt": "2026-12-08T18:18:09.154Z"
+      "checkedAt": "2026-12-08T18:51:59.487Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-08T18:18:09.154Z",
+      "checkedAt": "2026-12-08T18:51:59.487Z",
       "operatingBaseline": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "latestMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "latestMain": "b00708d4d52a99469ea38047eb070141b9692c17",
       "newerMainRetailIdsNotInOperatingBuild": 3,
       "addedLookupIds": [
         "lookup:cellinshot:21",
         "lookup:cellinshot:23",
         "lookup:cellinshot:111"
-      ],
-      "operatingActiveFormulasMissingFromLatestMain": 0,
-      "method": "운영 alias READY 배포와 최신 main의 검색 ID 집합 및 성공한 main 회귀 실행을 대조."
+      ]
     },
     "latestVercelRequestChecked": {
       "id": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
@@ -57076,13 +57458,13 @@
     },
     "lastProductionGateCheck": {
       "status": "deferred_existing_request_in_current_slot_and_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T18:18:09.154Z",
+      "checkedAt": "2026-12-08T18:51:59.487Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
       "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "latestMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
-      "verifiedCandidate": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
-      "verifiedCandidateWorkflowRunId": 48121306840,
+      "latestMain": "b00708d4d52a99469ea38047eb070141b9692c17",
+      "verifiedCandidate": "b00708d4d52a99469ea38047eb070141b9692c17",
+      "verifiedCandidateWorkflowRunId": 48128630126,
       "lastProductionRequestAt": "2026-12-08T15:13:36.349Z",
       "slotStartedAt": "2026-12-08T13:15:00.000Z",
       "nextEligibleAt": "2026-12-08T21:13:36.349Z",
@@ -57295,6 +57677,50 @@
       "retailIdsAdded": 10,
       "retailIdsRemoved": 0,
       "deploymentRequestCreated": false
+    },
+    "latestProductionUiVerification": {
+      "verifiedAt": "2026-12-08T18:51:59.487Z",
+      "url": "https://dearsince.vercel.app/",
+      "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "representativeFormulaUi": {
+        "id": "listed:47ae9d8b79bf3f5a9d25ead2",
+        "name": "보호 하이퍼 딥 클렌징 젤 150ml",
+        "label": "국내 전성분 확인됨",
+        "addButtonVisible": true
+      },
+      "observedSearchScopeLabels": [
+        {
+          "id": "lookup:cellfusionc:567",
+          "label": "세럼·앰플·에센스"
+        },
+        {
+          "id": "listed:3b54f49300a0763953e6a296",
+          "label": "로션·크림"
+        }
+      ],
+      "actualSearches": 3,
+      "freshRegistrationSampleCount": 0,
+      "siteSearchCatalogCount": 8519,
+      "allProductsVerified": false
+    },
+    "searchRegistrationPending": {
+      "pr": 761,
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+      "head": "46b6d215c77d716f680cea530864d722dd16596f",
+      "status": "waiting_full_ci",
+      "regressionRunId": 48134658841,
+      "lookupIds": [
+        "listed:8372030c388d8aefecf0422e",
+        "listed:def0cbeeec675ad8d5b06b00",
+        "listed:5420aa9f3486858ba26abe32",
+        "listed:241df81493bf9b7ee4428d88",
+        "listed:8a4b55cbeb9694da751c5e80",
+        "listed:e540f0ccfa44f39aef918f80",
+        "listed:f2911f03a10ff39c403c2dd8",
+        "listed:0cb9cde55bff44fc78e1b5c3"
+      ],
+      "targetedTestsPassed": 101
     }
   },
   "queueExclusions": {
@@ -57303,27 +57729,56 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "셀인샷"
+      "셀퓨전씨",
+      "션리"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 0,
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 8,
     "mainSearchRegistered": 0,
-    "productionSearchVerified": 0,
-    "pendingValidation": [],
-    "nextBrandKey": "셀퓨전씨",
+    "productionSearchVerified": 3,
+    "productionNewSearchRegistrationsVerified": 0,
+    "pendingValidation": [
+      {
+        "pr": 761,
+        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
+        "head": "46b6d215c77d716f680cea530864d722dd16596f",
+        "status": "waiting_full_ci",
+        "regressionRunId": 48134658841,
+        "lookupIds": [
+          "listed:8372030c388d8aefecf0422e",
+          "listed:def0cbeeec675ad8d5b06b00",
+          "listed:5420aa9f3486858ba26abe32",
+          "listed:241df81493bf9b7ee4428d88",
+          "listed:8a4b55cbeb9694da751c5e80",
+          "listed:e540f0ccfa44f39aef918f80",
+          "listed:f2911f03a10ff39c403c2dd8",
+          "listed:0cb9cde55bff44fc78e1b5c3"
+        ],
+        "targetedTestsPassed": 101
+      }
+    ],
+    "nextBrandKey": "소본",
     "blockedSources": [],
     "unconfirmedSources": [
-      "기존 lookup:cellinshot:150의 현재 공식 전제품 목록 부재는 단종 근거로 부족"
+      "공식 유형별 전체 6쪽 이후",
+      "사이트맵",
+      "공식 유통처 및 엑스퍼트 일반화장품 전수",
+      "리헤르츠 펄스 젤 용도",
+      "독립 국내 판매처 브랜드관 전체·사이트맵",
+      "리무버 패드·필링젤·미스트의 대상 분류",
+      "비오투름 독립 국내 판매처 브랜드관"
     ],
     "deployment": {
       "status": "deferred_existing_request_in_current_slot_and_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T18:18:09.154Z",
+      "checkedAt": "2026-12-08T18:51:59.487Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
       "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "latestMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
-      "verifiedCandidate": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
-      "verifiedCandidateWorkflowRunId": 48121306840,
+      "latestMain": "b00708d4d52a99469ea38047eb070141b9692c17",
+      "verifiedCandidate": "b00708d4d52a99469ea38047eb070141b9692c17",
+      "verifiedCandidateWorkflowRunId": 48128630126,
       "lastProductionRequestAt": "2026-12-08T15:13:36.349Z",
       "slotStartedAt": "2026-12-08T13:15:00.000Z",
       "nextEligibleAt": "2026-12-08T21:13:36.349Z",
@@ -57332,12 +57787,18 @@
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
-      "brandsChecked": 232,
+      "mainCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
+      "brandsChecked": 234,
       "brandsFullyCovered": 8,
-      "method": "셀인샷 공식 전제품 1~2쪽의 실제 마지막 페이지까지 세안제·토너·세럼·크림 범위를 대조하고 다음 브랜드로 진행."
+      "method": "이전 대기열 기준 커밋과 최신 main의 카탈로그 diff를 대조. 기존 검색 제품 2개 용량 보강만 확인하여 브랜드 대기열 유지."
     },
-    "validatedMerged": []
+    "validatedMerged": [
+      {
+        "pr": 742,
+        "mergeCommit": "ac780d8fcc82064973ef130f92982023eed70adc",
+        "registration": "existing_merged_reconciled"
+      }
+    ]
   },
   "formulaReviewHandoffs": [
     {
@@ -57353,5 +57814,21 @@
         "https://www.kurly.com/goods/1000517033"
       ]
     }
-  ]
+  ],
+  "existingCatalogScopeIssues": {
+    "centesolOintmentLiveCards": {
+      "checkedAt": "2026-12-08T18:51:59.487Z",
+      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "query": "센테카솔연고",
+      "observedCategory": "로션·크림",
+      "lookupIds": [
+        "listed:86f1f719270bec78aa2be9da",
+        "listed:60a0826d2f56a2daea0d8c3e",
+        "listed:c666de3fba6f58657eb4b90c",
+        "listed:3b54f49300a0763953e6a296"
+      ],
+      "repeatNoticeKey": "existing_centesol_ointment_moisturizer_filter",
+      "disposition": "관련 공식 품목 분류를 대조하고 기존 저장 ID를 보존하는 검색 분류 개선 대상으로 기록"
+    }
+  }
 }
