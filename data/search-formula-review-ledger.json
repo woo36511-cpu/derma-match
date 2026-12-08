@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:12:53.229Z",
-  "catalogCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+  "updatedAt": "2026-12-08T06:19:19.268Z",
+  "catalogCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
   "previousVerifiedFormulaRecords": 345,
   "lastCheckedLookupId": "listed:e662b9d3505c9f8feaf26c8f",
   "nextLookupIds": [
@@ -24228,9 +24228,11 @@
         "아세틸옥타펩타이드-3"
       ],
       "status": "verified_official_identity_and_official_full_disclosure",
-      "publication": "pr_730_validation_in_progress",
+      "publication": "merged_pr_730",
       "reason": "국내 공식몰에서 제품명·150ml·제품코드 111174620과 전체 전성분 43개를 같은 상세에서 확인.",
-      "nextAction": "PR #730의 수정 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+      "nextAction": "등록 브랜드 전수 대조 자동실행에서 운영 배포 및 배포 후 검색·전성분 표시를 확인.",
+      "publishedAt": "2026-12-08T06:18:36Z",
+      "mergeCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d"
     },
     {
       "id": "listed:538695825259ff2e4cbf7e84",
@@ -24304,9 +24306,11 @@
         "아세틸옥타펩타이드-3"
       ],
       "status": "verified_official_identity_and_official_full_disclosure",
-      "publication": "pr_730_validation_in_progress",
+      "publication": "merged_pr_730",
       "reason": "국내 공식몰에서 제품명·125ml·제품코드 111174621과 전체 전성분 56개를 같은 상세에서 확인.",
-      "nextAction": "PR #730의 수정 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+      "nextAction": "등록 브랜드 전수 대조 자동실행에서 운영 배포 및 배포 후 검색·전성분 표시를 확인.",
+      "publishedAt": "2026-12-08T06:18:36Z",
+      "mergeCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d"
     },
     {
       "id": "listed:aa714dc991862bd390c864dc",
@@ -24362,14 +24366,14 @@
   ],
   "counts": {
     "searchEligible": 8365,
-    "verifiedInMain": 345,
-    "pendingInMain": 8020,
-    "verifiedLedgerOnly": 5
+    "verifiedInMain": 347,
+    "pendingInMain": 8018,
+    "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+  "catalogCountCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
   "lastBatch": {
     "newVerified": 2,
-    "newVerifiedLedgerOnly": 2,
+    "newVerifiedLedgerOnly": 0,
     "reused": 0,
     "unverified": 3,
     "outOfScope": 0,
@@ -24387,9 +24391,9 @@
       "listed:e662b9d3505c9f8feaf26c8f"
     ],
     "outOfScopeLookupIds": [],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "pr_730_validation_in_progress_after_preservation_registry_fix",
+    "actualMerge": true,
+    "mergedThisBatch": 2,
+    "publication": "merged_pr_730_full_ci_and_readonly_replay_success",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/730"
     ],
@@ -24423,20 +24427,20 @@
       "initialConclusion": "failure",
       "failure": "listed source officialUrl differed from stable catalog listingUrl",
       "fixedHead": "e1ad46064171511a6d65b9c88188e4b427b9c085",
-      "status": "in_progress",
-      "checkedAt": "2026-12-08T06:12:53.229Z",
+      "status": "success",
+      "checkedAt": "2026-12-08T06:19:19.268Z",
       "workflowRuns": [
         {
           "id": 47999098346,
           "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 47999098398,
           "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 47999098383,
@@ -24492,10 +24496,10 @@
       ]
     },
     "publishedVerifiedFromPriorBatch": 0,
-    "pendingPublicationCount": 2,
-    "publishedCurrentBatch": 0
+    "pendingPublicationCount": 0,
+    "publishedCurrentBatch": 2
   },
-  "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+  "mergeCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -29736,21 +29740,19 @@
   },
   "pendingPublication": {
     "pr": 730,
-    "status": "validation_in_progress",
+    "status": "merged",
     "head": "e1ad46064171511a6d65b9c88188e4b427b9c085",
+    "mergeCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
+    "mergedAt": "2026-12-08T06:18:36Z",
     "verifiedLookupIds": [
       "listed:52c5bda333f7f620d79b0e29",
       "listed:538695825259ff2e4cbf7e84"
     ],
     "productionDeploymentRequested": false,
-    "handedOffToRegisteredBrandAutomation": false,
-    "createdAt": "2026-12-08T04:53:03.763Z",
-    "previousFailedRunId": 47989538008,
-    "previousFailureResolvedInHead": "d0e0be36eb043ff844e04a06c636d60efba38fa9",
+    "handedOffToRegisteredBrandAutomation": true,
     "readOnlyReplayRunId": 47999098398,
     "regressionRunId": 47999098346,
-    "checkedAt": "2026-12-08T06:12:53.229Z",
-    "preservationRegistryCommit": "e1ad46064171511a6d65b9c88188e4b427b9c085"
+    "checkedAt": "2026-12-08T06:19:19.268Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -29864,6 +29866,30 @@
       "mergedAt": "2026-12-08T03:44:19.489Z",
       "readOnlyReplayRunId": 47979355148,
       "regressionRunId": 47979355382
+    },
+    {
+      "pr": 730,
+      "status": "merged",
+      "head": "e1ad46064171511a6d65b9c88188e4b427b9c085",
+      "verifiedLookupIds": [
+        "listed:52c5bda333f7f620d79b0e29",
+        "listed:538695825259ff2e4cbf7e84"
+      ],
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true,
+      "mergeCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
+      "mergedAt": "2026-12-08T06:18:36Z",
+      "readOnlyReplayRunId": 47999098398,
+      "regressionRunId": 47999098346,
+      "preservedVerifiedLookupIds": [
+        "listed:01fcd9b731680a78c1024194",
+        "listed:09afcc0834036dab6aed0500",
+        "listed:e4c0a4e19a73dab326b5986c",
+        "listed:120274d081f27744b043c0f5",
+        "listed:f412bfc59c8bc0901f8e837e",
+        "listed:c7c76ac70457d78fe493c26a",
+        "listed:cfebdc967bc92493c0d53e25"
+      ]
     }
   ]
 }
