@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:57:47.606Z",
+  "updatedAt": "2026-12-08T02:02:25.387Z",
   "catalogCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
   "previousVerifiedFormulaRecords": 338,
   "lastCheckedLookupId": "listed:43122408a06a9d9ce2cf7266",
@@ -23963,7 +23963,7 @@
     ],
     "actualMerge": false,
     "mergedThisBatch": 0,
-    "publication": "pr_722_repaired_pending_full_ci_and_readonly_replay",
+    "publication": "pr_722_abib_fixture_fix_full_ci_and_readonly_replay_pending",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/722"
     ],
@@ -23993,6 +23993,61 @@
       "bridgePr": 676,
       "experienceConstraintPr": 699,
       "description": "전체 retail 검색용 고유 ID 형식 점검. 후속 검수 대상 및 완료 수와 별개."
+    },
+    "ci": {
+      "pr": 722,
+      "prHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
+      "workflowRuns": [
+        {
+          "id": 47967466210,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47967469677,
+          "name": "Qualification evidence dry run",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47967468704,
+          "name": "Serial Bioderma evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47967465953,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47967464401,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47967464490,
+          "name": "Product and app regression checks",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 47967464398,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47967464386,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "checkedAt": "2026-12-08T02:02:25.387Z"
     }
   },
   "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -28887,8 +28942,8 @@
       "conclusion": "success"
     },
     "latestShaishaishaiReadOnlyReplay": {
-      "checkedAt": "2026-12-08T01:52:26.893Z",
-      "status": "retention_evidence_patch_ci_in_progress",
+      "checkedAt": "2026-12-08T02:02:25.387Z",
+      "status": "salsa_restored_abib_alias_regression_fix_pending_ci",
       "currentMain": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
       "pr": 722,
       "previous": {
@@ -29078,28 +29133,169 @@
       ],
       "actualMainLoss": 0,
       "userActionRequired": false,
-      "nextAction": "정확한 최신 head에서 브리지·프로덕션 빌드·읽기 전용 실제 게시 재현 확인 후만 병합한다. 안전 보류와 전성분 판독 실패를 구분한다."
+      "nextAction": "수정 커밋의 전체 CI와 읽기 전용 재현 결과를 확인한다. 아비브의 기존 보관 전성분은 활성 조회에서 계속 제외한다. 보류 34건 가운데 직전 회차 대비 새로 남은 바이오더마 1257과 바노바기 302는 이번에 판독한 공식 고시와 함께 기존 활성 근거 보존용 다음 보완에 연결한다.",
+      "patchedReplay": {
+        "head": "9cb5563312330318b02474d616f710fda464df6f",
+        "fullRegressionRunId": 47965756450,
+        "replayRunId": 47965756445,
+        "jobId": 147139060232,
+        "targetCommit": "10e65a67419da6bc0248ed3c7ec9141838ba51fa",
+        "sourceSnapshotRunId": 47959773996,
+        "before": 276,
+        "after": 242,
+        "heldLookupIds": [
+          "lookup:aplb:259",
+          "lookup:aplb:261",
+          "lookup:avca:240",
+          "lookup:avca:243",
+          "lookup:avca:244",
+          "lookup:avca:245",
+          "lookup:avca:246",
+          "lookup:avca:254",
+          "lookup:bioderma:1257",
+          "lookup:bioderma:52",
+          "lookup:aromatica:2697",
+          "lookup:aromatica:2730",
+          "lookup:avca:130",
+          "lookup:avca:131",
+          "lookup:avca:144",
+          "lookup:avca:235",
+          "lookup:avca:236",
+          "lookup:avca:257",
+          "lookup:avca:260",
+          "lookup:avca:261",
+          "lookup:avca:258",
+          "lookup:avca:265",
+          "lookup:avca:267",
+          "lookup:avca:277",
+          "lookup:avca:278",
+          "lookup:avca:279",
+          "lookup:avene:3282770138801",
+          "lookup:avene:3282770144130",
+          "lookup:avene:3282770146394",
+          "lookup:avene:3282770148763",
+          "lookup:banila:679",
+          "lookup:banila:680",
+          "lookup:banila:687",
+          "lookup:banobagi:302"
+        ],
+        "restoredLookupIds": [
+          "listed:6fe529bf9c0c46ecad2c29ef",
+          "listed:27aea88ce80ff59ed9f7a743",
+          "listed:20d005cb1e8a190fd238db7b"
+        ],
+        "newHoldLookupIds": [],
+        "regressionFailure": {
+          "test": "src/utils/publishedRoutineFormula.test.js",
+          "count": 14,
+          "productsAlreadyArchivedOnMain": true,
+          "reason": "현행 조회 주소가 제품명 경로로 바뀌고 보관 자료에는 이전 product_no 쿼리 주소가 남아, 같은 공식 도메인과 SKU임에도 테스트가 URL 문자열 차이로 실패.",
+          "sameSkuAliases": [
+            {
+              "id": "lookup:abib:142",
+              "former": "https://abib.com/product/detail.html?product_no=142",
+              "current": "https://abib.com/product/%EB%B6%80%ED%99%9C%EC%B4%88-%ED%81%AC%EB%A6%BC-%EB%89%B4%ED%8A%B8%EB%A6%AC%EC%85%98-%ED%8A%9C%EB%B8%8C/142/"
+            },
+            {
+              "id": "lookup:abib:15",
+              "former": "https://abib.com/product/detail.html?product_no=15",
+              "current": "https://abib.com/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC-%EC%9B%8C%ED%84%B0-%ED%8A%9C%EB%B8%8C/15/"
+            },
+            {
+              "id": "lookup:abib:200",
+              "former": "https://abib.com/product/detail.html?product_no=200",
+              "current": "https://abib.com/product/%EC%88%98%EB%B6%84%EC%B4%88-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0-%ED%81%AC%EB%A6%BC-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%8C%9F/200/"
+            },
+            {
+              "id": "lookup:abib:223",
+              "former": "https://abib.com/product/detail.html?product_no=223",
+              "current": "https://abib.com/product/%EC%96%B4%EC%84%B1%EC%B4%88-%ED%81%AC%EB%A6%BC-%EC%B9%B4%EB%B0%8D-%ED%8A%9C%EB%B8%8C/223/"
+            },
+            {
+              "id": "lookup:abib:330",
+              "former": "https://abib.com/product/detail.html?product_no=330",
+              "current": "https://abib.com/product/%EB%B6%80%ED%99%9C%EC%B4%88-%EB%B9%84%ED%94%BC%EB%8B%A4-%EC%84%B8%EB%9F%BC-%ED%8D%BC%EB%B0%8D-%EB%93%9C%EB%A1%AD/330/"
+            },
+            {
+              "id": "lookup:abib:428",
+              "former": "https://abib.com/product/detail.html?product_no=428",
+              "current": "https://abib.com/product/%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8%EC%A2%80-%EC%9E%A1%ED%8B%B0-%EC%84%B8%EB%9F%BC-%EB%B9%84%ED%83%80-%EB%93%9C%EB%A1%AD/428/"
+            },
+            {
+              "id": "lookup:abib:442",
+              "former": "https://abib.com/product/detail.html?product_no=442",
+              "current": "https://abib.com/product/new-%EC%96%B4%EC%84%B1%EC%B4%88-%ED%85%8C%EC%B9%B4-%EC%BA%A1%EC%8A%90-%EC%84%B8%EB%9F%BC-%EC%B9%B4%EB%B0%8D-%EB%93%9C%EB%A1%AD/442/"
+            },
+            {
+              "id": "lookup:abib:555",
+              "former": "https://abib.com/product/detail.html?product_no=555",
+              "current": "https://abib.com/product/%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8%EC%A2%80-%EC%9E%A1%ED%8B%B0-%ED%81%AC%EB%A6%BC-%EB%B9%84%ED%83%80-%ED%8A%9C%EB%B8%8C/555/"
+            },
+            {
+              "id": "lookup:abib:612",
+              "former": "https://abib.com/product/detail.html?product_no=612",
+              "current": "https://abib.com/product/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%8F%AC%EC%8A%A4-%EC%84%B8%EB%9F%BC-130-%ED%8E%8C%ED%94%84/612/"
+            },
+            {
+              "id": "lookup:abib:659",
+              "former": "https://abib.com/product/detail.html?product_no=659",
+              "current": "https://abib.com/product/pdrn-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%ED%81%AC%EB%A6%BC-15-%ED%8A%9C%EB%B8%8C/659/"
+            },
+            {
+              "id": "lookup:abib:660",
+              "former": "https://abib.com/product/detail.html?product_no=660",
+              "current": "https://abib.com/product/pdrn-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC-40-%ED%8E%8C%ED%94%84/660/"
+            },
+            {
+              "id": "lookup:abib:665",
+              "former": "https://abib.com/product/detail.html?product_no=665",
+              "current": "https://abib.com/product/%EB%A0%88%EB%93%9C-%EC%9D%B4%ED%8E%99%ED%8A%B8-%EC%84%B8%EB%9F%BC-105-%ED%8E%8C%ED%94%84/665/"
+            },
+            {
+              "id": "lookup:abib:689",
+              "former": "https://abib.com/product/detail.html?product_no=689",
+              "current": "https://abib.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%B6%90-%EC%84%B8%EB%9F%BC-%EC%9B%8C%ED%84%B0-%EB%93%9C%EB%A1%AD/689/"
+            },
+            {
+              "id": "lookup:abib:690",
+              "former": "https://abib.com/product/detail.html?product_no=690",
+              "current": "https://abib.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%B6%90-%ED%81%AC%EB%A6%BC-%EC%9B%8C%ED%84%B0-%ED%8A%9C%EB%B8%8C/690/"
+            }
+          ]
+        }
+      },
+      "abibFixturePatch": {
+        "head": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
+        "regressionRunId": 47967464490,
+        "readOnlyReplayRunId": 47967464401,
+        "localSyntax": "passed",
+        "exactOfficialAliasesChecked": 14,
+        "negativeControlsPassed": 3,
+        "productionDataChanges": false,
+        "searchIdChanges": false
+      }
     }
   },
   "pendingPublication": {
     "pr": 722,
-    "head": "9cb5563312330318b02474d616f710fda464df6f",
+    "head": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
     "verifiedLookupIds": [
       "listed:01fcd9b731680a78c1024194",
       "listed:09afcc0834036dab6aed0500",
       "listed:e4c0a4e19a73dab326b5986c",
       "listed:120274d081f27744b043c0f5"
     ],
-    "readOnlyReplayRunId": 47965756445,
-    "regressionRunId": 47965756450,
+    "readOnlyReplayRunId": 47967464401,
+    "regressionRunId": 47967464490,
     "productionDeploymentRequested": false,
     "knownPublishedRetentionProofIds": [
       "listed:6fe529bf9c0c46ecad2c29ef",
       "listed:27aea88ce80ff59ed9f7a743",
       "listed:20d005cb1e8a190fd238db7b"
     ],
-    "previousFailedHead": "4e421ecd959ed6d57c563fa6002cb00447977e42",
-    "previousFailedReplayRunId": 47956961689
+    "previousFailedHead": "9cb5563312330318b02474d616f710fda464df6f",
+    "previousFailedReplayRunId": 47965756445,
+    "previousReplayRetainedSalsa": true
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
