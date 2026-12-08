@@ -101,7 +101,7 @@ for (const product of products.values()) {
   // Validate new listed formula publications without bypassing the preceding safety and history gates.
   const listedReviewValid = !product.id.startsWith("listed:") || (
     Array.isArray(review?.ingredients) && review.ingredients.length >= 5 && review.ingredients.length <= 135 &&
-    review.ingredients.every(i => typeof i === "string" && i.length >= 2 && i.length < 100) &&
+    review.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100) &&
     review.hash === formulaHash(review.ingredients));
   if (!listedReviewValid || !newerReview || review.status !== "formula_analysis_ready_for_review" ||
       !Array.isArray(review.ingredients) || !review.ingredients.length) {
