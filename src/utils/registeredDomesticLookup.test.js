@@ -93,6 +93,9 @@ test.each([
   ["listed:96eed3b55a31a67bba645dc3", "toner", "50ml", "https://clubclio.co.kr/shop/goodsView/0000005789"],
   ["listed:fd930afbdecac091825024cb", "serum", "50ml", "https://celladix.co.kr/product/detail.html?cate_no=76&display_group=1&product_no=158"],
   ["listed:8acc6bf5ad7b5f97ecb65420", "cleanser", "200ml", "https://celoraby.com/product/detail.html?cate_no=80&display_group=1&product_no=129"],
+  ["listed:58c4ce8d0f465f77a672be73", "moisturizer", "50ml", "https://cellbn.co.kr/product/%ED%83%84%EB%A0%A5%EC%98%81%EC%96%91%EC%B6%A9%EC%A0%84-%EC%97%90%EC%9D%B4%EC%9B%90%EC%85%80-%EC%A4%84%EA%B8%B0%EC%84%B8%ED%8F%AC-%ED%81%AC%EB%A6%BC-50ml/159/category/25/display/1/"],
+  ["listed:46aac31ee3918e1ff5ae262b", "serum", "30ml", "https://cellbn.co.kr/product/%ED%94%BC%EB%B6%80%EC%BB%A8%EB%94%94%EC%85%98%EC%BC%80%EC%96%B4-%EB%A7%88%EC%9D%B4%EB%A0%88%EC%8B%9C%ED%94%BC%EC%8B%9C%EB%A6%AC%EC%A6%88-pdrn-%EC%84%B8%EB%9F%BC-30ml/282/category/25/display/1/"],
+  ["listed:2d0dca662a419c86b83e4ab4", "toner", "155ml", "https://cellbn.co.kr/product/%EC%84%B8%EC%95%88%ED%9B%84%EC%BF%A8%EB%A7%81-%EC%97%B4%EA%B0%90%EC%A7%84%EC%A0%95-%EC%A7%80%EB%A6%AC%EC%82%B0-%EB%B0%95%ED%95%98-%ED%86%A0%EB%84%88-155ml/169/category/25/display/1/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
