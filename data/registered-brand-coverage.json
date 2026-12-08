@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:50:19.000Z",
+  "updatedAt": "2026-12-08T09:53:37.000Z",
   "baseCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
   "queue": [
     {
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "셀라듀",
+  "nextBrandKey": "셀리맥스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 224,
+    "brandsChecked": 227,
     "brandsFullyCovered": 7,
-    "newCandidates": 0,
+    "newCandidates": 2,
     "pendingPublication": 4
   },
   "brands": {
@@ -55660,19 +55660,246 @@
         "클렌징·토너·세럼 세부 상품 대조",
         "하이드라 카밍 50ml 공식 상세 직접 열람"
       ]
+    },
+    "셀라듀": {
+      "brand": "셀라듀",
+      "aliases": [
+        "Celladew"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전상품에서 피치 PDRN 버블 딥 클렌저 확인. 기존 ID listed:dcb6ff68dd0d27062df7d0b9 유지.",
+        "toner": "공식 전상품 페이지에서 토너 노출 없음.",
+        "serum": "율무앰플 플러스, 락토 바이옴 앰플 공식 단품 상세 대조.",
+        "moisturizer": "락토바이옴 스팟크림, 3D 리프팅 캡슐크림 공식 단품 상세 대조."
+      },
+      "sources": [
+        {
+          "url": "https://celladew.co.kr/product/list.html?cate_no=53&page=1",
+          "lastPage": 1,
+          "listed": 5,
+          "status": "last_page_checked",
+          "observation": "페이지 표시 1만 존재하고 다음 및 마지막 링크가 동일 페이지를 다시 엶."
+        }
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "sourceProductId": "30",
+          "name": "포어프리 율무앰플 플러스",
+          "category": "serum",
+          "sourceUrl": "https://celladew.co.kr/product/%ED%8F%AC%EC%96%B4%ED%94%84%EB%A6%AC-%EC%9C%A8%EB%AC%B4%EC%95%B0%ED%94%8C-%ED%94%8C%EB%9F%AC%EC%8A%A4/30/category/53/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_or_photo_check_pending",
+          "nextAction": "공식 상세에서 단품 규격과 라벨이 식별되는 제품 사진 확인"
+        },
+        {
+          "sourceProductId": "60",
+          "name": "락토 바이옴 앰플",
+          "category": "serum",
+          "sourceUrl": "https://celladew.co.kr/product/%EB%9D%BD%ED%86%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%95%B0%ED%94%8C/60/category/53/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_or_photo_check_pending",
+          "nextAction": "공식 상세에서 단품 규격과 라벨이 식별되는 제품 사진 확인"
+        },
+        {
+          "sourceProductId": "54",
+          "name": "락토바이옴 스팟크림",
+          "category": "moisturizer",
+          "sourceUrl": "https://celladew.co.kr/product/%EB%9D%BD%ED%86%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%8A%A4%ED%8C%9F%ED%81%AC%EB%A6%BC/54/category/53/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_or_photo_check_pending",
+          "nextAction": "공식 상세에서 단품 규격과 라벨이 식별되는 제품 사진 확인"
+        },
+        {
+          "sourceProductId": "31",
+          "name": "3D 리프팅 캡슐크림",
+          "category": "moisturizer",
+          "sourceUrl": "https://celladew.co.kr/product/3d-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%BA%A1%EC%8A%90%ED%81%AC%EB%A6%BC/31/category/53/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_or_photo_check_pending",
+          "nextAction": "공식 상세에서 단품 규격과 라벨이 식별되는 제품 사진 확인"
+        }
+      ],
+      "unconfirmed": [
+        "공식 단품 사진·규격 대조 4건",
+        "허용 국내 판매처 브랜드관과 공개 사이트맵 전체 범위"
+      ]
+    },
+    "셀라딕스": {
+      "brand": "셀라딕스",
+      "aliases": [
+        "Celladix"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "클렌징 카테고리 열람. 트러블 클리어 약산성 젤클렌저 기존 공식 ID 확인.",
+        "toner": "토너/패드 카테고리에서 131 토너 기존 ID 및 인텐스 토너·트리플 레티놀 PDRN 토너 단품 상세 확인.",
+        "serum": "앰플/세럼 공식 카테고리, 인텐스 세럼 단품 판매와 사진 확인. 기존 비톡실·131 앰플 유지.",
+        "moisturizer": "로션/크림 카테고리 열람. 트러블 세라 캡슐 131 크림 및 인텐스 크림 기존 등록 대조."
+      },
+      "sources": [
+        {
+          "url": "https://celladix.co.kr/product/list.html?cate_no=69",
+          "status": "visible_category_results_checked",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://celladix.co.kr/product/list.html?cate_no=76",
+          "status": "visible_category_results_checked",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://celladix.co.kr/product/list.html?cate_no=77",
+          "status": "visible_category_results_checked",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://celladix.co.kr/product/list.html?cate_no=80",
+          "status": "visible_category_results_checked",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://celladix.co.kr/product/list.html?cate_no=78",
+          "status": "cream_category_viewed_final_page_unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:fd930afbdecac091825024cb",
+          "brand": "셀라딕스",
+          "brandAlias": "Celladix",
+          "name": "셀라딕스 히알루로닉 인텐스 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://celladix.co.kr/product/detail.html?cate_no=76&display_group=1&product_no=158",
+          "image": "https://celladix.co.kr/web/product/extra/small/202512/89ac19a806bd568dcc66775cdd34eef5.jpg",
+          "sourceProductId": "158",
+          "checkedAt": "2026-12-08",
+          "secondaryUrl": "https://kr.koreadepart.com/item/1778225401",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed",
+          "registration": "pending_ci",
+          "pr": 739,
+          "photo": "https://celladix.co.kr/web/product/extra/small/202512/89ac19a806bd568dcc66775cdd34eef5.jpg",
+          "formulaReviewHandoff": "pending_main_merge"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "157",
+          "name": "히알루로닉 인텐스 토너",
+          "category": "toner",
+          "sourceUrl": "https://celladix.co.kr/product/detail.html?cate_no=77&display_group=1&product_no=157",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_or_photo_check_pending"
+        },
+        {
+          "sourceProductId": "210",
+          "name": "트리플 레티놀 PDRN 토너",
+          "category": "toner",
+          "sourceUrl": "https://celladix.co.kr/product/detail.html?cate_no=77&display_group=1&product_no=210",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "identity_or_photo_check_pending"
+        }
+      ],
+      "unconfirmed": [
+        "각 카테고리의 추가 페이지·공개 사이트맵 범위"
+      ]
+    },
+    "셀로라바이": {
+      "brand": "셀로라바이",
+      "aliases": [
+        "CELORABY"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "전체/스킨케어 공식 목록과 오일 투 폼 SKU 129 국내 공식 단품과 제품 사진 확인.",
+        "toner": "확인한 공식 스킨케어 목록에서 토너 단품 미확인.",
+        "serum": "기존 모공 리무버·4GF 세럼 확인. 리투겔 앰플은 상세 식별 대기.",
+        "moisturizer": "리투겔 크림 공식 목록 노출. 단품 상세 식별 대기."
+      },
+      "sources": [
+        {
+          "url": "https://celoraby.com/category/%EC%A0%84%EC%B2%B4%EC%83%81%ED%92%88/23/",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false,
+          "status": "available_product_grid_checked"
+        },
+        {
+          "url": "https://celoraby.com/category/%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4/43/",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false,
+          "status": "available_skin_care_grid_checked"
+        },
+        {
+          "url": "https://celoraby.com/product/list.html?cate_no=87",
+          "status": "set_category_reviewed_no_new_single_unit"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:8acc6bf5ad7b5f97ecb65420",
+          "brand": "셀로라바이",
+          "brandAlias": "CELORABY",
+          "name": "셀로라바이 포텐션 포어 클렌징 오일 투 폼",
+          "category": "cleanser",
+          "volume": "200ml",
+          "listingUrl": "https://celoraby.com/product/detail.html?cate_no=80&display_group=1&product_no=129",
+          "image": "https://celoraby.com/web/product/big/202606/a8cd87673d6823b122ecb2f5fb0ab14d.jpg",
+          "sourceProductId": "129",
+          "checkedAt": "2026-12-08",
+          "secondaryUrl": "https://unpa.me/products/283984-potency-pore-cleansing-oil-to-foam",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed",
+          "registration": "pending_ci",
+          "pr": 739,
+          "photo": "https://celoraby.com/web/product/big/202606/a8cd87673d6823b122ecb2f5fb0ab14d.jpg",
+          "formulaReviewHandoff": "pending_main_merge"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "리투겔 ECM 엑스 코어 스킨부스터 앰플",
+          "category": "serum",
+          "status": "single product detail pending"
+        },
+        {
+          "name": "리투겔 ECM 엘라맥스 엑스퍼트 스킨부스터 크림",
+          "category": "moisturizer",
+          "status": "single product detail pending"
+        }
+      ],
+      "unconfirmed": [
+        "전체/스킨케어 목록의 마지막 페이지",
+        "리투겔 단품 상세와 공개 사이트맵"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T08:50:19.000Z",
+    "checkedAt": "2026-12-08T09:53:37.000Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
     "newlyMerged": 1,
     "productionVerified": 0,
-    "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 734,
-    "newPrHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
-    "newPrStatus": "merged_awaiting_production",
+    "deploymentStatus": "deferred_already_requested_in_slot_and_six_hour_interval",
+    "newPr": 739,
+    "newPrHead": "bd7be5a9d9ed530d031f02de34075d0d7c24a852",
+    "newPrStatus": "open_ci_in_progress",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
     "latestReadyProductionAt": "2026-12-08T08:47:23.588Z",
@@ -56260,21 +56487,20 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-08T08:46:44.767Z",
-    "productionSearchVerifiedThisRun": 2,
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
       "runId": 48023026215,
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
-      "workflowRunId": 48001163737,
+      "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "workflowRunId": 48023026215,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "rawSearchCatalogIdsAddedSinceProduction": 10,
-      "operatingActiveFormulasMissing": 0,
-      "checkedAt": "2026-12-08T06:46:51.697Z"
+      "pendingRetailIds": 4,
+      "checkedAt": "2026-12-08T09:53:37.000Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
@@ -56319,42 +56545,18 @@
       "totalChecked": 8
     },
     "lastProductionGateCheck": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-08T08:46:44.767Z",
-      "createdAt": "2026-12-08T08:46:44.767Z",
-      "target": "production",
-      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
-      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
-      "deploymentCreated": true,
-      "slotStartedAt": "2026-12-08T07:15:00.000Z",
-      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "mainWorkflowRunId": 48014224256,
+      "status": "deferred_already_requested_in_slot_and_six_hour_interval",
+      "checkedAt": "2026-12-08T09:53:37.000Z",
       "alias": "dearsince.vercel.app",
-      "createdByThisRound": true,
+      "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+      "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
+      "latestMain": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "verifiedCandidate": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "verifiedCandidateWorkflowRunId": 48023026215,
+      "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
-      "readyAt": "2026-12-08T08:47:23.588Z",
-      "checkedAt": "2026-12-08T08:50:19.000Z",
-      "representativeSearchSamples": [
-        {
-          "id": "listed:6755066c6498c2ad901fce1c",
-          "name": "세바메드 클리어페이스 젠틀 스크럽",
-          "volume": "150ml",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:be4e889e96d3cab970899f91",
-          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
-          "volume": "50g",
-          "status": "search_and_add_button_visible"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 2,
-      "representativeFormulaDisplaySample": {
-        "id": "listed:52c5bda333f7f620d79b0e29",
-        "name": "설화수 진설수",
-        "volume": "150ml",
-        "display": "국내 전성분 확인됨"
-      }
+      "requestCreatedThisBatch": false,
+      "pendingRetailIds": 4
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -56541,7 +56743,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 2,
+    "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "minimum_six_hour_interval_until_2026-12-08T06:50:51.492Z_and_pr_729_ci_in_progress",
     "mainExactLookupVerified": 4,
@@ -56554,7 +56756,7 @@
     "reconciledMergedSearchPrs": [
       719
     ],
-    "mainSearchRegisteredThisRun": 4,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -56570,70 +56772,48 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "비오투름",
-      "센카",
-      "센텔리안24"
+      "셀라듀",
+      "셀라딕스",
+      "셀로라바이"
     ],
-    "newlyCheckedBrands": [
-      "센카",
-      "센텔리안24"
-    ],
-    "newCandidates": 0,
-    "mainSearchRegistered": 4,
-    "productionSearchVerified": 2,
-    "mergedPrs": [
-      734
-    ],
-    "nextBrandKey": "셀라듀",
-    "sourceRechecksPending": [
-      "센카 전체 목록의 마지막 페이지와 150g 단품",
-      "센텔리안24 전체 및 카테고리 목록"
-    ],
-    "blockedSources": [],
-    "deployment": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-08T08:46:44.767Z",
-      "createdAt": "2026-12-08T08:46:44.767Z",
-      "target": "production",
-      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
-      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
-      "deploymentCreated": true,
-      "slotStartedAt": "2026-12-08T07:15:00.000Z",
-      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "mainWorkflowRunId": 48014224256,
-      "alias": "dearsince.vercel.app",
-      "createdByThisRound": true,
-      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
-      "readyAt": "2026-12-08T08:47:23.588Z",
-      "checkedAt": "2026-12-08T08:50:19.000Z",
-      "representativeSearchSamples": [
-        {
-          "id": "listed:6755066c6498c2ad901fce1c",
-          "name": "세바메드 클리어페이스 젠틀 스크럽",
-          "volume": "150ml",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:be4e889e96d3cab970899f91",
-          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
-          "volume": "50g",
-          "status": "search_and_add_button_visible"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 2,
-      "representativeFormulaDisplaySample": {
-        "id": "listed:52c5bda333f7f620d79b0e29",
-        "name": "설화수 진설수",
-        "volume": "150ml",
-        "display": "국내 전성분 확인됨"
+    "newCandidates": 2,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 0,
+    "pendingValidation": [
+      {
+        "pr": 739,
+        "commit": "bd7be5a9d9ed530d031f02de34075d0d7c24a852",
+        "status": "in_progress",
+        "workflowRunId": 48033849327
       }
+    ],
+    "nextBrandKey": "셀리맥스",
+    "blockedSources": [],
+    "unconfirmedSources": [
+      "셀라듀 판매처 전수 범위",
+      "셀라딕스·셀로라바이 전체 목록 마지막 페이지",
+      "세 브랜드의 사이트맵 추가 범위"
+    ],
+    "deployment": {
+      "status": "deferred_already_requested_in_slot_and_six_hour_interval",
+      "checkedAt": "2026-12-08T09:53:37.000Z",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+      "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
+      "latestMain": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "verifiedCandidate": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "verifiedCandidateWorkflowRunId": 48023026215,
+      "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
+      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "requestCreatedThisBatch": false,
+      "pendingRetailIds": 4
     },
     "queueValidation": {
       "count": 475,
       "mainCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "brandsChecked": 224,
+      "brandsChecked": 227,
       "brandsFullyCovered": 7,
-      "method": "기존 대기열 이후 변경에서 새 검색 제품 4건의 브랜드 세포랩·미샤는 이미 등록됨. 이번에 센카와 센텔리안24 조사 기록 신규 작성."
+      "method": "운영 커밋 이후 최신 main의 검색 신규 4개 ID는 기존 브랜드 세포랩·미샤에 등록되어 대기열에 브랜드 추가 없음."
     }
   }
 }
