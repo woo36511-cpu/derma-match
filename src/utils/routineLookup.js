@@ -219,7 +219,7 @@ export function getListedExperienceReference(product, sourceFormulas = verifiedF
         now - Date.parse(f.checkedAt) > 90 * 86400000 ||
         !/^\d+(?:\.\d+)?(?:ml|g)$/.test(f.volume) || typeof f.hydrationSignal !== "boolean" ||
         !Array.isArray(f.ingredients) || f.ingredients.length < 5 || f.ingredients.length > 135 ||
-        !f.ingredients.every(i => typeof i === "string" && i.length >= 2 && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
+        !f.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
     if (sourceFormulas === verifiedFormulas && readOfficialFormula(null, {...product,id,officialUrl:url}, now) !== f) return null;
     candidates.push({id, formula:f});
   }
