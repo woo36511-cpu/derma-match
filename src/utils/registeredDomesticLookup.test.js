@@ -76,6 +76,7 @@ test.each([
   ["listed:cfebdc967bc92493c0d53e25", "cleanser", "150g", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC/67/category/32/display/1/"],
   ["listed:52c5bda333f7f620d79b0e29", "toner", "150ml", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EC%88%98/51/category/34/display/1/"],
   ["listed:538695825259ff2e4cbf7e84", "moisturizer", "125ml", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EC%9C%A0%EC%95%A1/52/category/35/display/1/"],
+  ["listed:6755066c6498c2ad901fce1c", "cleanser", "150ml", "https://isebamed.com/product/%ED%81%B4%EB%A6%AC%EC%96%B4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%A0%ED%8B%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-150ml/643/category/25/display/1/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
