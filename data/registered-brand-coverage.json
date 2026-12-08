@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:34:46.654Z",
+  "updatedAt": "2026-12-08T13:44:13.619Z",
   "baseCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
   "queue": [
     {
@@ -56381,7 +56381,7 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T13:34:46.654Z",
+    "checkedAt": "2026-12-08T13:44:13.619Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
@@ -56390,7 +56390,7 @@
     "deploymentStatus": "deferred_minimum_six_hour_interval",
     "newPr": 750,
     "newPrHead": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
-    "newPrStatus": "merged_pr_ci_success_main_ci_queued",
+    "newPrStatus": "merged_main_ci_success",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
     "latestReadyProductionAt": "2026-12-08T08:47:23.588Z",
@@ -56935,8 +56935,8 @@
       "workflowRuns": [
         {
           "id": 48071593240,
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ]
     },
@@ -56985,17 +56985,17 @@
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
-      "workflowRunId": 48067270164,
+      "commit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+      "workflowRunId": 48071593240,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "pendingRetailIds": 6,
-      "checkedAt": "2026-12-08T13:23:27.567Z"
+      "pendingRetailIds": 10,
+      "checkedAt": "2026-12-08T13:44:13.619Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-08T13:34:46.654Z",
+      "checkedAt": "2026-12-08T13:44:13.619Z",
       "operatingBaseline": "0f90284c5e6f1d706629da963cf186972814b820",
       "latestMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
       "newerMainRetailIdsNotInOperatingBuild": 10,
@@ -57010,13 +57010,13 @@
     },
     "lastProductionGateCheck": {
       "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T13:34:46.654Z",
+      "checkedAt": "2026-12-08T13:44:13.619Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
       "latestMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "verifiedCandidate": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
-      "verifiedCandidateWorkflowRunId": 48067270164,
+      "verifiedCandidate": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+      "verifiedCandidateWorkflowRunId": 48071593240,
       "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
       "requestCreatedThisBatch": false,
@@ -57242,14 +57242,7 @@
     "newCandidates": 4,
     "mainSearchRegistered": 4,
     "productionSearchVerified": 0,
-    "pendingValidation": [
-      {
-        "pr": 750,
-        "commit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-        "status": "main_ci_queued",
-        "workflowRunId": 48071593240
-      }
-    ],
+    "pendingValidation": [],
     "nextBrandKey": "셀인샷",
     "blockedSources": [],
     "unconfirmedSources": [
@@ -57258,13 +57251,13 @@
     ],
     "deployment": {
       "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T13:23:27.567Z",
+      "checkedAt": "2026-12-08T13:44:13.619Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
       "latestMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "verifiedCandidate": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
-      "verifiedCandidateWorkflowRunId": 48067270164,
+      "verifiedCandidate": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+      "verifiedCandidateWorkflowRunId": 48071593240,
       "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
       "requestCreatedThisBatch": false,
@@ -57276,7 +57269,17 @@
       "brandsChecked": 231,
       "brandsFullyCovered": 7,
       "method": "기존 정규화 대기열에서 셀올로지 공식 전제품 1~2쪽 마지막 페이지까지 대조하고 다음 브랜드로 진행."
-    }
+    },
+    "validatedMerged": [
+      {
+        "pr": 750,
+        "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+        "mergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+        "prWorkflowRunId": 48069353239,
+        "mainWorkflowRunId": 48071593240,
+        "status": "success"
+      }
+    ]
   },
   "formulaReviewHandoffs": [
     {
