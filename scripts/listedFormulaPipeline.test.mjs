@@ -22,7 +22,7 @@ test('seven listed products traverse exact parser, real publisher, and unchanged
       const html='<table><tr><th>제품명</th><td>'+p.name+'</td></tr><tr><th>용량</th><td>'+p.volume+'</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 베타인</td></tr></table>';
       const result=analyzeOfficialFormula(html,p);
       assert.equal(result.status,'formula_analysis_ready_for_review');
-      for(const bad of [html.replace(p.volume,'999ml'),html.replace('전성분','주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed');
+      for(const bad of [html.replace('<td>'+p.volume+'</td>','<td>999ml</td>'),html.replace('전성분','주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed');
       rows[p.id]={...result,name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:checkedAt};
     }
     assert.ok(ready.length>=7);

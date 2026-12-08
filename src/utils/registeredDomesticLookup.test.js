@@ -4,6 +4,8 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:974cfbc4e0164f94d9014cd4",
+  "listed:692d7235e44272db440544f8",
   "listed:2fb8110a7d98168e803597ee",
   "listed:24b8ad8eb05d84963ede4719",
   "listed:f62774af9a9c25e4b97cf307",
@@ -24,6 +26,8 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
 ]);
 
 test.each([
+  ["listed:974cfbc4e0164f94d9014cd4", "moisturizer", "50g", "https://www.coupang.com/vp/products/6145211823"],
+  ["listed:692d7235e44272db440544f8", "toner", "130ml", "https://www.coupang.com/vp/products/230957534"],
   ["listed:913eeaed9ca885844c33c", "toner", "140ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224712"],
   ["listed:7bf949b9e66fe4caee885", "moisturizer", "50g", "https://www.coupang.com/vp/products/7737785771"],
   ["listed:51e3f0c2ca98ac552d9e0", "serum", "50ml", "https://www.coupang.com/vp/products/8272604638"],
@@ -93,6 +97,9 @@ test.each([
   ["listed:96eed3b55a31a67bba645dc3", "toner", "50ml", "https://clubclio.co.kr/shop/goodsView/0000005789"],
   ["listed:fd930afbdecac091825024cb", "serum", "50ml", "https://celladix.co.kr/product/detail.html?cate_no=76&display_group=1&product_no=158"],
   ["listed:8acc6bf5ad7b5f97ecb65420", "cleanser", "200ml", "https://celoraby.com/product/detail.html?cate_no=80&display_group=1&product_no=129"],
+  ["listed:58c4ce8d0f465f77a672be73", "moisturizer", "50ml", "https://cellbn.co.kr/product/%ED%83%84%EB%A0%A5%EC%98%81%EC%96%91%EC%B6%A9%EC%A0%84-%EC%97%90%EC%9D%B4%EC%9B%90%EC%85%80-%EC%A4%84%EA%B8%B0%EC%84%B8%ED%8F%AC-%ED%81%AC%EB%A6%BC-50ml/159/category/25/display/1/"],
+  ["listed:46aac31ee3918e1ff5ae262b", "serum", "30ml", "https://cellbn.co.kr/product/%ED%94%BC%EB%B6%80%EC%BB%A8%EB%94%94%EC%85%98%EC%BC%80%EC%96%B4-%EB%A7%88%EC%9D%B4%EB%A0%88%EC%8B%9C%ED%94%BC%EC%8B%9C%EB%A6%AC%EC%A6%88-pdrn-%EC%84%B8%EB%9F%BC-30ml/282/category/25/display/1/"],
+  ["listed:2d0dca662a419c86b83e4ab4", "toner", "155ml", "https://cellbn.co.kr/product/%EC%84%B8%EC%95%88%ED%9B%84%EC%BF%A8%EB%A7%81-%EC%97%B4%EA%B0%90%EC%A7%84%EC%A0%95-%EC%A7%80%EB%A6%AC%EC%82%B0-%EB%B0%95%ED%95%98-%ED%86%A0%EB%84%88-155ml/169/category/25/display/1/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
@@ -102,6 +109,22 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["listed:62e14226b7c8dc55f40b2481", "moisturizer", "https://m.cellology.co.kr/product/detail.html?product_no=346&cate_no=24&display_group=1"],
+  ["listed:6a7828d97e9282cf585dea47", "serum", "https://m.cellology.co.kr/product/detail.html?product_no=288&cate_no=24&display_group=1"],
+  ["listed:e33d85e22354bbe6509443e4", "moisturizer", "https://m.cellology.co.kr/product/detail.html?product_no=262&cate_no=24&display_group=1"],
+  ["listed:42824f26f6a2857485ca6c33", "serum", "https://m.cellology.co.kr/product/detail.html?product_no=195&cate_no=24&display_group=1"],
+])("keeps new Cellology listing %s searchable, filter-correct, routine-compatible, and recommendation-ineligible", (id, category, listingUrl) => {
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, category, listingUrl, listingOnly: true, formulaVerified: false });
+  expect(exactRoutineLookupProducts(product.name, category)).toEqual([product]);
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(searchRoutineProducts(product.name, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 

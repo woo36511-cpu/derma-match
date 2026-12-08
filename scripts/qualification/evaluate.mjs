@@ -1,5 +1,7 @@
 import { createHash } from 'node:crypto';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
+import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js';
+import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
@@ -24,6 +26,10 @@ const templates = {
   normal_medium: { hydrationLevel: 5, texture:'medium', skinTypes:['중성'], hydrationSupport:4, lightweightFit:5 },
   combination_light: { hydrationLevel: 6, texture:'light', skinTypes:['중성','복합성'], hydrationSupport:3, lightweightFit:7 },
   oily_rinse: { hydrationLevel: 8, texture:'medium', skinTypes:['지성','복합성'], hydrationSupport:0, lightweightFit:5 },
+  dry_rich_rinse: { hydrationLevel: 3, texture:'rich', skinTypes:['건성'], hydrationSupport:0, lightweightFit:2 },
+  dry_medium_rinse: { hydrationLevel: 4, texture:'medium', skinTypes:['건성'], hydrationSupport:0, lightweightFit:5 },
+  normal_rinse: { hydrationLevel: 5, texture:'medium', skinTypes:['중성'], hydrationSupport:0, lightweightFit:5 },
+  combination_rinse: { hydrationLevel: 6, texture:'light', skinTypes:['중성','복합성'], hydrationSupport:0, lightweightFit:7 },
 };
 const required = ['facialUse','useDirections','texture','tolerabilityReview'];
 const caution = ['처음에는 좁은 부위에 소량 사용하고 따가움·붉어짐 등이 나타나면 중단하세요.'];
@@ -65,7 +71,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const details = {facts,estimates};
   if (existing?.catalogAudit?.status === 'reviewed') {
     const locked = same(existing.fullIngredients,f.ingredients) && existing.name===listing.name && existing.volume===f.volume &&
-      existing.brand===listing.brand && existing.link===f.sourceUrl && existing.category===(f.category==='moisturizer'?'cream':f.category);
+      existing.brand===listing.brand && sameReviewedProductPage(existing.link,f.sourceUrl) && existing.category===(f.category==='moisturizer'?'cream':f.category);
     return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],details);
   }
   const get = key => e?.lookupId===lookupId ? evidenceItem(e,key,f,hash) : null;
@@ -76,8 +82,13 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const isSun = f.category === 'sunscreen';
   const isCleanser = f.category === 'cleanser';
   const role = get('role')?.value;
-  const fit = get('fitBand')?.value;
-  const t = templates[fit];
+  const internal = e?.facts?.fitBand;
+  const reviewedFit = e?.lookupId===lookupId && e.formulaHash===hash && internal?.sourceUrl===f.sourceUrl &&
+    Number.isFinite(Date.parse(internal?.checkedAt)) && isReviewedInternalFit(internal,hash) &&
+    internal.basisFields.every(k=>get(k)) ? internal : null;
+  const fitFact = get('fitBand') ?? reviewedFit;
+  const fit = fitFact?.value;
+  const t = Object.hasOwn(templates,fit) ? templates[fit] : null;
   const texture = get('texture')?.value;
   if (!['light','medium','rich'].includes(texture)) gaps.push('texture_fit_unconfirmed');
   if (signals.cautionSignals.length && get('riskResolution')?.value !== 'reviewed_general_use_with_cautions') gaps.push('ingredient_caution_review');
@@ -90,9 +101,10 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
     if (!/^(?:[1-9]|[1-4]\d|50\+?)$/.test(sunProtection?.spf??'') || !/^\+{1,4}$/.test(sunProtection?.pa??'')) gaps.push('official_spf_pa_unconfirmed');
     if (role!=='uv_protection') gaps.push('official_uv_role_unconfirmed');
   } else {
-    if (!t || t.texture!==texture || (isCleanser ? fit!=='oily_rinse' : fit==='oily_rinse')) gaps.push('hydration_and_finish_fit');
+    if (!t || t.texture!==texture || (isCleanser ? !fit?.endsWith('_rinse') : fit?.endsWith('_rinse'))) gaps.push('hydration_and_finish_fit');
     if (role !== (isCleanser?'cleansing':'hydration')) gaps.push('official_basic_role_unconfirmed');
-    if (isCleanser && get('rinseComfort')?.value!=='reviewed_for_oily_no_tightness') gaps.push('post_rinse_comfort_unconfirmed');
+    const rinseReview = {oily_rinse:'reviewed_for_oily_no_tightness',dry_rich_rinse:'reviewed_for_dry_rinse',dry_medium_rinse:'reviewed_for_dry_rinse',normal_rinse:'reviewed_for_normal_rinse',combination_rinse:'reviewed_for_combination_rinse'};
+    if (isCleanser && (!Object.hasOwn(rinseReview,fit) || get('rinseComfort')?.value!==rinseReview[fit])) gaps.push('post_rinse_comfort_unconfirmed');
     if (!isCleanser && !signals.humectants.length && !signals.emollients.length) gaps.push('hydration_formula_support');
   }
   // Preserve all earlier unresolved recheck requirements until explicitly resolved.
@@ -104,7 +116,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const careProfile={hydrationSupport:isSun?0:t.hydrationSupport,lightweightFit:isSun?0:t.lightweightFit,
     soothingSupport:0,congestionSupport:0,barrierSupport:0};
   const evidenceKeys=[...new Set([...required,'role','fitBand','riskResolution','rinseComfort','sunProtection'])];
-  const basis=Object.fromEntries(evidenceKeys.map(k=>[k,get(k)]).filter(([,x])=>x));
+  const basis=Object.fromEntries(evidenceKeys.map(k=>[k,k==='fitBand'?fitFact:get(k)]).filter(([,x])=>x));
   const draft={lookupId,name:f.name,brand:listing.brand,category,volume:f.volume,usageArea:'face',
     ...(isSun?{sunProtection}:{hydrationLevel:t.hydrationLevel}),texture,
     concerns:isSun?[]:[role],ingredients:[...new Set(Object.values(signals).flat())],fullIngredients:f.ingredients,
@@ -113,7 +125,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
     usageType:category,usage:{when:'공식 사용법에 따름',howToUse:[get('useDirections').value],caution},
     catalogAudit:{status:'reviewed',reviewedAt:String(get('useDirections').checkedAt).slice(0,10),formulaStatus:'domestic_official',
       careProfileSource:'internal_conservative_assessment',careProfileNote:'공식 동일 제품 용도·제형·적합도 근거를 보수적 내부 템플릿으로 변환. 임상 효능 및 자극 확률이 아님.',
-      qualificationRuleVersion:RULE_VERSION,formulaHash:hash,assessmentBasis:basis,unknownScorePolicy:'zero ranking contribution, not zero efficacy'}};
+      qualificationRuleVersion:RULE_VERSION,formulaHash:hash,assessmentBasis:basis,fitAssessmentKind:reviewedFit?'reviewed_internal_estimate':'reviewed_official_basis', measuredHydration:false, measuredTolerability:false, unknownScorePolicy:'zero ranking contribution, not zero efficacy'}};
   return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:isSun?null:t.hydrationLevel,texture,careProfile},draft});
 }
 
