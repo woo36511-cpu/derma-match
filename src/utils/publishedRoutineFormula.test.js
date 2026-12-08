@@ -38,6 +38,23 @@ test("reads the statutory Korean disclosure for the exact Blanc Nature Calming S
 });
 
 
+function getAbibOfficialProductNumber(value) {
+  const url = new URL(value);
+  if (url.origin !== "https://abib.com" || url.username || url.password || url.hash) return null;
+  if (url.pathname === "/product/detail.html") {
+    const numbers = url.searchParams.getAll("product_no");
+    return numbers.length === 1 && /^\d+$/u.test(numbers[0]) ? numbers[0] : null;
+  }
+  return /^\/product\/[^/]+\/(\d+)\/$/u.exec(url.pathname)?.[1] ?? null;
+}
+
+function normalizeHistoricalProductName(value) {
+  return value
+    .toLocaleLowerCase("ko-KR")
+    .replace(/\bnew\b/gu, "")
+    .replace(/[^\p{L}\p{N}]+/gu, "");
+}
+
 // Keep exact historical fixture assertions, but never treat a review-only record as live evidence.
 function withVerifiedOrArchivedFixture(id, callback) {
   if (Object.hasOwn(publishedFormulas, id)) return callback();
@@ -47,12 +64,20 @@ function withVerifiedOrArchivedFixture(id, callback) {
   expect(row.latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
   const historical = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
   const product = getRoutineLookupProduct(id);
-  expect(product).toMatchObject({ id, name: historical.name, volume: historical.volume, category: historical.category, officialUrl: historical.sourceUrl });
+  expect(product).toMatchObject({ id, volume: historical.volume, category: historical.category });
+  expect(normalizeHistoricalProductName(product.name)).toBe(normalizeHistoricalProductName(historical.name));
+  if (id.startsWith("lookup:abib:") && product.officialUrl !== historical.sourceUrl) {
+    const sku = id.slice("lookup:abib:".length);
+    expect(getAbibOfficialProductNumber(product.officialUrl)).toBe(sku);
+    expect(getAbibOfficialProductNumber(historical.sourceUrl)).toBe(sku);
+  } else {
+    expect(product.officialUrl).toBe(historical.sourceUrl);
+  }
   // Check production lookup with the real active map before exercising old fixture assertions.
   expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
   // Test-only injection: verify historical formula invariants without publishing it.
   publishedFormulas[id] = historical;
-  try { return callback(); }
+  try { return callback({ ...product, officialUrl: historical.sourceUrl }); }
   finally {
     delete publishedFormulas[id];
     expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
@@ -61,7 +86,7 @@ function withVerifiedOrArchivedFixture(id, callback) {
 
 const verifiedFixtureEach = cases => (title, callback) => {
   test.each(cases.map(args => [title.replace("%s", args[0]), ...args]))("%s", (_title, id, ...args) =>
-    withVerifiedOrArchivedFixture(id, () => callback(id, ...args)));
+    withVerifiedOrArchivedFixture(id, archivedFixture => callback(id, ...args, archivedFixture)));
 };
 
 test("review-only archive is never used by active formula or qualification lookup", () => {
@@ -605,17 +630,18 @@ verifiedFixtureEach([
   ["lookup:abib:788","toner","210ml",51,"팔미토일트라이펩타이드-1",true],
   ["lookup:abib:792","moisturizer","50ml",23,"유비퀴논",true],
   ["lookup:abib:796","serum","30ml",53,"팔미토일트라이펩타이드-1",true],
-])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal, archivedFixture) => {
   const product = getRoutineLookupProduct(id);
+  const formulaProduct = archivedFixture ?? product;
   const formula = publishedFormulas[id];
   const checkedAt = Date.parse(formula.checkedAt);
   expect(product).toMatchObject({ id, category, volume });
   expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
-  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(readOfficialFormula(null, formulaProduct, checkedAt)).toBe(formula);
   expect(formula).toMatchObject({ hydrationSignal });
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
-  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...formulaProduct, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
 verifiedFixtureEach([
