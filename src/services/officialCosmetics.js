@@ -13,7 +13,7 @@ export function readOfficialFormula(evidence, product, now = Date.now()) {
   // domestic source and size still match instead of letting that alias hide the listed record.
   const formulaIds = [...new Set([product?.experienceLookupId, product?.id].filter(Boolean))];
   const published = formulaIds.map(id => publishedFormulas[id]).find(candidate =>
-    candidate?.sourceUrl === product?.officialUrl && candidate.volume === product?.volume &&
+    candidate && candidate.sourceUrl === product?.officialUrl && candidate.volume === product?.volume &&
     (!product?.sourceMarket || product.sourceMarket === "KR")) ?? null;
   const fromCatalog = Boolean(published);
   if (fromCatalog) evidence = published;
