@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T03:44:19.489Z",
+  "updatedAt": "2026-12-08T04:53:03.763Z",
   "catalogCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "previousVerifiedFormulaRecords": 345,
-  "lastCheckedLookupId": "listed:cfebdc967bc92493c0d53e25",
+  "lastCheckedLookupId": "listed:e662b9d3505c9f8feaf26c8f",
   "nextLookupIds": [
-    "listed:52c5bda333f7f620d79b0e29",
-    "listed:538695825259ff2e4cbf7e84",
-    "listed:aa714dc991862bd390c864dc",
-    "listed:69f8220d617d1eaaae991261",
-    "listed:e662b9d3505c9f8feaf26c8f"
+    "listed:c8fdda9a9cfab34d6be7c953",
+    "listed:4dc2713a2e25652cf65732f2",
+    "listed:508e26b29db70b42406780b7",
+    "listed:2fb8110a7d98168e803597ee",
+    "listed:8b7e8e578738eaac3f5342e5"
   ],
   "deferredLookupIds": [
     {
@@ -818,6 +818,24 @@
       "alternateEvidenceUrl": "https://thefindtrove.com/products/prd_002314/",
       "reason": "공식 SKU 113은 50ml 본품을 명시하고 현재 공식 Ingredients 표에서 45개가 판독됨. 올리브영 A000000213615 상세에서 해당 50ml의 법정 고시 원문은 표시되지 않았고 교차 확인용 공개 색인은 향료 성분 세부 목록을 다르게 제시함. 판매처 출고 처방 동일성 대기.",
       "nextAction": "올리브영 50ml 국내 판매 본품 뒷면 또는 판매처의 직접 법정 전체 고시로 공식몰 목록과 비교."
+    },
+    {
+      "id": "listed:aa714dc991862bd390c864dc",
+      "reason": "국내 공식 상세에서 제품명·70g·상품 ID 420은 확인했으나 접근 가능한 본문에 전체 전성분 고시가 없어 처방을 확정할 수 없음.",
+      "nextAction": "코리아테크 또는 동일 국내 70g 본품의 판독 가능한 포장 뒷면·공식 판매처 전체 전성분 고시 확인.",
+      "evidenceUrl": "https://www.kahicosmetics.co.kr/product/detail.html?product_no=420"
+    },
+    {
+      "id": "listed:69f8220d617d1eaaae991261",
+      "reason": "국내 공식 상세에서 제품명·30ml·상품 ID 416은 확인했으나 접근 가능한 본문에 전체 전성분 고시가 없어 처방을 확정할 수 없음.",
+      "nextAction": "코리아테크 또는 동일 국내 30ml 본품의 판독 가능한 포장 뒷면·공식 판매처 전체 전성분 고시 확인.",
+      "evidenceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/416/"
+    },
+    {
+      "id": "listed:e662b9d3505c9f8feaf26c8f",
+      "reason": "국내 공식 상세에서 제품명·20ml·상품 ID 390은 확인했으나 접근 가능한 본문에 전체 전성분 고시가 없어 처방을 확정할 수 없음.",
+      "nextAction": "코리아테크 또는 동일 국내 20ml 본품의 판독 가능한 포장 뒷면·공식 판매처 전체 전성분 고시 확인.",
+      "evidenceUrl": "https://kahicosmetics.co.kr/product/detail.html?cate_no=1&product_no=390"
     }
   ],
   "records": [
@@ -24150,54 +24168,240 @@
       "publication": "ledger_only_publish_queue",
       "reason": "국내 공식몰에서 제품명·150g·제품코드 111174762와 전체 전성분 49개를 같은 상세에서 확인.",
       "nextAction": "PR #722 검증·병합 완료 뒤 동일 제품 중복 여부를 다시 확인하고 검색 전용 전성분 게시 소묶음 PR로 연결."
+    },
+    {
+      "id": "listed:52c5bda333f7f620d79b0e29",
+      "name": "설화수 진설수",
+      "category": "toner",
+      "volume": "150ml",
+      "sourceProductId": "51",
+      "domesticProductCode": "111174620",
+      "sourceUrl": "https://www.sulwhasoo.com/product/detail.html?product_no=51",
+      "listingUrl": "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EC%88%98/51/category/34/display/1/",
+      "evidenceUrl": "https://www.sulwhasoo.com/product/detail.html?product_no=51",
+      "market": "KR",
+      "version": "국내 공식몰 150ml·제품코드 111174620 현행 고시",
+      "checkedAt": "2026-12-08T04:53:03.763Z",
+      "ingredients": [
+        "정제수",
+        "부틸렌글라이콜",
+        "글리세린",
+        "변성알코올",
+        "1,2-헥산다이올",
+        "하이드로제네이티드폴리(C6-14올레핀)",
+        "폴리글리세릴-3메틸글루코오스다이스테아레이트",
+        "스쿠알란",
+        "글리세레스-26",
+        "카보머",
+        "나이아신아마이드",
+        "다이메티콘",
+        "부틸렌글라이콜다이카프릴레이트/다이카프레이트",
+        "세틸에틸헥사노에이트",
+        "펜타에리스리틸테트라아이소스테아레이트",
+        "향료",
+        "에틸헥실글리세린",
+        "메틸글루코오스세스퀴스테아레이트",
+        "아데노신",
+        "프로판다이올",
+        "세테아릴글루코사이드",
+        "메톡시피이지-114/폴리엡실론카프로락톤",
+        "잔탄검",
+        "엑토인",
+        "바이오플라보노이드",
+        "벤질살리실레이트",
+        "하이드롤라이즈드홍삼사포닌",
+        "페녹시에탄올",
+        "뽕나무잎추출물",
+        "지황뿌리추출물",
+        "작약뿌리추출물",
+        "둥굴레뿌리줄기추출물",
+        "시트로넬올",
+        "리모넨",
+        "연꽃추출물",
+        "참나리비늘줄기추출물",
+        "인삼열매추출물",
+        "카프릴릴글라이콜",
+        "토코페롤",
+        "아세틸헵타펩타이드-4",
+        "아세틸헥사펩타이드-8",
+        "소듐하이드록사이드",
+        "아세틸옥타펩타이드-3"
+      ],
+      "status": "verified_official_identity_and_official_full_disclosure",
+      "publication": "pr_730_validation_in_progress",
+      "reason": "국내 공식몰에서 제품명·150ml·제품코드 111174620과 전체 전성분 43개를 같은 상세에서 확인.",
+      "nextAction": "PR #730의 수정 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+    },
+    {
+      "id": "listed:538695825259ff2e4cbf7e84",
+      "name": "설화수 진설유액",
+      "category": "moisturizer",
+      "volume": "125ml",
+      "sourceProductId": "52",
+      "domesticProductCode": "111174621",
+      "sourceUrl": "https://www.sulwhasoo.com/product/detail.html?product_no=52",
+      "listingUrl": "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EC%9C%A0%EC%95%A1/52/category/35/display/1/",
+      "evidenceUrl": "https://www.sulwhasoo.com/product/detail.html?product_no=52",
+      "market": "KR",
+      "version": "국내 공식몰 125ml·제품코드 111174621 현행 고시",
+      "checkedAt": "2026-12-08T04:53:03.763Z",
+      "ingredients": [
+        "정제수",
+        "부틸렌글라이콜",
+        "글리세린",
+        "다이메티콘",
+        "스쿠알란",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "메도우폼씨오일",
+        "1,2-헥산다이올",
+        "하이드로제네이티드캐스터오일아이소스테아레이트",
+        "피이지-40스테아레이트",
+        "하이드로제네이티드식물성오일",
+        "글리세릴스테아레이트",
+        "세테아릴알코올",
+        "글리세릴스테아레이트시트레이트",
+        "스테아릭애씨드",
+        "소듐폴리아크릴레이트",
+        "잔탄검",
+        "팔미틱애씨드",
+        "하이드로제네이티드폴리데센",
+        "피이지-100스테아레이트",
+        "메톡시피이지-114/폴리엡실론카로락톤",
+        "향료",
+        "에틸헥실글리세린",
+        "글리세릴카프릴레이트",
+        "소듐메타포스페이트",
+        "아데노신",
+        "프로판다이올",
+        "하이드롤라이즈드홍삼사포닌",
+        "피피지-5-라우레스-5",
+        "페녹시에탄올",
+        "마데카소사이드",
+        "바이오플라보노이드",
+        "벤질살리실레이트",
+        "하이드록시프로필사이클로덱스트린",
+        "뽕나무잎추출물",
+        "지황뿌리추출물",
+        "작약뿌리추출물",
+        "둥굴레뿌리줄기추출물",
+        "리모넨",
+        "합성왁스",
+        "인삼열매추출물",
+        "연꽃추출물",
+        "레시틴",
+        "하이드롤라이즈드프로안토시아니딘",
+        "참나리비늘줄기추출물",
+        "하이드로제네이티드레시틴",
+        "판테놀",
+        "폴리글리세릴-10스테아레이트",
+        "토코페롤",
+        "카프릴릴글라이콜",
+        "아세틸헵타펩타이드-4",
+        "세라마이드엔피",
+        "콜레스테롤",
+        "아세틸헥사펩타이드-8",
+        "소듐하이드록사이드",
+        "아세틸옥타펩타이드-3"
+      ],
+      "status": "verified_official_identity_and_official_full_disclosure",
+      "publication": "pr_730_validation_in_progress",
+      "reason": "국내 공식몰에서 제품명·125ml·제품코드 111174621과 전체 전성분 56개를 같은 상세에서 확인.",
+      "nextAction": "PR #730의 수정 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+    },
+    {
+      "id": "listed:aa714dc991862bd390c864dc",
+      "name": "가히 율무 클렌징 브라이트너",
+      "category": "cleanser",
+      "volume": "70g",
+      "sourceProductId": "420",
+      "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%9C%A8%EB%AC%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%84%88-70g/420/",
+      "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%9C%A8%EB%AC%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%84%88-70g/420/",
+      "evidenceUrl": "https://www.kahicosmetics.co.kr/product/detail.html?product_no=420",
+      "market": "KR",
+      "version": "국내 공식몰 70g·상품 ID 420 판매 상세",
+      "checkedAt": "2026-12-08T04:53:03.763Z",
+      "status": "unverified_evidence_pending",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "국내 공식 상세에서 제품명·70g·상품 ID 420은 확인했으나 접근 가능한 본문에 전체 전성분 고시가 없어 처방을 확정할 수 없음.",
+      "nextAction": "코리아테크 또는 동일 국내 70g 본품의 판독 가능한 포장 뒷면·공식 판매처 전체 전성분 고시 확인."
+    },
+    {
+      "id": "listed:69f8220d617d1eaaae991261",
+      "name": "가히 캐비아 피디알엔 래디언스 세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "416",
+      "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/416/",
+      "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/416/",
+      "evidenceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/416/",
+      "market": "KR",
+      "version": "국내 공식몰 30ml·상품 ID 416 판매 상세",
+      "checkedAt": "2026-12-08T04:53:03.763Z",
+      "status": "unverified_evidence_pending",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "국내 공식 상세에서 제품명·30ml·상품 ID 416은 확인했으나 접근 가능한 본문에 전체 전성분 고시가 없어 처방을 확정할 수 없음.",
+      "nextAction": "코리아테크 또는 동일 국내 30ml 본품의 판독 가능한 포장 뒷면·공식 판매처 전체 전성분 고시 확인."
+    },
+    {
+      "id": "listed:e662b9d3505c9f8feaf26c8f",
+      "name": "가히 캐비아 PDRN EGF 앰플",
+      "category": "serum",
+      "volume": "20ml",
+      "sourceProductId": "390",
+      "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-pdrn-egf-%EC%95%B0%ED%94%8C-20ml/390/",
+      "listingUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-pdrn-egf-%EC%95%B0%ED%94%8C-20ml/390/",
+      "evidenceUrl": "https://kahicosmetics.co.kr/product/detail.html?cate_no=1&product_no=390",
+      "market": "KR",
+      "version": "국내 공식몰 20ml·상품 ID 390 판매 상세",
+      "checkedAt": "2026-12-08T04:53:03.763Z",
+      "status": "unverified_evidence_pending",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "국내 공식 상세에서 제품명·20ml·상품 ID 390은 확인했으나 접근 가능한 본문에 전체 전성분 고시가 없어 처방을 확정할 수 없음.",
+      "nextAction": "코리아테크 또는 동일 국내 20ml 본품의 판독 가능한 포장 뒷면·공식 판매처 전체 전성분 고시 확인."
     }
   ],
   "counts": {
     "searchEligible": 8365,
     "verifiedInMain": 345,
     "pendingInMain": 8020,
-    "verifiedLedgerOnly": 3
+    "verifiedLedgerOnly": 5
   },
   "catalogCountCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "lastBatch": {
-    "newVerified": 3,
-    "newVerifiedLedgerOnly": 3,
+    "newVerified": 2,
+    "newVerifiedLedgerOnly": 2,
     "reused": 0,
-    "unverified": 2,
+    "unverified": 3,
     "outOfScope": 0,
     "lookupIds": [
-      "listed:f412bfc59c8bc0901f8e837e",
-      "listed:c7c76ac70457d78fe493c26a",
-      "listed:be4e889e96d3cab970899f91",
-      "listed:bceeb0f103bfc84dbfe6ab6f",
-      "listed:cfebdc967bc92493c0d53e25"
-    ],
-    "reusedLookupIds": [],
-    "unconfirmedLookupIds": [
-      "listed:be4e889e96d3cab970899f91",
-      "listed:bceeb0f103bfc84dbfe6ab6f"
-    ],
-    "outOfScopeLookupIds": [],
-    "actualMerge": true,
-    "mergedThisBatch": 7,
-    "publication": "pr_722_and_pr_726_merged",
-    "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/722",
-      "https://github.com/woo36511-cpu/derma-match/pull/726"
-    ],
-    "remainingPending": 8020,
-    "nextLookupIds": [
       "listed:52c5bda333f7f620d79b0e29",
       "listed:538695825259ff2e4cbf7e84",
       "listed:aa714dc991862bd390c864dc",
       "listed:69f8220d617d1eaaae991261",
       "listed:e662b9d3505c9f8feaf26c8f"
     ],
-    "registeredBrandHandoffsDeduplicated": [
-      "listed:f47e5f60905bd9aadf2dbd9e",
-      "listed:a9aab40ed5d299ca2f7f9328",
-      "listed:c3b452caf07365fba14cb1a2"
+    "reusedLookupIds": [],
+    "unconfirmedLookupIds": [
+      "listed:aa714dc991862bd390c864dc",
+      "listed:69f8220d617d1eaaae991261",
+      "listed:e662b9d3505c9f8feaf26c8f"
     ],
+    "outOfScopeLookupIds": [],
+    "actualMerge": false,
+    "mergedThisBatch": 0,
+    "publication": "pr_730_validation_in_progress",
+    "prUrls": [
+      "https://github.com/woo36511-cpu/derma-match/pull/730"
+    ],
+    "remainingPending": 8020,
+    "nextLookupIds": [
+      "listed:c8fdda9a9cfab34d6be7c953",
+      "listed:4dc2713a2e25652cf65732f2",
+      "listed:508e26b29db70b42406780b7",
+      "listed:2fb8110a7d98168e803597ee",
+      "listed:8b7e8e578738eaac3f5342e5"
+    ],
+    "registeredBrandHandoffsDeduplicated": [],
     "userActionRequired": false,
     "catalogIdAudit": {
       "retailUniqueIds": 4136,
@@ -24213,66 +24417,18 @@
       "description": "전체 retail 검색용 고유 ID 형식 점검. 후속 검수 대상 및 완료 수와 별개."
     },
     "ci": {
-      "pr": 726,
-      "prHead": "affb88a539138103821c39d71d301331461ad405",
-      "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
-      "status": "completed",
-      "conclusion": "success",
-      "workflowRuns": [
-        {
-          "id": 47979355148,
-          "name": "Formula publication replay (read only)",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355382,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355185,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355025,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355192,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355044,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355058,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47979355082,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "checkedAt": "2026-12-08T03:44:19.489Z"
+      "pr": 730,
+      "initialHead": "eb02002efca46056fc6eaac73410b7e78238137a",
+      "initialReplayRunId": 47989538008,
+      "initialConclusion": "failure",
+      "failure": "listed source officialUrl differed from stable catalog listingUrl",
+      "fixedHead": "6404e05ece4a60d8bfb37462725cc58ce84b4930",
+      "status": "in_progress",
+      "checkedAt": "2026-12-08T04:53:03.763Z"
     },
-    "publishedVerifiedFromPriorBatch": 4,
-    "pendingPublicationCount": 0,
-    "publishedCurrentBatch": 3
+    "publishedVerifiedFromPriorBatch": 0,
+    "pendingPublicationCount": 2,
+    "publishedCurrentBatch": 0
   },
   "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
@@ -29514,21 +29670,18 @@
     }
   },
   "pendingPublication": {
-    "pr": 726,
-    "status": "merged",
-    "head": "affb88a539138103821c39d71d301331461ad405",
+    "pr": 730,
+    "status": "validation_in_progress",
+    "head": "6404e05ece4a60d8bfb37462725cc58ce84b4930",
     "verifiedLookupIds": [
-      "listed:f412bfc59c8bc0901f8e837e",
-      "listed:c7c76ac70457d78fe493c26a",
-      "listed:cfebdc967bc92493c0d53e25"
+      "listed:52c5bda333f7f620d79b0e29",
+      "listed:538695825259ff2e4cbf7e84"
     ],
     "productionDeploymentRequested": false,
-    "handedOffToRegisteredBrandAutomation": true,
-    "createdAt": "2026-12-08T03:30:52.391Z",
-    "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
-    "mergedAt": "2026-12-08T03:44:19.489Z",
-    "readOnlyReplayRunId": 47979355148,
-    "regressionRunId": 47979355382
+    "handedOffToRegisteredBrandAutomation": false,
+    "createdAt": "2026-12-08T04:53:03.763Z",
+    "previousFailedRunId": 47989538008,
+    "previousFailureResolvedInHead": "6404e05ece4a60d8bfb37462725cc58ce84b4930"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
