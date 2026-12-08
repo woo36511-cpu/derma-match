@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:53:03.763Z",
+  "updatedAt": "2026-12-08T04:59:16.737Z",
   "catalogCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "previousVerifiedFormulaRecords": 345,
   "lastCheckedLookupId": "listed:e662b9d3505c9f8feaf26c8f",
@@ -24424,7 +24424,57 @@
       "failure": "listed source officialUrl differed from stable catalog listingUrl",
       "fixedHead": "6404e05ece4a60d8bfb37462725cc58ce84b4930",
       "status": "in_progress",
-      "checkedAt": "2026-12-08T04:53:03.763Z"
+      "checkedAt": "2026-12-08T04:59:16.737Z",
+      "workflowRuns": [
+        {
+          "id": 47989790269,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47989790274,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47989790244,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47989790226,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47989790214,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47989790221,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47989790220,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47989790257,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     },
     "publishedVerifiedFromPriorBatch": 0,
     "pendingPublicationCount": 2,
@@ -29681,7 +29731,10 @@
     "handedOffToRegisteredBrandAutomation": false,
     "createdAt": "2026-12-08T04:53:03.763Z",
     "previousFailedRunId": 47989538008,
-    "previousFailureResolvedInHead": "6404e05ece4a60d8bfb37462725cc58ce84b4930"
+    "previousFailureResolvedInHead": "6404e05ece4a60d8bfb37462725cc58ce84b4930",
+    "readOnlyReplayRunId": 47989790269,
+    "regressionRunId": 47989790274,
+    "checkedAt": "2026-12-08T04:59:16.737Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
