@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:54:10.396Z",
+  "updatedAt": "2026-12-08T13:55:25.205Z",
   "catalogCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
   "previousVerifiedFormulaRecords": 352,
   "lastCheckedLookupId": "listed:47ae9d8b79bf3f5a9d25ead2",
@@ -25199,7 +25199,7 @@
       "status": "verified_domestic_formula",
       "publication": "pr_752_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/752",
-      "prHead": "7b8184586c2c8d41fabdc50e3ac5fefe9a1c66f4"
+      "prHead": "4ae90348d0c00958ba21af7ceee7f4136742e159"
     }
   ],
   "counts": {
@@ -25256,13 +25256,25 @@
     "userActionRequired": false,
     "ci": {
       "pr": 752,
-      "head": "7b8184586c2c8d41fabdc50e3ac5fefe9a1c66f4",
-      "readOnlyReplayRunId": 48074912307,
-      "regressionRunId": 48074912086,
-      "checkedAt": "2026-12-08T13:54:10.396Z",
+      "head": "4ae90348d0c00958ba21af7ceee7f4136742e159",
+      "readOnlyReplayRunId": 48075381865,
+      "regressionRunId": 48075382023,
+      "checkedAt": "2026-12-08T13:55:25.205Z",
       "status": "in_progress",
       "localRegressionPassed": 112,
-      "buildProductionBundle": "success_local"
+      "buildProductionBundle": "success_local",
+      "recoveredBranchTransferFailure": {
+        "head": "7b8184586c2c8d41fabdc50e3ac5fefe9a1c66f4",
+        "runId": 48074912307,
+        "regressionRunId": 48074912086,
+        "cause": "브랜치 파일 전송 중 retailRoutineLookup.json 문자열 손상. 읽기 전용 게시 단계 실행 전 JSON 파싱 중단.",
+        "scope": "PR 브랜치",
+        "afterHead": "4ae90348d0c00958ba21af7ceee7f4136742e159",
+        "productIdBefore": "listed:47ae9d8b79bf3f5a9d25ead2",
+        "productIdAfter": "listed:47ae9d8b79bf3f5a9d25ead2",
+        "verifiedCatalogIds": 4150,
+        "verifiedTree": "e62f0e21fe2e14e2e12373424d46a80a3384fcae"
+      }
     },
     "registeredBrandHandoff": {
       "matchedExistingLookupId": "listed:5ac4eed8de92c29b2be05ef4",
@@ -30514,10 +30526,10 @@
   },
   "pendingPublication": {
     "pr": 752,
-    "head": "7b8184586c2c8d41fabdc50e3ac5fefe9a1c66f4",
-    "readOnlyReplayRunId": 48074912307,
-    "regressionRunId": 48074912086,
-    "checkedAt": "2026-12-08T13:54:10.396Z",
+    "head": "4ae90348d0c00958ba21af7ceee7f4136742e159",
+    "readOnlyReplayRunId": 48075381865,
+    "regressionRunId": 48075382023,
+    "checkedAt": "2026-12-08T13:55:25.205Z",
     "status": "open_ci_and_read_only_replay_in_progress",
     "verifiedLookupIds": [
       "listed:47ae9d8b79bf3f5a9d25ead2"
