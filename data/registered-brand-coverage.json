@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:47:21.000Z",
+  "updatedAt": "2026-12-08T11:49:58.000Z",
   "baseCommit": "02380dadbe707392be2767723a99e5b246f3e011",
   "queue": [
     {
@@ -55884,12 +55884,20 @@
         {
           "name": "리투겔 ECM 엑스 코어 스킨부스터 앰플",
           "category": "serum",
-          "status": "single product detail pending"
+          "status": "official_single_detail_found_volume_unconfirmed",
+          "sourceProductId": "180",
+          "sourceUrl": "https://celoraby.com/product/detail.html?product_no=180",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed"
         },
         {
           "name": "리투겔 ECM 엘라맥스 엑스퍼트 스킨부스터 크림",
           "category": "moisturizer",
-          "status": "single product detail pending"
+          "status": "official_single_detail_found_volume_unconfirmed",
+          "sourceProductId": "178",
+          "sourceUrl": "https://celoraby.com/product/detail.html?product_no=178",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed"
         }
       ],
       "unconfirmed": [
@@ -55990,6 +55998,27 @@
           "status": "product_detail_checked",
           "lastPage": null,
           "lastCheckedPage": null
+        },
+        {
+          "url": "https://www.hansolbiomall.com/pages/brand/brand-list.html?excludeCategoryNo=799277,937854",
+          "scope": "한솔바이오몰의 공개 목록에서 비건 클린 크림 60ml 확인. 전체 브랜드·마지막 페이지 미확인.",
+          "status": "partial",
+          "lastPage": null,
+          "checkedAt": "2026-12-08T11:49:58.000Z"
+        },
+        {
+          "url": "https://www.hansolbiomall.com/pages/product/product-detail.html?productNo=122508225",
+          "scope": "비건 클린 크림 60ml 한솔바이오몰 상세",
+          "status": "lookup_unavailable",
+          "lastPage": null,
+          "checkedAt": "2026-12-08T11:49:58.000Z"
+        },
+        {
+          "url": "https://shopdailyyou.com/m/shop/view.php?gs_id=14112",
+          "scope": "대체 판매처의 비건 버블 클렌저 200ml 품목·용량 확인. 로그인 안내가 있어 공개 본문만 읽음.",
+          "status": "public_detail_observed_publication_source_unconfirmed",
+          "lastPage": null,
+          "checkedAt": "2026-12-08T11:49:58.000Z"
         }
       ],
       "candidates": [],
@@ -56002,7 +56031,8 @@
           "sourceUrl": "https://cwh.2zpz.co.kr/shop/view.php?index_no=14112",
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
-          "status": "public_detail_lookup_unavailable"
+          "status": "alternate_retail_detail_observed_publication_source_unconfirmed",
+          "alternateSourceUrl": "https://shopdailyyou.com/m/shop/view.php?gs_id=14112"
         },
         {
           "sourceProductId": "14123",
@@ -56033,6 +56063,17 @@
           "checkedAt": "2026-12-08",
           "discontinuedStatus": "unconfirmed",
           "status": "public_detail_lookup_unavailable"
+        },
+        {
+          "sourceProductId": "122508225",
+          "name": "셀린저 비건 클린 크림",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "sourceUrl": "https://www.hansolbiomall.com/pages/product/product-detail.html?productNo=122508225",
+          "alternateSourceUrl": "https://shopdailyyou.com/m/shop/view.php?gs_id=14121",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "official_list_and_alternate_detail_match_official_detail_unavailable"
         }
       ],
       "unconfirmed": [
