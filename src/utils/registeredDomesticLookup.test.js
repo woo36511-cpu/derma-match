@@ -16,6 +16,7 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
   "listed:20d005cb1e8a190fd238db7b",
   "listed:52c5bda333f7f620d79b0e29",
   "listed:538695825259ff2e4cbf7e84",
+  "listed:2fb8110a7d98168e803597ee",
 ]);
 
 test.each([
