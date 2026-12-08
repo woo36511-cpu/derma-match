@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T07:51:00.000Z",
+  "updatedAt": "2026-12-08T08:10:00.000Z",
   "catalogCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
   "previousVerifiedFormulaRecords": 345,
   "lastCheckedLookupId": "listed:8b7e8e578738eaac3f5342e5",
@@ -24584,7 +24584,7 @@
     ],
     "actualMerge": false,
     "mergedThisBatch": 0,
-    "publication": "pr_736_open_ci_pending",
+    "publication": "pr_736_ci_self_repaired_final_regression_pending",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/736"
     ],
@@ -24613,8 +24613,25 @@
     },
     "ci": {
       "pr": 736,
-      "status": "pending",
-      "checkedAt": "2026-12-08T07:51:00.000Z"
+      "status": "final_regression_pending_after_self_repair",
+      "checkedAt": "2026-12-08T08:10:00.000Z",
+      "currentHead": "b9ea68988f04f429d2c31ffb78c1165e21f461d7",
+      "readOnlyReplayRunId": 48016857775,
+      "regressionRunId": 48016857827,
+      "initialFailure": {
+        "head": "8ae3f53b7557276d983fc4a8ecd6157a38c99055",
+        "runId": 48014050594,
+        "failingIds": [
+          "listed:52c5bda333f7f620d79b0e29",
+          "listed:538695825259ff2e4cbf7e84"
+        ],
+        "cause": "non_idempotent_benign_parser_recheck_deactivated_exact_active_formulas"
+      },
+      "repair": "retain_only_active_byte_identical_reviewed_disclosures_when_prior_hold_is_benign_absent_declaration; keep hard holds and archive_only_reactivation blocked",
+      "passedStages": [
+        "archive_safety_regression",
+        "publication_replay_without_writes"
+      ]
     },
     "sourceObservations": [
       {
@@ -29869,14 +29886,14 @@
   },
   "pendingPublication": {
     "pr": 736,
-    "status": "open_ci_pending",
-    "head": "d0ea802720d7ebd912ea82dc56549eb7005b1323",
+    "status": "open_final_regression_pending_after_self_repair",
+    "head": "b9ea68988f04f429d2c31ffb78c1165e21f461d7",
     "verifiedLookupIds": [
       "listed:2fb8110a7d98168e803597ee"
     ],
     "productionDeploymentRequested": false,
     "handedOffToRegisteredBrandAutomation": false,
-    "checkedAt": "2026-12-08T07:51:00.000Z"
+    "checkedAt": "2026-12-08T08:10:00.000Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
