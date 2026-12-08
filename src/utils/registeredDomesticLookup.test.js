@@ -4,6 +4,11 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:2fb8110a7d98168e803597ee",
+  "listed:24b8ad8eb05d84963ede4719",
+  "listed:f62774af9a9c25e4b97cf307",
+  "listed:ff0a20456ac872239a87512b",
+  "listed:96eed3b55a31a67bba645dc3",
   "listed:f412bfc59c8bc0901f8e837e",
   "listed:c7c76ac70457d78fe493c26a",
   "listed:cfebdc967bc92493c0d53e25",
@@ -81,6 +86,11 @@ test.each([
   ["listed:a692208e767935adc63ea9ad", "moisturizer", "80ml", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80-80ml/55/category/24/display/1/"],
   ["listed:924a59f7e6cfe02d09601981", "cleanser", "100g", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%86%9D-100g/41/category/24/display/1/"],
   ["listed:f2189f6cb29c3de8c247a4ab", "cleanser", "305ml", "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00109417"],
+  ["listed:2fb8110a7d98168e803597ee", "cleanser", "160ml", "https://clubclio.co.kr/shop/goodsView/0000007152"],
+  ["listed:24b8ad8eb05d84963ede4719", "cleanser", "150ml", "https://clubclio.co.kr/shop/goodsView/0000004739"],
+  ["listed:f62774af9a9c25e4b97cf307", "cleanser", "150ml", "https://clubclio.co.kr/shop/goodsView/0000006568"],
+  ["listed:ff0a20456ac872239a87512b", "serum", "16g", "https://clubclio.co.kr/shop/goodsView/0000005076"],
+  ["listed:96eed3b55a31a67bba645dc3", "toner", "50ml", "https://clubclio.co.kr/shop/goodsView/0000005789"],
   ["listed:fd930afbdecac091825024cb", "serum", "50ml", "https://celladix.co.kr/product/detail.html?cate_no=76&display_group=1&product_no=158"],
   ["listed:8acc6bf5ad7b5f97ecb65420", "cleanser", "200ml", "https://celoraby.com/product/detail.html?cate_no=80&display_group=1&product_no=129"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
