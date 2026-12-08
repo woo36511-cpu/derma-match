@@ -9533,5 +9533,94 @@
       "Main publication is not production deployment",
       "Latest actual search counts after publication not re-exported"
     ]
+  },
+  "photoPublicationVerification20261209_0815": {
+    "checkedAt": "2026-12-09T08:15:12+09:00",
+    "main": "546b3ddeb20232041692a73045733c124f0d738f",
+    "collectionRun": 48177827602,
+    "checkpointSha": "4bf1cbdc7a63910525d24339665792ea3b7288dc",
+    "actualCollection": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4078,
+      "attempted": 0,
+      "candidateCount": 391,
+      "unreviewedCandidates": 357,
+      "readyCount": 0,
+      "technicalHold": 137,
+      "checkpointReviewRequired": 368,
+      "pythonTests": 84,
+      "appTests": 24,
+      "persist": "success"
+    },
+    "published": {
+      "commit": "61f5a02ed6464942420031e681f820d34be5eb82",
+      "photoMapCount": 489,
+      "changedIds": 24,
+      "additions": 23,
+      "replacement": 1
+    },
+    "production": {
+      "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "sha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "state": "READY",
+      "actualSearchAndRecommendationRendering": "unverified"
+    },
+    "replay": {
+      "pr": 764,
+      "failedRun": 48175959557,
+      "reason": "No photo changes available for isolated publication after batch already committed; full CI other checks passed",
+      "fixCommit": "0216e413cac87b44bd49081f522e5af329b98dd3",
+      "validation": "pending; read-only replay fixture only, production gate unchanged"
+    },
+    "pilot": {
+      "total": 16,
+      "sevenPriorApprovedBlockedByExplicitReuseRestriction": [
+        "listed:bc36173074b999eded82f9f4",
+        "listed:7245cf88c4cf47c21d0ec965",
+        "listed:655fa1c269f39e4b25e8a226",
+        "listed:2f547fa686e7858972fa9490",
+        "listed:6d6868d7e13cca1f99350905",
+        "listed:23e71e91524b6e89ecdb48c0",
+        "listed:e521aca81c5dbd25f16fbf2f"
+      ],
+      "reason": "Latest dry run also reports advertising and browser unverified; retain source restrictions and investigate permitted alternatives."
+    },
+    "newRetailReferencePages": [
+      {
+        "id": "listed:655fa1c269f39e4b25e8a226",
+        "product": "라타플랑 미나리 진정 클렌저 150ml",
+        "page": "https://www.musinsa.com/products/2579646",
+        "sourceType": "retailer",
+        "observed": "판매 페이지 상품명 150ml 일치; 공식 SKU 114 및 제조사 한국콜마 확인. 실제 이미지/동일 포장/이용 조건 미확인."
+      },
+      {
+        "id": "listed:bc36173074b999eded82f9f4",
+        "product": "라타플랑 미나리 진정 세럼 50ml",
+        "page": "https://catalog.11st.co.kr/pc/306920385?poc=pc&sortCds=DLV_INCLUDE",
+        "sourceType": "price_comparison",
+        "observed": "상품명과 50ml 단품 및 판매처 5곳 확인. 개별 판매 페이지와 실물 사진 동일성 미확인."
+      },
+      {
+        "id": "listed:2f547fa686e7858972fa9490",
+        "product": "라타플랑 미나리 진정 토너 210ml",
+        "page": "https://price.enuri.com/catalog/101301571",
+        "sourceType": "price_comparison",
+        "observed": "브랜드/제품명/210ml 1개 일치. 2022년 등록 기록이므로 현행 포장 여부 및 이미지 사용 조건 미확인."
+      }
+    ],
+    "visualReviewAttempt": {
+      "ids": [
+        "listed:3147fa68f591af86491d213b",
+        "listed:43b894caab075fc2fc310f3d",
+        "listed:5bc3afcc8b5bbd482af4c603",
+        "listed:71a16856307b1d166dc1d5b1",
+        "listed:d0675af2c343c97a3e1f7b62"
+      ],
+      "result": "web reader could not display direct image URLs; local DNS unavailable; no visual approval or repeated binary collection; retain prior hashes",
+      "nextAction": "Review via accessible permitted image viewer, not bypass server controls."
+    },
+    "newVisualApprovals": 0,
+    "newBinaryCandidates": 0,
+    "nextRetry": "Next ordinary scheduled collection; no duplicate collection or production deployment."
   }
 }
