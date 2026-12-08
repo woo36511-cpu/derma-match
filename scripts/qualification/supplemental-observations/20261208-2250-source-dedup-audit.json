@@ -1,0 +1,121 @@
+{
+  "baseSha": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+  "checkedAt": "2026-12-08",
+  "scope": "Read-only source follow-up and queue audit; no policy/approval/formula/shared evidence writes",
+  "records": [
+    {
+      "lookupId": "lookup:anua:463",
+      "formulaHash": "a2ad8e58e8d9d9167b7e1f8bf908ff485f5074e1aaf8a779c4bf61b6e6d6393b",
+      "name": "아누아 PDRN 히알루론산 수분 클렌징 폼",
+      "volume": "150ml",
+      "category": "cleanser",
+      "canonicalUrl": "https://anua.kr/product/detail.html?product_no=463",
+      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=113&display_group=1&product_no=463",
+      "checkedAt": "2026-12-08",
+      "sourceClass": "direct official alternate detail; conflict review only",
+      "priorPRs": [
+        668,
+        713
+      ],
+      "newObservation": "이전 색인에서 팩 겸용 및 농도/성분 표기 차이가 보고됨. 이번에는 같은 SKU 150ml의 공식 카테고리 변형 페이지를 직접 열 수 있었고 최신 표시 본문에는 일반 거품 세안 및 물 헹굼만 나타남. 팩 겸용 설명은 오래된 검색 보관본과 상충. 현재 표기에서 이전에 누락되었던 1,2-헥산다이올 및 농도 표시가 보이나 처방 재검수는 담당 작업에 맡김. 전체 원문·처방을 재수집하지 않았으며 source revision date 미확인. 팩 겸용 철회 또는 현행 안전성 단정 금지.",
+      "quote": "미온수로 깨끗이 씻어냅니다",
+      "remaining": "현행 공식 포장/사용법 버전 및 팩 겸용 여부 확인, 별도 안전 검토. 승인 유지 보류.",
+      "approvalEffect": "none"
+    }
+  ],
+  "duplicateNotCounted": [
+    {
+      "id": "lookup:avca:237",
+      "formulaHash": "0c231baf4c5673c4c5eeee4ce15aa55fd234294689033d013de2a96481f62f60",
+      "priorPR": 735,
+      "reason": "공식 페이지 접근성 및 공급사 자료 이미 보존, 추가 사실 없음"
+    },
+    {
+      "id": "lookup:banobagi:302",
+      "formulaHash": "6b22daba2f3c022f9b012ec23ae3308878f0cd6fbfe0e01feb5961c232a27923",
+      "priorPR": 735,
+      "reason": "동일 제품 얼굴 사용법/주름개선 표시 이미 보존"
+    },
+    {
+      "id": "lookup:manyo:1906",
+      "formulaHash": "18e1c71adc9d5f483a3fe19aed447acf04b74d136cd2c2cf0a6154ba9889a7dc",
+      "priorPR": 546,
+      "sourceUrl": "https://img.manyo.co.kr/page/Panthenol/260929_Panthenol_Ceramide_Cream_1000.jpg",
+      "reason": "정확 SKU 공식 상세 이미지 접근 가능하나 작은 글씨 판독 불충분; 기존 사용법/주의 중복, 얼굴용도/보습 역할 미확인"
+    }
+  ],
+  "evaluation": {
+    "strictNew": 0,
+    "basicNew": 0,
+    "basicExisting": 3,
+    "basicNeedsEvidence": 157,
+    "basicBlocked": 74,
+    "reviewQueue": {
+      "actionable": 225,
+      "deferred": 40
+    },
+    "slots": [
+      {
+        "category": "cleanser",
+        "pending": 56,
+        "actionable": 2,
+        "deferred": 54
+      },
+      {
+        "category": "toner",
+        "pending": 20,
+        "actionable": 4,
+        "deferred": 16
+      },
+      {
+        "category": "serum",
+        "pending": 37,
+        "actionable": 9,
+        "deferred": 28
+      },
+      {
+        "category": "moisturizer",
+        "pending": 44,
+        "actionable": 44,
+        "deferred": 0
+      }
+    ],
+    "gapCounts": {
+      "cleanser": {
+        "categoryReview": 56,
+        "face": 49,
+        "directions": 39,
+        "role": 39
+      },
+      "toner": {
+        "categoryReview": 20,
+        "face": 19,
+        "directions": 13,
+        "role": 16
+      },
+      "serum": {
+        "categoryReview": 37,
+        "face": 36,
+        "directions": 32,
+        "role": 37
+      },
+      "moisturizer": {
+        "face": 41,
+        "directions": 39,
+        "role": 43
+      }
+    },
+    "sourceRuns": [
+      48074326508,
+      48074389030
+    ],
+    "newStrictFacts": 0,
+    "newSupplementalProducts": 1,
+    "attemptedProducts": 4,
+    "duplicates": 3,
+    "reusedReviewedBatchPr": 751,
+    "mainApprovalIncrease": 0,
+    "productionIncrease": "unverified"
+  },
+  "improvement": "Current-base #746 excludes duplicate product identities, not already researched source routes. Before research use open evidence/supplemental batches by ID+hash+field and prior route; three of four selected leads already recorded. Next round choose previously unattempted candidates or materially changed sources."
+}
