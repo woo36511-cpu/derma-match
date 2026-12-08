@@ -169,3 +169,76 @@ test.each(["listed:db3b65fed35fe68c402c3153", "listed:8d69506c4d264d0f0ccd1dcd",
     expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))?.id).toBe(id);
   },
 );
+
+test.each([
+  [
+    "listed:8372030c388d8aefecf0422e",
+    "cleanser",
+    "60g",
+    "https://cellfusionc.co.kr/product/%ED%8C%8C%ED%95%98-%EC%97%94%EC%9E%90%EC%9E%84-%EA%B7%B8%EB%A0%88%EB%89%BC-%ED%95%84%EC%8A%A4-%ED%8C%8C%EC%9A%B0%EB%8D%94-60g/592/category/30/display/1/"
+  ],
+  [
+    "listed:def0cbeeec675ad8d5b06b00",
+    "toner",
+    "250ml",
+    "https://www.shionle.co.kr/product/%EB%8B%A4%EC%8B%9C%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8%EC%9A%A9%EA%B8%B0-%EC%A6%9D%EC%A0%95/781/category/96/display/1/"
+  ],
+  [
+    "listed:5420aa9f3486858ba26abe32",
+    "toner",
+    "250ml",
+    "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%8A%B8-%ED%86%A0%EB%84%88/809/category/96/display/1/"
+  ],
+  [
+    "listed:241df81493bf9b7ee4428d88",
+    "serum",
+    "50ml",
+    "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%84%B8%EB%9F%BC/810/category/1/display/18/"
+  ],
+  [
+    "listed:8a4b55cbeb9694da751c5e80",
+    "moisturizer",
+    "50g",
+    "https://www.shionle.co.kr/product/%EC%95%8C%ED%8C%8C%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-%ED%81%AC%EB%A6%BC/812/category/1/display/18/"
+  ],
+  [
+    "listed:e540f0ccfa44f39aef918f80",
+    "serum",
+    "100ml",
+    "https://www.shionle.co.kr/product/new-%EB%B8%94%EB%A3%A8%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%84%B8%EB%9F%BC/784/category/96/display/1/"
+  ],
+  [
+    "listed:f2911f03a10ff39c403c2dd8",
+    "moisturizer",
+    "200g",
+    "https://www.shionle.co.kr/product/new-%EB%B8%94%EB%A3%A8%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%AC%EB%A6%BC/783/category/96/display/1/"
+  ],
+  [
+    "listed:0cb9cde55bff44fc78e1b5c3",
+    "serum",
+    "50ml",
+    "https://www.shionle.co.kr/product/%EB%82%98%EC%9D%B4%EC%95%84-%EB%B9%94-%EB%B0%94%EC%9D%B4%ED%83%88-%EC%95%B0%ED%94%8C%EB%82%98%EC%9D%B4%EC%95%84-%EB%B9%94-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-10%EB%A7%A4-%EC%A6%9D%EC%A0%95/835/category/1/display/16/"
+  ]
+])(
+  "finds the official domestic listing %s and retains search-only eligibility",
+  (id, category, volume, listingUrl) => {
+    const product = getRoutineLookupProduct(id);
+    expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
+    expect(product.image).toMatch(/^https:\/\//);
+    expect(exactRoutineLookupProducts(`${product.name} ${volume}`, category)).toEqual([product]);
+    expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+    expect(searchRoutineProducts(product.name, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
+    expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+    expect(readOfficialFormula(null, product)).toBeNull();
+    expect(products.some(candidate => candidate.id === id)).toBe(false);
+  },
+);
+
+test.each(["lookup:cellfusionc:567", "lookup:cellfusionc:636", "lookup:cellfusionc:647", "lookup:cellfusionc:708"])(
+  "keeps existing Cell Fusion C routine lookup %s available",
+  (id) => {
+    const product = getRoutineLookupProduct(id);
+    expect(product?.id).toBe(id);
+    expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))?.id).toBe(id);
+  },
+);
