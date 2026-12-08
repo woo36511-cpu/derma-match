@@ -6029,5 +6029,67 @@
       "newPublishable": 0
     },
     "verifiedMainAndCheckpoint": "Both IDs found in current main retail data; no existing image, photo map entry or checkpoint image."
+  },
+  "photoReferenceResearch20261208_10": {
+    "checkedAt": "2026-12-08",
+    "effectiveIndexRun": 47958813391,
+    "mainSha": "2d7b4a8ee221d598e8dfa925f81b59805a39e4f1",
+    "scope": "PR 465 unresolved pilot ID; reference research only, no publication or automated access authorization",
+    "records": {
+      "listed:cfcbb74bd13c2020de4e5194": {
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "officialReference": "https://m.roundlab.co.kr/product/list.html?cate_no=100&page=1",
+        "officialEvidence": "Current official family list shows 150ml and 200ml, neither is an exact 250ml reference. Do not substitute.",
+        "alternatives": [
+          {
+            "sourcePage": "https://www.lotteon.com/p/product/LO2619982203",
+            "retailerSku": "LO2619982203_2619982204",
+            "sourceType": "retailer_reference_only",
+            "image": "https://contents.lotteon.com/itemimage/20260711215448/LO/26/19/98/22/03/_2/61/99/82/20/4/LO2619982203_2619982204_1.5/dims/resizef/554X554/format/webp/optimize",
+            "visualEvidence": "Linked image rendered in web reader: white tube with blue lower section, island motifs, Korean Dokdo cleanser and 1025 label, no person or separate advertising. Volume not legible on image, title states 250ml; exact packaging variant and manufacturer SKU remain unconfirmed.",
+            "imageRenderedInWebPreview": true,
+            "directImageReviewed": false,
+            "sha256": null,
+            "termsUrl": "https://contents.lotteon.com/publish/terms/LotteShopping_terms_200811.html",
+            "rightsStatus": "unverified; Article 32 restricts commercial reuse of company-owned IP without consent; ownership of individual photo unconfirmed",
+            "accessStatus": "No automated host authorization verified",
+            "publicationAllowed": false
+          },
+          {
+            "sourcePage": "https://m.ssg.com/item/itemView.ssg?itemId=1000636798009",
+            "retailerSku": "1000636798009",
+            "metadataEvidence": "Name, 250ml and responsible seller Seorin Company confirmed; description states expiry 2025-01-12, so current packaging not confirmed.",
+            "restrictionSource": "https://department.ssg.com/plan/planShop.ssg?dispCmptId=6000483567",
+            "rightsStatus": "explicit site restriction on unauthorized copying, distribution and scraping",
+            "publicationAllowed": false
+          },
+          {
+            "sourcePage": "https://prod.danawa.com/info/?cate=18322864&pcode=11418849",
+            "retailerSku": "11418849",
+            "metadataEvidence": "250ml single item listing, no current SKU/GTIN confirmation",
+            "restrictionSource": "https://www.danawa.com/info/agreement.html",
+            "rightsStatus": "explicit restriction on unauthorized copying and processing",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Find current exact 250ml packaging reference and permitted image or license; do not repeat restricted sources or replace with 150/200ml.",
+        "publicationAllowed": false
+      }
+    },
+    "runSummary": {
+      "searchable": 8500,
+      "missingReference": 4101,
+      "automaticAttempts": 0,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "reviewCandidates": 390,
+      "ready": 19,
+      "reviewQueue": 371,
+      "sourceGap": 3586,
+      "existingAuditChecked": 20,
+      "mainPhotoMap": 466,
+      "actualPublicationVerified": false
+    }
   }
 }
