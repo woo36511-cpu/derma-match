@@ -1,0 +1,11 @@
+import {readFile} from 'node:fs/promises';
+import {buildEvidenceQueue,summarizeCadence} from './evidenceWorkQueue.mjs';
+import {qualificationListings} from './qualificationListings.mjs';
+const read=async p=>JSON.parse(await readFile(p,'utf8'));
+const [reportPath,cadencePath,reservationsPath]=process.argv.slice(2);
+if(!reportPath)throw Error('Expected existing evaluator report');
+const [report,base,expansion]=await Promise.all([read(reportPath),read('src/data/routineLookupProducts.json'),read('src/data/routineLookupExpansion.json')]);
+const reserved=reservationsPath?await read(reservationsPath):[];
+const queue=buildEvidenceQueue(report.results,qualificationListings(base,expansion).products,{reserved});
+const cadence=cadencePath?Object.fromEntries(Object.entries(await read(cadencePath)).map(([key,runs])=>[key,runs===null?{status:'unavailable'}:summarizeCadence(runs)])):{status:'unavailable'};
+console.log(JSON.stringify({queue,cadence,approvalEffect:'none'},null,2));
