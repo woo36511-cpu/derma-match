@@ -918,3 +918,21 @@ test("publishes the exact domestic LBB 100ml cleanser formula without recommenda
   expect(readOfficialFormula(null, { ...product, volume: "150ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["listed:c47985bcce384f842c5496fb", "65ml", 55, "라이신"],
+  ["listed:0bdc31b93c8dd5863ac95fb7", "50ml", 43, "알지닌"],
+])("publishes the exact domestic NDP moisturizer formula for %s without recommendation approval", (id, volume, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "moisturizer", volume });
+  expect(product.officialUrl).toBe(formula.sourceUrl);
+  expect(exactRoutineLookupProducts(`${product.name} ${volume}`, "moisturizer")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(0)).toBe("정제수");
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "999ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
