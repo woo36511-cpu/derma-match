@@ -1,0 +1,51 @@
+{
+  "baseSha": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+  "checkedAt": "2026-12-09",
+  "scope": "보조 관찰만; 현 evaluator 근거 또는 승인으로 승격하지 않음",
+  "records": [
+    {
+      "lookupId": "listed:1710ae0a3c0394b8dbc010e3",
+      "formulaHash": "1bc00c27a0290f146e810b472274f1fa4e60fa143de231929184c2ded429baca",
+      "sourceUrl": "https://www.lbbkorea.com/product/lbb-%EB%B3%B4%EC%8A%B5-%EC%A7%84%EC%A0%95-%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A0%80-100ml/503/category/251/display/1/",
+      "sourceClass": "공식 브랜드 제품 상세(별도 canonical 판매처)",
+      "quote": "부드러운 밀키 제형",
+      "manufacturerClaim": "미산성 밀키 폼, 메이크업·각질 세정 홍보",
+      "remaining": "GS 검수 처방과 공식 503 SKU의 현행 동일성 및 사용법 원문, 내약성 확인 전 승격 금지",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "lookupId": "lookup:cosrx:752",
+      "formulaHash": "70e23a22c8b6e8de7d2103401249b04261c0c6e7ea32fc4ce8a7f69f5e68bf8e",
+      "sourceUrl": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1177698",
+      "sourceClass": "별도 공식몰 상품번호",
+      "quote": "제품 상세 페이지 참조",
+      "observed": "80ml, 모든 피부 사용 표시, 기능성 없음, 코스비전/코스알엑스; 사용법 본문 미제공",
+      "remaining": "기존 SKU 752와 신규 상품번호 1177698의 처방 동일성 연결 검증, 공식 상세 이미지 사용법 확인. 이전 조사 중복 여부 완전 확인 전 신규 공식 근거 집계 금지.",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "duplicateAttempts": [
+    {
+      "id": "lookup:avca:237",
+      "priorPR": 735,
+      "result": "이미 기록된 공식 URL 접근 실패. 신규 근거 없음."
+    },
+    {
+      "id": "lookup:banobagi:302",
+      "priorPR": 735,
+      "result": "이미 기록된 공식 대체 페이지 얼굴 사용법과 기능성 표시. 신규 근거 없음."
+    }
+  ],
+  "archive": {
+    "count": 14,
+    "priorPR": 738,
+    "action": "기존 보류 유지, 전성분 검수 담당 작업과 중복 금지"
+  },
+  "metrics": {
+    "newOfficialFacts": 5,
+    "newOfficialProducts": 2,
+    "newApproval": 0,
+    "latestEvaluator": "pending new head; prior CI success not current main",
+    "dedup": "main, open integration #756, CKD/LBB named PRs and branches and #735 checked; full historical branch dedup not exhaustive"
+  }
+}

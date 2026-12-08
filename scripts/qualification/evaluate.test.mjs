@@ -484,3 +484,42 @@ test('serial Avene control hydration role integration preserves every other eval
  assert.deepEqual({args,approvals,published},snapshot);
  console.log('AVENE_CONTROL_SERIAL_INTEGRATION '+JSON.stringify({id,formulaHash:row.formulaHash,before:a.gaps,after:z.gaps,approvalEffect:'none'}));
 });
+
+
+test('independent CKD usage evidence reduces reviewed gaps without approving special cleansers',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const name='ckd-20261209-0250.json',rows=await read('./evidence-batches/'+name),ids=Object.keys(rows).sort(),targets=new Set(ids);
+ assert.equal(ids.length,2);
+ assert.equal(Object.values(rows).reduce((n,x)=>n+Object.keys(x.facts).length,0),5);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ for(const id of ids){
+  const f=formulas[id],row=rows[id];assert.ok(f);assert.equal(row.formulaHash,fingerprint(f));assert.ok(!main[id]);
+  assert.ok(!approvals.some(x=>x.lookupId===id));
+  assert.ok(listings.products.some(p=>p.id===id&&p.name===f.name&&p.volume===f.volume&&p.officialUrl===f.sourceUrl));
+  for(const key of ['fitBand','tolerabilityReview','riskResolution','rinseComfort'])assert.equal(row.facts[key],undefined);
+ }
+ const args={main,formulas,listings,batches:[{name,rows}]},snapshot=structuredClone({args,approvals});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);assert.deepEqual(result.updated,[]);
+ assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence),changes=[];
+ assert.deepEqual(after.filter(x=>!targets.has(x.lookupId)),before.filter(x=>!targets.has(x.lookupId)));
+ for(const id of ids){
+  const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
+  assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
+  assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
+  assert.ok(z.gaps.length<a.gaps.length);
+  changes.push({id,formulaHash:rows[id].formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps});
+ }
+ const repeat=reconcileBatches({...args,main:result.evidence});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);
+ assert.deepEqual(repeat.evidence,result.evidence);assert.deepEqual({args,approvals},snapshot);
+ console.log('CKD_INDEPENDENT_BATCH '+JSON.stringify({changes,approvalEffect:'none'}));
+});
