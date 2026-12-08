@@ -22,7 +22,7 @@ const normalize=x=>String(x??'').normalize('NFKC').trim().replace(/\s*\([\d,.\s]
 const special=/클렌징\s*밤|cleansing\s*balm|패드|\bpad\b|스크럽|필링|각질\s*제거|딥\s*클렌징|모공|미백|주름\s*개선|여드름|트러블\s*치료|팩\s*투\s*폼|클레이|떡솝|미스트|버블|스팟|리무버|스피큘|리들\s*샷|\b(?:AHA|BHA|PHA|LHA|spicule|scrub|peel|remover|retinoid)\b/iu;
 const rinse=/헹구|헹굼|헹궈|헹굴|씻어|씻기|rinse/iu;
 const water=/미온수|온수|물|water/iu;
-const noRinse=/헹굴\s*필요\s*(?:없|없이)|헹구지\s*(?:않|말)|씻어내지\s*(?:않|말)|(?:물|미온수)\s*없이|no\s*rinse|without\s*rinsing/iu;
+const noRinse=/헹굴\s*필요\s*(?:없|없이)|헹구지\s*(?:않|말|마)|씻어내지\s*(?:않|말|마)|(?:물|미온수|온수)\s*없이|(?:물|미온수|온수)(?:을|를)?\s*사용하지|no\s*rinse|without\s*rinsing/iu;
 const current=(s,now)=>{const t=Date.parse(typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)?s+'T00:00:00+09:00':s);return Number.isFinite(t)&&t<=now&&now-t<=90*86400000;};
 // These are official descriptive fields, never internal or generated facts.
 export function validHolisticFact(key,x){
