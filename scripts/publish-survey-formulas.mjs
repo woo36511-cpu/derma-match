@@ -57,7 +57,7 @@ function wasAprilskinIdentityUnreadable(product, saved, review) {
 
 // A reviewed disclosure can retain an exact active record through a parser miss.
 // It cannot activate an archived formula or renew its verification date.
-function hasReviewedRetailerDisclosure(product, saved, review, lastHold) {
+function hasReviewedRetailerDisclosure(product, saved, review, historicRow) {
   if (!["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(review.failureReason) ||
       review.declarationState !== "absent" || review.formulaChanged !== false ||
       review.observedIngredientHash != null || review.hash != null || review.ingredients != null ||
@@ -66,8 +66,14 @@ function hasReviewedRetailerDisclosure(product, saved, review, lastHold) {
   if (!proof || proof.officialUrl !== product.officialUrl || proof.volume !== product.volume ||
       proof.evidenceUrl !== saved.evidenceUrl || proof.ingredientHash !== formulaHash(saved.ingredients)) return false;
   const checked = Date.parse(proof.checkedAt);
-  return Number.isFinite(checked) && checked <= Date.parse(saved.checkedAt) &&
-    (!lastHold || checked > Date.parse(lastHold.attemptedAt));
+  if (!Number.isFinite(checked) || checked > Date.parse(saved.checkedAt)) return false;
+  const lastHold = historicRow?.latestRecheck;
+  if (!lastHold || checked > Date.parse(lastHold.attemptedAt)) return true;
+  // A later crawler parser miss is not evidence that an exact reviewed formula changed.
+  // Retain only the still-active byte-identical record; archive history alone can never reactivate it.
+  return ["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(lastHold.failureReason) &&
+    Object.values(historicRow.versions ?? {}).some(version =>
+      JSON.stringify(version?.previousVerified) === JSON.stringify(saved));
 }
 
 for (const product of products.values()) {
@@ -113,7 +119,7 @@ for (const product of products.values()) {
     const safeAprilskin = unresolved && currentSaved && review.declarationState === "absent" &&
       wasAprilskinIdentityUnreadable(product, saved, review);
     const retainedRetailerDisclosure = unresolved && currentSaved &&
-      hasReviewedRetailerDisclosure(product, saved, review, historicHold);
+      hasReviewedRetailerDisclosure(product, saved, review, historicRow);
     if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin || retainedRetailerDisclosure))
       formulas[product.id] = saved;
     if (retainedRetailerDisclosure)
