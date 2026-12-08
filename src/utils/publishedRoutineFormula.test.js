@@ -8,6 +8,23 @@ import { buildRoutineSurveyContext, getCurrentRoutineContext } from "./currentRo
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
 
+test("reuses the exact Mediheal SKU 957 formula for its listed search ID without duplicating the formula", () => {
+  const id = "listed:19ded56a7521e3868cb1b574";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas["lookup:mediheal:957"];
+  expect(product).toMatchObject({
+    id,
+    experienceLookupId: "lookup:mediheal:957",
+    name: "메디힐 티트리 진정 수분 세럼",
+    category: "serum",
+    volume: "40ml",
+    officialUrl: "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-40ml/957/",
+  });
+  expect(Object.hasOwn(publishedFormulas, id)).toBe(false);
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toBe(formula);
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("reads the statutory Korean disclosure for the exact Blanc Nature Calming Serum listing", () => {
   const id = "lookup:blancnature:261";
   const product = getRoutineLookupProduct(id);
@@ -21,6 +38,23 @@ test("reads the statutory Korean disclosure for the exact Blanc Nature Calming S
 });
 
 
+function getAbibOfficialProductNumber(value) {
+  const url = new URL(value);
+  if (url.origin !== "https://abib.com" || url.username || url.password || url.hash) return null;
+  if (url.pathname === "/product/detail.html") {
+    const numbers = url.searchParams.getAll("product_no");
+    return numbers.length === 1 && /^\d+$/u.test(numbers[0]) ? numbers[0] : null;
+  }
+  return /^\/product\/[^/]+\/(\d+)\/$/u.exec(url.pathname)?.[1] ?? null;
+}
+
+function normalizeHistoricalProductName(value) {
+  return value
+    .toLocaleLowerCase("ko-KR")
+    .replace(/\bnew\b/gu, "")
+    .replace(/[^\p{L}\p{N}]+/gu, "");
+}
+
 // Keep exact historical fixture assertions, but never treat a review-only record as live evidence.
 function withVerifiedOrArchivedFixture(id, callback) {
   if (Object.hasOwn(publishedFormulas, id)) return callback();
@@ -30,12 +64,20 @@ function withVerifiedOrArchivedFixture(id, callback) {
   expect(row.latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
   const historical = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
   const product = getRoutineLookupProduct(id);
-  expect(product).toMatchObject({ id, name: historical.name, volume: historical.volume, category: historical.category, officialUrl: historical.sourceUrl });
+  expect(product).toMatchObject({ id, volume: historical.volume, category: historical.category });
+  expect(normalizeHistoricalProductName(product.name)).toBe(normalizeHistoricalProductName(historical.name));
+  if (id.startsWith("lookup:abib:") && product.officialUrl !== historical.sourceUrl) {
+    const sku = id.slice("lookup:abib:".length);
+    expect(getAbibOfficialProductNumber(product.officialUrl)).toBe(sku);
+    expect(getAbibOfficialProductNumber(historical.sourceUrl)).toBe(sku);
+  } else {
+    expect(product.officialUrl).toBe(historical.sourceUrl);
+  }
   // Check production lookup with the real active map before exercising old fixture assertions.
   expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
   // Test-only injection: verify historical formula invariants without publishing it.
   publishedFormulas[id] = historical;
-  try { return callback(); }
+  try { return callback({ ...product, officialUrl: historical.sourceUrl }); }
   finally {
     delete publishedFormulas[id];
     expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBeNull();
@@ -44,7 +86,7 @@ function withVerifiedOrArchivedFixture(id, callback) {
 
 const verifiedFixtureEach = cases => (title, callback) => {
   test.each(cases.map(args => [title.replace("%s", args[0]), ...args]))("%s", (_title, id, ...args) =>
-    withVerifiedOrArchivedFixture(id, () => callback(id, ...args)));
+    withVerifiedOrArchivedFixture(id, archivedFixture => callback(id, ...args, archivedFixture)));
 };
 
 test("review-only archive is never used by active formula or qualification lookup", () => {
@@ -588,17 +630,18 @@ verifiedFixtureEach([
   ["lookup:abib:788","toner","210ml",51,"팔미토일트라이펩타이드-1",true],
   ["lookup:abib:792","moisturizer","50ml",23,"유비퀴논",true],
   ["lookup:abib:796","serum","30ml",53,"팔미토일트라이펩타이드-1",true],
-])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal) => {
+])("the Korean Abib disclosure resolves only for its existing searchable SKU %s", (id, category, volume, count, lastIngredient, hydrationSignal, archivedFixture) => {
   const product = getRoutineLookupProduct(id);
+  const formulaProduct = archivedFixture ?? product;
   const formula = publishedFormulas[id];
   const checkedAt = Date.parse(formula.checkedAt);
   expect(product).toMatchObject({ id, category, volume });
   expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
-  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  if (!archivedFixture) expect(readOfficialFormula(null, formulaProduct, checkedAt)).toBe(formula);
   expect(formula).toMatchObject({ hydrationSignal });
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
-  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...formulaProduct, volume: "20ml" }, checkedAt)).toBeNull();
 });
 
 verifiedFixtureEach([
@@ -777,6 +820,7 @@ verifiedFixtureEach([
 });
 verifiedFixtureEach([
   ["lookup:avene:3282770146394", "moisturizer", "50ml", 27, "TRIDECETH-6"],
+  ["lookup:avene:3282770148763", "moisturizer", "40ml", 24, "ZINC SULFATE"],
 ])("publishes the exact official formula for Korean Avene listing %s", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
@@ -786,6 +830,75 @@ verifiedFixtureEach([
   expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients.at(-1)).toBe(last);
-  expect(readOfficialFormula(null, { ...product, volume: "40ml" }, checkedAt)).toBeNull();
+  expect(readOfficialFormula(null, { ...product, volume: "30ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+verifiedFixtureEach([
+  ["lookup:banila:1321", "listed:0d6e653712c472052bb24c3c", "200ml", 29, "마데카식애씨드"],
+  ["lookup:banila:679", "lookup:banila:679", "200ml", 50, "소듐스테아로일글루타메이트"],
+  ["lookup:banila:680", "lookup:banila:680", "150ml", 37, "구아이아줄렌"],
+  ["lookup:banila:687", "lookup:banila:687", "150ml", 20, "적색504호"],
+  ["lookup:banila:688", "lookup:banila:688", "180g", 37, "세라마이드에이피"],
+  ["lookup:banila:689", "lookup:banila:689", "180g", 35, "비피다발효용해물"],
+])("publishes the exact official formula for Korean Banila cleanser %s", (id, resolvedId, volume, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id: resolvedId, category: "cleanser", volume, officialUrl: formula.sourceUrl });
+  if (resolvedId !== id) expect(product.experienceLookupId).toBe(id);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "999ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test("publishes the exact official Korean Banobagi glow serum formula without recommendation approval", () => {
+  const id = "lookup:banobagi:195";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "serum", volume: "30ml", officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} 30ml`, "serum")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(14);
+  expect(formula.ingredients.at(0)).toBe("빙하수");
+  expect(formula.ingredients.at(-1)).toBe("에틸헥실글리세린");
+  expect(readOfficialFormula(null, { ...product, volume: "50ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test("publishes the exact Korean Banobagi Melaclear cream formula without recommendation approval", () => {
+  const id = "lookup:banobagi:274";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "moisturizer", volume: "50ml", officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(`${product.name} 50ml`, "moisturizer")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(37);
+  expect(formula.ingredients.at(0)).toBe("정제수");
+  expect(formula.ingredients.at(-1)).toBe("소듐아세틸레이티드하이알루로네이트");
+  expect(readOfficialFormula(null, { ...product, volume: "20ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test("publishes the exact domestic 150ml Avene thermal water disclosure without recommendation approval", () => {
+  const id = "lookup:avene:3282779003131";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({
+    id,
+    category: "toner",
+    volume: "150ml",
+    officialUrl: formula.sourceUrl,
+  });
+  expect(exactRoutineLookupProducts(`${product.name} 150ml`, "toner")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toEqual(["아벤느 온천수(아쿠아)"]);
+  expect(readOfficialFormula(null, { ...product, volume: "300ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });

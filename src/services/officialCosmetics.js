@@ -8,13 +8,18 @@ export function supportsOfficialFormula(product) {
 }
 
 export function readOfficialFormula(evidence, product, now = Date.now()) {
-  const published = product && Object.hasOwn(publishedFormulas, product.id) ? publishedFormulas[product.id] : null;
-  const fromCatalog = published && published.sourceUrl === product.officialUrl && published.volume === product.volume &&
-    (!product.sourceMarket || product.sourceMarket === "KR");
+  // A newly discovered official row can retain the listed ID while using the older
+  // lookup ID for experience statistics. Select only a published formula whose exact
+  // domestic source and size still match instead of letting that alias hide the listed record.
+  const formulaIds = [...new Set([product?.experienceLookupId, product?.id].filter(Boolean))];
+  const published = formulaIds.map(id => publishedFormulas[id]).find(candidate =>
+    candidate && candidate.sourceUrl === product?.officialUrl && candidate.volume === product?.volume &&
+    (!product?.sourceMarket || product.sourceMarket === "KR")) ?? null;
+  const fromCatalog = Boolean(published);
   if (fromCatalog) evidence = published;
   if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" || evidence.name.normalize("NFKC") !== product.name.normalize("NFKC") ||
       evidence.category !== product.category || !/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") || typeof evidence.hydrationSignal !== "boolean" ||
-      !Array.isArray(evidence.ingredients) || evidence.ingredients.length < 5 || evidence.ingredients.length > 135 ||
+      !Array.isArray(evidence.ingredients) || evidence.ingredients.length < 1 || evidence.ingredients.length > 135 ||
       !evidence.ingredients.every(i => typeof i === "string" && i.length >= 2 && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
   const knownSize = typeof product.volume === "string" ? product.volume.trim().match(/^(\d+(?:\.\d+)?)\s*(ml|g)$/i) : null;
   if (knownSize && `${Number(knownSize[1])}${knownSize[2].toLowerCase()}` !== evidence.volume) return null;

@@ -25,3 +25,36 @@ test("current Bioderma 500ml cannot bypass the related 200ml hold while that hol
  expect(live.every(x=>x==="related_recheck_hold")).toBe(true);
  console.log("RELATED_HOLD_AUDIT "+JSON.stringify({id:"lookup:bioderma:1301",related:"lookup:bioderma:1391",checked:live.length,blocked:live.filter(Boolean).length}));
 });
+
+
+test("real Bioderma 500ml formula code requires manual review against approved 200ml without altering either identity",()=>{
+ const id="lookup:bioderma:1300",approvedId="lookup:bioderma:1406",current=formulas[id];
+ const reviewed=approvals.find(x=>x.lookupId===approvedId&&x.catalogAudit?.status==="reviewed");
+ expect(current.volume).toBe("500ml");
+ expect(reviewed.volume).toBe("200ml");
+ expect(current.ingredients.at(-1)).toBe("세라마이드이오피 (BI 669 V4)");
+ expect(formulas[approvedId].ingredients.at(-1)).toBe("세라마이드이오피");
+ const snapshot=JSON.stringify({current,reviewed,previous:formulas[approvedId]});
+ const check=formula=>relatedBasicCareApprovalConflict({lookupId:id,formula,listing:{brand:"바이오더마"},approvals:[reviewed],formulas});
+ expect(check(current)).toBe("related_formula_code_review");
+ expect(check(formulas["lookup:bioderma:1336"])).toBe("related_existing_formula");
+ const changed={...current,ingredients:["판테놀",...current.ingredients.slice(1)]};
+ expect(check(changed)).toBeNull();
+ const concentration={...current,ingredients:[...current.ingredients.slice(0,-1),"세라마이드이오피 (100 ppm)"]};
+ expect(check(concentration)).toBeNull();
+ const version={...current,ingredients:[...current.ingredients.slice(0,-1),"세라마이드이오피 (BI 669 V5)"]};
+ expect(check(version)).toBe("related_formula_code_review");
+ expect(JSON.stringify({current,reviewed,previous:formulas[approvedId]})).toBe(snapshot);
+});
+
+test("a related unresolved hold takes precedence regardless of approval ordering",()=>{
+ const reviewed={...old,lookupId:"lookup:sample:100",catalogAudit:{status:"reviewed"}};
+ expect(check([reviewed,old])).toBe("related_recheck_hold");
+ expect(check([old,reviewed])).toBe("related_recheck_hold");
+});
+
+test("a BI-looking suffix outside Bioderma is not treated as a recognized formula code",()=>{
+ const candidate={...f,ingredients:["정제수","글리세린 (BI 669 V4)"]};
+ const reviewed={...old,catalogAudit:{status:"reviewed"}};
+ expect(check([reviewed],candidate)).toBeNull();
+});

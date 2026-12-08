@@ -25,7 +25,16 @@ test('three previously reviewed batches are the only additions; actual reconcile
  for(const b of batches)for(const [id,row] of Object.entries(b.rows)){assert.equal(row.formulaHash,fingerprint(formulas[id]));assert.equal(listings.products.filter(x=>x.id===id).length,1);assert.equal(Object.hasOwn(previous,id),false);}
  const result=reconcileBatches({main:previous,batches,formulas,listings});
  assert.deepEqual(result.blocked,[]);assert.deepEqual(result.skipped,[]);assert.deepEqual([...result.added].sort(),ids);assert.deepEqual(Object.keys(result.evidence).sort(),[...Object.keys(previous),...ids].sort());
- for(const [id,row] of Object.entries(result.evidence))assert.deepEqual(published[id],row,`historical evidence changed: ${id}`);
+ for(const [id,row] of Object.entries(result.evidence)){
+  const current=published[id];
+  assert.ok(current,'missing historical evidence '+id);
+  const {facts:oldFacts,...oldMeta}=row,{facts:newFacts,...newMeta}=current;
+  assert.deepEqual(newMeta,oldMeta,'historical metadata changed '+id);
+  for(const [key,value] of Object.entries(oldFacts)){
+   assert.ok(Object.hasOwn(newFacts,key),'historical fact missing '+id+':'+key);
+   assert.deepEqual(newFacts[key],value,'historical fact changed '+id+':'+key);
+  }
+ }
  const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
  assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,result.evidence);
 
