@@ -1,0 +1,96 @@
+{
+  "baseSha": "0a9839308e80fa813f360fbdf12ffe67937627be",
+  "checkedAt": "2026-12-08",
+  "scope": "supplemental only; no evaluator facts or approval; existing formula data reused; historical branch dedup not exhaustive",
+  "records": [
+    {
+      "lookupId": "lookup:banobagi:302",
+      "formulaHash": "6b22daba2f3c022f9b012ec23ae3308878f0cd6fbfe0e01feb5961c232a27923",
+      "category": "serum",
+      "name": "바노바기 피디알엔 리프팅 앰플",
+      "volume": "30ml",
+      "sourceUrl": "https://banobagicosmetic.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%95%B0%ED%94%8C/302/category/91/display/1/",
+      "checkedAt": "2026-12-08",
+      "sourceClass": "alternate official domestic product detail",
+      "identity": "SKU 302, 30ml, 코스메카코리아/바노바기, same official host without www; prior verified 53 labels and same product from #718/#720; no new formula write.",
+      "quote": "얼굴에 고르게 펴 바르고",
+      "officialDirections": "세안 및 토너 후 얼굴에 바르고 두드려 흡수",
+      "functionalClaim": "주름개선 표시; not a hydration efficacy or sensitivity claim",
+      "remaining": "canonical URL direct fetch error; alternate URL source review, ordinary hydration role, tolerability/texture and functional-use review required; do not promote",
+      "next": "공식 제품 가이드/시험 및 현재 표시 처방 확인"
+    },
+    {
+      "lookupId": "lookup:avca:237",
+      "formulaHash": "0c231baf4c5673c4c5eeee4ce15aa55fd234294689033d013de2a96481f62f60",
+      "category": "toner",
+      "name": "아브카 시카 리밸런싱 에센스 대용량 토너",
+      "volume": "1000ml",
+      "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1078861581",
+      "checkedAt": "2026-12-08",
+      "sourceClass": "supplier reply on retailer product detail; not clinical or accepted fact",
+      "identity": "Existing formula evidenceUrl same GS SKU; supplier reply 2026-11-23 repeats current final concentration labels, not recollected. Official canonical product page inaccessible; other official category view only identifies SKU.",
+      "quote": "T존에는 얇게",
+      "supplierReplyDate": "2026-11-10",
+      "supplierClaim": "건성 및 지복합성 대상, 건성 충분히 도포, 지복합 T존 얇게/U존 추가 도포라는 공급자 답변. 보습·장벽 성분 언급은 완제품 시험 아님.",
+      "conflictUrl": "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&fasterDeliveryYn=false&fromBottomLayer=true&goodsCode=4802621621&isNew=true",
+      "conflict": "Gmarket seller disclosure final four botanical constituent concentration labels differ from existing GS disclosure; cannot establish version, do not replace.",
+      "remaining": "official facial use and authorization for supplier source, exact formula version conflict, safety review; no score",
+      "next": "공식 책임판매업자 현행 포장과 공식 용도, 표시 농도 버전 확인; 1661-8209 (no contact sent)"
+    },
+    {
+      "lookupId": "lookup:skin1004:272",
+      "formulaHash": "6b8646fb1c81bea7348591b225a0650a1eb3a55d1bf571855ad3ae04b7218fba",
+      "category": "cleanser",
+      "name": "스킨1004 마다가스카르 센텔라 앰플 폼",
+      "volume": "125ml",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4822120798",
+      "checkedAt": "2026-12-08",
+      "sourceClass": "retailer statutory disclosure, unresolved identity",
+      "newObservation": "Retailer declares face rinse use and 한국화장품제조/크레이버코퍼레이션; 22 label entries versus current 23, no sodium acetate in returned retailer list. Not identical, no promotion. Prior info.skin1004.com lead excluded as duplicate.",
+      "remaining": "current domestic packaging and authorized source with exact 23 labels, official use/role, category safety review",
+      "next": "공식 책임판매업자 최신 포장 확인, do not repeat same failed info route"
+    },
+    {
+      "lookupId": "lookup:bioderma:1435",
+      "formulaHash": "2de4e6845a616769329a8db999bd7fb72163b075cbebd42bfb7d7199f06ce867",
+      "category": "moisturizer",
+      "name": "바이오더마 시카비오 크림+",
+      "volume": "100ml",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1435",
+      "checkedAt": "2026-12-08",
+      "sourceClass": "attempt only; not new evidence",
+      "remaining": "Official statutory text repeats existing useDirections and caution; summary repair claim does not establish general hydration role or face use. No new field. Avoid transferring 40ml hold or special-use claim.",
+      "next": "100ml official label or brand guide specifying face and ordinary hydration role, NAOS Korea 02-523-7676; no external contact"
+    }
+  ],
+  "previousCIMetrics": {
+    "run": 47998224770,
+    "strictNew": 0,
+    "basicExisting": 3,
+    "basicNeedsEvidence": 150,
+    "basicBlocked": 72,
+    "queue": [
+      {
+        "category": "cleanser",
+        "pending": 54,
+        "actionable": 2
+      },
+      {
+        "category": "toner",
+        "pending": 18,
+        "actionable": 4
+      },
+      {
+        "category": "serum",
+        "pending": 36,
+        "actionable": 9
+      },
+      {
+        "category": "moisturizer",
+        "pending": 42,
+        "actionable": 42
+      }
+    ],
+    "note": "previous PR head, not fresh main evaluation; no new approval claimed"
+  }
+}
