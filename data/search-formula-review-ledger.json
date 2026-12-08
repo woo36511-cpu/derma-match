@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:30:52.390Z",
-  "catalogCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
-  "previousVerifiedFormulaRecords": 354,
-  "lastCheckedLookupId": "listed:0bdc31b93c8dd5863ac95fb7",
+  "updatedAt": "2026-12-08T20:44:44.633Z",
+  "catalogCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
+  "previousVerifiedFormulaRecords": 360,
+  "lastCheckedLookupId": "listed:1e4c6f9ae53cc6a64492c126",
   "nextLookupIds": [
-    "listed:17ca6421228c396136bbca23",
-    "listed:406f6fcb35863ba3951802fa",
-    "listed:c594f1a43f619bb391feb1c4",
-    "listed:980df0b8d68aa20912e39244",
-    "listed:1e4c6f9ae53cc6a64492c126"
+    "listed:7f0747fd5c59c892e98151be",
+    "listed:035f91ecb1f03b6ff09243b4",
+    "listed:74647280012c65f2af601587",
+    "listed:65a53468442fb98b5d1aeecf",
+    "listed:3d71e9938b3bc022e67912e1"
   ],
   "deferredLookupIds": [
     {
@@ -952,6 +952,18 @@
       "status": "unverified_formula_declarations_conflicting",
       "reason": "NDP 공식 단품 상세의 전성분에는 글루코오스가 포함되지만 공식 세트 상세의 동일 제품 전성분에는 누락되어 현행 처방 전체 순서를 하나로 확정할 수 없다.",
       "nextAction": "공식 제조사·책임판매업자의 현행 단품 전성분 원문 또는 판독 가능한 국내 포장 뒷면 라벨로 충돌 해소."
+    },
+    {
+      "id": "listed:17ca6421228c396136bbca23",
+      "reason": "상품명과 국내 판매 상세는 아이세럼으로 식별되지만 검색 카탈로그 분류가 moisturizer다. 잘못된 분류 상태에서 처방을 연결하면 필터·동일품 대조 오류 위험이 있어 검수 완료로 처리하지 않음.",
+      "nextAction": "기존 listed ID와 사용자 기록을 유지한 채 공식 상세 용도에 따라 검색 분류를 별도 검토한 뒤 동일 국내 30ml 처방 원문을 재대조.",
+      "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000167259"
+    },
+    {
+      "id": "listed:406f6fcb35863ba3951802fa",
+      "reason": "공식 SNP 상세에서 제품명·50ml·국내 판매는 확인했으나 공식 또는 허용된 국내 판매처의 판독 가능한 전성분 전문을 확보하지 못했다. 해외·제3자 표는 국내 처방 확정 근거로 사용하지 않음.",
+      "nextAction": "국내 책임판매업자 고시, 허용 판매처의 전성분 전문 또는 동일 국내 50ml 포장 뒷면 라벨을 확보해 재검수.",
+      "evidenceUrl": "https://snpmall.net/product/%EA%B3%A8%EB%93%9C%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%95%B0%ED%94%8C-50ml/215/category/372/display/1/"
     }
   ],
   "records": [
@@ -25855,72 +25867,281 @@
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/759",
       "prHead": "48411fc3c0124cf60ece2bb5a7c0d6ff0c973b18",
       "mergeCommit": "b00708d4d52a99469ea38047eb070141b9692c17"
+    },
+    {
+      "id": "listed:17ca6421228c396136bbca23",
+      "name": "OOTD AM 인텐스 아이세럼 30ml",
+      "category": "moisturizer",
+      "volume": "30ml",
+      "sourceProductId": "A000000167259",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000167259",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000167259",
+      "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000167259",
+      "market": "KR",
+      "version": "국내 30ml 아이세럼. 검색 원장은 moisturizer로 분류되어 상품 정체성과 검색 분류가 불일치.",
+      "checkedAt": "2026-12-08T20:44:44.633Z",
+      "status": "unverified_category_identity_mismatch",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "상품명과 국내 판매 상세는 아이세럼으로 식별되지만 검색 카탈로그 분류가 moisturizer다. 잘못된 분류 상태에서 처방을 연결하면 필터·동일품 대조 오류 위험이 있어 검수 완료로 처리하지 않음.",
+      "nextAction": "기존 listed ID와 사용자 기록을 유지한 채 공식 상세 용도에 따라 검색 분류를 별도 검토한 뒤 동일 국내 30ml 처방 원문을 재대조."
+    },
+    {
+      "id": "listed:406f6fcb35863ba3951802fa",
+      "name": "SNP 골드 콜라겐 엑스퍼트 앰플 50ml",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "A000000192218",
+      "officialSourceProductId": "215",
+      "sourceUrl": "https://snpmall.net/product/%EA%B3%A8%EB%93%9C%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%95%B0%ED%94%8C-50ml/215/category/372/display/1/",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000192218",
+      "evidenceUrl": "https://snpmall.net/product/%EA%B3%A8%EB%93%9C%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%95%B0%ED%94%8C-50ml/215/category/372/display/1/",
+      "market": "KR",
+      "version": "국내 공식몰 상품 215의 50ml 앰플 식별은 확인. 전체 국내 전성분 원문은 미확보.",
+      "checkedAt": "2026-12-08T20:44:44.633Z",
+      "status": "unverified_full_formula_unavailable",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "공식 SNP 상세에서 제품명·50ml·국내 판매는 확인했으나 공식 또는 허용된 국내 판매처의 판독 가능한 전성분 전문을 확보하지 못했다. 해외·제3자 표는 국내 처방 확정 근거로 사용하지 않음.",
+      "nextAction": "국내 책임판매업자 고시, 허용 판매처의 전성분 전문 또는 동일 국내 50ml 포장 뒷면 라벨을 확보해 재검수."
+    },
+    {
+      "id": "listed:c594f1a43f619bb391feb1c4",
+      "name": "SNP 골드 콜라겐 엑스퍼트 크림 50ml",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "A000000192219",
+      "officialSourceProductId": "578",
+      "sourceUrl": "https://snpmall.net/product/%EA%B3%A8%EB%93%9C%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%ED%81%AC%EB%A6%BC-50ml/578/category/462/display/1/",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000192219",
+      "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=2097002142799",
+      "market": "KR",
+      "version": "국내 50ml 단품. SNP 공식몰 상품 578의 제품 식별을 올리브영 SKU와 대조하고, SSG 국내 판매 상세의 58개 전성분 전문을 연결.",
+      "checkedAt": "2026-12-08T18:42:17.501Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "사이클로펜타실록세인",
+        "1,2-헥산다이올",
+        "나이아신아마이드",
+        "시어버터",
+        "다이메티콘",
+        "사이클로헥사실록세인",
+        "식물성스쿠알란",
+        "참마뿌리추출물",
+        "하이드로제네이티드레시틴",
+        "소듐하이알루로네이트",
+        "세테아릴올리베이트",
+        "솔비탄올리베이트",
+        "폴리글리세릴-2스테아레이트",
+        "비닐다이메티콘",
+        "세틸알코올",
+        "폴리글리세릴-10스테아레이트",
+        "폴리글리세릴-10라우레이트",
+        "폴리아크릴레이트-13",
+        "글리세릴스테아레이트",
+        "메틸프로판다이올",
+        "베헤닐알코올",
+        "다이메티콘/비닐다이메티콘크로스폴리머",
+        "스테아릴알코올",
+        "세테아릴알코올",
+        "폴리아이소부텐",
+        "소듐폴리아크릴레이트",
+        "마이카",
+        "글리세릴스테아레이트에스이",
+        "글라이코실트레할로오스",
+        "부틸렌글라이콜",
+        "티타늄디옥사이드",
+        "잔탄검",
+        "하이드로제네이티드스타치하이드롤리세이트",
+        "아데노신",
+        "라피노오스",
+        "콜레스테롤",
+        "솔비탄아이소스테아레이트",
+        "레시틴",
+        "세라마이드엔피",
+        "폴리쿼터늄-51",
+        "소듐라우레이트",
+        "하이드롤라이즈드콜라겐",
+        "금",
+        "라우릭애씨드",
+        "틴옥사이드",
+        "바이오사카라이드검-1",
+        "글루타티온",
+        "글라이신",
+        "글루타믹애씨드",
+        "시스테인",
+        "아스코빅애씨드",
+        "피토스테릴/베헤닐/옥틸도데실라우로일글루타메이트",
+        "폴리솔베이트20",
+        "향료",
+        "에틸헥실글리세린",
+        "적색산화철"
+      ],
+      "hydrationSignal": false,
+      "ingredientCount": 58,
+      "ingredientHash": "faa9f2d446d3a00f63dda56fe2888221a53f452f7465ea964c0df0c45637cdbf",
+      "status": "verified_domestic_formula",
+      "publication": "main_pr_760_merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/760",
+      "prHead": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
+      "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211"
+    },
+    {
+      "id": "listed:980df0b8d68aa20912e39244",
+      "name": "[레티놀]SVR 리프팅 A 앰플 30ml [기획/단품]",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "A000000219212",
+      "officialSourceProductId": "1000773771479",
+      "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000773771479&salestrNo=6005&siteNo=6004",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219212",
+      "evidenceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=117858000003",
+      "market": "KR",
+      "version": "국내 30ml 단품. LABORATOIRE SVR 제조·(주)케이엔유 책임판매 버전의 33개 전성분 전문을 올리브영 SKU와 대조.",
+      "checkedAt": "2026-12-08T18:42:17.501Z",
+      "ingredients": [
+        "정제수",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "프로판다이올",
+        "나이아신아마이드",
+        "보론나이트라이드",
+        "호호바씨오일",
+        "펜틸렌글라이콜",
+        "1,2-헥산다이올",
+        "글리세린",
+        "글리세릴글루코사이드",
+        "마이크로크리스탈린셀룰로오스",
+        "라우릴글루코사이드",
+        "폴리글리세릴-6라우레이트",
+        "폴리솔베이트20",
+        "소듐시트레이트",
+        "카프릴릴글라이콜",
+        "레티놀",
+        "라이소레시틴",
+        "스클레로튬검",
+        "시트릭애씨드",
+        "미리스틸글루코사이드",
+        "풀루란",
+        "잔탄검",
+        "셀룰로오스검",
+        "테트라소듐글루타메이트다이아세테이트",
+        "토코페롤",
+        "글라이코스핑고리피드",
+        "글라이코리피드",
+        "매스틱검",
+        "레시틴",
+        "실리카",
+        "글리세릴카프릴레이트/카프레이트",
+        "해바라기씨오일"
+      ],
+      "hydrationSignal": false,
+      "ingredientCount": 33,
+      "ingredientHash": "086126da4300b5e03c1a23b5ecf05e371d9e2551dd1c63059605766927d802b4",
+      "status": "verified_domestic_formula",
+      "publication": "main_pr_760_merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/760",
+      "prHead": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
+      "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211"
+    },
+    {
+      "id": "listed:1e4c6f9ae53cc6a64492c126",
+      "name": "[비타민B3]SVR 하이드라 B3 앰플 30ml [기획/단품]",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "A000000219339",
+      "officialSourceProductId": "2505704287",
+      "sourceUrl": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219339",
+      "evidenceUrl": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+      "market": "KR",
+      "version": "국내 30ml 단품. LABORATOIRE SVR 제조·(주)케이엔유 책임판매 버전의 12개 전성분 전문을 올리브영 SKU와 대조.",
+      "checkedAt": "2026-12-08T18:42:17.501Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "나이아신아마이드",
+        "아이소펜틸다이올",
+        "하이드롤라이즈드하이알루로닉애씨드",
+        "펜틸렌글라이콜",
+        "소듐하이알루로네이트",
+        "1,2-헥산다이올",
+        "카프릴릴글라이콜",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "소듐하이알루로네이트크로스폴리머",
+        "소듐하이드록사이드"
+      ],
+      "hydrationSignal": false,
+      "ingredientCount": 12,
+      "ingredientHash": "63521e94b1cd65d127f02b3351f779286a984336528d0e685cfb605c684b53a8",
+      "status": "verified_domestic_formula",
+      "publication": "main_pr_760_merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/760",
+      "prHead": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
+      "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211"
     }
   ],
   "counts": {
-    "searchEligible": 8443,
-    "verifiedInMain": 360,
-    "pendingInMain": 8083,
+    "searchEligible": 8451,
+    "verifiedInMain": 363,
+    "pendingInMain": 8088,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
+  "catalogCountCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
   "lastBatch": {
-    "newVerified": 2,
+    "newVerified": 3,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 3,
+    "unverified": 2,
     "outOfScope": 0,
     "lookupIds": [
-      "listed:7f38c9e5dc0e78eadf762255",
-      "listed:4215ff87d6f0093673d0cebf",
-      "listed:b0d160dab2cadcbd7e7818cd",
-      "listed:c47985bcce384f842c5496fb",
-      "listed:0bdc31b93c8dd5863ac95fb7"
-    ],
-    "reusedLookupIds": [],
-    "reuseMethod": "이번 묶음 재사용 없음. 공식 국내 상품 식별·용량·전성분 전문과 검색 등록 버전을 직접 대조.",
-    "unconfirmedLookupIds": [
-      "listed:7f38c9e5dc0e78eadf762255",
-      "listed:4215ff87d6f0093673d0cebf",
-      "listed:b0d160dab2cadcbd7e7818cd"
-    ],
-    "remainingPending": 8083,
-    "nextLookupIds": [
       "listed:17ca6421228c396136bbca23",
       "listed:406f6fcb35863ba3951802fa",
       "listed:c594f1a43f619bb391feb1c4",
       "listed:980df0b8d68aa20912e39244",
       "listed:1e4c6f9ae53cc6a64492c126"
     ],
+    "reusedLookupIds": [],
+    "reuseMethod": "이번 묶음 재사용 없음. 국내 판매 SKU·용량·처방 버전과 공개 전성분 전문을 직접 대조.",
+    "unconfirmedLookupIds": [
+      "listed:17ca6421228c396136bbca23",
+      "listed:406f6fcb35863ba3951802fa"
+    ],
+    "remainingPending": 8088,
+    "nextLookupIds": [
+      "listed:7f0747fd5c59c892e98151be",
+      "listed:035f91ecb1f03b6ff09243b4",
+      "listed:74647280012c65f2af601587",
+      "listed:65a53468442fb98b5d1aeecf",
+      "listed:3d71e9938b3bc022e67912e1"
+    ],
     "actualMerge": true,
-    "mergedThisBatch": 2,
+    "mergedThisBatch": 3,
     "publication": "merged_main_ci_success",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/759"
+      "https://github.com/woo36511-cpu/derma-match/pull/760"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-08T18:30:52.390Z",
+      "checkedAt": "2026-12-08T20:44:44.633Z",
       "status": "all_pr_and_main_workflows_success",
-      "prHead": "48411fc3c0124cf60ece2bb5a7c0d6ff0c973b18",
-      "mergeCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
-      "regressionRunId": 48125327770,
-      "readOnlyReplayRunId": 48125327740,
+      "prHead": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
+      "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
+      "regressionRunId": 48152599162,
+      "readOnlyReplayRunId": 48152598897,
       "successfulPrRunIds": [
-        48125327676,
-        48125327720,
-        48125327711,
-        48125327814,
-        48125326868,
-        48125327846,
-        48125327770,
-        48125327740
+        48152599027,
+        48152598993,
+        48152598873,
+        48152598864,
+        48152598771,
+        48152598811,
+        48152598897,
+        48152599162
       ],
-      "mainWorkflowRunId": 48128630126,
+      "mainWorkflowRunId": 48154829077,
       "mainWorkflowConclusion": "success"
     }
   },
-  "mergeCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
+  "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -31190,21 +31411,22 @@
     }
   },
   "pendingPublication": {
-    "pr": 759,
+    "pr": 760,
     "status": "merged_handed_off",
-    "head": "48411fc3c0124cf60ece2bb5a7c0d6ff0c973b18",
+    "head": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
     "verifiedLookupIds": [
-      "listed:c47985bcce384f842c5496fb",
-      "listed:0bdc31b93c8dd5863ac95fb7"
+      "listed:c594f1a43f619bb391feb1c4",
+      "listed:980df0b8d68aa20912e39244",
+      "listed:1e4c6f9ae53cc6a64492c126"
     ],
     "productionDeploymentRequested": false,
     "handedOffToRegisteredBrandAutomation": true,
-    "mergeCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
-    "mergedAt": "2026-12-08T18:30:52.390Z",
-    "readOnlyReplayRunId": 48125327740,
-    "regressionRunId": 48125327770,
-    "mainWorkflowRunId": 48128630126,
-    "checkedAt": "2026-12-08T18:30:52.390Z"
+    "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
+    "mergedAt": "2026-12-08T20:44:44.633Z",
+    "readOnlyReplayRunId": 48152598897,
+    "regressionRunId": 48152599162,
+    "mainWorkflowRunId": 48154829077,
+    "checkedAt": "2026-12-08T20:44:44.633Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -31228,24 +31450,24 @@
   "lastRecheckedLookupId": "lookup:avca:277",
   "countByCategory": {
     "cleanser": {
-      "searchEligible": 1780,
+      "searchEligible": 1781,
       "verifiedInMain": 102,
-      "pendingInMain": 1678
+      "pendingInMain": 1679
     },
     "toner": {
-      "searchEligible": 1464,
+      "searchEligible": 1466,
       "verifiedInMain": 51,
-      "pendingInMain": 1413
+      "pendingInMain": 1415
     },
     "serum": {
-      "searchEligible": 2462,
-      "verifiedInMain": 82,
-      "pendingInMain": 2380
+      "searchEligible": 2465,
+      "verifiedInMain": 84,
+      "pendingInMain": 2381
     },
     "moisturizer": {
-      "searchEligible": 2323,
-      "verifiedInMain": 104,
-      "pendingInMain": 2219
+      "searchEligible": 2325,
+      "verifiedInMain": 105,
+      "pendingInMain": 2220
     },
     "sunscreen": {
       "searchEligible": 414,
@@ -31260,21 +31482,21 @@
     "status": "replacement_merged_original_closed",
     "idRangeValidation": "20_to_24_digit_supported",
     "latestRetailIdAudit": {
-      "retailUniqueIds": 4150,
+      "retailUniqueIds": 4158,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
         "23": 9,
-        "24": 4078
+        "24": 4086
       },
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
       "description": "최신 main 전체 retail 검색용 고유 ID 형식 점검. 20~24자리 호환 범위 내이며 검수 완료 수와 별개.",
-      "mainCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
-      "exactDirectListedFormulasInMain": 25,
+      "mainCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
+      "exactDirectListedFormulasInMain": 28,
       "experienceFrontendRule": "listed 20~24 hex",
-      "readOnlyReplayRunId": 48125327740
+      "readOnlyReplayRunId": 48152598897
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
@@ -31443,24 +31665,40 @@
       "readOnlyReplayRunId": 48125327740,
       "regressionRunId": 48125327770,
       "mainWorkflowRunId": 48128630126
+    },
+    {
+      "pr": 760,
+      "status": "merged",
+      "head": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
+      "verifiedLookupIds": [
+        "listed:c594f1a43f619bb391feb1c4",
+        "listed:980df0b8d68aa20912e39244",
+        "listed:1e4c6f9ae53cc6a64492c126"
+      ],
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true,
+      "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
+      "mergedAt": "2026-12-08T20:44:44.633Z",
+      "readOnlyReplayRunId": 48152598897,
+      "regressionRunId": 48152599162,
+      "mainWorkflowRunId": 48154829077
     }
   ],
   "newSearchIntake": {
-    "catalogCommit": "b00708d4d52a99469ea38047eb070141b9692c17",
+    "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
     "lookupIds": [
-      "listed:fd930afbdecac091825024cb",
-      "listed:8acc6bf5ad7b5f97ecb65420",
-      "listed:62e14226b7c8dc55f40b2481",
-      "listed:6a7828d97e9282cf585dea47",
-      "listed:e33d85e22354bbe6509443e4",
-      "listed:42824f26f6a2857485ca6c33",
-      "lookup:cellinshot:21",
-      "lookup:cellinshot:23",
-      "lookup:cellinshot:111"
+      "listed:8372030c388d8aefecf0422e",
+      "listed:def0cbeeec675ad8d5b06b00",
+      "listed:5420aa9f3486858ba26abe32",
+      "listed:241df81493bf9b7ee4428d88",
+      "listed:8a4b55cbeb9694da751c5e80",
+      "listed:e540f0ccfa44f39aef918f80",
+      "listed:f2911f03a10ff39c403c2dd8",
+      "listed:0cb9cde55bff44fc78e1b5c3"
     ],
-    "pr": 739,
+    "pr": 761,
     "status": "queued_for_formula_review",
-    "latestPr": 755
+    "latestPr": 761
   },
   "userRecordsModified": false,
   "recommendationEligibilityModified": false,
