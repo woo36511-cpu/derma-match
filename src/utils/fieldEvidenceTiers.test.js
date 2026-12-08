@@ -64,3 +64,29 @@ test("actual catalog shadow audit: all verified IDs, no mutation and no generate
  expect(JSON.stringify({formulas,evidence,strict,basic})).toBe(before);
  console.log("FIELD_EVIDENCE_SHADOW_AUDIT",JSON.stringify(counts));
 });
+
+test("C role matches are recomputed from the exact declared ingredient names; never supplied scores",()=>{
+ const {matchIngredientSignals}=require("./qualificationIngredientSignals");
+ const enriched={...formula,ingredients:["정제수","글리세린","판테놀(100ppm)","세라마이드엔피","나이아신아마이드","향료","카올린","스쿠알란"]};
+ const h=hashOf(enriched),signals=matchIngredientSignals(enriched.ingredients),audit=auditCanonicalFields({id,formula:enriched,hash:h,now});
+ expect(signals.humectants).toEqual(["글리세린","판테놀(100ppm)"]);
+ for(const field of ["humectantIngredients","emollientIngredients","barrierRelatedIngredients","soothingRelatedIngredients","toneRelatedIngredients","cleansingAbsorbentIngredients","cautionSignalIngredients"]){
+  expect(audit.fields[field][0]).toMatchObject({tier:"C",use:"inference_only",formulaHash:h});
+  expect(audit.descriptive[field]).toBeUndefined();
+ }
+ const forged={...base,formulaHash:h,sourceType:"internal_verified_formula_analysis",sourceUrl:enriched.sourceUrl,field:"humectantIngredients",value:["fake"]};
+ expect(assessEvidence({id,formula:enriched,hash:h,claim:forged,now}).accepted).toBe(false);
+ expect(assessEvidence({id,formula:enriched,hash:h,claim:{...forged,value:signals.humectants},now}).tier).toBe("C");
+ const d=assess({...base,sourceType:"public_review_observation",field:"finish",value:"light",directAccessVerified:false});
+ expect(d.accepted).toBe(false);
+ expect(audit).not.toHaveProperty("approval");
+});
+test("supplementary B/C/D evidence stays outside ranking and omits conflicting descriptive claims",()=>{
+ const limited=assess(base),d=assess({...base,sourceType:"public_review_observation",field:"finish",value:"light"});
+ const c=auditCanonicalFields({id,formula,hash,now}).fields.humectantIngredients[0];
+ const graded=summarizeFields([limited,d,c]);
+ expect(tier.summarizeSupplementaryEvidence(graded).map(x=>x.tier).sort()).toEqual(["B","C","D"]);
+ expect(compareDescriptivePreference([{eligible:true,evidence:graded}],"texture","light")[0].comparison).toBe("not_comparable");
+ const rich=assess({...base,identity:exact,value:"rich"});
+ expect(tier.summarizeSupplementaryEvidence(summarizeFields([limited,rich,d,c])).some(x=>x.field==="texture")).toBe(false);
+});

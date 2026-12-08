@@ -35,11 +35,11 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  const original=evidence?.facts??{},facts={};
  const canonical=Object.entries(original).map(([field,claim])=>tiers.assessEvidence({id,formula,hash,now,claim:{...claim,field,lookupId:id,formulaHash:hash}}));
  for(const x of canonical)if(x.accepted&&x.tier==="A"&&x.link==="canonical_record")facts[x.field]=original[x.field];
- const inferred=tiers.auditCanonicalFields({id,formula,hash,evidence,now}).fields.hydrationRoleSignal??[];
+ const inferred=Object.values(tiers.auditCanonicalFields({id,formula,hash,now}).fields).flat().filter(x=>x.tier==="C");
  const altGrades=gradeAlternate({id,formula,hash,row:alternate,now});
  // Structured supplementary claims do not fill missing eligibility facts.
- const supplemental=(Array.isArray(alternate?.supplementalClaims)?alternate.supplementalClaims:[]).map(claim=>tiers.assessEvidence({id,formula,hash,now,claim})).filter(x=>x.accepted&&["S","C","D"].includes(x.tier));
- const graded=tiers.summarizeFields([...canonical,...inferred,...altGrades,...supplemental]);
+ const supplemental=(Array.isArray(alternate?.supplementalClaims)?alternate.supplementalClaims:[]).map(claim=>tiers.assessEvidence({id,formula,hash,now,claim})).filter(x=>x.accepted&&["S","D"].includes(x.tier));
+ const graded=tiers.summarizeFields([...canonical.filter(x=>x.tier!=="C"),...inferred,...altGrades,...supplemental]);
  const versionConflict=linked(alternate,id,formula,hash)&&alternate.directAccessVerified===true&&alternate.sameDomesticSkuVerified===true&&https(alternate.identityProofUrl)&&nonempty(alternate.identityProof)&&
   ((alternate.unresolvedVersionConflict===true&&https(alternate.formulaProofUrl))||(Array.isArray(alternate.observedIngredients)&&alternate.observedIngredients.length>0&&alternate.observedIngredients.every(nonempty)&&https(alternate.formulaProofUrl)&&!same(alternate.observedIngredients,formula.ingredients)));
  if(versionConflict)return result({},"declared_formula_conflict",graded);
