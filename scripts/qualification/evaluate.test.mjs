@@ -338,3 +338,34 @@ test('serial December 8 thermal and Atoderm role fields replay through native re
  assert.deepEqual({published,args,approvals},snapshot);
  console.log('THERMAL_ATODERM_SERIAL '+JSON.stringify({ids,added:result.added,updated:result.updated,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+test('independent listed source batch matches active hashes and remains held; old reconciler rejects listed syntax',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const batch=await read('./evidence-batches/listed-four-slot-20261208-1250.json');
+ const ids=Object.keys(batch),targets=new Set(ids);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const snapshot=structuredClone({main,formulas,approvals,batch});
+ for(const id of ids){
+  const row=batch[id],f=formulas[id],p=listings.products.find(x=>x.id===id);
+  assert.ok(f&&p);assert.equal(p.name,f.name);assert.equal(p.volume,f.volume);assert.equal(p.category,f.category);assert.equal(p.officialUrl,f.sourceUrl);
+  assert.equal(fingerprint(f),row.formulaHash);assert.equal(row.lookupId,id);assert.equal(main[id],undefined);
+  for(const fact of Object.values(row.facts)){assert.equal(fact.sourceUrl,f.sourceUrl);assert.equal(fact.sourceType,'official_domestic_product_page');assert.equal(fact.verification,'reviewed');assert.ok(fact.quote);}
+  assert.equal(row.facts.tolerabilityReview,undefined);assert.equal(row.facts.fitBand,undefined);
+ }
+ const result=reconcileBatches({main,formulas,listings,batches:[{name:'listed-independent-research',rows:batch}]});
+ assert.deepEqual(result.added,[]);assert.equal(result.blocked.length,ids.length);
+ assert.ok(result.blocked.every(x=>x.reason.includes('ID mismatch')));assert.deepEqual(result.evidence,main);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run({...main,...batch}); // dry-run in memory only, never publish
+ assert.deepEqual(before.filter(x=>!targets.has(x.lookupId)),after.filter(x=>!targets.has(x.lookupId)));
+ const changes=[];
+ for(const id of ids){const a=before.find(x=>x.lookupId===id),b=after.find(x=>x.lookupId===id);assert.equal(a.status,'hold');assert.equal(b.status,'hold');assert.equal(b.draft,undefined);assert.equal(b.estimates.sensitivitySafe,false);changes.push({id,removed:a.gaps.filter(g=>!b.gaps.includes(g)),remaining:b.gaps});}
+ assert.deepEqual({main,formulas,approvals,batch},snapshot);
+ console.log('LISTED_SOURCE_BATCH_DRY_RUN '+JSON.stringify({changes,reconcileBlocked:result.blocked.map(x=>({id:x.id,reason:x.reason})),approvalEffect:'none'}));
+});
