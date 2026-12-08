@@ -1,0 +1,60 @@
+{
+  "schema": "qualification-supplemental-observation-v1",
+  "baseSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+  "checkedAt": "2026-12-08",
+  "status": "source_review_pending",
+  "purpose": "Read-only research route, not evidence promotion, formula change or approval",
+  "records": [
+    {
+      "lookupId": "listed:974cfbc4e0164f94d9014cd4",
+      "formulaHash": "c7749a8d7676375714dc2c08f2fa9d55eb16badc680452a1bc213a7f5535b0b2",
+      "name": "AHC 바이탈 골든 콜라겐 크림, 50g, 1개",
+      "volume": "50g",
+      "canonicalSource": "https://www.coupang.com/vp/products/6145211823",
+      "sourceReview": [
+        {
+          "url": "https://www.coupang.com/vp/products/6145211823?itemId=24407243635",
+          "type": "retailer_listing",
+          "quote": "리뉴얼 진행중인 상품",
+          "observation": "동일 판매 페이지가 패키지 및 표시성분 차이가 있는 상품을 받을 수 있다고 공지. 검색 색인에서 확인; 현재 배송 로트는 미확인."
+        },
+        {
+          "url": "https://hanpoom.com/products/%EB%B0%94%EC%9D%B4%ED%83%88-%EA%B3%A8%EB%93%A0-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC-50g",
+          "type": "noncanonical_retailer_description",
+          "quote": "얼굴 전체에 고루 펴 발라",
+          "observation": "얼굴용·마지막 단계·보습·크림 제형 설명이 있지만 해당 판매 페이지 표시 순서가 기존 검수본과 다르고 국내 동일 처방/공식 권한이 확인되지 않음. 설명을 현행 처방 근거로 채택하지 않음."
+        }
+      ],
+      "existingCaution": "기존 검수 성분에 향료·에탄올 표시; 미확인 내약성 유지.",
+      "missing": [
+        "official_face_use",
+        "official_use_directions",
+        "official_basic_role",
+        "current_version_identity"
+      ],
+      "nextRoute": "공식 책임판매업자의 현재 국내 50g 제품 포장/버전별 사용설명 및 리뉴얼 식별 정보 확인. 원료 재수집은 전성분 검수 작업 담당. 동일 처방 확인 전 근거 승격 금지.",
+      "officialFactsAdded": 0,
+      "approvalEffect": "none"
+    }
+  ],
+  "queueAudit": {
+    "basis": "48074704486 plan log (prior base); latest evaluator dry run 48085339249 success, artifact only",
+    "cleanser": {
+      "pending": 56,
+      "actionable": 2
+    },
+    "toner": {
+      "pending": 20,
+      "actionable": 4
+    },
+    "serum": {
+      "pending": 37,
+      "actionable": 9
+    },
+    "moisturizer": {
+      "pending": 44,
+      "actionable": 44
+    },
+    "note": "크림은 기존 큐에서 공식 근거 부족으로 분류되며 성분 gate 통과 여부 별도 확인. 바노바기 302 기존 supplement 브랜치 발견, 파티온 기존 조사 경로 발견, 중복 새 근거 집계 금지."
+  }
+}
