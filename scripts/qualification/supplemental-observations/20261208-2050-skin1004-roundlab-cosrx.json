@@ -1,0 +1,154 @@
+{
+  "schema": "independent_supplemental_observations_v1",
+  "baseSha": "02380dadbe707392be2767723a99e5b246f3e011",
+  "checkedAt": "2026-12-08",
+  "notes": [
+    "기존 검수 기록은 변경하지 않음. formulaHash는 기존 evaluator fingerprint와 동일한 직렬화의 SHA-256이며 외부 처방 인증을 뜻하지 않는다.",
+    "네 제품 ID 모두 main 근거/승인 기록에 없고 정확한 ID PR 검색 결과 0개; 전체 과거 브랜치 검사는 미완료.",
+    "공식 주장, 해외 설명, 판매처 주장 및 검색 캐시를 분리. 정식 facts/승인 생성 금지.",
+    "현재 main에는 활성 처방 286개, 근거 101개, reviewed 프로필 22개 및 reviewed_basic 3개. 이전 24h 근접 스냅샷 b1df722c3f12cc1866f93dfb210f7042e6b68441과 비교 시 처방 +23, 근거 +10, 두 승인 파일 동일. 운영 추천 총수 미확인.",
+    "직전 #741 실제 evaluator 48 pass/2 skipped/0 fail, 기본관리 평가 added 0/blocked 72/needsEvidence 152/existing 3 (이전 기준 281개 처방). 최신 main 앱 CI 48044751572 성공. 새 main 평가 CI는 이 PR에서 요청.",
+    "미확인 데이터로 점수·임상 효능·안전성을 산정하지 않음; 외부 문의 미발송."
+  ],
+  "records": [
+    {
+      "lookupId": "lookup:skin1004:381",
+      "formulaHash": "66eccf95a70cc682589a469b419265c580eaa99b67a3611e44aa0cfd7db1720b",
+      "name": "스킨1004 마다가스카르 센텔라 히알루-시카 젠틀 클렌징 밀크",
+      "volume": "200ml",
+      "category": "cleanser",
+      "canonicalUrl": "https://skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%9E%88%EC%95%8C%EB%A3%A8-%EC%8B%9C%EC%B9%B4-%EC%A0%A0%ED%8B%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/381/",
+      "checkedAt": "2026-12-08",
+      "status": "supplement_only_pending",
+      "observations": [
+        {
+          "kind": "domestic_official_claim",
+          "sourceUrl": "https://www.skin1004korea.com/product/마다가스카르-센텔라-히알루-시카-젠틀-클렌징-밀크-200ml/381/category/150/display/1/",
+          "quote": "#속보습클렌징 #보습세안 #저자극클렌징",
+          "summary": "국내 381번 200ml 상품명 및 제조사 홍보 확인. 본문 사용법·처방 표기 미확인.",
+          "access": "direct_text"
+        },
+        {
+          "kind": "global_manufacturer_directions_not_domestic_verified",
+          "sourceUrl": "https://www.skin1004.com/products/hyalu-cica-gentle-cleansing-milk",
+          "quote": "Rinse thoroughly with lukewarm water.",
+          "summary": "마른 손과 얼굴에 마사지한 후 물로 헹굼. 진한 메이크업은 2차 세안 권장. 글로벌 영문 배열은 기존 국내 기록 46개와 명칭·순서상 대응하나 시장/로트 동일성 및 농도 미확인. 당김 없음은 제조사 설명일 뿐 실제 내약성 검증 아님.",
+          "access": "direct_text"
+        }
+      ],
+      "remaining": [
+        "국내 동일 처방 사용법 및 단독 세안 조건을 공식 국내 상세 이미지/포장으로 검증",
+        "실제 세안 후 당김·잔여감 및 주의 검토"
+      ],
+      "approvalEffect": "none",
+      "productionEffect": "none"
+    },
+    {
+      "lookupId": "lookup:roundlab:265",
+      "formulaHash": "cc8150b79db9a454b7c30911b154750cdb347653ec56597bf97c07e2883241a8",
+      "name": "라운드랩 약콩 판테놀 토너",
+      "volume": "250ml",
+      "category": "toner",
+      "canonicalUrl": "https://m.roundlab.co.kr/product/%EC%95%BD%EC%BD%A9-%ED%8C%90%ED%85%8C%EB%86%80-%ED%86%A0%EB%84%88-250ml/265/",
+      "checkedAt": "2026-12-08",
+      "status": "supplement_only_pending",
+      "observations": [
+        {
+          "kind": "retailer_description_pending_authority",
+          "sourceUrl": "https://k-sale.com/kr/round-lab-yakkong-panthenol-toner-250ml-3-piece-set-stretchable-cotton-pads-40-sheet.html",
+          "quote": "적당량을 피부에 골고루 펴 바른 뒤 가볍게 두드려 흡수시켜 줍니다.",
+          "summary": "250ml 세트의 토너 43개 표시 성분 배열이 기존 기록과 ppm 공백 표기 차이를 제외하고 일치(육안 대조). 얼굴용·액상형 표기. 판매처 권한 미확인. 더마테스트 30명 첩포, 평균 반응 0.00은 판매처 설명으로만 확인; 시험일·척도·원보고서·처방 연결 미확인.",
+          "access": "direct_text"
+        },
+        {
+          "kind": "domestic_canonical_access",
+          "sourceUrl": "https://m.roundlab.co.kr/product/%EC%95%BD%EC%BD%A9-%ED%8C%90%ED%85%8C%EB%86%80-%ED%86%A0%EB%84%88-250ml/265/",
+          "summary": "국내 250ml 본문 확인. 사용방법 문구 없음.",
+          "access": "direct_text"
+        },
+        {
+          "kind": "global_version_difference",
+          "sourceUrl": "https://roundlab.com/products/soybean-panthenol-toner",
+          "summary": "글로벌 페이지 200ml이므로 국내 250ml에 사용법이나 보습 주장을 자동 귀속하지 않음."
+        }
+      ],
+      "remaining": [
+        "공식 국내 상세 이미지 및 시험 원문/동일 처방 확인",
+        "기존 글루코노락톤·카프릴로일살리실릭애씨드 등 각질 관련 주의 검토; 일괄 저자극 판정 금지"
+      ],
+      "approvalEffect": "none",
+      "productionEffect": "none"
+    },
+    {
+      "lookupId": "lookup:cosrx:671",
+      "formulaHash": "5a20e308c7875ad92d42b2eb2b272149fbc333797a2f2033c74eac3f8fa28682",
+      "name": "코스알엑스 더 히알루론산 3 세럼",
+      "volume": "20ml",
+      "category": "serum",
+      "canonicalUrl": "https://www.cosrx.co.kr/product/%EB%8D%94-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-3-%EC%84%B8%EB%9F%BC-20ml/671/",
+      "checkedAt": "2026-12-08",
+      "status": "supplement_only_pending",
+      "observations": [
+        {
+          "kind": "domestic_official_search_snapshot",
+          "sourceUrl": "https://www.cosrx.co.kr/m/product_detail.html?brand_uid=1177561",
+          "quote": "기능성 화장품 여부 | 해당 없음",
+          "summary": "국내 20ml, 엔코스 제조·코스알엑스 책임판매 표기. 기존 42개 배열과 검색 고시 일치(육안). 직접 열기는 실패; 기존 URL 671도 접근 실패. 검색 캐시를 직접 확인된 근거로 승격하지 않음.",
+          "access": "search_snapshot_only"
+        },
+        {
+          "kind": "global_manufacturer_description",
+          "sourceUrl": "https://www.cosrx.com/collections/serums-essences/products/the-hyaluronic-acid-3-serum_new-bundle",
+          "quote": "lightweight, non-greasy texture",
+          "summary": "세안 후 세럼 단계 얼굴 중앙부터 바깥으로 흡수, 아침/저녁 사용 설명. 보습 및 가벼운 마무리는 공식 주장. 글로벌 42개 영문 표시 순서 대응하나 국내 처방/배치 동일성 확정 불가.",
+          "access": "direct_text"
+        }
+      ],
+      "remaining": [
+        "공식 국내 직접 접근 가능한 고시 및 상세 이미지/사용 가이드 연결",
+        "기존 에탄올·락틱애씨드 주의 검토; 실제 내약성 미확인"
+      ],
+      "approvalEffect": "none",
+      "productionEffect": "none"
+    },
+    {
+      "lookupId": "lookup:cosrx:752",
+      "formulaHash": "70e23a22c8b6e8de7d2103401249b04261c0c6e7ea32fc4ce8a7f69f5e68bf8e",
+      "name": "코스알엑스 더 세라마이드 스킨 베리어 모이스처라이저",
+      "volume": "80ml",
+      "category": "moisturizer",
+      "canonicalUrl": "https://www.cosrx.co.kr/product/%EB%8D%94-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80/752/",
+      "checkedAt": "2026-12-08",
+      "status": "supplement_only_pending",
+      "observations": [
+        {
+          "kind": "domestic_official_search_snapshot",
+          "sourceUrl": "https://cosrx.co.kr/m/product_detail.html?brand_uid=1177698",
+          "quote": "기능성 없음",
+          "summary": "80ml, 코스비전 제조·코스알엑스 책임판매 표기. 기존 49개 표시 배열 검색 고시와 일치(육안). 기존 URL 752와 새 공식몰 직접 접근 실패.",
+          "access": "search_snapshot_only"
+        },
+        {
+          "kind": "domestic_responsible_seller_store_lead",
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=001281000106&onlineProdSn=68335",
+          "quote": "(주)코스알엑스",
+          "summary": "직접 본문에서 판매자 법인 확인. 검색 고시에는 80ml 구성·동일 배열이 표시되지만 직접 열린 본문 고시는 상세정보 참조만 표시. 따라서 권한 경로 후보만 확보.",
+          "access": "direct_text_and_search_snapshot_distinguished"
+        },
+        {
+          "kind": "global_manufacturer_description_and_trial_claim",
+          "sourceUrl": "https://www.cosrx.com/products/the-ceramide-skin-barrier-moisturizer?variant=51097189417176",
+          "quote": "After serum or ampoule, apply evenly to the face.",
+          "summary": "80ml, 아침·저녁 얼굴 사용법, 가벼운 보습 마무리 제조사 설명. P&K Skin Research Center 시험 홍보, 피부장벽 +92% 및 반복 첩포 등 시험 명칭 표시. 표본·기간·척도·원보고서 및 시험 처방의 국내 동일성 미확인. 글로벌 성분 순서 49개 대응하나 농도/배치 확인 안 됨.",
+          "access": "direct_text"
+        }
+      ],
+      "remaining": [
+        "아모레몰 판매자 직접 고시/상세 이미지에서 국내 동일 80ml 사용법·보습 역할 원문 확인",
+        "시험 조건/버전 및 기본관리 안전성 검토"
+      ],
+      "approvalEffect": "none",
+      "productionEffect": "none"
+    }
+  ]
+}
