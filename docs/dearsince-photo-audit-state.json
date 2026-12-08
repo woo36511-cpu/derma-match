@@ -7246,5 +7246,94 @@
       }
     },
     "diagnostic": "Initial pilot 16 prior records preserved; new investigation addresses one of two unresolved pilot IDs. No changes to approval or photo map. No duplicate collection."
+  },
+  "photoReferenceResearch20261208_23": {
+    "checkedAt": "2026-12-08T23:42:57+09:00",
+    "mainObserved": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+    "collectionMainSha": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+    "collectionRun": 48070363800,
+    "checkpointBlob": "18204b9cfcda5d42fb4ea8d396377e5689392d59",
+    "persistCommit": "7948ff1e0246d4e66f30c5e3324123eecb43a86d",
+    "report": {
+      "attempted": 0,
+      "newAutomaticCandidates": 0,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "readyCount": 20,
+      "candidateCount": 391,
+      "reviewQueueCount": 371,
+      "missingWithoutRegisteredSource": 3586,
+      "sourceGapBrands": 424,
+      "sourceDiscoveryPlanRows": 12,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 215,
+      "existingPhotoUnknown": 1252,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "officialPhotoMapCount": 466,
+      "newDirectImageApproved": 0
+    },
+    "publication": {
+      "pr744Merged": true,
+      "lastObservedScheduledPublicationRun": 47975118488,
+      "lastObservedScheduledPublicationConclusion": "failure_before_pr744",
+      "postFixPublication": "unverified",
+      "operationalDisplay": "unverified",
+      "currentSlot": "2026-12-08T13:15Z",
+      "noPublicationRunObservedInCurrentSlot": true,
+      "dispatchCapability": "unavailable; do not rerun obsolete workflow or deploy separately"
+    },
+    "records": {
+      "listed:4f8b144d072ad8fe989e6301": {
+        "identity": {
+          "id": "listed:4f8b144d072ad8fe989e6301",
+          "name": "라타플랑 별꽃비타 잡티 세럼",
+          "volume": "50ml",
+          "listingUrl": "https://rataplan.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=408"
+        },
+        "priorEvidencePreserved": true,
+        "officialSku": "408",
+        "officialPage": "https://rataplan.co.kr/product/detail.html?cate_no=1&display_group=5&product_no=408",
+        "finding": "Prior exact limited-edition SKU remains confirmed in indexed official metadata; ordinary SKU 316 and 1+1 SKU 464 are not proven to be same packaging.",
+        "newAlternativeMetadata": [
+          {
+            "sourceType": "retailer_reference_only",
+            "page": "https://www.musinsa.com/products/5147053",
+            "retailerSku": "5147053",
+            "finding": "Title explicitly Rataplan x Momoray 50ml single item, sold out; original image not available in web reader."
+          },
+          {
+            "sourceType": "retailer_reference_only",
+            "page": "https://www.coupang.com/vp/products/8850574398",
+            "retailerSku": "8850574398",
+            "finding": "Title explicitly Momoray collaboration 50ml; seller JP Company in indexed metadata. No API or authorized automated image retrieval."
+          },
+          {
+            "sourceType": "comparison_reference_only",
+            "page": "https://price.enuri.com/catalog/114077705",
+            "finding": "Lists Momoray 50ml on Gmarket and Auction; specific asset and permissions unverified."
+          }
+        ],
+        "rejectedImageSearchPreviews": [
+          {
+            "image": "https://buybeautykorea.com/cdn/shop/files/RATAPLAN_Stellaria_Vita_Brightening_Serum_50ml.webp?v=1761144564",
+            "finding": "Visual search preview shows ordinary 50ml gradient dropper, no limited-edition character label; not exact package."
+          },
+          {
+            "image": "https://en.rataplan.co.kr/web/product/big/202312/d17e1a65a826750748d6b467902f76ff.jpg",
+            "finding": "Official ordinary SKU 316 preview shows standard bottle and circular-gradient box, not verified 408 packaging."
+          }
+        ],
+        "directImageReviewed": false,
+        "exactLimitedImageVerified": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified for alternative pages; prior official restriction retained",
+        "publicationAllowed": false,
+        "nextAction": "Review exact limited-edition photo from independently accessible authorized source, without repeating ordinary SKU imagery or bypassing access limits."
+      }
+    },
+    "notes": "No new exact image approval, no new test execution beyond successful collector logs, no main/production writes. Existing same-item offer matcher revision 13 already supports review-only path."
   }
 }
