@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T03:28:30.486Z",
+  "updatedAt": "2026-12-08T03:30:52.391Z",
   "catalogCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
   "previousVerifiedFormulaRecords": 342,
   "lastCheckedLookupId": "listed:cfebdc967bc92493c0d53e25",
@@ -24156,7 +24156,7 @@
     "searchEligible": 8365,
     "verifiedInMain": 342,
     "pendingInMain": 8023,
-    "verifiedLedgerOnly": 10
+    "verifiedLedgerOnly": 6
   },
   "catalogCountCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
   "lastBatch": {
@@ -24180,9 +24180,10 @@
     "outOfScopeLookupIds": [],
     "actualMerge": true,
     "mergedThisBatch": 4,
-    "publication": "pr_722_merged",
+    "publication": "pr_722_merged_pr_726_ci_pending",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/722"
+      "https://github.com/woo36511-cpu/derma-match/pull/722",
+      "https://github.com/woo36511-cpu/derma-match/pull/726"
     ],
     "remainingPending": 8023,
     "nextLookupIds": [
@@ -24212,65 +24213,13 @@
       "description": "전체 retail 검색용 고유 ID 형식 점검. 후속 검수 대상 및 완료 수와 별개."
     },
     "ci": {
-      "pr": 722,
-      "prHead": "ac0b0a148031b9b2153d722f76947fbe28ac7e70",
-      "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
-      "previousFailedHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
-      "previousFailedRunId": 47967464401,
-      "remediation": "최신 main 재기반 후 보관 회귀의 표시명·resolver 계약을 현행 정규화 및 반환형에 맞추되 ID·용량·분류·공식 product_no 검증과 기존 활성 전성분 보존을 유지.",
-      "workflowRuns": [
-        {
-          "id": 47977430523,
-          "name": "Formula publication replay (read only)",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430591,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430525,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430599,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430578,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430512,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430479,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47977430625,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "checkedAt": "2026-12-08T03:28:30.486Z"
+      "pr": 726,
+      "prHead": "affb88a539138103821c39d71d301331461ad405",
+      "status": "queued",
+      "checkedAt": "2026-12-08T03:30:52.391Z"
     },
-    "publishedVerifiedFromPriorBatch": 4
+    "publishedVerifiedFromPriorBatch": 4,
+    "pendingPublicationCount": 3
   },
   "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
@@ -29512,29 +29461,17 @@
     }
   },
   "pendingPublication": {
-    "pr": 722,
-    "head": "ac0b0a148031b9b2153d722f76947fbe28ac7e70",
+    "pr": 726,
+    "status": "ci_pending",
+    "head": "affb88a539138103821c39d71d301331461ad405",
     "verifiedLookupIds": [
-      "listed:01fcd9b731680a78c1024194",
-      "listed:09afcc0834036dab6aed0500",
-      "listed:e4c0a4e19a73dab326b5986c",
-      "listed:120274d081f27744b043c0f5"
+      "listed:f412bfc59c8bc0901f8e837e",
+      "listed:c7c76ac70457d78fe493c26a",
+      "listed:cfebdc967bc92493c0d53e25"
     ],
-    "readOnlyReplayRunId": 47977430523,
-    "regressionRunId": 47977430591,
     "productionDeploymentRequested": false,
-    "knownPublishedRetentionProofIds": [
-      "listed:6fe529bf9c0c46ecad2c29ef",
-      "listed:27aea88ce80ff59ed9f7a743",
-      "listed:20d005cb1e8a190fd238db7b"
-    ],
-    "previousFailedHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
-    "previousFailedReplayRunId": 47967464401,
-    "previousReplayRetainedSalsa": true,
-    "status": "merged",
-    "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
-    "mergedAt": "2026-12-08T03:28:30.486Z",
-    "handedOffToRegisteredBrandAutomation": true
+    "handedOffToRegisteredBrandAutomation": false,
+    "createdAt": "2026-12-08T03:30:52.391Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -29605,5 +29542,32 @@
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
     "replacementMergedAt": "2026-12-07T01:49:54Z"
-  }
+  },
+  "publicationHistory": [
+    {
+      "pr": 722,
+      "head": "ac0b0a148031b9b2153d722f76947fbe28ac7e70",
+      "verifiedLookupIds": [
+        "listed:01fcd9b731680a78c1024194",
+        "listed:09afcc0834036dab6aed0500",
+        "listed:e4c0a4e19a73dab326b5986c",
+        "listed:120274d081f27744b043c0f5"
+      ],
+      "readOnlyReplayRunId": 47977430523,
+      "regressionRunId": 47977430591,
+      "productionDeploymentRequested": false,
+      "knownPublishedRetentionProofIds": [
+        "listed:6fe529bf9c0c46ecad2c29ef",
+        "listed:27aea88ce80ff59ed9f7a743",
+        "listed:20d005cb1e8a190fd238db7b"
+      ],
+      "previousFailedHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
+      "previousFailedReplayRunId": 47967464401,
+      "previousReplayRetainedSalsa": true,
+      "status": "merged",
+      "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
+      "mergedAt": "2026-12-08T03:28:30.486Z",
+      "handedOffToRegisteredBrandAutomation": true
+    }
+  ]
 }
