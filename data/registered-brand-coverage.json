@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:53:37.000Z",
-  "baseCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+  "updatedAt": "2026-12-08T11:47:21.000Z",
+  "baseCommit": "02380dadbe707392be2767723a99e5b246f3e011",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "셀리맥스",
+  "nextBrandKey": "셀올로지",
   "counts": {
     "queue": 475,
-    "brandsChecked": 227,
+    "brandsChecked": 230,
     "brandsFullyCovered": 7,
-    "newCandidates": 2,
-    "pendingPublication": 4
+    "newCandidates": 3,
+    "pendingPublication": 6
   },
   "brands": {
     "비오투름": {
@@ -2509,7 +2509,7 @@
       },
       "latestFaceCareRecheck": {
         "checkedAt": "2026-12-08",
-        "reconfirmedAt": "2026-12-08T08:50:19.000Z",
+        "reconfirmedAt": "2026-12-08T11:47:21.000Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "observedRows": 5,
         "lastPage": 1,
@@ -41195,9 +41195,9 @@
         "productionStatus": "pending_window"
       },
       "latestPermittedSourceRecheck": {
-        "checkedAt": "2026-12-08T06:46:51.697Z",
+        "checkedAt": "2026-12-08T11:47:21.000Z",
         "sourceUrl": "https://minic.store/product/list.html?cate_no=60",
-        "scope": "스킨케어 1쪽 끝 재확인. 30ml 공식 독립 판매 검색 근거 미확인.",
+        "scope": "공식 스킨케어 1쪽, 국내 공개 판매 검색 대조. 30ml 독립 판매 근거는 무신사 외 확인되지 않으며 화해 40ml 커버로션의 30ml 증정품 노출 확인.",
         "status": "no_independent_full_size_30ml_evidence",
         "lastPage": 1
       }
@@ -41475,12 +41475,13 @@
         "productionStatus": "pending_window"
       },
       "latestPermittedSourceRecheck": {
-        "checkedAt": "2026-12-08T06:46:51.697Z",
-        "sourceUrl": "https://m.ableshop.kr/product/goods/main?brndId=1&disCateId=20000102",
-        "scope": "에이블샵 모바일 클렌징 공개 표본, 에이블샵 공식 단품 상세 및 SSG 공개 브랜드관·개별 상세 대조. 올리브영 비폴렌 토너 대체 검색은 동일 단품 근거 미확인.",
-        "status": "partial_one_confirmed_candidate",
+        "checkedAt": "2026-12-08T11:47:21.000Z",
+        "sourceUrl": "https://www.ssg.com/disp/brandShop.ssg?brandId=2000013723",
+        "scope": "공개 브랜드관과 상세에서 수퍼아쿠아 울트라 히알론 크림 70ml 국내 단품 1000650745810 확인. 기존 ID 유지.",
+        "detailUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000650745810&salestrNo=6005&siteNo=7024",
+        "status": "partial_existing_sku_matched",
         "lastPage": null,
-        "sourceProductId": "BO00109417"
+        "lookupId": "listed:bfe9a9af22bd63ea0d2f5ae3"
       }
     },
     "미프": {
@@ -55789,10 +55790,14 @@
           "secondaryUrl": "https://kr.koreadepart.com/item/1778225401",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "listed",
-          "registration": "pending_ci",
+          "registration": "merged_main_verified",
           "pr": 739,
           "photo": "https://celladix.co.kr/web/product/extra/small/202512/89ac19a806bd568dcc66775cdd34eef5.jpg",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "mergeCommit": "ece32d0d794b2151ef762d7ca2c1b1c7ca5ac591",
+          "production": {
+            "status": "pending_production"
+          }
         }
       ],
       "comparisonPending": [
@@ -55865,10 +55870,14 @@
           "secondaryUrl": "https://unpa.me/products/283984-potency-pore-cleansing-oil-to-foam",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "listed",
-          "registration": "pending_ci",
+          "registration": "merged_main_verified",
           "pr": 739,
           "photo": "https://celoraby.com/web/product/big/202606/a8cd87673d6823b122ecb2f5fb0ab14d.jpg",
-          "formulaReviewHandoff": "pending_main_merge"
+          "formulaReviewHandoff": "ready_by_listed_id_after_merge",
+          "mergeCommit": "ece32d0d794b2151ef762d7ca2c1b1c7ca5ac591",
+          "production": {
+            "status": "pending_production"
+          }
         }
       ],
       "comparisonPending": [
@@ -55887,18 +55896,322 @@
         "전체/스킨케어 목록의 마지막 페이지",
         "리투겔 단품 상세와 공개 사이트맵"
       ]
+    },
+    "셀리맥스": {
+      "brand": "셀리맥스",
+      "aliases": [
+        "CELIMAX"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전체 4·6쪽의 시카 바하 폼(26), 마일드 젤(55), 프레시 오일(47), 노니 폼(38), 지우개 폼(25)을 기존 공식 ID와 대조. 밤은 제외.",
+        "toner": "공식 전체 3~5쪽의 레티날 퍼스트 에센스 토너와 노니 150/320ml, 듀얼배리어 150ml는 기존 공식 ID 유지. 패드·기획은 별도 동일품 대조.",
+        "serum": "공식 전체 2·3·5·6쪽의 시카 세럼, 노니 앰플과 밀키 버블 세럼, 듀얼배리어 부스팅, 오일 컨트롤 에센스는 기존 등록 확인.",
+        "moisturizer": "전체 1·2·5쪽의 노니 리페어/퍼밍 로션, 오일 컨트롤, 듀얼배리어, 시카 수딩과 레티날 크림은 기존 등록 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.celimax.co.kr/product/list.html?cate_no=42",
+          "scope": "국내 공식 전체상품",
+          "status": "last_page_checked",
+          "lastPage": 6,
+          "lastCheckedPage": 6,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "notes": "공개 캐시의 1쪽은 행사판이며 뒤쪽 페이지와 갱신 시점이 다름."
+        },
+        {
+          "url": "https://www.celimax.co.kr/product/list.html?cate_no=24",
+          "scope": "별도 분류",
+          "status": "lookup_unavailable",
+          "lastPage": null,
+          "lastCheckedPage": null
+        },
+        {
+          "url": "https://www.celimax.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "lookup_unavailable",
+          "lastPage": null,
+          "lastCheckedPage": null
+        }
+      ],
+      "candidates": [],
+      "unconfirmed": [
+        "현재 시점이 일치하는 공식 전체 1쪽과 별도 세안·토너·세럼·크림 카테고리",
+        "공개 사이트맵과 국내 유통처 브랜드관 전수"
+      ]
+    },
+    "셀린저": {
+      "brand": "셀린저",
+      "aliases": [
+        "Celleanser"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "판매처 브랜드관 비건 버블 클렌저 200ml 및 비타 바이옴 폼 세트 확인. 단품 상세 근거 대기.",
+        "toner": "기존 올리브영 리얼 토너 5종 선택 ID와 개별 4종 유지. 로즈 200ml 단품은 기존 선택 상품과 연결 대기.",
+        "serum": "판매처 데일리 포티파잉·테라피 아쿠아 각 50ml 품절 목록과 공식 제조사 카탈로그 대조. 현행 단품 상세 미확인.",
+        "moisturizer": "판매처 코코넛 50ml·비건 클린 60ml·콜라겐 50ml·더마 배리어 100ml 목록을 확인. 제품 사진과 구매 상세 대기."
+      },
+      "sources": [
+        {
+          "url": "https://hansolbiomall.com/pages/brand/brand-list.html?brandNo=42998990&excludeCategoryNo=799277",
+          "scope": "공식 자사몰 브랜드관",
+          "status": "lookup_unavailable",
+          "lastPage": null,
+          "lastCheckedPage": null
+        },
+        {
+          "url": "https://cwh.2zpz.co.kr/shop/brandlist.php?br_id=14",
+          "scope": "국내 판매처 브랜드관 14행과 페이지 끝 확인",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "lastCheckedPage": 1,
+          "listed": 14
+        },
+        {
+          "url": "https://www.hansolbio.com/brochure/celleanser/Celleanser_Catalog_KOR_rev.2024.pdf",
+          "scope": "브랜드 제조사 카탈로그 제품 식별 참고",
+          "status": "partial",
+          "lastPage": null,
+          "lastCheckedPage": null
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000113012",
+          "scope": "리얼 토너 5종 선택 상품 공개 조회",
+          "status": "product_detail_checked",
+          "lastPage": null,
+          "lastCheckedPage": null
+        }
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "sourceProductId": "14112",
+          "name": "비건 버블 클렌저",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceUrl": "https://cwh.2zpz.co.kr/shop/view.php?index_no=14112",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "public_detail_lookup_unavailable"
+        },
+        {
+          "sourceProductId": "14123",
+          "name": "리얼 토너 로즈",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceUrl": "https://cwh.2zpz.co.kr/shop/view.php?index_no=14123",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "public_detail_lookup_unavailable"
+        },
+        {
+          "sourceProductId": "14120",
+          "name": "데일리 포티파잉 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceUrl": "https://cwh.2zpz.co.kr/shop/view.php?index_no=14120",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "public_detail_lookup_unavailable"
+        },
+        {
+          "sourceProductId": "14116",
+          "name": "밸런스풀 콜라겐 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceUrl": "https://cwh.2zpz.co.kr/shop/view.php?index_no=14116",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "public_detail_lookup_unavailable"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체·분류·사이트맵 및 국내 판매처 단품 상세와 사진"
+      ]
+    },
+    "셀비엔": {
+      "brand": "셀비엔",
+      "aliases": [
+        "CELLBN",
+        "SELVIEN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전체 1~4쪽에서 딥 클렌징오일 250ml(73)과 등록 ID listed:260b082f6afa72e1d691139a 일치. 유형별 메뉴에 세안 분류 미노출.",
+        "toner": "토너/미스트 전 목록 1쪽과 전체 3쪽에서 지리산 박하 토너 155ml(169) 신규. 토너워시 공식 주소의 과거 500ml 표기와 현행 250ml의 동일성 대기.",
+        "serum": "에센스/세럼 전 목록 1쪽과 전체 2쪽에서 PDRN 세럼 30ml(282) 신규. 예약발송 앰플과 갈락토미세스 155ml 명칭·버전 별도 대조.",
+        "moisturizer": "크림 전 목록 1쪽과 전체 1쪽에서 에이원셀 50ml(159) 신규. 다른 크림은 개별 SKU 대조 대기."
+      },
+      "sources": [
+        {
+          "url": "https://cellbn.co.kr/product/list.html?cate_no=25",
+          "scope": "국내 공식 전체상품",
+          "status": "last_page_checked",
+          "lastPage": 4,
+          "lastCheckedPage": 4,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "listedPerPage": [
+            12,
+            12,
+            12,
+            5
+          ]
+        },
+        {
+          "url": "https://cellbn.co.kr/product/list.html?cate_no=149",
+          "scope": "공식 유형별 메뉴",
+          "status": "category_menu_checked",
+          "lastPage": null,
+          "lastCheckedPage": null
+        },
+        {
+          "url": "https://cellbn.co.kr/product/list.html?cate_no=150",
+          "scope": "토너/미스트",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "lastCheckedPage": 1,
+          "listed": 7
+        },
+        {
+          "url": "https://cellbn.co.kr/product/list.html?cate_no=151",
+          "scope": "에센스/세럼",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "lastCheckedPage": 1,
+          "listed": 12
+        },
+        {
+          "url": "https://cellbn.co.kr/product/list.html?cate_no=152",
+          "scope": "크림",
+          "status": "last_page_checked",
+          "lastPage": 1,
+          "lastCheckedPage": 1,
+          "listed": 7
+        },
+        {
+          "url": "https://cellbn.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "lookup_unavailable",
+          "lastPage": null,
+          "lastCheckedPage": null
+        },
+        {
+          "url": "https://cellbn.co.kr/product/7%EC%A2%85%EC%8B%9D%EB%AC%BC%EC%84%B1%EC%98%A4%EC%9D%BC-%EC%B4%89%EC%B4%89%EB%B3%B4%EC%8A%B5-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-250ml-%ED%94%BC%EC%A7%80%EC%A0%9C%EA%B1%B0/73/category/25/display/1/",
+          "scope": "딥 클렌징 오일 단품 상세",
+          "status": "product_detail_checked",
+          "lastPage": null,
+          "lastCheckedPage": null
+        }
+      ],
+      "candidates": [
+        {
+          "brand": "셀비엔",
+          "brandAlias": "CELLBN",
+          "name": "셀비엔 에이원셀 줄기세포 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://cellbn.co.kr/product/%ED%83%84%EB%A0%A5%EC%98%81%EC%96%91%EC%B6%A9%EC%A0%84-%EC%97%90%EC%9D%B4%EC%9B%90%EC%85%80-%EC%A4%84%EA%B8%B0%EC%84%B8%ED%8F%AC-%ED%81%AC%EB%A6%BC-50ml/159/category/25/display/1/",
+          "image": "https://cellbn.co.kr/web/product/big/202610/1cd299e14c699ba5d2be61999972d7dd.jpg",
+          "sourceProductId": "159",
+          "id": "listed:58c4ce8d0f465f77a672be73",
+          "checkedAt": "2026-12-08",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "photo": "https://cellbn.co.kr/web/product/big/202610/1cd299e14c699ba5d2be61999972d7dd.jpg",
+          "registration": "pending_ci",
+          "pr": 742,
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "brand": "셀비엔",
+          "brandAlias": "CELLBN",
+          "name": "셀비엔 마이레시피 PDRN 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://cellbn.co.kr/product/%ED%94%BC%EB%B6%80%EC%BB%A8%EB%94%94%EC%85%98%EC%BC%80%EC%96%B4-%EB%A7%88%EC%9D%B4%EB%A0%88%EC%8B%9C%ED%94%BC%EC%8B%9C%EB%A6%AC%EC%A6%88-pdrn-%EC%84%B8%EB%9F%BC-30ml/282/category/25/display/1/",
+          "image": "https://cellbn.co.kr/web/product/big/202604/ebcf2a7df274541791265cf655c83a62.png",
+          "sourceProductId": "282",
+          "id": "listed:46aac31ee3918e1ff5ae262b",
+          "checkedAt": "2026-12-08",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "photo": "https://cellbn.co.kr/web/product/big/202604/ebcf2a7df274541791265cf655c83a62.png",
+          "registration": "pending_ci",
+          "pr": 742,
+          "formulaReviewHandoff": "pending_main_merge"
+        },
+        {
+          "brand": "셀비엔",
+          "brandAlias": "CELLBN",
+          "name": "셀비엔 지리산 박하 토너",
+          "category": "toner",
+          "volume": "155ml",
+          "listingUrl": "https://cellbn.co.kr/product/%EC%84%B8%EC%95%88%ED%9B%84%EC%BF%A8%EB%A7%81-%EC%97%B4%EA%B0%90%EC%A7%84%EC%A0%95-%EC%A7%80%EB%A6%AC%EC%82%B0-%EB%B0%95%ED%95%98-%ED%86%A0%EB%84%88-155ml/169/category/25/display/1/",
+          "image": "https://cellbn.co.kr/web/product/big/202505/5a3d0ccdd6892d6641cb518ed1525a42.jpg",
+          "sourceProductId": "169",
+          "id": "listed:2d0dca662a419c86b83e4ab4",
+          "checkedAt": "2026-12-08",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "photo": "https://cellbn.co.kr/web/product/big/202505/5a3d0ccdd6892d6641cb518ed1525a42.jpg",
+          "registration": "pending_ci",
+          "pr": 742,
+          "formulaReviewHandoff": "pending_main_merge"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "63",
+          "name": "토너워시 히알루론산 스킨 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "sourceUrl": "https://cellbn.co.kr/product/%EB%8B%B9%EA%B9%80%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EB%B3%B4%EC%8A%B5%EC%A7%84%EC%A0%95-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%86%A0%EB%84%88-250ml-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%8A%A4%ED%82%A8/63/category/25/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "retail_500ml_and_current_official_250ml_identity_pending"
+        },
+        {
+          "sourceProductId": "227",
+          "name": "글루타치온 백옥 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceUrl": "https://cellbn.co.kr/product/%EC%82%AC%EC%A0%84%EA%B5%AC%EB%A7%A4%ED%95%A0%EC%9D%B8-129-%EB%B0%9C%EC%86%A1-%EA%B3%A0%EC%88%9C%EB%8F%84-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EB%B0%B1%EC%98%A5%EC%95%B0%ED%94%8C-30ml/227/category/25/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "status": "first_delivery_preorder_check_pending"
+        }
+      ],
+      "unconfirmed": [
+        "독립 유통처 브랜드관, 사이트맵 및 나머지 공식 후보별 SKU·용량"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T09:53:37.000Z",
+    "checkedAt": "2026-12-08T11:47:21.000Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+    "mainCommit": "02380dadbe707392be2767723a99e5b246f3e011",
     "newlyMerged": 1,
     "productionVerified": 0,
     "deploymentStatus": "deferred_already_requested_in_slot_and_six_hour_interval",
-    "newPr": 739,
-    "newPrHead": "bd7be5a9d9ed530d031f02de34075d0d7c24a852",
+    "newPr": 742,
+    "newPrHead": "ca10f62c0c672d9120937497ce8fcd003ad39efc",
     "newPrStatus": "open_ci_in_progress",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
@@ -56004,7 +56317,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "0a9839308e80fa813f360fbdf12ffe67937627be",
+    "latestUnpublishedMain": "02380dadbe707392be2767723a99e5b246f3e011",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -56494,69 +56807,42 @@
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "workflowRunId": 48023026215,
+      "commit": "02380dadbe707392be2767723a99e5b246f3e011",
+      "workflowRunId": 48044751572,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "pendingRetailIds": 4,
-      "checkedAt": "2026-12-08T09:53:37.000Z"
+      "pendingRetailIds": 6,
+      "checkedAt": "2026-12-08T11:47:21.000Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-06T16:59:26Z",
-      "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
-      "latestMain": "b6c3be0a2b190b636097012ec4bf96fdd647ddc9",
+      "checkedAt": "2026-12-08T11:47:21.000Z",
+      "operatingBaseline": "0f90284c5e6f1d706629da963cf186972814b820",
+      "latestMain": "02380dadbe707392be2767723a99e5b246f3e011",
       "newerMainRetailIdsNotInOperatingBuild": 6,
       "operatingActiveFormulasMissingFromLatestMain": 0,
-      "previousProductionComparison": {
-        "previousOperatingActiveIdsMissingFromNewDeployment": 152,
-        "priorDetection": "predicted_from_exact_ui_logic_on_both_commits",
-        "representativeSearchCardsObserved": [
-          {
-            "id": "lookup:beplain:43",
-            "name": "비플레인 녹두 약산성 클렌징폼",
-            "volume": "160ml",
-            "previous": "국내 전성분 확인됨",
-            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
-          },
-          {
-            "id": "lookup:aestura:1012",
-            "name": "에스트라 테라크네 수딩크림",
-            "volume": "60ml",
-            "previous": "국내 전성분 확인됨",
-            "operating": "국내 공식 목록 확인 · 전성분 검수 전"
-          }
-        ],
-        "positiveFormulaControl": {
-          "id": "lookup:avca:254",
-          "name": "아브카 멜라프리 비타민 미백 크림",
-          "volume": "100ml",
-          "operating": "국내 전성분 확인됨"
-        },
-        "previousActiveEvidencePresentInGitHistory": true
-      },
-      "method": "새 Vercel 운영 alias 대상 및 이전 운영·최신 main의 활성 전성분/검색 ID를 정확한 SHA로 대조. 운영 카드에서 표시 표본 확인."
+      "method": "운영 alias의 READY 배포와 main ancestry·validate 빌드·검색 및 활성 전성분 ID diff를 대조."
     },
     "latestVercelRequestChecked": {
-      "id": "dpl_5ZXnHSP3GkjUcrLHMAaGbetkLC3C",
-      "requestedAt": "2026-12-06T09:45:26.655Z",
+      "id": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+      "requestedAt": "2026-12-08T08:46:44.767Z",
       "state": "READY",
-      "totalChecked": 8
+      "totalChecked": 15
     },
     "lastProductionGateCheck": {
       "status": "deferred_already_requested_in_slot_and_six_hour_interval",
-      "checkedAt": "2026-12-08T09:53:37.000Z",
+      "checkedAt": "2026-12-08T11:47:21.000Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "verifiedCandidate": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "verifiedCandidateWorkflowRunId": 48023026215,
+      "latestMain": "02380dadbe707392be2767723a99e5b246f3e011",
+      "verifiedCandidate": "02380dadbe707392be2767723a99e5b246f3e011",
+      "verifiedCandidateWorkflowRunId": 48044751572,
       "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
       "requestCreatedThisBatch": false,
-      "pendingRetailIds": 4
+      "pendingRetailIds": 6
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -56754,7 +57040,7 @@
       734
     ],
     "reconciledMergedSearchPrs": [
-      719
+      739
     ],
     "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
@@ -56772,48 +57058,76 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "셀라듀",
-      "셀라딕스",
-      "셀로라바이"
+      "셀리맥스",
+      "셀린저",
+      "셀비엔"
     ],
-    "newCandidates": 2,
+    "recheckedBrands": [
+      "비오투름",
+      "미샤",
+      "미닉"
+    ],
+    "newCandidates": 3,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
+    "reconciledPreviousSearchRegistrations": {
+      "pr": 739,
+      "count": 2
+    },
     "pendingValidation": [
       {
-        "pr": 739,
-        "commit": "bd7be5a9d9ed530d031f02de34075d0d7c24a852",
+        "pr": 742,
+        "commit": "ca10f62c0c672d9120937497ce8fcd003ad39efc",
         "status": "in_progress",
-        "workflowRunId": 48033849327
+        "workflowRunId": 48053063016
       }
     ],
-    "nextBrandKey": "셀리맥스",
-    "blockedSources": [],
+    "nextBrandKey": "셀올로지",
+    "blockedSources": [
+      "셀린저 공식 브랜드관과 K-RAIZE 단품 상세 도구 조회 불가",
+      "셀리맥스·셀비엔 공개 사이트맵 도구 조회 불가",
+      "미샤 에이블샵과 미닉 무신사 기존 403 유지"
+    ],
     "unconfirmedSources": [
-      "셀라듀 판매처 전수 범위",
-      "셀라딕스·셀로라바이 전체 목록 마지막 페이지",
-      "세 브랜드의 사이트맵 추가 범위"
+      "셀리맥스 단일 시점 전체 및 별도 분류",
+      "셀린저 공식 전체와 상세",
+      "셀비엔 후보별 대조 및 독립 유통처"
     ],
     "deployment": {
       "status": "deferred_already_requested_in_slot_and_six_hour_interval",
-      "checkedAt": "2026-12-08T09:53:37.000Z",
+      "checkedAt": "2026-12-08T11:47:21.000Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "verifiedCandidate": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "verifiedCandidateWorkflowRunId": 48023026215,
+      "latestMain": "02380dadbe707392be2767723a99e5b246f3e011",
+      "verifiedCandidate": "02380dadbe707392be2767723a99e5b246f3e011",
+      "verifiedCandidateWorkflowRunId": 48044751572,
       "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
       "requestCreatedThisBatch": false,
-      "pendingRetailIds": 4
+      "pendingRetailIds": 6
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "brandsChecked": 227,
+      "mainCommit": "02380dadbe707392be2767723a99e5b246f3e011",
+      "brandsChecked": 230,
       "brandsFullyCovered": 7,
-      "method": "운영 커밋 이후 최신 main의 검색 신규 4개 ID는 기존 브랜드 세포랩·미샤에 등록되어 대기열에 브랜드 추가 없음."
+      "method": "기존 정규화 대기열에서 최신 main 신규 검색 두 상품이 기존 브랜드 셀라딕스·셀로라바이에 속하는 것을 대조."
     }
-  }
+  },
+  "formulaReviewHandoffs": [
+    {
+      "id": "listed:5ac4eed8de92c29b2be05ef4",
+      "brand": "AHC",
+      "sourceProductId": "8034030180",
+      "volume": "150ml",
+      "sourceUrl": "https://www.coupang.com/vp/products/8034030180",
+      "observedAt": "2026-12-08T11:47:21.000Z",
+      "observation": "같은 이름·용량의 프렙 리셋 클렌징폼에 GS SHOP 공개 고시 색인은 벤자미도프로필베타인, 컬리 공개 고시 색인은 코카미도프로필베타인으로 표시. 표기 오류 또는 버전 차이 가능성이 있어 현행 본품 원문 대조 필요.",
+      "evidenceUrls": [
+        "https://m.gsshop.com/prd/prd.gs?prdid=1088602718",
+        "https://www.kurly.com/goods/1000517033"
+      ]
+    }
+  ]
 }
