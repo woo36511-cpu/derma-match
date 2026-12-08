@@ -4,6 +4,8 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:974cfbc4e0164f94d9014cd4",
+  "listed:692d7235e44272db440544f8",
   "listed:2fb8110a7d98168e803597ee",
   "listed:24b8ad8eb05d84963ede4719",
   "listed:f62774af9a9c25e4b97cf307",
@@ -24,6 +26,8 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
 ]);
 
 test.each([
+  ["listed:974cfbc4e0164f94d9014cd4", "moisturizer", "50g", "https://www.coupang.com/vp/products/6145211823"],
+  ["listed:692d7235e44272db440544f8", "toner", "130ml", "https://www.coupang.com/vp/products/230957534"],
   ["listed:913eeaed9ca885844c33c", "toner", "140ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224712"],
   ["listed:7bf949b9e66fe4caee885", "moisturizer", "50g", "https://www.coupang.com/vp/products/7737785771"],
   ["listed:51e3f0c2ca98ac552d9e0", "serum", "50ml", "https://www.coupang.com/vp/products/8272604638"],
@@ -105,6 +109,22 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each([
+  ["listed:62e14226b7c8dc55f40b2481", "moisturizer", "https://m.cellology.co.kr/product/detail.html?product_no=346&cate_no=24&display_group=1"],
+  ["listed:6a7828d97e9282cf585dea47", "serum", "https://m.cellology.co.kr/product/detail.html?product_no=288&cate_no=24&display_group=1"],
+  ["listed:e33d85e22354bbe6509443e4", "moisturizer", "https://m.cellology.co.kr/product/detail.html?product_no=262&cate_no=24&display_group=1"],
+  ["listed:42824f26f6a2857485ca6c33", "serum", "https://m.cellology.co.kr/product/detail.html?product_no=195&cate_no=24&display_group=1"],
+])("keeps new Cellology listing %s searchable, filter-correct, routine-compatible, and recommendation-ineligible", (id, category, listingUrl) => {
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, category, listingUrl, listingOnly: true, formulaVerified: false });
+  expect(exactRoutineLookupProducts(product.name, category)).toEqual([product]);
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(searchRoutineProducts(product.name, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
