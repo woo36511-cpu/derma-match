@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T03:30:52.391Z",
-  "catalogCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
-  "previousVerifiedFormulaRecords": 342,
+  "updatedAt": "2026-12-08T03:44:19.489Z",
+  "catalogCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+  "previousVerifiedFormulaRecords": 345,
   "lastCheckedLookupId": "listed:cfebdc967bc92493c0d53e25",
   "nextLookupIds": [
     "listed:52c5bda333f7f620d79b0e29",
@@ -24154,11 +24154,11 @@
   ],
   "counts": {
     "searchEligible": 8365,
-    "verifiedInMain": 342,
-    "pendingInMain": 8023,
-    "verifiedLedgerOnly": 6
+    "verifiedInMain": 345,
+    "pendingInMain": 8020,
+    "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
+  "catalogCountCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "lastBatch": {
     "newVerified": 3,
     "newVerifiedLedgerOnly": 3,
@@ -24179,13 +24179,13 @@
     ],
     "outOfScopeLookupIds": [],
     "actualMerge": true,
-    "mergedThisBatch": 4,
-    "publication": "pr_722_merged_pr_726_ci_pending",
+    "mergedThisBatch": 7,
+    "publication": "pr_722_and_pr_726_merged",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/722",
       "https://github.com/woo36511-cpu/derma-match/pull/726"
     ],
-    "remainingPending": 8023,
+    "remainingPending": 8020,
     "nextLookupIds": [
       "listed:52c5bda333f7f620d79b0e29",
       "listed:538695825259ff2e4cbf7e84",
@@ -24215,13 +24215,66 @@
     "ci": {
       "pr": 726,
       "prHead": "affb88a539138103821c39d71d301331461ad405",
-      "status": "queued",
-      "checkedAt": "2026-12-08T03:30:52.391Z"
+      "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+      "status": "completed",
+      "conclusion": "success",
+      "workflowRuns": [
+        {
+          "id": 47979355148,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355382,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355185,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355025,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355192,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355044,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355058,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47979355082,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "checkedAt": "2026-12-08T03:44:19.489Z"
     },
     "publishedVerifiedFromPriorBatch": 4,
-    "pendingPublicationCount": 3
+    "pendingPublicationCount": 0,
+    "publishedCurrentBatch": 3
   },
-  "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
+  "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -29462,7 +29515,7 @@
   },
   "pendingPublication": {
     "pr": 726,
-    "status": "ci_pending",
+    "status": "merged",
     "head": "affb88a539138103821c39d71d301331461ad405",
     "verifiedLookupIds": [
       "listed:f412bfc59c8bc0901f8e837e",
@@ -29470,8 +29523,12 @@
       "listed:cfebdc967bc92493c0d53e25"
     ],
     "productionDeploymentRequested": false,
-    "handedOffToRegisteredBrandAutomation": false,
-    "createdAt": "2026-12-08T03:30:52.391Z"
+    "handedOffToRegisteredBrandAutomation": true,
+    "createdAt": "2026-12-08T03:30:52.391Z",
+    "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+    "mergedAt": "2026-12-08T03:44:19.489Z",
+    "readOnlyReplayRunId": 47979355148,
+    "regressionRunId": 47979355382
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -29568,6 +29625,23 @@
       "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
       "mergedAt": "2026-12-08T03:28:30.486Z",
       "handedOffToRegisteredBrandAutomation": true
+    },
+    {
+      "pr": 726,
+      "status": "merged",
+      "head": "affb88a539138103821c39d71d301331461ad405",
+      "verifiedLookupIds": [
+        "listed:f412bfc59c8bc0901f8e837e",
+        "listed:c7c76ac70457d78fe493c26a",
+        "listed:cfebdc967bc92493c0d53e25"
+      ],
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true,
+      "createdAt": "2026-12-08T03:30:52.391Z",
+      "mergeCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+      "mergedAt": "2026-12-08T03:44:19.489Z",
+      "readOnlyReplayRunId": 47979355148,
+      "regressionRunId": 47979355382
     }
   ]
 }
