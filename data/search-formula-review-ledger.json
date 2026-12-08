@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:52:26.893Z",
+  "updatedAt": "2026-12-08T01:55:15.462Z",
   "catalogCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
   "previousVerifiedFormulaRecords": 338,
   "lastCheckedLookupId": "listed:3c883fe1663d005dbc211445",
@@ -23673,7 +23673,7 @@
   "lastBatch": {
     "newVerified": 2,
     "newVerifiedLedgerOnly": 2,
-    "reused": 5,
+    "reused": 6,
     "unverified": 1,
     "outOfScope": 1,
     "lookupIds": [
@@ -23687,7 +23687,8 @@
       "listed:09afcc0834036dab6aed0500",
       "listed:e4c0a4e19a73dab326b5986c",
       "listed:120274d081f27744b043c0f5",
-      "lookup:bioderma:1257"
+      "lookup:bioderma:1257",
+      "lookup:banobagi:302"
     ],
     "unconfirmedLookupIds": [
       "listed:3c883fe1663d005dbc211445"
@@ -23714,7 +23715,20 @@
       "listed:a9aab40ed5d299ca2f7f9328",
       "listed:c3b452caf07365fba14cb1a2"
     ],
-    "userActionRequired": false
+    "userActionRequired": false,
+    "catalogIdAudit": {
+      "retailUniqueIds": 4136,
+      "hexLengthCounts": {
+        "21": 48,
+        "22": 15,
+        "23": 9,
+        "24": 4064
+      },
+      "outOfSupportedRange": 0,
+      "bridgePr": 676,
+      "experienceConstraintPr": 699,
+      "description": "전체 retail 검색용 고유 ID 형식 점검. 후속 검수 대상 및 완료 수와 별개."
+    }
   },
   "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
@@ -28615,7 +28629,7 @@
       "previous": {
         "pr": 720,
         "head": "a99d5ea7c22df4118cca8fe428b3f04b2464ec2f",
-        "targetCommit": "bbdf85c8",
+        "targetCommit": "bbdf85c8cfbfb8335562bb5cab36c27675b6a028",
         "runId": 47941829799,
         "sourceSnapshotRunId": 47930491108,
         "before": 272,
@@ -28760,7 +28774,22 @@
         "head": "9cb5563312330318b02474d616f710fda464df6f",
         "replayRunId": 47965756445,
         "regressionRunId": 47965756450,
-        "reason": "살사랑 3개 기존 활성 제품의 저장 전성분 및 원장 고시가 일치함을 확인하고 URL·용량·해시를 기존 근거 보존 경로에 등록. 최신 파서에서 본문을 찾지 못한 경우에만 기존 활성 검수를 유지한다."
+        "reason": "살사랑 3개 기존 활성 제품의 저장 전성분 및 원장 고시가 일치함을 확인하고 URL·용량·해시를 기존 근거 보존 경로에 등록. 최신 파서에서 본문을 찾지 못한 경우에만 기존 활성 검수를 유지한다.",
+        "localRetentionVerification": {
+          "retained": [
+            "listed:6fe529bf9c0c46ecad2c29ef",
+            "listed:27aea88ce80ff59ed9f7a743",
+            "listed:20d005cb1e8a190fd238db7b"
+          ],
+          "guardCasesRejected": [
+            "formula_changed",
+            "observed_hash_mismatch",
+            "conflicting_declarations",
+            "prior_hard_identity_mismatch",
+            "volume_mismatch",
+            "newer_archival_hold"
+          ]
+        }
       },
       "sourceRecheck": [
         {
@@ -28771,9 +28800,9 @@
         },
         {
           "id": "lookup:banobagi:302",
-          "evidenceUrl": "https://www.banobagicosmetic.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%95%B0%ED%94%8C/302/",
-          "status": "previous_domestic_review_reused_current_text_unconfirmed",
-          "detail": "기존 국내 SKU 302·30ml·전성분 53개 활성 근거 확인. 현재 공개 조회에서는 고시 원문 출력이 확인되지 않아 별도 대기."
+          "evidenceUrl": "https://banobagicosmetic.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%95%B0%ED%94%8C/302/category/82/display/1/",
+          "status": "reused_current_official_53_ingredient_match",
+          "detail": "동일 공식몰의 SKU 302 카테고리 경로에서 현행 30ml·코스메카코리아 및 책임판매업자 표시를 확인. 기존 53개와 전성분 순서 일치."
         }
       ],
       "verifiedCandidateSourceIds": [
