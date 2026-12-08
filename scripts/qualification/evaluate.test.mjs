@@ -457,3 +457,5 @@ test('merge accepts only reviewed internal fit assessment, not internal substitu
  assert.throws(()=>mergeEvidence({...args,batches:[{[id]:{...row,facts:{...row.facts,fitBand:{...internal,formulaHash:'wrong'}}}}]}),/invalid fact/);
  assert.throws(()=>mergeEvidence({...args,batches:[{[id]:{...row,facts:{...row.facts,facialUse:internal}}}]}),/invalid fact/);
 });
+
+import './holisticReview.test.mjs';

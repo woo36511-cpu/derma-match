@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js';
 import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
+import { holisticReview } from './holisticReview.mjs';
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
@@ -45,7 +46,7 @@ function evidenceItem(e, key, f, hash) {
     Number.isFinite(Date.parse(x.checkedAt)) && typeof x.value !== 'undefined' ? x : null;
 }
 
-export function evaluate({lookupId, listing, formula:f, existing, evidence:e, excluded=false, scopeIssue=null}) {
+export function evaluate({lookupId, listing, formula:f, existing, evidence:e, excluded=false, scopeIssue=null, now=Date.now()}) {
   const base = {lookupId,ruleVersion:RULE_VERSION};
   const stop = (status,gaps,extra={}) => ({...base,status,gaps,...extra});
   if (!listing || !f) return stop('hold',['missing_listing_or_formula']);
@@ -110,6 +111,14 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   // Preserve all earlier unresolved recheck requirements until explicitly resolved.
   if (existing?.catalogAudit?.status==='recheck_hold') {
     gaps.push('existing_recheck_hold_requires_explicit_resolution');
+  }
+  // An independent ordinary-care route needs explicit official target, format and
+  // precautions, not a synthetic fitBand/tolerability claim. It cannot rescue a
+  // prior hold or a special-use, mismatched or high-caution product.
+  if (gaps.length && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
+      ['skinTarget','routineFormat','precautions'].every(k=>get(k))) {
+    const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now});
+    if(holistic.status==='ready_for_review')return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:holistic.draft.hydrationLevel,texture:holistic.draft.texture,careProfile:holistic.draft.careProfile},draft:holistic.draft});
   }
   if (gaps.length) return stop('hold',[...new Set(gaps)],details);
   const category=f.category==='moisturizer'?'cream':f.category;
