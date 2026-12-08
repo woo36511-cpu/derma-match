@@ -40,7 +40,7 @@ test("current source evidence produces an append-only, runtime-eligible proposal
   }
   expect(new Set(result.reviewQueue.map(x=>x.lookupId)).size).toBe(result.reviewQueue.length);
   expect(result.reviewQueue.every(x=>!result.deferred.some(d=>d.lookupId===x.lookupId))).toBe(true);
-  console.log("QUALIFICATION_REVIEW_QUEUE "+JSON.stringify({added:result.added.length,actionable:result.reviewQueue.length,deferred:result.deferred.length,reasons:result.deferred.reduce((a,r)=>(a[r.reason]=(a[r.reason]??0)+1,a),{}),next:result.reviewQueue.filter(x=>x.category!=="sunscreen").sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,20)}));
+  console.log("QUALIFICATION_REVIEW_QUEUE "+JSON.stringify({added:result.added.length,actionable:result.reviewQueue.length,deferred:result.deferred.length,reasons:result.deferred.reduce((a,r)=>{a[r.reason]=(a[r.reason]??0)+1;return a;},{}),next:result.reviewQueue.filter(x=>x.category!=="sunscreen").sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,20)}));
   const output = process.env.QUALIFICATION_PROPOSAL_PATH;
   if(output){
     // Explicit output file outside the checkout. Never overwrite production data.
