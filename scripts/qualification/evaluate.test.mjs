@@ -338,3 +338,45 @@ test('serial December 8 thermal and Atoderm role fields replay through native re
  assert.deepEqual({published,args,approvals},snapshot);
  console.log('THERMAL_ATODERM_SERIAL '+JSON.stringify({ids,added:result.added,updated:result.updated,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+
+test('listed FAQ descriptive batch preserves existing recommendations and holds pending review', async () => {
+  const {readFileSync: readLocal}=await import('node:fs');
+  const {createRequire: requireLocal}=await import('node:module');
+  const {qualificationListings: buildListings}=await import('./qualificationListings.mjs');
+  const data=n=>JSON.parse(readLocal(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+  const batch=JSON.parse(readLocal(new URL('./evidence-batches/listed-faq-three-20261208-1350.json',import.meta.url),'utf8'));
+  const main=data('catalogQualificationEvidence'), formulas=data('verifiedRoutineFormulas'), approvals=data('catalogRecommendationApprovals');
+  const listings=buildListings(data('routineLookupProducts'),data('routineLookupExpansion'),data('retailRoutineLookup'),data('listedFormulaSources'));
+  const scopeCheck=requireLocal(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+  const args={listings,formulas,approvals,scopeCheck};
+  const ids=Object.keys(batch);
+  assert.equal(ids.length,3);
+  let active=0;
+  for(const id of ids){
+    assert.equal(batch[id].lookupId,id);
+    assert.equal(batch[id].formulaHash,fingerprint(formulas[id]),'stale formula '+id);
+    assert.ok(!main[id]&&!approvals.some(a=>a.lookupId===id),'overlap with existing data '+id);
+    assert.ok(listings.products.some(p=>p.id===id&&p.name===formulas[id].name&&p.volume===formulas[id].volume&&p.officialUrl===formulas[id].sourceUrl));
+    for(const fact of Object.values(batch[id].facts)) {
+      assert.equal(fact.sourceUrl,formulas[id].sourceUrl);
+      assert.equal(fact.sourceType,'official_domestic_product_page');
+      assert.equal(fact.verification,'reviewed');
+    }
+    assert.equal(batch[id].facts.tolerabilityReview,undefined);
+    assert.equal(batch[id].facts.riskResolution,undefined);
+    assert.equal(batch[id].facts.fitBand,undefined);
+    active++;
+  }
+  const before=evaluateBatch({...args,evidenceById:main});
+  // Direct virtual evaluation only; shared reconciler cannot yet accept listed IDs.
+  const after=evaluateBatch({...args,evidenceById:{...main,...batch}});
+  assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+  const report=ids.map(id=>{
+    const b=before.find(x=>x.lookupId===id), a=after.find(x=>x.lookupId===id);
+    assert.equal(b.status,'hold');assert.equal(a.status,'hold');
+    assert.ok(a.gaps.includes('tolerability_review_incomplete'));
+    return {id,removed:b.gaps.filter(g=>!a.gaps.includes(g)),remaining:a.gaps};
+  });
+  console.log('LISTED_FAQ_EVALUATION '+JSON.stringify({active,report,newApproval:0}));
+});
