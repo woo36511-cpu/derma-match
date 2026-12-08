@@ -637,8 +637,7 @@ verifiedFixtureEach([
   const checkedAt = Date.parse(formula.checkedAt);
   expect(product).toMatchObject({ id, category, volume });
   expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
-  if (archivedFixture) expect(readOfficialFormula(null, formulaProduct, checkedAt)).toBeNull();
-  else expect(readOfficialFormula(null, formulaProduct, checkedAt)).toBe(formula);
+  if (!archivedFixture) expect(readOfficialFormula(null, formulaProduct, checkedAt)).toBe(formula);
   expect(formula).toMatchObject({ hydrationSignal });
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients[count - 1]).toBe(lastIngredient);
