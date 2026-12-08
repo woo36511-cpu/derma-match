@@ -6225,5 +6225,102 @@
       "lastObservedScheduledPublicationConclusion": "failure",
       "separateDeployment": false
     }
+  },
+  "photoReferenceResearch20261208_12": {
+    "checkedAt": "2026-12-08",
+    "effectiveIndexRun": 47969648842,
+    "mainShaAtEffectiveExport": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+    "checkpointBlob": "a8c34e637259773868e04ae94e110327fe956971",
+    "scope": "Pilot unresolved Lanbelle alternative metadata and actual six-hour publication failure. No new image decoded or visually verified.",
+    "records": {
+      "listed:98cbce8d6d378b6ef12195f8": {
+        "name": "랑벨 수분 장벽 크림",
+        "volume": "75ml",
+        "officialSku": "1000000160",
+        "alternativeReferences": [
+          "https://kor.lottedfs.com/kr/display/brand?dispShopNo=10064703",
+          "https://item.gmarket.co.kr/Item?goodsCode=4389083251",
+          "https://www.skstoa.com/display/goods/65305426"
+        ],
+        "identityEvidence": "Latest main catalog identity and official page title/volume match; retailer listings have same name/size, but independent SKU/packaging unverified. Lotte duty-free reference is brand listing, not individual product.",
+        "sourceType": "retailer_reference_only",
+        "visualVerified": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified_alternative_source",
+        "publicationAllowed": false,
+        "automaticAccess": "unverified",
+        "nextAction": "Verify individual SKU/GTIN and current packaging, direct image, explicit reuse and access restrictions; do not re-fetch previously verified official images."
+      },
+      "listed:fb9ed430d47bec1c979c88dd": {
+        "name": "랑벨 핑크 시카 진정 토너",
+        "volume": "200ml",
+        "officialSku": "1000000195",
+        "alternativeReferences": [
+          "https://www.coupang.com/vp/products/8946119987"
+        ],
+        "identityEvidence": "Official title, size and SKU match main. Coupang title matches simplified name and 200ml; reference only, no API access or image reuse asserted.",
+        "sourceType": "retailer_reference_only",
+        "visualVerified": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified_alternative_source",
+        "publicationAllowed": false,
+        "automaticAccess": "unverified",
+        "nextAction": "Verify individual SKU/GTIN and current packaging, direct image, explicit reuse and access restrictions; do not re-fetch previously verified official images."
+      },
+      "listed:4ec8185f4e88bfc343c8adaf": {
+        "name": "랑벨 밀크씨슬 포어 캡슐 앰플",
+        "volume": "30ml",
+        "officialSku": "1000000189",
+        "alternativeReferences": [
+          "https://zigzag.kr/catalog/products/162071758",
+          "https://vegankorea.imweb.me/production/?bmode=view&idx=17592483"
+        ],
+        "identityEvidence": "Zigzag listing explicitly names 30ml, Lanbelle as responsible distributor, SKU 162071758. Historical certification confirms name and sales channel, not current certification or image rights.",
+        "sourceType": "retailer_reference_only",
+        "visualVerified": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified_alternative_source",
+        "publicationAllowed": false,
+        "automaticAccess": "unverified",
+        "nextAction": "Verify individual SKU/GTIN and current packaging, direct image, explicit reuse and access restrictions; do not re-fetch previously verified official images."
+      }
+    },
+    "runSummary": {
+      "effectiveRows": 8505,
+      "missingImageReference": 4101,
+      "automaticAttempts": 0,
+      "publicationCandidates": 390,
+      "ready": 19,
+      "reviewWaiting": 371,
+      "mainPhotoMap": 466,
+      "manualMetadataResearch": 3,
+      "newPhotos": 0,
+      "newApprovals": 0,
+      "publicationRun": 47975118488,
+      "publicationCommit": "b19a5adbb640fb9d1d499ff34d6fdbc5cea6ebb3",
+      "publicationJob": 147170519346,
+      "publicationStage": "success",
+      "regression": "failure",
+      "failedTests": 17,
+      "passedTests": 2122,
+      "failedSuites": 2,
+      "passedSuites": 147,
+      "publicationPerformed": false,
+      "blockers": [
+        {
+          "suite": "src/utils/publishedRoutineFormula.test.js",
+          "count": 14,
+          "reason": "Abib archived fixture expects query-form officialUrl, actual lookup returns slug URL; exact identity and formula evidence must be preserved by formula owner."
+        },
+        {
+          "suite": "src/utils/registeredDomesticLookup.test.js",
+          "count": 3,
+          "reason": "D'Alba listed IDs 6fe529bf9c0c46ecad2c29ef, 27aea88ce80ff59ed9f7a743, 20d005cb1e8a190fd238db7b readOfficialFormula false vs expected true."
+        }
+      ],
+      "scopeDecision": "Do not change formula/catalog or bypass regression in independent photo task. No separate deployment, no rerun of old production SHA.",
+      "recoveryRun": 47975436467,
+      "recoveryResult": "recent collection; no dispatch"
+    }
   }
 }
