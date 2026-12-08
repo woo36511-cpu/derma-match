@@ -338,3 +338,30 @@ test('serial December 8 thermal and Atoderm role fields replay through native re
  assert.deepEqual({published,args,approvals},snapshot);
  console.log('THERMAL_ATODERM_SERIAL '+JSON.stringify({ids,added:result.added,updated:result.updated,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+
+test('20261205 independent Mediheal vitamin usage evidence remains held', async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,expansion,base,approvals,batch]=await Promise.all(['../../src/data/catalogQualificationEvidence.json','../../src/data/verifiedRoutineFormulas.json','../../src/data/routineLookupExpansion.json','../../src/data/routineLookupProducts.json','../../src/data/catalogRecommendationApprovals.json','./evidence-batches/20261205-1153-mediheal-vitamin.json'].map(read));
+ const id='lookup:mediheal:1031';
+ const listings=qualificationListings(base,expansion);
+ assert.deepEqual(Object.keys(batch),[id]);assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ assert.equal(Object.hasOwn(main,id),false);
+ const snapshot=structuredClone({main,formulas,listings,approvals,batch});
+ const args={main,formulas,listings,batches:[{name:'mediheal-vitamin',rows:batch}]};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.equal(result.approvalEffect,'none');
+ assert.deepEqual(mergeEvidence({main,formulas,listings,fingerprint,batches:[batch]}).evidence,result.evidence);
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(result.evidence),prior=new Map(before.map(x=>[x.lookupId,x]));
+ for(const x of after){if(x.lookupId!==id){assert.deepEqual(x,prior.get(x.lookupId));continue;}assert.equal(x.status,'hold');assert.equal(x.draft,undefined);assert.equal(x.estimates.hydrationLevel,null);assert.equal(x.estimates.sensitivitySafe,false);assert.ok(x.gaps.length<prior.get(id).gaps.length);assert.ok(x.gaps.includes('functional_addon_review'));}
+ const again=reconcileBatches({...args,main:result.evidence});assert.deepEqual(again.added,[]);assert.deepEqual(again.blocked,[]);assert.deepEqual(again.evidence,result.evidence);
+ assert.deepEqual({main,formulas,listings,approvals,batch},snapshot);
+ const summarize=rows=>{const counts={},gaps={};const group=g=>({facialUse:'adult_face_use_unconfirmed',useDirections:'usage_unconfirmed',texture:'texture_fit_unconfirmed',tolerabilityReview:'tolerability_review_incomplete'}[g]||g);for(const x of rows){counts[x.status]=(counts[x.status]||0)+1;for(const g of new Set(x.gaps.map(group)))gaps[g]=(gaps[g]||0)+1;}return {counts,gaps};};
+ console.log('MEDIHEAL_VITAMIN_BATCH '+JSON.stringify({before:summarize(before),after:summarize(after),target:after.filter(x=>x.lookupId===id).map(x=>({id:x.lookupId,gaps:x.gaps}))}));
+});
