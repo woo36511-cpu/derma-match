@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:59:54.824Z",
+  "updatedAt": "2026-12-08T06:12:53.229Z",
   "catalogCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "previousVerifiedFormulaRecords": 345,
   "lastCheckedLookupId": "listed:e662b9d3505c9f8feaf26c8f",
@@ -24389,7 +24389,7 @@
     "outOfScopeLookupIds": [],
     "actualMerge": false,
     "mergedThisBatch": 0,
-    "publication": "pr_730_validation_in_progress",
+    "publication": "pr_730_validation_in_progress_after_preservation_registry_fix",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/730"
     ],
@@ -24422,55 +24422,55 @@
       "initialReplayRunId": 47989538008,
       "initialConclusion": "failure",
       "failure": "listed source officialUrl differed from stable catalog listingUrl",
-      "fixedHead": "d0e0be36eb043ff844e04a06c636d60efba38fa9",
+      "fixedHead": "e1ad46064171511a6d65b9c88188e4b427b9c085",
       "status": "in_progress",
-      "checkedAt": "2026-12-08T05:59:54.824Z",
+      "checkedAt": "2026-12-08T06:12:53.229Z",
       "workflowRuns": [
         {
-          "id": 47997005719,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
+          "id": 47999098346,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
         },
         {
-          "id": 47997005716,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47997005669,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47997005745,
+          "id": 47999098398,
           "name": "Formula publication replay (read only)",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 47997005896,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47997005663,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 47997005738,
+          "id": 47999098383,
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 47997005726,
-          "name": "Product and app regression checks",
+          "id": 47999098349,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47999098574,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47999098446,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47999098477,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47999098515,
+          "name": "Serial evidence three batches verification",
           "status": "completed",
           "conclusion": "success"
         }
@@ -24478,7 +24478,17 @@
       "repairs": [
         "stable listingUrl과 공식 출처 URL을 동일하게 고정",
         "공식 카탈로그 별칭이 기존 listed 전성분을 가리던 experienceLookupId 우선 선택을 정확한 국내 출처·용량 일치 published ID 폴백으로 수정",
-        "전성분 별칭 후보가 없을 때 undefined 접근을 차단하고 회귀 테스트 추가"
+        "전성분 별칭 후보가 없을 때 undefined 접근을 차단하고 회귀 테스트 추가",
+        "읽기 전용 재현에서 파서 미탐지 시 기존 verified listed 7건을 보존하도록 정확한 URL·용량·전성분 해시 등록부에 추가"
+      ],
+      "preservationRegistryLookupIds": [
+        "listed:01fcd9b731680a78c1024194",
+        "listed:09afcc0834036dab6aed0500",
+        "listed:e4c0a4e19a73dab326b5986c",
+        "listed:120274d081f27744b043c0f5",
+        "listed:f412bfc59c8bc0901f8e837e",
+        "listed:c7c76ac70457d78fe493c26a",
+        "listed:cfebdc967bc92493c0d53e25"
       ]
     },
     "publishedVerifiedFromPriorBatch": 0,
@@ -29727,7 +29737,7 @@
   "pendingPublication": {
     "pr": 730,
     "status": "validation_in_progress",
-    "head": "d0e0be36eb043ff844e04a06c636d60efba38fa9",
+    "head": "e1ad46064171511a6d65b9c88188e4b427b9c085",
     "verifiedLookupIds": [
       "listed:52c5bda333f7f620d79b0e29",
       "listed:538695825259ff2e4cbf7e84"
@@ -29737,9 +29747,10 @@
     "createdAt": "2026-12-08T04:53:03.763Z",
     "previousFailedRunId": 47989538008,
     "previousFailureResolvedInHead": "d0e0be36eb043ff844e04a06c636d60efba38fa9",
-    "readOnlyReplayRunId": 47997005745,
-    "regressionRunId": 47997005726,
-    "checkedAt": "2026-12-08T05:59:54.824Z"
+    "readOnlyReplayRunId": 47999098398,
+    "regressionRunId": 47999098346,
+    "checkedAt": "2026-12-08T06:12:53.229Z",
+    "preservationRegistryCommit": "e1ad46064171511a6d65b9c88188e4b427b9c085"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
