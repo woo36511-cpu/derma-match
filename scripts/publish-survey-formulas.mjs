@@ -72,6 +72,7 @@ function hasReviewedRetailerDisclosure(product, saved, review, historicRow) {
   // A later crawler parser miss is not evidence that an exact reviewed formula changed.
   // Retain only the still-active byte-identical record; archive history alone can never reactivate it.
   return ["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(lastHold.failureReason) &&
+    lastHold.retryAction !== "reverify_current_label" &&
     Object.values(historicRow.versions ?? {}).some(version =>
       JSON.stringify(version?.previousVerified) === JSON.stringify(saved));
 }
