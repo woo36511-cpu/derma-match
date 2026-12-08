@@ -57,6 +57,11 @@ test.each([
   ["listed:120274d081f27744b043c0f5", "toner", "200ml", "https://www.shaishaishai.kr/product/%EC%95%8C%EB%A1%9C%EC%97%90-pdrn-%EC%BF%A8%EB%A7%81-%EC%84%B8%EB%B2%94-%ED%86%A0%EB%84%88-200ml/294/category/107/display/1/"],
   ["listed:d63ecb9acc6a9210909ab72d", "cleanser", "150ml", "https://www.shaishaishai.kr/product/%EA%B7%B8%EB%A6%B0%ED%8C%8C%ED%8C%8C%EC%95%BC-ph-%EB%B0%B8%EB%9F%B0%EC%8A%A4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/66/category/109/display/1/"],
   ["listed:5254f278f0c9ba468595d324", "cleanser", "150ml", "https://www.shaishaishai.kr/product/%EA%B7%B8%EB%A6%B0%ED%8C%8C%ED%8C%8C%EC%95%BC-%EB%B0%94%EB%94%94%EC%95%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%95%84%EB%A7%81-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/156/category/109/display/1/"],
+  ["listed:548ef015a95b4bfb9ad30dde", "serum", "40ml", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EB%AA%85%EC%9E%91%EC%97%90%EC%84%BC%EC%8A%A4/16/category/36/display/1/"],
+  ["listed:f72ef20791bc97354638fdf1", "moisturizer", "60ml", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EB%AA%85%EC%9E%91%ED%81%AC%EB%A6%BC/15/category/38/display/1/"],
+  ["listed:43122408a06a9d9ce2cf7266", "cleanser", "150g", "https://www.sulwhasoo.com/product/%EC%9E%90%EC%9D%8C%EC%83%9D%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC/71/"],
+  ["listed:f412bfc59c8bc0901f8e837e", "toner", "150ml", "https://sulwhasoo.com/product/%EC%9E%90%EC%9D%8C%EC%88%98-%ED%8D%BC%ED%8E%99%ED%8C%85-ex/68/"],
+  ["listed:c7c76ac70457d78fe493c26a", "moisturizer", "125ml", "https://sulwhasoo.com/product/%EC%9E%90%EC%9D%8C%EC%9C%A0%EC%95%A1-%ED%8D%BC%ED%8E%99%ED%8C%85-ex/69/"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
