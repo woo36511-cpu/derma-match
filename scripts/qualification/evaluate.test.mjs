@@ -532,4 +532,42 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
  console.log('BOHO_GOODAL_AVENE_SERIAL '+JSON.stringify({changes,approvalEffect:'none'}));
 });
 
+test('serial CKD and Goodal six reviewed rows replay without changing existing decisions',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const name='ckd-goodal-serial-20261209-0750.json',rows=await read('./evidence-batches/'+name),ids=Object.keys(rows).sort();
+ assert.equal(ids.length,6);
+ assert.equal(Object.values(rows).reduce((n,x)=>n+Object.keys(x.facts).length,0),16);
+ const main=structuredClone(published);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ for(const id of ids){
+   const row=rows[id],f=formulas[id];
+   assert.deepEqual(published[id],row);delete main[id];
+   assert.ok(f);assert.equal(row.formulaHash,fingerprint(f));assert.ok(!approvals.some(a=>a.lookupId===id));
+   assert.ok(listings.products.some(p=>p.id===id&&p.name===f.name&&p.volume===f.volume&&p.officialUrl===f.sourceUrl));
+   for(const k of ['texture','fitBand','riskResolution','tolerabilityReview','rinseComfort'])assert.equal(row.facts[k],undefined);
+   for(const fact of Object.values(row.facts)){assert.equal(fact.sourceUrl,f.sourceUrl);assert.equal(fact.verification,'reviewed');}
+ }
+ const args={main,formulas,listings,batches:[{name,rows}]},snapshot=structuredClone({args,approvals,published});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);assert.deepEqual(result.updated,[]);assert.equal(result.approvalEffect,'none');assert.deepEqual(result.evidence,published);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence),targets=new Set(ids);
+ assert.deepEqual(after.filter(x=>!targets.has(x.lookupId)),before.filter(x=>!targets.has(x.lookupId)));
+ const changes=ids.map(id=>{const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
+   assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
+   assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
+   assert.ok(z.gaps.length<a.gaps.length);assert.ok(z.gaps.every(g=>a.gaps.includes(g)));
+   return {id,formulaHash:rows[id].formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps};
+ });
+ const repeat=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({args,approvals,published},snapshot);
+ console.log('CKD_GOODAL_SERIAL '+JSON.stringify({changes,approvalEffect:'none'}));
+});
+
 import './holisticReview.test.mjs';
