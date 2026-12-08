@@ -902,3 +902,19 @@ test("publishes the exact domestic 150ml Avene thermal water disclosure without 
   expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+test("publishes the exact domestic LBB 100ml cleanser formula without recommendation approval", () => {
+  const id = "listed:1710ae0a3c0394b8dbc010e3";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "cleanser", volume: "100ml" });
+  expect(product.officialUrl).toBe(formula.sourceUrl);
+  expect(exactRoutineLookupProducts(`${product.name} 100ml`, "cleanser")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(21);
+  expect(formula.ingredients.at(0)).toBe("정제수");
+  expect(formula.ingredients.at(-1)).toBe("필리핀오렌지전초오일");
+  expect(readOfficialFormula(null, { ...product, volume: "150ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
