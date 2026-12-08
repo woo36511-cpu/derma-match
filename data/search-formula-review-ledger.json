@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:48:21.715Z",
+  "updatedAt": "2026-12-08T00:49:00.594Z",
   "catalogCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
   "previousVerifiedFormulaRecords": 338,
   "lastCheckedLookupId": "listed:5254f278f0c9ba468595d324",
@@ -731,7 +731,9 @@
       "publication": "ledger_only_unconfirmed",
       "reason": "동일 공식몰 SKU의 Ingredients와 상세는 카페인 1.8%, 토닝 부스터 FAQ와 FAQ가 인용한 용기 표시는 1.5%. 현재 출고 처방 미확정.",
       "nextAction": "현행 국내 200ml 본품의 제조번호와 한글 전성분을 함께 보여 주는 용기·단상자 사진 또는 책임판매업자 정정 고시 확인.",
-      "handoffSource": "data/registered-brand-coverage.json"
+      "handoffSource": "data/registered-brand-coverage.json",
+      "alternateEvidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000624600879",
+      "alternateEvidenceObservation": "SSG 국내 판매 고시의 전성분 순서·제조 및 책임판매업자 표기는 공식몰과 대조되지만 카페인 함량과 현행 출고 제조번호는 표시하지 않아 1.5%와 1.8% 차이를 해소하지 못함."
     },
     {
       "id": "listed:d63ecb9acc6a9210909ab72d",
@@ -23193,7 +23195,9 @@
       "publication": "ledger_only_unconfirmed",
       "reason": "동일 공식몰 SKU의 Ingredients와 상세는 카페인 1.8%, 토닝 부스터 FAQ와 FAQ가 인용한 용기 표시는 1.5%. 현재 출고 처방 미확정.",
       "nextAction": "현행 국내 200ml 본품의 제조번호와 한글 전성분을 함께 보여 주는 용기·단상자 사진 또는 책임판매업자 정정 고시 확인.",
-      "handoffSource": "data/registered-brand-coverage.json"
+      "handoffSource": "data/registered-brand-coverage.json",
+      "alternateEvidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000624600879",
+      "alternateEvidenceObservation": "SSG 국내 판매 고시의 전성분 순서·제조 및 책임판매업자 표기는 공식몰과 대조되지만 카페인 함량과 현행 출고 제조번호는 표시하지 않아 1.5%와 1.8% 차이를 해소하지 못함."
     },
     {
       "id": "listed:09afcc0834036dab6aed0500",
@@ -23457,7 +23461,51 @@
         47956961471,
         47956961402
       ],
-      "latestHeadStatus": "workflows_running"
+      "latestHeadStatus": "workflows_running",
+      "lastCheckedAt": "2026-12-08T00:49:00.594Z",
+      "workflowStatuses": [
+        {
+          "id": 47956961689,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47956961531,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47956961465,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 47956961402,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47956961428,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47956961359,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47956961471,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47956961658,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "readOnlyReplayPreparation": "success"
     },
     "remainingPending": 8018,
     "nextLookupIds": [
