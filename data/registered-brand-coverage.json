@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:44:13.619Z",
-  "baseCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+  "updatedAt": "2026-12-08T18:18:09.154Z",
+  "baseCommit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "셀인샷",
+  "nextBrandKey": "셀퓨전씨",
   "counts": {
     "queue": 475,
-    "brandsChecked": 231,
-    "brandsFullyCovered": 7,
-    "newCandidates": 4,
-    "pendingPublication": 10
+    "brandsChecked": 232,
+    "brandsFullyCovered": 8,
+    "newCandidates": 0,
+    "pendingPublication": 3
   },
   "brands": {
     "비오투름": {
@@ -55796,7 +55796,11 @@
           "formulaReviewHandoff": "ready_by_listed_id_after_merge",
           "mergeCommit": "ece32d0d794b2151ef762d7ca2c1b1c7ca5ac591",
           "production": {
-            "status": "pending_production"
+            "status": "deployment_commit_contains_lookup_id_ui_not_rechecked",
+            "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+            "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+            "checkedAt": "2026-12-08T18:18:09.154Z",
+            "uiVerified": false
           }
         }
       ],
@@ -55876,7 +55880,11 @@
           "formulaReviewHandoff": "ready_by_listed_id_after_merge",
           "mergeCommit": "ece32d0d794b2151ef762d7ca2c1b1c7ca5ac591",
           "production": {
-            "status": "pending_production"
+            "status": "deployment_commit_contains_lookup_id_ui_not_rechecked",
+            "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+            "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+            "checkedAt": "2026-12-08T18:18:09.154Z",
+            "uiVerified": false
           }
         }
       ],
@@ -56289,7 +56297,11 @@
           "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
           "formulaReviewHandoff": "ready_by_listed_id_after_merge",
           "production": {
-            "status": "pending_production"
+            "status": "deployment_commit_contains_lookup_id_ui_not_rechecked",
+            "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+            "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+            "checkedAt": "2026-12-08T18:18:09.154Z",
+            "uiVerified": false
           },
           "mergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d"
         },
@@ -56310,7 +56322,11 @@
           "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
           "formulaReviewHandoff": "ready_by_listed_id_after_merge",
           "production": {
-            "status": "pending_production"
+            "status": "deployment_commit_contains_lookup_id_ui_not_rechecked",
+            "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+            "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+            "checkedAt": "2026-12-08T18:18:09.154Z",
+            "uiVerified": false
           },
           "mergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d"
         },
@@ -56331,7 +56347,11 @@
           "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
           "formulaReviewHandoff": "ready_by_listed_id_after_merge",
           "production": {
-            "status": "pending_production"
+            "status": "deployment_commit_contains_lookup_id_ui_not_rechecked",
+            "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+            "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+            "checkedAt": "2026-12-08T18:18:09.154Z",
+            "uiVerified": false
           },
           "mergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d"
         },
@@ -56352,7 +56372,11 @@
           "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
           "formulaReviewHandoff": "ready_by_listed_id_after_merge",
           "production": {
-            "status": "pending_production"
+            "status": "deployment_commit_contains_lookup_id_ui_not_rechecked",
+            "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+            "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+            "checkedAt": "2026-12-08T18:18:09.154Z",
+            "uiVerified": false
           },
           "mergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d"
         }
@@ -56378,22 +56402,82 @@
         "공식 공개 사이트맵 전체 범위",
         "독립 국내 유통처 브랜드관의 마지막 페이지"
       ]
+    },
+    "셀인샷": {
+      "brand": "셀인샷",
+      "aliases": [
+        "CELLINSHOT"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-09",
+      "categories": {
+        "cleanser": "공식 전제품 1~2쪽에서 성인 얼굴용 세안제 본품은 확인되지 않음.",
+        "toner": "EGF 알란테놀 딥 카밍 토너를 기존 lookup:cellinshot:591과 대조해 동일 항목으로 확인.",
+        "serum": "보툴샷100·보툴샷700·무막스템샷·트라넥 글루타샷·EGF 알란테놀 리페어 앰플을 기존 검색 카탈로그와 대조. 최근 main의 lookup:cellinshot:21, :23, :111을 포함해 새 누락 없음.",
+        "moisturizer": "EGF 알란테놀 리페어 크림·20ml 트래블 에디션·바이올렛 PDRN 캘러스 크림을 기존 검색 카탈로그와 대조해 새 누락 없음."
+      },
+      "sources": [
+        {
+          "url": "https://cellinshot.com/product/list.html?cate_no=24",
+          "status": "official_all_products_page_checked",
+          "listedProductsObserved": 16,
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://cellinshot.com/product/list.html?cate_no=24&page=2",
+          "status": "official_all_products_last_page_checked",
+          "listedProductsObserved": 1,
+          "lastCheckedPage": 2,
+          "lastPageConfirmed": true
+        }
+      ],
+      "candidates": [],
+      "currentCatalogMatches": [
+        "lookup:cellinshot:21",
+        "lookup:cellinshot:23",
+        "lookup:cellinshot:111",
+        "lookup:cellinshot:24",
+        "lookup:cellinshot:266",
+        "lookup:cellinshot:271",
+        "lookup:cellinshot:487",
+        "lookup:cellinshot:49",
+        "lookup:cellinshot:591",
+        "listed:7ad3ec3611b11b1474e77c01",
+        "listed:20b0f99ca61a9dc375deca8a"
+      ],
+      "comparisonPending": [
+        {
+          "id": "lookup:cellinshot:150",
+          "name": "셀인샷 무막스템 아줄렌 크림",
+          "status": "not_listed_in_current_official_all_products_discontinuation_unconfirmed",
+          "checkedAt": "2026-12-09",
+          "nextAction": "현재 공식 전제품 목록 부재만으로 단종 처리하지 않고 공식 단종 고지 또는 국내 판매 상세를 다음 재검토에서 확인"
+        }
+      ],
+      "exclusions": [
+        "1+1·세트 기획",
+        "선세럼·선스틱",
+        "쇼핑백",
+        "아이크림·디바이스 세트"
+      ],
+      "unconfirmed": []
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T13:44:13.619Z",
+    "checkedAt": "2026-12-08T18:18:09.154Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-    "newlyMerged": 1,
+    "mainCommit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_minimum_six_hour_interval",
+    "deploymentStatus": "deferred_existing_request_in_current_slot_and_minimum_six_hour_interval",
     "newPr": 750,
     "newPrHead": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
     "newPrStatus": "merged_main_ci_success",
     "newlySubmitted": true,
-    "latestReadyProductionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-    "latestReadyProductionAt": "2026-12-08T08:47:23.588Z",
+    "latestReadyProductionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+    "latestReadyProductionAt": "2026-12-08T15:14:12.259Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -56407,7 +56491,7 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
+    "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
     "productionVerifiedAt": "2026-12-08T08:50:19.000Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8506,
@@ -56418,57 +56502,34 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 10,
+    "nextProductionPending": 3,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+    "productionDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
     "latestProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-08T08:46:44.767Z",
-      "createdAt": "2026-12-08T08:46:44.767Z",
+      "status": "ready_alias_verified_ui_not_rechecked_this_round",
+      "requestedAt": "2026-12-08T15:13:36.349Z",
+      "createdAt": "2026-12-08T15:13:36.349Z",
       "target": "production",
-      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
-      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+      "sha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-08T07:15:00.000Z",
-      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "mainWorkflowRunId": 48014224256,
+      "slotStartedAt": "2026-12-08T13:15:00.000Z",
+      "nextEligibleAt": "2026-12-08T21:13:36.349Z",
       "alias": "dearsince.vercel.app",
-      "createdByThisRound": true,
-      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
-      "readyAt": "2026-12-08T08:47:23.588Z",
-      "checkedAt": "2026-12-08T08:50:19.000Z",
-      "representativeSearchSamples": [
-        {
-          "id": "listed:6755066c6498c2ad901fce1c",
-          "name": "세바메드 클리어페이스 젠틀 스크럽",
-          "volume": "150ml",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:be4e889e96d3cab970899f91",
-          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
-          "volume": "50g",
-          "status": "search_and_add_button_visible"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 2,
-      "representativeFormulaDisplaySample": {
-        "id": "listed:52c5bda333f7f620d79b0e29",
-        "name": "설화수 진설수",
-        "volume": "150ml",
-        "display": "국내 전성분 확인됨"
-      }
+      "checkedAt": "2026-12-08T18:18:09.154Z",
+      "createdByThisRound": false,
+      "productionSearchVerifiedThisRun": 0
     },
-    "nextProductionEligibleAt": "2026-12-08T14:46:44.767Z",
+    "nextProductionEligibleAt": "2026-12-08T21:13:36.349Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
-    "aliasCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-    "aliasCheckedAt": "2026-12-08T13:23:27.567Z",
+    "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+    "aliasCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+    "aliasCheckedAt": "2026-12-08T18:18:09.154Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -56495,7 +56556,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+    "latestUnpublishedMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -56985,42 +57046,48 @@
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "workflowRunId": 48071593240,
+      "commit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "workflowRunId": 48121306840,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "pendingRetailIds": 10,
-      "checkedAt": "2026-12-08T13:44:13.619Z"
+      "pendingRetailIds": 3,
+      "checkedAt": "2026-12-08T18:18:09.154Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-08T13:44:13.619Z",
-      "operatingBaseline": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "newerMainRetailIdsNotInOperatingBuild": 10,
+      "checkedAt": "2026-12-08T18:18:09.154Z",
+      "operatingBaseline": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "latestMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "newerMainRetailIdsNotInOperatingBuild": 3,
+      "addedLookupIds": [
+        "lookup:cellinshot:21",
+        "lookup:cellinshot:23",
+        "lookup:cellinshot:111"
+      ],
       "operatingActiveFormulasMissingFromLatestMain": 0,
-      "method": "운영 alias READY 배포와 최신 main의 검증 성공 실행 및 검색 ID 차이를 대조."
+      "method": "운영 alias READY 배포와 최신 main의 검색 ID 집합 및 성공한 main 회귀 실행을 대조."
     },
     "latestVercelRequestChecked": {
-      "id": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
-      "requestedAt": "2026-12-08T08:46:44.767Z",
+      "id": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "requestedAt": "2026-12-08T15:13:36.349Z",
       "state": "READY",
-      "totalChecked": 15
+      "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T13:44:13.619Z",
+      "status": "deferred_existing_request_in_current_slot_and_minimum_six_hour_interval",
+      "checkedAt": "2026-12-08T18:18:09.154Z",
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
-      "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "verifiedCandidate": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "verifiedCandidateWorkflowRunId": 48071593240,
-      "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
-      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "latestMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "verifiedCandidate": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "verifiedCandidateWorkflowRunId": 48121306840,
+      "lastProductionRequestAt": "2026-12-08T15:13:36.349Z",
+      "slotStartedAt": "2026-12-08T13:15:00.000Z",
+      "nextEligibleAt": "2026-12-08T21:13:36.349Z",
       "requestCreatedThisBatch": false,
-      "pendingRetailIds": 10
+      "pendingRetailIds": 3
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -57220,7 +57287,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 4,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -57236,50 +57303,41 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "셀올로지"
+      "셀인샷"
     ],
     "recheckedBrands": [],
-    "newCandidates": 4,
-    "mainSearchRegistered": 4,
+    "newCandidates": 0,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
     "pendingValidation": [],
-    "nextBrandKey": "셀인샷",
+    "nextBrandKey": "셀퓨전씨",
     "blockedSources": [],
     "unconfirmedSources": [
-      "셀올로지 공식 공개 사이트맵 전체",
-      "독립 국내 유통처 브랜드관의 마지막 페이지"
+      "기존 lookup:cellinshot:150의 현재 공식 전제품 목록 부재는 단종 근거로 부족"
     ],
     "deployment": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T13:44:13.619Z",
+      "status": "deferred_existing_request_in_current_slot_and_minimum_six_hour_interval",
+      "checkedAt": "2026-12-08T18:18:09.154Z",
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
-      "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "verifiedCandidate": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "verifiedCandidateWorkflowRunId": 48071593240,
-      "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
-      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "latestMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "verifiedCandidate": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "verifiedCandidateWorkflowRunId": 48121306840,
+      "lastProductionRequestAt": "2026-12-08T15:13:36.349Z",
+      "slotStartedAt": "2026-12-08T13:15:00.000Z",
+      "nextEligibleAt": "2026-12-08T21:13:36.349Z",
       "requestCreatedThisBatch": false,
-      "pendingRetailIds": 10
+      "pendingRetailIds": 3
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-      "brandsChecked": 231,
-      "brandsFullyCovered": 7,
-      "method": "기존 정규화 대기열에서 셀올로지 공식 전제품 1~2쪽 마지막 페이지까지 대조하고 다음 브랜드로 진행."
+      "mainCommit": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+      "brandsChecked": 232,
+      "brandsFullyCovered": 8,
+      "method": "셀인샷 공식 전제품 1~2쪽의 실제 마지막 페이지까지 세안제·토너·세럼·크림 범위를 대조하고 다음 브랜드로 진행."
     },
-    "validatedMerged": [
-      {
-        "pr": 750,
-        "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
-        "mergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
-        "prWorkflowRunId": 48069353239,
-        "mainWorkflowRunId": 48071593240,
-        "status": "success"
-      }
-    ]
+    "validatedMerged": []
   },
   "formulaReviewHandoffs": [
     {
