@@ -4,6 +4,10 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:01fcd9b731680a78c1024194",
+  "listed:09afcc0834036dab6aed0500",
+  "listed:e4c0a4e19a73dab326b5986c",
+  "listed:120274d081f27744b043c0f5",
   "listed:6fe529bf9c0c46ecad2c29ef",
   "listed:27aea88ce80ff59ed9f7a743",
   "listed:20d005cb1e8a190fd238db7b",
