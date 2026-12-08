@@ -134,6 +134,22 @@ test.each([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
+test.each([
+  ["lookup:cellinshot:21", "셀인샷 보툴샷100", "50ml", "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7100/21/category/24/display/1/"],
+  ["lookup:cellinshot:23", "셀인샷 보툴샷700", "30ml", "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7700/23/category/24/display/1/"],
+  ["lookup:cellinshot:111", "셀인샷 무막스템샷", "30ml", "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%AC%B4%EB%A7%89%EC%8A%A4%ED%85%9C%EC%83%B7/111/category/24/display/1/"],
+])("keeps new Cellinshot product %s searchable, routine-compatible, and recommendation-ineligible", (id, name, volume, officialUrl) => {
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, name, volume, officialUrl, category: "serum", listingOnly: true, formulaVerified: false });
+  expect(product.image).toMatch(/^https:\/\/ecimg\.cafe24img\.com\//);
+  expect(exactRoutineLookupProducts(`${name} ${volume}`, "serum")).toEqual([product]);
+  expect(searchRoutineProducts(name, 12, false, ["serum"]).matches).toContain(product);
+  expect(searchRoutineProducts(name, 12, false, ["toner"]).matches).not.toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("keeps an exact listed formula visible when an official catalog alias owns experience history", () => {
   const product = getRoutineLookupProduct("listed:01fcd9b731680a78c1024194");
   expect(readOfficialFormula(null, { ...product, experienceLookupId: "lookup:synthetic:142" })).not.toBeNull();
