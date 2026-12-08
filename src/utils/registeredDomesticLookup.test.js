@@ -4,6 +4,7 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:47ae9d8b79bf3f5a9d25ead2",
   "listed:974cfbc4e0164f94d9014cd4",
   "listed:692d7235e44272db440544f8",
   "listed:2fb8110a7d98168e803597ee",
@@ -26,6 +27,7 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
 ]);
 
 test.each([
+  ["listed:47ae9d8b79bf3f5a9d25ead2", "cleanser", "150ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247841"],
   ["listed:974cfbc4e0164f94d9014cd4", "moisturizer", "50g", "https://www.coupang.com/vp/products/6145211823"],
   ["listed:692d7235e44272db440544f8", "toner", "130ml", "https://www.coupang.com/vp/products/230957534"],
   ["listed:913eeaed9ca885844c33c", "toner", "140ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224712"],
