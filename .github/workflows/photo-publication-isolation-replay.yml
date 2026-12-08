@@ -1,0 +1,39 @@
+name: Photo-only publication replay (read only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-catalog-publication.yml'
+      - '.github/workflows/photo-publication-isolation-replay.yml'
+      - 'scripts/select-publication-lane*'
+      - 'scripts/*publication*.sh'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: npm ci
+      - run: node --test scripts/select-publication-lane.test.cjs
+      - run: bash scripts/pin-publication-photo-evidence.sh
+      - name: Restage actual approved photos and run full regression on unchanged catalog
+        env:
+          CATALOG_PREPARED: 'false'
+        run: node scripts/select-publication-lane.cjs
+      - name: Verify no catalog changes and record exact photo-only diff
+        run: |
+          git diff --exit-code -- src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json src/data/formulaRecheckArchive.json
+          git diff --stat
+          git diff -- src/data/officialProductPhotos.json src/data/productPhotoSources.json
