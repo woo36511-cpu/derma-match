@@ -484,3 +484,38 @@ test('serial Avene control hydration role integration preserves every other eval
  assert.deepEqual({args,approvals,published},snapshot);
  console.log('AVENE_CONTROL_SERIAL_INTEGRATION '+JSON.stringify({id,formulaHash:row.formulaHash,before:a.gaps,after:z.gaps,approvalEffect:'none'}));
 });
+
+
+test('independent Goodal usage evidence leaves special pack cleanser held and other slots unchanged',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const name='goodal-cleanser-20261209-0350.json',rows=await read('./evidence-batches/'+name),id='listed:2fb8110a7d98168e803597ee',row=rows[id];
+ assert.deepEqual(Object.keys(rows),[id]);assert.deepEqual(Object.keys(row.facts).sort(),['facialUse','role','useDirections']);
+ const supplemental=await read('./supplemental-observations/20261209-0350-four-slot.json');
+ assert.equal(supplemental.scope,'research_only_not_evaluator_facts');
+ for(const item of supplemental.records){assert.equal(item.formulaHash,fingerprint(formulas[item.lookupId]));assert.ok(!main[item.lookupId]);}
+ const f=formulas[id];assert.ok(f);assert.equal(fingerprint(f),row.formulaHash);assert.equal(f.volume,'160ml');
+ assert.ok(!main[id]);assert.ok(!approvals.some(p=>p.lookupId===id));
+ const listings=qualificationListings(base,expansion,retail,sources);
+ assert.ok(listings.products.some(p=>p.id===id&&p.name===f.name&&p.volume===f.volume&&p.officialUrl===f.sourceUrl));
+ const args={main,formulas,listings,batches:[{name,rows}]},snapshot=structuredClone({args,approvals});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.deepEqual(result.updated,[]);assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence),a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
+ assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
+ assert.ok(z.gaps.includes('post_rinse_comfort_unconfirmed'));assert.ok(z.gaps.includes('tolerability_review_incomplete'));
+ assert.ok(z.gaps.length<a.gaps.length);
+ const replay=reconcileBatches({...args,main:result.evidence});assert.deepEqual(replay.blocked,[]);assert.deepEqual(replay.added,[]);assert.deepEqual(replay.updated,[]);assert.deepEqual(replay.evidence,result.evidence);
+ assert.deepEqual({args,approvals},snapshot);
+ const counts=before.reduce((out,x)=>(out[x.status]=(out[x.status]??0)+1,out),{});
+ const gaps=before.reduce((out,x)=>{for(const g of x.gaps)out[g]=(out[g]??0)+1;return out;},{});
+ console.log('GOODAL_INDEPENDENT_BATCH '+JSON.stringify({id,formulaHash:row.formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps,counts,gaps,approvalEffect:'none'}));
+});
