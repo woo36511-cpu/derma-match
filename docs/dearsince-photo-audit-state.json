@@ -6322,5 +6322,91 @@
       "recoveryRun": 47975436467,
       "recoveryResult": "recent collection; no dispatch"
     }
+  },
+  "photoReferenceResearch20261208_13": {
+    "checkedAt": "2026-12-08T13:19:32+09:00",
+    "mainObserved": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+    "collectionRun": 47980271014,
+    "checkpointCommit": "7a42350b7386b451b2cafdcbd35d5163c4c0a393",
+    "report": {
+      "effectiveRows": 8505,
+      "missingImageReference": 4101,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "readyCount": 19,
+      "reviewQueueCount": 371,
+      "missingWithoutRegisteredSource": 3586,
+      "sourceGapBrands": 424,
+      "attempted": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "sourceDiscoveryPlanRows": 12,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "officialPhotoMapCount": 466
+    },
+    "publication": {
+      "run": 47975118488,
+      "conclusion": "failure",
+      "failedStep": "Regression and production build",
+      "operationalDisplay": "unverified",
+      "separateDeployment": false
+    },
+    "pilotSummary": {
+      "total": 16,
+      "visualMatchReferenceOnly": 14,
+      "officialSourceNeeded": 1,
+      "skuVariantHold": 1
+    },
+    "records": {
+      "listed:8f0fe71f510aea63f4bbb5": {
+        "name": "보나쥬르 유자 비타 스킨 부스터",
+        "volume": "100ml",
+        "sku": "766",
+        "sourceType": "official",
+        "sourceUrl": "https://www.bonajour.com/product/detail.html?product_no=766",
+        "verifiedReference": "https://bonajour.com/product/유자-비타-스킨-부스터-100ml/766/",
+        "identityConfirmed": true,
+        "rightsPolicyUrl": "https://www.bonajour.com/member/agreement.html",
+        "rightsStatus": "prior_permission_required_for_commercial_reuse_article22",
+        "robots": "unverified_reader_unavailable",
+        "imageVisual": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted same SKU asset; do not use restricted mall image."
+      },
+      "listed:b135e67488e399b15899c03c": {
+        "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+        "volume": "30ml",
+        "sku": "857",
+        "sourceType": "official",
+        "sourceUrl": "https://m.fation.co.kr/product/detail.html?product_no=857",
+        "identityConfirmed": true,
+        "offer": "30ml main serum with 5ml cream gift; offer alone does not establish visual suitability",
+        "rightsPolicyUrl": "https://www.fation.co.kr/member/agreement.html",
+        "rightsStatus": "commercial_reuse_restriction_article22",
+        "manufacturerReference": "https://www.dapharm.com/ko/brand/product/NNTMS30",
+        "manufacturerProductCode": "NNTMS30",
+        "manufacturerImageLink": "https://www.dapharm.com/common/images/brand/256dc16a1bcf433a8952b9fffa7ce202.png",
+        "imageVisual": "unverified_direct_reader_unavailable",
+        "manufacturerImageReuse": "unverified",
+        "robots": "unverified_reader_unavailable",
+        "publicationAllowed": false,
+        "nextAction": "Check permitted independent source or manufacturer reference image without bypass; visual match required."
+      },
+      "listed:ba4f8a54bb821b1c3a0a917d": {
+        "name": "로지컬리스킨 A.C 타겟 크림 (좁쌀스팟크림)",
+        "volume": "30ml",
+        "sku": "52",
+        "sourceType": "official_candidate_from_catalog",
+        "sourceUrl": "https://logicallyskin.com/product/detail.html?product_no=52",
+        "identityConfirmed": false,
+        "reason": "Product and robots URLs unavailable in current web reader; no evidence of actual HTTP denial inferred.",
+        "imageVisual": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Retry through ordinary permitted public source or independent seller."
+      }
+    },
+    "newDirectVerified": 0,
+    "newPublicationApproved": 0,
+    "notes": "Reference-only research; no automatic access allowlist additions; no candidate approval or product mutation. Existing same-item offer review already implemented; mixed gift offer requires separate actual image review."
   }
 }
