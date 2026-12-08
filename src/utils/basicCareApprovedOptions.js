@@ -1,3 +1,4 @@
+import {matchesBasicCareCaution,matchesBasicCareSupport} from "./basicCareIngredientContext";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
@@ -7,6 +8,8 @@ import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
 import base from "../data/routineLookupProducts.json";
 import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
@@ -27,7 +30,21 @@ export function availableBasicCareSlots(records=registry.records){
 const caution=/향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|에탄올|변성알코올|alcohol denat|레티놀|레티날|retinoid|retinol|retinal|살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|벤조일퍼옥사이드|트라넥사믹|알파-알부틴|아스코빅애씨드|멘톨|캄파|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질).*(?:오일|oil)/iu;
 const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
 const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이드로제네이티드폴리\(C6-14올레핀\)|카프릴릭\/카프릭트라이글리세라이드|해바라기씨오일|하이드로제네이티드식물성오일|세테아릴알코올|스쿠알란|미네랄오일)$/u;
-const currentListings=qualificationListings(base,expansion);
+// Shared formula-only preflight: keep exact runtime rules, and do not infer
+// approval from a null result. Identity, related holds and user gates are separate.
+export function basicCareFormulaBlocker(formula,slot){
+ if(!Array.isArray(formula?.ingredients)||formula.ingredients.some(x=>typeof x!=="string"||!x.trim()))return "formula_ingredients_invalid";
+ if(formula.ingredients.some(x=>matchesBasicCareCaution(x,caution)))return "ingredient_caution";
+ if(slot==="cream"){
+  if(formula.hydrationSignal!==true)return "hydration_formula_support_missing";
+  if(!formula.ingredients.some(x=>matchesBasicCareSupport(x,humectant)))return "humectant_support_missing";
+  if(!formula.ingredients.some(x=>matchesBasicCareSupport(x,emollient)))return "emollient_support_missing";
+ }
+ return null;
+}
+// Use the same verified domestic listed bridge as the strict evaluator. Never infer a listing from a formula.
+export const getBasicCareQualificationListings=()=>qualificationListings(base,expansion,retail,listedSources);
+const currentListings=getBasicCareQualificationListings();
 // Date-only reviewer records refer to the domestic (KST) calendar day.
 const parseReviewDate=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
 const validDate=(x,now)=>Number.isFinite(parseReviewDate(x)) && parseReviewDate(x)<=now && now-parseReviewDate(x)<=90*86400000;
@@ -80,9 +97,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    f.category!==formulaCategoryForSlot(slot)||p.category!==f.category||p.name!==f.name||r.name!==f.name||
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
    resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
-   !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
-   f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
-   (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||(e&&(e.lookupId!==id||e.formulaHash!==r.formulaHash)) )continue;
+   !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||basicCareFormulaBlocker(f,slot)!==null||(e&&(e.lookupId!==id||e.formulaHash!==r.formulaHash)) )continue;
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;

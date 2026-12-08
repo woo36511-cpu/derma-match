@@ -1,3 +1,4 @@
+import {matchesBasicCareCaution,matchesBasicCareSupport} from "./basicCareIngredientContext";
 // Four-slot initial policy: adult dry basic care only. Unknown measures stay unknown.
 export const basicCareScopeBySlot=Object.freeze({
  cream:"general_adult_dry_basic_moisturizing_only",
@@ -30,19 +31,19 @@ export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions}
  if(!["cleanser","toner","serum"].includes(slot))return null;
  if(formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length)return "formula_or_category_invalid";
  if(ordinaryNameExclusion.test(formula.name))return "special_use_name";
- if(formula.ingredients.some(x=>cautionSignal.test(x)))return "ingredient_caution";
+ if(formula.ingredients.some(x=>matchesBasicCareCaution(x,cautionSignal)))return "ingredient_caution";
  const o=evidence?.observations??{};
  const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
  if(specialClaim.test(claims))return "special_use_claim";
  if(slot==="cleanser"){
-  const milk=/클렌징\\s*밀크|cleansing\\s*milk/iu.test(formula.name);
-  if((alternateCleanser.test(formula.name)&&!milk)||(milk&&/클렌징\\s*오일|미셀라|클렌징\\s*워터|리무버|cleansing\\s*(oil|water)|micellar/iu.test(formula.name)))return "cleanser_format_outside_policy";
-  if(!milk&&!/폼|거품|foam|젤|gel/iu.test(formula.name))return "cleanser_format_outside_policy";
-  if(!formula.ingredients.some(x=>rinseSurfactant.test(x)))return "rinse_surfactant_not_confirmed";
+  const milk=/클렌징\s*밀크|cleansing\s*milk/iu.test(formula.name);
+  if((alternateCleanser.test(formula.name)&&!milk)||(milk&&/클렌징\s*오일|미셀라|클렌징\s*워터|리무버|cleansing\s*(oil|water)|micellar/iu.test(formula.name)))return "cleanser_format_outside_policy";
+  if(/\bH2O\b/iu.test(formula.name))return "cleanser_format_outside_policy";
+  if(!formula.ingredients.some(x=>matchesBasicCareSupport(x,rinseSurfactant)))return "rinse_surfactant_not_confirmed";
   if(typeof directions==="string"&&directions.trim()&&noRinse.test(directions))return "no_rinse_use";
-  if(milk&&/1차\\s*세안\\s*(?:전용|후)|2차\\s*세안\\s*(?:필수|권장)|follow\\s*with\\s*a\\s*second/iu.test(claims))return "second_cleanse_required";
+  if(milk&&/1차\s*세안\s*(?:전용|후)|2차\s*세안\s*(?:필수|권장)|follow\s*with\s*a\s*second/iu.test(claims))return "second_cleanse_required";
  }else{
-  if(formula.hydrationSignal!==true||!formula.ingredients.some(x=>humectant.test(cleanIngredient(x))))return "hydration_formula_support_missing";
+  if(formula.hydrationSignal!==true||!formula.ingredients.some(x=>matchesBasicCareSupport(cleanIngredient(x),humectant)))return "hydration_formula_support_missing";
   if(typeof directions==="string"&&directions.trim()&&directionsRinse.test(directions))return "rinse_off_not_leave_on";
  }
  return null;
@@ -55,13 +56,13 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
  if(!review||review.formulaHash!==record.formulaHash||!validDate(review.reviewedAt,now)||
   review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||
   formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length||
-  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>cautionSignal.test(x)))return false;
+  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>matchesBasicCareCaution(x,cautionSignal)))return false;
  const o=evidence?.observations??{};
  const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
  if(specialClaim.test(claims))return false;
  if(slot==="cleanser"){
   if(!["foam","gel","milk"].includes(review.format)||review.rinseOff!==true||
-    !directionsWater.test(directions)||!directionsRinse.test(directions)||noRinse.test(directions)||!formula.ingredients.some(x=>rinseSurfactant.test(x)))return false;
+    !directionsWater.test(directions)||!directionsRinse.test(directions)||noRinse.test(directions)||!formula.ingredients.some(x=>matchesBasicCareSupport(x,rinseSurfactant)))return false;
   if(review.format==="milk"){
    const proof=review.standaloneEvidence;
    // A reviewed water-rinse milk is not automatically an oil, remover, or no-rinse cleanser.
@@ -73,8 +74,19 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
     !/1차\s*세안\s*(?:전용|후)|2차\s*세안\s*(?:필수|권장)|follow\s*with\s*a\s*second/iu.test(claims);
   }
   if(alternateCleanser.test(formula.name))return false;
-  return review.format==="foam"?/폼|거품|foam/iu.test(formula.name):/젤|gel/iu.test(formula.name);
+  const expected=review.format==="foam"?/폼|거품|foam/iu:/젤|gel/iu;
+  const other=review.format==="foam"?/젤|gel/iu:/폼|거품|foam/iu;
+  if(expected.test(formula.name))return true;
+  if(other.test(formula.name))return false;
+  // An ordinary generic cleanser can use explicit same-SKU manufacturer
+  // format evidence; its name alone is not evidence. All rinse/safety gates above remain.
+  const proof=review.formatEvidence;
+  return review.lookupId===record.lookupId&&review.sourceUrl===formula.sourceUrl&&
+   proof?.sourceUrl===formula.sourceUrl&&proof?.formulaHash===record.formulaHash&&
+   proof?.sourceType==="official_domestic_product_page"&&proof?.verification==="reviewed"&&
+   proof?.value===review.format&&validDate(proof?.checkedAt,now)&&
+   typeof proof?.quote==="string"&&expected.test(proof.quote)&&!other.test(proof.quote);
  }
  return review.format==="leave_on"&&review.rinseOff===false&&typeof directions==="string"&&directions.trim().length>0&&
-  !directionsRinse.test(directions)&&formula.hydrationSignal===true&&formula.ingredients.some(x=>humectant.test(cleanIngredient(x)));
+  !directionsRinse.test(directions)&&formula.hydrationSignal===true&&formula.ingredients.some(x=>matchesBasicCareSupport(cleanIngredient(x),humectant));
 }

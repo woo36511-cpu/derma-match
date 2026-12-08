@@ -14,8 +14,9 @@ import {products} from "../data/products";
 import {getProductById} from "./productCatalog";
 import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLookup";
 import {expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
-import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
+import {selectReviewedBasicCare,basicCareFormulaBlocker} from "./basicCareApprovedOptions";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
+import {relatedBasicCareApprovalConflict} from "./relatedBasicCareApprovalConflict";
 
 const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
 const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
@@ -42,17 +43,37 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
  // Report actual resolver-filtered candidates, not another name-based catalog estimate.
  const knownBlockers={};
+ const relatedBlocker=(id,f)=>relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:getRoutineLookupProduct(id),approvals,formulas});
  for(const x of result.needsEvidence){
   const id=x.lookupId,f=formulas[id],e=evidence[id];
   const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash:await fingerprint(f),evidence:e,alternate:alternateEvidence[id],now});
-  const reason=expandedBasicCareKnownBlocker({slot:x.category,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
+  const slot=x.category==="moisturizer"?"cream":x.category;
+  const reason=relatedBlocker(id,f)??basicCareFormulaBlocker(f,slot)??expandedBasicCareKnownBlocker({slot,formula:f,evidence:{...e,facts:resolved.facts,observations:resolved.observations},directions:resolved.facts.useDirections?.value});
   if(reason)knownBlockers[id]=reason;
  }
  const groups=buildPriorityQueue(result,formulas,12,knownBlockers);
  expect(groups.every(g=>g.pending===g.actionable+g.deferredCount&&g.next.every(x=>!knownBlockers[x.lookupId]))).toBe(true);
+ const creams=groups.find(g=>g.category==="moisturizer");
+ expect(creams.deferred.every(x=>knownBlockers[x.lookupId]===x.reason)).toBe(true);
+ expect(creams.next.every(x=>basicCareFormulaBlocker(formulas[x.lookupId],"cream")===null&&!relatedBlocker(x.lookupId,formulas[x.lookupId]))).toBe(true);
+ // The actual 500ml SKU must not jump the queue past its held 200ml sibling.
+ const relatedId="lookup:bioderma:1301";
+ const relatedReason=relatedBlocker(relatedId,formulas[relatedId]);
+ const expectedRelatedReason=result.needsEvidence.some(x=>x.lookupId===relatedId)&&relatedReason?relatedReason:undefined;
+ expect(creams.deferred.find(x=>x.lookupId===relatedId)?.reason).toBe(expectedRelatedReason);
+ expect(Boolean(expectedRelatedReason&&creams.next.some(x=>x.lookupId===relatedId))).toBe(false);
  const knownCases=["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"].filter(id=>result.needsEvidence.some(x=>x.lookupId===id));
  expect(knownCases.filter(id=>!knownBlockers[id])).toEqual([]);
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
+ // Distinguish missing review work from an actual safety/identity exclusion.
+ // Audit only: no review flags or approval profiles are manufactured.
+ const reviewWork=result.needsEvidence.filter(x=>x.missing.length===1&&x.missing[0]==="explicit_category_safety_review").map(x=>({id:x.lookupId,name:formulas[x.lookupId]?.name,category:x.category,reason:knownBlockers[x.lookupId]??"review_required"}));
+ const runtimeRejected=result.blocked.filter(x=>x.reason==="runtime_eligibility_rejected").map(x=>{
+  const id=x.lookupId,f=formulas[id],listing=getRoutineLookupProduct(id),slot=f.category==="moisturizer"?"cream":f.category;
+  return {id,name:f.name,category:f.category,resolvedId:listing?.id??null,relatedHold:relatedBlocker(id,f),formulaGate:basicCareFormulaBlocker(f,slot),expandedGate:expandedBasicCareKnownBlocker({slot,formula:f,evidence:evidence[id],directions:evidence[id]?.facts?.useDirections?.value})};
+ });
+ console.log("BASIC_CARE_REVIEW_WORK "+JSON.stringify({reviewWork,runtimeRejected,blockedReasons:result.blocked.reduce((out,row)=>{out[row.reason]=(out[row.reason]??0)+1;return out;},{})}));
+
  result.priorityQueue=groups;
  // Count actual field grades from the shared contract, never convert partial
  // evidence or fixture tests into production approvals.
