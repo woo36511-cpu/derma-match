@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:46:44.767Z",
-  "baseCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
+  "updatedAt": "2026-12-08T08:50:19.000Z",
+  "baseCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "센카",
+  "nextBrandKey": "셀라듀",
   "counts": {
     "queue": 475,
-    "brandsChecked": 222,
+    "brandsChecked": 224,
     "brandsFullyCovered": 7,
-    "newCandidates": 4,
-    "pendingPublication": 11
+    "newCandidates": 0,
+    "pendingPublication": 4
   },
   "brands": {
     "비오투름": {
@@ -2509,7 +2509,7 @@
       },
       "latestFaceCareRecheck": {
         "checkedAt": "2026-12-08",
-        "reconfirmedAt": "2026-12-08T06:46:51.697Z",
+        "reconfirmedAt": "2026-12-08T08:50:19.000Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "observedRows": 5,
         "lastPage": 1,
@@ -41439,7 +41439,7 @@
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-08",
-          "registration": "pending_ci",
+          "registration": "merged",
           "pr": 734,
           "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
           "alternateEvidence": [
@@ -41448,7 +41448,12 @@
               "sourceProductId": "1000653698153",
               "observation": "공개 상세의 동일 305ml 단품. 다른 판매자 행은 중복 제외."
             }
-          ]
+          ],
+          "mergeCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+          "production": {
+            "status": "pending_deployment",
+            "checkedAt": "2026-12-08T08:50:19.000Z"
+          }
         }
       ],
       "sourceFallback": {
@@ -55083,7 +55088,13 @@
           "discontinued": "not_confirmed",
           "status": "merged_main_pending_production",
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/723",
-          "mergeCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06"
+          "mergeCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+          "production": {
+            "status": "verified",
+            "commit": "0f90284c5e6f1d706629da963cf186972814b820",
+            "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+            "verifiedAt": "2026-12-08T08:50:19.000Z"
+          }
         },
         {
           "id": "listed:bceeb0f103bfc84dbfe6ab6f",
@@ -55345,7 +55356,13 @@
           "prHead": "f5b38bd6bda006df05d62a0ebb991f3048d20525",
           "registration": "merged",
           "pr": 729,
-          "mergeCommit": "0a9839308e80fa813f360fbdf12ffe67937627be"
+          "mergeCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
+          "production": {
+            "status": "verified",
+            "commit": "0f90284c5e6f1d706629da963cf186972814b820",
+            "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+            "verifiedAt": "2026-12-08T08:50:19.000Z"
+          }
         }
       ],
       "nextAction": "PR #729의 전체 회귀·빌드 완료 후 정확한 head를 병합하고, 6시간 운영 배포 제한이 끝난 다음 회차에 main 검색 반영을 운영에서 확인한다."
@@ -55492,9 +55509,14 @@
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-08",
-          "registration": "pending_ci",
+          "registration": "merged",
           "pr": 734,
-          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d"
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
+          "mergeCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+          "production": {
+            "status": "pending_deployment",
+            "checkedAt": "2026-12-08T08:50:19.000Z"
+          }
         },
         {
           "id": "listed:a692208e767935adc63ea9ad",
@@ -55509,9 +55531,14 @@
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-08",
-          "registration": "pending_ci",
+          "registration": "merged",
           "pr": 734,
-          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d"
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
+          "mergeCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+          "production": {
+            "status": "pending_deployment",
+            "checkedAt": "2026-12-08T08:50:19.000Z"
+          }
         },
         {
           "id": "listed:924a59f7e6cfe02d09601981",
@@ -55526,9 +55553,14 @@
           "stockStatus": "temporarily_out_of_stock",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-08",
-          "registration": "pending_ci",
+          "registration": "merged",
           "pr": 734,
-          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d"
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
+          "mergeCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+          "production": {
+            "status": "pending_deployment",
+            "checkedAt": "2026-12-08T08:50:19.000Z"
+          }
         }
       ],
       "comparisonPending": [
@@ -55547,22 +55579,103 @@
       "unconfirmed": [
         "공개 사이트맵 및 올리브영 전체 페이지"
       ]
+    },
+    "센카": {
+      "brand": "센카",
+      "aliases": [
+        "SENKA"
+      ],
+      "checkedAt": "2026-12-08",
+      "status": "partial",
+      "categories": {
+        "cleanser": "파인투데이코리아 브랜드 소개와 올리브영 공개 브랜드관 대표 상품 대조. 페이셜 워시 FA 120g, 스피디 FA 150ml 등 기존 검색 행 확인. 150g 기획은 독립 단품 근거 확인 전 보류.",
+        "toner": "확인한 공식 소개와 브랜드관 노출 영역에서 확인되지 않음.",
+        "serum": "확인한 공식 소개와 브랜드관 노출 영역에서 확인되지 않음.",
+        "moisturizer": "기존 검색에 딥 모이스트 크림 50g 존재. 확인한 국내 공식 소개·브랜드관 노출 영역에서 현행 크림 전체 범위 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://brand.finetoday.com/kr/",
+          "status": "brand_intro_visible_no_complete_product_index"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?dispCatNo=90000020081&fltDispCatNo=10000010003&onlBrndCd=A000720&pageIdx=1&prdSort=06&rowsPerPage=24&searchTypeSort=btn_thumb",
+          "status": "featured_cards_and_category_controls_visible_product_grid_incomplete",
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        }
+      ],
+      "candidates": [],
+      "comparisonPending": [
+        {
+          "name": "센카 퍼펙트 휩 페이셜 워시 FA 150g",
+          "category": "cleanser",
+          "status": "standalone_korean_sku_not_confirmed",
+          "nextAction": "150g 기획과 독립 국내 정규 단품의 제품 ID를 대조."
+        }
+      ],
+      "unconfirmed": [
+        "국내 공식 전제품·공개 사이트맵",
+        "올리브영 전체상품 목록 마지막 페이지",
+        "토너·세럼·크림 국내 현행 범위"
+      ]
+    },
+    "센텔리안24": {
+      "brand": "센텔리안24",
+      "aliases": [
+        "Centellian24"
+      ],
+      "checkedAt": "2026-12-08",
+      "status": "partial",
+      "categories": {
+        "cleanser": "DK SHOP 전체 카테고리 직접 열람 미확인. 국내 동국제약의 클렌징 라인 공개 자료를 다음 범위로 남김.",
+        "toner": "공식 행사 구성에서 토닝에센스 확인. 토너 전체 페이지 미확인.",
+        "serum": "공식 행사 구성에서 토닝샷앰플 확인. 단독 상세와 세럼 전체 페이지 미확인.",
+        "moisturizer": "공식 마데카크림 타임리버스 제로 80ml 및 타임리버스 50ml 상세를 기존 검색 ID와 연결."
+      },
+      "sources": [
+        {
+          "url": "https://edkshop.com/DK/event/view/view_361.html",
+          "status": "selected_products_and_bundles_visible",
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://www.edkshop.com/product/list.html?cate_no=901&sort_method=3",
+          "status": "tool_access_unconfirmed_http_status_unknown"
+        },
+        {
+          "url": "https://edkshop.com/product/detail.html?cate_no=1&display_group=224&product_no=4187",
+          "status": "same_registered_item",
+          "lookupId": "listed:5210ab204fa7d6d1291b1797"
+        },
+        {
+          "url": "https://edkshop.com/product/detail.html?cate_no=1&display_group=224&product_no=1120",
+          "status": "same_registered_item",
+          "lookupId": "listed:56a38f70c0a4d22b74b49b6c"
+        }
+      ],
+      "candidates": [],
+      "unconfirmed": [
+        "공식 전체상품·네 제품군 마지막 페이지와 사이트맵",
+        "클렌징·토너·세럼 세부 상품 대조",
+        "하이드라 카밍 50ml 공식 상세 직접 열람"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T06:46:51.697Z",
+    "checkedAt": "2026-12-08T08:50:19.000Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
+    "mainCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
     "newlyMerged": 1,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_minimum_six_hour_interval_and_next_slot",
+    "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 734,
     "newPrHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
-    "newPrStatus": "open_ci_in_progress",
+    "newPrStatus": "merged_awaiting_production",
     "newlySubmitted": true,
-    "latestReadyProductionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-    "latestReadyProductionAt": "2026-12-08T00:51:25.107Z",
+    "latestReadyProductionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
+    "latestReadyProductionAt": "2026-12-08T08:47:23.588Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -55576,10 +55689,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-    "productionVerifiedAt": "2026-12-08T00:55:09.263Z",
+    "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
+    "productionVerifiedAt": "2026-12-08T08:50:19.000Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8495,
+    "productionCatalogCount": 8506,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -55587,16 +55700,16 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 11,
+    "nextProductionPending": 4,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
+    "productionDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
     "latestProductionRequest": {
-      "status": "initializing",
+      "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-08T08:46:44.767Z",
       "createdAt": "2026-12-08T08:46:44.767Z",
       "target": "production",
@@ -55608,13 +55721,36 @@
       "mainWorkflowRunId": 48014224256,
       "alias": "dearsince.vercel.app",
       "createdByThisRound": true,
-      "nextEligibleAt": "2026-12-08T14:46:44.767Z"
+      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "readyAt": "2026-12-08T08:47:23.588Z",
+      "checkedAt": "2026-12-08T08:50:19.000Z",
+      "representativeSearchSamples": [
+        {
+          "id": "listed:6755066c6498c2ad901fce1c",
+          "name": "세바메드 클리어페이스 젠틀 스크럽",
+          "volume": "150ml",
+          "status": "search_and_add_button_visible"
+        },
+        {
+          "id": "listed:be4e889e96d3cab970899f91",
+          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
+          "volume": "50g",
+          "status": "search_and_add_button_visible"
+        }
+      ],
+      "productionSearchVerifiedThisRun": 2,
+      "representativeFormulaDisplaySample": {
+        "id": "listed:52c5bda333f7f620d79b0e29",
+        "name": "설화수 진설수",
+        "volume": "150ml",
+        "display": "국내 전성분 확인됨"
+      }
     },
     "nextProductionEligibleAt": "2026-12-08T14:46:44.767Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
-    "aliasCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-    "aliasCheckedAt": "2026-12-08T04:47:38.719Z",
+    "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+    "aliasCommit": "0f90284c5e6f1d706629da963cf186972814b820",
+    "aliasCheckedAt": "2026-12-08T08:50:19.000Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -56124,13 +56260,11 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-08T08:46:44.767Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
-      "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
-      "runId": 47908330870,
-      "status": "completed",
-      "conclusion": "success",
-      "productionBuild": "success"
+      "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "runId": 48023026215,
+      "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
       "commit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
@@ -56186,79 +56320,79 @@
     },
     "lastProductionGateCheck": {
       "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-08T00:50:51.492Z",
-      "createdAt": "2026-12-08T00:50:51.492Z",
-      "readyAt": "2026-12-08T00:51:25.107Z",
+      "requestedAt": "2026-12-08T08:46:44.767Z",
+      "createdAt": "2026-12-08T08:46:44.767Z",
       "target": "production",
-      "sha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "deploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
+      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
+      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-07T19:15:00.000Z",
-      "previousReadySha": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "mainWorkflowRunId": 47944282704,
+      "slotStartedAt": "2026-12-08T07:15:00.000Z",
+      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
+      "mainWorkflowRunId": 48014224256,
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-08T00:55:09.263Z",
       "createdByThisRound": true,
+      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "readyAt": "2026-12-08T08:47:23.588Z",
+      "checkedAt": "2026-12-08T08:50:19.000Z",
       "representativeSearchSamples": [
         {
-          "id": "listed:01fcd9b731680a78c1024194",
-          "name": "샤이샤이샤이 카페인 샷 비타 씨 토닝 세럼",
-          "volume": "30ml",
+          "id": "listed:6755066c6498c2ad901fce1c",
+          "name": "세바메드 클리어페이스 젠틀 스크럽",
+          "volume": "150ml",
           "status": "search_and_add_button_visible"
         },
         {
-          "id": "listed:09afcc0834036dab6aed0500",
-          "name": "샤이샤이샤이 리페어 밀키 마일드 선 클렌저",
-          "volume": "150ml",
+          "id": "listed:be4e889e96d3cab970899f91",
+          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
+          "volume": "50g",
           "status": "search_and_add_button_visible"
         }
       ],
       "productionSearchVerifiedThisRun": 2,
       "representativeFormulaDisplaySample": {
-        "id": "listed:6fe529bf9c0c46ecad2c29ef",
-        "name": "살사랑 라이스 브라이트닝 토너",
-        "volume": "200ml",
+        "id": "listed:52c5bda333f7f620d79b0e29",
+        "name": "설화수 진설수",
+        "volume": "150ml",
         "display": "국내 전성분 확인됨"
-      },
-      "nextEligibleAt": "2026-12-08T06:50:51.492Z"
+      }
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-08T00:50:51.492Z",
-      "createdAt": "2026-12-08T00:50:51.492Z",
-      "readyAt": "2026-12-08T00:51:25.107Z",
+      "requestedAt": "2026-12-08T08:46:44.767Z",
+      "createdAt": "2026-12-08T08:46:44.767Z",
       "target": "production",
-      "sha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "deploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
+      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
+      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-07T19:15:00.000Z",
-      "previousReadySha": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "mainWorkflowRunId": 47944282704,
+      "slotStartedAt": "2026-12-08T07:15:00.000Z",
+      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
+      "mainWorkflowRunId": 48014224256,
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-08T00:55:09.263Z",
       "createdByThisRound": true,
+      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "readyAt": "2026-12-08T08:47:23.588Z",
+      "checkedAt": "2026-12-08T08:50:19.000Z",
       "representativeSearchSamples": [
         {
-          "id": "listed:01fcd9b731680a78c1024194",
-          "name": "샤이샤이샤이 카페인 샷 비타 씨 토닝 세럼",
-          "volume": "30ml",
+          "id": "listed:6755066c6498c2ad901fce1c",
+          "name": "세바메드 클리어페이스 젠틀 스크럽",
+          "volume": "150ml",
           "status": "search_and_add_button_visible"
         },
         {
-          "id": "listed:09afcc0834036dab6aed0500",
-          "name": "샤이샤이샤이 리페어 밀키 마일드 선 클렌저",
-          "volume": "150ml",
+          "id": "listed:be4e889e96d3cab970899f91",
+          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
+          "volume": "50g",
           "status": "search_and_add_button_visible"
         }
       ],
       "productionSearchVerifiedThisRun": 2,
       "representativeFormulaDisplaySample": {
-        "id": "listed:6fe529bf9c0c46ecad2c29ef",
-        "name": "살사랑 라이스 브라이트닝 토너",
-        "volume": "200ml",
+        "id": "listed:52c5bda333f7f620d79b0e29",
+        "name": "설화수 진설수",
+        "volume": "150ml",
         "display": "국내 전성분 확인됨"
-      },
-      "nextEligibleAt": "2026-12-08T06:50:51.492Z"
+      }
     },
     "productionReactivation": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -56292,7 +56426,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 47724038421,
-    "newPrMergeCommit": "ea5725590401233db7809dd8abff640051c1c929",
+    "newPrMergeCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
     "latestObservedProductionRequest": {
       "status": "READY",
       "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -56407,7 +56541,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 0,
+    "currentRoundProductionSearchVerified": 2,
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "minimum_six_hour_interval_until_2026-12-08T06:50:51.492Z_and_pr_729_ci_in_progress",
     "mainExactLookupVerified": 4,
@@ -56415,12 +56549,12 @@
     "mainWorkflowRunId": 47820000447,
     "mainWorkflowStatus": "success",
     "newlyMergedSearchPrs": [
-      729
+      734
     ],
     "reconciledMergedSearchPrs": [
       719
     ],
-    "mainSearchRegisteredThisRun": 1,
+    "mainSearchRegisteredThisRun": 4,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -56437,60 +56571,69 @@
   "lastBatch": {
     "checkedBrands": [
       "비오투름",
-      "세타필",
-      "세포랩",
-      "미샤",
-      "미닉"
+      "센카",
+      "센텔리안24"
     ],
-    "newCandidates": 4,
-    "eligibleCandidates": 4,
-    "mainSearchRegistered": 1,
-    "productionSearchVerified": 0,
+    "newlyCheckedBrands": [
+      "센카",
+      "센텔리안24"
+    ],
+    "newCandidates": 0,
+    "mainSearchRegistered": 4,
+    "productionSearchVerified": 2,
     "mergedPrs": [
-      729
+      734
     ],
-    "pendingValidation": [
-      {
-        "pr": 734,
-        "commit": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
-        "status": "in_progress",
-        "workflowRunId": 48004873832,
-        "passedWorkflows": [
-          48004873770,
-          48004873848,
-          48004873789
-        ]
-      }
+    "nextBrandKey": "셀라듀",
+    "sourceRechecksPending": [
+      "센카 전체 목록의 마지막 페이지와 150g 단품",
+      "센텔리안24 전체 및 카테고리 목록"
     ],
-    "nextBrandKey": "센카",
     "blockedSources": [],
-    "unconfirmedSources": [
-      "세타필·세포랩 사이트맵",
-      "올리브영 세타필·세포랩 전체 목록",
-      "미샤 공식 전체·SSG 마지막 페이지",
-      "미닉 무신사 30ml"
-    ],
     "deployment": {
-      "status": "deferred_minimum_six_hour_interval_and_next_slot",
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-08T08:46:44.767Z",
+      "createdAt": "2026-12-08T08:46:44.767Z",
+      "target": "production",
+      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
+      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
+      "deploymentCreated": true,
+      "slotStartedAt": "2026-12-08T07:15:00.000Z",
+      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
+      "mainWorkflowRunId": 48014224256,
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
-      "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "latestMain": "0a9839308e80fa813f360fbdf12ffe67937627be",
-      "verifiedCandidate": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
-      "verifiedCandidateWorkflowRunId": 48001163737,
-      "pendingRetailIds": 11,
-      "checkedAt": "2026-12-08T06:46:51.697Z",
-      "nextEligibleAt": "2026-12-08T07:15:00.000Z",
-      "requestCreatedThisBatch": false,
-      "latestMainWorkflowRunId": 48004480173,
-      "latestMainWorkflowStatus": "in_progress"
+      "createdByThisRound": true,
+      "nextEligibleAt": "2026-12-08T14:46:44.767Z",
+      "readyAt": "2026-12-08T08:47:23.588Z",
+      "checkedAt": "2026-12-08T08:50:19.000Z",
+      "representativeSearchSamples": [
+        {
+          "id": "listed:6755066c6498c2ad901fce1c",
+          "name": "세바메드 클리어페이스 젠틀 스크럽",
+          "volume": "150ml",
+          "status": "search_and_add_button_visible"
+        },
+        {
+          "id": "listed:be4e889e96d3cab970899f91",
+          "name": "성분에디터 그린토마토 딥포어 클린 엔자임 파우더워시",
+          "volume": "50g",
+          "status": "search_and_add_button_visible"
+        }
+      ],
+      "productionSearchVerifiedThisRun": 2,
+      "representativeFormulaDisplaySample": {
+        "id": "listed:52c5bda333f7f620d79b0e29",
+        "name": "설화수 진설수",
+        "volume": "150ml",
+        "display": "국내 전성분 확인됨"
+      }
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
-      "brandsChecked": 222,
+      "mainCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+      "brandsChecked": 224,
       "brandsFullyCovered": 7,
-      "method": "이전 원장과 현재 main 간 기본·확장·검색 범위 코드 동일. 판매처 목록의 유일한 신규 ID는 기존 브랜드 세바메드."
+      "method": "기존 대기열 이후 변경에서 새 검색 제품 4건의 브랜드 세포랩·미샤는 이미 등록됨. 이번에 센카와 센텔리안24 조사 기록 신규 작성."
     }
   }
 }
