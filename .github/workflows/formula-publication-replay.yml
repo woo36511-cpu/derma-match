@@ -104,6 +104,12 @@ jobs:
               throw new Error('Hard hold reason missing: '+d.id);
           }
           JS
+      - name: Restore reconciled checkout after replay
+        run: |
+          # The replay above validates and archives the ephemeral discovery snapshot.
+          # Static regression tests must exercise the PR plus current main, not the
+          # hourly snapshot's temporary rewrites of checked-in catalog fixtures.
+          git restore --worktree -- .
       - name: Formula and catalog regression
         env:
           CI: 'true'
