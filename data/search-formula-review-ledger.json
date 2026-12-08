@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T02:54:34.897Z",
-  "catalogCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
-  "previousVerifiedFormulaRecords": 338,
+  "updatedAt": "2026-12-08T03:28:30.486Z",
+  "catalogCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
+  "previousVerifiedFormulaRecords": 342,
   "lastCheckedLookupId": "listed:cfebdc967bc92493c0d53e25",
   "nextLookupIds": [
     "listed:52c5bda333f7f620d79b0e29",
@@ -24154,11 +24154,11 @@
   ],
   "counts": {
     "searchEligible": 8365,
-    "verifiedInMain": 338,
-    "pendingInMain": 8027,
+    "verifiedInMain": 342,
+    "pendingInMain": 8023,
     "verifiedLedgerOnly": 10
   },
-  "catalogCountCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+  "catalogCountCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
   "lastBatch": {
     "newVerified": 3,
     "newVerifiedLedgerOnly": 3,
@@ -24178,13 +24178,13 @@
       "listed:bceeb0f103bfc84dbfe6ab6f"
     ],
     "outOfScopeLookupIds": [],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "pr_722_patch_ci_pending",
+    "actualMerge": true,
+    "mergedThisBatch": 4,
+    "publication": "pr_722_merged",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/722"
     ],
-    "remainingPending": 8027,
+    "remainingPending": 8023,
     "nextLookupIds": [
       "listed:52c5bda333f7f620d79b0e29",
       "listed:538695825259ff2e4cbf7e84",
@@ -24213,29 +24213,66 @@
     },
     "ci": {
       "pr": 722,
-      "prHead": "da5169cd15334c031905d33b3dbcb39519a1111c",
-      "priorFailedHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
-      "priorFailedRunId": 47967464401,
-      "priorFailure": "보관 아비브 5건의 공식 SKU는 같지만 표시명 NEW·소수점 표기가 현행 URL slug에서 정규화되어 이름 완전일치 회귀가 실패.",
-      "remediation": "ID·용량·분류·공식 product_no 검증은 유지하고 표시명 비교만 대소문자·구두점·NEW를 정규화.",
+      "prHead": "ac0b0a148031b9b2153d722f76947fbe28ac7e70",
+      "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
+      "previousFailedHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
+      "previousFailedRunId": 47967464401,
+      "remediation": "최신 main 재기반 후 보관 회귀의 표시명·resolver 계약을 현행 정규화 및 반환형에 맞추되 ID·용량·분류·공식 product_no 검증과 기존 활성 전성분 보존을 유지.",
       "workflowRuns": [
         {
-          "id": 47973758620,
+          "id": 47977430523,
           "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 47973758711,
+          "id": 47977430591,
           "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47977430525,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47977430599,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47977430578,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47977430512,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47977430479,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47977430625,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "checkedAt": "2026-12-08T02:54:34.897Z"
-    }
+      "checkedAt": "2026-12-08T03:28:30.486Z"
+    },
+    "publishedVerifiedFromPriorBatch": 4
   },
-  "mergeCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
+  "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -29476,15 +29513,15 @@
   },
   "pendingPublication": {
     "pr": 722,
-    "head": "da5169cd15334c031905d33b3dbcb39519a1111c",
+    "head": "ac0b0a148031b9b2153d722f76947fbe28ac7e70",
     "verifiedLookupIds": [
       "listed:01fcd9b731680a78c1024194",
       "listed:09afcc0834036dab6aed0500",
       "listed:e4c0a4e19a73dab326b5986c",
       "listed:120274d081f27744b043c0f5"
     ],
-    "readOnlyReplayRunId": 47973758620,
-    "regressionRunId": 47973758711,
+    "readOnlyReplayRunId": 47977430523,
+    "regressionRunId": 47977430591,
     "productionDeploymentRequested": false,
     "knownPublishedRetentionProofIds": [
       "listed:6fe529bf9c0c46ecad2c29ef",
@@ -29493,7 +29530,11 @@
     ],
     "previousFailedHead": "fdc5a42bab9901f3b5bf08b0c107867d162fc5b9",
     "previousFailedReplayRunId": 47967464401,
-    "previousReplayRetainedSalsa": true
+    "previousReplayRetainedSalsa": true,
+    "status": "merged",
+    "mergeCommit": "d6156ac7b0d75652406f876c53d95dfc30b4a89f",
+    "mergedAt": "2026-12-08T03:28:30.486Z",
+    "handedOffToRegisteredBrandAutomation": true
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -29541,5 +29582,27 @@
       "verifiedInMain": 20,
       "pendingInMain": 394
     }
+  },
+  "bridgeMigration": {
+    "originalPr": 588,
+    "replacementPr": 676,
+    "replacementMergeCommit": "0b775fbad6f3214fab7137b0651d807b5959d043",
+    "status": "replacement_merged_original_closed",
+    "idRangeValidation": "20_to_24_digit_supported",
+    "latestRetailIdAudit": {
+      "retailUniqueIds": 4136,
+      "hexLengthCounts": {
+        "21": 48,
+        "22": 15,
+        "23": 9,
+        "24": 4064
+      },
+      "outOfSupportedRange": 0,
+      "bridgePr": 676,
+      "experienceConstraintPr": 699,
+      "description": "전체 retail 검색용 고유 ID 형식 점검. 후속 검수 대상 및 완료 수와 별개."
+    },
+    "userRecordsModified": false,
+    "recommendationEligibilityModified": false
   }
 }
