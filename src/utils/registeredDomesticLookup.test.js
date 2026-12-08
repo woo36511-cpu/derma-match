@@ -80,6 +80,7 @@ test.each([
   ["listed:f8ede079981892564de63616", "serum", "155ml", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-90-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-155ml/40/category/24/display/1/"],
   ["listed:a692208e767935adc63ea9ad", "moisturizer", "80ml", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80-80ml/55/category/24/display/1/"],
   ["listed:924a59f7e6cfe02d09601981", "cleanser", "100g", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%86%9D-100g/41/category/24/display/1/"],
+  ["listed:f2189f6cb29c3de8c247a4ab", "cleanser", "305ml", "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00109417"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });
