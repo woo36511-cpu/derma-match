@@ -7165,5 +7165,86 @@
       }
     },
     "diagnostic": "Four Bonamedusa IDs in source discovery plan already appear in dry-run ready list; distinguish collection route gap from publication queue. Do not recollect them. No new collection or deployment executed."
+  },
+  "photoReferenceResearch20261208_22": {
+    "checkedAt": "2026-12-08T22:21:28+09:00",
+    "mainObserved": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+    "collectionMainSha": "ac780d8fcc82064973ef130f92982023eed70adc",
+    "collectionRun": 48063573267,
+    "checkpointBlob": "94ebecb3ba41b3c6ad9f9fea581ce4a20cfdf35c",
+    "persistCommit": "6a2414f72d5b80f680311d3769facd6d7f558244",
+    "report": {
+      "effectiveRows": 8515,
+      "missingImageReference": 4101,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "readyCount": 20,
+      "candidateCount": 391,
+      "reviewQueueCount": 371,
+      "missingWithoutRegisteredSource": 3586,
+      "sourceGapBrands": 424,
+      "sourceDiscoveryPlanRows": 12,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "officialPhotoMapCount": 466,
+      "newDirectImageApproved": 0,
+      "newReferenceProducts": 1,
+      "actualGalleryImagesViewed": 8
+    },
+    "publication": {
+      "pr744Merged": true,
+      "pr744MergeSha": "076a76368d3bfb68edc222c80c50fcaabb0fb812",
+      "lastObservedScheduledPublicationRun": 47975118488,
+      "lastObservedScheduledPublicationConclusion": "failure_before_pr744",
+      "postFixPublication": "unverified",
+      "operationalDisplay": "unverified",
+      "separateDeployment": false
+    },
+    "records": {
+      "listed:cfcbb74bd13c2020de4e5194": {
+        "identity": {
+          "id": "listed:cfcbb74bd13c2020de4e5194",
+          "name": "라운드랩 1025 독도 클렌저",
+          "brand": "라운드랩",
+          "volume": "250ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644"
+        },
+        "identityEvidence": "Latest main retail lookup matches prior pilot identity, exact current Olive Young listing A000000154644 title matches 250ml. Independent retailer page SKU 193 title and disclosure match 250ml, but front images do not show volume and current packaging/GTIN not independently confirmed.",
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://funchreward.com/product/라운드랩-1025-독도-클렌저-250ml/193/",
+        "retailerSku": "193",
+        "alternativeImage": "https://funchreward.com/web/product/extra/small/202403/8d7c190f1f5db39276b872a3ee6493cf.jpg",
+        "visualEvidence": "Directly viewed simple white-background standalone tube with Dokdo Cleanser 1025 printed label, no person or separate promotional text; volume not legible. Seven Funch gallery images viewed; same label and tube family. No approval for SKU variant.",
+        "rightsPolicyUrl": "https://funchreward.com/member/agreement.html",
+        "rightsStatus": "retailer_owned_material_restricted; image ownership and independent grant unverified",
+        "rightsEvidence": "Article 23(2) restricts use of mall-owned IP without consent; source not authorized for publication.",
+        "otherSources": [
+          {
+            "page": "https://www.medistorage.kr/product/라운드랩-1025-독도-클렌저/733/category/898/display/1/",
+            "retailerSku": "MS-02055",
+            "image": "https://ecimg.cafe24img.com/pg1126b11182429093/medicals709/web/product/big/20250929/e07c9781bbcd6854f7677c85082225c7.jpg",
+            "visualEvidence": "Direct image viewed: separate retailer watermark and promotional badge, reject.",
+            "rightsPolicyUrl": "https://www.medistorage.kr/member/agreement.html",
+            "rightsEvidence": "Article 24(2) restricts reuse of mall-owned IP."
+          },
+          {
+            "page": "https://m.ssg.com/item/itemView.ssg?itemId=1000636798009",
+            "retailerSku": "1000636798009",
+            "reason": "Product disclosure 250ml, page mentions expired January 2025 stock; unsuitable for current package reference. Images not opened.",
+            "rightsPolicyUrl": "https://member.ssg.com/m/policies/terms.ssg",
+            "rightsEvidence": "Articles 24 and 26 restrict abnormal access and unauthorized commercial use of SSG-owned IP."
+          }
+        ],
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek independent permissible 250ml-specific image with visible size/GTIN or verified current packaging. Avoid repeating the same reference URLs."
+      }
+    },
+    "diagnostic": "Initial pilot 16 prior records preserved; new investigation addresses one of two unresolved pilot IDs. No changes to approval or photo map. No duplicate collection."
   }
 }
