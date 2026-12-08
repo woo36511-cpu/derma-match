@@ -418,3 +418,30 @@ test('serial listed FAQ evidence integration is append-only and preserves all ot
  assert.deepEqual({published,args,approvals},snapshot);
  console.log('LISTED_FAQ_SERIAL_INTEGRATION '+JSON.stringify({active,added:result.added,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+test('independent exact EAN Avene hydration description preserves approvals and replay identity',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const name='avene-control-20261208-2150.json',rows=await read('./evidence-batches/'+name),id='lookup:avene:3282770138801',row=rows[id];
+ assert.equal(fingerprint(formulas[id]),row.formulaHash);
+ assert.equal(formulas[id].volume,'40ml');assert.equal(formulas[id].sourceUrl,row.facts.role.sourceUrl);
+ assert.deepEqual(Object.keys(row.facts),['role']);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const args={main:published,formulas,listings,batches:[{name,rows}]},snapshot=structuredClone({args,approvals});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.deepEqual(result.updated,[]);
+ for(const key of Object.keys(published))assert.deepEqual(result.evidence[key],published[key]);
+ const before=run(published),after=run(result.evidence),a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
+ assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.ok(a.gaps.includes('official_basic_role_unconfirmed'));assert.ok(!z.gaps.includes('official_basic_role_unconfirmed'));
+ assert.equal(z.draft,undefined);assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
+ const replay=reconcileBatches({...args,main:result.evidence});assert.deepEqual(replay.blocked,[]);assert.deepEqual(replay.added,[]);assert.deepEqual(replay.updated,[]);assert.deepEqual(replay.evidence,result.evidence);
+ assert.deepEqual({args,approvals},snapshot);
+ console.log('AVENE_CONTROL_ROLE_REVIEW '+JSON.stringify({id,formulaHash:row.formulaHash,before:a.gaps,after:z.gaps,approvalEffect:'none'}));
+});
