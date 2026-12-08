@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "61f5a02ed6464942420031e681f820d34be5eb82",
+  "checkedAt": "2026-12-09",
+  "status": "supplemental_only_no_approval_effect",
+  "records": [
+    {
+      "lookupId": "lookup:carenology:431",
+      "formulaHash": "266f8e58b751b44abcab9c2947fcc7e57f390586d62e5c0cb56d49f6ab205332",
+      "name": "케어놀로지 리블루 부스팅 멀티 토너",
+      "volume": "400ml",
+      "category": "toner",
+      "canonicalUrl": "https://carenology95.com/product/new%EB%8C%80%EC%9A%A9%EB%9F%89%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B6%80%EC%8A%A4%ED%8C%85-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-400ml/431/",
+      "checkedAt": "2026-12-09",
+      "sources": [
+        {
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4655195334",
+          "type": "brand_marketplace_disclosure_supplement_only",
+          "quote": "양손으로 얼굴 전체를 부드럽게 눌러 완전히 스며들게 합니다.",
+          "observation": "공식 케어놀로지 표기, 등록자 케어놀로지95, 400ml, 국내 한국콜마/닥터아임 표시. 기존 44개 성분 표시 순서 육안 일치. 세안 후 흡수 또는 화장솜 사용 안내. 모든 피부 타입 표시는 제조/판매자 설명이며 개인 적합 보증 아님.",
+          "limits": "법인 동일성 및 현행 공식 상세 연결 미확인. 제형·보습 강도·내약성 실측 미확인. 기존 향 관련 주의 신호(제라니올, 리날룰 등) 유지. 새 evaluator fact 아님."
+        }
+      ],
+      "accessFailures": [
+        {
+          "url": "https://carenology95.com/product/new%EB%8C%80%EC%9A%A9%EB%9F%89%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B6%80%EC%8A%A4%ED%8C%85-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-400ml/431/",
+          "checkedAt": "2026-12-09",
+          "error": "공개 원 URL 직접 열기 실패",
+          "retry": "공식 상세 이미지/확인 가능한 공식 별칭 또는 제조사 답변 확보 시"
+        }
+      ],
+      "remaining": "공식 상세에 연결된 얼굴용도·사용법·보습 역할, 비교 제형·내약성 및 기존 향료 관련 주의 해결; 판매자 권한 검증.",
+      "contact": "070-4172-9449",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    }
+  ],
+  "routeLog": [
+    {
+      "id": "lookup:roundlab:202",
+      "result": "기존 #634의 사용법 및 2차 세안 관찰과 중복. 신세계쇼핑 86805973의 AI 요약 제외; 표시 성분 표기 순서 차이 및 판매처 권한 미확인. 신규 근거로 계상하지 않음."
+    },
+    {
+      "id": "lookup:leaders:840",
+      "result": "기존 qualification/supplement-leaders840-20261206-0450와 중복 제외"
+    },
+    {
+      "id": "lookup:roundlab:286",
+      "result": "공식 URL 접근 실패 및 기존 qualification/supplement-roundlab286-20261207-1750와 중복; 식약처 원문 확보 시 재개"
+    }
+  ],
+  "metrics": {
+    "productsInvestigated": 4,
+    "newSupplementalProducts": 1,
+    "newFormalFacts": 0,
+    "newApprovalProposals": 0,
+    "mainApprovalIncrease": 0,
+    "productionIncrease": "unverified"
+  },
+  "dedup": "main 및 열린 PR 본문, 관련 기존 배치와 보조 브랜치 일부 확인. 전체 역사 전수 확인은 미완료. 원래 아비브 4개는 활성 formula 없음; 기존 근거 보존. 전성분 재수집·변경, 승인/정책/운영 변경 없음."
+}
