@@ -854,6 +854,23 @@ verifiedFixtureEach([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
+test.each([
+  ["listed:c594f1a43f619bb391feb1c4", "moisturizer", "50ml", 58, "적색산화철"],
+  ["listed:980df0b8d68aa20912e39244", "serum", "30ml", 33, "해바라기씨오일"],
+  ["listed:1e4c6f9ae53cc6a64492c126", "serum", "30ml", 12, "소듐하이드록사이드"],
+])("publishes the domestic disclosed formula for %s with the existing search ID", (id, category, volume, count, last) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category, volume, officialUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(product.name, category)).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(last);
+  expect(readOfficialFormula(null, { ...product, volume: "999ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("publishes the exact official Korean Banobagi glow serum formula without recommendation approval", () => {
   const id = "lookup:banobagi:195";
   const product = getRoutineLookupProduct(id);
