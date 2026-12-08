@@ -8,6 +8,8 @@ import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
 import base from "../data/routineLookupProducts.json";
 import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
@@ -40,7 +42,9 @@ export function basicCareFormulaBlocker(formula,slot){
  }
  return null;
 }
-const currentListings=qualificationListings(base,expansion);
+// Use the same verified domestic listed bridge as the strict evaluator. Never infer a listing from a formula.
+export const getBasicCareQualificationListings=()=>qualificationListings(base,expansion,retail,listedSources);
+const currentListings=getBasicCareQualificationListings();
 // Date-only reviewer records refer to the domestic (KST) calendar day.
 const parseReviewDate=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
 const validDate=(x,now)=>Number.isFinite(parseReviewDate(x)) && parseReviewDate(x)<=now && now-parseReviewDate(x)<=90*86400000;
