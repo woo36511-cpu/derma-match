@@ -6885,5 +6885,82 @@
         "nextAction": "Preserve prior binary evidence; no assertion of broken origin; use existing authorized visual artifact or alternative exact source in later review."
       }
     }
+  },
+  "photoReferenceResearch20261208_17": {
+    "checkedAt": "2026-12-08T17:23:17+09:00",
+    "mainObserved": "0f90284c5e6f1d706629da963cf186972814b820",
+    "checkpointBlob": "010280e91fcc7792873e6afd1e18c1df3cc65a7c",
+    "collectionRun": 48018424540,
+    "report": {
+      "effectiveRows": 8506,
+      "missingImageReference": 4101,
+      "automaticCandidates": 368,
+      "technicalHold": 133,
+      "readyCount": 20,
+      "candidateCount": 391,
+      "reviewQueueCount": 371,
+      "missingWithoutRegisteredSource": 3586,
+      "sourceGapBrands": 424,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "officialPhotoMapCount": 466,
+      "newDirectImageApproved": 0,
+      "newVisualReferenceMatches": 1
+    },
+    "publication": {
+      "lastObservedRun": 47975118488,
+      "conclusion": "failure",
+      "operationalDisplay": "unverified",
+      "separateDeployment": false,
+      "autoDeployDisabled": true
+    },
+    "records": {
+      "listed:ba4f8a54bb821b1c3a0a917d": {
+        "identity": {
+          "id": "listed:ba4f8a54bb821b1c3a0a917d",
+          "brand": "로지컬리스킨",
+          "name": "로지컬리스킨 A.C 타겟 크림 (좁쌀스팟크림)",
+          "volume": "30ml"
+        },
+        "officialSku": "52",
+        "officialReference": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC-30ml/52/",
+        "sourceType": "beauty_catalog_reference_only",
+        "sourcePage": "https://www.powderroom.co.kr/product/88074774",
+        "sourceCatalogId": "88074774",
+        "renderedImage": "https://www.powderroom.co.kr/_next/image?q=75&url=https%3A%2F%2Fnewimage.pawco.kr%2Fzj0s7vDbqH%2Fe6%2F24%2F92%2Fb433f444a7b3b767316e0e52d551c0c52d.JPG%3Fquality%3D85%26type%3Dw%26w%3D1200%26anilimit%3D100&w=3840",
+        "originalImage": "https://newimage.pawco.kr/zj0s7vDbqH/e6/24/92/b433f444a7b3b767316e0e52d551c0c52d.JPG?quality=85&type=w&w=1200&anilimit=100",
+        "visualEvidence": "Product page links an image which rendered directly in web reader via its own image optimizer. White tube, Logically Skin A.C TARGET CREAM, Repair Logic, label 30ml, no person or added advertisement. Consistent with existing official visual reference in policy; exact package revision/GTIN not independently established. Original CDN URL not accessible in reader; no binary hash or production loading asserted.",
+        "rightsStatus": "unverified",
+        "sourceTermsStatus": "specific terms not retrieved; no permission inferred",
+        "robotsStatus": "robots.txt unavailable in reader; no automated host authorization",
+        "publicationAllowed": false,
+        "mainPhotoMapPresent": false,
+        "bundledOverridePresent": false,
+        "nextAction": "Retain reference only; confirm current packaging and independently accessible permitted image, without retrying inaccessible original or bypassing restrictions."
+      },
+      "listed:b135e67488e399b15899c03c": {
+        "identity": {
+          "id": "listed:b135e67488e399b15899c03c",
+          "brand": "파티온",
+          "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+          "volume": "30ml"
+        },
+        "officialSku": "857",
+        "manufacturerCatalogCode": "NNTMS30",
+        "manufacturerPage": "https://www.dapharm.com/ko/brand/product/NNTMS30",
+        "rightsStatus": "explicit_reuse_restriction",
+        "sourceTermsUrls": [
+          "https://www.dapharm.com/ko/terms/legal",
+          "https://www.dapharm.com/ko/terms/use"
+        ],
+        "sourceTermsEvidence": "Legal notice limits material to personal noncommercial use and prohibits commercial or public redistribution; terms articles 7 and 9 require prior approval for external reuse. Manufacturer page confirms name and 30ml, but image not re-collected.",
+        "publicationAllowed": false,
+        "nextAction": "Exclude this source for publication; retain official reference and seek independent source."
+      }
+    }
   }
 }
