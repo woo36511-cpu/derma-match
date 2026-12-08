@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:47:11.768Z",
+  "updatedAt": "2026-12-08T08:46:44.767Z",
   "baseCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
   "queue": [
     {
@@ -55596,44 +55596,21 @@
     "productionLedgerRowsMarked": 94,
     "productionDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
     "latestProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-08T00:50:51.492Z",
-      "createdAt": "2026-12-08T00:50:51.492Z",
-      "readyAt": "2026-12-08T00:51:25.107Z",
+      "status": "initializing",
+      "requestedAt": "2026-12-08T08:46:44.767Z",
+      "createdAt": "2026-12-08T08:46:44.767Z",
       "target": "production",
-      "sha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "deploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
+      "sha": "0f90284c5e6f1d706629da963cf186972814b820",
+      "deploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-07T19:15:00.000Z",
-      "previousReadySha": "62f8ccd9deaba5a3eb52590d388e50d578bca601",
-      "mainWorkflowRunId": 47944282704,
+      "slotStartedAt": "2026-12-08T07:15:00.000Z",
+      "previousReadySha": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
+      "mainWorkflowRunId": 48014224256,
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-08T00:55:09.263Z",
       "createdByThisRound": true,
-      "representativeSearchSamples": [
-        {
-          "id": "listed:01fcd9b731680a78c1024194",
-          "name": "샤이샤이샤이 카페인 샷 비타 씨 토닝 세럼",
-          "volume": "30ml",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:09afcc0834036dab6aed0500",
-          "name": "샤이샤이샤이 리페어 밀키 마일드 선 클렌저",
-          "volume": "150ml",
-          "status": "search_and_add_button_visible"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 2,
-      "representativeFormulaDisplaySample": {
-        "id": "listed:6fe529bf9c0c46ecad2c29ef",
-        "name": "살사랑 라이스 브라이트닝 토너",
-        "volume": "200ml",
-        "display": "국내 전성분 확인됨"
-      },
-      "nextEligibleAt": "2026-12-08T06:50:51.492Z"
+      "nextEligibleAt": "2026-12-08T14:46:44.767Z"
     },
-    "nextProductionEligibleAt": "2026-12-08T07:15:00.000Z",
+    "nextProductionEligibleAt": "2026-12-08T14:46:44.767Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
     "aliasCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -56146,7 +56123,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-08T06:46:51.697Z",
+    "lastProductionRequestCheckAt": "2026-12-08T08:46:44.767Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
