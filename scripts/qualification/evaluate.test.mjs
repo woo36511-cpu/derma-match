@@ -418,3 +418,42 @@ test('serial listed FAQ evidence integration is append-only and preserves all ot
  assert.deepEqual({published,args,approvals},snapshot);
  console.log('LISTED_FAQ_SERIAL_INTEGRATION '+JSON.stringify({active,added:result.added,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+
+test('reviewed internal fit is allowed with official basis, never a measured value or automatic sensitive-safe claim',()=>{
+ const internal={...facts.fitBand,sourceType:'internal_conservative_assessment',formulaHash:fingerprint(formula),rationale:'Synthetic reviewed official use, role, texture and formula support',basisFields:['facialUse','useDirections','texture','role']};
+ const candidate={...evidence,facts:{...facts,fitBand:internal}};
+ const r=evaluate({...input,evidence:candidate});
+ assert.equal(r.status,'ready_for_integration');
+ assert.equal(r.draft.catalogAudit.fitAssessmentKind,'reviewed_internal_estimate');
+ assert.equal(r.draft.catalogAudit.measuredHydration,false);
+ assert.equal(r.draft.sensitivitySafe,false);
+ for(const change of [{formulaHash:'wrong'},{rationale:''},{basisFields:['texture']}]){
+  assert.equal(evaluate({...input,evidence:{...candidate,facts:{...candidate.facts,fitBand:{...internal,...change}}}}).status,'hold');
+ }
+ const incomplete={...candidate.facts};delete incomplete.texture;
+ assert.equal(evaluate({...input,evidence:{...candidate,facts:incomplete}}).status,'hold');
+ assert.equal(evaluate({...input,evidence:candidate,existing:{catalogAudit:{status:'recheck_hold'}}}).status,'hold');
+});
+test('dry and normal rinse-off assessment requires matching reviewed rinse evidence',()=>{
+ const f={...formula,name:'테스트 세안제',category:'cleanser'};
+ const l={...listing,name:f.name,category:f.category};
+ for(const [band,texture,rinse,skin] of [['dry_rich_rinse','rich','reviewed_for_dry_rinse','건성'],['dry_medium_rinse','medium','reviewed_for_dry_rinse','건성'],['normal_rinse','medium','reviewed_for_normal_rinse','중성'],['combination_rinse','light','reviewed_for_combination_rinse','복합성']]){
+  const row={...evidence,formulaHash:fingerprint(f),facts:{...facts,role:{...facts.role,value:'cleansing'},texture:{...facts.texture,value:texture},fitBand:{...facts.fitBand,value:band},rinseComfort:{...facts.fitBand,value:rinse}}};
+  const args={lookupId,listing:l,formula:f,evidence:row};
+  const out=evaluate(args);assert.equal(out.status,'ready_for_integration');assert.ok(out.draft.skinTypes.includes(skin));
+  const missing={...row.facts};delete missing.rinseComfort;
+  assert.equal(evaluate({...args,evidence:{...row,facts:missing}}).status,'hold');
+  assert.equal(evaluate({...args,evidence:{...row,facts:{...row.facts,rinseComfort:{...row.facts.rinseComfort,value:'reviewed_for_oily_no_tightness'}}}}).status,'hold');
+ }
+});
+test('merge accepts only reviewed internal fit assessment, not internal substitutes for official identity',async()=>{
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const id='lookup:test:1', hash=fingerprint(formula);
+ const internal={...facts.fitBand,sourceType:'internal_conservative_assessment',formulaHash:hash,rationale:'Synthetic reviewed basis',basisFields:['facialUse','useDirections','texture','role']};
+ const row={lookupId:id,formulaHash:hash,facts:{...facts,fitBand:internal},observations:{sourceUrl,checkedAt:formula.checkedAt}};
+ const args={main:{},formulas:{[id]:formula},listings:{products:[listing]},fingerprint};
+ assert.deepEqual(mergeEvidence({...args,batches:[{[id]:row}]}).added,[id]);
+ assert.throws(()=>mergeEvidence({...args,batches:[{[id]:{...row,facts:{...row.facts,fitBand:{...internal,formulaHash:'wrong'}}}}]}),/invalid fact/);
+ assert.throws(()=>mergeEvidence({...args,batches:[{[id]:{...row,facts:{...row.facts,facialUse:internal}}}]}),/invalid fact/);
+});

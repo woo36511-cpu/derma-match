@@ -66,3 +66,14 @@ test("legacy listing join preserves all current approved runtime products and en
   expect(qualifyCatalogProducts([fixture], joined, {...formulas,[id]:{...formula,ingredients:formula.ingredients.slice(1)}})).toEqual([]);
   expect(qualifyCatalogProducts([fixture], {...joined,discontinued:[{id}]}, formulas)).toEqual([]);
 });
+
+test("same official SKU URL formatting does not discard an otherwise exact profile",()=>{
+  const profile=approvals.find(p=>p.lookupId==="lookup:carenology:365");
+  const joined=qualificationListings(baseListings,listings);
+  const formula=formulas[profile.lookupId];
+  expect(qualifyCatalogProducts([profile],joined,formulas)).toHaveLength(1);
+  expect(qualifyCatalogProducts([{...profile,link:"https://carenology95.com/product/detail.html?product_no=366"}],joined,formulas)).toEqual([]);
+  expect(qualifyCatalogProducts([{...profile,link:"https://carenology95.com/product/detail.html?product_no=365&option=other"}],joined,formulas)).toEqual([]);
+  expect(qualifyCatalogProducts([{...profile,link:"https://example.com/product/detail.html?product_no=365"}],joined,formulas)).toEqual([]);
+  expect(qualifyCatalogProducts([profile],joined,{...formulas,[profile.lookupId]:{...formula,ingredients:formula.ingredients.slice(1)}})).toEqual([]);
+});
