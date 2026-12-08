@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:45:41.409Z",
-  "baseCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+  "updatedAt": "2026-12-08T04:47:38.719Z",
+  "baseCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "세바메드",
+  "nextBrandKey": "세타필",
   "counts": {
     "queue": 475,
-    "brandsChecked": 219,
-    "brandsFullyCovered": 6,
-    "newCandidates": 0,
+    "brandsChecked": 220,
+    "brandsFullyCovered": 7,
+    "newCandidates": 1,
     "pendingPublication": 10
   },
   "brands": {
@@ -55246,20 +55246,88 @@
         "유효기간 임박·만료 표기 중복 행"
       ],
       "nextAction": "국내 공식 출시 또는 국내 책임판매업자·정식 수입 단품을 직접 확인할 수 있는 독립 공개 출처가 생기면 재대조. 그 전에는 해외 구매대행 목록을 국내 버전 누락 후보로 확정하지 않고 세바메드로 진행."
+    },
+    "세바메드": {
+      "brand": "세바메드",
+      "brandAliases": [
+        "SEBAMED"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "국내 공식몰 CLEARFACE·CLASSIC 전체 목록의 마지막 페이지를 확인했다. 기존 클렌징폼·클렌징바 외에 클리어페이스 젠틀 스크럽 150ml(상품 ID 643) 1건을 누락 후보로 확인했다. CLASSIC의 face/body wash는 바디 겸용이라 신규 범위에서 제외했다.",
+        "toner": "국내 공식몰 CLEARFACE 전체 목록의 마지막 페이지를 확인했으며 기존 클리어페이스 딥 클렌징 페이셜 토너 150ml 외 신규 토너는 없었다.",
+        "serum": "국내 공식몰 공개 전체 카테고리와 CLEARFACE·CLASSIC·UREA 목록에서 세럼·앰플·에센스 단품을 확인하지 못했다.",
+        "moisturizer": "국내 공식몰 CLEARFACE·CLASSIC·UREA 전체 목록의 마지막 페이지를 확인했다. 기존 클리어페이스 케어 젤, 우레아 5% 페이스 크림, 모이스처라이징 크림 외 신규 얼굴용 보습제는 없었고 바디 로션은 제외했다."
+      },
+      "sources": [
+        {
+          "url": "https://isebamed.com/category/clearface/25/",
+          "scope": "CLEARFACE 전체 5개 상품. 세안제·토너·케어 젤 및 젠틀 스크럽을 대조.",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://isebamed.com/category/classic/26/",
+          "scope": "CLASSIC 전체 9개 상품. 얼굴용 클렌징바·모이스처라이징 크림을 대조하고 바디·face/body 겸용은 제외.",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.isebamed.com/product/list.html?cate_no=89",
+          "scope": "UREA 전체 3개 상품. 얼굴용 우레아 5% 페이스 크림을 대조하고 바디 로션 2개는 제외.",
+          "pagesOpened": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:6755066c6498c2ad901fce1c",
+          "brand": "세바메드",
+          "brandAlias": "SEBAMED",
+          "name": "세바메드 클리어페이스 젠틀 스크럽",
+          "category": "cleanser",
+          "volume": "150ml",
+          "listingUrl": "https://isebamed.com/product/%ED%81%B4%EB%A6%AC%EC%96%B4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%A0%ED%8B%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-150ml/643/category/25/display/1/",
+          "image": "https://isebamed.com/web/product/small/202306/3e96679ad3b4240ebec92a72024adf34.jpg",
+          "sourceProductId": "643",
+          "sourceUrl": "https://isebamed.com/product/%ED%81%B4%EB%A6%AC%EC%96%B4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%A0%ED%8B%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-150ml/643/category/25/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinued": "not_confirmed",
+          "availability": "temporary_sold_out",
+          "status": "pr_open_ci_in_progress",
+          "formulaVerified": false,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/729",
+          "prHead": "5d74c71cf6d3c45e02488319881fc47046011111"
+        }
+      ],
+      "nextAction": "PR #729의 전체 회귀·빌드 완료 후 정확한 head를 병합하고, 6시간 운영 배포 제한이 끝난 다음 회차에 main 검색 반영을 운영에서 확인한다."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T01:45:41.409Z",
+    "checkedAt": "2026-12-08T04:47:38.719Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+    "mainCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
     "newlyMerged": 5,
     "productionVerified": 0,
     "deploymentStatus": "deferred_minimum_six_hour_interval",
-    "newPr": 716,
-    "newPrHead": "da29a94ec948e88b157a31a02d5a2a434a4ad95d",
-    "newPrStatus": "merged_pr_ci_success_main_push_in_progress",
-    "newlySubmitted": 5,
+    "newPr": 729,
+    "newPrHead": "5d74c71cf6d3c45e02488319881fc47046011111",
+    "newPrStatus": "open_ci_in_progress",
+    "newlySubmitted": true,
     "latestReadyProductionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
     "latestReadyProductionAt": "2026-12-08T00:51:25.107Z",
     "otherPendingPrs": [],
@@ -55336,7 +55404,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
     "aliasCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-    "aliasCheckedAt": "2026-12-08T01:45:41.409Z",
+    "aliasCheckedAt": "2026-12-08T04:47:38.719Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -55363,7 +55431,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+    "latestUnpublishedMain": "89643e19cc13f39abc234a6c065a27b4120c8c52",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -55845,8 +55913,8 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-08T01:45:41.409Z",
-    "productionSearchVerifiedThisRun": 2,
+    "lastProductionRequestCheckAt": "2026-12-08T04:47:38.719Z",
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
       "runId": 47908330870,
@@ -55864,7 +55932,7 @@
       "operatingActiveFormulasMissing": 0,
       "checkedAt": "2026-12-07T23:49:15.977Z"
     },
-    "requestCreatedThisBatch": true,
+    "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-06T16:59:26Z",
       "operatingBaseline": "543b9c6a2ea419254abd78de1a6012c0073bafdd",
@@ -56131,22 +56199,20 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T06:50:51.492Z",
+    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T06:50:51.492Z_and_pr_729_ci_in_progress",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4126,
     "mainWorkflowRunId": 47820000447,
     "mainWorkflowStatus": "success",
-    "newlyMergedSearchPrs": [
-      723
-    ],
+    "newlyMergedSearchPrs": [],
     "reconciledMergedSearchPrs": [
       719
     ],
-    "mainSearchRegisteredThisRun": 5,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
-      "checkedAt": "2026-12-08T01:45:41.409Z",
+      "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "latestMain": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+      "latestMain": "89643e19cc13f39abc234a6c065a27b4120c8c52",
       "retailIdsAdded": 10,
       "retailIdsRemoved": 0,
       "deploymentRequestCreated": false
@@ -56158,54 +56224,45 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "세라비"
+      "세바메드"
     ],
-    "newCandidates": 0,
-    "eligibleCandidates": 0,
-    "mainSearchRegistered": 5,
+    "newCandidates": 1,
+    "eligibleCandidates": 1,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
-    "mergedPrs": [
+    "mergedPrs": [],
+    "pendingValidation": [
       {
-        "pr": 723,
-        "mergeCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
-        "lookupIds": [
-          "listed:be4e889e96d3cab970899f91",
-          "listed:bceeb0f103bfc84dbfe6ab6f",
-          "listed:cfebdc967bc92493c0d53e25",
-          "listed:52c5bda333f7f620d79b0e29",
-          "listed:538695825259ff2e4cbf7e84"
+        "pr": 729,
+        "commit": "5d74c71cf6d3c45e02488319881fc47046011111",
+        "workflowRunId": 47988425427,
+        "status": "in_progress",
+        "passedWorkflows": [
+          47988425472,
+          47988425437,
+          47988425439
         ]
       }
     ],
-    "pendingValidation": [
-      {
-        "commit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
-        "workflowRunId": 47964870440,
-        "status": "in_progress"
-      }
-    ],
-    "nextBrandKey": "세바메드",
+    "nextBrandKey": "세타필",
     "blockedSources": [],
-    "unconfirmedSources": [
-      "세라비 국내 공식 출시·책임판매 버전 공개 목록",
-      "SSG 직접 목록(robots 정책상 공개 검색 인덱스만 확인)"
-    ],
+    "unconfirmedSources": [],
     "deployment": {
       "status": "deferred_minimum_six_hour_interval",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "latestMain": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+      "latestMain": "89643e19cc13f39abc234a6c065a27b4120c8c52",
       "pendingRetailIds": 10,
-      "checkedAt": "2026-12-08T01:45:41.409Z",
+      "checkedAt": "2026-12-08T04:47:38.719Z",
       "nextEligibleAt": "2026-12-08T06:50:51.492Z",
       "requestCreatedThisBatch": false
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
-      "brandsChecked": 219,
-      "brandsFullyCovered": 6
+      "mainCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+      "brandsChecked": 220,
+      "brandsFullyCovered": 7
     }
   }
 }
