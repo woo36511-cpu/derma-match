@@ -14,6 +14,8 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
   "listed:6fe529bf9c0c46ecad2c29ef",
   "listed:27aea88ce80ff59ed9f7a743",
   "listed:20d005cb1e8a190fd238db7b",
+  "listed:52c5bda333f7f620d79b0e29",
+  "listed:538695825259ff2e4cbf7e84",
 ]);
 
 test.each([
@@ -84,6 +86,16 @@ test.each([
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test("keeps an exact listed formula visible when an official catalog alias owns experience history", () => {
+  const product = getRoutineLookupProduct("listed:01fcd9b731680a78c1024194");
+  expect(readOfficialFormula(null, { ...product, experienceLookupId: "lookup:synthetic:142" })).not.toBeNull();
+  expect(readOfficialFormula(null, {
+    ...product,
+    experienceLookupId: "lookup:synthetic:142",
+    officialUrl: "https://www.shaishaishai.kr/product/different/999/",
+  })).toBeNull();
 });
 
 test.each(["listed:db3b65fed35fe68c402c3153", "listed:8d69506c4d264d0f0ccd1dcd", "listed:3631510bd4ba54bc136d486e", "lookup:vegreen:11"])(
