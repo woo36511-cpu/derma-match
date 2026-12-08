@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:47:38.719Z",
-  "baseCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+  "updatedAt": "2026-12-08T06:46:51.697Z",
+  "baseCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "세타필",
+  "nextBrandKey": "센카",
   "counts": {
     "queue": 475,
-    "brandsChecked": 220,
+    "brandsChecked": 222,
     "brandsFullyCovered": 7,
-    "newCandidates": 1,
-    "pendingPublication": 10
+    "newCandidates": 4,
+    "pendingPublication": 11
   },
   "brands": {
     "비오투름": {
@@ -2509,11 +2509,17 @@
       },
       "latestFaceCareRecheck": {
         "checkedAt": "2026-12-08",
+        "reconfirmedAt": "2026-12-08T06:46:51.697Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "observedRows": 5,
         "lastPage": 1,
-        "newConfirmedMissing": 0,
-        "status": "existing_face_care_comparison_rechecked",
+        "sourceProductIds": [
+          "950",
+          "951",
+          "793",
+          "797",
+          "957"
+        ],
         "lookupIds": [
           "lookup:bioturm:950",
           "lookup:bioturm:951",
@@ -2521,14 +2527,17 @@
           "listed:26a417f7e89af509fb469061",
           "lookup:bioturm:957"
         ],
-        "reconfirmedAt": "2026-12-07T23:49:15.977Z",
-        "sourceProductIds": [
-          "950",
-          "951",
-          "793",
-          "797",
-          "957"
-        ]
+        "newConfirmedMissing": 0,
+        "status": "same_five_matched_current_catalog",
+        "cleanserRecheck": {
+          "url": "https://www.bioturm.co.kr/product/list.html?cate_no=116",
+          "lastPage": 1,
+          "listed": 2,
+          "existingIds": [
+            "lookup:bioturm:291",
+            "lookup:bioturm:992"
+          ]
+        }
       }
     },
     "프랭클리": {
@@ -41186,9 +41195,11 @@
         "productionStatus": "pending_window"
       },
       "latestPermittedSourceRecheck": {
-        "checkedAt": "2026-12-06T08:14:27Z",
+        "checkedAt": "2026-12-08T06:46:51.697Z",
+        "sourceUrl": "https://minic.store/product/list.html?cate_no=60",
+        "scope": "스킨케어 1쪽 끝 재확인. 30ml 공식 독립 판매 검색 근거 미확인.",
         "status": "no_independent_full_size_30ml_evidence",
-        "scope": "30ml 공개 검색에서 200ml 본품과 함께 증정되는 표기를 재확인. 독립 정규 본품 판단 보류."
+        "lastPage": 1
       }
     },
     "미샤": {
@@ -41414,6 +41425,30 @@
           "pr": 581,
           "prHead": "b28dfe826013c99ea24c735bde4902a03c6449af",
           "mergeCommit": "fc1b8dbc3fe264d052d24e6a7ff7969e34e12b57"
+        },
+        {
+          "id": "listed:f2189f6cb29c3de8c247a4ab",
+          "brand": "미샤",
+          "brandAlias": "MISSHA",
+          "name": "미샤 수퍼 오프 클렌징 오일 드라이니스 오프",
+          "category": "cleanser",
+          "volume": "305ml",
+          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00109417",
+          "image": "https://static.ableshop.kr/ext/images/goods/top/23/06/27/01/BO00109417/500/500/0000306021.png",
+          "sourceProductId": "BO00109417",
+          "stockStatus": "listed",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-08",
+          "registration": "pending_ci",
+          "pr": 734,
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
+          "alternateEvidence": [
+            {
+              "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000653698153&salestrNo=6005&siteNo=7024",
+              "sourceProductId": "1000653698153",
+              "observation": "공개 상세의 동일 305ml 단품. 다른 판매자 행은 중복 제외."
+            }
+          ]
         }
       ],
       "sourceFallback": {
@@ -41435,15 +41470,12 @@
         "productionStatus": "pending_window"
       },
       "latestPermittedSourceRecheck": {
-        "checkedAt": "2026-12-06T08:14:27Z",
-        "sourceUrl": "https://www.ssg.com/disp/brandShop.ssg?brandId=2000013723",
-        "scope": "공개 조회에서 클렌징 크림과 클렌징 폼을 표본 대조",
-        "status": "partial_no_new_confirmed",
-        "existingLookupIds": [
-          "listed:d69f5a018b3e5df5fa9a1ea4",
-          "listed:022d244a98e0783415209d27"
-        ],
-        "lastPage": null
+        "checkedAt": "2026-12-08T06:46:51.697Z",
+        "sourceUrl": "https://m.ableshop.kr/product/goods/main?brndId=1&disCateId=20000102",
+        "scope": "에이블샵 모바일 클렌징 공개 표본, 에이블샵 공식 단품 상세 및 SSG 공개 브랜드관·개별 상세 대조. 올리브영 비폴렌 토너 대체 검색은 동일 단품 근거 미확인.",
+        "status": "partial_one_confirmed_candidate",
+        "lastPage": null,
+        "sourceProductId": "BO00109417"
       }
     },
     "미프": {
@@ -55310,22 +55342,223 @@
           "status": "pr_open_ci_in_progress",
           "formulaVerified": false,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/729",
-          "prHead": "5d74c71cf6d3c45e02488319881fc47046011111"
+          "prHead": "f5b38bd6bda006df05d62a0ebb991f3048d20525",
+          "registration": "merged",
+          "pr": 729,
+          "mergeCommit": "0a9839308e80fa813f360fbdf12ffe67937627be"
         }
       ],
       "nextAction": "PR #729의 전체 회귀·빌드 완료 후 정확한 head를 병합하고, 6시간 운영 배포 제한이 끝난 다음 회차에 main 검색 반영을 운영에서 확인한다."
+    },
+    "세타필": {
+      "brand": "세타필",
+      "aliases": [
+        "Cetaphil"
+      ],
+      "checkedAt": "2026-12-08",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 얼굴용 젠틀 스킨 클렌저 및 올리브영 473ml는 기본 카탈로그 동일품. 데일리 페이셜·하이드레이팅 폼은 기존 판매처 ID.",
+        "toner": "공식 전체/페이스 목록에서 전용 토너 미노출. 시카 밸런싱 150ml 기존 ID 유지.",
+        "serum": "공식 옵티멀 세럼 30ml 국내 판매처 버전 대조 대기. 시카 리스토어링 30ml 기존 ID.",
+        "moisturizer": "공식 헬시 글로우 크림 표기 50ml와 판매 종료된 국내 묶음 48g 표기 대조 대기. 시카 세라 45ml 기존 ID."
+      },
+      "sources": [
+        {
+          "url": "https://www.cetaphil.co.kr/제품",
+          "scope": "공식 전체 8개",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cetaphil.co.kr/제품/페이스",
+          "scope": "공식 페이스 4개",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cetaphil.co.kr/cleansers.html",
+          "scope": "공식 클렌저 2개",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cetaphil.co.kr/moisturizers/facial-moisturizers-serums",
+          "scope": "공식 얼굴 보습·세럼 2개",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A000565",
+          "scope": "동적 브랜드관 상품 목록 미표시, 젠틀 스킨 클렌저 단품은 상세로 대조",
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://www.cetaphil.co.kr/sitemap.xml",
+          "scope": "공개 조회에서 내용 미확인",
+          "lastPage": null,
+          "status": "unconfirmed"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "세타필 옵티멀 하이드레이션 48시간 액티베이션 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "KR_302990117004",
+          "sourceUrl": "https://www.cetaphil.co.kr/moisturizers/옵티멀-하이드레이션-48-시간-액티베이션-세럼/KR_302990117004.html",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "국내 판매처 상세에서 동일 버전 단품 구매 연결 미확인"
+        },
+        {
+          "name": "세타필 옵티멀 하이드레이션 헬시 글로우 데일리 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "KR_302990117011",
+          "sourceUrl": "https://www.cetaphil.co.kr/moisturizers/옵티멀-하이드레이션-헬시-글로우-데일리-크림/KR_302990117011.html",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 50ml와 국내 판매종료 상품 48g의 동일성 및 현재 단품 판매 미확인"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 전체 상품 및 공개 사이트맵"
+      ]
+    },
+    "세포랩": {
+      "brand": "세포랩",
+      "aliases": [
+        "cepoLAB"
+      ],
+      "checkedAt": "2026-12-08",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 솝 100g 단품과 얼굴 세안 용도 확인. 3입은 동일 본품.",
+        "toner": "공식 전체 카테고리에 독립 토너 미표시.",
+        "serum": "기존 90% 100ml/30ml와 블렌디드 50% ID 유지. 별도 하이드레이션 155ml 단품 확인. 일반 90% 155ml는 기존 라인과 버전 미확인.",
+        "moisturizer": "모이스처라이저 80ml 공식 단품과 올리브영 브랜드관에서 확인."
+      },
+      "sources": [
+        {
+          "url": "https://cepolab.com/category/shop/24",
+          "scope": "공식 전체 10개, 페이지 이동 표시 없음",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cepolab.com/category/에센스/26",
+          "scope": "공식 에센스 4개",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cepolab.com/category/모이스처라이저/46/",
+          "scope": "공식 보습 1개",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cepolab.com/category/솝/27/",
+          "scope": "공식 솝 2개, 1개는 3입",
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cepolab.com/sitemap.xml",
+          "scope": "공개 조회에서 내용 미확인",
+          "lastPage": null,
+          "status": "unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A020883",
+          "scope": "공개 브랜드관 대표 상품만 확인",
+          "lastPage": null,
+          "status": "partial"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:f8ede079981892564de63616",
+          "brand": "세포랩",
+          "brandAlias": "cepoLAB",
+          "name": "세포랩 바이오제닉 에센스 90% 하이드레이션",
+          "category": "serum",
+          "volume": "155ml",
+          "listingUrl": "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-90-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-155ml/40/category/24/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1044b56575658055/cepolab1/web/product/small/20260713/7f02a1b096e1e33ef45c262b3375e53d.jpg",
+          "sourceProductId": "40",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-08",
+          "registration": "pending_ci",
+          "pr": 734,
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d"
+        },
+        {
+          "id": "listed:a692208e767935adc63ea9ad",
+          "brand": "세포랩",
+          "brandAlias": "cepoLAB",
+          "name": "세포랩 바이오제닉 모이스처라이저",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "listingUrl": "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80-80ml/55/category/24/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1044b56575658055/cepolab1/web/product/small/20260713/66f584eac0d63ae077082fc1c5c9c351.png",
+          "sourceProductId": "55",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-08",
+          "registration": "pending_ci",
+          "pr": 734,
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d"
+        },
+        {
+          "id": "listed:924a59f7e6cfe02d09601981",
+          "brand": "세포랩",
+          "brandAlias": "cepoLAB",
+          "name": "세포랩 바이오제닉 솝",
+          "category": "cleanser",
+          "volume": "100g",
+          "listingUrl": "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%86%9D-100g/41/category/24/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1044b56575658055/cepolab1/web/product/small/20260713/173e8c33d35ec78c5477d2f013bd0752.png",
+          "sourceProductId": "41",
+          "stockStatus": "temporarily_out_of_stock",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-08",
+          "registration": "pending_ci",
+          "pr": 734,
+          "prHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "세포랩 바이오제닉 에센스 90%",
+          "category": "serum",
+          "volume": "155ml",
+          "sourceProductId": "38",
+          "sourceUrl": "https://cepolab.com/product/세포랩-바이오제닉-에센스-90-155ml/38/category/24/display/1/",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "기존 일반 90% 에센스의 100ml/30ml 판매처판과 사이즈·버전 대조 대기",
+          "existingId": "listed:f5ea8da383c97c6c9c738d65"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 올리브영 전체 페이지"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T04:47:38.719Z",
+    "checkedAt": "2026-12-08T06:46:51.697Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
-    "newlyMerged": 5,
+    "mainCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
+    "newlyMerged": 1,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_minimum_six_hour_interval",
-    "newPr": 729,
-    "newPrHead": "5d74c71cf6d3c45e02488319881fc47046011111",
+    "deploymentStatus": "deferred_minimum_six_hour_interval_and_next_slot",
+    "newPr": 734,
+    "newPrHead": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
     "newPrStatus": "open_ci_in_progress",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -55354,7 +55587,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 10,
+    "nextProductionPending": 11,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -55400,7 +55633,7 @@
       },
       "nextEligibleAt": "2026-12-08T06:50:51.492Z"
     },
-    "nextProductionEligibleAt": "2026-12-08T06:50:51.492Z",
+    "nextProductionEligibleAt": "2026-12-08T07:15:00.000Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
     "aliasCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -55431,7 +55664,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+    "latestUnpublishedMain": "0a9839308e80fa813f360fbdf12ffe67937627be",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -55913,7 +56146,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-08T04:47:38.719Z",
+    "lastProductionRequestCheckAt": "2026-12-08T06:46:51.697Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "2821b014a6f3275b250d00e843d5fc290a5cb232",
@@ -55923,14 +56156,14 @@
       "productionBuild": "success"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "workflowRunId": 47944282704,
+      "commit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
+      "workflowRunId": 48001163737,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
-      "rawSearchCatalogIdsAddedSinceProduction": 14,
+      "rawSearchCatalogIdsAddedSinceProduction": 10,
       "operatingActiveFormulasMissing": 0,
-      "checkedAt": "2026-12-07T23:49:15.977Z"
+      "checkedAt": "2026-12-08T06:46:51.697Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
@@ -56204,11 +56437,13 @@
     "mainCatalogCount": 4126,
     "mainWorkflowRunId": 47820000447,
     "mainWorkflowStatus": "success",
-    "newlyMergedSearchPrs": [],
+    "newlyMergedSearchPrs": [
+      729
+    ],
     "reconciledMergedSearchPrs": [
       719
     ],
-    "mainSearchRegisteredThisRun": 0,
+    "mainSearchRegisteredThisRun": 1,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -56224,45 +56459,53 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "세바메드"
+      "비오투름",
+      "세타필",
+      "세포랩",
+      "미샤",
+      "미닉"
     ],
-    "newCandidates": 1,
-    "eligibleCandidates": 1,
-    "mainSearchRegistered": 0,
+    "newCandidates": 4,
+    "eligibleCandidates": 4,
+    "mainSearchRegistered": 1,
     "productionSearchVerified": 0,
-    "mergedPrs": [],
+    "mergedPrs": [
+      729
+    ],
     "pendingValidation": [
       {
-        "pr": 729,
-        "commit": "5d74c71cf6d3c45e02488319881fc47046011111",
-        "workflowRunId": 47988425427,
-        "status": "in_progress",
-        "passedWorkflows": [
-          47988425472,
-          47988425437,
-          47988425439
-        ]
+        "pr": 734,
+        "commit": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
+        "status": "in_progress"
       }
     ],
-    "nextBrandKey": "세타필",
+    "nextBrandKey": "센카",
     "blockedSources": [],
-    "unconfirmedSources": [],
+    "unconfirmedSources": [
+      "세타필·세포랩 사이트맵",
+      "올리브영 세타필·세포랩 전체 목록",
+      "미샤 공식 전체·SSG 마지막 페이지",
+      "미닉 무신사 30ml"
+    ],
     "deployment": {
-      "status": "deferred_minimum_six_hour_interval",
+      "status": "deferred_minimum_six_hour_interval_and_next_slot",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_3XPnDdZf65za9NmmJbVdRU6yuQtH",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
-      "latestMain": "89643e19cc13f39abc234a6c065a27b4120c8c52",
-      "pendingRetailIds": 10,
-      "checkedAt": "2026-12-08T04:47:38.719Z",
-      "nextEligibleAt": "2026-12-08T06:50:51.492Z",
+      "latestMain": "0a9839308e80fa813f360fbdf12ffe67937627be",
+      "verifiedCandidate": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
+      "verifiedCandidateWorkflowRunId": 48001163737,
+      "pendingRetailIds": 11,
+      "checkedAt": "2026-12-08T06:46:51.697Z",
+      "nextEligibleAt": "2026-12-08T07:15:00.000Z",
       "requestCreatedThisBatch": false
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "89643e19cc13f39abc234a6c065a27b4120c8c52",
-      "brandsChecked": 220,
-      "brandsFullyCovered": 7
+      "mainCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
+      "brandsChecked": 222,
+      "brandsFullyCovered": 7,
+      "method": "이전 원장과 현재 main 간 기본·확장·검색 범위 코드 동일. 판매처 목록의 유일한 신규 ID는 기존 브랜드 세바메드."
     }
   }
 }
