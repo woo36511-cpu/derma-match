@@ -72,6 +72,7 @@ function hasReviewedRetailerDisclosure(product, saved, review, historicRow) {
   // A later crawler parser miss is not evidence that an exact reviewed formula changed.
   // Retain only the still-active byte-identical record; archive history alone can never reactivate it.
   return ["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(lastHold.failureReason) &&
+    (lastHold.declarationState == null || lastHold.declarationState === "absent") &&
     lastHold.retryAction !== "reverify_current_label" &&
     Object.values(historicRow.versions ?? {}).some(version =>
       JSON.stringify(version?.previousVerified) === JSON.stringify(saved));
@@ -148,7 +149,11 @@ if (archive) {
     const reason = safetyHolds.has(id) ? "full_formula_or_identity_unconfirmed" : excluded.has(id) ? "excluded_or_discontinued" : !product ? "listing_missing" : product.sourceMarket && product.sourceMarket !== "KR" ? "market_unconfirmed" : review?.status ?? "identity_or_evidence_unconfirmed";
     const attemptedAt = [review?.attemptedAt, report.checkedAt, saved.checkedAt].filter(value => Number.isFinite(Date.parse(value))).sort((a,b) => Date.parse(b)-Date.parse(a))[0] ?? null;
     row.latestRecheck = { reason, attemptedAt, sourceUrl: product?.officialUrl ?? null, previousEvidenceHash: hash,
-      ...(reason === "full_formula_or_identity_unconfirmed" && (safetyHolds.get(id) ?? review?.failureReason) ? { failureReason: safetyHolds.get(id) ?? review.failureReason, retryAction: safetyHolds.has(id) ? "reverify_current_label" : review.retryAction ?? null } : {}) };
+      ...(reason === "full_formula_or_identity_unconfirmed" && (safetyHolds.get(id) ?? review?.failureReason) ? {
+        failureReason: safetyHolds.get(id) ?? review.failureReason,
+        declarationState: review?.declarationState ?? null,
+        retryAction: safetyHolds.has(id) ? "reverify_current_label" : review.retryAction ?? null,
+      } : {}) };
   }
   // A newly detected conflict for an already inactive SKU must not disappear merely
   // because there is no current live record to archive.
@@ -160,7 +165,7 @@ if (archive) {
         Date.parse(review.attemptedAt) <= Date.parse(row.latestRecheck?.attemptedAt)) continue;
     row.latestRecheck = { ...row.latestRecheck, reason: "full_formula_or_identity_unconfirmed",
       attemptedAt: review.attemptedAt, sourceUrl: product.officialUrl, failureReason: reason,
-      retryAction: "reverify_current_label" };
+      declarationState: review.declarationState ?? null, retryAction: "reverify_current_label" };
   }
   for (const [id, row] of Object.entries(archive.products)) {
     row.currentlyActive = Object.hasOwn(formulas, id);
