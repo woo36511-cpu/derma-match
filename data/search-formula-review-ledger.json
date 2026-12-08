@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:45:57.000Z",
-  "catalogCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-  "previousVerifiedFormulaRecords": 345,
-  "lastCheckedLookupId": "listed:0af27a6275dc7e5bc6332c09",
+  "updatedAt": "2026-12-08T10:56:31.000Z",
+  "catalogCommit": "02380dadbe707392be2767723a99e5b246f3e011",
+  "previousVerifiedFormulaRecords": 350,
+  "lastCheckedLookupId": "listed:f5d79e547842e2025d4c86c1",
   "nextLookupIds": [
-    "listed:921b4bd643d7d5711382aa6a",
-    "listed:bbac6b4116e1469419f7c87a",
-    "listed:1fd3a9d23945eff337358939",
-    "listed:9461e4a73934c57d608409c5",
-    "listed:f5d79e547842e2025d4c86c1"
+    "listed:5ac4eed8de92c29b2be05ef4",
+    "listed:974cfbc4e0164f94d9014cd4",
+    "listed:d3650841e3df7745c371184f",
+    "listed:692d7235e44272db440544f8",
+    "listed:8760320de2edfbfe1fded00c"
   ],
   "deferredLookupIds": [
     {
@@ -864,6 +864,41 @@
       "nextAction": "올리브영 단품 고시 또는 카버코리아 동일 SKU/EAN 자료나 국내 포장 뒷면 확인.",
       "evidenceUrl": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/Beauty/EssenceSerumAmpoule/AHC-Colla-Juvenation-Lift-4-Treatment-Essence/p/693274",
       "checkedAt": "2026-12-08T09:45:57.000Z"
+    },
+    {
+      "id": "listed:921b4bd643d7d5711382aa6a",
+      "reason": "GS SHOP 40ml 고시와 컬리 40ml 고시가 기초 처방부터 서로 달라 동일 국내 제품의 리뉴얼 전후 또는 채널별 처방 버전을 확정할 수 없음.",
+      "nextAction": "카버코리아 현행 공식 고시, 동일 EAN의 최신 국내 포장 뒷면 또는 제조일자와 연결된 전성분 확보.",
+      "evidenceUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1094598576",
+      "checkedAt": "2026-12-08T10:56:31.000Z"
+    },
+    {
+      "id": "listed:bbac6b4116e1469419f7c87a",
+      "reason": "지그재그의 동일 제품명·40ml 본품 전체 전성분은 읽을 수 있으나 올리브영 등록 ID의 현행 처방과 연결할 EAN·제조일자·포장 고시가 없어 직접 확인 처리하지 않음.",
+      "nextAction": "올리브영 법정 고시 또는 카버코리아 동일 EAN/현행 포장 뒷면으로 처방 버전 연결.",
+      "evidenceUrl": "https://zigzag.kr/catalog/products/170857552",
+      "checkedAt": "2026-12-08T10:56:31.000Z"
+    },
+    {
+      "id": "listed:1fd3a9d23945eff337358939",
+      "reason": "컬리 40ml 전체 고시 색인에 '12 산다이올', '플리글리세릴' 등 다수 OCR·띄어쓰기 손상이 있어 전성분 원문을 정확히 복원할 수 없음.",
+      "nextAction": "카버코리아·공식 판매처의 원문 텍스트 또는 판독 가능한 국내 포장 뒷면 확보.",
+      "evidenceUrl": "https://www.kurly.com/goods/1000516311",
+      "checkedAt": "2026-12-08T10:56:31.000Z"
+    },
+    {
+      "id": "listed:9461e4a73934c57d608409c5",
+      "reason": "컬리 현행 판매 고시와 공개 성분 DB의 30ml 성분표가 효모추출물/호노키올, 하이드롤라이즈드해삼/해면, 향료 및 레티노이드 항목에서 달라 처방 버전을 확정할 수 없음.",
+      "nextAction": "올리브영 법정 고시, 카버코리아 현행 공식 고시 또는 동일 EAN 국내 포장 뒷면으로 최신 처방 확정.",
+      "evidenceUrl": "https://www.kurly.com/goods/1002284501",
+      "checkedAt": "2026-12-08T10:56:31.000Z"
+    },
+    {
+      "id": "listed:f5d79e547842e2025d4c86c1",
+      "reason": "2026-08-12 사용기한 SSG 고시와 국내 판매처 전성분은 일치하지만, 2027-03-26 사용기한의 더 최신 SSG 상품은 전체 전성분을 상세페이지 참조로만 표시해 현행 처방 동일성을 확인할 수 없음.",
+      "nextAction": "2027-03-26 사용기한 본품의 포장 뒷면 또는 카버코리아·현행 판매처 전체 전성분 고시 확보.",
+      "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000021138624",
+      "checkedAt": "2026-12-08T10:56:31.000Z"
     }
   ],
   "records": [
@@ -24855,84 +24890,161 @@
       "publication": "ledger_only_unconfirmed",
       "reason": "올리브영 단품 130ml는 식별되나 공개 본문에서 전체 전성분 미노출. 코스트코 국내 130ml 2개입 법정 고시는 읽을 수 있으나 두 채널의 현행 처방 버전 연결은 미확인.",
       "nextAction": "올리브영 단품 고시 또는 카버코리아 동일 SKU/EAN 자료나 국내 포장 뒷면 확인."
+    },
+    {
+      "id": "listed:921b4bd643d7d5711382aa6a",
+      "name": "AHC 프로 샷 콜라 쥬비네이션 리프트 4 인트라 세럼",
+      "category": "serum",
+      "volume": "40ml",
+      "sourceProductId": "7989173781",
+      "sourceUrl": "https://www.coupang.com/vp/products/7989173781",
+      "listingUrl": "https://www.coupang.com/vp/products/7989173781",
+      "evidenceUrl": "https://www.gsshop.com/prd/prd.gs?prdid=1094598576",
+      "evidenceUrls": [
+        "https://www.gsshop.com/prd/prd.gs?prdid=1094598576",
+        "https://www.kurly.com/goods/1000516231"
+      ],
+      "market": "KR",
+      "version": "국내 판매 40ml 처방 버전 충돌",
+      "checkedAt": "2026-12-08T10:56:31.000Z",
+      "status": "unverified_formula_conflict",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "GS SHOP 40ml 고시와 컬리 40ml 고시가 기초 처방부터 서로 달라 동일 국내 제품의 리뉴얼 전후 또는 채널별 처방 버전을 확정할 수 없음.",
+      "nextAction": "카버코리아 현행 공식 고시, 동일 EAN의 최신 국내 포장 뒷면 또는 제조일자와 연결된 전성분 확보."
+    },
+    {
+      "id": "listed:bbac6b4116e1469419f7c87a",
+      "name": "AHC 프로 샷 히알루로 딥 볼륨 5 인트라 세럼",
+      "category": "serum",
+      "volume": "40ml",
+      "sourceProductId": "A000000263736",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263736",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263736",
+      "evidenceUrl": "https://zigzag.kr/catalog/products/170857552",
+      "market": "KR",
+      "version": "국내 판매 40ml 동일 SKU 버전 연결 대기",
+      "checkedAt": "2026-12-08T10:56:31.000Z",
+      "status": "unverified_evidence_pending",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "지그재그의 동일 제품명·40ml 본품 전체 전성분은 읽을 수 있으나 올리브영 등록 ID의 현행 처방과 연결할 EAN·제조일자·포장 고시가 없어 직접 확인 처리하지 않음.",
+      "nextAction": "올리브영 법정 고시 또는 카버코리아 동일 EAN/현행 포장 뒷면으로 처방 버전 연결."
+    },
+    {
+      "id": "listed:1fd3a9d23945eff337358939",
+      "name": "AHC 프로샷 글루타 액티베이션 브라이트 3 인트라 세럼",
+      "category": "serum",
+      "volume": "40ml",
+      "sourceProductId": "8144911974",
+      "sourceUrl": "https://www.coupang.com/vp/products/8144911974",
+      "listingUrl": "https://www.coupang.com/vp/products/8144911974",
+      "evidenceUrl": "https://www.kurly.com/goods/1000516311",
+      "market": "KR",
+      "version": "국내 판매 40ml 공개 고시 판독 불충분",
+      "checkedAt": "2026-12-08T10:56:31.000Z",
+      "status": "unverified_evidence_unparseable",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "컬리 40ml 전체 고시 색인에 '12 산다이올', '플리글리세릴' 등 다수 OCR·띄어쓰기 손상이 있어 전성분 원문을 정확히 복원할 수 없음.",
+      "nextAction": "카버코리아·공식 판매처의 원문 텍스트 또는 판독 가능한 국내 포장 뒷면 확보."
+    },
+    {
+      "id": "listed:9461e4a73934c57d608409c5",
+      "name": "AHC 프로샷 포어이레이저 세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "A000000251364",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000251364",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000251364",
+      "evidenceUrl": "https://www.kurly.com/goods/1002284501",
+      "evidenceUrls": [
+        "https://www.kurly.com/goods/1002284501",
+        "https://sungyesa.com/beauty/104572"
+      ],
+      "market": "KR",
+      "version": "국내 판매 30ml 처방 버전 충돌",
+      "checkedAt": "2026-12-08T10:56:31.000Z",
+      "status": "unverified_formula_conflict",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "컬리 현행 판매 고시와 공개 성분 DB의 30ml 성분표가 효모추출물/호노키올, 하이드롤라이즈드해삼/해면, 향료 및 레티노이드 항목에서 달라 처방 버전을 확정할 수 없음.",
+      "nextAction": "올리브영 법정 고시, 카버코리아 현행 공식 고시 또는 동일 EAN 국내 포장 뒷면으로 최신 처방 확정."
+    },
+    {
+      "id": "listed:f5d79e547842e2025d4c86c1",
+      "name": "AHC 온리포맨 폼 클렌저",
+      "category": "cleanser",
+      "volume": "140ml",
+      "sourceProductId": "18481065",
+      "sourceUrl": "https://www.coupang.com/vp/products/18481065",
+      "listingUrl": "https://www.coupang.com/vp/products/18481065",
+      "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000021138624",
+      "evidenceUrls": [
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000021138624",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000522655472",
+        "https://www.thessan.com/m/product.html?branduid=614264"
+      ],
+      "market": "KR",
+      "version": "국내 판매 140ml 현행 처방 연결 대기",
+      "checkedAt": "2026-12-08T10:56:31.000Z",
+      "status": "unverified_current_version_pending",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "2026-08-12 사용기한 SSG 고시와 국내 판매처 전성분은 일치하지만, 2027-03-26 사용기한의 더 최신 SSG 상품은 전체 전성분을 상세페이지 참조로만 표시해 현행 처방 동일성을 확인할 수 없음.",
+      "nextAction": "2027-03-26 사용기한 본품의 포장 뒷면 또는 카버코리아·현행 판매처 전체 전성분 고시 확보."
     }
   ],
   "counts": {
-    "searchEligible": 8368,
-    "verifiedInMain": 347,
-    "pendingInMain": 8021,
-    "verifiedLedgerOnly": 8
+    "searchEligible": 8370,
+    "verifiedInMain": 352,
+    "pendingInMain": 8018,
+    "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+  "catalogCountCommit": "02380dadbe707392be2767723a99e5b246f3e011",
   "lastBatch": {
-    "newVerified": 4,
-    "newVerifiedLedgerOnly": 4,
-    "reused": 2,
-    "unverified": 1,
+    "newVerified": 0,
+    "newVerifiedLedgerOnly": 0,
+    "reused": 0,
+    "unverified": 5,
     "outOfScope": 0,
     "lookupIds": [
-      "listed:24b8ad8eb05d84963ede4719",
-      "listed:f62774af9a9c25e4b97cf307",
-      "listed:ff0a20456ac872239a87512b",
-      "listed:96eed3b55a31a67bba645dc3",
-      "listed:0af27a6275dc7e5bc6332c09"
-    ],
-    "reusedLookupIds": [
-      "listed:52c5bda333f7f620d79b0e29",
-      "listed:538695825259ff2e4cbf7e84"
-    ],
-    "unconfirmedLookupIds": [
-      "listed:0af27a6275dc7e5bc6332c09"
-    ],
-    "remainingPending": 8021,
-    "nextLookupIds": [
       "listed:921b4bd643d7d5711382aa6a",
       "listed:bbac6b4116e1469419f7c87a",
       "listed:1fd3a9d23945eff337358939",
       "listed:9461e4a73934c57d608409c5",
       "listed:f5d79e547842e2025d4c86c1"
     ],
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "publication": "pr_736_ci_pending",
+    "reusedLookupIds": [],
+    "unconfirmedLookupIds": [
+      "listed:921b4bd643d7d5711382aa6a",
+      "listed:bbac6b4116e1469419f7c87a",
+      "listed:1fd3a9d23945eff337358939",
+      "listed:9461e4a73934c57d608409c5",
+      "listed:f5d79e547842e2025d4c86c1"
+    ],
+    "remainingPending": 8018,
+    "nextLookupIds": [
+      "listed:5ac4eed8de92c29b2be05ef4",
+      "listed:974cfbc4e0164f94d9014cd4",
+      "listed:d3650841e3df7745c371184f",
+      "listed:692d7235e44272db440544f8",
+      "listed:8760320de2edfbfe1fded00c"
+    ],
+    "actualMerge": true,
+    "mergedThisBatch": 5,
+    "publication": "pr_736_merged",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/736"
     ],
     "userActionRequired": false,
     "ci": {
       "pr": 736,
-      "status": "ci_pending",
-      "checkedAt": "2026-12-08T09:45:57.000Z",
-      "currentHead": "05f93742c0dab8b88b5557e4c17af891a94b89e1",
-      "readOnlyReplayRunId": 48032810126,
-      "regressionRunId": 48032810354,
-      "previousFailures": [
-        {
-          "head": "8ae3f53b7557276d983fc4a8ecd6157a38c99055",
-          "runId": 48014050594,
-          "failingIds": [
-            "listed:52c5bda333f7f620d79b0e29",
-            "listed:538695825259ff2e4cbf7e84"
-          ],
-          "cause": "non_idempotent_benign_parser_recheck_deactivated_exact_active_formulas"
-        },
-        {
-          "head": "b9ea68988f04f429d2c31ffb78c1165e21f461d7",
-          "runId": 48016857775,
-          "artifactSourceRunId": 48003696132,
-          "failingIds": [
-            "listed:52c5bda333f7f620d79b0e29",
-            "listed:538695825259ff2e4cbf7e84"
-          ],
-          "beforeActive": 282,
-          "afterActive": 245,
-          "sameAffectedIds": true,
-          "diagnosis": "기존 게시된 두 ID의 원본 고시는 일치했으나 기존 보존 방식에 제품별 근거 레코드가 없었음. 기존 게시기 규칙을 유지하고 검수 URL·용량·전성분 해시를 두 ID에 연결."
-        }
-      ]
+      "status": "all_success_merged",
+      "checkedAt": "2026-12-08T10:56:31.000Z",
+      "currentHead": "cb4d904a92d6dec1f28d2fd320093e2dccab6d9c",
+      "readOnlyReplayRunId": 48042647610,
+      "regressionRunId": 48042647888,
+      "workflowsPassed": 8,
+      "buildProductionBundle": "success"
     }
   },
-  "mergeCommit": "95ccb39c721ef10c61de8feed5f66ef6d867092d",
+  "mergeCommit": "02380dadbe707392be2767723a99e5b246f3e011",
   "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
   "outOfScopeLookupIds": [
     {
@@ -30174,8 +30286,8 @@
   },
   "pendingPublication": {
     "pr": 736,
-    "status": "open_ci_pending",
-    "head": "05f93742c0dab8b88b5557e4c17af891a94b89e1",
+    "status": "merged_handed_off",
+    "head": "cb4d904a92d6dec1f28d2fd320093e2dccab6d9c",
     "verifiedLookupIds": [
       "listed:2fb8110a7d98168e803597ee",
       "listed:24b8ad8eb05d84963ede4719",
@@ -30184,14 +30296,11 @@
       "listed:96eed3b55a31a67bba645dc3"
     ],
     "productionDeploymentRequested": false,
-    "handedOffToRegisteredBrandAutomation": false,
-    "checkedAt": "2026-12-08T09:45:57.000Z",
-    "preservedVerifiedLookupIds": [
-      "listed:52c5bda333f7f620d79b0e29",
-      "listed:538695825259ff2e4cbf7e84"
-    ],
-    "readOnlyReplayRunId": 48032810126,
-    "regressionRunId": 48032810354
+    "handedOffToRegisteredBrandAutomation": true,
+    "checkedAt": "2026-12-08T10:56:31.000Z",
+    "mergeCommit": "02380dadbe707392be2767723a99e5b246f3e011",
+    "readOnlyReplayRunId": 48042647610,
+    "regressionRunId": 48042647888
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -30215,18 +30324,18 @@
   "lastRecheckedLookupId": "lookup:avca:277",
   "countByCategory": {
     "cleanser": {
-      "searchEligible": 1756,
-      "verifiedInMain": 93,
-      "pendingInMain": 1663
+      "searchEligible": 1757,
+      "verifiedInMain": 96,
+      "pendingInMain": 1661
     },
     "toner": {
       "searchEligible": 1455,
-      "verifiedInMain": 46,
-      "pendingInMain": 1409
+      "verifiedInMain": 47,
+      "pendingInMain": 1408
     },
     "serum": {
-      "searchEligible": 2433,
-      "verifiedInMain": 80,
+      "searchEligible": 2434,
+      "verifiedInMain": 81,
       "pendingInMain": 2353
     },
     "moisturizer": {
@@ -30247,17 +30356,17 @@
     "status": "replacement_merged_original_closed",
     "idRangeValidation": "20_to_24_digit_supported",
     "latestRetailIdAudit": {
-      "retailUniqueIds": 4136,
+      "retailUniqueIds": 4143,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
         "23": 9,
-        "24": 4064
+        "24": 4071
       },
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
-      "description": "전체 retail 검색용 고유 ID 형식 점검. 후속 검수 대상 및 완료 수와 별개."
+      "description": "최신 main 전체 retail 검색용 고유 ID 형식 점검. 20~24자리 호환 범위 내이며 검수 완료 수와 별개."
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
@@ -30331,17 +30440,33 @@
       ],
       "postMergeRegressionRunId": 48001163737,
       "postMergeRegressionStatus": "in_progress"
+    },
+    {
+      "pr": 736,
+      "status": "merged",
+      "head": "cb4d904a92d6dec1f28d2fd320093e2dccab6d9c",
+      "verifiedLookupIds": [
+        "listed:2fb8110a7d98168e803597ee",
+        "listed:24b8ad8eb05d84963ede4719",
+        "listed:f62774af9a9c25e4b97cf307",
+        "listed:ff0a20456ac872239a87512b",
+        "listed:96eed3b55a31a67bba645dc3"
+      ],
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true,
+      "mergeCommit": "02380dadbe707392be2767723a99e5b246f3e011",
+      "mergedAt": "2026-12-08T10:56:31.000Z",
+      "readOnlyReplayRunId": 48042647610,
+      "regressionRunId": 48042647888
     }
   ],
   "newSearchIntake": {
-    "catalogCommit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+    "catalogCommit": "02380dadbe707392be2767723a99e5b246f3e011",
     "lookupIds": [
-      "listed:f8ede079981892564de63616",
-      "listed:a692208e767935adc63ea9ad",
-      "listed:924a59f7e6cfe02d09601981",
-      "listed:f2189f6cb29c3de8c247a4ab"
+      "listed:fd930afbdecac091825024cb",
+      "listed:8acc6bf5ad7b5f97ecb65420"
     ],
-    "pr": 734,
+    "pr": 739,
     "status": "queued_for_formula_review"
   }
 }
