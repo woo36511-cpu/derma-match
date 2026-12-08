@@ -42,3 +42,48 @@ test('reviewed Bioderma snapshots preserve Abib and all sixteen holds with the r
   assert.deepEqual(after.filter(r=>!targets.has(r.lookupId)),before.filter(r=>!targets.has(r.lookupId)));
   assert.ok(targetRows.find(r=>r.lookupId==='lookup:bioderma:1463').gaps.includes('existing_recheck_hold_requires_explicit_resolution'));
 });
+
+test('listed IDs obey bridge syntax without weakening existing evidence guards',()=>{
+ const id='listed:0123456789abcdef01234567';
+ const fixture={...formulas[b],name:'Synthetic listed cleanser'};
+ const listing={...fixture,id,officialUrl:fixture.sourceUrl,sourceMarket:'KR'};
+ const evidence={...rec(b),lookupId:id,formulaHash:fingerprint(fixture)};
+ const input={main,batches:[{[id]:evidence}],formulas:{...formulas,[id]:fixture},listings:{products:[...listings.products,listing]},fingerprint};
+ const r=mergeEvidence(input);
+ assert.deepEqual(r.added,[id]);assert.deepEqual(r.evidence[a],main[a]);assert.equal(r.approvalEffect,'none');
+ assert.deepEqual(mergeEvidence({...input,main:r.evidence}).evidence,r.evidence);
+ assert.throws(()=>mergeEvidence({...input,listings:{products:listings.products}}),/identity/);
+ assert.throws(()=>mergeEvidence({...input,listings:{...input.listings,discontinued:[{id}]}}),/identity/);
+ assert.throws(()=>mergeEvidence({...input,batches:[{[id]:{...evidence,formulaHash:'0'.repeat(64)}}]}),/formula hash/);
+ const wrong=structuredClone(evidence);wrong.facts.facialUse.sourceUrl='https://other.example/';
+ assert.throws(()=>mergeEvidence({...input,batches:[{[id]:wrong}]}),/invalid fact/);
+ const different=structuredClone(evidence);different.facts.facialUse.value='body';
+ assert.throws(()=>mergeEvidence({...input,batches:[{[id]:evidence},{[id]:different}]}),/different evidence|fact_value_conflict/);
+ for(const invalid of ['listed:123','listed:0123456789ABCDEF01234567','listed:0123456789abcdef012345678','listed:gggggggggggggggggggg']){
+  assert.throws(()=>mergeEvidence({...input,batches:[{[invalid]:{...evidence,lookupId:invalid}}],formulas:{...formulas,[invalid]:fixture},listings:{products:[...listings.products,{...listing,id:invalid}]}}),/ID mismatch/);
+ }
+});
+
+test('actual domestic listed bridge IDs reconcile synthetic empty evidence without altering approvals',async(t)=>{
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=n=>JSON.parse(readFileSync(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [published,actualFormulas,approvals,base,expansion,retail,sources]=['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(read);
+ const actualListings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const expected=['listed:cfebdc967bc92493c0d53e25','listed:f412bfc59c8bc0901f8e837e','listed:c7c76ac70457d78fe493c26a','listed:01fcd9b731680a78c1024194'];
+ const ids=expected.filter(id=>actualFormulas[id]&&!published[id]&&!approvals.some(a=>a.lookupId===id)&&actualListings.products.some(p=>p.id===id));
+ if(!ids.length){t.skip('Historical listed targets no longer active/unassessed; syntax fixture remains');return;}
+ // Synthetic empty evidence only in this test; no product assertion or approval is generated.
+ const rows=Object.fromEntries(ids.map(id=>[id,{lookupId:id,formulaHash:fingerprint(actualFormulas[id]),facts:{},observations:{sourceUrl:actualFormulas[id].sourceUrl,checkedAt:actualFormulas[id].checkedAt,status:'synthetic_test_only'}}]));
+ const args={main:published,batches:[{name:'synthetic-listed-identity-test',rows}],formulas:actualFormulas,listings:actualListings};
+ const snapshot=structuredClone({args,approvals});
+ const out=reconcileBatches(args);
+ assert.deepEqual(out.blocked,[]);assert.deepEqual(out.added,[...ids].sort());assert.equal(out.approvalEffect,'none');
+ const run=evidenceById=>evaluateBatch({listings:actualListings,formulas:actualFormulas,approvals,evidenceById,scopeCheck});
+ const before=run(published),after=run(out.evidence);
+ assert.deepEqual(after,before);
+ assert.deepEqual(reconcileBatches({...args,main:out.evidence}).evidence,out.evidence);
+ assert.deepEqual({args,approvals},snapshot);
+ console.log('LISTED_EVIDENCE_IDENTITY '+JSON.stringify({ids,added:out.added,counts:before.reduce((x,r)=>(x[r.status]=(x[r.status]??0)+1,x),{}),approvalEffect:out.approvalEffect}));
+});

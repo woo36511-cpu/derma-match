@@ -4,6 +4,8 @@ import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvail
 const own = (o, k) => Object.hasOwn(o, k);
 const object = o => o !== null && typeof o === 'object' && !Array.isArray(o);
 const idPattern = /^lookup:[a-z0-9_-]+:[a-z0-9_-]+$/i;
+// Same exact syntax as buildListedBridge; all domestic identity/hash guards remain.
+const listedIdPattern = /^listed:[a-f0-9]{20,24}$/;
 const factKeys = new Set(['facialUse','useDirections','texture','tolerabilityReview','role','fitBand','riskResolution','rinseComfort','sunProtection']);
 const fail = (id, reason) => { throw new Error(id + ': ' + reason); };
 
@@ -52,7 +54,7 @@ export function mergeEvidence({main,batches,formulas,listings,fingerprint}) {
   function validate(id,e) {
       const f = own(formulas,id) ? formulas[id] : undefined;
       const p = index.get(id);
-      if (!idPattern.test(id) || !object(e) || e.lookupId !== id) fail(id,'ID mismatch');
+      if ((!idPattern.test(id) && !listedIdPattern.test(id)) || !object(e) || e.lookupId !== id) fail(id,'ID mismatch');
       if (!p || !f || excluded.has(id) || qualificationAvailabilityBlocked(p,e) || (p.sourceMarket && p.sourceMarket !== 'KR')) fail(id,'missing or inactive domestic identity');
       if (p.name !== f.name || p.category !== f.category || !p.volume || p.volume !== f.volume || p.officialUrl !== f.sourceUrl || !/^https:\/\//.test(f.sourceUrl) || !Number.isFinite(Date.parse(f.checkedAt)) || !Array.isArray(f.ingredients) || !f.ingredients.length || f.ingredients.some(x=>typeof x !== 'string' || !x.trim())) fail(id,'formula identity mismatch');
       if (!/^[a-f0-9]{64}$/.test(e.formulaHash) || e.formulaHash !== fingerprint(f)) fail(id,'stale or invalid formula hash');
