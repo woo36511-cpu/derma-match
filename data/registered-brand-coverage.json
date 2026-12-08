@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:49:58.000Z",
-  "baseCommit": "02380dadbe707392be2767723a99e5b246f3e011",
+  "updatedAt": "2026-12-08T13:23:27.567Z",
+  "baseCommit": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "셀올로지",
+  "nextBrandKey": "셀인샷",
   "counts": {
     "queue": 475,
-    "brandsChecked": 230,
+    "brandsChecked": 231,
     "brandsFullyCovered": 7,
-    "newCandidates": 3,
+    "newCandidates": 4,
     "pendingPublication": 6
   },
   "brands": {
@@ -56241,19 +56241,152 @@
       "unconfirmed": [
         "독립 유통처 브랜드관, 사이트맵 및 나머지 공식 후보별 SKU·용량"
       ]
+    },
+    "셀올로지": {
+      "brand": "셀올로지",
+      "aliases": [
+        "Cellology"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-08",
+      "categories": {
+        "cleanser": "공식 전제품 1~2쪽에서 성인 얼굴용 세안제 본품은 확인되지 않음. 세척 브러시는 제외.",
+        "toner": "공식 전제품 1~2쪽에서 토너 본품은 확인되지 않음.",
+        "serum": "기존 블루 이레이저 세럼과 신규 보라당근 모공 앰플·멜리턴 앰플 2.0을 대조. 기기 결합·리필·패드·마스크는 제외.",
+        "moisturizer": "기존 블루 이레이저 크림과 신규 PDRN NMN 퍼밍 크림·셀뉴머 크림을 대조."
+      },
+      "sources": [
+        {
+          "url": "https://m.cellology.co.kr/category/%EC%A0%84%EC%A0%9C%ED%92%88/24/?page=1",
+          "status": "official_all_products_page_checked",
+          "listedProductsObserved": 20,
+          "lastCheckedPage": 1,
+          "lastPageConfirmed": false
+        },
+        {
+          "url": "https://m.cellology.co.kr/category/%EC%A0%84%EC%A0%9C%ED%92%88/24/?page=2",
+          "status": "official_all_products_last_page_checked",
+          "listedProductsObserved": 1,
+          "lastCheckedPage": 2,
+          "lastPageConfirmed": true
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:62e14226b7c8dc55f40b2481",
+          "brand": "셀올로지",
+          "brandAlias": "Cellology",
+          "name": "셀올로지 PDRN NMN 퍼밍 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://m.cellology.co.kr/product/detail.html?product_no=346&cate_no=24&display_group=1",
+          "image": "https://ecimg.cafe24img.com/pg525b24986430092/cellology/web/product/big/20260804/72cdd618f52e1fde8b9b1744c6ce44a6.jpg",
+          "sourceProductId": "346",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "listed",
+          "registration": "pr_open_ci_queued",
+          "pr": 750,
+          "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+          "formulaReviewHandoff": "pending_after_merge",
+          "production": {
+            "status": "not_in_main"
+          }
+        },
+        {
+          "id": "listed:6a7828d97e9282cf585dea47",
+          "brand": "셀올로지",
+          "brandAlias": "Cellology",
+          "name": "셀올로지 보라당근 모공 앰플",
+          "category": "serum",
+          "listingUrl": "https://m.cellology.co.kr/product/detail.html?product_no=288&cate_no=24&display_group=1",
+          "image": "https://ecimg.cafe24img.com/pg525b24986430092/cellology/web/product/big/20250811/02618deaab9a97400a41b109aaaebefb.jpg",
+          "sourceProductId": "288",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "listed",
+          "registration": "pr_open_ci_queued",
+          "pr": 750,
+          "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+          "formulaReviewHandoff": "pending_after_merge",
+          "production": {
+            "status": "not_in_main"
+          }
+        },
+        {
+          "id": "listed:e33d85e22354bbe6509443e4",
+          "brand": "셀올로지",
+          "brandAlias": "Cellology",
+          "name": "셀올로지 셀뉴머 크림",
+          "category": "moisturizer",
+          "listingUrl": "https://m.cellology.co.kr/product/detail.html?product_no=262&cate_no=24&display_group=1",
+          "image": "https://ecimg.cafe24img.com/pg525b24986430092/cellology/web/product/big/20250813/800557399dc7cf4250d467b11b5748d2.jpg",
+          "sourceProductId": "262",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "listed",
+          "registration": "pr_open_ci_queued",
+          "pr": 750,
+          "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+          "formulaReviewHandoff": "pending_after_merge",
+          "production": {
+            "status": "not_in_main"
+          }
+        },
+        {
+          "id": "listed:42824f26f6a2857485ca6c33",
+          "brand": "셀올로지",
+          "brandAlias": "Cellology",
+          "name": "셀올로지 멜리턴 앰플 2.0",
+          "category": "serum",
+          "listingUrl": "https://m.cellology.co.kr/product/detail.html?product_no=195&cate_no=24&display_group=1",
+          "image": "https://ecimg.cafe24img.com/pg525b24986430092/cellology/web/product/big/20250327/0655730da47a2648e9298d0eabbef336.jpg",
+          "sourceProductId": "195",
+          "checkedAt": "2026-12-08",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "listed",
+          "registration": "pr_open_ci_queued",
+          "pr": 750,
+          "head": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+          "formulaReviewHandoff": "pending_after_merge",
+          "production": {
+            "status": "not_in_main"
+          }
+        }
+      ],
+      "comparisonPending": [
+        {
+          "sourceProductId": "249",
+          "name": "마린 워터풀 버블 부스터",
+          "sourceUrl": "https://m.cellology.co.kr/product/detail.html?product_no=249&cate_no=24&display_group=1",
+          "checkedAt": "2026-12-08",
+          "status": "adult_facial_basic_category_or_form_unconfirmed",
+          "nextAction": "공식 상세에서 얼굴용 기초 제형·사용 단계를 직접 확인한 뒤 검색 등록 여부 재판정"
+        }
+      ],
+      "exclusions": [
+        "기기 결합 상품",
+        "리필",
+        "패드",
+        "마스크·팩",
+        "세척 브러시"
+      ],
+      "unconfirmed": [
+        "공식 공개 사이트맵 전체 범위",
+        "독립 국내 유통처 브랜드관의 마지막 페이지"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T11:47:21.000Z",
+    "checkedAt": "2026-12-08T13:23:27.567Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "02380dadbe707392be2767723a99e5b246f3e011",
-    "newlyMerged": 1,
+    "mainCommit": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+    "newlyMerged": 0,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_already_requested_in_slot_and_six_hour_interval",
-    "newPr": 742,
-    "newPrHead": "ca10f62c0c672d9120937497ce8fcd003ad39efc",
-    "newPrStatus": "open_ci_in_progress",
+    "deploymentStatus": "deferred_minimum_six_hour_interval",
+    "newPr": 750,
+    "newPrHead": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+    "newPrStatus": "open_ci_queued",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
     "latestReadyProductionAt": "2026-12-08T08:47:23.588Z",
@@ -56281,7 +56414,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 4,
+    "nextProductionPending": 6,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -56331,7 +56464,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
     "aliasCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-    "aliasCheckedAt": "2026-12-08T08:50:19.000Z",
+    "aliasCheckedAt": "2026-12-08T13:23:27.567Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -56358,7 +56491,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "02380dadbe707392be2767723a99e5b246f3e011",
+    "latestUnpublishedMain": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -56794,12 +56927,12 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "f2ca1c7f474842c2c3abe0da7c4b9796170f5c06",
+      "commit": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
       "workflowRuns": [
         {
-          "id": 47964870440,
-          "status": "in_progress",
-          "conclusion": null
+          "id": 48067270164,
+          "status": "completed",
+          "conclusion": "success"
         }
       ]
     },
@@ -56848,22 +56981,22 @@
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "02380dadbe707392be2767723a99e5b246f3e011",
-      "workflowRunId": 48044751572,
+      "commit": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+      "workflowRunId": 48067270164,
       "workflowConclusion": "success",
       "productionBuild": "success",
       "includesProductionCommit": true,
       "pendingRetailIds": 6,
-      "checkedAt": "2026-12-08T11:47:21.000Z"
+      "checkedAt": "2026-12-08T13:23:27.567Z"
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-08T11:47:21.000Z",
+      "checkedAt": "2026-12-08T13:23:27.567Z",
       "operatingBaseline": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "02380dadbe707392be2767723a99e5b246f3e011",
+      "latestMain": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
       "newerMainRetailIdsNotInOperatingBuild": 6,
       "operatingActiveFormulasMissingFromLatestMain": 0,
-      "method": "운영 alias의 READY 배포와 main ancestry·validate 빌드·검색 및 활성 전성분 ID diff를 대조."
+      "method": "운영 alias READY 배포와 최신 main의 검증 성공 실행 및 검색 ID 차이를 대조."
     },
     "latestVercelRequestChecked": {
       "id": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
@@ -56872,14 +57005,14 @@
       "totalChecked": 15
     },
     "lastProductionGateCheck": {
-      "status": "deferred_already_requested_in_slot_and_six_hour_interval",
-      "checkedAt": "2026-12-08T11:47:21.000Z",
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-08T13:23:27.567Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "02380dadbe707392be2767723a99e5b246f3e011",
-      "verifiedCandidate": "02380dadbe707392be2767723a99e5b246f3e011",
-      "verifiedCandidateWorkflowRunId": 48044751572,
+      "latestMain": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+      "verifiedCandidate": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+      "verifiedCandidateWorkflowRunId": 48067270164,
       "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
       "requestCreatedThisBatch": false,
@@ -57099,50 +57232,35 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "셀리맥스",
-      "셀린저",
-      "셀비엔"
+      "셀올로지"
     ],
-    "recheckedBrands": [
-      "비오투름",
-      "미샤",
-      "미닉"
-    ],
-    "newCandidates": 3,
+    "recheckedBrands": [],
+    "newCandidates": 4,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
-    "reconciledPreviousSearchRegistrations": {
-      "pr": 739,
-      "count": 2
-    },
     "pendingValidation": [
       {
-        "pr": 742,
-        "commit": "ca10f62c0c672d9120937497ce8fcd003ad39efc",
-        "status": "in_progress",
-        "workflowRunId": 48053063016
+        "pr": 750,
+        "commit": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
+        "status": "queued",
+        "workflowRunId": 48069353239
       }
     ],
-    "nextBrandKey": "셀올로지",
-    "blockedSources": [
-      "셀린저 공식 브랜드관과 K-RAIZE 단품 상세 도구 조회 불가",
-      "셀리맥스·셀비엔 공개 사이트맵 도구 조회 불가",
-      "미샤 에이블샵과 미닉 무신사 기존 403 유지"
-    ],
+    "nextBrandKey": "셀인샷",
+    "blockedSources": [],
     "unconfirmedSources": [
-      "셀리맥스 단일 시점 전체 및 별도 분류",
-      "셀린저 공식 전체와 상세",
-      "셀비엔 후보별 대조 및 독립 유통처"
+      "셀올로지 공식 공개 사이트맵 전체",
+      "독립 국내 유통처 브랜드관의 마지막 페이지"
     ],
     "deployment": {
-      "status": "deferred_already_requested_in_slot_and_six_hour_interval",
-      "checkedAt": "2026-12-08T11:47:21.000Z",
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-08T13:23:27.567Z",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_Fr5scqbL3BiKvDp9TxbCTsTWipwp",
       "productionCommit": "0f90284c5e6f1d706629da963cf186972814b820",
-      "latestMain": "02380dadbe707392be2767723a99e5b246f3e011",
-      "verifiedCandidate": "02380dadbe707392be2767723a99e5b246f3e011",
-      "verifiedCandidateWorkflowRunId": 48044751572,
+      "latestMain": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+      "verifiedCandidate": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+      "verifiedCandidateWorkflowRunId": 48067270164,
       "lastProductionRequestAt": "2026-12-08T08:46:44.767Z",
       "nextEligibleAt": "2026-12-08T14:46:44.767Z",
       "requestCreatedThisBatch": false,
@@ -57150,10 +57268,10 @@
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "02380dadbe707392be2767723a99e5b246f3e011",
-      "brandsChecked": 230,
+      "mainCommit": "15c04121c7e1e1f14a9eaa820c9070ccc33c2f79",
+      "brandsChecked": 231,
       "brandsFullyCovered": 7,
-      "method": "기존 정규화 대기열에서 최신 main 신규 검색 두 상품이 기존 브랜드 셀라딕스·셀로라바이에 속하는 것을 대조."
+      "method": "기존 정규화 대기열에서 셀올로지 공식 전제품 1~2쪽 마지막 페이지까지 대조하고 다음 브랜드로 진행."
     }
   },
   "formulaReviewHandoffs": [
