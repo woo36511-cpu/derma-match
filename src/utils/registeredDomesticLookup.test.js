@@ -112,6 +112,22 @@ test.each([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
+test.each([
+  ["listed:62e14226b7c8dc55f40b2481", "moisturizer", "https://m.cellology.co.kr/product/detail.html?product_no=346&cate_no=24&display_group=1"],
+  ["listed:6a7828d97e9282cf585dea47", "serum", "https://m.cellology.co.kr/product/detail.html?product_no=288&cate_no=24&display_group=1"],
+  ["listed:e33d85e22354bbe6509443e4", "moisturizer", "https://m.cellology.co.kr/product/detail.html?product_no=262&cate_no=24&display_group=1"],
+  ["listed:42824f26f6a2857485ca6c33", "serum", "https://m.cellology.co.kr/product/detail.html?product_no=195&cate_no=24&display_group=1"],
+])("keeps new Cellology listing %s searchable, filter-correct, routine-compatible, and recommendation-ineligible", (id, category, listingUrl) => {
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, category, listingUrl, listingOnly: true, formulaVerified: false });
+  expect(exactRoutineLookupProducts(product.name, category)).toEqual([product]);
+  expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
+  expect(searchRoutineProducts(product.name, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("keeps an exact listed formula visible when an official catalog alias owns experience history", () => {
   const product = getRoutineLookupProduct("listed:01fcd9b731680a78c1024194");
   expect(readOfficialFormula(null, { ...product, experienceLookupId: "lookup:synthetic:142" })).not.toBeNull();
