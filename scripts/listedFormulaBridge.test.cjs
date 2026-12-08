@@ -11,7 +11,13 @@ const run=(r=seed,l=[],d=[],s=sources,scope=scopeCheck)=>buildListedBridge(r,l,d
 test('real retail rows preserve IDs; all rows enter inventory',()=>{
   const r=run(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])]);
   assert.equal(r.rows.length,retail.length);
-  for(const p of seed){const q=r.ready.find(x=>x.id===p.id);assert.ok(q);assert.equal(q.officialUrl,p.listingUrl);assert.equal(q.ingredients,undefined);}
+  for(const p of seed){
+    const q=r.ready.find(x=>x.id===p.id);
+    assert.ok(q);
+    assert.equal(q.listingUrl,p.listingUrl);
+    assert.equal(q.officialUrl,sources[p.id].officialUrl);
+    assert.equal(q.ingredients,undefined);
+  }
 });
 test('unmapped merchant and missing size never become ready',()=>{
   const p={...seed[0],id:'listed:aaaaaaaaaaaaaaaaaaaaaaaa',listingUrl:'https://www.coupang.com/vp/products/123'};
