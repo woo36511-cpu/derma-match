@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:46:51.697Z",
+  "updatedAt": "2026-12-08T06:47:11.768Z",
   "baseCommit": "0a9839308e80fa813f360fbdf12ffe67937627be",
   "queue": [
     {
@@ -56476,7 +56476,13 @@
       {
         "pr": 734,
         "commit": "867c48d10ddaf0cf4d9c8f3614c429979de6a49d",
-        "status": "in_progress"
+        "status": "in_progress",
+        "workflowRunId": 48004873832,
+        "passedWorkflows": [
+          48004873770,
+          48004873848,
+          48004873789
+        ]
       }
     ],
     "nextBrandKey": "센카",
@@ -56498,7 +56504,9 @@
       "pendingRetailIds": 11,
       "checkedAt": "2026-12-08T06:46:51.697Z",
       "nextEligibleAt": "2026-12-08T07:15:00.000Z",
-      "requestCreatedThisBatch": false
+      "requestCreatedThisBatch": false,
+      "latestMainWorkflowRunId": 48004480173,
+      "latestMainWorkflowStatus": "in_progress"
     },
     "queueValidation": {
       "count": 475,
