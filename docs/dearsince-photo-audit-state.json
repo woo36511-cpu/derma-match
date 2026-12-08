@@ -9466,5 +9466,72 @@
       "Initial pilot evidence preserved. No previously verified binaries fetched. Reference metadata only, not counted as photo candidates.",
       "Existing slot kept; bounded retry PR does not touch catalog or recommendation data, schedule or production deployments."
     ]
+  },
+  "photoPublicationVerification20261209_0721": {
+    "checkedAt": "2026-12-09T07:21:44+09:00",
+    "collection": {
+      "runId": 48157025471,
+      "conclusion": "success",
+      "collectJob": 147799085293,
+      "persistJob": 147800335653,
+      "checkpointPersistCommit": "fad05ebe",
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "candidateCountBeforePublication": 391,
+      "readyCountBeforePublication": 24,
+      "unreviewedCandidates": 357,
+      "technicalHolds": 137,
+      "missingWithoutRegisteredSource": 3582,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "checkpointReviewRequiredNow": 368,
+      "checkpointTechnicalHoldsNow": 137
+    },
+    "publication": {
+      "runId": 48143036612,
+      "attempt": 3,
+      "conclusion": "success",
+      "jobId": 147822089526,
+      "mainCommit": "61f5a02ed6464942420031e681f820d34be5eb82",
+      "slot": "2026-12-08T19:15Z",
+      "publishedAt": "2026-12-08T21:43:30Z",
+      "photoMapBefore": 466,
+      "photoMapAfter": 489,
+      "newIds": 23,
+      "replacedIds": 1,
+      "removedIds": 0,
+      "sourceRecords": 24,
+      "fullAppTestsPassed": 2187,
+      "build": "success",
+      "lane": "photo-only",
+      "allApproved24ImageUrlsMatchMain": true,
+      "tenPriorityMisshaMumookyIdsAllPresent": true,
+      "sourceReuseBasis": "unverified; not rights-holder authorization"
+    },
+    "production": {
+      "domain": "dearsince.vercel.app",
+      "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "deploymentSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "state": "READY",
+      "deployedSourcePhotoMapCount": 466,
+      "publicationCommitNotDeployed": true,
+      "searchAndRecommendationScreen": "unverified",
+      "separateDeploymentPerformed": false,
+      "nextAction": "Hand off to existing six-hour production deployment owner; verify actual production alias and screen after deployment, not a separate deployment."
+    },
+    "retryPR": {
+      "number": 764,
+      "head": "1140f4cc631ccfd1358fec0ac8e7cff4f1514a5c",
+      "action": "refreshed only three PR files on latest main; non-force merge commit on PR branch, no main merge",
+      "latestCI": "pending verification"
+    },
+    "limitations": [
+      "No new collection attempts in last completed collector execution; 30–60/h target unmet",
+      "No live browser confirmation",
+      "Main publication is not production deployment",
+      "Latest actual search counts after publication not re-exported"
+    ]
   }
 }
