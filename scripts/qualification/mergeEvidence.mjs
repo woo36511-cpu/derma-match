@@ -1,5 +1,6 @@
 import { isDeepStrictEqual as equal } from 'node:util';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
+import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
 
 const own = (o, k) => Object.hasOwn(o, k);
 const object = o => o !== null && typeof o === 'object' && !Array.isArray(o);
@@ -61,7 +62,7 @@ export function mergeEvidence({main,batches,formulas,listings,fingerprint}) {
       if (!object(e.facts) || !object(e.observations) || e.observations.sourceUrl !== f.sourceUrl || !Number.isFinite(Date.parse(e.observations.checkedAt))) fail(id,'invalid evidence metadata');
       if (Object.keys(e).some(k=>!['lookupId','formulaHash','facts','observations'].includes(k))) fail(id,'unexpected evidence field');
       for (const [key,x] of Object.entries(e.facts)) {
-        if (!factKeys.has(key) || !object(x) || x.sourceUrl !== f.sourceUrl || x.sourceType !== 'official_domestic_product_page' || x.verification !== 'reviewed' || typeof x.quote !== 'string' || !x.quote.trim() || !Number.isFinite(Date.parse(x.checkedAt)) || !own(x,'value')) fail(id,'invalid fact '+key);
+        if (!factKeys.has(key) || !object(x) || x.sourceUrl !== f.sourceUrl || (x.sourceType !== 'official_domestic_product_page' && !(key==='fitBand' && isReviewedInternalFit(x,e.formulaHash))) || x.verification !== 'reviewed' || typeof x.quote !== 'string' || !x.quote.trim() || !Number.isFinite(Date.parse(x.checkedAt)) || !own(x,'value')) fail(id,'invalid fact '+key);
       }
   }
   for (const id of [...groups.keys()].sort()) {

@@ -1,3 +1,5 @@
+import sameReviewedProductPage from './sameReviewedProductPage.js';
+
 export function qualifyCatalogProducts(approvals, listings, formulas) {
   const byId = new Map(listings.products.map(product => [product.id, product]));
   const excluded = new Set((listings.discontinued ?? []).map(product => product.id));
@@ -9,7 +11,7 @@ export function qualifyCatalogProducts(approvals, listings, formulas) {
         listing.category !== formula.category || listing.officialUrl !== formula.sourceUrl ||
         profile.name !== listing.name || profile.brand !== listing.brand ||
         profile.category !== (listing.category === "moisturizer" ? "cream" : listing.category) ||
-        profile.volume !== formula.volume || profile.link !== formula.sourceUrl ||
+        profile.volume !== formula.volume || !sameReviewedProductPage(profile.link, formula.sourceUrl) ||
         (profile.category === "sunscreen" &&
           (!/^(?:[1-9]|[1-4]\d|50\+?)$/.test(profile.sunProtection?.spf ?? "") ||
            !/^\+{1,4}$/.test(profile.sunProtection?.pa ?? ""))) ||
