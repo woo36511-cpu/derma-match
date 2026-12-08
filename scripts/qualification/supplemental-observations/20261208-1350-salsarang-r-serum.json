@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "89643e19cc13f39abc234a6c065a27b4120c8c52",
+  "checkedAt": "2026-12-08",
+  "status": "supplemental_only_no_approval_effect",
+  "records": [
+    {
+      "lookupId": "listed:27aea88ce80ff59ed9f7a743",
+      "name": "살사랑 라이스 알 세럼",
+      "category": "serum",
+      "volume": "100ml",
+      "formulaHash": "cd54b0d629f416b67afb0325274ca74615b9f39ef9ba5187b7151608e8391514",
+      "canonicalUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=50",
+      "sourceUrl": "https://www.jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=50",
+      "sourceType": "official_brand_alternate_host",
+      "checkedAt": "2026-12-08",
+      "quote": "투명한 젤 타입 세럼으로 끈적임 없이 매끈하게 마무리 되는 세럼",
+      "observation": "기존 canonical 접근 오류에서 브랜드 홈페이지의 상품번호 50 링크(www 호스트)로 원문 접근 성공. 공식 상품명 100ml 일치, 기존 검수 이미지와 현재 상세 표시 처방의 완전 일치 확인하지 않음. 제조사 제형 주장이지 측정 결과 아님.",
+      "remaining": [
+        "현행 처방 동일성",
+        "명시적 얼굴 용도·사용법",
+        "기본관리 역할·내약성 및 성분 주의"
+      ],
+      "inquiryStatus": "외부 문의 미발송",
+      "contact": "공식 고객센터 010-5542-4627",
+      "approvalEffect": "none",
+      "retry": "제조사 상세 사용법 원문 및 시험/처방 버전 확인 시"
+    }
+  ],
+  "metrics": {
+    "investigatedProducts": 4,
+    "newCanonicalEvidenceProducts": 3,
+    "newDescriptiveFacts": 8,
+    "newSupplementalProducts": 1,
+    "approvalProposalsCreated": 0,
+    "productionEffect": "none",
+    "limitations": "main 및 #727, 이전 살사랑 실패 기록 대조; 전체 과거 브랜치 완전 대조 미완료. #728 미병합으로 listed 통합 금지."
+  }
+}
