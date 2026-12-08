@@ -8,10 +8,14 @@ export function supportsOfficialFormula(product) {
 }
 
 export function readOfficialFormula(evidence, product, now = Date.now()) {
-  const formulaId = product?.experienceLookupId ?? product?.id;
-  const published = formulaId && Object.hasOwn(publishedFormulas, formulaId) ? publishedFormulas[formulaId] : null;
-  const fromCatalog = published && published.sourceUrl === product.officialUrl && published.volume === product.volume &&
-    (!product.sourceMarket || product.sourceMarket === "KR");
+  // A newly discovered official row can retain the listed ID while using the older
+  // lookup ID for experience statistics. Select only a published formula whose exact
+  // domestic source and size still match instead of letting that alias hide the listed record.
+  const formulaIds = [...new Set([product?.experienceLookupId, product?.id].filter(Boolean))];
+  const published = formulaIds.map(id => publishedFormulas[id]).find(candidate =>
+    candidate?.sourceUrl === product?.officialUrl && candidate.volume === product?.volume &&
+    (!product?.sourceMarket || product.sourceMarket === "KR")) ?? null;
+  const fromCatalog = Boolean(published);
   if (fromCatalog) evidence = published;
   if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" || evidence.name.normalize("NFKC") !== product.name.normalize("NFKC") ||
       evidence.category !== product.category || !/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") || typeof evidence.hydrationSignal !== "boolean" ||
