@@ -65,6 +65,15 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  const knownCases=["lookup:bioderma:1263","lookup:bioderma:1329","lookup:numbuzin:20","lookup:bioderma:1433","lookup:manyo:1867"].filter(id=>result.needsEvidence.some(x=>x.lookupId===id));
  expect(knownCases.filter(id=>!knownBlockers[id])).toEqual([]);
  console.log("BASIC_CARE_PRIORITY_QUEUE "+JSON.stringify(groups));
+ // Distinguish missing review work from an actual safety/identity exclusion.
+ // Audit only: no review flags or approval profiles are manufactured.
+ const reviewWork=result.needsEvidence.filter(x=>x.missing.length===1&&x.missing[0]==="explicit_category_safety_review").map(x=>({id:x.lookupId,name:formulas[x.lookupId]?.name,category:x.category,reason:knownBlockers[x.lookupId]??"review_required"}));
+ const runtimeRejected=result.blocked.filter(x=>x.reason==="runtime_eligibility_rejected").map(x=>{
+  const id=x.lookupId,f=formulas[id],listing=getRoutineLookupProduct(id),slot=f.category==="moisturizer"?"cream":f.category;
+  return {id,name:f.name,category:f.category,resolvedId:listing?.id??null,relatedHold:relatedBlocker(id,f),formulaGate:basicCareFormulaBlocker(f,slot),expandedGate:expandedBasicCareKnownBlocker({slot,formula:f,evidence:evidence[id],directions:evidence[id]?.facts?.useDirections?.value})};
+ });
+ console.log("BASIC_CARE_REVIEW_WORK "+JSON.stringify({reviewWork,runtimeRejected,blockedReasons:result.blocked.reduce((out,row)=>(out[row.reason]=(out[row.reason]??0)+1,out),{})}));
+
  result.priorityQueue=groups;
  // Count actual field grades from the shared contract, never convert partial
  // evidence or fixture tests into production approvals.
