@@ -72,7 +72,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   const id=x.lookupId,f=formulas[id],listing=getRoutineLookupProduct(id),slot=f.category==="moisturizer"?"cream":f.category;
   return {id,name:f.name,category:f.category,resolvedId:listing?.id??null,relatedHold:relatedBlocker(id,f),formulaGate:basicCareFormulaBlocker(f,slot),expandedGate:expandedBasicCareKnownBlocker({slot,formula:f,evidence:evidence[id],directions:evidence[id]?.facts?.useDirections?.value})};
  });
- console.log("BASIC_CARE_REVIEW_WORK "+JSON.stringify({reviewWork,runtimeRejected,blockedReasons:result.blocked.reduce((out,row)=>(out[row.reason]=(out[row.reason]??0)+1,out),{})}));
+ console.log("BASIC_CARE_REVIEW_WORK "+JSON.stringify({reviewWork,runtimeRejected,blockedReasons:result.blocked.reduce((out,row)=>{out[row.reason]=(out[row.reason]??0)+1;return out;},{})}));
 
  result.priorityQueue=groups;
  // Count actual field grades from the shared contract, never convert partial
