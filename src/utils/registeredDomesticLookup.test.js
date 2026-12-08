@@ -4,6 +4,11 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 
 const PUBLISHED_FORMULA_LISTED_IDS = new Set([
+  "listed:2fb8110a7d98168e803597ee",
+  "listed:24b8ad8eb05d84963ede4719",
+  "listed:f62774af9a9c25e4b97cf307",
+  "listed:ff0a20456ac872239a87512b",
+  "listed:96eed3b55a31a67bba645dc3",
   "listed:f412bfc59c8bc0901f8e837e",
   "listed:c7c76ac70457d78fe493c26a",
   "listed:cfebdc967bc92493c0d53e25",
@@ -16,7 +21,6 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
   "listed:20d005cb1e8a190fd238db7b",
   "listed:52c5bda333f7f620d79b0e29",
   "listed:538695825259ff2e4cbf7e84",
-  "listed:2fb8110a7d98168e803597ee",
 ]);
 
 test.each([
@@ -78,6 +82,15 @@ test.each([
   ["listed:52c5bda333f7f620d79b0e29", "toner", "150ml", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EC%88%98/51/category/34/display/1/"],
   ["listed:538695825259ff2e4cbf7e84", "moisturizer", "125ml", "https://www.sulwhasoo.com/product/%EC%A7%84%EC%84%A4%EC%9C%A0%EC%95%A1/52/category/35/display/1/"],
   ["listed:6755066c6498c2ad901fce1c", "cleanser", "150ml", "https://isebamed.com/product/%ED%81%B4%EB%A6%AC%EC%96%B4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%A0%ED%8B%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-150ml/643/category/25/display/1/"],
+  ["listed:f8ede079981892564de63616", "serum", "155ml", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-90-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-155ml/40/category/24/display/1/"],
+  ["listed:a692208e767935adc63ea9ad", "moisturizer", "80ml", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80-80ml/55/category/24/display/1/"],
+  ["listed:924a59f7e6cfe02d09601981", "cleanser", "100g", "https://cepolab.com/product/%EC%84%B8%ED%8F%AC%EB%9E%A9-%EB%B0%94%EC%9D%B4%EC%98%A4%EC%A0%9C%EB%8B%89-%EC%86%9D-100g/41/category/24/display/1/"],
+  ["listed:f2189f6cb29c3de8c247a4ab", "cleanser", "305ml", "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00109417"],
+  ["listed:2fb8110a7d98168e803597ee", "cleanser", "160ml", "https://clubclio.co.kr/shop/goodsView/0000007152"],
+  ["listed:24b8ad8eb05d84963ede4719", "cleanser", "150ml", "https://clubclio.co.kr/shop/goodsView/0000004739"],
+  ["listed:f62774af9a9c25e4b97cf307", "cleanser", "150ml", "https://clubclio.co.kr/shop/goodsView/0000006568"],
+  ["listed:ff0a20456ac872239a87512b", "serum", "16g", "https://clubclio.co.kr/shop/goodsView/0000005076"],
+  ["listed:96eed3b55a31a67bba645dc3", "toner", "50ml", "https://clubclio.co.kr/shop/goodsView/0000005789"],
 ])("finds the domestic listing %s in the expected search filter and saved routine", (id, category, volume, listingUrl) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingUrl, listingOnly: true, formulaVerified: false });

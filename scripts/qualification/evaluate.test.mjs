@@ -375,3 +375,46 @@ test('serial listed SKU evidence integration preserves prior evaluations and rep
  assert.deepEqual({args,approvals,published},snapshot);
  console.log('LISTED_SERIAL_INTEGRATION '+JSON.stringify({ids,added:result.added,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
 });
+
+test('serial listed FAQ evidence integration is append-only and preserves all other decisions',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
+ const name='listed-faq-three-20261208-1350.json';
+ const batch=await read('./evidence-batches/'+name);
+ const ids=Object.keys(batch).sort();
+ assert.equal(ids.length,3);
+ assert.equal(Object.values(batch).reduce((n,x)=>n+Object.keys(x.facts).length,0),8);
+ const main=structuredClone(published),rows={};
+ for(const id of ids){
+   const row=batch[id];
+   assert.equal(row.lookupId,id);
+   assert.deepEqual(published[id],row);
+   if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash)continue;
+   assert.ok(!approvals.some(a=>a.lookupId===id));
+   assert.equal(row.facts.tolerabilityReview,undefined);
+   assert.equal(row.facts.riskResolution,undefined);
+   assert.equal(row.facts.fitBand,undefined);
+   for(const fact of Object.values(row.facts)){assert.equal(fact.sourceUrl,formulas[id].sourceUrl);assert.equal(fact.sourceType,'official_domestic_product_page');assert.equal(fact.verification,'reviewed');}
+   delete main[id];rows[id]=row;
+ }
+ const active=Object.keys(rows).sort();
+ const listings=qualificationListings(base,expansion,retail,sources);
+ for(const id of active)assert.ok(listings.products.some(p=>p.id===id&&p.name===formulas[id].name&&p.volume===formulas[id].volume&&p.officialUrl===formulas[id].sourceUrl));
+ const args={main,formulas,listings,batches:[{name,rows}]};
+ const snapshot=structuredClone({published,args,approvals});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,active);assert.deepEqual(result.updated,[]);assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published),targets=new Set(active);
+ assert.deepEqual(before.filter(x=>!targets.has(x.lookupId)),after.filter(x=>!targets.has(x.lookupId)));
+ for(const id of active){const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);assert.equal(z.estimates.sensitivitySafe,false);assert.equal(z.estimates.hydrationLevel,null);assert.ok(z.gaps.length<a.gaps.length);}
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual({published,args,approvals},snapshot);
+ console.log('LISTED_FAQ_SERIAL_INTEGRATION '+JSON.stringify({active,added:result.added,targets:after.filter(x=>targets.has(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
+});

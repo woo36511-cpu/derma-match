@@ -70,22 +70,6 @@ test("retains the exact Avene thermal water disclosure through an absent automat
     const catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
     await writeFile(output, JSON.stringify({ [id]: saved }));
     await writeFile(catalog, JSON.stringify({ products: [product] }));
-    await writeFile(archive, JSON.stringify({
-      schemaVersion: 1,
-      purpose: "review_only_not_recommendation",
-      products: {
-        [id]: {
-          eligibility: "review_only",
-          versions: { exact: { previousVerified: saved } },
-          latestRecheck: {
-            reason: "full_formula_or_identity_unconfirmed",
-            attemptedAt: "2026-12-08T00:00:00Z",
-            failureReason: "identity_fields_missing_or_unparseable",
-          },
-          currentlyActive: false,
-        },
-      },
-    }));
     await writeFile(report, JSON.stringify({
       scope: "ingredient_signals_pending_product_fit_review",
       products: { [id]: {
