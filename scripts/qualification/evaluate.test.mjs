@@ -392,14 +392,18 @@ test('serial listed FAQ evidence integration is append-only and preserves all ot
  for(const id of ids){
    const row=batch[id];
    assert.equal(row.lookupId,id);
-   assert.deepEqual(published[id],row);
+   const {facts:originalFacts,...originalMetadata}=row, {facts:currentFacts,...currentMetadata}=published[id];
+    assert.deepEqual(currentMetadata,originalMetadata);
+    for(const [key,fact] of Object.entries(originalFacts))assert.deepEqual(currentFacts[key],fact);
    if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash)continue;
    assert.ok(!approvals.some(a=>a.lookupId===id));
    assert.equal(row.facts.tolerabilityReview,undefined);
    assert.equal(row.facts.riskResolution,undefined);
    assert.equal(row.facts.fitBand,undefined);
    for(const fact of Object.values(row.facts)){assert.equal(fact.sourceUrl,formulas[id].sourceUrl);assert.equal(fact.sourceType,'official_domestic_product_page');assert.equal(fact.verification,'reviewed');}
-   delete main[id];rows[id]=row;
+   for(const key of Object.keys(row.facts))delete main[id].facts[key];
+    if(!Object.keys(main[id].facts).length)delete main[id];
+    rows[id]=row;
  }
  const active=Object.keys(rows).sort();
  const listings=qualificationListings(base,expansion,retail,sources);
@@ -407,7 +411,7 @@ test('serial listed FAQ evidence integration is append-only and preserves all ot
  const args={main,formulas,listings,batches:[{name,rows}]};
  const snapshot=structuredClone({published,args,approvals});
  const result=reconcileBatches(args);
- assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,active);assert.deepEqual(result.updated,[]);assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,active.filter(id=>!Object.hasOwn(main,id)));assert.deepEqual(result.updated,active.filter(id=>Object.hasOwn(main,id)));assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const before=run(main),after=run(published),targets=new Set(active);
