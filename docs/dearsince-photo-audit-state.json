@@ -9622,5 +9622,81 @@
     "newVisualApprovals": 0,
     "newBinaryCandidates": 0,
     "nextRetry": "Next ordinary scheduled collection; no duplicate collection or production deployment."
+  },
+  "photoPublicationVerification20261209_0916": {
+    "checkedAt": "2026-12-09T09:16:54+09:00",
+    "main": "80c63cfad2f8e609b8d94a750711e8d5e86ce716",
+    "collectionRun": 48191681683,
+    "checkpointSha": "784df49448b74fa91347b8a5ccc76cbd125cc63e",
+    "checkpointPersistCommit": "c8e2b6d677f62171135ddcc9e80317151857e026",
+    "collection": {
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "candidateCount": 391,
+      "readyCount": 0,
+      "reviewQueueCount": 391,
+      "unreviewedCandidates": 357,
+      "effectiveRows": 8530,
+      "missingImageReference": 4078,
+      "missingWithoutRegisteredSource": 3571,
+      "sourceDiscoveryPlanRows": 8,
+      "sourceGapBrands": 424,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingHealthy": 228,
+      "existingUnknown": 1399,
+      "technicalHold": 137,
+      "checkpointReviewRequired": 368,
+      "pythonTests": 84,
+      "appTests": 24,
+      "persisted": true
+    },
+    "publication": {
+      "mainPhotoMapCount": 489,
+      "productionPhotoMapCount": 466,
+      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "productionDeployment": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "operationalScreenVerification": "unverified; no separate deploy"
+    },
+    "replay": {
+      "pr": 764,
+      "failedRun": 48185098969,
+      "reason": "Bash unexpected EOF in if due to indented PY heredoc delimiters",
+      "repairCommit": "0b8b6bb0688803c937c441dd7fd700262d30a1c5",
+      "status": "CI not yet verified; no merge"
+    },
+    "records": {
+      "listed:2cca70e0931cbf39554f8106": {
+        "newReferencePages": [
+          "https://item.gmarket.co.kr/Item?goodsCode=1572690459",
+          "https://www.coupang.com/vp/products/1709799883",
+          "https://www.hwahae.co.kr/goods/45552"
+        ],
+        "sourceType": "reference_metadata_only",
+        "note": "Retail names and 80ml match the Hyzulene cream family; exact packaging and actual image unverified. Earlier official/retailer visual evidence retained.",
+        "visualVerified": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "rightsStatus": "unverified_or_existing_restriction",
+        "nextAction": "Locate permitted exact packaging image; reuse prior visual evidence."
+      },
+      "listed:ba4f8a54bb821b1c3a0a917d": {
+        "newReferencePages": [
+          "https://logicallyskin.com/product/ac-target-cream/174/",
+          "https://en.logicallyskin.com/product/ac-target-cream-30ml/52/"
+        ],
+        "sourceType": "reference_metadata_only",
+        "note": "English official listing 174 differs from domestic 52; English 52 agrees on name/30ml. Earlier visual reference retained; official restriction remains.",
+        "visualVerified": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "rightsStatus": "unverified_or_existing_restriction",
+        "nextAction": "Locate permitted exact packaging image; reuse prior visual evidence."
+      }
+    },
+    "newDirectImageApprovals": 0,
+    "newAutomaticCandidates": 0
   }
 }
