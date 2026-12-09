@@ -570,4 +570,35 @@ test('serial CKD and Goodal six reviewed rows replay without changing existing d
  console.log('CKD_GOODAL_SERIAL '+JSON.stringify({changes,approvalEffect:'none'}));
 });
 
+test('serial Torriden 212 reviewed direction matches native reconciler and preserves holds', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-1052-torriden212.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources),id='lookup:torriden:212';
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ const main=structuredClone(published); delete main[id];
+ const args={formulas,listings,fingerprint,batches:[{name:'20261209-1052-torriden212.json',rows:batch}]};
+ const preserved=JSON.stringify([main,formulas,approvals]);
+ const merged=reconcileBatches({...args,main});
+ assert.deepEqual(merged.blocked,[]); assert.deepEqual(merged.added,[id]); assert.deepEqual(merged.updated,[]);
+ assert.deepEqual(merged.evidence,published); assert.equal(merged.approvalEffect,'none');
+ const repeat=reconcileBatches({...args,main:published});
+ assert.deepEqual(repeat.blocked,[]); assert.deepEqual(repeat.added,[]); assert.deepEqual(repeat.updated,[]); assert.deepEqual(repeat.evidence,published);
+ assert.equal(JSON.stringify([main,formulas,approvals]),preserved);
+ const before=evaluateBatch({listings,formulas,approvals,evidenceById:main,scopeCheck});
+ const after=evaluateBatch({listings,formulas,approvals,evidenceById:published,scopeCheck});
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const c=after.find(x=>x.lookupId===id); assert.equal(c.status,'hold'); assert.equal(c.draft,undefined);
+ assert.ok(!c.gaps.includes('useDirections')); assert.ok(!c.gaps.includes('usage_unconfirmed'));
+ assert.ok(c.gaps.includes('adult_face_use_unconfirmed')); assert.ok(c.gaps.includes('tolerability_review_incomplete'));
+ console.log('TORRIDEN212_SERIAL '+JSON.stringify({before:before.find(x=>x.lookupId===id).gaps,after:c.gaps,approvalEffect:merged.approvalEffect}));
+});
+
 import './holisticReview.test.mjs';
