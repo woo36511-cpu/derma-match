@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-09",
+  "baseSha": "1ea8cf13b82f2953b45a3fc15a90e3ad75262792",
+  "reviewedPRs": [
+    747,
+    713,
+    668,
+    634,
+    735,
+    311,
+    767
+  ],
+  "approvalEffect": "none",
+  "records": [
+    {
+      "lookupId": "lookup:pevonia:616",
+      "formulaHash": "40f6741f21e8dd67709cc407e159ea927f048b11dd328ad84296e12b7937a514",
+      "sourceType": "alternate_domestic_official_metadata_and_manufacturer_catalog_pending",
+      "sources": [
+        "https://pevoniahomecare.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%8B%89-%EC%95%A0%EC%8B%9C%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%84%B8%EB%9F%BC-15ml/616/category/1/display/3/?icid=MAIN.product_listmain_2",
+        "https://www.pevoniapro.com/component/easystore/product/power-repair-hyaluronic-acid-hydra-serum?Itemid=101&catid=6",
+        "https://github.com/woo36511-cpu/derma-match/pull/311"
+      ],
+      "observation": "국내 공식 홈페이지의 제품 링크를 통해 상품번호 616 및 15ml 상세에 접근 성공. 국내 상세 제목의 수분 포지셔닝 표시, 본문 사용법은 미확인. 제조사 공개 전문가 카탈로그의 1728-11 15ml는 #311의 기존 확인 코드 및 검수 이미지 파일명과 일치하며 영문 9개 표시 성분은 기존 국문 9개에 순서대로 대응. 신규 처방 수집이나 기록 변경 없음.",
+      "quotes": [
+        {
+          "source": "domestic title",
+          "text": "고농축 수분 폭탄 물광 앰플",
+          "kind": "official_claim"
+        },
+        {
+          "source": "manufacturer professional catalog",
+          "text": "Apply two to three drops on clean skin all over face and neck.",
+          "kind": "official_direction"
+        },
+        {
+          "source": "manufacturer professional catalog",
+          "text": "Extreme moisturizing benefits",
+          "kind": "official_claim"
+        }
+      ],
+      "remaining": "국내 수입사 현행 포장 사용법 및 해외 카탈로그 개정·처방 버전 연결 확인; 제조사 광고를 정량 효능/저자극 또는 국내 승인 사실로 승격 금지. 기존 canonical 직접 접근 실패, 별도 detail query도 실패. 동일 실패 경로 반복하지 않고 국내 수입사 공개 자료 또는 자료요청 대기.",
+      "contact": "02-569-0789",
+      "inquiryStatus": "not_sent",
+      "promotion": "none"
+    },
+    {
+      "lookupId": "lookup:fation:1022",
+      "formulaHash": "0ec9c274bb43354217fd55797eb8e05c0a229a60039a2735a8e2a018f1e284e9",
+      "sourceType": "alternate_domestic_official_different_volume_pending",
+      "sources": [
+        "https://fation.co.kr/product/%ED%8F%AC%EB%8F%84%EB%8B%B9-%EC%88%98%EB%B6%84-3%EC%A2%85-%EC%84%B8%ED%8A%B8%ED%86%A0%EB%84%88%ED%81%AC%EB%A6%BC%EB%A7%88%EC%8A%A4%ED%8C%A910%EB%A7%A4/1032/category/162/display/1/"
+      ],
+      "observation": "공식 수분 3종 세트의 90ml 크림 고시가 기존 5ml 검수 배열 73개와 육안상 대응하고 제조/책임판매업자 및 명칭도 동일 표시. 그러나 다른 용량·세트이며 5ml 현행 처방과 공식 역할을 명시적으로 연결한 자료가 아님. 기존 5ml 사용법/얼굴용도는 재집계하지 않음.",
+      "quote": "포도당 수분 3종 세트",
+      "remaining": "5ml 단품 상세 이미지 또는 공식 답변의 보습 역할과 버전 연결 확인; 정량 효능·내약성 미확인.",
+      "contact": "080-920-3003",
+      "inquiryStatus": "not_sent",
+      "promotion": "none"
+    }
+  ],
+  "queue": {
+    "cleanser": "아누아 463은 #668/#713에 있는 표시 차이와 팩 사용법 중복 확인으로 신규 0; 전성분 담당 인계 유지. 다음은 미처리 공식 자료 또는 다른 후보.",
+    "toner": "넘버즈인 183 기존 #583/#713 및 main의 사용법·기능성·주의 중복, 신규 0. 다음은 공식 보습 역할 및 명시적 얼굴 사용법.",
+    "serum": "페보니아 616 기존 실패와 달리 공식 홈페이지 링크 접근 및 본사 1728-11 대조; 보조 관찰 1개.",
+    "moisturizer": "파티온 1022 다른 용량 공식 세트 역할 보조 관찰 1개. 1237 처방 불일치 기존 인계 유지."
+  },
+  "metrics": {
+    "slotsReviewed": 4,
+    "newSupplementalProducts": 2,
+    "newEvaluatorFacts": 0,
+    "duplicateProductReviewsExcluded": 2,
+    "approved": 0,
+    "fullHistoricalBranchDedup": "incomplete",
+    "productionIncrease": "unverified"
+  }
+}
