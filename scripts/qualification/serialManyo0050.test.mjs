@@ -36,7 +36,9 @@ test('historical Manyo batch remains intact; later evidence and formula rechecks
   const row=batch[id];
   assert.equal(Object.hasOwn(historical,id),false);
   assert.equal(row.formulaHash,fingerprint(originalFormulas[id]));
-  assert.deepEqual(published[id],row);
+  const {facts:oldFacts,...oldMeta}=row,{facts:currentFacts,...currentMeta}=published[id];
+  assert.deepEqual(currentMeta,oldMeta);
+  for(const [key,value] of Object.entries(oldFacts))assert.deepEqual(currentFacts[key],value,'historical fact changed '+id+':'+key);
   if(formulas[id]&&fingerprint(formulas[id])===row.formulaHash){
    assert.equal(listings.products.filter(p=>p.id===id).length,1);
    active.push(id);
@@ -50,11 +52,14 @@ test('historical Manyo batch remains intact; later evidence and formula rechecks
  const baseline=Object.fromEntries(Object.entries(published).filter(([id])=>!active.includes(id)));
  const batches=[{name:'manyo',rows:batch}];
  const result=reconcileBatches({main:baseline,batches,formulas,listings});
- assert.deepEqual(result.added,active);assert.deepEqual(result.blocked.map(x=>x.id),inactive);assert.deepEqual(result.skipped,[]);assert.deepEqual(result.evidence,published);
+ assert.deepEqual(result.added,active);assert.deepEqual(result.blocked.map(x=>x.id),inactive);assert.deepEqual(result.skipped,[]);
+ const expectedHistorical=structuredClone(published);
+ for(const id of active)expectedHistorical[id].facts=Object.fromEntries(Object.keys(batch[id].facts).map(k=>[k,published[id].facts[k]]));
+ assert.deepEqual(result.evidence,expectedHistorical);
  assert.equal(result.approvalEffect,'none');
  for(const id of inactive)assert.throws(()=>mergeEvidence({main:{},batches:[{[id]:batch[id]}],formulas,listings,fingerprint}),/missing or inactive domestic identity|stale or invalid formula hash/);
  const repeat=reconcileBatches({main:published,batches,formulas,listings});
- assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked.map(x=>x.id),inactive);assert.deepEqual(repeat.skipped.map(x=>x.id),active);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked.map(x=>x.id),inactive);assert.deepEqual(repeat.skipped.map(x=>x.id),active);assert.deepEqual(repeat.evidence,published);
  const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const before=evaluate(baseline),after=evaluate(published),targets=new Set(active);
  assert.deepEqual(before.filter(r=>!targets.has(r.lookupId)),after.filter(r=>!targets.has(r.lookupId)));
