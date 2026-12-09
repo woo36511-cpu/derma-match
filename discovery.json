@@ -222,8 +222,15 @@
     },
     "beplain": {
       "name": "비플레인",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 7,
+      "usefulPages": 7,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 33,
+      "listedPathsExhausted": true
     },
     "biodance": {
       "name": "바이오던스",
@@ -1119,7 +1126,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 19,
+      "fetchedListings": 18,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -2904,7 +2911,7 @@
       "name": "이니스프리",
       "checkedAt": "2026-12-09",
       "usefulPages": 5,
-      "fetchedListings": 19
+      "fetchedListings": 18
     },
     "inyoe": {
       "name": "인요에",
@@ -4050,7 +4057,7 @@
       "brandAlias": "Anua",
       "category": "cleanser",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=253",
-      "image": "https://anua.kr/web/product/big/202412/d7ea424ec0c17269819c3a301d459294.png"
+      "image": "https://www.anua.kr/web/product/big/202412/d7ea424ec0c17269819c3a301d459294.png"
     },
     {
       "id": "lookup:anua:294",
@@ -4059,7 +4066,7 @@
       "brandAlias": "Anua",
       "category": "moisturizer",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=294",
-      "image": "https://anua.kr/web/product/big/202412/2bafb7073909608ac3fe64a388b9e718.png"
+      "image": "https://www.anua.kr/web/product/big/202412/2bafb7073909608ac3fe64a388b9e718.png"
     },
     {
       "id": "lookup:anua:347",
@@ -4077,7 +4084,7 @@
       "brandAlias": "Anua",
       "category": "serum",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=349",
-      "image": "https://anua.kr/web/product/big/202412/4d9facdda7a49744a53e257e1edd6073.png"
+      "image": "https://www.anua.kr/web/product/big/202412/4d9facdda7a49744a53e257e1edd6073.png"
     },
     {
       "id": "lookup:anua:350",
@@ -4086,7 +4093,7 @@
       "brandAlias": "Anua",
       "category": "moisturizer",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=350",
-      "image": "https://anua.kr/web/product/big/202412/828272a7997f84998b622cc1005788e4.png"
+      "image": "https://www.anua.kr/web/product/big/202412/828272a7997f84998b622cc1005788e4.png"
     },
     {
       "id": "lookup:anua:395",
@@ -4095,7 +4102,7 @@
       "brandAlias": "Anua",
       "category": "toner",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=395",
-      "image": "https://anua.kr/web/product/big/202502/60df88a1d8ce0085607e3f7736f619d2.png"
+      "image": "https://www.anua.kr/web/product/big/202502/60df88a1d8ce0085607e3f7736f619d2.png"
     },
     {
       "id": "lookup:anua:403",
@@ -4104,7 +4111,7 @@
       "brandAlias": "Anua",
       "category": "toner",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=403",
-      "image": "https://anua.kr/web/product/big/202502/efc49810262b6737459ff777440d01d1.png"
+      "image": "https://www.anua.kr/web/product/big/202502/efc49810262b6737459ff777440d01d1.png"
     },
     {
       "id": "lookup:anua:404",
@@ -4168,7 +4175,7 @@
       "category": "toner",
       "volume": "100ml",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=466",
-      "image": "https://anua.kr/web/product/big/202611/6ba343c98a07f41c1ed8a679b5ebe7f5.png"
+      "image": "https://www.anua.kr/web/product/big/202611/6ba343c98a07f41c1ed8a679b5ebe7f5.png"
     },
     {
       "id": "lookup:anua:468",
@@ -4215,7 +4222,7 @@
       "category": "toner",
       "volume": "30ml",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=586",
-      "image": "https://anua.kr/web/product/big/202610/f2c45629a3048bc9bd31b0df1b57ae92.png"
+      "image": "https://www.anua.kr/web/product/big/202610/f2c45629a3048bc9bd31b0df1b57ae92.png"
     },
     {
       "id": "lookup:anua:587",
@@ -4225,7 +4232,7 @@
       "category": "toner",
       "volume": "30ml",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=587",
-      "image": "https://anua.kr/web/product/big/202610/d2ceee76de21a4b36411e4b84266bde8.png"
+      "image": "https://www.anua.kr/web/product/big/202610/d2ceee76de21a4b36411e4b84266bde8.png"
     },
     {
       "id": "lookup:anua:599",
@@ -45033,7 +45040,17 @@
       "kioskin",
       "skinfood",
       "drdifferent",
-      "tocobo"
+      "tocobo",
+      "innisfree",
+      "dermatory",
+      "swanicoco",
+      "isntree",
+      "thera",
+      "blancdoux",
+      "mediheal",
+      "pyunkangyul",
+      "anua",
+      "beplain"
     ]
   }
 }
