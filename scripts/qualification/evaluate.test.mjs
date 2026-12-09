@@ -780,3 +780,34 @@ test('20261210 toner precaution and Avene target add only reviewed fields and pr
  assert.deepEqual({main,formulas,approvals,published},snapshot);
  console.log('TONER_AVENE_STRUCTURED '+JSON.stringify({addedFacts:merged.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+test('20261210 independent NDP directions and Numbuzin precaution stay held', async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {createRequire}=await import('node:module');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,batch,formulas,approvals,base,expansion,retail,sources]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261210-0850-ndp-numbuzin.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/catalogRecommendationApprovals.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/retailRoutineLookup.json'),read('../../src/data/listedFormulaSources.json')]);
+ const ids=['listed:0bdc31b93c8dd5863ac95fb7','lookup:numbuzin:183'],listings=qualificationListings(base,expansion,retail,sources);
+ assert.deepEqual(Object.keys(batch).sort(),ids);
+ assert.deepEqual(Object.keys(batch[ids[0]].facts).sort(),['precautions','useDirections']);
+ assert.deepEqual(Object.keys(batch[ids[1]].facts),['precautions']);
+ for(const id of ids)assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ const snapshot=structuredClone({main,formulas,approvals});
+ const args={main,formulas,listings,fingerprint,batches:[{name:'20261210-0850-ndp-numbuzin.json',rows:batch}]};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[ids[0]]);assert.deepEqual(result.updated,[ids[1]]);
+ assert.deepEqual(result.addedFacts,[{id:ids[1],field:'precautions'}]);assert.equal(result.approvalEffect,'none');
+ for(const [id,old] of Object.entries(main)){if(id!==ids[1])assert.deepEqual(result.evidence[id],old);else{assert.deepEqual(result.evidence[id].observations,old.observations);for(const [k,v] of Object.entries(old.facts))assert.deepEqual(result.evidence[id].facts[k],v);}}
+ const repeated=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeated.blocked,[]);assert.deepEqual(repeated.added,[]);assert.deepEqual(repeated.updated,[]);assert.deepEqual(repeated.evidence,result.evidence);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
+ assert.deepEqual({main,formulas,approvals},snapshot);
+ console.log('NDP_NUMBUZIN_INDEPENDENT '+JSON.stringify({added:result.added,addedFacts:result.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+});
