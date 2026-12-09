@@ -505,7 +505,8 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
  const rows=await read('./evidence-batches/'+name);
  const ids=Object.keys(rows).sort();
  const main=structuredClone(published);
- for(const id of ids){assert.deepEqual(published[id],rows[id]);delete main[id];}
+ const historical=structuredClone(published);
+ for(const id of ids){const {facts:oldFacts,...oldMeta}=rows[id],{facts:currentFacts,...currentMeta}=published[id];assert.deepEqual(currentMeta,oldMeta);for(const [k,v] of Object.entries(oldFacts))assert.deepEqual(currentFacts[k],v);historical[id].facts=Object.fromEntries(Object.keys(oldFacts).map(k=>[k,currentFacts[k]]));delete main[id];}
  assert.equal(ids.length,3);
  assert.equal(Object.values(rows).reduce((n,x)=>n+Object.keys(x.facts).length,0),7);
  const listings=qualificationListings(base,expansion,retail,sources);
@@ -522,7 +523,7 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
  const result=reconcileBatches(args);
  assert.deepEqual(result.blocked,[]);
  assert.deepEqual(result.added,ids);assert.deepEqual(result.updated,[]);
- assert.equal(result.approvalEffect,'none');assert.deepEqual(result.evidence,published);
+ assert.equal(result.approvalEffect,'none');assert.deepEqual(result.evidence,historical);
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const before=run(main),after=run(result.evidence),targets=new Set(ids);
