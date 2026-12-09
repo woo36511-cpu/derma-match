@@ -10409,5 +10409,75 @@
     "newTechnicalCandidates": 0,
     "newPublicationApprovals": 0,
     "notes": "No changes to main, catalog ID, recommendation logic, collection schedule, deployment, or release gate."
+  },
+  "photoPublicationVerification20261209_21": {
+    "checkedAt": "2026-12-09 KST 21시 회차",
+    "mainObserved": "75451af09e7bf0861bb2c9ca968c4a76f501029a",
+    "collectionRun": 48290101123,
+    "checkpointBlob": "18255aca9889feccb16b43a2002ec71fcf80a60f",
+    "recoveryRun": 48297626157,
+    "collection": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4078,
+      "missingWithoutRegisteredSource": 3571,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "candidateCount": 394,
+      "readyCount": 4,
+      "reviewQueueCount": 390,
+      "checkpointReviewRequired": 368,
+      "technicalHold": 137,
+      "existingHealthy": 233,
+      "existingUnknown": 1554,
+      "pythonTestsPassed": 84,
+      "appTestsPassed": 24,
+      "persisted": true
+    },
+    "production": {
+      "commit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "photoMap": 466,
+      "mainPhotoMap": 489,
+      "addedNotDeployed": 23,
+      "changedNotDeployed": 1,
+      "actualSearchAndRecommendationRendering": "unverified"
+    },
+    "records": {
+      "listed:925131be59514036e5b4d32b": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 PDRN 4% 앰플 30ml",
+          "volume": null,
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225216",
+          "officialUrl": null,
+          "id": "listed:925131be59514036e5b4d32b"
+        },
+        "sourcePage": "https://dermafactory.net/ko/products/pdrn-4-ampoule-30ml",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000_PDRN4.jpg?v=1764924429&width=3840",
+        "visualEvidence": "Direct official image shows single amber dropper bottle with black cap, orange PDRN 4% AMPOULE label and Lab No. SC_24_IF_005, glassware props, no person or added advertising. The rendered Olive Young exact 30ml SKU photo shows same bottle, label, lab number and backdrop with added promotional badges; use official clean image, not retailer image.",
+        "volumeEvidence": "Actual searchable export run 48290101123 includes exact listed title and retailer SKU A000000225216. Official catalog handle pdrn-4-ampoule-30ml and retailer page both state 30ml. Visible packaging and lab number match across both images. Volume is not legible on front label; GTIN and numeric official SKU not established, no claim of identical sale SKU.",
+        "rightsStatus": "unverified",
+        "sourceRouteRegistered": true,
+        "publicationApproval": "pending actual dry-run"
+      },
+      "listed:0f02c99a8ca2d2f0bd5d1cdc": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 나이아신 트라넥삼산 13% 세럼 30ml",
+          "volume": null,
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267842",
+          "officialUrl": null,
+          "id": "listed:0f02c99a8ca2d2f0bd5d1cdc"
+        },
+        "sourcePage": "https://dermafactory.net/ko/products/niacin-tranexamic-13-serum",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__13.jpg?v=1764572384&width=3840",
+        "visualEvidence": "Direct official image shows single amber black-pump bottle, orange NIACIN TRANEXAMIC 13% SERUM label, Lab No. SC_23_HF_017, yellow background, no person or added advertising. Rendered Olive Young exact 30ml SKU photo shows same bottle, label, lab number and backdrop with added vegan/claim badges; use official clean image, not retailer image.",
+        "volumeEvidence": "Actual searchable export run 48290101123 includes exact listed title and retailer SKU A000000267842. Official catalog handle niacin-tranexamic-13-serum and retailer page both state 30ml. Visible packaging and lab number match across both images. Volume is not legible on front label; GTIN and numeric official SKU not established, no claim of identical sale SKU.",
+        "rightsStatus": "unverified",
+        "sourceRouteRegistered": true,
+        "publicationApproval": "pending actual dry-run"
+      }
+    },
+    "limitations": "Two direct visual reviews, no new binary hash or live deployment, no changed product IDs/recommendation logic. Original collection run predates current main. Prior approved evidence preserved."
   }
 }
