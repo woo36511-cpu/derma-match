@@ -246,12 +246,13 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
  const rows={...fation,...numbuzin};
  assert.deepEqual(Object.keys(rows).sort(),ids);
  const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
- for(const id of ids){assert.deepEqual(published[id],rows[id]);assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));}
+ // Historical batch facts and metadata remain immutable; later separately validated fields may be appended.
+ for(const id of ids){const {facts:oldFacts,...oldMeta}=rows[id],{facts:currentFacts,...currentMeta}=published[id];assert.deepEqual(currentMeta,oldMeta);for(const [k,v] of Object.entries(oldFacts))assert.deepEqual(currentFacts[k],v);assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));}
  const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const snapshot=structuredClone({published,main,formulas,listings,approvals,batches});
  const args={main,formulas,listings,batches},merged=reconcileBatches(args);
  assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,ids);
- assert.deepEqual(merged.evidence,published);assert.equal(merged.approvalEffect,'none');
+ assert.deepEqual(merged.evidence,{...published,...rows});assert.equal(merged.approvalEffect,'none');
  const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const before=run(main),after=run(published),prior=new Map(before.map(x=>[x.lookupId,x]));
  assert.equal(after.length,before.length);
@@ -262,7 +263,7 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
   assert.ok(row.gaps.length<prior.get(row.lookupId).gaps.length);
  }
  const repeat=reconcileBatches({...args,main:published});
- assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,published);
  assert.deepEqual({published,main,formulas,listings,approvals,batches},snapshot);
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
