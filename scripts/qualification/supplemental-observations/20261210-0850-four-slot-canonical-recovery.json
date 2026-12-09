@@ -1,0 +1,51 @@
+{
+  "schema": "independent_supplemental_observations_v1",
+  "checkedAt": "2026-12-10",
+  "baseSha": "af42da47430d6ef0c2f800498fbc6309eb144c90",
+  "scope": "research_only; no policy or approval updates",
+  "records": [
+    {
+      "lookupId": "lookup:skin1004:272",
+      "formulaHash": "6b8646fb1c81bea7348591b225a0650a1eb3a55d1bf571855ad3ae04b7218fba",
+      "sourceUrl": "https://skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%95%B0%ED%94%8C-%ED%8F%BC-125ml/272/",
+      "kind": "canonical_access_recovered",
+      "finding": "기존 직접 접근 실패 해소. 272, 125ml 국내 공식 페이지 오늘 수집 본문, 약산성/세정 제품 표시 및 책임판매업자 법인 확인. 사용법·표시 처방은 본문에 없음. 과거 info.skin1004.com 및 글로벌 자료는 이미 확인된 힌트로 중복 계상하지 않음.",
+      "contact": "1644-9968 / cs@skin1004korea.com",
+      "remaining": "국내 포장/상세 원본의 물세안·얼굴 사용법과 제형, 동일 처방 연결 및 안전 검토. 문의 미발송."
+    },
+    {
+      "lookupId": "lookup:numbuzin:183",
+      "formulaHash": "9c34c6194c8c3d2e4af233082a8fd8d3b9856788d5f4d1e134a6c39000523925",
+      "sourceUrl": "https://numbuzin.com/product/3%EB%B2%88-%EB%B3%B4%EB%93%A4%EB%B3%B4%EB%93%A4-%ED%8D%BC%EC%8A%A4%ED%8A%B8%EA%B2%B0-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-200ml/183/",
+      "kind": "structured_existing_observation",
+      "finding": "기존 #583 및 main 사용법 중복 수집 제외. 오늘 직접 열린 고시에서 기존 44개 표시 배열 일치. 주의사항 1개만 구조화. 기능성 심사/보고 표시 및 코직애씨드/바쿠치올 주의 미해결. 실제 내약성 미확인.",
+      "remaining": "기능성 종류/개별 주의, 얼굴용도/보습 역할."
+    },
+    {
+      "lookupId": "lookup:roundlab:230",
+      "formulaHash": "acf4bd1f86bb8768c7718a097b3d913ed936c0dab2a0abcb5b1b1ad07746a9ef",
+      "sourceUrl": "https://m.roundlab.co.kr/product/%EC%95%BD%EC%BD%A9-%ED%8C%90%ED%85%8C%EB%86%80-%EC%95%B0%ED%94%8C-50ml/230/",
+      "kind": "duplicate_not_promoted",
+      "finding": "공식 PC 상세 사용법 없음. G마켓 50ml 세트 고시 및 에이블리 책임판매업자 직영 자료는 qualification/supplement-roundlab230-254-20261206에 이미 기록되어 중복 제외.",
+      "remaining": "동일 공식 국내 이미지/포장 및 기능성 신고 확인. 기존 유통사 자료 반복 금지."
+    },
+    {
+      "lookupId": "listed:0bdc31b93c8dd5863ac95fb7",
+      "formulaHash": "aa0cdc5cf0c587a8f2fc29586effb24ea24d6f275ce2b5e53479e3216a337129",
+      "sourceUrl": "https://www.ndpskin.com/product/%EC%88%98%EB%B6%84-%EC%9E%A5%EB%B2%BD-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EC%B9%B4-%EB%B0%94%EC%9D%B4%EC%98%A4-%ED%94%8C%EB%9D%BC%EC%84%BC%ED%83%80-%ED%81%AC%EB%A6%BC-50ml/890/category/506/display/1/",
+      "kind": "canonical_access_recovered",
+      "finding": "#762 대체 경로에서만 보이던 사용법·주의를 검수 원 URL에서 직접 확인. 공개 고시 배열 43개 정확히 일치; 이전 42개 기록은 계수 오류로 확인, 처방 변경 아님. 기존 시험 홍보 중복 제외. 공식 고시 사용법·주의 2개만 구조화.",
+      "remaining": "얼굴용도, 공식 보습 역할, 제형/대상 피부, 내약성 및 원보고서/시험 처방."
+    }
+  ],
+  "metrics": {
+    "reviewedProducts": 4,
+    "structuredFields": 3,
+    "structuredProducts": 2,
+    "newClinicalFacts": 0,
+    "canonicalAccessRecovered": 2,
+    "newApprovals": 0,
+    "operationalIncrease": "unverified",
+    "historicalDedup": "77 open PR filenames, 37 other open batch files checked; all 186 qualification branch names enumerated, relevant branches compared; full historical non-PR content audit incomplete"
+  }
+}
