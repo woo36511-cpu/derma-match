@@ -3,8 +3,40 @@ import argparse, re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD
+from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config
 from audit_existing_photos import repair_needed
+
+RESTRICTION_MARKERS=('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown')
+
+def restricted(record):
+    return (record.get('takedownRequested') or record.get('reuseProhibited')
+            or any(x in str(record.get('rightsStatus') or '').lower() for x in RESTRICTION_MARKERS))
+
+def independently_permitted_source(p,a,policy):
+    """Exact per-ID separately permitted photo, never a general brand exemption."""
+    if restricted(a) or a.get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain'):
+        return False
+    if not all(isinstance(a.get(k),str) and a[k].strip() for k in ('rightsEvidence','independentImageEvidence')):
+        return False
+    e=retailer_config(p,policy)
+    if not e or restricted(e) or a.get('sourcePage')!=e['page'] or a.get('image') not in e['image_urls']:
+        return False
+    cfg=policy.get(p.get('brand')) or {}
+    if cfg.get('takedownRequested') or 'takedown' in str(cfg.get('rightsStatus') or '').lower():
+        return False
+    # Do not treat a new URL on the same origin or CDN as independent.
+    denied=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))|set(cfg.get('image_path_prefixes',{}))
+    try:
+        for u in (cfg.get('officialSource'),cfg.get('termsUrl'),p.get('officialUrl')):
+            if u: denied.add(host(u))
+        denied={h.lower().removeprefix('www.') for h in denied if h}
+        if not denied: return False
+        for h in (host(e['page']),host(a['image'])):
+            h=h.lower().removeprefix('www.')
+            if not h or any(h==d or h.endswith('.'+d) or d.endswith('.'+h) for d in denied): return False
+    except (ValueError,TypeError,AttributeError):
+        return False
+    return True
 
 def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
     policy=policy or {}; bundled=bundled or {}
@@ -44,10 +76,16 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
             bad.append('invalid_image')
         if image in urls or candidate_urls[image]>1 or hashes[digest]>1:
             bad.append('duplicate_image')
-        # No blanket per-brand permission flag. Explicit source restrictions still apply.
+        # Explicit restrictions on this image or approval are never overridden.
+        # A separately registered, independently licensed asset may be distinct
+        # from the restricted brand-mall source, not merely a rehosted copy.
         cfg=policy.get((p or {}).get('brand'),{})
-        restriction=' '.join(str(x or '') for x in (cfg.get('rightsStatus'),a.get('rightsStatus'),c.get('rightsStatus'))).lower()
-        if cfg.get('collectionAccessDenied') or a.get('takedownRequested') or c.get('takedownRequested') or a.get('reuseProhibited') or c.get('reuseProhibited') or any(x in restriction for x in ('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown')):
+        brand_restricted=cfg.get('collectionAccessDenied') or restricted(cfg)
+        independent=bool(p and independently_permitted_source(p,a,policy)
+                         and c.get('page')==a.get('sourcePage') and image==a.get('image'))
+        if (restricted(a) or restricted(c) or cfg.get('takedownRequested')
+                or 'takedown' in str(cfg.get('rightsStatus') or '').lower()
+                or (brand_restricted and not independent)):
             bad.append('source_reuse_restricted')
         # Reuse the exact bytes already decoded and hashed by the collector.
         if not direct and a.get('binaryHashVerified') is not True and not (c.get('decodedFormat') in ('JPEG','PNG','WEBP') and re.fullmatch(r'[a-f0-9]{64}',str(digest or ''))):

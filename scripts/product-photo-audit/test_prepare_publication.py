@@ -96,3 +96,24 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(c=c,a={**a,'image':'https://example.com/wrong.jpg'})[1]['readyCount'],0)
         self.assertEqual(self.check(c=self.c,a={**a,'sha256':'b'*64})[1]['readyCount'],0)
         self.assertEqual(self.check(c=c,a={**a,'reuseProhibited':True})[1]['readyCount'],0)
+
+    def test_independent_source_is_exact_registered_and_not_rehosted(self):
+        p={**self.p,'officialUrl':'https://example.com/product/1'}
+        i=checkpoint_identity(p)
+        page='https://independent.example/product/1'
+        image='https://independent.example/own-photo.jpg'
+        c={**self.c,'identity':i,'page':page,'image':image}
+        a={**self.a,'identity':i,'sourcePage':page,'image':image,'independentImageEvidence':'fixture independently photographed and licensed'}
+        cfg={'rightsStatus':'prior_permission_needed','page_hosts':['example.com'],'image_hosts':['cdn.example.com']}
+        record={'identity':i,'accessAllowed':True,'sourceType':'retailer','gtin':'4006381333931','page':page,'image_urls':[image],'accessEvidence':'https://independent.example/terms','identityEvidence':page,'checkedAt':'2026-12-10'}
+        policy={'Brand':cfg,'__retailer_products__':{'p':record}}
+        def ready(a=a,c=c,policy=policy):
+            return prepare([p],{}, {'p':c},{'p':a},policy)[1]['readyCount']
+        self.assertEqual(ready(),1)
+        for bad in ({'independentImageEvidence':None},{'rightsEvidence':None},{'reuseBasis':None},{'reuseProhibited':True},{'takedownRequested':True},{'sourcePage':'https://independent.example/product/2'}):
+            self.assertEqual(ready(a={**a,**bad}),0)
+        self.assertEqual(ready(policy={'Brand':cfg}),0)
+        self.assertEqual(ready(c={**c,'rightsStatus':'prior_permission_needed'}),0)
+        self.assertEqual(ready(policy={**policy,'Brand':{**cfg,'image_hosts':['independent.example']}}),0)
+        self.assertEqual(ready(policy={**policy,'Brand':{**cfg,'takedownRequested':True}}),0)
+        self.assertEqual(ready(policy={**policy,'__retailer_products__':{'p':{**record,'image_urls':['https://independent.example/other.jpg']}}}),0)

@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 from collect_photos import read,atomic,checkpoint_identity,allowed,host,page_key
-from prepare_publication import prepare
+from prepare_publication import prepare, independently_permitted_source, restricted
 
 def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
     candidates=dict(candidates)
@@ -30,15 +30,17 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             if old.get('image')==a['image']:
                 # Preserve collected bytes; prepare rejects conflicting same-URL hashes.
                 continue
-            # A collector-selected gallery image must not displace a directly
-            # reviewed alternate from the same exact product page.
+            # Same-page alternate, or separately registered and independently
+            # permitted exact-product photo. A new URL alone proves nothing.
             try:
-                if not old.get('page') or page_key(old['page'])!=page_key(a['sourcePage']): continue
+                same_page=bool(old.get('page') and page_key(old['page'])==page_key(a['sourcePage']))
             except (ValueError,TypeError):
                 continue
-            if old.get('takedownRequested') or old.get('reuseProhibited'): continue
-            if any(x in str(old.get('rightsStatus') or '').lower() for x in
-                   ('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown')): continue
+            if old.get('takedownRequested') or 'takedown' in str(old.get('rightsStatus') or '').lower(): continue
+            independent=not same_page and independently_permitted_source(p,a,policy)
+            if not same_page and not independent: continue
+            if restricted(old) and not independent: continue
+            if independent and old.get('sha256') and old.get('sha256')==a.get('sha256'): continue
             if not (a.get('variantVerified') is True and a.get('singleProductVerified') is True
                     and a.get('advertisingTextFreeVerified') is True
                     and isinstance(a.get('visualEvidence'),str) and a['visualEvidence'].strip()
