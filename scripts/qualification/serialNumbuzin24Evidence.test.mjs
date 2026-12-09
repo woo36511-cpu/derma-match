@@ -22,9 +22,28 @@ test('serial integration exact baseline and actual evaluator, only two new facts
  const alreadyPublished=Object.hasOwn(eventBase,id);
  let old=eventBase;
  if(alreadyPublished){
-   assert.deepEqual(eventBase[id],rows[id]);
-   assert.deepEqual(current[id],eventBase[id]);
-   old=Object.fromEntries(Object.entries(current).filter(([key])=>key!==id));
+   // Historical fields must survive exactly; later reviewed fields may be appended.
+   const preserve=(prior,next)=>{
+     const {facts:oldFacts,...oldMeta}=prior;
+     const {facts:newFacts,...newMeta}=next;
+     assert.deepEqual(newMeta,oldMeta);
+     for(const [key,value] of Object.entries(oldFacts))assert.deepEqual(newFacts[key],value,key);
+   };
+   preserve(rows[id],eventBase[id]);
+   preserve(eventBase[id],current[id]);
+   // Validate all current facts through the same strict merger, including new fields.
+   const without=Object.fromEntries(Object.entries(current).filter(([key])=>key!==id));
+   const full=mergeEvidence({main:without,batches:[{[id]:current[id]}],formulas,listings:qualificationListings(base,expansion),fingerprint});
+   assert.deepEqual(full.evidence,current);
+   // Replaying the original historical batch must be a no-op on the full row.
+   const replay=mergeEvidence({main:current,batches:[rows],formulas,listings:qualificationListings(base,expansion),fingerprint});
+   assert.deepEqual(replay.evidence,current);
+   assert.deepEqual(replay.added,[]);
+   assert.deepEqual(replay.updated,[]);
+   // Isolate the original two-fact integration in the current catalog; the full
+   // new PR delta is checked by its own regression.
+   old=without;
+   current[id]=structuredClone(rows[id]);
  }else{
    assert.deepEqual(base,previous('routineLookupProducts'));
    assert.deepEqual(expansion,previous('routineLookupExpansion'));
