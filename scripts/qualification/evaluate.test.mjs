@@ -635,3 +635,30 @@ test('serial holistic structured seven fields match native reconciler and preser
  const q=JSON.parse(execFileSync(process.execPath,['scripts/qualification/run.mjs','.','src/data/catalogQualificationEvidence.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  console.log('HOLISTIC_QUEUE_SERIAL '+JSON.stringify({counts:q.counts,queue:q.holisticQueue.map(({category,pending,deferred,next})=>({category,pending,deferred,next:next.slice(0,3)}))}));
 });
+
+test('20261209 four-slot research: structured oil caution and toner fields remain held', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-1750-structured-cleansing-toner.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const ids=Object.keys(batch),args={main,formulas,listings,fingerprint,batches:[{name:'20261209-1750-structured-cleansing-toner.json',rows:batch}]};
+ for(const id of ids)assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ const preserved=JSON.stringify([main,formulas,approvals]);
+ const merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,[]);
+ for(const id of ids)for(const [k,v] of Object.entries(batch[id].facts))assert.deepEqual(merged.evidence[id].facts[k],v);
+ for(const [id,e] of Object.entries(main)){for(const [k,v] of Object.entries(e.facts))assert.deepEqual(merged.evidence[id].facts[k],v);assert.deepEqual(merged.evidence[id].observations,e.observations);}
+ const replay=reconcileBatches({...args,main:merged.evidence});assert.deepEqual(replay.evidence,merged.evidence);assert.deepEqual(replay.added,[]);assert.deepEqual(replay.updated,[]);
+ const before=evaluateBatch({listings,formulas,approvals,evidenceById:main,scopeCheck}),after=evaluateBatch({listings,formulas,approvals,evidenceById:merged.evidence,scopeCheck});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
+ assert.equal(JSON.stringify([main,formulas,approvals]),preserved);
+ console.log('STRUCTURED_FOUR_SLOT '+JSON.stringify({addedFacts:merged.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps,status:x.status}))}));
+});
