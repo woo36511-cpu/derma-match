@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "80c63cfad2f8e609b8d94a750711e8d5e86ce716",
+  "checkedAt": "2026-12-09",
+  "records": {
+    "lookup:bioderma:1237": {
+      "lookupId": "lookup:bioderma:1237",
+      "formulaHash": "3d0673b3458603721252cacec52a3a60ae3ed82daa3509756d1d6f85c56b99bc",
+      "name": "바이오더마 세비엄 포어 리파이너",
+      "volume": "30ml",
+      "canonicalUrl": "https://naosmall.kr/product/detail.html?product_no=1237",
+      "status": "source_formula_conflict_handoff",
+      "sourceClass": "official_domestic_product_page_current_direct_read; not approved evidence",
+      "sources": [
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1237",
+          "access": "direct public page today",
+          "observation": "국내 30ml, 나오스/나오스코리아, 기존 검수 33개 표시와 달리 현행 고시에 34개 배열. 기존 부틸렌글라이콜·미네랄오일·도데실갈레이트 대신 프로판다이올·스쿠알란·아이소스테아릴알코올·프로필갈레이트가 표시되며 순서도 다름. 동일 로트/실제 처방 변경 시점은 미확인."
+        },
+        {
+          "url": "https://www.naosmall.kr/product/detail.html?cate_no=0&display_group=0&product_no=1237",
+          "access": "older search snapshot",
+          "observation": "기존 검수 33개 배열과 대응하는 오래된 색인. 현행 공식 원문에 우선하지 않음."
+        },
+        {
+          "url": "https://naosmall.kr/product/%ED%8C%B8%EC%85%80-%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%B8%EB%B9%84%EC%97%84-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%84%88-30ml/1283/category/809/display/1/",
+          "access": "today indexed; direct open failed",
+          "observation": "다른 판매 SKU 1283의 30ml 고시도 현재 1237과 같은 새 배열로 색인됨. 동일 SKU 근거로 승격하지 않음."
+        }
+      ],
+      "prior": "PR #737 already records pore-primer positioning and queue discrepancy; not counted again.",
+      "remaining": "전성분 검수 담당이 현행 공식 고시와 출고 포장, 기존 검수 처방을 확인한 후 별도 변경 여부 결정. 구 formulaHash 근거를 새 처방에 이동 금지. 살리실릭애씨드/향료 주의와 프라이머 특수용도 유지.",
+      "contact": "02-523-7676",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none",
+      "formulaEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "evaluator": "CI 48190156913 (54 pass, 0 fail, 2 skipped; 297 formula records)",
+    "approvalProposal": "CI 48190157009 and 48190233947, no new strict or basic proposal; existing basic 3, needsEvidence 160, blocked 80",
+    "queue": {
+      "cleanser": {
+        "pending": 57,
+        "actionable": 2
+      },
+      "toner": {
+        "pending": 20,
+        "actionable": 4
+      },
+      "serum": {
+        "pending": 37,
+        "actionable": 9
+      },
+      "moisturizer": {
+        "pending": 46,
+        "actionable": 46
+      }
+    },
+    "policyPRs": [
+      {
+        "pr": 746,
+        "head": "d94fdd5ac84d36e789af0f4f9200b427fca0b7bf",
+        "base": "80c63cfad2f8e609b8d94a750711e8d5e86ce716",
+        "appCI": 48190156884,
+        "approvalCI": 48190157009,
+        "actionable": 234,
+        "deferred": 40
+      },
+      {
+        "pr": 749,
+        "head": "e15cae49a5a021f00194581a855271946082a26d",
+        "base": "80c63cfad2f8e609b8d94a750711e8d5e86ce716",
+        "appCI": 48190233937,
+        "approvalCI": 48190233947
+      }
+    ],
+    "dedup": "Anua 463 and Numbuzin 183 prior #668/#713/#737; Pevonia 616 prior supplemental 20261206-0950 and #747; Fation 1022 and Manyo 1906 existing use evidence, no new facts. All historical branches not exhaustively checked.",
+    "newVerifiedFacts": 0,
+    "newSupplementalProducts": 1,
+    "newApprovals": 0,
+    "productionEffect": "none"
+  }
+}
