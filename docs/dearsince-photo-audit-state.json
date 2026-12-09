@@ -9761,5 +9761,113 @@
       "0 new automatic collection attempts; 30–60/hour target unmet. One direct review, not yet publication verified.",
       "Round Lab 250ml must not be substituted with 150ml; Dewytree 150ml x2 current package still ambiguous."
     ]
+  },
+  "photoPublicationVerification20261209_11": {
+    "checkedAt": "2026-12-09",
+    "main": "1ea8cf13b82f2953b45a3fc15a90e3ad75262792",
+    "collectionRun": 48204469632,
+    "checkpointSha": "40944c85881dfdb9f2bad9382d5c5dd0a69acb81",
+    "checkpointPersistCommit": "b70f2ef49046ff982baab7521386afc3c1e7568f",
+    "collection": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4078,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "candidateCount": 392,
+      "readyCount": 1,
+      "reviewQueueCount": 391,
+      "technicalHold": 137,
+      "checkpointReviewRequired": 368,
+      "existingHealthy": 230,
+      "existingUnknown": 1437,
+      "pythonTests": 84,
+      "appTests": 24,
+      "persisted": true,
+      "readyId": "listed:be925f13019297547802c969"
+    },
+    "replay": {
+      "pr": 764,
+      "head": "86cae4c2d80b8aa26d3cf28b3d90a507783e3384",
+      "ci": 48204060461,
+      "replay": 48204060288,
+      "allSixChecks": "success",
+      "mergedCommit": "1ea8cf13b82f2953b45a3fc15a90e3ad75262792",
+      "noSeparateDeploy": true
+    },
+    "production": {
+      "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "deploymentSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "state": "READY",
+      "actualSearchAndRecommendationScreen": "unverified",
+      "mainPhotoMapCount": 489
+    },
+    "records": {
+      "listed:3147fa68f591af86491d213b": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 울릉도 해양수 PDRN 세럼",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%9A%B8%EB%A6%89%EB%8F%84-%ED%95%B4%EC%96%91%EC%88%98-pdrn-%EC%84%B8%EB%9F%BC-30ml/928/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:3147fa68f591af86491d213b"
+        },
+        "referencePage": "https://m.luvum.co.kr/product/detail.html?product_no=928",
+        "referenceStatus": "official product name and volume confirmed",
+        "existingImage": "https://www.luvum.co.kr/web/product/big/202606/ae2e69047f97171f9d58708d75953cde.jpg",
+        "existingSha256": "56707036d214b03b6db0fc5c02f98d05558f699f5ecb6a4a55f047821d3b8f12",
+        "directImageStatus": "tool could not display; previously verified binary retained",
+        "alternativeReferencePages": [
+          {
+            "page": "https://zigzag.kr/catalog/products/167945497",
+            "observedName": "울릉도 해양수 PDRN 장벽 세럼 30ml",
+            "note": "Name and volume match; exact packaging/GTIN and direct image not verified"
+          }
+        ],
+        "alternativeStatus": "metadata only; exact visual identity, image URL, reuse/access conditions unverified",
+        "nextAction": "visual review of accessible product image; do not re-download verified binary or approve from metadata",
+        "publicationAllowed": false
+      },
+      "listed:ee76ff34727a1e3f611d0b65": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 카밍 리페어 어린시카 크림",
+          "volume": "50ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/191/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:ee76ff34727a1e3f611d0b65"
+        },
+        "referencePage": "https://m.luvum.co.kr/product/detail.html?product_no=191",
+        "referenceStatus": "official product name and volume confirmed",
+        "existingImage": "https://www.luvum.co.kr/web/product/big/202510/9392ad1f655728ab570600d86fb16901.jpg",
+        "existingSha256": "247da9aa9df173e3df34081ba06e9dfd2fc9a0b327d94b9034a0a6a0a28d5bc1",
+        "directImageStatus": "tool could not display; previously verified binary retained",
+        "alternativeReferencePages": [
+          {
+            "page": "https://www.musinsa.com/products/7585584",
+            "observedName": "카밍 리페어 어린시카 크림 50ml",
+            "retailerProductCode": "8809736650198",
+            "note": "Retailer item code only; no independently confirmed GTIN match"
+          },
+          {
+            "page": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=274548000031",
+            "observedName": "카밍 리페어 어린시카 크림 50ml",
+            "note": "Name, volume, manufacturer Picos Tech and responsible seller Mungle listed; packaging equivalence not verified"
+          },
+          {
+            "page": "https://m.shilladfs.com/estore/kr/ko/p/5313587",
+            "observedName": "카밍 리페어 어린시카크림 50ml"
+          },
+          {
+            "page": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000924203",
+            "observedName": "카밍 리페어 어린시카 크림 50ml",
+            "retailerProductCode": "2730975735"
+          }
+        ],
+        "alternativeStatus": "metadata only; exact visual identity, image URL, reuse/access conditions unverified",
+        "nextAction": "visual review of accessible product image; do not re-download verified binary or approve from metadata",
+        "publicationAllowed": false
+      }
+    }
   }
 }
