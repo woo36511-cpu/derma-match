@@ -10272,5 +10272,77 @@
       "reason": "Same 100ml title on first-purchase offer; previously known same-site reuse restriction persists. No new photo verified."
     },
     "notes": "No change to photo mapping, approvals, IDs, recommendation, schedule or deployment. Existing checked images not fetched again; no separate deployment."
+  },
+  "photoPublicationVerification20261209_18": {
+    "checkedAt": "2026-12-09T18:18:04+09:00",
+    "main": "06c84bbc623f537eac4a631416f2e1f5184521e2",
+    "collectionRun": 48259676747,
+    "checkpointSha": "c98e090996718ac29fcdf229888211af2ee492d0",
+    "collection": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4078,
+      "missingWithoutRegisteredSource": 3571,
+      "sourceGapBrands": 424,
+      "attempted": 0,
+      "candidateCount": 394,
+      "readyCount": 3,
+      "technicalHold": 137,
+      "existingHealthy": 233,
+      "existingUnknown": 1514,
+      "checkpointReviewRequired": 368,
+      "collect": "success",
+      "persist": "success",
+      "latestScheduledRun": 48199561261
+    },
+    "production": {
+      "latestReturnedReadyCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "mainPhotoMap": 489,
+      "productionCommitPhotoMap": 466,
+      "changedPhotoMapValues": 24,
+      "liveSearchAndRecommendationLoading": "unverified",
+      "deploymentChanged": false
+    },
+    "records": {
+      "listed:390291cdc53f1597d722883d": {
+        "identity": {
+          "brand": "미구하라",
+          "name": "미구하라 비타 인텐시브 스킨 오리진",
+          "volume": "400ml",
+          "listingUrl": "https://www.miguhara.com/product/detail.html?product_no=1053",
+          "officialUrl": null,
+          "id": "listed:390291cdc53f1597d722883d"
+        },
+        "sourcePage": "https://www.miguhara.com/product/detail.html?product_no=1053",
+        "previousCandidate": "https://www.miguhara.com/web/product/big/202505/d55d11e6445cb496717e54db9beea116.jpg",
+        "previousSha256": "904f16f92a9ebecbe0f9e45b7f8944b49d3c5bcbd65f317e4b023d297416713d",
+        "selectedImage": "https://www.miguhara.com/web/product/extra/small/202505/7da4ff293085221a91db8d9fc2e05dfb.jpg",
+        "status": "direct_visual_review_pending_publication_gate",
+        "visualEvidence": "Directly rendered official SKU 1053 gallery image, link 85: upright yellow-orange bottle with clear cap, MIGUHARA Vita Intensive Skin origin GLOWING-LINE and 400 ml / 13.52 fl. oz. printed on the bottle. Two oranges are props; no people, hands, added advertising text, other cosmetics or gifts. Same bottle, label and 400 ml as reference image dca3badc6a84e5902788a9224cf554f8.jpg on the same product page, whose added claim badges make it unsuitable.",
+        "rightsStatus": "unverified",
+        "termsUrl": "https://www.miguhara.com/member/mall_agreement.html",
+        "newHash": null
+      },
+      "listed:4d45c07f1146aea4ef67a5e7": {
+        "identity": {
+          "id": "listed:4d45c07f1146aea4ef67a5e7",
+          "brand": "넘버즈인",
+          "name": "넘버즈인 6번 푹잠 마스크팩 세럼",
+          "volume": "50ml",
+          "listingUrl": "https://numbuzin.com/product/6%EB%B2%88-%ED%91%B9%EC%9E%A0-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-%EC%84%B8%EB%9F%BC-50ml/56/",
+          "officialUrl": null
+        },
+        "sourcePage": "https://numbuzin.com/product/6%EB%B2%88-%ED%91%B9%EC%9E%A0-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-%EC%84%B8%EB%9F%BC-50ml/56/",
+        "existingImage": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/product/big/20260309/6018e35a00b746155360175393d6e7ff.jpg",
+        "existingSha256": "c4b89b10a046f292c6eb4258a903a6e1e06f09218fd7984c613204899b1b9471",
+        "status": "reference_only_reuse_restricted",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "termsUrl": "https://numbuzin.com/member/agreement.html",
+        "termsEvidence": "Article 22(1)-(2), effective 2024-02-01, restricts commercial or third-party reuse of mall-owned materials without consent. Prior added 48h claim and older packaging findings preserved. No approval; independent permitted alternative needed.",
+        "publicationAllowed": false
+      }
+    },
+    "newDirectVisualReviews": 1,
+    "newTechnicallyStaged": 0,
+    "notes": "No new collector binary/hash claimed; prior candidate preserved; no main/deployment changes; staging pending."
   }
 }
