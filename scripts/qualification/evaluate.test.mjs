@@ -635,3 +635,34 @@ test('serial holistic structured seven fields match native reconciler and preser
  const q=JSON.parse(execFileSync(process.execPath,['scripts/qualification/run.mjs','.','src/data/catalogQualificationEvidence.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  console.log('HOLISTIC_QUEUE_SERIAL '+JSON.stringify({counts:q.counts,queue:q.holisticQueue.map(({category,pending,deferred,next})=>({category,pending,deferred,next:next.slice(0,3)}))}));
 });
+
+test('serial four structured fields from #770 equal native reconciliation and preserve holds', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {holisticReview}=await import('./holisticReview.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-1750-structured-cleansing-toner.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources),ids=Object.keys(batch).sort(),main=structuredClone(published);
+ const expected={'lookup:bioderma:1263':['precautions'],'listed:120274d081f27744b043c0f5':['routineFormat','skinTarget','texture']};
+ assert.deepEqual(ids,Object.keys(expected).sort());
+ for(const id of ids){assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));assert.deepEqual(Object.keys(batch[id].facts).sort(),expected[id]);for(const [k,v] of Object.entries(batch[id].facts)){assert.deepEqual(published[id].facts[k],v);delete main[id].facts[k];}}
+ const args={main,formulas,listings,fingerprint,batches:[{name:'20261209-1750-structured-cleansing-toner.json',rows:batch}]};
+ const snapshot=structuredClone({main,formulas,approvals,published});
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[]);assert.deepEqual(result.updated.sort(),ids);
+ assert.equal(result.addedFacts.length,4);assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
+ const repeat=reconcileBatches({...args,main:published});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const index=new Map(listings.products.map(x=>[x.id,x]));
+ const changes=ids.map(id=>{const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);const e=published[id],f=formulas[id];const gaps=holisticReview({lookupId:id,listing:index.get(id),formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k]}).gaps;if(id.startsWith('listed:'))assert.ok(gaps.includes('separate_special_use_review'));return {id,status:row.status,gaps};});
+ assert.deepEqual({main,formulas,approvals,published},snapshot);
+ console.log('FOUR_STRUCTURED_SERIAL '+JSON.stringify({addedFacts:result.addedFacts,changes,approvalEffect:'none'}));
+});
