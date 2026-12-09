@@ -602,3 +602,36 @@ test('serial Torriden 212 reviewed direction matches native reconciler and prese
 });
 
 import './holisticReview.test.mjs';
+
+test('serial holistic structured seven fields match native reconciler and preserve prior decisions', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {holisticReview,validHolisticFact}=await import('./holisticReview.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-1450-holistic-structured-fields.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources),ids=Object.keys(batch),main=structuredClone(published);
+ for(const id of ids){assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));for(const [key,fact] of Object.entries(batch[id].facts)){assert.ok(validHolisticFact(key,fact));assert.deepEqual(published[id].facts[key],fact);delete main[id].facts[key];}}
+ const args={formulas,listings,fingerprint,batches:[{name:'20261209-1450-holistic-structured-fields.json',rows:batch}]};
+ const snapshot=JSON.stringify([main,formulas,approvals]);
+ const merged=reconcileBatches({...args,main});
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,[]);assert.deepEqual([...merged.updated].sort(),ids.sort());assert.equal(merged.addedFacts.length,7);
+ assert.deepEqual(merged.evidence,published);assert.equal(merged.approvalEffect,'none');
+ const repeat=reconcileBatches({...args,main:published});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
+ assert.equal(JSON.stringify([main,formulas,approvals]),snapshot);
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(published);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const index=new Map(listings.products.map(x=>[x.id,x]));
+ const gaps=(id,all)=>{const f=formulas[id],e=all[id];return holisticReview({lookupId:id,listing:index.get(id),formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k]}).gaps};
+ const changes=ids.map(id=>{const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);for(const [key,fact] of Object.entries(main[id].facts))assert.deepEqual(published[id].facts[key],fact);const prev=gaps(id,main),next=gaps(id,published);for(const key of Object.keys(batch[id].facts)){assert.ok(!next.includes('collect_'+key));assert.ok(!next.includes('review_'+key));}return {id,before:prev,after:next};});
+ console.log('HOLISTIC_SERIAL '+JSON.stringify({changes,addedFacts:merged.addedFacts,approvalEffect:'none'}));
+ const {execFileSync}=await import('node:child_process');
+ const q=JSON.parse(execFileSync(process.execPath,['scripts/qualification/run.mjs','.','src/data/catalogQualificationEvidence.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
+ console.log('HOLISTIC_QUEUE_SERIAL '+JSON.stringify({counts:q.counts,queue:q.holisticQueue.map(({category,pending,deferred,next})=>({category,pending,deferred,next:next.slice(0,3)}))}));
+});
