@@ -780,3 +780,36 @@ test('20261210 toner precaution and Avene target add only reviewed fields and pr
  assert.deepEqual({main,formulas,approvals,published},snapshot);
  console.log('TONER_AVENE_STRUCTURED '+JSON.stringify({addedFacts:merged.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+
+test('20261210 independent Fation toner precaution preserves existing formula and approvals', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {createRequire}=await import('node:module');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,batch,formulas,approvals,base,expansion,retail,sources]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261210-0650-fation-toner.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/catalogRecommendationApprovals.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/retailRoutineLookup.json'),read('../../src/data/listedFormulaSources.json')]);
+ const id='lookup:fation:1021',listing=qualificationListings(base,expansion,retail,sources);
+ assert.deepEqual(Object.keys(batch),[id]);assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ assert.deepEqual(Object.keys(batch[id].facts),['precautions']);assert.deepEqual(batch[id].observations,main[id].observations);
+ assert.ok(!main[id].facts.precautions);const snapshot=structuredClone({main,formulas,approvals});
+ const args={main,formulas,listings:listing,fingerprint,batches:[{name:'20261210-0650-fation-toner.json',rows:batch}]};
+ const merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,[]);assert.deepEqual(merged.updated,[id]);
+ assert.equal(merged.addedFacts.length,1);assert.equal(merged.approvalEffect,'none');
+ for(const [k,v] of Object.entries(main)) {
+  if(k!==id)assert.deepEqual(merged.evidence[k],v);
+  else {for(const [field,fact] of Object.entries(v.facts))assert.deepEqual(merged.evidence[k].facts[field],fact);assert.deepEqual(merged.evidence[k].observations,v.observations);}
+ }
+ const repeat=reconcileBatches({...args,main:merged.evidence});assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings:listing,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(merged.evidence);
+ assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ const target=after.find(x=>x.lookupId===id);assert.equal(target.status,'hold');assert.equal(target.draft,undefined);
+ assert.deepEqual({main,formulas,approvals},snapshot);
+ console.log('FATION_TONER_PRECAUTION '+JSON.stringify({addedFacts:merged.addedFacts,status:target.status,gaps:target.gaps}));
+});
