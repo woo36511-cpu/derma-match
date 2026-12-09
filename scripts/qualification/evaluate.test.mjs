@@ -505,7 +505,8 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
  const rows=await read('./evidence-batches/'+name);
  const ids=Object.keys(rows).sort();
  const main=structuredClone(published);
- for(const id of ids){assert.deepEqual(published[id],rows[id]);delete main[id];}
+ const historical=structuredClone(published);
+ for(const id of ids){const {facts:oldFacts,...oldMeta}=rows[id],{facts:currentFacts,...currentMeta}=published[id];assert.deepEqual(currentMeta,oldMeta);for(const [k,v] of Object.entries(oldFacts))assert.deepEqual(currentFacts[k],v);historical[id].facts=Object.fromEntries(Object.keys(oldFacts).map(k=>[k,currentFacts[k]]));delete main[id];}
  assert.equal(ids.length,3);
  assert.equal(Object.values(rows).reduce((n,x)=>n+Object.keys(x.facts).length,0),7);
  const listings=qualificationListings(base,expansion,retail,sources);
@@ -522,7 +523,7 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
  const result=reconcileBatches(args);
  assert.deepEqual(result.blocked,[]);
  assert.deepEqual(result.added,ids);assert.deepEqual(result.updated,[]);
- assert.equal(result.approvalEffect,'none');assert.deepEqual(result.evidence,published);
+ assert.equal(result.approvalEffect,'none');assert.deepEqual(result.evidence,historical);
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const before=run(main),after=run(result.evidence),targets=new Set(ids);
@@ -742,4 +743,40 @@ test('20261210 serial Manyo format and precaution facts preserve all records and
  for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
  assert.equal(result.approvalEffect,'none');assert.deepEqual({main,formulas,approvals,published},snapshot);
  console.log('MANYO_STRUCTURED_FOUR '+JSON.stringify({addedFacts:result.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps,status:x.status}))}));
+});
+
+test('20261210 toner precaution and Avene target add only reviewed fields and preserve holds', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {holisticReview}=await import('./holisticReview.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261210-0450-toner-avene.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources),ids=Object.keys(batch).sort();
+ const expected={'lookup:bioderma:1398':['precautions'],'lookup:avene:3282770146394':['skinTarget']};
+ assert.deepEqual(ids,Object.keys(expected).sort());
+ for(const id of ids){assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));assert.deepEqual(Object.keys(batch[id].facts),expected[id]);}
+ const main=structuredClone(published);
+ for(const id of ids)for(const [k,v] of Object.entries(batch[id].facts)){assert.deepEqual(published[id].facts[k],v);delete main[id].facts[k];}
+ const snapshot=structuredClone({main,formulas,approvals,published});
+ const args={main,formulas,listings,fingerprint,batches:[{name:'20261210-0450-toner-avene.json',rows:batch}]};
+ const merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,[]);assert.deepEqual(merged.updated.sort(),ids);assert.equal(merged.addedFacts.length,2);assert.deepEqual(merged.evidence,published);
+ for(const [id,e] of Object.entries(main)){for(const [k,v] of Object.entries(e.facts))assert.deepEqual(merged.evidence[id].facts[k],v);assert.deepEqual(merged.evidence[id].observations,e.observations);}
+ for(const id of ids)for(const [k,v] of Object.entries(batch[id].facts))assert.deepEqual(merged.evidence[id].facts[k],v);
+ const repeat=reconcileBatches({...args,main:merged.evidence});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.evidence,merged.evidence);
+ const evaluate=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluate(main),after=evaluate(merged.evidence);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
+ const id='lookup:avene:3282770146394',e=merged.evidence[id],f=formulas[id],listing=listings.products.find(x=>x.id===id);
+ const result=holisticReview({lookupId:id,listing,formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k]});
+ assert.ok(result.gaps.includes('individual_caution_review'));assert.equal(result.draft,undefined);
+ assert.deepEqual({main,formulas,approvals,published},snapshot);
+ console.log('TONER_AVENE_STRUCTURED '+JSON.stringify({addedFacts:merged.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
