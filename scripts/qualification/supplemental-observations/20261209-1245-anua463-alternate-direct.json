@@ -1,0 +1,45 @@
+{
+  "baseSha": "125bae89d2f0b73ebc11d076b5328de4799b4eba",
+  "checkedAt": "2026-12-09",
+  "scope": "Independent supplemental source/version follow-up only; no evaluator fact promotion or ingredient edits. Prior #668/#713/#737 records already contain cached ordinary rinse/pack directions and label mismatch. New direct alternate page observation only, not counted as a new official useDirections fact.",
+  "records": [
+    {
+      "lookupId": "lookup:anua:463",
+      "formulaHash": "a2ad8e58e8d9d9167b7e1f8bf908ff485f5074e1aaf8a779c4bf61b6e6d6393b",
+      "name": "아누아 PDRN 히알루론산 수분 클렌징 폼",
+      "volume": "150ml",
+      "canonicalUrl": "https://anua.kr/product/detail.html?product_no=463",
+      "sourceUrl": "https://www.anua.kr/product/detail.html?cate_no=87&product_no=463",
+      "checkedAt": "2026-12-09",
+      "sourceClass": "alternate domestic official product disclosure, direct text",
+      "identity": "Product 463, 150mL, CNF / The Founders. Existing 51 ordered labels match direct text visually, ignoring one extra comma; no new formula stored. Direct current text differs from earlier cached version in wording and quantity labels; canonical URL remains inaccessible.",
+      "newObservation": "Direct alternate page displays only the ordinary foaming/water-rinse direction in its disclosure, unlike cached dual pack/rinse directions. This resolves access to one alternate current page but does not resolve the conflicting instructions or identify when they changed.",
+      "quote": "미온수로 깨끗이 씻어냅니다",
+      "remaining": "Confirm both current directions from canonical page or brand packaging/official response, establish whether pack use remains permitted, explicit facial use, role, individual category safety, texture/skin target and tolerability. All-skin labeling not a specific skin fit. Do not equate missing pack text with discontinuation of pack use.",
+      "contact": "1688-9407",
+      "inquiryStatus": "not sent",
+      "approvalEffect": "none"
+    }
+  ],
+  "duplicateExcluded": [
+    {
+      "lookupId": "lookup:numbuzin:183",
+      "reason": "main and #737 already have directions, all-skin, functionality, caution; no new explicit face or hydration role"
+    },
+    {
+      "lookupId": "lookup:avca:236",
+      "reason": "#706 explicitly records GS item 1079017034; existing formula evidenceUrl same. GS description indicates face/texture/dual functional claims but disclosure says no functionality; no promotion or duplicate count; canonical inaccessible"
+    },
+    {
+      "lookupId": "lookup:manyo:1906",
+      "reason": "main/#740 already have ordinary directions and set source; no new face or hydration role"
+    }
+  ],
+  "counts": {
+    "productsConsidered": 4,
+    "newSupplementalProducts": 1,
+    "newEvaluatorFacts": 0,
+    "approvalProposalAdded": 0
+  },
+  "limitations": "Complete historical independent branch deduplication not verified; targeted existing PRs and main checked. No external inquiry or operational deployment."
+}
