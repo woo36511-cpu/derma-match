@@ -602,3 +602,43 @@ test('serial Torriden 212 reviewed direction matches native reconciler and prese
 });
 
 import './holisticReview.test.mjs';
+
+
+test('20261209 holistic structured fields are append-only and not clinical or approval evidence', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {holisticReview,validHolisticFact}=await import('./holisticReview.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-1450-holistic-structured-fields.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),read('../../src/data/routineLookupProducts.json'),
+ read('../../src/data/retailRoutineLookup.json'),read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources),ids=Object.keys(batch);
+ const beforeSnapshot=JSON.stringify([main,formulas,approvals]);
+ const args={formulas,listings,fingerprint,batches:[{name:'20261209-1450-holistic-structured-fields.json',rows:batch}]};
+ for(const id of ids){
+  assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+  for(const [key,fact] of Object.entries(batch[id].facts))assert.ok(validHolisticFact(key,fact));
+ }
+ const merged=reconcileBatches({...args,main});
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,[]);
+ assert.equal(merged.approvalEffect,'none');
+ assert.deepEqual(merged.evidence,reconcileBatches({...args,main:merged.evidence}).evidence);
+ assert.equal(JSON.stringify([main,formulas,approvals]),beforeSnapshot);
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(merged.evidence);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const index=new Map(listings.products.map(p=>[p.id,p]));
+ const gaps=(id,all)=>{const f=formulas[id],e=all[id];return holisticReview({lookupId:id,listing:index.get(id),formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k]}).gaps};
+ const changes=[];
+ for(const id of ids){
+  const row=after.find(x=>x.lookupId===id);assert.ok(row);assert.notEqual(row.status,'ready_for_integration');
+  for(const [key,fact] of Object.entries(main[id].facts))assert.deepEqual(merged.evidence[id].facts[key],fact);
+  const prev=gaps(id,main),next=gaps(id,merged.evidence);
+  for(const key of Object.keys(batch[id].facts)){assert.ok(!next.includes('collect_'+key));assert.ok(!next.includes('review_'+key));}
+  changes.push({id,status:row.status,before:prev,after:next});
+ }
+ console.log('HOLISTIC_STRUCTURED_BATCH '+JSON.stringify({changes,addedFacts:merged.addedFacts,approvalEffect:'none'}));
+});
