@@ -703,3 +703,37 @@ test('20261209 rinse and leave-on descriptive facts preserve all existing eviden
  assert.equal(JSON.stringify([main,formulas,approvals]),preserved);
  console.log('RINSE_LEAVEON_SERIAL '+JSON.stringify({addedFacts:merged.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps,status:x.status}))}));
 });
+
+
+test('20261210 independent Manyo format and precaution facts preserve all records and holds', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261210-0250-manyo-routine-precautions.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const ids=['lookup:manyo:1867','lookup:manyo:1906'];
+ assert.deepEqual(Object.keys(batch).sort(),ids);
+ const snapshot=structuredClone({main,formulas,approvals});
+ for(const id of ids){
+  assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+  assert.deepEqual(Object.keys(batch[id].facts).sort(),['precautions','routineFormat']);
+ }
+ const args={main,formulas,listings,fingerprint,batches:[{name:'20261210-0250-manyo-routine-precautions.json',rows:batch}]};
+ const result=reconcileBatches(args);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[]);assert.deepEqual(result.updated.sort(),ids);assert.equal(result.addedFacts.length,4);
+ for(const id of ids)for(const [k,v] of Object.entries(batch[id].facts))assert.deepEqual(result.evidence[id].facts[k],v);
+ for(const [id,e] of Object.entries(main)){for(const [k,v] of Object.entries(e.facts))assert.deepEqual(result.evidence[id].facts[k],v);assert.deepEqual(result.evidence[id].observations,e.observations);}
+ const repeat=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
+ assert.equal(result.approvalEffect,'none');assert.deepEqual({main,formulas,approvals},snapshot);
+ console.log('MANYO_STRUCTURED_FOUR '+JSON.stringify({addedFacts:result.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps,status:x.status}))}));
+});
