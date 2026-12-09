@@ -9698,5 +9698,68 @@
     },
     "newDirectImageApprovals": 0,
     "newAutomaticCandidates": 0
+  },
+  "photoPublicationVerification20261209_1019": {
+    "checkedAt": "2026-12-09T10:19:14+09:00",
+    "main": "80c63cfad2f8e609b8d94a750711e8d5e86ce716",
+    "collectionRun": 48199561261,
+    "checkpointSha": "812da0d268514efb65d55f7354036d12f9306f61",
+    "checkpointPersistCommit": "8afaad25fe8e95d9494d82a722ee5a2450f559d9",
+    "collection": {
+      "attempted": 0,
+      "retryReadyBeforeRun": 0,
+      "candidateCount": 391,
+      "unreviewedCandidates": 357,
+      "technicalHold": 137,
+      "missingWithoutRegisteredSource": 3571,
+      "missingImageReference": 4078,
+      "existingHealthy": 230,
+      "pythonTests": 84,
+      "appTests": 24,
+      "persisted": true
+    },
+    "publication": {
+      "mainPhotoMapCount": 489,
+      "productionDeployment": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "productionPhotoMapCount": 466,
+      "operationalScreenVerification": "unverified; no separate deploy"
+    },
+    "replay": {
+      "pr": 764,
+      "priorHead": "0b8b6bb0688803c937c441dd7fd700262d30a1c5",
+      "replayRun": 48194846346,
+      "regressionRun": 48194846381,
+      "conclusion": "success; full 2187 tests and historical 24-image replay",
+      "refreshedHead": "86cae4c2d80b8aa26d3cf28b3d90a507783e3384",
+      "newValidation": "pending; no main merge"
+    },
+    "records": {
+      "listed:be925f13019297547802c969": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 위치하젤 히알루론산 토너 패드",
+          "volume": "60매",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%9C%84%EC%B9%98%ED%95%98%EC%A0%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C-60%EB%A7%A4/74/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:be925f13019297547802c969"
+        },
+        "sourcePage": "https://luvum.co.kr/product/%EC%9C%84%EC%B9%98%ED%95%98%EC%A0%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C-60%EB%A7%A4/74/category/355/display/1/",
+        "image": "https://luvum.co.kr/web/product/small/202610/e56566e030a4b1cd92d143063c02c810.jpg",
+        "sourceType": "official_product_page",
+        "directVisualReview": "verified",
+        "officialSku": "74",
+        "volumeEvidence": "60매/130ml",
+        "priorHold": "bundle_or_variant",
+        "rightsStatus": "unverified",
+        "hashVerified": false,
+        "publicationGateVerified": false,
+        "retailerReference": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000919247"
+      }
+    },
+    "limitations": [
+      "0 new automatic collection attempts; 30–60/hour target unmet. One direct review, not yet publication verified.",
+      "Round Lab 250ml must not be substituted with 150ml; Dewytree 150ml x2 current package still ambiguous."
+    ]
   }
 }
