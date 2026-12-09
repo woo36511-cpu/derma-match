@@ -1,5 +1,6 @@
 import {fingerprint} from './evaluate.mjs';
 import factContract from '../../src/utils/basicCareEvidenceFacts.js';
+import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 
 const scopes={cleanser:'general_adult_dry_basic_rinse_off_cleansing_only',toner:'general_adult_dry_basic_toner_hydration_only',serum:'general_adult_dry_basic_serum_hydration_only',moisturizer:'general_adult_dry_basic_moisturizing_only'};
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
@@ -31,7 +32,8 @@ export async function proposeBasicCareApprovals({registry,formulas,evidenceById,
   if(typeof directions?.value!=='string'||!directions.value.trim())missing.push('official_use_directions');
   if(role?.value!==(f.category==='cleanser'?'cleansing':'hydration'))missing.push('official_basic_role');
   const o=e?.observations??{};
-  if(specialClaim.test([o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,role?.quote,directions?.quote,directions?.value].filter(Boolean).join(' '))){stop('special_claim_requires_separate_review');continue;}
+  if(functionalReview.requiresFunctionalScopeReview(o)||specialClaim.test([o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,role?.quote,directions?.quote,directions?.value].filter(Boolean).join(' '))){stop('special_claim_requires_separate_review');continue;}
+  if(functionalReview.additionalActiveReview(f.ingredients)){stop('ingredient_caution');continue;}
   // Expanded slot policy requires a real recorded review. Never synthesize a
   // positive declaration just because a product name suggests a format.
   const review=categoryReviews[id];

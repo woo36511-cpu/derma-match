@@ -115,3 +115,14 @@ test("published Manyo milk proposal equals actual planner output and retains exa
  expect(await experienceCheck(p,f)).toBe(true);
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:registry.records,fingerprint,now})).toEqual([]);
 });
+
+ test("positive generic functional label and reviewed active ingredient route are excluded even with complete proposal facts",async()=>{
+ const id="lookup:fixture:functional",sourceUrl="https://example.test/functional",checkedAt="2026-12-05",now=Date.parse("2026-12-06T12:00:00Z");
+ const f={name:"가상 기본 크림",category:"moisturizer",volume:"50ml",sourceUrl,checkedAt,ingredients:["정제수","글리세린","스쿠알란"]};
+ const fact=value=>({value,quote:"synthetic fixture",sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",checkedAt});
+ const args=async(formula,functionalLabel)=>({registry:{records:[]},formulas:{[id]:formula},evidenceById:{[id]:{lookupId:id,formulaHash:await fingerprint(formula),observations:{functionalLabel},facts:{facialUse:fact("face"),useDirections:fact("얼굴에 펴 바름"),role:fact("hydration")}}},occupiedCheck:()=>false,select:async rows=>rows.map(x=>({...x,id:x.lookupId})),experienceCheck:async()=>true,now});
+ expect((await proposeBasicCareApprovals(await args(f,"기능성 심사/보고 N 표시"))).added).toHaveLength(1);
+ const positive=await proposeBasicCareApprovals(await args(f,"기능성 심사 또는 보고 표시; 세부 기능 미확인"));
+ expect(positive.added).toHaveLength(0);expect(positive.blocked).toEqual([{lookupId:id,reason:"special_claim_requires_separate_review"}]);
+ expect((await proposeBasicCareApprovals(await args({...f,ingredients:[...f.ingredients,"코직애씨드"]},"기능성 심사/보고 N 표시"))).added).toHaveLength(0);
+ });

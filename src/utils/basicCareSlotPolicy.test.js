@@ -108,3 +108,13 @@ test("reviewed standalone milk is allowed only with explicit same-SKU ordinary r
  {...pass,formula:{...formula,ingredients:[...formula.ingredients,"향료"]}}
  ])expect(expandedBasicCareGate(v)).toBe(false);
 });
+
+ test("actual runtime and category gate reject positive generic functional declarations but retain negative label controls",async()=>{
+ const {id,f,e,r,args}=await fixture("toner");
+ const declared={...e,observations:{functionalLabel:"기능성 심사 또는 보고 표시; 세부 기능 및 정량 효능 미확인"}};
+ expect(await selectReviewedBasicCare({...args,evidenceData:{[id]:declared}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...args,evidenceData:{[id]:{...e,observations:{functionalLabel:"기능성 심사/보고 N 표시"}}}})).toHaveLength(1);
+ const pass={slot:"toner",record:r,formula:f,evidence:e,directions:e.facts.useDirections.value,now};
+ expect(expandedBasicCareGate({...pass,evidence:declared})).toBe(false);
+ expect(expandedBasicCareGate({...pass,formula:{...f,ingredients:[...f.ingredients,"바쿠치올"]}})).toBe(false);
+ });

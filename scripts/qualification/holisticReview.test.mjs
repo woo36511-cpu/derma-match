@@ -55,3 +55,12 @@ test('ordinary route defers existing functional and pack-use observation spellin
  }
  assert.equal(evaluate(fixture('cleanser',{name:'가상 밀크 팩 클렌저'})).status,'hold');
 });
+
+ test('positive unspecified functional declaration and exact active names require separate review, negative labels do not',()=>{
+ const x=fixture('toner');
+ const positives=['기능성 심사 또는 보고 표시; 세부 기능 및 정량 효능 미확인','화장품법에 따른 기능성 화장품 심사(또는 보고)를 필함'];
+ const negatives=['기능성 심사/보고 N 표시','기능성 화장품 심사 해당없음 표시','기능성 화장품 심사(또는 보고)를 필함 / N','기능성 표시 미확인'];
+ for(const functionalLabel of positives){const r=evaluate({...x,evidence:{...x.evidence,observations:{...x.evidence.observations,functionalLabel}}});assert.equal(r.status,'hold');assert.ok(r.gaps.includes('separate_special_use_review'));assert.equal(r.draft,undefined);}
+ for(const functionalLabel of negatives)assert.equal(evaluate({...x,evidence:{...x.evidence,observations:{...x.evidence.observations,functionalLabel}}}).status,'ready_for_integration');
+ for(const active of ['코직애씨드','바쿠치올','Bakuchiol (100ppm)']){const r=evaluate(fixture('toner',{ingredients:['정제수','글리세린',active]}));assert.equal(r.status,'hold');assert.equal(r.draft,undefined);}
+ });

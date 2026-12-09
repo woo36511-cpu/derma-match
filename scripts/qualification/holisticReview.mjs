@@ -1,3 +1,4 @@
+import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 // Ordinary facial-care comparison, based on historical catalog review practice.
  // All numeric values are conservative routing heuristics, not measured performance.
 export const HOLISTIC_RULE='holistic-ordinary-care-v1';
@@ -49,8 +50,8 @@ export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,e
  const o=e?.observations??{};
  // Only positive, reviewed facts fill eligibility; observation text is a conservative veto/hint.
  const claims=[f.name,o.officialClaim,o.officialCaution,o.officialCautionQuote,o.functionalLabel,o.functionalClaim,o.officialFunctionality,o.officialFunctional,o.officialFormat,o.internalCaution,o.caution,facts.role?.quote,facts.useDirections?.quote,value('useDirections')].filter(x=>typeof x==='string').join(' ');
- if(special.test(claims))gaps.push('separate_special_use_review');
- if(signals.caution.length)gaps.push('individual_caution_review');
+ if(special.test(claims)||functionalReview.requiresFunctionalScopeReview(o))gaps.push('separate_special_use_review');
+ if(signals.caution.length||functionalReview.additionalActiveReview(f.ingredients))gaps.push('individual_caution_review');
  if(e?.unresolvedConflict===true||o.unresolvedVersionConflict===true||o.unresolvedConflict===true||Object.values(e?.facts??{}).some(x=>x?.unresolvedConflict===true))gaps.push('source_conflict_review');
  if(cleanser){
   if(!['foam','gel'].includes(value('routineFormat'))||!/폼|거품|젤|foam|gel/iu.test(f.name)||/밀크|오일|워터|미셀라|milk|oil|micellar/iu.test(f.name))gaps.push('rinse_format_review');
