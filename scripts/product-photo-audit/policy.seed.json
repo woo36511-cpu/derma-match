@@ -2093,5 +2093,71 @@
         "publicationAllowed": false
       }
     ]
+  },
+  "리바이포유": {
+    "page_hosts": [
+      "rebuyforyou.com"
+    ],
+    "image_hosts": [],
+    "image_path_prefixes": {
+      "rebuyforyou.com": [
+        "/web/product/small/",
+        "/web/product/extra/small/",
+        "/web/product/big/",
+        "/web/product/medium/",
+        "/web/product/extra/big/",
+        "/web/product/extra/medium/"
+      ]
+    },
+    "product_urls": {
+      "listed:cb37679dabb77cb777b904f2": "https://rebuyforyou.com/product/detail.html?product_no=1548",
+      "listed:16705d9dccc34f772f38bad3": "https://rebuyforyou.com/product/detail.html?product_no=674"
+    },
+    "officialSource": "https://rebuyforyou.com/",
+    "officialSourceType": "official_brand_catalog",
+    "sourceCheckedAt": "2026-12-09",
+    "catalogEvidence": "https://www.rebuyforyou.com/product/list.html?cate_no=295",
+    "robotsUrl": "https://rebuyforyou.com/robots.txt",
+    "robotsStatus": "web_reader_unavailable_runtime_check_required",
+    "termsUrl": "https://rebuyforyou.com/member/agreement.html",
+    "termsStatus": "unverified; reader unavailable; site footer copyright notice observed, no affirmative reuse permission",
+    "rightsStatus": "unverified",
+    "publicationAllowed": false,
+    "collectionNotes": "Two current raw main IDs match original official SKU page title and stated volume. Direct image rendered from both official SKU galleries; same-host product images only. Actual effective search export reconciliation, runtime robots, binary hash and publication gate not yet verified. Runtime must enforce all access restrictions; no CDN expansion or publication authorization. Older 150ml SKU 1547 not retrievable; event SKU 1779 not treated as identical.",
+    "visualReviewEvidence": [
+      {
+        "id": "listed:cb37679dabb77cb777b904f2",
+        "officialPage": "https://rebuyforyou.com/product/detail.html?product_no=1548",
+        "officialSku": "1548",
+        "image": "https://rebuyforyou.com/web/product/small/202603/94c4ec88b248bd826387b92c4b6d3831.png",
+        "reviewedAt": "2026-12-09",
+        "visualStatus": "Direct image rendered: single white pump bottle with Rbfy and Control Repair Cleanser label; no people or separate advertising. Official page title and product information state 340ml; volume not legible on front label.",
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:16705d9dccc34f772f38bad3",
+        "officialPage": "https://rebuyforyou.com/product/detail.html?product_no=674",
+        "officialSku": "674",
+        "image": "https://rebuyforyou.com/web/product/small/202511/33a9113b26470ac27f64c258bac5ef2d.png",
+        "reviewedAt": "2026-12-09",
+        "visualStatus": "Direct image rendered: single cream-colored foam pump bottle with Rbfy Bubble Clear Foaming Wash label; no people or separate advertising. Official page title and product information state 155ml; volume not legible on front label.",
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:72365b64fcceb1f6592b935d",
+        "officialPage": "https://rebuyforyou.com/product/detail.html?product_no=1547",
+        "officialSku": "1547",
+        "reviewedAt": "2026-12-09",
+        "visualStatus": "Original SKU page unavailable to reader. Catalog lists 150ml and event page 1779 states 150ml, but exact original SKU/packaging link and original image unverified.",
+        "candidateRoute": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Check original SKU in permitted runtime or find same SKU alternative; do not automatically substitute event SKU."
+      }
+    ]
   }
 }
