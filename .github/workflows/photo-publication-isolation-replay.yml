@@ -45,23 +45,23 @@ jobs:
             git merge-base --is-ancestor "$PUBLISHED_PHOTO_COMMIT" HEAD
             git diff --exit-code HEAD
             python - <<'PY'
-            import json, os, subprocess
-            from pathlib import Path
-            commit=os.environ['PUBLISHED_PHOTO_COMMIT']
-            paths=['src/data/officialProductPhotos.json','src/data/productPhotoSources.json']
-            delta={}
-            for path in paths:
-                before=json.loads(subprocess.check_output(['git','show',commit+'^:'+path]))
-                after=json.loads(subprocess.check_output(['git','show',commit+':'+path]))
-                current=json.loads(Path(path).read_text())
-                assert not (before.keys()-after.keys()), path
-                changed={k:v for k,v in after.items() if before.get(k)!=v}
-                assert changed, path
-                assert all(current.get(k)==v for k,v in changed.items()), 'Published photo/source evidence changed: '+path
-                delta[path]=changed
-            assert len(delta[paths[0]])==24, 'Unexpected historical photo batch size'
-            (Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').write_text(json.dumps(delta))
-            PY
+          import json, os, subprocess
+          from pathlib import Path
+          commit=os.environ['PUBLISHED_PHOTO_COMMIT']
+          paths=['src/data/officialProductPhotos.json','src/data/productPhotoSources.json']
+          delta={}
+          for path in paths:
+              before=json.loads(subprocess.check_output(['git','show',commit+'^:'+path]))
+              after=json.loads(subprocess.check_output(['git','show',commit+':'+path]))
+              current=json.loads(Path(path).read_text())
+              assert not (before.keys()-after.keys()), path
+              changed={k:v for k,v in after.items() if before.get(k)!=v}
+              assert changed, path
+              assert all(current.get(k)==v for k,v in changed.items()), 'Published photo/source evidence changed: '+path
+              delta[path]=changed
+          assert len(delta[paths[0]])==24, 'Unexpected historical photo batch size'
+          (Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').write_text(json.dumps(delta))
+          PY
             bash scripts/validate-publication.sh
             # Only reset the two photo maps in an ephemeral local test commit;
             # all current catalog/qualification code and records stay unchanged.
@@ -69,13 +69,13 @@ jobs:
             git -c user.name='photo replay fixture' -c user.email='photo-replay@example.invalid' commit -m 'Local read-only replay fixture'
             node scripts/select-publication-lane.cjs
             python - <<'PY'
-            import json, os
-            from pathlib import Path
-            delta=json.loads((Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').read_text())
-            for path,expected in delta.items():
-                result=json.loads(Path(path).read_text())
-                assert all(result.get(k)==v for k,v in expected.items()), 'Historical approved photo delta not reproduced: '+path
-            PY
+          import json, os
+          from pathlib import Path
+          delta=json.loads((Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').read_text())
+          for path,expected in delta.items():
+              result=json.loads(Path(path).read_text())
+              assert all(result.get(k)==v for k,v in expected.items()), 'Historical approved photo delta not reproduced: '+path
+          PY
           fi
       - name: Verify no catalog changes and record exact photo-only diff
         run: |
