@@ -5,6 +5,7 @@ import path from "path";
 import { proposeApprovals } from "../../scripts/qualification/proposeApprovals.mjs";
 import { fingerprint } from "../../scripts/qualification/evaluate.mjs";
 import approvals from "../data/catalogRecommendationApprovals.json";
+import basicRegistry from "../data/basicCareRecommendationApprovals.json";
 import expansion from "../data/routineLookupExpansion.json";
 import baseListings from "../data/routineLookupProducts.json";
 import qualificationListings from "./qualificationListings";
@@ -27,7 +28,7 @@ test("current source evidence produces an append-only, runtime-eligible proposal
   const evidenceById = fs.existsSync(evidencePath) ? JSON.parse(fs.readFileSync(evidencePath,"utf8")) : {};
   const before = JSON.stringify(approvals);
   const result = proposeApprovals({listings,formulas,approvals,evidenceById,occupiedProducts,
-    scopeCheck:getAdultFacialScopeIssue,eligibleCheck:p=>eligible(p,listings,formulas)});
+    scopeCheck:getAdultFacialScopeIssue,eligibleCheck:p=>eligible(p,listings,formulas),basicRecords:basicRegistry.records});
   expect(result.approvals.slice(0, approvals.length)).toEqual(approvals);
   expect(JSON.stringify(approvals)).toBe(before);
   const ids = new Set([...occupiedProducts.map(p=>String(p.id)), ...approvals.map(p=>String(p.id))]);
@@ -37,6 +38,9 @@ test("current source evidence produces an append-only, runtime-eligible proposal
     expect(eligible(p,listings,formulas)).toBe(true);
     expect(p.sensitivitySafe).toBe(false);
   }
+  expect(new Set(result.reviewQueue.map(x=>x.lookupId)).size).toBe(result.reviewQueue.length);
+  expect(result.reviewQueue.every(x=>!result.deferred.some(d=>d.lookupId===x.lookupId))).toBe(true);
+  console.log("QUALIFICATION_REVIEW_QUEUE "+JSON.stringify({added:result.added.length,actionable:result.reviewQueue.length,deferred:result.deferred.length,reasons:result.deferred.reduce((a,r)=>{a[r.reason]=(a[r.reason]??0)+1;return a;},{}),next:result.reviewQueue.filter(x=>x.category!=="sunscreen").sort((a,b)=>a.gaps.length-b.gaps.length).slice(0,20)}));
   const output = process.env.QUALIFICATION_PROPOSAL_PATH;
   if(output){
     // Explicit output file outside the checkout. Never overwrite production data.
@@ -63,4 +67,21 @@ test("qualified synthetic candidate gets a new ID only after runtime verificatio
   expect(proposeApprovals({...args,occupiedProducts:[{id:500,legacyLookupIds:[lookupId]}]}).added).toHaveLength(0);
   expect(proposeApprovals({...args,approvals:r.approvals}).added).toHaveLength(0);
   expect(proposeApprovals({...args,evidenceById:{}}).added).toHaveLength(0);
+});
+
+test("held variants and limited basic care cannot silently become duplicate strict approvals",()=>{
+ const lookupId="lookup:fixture:9002",f={name:"가상 크림",category:"moisturizer",volume:"50ml",sourceUrl:"https://example.com/product/9002",checkedAt:"2026-12-01",ingredients:["정제수","글리세린"]};
+ const l={products:[{id:lookupId,name:f.name,brand:"가상",category:f.category,volume:f.volume,officialUrl:f.sourceUrl}]};
+ const fact=value=>({value,sourceUrl:f.sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",quote:"Synthetic fixture only",checkedAt:"2026-12-01"});
+ const evidenceById={[lookupId]:{lookupId,formulaHash:fingerprint(f),facts:Object.fromEntries(Object.entries({facialUse:"face",useDirections:"얼굴에 도포",texture:"medium",tolerabilityReview:"general_use_no_unresolved_signal",role:"hydration",fitBand:"normal_medium"}).map(([k,v])=>[k,fact(v)]))}};
+ const args={listings:l,formulas:{[lookupId]:f},approvals:[],evidenceById,occupiedProducts:[],scopeCheck:getAdultFacialScopeIssue,eligibleCheck:p=>eligible(p,l,{[lookupId]:f})};
+ expect(proposeApprovals(args).added).toHaveLength(1);
+ const hold={id:42,brand:"가상",name:f.name,category:"cream",volume:"100ml",catalogAudit:{status:"recheck_hold"}};
+ const blocked=proposeApprovals({...args,occupiedProducts:[hold]});
+ expect(blocked.added).toHaveLength(0);
+ expect(blocked.deferred[0].reason).toBe("related_version_hold_review");
+ expect(proposeApprovals({...args,basicRecords:[{lookupId,status:"reviewed_basic"}]}).added).toHaveLength(0);
+ const duplicate=proposeApprovals({...args,evidenceById:{},occupiedProducts:[{...hold,volume:"50ml",catalogAudit:{status:"reviewed"}}]});
+ expect(duplicate.reviewQueue).toHaveLength(0);
+ expect(duplicate.deferred[0].reason).toBe("existing_catalog_identity");
 });
