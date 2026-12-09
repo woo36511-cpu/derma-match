@@ -569,3 +569,34 @@ test('serial CKD and Goodal six reviewed rows replay without changing existing d
  assert.deepEqual({args,approvals,published},snapshot);
  console.log('CKD_GOODAL_SERIAL '+JSON.stringify({changes,approvalEffect:'none'}));
 });
+
+
+test('20261209 Torriden 212 independent direction: actual merge and unchanged holds', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [main,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-1052-torriden212.json'),
+ read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+ read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+ read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources),id='lookup:torriden:212';
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ const args={formulas,listings,fingerprint},preserved=JSON.stringify([main,formulas,approvals]);
+ const merged=mergeEvidence({...args,main,batches:[batch]});
+ assert.equal(merged.approvalEffect,'none');
+ assert.deepEqual(mergeEvidence({...args,main:merged.evidence,batches:[batch]}).evidence,merged.evidence);
+ assert.equal(JSON.stringify([main,formulas,approvals]),preserved);
+ const before=evaluateBatch({listings,formulas,approvals,evidenceById:main,scopeCheck});
+ const after=evaluateBatch({listings,formulas,approvals,evidenceById:merged.evidence,scopeCheck});
+ const original=new Map(before.map(x=>[x.lookupId,x]));
+ for(const r of after)if(r.lookupId!==id)assert.deepEqual(r,original.get(r.lookupId));
+ const c=after.find(x=>x.lookupId===id);assert.ok(c);assert.equal(c.status,'hold');assert.equal(c.draft,undefined);
+ assert.ok(!c.gaps.includes('useDirections'));assert.ok(!c.gaps.includes('usage_unconfirmed'));
+ assert.ok(c.gaps.includes('adult_face_use_unconfirmed'));assert.ok(c.gaps.includes('tolerability_review_incomplete'));
+ const counts=rs=>rs.reduce((a,r)=>(a[r.status]=(a[r.status]??0)+1,a),{});
+ const gaps=rs=>rs.flatMap(r=>r.gaps).reduce((a,k)=>(a[k]=(a[k]??0)+1,a),{});
+ console.log('20261209-1052 qualification audit '+JSON.stringify({before:counts(before),after:counts(after),beforeGaps:gaps(before),afterGaps:gaps(after),candidateBefore:original.get(id).gaps,candidateAfter:c.gaps}));
+});
