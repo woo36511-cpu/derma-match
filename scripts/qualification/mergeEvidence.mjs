@@ -1,13 +1,14 @@
 import { isDeepStrictEqual as equal } from 'node:util';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
+import { validHolisticFact } from './holisticReview.mjs';
 
 const own = (o, k) => Object.hasOwn(o, k);
 const object = o => o !== null && typeof o === 'object' && !Array.isArray(o);
 const idPattern = /^lookup:[a-z0-9_-]+:[a-z0-9_-]+$/i;
 // Same exact syntax as buildListedBridge; all domestic identity/hash guards remain.
 const listedIdPattern = /^listed:[a-f0-9]{20,24}$/;
-const factKeys = new Set(['facialUse','useDirections','texture','tolerabilityReview','role','fitBand','riskResolution','rinseComfort','sunProtection']);
+const factKeys = new Set(['facialUse','useDirections','texture','tolerabilityReview','role','fitBand','riskResolution','rinseComfort','sunProtection','skinTarget','routineFormat','precautions']);
 const fail = (id, reason) => { throw new Error(id + ': ' + reason); };
 
 // Only additions in the reviewed PR are eligible; inherited records are not replayed.
@@ -63,6 +64,7 @@ export function mergeEvidence({main,batches,formulas,listings,fingerprint}) {
       if (Object.keys(e).some(k=>!['lookupId','formulaHash','facts','observations'].includes(k))) fail(id,'unexpected evidence field');
       for (const [key,x] of Object.entries(e.facts)) {
         if (!factKeys.has(key) || !object(x) || x.sourceUrl !== f.sourceUrl || (x.sourceType !== 'official_domestic_product_page' && !(key==='fitBand' && isReviewedInternalFit(x,e.formulaHash))) || x.verification !== 'reviewed' || typeof x.quote !== 'string' || !x.quote.trim() || !Number.isFinite(Date.parse(x.checkedAt)) || !own(x,'value')) fail(id,'invalid fact '+key);
+        if(['skinTarget','routineFormat','precautions'].includes(key)&&!validHolisticFact(key,x))fail(id,'invalid holistic fact '+key);
       }
   }
   for (const id of [...groups.keys()].sort()) {

@@ -600,3 +600,5 @@ test('serial Torriden 212 reviewed direction matches native reconciler and prese
  assert.ok(c.gaps.includes('adult_face_use_unconfirmed')); assert.ok(c.gaps.includes('tolerability_review_incomplete'));
  console.log('TORRIDEN212_SERIAL '+JSON.stringify({before:before.find(x=>x.lookupId===id).gaps,after:c.gaps,approvalEffect:merged.approvalEffect}));
 });
+
+import './holisticReview.test.mjs';

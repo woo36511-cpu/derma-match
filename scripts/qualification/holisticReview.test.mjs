@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluate,fingerprint} from './evaluate.mjs';
+import {mergeEvidence} from './mergeEvidence.mjs';
+const now=Date.parse('2026-12-08T12:00:00Z'), checkedAt='2026-12-07T00:00:00Z',lookupId='lookup:synthetic:1',sourceUrl='https://example.test/product/1';
+function fixture(category='moisturizer',patch={},extra={}){
+ const f={name:category==='cleanser'?'가상 젤 세안제':'가상 보습 제품',category,volume:'50ml',sourceUrl,checkedAt,ingredients:category==='cleanser'?['정제수','소듐코코일이세티오네이트','글리세린']:['정제수','글리세린','스쿠알란'],...patch};
+ const listing={id:lookupId,name:f.name,category:f.category,volume:f.volume,officialUrl:f.sourceUrl,brand:'가상'};
+ const facts=Object.fromEntries(Object.entries({facialUse:['face','얼굴에 사용'],useDirections:[category==='cleanser'?'얼굴에 문지른 뒤 물로 헹궈주세요':'얼굴에 펴 바름','가상 공식 사용법'],role:[category==='cleanser'?'cleansing':'hydration','가상 공식 용도'],texture:['light','가벼운 제형'],skinTarget:['dry','건조한 피부용'],routineFormat:[category==='cleanser'?'gel':'leave_on','가상 공식 제형 및 용도'],precautions:['ordinary_use_precautions','이상 반응 발생 시 사용 중단'],...extra}).map(([key,[value,quote]])=>[key,{value,quote,sourceUrl,sourceType:'official_domestic_product_page',verification:'reviewed',checkedAt}]));
+ const evidence={lookupId,formulaHash:fingerprint(f),facts,observations:{sourceUrl,checkedAt}};
+ return {lookupId,listing,formula:f,evidence,now};
+}
+test('ordinary dry/light products in all four slots use independent target and texture axes without invented clinical claims',()=>{
+ for(const category of ['cleanser','toner','serum','moisturizer']){
+  const x=fixture(category),r=evaluate(x);
+  assert.equal(r.status,'ready_for_integration');
+  assert.equal(r.draft.hydrationLevel,3);assert.equal(r.draft.texture,'light');
+  assert.deepEqual(r.draft.skinTypes,['건성']);assert.equal(r.draft.sensitivitySafe,false);
+  assert.equal(r.draft.beginnerFriendly,false);assert.equal(r.draft.catalogAudit.internalAssessment.postWashComfort,'unconfirmed');
+  assert.equal(r.draft.catalogAudit.internalAssessment.measuredTolerability,false);
+  assert.equal(r.draft.careProfile.soothingSupport,0);assert.equal(r.draft.careProfile.barrierSupport,0);
+ }
+});
+test('ordinary route fails closed on missing target, official facts, high risk, format, conflict, stale formula and prior holds',()=>{
+ const x=fixture();for(const field of ['skinTarget','routineFormat','precautions','facialUse','texture','useDirections','role']){
+  const facts={...x.evidence.facts};delete facts[field];assert.equal(evaluate({...x,evidence:{...x.evidence,facts}}).status,'hold',field);
+ }
+ for(const y of [fixture('moisturizer',{ingredients:['정제수','글리세린','향료']}),fixture('moisturizer',{name:'가상 미백 크림'}),fixture('cleanser',{ingredients:['정제수','베타인']}),fixture('cleanser',{}, {useDirections:['물을 사용하지 않고 헹구지 마세요','가상'] }),fixture('moisturizer',{checkedAt:'2026-01-01'}),fixture('serum',{}, {skinTarget:['all','모든 피부']})])assert.equal(evaluate(y).status,'hold');
+ assert.equal(evaluate({...x,evidence:{...x.evidence,formulaHash:'bad'}}).status,'hold');
+ assert.equal(evaluate({...x,evidence:{...x.evidence,observations:{...x.evidence.observations,unresolvedVersionConflict:true}}}).status,'hold');
+ assert.equal(evaluate({...x,existing:{catalogAudit:{status:'recheck_hold'}}}).status,'hold');
+ assert.equal(evaluate({...x,excluded:true}).status,'excluded');
+});
+test('merge contract accepts new verified descriptive fields but rejects invented or unsupported values',()=>{
+ const x=fixture(),args={main:{},listings:{products:[x.listing]},formulas:{[lookupId]:x.formula},fingerprint};
+ assert.deepEqual(mergeEvidence({...args,batches:[{[lookupId]:x.evidence}]}).added,[lookupId]);
+ for(const [k,v] of [['skinTarget','all'],['routineFormat','peel'],['precautions','zero_irritation']]){
+  const row={...x.evidence,facts:{...x.evidence.facts,[k]:{...x.evidence.facts[k],value:v}}};
+  assert.throws(()=>mergeEvidence({...args,batches:[{[lookupId]:row}]}),/invalid holistic fact/);
+ }
+});
