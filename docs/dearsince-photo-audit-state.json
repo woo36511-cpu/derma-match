@@ -10344,5 +10344,70 @@
     "newDirectVisualReviews": 1,
     "newTechnicallyStaged": 0,
     "notes": "No new collector binary/hash claimed; prior candidate preserved; no main/deployment changes; staging pending."
+  },
+  "photoPublicationVerification20261209_20": {
+    "checkedAt": "2026-12-09T20:23:48+09:00",
+    "main": "3309dcf0e7e776d84962af46ec518e561d1e8adf",
+    "collectionRun": 48290101123,
+    "checkpointSha": "18255aca9889feccb16b43a2002ec71fcf80a60f",
+    "checkpointPersistCommit": "f7b925f45dec5efae1da398870f4f1996231b92f",
+    "collection": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4078,
+      "missingWithoutRegisteredSource": 3571,
+      "sourceGapBrands": 424,
+      "unknownBrandGap": 489,
+      "sourceDiscoveryPlanRows": 8,
+      "collectionEligibleRows": 1345,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "candidateCount": 394,
+      "readyCount": 4,
+      "reviewQueueCount": 390,
+      "technicalHold": 137,
+      "checkpointReviewRequired": 368,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingHealthy": 233,
+      "existingUnknown": 1554,
+      "pythonTests": 84,
+      "appTests": 24,
+      "collect": "success",
+      "persist": "success",
+      "latestScheduledRun": 48199561261,
+      "readyIds": [
+        "listed:390291cdc53f1597d722883d",
+        "listed:afd2be5f9491995f3ab0f8ba",
+        "listed:be925f13019297547802c969",
+        "listed:ca01ec2cc7bed89e9a424416"
+      ]
+    },
+    "production": {
+      "mainPhotoMap": 489,
+      "productionPhotoMap": 466,
+      "newIds": 23,
+      "changedExistingIds": [
+        "lookup:sidmool:219"
+      ],
+      "removedIds": 0,
+      "productionSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "latestObservedScheduledPublicationRun": 48143036612,
+      "latestObservedScheduledPublicationAt": "2026-12-08T19:31:24Z",
+      "actualSearchAndRecommendationLoading": "unverified; no separate deploy",
+      "gitDeploymentEnabled": false
+    },
+    "diagnosis": "No ready fresh/retry entries among 1345 rows with collection routes; 8 discovery-plan rows already reference-only or access/identity unresolved. 3571 rows lack a registered collection route. No blanket host expansion or retry counter resets.",
+    "newReferenceResearch": {
+      "priorRecordKeys": [
+        "photoReferenceResearch20261208_0716"
+      ],
+      "duplicateSkipped": true
+    },
+    "newTechnicalCandidates": 0,
+    "newPublicationApprovals": 0,
+    "notes": "No changes to main, catalog ID, recommendation logic, collection schedule, deployment, or release gate."
   }
 }
