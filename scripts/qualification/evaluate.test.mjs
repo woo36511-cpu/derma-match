@@ -246,12 +246,13 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
  const rows={...fation,...numbuzin};
  assert.deepEqual(Object.keys(rows).sort(),ids);
  const main=Object.fromEntries(Object.entries(published).filter(([id])=>!ids.includes(id)));
- for(const id of ids){assert.deepEqual(published[id],rows[id]);assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));}
+ // Historical batch facts and metadata remain immutable; later separately validated fields may be appended.
+ for(const id of ids){const {facts:oldFacts,...oldMeta}=rows[id],{facts:currentFacts,...currentMeta}=published[id];assert.deepEqual(currentMeta,oldMeta);for(const [k,v] of Object.entries(oldFacts))assert.deepEqual(currentFacts[k],v);assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));}
  const listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const snapshot=structuredClone({published,main,formulas,listings,approvals,batches});
  const args={main,formulas,listings,batches},merged=reconcileBatches(args);
  assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,ids);
- assert.deepEqual(merged.evidence,published);assert.equal(merged.approvalEffect,'none');
+ assert.deepEqual(merged.evidence,{...published,...rows});assert.equal(merged.approvalEffect,'none');
  const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const before=run(main),after=run(published),prior=new Map(before.map(x=>[x.lookupId,x]));
  assert.equal(after.length,before.length);
@@ -262,7 +263,7 @@ test('20261206 1650 Fation and Numbuzin evidence integration is exact, append-on
   assert.ok(row.gaps.length<prior.get(row.lookupId).gaps.length);
  }
  const repeat=reconcileBatches({...args,main:published});
- assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,published);
+ assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,published);
  assert.deepEqual({published,main,formulas,listings,approvals,batches},snapshot);
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FATION_NUMBUZIN_INTEGRATION '+JSON.stringify({before:counts(before),after:counts(after),added:ids,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
@@ -669,4 +670,36 @@ test('serial four structured fields from #770 equal native reconciliation and pr
  const changes=ids.map(id=>{const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);const e=published[id],f=formulas[id];const gaps=holisticReview({lookupId:id,listing:index.get(id),formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k]}).gaps;if(id.startsWith('listed:'))assert.ok(gaps.includes('separate_special_use_review'));return {id,status:row.status,gaps};});
  assert.deepEqual({main,formulas,approvals,published},snapshot);
  console.log('FOUR_STRUCTURED_SERIAL '+JSON.stringify({addedFacts:result.addedFacts,changes,approvalEffect:'none'}));
+});
+
+
+test('20261209 rinse and leave-on descriptive facts preserve all existing evidence and holds', async () => {
+ const {readFile}=await import('node:fs/promises');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const {createRequire}=await import('node:module');
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,batch,formulas,expansion,base,retail,sources,approvals]=await Promise.all([
+  read('../../src/data/catalogQualificationEvidence.json'),read('./evidence-batches/20261209-2050-rinse-leaveon-precautions.json'),
+  read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/routineLookupExpansion.json'),
+  read('../../src/data/routineLookupProducts.json'),read('../../src/data/retailRoutineLookup.json'),
+  read('../../src/data/listedFormulaSources.json'),read('../../src/data/catalogRecommendationApprovals.json')]);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const main=structuredClone(published);
+ const expected={'lookup:bioderma:1329':['precautions'],'lookup:fation:1022':['precautions','routineFormat']};
+ const ids=Object.keys(batch).sort(); assert.deepEqual(ids,Object.keys(expected).sort());
+ for(const id of ids){assert.deepEqual(Object.keys(batch[id].facts).sort(),expected[id]); for(const [k,v] of Object.entries(batch[id].facts)){assert.deepEqual(published[id].facts[k],v);delete main[id].facts[k];}}
+ const args={main,formulas,listings,fingerprint,batches:[{name:'20261209-2050-rinse-leaveon-precautions.json',rows:batch}]};
+ for(const id of ids)assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ const preserved=JSON.stringify([main,formulas,approvals]);
+ const merged=reconcileBatches(args);
+ assert.deepEqual(merged.blocked,[]);assert.deepEqual(merged.added,[]);assert.deepEqual(merged.updated.sort(),ids);assert.equal(merged.addedFacts.length,3);assert.deepEqual(merged.evidence,published);assert.equal(merged.approvalEffect,'none');
+ for(const id of ids)for(const [k,v] of Object.entries(batch[id].facts))assert.deepEqual(merged.evidence[id].facts[k],v);
+ for(const [id,e] of Object.entries(main)){for(const [k,v] of Object.entries(e.facts))assert.deepEqual(merged.evidence[id].facts[k],v);assert.deepEqual(merged.evidence[id].observations,e.observations);}
+ const replay=reconcileBatches({...args,main:merged.evidence});assert.deepEqual(replay.evidence,merged.evidence);assert.deepEqual(replay.added,[]);assert.deepEqual(replay.updated,[]);
+ const before=evaluateBatch({listings,formulas,approvals,evidenceById:main,scopeCheck}),after=evaluateBatch({listings,formulas,approvals,evidenceById:merged.evidence,scopeCheck});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
+ assert.equal(JSON.stringify([main,formulas,approvals]),preserved);
+ console.log('RINSE_LEAVEON_SERIAL '+JSON.stringify({addedFacts:merged.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,gaps:x.gaps,status:x.status}))}));
 });
