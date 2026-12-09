@@ -39,3 +39,19 @@ test('merge contract accepts new verified descriptive fields but rejects invente
   assert.throws(()=>mergeEvidence({...args,batches:[{[lookupId]:row}]}),/invalid holistic fact/);
  }
 });
+
+test('ordinary route defers existing functional and pack-use observation spellings',()=>{
+ const ordinary=fixture('toner'); assert.equal(evaluate(ordinary).status,'ready_for_integration');
+ for(const [category,key,value] of [
+  ['toner','officialFunctional','용기 주름개선 표시 주장, 기능성 보고서 원본 확인 중'],
+  ['cleanser','officialClaim','팩 겸용 표시, 모든 피부용'],
+  ['cleanser','officialFormat','팩 사용 후 물로 헹구는 형식'],
+  ['serum','officialFormat','스킨팩으로 사용 가능']
+ ]){
+   const x=fixture(category);
+   const evidence={...x.evidence,observations:{...x.evidence.observations,[key]:value}};
+   const actual=evaluate({...x,evidence});
+   assert.equal(actual.status,'hold',key+': '+value);assert.equal(actual.draft,undefined);
+ }
+ assert.equal(evaluate(fixture('cleanser',{name:'가상 밀크 팩 클렌저'})).status,'hold');
+});

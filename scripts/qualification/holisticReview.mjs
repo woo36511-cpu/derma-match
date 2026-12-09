@@ -19,7 +19,7 @@ const ingredients={
  caution:/향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|citral|geraniol|eugenol|coumarin|변성알코올|에탄올|alcohol denat|^alcohol$|레티놀|레티날|retinol|retinal|retinoid|살리실|salicyl|글라이콜릭애씨드|글리콜릭애씨드|락틱애씨드|lactic acid|glycolic acid|만델릭|mandelic|글루코노락톤|gluconolactone|벤조일퍼옥사이드|benzoyl peroxide|트라넥사믹|tranexamic|알파-알부틴|alpha.arbutin|아스코빅애씨드|ascorbic acid|멘톨|menthol|캄파|camphor|파파인|papain|브로멜라인|bromelain|4-터피네올|석시닉애씨드|succinic acid|하이드롤라이즈드해면|스피큘|spicule|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질|장미꽃|tea tree|lavender|peppermint|bergamot|rosemary|lemon peel|orange peel|rose flower).*(?:오일|oil)/iu
 };
 const normalize=x=>String(x??'').normalize('NFKC').trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|%)\)\s*$/iu,'');
-const special=/클렌징\s*밤|cleansing\s*balm|패드|\bpad\b|스크럽|필링|각질\s*제거|딥\s*클렌징|모공|미백|주름\s*개선|여드름|트러블\s*치료|팩\s*투\s*폼|클레이|떡솝|미스트|버블|스팟|리무버|스피큘|리들\s*샷|\b(?:AHA|BHA|PHA|LHA|spicule|scrub|peel|remover|retinoid)\b/iu;
+const special=/클렌징\s*밤|cleansing\s*balm|패드|\bpad\b|스크럽|필링|각질\s*제거|딥\s*클렌징|모공|미백|주름\s*개선|여드름|트러블\s*치료|팩\s*투\s*폼|팩\s*(?:겸용|클렌저|사용|으로)|스킨\s*팩|클레이|떡솝|미스트|버블|스팟|리무버|스피큘|리들\s*샷|\b(?:AHA|BHA|PHA|LHA|spicule|scrub|peel|remover|retinoid)\b/iu;
 const rinse=/헹구|헹굼|헹궈|헹굴|씻어|씻기|rinse/iu;
 const water=/미온수|온수|물|water/iu;
 const noRinse=/헹굴\s*필요\s*(?:없|없이)|헹구지\s*(?:않|말|마)|씻어내지\s*(?:않|말|마)|(?:물|미온수|온수)\s*없이|(?:물|미온수|온수)(?:을|를)?\s*사용하지|no\s*rinse|without\s*rinsing/iu;
@@ -48,7 +48,7 @@ export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,e
  const signals=Object.fromEntries(Object.entries(ingredients).map(([k,re])=>[k,f.ingredients.filter(x=>re.test(normalize(x)))]));
  const o=e?.observations??{};
  // Only positive, reviewed facts fill eligibility; observation text is a conservative veto/hint.
- const claims=[f.name,o.officialClaim,o.officialCaution,o.officialCautionQuote,o.functionalLabel,o.functionalClaim,o.officialFunctionality,o.internalCaution,o.caution,facts.role?.quote,facts.useDirections?.quote,value('useDirections')].filter(x=>typeof x==='string').join(' ');
+ const claims=[f.name,o.officialClaim,o.officialCaution,o.officialCautionQuote,o.functionalLabel,o.functionalClaim,o.officialFunctionality,o.officialFunctional,o.officialFormat,o.internalCaution,o.caution,facts.role?.quote,facts.useDirections?.quote,value('useDirections')].filter(x=>typeof x==='string').join(' ');
  if(special.test(claims))gaps.push('separate_special_use_review');
  if(signals.caution.length)gaps.push('individual_caution_review');
  if(e?.unresolvedConflict===true||o.unresolvedVersionConflict===true||o.unresolvedConflict===true||Object.values(e?.facts??{}).some(x=>x?.unresolvedConflict===true))gaps.push('source_conflict_review');
