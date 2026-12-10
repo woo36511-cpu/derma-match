@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T10:44:00.000Z",
-  "catalogCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+  "updatedAt": "2026-12-10T11:54:42.000Z",
+  "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
   "previousVerifiedFormulaRecords": 367,
-  "lastCheckedLookupId": "listed:057c9d297be3bd7193e9b5ef",
+  "lastCheckedLookupId": "listed:358a24bbf3af56c08945b869",
   "nextLookupIds": [
-    "listed:cc745f54161376ec7e4d8b8a",
-    "listed:3c1151c5175161045d57dc4e",
-    "listed:02270303e77f5d286d175eb8",
-    "listed:2c233831df28e5aa5b7cb203",
-    "listed:358a24bbf3af56c08945b869"
+    "listed:3e83fc85c61860aaa591f949",
+    "listed:837ae91def8ff1054e80365a",
+    "listed:da915d1f1cb47bee93fb1c4b",
+    "listed:5bc394a7fc70dd3b9c7b6dbb",
+    "listed:3cd85b4e973849240336029f"
   ],
   "deferredLookupIds": [
     {
@@ -964,6 +964,60 @@
       "reason": "공식 SNP 상세에서 제품명·50ml·국내 판매는 확인했으나 공식 또는 허용된 국내 판매처의 판독 가능한 전성분 전문을 확보하지 못했다. 해외·제3자 표는 국내 처방 확정 근거로 사용하지 않음.",
       "nextAction": "국내 책임판매업자 고시, 허용 판매처의 전성분 전문 또는 동일 국내 50ml 포장 뒷면 라벨을 확보해 재검수.",
       "evidenceUrl": "https://snpmall.net/product/%EA%B3%A8%EB%93%9C%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%95%B0%ED%94%8C-50ml/215/category/372/display/1/"
+    },
+    {
+      "id": "listed:3c1151c5175161045d57dc4e",
+      "status": "unverified_current_domestic_version",
+      "reason": "올리브영 10ml SKU 직접 확인. 공식 770은 10ml 동일 처방 연결 미확인, 전문은 제3자 색인만 존재.",
+      "nextAction": "국내 10ml 공식 고시 또는 한글 라벨 확보."
+    },
+    {
+      "id": "listed:02270303e77f5d286d175eb8",
+      "status": "unverified_identity_overlap",
+      "reason": "본품 50ml와 증정 2종 확인. 검수 완료 단품과 기획 본품 동일성 미확인.",
+      "nextAction": "기획 본품의 GTIN, 라벨을 단품과 대조."
+    },
+    {
+      "id": "listed:2c233831df28e5aa5b7cb203",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "reason": "100ml 국내 단품 확인. 제3자 색인 또는 다른 기획 SKU만 전문 노출.",
+      "nextAction": "동일 100ml 단품의 공식 고시나 라벨 확보."
+    },
+    {
+      "id": "listed:2df5c7a507d64811f976bb4",
+      "status": "unverified_formula_declarations_conflicting",
+      "reason": "공식 SKU 14. 같은 제조사·책임판매업자 표기에도 두 공개 고시의 첫 성분, 순서, 토코페롤 유무가 다름.",
+      "nextAction": "씨엠에스랩 현행 단품 고시 또는 200ml 표시 라벨 대조."
+    },
+    {
+      "id": "listed:c3aba2c9cfa37c3378d2d7a",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "reason": "공식 SKU 13은 국내 35ml 확인. 전문 텍스트 미확보와 구형 사용기한 표기.",
+      "nextAction": "현행 국내 35ml 전성분 원문 또는 포장 확보."
+    },
+    {
+      "id": "listed:2f5be49bd00d7ac477a2dfd",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "reason": "공식 SKU 168은 50ml 확인. 공개 텍스트 전문 미확보.",
+      "nextAction": "국내 50ml 포장 뒷면 또는 공식 고시 이미지 확보."
+    },
+    {
+      "id": "listed:530c9e2ae832512c0d279ec",
+      "status": "exact_volume_needs_review",
+      "reason": "공식 SKU 353에 30ml·50ml 옵션이 함께 표시.",
+      "nextAction": "옵션별 국내 SKU, 처방 라벨 대조."
+    },
+    {
+      "id": "listed:90bd389c39ce70c7547b964",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "reason": "국내 32개입 SKU 확인. 캡슐 중량과 동일 처방 전문을 직접 대조하지 못함.",
+      "nextAction": "가네보코스메틱스코리아 한글 라벨 확보."
+    },
+    {
+      "id": "listed:59e0a6a89ff4707b2944f0b",
+      "status": "exact_volume_needs_review",
+      "reason": "국내 32개입 확인. 신세계 고시는 0.35g×32, 신라면세점은 0.4g×32 표기.",
+      "nextAction": "국내 수입사 라벨에서 올리브영 SKU의 실제 중량과 처방 대조."
     }
   ],
   "records": [
@@ -26087,78 +26141,465 @@
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/760",
       "prHead": "d956c9dc09f5c3077537df0dc074c06aa775a0bc",
       "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211"
+    },
+    {
+      "id": "listed:cc745f54161376ec7e4d8b8a",
+      "name": "[1+1/블랙헤드제거] VDL 퓨어스테인 포어 컨트롤 클렌징오일 200ml (단품/기획)",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceUrl": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+      "checkedAt": "2026-12-10T10:41:49.000Z",
+      "ingredients": [
+        "에틸헥실팔미테이트",
+        "솔베스-30테트라올리에이트",
+        "트라이에틸헥사노인",
+        "세틸에틸헥사노에이트",
+        "돌콩오일",
+        "다이아이소스테아릴말레이트",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "호호바씨오일",
+        "향료",
+        "토코페릴아세테이트",
+        "카프릴릴글라이콜",
+        "에틸헥실글리세린",
+        "보리지씨오일",
+        "포도씨오일",
+        "정제수",
+        "부틸렌글라이콜",
+        "탄산수",
+        "1,2-헥산다이올",
+        "토코페롤",
+        "밤껍질추출물",
+        "라벤더꽃추출물",
+        "양배추추출물",
+        "사탕무뿌리추출물",
+        "당근추출물",
+        "가지열매추출물",
+        "로우스위트블루베리추출물"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000216254",
+      "sourceProductId": "A000000216254",
+      "officialSourceProductId": "KR52703302",
+      "market": "KR",
+      "version": "국내 200ml 단품 제조사 전문과 판매처 SKU 일치",
+      "ingredientCount": 26,
+      "status": "verified_domestic_formula",
+      "publication": "main_pr_789_merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/789",
+      "prHead": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
+      "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94"
+    },
+    {
+      "id": "listed:358a24bbf3af56c08945b869",
+      "name": "[국민모공템] VT 리들샷 100 에센스 50ml",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=371&display_group=1&product_no=2506",
+      "checkedAt": "2026-12-10T10:41:49.000Z",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "나이아신아마이드",
+        "부틸렌글라이콜",
+        "마카다미아씨오일",
+        "1,2-헥산다이올",
+        "에틸헥실팔미테이트",
+        "소듐아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "폴리아이소부텐",
+        "실리카",
+        "글리세레스-26",
+        "에틸헥실글리세린",
+        "카프릴릴글라이콜",
+        "아데노신",
+        "소듐폴리아크릴레이트",
+        "소듐하이알루로네이트",
+        "병풀추출물",
+        "카프릴릴/카프릴글루코사이드",
+        "솔비탄올리에이트",
+        "잔탄검",
+        "프로폴리스추출물",
+        "아시아티코사이드",
+        "마데카소사이드",
+        "마데카식애씨드",
+        "아시아틱애씨드",
+        "글라이신",
+        "세린",
+        "글루타믹애씨드",
+        "아스파틱애씨드",
+        "류신",
+        "알라닌",
+        "라이신",
+        "알지닌",
+        "타이로신",
+        "페닐알라닌",
+        "트레오닌",
+        "프롤린",
+        "발린",
+        "아이소류신",
+        "히스티딘",
+        "메티오닌",
+        "시스테인"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=371&display_group=1&product_no=2506",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000183731",
+      "sourceProductId": "A000000183731",
+      "officialSourceProductId": "2506",
+      "market": "KR",
+      "version": "국내 50ml 단품 제조사 전문과 판매처 SKU 일치",
+      "ingredientCount": 43,
+      "status": "verified_domestic_formula",
+      "publication": "main_pr_789_merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/789",
+      "prHead": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
+      "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94"
+    },
+    {
+      "id": "listed:c3e1a5db48d605d22f78a44",
+      "name": "수이스킨 어린 새싹 수분 밸런싱 로션",
+      "category": "moisturizer",
+      "volume": "210ml",
+      "sourceUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%A1%9C%EC%85%98-210ml/264/category/43/display/1/",
+      "checkedAt": "2026-12-10T11:50:00.000Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "프로판다이올",
+        "1,2-헥산다이올",
+        "폴리글리세릴-3메틸글루코오스다이스테아레이트",
+        "펜틸렌글라이콜",
+        "세테아릴알코올",
+        "하이드록시프로필트라이모늄하이알루로네이트",
+        "하이드롤라이즈드하이알루로닉애씨드",
+        "소듐아세틸레이티드하이알루로네이트",
+        "하이알루로닉애씨드",
+        "하이드롤라이즈드소듐하이알루로네이트",
+        "소듐하이알루로네이트크로스폴리머",
+        "포타슘하이알루로네이트",
+        "판테놀",
+        "토코페롤",
+        "보리잎추출물(100ppm)",
+        "밀싹추출물(100ppm)",
+        "글리세릴스테아레이트",
+        "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "하이드로제네이티드폴리데센",
+        "스쿠알란",
+        "호호바에스터",
+        "카보머",
+        "트로메타민",
+        "마카다미아씨오일",
+        "에틸헥실글리세린",
+        "솔비탄아이소스테아레이트",
+        "소듐파이테이트",
+        "소듐하이알루로네이트"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://zigzag.kr/catalog/products/138297600",
+      "listingUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%A1%9C%EC%85%98-210ml/264/category/43/display/1/",
+      "sourceProductId": "264",
+      "market": "KR",
+      "version": "국내 210ml, 엔코스 제조, 씨엠에스랩 책임판매, 지그재그·신세계면세점 고시의 전체 30개 성분 순서 일치",
+      "evidenceUrls": [
+        "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%A1%9C%EC%85%98-210ml/264/category/43/display/1/",
+        "https://zigzag.kr/catalog/products/138297600",
+        "https://www.ssgdfs.com/kr/goos/view/SUISKIN/beauty/skincare/270878000898"
+      ],
+      "ingredientCount": 30,
+      "status": "verified_domestic_formula_pending_ci",
+      "publication": "pr_792_pending_full_ci_and_read_only_replay",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/792",
+      "prHead": "55234caa0f5c6df483a9675efa89f8a80f45ecd6"
+    },
+    {
+      "id": "listed:3c1151c5175161045d57dc4e",
+      "name": "VT 리들샷 300 에센스 10ml",
+      "brand": "VT",
+      "category": "serum",
+      "volume": "10ml",
+      "sourceProductId": "A000000232477",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232477",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232477",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_current_domestic_version",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232477",
+        "https://m.vt-cosmetics.com/product/detail.html?cate_no=399&display_group=1&product_no=770"
+      ],
+      "reason": "올리브영 10ml SKU 직접 확인. 공식 770은 10ml 동일 처방 연결 미확인, 전문은 제3자 색인만 존재.",
+      "nextAction": "국내 10ml 공식 고시 또는 한글 라벨 확보."
+    },
+    {
+      "id": "listed:02270303e77f5d286d175eb8",
+      "name": "[4천만돌파/모공] VT 리들샷 100 에센스50ml 기획",
+      "brand": "VT",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "A000000229480",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_identity_overlap",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480"
+      ],
+      "reason": "본품 50ml와 증정 2종 확인. 검수 완료 단품과 기획 본품 동일성 미확인.",
+      "nextAction": "기획 본품의 GTIN, 라벨을 단품과 대조."
+    },
+    {
+      "id": "listed:2c233831df28e5aa5b7cb203",
+      "name": "[광채픽싱] VT 피디알엔 글로우 앰플 미스트 100ml",
+      "brand": "VT",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "A000000227093",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093"
+      ],
+      "reason": "100ml 국내 단품 확인. 제3자 색인 또는 다른 기획 SKU만 전문 노출.",
+      "nextAction": "동일 100ml 단품의 공식 고시나 라벨 확보."
+    },
+    {
+      "id": "listed:2df5c7a507d64811f976bb4",
+      "name": "수이스킨 어린 새싹 클린 토너",
+      "brand": "수이스킨",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "14",
+      "sourceUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%81%B4%EB%A6%B0-%ED%86%A0%EB%84%88-200ml/14/category/43/display/1/",
+      "listingUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%81%B4%EB%A6%B0-%ED%86%A0%EB%84%88-200ml/14/category/43/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_formula_declarations_conflicting",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%81%B4%EB%A6%B0-%ED%86%A0%EB%84%88-200ml/14/category/43/display/1/",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000538192973",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000081885969"
+      ],
+      "reason": "공식 SKU 14. 같은 제조사·책임판매업자 표기에도 두 공개 고시의 첫 성분, 순서, 토코페롤 유무가 다름.",
+      "nextAction": "씨엠에스랩 현행 단품 고시 또는 200ml 표시 라벨 대조."
+    },
+    {
+      "id": "listed:c3aba2c9cfa37c3378d2d7a",
+      "name": "수이스킨 하얀 자작나무 수액 앰플",
+      "brand": "수이스킨",
+      "category": "serum",
+      "volume": "35ml",
+      "sourceProductId": "13",
+      "sourceUrl": "https://suiskin.co.kr/product/%EC%86%8D%EC%88%98%EB%B6%84%EC%BC%80%EC%96%B4-%ED%95%98%EC%96%80-%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EC%95%A1-%EC%95%B0%ED%94%8C-35ml/13/category/43/display/1/",
+      "listingUrl": "https://suiskin.co.kr/product/%EC%86%8D%EC%88%98%EB%B6%84%EC%BC%80%EC%96%B4-%ED%95%98%EC%96%80-%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EC%95%A1-%EC%95%B0%ED%94%8C-35ml/13/category/43/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://suiskin.co.kr/product/%EC%86%8D%EC%88%98%EB%B6%84%EC%BC%80%EC%96%B4-%ED%95%98%EC%96%80-%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EC%95%A1-%EC%95%B0%ED%94%8C-35ml/13/category/43/display/1/"
+      ],
+      "reason": "공식 SKU 13은 국내 35ml 확인. 전문 텍스트 미확보와 구형 사용기한 표기.",
+      "nextAction": "현행 국내 35ml 전성분 원문 또는 포장 확보."
+    },
+    {
+      "id": "listed:2f5be49bd00d7ac477a2dfd",
+      "name": "수이스킨 청아한 솔잎 수분 크림",
+      "brand": "수이스킨",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "168",
+      "sourceUrl": "https://suiskin.co.kr/product/%EC%B2%AD%EC%95%84%ED%95%9C-%EC%86%94%EC%9E%8E-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/168/category/43/display/1/",
+      "listingUrl": "https://suiskin.co.kr/product/%EC%B2%AD%EC%95%84%ED%95%9C-%EC%86%94%EC%9E%8E-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/168/category/43/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://suiskin.co.kr/product/%EC%B2%AD%EC%95%84%ED%95%9C-%EC%86%94%EC%9E%8E-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/168/category/43/display/1/"
+      ],
+      "reason": "공식 SKU 168은 50ml 확인. 공개 텍스트 전문 미확보.",
+      "nextAction": "국내 50ml 포장 뒷면 또는 공식 고시 이미지 확보."
+    },
+    {
+      "id": "listed:530c9e2ae832512c0d279ec",
+      "name": "수이스킨 어린 새싹 포어 타이트닝 세럼",
+      "brand": "수이스킨",
+      "category": "serum",
+      "sourceProductId": "353",
+      "sourceUrl": "https://suiskin.co.kr/product/%EB%AA%A8%EA%B3%B5%EC%AB%80%EC%AB%80-%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC/353/category/43/display/1/",
+      "listingUrl": "https://suiskin.co.kr/product/%EB%AA%A8%EA%B3%B5%EC%AB%80%EC%AB%80-%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC/353/category/43/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "exact_volume_needs_review",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://suiskin.co.kr/product/%EB%AA%A8%EA%B3%B5%EC%AB%80%EC%AB%80-%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC/353/category/43/display/1/"
+      ],
+      "reason": "공식 SKU 353에 30ml·50ml 옵션이 함께 표시.",
+      "nextAction": "옵션별 국내 SKU, 처방 라벨 대조."
+    },
+    {
+      "id": "listed:90bd389c39ce70c7547b964",
+      "name": "수이사이 뷰티 클리어 블랙 파우더 워시 32개입",
+      "brand": "수이사이",
+      "category": "cleanser",
+      "sourceProductId": "A000000172796",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172796",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172796",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "unverified_full_formula_and_current_version_pending",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172796"
+      ],
+      "reason": "국내 32개입 SKU 확인. 캡슐 중량과 동일 처방 전문을 직접 대조하지 못함.",
+      "nextAction": "가네보코스메틱스코리아 한글 라벨 확보."
+    },
+    {
+      "id": "listed:59e0a6a89ff4707b2944f0b",
+      "name": "수이사이 뷰티 클리어 골드 파우더 워시 32개입",
+      "brand": "수이사이",
+      "category": "cleanser",
+      "sourceProductId": "A000000204371",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204371",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204371",
+      "market": "KR",
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "exact_volume_needs_review",
+      "publication": "ledger_only_unconfirmed",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204371",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000642336718&salestrNo=1027&siteNo=7012",
+        "https://m.shilladfs.com/estore/kr/ko/b/suisai"
+      ],
+      "reason": "국내 32개입 확인. 신세계 고시는 0.35g×32, 신라면세점은 0.4g×32 표기.",
+      "nextAction": "국내 수입사 라벨에서 올리브영 SKU의 실제 중량과 처방 대조."
     }
   ],
   "counts": {
-    "searchEligible": 8528,
-    "verifiedInMain": 371,
-    "pendingInMain": 8157,
+    "searchEligible": 8452,
+    "verifiedInMain": 374,
+    "pendingInMain": 8078,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
+  "catalogCountCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
   "lastBatch": {
-    "newVerified": 4,
+    "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
+    "newBridgeConfirmedPendingPublication": 1,
     "reused": 0,
-    "unverified": 1,
-    "outOfScope": 0,
+    "unverified": 9,
     "lookupIds": [
-      "listed:421d73083e88512c33a7e4fd",
-      "listed:3e37955863a61d04cba4a0c3",
-      "listed:0e6593235f02663c6ea8cf24",
-      "listed:32bb036b7e8fad2679d6277f",
-      "listed:057c9d297be3bd7193e9b5ef"
-    ],
-    "reusedLookupIds": [],
-    "reuseMethod": "이번 묶음 재사용 없음. 국내 판매 SKU·정확 용량·현행 처방과 공개 전성분 전문을 직접 대조.",
-    "unconfirmedLookupIds": [
-      "listed:3e37955863a61d04cba4a0c3"
-    ],
-    "unconfirmedReasons": {
-      "listed:3e37955863a61d04cba4a0c3": {
-        "reason": "exact_volume_needs_review",
-        "observation": "판매 상세가 100ml/40ml 기획·단품을 한 ID에 함께 표시해 실제 선택 SKU의 용량을 하나로 고정할 수 없음.",
-        "nextAction": "선택 옵션별 국내 상품번호·라벨 또는 단일 용량 상세를 확인한 뒤 같은 현행 HPPI 처방인지 다시 연결"
-      }
-    },
-    "remainingPending": 8157,
-    "nextLookupIds": [
-      "listed:cc745f54161376ec7e4d8b8a",
+      "listed:c3e1a5db48d605d22f78a44",
       "listed:3c1151c5175161045d57dc4e",
       "listed:02270303e77f5d286d175eb8",
       "listed:2c233831df28e5aa5b7cb203",
-      "listed:358a24bbf3af56c08945b869"
+      "listed:2df5c7a507d64811f976bb4",
+      "listed:c3aba2c9cfa37c3378d2d7a",
+      "listed:2f5be49bd00d7ac477a2dfd",
+      "listed:530c9e2ae832512c0d279ec",
+      "listed:90bd389c39ce70c7547b964",
+      "listed:59e0a6a89ff4707b2944f0b"
     ],
+    "unconfirmedLookupIds": [
+      "listed:3c1151c5175161045d57dc4e",
+      "listed:02270303e77f5d286d175eb8",
+      "listed:2c233831df28e5aa5b7cb203",
+      "listed:2df5c7a507d64811f976bb4",
+      "listed:c3aba2c9cfa37c3378d2d7a",
+      "listed:2f5be49bd00d7ac477a2dfd",
+      "listed:530c9e2ae832512c0d279ec",
+      "listed:90bd389c39ce70c7547b964",
+      "listed:59e0a6a89ff4707b2944f0b"
+    ],
+    "unconfirmedReasons": {
+      "listed:3c1151c5175161045d57dc4e": {
+        "status": "unverified_current_domestic_version",
+        "reason": "올리브영 10ml SKU 직접 확인. 공식 770은 10ml 동일 처방 연결 미확인, 전문은 제3자 색인만 존재.",
+        "nextAction": "국내 10ml 공식 고시 또는 한글 라벨 확보."
+      },
+      "listed:02270303e77f5d286d175eb8": {
+        "status": "unverified_identity_overlap",
+        "reason": "본품 50ml와 증정 2종 확인. 검수 완료 단품과 기획 본품 동일성 미확인.",
+        "nextAction": "기획 본품의 GTIN, 라벨을 단품과 대조."
+      },
+      "listed:2c233831df28e5aa5b7cb203": {
+        "status": "unverified_full_formula_and_current_version_pending",
+        "reason": "100ml 국내 단품 확인. 제3자 색인 또는 다른 기획 SKU만 전문 노출.",
+        "nextAction": "동일 100ml 단품의 공식 고시나 라벨 확보."
+      },
+      "listed:2df5c7a507d64811f976bb4": {
+        "status": "unverified_formula_declarations_conflicting",
+        "reason": "공식 SKU 14. 같은 제조사·책임판매업자 표기에도 두 공개 고시의 첫 성분, 순서, 토코페롤 유무가 다름.",
+        "nextAction": "씨엠에스랩 현행 단품 고시 또는 200ml 표시 라벨 대조."
+      },
+      "listed:c3aba2c9cfa37c3378d2d7a": {
+        "status": "unverified_full_formula_and_current_version_pending",
+        "reason": "공식 SKU 13은 국내 35ml 확인. 전문 텍스트 미확보와 구형 사용기한 표기.",
+        "nextAction": "현행 국내 35ml 전성분 원문 또는 포장 확보."
+      },
+      "listed:2f5be49bd00d7ac477a2dfd": {
+        "status": "unverified_full_formula_and_current_version_pending",
+        "reason": "공식 SKU 168은 50ml 확인. 공개 텍스트 전문 미확보.",
+        "nextAction": "국내 50ml 포장 뒷면 또는 공식 고시 이미지 확보."
+      },
+      "listed:530c9e2ae832512c0d279ec": {
+        "status": "exact_volume_needs_review",
+        "reason": "공식 SKU 353에 30ml·50ml 옵션이 함께 표시.",
+        "nextAction": "옵션별 국내 SKU, 처방 라벨 대조."
+      },
+      "listed:90bd389c39ce70c7547b964": {
+        "status": "unverified_full_formula_and_current_version_pending",
+        "reason": "국내 32개입 SKU 확인. 캡슐 중량과 동일 처방 전문을 직접 대조하지 못함.",
+        "nextAction": "가네보코스메틱스코리아 한글 라벨 확보."
+      },
+      "listed:59e0a6a89ff4707b2944f0b": {
+        "status": "exact_volume_needs_review",
+        "reason": "국내 32개입 확인. 신세계 고시는 0.35g×32, 신라면세점은 0.4g×32 표기.",
+        "nextAction": "국내 수입사 라벨에서 올리브영 SKU의 실제 중량과 처방 대조."
+      }
+    },
+    "nextLookupIds": [
+      "listed:3e83fc85c61860aaa591f949",
+      "listed:837ae91def8ff1054e80365a",
+      "listed:da915d1f1cb47bee93fb1c4b",
+      "listed:5bc394a7fc70dd3b9c7b6dbb",
+      "listed:3cd85b4e973849240336029f"
+    ],
+    "remainingPending": 8078,
     "actualMerge": true,
-    "mergedThisBatch": 4,
-    "publication": "merged_main_ci_success",
+    "mergedThisBatch": 2,
+    "bridgeNetIncreaseInMain": 2,
+    "publication": "prior_batch_merged_current_batch_pending_ci",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/785"
+      "https://github.com/woo36511-cpu/derma-match/pull/789",
+      "https://github.com/woo36511-cpu/derma-match/pull/792"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-10T08:59:49.961Z",
-      "status": "all_pr_and_main_workflows_success",
-      "prHead": "510f06ed9ff13cf740641bf6f20ba23fc5cdb66f",
-      "mergeCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "regressionRunId": 48505795477,
-      "readOnlyReplayRunId": 48505795306,
-      "successfulPrRunIds": [
-        48505795147,
-        48505795161,
-        48505795211,
-        48505795306,
-        48505795460,
-        48505795461,
-        48505795477,
-        48505795834
-      ],
-      "mainWorkflowRunId": 48508196382,
-      "mainWorkflowConclusion": "success"
+      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "status": "in_progress",
+      "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+      "prHead": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
+      "regressionRunId": 48528035181,
+      "readOnlyReplayRunId": 48528035217,
+      "mainWorkflowRunId": 48539092660,
+      "mainWorkflowConclusion": null
     }
   },
-  "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211",
-  "countMethod": "최신 main의 실제 검색 인덱스를 성인 얼굴용 세안제·토너·세럼·보습제·선크림으로 제한하고 클렌징밤·증정품·샘플·사은품 제목을 제외. 공식 기본 검수 표시 또는 현재 앱에서 유효한 전성분 조회(동일 공식 SKU의 명시적 canonical alias 포함)만 확인으로 집계.",
+  "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+  "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. #792는 병합 전 집계 제외, #786 범위 변경 이전 총계와 직접 비교 불가.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -31427,71 +31868,65 @@
     }
   },
   "pendingPublication": {
-    "pr": 789,
+    "pr": 792,
     "status": "open_pending_full_ci_and_read_only_publication_replay",
-    "head": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
-    "baseCommit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
+    "head": "55234caa0f5c6df483a9675efa89f8a80f45ecd6",
+    "baseCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
     "verifiedLookupIds": [
-      "listed:cc745f54161376ec7e4d8b8a",
-      "listed:358a24bbf3af56c08945b869"
+      "listed:c3e1a5db48d605d22f78a44"
     ],
     "workflowRuns": [
       {
-        "id": 48528035149,
+        "id": 48539601809,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48539601849,
         "name": "Serial evidence three batches verification",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48528035345,
-        "name": "Qualification approval proposal",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 48528035235,
-        "name": "Basic care approval contract review",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48528035217,
+        "id": 48539601835,
         "name": "Formula publication replay (read only)",
         "status": "in_progress",
         "conclusion": null
       },
       {
-        "id": 48528035317,
-        "name": "Serial Manyo evidence verification",
+        "id": 48539601860,
+        "name": "Qualification evidence dry run",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48528035181,
+        "id": 48539601683,
         "name": "Product and app regression checks",
         "status": "in_progress",
         "conclusion": null
       },
       {
-        "id": 48528035264,
+        "id": 48539601816,
         "name": "Serial Bioderma evidence verification",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48528035266,
-        "name": "Qualification evidence dry run",
+        "id": 48539601665,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48539601776,
+        "name": "Serial Manyo evidence verification",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "productionDeploymentRequested": false,
-    "checkedAt": "2026-12-10T10:44:00.000Z",
-    "reviewedHolds": {
-      "listed:3c1151c5175161045d57dc4e": "10ml 국내 라벨 또는 고시 전문 대기. 공식 770의 용량은 30/50ml 혼재.",
-      "listed:02270303e77f5d286d175eb8": "50ml 본품에 증정품 포함. 단품과 기획 본품 SKU·GTIN 대조 대기.",
-      "listed:2c233831df28e5aa5b7cb203": "100ml 동일 국내 단품의 공개 전문 대기."
-    }
+    "checkedAt": "2026-12-10T11:54:42.000Z",
+    "productionDeploymentRequested": false
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -31515,29 +31950,29 @@
   "lastRecheckedLookupId": "listed:057c9d297be3bd7193e9b5ef",
   "countByCategory": {
     "cleanser": {
-      "searchEligible": 1845,
-      "verifiedInMain": 107,
-      "pendingInMain": 1738
+      "searchEligible": 1785,
+      "verifiedInMain": 108,
+      "pendingInMain": 1677
     },
     "toner": {
-      "searchEligible": 1468,
+      "searchEligible": 1467,
       "verifiedInMain": 52,
-      "pendingInMain": 1416
+      "pendingInMain": 1415
     },
     "serum": {
-      "searchEligible": 2471,
-      "verifiedInMain": 84,
-      "pendingInMain": 2387
+      "searchEligible": 2464,
+      "verifiedInMain": 86,
+      "pendingInMain": 2378
     },
     "moisturizer": {
-      "searchEligible": 2330,
+      "searchEligible": 2318,
       "verifiedInMain": 108,
-      "pendingInMain": 2222
+      "pendingInMain": 2210
     },
     "sunscreen": {
-      "searchEligible": 414,
+      "searchEligible": 418,
       "verifiedInMain": 20,
-      "pendingInMain": 394
+      "pendingInMain": 398
     }
   },
   "bridgeMigration": {
@@ -31547,21 +31982,21 @@
     "status": "replacement_merged_original_closed",
     "idRangeValidation": "20_to_24_digit_supported",
     "latestRetailIdAudit": {
-      "retailUniqueIds": 4158,
+      "retailUniqueIds": 4167,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
-        "23": 9,
-        "24": 4086
+        "23": 16,
+        "24": 4088
       },
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
-      "description": "최신 main 전체 retail 검색용 고유 ID는 20~24자리 호환 범위. 연결 준비 44, 정확 용량 재확인 3,234, 출처 재확인 867, 동일품 중복 대조 9, 범위 제외 4.",
-      "mainCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "exactDirectListedFormulasInMain": 37,
+      "description": "연결 준비 46, 정확 용량 재확인 3,226, 출처 재확인 873, 동일품 중복 대조 9, 범위 제외 13.",
+      "mainCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+      "exactDirectListedFormulasInMain": 39,
       "experienceFrontendRule": "listed 20~24 hex",
-      "readOnlyReplayRunId": 48505795306
+      "readOnlyReplayRunId": 48528035217
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
@@ -31785,23 +32220,65 @@
       "readOnlyReplayRunId": 48505795306,
       "regressionRunId": 48505795477,
       "mainWorkflowRunId": 48508196382
+    },
+    {
+      "pr": 789,
+      "head": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
+      "status": "merged",
+      "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+      "verifiedLookupIds": [
+        "listed:cc745f54161376ec7e4d8b8a",
+        "listed:358a24bbf3af56c08945b869"
+      ],
+      "readOnlyReplayRunId": 48528035217,
+      "regressionRunId": 48528035181,
+      "mainWorkflowRunId": 48539092660,
+      "mainWorkflowConclusion": null,
+      "activeFormulaComparison": {
+        "base": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
+        "before": 306,
+        "after": 308,
+        "added": [
+          "listed:cc745f54161376ec7e4d8b8a",
+          "listed:358a24bbf3af56c08945b869"
+        ],
+        "removed": [],
+        "modified": []
+      },
+      "handedOffToRegisteredBrandAutomation": true,
+      "productionDeploymentRequested": false
     }
   ],
   "newSearchIntake": {
-    "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+    "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+    "pr": 790,
+    "latestPr": 790,
     "lookupIds": [
-      "listed:8372030c388d8aefecf0422e",
-      "listed:def0cbeeec675ad8d5b06b00",
-      "listed:5420aa9f3486858ba26abe32",
-      "listed:241df81493bf9b7ee4428d88",
-      "listed:8a4b55cbeb9694da751c5e80",
-      "listed:e540f0ccfa44f39aef918f80",
-      "listed:f2911f03a10ff39c403c2dd8",
-      "listed:0cb9cde55bff44fc78e1b5c3"
+      "listed:2df5c7a507d64811f976bb4",
+      "listed:c3e1a5db48d605d22f78a44",
+      "listed:c3aba2c9cfa37c3378d2d7a",
+      "listed:2f5be49bd00d7ac477a2dfd",
+      "listed:530c9e2ae832512c0d279ec",
+      "listed:90bd389c39ce70c7547b964",
+      "listed:59e0a6a89ff4707b2944f0b"
     ],
-    "pr": 761,
-    "status": "queued_for_formula_review",
-    "latestPr": 761
+    "status": "first_pass_reviewed",
+    "previousIntake": {
+      "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+      "lookupIds": [
+        "listed:8372030c388d8aefecf0422e",
+        "listed:def0cbeeec675ad8d5b06b00",
+        "listed:5420aa9f3486858ba26abe32",
+        "listed:241df81493bf9b7ee4428d88",
+        "listed:8a4b55cbeb9694da751c5e80",
+        "listed:e540f0ccfa44f39aef918f80",
+        "listed:f2911f03a10ff39c403c2dd8",
+        "listed:0cb9cde55bff44fc78e1b5c3"
+      ],
+      "pr": 761,
+      "status": "queued_for_formula_review",
+      "latestPr": 761
+    }
   },
   "userRecordsModified": false,
   "recommendationEligibilityModified": false,
