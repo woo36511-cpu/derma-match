@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-10",
+  "baseSha": "268f9871bc6436444903ea23b910c09f60ed912f",
+  "formulaBlobSha": "d7c8ba6cc9398b66c31a3bcf42dfab13243d51f9",
+  "status": "supplemental_only_not_evaluator_evidence",
+  "records": [
+    {
+      "lookupId": "listed:1e4c6f9ae53cc6a64492c126",
+      "formulaHash": "131bc84f38ec563ace7a088198d66168f6db42b695eb450995f4c42ce92db5d8",
+      "name": "SVR 하이드라 B3 앰플 30ml",
+      "identity": "국내 신세계V 기존 검수 원장 및 신라·롯데면세점의 30ml 표기, 제조사 LABORATOIRE SVR, 책임판매업자 (주)케이엔유, 12개 표시 배열 일치. 제조 로트 및 시험 처방 미확인. 전성분 재등록 없음.",
+      "sources": [
+        {
+          "url": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+          "kind": "기존 검수 출처의 검색 인덱스 발췌, 직접 열기 실패",
+          "quote": "미백기능성",
+          "limit": "검색 발췌만 보조 확인; 직접 접근 회복 후 재검토."
+        },
+        {
+          "url": "https://www.shilladfs.com/estore/kr/ko/p/5784914",
+          "kind": "국내 면세 판매처 상품정보고시",
+          "quote": "세안 후 토너 다음 단계에서 사용합니다",
+          "functionalLabel": "미백기능성",
+          "limit": "판매처 설명이며 현 계약의 공식 상세 사실로 승격하지 않음."
+        },
+        {
+          "url": "https://eng.lottedfs.com/kr/product/productDetail?adltPrdYn=N&prdNo=20001001048&prdOptNo=20001356055",
+          "kind": "국내 면세 판매처 상품정보고시",
+          "quote": "Certified Whitening Functionality",
+          "productReference": "SABAPB0030PA",
+          "limit": "원문 페이지 스냅샷 약 11개월 전; 국내 동일 표시 배열 대조는 가능하나 제조 시점 동일성 미확인."
+        }
+      ],
+      "findings": {
+        "useDirections": "세안 후 토너 다음, 두드려 흡수(판매처 설명)",
+        "target": "모든 피부 표시; 특정 피부 적합성 증거 아님",
+        "functionalLabel": "미백 기능성 표시가 복수 자료에 일치",
+        "precautions": "이상 반응 시 전문가 상담, 상처 부위 사용 자제",
+        "clinical": "동일 처방 시험, 제형·사용감 실측 미확인",
+        "routing": "실제 #783 HOLISTIC_QUEUE_SERIAL의 serum 일반 후보에 등장했으나 기능성 별도 검토 필요. #775 보완 대상으로 기록; 기존 평가/승인/운영 변경 없음."
+      },
+      "contact": "02-3487-4815",
+      "inquiryStatus": "문의 대기, 발송 없음",
+      "next": "책임판매업자의 현행 공식 원문 및 기능성 등록 정보·제형과 처방 버전 확인, #775 listed ID 경로 회귀 테스트에 반영 제안"
+    }
+  ],
+  "dedup": "main 근거에 해당 ID 없음; exact-ID PR 검색 결과 0, 기존 전성분 PR #760의 수집 출처 재사용. 전체 과거 비PR 브랜치 원문 대조 미완료; 정식 근거 승격 금지."
+}
