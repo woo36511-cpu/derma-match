@@ -23,6 +23,8 @@ const regulatedIds = [
 test.each([
   "lookup:cellfusionc:567",
   "lookup:cellfusionc:636",
+  "lookup:iope:56",
+  "lookup:skin1004:349",
   "listed:c55c7b698329c546092dca31",
   "listed:6d3472cb21bcc37f540a66b0",
 ])("finds %s as sunscreen and keeps saved lookup working", id => {
@@ -54,5 +56,5 @@ test("keeps explicitly labelled medicines, quasi-drugs and devices out of cosmet
 test("has no explicit SPF or sun serum labels in the serum category", () => {
   const catalog = [...retail, ...base.products, ...expansion.products];
   expect(catalog.filter(item => item.category === "serum" &&
-    /[선썬]\s*세럼|spf\s*\d|자외선\s*차단/iu.test(item.name))).toEqual([]);
+    /[선썬]\s*세럼|(?:^|\s)[선썬]\s*앰플|spf\s*\d|자외선\s*차단/iu.test(item.name))).toEqual([]);
 });
