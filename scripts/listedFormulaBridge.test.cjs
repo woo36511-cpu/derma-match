@@ -50,6 +50,27 @@ test('an explicit reviewed catalog formula alias resolves only the exact source 
     assert.equal(held.ready.length,0);
   }
 });
+test('reviewed rdrd set and singles reuse only the matching 30ml domestic serum formulas',()=>{
+  const ids=[
+    'listed:3a01fb4d194fe341814b911a',
+    'listed:3ec22e8b5c561a158900d497',
+    'listed:ce3d2b51b270840093a00a73',
+    'listed:7c529294f229101dc2c763bc',
+    'listed:4997ad79e8290b790d5a5968',
+  ];
+  for(const id of ids){
+    const p=retail.find(row=>row.id===id),s=sources[id];
+    const target=expansion.products.find(row=>row.id===s.formulaLookupId);
+    const result=run([p],[target],[],{[id]:s});
+    assert.deepEqual(result.rows.map(row=>row.status),['ready']);
+    assert.equal(result.ready[0].formulaLookupId,target.id);
+    for(const changedTarget of [{...target,volume:'999ml'},{...target,category:'toner'},{...target,officialUrl:'https://example.com/product/1/'}]){
+      const held=run([p],[changedTarget],[],{[id]:s});
+      assert.notEqual(held.rows[0].status,'ready');
+      assert.equal(held.ready.length,0);
+    }
+  }
+});
 test('duplicate and unsafe sources fail closed',()=>{const p=seed[0];assert.equal(run([p],[],[],{...sources,'listed:aaaaaaaaaaaaaaaaaaaaaaaa':sources[p.id]}).ready.length,0);assert.equal(run([p],[],[],{[p.id]:{...sources[p.id],officialUrl:'http://example.com'}}).ready.length,0);});
 test('repeat is deterministic without input mutation',()=>{const before=JSON.stringify(seed);assert.deepEqual(run(),run());assert.equal(JSON.stringify(seed),before);});
 
@@ -83,6 +104,31 @@ test('reviewed VT listed formulas enter qualification under stable listed IDs wi
     'listed:fb6b5441dc58f8d59e7654be',
     'listed:9b218edd9dd18b87c656084e',
     'listed:cae67a67a71e6af10da626bb',
+  ];
+  const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
+  for(const id of ids){
+    const row=results.find(candidate=>candidate.lookupId===id);
+    assert.ok(row?.formulaHash);
+    assert.equal(row.status,'hold');
+    assert.equal(row.gaps.includes('missing_listing_or_formula'),false);
+    assert.equal(row.gaps.includes('formula_identity_mismatch'),false);
+    assert.equal(row.draft,undefined);
+    assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
+  }
+});
+
+test('reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval',async()=>{
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const qualificationListings=require('../src/utils/qualificationListings.js');
+  const formulas=require('../src/data/verifiedRoutineFormulas.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const ids=[
+    'listed:3a01fb4d194fe341814b911a',
+    'listed:3ec22e8b5c561a158900d497',
+    'listed:ce3d2b51b270840093a00a73',
+    'listed:7c529294f229101dc2c763bc',
+    'listed:4997ad79e8290b790d5a5968',
   ];
   const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
   for(const id of ids){
