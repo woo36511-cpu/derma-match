@@ -5,14 +5,20 @@ const bodyLabel = /(?:바디|보디)\s*(?:크림|로션|워시|세럼|밤|젤|�
 const neckLabel = /(?:넥|목\s*전용)\s*(?:크림|로션|세럼|스틱)|\bneck\s*(?:cream|lotion|serum|stick)\b/iu;
 const facialLabel = /얼굴|페이셜|\b(?:face|facial)\b/iu;
 const regulatedProductLabel = /(?:^|[\s[(/])(?:(?:전문|일반)\s*)?의약품(?=$|[\s\])/])|(?:^|[\s[(/])(?:의약외품|의료기기)(?=$|[\s\])/])/u;
+// These verified quasi-drug listings omit the regulatory label from their titles.
+const regulatedListings = new Set([
+  "listed:86f1f719270bec78aa2be9da", // Dongkook Centecasol
+  "listed:7887b8db81ab4dae958bf39d", // Nots Centellasca 15 g
+  "listed:1fd48165a37de07e234591dc", // Nots Centellasca two-pack
+  "listed:4c4e8bcea8e2196e021be38c", // Papa Recipe Madecare
+]);
 // The official Goongbe cards sometimes omit the age or series from the collected title.
 const goongbeChildListings = new Set(["lookup:goongbe:157", "lookup:goongbe:158", "lookup:goongbe:159"]);
 
 module.exports = function getAdultFacialScopeIssue(product) {
   const name = String(product?.name ?? "").normalize("NFKC");
   const scope = product?.usageArea;
-  // This Centecasol bundle's title omits the regulatory label on its ointment.
-  if (product?.id === "listed:86f1f719270bec78aa2be9da" || regulatedProductLabel.test(name))
+  if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";
   // The official detail for this listing identifies it as a North America-only SKU.
   if (product?.id === "lookup:medipeel:3218" || /북미\s*전용/u.test(name)) return "국내 유통 범위 밖 제품";

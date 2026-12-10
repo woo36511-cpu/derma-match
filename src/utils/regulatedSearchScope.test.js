@@ -15,9 +15,17 @@ const regulatedIds = [
   "listed:3b54f49300a0763953e6a296",
   "listed:cb3a24c22b1109a0fe9aba2f",
   "listed:3c514edc37fa2f05d67357e4",
+  "listed:7887b8db81ab4dae958bf39d",
+  "listed:1fd48165a37de07e234591dc",
+  "listed:4c4e8bcea8e2196e021be38c",
 ];
 
-test.each(["lookup:cellfusionc:567", "lookup:cellfusionc:636"])("finds %s as sunscreen and keeps saved lookup working", id => {
+test.each([
+  "lookup:cellfusionc:567",
+  "lookup:cellfusionc:636",
+  "listed:c55c7b698329c546092dca31",
+  "listed:6d3472cb21bcc37f540a66b0",
+])("finds %s as sunscreen and keeps saved lookup working", id => {
   const item = getRoutineLookupProduct(id);
   expect(item.category).toBe("sunscreen");
   expect(exactRoutineLookupProducts(item.name, "sunscreen")).toContain(item);
@@ -33,7 +41,7 @@ test.each(regulatedIds)("keeps %s accessible from a saved routine", id => {
 
 test("keeps explicitly labelled medicines, quasi-drugs and devices out of cosmetic search and listed qualification", () => {
   const catalog = [...retail, ...base.products, ...expansion.products];
-  const candidates = catalog.filter(item => /의약품|의약외품|의료기기|센테카솔/u.test(item.name));
+  const candidates = catalog.filter(item => /의약품|의약외품|의료기기|센테카솔|센텔라스카\s*연고|마데케어\s*연고/u.test(item.name));
   expect(candidates.map(item => item.id)).toEqual(expect.arrayContaining(regulatedIds));
   const searchable = new Set(getSearchableRoutinePhotoAuditEntries().map(item => item.id));
   const qualified = new Set(qualificationListings(base, expansion, retail, formulaSources).products.map(item => item.id));
@@ -41,4 +49,10 @@ test("keeps explicitly labelled medicines, quasi-drugs and devices out of cosmet
   const leaked = candidates.filter(item => !getAdultFacialScopeIssue(item) || searchable.has(item.id) ||
     qualified.has(item.id) || approved.has(item.id));
   expect(leaked).toEqual([]);
+});
+
+test("has no explicit SPF or sun serum labels in the serum category", () => {
+  const catalog = [...retail, ...base.products, ...expansion.products];
+  expect(catalog.filter(item => item.category === "serum" &&
+    /[선썬]\s*세럼|spf\s*\d|자외선\s*차단/iu.test(item.name))).toEqual([]);
 });
