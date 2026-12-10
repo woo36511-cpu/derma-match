@@ -11357,5 +11357,102 @@
     "newPhotoCandidates": 0,
     "productionBrowser": "unverified",
     "writes": "audit record only; no product IDs, recommendation logic, code, main, deployment or schedule changed"
+  },
+  "photoPublicationVerification20261211_08": {
+    "checkedAt": "2026-12-11T08:20:49+09:00",
+    "mainObserved": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "collectionRun": 48668737555,
+    "persistCommit": "8306ecbd8394d6b4ccf934262b75c3fa20915698",
+    "checkpointSha": "a80069c476e151906acc7010f30a5f1182849b1a",
+    "metrics": {
+      "effectiveRows": 8544,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3545,
+      "collectionEligibleRows": 1363,
+      "sourceDiscoveryPlanRows": 11,
+      "excludedNonSingleListingRows": 877,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "approvalCount": 53,
+      "readyCount": 1,
+      "reviewQueueCount": 408,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 249,
+      "existingPhotoUnknown": 2157,
+      "mainPhotoMappings": 507,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24
+    },
+    "publication": {
+      "readyId": "listed:136270e28249869446e032a5",
+      "readySource": "https://www.glowpick.com/products/187588",
+      "currentCheckpointHasReadyId": false,
+      "priorDifferentImageDirectReviewMatches": 18,
+      "priorDifferentPageMatches": 0,
+      "scope": "18 approval/checkpoint records with different image, all same page and exact recorded identity; no current example of cross-page substitution among this subset. Not full production replay.",
+      "lastObservedSixHourRun": 48469824891,
+      "lastObservedSixHourResult": "12 ready, validated photo-only lane, commit 3fadcd6e on 2026-12-10; no later scheduled publication located",
+      "mainEvaluatorStillHasSamePageRule": true,
+      "productionBrowserVerified": false
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:c8b0b4d616a50acd767f55",
+        "name": "벨플라워 나이아신아마이드 크림 포 블레미쉬 케어",
+        "volume": "30ml",
+        "page": "https://bellflowercos.com/product/나이아신아마이드-크림-포-블레미쉬-케어-30ml/96/category/48/display/1/",
+        "sourceType": "official_reference_only",
+        "identityEvidence": "Indexed official product page title and volume match effective export discovery plan; direct registered detail URL unavailable in web reader.",
+        "termsUrl": "https://www.bellflowercos.com/member/agreement.html",
+        "termsEvidence": "Article 22(2), effective 2024-02-19, restricts commercial or third-party reuse of mall-owned works without prior consent.",
+        "robots": "unverified; reader unavailable",
+        "imageVisualVerified": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable exact-product photo; no automated host registration or repeat blocked requests."
+      },
+      {
+        "id": "listed:6ee9ce825d65b656530fa6",
+        "name": "벨플라워 나이아신아마이드 15% 세럼",
+        "volume": "30ml",
+        "page": "https://www.bellflowercos.com/product/나이아신아마이드-15-세럼-30ml/114/category/42/display/1/",
+        "sourceType": "official_reference_only",
+        "identityEvidence": "Indexed official product page title and volume match effective export discovery plan; direct registered detail URL unavailable in web reader.",
+        "termsUrl": "https://www.bellflowercos.com/member/agreement.html",
+        "termsEvidence": "Article 22(2), effective 2024-02-19, restricts commercial or third-party reuse of mall-owned works without prior consent.",
+        "robots": "unverified; reader unavailable",
+        "imageVisualVerified": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable exact-product photo; no automated host registration or repeat blocked requests."
+      },
+      {
+        "id": "listed:aff11229bf1c9588151b51",
+        "name": "벨플라워 브라이트닝 솔루션 크림",
+        "volume": "50ml",
+        "page": "https://www.bellflowercos.com/product/벨플라워-브라이트닝-솔루션-크림-50ml/268/category/52/display/1/",
+        "sourceType": "official_reference_only",
+        "identityEvidence": "Indexed official product page title and volume match effective export discovery plan; direct registered detail URL unavailable in web reader.",
+        "termsUrl": "https://www.bellflowercos.com/member/agreement.html",
+        "termsEvidence": "Article 22(2), effective 2024-02-19, restricts commercial or third-party reuse of mall-owned works without prior consent.",
+        "robots": "unverified; reader unavailable",
+        "imageVisualVerified": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable exact-product photo; no automated host registration or repeat blocked requests."
+      }
+    ],
+    "pilot": {
+      "priorVisualEvidence": 14,
+      "remaining": 2,
+      "limitedEdition": "ordinary Rataplan 316 is not verified equivalent to limited edition 408; preserve hold",
+      "roundLab250": "Prior Olive Young and SSG exact 250ml pages remain indexed; no new image verified; do not count duplicate research as new candidate."
+    },
+    "limitations": "No production browser verification or local integration replay. No new approval, code change, merge, schedule change or deployment."
   }
 }
