@@ -38,6 +38,18 @@ test('unmapped merchant and missing size never become ready',()=>{
 test('changed size and source invalidate mapping',()=>{for(const patch of [{volume:'999ml'},{listingUrl:'https://www.ableshop.kr/product/goods/view-goods?goodsId=OTHER'}])assert.equal(run([{...seed[0],...patch}]).ready.length,0);});
 test('scope and discontinued ID/page block review',()=>{const p=seed[0];for(const d of [[{id:p.id}],[{id:'lookup:old:1',officialUrl:p.listingUrl}]])assert.equal(run([p],[],d).rows[0].status,'excluded');assert.equal(run([p],[],[],sources,()=> 'out of scope').ready.length,0);});
 test('existing identity overlap held, no overwrite',()=>{const p=seed[0],old={...p,id:'lookup:missha:1',officialUrl:p.listingUrl};assert.equal(run([p],[old]).rows[0].status,'identity_overlap_needs_review');assert.throws(()=>run([p,p]));assert.throws(()=>run([p],[p]));});
+test('an explicit reviewed catalog formula alias resolves only the exact source page, category, and volume',()=>{
+  const id='listed:fb6b5441dc58f8d59e7654be',p=retail.find(row=>row.id===id),s=sources[id];
+  const target=expansion.products.find(row=>row.id===s.formulaLookupId);
+  const result=run([p],[target],[],{[id]:s});
+  assert.deepEqual(result.rows.map(row=>row.status),['ready']);
+  assert.equal(result.ready[0].formulaLookupId,target.id);
+  for(const changedTarget of [{...target,volume:'999ml'},{...target,category:'serum'},{...target,officialUrl:'https://example.com/product/1/'}]){
+    const held=run([p],[changedTarget],[],{[id]:s});
+    assert.notEqual(held.rows[0].status,'ready');
+    assert.equal(held.ready.length,0);
+  }
+});
 test('duplicate and unsafe sources fail closed',()=>{const p=seed[0];assert.equal(run([p],[],[],{...sources,'listed:aaaaaaaaaaaaaaaaaaaaaaaa':sources[p.id]}).ready.length,0);assert.equal(run([p],[],[],{[p.id]:{...sources[p.id],officialUrl:'http://example.com'}}).ready.length,0);});
 test('repeat is deterministic without input mutation',()=>{const before=JSON.stringify(seed);assert.deepEqual(run(),run());assert.equal(JSON.stringify(seed),before);});
 
@@ -57,4 +69,29 @@ test('mixed-volume SVR promotion remains held until the selected domestic SKU is
   const result=run(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])]);
   assert.equal(result.rows.find(row=>row.id===id)?.status,'exact_volume_needs_review');
   assert.equal(result.ready.some(row=>row.id===id),false);
+});
+
+test('reviewed VT listed formulas enter qualification under stable listed IDs without recommendation approval',async()=>{
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const qualificationListings=require('../src/utils/qualificationListings.js');
+  const formulas=require('../src/data/verifiedRoutineFormulas.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const ids=[
+    'listed:d84db7c04be7db1a8e42a267',
+    'listed:f1d7dc2f05c6e31fb83f0080',
+    'listed:fb6b5441dc58f8d59e7654be',
+    'listed:9b218edd9dd18b87c656084e',
+    'listed:cae67a67a71e6af10da626bb',
+  ];
+  const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
+  for(const id of ids){
+    const row=results.find(candidate=>candidate.lookupId===id);
+    assert.ok(row?.formulaHash);
+    assert.equal(row.status,'hold');
+    assert.equal(row.gaps.includes('missing_listing_or_formula'),false);
+    assert.equal(row.gaps.includes('formula_identity_mismatch'),false);
+    assert.equal(row.draft,undefined);
+    assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
+  }
 });
