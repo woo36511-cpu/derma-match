@@ -11113,5 +11113,77 @@
       "nextAction": "Regression-test title-volume fallback on reviewed retailer records and reject ambiguous/contradictory volumes; use real source evidence before enabling any route."
     },
     "changes": "Audit only. Previous correction CI collect and persist completed; no new image or operational display verified. No code, photo map, product identity, recommendation, merge or deploy changes."
+  },
+  "photoPublicationVerification20261211_04": {
+    "checkedAt": "2026-12-11T04:24:05+09:00",
+    "runId": 48615441472,
+    "validatedCommit": "2c6dc5fbd752cff23f99eb262e0652739283f661",
+    "checkpointBlob": "708b82313dcc90c7883f4076d4dcfdac324e7f45",
+    "persistCommit": "a24cc90d67d41d7b2ec235ec21ac34392e8e4e08",
+    "runMetrics": {
+      "effectiveRows": 8535,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "publicationCandidates": 409,
+      "readyCount": 1,
+      "approvalCount": 53,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "checkpointPersisted": true,
+      "mainPhotoCount": 507,
+      "registeredRetailerRoutes": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 249,
+        "unknown": 2097
+      },
+      "excludedNonSingleListingRows": 877
+    },
+    "records": {
+      "listed:ccbd503e6dc86e1b28aa7501": {
+        "name": "미구하라 데일리 애플 버블 폼 오리진",
+        "volume": "200ml",
+        "sourcePage": "https://www.miguhara.com/product/detail.html?product_no=289",
+        "image": "https://www.miguhara.com/web/product/big/202405/b743167d4513293c1790c7161fdb14c9.png",
+        "existingSha256": "5fe8410cb33e10794888d50877507db9167b11f49a8f89507d10f9b52bfc10a0",
+        "status": "reference_identity_confirmed_visual_unverified",
+        "evidence": "Public official product page text confirms exact name and 200ml; recent mobile listing shows reviews dated December 2 and sold-out marker. Direct original image web preview inaccessible, not a demonstrated broken image. Existing collector hash retained, no new approval or automated access inference.",
+        "nextAction": "Use permitted visual review of previously collected exact candidate; no duplicate binary collection."
+      },
+      "listed:0387272ad9f4eead526becf4": {
+        "name": "서브라임 스킨 프로 스킨 배리어 클렌저 100ml",
+        "sourcePage": "https://comfortzone.kr/product/서브라임-스킨-프로-스킨-배리어-클렌저-100ml/31/category/46/display/1/",
+        "image": "https://ecimg.cafe24img.com/pg2520b03905489046/comzonekr/web/product/big/20261203/b4538215258fbc3d0cc29e984988a5de.png",
+        "existingSha256": "a6d24dea356271d3060c4cce90f70c7f7b67fad97a6c5a271620d56a92102a56",
+        "status": "visual_unverified",
+        "evidence": "Direct original image web preview inaccessible; prior hash preserved. No visual or publication approval.",
+        "nextAction": "Review permitted exact image via browser or existing artifact; avoid duplicate binary collection."
+      }
+    },
+    "publicationDiagnostic": {
+      "readyId": "listed:136270e28249869446e032a5",
+      "publicationPerformed": false,
+      "pr470Mergeable": false,
+      "productionBrowserVerification": "unverified",
+      "mainPhotoCount": 507,
+      "mainUsesOwnReviewedEvaluator": true,
+      "pinnedEvidenceScript": "scripts/pin-publication-photo-evidence.sh",
+      "mainVercelGitDeployment": false,
+      "mainPublicationCron": "15 1,7,13,19 * * *"
+    },
+    "scheduleDiagnostic": {
+      "latestObservedScheduleRun": 48470901235,
+      "latestRecoveryRun": 48626630560,
+      "recoveryResult": "Recent or active collection; no recovery needed.",
+      "latestCollectionRun": 48615441472,
+      "notes": "Hourly schedule recovery currently suppresses dispatch after recent successful collection; no duplicate run initiated."
+    },
+    "remainingIssue": "No fresh/retry-ready candidate despite route gap. 877 excluded non-single listing rows are not necessarily missing-photo rows; do not equate them. 2097 existing photo health unknown is not a broken-photo count. Source-scope evaluation discrepancy remains between main and pilot. No publication or product data changes."
   }
 }
