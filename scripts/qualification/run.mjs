@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { createRequire } from 'node:module';
 import { evaluateBatch,fingerprint } from './evaluate.mjs';
 import { holisticReview } from './holisticReview.mjs';
+import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import { qualificationListings } from './qualificationListings.mjs';
 const root=resolve(process.argv[2]??'.');
 const read=async path=>JSON.parse(await readFile(resolve(root,path),'utf8'));
@@ -19,11 +20,11 @@ const index=new Map(listings.products.map(x=>[x.id,x]));
 const reviewTasks=results.filter(x=>x.status==='hold'&&x.formulaHash&&formulas[x.lookupId]?.category!=='sunscreen'&&!approvals.some(p=>p.lookupId===x.lookupId)).map(x=>{
  const f=formulas[x.lookupId],e=evidenceById[x.lookupId],hash=fingerprint(f),p=index.get(x.lookupId);
  const get=k=>{const fact=e?.facts?.[k];return e?.lookupId===x.lookupId&&e.formulaHash===hash&&fact?.sourceUrl===f.sourceUrl&&fact.sourceType==='official_domestic_product_page'&&fact.verification==='reviewed'&&typeof fact.quote==='string'&&fact.quote.trim()?fact:null};
- const r=holisticReview({lookupId:x.lookupId,listing:p,formula:f,hash,evidence:e,get});
+ const r=holisticReview({lookupId:x.lookupId,listing:p,formula:f,hash,evidence:e,get,functionalReviewRecord:functionalRecords[x.lookupId]});
  return {lookupId:x.lookupId,name:f.name,category:f.category,sourceUrl:f.sourceUrl,formulaHash:hash,gaps:r.gaps,officialEvidenceFields:Object.keys(r.facts??{}),searchHints:Object.fromEntries(['officialTarget','officialSkinType','officialClaim','descriptiveTexture','officialFormat','officialCaution','officialCautionQuote'].filter(k=>typeof e?.observations?.[k]==='string').map(k=>[k,e.observations[k]]))};
 });
 const holisticQueue=['cleanser','toner','serum','moisturizer'].map(category=>{
- const rows=reviewTasks.filter(x=>x.category===category),deferred=rows.filter(x=>x.gaps.some(g=>['separate_special_use_review','individual_caution_review','source_conflict_review'].includes(g)));
+ const rows=reviewTasks.filter(x=>x.category===category),deferred=rows.filter(x=>x.gaps.some(g=>['separate_special_use_review','individual_caution_review','source_conflict_review','functional_source_conflict_review','functional_identity_review_pending'].includes(g)));
  const pending=rows.filter(x=>!deferred.includes(x)).sort((a,b)=>a.gaps.length-b.gaps.length||a.lookupId.localeCompare(b.lookupId));
  return {category,pending:pending.length,deferred:deferred.length,next:pending.slice(0,20),deferredReview:deferred};
 });
