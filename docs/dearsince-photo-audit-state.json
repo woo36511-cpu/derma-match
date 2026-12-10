@@ -11265,5 +11265,97 @@
       "recoveryResult": "Recent or active collection; no recovery needed."
     },
     "changes": "Audit only; no new visual approvals, no code or photo map changes, no merge or independent deployment."
+  },
+  "photoPublicationVerification20261211_07": {
+    "checkedAt": "2026-12-11T07:20:32+09:00",
+    "mainHead": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "photoBranchHead": "c05807f93cd10ee2cd4b2adcd0bc312027e06941",
+    "checkpointSha": "37aa357b47b6314e71b4e1c4d8e5213fd96d0102",
+    "mainPhotoMapSha": "3fb7dcdad3fdfd4a3afb5a63b629c907a8593632",
+    "latestCollection": {
+      "runId": 48652747507,
+      "event": "workflow_dispatch",
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "c05807f93cd10ee2cd4b2adcd0bc312027e06941",
+      "pythonTests": 87,
+      "appTests": 24,
+      "effectiveRows": 8544,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3545,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReady": 0,
+      "retryReady": 0,
+      "technicalHold": 142,
+      "checkpointReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "unreviewedCandidates": 356,
+      "reviewQueueCount": 408,
+      "readyCount": 1,
+      "existingPhotoAuditChecked": 20,
+      "existingPhotoHealth": {
+        "healthy": 249,
+        "unknown": 2137
+      },
+      "publicationPerformed": false
+    },
+    "schedule": {
+      "pr529Merged": true,
+      "cron": "20 * * * *",
+      "latestScheduledCollectionRun": 48633896859,
+      "latestRecoveryRun": 48658574090,
+      "recoveryActualLog": "Recent or active collection; no recovery needed.",
+      "sixHourWorkflowActive": true,
+      "latestScheduledPublicationRun": 48469824891,
+      "startedAt": "2026-12-10T13:09:33+09:00",
+      "commit": "3fadcd6e",
+      "previousReadyCount": 12,
+      "previousPhotoOnlyFallback": "success",
+      "newerScheduledPublicationRunFound": false,
+      "publicationScheduleGap": "No later scheduled publication in latest 100 scheduled runs; manual dispatch query latest 100 also showed no newer publication. No extra dispatch or deploy performed."
+    },
+    "mainMapCount": 507,
+    "readyProduct": {
+      "id": "listed:136270e28249869446e032a5",
+      "name": "아이소이 브라이트닝 카밍 스팟 세럼 35ml 리필 기획",
+      "status": "branch dry run ready, absent from current main photo map (not live verified)",
+      "reuseStatus": "unverified",
+      "sourcePage": "https://www.glowpick.com/products/187588"
+    },
+    "pilot": {
+      "reviewed": 16,
+      "priorVisualMatches": 14,
+      "remaining": [
+        {
+          "id": "listed:cfcbb74bd13c2020de4e5194",
+          "status": "existing retailer page reconfirmed; same two previously recorded thumbnail URLs, no new visual or access evidence",
+          "source": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000154644"
+        },
+        {
+          "id": "listed:4f8b144d072ad8fe989e6301",
+          "status": "official limited edition confirmed; no new alternative image verified",
+          "source": "https://www.rataplan.co.kr/product/detail.html?cate_no=1&display_group=5&product_no=408"
+        }
+      ]
+    },
+    "mainEvaluatorComparison": {
+      "mainPrepareSha": "ae3f47dbfbfb3a1aebd3d8a7a74ce9b9289f13dd",
+      "mainStageSha": "0a7c2f286f49ac6642c9d72c88fff64b4567952d",
+      "branchStageSha": "54aa16eacf379f9d555e49660c3c64c7ae49b33e",
+      "finding": "Main prepare still treats brand source restriction as blanket restriction, and main stage rejects directly reviewed alternate on different page where prior candidate exists. Branch supports unrestricted direct alternate, and separately permitted alternative for explicitly restricted source. This is code inspection, not measured current-product false rejection count. For ISOI no checkpoint row or brand policy was found; no evidence that this mismatch is the cause of its current nonpublication.",
+      "actualMainReplay": "not run this round"
+    },
+    "pr470": {
+      "open": true,
+      "draft": true,
+      "mergeable": false
+    },
+    "newVisualApprovals": 0,
+    "newPhotoCandidates": 0,
+    "productionBrowser": "unverified",
+    "writes": "audit record only; no product IDs, recommendation logic, code, main, deployment or schedule changed"
   }
 }
