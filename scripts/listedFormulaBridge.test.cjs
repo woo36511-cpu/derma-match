@@ -10,8 +10,19 @@ const seed=Object.keys(sources).map(id=>retail.find(p=>p.id===id));
 const run=(r=seed,l=[],d=[],s=sources,scope=scopeCheck)=>buildListedBridge(r,l,d,s,scope);
 test('real retail rows preserve IDs; all rows enter inventory',()=>{
   const r=run(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])]);
+  const expectedIdentityHolds=new Set([
+    'listed:689eb65cb531bb63d20c3bdb',
+    'listed:246431013004ed71df61826f',
+  ]);
   assert.equal(r.rows.length,retail.length);
   for(const p of seed){
+    const row=r.rows.find(x=>x.id===p.id);
+    assert.ok(row);
+    if(expectedIdentityHolds.has(p.id)){
+      assert.equal(row.status,'identity_overlap_needs_review');
+      assert.equal(r.ready.some(x=>x.id===p.id),false);
+      continue;
+    }
     const q=r.ready.find(x=>x.id===p.id);
     assert.ok(q);
     assert.equal(q.listingUrl,p.listingUrl);
