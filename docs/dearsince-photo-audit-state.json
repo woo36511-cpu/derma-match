@@ -10994,5 +10994,68 @@
       "Browser connector requires originating browser context; live search and recommendation image rendering remains unverified.",
       "No new technical approval, no branch code change, no main merge or deploy; PR #470 remains mergeable=false."
     ]
+  },
+  "photoPublicationVerification20261211_00": {
+    "checkedAt": "2026-12-11T00:15:48+09:00",
+    "runId": 48572487748,
+    "mainPhotoCount": 507,
+    "checkpointBlob": "a5ac0150125f8c4361bc7ead2880ac57208b400b",
+    "runMetrics": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "publicationCandidates": 409,
+      "readyCount": 1,
+      "approvalCount": 53,
+      "technicalHold": 142,
+      "pythonTestsPassed": 86,
+      "appTestsPassed": 24
+    },
+    "records": {
+      "listed:b135e67488e399b15899c03c": {
+        "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+        "volume": "30ml",
+        "sourcePage": "https://www.fation.co.kr/product/detail.html?product_no=857",
+        "observedSourcePage": "https://www.fation.co.kr/product/%ED%8C%8C%ED%8B%B0%EC%98%A8-%EB%85%B8%EC%8A%A4%EC%B9%B4%EB%82%98%EC%9D%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EB%AA%A8%EA%B3%B5%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-30ml/857/category/1/display/17/",
+        "image": "https://www.fation.co.kr/web/product/small/202408/6da90880cbf1c53ccf4abc97fbd40ec6.png",
+        "visualStatus": "Actual linked image rendered in web inspection: white bottle with purple dropper collar, FATION NOSCA9 PORE ENHANCING SERUM, 30 ml printed on label, no person, inserted advertisement or other product. Offer includes 5ml cream but the displayed image shows only the target serum. Product notice confirms 30ml.",
+        "rightsStatus": "prior_permission_needed_for_commercial_reuse",
+        "rightsEvidence": "https://www.fation.co.kr/member/agreement.html Article 22(2): prior consent for members' commercial reuse or third-party use of company-owned material.",
+        "status": "reference_only",
+        "publicationAllowed": false,
+        "robotsStatus": "unverified: robots.txt retrieval failed; no automated route authorized",
+        "sha256": null,
+        "nextAction": "Find separately permitted matching image; no repeat fetch of identical reference merely to count success."
+      },
+      "listed:8f0fe71f510aea63f4bbb5": {
+        "name": "보나쥬르 유자 비타 스킨 부스터",
+        "volume": "100ml",
+        "sourcePage": "https://www.bonajour.com/product/detail.html?product_no=766",
+        "status": "page_access_unverified",
+        "nextAction": "Review other permitted public source without bypassing access restrictions."
+      },
+      "listed:ba4f8a54bb821b1c3a0a917d": {
+        "name": "로지컬리스킨 A.C 타겟 크림",
+        "volume": "30ml",
+        "status": "page_access_unverified",
+        "sourcePage": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC-%EC%A2%81%EC%8C%80%EC%8A%A4%ED%8C%9F%ED%81%AC%EB%A6%BC/52/category/46/display/1/",
+        "nextAction": "Review permitted alternative source."
+      }
+    },
+    "restrictionScopeDiagnostic": {
+      "mainEvaluatorBlob": "ae3f47dbfbfb3a1aebd3d8a7a74ce9b9289f13dd",
+      "branchEvaluatorBlob": "a7b373ea2186ddc461c518ee6002a229decef466",
+      "brandsWithExplicitPolicyRestrictions": 47,
+      "rawReviewRequiredCandidatesInRestrictedBrands": 311,
+      "affectedCandidateBrands": 31,
+      "confirmedWronglyBlockedCount": null,
+      "notes": "Main production evaluator consumes pinned photo-branch policy but applies brand-level restriction globally. Branch has scoped alternate logic, but uses separate retailer registration and disjoint host checks; no automatic approvals inferred. Raw count includes candidates potentially already published or correctly restricted."
+    },
+    "productionBrowserVerification": "unverified",
+    "changes": "Audit evidence only. No photo map, publication, approval or schedule changes."
   }
 }
