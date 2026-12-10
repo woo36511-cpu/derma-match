@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:16:08.909Z",
-  "baseCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+  "updatedAt": "2026-12-10T09:51:24.379Z",
+  "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "소티스",
+  "nextBrandKey": "수이사이",
   "counts": {
     "queue": 475,
-    "brandsChecked": 235,
+    "brandsChecked": 236,
     "brandsFullyCovered": 9,
-    "newCandidates": 0,
-    "pendingPublication": 11
+    "newCandidates": 2,
+    "pendingPublication": 0
   },
   "brands": {
     "비오투름": {
@@ -2508,36 +2508,12 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-08",
-        "reconfirmedAt": "2026-12-08T11:47:21.000Z",
-        "url": "https://www.bioturm.co.kr/category/face-care/119/",
-        "observedRows": 5,
+        "checkedAt": "2026-12-10T09:51:24.379Z",
+        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
-        "sourceProductIds": [
-          "950",
-          "951",
-          "793",
-          "797",
-          "957"
-        ],
-        "lookupIds": [
-          "lookup:bioturm:950",
-          "lookup:bioturm:951",
-          "listed:d32e6c6c75899def33124d8c",
-          "listed:26a417f7e89af509fb469061",
-          "lookup:bioturm:957"
-        ],
-        "newConfirmedMissing": 0,
-        "status": "same_five_matched_current_catalog",
-        "cleanserRecheck": {
-          "url": "https://www.bioturm.co.kr/product/list.html?cate_no=116",
-          "lastPage": 1,
-          "listed": 2,
-          "existingIds": [
-            "lookup:bioturm:291",
-            "lookup:bioturm:992"
-          ]
-        }
+        "productsObserved": 5,
+        "newCandidates": 0,
+        "status": "official_range_rechecked_independent_retail_still_unconfirmed"
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -56927,10 +56903,109 @@
         }
       ],
       "unconfirmed": []
+    },
+    "소티스": {
+      "brand": "소티스",
+      "aliases": [
+        "SOTHYS"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-10",
+      "categories": {
+        "cleanser": "클렌징+로션 1쪽. SKU 21 홈케어 200ml와 기존 500ml SKU 201 구분.",
+        "toner": "클렌징+로션 1쪽. 로션 항목은 상품 상세 용도로 토너 여부 대조. 추가 전문가용·용량 변형은 별도 대기.",
+        "serum": "세럼+앰플 1쪽. SKU 240 홈케어 200ml 확인. 세트·눈가용 제외.",
+        "moisturizer": "크림 1쪽. 전문가용·홈케어 용량 변형과 사용기한 임박 판매 행은 동일품 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://aespia.co.kr/product/list.html?cate_no=174",
+          "scope": "클렌징+로션",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 17
+        },
+        {
+          "url": "https://aespia.co.kr/product/list.html?cate_no=175",
+          "scope": "세럼+앰플",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 18
+        },
+        {
+          "url": "https://aespia.co.kr/product/list.html?cate_no=176",
+          "scope": "크림",
+          "status": "last_visible_page_checked",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 19
+        },
+        {
+          "url": "https://aespia.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "brand": "소티스",
+          "brandAlias": "SOTHYS",
+          "name": "소티스 컴포트 클렌징 밀크",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "21",
+          "listingUrl": "https://aespia.co.kr/product/%EC%BB%B4%ED%8F%AC%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC/21/category/174/display/1/",
+          "image": "https://aespia.co.kr/web/product/big/202102/2f5a4c48c8427a3b63c96243800f4704.jpg",
+          "id": "listed:523de79aa4dc87eedd1f2f52",
+          "sourceUrl": "https://aespia.co.kr/product/%EC%BB%B4%ED%8F%AC%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC/21/category/174/display/1/",
+          "checkedAt": "2026-12-10",
+          "domesticDiscontinued": "not_indicated_in_official_detail",
+          "status": "pr_ci_pending",
+          "pr": 787
+        },
+        {
+          "brand": "소티스",
+          "brandAlias": "SOTHYS",
+          "name": "소티스 일루미네이팅 에센스",
+          "category": "serum",
+          "volume": "200ml",
+          "sourceProductId": "240",
+          "listingUrl": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%EC%97%90%EC%84%BC%EC%8A%A4/240/category/175/display/1/",
+          "image": "https://aespia.co.kr/web/product/big/202603/cf95c7f8cf0b3cefbf1a9f6e34a920b0.jpg",
+          "id": "listed:f34e06e4a78ec797da950f78",
+          "sourceUrl": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%EC%97%90%EC%84%BC%EC%8A%A4/240/category/175/display/1/",
+          "checkedAt": "2026-12-10",
+          "domesticDiscontinued": "not_indicated_in_official_detail",
+          "status": "pr_ci_pending",
+          "pr": 787
+        }
+      ],
+      "unconfirmed": [
+        {
+          "name": "비탈리떼 클렌징 밀크 500ml",
+          "category": "cleanser",
+          "sourceProductId": "208",
+          "sourceUrl": "https://aespia.co.kr/product/detail.html?product_no=208",
+          "status": "professional_volume_version_match_pending",
+          "note": "공식 상세에서 전문가용 500ml. 기존 SKU 20과 동일품·용량 여부 추가 확인."
+        },
+        {
+          "scope": "독립 판매처와 공식 시리즈별 추가 범위",
+          "status": "unconfirmed"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-08T20:16:08.909Z",
+    "checkedAt": "2026-12-10T09:51:24.379Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
@@ -56941,8 +57016,8 @@
     "newPrHead": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
     "newPrStatus": "merged_main_ci_success",
     "newlySubmitted": true,
-    "latestReadyProductionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-    "latestReadyProductionAt": "2026-12-08T15:14:12.259Z",
+    "latestReadyProductionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+    "latestReadyProductionAt": "2026-12-10T09:46:01.729Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -56956,10 +57031,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+    "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
     "productionVerifiedAt": "2026-12-08T08:50:19.000Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8519,
+    "productionCatalogCount": 8530,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -56974,27 +57049,29 @@
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+    "productionDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
     "latestProductionRequest": {
-      "status": "ready_alias_verified_ui_not_rechecked_this_round",
-      "requestedAt": "2026-12-08T15:13:36.349Z",
-      "createdAt": "2026-12-08T15:13:36.349Z",
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-10T09:45:09.000Z",
+      "createdAt": "2026-12-10T09:45:20.085Z",
+      "sha": "57228598ae91c54feeef77818ea049a8123bb372",
+      "deploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "slotStartedAt": "2026-12-10T07:15:00.000Z",
       "target": "production",
-      "sha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "deploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
       "deploymentCreated": true,
-      "slotStartedAt": "2026-12-08T13:15:00.000Z",
-      "nextEligibleAt": "2026-12-08T21:13:36.349Z",
+      "previousReadySha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "readyAt": "2026-12-10T09:46:01.729Z",
       "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-08T18:18:09.154Z",
-      "createdByThisRound": false,
-      "productionSearchVerifiedThisRun": 0
+      "checkedAt": "2026-12-10T09:51:24.379Z",
+      "mainWorkflowRunId": 48508196382,
+      "productionSearchVerifiedThisRun": 1,
+      "nextEligibleAt": "2026-12-10T15:45:20.085Z"
     },
-    "nextProductionEligibleAt": "2026-12-08T21:13:36.349Z",
+    "nextProductionEligibleAt": "2026-12-10T15:45:20.085Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
-    "aliasCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-    "aliasCheckedAt": "2026-12-08T18:18:09.154Z",
+    "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+    "aliasCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+    "aliasCheckedAt": "2026-12-10T09:51:24.379Z",
     "workflowRunId": 47537472528,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -57504,7 +57581,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-08T20:16:08.909Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 1,
     "searchMergeMainWorkflow": {
       "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
       "runId": 48023026215,
@@ -57519,7 +57596,7 @@
       "pendingRetailIds": 11,
       "checkedAt": "2026-12-08T20:16:08.909Z"
     },
-    "requestCreatedThisBatch": false,
+    "requestCreatedThisBatch": true,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-08T20:16:08.909Z",
       "operatingBaseline": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
@@ -57546,19 +57623,21 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T20:16:08.909Z",
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-10T09:45:09.000Z",
+      "createdAt": "2026-12-10T09:45:20.085Z",
+      "sha": "57228598ae91c54feeef77818ea049a8123bb372",
+      "deploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "slotStartedAt": "2026-12-10T07:15:00.000Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "readyAt": "2026-12-10T09:46:01.729Z",
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
-      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "latestMain": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "verifiedCandidate": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "verifiedCandidateWorkflowRunId": 48145257639,
-      "lastProductionRequestAt": "2026-12-08T15:13:36.349Z",
-      "slotStartedAt": "2026-12-08T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-08T21:13:36.349Z",
-      "requestCreatedThisBatch": false,
-      "pendingRetailIds": 11
+      "checkedAt": "2026-12-10T09:51:24.379Z",
+      "mainWorkflowRunId": 48508196382,
+      "productionSearchVerifiedThisRun": 1,
+      "nextEligibleAt": "2026-12-10T15:45:20.085Z"
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -57745,7 +57824,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 0,
+    "currentRoundProductionSearchVerified": 1,
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "minimum_six_hour_interval_until_2026-12-08T06:50:51.492Z_and_pr_729_ci_in_progress",
     "mainExactLookupVerified": 4,
@@ -57758,7 +57837,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 8,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -57768,36 +57847,32 @@
       "deploymentRequestCreated": false
     },
     "latestProductionUiVerification": {
-      "verifiedAt": "2026-12-08T18:51:59.487Z",
+      "verifiedAt": "2026-12-10T09:51:24.379Z",
+      "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
       "url": "https://dearsince.vercel.app/",
-      "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
-      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "representativeFormulaUi": {
-        "id": "listed:47ae9d8b79bf3f5a9d25ead2",
-        "name": "보호 하이퍼 딥 클렌징 젤 150ml",
-        "label": "국내 전성분 확인됨",
-        "addButtonVisible": true
+      "siteSearchCatalogCount": 8530,
+      "allProductsVerified": false,
+      "representativeSearch": {
+        "id": "listed:8372030c388d8aefecf0422e",
+        "name": "셀퓨전씨 파하 엔자임 그레뉼 필스 파우더 60g",
+        "status": "search_and_add_button_visible"
       },
-      "observedSearchScopeLabels": [
-        {
-          "id": "lookup:cellfusionc:567",
-          "label": "세럼·앰플·에센스"
-        },
-        {
-          "id": "listed:3b54f49300a0763953e6a296",
-          "label": "로션·크림"
-        }
-      ],
-      "actualSearches": 3,
-      "freshRegistrationSampleCount": 0,
-      "siteSearchCatalogCount": 8519,
-      "allProductsVerified": false
+      "representativeFormulaUi": {
+        "id": "listed:421d73083e88512c33a7e4fd",
+        "status": "국내 전성분 확인됨"
+      },
+      "representativePhotoUi": {
+        "id": "lookup:sidmool:219",
+        "name": "시드물 민중기 EGF 앰플 11ml",
+        "status": "product_photo_and_source_visible"
+      }
     },
     "searchRegistrationPending": {
       "pr": 761,
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
       "head": "46b6d215c77d716f680cea530864d722dd16596f",
-      "status": "merged_main_pending_production",
+      "status": "deployed_alias_verified_representative_ui_only",
       "mergeCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
       "mainWorkflowRunId": 48145257639,
       "lookupIds": [
@@ -57812,7 +57887,9 @@
       ],
       "targetedTestsPassed": 101,
       "fullRegression": "success",
-      "build": "success"
+      "build": "success",
+      "deployedCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+      "sampleLookupId": "listed:8372030c388d8aefecf0422e"
     }
   },
   "queueExclusions": {
@@ -57821,65 +57898,64 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "소본"
+      "소티스"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 0,
-    "mainSearchRegistered": 8,
-    "productionSearchVerified": 0,
-    "productionNewSearchRegistrationsVerified": 0,
-    "pendingValidation": [],
-    "pendingProduction": [
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 2,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 1,
+    "productionNewSearchRegistrationsVerified": 1,
+    "pendingValidation": [
       {
-        "pr": 761,
-        "mergeCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+        "pr": 786,
+        "head": "f965df7c64b217c32af7bd71461bd6bcde815f67",
+        "type": "classification",
+        "status": "ci_pending"
+      },
+      {
+        "pr": 787,
+        "head": "e9ddc5fd1e94c84811c1ca4f6ea75fcf9ccc3f2b",
+        "type": "search",
+        "status": "ci_pending",
         "lookupIds": [
-          "listed:8372030c388d8aefecf0422e",
-          "listed:def0cbeeec675ad8d5b06b00",
-          "listed:5420aa9f3486858ba26abe32",
-          "listed:241df81493bf9b7ee4428d88",
-          "listed:8a4b55cbeb9694da751c5e80",
-          "listed:e540f0ccfa44f39aef918f80",
-          "listed:f2911f03a10ff39c403c2dd8",
-          "listed:0cb9cde55bff44fc78e1b5c3"
-        ],
-        "status": "merged_main_pending_production"
+          "listed:523de79aa4dc87eedd1f2f52",
+          "listed:f34e06e4a78ec797da950f78"
+        ]
       }
     ],
-    "nextBrandKey": "소티스",
+    "pendingProduction": [],
+    "nextBrandKey": "수이사이",
     "blockedSources": [],
-    "unconfirmedSources": [],
+    "unconfirmedSources": [
+      "소티스 사이트맵·시리즈별 추가 범위·독립 판매처",
+      "비오투름 독립 판매처"
+    ],
     "deployment": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-08T20:16:08.909Z",
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-10T09:45:09.000Z",
+      "createdAt": "2026-12-10T09:45:20.085Z",
+      "sha": "57228598ae91c54feeef77818ea049a8123bb372",
+      "deploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "slotStartedAt": "2026-12-10T07:15:00.000Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "readyAt": "2026-12-10T09:46:01.729Z",
       "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
-      "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "latestMain": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "verifiedCandidate": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "verifiedCandidateWorkflowRunId": 48145257639,
-      "lastProductionRequestAt": "2026-12-08T15:13:36.349Z",
-      "slotStartedAt": "2026-12-08T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-08T21:13:36.349Z",
-      "requestCreatedThisBatch": false,
-      "pendingRetailIds": 11
+      "checkedAt": "2026-12-10T09:51:24.379Z",
+      "mainWorkflowRunId": 48508196382,
+      "productionSearchVerifiedThisRun": 1,
+      "nextEligibleAt": "2026-12-10T15:45:20.085Z"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "brandsChecked": 235,
+      "mainCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+      "brandsChecked": 236,
       "brandsFullyCovered": 9,
-      "method": "소본 국내 공식몰 PRODUCT 전체 1쪽의 실제 마지막 페이지와 공식 상세·기존 올리브영 등록 상세를 대조. 대상 본품 1개가 기존 ID와 일치하여 신규 누락 없음."
-    },
-    "validatedMerged": [
-      {
-        "pr": 761,
-        "head": "46b6d215c77d716f680cea530864d722dd16596f",
-        "mergeCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-        "mainWorkflowRunId": 48145257639,
-        "registration": "eight_search_rows_merged_main_verified"
-      }
-    ]
+      "method": "기존 정규화 대기열에서 소티스 재개 및 비오투름 Face Care 재확인. 소티스는 일부 확인으로 기록."
+    }
   },
   "formulaReviewHandoffs": [
     {
@@ -57909,7 +57985,93 @@
         "listed:3b54f49300a0763953e6a296"
       ],
       "repeatNoticeKey": "existing_centesol_ointment_moisturizer_filter",
-      "disposition": "관련 공식 품목 분류를 대조하고 기존 저장 ID를 보존하는 검색 분류 개선 대상으로 기록"
-    }
+      "disposition": "관련 공식 품목 분류를 대조하고 기존 저장 ID를 보존하는 검색 분류 개선 대상으로 기록",
+      "latestReproduction": {
+        "checkedAt": "2026-12-10T09:51:24.379Z",
+        "status": "reproduced_in_previous_production_fix_in_ci",
+        "previousProductionSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+        "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+        "fixPr": 786,
+        "fixHead": "f965df7c64b217c32af7bd71461bd6bcde815f67",
+        "sunscreen": [
+          {
+            "id": "lookup:cellfusionc:567",
+            "from": "serum",
+            "to": "sunscreen",
+            "sourceUrl": "https://www.cellfusionc.co.kr/surl/P/567",
+            "oldProductionObserved": true
+          },
+          {
+            "id": "lookup:cellfusionc:636",
+            "from": "serum",
+            "to": "sunscreen",
+            "sourceUrl": "https://m.cellfusionc.co.kr/product/detail.html?cate_no=92&display_group=1&product_no=636",
+            "mainObserved": true
+          }
+        ],
+        "regulated": [
+          {
+            "id": "listed:86f1f719270bec78aa2be9da",
+            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261549",
+            "scope": "quasi_drug",
+            "oldProductionObserved": true,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:60a0826d2f56a2daea0d8c3e",
+            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000249734",
+            "scope": "quasi_drug",
+            "oldProductionObserved": true,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:c666de3fba6f58657eb4b90c",
+            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000256757",
+            "scope": "quasi_drug",
+            "oldProductionObserved": true,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:3b54f49300a0763953e6a296",
+            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000119839",
+            "scope": "quasi_drug",
+            "oldProductionObserved": true,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:cb3a24c22b1109a0fe9aba2f",
+            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000249659",
+            "scope": "medical_device",
+            "oldProductionObserved": false,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:3c514edc37fa2f05d67357e4",
+            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267922",
+            "scope": "medical_device",
+            "oldProductionObserved": false,
+            "keepSavedLookup": true
+          }
+        ],
+        "collectorCause": "공식 수집기에서 ‘썬 세럼’ 표기가 빠져 일반 세럼으로 분류. 수집 회귀 포함.",
+        "sourceCheck": "공식몰 자외선차단 기능성 고시와 국내 판매처 규제 품목 표시를 대조."
+      }
+    },
+    "cellfusioncSunscreenCategory": [
+      {
+        "id": "lookup:cellfusionc:567",
+        "from": "serum",
+        "to": "sunscreen",
+        "sourceUrl": "https://www.cellfusionc.co.kr/surl/P/567",
+        "oldProductionObserved": true
+      },
+      {
+        "id": "lookup:cellfusionc:636",
+        "from": "serum",
+        "to": "sunscreen",
+        "sourceUrl": "https://m.cellfusionc.co.kr/product/detail.html?cate_no=92&display_group=1&product_no=636",
+        "mainObserved": true
+      }
+    ]
   }
 }
