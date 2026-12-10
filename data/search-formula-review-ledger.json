@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T15:02:10.000Z",
-  "catalogCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+  "updatedAt": "2026-12-10T19:40:06.321Z",
+  "catalogCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
   "previousVerifiedFormulaRecords": 370,
-  "lastCheckedLookupId": "listed:246431013004ed71df61826f",
+  "lastCheckedLookupId": "listed:cae67a67a71e6af10da626bb",
   "nextLookupIds": [
-    "listed:d84db7c04be7db1a8e42a267",
-    "listed:f1d7dc2f05c6e31fb83f0080",
-    "listed:fb6b5441dc58f8d59e7654be",
-    "listed:9b218edd9dd18b87c656084e",
-    "listed:cae67a67a71e6af10da626bb"
+    "listed:3a01fb4d194fe341814b911a",
+    "listed:3ec22e8b5c561a158900d497",
+    "listed:ce3d2b51b270840093a00a73",
+    "listed:7c529294f229101dc2c763bc",
+    "listed:4997ad79e8290b790d5a5968"
   ],
   "deferredLookupIds": [
     {
@@ -26488,89 +26488,84 @@
     }
   ],
   "counts": {
-    "searchEligible": 8452,
-    "verifiedInMain": 381,
-    "pendingInMain": 8071,
+    "searchEligible": 8462,
+    "verifiedInMain": 386,
+    "pendingInMain": 8076,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+  "catalogCountCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
   "lastBatch": {
-    "newVerified": 2,
+    "newVerified": 5,
     "newVerifiedLedgerOnly": 0,
-    "newBridgeConfirmedPendingPublication": 2,
-    "reused": 0,
-    "unverified": 3,
+    "newBridgeConfirmedPendingPublication": 0,
+    "reused": 2,
+    "unverified": 0,
     "lookupIds": [
-      "listed:d0621abb9545ae3cd4829758",
-      "listed:f664954fef03fbf7e0ef58ec",
-      "listed:689eb65cb531bb63d20c3bdb",
-      "listed:1e66621dba1ec620f7fe8f94",
-      "listed:246431013004ed71df61826f"
-    ],
-    "unconfirmedLookupIds": [
-      "listed:d0621abb9545ae3cd4829758",
-      "listed:689eb65cb531bb63d20c3bdb",
-      "listed:246431013004ed71df61826f"
-    ],
-    "unconfirmedReasons": {
-      "listed:d0621abb9545ae3cd4829758": {
-        "status": "unverified_set_identity",
-        "reason": "포켓몬 리들샷 100 50ml 세트는 세트·증정 구성과 단품 처방의 동일성을 listed ID 하나로 확정할 수 없음.",
-        "nextAction": "세트 본품의 국내 상품번호와 단품 SKU, 용량 및 현행 한글 라벨을 분리 확인."
-      },
-      "listed:689eb65cb531bb63d20c3bdb": {
-        "status": "unverified_identity_overlap",
-        "reason": "공식 VT SKU 2312의 국내 200ml 전성분 43개를 확인했지만 기존 lookup:vt:2312가 같은 공식 페이지를 사용하고 용량이 비어 있어 직접 게시하면 동일 제품 ID 충돌 위험이 있음.",
-        "nextAction": "기존 lookup ID와 listed ID를 안전한 alias로 연결하면서 사용자 기록과 활성 전성분을 보존하는 규칙을 검증."
-      },
-      "listed:246431013004ed71df61826f": {
-        "status": "unverified_identity_overlap",
-        "reason": "공식 VT SKU 1418의 국내 50ml 전성분 40개를 확인했지만 기존 lookup:vt:1418가 같은 공식 페이지를 사용하고 용량이 비어 있어 직접 게시하면 동일 제품 ID 충돌 위험이 있음.",
-        "nextAction": "기존 lookup ID와 listed ID를 안전한 alias로 연결하면서 사용자 기록과 활성 전성분을 보존하는 규칙을 검증."
-      }
-    },
-    "nextLookupIds": [
       "listed:d84db7c04be7db1a8e42a267",
       "listed:f1d7dc2f05c6e31fb83f0080",
       "listed:fb6b5441dc58f8d59e7654be",
       "listed:9b218edd9dd18b87c656084e",
       "listed:cae67a67a71e6af10da626bb"
     ],
-    "remainingPending": 8071,
+    "unconfirmedLookupIds": [],
+    "unconfirmedReasons": {},
+    "nextLookupIds": [
+      "listed:3a01fb4d194fe341814b911a",
+      "listed:3ec22e8b5c561a158900d497",
+      "listed:ce3d2b51b270840093a00a73",
+      "listed:7c529294f229101dc2c763bc",
+      "listed:4997ad79e8290b790d5a5968"
+    ],
+    "remainingPending": 8076,
     "actualMerge": true,
-    "mergedThisBatch": 2,
-    "bridgeNetIncreaseInMain": 2,
-    "publication": "pr_796_merged_full_ci_success",
+    "mergedThisBatch": 5,
+    "bridgeNetIncreaseInMain": 5,
+    "publication": "pr_800_merged_full_ci_success_post_merge_regression_success",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/796"
+      "https://github.com/woo36511-cpu/derma-match/pull/800"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-10T15:02:10.000Z",
-      "status": "merged_full_ci_success_post_merge_regression_in_progress",
-      "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "prHead": "d4f45fa6635e3ffdc8c96d24a295fc9bb7cd3cac",
-      "regressionRunId": 48573075367,
-      "readOnlyReplayRunId": 48573075271,
-      "mainWorkflowRunId": 48575093608,
-      "mainWorkflowConclusion": null
+      "checkedAt": "2026-12-10T19:40:06.321Z",
+      "status": "merged_full_ci_success_post_merge_regression_success",
+      "mergeCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
+      "prHead": "ab250ca8ad57d83ed355533710d8b2d9c515203a",
+      "regressionRunId": 48626107254,
+      "readOnlyReplayRunId": 48626107261,
+      "mainWorkflowRunId": 48628702941,
+      "mainWorkflowConclusion": "success"
     },
     "bridgeDiagnostic": {
-      "retailRows": 4167,
-      "readyAfterPr": 53,
-      "officialSourceNeedsReview": 876,
-      "exactVolumeNeedsReview": 3227,
+      "retailRows": 4177,
+      "readyAfterPr": 58,
+      "officialSourceNeedsReview": 886,
+      "exactVolumeNeedsReview": 3209,
       "identityOverlap": 11,
       "excluded": 13
     },
-    "reusedLookupIds": [],
-    "recheckPendingIds": [
-      "listed:d0621abb9545ae3cd4829758",
-      "listed:689eb65cb531bb63d20c3bdb",
-      "listed:246431013004ed71df61826f"
-    ]
+    "reusedLookupIds": [
+      "listed:d84db7c04be7db1a8e42a267",
+      "listed:cae67a67a71e6af10da626bb"
+    ],
+    "newlyConfirmedLookupIds": [
+      "listed:f1d7dc2f05c6e31fb83f0080",
+      "listed:fb6b5441dc58f8d59e7654be",
+      "listed:9b218edd9dd18b87c656084e"
+    ],
+    "recheckPendingIds": [],
+    "sourceSummary": {
+      "officialDomesticProductsConfirmed": 4,
+      "listedRecordsPublished": 5,
+      "officialIngredientCounts": {
+        "lookup:vt:1415": 27,
+        "lookup:vt:1825": 26,
+        "lookup:vt:1843": 61,
+        "lookup:vt:1914": 88
+      },
+      "checkedAt": "2026-12-10T18:46:00.000Z"
+    }
   },
-  "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+  "mergeCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
   "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. #792와 #793 병합분을 포함. #786 범위 변경 이전 총계와 직접 비교 불가.",
   "outOfScopeLookupIds": [
     {
@@ -31891,71 +31886,88 @@
     }
   },
   "pendingPublication": {
-    "pr": 796,
-    "status": "merged_full_ci_success_post_merge_regression_in_progress",
-    "head": "d4f45fa6635e3ffdc8c96d24a295fc9bb7cd3cac",
-    "baseCommit": "afe6afd97b62aa07a16f65b15e81f9868cd388c0",
-    "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+    "pr": 800,
+    "status": "merged_full_ci_success_post_merge_regression_success",
+    "head": "ab250ca8ad57d83ed355533710d8b2d9c515203a",
+    "baseCommit": "7d7b5e445d0ffd65f796f621776479ca80e2204b",
+    "mergeCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
     "verifiedLookupIds": [
-      "listed:f664954fef03fbf7e0ef58ec",
-      "listed:1e66621dba1ec620f7fe8f94"
+      "listed:d84db7c04be7db1a8e42a267",
+      "listed:f1d7dc2f05c6e31fb83f0080",
+      "listed:fb6b5441dc58f8d59e7654be",
+      "listed:9b218edd9dd18b87c656084e",
+      "listed:cae67a67a71e6af10da626bb"
+    ],
+    "reusedLookupIds": [
+      "listed:d84db7c04be7db1a8e42a267",
+      "listed:cae67a67a71e6af10da626bb"
     ],
     "workflowRuns": [
       {
-        "id": 48573075450,
-        "name": "Qualification evidence dry run",
+        "id": 48626107254,
+        "name": "Product and app regression checks",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48573075347,
-        "name": "Serial evidence three batches verification",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48573075337,
-        "name": "Serial Manyo evidence verification",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48573075271,
+        "id": 48626107261,
         "name": "Formula publication replay (read only)",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48573075426,
+        "id": 48626107005,
         "name": "Basic care approval contract review",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48573075351,
+        "id": 48626107335,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48626107113,
         "name": "Serial Bioderma evidence verification",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48573075375,
-        "name": "Qualification approval proposal",
+        "id": 48626107071,
+        "name": "Serial evidence three batches verification",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48573075367,
-        "name": "Product and app regression checks",
+        "id": 48626107102,
+        "name": "Serial Manyo evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48626107583,
+        "name": "Qualification approval proposal",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "checkedAt": "2026-12-10T15:02:10.000Z",
+    "mainWorkflowRun": {
+      "id": 48628702941,
+      "name": "Product and app regression checks",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "checkedAt": "2026-12-10T19:40:06.321Z",
     "productionDeploymentRequested": false,
     "localTestResults": {
-      "targetedReact": 368,
-      "archiveSafetyAndPublisher": 29,
-      "build": "passed"
+      "targetedNode": 12,
+      "targetedJest": 459,
+      "app": 42,
+      "adaptiveSurvey": 49,
+      "validationNodePassed": 82,
+      "validationNodeSkipped": 1,
+      "databaseAuthEslintBuild": "passed"
     }
   },
   "latestObservedProduction": {
@@ -31979,26 +31991,26 @@
     "listed:3d71e9938b3bc022e67912e1",
     "listed:421d73083e88512c33a7e4fd"
   ],
-  "lastRecheckedLookupId": "listed:057c9d297be3bd7193e9b5ef",
+  "lastRecheckedLookupId": "listed:cae67a67a71e6af10da626bb",
   "countByCategory": {
     "cleanser": {
-      "searchEligible": 1785,
+      "searchEligible": 1790,
       "verifiedInMain": 109,
-      "pendingInMain": 1676
+      "pendingInMain": 1681
     },
     "toner": {
-      "searchEligible": 1467,
-      "verifiedInMain": 52,
-      "pendingInMain": 1415
+      "searchEligible": 1468,
+      "verifiedInMain": 54,
+      "pendingInMain": 1414
     },
     "serum": {
-      "searchEligible": 2464,
+      "searchEligible": 2465,
       "verifiedInMain": 88,
-      "pendingInMain": 2376
+      "pendingInMain": 2377
     },
     "moisturizer": {
-      "searchEligible": 2318,
-      "verifiedInMain": 109,
+      "searchEligible": 2321,
+      "verifiedInMain": 112,
       "pendingInMain": 2209
     },
     "sunscreen": {
@@ -32014,7 +32026,7 @@
     "status": "replacement_merged_original_closed",
     "idRangeValidation": "20_to_24_digit_supported",
     "latestRetailIdAudit": {
-      "retailUniqueIds": 4167,
+      "retailUniqueIds": 4177,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
@@ -32024,11 +32036,11 @@
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
-      "description": "연결 준비 46, 정확 용량 재확인 3,226, 출처 재확인 873, 동일품 중복 대조 9, 범위 제외 13.",
-      "mainCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-      "exactDirectListedFormulasInMain": 39,
+      "description": "연결 준비 58, 정확 용량 재확인 3,209, 출처 재확인 886, 동일품 중복 대조 11, 범위 제외 13.",
+      "mainCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
+      "exactDirectListedFormulasInMain": 51,
       "experienceFrontendRule": "listed 20~24 hex",
-      "readOnlyReplayRunId": 48528035217
+      "readOnlyReplayRunId": 48626107261
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
@@ -32315,7 +32327,47 @@
       "readOnlyReplayRunId": 48573075271,
       "regressionRunId": 48573075367,
       "mainWorkflowRunId": 48575093608,
-      "mainWorkflowConclusion": null,
+      "mainWorkflowConclusion": "success",
+      "handedOffToRegisteredBrandAutomation": true,
+      "productionDeploymentRequested": false
+    },
+    {
+      "pr": 800,
+      "status": "merged",
+      "head": "ab250ca8ad57d83ed355533710d8b2d9c515203a",
+      "mergeCommit": "ae7208d2cd2eadd1daf389902dfbb31b2aa80832",
+      "mergedAt": "2026-12-10T19:40:06.321Z",
+      "verifiedLookupIds": [
+        "listed:d84db7c04be7db1a8e42a267",
+        "listed:f1d7dc2f05c6e31fb83f0080",
+        "listed:fb6b5441dc58f8d59e7654be",
+        "listed:9b218edd9dd18b87c656084e",
+        "listed:cae67a67a71e6af10da626bb"
+      ],
+      "reusedLookupIds": [
+        "listed:d84db7c04be7db1a8e42a267",
+        "listed:cae67a67a71e6af10da626bb"
+      ],
+      "priorBatchMainWorkflowRunId": 48575093608,
+      "priorBatchMainWorkflowConclusion": "success",
+      "readOnlyReplayRunId": 48626107261,
+      "regressionRunId": 48626107254,
+      "mainWorkflowRunId": 48628702941,
+      "mainWorkflowConclusion": "success",
+      "activeFormulaComparison": {
+        "base": "7d7b5e445d0ffd65f796f621776479ca80e2204b",
+        "directListedBefore": 46,
+        "directListedAfter": 51,
+        "added": [
+          "listed:d84db7c04be7db1a8e42a267",
+          "listed:f1d7dc2f05c6e31fb83f0080",
+          "listed:fb6b5441dc58f8d59e7654be",
+          "listed:9b218edd9dd18b87c656084e",
+          "listed:cae67a67a71e6af10da626bb"
+        ],
+        "removed": [],
+        "modified": []
+      },
       "handedOffToRegisteredBrandAutomation": true,
       "productionDeploymentRequested": false
     }
