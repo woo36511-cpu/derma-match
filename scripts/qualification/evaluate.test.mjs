@@ -533,7 +533,9 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
   const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
   assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
   assert.equal(z.estimates.sensitivitySafe,false);assert.equal(z.estimates.hydrationLevel,null);
-  assert.ok(z.gaps.length<a.gaps.length);assert.ok(z.gaps.every(g=>a.gaps.includes(g)));
+  assert.ok(z.gaps.length<a.gaps.length);
+  // The reviewed declaration adds precisely one independent safety review gap.
+  assert.deepEqual(z.gaps.filter(g=>!a.gaps.includes(g)),id==='listed:ff0a20456ac872239a87512b'?['separate_special_use_review']:[]);
   changes.push({id,formulaHash:rows[id].formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps});
  }
  const repeat=reconcileBatches({...args,main:result.evidence});
@@ -572,7 +574,9 @@ test('serial CKD and Goodal six reviewed rows replay without changing existing d
  const changes=ids.map(id=>{const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
    assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
    assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
-   assert.ok(z.gaps.length<a.gaps.length);assert.ok(z.gaps.every(g=>a.gaps.includes(g)));
+   assert.ok(z.gaps.length<a.gaps.length);
+  // The reviewed declaration adds precisely one independent safety review gap.
+  assert.deepEqual(z.gaps.filter(g=>!a.gaps.includes(g)),id==='listed:96eed3b55a31a67bba645dc3'?['separate_special_use_review']:[]);
    return {id,formulaHash:rows[id].formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps};
  });
  const repeat=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
@@ -608,6 +612,7 @@ test('serial Torriden 212 reviewed direction matches native reconciler and prese
  const c=after.find(x=>x.lookupId===id); assert.equal(c.status,'hold'); assert.equal(c.draft,undefined);
  assert.ok(!c.gaps.includes('useDirections')); assert.ok(!c.gaps.includes('usage_unconfirmed'));
  assert.ok(c.gaps.includes('adult_face_use_unconfirmed')); assert.ok(c.gaps.includes('tolerability_review_incomplete'));
+ assert.ok(c.gaps.includes('separate_special_use_review'));
  console.log('TORRIDEN212_SERIAL '+JSON.stringify({before:before.find(x=>x.lookupId===id).gaps,after:c.gaps,approvalEffect:merged.approvalEffect}));
 });
 

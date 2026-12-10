@@ -84,7 +84,8 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const isSun = f.category === 'sunscreen';
   const isCleanser = f.category === 'cleanser';
   const role = get('role')?.value;
-  if (!isSun && e?.lookupId===lookupId && e.formulaHash===hash && functionalReview.requiresFunctionalScopeReview(e.observations)) return stop('hold',['separate_special_use_review'],details);
+  const requiresFunctionalReview = !isSun && e?.lookupId===lookupId && e.formulaHash===hash && functionalReview.requiresFunctionalScopeReview(e.observations);
+  if (requiresFunctionalReview) gaps.push('separate_special_use_review');
   const internal = e?.facts?.fitBand;
   const reviewedFit = e?.lookupId===lookupId && e.formulaHash===hash && internal?.sourceUrl===f.sourceUrl &&
     Number.isFinite(Date.parse(internal?.checkedAt)) && isReviewedInternalFit(internal,hash) &&
@@ -117,7 +118,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   // An independent ordinary-care route needs explicit official target, format and
   // precautions, not a synthetic fitBand/tolerability claim. It cannot rescue a
   // prior hold or a special-use, mismatched or high-caution product.
-  if (gaps.length && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
+  if (gaps.length && !requiresFunctionalReview && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
       ['skinTarget','routineFormat','precautions'].every(k=>get(k))) {
     const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now});
     if(holistic.status==='ready_for_review')return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:holistic.draft.hydrationLevel,texture:holistic.draft.texture,careProfile:holistic.draft.careProfile},draft:holistic.draft});
