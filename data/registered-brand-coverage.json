@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:55:23.000Z",
-  "baseCommit": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
+  "updatedAt": "2026-12-10T20:15:54.130Z",
+  "baseCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "스킨앤랩",
+  "nextBrandKey": "스킨푸드",
   "counts": {
     "queue": 475,
-    "brandsChecked": 246,
+    "brandsChecked": 247,
     "brandsFullyCovered": 10,
-    "newCandidates": 6,
-    "pendingPublication": 10
+    "newCandidates": 2,
+    "pendingPublication": 12
   },
   "brands": {
     "스콧해미쉬": {
@@ -58094,24 +58094,147 @@
         "프레쉬 클리어링 앰플 13ml 공개 제품 이미지 URL"
       ],
       "nextAction": "앰플 사진 수집 인계. PR #799 전체 CI와 main 상태 확인."
+    },
+    "스킨앤랩": {
+      "brand": "스킨앤랩",
+      "aliases": [
+        "SKIN&LAB",
+        "SKINNLAB"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 전제품 1~3페이지와 CLEANSING 카테고리 마지막 페이지를 대조. 카테고리 3개는 모두 기존 검색 ID와 일치. SKU 157은 공식 상세가 모공청소팩이며 CLEANSING 카테고리에 없어 범위 제외.",
+        "toner": "공식 전제품 1~3페이지와 TONER/SERUM 카테고리 마지막 페이지를 대조. 기존 등록 토너를 유지하고 새 누락 없음.",
+        "serum": "공식 TONER/SERUM 카테고리에서 바쿠치올 아이 세럼 15ml(SKU 145)를 국내 판매 본품·사진·용량 기준으로 확인해 검색 등록.",
+        "moisturizer": "공식 CREAM 카테고리에서 베리어덤 릴리프 밤 50ml(SKU 66)을 얼굴용 보습 크림 단계 제품으로 확인해 검색 등록."
+      },
+      "sources": [
+        {
+          "url": "https://skinnlab.com/category/%EC%A0%84%EC%A0%9C%ED%92%88/72/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listingRowsObserved": 48
+        },
+        {
+          "url": "https://skinnlab.com/product/list.html?cate_no=46",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listingRowsObserved": 16,
+          "scope": "TONER_SERUM"
+        },
+        {
+          "url": "https://skinnlab.com/product/list.html?cate_no=47",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listingRowsObserved": 10,
+          "scope": "CREAM"
+        },
+        {
+          "url": "https://skinnlab.com/product/list.html?cate_no=44",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listingRowsObserved": 3,
+          "scope": "CLEANSING"
+        },
+        {
+          "url": "https://www.skinnlab.com/product/detail.html?product_no=145",
+          "sourceProductId": "145",
+          "scope": "official_product_detail_15ml"
+        },
+        {
+          "url": "https://www.skinnlab.com/product/detail.html?product_no=66",
+          "sourceProductId": "66",
+          "scope": "official_product_detail_50ml"
+        },
+        {
+          "url": "https://www.skinnlab.com/product/detail.html?product_no=157",
+          "sourceProductId": "157",
+          "scope": "official_out_of_scope_pore_pack"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "lookup:skinnlab:145",
+          "brand": "스킨앤랩",
+          "brandAlias": "SKIN&LAB",
+          "name": "스킨앤랩 바쿠치올 아이 세럼",
+          "category": "serum",
+          "volume": "15ml",
+          "sourceProductId": "145",
+          "listingUrl": "https://www.skinnlab.com/product/detail.html?product_no=145",
+          "image": "https://www.skinnlab.com/web/product/big/202604/6d1d65dd912dee6de03eef1b929deb5f.jpg",
+          "checkedAt": "2026-12-11",
+          "availability": "sold_out_included",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "merged_main",
+          "pr": 801,
+          "mergeCommit": "61d1c75e42c45b9a6c6a7546e5ab28bb5a632add",
+          "scopeCorrectionPr": 802,
+          "scopeCorrectionCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0"
+        },
+        {
+          "id": "lookup:skinnlab:66",
+          "brand": "스킨앤랩",
+          "brandAlias": "SKIN&LAB",
+          "name": "스킨앤랩 베리어덤 릴리프 밤",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "66",
+          "listingUrl": "https://www.skinnlab.com/product/detail.html?product_no=66",
+          "image": "https://www.skinnlab.com/web/product/big/202405/272cd39fc036e38b87fd4b9ff433f486.jpg",
+          "checkedAt": "2026-12-11",
+          "availability": "sold_out_included",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "merged_main",
+          "pr": 801,
+          "mergeCommit": "61d1c75e42c45b9a6c6a7546e5ab28bb5a632add",
+          "scopeCorrectionPr": 802,
+          "scopeCorrectionCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "lookup:skinnlab:157",
+          "name": "스킨앤랩 포어베리어 퓨리파잉 클레이 마스크 투 폼",
+          "sourceProductId": "157",
+          "listingUrl": "https://www.skinnlab.com/product/detail.html?product_no=157",
+          "checkedAt": "2026-12-11",
+          "reason": "공식 상세가 5분 모공청소팩으로 안내하며 공식 CLEANSING 카테고리 3개 목록에 포함되지 않아 네 제품군 범위 밖.",
+          "correctionPr": 802,
+          "correctionCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵의 전체 상품 URL 범위",
+        "독립 국내 판매처 브랜드관의 실제 마지막 페이지 범위"
+      ],
+      "nextAction": "독립 국내 판매처 브랜드관과 공개 사이트맵 범위를 보완 확인. 다음 대기 브랜드 스킨푸드로 진행."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-10T17:50:54.000Z",
+    "checkedAt": "2026-12-10T20:15:54.130Z",
     "latestPendingProductionGate": {
-      "status": "deferred_current_slot_and_minimum_six_hour_interval",
-      "checkedAt": "2026-12-10T17:50:54.000Z",
-      "latestMain": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-      "mainWorkflowRunId": 48607841453,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
-      "mainWorkflowRecheckedAt": "2026-12-10T17:55:23.000Z",
-      "newestPassingRelevantCommit": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-      "newestPassingRelevantWorkflowRunId": 48607841453,
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-10T20:15:54.130Z",
+      "latestMain": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
+      "mainWorkflowRunId": 48637653570,
+      "mainWorkflowStatus": "queued",
+      "mainWorkflowConclusion": null,
       "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
       "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
       "latestRequestCreatedAt": "2026-12-10T15:45:35.652Z",
-      "slotStartedAt": "2026-12-10T13:15:00.000Z",
+      "slotStartedAt": "2026-12-10T19:15:00.000Z",
       "nextEligibleAt": "2026-12-10T21:45:35.652Z"
     },
     "latestBrandCycleDeployment": {
@@ -58193,13 +58316,13 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-    "newlyMerged": 1,
+    "mainCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
+    "newlyMerged": 2,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_current_slot_and_minimum_six_hour_interval",
-    "newPr": 799,
-    "newPrHead": "21239b34ad712fc963ec0f5c8731a74f0e7306ae",
-    "newPrStatus": "open_pending_full_ci",
+    "deploymentStatus": "deferred_minimum_six_hour_interval",
+    "newPr": 802,
+    "newPrHead": "f92fc72bbb0d8bb9338fd92273ec4c300302e0cf",
+    "newPrStatus": "merged_scope_correction",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
     "latestReadyProductionAt": "2026-12-10T15:46:13.009Z",
@@ -58227,7 +58350,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 5,
+    "nextProductionPending": 12,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -58905,8 +59028,8 @@
       "listedLookupIdsAddedByDataDiff": 76,
       "fullOperatingUiEnumeration": false
     },
-    "newPrValidationRunId": 48609058992,
-    "newPrMergeCommit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+    "newPrValidationRunId": 48635653554,
+    "newPrMergeCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
     "latestObservedProductionRequest": {
       "status": "READY",
       "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -59023,18 +59146,19 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "해당 운영 구간에 요청 1회가 이미 존재하고 직전 요청 후 6시간 미경과.",
+    "pendingReason": "직전 운영 배포 요청 후 최소 6시간이 지나지 않아 새 요청을 만들지 않음.",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4126,
-    "mainWorkflowRunId": 48607841453,
-    "mainWorkflowStatus": "completed",
+    "mainWorkflowRunId": 48637653570,
+    "mainWorkflowStatus": "queued",
     "newlyMergedSearchPrs": [
-      734
+      801,
+      802
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 1,
+    "mainSearchRegisteredThisRun": 2,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -59147,104 +59271,63 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "스킨시그널",
-      "스킨알엑스랩"
+      "스킨앤랩"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
-    "newCandidates": 6,
-    "mainSearchRegistered": 1,
+    "recheckedBrands": [],
+    "newCandidates": 2,
+    "mainSearchRegistered": 2,
     "productionSearchVerified": 0,
-    "classificationCorrectedInMain": 2,
-    "pendingValidation": [
+    "classificationCorrectedInMain": 1,
+    "excludedAfterScopeReview": [
       {
-        "pr": 799,
-        "head": "21239b34ad712fc963ec0f5c8731a74f0e7306ae",
-        "workflowRunId": 48609058992,
-        "status": "open_pending_full_ci",
-        "localRegressionTestsPassed": 24,
-        "localBuild": "success",
-        "lookupIds": [
-          "listed:59ea66c63b55b19c50d0c5e9",
-          "listed:1109e4aa6f4db20fa10e9d81",
-          "listed:2dbbd40c2553048a49267ded",
-          "listed:53e6cf6e26ddcc6ead7954f5",
-          "listed:672120d7b52fb92155208639"
-        ]
+        "id": "lookup:skinnlab:157",
+        "sourceProductId": "157",
+        "reason": "공식 상세상 모공청소팩이며 공식 CLEANSING 카테고리에 없어 PR #802로 검색 범위에서 제거."
       }
     ],
+    "pendingValidation": [],
     "pendingProduction": [
       {
-        "pr": 797,
-        "head": "84f13292c982a950beb589da9d138b739948197d",
-        "mergeCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
-        "prWorkflowRunId": 48584079893,
-        "mainWorkflowRunId": 48596456283,
+        "pr": 801,
+        "mergeCommit": "61d1c75e42c45b9a6c6a7546e5ab28bb5a632add",
+        "scopeCorrectionPr": 802,
+        "scopeCorrectionCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
         "status": "merged_pending_production",
         "lookupIds": [
-          "listed:ac6731631c4e044fe86cb2ec",
-          "listed:0acde3b477da006f290cad53",
-          "listed:68e77b0e50970f91117b4e4d",
-          "listed:ea82ade5df2609aad2bd9211"
+          "lookup:skinnlab:145",
+          "lookup:skinnlab:66"
         ],
-        "mainWorkflowConclusion": "success"
-      },
-      {
-        "pr": 798,
-        "head": "05aa347acb0ccfa59791fe066b335d1b4ec03355",
-        "mergeCommit": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-        "prWorkflowRunId": 48597357405,
-        "mainWorkflowRunId": 48607841453,
-        "mainWorkflowConclusion": "success",
-        "status": "merged_pending_production",
-        "lookupIds": [
-          "listed:1cf19607de82019b086b11d1"
-        ],
-        "classificationLookupIds": [
-          "lookup:iope:56",
-          "lookup:skin1004:349"
-        ]
+        "prWorkflowRunId": 48635653554,
+        "mainWorkflowRunId": 48637653570,
+        "mainWorkflowStatus": "queued"
       }
     ],
-    "nextBrandKey": "스킨앤랩",
+    "pendingProductionTotal": 12,
+    "nextBrandKey": "스킨푸드",
     "blockedSources": [],
     "unconfirmedSources": [
-      "https://skinrxlab.com/sitemap.xml",
-      "스킨시그널 세럼 단품의 국내 판매 상세"
-    ],
-    "photoCollectionHandoff": [
-      {
-        "brand": "스킨알엑스랩",
-        "name": "스킨알엑스랩 프레쉬 클리어링 앰플",
-        "volume": "13ml",
-        "sourceProductId": "1000542334573",
-        "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000542334573&salestrNo=6005&siteNo=6004",
-        "action": "신세계몰 대표이미지에 연결되는 공개 이미지 URL 또는 동일 제품의 허용된 사진을 독립 사진 수집에서 확인."
-      }
+      "https://skinnlab.com/sitemap.xml",
+      "독립 국내 판매처 브랜드관의 실제 마지막 페이지"
     ],
     "postMergeProductionGate": {
-      "status": "deferred_current_slot_and_minimum_six_hour_interval",
-      "checkedAt": "2026-12-10T17:50:54.000Z",
-      "latestMain": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-      "mainWorkflowRunId": 48607841453,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
-      "mainWorkflowRecheckedAt": "2026-12-10T17:55:23.000Z",
-      "newestPassingRelevantCommit": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-      "newestPassingRelevantWorkflowRunId": 48607841453,
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-10T20:15:54.130Z",
+      "latestMain": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
+      "mainWorkflowRunId": 48637653570,
+      "mainWorkflowStatus": "queued",
+      "mainWorkflowConclusion": null,
       "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
       "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
       "latestRequestCreatedAt": "2026-12-10T15:45:35.652Z",
-      "slotStartedAt": "2026-12-10T13:15:00.000Z",
+      "slotStartedAt": "2026-12-10T19:15:00.000Z",
       "nextEligibleAt": "2026-12-10T21:45:35.652Z"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "acbdb7c85bcad58ceb846035c643cc5bb5f6919d",
-      "brandsChecked": 246,
+      "mainCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
+      "brandsChecked": 247,
       "brandsFullyCovered": 10,
-      "method": "main 검색 등록 1건은 기존 대기열 브랜드 스콧해미쉬 소속. 신규 PR 5건은 현행 main 증가량과 구분."
+      "method": "스킨앤랩 공식 전제품 3페이지와 TONER/SERUM·CREAM·CLEANSING 마지막 페이지 대조. 검색 순증 2건, 범위 밖 마스크 1건 교정."
     }
   },
   "formulaReviewHandoffs": [
