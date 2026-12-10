@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T10:53:47.000Z",
-  "baseCommit": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
+  "updatedAt": "2026-12-10T15:47:17.000Z",
+  "baseCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,15 +2380,186 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "숨37",
+  "nextBrandKey": "스콧해미쉬",
   "counts": {
     "queue": 475,
-    "brandsChecked": 240,
+    "brandsChecked": 242,
     "brandsFullyCovered": 10,
-    "newCandidates": 0,
-    "pendingPublication": 9
+    "newCandidates": 4,
+    "pendingPublication": 4
   },
   "brands": {
+    "숨37": {
+      "brand": "숨37",
+      "aliases": [
+        "숨37도",
+        "숨37°",
+        "sum37"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 클렌징 58의 마지막 1페이지에서 단품 SKU 413 확인. 다른 SKU는 상세 대조 대기.",
+        "toner": "공식 토너 52에서 단품 SKU 37 확인.",
+        "serum": "공식 필수 에센스 54 및 세럼·앰플 55에서 기존 에센스 옵션과 대조하고 단품 SKU 29 확인.",
+        "moisturizer": "공식 에멀전 53과 크림 56에서 단품 에멀전 SKU 38 확인. 기존 25ml 기획·젤크림은 중복 유지."
+      },
+      "sources": [
+        {
+          "url": "https://www.sum37.com/category/%EC%A0%84%EC%B2%B4/68/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3
+        },
+        {
+          "url": "https://www.sum37.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/58/",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.sum37.com/category/%ED%86%A0%EB%84%88/52/",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.sum37.com/category/%ED%95%84%EC%88%98-%EC%97%90%EC%84%BC%EC%8A%A4/54/",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.sum37.com/category/%EC%84%B8%EB%9F%BC-%EC%95%B0%ED%94%8C/55/",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.sum37.com/category/%EC%97%90%EB%A9%80%EC%A0%84/53/",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.sum37.com/category/%ED%81%AC%EB%A6%BC/56/",
+          "lastPage": 1
+        }
+      ],
+      "unconfirmed": [
+        "나머지 공식 목록의 단품 상세 및 기획 본품·리뉴얼 중복",
+        "독립 국내 판매처 브랜드관 및 사이트맵 전수"
+      ],
+      "nextAction": "공식 목록의 나머지 단품 상세 SKU와 기존 검색을 대조하고 독립 국내 판매처로 보완.",
+      "candidates": [
+        {
+          "id": "listed:ac6731631c4e044fe86cb2ec",
+          "brand": "숨37",
+          "brandAlias": "sum37 숨37도",
+          "name": "숨37 스킨세이버 에센셜 클렌징 폼",
+          "category": "cleanser",
+          "volume": "250ml",
+          "sourceProductId": "413",
+          "listingUrl": "https://www.sum37.com/product/detail.html?cate_no=58&display_group=1&product_no=413",
+          "image": "https://www.sum37.com/web/product/big/202602/7a00db98b9ea5f400075e709ad65c05c.png",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_pending_ci",
+          "pr": 797,
+          "prHead": "84f13292c982a950beb589da9d138b739948197d"
+        },
+        {
+          "id": "listed:0acde3b477da006f290cad53",
+          "brand": "숨37",
+          "brandAlias": "sum37 숨37도",
+          "name": "숨37 워터-풀 리프레싱 토너",
+          "category": "toner",
+          "volume": "170ml",
+          "sourceProductId": "37",
+          "listingUrl": "https://www.sum37.com/product/detail.html?cate_no=52&display_group=1&product_no=37",
+          "image": "https://www.sum37.com/web/product/big/202309/4ac23cdde24282201d7656af771553f3.png",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_pending_ci",
+          "pr": 797,
+          "prHead": "84f13292c982a950beb589da9d138b739948197d"
+        },
+        {
+          "id": "listed:68e77b0e50970f91117b4e4d",
+          "brand": "숨37",
+          "brandAlias": "sum37 숨37도",
+          "name": "숨37 워터-풀 리밸런싱 에멀전",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "sourceProductId": "38",
+          "listingUrl": "https://www.sum37.com/product/detail.html?cate_no=53&display_group=1&product_no=38",
+          "image": "https://www.sum37.com/web/product/big/202309/4d77e8389d7324b57305552cf522af65.png",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_pending_ci",
+          "pr": 797,
+          "prHead": "84f13292c982a950beb589da9d138b739948197d"
+        },
+        {
+          "id": "listed:ea82ade5df2609aad2bd9211",
+          "brand": "숨37",
+          "brandAlias": "sum37 숨37도",
+          "name": "숨37 마이크로액티브 카밍 앰플",
+          "category": "serum",
+          "volume": "15ml",
+          "sourceProductId": "29",
+          "listingUrl": "https://www.sum37.com/product/detail.html?cate_no=55&display_group=1&product_no=29",
+          "image": "https://www.sum37.com/web/product/big/202411/2444002518e9a7c519d3c560096d67a0.png",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_pending_ci",
+          "pr": 797,
+          "prHead": "84f13292c982a950beb589da9d138b739948197d"
+        }
+      ]
+    },
+    "스와니코코": {
+      "brand": "스와니코코",
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 클렌징 391 1페이지 목록 확인.",
+        "toner": "스킨·에멀전 목록 확인. 비타민 토너 300ml는 공식 SKU 1067과 기존 lookup ID 일치.",
+        "serum": "공식 세럼·에센스·앰플 362의 1–2페이지 열람. 단품 상세 대조 대기.",
+        "moisturizer": "공식 크림 368 1페이지 목록 확인. 연어자생크림 40ml는 공식 SKU 2094와 기존 lookup ID 일치."
+      },
+      "sources": [
+        {
+          "url": "https://www.swanicoco.co.kr/product/list.html?cate_no=358",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4
+        },
+        {
+          "url": "https://www.swanicoco.co.kr/product/list.html?cate_no=362",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.swanicoco.co.kr/product/list.html?cate_no=368",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.swanicoco.co.kr/product/list.html?cate_no=391",
+          "lastPage": 1
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:swanicoco:1067",
+        "lookup:swanicoco:2094"
+      ],
+      "unconfirmed": [
+        "나머지 단품·옵션별 SKU의 상세 대조",
+        "독립 국내 판매처 브랜드관 및 사이트맵 전수"
+      ],
+      "nextAction": "공식 단품 SKU별 기존 검색·기획 중복 대조를 이어서 진행.",
+      "candidates": []
+    },
     "비오투름": {
       "brand": "비오투름",
       "aliases": [
@@ -2508,7 +2679,7 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-10T09:51:24.379Z",
+        "checkedAt": "2026-12-10T15:47:17.000Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
         "productsObserved": 5,
@@ -57550,19 +57721,96 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-10T11:47:00.000Z",
+    "checkedAt": "2026-12-10T15:47:17.000Z",
+    "latestBrandCycleDeployment": {
+      "request": {
+        "status": "ready_alias_and_representative_ui_verified",
+        "requestedAt": "2026-12-10T15:45:33.894Z",
+        "createdAt": "2026-12-10T15:45:35.652Z",
+        "readyAt": "2026-12-10T15:46:13.009Z",
+        "sha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+        "deploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+        "slotStartedAt": "2026-12-10T13:15:00.000Z",
+        "target": "production",
+        "deploymentCreated": true,
+        "previousReadySha": "57228598ae91c54feeef77818ea049a8123bb372",
+        "alias": "dearsince.vercel.app",
+        "checkedAt": "2026-12-10T15:47:17.000Z",
+        "mainWorkflowRunId": 48575093608,
+        "nextEligibleAt": "2026-12-10T21:45:35.652Z",
+        "productionSearchVerifiedThisRun": 3,
+        "formulaStatusSamples": [
+          "listed:f664954fef03fbf7e0ef58ec",
+          "listed:c3e1a5db48d605d22f78a44"
+        ]
+      },
+      "verification": {
+        "verifiedAt": "2026-12-10T15:47:17.000Z",
+        "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+        "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+        "url": "https://dearsince.vercel.app/",
+        "allProductsVerified": false,
+        "representativeSearch": [
+          {
+            "id": "listed:523de79aa4dc87eedd1f2f52",
+            "status": "search_and_add_button_visible"
+          },
+          {
+            "id": "listed:c3e1a5db48d605d22f78a44",
+            "status": "search_and_add_button_visible"
+          },
+          {
+            "id": "listed:2df5c7a507d64811f976bb4",
+            "status": "search_and_add_button_visible"
+          }
+        ],
+        "representativeFormulaUi": [
+          {
+            "id": "listed:f664954fef03fbf7e0ef58ec",
+            "status": "국내 전성분 확인됨"
+          },
+          {
+            "id": "listed:c3e1a5db48d605d22f78a44",
+            "status": "국내 전성분 확인됨"
+          }
+        ],
+        "representativePhotoSamples": [
+          {
+            "id": "listed:72365b64fcceb1f6592b935d",
+            "status": "product_photo_and_source_visible"
+          },
+          {
+            "id": "listed:cb37679dabb77cb777b904f2",
+            "status": "product_photo_and_source_visible"
+          }
+        ],
+        "classification": {
+          "pr": 786,
+          "beforeSha": "57228598ae91c54feeef77818ea049a8123bb372",
+          "afterSha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+          "query": "센테카솔연고",
+          "beforeMoisturizerCards": 4,
+          "afterMatchingCards": 0,
+          "sunscreenCorrectedIds": [
+            "lookup:cellfusionc:567",
+            "lookup:cellfusionc:636"
+          ],
+          "savedLookupRegressionPassed": true
+        }
+      }
+    },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
-    "newlyMerged": 7,
-    "productionVerified": 0,
-    "deploymentStatus": "deferred_minimum_six_hour_interval",
-    "newPr": 790,
-    "newPrHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6",
-    "newPrStatus": "merged_main_ci_in_progress_pending_production",
-    "newlySubmitted": false,
-    "latestReadyProductionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-    "latestReadyProductionAt": "2026-12-10T09:46:01.729Z",
+    "mainCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+    "newlyMerged": 0,
+    "productionVerified": 3,
+    "deploymentStatus": "ready_alias_and_representative_ui_verified",
+    "newPr": 797,
+    "newPrHead": "84f13292c982a950beb589da9d138b739948197d",
+    "newPrStatus": "open_pending_full_ci",
+    "newlySubmitted": true,
+    "latestReadyProductionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+    "latestReadyProductionAt": "2026-12-10T15:46:13.009Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -57576,8 +57824,8 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-    "productionVerifiedAt": "2026-12-08T08:50:19.000Z",
+    "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+    "productionVerifiedAt": "2026-12-10T15:47:17.000Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8530,
     "productionSearchSample": {
@@ -57587,15 +57835,36 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 9,
+    "nextProductionPending": 0,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+    "productionDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
     "latestProductionRequest": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-10T15:45:33.894Z",
+      "createdAt": "2026-12-10T15:45:35.652Z",
+      "readyAt": "2026-12-10T15:46:13.009Z",
+      "sha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "deploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+      "slotStartedAt": "2026-12-10T13:15:00.000Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "57228598ae91c54feeef77818ea049a8123bb372",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-10T15:47:17.000Z",
+      "mainWorkflowRunId": 48575093608,
+      "nextEligibleAt": "2026-12-10T21:45:35.652Z",
+      "productionSearchVerifiedThisRun": 3,
+      "formulaStatusSamples": [
+        "listed:f664954fef03fbf7e0ef58ec",
+        "listed:c3e1a5db48d605d22f78a44"
+      ]
+    },
+    "previousProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-10T09:45:09.000Z",
       "createdAt": "2026-12-10T09:45:20.085Z",
@@ -57612,12 +57881,12 @@
       "productionSearchVerifiedThisRun": 1,
       "nextEligibleAt": "2026-12-10T15:45:20.085Z"
     },
-    "nextProductionEligibleAt": "2026-12-10T15:45:20.085Z",
+    "nextProductionEligibleAt": "2026-12-10T21:45:35.652Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
-    "aliasCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-    "aliasCheckedAt": "2026-12-10T09:51:24.379Z",
-    "workflowRunId": 48537787218,
+    "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+    "aliasCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+    "aliasCheckedAt": "2026-12-10T15:47:17.000Z",
+    "workflowRunId": 48575093608,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
     "priorityProductionCompleted": {
@@ -58360,7 +58629,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 1,
+    "currentRoundProductionSearchVerified": 3,
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "해당 운영 구간에 요청 1회가 이미 존재하고 직전 요청 후 6시간 미경과.",
     "mainExactLookupVerified": 4,
@@ -58383,6 +58652,60 @@
       "deploymentRequestCreated": false
     },
     "latestProductionUiVerification": {
+      "verifiedAt": "2026-12-10T15:47:17.000Z",
+      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+      "url": "https://dearsince.vercel.app/",
+      "allProductsVerified": false,
+      "representativeSearch": [
+        {
+          "id": "listed:523de79aa4dc87eedd1f2f52",
+          "status": "search_and_add_button_visible"
+        },
+        {
+          "id": "listed:c3e1a5db48d605d22f78a44",
+          "status": "search_and_add_button_visible"
+        },
+        {
+          "id": "listed:2df5c7a507d64811f976bb4",
+          "status": "search_and_add_button_visible"
+        }
+      ],
+      "representativeFormulaUi": [
+        {
+          "id": "listed:f664954fef03fbf7e0ef58ec",
+          "status": "국내 전성분 확인됨"
+        },
+        {
+          "id": "listed:c3e1a5db48d605d22f78a44",
+          "status": "국내 전성분 확인됨"
+        }
+      ],
+      "representativePhotoSamples": [
+        {
+          "id": "listed:72365b64fcceb1f6592b935d",
+          "status": "product_photo_and_source_visible"
+        },
+        {
+          "id": "listed:cb37679dabb77cb777b904f2",
+          "status": "product_photo_and_source_visible"
+        }
+      ],
+      "classification": {
+        "pr": 786,
+        "beforeSha": "57228598ae91c54feeef77818ea049a8123bb372",
+        "afterSha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+        "query": "센테카솔연고",
+        "beforeMoisturizerCards": 4,
+        "afterMatchingCards": 0,
+        "sunscreenCorrectedIds": [
+          "lookup:cellfusionc:567",
+          "lookup:cellfusionc:636"
+        ],
+        "savedLookupRegressionPassed": true
+      }
+    },
+    "previousProductionUiVerification": {
       "verifiedAt": "2026-12-10T09:51:24.379Z",
       "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
       "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
@@ -58432,14 +58755,24 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "수페",
-      "순딩"
+      "숨37",
+      "스와니코코"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 0,
-    "mainSearchRegistered": 7,
-    "productionSearchVerified": 0,
-    "pendingValidation": [],
+    "recheckedBrands": ["비오투름"],
+    "newCandidates": 4,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 3,
+    "productionPhotoSamplesVerified": 2,
+    "pendingValidation": [
+      {
+        "pr": 797,
+        "head": "84f13292c982a950beb589da9d138b739948197d",
+        "workflowRunId": 48584079893,
+        "status": "open_pending_full_ci",
+        "localRegressionTestsPassed": 19,
+        "localBuild": "success"
+      }
+    ],
     "pendingProduction": [
       {
         "pr": 787,
@@ -58447,7 +58780,7 @@
         "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6",
         "prWorkflowRunId": 48518721293,
         "mainWorkflowRunId": 48520832080,
-        "status": "merged_pending_production",
+        "status": "deployed_representative_search_verified",
         "lookupIds": [
           "listed:523de79aa4dc87eedd1f2f52",
           "listed:f34e06e4a78ec797da950f78"
@@ -58460,7 +58793,7 @@
         "prWorkflowRunId": 48519282345,
         "mainWorkflowRunId": 48521534815,
         "mainWorkflowStatus": "completed",
-        "status": "classification_merged_pending_production",
+        "status": "deployed_classification_verified",
         "combinedLocalRegressionPassed": 119,
         "mainWorkflowConclusion": "success"
       },
@@ -58469,7 +58802,7 @@
         "head": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6",
         "mergeCommit": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
         "prWorkflowRunId": 48528897078,
-        "status": "merged_pending_production",
+        "status": "deployed_representative_search_verified",
         "lookupIds": [
           "listed:2df5c7a507d64811f976bb4",
           "listed:c3e1a5db48d605d22f78a44",
@@ -58481,30 +58814,29 @@
         ]
       }
     ],
-    "nextBrandKey": "숨37",
+    "nextBrandKey": "스콧해미쉬",
     "blockedSources": [
-      "수페 공식 스마트스토어 robots.txt 공개 자동 조회 차단"
     ],
     "unconfirmedSources": [
-      "수페 공식 스마트스토어 전체상품·현행 공식 판매 상세"
+      "숨37·스와니코코 나머지 상품 상세 및 독립 국내 판매처 전수"
     ],
     "postMergeProductionGate": {
-      "status": "deferred_current_slot_and_minimum_six_hour_interval",
-      "latestMain": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
-      "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "mainWorkflowRunId": 48537787218,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
-      "nextEligibleAt": "2026-12-10T15:45:20.085Z",
-      "checkedAt": "2026-12-10T11:47:00.000Z",
-      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J"
+      "status": "ready_alias_and_representative_ui_verified",
+      "latestMain": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "mainWorkflowRunId": 48575093608,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
+      "nextEligibleAt": "2026-12-10T21:45:35.652Z",
+      "checkedAt": "2026-12-10T15:47:17.000Z",
+      "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
-      "brandsChecked": 240,
+      "mainCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "brandsChecked": 242,
       "brandsFullyCovered": 10,
-      "method": "최신 main의 기존 정규화 대기열 유지. 수페·순딩을 조사해 다음 위치를 숨37로 이동."
+      "method": "직전 원장 기준과 최신 main의 기본·확장·판매처 ID 및 브랜드 차이 0건 확인. 숨37·스와니코코 목록 조사 후 스콧해미쉬부터 진행."
     }
   },
   "formulaReviewHandoffs": [
@@ -58524,6 +58856,17 @@
   ],
   "existingCatalogScopeIssues": {
     "centesolOintmentLiveCards": {
+      "productionResolution": {
+        "status": "resolved_on_production",
+        "verifiedAt": "2026-12-10T15:47:17.000Z",
+        "deploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+        "beforeSha": "57228598ae91c54feeef77818ea049a8123bb372",
+        "afterSha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+        "pr": 786,
+        "beforeMatchCount": 4,
+        "afterMatchCount": 0,
+        "correctedSunscreenLookupIds": ["lookup:cellfusionc:567", "lookup:cellfusionc:636"]
+      },
       "checkedAt": "2026-12-08T18:51:59.487Z",
       "productionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
       "query": "센테카솔연고",
