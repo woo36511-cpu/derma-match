@@ -1,6 +1,5 @@
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
-import {createRequire as functionalRequire} from 'node:module';
-const functionalRecords=functionalRequire(import.meta.url)('../../src/data/qualificationFunctionalReviewRecords.json');
+import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import { createHash } from 'node:crypto';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js';

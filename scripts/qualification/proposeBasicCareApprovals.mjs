@@ -1,6 +1,5 @@
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
-import {createRequire as functionalRequire} from 'node:module';
-const functionalRecords=functionalRequire(import.meta.url)('../../src/data/qualificationFunctionalReviewRecords.json');
+import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import {fingerprint} from './evaluate.mjs';
 import factContract from '../../src/utils/basicCareEvidenceFacts.js';
 
