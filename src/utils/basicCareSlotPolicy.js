@@ -1,3 +1,5 @@
+import functionalReview from "./qualificationFunctionalReview";
+import functionalRecords from "../data/qualificationFunctionalReviewRecords.json";
 // Four-slot initial policy: adult dry basic care only. Unknown measures stay unknown.
 export const basicCareScopeBySlot=Object.freeze({
  cream:"general_adult_dry_basic_moisturizing_only",
@@ -26,13 +28,15 @@ const validDate=(value,now)=>{
 };
 // Audit only: identify known blockers before spending time on missing evidence.
 // A null result is not approval; the real selector must still validate every gate.
-export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions}={}){
+export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions,lookupId=evidence?.lookupId,hash=evidence?.formulaHash,functionalReviewRecord}={}){
  if(!["cleanser","toner","serum"].includes(slot))return null;
  if(formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length)return "formula_or_category_invalid";
  if(ordinaryNameExclusion.test(formula.name))return "special_use_name";
- if(formula.ingredients.some(x=>cautionSignal.test(x)))return "ingredient_caution";
+ if((formula.ingredients.some(x=>cautionSignal.test(x))||functionalReview.additionalActiveReview(formula.ingredients)))return "ingredient_caution";
  const o=evidence?.observations??{};
- const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
+ const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,...functionalReview.functionalClaimText(o),o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
+ const functionalBlock=functionalReview.functionalGap(functionalReview.classifyFunctional({id:lookupId,hash,evidence,reviewRecord:functionalReviewRecord??functionalRecords[lookupId]}));
+ if(functionalBlock)return functionalBlock;
  if(specialClaim.test(claims))return "special_use_claim";
  if(slot==="cleanser"){
   const milk=/클렌징\\s*밀크|cleansing\\s*milk/iu.test(formula.name);
@@ -49,16 +53,16 @@ export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions}
 }
 
 // Reviewed declaration does not substitute for identity, official usage, or a caution review.
-export function expandedBasicCareGate({slot,record,formula,evidence,directions,now=Date.now()}={}){
+export function expandedBasicCareGate({slot,record,formula,evidence,directions,lookupId=record?.lookupId??evidence?.lookupId,hash=record?.formulaHash,functionalReviewRecord,now=Date.now()}={}){
  if(!["cleanser","toner","serum"].includes(slot))return false;
  const review=record?.categoryReview;
  if(!review||review.formulaHash!==record.formulaHash||!validDate(review.reviewedAt,now)||
   review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||
   formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length||
-  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>cautionSignal.test(x)))return false;
+  ordinaryNameExclusion.test(formula.name)||(formula.ingredients.some(x=>cautionSignal.test(x))||functionalReview.additionalActiveReview(formula.ingredients)))return false;
  const o=evidence?.observations??{};
- const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
- if(specialClaim.test(claims))return false;
+ const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,...functionalReview.functionalClaimText(o),o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
+ if(functionalReview.functionalGap(functionalReview.classifyFunctional({id:lookupId,hash,evidence,reviewRecord:functionalReviewRecord??functionalRecords[lookupId]}))||specialClaim.test(claims))return false;
  if(slot==="cleanser"){
   if(!["foam","gel","milk"].includes(review.format)||review.rinseOff!==true||
     !directionsWater.test(directions)||!directionsRinse.test(directions)||noRinse.test(directions)||!formula.ingredients.some(x=>rinseSurfactant.test(x)))return false;

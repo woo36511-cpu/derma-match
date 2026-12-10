@@ -55,3 +55,18 @@ test('ordinary route defers existing functional and pack-use observation spellin
  }
  assert.equal(evaluate(fixture('cleanser',{name:'가상 밀크 팩 클렌저'})).status,'hold');
 });
+
+test('functional states preserve negative and unknown in strict and holistic paths',()=>{
+ for(const strict of [false,true]){
+  const x=fixture('toner',{},strict?{texture:['medium','가상 제형'],tolerabilityReview:['general_use_no_unresolved_signal','가상 검토'],fitBand:['normal_medium','가상 적합도']}:{});
+  if(strict)for(const k of ['skinTarget','routineFormat','precautions'])delete x.evidence.facts[k];
+  assert.equal(evaluate(x).status,'ready_for_integration');
+  for(const label of ['기능성 심사/보고 N 표시','기능성 표시 미확인','미백 기능성 미확인','미백 기능성 해당 없음']){
+   const result=evaluate({...x,evidence:{...x.evidence,observations:{functionalLabel:label}}});assert.equal(result.status,'ready_for_integration',label);
+  }
+  for(const [label,gap] of [['기능성 심사 또는 보고 표시; 세부 기능 미확인','separate_special_use_review'],['미백·주름개선 이중 기능성 / 고시 해당 없음','functional_source_conflict_review']]){
+   const result=evaluate({...x,evidence:{...x.evidence,observations:{functionalLabel:label}}});assert.equal(result.status,'hold');assert.ok(result.gaps.includes(gap));assert.equal(result.draft,undefined);
+  }
+ }
+});
+test('active caution is independent of declaration',()=>{for(const active of ['코직애씨드','바쿠치올','Bakuchiol (100ppm)'])assert.equal(evaluate(fixture('toner',{ingredients:['정제수','글리세린',active]})).status,'hold');});

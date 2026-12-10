@@ -115,3 +115,14 @@ test("published Manyo milk proposal equals actual planner output and retains exa
  expect(await experienceCheck(p,f)).toBe(true);
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:registry.records,fingerprint,now})).toEqual([]);
 });
+
+test("functional review blocks conflicting cream proposals without promoting unknown labels",async()=>{
+ const id="lookup:fixture:functional",sourceUrl="https://example.test/functional",checkedAt="2026-12-05",now=Date.parse("2026-12-06T12:00:00Z");
+ const f={name:"가상 기본 크림",category:"moisturizer",volume:"50ml",sourceUrl,checkedAt,ingredients:["정제수","글리세린","스쿠알란"]};
+ const fact=value=>({value,quote:"synthetic fixture",sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",checkedAt});
+ const hash=await fingerprint(f);
+ for(const [label,pass] of [["기능성 심사/보고 N 표시",true],["미백 기능성 미확인",true],["기능성 심사 또는 보고 표시; 세부 기능 미확인",false],["미백·주름개선 이중 기능성 / 고시 해당 없음",false]]){
+  const result=await proposeBasicCareApprovals({registry:{records:[]},formulas:{[id]:f},evidenceById:{[id]:{lookupId:id,formulaHash:hash,observations:{functionalLabel:label},facts:{facialUse:fact("face"),useDirections:fact("얼굴에 펴 바름"),role:fact("hydration")}}},occupiedCheck:()=>false,select:async rows=>rows.map(x=>({...x,id:x.lookupId})),experienceCheck:async()=>true,now});
+  expect(result.added).toHaveLength(pass?1:0);
+ }
+});
