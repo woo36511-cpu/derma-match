@@ -3,6 +3,7 @@ import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvail
 import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js';
 import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
 import { holisticReview } from './holisticReview.mjs';
+import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
@@ -83,6 +84,8 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const isSun = f.category === 'sunscreen';
   const isCleanser = f.category === 'cleanser';
   const role = get('role')?.value;
+  const requiresFunctionalReview = !isSun && e?.lookupId===lookupId && e.formulaHash===hash && functionalReview.requiresFunctionalScopeReview(e.observations);
+  if (requiresFunctionalReview) gaps.push('separate_special_use_review');
   const internal = e?.facts?.fitBand;
   const reviewedFit = e?.lookupId===lookupId && e.formulaHash===hash && internal?.sourceUrl===f.sourceUrl &&
     Number.isFinite(Date.parse(internal?.checkedAt)) && isReviewedInternalFit(internal,hash) &&
@@ -92,7 +95,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const t = Object.hasOwn(templates,fit) ? templates[fit] : null;
   const texture = get('texture')?.value;
   if (!['light','medium','rich'].includes(texture)) gaps.push('texture_fit_unconfirmed');
-  if (signals.cautionSignals.length && get('riskResolution')?.value !== 'reviewed_general_use_with_cautions') gaps.push('ingredient_caution_review');
+  if ((signals.cautionSignals.length || functionalReview.additionalActiveReview(f.ingredients)) && get('riskResolution')?.value !== 'reviewed_general_use_with_cautions') gaps.push('ingredient_caution_review');
   // No automatic special-treatment claims from ingredient presence, no pad-to-toner substitution.
   if (f.category==='toner' && /패드|\bpad\b/iu.test(f.name)) gaps.push('pad_routine_compatibility_review');
   if (!isSun && !isCleanser && signals.toneRelated.some(x=>/트라넥사믹애씨드|알파-알부틴/u.test(x))) gaps.push('functional_addon_review');
@@ -115,7 +118,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   // An independent ordinary-care route needs explicit official target, format and
   // precautions, not a synthetic fitBand/tolerability claim. It cannot rescue a
   // prior hold or a special-use, mismatched or high-caution product.
-  if (gaps.length && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
+  if (gaps.length && !requiresFunctionalReview && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
       ['skinTarget','routineFormat','precautions'].every(k=>get(k))) {
     const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now});
     if(holistic.status==='ready_for_review')return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:holistic.draft.hydrationLevel,texture:holistic.draft.texture,careProfile:holistic.draft.careProfile},draft:holistic.draft});
@@ -130,7 +133,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
     ...(isSun?{sunProtection}:{hydrationLevel:t.hydrationLevel}),texture,
     concerns:isSun?[]:[role],ingredients:[...new Set(Object.values(signals).flat())],fullIngredients:f.ingredients,
     careProfile,skinTypes:isSun?['중성']:t.skinTypes,shortReason:'공식 용도 및 제형에 근거한 보수적 비교 후보',
-    caution,sensitivitySafe:false,beginnerFriendly:signals.cautionSignals.length===0,link:f.sourceUrl,
+    caution,sensitivitySafe:false,beginnerFriendly:signals.cautionSignals.length===0&&!functionalReview.additionalActiveReview(f.ingredients),link:f.sourceUrl,
     usageType:category,usage:{when:'공식 사용법에 따름',howToUse:[get('useDirections').value],caution},
     catalogAudit:{status:'reviewed',reviewedAt:String(get('useDirections').checkedAt).slice(0,10),formulaStatus:'domestic_official',
       careProfileSource:'internal_conservative_assessment',careProfileNote:'공식 동일 제품 용도·제형·적합도 근거를 보수적 내부 템플릿으로 변환. 임상 효능 및 자극 확률이 아님.',

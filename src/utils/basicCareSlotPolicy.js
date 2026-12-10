@@ -1,3 +1,4 @@
+import functionalReview from "./qualificationFunctionalReview";
 // Four-slot initial policy: adult dry basic care only. Unknown measures stay unknown.
 export const basicCareScopeBySlot=Object.freeze({
  cream:"general_adult_dry_basic_moisturizing_only",
@@ -30,10 +31,10 @@ export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions}
  if(!["cleanser","toner","serum"].includes(slot))return null;
  if(formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length)return "formula_or_category_invalid";
  if(ordinaryNameExclusion.test(formula.name))return "special_use_name";
- if(formula.ingredients.some(x=>cautionSignal.test(x)))return "ingredient_caution";
+ if(formula.ingredients.some(x=>cautionSignal.test(x))||functionalReview.additionalActiveReview(formula.ingredients))return "ingredient_caution";
  const o=evidence?.observations??{};
  const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
- if(specialClaim.test(claims))return "special_use_claim";
+ if(specialClaim.test(claims)||functionalReview.requiresFunctionalScopeReview(o))return "special_use_claim";
  if(slot==="cleanser"){
   const milk=/클렌징\\s*밀크|cleansing\\s*milk/iu.test(formula.name);
   if((alternateCleanser.test(formula.name)&&!milk)||(milk&&/클렌징\\s*오일|미셀라|클렌징\\s*워터|리무버|cleansing\\s*(oil|water)|micellar/iu.test(formula.name)))return "cleanser_format_outside_policy";
@@ -55,10 +56,10 @@ export function expandedBasicCareGate({slot,record,formula,evidence,directions,n
  if(!review||review.formulaHash!==record.formulaHash||!validDate(review.reviewedAt,now)||
   review.ordinaryUseConfirmed!==true||review.unresolvedCautions!==false||
   formula?.category!==formulaCategoryForSlot(slot)||!Array.isArray(formula.ingredients)||!formula.ingredients.length||
-  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>cautionSignal.test(x)))return false;
+  ordinaryNameExclusion.test(formula.name)||formula.ingredients.some(x=>cautionSignal.test(x))||functionalReview.additionalActiveReview(formula.ingredients))return false;
  const o=evidence?.observations??{};
  const claims=[o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.officialClaim,o.functionalLabel,o.officialFunctional,o.officialFunctionality,o.descriptiveTexture,evidence?.facts?.role?.quote,evidence?.facts?.useDirections?.quote,directions].filter(Boolean).join(" ");
- if(specialClaim.test(claims))return false;
+ if(specialClaim.test(claims)||functionalReview.requiresFunctionalScopeReview(o))return false;
  if(slot==="cleanser"){
   if(!["foam","gel","milk"].includes(review.format)||review.rinseOff!==true||
     !directionsWater.test(directions)||!directionsRinse.test(directions)||noRinse.test(directions)||!formula.ingredients.some(x=>rinseSurfactant.test(x)))return false;

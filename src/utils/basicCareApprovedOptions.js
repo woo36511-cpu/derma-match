@@ -1,6 +1,7 @@
 import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
+import functionalReview from "./qualificationFunctionalReview";
 import tiers from "./fieldEvidenceTiers";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
@@ -81,12 +82,13 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
    resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
    !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
-   f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
+   f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||functionalReview.additionalActiveReview(f.ingredients)||
    (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||(e&&(e.lookupId!==id||e.formulaHash!==r.formulaHash)) )continue;
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
+  if(functionalReview.requiresFunctionalScopeReview(resolvedFacts.observations))continue;
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
   if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;
   const fact=k=>resolvedFacts.facts[k]?.value??null;
