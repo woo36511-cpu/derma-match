@@ -52,6 +52,17 @@ test("Yon-Ka follows the Korean facial categories for cleanser, toner and serum"
   ]);
 });
 
+test("Skin1004 classifies the official sun ampoule without matching improvement claims", () => {
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(349, "마다가스카르 센텔라 프로바이오시카 글로우 선 앰플 50ml") +
+    row(901, "미백 주름개선 앰플 30ml");
+  assert.deepEqual(extractOfficialListings(html, "skin1004", stores.skin1004)
+    .map(({ id, category }) => [id, category]), [
+    ["lookup:skin1004:349", "sunscreen"],
+    ["lookup:skin1004:901", "serum"],
+  ]);
+});
+
 test("Dr. Hauschka keeps individual facial SKUs and omits bundles and conflicting sizes", async () => {
   const store = (await loadCatalogStores(stores)).drhauschka;
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
