@@ -1,0 +1,44 @@
+import { products } from "../data/products";
+import retail from "../data/retailRoutineLookup.json";
+import base from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import formulaSources from "../data/listedFormulaSources.json";
+import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
+import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
+import qualificationListings from "./qualificationListings";
+import { getRoutineLookupProduct, getSearchableRoutinePhotoAuditEntries, exactRoutineLookupProducts } from "./routineLookup";
+
+const regulatedIds = [
+  "listed:86f1f719270bec78aa2be9da",
+  "listed:60a0826d2f56a2daea0d8c3e",
+  "listed:c666de3fba6f58657eb4b90c",
+  "listed:3b54f49300a0763953e6a296",
+  "listed:cb3a24c22b1109a0fe9aba2f",
+  "listed:3c514edc37fa2f05d67357e4",
+];
+
+test.each(["lookup:cellfusionc:567", "lookup:cellfusionc:636"])("finds %s as sunscreen and keeps saved lookup working", id => {
+  const item = getRoutineLookupProduct(id);
+  expect(item.category).toBe("sunscreen");
+  expect(exactRoutineLookupProducts(item.name, "sunscreen")).toContain(item);
+  expect(exactRoutineLookupProducts(item.name, "serum")).not.toContain(item);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item)).id).toBe(id);
+});
+
+test.each(regulatedIds)("keeps %s accessible from a saved routine", id => {
+  const item = getRoutineLookupProduct(id);
+  expect(item.id).toBe(id);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item)).id).toBe(id);
+});
+
+test("keeps explicitly labelled medicines, quasi-drugs and devices out of cosmetic search and listed qualification", () => {
+  const catalog = [...retail, ...base.products, ...expansion.products];
+  const candidates = catalog.filter(item => /의약품|의약외품|의료기기|센테카솔/u.test(item.name));
+  expect(candidates.map(item => item.id)).toEqual(expect.arrayContaining(regulatedIds));
+  const searchable = new Set(getSearchableRoutinePhotoAuditEntries().map(item => item.id));
+  const qualified = new Set(qualificationListings(base, expansion, retail, formulaSources).products.map(item => item.id));
+  const approved = new Set(products.map(item => item.id));
+  const leaked = candidates.filter(item => !getAdultFacialScopeIssue(item) || searchable.has(item.id) ||
+    qualified.has(item.id) || approved.has(item.id));
+  expect(leaked).toEqual([]);
+});
