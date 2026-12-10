@@ -10829,5 +10829,49 @@
         "nextAction": "Seek alternative allowed source; do not infer robots or access permission or repeat unchanged failed preview without changed access."
       }
     }
+  },
+  "photoPublicationVerification20261210_20": {
+    "checkedAt": "2026-12-10T20:16:57+09:00",
+    "mainObserved": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
+    "collectionRun": 48514065285,
+    "checkpointBlob": "d6c21ef070fe647e3d60e7ae4d4a27416f16531c",
+    "collection": {
+      "attempted": 0,
+      "candidateCount": 409,
+      "readyCount": 1,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "checkpointReviewRequired": 379,
+      "existingPhotoAuditOnlyHold": 2180,
+      "pythonTestsPassed": 86,
+      "persisted": true,
+      "latestScheduledRun": 48470901235,
+      "recoveryRun": 48527366952,
+      "recoveryOutcome": "Recent or active collection; no recovery needed."
+    },
+    "mainPhotoMap": 507,
+    "actualProductionRendering": "unverified",
+    "pilot": {
+      "records": 16,
+      "visualMatchRightsPending": 14,
+      "officialSourceNeeded": 1,
+      "variantHold": 1,
+      "officialPhotoMapMatches": 0
+    },
+    "records": {
+      "listed:c25ccc6292bc0d823a9bac77": {
+        "name": "동백 딥 콜라겐 리프팅 괄사 크림 60ml",
+        "image": "https://www.roundlab.co.kr/web/product/big/202611/6f087fe073bbf6154638cafd3008da20.jpg",
+        "existingCollectorSha": "3e84ae30e38d3b2405acbb8f0a530d10f41054a22d3484892699b8f7d8f2875b",
+        "status": "web_preview_unavailable",
+        "publicationAllowed": false,
+        "nextAction": "Use authorized visual preview; preserve existing decoded SHA; do not infer image broken or repeat collection solely on preview failure."
+      }
+    },
+    "notes": [
+      "Originating browser unavailable; local DNS resolution failed; web reader could not access production domain or exact Round Lab candidate/page. No new visual approval or new collection inferred.",
+      "PR #529 already merged; #470 mergeable=false. Main and photo branch evaluators still differ; independent permission checks on the photo branch are scoped to known restricted sources, not a universal second-source requirement.",
+      "No main write, deployment, schedule or recommendation change. Latest collection metrics from completed run, not a new execution."
+    ]
   }
 }
