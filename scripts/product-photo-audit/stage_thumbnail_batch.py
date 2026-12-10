@@ -38,8 +38,10 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
                 continue
             if old.get('takedownRequested') or 'takedown' in str(old.get('rightsStatus') or '').lower(): continue
             independent=not same_page and independently_permitted_source(p,a,policy)
-            if not same_page and not independent: continue
+            # For an unrestricted direct review, one source suffices, even when the prior candidate came from another page.
+            # Known restricted assets still need a specifically permitted alternative, not just a different URL.
             if restricted(old) and not independent: continue
+            if restricted(a): continue
             if independent and old.get('sha256') and old.get('sha256')==a.get('sha256'): continue
             if not (a.get('variantVerified') is True and a.get('singleProductVerified') is True
                     and a.get('advertisingTextFreeVerified') is True

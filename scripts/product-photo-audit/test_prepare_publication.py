@@ -110,7 +110,9 @@ class PublicationTests(unittest.TestCase):
         def ready(a=a,c=c,policy=policy):
             return prepare([p],{}, {'p':c},{'p':a},policy)[1]['readyCount']
         self.assertEqual(ready(),1)
-        for bad in ({'independentImageEvidence':None},{'rightsEvidence':None},{'reuseBasis':None},{'reuseProhibited':True},{'takedownRequested':True},{'sourcePage':'https://independent.example/product/2'}):
+        self.assertEqual(ready(a={**a,'independentImageEvidence':None}),1)
+        self.assertEqual(ready(policy={**policy,'__retailer_products__':{'p':{k:v for k,v in record.items() if k!='gtin'}}}),1)
+        for bad in ({'rightsEvidence':None},{'reuseBasis':None},{'reuseProhibited':True},{'takedownRequested':True},{'sourcePage':'https://independent.example/product/2'}):
             self.assertEqual(ready(a={**a,**bad}),0)
         self.assertEqual(ready(policy={'Brand':cfg}),0)
         self.assertEqual(ready(c={**c,'rightsStatus':'prior_permission_needed'}),0)

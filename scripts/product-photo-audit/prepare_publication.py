@@ -6,17 +6,18 @@ from urllib.parse import urlsplit
 from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config
 from audit_existing_photos import repair_needed
 
-RESTRICTION_MARKERS=('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown')
+RESTRICTION_MARKERS=('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown','restricted_commercial_reuse','restricted_source_no_permission')
 
 def restricted(record):
-    return (record.get('takedownRequested') or record.get('reuseProhibited')
+    return (record.get('takedownRequested') or record.get('reuseProhibited') or record.get('collectionAccessDenied')
             or any(x in str(record.get('rightsStatus') or '').lower() for x in RESTRICTION_MARKERS))
 
 def independently_permitted_source(p,a,policy):
     """Exact per-ID separately permitted photo, never a general brand exemption."""
     if restricted(a) or a.get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain'):
         return False
-    if not all(isinstance(a.get(k),str) and a[k].strip() for k in ('rightsEvidence','independentImageEvidence')):
+    # Explicitly restricted assets still need a permitted alternative; do not require a second provenance document.
+    if not isinstance(a.get('rightsEvidence'),str) or not a['rightsEvidence'].strip():
         return False
     e=retailer_config(p,policy)
     if not e or restricted(e) or a.get('sourcePage')!=e['page'] or a.get('image') not in e['image_urls']:

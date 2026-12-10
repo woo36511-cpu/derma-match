@@ -320,7 +320,7 @@ def retailer_config(p,policy):
     e=(policy.get('__retailer_products__') or {}).get(str(p['id']))
     if not isinstance(e,dict) or e.get('accessAllowed') is not True or e.get('collectionAccessDenied') or e.get('publicationAllowed') is True: return None
     if e.get('sourceType') not in ('authorized_distributor','retailer','affiliate_asset'): return None
-    if e.get('identity')!=checkpoint_identity(p) or len(volumes(p.get('volume','')))!=1 or not gtin_key(e.get('gtin')): return None
+    if e.get('identity')!=checkpoint_identity(p) or len(volumes(p.get('volume','')))!=1 or (e.get('gtin') is not None and not gtin_key(e.get('gtin'))): return None
     if not p.get('brand') or not all(isinstance(e.get(k),str) and e[k].strip() for k in ('accessEvidence','identityEvidence','checkedAt','page')): return None
     urls=e.get('image_urls')
     if not isinstance(urls,list) or not urls or not all(isinstance(u,str) for u in urls): return None
@@ -333,14 +333,15 @@ def retailer_candidate(p,html,url,cfg):
     h=Parser(); h.feed(html)
     if h.canonical and encoded_url(urljoin(url,h.canonical))!=encoded_url(url): raise Hold('retailer_canonical_mismatch')
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
-    # Only a unique structured product with independently established manufacturer barcode.
+    # Unique structured product plus matching brand/name/size; barcode is optional evidence.
     if len(products)!=1: raise Hold('retailer_identity_ambiguous')
     n=products[0]
     if not isinstance(n.get('url'),str) or encoded_url(urljoin(url,n['url']))!=encoded_url(url): raise Hold('retailer_sku_mismatch')
     brand=n.get('brand'); brand=brand.get('name') if isinstance(brand,dict) else brand
     if not brand or norm(brand) not in {norm(p.get('brand','')),norm(p.get('brandAlias',''))}: raise Hold('retailer_brand_mismatch')
     barcodes=[n[k] for k in ('gtin','gtin8','gtin12','gtin13','gtin14') if n.get(k)]
-    if not barcodes or any(gtin_key(x)!=gtin_key(cfg['gtin']) for x in barcodes): raise Hold('retailer_gtin_mismatch')
+    expected_gtin=gtin_key(cfg.get('gtin'))
+    if expected_gtin and any(gtin_key(x)!=expected_gtin for x in barcodes): raise Hold('retailer_gtin_mismatch')
     title=n.get('name','')
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I): raise Hold('retailer_bundle_or_variant')
     match(p,title,str(n.get('size') or ''),allow_missing_volume=False)
@@ -348,7 +349,7 @@ def retailer_candidate(p,html,url,cfg):
     if not images: raise Hold('no_representative_image')
     image=images[0]; image=image.get('url') or image.get('contentUrl') if isinstance(image,dict) else image
     if not isinstance(image,str) or not image: raise Hold('no_representative_image')
-    return urljoin(url,image),title,'retailer_gtin_jsonld_review'
+    return urljoin(url,image),title,'retailer_gtin_jsonld_review' if expected_gtin and barcodes else 'retailer_identity_jsonld_review'
 
 def independent_retailer_config(p,policy):
     """Allow separately verified sources without accessing the denied origin."""
@@ -502,7 +503,7 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
         border=[sample.getpixel((x,y)) for x,y in ((0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(w//2,h-1))]
         light_border=sum(min(px)>=235 and max(px)-min(px)<=15 for px in border)>=5
     if img in seen_urls or img_final in seen_urls or digest in seen_hashes: raise Hold('duplicate_image_review')
-    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sourceType':retailer['sourceType'] if retailer else 'official','sourceEvidence':{'access':retailer['accessEvidence'],'identity':retailer['identityEvidence'],'gtin':retailer['gtin'],'checkedAt':retailer['checkedAt']} if retailer else None,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sourceType':retailer['sourceType'] if retailer else 'official','sourceEvidence':{'access':retailer['accessEvidence'],'identity':retailer['identityEvidence'],'gtin':retailer.get('gtin'),'checkedAt':retailer['checkedAt']} if retailer else None,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:

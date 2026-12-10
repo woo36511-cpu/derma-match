@@ -283,6 +283,8 @@ class Tests(unittest.TestCase):
         self.assertIsNone(collection_source({**p,'volume':'100ml'},policy))
         self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'accessAllowed':False}}}))
         self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'gtin':'8801234567890'}}}))
+        no_barcode={k:v for k,v in e.items() if k!='gtin'}
+        self.assertEqual(collection_source(p,{'__retailer_products__':{p['id']:no_barcode}}),e['page'])
         p={**p,'officialUrl':U}
         self.assertEqual(collection_source(p,{**policy,p['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
         self.assertIsNone(collection_source(p,{**policy,p['brand']:{'collectionAccessDenied':True}}))
@@ -321,6 +323,14 @@ class Tests(unittest.TestCase):
         v=collect(p,policy,Mock(),set(),set())
         self.assertEqual(v['sourceType'],'retailer'); self.assertEqual(v['status'],'review_required')
         self.assertFalse(v['rightsConfirmed']); self.assertFalse(v['visualProductVerified'])
+        no_barcode={k:v for k,v in e.items() if k!='gtin'}
+        original=n.pop('gtin13')
+        try:
+            optional=collect(p,{'__retailer_products__':{p['id']:no_barcode}},Mock(),set(),set())
+            self.assertEqual(optional['method'],'retailer_identity_jsonld_review')
+            self.assertFalse(optional['visualProductVerified'])
+        finally:
+            n['gtin13']=original
         for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml 기획'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
             original=n[key]; n[key]=value
             with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
