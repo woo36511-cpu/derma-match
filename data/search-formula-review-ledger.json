@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T13:52:00.000Z",
-  "catalogCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
+  "updatedAt": "2026-12-10T15:02:10.000Z",
+  "catalogCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
   "previousVerifiedFormulaRecords": 370,
-  "lastCheckedLookupId": "listed:99eefd5f35e5bc35eae3180f",
+  "lastCheckedLookupId": "listed:246431013004ed71df61826f",
   "nextLookupIds": [
-    "listed:d0621abb9545ae3cd4829758",
-    "listed:f664954fef03fbf7e0ef58ec",
-    "listed:689eb65cb531bb63d20c3bdb",
-    "listed:1e66621dba1ec620f7fe8f94",
-    "listed:246431013004ed71df61826f"
+    "listed:d84db7c04be7db1a8e42a267",
+    "listed:f1d7dc2f05c6e31fb83f0080",
+    "listed:fb6b5441dc58f8d59e7654be",
+    "listed:9b218edd9dd18b87c656084e",
+    "listed:cae67a67a71e6af10da626bb"
   ],
   "deferredLookupIds": [
     {
@@ -26489,11 +26489,11 @@
   ],
   "counts": {
     "searchEligible": 8452,
-    "verifiedInMain": 377,
-    "pendingInMain": 8075,
+    "verifiedInMain": 381,
+    "pendingInMain": 8071,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
+  "catalogCountCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
   "lastBatch": {
     "newVerified": 2,
     "newVerifiedLedgerOnly": 0,
@@ -26501,76 +26501,76 @@
     "reused": 0,
     "unverified": 3,
     "lookupIds": [
-      "listed:35f933401911aa3610f156cb",
-      "listed:28a29437994c3f1e46268093",
-      "listed:2779877fadfe95df22580931",
-      "listed:c5cf5aa908dfd2bf055fafdf",
-      "listed:99eefd5f35e5bc35eae3180f"
-    ],
-    "unconfirmedLookupIds": [
-      "listed:35f933401911aa3610f156cb",
-      "listed:2779877fadfe95df22580931",
-      "listed:c5cf5aa908dfd2bf055fafdf"
-    ],
-    "unconfirmedReasons": {
-      "listed:35f933401911aa3610f156cb": {
-        "status": "unverified_identity_overlap",
-        "reason": "피디알엔 에센스 100 30ml 더블 기획의 본품명과 용량은 확인했지만 단품 listed ID와 동일 공식 SKU 1038을 공유해 현재 중복 방지 게이트에서 직접 게시할 수 없음.",
-        "nextAction": "단품·더블기획 alias를 하나의 처방에 안전하게 연결하면서 기존 ID와 사용자 기록을 보존하는 규칙을 검증."
-      },
-      "listed:2779877fadfe95df22580931": {
-        "status": "unverified_current_domestic_version",
-        "reason": "올리브영 15ml 피디알엔 리들샷 부스터 샷 100은 확인했으나 공개 공식몰의 피디알엔 리들샷 100 고시와 제품명·용량이 정확히 일치하지 않음.",
-        "nextAction": "A000000268919 15ml 본품의 공식 고시 또는 판독 가능한 국내 한글 라벨 확보."
-      },
-      "listed:c5cf5aa908dfd2bf055fafdf": {
-        "status": "unverified_option_identity",
-        "reason": "30ml 기획 2종 중 어떤 본품 옵션인지 단일 listed ID만으로 확정되지 않아 하나의 공식 처방을 연결할 수 없음.",
-        "nextAction": "옵션별 상품번호와 본품명을 분리 확인하고 각 국내 처방 고시와 대조."
-      }
-    },
-    "nextLookupIds": [
       "listed:d0621abb9545ae3cd4829758",
       "listed:f664954fef03fbf7e0ef58ec",
       "listed:689eb65cb531bb63d20c3bdb",
       "listed:1e66621dba1ec620f7fe8f94",
       "listed:246431013004ed71df61826f"
     ],
-    "remainingPending": 8075,
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "bridgeNetIncreaseInMain": 0,
-    "publication": "pr_795_pending_ci",
+    "unconfirmedLookupIds": [
+      "listed:d0621abb9545ae3cd4829758",
+      "listed:689eb65cb531bb63d20c3bdb",
+      "listed:246431013004ed71df61826f"
+    ],
+    "unconfirmedReasons": {
+      "listed:d0621abb9545ae3cd4829758": {
+        "status": "unverified_set_identity",
+        "reason": "포켓몬 리들샷 100 50ml 세트는 세트·증정 구성과 단품 처방의 동일성을 listed ID 하나로 확정할 수 없음.",
+        "nextAction": "세트 본품의 국내 상품번호와 단품 SKU, 용량 및 현행 한글 라벨을 분리 확인."
+      },
+      "listed:689eb65cb531bb63d20c3bdb": {
+        "status": "unverified_identity_overlap",
+        "reason": "공식 VT SKU 2312의 국내 200ml 전성분 43개를 확인했지만 기존 lookup:vt:2312가 같은 공식 페이지를 사용하고 용량이 비어 있어 직접 게시하면 동일 제품 ID 충돌 위험이 있음.",
+        "nextAction": "기존 lookup ID와 listed ID를 안전한 alias로 연결하면서 사용자 기록과 활성 전성분을 보존하는 규칙을 검증."
+      },
+      "listed:246431013004ed71df61826f": {
+        "status": "unverified_identity_overlap",
+        "reason": "공식 VT SKU 1418의 국내 50ml 전성분 40개를 확인했지만 기존 lookup:vt:1418가 같은 공식 페이지를 사용하고 용량이 비어 있어 직접 게시하면 동일 제품 ID 충돌 위험이 있음.",
+        "nextAction": "기존 lookup ID와 listed ID를 안전한 alias로 연결하면서 사용자 기록과 활성 전성분을 보존하는 규칙을 검증."
+      }
+    },
+    "nextLookupIds": [
+      "listed:d84db7c04be7db1a8e42a267",
+      "listed:f1d7dc2f05c6e31fb83f0080",
+      "listed:fb6b5441dc58f8d59e7654be",
+      "listed:9b218edd9dd18b87c656084e",
+      "listed:cae67a67a71e6af10da626bb"
+    ],
+    "remainingPending": 8071,
+    "actualMerge": true,
+    "mergedThisBatch": 2,
+    "bridgeNetIncreaseInMain": 2,
+    "publication": "pr_796_merged_full_ci_success",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/795"
+      "https://github.com/woo36511-cpu/derma-match/pull/796"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-10T13:52:00.000Z",
-      "status": "in_progress",
-      "mergeCommit": null,
-      "prHead": "592b30b2bf7eb72359c5f626e860189e10a10f4b",
-      "regressionRunId": 48561007354,
-      "readOnlyReplayRunId": 48561007342,
-      "mainWorkflowRunId": null,
+      "checkedAt": "2026-12-10T15:02:10.000Z",
+      "status": "merged_full_ci_success_post_merge_regression_in_progress",
+      "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "prHead": "d4f45fa6635e3ffdc8c96d24a295fc9bb7cd3cac",
+      "regressionRunId": 48573075367,
+      "readOnlyReplayRunId": 48573075271,
+      "mainWorkflowRunId": 48575093608,
       "mainWorkflowConclusion": null
     },
     "bridgeDiagnostic": {
       "retailRows": 4167,
-      "readyAfterPr": 51,
-      "explicitVolumeAfterPr": 936,
-      "volumeKnownFromFieldOrNameAfterPr": 3714,
-      "identityOverlap": 9,
+      "readyAfterPr": 53,
+      "officialSourceNeedsReview": 876,
+      "exactVolumeNeedsReview": 3227,
+      "identityOverlap": 11,
       "excluded": 13
     },
     "reusedLookupIds": [],
     "recheckPendingIds": [
-      "listed:35f933401911aa3610f156cb",
-      "listed:2779877fadfe95df22580931",
-      "listed:c5cf5aa908dfd2bf055fafdf"
+      "listed:d0621abb9545ae3cd4829758",
+      "listed:689eb65cb531bb63d20c3bdb",
+      "listed:246431013004ed71df61826f"
     ]
   },
-  "mergeCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
+  "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
   "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. #792와 #793 병합분을 포함. #786 범위 변경 이전 총계와 직접 비교 불가.",
   "outOfScopeLookupIds": [
     {
@@ -31891,70 +31891,71 @@
     }
   },
   "pendingPublication": {
-    "pr": 792,
-    "status": "open_pending_full_ci_and_read_only_publication_replay",
-    "head": "55234caa0f5c6df483a9675efa89f8a80f45ecd6",
-    "baseCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+    "pr": 796,
+    "status": "merged_full_ci_success_post_merge_regression_in_progress",
+    "head": "d4f45fa6635e3ffdc8c96d24a295fc9bb7cd3cac",
+    "baseCommit": "afe6afd97b62aa07a16f65b15e81f9868cd388c0",
+    "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
     "verifiedLookupIds": [
-      "listed:c3e1a5db48d605d22f78a44"
+      "listed:f664954fef03fbf7e0ef58ec",
+      "listed:1e66621dba1ec620f7fe8f94"
     ],
     "workflowRuns": [
       {
-        "id": 48539601809,
-        "name": "Qualification approval proposal",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48539601849,
-        "name": "Serial evidence three batches verification",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48539601835,
-        "name": "Formula publication replay (read only)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 48539601860,
+        "id": 48573075450,
         "name": "Qualification evidence dry run",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48539601683,
-        "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 48539601816,
-        "name": "Serial Bioderma evidence verification",
+        "id": 48573075347,
+        "name": "Serial evidence three batches verification",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48539601665,
+        "id": 48573075337,
+        "name": "Serial Manyo evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48573075271,
+        "name": "Formula publication replay (read only)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48573075426,
         "name": "Basic care approval contract review",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48539601776,
-        "name": "Serial Manyo evidence verification",
+        "id": 48573075351,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48573075375,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48573075367,
+        "name": "Product and app regression checks",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "checkedAt": "2026-12-10T11:54:42.000Z",
+    "checkedAt": "2026-12-10T15:02:10.000Z",
     "productionDeploymentRequested": false,
     "localTestResults": {
-      "appRegression": 345,
-      "bridgeAndPublisher": 14,
-      "build": "passed",
-      "catalogAudit": 1
+      "targetedReact": 368,
+      "archiveSafetyAndPublisher": 29,
+      "build": "passed"
     }
   },
   "latestObservedProduction": {
@@ -31982,8 +31983,8 @@
   "countByCategory": {
     "cleanser": {
       "searchEligible": 1785,
-      "verifiedInMain": 108,
-      "pendingInMain": 1677
+      "verifiedInMain": 109,
+      "pendingInMain": 1676
     },
     "toner": {
       "searchEligible": 1467,
@@ -31992,13 +31993,13 @@
     },
     "serum": {
       "searchEligible": 2464,
-      "verifiedInMain": 86,
-      "pendingInMain": 2378
+      "verifiedInMain": 88,
+      "pendingInMain": 2376
     },
     "moisturizer": {
       "searchEligible": 2318,
-      "verifiedInMain": 108,
-      "pendingInMain": 2210
+      "verifiedInMain": 109,
+      "pendingInMain": 2209
     },
     "sunscreen": {
       "searchEligible": 418,
@@ -32276,6 +32277,45 @@
         "removed": [],
         "modified": []
       },
+      "handedOffToRegisteredBrandAutomation": true,
+      "productionDeploymentRequested": false
+    },
+    {
+      "pr": 795,
+      "status": "merged",
+      "head": "592b30b2bf7eb72359c5f626e860189e10a10f4b",
+      "mergeCommit": "afe6afd97b62aa07a16f65b15e81f9868cd388c0",
+      "mergedAt": "2026-12-10T14:39:56.000Z",
+      "verifiedLookupIds": [
+        "listed:28a29437994c3f1e46268093",
+        "listed:99eefd5f35e5bc35eae3180f"
+      ],
+      "readOnlyReplayRunId": 48561007342,
+      "regressionRunId": 48561007354,
+      "mainWorkflowRunId": 48570559808,
+      "mainWorkflowConclusion": "success",
+      "handedOffToRegisteredBrandAutomation": true,
+      "productionDeploymentRequested": false
+    },
+    {
+      "pr": 796,
+      "status": "merged",
+      "head": "d4f45fa6635e3ffdc8c96d24a295fc9bb7cd3cac",
+      "mergeCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "mergedAt": "2026-12-10T15:01:51.000Z",
+      "verifiedLookupIds": [
+        "listed:f664954fef03fbf7e0ef58ec",
+        "listed:1e66621dba1ec620f7fe8f94"
+      ],
+      "unconfirmedLookupIds": [
+        "listed:d0621abb9545ae3cd4829758",
+        "listed:689eb65cb531bb63d20c3bdb",
+        "listed:246431013004ed71df61826f"
+      ],
+      "readOnlyReplayRunId": 48573075271,
+      "regressionRunId": 48573075367,
+      "mainWorkflowRunId": 48575093608,
+      "mainWorkflowConclusion": null,
       "handedOffToRegisteredBrandAutomation": true,
       "productionDeploymentRequested": false
     }
