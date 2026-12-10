@@ -100,7 +100,12 @@ export const stores = {
   medipeel: cafe("메디필", "MEDI-PEEL", "www.medipeel.co.kr",
     [1, 2, 3, 4, 5].map(page => [`list${page}`, `/product/list.html?cate_no=795&page=${page}`])),
   dewytree: cafe("듀이트리", "DEWYTREE", "www.dewytree.com", [["list", "/category/product/64/"]]),
-  skinnlab: cafe("스킨앤랩", "SKIN&LAB", "www.skinnlab.com", [["list", "/product/list.html?cate_no=72"]]),
+  skinnlab: cafe("스킨앤랩", "SKIN&LAB", "www.skinnlab.com", [
+    ...[1, 2, 3].map(page => [`all${page}`, `/product/list.html?cate_no=72&page=${page}`]),
+    ["toner-serum", "/product/list.html?cate_no=46"],
+    ["cream", "/product/list.html?cate_no=47"],
+    ["cleansing", "/product/list.html?cate_no=44"],
+  ]),
   pyunkangyul: cafe("편강율", "Pyunkang Yul", "pyunkangyul.com",
     [227, 231, 186].map(category => [`list${category}`, `/product/list_thumb.html?cate_no=${category}`])),
   skinfood: { brand: "스킨푸드", alias: "SKINFOOD", domain: "www.theskinfood.com", type: "makeshop", encoding: "utf-8",
@@ -389,7 +394,11 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   // Hold the Korean Comfort Zone ampoule packs and specialist or ambiguous listings for item review.
   if (storeKey === "comfortzone" && (["31", "33", "65", "74", "76", "129", "154"].includes(id) || /샤워|미스트/u.test(name))) return null;
   const bundleName = storeKey === "etude" ? name.replace(/^순정 2x(?= 베리어 보습 크림)/iu, "순정") : name;
-  if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) || skip.test(name) ||
+  // The Korean SKIN&LAB toner/serum category explicitly lists SKU 145 as a facial serum.
+  // Keep the general eye-care exclusion for every other unverified listing.
+  const verifiedSkinnlabEyeSerum = storeKey === "skinnlab" && id === "145" && /바쿠치올\s*아이\s*세럼/u.test(name);
+  if (getAdultFacialScopeIssue({ id: `lookup:${storeKey}:${id}`, name, brand: store.brand }) || isFragranceProduct(name) ||
+      (!verifiedSkinnlabEyeSerum && skip.test(name)) ||
       /\b[2345]\s*[xX]\b|[\d.]\s*(?:ml|g)\s*[xX×*]|\bset\b/i.test(bundleName)) return null;
   if (storeKey === "jumiso") name = name.replace(/^\[(?:글로우픽\s*1위|흔적\/모공케어|데일리 톤\/결 케어|보습장벽클렌징|항산화광채케어|장벽회복기능성)\]\s*/u, "");
   name = name.replace(/^\s*(?:\[(?:NEW|대용량|단품|정품|비건|한정)\]\s*)+/iu, "");
@@ -427,6 +436,12 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
+  // These names are ambiguous on their own, but the Korean official catalog places them
+  // in toner/serum and cream respectively.
+  if (storeKey === "skinnlab") {
+    if (id === "145" && /바쿠치올\s*아이\s*세럼/u.test(name)) category = "serum";
+    if (id === "66" && /베리어덤\s*릴리프\s*밤/u.test(name)) category = "moisturizer";
+  }
   if (storeKey === "embryolisse" && id === "15" && /미셀라\s*로션/u.test(name)) category = "cleanser";
   if (storeKey === "comfortzone" && ["79", "85"].includes(id) && /크림\s*투\s*오일|페이스\s*워시/u.test(name)) category = "cleanser";
   if (storeKey === "pevonia" && ["21", "175", "666", "674"].includes(id) && /로션$/u.test(name))

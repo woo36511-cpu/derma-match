@@ -336,6 +336,27 @@ test("a spaced sunscreen name is indexed while BB cream is excluded", () => {
     [["스킨앤랩 틴티드 선 스크린", "sunscreen"]]);
 });
 
+test("SKIN&LAB keeps officially categorized facial serum and cream while excluding masks", async () => {
+  const catalog = await loadCatalogStores(stores);
+  assert.deepEqual(catalog.skinnlab.paths, [
+    ["site", "/sitemap.xml"], ["home", "/"],
+    ["all1", "/product/list.html?cate_no=72&page=1"],
+    ["all2", "/product/list.html?cate_no=72&page=2"],
+    ["all3", "/product/list.html?cate_no=72&page=3"],
+    ["toner-serum", "/product/list.html?cate_no=46"],
+    ["cream", "/product/list.html?cate_no=47"],
+    ["cleansing", "/product/list.html?cate_no=44"],
+  ]);
+  const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
+  const html = row(145, "바쿠치올 아이 세럼 15ml") + row(66, "베리어덤 릴리프 밤 50ml") +
+    row(157, "포어베리어 퓨리파잉 클레이 마스크 투 폼 100ml") + row(200, "아이 크림 15ml");
+  assert.deepEqual(extractOfficialListings(html, "skinnlab", catalog.skinnlab)
+    .map(({ id, category, volume }) => [id, category, volume]), [
+      ["lookup:skinnlab:145", "serum", "15ml"],
+      ["lookup:skinnlab:66", "moisturizer", "50ml"],
+    ]);
+});
+
 test("MEDI-PEEL keeps domestic skincare and skips export, accessory, image and multipack records", () => {
   const slugs = ["히알루론산-레이어-물톡스-앰플-30ml", "해외전용-상품-피토-시카놀-토너",
     "딥-클렌징-해면", "메조-콜라겐-토너-제품-이미지", "클리어-폼-클렌저-20-120ml-11"];
