@@ -1,3 +1,6 @@
+import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
+import {createRequire as functionalRequire} from 'node:module';
+const functionalRecords=functionalRequire(import.meta.url)('../../src/data/qualificationFunctionalReviewRecords.json');
 import { createHash } from 'node:crypto';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js';
@@ -46,7 +49,7 @@ function evidenceItem(e, key, f, hash) {
     Number.isFinite(Date.parse(x.checkedAt)) && typeof x.value !== 'undefined' ? x : null;
 }
 
-export function evaluate({lookupId, listing, formula:f, existing, evidence:e, excluded=false, scopeIssue=null, now=Date.now()}) {
+export function evaluate({lookupId, listing, formula:f, existing, evidence:e, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now()}) {
   const base = {lookupId,ruleVersion:RULE_VERSION};
   const stop = (status,gaps,extra={}) => ({...base,status,gaps,...extra});
   if (!listing || !f) return stop('hold',['missing_listing_or_formula']);
@@ -70,13 +73,16 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
     texture:'미확인', irritation:signals.cautionSignals.length ? '개별 성분 주의 신호; 실제 자극도 미확인' : '실제 자극도 미확인',
     hydrationLevel:null, sensitivitySafe:false };
   const details = {facts,estimates};
+  const functional=functionalReview.classifyFunctional({id:lookupId,hash,evidence:e,reviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
+  const functionalBlock=functionalReview.functionalGap(functional,{isSun:f.category==='sunscreen'});
   if (existing?.catalogAudit?.status === 'reviewed') {
     const locked = same(existing.fullIngredients,f.ingredients) && existing.name===listing.name && existing.volume===f.volume &&
       existing.brand===listing.brand && sameReviewedProductPage(existing.link,f.sourceUrl) && existing.category===(f.category==='moisturizer'?'cream':f.category);
-    return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],details);
+    return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],functional.status==='source_conflict'||functional.pendingIdentityReview?{...details,functionalRecheck:functionalBlock}:details);
   }
   const get = key => e?.lookupId===lookupId ? evidenceItem(e,key,f,hash) : null;
   const gaps = required.filter(k=>!get(k));
+  if(functionalBlock)gaps.push(functionalBlock);
   if (get('facialUse')?.value !== 'face') gaps.push('adult_face_use_unconfirmed');
   if (!String(get('useDirections')?.value??'').trim()) gaps.push('usage_unconfirmed');
   if (get('tolerabilityReview')?.value !== 'general_use_no_unresolved_signal') gaps.push('tolerability_review_incomplete');
@@ -92,7 +98,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   const t = Object.hasOwn(templates,fit) ? templates[fit] : null;
   const texture = get('texture')?.value;
   if (!['light','medium','rich'].includes(texture)) gaps.push('texture_fit_unconfirmed');
-  if (signals.cautionSignals.length && get('riskResolution')?.value !== 'reviewed_general_use_with_cautions') gaps.push('ingredient_caution_review');
+  if ((signals.cautionSignals.length || functionalReview.additionalActiveReview(f.ingredients)) && get('riskResolution')?.value !== 'reviewed_general_use_with_cautions') gaps.push('ingredient_caution_review');
   // No automatic special-treatment claims from ingredient presence, no pad-to-toner substitution.
   if (f.category==='toner' && /패드|\bpad\b/iu.test(f.name)) gaps.push('pad_routine_compatibility_review');
   if (!isSun && !isCleanser && signals.toneRelated.some(x=>/트라넥사믹애씨드|알파-알부틴/u.test(x))) gaps.push('functional_addon_review');
@@ -115,9 +121,9 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
   // An independent ordinary-care route needs explicit official target, format and
   // precautions, not a synthetic fitBand/tolerability claim. It cannot rescue a
   // prior hold or a special-use, mismatched or high-caution product.
-  if (gaps.length && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
+  if (gaps.length && !functionalBlock && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
       ['skinTarget','routineFormat','precautions'].every(k=>get(k))) {
-    const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now});
+    const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now,functionalReviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
     if(holistic.status==='ready_for_review')return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:holistic.draft.hydrationLevel,texture:holistic.draft.texture,careProfile:holistic.draft.careProfile},draft:holistic.draft});
   }
   if (gaps.length) return stop('hold',[...new Set(gaps)],details);
@@ -130,7 +136,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, ex
     ...(isSun?{sunProtection}:{hydrationLevel:t.hydrationLevel}),texture,
     concerns:isSun?[]:[role],ingredients:[...new Set(Object.values(signals).flat())],fullIngredients:f.ingredients,
     careProfile,skinTypes:isSun?['중성']:t.skinTypes,shortReason:'공식 용도 및 제형에 근거한 보수적 비교 후보',
-    caution,sensitivitySafe:false,beginnerFriendly:signals.cautionSignals.length===0,link:f.sourceUrl,
+    caution,sensitivitySafe:false,beginnerFriendly:signals.cautionSignals.length===0&&!functionalReview.additionalActiveReview(f.ingredients),link:f.sourceUrl,
     usageType:category,usage:{when:'공식 사용법에 따름',howToUse:[get('useDirections').value],caution},
     catalogAudit:{status:'reviewed',reviewedAt:String(get('useDirections').checkedAt).slice(0,10),formulaStatus:'domestic_official',
       careProfileSource:'internal_conservative_assessment',careProfileNote:'공식 동일 제품 용도·제형·적합도 근거를 보수적 내부 템플릿으로 변환. 임상 효능 및 자극 확률이 아님.',

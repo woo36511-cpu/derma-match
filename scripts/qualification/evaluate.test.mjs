@@ -533,7 +533,7 @@ test('serial 2026-12-09 BOHO Goodal Avene descriptive evidence reduces only veri
   const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
   assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
   assert.equal(z.estimates.sensitivitySafe,false);assert.equal(z.estimates.hydrationLevel,null);
-  assert.ok(z.gaps.length<a.gaps.length);assert.ok(z.gaps.every(g=>a.gaps.includes(g)));
+  assert.ok(z.gaps.length<a.gaps.length);assert.deepEqual(z.gaps.filter(g=>!a.gaps.includes(g)),id==='listed:ff0a20456ac872239a87512b'?['separate_special_use_review']:[]);
   changes.push({id,formulaHash:rows[id].formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps});
  }
  const repeat=reconcileBatches({...args,main:result.evidence});
@@ -572,7 +572,7 @@ test('serial CKD and Goodal six reviewed rows replay without changing existing d
  const changes=ids.map(id=>{const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
    assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);
    assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
-   assert.ok(z.gaps.length<a.gaps.length);assert.ok(z.gaps.every(g=>a.gaps.includes(g)));
+   assert.ok(z.gaps.length<a.gaps.length);assert.deepEqual(z.gaps.filter(g=>!a.gaps.includes(g)),id==='listed:96eed3b55a31a67bba645dc3'?['separate_special_use_review']:[]);
    return {id,formulaHash:rows[id].formulaHash,removed:a.gaps.filter(g=>!z.gaps.includes(g)),remaining:z.gaps};
  });
  const repeat=reconcileBatches({...args,main:result.evidence});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
@@ -845,4 +845,55 @@ test('20261210 serial NDP and Numbuzin evidence preserves earlier rows and holds
  for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
  assert.deepEqual({main,published,formulas,approvals},snapshot);
  console.log('NDP_NUMBUZIN_SERIAL '+JSON.stringify({added:result.added,addedFacts:result.addedFacts,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+});
+
+test('functional four-state parser and linked research records',async()=>{
+ const {createRequire}=await import('node:module');const require=createRequire(import.meta.url);
+ const F=require('../../src/utils/qualificationFunctionalReview.js'),records=require('../../src/data/qualificationFunctionalReviewRecords.json');
+ const id='lookup:fixture',hash='fixture-hash';
+ const run=(label)=>F.classifyFunctional({id,hash,evidence:{lookupId:id,formulaHash:hash,observations:{functionalLabel:label}}});
+ for(const [label,status] of [
+ ['해당없음','not_applicable'],['해당사항 없음','not_applicable'],['기능성 해당사항 없음','not_applicable'],['기능성 해당 사항 없음','not_applicable'],['기능성 화장품 심사 해당없음 표시','not_applicable'],['기능성 심사/보고 N 표시','not_applicable'],['기능성화장품심사필유무 무','not_applicable'],['기능성 화장품 심사(또는 보고)를 필함 / N','not_applicable'],['기능성 표시 미확인','unknown'],['미백 기능성 미확인','unknown'],['미백 기능성 해당 없음','unknown'],['','unknown'],
+ ['공식 상품정보고시: 미백기능성; 객관적 효과 크기 미확인','confirmed'],['미백·주름개선 기능성 표시','confirmed'],['미백·주름개선 기능성 표시; 효과 크기 미확인','confirmed'],['주름개선 및 미백기능성 표시; 효과 수치 미확인','confirmed'],['미백·주름개선·자외선차단 표시','confirmed'],['미백 기능성 표시','confirmed'],['미백·주름개선','confirmed'],['미백 기능성 표시; 정량 효능 결과 아님','confirmed'],['기능성 심사 또는 보고 표시; 세부 기능 및 정량 효능 미확인','confirmed'],['기능성 심사 또는 보고 표시; 공식 분류 주름/탄력. 구체적 기능 및 효과 크기 미확인.','confirmed'],['용기 주름개선 표시 주장, 기능성 보고서 원본 확인 중이라는 제조사 설명. 정식 기능성 증빙과 분리.','confirmed'],['미백 및 주름개선 이중 기능성 표시','confirmed'],['공식 표시: 미백/주름개선 2중 기능성. 효능 크기 및 내약성 실측 아님.','confirmed'],['미백·주름개선 이중 기능성 / 고시 해당 없음','source_conflict'],['미백 기능성; 해당 없음','source_conflict'],['기능성 심사 또는 보고 표시; 해당 사항 없음','source_conflict']
+ ])assert.equal(run(label).status,status,label);
+ const avca=records['lookup:avca:236'],arg={id:avca.lookupId,hash:avca.formulaHash,reviewRecord:avca};
+ assert.equal(F.classifyFunctional(arg).status,'unknown');assert.equal(F.functionalGap(F.classifyFunctional(arg)),'functional_identity_review_pending');
+ const reviewed={...avca,status:'reviewed_conflict_signal_only',identityReviewed:true};
+ assert.equal(F.classifyFunctional({...arg,reviewRecord:reviewed}).status,'source_conflict');
+ for(const x of [{...arg,id:'other'},{...arg,hash:'old'}]){assert.equal(F.classifyFunctional(x).status,'unknown');assert.equal(F.functionalGap(F.classifyFunctional(x)),null);}
+ assert.equal(F.functionalGap({status:'confirmed'},{isSun:true}),null);
+ assert.equal(F.functionalGap({status:'source_conflict'},{isSun:true}),'functional_source_conflict_review');
+ for(const x of ['코직애씨드','바쿠치올','Bakuchiol (100ppm)'])assert.equal(F.additionalActiveReview([x]),true);
+ for(const x of ['나이아신아마이드','아데노신','글리세린','코직애씨드유도체'])assert.equal(F.additionalActiveReview([x]),false);
+});
+
+test('functional four-state full-catalog baseline comparison and AVCA identity lock',async()=>{
+ const {evaluateBatch:baseline}=await import('./evaluate.baseline.fixture.mjs');
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const require=createRequire(import.meta.url);
+ const scopeCheck=require('../../src/utils/getAdultFacialScopeIssue.js');
+ const functional=require('../../src/utils/qualificationFunctionalReview.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [evidenceById,formulas,approvals,base,expansion,retail,sources,records]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/catalogRecommendationApprovals.json'),read('../../src/data/routineLookupProducts.json'),read('../../src/data/routineLookupExpansion.json'),read('../../src/data/retailRoutineLookup.json'),read('../../src/data/listedFormulaSources.json'),read('../../src/data/qualificationFunctionalReviewRecords.json')]);
+ const args={listings:qualificationListings(base,expansion,retail,sources),formulas,approvals,evidenceById,scopeCheck},snapshot=structuredClone({...args,scopeCheck:null});
+ const before=baseline(args),after=evaluateBatch(args);
+ assert.equal(before.length,Object.keys(formulas).length);assert.equal(after.length,before.length);
+ const changes=[];
+ for(let i=0;i<before.length;i++){
+  const b=before[i],z=after[i],id=b.lookupId;assert.equal(z.lookupId,id);
+  const record=records[id],f=formulas[id],review=functional.classifyFunctional({id,hash:fingerprint(f),evidence:evidenceById[id],reviewRecord:record});
+  const gap=functional.functionalGap(review,{isSun:f.category==='sunscreen'});
+  if(!gap&&!functional.additionalActiveReview(f.ingredients))assert.deepEqual(z,b,id);
+  if(b.status==='existing_reviewed'||b.status==='excluded')assert.equal(z.status,b.status,id);
+  if(gap&&z.status!=='existing_reviewed'&&z.status!=='excluded'&&z.formulaHash)assert.equal(z.status,'hold',id);
+  if(b.status!==z.status||JSON.stringify(b.gaps)!==JSON.stringify(z.gaps))changes.push({id,before:b.status,after:z.status,beforeGaps:b.gaps,afterGaps:z.gaps});
+ }
+ const id='lookup:avca:236';assert.equal(formulas[id].ingredients.length,31);assert.equal(fingerprint(formulas[id]),records[id].formulaHash);
+ assert.equal(after.find(x=>x.lookupId===id).status,'hold');assert.ok(after.find(x=>x.lookupId===id).gaps.includes('functional_identity_review_pending'));
+ assert.equal(functional.classifyFunctional({id,hash:records[id].formulaHash,reviewRecord:{...records[id],status:'reviewed_conflict_signal_only',identityReviewed:true}}).status,'source_conflict');
+ assert.deepEqual({...args,scopeCheck:null},snapshot);
+ const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+ console.log('FUNCTIONAL_FULL_COMPARISON '+JSON.stringify({before:counts(before),after:counts(after),changes}));
 });

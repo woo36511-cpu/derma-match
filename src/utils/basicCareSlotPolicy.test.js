@@ -108,3 +108,12 @@ test("reviewed standalone milk is allowed only with explicit same-SKU ordinary r
  {...pass,formula:{...formula,ingredients:[...formula.ingredients,"향료"]}}
  ])expect(expandedBasicCareGate(v)).toBe(false);
 });
+
+test("functional states route consistently at runtime",async()=>{
+ const {id,f,e,r,args}=await fixture("toner");
+ for(const [label,pass] of [["기능성 심사/보고 N 표시",true],["미백 기능성 미확인",true],["기능성 심사 또는 보고 표시; 세부 기능 미확인",false],["미백·주름개선 이중 기능성 / 고시 해당 없음",false]]){
+  const row={...e,observations:{functionalLabel:label}};
+  expect(await selectReviewedBasicCare({...args,evidenceData:{[id]:row}})).toHaveLength(pass?1:0);
+  expect(expandedBasicCareGate({slot:"toner",record:r,formula:f,evidence:row,directions:e.facts.useDirections.value,now})).toBe(pass);
+ }
+});

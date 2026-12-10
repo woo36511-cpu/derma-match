@@ -1,3 +1,4 @@
+import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 // Ordinary facial-care comparison, based on historical catalog review practice.
  // All numeric values are conservative routing heuristics, not measured performance.
 export const HOLISTIC_RULE='holistic-ordinary-care-v1';
@@ -31,7 +32,7 @@ export function validHolisticFact(key,x){
  if(key==='precautions')return x?.value==='ordinary_use_precautions'&&typeof x.quote==='string'&&/이상|자극|상처|붉|가려|irritation|discontinue|wound/iu.test(x.quote);
  return false;
 }
-export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now=Date.now()}){
+export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,functionalReviewRecord,now=Date.now()}){
  if(!categories.has(f.category))return {status:'outside_policy',gaps:[]};
  if(existing)return {status:'existing_profile_review',gaps:[]};
  const facts=Object.fromEntries(keys.map(k=>[k,get(k)]).filter(([,x])=>x&&current(x.checkedAt,now)&&x.unresolvedConflict!==true));
@@ -48,9 +49,11 @@ export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,e
  const signals=Object.fromEntries(Object.entries(ingredients).map(([k,re])=>[k,f.ingredients.filter(x=>re.test(normalize(x)))]));
  const o=e?.observations??{};
  // Only positive, reviewed facts fill eligibility; observation text is a conservative veto/hint.
- const claims=[f.name,o.officialClaim,o.officialCaution,o.officialCautionQuote,o.functionalLabel,o.functionalClaim,o.officialFunctionality,o.officialFunctional,o.officialFormat,o.internalCaution,o.caution,facts.role?.quote,facts.useDirections?.quote,value('useDirections')].filter(x=>typeof x==='string').join(' ');
- if(special.test(claims))gaps.push('separate_special_use_review');
- if(signals.caution.length)gaps.push('individual_caution_review');
+ const claims=[f.name,o.officialClaim,o.officialCaution,o.officialCautionQuote,...functionalReview.functionalClaimText(o),o.officialFormat,o.internalCaution,o.caution,facts.role?.quote,facts.useDirections?.quote,value('useDirections')].filter(x=>typeof x==='string').join(' ');
+ const functionalBlock=functionalReview.functionalGap(functionalReview.classifyFunctional({id:lookupId,hash,evidence:e,reviewRecord:functionalReviewRecord}));
+ if(functionalBlock)gaps.push(functionalBlock);
+ if(special.test(claims)&&!functionalBlock)gaps.push('separate_special_use_review');
+ if(signals.caution.length||functionalReview.additionalActiveReview(f.ingredients))gaps.push('individual_caution_review');
  if(e?.unresolvedConflict===true||o.unresolvedVersionConflict===true||o.unresolvedConflict===true||Object.values(e?.facts??{}).some(x=>x?.unresolvedConflict===true))gaps.push('source_conflict_review');
  if(cleanser){
   if(!['foam','gel'].includes(value('routineFormat'))||!/폼|거품|젤|foam|gel/iu.test(f.name)||/밀크|오일|워터|미셀라|milk|oil|micellar/iu.test(f.name))gaps.push('rinse_format_review');

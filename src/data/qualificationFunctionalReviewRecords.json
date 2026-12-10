@@ -1,0 +1,27 @@
+{
+  "lookup:avca:236": {
+    "lookupId": "lookup:avca:236",
+    "formulaHash": "0d6967d7e9734a9ef592fd2cd9734c4b6cf615bb40dd978a274af5a1273e1e7c",
+    "status": "pending_identity_review",
+    "identityReviewed": false,
+    "researchOnly": true,
+    "recordSource": "https://github.com/woo36511-cpu/derma-match/pull/780/files",
+    "identityNote": "PR #780: GS 상품번호 및 31개 성분 일치, 저분자 표기 차이 및 제조 배치 미확인",
+    "assertions": [
+      {
+        "status": "confirmed",
+        "field": "functional_report",
+        "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1079017034",
+        "text": "기능성 보고 자료와 미백·주름개선 이중 기능성 표시 (PR #780 조사 내용 요약, 원문 인용 아님)",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "status": "not_applicable",
+        "field": "mandatory_disclosure",
+        "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1079017034",
+        "text": "필수 고시 기능성 해당사항없음 (PR #780 조사 내용 요약, 원문 인용 아님)",
+        "checkedAt": "2026-12-10"
+      }
+    ]
+  }
+}

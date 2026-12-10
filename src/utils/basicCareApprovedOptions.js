@@ -1,3 +1,5 @@
+import functionalReview from "./qualificationFunctionalReview";
+import functionalRecords from "../data/qualificationFunctionalReviewRecords.json";
 import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
@@ -81,18 +83,19 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    p.volume!==f.volume||r.volume!==f.volume||p.officialUrl!==f.sourceUrl||r.sourceUrl!==f.sourceUrl||
    resolved.name!==f.name||resolved.category!==f.category||resolved.volume!==f.volume||resolved.officialUrl!==f.sourceUrl||
    !/^https:\/\//.test(f.sourceUrl)||!validDate(f.checkedAt,now)||!Array.isArray(f.ingredients)||
-   f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||
+   f.ingredients.some(x=>typeof x!=='string'||!x.trim()||caution.test(x))||functionalReview.additionalActiveReview(f.ingredients)||
    (slot==='cream'&&(!f.ingredients.some(x=>humectant.test(x))||!f.ingredients.some(x=>emollient.test(x))||f.hydrationSignal!==true))||(e&&(e.lookupId!==id||e.formulaHash!==r.formulaHash)) )continue;
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
+  if(functionalReview.functionalGap(functionalReview.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalRecords[id]})))continue;
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
   if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;
   const fact=k=>resolvedFacts.facts[k]?.value??null;
   const directions=fact('useDirections');
   if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
-  if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,evidence:{...e,facts:resolvedFacts.facts,observations:resolvedFacts.observations},directions,now}))continue;
+  if(slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,hash,lookupId:id,functionalReviewRecord:functionalRecords[id],evidence:{...e,facts:resolvedFacts.facts,observations:resolvedFacts.observations},directions,now}))continue;
   const officialFinish=fact('texture'),descriptor=resolvedFacts.graded.descriptive.texture;
   const verifiedFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)&&descriptor?.value===officialFinish&&['A','B'].includes(descriptor.tier)&&['canonical_record','declared_formula_match'].includes(descriptor.link);
   const manufacturerFinish=verifiedFinish?officialFinish:null;
