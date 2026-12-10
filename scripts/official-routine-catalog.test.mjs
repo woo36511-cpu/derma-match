@@ -336,7 +336,7 @@ test("a spaced sunscreen name is indexed while BB cream is excluded", () => {
     [["스킨앤랩 틴티드 선 스크린", "sunscreen"]]);
 });
 
-test("SKIN&LAB keeps officially categorized facial serum, cream and wash hybrids", async () => {
+test("SKIN&LAB keeps officially categorized facial serum and cream while excluding masks", async () => {
   const catalog = await loadCatalogStores(stores);
   assert.deepEqual(catalog.skinnlab.paths, [
     ["site", "/sitemap.xml"], ["home", "/"],
@@ -354,7 +354,6 @@ test("SKIN&LAB keeps officially categorized facial serum, cream and wash hybrids
     .map(({ id, category, volume }) => [id, category, volume]), [
       ["lookup:skinnlab:145", "serum", "15ml"],
       ["lookup:skinnlab:66", "moisturizer", "50ml"],
-      ["lookup:skinnlab:157", "cleanser", "100ml"],
     ]);
 });
 
