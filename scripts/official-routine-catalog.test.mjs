@@ -26,6 +26,18 @@ test("facial catalog rejects identifiable baby, scalp and diaper products", () =
   assert.deepEqual(extractOfficialListings(html, "goongbe", store).map(p => p.id), ["lookup:goongbe:1"]);
 });
 
+test("Cell Fusion C imports both 썬 세럼 titles as sunscreen and skips regulated ointment", () => {
+  const row = (id, title) => `<div class="name"><a href="/product/detail.html?product_no=${id}">상품명 : ${title}</a></div>`;
+  const html = row(567, "레이저 UV 포어 썬 세럼 40ml") +
+    row(636, "나이아신 잡티 썬 세럼 40ml") + row(229, "센테카솔 연고 40ml") +
+    row(900, "피부결 토닝 세럼 30ml");
+  assert.deepEqual(extractOfficialListings(html, "cellfusionc", stores.cellfusionc)
+    .map(({ id, category }) => [id, category]), [
+    ["lookup:cellfusionc:567", "sunscreen"], ["lookup:cellfusionc:636", "sunscreen"],
+    ["lookup:cellfusionc:900", "serum"],
+  ]);
+});
+
 test("Yon-Ka follows the Korean facial categories for cleanser, toner and serum", async () => {
   const store = (await loadCatalogStores(stores)).yonka;
   const row = (id, title) => `<a href="/product/detail.html?product_no=${id}"><img alt="${title}"></a>`;
