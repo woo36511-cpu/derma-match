@@ -11057,5 +11057,61 @@
     },
     "productionBrowserVerification": "unverified",
     "changes": "Audit evidence only. No photo map, publication, approval or schedule changes."
+  },
+  "photoPublicationVerification20261211_02": {
+    "checkedAt": "2026-12-11T02:16:40+09:00",
+    "runId": 48592919405,
+    "validatedCommit": "34d1dca7112ba537064dbdfde680fc8d3236c46c",
+    "checkpointBlob": "167f051e84a31808c39391cb560a3d301a26f9d7",
+    "runMetrics": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "publicationCandidates": 409,
+      "readyCount": 1,
+      "approvalCount": 53,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "pythonTestsPassed": 86,
+      "appTestsPassed": 24,
+      "checkpointPersisted": true,
+      "rawCheckpointRows": 2800,
+      "rawCheckpointStatus": {
+        "hold": 2421,
+        "review_required": 379
+      },
+      "mainPhotoCount": 507,
+      "registeredRetailerRoutes": 0
+    },
+    "records": {
+      "listed:cfcbb74bd13c2020de4e5194": {
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "sourceType": "retailer",
+        "sourcePage": "https://m.ssg.com/item/itemView.ssg?itemId=1000636798009",
+        "officialReference": "https://m.roundlab.co.kr/product/list.html?cate_no=100&page=1",
+        "status": "reference_rejected_stale_offer",
+        "evidence": "SSG listing title and product notice identify 250ml, but detail explicitly states expiry 2025-01-12. Current official category lists 150ml and 200ml; neither is a valid 250ml replacement. Existing Olive Young image candidate URLs retained without duplicate download. SSG linked images not inspected; no visual approval, automated access or reuse permission inferred.",
+        "nextAction": "Find current exact 250ml source; do not substitute 150/200ml or stale package."
+      }
+    },
+    "publicationDiagnostic": {
+      "readyId": "listed:136270e28249869446e032a5",
+      "mainMappingPresent": false,
+      "source": "Completed dry-run and current main mapping",
+      "productionBrowserVerification": "unverified",
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "mainSchedule": "20 * * * *",
+      "vercelAutomaticGitDeployment": false
+    },
+    "retailerVolumeDiagnostic": {
+      "status": "code_review_only",
+      "finding": "retailer_config requires len(volumes(p.get('volume','')))==1 and retailer_candidate calls strict match_photo_page; products whose sole explicit volume is in the catalog title cannot enter retailer route despite exact identity. Existing catalog_title_volume helper currently explicitly excludes retailer matches. Need strict comparison of one unambiguous title ml/g with observed size, never mutate stored volume, preserve mismatches and access restrictions. Actual affected count not established; no retailer registrations yet.",
+      "nextAction": "Regression-test title-volume fallback on reviewed retailer records and reject ambiguous/contradictory volumes; use real source evidence before enabling any route."
+    },
+    "changes": "Audit only. Previous correction CI collect and persist completed; no new image or operational display verified. No code, photo map, product identity, recommendation, merge or deploy changes."
   }
 }
