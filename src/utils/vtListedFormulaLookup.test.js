@@ -6,6 +6,8 @@ import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProdu
 test.each([
   ["listed:da915d1f1cb47bee93fb1c4b", "50ml", 47],
   ["listed:3cd85b4e973849240336029f", "50ml", 30],
+  ["listed:28a29437994c3f1e46268093", "50ml", 55],
+  ["listed:99eefd5f35e5bc35eae3180f", "30ml", 31],
 ])("publishes the exact domestic VT disclosure for %s without recommendation approval", (id, volume, ingredientCount) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category: "serum", listingOnly: true, formulaVerified: false });
@@ -24,6 +26,9 @@ test.each([
   ["listed:3e83fc85c61860aaa591f949", "30ml"],
   ["listed:837ae91def8ff1054e80365a", "15ml"],
   ["listed:5bc394a7fc70dd3b9c7b6dbb", "30ml"],
+  ["listed:2779877fadfe95df22580931", "15ml"],
+  ["listed:c5cf5aa908dfd2bf055fafdf", "30ml"],
+  ["listed:35f933401911aa3610f156cb", "30ml"],
 ])("keeps the unresolved VT listing %s searchable but formula-unpublished", (id, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ formulaVerified: false });
