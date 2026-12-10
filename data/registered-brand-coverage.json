@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T09:57:51.247Z",
-  "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+  "updatedAt": "2026-12-10T10:07:00.563Z",
+  "baseCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 236,
     "brandsFullyCovered": 9,
     "newCandidates": 2,
-    "pendingPublication": 0
+    "pendingPublication": 2
   },
   "brands": {
     "비오투름": {
@@ -56986,8 +56986,9 @@
           "sourceUrl": "https://aespia.co.kr/product/%EC%BB%B4%ED%8F%AC%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC/21/category/174/display/1/",
           "checkedAt": "2026-12-10",
           "domesticDiscontinued": "not_indicated_in_official_detail",
-          "status": "pr_ci_pending",
-          "pr": 787
+          "status": "merged_pending_production",
+          "pr": 787,
+          "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6"
         },
         {
           "brand": "소티스",
@@ -57002,8 +57003,9 @@
           "sourceUrl": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%EC%97%90%EC%84%BC%EC%8A%A4/240/category/175/display/1/",
           "checkedAt": "2026-12-10",
           "domesticDiscontinued": "not_indicated_in_official_detail",
-          "status": "pr_ci_pending",
-          "pr": 787
+          "status": "merged_pending_production",
+          "pr": 787,
+          "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6"
         }
       ],
       "unconfirmed": [
@@ -57172,7 +57174,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 3,
+    "nextProductionPending": 2,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -57228,7 +57230,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "21f8aa5de0e592a845c1ff74b1b972c09b1b8c8e",
+    "latestUnpublishedMain": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -57664,12 +57666,12 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "247b4063eaaa9db7a82480aa445f642b2cafc84d",
+      "commit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
       "workflowRuns": [
         {
-          "id": 48071593240,
-          "status": "completed",
-          "conclusion": "success"
+          "id": 48521534815,
+          "status": "in_progress",
+          "conclusion": null
         }
       ]
     },
@@ -57753,21 +57755,14 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-10T09:45:09.000Z",
-      "createdAt": "2026-12-10T09:45:20.085Z",
-      "sha": "57228598ae91c54feeef77818ea049a8123bb372",
-      "deploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
-      "slotStartedAt": "2026-12-10T07:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "readyAt": "2026-12-10T09:46:01.729Z",
-      "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-10T09:51:24.379Z",
-      "mainWorkflowRunId": 48508196382,
-      "productionSearchVerifiedThisRun": 1,
-      "nextEligibleAt": "2026-12-10T15:45:20.085Z"
+      "status": "deferred_current_slot_and_minimum_six_hour_interval",
+      "latestMain": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+      "mainWorkflowRunId": 48521534815,
+      "mainWorkflowStatus": "in_progress",
+      "nextEligibleAt": "2026-12-10T15:45:20.085Z",
+      "checkedAt": "2026-12-10T10:07:00.563Z"
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -57956,7 +57951,7 @@
     },
     "currentRoundProductionSearchVerified": 1,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "minimum_six_hour_interval_until_2026-12-08T06:50:51.492Z_and_pr_729_ci_in_progress",
+    "pendingReason": "현재 운영 배포 구간에서 이미 요청 1회. 다음 요청 전 직전 운영 요청 후 최소 6시간과 최신 main CI 재확인.",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4126,
     "mainWorkflowRunId": 47820000447,
@@ -57967,7 +57962,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 0,
+    "mainSearchRegisteredThisRun": 2,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -58054,34 +58049,34 @@
       "비오투름"
     ],
     "newCandidates": 2,
-    "mainSearchRegistered": 0,
+    "mainSearchRegistered": 2,
     "productionSearchVerified": 1,
     "productionNewSearchRegistrationsVerified": 1,
-    "pendingValidation": [
-      {
-        "pr": 786,
-        "head": "6bb86632b32f25a18264efc7ba097884fd17e784",
-        "type": "classification",
-        "status": "ci_pending",
-        "regressionRunId": 48519282345,
-        "localChecks": {
-          "searchRoutineAndRecommendationScope": 116,
-          "collector": 69,
-          "productionBuild": "success"
-        }
-      },
+    "pendingValidation": [],
+    "pendingProduction": [
       {
         "pr": 787,
         "head": "e9ddc5fd1e94c84811c1ca4f6ea75fcf9ccc3f2b",
-        "type": "search",
-        "status": "ci_pending",
+        "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6",
+        "prWorkflowRunId": 48518721293,
+        "mainWorkflowRunId": 48520832080,
+        "status": "merged_pending_production",
         "lookupIds": [
           "listed:523de79aa4dc87eedd1f2f52",
           "listed:f34e06e4a78ec797da950f78"
         ]
+      },
+      {
+        "pr": 786,
+        "head": "6bb86632b32f25a18264efc7ba097884fd17e784",
+        "mergeCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+        "prWorkflowRunId": 48519282345,
+        "mainWorkflowRunId": 48521534815,
+        "mainWorkflowStatus": "in_progress",
+        "status": "classification_merged_pending_production",
+        "combinedLocalRegressionPassed": 119
       }
     ],
-    "pendingProduction": [],
     "nextBrandKey": "수이사이",
     "blockedSources": [],
     "unconfirmedSources": [
@@ -58112,6 +58107,40 @@
       "brandsFullyCovered": 9,
       "method": "실제 검색 인덱스 브랜드명을 기존 정규화 대기열과 대조. 별칭 퓨리토·Purito는 퓨리토 서울로, rdrd는 알디알디로 연결. 기존 475개 모두 확인. 소티스는 공식 세 범위 및 상세 대조 후 일부 확인.",
       "rawSearchBrandNamesIncludingEmpty": 481
+    },
+    "validatedMerged": [
+      {
+        "pr": 787,
+        "head": "e9ddc5fd1e94c84811c1ca4f6ea75fcf9ccc3f2b",
+        "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6",
+        "prWorkflowRunId": 48518721293,
+        "mainWorkflowRunId": 48520832080,
+        "status": "merged_pending_production",
+        "lookupIds": [
+          "listed:523de79aa4dc87eedd1f2f52",
+          "listed:f34e06e4a78ec797da950f78"
+        ]
+      },
+      {
+        "pr": 786,
+        "head": "6bb86632b32f25a18264efc7ba097884fd17e784",
+        "mergeCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+        "prWorkflowRunId": 48519282345,
+        "mainWorkflowRunId": 48521534815,
+        "mainWorkflowStatus": "in_progress",
+        "status": "classification_merged_pending_production",
+        "combinedLocalRegressionPassed": 119
+      }
+    ],
+    "postMergeProductionGate": {
+      "status": "deferred_current_slot_and_minimum_six_hour_interval",
+      "latestMain": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
+      "mainWorkflowRunId": 48521534815,
+      "mainWorkflowStatus": "in_progress",
+      "nextEligibleAt": "2026-12-10T15:45:20.085Z",
+      "checkedAt": "2026-12-10T10:07:00.563Z"
     }
   },
   "formulaReviewHandoffs": [
@@ -58145,7 +58174,7 @@
       "disposition": "관련 공식 품목 분류를 대조하고 기존 저장 ID를 보존하는 검색 분류 개선 대상으로 기록",
       "latestReproduction": {
         "checkedAt": "2026-12-10T09:51:24.379Z",
-        "status": "reproduced_in_previous_production_fix_in_ci",
+        "status": "merged_pending_production",
         "previousProductionSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
         "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
         "fixPr": 786,
@@ -58261,7 +58290,13 @@
           "searchRoutineAndRecommendationScope": 116,
           "collector": 69,
           "productionBuild": "success"
-        }
+        },
+        "mergeCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+        "prWorkflowRunId": 48519282345,
+        "mainWorkflowRunId": 48521534815,
+        "combinedLocalRegressionPassed": 119,
+        "productionStillOn": "57228598ae91c54feeef77818ea049a8123bb372",
+        "latestEvidenceAt": "2026-12-10T10:07:00.563Z"
       }
     },
     "cellfusioncSunscreenCategory": [
