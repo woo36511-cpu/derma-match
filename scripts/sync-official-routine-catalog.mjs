@@ -214,7 +214,7 @@ const entryKey = (product, ignoreVolume = false) => {
 const hostKey = h => h.replace(/^(?:m|www)\./i, "");
 
 function classify(name) {
-  if (/선크림|선 크림|썬크림|썬 크림|[선썬]\s*스크린|[선썬]\s*세럼|선스틱|선 스틱|선쿠션|선 쿠션|선플루이드|선로션|선젤|선 젤|선밤|선\s*미스트|모이스처 선$|유브이|uv\s*프로텍터|spf\s*\d/i.test(name)) return "sunscreen";
+  if (/선크림|선 크림|썬크림|썬 크림|[선썬]\s*스크린|[선썬]\s*세럼|(?:^|\s)[선썬]\s*앰플|선스틱|선 스틱|선쿠션|선 쿠션|선플루이드|선로션|선젤|선 젤|선밤|선\s*미스트|모이스처 선$|유브이|uv\s*프로텍터|spf\s*\d/i.test(name)) return "sunscreen";
   if (/클렌|클랜|세안|페이셜워시|페이셜 워시|앰플 폼|약산성 폼|필링젤|필링 젤|필링패드|필링 패드/u.test(name)) return "cleanser";
   if (/수면팩|마스크|모델링팩|모델링 팩|세럼팩|세럼 팩|(?:수분|진정)팩/u.test(name)) return null;
   if (/토너|패드|미스트|스킨토너|스킨$/u.test(name)) return "toner";
