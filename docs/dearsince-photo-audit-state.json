@@ -11185,5 +11185,85 @@
       "notes": "Hourly schedule recovery currently suppresses dispatch after recent successful collection; no duplicate run initiated."
     },
     "remainingIssue": "No fresh/retry-ready candidate despite route gap. 877 excluded non-single listing rows are not necessarily missing-photo rows; do not equate them. 2097 existing photo health unknown is not a broken-photo count. Source-scope evaluation discrepancy remains between main and pilot. No publication or product data changes."
+  },
+  "photoPublicationVerification20261211_05": {
+    "checkedAt": "2026-12-11T05:21:26+09:00",
+    "runId": 48633896859,
+    "runEvent": "schedule",
+    "persistCommit": "13f38d7140eb0f43deca691c2871f00f718002a6",
+    "checkpointBlob": "e70323921f0c220011fc19d68f932f7b732c8dd1",
+    "runMetrics": {
+      "effectiveRows": 8542,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3545,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "publicationCandidates": 409,
+      "approvalCount": 53,
+      "readyCount": 1,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "checkpointPersisted": true,
+      "rawCheckpointRows": 2860,
+      "rawCheckpointReviewRequired": 379,
+      "rawCheckpointHold": 2481,
+      "auditOnlyHold": 2339,
+      "existingPhotoHealth": {
+        "healthy": 249,
+        "unknown": 2117
+      },
+      "existingPhotoAuditCheckedThisRun": 20,
+      "mainPhotoCount": 507,
+      "registeredRetailerRoutes": 0
+    },
+    "records": {
+      "listed:43d4ba06a8c104805eee310d": {
+        "name": "Mandelic Acid 10% + HA 30ml",
+        "status": "alternative_public_license_search_no_verified_candidate",
+        "source": "Open Beauty Facts / Wikimedia Commons",
+        "evidence": "Open Beauty Facts web search restricted by robots.txt; not bypassed. Wikimedia Commons search yielded chemical structures/categories, no exact verified product image. Previously reviewed official reference preserved; no image download or new approval.",
+        "nextAction": "Use authorized official public API/export only after confirming access and license, exact product and packaging; otherwise seek other permitted source."
+      },
+      "listed:c2d8dfd91292b95c0ece33df": {
+        "name": "Retinol 1% in Squalane 30ml",
+        "status": "alternative_public_license_search_no_verified_candidate",
+        "source": "Open Beauty Facts / Wikimedia Commons",
+        "evidence": "Open Beauty Facts web search restricted by robots.txt; not bypassed. Wikimedia Commons search yielded chemical structures/categories, no exact verified product image. Previously reviewed official reference preserved; no image download or new approval.",
+        "nextAction": "Use authorized official public API/export only after confirming access and license, exact product and packaging; otherwise seek other permitted source."
+      },
+      "listed:ccd3c1884a12cc15b84b14da": {
+        "name": "Retinal 0.2% Emulsion 15ml",
+        "status": "alternative_public_license_search_no_verified_candidate",
+        "source": "Open Beauty Facts / Wikimedia Commons",
+        "evidence": "Open Beauty Facts web search restricted by robots.txt; not bypassed. Wikimedia Commons search yielded chemical structures/categories, no exact verified product image. Previously reviewed official reference preserved; no image download or new approval.",
+        "nextAction": "Use authorized official public API/export only after confirming access and license, exact product and packaging; otherwise seek other permitted source."
+      }
+    },
+    "publicationDiagnostic": {
+      "readyId": "listed:136270e28249869446e032a5",
+      "mainMappingPresent": false,
+      "checkpointCandidatePresent": false,
+      "branchApprovalPresent": true,
+      "mainLocalApprovalPresent": false,
+      "pinnedEvidenceScript": "scripts/pin-publication-photo-evidence.sh",
+      "note": "Main release pins branch approval ledger, so local approval absence is not itself a blocker. Main stage allows direct approval to become candidate; actual release output for ready ID not verified. Main brand-level restriction remains broader than pilot for alternative sources; no new approved retailer routes.",
+      "productionBrowserVerification": "Browser connector requires originating browser context; actual operational display unverified.",
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "mainSchedule": "20 * * * *",
+      "vercelAutomaticGitDeployment": false
+    },
+    "scheduleDiagnostic": {
+      "latestActualScheduledCollection": 48633896859,
+      "scheduledCreatedAt": "2026-12-10T19:55:38Z",
+      "collectionAndPersistSucceeded": true,
+      "latestRecoveryRun": 48637528445,
+      "recoveryResult": "Recent or active collection; no recovery needed."
+    },
+    "changes": "Audit only; no new visual approvals, no code or photo map changes, no merge or independent deployment."
   }
 }
