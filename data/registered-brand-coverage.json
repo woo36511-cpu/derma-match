@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T10:07:00.563Z",
-  "baseCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+  "updatedAt": "2026-12-10T10:49:37.000Z",
+  "baseCommit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "수이사이",
+  "nextBrandKey": "수페",
   "counts": {
     "queue": 475,
-    "brandsChecked": 236,
+    "brandsChecked": 238,
     "brandsFullyCovered": 9,
-    "newCandidates": 2,
+    "newCandidates": 7,
     "pendingPublication": 2
   },
   "brands": {
@@ -57134,19 +57134,290 @@
           "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
         }
       ]
+    },
+    "수이사이": {
+      "brand": "수이사이",
+      "aliases": [
+        "suisai",
+        "스이사이"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-10",
+      "categories": {
+        "cleanser": "공개 브랜드관 전체 12개 카드 1페이지와 단일 SKU 두 건 확인",
+        "toner": "해당 브랜드관에서 확인된 상품 없음. 국내 다른 경로 미확인",
+        "serum": "해당 브랜드관에서 확인된 상품 없음. 국내 다른 경로 미확인",
+        "moisturizer": "해당 브랜드관에서 확인된 상품 없음. 국내 다른 경로 미확인"
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002246",
+          "scope": "국내 올리브영 브랜드관 전체 및 클렌징 상세",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 12,
+          "note": "24개 표시 설정 아래 1 페이지만 존재. 테마 캐러셀은 동일 상품 중복 집계 제외."
+        }
+      ],
+      "candidates": [
+        {
+          "brand": "수이사이",
+          "brandAlias": "suisai",
+          "name": "수이사이 뷰티 클리어 블랙 파우더 워시 32개입",
+          "category": "cleanser",
+          "sourceProductId": "A000000172796",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172796",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0017/A00000017279621ko.jpg?QT=85&SF=webp&l=ko&sharpen=1x0.5",
+          "id": "listed:90bd389c39ce70c7547b964",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000172796",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "not_confirmed_discontinued",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6"
+        },
+        {
+          "brand": "수이사이",
+          "brandAlias": "suisai",
+          "name": "수이사이 뷰티 클리어 골드 파우더 워시 32개입",
+          "category": "cleanser",
+          "sourceProductId": "A000000204371",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204371",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020437122ko.jpg?QT=85&SF=webp&l=ko&sharpen=1x0.5",
+          "id": "listed:59e0a6a89ff4707b2944f0b",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204371",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "temporarily_out_of_stock",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6"
+        }
+      ],
+      "unconfirmed": [
+        "국내 수입사 공식 목록·공개 사이트맵·별도 취급처 미확인",
+        "오리지널·그린·핑크·탄산 제품은 옵션 혼합 페이지에서만 식별. 개별 단품 SKU와 동일 버전 확인 대기",
+        "블랙·골드 15개입은 32개입과 같은 품목의 별도 포장 수량. 별도 처방 증빙 대기"
+      ],
+      "excludedObservations": [
+        "골드 32개입 더블기획",
+        "오리지널 32개입 더블기획",
+        "산리오 콜라보 구성은 단품 옵션과 별도 처방 미확인"
+      ],
+      "existingLookupIds": [
+        "listed:dc3a6e4a32d8e42c9f48021c"
+      ]
+    },
+    "수이스킨": {
+      "brand": "수이스킨",
+      "aliases": [
+        "SUISKIN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-10",
+      "categories": {
+        "cleanser": "공식 83 카테고리 4행. 기존 150ml, 80ml 동일품 대조 대기",
+        "toner": "공식 79 카테고리 2행. 클린 토너 후보, 패드는 용도 대조 대기",
+        "serum": "공식 80 카테고리 2행 모두 후보",
+        "moisturizer": "공식 81 카테고리 2행 모두 후보"
+      },
+      "sources": [
+        {
+          "url": "https://suiskin.co.kr/category/shop/43/",
+          "scope": "국내 공식몰 전체 상품",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 12,
+          "note": "1 페이지만 표시. 실제 다음 페이지 클릭 후 같은 12 SKU"
+        },
+        {
+          "url": "https://suiskin.co.kr/category/%ED%81%B4%EB%A0%8C%EC%A7%95/83/",
+          "scope": "국내 공식몰 클렌징",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 4,
+          "note": "공식 목록의 표기 행 수와 상품 수 일치"
+        },
+        {
+          "url": "https://suiskin.co.kr/category/%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8/79/",
+          "scope": "국내 공식몰 토너미스트",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 2,
+          "note": "공식 목록의 표기 행 수와 상품 수 일치"
+        },
+        {
+          "url": "https://suiskin.co.kr/category/%EC%84%B8%EB%9F%BC%EC%97%90%EC%84%BC%EC%8A%A4%ED%8C%A9/80/",
+          "scope": "국내 공식몰 세럼에센스팩",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 2,
+          "note": "공식 목록의 표기 행 수와 상품 수 일치"
+        },
+        {
+          "url": "https://suiskin.co.kr/category/%EB%A1%9C%EC%85%98%ED%81%AC%EB%A6%BC/81/",
+          "scope": "국내 공식몰 로션크림",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 2,
+          "note": "공식 목록의 표기 행 수와 상품 수 일치"
+        },
+        {
+          "url": "https://suiskin.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed",
+          "note": "공개 조회 도구에서 사이트맵 본문 미확보. HTTP 상태 미확인."
+        }
+      ],
+      "candidates": [
+        {
+          "brand": "수이스킨",
+          "brandAlias": "SUISKIN",
+          "name": "수이스킨 어린 새싹 클린 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceProductId": "14",
+          "listingUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%81%B4%EB%A6%B0-%ED%86%A0%EB%84%88-200ml/14/category/43/display/1/",
+          "image": "https://suiskin.co.kr/web/product/big/202509/a7ded55e117f3c6eb481dba3198b48dd.png",
+          "id": "listed:2df5c7a507d64811f976bb4",
+          "sourceUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%81%B4%EB%A6%B0-%ED%86%A0%EB%84%88-200ml/14/category/43/display/1/",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "not_confirmed_discontinued",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6"
+        },
+        {
+          "brand": "수이스킨",
+          "brandAlias": "SUISKIN",
+          "name": "수이스킨 어린 새싹 수분 밸런싱 로션",
+          "category": "moisturizer",
+          "volume": "210ml",
+          "sourceProductId": "264",
+          "listingUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%A1%9C%EC%85%98-210ml/264/category/43/display/1/",
+          "image": "https://suiskin.co.kr/web/product/big/202509/58b669351114b5109ec700cb68f684a0.png",
+          "id": "listed:c3e1a5db48d605d22f78a44",
+          "sourceUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EB%A1%9C%EC%85%98-210ml/264/category/43/display/1/",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "not_confirmed_discontinued",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6"
+        },
+        {
+          "brand": "수이스킨",
+          "brandAlias": "SUISKIN",
+          "name": "수이스킨 하얀 자작나무 수액 앰플",
+          "category": "serum",
+          "volume": "35ml",
+          "sourceProductId": "13",
+          "listingUrl": "https://suiskin.co.kr/product/%EC%86%8D%EC%88%98%EB%B6%84%EC%BC%80%EC%96%B4-%ED%95%98%EC%96%80-%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EC%95%A1-%EC%95%B0%ED%94%8C-35ml/13/category/43/display/1/",
+          "image": "https://suiskin.co.kr/web/product/big/202509/f2a05189f5f0a8298dcff97108739933.png",
+          "id": "listed:c3aba2c9cfa37c3378d2d7a",
+          "sourceUrl": "https://suiskin.co.kr/product/%EC%86%8D%EC%88%98%EB%B6%84%EC%BC%80%EC%96%B4-%ED%95%98%EC%96%80-%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EC%95%A1-%EC%95%B0%ED%94%8C-35ml/13/category/43/display/1/",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "not_confirmed_discontinued",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6"
+        },
+        {
+          "brand": "수이스킨",
+          "brandAlias": "SUISKIN",
+          "name": "수이스킨 청아한 솔잎 수분 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "168",
+          "listingUrl": "https://suiskin.co.kr/product/%EC%B2%AD%EC%95%84%ED%95%9C-%EC%86%94%EC%9E%8E-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/168/category/43/display/1/",
+          "image": "https://suiskin.co.kr/web/product/big/202509/a0576587089c9e57d0036744acee216c.png",
+          "id": "listed:2f5be49bd00d7ac477a2dfd",
+          "sourceUrl": "https://suiskin.co.kr/product/%EC%B2%AD%EC%95%84%ED%95%9C-%EC%86%94%EC%9E%8E-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-50ml/168/category/43/display/1/",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "not_confirmed_discontinued",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6"
+        },
+        {
+          "brand": "수이스킨",
+          "brandAlias": "SUISKIN",
+          "name": "수이스킨 어린 새싹 포어 타이트닝 세럼",
+          "category": "serum",
+          "sourceProductId": "353",
+          "listingUrl": "https://suiskin.co.kr/product/%EB%AA%A8%EA%B3%B5%EC%AB%80%EC%AB%80-%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC/353/category/43/display/1/",
+          "image": "https://suiskin.co.kr/web/product/big/202509/7fbbda55f533ae14bad533e079eb35f4.jpg",
+          "id": "listed:530c9e2ae832512c0d279ec",
+          "sourceUrl": "https://suiskin.co.kr/product/%EB%AA%A8%EA%B3%B5%EC%AB%80%EC%AB%80-%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC/353/category/43/display/1/",
+          "checkedAt": "2026-12-10",
+          "status": "pr_open_pending_ci",
+          "domesticDiscontinued": "not_confirmed_discontinued",
+          "pr": 790,
+          "prHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6",
+          "observedOptions": [
+            "30ml",
+            "50ml"
+          ],
+          "note": "같은 공식 페이지의 용량 옵션. 고정 용량 미기재."
+        }
+      ],
+      "followUpListObservations": [
+        {
+          "sourceProductId": "327",
+          "name": "어린 새싹 딥 클렌징 폼 80ml",
+          "category": "cleanser",
+          "volume": "80ml",
+          "sourceUrl": "https://suiskin.co.kr/product/%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-80ml/327/category/43/display/1/",
+          "checkedAt": "2026-12-10",
+          "domesticDiscontinued": "unconfirmed",
+          "status": "same_product_size_comparison",
+          "note": "검색에 있는 150ml와 같은 이름의 사이즈 대조 대기."
+        },
+        {
+          "sourceProductId": "336",
+          "name": "어린 새싹 포어 컨트롤 패드 70매",
+          "sourceUrl": "https://suiskin.co.kr/product/%ED%99%94%EC%9E%98%EB%A8%B9%ED%8C%A8%EB%93%9C-%EC%96%B4%EB%A6%B0-%EC%83%88%EC%8B%B9-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/336/category/43/display/1/",
+          "category": "toner",
+          "checkedAt": "2026-12-10",
+          "domesticDiscontinued": "unconfirmed",
+          "status": "exact_use_pending"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 독립 국내 판매처 전수 범위"
+      ],
+      "existingLookupIds": [
+        "listed:793891458a8e6bb4394e08ea"
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-10T09:51:24.379Z",
+    "checkedAt": "2026-12-10T10:49:37.000Z",
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
     "newlyMerged": 8,
     "productionVerified": 0,
     "deploymentStatus": "deferred_minimum_six_hour_interval",
-    "newPr": 750,
-    "newPrHead": "8d312e770fcbfdc4fe386ceb3cd6a02ba737f425",
-    "newPrStatus": "merged_main_ci_success",
+    "newPr": 790,
+    "newPrHead": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6",
+    "newPrStatus": "open_pending_full_ci",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
     "latestReadyProductionAt": "2026-12-10T09:46:01.729Z",
@@ -57230,7 +57501,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+    "latestUnpublishedMain": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -57666,12 +57937,13 @@
       "build": "success"
     },
     "currentMainWorkflow": {
-      "commit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
+      "commit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
       "workflowRuns": [
         {
-          "id": 48521534815,
-          "status": "in_progress",
-          "conclusion": null
+          "id": 48525710667,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
         }
       ]
     },
@@ -57712,23 +57984,19 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-08T20:16:08.909Z",
-    "productionSearchVerifiedThisRun": 1,
+    "lastProductionRequestCheckAt": "2026-12-10T10:49:37.000Z",
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
       "runId": 48023026215,
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "commit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "workflowRunId": 48145257639,
-      "workflowConclusion": "success",
-      "productionBuild": "success",
-      "includesProductionCommit": true,
-      "pendingRetailIds": 11,
-      "checkedAt": "2026-12-08T20:16:08.909Z"
+      "sha": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
+      "workflowRunId": 48525710667,
+      "conclusion": "success"
     },
-    "requestCreatedThisBatch": true,
+    "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-08T20:16:08.909Z",
       "operatingBaseline": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
@@ -57756,13 +58024,13 @@
     },
     "lastProductionGateCheck": {
       "status": "deferred_current_slot_and_minimum_six_hour_interval",
-      "latestMain": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
-      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "latestMain": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
       "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "mainWorkflowRunId": 48521534815,
-      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowRunId": 48525710667,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "nextEligibleAt": "2026-12-10T15:45:20.085Z",
-      "checkedAt": "2026-12-10T10:07:00.563Z"
+      "checkedAt": "2026-12-10T10:49:37.000Z"
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -57951,7 +58219,7 @@
     },
     "currentRoundProductionSearchVerified": 1,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "현재 운영 배포 구간에서 이미 요청 1회. 다음 요청 전 직전 운영 요청 후 최소 6시간과 최신 main CI 재확인.",
+    "pendingReason": "해당 운영 구간에 요청 1회가 이미 존재하고 직전 요청 후 6시간 미경과.",
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4126,
     "mainWorkflowRunId": 47820000447,
@@ -57962,7 +58230,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 2,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -58013,29 +58281,7 @@
       ],
       "photoPipelinePr": 764
     },
-    "searchRegistrationPending": {
-      "pr": 761,
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/761",
-      "head": "46b6d215c77d716f680cea530864d722dd16596f",
-      "status": "deployed_alias_verified_representative_ui_only",
-      "mergeCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-      "mainWorkflowRunId": 48145257639,
-      "lookupIds": [
-        "listed:8372030c388d8aefecf0422e",
-        "listed:def0cbeeec675ad8d5b06b00",
-        "listed:5420aa9f3486858ba26abe32",
-        "listed:241df81493bf9b7ee4428d88",
-        "listed:8a4b55cbeb9694da751c5e80",
-        "listed:e540f0ccfa44f39aef918f80",
-        "listed:f2911f03a10ff39c403c2dd8",
-        "listed:0cb9cde55bff44fc78e1b5c3"
-      ],
-      "targetedTestsPassed": 101,
-      "fullRegression": "success",
-      "build": "success",
-      "deployedCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "sampleLookupId": "listed:8372030c388d8aefecf0422e"
-    }
+    "searchRegistrationPending": 7
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -58043,16 +58289,30 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "소티스"
+      "수이사이",
+      "수이스킨"
     ],
-    "recheckedBrands": [
-      "비오투름"
+    "recheckedBrands": [],
+    "newCandidates": 7,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 0,
+    "pendingValidation": [
+      {
+        "pr": 790,
+        "status": "open_pending_full_ci",
+        "head": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6",
+        "lookupIds": [
+          "listed:2df5c7a507d64811f976bb4",
+          "listed:c3e1a5db48d605d22f78a44",
+          "listed:c3aba2c9cfa37c3378d2d7a",
+          "listed:2f5be49bd00d7ac477a2dfd",
+          "listed:530c9e2ae832512c0d279ec",
+          "listed:90bd389c39ce70c7547b964",
+          "listed:59e0a6a89ff4707b2944f0b"
+        ],
+        "previewLocalPassed": 22
+      }
     ],
-    "newCandidates": 2,
-    "mainSearchRegistered": 2,
-    "productionSearchVerified": 1,
-    "productionNewSearchRegistrationsVerified": 1,
-    "pendingValidation": [],
     "pendingProduction": [
       {
         "pr": 787,
@@ -58072,75 +58332,34 @@
         "mergeCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
         "prWorkflowRunId": 48519282345,
         "mainWorkflowRunId": 48521534815,
-        "mainWorkflowStatus": "in_progress",
+        "mainWorkflowStatus": "completed",
         "status": "classification_merged_pending_production",
-        "combinedLocalRegressionPassed": 119
+        "combinedLocalRegressionPassed": 119,
+        "mainWorkflowConclusion": "success"
       }
     ],
-    "nextBrandKey": "수이사이",
+    "nextBrandKey": "수페",
     "blockedSources": [],
     "unconfirmedSources": [
-      "소티스 시리즈별 추가 범위·독립 판매처",
-      "비오투름 독립 판매처"
-    ],
-    "deployment": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-10T09:45:09.000Z",
-      "createdAt": "2026-12-10T09:45:20.085Z",
-      "sha": "57228598ae91c54feeef77818ea049a8123bb372",
-      "deploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
-      "slotStartedAt": "2026-12-10T07:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "readyAt": "2026-12-10T09:46:01.729Z",
-      "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-10T09:51:24.379Z",
-      "mainWorkflowRunId": 48508196382,
-      "productionSearchVerifiedThisRun": 1,
-      "nextEligibleAt": "2026-12-10T15:45:20.085Z"
-    },
-    "queueValidation": {
-      "count": 475,
-      "mainCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "brandsChecked": 236,
-      "brandsFullyCovered": 9,
-      "method": "실제 검색 인덱스 브랜드명을 기존 정규화 대기열과 대조. 별칭 퓨리토·Purito는 퓨리토 서울로, rdrd는 알디알디로 연결. 기존 475개 모두 확인. 소티스는 공식 세 범위 및 상세 대조 후 일부 확인.",
-      "rawSearchBrandNamesIncludingEmpty": 481
-    },
-    "validatedMerged": [
-      {
-        "pr": 787,
-        "head": "e9ddc5fd1e94c84811c1ca4f6ea75fcf9ccc3f2b",
-        "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6",
-        "prWorkflowRunId": 48518721293,
-        "mainWorkflowRunId": 48520832080,
-        "status": "merged_pending_production",
-        "lookupIds": [
-          "listed:523de79aa4dc87eedd1f2f52",
-          "listed:f34e06e4a78ec797da950f78"
-        ]
-      },
-      {
-        "pr": 786,
-        "head": "6bb86632b32f25a18264efc7ba097884fd17e784",
-        "mergeCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
-        "prWorkflowRunId": 48519282345,
-        "mainWorkflowRunId": 48521534815,
-        "mainWorkflowStatus": "in_progress",
-        "status": "classification_merged_pending_production",
-        "combinedLocalRegressionPassed": 119
-      }
+      "수이사이 국내 공식 수입사 목록·개별 옵션 SKU",
+      "수이스킨 공식 사이트맵·독립 판매처"
     ],
     "postMergeProductionGate": {
       "status": "deferred_current_slot_and_minimum_six_hour_interval",
-      "latestMain": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
-      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
+      "latestMain": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
       "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "mainWorkflowRunId": 48521534815,
-      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowRunId": 48525710667,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "nextEligibleAt": "2026-12-10T15:45:20.085Z",
-      "checkedAt": "2026-12-10T10:07:00.563Z"
+      "checkedAt": "2026-12-10T10:49:37.000Z"
+    },
+    "queueValidation": {
+      "count": 475,
+      "mainCommit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
+      "brandsChecked": 238,
+      "brandsFullyCovered": 9,
+      "method": "기존 실제 검색 인덱스 정규화 대기열에 대조. 직전 기준 이후 검색 신규 브랜드 없음."
     }
   },
   "formulaReviewHandoffs": [
