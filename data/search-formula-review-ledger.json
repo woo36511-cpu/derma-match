@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T08:59:49.961Z",
+  "updatedAt": "2026-12-10T10:44:00.000Z",
   "catalogCommit": "57228598ae91c54feeef77818ea049a8123bb372",
   "previousVerifiedFormulaRecords": 367,
   "lastCheckedLookupId": "listed:057c9d297be3bd7193e9b5ef",
@@ -25068,7 +25068,17 @@
       "status": "unverified_evidence_unparseable",
       "publication": "ledger_only_unconfirmed",
       "reason": "공개 판매 고시의 전체 전성분에 복수 OCR·성분명 손상이 있어 원문 순서대로 정확히 확정할 수 없음.",
-      "nextAction": "카버코리아 또는 국내 공식 판매처의 원문 텍스트 고시, 또는 판독 가능한 150ml 포장 뒷면 확보."
+      "nextAction": "카버코리아 또는 국내 공식 판매처의 원문 텍스트 고시, 또는 판독 가능한 150ml 포장 뒷면 확보.",
+      "latestSourceCrosscheck": {
+        "status": "still_unconfirmed",
+        "checkedAt": "2026-12-10T10:44:00.000Z",
+        "observation": "SSG의 150ml 공개 고시가 컬리와 같은 코카미도프로필베타인·하이드록시데실유비퀴논을 표기하지만 GS 색인과 다름. 현행 쿠팡 본품 포장 라벨 또는 책임판매자 고시 필요.",
+        "evidenceUrls": [
+          "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000899765882&salestrNo=6005&siteNo=6004",
+          "https://www.kurly.com/goods/1000517033",
+          "https://m.gsshop.com/prd/prd.gs?prdid=1088602718"
+        ]
+      }
     },
     {
       "id": "listed:974cfbc4e0164f94d9014cd4",
@@ -31417,23 +31427,71 @@
     }
   },
   "pendingPublication": {
-    "pr": 785,
-    "status": "merged_handed_off",
-    "head": "510f06ed9ff13cf740641bf6f20ba23fc5cdb66f",
+    "pr": 789,
+    "status": "open_pending_full_ci_and_read_only_publication_replay",
+    "head": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
+    "baseCommit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
     "verifiedLookupIds": [
-      "listed:421d73083e88512c33a7e4fd",
-      "listed:0e6593235f02663c6ea8cf24",
-      "listed:32bb036b7e8fad2679d6277f",
-      "listed:057c9d297be3bd7193e9b5ef"
+      "listed:cc745f54161376ec7e4d8b8a",
+      "listed:358a24bbf3af56c08945b869"
+    ],
+    "workflowRuns": [
+      {
+        "id": 48528035149,
+        "name": "Serial evidence three batches verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48528035345,
+        "name": "Qualification approval proposal",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48528035235,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48528035217,
+        "name": "Formula publication replay (read only)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48528035317,
+        "name": "Serial Manyo evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48528035181,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48528035264,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48528035266,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      }
     ],
     "productionDeploymentRequested": false,
-    "handedOffToRegisteredBrandAutomation": true,
-    "mergeCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-    "mergedAt": "2026-12-10T08:59:49.961Z",
-    "readOnlyReplayRunId": 48505795306,
-    "regressionRunId": 48505795477,
-    "mainWorkflowRunId": 48508196382,
-    "checkedAt": "2026-12-10T08:59:49.961Z"
+    "checkedAt": "2026-12-10T10:44:00.000Z",
+    "reviewedHolds": {
+      "listed:3c1151c5175161045d57dc4e": "10ml 국내 라벨 또는 고시 전문 대기. 공식 770의 용량은 30/50ml 혼재.",
+      "listed:02270303e77f5d286d175eb8": "50ml 본품에 증정품 포함. 단품과 기획 본품 SKU·GTIN 대조 대기.",
+      "listed:2c233831df28e5aa5b7cb203": "100ml 동일 국내 단품의 공개 전문 대기."
+    }
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
