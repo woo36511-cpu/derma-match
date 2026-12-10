@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T13:20:41.000Z",
+  "updatedAt": "2026-12-10T13:52:00.000Z",
   "catalogCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
   "previousVerifiedFormulaRecords": 370,
-  "lastCheckedLookupId": "listed:3cd85b4e973849240336029f",
+  "lastCheckedLookupId": "listed:99eefd5f35e5bc35eae3180f",
   "nextLookupIds": [
-    "listed:35f933401911aa3610f156cb",
-    "listed:28a29437994c3f1e46268093",
-    "listed:2779877fadfe95df22580931",
-    "listed:c5cf5aa908dfd2bf055fafdf",
-    "listed:99eefd5f35e5bc35eae3180f"
+    "listed:d0621abb9545ae3cd4829758",
+    "listed:f664954fef03fbf7e0ef58ec",
+    "listed:689eb65cb531bb63d20c3bdb",
+    "listed:1e66621dba1ec620f7fe8f94",
+    "listed:246431013004ed71df61826f"
   ],
   "deferredLookupIds": [
     {
@@ -26497,78 +26497,77 @@
   "lastBatch": {
     "newVerified": 2,
     "newVerifiedLedgerOnly": 0,
-    "newBridgeConfirmedPendingPublication": 0,
+    "newBridgeConfirmedPendingPublication": 2,
     "reused": 0,
     "unverified": 3,
     "lookupIds": [
-      "listed:3e83fc85c61860aaa591f949",
-      "listed:837ae91def8ff1054e80365a",
-      "listed:da915d1f1cb47bee93fb1c4b",
-      "listed:5bc394a7fc70dd3b9c7b6dbb",
-      "listed:3cd85b4e973849240336029f"
-    ],
-    "unconfirmedLookupIds": [
-      "listed:3e83fc85c61860aaa591f949",
-      "listed:837ae91def8ff1054e80365a",
-      "listed:5bc394a7fc70dd3b9c7b6dbb"
-    ],
-    "unconfirmedReasons": {
-      "listed:3e83fc85c61860aaa591f949": {
-        "status": "unverified_current_domestic_version_volume_conflict",
-        "reason": "올리브영 기획 본품은 리들샷 300 30ml이나 현재 공식 SKU 770 고시는 50ml로 표시되어 동일 국내 버전 처방을 확정할 수 없음.",
-        "nextAction": "A000000210068의 30ml 본품 한글 라벨 또는 30ml를 명시한 책임판매업자 전성분 고시 확보."
-      },
-      "listed:837ae91def8ff1054e80365a": {
-        "status": "unverified_identity_overlap",
-        "reason": "15ml와 공식 전성분은 확인했지만 공식 SKU 1031이 기존 lookup:vt:1031과 겹쳐 listed ID 직접 게시가 중복 방지 게이트에서 보류됨.",
-        "nextAction": "기존 공식 ID와 listed ID의 별칭·사용감 ID 보존 규칙을 검증한 뒤 중복 없는 단일 연결로 재검수."
-      },
-      "listed:5bc394a7fc70dd3b9c7b6dbb": {
-        "status": "unverified_identity_overlap",
-        "reason": "30ml와 공식 전성분은 확인했지만 공식 SKU 771이 기존 lookup:vt:771과 겹쳐 listed ID 직접 게시가 중복 방지 게이트에서 보류됨.",
-        "nextAction": "기존 공식 ID와 listed ID의 별칭·사용감 ID 보존 규칙을 검증한 뒤 중복 없는 단일 연결로 재검수."
-      }
-    },
-    "nextLookupIds": [
       "listed:35f933401911aa3610f156cb",
       "listed:28a29437994c3f1e46268093",
       "listed:2779877fadfe95df22580931",
       "listed:c5cf5aa908dfd2bf055fafdf",
       "listed:99eefd5f35e5bc35eae3180f"
     ],
+    "unconfirmedLookupIds": [
+      "listed:35f933401911aa3610f156cb",
+      "listed:2779877fadfe95df22580931",
+      "listed:c5cf5aa908dfd2bf055fafdf"
+    ],
+    "unconfirmedReasons": {
+      "listed:35f933401911aa3610f156cb": {
+        "status": "unverified_identity_overlap",
+        "reason": "피디알엔 에센스 100 30ml 더블 기획의 본품명과 용량은 확인했지만 단품 listed ID와 동일 공식 SKU 1038을 공유해 현재 중복 방지 게이트에서 직접 게시할 수 없음.",
+        "nextAction": "단품·더블기획 alias를 하나의 처방에 안전하게 연결하면서 기존 ID와 사용자 기록을 보존하는 규칙을 검증."
+      },
+      "listed:2779877fadfe95df22580931": {
+        "status": "unverified_current_domestic_version",
+        "reason": "올리브영 15ml 피디알엔 리들샷 부스터 샷 100은 확인했으나 공개 공식몰의 피디알엔 리들샷 100 고시와 제품명·용량이 정확히 일치하지 않음.",
+        "nextAction": "A000000268919 15ml 본품의 공식 고시 또는 판독 가능한 국내 한글 라벨 확보."
+      },
+      "listed:c5cf5aa908dfd2bf055fafdf": {
+        "status": "unverified_option_identity",
+        "reason": "30ml 기획 2종 중 어떤 본품 옵션인지 단일 listed ID만으로 확정되지 않아 하나의 공식 처방을 연결할 수 없음.",
+        "nextAction": "옵션별 상품번호와 본품명을 분리 확인하고 각 국내 처방 고시와 대조."
+      }
+    },
+    "nextLookupIds": [
+      "listed:d0621abb9545ae3cd4829758",
+      "listed:f664954fef03fbf7e0ef58ec",
+      "listed:689eb65cb531bb63d20c3bdb",
+      "listed:1e66621dba1ec620f7fe8f94",
+      "listed:246431013004ed71df61826f"
+    ],
     "remainingPending": 8075,
-    "actualMerge": true,
-    "mergedThisBatch": 3,
-    "bridgeNetIncreaseInMain": 3,
-    "publication": "verified_and_merged",
+    "actualMerge": false,
+    "mergedThisBatch": 0,
+    "bridgeNetIncreaseInMain": 0,
+    "publication": "pr_795_pending_ci",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/792",
-      "https://github.com/woo36511-cpu/derma-match/pull/793"
+      "https://github.com/woo36511-cpu/derma-match/pull/795"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-10T13:20:41.000Z",
-      "status": "pr_ci_success_main_push_in_progress",
-      "mergeCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
-      "prHead": "cf4c0eeab113508a76679fa118c9fec84ce717f9",
-      "regressionRunId": 48551759132,
-      "readOnlyReplayRunId": 48551759123,
-      "mainWorkflowRunId": 48554975012,
-      "mainWorkflowConclusion": "in_progress"
+      "checkedAt": "2026-12-10T13:52:00.000Z",
+      "status": "in_progress",
+      "mergeCommit": null,
+      "prHead": "592b30b2bf7eb72359c5f626e860189e10a10f4b",
+      "regressionRunId": 48561007354,
+      "readOnlyReplayRunId": 48561007342,
+      "mainWorkflowRunId": null,
+      "mainWorkflowConclusion": null
     },
     "bridgeDiagnostic": {
       "retailRows": 4167,
-      "readyAfterPr": 49,
-      "explicitVolumeAfterPr": 933,
+      "readyAfterPr": 51,
+      "explicitVolumeAfterPr": 936,
       "volumeKnownFromFieldOrNameAfterPr": 3714,
       "identityOverlap": 9,
       "excluded": 13
     },
     "reusedLookupIds": [],
     "recheckPendingIds": [
-      "listed:3e83fc85c61860aaa591f949",
-      "listed:837ae91def8ff1054e80365a",
-      "listed:5bc394a7fc70dd3b9c7b6dbb"
+      "listed:35f933401911aa3610f156cb",
+      "listed:2779877fadfe95df22580931",
+      "listed:c5cf5aa908dfd2bf055fafdf"
     ]
   },
   "mergeCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
