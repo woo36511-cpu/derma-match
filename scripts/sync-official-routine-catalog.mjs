@@ -436,12 +436,11 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
-  // These names are ambiguous on their own, but the Korean official catalog and directions
-  // place them in toner/serum, cream and cleansing respectively.
+  // These names are ambiguous on their own, but the Korean official catalog places them
+  // in toner/serum and cream respectively.
   if (storeKey === "skinnlab") {
     if (id === "145" && /바쿠치올\s*아이\s*세럼/u.test(name)) category = "serum";
     if (id === "66" && /베리어덤\s*릴리프\s*밤/u.test(name)) category = "moisturizer";
-    if (id === "157" && /포어베리어\s*퓨리파잉\s*클레이\s*마스크\s*투\s*폼/u.test(name)) category = "cleanser";
   }
   if (storeKey === "embryolisse" && id === "15" && /미셀라\s*로션/u.test(name)) category = "cleanser";
   if (storeKey === "comfortzone" && ["79", "85"].includes(id) && /크림\s*투\s*오일|페이스\s*워시/u.test(name)) category = "cleanser";
