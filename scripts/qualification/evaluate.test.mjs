@@ -897,3 +897,30 @@ test('functional four-state full-catalog baseline comparison and AVCA identity l
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('FUNCTIONAL_FULL_COMPARISON '+JSON.stringify({before:counts(before),after:counts(after),changes}));
 });
+
+
+test('VDL and Suiskin independent reviewed facts integrate without approval changes',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const {qualificationListings:buildListings}=await import('./qualificationListings.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const [published,formulas,approvals,base,expansion,retail,sources,b1,b2]=await Promise.all([
+ read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/catalogRecommendationApprovals.json'),read('../../src/data/routineLookupProducts.json'),read('../../src/data/routineLookupExpansion.json'),read('../../src/data/retailRoutineLookup.json'),read('../../src/data/listedFormulaSources.json'),read('./evidence-batches/20261210-2053-vdl-cleansing-oil.json'),read('./evidence-batches/20261210-2155-suiskin-lotion-role.json')]);
+ const ids=['listed:c3e1a5db48d605d22f78a44','listed:cc745f54161376ec7e4d8b8a'];
+ const original=structuredClone(published);for(const id of ids)delete original[id];
+ const listings=buildListings(base,expansion,retail,sources);
+ const snapshot=structuredClone({published,original,formulas,approvals});
+ const args={main:original,batches:[b1,b2],formulas,listings,fingerprint};
+ const result=mergeEvidence(args);
+ assert.deepEqual(result.added,ids);assert.deepEqual(result.updated,[]);assert.equal(result.approvalEffect,'none');
+ assert.deepEqual(result.evidence,published);assert.equal(ids.reduce((n,id)=>n+Object.keys(published[id].facts).length,0),5);
+ const repeat=mergeEvidence({...args,main:result.evidence});assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.duplicates,ids);assert.deepEqual(repeat.evidence,published);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const evaluateAll=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=evaluateAll(original),after=evaluateAll(result.evidence);
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ for(const id of ids){const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);}
+ assert.deepEqual({published,original,formulas,approvals},snapshot);
+ console.log('VDL_SUISKIN_SERIAL '+JSON.stringify({added:result.added,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:result.approvalEffect}));
+});
