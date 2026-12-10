@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T09:55:09.653Z",
+  "updatedAt": "2026-12-10T09:57:51.247Z",
   "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
   "queue": [
     {
@@ -56951,7 +56951,25 @@
         {
           "url": "https://aespia.co.kr/sitemap.xml",
           "scope": "공개 사이트맵",
-          "status": "unconfirmed"
+          "status": "public_sitemap_read",
+          "urlsObserved": 81,
+          "productUrlsObserved": 60,
+          "categoryUrlsObserved": 15,
+          "note": "전체상품(62)과 클렌징·앰플·수분·영양·슬로에이징·브라이트닝 등 시리즈 경로 확인. 사이트맵 URL 수는 상품 누락 수로 집계하지 않음."
+        },
+        {
+          "url": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "scope": "국내 공식몰 전체상품",
+          "status": "last_page_checked",
+          "lastPage": 4,
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rowsObserved": 65,
+          "note": "더보기 1/4부터 마지막 묶음까지 실제 로드. 추천 상단 중복은 상품번호로 제외."
         }
       ],
       "candidates": [
@@ -56995,11 +57013,123 @@
           "sourceProductId": "208",
           "sourceUrl": "https://aespia.co.kr/product/detail.html?product_no=208",
           "status": "professional_volume_version_match_pending",
-          "note": "공식 상세에서 전문가용 500ml. 기존 SKU 20과 동일품·용량 여부 추가 확인."
+          "note": "공식 상세 및 전체상품 목록에서 500ml 전문가용 확인. 기존 20의 200ml 홈케어용과 용량 구분. 전문가용 본품 범위와 식별 사진을 추가 대조한 뒤 등록 판단."
         },
         {
           "scope": "독립 판매처와 공식 시리즈별 추가 범위",
           "status": "unconfirmed"
+        }
+      ],
+      "followUpListObservations": [
+        {
+          "brand": "소티스",
+          "sourceProductId": "45",
+          "name": "타겟팅 유스 라이트 크림",
+          "volume": "50ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "173",
+          "name": "인텐시브 하이드레이팅 세럼",
+          "volume": "75ml",
+          "category": "serum",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "188",
+          "name": "하이드레이팅 새틴 유스 크림",
+          "volume": "150ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "186",
+          "name": "퓨어리티 클렌징 밀크",
+          "volume": "500ml",
+          "category": "cleanser",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "200",
+          "name": "데스까 크림",
+          "volume": "150ml",
+          "category": "cleanser",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "199",
+          "name": "컴포트 로션",
+          "volume": "500ml",
+          "category": "toner",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "192",
+          "name": "뉴트리티브 리프레니싱 리치 크림",
+          "volume": "150ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "191",
+          "name": "뉴트리티브 리프레니싱 울트라 리치 크림",
+          "volume": "150ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "176",
+          "name": "타겟팅 컴포트 유스 크림",
+          "volume": "150ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
+        },
+        {
+          "brand": "소티스",
+          "sourceProductId": "187",
+          "name": "리노베이티브 나이트 크림",
+          "volume": "150ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://aespia.co.kr/product/list.html?cate_no=62",
+          "checkedAt": "2026-12-10",
+          "status": "listing_observed_detail_and_duplicate_review_pending",
+          "nextAction": "상세·식별 사진 및 기존 국내 품목과의 용량·버전 차이 대조"
         }
       ]
     }
@@ -57955,7 +58085,7 @@
     "nextBrandKey": "수이사이",
     "blockedSources": [],
     "unconfirmedSources": [
-      "소티스 사이트맵·시리즈별 추가 범위·독립 판매처",
+      "소티스 시리즈별 추가 범위·독립 판매처",
       "비오투름 독립 판매처"
     ],
     "deployment": {
