@@ -330,26 +330,33 @@ def retailer_config(p,policy):
     return {**e,'page_hosts':[host(e['page'])],'image_hosts':sorted({host(u) for u in urls})}
 
 def retailer_candidate(p,html,url,cfg):
+    if encoded_url(url)!=encoded_url(cfg['page']): raise Hold('retailer_sku_mismatch')
     h=Parser(); h.feed(html)
     if h.canonical and encoded_url(urljoin(url,h.canonical))!=encoded_url(url): raise Hold('retailer_canonical_mismatch')
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     # Unique structured product plus matching brand/name/size; barcode is optional evidence.
     if len(products)!=1: raise Hold('retailer_identity_ambiguous')
     n=products[0]
-    if not isinstance(n.get('url'),str) or encoded_url(urljoin(url,n['url']))!=encoded_url(url): raise Hold('retailer_sku_mismatch')
+    # The exact reviewed page was already fetched. A missing structured URL is
+    # not a second SKU requirement; an explicitly conflicting URL still blocks.
+    if n.get('url') is not None and (not isinstance(n['url'],str) or not n['url'].strip() or encoded_url(urljoin(url,n['url']))!=encoded_url(url)): raise Hold('retailer_sku_mismatch')
     brand=n.get('brand'); brand=brand.get('name') if isinstance(brand,dict) else brand
     if not brand or norm(brand) not in {norm(p.get('brand','')),norm(p.get('brandAlias',''))}: raise Hold('retailer_brand_mismatch')
     barcodes=[n[k] for k in ('gtin','gtin8','gtin12','gtin13','gtin14') if n.get(k)]
     expected_gtin=gtin_key(cfg.get('gtin'))
     if expected_gtin and any(gtin_key(x)!=expected_gtin for x in barcodes): raise Hold('retailer_gtin_mismatch')
     title=n.get('name','')
-    if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I): raise Hold('retailer_bundle_or_variant')
-    match(p,title,str(n.get('size') or ''),allow_missing_volume=False)
+    size=str(n.get('size') or '')
+    same_offer=same_item_offer_title(p,title,size) is not None
+    # The sale offer is not the photo. Only exact same-item offers with a
+    # matching single-unit volume enter review; no visual approval is inferred.
+    match_photo_page(p,title,size,allow_missing_volume=False,offer_review=True)
     images=n.get('image',[]); images=images if isinstance(images,list) else [images]
     if not images: raise Hold('no_representative_image')
     image=images[0]; image=image.get('url') or image.get('contentUrl') if isinstance(image,dict) else image
     if not isinstance(image,str) or not image: raise Hold('no_representative_image')
-    return urljoin(url,image),title,'retailer_gtin_jsonld_review' if expected_gtin and barcodes else 'retailer_identity_jsonld_review'
+    method='retailer_gtin_jsonld_review' if expected_gtin and barcodes else 'retailer_identity_jsonld_review'
+    return urljoin(url,image),title,'retailer_same_item_offer_review' if same_offer else method
 
 def independent_retailer_config(p,policy):
     """Allow separately verified sources without accessing the denied origin."""

@@ -331,7 +331,24 @@ class Tests(unittest.TestCase):
             self.assertFalse(optional['visualProductVerified'])
         finally:
             n['gtin13']=original
-        for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml 기획'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
+        # One reviewed source suffices; no extra structured product URL is needed.
+        original_url=n.pop('url')
+        try:
+            self.assertEqual(collect(p,policy,Mock(),set(),set())['status'],'review_required')
+        finally:
+            n['url']=original_url
+        original_title=n['name']
+        try:
+            for title in ('[1+1] '+original_title, original_title+' 기획', original_title+' x 2'):
+                n['name']=title
+                v=collect(p,policy,Mock(),set(),set())
+                self.assertEqual(v['method'],'retailer_same_item_offer_review')
+                self.assertEqual(v['status'],'review_required')
+                self.assertFalse(v['visualProductVerified'])
+                self.assertFalse(v['rightsConfirmed'])
+        finally:
+            n['name']=original_title
+        for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml + 다른제품 30ml 증정'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
             original=n[key]; n[key]=value
             with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
             n[key]=original
