@@ -10873,5 +10873,75 @@
       "PR #529 already merged; #470 mergeable=false. Main and photo branch evaluators still differ; independent permission checks on the photo branch are scoped to known restricted sources, not a universal second-source requirement.",
       "No main write, deployment, schedule or recommendation change. Latest collection metrics from completed run, not a new execution."
     ]
+  },
+  "photoPublicationVerification20261210_21": {
+    "checkedAt": "2026-12-10T21:18:19+09:00",
+    "mainObserved": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+    "collectionRun": 48539215999,
+    "checkpointCommit": "1539920318f00426003622f146d8fecab15f1679",
+    "collection": {
+      "effectiveRows": 8530,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "collectionEligibleRows": 1363,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "attempted": 0,
+      "candidateCount": 409,
+      "readyCount": 1,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "sourceDiscoveryPlanRows": 8,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 86,
+      "persisted": true
+    },
+    "mainPhotoMap": 507,
+    "pilot": {
+      "records": 16,
+      "visualMatchRightsPending": 14,
+      "officialSourceNeeded": 1,
+      "variantHold": 1,
+      "officialPhotoMapMatches": 0,
+      "existingApprovalLedgerMatches": 7
+    },
+    "records": {
+      "listed:98cbce8d6d378b6ef12195f8": {
+        "name": "랑벨 수분 장벽 크림 75ml",
+        "sourcePage": "https://kor.lottedfs.com/kr/display/brand?dispShopNo=10064703",
+        "image": "https://static.lottedfs.com/prod/prd-img/72/96/32/01/00/02/20001329672_3.webp/dims/resize/200x200",
+        "status": "visual_reference_only",
+        "visualEvidence": "Retailer listing explicitly 75ml; rendered image shows isolated light blue LANBELLE moisture barrier cream tube, no people or added ad text; volume on image not legible.",
+        "rightsEvidence": "https://kor.lottedfs.com/kr/footer/getClseList?clseTpCd=01 Article 21(2) limits reuse of mall-owned IP without prior consent; exact ownership unverified, no grant established.",
+        "robots": "unverified; web reader unavailable",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted alternate or obtain specific image reuse basis; no repeat collection of existing official candidate."
+      },
+      "listed:2cca70e0931cbf39554f8106": {
+        "name": "더하르나이 하이줄렌 크림 80ml",
+        "sourcePage": "https://theharnay.co.kr/product/detail.html?product_no=14",
+        "image": "https://theharnay.co.kr/web/product/small/202606/7e16381b77e045e98339a94ff827c5b9.png",
+        "status": "visual_reference_only",
+        "visualEvidence": "Rendered photo shows blue Hyzulene collagen cream jar labeled 80ml and inset sachet gift with plus badge; exact main product identifiable, seek cleaner image; not rejected merely because listing is a bundle.",
+        "rightsEvidence": "https://theharnay.co.kr/member/agreement.html Article 22(2) limits commercial or third-party reuse of mall-owned IP without consent.",
+        "robots": "unverified; web reader unavailable",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted clean alternative; do not enable collection host from reference alone."
+      },
+      "listed:4f8b144d072ad8fe989e6301": {
+        "name": "라타플랑 별꽃비타 잡티 세럼 50ml",
+        "sourcePage": "https://www.rataplan.co.kr/product/detail.html?cate_no=1&display_group=9&product_no=408",
+        "alternativeDiscoveryPage": "https://price.enuri.com/catalog/114077705",
+        "status": "variant_confirmed_alternative_route_only",
+        "evidence": "Official 408 title explicitly Momoray limited edition 50ml, ordinary 316 remains separate. Enuri lists Momoray 50ml at Gmarket/Auction, price data dated Oct 22; direct image and seller rights not verified.",
+        "publicationAllowed": false,
+        "nextAction": "Check exact limited-edition image at permitted seller; preserve hold, no ordinary variant substitution."
+      }
+    },
+    "notes": [
+      "Current main and operational UI are not equivalent proof. Actual production rendering not verified in this run.",
+      "No main writes, separate deployments, ID changes, or schedule changes. Technical approval of new image not inferred from reference view. Source route gap decreased by 9 in latest actual export, but all new/retry ready counts remain zero."
+    ]
   }
 }
