@@ -40,3 +40,10 @@ test('historical variable-length listed IDs remain in the review inventory',()=>
   }
   assert.throws(()=>run([{...seed[0],id:'listed:invalid'}]));
 });
+
+test('mixed-volume SVR promotion remains held until the selected domestic SKU is explicit',()=>{
+  const id='listed:3e37955863a61d04cba4a0c3';
+  const result=run(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])]);
+  assert.equal(result.rows.find(row=>row.id===id)?.status,'exact_volume_needs_review');
+  assert.equal(result.ready.some(row=>row.id===id),false);
+});
