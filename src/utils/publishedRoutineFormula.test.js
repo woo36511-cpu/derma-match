@@ -867,6 +867,8 @@ test.each([
   ["listed:0e6593235f02663c6ea8cf24", "moisturizer", "40ml", 33, "소듐하이드록사이드"],
   ["listed:32bb036b7e8fad2679d6277f", "moisturizer", "40ml", 10, "시트릭애씨드"],
   ["listed:057c9d297be3bd7193e9b5ef", "toner", "200ml", 9, "향료"],
+  ["listed:cc745f54161376ec7e4d8b8a", "cleanser", "200ml", 26, "로우스위트블루베리추출물"],
+  ["listed:358a24bbf3af56c08945b869", "serum", "50ml", 43, "시스테인"],
 ])("publishes the domestic disclosed formula for %s with the existing search ID", (id, category, volume, count, last) => {
   const product = getRoutineLookupProduct(id);
   const formula = publishedFormulas[id];
