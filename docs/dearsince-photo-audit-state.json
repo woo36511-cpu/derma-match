@@ -10479,5 +10479,86 @@
       }
     },
     "limitations": "Two direct visual reviews, no new binary hash or live deployment, no changed product IDs/recommendation logic. Original collection run predates current main. Prior approved evidence preserved."
+  },
+  "photoReferenceResearch20261210_11": {
+    "checkedAt": "2026-12-10 KST 11시 회차",
+    "scope": "read-only visual and publication pipeline diagnosis; no new approval or main change",
+    "effectiveIndexRun": 48448527485,
+    "mainCommit": "268f9871bc6436444903ea23b910c09f60ed912f",
+    "checkpointBlob": "5bdec277e157457886aef5532f6c5f4f88ae3d94",
+    "records": {
+      "listed:1735c96c362a6a7c551f80b7": {
+        "name": "닥터지 비타 클리어 글루타샷 10+ 흔적 세럼",
+        "volume": "30ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254644",
+        "mainIdentityMatched": true,
+        "effectiveIndexMatchedInSourceGapReport": true,
+        "previousEvidence": "drGReferenceResearch20261208; original retailer gallery not downloaded again",
+        "references": [
+          {
+            "sourcePage": "https://modammm.com/kr/product/BEAUTY-6592971",
+            "retailerSku": "BEAUTY-6592971",
+            "image": "https://modammm.com/media/p/BEAUTY-6592971.jpg",
+            "visualStatus": "Direct image rendered; white/iridescent bottle and orange dropper, Dr.G VITACLEAR Gluta-Shot 10+ Multi Toning Serum label, single item, no people or added ad text. Liquid prop does not obstruct identity. Page title states 30ml; volume not visible on image. Seller metadata states LOK Korea as responsible distributor; official exact SKU/GTIN and current domestic pack not independently verified.",
+            "terms": "https://modammm.com/kr/terms",
+            "rightsStatus": "unverified; terms reviewed, no affirmative image license found; image appears compositionally identical to SSF second gallery image; no independent asset provenance established",
+            "robotsStatus": "reader unavailable; no automated access assertion",
+            "binaryHashVerified": false,
+            "publicationAllowed": false
+          },
+          {
+            "sourcePage": "https://www.ssfshop.com/Dr-G/GRVW26091723666/good?brandShopNo=BDMA28&brndShopId=BETY&dspCtgryNo=SFMA45A07A06",
+            "retailerSku": "GRVW26091723666",
+            "imageUrls": [
+              "https://img.ssfshop.com/cmd/LB_750x1000/src/https%3A/img.ssfshop.com/goods/BETY/26/09/17/GRVW26091723666_0_THNAIL_ORGINL_20260917155714654.jpg",
+              "https://img.ssfshop.com/cmd/LB_750x1000/src/https%3A/img.ssfshop.com/goods/BETY/26/09/17/GRVW26091723666_1_THNAIL_ORGINL_20260917155714654.jpg"
+            ],
+            "visualStatus": "Both actual linked photos rendered; first two identical identifiable bottles, second one identifiable bottle, no persons or added ad text; page explicitly 30ml x2, not rejected solely for bundle. Same composition as MODAM second-source image for single bottle. Not independently licensed.",
+            "terms": "https://m.ssfshop.com/public/common/information/termsAndConditions",
+            "rightsStatus": "restricted_commercial_reuse; Articles 6 and 7 require prior approval for commercial use of applicable information",
+            "binaryHashVerified": false,
+            "publicationAllowed": false
+          }
+        ],
+        "officialSkuConfirmed": false,
+        "nextAction": "Seek independently licensed original product image or verified rights; confirm exact 30ml current official SKU, packaging and image source; no repeat of these exact URLs unless changed."
+      },
+      "listed:72c238b1904c9b17aaed39d4": {
+        "name": "소티스 퓨리파잉 포밍 젤",
+        "existingCandidateImage": "https://aespia.co.kr/web/product/big/20200403/ea42671be48e7f0a60b467d88b2491ce.jpg",
+        "existingCollectorSha256": "639e457476d317dd5a628bedd4534856f6a1e9385815ae48a76529c64356e095",
+        "status": "direct_reader_unavailable",
+        "notes": "Existing collector evidence retained; exact product page, image and terms unavailable in reader. No new visual/binary determination, no bypass.",
+        "publicationAllowed": false,
+        "nextAction": "Retry only through permitted collection environment; seek exact volume from authorized source."
+      }
+    },
+    "publicationDiagnosis": {
+      "lastSuccessfulScheduledPublicationRun": 48305113319,
+      "lastPublicationRunStartedAt": "2026-12-09T12:46:37Z",
+      "lastPublicationSlot": "2026-12-09T07:15Z",
+      "lastPublicationCommit": "d18d655d",
+      "validatedLane": "photo-only",
+      "lastReadyCount": 6,
+      "latestPhotoDryRun": 48448527485,
+      "latestPhotoReadyCount": 11,
+      "mainPhotoMappings": 495,
+      "latestProductionCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "productionPhotoMappings": 466,
+      "newMappingsNotInProduction": 29,
+      "changedMappingsNotInProduction": 1,
+      "removedMappings": 0,
+      "allElevenReadyMissingFromMain": true,
+      "scheduleRunsObserved": "No later six-hour publication run in latest repository schedule and dispatch listings checked. Per-workflow runs endpoint unavailable in connector; no exhaustive run-history assertion.",
+      "mainPrepareBlob": "ae3f47dbfbfb3a1aebd3d8a7a74ce9b9289f13dd",
+      "branchPrepareBlob": "64fd1dbd756aee5c9484e0f0b88eb3c5fad59a8a",
+      "mainUsesReviewedCodeOnly": true,
+      "nextAction": "Use existing six-hour publication workflow only, check current slot guard and full validation. Independent-source evaluator fix is still branch-only; do not infer branch dry run proves main gate. No separate deploy."
+    },
+    "newAutoCandidates": 0,
+    "newDirectVisualReferenceProducts": 1,
+    "imagesActuallyViewed": 3,
+    "newApprovals": 0,
+    "publicationPerformed": false
   }
 }
