@@ -353,6 +353,33 @@ class Tests(unittest.TestCase):
             with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
             n[key]=original
 
+    def test_retailer_title_volume_without_catalog_field_is_review_only(self):
+        p,e,n=self.retailer_fixture()
+        p={**p,'name':p['name']+' 50ml','volume':None}
+        e={**e,'identity':checkpoint_identity(p)}
+        policy={'__retailer_products__':{p['id']:e}}
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']:
+                    return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                return buf.getvalue(),'image/png',url
+        self.assertEqual(collection_source(p,policy),e['page'])
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(v['status'],'review_required')
+        self.assertIsNone(v['volume'])
+        self.assertTrue(v['volumeEvidencePending'])
+        self.assertFalse(v['visualProductVerified'])
+        n['name']='[1+1] '+p['name']
+        self.assertEqual(collect(p,policy,Mock(),set(),set())['method'],'retailer_same_item_offer_review_volume_pending')
+        for title in (p['name'].replace('50ml','100ml'),p['name'].replace('50ml',''),p['name']+' 100ml'):
+            n['name']=title
+            with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
+        for title in (p['name'].replace('50ml',''),p['name']+' 100ml',p['name']+' 기획'):
+            bad={**p,'name':title}
+            self.assertIsNone(collection_source(bad,{'__retailer_products__':{p['id']:{**e,'identity':checkpoint_identity(bad)}}}))
+        self.assertIsNone(p['volume'])
+
     def test_catalog_title_size_requires_exact_sku_and_stays_pending(self):
         p={**P,'name':P['name']+' 50ml','volume':None}
         self.assertEqual(candidate(p,html(),U,allow_missing_volume=True)[2],'jsonld_product_volume_pending')

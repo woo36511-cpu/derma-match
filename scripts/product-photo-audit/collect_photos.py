@@ -90,7 +90,8 @@ def explicit_non_single_offer(title):
 
 def catalog_title_volume(p):
     # Use a single explicit ml/g in the catalog title only as comparison evidence.
-    # Do not change the stored product volume, and never apply this to retailer matches.
+    # Do not change the stored product volume. Retailer candidates may use this
+    # only after an exact per-product source registration and strict observed-size match.
     title=p.get('name') or ''
     if p.get('volume') or re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필|묶음|더블',title,re.I): return set()
     sizes=volumes(title)
@@ -320,7 +321,7 @@ def retailer_config(p,policy):
     e=(policy.get('__retailer_products__') or {}).get(str(p['id']))
     if not isinstance(e,dict) or e.get('accessAllowed') is not True or e.get('collectionAccessDenied') or e.get('publicationAllowed') is True: return None
     if e.get('sourceType') not in ('authorized_distributor','retailer','affiliate_asset'): return None
-    if e.get('identity')!=checkpoint_identity(p) or len(volumes(p.get('volume','')))!=1 or (e.get('gtin') is not None and not gtin_key(e.get('gtin'))): return None
+    if e.get('identity')!=checkpoint_identity(p) or len(expected_volume(p,True))!=1 or (e.get('gtin') is not None and not gtin_key(e.get('gtin'))): return None
     if not p.get('brand') or not all(isinstance(e.get(k),str) and e[k].strip() for k in ('accessEvidence','identityEvidence','checkedAt','page')): return None
     urls=e.get('image_urls')
     if not isinstance(urls,list) or not urls or not all(isinstance(u,str) for u in urls): return None
@@ -347,16 +348,26 @@ def retailer_candidate(p,html,url,cfg):
     if expected_gtin and any(gtin_key(x)!=expected_gtin for x in barcodes): raise Hold('retailer_gtin_mismatch')
     title=n.get('name','')
     size=str(n.get('size') or '')
-    same_offer=same_item_offer_title(p,title,size) is not None
+    # A single explicit catalog-title size can substitute for an absent field
+    # for comparison only; never alter the catalog/checkpoint identity or permit
+    # a missing or contradictory observed size on a retailer page.
+    inferred=catalog_title_volume(p)
+    match_product=p
+    if inferred:
+        amount,unit=next(iter(inferred))
+        match_product={**p,'volume':f'{amount:g}{unit}'}
+    same_offer=same_item_offer_title(match_product,title,size) is not None
     # The sale offer is not the photo. Only exact same-item offers with a
     # matching single-unit volume enter review; no visual approval is inferred.
-    match_photo_page(p,title,size,allow_missing_volume=False,offer_review=True)
+    match_photo_page(match_product,title,size,allow_missing_volume=False,offer_review=True)
     images=n.get('image',[]); images=images if isinstance(images,list) else [images]
     if not images: raise Hold('no_representative_image')
     image=images[0]; image=image.get('url') or image.get('contentUrl') if isinstance(image,dict) else image
     if not isinstance(image,str) or not image: raise Hold('no_representative_image')
     method='retailer_gtin_jsonld_review' if expected_gtin and barcodes else 'retailer_identity_jsonld_review'
-    return urljoin(url,image),title,'retailer_same_item_offer_review' if same_offer else method
+    if same_offer: method='retailer_same_item_offer_review'
+    if inferred: method+='_volume_pending'
+    return urljoin(url,image),title,method
 
 def independent_retailer_config(p,policy):
     """Allow separately verified sources without accessing the denied origin."""
