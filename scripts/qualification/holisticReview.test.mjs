@@ -1,3 +1,5 @@
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {evaluate,fingerprint} from './evaluate.mjs';
@@ -70,3 +72,17 @@ test('functional states preserve negative and unknown in strict and holistic pat
  }
 });
 test('active caution is independent of declaration',()=>{for(const active of ['코직애씨드','바쿠치올','Bakuchiol (100ppm)'])assert.equal(evaluate(fixture('toner',{ingredients:['정제수','글리세린',active]})).status,'hold');});
+
+// Exercise the actual read-only report, not just the evaluator's independent gate.
+test('holistic collection queue carries active functional identity and source-conflict holds',()=>{
+ const {counts,results,holisticQueue}=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./run.mjs',import.meta.url)),fileURLToPath(new URL('../../',import.meta.url)),fileURLToPath(new URL('../../src/data/catalogQualificationEvidence.json',import.meta.url))],{encoding:'utf8',maxBuffer:32*1024*1024}));
+ assert.ok(Object.keys(counts).length);
+ const deferred=holisticQueue.flatMap(q=>q.deferredReview),pending=holisticQueue.flatMap(q=>q.next);
+ const keys=['functional_identity_review_pending','functional_source_conflict_review'];
+ for(const row of pending)assert.ok(!row.gaps.some(g=>keys.includes(g)),row.lookupId);
+ const target=results.find(x=>x.lookupId==='lookup:avca:236');
+ if(target?.gaps.includes('functional_identity_review_pending')){
+  assert.ok(deferred.some(x=>x.lookupId===target.lookupId&&x.gaps.includes('functional_identity_review_pending')));
+  assert.ok(!pending.some(x=>x.lookupId===target.lookupId));
+ }
+});
