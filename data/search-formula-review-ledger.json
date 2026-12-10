@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:56:54.000Z",
-  "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-  "previousVerifiedFormulaRecords": 367,
-  "lastCheckedLookupId": "listed:358a24bbf3af56c08945b869",
+  "updatedAt": "2026-12-10T13:20:41.000Z",
+  "catalogCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
+  "previousVerifiedFormulaRecords": 370,
+  "lastCheckedLookupId": "listed:3cd85b4e973849240336029f",
   "nextLookupIds": [
-    "listed:3e83fc85c61860aaa591f949",
-    "listed:837ae91def8ff1054e80365a",
-    "listed:da915d1f1cb47bee93fb1c4b",
-    "listed:5bc394a7fc70dd3b9c7b6dbb",
-    "listed:3cd85b4e973849240336029f"
+    "listed:35f933401911aa3610f156cb",
+    "listed:28a29437994c3f1e46268093",
+    "listed:2779877fadfe95df22580931",
+    "listed:c5cf5aa908dfd2bf055fafdf",
+    "listed:99eefd5f35e5bc35eae3180f"
   ],
   "deferredLookupIds": [
     {
@@ -26489,123 +26489,90 @@
   ],
   "counts": {
     "searchEligible": 8452,
-    "verifiedInMain": 374,
-    "pendingInMain": 8078,
+    "verifiedInMain": 377,
+    "pendingInMain": 8075,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+  "catalogCountCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
   "lastBatch": {
-    "newVerified": 1,
+    "newVerified": 2,
     "newVerifiedLedgerOnly": 0,
-    "newBridgeConfirmedPendingPublication": 1,
-    "reused": 1,
-    "unverified": 9,
+    "newBridgeConfirmedPendingPublication": 0,
+    "reused": 0,
+    "unverified": 3,
     "lookupIds": [
-      "listed:c3e1a5db48d605d22f78a44",
-      "listed:3c1151c5175161045d57dc4e",
-      "listed:02270303e77f5d286d175eb8",
-      "listed:2c233831df28e5aa5b7cb203",
-      "listed:2df5c7a507d64811f976bb4",
-      "listed:c3aba2c9cfa37c3378d2d7a",
-      "listed:2f5be49bd00d7ac477a2dfd",
-      "listed:530c9e2ae832512c0d279ec",
-      "listed:90bd389c39ce70c7547b964",
-      "listed:59e0a6a89ff4707b2944f0b"
-    ],
-    "unconfirmedLookupIds": [
-      "listed:3c1151c5175161045d57dc4e",
-      "listed:02270303e77f5d286d175eb8",
-      "listed:2c233831df28e5aa5b7cb203",
-      "listed:2df5c7a507d64811f976bb4",
-      "listed:c3aba2c9cfa37c3378d2d7a",
-      "listed:2f5be49bd00d7ac477a2dfd",
-      "listed:530c9e2ae832512c0d279ec",
-      "listed:90bd389c39ce70c7547b964",
-      "listed:59e0a6a89ff4707b2944f0b"
-    ],
-    "unconfirmedReasons": {
-      "listed:3c1151c5175161045d57dc4e": {
-        "status": "unverified_current_domestic_version",
-        "reason": "올리브영 10ml SKU 직접 확인. 공식 770은 10ml 동일 처방 연결 미확인, 전문은 제3자 색인만 존재.",
-        "nextAction": "국내 10ml 공식 고시 또는 한글 라벨 확보."
-      },
-      "listed:02270303e77f5d286d175eb8": {
-        "status": "unverified_identity_overlap",
-        "reason": "본품 50ml와 증정 2종 확인. 검수 완료 단품과 기획 본품 동일성 미확인.",
-        "nextAction": "기획 본품의 GTIN, 라벨을 단품과 대조."
-      },
-      "listed:2c233831df28e5aa5b7cb203": {
-        "status": "unverified_full_formula_and_current_version_pending",
-        "reason": "100ml 국내 단품 확인. 제3자 색인 또는 다른 기획 SKU만 전문 노출.",
-        "nextAction": "동일 100ml 단품의 공식 고시나 라벨 확보."
-      },
-      "listed:2df5c7a507d64811f976bb4": {
-        "status": "unverified_formula_declarations_conflicting",
-        "reason": "공식 SKU 14. 같은 제조사·책임판매업자 표기에도 두 공개 고시의 첫 성분, 순서, 토코페롤 유무가 다름.",
-        "nextAction": "씨엠에스랩 현행 단품 고시 또는 200ml 표시 라벨 대조."
-      },
-      "listed:c3aba2c9cfa37c3378d2d7a": {
-        "status": "unverified_full_formula_and_current_version_pending",
-        "reason": "공식 SKU 13은 국내 35ml 확인. 전문 텍스트 미확보와 구형 사용기한 표기.",
-        "nextAction": "현행 국내 35ml 전성분 원문 또는 포장 확보."
-      },
-      "listed:2f5be49bd00d7ac477a2dfd": {
-        "status": "unverified_full_formula_and_current_version_pending",
-        "reason": "공식 SKU 168은 50ml 확인. 공개 텍스트 전문 미확보.",
-        "nextAction": "국내 50ml 포장 뒷면 또는 공식 고시 이미지 확보."
-      },
-      "listed:530c9e2ae832512c0d279ec": {
-        "status": "exact_volume_needs_review",
-        "reason": "공식 SKU 353에 30ml·50ml 옵션이 함께 표시.",
-        "nextAction": "옵션별 국내 SKU, 처방 라벨 대조."
-      },
-      "listed:90bd389c39ce70c7547b964": {
-        "status": "unverified_full_formula_and_current_version_pending",
-        "reason": "국내 32개입 SKU 확인. 캡슐 중량과 동일 처방 전문을 직접 대조하지 못함.",
-        "nextAction": "가네보코스메틱스코리아 한글 라벨 확보."
-      },
-      "listed:59e0a6a89ff4707b2944f0b": {
-        "status": "exact_volume_needs_review",
-        "reason": "국내 32개입 확인. 신세계 고시는 0.35g×32, 신라면세점은 0.4g×32 표기.",
-        "nextAction": "국내 수입사 라벨에서 올리브영 SKU의 실제 중량과 처방 대조."
-      }
-    },
-    "nextLookupIds": [
       "listed:3e83fc85c61860aaa591f949",
       "listed:837ae91def8ff1054e80365a",
       "listed:da915d1f1cb47bee93fb1c4b",
       "listed:5bc394a7fc70dd3b9c7b6dbb",
       "listed:3cd85b4e973849240336029f"
     ],
-    "remainingPending": 8078,
+    "unconfirmedLookupIds": [
+      "listed:3e83fc85c61860aaa591f949",
+      "listed:837ae91def8ff1054e80365a",
+      "listed:5bc394a7fc70dd3b9c7b6dbb"
+    ],
+    "unconfirmedReasons": {
+      "listed:3e83fc85c61860aaa591f949": {
+        "status": "unverified_current_domestic_version_volume_conflict",
+        "reason": "올리브영 기획 본품은 리들샷 300 30ml이나 현재 공식 SKU 770 고시는 50ml로 표시되어 동일 국내 버전 처방을 확정할 수 없음.",
+        "nextAction": "A000000210068의 30ml 본품 한글 라벨 또는 30ml를 명시한 책임판매업자 전성분 고시 확보."
+      },
+      "listed:837ae91def8ff1054e80365a": {
+        "status": "unverified_identity_overlap",
+        "reason": "15ml와 공식 전성분은 확인했지만 공식 SKU 1031이 기존 lookup:vt:1031과 겹쳐 listed ID 직접 게시가 중복 방지 게이트에서 보류됨.",
+        "nextAction": "기존 공식 ID와 listed ID의 별칭·사용감 ID 보존 규칙을 검증한 뒤 중복 없는 단일 연결로 재검수."
+      },
+      "listed:5bc394a7fc70dd3b9c7b6dbb": {
+        "status": "unverified_identity_overlap",
+        "reason": "30ml와 공식 전성분은 확인했지만 공식 SKU 771이 기존 lookup:vt:771과 겹쳐 listed ID 직접 게시가 중복 방지 게이트에서 보류됨.",
+        "nextAction": "기존 공식 ID와 listed ID의 별칭·사용감 ID 보존 규칙을 검증한 뒤 중복 없는 단일 연결로 재검수."
+      }
+    },
+    "nextLookupIds": [
+      "listed:35f933401911aa3610f156cb",
+      "listed:28a29437994c3f1e46268093",
+      "listed:2779877fadfe95df22580931",
+      "listed:c5cf5aa908dfd2bf055fafdf",
+      "listed:99eefd5f35e5bc35eae3180f"
+    ],
+    "remainingPending": 8075,
     "actualMerge": true,
-    "mergedThisBatch": 2,
-    "bridgeNetIncreaseInMain": 2,
-    "publication": "prior_batch_merged_current_batch_pending_ci",
+    "mergedThisBatch": 3,
+    "bridgeNetIncreaseInMain": 3,
+    "publication": "verified_and_merged",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/789",
-      "https://github.com/woo36511-cpu/derma-match/pull/792"
+      "https://github.com/woo36511-cpu/derma-match/pull/792",
+      "https://github.com/woo36511-cpu/derma-match/pull/793"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-10T11:56:54.000Z",
-      "status": "in_progress",
-      "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-      "prHead": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
-      "regressionRunId": 48528035181,
-      "readOnlyReplayRunId": 48528035217,
-      "mainWorkflowRunId": 48539092660,
-      "mainWorkflowConclusion": null
+      "checkedAt": "2026-12-10T13:20:41.000Z",
+      "status": "pr_ci_success_main_push_in_progress",
+      "mergeCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
+      "prHead": "cf4c0eeab113508a76679fa118c9fec84ce717f9",
+      "regressionRunId": 48551759132,
+      "readOnlyReplayRunId": 48551759123,
+      "mainWorkflowRunId": 48554975012,
+      "mainWorkflowConclusion": "in_progress"
     },
-    "reusedLookupIds": [
-      "listed:3d71e9938b3bc022e67912e1"
-    ],
+    "bridgeDiagnostic": {
+      "retailRows": 4167,
+      "readyAfterPr": 49,
+      "explicitVolumeAfterPr": 933,
+      "volumeKnownFromFieldOrNameAfterPr": 3714,
+      "identityOverlap": 9,
+      "excluded": 13
+    },
+    "reusedLookupIds": [],
     "recheckPendingIds": [
-      "listed:421d73083e88512c33a7e4fd"
+      "listed:3e83fc85c61860aaa591f949",
+      "listed:837ae91def8ff1054e80365a",
+      "listed:5bc394a7fc70dd3b9c7b6dbb"
     ]
   },
-  "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-  "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. #792는 병합 전 집계 제외, #786 범위 변경 이전 총계와 직접 비교 불가.",
+  "mergeCommit": "f61d6b60acf529ba9aad2e492934cca90a7c6d72",
+  "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. #792와 #793 병합분을 포함. #786 범위 변경 이전 총계와 직접 비교 불가.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
