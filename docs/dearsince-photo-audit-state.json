@@ -10560,5 +10560,96 @@
     "imagesActuallyViewed": 3,
     "newApprovals": 0,
     "publicationPerformed": false
+  },
+  "photoPublicationVerification20261210_15": {
+    "checkedAt": "2026-12-10 KST 15시 회차",
+    "mainObserved": "3fadcd6e8f2de1ca233b7bacde81b8c49089c4e2",
+    "collectionRun": 48482422243,
+    "scheduledCollectionRun": 48470901235,
+    "publicationRun": 48469824891,
+    "checkpointBlob": "38108554b3994bdd936123e171e06c0fa62f4157",
+    "checkpointCommit": "903b4b921f160d31d2ce7f0db70849c2b4f60709",
+    "collection": {
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReady": 0,
+      "retryReady": 0,
+      "candidateCount": 408,
+      "readyCount": 0,
+      "reviewQueueCount": 408,
+      "unreviewedCandidates": 356,
+      "existingPhotoPreserved": 42,
+      "sourceReuseRestricted": 321,
+      "technicalHold": 142,
+      "checkpointReviewRequired": 379,
+      "missingWithoutRegisteredSource": 3552,
+      "sourceGapBrands": 424,
+      "existingPhotoAuditChecked": 20,
+      "existingHealthy": 247,
+      "existingUnknown": 1900,
+      "pythonTestsPassed": 86,
+      "persisted": true,
+      "notes": "42 already-preserved IDs occur in review queue, not additional unpublished candidates. No new candidate or approval inferred."
+    },
+    "production": {
+      "latestDeploymentId": "dpl_HmtpKFtfSeXwujNMRJ3PgXchivxR",
+      "commit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
+      "mainPhotoMap": 507,
+      "actualRendering": "unverified",
+      "separateDeployment": false
+    },
+    "pilot": {
+      "records": 16,
+      "visualMatch": 14,
+      "officialSourceNeeded": 1,
+      "variantHold": 1,
+      "noneInMainPhotoMap": true,
+      "notes": "Existing visual records reused; Lanbelle seven unapproved records explicitly restricted, no repeated downloads."
+    },
+    "records": {
+      "listed:cfcbb74bd13c2020de4e5194": {
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "previousEvidence": "pilot-evidence.json; prior SSG reference",
+        "references": [
+          {
+            "sourcePage": "https://m.ssg.com/item/itemView.ssg?itemId=1000636798009",
+            "observed": "250ml and responsible distributor match; listing explicitly states expiry 2025-01-12, so not used as current packaging evidence."
+          },
+          {
+            "sourcePage": "https://www.medistorage.kr/product/라운드랩-1025-독도-클렌저/733/",
+            "observed": "Product description 250ml, MS-02055, gallery links present; sold out; image not visually reviewed.",
+            "terms": "https://www.medistorage.kr/member/agreement.html",
+            "restriction": "Article 24(2): prior consent for commercial reuse of mall-owned intellectual property; exact asset ownership not established."
+          },
+          {
+            "sourcePage": "https://funchreward.com/product/라운드랩-1025-독도-클렌저-250ml/193/",
+            "observed": "Product title 250ml and gallery links; image not visually reviewed.",
+            "terms": "https://funchreward.com/member/agreement.html",
+            "restriction": "Article 23(2): prior consent for commercial reuse of mall-owned intellectual property; exact asset ownership not established."
+          },
+          {
+            "sourcePage": "https://store.emapp.cc/product/라운드랩-독도-클렌저-250ml-대용량-클렌징폼-11개/",
+            "observed": "250ml per item, 1+1 listing and responsible distributor match; image and terms not verified. Bundle page alone is not a rejection reason."
+          }
+        ],
+        "publicationAllowed": false,
+        "nextAction": "Find accessible product image with current packaging and no known reuse restriction; preserve existing ID."
+      },
+      "listed:0387272ad9f4eead526becf4": {
+        "name": "서브라임 스킨 프로 스킨 배리어 클렌저 100ml",
+        "existingCollectorSha": "a6d24dea356271d3060c4cce90f70c7f7b67fad97a6c5a271620d56a92102a56",
+        "status": "web_preview_unavailable",
+        "publicationAllowed": false
+      },
+      "listed:1a25fa687a5462e129368eae": {
+        "name": "에센셜 미셀라 워터 200ml",
+        "existingCollectorSha": "53f357b1cb46f8d5e2a2c15fb20ab303979b8c33a364983089c3d6377de79f9f",
+        "status": "web_preview_unavailable",
+        "publicationAllowed": false
+      }
+    },
+    "notes": "No actual new image decoded or approved. No main change, product ID change, schedule change, or separate deployment. Avoid repeat web previews of same unavailable URLs; do not infer broken production images."
   }
 }
