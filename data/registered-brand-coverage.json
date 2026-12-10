@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T09:51:24.379Z",
+  "updatedAt": "2026-12-10T09:55:09.653Z",
   "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
   "queue": [
     {
@@ -57866,7 +57866,27 @@
         "id": "lookup:sidmool:219",
         "name": "시드물 민중기 EGF 앰플 11ml",
         "status": "product_photo_and_source_visible"
-      }
+      },
+      "representativePhotoSamples": [
+        {
+          "id": "lookup:sidmool:219",
+          "name": "시드물 민중기 EGF 앰플 11ml",
+          "status": "product_photo_and_source_visible"
+        },
+        {
+          "id": "listed:72365b64fcceb1f6592b935d",
+          "name": "리바이포유 컨트롤장벽클렌저 150ml",
+          "photoPublicationCommit": "3fadcd6e8f2de1ca233b7bacde81b8c49089c4e2",
+          "status": "product_photo_and_source_visible"
+        },
+        {
+          "id": "listed:cb37679dabb77cb777b904f2",
+          "name": "리바이포유 컨트롤장벽클렌저 대용량 340ml",
+          "photoPublicationCommit": "3fadcd6e8f2de1ca233b7bacde81b8c49089c4e2",
+          "status": "product_photo_and_source_visible"
+        }
+      ],
+      "photoPipelinePr": 764
     },
     "searchRegistrationPending": {
       "pr": 761,
@@ -57910,9 +57930,15 @@
     "pendingValidation": [
       {
         "pr": 786,
-        "head": "f965df7c64b217c32af7bd71461bd6bcde815f67",
+        "head": "6bb86632b32f25a18264efc7ba097884fd17e784",
         "type": "classification",
-        "status": "ci_pending"
+        "status": "ci_pending",
+        "regressionRunId": 48519282345,
+        "localChecks": {
+          "searchRoutineAndRecommendationScope": 116,
+          "collector": 69,
+          "productionBuild": "success"
+        }
       },
       {
         "pr": 787,
@@ -57954,7 +57980,8 @@
       "mainCommit": "57228598ae91c54feeef77818ea049a8123bb372",
       "brandsChecked": 236,
       "brandsFullyCovered": 9,
-      "method": "기존 정규화 대기열에서 소티스 재개 및 비오투름 Face Care 재확인. 소티스는 일부 확인으로 기록."
+      "method": "실제 검색 인덱스 브랜드명을 기존 정규화 대기열과 대조. 별칭 퓨리토·Purito는 퓨리토 서울로, rdrd는 알디알디로 연결. 기존 475개 모두 확인. 소티스는 공식 세 범위 및 상세 대조 후 일부 확인.",
+      "rawSearchBrandNamesIncludingEmpty": 481
     }
   },
   "formulaReviewHandoffs": [
@@ -57992,7 +58019,7 @@
         "previousProductionSha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
         "baseCommit": "57228598ae91c54feeef77818ea049a8123bb372",
         "fixPr": 786,
-        "fixHead": "f965df7c64b217c32af7bd71461bd6bcde815f67",
+        "fixHead": "6bb86632b32f25a18264efc7ba097884fd17e784",
         "sunscreen": [
           {
             "id": "lookup:cellfusionc:567",
@@ -58006,6 +58033,22 @@
             "from": "serum",
             "to": "sunscreen",
             "sourceUrl": "https://m.cellfusionc.co.kr/product/detail.html?cate_no=92&display_group=1&product_no=636",
+            "mainObserved": true
+          },
+          {
+            "id": "listed:c55c7b698329c546092dca31",
+            "from": "serum",
+            "to": "sunscreen",
+            "sourceUrl": "https://physiogel.co.kr/product/detail.html?product_no=2007",
+            "listingUrl": "https://www.coupang.com/vp/products/8813895693",
+            "mainObserved": true
+          },
+          {
+            "id": "listed:6d3472cb21bcc37f540a66b0",
+            "from": "serum",
+            "to": "sunscreen",
+            "sourceUrl": "https://www.anessa.id/products/day-serum",
+            "listingUrl": "https://www.coupang.com/vp/products/7346140004",
             "mainObserved": true
           }
         ],
@@ -58051,10 +58094,44 @@
             "scope": "medical_device",
             "oldProductionObserved": false,
             "keepSavedLookup": true
+          },
+          {
+            "id": "listed:7887b8db81ab4dae958bf39d",
+            "sourceUrl": "https://nots.co.kr/surl/P/193",
+            "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000168360",
+            "scope": "quasi_drug",
+            "mainObserved": true,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:1fd48165a37de07e234591dc",
+            "sourceUrl": "https://nots.co.kr/surl/P/193",
+            "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000187139",
+            "scope": "quasi_drug",
+            "mainObserved": true,
+            "keepSavedLookup": true
+          },
+          {
+            "id": "listed:4c4e8bcea8e2196e021be38c",
+            "sourceUrl": "https://m.paparecipe.com/product/detail.html?product_no=559",
+            "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207001",
+            "scope": "quasi_drug",
+            "mainObserved": true,
+            "keepSavedLookup": true
           }
         ],
         "collectorCause": "공식 수집기에서 ‘썬 세럼’ 표기가 빠져 일반 세럼으로 분류. 수집 회귀 포함.",
-        "sourceCheck": "공식몰 자외선차단 기능성 고시와 국내 판매처 규제 품목 표시를 대조."
+        "sourceCheck": "공식몰 자외선차단 기능성 고시와 국내 판매처 규제 품목 표시를 대조.",
+        "currentMainImpact": {
+          "sunscreenMisclassified": 4,
+          "regulatedListingsInCosmeticScope": 9,
+          "checkedAt": "2026-12-10T09:55:09.653Z"
+        },
+        "localChecks": {
+          "searchRoutineAndRecommendationScope": 116,
+          "collector": 69,
+          "productionBuild": "success"
+        }
       }
     },
     "cellfusioncSunscreenCategory": [
@@ -58070,6 +58147,22 @@
         "from": "serum",
         "to": "sunscreen",
         "sourceUrl": "https://m.cellfusionc.co.kr/product/detail.html?cate_no=92&display_group=1&product_no=636",
+        "mainObserved": true
+      },
+      {
+        "id": "listed:c55c7b698329c546092dca31",
+        "from": "serum",
+        "to": "sunscreen",
+        "sourceUrl": "https://physiogel.co.kr/product/detail.html?product_no=2007",
+        "listingUrl": "https://www.coupang.com/vp/products/8813895693",
+        "mainObserved": true
+      },
+      {
+        "id": "listed:6d3472cb21bcc37f540a66b0",
+        "from": "serum",
+        "to": "sunscreen",
+        "sourceUrl": "https://www.anessa.id/products/day-serum",
+        "listingUrl": "https://www.coupang.com/vp/products/7346140004",
         "mainObserved": true
       }
     ]
