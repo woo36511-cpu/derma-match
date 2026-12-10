@@ -11,7 +11,7 @@ function page(s) {
   return u.hostname.replace(/^(www|m)\./,'')+':'+(sku && /^\d+$/.test(sku) ? sku : u.pathname+u.search);
 }
 function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=>null) {
-  const ids=new Set(), legacyIds=new Set(legacy.map(p=>p.id)), excluded=new Set(discontinued.map(p=>p.id));
+  const ids=new Set(), legacyById=new Map(legacy.map(p=>[p.id,p])), legacyIds=new Set(legacyById.keys()), excluded=new Set(discontinued.map(p=>p.id));
   const excludedPages=new Set(discontinued.map(p=>page(p.officialUrl)).filter(Boolean));
   const oldIdentities=new Set(legacy.map(identity)), oldPages=new Set(legacy.map(p=>page(p.officialUrl)).filter(Boolean));
   const sourcePages=new Map();
@@ -21,13 +21,18 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     if(!/^listed:[a-f0-9]{20,24}$/.test(p.id) || ids.has(p.id) || legacyIds.has(p.id)) throw Error('Invalid or duplicate listed ID: '+p.id);
     ids.add(p.id);
     const s=sources[p.id], u=safeUrl(s?.officialUrl), listingPage=page(p.listingUrl), sourcePage=page(s?.officialUrl);
+    const aliasTarget=s?.formulaLookupId ? legacyById.get(s.formulaLookupId) : null;
+    const reviewedAlias=Boolean(aliasTarget && sourcePage && page(aliasTarget.officialUrl)===sourcePage &&
+      aliasTarget.category===p.category && aliasTarget.volume===p.volume);
+    const exactSource=Boolean(s&&u&&s.name===p.name&&s.brand===p.brand&&s.category===p.category&&s.volume===p.volume&&
+      s.sourceMarket==='KR'&&s.listingUrl===p.listingUrl&&s.identityReference);
     let status='ready';
     if(excluded.has(p.id)||excludedPages.has(listingPage)||excludedPages.has(sourcePage)||p.availabilityReason?.startsWith('official_discontinued')||scopeCheck(p)||!categories.has(p.category)||(p.sourceMarket&&p.sourceMarket!=='KR')) status='excluded';
     else if(!/^\d+(?:\.\d+)?(?:ml|g)$/.test(p.volume??'')) status='exact_volume_needs_review';
-    else if(oldIdentities.has(identity(p))||oldPages.has(listingPage)||oldPages.has(sourcePage)||(sourcePage&&sourcePages.get(sourcePage)?.length>1)) status='identity_overlap_needs_review';
-    else if(!s||!u||s.name!==p.name||s.brand!==p.brand||s.category!==p.category||s.volume!==p.volume||s.sourceMarket!=='KR'||s.listingUrl!==p.listingUrl||!s.identityReference) status='official_source_needs_review';
+    else if((oldIdentities.has(identity(p))||oldPages.has(listingPage)||oldPages.has(sourcePage)||(sourcePage&&sourcePages.get(sourcePage)?.length>1))&&!reviewedAlias) status='identity_overlap_needs_review';
+    else if(!exactSource||(s.formulaLookupId&&!reviewedAlias)) status='official_source_needs_review';
     rows.push({id:p.id,name:p.name,volume:p.volume,category:p.category,listingUrl:p.listingUrl,status});
-    if(status==='ready') ready.push({...p,officialUrl:u.href,sourceMarket:'KR'});
+    if(status==='ready') ready.push({...p,officialUrl:u.href,sourceMarket:'KR',...(reviewedAlias&&{formulaLookupId:s.formulaLookupId})});
   }
   return {ready,rows};
 }

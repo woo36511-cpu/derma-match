@@ -11,13 +11,19 @@ export function readOfficialFormula(evidence, product, now = Date.now()) {
   // A newly discovered official row can retain the listed ID while using the older
   // lookup ID for experience statistics. Select only a published formula whose exact
   // domestic source and size still match instead of letting that alias hide the listed record.
-  const formulaIds = [...new Set([product?.experienceLookupId, product?.id].filter(Boolean))];
-  const published = formulaIds.map(id => publishedFormulas[id]).find(candidate =>
+  // Prefer the product's own reviewed formula. A reviewed formula alias is only a
+  // fallback for an explicitly bridged listing that has not been published under
+  // its stable listed ID yet. Experience aliases remain independent.
+  const formulaIds = [...new Set([product?.id, product?.formulaLookupId, product?.experienceLookupId].filter(Boolean))];
+  const publishedEntry = formulaIds.map(id => [id, publishedFormulas[id]]).find(([, candidate]) =>
     candidate && candidate.sourceUrl === product?.officialUrl && candidate.volume === product?.volume &&
     (!product?.sourceMarket || product.sourceMarket === "KR")) ?? null;
+  const published = publishedEntry?.[1] ?? null;
+  const publishedThroughReviewedAlias = Boolean(product?.formulaLookupId && publishedEntry?.[0] === product.formulaLookupId);
   const fromCatalog = Boolean(published);
   if (fromCatalog) evidence = published;
-  if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" || evidence.name.normalize("NFKC") !== product.name.normalize("NFKC") ||
+  if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" ||
+      (!publishedThroughReviewedAlias && evidence.name.normalize("NFKC") !== product.name.normalize("NFKC")) ||
       evidence.category !== product.category || !/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") || typeof evidence.hydrationSignal !== "boolean" ||
       !Array.isArray(evidence.ingredients) || evidence.ingredients.length < 1 || evidence.ingredients.length > 135 ||
       !evidence.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
