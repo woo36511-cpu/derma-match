@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:54:42.000Z",
+  "updatedAt": "2026-12-10T11:56:54.000Z",
   "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
   "previousVerifiedFormulaRecords": 367,
   "lastCheckedLookupId": "listed:358a24bbf3af56c08945b869",
@@ -26498,7 +26498,7 @@
     "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
     "newBridgeConfirmedPendingPublication": 1,
-    "reused": 0,
+    "reused": 1,
     "unverified": 9,
     "lookupIds": [
       "listed:c3e1a5db48d605d22f78a44",
@@ -26588,7 +26588,7 @@
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "checkedAt": "2026-12-10T11:56:54.000Z",
       "status": "in_progress",
       "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
       "prHead": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
@@ -26596,7 +26596,13 @@
       "readOnlyReplayRunId": 48528035217,
       "mainWorkflowRunId": 48539092660,
       "mainWorkflowConclusion": null
-    }
+    },
+    "reusedLookupIds": [
+      "listed:3d71e9938b3bc022e67912e1"
+    ],
+    "recheckPendingIds": [
+      "listed:421d73083e88512c33a7e4fd"
+    ]
   },
   "mergeCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
   "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. #792는 병합 전 집계 제외, #786 범위 변경 이전 총계와 직접 비교 불가.",
@@ -31839,32 +31845,83 @@
     },
     "latestReadOnlyComparison": {
       "previous": {
-        "head": "80dd8f9c4d9d86e9c501d2b766f2286d0e1eb5e6",
-        "runId": 48065349271,
-        "before": 288,
-        "after": 253,
-        "missing": 35,
-        "snapshotRunId": 48061478350
+        "pr": 785,
+        "head": "510f06ed9ff13cf740641bf6f20ba23fc5cdb66f",
+        "runId": 48505795306,
+        "snapshotRunId": 48492906321,
+        "missing": 38
       },
       "current": {
-        "head": "4ae90348d0c00958ba21af7ceee7f4136742e159",
-        "runId": 48075381865,
-        "before": 289,
-        "after": 254,
-        "missing": 35,
-        "snapshotRunId": 48068837114
+        "pr": 789,
+        "head": "1db1a3dce15d6fa36ad1ebec9612c57a573b6123",
+        "runId": 48528035217,
+        "snapshotRunId": 48521615420,
+        "before": 308,
+        "after": 271,
+        "missing": 40,
+        "groups": {
+          "full_formula_or_identity_unconfirmed": 40
+        }
       },
-      "newlyMissingLookupIds": [],
-      "noLongerMissingLookupIds": [],
-      "bohoInMissing": false,
-      "checkedAt": "2026-12-08T14:07:33.803Z",
-      "actualMainCommit": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "actualPriorRecordsRetained": 288,
-      "actualMissingLookupIds": [],
-      "actualAddedLookupIds": [
-        "listed:47ae9d8b79bf3f5a9d25ead2"
+      "newlyMissingLookupIds": [
+        "listed:3d71e9938b3bc022e67912e1",
+        "listed:421d73083e88512c33a7e4fd"
       ],
-      "classification": "기존 35개와 동일한 읽기 전용 재검수 보류. 실제 main 누락 0개."
+      "noLongerMissingLookupIds": [],
+      "diagnostics": [
+        {
+          "id": "listed:3d71e9938b3bc022e67912e1",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-10T08:46:25.914Z",
+          "savedCheckedAt": "2026-12-10T07:46:46.654Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "declarationState": "absent",
+          "safetyReason": null
+        },
+        {
+          "id": "listed:421d73083e88512c33a7e4fd",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-10T10:16:20.682Z",
+          "savedCheckedAt": "2026-12-10T08:25:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "declarationState": "absent",
+          "safetyReason": null
+        }
+      ],
+      "actualMainCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+      "actualMainMissingLookupIds": [],
+      "checkedAt": "2026-12-10T11:56:54.000Z",
+      "rootCause": "동일 제품·용량·검수 URL에도 자동 추출이 원문 필드와 전문을 읽지 못해 재현에서 보류됨. 두 건 모두 처방 변경의 관찰 근거 없음.",
+      "sourceRecheck": [
+        {
+          "id": "listed:3d71e9938b3bc022e67912e1",
+          "name": "[민감 피부 더마 클렌징워터] SVR 센시파인 AR 오미셀라 400ml",
+          "sourceUrl": "https://www.kurly.com/goods/1002641784",
+          "alternateDisclosure": "https://m.ssg.com/item/itemView.ssg?itemId=1000773773240",
+          "status": "same_ingredient_sequence_reused",
+          "ingredientCount": 11,
+          "nextAction": "컬리 원문 또는 국내 라벨을 다시 확보해 기존 검수 URL·해시 보존 경로를 시험."
+        },
+        {
+          "id": "listed:421d73083e88512c33a7e4fd",
+          "name": "[관리 효과 극대화 생기 토닝 크림] SVR 바이오틱 C20 크림 50ml",
+          "sourceUrl": "https://www.29cm.co.kr/products/3267204",
+          "alternateIndex": "https://themaric.kr/p/A000000230928/?from=related_alt",
+          "status": "current_primary_formula_not_retrieved",
+          "observation": "29CM 제품·용량 확인. 공개 텍스트에 전문 없음. 제3자 올리브영 색인의 31개 순서는 저장본과 일치.",
+          "nextAction": "29CM 원래 고시 이미지 또는 올리브영 동일 SKU의 국내 라벨 재확인."
+        }
+      ]
     }
   },
   "pendingPublication": {
@@ -31926,7 +31983,13 @@
       }
     ],
     "checkedAt": "2026-12-10T11:54:42.000Z",
-    "productionDeploymentRequested": false
+    "productionDeploymentRequested": false,
+    "localTestResults": {
+      "appRegression": 345,
+      "bridgeAndPublisher": 14,
+      "build": "passed",
+      "catalogAudit": 1
+    }
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -31945,7 +32008,9 @@
     "lookup:avca:244",
     "lookup:avca:245",
     "lookup:avca:246",
-    "lookup:avca:254"
+    "lookup:avca:254",
+    "listed:3d71e9938b3bc022e67912e1",
+    "listed:421d73083e88512c33a7e4fd"
   ],
   "lastRecheckedLookupId": "listed:057c9d297be3bd7193e9b5ef",
   "countByCategory": {
