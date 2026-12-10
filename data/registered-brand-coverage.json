@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T20:15:54.130Z",
-  "baseCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
+  "updatedAt": "2026-12-10T22:53:19.000Z",
+  "baseCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "스킨푸드",
+  "nextBrandKey": "스타라이크",
   "counts": {
     "queue": 475,
-    "brandsChecked": 247,
+    "brandsChecked": 248,
     "brandsFullyCovered": 10,
-    "newCandidates": 2,
-    "pendingPublication": 12
+    "newCandidates": 6,
+    "pendingPublication": 6
   },
   "brands": {
     "스콧해미쉬": {
@@ -2806,7 +2806,7 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-10T17:50:54.000Z",
+        "checkedAt": "2026-12-10T22:53:19.000Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "mobileSourceUrl": "https://m.bioturm.co.kr/product/list.html?cate_no=119",
         "status": "official_face_care_rechecked_no_new_candidates",
@@ -58095,6 +58095,199 @@
       ],
       "nextAction": "앰플 사진 수집 인계. PR #799 전체 CI와 main 상태 확인."
     },
+    "스킨푸드": {
+      "brand": "스킨푸드",
+      "aliases": [
+        "SKINFOOD"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 세안 목록 마지막 페이지까지 대조. 얼굴 세안 본품 레드빈 스크럽 폼 150g과 라이스 스크럽 폼 150ml 확인.",
+        "toner": "공식 토너 목록 마지막 페이지까지 대조. 블랙슈가 2X 포맨 토너 180ml 확인.",
+        "serum": "공식 앰플·에센스·세럼 목록 마지막 페이지까지 대조. 당근 PDRN 캡슐 세럼 30ml 확인. 블루 캐모마일 앰플은 기존 판매처 ID 유지.",
+        "moisturizer": "공식 크림과 에멀전 목록 마지막 페이지까지 대조. 에이콘 크림 70ml와 블랙슈가 포맨 에멀전 180ml 확인."
+      },
+      "sources": [
+        {
+          "scope": "전 제품",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?type=Y&xcode=060&mcode=001&sort=regdate&page=1",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "lastPage": 11
+        },
+        {
+          "scope": "스킨케어",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?type=Y&xcode=054",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4
+        },
+        {
+          "scope": "클렌징",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?type=Y&xcode=036",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "scope": "토너",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?mcode=002&scode=001&type=N&xcode=054",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "scope": "에멀전",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?mcode=002&scode=004&type=N&xcode=054",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "scope": "앰플/에센스/세럼",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?mcode=002&scode=002&type=N&xcode=054",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "scope": "크림",
+          "url": "https://www.theskinfood.com/shop/shopbrand.html?mcode=002&scode=003&type=N&xcode=054",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "scope": "공개 사이트맵",
+          "url": "https://www.theskinfood.com/sitemap.xml",
+          "urlCount": 500,
+          "uniqueProductDetailIds": 157,
+          "status": "partial_cross_check_not_exhaustive"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:9189b05727a022e0fef622b3",
+          "brand": "스킨푸드",
+          "brandAlias": "SKINFOOD",
+          "name": "스킨푸드 레드빈 트라넥사믹애씨드 스크럽 폼",
+          "category": "cleanser",
+          "volume": "150g",
+          "sourceProductId": "10323366",
+          "listingUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323366",
+          "image": "https://cdn3-aka.makeshop.co.kr/shopimages/skinfood/008000001453.jpg?1792380460",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 804
+        },
+        {
+          "id": "listed:56327f2799cd73e527367b1f",
+          "brand": "스킨푸드",
+          "brandAlias": "SKINFOOD",
+          "name": "스킨푸드 당근 PDRN 속수분 캡슐 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "10323696",
+          "listingUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323696",
+          "image": "https://cdn3-aka.makeshop.co.kr/shopimages/skinfood/008000001670.png?1794783647",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 804
+        },
+        {
+          "id": "listed:6c4537001c2e0ad2917bf8fb",
+          "brand": "스킨푸드",
+          "brandAlias": "SKINFOOD",
+          "name": "스킨푸드 라이스 데일리 브라이트닝 스크럽 폼",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "1463",
+          "listingUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1463",
+          "image": "https://cdn3-aka.makeshop.co.kr/shopimages/skinfood/005034000003.jpg?1792380985",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 804
+        },
+        {
+          "id": "listed:817cc9c751cdc8ead650f96b",
+          "brand": "스킨푸드",
+          "brandAlias": "SKINFOOD",
+          "name": "스킨푸드 블랙슈가 퍼펙트 토너 2X 포맨",
+          "category": "toner",
+          "volume": "180ml",
+          "sourceProductId": "1532",
+          "listingUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1532",
+          "image": "https://cdn3-aka.makeshop.co.kr/shopimages/skinfood/005004000082.jpg?1752663940",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 804
+        },
+        {
+          "id": "listed:3821c95b9194e1cd4e8642bc",
+          "brand": "스킨푸드",
+          "brandAlias": "SKINFOOD",
+          "name": "스킨푸드 에이콘 포어 펩타이드 크림",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "10321856",
+          "listingUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10321856",
+          "image": "https://cdn3-aka.makeshop.co.kr/shopimages/skinfood/008000001511.jpg?1775005873",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 804
+        },
+        {
+          "id": "listed:9f1c45cbbe49ffcb62284284",
+          "brand": "스킨푸드",
+          "brandAlias": "SKINFOOD",
+          "name": "스킨푸드 블랙슈가 퍼펙트 에멀전 2X 포맨",
+          "category": "moisturizer",
+          "volume": "180ml",
+          "sourceProductId": "1531",
+          "listingUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531",
+          "image": "https://cdn3-aka.makeshop.co.kr/shopimages/skinfood/005004000007.jpg?1752663940",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 804
+        }
+      ],
+      "unconfirmed": [
+        "독립 국내 판매처 브랜드관의 마지막 페이지와 판매처 전용 상품 범위",
+        "공개 사이트맵이 공식 목록의 레드빈 스크럽 폼 SKU 10323366을 포함하지 않아 전체 상품을 대표하는지 미확인",
+        "블랙체리 레티놀 데일리 크림 70ml(10322258), 골드 캐비어 콜라겐 플러스 세럼 40ml(10321612)는 상세의 유통기한 표시가 정상 본품 지속 판매인지 별도 대조 중",
+        "블루 캐모마일 크림 70ml는 기존 국내 기획품의 본품과 동일 여부 대조 대기"
+      ],
+      "nextAction": "PR #804의 전체 CI와 최신 main 병합 조건 확인. 스킨푸드의 미확인 범위는 후속 보완하고 다음 브랜드는 스타라이크."
+    },
     "스킨앤랩": {
       "brand": "스킨앤랩",
       "aliases": [
@@ -58177,7 +58370,8 @@
           "checkedAt": "2026-12-11",
           "availability": "sold_out_included",
           "discontinuedStatus": "no_confirmed_discontinuation",
-          "registration": "merged_main",
+          "registration": "production_search_verified",
+          "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
           "pr": 801,
           "mergeCommit": "61d1c75e42c45b9a6c6a7546e5ab28bb5a632add",
           "scopeCorrectionPr": 802,
@@ -58196,7 +58390,8 @@
           "checkedAt": "2026-12-11",
           "availability": "sold_out_included",
           "discontinuedStatus": "no_confirmed_discontinuation",
-          "registration": "merged_main",
+          "registration": "production_search_verified",
+          "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
           "pr": 801,
           "mergeCommit": "61d1c75e42c45b9a6c6a7546e5ab28bb5a632add",
           "scopeCorrectionPr": 802,
@@ -58223,109 +58418,122 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-10T20:15:54.130Z",
+    "checkedAt": "2026-12-10T22:53:19.000Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-10T20:15:54.130Z",
-      "latestMain": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
-      "mainWorkflowRunId": 48637653570,
-      "mainWorkflowStatus": "queued",
-      "mainWorkflowConclusion": null,
-      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
-      "latestRequestCreatedAt": "2026-12-10T15:45:35.652Z",
+      "status": "production_ready_current_slot_request_used",
+      "checkedAt": "2026-12-10T22:53:19.000Z",
+      "latestMain": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "mainWorkflowRunId": 48659452465,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
       "slotStartedAt": "2026-12-10T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-10T21:45:35.652Z"
+      "nextEligibleAt": "2026-12-11T04:43:34.286Z"
     },
     "latestBrandCycleDeployment": {
       "request": {
         "status": "ready_alias_and_representative_ui_verified",
-        "requestedAt": "2026-12-10T15:45:33.894Z",
-        "createdAt": "2026-12-10T15:45:35.652Z",
-        "readyAt": "2026-12-10T15:46:13.009Z",
-        "sha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-        "deploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
-        "slotStartedAt": "2026-12-10T13:15:00.000Z",
+        "requestedAt": "2026-12-10T22:43:31.000Z",
+        "createdAt": "2026-12-10T22:43:34.286Z",
+        "readyAt": "2026-12-10T22:44:20.170Z",
+        "sha": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+        "deploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+        "slotStartedAt": "2026-12-10T19:15:00.000Z",
         "target": "production",
         "deploymentCreated": true,
-        "previousReadySha": "57228598ae91c54feeef77818ea049a8123bb372",
+        "previousReadySha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
         "alias": "dearsince.vercel.app",
-        "checkedAt": "2026-12-10T15:47:17.000Z",
-        "mainWorkflowRunId": 48575093608,
-        "nextEligibleAt": "2026-12-10T21:45:35.652Z",
-        "productionSearchVerifiedThisRun": 3,
+        "checkedAt": "2026-12-10T22:53:19.000Z",
+        "mainWorkflowRunId": 48659452465,
+        "nextEligibleAt": "2026-12-11T04:43:34.286Z",
+        "productionSearchVerifiedThisRun": 6,
         "formulaStatusSamples": [
-          "listed:f664954fef03fbf7e0ef58ec",
-          "listed:c3e1a5db48d605d22f78a44"
+          "listed:4997ad79e8290b790d5a5968"
         ]
       },
       "verification": {
-        "verifiedAt": "2026-12-10T15:47:17.000Z",
-        "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-        "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+        "verifiedAt": "2026-12-10T22:53:19.000Z",
+        "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+        "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
         "url": "https://dearsince.vercel.app/",
         "allProductsVerified": false,
         "representativeSearch": [
           {
-            "id": "listed:523de79aa4dc87eedd1f2f52",
+            "id": "lookup:skinnlab:145",
             "status": "search_and_add_button_visible"
           },
           {
-            "id": "listed:c3e1a5db48d605d22f78a44",
+            "id": "lookup:skinnlab:66",
             "status": "search_and_add_button_visible"
           },
           {
-            "id": "listed:2df5c7a507d64811f976bb4",
+            "id": "listed:59ea66c63b55b19c50d0c5e9",
             "status": "search_and_add_button_visible"
-          }
-        ],
-        "representativeFormulaUi": [
-          {
-            "id": "listed:f664954fef03fbf7e0ef58ec",
-            "status": "국내 전성분 확인됨"
           },
           {
-            "id": "listed:c3e1a5db48d605d22f78a44",
-            "status": "국내 전성분 확인됨"
+            "id": "listed:1109e4aa6f4db20fa10e9d81",
+            "status": "search_and_add_button_visible"
+          },
+          {
+            "id": "listed:2dbbd40c2553048a49267ded",
+            "status": "search_and_add_button_visible"
+          },
+          {
+            "id": "listed:53e6cf6e26ddcc6ead7954f5",
+            "status": "search_and_add_button_visible"
           }
         ],
         "representativePhotoSamples": [
           {
-            "id": "listed:72365b64fcceb1f6592b935d",
+            "id": "listed:59ea66c63b55b19c50d0c5e9",
             "status": "product_photo_and_source_visible"
           },
           {
-            "id": "listed:cb37679dabb77cb777b904f2",
+            "id": "listed:1109e4aa6f4db20fa10e9d81",
+            "status": "product_photo_and_source_visible"
+          },
+          {
+            "id": "listed:2dbbd40c2553048a49267ded",
+            "status": "product_photo_and_source_visible"
+          },
+          {
+            "id": "listed:53e6cf6e26ddcc6ead7954f5",
             "status": "product_photo_and_source_visible"
           }
         ],
-        "classification": {
-          "pr": 786,
-          "beforeSha": "57228598ae91c54feeef77818ea049a8123bb372",
-          "afterSha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-          "query": "센테카솔연고",
-          "beforeMoisturizerCards": 4,
-          "afterMatchingCards": 0,
-          "sunscreenCorrectedIds": [
-            "lookup:cellfusionc:567",
-            "lookup:cellfusionc:636"
-          ],
-          "savedLookupRegressionPassed": true
-        }
+        "representativeFormulaUi": [
+          {
+            "id": "listed:4997ad79e8290b790d5a5968",
+            "status": "국내 전성분 확인됨"
+          }
+        ],
+        "classification": [
+          {
+            "query": "센테카솔연고",
+            "matchingCards": 0
+          },
+          {
+            "query": "포어베리어 퓨리파잉 클레이 마스크 투 폼",
+            "matchingCards": 0
+          }
+        ],
+        "catalogCountDisplayed": 8544
       }
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
-    "newlyMerged": 2,
-    "productionVerified": 0,
-    "deploymentStatus": "deferred_minimum_six_hour_interval",
-    "newPr": 802,
-    "newPrHead": "f92fc72bbb0d8bb9338fd92273ec4c300302e0cf",
-    "newPrStatus": "merged_scope_correction",
+    "mainCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "newlyMerged": 0,
+    "productionVerified": 6,
+    "deploymentStatus": "ready_alias_and_representative_ui_verified",
+    "newPr": 804,
+    "newPrHead": "7c914351d42334aa43ca49d459a5243908570065",
+    "newPrStatus": "remote_ci_pending",
     "newlySubmitted": true,
-    "latestReadyProductionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-    "latestReadyProductionAt": "2026-12-10T15:46:13.009Z",
+    "latestReadyProductionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "latestReadyProductionAt": "2026-12-10T22:44:20.170Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -58339,10 +58547,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-    "productionVerifiedAt": "2026-12-10T15:47:17.000Z",
+    "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "productionVerifiedAt": "2026-12-10T22:53:19.000Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8530,
+    "productionCatalogCount": 8544,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -58350,15 +58558,35 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 12,
+    "nextProductionPending": 0,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
+    "productionDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
     "latestProductionRequest": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-10T22:43:31.000Z",
+      "createdAt": "2026-12-10T22:43:34.286Z",
+      "readyAt": "2026-12-10T22:44:20.170Z",
+      "sha": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "deploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "slotStartedAt": "2026-12-10T19:15:00.000Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-10T22:53:19.000Z",
+      "mainWorkflowRunId": 48659452465,
+      "nextEligibleAt": "2026-12-11T04:43:34.286Z",
+      "productionSearchVerifiedThisRun": 6,
+      "formulaStatusSamples": [
+        "listed:4997ad79e8290b790d5a5968"
+      ]
+    },
+    "previousProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-10T15:45:33.894Z",
       "createdAt": "2026-12-10T15:45:35.652Z",
@@ -58379,29 +58607,12 @@
         "listed:c3e1a5db48d605d22f78a44"
       ]
     },
-    "previousProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-10T09:45:09.000Z",
-      "createdAt": "2026-12-10T09:45:20.085Z",
-      "sha": "57228598ae91c54feeef77818ea049a8123bb372",
-      "deploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J",
-      "slotStartedAt": "2026-12-10T07:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "434e7f3cfcf719eda14f08895b9d7273bcaba535",
-      "readyAt": "2026-12-10T09:46:01.729Z",
-      "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-10T09:51:24.379Z",
-      "mainWorkflowRunId": 48508196382,
-      "productionSearchVerifiedThisRun": 1,
-      "nextEligibleAt": "2026-12-10T15:45:20.085Z"
-    },
-    "nextProductionEligibleAt": "2026-12-10T21:45:35.652Z",
+    "nextProductionEligibleAt": "2026-12-11T04:43:34.286Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
-    "aliasCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-    "aliasCheckedAt": "2026-12-10T15:47:17.000Z",
-    "workflowRunId": 48575093608,
+    "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+    "aliasCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "aliasCheckedAt": "2026-12-10T22:53:19.000Z",
+    "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
     "priorityProductionCompleted": {
@@ -59271,63 +59482,54 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "스킨앤랩"
+      "스킨푸드"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 2,
-    "mainSearchRegistered": 2,
-    "productionSearchVerified": 0,
-    "classificationCorrectedInMain": 1,
-    "excludedAfterScopeReview": [
-      {
-        "id": "lookup:skinnlab:157",
-        "sourceProductId": "157",
-        "reason": "공식 상세상 모공청소팩이며 공식 CLEANSING 카테고리에 없어 PR #802로 검색 범위에서 제거."
-      }
+    "recheckedBrands": [
+      "비오투름"
     ],
-    "pendingValidation": [],
-    "pendingProduction": [
+    "newCandidates": 6,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 6,
+    "pendingValidation": [
       {
-        "pr": 801,
-        "mergeCommit": "61d1c75e42c45b9a6c6a7546e5ab28bb5a632add",
-        "scopeCorrectionPr": 802,
-        "scopeCorrectionCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
-        "status": "merged_pending_production",
+        "pr": 804,
+        "head": "7c914351d42334aa43ca49d459a5243908570065",
+        "status": "local_regression_passed_remote_ci_pending",
         "lookupIds": [
-          "lookup:skinnlab:145",
-          "lookup:skinnlab:66"
-        ],
-        "prWorkflowRunId": 48635653554,
-        "mainWorkflowRunId": 48637653570,
-        "mainWorkflowStatus": "queued"
+          "listed:9189b05727a022e0fef622b3",
+          "listed:56327f2799cd73e527367b1f",
+          "listed:6c4537001c2e0ad2917bf8fb",
+          "listed:817cc9c751cdc8ead650f96b",
+          "listed:3821c95b9194e1cd4e8642bc",
+          "listed:9f1c45cbbe49ffcb62284284"
+        ]
       }
     ],
-    "pendingProductionTotal": 12,
-    "nextBrandKey": "스킨푸드",
+    "pendingProduction": [],
+    "nextBrandKey": "스타라이크",
     "blockedSources": [],
     "unconfirmedSources": [
-      "https://skinnlab.com/sitemap.xml",
-      "독립 국내 판매처 브랜드관의 실제 마지막 페이지"
+      "스킨푸드 독립 국내 판매처 브랜드관 마지막 페이지",
+      "비오투름 독립 국내 판매처 전수 범위"
     ],
     "postMergeProductionGate": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-10T20:15:54.130Z",
-      "latestMain": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
-      "mainWorkflowRunId": 48637653570,
-      "mainWorkflowStatus": "queued",
-      "mainWorkflowConclusion": null,
-      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
-      "latestRequestCreatedAt": "2026-12-10T15:45:35.652Z",
+      "status": "production_ready_current_slot_request_used",
+      "checkedAt": "2026-12-10T22:53:19.000Z",
+      "latestMain": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "mainWorkflowRunId": 48659452465,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
       "slotStartedAt": "2026-12-10T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-10T21:45:35.652Z"
+      "nextEligibleAt": "2026-12-11T04:43:34.286Z"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "d05c6aa6e57c4371ea3896920cb5938aa96b43b0",
-      "brandsChecked": 247,
+      "brandsChecked": 248,
       "brandsFullyCovered": 10,
-      "method": "스킨앤랩 공식 전제품 3페이지와 TONER/SERUM·CREAM·CLEANSING 마지막 페이지 대조. 검색 순증 2건, 범위 밖 마스크 1건 교정."
+      "mainCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f"
     }
   },
   "formulaReviewHandoffs": [
