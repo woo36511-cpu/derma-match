@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T15:47:17.000Z",
-  "baseCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+  "updatedAt": "2026-12-10T16:50:03.745Z",
+  "baseCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,15 +2380,136 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "스콧해미쉬",
+  "nextBrandKey": "스킨시그널",
   "counts": {
     "queue": 475,
-    "brandsChecked": 242,
+    "brandsChecked": 244,
     "brandsFullyCovered": 10,
-    "newCandidates": 4,
-    "pendingPublication": 4
+    "newCandidates": 1,
+    "pendingPublication": 5
   },
   "brands": {
+    "스콧해미쉬": {
+      "brand": "스콧해미쉬",
+      "aliases": [
+        "Scott Hamish"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 전체상품 단품 SKU 20이 기존 올리브영 150ml와 일치.",
+        "toner": "공식 전체상품 단품 SKU 18이 기존 올리브영 180ml와 일치.",
+        "serum": "공식 마지막 페이지에서 별도 순수 세럼 단품 확인되지 않음. 비비 에센스는 색조·자외선 차단.",
+        "moisturizer": "국내 공식 상세 SKU 22 및 올리브영 A000000208721의 얼굴용 로션형 올인원 180ml 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.scotthamish.com/product/list.html?cate_no=25",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listingRowsObserved": 16
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208721",
+          "sourceProductId": "A000000208721",
+          "scope": "retailer_single_detail"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:6ab3844bcf17864df0dc8dd3",
+        "listed:03fe3eb560ac7bef5a1b186c"
+      ],
+      "unconfirmed": [
+        "독립 국내 판매처 브랜드관 전수 및 공개 사이트맵"
+      ],
+      "candidates": [
+        {
+          "id": "listed:1cf19607de82019b086b11d1",
+          "brand": "스콧해미쉬",
+          "brandAlias": "Scott Hamish",
+          "name": "스콧해미쉬 블루 블렌디드 로션 에센스 180ml",
+          "category": "moisturizer",
+          "volume": "180ml",
+          "sourceProductId": "22",
+          "listingUrl": "https://www.scotthamish.com/product/blue-blended-lotion-essence/22/category/25/display/1/",
+          "image": "https://www.scotthamish.com/web/product/small/202205/595c4faac691420285766e11b76bfa88.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_pending_ci",
+          "pr": 798,
+          "prHead": "05aa347acb0ccfa59791fe066b335d1b4ec03355"
+        }
+      ]
+    },
+    "스킨1004": {
+      "brand": "스킨1004",
+      "aliases": [
+        "SKIN1004"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "클렌저 마지막 1페이지와 전체 목록 대조.",
+        "toner": "스킨케어 및 전체 목록의 토너 SKU 대조.",
+        "serum": "스킨케어 및 전체 목록의 앰플·세럼 SKU 대조. 기존 선 앰플 349 카테고리 오류 확인.",
+        "moisturizer": "스킨케어 및 전체 목록의 크림·보습제 SKU 대조."
+      },
+      "sources": [
+        {
+          "url": "https://skin1004korea.com/product/list.html?cate_no=13",
+          "pagesChecked": [
+            1
+          ],
+          "scope": "configured_seed"
+        },
+        {
+          "url": "https://skin1004korea.com/product/list.html?cate_no=129",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lastPage": 9
+        },
+        {
+          "url": "https://skin1004korea.com/category/%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4/140/",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lastPage": 6,
+          "lastPageNote": "6은 유효 상품 미추출, 1~5에서 40개 고유 SKU 확인."
+        },
+        {
+          "url": "https://skin1004korea.com/category/%ED%81%B4%EB%A0%8C%EC%A0%80/131/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        }
+      ],
+      "catalogComparison": {
+        "parsedUniqueIds": 56,
+        "matchedByExistingLookupId": 56,
+        "newCandidates": 0
+      },
+      "unconfirmed": [
+        "판매처 브랜드관 전수, 목록에서 추출되지 않은 옵션과 공개 사이트맵"
+      ],
+      "candidates": []
+    },
     "숨37": {
       "brand": "숨37",
       "aliases": [
@@ -2457,7 +2578,8 @@
           "image": "https://www.sum37.com/web/product/big/202602/7a00db98b9ea5f400075e709ad65c05c.png",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_pending_ci",
+          "registration": "merged_pending_production",
+          "mergeCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
           "pr": 797,
           "prHead": "84f13292c982a950beb589da9d138b739948197d"
         },
@@ -2473,7 +2595,8 @@
           "image": "https://www.sum37.com/web/product/big/202309/4ac23cdde24282201d7656af771553f3.png",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_pending_ci",
+          "registration": "merged_pending_production",
+          "mergeCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
           "pr": 797,
           "prHead": "84f13292c982a950beb589da9d138b739948197d"
         },
@@ -2489,7 +2612,8 @@
           "image": "https://www.sum37.com/web/product/big/202309/4d77e8389d7324b57305552cf522af65.png",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_pending_ci",
+          "registration": "merged_pending_production",
+          "mergeCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
           "pr": 797,
           "prHead": "84f13292c982a950beb589da9d138b739948197d"
         },
@@ -2505,7 +2629,8 @@
           "image": "https://www.sum37.com/web/product/big/202411/2444002518e9a7c519d3c560096d67a0.png",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_pending_ci",
+          "registration": "merged_pending_production",
+          "mergeCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
           "pr": 797,
           "prHead": "84f13292c982a950beb589da9d138b739948197d"
         }
@@ -57721,7 +57846,18 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-10T15:47:17.000Z",
+    "checkedAt": "2026-12-10T16:50:03.745Z",
+    "latestPendingProductionGate": {
+      "status": "deferred_current_slot_and_minimum_six_hour_interval",
+      "latestMain": "165c5b89be9b0efab5351483b6934bf86973262e",
+      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "mainWorkflowRunId": 48596456283,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
+      "nextEligibleAt": "2026-12-10T21:45:35.652Z",
+      "checkedAt": "2026-12-10T16:50:03.745Z",
+      "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss"
+    },
     "latestBrandCycleDeployment": {
       "request": {
         "status": "ready_alias_and_representative_ui_verified",
@@ -57801,12 +57937,12 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-    "newlyMerged": 0,
-    "productionVerified": 3,
-    "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 797,
-    "newPrHead": "84f13292c982a950beb589da9d138b739948197d",
+    "mainCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
+    "newlyMerged": 4,
+    "productionVerified": 0,
+    "deploymentStatus": "deferred_current_slot_and_minimum_six_hour_interval",
+    "newPr": 798,
+    "newPrHead": "05aa347acb0ccfa59791fe066b335d1b4ec03355",
     "newPrStatus": "open_pending_full_ci",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
@@ -57835,7 +57971,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 0,
+    "nextProductionPending": 4,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -57912,7 +58048,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
+    "latestUnpublishedMain": "165c5b89be9b0efab5351483b6934bf86973262e",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -58755,88 +58891,64 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "숨37",
-      "스와니코코"
+      "스콧해미쉬",
+      "스킨1004"
     ],
-    "recheckedBrands": ["비오투름"],
-    "newCandidates": 4,
-    "mainSearchRegistered": 0,
-    "productionSearchVerified": 3,
-    "productionPhotoSamplesVerified": 2,
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 1,
+    "mainSearchRegistered": 4,
+    "productionSearchVerified": 0,
+    "productionClassificationErrorReproduced": 2,
     "pendingValidation": [
       {
-        "pr": 797,
-        "head": "84f13292c982a950beb589da9d138b739948197d",
-        "workflowRunId": 48584079893,
+        "pr": 798,
+        "head": "05aa347acb0ccfa59791fe066b335d1b4ec03355",
+        "workflowRunId": 48597357405,
         "status": "open_pending_full_ci",
-        "localRegressionTestsPassed": 19,
+        "localRegressionTestsPassed": 92,
         "localBuild": "success"
       }
     ],
     "pendingProduction": [
       {
-        "pr": 787,
-        "head": "e9ddc5fd1e94c84811c1ca4f6ea75fcf9ccc3f2b",
-        "mergeCommit": "0d9a0ef055d7b3fda659b9d886548ddf2e1bf1d6",
-        "prWorkflowRunId": 48518721293,
-        "mainWorkflowRunId": 48520832080,
-        "status": "deployed_representative_search_verified",
+        "pr": 797,
+        "head": "84f13292c982a950beb589da9d138b739948197d",
+        "mergeCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
+        "prWorkflowRunId": 48584079893,
+        "mainWorkflowRunId": 48596456283,
+        "status": "merged_pending_production",
         "lookupIds": [
-          "listed:523de79aa4dc87eedd1f2f52",
-          "listed:f34e06e4a78ec797da950f78"
-        ]
-      },
-      {
-        "pr": 786,
-        "head": "6bb86632b32f25a18264efc7ba097884fd17e784",
-        "mergeCommit": "7be62cfc6c3ca4e83201e23bab1e18bdbb0a3c66",
-        "prWorkflowRunId": 48519282345,
-        "mainWorkflowRunId": 48521534815,
-        "mainWorkflowStatus": "completed",
-        "status": "deployed_classification_verified",
-        "combinedLocalRegressionPassed": 119,
-        "mainWorkflowConclusion": "success"
-      },
-      {
-        "pr": 790,
-        "head": "bb51b7e1fa63aa5b8f78c484852ece46b677bbb6",
-        "mergeCommit": "23efb6dbf09003ff688c8fb373e6a705e62173cb",
-        "prWorkflowRunId": 48528897078,
-        "status": "deployed_representative_search_verified",
-        "lookupIds": [
-          "listed:2df5c7a507d64811f976bb4",
-          "listed:c3e1a5db48d605d22f78a44",
-          "listed:c3aba2c9cfa37c3378d2d7a",
-          "listed:2f5be49bd00d7ac477a2dfd",
-          "listed:530c9e2ae832512c0d279ec",
-          "listed:90bd389c39ce70c7547b964",
-          "listed:59e0a6a89ff4707b2944f0b"
+          "listed:ac6731631c4e044fe86cb2ec",
+          "listed:0acde3b477da006f290cad53",
+          "listed:68e77b0e50970f91117b4e4d",
+          "listed:ea82ade5df2609aad2bd9211"
         ]
       }
     ],
-    "nextBrandKey": "스콧해미쉬",
-    "blockedSources": [
-    ],
+    "nextBrandKey": "스킨시그널",
+    "blockedSources": [],
     "unconfirmedSources": [
-      "숨37·스와니코코 나머지 상품 상세 및 독립 국내 판매처 전수"
+      "독립 국내 판매처 브랜드관 및 공개 사이트맵 범위"
     ],
     "postMergeProductionGate": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "latestMain": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "status": "deferred_current_slot_and_minimum_six_hour_interval",
+      "latestMain": "165c5b89be9b0efab5351483b6934bf86973262e",
       "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "mainWorkflowRunId": 48575093608,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "mainWorkflowRunId": 48596456283,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "nextEligibleAt": "2026-12-10T21:45:35.652Z",
-      "checkedAt": "2026-12-10T15:47:17.000Z",
+      "checkedAt": "2026-12-10T16:50:03.745Z",
       "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss"
     },
     "queueValidation": {
       "count": 475,
-      "mainCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "brandsChecked": 242,
+      "mainCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
+      "brandsChecked": 244,
       "brandsFullyCovered": 10,
-      "method": "직전 원장 기준과 최신 main의 기본·확장·판매처 ID 및 브랜드 차이 0건 확인. 숨37·스와니코코 목록 조사 후 스콧해미쉬부터 진행."
+      "method": "숨37 신규 4건은 기존 등록 브랜드에 속해 정규화 대기열 수 유지."
     }
   },
   "formulaReviewHandoffs": [
@@ -58855,6 +58967,38 @@
     }
   ],
   "existingCatalogScopeIssues": {
+    "sunAmpouleSearchCategory": {
+      "status": "confirmed_live_fix_pending_ci",
+      "firstObservedAt": "2026-12-10T16:50:03.745Z",
+      "baseCommit": "165c5b89be9b0efab5351483b6934bf86973262e",
+      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
+      "fixPr": 798,
+      "fixHead": "05aa347acb0ccfa59791fe066b335d1b4ec03355",
+      "observedCategory": "serum",
+      "correctCategory": "sunscreen",
+      "affected": [
+        {
+          "id": "lookup:skin1004:349",
+          "sourceUrl": "https://skin1004korea.com/product/detail.html?product_no=349",
+          "categoryEvidenceUrl": "https://skin1004korea.com/category/suncare/137/",
+          "query": "프로바이오시카 글로우 선 앰플"
+        },
+        {
+          "id": "lookup:iope:56",
+          "sourceUrl": "https://www.iope.com/kr/ko/products/uv-shield-sun-ampoule.html",
+          "categoryEvidenceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001488&onlineProdSn=61567",
+          "query": "아이오페 UV 쉴드 선 앰플"
+        }
+      ],
+      "rootCause": "공식 수집기의 선케어 분류가 썬 세럼을 인식하지만 독립 단어 선 앰플은 인식하지 않았음.",
+      "correction": "두 현행 ID의 검색 분류를 정정하고 수집기에서 독립된 선 앰플 표기를 인식. 주름개선 앰플 음성 대조와 저장 루틴 조회를 회귀 검증.",
+      "localChecks": {
+        "collector": 70,
+        "app": 22,
+        "build": "success"
+      },
+      "nextAction": "PR 전체 CI 통과 후 병합 및 배포 가능 구간에 반영하여 동일 검색어 재확인."
+    },
     "centesolOintmentLiveCards": {
       "productionResolution": {
         "status": "resolved_on_production",
