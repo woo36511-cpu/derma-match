@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T10:49:37.000Z",
+  "updatedAt": "2026-12-10T10:53:47.000Z",
   "baseCommit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
   "queue": [
     {
@@ -57284,6 +57284,17 @@
           "scope": "공개 사이트맵",
           "status": "unconfirmed",
           "note": "공개 조회 도구에서 사이트맵 본문 미확보. HTTP 상태 미확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003619",
+          "scope": "국내 올리브영 브랜드관 전체",
+          "status": "complete_for_displayed_source",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "rowsObserved": 2,
+          "note": "기존 150ml 세안제 1개와 범위 밖 여성청결제 1개. 다음 페이지 없음."
         }
       ],
       "candidates": [
@@ -57400,7 +57411,7 @@
         }
       ],
       "unconfirmed": [
-        "공개 사이트맵 및 독립 국내 판매처 전수 범위"
+        "공개 사이트맵 및 올리브영 외 독립 국내 판매처 범위"
       ],
       "existingLookupIds": [
         "listed:793891458a8e6bb4394e08ea"
@@ -58030,7 +58041,8 @@
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "nextEligibleAt": "2026-12-10T15:45:20.085Z",
-      "checkedAt": "2026-12-10T10:49:37.000Z"
+      "checkedAt": "2026-12-10T10:49:37.000Z",
+      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J"
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -58310,7 +58322,35 @@
           "listed:90bd389c39ce70c7547b964",
           "listed:59e0a6a89ff4707b2944f0b"
         ],
-        "previewLocalPassed": 22
+        "previewLocalPassed": 22,
+        "workflowRuns": [
+          {
+            "id": 48528896984,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48528897078,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 48528897671,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48528896887,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "localBuild": "success",
+        "checkedAt": "2026-12-10T10:53:47.000Z"
       }
     ],
     "pendingProduction": [
@@ -58342,7 +58382,7 @@
     "blockedSources": [],
     "unconfirmedSources": [
       "수이사이 국내 공식 수입사 목록·개별 옵션 SKU",
-      "수이스킨 공식 사이트맵·독립 판매처"
+      "수이스킨 공식 사이트맵·올리브영 외 독립 판매처"
     ],
     "postMergeProductionGate": {
       "status": "deferred_current_slot_and_minimum_six_hour_interval",
@@ -58352,7 +58392,8 @@
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "nextEligibleAt": "2026-12-10T15:45:20.085Z",
-      "checkedAt": "2026-12-10T10:49:37.000Z"
+      "checkedAt": "2026-12-10T10:49:37.000Z",
+      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J"
     },
     "queueValidation": {
       "count": 475,
