@@ -10943,5 +10943,56 @@
       "Current main and operational UI are not equivalent proof. Actual production rendering not verified in this run.",
       "No main writes, separate deployments, ID changes, or schedule changes. Technical approval of new image not inferred from reference view. Source route gap decreased by 9 in latest actual export, but all new/retry ready counts remain zero."
     ]
+  },
+  "photoPublicationVerification20261210_23": {
+    "checkedAt": "2026-12-10T23:21:41+09:00",
+    "scope": "photo-only review; no live writes",
+    "latestCollection": {
+      "runId": 48554904770,
+      "collectJob": 149181410238,
+      "persistJob": 149182903106,
+      "checkpointCommit": "460e965218336cd2e22f83297248a33cb96815ba",
+      "checkpointSha": "aa8455fd85f980c9da286fffc820e39cd42749f6",
+      "persistVerified": true,
+      "pythonTestsPassed": 86,
+      "appTestsPassed": 24,
+      "effectiveRows": 8530,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "missingBrandRows": 489,
+      "sourceDiscoveryPlanRows": 8,
+      "excludedNonSingleListingRows": 877,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "attempted": 0,
+      "candidateCount": 409,
+      "readyCount": 1,
+      "unreviewedCandidates": 356,
+      "technicalHolds": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 249,
+        "unknown": 1997
+      },
+      "mainPhotoMapCount": 507,
+      "mainPhotoMapSha": "3fb7dcdad3fdfd4a3afb5a63b629c907a8593632",
+      "publicationPerformed": false
+    },
+    "schedule": {
+      "pr529Merged": true,
+      "cron": "20 * * * *",
+      "latestObservedScheduledRun": 48470901235,
+      "createdAt": "2026-12-10T04:17:59Z",
+      "note": "Schedule event query observed no later photo schedule run; current completed run independently verified; do not infer hourly schedule reliability."
+    },
+    "records": {},
+    "reviewNotes": [
+      "The existing FATION 30ml manufacturer URL and visual review are already recorded in this ledger; no new candidate, approval, or binary hash counted. Existing Bonajour and Logically Skin references were also already recorded. The Round Lab 250ml search yielded the same known Olive Young image URLs; no new independent source or repeated binary download.",
+      "Main prepare_publication.py direct review requires no SKU or second source; however, brand-wide collectionAccessDenied and rightsStatus may also block independently allowed alternatives, even when their own source is not denied. Requires source-scoped regression test and actual candidate evidence before changing publication eligibility.",
+      "Collector excludes explicit non-single catalog titles, distinct from offer-page image suitability. Existing photo-only matching permits exact registered same-item official offers; retailer_candidate still rejects bundle/variant titles. Do not relax actual catalog identity or auto-approve without visual evidence.",
+      "Browser connector requires originating browser context; live search and recommendation image rendering remains unverified.",
+      "No new technical approval, no branch code change, no main merge or deploy; PR #470 remains mergeable=false."
+    ]
   }
 }
