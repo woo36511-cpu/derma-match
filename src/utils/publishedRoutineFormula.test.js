@@ -854,6 +854,20 @@ verifiedFixtureEach([
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
+test("publishes the domestic Suiskin 210ml lotion disclosure on its existing search ID", () => {
+  const id = "listed:c3e1a5db48d605d22f78a44";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, category: "moisturizer", volume: "210ml", listingUrl: formula.sourceUrl });
+  expect(exactRoutineLookupProducts(product.name, "moisturizer")).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(30);
+  expect(formula.ingredients.at(-1)).toBe("소듐하이알루로네이트");
+  expect(readOfficialFormula(null, { ...product, volume: "150ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
 test.each([
   ["listed:c594f1a43f619bb391feb1c4", "moisturizer", "50ml", 58, "적색산화철"],
   ["listed:980df0b8d68aa20912e39244", "serum", "30ml", 33, "해바라기씨오일"],
