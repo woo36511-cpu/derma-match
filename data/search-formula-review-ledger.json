@@ -1,12 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T20:58:08Z",
-  "catalogCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
-  "previousVerifiedFormulaRecords": 435,
-  "lastCheckedLookupId": "listed:55306e79352c4f43ba868bd2",
+  "updatedAt": "2026-12-11T21:49:00Z",
+  "catalogCommit": "226065d976487a05b57f616a9468467b2db85604",
+  "previousVerifiedFormulaRecords": 436,
+  "lastCheckedLookupId": "listed:372302de86d49cc0807205f7",
   "nextLookupIds": [
-    "listed:1b2a9cd6f2ce84db6551b46a",
-    "listed:372302de86d49cc0807205f7",
     "listed:8e0fa47de98dec14ac6705d6",
     "listed:cbdc75a4bd530e98e53f91ec"
   ],
@@ -29282,53 +29280,128 @@
       "nextAction": "패드의 매수 단위를 제품 정체성으로 검증하는 별도 회귀 규칙이 승인·검증될 때 게시 연결. 그 전까지 검수 근거는 원장에만 보존.",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
+    },
+    {
+      "id": "listed:1b2a9cd6f2ce84db6551b46a",
+      "name": "스트라이덱스 센시티브 패드",
+      "brand": "스트라이덱스",
+      "category": "toner",
+      "volume": "55매",
+      "sourceProductId": "190",
+      "formulaLookupId": "listed:1b2a9cd6f2ce84db6551b46a",
+      "sourceUrl": "https://stridex.co.kr/SHOP/?idx=190",
+      "listingUrl": "https://stridex.co.kr/SHOP/?idx=190",
+      "market": "KR",
+      "checkedAt": "2026-12-11T21:49:00Z",
+      "ingredients": [
+        "정제수",
+        "버지니아풍년화추출물",
+        "암모늄자일렌설포네이트",
+        "암모늄라우릴설페이트",
+        "살리실릭애씨드",
+        "디엠디엠하이단토인",
+        "소듐하이드록사이드",
+        "피피지-5-세테스-20",
+        "시트릭애씨드",
+        "알로에베라잎즙",
+        "멘톨",
+        "향료",
+        "시메티콘",
+        "테트라소듐이디티에이"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://www.stridex.co.kr/shop_view/?idx=190",
+      "evidenceUrls": [
+        "https://www.stridex.co.kr/shop_view/?idx=190",
+        "https://stridex.co.kr/SHOP/?idx=190"
+      ],
+      "version": "국내 공식 수입·판매 SKU 190 센시티브 패드 55매/180g. 제품명·매수·중량·제조사·판매자와 전체 전성분 14개를 직접 대조.",
+      "status": "verified_ledger_only_schema_volume_unit_unsupported",
+      "publication": "ledger_only_verified_unpublished",
+      "reason": "현재 listedFormulaBridge의 정확 용량 검증이 ml·g만 허용하고 검색 lookup은 55매로 저장되어 있어, 180g 고시를 기존 ID에 자동 게시 연결하면 단위 정체성 검증을 통과할 수 없음.",
+      "nextAction": "패드의 매수와 내용중량을 함께 검증하는 회귀 규칙이 승인·검증될 때 게시 연결. 그 전까지 검수 근거는 원장에만 보존.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false
+    },
+    {
+      "id": "listed:372302de86d49cc0807205f7",
+      "name": "스트라이덱스 센시티브 패드",
+      "brand": "스트라이덱스",
+      "category": "toner",
+      "volume": "90매",
+      "sourceProductId": "193",
+      "formulaLookupId": "listed:372302de86d49cc0807205f7",
+      "sourceUrl": "https://stridex.co.kr/SHOP/?idx=193",
+      "listingUrl": "https://stridex.co.kr/SHOP/?idx=193",
+      "market": "KR",
+      "checkedAt": "2026-12-11T21:49:00Z",
+      "ingredients": [
+        "정제수",
+        "버지니아풍년화추출물",
+        "암모늄자일렌설포네이트",
+        "암모늄라우릴설페이트",
+        "살리실릭애씨드",
+        "디엠디엠하이단토인",
+        "소듐하이드록사이드",
+        "피피지-5-세테스-20",
+        "시트릭애씨드",
+        "알로에베라잎즙",
+        "멘톨",
+        "향료",
+        "시메티콘",
+        "테트라소듐이디티에이"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://stridex.co.kr/shop_view/?idx=193",
+      "evidenceUrls": [
+        "https://stridex.co.kr/shop_view/?idx=193",
+        "https://stridex.co.kr/SHOP/?idx=193"
+      ],
+      "version": "국내 공식 수입·판매 SKU 193 센시티브 패드 90매. 제품명·매수·제조사·판매자와 전체 전성분 14개를 직접 대조.",
+      "status": "verified_ledger_only_schema_volume_unit_unsupported",
+      "publication": "ledger_only_verified_unpublished",
+      "reason": "현재 listedFormulaBridge의 정확 용량 검증이 ml·g만 허용해 90매 단위를 기존 검색 ID의 제품 정체성으로 안전하게 게시 연결할 수 없음.",
+      "nextAction": "패드의 매수 단위를 제품 정체성으로 검증하는 별도 회귀 규칙이 승인·검증될 때 게시 연결. 그 전까지 검수 근거는 원장에만 보존.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false
     }
   ],
   "counts": {
     "searchEligible": 8575,
-    "verifiedInMain": 435,
-    "pendingInMain": 8140,
-    "verifiedLedgerOnly": 4
+    "verifiedInMain": 436,
+    "pendingInMain": 8139,
+    "verifiedLedgerOnly": 6
   },
-  "catalogCountCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
+  "catalogCountCommit": "226065d976487a05b57f616a9468467b2db85604",
   "lastBatch": {
-    "newVerified": 1,
-    "newVerifiedLedgerOnly": 1,
+    "newVerified": 0,
+    "newVerifiedLedgerOnly": 2,
     "reused": 0,
-    "unverified": 2,
+    "unverified": 0,
     "lookupIds": [
-      "listed:817cc9c751cdc8ead650f96b",
-      "listed:3821c95b9194e1cd4e8642bc",
-      "listed:9f1c45cbbe49ffcb62284284",
-      "listed:55306e79352c4f43ba868bd2"
+      "listed:1b2a9cd6f2ce84db6551b46a",
+      "listed:372302de86d49cc0807205f7"
     ],
-    "newlyConfirmedLookupIds": [
-      "listed:9f1c45cbbe49ffcb62284284"
-    ],
+    "newlyConfirmedLookupIds": [],
     "verifiedLedgerOnlyLookupIds": [
-      "listed:55306e79352c4f43ba868bd2"
+      "listed:1b2a9cd6f2ce84db6551b46a",
+      "listed:372302de86d49cc0807205f7"
     ],
-    "unconfirmedReasons": {
-      "listed:817cc9c751cdc8ead650f96b": "stored_official_product_id_and_url_resolve_to_different_product",
-      "listed:3821c95b9194e1cd4e8642bc": "stored_official_product_id_and_url_resolve_to_different_product"
-    },
-    "remainingPending": 8140,
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "bridgeNetIncreaseInMain": 0,
-    "bridgeCandidateIncrease": 1,
-    "publication": "pr_833_ci_in_progress_after_self_recovery",
+    "unconfirmedReasons": {},
+    "remainingPending": 8139,
+    "actualMerge": true,
+    "mergedThisBatch": 1,
+    "bridgeNetIncreaseInMain": 1,
+    "bridgeCandidateIncrease": 0,
+    "publication": "pr_833_merged_full_ci_success_read_only_replay_success_post_merge_regression_in_progress",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/833"
     ],
-    "failedRunIds": [
-      48873493301,
-      48873840444
-    ],
-    "notes": "스킨푸드 에멀전 SKU 1531은 공식 국내 전체 고시와 연결해 PR #833 검증 중. 스트라이덱스 카밍 패드 SKU 192는 전체 전성분을 확인했으나 70매 단위가 ml·g 전용 브리지에서 지원되지 않아 원장 검수 완료·게시 보류로 분리. 스킨푸드 토너 SKU 1532와 에이콘 크림 SKU 10321856은 공식 상품번호 재사용으로 현재 다른 제품을 가리켜 전성분 미게시 및 검색 식별 교정 인계. 추천 승인·설문·사용자 기록·운영 배포는 변경하지 않음."
+    "failedRunIds": [],
+    "notes": "이번 회차에는 이전 회차에서 확인 완료된 스킨푸드 에멀전 1건의 PR #833을 전체 CI 및 읽기 전용 게시 재현 성공 후 병합했다. 새 원문 대조는 스트라이덱스 센시티브 패드 55매·90매 2건으로, 국내 공식 판매 페이지의 전체 전성분 14개와 SKU·매수를 확인했으나 매수 단위 브리지 미지원 때문에 원장 검수 완료·게시 보류로 분리했다. 추천 승인·설문·사용자 기록·운영 배포는 변경하지 않았다."
   },
-  "mergeCommit": "ce3d641971de05165ef8ed7ba83a4d59945ad521",
-  "countMethod": "최신 main의 앱 검색 인덱스와 활성 전성분 판정을 직접 대조. 이번 #832 스킨푸드 세안제 2종의 정확한 listed ID 연결만 반영하고, 제품 식별 충돌 1종과 공식 전체 고시 부재 1종은 보류. 기존 활성 기록과 사용자 기록은 덮어쓰지 않음.",
+  "mergeCommit": "226065d976487a05b57f616a9468467b2db85604",
+  "countMethod": "최신 main 검색 인덱스와 활성 전성분 판정을 직접 대조. PR #833 병합으로 스킨푸드 에멀전 1건만 main 게시 순증. 스트라이덱스 센시티브 패드 55매·90매는 공식 국내 전체 고시를 확인했으나 매수 단위 브리지 미지원으로 원장 검수 완료만 반영.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -34725,7 +34798,7 @@
   },
   "pendingPublication": {
     "pr": 833,
-    "status": "open_ci_in_progress_after_self_recovery",
+    "status": "merged_full_ci_success_read_only_replay_success_post_merge_regression_in_progress",
     "head": "311e1ee22f659dbe9e14cfe7eed43d8fd2aa59e3",
     "baseCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
     "verifiedLookupIds": [
@@ -34775,14 +34848,14 @@
       {
         "id": 48874270892,
         "name": "Formula publication replay (read only)",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "id": 48874270856,
         "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
     "recovery": {
@@ -35232,7 +35305,12 @@
           }
         }
       }
-    }
+    },
+    "mergeCommit": "226065d976487a05b57f616a9468467b2db85604",
+    "mergedAt": "2026-12-11T21:46:40Z",
+    "mainWorkflowRunId": 48882784409,
+    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowConclusion": null
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -35272,8 +35350,8 @@
     },
     "moisturizer": {
       "searchEligible": 2338,
-      "verifiedInMain": 119,
-      "pendingInMain": 2219
+      "verifiedInMain": 120,
+      "pendingInMain": 2218
     },
     "sunscreen": {
       "searchEligible": 420,
