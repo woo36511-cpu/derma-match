@@ -174,6 +174,40 @@ test('Bioturm advanced 200ml keeps the exact domestic disclosure under its exist
   assert.equal(approvals.some(row => row.lookupId === id), false);
 });
 
+test('reviewed Cicago domestic formulas keep exact listed IDs without recommendation approval', async () => {
+  const { evaluateBatch } = await import('./qualification/evaluate.mjs');
+  const qualificationListings = require('../src/utils/qualificationListings.js');
+  const formulas = require('../src/data/verifiedRoutineFormulas.json');
+  const approvals = require('../src/data/catalogRecommendationApprovals.json');
+  const listings = qualificationListings(base, expansion, retail, sources);
+  const results = evaluateBatch({ listings, formulas, approvals, scopeCheck });
+  const reviewed = [
+    { id: 'listed:c81809de35ab23eca71327c7', sku: '2428', category: 'cleanser', volume: '200ml', count: 22, last: '리모넨' },
+    { id: 'listed:757653ae4564e2dc27c4796a', sku: '2356', category: 'serum', volume: '30ml', count: 28, last: '시트랄' },
+  ];
+  for (const expected of reviewed) {
+    const listing = retail.find(row => row.id === expected.id);
+    const bridged = run([listing], [], [], { [expected.id]: sources[expected.id] }).ready[0];
+    const formula = formulas[expected.id];
+    const result = results.find(row => row.lookupId === expected.id);
+    assert.equal(bridged.id, expected.id);
+    assert.equal(bridged.category, expected.category);
+    assert.equal(bridged.volume, expected.volume);
+    assert.equal(sources[expected.id].sourceProductId, expected.sku);
+    assert.equal(formula.sourceUrl, listing.listingUrl);
+    assert.equal(formula.volume, expected.volume);
+    assert.equal(formula.ingredients.length, expected.count);
+    assert.equal(formula.ingredients[0], '정제수');
+    assert.equal(formula.ingredients.at(-1), expected.last);
+    assert.ok(result?.formulaHash);
+    assert.equal(result.status, 'hold');
+    assert.equal(result.gaps.includes('missing_listing_or_formula'), false);
+    assert.equal(result.gaps.includes('formula_identity_mismatch'), false);
+    assert.equal(result.draft, undefined);
+    assert.equal(approvals.some(row => row.lookupId === expected.id), false);
+  }
+});
+
 test('historical variable-length listed IDs remain in the review inventory',()=>{
   for(const length of [20,21,22,24]){
     const id='listed:'+ 'a'.repeat(length), p={...seed[0],id};
