@@ -12902,5 +12902,102 @@
     "newMetadataOnly": 1,
     "newPublicationApproved": 0,
     "notes": "Latest completed collect and persist from run 48809214434 verified; raw checkpoint 3119 entries (including 2598 existing-photo audit-only holds). Latest scheduled success 48763220173; recovery run 48818429811 succeeded but not counted as collector success. Latest collection data predate latest main, not a newly executed export. All three IDs present in current main retail lookup and prior actual search export source-gap report; no checkpoint or official photo map entry. Prior Ordinary three official references found already recorded and excluded. Dermaline official source already restricted in policy; no new automated host or policy changes. No active photo collection or queued photo work at pre-write check. No code, ID, recommendation, schedule, main merge, deployment or approval changes."
+  },
+  "photoPublicationVerification20261212_02": {
+    "checkedAt": "2026-12-12 02시 KST 회차",
+    "mainObserved": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
+    "collectionRun": 48825078148,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48763220173,
+    "recoveryRun": 48835104866,
+    "persistCommit": "24be1d9fb38c07e0f010c1894a2a5aa5779afe54",
+    "checkpointBlob": "752c30576fadf5d49b912881c3c204c509ea72a5",
+    "metrics": {
+      "effectiveRows": 8577,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceDiscoveryPlanRows": 11,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "rawReviewRequired": 379,
+      "technicalHold": 142,
+      "stagedCandidateCount": 409,
+      "unreviewedCandidates": 356,
+      "readyCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 288,
+        "unknown": 2357
+      },
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "newDirectVisualReviews": 2
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr673Merged": true,
+      "gitDeploymentEnabled": false,
+      "productionBrowserVerified": false,
+      "productionMapCurrentComparison": "not reverified in this run"
+    },
+    "records": {
+      "lookup:vt:1914": {
+        "name": "브이티 피디알엔 리들샷 아이 리프터",
+        "volume": "15ml",
+        "officialSku": "1914",
+        "page": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+        "image": "https://m.vt-cosmetics.com/web/product/small/202601/dd27ef44d49d987b0be511874e9291b5.jpg",
+        "sourceType": "official_reference_only",
+        "directImageReviewed": true,
+        "visualEvidence": "Direct image rendered. One upright turquoise/silver tube with VT PDRN REEDLE SHOT EYE LIFTER and 15 mL on label, neutral background, no person or added ad. Official page title and 15ml match run 48825078148 source discovery row; product image not previously in ledger. Primary gallery photo contains a model and is excluded.",
+        "rejectedImages": [
+          {
+            "url": "https://m.vt-cosmetics.com/web/product/big/202607/f666a0d5e363174a9a0a4873ade6dc73.jpg",
+            "reason": "person/model"
+          }
+        ],
+        "rightsStatus": "explicit_prior_permission_required_for_this_source",
+        "rightsEvidence": "Reuse existing source-specific mobile terms finding in photoPublicationVerification20261211_09: https://m.vt-cosmetics.com/member/agreement.html Articles 11(1)(6), 13(2).",
+        "robotsStatus": "unverified_for_collector",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Seek independently usable exact 15ml photo; no additional SKU binding or second source required for technical identification."
+      },
+      "listed:ba217604d7727d7279f7c628": {
+        "name": "더마라인 디렉소 글루타치온 토닝 솔루션 앰플",
+        "volume": "35ml",
+        "sourceType": "retailer_reference_only",
+        "page": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224692",
+        "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0022/A00000022469205ko.jpg?l=ko",
+        "retailerProductNumber": "A000000224692",
+        "directImageReviewed": true,
+        "visualEvidence": "Direct image rendered on white background: white-capped clear bottle, gold D'LEXO and DERMALINE, GLUTATHIONE toning SOLUTION Ampoule and 35 ml printed, alongside D'LEXO applicator. No person or separately inserted promotional text; the registered product is clearly identifiable. Official identity evidence from previous 01h entry preserved; retailer page lists exact product and capacity. Applicator not treated as separate cosmetic.",
+        "rightsStatus": "explicit_prior_permission_required_for_this_source",
+        "rightsEvidence": "https://www.oliveyoung.co.kr/store/company/terms.do Article 29(2), v4.1 effective 2026-08-20, restricts commercial/third-party reuse of information obtained via service without prior consent.",
+        "robotsEvidence": "https://www.oliveyoung.co.kr/robots.txt returned text; OAI-SearchBot allows /store/goods, but collector-specific and image-CDN access not verified, no automated host authorization.",
+        "alternatePage": "https://www.ssg.com/item/itemView.ssg?itemId=1000649189358",
+        "alternatePageEvidence": "Indexed SSG Dermaline seller store title and 35ml match; raw image, reuse and access not verified.",
+        "alternateImageNotVerified": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0022/A00000022469203ko.jpg?l=ko",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted image; no circumvention or publication from restricted retailer."
+      }
+    },
+    "duplicateExcluded": [
+      "lookup:vt:1843 — identical image URL in photoPublicationVerification20261211_09; no new outcome counted"
+    ],
+    "bottleneck": "Actual run had no fresh or retry-eligible rows despite 3543 source gaps. Discovery plan of 11 repeats known reference-only/rights-restricted paths; these are not new candidates. New evidence only in reference ledger, no publication flags changed. Prior source discovery rows need independently permitted alternatives. No new confirmed user action required.",
+    "nextAction": "Prioritize already decoded candidates with unverified (not explicitly restricted) sources for direct review; expand permitted alternative paths, preserve prior records. No duplicate run."
   }
 }
