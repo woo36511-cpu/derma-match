@@ -35090,18 +35090,6 @@
     ],
     "workflowRuns": [
       {
-        "id": 48901093320,
-        "name": "Qualification evidence dry run",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48901093325,
-        "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
         "id": 48901093380,
         "name": "Formula publication replay (read only)",
         "status": "in_progress",
@@ -35126,14 +35114,26 @@
         "conclusion": "success"
       },
       {
-        "id": 48901093397,
-        "name": "Serial evidence three batches verification",
+        "id": 48901093315,
+        "name": "Qualification approval proposal",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48901093315,
-        "name": "Qualification approval proposal",
+        "id": 48901093320,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48901093325,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48901093397,
+        "name": "Serial evidence three batches verification",
         "status": "completed",
         "conclusion": "success"
       }
@@ -35669,7 +35669,10 @@
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success"
     },
-    "productionDeploymentRequested": false
+    "productionDeploymentRequested": false,
+    "readOnlyReplayPhase": "passed_full_workflow_pending",
+    "readOnlyReplayPhaseRunId": 48901093380,
+    "ciLastCheckedAt": "2026-12-11T23:57:04.277Z"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -37432,18 +37435,6 @@
       ],
       "workflowRuns": [
         {
-          "id": 48901093320,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48901093325,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
           "id": 48901093380,
           "name": "Formula publication replay (read only)",
           "status": "in_progress",
@@ -37468,14 +37459,26 @@
           "conclusion": "success"
         },
         {
-          "id": 48901093397,
-          "name": "Serial evidence three batches verification",
+          "id": 48901093315,
+          "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 48901093315,
-          "name": "Qualification approval proposal",
+          "id": 48901093320,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48901093325,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48901093397,
+          "name": "Serial evidence three batches verification",
           "status": "completed",
           "conclusion": "success"
         }
@@ -37495,7 +37498,10 @@
         "lookupIdAfter": "listed:b22b5c20f383378c41fed991",
         "productRemainedOutsideRecommendationApproval": true
       },
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "readOnlyReplayPhase": "passed_full_workflow_pending",
+      "readOnlyReplayPhaseRunId": 48901093380,
+      "ciLastCheckedAt": "2026-12-11T23:57:04.277Z"
     }
   ],
   "newSearchIntake": {
