@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:16Z",
+  "updatedAt": "2026-12-11T11:53:22Z",
   "baseCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
   "queue": [
     {
@@ -60242,13 +60242,21 @@
       ],
       "sources": [
         {
-          "url": "https://sioris.co.kr/category/product/51/",
-          "scope": "공식 전체상품",
+          "url": "https://sioris.co.kr/product/list.html?cate_no=51",
+          "scope": "국내 공식 전체상품",
           "pagesChecked": [
-            1
+            1,
+            2,
+            3
           ],
-          "lastPage": null,
-          "status": "12_of_21_cards_observed_more_did_not_expand"
+          "lastPage": 2,
+          "listed": 21,
+          "verifiedPageCounts": [
+            12,
+            9,
+            0
+          ],
+          "status": "last_page_confirmed"
         },
         {
           "url": "https://sioris.co.kr/category/클렌저/27/",
@@ -60297,6 +60305,28 @@
           "scope": "국내 공식 상품 상세 및 제품 식별 사진",
           "sourceProductId": "44",
           "status": "sold_out_no_discontinuation_confirmation"
+        },
+        {
+          "url": "https://sioris.co.kr/product/list.html?cate_no=104",
+          "scope": "별도 전체보기 메뉴",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 2,
+          "listed": 22,
+          "verifiedPageCounts": [
+            12,
+            10,
+            0
+          ],
+          "status": "last_page_confirmed"
+        },
+        {
+          "url": "https://sioris.co.kr/sitemap.xml",
+          "scope": "공식 공개 사이트맵, 등록 분류와 교차 대조",
+          "status": "sitemap_category_paths_confirmed"
         }
       ],
       "candidates": [
@@ -60365,9 +60395,9 @@
         }
       ],
       "unconfirmed": [
-        "공식 전체상품 더보기 이후 9개 행과 독립 국내 판매처 브랜드 전체 목록은 미확인."
+        "허용된 독립 국내 판매처 브랜드 전체 목록은 미확인."
       ],
-      "nextAction": "공식 전체상품 나머지 행과 허용된 국내 판매처 범위를 대조. PR #823 전체 회귀·빌드 확인 후 병합 판단."
+      "nextAction": "허용된 판매처 중 추가 브랜드 목록이 확인되면 재검토. PR #823 전체 회귀 검사와 빌드 결과를 확인."
     }
   },
   "publication": {
@@ -61906,9 +61936,7 @@
       }
     ],
     "nextBrandKey": "시카고",
-    "blockedSources": [
-      "시오리스 전체상품 더보기 이후 행 미확인"
-    ],
+    "blockedSources": [],
     "queueValidation": {
       "mainCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
       "count": 475,
