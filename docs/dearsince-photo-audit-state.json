@@ -12582,5 +12582,87 @@
       }
     ],
     "notes": "Latest real collect and persist completed, persist pushed checkpoint only. Raw review_required (379) differs from stage input count (409); no new candidates. Scheduled workflow present; latest scheduled success confirmed, exact hourly cadence not guaranteed. No new approval, no photo map changes, no separate deploy, no schedule changes, no duplicate collection. Product names/IDs and recommendation logic unchanged. No new direct image inspection this round."
+  },
+  "photoPublicationVerification20261211_22": {
+    "checkedAt": "2026-12-11T22:18:39+09:00",
+    "mainObserved": "0071424a37b0fc15025c4564bf8794ddd66744d0",
+    "collectionRun": 48778969148,
+    "scheduledRun": 48763220173,
+    "checkpointSha": "dd0234ec3590a474a59d529e3f59fb0078ab1b13",
+    "metrics": {
+      "effectiveRows": 8571,
+      "missingImageReference": 4052,
+      "missingWithoutRegisteredSource": 3544,
+      "sourceGapBrands": 423,
+      "collectionEligibleRows": 1363,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "technicalHold": 142,
+      "existingPhotoHealthy": 288,
+      "existingPhotoUnknown": 2298,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "gitDeploymentEnabled": false,
+      "productionBrowserVerified": false,
+      "productionPhotoMapCurrentComparison": "not reverified in this run"
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:7bd669ad8aa31d63ecd38075",
+        "page": "https://www.biodance.co.kr/product/detail.html?product_no=265",
+        "image": "https://www.biodance.co.kr/web/product/small/202606/c78c4867aa12efb5ecb893697a798929.png",
+        "sha256": "195734906ce3933ed94c95317618fc2c73b9f906a0183284ef301975a9d94817",
+        "priorVisualEvidence": "2026-12-06 policy.seed.json visualReviewEvidence, 60 pads jar, no person or extra advertising; reuse observation, not new visual verification",
+        "currentImageReader": "unavailable, no new broken-image conclusion",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": {
+          "url": "https://www.biodance.co.kr/member/agreement.html",
+          "article": "25(4)-(5)",
+          "scope": "Mall-owned IP requires prior consent for commercial or third-party reuse; official source restricted."
+        },
+        "nextAction": "Find permitted alternative; preserve prior image hash."
+      },
+      {
+        "id": "listed:eb43b208f1bdc9c46fc270fc",
+        "page": "https://www.biodance.co.kr/product/detail.html?product_no=671",
+        "image": "https://www.biodance.co.kr/web/product/small/202607/f13dc084fc957e7e3da25fc557668d7c.png",
+        "sha256": "d8c076ebe2120596d806b0ea08559c69e0f657df4c8c1d94bffcc0e0ecfb0330",
+        "priorVisualEvidence": "2026-12-06 policy.seed.json visualReviewEvidence, serum 30ml single bottle, no person or extra advertising; no new visual review",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": {
+          "url": "https://www.biodance.co.kr/member/agreement.html",
+          "article": "25(4)-(5)",
+          "scope": "Same official mall source restriction."
+        },
+        "nextAction": "Find permitted alternative; preserve prior hash."
+      },
+      {
+        "id": "listed:22a9bfd13edc7a9da63e2d16",
+        "page": "https://merryplanet.co.kr/product/merryplanet-%EB%A9%94%EB%A6%AC%ED%94%8C%EB%9E%98%EB%8B%9B-%EB%A9%9C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B1%B4%ED%99%94%EC%9E%A5%ED%92%88-lha-%ED%86%A0%EB%84%88250ml/50/",
+        "image": "https://merryplanet.co.kr/web/product/big/202503/4c2def189c22096251da61493f6c0b2d.jpg",
+        "imageReader": "unavailable",
+        "termsUrl": "https://merryplanet.co.kr/member/agreement.html",
+        "termsStatus": "unavailable",
+        "nextAction": "Preserve previous decoding evidence; no new approval or broken classification."
+      }
+    ],
+    "notes": "The Ordinary KR terms and robots were reconfirmed; prior ledger already documents official automated extraction/republication restriction, so three previously matched source pages are not counted again. Collection and persistence success and actual zero attempts distinguished. No new visual approval, no code or photo map change, no separate deployment, no duplicate collection, no product ID or recommendation changes. Main/production browser verification not completed."
   }
 }
