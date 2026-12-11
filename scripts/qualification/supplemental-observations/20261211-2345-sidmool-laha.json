@@ -1,0 +1,66 @@
+{
+  "kind": "supplemental_observations_only",
+  "reviewedAt": "2026-12-11",
+  "products": [
+    {
+      "lookupId": "listed:1ab798e8eac04f618ec91e17",
+      "formulaHash": "2f113371dc555277d72b61e05536b3e12bc67d4da4c0cfd9a674d031eef9bca0",
+      "productName": "시드물 라하 요철 케어 폼 클렌징",
+      "volume": "250ml",
+      "checkedAt": "2026-12-11",
+      "mainSha": "df712f4a61e8532c0471147805443e5d65bcec95",
+      "status": "supplemental_only_hold",
+      "identity": "기존 #824 검수 및 동일 공식 상품번호 77426, 국내 250ml 표시를 이용. 기존 전성분 원장 재수집 또는 변경 없음. 시험 로트 미확인.",
+      "observations": [
+        {
+          "field": "official_special_role",
+          "quote": "노폐물 딥 클렌징",
+          "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77426",
+          "kind": "manufacturer_claim",
+          "limit": "각질·블랙헤드 관리 특수용도 문맥. 일상 일반 세안 적합성으로 승격 금지."
+        },
+        {
+          "field": "official_rinse_feel_claim",
+          "quote": "당김없이 촉촉하게 구석구석 밀착 클렌징",
+          "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77426",
+          "kind": "manufacturer_claim",
+          "limit": "실측 세안 후 당김 또는 보습 결과 아님."
+        },
+        {
+          "field": "official_skin_target",
+          "quote": "사용 가능 피부 타입: 지성, 중성",
+          "sourceUrl": "https://www.sidmool.com/m/product.html?GfDT=bmd3UQ%3D%3D&branduid=77426&mcode=001&scode=&xcode=022",
+          "kind": "manufacturer_claim",
+          "limit": "동일 상품번호의 모바일 자료. canonical 직접 원문에서 동일 문구 미확인; normal_oily 값은 현재 계약에 없음. 특정 피부형 적합성·내약성 보장 아님."
+        }
+      ],
+      "missing": [
+        "명시적 얼굴용도",
+        "물 헹굼 사용법",
+        "비교 제형",
+        "공식 일반 사용 주의사항",
+        "동일 완제품 내약성·세정 후 당김 시험",
+        "기능성 표시"
+      ],
+      "internalReview": "현행 원장의 카프릴로일살리실릭애씨드(LHA) 표시와 공식 특수용도에 따라 개별 주의 검토 필요. 농도, pH 또는 내약성은 추정하지 않음. 실제 evaluator 결과 hold; 엄격 경로 cautionSignals 빈 배열 확인, holistic의 살리실 계열 신호와 불일치할 가능성. 정책 검토 전 승인하지 않음.",
+      "contact": "1577-9638 (공식몰)",
+      "inquiryStatus": "미발송",
+      "next": "공식 사용 가이드/포장 주의 및 시험 조건 확인. 제조사 자료 필요 시 별도 발송 승인."
+    }
+  ],
+  "accessFailures": [
+    {
+      "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=34",
+      "checkedAt": "2026-12-11",
+      "error": "웹 도구 접근 실패; 공식 사이트 검색 대체 경로 결과 없음",
+      "next": "다른 공식 상품 가이드 또는 접근 가능한 정식 URL 발견 시만 재시도"
+    },
+    {
+      "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=35",
+      "checkedAt": "2026-12-11",
+      "error": "웹 도구 접근 실패",
+      "next": "공식 가이드 또는 대체 canonical URL 발견 시 재시도"
+    }
+  ],
+  "noApprovalEffect": true
+}
