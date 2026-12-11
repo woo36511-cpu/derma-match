@@ -10,9 +10,7 @@ const seed=Object.keys(sources).map(id=>retail.find(p=>p.id===id));
 const run=(r=seed,l=[],d=[],s=sources,scope=scopeCheck)=>buildListedBridge(r,l,d,s,scope);
 test('real retail rows preserve IDs; all rows enter inventory',()=>{
   const r=run(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])]);
-  const expectedIdentityHolds=new Set([
-    'listed:689eb65cb531bb63d20c3bdb',
-  ]);
+  const expectedIdentityHolds=new Set();
   assert.equal(r.rows.length,retail.length);
   for(const p of seed){
     const row=r.rows.find(x=>x.id===p.id);
