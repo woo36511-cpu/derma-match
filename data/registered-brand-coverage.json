@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:53:19.000Z",
-  "baseCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+  "updatedAt": "2026-12-11T01:23:56.689Z",
+  "baseCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "스타라이크",
+  "nextBrandKey": "스튜디오17",
   "counts": {
     "queue": 475,
-    "brandsChecked": 248,
+    "brandsChecked": 249,
     "brandsFullyCovered": 10,
-    "newCandidates": 6,
-    "pendingPublication": 6
+    "newCandidates": 9,
+    "pendingPublication": 15
   },
   "brands": {
     "스콧해미쉬": {
@@ -58415,22 +58415,271 @@
         "독립 국내 판매처 브랜드관의 실제 마지막 페이지 범위"
       ],
       "nextAction": "독립 국내 판매처 브랜드관과 공개 사이트맵 범위를 보완 확인. 다음 대기 브랜드 스킨푸드로 진행."
+    },
+    "스타라이크": {
+      "brand": "스타라이크",
+      "aliases": [
+        "starlike",
+        "STARLIKE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 클렌징 카테고리 4건을 마지막 목록까지 대조. 세트 2건을 제외하고 기존 클렌징오일 1건을 유지하며 젤 클렌저 1건을 새 후보로 확인.",
+        "toner": "공식 토너 카테고리 3건을 마지막 목록까지 대조. 세트 2건을 제외하고 토너 본품 1건을 새 후보로 확인.",
+        "serum": "공식 앰플/세럼 카테고리 5건을 마지막 목록까지 대조. 세럼 4건과 에센스 1건을 모두 새 후보로 확인.",
+        "moisturizer": "공식 크림 카테고리 4건을 마지막 목록까지 대조. 세트 2건을 제외하고 크림 본품 2건을 새 후보로 확인."
+      },
+      "sources": [
+        {
+          "scope": "전 제품 개요",
+          "url": "https://star-like.co.kr/category/product/28/",
+          "pagesChecked": [
+            1
+          ],
+          "listed": 20,
+          "status": "dynamic_overview_cross_checked_by_target_categories"
+        },
+        {
+          "scope": "클렌징",
+          "url": "https://star-like.co.kr/category/%ED%81%B4%EB%A0%8C%EC%A7%95/59/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 4
+        },
+        {
+          "scope": "토너",
+          "url": "https://star-like.co.kr/category/%ED%86%A0%EB%84%88/60/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 3
+        },
+        {
+          "scope": "앰플/세럼",
+          "url": "https://star-like.co.kr/category/%EC%95%B0%ED%94%8C%EC%84%B8%EB%9F%BC/62/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 5
+        },
+        {
+          "scope": "크림",
+          "url": "https://star-like.co.kr/category/%ED%81%AC%EB%A6%BC/63/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 4
+        }
+      ],
+      "existing": [
+        {
+          "id": "listed:88d3f03d4f4a9ec84c20f780",
+          "name": "스타라이크 블랙 포어 비타 펩타이드 클렌징오일 200ml",
+          "category": "cleanser",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000265286",
+          "officialProductId": "109",
+          "disposition": "existing_id_preserved"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:d35ea13358253d1471bcd168",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 화이트 포어 LHA 프레시 젤 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "110",
+          "listingUrl": "https://star-like.co.kr/product/%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8F%AC%EC%96%B4-lha-%ED%94%84%EB%A0%88%EC%8B%9C-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/110/category/59/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20260921/5e0c17c4bd53a9dc190877bebe6be676.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:6455e409bb0fe2aad1cb42d2",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 캐모마일 스킨 베리어 토너",
+          "category": "toner",
+          "volume": "210ml",
+          "sourceProductId": "64",
+          "listingUrl": "https://star-like.co.kr/product/%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%86%A0%EB%84%88-210ml/64/category/60/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20250521/51adca0a2b660e3e7498e59799f657c0.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:55edbb44aef5620aee1876f3",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 NMN 스킨 부스터 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "162",
+          "listingUrl": "https://star-like.co.kr/product/nmn-%EC%8A%A4%ED%82%A8-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%84%B8%EB%9F%BC-50ml/162/category/62/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20261118/2974774ec1ef12c5daa945b4bb3d1399.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:0d0b92688f4182a5c28d4d42",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 로즈마리 68 스킨 바이옴 에센스",
+          "category": "serum",
+          "volume": "100ml",
+          "sourceProductId": "120",
+          "listingUrl": "https://star-like.co.kr/product/%EB%A1%9C%EC%A6%88%EB%A7%88%EB%A6%AC-68-%EC%8A%A4%ED%82%A8-%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%97%90%EC%84%BC%EC%8A%A4-100ml/120/category/62/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20260929/ee18c6a8a943022cb887edc686af1862.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:ceb945010e18b7330efa2540",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 나이아신아마이드 21 포어 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "100",
+          "listingUrl": "https://star-like.co.kr/product/%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-21-%ED%8F%AC%EC%96%B4-%EC%84%B8%EB%9F%BC-50ml/100/category/62/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20250715/19cde0b8fcbd049907db981199c84ce4.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:dafd6bdf01f9d9ae7df16de9",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 피토 뮤신 캄 쿨 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "99",
+          "listingUrl": "https://star-like.co.kr/product/%ED%94%BC%ED%86%A0-%EB%AE%A4%EC%8B%A0-%EC%BA%84-%EC%BF%A8-%EC%84%B8%EB%9F%BC-50ml/99/category/62/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20250715/c4c95de3a52c3770844b23f71a926ed5.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:d33821a07b38a820744c94f6",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 멀티메이트 비타 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "98",
+          "listingUrl": "https://star-like.co.kr/product/%EB%A9%80%ED%8B%B0%EB%A9%94%EC%9D%B4%ED%8A%B8-%EB%B9%84%ED%83%80-%EC%84%B8%EB%9F%BC-50ml/98/category/62/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20250715/9f34a8f201951dd6631ca374154be0a3.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:51eb386dd3ba26da204170bd",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 NMN 스킨 부스터 크림",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "165",
+          "listingUrl": "https://star-like.co.kr/product/nmn-%EC%8A%A4%ED%82%A8-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%81%AC%EB%A6%BC-70ml/165/category/63/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20261118/cf6a15401ee7d7f814764148e0ddd6e7.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        },
+        {
+          "id": "listed:08758904381c756bdd0d4133",
+          "brand": "스타라이크",
+          "brandAlias": "starlike",
+          "name": "스타라이크 캐모마일 스킨 베리어 크림",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "63",
+          "listingUrl": "https://star-like.co.kr/product/%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-100ml/63/category/63/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg1291b56197793088/starlike2024/web/product/small/20260929/2abb94a383e80c7245d117984050b724.jpg",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "no_confirmed_discontinuation",
+          "registration": "pr_pending_ci",
+          "pr": 808
+        }
+      ],
+      "excluded": [
+        {
+          "name": "스타라이크 트라이얼 키트",
+          "reason": "증정·체험용 키트 범위 제외"
+        },
+        {
+          "name": "장벽 트리플 케어 세트",
+          "reason": "동일 본품 확인 세트"
+        },
+        {
+          "name": "장벽 듀오 세트",
+          "reason": "동일 본품 확인 세트"
+        },
+        {
+          "name": "모공 클리어 3스텝 세트",
+          "reason": "동일 본품 확인 세트"
+        },
+        {
+          "name": "모공 클렌징 듀오 세트",
+          "reason": "동일 본품 확인 세트"
+        },
+        {
+          "name": "NMN 스킨 부스터 크림 미스트 100ml",
+          "reason": "공식 분류가 미스트이며 네 우선 제품군의 본품 분류로 확정하지 않아 검색 등록 보류"
+        }
+      ],
+      "unconfirmed": [
+        "독립 국내 판매처 브랜드관의 실제 마지막 페이지와 판매처 전용 상품 범위",
+        "전체상품 개요는 20건으로 표시되지만 동적 렌더링 범위가 고정되지 않아 제품군별 공식 카테고리 마지막 목록을 기준으로 대조"
+      ],
+      "nextAction": "PR #808의 전체 CI와 최신 main 병합 조건을 확인하고, 다음 대기 브랜드 스튜디오17로 진행."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-10T22:53:19.000Z",
+    "checkedAt": "2026-12-11T01:23:56.689Z",
     "latestPendingProductionGate": {
-      "status": "production_ready_current_slot_request_used",
-      "checkedAt": "2026-12-10T22:53:19.000Z",
-      "latestMain": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-      "mainWorkflowRunId": 48659452465,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
+      "checkedAt": "2026-12-11T01:23:56.689Z",
+      "latestMain": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
+      "mainWorkflowRunId": 48687729660,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
       "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
       "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
-      "slotStartedAt": "2026-12-10T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-11T04:43:34.286Z"
+      "slotStartedAt": "2026-12-11T01:15:00.000Z",
+      "nextEligibleAt": "2026-12-11T04:43:34.286Z",
+      "pendingSearchLookupIds": [
+        "listed:9189b05727a022e0fef622b3",
+        "listed:56327f2799cd73e527367b1f",
+        "listed:6c4537001c2e0ad2917bf8fb",
+        "listed:817cc9c751cdc8ead650f96b",
+        "listed:3821c95b9194e1cd4e8642bc",
+        "listed:9f1c45cbbe49ffcb62284284"
+      ],
+      "pendingSearchCount": 6
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -59357,19 +59606,18 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": false,
-    "pendingReason": "직전 운영 배포 요청 후 최소 6시간이 지나지 않아 새 요청을 만들지 않음.",
+    "pendingReason": "직전 운영 배포 요청 후 최소 6시간이 지나지 않았고 최신 main 전체 CI가 진행 중이어서 이번 구간의 새 요청을 만들지 않음.",
     "mainExactLookupVerified": 4,
-    "mainCatalogCount": 4126,
-    "mainWorkflowRunId": 48637653570,
-    "mainWorkflowStatus": "queued",
+    "mainCatalogCount": 4183,
+    "mainWorkflowRunId": 48687729660,
+    "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
-      801,
-      802
+      804
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 2,
+    "mainSearchRegisteredThisRun": 6,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -59474,7 +59722,7 @@
       ],
       "photoPipelinePr": 764
     },
-    "searchRegistrationPending": 7
+    "searchRegistrationPending": 15
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -59482,54 +59730,95 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "스킨푸드"
+      "스타라이크"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
-    "newCandidates": 6,
-    "mainSearchRegistered": 0,
-    "productionSearchVerified": 6,
+    "recheckedBrands": [],
+    "newCandidates": 9,
+    "mainSearchRegistered": 6,
+    "productionSearchVerified": 0,
     "pendingValidation": [
       {
-        "pr": 804,
-        "head": "7c914351d42334aa43ca49d459a5243908570065",
-        "status": "local_regression_passed_remote_ci_pending",
+        "pr": 808,
+        "head": "17513b1352262cbb9ae7ba88bb76e07086971400",
+        "status": "remote_ci_in_progress",
         "lookupIds": [
-          "listed:9189b05727a022e0fef622b3",
-          "listed:56327f2799cd73e527367b1f",
-          "listed:6c4537001c2e0ad2917bf8fb",
-          "listed:817cc9c751cdc8ead650f96b",
-          "listed:3821c95b9194e1cd4e8642bc",
-          "listed:9f1c45cbbe49ffcb62284284"
+          "listed:d35ea13358253d1471bcd168",
+          "listed:6455e409bb0fe2aad1cb42d2",
+          "listed:55edbb44aef5620aee1876f3",
+          "listed:0d0b92688f4182a5c28d4d42",
+          "listed:ceb945010e18b7330efa2540",
+          "listed:dafd6bdf01f9d9ae7df16de9",
+          "listed:d33821a07b38a820744c94f6",
+          "listed:51eb386dd3ba26da204170bd",
+          "listed:08758904381c756bdd0d4133"
         ]
       }
     ],
-    "pendingProduction": [],
-    "nextBrandKey": "스타라이크",
+    "pendingProduction": [
+      {
+        "id": "listed:9189b05727a022e0fef622b3",
+        "sourcePr": 804,
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+      },
+      {
+        "id": "listed:56327f2799cd73e527367b1f",
+        "sourcePr": 804,
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+      },
+      {
+        "id": "listed:6c4537001c2e0ad2917bf8fb",
+        "sourcePr": 804,
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+      },
+      {
+        "id": "listed:817cc9c751cdc8ead650f96b",
+        "sourcePr": 804,
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+      },
+      {
+        "id": "listed:3821c95b9194e1cd4e8642bc",
+        "sourcePr": 804,
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+      },
+      {
+        "id": "listed:9f1c45cbbe49ffcb62284284",
+        "sourcePr": 804,
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+      }
+    ],
+    "nextBrandKey": "스튜디오17",
     "blockedSources": [],
     "unconfirmedSources": [
-      "스킨푸드 독립 국내 판매처 브랜드관 마지막 페이지",
-      "비오투름 독립 국내 판매처 전수 범위"
+      "스타라이크 독립 국내 판매처 브랜드관 마지막 페이지",
+      "스타라이크 전체상품 개요의 동적 렌더링 범위"
     ],
     "postMergeProductionGate": {
-      "status": "production_ready_current_slot_request_used",
-      "checkedAt": "2026-12-10T22:53:19.000Z",
-      "latestMain": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-      "mainWorkflowRunId": 48659452465,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
+      "checkedAt": "2026-12-11T01:23:56.689Z",
+      "latestMain": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
+      "mainWorkflowRunId": 48687729660,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
       "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
       "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
-      "slotStartedAt": "2026-12-10T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-11T04:43:34.286Z"
+      "slotStartedAt": "2026-12-11T01:15:00.000Z",
+      "nextEligibleAt": "2026-12-11T04:43:34.286Z",
+      "pendingSearchLookupIds": [
+        "listed:9189b05727a022e0fef622b3",
+        "listed:56327f2799cd73e527367b1f",
+        "listed:6c4537001c2e0ad2917bf8fb",
+        "listed:817cc9c751cdc8ead650f96b",
+        "listed:3821c95b9194e1cd4e8642bc",
+        "listed:9f1c45cbbe49ffcb62284284"
+      ],
+      "pendingSearchCount": 6
     },
     "queueValidation": {
       "count": 475,
-      "brandsChecked": 248,
+      "brandsChecked": 249,
       "brandsFullyCovered": 10,
-      "mainCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f"
+      "mainCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e"
     }
   },
   "formulaReviewHandoffs": [
