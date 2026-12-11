@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:23:56.689Z",
+  "updatedAt": "2026-12-11T01:27:39.465Z",
   "baseCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
   "queue": [
     {
@@ -58658,14 +58658,14 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-11T01:23:56.689Z",
+    "checkedAt": "2026-12-11T01:27:39.465Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-11T01:23:56.689Z",
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-11T01:27:39.465Z",
       "latestMain": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
       "mainWorkflowRunId": 48687729660,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
       "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
       "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
@@ -59610,7 +59610,7 @@
     "mainExactLookupVerified": 4,
     "mainCatalogCount": 4183,
     "mainWorkflowRunId": 48687729660,
-    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowStatus": "completed",
     "newlyMergedSearchPrs": [
       804
     ],
@@ -59722,7 +59722,8 @@
       ],
       "photoPipelinePr": 764
     },
-    "searchRegistrationPending": 15
+    "searchRegistrationPending": 15,
+    "mainWorkflowConclusion": "success"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -59793,12 +59794,12 @@
       "스타라이크 전체상품 개요의 동적 렌더링 범위"
     ],
     "postMergeProductionGate": {
-      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-11T01:23:56.689Z",
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-11T01:27:39.465Z",
       "latestMain": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
       "mainWorkflowRunId": 48687729660,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
       "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
       "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
