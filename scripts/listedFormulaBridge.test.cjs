@@ -199,6 +199,37 @@ test('current VT and GASH domestic formulas enter qualification without recommen
   }
 });
 
+test('current MISSHA Artemisia formula enters qualification while the conflicting Vita C formula stays unverified',async()=>{
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const qualificationListings=require('../src/utils/qualificationListings.js');
+  const formulas=require('../src/data/verifiedRoutineFormulas.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const artemisiaId='listed:3e39481d98077e7122a83abb';
+  const vitaCId='listed:c8c2b40573c7b5e98b476bfa';
+  const retailRow=retail.find(candidate=>candidate.id===artemisiaId);
+  const bridgeRow=run([retailRow],[],[],{[artemisiaId]:sources[artemisiaId]}).ready[0];
+  const formula=formulas[artemisiaId];
+  const result=evaluateBatch({listings,formulas,approvals,scopeCheck})
+    .find(candidate=>candidate.lookupId===artemisiaId);
+  assert.equal(bridgeRow.id,artemisiaId);
+  assert.equal(bridgeRow.volume,'150ml');
+  assert.equal(retailRow.sourceProductId,'BO00112432');
+  assert.equal(formula.volume,'150ml');
+  assert.equal(formula.ingredients.length,40);
+  assert.equal(formula.ingredients[0],'정제수');
+  assert.equal(formula.ingredients.at(-1),'리날룰');
+  assert.ok(result?.formulaHash);
+  assert.equal(result.status,'hold');
+  assert.equal(result.gaps.includes('missing_listing_or_formula'),false);
+  assert.equal(result.gaps.includes('formula_identity_mismatch'),false);
+  assert.equal(result.draft,undefined);
+  assert.equal(approvals.some(candidate=>candidate.lookupId===artemisiaId),false);
+  assert.equal(formulas[vitaCId],undefined);
+  assert.equal(retail.find(candidate=>candidate.id===vitaCId)?.sourceProductId,'BO00084427');
+  assert.equal(approvals.some(candidate=>candidate.lookupId===vitaCId),false);
+});
+
 test('reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval',async()=>{
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
