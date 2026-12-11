@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-12",
+  "baseMain": "82d94c44aaa7c90d55772483890fcaeda6a92258",
+  "classification": "supplemental_only_not_evaluator_evidence",
+  "verification": "product IDs and current formula hashes pinned; alternative retailer disclosures not verified as the current domestic formula",
+  "records": [
+    {
+      "lookupId": "listed:c81809de35ab23eca71327c7",
+      "formulaHash": "93dd6dd051c02a7d6ff59c34f200078aed6801aa5f726b22e50a6766f47b0954",
+      "name": "시카고 시카 클리어링 버블 클렌저",
+      "volume": "200ml",
+      "officialSource": "https://www.isoi.co.kr/product/goods_detail?goods_no=2428",
+      "observations": [
+        {
+          "sourceUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000028349992&salestrNo=6005&siteNo=6001",
+          "checkedAt": "2026-12-12",
+          "kind": "retailer_declared_official_store",
+          "field": "precautions",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "note": "본사직영 표기, 200ml 및 시카고코스메틱 책임판매업자 표시. 원문에는 사용법과 성분은 상세설명 참조라고만 되어 있어 현행 처방 연결 미확인."
+        },
+        {
+          "sourceUrl": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000497447",
+          "checkedAt": "2026-12-12",
+          "kind": "retailer_disclosure_conflicting_identity",
+          "field": "useDirections",
+          "quote": "미온수로 헹구어 냅니다.",
+          "note": "거품을 이용한 얼굴 세정 후 물로 헹구는 설명. 동일 200ml이나 표시 처방에 디소듐코코암포디아세테이트가 있고 현재 검수 기록에는 없음; 책임판매업자 클린뷰티 표기. 현행 처방 사용법으로 승격 불가."
+        }
+      ],
+      "remaining": [
+        "공식 현행 처방의 얼굴 사용법 및 세안 형식",
+        "개별 베르가모트오일·리모넨 주의 검토",
+        "제형·세안 후 당김·내약성 미확인"
+      ],
+      "status": "hold_unchanged"
+    },
+    {
+      "lookupId": "listed:757653ae4564e2dc27c4796a",
+      "formulaHash": "f0beb269356abd036787ef0d16d367c1ecee809068de7e494d932cb76720c7b5",
+      "name": "시카고 시카 더블 이펙트 앰플",
+      "volume": "30ml",
+      "officialSource": "https://www.isoi.co.kr/product/goods_detail?goods_no=2356",
+      "observations": [
+        {
+          "sourceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=265150100119",
+          "checkedAt": "2026-12-12",
+          "kind": "retailer_disclosure_conflicting_identity",
+          "field": "useDirections_and_functional",
+          "quote": "미백 기능성 화장품",
+          "note": "두 층을 섞은 뒤 얼굴 전체에 펴 바르는 설명이 있으나 책임판매업자 클린뷰티 표시 및 현재 기록의 일부 성분 표시 누락. 현행 동일 처방 미확인."
+        },
+        {
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000027143268",
+          "checkedAt": "2026-12-12",
+          "kind": "retailer_disclosure_conflicting_identity",
+          "field": "functional",
+          "quote": "해당없음",
+          "note": "같은 제품명 및 30ml, 책임판매업자 시카고코스메틱. 전성분·사용법 상세 참조. 면세점의 미백 표시와 상충하나 현재 국내 처방의 기능성 자체는 미확인."
+        }
+      ],
+      "remaining": [
+        "공식 현행 기능성 보고 여부",
+        "동일 처방 공식 사용법·제형·보습 역할",
+        "알부틴 및 방향성 오일 개별 검토",
+        "내약성 미확인"
+      ],
+      "status": "hold_unchanged"
+    }
+  ],
+  "externalInquirySent": false,
+  "approvalChanges": false,
+  "notes": "공식 페이지 텍스트는 제품명·용량·전성분 표기만 제공. 전성분 원장 재수집·수정 없음. 기존 evaluator 근거 파일에 추가하지 않음. 공개 판매처 자료의 실제 처방 차이/리뉴얼 확정 아님. 관련 PR 검색에서 #825/#829 외 해당 ID 근거 미발견; 전체 과거 독립 브랜치 전수 검증은 미완료."
+}
