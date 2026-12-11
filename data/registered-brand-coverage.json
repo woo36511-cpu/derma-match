@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:53:22Z",
+  "updatedAt": "2026-12-11T11:54:15Z",
   "baseCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
   "queue": [
     {
@@ -61454,7 +61454,8 @@
           "id": "listed:1ab798e8eac04f618ec91e17",
           "name": "시드물 라하 요철 케어 폼 클렌징",
           "volume": "250ml",
-          "status": "search_and_add_button_visible"
+          "status": "search_and_add_button_visible",
+          "photoVisible": true
         }
       ],
       "representativeFormulaDisplaySamples": [
@@ -61464,7 +61465,8 @@
         }
       ],
       "productionSearchVerifiedThisRun": 3,
-      "allProductsVerified": false
+      "allProductsVerified": false,
+      "productionCatalogDisplayedCount": 8571
     },
     "previousProductionUiVerification": {
       "verifiedAt": "2026-12-10T09:51:24.379Z",
@@ -61561,7 +61563,8 @@
           "id": "listed:1ab798e8eac04f618ec91e17",
           "name": "시드물 라하 요철 케어 폼 클렌징",
           "volume": "250ml",
-          "status": "search_and_add_button_visible"
+          "status": "search_and_add_button_visible",
+          "photoVisible": true
         }
       ],
       "representativeFormulaDisplaySamples": [
@@ -61571,7 +61574,8 @@
         }
       ],
       "productionSearchVerifiedThisRun": 3,
-      "allProductsVerified": false
+      "allProductsVerified": false,
+      "productionCatalogDisplayedCount": 8571
     },
     "previousPendingProductionReconciled": [
       {
@@ -61772,13 +61776,15 @@
         "id": "listed:59ad305f882c7c2e06d7acdf",
         "pr": 823,
         "head": "8f935c1434a7e47cfdf969d8cc7adbcd095760dd",
-        "status": "full_ci_pending"
+        "status": "full_ci_pending",
+        "runId": 48776992883
       },
       {
         "id": "listed:67348133bb9363f6b5811037",
         "pr": 823,
         "head": "8f935c1434a7e47cfdf969d8cc7adbcd095760dd",
-        "status": "full_ci_pending"
+        "status": "full_ci_pending",
+        "runId": 48776992883
       }
     ],
     "pendingProduction": [
@@ -61942,7 +61948,14 @@
       "count": 475,
       "brandsChecked": 257,
       "brandsFullyCovered": 10
-    }
+    },
+    "classificationChecks": {
+      "sunscreenCards": 2,
+      "excludedOintmentCards": 0,
+      "latestMainTests": 17
+    },
+    "localTargetedTests": 21,
+    "localBuild": "success"
   },
   "formulaReviewHandoffs": [
     {
