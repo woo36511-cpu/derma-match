@@ -12490,5 +12490,97 @@
       }
     ],
     "notes": "Two retailer/review catalog image renderings visually matched; reference/technical review only. No new approved evidence or production mapping changed. Distinct image URLs were obtained from normal visible gallery links; old hashes not assigned to new images. No duplicate collector run, no deployment, no changes to IDs or recommendation logic."
+  },
+  "photoPublicationVerification20261211_21": {
+    "checkedAt": "2026-12-11T21:19:32+09:00",
+    "mainObserved": "24f070cb582e3463cdeb118c738d5475ea857a87",
+    "collectionRun": 48778969148,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48763220173,
+    "persistCommitShort": "f6e6d077",
+    "checkpointSha": "dd0234ec3590a474a59d529e3f59fb0078ab1b13",
+    "metrics": {
+      "effectiveRows": 8571,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "collectionEligibleRows": 1363,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 288,
+      "existingPhotoUnknown": 2298,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionPhotoMappings": 508,
+      "newDirectVisualReviews": 0
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true,
+      "pilotIdsPresentInMainPhotoMap": 0
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "gitDeploymentEnabled": false,
+      "productionDeployment": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
+      "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
+      "productionState": "READY",
+      "productionPhotoMapExactlyEqualsMain": true,
+      "productionBrowserVerified": false,
+      "browserBlock": "Browser access requires originating connected browser context; no actual UI verification."
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:ccf042dab47cc72cc3ae0c20",
+        "page": "https://www.kurly.com/goods/1000331890",
+        "identityEvidence": "Existing checkpoint ID/name/70 pads matches retailer product title and 235ml/70 pads product notice; no main photo mapping.",
+        "termsPage": "https://www.kurly.com/user-terms/agreement",
+        "termsStatus": "Page accessible; actual clauses not exposed by reader. Footer copyright notice is not permission. Explicit reuse restriction for this exact asset unconfirmed.",
+        "robotsUrl": "https://www.kurly.com/robots.txt",
+        "robotsStatus": "reader unavailable",
+        "priorVisualEvidence": "Reuse 20h ledger observation; image not downloaded again.",
+        "nextAction": "Evaluate exact source access and reuse conditions; no invented permissions."
+      },
+      {
+        "id": "listed:8ba269da160e035c8b091079",
+        "page": "https://cdn.powderroom.co.kr/product/88116024",
+        "identityEvidence": "Checkpoint exact ID/name/70 pads and public catalog product name/70 pads match; no main photo mapping.",
+        "robotsUrl": "https://cdn.powderroom.co.kr/robots.txt",
+        "robotsStatus": "reader unavailable",
+        "termsStatus": "Search did not expose applicable actual terms; unknown, not an explicit denial.",
+        "priorVisualEvidence": "Reuse 20h ledger observation; image not downloaded again.",
+        "nextAction": "Find applicable source terms and permitted access or alternative."
+      },
+      {
+        "ids": [
+          "listed:c8b0b4d616a50acd767f55",
+          "listed:6ee9ce825d65b656530fa6",
+          "listed:aff11229bf1c9588151b51"
+        ],
+        "brand": "벨플라워",
+        "pages": [
+          "https://www.bellflowercos.com/product/detail.html?product_no=96",
+          "https://www.bellflowercos.com/product/detail.html?product_no=114",
+          "https://www.bellflowercos.com/product/detail.html?product_no=268"
+        ],
+        "robotsUrl": "https://www.bellflowercos.com/robots.txt",
+        "status": "Reader unable to open exact pages and robots.txt; no bypass, no image approval, do not infer denial.",
+        "nextAction": "Retry only via permitted source on subsequent collection cycle; preserve prior metadata."
+      }
+    ],
+    "notes": "Latest real collect and persist completed, persist pushed checkpoint only. Raw review_required (379) differs from stage input count (409); no new candidates. Scheduled workflow present; latest scheduled success confirmed, exact hourly cadence not guaranteed. No new approval, no photo map changes, no separate deploy, no schedule changes, no duplicate collection. Product names/IDs and recommendation logic unchanged. No new direct image inspection this round."
   }
 }
