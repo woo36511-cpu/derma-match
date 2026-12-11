@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T03:51:00.000Z",
-  "baseCommit": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
+  "updatedAt": "2026-12-11T05:51:45Z",
+  "baseCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "시그닉",
+  "nextBrandKey": "시드물",
   "counts": {
     "queue": 475,
-    "brandsChecked": 252,
+    "brandsChecked": 253,
     "brandsFullyCovered": 10,
-    "newCandidates": 9,
-    "pendingPublication": 15
+    "newCandidates": 3,
+    "pendingPublication": 9
   },
   "brands": {
     "스콧해미쉬": {
@@ -2806,11 +2806,8 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-10T22:53:19.000Z",
+        "checkedAt": "2026-12-11T05:51:45Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
-        "mobileSourceUrl": "https://m.bioturm.co.kr/product/list.html?cate_no=119",
-        "status": "official_face_care_rechecked_no_new_candidates",
-        "newCandidates": 0,
         "lastPage": 1,
         "sourceProductIds": [
           "793",
@@ -2819,7 +2816,9 @@
           "951",
           "957"
         ],
-        "note": "Face Care 기존 제품을 대조. 독립 국내 판매처 전수 범위는 확인 대기."
+        "status": "official_face_care_rechecked_no_new_candidates",
+        "newCandidates": 0,
+        "note": "공식 Face Care 5건과 기존 원장을 대조. 국내 독립 판매처 전체 범위는 미확인."
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -58202,7 +58201,13 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "pr_pending_ci",
-          "pr": 804
+          "pr": 804,
+          "production": {
+            "status": "verified",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+            "verifiedAt": "2026-12-11T05:51:45Z"
+          }
         },
         {
           "id": "listed:56327f2799cd73e527367b1f",
@@ -58217,7 +58222,12 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "pr_pending_ci",
-          "pr": 804
+          "pr": 804,
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:6c4537001c2e0ad2917bf8fb",
@@ -58232,7 +58242,12 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "pr_pending_ci",
-          "pr": 804
+          "pr": 804,
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:817cc9c751cdc8ead650f96b",
@@ -58247,7 +58262,12 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "pr_pending_ci",
-          "pr": 804
+          "pr": 804,
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:3821c95b9194e1cd4e8642bc",
@@ -58262,7 +58282,12 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "pr_pending_ci",
-          "pr": 804
+          "pr": 804,
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:9f1c45cbbe49ffcb62284284",
@@ -58277,7 +58302,12 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "pr_pending_ci",
-          "pr": 804
+          "pr": 804,
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         }
       ],
       "unconfirmed": [
@@ -58502,7 +58532,13 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "verified",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+            "verifiedAt": "2026-12-11T05:51:45Z"
+          }
         },
         {
           "id": "listed:6455e409bb0fe2aad1cb42d2",
@@ -58518,7 +58554,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:55edbb44aef5620aee1876f3",
@@ -58534,7 +58575,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:0d0b92688f4182a5c28d4d42",
@@ -58550,7 +58596,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:ceb945010e18b7330efa2540",
@@ -58566,7 +58617,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:dafd6bdf01f9d9ae7df16de9",
@@ -58582,7 +58638,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:d33821a07b38a820744c94f6",
@@ -58598,7 +58659,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:51eb386dd3ba26da204170bd",
@@ -58614,7 +58680,12 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+          }
         },
         {
           "id": "listed:08758904381c756bdd0d4133",
@@ -58630,7 +58701,13 @@
           "discontinuedStatus": "no_confirmed_discontinuation",
           "registration": "merged_main_pending_production",
           "pr": 808,
-          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+          "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+          "production": {
+            "status": "verified",
+            "commit": "a0d4067ab188b796018dc20866d870726c7b857c",
+            "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+            "verifiedAt": "2026-12-11T05:51:45Z"
+          }
         }
       ],
       "excluded": [
@@ -58811,8 +58888,12 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018876208ko.jpg?l=ko",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
-          "pr": 811
+          "registration": "merged",
+          "pr": 811,
+          "mergeCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+          "production": {
+            "status": "awaiting_next_production_window"
+          }
         },
         {
           "id": "listed:1b2a9cd6f2ce84db6551b46a",
@@ -58826,8 +58907,12 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0011/A00000011473123ko.jpg?l=ko",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
-          "pr": 811
+          "registration": "merged",
+          "pr": 811,
+          "mergeCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+          "production": {
+            "status": "awaiting_next_production_window"
+          }
         },
         {
           "id": "listed:372302de86d49cc0807205f7",
@@ -58841,8 +58926,12 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0011/A00000011416623ko.jpg?l=ko",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
-          "pr": 811
+          "registration": "merged",
+          "pr": 811,
+          "mergeCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+          "production": {
+            "status": "awaiting_next_production_window"
+          }
         },
         {
           "id": "listed:8e0fa47de98dec14ac6705d6",
@@ -58856,8 +58945,12 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020587021ko.jpg?l=ko",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
-          "pr": 811
+          "registration": "merged",
+          "pr": 811,
+          "mergeCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+          "production": {
+            "status": "awaiting_next_production_window"
+          }
         }
       ],
       "unconfirmed": [
@@ -58946,12 +59039,16 @@
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
           "volume": "30ml",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "id": "listed:d19ecbaf012883690150b8bf",
           "brandAlias": "SLOSOPHY",
           "image": "https://www.slosophy.com/web/product/small/202607/3a9a8a5610f393356de40a7d5a21c73c.png",
           "pr": 812,
-          "volumeEvidenceUrl": "https://www.eqlstore.com/brands/main?brndCategoryNumber=BDMA01G17"
+          "volumeEvidenceUrl": "https://www.eqlstore.com/brands/main?brndCategoryNumber=BDMA01G17",
+          "mergeCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+          "production": {
+            "status": "awaiting_next_production_window"
+          }
         },
         {
           "name": "슬로소피 NAD 브라운 트러플 멜팅 크림",
@@ -58961,13 +59058,17 @@
           "listingUrl": "https://www.slosophy.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90%ED%85%9C-%EC%8A%AC%EB%A1%9C%EC%86%8C%ED%94%BC-nad-%EB%B8%8C%EB%9D%BC%EC%9A%B4%ED%8A%B8%EB%9F%AC%ED%94%8C-%EB%A9%9C%ED%8C%85%ED%81%AC%EB%A6%BC-13%EC%A2%85-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4/136/category/59/display/1/",
           "checkedAt": "2026-12-11",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged",
           "id": "listed:4c06b06cf63d0f65c78adbf4",
           "brandAlias": "SLOSOPHY",
           "volume": "50ml",
           "image": "https://www.slosophy.com/web/product/small/202612/9944a2cf90c8c70ba7114eaef3c21904.jpg",
           "pr": 812,
-          "volumeEvidenceUrl": "https://eternaljourney.ananti.kr/goods/1972802"
+          "volumeEvidenceUrl": "https://eternaljourney.ananti.kr/goods/1972802",
+          "mergeCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+          "production": {
+            "status": "awaiting_next_production_window"
+          }
         }
       ],
       "unconfirmed": [
@@ -58978,10 +59079,106 @@
       "nextAction": "공식 또는 허용 판매처 본품 패키지로 용량·식별 사진을 대조하고 검색 등록.",
       "status": "partial",
       "checkedAt": "2026-12-11"
+    },
+    "시그닉": {
+      "brand": "시그닉",
+      "aliases": [
+        "SIGNIQ"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11",
+      "categories": {
+        "cleanser": "공식 통합 카테고리 9행에서 세안제 없음. 유통처 전수 미확인.",
+        "toner": "토너패드 단품 1개, 공식 SKU 11 신규.",
+        "serum": "자작나무 PDRN 단품·기획 기존 ID 유지. 펩타이드 단품 SKU 9 신규. 프로모션 SKU 21은 동일 상품명·용량으로 별도 추가 보류.",
+        "moisturizer": "자작나무 PDRN 50ml 기존 ID 유지. 펩타이드 얼굴용 크림 SKU 10 신규. 눈가 전용 SKU 12~14 별도 범위 대조 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.signiq.co.kr/category/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC/23/",
+          "lastPage": 1,
+          "listed": 9,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.signiq.co.kr/category/%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C/42/",
+          "lastPage": 1,
+          "listed": 1
+        },
+        {
+          "url": "https://www.signiq.co.kr/category/%EC%84%B8%EB%9F%BC/43/",
+          "lastPage": 1,
+          "status": "subcategory_snapshot_shown_1_combined_list_has_2"
+        },
+        {
+          "url": "https://www.signiq.co.kr/category/%ED%81%AC%EB%A6%BC/44/",
+          "lastPage": 1,
+          "status": "subcategory_snapshot_shown_4_combined_list_has_5"
+        },
+        {
+          "url": "https://www.musinsa.com/brand/signiq?gf=A",
+          "status": "public_brand_profile_only_product_pages_unconfirmed"
+        }
+      ],
+      "unconfirmed": [
+        "무신사·네이버 전체 상품 및 공개 사이트맵 범위",
+        "눈가 전용 크림 3종의 얼굴 보습 범위",
+        "세럼 프로모션 SKU 21의 단품 SKU 9와 별도 처방 여부"
+      ],
+      "candidates": [
+        {
+          "id": "listed:328f6bad9f6d529e135f12b4",
+          "name": "시그닉 펩타이드 더블 이펙트 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "9",
+          "image": "https://ecimg.cafe24img.com/pg3406b85952500024/signiq/web/product/big/20261127/add32d7c318ba34f632ef52b1a9deaef.jpg",
+          "brand": "시그닉",
+          "brandAlias": "SIGNIQ",
+          "listingUrl": "https://www.signiq.co.kr/product/detail.html?product_no=9",
+          "checkedAt": "2026-12-11",
+          "stockStatus": "sold_out_on_official_list",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 814
+        },
+        {
+          "id": "listed:46b9494cfbfae56f2fb22595",
+          "name": "시그닉 펩타이드 바운스 업 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "10",
+          "image": "https://ecimg.cafe24img.com/pg3406b85952500024/signiq/web/product/big/20261127/4d35561db71577f6077a867689c8da33.jpg",
+          "brand": "시그닉",
+          "brandAlias": "SIGNIQ",
+          "listingUrl": "https://www.signiq.co.kr/product/detail.html?product_no=10",
+          "checkedAt": "2026-12-11",
+          "stockStatus": "sold_out_on_official_list",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 814
+        },
+        {
+          "id": "listed:054eb0d67b622245b521cc3b",
+          "name": "시그닉 펩타이드 포어 리뉴 패드",
+          "category": "toner",
+          "volume": "70매",
+          "sourceProductId": "11",
+          "image": "https://ecimg.cafe24img.com/pg3406b85952500024/signiq/web/product/big/20261127/933ee179b03a2eaf9290786960c2eb68.jpg",
+          "brand": "시그닉",
+          "brandAlias": "SIGNIQ",
+          "listingUrl": "https://www.signiq.co.kr/product/detail.html?product_no=11",
+          "checkedAt": "2026-12-11",
+          "stockStatus": "sold_out_on_official_list",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 814
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-11T01:42:24.483Z",
+    "checkedAt": "2026-12-11T05:51:45Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hour_interval",
       "checkedAt": "2026-12-11T03:48:20.000Z",
@@ -59106,7 +59303,7 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+    "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
     "newlyMerged": 9,
     "productionVerified": 6,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
@@ -59114,8 +59311,8 @@
     "newPrHead": "17513b1352262cbb9ae7ba88bb76e07086971400",
     "newPrStatus": "merged_pr_ci_success_main_ci_in_progress",
     "newlySubmitted": false,
-    "latestReadyProductionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-    "latestReadyProductionAt": "2026-12-10T22:44:20.170Z",
+    "latestReadyProductionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+    "latestReadyProductionAt": "2026-12-11T05:45:57.973Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -59129,10 +59326,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-    "productionVerifiedAt": "2026-12-10T22:53:19.000Z",
+    "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+    "productionVerifiedAt": "2026-12-11T05:51:45Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8544,
+    "productionCatalogCount": 8559,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -59140,15 +59337,60 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 0,
+    "nextProductionPending": 6,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": 181,
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+    "productionDeploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
     "latestProductionRequest": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-11T05:45:13.000Z",
+      "createdAt": "2026-12-11T05:45:16.097Z",
+      "readyAt": "2026-12-11T05:45:57.973Z",
+      "sha": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+      "slotStartedAt": "2026-12-11T01:15:00Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-11T05:51:45Z",
+      "mainWorkflowRunId": 48719874941,
+      "nextEligibleAt": "2026-12-11T11:45:16.097Z",
+      "productionSearchVerifiedThisRun": 3,
+      "representativeSearchSamples": [
+        {
+          "id": "listed:08758904381c756bdd0d4133",
+          "name": "스타라이크 캐모마일 스킨 베리어 크림",
+          "volume": "100ml",
+          "photoVisible": true
+        },
+        {
+          "id": "listed:9189b05727a022e0fef622b3",
+          "name": "스킨푸드 레드빈 트라넥사믹애씨드 스크럽 폼",
+          "volume": "150g"
+        },
+        {
+          "id": "listed:d35ea13358253d1471bcd168",
+          "name": "스타라이크 화이트 포어 LHA 프레시 젤 클렌저",
+          "volume": "150ml"
+        }
+      ],
+      "representativeFormulaDisplaySamples": [
+        {
+          "id": "listed:689eb65cb531bb63d20c3bdb",
+          "status": "verified_formula_label_visible"
+        },
+        {
+          "id": "listed:d0621abb9545ae3cd4829758",
+          "status": "verified_formula_label_visible"
+        }
+      ]
+    },
+    "previousProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-10T22:43:31.000Z",
       "createdAt": "2026-12-10T22:43:34.286Z",
@@ -59168,32 +59410,11 @@
         "listed:4997ad79e8290b790d5a5968"
       ]
     },
-    "previousProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-10T15:45:33.894Z",
-      "createdAt": "2026-12-10T15:45:35.652Z",
-      "readyAt": "2026-12-10T15:46:13.009Z",
-      "sha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "deploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
-      "slotStartedAt": "2026-12-10T13:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "57228598ae91c54feeef77818ea049a8123bb372",
-      "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-10T15:47:17.000Z",
-      "mainWorkflowRunId": 48575093608,
-      "nextEligibleAt": "2026-12-10T21:45:35.652Z",
-      "productionSearchVerifiedThisRun": 3,
-      "formulaStatusSamples": [
-        "listed:f664954fef03fbf7e0ef58ec",
-        "listed:c3e1a5db48d605d22f78a44"
-      ]
-    },
-    "nextProductionEligibleAt": "2026-12-11T04:43:34.286Z",
+    "nextProductionEligibleAt": "2026-12-11T11:45:16.097Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
-    "aliasCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-    "aliasCheckedAt": "2026-12-11T01:42:24.483Z",
+    "aliasDeploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+    "aliasCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+    "aliasCheckedAt": "2026-12-11T05:51:45Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -59704,7 +59925,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-10T10:49:37.000Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 3,
     "searchMergeMainWorkflow": {
       "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
       "runId": 48023026215,
@@ -59742,15 +59963,20 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "status": "deferred_current_slot_and_minimum_six_hour_interval",
-      "latestMain": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
-      "productionCommit": "57228598ae91c54feeef77818ea049a8123bb372",
-      "mainWorkflowRunId": 48525710667,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
-      "nextEligibleAt": "2026-12-10T15:45:20.085Z",
-      "checkedAt": "2026-12-10T10:49:37.000Z",
-      "aliasDeploymentId": "dpl_3DpP4juXjfS5TDFcX1iKd8TXRk7J"
+      "status": "deferred_current_slot_and_minimum_interval",
+      "checkedAt": "2026-12-11T05:51:45Z",
+      "latestMain": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+      "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "nextEligibleAt": "2026-12-11T11:45:16.097Z",
+      "pendingSearchLookupIds": [
+        "listed:55306e79352c4f43ba868bd2",
+        "listed:1b2a9cd6f2ce84db6551b46a",
+        "listed:372302de86d49cc0807205f7",
+        "listed:8e0fa47de98dec14ac6705d6",
+        "listed:d19ecbaf012883690150b8bf",
+        "listed:4c06b06cf63d0f65c78adbf4"
+      ],
+      "pendingSearchCount": 6
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -59937,7 +60163,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 2,
+    "currentRoundProductionSearchVerified": 3,
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "직전 운영 배포 요청 후 최소 6시간이 지나지 않았고 최신 main 병합 커밋의 전체 회귀 검사가 진행 중이어서 이번 구간의 새 요청을 만들지 않음.",
     "mainExactLookupVerified": 3,
@@ -59945,12 +60171,33 @@
     "mainWorkflowRunId": 48691968288,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
-      808
+      {
+        "pr": 811,
+        "mergeCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+        "lookupIds": [
+          "listed:55306e79352c4f43ba868bd2",
+          "listed:1b2a9cd6f2ce84db6551b46a",
+          "listed:372302de86d49cc0807205f7",
+          "listed:8e0fa47de98dec14ac6705d6"
+        ],
+        "runId": 48708247707,
+        "status": "merged_full_ci_success_pending_production"
+      },
+      {
+        "pr": 812,
+        "mergeCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+        "lookupIds": [
+          "listed:d19ecbaf012883690150b8bf",
+          "listed:4c06b06cf63d0f65c78adbf4"
+        ],
+        "runId": 48708773246,
+        "status": "merged_full_ci_success_pending_production"
+      }
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 9,
+    "mainSearchRegisteredThisRun": 6,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -59960,58 +60207,49 @@
       "deploymentRequestCreated": false
     },
     "latestProductionUiVerification": {
-      "verifiedAt": "2026-12-10T15:47:17.000Z",
-      "productionCommit": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-      "aliasDeploymentId": "dpl_FjmEkXSEZEWc7sDjRphxhvCxBPss",
-      "url": "https://dearsince.vercel.app/",
-      "allProductsVerified": false,
-      "representativeSearch": [
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-11T05:45:13.000Z",
+      "createdAt": "2026-12-11T05:45:16.097Z",
+      "readyAt": "2026-12-11T05:45:57.973Z",
+      "sha": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+      "slotStartedAt": "2026-12-11T01:15:00Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-11T05:51:45Z",
+      "mainWorkflowRunId": 48719874941,
+      "nextEligibleAt": "2026-12-11T11:45:16.097Z",
+      "productionSearchVerifiedThisRun": 3,
+      "representativeSearchSamples": [
         {
-          "id": "listed:523de79aa4dc87eedd1f2f52",
-          "status": "search_and_add_button_visible"
+          "id": "listed:08758904381c756bdd0d4133",
+          "name": "스타라이크 캐모마일 스킨 베리어 크림",
+          "volume": "100ml",
+          "photoVisible": true
         },
         {
-          "id": "listed:c3e1a5db48d605d22f78a44",
-          "status": "search_and_add_button_visible"
+          "id": "listed:9189b05727a022e0fef622b3",
+          "name": "스킨푸드 레드빈 트라넥사믹애씨드 스크럽 폼",
+          "volume": "150g"
         },
         {
-          "id": "listed:2df5c7a507d64811f976bb4",
-          "status": "search_and_add_button_visible"
+          "id": "listed:d35ea13358253d1471bcd168",
+          "name": "스타라이크 화이트 포어 LHA 프레시 젤 클렌저",
+          "volume": "150ml"
         }
       ],
-      "representativeFormulaUi": [
+      "representativeFormulaDisplaySamples": [
         {
-          "id": "listed:f664954fef03fbf7e0ef58ec",
-          "status": "국내 전성분 확인됨"
+          "id": "listed:689eb65cb531bb63d20c3bdb",
+          "status": "verified_formula_label_visible"
         },
         {
-          "id": "listed:c3e1a5db48d605d22f78a44",
-          "status": "국내 전성분 확인됨"
+          "id": "listed:d0621abb9545ae3cd4829758",
+          "status": "verified_formula_label_visible"
         }
-      ],
-      "representativePhotoSamples": [
-        {
-          "id": "listed:72365b64fcceb1f6592b935d",
-          "status": "product_photo_and_source_visible"
-        },
-        {
-          "id": "listed:cb37679dabb77cb777b904f2",
-          "status": "product_photo_and_source_visible"
-        }
-      ],
-      "classification": {
-        "pr": 786,
-        "beforeSha": "57228598ae91c54feeef77818ea049a8123bb372",
-        "afterSha": "33c5e65086f0fef40c57b868df5b17ac7c54520c",
-        "query": "센테카솔연고",
-        "beforeMoisturizerCards": 4,
-        "afterMatchingCards": 0,
-        "sunscreenCorrectedIds": [
-          "lookup:cellfusionc:567",
-          "lookup:cellfusionc:636"
-        ],
-        "savedLookupRegressionPassed": true
-      }
+      ]
     },
     "previousProductionUiVerification": {
       "verifiedAt": "2026-12-10T09:51:24.379Z",
@@ -60058,10 +60296,10 @@
     "searchRegistrationPending": 15,
     "mainWorkflowConclusion": null,
     "classificationRecheck": {
-      "checkedAt": "2026-12-11T03:48:20.000Z",
-      "mainCommit": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
-      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-      "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "checkedAt": "2026-12-11T05:51:45Z",
+      "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+      "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "aliasDeploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
       "pr": 786,
       "excludedOintmentIds": [
         "listed:86f1f719270bec78aa2be9da",
@@ -60084,166 +60322,216 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "스트라이덱스",
-      "슬로소피"
+      "시그닉"
     ],
     "recheckedBrands": [
       "비오투름"
     ],
-    "newCandidates": 9,
-    "mainSearchRegistered": 0,
-    "productionSearchVerified": 2,
+    "newCandidates": 3,
+    "mainSearchRegistered": 6,
+    "productionSearchVerified": 3,
+    "productionNewSearchVerified": 3,
     "pendingValidation": [
       {
-        "pr": 811,
-        "head": "28b143301b3b84b4f77f8b6bdf67e862283e4d2b",
-        "runId": 48708247707,
-        "status": "in_progress",
+        "pr": 814,
+        "head": "3ee4e82780a97dfb2a6959620ee34437374487a7",
+        "status": "awaiting_full_ci",
         "lookupIds": [
-          "listed:55306e79352c4f43ba868bd2",
-          "listed:1b2a9cd6f2ce84db6551b46a",
-          "listed:372302de86d49cc0807205f7",
-          "listed:8e0fa47de98dec14ac6705d6"
-        ]
-      },
-      {
-        "pr": 812,
-        "head": "dbcda2bc62085bbb85d5c5c42cb03453e58f6404",
-        "runId": 48708773246,
-        "status": "in_progress",
-        "lookupIds": [
-          "listed:d19ecbaf012883690150b8bf",
-          "listed:4c06b06cf63d0f65c78adbf4"
+          "listed:328f6bad9f6d529e135f12b4",
+          "listed:46b9494cfbfae56f2fb22595",
+          "listed:054eb0d67b622245b521cc3b"
         ],
-        "conclusion": null
+        "workflowRuns": [
+          {
+            "id": 48723692180,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48723692234,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48723692239,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 48723692179,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       }
     ],
     "pendingProduction": [
       {
-        "id": "listed:9189b05727a022e0fef622b3",
-        "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
-      },
-      {
         "id": "listed:56327f2799cd73e527367b1f",
         "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:6c4537001c2e0ad2917bf8fb",
         "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:817cc9c751cdc8ead650f96b",
         "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:3821c95b9194e1cd4e8642bc",
         "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:9f1c45cbbe49ffcb62284284",
         "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8"
-      },
-      {
-        "id": "listed:d35ea13358253d1471bcd168",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:6455e409bb0fe2aad1cb42d2",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:55edbb44aef5620aee1876f3",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:0d0b92688f4182a5c28d4d42",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:ceb945010e18b7330efa2540",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:dafd6bdf01f9d9ae7df16de9",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:d33821a07b38a820744c94f6",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
         "id": "listed:51eb386dd3ba26da204170bd",
         "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+        "status": "deployed_awaiting_individual_ui_confirmation",
+        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c"
       },
       {
-        "id": "listed:08758904381c756bdd0d4133",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
+        "id": "listed:55306e79352c4f43ba868bd2",
+        "sourcePr": 811,
+        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+        "status": "awaiting_next_production_window"
+      },
+      {
+        "id": "listed:1b2a9cd6f2ce84db6551b46a",
+        "sourcePr": 811,
+        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+        "status": "awaiting_next_production_window"
+      },
+      {
+        "id": "listed:372302de86d49cc0807205f7",
+        "sourcePr": 811,
+        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+        "status": "awaiting_next_production_window"
+      },
+      {
+        "id": "listed:8e0fa47de98dec14ac6705d6",
+        "sourcePr": 811,
+        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
+        "status": "awaiting_next_production_window"
+      },
+      {
+        "id": "listed:d19ecbaf012883690150b8bf",
+        "sourcePr": 812,
+        "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+        "status": "awaiting_next_production_window"
+      },
+      {
+        "id": "listed:4c06b06cf63d0f65c78adbf4",
+        "sourcePr": 812,
+        "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+        "status": "awaiting_next_production_window"
       }
     ],
-    "nextBrandKey": "시그닉",
+    "nextBrandKey": "시드물",
     "blockedSources": [],
     "unconfirmedSources": [
-      "올리브영 동적 전체 목록의 마지막 페이지",
-      "공개 사이트맵",
-      "추가 국내 판매처 전체 목록",
-      "나머지 단품 용량과 식별 사진",
-      "올리브영·EQL 브랜드관 마지막 페이지",
-      "공개 사이트맵"
+      "시그닉 무신사·네이버 상품 목록 및 사이트맵",
+      "비오투름 독립 국내 판매처 전체",
+      "배포된 12개 상품의 개별 운영 화면"
     ],
-    "postMergeProductionGate": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-11T03:48:20.000Z",
-      "latestMain": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
-      "mainWorkflowRunId": 48704757387,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
-      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-      "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
-      "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
-      "slotStartedAt": "2026-12-11T01:15:00.000Z",
-      "nextEligibleAt": "2026-12-11T04:43:34.286Z",
-      "pendingSearchLookupIds": [
-        "listed:9189b05727a022e0fef622b3",
-        "listed:56327f2799cd73e527367b1f",
-        "listed:6c4537001c2e0ad2917bf8fb",
-        "listed:817cc9c751cdc8ead650f96b",
-        "listed:3821c95b9194e1cd4e8642bc",
-        "listed:9f1c45cbbe49ffcb62284284",
-        "listed:d35ea13358253d1471bcd168",
-        "listed:6455e409bb0fe2aad1cb42d2",
-        "listed:55edbb44aef5620aee1876f3",
-        "listed:0d0b92688f4182a5c28d4d42",
-        "listed:ceb945010e18b7330efa2540",
-        "listed:dafd6bdf01f9d9ae7df16de9",
-        "listed:d33821a07b38a820744c94f6",
-        "listed:51eb386dd3ba26da204170bd",
-        "listed:08758904381c756bdd0d4133"
-      ],
-      "pendingSearchCount": 15,
-      "historicalQuotaFailureSupersededByReadyDeployment": true
-    },
     "queueValidation": {
       "count": 475,
-      "brandsChecked": 252,
+      "brandsChecked": 253,
       "brandsFullyCovered": 10,
-      "mainCommit": "2305e4f227d4cbd1731b43d7074a669ae7ea309a"
+      "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b"
     },
-    "productionNewSearchVerified": 0
+    "postMergeProductionGate": {
+      "status": "deferred_current_slot_and_minimum_interval",
+      "checkedAt": "2026-12-11T05:51:45Z",
+      "latestMain": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+      "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "nextEligibleAt": "2026-12-11T11:45:16.097Z",
+      "pendingSearchLookupIds": [
+        "listed:55306e79352c4f43ba868bd2",
+        "listed:1b2a9cd6f2ce84db6551b46a",
+        "listed:372302de86d49cc0807205f7",
+        "listed:8e0fa47de98dec14ac6705d6",
+        "listed:d19ecbaf012883690150b8bf",
+        "listed:4c06b06cf63d0f65c78adbf4"
+      ],
+      "pendingSearchCount": 6
+    }
   },
   "formulaReviewHandoffs": [
     {
