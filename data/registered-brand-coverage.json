@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:54:15Z",
-  "baseCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
+  "updatedAt": "2026-12-11T12:45:12.432Z",
+  "baseCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
   "queue": [
     {
       "key": "비오투름",
@@ -61768,7 +61768,7 @@
       "비오투름"
     ],
     "newCandidates": 2,
-    "mainSearchRegistered": 0,
+    "mainSearchRegistered": 2,
     "productionSearchVerified": 3,
     "productionNewSearchVerified": 3,
     "pendingValidation": [
@@ -61776,15 +61776,17 @@
         "id": "listed:59ad305f882c7c2e06d7acdf",
         "pr": 823,
         "head": "8f935c1434a7e47cfdf969d8cc7adbcd095760dd",
-        "status": "full_ci_pending",
-        "runId": 48776992883
+        "status": "merged_full_ci_success",
+        "runId": 48776992883,
+        "mergeCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2"
       },
       {
         "id": "listed:67348133bb9363f6b5811037",
         "pr": 823,
         "head": "8f935c1434a7e47cfdf969d8cc7adbcd095760dd",
-        "status": "full_ci_pending",
-        "runId": 48776992883
+        "status": "merged_full_ci_success",
+        "runId": 48776992883,
+        "mergeCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2"
       }
     ],
     "pendingProduction": [
@@ -61939,12 +61941,24 @@
         "status": "deployed_awaiting_individual_ui_confirmation",
         "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
         "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
+      },
+      {
+        "id": "listed:59ad305f882c7c2e06d7acdf",
+        "sourcePr": 823,
+        "mainCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
+        "status": "awaiting_production_gate"
+      },
+      {
+        "id": "listed:67348133bb9363f6b5811037",
+        "sourcePr": 823,
+        "mainCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
+        "status": "awaiting_production_gate"
       }
     ],
     "nextBrandKey": "시카고",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
+      "mainCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
       "count": 475,
       "brandsChecked": 256,
       "brandsFullyCovered": 10
@@ -61969,6 +61983,19 @@
       "evidenceUrls": [
         "https://m.gsshop.com/prd/prd.gs?prdid=1088602718",
         "https://www.kurly.com/goods/1000517033"
+      ]
+    },
+    {
+      "id": "listed:02276781b6462d5b42c21a33",
+      "brand": "시카고",
+      "sourceProductId": "A000000115910",
+      "volume": "150ml",
+      "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?ct=108&goods_no=2353",
+      "observedAt": "2026-12-11T12:45:12.432Z",
+      "observation": "아이소이 공식 국내 상세의 전체 전성분 고시가 통상 표기 ‘1,2-헥산다이올’ 대신 ‘1,2-헥살다이올’로 표시되어 원문 오타인지 현행 라벨 표기인지 재대조 필요.",
+      "evidenceUrls": [
+        "https://www.isoi.co.kr/product/goods_detail?ct=108&goods_no=2353",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000115910"
       ]
     }
   ],
