@@ -11578,5 +11578,75 @@
       ],
       "note": "No new verified image. Existing Olive Young and SSG exact 250ml product routes corroborated by indexed pages, not new image candidates; earlier unresolved access/visual holds preserved."
     }
+  },
+  "photoPublicationVerification20261211_11": {
+    "checkedAt": "2026-12-11",
+    "mainObserved": "49e169b7de3872f221fb5121b9e37bb0329d392c",
+    "collectionRun": 48695263074,
+    "persistCommit": "78b47805ea39223dee0ce54894159d449c71a556",
+    "checkpointSha": "59bf962f0dead57944ace6851aca50f05bb4eb0d",
+    "metrics": {
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "collectionEligibleRows": 1363,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 251,
+      "existingPhotoUnknown": 2195,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 507
+    },
+    "publication": {
+      "addedId": "listed:136270e28249869446e032a5",
+      "productionDeployment": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "productionCommitContainsAddedId": false,
+      "productionBrowserVerified": false,
+      "reason": "Browser connector requires originating browser context; no new production deployment with photo ID observed.",
+      "pr470Mergeable": false
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:8f0fe71f510aea63f4bbb5",
+        "name": "보나쥬르 유자 비타 스킨 부스터",
+        "volume": "100ml",
+        "page": "https://bonajour.com/product/%EC%9C%A0%EC%9E%90-%EB%B9%84%ED%83%80-%EC%8A%A4%ED%82%A8-%EB%B6%80%EC%8A%A4%ED%84%B0-100ml/766/",
+        "identityEvidence": "Indexed official detail confirms 100ml and responsible seller Bonajour, product 766. Direct registered URL and robots retrieval unavailable in web reader.",
+        "imageVisualVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Verify allowed image source and actual image; do not register host based on search snippet."
+      },
+      {
+        "id": "listed:b135e67488e399b15899c03c",
+        "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+        "volume": "30ml",
+        "page": "https://www.dapharm.com/ko/brand/product/NNTMS30",
+        "identityEvidence": "Indexed manufacturer product detail confirms exact name and 30ml. Registered Fation detail and robots retrieval unavailable in web reader.",
+        "imageVisualVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Evaluate manufacturer image and access conditions before registration."
+      },
+      {
+        "id": "listed:ba4f8a54bb821b1c3a0a917d",
+        "name": "로지컬리스킨 A.C 타겟 크림 (좁쌀스팟크림)",
+        "volume": "30ml",
+        "page": "https://logicallyskin.com/product/detail.html?product_no=52",
+        "reason": "Product page and robots unavailable through web reader; no new verified image.",
+        "publicationAllowed": false,
+        "nextAction": "Seek permitted alternative; no access workaround."
+      }
+    ],
+    "diagnostic": "Fresh and retry queues both empty. collection_source still rejects explicit offer markers in registered title (876 missing-photo rows excluded; not all necessarily eligible for same-item exception). This is distinct from seller-page offer normalization. No catalog change or code change; determine exact individual product before permitting any candidate. No new photo approvals."
   }
 }
