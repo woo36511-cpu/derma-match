@@ -259,6 +259,38 @@ test('reviewed MISSHA pore foam and hyalron cream keep their cleanser IDs and re
   }
 });
 
+test('reviewed MISSHA toner and serum keep exact domestic IDs without recommendation approval', async () => {
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const qualificationListings=require('../src/utils/qualificationListings.js');
+  const formulas=require('../src/data/verifiedRoutineFormulas.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
+  const reviewed=[
+    {id:'listed:b00adf5ae2a30682015702e6',sku:'BO00112031',category:'toner',volume:'200ml',ingredientCount:48,last:'리날룰'},
+    {id:'listed:1d11ff4480bee443637721f3',sku:'BO00112473',category:'serum',volume:'50ml',ingredientCount:44,last:'향료'},
+  ];
+  for (const {id,sku,category,volume,ingredientCount,last} of reviewed) {
+    const row=retail.find(candidate=>candidate.id===id);
+    const [linked]=run([row],[],[],{[id]:sources[id]}).ready;
+    const formula=formulas[id];
+    const result=results.find(candidate=>candidate.lookupId===id);
+    assert.equal(linked.id,id);
+    assert.equal(linked.category,category);
+    assert.equal(linked.volume,volume);
+    assert.equal(sources[id].sourceProductId,sku);
+    assert.equal(formula.sourceUrl,row.listingUrl);
+    assert.equal(formula.volume,volume);
+    assert.equal(formula.ingredients.length,ingredientCount);
+    assert.equal(formula.ingredients[0],'정제수');
+    assert.equal(formula.ingredients.at(-1),last);
+    assert.equal(result.status,'hold');
+    assert.equal(result.gaps.includes('formula_identity_mismatch'),false);
+    assert.equal(result.draft,undefined);
+    assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
+  }
+});
+
 test('reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval',async()=>{
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
