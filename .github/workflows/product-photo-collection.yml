@@ -88,7 +88,19 @@ jobs:
         continue-on-error: true
         run: |
           python -m pip install playwright==1.56.0
-          python -m playwright install --with-deps chromium
+          # The hosted Ubuntu image already provides browser libraries. Avoid an unrelated apt update.
+          python -m playwright install chromium
+          # Confirm Chromium really launches, even when no product is ready for browser review.
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              page = browser.new_page()
+              page.set_content('<p>photo browser smoke test</p>')
+              assert page.locator('p').inner_text() == 'photo browser smoke test'
+              browser.close()
+          print('Chromium launch smoke test passed')
+          PY
           python scripts/product-photo-audit/verify_preview_browser.py --repo . --state "$RUNNER_TEMP/photo-collection/state.json" --effective "$RUNNER_TEMP/photo-index.json"
       - name: Dry-run the same photo publication proposal; no live writes
         run: |
