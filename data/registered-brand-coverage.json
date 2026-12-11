@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T22:48:29Z",
-  "baseCommit": "226065d976487a05b57f616a9468467b2db85604",
+  "updatedAt": "2026-12-11T23:43:41Z",
+  "baseCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "쏘내추럴",
+  "nextBrandKey": "씨널스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 260,
+    "brandsChecked": 261,
     "brandsFullyCovered": 10,
-    "newCandidates": 5,
-    "pendingPublication": 7
+    "newCandidates": 7,
+    "pendingPublication": 8
   },
   "brands": {
     "스콧해미쉬": {
@@ -61006,9 +61006,10 @@
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
           "checkedAt": "2026-12-12",
-          "registration": "open_pr_awaiting_ci",
+          "registration": "merged_main_awaiting_production",
           "pr": 835,
-          "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501"
+          "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+          "prHead": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501"
         }
       ],
       "existingCategoryCorrections": [
@@ -61019,26 +61020,257 @@
           "officialSourceProductId": "79",
           "officialUrl": "https://www.somebymi.co.kr/product/%EC%95%84%ED%95%98-%EB%B0%94%ED%95%98-%ED%8C%8C%ED%95%98-30-%EB%8D%B0%EC%9D%B4%EC%A6%88-%EB%AF%B8%EB%9D%BC%ED%81%B4-%ED%81%AC%EB%A6%BC-60g/79/category/383/display/1/",
           "pr": 835,
-          "status": "open_pr_awaiting_ci"
+          "status": "merged_main_awaiting_production",
+          "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb"
         }
       ],
       "unconfirmed": [
         "국내 판매처 독립 브랜드관 및 공개 사이트맵 전수 미확인. 공식 전제품/라인별 페이지의 조회 시점·정렬이 달라 상품 수를 전수 완료 기준으로 사용하지 않음.",
         "공식 1+1 상품 395의 레티놀 인텐스 어드밴스드 세럼 30ml 단독 판매 및 기존 액티베이팅 30ml와의 버전 동일성 미확인."
       ],
-      "nextAction": "#835의 회귀 검사와 빌드를 확인. 레티놀 30ml 국내 본품 및 독립 판매처 목록을 재대조."
+      "nextAction": "병합된 검색 등록·분류 정정을 다음 운영 배포 후 확인. 레티놀 30ml 국내 본품 및 독립 판매처 목록은 후속 대조."
+    },
+    "쏘내추럴": {
+      "brand": "쏘내추럴",
+      "aliases": [
+        "SO NATURAL",
+        "SONATURAL"
+      ],
+      "checkedAt": "2026-12-11T23:43:41Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "공식 클렌징/필링",
+          "url": "https://www.sonatural.co.kr/m/product_list.html?mcode=001&type=N&viewtype=list&xcode=015",
+          "listed": 5,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 토너/미스트",
+          "url": "https://www.sonatural.co.kr/m/product_list.html?mcode=004&type=N&viewtype=list&xcode=015",
+          "listed": 2,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 세럼/앰플",
+          "url": "https://www.sonatural.co.kr/m/product_list.html?mcode=015&type=N&viewtype=list&xcode=015",
+          "listed": 6,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 크림/아이",
+          "url": "https://www.sonatural.co.kr/m/product_list.html?mcode=005&type=N&viewtype=list&xcode=015",
+          "listed": 4,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 피부타입별 제품 사용순서",
+          "url": "https://www.sonatural.co.kr/shop/page.html?id=12",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "confirmed"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 5개 목록 마지막까지 확인. 클렌징 폼·오일은 기존 등록, 마스카라 리무버는 범위 제외, 레드 필 팅글 세럼 두 용량은 세럼으로 기존 등록 확인.",
+        "toner": "공식 2개 목록 마지막까지 확인. 살버터 글로우 토너는 기존 등록, 마이크로 낫 스킨 리셋 부스터 300ml 누락을 PR #836에 등록.",
+        "serum": "공식 6개 목록 마지막까지 확인. 앰플 샷·글로우 레이어 세럼·퍼밍 앰플·스피큘 세럼·화이트 세럼은 기존 등록. 시그니처 페이스 오일은 네 제품군 분류 적용 여부 대기.",
+        "moisturizer": "공식 4개 목록 마지막까지 확인. 아이스플랜트 워터 크림은 기존 등록, 살버터 글로우 밤 70ml 누락을 PR #836에 등록. 매직 포어 매트 크림 상품번호 2172525는 상세에서 존재하지 않는 상품으로 반환되어 등록하지 않음."
+      },
+      "candidates": [
+        {
+          "id": "listed:b74e866bdbee86ae050f00ad",
+          "brand": "쏘내추럴",
+          "brandAlias": "SO NATURAL",
+          "name": "쏘내추럴 마이크로 낫 스킨 리셋 부스터",
+          "category": "toner",
+          "volume": "300ml",
+          "sourceProductId": "2172588",
+          "listingUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172588",
+          "image": "https://www.sonatural.co.kr/shopimages/sona6769/0010090000422.jpg",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_pending_ci",
+          "pr": 836,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/836",
+          "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727"
+        },
+        {
+          "id": "listed:ecd29d15f6ff9a31ca2c4d7d",
+          "brand": "쏘내추럴",
+          "brandAlias": "SO NATURAL",
+          "name": "쏘내추럴 살버터 글로우 밤",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "2172455",
+          "listingUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172455",
+          "image": "https://www.sonatural.co.kr/shopimages/sona6769/0050060000072.jpg",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_pending_ci",
+          "pr": 836,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/836",
+          "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727"
+        }
+      ],
+      "existing": [
+        {
+          "id": "lookup:sonatural:2172417",
+          "name": "쏘내추럴 유브이 프로 톤업 선크림",
+          "category": "sunscreen",
+          "volume": null,
+          "sourceProductId": "2172417",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172417"
+        },
+        {
+          "id": "lookup:sonatural:2172454",
+          "name": "쏘내추럴 레드 필 팅글 세럼",
+          "category": "serum",
+          "volume": "11ml",
+          "sourceProductId": "2172454",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172454"
+        },
+        {
+          "id": "lookup:sonatural:2172465",
+          "name": "쏘내추럴 레드 필 화이트 세럼",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": "2172465",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172465"
+        },
+        {
+          "id": "lookup:sonatural:2172504",
+          "name": "쏘내추럴 살버터 글로우 토너",
+          "category": "toner",
+          "volume": null,
+          "sourceProductId": "2172504",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172504"
+        },
+        {
+          "id": "lookup:sonatural:2172522",
+          "name": "쏘내추럴 레드 필 스피큘 세럼",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": "2172522",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172522"
+        },
+        {
+          "id": "lookup:sonatural:2172529",
+          "name": "쏘내추럴 아이스플랜트 워터 크림",
+          "category": "moisturizer",
+          "volume": null,
+          "sourceProductId": "2172529",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172529"
+        },
+        {
+          "id": "lookup:sonatural:2172545",
+          "name": "쏘내추럴 아이스플랜트 퍼밍 앰플",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": "2172545",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172545"
+        },
+        {
+          "id": "lookup:sonatural:2172548",
+          "name": "쏘내추럴 픽스 리무버 올 데이 클렌징 오일",
+          "category": "cleanser",
+          "volume": null,
+          "sourceProductId": "2172548",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172548"
+        },
+        {
+          "id": "lookup:sonatural:2172549",
+          "name": "쏘내추럴 픽스 리무버 올 데이 클렌징 폼",
+          "category": "cleanser",
+          "volume": null,
+          "sourceProductId": "2172549",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172549"
+        },
+        {
+          "id": "lookup:sonatural:2172571",
+          "name": "쏘내추럴 살버터 글로우 레이어 세럼",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": "2172571",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172571"
+        },
+        {
+          "id": "lookup:sonatural:2172577",
+          "name": "쏘내추럴 마이크로 낫 앰플 샷",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": "2172577",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172577"
+        },
+        {
+          "id": "lookup:sonatural:404",
+          "name": "쏘내추럴 레드 필 팅글 세럼",
+          "category": "serum",
+          "volume": null,
+          "sourceProductId": "404",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=404"
+        }
+      ],
+      "unconfirmed": [
+        {
+          "sourceProductId": "139",
+          "name": "시그니처 페이스 오일",
+          "category": "classification_pending",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=139",
+          "reason": "공식 세럼/앰플 목록에 있으나 제품형이 페이스 오일이어서 현재 네 제품군 분류·검색 범위 연결을 보류."
+        },
+        {
+          "sourceProductId": "2172525",
+          "name": "매직 포어 매트 크림",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172525",
+          "reason": "공식 크림 목록에는 남아 있으나 개별 상세가 존재하지 않는 상품으로 반환. 국내 현행 판매·단종 여부를 독립 출처에서 재확인할 때까지 미등록."
+        },
+        "독립 국내 판매처 브랜드관과 공개 사이트맵 전수 미확인. 공식 분류별 마지막 목록은 확인했으나 전체 브랜드 전수 완료로 계산하지 않음."
+      ],
+      "excluded": [
+        {
+          "name": "올 데이 픽스 마스카라 리무버",
+          "reason": "아이 메이크업 리무버로 대상 세안제 범위 제외"
+        },
+        {
+          "name": "소프트 아이 살버터",
+          "reason": "아이 전용 제품으로 얼굴용 크림·보습제 신규 범위 제외"
+        }
+      ],
+      "nextAction": "#836의 전체 CI와 빌드 확인. 다음 브랜드 씨널스를 진행하며 페이스 오일 분류와 매직 포어 매트 크림의 독립 국내 판매 근거만 후속 대조."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-11T15:32:09.515Z",
+    "checkedAt": "2026-12-11T23:43:41Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-11T22:48:29Z",
-      "latestMain": "226065d976487a05b57f616a9468467b2db85604",
+      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
+      "checkedAt": "2026-12-11T23:43:41Z",
+      "latestMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
       "latestValidatedMain": "226065d976487a05b57f616a9468467b2db85604",
-      "mainWorkflowRunId": 48882784409,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "mainWorkflowRunId": 48899471957,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
       "aliasDeploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
       "latestRequestCreatedAt": "2026-12-11T18:41:24.970Z",
@@ -61052,11 +61284,13 @@
         "listed:f8dc8c56c93689d376a1b31d",
         "listed:78b0dc78f1a6568237d14a21",
         "listed:6b5f8255c59f8819fdabd388",
-        "listed:47ebe9fc4c3dd2ec5813499d"
+        "listed:47ebe9fc4c3dd2ec5813499d",
+        "listed:b22b5c20f383378c41fed991",
+        "listed:ef5e21fd986957ec9bd77006"
       ],
-      "latestMainWorkflowRunId": 48882784409,
-      "latestMainWorkflowStatus": "completed",
-      "latestMainWorkflowConclusion": "success"
+      "latestMainWorkflowRunId": 48899471957,
+      "latestMainWorkflowStatus": "in_progress",
+      "latestMainWorkflowConclusion": null
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -61814,10 +62048,22 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "mainCommit": "226065d976487a05b57f616a9468467b2db85604",
+      "checkedAt": "2026-12-11T23:43:41Z",
       "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-      "mainAheadBy": 3,
-      "status": "awaiting_six_hour_gate"
+      "latestMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+      "status": "ahead",
+      "aheadBy": 4,
+      "behindBy": 0,
+      "changedFiles": [
+        "scripts/listedFormulaBridge.test.cjs",
+        "src/data/listedFormulaSources.json",
+        "src/data/retailRoutineLookup.json",
+        "src/data/verifiedRoutineFormulas.json",
+        "src/utils/scinicDomesticLookup.test.js",
+        "src/utils/skinfoodDomesticLookup.test.js",
+        "src/utils/someByMiDomesticLookup.test.js"
+      ],
+      "deploymentRequestCreated": false
     },
     "latestVercelRequestChecked": {
       "id": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
@@ -62020,12 +62266,12 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 2,
+    "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "minimum_six_hours_since_last_production_request",
+    "pendingReason": "minimum_six_hours_since_last_production_request_and_latest_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 48691968288,
+    "mainWorkflowRunId": 48899471957,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
@@ -62040,12 +62286,22 @@
           "listed:6b5f8255c59f8819fdabd388",
           "listed:47ebe9fc4c3dd2ec5813499d"
         ]
+      },
+      {
+        "pr": 835,
+        "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501",
+        "mergeCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+        "prWorkflowRunId": 48892031943,
+        "lookupIds": [
+          "listed:b22b5c20f383378c41fed991",
+          "listed:ef5e21fd986957ec9bd77006"
+        ]
       }
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 5,
+    "mainSearchRegisteredThisRun": 1,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -62415,29 +62671,27 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "썸바이미"
+      "쏘내추럴"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
-    "newCandidates": 1,
-    "mainSearchRegistered": 0,
-    "productionSearchVerified": 2,
+    "recheckedBrands": [],
+    "newCandidates": 2,
+    "mainSearchRegistered": 1,
+    "productionSearchVerified": 0,
     "productionNewSearchVerified": 0,
     "pendingValidation": [
       {
-        "id": "listed:b22b5c20f383378c41fed991",
-        "pr": 835,
-        "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501",
-        "status": "full_ci_pending",
-        "runId": 48892031943
+        "id": "listed:b74e866bdbee86ae050f00ad",
+        "pr": 836,
+        "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727",
+        "status": "full_ci_in_progress",
+        "runId": 48900005367
       },
       {
-        "id": "listed:ef5e21fd986957ec9bd77006",
-        "pr": 835,
-        "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501",
-        "status": "classification_fix_full_ci_pending",
-        "runId": 48892031943
+        "id": "listed:ecd29d15f6ff9a31ca2c4d7d",
+        "pr": 836,
+        "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727",
+        "status": "full_ci_in_progress",
+        "runId": 48900005367
       }
     ],
     "pendingProduction": [
@@ -62634,23 +62888,37 @@
         "sourcePr": 830,
         "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
         "status": "awaiting_production_gate"
+      },
+      {
+        "id": "listed:b22b5c20f383378c41fed991",
+        "sourcePr": 835,
+        "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+        "status": "awaiting_production_gate"
+      },
+      {
+        "id": "listed:ef5e21fd986957ec9bd77006",
+        "sourcePr": 835,
+        "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+        "status": "classification_fix_awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "쏘내추럴",
+    "nextBrandKey": "씨널스",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "226065d976487a05b57f616a9468467b2db85604",
+      "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
       "count": 475,
-      "brandsChecked": 260,
+      "brandsChecked": 261,
       "brandsFullyCovered": 10
     },
     "cumulativeProgress": {
-      "checked": 260,
+      "checked": 261,
       "queue": 475,
-      "percent": 54.74
+      "percent": 54.95
     },
     "unconfirmedSources": [
-      "썸바이미 공개 사이트맵·독립 국내 판매처 브랜드관"
+      "쏘내추럴 독립 국내 판매처 브랜드관·공개 사이트맵",
+      "시그니처 페이스 오일 제품군 분류",
+      "매직 포어 매트 크림 현행 판매·단종 상태"
     ]
   },
   "formulaReviewHandoffs": [
