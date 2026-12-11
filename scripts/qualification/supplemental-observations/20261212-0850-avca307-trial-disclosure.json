@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+  "formulaBlob": "70ccfd16b3db9c8f2014d4743b8eaa29ef126a16",
+  "evidenceBlob": "c9effd2cad40bfdb78de62517a0cf6b2fc5f8544",
+  "checkedAt": "2026-12-12",
+  "status": "supplemental_only_no_approval_effect",
+  "rows": [
+    {
+      "lookupId": "lookup:avca:307",
+      "formulaHash": "18f11fd12cc5c19f97c8abb647666b2d42c362bb5e11508372d1c4f6d78a3936",
+      "name": "아브카 트루 글로우 스쿠알란 수분 장벽 속보습 크림",
+      "category": "moisturizer",
+      "volume": "120ml",
+      "canonicalUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%ED%8A%B8%EB%A3%A8-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%8A%A4%EC%BF%A0%EC%95%8C%EB%9E%80-%EC%88%98%EB%B6%84-%EC%9E%A5%EB%B2%BD-%EC%86%8D%EB%B3%B4%EC%8A%B5-%ED%81%AC%EB%A6%BC-120ml/307/",
+      "sourceUrl": "https://m.gsshop.com/prd/prd.gs?bnclick=prd-nbst2_prdNowBestB_PopularCateItemUirm&dseq=0&iid=xALtDt-XyoBCG&mseq=419578&prdid=1121459668&rank=5&svcid=pc",
+      "corroboratingUrl": "https://m.gsshop.com/prd/prd.gs?bnclick=prd-nbst2_prdNowBestY_PopularCateItemUirm&dseq=0&iid=_b5Hm4VKOWpwR&mseq=419578&prdid=1121459668&rank=7&svcid=pc",
+      "checkedAt": "2026-12-12",
+      "sourceType": "supplier_managed_retailer_trial_summary_unresolved_discrepancy",
+      "identity": "GS 1121459668, 120ml, 씨엔에프 제조, 책임판매 및 위탁판매 에이치피씨앤컴퍼니. 기존 검수 기록 35개 표시 순서 완전 일치(기존 전성분 수정 및 새 원장 저장 없음). 시험 당시 배치/처방 동일성 미확인.",
+      "newObservations": [
+        {
+          "field": "study_period_discrepancy",
+          "kind": "supplier_trial_summary",
+          "summary": "프로브엠 피부임상연구센터의 겉/속 보습 및 피지 시험 기간을 동일 상품 페이지 상단은 2023-10-30~11-28, 상세 섹션은 2025-10-30~11-28로 표시. 서로 다른 시험인지 오기인지 미확인. 2주 속보습 11%, 유분 44%는 판매 자료의 주장만 기록.",
+          "approvalEligible": false
+        },
+        {
+          "field": "hydration_result_arithmetic_check",
+          "kind": "supplier_claim_and_internal_calculation",
+          "quote": "112% 증가",
+          "displayedBefore": 87.242,
+          "displayedAfter": 178.077,
+          "displayedClaimPercent": 112,
+          "ratioOfDisplayedValuesPercent": 104.11842919694641,
+          "summary": "표시 전후 값의 단순 변화율은 약 104.1%로 표시 112%를 재현하지 못함. 개인별 변화율 평균 등 별도 산식 가능성을 배제하지 않으며 오기나 허위로 단정하지 않음. 측정 단위·표본·통계 산식·대조군·시험 원문 미확인.",
+          "approvalEligible": false
+        },
+        {
+          "field": "primary_irritation_trial_summary",
+          "kind": "supplier_trial_summary",
+          "quote": "피부 자극도 0.00",
+          "summary": "프로브엠 피부임상연구센터, 2023-11-04~06 피부첩포 일차자극 평가 결과 0.00 표기. 시험 대상·인원·척도·첩포 시간·시료 처방 동일성·원보고서 미확인. 현재 제품의 일반 내약성이나 민감 피부 안전성으로 승격 금지. 기존 향료 주의 유지.",
+          "approvalEligible": false
+        }
+      ],
+      "remaining": "공식 본사 상세/동일 시료 원보고서와 정확한 시험 연도, 보습 산식, 대상·조건·척도 확인 및 향료/기능성 개별 검토 필요. 제조사 연락처 1661-8209, 문의 대기, 발송 없음.",
+      "approvalEffect": "none"
+    }
+  ],
+  "dedup": {
+    "mainEvidenceRowAbsent": true,
+    "priorPR711": "20261208-0050-four-slots.json 기존 동일 ID 및 동일 해시의 사용법/산뜻한 마무리/미백·주름 기능성/주의 관찰 재사용, 신규 항목에서 제외. 기존 행에는 정량 시험 및 연도/산식 차이 기록 없음.",
+    "openPRCountAtSavePrecheck": 83,
+    "searchTerms": [
+      "307",
+      "스쿠알란",
+      "squalane",
+      "프로브엠",
+      "178.077",
+      "2023-10-30",
+      "1121459668"
+    ],
+    "limitation": "열린 PR 목록 확인, #711 원본 patch 확인 및 관련 검색 완료. 모든 과거 generic 독립 브랜치/열린 PR patch 전수 대조는 도구 호출 제한으로 미완료; 공유 파일 통합하지 않음."
+  },
+  "evaluation": {
+    "kind": "actual_main_evaluator_compatibility_adapter_not_native_CI",
+    "formulaRecords": 367,
+    "existingEvidenceRecords": 121,
+    "matchedEvidenceHashes": 107,
+    "orphanEvidenceRecords": 14,
+    "counts": {
+      "existing_reviewed": 22,
+      "hold": 344,
+      "excluded": 1,
+      "ready_for_integration": 0
+    },
+    "existingBasicApproved": 3,
+    "holisticQueue": {
+      "cleanser": {
+        "pending": 24,
+        "deferred": 75
+      },
+      "toner": {
+        "pending": 7,
+        "deferred": 45
+      },
+      "serum": {
+        "pending": 13,
+        "deferred": 65
+      },
+      "moisturizer": {
+        "pending": 34,
+        "deferred": 51
+      }
+    },
+    "strictGapCounts": {
+      "texture": 341,
+      "tolerabilityReview": 344,
+      "ingredient_caution_review": 134,
+      "hydration_and_finish_fit": 325,
+      "official_basic_role_unconfirmed": 261,
+      "facialUse": 290,
+      "useDirections": 244,
+      "post_rinse_comfort_unconfirmed": 103
+    },
+    "limitations": "SHA256 자체 검증 및 기존 107개 해시 일치. 원본 evaluator·listing bridge·holisticReview 모듈을 호환 어댑터에서 실행. Node 네이티브 URL, 실제 런타임 기본관리 제안기, 전체 CI는 이번 신규 브랜치에서 아직 미실행. 기존 기본관리 3개는 registry 레코드 수, 운영 수 미확인."
+  },
+  "otherRoutes": [
+    {
+      "lookupId": "lookup:vt:2312",
+      "result": "원 canonical 접근 실패, 동일 공식 번호 변형의 사용법/제형 등 확인했으나 전용 기존 독립 브랜치 발견. 신규 등록하지 않음."
+    },
+    {
+      "lookupId": "lookup:rdrd:34",
+      "result": "원 URL 접근 실패, 기존 독립 브랜치 발견; 반복 수집 제외."
+    },
+    {
+      "lookupId": "lookup:rdrd:38",
+      "result": "원 URL 접근 실패, 국내 올리브영 상세 텍스트에 사용법 미확인, 글로벌 페이지 사용법·이중층 제형 설명은 국내 현행 처방 동일성 미확인으로 승격/저장하지 않음. 다음: 동일 국내 SKU 공급사 고시/공식 포장."
+    },
+    {
+      "lookupId": "lookup:numbuzin:24",
+      "result": "기존 19개 처방과 일치하는 공식 고시 및 GS 자료는 확인했으나 기존 역할/사용법 정보 반복 등록 금지. 제형/대상 피부의 새로운 확실한 근거 미확인."
+    },
+    {
+      "lookupId": "lookup:bioderma:1301",
+      "result": "원 공식 상세 접근 성공, 제형 강도 미확인. 기존 제형/출처 충돌 관련 전용 브랜치 확인; 중복 조사 결과 신규 집계 금지."
+    }
+  ],
+  "metrics": {
+    "newSupplementalProducts": 1,
+    "newSupplementalItems": 3,
+    "newEvaluatorFacts": 0,
+    "newApprovalProposals": 0,
+    "mainApprovalsAddedByRun": 0,
+    "productionEffect": "not_verified",
+    "manufacturerRequestsSent": 0
+  }
+}
