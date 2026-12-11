@@ -1,0 +1,71 @@
+{
+  "schema": "supplemental-observation-only",
+  "checkedAt": "2026-12-11",
+  "baseSha": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
+  "records": [
+    {
+      "lookupId": "lookup:vt:2312",
+      "formulaHash": "3a82ec6d2f9ca75875ef2319dafcb8c87f1ae2c07c0a0dc1da368822082b9d5b",
+      "name": "브이티 피디알엔 베리어 클렌저",
+      "volume": "200ml",
+      "canonicalUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=583&display_group=1&product_no=2312",
+      "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=400&display_group=1&product_no=2312",
+      "supportingUrl": "https://www.vt-cosmetics.com/product/detail.html?cate_no=72&display_group=1&product_no=2312",
+      "identity": {
+        "productNo": "2312",
+        "manufacturer": "㈜에스테르",
+        "responsibleSeller": "㈜브이티코스메틱",
+        "market": "KR",
+        "volume": "200mL",
+        "orderedLabelMatch": true,
+        "matchedCount": 43,
+        "limitation": "동일 상품번호와 표시성분 순서만 확인; 농도/제조로트 동일성은 미확인"
+      },
+      "observations": [
+        {
+          "field": "facialUse",
+          "quote": "얼굴에 부드럽게 마사지하듯",
+          "kind": "manufacturer_label"
+        },
+        {
+          "field": "useDirections",
+          "quote": "충분히 거품을 낸 후",
+          "summary": "손에 덜어 거품을 만들고 얼굴을 부드럽게 세안한 뒤 미온수로 씻어냄",
+          "kind": "manufacturer_label"
+        },
+        {
+          "field": "routineFormat",
+          "summary": "물로 헹구는 거품 세안제",
+          "kind": "manufacturer_label"
+        },
+        {
+          "field": "descriptiveTexture",
+          "quote": "쫀쫀한 크림 제형",
+          "kind": "manufacturer_description"
+        },
+        {
+          "field": "precautions",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "kind": "manufacturer_label"
+        },
+        {
+          "field": "functionalDeclaration",
+          "quote": "해당없음",
+          "kind": "manufacturer_label"
+        }
+      ],
+      "status": "source_review_pending",
+      "canonicalAccess": {
+        "checkedAt": "2026-12-11",
+        "error": "web open returned Internal Error",
+        "retryWhen": "canonical page can be read directly or alternate source contract explicitly validated"
+      },
+      "unresolved": [
+        "공식 원본 URL 직접 확인",
+        "글루코노락톤·카프릴로일살리실릭애씨드 등 개별 주의 검토",
+        "세안 후 당김·잔여감, 실제 pH/내약성 및 비교 제형 등급 미확인"
+      ],
+      "notPromoted": "광고상 약산성/저자극은 시험 결과나 안전 보증으로 해석하지 않음. 승인/공유 근거/전성분 변경 없음."
+    }
+  ]
+}
