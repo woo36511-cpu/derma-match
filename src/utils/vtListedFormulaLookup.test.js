@@ -48,13 +48,14 @@ test.each([
   ["listed:fb6b5441dc58f8d59e7654be", "lookup:vt:1415", "toner", "200ml", 27, true],
   ["listed:9b218edd9dd18b87c656084e", "lookup:vt:1825", "toner", "250ml", 26, true],
   ["listed:cae67a67a71e6af10da626bb", "lookup:vt:1843", "moisturizer", "50ml", 61, true],
+  ["listed:837ae91def8ff1054e80365a", "lookup:vt:1031", "serum", "15ml", 59, false],
 ])("reuses reviewed domestic catalog formula for listed VT promotion %s without changing its experience ID", (id, formulaLookupId, category, volume, ingredientCount, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, formulaLookupId, category, volume, listingOnly: true, formulaVerified: false });
   expect(product.experienceLookupId).toBeUndefined();
   expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  const formula = readOfficialFormula(null, product, Date.parse("2026-12-11T00:00:00Z"));
+  const formula = readOfficialFormula(null, product, Date.parse("2026-12-11T03:00:00Z"));
   expect(formula).toMatchObject({ category, volume, hydrationSignal });
   expect(formula.ingredients).toHaveLength(ingredientCount);
   expect(readOfficialFormula(null, { ...product, volume: "999ml" }, Date.parse("2026-12-11T00:00:00Z"))).toBeNull();
@@ -63,7 +64,6 @@ test.each([
 });
 
 test.each([
-  ["listed:837ae91def8ff1054e80365a", "15ml"],
   ["listed:2779877fadfe95df22580931", "15ml"],
   ["listed:c5cf5aa908dfd2bf055fafdf", "30ml"],
   ["listed:35f933401911aa3610f156cb", "30ml"],
