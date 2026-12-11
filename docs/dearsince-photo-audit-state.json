@@ -11850,5 +11850,102 @@
       "newMainMappingsByThisRun": 0
     },
     "limitations": "Actual browser unavailable (originating browser context required). Main stage_thumbnail_batch.py still requires same source page for alternate candidate, while pilot branch permits unrestricted direct-reviewed alternate; no verified newly affected case in this run. No code changes, deployment, merge or duplicate collection. Last scheduled run and recovery dispatch distinguished. No additional source access permission inferred."
+  },
+  "photoPublicationVerification20261211_14": {
+    "checkedAt": "2026-12-11",
+    "mainObserved": "a0d4067ab188b796018dc20866d870726c7b857c",
+    "collectionRun": 48717759610,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48633896859,
+    "checkpointSha": "17b35d3ce735008eb98deacf656dffa79f2d669b",
+    "persistCommitShort": "13224738",
+    "metrics": {
+      "effectiveRows": 8559,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 273,
+      "existingPhotoUnknown": 2213,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 507
+    },
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolved": 2,
+      "mainPhotoMapMatches": 0,
+      "lanbellePriorDecoded": 7,
+      "lanbellePriorExplicitRestrictions": 7,
+      "previousHashesPreserved": true
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:4ec8185f4e88bfc343c8adaf",
+        "name": "랑벨 밀크씨슬 포어 캡슐 앰플",
+        "volume": "30ml",
+        "page": "https://zigzag.kr/catalog/products/162071758",
+        "sourceType": "retailer",
+        "image": "https://cf.product-image.s.zigzag.kr/original/d/2025/5/23/36057_202505231016570683_28483.jpeg?format=webp&height=400&quality=80&width=400",
+        "directImageReviewed": true,
+        "visualEvidence": "Opened exact linked product image, rendered: purple translucent dropper bottle with white cap and lavender Lanbelle carton; printed 30ml / 1.01 fl oz on carton, milk thistle pore capsule ampoule; no person or added advertisement. Product detail identifies exact 30ml and Lanbelle as responsible seller. This is a new alternate reference URL, not a repeated download of prior official image. Same branded packaging visible; independent asset rights not established.",
+        "rightsStatus": "prior_permission_needed",
+        "rightsPolicyUrl": "https://official.zigzag.kr/terms/user/service.html",
+        "rightsPolicy": "Retrieved legacy platform user terms Art 12(4), commercial copying/distribution requires prior consent; seller terms Art 44 at https://zigzag.kr/terms/seller/service.html reserve seller IP and grant platform-specific rights, not third-party permission. Current successor terms not fully verified. Original official image also carries existing prior-permission restriction. Treat alternate reference as not publication-approved; do not rehost.",
+        "robotsStatus": "unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find a permitted replacement from a genuinely reusable source or direct photo. Do not infer a license from retailer listing."
+      },
+      {
+        "id": "listed:adc28dc8705d3b82e908889b",
+        "name": "랑벨 밀크씨슬 포어 PHA 토너",
+        "volume": "200ml",
+        "page": "https://zigzag.kr/catalog/products/162071257",
+        "sourceType": "retailer",
+        "identityEvidence": "Indexed title and 200ml disclosure match; direct page retrieval unavailable. No image reviewed.",
+        "directImageReviewed": false,
+        "robotsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Seek other allowed source without retrying blocked access."
+      },
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "page": "https://m.ssg.com/item/itemView.ssg?itemId=1000636798009",
+        "identityEvidence": "Previously located SSG offer reviewed in more detail: title and 250ml match but product detail explicitly advertises expiry 2025-01-12; not a reliable current packaging reference. Official catalog shows other volumes (150/200ml); do not substitute them.",
+        "publicationAllowed": false,
+        "nextAction": "Seek current exact 250ml photo; do not reuse stale SSG offer."
+      }
+    ],
+    "publication": {
+      "addedId": "listed:136270e28249869446e032a5",
+      "productionDeployment": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "productionCommitContainsAddedId": false,
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false
+    },
+    "changes": {
+      "newReferenceImages": 1,
+      "newCollectionCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0
+    },
+    "limitations": "Latest collect/persist successful; zero fresh candidates or retries, no actual new publication. Browser connector requires originating browser context; no operating screen validation. Latest main differs from run snapshot, counts belong to actual completed export. No code, ID, schedule, gate, merge or deployment changes."
   }
 }
