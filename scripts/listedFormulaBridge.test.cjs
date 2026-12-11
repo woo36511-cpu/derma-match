@@ -47,6 +47,38 @@ test('an explicit reviewed catalog formula alias resolves only the exact source 
     assert.equal(held.ready.length,0);
   }
 });
+test('an explicit reviewed listed formula alias reuses only the exact domestic source page, category, and volume',()=>{
+  const targetId='listed:99eefd5f35e5bc35eae3180f', id='listed:c5cf5aa908dfd2bf055fafdf';
+  const target=retail.find(row=>row.id===targetId), p=retail.find(row=>row.id===id);
+  const result=run([target,p],[],[],{[targetId]:sources[targetId],[id]:sources[id]});
+  assert.deepEqual(result.rows.map(row=>row.status),['ready','ready']);
+  assert.equal(result.ready.find(row=>row.id===id).formulaLookupId,targetId);
+  for(const changed of [
+    {...sources[id],officialUrl:'https://example.com/product/1/'},
+    {...sources[id],volume:'999ml'},
+    {...sources[id],category:'toner'},
+    {...sources[id],formulaLookupId:id},
+  ]){
+    const held=run([target,p],[],[],{[targetId]:sources[targetId],[id]:changed});
+    assert.notEqual(held.rows.find(row=>row.id===id).status,'ready');
+    assert.equal(held.ready.some(row=>row.id===id),false);
+  }
+});
+test('listed formula aliases fail closed when their target is missing, chained, or not exact',()=>{
+  const targetId='listed:99eefd5f35e5bc35eae3180f', id='listed:c5cf5aa908dfd2bf055fafdf';
+  const target=retail.find(row=>row.id===targetId), p=retail.find(row=>row.id===id);
+  for(const targetSource of [
+    undefined,
+    {...sources[targetId],formulaLookupId:'listed:358a24bbf3af56c08945b869'},
+    {...sources[targetId],volume:'999ml'},
+  ]){
+    const registry={[id]:sources[id]};
+    if(targetSource)registry[targetId]=targetSource;
+    const held=run([target,p],[],[],registry);
+    assert.notEqual(held.rows.find(row=>row.id===id).status,'ready');
+    assert.equal(held.ready.some(row=>row.id===id),false);
+  }
+});
 test('reviewed rdrd set and singles reuse only the matching 30ml domestic serum formulas',()=>{
   const ids=[
     'listed:3a01fb4d194fe341814b911a',
