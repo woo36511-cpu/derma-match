@@ -29491,13 +29491,14 @@
       "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205870",
       "market": "KR",
       "checkedAt": "2026-12-11T23:49:39.104Z",
-      "status": "unverified_rinse_off_category_and_current_declaration_pending",
+      "status": "unverified_rinse_off_category_and_declaration_conflict",
       "publication": "blocked_unpublished",
-      "reason": "국내 공식 판매처 GS의 맥스플러스 55매 옵션은 물로 헹구도록 명시하나 검색 ID는 toner로 등록됨. 과거 동일 옵션의 성분표 14개를 직접 읽었지만 최신 조회에서 그 성분표 문단이 확인되지 않아 180g 현행 포장 표시와 분류를 함께 재검수. 단위 55매도 현재 게시 스키마 미지원.",
+      "reason": "더비코 국내 공식 판매 상세의 맥스플러스 55매/180g에서 제품 본문과 상품정보고시를 직접 읽음. 양쪽 모두 14개이나 정제수 순서와 에틸헥실글리세린 표기가 상충. 동일 제품의 헹굼 지시와 검색 toner 분류도 충돌함.",
       "evidenceUrls": [
         "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205870",
         "https://m.gsshop.com/prd/prd.gs?prdid=1100159162",
-        "https://m.gsshop.com/prd/prd.gs?bnclick=main-r70_rbst70_LowestCateBestItems&iid=-zgR1rgE2zNwX&mseq=421819-82&prdid=1100159162&rank=82&sectSeq=1661637"
+        "https://m.gsshop.com/prd/prd.gs?bnclick=main-r70_rbst70_LowestCateBestItems&iid=-zgR1rgE2zNwX&mseq=421819-82&prdid=1100159162&rank=82&sectSeq=1661637",
+        "https://m.gsshop.com/prd/prd.gs?bnclick=main-r70_rbst70_LowestCateBestItems&iid=vhPVK5cUYfADf&mseq=421819-94&prdid=1099570472&rank=94&sectSeq=1719571"
       ],
       "observedPriorDeclaration": {
         "ingredients": [
@@ -29526,7 +29527,45 @@
         "recipient": "등록 브랜드 전수 대조",
         "preserveLookupId": true
       },
-      "nextAction": "국내 55매 180g 현행 실물 라벨 또는 책임판매업자 고시 확인. 검색 분류는 같은 ID로 교정 인계."
+      "nextAction": "더비코의 55매/180g 현재 국내 포장 뒷면으로 정확한 성분명과 순서를 확인. 동일 ID의 씻어내는 세안제 분류는 등록 브랜드 작업에 인계됨.",
+      "domesticDeclarationConflict": {
+        "checkedAt": "2026-12-11T23:54:44.128Z",
+        "productNetWeight": "180g",
+        "productSheetCount": 55,
+        "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?bnclick=main-r70_rbst70_LowestCateBestItems&iid=vhPVK5cUYfADf&mseq=421819-94&prdid=1099570472&rank=94&sectSeq=1719571",
+        "productNotice": [
+          "정제수",
+          "살리실릭애씨드",
+          "암모늄라우릴설페이트",
+          "소듐하이드록사이드",
+          "암모늄자일렌설포네이트",
+          "페녹시에탄올",
+          "시트릭애씨드",
+          "글리세린",
+          "에틸핵글리세린",
+          "멘톨",
+          "향료",
+          "시메티콘",
+          "테트라소듐이디티에이",
+          "헥실신남알"
+        ],
+        "body": [
+          "살리실릭애씨드",
+          "암모늄라우릴설페이트",
+          "소듐하이드록사이드",
+          "암모늄자일렌설포네이트",
+          "페녹시에탄올",
+          "시트릭애씨드",
+          "글리세린",
+          "에틸헥실글리세린",
+          "멘톨",
+          "향료",
+          "시메티콘",
+          "테트라소듐이디티에이",
+          "헥실신남알",
+          "정제수"
+        ]
+      }
     },
     {
       "id": "listed:cbdc75a4bd530e98e53f91ec",
@@ -29576,12 +29615,12 @@
     ],
     "verifiedLedgerOnlyLookupIds": [],
     "unconfirmedReasons": {
-      "rinse_off_category_and_current_declaration_pending": 1,
       "official_full_formula_unavailable": 1,
       "domestic_declaration_conflict": 1,
       "product_identity_conflict": 1,
       "official_declaration_typo": 1,
-      "prior_declaration_unparseable": 1
+      "prior_declaration_unparseable": 1,
+      "rinse_off_category_and_declaration_conflict": 1
     },
     "remainingPending": 8144,
     "actualMerge": false,
@@ -35656,7 +35695,8 @@
         "excluded": 13,
         "identity_overlap_needs_review": 9
       },
-      "retailWithExplicitSheetCount": 44
+      "retailWithExplicitSheetCount": 44,
+      "searchableListedWithExplicitSheetCount": 44
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
