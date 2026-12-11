@@ -12,7 +12,6 @@ test('real retail rows preserve IDs; all rows enter inventory',()=>{
   const r=run(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])]);
   const expectedIdentityHolds=new Set([
     'listed:689eb65cb531bb63d20c3bdb',
-    'listed:246431013004ed71df61826f',
   ]);
   assert.equal(r.rows.length,retail.length);
   for(const p of seed){
