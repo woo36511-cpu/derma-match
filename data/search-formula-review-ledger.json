@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:10:00.000Z",
-  "catalogCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
+  "updatedAt": "2026-12-11T01:53:39.645Z",
+  "catalogCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
   "previousVerifiedFormulaRecords": 396,
-  "lastCheckedLookupId": "listed:246431013004ed71df61826f",
+  "lastCheckedLookupId": "listed:35f933401911aa3610f156cb",
   "nextLookupIds": [
-    "listed:3c1151c5175161045d57dc4e",
-    "listed:02270303e77f5d286d175eb8",
-    "listed:2c233831df28e5aa5b7cb203",
-    "listed:837ae91def8ff1054e80365a",
-    "listed:35f933401911aa3610f156cb"
+    "listed:2779877fadfe95df22580931",
+    "listed:c5cf5aa908dfd2bf055fafdf",
+    "listed:d0621abb9545ae3cd4829758",
+    "listed:689eb65cb531bb63d20c3bdb",
+    "listed:c9d362e014700a38e8060556"
   ],
   "deferredLookupIds": [
     {
@@ -968,20 +968,20 @@
     {
       "id": "listed:3c1151c5175161045d57dc4e",
       "status": "unverified_current_domestic_version",
-      "reason": "올리브영 10ml SKU 직접 확인. 공식 770은 10ml 동일 처방 연결 미확인, 전문은 제3자 색인만 존재.",
-      "nextAction": "국내 10ml 공식 고시 또는 한글 라벨 확보."
+      "reason": "올리브영 10ml SKU 확인. 기존 공식 30ml 검수 처방과 제3자에 색인된 10ml 성분 배열은 일치하나, 올리브영 10ml 고시 전문 또는 책임판매업자 10ml 문서를 직접 확인하지 못함.",
+      "nextAction": "국내 A000000232477 10ml의 원문 고시 또는 한글 라벨을 확보해 30ml와 대조."
     },
     {
       "id": "listed:02270303e77f5d286d175eb8",
       "status": "unverified_identity_overlap",
-      "reason": "본품 50ml와 증정 2종 확인. 검수 완료 단품과 기획 본품 동일성 미확인.",
-      "nextAction": "기획 본품의 GTIN, 라벨을 단품과 대조."
+      "reason": "올리브영 기획 페이지에서 50ml 본품과 증정 2종 확인. VT 공식 769 단품 전성분은 공개되어 있으나, 기획 SKU 본품의 GTIN 또는 한글 라벨은 미확인.",
+      "nextAction": "기획 SKU의 50ml 본품 고시 또는 GTIN·한글 라벨을 공식 769와 대조."
     },
     {
       "id": "listed:2c233831df28e5aa5b7cb203",
       "status": "unverified_full_formula_and_current_version_pending",
-      "reason": "100ml 국내 단품 확인. 제3자 색인 또는 다른 기획 SKU만 전문 노출.",
-      "nextAction": "동일 100ml 단품의 공식 고시나 라벨 확보."
+      "reason": "VT 공식 1656은 국내 100mL 분사형의 전체 고시를 제공. 올리브영 A000000227093은 100ml 미스트 단품까지 확인했으나 직접 공개 페이지에 처방 전문·제조사·GTIN이 표시되지 않아 해당 단품의 처방 버전 연결은 보류.",
+      "nextAction": "올리브영 100ml 단품의 상품정보 제공고시 또는 한글 포장 뒷면으로 공식 1656과 대조."
     },
     {
       "id": "listed:2df5c7a507d64811f976bb4",
@@ -1018,6 +1018,12 @@
       "status": "exact_volume_needs_review",
       "reason": "국내 32개입 확인. 신세계 고시는 0.35g×32, 신라면세점은 0.4g×32 표기.",
       "nextAction": "국내 수입사 라벨에서 올리브영 SKU의 실제 중량과 처방 대조."
+    },
+    {
+      "id": "listed:35f933401911aa3610f156cb",
+      "status": "unverified_identity_overlap",
+      "reason": "올리브영 30ml 2개 기획에 별도 리들샷 증정품이 있음. 기존 검수 단품과 VT 공식 1038 고시는 확보되어 있으나, 별도 판매처 30ml 고시에서 산양삼추출물 순서가 달라 기획 본품 처방을 기존 단품과 동일 처리할 수 없음.",
+      "nextAction": "A000000232213 더블 기획의 두 본품 라벨 또는 공식 고시에서 리들샷 증정품의 고시와 분리하여 대조."
     }
   ],
   "records": [
@@ -25125,8 +25131,8 @@
       "nextAction": "카버코리아 또는 국내 공식 판매처의 원문 텍스트 고시, 또는 판독 가능한 150ml 포장 뒷면 확보.",
       "latestSourceCrosscheck": {
         "status": "still_unconfirmed",
-        "checkedAt": "2026-12-10T10:44:00.000Z",
-        "observation": "SSG의 150ml 공개 고시가 컬리와 같은 코카미도프로필베타인·하이드록시데실유비퀴논을 표기하지만 GS 색인과 다름. 현행 쿠팡 본품 포장 라벨 또는 책임판매자 고시 필요.",
+        "checkedAt": "2026-12-11T01:53:39.645Z",
+        "observation": "기존 인계 ID·국내 150ml를 최신 검색 입력에 대조. 기존 GS와 신세계몰 고시의 표기 불일치가 공개 색인에서 계속 확인되며, 동일 쿠팡 단품의 현행 라벨 또는 책임판매업자 원문은 확보되지 않음. 원인과 영향 범위는 기존 기록과 동일.",
         "evidenceUrls": [
           "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000899765882&salestrNo=6005&siteNo=6004",
           "https://www.kurly.com/goods/1000517033",
@@ -26323,15 +26329,15 @@
       "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232477",
       "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232477",
       "market": "KR",
-      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "checkedAt": "2026-12-11T01:53:39.645Z",
       "status": "unverified_current_domestic_version",
       "publication": "ledger_only_unconfirmed",
       "evidenceUrls": [
         "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232477",
-        "https://m.vt-cosmetics.com/product/detail.html?cate_no=399&display_group=1&product_no=770"
+        "https://vt-cosmetics.com/product/%EB%A6%AC%EB%93%A4%EC%83%B7-300-30ml/1937/"
       ],
-      "reason": "올리브영 10ml SKU 직접 확인. 공식 770은 10ml 동일 처방 연결 미확인, 전문은 제3자 색인만 존재.",
-      "nextAction": "국내 10ml 공식 고시 또는 한글 라벨 확보."
+      "reason": "올리브영 10ml SKU 확인. 기존 공식 30ml 검수 처방과 제3자에 색인된 10ml 성분 배열은 일치하나, 올리브영 10ml 고시 전문 또는 책임판매업자 10ml 문서를 직접 확인하지 못함.",
+      "nextAction": "국내 A000000232477 10ml의 원문 고시 또는 한글 라벨을 확보해 30ml와 대조."
     },
     {
       "id": "listed:02270303e77f5d286d175eb8",
@@ -26343,14 +26349,15 @@
       "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480",
       "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480",
       "market": "KR",
-      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "checkedAt": "2026-12-11T01:53:39.645Z",
       "status": "unverified_identity_overlap",
       "publication": "ledger_only_unconfirmed",
       "evidenceUrls": [
-        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480"
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229480",
+        "https://vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=769"
       ],
-      "reason": "본품 50ml와 증정 2종 확인. 검수 완료 단품과 기획 본품 동일성 미확인.",
-      "nextAction": "기획 본품의 GTIN, 라벨을 단품과 대조."
+      "reason": "올리브영 기획 페이지에서 50ml 본품과 증정 2종 확인. VT 공식 769 단품 전성분은 공개되어 있으나, 기획 SKU 본품의 GTIN 또는 한글 라벨은 미확인.",
+      "nextAction": "기획 SKU의 50ml 본품 고시 또는 GTIN·한글 라벨을 공식 769와 대조."
     },
     {
       "id": "listed:2c233831df28e5aa5b7cb203",
@@ -26362,14 +26369,15 @@
       "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093",
       "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093",
       "market": "KR",
-      "checkedAt": "2026-12-10T11:54:42.000Z",
+      "checkedAt": "2026-12-11T01:53:39.645Z",
       "status": "unverified_full_formula_and_current_version_pending",
       "publication": "ledger_only_unconfirmed",
       "evidenceUrls": [
-        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093"
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227093",
+        "https://vt-cosmetics.com/product/detail.html?cate_no=62&display_group=1&product_no=1656"
       ],
-      "reason": "100ml 국내 단품 확인. 제3자 색인 또는 다른 기획 SKU만 전문 노출.",
-      "nextAction": "동일 100ml 단품의 공식 고시나 라벨 확보."
+      "reason": "VT 공식 1656은 국내 100mL 분사형의 전체 고시를 제공. 올리브영 A000000227093은 100ml 미스트 단품까지 확인했으나 직접 공개 페이지에 처방 전문·제조사·GTIN이 표시되지 않아 해당 단품의 처방 버전 연결은 보류.",
+      "nextAction": "올리브영 100ml 단품의 상품정보 제공고시 또는 한글 포장 뒷면으로 공식 1656과 대조."
     },
     {
       "id": "listed:2df5c7a507d64811f976bb4",
@@ -27411,104 +27419,237 @@
       "version": "국내 공식몰 현행 전성분·용량과 올리브영 상품 ID를 직접 대조한 동일 제품",
       "publication": "pr_807_merged",
       "mergeCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e"
+    },
+    {
+      "id": "listed:35f933401911aa3610f156cb",
+      "name": "[물먹광채] VT 피디알엔 에센스 100 30ml 더블 기획",
+      "brand": "VT",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "A000000232213",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232213",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232213",
+      "market": "KR",
+      "checkedAt": "2026-12-11T01:53:39.645Z",
+      "status": "unverified_identity_overlap",
+      "publication": "ledger_only_unconfirmed",
+      "reason": "올리브영 30ml 2개 기획에 별도 리들샷 증정품이 있음. 기존 검수 단품과 VT 공식 1038 고시는 확보되어 있으나, 별도 판매처 30ml 고시에서 산양삼추출물 순서가 달라 기획 본품 처방을 기존 단품과 동일 처리할 수 없음.",
+      "nextAction": "A000000232213 더블 기획의 두 본품 라벨 또는 공식 고시에서 리들샷 증정품의 고시와 분리하여 대조.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232213",
+        "https://www.vt-cosmetics.com/product/detail.html?cate_no=1&display_group=7&product_no=1038",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000642975158"
+      ]
+    },
+    {
+      "id": "listed:837ae91def8ff1054e80365a",
+      "name": "[모공스팟케어] VT 리들샷 1000 에센스 15ml",
+      "brand": "VT",
+      "category": "serum",
+      "volume": "15ml",
+      "sourceProductId": "A000000199981",
+      "officialProductId": "1031",
+      "formulaLookupId": "lookup:vt:1031",
+      "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=0&product_no=1031",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199981",
+      "market": "KR",
+      "checkedAt": "2026-12-11T01:51:20.857Z",
+      "ingredients": [
+        "정제수",
+        "메틸프로판다이올",
+        "프로판다이올",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "부틸렌글라이콜",
+        "글리세린",
+        "펜타에리스리틸테트라에틸헥사노에이트",
+        "시어버터",
+        "실리카",
+        "나이아신아마이드",
+        "마카다미아씨오일",
+        "세테아릴알코올",
+        "폴리글리세릴-3메틸글루코오스다이스테아레이트",
+        "1,2-헥산다이올",
+        "팔미틱애씨드",
+        "C12-16알코올",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "스테아릭애씨드",
+        "소듐아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "하이드로제네이티드레시틴",
+        "폴리아이소부텐",
+        "세테아릴글루코사이드",
+        "에틸헥실글리세린",
+        "카프릴릴글라이콜",
+        "아데노신",
+        "병풀추출물",
+        "카프릴릴/카프릴글루코사이드",
+        "솔비탄올리에이트",
+        "다이소듐이디티에이",
+        "토코페릴아세테이트",
+        "소듐하이알루로네이트",
+        "금",
+        "하이드롤라이즈드엘라스틴",
+        "홍삼추출물",
+        "글라이신",
+        "세린",
+        "글루타믹애씨드",
+        "프로폴리스추출물",
+        "수용성프로테오글리칸",
+        "아스파틱애씨드",
+        "류신",
+        "아시아티코사이드",
+        "알라닌",
+        "라이신",
+        "알지닌",
+        "타이로신",
+        "페닐알라닌",
+        "마데카소사이드",
+        "마데카식애씨드",
+        "아시아틱애씨드",
+        "트레오닌",
+        "프롤린",
+        "발린",
+        "아이소류신",
+        "세라마이드엔피",
+        "히스티딘",
+        "메티오닌",
+        "시스테인",
+        "글라이코스핑고리피드"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrls": [
+        "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=0&product_no=1031",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=1000001000100140001&goodsNo=A000000199981&trackingCd=Result_6"
+      ],
+      "version": "국내 15ml 리들샷 1000 에센스, VT 공식 1031 및 올리브영 A000000199981",
+      "status": "verified_domestic_formula_pending_ci",
+      "publication": "pr_809_pending_ci",
+      "pr": 809,
+      "head": "024b72c05e5c3895fb43419297a9a30caeca8bbe"
     }
   ],
   "counts": {
-    "searchEligible": 8470,
+    "searchEligible": 8479,
     "verifiedInMain": 399,
-    "pendingInMain": 8071,
+    "pendingInMain": 8080,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
+  "catalogCountCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
   "lastBatch": {
-    "newVerified": 3,
+    "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
-    "newBridgeConfirmedPendingPublication": 0,
-    "reused": 5,
-    "unverified": 0,
+    "newBridgeConfirmedPendingPublication": 1,
+    "reused": 0,
+    "unverified": 4,
     "lookupIds": [
-      "listed:74647280012c65f2af601587",
-      "listed:65a53468442fb98b5d1aeecf",
-      "listed:0e6593235f02663c6ea8cf24",
-      "listed:32bb036b7e8fad2679d6277f",
-      "listed:da915d1f1cb47bee93fb1c4b",
-      "listed:3e83fc85c61860aaa591f949",
-      "listed:5bc394a7fc70dd3b9c7b6dbb",
-      "listed:246431013004ed71df61826f"
-    ],
-    "unconfirmedLookupIds": [],
-    "unconfirmedReasons": {},
-    "nextLookupIds": [
       "listed:3c1151c5175161045d57dc4e",
       "listed:02270303e77f5d286d175eb8",
       "listed:2c233831df28e5aa5b7cb203",
       "listed:837ae91def8ff1054e80365a",
       "listed:35f933401911aa3610f156cb"
     ],
-    "remainingPending": 8071,
-    "actualMerge": true,
-    "mergedThisBatch": 3,
-    "bridgeNetIncreaseInMain": 3,
-    "publication": "pr_807_merged_full_ci_and_readonly_replay_success",
+    "unconfirmedLookupIds": [
+      "listed:3c1151c5175161045d57dc4e",
+      "listed:02270303e77f5d286d175eb8",
+      "listed:2c233831df28e5aa5b7cb203",
+      "listed:35f933401911aa3610f156cb"
+    ],
+    "unconfirmedReasons": {
+      "listed:3c1151c5175161045d57dc4e": "올리브영 10ml SKU 확인. 기존 공식 30ml 검수 처방과 제3자에 색인된 10ml 성분 배열은 일치하나, 올리브영 10ml 고시 전문 또는 책임판매업자 10ml 문서를 직접 확인하지 못함.",
+      "listed:02270303e77f5d286d175eb8": "올리브영 기획 페이지에서 50ml 본품과 증정 2종 확인. VT 공식 769 단품 전성분은 공개되어 있으나, 기획 SKU 본품의 GTIN 또는 한글 라벨은 미확인.",
+      "listed:2c233831df28e5aa5b7cb203": "VT 공식 1656은 국내 100mL 분사형의 전체 고시를 제공. 올리브영 A000000227093은 100ml 미스트 단품까지 확인했으나 직접 공개 페이지에 처방 전문·제조사·GTIN이 표시되지 않아 해당 단품의 처방 버전 연결은 보류.",
+      "listed:35f933401911aa3610f156cb": "올리브영 30ml 2개 기획에 별도 리들샷 증정품이 있음. 기존 검수 단품과 VT 공식 1038 고시는 확보되어 있으나, 별도 판매처 30ml 고시에서 산양삼추출물 순서가 달라 기획 본품 처방을 기존 단품과 동일 처리할 수 없음."
+    },
+    "recheckedHandoffIds": [
+      "listed:5ac4eed8de92c29b2be05ef4"
+    ],
+    "nextLookupIds": [
+      "listed:2779877fadfe95df22580931",
+      "listed:c5cf5aa908dfd2bf055fafdf",
+      "listed:d0621abb9545ae3cd4829758",
+      "listed:689eb65cb531bb63d20c3bdb",
+      "listed:c9d362e014700a38e8060556"
+    ],
+    "remainingPending": 8080,
+    "actualMerge": false,
+    "mergedThisBatch": 0,
+    "bridgeNetIncreaseInMain": 0,
+    "publication": "pr_809_pending_full_ci_and_replay",
     "prUrls": [
-      "https://github.com/woo36511-cpu/derma-match/pull/807"
+      "https://github.com/woo36511-cpu/derma-match/pull/809"
     ],
     "userActionRequired": false,
     "ci": {
-      "checkedAt": "2026-12-11T01:10:00.000Z",
-      "status": "merged_full_ci_and_readonly_replay_success",
-      "mergeCommit": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
-      "prHead": "e73aec567f9f907a8833dc0b9590e204289ce34b",
-      "regressionRunId": 48686305176,
-      "readOnlyReplayRunId": 48686305227
+      "checkedAt": "2026-12-11T01:53:39.645Z",
+      "head": "024b72c05e5c3895fb43419297a9a30caeca8bbe",
+      "workflowRuns": [
+        {
+          "id": 48693622435,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622535,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622699,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622403,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48693622635,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48693622447,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622750,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622418,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     },
     "bridgeDiagnostic": {
-      "retailRows": 4183,
-      "readyAfterPr": 71,
-      "officialSourceNeedsReview": 890,
-      "exactVolumeNeedsReview": 3199,
-      "identityOverlap": 10,
-      "excluded": 13
+      "official_source_needs_review": 899,
+      "exact_volume_needs_review": 3199,
+      "ready": 71,
+      "identity_overlap_needs_review": 10,
+      "excluded": 13,
+      "retailRows": 4192,
+      "readyAfterPr": 72
     },
-    "reusedLookupIds": [
-      "listed:74647280012c65f2af601587",
-      "listed:65a53468442fb98b5d1aeecf",
-      "listed:0e6593235f02663c6ea8cf24",
-      "listed:32bb036b7e8fad2679d6277f",
-      "listed:da915d1f1cb47bee93fb1c4b"
-    ],
     "newlyConfirmedLookupIds": [
-      "listed:3e83fc85c61860aaa591f949",
-      "listed:5bc394a7fc70dd3b9c7b6dbb",
-      "listed:246431013004ed71df61826f"
+      "listed:837ae91def8ff1054e80365a"
     ],
-    "recheckPendingIds": [],
-    "sourceSummary": {
-      "officialDomesticProductsConfirmed": 3,
-      "listedRecordsPublished": 3,
-      "existingMainRecordsReused": 5,
-      "officialIngredientCounts": {
-        "lookup:vt:1937": 43,
-        "lookup:vt:771": 60,
-        "lookup:vt:1418": 40
-      },
-      "checkedAt": "2026-12-11T01:10:00.000Z"
-    },
-    "queueCorrection": {
-      "staleLookupIds": [
-        "listed:74647280012c65f2af601587",
-        "listed:65a53468442fb98b5d1aeecf",
-        "listed:0e6593235f02663c6ea8cf24",
-        "listed:32bb036b7e8fad2679d6277f",
-        "listed:da915d1f1cb47bee93fb1c4b"
-      ],
-      "cause": "이전 원장 갱신이 verifiedRoutineFormulas 전체 키를 제외하지 않아 이미 main에 검수된 ID 5개를 다시 nextLookupIds로 기록함",
-      "resolution": "기존 main 추가 커밋과 제품 ID를 대조해 재사용 처리하고 다음 대기열에서 제거",
-      "newlyObservedFormulaIssue": false
-    }
+    "reusedLookupIds": [],
+    "officialFormulaLookupId": "lookup:vt:1031",
+    "priorVerifiedFormulaValuesPreserved": 348
   },
   "mergeCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-  "countMethod": "최신 main 실제 검색 인덱스를 성인 얼굴 5개 분류로 제한하고 클렌징밤·증정품·샘플·사은품을 제목으로 제외. 기존 기본 검수 또는 앱에서 유효한 전성분 조회를 완료로 집계. 검색 등록 #804와 rdrd 전성분 연결 #806 병합분을 포함. #786 범위 변경 이전 총계와 직접 비교 불가.",
+  "countMethod": "직전 실제 검색 인덱스 집계를 최신 main과 대조. #808의 순수 추가 9건(세안제 1·토너 1·세럼 5·보습제 2)을 성인 얼굴용 범위 필터와 대조해 반영. 기존 전성분 파일 및 연결 원본은 같은 상태. #809 신규 검수는 CI 대기로 main 집계에 미포함.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -32949,24 +33090,24 @@
   "lastRecheckedLookupId": "listed:da915d1f1cb47bee93fb1c4b",
   "countByCategory": {
     "cleanser": {
-      "searchEligible": 1792,
+      "searchEligible": 1793,
       "verifiedInMain": 109,
-      "pendingInMain": 1683
+      "pendingInMain": 1684
     },
     "toner": {
-      "searchEligible": 1469,
+      "searchEligible": 1470,
       "verifiedInMain": 59,
-      "pendingInMain": 1410
+      "pendingInMain": 1411
     },
     "serum": {
-      "searchEligible": 2467,
+      "searchEligible": 2472,
       "verifiedInMain": 95,
-      "pendingInMain": 2372
+      "pendingInMain": 2377
     },
     "moisturizer": {
-      "searchEligible": 2324,
+      "searchEligible": 2326,
       "verifiedInMain": 113,
-      "pendingInMain": 2211
+      "pendingInMain": 2213
     },
     "sunscreen": {
       "searchEligible": 418,
@@ -32981,21 +33122,21 @@
     "status": "replacement_merged_original_closed",
     "idRangeValidation": "20_to_24_digit_supported",
     "latestRetailIdAudit": {
-      "retailUniqueIds": 4183,
+      "retailUniqueIds": 4192,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
         "23": 16,
-        "24": 4104
+        "24": 4113
       },
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
-      "description": "연결 준비 68, 정확 용량 재확인 3,199, 출처 재확인 892, 동일품 중복 대조 11, 범위 제외 13.",
-      "mainCommit": "02a60f70f150fa984d35f2454ce4dd238880d3b0",
-      "exactDirectListedFormulasInMain": 61,
+      "description": "연결 준비 71, 정확 용량 재확인 3199, 출처 재확인 899, 동일품 중복 대조 10, 범위 제외 13.",
+      "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+      "exactDirectListedFormulasInMain": 64,
       "experienceFrontendRule": "listed 20~24 hex",
-      "readOnlyReplayRunId": 48677288498
+      "readOnlyReplayRunId": null
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
@@ -33401,50 +33542,127 @@
       },
       "handedOffToRegisteredBrandAutomation": true,
       "productionDeploymentRequested": false
+    },
+    {
+      "pr": 809,
+      "status": "pending_full_ci_and_read_only_replay",
+      "head": "024b72c05e5c3895fb43419297a9a30caeca8bbe",
+      "baseCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+      "verifiedLookupIds": [
+        "listed:837ae91def8ff1054e80365a"
+      ],
+      "workflowRuns": [
+        {
+          "id": 48693622435,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622535,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622699,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622403,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48693622635,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48693622447,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622750,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48693622418,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "productionDeploymentRequested": false
     }
   ],
   "newSearchIntake": {
-    "catalogCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-    "pr": 804,
-    "latestPr": 804,
+    "catalogCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+    "pr": 808,
+    "latestPr": 808,
     "lookupIds": [
-      "listed:9189b05727a022e0fef622b3",
-      "listed:56327f2799cd73e527367b1f",
-      "listed:6c4537001c2e0ad2917bf8fb",
-      "listed:817cc9c751cdc8ead650f96b",
-      "listed:3821c95b9194e1cd4e8642bc",
-      "listed:9f1c45cbbe49ffcb62284284"
+      "listed:d35ea13358253d1471bcd168",
+      "listed:6455e409bb0fe2aad1cb42d2",
+      "listed:55edbb44aef5620aee1876f3",
+      "listed:0d0b92688f4182a5c28d4d42",
+      "listed:ceb945010e18b7330efa2540",
+      "listed:dafd6bdf01f9d9ae7df16de9",
+      "listed:d33821a07b38a820744c94f6",
+      "listed:51eb386dd3ba26da204170bd",
+      "listed:08758904381c756bdd0d4133"
     ],
     "status": "queued_for_formula_review",
     "previousIntake": {
-      "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-      "pr": 790,
-      "latestPr": 790,
+      "catalogCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+      "pr": 804,
+      "latestPr": 804,
       "lookupIds": [
-        "listed:2df5c7a507d64811f976bb4",
-        "listed:c3e1a5db48d605d22f78a44",
-        "listed:c3aba2c9cfa37c3378d2d7a",
-        "listed:2f5be49bd00d7ac477a2dfd",
-        "listed:530c9e2ae832512c0d279ec",
-        "listed:90bd389c39ce70c7547b964",
-        "listed:59e0a6a89ff4707b2944f0b"
+        "listed:9189b05727a022e0fef622b3",
+        "listed:56327f2799cd73e527367b1f",
+        "listed:6c4537001c2e0ad2917bf8fb",
+        "listed:817cc9c751cdc8ead650f96b",
+        "listed:3821c95b9194e1cd4e8642bc",
+        "listed:9f1c45cbbe49ffcb62284284"
       ],
-      "status": "first_pass_reviewed",
+      "status": "queued_for_formula_review",
       "previousIntake": {
-        "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+        "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+        "pr": 790,
+        "latestPr": 790,
         "lookupIds": [
-          "listed:8372030c388d8aefecf0422e",
-          "listed:def0cbeeec675ad8d5b06b00",
-          "listed:5420aa9f3486858ba26abe32",
-          "listed:241df81493bf9b7ee4428d88",
-          "listed:8a4b55cbeb9694da751c5e80",
-          "listed:e540f0ccfa44f39aef918f80",
-          "listed:f2911f03a10ff39c403c2dd8",
-          "listed:0cb9cde55bff44fc78e1b5c3"
+          "listed:2df5c7a507d64811f976bb4",
+          "listed:c3e1a5db48d605d22f78a44",
+          "listed:c3aba2c9cfa37c3378d2d7a",
+          "listed:2f5be49bd00d7ac477a2dfd",
+          "listed:530c9e2ae832512c0d279ec",
+          "listed:90bd389c39ce70c7547b964",
+          "listed:59e0a6a89ff4707b2944f0b"
         ],
-        "pr": 761,
-        "status": "queued_for_formula_review",
-        "latestPr": 761
+        "status": "first_pass_reviewed",
+        "previousIntake": {
+          "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+          "lookupIds": [
+            "listed:8372030c388d8aefecf0422e",
+            "listed:def0cbeeec675ad8d5b06b00",
+            "listed:5420aa9f3486858ba26abe32",
+            "listed:241df81493bf9b7ee4428d88",
+            "listed:8a4b55cbeb9694da751c5e80",
+            "listed:e540f0ccfa44f39aef918f80",
+            "listed:f2911f03a10ff39c403c2dd8",
+            "listed:0cb9cde55bff44fc78e1b5c3"
+          ],
+          "pr": 761,
+          "status": "queued_for_formula_review",
+          "latestPr": 761
+        }
       }
     }
   },
