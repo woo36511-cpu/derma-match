@@ -230,6 +230,35 @@ test('current MISSHA Artemisia formula enters qualification while the conflictin
   assert.equal(approvals.some(candidate=>candidate.lookupId===vitaCId),false);
 });
 
+test('reviewed MISSHA pore foam and hyalron cream keep their cleanser IDs and recommendation holds', async () => {
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const qualificationListings=require('../src/utils/qualificationListings.js');
+  const formulas=require('../src/data/verifiedRoutineFormulas.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
+  const reviewed=[
+    {id:'listed:67fdeea95371d0950a408c5f',sku:'BO00113960',volume:'120ml',ingredientCount:52},
+    {id:'listed:d69f5a018b3e5df5fa9a1ea4',sku:'BO00081725',volume:'200ml',ingredientCount:37},
+  ];
+  for (const {id,sku,volume,ingredientCount} of reviewed) {
+    const row=retail.find(candidate=>candidate.id===id);
+    const [linked]=run([row],[],[],{[id]:sources[id]}).ready;
+    const formula=formulas[id];
+    const result=results.find(candidate=>candidate.lookupId===id);
+    assert.equal(linked.id,id);
+    assert.equal(linked.category,'cleanser');
+    assert.equal(linked.volume,volume);
+    assert.equal(sources[id].sourceProductId,sku);
+    assert.equal(formula.sourceUrl,row.listingUrl);
+    assert.equal(formula.volume,volume);
+    assert.equal(formula.ingredients.length,ingredientCount);
+    assert.equal(result.status,'hold');
+    assert.equal(result.gaps.includes('formula_identity_mismatch'),false);
+    assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
+  }
+});
+
 test('reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval',async()=>{
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
