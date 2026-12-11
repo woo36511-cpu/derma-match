@@ -26,6 +26,7 @@ test.each(productsById)("keeps SKINFOOD product %s in the confirmed search categ
 test.each([
   ["listed:9189b05727a022e0fef622b3", 34, "정제수", "향료"],
   ["listed:6c4537001c2e0ad2917bf8fb", 32, "정제수", "리날룰"],
+  ["listed:9f1c45cbbe49ffcb62284284", 35, "정제수", "헥실신남알"],
 ])("publishes only the exact reviewed SKINFOOD formula %s", (id, ingredientCount, firstIngredient, lastIngredient) => {
   const product = getRoutineLookupProduct(id);
   const formula = readOfficialFormula(null, product);
@@ -45,7 +46,6 @@ test.each([
   "listed:56327f2799cd73e527367b1f",
   "listed:817cc9c751cdc8ead650f96b",
   "listed:3821c95b9194e1cd4e8642bc",
-  "listed:9f1c45cbbe49ffcb62284284",
 ])("keeps unreviewed SKINFOOD formula %s unpublished", id => {
   expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
