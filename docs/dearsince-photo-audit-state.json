@@ -12999,5 +12999,72 @@
     ],
     "bottleneck": "Actual run had no fresh or retry-eligible rows despite 3543 source gaps. Discovery plan of 11 repeats known reference-only/rights-restricted paths; these are not new candidates. New evidence only in reference ledger, no publication flags changed. Prior source discovery rows need independently permitted alternatives. No new confirmed user action required.",
     "nextAction": "Prioritize already decoded candidates with unverified (not explicitly restricted) sources for direct review; expand permitted alternative paths, preserve prior records. No duplicate run."
+  },
+  "photoPublicationVerification20261212_04": {
+    "checkedAt": "2026-12-12 04시 KST 회차",
+    "mainObserved": "ce3d641971de05165ef8ed7ba83a4d59945ad521",
+    "collectionRun": 48843163057,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48763220173,
+    "persistCommit": "ec8d5d3a6742e912f5865e1e02910bd09060c79c",
+    "checkpointBlob": "8e539fb9bb08969f29575abc714aa886c255b543",
+    "metrics": {
+      "effectiveRows": 8577,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceDiscoveryPlanRows": 11,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "rawReviewRequired": 379,
+      "technicalHold": 142,
+      "stagedCandidateCount": 409,
+      "unreviewedCandidates": 356,
+      "readyCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 288,
+        "unknown": 2375
+      },
+      "mainPhotoMappings": 508,
+      "newDirectVisualReviews": 1
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true
+    },
+    "records": {
+      "listed:ba4f8a54bb821b1c3a0a917d": {
+        "name": "로지컬리스킨 A.C 타겟 크림 (좁쌀스팟크림)",
+        "volume": "30ml",
+        "officialSku": "52",
+        "page": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC-30ml/52/",
+        "image": "https://logicallyskin.com/web/product/small/202603/d966976de069bf441b0d8683d401c858.jpg",
+        "sourceType": "official_reference_only",
+        "directImageReviewed": true,
+        "visualEvidence": "Opened exact linked image. White tube labelled Logically, Skin / A.C TARGET CREAM / 30 ml; no person, separate promotional text or other product; plain white background. Product page identifies same title and volume, SKU 52; matches source discovery row in completed collection run. URL not previously recorded in ledger.",
+        "rightsStatus": "explicit_prior_permission_required_for_this_source",
+        "rightsEvidence": "https://logicallyskin.com/member/agreement.html Article 22(2), prohibits commercial or third-party reuse of mall-owned material without prior consent.",
+        "robotsStatus": "unverified_for_collector",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable exact product photo; preserve direct visual reference, do not recollect unchanged image."
+      }
+    },
+    "duplicateExcluded": [
+      "더하르나이 하이줄렌 크림 80ml: image 7e16381b77e045e98339a94ff827c5b9 already recorded in 20261208_16 and 20261210_21; source image shows 5 sachets, no new candidate. PR465 unresolved source metadata matches prior record; no new binary retrieval."
+    ],
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr673Merged": true,
+      "productionBrowserVerified": false,
+      "productionMapCurrentComparison": "not reverified in this run"
+    },
+    "limitations": "Latest main changed since last effective export; latest effective count not independently rerun. No fresh/retry queue. Scheduled run last observed 2026-12-11 19:23 KST, workflow enabled; manual runs succeed. No code changes or separate deployments."
   }
 }
