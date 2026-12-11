@@ -124,6 +124,31 @@ test('reviewed rdrd set and singles reuse only the matching 95g domestic toner f
 test('duplicate and unsafe sources fail closed',()=>{const p=seed[0];assert.equal(run([p],[],[],{...sources,'listed:aaaaaaaaaaaaaaaaaaaaaaaa':sources[p.id]}).ready.length,0);assert.equal(run([p],[],[],{[p.id]:{...sources[p.id],officialUrl:'http://example.com'}}).ready.length,0);});
 test('repeat is deterministic without input mutation',()=>{const before=JSON.stringify(seed);assert.deepEqual(run(),run());assert.equal(JSON.stringify(seed),before);});
 
+test('Sidmool 77426 connects the domestic 250ml formula without recommendation approval', async () => {
+  const id = 'listed:1ab798e8eac04f618ec91e17';
+  const listing = retail.find(row => row.id === id);
+  const source = sources[id];
+  const formulas = require('../src/data/verifiedRoutineFormulas.json');
+  const approvals = require('../src/data/catalogRecommendationApprovals.json');
+  const qualificationListings = require('../src/utils/qualificationListings.js');
+  const { evaluateBatch } = await import('./qualification/evaluate.mjs');
+  const bridged = run([listing], [], [], { [id]: source }).ready[0];
+  assert.equal(bridged.id, id);
+  assert.equal(bridged.listingUrl, listing.listingUrl);
+  assert.equal(source.sourceProductId, '77426');
+  assert.equal(formulas[id].sourceUrl, bridged.officialUrl);
+  assert.equal(formulas[id].volume, '250ml');
+  assert.equal(formulas[id].ingredients.length, 16);
+  assert.equal(formulas[id].ingredients[8], '카프릴로일살리실릭애씨드(1,000ppm)');
+  const listings = qualificationListings(base, expansion, retail, sources);
+  const result = evaluateBatch({ listings, formulas, approvals, scopeCheck })
+    .find(row => row.lookupId === id);
+  assert.ok(result?.formulaHash);
+  assert.equal(result.status, 'hold');
+  assert.equal(result.gaps.includes('formula_identity_mismatch'), false);
+  assert.equal(approvals.some(row => row.lookupId === id), false);
+});
+
 test('historical variable-length listed IDs remain in the review inventory',()=>{
   for(const length of [20,21,22,24]){
     const id='listed:'+ 'a'.repeat(length), p={...seed[0],id};
