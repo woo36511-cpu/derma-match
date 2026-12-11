@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:48:30Z",
+  "updatedAt": "2026-12-11T14:53:14Z",
   "catalogCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
   "previousVerifiedFormulaRecords": 419,
   "lastCheckedLookupId": "listed:8aca351193c771355c6a4d89",
@@ -1203,11 +1203,11 @@
       "category": "cleanser",
       "volume": "200ml",
       "sku": "A000000207641",
-      "sourceUrl": "https://m.funchreward.com/product/%EB%B9%84%EC%98%A4%ED%85%80-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%93%9C-200ml/1011/category/1/display/7/",
-      "checkedAt": "2026-12-11T14:48:30Z",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207641",
+      "checkedAt": "2026-12-11T14:53:14Z",
       "status": "verified_pending_ci_and_merge",
-      "reason": "국내 판매 상세는 확인했으나 공개 상품 고시에서 어드밴스드 200ml의 전체 전성분을 판독하지 못했다. 비오투름 공식 FAQ가 구형과 업그레이드 상품을 구분하므로 다른 버전 처방을 승계하지 않는다.",
-      "nextAction": "같은 국내 판매 버전의 포장 뒷면 전체 또는 책임판매업자 고시 확보",
+      "reason": "올리브영 국내 상품정보 제공고시에서 200ml, BIOTURM/㈜마이엘클로버, 전체 전성분 20개를 동일 SKU A000000207641로 직접 확인했다. 검수 변경은 PR #826 CI 및 읽기 전용 게시 재현 완료 전까지 병합 보류.",
+      "nextAction": "PR #826 최신 head의 전체 CI와 읽기 전용 게시 재현 성공 확인",
       "versionEvidenceUrl": "https://bioturm.co.kr/article/qa/6/5728/",
       "brand": "비오텀",
       "brandAlias": "BIOTURM",
@@ -1239,13 +1239,12 @@
       ],
       "hydrationSignal": false,
       "evidenceUrls": [
-        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207641",
-        "https://m.funchreward.com/product/%EB%B9%84%EC%98%A4%ED%85%80-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%93%9C-200ml/1011/category/1/display/7/"
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207641"
       ],
-      "version": "국내 올리브영 SKU A000000207641 200ml와 BIOTURM/㈜마이엘클로버 고시의 동일 어드밴스드 본품을 연결. 국내 판매처 전체 고시의 표기·순서를 원문대로 보존.",
-      "publication": "pr_826_ci_in_progress",
+      "version": "국내 올리브영 SKU A000000207641 200ml 상품정보 고시의 제조업자 BIOTURM·책임판매업자 ㈜마이엘클로버 및 전성분 표기·순서를 원문대로 보존.",
+      "publication": "pr_826_ci_restarted_after_source_upgrade",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/826",
-      "prHead": "c6018af62721939e6fcea09e5cf8d2e236d0e2e4"
+      "prHead": "211d3d6d8a4f63d88cafb75745fadb4deb88036c"
     },
     {
       "id": "lookup:roundlab:130",
@@ -28572,7 +28571,7 @@
     "mergedThisBatch": 0,
     "bridgeNetIncreaseInMain": 0,
     "bridgeCandidateIncrease": 1,
-    "publication": "pr_826_ci_in_progress",
+    "publication": "pr_826_ci_restarted_after_source_upgrade",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/826"
     ],
@@ -28584,7 +28583,7 @@
       "identity_overlap_needs_review": 9,
       "retailRows": 4206
     },
-    "notes": "비오텀 어드밴스드 200ml 1건의 국내 SKU·책임판매업자·전체 고시를 연결한 PR #826을 작성. 라운드랩 약콩 판테놀 클렌징 오일은 국내 공식 본품과 외부 전성분은 확인했으나 국내 공식/허용 판매처 원문 연결이 부족해 기존 보류 유지. 운영 배포는 수행하지 않음."
+    "notes": "비오텀 어드밴스드 200ml 1건은 올리브영 국내 상품정보 고시에서 SKU·용량·BIOTURM/㈜마이엘클로버·전체 전성분 20개를 직접 확인해 PR #826 근거를 강화했다. 대형 JSON 전송 중 잘림을 원본 blob 일치 검증으로 자체 복구했고 새 CI를 시작했다. 라운드랩 약콩 판테놀 클렌징 오일은 국내 공식/허용 판매처 원문 연결 부족으로 기존 보류 유지. 운영 배포는 수행하지 않음."
   },
   "mergeCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
   "countMethod": "앱 검색 인덱스와 전성분 판정 직접 계산 결과를 병합 SHA의 카탈로그에 대조. 시드물 1건을 main 확인으로 반영. 미샤 충돌 보류 1건은 기존 활성 레코드가 남아 있어 429건에 포함.",
@@ -33984,8 +33983,8 @@
   },
   "pendingPublication": {
     "pr": 826,
-    "status": "open_mergeable_ci_in_progress",
-    "head": "c6018af62721939e6fcea09e5cf8d2e236d0e2e4",
+    "status": "open_mergeable_ci_restarted_after_source_upgrade",
+    "head": "211d3d6d8a4f63d88cafb75745fadb4deb88036c",
     "baseCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
     "verifiedLookupIds": [
       "listed:8aca351193c771355c6a4d89"
@@ -33996,20 +33995,7 @@
       "searchAndScopeRegression": "20_of_20_passed",
       "build": "success"
     },
-    "workflowRuns": [
-      {
-        "id": 48806280824,
-        "name": "Product and app regression checks",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48806280467,
-        "name": "Formula publication replay (read only)",
-        "status": "in_progress",
-        "conclusion": null
-      }
-    ],
+    "workflowRuns": [],
     "productionDeploymentRequested": false,
     "previousPendingPublication": {
       "pr": 813,
