@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:42:11.392Z",
+  "updatedAt": "2026-12-11T19:42:50.598Z",
   "baseCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
   "queue": [
     {
@@ -61110,7 +61110,10 @@
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
-    "productionBatchVerified": 181,
+    "productionBatchVerified": [
+      "listed:d58c9e24114dace5a8714ea0",
+      "listed:e2466f5caec94654f89b46ac"
+    ],
     "productionLedgerRowsMarked": 94,
     "productionDeploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
     "latestProductionRequest": {
@@ -61720,9 +61723,10 @@
     "lastProductionRequestCheckAt": "2026-12-10T10:49:37.000Z",
     "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
-      "commit": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
-      "runId": 48023026215,
-      "status": "in_progress"
+      "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
+      "runId": 48860549007,
+      "status": "in_progress",
+      "conclusion": null
     },
     "latestVerifiedMainCandidate": {
       "sha": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
@@ -62587,11 +62591,13 @@
       "volume": "30ml",
       "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323696",
       "observedAt": "2026-12-11T19:42:11.392Z",
-      "observation": "전성분 검수 원장과 대조한 기존 제품 식별 문제. 공식몰 모바일 목록은 세럼 30ml를 표시하지만 대체 번호 10322163의 상세는 블랙슈가 엔자임 파우더 워시 65g, 검색 색인에서 세럼으로 표시된 738 상세는 별도 파우더 워시로 확인. 원래 10323696은 이번 공개 조회에서 상세 확인 불가. 저장 ID를 유지하고 현재 공식 목록에서 직접 확인 가능한 단품 고정 URL을 확보할 때까지 상품번호·전성분 연결 보류.",
+      "observation": "전성분 검수 원장과 대조한 기존 제품 식별 문제. 공식몰 모바일 목록은 세럼 30ml를 표시하지만 대체 번호 10322163의 상세는 블랙슈가 엔자임 파우더 워시 65g, 검색 색인에서 세럼으로 표시된 738 상세는 별도 파우더 워시로 확인. 원래 10323696은 이번 공개 조회에서 상세 확인 불가. 저장 ID를 유지하고 현재 공식 목록에서 직접 확인 가능한 단품 고정 URL을 확보할 때까지 상품번호·전성분 연결 보류. 추가 후보 677은 감자 수딩 패드, 1796은 로열허니 에센스로 열려 대체 번호로 제외.",
       "evidenceUrls": [
         "https://www.theskinfood.com/m/main.html?mcode=001&scode=007&type=N",
         "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322163",
-        "https://www.theskinfood.com/shop/shopdetail.html?GfDT=Z2d3Vg%3D%3D&branduid=738&current_category=036001&mcode=001&scode=003&search=&sort=regdate&type=Y&xcode=036"
+        "https://www.theskinfood.com/shop/shopdetail.html?GfDT=Z2d3Vg%3D%3D&branduid=738&current_category=036001&mcode=001&scode=003&search=&sort=regdate&type=Y&xcode=036",
+        "https://www.theskinfood.com/m/product.html?GfDT=a213UA%3D%3D&branduid=677&mcode=001&scode=&search=&special=20&xcode=005",
+        "https://www.theskinfood.com/shop/shopdetail.html?GfDT=bmx4W11F&branduid=1796&current_category=036001&mcode=001&scode=008&search=&sort=regdate&type=Y&xcode=036"
       ],
       "reviewLedger": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/search-formula-review/data/search-formula-review-ledger.json"
     }
