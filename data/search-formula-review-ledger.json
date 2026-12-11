@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T13:43:48Z",
-  "catalogCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
+  "updatedAt": "2026-12-11T13:59:07Z",
+  "catalogCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
   "previousVerifiedFormulaRecords": 419,
-  "lastCheckedLookupId": "listed:1ab798e8eac04f618ec91e17",
+  "lastCheckedLookupId": "listed:b00adf5ae2a30682015702e6",
   "nextLookupIds": [
-    "listed:1ab798e8eac04f618ec91e17",
+    "listed:b00adf5ae2a30682015702e6",
     "lookup:skin1004:378",
     "listed:59ad305f882c7c2e06d7acdf",
     "listed:67348133bb9363f6b5811037",
@@ -4235,7 +4235,16 @@
       "status": "unverified_evidence_pending",
       "publication": "ledger_only",
       "reason": "국내 공식 고시의 ‘글리세릴스테아레이트시트레이트아데노신’ 표기에 구분자가 빠짐. 다른 판매 페이지는 수출용 또는 포장 처방 동일성이 연결되지 않음.",
-      "nextAction": "국내 95ml 리뉴얼 단품의 뒷면 라벨 또는 책임판매업자 정정 고시에서 두 성분의 구분과 전체 성분 순서를 대조."
+      "nextAction": "국내 95ml 리뉴얼 단품의 뒷면 라벨 또는 책임판매업자 정정 고시에서 두 성분의 구분과 전체 성분 순서를 대조.",
+      "latestRecheck": {
+        "checkedAt": "2026-12-11T13:59:07Z",
+        "mainCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
+        "officialEvidenceUrl": "https://skin1004korea.com/web/upload/NNEditor/20251017/251013_EC9DB8ED8590EC8B9CEBB88C20EC95B0ED948C2895ml2920EC8381EC84B8ED8E98EC9DB4ECA78020EBA6ACEB89B4EC96BC_KOR2028629.jpg",
+        "evidenceImageSha256": "3ee723f18e47cb704a7e1d9ff640d7c6a15c1fbf4f126deae966b216109a1125",
+        "alternateDisclosure": "https://item.gmarket.co.kr/Item?goodsCode=4822145441",
+        "result": "existing_hold_retained",
+        "reason": "현행 SKU 378 상세의 고시 이미지 해시가 기존과 동일하며 글리세릴스테아레이트시트레이트와 아데노신 사이 구분자 누락이 지속됨. G마켓 95ml 고시는 카프릴릭/카프릭트라이글리세라이드가 없고 나이아신아마이드와 초기 성분 순서가 달라 현행 동일 처방을 입증하지 못함."
+      }
     },
     {
       "id": "lookup:skin1004:419",
@@ -28165,7 +28174,33 @@
       "version": "국내 200ml 에이블샵 BO00112031 본품의 전체 전성분 고시를 제품명·용량·국내 책임판매업자 기준으로 대조",
       "status": "verified_merged_main",
       "publication": "pr_821_merged_full_ci_and_read_only_replay_success",
-      "mergeCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
+      "mergeCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
+      "latestRecheck": {
+        "checkedAt": "2026-12-11T13:59:07Z",
+        "mainCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
+        "status": "conflicting_current_disclosures_pending_domestic_label",
+        "beforeLookupId": "listed:b00adf5ae2a30682015702e6",
+        "afterLookupId": "listed:b00adf5ae2a30682015702e6",
+        "previousEvidenceCount": 48,
+        "currentStructuredDisclosureCount": 50,
+        "structuredOnly": [
+          "백미꽃추출물",
+          "접시꽃추출물",
+          "퀸즈랜드넛오일",
+          "C12-14알케스-12",
+          "베타-글루칸",
+          "토코페롤"
+        ],
+        "storedOnly": [
+          "미네랄워터",
+          "마카다미아씨오일",
+          "C12-14파레스-12",
+          "글루코오스"
+        ],
+        "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+        "alternateDisclosure": "https://m.gsshop.com/prd/prd.gs?prdid=92626455",
+        "nextAction": "국내 SKU BO00112031의 현행 출고 포장 뒷면 또는 책임판매업자 정정 고시로 처방 버전과 순서를 확인. 기존 원본을 보존하고 다른 고시의 성분을 임의 통합하지 않음."
+      }
     },
     {
       "id": "listed:1d11ff4480bee443637721f3",
@@ -28465,65 +28500,54 @@
         "https://www.sidmool.com/shop/shopdetail.html?branduid=77426",
         "https://www.sidmool.com/m/product.html?GfDT=bmd3UQ%3D%3D&branduid=77426&mcode=001&scode=&xcode=022"
       ],
-      "status": "verified_pending_publication",
-      "publication": "pr_824_open_ci_pending",
+      "status": "verified_merged_main",
+      "publication": "pr_824_merged_full_ci_success_read_only_replay_success",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/824",
-      "prHead": "48bedbf489b5bbbe2069420012dc452dfabac5e2"
+      "prHead": "48bedbf489b5bbbe2069420012dc452dfabac5e2",
+      "mergeCommit": "df712f4a61e8532c0471147805443e5d65bcec95"
     }
   ],
   "counts": {
     "searchEligible": 8571,
-    "verifiedInMain": 428,
-    "pendingInMain": 8143,
+    "verifiedInMain": 429,
+    "pendingInMain": 8142,
     "verifiedLedgerOnly": 3
   },
-  "catalogCountCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
+  "catalogCountCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
   "lastBatch": {
-    "newVerified": 1,
+    "newVerified": 0,
     "newVerifiedLedgerOnly": 0,
     "reused": 0,
-    "unverified": 1,
-    "recheckedHandoffIds": [
-      "listed:02276781b6462d5b42c21a33"
-    ],
+    "unverified": 2,
     "lookupIds": [
-      "listed:1ab798e8eac04f618ec91e17",
-      "listed:02276781b6462d5b42c21a33"
+      "lookup:skin1004:378",
+      "listed:b00adf5ae2a30682015702e6"
     ],
-    "newlyConfirmedLookupIds": [
-      "listed:1ab798e8eac04f618ec91e17"
-    ],
+    "newlyConfirmedLookupIds": [],
     "unconfirmedReasons": {
-      "domestic_vs_duty_free_declarations_differ": 1
+      "official_label_delimiter_and_retailer_version_mismatch": 1,
+      "conflicting_current_disclosures": 1
     },
-    "remainingPending": 8143,
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "bridgeNetIncreaseInMain": 0,
-    "publication": "open_ci_and_read_only_replay_pending",
+    "remainingPending": 8142,
+    "actualMerge": true,
+    "mergedThisBatch": 1,
+    "bridgeNetIncreaseInMain": 1,
+    "publication": "pr_824_merged_post_merge_ci_pending",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/824"
     ],
     "bridgeDiagnostic": {
-      "official_source_needs_review": 907,
+      "official_source_needs_review": 906,
       "exact_volume_needs_review": 3200,
-      "ready": 77,
+      "ready": 78,
       "excluded": 13,
       "identity_overlap_needs_review": 9,
       "retailRows": 4206
     },
-    "stableIdsBeforeAfter": {
-      "listed:1ab798e8eac04f618ec91e17": "listed:1ab798e8eac04f618ec91e17"
-    },
-    "ci": {
-      "head": "48bedbf489b5bbbe2069420012dc452dfabac5e2",
-      "regressionRunId": 48794721064,
-      "readOnlyReplayRunId": 48794721067
-    },
-    "notes": "이전 #822의 main 회귀 실행 성공 확인. 제로이드 325는 기존 #378이 열려 있어 중복 제출 보류. 시드물 PR에 한하여 연결 준비 +1 예상."
+    "notes": "시드물은 이전 회차 근거 확인 1건을 병합. 보류 원인과 미샤 활성 데이터 보존을 별도로 기록. 운영 배포는 담당 작업에 인계."
   },
   "mergeCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
-  "countMethod": "main 0071424a 검색 인덱스의 5개 제품군과 실제 화면 전성분 판정(기본 검수 표시, 직접 및 명시된 별칭, 국내 출처·용량·90일 검증)을 대조. PR 후보 1건은 main 수에서 제외.",
+  "countMethod": "앱 검색 인덱스와 전성분 판정 직접 계산 결과를 병합 SHA의 카탈로그에 대조. 시드물 1건을 main 확인으로 반영. 미샤 충돌 보류 1건은 기존 활성 레코드가 남아 있어 429건에 포함.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -33840,6 +33864,82 @@
           "nextAction": "29CM 원래 고시 이미지 또는 올리브영 동일 SKU의 국내 라벨 재확인."
         }
       ]
+    },
+    "misshaBO00112031CurrentDisclosureConflict": {
+      "checkedAt": "2026-12-11T13:59:07Z",
+      "issue": "existing_formula_archived_on_unparseable_review_with_conflicting_public_declarations",
+      "lookupId": "listed:b00adf5ae2a30682015702e6",
+      "comparedPrevious": {
+        "pr": 822,
+        "head": "ee67e9b0d625705025d8426aff5d20e71f3ff3a2",
+        "runId": 48776662946,
+        "snapshotRunId": 48762493127,
+        "before": 358,
+        "after": 280,
+        "removed": 81,
+        "lookupIdPresentAfter": true
+      },
+      "comparedCurrent": {
+        "pr": 824,
+        "head": "48bedbf489b5bbbe2069420012dc452dfabac5e2",
+        "runId": 48794721067,
+        "snapshotRunId": 48791306523,
+        "before": 359,
+        "after": 280,
+        "removed": 82,
+        "lookupIdPresentAfter": false
+      },
+      "newlyArchivedLookupIds": [
+        "listed:b00adf5ae2a30682015702e6"
+      ],
+      "previousAlreadyArchivedCount": 81,
+      "diagnostic": {
+        "id": "listed:b00adf5ae2a30682015702e6",
+        "changed": [],
+        "discontinued": false,
+        "market": "KR",
+        "reviewStatus": "full_formula_or_identity_unconfirmed",
+        "reviewAttemptedAt": "2026-12-11T12:01:14.104Z",
+        "savedCheckedAt": "2026-12-11T10:19:24.000Z",
+        "reviewIdentityMatched": true,
+        "formulaChanged": false,
+        "failureReason": "identity_fields_missing_or_unparseable",
+        "declarationState": "unparseable",
+        "safetyReason": null
+      },
+      "actualMain": {
+        "commit": "df712f4a61e8532c0471147805443e5d65bcec95",
+        "lookupId": "listed:b00adf5ae2a30682015702e6",
+        "retained": true,
+        "ingredientCount": 48
+      },
+      "currentDisclosure": {
+        "checkedAt": "2026-12-11T13:59:07Z",
+        "mainCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
+        "status": "conflicting_current_disclosures_pending_domestic_label",
+        "beforeLookupId": "listed:b00adf5ae2a30682015702e6",
+        "afterLookupId": "listed:b00adf5ae2a30682015702e6",
+        "previousEvidenceCount": 48,
+        "currentStructuredDisclosureCount": 50,
+        "structuredOnly": [
+          "백미꽃추출물",
+          "접시꽃추출물",
+          "퀸즈랜드넛오일",
+          "C12-14알케스-12",
+          "베타-글루칸",
+          "토코페롤"
+        ],
+        "storedOnly": [
+          "미네랄워터",
+          "마카다미아씨오일",
+          "C12-14파레스-12",
+          "글루코오스"
+        ],
+        "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+        "alternateDisclosure": "https://m.gsshop.com/prd/prd.gs?prdid=92626455",
+        "nextAction": "국내 SKU BO00112031의 현행 출고 포장 뒷면 또는 책임판매업자 정정 고시로 처방 버전과 순서를 확인. 기존 원본을 보존하고 다른 고시의 성분을 임의 통합하지 않음."
+      },
+      "notificationReason": "동일 파서 증상이나 이 제품 ID의 새 재현 이관 및 현행 국내 두 고시의 내용 차이가 확인됨."
     }
   },
   "pendingPublication": {
@@ -33934,8 +34034,8 @@
   "countByCategory": {
     "cleanser": {
       "searchEligible": 1859,
-      "verifiedInMain": 116,
-      "pendingInMain": 1743
+      "verifiedInMain": 117,
+      "pendingInMain": 1742
     },
     "toner": {
       "searchEligible": 1477,
@@ -34923,6 +35023,37 @@
       "mainWorkflowRunId": 48784886798,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success"
+    },
+    {
+      "pr": 824,
+      "head": "48bedbf489b5bbbe2069420012dc452dfabac5e2",
+      "baseCommit": "145472ba74313b0ab5d1e8207a39c323ab494850",
+      "mergeCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
+      "checkedAt": "2026-12-11T13:59:07Z",
+      "status": "merged_full_ci_success_read_only_replay_success",
+      "verifiedLookupIds": [
+        "listed:1ab798e8eac04f618ec91e17"
+      ],
+      "regressionRunId": 48794721064,
+      "readOnlyReplayRunId": 48794721067,
+      "mainWorkflowRunId": 48797173443,
+      "mainWorkflowStatus": "in_progress",
+      "activeFormulaComparison": {
+        "added": [
+          "listed:1ab798e8eac04f618ec91e17"
+        ],
+        "removed": [],
+        "modified": []
+      },
+      "bridgeComparison": {
+        "readyBefore": 77,
+        "readyAfter": 78,
+        "added": [
+          "listed:1ab798e8eac04f618ec91e17"
+        ],
+        "removed": []
+      },
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "newSearchIntake": {
