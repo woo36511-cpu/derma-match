@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:42:50.598Z",
-  "baseCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
+  "updatedAt": "2026-12-11T22:48:29Z",
+  "baseCommit": "226065d976487a05b57f616a9468467b2db85604",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "썸바이미",
+  "nextBrandKey": "쏘내추럴",
   "counts": {
     "queue": 475,
-    "brandsChecked": 259,
+    "brandsChecked": 260,
     "brandsFullyCovered": 10,
-    "newCandidates": 4,
-    "pendingPublication": 6
+    "newCandidates": 5,
+    "pendingPublication": 7
   },
   "brands": {
     "스콧해미쉬": {
@@ -2806,7 +2806,7 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-11T11:52:16Z",
+        "checkedAt": "2026-12-11T22:48:29Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "pagesChecked": [
           1
@@ -2817,7 +2817,8 @@
         "retailAlternative": {
           "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000112714",
           "status": "클렌징 밀크 200ml 기존 제품과 대조. 판매처 브랜드관 전수 미확인."
-        }
+        },
+        "status": "existing_five_reconfirmed_brand_remains_partial"
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -60953,29 +60954,107 @@
         }
       ],
       "nextAction": "공식 분류별 나머지 본품의 목록·개별 상세에서 국내 단품과 리뉴얼·용량 중복을 계속 대조. 미확인 국내 판매처 및 공개 사이트맵 확인 후에만 전수 상태 갱신."
+    },
+    "썸바이미": {
+      "brand": "썸바이미",
+      "aliases": [
+        "SOME BY MI",
+        "SOMEBYMI"
+      ],
+      "checkedAt": "2026-12-11T22:48:29Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "전제품",
+          "url": "https://somebymi.co.kr/product/list.html?cate_no=383",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "status": "last_numbered_page_observed"
+        },
+        {
+          "scope": "라인별",
+          "url": "https://somebymi.co.kr/product/list.html?cate_no=86",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "status": "last_numbered_page_observed"
+        }
+      ],
+      "categories": {
+        "cleanser": "전제품·라인별 목록에서 공식 SKU 97 누락 확인. 베타 판테놀·락토소이·수퍼 말차·스네일 및 그린티 SKU 597은 기존 공식 등록 확인.",
+        "toner": "베타 판테놀 150ml, 미라클 150ml, 레티놀 바쿠치올 100ml, 갈락토미세스 200ml 등 공식 목록과 기존 등록을 대조.",
+        "serum": "스네일·PDRN·비타민C·미라클 및 레티놀 액티베이팅 30/50ml 기존 등록. 어드밴스드 30ml는 1+1 상세만 확인되어 별도 본품 여부 재대조.",
+        "moisturizer": "베타 판테놀·갈락토미세스·유자·레티놀 공식 목록 대조. 기존 미라클 크림 판매처 행의 세럼 분류를 공식 SKU 79로 교정하는 PR 작성."
+      },
+      "candidates": [
+        {
+          "id": "listed:b22b5c20f383378c41fed991",
+          "name": "썸바이미 아하 바하 파하 30 데이즈 미라클 아크네 클리어 폼",
+          "brand": "썸바이미",
+          "category": "cleanser",
+          "volume": "100ml",
+          "sourceProductId": "97",
+          "listingUrl": "https://www.somebymi.com/product/%EC%95%84%ED%95%98-%EB%B0%94%ED%95%98-%ED%8C%8C%ED%95%98-30-%EB%8D%B0%EC%9D%B4%EC%A6%88-%EB%AF%B8%EB%9D%BC%ED%81%B4-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%8F%BC-100ml/97/category/383/display/1/",
+          "image": "https://www.somebymi.com/web/product/big/202412/5bf77be005fac35aaa5bb9f76a06f442.jpg",
+          "stockStatus": "sold_out",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-12",
+          "registration": "open_pr_awaiting_ci",
+          "pr": 835,
+          "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501"
+        }
+      ],
+      "existingCategoryCorrections": [
+        {
+          "id": "listed:ef5e21fd986957ec9bd77006",
+          "from": "serum",
+          "to": "moisturizer",
+          "officialSourceProductId": "79",
+          "officialUrl": "https://www.somebymi.co.kr/product/%EC%95%84%ED%95%98-%EB%B0%94%ED%95%98-%ED%8C%8C%ED%95%98-30-%EB%8D%B0%EC%9D%B4%EC%A6%88-%EB%AF%B8%EB%9D%BC%ED%81%B4-%ED%81%AC%EB%A6%BC-60g/79/category/383/display/1/",
+          "pr": 835,
+          "status": "open_pr_awaiting_ci"
+        }
+      ],
+      "unconfirmed": [
+        "국내 판매처 독립 브랜드관 및 공개 사이트맵 전수 미확인. 공식 전제품/라인별 페이지의 조회 시점·정렬이 달라 상품 수를 전수 완료 기준으로 사용하지 않음.",
+        "공식 1+1 상품 395의 레티놀 인텐스 어드밴스드 세럼 30ml 단독 판매 및 기존 액티베이팅 30ml와의 버전 동일성 미확인."
+      ],
+      "nextAction": "#835의 회귀 검사와 빌드를 확인. 레티놀 30ml 국내 본품 및 독립 판매처 목록을 재대조."
     }
   },
   "publication": {
     "checkedAt": "2026-12-11T15:32:09.515Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-11T15:32:09.515Z",
-      "latestMain": "97b8f9b17e30df8a2f55440c9dc2b4e542416de0",
-      "latestValidatedMain": "97b8f9b17e30df8a2f55440c9dc2b4e542416de0",
-      "mainWorkflowRunId": 48810604705,
+      "checkedAt": "2026-12-11T22:48:29Z",
+      "latestMain": "226065d976487a05b57f616a9468467b2db85604",
+      "latestValidatedMain": "226065d976487a05b57f616a9468467b2db85604",
+      "mainWorkflowRunId": 48882784409,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
-      "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
-      "aliasDeploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-      "latestRequestCreatedAt": "2026-12-11T11:45:57.281Z",
-      "slotStartedAt": "2026-12-11T13:15:00.000Z",
-      "nextEligibleAt": "2026-12-11T17:45:57.281Z",
+      "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
+      "aliasDeploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
+      "latestRequestCreatedAt": "2026-12-11T18:41:24.970Z",
+      "slotStartedAt": "2026-12-11T19:15:00.000Z",
+      "nextEligibleAt": "2026-12-12T00:41:24.970Z",
       "historicalQuotaFailureSupersededByReadyDeployment": true,
       "pendingSearchLookupIds": [
         "listed:59ad305f882c7c2e06d7acdf",
-        "listed:67348133bb9363f6b5811037"
+        "listed:67348133bb9363f6b5811037",
+        "listed:70b2c04bbb289054734ebd72",
+        "listed:f8dc8c56c93689d376a1b31d",
+        "listed:78b0dc78f1a6568237d14a21",
+        "listed:6b5f8255c59f8819fdabd388",
+        "listed:47ebe9fc4c3dd2ec5813499d"
       ],
-      "latestMainWorkflowRunId": 48810604705,
+      "latestMainWorkflowRunId": 48882784409,
       "latestMainWorkflowStatus": "completed",
       "latestMainWorkflowConclusion": "success"
     },
@@ -61720,7 +61799,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-10T10:49:37.000Z",
+    "lastProductionRequestCheckAt": "2026-12-11T22:48:29Z",
     "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
@@ -61735,9 +61814,9 @@
     },
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
+      "mainCommit": "226065d976487a05b57f616a9468467b2db85604",
       "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-      "mainAheadBy": 2,
+      "mainAheadBy": 3,
       "status": "awaiting_six_hour_gate"
     },
     "latestVercelRequestChecked": {
@@ -62309,7 +62388,26 @@
         "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
         "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
       }
-    ]
+    ],
+    "latestScopeUiCheck": {
+      "checkedAt": "2026-12-11T22:48:29Z",
+      "url": "https://dearsince.vercel.app/",
+      "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
+      "commit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
+      "sourcePr": 786,
+      "cellFusionIds": [
+        "lookup:cellfusionc:567",
+        "lookup:cellfusionc:636"
+      ],
+      "cellFusionObservedCategory": "sunscreen",
+      "centecasolSearch": "기존 연고 4건 미노출. 유사명 마데카21 테카솔 토너 1건만 표시.",
+      "searchedRegulatedCentecasolIds": [
+        "listed:86f1f719270bec78aa2be9da",
+        "listed:60a0826d2f56a2daea0d8c3e",
+        "listed:c666de3fba6f58657eb4b90c",
+        "listed:3b54f49300a0763953e6a296"
+      ]
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -62317,34 +62415,29 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "싸이닉"
+      "썸바이미"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 5,
-    "mainSearchRegistered": 5,
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 1,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 2,
-    "productionNewSearchVerified": 2,
+    "productionNewSearchVerified": 0,
     "pendingValidation": [
       {
-        "id": "listed:c81809de35ab23eca71327c7",
-        "pr": 825,
-        "head": "22eddb01c4c9973ba5ae396074462124c587b82e",
+        "id": "listed:b22b5c20f383378c41fed991",
+        "pr": 835,
+        "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501",
         "status": "full_ci_pending",
-        "runId": 48812532688
+        "runId": 48892031943
       },
       {
-        "id": "listed:757653ae4564e2dc27c4796a",
-        "pr": 825,
-        "head": "22eddb01c4c9973ba5ae396074462124c587b82e",
-        "status": "full_ci_pending",
-        "runId": 48812532688
-      },
-      {
-        "id": "listed:6d24f8c573c9b135134e791b",
-        "pr": 828,
-        "head": "88b2bde5af9155de65330e6d7af0ec4e30070877",
+        "id": "listed:ef5e21fd986957ec9bd77006",
+        "pr": 835,
+        "head": "d4360ff4f5d8a3067a95d7e4b7ca6d58ca617501",
         "status": "classification_fix_full_ci_pending",
-        "runId": 48814124637
+        "runId": 48892031943
       }
     ],
     "pendingProduction": [
@@ -62543,19 +62636,22 @@
         "status": "awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "썸바이미",
+    "nextBrandKey": "쏘내추럴",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
+      "mainCommit": "226065d976487a05b57f616a9468467b2db85604",
       "count": 475,
-      "brandsChecked": 259,
+      "brandsChecked": 260,
       "brandsFullyCovered": 10
     },
     "cumulativeProgress": {
-      "checked": 259,
+      "checked": 260,
       "queue": 475,
-      "percent": 54.53
-    }
+      "percent": 54.74
+    },
+    "unconfirmedSources": [
+      "썸바이미 공개 사이트맵·독립 국내 판매처 브랜드관"
+    ]
   },
   "formulaReviewHandoffs": [
     {
