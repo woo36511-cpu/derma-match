@@ -1,0 +1,66 @@
+{
+  "kind": "supplemental_observations_only",
+  "checkedAt": "2026-12-12",
+  "baseSha": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
+  "records": [
+    {
+      "lookupId": "listed:e2466f5caec94654f89b46ac",
+      "formulaHash": "1c9f0e580cea0f39f260694e7c87deda763af84f9d41656174ec5bfe1392f6af",
+      "name": "식물나라 뽀얀쌀 맑은톤 로션",
+      "volume": "300ml",
+      "canonicalUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000201011",
+      "status": "pending_source_review_no_approval",
+      "observations": [
+        {
+          "field": "facialUse_and_useDirections",
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000607203482",
+          "sourceType": "domestic_retailer_disclosure",
+          "checkedAt": "2026-12-12",
+          "quote": "얼굴 전체에 골고루 펴 발라",
+          "summary": "토너 사용 후 얼굴에 바르고 흡수시키며 몸에도 사용 가능하다는 판매처 상품고시.",
+          "verification": "supplemental_only"
+        },
+        {
+          "field": "role",
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000607203482",
+          "sourceType": "domestic_retailer_manufacturer_claim_unconfirmed",
+          "checkedAt": "2026-12-12",
+          "quote": "보습감이 보다 오래 지속됩니다",
+          "summary": "건조한 곳에 덧바르는 보습 역할 설명; 완제품 보습 시험 결과 아님.",
+          "verification": "supplemental_only"
+        },
+        {
+          "field": "precautions",
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000607203482",
+          "sourceType": "domestic_retailer_disclosure",
+          "checkedAt": "2026-12-12",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "summary": "이상 반응 시 전문가 상담, 상처 부위 사용 자제. 개인 내약성 보장 아님.",
+          "verification": "supplemental_only"
+        },
+        {
+          "field": "functionalClaim",
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000607203482",
+          "sourceType": "domestic_retailer_disclosure",
+          "checkedAt": "2026-12-12",
+          "quote": "기능성 화장품 심사(또는 보고)를 필함",
+          "summary": "기능성 있음 표시; 종류는 이 고시에서 미확인. 다른 판매처 https://www.ssg.com/item/itemView.ssg?itemId=1000608846401 도 Y. https://gloshell.com/products/p-300ml-441ad5e420 의 미백 보고 언급은 독립 2차 출처이며 MFDS 원문 미확인.",
+          "verification": "supplemental_only"
+        }
+      ],
+      "identityReview": "기존 36개 표시 순서와 SSG 300ml 표시 배열 36/36 정확히 일치. 제조사 한국화장품제조, 책임판매업자 CJ올리브영 표시; 판매처가 해당 책임판매업자의 직영인지는 미확인. SSG 열람본은 2025-09-22 표시로 현행 로트 연결 미확인. 올리브영 canonical 페이지의 상세 고시 텍스트는 웹 열람에서 확인 불가.",
+      "remaining": [
+        "공식 현행 기능성 유형/보고 원문",
+        "현행 동일 처방 공식 사용법·보습 역할·주의 원문",
+        "제형 강도와 실제 내약성",
+        "제품 동일성 및 별칭/기존 추천 전체 대조"
+      ],
+      "inquiry": {
+        "contact": "1577-4887 (판매처 상품고시 기재 번호; 공식 연락처 재확인 필요)",
+        "sent": false
+      },
+      "internalEstimate": "미산정; 민감 피부 안전성 및 실제 임상 결과 미확인"
+    }
+  ],
+  "notes": "보조 관찰 전용. 기존 승인·전성분·공유 근거 파일 수정 없음. 기능성 표시 때문에 일반 기본관리 승인 경로로 임의 승격하지 않음. 새 독립 브랜치만 보존; 과거 전체 브랜치 전수 대조 미완료."
+}
