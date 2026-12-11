@@ -1,0 +1,68 @@
+{
+  "schema": "supplemental-observation-only",
+  "checkedAt": "2026-12-11",
+  "baseSha": "1ee1131e7104f21f6be57783cdafdfaa0e743af5",
+  "records": [
+    {
+      "lookupId": "listed:c9d362e014700a38e8060556",
+      "name": "가쉬 뮤신 베라 제로 비건 클렌저 210ml",
+      "category": "cleanser",
+      "volume": "210ml",
+      "formulaHash": "e9e3a7b7c274f24e523a094c3beeef96e6c24b9f1845d9b9f3583d769ce8d77c",
+      "facts": {},
+      "status": "hold",
+      "identity": {
+        "existingFormulaSource": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+        "existingFormulaCount": 41,
+        "manufacturer": "코스메카코리아",
+        "responsibleSeller": "지엘리코퍼레이션",
+        "comparison": "공개 국내 판매처 표시 41개 순서가 기존 검수 기록과 일치(공백 정규화); 공식 브랜드 페이지는 제품명·용량 확인, 해당 처방 원문 미공개. 전성분 기록 변경 없음."
+      },
+      "observations": [
+        {
+          "field": "useDirections",
+          "sourceType": "domestic_retailer_label",
+          "sourceUrl": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+          "checkedAt": "2026-12-11",
+          "quote": "물을 묻힌 후 롤링하면 부드러운 거품으로 세안해주세요.",
+          "summary": "물로 거품을 내어 세안하는 설명. 최종 헹굼 방법은 명시되지 않음."
+        },
+        {
+          "field": "routineFormat",
+          "sourceType": "domestic_retailer_label",
+          "sourceUrl": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+          "checkedAt": "2026-12-11",
+          "summary": "거품형 세안 설명; 원액 점도/세안 후 당김·잔여감은 미확인."
+        },
+        {
+          "field": "precautions",
+          "sourceType": "domestic_retailer_label",
+          "sourceUrl": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+          "checkedAt": "2026-12-11",
+          "summary": "이상 증상 발생 시 전문가 상담, 상처 부위 사용 자제, 눈 유입 시 물로 씻은 후 전문가 상담."
+        },
+        {
+          "field": "manufacturerClaims",
+          "sourceType": "official_brand_claim_unlinked_formula",
+          "sourceUrl": "https://gearbygash.com/product/%EB%AE%A4%EC%8B%A0-%EB%B2%A0%EB%9D%BC-%EC%A0%9C%EB%A1%9C-%EB%B9%84%EA%B1%B4-%ED%81%B4%EB%A0%8C%EC%A0%80-210ml/12/category/1/display/2/?icid=PRODUCT_RECENT.product_listmain_1",
+          "checkedAt": "2026-12-11",
+          "summary": "pH 5.3, 무자극 0.00%, 세정력 99.13% 제조사 표시; 시험 원본, 대상, 기간, 척도 및 현행 처방 동일성 미확인. 안전성/효능/기능성 승인 근거 아님."
+        }
+      ],
+      "remaining": [
+        "제조사 원문과 현재 국내 210ml 처방 연결",
+        "명시된 헹굼 사용법",
+        "제형 비교 및 세안 후 당김",
+        "개별 주의 신호 검토",
+        "시험 원보고서"
+      ],
+      "contact": {
+        "url": "https://gash.channel.io",
+        "phone": "070-4281-5991",
+        "request": "현행 210ml 처방 연결 자료, 세안 후 헹굼/제형, 시험 보고서(대상, 조건, 기간, 척도)",
+        "sent": false
+      }
+    }
+  ],
+  "deduplication": "latest main exact ID absent; open PR titles and known GASH branches checked, historical all branch content not exhaustive; no evidence promotion or shared JSON write."
+}
