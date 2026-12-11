@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T13:48:38Z",
+  "updatedAt": "2026-12-11T13:50:16Z",
   "baseCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
   "queue": [
     {
@@ -60456,7 +60456,7 @@
             1
           ],
           "status": "partial",
-          "unconfirmed": "색인과 직접 표시 수량이 달라 판매처 전수 확인 제외"
+          "unconfirmed": "판매처 브랜드관 공개본이 시점마다 다름. 확인한 상세에서 100g 패드는 품절."
         },
         {
           "url": "https://www.isoi.co.kr/sitemap.xml",
@@ -60574,7 +60574,8 @@
           "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?ct=48&goods_no=2901",
           "alternateSourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=93511263",
           "discontinuedStatus": "unconfirmed",
-          "reason": "공식 라인 브랜드 소개와 GS 상세에 있으나 공식 현재 상세 본문과 용도 확인 대기."
+          "reason": "공식 라인 브랜드 소개와 GS 상세에 있으나 공식 현재 상세 본문과 용도 확인 대기.",
+          "stockStatus": "sold_out_at_gs_shop"
         },
         {
           "name": "시카 더블 이펙트 앰플 대용량",
@@ -60592,8 +60593,8 @@
     "checkedAt": "2026-12-11T05:51:45Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-11T13:48:38Z",
-      "latestMain": "0071424a37b0fc15025c4564bf8794ddd66744d0",
+      "checkedAt": "2026-12-11T13:50:16Z",
+      "latestMain": "145472ba74313b0ab5d1e8207a39c323ab494850",
       "latestValidatedMain": "0071424a37b0fc15025c4564bf8794ddd66744d0",
       "mainWorkflowRunId": 48784886798,
       "mainWorkflowStatus": "completed",
@@ -60607,7 +60608,10 @@
       "pendingSearchLookupIds": [
         "listed:59ad305f882c7c2e06d7acdf",
         "listed:67348133bb9363f6b5811037"
-      ]
+      ],
+      "latestMainWorkflowRunId": 48795558616,
+      "latestMainWorkflowStatus": "in_progress",
+      "latestMainWorkflowConclusion": null
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -61939,7 +61943,9 @@
     "checkedBrands": [
       "시카고"
     ],
-    "recheckedBrands": [],
+    "recheckedBrands": [
+      "비오투름"
+    ],
     "newCandidates": 2,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
@@ -62141,7 +62147,17 @@
       "brandsFullyCovered": 10
     },
     "localTargetedTests": 19,
-    "localBuild": "success"
+    "localBuild": "success",
+    "recheckObservations": {
+      "비오투름": {
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "category": "moisturizer",
+        "listed": 5,
+        "changedProducts": 0,
+        "status": "same_five_as_prior",
+        "lastPage": 1
+      }
+    }
   },
   "formulaReviewHandoffs": [
     {
