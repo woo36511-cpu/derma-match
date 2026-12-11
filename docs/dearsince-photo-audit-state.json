@@ -11759,5 +11759,96 @@
       "newMainMappingsByThisRun": 0
     },
     "limitations": "Browser connector requires originating browser context; no operating screen validation. No new automated collection, no code or gate changes, no deployment or merge. Existing source gap, offer exclusion and PR470 conflict persist."
+  },
+  "photoPublicationVerification20261211_13": {
+    "checkedAt": "2026-12-11",
+    "mainObserved": "49e169b7de3872f221fb5121b9e37bb0329d392c",
+    "collectionRun": 48706044231,
+    "persistCommit": "9348fab33f6029e71873a7bb46479c45994ccbf8",
+    "checkpointSha": "0c873978427d27238f08b9bbb86e4476045da2c3",
+    "scheduledRun": 48633896859,
+    "metrics": {
+      "effectiveRows": 8559,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "sourceDiscoveryPlanRows": 11,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 253,
+      "existingPhotoUnknown": 2213,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 507
+    },
+    "reviewTaskCounts": {
+      "find_permitted_alternative_or_obtain_specific_permission": 321,
+      "visually_check_exact_product_packaging_and_volume": 359,
+      "visually_check_no_added_advertising_text_or_find_replacement": 366,
+      "reconcile_verified_binary_and_image_identity": 399,
+      "verify_actual_browser_loading": 366,
+      "overlapping": true
+    },
+    "publication": {
+      "addedId": "listed:136270e28249869446e032a5",
+      "productionDeployment": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "productionCommitContainsAddedId": false,
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false
+    },
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolved": 2,
+      "mainPhotoMapMatches": 0
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:ba4f8a54bb821b1c3a0a917d",
+        "name": "로지컬리스킨 A.C 타겟 크림 (좁쌀스팟크림)",
+        "volume": "30ml",
+        "page": "https://logicallyskin.com/product/ac-%ED%83%80%EA%B2%9F-%ED%81%AC%EB%A6%BC%EC%A2%81%EC%8C%80%EC%8A%A4%ED%8C%9F%ED%81%AC%EB%A6%BC/52/",
+        "identityEvidence": "Indexed official page and official homepage match A.C Target Cream 30ml, product 52, P00000CA. Direct product page and robots fetch unavailable.",
+        "rightsPolicyUrl": "https://logicallyskin.com/member/agreement.html",
+        "rightsPolicy": "Article 22(2) restricts commercial reuse of mall-owned intellectual property without prior consent; retrieved terms.",
+        "rightsStatus": "prior_permission_needed",
+        "robotsStatus": "unverified",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find an allowed retailer or separately reusable product image; no bypass."
+      },
+      {
+        "id": "lookup:vt:1914",
+        "name": "브이티 피디알엔 리들샷 아이 리프터",
+        "volume": "15ml",
+        "page": "https://www.ssgdfs.com/kr/goos/view/VT%20COSMETICS/beauty/skincare/263958000254?dock_menu_yn=N&fab_yn=N&footer_mode=NONE&goos_detail_yn=Y&prev_yn=N&wisetracker_yn=N",
+        "sourceType": "retailer",
+        "identityEvidence": "Shinsegae duty-free indexed detail confirms VT PDRN Reedle Shot Eye Lifter 15mL and retailer product 263958000254. No raw image URL or actual visual review.",
+        "robotsStatus": "unverified",
+        "rightsStatus": "unverified",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Verify actual image, source access conditions and exact packaging before review approval."
+      }
+    ],
+    "changes": {
+      "newReferenceImages": 0,
+      "newCollectionCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0
+    },
+    "limitations": "Actual browser unavailable (originating browser context required). Main stage_thumbnail_batch.py still requires same source page for alternate candidate, while pilot branch permits unrestricted direct-reviewed alternate; no verified newly affected case in this run. No code changes, deployment, merge or duplicate collection. Last scheduled run and recovery dispatch distinguished. No additional source access permission inferred."
   }
 }
