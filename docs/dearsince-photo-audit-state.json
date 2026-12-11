@@ -11648,5 +11648,116 @@
       }
     ],
     "diagnostic": "Fresh and retry queues both empty. collection_source still rejects explicit offer markers in registered title (876 missing-photo rows excluded; not all necessarily eligible for same-item exception). This is distinct from seller-page offer normalization. No catalog change or code change; determine exact individual product before permitting any candidate. No new photo approvals."
+  },
+  "photoPublicationVerification20261211_12": {
+    "checkedAt": "2026-12-11",
+    "mainObserved": "49e169b7de3872f221fb5121b9e37bb0329d392c",
+    "collectionRun": 48695263074,
+    "scheduledRun": 48633896859,
+    "checkpointSha": "59bf962f0dead57944ace6851aca50f05bb4eb0d",
+    "metrics": {
+      "effectiveRows": 8559,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "sourceDiscoveryPlanRows": 11,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 251,
+      "existingPhotoUnknown": 2195,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 507
+    },
+    "publication": {
+      "addedId": "listed:136270e28249869446e032a5",
+      "productionDeployment": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "productionCommitContainsAddedId": false,
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false
+    },
+    "alreadyPublishedReview": {
+      "id": "listed:1735c96c362a6a7c551f80b7",
+      "image": "https://modammm.com/media/p/BEAUTY-6592971.jpg",
+      "mainMappingMatchesApprovedImage": true,
+      "mainMapMatchingIds": [
+        "listed:1735c96c362a6a7c551f80b7"
+      ],
+      "reportReasons": [
+        "duplicate_image",
+        "existing_photo_preserved"
+      ],
+      "conclusion": "This is an already mapped exact ID/URL, not a newly blocked photo. Do not recollect or count as new publication; actual production rendering unverified."
+    },
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolved": 2,
+      "mainPhotoMapMatches": 0,
+      "unchanged": true
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:b135e67488e399b15899c03c",
+        "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+        "volume": "30ml",
+        "page": "https://www.dapharm.com/ko/brand/product/NNTMS30",
+        "image": "https://www.dapharm.com/common/images/brand/256dc16a1bcf433a8952b9fffa7ce202.png",
+        "directImageReviewed": true,
+        "visualEvidence": "Opened actual linked image: one white bottle with purple dropper, FATION NOSCA9 PORE ENHANCING SERUM, printed 30ml, no person or added promotional overlay. Exact name and volume on manufacturer page. Image only a reference, not approved for reuse.",
+        "sourceType": "official_manufacturer",
+        "rightsStatus": "explicit_reuse_prohibited",
+        "sourceTermsEvidence": "https://www.dapharm.com/ko/terms/legal ; https://www.dapharm.com/ko/terms/use — manufacturer limits content to private noncommercial use and prohibits public/commercial reuse without permission.",
+        "robotsStatus": "unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find a separately permitted image; do not use or rehost manufacturer asset."
+      },
+      {
+        "id": "listed:2cca70e0931cbf39554f8106",
+        "name": "더하르나이 하이줄렌 크림",
+        "volume": "80ml",
+        "sourcePages": [
+          "https://www.glowpick.com/products/148974",
+          "https://www.hemekolab.com/store/products/637",
+          "https://www.theharnay.co.kr/"
+        ],
+        "identityEvidence": "Review catalog lists 80ml; official homepage lists 80ml plus five sachets. Retailer product detail located. Actual product image not verified.",
+        "robotsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find visually verified exact 80ml main item image; do not use mixed gift image if ambiguous."
+      },
+      {
+        "id": "listed:e71ced3242b3c26fb5dab16c",
+        "name": "듀이트리 더 클린 랩 헬씨 폼",
+        "volume": "150ml",
+        "sourcePages": [
+          "https://www.glowpick.com/products/152211",
+          "https://www.glowpick.com/products/123005",
+          "https://dewytree.com/product/%EB%8D%94-%ED%81%B4%EB%A6%B0-%EB%9E%A9-%ED%97%AC%EC%94%A8-%ED%8F%BC-11-%EA%B8%B0%ED%9A%8D%EC%84%B8%ED%8A%B8/294/"
+        ],
+        "identityEvidence": "Official offer states 150ml x2. Review catalog distinguishes renewed product from discontinued earlier version. No visual proof of current package; no approval.",
+        "robotsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Confirm current packaging visually; no substitution with discontinued version."
+      }
+    ],
+    "changes": {
+      "newReferenceImages": 1,
+      "newCollectionCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0
+    },
+    "limitations": "Browser connector requires originating browser context; no operating screen validation. No new automated collection, no code or gate changes, no deployment or merge. Existing source gap, offer exclusion and PR470 conflict persist."
   }
 }
