@@ -11523,5 +11523,60 @@
       }
     ],
     "limitations": "One directly viewed clean reference image, not a new publishable candidate. No main merge, deployment, schedule change, code change, or duplicate execution."
+  },
+  "photoPublicationVerification20261211_10": {
+    "checkedAt": "2026-12-11",
+    "mainObserved": "5f5d5c493fbe526047e6042a53434f9441fbf23e",
+    "collectionRun": 48682774380,
+    "persistCommit": "fe37c43961bc437b9084e1c43fda3265f374abf5",
+    "checkpointSha": "5bb0e5ee0dc232f0c3c217f764ce72737d8977d1",
+    "metrics": {
+      "effectiveRows": 8550,
+      "missingImageReference": 4052,
+      "missingWithoutRegisteredSource": 3544,
+      "collectionEligibleRows": 1363,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "retryReadyBeforeRun": 0,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 249,
+      "existingPhotoUnknown": 2177,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 507,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24
+    },
+    "publication": {
+      "run": 48679191911,
+      "status": "success",
+      "lane": "photo-only",
+      "commit": "bb5e256444644597186259ab4d2deb82ec393379",
+      "addedId": "listed:136270e28249869446e032a5",
+      "product": "아이소이 브라이트닝 카밍 스팟 세럼 35ml",
+      "image": "https://dn5hzapyfrpio.cloudfront.net/product/4c2/4c2c9910-1eae-11f1-8d8a-254ac39865e7.jpeg",
+      "sourcePage": "https://www.glowpick.com/products/187588",
+      "reuseBasis": "unverified",
+      "productionDeployment": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "productionCommitContainsAddedId": false,
+      "productionBrowserVerified": false,
+      "browserAccess": "Originating browser context required; no live visual verification.",
+      "note": "Existing six-hour workflow pushed only photo and source map. No duplicate dispatch, no separate deployment. Prior approved record reused; current checkpoint audit-only, no new visual approval. Current main PR 470 still conflicts."
+    },
+    "pilot": {
+      "records": 16,
+      "cachedVerified": 14,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ],
+      "note": "No new verified image. Existing Olive Young and SSG exact 250ml product routes corroborated by indexed pages, not new image candidates; earlier unresolved access/visual holds preserved."
+    }
   }
 }
