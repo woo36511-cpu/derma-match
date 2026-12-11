@@ -12040,5 +12040,74 @@
       "previousMainAdditionIncludedInNewProductionCommit": 1
     },
     "limitations": "Latest completed collection job and persist verified; current main newer than export. Vercel production READY and alias confirmed with new mapping present in deployed commit; actual search/recommendation UI remains unverified (browser connector lacks originating context; container DNS and public reader could not load site/image; deployment file tree unavailable). No rerun of already collected images, new approval, code change, merge, deployment or schedule change."
+  },
+  "photoPublicationVerification20261211_16": {
+    "checkedAt": "2026-12-11T16:23:01+09:00",
+    "mainObserved": "1ee1131e7104f21f6be57783cdafdfaa0e743af5",
+    "collectionRun": 48729396535,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48633896859,
+    "persistCommit": "2af6d0904df03a42496f646e8c3a76d95bc2c2d5",
+    "checkpointSha": "bb041fa8c45185e0ec1a1a23b066c287f702a25e",
+    "metrics": {
+      "effectiveRows": 8565,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "technicalHold": 142,
+      "unreviewedCandidates": 356,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 278,
+      "existingPhotoUnknown": 2228,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508
+    },
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolved": 2,
+      "mainPhotoMapMatches": 0,
+      "approvalEntries": 7,
+      "previousHashesPreserved": true
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "sourceType": "retailer",
+        "page": "https://www.11st.co.kr/products/9442465482",
+        "identityEvidence": "Public indexed retailer detail identifies exact 250ml cleanser and lists one product image; no raw image URL or visual inspection. Additional route only.",
+        "directImageReviewed": false,
+        "robotsStatus": "unverified",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Obtain allowed direct image and check label/volume; do not repeat prior blocked or verified images."
+      }
+    ],
+    "publication": {
+      "addedId": "listed:136270e28249869446e032a5",
+      "mainContainsAddedId": true,
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "priorProductionDeploymentRetainedAsHistorical": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR"
+    },
+    "changes": {
+      "newCollectionCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0,
+      "newReferenceRoutes": 1
+    },
+    "limitations": "Browser connector requires originating browser context; public web open of dearsince.vercel.app also unavailable. No new visual verification. Main still has same-page alternate gate; pilot relaxes for unrestricted direct-reviewed alternate. No fresh real affected case confirmed. Existing scheduled collection recovered by workflow dispatch, not hourly schedule success. No code, merge, deployment or schedule changes."
   }
 }
