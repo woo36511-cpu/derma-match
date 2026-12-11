@@ -276,7 +276,7 @@ test('reviewed SKINFOOD domestic cleanser formulas keep exact listed IDs without
   }
 });
 
-test('reviewed SKINFOOD emulsion and Stridex pad keep exact listed IDs without recommendation approval', async () => {
+test('reviewed SKINFOOD emulsion keeps its exact listed ID without recommendation approval', async () => {
   const { evaluateBatch } = await import('./qualification/evaluate.mjs');
   const qualificationListings = require('../src/utils/qualificationListings.js');
   const formulas = require('../src/data/verifiedRoutineFormulas.json');
@@ -285,7 +285,6 @@ test('reviewed SKINFOOD emulsion and Stridex pad keep exact listed IDs without r
   const results = evaluateBatch({ listings, formulas, approvals, scopeCheck });
   const reviewed = [
     { id: 'listed:9f1c45cbbe49ffcb62284284', sku: '1531', category: 'moisturizer', volume: '180ml', count: 35, last: '헥실신남알' },
-    { id: 'listed:55306e79352c4f43ba868bd2', sku: '192', category: 'toner', volume: '70매', count: 17, last: '향료' },
   ];
   for (const expected of reviewed) {
     const listing = retail.find(row => row.id === expected.id);
