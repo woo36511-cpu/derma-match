@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T12:45:12.432Z",
+  "updatedAt": "2026-12-11T13:48:38Z",
   "baseCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "시카고",
+  "nextBrandKey": "식물나라",
   "counts": {
     "queue": 475,
-    "brandsChecked": 256,
+    "brandsChecked": 257,
     "brandsFullyCovered": 10,
     "newCandidates": 2,
-    "pendingPublication": 2
+    "pendingPublication": 4
   },
   "brands": {
     "스콧해미쉬": {
@@ -60343,9 +60343,10 @@
           "checkedAt": "2026-12-11",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_pr_pending_ci",
+          "registration": "merged_awaiting_production",
           "pr": 823,
-          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/823"
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/823",
+          "mainCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2"
         },
         {
           "id": "listed:67348133bb9363f6b5811037",
@@ -60360,9 +60361,10 @@
           "checkedAt": "2026-12-11",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_pr_pending_ci",
+          "registration": "merged_awaiting_production",
           "pr": 823,
-          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/823"
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/823",
+          "mainCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2"
         }
       ],
       "existing": {
@@ -60398,41 +60400,214 @@
         "허용된 독립 국내 판매처 브랜드 전체 목록은 미확인."
       ],
       "nextAction": "허용된 판매처 중 추가 브랜드 목록이 확인되면 재검토. PR #823 전체 회귀 검사와 빌드 결과를 확인."
+    },
+    "시카고": {
+      "brand": "시카고",
+      "aliases": [
+        "CICAGO",
+        "CICA-GO",
+        "아이소이 시카고"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11T13:48:38Z",
+      "categories": {
+        "cleanser": "공식 버블 클렌저 200ml 누락",
+        "toner": "미스트 토너 150ml 등록 확인, 패드 포장과 판매 상태 추가 대조",
+        "serum": "공식 앰플 30ml 누락, 60ml 행사 표기는 별도 확인",
+        "moisturizer": "피니쉬 크림 50ml 등록 확인, 스팟 겔 용도 점검 대기, 패밀리 로션은 바디용으로 분류"
+      },
+      "sources": [
+        {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=118",
+          "scope": "실제 화면 라인별 > 시카고, 세안제·토너·앰플·크림 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 10,
+          "status": "last_page_confirmed",
+          "productIds": [
+            "2353",
+            "3118",
+            "2357",
+            "2997",
+            "6552",
+            "2356",
+            "2428",
+            "2570",
+            "2360",
+            "3782"
+          ]
+        },
+        {
+          "url": "https://isoi.com/product/cicago",
+          "scope": "브랜드 공개 라인업",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 8,
+          "status": "last_page_confirmed"
+        },
+        {
+          "url": "https://m.gsshop.com/section/brandSect/192534?lCate=1670158&mseq=406614",
+          "scope": "국내 판매처 브랜드관 공개 결과 및 70매 패드 상세",
+          "pagesChecked": [
+            1
+          ],
+          "status": "partial",
+          "unconfirmed": "색인과 직접 표시 수량이 달라 판매처 전수 확인 제외"
+        },
+        {
+          "url": "https://www.isoi.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed",
+          "unconfirmed": "공개 조회 응답 미확인"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:c81809de35ab23eca71327c7",
+          "brand": "시카고",
+          "brandAlias": "CICAGO",
+          "name": "시카고 시카 클리어링 버블 클렌저",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "2428",
+          "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2428",
+          "image": "https://cfront.isoi.co.kr/img_isoi/product/thumb/2428_20261116000407.png",
+          "checkedAt": "2026-12-11",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_pending_ci",
+          "pr": 825,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/825"
+        },
+        {
+          "id": "listed:757653ae4564e2dc27c4796a",
+          "brand": "시카고",
+          "brandAlias": "CICAGO 귀신앰플",
+          "name": "시카고 시카 더블 이펙트 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "2356",
+          "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2356",
+          "image": "https://cfront.isoi.co.kr/img_isoi/product/thumb/2356_20261016000105.png",
+          "checkedAt": "2026-12-11",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_pending_ci",
+          "pr": 825,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/825"
+        }
+      ],
+      "existing": [
+        {
+          "id": "listed:ea391c56d83f048051894dd5",
+          "name": "시카 피니쉬 크림",
+          "volume": "50ml",
+          "category": "moisturizer",
+          "sourceProductId": "2357",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2357"
+        },
+        {
+          "id": "listed:02276781b6462d5b42c21a33",
+          "name": "시카 엑스퍼트 미스트 토너",
+          "volume": "150ml",
+          "category": "toner",
+          "sourceProductId": "2353",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2353"
+        },
+        {
+          "id": "listed:8cdc99124d54ada513ecf1eb",
+          "name": "시카 스팟 겔",
+          "volume": "25g",
+          "category": "moisturizer",
+          "sourceProductId": "3118",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=3118",
+          "note": "국소용 표시와 기존 보습제 분류 대조 필요"
+        }
+      ],
+      "excluded": [
+        {
+          "sourceProductId": "2997",
+          "name": "비건 패밀리 로션",
+          "volume": "350ml",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2997",
+          "reason": "바디로션"
+        },
+        {
+          "sourceProductId": "2570",
+          "name": "시카 립밤",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2570",
+          "reason": "립케어"
+        },
+        {
+          "sourceProductId": "2360",
+          "name": "잠잠마스크팩",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2360",
+          "reason": "마스크팩"
+        },
+        {
+          "sourceProductId": "3782",
+          "name": "잠잠마스크팩 1매",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=3782",
+          "reason": "마스크팩"
+        }
+      ],
+      "unconfirmed": [
+        {
+          "sourceProductId": "6552",
+          "name": "시카 스피디 카밍 패드 파우치형",
+          "volume": "75g",
+          "category": "toner_pending",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6552",
+          "discontinuedStatus": "planned_on_sellout",
+          "stockStatus": "available",
+          "reason": "현재 판매 중. 국내 100g 통형과 동일 품목인지, 검색 대상 토너형 사용법인지 상세 대조 필요."
+        },
+        {
+          "sourceProductId": "2901",
+          "name": "시카 스피디 카밍 패드",
+          "volume": "100g",
+          "category": "toner_pending",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?ct=48&goods_no=2901",
+          "alternateSourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=93511263",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "공식 라인 브랜드 소개와 GS 상세에 있으나 공식 현재 상세 본문과 용도 확인 대기."
+        },
+        {
+          "name": "시카 더블 이펙트 앰플 대용량",
+          "volume": "60ml",
+          "category": "serum",
+          "sourceUrl": "https://m.isoi.co.kr/product/premium_shop",
+          "discontinuedStatus": "unconfirmed",
+          "reason": "회원 전용 1+1 행사 표기만 확인되어 국내 별도 본품 SKU 미확인."
+        }
+      ],
+      "nextAction": "다음 브랜드 식물나라로 진행. 시카고는 패드 두 포장·대용량 SKU와 판매처 전수 범위를 근거 확보 시 재대조."
     }
   },
   "publication": {
     "checkedAt": "2026-12-11T05:51:45Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-11T09:06:51Z",
-      "latestMain": "166a65648292e0e4b9d63b4ac87babf2b8d609ed",
-      "mainWorkflowRunId": 48746268576,
+      "checkedAt": "2026-12-11T13:48:38Z",
+      "latestMain": "0071424a37b0fc15025c4564bf8794ddd66744d0",
+      "latestValidatedMain": "0071424a37b0fc15025c4564bf8794ddd66744d0",
+      "mainWorkflowRunId": 48784886798,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
-      "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
-      "aliasDeploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
-      "latestRequestCreatedAt": "2026-12-11T05:45:16.097Z",
-      "slotStartedAt": "2026-12-11T07:15:00.000Z",
-      "nextEligibleAt": "2026-12-11T11:45:16.097Z",
+      "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
+      "aliasDeploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
+      "latestRequestCreatedAt": "2026-12-11T11:45:57.281Z",
+      "slotStartedAt": "2026-12-11T13:15:00.000Z",
+      "nextEligibleAt": "2026-12-11T17:45:57.281Z",
       "historicalQuotaFailureSupersededByReadyDeployment": true,
       "pendingSearchLookupIds": [
-        "listed:55306e79352c4f43ba868bd2",
-        "listed:1b2a9cd6f2ce84db6551b46a",
-        "listed:372302de86d49cc0807205f7",
-        "listed:8e0fa47de98dec14ac6705d6",
-        "listed:d19ecbaf012883690150b8bf",
-        "listed:4c06b06cf63d0f65c78adbf4",
-        "listed:328f6bad9f6d529e135f12b4",
-        "listed:46b9494cfbfae56f2fb22595",
-        "listed:054eb0d67b622245b521cc3b",
-        "listed:cbdc75a4bd530e98e53f91ec",
-        "listed:10f8fde78e27b7ba91d0e8d1",
-        "listed:1ab798e8eac04f618ec91e17"
-      ],
-      "latestMainWorkflowRunId": 48750929415,
-      "latestMainWorkflowStatus": "in_progress",
-      "latestValidatedMain": "93aafcf093c90350baf488c49b8c57c5a591a5e4",
-      "pendingSearchCount": 12
+        "listed:59ad305f882c7c2e06d7acdf",
+        "listed:67348133bb9363f6b5811037"
+      ]
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -61762,31 +61937,27 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "시오리스"
+      "시카고"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
+    "recheckedBrands": [],
     "newCandidates": 2,
-    "mainSearchRegistered": 2,
-    "productionSearchVerified": 3,
-    "productionNewSearchVerified": 3,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 0,
+    "productionNewSearchVerified": 0,
     "pendingValidation": [
       {
-        "id": "listed:59ad305f882c7c2e06d7acdf",
-        "pr": 823,
-        "head": "8f935c1434a7e47cfdf969d8cc7adbcd095760dd",
-        "status": "merged_full_ci_success",
-        "runId": 48776992883,
-        "mergeCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2"
+        "id": "listed:c81809de35ab23eca71327c7",
+        "pr": 825,
+        "head": "a8ac981824201ca046423f7b24785a73183848ba",
+        "status": "full_ci_pending",
+        "runId": 48795486488
       },
       {
-        "id": "listed:67348133bb9363f6b5811037",
-        "pr": 823,
-        "head": "8f935c1434a7e47cfdf969d8cc7adbcd095760dd",
-        "status": "merged_full_ci_success",
-        "runId": 48776992883,
-        "mergeCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2"
+        "id": "listed:757653ae4564e2dc27c4796a",
+        "pr": 825,
+        "head": "a8ac981824201ca046423f7b24785a73183848ba",
+        "status": "full_ci_pending",
+        "runId": 48795486488
       }
     ],
     "pendingProduction": [
@@ -61955,20 +62126,21 @@
         "status": "awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "시카고",
-    "blockedSources": [],
+    "nextBrandKey": "식물나라",
+    "blockedSources": [
+      {
+        "url": "https://www.isoi.co.kr/sitemap.xml",
+        "status": "public_sitemap_unconfirmed",
+        "impact": "공식 라인 실제 화면으로 대체. 사이트맵 범위는 미확인."
+      }
+    ],
     "queueValidation": {
       "mainCommit": "0071424a37b0fc15025c4564bf8794ddd66744d0",
       "count": 475,
-      "brandsChecked": 256,
+      "brandsChecked": 257,
       "brandsFullyCovered": 10
     },
-    "classificationChecks": {
-      "sunscreenCards": 2,
-      "excludedOintmentCards": 0,
-      "latestMainTests": 17
-    },
-    "localTargetedTests": 21,
+    "localTargetedTests": 19,
     "localBuild": "success"
   },
   "formulaReviewHandoffs": [
