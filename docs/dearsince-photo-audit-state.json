@@ -11947,5 +11947,98 @@
       "newMainMappingsByThisRun": 0
     },
     "limitations": "Latest collect/persist successful; zero fresh candidates or retries, no actual new publication. Browser connector requires originating browser context; no operating screen validation. Latest main differs from run snapshot, counts belong to actual completed export. No code, ID, schedule, gate, merge or deployment changes."
+  },
+  "photoPublicationVerification20261211_15": {
+    "checkedAt": "2026-12-11",
+    "mainObserved": "808c91b027a99945cef27d5cb4505bc0190cee4b",
+    "collectionRun": 48717759610,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48633896859,
+    "checkpointSha": "17b35d3ce735008eb98deacf656dffa79f2d669b",
+    "metrics": {
+      "effectiveRows": 8559,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "technicalHold": 142,
+      "unreviewedCandidates": 356,
+      "existingPhotoHealthy": 273,
+      "existingPhotoUnknown": 2213,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 508
+    },
+    "pilot": {
+      "pr465Merged": true,
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolved": 2,
+      "mainPhotoMapMatches": 0,
+      "previousHashesPreserved": true
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "sourceType": "retailer",
+        "page": "https://funchreward.com/product/라운드랩-1025-독도-클렌저-250ml/193/",
+        "identityEvidence": "Retailer page product 193 title and disclosure explicitly 250ml, Cosmax / Seorin Company, Korea. Sold out. Seven actual linked images opened and visually rendered. Product tube label matches brand and cleanser, but volume not visible on any image; cannot distinguish same-looking 150/200ml size with certainty.",
+        "image": "https://funchreward.com/web/product/extra/small/202403/8d7c190f1f5db39276b872a3ee6493cf.jpg",
+        "alternateImage": "https://funchreward.com/web/product/small/RoundLab_14_600.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "White-background single white and pale-blue tube, 1025 독도 클렌저 and 라운드랩 printed on packaging; no person or added sales text. Seven views include multiple tubes and foam, preferred white-background image is clearest. Exact volume of photographed tube not confirmed.",
+        "variantVerified": false,
+        "sha256": null,
+        "robotsStatus": "unverified",
+        "rightsPolicyUrl": "https://funchreward.com/member/agreement.html",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": "Art.23(1)-(2) restricts commercial reuse or third-party provision of mall-owned materials without prior consent; ownership of this specific asset not established. Do not approve as a reusable alternative.",
+        "publicationAllowed": false,
+        "nextAction": "Use reference only; find a permitted replacement with legible size or unambiguous exact 250ml packaging. No new automatic host registration."
+      },
+      {
+        "id": "listed:4f8b144d072ad8fe989e6301",
+        "name": "라타플랑 별꽃비타 잡티 세럼",
+        "volume": "50ml",
+        "sourceType": "retailer",
+        "page": "https://www.musinsa.com/products/5147053",
+        "identityEvidence": "Search result identifies Rataplan x Momoray 50ml limited edition; sold out. Direct page returned no readable lines; no direct image URL confirmed.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Retain exact limited-edition hold; seek authorized image with character packaging; no ordinary SKU substitution."
+      }
+    ],
+    "publication": {
+      "addedId": "listed:136270e28249869446e032a5",
+      "productionDeployment": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+      "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "deploymentReady": true,
+      "productionAlias": "https://dearsince.vercel.app/",
+      "productionCommitContainsAddedId": true,
+      "productionImage": "https://dn5hzapyfrpio.cloudfront.net/product/4c2/4c2c9910-1eae-11f1-8d8a-254ac39865e7.jpeg",
+      "sourceName": "글로우픽",
+      "reuseBasis": "unverified",
+      "bundledOverride": false,
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false
+    },
+    "changes": {
+      "newReferenceProducts": 1,
+      "newReferenceImagesReviewed": 7,
+      "newCollectionCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0,
+      "previousMainAdditionIncludedInNewProductionCommit": 1
+    },
+    "limitations": "Latest completed collection job and persist verified; current main newer than export. Vercel production READY and alias confirmed with new mapping present in deployed commit; actual search/recommendation UI remains unverified (browser connector lacks originating context; container DNS and public reader could not load site/image; deployment file tree unavailable). No rerun of already collected images, new approval, code change, merge, deployment or schedule change."
   }
 }
