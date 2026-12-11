@@ -71,6 +71,27 @@ test('reviewed rdrd set and singles reuse only the matching 30ml domestic serum 
     }
   }
 });
+test('reviewed rdrd set and singles reuse only the matching 95g domestic toner formulas',()=>{
+  const ids=[
+    'listed:7143a12f381cf986c0e907ea',
+    'listed:67aafabc9abeddc87aef6f8b',
+    'listed:925f894938a86966e3bf79c8',
+    'listed:5d6efdd8d595de57d0d116ed',
+    'listed:c7c2dd1c51eecdca29653f23',
+  ];
+  for(const id of ids){
+    const p=retail.find(row=>row.id===id),s=sources[id];
+    const target=expansion.products.find(row=>row.id===s.formulaLookupId);
+    const result=run([p],[target],[],{[id]:s});
+    assert.deepEqual(result.rows.map(row=>row.status),['ready']);
+    assert.equal(result.ready[0].formulaLookupId,target.id);
+    for(const changedTarget of [{...target,volume:'999g'},{...target,category:'serum'},{...target,officialUrl:'https://example.com/product/1/'}]){
+      const held=run([p],[changedTarget],[],{[id]:s});
+      assert.notEqual(held.rows[0].status,'ready');
+      assert.equal(held.ready.length,0);
+    }
+  }
+});
 test('duplicate and unsafe sources fail closed',()=>{const p=seed[0];assert.equal(run([p],[],[],{...sources,'listed:aaaaaaaaaaaaaaaaaaaaaaaa':sources[p.id]}).ready.length,0);assert.equal(run([p],[],[],{[p.id]:{...sources[p.id],officialUrl:'http://example.com'}}).ready.length,0);});
 test('repeat is deterministic without input mutation',()=>{const before=JSON.stringify(seed);assert.deepEqual(run(),run());assert.equal(JSON.stringify(seed),before);});
 
@@ -129,6 +150,11 @@ test('reviewed rdrd listed formulas enter qualification under stable IDs without
     'listed:ce3d2b51b270840093a00a73',
     'listed:7c529294f229101dc2c763bc',
     'listed:4997ad79e8290b790d5a5968',
+    'listed:7143a12f381cf986c0e907ea',
+    'listed:67aafabc9abeddc87aef6f8b',
+    'listed:925f894938a86966e3bf79c8',
+    'listed:5d6efdd8d595de57d0d116ed',
+    'listed:c7c2dd1c51eecdca29653f23',
   ];
   const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
   for(const id of ids){
