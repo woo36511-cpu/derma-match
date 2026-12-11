@@ -1,5 +1,6 @@
 import { createHash } from 'crypto';
 import { products } from '../data/products';
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRoutineReview';
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
@@ -17,6 +18,9 @@ test.each([
   expect(searchRoutineProducts(name, 12, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(name, 12, false, ['moisturizer']).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  const formula = readOfficialFormula(null, item);
+  expect(formula).toBe(publishedFormulas[id]);
+  expect(formula).toMatchObject({ name, category, volume, sourceUrl: listingUrl });
+  expect(formula.ingredients.length).toBe(id === 'listed:c81809de35ab23eca71327c7' ? 22 : 28);
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
