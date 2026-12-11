@@ -12377,5 +12377,118 @@
       "newSuccessfulVisualReviews": 0
     },
     "limitations": "Exact image and page previews unavailable; connected browser requires originating browser context. Last successful collector metrics are unchanged and not a fresh export of the current main. No code, merge, deployment, product ID, recommendation or schedule changes."
+  },
+  "photoPublicationVerification20261211_20": {
+    "checkedAt": "2026-12-11T20:16:12+09:00",
+    "mainObserved": "24f070cb582e3463cdeb118c738d5475ea857a87",
+    "collectionRun": 48763220173,
+    "collectionEvent": "schedule",
+    "persistCommit": "5e81962c69d6d11af90bdc5547865541891f8003",
+    "checkpointSha": "43989303d19393b03edfac522169dce88ce19d7a",
+    "metrics": {
+      "effectiveRows": 8571,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 288,
+      "existingPhotoUnknown": 2278,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true,
+      "pilotIdsPresentInMainPhotoMap": 0
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr673Merged": true,
+      "pr541Merged": false,
+      "gitDeploymentEnabled": false,
+      "productionDeployment": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+      "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
+      "productionState": "READY",
+      "productionBrowserVerified": false,
+      "browserBlock": "Connected browser requires originating browser context; no actual production UI verification."
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:ccf042dab47cc72cc3ae0c20",
+        "name": "바닐라코 클린 잇 제로 핑크 수분 토너 패드",
+        "volume": "70매",
+        "sourcePage": "https://www.banila.com/product/detail.html?cate_no=499&display_group=1&product_no=766",
+        "existingImage": "https://www.banila.com/web/product/big/202612/2fd912a706ce0e9faf0a2d8207bb1cde.jpg",
+        "existingSha256": "8b3fca69894fc5e7964ec1b41025fd3606c603681d8908e80ebc5c3fcc2031de",
+        "existingImageStatus": "reader unavailable; preserve prior hash; no broken-image conclusion",
+        "referenceImage": "https://www.banila.com/web/product/small/202606/677f3280269c2397ad32fa5f74035041.jpg",
+        "referenceVisualEvidence": "Opened the official gallery image; pink jar with CLEAN IT ZERO PINK HYDRATION TONER PAD label and pad, light background, no person or separate ad. Official page 70 pads.",
+        "sourceTermsEvidence": "https://www.banila.com/member/agreement.html Article 11(1)(8) restricts member commercial use without consent; Article 16 reserves service IP. Treat official image as reference, no license inferred.",
+        "alternative": {
+          "sourceType": "retailer_reference",
+          "page": "https://www.kurly.com/goods/1000331890",
+          "image": "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/c0356723-89b4-4c19-b5dc-eb1b2564ed83.jpg",
+          "directImageReviewed": true,
+          "visualEvidence": "Pink jar, matching label and container, pads and tweezers, light background, no person or extra advertising; retailer explicitly states 235mL/70 pads.",
+          "rightsStatus": "unverified",
+          "binaryHashVerified": false,
+          "automatedAccessVerified": false
+        },
+        "nextAction": "Check retailer source restrictions and current effective identity, then stage actual visual evidence without repeating official reference inspection."
+      },
+      {
+        "id": "listed:8ba269da160e035c8b091079",
+        "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
+        "volume": "70매",
+        "sourcePage": "https://www.banila.com/product/detail.html?cate_no=499&display_group=1&product_no=698",
+        "existingImage": "https://www.banila.com/web/product/big/202612/0ae7536c8aba739332f4bafb6151c05c.jpg",
+        "existingSha256": "9f515bdc2fa9d2665be572dce6dc218d0dbe9e7bd7d0614b6f55b6b6b26d4ccd",
+        "existingImageStatus": "reader unavailable; preserve prior hash",
+        "rejectedGalleryImage": "https://www.banila.com/web/product/small/202612/8b9e05a6b7f59c8877e0b8e85ed01ecc.jpg",
+        "rejectionReason": "40% OFF and Holiday campaign text",
+        "referenceImage": "https://www.banila.com/web/product/extra/small/202606/ae2d8cd48b156d2947df64b43c8761f3.jpg",
+        "referenceVisualEvidence": "Green jar labelled GREEN PEEL TONER PAD, apples and pads/tweezers, no person or separate ads; official page states 70 pads.",
+        "sourceTermsEvidence": "https://www.banila.com/member/agreement.html Article 11(1)(8) commercial use without consent restricted for members; Article 16 service IP. Reference only.",
+        "alternative": {
+          "sourceType": "review_catalog_reference",
+          "page": "https://cdn.powderroom.co.kr/product/88116024",
+          "image": "https://cdn.powderroom.co.kr/_next/image?q=75&url=https%3A%2F%2Fnewimage.pawco.kr%2Fzj0s7vDbqH%2F44%2F51%2F2b%2Fe6b8e8f2f5591a3543a71a65ce66f55fdb.JPG%3Fquality%3D85%26type%3Dw%26w%3D1200%26anilimit%3D100&w=3840",
+          "directImageReviewed": true,
+          "visualEvidence": "Rendered matching green jar and pad on white background, no person or added ad; source title 70 pads, same label as official gallery.",
+          "rightsStatus": "unverified",
+          "binaryHashVerified": false,
+          "automatedAccessVerified": false
+        },
+        "nextAction": "Review source-specific reuse/access conditions and actual effective identity; reuse visual observations."
+      },
+      {
+        "id": "listed:c25ccc6292bc0d823a9bac77",
+        "name": "동백 딥 콜라겐 리프팅 괄사 크림 60ml",
+        "volume": "60ml in title",
+        "sourcePage": "https://roundlab.co.kr/product/%EB%8F%99%EB%B0%B1-%EB%94%A5-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A6%AC%ED%94%84%ED%8C%85-%EA%B4%84%EC%82%AC-%ED%81%AC%EB%A6%BC-60ml/293/category/142/display/1/",
+        "referenceImage": "https://roundlab.co.kr/web/product/small/202611/fcf31843fc1ef17eb1fadac50bd37296.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Red rectangular container, printed Korean/English matching product label; tiny illustration is original package artwork, no live model or separate promotion. Official product 293 title 60ml.",
+        "existingSha256": "3e84ae30e38d3b2405acbb8f0a530d10f41054a22d3484892699b8f7d8f2875b",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "sourceTermsEvidence": "https://roundlab.co.kr/member/agreement.html Article 22(2) explicitly restricts commercial or third-party reuse of mall-owned materials without consent.",
+        "nextAction": "Find permitted alternative matching reference; don't repeat reference download."
+      }
+    ],
+    "notes": "Two retailer/review catalog image renderings visually matched; reference/technical review only. No new approved evidence or production mapping changed. Distinct image URLs were obtained from normal visible gallery links; old hashes not assigned to new images. No duplicate collector run, no deployment, no changes to IDs or recommendation logic."
   }
 }
