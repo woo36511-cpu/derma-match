@@ -167,6 +167,38 @@ test('reviewed VT listed formulas enter qualification under stable listed IDs wi
   }
 });
 
+test('current VT and GASH domestic formulas enter qualification without recommendation approval',async()=>{
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const qualificationListings=require('../src/utils/qualificationListings.js');
+  const formulas=require('../src/data/verifiedRoutineFormulas.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const expected=new Map([
+    ['listed:2779877fadfe95df22580931',{volume:'15ml',count:53,first:'정제수',last:'포타슘하이알루로네이트'}],
+    ['listed:c9d362e014700a38e8060556',{volume:'210ml',count:41,first:'정제수',last:'폴리글루타믹애씨드'}],
+  ]);
+  const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
+  for(const [id,contract] of expected){
+    const retailRow=retail.find(candidate=>candidate.id===id);
+    const source=sources[id];
+    const formula=formulas[id];
+    const bridgeRow=run([retailRow],[],[],{[id]:source}).ready[0];
+    const result=results.find(candidate=>candidate.lookupId===id);
+    assert.equal(bridgeRow.id,id);
+    assert.equal(bridgeRow.volume,contract.volume);
+    assert.equal(formula.volume,contract.volume);
+    assert.equal(formula.ingredients.length,contract.count);
+    assert.equal(formula.ingredients[0],contract.first);
+    assert.equal(formula.ingredients.at(-1),contract.last);
+    assert.ok(result?.formulaHash);
+    assert.equal(result.status,'hold');
+    assert.equal(result.gaps.includes('missing_listing_or_formula'),false);
+    assert.equal(result.gaps.includes('formula_identity_mismatch'),false);
+    assert.equal(result.draft,undefined);
+    assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
+  }
+});
+
 test('reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval',async()=>{
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
