@@ -12739,5 +12739,73 @@
       }
     },
     "notes": "Collect and persist completed successfully; actual network candidate attempts zero, 20 existing photo health audits only. Browser connection requires originating browser context. Other existing image previews unavailable; not classified as broken. Bellflower robots and three product pages unavailable in web reader; prior evidence preserved, no bypass. No new candidate or publication approval, no product ID or recommendation changes, no main merge or deployment. Existing hashes and previous ledger entries unchanged."
+  },
+  "photoPublicationVerification20261212_00": {
+    "checkedAt": "2026-12-12 00시 KST 회차",
+    "mainObserved": "97b8f9b17e30df8a2f55440c9dc2b4e542416de0",
+    "collectionRun": 48809214434,
+    "scheduledRun": 48763220173,
+    "checkpointCommit": "63fd2df013f977fee8d1558d7afd261e14b0be6e",
+    "checkpointBlob": "b3fb0b322f80781a0a88254c3ba2e9fbfb6b87b2",
+    "metrics": {
+      "effectiveRows": 8573,
+      "missingImageReference": 4052,
+      "missingWithoutRegisteredSource": 3544,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceDiscoveryPlanRows": 11,
+      "rawReviewRequired": 379,
+      "technicalHold": 142,
+      "stagedCandidateCount": 409,
+      "unreviewedCandidates": 356,
+      "readyCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 288,
+      "existingPhotoUnknown": 2337,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "productionCommitPhotoMappings": 508
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "gitDeploymentEnabled": false,
+      "latestReadyDeployment": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
+      "deploymentSha": "24f070cb582e3463cdeb118c738d5475ea857a87",
+      "productionMapIdentical": true,
+      "productionBrowserVerified": false
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true
+    },
+    "records": {
+      "listed:10be02daf5b129a074122": {
+        "name": "브이티 레티날 펩타이드 세럼",
+        "volume": "30ml",
+        "officialSku": "2472",
+        "page": "https://vtcos.cafe24.com/product/detail.html?cate_no=65&display_group=1&product_no=2472",
+        "sourceType": "official_brand_store_reference_only",
+        "image": "https://vtcos.cafe24.com/web/product/big/202606/5a70fafdc01207eee842ff5d07906cbc.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Actual image rendered: single silver dropper bottle, fluorescent yellow-green cap and label reading RETINAL PEPTIDE Serum, VT and 30 mL. White background, no people or separately added advertising. Product detail confirms 30ml and VT responsible seller. Small image is same composition; texture-only gallery image excluded. Prior mobile source identity evidence from photoPublicationVerification20261211_09 reused.",
+        "rightsStatus": "explicit_prior_permission_required_for_this_source",
+        "rightsEvidence": "https://vtcos.cafe24.com/member/agreement.html Article 7(2)(9) restricts copying, distribution or commercial use of service information without prior consent.",
+        "robotsStatus": "unverified_reader_unavailable",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Seek a separately permitted matching product photo. No need for independent SKU connection or second image source as a technical condition."
+      }
+    },
+    "newDirectVerified": 1,
+    "newPublicationApproved": 0,
+    "notes": "Latest collect and persist both succeeded, checkpoint commit and push verified. No new automated candidate attempts. Browser connector explicitly requires originating browser context; production rendering unverified. Bellflower and Logicallyskin routes remained unavailable in reader; no access bypass or allowlist expansion. Bonajour and Fation images were opened during investigation but later found in prior policy/ledger (respectively prior promotional badge and restricted manufacturer image); not counted or re-recorded as new. Existing evidence remains intact. No code, main, recommendation, product ID, schedule or deployment changes. Source gap and PR470 conflict unchanged."
   }
 }
