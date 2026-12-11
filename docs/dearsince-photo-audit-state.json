@@ -11454,5 +11454,74 @@
       "roundLab250": "Prior Olive Young and SSG exact 250ml pages remain indexed; no new image verified; do not count duplicate research as new candidate."
     },
     "limitations": "No production browser verification or local integration replay. No new approval, code change, merge, schedule change or deployment."
+  },
+  "photoPublicationVerification20261211_09": {
+    "checkedAt": "2026-12-11",
+    "collectionRun": 48668737555,
+    "checkpointSha": "a80069c476e151906acc7010f30a5f1182849b1a",
+    "metrics": {
+      "effectiveRows": 8544,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3545,
+      "attempted": 0,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 1,
+      "technicalHold": 142,
+      "mainPhotoMappings": 507,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24
+    },
+    "publication": {
+      "run": 48679191911,
+      "status": "in_progress",
+      "pinnedEvidenceStep": "success",
+      "combinedValidation": "in_progress",
+      "publishStep": "pending",
+      "readyId": "listed:136270e28249869446e032a5",
+      "note": "No duplicate publish/collection dispatch. Main evaluator still has same-page and brand-policy restrictions; branch ready does not prove main readiness. No actual production display verification."
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:10be02daf5b129a074122",
+        "name": "브이티 레티날 펩타이드 세럼",
+        "volume": "30ml",
+        "page": "https://m.vt-cosmetics.com/product/detail.html?cate_no=0&display_group=1&product_no=2472",
+        "observedProductCode": "VLPD260105",
+        "sourceType": "official_reference_only",
+        "identityEvidence": "Official indexed product detail lists name, 30ml and VT responsible seller.",
+        "imageVisualVerified": false,
+        "rightsStatus": "restricts_off_service",
+        "rightsEvidence": "https://m.vt-cosmetics.com/member/agreement.html Articles 11(1)(6), 13(2) require prior consent for off-service reuse. Mobile robots reader unavailable. No automatic access authorization.",
+        "publicationAllowed": false,
+        "nextAction": "Find allowed alternative without changing product ID."
+      },
+      {
+        "id": "lookup:vt:1843",
+        "name": "브이티 피디알엔 캡슐 크림 100",
+        "volume": "50ml",
+        "page": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+        "sourceType": "official_reference_only",
+        "image": "https://www.vt-cosmetics.com/web/product/small/202604/142337c8f0aad8899819aa8a1dc7f4a5.jpg",
+        "imageVisualVerified": true,
+        "visualEvidence": "Directly opened gallery image in web reader; clear jar with silver lid, mint capsules, PDRN CAPSULE CREAM 100, 50 mL, VT label; no person or added advertisement. Official page specifies 50ml. Main gallery photo includes a person; texture-only image also rejected. Gift offer title alone does not disqualify the clean gallery reference.",
+        "rejectedImages": [
+          {
+            "url": "https://www.vt-cosmetics.com/web/product/big/202607/3ce145097b8bbb01c14a0c446bc002d8.jpg",
+            "reason": "person/model"
+          },
+          {
+            "url": "https://www.vt-cosmetics.com/web/product/extra/small/202604/57cce0467658cf81d8c1dd3ad348f704.jpg",
+            "reason": "texture only, product packaging not identifiable"
+          }
+        ],
+        "sha256": null,
+        "rightsStatus": "restricts_off_service",
+        "rightsEvidence": "https://m.vt-cosmetics.com/member/agreement.html Articles 11(1)(6),13(2); official mall materials have explicit prior-consent restriction. Scope limited to this source.",
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable same product photo; reuse visual reference, do not repost restricted source."
+      }
+    ],
+    "limitations": "One directly viewed clean reference image, not a new publishable candidate. No main merge, deployment, schedule change, code change, or duplicate execution."
   }
 }
