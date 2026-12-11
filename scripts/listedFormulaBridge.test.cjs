@@ -259,7 +259,7 @@ test('reviewed MISSHA pore foam and hyalron cream keep their cleanser IDs and re
   }
 });
 
-test('reviewed MISSHA toner and serum keep exact domestic IDs without recommendation approval', async () => {
+test('reviewed MISSHA formulas keep exact domestic IDs without recommendation approval', async () => {
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
   const formulas=require('../src/data/verifiedRoutineFormulas.json');
@@ -269,6 +269,7 @@ test('reviewed MISSHA toner and serum keep exact domestic IDs without recommenda
   const reviewed=[
     {id:'listed:b00adf5ae2a30682015702e6',sku:'BO00112031',category:'toner',volume:'200ml',ingredientCount:48,last:'리날룰'},
     {id:'listed:1d11ff4480bee443637721f3',sku:'BO00112473',category:'serum',volume:'50ml',ingredientCount:44,last:'향료'},
+    {id:'listed:110beb90b8263bbb27ab4687',sku:'BO00103054',category:'moisturizer',volume:'40ml',ingredientCount:101,last:'시트랄'},
   ];
   for (const {id,sku,category,volume,ingredientCount,last} of reviewed) {
     const row=retail.find(candidate=>candidate.id===id);
