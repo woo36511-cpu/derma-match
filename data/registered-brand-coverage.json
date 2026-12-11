@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:42:24.483Z",
-  "baseCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+  "updatedAt": "2026-12-11T03:48:20.000Z",
+  "baseCommit": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "스트라이덱스",
+  "nextBrandKey": "시그닉",
   "counts": {
     "queue": 475,
-    "brandsChecked": 250,
+    "brandsChecked": 252,
     "brandsFullyCovered": 10,
-    "newCandidates": 0,
+    "newCandidates": 9,
     "pendingPublication": 15
   },
   "brands": {
@@ -2780,7 +2780,7 @@
         }
       ],
       "faceCareRecheck": {
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-11",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "httpStatus": 200,
         "lastPage": 1,
@@ -2792,7 +2792,7 @@
           "957"
         ],
         "status": "same_five_no_new_candidate",
-        "reconfirmedAt": "2026-12-07T02:48:24.000Z",
+        "reconfirmedAt": "2026-12-11T03:48:20.000Z",
         "cleanserSourceUrl": "https://www.bioturm.co.kr/product/list.html?cate_no=116",
         "cleanserLastPage": 1,
         "cleanserListedRows": 2
@@ -58762,17 +58762,222 @@
         "독립된 다른 허용 판매처의 추가 스킨케어 유통 범위"
       ],
       "nextAction": "올리브영 브랜드관 전체상품 총량·마지막 페이지를 재확인할 공개 경로가 생기면 보완하고, 다음 대기 브랜드 스트라이덱스로 진행."
+    },
+    "스트라이덱스": {
+      "brand": "스트라이덱스",
+      "aliases": [
+        "Stridex"
+      ],
+      "categories": {
+        "cleanser": "공식 ALL·SINGLE 폼클렌저 및 국내 판매처 클렌저·오일을 기존 검색 기록에 대조.",
+        "toner": "공식 단품 패드 3건 및 올리브영 맥스플러스 1건 누락.",
+        "serum": "공식 목록에 대상 없음. 국내 유통 전체 미확인.",
+        "moisturizer": "공식 목록에 대상 없음. 국내 유통 전체 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://stridex.co.kr/37",
+          "scope": "공식 ALL",
+          "lastPage": 1,
+          "listed": 4
+        },
+        {
+          "url": "https://stridex.co.kr/38",
+          "scope": "공식 SINGLE",
+          "lastPage": 1,
+          "listed": 4
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001522",
+          "scope": "브랜드 추천 진열·직접 상세",
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://stridex.co.kr/sitemap.xml",
+          "status": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:55306e79352c4f43ba868bd2",
+          "brand": "스트라이덱스",
+          "brandAlias": "Stridex",
+          "name": "스트라이덱스 어성초 카밍 패드",
+          "category": "toner",
+          "volume": "70매",
+          "sourceProductId": "192",
+          "listingUrl": "https://stridex.co.kr/SHOP/?idx=192",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018876208ko.jpg?l=ko",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 811
+        },
+        {
+          "id": "listed:1b2a9cd6f2ce84db6551b46a",
+          "brand": "스트라이덱스",
+          "brandAlias": "Stridex",
+          "name": "스트라이덱스 센시티브 패드",
+          "category": "toner",
+          "volume": "55매",
+          "sourceProductId": "190",
+          "listingUrl": "https://stridex.co.kr/SHOP/?idx=190",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0011/A00000011473123ko.jpg?l=ko",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 811
+        },
+        {
+          "id": "listed:372302de86d49cc0807205f7",
+          "brand": "스트라이덱스",
+          "brandAlias": "Stridex",
+          "name": "스트라이덱스 센시티브 패드",
+          "category": "toner",
+          "volume": "90매",
+          "sourceProductId": "193",
+          "listingUrl": "https://stridex.co.kr/SHOP/?idx=193",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0011/A00000011416623ko.jpg?l=ko",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 811
+        },
+        {
+          "id": "listed:8e0fa47de98dec14ac6705d6",
+          "brand": "스트라이덱스",
+          "brandAlias": "Stridex",
+          "name": "스트라이덱스 맥스플러스 패드",
+          "category": "toner",
+          "volume": "55매",
+          "sourceProductId": "A000000205870",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205870",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020587021ko.jpg?l=ko",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 811
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 동적 전체 목록의 마지막 페이지",
+        "공개 사이트맵",
+        "추가 국내 판매처 전체 목록"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-11"
+    },
+    "슬로소피": {
+      "brand": "슬로소피",
+      "aliases": [
+        "SLOSOPHY"
+      ],
+      "categories": {
+        "cleanser": "더 세럼 클렌저 기존 검색 기록 확인.",
+        "toner": "뉴티놀 토너 기존 검색 기록 확인.",
+        "serum": "공식 단품 4건 누락 후보.",
+        "moisturizer": "공식 트러플 멜팅 크림 1건 누락 후보. 뉴트리 다이브 크림은 기존 검색 기록."
+      },
+      "sources": [
+        {
+          "url": "https://www.slosophy.com/product/list.html?cate_no=59",
+          "scope": "공식 전체",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listed": 9
+        },
+        {
+          "url": "https://www.slosophy.com/product/list.html?cate_no=59&page=2",
+          "scope": "공식 전체 마지막 페이지",
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.eqlstore.com/brands/main?brndCategoryNumber=BDMA01G17",
+          "scope": "EQL 공개 브랜드 목록",
+          "status": "partial"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A011592",
+          "scope": "올리브영 브랜드관",
+          "status": "partial"
+        }
+      ],
+      "candidates": [
+        {
+          "name": "슬로소피 펩타이드 콜라겐 퍼밍 세럼",
+          "brand": "슬로소피",
+          "category": "serum",
+          "sourceProductId": "97",
+          "listingUrl": "https://www.slosophy.com/product/%EC%8A%AC%EB%A1%9C%EC%86%8C%ED%94%BC-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%8D%BC%EB%B0%8D-%EC%84%B8%EB%9F%BC/97/category/59/display/1/",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_exact_packaging_and_image"
+        },
+        {
+          "name": "슬로소피 히알루론산 수분 세럼",
+          "brand": "슬로소피",
+          "category": "serum",
+          "sourceProductId": "95",
+          "listingUrl": "https://www.slosophy.com/product/%EC%8A%AC%EB%A1%9C%EC%86%8C%ED%94%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC/95/category/59/display/1/",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_exact_packaging_and_image"
+        },
+        {
+          "name": "슬로소피 시카 티트리 진정 세럼",
+          "brand": "슬로소피",
+          "category": "serum",
+          "sourceProductId": "96",
+          "listingUrl": "https://www.slosophy.com/product/%EC%8A%AC%EB%A1%9C%EC%86%8C%ED%94%BC-%EC%8B%9C%EC%B9%B4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%84%B8%EB%9F%BC/96/category/59/display/1/",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_exact_packaging_and_image"
+        },
+        {
+          "name": "슬로소피 핑크 랩프팅 세럼",
+          "brand": "슬로소피",
+          "category": "serum",
+          "sourceProductId": "133",
+          "listingUrl": "https://www.slosophy.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90%ED%85%9C-%EC%8A%AC%EB%A1%9C%EC%86%8C%ED%94%BC-%ED%95%91%ED%81%AC-%EB%9E%A9%ED%94%84%ED%8C%85-%EC%84%B8%EB%9F%BC-pcl-%EC%8B%A4%EB%A6%AC%ED%94%84%ED%8C%85-%ED%83%84%EB%A0%A5-%EB%B3%BC%EB%A5%A8-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%A7%91%EC%A4%91-%EC%BC%80%EC%96%B4/133/category/59/display/1/",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "volume": "30ml",
+          "registration": "awaiting_exact_packaging_and_image"
+        },
+        {
+          "name": "슬로소피 NAD 브라운 트러플 멜팅 크림",
+          "brand": "슬로소피",
+          "category": "moisturizer",
+          "sourceProductId": "136",
+          "listingUrl": "https://www.slosophy.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90%ED%85%9C-%EC%8A%AC%EB%A1%9C%EC%86%8C%ED%94%BC-nad-%EB%B8%8C%EB%9D%BC%EC%9A%B4%ED%8A%B8%EB%9F%AC%ED%94%8C-%EB%A9%9C%ED%8C%85%ED%81%AC%EB%A6%BC-13%EC%A2%85-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4/136/category/59/display/1/",
+          "checkedAt": "2026-12-11",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "awaiting_exact_packaging_and_image"
+        }
+      ],
+      "unconfirmed": [
+        "나머지 단품 용량과 식별 사진",
+        "올리브영·EQL 브랜드관 마지막 페이지",
+        "공개 사이트맵"
+      ],
+      "nextAction": "공식 또는 허용 판매처 본품 패키지로 용량·식별 사진을 대조하고 검색 등록.",
+      "status": "partial",
+      "checkedAt": "2026-12-11"
     }
   },
   "publication": {
     "checkedAt": "2026-12-11T01:42:24.483Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-11T01:42:24.483Z",
-      "latestMain": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-      "mainWorkflowRunId": 48691968288,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-11T03:48:20.000Z",
+      "latestMain": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
+      "mainWorkflowRunId": 48704757387,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
       "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
       "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
@@ -58795,7 +59000,8 @@
         "listed:51eb386dd3ba26da204170bd",
         "listed:08758904381c756bdd0d4133"
       ],
-      "pendingSearchCount": 15
+      "pendingSearchCount": 15,
+      "historicalQuotaFailureSupersededByReadyDeployment": true
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -59494,8 +59700,8 @@
       "status": "in_progress"
     },
     "latestVerifiedMainCandidate": {
-      "sha": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
-      "workflowRunId": 48525710667,
+      "sha": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
+      "workflowRunId": 48704757387,
       "conclusion": "success"
     },
     "requestCreatedThisBatch": false,
@@ -59720,7 +59926,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 0,
+    "currentRoundProductionSearchVerified": 2,
     "currentRoundFormulaResultsCounted": false,
     "pendingReason": "직전 운영 배포 요청 후 최소 6시간이 지나지 않았고 최신 main 병합 커밋의 전체 회귀 검사가 진행 중이어서 이번 구간의 새 요청을 만들지 않음.",
     "mainExactLookupVerified": 3,
@@ -59839,7 +60045,27 @@
       "photoPipelinePr": 764
     },
     "searchRegistrationPending": 15,
-    "mainWorkflowConclusion": null
+    "mainWorkflowConclusion": null,
+    "classificationRecheck": {
+      "checkedAt": "2026-12-11T03:48:20.000Z",
+      "mainCommit": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
+      "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
+      "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
+      "pr": 786,
+      "excludedOintmentIds": [
+        "listed:86f1f719270bec78aa2be9da",
+        "listed:60a0826d2f56a2daea0d8c3e",
+        "listed:c666de3fba6f58657eb4b90c",
+        "listed:3b54f49300a0763953e6a296"
+      ],
+      "liveOintmentCards": 0,
+      "unrelatedTonerSearchMatch": true,
+      "liveSunscreenIds": [
+        "lookup:cellfusionc:567",
+        "lookup:cellfusionc:636"
+      ],
+      "localSearchAndCompatibilityTestsPassed": 22
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -59847,28 +60073,26 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "스튜디오17"
+      "스트라이덱스",
+      "슬로소피"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 0,
-    "mainSearchRegistered": 9,
-    "productionSearchVerified": 0,
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 9,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 2,
     "pendingValidation": [
       {
-        "commit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "runId": 48691968288,
-        "status": "main_ci_in_progress",
-        "sourcePr": 808,
+        "pr": 811,
+        "head": "28b143301b3b84b4f77f8b6bdf67e862283e4d2b",
+        "runId": 48708247707,
+        "status": "in_progress",
         "lookupIds": [
-          "listed:d35ea13358253d1471bcd168",
-          "listed:6455e409bb0fe2aad1cb42d2",
-          "listed:55edbb44aef5620aee1876f3",
-          "listed:0d0b92688f4182a5c28d4d42",
-          "listed:ceb945010e18b7330efa2540",
-          "listed:dafd6bdf01f9d9ae7df16de9",
-          "listed:d33821a07b38a820744c94f6",
-          "listed:51eb386dd3ba26da204170bd",
-          "listed:08758904381c756bdd0d4133"
+          "listed:55306e79352c4f43ba868bd2",
+          "listed:1b2a9cd6f2ce84db6551b46a",
+          "listed:372302de86d49cc0807205f7",
+          "listed:8e0fa47de98dec14ac6705d6"
         ]
       }
     ],
@@ -59949,19 +60173,23 @@
         "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
       }
     ],
-    "nextBrandKey": "스트라이덱스",
+    "nextBrandKey": "시그닉",
     "blockedSources": [],
     "unconfirmedSources": [
-      "스튜디오17 올리브영 공개 브랜드관 전체상품 총량과 실제 마지막 페이지",
-      "스튜디오17 독립 허용 판매처의 추가 스킨케어 유통 범위"
+      "올리브영 동적 전체 목록의 마지막 페이지",
+      "공개 사이트맵",
+      "추가 국내 판매처 전체 목록",
+      "나머지 단품 용량과 식별 사진",
+      "올리브영·EQL 브랜드관 마지막 페이지",
+      "공개 사이트맵"
     ],
     "postMergeProductionGate": {
-      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-11T01:42:24.483Z",
-      "latestMain": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-      "mainWorkflowRunId": 48691968288,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-11T03:48:20.000Z",
+      "latestMain": "2305e4f227d4cbd1731b43d7074a669ae7ea309a",
+      "mainWorkflowRunId": 48704757387,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
       "aliasDeploymentId": "dpl_AnCddn2CguMxHvMSZLcN23PmnP2v",
       "latestRequestCreatedAt": "2026-12-10T22:43:34.286Z",
@@ -59984,14 +60212,16 @@
         "listed:51eb386dd3ba26da204170bd",
         "listed:08758904381c756bdd0d4133"
       ],
-      "pendingSearchCount": 15
+      "pendingSearchCount": 15,
+      "historicalQuotaFailureSupersededByReadyDeployment": true
     },
     "queueValidation": {
       "count": 475,
-      "brandsChecked": 250,
+      "brandsChecked": 252,
       "brandsFullyCovered": 10,
-      "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76"
-    }
+      "mainCommit": "2305e4f227d4cbd1731b43d7074a669ae7ea309a"
+    },
+    "productionNewSearchVerified": 0
   },
   "formulaReviewHandoffs": [
     {
