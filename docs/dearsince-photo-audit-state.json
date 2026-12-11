@@ -12251,5 +12251,131 @@
       "newSuccessfulVisualReviews": 0
     },
     "limitations": "Web reader could not display the six original images or source terms; this is not evidence of broken image, access prohibition or lack of rights. Browser connector requires originating browser context. No code, merge, deployment, product ID, recommendation or schedule changes. Scheduled run still distinct from successful manual run; no new source-gap or bundle exclusion impact established."
+  },
+  "photoPublicationVerification20261211_18": {
+    "checkedAt": "2026-12-11T18:22:45+09:00",
+    "mainObserved": "166a65648292e0e4b9d63b4ac87babf2b8d609ed",
+    "collectionRun": 48741542400,
+    "collectionEvent": "workflow_dispatch",
+    "scheduledRun": 48633896859,
+    "recoveryRun": 48752272303,
+    "recoveryResult": "Recent or active collection; no recovery needed.",
+    "persistCommit": "4e4355d814bfab3f9e361299fdd931d079a7a4d2",
+    "checkpointSha": "e2a18f2afe8428ce818675a18822daaa1a4781ec",
+    "metrics": {
+      "effectiveRows": 8568,
+      "missingImageReference": 4052,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3544,
+      "excludedNonSingleListingRows": 876,
+      "rawReviewRequired": 379,
+      "stagedCandidateCount": 409,
+      "readyCount": 0,
+      "unreviewedCandidates": 356,
+      "technicalHold": 142,
+      "existingPhotoHealthy": 278,
+      "existingPhotoUnknown": 2248,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 508,
+      "metricsAsOfRun": 48741542400
+    },
+    "pilot": {
+      "records": 16,
+      "previouslyRecordedVisualMatches": 14,
+      "unresolved": 2,
+      "previousEvidencePreserved": true
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "gitDeploymentEnabled": false,
+      "directReviewedApprovalIds": 42,
+      "directReviewedApprovalIdsMissingFromMainPhotoMap": 0,
+      "productionBrowserVerified": false,
+      "productionDeploymentNotRecheckedThisRun": true
+    },
+    "analysis": {
+      "unreviewedMissingPhotoCandidates": 356,
+      "brandPolicyRightsUnverified": 46,
+      "brandPolicyPriorPermissionOrRestriction": 310,
+      "all356HaveLegacyPublicationAllowedFalse": true,
+      "legacyFlagNotReadByMainPrepareGate": true,
+      "mainStageStillRequiresMatchingPageForReplacement": true,
+      "actualNewBlockBySkuOrSecondSourceNotDemonstrated": true,
+      "scope": "Counts reflect stored brand policy, not independent legal conclusions or actual visual approval. Unverified is not equivalent to prohibited."
+    },
+    "sourceInvestigations": [
+      {
+        "id": "listed:1a25fa687a5462e129368eae",
+        "name": "에센셜 미셀라 워터 200ml",
+        "volume": null,
+        "sourcePage": "https://comfortzone.kr/product/%EC%97%90%EC%84%BC%EC%85%9C-%EB%AF%B8%EC%85%80%EB%9D%BC-%EC%9B%8C%ED%84%B0-200ml/57/category/24/display/1/",
+        "image": "https://ecimg.cafe24img.com/pg2520b03905489046/comzonekr/web/product/big/20261203/0eeb817faea7130bca24922d1973bda9.png",
+        "existingCollectorSha256": "53f357b1cb46f8d5e2a2c15fb20ab303979b8c33a364983089c3d6377de79f9f",
+        "existingEvidencePreserved": true,
+        "directImageReviewed": false,
+        "visualStatus": "web_reader_cannot_render_image_or_exact_page",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "metadataEvidence": [
+          {
+            "page": "https://comfortzone.kr/product/list.html?cate_no=24",
+            "observation": "Official face catalog names Essential Micellar Water 200ml."
+          }
+        ],
+        "nextAction": "Review actual image in allowed browser; preserve existing hashes, no repeat collection or claim of broken image."
+      },
+      {
+        "id": "listed:00fc23e7a726e259c15eb81c",
+        "name": "스페시픽 유스 세럼",
+        "volume": null,
+        "sourcePage": "https://aespia.co.kr/product/%EC%8A%A4%ED%8E%98%EC%8B%9C%ED%94%BD-%EC%9C%A0%EC%8A%A4-%EC%84%B8%EB%9F%BC/34/category/175/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202603/cd187feec8b3ed7eea6f8e7e9a6be46b.jpg",
+        "existingCollectorSha256": "443e50afd9de0be929b0c6e24af1a537aaddc3456b3046e28d79c75a48bfc308",
+        "existingEvidencePreserved": true,
+        "directImageReviewed": false,
+        "visualStatus": "web_reader_cannot_render_image_or_exact_page",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "metadataEvidence": [],
+        "nextAction": "Review actual image in allowed browser; preserve existing hashes, no repeat collection or claim of broken image."
+      },
+      {
+        "id": "listed:02cb73ceb16c0ba26567c920",
+        "name": "퓨어리티 클렌징 밀크",
+        "volume": null,
+        "sourcePage": "https://aespia.co.kr/product/%ED%93%A8%EC%96%B4%EB%A6%AC%ED%8B%B0-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC/85/category/174/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202201/9a576f5d16118106137554aa52adbc69.jpg",
+        "existingCollectorSha256": "287b869f5f90a4e5d4717b1630ea097c25dc283abfa17df25f423557bf6738f0",
+        "existingEvidencePreserved": true,
+        "directImageReviewed": false,
+        "visualStatus": "web_reader_cannot_render_image_or_exact_page",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "metadataEvidence": [
+          {
+            "page": "https://www.doctorskin.kr/m/product.html?GfDT=bm54W1s%3D&branduid=900483&cur_code=011014001&mcode=014&scode=001&search=&sort=viewcnt&type=X&xcode=011",
+            "observation": "Retailer names Sothys Purity Cleansing Milk 200ml, Espia, France; exact registered volume not established."
+          },
+          {
+            "page": "https://www.glowpick.com/products/99293/details",
+            "observation": "Lists 200ml and 500ml variants; do not infer volume from name alone."
+          }
+        ],
+        "nextAction": "Review actual image in allowed browser; preserve existing hashes, no repeat collection or claim of broken image."
+      }
+    ],
+    "changes": {
+      "newCollectionCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0,
+      "existingCandidateVisualReviewAttempts": 3,
+      "newSuccessfulVisualReviews": 0
+    },
+    "limitations": "Exact image and page previews unavailable; connected browser requires originating browser context. Last successful collector metrics are unchanged and not a fresh export of the current main. No code, merge, deployment, product ID, recommendation or schedule changes."
   }
 }
