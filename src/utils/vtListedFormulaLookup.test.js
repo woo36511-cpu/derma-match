@@ -50,6 +50,8 @@ test.each([
   ["listed:cae67a67a71e6af10da626bb", "lookup:vt:1843", "moisturizer", "50ml", 61, true],
   ["listed:837ae91def8ff1054e80365a", "lookup:vt:1031", "serum", "15ml", 59, false],
   ["listed:689eb65cb531bb63d20c3bdb", "lookup:vt:2312", "cleanser", "200ml", 43, false],
+  ["listed:c5cf5aa908dfd2bf055fafdf", "listed:99eefd5f35e5bc35eae3180f", "serum", "30ml", 31, false],
+  ["listed:d0621abb9545ae3cd4829758", "listed:358a24bbf3af56c08945b869", "serum", "50ml", 43, false],
 ])("reuses reviewed domestic catalog formula for listed VT promotion %s without changing its experience ID", (id, formulaLookupId, category, volume, ingredientCount, hydrationSignal) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, formulaLookupId, category, volume, listingOnly: true, formulaVerified: false });
@@ -66,9 +68,7 @@ test.each([
 
 test.each([
   ["listed:2779877fadfe95df22580931", "15ml"],
-  ["listed:c5cf5aa908dfd2bf055fafdf", "30ml"],
   ["listed:35f933401911aa3610f156cb", "30ml"],
-  ["listed:d0621abb9545ae3cd4829758", "50ml"],
 ])("keeps the unresolved VT listing %s searchable but formula-unpublished", (id, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ formulaVerified: false });
