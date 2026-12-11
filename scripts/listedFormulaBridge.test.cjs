@@ -149,6 +149,31 @@ test('Sidmool 77426 connects the domestic 250ml formula without recommendation a
   assert.equal(approvals.some(row => row.lookupId === id), false);
 });
 
+test('Bioturm advanced 200ml keeps the exact domestic disclosure under its existing listed ID', async () => {
+  const id = 'listed:8aca351193c771355c6a4d89';
+  const listing = retail.find(row => row.id === id);
+  const source = sources[id];
+  const formulas = require('../src/data/verifiedRoutineFormulas.json');
+  const approvals = require('../src/data/catalogRecommendationApprovals.json');
+  const qualificationListings = require('../src/utils/qualificationListings.js');
+  const { evaluateBatch } = await import('./qualification/evaluate.mjs');
+  const bridged = run([listing], [], [], { [id]: source }).ready[0];
+  assert.equal(bridged.id, id);
+  assert.equal(bridged.volume, '200ml');
+  assert.equal(source.sourceProductId, 'A000000207641');
+  assert.equal(formulas[id].sourceUrl, bridged.officialUrl);
+  assert.equal(formulas[id].ingredients.length, 20);
+  assert.equal(formulas[id].ingredients[6], '세티아릴알코올');
+  assert.equal(formulas[id].ingredients[8], '스쿠알렌');
+  const listings = qualificationListings(base, expansion, retail, sources);
+  const result = evaluateBatch({ listings, formulas, approvals, scopeCheck })
+    .find(row => row.lookupId === id);
+  assert.ok(result?.formulaHash);
+  assert.equal(result.status, 'hold');
+  assert.equal(result.gaps.includes('formula_identity_mismatch'), false);
+  assert.equal(approvals.some(row => row.lookupId === id), false);
+});
+
 test('historical variable-length listed IDs remain in the review inventory',()=>{
   for(const length of [20,21,22,24]){
     const id='listed:'+ 'a'.repeat(length), p={...seed[0],id};
