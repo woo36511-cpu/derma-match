@@ -46,3 +46,27 @@ test('seven listed products traverse exact parser, real publisher, and unchanged
     assert.equal((await read(out))[p.id],undefined,'invalid hash cannot publish');
   }finally{await rm(dir,{recursive:true,force:true});}
 });
+
+test('volume hints are research-only and reviewed exact identity may fill missing size without rewriting IDs',()=>{
+  const id='listed:aaaaaaaaaaaaaaaaaaaaaaaa';
+  const row={id,name:'Example serum 100ml',brand:'Example',category:'serum',listingUrl:'https://shop.example/item/1',sourceMarket:'KR'};
+  const source={...row,volume:'100 mL',officialUrl:'https://brand.example/product/1',identityReference:'https://brand.example/product/1'};
+  const run=(p,s)=>bridge.buildListedBridge([p],[],[],s?{[id]:s}:{},()=>null);
+  assert.equal(bridge.normalizeVolume('100㎖'),'100ml');
+  assert.equal(bridge.normalizeVolume(' 50 그램 '),'50g');
+  assert.equal(bridge.titleVolumeHint('Example serum 100ml, 1개'),'100ml');
+  for(const name of ['Example 100ml + 200ml','Example 100ml x 2','Example 100ml 세트'])assert.equal(bridge.titleVolumeHint(name),null);
+  const original=structuredClone(row);
+  const missing=run(row,null);
+  assert.equal(missing.rows[0].volumeHint,'100ml');
+  assert.equal(missing.ready.length,0);
+  const matched=run(row,source);
+  assert.equal(matched.ready[0].volume,'100ml');
+  assert.equal(matched.ready[0].id,id);
+  assert.deepEqual(row,original);
+  assert.equal(run(row,{...source,volume:'200ml'}).ready.length,0);
+  assert.equal(run(row,{...source,identityReference:undefined}).ready.length,0);
+  assert.equal(run({...row,volume:'200ml'},source).ready.length,0);
+  assert.equal(run({...row,volume:'100㎖'},source).ready[0].volume,'100ml');
+  assert.equal(run({...row,volume:'70매'},source).ready.length,0);
+});

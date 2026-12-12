@@ -536,7 +536,8 @@ async function main(source, output, previousPath) {
     if (listedStatus.has(product.id) && !listedReady.has(product.id)) {
       const state = listedStatus.get(product.id);
       reports.set(product.id, { name: product.name, volume: product.volume,
-        listingUrl: product.listingUrl, status: state.status, retryAction: state.status });
+        listingUrl: product.listingUrl, status: state.status, retryAction: state.status,
+        ...(state.volumeHint ? { volumeHint: state.volumeHint, volumeHintStatus: state.volumeHintStatus } : {}) });
       return [];
     }
     if (discontinued.has(product.id) || getAdultFacialScopeIssue(product)) {
