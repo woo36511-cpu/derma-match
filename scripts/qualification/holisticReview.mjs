@@ -32,18 +32,22 @@ export function validHolisticFact(key,x){
  if(key==='precautions')return x?.value==='ordinary_use_precautions'&&typeof x.quote==='string'&&/이상|자극|상처|붉|가려|irritation|discontinue|wound/iu.test(x.quote);
  return false;
 }
-export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,functionalReviewRecord,now=Date.now()}){
+export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,functionalReviewRecord,now=Date.now(),allowUnknownTexture=true}){
  if(!categories.has(f.category))return {status:'outside_policy',gaps:[]};
  if(existing)return {status:'existing_profile_review',gaps:[]};
  const facts=Object.fromEntries(keys.map(k=>[k,get(k)]).filter(([,x])=>x&&current(x.checkedAt,now)&&x.unresolvedConflict!==true));
  const value=k=>facts[k]?.value;
  const cleanser=f.category==='cleanser';
- const gaps=keys.filter(k=>!facts[k]).map(k=>'collect_'+k);
+ // Only an absent texture may use the restricted, target-confirmed route.
+ // A contradictory or invalid submitted texture is still a hold; do not
+ // reinterpret it as missing. Oily/combination need verified finish evidence.
+ const targetLimited=allowUnknownTexture&&!facts.texture&&!Object.hasOwn(e?.facts??{},'texture')&&['dry','normal','normal_dry'].includes(value('skinTarget'));
+ const gaps=keys.filter(k=>!facts[k]&&!(k==='texture'&&targetLimited)).map(k=>'collect_'+k);
  if(!current(f.checkedAt,now))gaps.push('recheck_current_formula');
  if(value('facialUse')!=='face')gaps.push('face_use_unverified');
  if(typeof value('useDirections')!=='string'||!value('useDirections').trim())gaps.push('directions_unverified');
  if(value('role')!==(cleanser?'cleansing':'hydration'))gaps.push('ordinary_role_unverified');
- if(!Object.hasOwn(texturePoints,value('texture')))gaps.push('texture_unverified');
+ if(!targetLimited&&!Object.hasOwn(texturePoints,value('texture')))gaps.push('texture_unverified');
  for(const k of ['skinTarget','routineFormat','precautions'])if(!validHolisticFact(k,facts[k]))gaps.push('review_'+k);
  const target=Object.hasOwn(targetBands,value('skinTarget'))?targetBands[value('skinTarget')]:null;
  const signals=Object.fromEntries(Object.entries(ingredients).map(([k,re])=>[k,f.ingredients.filter(x=>re.test(normalize(x)))]));
@@ -67,10 +71,11 @@ export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,e
  if(gaps.length)return {status:'needs_evidence',gaps:[...new Set(gaps)],signals,facts};
  // Distinct axes: target skin is not inferred from texture; ingredient families
  // contribute a bounded routing value only, never amount, effect or safety.
- const texture=value('texture'),role=value('role'),category=f.category==='moisturizer'?'cream':f.category;
- const careProfile={hydrationSupport:cleanser?0:signals.humectant.length&&signals.emollient.length?5:3,lightweightFit:texturePoints[texture],soothingSupport:0,congestionSupport:0,barrierSupport:0};
+ const texture=targetLimited?null:value('texture'),role=value('role'),category=f.category==='moisturizer'?'cream':f.category;
+ const ruleVersion=targetLimited?'holistic-ordinary-target-limited-v2':HOLISTIC_RULE;
+ const careProfile={hydrationSupport:cleanser?0:signals.humectant.length&&signals.emollient.length?5:3,lightweightFit:targetLimited?0:texturePoints[texture],soothingSupport:0,congestionSupport:0,barrierSupport:0};
  const caution=['공식 사용법을 따르고 이전에 반응한 성분이 있으면 피하세요.','처음에는 소량으로 확인하고 자극이 나타나면 중단하세요.'];
- const assessment={ruleVersion:HOLISTIC_RULE,kind:'internal_conservative_assessment',targetBasis:'manufacturer_target_not_measured_skin_fit',textureBasis:'manufacturer_description_not_measured',formulaSignals:signals,axisBasis:{hydrationSupport:cleanser?'rinse-off, no retained hydration claim':'verified presence of humectant/emollient families; conservative routing only',lightweightFit:'reviewed descriptive texture',soothingSupport:'unknown, no ranking contribution',congestionSupport:'unknown, no ranking contribution',barrierSupport:'unknown, no ranking contribution'},postWashComfort:'unconfirmed',measuredHydration:false,measuredTolerability:false,clinicalEfficacyValidated:false};
- const draft={lookupId,name:f.name,brand:listing.brand,category,volume:f.volume,usageArea:'face',hydrationLevel:target.level,texture,concerns:[role],ingredients:[...new Set([...signals.humectant,...signals.emollient,...signals.lipids,...signals.surfactant])],fullIngredients:f.ingredients,careProfile,skinTypes:target.skin,shortReason:'공식 용도·대상 피부·제형과 전성분 기반의 보수적 기본관리 비교 후보',caution,sensitivitySafe:false,beginnerFriendly:false,link:f.sourceUrl,usageType:category,usage:{when:'공식 사용법에 따름',howToUse:[value('useDirections')],caution},catalogAudit:{status:'reviewed',reviewedAt:facts.useDirections.checkedAt.slice(0,10),formulaStatus:'domestic_official',careProfileSource:'internal_conservative_assessment',careProfileNote:'제조사 표시와 성분 분류 기반 내부 비교값. 실제 보습량·세안 후 당김·내약성·효능 미확인.',qualificationRuleVersion:HOLISTIC_RULE,formulaHash:hash,assessmentBasis:facts,internalAssessment:assessment,unknownScorePolicy:'zero ranking contribution, not zero efficacy'}};
+ const assessment={ruleVersion,kind:'internal_conservative_assessment',targetBasis:'manufacturer_target_not_measured_skin_fit',textureBasis:targetLimited?'unconfirmed_no_ranking_contribution':'manufacturer_description_not_measured',formulaSignals:signals,axisBasis:{hydrationSupport:cleanser?'rinse-off, no retained hydration claim':'verified presence of humectant/emollient families; conservative routing only',lightweightFit:targetLimited?'unknown, no ranking contribution':'reviewed descriptive texture',soothingSupport:'unknown, no ranking contribution',congestionSupport:'unknown, no ranking contribution',barrierSupport:'unknown, no ranking contribution'},postWashComfort:'unconfirmed',measuredHydration:false,measuredTolerability:false,clinicalEfficacyValidated:false};
+ const draft={lookupId,...(targetLimited?{recommendationScope:'ordinary_target_limited',reviewedSkinTarget:value('skinTarget')}:{}),name:f.name,brand:listing.brand,category,volume:f.volume,usageArea:'face',hydrationLevel:target.level,texture,concerns:[role],ingredients:[...new Set([...signals.humectant,...signals.emollient,...signals.lipids,...signals.surfactant])],fullIngredients:f.ingredients,careProfile,skinTypes:target.skin,shortReason:targetLimited?'공식 대상 피부·사용법과 현행 전성분을 확인한 일반 기본관리 후보 (제형·실제 사용감 미확인)':'공식 용도·대상 피부·제형과 전성분 기반의 보수적 기본관리 비교 후보',caution,sensitivitySafe:false,beginnerFriendly:false,link:f.sourceUrl,usageType:category,usage:{when:'공식 사용법에 따름',howToUse:[value('useDirections')],caution},catalogAudit:{status:'reviewed',reviewedAt:facts.useDirections.checkedAt.slice(0,10),formulaStatus:'domestic_official',careProfileSource:'internal_conservative_assessment',careProfileNote:'제조사 표시와 성분 분류 기반 내부 비교값. 실제 보습량·세안 후 당김·내약성·효능 미확인.',qualificationRuleVersion:ruleVersion,formulaHash:hash,assessmentBasis:facts,internalAssessment:assessment,unknownScorePolicy:'zero ranking contribution, not zero efficacy'}};
  return {status:'ready_for_review',gaps:[],signals,facts,draft};
 }

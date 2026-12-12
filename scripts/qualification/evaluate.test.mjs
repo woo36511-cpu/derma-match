@@ -63,7 +63,9 @@ test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchange
   const args = { formulas, listings, fingerprint };
   const integrated = mergeEvidence({ ...args, main: baseline, batches: [batch] });
   assert.deepEqual(integrated.added, ids);
-  assert.deepEqual(integrated.evidence, published);
+  const historical=structuredClone(published);
+  for(const id of ids){const {facts:prior,...meta}=batch[id],{facts:current,...currentMeta}=published[id];assert.deepEqual(currentMeta,meta);for(const [key,value] of Object.entries(prior))assert.deepEqual(current[key],value);historical[id].facts=Object.fromEntries(Object.keys(prior).map(k=>[k,current[k]]));}
+  assert.deepEqual(integrated.evidence,historical);
   assert.equal(integrated.approvalEffect, 'none');
   const repeat = mergeEvidence({ ...args, main: published, batches: [batch] });
   assert.deepEqual(repeat.added, []);
@@ -334,7 +336,8 @@ test('serial December 8 thermal and Atoderm role fields replay through native re
  assert.deepEqual(result.blocked,[]);assert.equal(result.added.length+result.updated.length,ids.length);
  assert.deepEqual(result.evidence,published);assert.equal(result.approvalEffect,'none');
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
- const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ // Historical evidence replay isolates the pre-existing policy; the new policy is independently audited below.
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck,allowUnknownTexture:false});
  const before=run(main),after=run(published),targets=new Set(ids);
  assert.deepEqual(before.filter(x=>!targets.has(x.lookupId)),after.filter(x=>!targets.has(x.lookupId)));
  for(const id of ids){const a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.equal(z.draft,undefined);assert.ok(a.gaps.includes('official_basic_role_unconfirmed'));assert.deepEqual(z.gaps,a.gaps.filter(g=>g!=='official_basic_role_unconfirmed'));assert.equal(z.estimates.sensitivitySafe,false);}
@@ -634,11 +637,11 @@ test('serial holistic structured seven fields match native reconciler and preser
  assert.deepEqual(merged.evidence,published);assert.equal(merged.approvalEffect,'none');
  const repeat=reconcileBatches({...args,main:published});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
  assert.equal(JSON.stringify([main,formulas,approvals]),snapshot);
- const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck,allowUnknownTexture:false});
  const before=run(main),after=run(published);
  assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
  const index=new Map(listings.products.map(x=>[x.id,x]));
- const gaps=(id,all)=>{const f=formulas[id],e=all[id];return holisticReview({lookupId:id,listing:index.get(id),formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k]}).gaps};
+ const gaps=(id,all)=>{const f=formulas[id],e=all[id];return holisticReview({lookupId:id,listing:index.get(id),formula:f,hash:fingerprint(f),evidence:e,get:k=>e.facts[k],allowUnknownTexture:false}).gaps};
  const changes=ids.map(id=>{const row=after.find(x=>x.lookupId===id);assert.equal(row.status,'hold');assert.equal(row.draft,undefined);for(const [key,fact] of Object.entries(main[id].facts))assert.deepEqual(published[id].facts[key],fact);const prev=gaps(id,main),next=gaps(id,published);for(const key of Object.keys(batch[id].facts)){assert.ok(!next.includes('collect_'+key));assert.ok(!next.includes('review_'+key));}return {id,before:prev,after:next};});
  console.log('HOLISTIC_SERIAL '+JSON.stringify({changes,addedFacts:merged.addedFacts,approvalEffect:'none'}));
  const {execFileSync}=await import('node:child_process');
@@ -878,7 +881,7 @@ test('functional four-state full-catalog baseline comparison and AVCA identity l
  const [evidenceById,formulas,approvals,base,expansion,retail,sources,records]=await Promise.all([
  read('../../src/data/catalogQualificationEvidence.json'),read('../../src/data/verifiedRoutineFormulas.json'),read('../../src/data/catalogRecommendationApprovals.json'),read('../../src/data/routineLookupProducts.json'),read('../../src/data/routineLookupExpansion.json'),read('../../src/data/retailRoutineLookup.json'),read('../../src/data/listedFormulaSources.json'),read('../../src/data/qualificationFunctionalReviewRecords.json')]);
  const args={listings:qualificationListings(base,expansion,retail,sources),formulas,approvals,evidenceById,scopeCheck},snapshot=structuredClone({...args,scopeCheck:null});
- const before=baseline(args),after=evaluateBatch(args);
+ const before=baseline(args),after=evaluateBatch({...args,allowUnknownTexture:false});
  assert.equal(before.length,Object.keys(formulas).length);assert.equal(after.length,before.length);
  const changes=[];
  for(let i=0;i<before.length;i++){
@@ -968,3 +971,27 @@ test('actual Sidmool LHA reviewed formula remains held; isolate whole catalog ro
  const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
  console.log('LHA_CAUTION_COMPARISON '+JSON.stringify({before:counts(before),after:counts(after),affected,changed:after.filter((x,i)=>JSON.stringify(x)!==JSON.stringify(before[i])).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
 });
+
+test('new target-limited policy is the only allowed actual whole-catalog routing change',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [base,expansion,retail,sources,formulas,approvals,evidenceById,alternateEvidenceById]=await Promise.all(['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(read));
+ const listings=qualificationListings(base,expansion,retail,sources),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck};
+ const before=evaluateBatch({...args,allowUnknownTexture:false}),after=evaluateBatch(args),changes=[];
+ assert.equal(before.length,after.length);
+ for(let i=0;i<after.length;i++){
+  const b=before[i],z=after[i];assert.equal(b.lookupId,z.lookupId);
+  if(z.draft?.recommendationScope!=='ordinary_target_limited'){assert.deepEqual(z,b,z.lookupId);continue;}
+  assert.equal(b.status,'hold');assert.equal(z.status,'ready_for_integration');assert.equal(z.draft.texture,null);assert.equal(z.draft.sensitivitySafe,false);
+  assert.ok(['dry','normal','normal_dry'].includes(z.draft.reviewedSkinTarget));
+  assert.equal(z.draft.catalogAudit.internalAssessment.measuredTolerability,false);
+  assert.ok(!approvals.some(p=>p.lookupId===z.lookupId));
+  changes.push({lookupId:z.lookupId,before:b.status,after:z.status,target:z.draft.reviewedSkinTarget});
+ }
+ console.log('ORDINARY_TARGET_CATALOG_ROUTING '+JSON.stringify({total:after.length,changes,approvalEffect:'none'}));
+});
+
+import './recheckLegacyHolds.test.mjs';

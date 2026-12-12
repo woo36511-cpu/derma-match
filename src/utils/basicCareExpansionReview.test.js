@@ -6,6 +6,8 @@ import approvals from "../data/catalogRecommendationApprovals.json";
 import basic from "../data/basicCareRecommendationApprovals.json";
 import base from "../data/routineLookupProducts.json";
 import expansion from "../data/routineLookupExpansion.json";
+import retailLookup from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
 import {products} from "../data/products";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
@@ -26,7 +28,7 @@ const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이
 const surfactant=/코코일|라우로일|미리스토일|코카미도프로필베타인|코코베타인|라우릴베타인|글루코사이드|설포석시네이트|이세티오네이트|글루타메이트|타우레이트|설페이트|코코암포|아미노프로필/iu;
 const special=/클렌징\s*밤|cleansing\s*balm|패드|마스크|필링|스크럽|딥\s*클렌징|모공|미백|레티|여드름|트러블|팩\s*투\s*폼|클레이|떡솝|미스트|버블/iu;
 const alternateCleanser=/클렌징\s*오일|미셀라|클렌징\s*워터|클렌징\s*밀크|리무버/iu;
-const listingData=qualificationListings(base,expansion);
+const listingData=qualificationListings(base,expansion,retailLookup,listedSources);
 const listingMap=new Map(listingData.products.map(p=>[p.id,p]));
 const discontinued=new Set((listingData.discontinued??[]).map(p=>p.id));
 const strictIds=new Set(approvals.map(p=>p.lookupId));

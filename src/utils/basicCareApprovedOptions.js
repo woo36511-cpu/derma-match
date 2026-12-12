@@ -4,11 +4,14 @@ import registry from "../data/basicCareRecommendationApprovals.json";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
 import tiers from "./fieldEvidenceTiers";
+import reviewEvidence from "./basicCareReviewEvidence";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
 import base from "../data/routineLookupProducts.json";
 import expansion from "../data/routineLookupExpansion.json";
+import retailLookup from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
 import qualificationListings from "./qualificationListings";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
@@ -20,8 +23,8 @@ import { relatedBasicCareApprovalConflict } from "./relatedBasicCareApprovalConf
 import { basicCareSlots, slotForBasicCareScope, formulaCategoryForSlot, expandedBasicCareGate } from "./basicCareSlotPolicy";
 
 export const hasReviewedBasicCareRecords = registry.records.some(r=>r.status==="reviewed_basic");
-export function availableBasicCareSlots(records=registry.records){
- return basicCareSlots.filter(slot=>records.some(r=>r.status==="reviewed_basic"&&slotForBasicCareScope(r.scope)===slot));
+export function availableBasicCareSlots(records=registry.records,context){
+ return basicCareSlots.filter(slot=>records.some(r=>r.status==="reviewed_basic"&&slotForBasicCareScope(r.scope)===slot&&(!context||reviewEvidence.matchingTargetRecord(r,context.level))));
 }
 
 // Separate reviewed basic-care policy. Never feed unknown scores into the
@@ -29,7 +32,7 @@ export function availableBasicCareSlots(records=registry.records){
 const caution=/향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|에탄올|변성알코올|alcohol denat|레티놀|레티날|retinoid|retinol|retinal|살리실|salicyl|글라이콜릭애씨드|락틱애씨드|만델릭|글루코노락톤|벤조일퍼옥사이드|트라넥사믹|알파-알부틴|아스코빅애씨드|멘톨|캄파|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질).*(?:오일|oil)/iu;
 const humectant=/^(글리세린|프로판다이올|부틸렌글라이콜|판테놀|베타인|소듐하이알루로네이트)$/u;
 const emollient=/^(펜타에리스리틸테트라에틸헥사노에이트|하이드로제네이티드폴리\(C6-14올레핀\)|카프릴릭\/카프릭트라이글리세라이드|해바라기씨오일|하이드로제네이티드식물성오일|세테아릴알코올|스쿠알란|미네랄오일)$/u;
-const currentListings=qualificationListings(base,expansion);
+const currentListings=qualificationListings(base,expansion,retailLookup,listedSources);
 // Date-only reviewer records refer to the domestic (KST) calendar day.
 const parseReviewDate=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
 const validDate=(x,now)=>Number.isFinite(parseReviewDate(x)) && parseReviewDate(x)<=now && now-parseReviewDate(x)<=90*86400000;
@@ -38,8 +41,8 @@ export function canOfferBasicCare({safety,context,routineReview,retained,slotRev
  const category=formulaCategoryForSlot(slot);
  return safety?.blocked===false && routineReview?.safetyBlocked===false &&
  context?.isSensitive===false && context?.troubleScore===0 &&
- ['none','dehydration'].includes(context?.mainConcern) &&
- Number.isFinite(context?.level) && context.level>=1 && context.level<=4 &&
+ (['none','dehydration'].includes(context?.mainConcern)||(context?.mainConcern==='oiliness'&&context.level>=5)) &&
+ reviewEvidence.band(context?.level)!==null &&
  Array.isArray(retained) && !retained.some(p=>p.category===slot||p.category===category) &&
  slotReviews && !slotReviews[slot]?.items?.length && !slotReviews[slot]?.irritation &&
  !context.irritated?.length && context.reactionProductId==null &&
@@ -48,7 +51,7 @@ export function canOfferBasicCare({safety,context,routineReview,retained,slotRev
  !context.currentFamilies?.some(x=>["unknown","acid","retinoid","benzoyl","medicine"].includes(x));
 }
 export function confirmationAllowsBasicCare(c){
- return c?.adult===true && c?.dry===true && c?.sensitive===false && c?.activeSkinProblem===false &&
+ return c?.adult===true && typeof c?.dry==='boolean' && c?.sensitive===false && c?.activeSkinProblem===false &&
  c?.irritated===false && c?.barrierCompromised===false && c?.priorProductReaction===false &&
  Array.isArray(c?.knownAllergies) && c.knownAllergies.length===0;
 }
@@ -63,11 +66,11 @@ export function rankBasicCareOptions(rows, context={}){
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
  listingData=currentListings,formulaData=formulas,evidenceData=evidence,alternateData=alternateEvidence,strictApprovals=approvals,
  fingerprint=browserFingerprint,resolveProduct=getRoutineLookupProduct,catalogProduct=getProductById,now=Date.now()}={}){
- if(!confirmationAllowsBasicCare(confirmation))return [];
+ if(!confirmationAllowsBasicCare(confirmation)||confirmation.dry!==(reviewEvidence.band(inputs?.context?.level)==='dry'))return [];
  const results=[];
  for(const r of records){
   const id=r.lookupId,slot=slotForBasicCareScope(r.scope);
-  if(!slot||!canOfferBasicCare(inputs,slot))continue;
+  if(!slot||!canOfferBasicCare(inputs,slot)||!reviewEvidence.matchingTargetRecord(r,inputs.context.level))continue;
   if(records.filter(x=>x.lookupId===id).length!==1||strictApprovals.some(x=>x.lookupId===id)||r.status!=='reviewed_basic'||
    r.hydrationLevel!==null||r.texture!==null||r.tolerability!=='unconfirmed'||r.sensitivitySafe!==false||
    !validDate(r.checkedAt,now)||!['official_domestic_product_page','reviewed_domestic_alternate_sources'].includes(r.sourceClass)||
@@ -88,7 +91,16 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;
+  if(Object.values(reviewEvidence.targetScopeBySlot).includes(r.scope)){
+   const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
+   if(!target||JSON.stringify(target)!==JSON.stringify(r.skinTargetReview))continue;
+  }
+  if(r.categoryReview?.basis==='derived_reviewed_official_facts_v1'){
+   const derived=reviewEvidence.deriveCategoryReview({id,formula:f,hash,evidence:e,functionalReviewRecord:functionalRecords[id],now});
+   if(!derived||JSON.stringify(derived)!==JSON.stringify(r.categoryReview))continue;
+  }
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
+  if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)||e?.unresolvedConflict===true||e?.observations?.unresolvedVersionConflict===true||e?.observations?.unresolvedConflict===true)continue;
   if(functionalReview.functionalGap(functionalReview.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalRecords[id]})))continue;
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
   if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;

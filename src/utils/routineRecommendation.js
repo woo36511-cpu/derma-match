@@ -61,7 +61,7 @@ export function getRankedProductCandidates(category, level, userContext = {}) {
   let categoryProducts = products.filter(
     (product) =>
       allowedCategories.includes(product.category) &&
-      isProductAllowedForContext(product, category, userContext),
+      isProductAllowedForContext(product, category, { ...userContext, level }),
   );
   if (category === "toner" && userContext.supportTonerForSerum) {
     categoryProducts = categoryProducts.filter(product =>
@@ -184,7 +184,7 @@ export function pickAlternativeNonExfoliatingProduct(
   let candidates = products.filter(
     (product) =>
       product.category === category &&
-      isProductAllowedForContext(product, category, userContext) &&
+      isProductAllowedForContext(product, category, { ...userContext, level }) &&
       !excludedIds.includes(product.id) &&
       !hasExfoliatingActive(product),
   );

@@ -51,6 +51,16 @@ jobs:
           fi
           node -e 'const r=require(process.argv[1]);console.log(JSON.stringify(r.counts,null,2))' "$RUNNER_TEMP/qualification-report.json" >> "$GITHUB_STEP_SUMMARY"
           git diff --exit-code
+      - name: Re-evaluate all existing legacy measurement holds (read only)
+        run: |
+          node scripts/qualification/runLegacyRecheck.mjs . > "$RUNNER_TEMP/legacy-hold-recheck.json"
+          node -e 'const r=require(process.argv[1]);console.log("LEGACY_HOLD_RECHECK "+JSON.stringify({counts:r.counts,results:r.results,approvalEffect:r.approvalEffect}))' "$RUNNER_TEMP/legacy-hold-recheck.json"
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: legacy-hold-recheck
+          path: ${{ runner.temp }}/legacy-hold-recheck.json
+          retention-days: 7
       - name: Upload evaluation report
         uses: actions/upload-artifact@v4
         with:
