@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:07:38.512Z",
-  "catalogCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07",
+  "updatedAt": "2026-12-12T13:11:35.284Z",
+  "catalogCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
   "previousVerifiedFormulaRecords": 436,
   "lastCheckedLookupId": "listed:a09e67190652c8efab5833b7",
   "nextLookupIds": [
@@ -30640,11 +30640,11 @@
       "market": "KR",
       "status": "verified_official_disclosure",
       "version": "국내 공식몰 현행 동일 SKU 2212·150ml 성인 얼굴용 단품 고시",
-      "publication": "pr_open_ci_in_progress",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/864",
-      "head": "1d9f49feb92dbaa93925c75c75764b38df65b201",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "mergeCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5"
     },
     {
       "name": "아로마티카 슈퍼 티트리 수딩 젤크림",
@@ -30710,11 +30710,11 @@
       "market": "KR",
       "status": "verified_official_disclosure",
       "version": "국내 공식몰 현행 동일 SKU 2419·50ml 성인 얼굴용 단품 고시",
-      "publication": "pr_open_ci_in_progress",
+      "publication": "merged",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/864",
-      "head": "1d9f49feb92dbaa93925c75c75764b38df65b201",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "mergeCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5"
     },
     {
       "id": "listed:a09e67190652c8efab5833b7",
@@ -30740,14 +30740,14 @@
   ],
   "counts": {
     "searchEligible": 8557,
-    "verifiedInMain": 445,
-    "pendingInMain": 8112,
+    "verifiedInMain": 447,
+    "pendingInMain": 8110,
     "verifiedLedgerOnly": 4
   },
   "catalogCountCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
   "lastBatch": {
-    "checkedAt": "2026-12-12T13:07:38.512Z",
-    "catalogCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07",
+    "checkedAt": "2026-12-12T13:11:35.284Z",
+    "catalogCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
     "lookupIds": [
       "listed:a44014cb994fe52571fc8b96",
       "listed:6d8a525fed0968f759a04ed3",
@@ -30767,19 +30767,22 @@
     "identityOverlapHoldIds": [
       "listed:a09e67190652c8efab5833b7"
     ],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:a44014cb994fe52571fc8b96",
+      "listed:6d8a525fed0968f759a04ed3"
+    ],
     "counts": {
       "newlyVerifiedSources": 2,
       "reused": 0,
       "unchangedHolds": 2,
       "identityOverlapHolds": 1,
-      "newlyMerged": 0
+      "newlyMerged": 2
     },
     "pr": {
       "number": 864,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/864",
       "head": "1d9f49feb92dbaa93925c75c75764b38df65b201",
-      "status": "full_ci_in_progress",
+      "status": "merged_full_ci_read_only_replay_success",
       "readOnlyReplayRunId": 48976489881,
       "regressionRunId": 48976489835,
       "failedSupersededHead": {
@@ -30789,7 +30792,59 @@
         "productIdsBeforeAfter": {
           "listed:a09e67190652c8efab5833b7": "listed:a09e67190652c8efab5833b7"
         }
-      }
+      },
+      "mergeCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
+      "mergedAt": "2026-12-12T13:10:55Z",
+      "workflowRuns": [
+        {
+          "id": 48976489925,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489874,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489861,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489867,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489882,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489827,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489835,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48976489881,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     },
     "mainVerification": {
       "proposedChange": {
@@ -30804,13 +30859,40 @@
         "modified": [],
         "searchIdentityUnchanged": true,
         "recommendationIdsUnchanged": true
+      },
+      "activeFormulaComparison": {
+        "added": [
+          "listed:a44014cb994fe52571fc8b96",
+          "listed:6d8a525fed0968f759a04ed3"
+        ],
+        "held": [
+          "listed:a09e67190652c8efab5833b7"
+        ],
+        "removed": [],
+        "modified": []
+      },
+      "catalogPreservation": {
+        "added": [
+          "listed:a44014cb994fe52571fc8b96",
+          "listed:6d8a525fed0968f759a04ed3"
+        ],
+        "held": [
+          "listed:a09e67190652c8efab5833b7"
+        ],
+        "removed": [],
+        "changed": []
+      },
+      "productIdsBeforeAfter": {
+        "listed:a44014cb994fe52571fc8b96": "listed:a44014cb994fe52571fc8b96",
+        "listed:6d8a525fed0968f759a04ed3": "listed:6d8a525fed0968f759a04ed3",
+        "listed:a09e67190652c8efab5833b7": "listed:a09e67190652c8efab5833b7"
       }
     },
     "productionDeploymentRequested": false,
     "userRecordsModified": false,
     "recommendationEligibilityModified": false
   },
-  "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
+  "mergeCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
   "outOfScopeLookupIds": [
     {
@@ -37065,7 +37147,7 @@
   "pendingPublication": {
     "pr": 864,
     "head": "1d9f49feb92dbaa93925c75c75764b38df65b201",
-    "status": "full_ci_in_progress",
+    "status": "merged_full_ci_and_read_only_replay_success",
     "verifiedLookupIds": [
       "listed:a44014cb994fe52571fc8b96",
       "listed:6d8a525fed0968f759a04ed3"
@@ -37077,16 +37159,52 @@
     "regressionRunId": 48976489835,
     "workflowRuns": [
       {
-        "id": 48976489881,
-        "name": "Formula publication replay (read only)",
-        "status": "in_progress",
-        "conclusion": null
+        "id": 48976489925,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48976489874,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48976489861,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48976489867,
+        "name": "Serial Manyo evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48976489882,
+        "name": "Serial evidence three batches verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48976489827,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "id": 48976489835,
         "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48976489881,
+        "name": "Formula publication replay (read only)",
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
     "failedSupersededHead": {
@@ -38113,7 +38231,10 @@
         "changed": []
       }
     },
-    "productionDeploymentRequested": false
+    "productionDeploymentRequested": false,
+    "mergeCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
+    "mergedAt": "2026-12-12T13:10:55Z",
+    "handedOffToRegisteredBrandAutomation": true
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -40184,6 +40305,23 @@
         "listed:9f1c45cbbe49ffcb62284284": "listed:9f1c45cbbe49ffcb62284284"
       },
       "handedOffToRegisteredBrandAutomation": true,
+      "productionDeploymentRequested": false
+    },
+    {
+      "pr": 864,
+      "head": "1d9f49feb92dbaa93925c75c75764b38df65b201",
+      "mergeCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
+      "mergedAt": "2026-12-12T13:10:55Z",
+      "verifiedLookupIds": [
+        "listed:a44014cb994fe52571fc8b96",
+        "listed:6d8a525fed0968f759a04ed3"
+      ],
+      "heldLookupIds": [
+        "listed:a09e67190652c8efab5833b7"
+      ],
+      "readOnlyReplayRunId": 48976489881,
+      "regressionRunId": 48976489835,
+      "status": "merged_full_ci_read_only_replay_success",
       "productionDeploymentRequested": false
     }
   ],
