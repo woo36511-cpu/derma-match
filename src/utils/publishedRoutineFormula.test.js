@@ -1013,3 +1013,22 @@ test("the Anua peach milk publishes the ordered Korean 150ml formula for its exi
   expect(readOfficialFormula(null, { ...product, volume: "100ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
+
+
+test("the Athe Vital C concentrate publishes the ordered Korean 20ml formula for its existing search ID", () => {
+  const id = "listed:55deeb13ce6014c6a5ad3443";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, volume: "20ml", category: "serum", sourceProductId: "51" });
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(53);
+  expect(formula.ingredients.slice(0, 8)).toEqual([
+    "정제수", "아스코빅애씨드", "다이프로필렌글라이콜", "프로판다이올",
+    "글리세린", "에톡시다이글라이콜", "1,2-헥산다이올", "3-O-에틸아스코빅애씨드",
+  ]);
+  expect(formula.ingredients.at(-1)).toBe("시트로넬올");
+  expect(readOfficialFormula(null, { ...product, volume: "30ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+  expect(getRankedProductCandidates("serum", 5).some(candidate => candidate.id === id)).toBe(false);
+});

@@ -1,5 +1,6 @@
 import { createHash } from 'crypto';
 import { products } from '../data/products';
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRoutineReview';
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
@@ -38,7 +39,9 @@ test.each(newlyListed)('keeps the domestic Athe search-only item isolated from r
   expect(exactRoutineLookupProducts(item.name, expected.category)).toContain(item);
   expect(searchRoutineProducts(item.name, 12, false, [expected.category]).matches).toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  const reviewed = publishedFormulas[expected.id];
+  const reviewedAt = reviewed ? Date.parse(reviewed.checkedAt) : undefined;
+  expect(readOfficialFormula(null, item, reviewedAt)).toBe(reviewed ?? null);
   expect(products.some(candidate => candidate.id === expected.id)).toBe(false);
 });
 
