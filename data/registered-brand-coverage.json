@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:43:04.329Z",
-  "baseCommit": "2c29cd91c42a646575bc1538d339c9c702b18214",
+  "updatedAt": "2026-12-12T05:11:36.550Z",
+  "baseCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
   "queue": [
     {
       "key": "비오투름",
@@ -61736,15 +61736,15 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T04:43:04.329Z",
+    "checkedAt": "2026-12-12T05:11:36.550Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T04:43:04.329Z",
-      "latestMain": "2c29cd91c42a646575bc1538d339c9c702b18214",
-      "latestValidatedMain": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-      "mainWorkflowRunId": 48916235904,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
+      "checkedAt": "2026-12-12T05:11:36.550Z",
+      "latestMain": "9c35babf451b582cb03e56c796bdd34385af7574",
+      "latestValidatedMain": "2c29cd91c42a646575bc1538d339c9c702b18214",
+      "mainWorkflowRunId": 48934727038,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
       "aliasDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
       "latestRequestCreatedAt": "2026-12-12T00:42:29.763Z",
@@ -61759,11 +61759,14 @@
         "listed:e8ead17cd9cc5401ba3ed0e3",
         "listed:f34ae86d0a28e38bece5a6d3",
         "listed:8238fd50155244ba8fee56cf",
-        "listed:5c8b8652f782be4e79ca7ba2"
+        "listed:5c8b8652f782be4e79ca7ba2",
+        "listed:55e8b3b279679f46efbb9d05",
+        "listed:6360979ff31a485a3140337c",
+        "listed:3174070f424efd63040c1b09"
       ],
-      "latestMainWorkflowRunId": 48916235904,
-      "latestMainWorkflowStatus": "completed",
-      "latestMainWorkflowConclusion": "success"
+      "latestMainWorkflowRunId": 48934727038,
+      "latestMainWorkflowStatus": "in_progress",
+      "latestMainWorkflowConclusion": null
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -61857,14 +61860,14 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
-    "newlyMerged": 0,
+    "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+    "newlyMerged": 3,
     "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 841,
     "newPrHead": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-    "newPrStatus": "ci_pending",
-    "newlySubmitted": true,
+    "newPrStatus": "merged_main_ci_in_progress",
+    "newlySubmitted": false,
     "latestReadyProductionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
     "latestReadyProductionAt": "2026-12-12T00:43:03.669Z",
     "otherPendingPrs": [],
@@ -62606,7 +62609,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 48635653554,
-    "newPrMergeCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+    "newPrMergeCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
     "latestObservedProductionRequest": {
       "status": "READY",
       "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -62726,7 +62729,7 @@
     "pendingReason": "minimum_six_hours_since_last_production_request_and_latest_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 48899471957,
+    "mainWorkflowRunId": 48934727038,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
@@ -62756,7 +62759,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 1,
+    "mainSearchRegisteredThisRun": 3,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -63125,7 +63128,13 @@
       "status": "closed_unmerged",
       "reason": "all_five_products_already_registered_under_existing_lookup_ids",
       "closedAt": "2026-12-12T04:40:37Z"
-    }
+    },
+    "newPrWorkflowRunIds": [
+      48932157571,
+      48932157679,
+      48932157647,
+      48932157572
+    ]
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -63137,7 +63146,7 @@
     ],
     "recheckedBrands": [],
     "newCandidates": 3,
-    "mainSearchRegistered": 0,
+    "mainSearchRegistered": 3,
     "productionSearchVerified": 0,
     "productionNewSearchVerified": 0,
     "pendingValidation": [
@@ -63145,19 +63154,22 @@
         "id": "listed:55e8b3b279679f46efbb9d05",
         "sourcePr": 841,
         "head": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-        "status": "ci_pending"
+        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+        "status": "merged_main_ci_in_progress"
       },
       {
         "id": "listed:6360979ff31a485a3140337c",
         "sourcePr": 841,
         "head": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-        "status": "ci_pending"
+        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+        "status": "merged_main_ci_in_progress"
       },
       {
         "id": "listed:3174070f424efd63040c1b09",
         "sourcePr": 841,
         "head": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-        "status": "ci_pending"
+        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+        "status": "merged_main_ci_in_progress"
       }
     ],
     "pendingProduction": [
@@ -63196,12 +63208,30 @@
         "sourcePr": 838,
         "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
         "status": "main_ci_success_awaiting_production_gate"
+      },
+      {
+        "id": "listed:55e8b3b279679f46efbb9d05",
+        "sourcePr": 841,
+        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+        "status": "main_ci_in_progress_awaiting_production_gate"
+      },
+      {
+        "id": "listed:6360979ff31a485a3140337c",
+        "sourcePr": 841,
+        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+        "status": "main_ci_in_progress_awaiting_production_gate"
+      },
+      {
+        "id": "listed:3174070f424efd63040c1b09",
+        "sourcePr": 841,
+        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+        "status": "main_ci_in_progress_awaiting_production_gate"
       }
     ],
     "nextBrandKey": "아떼",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "2c29cd91c42a646575bc1538d339c9c702b18214",
+      "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
       "count": 475,
       "brandsChecked": 264,
       "brandsFullyCovered": 11
