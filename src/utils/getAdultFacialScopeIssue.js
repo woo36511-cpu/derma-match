@@ -27,6 +27,8 @@ const lashListings = new Set([
 module.exports = function getAdultFacialScopeIssue(product) {
   const name = String(product?.name ?? "").normalize("NFKC");
   const scope = product?.usageArea;
+  // Exclude only explicit cleansing balms; retain saved IDs and original catalog records.
+  if (product?.category === "cleansing_balm" || /클렌징\s*밤|클렌저\s*밤|\bcleansing[\s-]*balm\b/iu.test(name)) return "클렌징밤 제외 범위";
   if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";
   // The official detail for this listing identifies it as a North America-only SKU.
