@@ -215,15 +215,8 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedPages": 7,
-      "usefulPages": 7,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 33,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "biodance": {
       "name": "바이오던스",
@@ -832,15 +825,20 @@
     },
     "etude": {
       "name": "에뛰드",
-      "checkedPages": 4,
-      "usefulPages": 4,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/category/skin-care/",
+        "/product/category/skin-care/page/2/",
+        "/product/category/cleanser/",
+        "/product/category/cleanser/page/2/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 23,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "faceshop": {
       "name": "더페이스샵",
@@ -45112,7 +45110,8 @@
     "laroche-posay.us": 1797081924804,
     "coupang.com": 1797087724709,
     "oliveyoung.co.kr": 1797093148839,
-    "aestura.com": 1797140514003
+    "aestura.com": 1797140514003,
+    "etude.com": 1797140554670
   },
   "resume": {
     "incomplete": true,
@@ -45256,7 +45255,17 @@
       "kioskin",
       "neogen",
       "drdifferent",
-      "dermatory"
+      "dermatory",
+      "innisfree",
+      "tocobo",
+      "blancdoux",
+      "swanicoco",
+      "thera",
+      "isntree",
+      "mediheal",
+      "etude",
+      "pyunkangyul",
+      "beplain"
     ]
   }
 }
