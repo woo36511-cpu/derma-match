@@ -19,12 +19,9 @@ test.each(newlyListed)('keeps the domestic Anua search-only item isolated from r
   expect(exactRoutineLookupProducts(item.name, expected.category)).toContain(item);
   expect(searchRoutineProducts(item.name, 12, false, [expected.category]).matches).toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  if (expected.sourceProductId === '295') {
-    const reviewed = publishedFormulas[expected.id];
-    expect(readOfficialFormula(null, item, Date.parse(reviewed.checkedAt))).toBe(reviewed);
-  } else {
-    expect(readOfficialFormula(null, item)).toBeNull();
-  }
+  const reviewed = publishedFormulas[expected.id];
+  const reviewedAt = reviewed ? Date.parse(reviewed.checkedAt) : undefined;
+  expect(readOfficialFormula(null, item, reviewedAt)).toBe(reviewed ?? null);
   expect(products.some(candidate => candidate.id === expected.id)).toBe(false);
 });
 
