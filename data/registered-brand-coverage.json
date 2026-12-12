@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:48:44Z",
+  "updatedAt": "2026-12-12T10:50:22Z",
   "baseCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
   "queue": [
     {
@@ -2385,8 +2385,8 @@
     "queue": 475,
     "brandsChecked": 267,
     "brandsFullyCovered": 12,
-    "newCandidates": 45,
-    "pendingPublication": 40
+    "newCandidates": 46,
+    "pendingPublication": 41
   },
   "brands": {
     "스콧해미쉬": {
@@ -62378,7 +62378,7 @@
       "categories": {
         "cleanser": "대조한 후보 3건. 기존 티트리 클레이 마스크 클렌저와 글로우 비타 오일 인 젤 등은 유지.",
         "toner": "공식 분류의 티트리 클래리파잉 토너 단품은 기존 lookup:aromatica:2420. 세트·미니 구성 제외.",
-        "serum": "공식 상세 대조 후보 3건. 듀얼 리프트 에센스는 목록에서 확인했으나 단품 상세 확인 남음.",
+        "serum": "공식 상세 대조 후보 4건. 공식 목록과 상세에서 듀얼 리프트 에센스 100ml SKU 2830 및 정규 본품 사진을 확인.",
         "moisturizer": "공식 상세 대조 후보 2건. 알로에 아쿠아, 로즈마리 탄력, 굿나잇 크림은 기존 검색."
       },
       "candidates": [
@@ -62524,13 +62524,25 @@
           "discontinuedStatus": "not_confirmed",
           "status": "official_identity_confirmed_awaiting_photo_and_registration",
           "note": "별도 3X 상품으로 확인. 기존 100ml 컨센트레이티드 에센스와 이름·상세 차이가 있으며 처방 동일성 미확인."
+        },
+        {
+          "id": "listed:8cb8513d372d97fe048a4d99",
+          "name": "아로마티카 듀얼 리프트 에센스",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "serum",
+          "volume": "100ml",
+          "sourceProductId": "2830",
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2830",
+          "image": "https://aromatica.co/web/product/big/202612/299466dc72e8a99fef500b781aed908e.jpg",
+          "imageStatus": "official_product_image_confirmed",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "ready_for_next_search_batch"
         }
       ],
       "unconfirmed": [
-        {
-          "name": "듀얼 리프트 에센스 100ml",
-          "reason": "전제품 3페이지와 세럼 목록에서 발견. 국내 단품 상세의 고정 제품번호와 사진 확인 대기."
-        },
         {
           "name": "공식 전체 페이지 및 독립 판매처 대조 잔여",
           "reason": "전제품 1~3과 네 분류의 끝을 열었으나 전체 상품번호 추출과 허용 판매처 전체 대조는 미완료."
@@ -63916,7 +63928,7 @@
       "아로마티카"
     ],
     "recheckedBrands": [],
-    "newCandidates": 8,
+    "newCandidates": 9,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
     "productionNewSearchVerified": 0,
