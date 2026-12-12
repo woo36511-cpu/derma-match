@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T02:03:09.559Z",
+  "updatedAt": "2026-12-12T02:39:41.505Z",
   "baseCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
   "queue": [
     {
@@ -2380,11 +2380,11 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "씨드비",
+  "nextBrandKey": "아누아",
   "counts": {
     "queue": 475,
-    "brandsChecked": 262,
-    "brandsFullyCovered": 10,
+    "brandsChecked": 263,
+    "brandsFullyCovered": 11,
     "newCandidates": 11,
     "pendingPublication": 6
   },
@@ -61330,7 +61330,7 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "available",
           "discontinuedStatus": "unconfirmed",
-          "registration": "merged_main_ci_in_progress",
+          "registration": "merged_main_ci_success_pending_production",
           "pr": 838,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
           "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
@@ -61350,7 +61350,7 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "available",
           "discontinuedStatus": "unconfirmed",
-          "registration": "merged_main_ci_in_progress",
+          "registration": "merged_main_ci_success_pending_production",
           "pr": 838,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
           "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
@@ -61370,7 +61370,7 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "available",
           "discontinuedStatus": "unconfirmed",
-          "registration": "merged_main_ci_in_progress",
+          "registration": "merged_main_ci_success_pending_production",
           "pr": 838,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
           "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
@@ -61390,7 +61390,7 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "available",
           "discontinuedStatus": "unconfirmed",
-          "registration": "merged_main_ci_in_progress",
+          "registration": "merged_main_ci_success_pending_production",
           "pr": 838,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
           "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
@@ -61416,19 +61416,142 @@
           "reason": "마스크 및 세트는 이번 성인 얼굴용 세안제·토너·세럼·크림 신규 검색 범위 제외"
         }
       ],
-      "nextAction": "main 병합 커밋 cc77c936ca1aa5aa8da74868e0852512f5f18577의 회귀 검사 run 48916235904 완료 확인 후 2026-12-12 16:15 KST 이후 운영 배포 후보에 포함. 다음 브랜드는 씨드비."
+      "nextAction": "main 회귀 검사 run 48916235904 성공 확인. 2026-12-12 16:15 KST 이후 운영 배포 후보에 포함."
+    },
+    "씨드비": {
+      "brand": "씨드비",
+      "aliases": [
+        "SEEDBEE",
+        "SeedBee"
+      ],
+      "checkedAt": "2026-12-12T02:39:41.505Z",
+      "status": "complete",
+      "sources": [
+        {
+          "scope": "국내 공식몰 전체상품",
+          "url": "https://seedbee.co.kr/category/%EC%A0%84%EC%B2%B4%EC%83%81%ED%92%88/42/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listed": 34,
+          "status": "last_page_confirmed",
+          "note": "페이지별 시점 차이로 총량 표시는 33~34개였으나 실제 1~3페이지 끝까지 확인. 총량 차이는 완료 수치로 사용하지 않음."
+        },
+        {
+          "scope": "국내 공식몰 이슬로",
+          "url": "https://seedbee.co.kr/product/list.html?cate_no=43",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 12,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 이슬로 생분해 뷰티",
+          "url": "https://seedbee.co.kr/product/list.html?cate_no=203",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 9,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 이슬로 생분해 베이비",
+          "url": "https://seedbee.co.kr/product/list.html?cate_no=204",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 3,
+          "status": "last_page_confirmed_excluded_scope"
+        },
+        {
+          "scope": "국내 공식몰 채우담",
+          "url": "https://seedbee.co.kr/product/list.html?cate_no=44",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listed": 18,
+          "status": "last_page_confirmed_excluded_hair_scope"
+        },
+        {
+          "scope": "올리브영 씨드비 브랜드관",
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003868",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "public_brand_page_confirmed_dynamic_product_list_not_counted"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 전체상품 1~3페이지와 이슬로·생분해 뷰티 마지막 페이지를 대조. 성인 얼굴용은 씨드비 이슬로 생분해 페이셜 이슬솝 100g(공식 상품번호 290) 1개이며 기존 검색 ID listed:96beaac33c165669a72f3b57로 등록되어 있어 중복 추가하지 않음.",
+        "toner": "공식 전체상품·이슬로·생분해 뷰티 마지막 페이지까지 대조했으나 성인 얼굴용 토너 현행 상품 없음.",
+        "serum": "공식 전체상품·이슬로·생분해 뷰티 마지막 페이지까지 대조했으나 성인 얼굴용 세럼·앰플·에센스 현행 상품 없음. 채우담 헤어 앰플은 헤어 범위로 제외.",
+        "moisturizer": "공식 전체상품·이슬로·생분해 뷰티 마지막 페이지까지 대조했으나 성인 얼굴용 크림·보습로션·젤크림 현행 상품 없음. 수딩젤·바디로션·베이비 로션은 용도상 제외."
+      },
+      "candidates": [],
+      "existing": [
+        {
+          "id": "listed:96beaac33c165669a72f3b57",
+          "name": "씨드비 이슬로 페이셜 이슬솝 100g",
+          "category": "cleanser",
+          "volume": "100g",
+          "sourceProductId": "A000000188224",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000188224",
+          "officialProductId": "290",
+          "officialProductUrl": "https://seedbee.co.kr/product/%EC%94%A8%EB%93%9C%EB%B9%84-%EC%9D%B4%EC%8A%AC%EB%A1%9C-%EC%83%9D%EB%B6%84%ED%95%B4-%ED%8E%98%EC%9D%B4%EC%85%9C-%EC%9D%B4%EC%8A%AC%EC%86%9D-100g/290/",
+          "stockStatus": "official_detail_sold_out_oliveyoung_listing_retained",
+          "discontinuedStatus": "not_confirmed",
+          "registration": "existing_search_id_retained",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관은 공개 브랜드·분류 존재를 확인했으나 동적 상품 목록 총량은 읽을 수 없어 공식몰 전수 결과와 별도로 수치 계산하지 않음."
+      ],
+      "excluded": [
+        {
+          "scope": "채우담 전 제품",
+          "reason": "헤어·두피용"
+        },
+        {
+          "scope": "이슬로 베이비 전 제품",
+          "reason": "유아용"
+        },
+        {
+          "name": "씨드비 이슬로 수딩젤 300ml",
+          "reason": "공식 전체목록과 묶음 추천에서 바디 용도로 확인되어 성인 얼굴용 보습제에서 제외"
+        },
+        {
+          "name": "씨드비 이슬로 바디로션 300ml",
+          "reason": "바디용"
+        },
+        {
+          "scope": "여성청결제·청결티슈·바디워시·샴푸·염색·굿즈·기획 다량 묶음",
+          "reason": "기존 제외 범위"
+        }
+      ],
+      "nextAction": "새 누락 후보 없음. 기존 페이셜 이슬솝 ID와 국내 판매 출처를 유지하고 다음 브랜드 아누아로 진행."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T02:03:09.559Z",
+    "checkedAt": "2026-12-12T02:39:41.505Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-12T02:03:09.559Z",
+      "status": "deferred_minimum_six_hour_interval",
+      "checkedAt": "2026-12-12T02:39:41.505Z",
       "latestMain": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-      "latestValidatedMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+      "latestValidatedMain": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
       "mainWorkflowRunId": 48916235904,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
       "aliasDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
       "latestRequestCreatedAt": "2026-12-12T00:42:29.763Z",
@@ -61446,8 +61569,8 @@
         "listed:5c8b8652f782be4e79ca7ba2"
       ],
       "latestMainWorkflowRunId": 48916235904,
-      "latestMainWorkflowStatus": "in_progress",
-      "latestMainWorkflowConclusion": null
+      "latestMainWorkflowStatus": "completed",
+      "latestMainWorkflowConclusion": "success"
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -61542,12 +61665,12 @@
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
-    "newlyMerged": 4,
-    "productionVerified": 1,
+    "newlyMerged": 0,
+    "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 838,
-    "newPrHead": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
-    "newPrStatus": "merged_pr_ci_success_main_ci_in_progress",
+    "newPr": null,
+    "newPrHead": null,
+    "newPrStatus": "no_new_search_pr_this_run",
     "newlySubmitted": false,
     "latestReadyProductionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
     "latestReadyProductionAt": "2026-12-12T00:43:03.669Z",
@@ -61662,7 +61785,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
     "aliasCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-    "aliasCheckedAt": "2026-12-12T02:03:09.559Z",
+    "aliasCheckedAt": "2026-12-12T02:39:41.505Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -62810,52 +62933,14 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "씨널스"
+      "씨드비"
     ],
     "recheckedBrands": [],
-    "newCandidates": 4,
-    "mainSearchRegistered": 4,
-    "productionSearchVerified": 1,
-    "productionNewSearchVerified": 1,
-    "mergedPr": 838,
-    "mergeCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-    "mainWorkflowRunId": 48916235904,
-    "mainWorkflowStatus": "in_progress",
-    "mainWorkflowConclusion": null,
-    "pendingValidation": [
-      {
-        "id": "listed:e8ead17cd9cc5401ba3ed0e3",
-        "pr": 838,
-        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
-        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress",
-        "runId": 48916235904
-      },
-      {
-        "id": "listed:f34ae86d0a28e38bece5a6d3",
-        "pr": 838,
-        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
-        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress",
-        "runId": 48916235904
-      },
-      {
-        "id": "listed:8238fd50155244ba8fee56cf",
-        "pr": 838,
-        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
-        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress",
-        "runId": 48916235904
-      },
-      {
-        "id": "listed:5c8b8652f782be4e79ca7ba2",
-        "pr": 838,
-        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
-        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress",
-        "runId": 48916235904
-      }
-    ],
+    "newCandidates": 0,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 0,
+    "productionNewSearchVerified": 0,
+    "pendingValidation": [],
     "pendingProduction": [
       {
         "id": "listed:b74e866bdbee86ae050f00ad",
@@ -62873,42 +62958,42 @@
         "id": "listed:e8ead17cd9cc5401ba3ed0e3",
         "sourcePr": 838,
         "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress_then_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:f34ae86d0a28e38bece5a6d3",
         "sourcePr": 838,
         "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress_then_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:8238fd50155244ba8fee56cf",
         "sourcePr": 838,
         "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress_then_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:5c8b8652f782be4e79ca7ba2",
         "sourcePr": 838,
         "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
-        "status": "main_ci_in_progress_then_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "씨드비",
+    "nextBrandKey": "아누아",
     "blockedSources": [],
     "queueValidation": {
       "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
       "count": 475,
-      "brandsChecked": 262,
-      "brandsFullyCovered": 10
+      "brandsChecked": 263,
+      "brandsFullyCovered": 11
     },
     "cumulativeProgress": {
-      "checked": 262,
+      "checked": 263,
       "queue": 475,
-      "percent": 55.16
+      "percent": 55.37
     },
     "unconfirmedSources": [
-      "GS Shop 씨널스 브랜드관 실제 마지막 페이지 전수 여부"
+      "올리브영 씨드비 브랜드관 동적 상품 목록 총량"
     ]
   },
   "formulaReviewHandoffs": [
