@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "63d37e347a9796e0d24035101d01e7303c07d63b",
+  "checkedAt": "2026-12-12",
+  "scope": "Independent supplemental only; no evaluator facts, formula or approval changes",
+  "records": [
+    {
+      "lookupId": "lookup:blancnature:261",
+      "formulaHash": "095f3f6072104a7f241f51e4dc36d3ef342aca4eacf2ef6376066ba1de74fad5",
+      "volume": "30ml",
+      "name": "블랑네이처 시카클리어 카밍 세럼",
+      "observations": [
+        {
+          "sourceUrl": "https://blancnature.co.kr/article/qa/6/28044",
+          "sourceType": "official_brand_qa_indexed_excerpt",
+          "quote": "진정·보습·피부 장벽 강화에 초점을 맞춘",
+          "summary": "브랜드 답변은 살리실산 미함유 및 보습 목적을 설명한다. 현행 261 처방의 성분 목록에는 살리실산이 없으나 답변 시점의 처방 버전 및 동일 SKU 확인 불가. 원문 직접 열람 시 읽을 수 있는 텍스트 없음. 안전성 보장 아님."
+        },
+        {
+          "sourceUrl": "https://blancnature.com/products/calming-serum",
+          "sourceType": "global_manufacturer_page_non_domestic_version",
+          "quote": "Massage gently onto the face until absorbed.",
+          "summary": "해외 공식 페이지의 얼굴 사용법·가벼운 사용감·보습 목적 설명은 확인되나 국내 검수 44개와 영문 표시 성분 순서가 다름(예: 후박/오레가노, 오일/시어버터 순서). 농도 및 현행 국내 처방 동일성 미확인. 국내 근거로 승격 금지."
+        }
+      ],
+      "priorRecords": [
+        "https://github.com/woo36511-cpu/derma-match/pull/658",
+        "https://github.com/woo36511-cpu/derma-match/pull/763"
+      ],
+      "remaining": [
+        "국내 261/264 현행 포장 얼굴 사용법과 보습 역할 원문",
+        "제형 및 안전 검토",
+        "기능성 표시 확인"
+      ],
+      "manufacturerRequestPending": {
+        "contact": "02-2253-7222 / information@blancnature.co.kr",
+        "sent": false,
+        "request": "현행 국내 30ml 261/264의 사용법, 보습 역할, 기능성 표시, 주의사항 및 해외 제품과의 처방 버전 차이 확인"
+      },
+      "approvalEffect": "none"
+    }
+  ],
+  "metrics": {
+    "productsWithNewSupplementalObservations": 1,
+    "newSupplementalItems": 2,
+    "newEvaluatorFacts": 0,
+    "newApprovals": 0
+  },
+  "limitations": "Targeted branch and PR dedup only; no full historical audit. Previous Anua 463, Fation 1021/1022 and Roundlab 230 evidence duplicates excluded."
+}
