@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-12",
+  "baseSha": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+  "sourceClass": "research_only_not_approval_facts",
+  "rows": [
+    {
+      "lookupId": "lookup:rdrd:41",
+      "formulaHash": "1d4c31ab354bafb806818e5f763a2917424f9de4841e3fba31f5b29860ca3952",
+      "category": "serum",
+      "volume": "30ml",
+      "url": "https://rdrd.co.kr/product/detail.html?product_no=41",
+      "aliases": [
+        "listed:3a01fb4d194fe341814b911a",
+        "listed:7c529294f229101dc2c763bc"
+      ],
+      "identity": "main listedFormulaSources explicitly maps both listed IDs to the canonical lookup ID; verified records contain the same 27 ordered ingredients and 30ml. Formula hash uses canonical name. No new formula was collected or changed. Foreign kit identity not established.",
+      "observations": [
+        {
+          "kind": "retailer_description",
+          "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA260540754",
+          "quote": "Shake the product to mix the dual layers.",
+          "summary": "해외 기획 판매처 설명에 흔들어 두 층을 섞고 세안·토너 후 사용하는 방법 표시. 국내 동일 처방 확정 전 공식 사용법으로 승격 금지."
+        },
+        {
+          "kind": "retailer_description",
+          "sourceUrl": "https://www.dodoskin.com/products/rdrd-red-apple-lacto-calming-serum-30ml",
+          "quote": "A moisture-rich serum formula",
+          "summary": "해외 단품 판매처의 이층 제형·보습 역할 설명. 표시 성분의 영문 대응은 기존 27개 배열과 일관되나 배치와 국내 공식 설명 미확인. 임의 light/medium/rich 분류 금지."
+        },
+        {
+          "kind": "retailer_test_claim",
+          "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA260540754",
+          "quote": "Completed the 4-step soothing test",
+          "summary": "진정 시험 완료 광고일 뿐 시험 기관·대상·기간·지표·원자료·현행 처방 버전 불명. 민감성 안전 또는 효능 판정 금지."
+        },
+        {
+          "kind": "ingredient_reference_not_product_efficacy",
+          "sourceUrl": "https://kcia.or.kr/cid/search/ingd_view.php?no=176",
+          "quote": "착향제",
+          "summary": "기존 검수 성분 메틸다이아이소프로필프로피온아마이드(CAS 51115-67-4) 배합목적 표기. 해당 완제품의 향료 농도·자극 또는 규제 적합성을 확정하지 않음."
+        },
+        {
+          "kind": "ingredient_supplier_description_not_product_efficacy",
+          "sourceUrl": "https://corp.tonymoly.com/ingredients/methyl-diisopropyl-propionamide",
+          "quote": "제형에 오래 지속되는 시원하고 청량한 효과를 부여하는 분자",
+          "summary": "냉감 관련 원료 역할의 보조 참고. 실제 완제품 냉감·자극·피부온도 변화·일반 내약성은 미확인. 별도 개별 주의 검토 후보로만 기록."
+        }
+      ],
+      "access": [
+        {
+          "url": "https://rdrd.co.kr/product/detail.html?product_no=41",
+          "result": "제품명·상품번호 확인; 본문 제품 설명은 이미지 중심, 정량 시험/공식 고시 텍스트 부족"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248986",
+          "result": "직접 접근 오류; 국내 검색 결과 상품명·용량·공급사 등록 표시만 확인"
+        }
+      ],
+      "remaining": "국내 공식 이층 제형과 흔들어 사용하는 설명·얼굴 적용 부위·피부 대상·보습 역할·주의 문구, 냉감 원료의 실제 적용 조건과 시험 원자료. 공식 이미지/책임판매업자 자료 확보 시만 재평가. 이전 승인/보류 유지.",
+      "status": "supplemental_only",
+      "approvalEffect": "none"
+    }
+  ],
+  "queueReview": {
+    "counts": {
+      "existing_reviewed": 22,
+      "hold": 345,
+      "excluded": 1,
+      "ready_for_integration": 0
+    },
+    "evidenceRows": 121,
+    "matchingFormulaHashes": 107,
+    "method": "actual evaluator and holisticReview modules loaded in compatible JS runtime; SHA-256 known vector verified, limited URL adapter, not native CI. Queue excludes functional conflicts and special/caution deferrals, not an approval count.",
+    "pendingDeferred": {
+      "cleanser": [
+        24,
+        76
+      ],
+      "toner": [
+        7,
+        45
+      ],
+      "serum": [
+        12,
+        66
+      ],
+      "moisturizer": [
+        34,
+        51
+      ]
+    },
+    "basicRegistry": {
+      "reviewedBasic": 3,
+      "existingCatalogDuplicate": 2
+    },
+    "otherRoutes": [
+      "ETUDE 42427/Manyo 1867: existing use/format facts not counted again; all-skin and gel/foam alone do not fill comparative target/texture.",
+      "Bioderma 1301: exact official 500ml disclosure confirms already stored fields; alternate seller formula differs and past conflict branch exists, no duplicate or new texture rating.",
+      "Bioderma 1439/1398: official target/directions already recorded or all-skin; remaining comparative texture/role unavailable in text.",
+      "Numbuzin 24: original official page opened but no new verified texture/skin-target field extracted.",
+      "Shai toner: previous FAQ fields and trial constraints already recorded; no positive functional certification inferred."
+    ],
+    "duplicateCheck": "main evidence and approval records, listed alias source registry, open PR list, exact RDRD branch/PR search and #827 historical comment examined; all historical branches not enumerated.",
+    "nativeBasicProposal": "not rerun",
+    "inquirySent": false
+  },
+  "counts": {
+    "newSupplementalProducts": 1,
+    "newSupplementalObservations": 5,
+    "newEvaluatorFacts": 0,
+    "proposedApprovals": 0
+  }
+}
