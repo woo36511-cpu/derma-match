@@ -70,3 +70,23 @@ test('functional states preserve negative and unknown in strict and holistic pat
  }
 });
 test('active caution is independent of declaration',()=>{for(const active of ['코직애씨드','바쿠치올','Bakuchiol (100ppm)'])assert.equal(evaluate(fixture('toner',{ingredients:['정제수','글리세린',active]})).status,'hold');});
+
+test('verified alternate texture fills a missing descriptive field; never waives conflict, formula or safety review',()=>{
+ const x=fixture(),f=x.formula,hash=fingerprint(f),id=x.lookupId,url='https://example.test/domestic-disclosure';
+ const texture={...x.evidence.facts.texture,sourceUrl:url,sourceType:'authorized_retailer_disclosure'};
+ const row={status:'reviewed',lookupId:id,formulaHash:hash,canonicalUrl:f.sourceUrl,name:f.name,volume:f.volume,category:f.category,market:'KR',sourceType:texture.sourceType,sourceUrl:url,authorityProofUrl:url,identityProofUrl:url,authorityProof:'synthetic authority fixture',identityProof:'synthetic identity fixture',manufacturer:'fixture',responsibleSeller:'fixture',observedSku:'fixture',directAccessVerified:true,sameDomesticSkuVerified:true,displayedFormulaHash:hash,observedIngredients:[...f.ingredients],formulaProofUrl:url,identityBasis:'official_sku_cross_reference',unresolvedVersionConflict:false,checkedAt,functionalStatus:'none',ordinaryUseReviewed:true,unresolvedCautions:false,cautionReview:'synthetic review fixture',facts:{texture}};
+ const facts={...x.evidence.facts};delete facts.texture;
+ const evidence={...x.evidence,facts};
+ const args={...x,evidence,now};
+ assert.equal(evaluate(args).status,'hold');
+ const r=evaluate({...args,alternate:row});
+ assert.equal(r.status,'ready_for_integration');
+ assert.equal(r.draft.catalogAudit.assessmentBasis.texture.sourceUrl,url);
+ assert.equal(r.draft.catalogAudit.assessmentBasis.texture.evidenceTier,'B');
+ assert.equal(r.draft.catalogAudit.internalAssessment.measuredTolerability,false);
+ for(const bad of [{status:'pending'},{displayedFormulaHash:'wrong'},{observedIngredients:[...f.ingredients,'향료']},{unresolvedVersionConflict:true},{directAccessVerified:false}])assert.equal(evaluate({...args,alternate:{...row,...bad}}).status,'hold');
+ const conflict={...row,facts:{texture:{...texture,value:'rich'}}};
+ assert.equal(evaluate({...x,alternate:conflict,now}).status,'hold');
+ const noPrecautions={...facts};delete noPrecautions.precautions;
+ assert.equal(evaluate({...args,evidence:{...evidence,facts:noPrecautions},alternate:row}).status,'hold');
+});

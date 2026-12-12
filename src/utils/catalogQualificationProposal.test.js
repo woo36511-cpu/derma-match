@@ -10,6 +10,7 @@ import expansion from "../data/routineLookupExpansion.json";
 import baseListings from "../data/routineLookupProducts.json";
 import qualificationListings from "./qualificationListings";
 import formulas from "../data/verifiedRoutineFormulas.json";
+import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import { products } from "../data/products";
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import { qualifyCatalogProducts } from "./catalogQualification";

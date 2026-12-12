@@ -4,7 +4,7 @@ import { classifyReviewCandidate } from './reviewCandidateIdentity.mjs';
 // Recompute from the source inputs, never trust a previously exported draft.
 // occupiedProducts must include the complete runtime catalog, including the
 // separately reviewed sunscreen; approval IDs are reserved even when held.
-export function proposeApprovals({listings,formulas,approvals,evidenceById={},scopeCheck,occupiedProducts,eligibleCheck,basicRecords=[]}) {
+export function proposeApprovals({listings,formulas,approvals,evidenceById={},alternateEvidenceById={},scopeCheck,occupiedProducts,eligibleCheck,basicRecords=[]}) {
   if(typeof scopeCheck!=='function'||typeof eligibleCheck!=='function'||!Array.isArray(occupiedProducts))
     throw new Error('Runtime scope, eligibility and occupied catalog are required');
   const used=new Set(occupiedProducts.map(p=>String(p.id)));
@@ -22,7 +22,7 @@ export function proposeApprovals({listings,formulas,approvals,evidenceById={},sc
   const aliases=new Set([...occupiedProducts,...approvals].flatMap(p=>[p.id,p.lookupId,...(p.legacyLookupIds??[])].filter(x=>typeof x==='string')));
   const added=[],blocked=[],reviewQueue=[],deferred=[];
   const listingsById=new Map(listings.products.map(p=>[p.id,p]));
-  for(const row of evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck})){
+  for(const row of evaluateBatch({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck})){
     if(row.status==='excluded'||row.status==='existing_reviewed')continue;
     const related=classifyReviewCandidate({lookupId:row.lookupId,formula:formulas[row.lookupId],listing:listingsById.get(row.lookupId),occupiedProducts:[...occupiedProducts,...added],approvals,basicRecords,formulas});
     if(related){deferred.push({lookupId:row.lookupId,...related});if(row.status==='ready_for_integration')blocked.push({lookupId:row.lookupId,reason:related.reason});continue;}
