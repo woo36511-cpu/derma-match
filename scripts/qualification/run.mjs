@@ -5,6 +5,7 @@ import { evaluateBatch,fingerprint,qualificationFactResolver } from './evaluate.
 import { holisticReview } from './holisticReview.mjs';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import { buildVolumeVariantReviewGroups } from './volumeVariantReview.mjs';
+import comparison from '../../src/utils/internalCompositionComparison.js';
 import { qualificationListings } from './qualificationListings.mjs';
 const root=resolve(process.argv[2]??'.');
 const read=async path=>JSON.parse(await readFile(resolve(root,path),'utf8'));
@@ -31,4 +32,6 @@ const holisticQueue=['cleanser','toner','serum','moisturizer'].map(category=>{
  return {category,pending:pending.length,deferred:deferred.length,next:pending.slice(0,20),deferredReview:deferred};
 });
 const volumeVariantReview=buildVolumeVariantReviewGroups({listings,formulas,evidenceById,approvals,results});
-console.log(JSON.stringify({counts,results,holisticQueue,volumeVariantReview},null,2));
+const internalComparison=comparison.buildInternalComparison({listings,formulas,scopeCheck,excludedIds:results.filter(x=>x.status==='excluded').map(x=>x.lookupId)});
+for(const [id,row] of Object.entries(internalComparison.rows))row.formulaHash=fingerprint(formulas[id]);
+console.log(JSON.stringify({counts,results,holisticQueue,volumeVariantReview,internalComparison},null,2));

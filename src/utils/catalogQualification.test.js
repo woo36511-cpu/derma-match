@@ -50,7 +50,18 @@ test("an approved sunscreen can be selected with domestic SPF and PA, subject to
 test("legacy listing join preserves all current approved runtime products and enables exact future identity checks", () => {
   const joined = qualificationListings(baseListings, listings);
   const prior = qualifyCatalogProducts(approvals, listings, formulas);
-  expect(qualifyCatalogProducts(approvals, joined, formulas)).toEqual(prior);
+  const current = qualifyCatalogProducts(approvals, joined, formulas);
+  // Adding a verified reference cohort can legitimately change a descriptive
+  // percentile. No identity, approved profile or eligibility may change.
+  const withoutComposition = ({internalComposition, ...product}) => product;
+  expect(current.map(withoutComposition)).toEqual(prior.map(withoutComposition));
+  const comparable = current.map(product => ({product, previous:prior.find(p => p.id === product.id)})).filter(({product,previous}) => previous?.internalComposition && product.internalComposition);
+  expect(comparable.length).toBeGreaterThan(0);
+  for (const {product,previous} of comparable) {
+    expect(product.internalComposition.referenceFamilies).toBeGreaterThanOrEqual(previous.internalComposition.referenceFamilies);
+    expect(product.internalComposition.lookupId).toBe(previous.internalComposition.lookupId);
+    expect(product.internalComposition.approvalEffect).toBe("none");
+  }
   const id = "lookup:roundlab:130";
   const listing = baseListings.products.find(p => p.id === id);
   const formula = formulas[id];

@@ -37,6 +37,8 @@ test("current source evidence produces an append-only, runtime-eligible proposal
   const summarize=x=>({added:x.added.map(p=>p.lookupId),blocked:x.blocked.length,actionable:x.reviewQueue.length,deferred:x.deferred.length});
   console.log("ALTERNATE_SOURCE_ACTUAL_COMPARISON "+JSON.stringify({before:summarize(baseline),after:summarize(result),records:Object.keys(alternateEvidence).length,reviewedRecords:Object.values(alternateEvidence).filter(x=>x.status==="reviewed").length}));
   console.log("ORDINARY_TARGET_ACTUAL_COMPARISON "+JSON.stringify({before:summarize(previousOrdinary),after:summarize(result),scoped:result.added.filter(p=>p.recommendationScope==="ordinary_target_limited").map(p=>({id:p.lookupId,target:p.reviewedSkinTarget,texture:p.texture}))}));
+  console.log('INTERNAL_COMPARISON_APPROVAL_AUDIT '+JSON.stringify({summary:result.internalComparison.summary,ready:result.internalComparison.ready,proposed:result.added.map(p=>p.lookupId),blocked:result.blocked}));
+  expect(result.internalComparison.approvalEffect).toBe('none');
   expect(result.approvals.slice(0, approvals.length)).toEqual(approvals);
   expect(JSON.stringify(approvals)).toBe(before);
   const ids = new Set([...occupiedProducts.map(p=>String(p.id)), ...approvals.map(p=>String(p.id))]);

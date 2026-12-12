@@ -995,3 +995,4 @@ test('new target-limited policy is the only allowed actual whole-catalog routing
 });
 
 import './recheckLegacyHolds.test.mjs';
+import './internalCompositionComparison.test.mjs';
