@@ -1,0 +1,74 @@
+{
+  "schema": "supplemental_observations_research_only",
+  "checkedAt": "2026-12-12",
+  "baseMain": "c342c43bbb7471a7c9477798c3f12bd0af2e96d9",
+  "lookupId": "listed:6360979ff31a485a3140337c",
+  "name": "아누아 복숭아 77 나이아신 컨디셔닝 밀크",
+  "volume": "150ml",
+  "formulaHash": "0e8751ef0f3027461132855d264032491b3780b0b5b4ccf35a00cd2b048a9729",
+  "identity": {
+    "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+    "officialSku": "295",
+    "market": "KR",
+    "verification": "exact current page name and 150ml; reuse verified formula and PR #843, no formula data written",
+    "formulaReview": "https://github.com/woo36511-cpu/derma-match/pull/843",
+    "manufacturer": "한국콜마(주)",
+    "responsibleSeller": "(주)더파운더즈"
+  },
+  "observations": [
+    {
+      "field": "useDirections",
+      "kind": "official_disclosure",
+      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+      "checkedAt": "2026-12-12",
+      "quote": "적당량을 덜어 피부에 골고루 펴 발라 줍니다.",
+      "summary": "피부에 바르는 제품이라는 고시; 얼굴 명시 및 상세 사용 단계는 미확인."
+    },
+    {
+      "field": "skinTarget",
+      "kind": "official_disclosure",
+      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+      "checkedAt": "2026-12-12",
+      "quote": "모든 피부에 사용",
+      "summary": "공식 일반 표시; 특정 피부 유형 또는 민감성 적합 판정에 사용하지 않음."
+    },
+    {
+      "field": "functionalLabel",
+      "kind": "official_disclosure",
+      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+      "checkedAt": "2026-12-12",
+      "quote": "미백, 주름개선 2중 기능성 화장품",
+      "summary": "제조사 표시 확인. 독립 기능성 보고 원본과 객관적 효과 크기 미확인."
+    },
+    {
+      "field": "precautions",
+      "kind": "official_disclosure",
+      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+      "checkedAt": "2026-12-12",
+      "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+      "summary": "이상 반응 시 전문가 상담 및 만 3세 이하 사용 금지 표기도 있음; 내약성 시험 아님."
+    }
+  ],
+  "versionObservation": {
+    "sourceUrl": "https://anua.kr/product/%EB%B3%B5%EC%88%AD%EC%95%84-77-%EB%82%98%EC%9D%B4%EC%8B%A0-%EC%BB%A8%EB%94%94%EC%85%94%EB%8B%9D-%EB%B0%80%ED%81%AC/295/",
+    "checkedAt": "2026-12-12",
+    "sourceSnapshot": "web open returned snapshot marked 5 months old",
+    "summary": "동일 상품번호의 과거 고시 수집본에 50ml 및 현행 150ml와 다른 성분 표시가 나타남. 현재 정확한 URL은 150ml로 표시. 구 처방·타 상품 고시 오류·캐시 중 원인 미확인; 과거 자료를 150ml 현행 처방에 연결하지 않음."
+  },
+  "internalReview": {
+    "kind": "internal_caution_not_measured",
+    "summary": "기존 검수 기록의 향료·베타인살리실레이트 및 공식 기능성 표시 때문에 별도 개별 검토 유지. 새로운 성분 기록이나 효능/내약성 점수 생성하지 않음.",
+    "missing": [
+      "명시적 얼굴용도",
+      "제형 비교 구간",
+      "공식 보습 역할 및 피부별 근거",
+      "완제품 내약성",
+      "현행 동일 처방의 기능성 개별 검토"
+    ],
+    "manufacturerContact": "1688-9407",
+    "inquirySent": false
+  },
+  "approvalEffect": "none",
+  "integrationEligible": false,
+  "reason": "부분 근거, 공식 기능성 및 주의 신호, 과거 다른 용량 고시 자료 혼용 금지. Shared evidence, formula, approval, policy unchanged."
+}
