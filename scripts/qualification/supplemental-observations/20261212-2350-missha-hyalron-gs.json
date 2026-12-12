@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_supplemental_observation_only",
+  "checkedAt": "2026-12-12",
+  "baseMainSha": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
+  "formulaBlobSha": "40a3e97161c0bc9e1c1ade3fd2c4dbb6a0255e11",
+  "approvalEffect": "none",
+  "evaluatorInput": false,
+  "records": [
+    {
+      "lookupId": "listed:b00adf5ae2a30682015702e6",
+      "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
+      "volume": "200ml",
+      "formulaHash": "72b80a0b77d8cf3d0388c8f1464cd379b5ac7d9b4b9bd202ad9a2d51b661ef8e",
+      "canonicalUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+      "priorObservation": "f14b30d63a20bbbec48acd3391373be7b8d23490",
+      "sources": [
+        {
+          "url": "https://m.gsshop.com/prd/prd.gs?bnclick=prd-b02_prdb02A_apiPrdBrand&iid=YgEcwOuiiOGB7&mseq=437159&prdid=92626455",
+          "checkedAt": "2026-12-12",
+          "sourceClass": "domestic_responsible_seller_storefront_conflicting_formula",
+          "seller": "(주)에이블씨엔씨",
+          "manufacturer": "코스맥스",
+          "identity": "본사 공식 판매처 표기와 위탁판매자 상호·사업자번호가 공식몰 사업자 정보와 일치. 200ml와 직접 공개된 50개 표시 배열은 기존 48개 검수 배열과 불일치하며 12/11 이미 기록한 공식몰 직접 조회의 50개 배열과 일치. 시점·실제 유통 배치 및 처방 변경 여부 미확인.",
+          "observations": [
+            {
+              "field": "alternate_source_corroboration",
+              "classification": "independent source route; not independent manufacturer",
+              "summary": "동일 책임판매업자 직영 GS 상품 고시에서도 50개 배열 확인. 같은 사업자의 자료를 독립 시험으로 간주하지 않음."
+            },
+            {
+              "field": "useDirections",
+              "classification": "manufacturer descriptive claim on conflicting formula source",
+              "summary": "세안 후 화장솜으로 피부결 정돈하고 손으로 두드려 흡수하는 사용법. 기존 해시로 승격하지 않음."
+            },
+            {
+              "field": "texture",
+              "classification": "manufacturer descriptive claim on conflicting formula source",
+              "quote": "가볍지만 진한 워터리한 제형",
+              "summary": "가벼운 수분 제형 표현이며 기존 검수 처방의 실제 끈적임 또는 수분감 점수 근거 아님."
+            },
+            {
+              "field": "skinTarget",
+              "classification": "manufacturer positioning",
+              "summary": "건조 및 속건조 고민을 대상으로 설명; 모든 피부용 고시와 별도로 읽으며 개별 안전성·적합성 보장 아님."
+            },
+            {
+              "field": "studySummary",
+              "classification": "manufacturer-reported combination regimen study, not single product",
+              "institution": "(주)스킨메드 임상시험센터",
+              "dates": "2019-04-15~2019-04-22",
+              "participants": "성인 여성 20명",
+              "duration": "7일",
+              "reportedMeasure": {
+                "before": 44.88,
+                "after": 50.75,
+                "relativeIncreasePercent": 13.1
+              },
+              "limitations": "스킨 에센스·에멀전·크림 동시 사용. 단품 효능 분리 불가, 측정 단위/기기/대조군/원보고서/시험 로트와 현행 국내 처방 동일성 미확인."
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "전성분 담당에서 동일 국내 SKU 및 실제 현행 포장 표시 버전 확인",
+        "기존 방향·제형·대상 피부 설명을 충돌한 48개 처방에 적용 금지",
+        "단품 시험과 개별 방향성 오일 주의 및 내약성 검토"
+      ],
+      "contact": "080-080-4936",
+      "inquiryStatus": "not_sent",
+      "disposition": "existing hold retained; no formal evidence or approval"
+    }
+  ],
+  "audit": {
+    "newSupplementalItems": 5,
+    "newSupplementalProducts": 1,
+    "newEvaluatorFacts": 0,
+    "duplicatePreviousConflictExcluded": true,
+    "mainCounts": {
+      "formulas": 380,
+      "evidence": 121,
+      "approvalLedger": 33
+    },
+    "mainAppCI": "48982773724 success",
+    "fourSlotCheck": "세안제/세럼/크림의 선행 SVR/Pevonia/COSRX 조사 기록을 대조하여 중복 제외. 토너의 새 공식 판매처 자료만 보존.",
+    "historicalDedup": "exact ID PR search and targeted branch audit completed; full historical contents audit incomplete",
+    "nativeEvaluator": "local GitHub DNS unavailable; latest main independent native run not completed",
+    "productionIncrease": "unverified"
+  }
+}
