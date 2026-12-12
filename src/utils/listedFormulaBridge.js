@@ -37,7 +37,9 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     // A title alone is research-only; a reviewed source must establish the offer size.
     if(!reviewed || (hint && hint!==reviewed))return null;
     // Do not infer a single size for a mixed/bundle listing.
-    if(/세트|증정|기획|묶음|리필|1\s*\+\s*1|\d+\s*(?:ml|g)\s*[x×*]\s*\d+/iu.test(p.name??''))return null;
+    const title=String(p.name??'').normalize('NFKC');
+    if(/세트|증정|기획|묶음|리필|1\s*\+\s*1|\d+\s*(?:ml|g)\s*[x×*]\s*\d+|(?:^|[\s,])(?:[2-9]|\d{2,})\s*(?:개|입|병)(?=$|[\s,])/iu.test(title))return null;
+    if([...title.matchAll(/(?:^|[^\d.])(\d+(?:\.\d+)?\s*(?:ml|g|밀리리터|그램))(?![\p{L}\p{N}])/giu)].length>1)return null;
     return reviewed;
   };
   const exactSource=(p,s)=>reviewedIdentity(p,s)&&Boolean(normalizeVolume(p.volume)&&normalizeVolume(p.volume)===normalizeVolume(s.volume));
