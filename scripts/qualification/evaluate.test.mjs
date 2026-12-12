@@ -63,7 +63,9 @@ test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchange
   const args = { formulas, listings, fingerprint };
   const integrated = mergeEvidence({ ...args, main: baseline, batches: [batch] });
   assert.deepEqual(integrated.added, ids);
-  assert.deepEqual(integrated.evidence, published);
+  const historical=structuredClone(published);
+  for(const id of ids){const {facts:prior,...meta}=batch[id],{facts:current,...currentMeta}=published[id];assert.deepEqual(currentMeta,meta);for(const [key,value] of Object.entries(prior))assert.deepEqual(current[key],value);historical[id].facts=Object.fromEntries(Object.keys(prior).map(k=>[k,current[k]]));}
+  assert.deepEqual(integrated.evidence,historical);
   assert.equal(integrated.approvalEffect, 'none');
   const repeat = mergeEvidence({ ...args, main: published, batches: [batch] });
   assert.deepEqual(repeat.added, []);
@@ -991,3 +993,5 @@ test('new target-limited policy is the only allowed actual whole-catalog routing
  }
  console.log('ORDINARY_TARGET_CATALOG_ROUTING '+JSON.stringify({total:after.length,changes,approvalEffect:'none'}));
 });
+
+import './recheckLegacyHolds.test.mjs';
