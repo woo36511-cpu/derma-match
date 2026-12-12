@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "ce593479a884224b69a6a11132b6309298f1e791",
+  "checkedAt": "2026-12-13",
+  "status": "supplemental_only_no_approval_effect",
+  "records": [
+    {
+      "lookupId": "lookup:aromatica:1146",
+      "formulaHash": "fc5689d686916cfdddbabff67e397238dbbb1459b078ed55d965e58db60d1f72",
+      "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스",
+      "volume": "100ml",
+      "category": "serum",
+      "canonicalUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1146",
+      "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+      "sourceType": "manufacturer_domestic_guide",
+      "sourceFreshness": "공개 웹 원문, 검색 인덱스 지난주 수집 표시",
+      "identity": "#868에서 2026-12-12 국내 동일 SKU 및 표시 처방 6개 복구 검증, main의 기존 evidenceUrl과 동일하며 상품번호·용량·제조/책임판매업자 및 기존 표시 배열 일치. 기존 전성분 원장 수정·재수집 없음. 제조 로트·시험 시료 동일성 미확인.",
+      "newObservations": [
+        {
+          "kind": "texture",
+          "quote": "영양감 있는 진한 갈색의 워터 에센스로 끈적임 없이",
+          "summary": "제조사 설명상 갈색 수상 에센스, 빠른 흡수와 산뜻한 보습을 주장. 실제 비교 점수·개인 사용감 아님.",
+          "classification": "official_descriptive_claim"
+        },
+        {
+          "kind": "manufacturerStudy",
+          "quote": "P&K 피부임상연구센터 / 2021.11.26~2021.12.31",
+          "summary": "피부결(거칠기), 윤기(광채) 평가의 제조사 공개 요약. 표본, 대조군, 측정 척도, 정량 결과, 현행 처방과의 동일성, 원보고서 미확인. 보습량이나 내약성 시험으로 분류하지 않음.",
+          "classification": "manufacturer_study_summary"
+        },
+        {
+          "kind": "revision",
+          "quote": "원물 고유의 짙은 향으로 새롭게 리뉴얼",
+          "summary": "향취 리뉴얼 표기가 있어 2021년 시험을 현행 제품에 직접 귀속하지 않음. 리뉴얼 시점·처방 변경 여부·시험 로트 미확인.",
+          "classification": "manufacturer_revision_claim"
+        }
+      ],
+      "priorEvidence": "qualification/supplement-aromatica-avca-20261206-1750: 동일 사용법, 얼굴, 보습 역할, 스킨팩/미스트 겸용 및 기능성 표시 이미 조사됨. 신규 집계에서 제외.",
+      "remaining": [
+        "공식 원 URL 직접 열기 실패. 현재 근거 통합기는 formula.sourceUrl과 정확한 일치 요구. 다른 출처를 원 URL로 위장하지 않음.",
+        "일반 사용 범위와 스킨팩/미스트 겸용 별도 검토, 자극 주의·내약성·현행 시험 처방 미확인. 기존 대체 출처 승인 계약을 우회하지 않음."
+      ],
+      "contact": "1600-3689 (기존 기록, 발송 없음)",
+      "approvalEffect": "none"
+    }
+  ],
+  "duplicateExcluded": [
+    "lookup:anua:463 — 12/9 독립 배치에서 이미 동일 거품 세안 및 팩 사용법 충돌을 기록. 이번 공개 고시는 신규 사실로 계상하지 않음."
+  ],
+  "counts": {
+    "newSupplementalProducts": 1,
+    "newSupplementalItems": 3,
+    "newEvaluatorFacts": 0,
+    "newApprovalProposals": 0
+  },
+  "limitations": "동일 브랜드 관련 독립 배치 및 main 원장, 후보 관련 PR 검색 대조. 과거 모든 독립 브랜치 전수 대조는 미완료. 최신 #861 CI 실제 결과 확인, main 단독 평가 재실행·운영 추천 수 확인은 미완료. 승인·전성분·정책·배포 설정 변경 없음."
+}
