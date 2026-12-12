@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T21:47:03Z",
-  "baseCommit": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
+  "updatedAt": "2026-12-12T23:43:39.395Z",
+  "baseCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아임프롬",
+  "nextBrandKey": "아크네스",
   "counts": {
     "queue": 475,
-    "brandsChecked": 278,
+    "brandsChecked": 279,
     "brandsFullyCovered": 12,
-    "newCandidates": 88,
-    "pendingPublication": 78
+    "newCandidates": 89,
+    "pendingPublication": 79
   },
   "brands": {
     "스콧해미쉬": {
@@ -64939,9 +64939,10 @@
           "stockStatus": "official_listing_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "imageStatus": "official_primary_product_image",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 879,
-          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42"
+          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+          "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616"
         },
         {
           "id": "listed:c69f8d66a14df62e62b2188f",
@@ -64961,9 +64962,10 @@
           "stockStatus": "official_listing_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "imageStatus": "official_primary_product_image",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 879,
-          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42"
+          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+          "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616"
         },
         {
           "id": "listed:ffff767d128ba05b9b8c45c3",
@@ -64983,9 +64985,10 @@
           "stockStatus": "official_listing_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "imageStatus": "official_primary_product_image",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 879,
-          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42"
+          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+          "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616"
         },
         {
           "id": "listed:c0a87efbace0831b3efe5b35",
@@ -65005,9 +65008,10 @@
           "stockStatus": "official_listing_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "imageStatus": "official_primary_product_image",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 879,
-          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42"
+          "prHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+          "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616"
         }
       ],
       "comparisonPending": [
@@ -65103,44 +65107,190 @@
         "아모레몰 브랜드관 마지막 목록 및 사이트맵",
         "공식 권장 사용 기준이 불명확한 필링젤·패드와 판매처 용량/리뉴얼 옵션"
       ],
-      "nextAction": "신규 브랜드는 아임프롬부터 진행. 아이오페 PR 검사 확인과 보류 품목 사진 대조를 이어감."
+      "nextAction": "보류 품목 사진·리뉴얼 동일성 대조를 이어가고, 병합된 4개는 다음 허용 운영 배포에 포함."
+    },
+    "아임프롬": {
+      "brand": "아임프롬",
+      "aliases": [
+        "아임프롬",
+        "I'm From",
+        "IM FROM"
+      ],
+      "checkedAt": "2026-12-12T23:43:39.395Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "공식몰 전체상품",
+          "url": "https://imfrom.co.kr/product/list.html?cate_no=166",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "status": "last_page_confirmed",
+          "itemsObserved": 47
+        },
+        {
+          "scope": "세안제",
+          "url": "https://imfrom.co.kr/category/%ED%81%B4%EB%A0%8C%EC%A0%80/175/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "itemsObserved": 10
+        },
+        {
+          "scope": "토너·패드",
+          "url": "https://imfrom.co.kr/product/list.html?cate_no=172",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "itemsObserved": 4
+        },
+        {
+          "scope": "세럼·에센스",
+          "url": "https://imfrom.co.kr/category/%EC%84%B8%EB%9F%BC%EC%97%90%EC%84%BC%EC%8A%A4/173/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "itemsObserved": 10
+        },
+        {
+          "scope": "크림",
+          "url": "https://imfrom.co.kr/product/list.html?cate_no=174",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "itemsObserved": 7
+        },
+        {
+          "scope": "공개 사이트맵",
+          "url": "https://imfrom.co.kr/sitemap.xml",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "unconfirmed",
+          "note": "공개 조회 도구에서 접근 불가. 반복 요청하지 않음."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 분류 10개를 마지막 페이지까지 확인. 팩클렌저 3종·피그 오일/폼·머그워트 젤·라이스 휩은 기존 검색 ID 유지. 클렌징밤 2종과 여성청결제는 신규 범위 제외.",
+        "toner": "공식 분류 4개를 마지막 페이지까지 확인. 라이스 토너와 패드 3종은 기존 검색 ID 유지.",
+        "serum": "공식 분류 10개를 마지막 페이지까지 확인. 품절 표시 제품도 포함해 모두 기존 검색 ID와 연결.",
+        "moisturizer": "공식 분류 7개를 마지막 페이지까지 확인. 6개는 기존 검색 ID 유지, 비타민 트리 워터젤 어드밴스드 75g 상품번호 235만 누락으로 확정."
+      },
+      "candidates": [
+        {
+          "id": "listed:6e2c436dd0f866431ac3ad33",
+          "brand": "아임프롬",
+          "brandAlias": "I'm From",
+          "name": "아임프롬 비타민 트리 워터젤 어드밴스드",
+          "category": "moisturizer",
+          "volume": "75g",
+          "sourceProductId": "235",
+          "listingUrl": "https://www.imfrom.co.kr/product/detail.html?product_no=235",
+          "image": "https://m.imfrom.co.kr/web/product/big/202502/a09196564750c41a789ebfab070eae06.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.imfrom.co.kr/product/detail.html?cate_no=166&display_group=1&product_no=235",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "temporarily_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_primary_product_image",
+          "status": "pr_open_ci_pending",
+          "pr": 881,
+          "prHead": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5"
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:imfrom:195",
+        "lookup:imfrom:197",
+        "lookup:imfrom:201",
+        "lookup:imfrom:202",
+        "lookup:imfrom:204",
+        "lookup:imfrom:205",
+        "lookup:imfrom:207",
+        "lookup:imfrom:208",
+        "lookup:imfrom:210",
+        "lookup:imfrom:212",
+        "lookup:imfrom:213",
+        "lookup:imfrom:214",
+        "lookup:imfrom:215",
+        "lookup:imfrom:217",
+        "lookup:imfrom:219",
+        "lookup:imfrom:221",
+        "lookup:imfrom:222",
+        "lookup:imfrom:223",
+        "lookup:imfrom:226",
+        "lookup:imfrom:228",
+        "lookup:imfrom:229",
+        "lookup:imfrom:233",
+        "lookup:imfrom:234",
+        "lookup:imfrom:236",
+        "lookup:imfrom:241",
+        "lookup:imfrom:242",
+        "lookup:imfrom:243",
+        "lookup:imfrom:245",
+        "lookup:imfrom:246",
+        "lookup:imfrom:247",
+        "lookup:imfrom:248",
+        "listed:5fe599003104bf8138622c7f",
+        "listed:6a0046f474821fe171370535"
+      ],
+      "excluded": [
+        {
+          "name": "피그 클렌징 밤",
+          "id": "lookup:imfrom:202",
+          "reason": "cleansing_balm"
+        },
+        {
+          "name": "피그 소프트 클렌징밤",
+          "id": "lookup:imfrom:248",
+          "reason": "cleansing_balm"
+        },
+        {
+          "name": "머그워트 페미닌 워시",
+          "reason": "body_intimate_care"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 조회 범위"
+      ],
+      "nextAction": "아크네스부터 신규 브랜드 대조를 진행. 아임프롬 #881 전체 CI 성공 시 head SHA를 고정해 병합하고 운영 배포는 별도 6시간 게이트에 인계."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T21:47:03Z",
+    "checkedAt": "2026-12-12T23:43:39.395Z",
     "latestPendingProductionGate": {
       "status": "slot_used_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T21:47:03Z",
-      "latestMain": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
-      "latestValidatedMain": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
-      "mainWorkflowRunId": 49030073854,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "checkedAt": "2026-12-12T23:43:39.395Z",
+      "latestMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "latestValidatedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "mainWorkflowRunId": 49035553578,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
       "aliasDeploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
       "latestRequestCreatedAt": "2026-12-12T21:45:33.518Z",
       "slotStartedAt": "2026-12-12T19:15:00.000Z",
       "nextEligibleAt": "2026-12-13T03:45:33.518Z",
-      "requestCreatedThisRound": true,
-      "sourcePr": 878,
-      "sourcePrHead": "4a30fabbeea9d61d6565f80a488ae00d080d58f3",
+      "requestCreatedThisRound": false,
       "pendingSearchLookupIds": [
-        "listed:279e4e9e61333c0ab741f6e3"
+        "listed:279e4e9e61333c0ab741f6e3",
+        "listed:9cb2446bfe2bd8c746918b6e",
+        "listed:c69f8d66a14df62e62b2188f",
+        "listed:ffff767d128ba05b9b8c45c3",
+        "listed:c0a87efbace0831b3efe5b35"
       ],
-      "note": "선행 검증 완료 커밋을 새 운영 alias로 확인. 새 main #878은 운영 배포 대상 이후 커밋이며 전용 main CI 진행 중. 다음 운영 요청은 직전 이후 최소 6시간이 지난 다음 구간에서 재확인.",
-      "previousDeploymentUiSamplesStillUnverified": [],
-      "latestValidatedMainWorkflowRunId": 49024064645,
-      "validatedSearchLookupIds": [],
-      "aliasCheckedAt": "2026-12-12T20:49:52Z",
-      "productionSearchLookupIdsAwaitingUi": [
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4"
-      ]
+      "note": "현재 04:15~10:15 KST 구간에 이미 운영 요청이 있고 직전 요청 후 6시간도 지나지 않아 새 요청하지 않음. 다음 확인 가능 시각은 2026-12-13 12:45 KST.",
+      "productionSearchLookupIdsAwaitingUi": []
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -65242,18 +65392,15 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
+    "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
     "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 879,
-    "newPrHead": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+    "newPr": 881,
+    "newPrHead": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
     "newPrStatus": "open_ci_pending",
     "newlySubmitted": [
-      "listed:9cb2446bfe2bd8c746918b6e",
-      "listed:c69f8d66a14df62e62b2188f",
-      "listed:ffff767d128ba05b9b8c45c3",
-      "listed:c0a87efbace0831b3efe5b35"
+      "listed:6e2c436dd0f866431ac3ad33"
     ],
     "latestReadyProductionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
     "latestReadyProductionAt": "2026-12-12T21:46:10.860Z",
@@ -66623,91 +66770,51 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-12T21:47:03Z",
+    "checkedAt": "2026-12-12T23:43:39.395Z",
     "checkedBrands": [
-      "아이오페"
+      "아임프롬"
     ],
     "recheckedBrands": [],
-    "alternativeSourceChecks": [
-      {
-        "brand": "미샤",
-        "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A003266",
-        "scope": "공개 브랜드 스토어 첫 화면",
-        "status": "partial",
-        "observation": "브랜드관은 열렸으며 컬러 제품과 묶음이 함께 노출. 이번 경로에서 신규 적격 단품 미확인."
-      }
-    ],
+    "alternativeSourceChecks": [],
     "newCandidates": [
-      "listed:9cb2446bfe2bd8c746918b6e",
-      "listed:c69f8d66a14df62e62b2188f",
-      "listed:ffff767d128ba05b9b8c45c3",
-      "listed:c0a87efbace0831b3efe5b35"
+      "listed:6e2c436dd0f866431ac3ad33"
     ],
-    "newCandidateProductLines": 4,
-    "pendingIdentityOrPhotoCount": 5,
-    "mainSearchRegistered": [
-      "listed:279e4e9e61333c0ab741f6e3"
-    ],
-    "productionSearchVerified": [
-      "listed:0787076504f7fb0b82f36d93",
-      "listed:4d52e336ab3fe623c98a9d4f",
-      "listed:05b42660e50eea108a2b61c7",
-      "listed:ef30bf3596567d1f5c2109cf"
-    ],
-    "productionRepresentativeFormulaDisplay": {
-      "id": "lookup:aromatica:1954",
-      "name": "아로마티카 글로우 비타 굿나잇 크림 오렌지 앤 네롤리",
-      "volume": "90g",
-      "observed": "운영 검색에서 국내 전성분 확인됨 표시와 루틴 담기 버튼 확인. 기존 전성분 보존 대표 확인."
-    },
-    "nextBrandKey": "아임프롬",
+    "newCandidateProductLines": 1,
+    "pendingIdentityOrPhotoCount": 0,
+    "mainSearchRegistered": [],
+    "productionSearchVerified": [],
+    "nextBrandKey": "아크네스",
     "blockedSources": [],
     "unconfirmedSources": [
-      "아모레몰 브랜드관 마지막 목록 및 사이트맵",
-      "공식 권장 사용 기준이 불명확한 필링젤·패드와 판매처 용량/리뉴얼 옵션"
+      "아임프롬 공개 사이트맵"
     ],
     "cumulativeProgress": {
-      "checked": 278,
+      "checked": 279,
       "queue": 475,
-      "percent": 58.53,
+      "percent": 58.74,
       "fullyCovered": 12
     },
     "queueValidation": {
-      "latestMain": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
-      "checkedRetailRows": 4273,
-      "note": "이전 대기열 이후 검색 등록 1개는 기존 아이소이 브랜드."
+      "latestMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "checkedRetailRows": 4277,
+      "note": "공식 확장 카탈로그의 아임프롬 31개와 판매처 2개를 공식 현행 네 제품군에 대조. 공식 상품번호 235 한 건만 신규 누락."
     },
-    "latestObservedMain": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
+    "latestObservedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
     "searchPrs": [
       {
-        "pr": 878,
-        "head": "4a30fabbeea9d61d6565f80a488ae00d080d58f3",
-        "mainCommit": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
+        "pr": 879,
+        "head": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+        "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
         "lookupIds": [
-          "listed:279e4e9e61333c0ab741f6e3"
+          "listed:9cb2446bfe2bd8c746918b6e",
+          "listed:c69f8d66a14df62e62b2188f",
+          "listed:ffff767d128ba05b9b8c45c3",
+          "listed:c0a87efbace0831b3efe5b35"
         ],
         "status": "merged_awaiting_production",
         "workflowRuns": [
           {
-            "id": 49024593734,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49024593806,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49024593731,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49024593842,
+            "id": 49035553578,
             "name": "Product and app regression checks",
             "status": "completed",
             "conclusion": "success"
@@ -66715,37 +66822,34 @@
         ]
       },
       {
-        "pr": 879,
-        "head": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
+        "pr": 881,
+        "head": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
         "lookupIds": [
-          "listed:9cb2446bfe2bd8c746918b6e",
-          "listed:c69f8d66a14df62e62b2188f",
-          "listed:ffff767d128ba05b9b8c45c3",
-          "listed:c0a87efbace0831b3efe5b35"
+          "listed:6e2c436dd0f866431ac3ad33"
         ],
         "status": "open_ci_pending",
         "workflowRuns": [
           {
-            "id": 49030291611,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 49030291600,
+            "id": 49041308195,
             "name": "Product and app regression checks",
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49030291622,
+            "id": 49041308194,
             "name": "Basic care approval contract review",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 49030291609,
+            "id": 49041308229,
             "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49041308188,
+            "name": "Qualification approval proposal",
             "status": "completed",
             "conclusion": "success"
           }
@@ -66754,116 +66858,27 @@
     ],
     "publication": {
       "status": "slot_used_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T21:47:03Z",
-      "latestMain": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
-      "latestValidatedMain": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
-      "mainWorkflowRunId": 49030073854,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "checkedAt": "2026-12-12T23:43:39.395Z",
+      "latestMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "latestValidatedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "mainWorkflowRunId": 49035553578,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
       "aliasDeploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
       "latestRequestCreatedAt": "2026-12-12T21:45:33.518Z",
       "slotStartedAt": "2026-12-12T19:15:00.000Z",
       "nextEligibleAt": "2026-12-13T03:45:33.518Z",
-      "requestCreatedThisRound": true,
-      "sourcePr": 878,
-      "sourcePrHead": "4a30fabbeea9d61d6565f80a488ae00d080d58f3",
+      "requestCreatedThisRound": false,
       "pendingSearchLookupIds": [
-        "listed:279e4e9e61333c0ab741f6e3"
+        "listed:279e4e9e61333c0ab741f6e3",
+        "listed:9cb2446bfe2bd8c746918b6e",
+        "listed:c69f8d66a14df62e62b2188f",
+        "listed:ffff767d128ba05b9b8c45c3",
+        "listed:c0a87efbace0831b3efe5b35"
       ],
-      "note": "선행 검증 완료 커밋을 새 운영 alias로 확인. 새 main #878은 운영 배포 대상 이후 커밋이며 전용 main CI 진행 중. 다음 운영 요청은 직전 이후 최소 6시간이 지난 다음 구간에서 재확인.",
-      "previousDeploymentUiSamplesStillUnverified": [],
-      "latestValidatedMainWorkflowRunId": 49024064645,
-      "validatedSearchLookupIds": [],
-      "aliasCheckedAt": "2026-12-12T20:49:52Z",
-      "productionSearchLookupIdsAwaitingUi": [
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4"
-      ]
-    },
-    "latestUiVerification": {
-      "verifiedAt": "2026-12-12T21:47:03Z",
-      "commit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
-      "deploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
-      "domain": "dearsince.vercel.app",
-      "samples": [
-        {
-          "id": "listed:0787076504f7fb0b82f36d93",
-          "name": "아이뽀 엑스퍼트 수딩 앰플",
-          "category": "serum",
-          "volume": "30ml",
-          "observed": "운영 검색 결과 정확 상품·용량·분류, 전성분 검수 전 표시와 루틴 담기 버튼 확인."
-        },
-        {
-          "id": "listed:4d52e336ab3fe623c98a9d4f",
-          "name": "아이뽀 스펙트럼 HA 앰플",
-          "category": "serum",
-          "volume": "50ml",
-          "observed": "운영 검색 결과 정확 상품·용량·분류, 전성분 검수 전 표시와 루틴 담기 버튼 확인. 공식 상품 사진 로드 확인."
-        },
-        {
-          "id": "listed:05b42660e50eea108a2b61c7",
-          "name": "아이레시피 아쿠아 피토플렉스 세라 크림",
-          "category": "moisturizer",
-          "volume": "50g",
-          "observed": "운영 검색 결과 정확 상품·용량·분류, 전성분 검수 전 표시와 루틴 담기 버튼 확인."
-        },
-        {
-          "id": "listed:ef30bf3596567d1f5c2109cf",
-          "name": "아렌시아 프레시 라벤더 떡솝 클렌저",
-          "category": "cleanser",
-          "volume": "120g",
-          "observed": "운영 검색 결과 정확 상품·용량·분류, 전성분 검수 전 표시와 루틴 담기 버튼 확인."
-        },
-        {
-          "id": "lookup:aromatica:1954",
-          "name": "아로마티카 글로우 비타 굿나잇 크림 오렌지 앤 네롤리",
-          "volume": "90g",
-          "observed": "운영 검색에서 국내 전성분 확인됨 표시와 루틴 담기 버튼 확인. 기존 전성분 보존 대표 확인."
-        }
-      ],
-      "remainingUiIds": [
-        "listed:b22ef458bf47cd640cd2821a",
-        "listed:8cb8513d372d97fe048a4d99",
-        "listed:a09e67190652c8efab5833b7",
-        "listed:6d8a525fed0968f759a04ed3",
-        "listed:f2fc8c97cd861259235d4aeb",
-        "listed:879293810ccbb3dae7089bd4",
-        "listed:35fcfc0b62cb8e65cbabddb5",
-        "listed:5946e5fedf8fa323239d16e0",
-        "listed:3b162a0dd23d83ad0653cc58",
-        "listed:3daad8e9da7b1ce47d5e1026",
-        "listed:57c16a59f0e66b3ebbe216ea",
-        "listed:364d4e1ad9606e5679b09863",
-        "listed:67207bae3c7f4e5886ceb4a8",
-        "listed:93d32d80495cd89cb04f4005",
-        "listed:a0d1cc5c980a352c5af5c344",
-        "listed:770acc5977d3969eab1f6e7c",
-        "listed:0af2e3444eb77e1d84bbb561",
-        "listed:92244015fb963d7d7e9675d5",
-        "listed:3c4af0020adc10f5f2747b7f",
-        "listed:07822f866ecd9eefaba8dfb6",
-        "listed:ecb51e4ffc26504c64fb0b8d",
-        "listed:1d3c23a38861c3767aa97fa2",
-        "listed:e01d85994a14a6006c5b7496",
-        "listed:bd9f7ed77d92959182ad41e3",
-        "listed:d46ef7a644b5daeba85056c9",
-        "listed:e8a797f2a269db78c770e1e3",
-        "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1",
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4"
-      ]
+      "note": "현재 04:15~10:15 KST 구간에 이미 운영 요청이 있고 직전 요청 후 6시간도 지나지 않아 새 요청하지 않음. 다음 확인 가능 시각은 2026-12-13 12:45 KST.",
+      "productionSearchLookupIdsAwaitingUi": []
     }
   },
   "formulaReviewHandoffs": [
