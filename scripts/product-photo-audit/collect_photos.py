@@ -90,7 +90,8 @@ def explicit_non_single_offer(title):
 
 def catalog_title_volume(p):
     # Use a single explicit ml/g in the catalog title only as comparison evidence.
-    # Do not change the stored product volume, and never apply this to retailer matches.
+    # Do not change the stored product volume. Retailer candidates may use this
+    # only after an exact per-product source registration and strict observed-size match.
     title=p.get('name') or ''
     if p.get('volume') or re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필|묶음|더블',title,re.I): return set()
     sizes=volumes(title)
@@ -117,6 +118,29 @@ def match(p,title,size='',allow_missing_volume=False,allow_unrecorded_volume=Fal
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
     keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
     if namekey(title,p) not in keys: raise Hold('name_mismatch')
+
+def same_item_offer_title(p,title,size=''):
+    # Review-only: remove bounded offer labels, never a product name or mixed variant.
+    raw=unicodedata.normalize('NFKC',str(title or ''))
+    expected=volumes(p.get('volume',''))
+    if len(expected)!=1 or next(iter(expected))[1] not in ('ml','g'): return None
+    if not explicit_non_single_offer(raw) or explicit_non_single_offer(p.get('name')): return None
+    if re.search(r'증정|리필|본품\s*\+',raw,re.I): return None
+    marker=r'(?:1\s*\+\s*1|기획\s*세트|기획|묶음|세트)'
+    clean=re.sub(r'^\s*(?:\[\s*'+marker+r'\s*\]|\(\s*'+marker+r'\s*\)|'+marker+r'\s+)\s*','',raw)
+    clean=re.sub(r'\s*(?:\[\s*'+marker+r'\s*\]|\(\s*'+marker+r'\s*\)|'+marker+r')\s*$','',clean)
+    clean=re.sub(r'(?i)(\d+(?:\.\d+)?\s*(?:ml|g))\s*[x×*]\s*(?:[2-9]|\d{2,})\s*$',r'\1',clean)
+    clean=re.sub(r'[\s,]+\s*(?:[2-9]|\d{2,})\s*(?:개|입|병)\s*$','',clean)
+    if raw==clean or explicit_non_single_offer(clean): return None
+    if volumes(clean)|volumes(size)!=expected: return None
+    try: match(p,clean,size)
+    except Hold: return None
+    return clean
+
+def match_photo_page(p,title,size='',allow_missing_volume=False,allow_unrecorded_volume=False,offer_review=False):
+    if offer_review and same_item_offer_title(p,title,size) is not None:
+        return
+    match(p,title,size,allow_missing_volume,allow_unrecorded_volume)
 
 def host(url): return (urlsplit(url).hostname or '').lower()
 def allowed(url,hosts):
@@ -200,6 +224,7 @@ def candidate(p,html,url,allow_missing_volume=False):
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     found=[]; eligible=[]; mismatched_sku=False
     relaxed=allow_missing_volume and bool(explicit_sku(url))
+    offer_review=exact_registered_sku(p,url)
     unrecorded=(relaxed and len(products)<=1 and exact_registered_sku(p,url)
                 and not expected_volume(p,True) and not volumes(p.get('name','')))
     names=h.fields.get('상품명',set())
@@ -209,7 +234,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if n.get('url') and page_key(urljoin(url,n['url']))!=page_key(url):
             mismatched_sku=True; continue
         eligible.append(n)
-        try: match(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
+        try: match_photo_page(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded,offer_review=offer_review)
         except Hold: continue
         images=n.get('image',[]); images=images if isinstance(images,list) else [images]
         if images:
@@ -237,7 +262,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
     if products: raise Hold('product_identity_or_image_ambiguous')
     title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
-    match(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
+    match_photo_page(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded,offer_review=offer_review)
     if not img: raise Hold('no_representative_image')
     return (urljoin(url,img),title,'og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'og_manual_review')
 
@@ -296,7 +321,7 @@ def retailer_config(p,policy):
     e=(policy.get('__retailer_products__') or {}).get(str(p['id']))
     if not isinstance(e,dict) or e.get('accessAllowed') is not True or e.get('collectionAccessDenied') or e.get('publicationAllowed') is True: return None
     if e.get('sourceType') not in ('authorized_distributor','retailer','affiliate_asset'): return None
-    if e.get('identity')!=checkpoint_identity(p) or len(volumes(p.get('volume','')))!=1 or not gtin_key(e.get('gtin')): return None
+    if e.get('identity')!=checkpoint_identity(p) or len(expected_volume(p,True))!=1 or (e.get('gtin') is not None and not gtin_key(e.get('gtin'))): return None
     if not p.get('brand') or not all(isinstance(e.get(k),str) and e[k].strip() for k in ('accessEvidence','identityEvidence','checkedAt','page')): return None
     urls=e.get('image_urls')
     if not isinstance(urls,list) or not urls or not all(isinstance(u,str) for u in urls): return None
@@ -306,25 +331,43 @@ def retailer_config(p,policy):
     return {**e,'page_hosts':[host(e['page'])],'image_hosts':sorted({host(u) for u in urls})}
 
 def retailer_candidate(p,html,url,cfg):
+    if encoded_url(url)!=encoded_url(cfg['page']): raise Hold('retailer_sku_mismatch')
     h=Parser(); h.feed(html)
     if h.canonical and encoded_url(urljoin(url,h.canonical))!=encoded_url(url): raise Hold('retailer_canonical_mismatch')
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
-    # Only a unique structured product with independently established manufacturer barcode.
+    # Unique structured product plus matching brand/name/size; barcode is optional evidence.
     if len(products)!=1: raise Hold('retailer_identity_ambiguous')
     n=products[0]
-    if not isinstance(n.get('url'),str) or encoded_url(urljoin(url,n['url']))!=encoded_url(url): raise Hold('retailer_sku_mismatch')
+    # The exact reviewed page was already fetched. A missing structured URL is
+    # not a second SKU requirement; an explicitly conflicting URL still blocks.
+    if n.get('url') is not None and (not isinstance(n['url'],str) or not n['url'].strip() or encoded_url(urljoin(url,n['url']))!=encoded_url(url)): raise Hold('retailer_sku_mismatch')
     brand=n.get('brand'); brand=brand.get('name') if isinstance(brand,dict) else brand
     if not brand or norm(brand) not in {norm(p.get('brand','')),norm(p.get('brandAlias',''))}: raise Hold('retailer_brand_mismatch')
     barcodes=[n[k] for k in ('gtin','gtin8','gtin12','gtin13','gtin14') if n.get(k)]
-    if not barcodes or any(gtin_key(x)!=gtin_key(cfg['gtin']) for x in barcodes): raise Hold('retailer_gtin_mismatch')
+    expected_gtin=gtin_key(cfg.get('gtin'))
+    if expected_gtin and any(gtin_key(x)!=expected_gtin for x in barcodes): raise Hold('retailer_gtin_mismatch')
     title=n.get('name','')
-    if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I): raise Hold('retailer_bundle_or_variant')
-    match(p,title,str(n.get('size') or ''),allow_missing_volume=False)
+    size=str(n.get('size') or '')
+    # A single explicit catalog-title size can substitute for an absent field
+    # for comparison only; never alter the catalog/checkpoint identity or permit
+    # a missing or contradictory observed size on a retailer page.
+    inferred=catalog_title_volume(p)
+    match_product=p
+    if inferred:
+        amount,unit=next(iter(inferred))
+        match_product={**p,'volume':f'{amount:g}{unit}'}
+    same_offer=same_item_offer_title(match_product,title,size) is not None
+    # The sale offer is not the photo. Only exact same-item offers with a
+    # matching single-unit volume enter review; no visual approval is inferred.
+    match_photo_page(match_product,title,size,allow_missing_volume=False,offer_review=True)
     images=n.get('image',[]); images=images if isinstance(images,list) else [images]
     if not images: raise Hold('no_representative_image')
     image=images[0]; image=image.get('url') or image.get('contentUrl') if isinstance(image,dict) else image
     if not isinstance(image,str) or not image: raise Hold('no_representative_image')
-    return urljoin(url,image),title,'retailer_gtin_jsonld_review'
+    method='retailer_gtin_jsonld_review' if expected_gtin and barcodes else 'retailer_identity_jsonld_review'
+    if same_offer: method='retailer_same_item_offer_review'
+    if inferred: method+='_volume_pending'
+    return urljoin(url,image),title,method
 
 def independent_retailer_config(p,policy):
     """Allow separately verified sources without accessing the denied origin."""
@@ -365,6 +408,32 @@ def collection_source(p,policy):
         except (ValueError,TypeError): continue
     retailer=retailer_config(p,policy)
     return retailer['page'] if retailer else None
+
+def reuse_reviewed_catalog_sources(rows,policy,sources):
+    """Reuse verified per-product catalog source records for collection only.
+    Never authorize a new host, override access restrictions or approve a photo.
+    Keep effective search row identities unchanged.
+    """
+    result={**policy}
+    linked=[]
+    for p in rows:
+        key=str(p['id'])
+        cfg=result.get(p.get('brand')) or {}
+        if cfg.get('collectionAccessDenied') or collection_source(p,result) or explicit_non_single_offer(p.get('name')): continue
+        record=sources.get(key) if isinstance(sources,dict) else None
+        if not isinstance(record,dict) or record.get('sourceMarket')!='KR' or record.get('formulaLookupId'): continue
+        if not p.get('brand') or not p.get('listingUrl') or any(record.get(k)!=p.get(k) for k in ('name','brand','category','listingUrl')): continue
+        if len(volumes(p.get('volume','')))!=1 or volumes(record.get('volume',''))!=volumes(p.get('volume','')): continue
+        url=record.get('officialUrl')
+        proof=record.get('identityReference')
+        try:
+            if not url or not proof or not allowed(proof,{host(proof)}) or not explicit_sku(url) or not allowed(url,set(cfg.get('page_hosts',[]))): continue
+        except (ValueError,TypeError): continue
+        existing=cfg.get('product_urls') or {}
+        if key in existing: continue
+        result[p['brand']]={**cfg,'product_urls':{**existing,key:url}}
+        linked.append(key)
+    return result,linked
 
 def source_gap_report(rows,photos,policy,cached_ids):
     # Report actual effective search rows, not raw catalog counts.
@@ -478,7 +547,7 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
         border=[sample.getpixel((x,y)) for x,y in ((0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(w//2,h-1))]
         light_border=sum(min(px)>=235 and max(px)-min(px)<=15 for px in border)>=5
     if img in seen_urls or img_final in seen_urls or digest in seen_hashes: raise Hold('duplicate_image_review')
-    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sourceType':retailer['sourceType'] if retailer else 'official','sourceEvidence':{'access':retailer['accessEvidence'],'identity':retailer['identityEvidence'],'gtin':retailer['gtin'],'checkedAt':retailer['checkedAt']} if retailer else None,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+    return {'id':p['id'],'name':p['name'],'volume':p.get('volume'),'brand':p['brand'],'page':final,'image':img_final,'observedName':title,'method':method,'sourceType':retailer['sourceType'] if retailer else 'official','sourceEvidence':{'access':retailer['accessEvidence'],'identity':retailer['identityEvidence'],'gtin':retailer.get('gtin'),'checkedAt':retailer['checkedAt']} if retailer else None,'sha256':digest,'status':'review_required','rightsConfirmed':False,'volumeEvidencePending':method.endswith('volume_pending'),'declaredContentType':ctype,'decodedFormat':actual_format,'mimeMismatch':actual_format!={'image/jpeg':'JPEG','image/png':'PNG','image/webp':'WEBP'}[ctype],'lightBorderHint':light_border,'visualProductVerified':False,'checkedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 
 def failure(attempts, error, now=None):
     if isinstance(error, Retry) and attempts<5:
@@ -488,7 +557,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=12  # Review exact official SKU with missing catalog volume.
+MATCHER_REVISION=13  # Review exact registered same-item offers; never auto-approve.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -519,7 +588,48 @@ def can_revisit(v,policy=None):
         and not volumes(identity.get('name','')) and not cfg.get('collectionAccessDenied')
         and bool(source) and allowed(source,set(cfg.get('page_hosts',[])))
         and exact_registered_sku(identity,source))
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry) and v.get('attempts',0)<5
+    offer_retry=(v.get('reason')=='bundle_or_variant' and v.get('matcherRevision',1)<13
+        and not explicit_non_single_offer(identity.get('name')) and not cfg.get('collectionAccessDenied')
+        and bool(source) and allowed(source,set(cfg.get('page_hosts',[])))
+        and exact_registered_sku(identity,source))
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry) and v.get('attempts',0)<5
+
+def collection_attempt_scope(p, previous, policy):
+    """Reset a spent budget only for a confirmed correction or a separately
+    registered new source. Preserve prior attempts; do not retry blocked origins."""
+    url=collection_source(p,policy)
+    attempts=previous.get('attempts',0)
+    if not url or previous.get('status')=='review_required' or previous.get('takedownRequested'):
+        return attempts,False,url
+    if previous.get('identity') not in (None,checkpoint_identity(p)):
+        return attempts,False,url
+    old=previous.get('attemptedSource')
+    history=previous.get('attemptHistory',[])
+    # A previously attempted URL cannot receive a fresh budget by switching back.
+    prior_urls={v.get('source') for v in history if isinstance(v,dict)}
+    known_old={u for u in (old,) if u}
+    if not old:
+        ident=previous.get('identity') or {}
+        known_old={u for u in (ident.get('officialUrl'),ident.get('listingUrl')) if u}
+    access_failure=previous.get('reason') in ('robots_disallowed','http_403','http_401','redirect_not_allowed','redirect_requires_explicit_review')
+    cfg=policy.get(p.get('brand')) or {}
+    alt=independent_retailer_config(p,policy)
+    if attempts and known_old and url not in known_old and url not in prior_urls and alt and url==alt.get('page'):
+        # Do not use a new page on a blocked origin, even if it has a different SKU.
+        def root_host(u): return host(u).lower().removeprefix('www.')
+        try:
+            h=root_host(url)
+            distinct=all(h!=root_host(u) and not h.endswith('.'+root_host(u)) and not root_host(u).endswith('.'+h) for u in known_old)
+        except (ValueError,TypeError,AttributeError): distinct=False
+        if distinct and not previous.get('reuseProhibited'):
+            return 0,True,url
+    # A concrete matcher correction may reopen the capped budget once.
+    # can_revisit already scopes corrections by reason and old revision.
+    if (attempts>=5 and not access_failure and not cfg.get('collectionAccessDenied')
+            and not previous.get('reuseProhibited') and previous.get('matcherRevision',1)<MATCHER_REVISION
+            and can_revisit({**previous,'attempts':0},policy)):
+        return 0,True,url
+    return attempts,False,url
 
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.
@@ -575,6 +685,7 @@ def run_locked(args):
     audited=audit(rows,photos,bundled,policy,repo,state,limit=20) if not args.seed else 0
     atomic(out/'state.json',state)
     def needs_repair(p): return repair_needed(p,photos,bundled,state.get(str(p['id']),{}))
+    policy,reused_source_ids=reuse_reviewed_catalog_sources(rows,policy,read(repo/'src/data/listedFormulaSources.json',{}))
     gaps=source_gap_report(rows,photos,policy,cached_ids)
     discovery_plan=source_discovery_plan(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),read(repo/'data/official-brand-candidates.json',[]))
     effective_rows=rows
@@ -594,8 +705,9 @@ def run_locked(args):
         k=str(p['id']); prev=state.get(k,{})
         if prev.get('status')=='review_required': return False
         if not needs_repair(p) and (k in cached_ids or photos.get(k) or p.get('image')): return False
-        if prev.get('attempts',0)>=5: return False
-        if prev.get('status')=='hold' and not prev.get('auditOnly') and not can_revisit(prev,policy): return False
+        attempts,reopened,_=collection_attempt_scope(p,prev,policy)
+        if attempts>=5: return False
+        if prev.get('status')=='hold' and not prev.get('auditOnly') and not reopened and not can_revisit(prev,policy): return False
         return prev.get('nextRetry',0)<=time.time()
     queue=[p for p in rows if eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
@@ -604,18 +716,22 @@ def run_locked(args):
     for p in prioritized_queue(fresh,retries,needs_repair):
         k=str(p['id']); prev=state.get(k,{})
         if not eligible(p): continue
-        if prev.get('attempts',0)>=5: continue
-        if prev.get('status')=='hold' and not prev.get('auditOnly') and not can_revisit(prev,policy): continue
-        if prev.get('nextRetry',0)>time.time(): continue
+        budget,reopened,source=collection_attempt_scope(p,prev,policy)
         if count>=args.limit: break
-        count+=1; attempts=prev.get('attempts',0)+1
-        if attempts==1: first_attempts+=1
+        count+=1; attempts=budget+1
+        if not prev.get('attempts',0): first_attempts+=1
         else: reattempts+=1
         try:
             v=collect(p,policy,fetch,seen_urls,seen_hashes); seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
         except (Retry, Hold) as e: v=failure(attempts,e)
         except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
         v['attempts']=attempts; v['identity']=checkpoint_identity(p); v['matcherRevision']=MATCHER_REVISION
+        if source: v['attemptedSource']=source
+        history=list(prev.get('attemptHistory',[]))
+        if reopened:
+            history.append({'source':prev.get('attemptedSource'),'reason':prev.get('reason'),'attempts':prev.get('attempts',0),'matcherRevision':prev.get('matcherRevision',1)})
+        if history: v['attemptHistory']=history
+        v['totalAttempts']=prev.get('totalAttempts',prev.get('attempts',0))+1
         outcomes[v['status']]+=1
         if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
         if prev.get('photoHealth'): v['photoHealth']=prev['photoHealth']
@@ -628,7 +744,7 @@ def run_locked(args):
     approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
     _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled)
     publication_summary={'readyCount':publication['readyCount'],'candidateCount':publication['candidateCount'],'unreviewedCandidates':publication['unreviewedCandidates'],'reviewQueueCount':len(publication['reviewQueue']),'taskCounts':dict(Counter(task for row in publication['reviewQueue'] for task in row['tasks'])),'publicationPerformed':False}
-    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
