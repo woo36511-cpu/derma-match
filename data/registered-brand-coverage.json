@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:18:45Z",
+  "updatedAt": "2026-12-12T12:27:29Z",
   "baseCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아벤느",
+  "nextBrandKey": "아브카",
   "counts": {
     "queue": 475,
-    "brandsChecked": 269,
+    "brandsChecked": 270,
     "brandsFullyCovered": 12,
-    "newCandidates": 60,
-    "pendingPublication": 55
+    "newCandidates": 63,
+    "pendingPublication": 58
   },
   "brands": {
     "스콧해미쉬": {
@@ -63270,13 +63270,207 @@
         }
       ],
       "nextAction": "공식몰에 없는 국내 유통 본품과 판매처 브랜드관 남은 전체 페이지를 재검토."
+    },
+    "아벤느": {
+      "brand": "아벤느",
+      "aliases": [
+        "Avène",
+        "Avene"
+      ],
+      "checkedAt": "2026-12-12T12:27:29Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "국내 공식 클렌저와 메이크업 리무버 하위 목록 확인. 올리브영에서 클리낭스 젤 200·400mL, 옥션에서 미셀라 워터 200mL 단품 확인.",
+        "toner": "국내 공식 페이스 케어, 민감성 및 제품 사이트맵 대조. 공식 젠틀 토닝 로션 판매 종료 표시 확인. 현재 핑크 토너는 기존 등록 유지.",
+        "serum": "국내 공식 세럼 하위 목록과 제품 사이트맵 대조. 비타민 CG·B3, 파워 컨트롤의 기존 검색 항목 확인.",
+        "moisturizer": "국내 공식 크림 하위 목록과 제품 사이트맵 대조. 하이드라-10 40mL 국내 현행 판매 포장 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/ongajog/peiseu-keeo",
+          "kind": "all_face_care",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "range": "전체 페이스 케어 결과와 하위 페이지 링크"
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/ongajog/peiseu-keeo/mingamhan-pibureul-wihan-seukinkeeo",
+          "kind": "sensitive_face_care",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 6
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/ongajog/peiseu-keeo/keulrenjeo",
+          "kind": "cleanser",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 6
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/ongajog/peiseu-keeo/sereom",
+          "kind": "serum",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 3
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/ongajog/peiseu-keeo/keurim",
+          "kind": "moisturizer",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 6
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/ongajog/peiseu-keeo/meikeueob-rimubeo",
+          "kind": "makeup_remover",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 1
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/sitemap.xml",
+          "kind": "sitemap_index",
+          "status": "public_index_read"
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/site.xml",
+          "kind": "site_sitemap",
+          "status": "public_urlset_read",
+          "listed": 148
+        },
+        {
+          "url": "https://www.eau-thermale-avene.co.kr/product.xml",
+          "kind": "product_sitemap",
+          "status": "public_urlset_read",
+          "listed": 29
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000003",
+          "kind": "authorized_retailer_brand",
+          "status": "partially_checked",
+          "lastPageVerified": false,
+          "range": "브랜드 랜딩, 모바일 목록 및 두 단품. 동적으로 표시되는 전체 목록과 마지막 페이지 미확인."
+        },
+        {
+          "url": "https://stores.auction.co.kr/iholiczone/List?CategoryType=General&DisplayType=LargeImage&IsFreeShipping=False&MaxPrice=0&MinPrice=0&Page=0&PageIndex=0&PageSize=120&SortType=LowestPrice&isStarDeliveryItem=False",
+          "kind": "domestic_retailer",
+          "status": "partially_checked",
+          "lastPage": 1,
+          "lastPageVerified": false,
+          "range": "판매처 관 1페이지와 미셀라 본품 국내 수입·판매 고시 확인. 판매처의 전체 페이지 미확인."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:e8a797f2a269db78c770e1e3",
+          "name": "아벤느 클리낭스 클렌징 젤 200ml",
+          "brand": "아벤느",
+          "brandAlias": "Avène Avene",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "A000000159838",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159838",
+          "image": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5seqqa8iiz9iy4aqb43sji7wsncdo/pf_square/u5wa3z31qn5seqqa8iiz9iy4aqb43sji7wsncdo?height=1300&t=resize&width=1300",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159838",
+          "officialProductUrl": "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-keulrenjing-jel-3282770139204-dc3af3fd",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "pr_open_pending_validation",
+          "imageStatus": "exact_product_photo_confirmed",
+          "pr": 862,
+          "prHead": "f724698a651223d460ba2babd97dc9eee07a981e",
+          "productLine": "avene-cleanance-cleansing-gel",
+          "identityBasis": "국내 공식 상세에 두 용량 명시. 올리브영 본품 번호와 사진으로 각 구매 옵션 확인."
+        },
+        {
+          "id": "listed:762e1433f6c555b97514ecfe",
+          "name": "아벤느 클리낭스 클렌징 젤 400ml",
+          "brand": "아벤느",
+          "brandAlias": "Avène Avene",
+          "category": "cleanser",
+          "volume": "400ml",
+          "sourceProductId": "A000000148112",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000148112",
+          "image": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5sjkg5gbss5xnscz4zopbpzaifika/pf_square/u5wa3z31qn5sjkg5gbss5xnscz4zopbpzaifika?height=1300&t=resize&width=1300",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000148112",
+          "officialProductUrl": "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-keulrenjing-jel-3282770139204-dc3af3fd",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "pr_open_pending_validation",
+          "imageStatus": "exact_product_photo_confirmed",
+          "pr": 862,
+          "prHead": "f724698a651223d460ba2babd97dc9eee07a981e",
+          "productLine": "avene-cleanance-cleansing-gel",
+          "identityBasis": "국내 공식 상세에 두 용량 명시. 올리브영 본품 번호와 사진으로 각 구매 옵션 확인."
+        },
+        {
+          "id": "listed:19d959e29b58d6178ae167d1",
+          "name": "아벤느 미셀라 클렌징 워터 200ml",
+          "brand": "아벤느",
+          "brandAlias": "Avène Avene",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "F469645566",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F469645566",
+          "image": "https://image.auction.co.kr/itemimage/55/ab/af/55abafa9a6.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F469645566",
+          "officialProductUrl": "https://www.eau-thermale-avene.co.kr/p/miselra-keulrenjing-weoteo-3282770037357-dc3af3fd",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "pr_open_pending_validation",
+          "imageStatus": "exact_product_photo_confirmed",
+          "pr": 862,
+          "prHead": "f724698a651223d460ba2babd97dc9eee07a981e",
+          "productLine": "avene-micellar-cleansing-water",
+          "identityBasis": "국내 상품정보 고시의 제품명과 판매처 사진의 200mL 포장. 공식 200mL 페이지와 포장 차이 확인. 버전 및 처방 동일성 미확인."
+        }
+      ],
+      "existingIdentities": [
+        {
+          "id": "lookup:avene:3282770037111",
+          "reason": "기존 공식 클리낭스 100mL ID 유지. 공식 번호 3282770207712의 별도 100mL 여부는 확인 대기."
+        },
+        {
+          "id": "lookup:avene:3282770390179",
+          "reason": "기존 미셀라 400mL ID 유지."
+        },
+        {
+          "id": "listed:21da252ccbcb5892a932c689",
+          "reason": "현행 핑크 토너 기존 ID 유지. 공식 젠틀 토닝 로션 3282779051491은 2025-02-27부터 판매 종료 표시.",
+          "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/jenteul-toning-rosyeon-3282779051491-dc3af3fd"
+        }
+      ],
+      "unconfirmed": [
+        {
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000003",
+          "reason": "국내 브랜드관 전체 동적 목록의 마지막 페이지 미확인."
+        },
+        {
+          "sourceUrl": "https://stores.auction.co.kr/iholiczone/List?CategoryType=General&DisplayType=LargeImage&IsFreeShipping=False&MaxPrice=0&MinPrice=0&Page=0&PageIndex=0&PageSize=120&SortType=LowestPrice&isStarDeliveryItem=False",
+          "reason": "국내 판매처 브랜드 전체 목록의 마지막 페이지 미확인."
+        },
+        {
+          "reason": "하이드라-10 40mL의 국내 현행 정규 판매 포장 확인 대기. 이드랑스 딥 모이스트 로션은 공식 분류와 판매처 분류가 달라 현재 기록을 유지하고 사용 목적과 국내 버전 대조 대기."
+        }
+      ],
+      "nextAction": "다음 차례 아브카. 아벤느 국내 판매처 전체 목록과 현행 포장 미확인 품목은 후속 확인."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T11:59:40Z",
+    "checkedAt": "2026-12-12T12:27:29Z",
     "latestPendingProductionGate": {
       "status": "deferred_same_window_and_minimum_six_hours",
-      "checkedAt": "2026-12-12T12:18:45Z",
+      "checkedAt": "2026-12-12T12:27:29Z",
       "latestMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
       "latestValidatedMain": "309fb67b2aaee5e992d8c46279519d539c6fb756",
       "mainWorkflowRunId": 48971910178,
@@ -63338,7 +63532,8 @@
       "requestCreatedThisRound": false,
       "mainPushCi": {
         "runId": 48973183422,
-        "status": "in_progress"
+        "status": "in_progress",
+        "conclusion": null
       }
     },
     "latestBrandCycleDeployment": {
@@ -64396,7 +64591,22 @@
       "allProductsVerified": false,
       "productionCatalogDisplayedCount": 8571
     },
-    "searchRegistrationPending": 15,
+    "searchRegistrationPending": {
+      "pr": 862,
+      "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+      "workflowRuns": [
+        48974004284,
+        48974004356,
+        48974004312,
+        48974004309
+      ],
+      "status": "awaiting_required_checks",
+      "lookupIds": [
+        "listed:e8a797f2a269db78c770e1e3",
+        "listed:762e1433f6c555b97514ecfe",
+        "listed:19d959e29b58d6178ae167d1"
+      ]
+    },
     "mainWorkflowConclusion": null,
     "classificationRecheck": {
       "checkedAt": "2026-12-11T19:42:11.392Z",
@@ -64681,38 +64891,56 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "아로셀",
-      "아리얼"
+      "아벤느"
     ],
-    "recheckedBrands": [
-      "비오투름",
-      "아로마티카",
-      "미닉"
+    "recheckedBrands": [],
+    "newCandidates": [
+      "listed:e8a797f2a269db78c770e1e3",
+      "listed:762e1433f6c555b97514ecfe",
+      "listed:19d959e29b58d6178ae167d1"
     ],
-    "newCandidates": 14,
-    "mainSearchRegistered": 23,
-    "productionSearchVerified": 3,
-    "productionNewSearchVerified": 0,
-    "productionReferenceSamples": [
+    "newCandidateProductLines": 2,
+    "mainSearchRegistered": [],
+    "productionSearchVerified": [],
+    "productionNewSearchVerified": [],
+    "pendingValidation": [
       {
-        "query": "셀퓨전씨 썬세럼",
-        "lookupIds": [
-          "lookup:cellfusionc:567",
-          "lookup:cellfusionc:636"
+        "id": "listed:e8a797f2a269db78c770e1e3",
+        "pr": 862,
+        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+        "workflowRuns": [
+          48974004284,
+          48974004356,
+          48974004312,
+          48974004309
         ],
-        "category": "sunscreen",
-        "addToRoutineVisible": true
+        "status": "pending"
       },
       {
-        "query": "아떼 바이탈 C 좀 토닝 컨센트레이트",
-        "lookupIds": [
-          "listed:55deeb13ce6014c6a5ad3443"
+        "id": "listed:762e1433f6c555b97514ecfe",
+        "pr": 862,
+        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+        "workflowRuns": [
+          48974004284,
+          48974004356,
+          48974004312,
+          48974004309
         ],
-        "formulaStatus": "국내 전성분 확인됨",
-        "addToRoutineVisible": true
+        "status": "pending"
+      },
+      {
+        "id": "listed:19d959e29b58d6178ae167d1",
+        "pr": 862,
+        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+        "workflowRuns": [
+          48974004284,
+          48974004356,
+          48974004312,
+          48974004309
+        ],
+        "status": "pending"
       }
     ],
-    "pendingValidation": [],
     "pendingProduction": [
       {
         "id": "listed:f2fc8c97cd861259235d4aeb",
@@ -64763,42 +64991,42 @@
         "id": "listed:e29d00addafadadedcbfcde1",
         "sourcePr": 859,
         "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "status": "main_ci_success_awaiting_production_gate",
         "runId": 48971910178
       },
       {
         "id": "listed:007484994c7226d4d52a1fb0",
         "sourcePr": 859,
         "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "status": "main_ci_success_awaiting_production_gate",
         "runId": 48971910178
       },
       {
         "id": "listed:850e1d999d78729c82980fdc",
         "sourcePr": 859,
         "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "status": "main_ci_success_awaiting_production_gate",
         "runId": 48971910178
       },
       {
         "id": "listed:f30333c8d1d41d8e0f2c8008",
         "sourcePr": 859,
         "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "status": "main_ci_success_awaiting_production_gate",
         "runId": 48971910178
       },
       {
         "id": "listed:b22ef458bf47cd640cd2821a",
         "sourcePr": 859,
         "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "status": "main_ci_success_awaiting_production_gate",
         "runId": 48971910178
       },
       {
         "id": "listed:8cb8513d372d97fe048a4d99",
         "sourcePr": 859,
         "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "status": "main_ci_success_awaiting_production_gate",
         "runId": 48971910178
       },
       {
@@ -64921,123 +65149,38 @@
         "status": "main_merged_push_ci_pending_awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "아벤느",
+    "nextBrandKey": "아브카",
     "blockedSources": [],
     "unconfirmedSources": [
-      "아로셀·아리얼 올리브영 브랜드관 전체 페이지",
-      "비오투름 독립 국내 판매처 전수 범위",
-      "아로셀 사이트맵 SKU 2247 상세 404"
+      "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000003",
+      "https://stores.auction.co.kr/iholiczone/List?CategoryType=General&DisplayType=LargeImage&IsFreeShipping=False&MaxPrice=0&MinPrice=0&Page=0&PageIndex=0&PageSize=120&SortType=LowestPrice&isStarDeliveryItem=False"
     ],
     "queueValidation": {
-      "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-      "count": 475,
-      "brandsChecked": 269,
-      "brandsFullyCovered": 12,
-      "canonicalAliases": {
-        "비오텀": "비오투름",
-        "퓨리토": "퓨리토서울",
-        "rdrd": "알디알디",
-        "큐어": "김정문알로에"
-      },
-      "unmatchedNewBrands": []
+      "latestMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+      "checkedRowCount": 4257
     },
     "cumulativeProgress": {
-      "checked": 269,
+      "checked": 270,
       "queue": 475,
-      "percent": 56.63
-    },
-    "classificationRegression": {
-      "localPassed": 17,
-      "checkedAt": "2026-12-12T11:59:40Z",
-      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-      "deploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
-      "productionQueries": [
-        {
-          "query": "센테카솔",
-          "matchingOintmentCards": 0,
-          "otherResult": "마데카21 테카솔 토너"
-        },
-        {
-          "query": "셀퓨전씨 썬세럼",
-          "matchingSunscreenCards": 2,
-          "matchedIds": [
-            "lookup:cellfusionc:567",
-            "lookup:cellfusionc:636"
-          ],
-          "addToRoutineVisible": true
-        }
-      ]
-    },
-    "approvalReconciliation": {
-      "pr": 846,
-      "head": "df03d13675fa5f44a67d1fd9ac2c5fcd371fb308",
-      "mergeCommit": "9f63638d90d852ca6262207a0145086b904e5926",
-      "alreadyInProductionAncestor": true
-    },
-    "photoPublicationVerification": {
-      "checkedAt": "2026-12-12T12:06:52Z",
-      "pr": 764,
-      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-      "aliasDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
-      "implementationPresent": true,
-      "representativeProductId": "listed:55deeb13ce6014c6a5ad3443",
-      "photoVisible": true,
-      "representativeOnly": true
-    },
-    "integrationVerification": {
-      "checkedAt": "2026-12-12T12:14:10Z",
-      "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-      "proposedHeads": [
-        "2266156104443dca4e33f3b78a9774725869d9e3",
-        "c7e0dd2c97898ba57530ba13692ca3d4ce279b55"
-      ],
-      "existingRetailRowsPreserved": 4240,
-      "addedRowsInCombinedComparison": 17,
-      "targetedTestsPassed": 40,
-      "localBuild": "success",
-      "changesOutsideRetailAndTests": 0,
-      "finalCompatibility": {
-        "existingRetailRowsPreserved": 4243,
-        "newRows": 14,
-        "targetedTestsPassed": 40,
-        "localBuild": "success"
-      }
+      "percent": 56.84,
+      "fullyCovered": 12
     },
     "searchPrs": [
       {
-        "pr": 849,
-        "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
-        "prRunId": 48971874566,
-        "runId": 48973024627,
-        "searchIds": [
-          "listed:3b162a0dd23d83ad0653cc58",
-          "listed:3daad8e9da7b1ce47d5e1026",
-          "listed:57c16a59f0e66b3ebbe216ea"
-        ]
-      },
-      {
-        "pr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "prRunId": 48971984907,
-        "runId": 48973183422,
-        "searchIds": [
-          "listed:364d4e1ad9606e5679b09863",
-          "listed:67207bae3c7f4e5886ceb4a8",
-          "listed:93d32d80495cd89cb04f4005",
-          "listed:a0d1cc5c980a352c5af5c344",
-          "listed:770acc5977d3969eab1f6e7c",
-          "listed:0af2e3444eb77e1d84bbb561",
-          "listed:92244015fb963d7d7e9675d5",
-          "listed:3c4af0020adc10f5f2747b7f",
-          "listed:07822f866ecd9eefaba8dfb6",
-          "listed:ecb51e4ffc26504c64fb0b8d",
-          "listed:1d3c23a38861c3767aa97fa2",
-          "listed:e01d85994a14a6006c5b7496",
-          "listed:bd9f7ed77d92959182ad41e3",
-          "listed:d46ef7a644b5daeba85056c9"
-        ]
+        "pr": 862,
+        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+        "workflowRuns": [
+          48974004284,
+          48974004356,
+          48974004312,
+          48974004309
+        ],
+        "localTestsPassed": 21,
+        "localBuild": "success",
+        "status": "awaiting_required_checks"
       }
-    ]
+    ],
+    "previousCheckpoint": "22e27a693853728a61db7d64935a7645c3b1840c"
   },
   "formulaReviewHandoffs": [
     {
@@ -65092,11 +65235,57 @@
       "observedAt": "2026-12-12T10:48:44Z",
       "sourcePr": 858,
       "status": "search_merged_pending_formula_review",
-      "observation": "공식 동일 URL에 로즈마리 포어 클리어링 폼과 별도 티트리 밸런싱 포밍 클렌져의 제품명·전성분 블록이 함께 노출됨. 각 고시 블록을 상품명과 연결해 전성분 담당에서 대조 필요.",
+      "observation": "공식 동일 URL에 로즈마리 포어 클리어링 폼과 별도 티트리 밸런싱 포밍 클렌져의 제품명·전성분 블록이 함께 노출됨. 각 고시 블록을 상품명과 연결해 전성분 담당에서 대조 필요. 공식 2212 공개 HTML에서 로즈마리 150mL 고시는 ul.prdt_info_cont_target, 별도 티트리 180mL 고시는 #prd_info_rule로 관찰됨.",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?cate_no=858&display_group=1&product_no=2212"
       ],
-      "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe"
+      "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+      "evidenceCheckedAt": "2026-12-12T12:27:29Z"
+    },
+    {
+      "id": "listed:e8a797f2a269db78c770e1e3",
+      "brand": "아벤느",
+      "sourceProductId": "A000000159838",
+      "volume": "200ml",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159838",
+      "observedAt": "2026-12-12T12:27:29Z",
+      "sourcePr": 862,
+      "status": "pending_search_merge",
+      "observation": "아벤느 국내 공식 상세에서 클리낭스 젤 200mL와 400mL를 같은 제품 구매 옵션으로 안내. 각 판매처 ID를 유지하고 동일 국내 처방 근거 공유 가능성 검토 요청.",
+      "evidenceUrls": [
+        "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-keulrenjing-jel-3282770139204-dc3af3fd",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159838"
+      ]
+    },
+    {
+      "id": "listed:762e1433f6c555b97514ecfe",
+      "brand": "아벤느",
+      "sourceProductId": "A000000148112",
+      "volume": "400ml",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000148112",
+      "observedAt": "2026-12-12T12:27:29Z",
+      "sourcePr": 862,
+      "status": "pending_search_merge",
+      "observation": "아벤느 국내 공식 상세에서 클리낭스 젤 200mL와 400mL를 같은 제품 구매 옵션으로 안내. 각 판매처 ID를 유지하고 동일 국내 처방 근거 공유 가능성 검토 요청.",
+      "evidenceUrls": [
+        "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-keulrenjing-jel-3282770139204-dc3af3fd",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000148112"
+      ]
+    },
+    {
+      "id": "listed:19d959e29b58d6178ae167d1",
+      "brand": "아벤느",
+      "sourceProductId": "F469645566",
+      "volume": "200ml",
+      "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F469645566",
+      "observedAt": "2026-12-12T12:27:29Z",
+      "sourcePr": 862,
+      "status": "pending_search_merge",
+      "observation": "국내 판매처 단품 사진은 Makeup Removing Micellar Water, 아벤느 공식 200mL 페이지 사진은 Micellar Lotion으로 표시. 국내 포장·고시 버전 연결 확인 필요.",
+      "evidenceUrls": [
+        "https://www.eau-thermale-avene.co.kr/p/miselra-keulrenjing-weoteo-3282770037357-dc3af3fd",
+        "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F469645566"
+      ]
     }
   ],
   "existingCatalogScopeIssues": {
