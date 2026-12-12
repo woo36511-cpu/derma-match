@@ -1,0 +1,95 @@
+{
+  "baseSha": "f7febb0e4693f4c8940c4436d02e78c28c29c433",
+  "checkedAt": "2026-12-08",
+  "scope": "Research-only supplemental observation, not evaluator evidence. No formula recollection or changes; comparison to existing label solely for identity. Historical PR search by ID, product, retailer ID and AVCA; complete historical branch enumeration not verified.",
+  "records": [
+    {
+      "lookupId": "lookup:avca:235",
+      "formulaHash": "d334f06518bb996d409fbcbb2158a3d066f3155e6c23b514d7a50bde5f1ba56b",
+      "name": "아브카 링클 케어 콜라겐 앰플",
+      "volume": "100ml",
+      "category": "serum",
+      "canonicalUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%A7%81%ED%81%B4-%EC%BC%80%EC%96%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%95%B0%ED%94%8C-100ml/235/",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4209552795",
+      "sourceType": "responsible_seller_retailer_disclosure_pending_review",
+      "checkedAt": "2026-12-08",
+      "identity": "Existing formula evidenceUrl same retailer item 4209552795, same Korean product name and 100ml; all 29 existing ordered labels match. Seller legal entity matches the responsible seller in the disclosure; manufacturer CNF. No assertion of independent lab verification or lot equivalence.",
+      "quote": "본품 적당량을 취해 피부에 골고루 펴 바른다.",
+      "officialClaim": "Seller statutory disclosure: all skin types; whitening and wrinkle improvement dual functional labeling. No explicit facial site, ordinary hydration role or actual texture/tolerability verified. Functional labeling is not efficacy proof.",
+      "caution": "Discontinue and seek professional advice for adverse reactions; avoid wounds per label. Functional use and individual safety review remain pending.",
+      "contact": "1661-8209",
+      "inquiryStatus": "Not sent; request exact facial-use directions, ordinary hydration role, texture, formulation-linked tolerability and functional-use scope if public evidence unavailable.",
+      "remaining": [
+        "official_face_use",
+        "official_use_directions accepted under source contract",
+        "official_basic_role",
+        "explicit_category_safety_review",
+        "texture",
+        "tolerabilityReview"
+      ],
+      "approvalEffect": "none"
+    }
+  ],
+  "attempts": [
+    {
+      "lookupId": "lookup:skin1004:272",
+      "formulaHash": "6b8646fb1c81bea7348591b225a0650a1eb3a55d1bf571855ad3ae04b7218fba",
+      "category": "cleanser",
+      "result": "Search returned previously known info.skin1004.com page; no verified new domestic identity; #735 prior label conflict unresolved. No duplicate fact or new promotion."
+    },
+    {
+      "lookupId": "lookup:torriden:2393",
+      "formulaHash": "083749979191b07198d902bb82f92a6ed2f8390737998618ed81d7a1920ffcb2",
+      "category": "toner",
+      "result": "Alternative public search did not establish an additional explicit facial-use source. Existing #546 use/role and prior trial observation retained; no repeated direct route or duplicated claim."
+    },
+    {
+      "lookupId": "lookup:avene:3282770144130",
+      "formulaHash": "54b8d6eee0b1a1aa7672839d44b97e1a68790b682a96f11dfb684c0a6554c4a5",
+      "category": "moisturizer",
+      "result": "Direct canonical page carries previously recorded hydration/texture/trial descriptions, but no separate face/use instructions; #707 existing retailer directions remain supplemental. Not counted."
+    },
+    {
+      "lookupId": "lookup:manyo:1906",
+      "formulaHash": "18e1c71adc9d5f483a3fe19aed447acf04b74d136cd2c2cf0a6154ba9889a7dc",
+      "category": "moisturizer",
+      "sourceUrl": "https://www.manyo.co.kr/goods/goods_view.php?goodsNo=1000000544",
+      "result": "60ml x2 set lists existing use directions and manufacturer; not a new facial-use or role fact, no promotion."
+    }
+  ],
+  "counts": {
+    "productsConsidered": 5,
+    "newSupplementalProducts": 1,
+    "newEvaluatorFacts": 0,
+    "approvalProposalAdded": 0,
+    "productionIncrease": "unverified"
+  },
+  "baseline": {
+    "pr": 738,
+    "head": "a5aa4f6f758deee3264e826e7cb49383cf316f00",
+    "dryRun": 48023699694,
+    "proposalRun": 48023699692,
+    "basicExisting": 3,
+    "basicNeedsEvidence": 152,
+    "basicBlocked": 72,
+    "queue": {
+      "cleanser": {
+        "pending": 54,
+        "actionable": 2
+      },
+      "toner": {
+        "pending": 19,
+        "actionable": 4
+      },
+      "serum": {
+        "pending": 36,
+        "actionable": 9
+      },
+      "moisturizer": {
+        "pending": 43,
+        "actionable": 43
+      }
+    },
+    "tests": "Proposal node suite 43 passed, 1 skipped, 0 failed. All four PR #738 workflows succeeded. New independent draft CI not yet run."
+  }
+}
