@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-12",
+  "baseMain": "9f63638d90d852ca6262207a0145086b904e5926",
+  "classification": "supplemental_observation_only",
+  "lookupId": "listed:1d11ff4480bee443637721f3",
+  "name": "미샤 타임 레볼루션 프라임스템100 리프팅 세럼",
+  "volume": "50ml",
+  "category": "serum",
+  "formulaHash": "0a6c7ec937af1f726feb55ca3640799f76a50972f532b93abd68cfa5c667cc5d",
+  "formulaHashSource": "https://github.com/woo36511-cpu/derma-match/actions/runs/48947534752",
+  "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+  "identity": "공식 국내 SKU BO00112473 50ml, 코스맥스/에이블씨엔씨, 한국 제조. 공식 고시 표시 배열 44개 기존 검수와 육안 일치; 기존 전성분 재수집 및 수정 없음. 제조 로트 미확인.",
+  "observations": [
+    {
+      "field": "officialTarget",
+      "quote": "모든피부",
+      "classification": "official_label",
+      "limit": "대상 표기일 뿐 개인 적합 또는 민감 피부 안전 보증 아님"
+    },
+    {
+      "field": "functionalLabel",
+      "quote": "주름개선 & 미백 2중 기능성 화장품",
+      "classification": "official_label",
+      "limit": "기능성 표시이며 독립 시험이나 객관적 효능 크기 아님. 일반 보습 승인과 분리"
+    },
+    {
+      "field": "precautions",
+      "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+      "classification": "official_label",
+      "limit": "이상반응 시 상담, 보관 주의도 표시. 기존 향료 개별 주의 검토 미해결"
+    },
+    {
+      "field": "crossVolumeManufacturerStatement",
+      "publishedAt": "2026-09-10",
+      "quote": "제품의 전성분 동일하며, 용량(용기 크기) 다른 점",
+      "classification": "official_customer_service_statement",
+      "summary": "공식 에이블샵 답변에서 75ml 한정판과 50ml의 표시 전성분이 동일하며 75ml 한정판은 재고 소진 후 판매하지 않는다고 설명.",
+      "limit": "75ml의 독립 검수 ID/처방 해시 및 로트 미확인. 2026-12-12 main에 같은 이름의 75ml 검수 기록 없음. 현행 50ml의 임상/제형 자료 전이, 제품 ID 병합 또는 추천 승인에 사용하지 않음."
+    }
+  ],
+  "remaining": [
+    "명시적 얼굴 사용법 및 일반 보습 역할",
+    "비교 제형·실측 보습감·내약성",
+    "향료 및 기능성 개별 검토",
+    "75ml의 독립 제품 ID·해시·시험 시료 동일성"
+  ],
+  "sourceAccess": "공식 상세 본문 접근 성공; 고시 사용법은 상세페이지 참조로만 표시. 이미지 사용법/제형 판독 미완료.",
+  "contact": "080-080-4936",
+  "inquiryStatus": "미발송",
+  "decision": "추천 보류; 공식 제조사 주장과 객관 시험 구분, 추정 점수 없음. cross-volume claim is a candidate for later review only.",
+  "deduplication": "최신 main 공유 근거, 기본관리 대체 근거, 승인 기록에 ID 없음. 이전 미샤 독립 기록 2개는 다른 ID(토너/크림). 관련 PR #821은 전성분 검수, #815는 VT 근거. 전체 과거 브랜치 본문/열린 PR 전수 대조 미완료로 정식 근거 승격 금지.",
+  "metrics": {
+    "newSupplementalProducts": 1,
+    "newSupplementalFields": 4,
+    "newVerifiedEvaluatorFacts": 0,
+    "newApprovalProposals": 0
+  }
+}
