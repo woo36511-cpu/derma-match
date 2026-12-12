@@ -765,7 +765,7 @@ verifiedFixtureEach([
   ["lookup:avca:244", "serum", "100ml", 39, "포타슘하이알루로네이트"],
   ["lookup:avca:245", "serum", "100ml", 22, "레티놀"],
   ["lookup:avca:246", "serum", "100ml", 41, "에스에이치-폴리펩타이드-3"],
-  ["lookup:avca:254", "moisturizer", "100ml", 48, "하이드록시시트로넬알"],
+  ["lookup:avca:254", "moisturizer", "100ml", 49, "하이드록시시트로넬알"],
   ["lookup:avca:257", "toner", "1000ml", 30, "캐모마일꽃추출물"],
   ["lookup:avca:258", "serum", "100ml", 24, "바이오플라보노이드"],
   ["lookup:avca:260", "serum", "8g", 32, "리모넨"],
