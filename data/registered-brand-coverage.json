@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:06:52Z",
+  "updatedAt": "2026-12-12T12:14:10Z",
   "baseCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
   "queue": [
     {
@@ -64635,7 +64635,20 @@
           "listed:d46ef7a644b5daeba85056c9"
         ],
         "status": "main_pr_latest_head_ci_pending",
-        "runId": 48971984907
+        "runId": 48971984907,
+        "checkedAt": "2026-12-12T12:14:10Z",
+        "completedChecks": [
+          "discovery review",
+          "app",
+          "adaptive survey",
+          "basic care approval",
+          "qualification dry run",
+          "qualification proposal"
+        ],
+        "remainingChecks": [
+          "remaining React regression",
+          "full validation including build"
+        ]
       },
       {
         "pr": 849,
@@ -64646,7 +64659,20 @@
           "listed:3daad8e9da7b1ce47d5e1026",
           "listed:57c16a59f0e66b3ebbe216ea"
         ],
-        "status": "duplicate_removed_latest_head_ci_pending"
+        "status": "duplicate_removed_latest_head_ci_pending",
+        "checkedAt": "2026-12-12T12:14:10Z",
+        "completedChecks": [
+          "discovery review",
+          "app",
+          "adaptive survey",
+          "basic care approval",
+          "qualification dry run",
+          "qualification proposal"
+        ],
+        "remainingChecks": [
+          "remaining React regression",
+          "full validation including build"
+        ]
       }
     ],
     "pendingProduction": [
@@ -64800,6 +64826,19 @@
       "representativeProductId": "listed:55deeb13ce6014c6a5ad3443",
       "photoVisible": true,
       "representativeOnly": true
+    },
+    "integrationVerification": {
+      "checkedAt": "2026-12-12T12:14:10Z",
+      "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+      "proposedHeads": [
+        "2266156104443dca4e33f3b78a9774725869d9e3",
+        "c7e0dd2c97898ba57530ba13692ca3d4ce279b55"
+      ],
+      "existingRetailRowsPreserved": 4240,
+      "addedRowsInCombinedComparison": 17,
+      "targetedTestsPassed": 40,
+      "localBuild": "success",
+      "changesOutsideRetailAndTests": 0
     }
   },
   "formulaReviewHandoffs": [
