@@ -13134,5 +13134,67 @@
       "PR #470 and #834 currently not mergeable; #529 already merged.",
       "No collection attempts because fresh and retry queues were empty; alternative images reviewed for one pilot ID were rejected as exact limited packaging unconfirmed."
     ]
+  },
+  "photoPublicationVerification20261212_10": {
+    "checkedDate": "2026-12-12",
+    "mainObserved": "50b498ac83fe00c62e392af5b79299544a42e041",
+    "collectionRun": 48909171215,
+    "collectionEvent": "workflow_dispatch",
+    "checkpointCommit": "b48c53c6766112b7c25baba302f989d3cbdfc1e3",
+    "effectiveRows": 8585,
+    "missingImageReference": 4051,
+    "missingWithoutRegisteredSource": 3543,
+    "sourceGapBrands": 423,
+    "sourceDiscoveryPlanRows": 11,
+    "attempted": 0,
+    "firstAttempts": 0,
+    "reattempts": 0,
+    "freshReadyBeforeRun": 0,
+    "retryReadyBeforeRun": 0,
+    "checkpointReviewRequired": 379,
+    "technicalHold": 142,
+    "stagedCandidateCount": 410,
+    "approvalCount": 54,
+    "readyCount": 1,
+    "readyIds": [
+      "listed:69d3a7f5ea82f7ef3dd89d04"
+    ],
+    "unreviewedCandidates": 356,
+    "mainPhotoMapCount": 508,
+    "existingPhotoAuditCheckedThisRun": 20,
+    "existingPhotoHealth": {
+      "healthy": 357,
+      "unknown": 2403
+    },
+    "pythonTestsPassed": 87,
+    "appTestsPassed": 24,
+    "chromiumStepSucceeded": true,
+    "persistSucceeded": true,
+    "publicationPerformed": false,
+    "recoveryRun": 48911295201,
+    "recoveryResult": "Recent or active collection; no recovery needed.",
+    "latestObservedScheduledCollector": 48763220173,
+    "sourceInvestigations": [
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "sourceType": "retailer_reference_only",
+        "page": "https://global.gmarket.co.kr/item?goodscode=2083481101",
+        "retailerSku": "2083481101",
+        "identityEvidence": "Public product page identifies Round Lab 1025 Dokdo Cleanser 250ml, brand Round Lab and Korean manufacture. Search result describes two photos but opened page does not expose direct image URL; page snapshot may be old. New reference route only, no visual or binary verification. No automatic access permission established.",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "robotsStatus": "unverified",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Only if an allowed direct current 250ml product photo becomes available; preserve existing hold and avoid duplicate failed URLs."
+      }
+    ],
+    "limitations": [
+      "Actual export is from completed collection, not necessarily latest main after export. No new automatic collection, technical approval or publication performed by this run.",
+      "Main prepare/stage blob differs from photo branch; actual production gate not replayed. PR 470 and 834 mergeability API null during read; no merge.",
+      "Existing pilot 14 visual matches and 2 unresolved retained; no re-download of verified images. Latest schedule recovery succeeded without dispatch."
+    ]
   }
 }
