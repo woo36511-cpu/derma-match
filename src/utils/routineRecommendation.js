@@ -1,3 +1,4 @@
+import { groupRankedCleansers } from './cleanserTaxonomy';
 import { products } from "../data/products";
 import {
   isProductAllowedForContext,
@@ -168,6 +169,11 @@ export function getRankedProductCandidates(category, level, userContext = {}) {
     { ...userContext, slot: category },
   );
   return dryFlakes ? ranked.sort((a, b) => b.careProfile.hydrationSupport - a.careProfile.hydrationSupport) : ranked;
+}
+
+// Group only candidates that have passed the existing safety and ranking pipeline.
+export function getRankedCleanserGroups(level, userContext = {}) {
+  return groupRankedCleansers(getRankedProductCandidates('cleanser', level, userContext));
 }
 
 export function pickBestProductByCategory(category, level, userContext = {}) {

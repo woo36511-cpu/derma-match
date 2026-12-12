@@ -14,10 +14,21 @@ const regulatedListings = new Set([
 ]);
 // The official Goongbe cards sometimes omit the age or series from the collected title.
 const goongbeChildListings = new Set(["lookup:goongbe:157", "lookup:goongbe:158", "lookup:goongbe:159"]);
+const lashListings = new Set([
+  "lookup:avca:338",
+  "lookup:benton:520",
+  "lookup:benton:845",
+  "lookup:cosnori:274",
+  "lookup:doctoralthea:611",
+  "listed:57d941e24efde777c67a4a92",
+  "listed:04c6af9db86c4262af69aab8",
+]);
 
 module.exports = function getAdultFacialScopeIssue(product) {
   const name = String(product?.name ?? "").normalize("NFKC");
   const scope = product?.usageArea;
+  // Exclude only explicit cleansing balms; retain saved IDs and original catalog records.
+  if (product?.category === "cleansing_balm" || /클렌징\s*밤|클렌저\s*밤|\bcleansing[\s-]*balm\b/iu.test(name)) return "클렌징밤 제외 범위";
   if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";
   // The official detail for this listing identifies it as a North America-only SKU.
@@ -28,6 +39,7 @@ module.exports = function getAdultFacialScopeIssue(product) {
   if (product?.id === "lookup:innisfree:103679") return "선크림 범위 밖 파우더";
   // TOCOBO 51 is directed only to the eye area in its Korean directions.
   if (product?.id === "lookup:tocobo:51") return "눈가 전용 제품";
+  if (lashListings.has(product?.id)) return "속눈썹 또는 눈썹 전용 제품";
   // IOPE product 65 is explicitly for the neck and décolleté in the Korean directions.
   if (product?.id === "lookup:iope:65" || otherArea.test(name)) return "얼굴 이외 부위용 제품";
   if (scope === "body_only" || bodyOnly.test(name) ||

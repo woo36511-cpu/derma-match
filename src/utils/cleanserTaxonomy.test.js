@@ -1,0 +1,14 @@
+import { classifyCleanser, groupRankedCleansers } from './cleanserTaxonomy';
+const cases = [["클렌징밀크","milk"],["클렌징폼","foam"],["버블 폼 클렌저","bubble"],["클렌징 젤","gel"],["젤 투 폼 클렌저","gel_to_foam"],["오일 투 폼","oil_to_foam"],["팩 투 폼 클렌저","pack_to_foam"],["미셀라 클렌징 워터","water"],["클렌징 오일","oil"],["클렌징 크림","cream"],["파우더 워시","powder"],["세안 비누","soap_bar"],["신데트바","syndet_bar"],["스크럽 클렌저","scrub"],["클렌징 티슈","wipe"],["리퀴드 클렌저","liquid"],["약산성 효소 클렌저","unknown"],["클렌징밤","excluded_balm"],["클렌징 밀크 클렌징 오일","unknown"],["아로마티카 포어 클리어링 폼","foam"]];
+test.each(cases)('%s -> %s', (name, expected) => {
+  expect(classifyCleanser({category:'cleanser',name}).subCategory).toBe(expected);
+});
+test('legacy categories, conflicts and out-of-scope products',()=>{
+  expect(classifyCleanser({category:'cleansing_milk',name:'제품'}).subCategory).toBe('milk');
+  expect(classifyCleanser({category:'cleansing_milk',name:'클렌징오일'}).classificationBasis).toBe('conflict');
+  expect(classifyCleanser({category:'serum',name:'클렌징폼'})).toBeNull();
+});
+test('grouping preserves ranking and never promotes or duplicates products',()=>{
+  const rows=[{id:1,category:'cleanser',name:'클렌징폼'},{id:2,category:'cleanser',name:'클렌징밀크'},{id:3,category:'cleanser',name:'클렌징폼'},{id:4,category:'cleanser',name:'클렌징밤'}];
+  expect(groupRankedCleansers(rows)).toEqual({foam:[rows[0],rows[2]],milk:[rows[1]]});
+});

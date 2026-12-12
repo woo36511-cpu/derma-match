@@ -1,3 +1,4 @@
+import { classifyCleanser } from './cleanserTaxonomy';
 import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { LISTED_EXPERIENCE_ID, LOOKUP_EXPERIENCE_ID, chooseExperienceReference } from "./productExperienceIdentity";
@@ -50,6 +51,7 @@ const reviewedEntries = products.filter(product => categories[product.category] 
     brand: product.brand,
     brandAlias: brandAliases[product.brand],
     category: categories[product.category],
+    cleanserClassification: classifyCleanser(product),
     volume: product.volume,
     aliases: product.aliases,
     usageArea: product.usageArea,
@@ -118,7 +120,7 @@ const entries = [...base, ...officialEntries, ...retailEntries, {
   id: "lookup:iope:37", name: "아이오페 맨 올데이 퍼펙트 올인원", brand: "아이오페",
   brandAlias: "IOPE", category: "moisturizer", volume: "120ml", listingOnly: true,
   officialUrl: "https://iope.com/product/detail.html?product_no=37",
-}].map(product => ({ ...product, image: product.image || officialProductPhotos[product.id], allInOne: /올인원|allinone/.test(normalize(product.name)) }));
+}].map(product => ({ ...product, image: product.image || officialProductPhotos[product.id], allInOne: /올인원|allinone/.test(normalize(product.name)), ...(product.category === 'cleanser' && { cleanserClassification: product.cleanserClassification ?? classifyCleanser(product) }) }));
 const entriesById = new Map(entries.map(product => [product.id, product]));
 const searchableEntries = entries.filter(product => !getAdultFacialScopeIssue(product));
 
@@ -249,6 +251,16 @@ export function getExperienceComparisonListings(listings, approvals, context = {
 }
 
 // Read-only snapshot for the isolated photo audit; does not alter the search index.
+export function getSearchableCleanserEntries() {
+  return searchableEntries.filter(product => product.category === 'cleanser').map(product => ({ ...product }));
+}
+
 export function getSearchableRoutinePhotoAuditEntries() {
   return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));
+}
+
+// Read-only audit of excluded canonical entries. Never adds them back into search.
+export function getExcludedCleanserBalmAuditEntries() {
+  return entries.filter(p => getAdultFacialScopeIssue(p) === '클렌징밤 제외 범위')
+    .map(({id,name,brand,category,volume,officialUrl,listingUrl}) => ({id,name,brand,category,volume,officialUrl,listingUrl}));
 }

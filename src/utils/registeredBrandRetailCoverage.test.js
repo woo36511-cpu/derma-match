@@ -20,6 +20,10 @@ test.each([
   ["listed:f62774af9a9c25e4b97cf307", "cleanser", "150ml"],
   ["listed:ff0a20456ac872239a87512b", "serum", "16g"],
   ["listed:96eed3b55a31a67bba645dc3", "toner", "50ml"],
+  ["listed:f492f5029a4c458f6c4fc263", "toner", "120ml"],
+  ["listed:002812925f7f8f7d63340baf", "toner", "150ml"],
+  ["listed:9f4a7d13772ff1f1849b367a", "cleanser", "150ml"],
+  ["listed:43c11e756525920d34d7a3d4", "moisturizer", "50ml"],
 ])("%s remains searchable and usable in the current routine without recommendation approval", (id, category, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingOnly: true, formulaVerified: false });

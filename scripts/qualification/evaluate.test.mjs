@@ -999,3 +999,17 @@ test('new target-limited policy is the only allowed actual whole-catalog routing
 
 import './recheckLegacyHolds.test.mjs';
 import './internalCompositionComparison.test.mjs';
+
+// Compare complete evaluator output; only optional descriptive metadata may differ.
+test('cleanser usage opt-in preserves every catalog decision and draft',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const read=async p=>JSON.parse(await readFile(new URL('../../src/data/'+p,import.meta.url),'utf8'));
+ const [evidenceById,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence.json','verifiedRoutineFormulas.json','catalogRecommendationApprovals.json','routineLookupProducts.json','routineLookupExpansion.json','retailRoutineLookup.json','listedFormulaSources.json'].map(read));
+ const args={listings:qualificationListings(base,expansion,retail,sources),formulas,approvals,evidenceById,scopeCheck:createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js')};
+ const before=evaluateBatch(args),after=evaluateBatch({...args,includeCleanserUsage:true});
+ assert.deepEqual(after.map(({cleanserUsageProfile,...row})=>row),before);
+ const profiles=after.filter(x=>x.cleanserUsageProfile);
+ assert.ok(profiles.length>0);for(const x of profiles){assert.equal(x.cleanserUsageProfile.formulaHash,x.formulaHash);assert.ok(Object.values(x.cleanserUsageProfile.performance).every(v=>v===null));}
+ console.log('CLEANSER_EVALUATION_PARITY '+JSON.stringify({total:before.length,profiles:profiles.length,decisionChanges:0}));
+});
