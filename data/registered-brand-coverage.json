@@ -65186,23 +65186,29 @@
       }
     ],
     "latestScopeUiCheck": {
-      "checkedAt": "2026-12-11T22:48:29Z",
-      "url": "https://dearsince.vercel.app/",
-      "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
-      "commit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-      "sourcePr": 786,
-      "cellFusionIds": [
-        "lookup:cellfusionc:567",
-        "lookup:cellfusionc:636"
-      ],
-      "cellFusionObservedCategory": "sunscreen",
-      "centecasolSearch": "기존 연고 4건 미노출. 유사명 마데카21 테카솔 토너 1건만 표시.",
-      "searchedRegulatedCentecasolIds": [
-        "listed:86f1f719270bec78aa2be9da",
-        "listed:60a0826d2f56a2daea0d8c3e",
-        "listed:c666de3fba6f58657eb4b90c",
-        "listed:3b54f49300a0763953e6a296"
-      ]
+      "checkedAt": "2026-12-12T15:48:57Z",
+      "commit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "centecasol": {
+        "query": "센테카솔",
+        "observed": "검색 결과 1개는 마데카21 테카솔 토너. 센테카솔 연고 4종은 표시되지 않음.",
+        "affectedIds": [
+          "listed:86f1f719270bec78aa2be9da",
+          "listed:60a0826d2f56a2daea0d8c3e",
+          "listed:c666de3fba6f58657eb4b90c",
+          "listed:3b54f49300a0763953e6a296"
+        ]
+      },
+      "cellFusionC": {
+        "query": "셀퓨전씨",
+        "observed": "보이는 썬스크린 6종은 자외선 차단제로 표시. '셀퓨전씨 선 세럼' 문구로는 일치 상품 없음. 두 ID의 검색 분류/기존 루틴 ID 보존은 main 회귀 테스트에서 확인.",
+        "exactIdsTestedInCi": [
+          "lookup:cellfusionc:567",
+          "lookup:cellfusionc:636"
+        ]
+      },
+      "regressionRunId": 48989653132,
+      "scopeSamplesCountedAsNewProducts": false
     },
     "newPrWorkflowRunId": 48965105903,
     "supersededDuplicatePr": {
