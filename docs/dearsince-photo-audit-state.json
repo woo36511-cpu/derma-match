@@ -13965,5 +13965,156 @@
     "newCandidateCount": 0,
     "newApprovalCount": 0,
     "notes": "PR 529, 846, 848 already merged. PR 470 open. Rechecked pilot 16 existing records; no duplicate collection. No code, IDs, schedule, publication or deployment changed. Three existing candidates attempted visual review only; original previews unavailable. Existing source discovery plan remains review-only, and recovery dispatch has produced an actual completed collection."
+  },
+  "photoPublicationVerification20261213_00": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 0,
+    "mainObserved": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+    "latestVerifiedCollection": {
+      "runId": 48981260160,
+      "event": "workflow_dispatch",
+      "checkpointBlob": "52ffe3b416bce92e4b3c35a04ae4508efbc5cdff",
+      "checkpointRows": 3406,
+      "metricsNotNewRun": true,
+      "effectiveRows": 8621,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "healthy": 486,
+      "unknown": 2426,
+      "candidateCount": 417,
+      "dryRunReadyCount": 0,
+      "persistVerified": true
+    },
+    "schedule": {
+      "cron": "20 * * * *",
+      "pr529Merged": true,
+      "latestScheduledRun": 48930121762,
+      "latestRecoveryRun": 48987650574,
+      "recoveryResult": "Recent or active collection; no recovery needed.",
+      "hourlyRegularityVerified": false
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "productionMapCount": 508,
+      "mainMapSha": "a2e06018f7dfab3bdb93afc9ef3caad7a5962861",
+      "productionMapSha": "3ec0eedf3a9c9749b050ee9812a5f285f06eb55a",
+      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "productionDeployment": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
+      "addedIds": [
+        "listed:23dc4a088eb43ed9061a7382",
+        "listed:2b5c3c5db7bc517a12887545",
+        "listed:2d76dde06d20f3933b3db805",
+        "listed:3c4d3cb39a5f9b0e1ff7af1f",
+        "listed:6424eeaba64adb5a2e5f876e",
+        "listed:69d3a7f5ea82f7ef3dd89d04",
+        "listed:8c86eb0478e060f49aae9f94",
+        "listed:c5d2b13a1ad7f80aace9710a"
+      ],
+      "removedIds": [],
+      "changedIds": [],
+      "productionBrowserVerified": false,
+      "pr470MergeabilityUnconfirmed": true
+    },
+    "pilot": {
+      "records": 16,
+      "visualMatchRightsPending": 14,
+      "officialSourceNeeded": 1,
+      "variantHold": 1
+    },
+    "records": [
+      {
+        "id": "listed:004370017fd3353e92a36ab0",
+        "name": "리엔케이 셀 브라이트닝 익스트림 스킨 소프너",
+        "volume": null,
+        "sourcePage": "https://www.re-nk.co.kr/product/detail.html?product_no=138",
+        "image": "https://www.re-nk.co.kr/web/product/big/202602/8a845f977b8db2802fe0288c9a842ba3.png",
+        "existingCollectorSha256": "9c2e86fedf43bdd7a564e32f8a98426c36fdcc225b104f02c264b03c2a99f1d6",
+        "sourceType": "official_candidate_existing",
+        "directImageReviewed": false,
+        "visualStatus": "web_preview_unavailable",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "alreadyCollected": true,
+        "accessEvidence": "Direct original URL not accessible through web preview; no conclusion regarding origin status, rights, visual match or browser loading. Existing collector SHA retained.",
+        "nextAction": "Authorized visual review of stored/available original; do not re-collect for SHA."
+      },
+      {
+        "id": "listed:01a74b0a363fbceed7368a9e",
+        "name": "리엔케이 셀 브라이트닝 익스트림 클렌징 폼",
+        "volume": null,
+        "sourcePage": "https://www.re-nk.co.kr/product/detail.html?product_no=162",
+        "image": "https://www.re-nk.co.kr/web/product/big/202602/99849d468d2b7633a721c101ed508978.png",
+        "existingCollectorSha256": "3ae43598d4e89b8fa68bb4735ce4a159ee714620249e68041987c4b1d36efb42",
+        "sourceType": "official_candidate_existing",
+        "directImageReviewed": false,
+        "visualStatus": "web_preview_unavailable",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "alreadyCollected": true,
+        "accessEvidence": "Direct original URL not accessible through web preview; no conclusion regarding origin status, rights, visual match or browser loading. Existing collector SHA retained.",
+        "nextAction": "Authorized visual review of stored/available original; do not re-collect for SHA."
+      },
+      {
+        "id": "listed:1e0bd4561d49ac544a1753cb",
+        "name": "리엔케이 인텐스 브라이트닝 세럼 대용량",
+        "volume": "80ml",
+        "sourcePage": "https://www.re-nk.co.kr/product/detail.html?product_no=68",
+        "image": "https://www.re-nk.co.kr/web/product/big/202605/ab2bcdb9e0d2a5df162c6f3566fa577e.png",
+        "existingCollectorSha256": "f96d2057640323fbeae68188464bae00b8122857aa05f6c43e0480fde1abc62b",
+        "sourceType": "official_candidate_existing",
+        "directImageReviewed": false,
+        "visualStatus": "web_preview_unavailable",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "alreadyCollected": true,
+        "accessEvidence": "Direct original URL not accessible through web preview; no conclusion regarding origin status, rights, visual match or browser loading. Existing collector SHA retained.",
+        "nextAction": "Authorized visual review of stored/available original; do not re-collect for SHA."
+      },
+      {
+        "id": "listed:3bcf565abf2459adacd58dc8",
+        "name": "리엔케이 알에스 링클 리페어 크림",
+        "volume": "50ml",
+        "sourcePage": "https://www.re-nk.co.kr/product/detail.html?product_no=51",
+        "image": "https://www.re-nk.co.kr/web/product/big/202602/12437094837620a249bec64ae9682f33.png",
+        "existingCollectorSha256": "df603b620955cf0da53bb6fb09fe8b1664f33bd2e4f66d035fcac028cabc4624",
+        "sourceType": "official_candidate_existing",
+        "directImageReviewed": false,
+        "visualStatus": "web_preview_unavailable",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "alreadyCollected": true,
+        "accessEvidence": "Direct original URL not accessible through web preview; no conclusion regarding origin status, rights, visual match or browser loading. Existing collector SHA retained.",
+        "nextAction": "Authorized visual review of stored/available original; do not re-collect for SHA."
+      }
+    ],
+    "duplicateExcluded": [
+      {
+        "ids": [
+          "listed:08e3b4de07c618df3fc63191",
+          "listed:09ed1532d83ace6cb45e23b4",
+          "listed:23e1fcdd4f9ebe72381b1633"
+        ],
+        "reason": "Existing audit entries discovered on ledger cross-check; preview unavailable, no candidate counted."
+      },
+      {
+        "id": "listed:6ee9ce825d65b656530fa6",
+        "reason": "Existing metadata investigation in four prior ledger entries; official indexed SKU 114 30ml rechecked, no new photo or route. Robots/direct page unavailable."
+      }
+    ],
+    "newTechnicalApprovals": 0,
+    "newDistinctImageCandidates": 0,
+    "notes": [
+      "No fresh collection run since 48981260160. Four previously unrecorded visual review attempts on existing candidates failed due to web preview access; not a source failure or new collection.",
+      "No main, product identity, recommendation, schedule or production deployment changes. Existing six-hour gate unchanged."
+    ]
   }
 }
