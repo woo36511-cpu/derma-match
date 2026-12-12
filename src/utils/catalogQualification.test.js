@@ -55,13 +55,12 @@ test("legacy listing join preserves all current approved runtime products and en
   // percentile. No identity, approved profile or eligibility may change.
   const withoutComposition = ({internalComposition, ...product}) => product;
   expect(current.map(withoutComposition)).toEqual(prior.map(withoutComposition));
-  for (const product of current) {
-    const previous = prior.find(p => p.id === product.id);
-    if (previous?.internalComposition && product.internalComposition) {
-      expect(product.internalComposition.referenceFamilies).toBeGreaterThanOrEqual(previous.internalComposition.referenceFamilies);
-      expect(product.internalComposition.lookupId).toBe(previous.internalComposition.lookupId);
-      expect(product.internalComposition.approvalEffect).toBe("none");
-    }
+  const comparable = current.map(product => ({product, previous:prior.find(p => p.id === product.id)})).filter(({product,previous}) => previous?.internalComposition && product.internalComposition);
+  expect(comparable.length).toBeGreaterThan(0);
+  for (const {product,previous} of comparable) {
+    expect(product.internalComposition.referenceFamilies).toBeGreaterThanOrEqual(previous.internalComposition.referenceFamilies);
+    expect(product.internalComposition.lookupId).toBe(previous.internalComposition.lookupId);
+    expect(product.internalComposition.approvalEffect).toBe("none");
   }
   const id = "lookup:roundlab:130";
   const listing = baseListings.products.find(p => p.id === id);
