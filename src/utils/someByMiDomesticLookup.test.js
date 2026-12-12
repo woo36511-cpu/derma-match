@@ -14,7 +14,10 @@ test('keeps the domestic Some By Mi foam searchable without recommendation appro
   expect(searchRoutineProducts(item.name, 12, false, ['cleanser']).matches).toContain(item);
   expect(searchRoutineProducts(item.name, 12, false, ['serum']).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  expect(readOfficialFormula(null, item)).toMatchObject({
+    name: item.name, category: 'cleanser', volume: '100ml', sourceUrl: item.listingUrl, hydrationSignal: false,
+    ingredients: expect.arrayContaining(['살리실릭애씨드(5,000 ppm)']),
+  });
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
