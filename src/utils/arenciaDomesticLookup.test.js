@@ -76,3 +76,15 @@ test('keeps the newly listed Arencia items out of unrelated filters', () => {
     }
   }
 });
+
+test.each([["listed:f2fc8c97cd861259235d4aeb",21,"홍차추출물(10ppm)"],["listed:879293810ccbb3dae7089bd4",41,"3-O-에틸아스코빅애씨드"],["listed:35fcfc0b62cb8e65cbabddb5",49,"다이소듐이디티에이"],["listed:5946e5fedf8fa323239d16e0",47,"토마토추출물"]])('publishes the full Korean Arencia declaration for %s', (id, count, lastIngredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.filter(ingredient => ingredient === '1,2-헥산다이올')).toHaveLength(1);
+  expect(formula.ingredients).not.toContain('1');
+  expect(formula.ingredients.at(-1)).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: '999ml' }, checkedAt)).toBeNull();
+});

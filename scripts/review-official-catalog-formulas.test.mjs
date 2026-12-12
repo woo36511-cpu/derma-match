@@ -4,6 +4,30 @@ import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 import { safetyReason } from "./formula-review-safety.mjs";
 
+test("reads Arencia's Korean div disclosure only for the exact product and offer size", () => {
+  const product = {
+    id: "listed:879293810ccbb3dae7089bd4", brand: "아렌시아",
+    name: "아렌시아 비타민 C 글루타치온 스킨 부스터 미스트", sourceProductId: "201",
+    volume: "100ml", category: "toner", officialUrl: "https://arencia.co.kr/product/detail.html?product_no=201",
+  };
+  const row = (label, value) => `<div class="product-notify-group"><div class="product-notify-label">${label}</div>${value}</div>`;
+  const value = content => `<div class="product-notify-value">${content}</div>`;
+  const label = "화장품법에 따라 기재,표시하여야 하는 모든 성분";
+  const ingredients = ["정제수", "글리세린", "1,2-헥산다이올", "판테놀", "알란토인"];
+  const html = `<meta property="og:url" content="https://arencia.co.kr/product/mist/201/">
+    <meta property="og:title" content="비타민 C 글루타치온 스킨 부스터 미스트 100mL - 아렌시아">` +
+    row("제조국", value("한국")) + row("내용물의 용량 또는 중량", value("100mL / 3.38 fl. oz.")) +
+    row(label, `<style>p { margin: 0 }</style><p>${ingredients.join(", ").replace("1,2-", "<span>1,2-</span>")}</p>` + value("<br>"));
+  const reviewed = analyzeOfficialFormula(html, product);
+  assert.deepEqual(reviewed.ingredients, ingredients);
+  assert.equal(reviewed.hash, reviewed.observedIngredientHash);
+  assert.equal(analyzeOfficialFormula(html.replace("/201/", "/202/"), product).ingredients, undefined);
+  assert.equal(analyzeOfficialFormula(html.replace("한국", "일본"), product).ingredients, undefined);
+  assert.equal(analyzeOfficialFormula(html.replace("100mL / 3.38", "150mL / 5.07"), product).ingredients, undefined);
+  const conflicting = analyzeOfficialFormula(html + row(label, value(ingredients.join(", ").replace("판테놀", "베타인"))), product);
+  assert.equal(safetyReason(conflicting, reviewed), "ingredient_declarations_conflicting");
+});
+
 test("Anua 295 uses the domestic disclosure's ingredient order and the reviewed spelling", () => {
   const product = {
     id: "listed:6360979ff31a485a3140337c", brand: "아누아", name: "아누아 복숭아 77 나이아신 컨디셔닝 밀크",

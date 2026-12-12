@@ -25,6 +25,72 @@ function* descendants(node) {
   for (const child of node.childNodes ?? []) yield* descendants(child);
 }
 
+// Arencia uses labeled divs rather than statutory table rows.
+function arenciaProductFields(html, product, identity, fields) {
+  const sku = String(product.sourceProductId ?? "");
+  const exactPage = value => {
+    if (!/^\d+$/u.test(sku) || !URL.canParse(value)) return false;
+    const url = new URL(value);
+    if (url.protocol !== "https:" || url.username || url.password || url.port ||
+        !["arencia.co.kr", "www.arencia.co.kr"].includes(url.hostname)) return false;
+    if (url.pathname === "/product/detail.html") {
+      const numbers = url.searchParams.getAll("product_no");
+      return numbers.length === 1 && numbers[0] === sku;
+    }
+    return /^\/product\/[^/]+\/(\d+)\/$/u.exec(url.pathname)?.[1] === sku;
+  };
+  if (!exactPage(product.officialUrl)) return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, name) => node.attrs?.find(item => item.name === name)?.value;
+  const meta = property => [...new Set(nodes.filter(node => node.nodeName === "meta" && attr(node, "property") === property)
+    .map(node => attr(node, "content")).filter(Boolean))];
+  const canonical = meta("og:url"), titles = meta("og:title");
+  if (canonical.length !== 1 || !exactPage(canonical[0]) || titles.length !== 1 ||
+      identity(titles[0].replace(/\s*-\s*아렌시아$/u, "")) !== identity(product.name)) return null;
+  const hasClass = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
+  const text = node => ["style", "script"].includes(node.nodeName) ? "" :
+    node.nodeName === "#text" ? node.value : (node.childNodes ?? []).map(text).join("");
+  const statutory = new Map();
+  const labelsToKeys = new Map([
+    ["내용물의용량또는중량", "용량"], ["제조국", "제조국"],
+    ["화장품법에따라기재표시하여야하는모든성분", "전성분"], ["전성분", "전성분"],
+  ]);
+  for (const group of nodes.filter(node => hasClass(node, "product-notify-group"))) {
+    const children = group.childNodes ?? [];
+    const labels = children.filter(child => hasClass(child, "product-notify-label"));
+    if (labels.length !== 1) continue;
+    const key = labelsToKeys.get(normalize(text(labels[0])));
+    if (!key) continue;
+    const values = children.filter(child => hasClass(child, "product-notify-value"));
+    if (values.length > 1) return null;
+    const inlineValue = children.filter(child => child.nodeName === "p").map(text).join(" ").trim();
+    const explicitValue = values.length ? text(values[0]).trim() : "";
+    if (inlineValue && explicitValue && inlineValue !== explicitValue) {
+      if (key !== "전성분") return null;
+      statutory.set(key, new Set([...(statutory.get(key) ?? []), inlineValue, explicitValue]));
+      continue;
+    }
+    const raw = explicitValue || inlineValue;
+    const value = raw.normalize("NFKC").replace(/\s+/gu, " ").trim();
+    statutory.set(key, new Set([...(statutory.get(key) ?? []), value]));
+  }
+  const countries = statutory.get("제조국");
+  if (countries?.size !== 1 || !/^(한국|대한민국)$/u.test([...countries][0])) return null;
+  const combined = new Map(fields);
+  for (const key of ["제품명", "상품명"]) {
+    if (!fields.has(key)) continue;
+    const names = [...fields.get(key)].map(name => identity(name) === identity(product.name) ? product.name : name);
+    combined.set(key, new Set(names));
+  }
+  combined.set("제품명", new Set([...(combined.get("제품명") ?? []), product.name]));
+  for (const key of ["용량", "전성분"]) {
+    const values = [...(statutory.get(key) ?? [])].map(value => key === "용량" ?
+      value.replace(/\s*\/\s*\d+(?:\.\d+)?\s*(?:fl\.\s*)?oz\.?$/iu, "").replace(/\s+/gu, "").toLowerCase() : value);
+    if (values.length) combined.set(key, new Set([...(fields.get(key) ?? []), ...values]));
+  }
+  return combined;
+}
+
 function aprilskinPopupFields(html, product, identity, fields) {
   const sku = /^lookup:aprilskin:(\d+)$/u.exec(product.id)?.[1];
   if (!sku || !URL.canParse(product.officialUrl)) return null;
@@ -262,6 +328,9 @@ export function analyzeOfficialFormula(html, product) {
   if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
   if (product.brand === "리더스코스메틱") fields = leadersProductFields(html, product, identity, standardFields);
+  if (product.brand === "아렌시아" && product.id.startsWith("listed:") && standardEvidence.declarationState === "absent") {
+    fields = arenciaProductFields(html, product, identity, standardFields) ?? standardFields;
+  }
   if (!fields) return { ...unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "inspect_brand_parser_and_exact_sku"), ...standardEvidence };
   const observed = declarationEvidence(fields);
   // An unreadable Aprilskin popup is not proof that no declaration exists.
