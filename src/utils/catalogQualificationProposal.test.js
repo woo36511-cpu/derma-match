@@ -28,7 +28,7 @@ test("current source evidence produces an append-only, runtime-eligible proposal
   const evidencePath = path.resolve("src/data/catalogQualificationEvidence.json");
   const evidenceById = fs.existsSync(evidencePath) ? JSON.parse(fs.readFileSync(evidencePath,"utf8")) : {};
   const before = JSON.stringify(approvals);
-  const result = proposeApprovals({listings,formulas,approvals,evidenceById,occupiedProducts,
+  const result = proposeApprovals({listings,formulas,approvals,evidenceById,alternateEvidenceById:alternateEvidence,occupiedProducts,
     scopeCheck:getAdultFacialScopeIssue,eligibleCheck:p=>eligible(p,listings,formulas),basicRecords:basicRegistry.records});
   expect(result.approvals.slice(0, approvals.length)).toEqual(approvals);
   expect(JSON.stringify(approvals)).toBe(before);
