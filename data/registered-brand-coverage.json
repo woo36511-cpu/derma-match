@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:27:29Z",
+  "updatedAt": "2026-12-12T12:34:24Z",
   "baseCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
   "queue": [
     {
@@ -2380,10 +2380,10 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아브카",
+  "nextBrandKey": "아비브",
   "counts": {
     "queue": 475,
-    "brandsChecked": 270,
+    "brandsChecked": 271,
     "brandsFullyCovered": 12,
     "newCandidates": 63,
     "pendingPublication": 58
@@ -63464,16 +63464,104 @@
         }
       ],
       "nextAction": "다음 차례 아브카. 아벤느 국내 판매처 전체 목록과 현행 포장 미확인 품목은 후속 확인."
+    },
+    "아브카": {
+      "brand": "아브카",
+      "aliases": [
+        "AVCA"
+      ],
+      "checkedAt": "2026-12-12T12:34:24Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌징 2페이지 끝까지 대조. 확인되는 얼굴 세안제는 기존 검색 ID 유지. SKU 262는 공식과 쿠팡 모두 3개 묶음이며 단품 번호 미확인.",
+        "toner": "공식 토너/스킨 1페이지 끝까지 대조. 기존 토너 ID 유지. 301과 같은 400mL 2개 묶음 302는 신규 후보 제외.",
+        "serum": "공식 앰플/세럼 2페이지 끝까지 대조. 속눈썹 전용 338 오분류는 기존 범위 문제 원장에 기록.",
+        "moisturizer": "공식 크림 1페이지 끝까지 대조. 바디·눈가 전용·기획 제외. 공식 기존 얼굴 사용 근거가 있는 242는 유지."
+      },
+      "sources": [
+        {
+          "url": "https://avca.kr/category/skin/44/",
+          "kind": "all_skincare",
+          "lastPage": 5,
+          "lastPageVerified": false,
+          "range": "공개 목록 1~5페이지 열람, 5페이지 다음 링크 없음. 검색 도구가 1페이지의 과거 3페이지 구조를 반환하여 1페이지 동일 시점 목록은 미확인."
+        },
+        {
+          "url": "https://avca.kr/product/list.html?cate_no=49",
+          "kind": "cleanser",
+          "lastPage": 2,
+          "lastPageVerified": true
+        },
+        {
+          "url": "https://avca.kr/product/list.html?cate_no=47",
+          "kind": "toner",
+          "lastPage": 1,
+          "lastPageVerified": true
+        },
+        {
+          "url": "https://avca.kr/product/list.html?cate_no=48",
+          "kind": "serum",
+          "lastPage": 2,
+          "lastPageVerified": true
+        },
+        {
+          "url": "https://avca.kr/product/list.html?cate_no=75",
+          "kind": "moisturizer",
+          "lastPage": 1,
+          "lastPageVerified": true
+        },
+        {
+          "url": "https://avca.kr/product/list.html?cate_no=24",
+          "kind": "new",
+          "lastPage": 1,
+          "lastPageVerified": true
+        },
+        {
+          "url": "https://avca.kr/sitemap.xml",
+          "kind": "sitemap",
+          "status": "unavailable_from_public_search"
+        },
+        {
+          "url": "https://www.coupang.com/vp/products/8971320017",
+          "kind": "domestic_retailer",
+          "lastPageVerified": false,
+          "range": "판매처의 크림 토너 단품 및 클렌징 폼 묶음 상품 상세. 브랜드관 전체 목록 미확인."
+        }
+      ],
+      "candidates": [],
+      "existingIdentities": [
+        {
+          "id": "lookup:avca:301",
+          "relatedId": "lookup:avca:302",
+          "reason": "400mL 동일 본품의 2개 묶음 구성이므로 신규 등록 후보 제외."
+        },
+        {
+          "id": "lookup:avca:338",
+          "reason": "공식 상세 속눈썹 영양제. 얼굴용 검색 범위 문제 PR #863에서 처리."
+        }
+      ],
+      "unconfirmed": [
+        {
+          "sourceProductId": "262",
+          "sourceUrl": "https://avca.kr/product/detail.html?product_no=262",
+          "altSourceUrl": "https://www.coupang.com/vp/products/8562296011",
+          "reason": "공식 및 판매처에서 100mL 3개 묶음 확인. 동일 단품 판매 번호 미확인."
+        },
+        {
+          "reason": "최신 스킨케어 첫 페이지, 공개 사이트맵, 국내 판매처 전체 브랜드관 미확인."
+        }
+      ],
+      "nextAction": "다음 차례 아비브. 아브카는 현재 공식 첫 페이지와 판매처 전체 목록, SKU 262 단품 식별을 별도로 대조."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T12:27:29Z",
+    "checkedAt": "2026-12-12T12:34:24Z",
     "latestPendingProductionGate": {
       "status": "deferred_same_window_and_minimum_six_hours",
-      "checkedAt": "2026-12-12T12:27:29Z",
+      "checkedAt": "2026-12-12T12:34:24Z",
       "latestMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-      "latestValidatedMain": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-      "mainWorkflowRunId": 48971910178,
+      "latestValidatedMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+      "mainWorkflowRunId": 48973183422,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "sourcePr": 856,
@@ -63532,8 +63620,8 @@
       "requestCreatedThisRound": false,
       "mainPushCi": {
         "runId": 48973183422,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
     },
     "latestBrandCycleDeployment": {
@@ -64464,7 +64552,7 @@
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
     "mainWorkflowRunId": 48973183422,
-    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowStatus": "completed",
     "newlyMergedSearchPrs": [
       {
         "pr": 830,
@@ -64607,7 +64695,7 @@
         "listed:19d959e29b58d6178ae167d1"
       ]
     },
-    "mainWorkflowConclusion": null,
+    "mainWorkflowConclusion": "success",
     "classificationRecheck": {
       "checkedAt": "2026-12-11T19:42:11.392Z",
       "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
@@ -64891,7 +64979,8 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "아벤느"
+      "아벤느",
+      "아브카"
     ],
     "recheckedBrands": [],
     "newCandidates": [
@@ -64901,7 +64990,13 @@
     ],
     "newCandidateProductLines": 2,
     "mainSearchRegistered": [],
-    "productionSearchVerified": [],
+    "productionSearchVerified": [
+      {
+        "id": "lookup:avca:338",
+        "result": "existing_ui_scope_issue",
+        "countsAsNew": false
+      }
+    ],
     "productionNewSearchVerified": [],
     "pendingValidation": [
       {
@@ -65034,135 +65129,137 @@
         "sourcePr": 849,
         "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
         "runId": 48973024627,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:3daad8e9da7b1ce47d5e1026",
         "sourcePr": 849,
         "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
         "runId": 48973024627,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:57c16a59f0e66b3ebbe216ea",
         "sourcePr": 849,
         "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
         "runId": 48973024627,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:364d4e1ad9606e5679b09863",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:67207bae3c7f4e5886ceb4a8",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:93d32d80495cd89cb04f4005",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:a0d1cc5c980a352c5af5c344",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:770acc5977d3969eab1f6e7c",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:0af2e3444eb77e1d84bbb561",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:92244015fb963d7d7e9675d5",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:3c4af0020adc10f5f2747b7f",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:07822f866ecd9eefaba8dfb6",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:ecb51e4ffc26504c64fb0b8d",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:1d3c23a38861c3767aa97fa2",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:e01d85994a14a6006c5b7496",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:bd9f7ed77d92959182ad41e3",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       },
       {
         "id": "listed:d46ef7a644b5daeba85056c9",
         "sourcePr": 860,
         "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
         "runId": 48973183422,
-        "status": "main_merged_push_ci_pending_awaiting_production_gate"
+        "status": "main_ci_success_awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "아브카",
+    "nextBrandKey": "아비브",
     "blockedSources": [],
     "unconfirmedSources": [
       "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000003",
-      "https://stores.auction.co.kr/iholiczone/List?CategoryType=General&DisplayType=LargeImage&IsFreeShipping=False&MaxPrice=0&MinPrice=0&Page=0&PageIndex=0&PageSize=120&SortType=LowestPrice&isStarDeliveryItem=False"
+      "https://stores.auction.co.kr/iholiczone/List?CategoryType=General&DisplayType=LargeImage&IsFreeShipping=False&MaxPrice=0&MinPrice=0&Page=0&PageIndex=0&PageSize=120&SortType=LowestPrice&isStarDeliveryItem=False",
+      "https://avca.kr/category/skin/44/",
+      "https://avca.kr/sitemap.xml"
     ],
     "queueValidation": {
       "latestMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
       "checkedRowCount": 4257
     },
     "cumulativeProgress": {
-      "checked": 270,
+      "checked": 271,
       "queue": 475,
-      "percent": 56.84,
+      "percent": 57.05,
       "fullyCovered": 12
     },
     "searchPrs": [
@@ -65178,9 +65275,37 @@
         "localTestsPassed": 21,
         "localBuild": "success",
         "status": "awaiting_required_checks"
+      },
+      {
+        "pr": 863,
+        "head": "d04cc257e0d8ee5c7591d4b78308c6157c9cef00",
+        "workflowRuns": [
+          48974719455,
+          48974719527
+        ],
+        "localTestsPassed": 18,
+        "localBuild": "success",
+        "status": "awaiting_required_checks",
+        "scopeCorrectionIds": [
+          "lookup:avca:338",
+          "lookup:benton:520",
+          "lookup:benton:845",
+          "lookup:cosnori:274",
+          "lookup:doctoralthea:611",
+          "listed:57d941e24efde777c67a4a92",
+          "listed:04c6af9db86c4262af69aab8"
+        ]
       }
     ],
-    "previousCheckpoint": "22e27a693853728a61db7d64935a7645c3b1840c"
+    "previousCheckpoint": "22e27a693853728a61db7d64935a7645c3b1840c",
+    "productionReferenceSamples": [
+      {
+        "id": "lookup:avca:338",
+        "result": "live_misclassification_reproduced",
+        "category": "serum",
+        "sourcePr": 863
+      }
+    ]
   },
   "formulaReviewHandoffs": [
     {
@@ -65538,6 +65663,94 @@
       "observation": "공식 수입·판매처 국내 맥스플러스 55매 옵션에서 얼굴 사용 후 물로 헹구도록 명시. 최신 main 검색 데이터에는 토너로 나옴.",
       "nextAction": "현행 국내 올리브영 SKU 지침 확인 후 기존 ID 유지 상태에서 검색 카테고리 교정 및 루틴 조회 회귀 확인.",
       "reviewLedger": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/search-formula-review/data/search-formula-review-ledger.json"
+    },
+    "eyelashOnlyItemsInFacialSearch": {
+      "status": "pr_open_pending_validation",
+      "observedAt": "2026-12-12T12:34:24Z",
+      "baseCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "productionReproduction": {
+        "id": "lookup:avca:338",
+        "url": "https://dearsince.vercel.app/",
+        "query": "아브카 딥 너리싱 아이래쉬 세럼",
+        "observedCategory": "세럼·앰플·에센스",
+        "routineButtonVisible": true
+      },
+      "observation": "속눈썹·눈썹 전용 7개 ID의 얼굴용 검색 노출을 최신 main에서 확인. 7개 모두 저장 루틴 조회 복원 확인, 추천 승인 제품 0개. 운영 화면은 아브카 338을 대표 재현.",
+      "items": [
+        {
+          "id": "lookup:avca:338",
+          "category": "serum",
+          "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%94%A5-%EB%84%88%EB%A6%AC%EC%8B%B1-%EC%95%84%EC%9D%B4%EB%9E%98%EC%89%AC-%EC%84%B8%EB%9F%BC-%EC%86%8D%EB%88%88%EC%8D%B9-%EC%98%81%EC%96%91%EC%A0%9C-9g/338/",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EB%94%A5-%EB%84%88%EB%A6%AC%EC%8B%B1-%EC%95%84%EC%9D%B4%EB%9E%98%EC%89%AC-%EC%84%B8%EB%9F%BC-%EC%86%8D%EB%88%88%EC%8D%B9-%EC%98%81%EC%96%91%EC%A0%9C-9g/338/"
+        },
+        {
+          "id": "lookup:benton:520",
+          "category": "serum",
+          "officialUrl": "https://bentoncosmetic.com/product/%EB%B2%A4%ED%8A%BC-%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%9E%98%EC%89%AC-%EC%84%B8%EB%9F%BC-10ml-%EC%86%8D%EB%88%88%EC%8D%B9%EC%98%81%EC%96%91%EC%A0%9C-%EC%86%8D%EB%88%88%EC%8D%B9%EC%84%B8%EB%9F%BC-%EC%97%90%EC%84%BC%EC%8A%A4/520/",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://bentoncosmetic.com/product/%EB%B2%A4%ED%8A%BC-%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%9E%98%EC%89%AC-%EC%84%B8%EB%9F%BC-10ml-%EC%86%8D%EB%88%88%EC%8D%B9%EC%98%81%EC%96%91%EC%A0%9C-%EC%86%8D%EB%88%88%EC%8D%B9%EC%84%B8%EB%9F%BC-%EC%97%90%EC%84%BC%EC%8A%A4/520/"
+        },
+        {
+          "id": "lookup:benton:845",
+          "category": "serum",
+          "officialUrl": "https://bentoncosmetic.com/product/%EB%B2%A4%ED%8A%BC-%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8-%EB%B8%94%EB%9E%99-%EC%86%8D%EB%88%88%EC%8D%B9-%EC%98%81%EC%96%91%EC%A0%9C-8ml-%ED%8B%B4%ED%8C%85%EC%84%B8%EB%9F%BC-%EC%84%B8%EB%9F%BC%EC%B9%B4%EB%9D%BC-%ED%94%BD%EC%84%9C/845/",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://bentoncosmetic.com/product/%EB%B2%A4%ED%8A%BC-%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8-%EB%B8%94%EB%9E%99-%EC%86%8D%EB%88%88%EC%8D%B9-%EC%98%81%EC%96%91%EC%A0%9C-8ml-%ED%8B%B4%ED%8C%85%EC%84%B8%EB%9F%BC-%EC%84%B8%EB%9F%BC%EC%B9%B4%EB%9D%BC-%ED%94%BD%EC%84%9C/845/"
+        },
+        {
+          "id": "lookup:cosnori:274",
+          "category": "serum",
+          "officialUrl": "https://www.graceclub.com/product/new-%EB%9F%B0%EC%B9%AD%EA%B8%B0%EB%85%90-10-%ED%95%A0%EC%9D%B8-%EC%95%84%EC%9D%B4%EB%9E%98%EC%89%AC-%ED%8B%B4%ED%8C%85-%EC%84%B8%EB%9F%BC-%EB%94%A5%EB%B8%94%EB%9E%99/274/",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://www.graceclub.com/product/%EC%95%84%EC%9D%B4%EB%9E%98%EC%89%AC-%ED%8B%B4%ED%8C%85-%EC%84%B8%EB%9F%BC-%EB%94%A5%EB%B8%94%EB%9E%99/274/"
+        },
+        {
+          "id": "lookup:doctoralthea:611",
+          "category": "serum",
+          "officialUrl": "https://www.doctoralthea.co.kr/product/%EB%8B%A5%ED%84%B0%EC%97%98%EC%8B%9C%EC%95%84-%EB%9E%98%EC%89%AC-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-9ml/611/",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://www.doctoralthea.co.kr/product/%EB%8B%A5%ED%84%B0%EC%97%98%EC%8B%9C%EC%95%84-%EB%9E%98%EC%89%AC-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-9ml/611/"
+        },
+        {
+          "id": "listed:57d941e24efde777c67a4a92",
+          "category": "moisturizer",
+          "officialUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000170870",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000170870"
+        },
+        {
+          "id": "listed:04c6af9db86c4262af69aab8",
+          "category": "cleanser",
+          "officialUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254922",
+          "restorable": true,
+          "recommended": false,
+          "sourceUse": "속눈썹 또는 눈썹 전용",
+          "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254922"
+        }
+      ],
+      "pr": 863,
+      "head": "d04cc257e0d8ee5c7591d4b78308c6157c9cef00",
+      "workflowRuns": [
+        48974719455,
+        48974719527
+      ],
+      "localTestsPassed": 18,
+      "localBuild": "success",
+      "nextAction": "PR 필수 검증과 최신 main 호환성 확인 후 SHA 고정 병합. 기존 운영 배포 주기 및 배포 후 대표 검색 재검증."
     }
   }
 }
