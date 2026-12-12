@@ -409,6 +409,32 @@ def collection_source(p,policy):
     retailer=retailer_config(p,policy)
     return retailer['page'] if retailer else None
 
+def reuse_reviewed_catalog_sources(rows,policy,sources):
+    """Reuse verified per-product catalog source records for collection only.
+    Never authorize a new host, override access restrictions or approve a photo.
+    Keep effective search row identities unchanged.
+    """
+    result={**policy}
+    linked=[]
+    for p in rows:
+        key=str(p['id'])
+        cfg=result.get(p.get('brand')) or {}
+        if cfg.get('collectionAccessDenied') or collection_source(p,result) or explicit_non_single_offer(p.get('name')): continue
+        record=sources.get(key) if isinstance(sources,dict) else None
+        if not isinstance(record,dict) or record.get('sourceMarket')!='KR' or record.get('formulaLookupId'): continue
+        if not p.get('brand') or not p.get('listingUrl') or any(record.get(k)!=p.get(k) for k in ('name','brand','category','listingUrl')): continue
+        if len(volumes(p.get('volume','')))!=1 or volumes(record.get('volume',''))!=volumes(p.get('volume','')): continue
+        url=record.get('officialUrl')
+        proof=record.get('identityReference')
+        try:
+            if not url or not proof or not allowed(proof,{host(proof)}) or not explicit_sku(url) or not allowed(url,set(cfg.get('page_hosts',[]))): continue
+        except (ValueError,TypeError): continue
+        existing=cfg.get('product_urls') or {}
+        if key in existing: continue
+        result[p['brand']]={**cfg,'product_urls':{**existing,key:url}}
+        linked.append(key)
+    return result,linked
+
 def source_gap_report(rows,photos,policy,cached_ids):
     # Report actual effective search rows, not raw catalog counts.
     # A retailer listing URL is not evidence of an official brand domain.
@@ -659,6 +685,7 @@ def run_locked(args):
     audited=audit(rows,photos,bundled,policy,repo,state,limit=20) if not args.seed else 0
     atomic(out/'state.json',state)
     def needs_repair(p): return repair_needed(p,photos,bundled,state.get(str(p['id']),{}))
+    policy,reused_source_ids=reuse_reviewed_catalog_sources(rows,policy,read(repo/'src/data/listedFormulaSources.json',{}))
     gaps=source_gap_report(rows,photos,policy,cached_ids)
     discovery_plan=source_discovery_plan(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),read(repo/'data/official-brand-candidates.json',[]))
     effective_rows=rows
@@ -717,7 +744,7 @@ def run_locked(args):
     approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
     _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled)
     publication_summary={'readyCount':publication['readyCount'],'candidateCount':publication['candidateCount'],'unreviewedCandidates':publication['unreviewedCandidates'],'reviewQueueCount':len(publication['reviewQueue']),'taskCounts':dict(Counter(task for row in publication['reviewQueue'] for task in row['tasks'])),'publicationPerformed':False}
-    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()
