@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:32:59.240Z",
-  "baseCommit": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
+  "updatedAt": "2026-12-12T15:48:22Z",
+  "baseCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아이디얼포맨",
+  "nextBrandKey": "아이디플라코스메틱",
   "counts": {
     "queue": 475,
-    "brandsChecked": 272,
+    "brandsChecked": 273,
     "brandsFullyCovered": 12,
-    "newCandidates": 64,
-    "pendingPublication": 59
+    "newCandidates": 67,
+    "pendingPublication": 61
   },
   "brands": {
     "스콧해미쉬": {
@@ -2780,7 +2780,7 @@
         }
       ],
       "faceCareRecheck": {
-        "checkedAt": "2026-12-12T11:59:40Z",
+        "checkedAt": "2026-12-12T15:48:22Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
         "listed": 5,
@@ -2791,7 +2791,8 @@
           "listed:26a417f7e89af509fb469061",
           "lookup:bioturm:957"
         ],
-        "newCandidates": 0
+        "newCandidates": 0,
+        "lastPageVerified": true
       },
       "latestRevisit": {
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
@@ -63645,7 +63646,7 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "main_merged_awaiting_production",
+          "status": "production_search_verified",
           "pr": 866,
           "prHead": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
           "workflowRuns": [
@@ -63654,7 +63655,13 @@
             48978840446,
             48978840392
           ],
-          "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece"
+          "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+          "production": {
+            "status": "verified",
+            "verifiedAt": "2026-12-12T15:48:22Z",
+            "commit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+            "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc"
+          }
         }
       ],
       "excluded": [
@@ -63673,43 +63680,195 @@
         }
       ],
       "nextAction": "다음 차례 아이디얼포맨. 아비브는 공개 사이트맵과 독립 국내 판매처 전체 목록만 후속 재검토."
+    },
+    "아이디얼포맨": {
+      "brand": "아이디얼포맨",
+      "aliases": [
+        "아이디얼 포 맨",
+        "IDEAL FOR MEN"
+      ],
+      "checkedAt": "2026-12-12T15:48:22Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "클렌징폼 150ml 단품 확인 및 검색 등록. 클렌징 목록 전체의 마지막 페이지 미확인.",
+        "toner": "퍼펙트 탄력 스킨 200mL 기존 ID 보존. 애프터쉐이브는 세트 및 얼굴용 단품 근거 추가 확인.",
+        "serum": "공개 브랜드관 스킨케어 기획 구역은 확인. 세럼 전체 목록과 단품 미확인.",
+        "moisturizer": "퍼펙트 올인원 및 프레시 올인원 정규 본품 등록. 보습 올인원과 시카 올인원은 각각 기존 등록 SKU의 리뉴얼/별도 제품 및 현행 단품 상태 추가 대조."
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001643",
+          "kind": "authorized_retailer_brand",
+          "lastPage": null,
+          "lastPageVerified": false
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A001643",
+          "kind": "authorized_retailer_brand_mobile",
+          "lastPage": null,
+          "lastPageVerified": false
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208895",
+          "kind": "domestic_product",
+          "status": "identity_and_image_confirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000228228",
+          "kind": "domestic_product",
+          "status": "identity_and_image_confirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225943",
+          "kind": "domestic_product",
+          "status": "identity_and_image_confirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:db7081701ab22d6eca8db8c5",
+          "name": "아이디얼포맨 퍼펙트 클렌징 올인원 폼 150ml",
+          "brand": "아이디얼포맨",
+          "brandAlias": "IDEAL FOR MEN",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "A000000208895",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208895",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020889518ko.jpg?l=ko",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208895",
+          "checkedAt": "2026-12-13",
+          "discontinuedStatus": "not_confirmed",
+          "stockStatus": "domestic_listing_confirmed",
+          "imageStatus": "product_detail_thumbnail",
+          "status": "main_merged_awaiting_production",
+          "pr": 870,
+          "prHead": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
+          "workflowRuns": [
+            48987142478,
+            48987142454,
+            48987142452,
+            48987142520
+          ],
+          "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819"
+        },
+        {
+          "id": "listed:b4afdc5e19a85fa944e655a7",
+          "name": "아이디얼포맨 퍼펙트 올인원 150ml",
+          "brand": "아이디얼포맨",
+          "brandAlias": "IDEAL FOR MEN",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "A000000228228",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000228228",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0022/A00000022822889ko.jpg?l=ko",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000228228",
+          "checkedAt": "2026-12-13",
+          "discontinuedStatus": "not_confirmed",
+          "stockStatus": "domestic_listing_confirmed",
+          "imageStatus": "product_detail_thumbnail",
+          "status": "main_merged_awaiting_production",
+          "pr": 870,
+          "prHead": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
+          "workflowRuns": [
+            48987142478,
+            48987142454,
+            48987142452,
+            48987142520
+          ],
+          "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819"
+        },
+        {
+          "id": "listed:dcdec319dc587b050b461a81",
+          "name": "아이디얼포맨 프레시 올인원 150ml",
+          "brand": "아이디얼포맨",
+          "brandAlias": "IDEAL FOR MEN",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "A000000225943",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225943",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0022/A00000022594331ko.jpg?l=ko",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225943",
+          "checkedAt": "2026-12-13",
+          "discontinuedStatus": "not_confirmed",
+          "stockStatus": "domestic_listing_confirmed",
+          "imageStatus": "product_detail_thumbnail",
+          "status": "main_merged_awaiting_production",
+          "pr": 870,
+          "prHead": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
+          "workflowRuns": [
+            48987142478,
+            48987142454,
+            48987142452,
+            48987142520
+          ],
+          "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819"
+        }
+      ],
+      "excluded": [
+        {
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230868",
+          "reason": "스킨·로션 묶음 행. 스킨은 기존 ID 유지. 로션 단독 제품 구분 대기."
+        },
+        {
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000228073",
+          "reason": "애프터쉐이브 2종 세트. 구성품 별도 단품 대조 대기."
+        }
+      ],
+      "unconfirmed": [
+        {
+          "reason": "동적 전체 목록의 끝과 세안제·토너·세럼·보습제 전체 페이지 미확인."
+        },
+        {
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000210719",
+          "sourceProductId": "A000000210719",
+          "reason": "퍼펙트 보습 올인원 단품/기획 상세 확인. 퍼펙트 올인원 A000000228228과 제품 또는 판매 옵션 중복 여부 미확인."
+        },
+        {
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000222771",
+          "sourceProductId": "A000000222771",
+          "reason": "시카 올인원 150ml 상세가 오래된 브랜드관에 연결됨. 현행 브랜드 목록과 단종/리뉴얼 여부 확인 필요."
+        }
+      ],
+      "nextAction": "정규 단품·현행 버전 대조와 브랜드관 실제 끝 확인. 다음 새 브랜드 아이디플라코스메틱"
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T13:32:59.240Z",
+    "checkedAt": "2026-12-12T15:48:22Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hours_and_main_push_ci_not_yet_observed",
-      "checkedAt": "2026-12-12T13:32:59.240Z",
-      "latestMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
-      "latestValidatedMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-      "mainWorkflowRunId": null,
-      "mainWorkflowStatus": "not_yet_observed",
-      "mainWorkflowConclusion": null,
-      "sourcePr": 866,
-      "sourcePrHead": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
-      "sourcePrWorkflowRuns": [
-        48978840365,
-        48978840393,
-        48978840446,
-        48978840392
-      ],
-      "sourcePrWorkflowConclusion": "success",
-      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-      "aliasDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
-      "latestRequestCreatedAt": "2026-12-12T09:38:22.904Z",
-      "latestReadyAt": "2026-12-12T09:39:03.050Z",
-      "slotStartedAt": "2026-12-12T07:15:00.000Z",
-      "nextEligibleAt": "2026-12-12T15:38:22.904Z",
-      "nextProductionSlotAt": "2026-12-12T13:15:00.000Z",
-      "historicalQuotaFailureSupersededByReadyDeployment": true,
+      "status": "ready_with_newer_search_merge_waiting_for_next_slot",
+      "checkedAt": "2026-12-12T15:48:22Z",
+      "latestMain": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+      "latestValidatedMain": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "mainWorkflowRunId": 48989653132,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
+      "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "latestRequestCreatedAt": "2026-12-12T15:45:20.658Z",
+      "latestReadyAt": "2026-12-12T15:45:57.016Z",
+      "slotStartedAt": "2026-12-12T13:15:00.000Z",
+      "nextEligibleAt": "2026-12-12T21:45:20.658Z",
+      "requestCreatedThisRound": true,
+      "sourcePr": 870,
+      "sourcePrHead": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
       "pendingSearchLookupIds": [
+        "listed:db7081701ab22d6eca8db8c5",
+        "listed:b4afdc5e19a85fa944e655a7",
+        "listed:dcdec319dc587b050b461a81"
+      ],
+      "previousDeploymentUiSamplesStillUnverified": [
         "listed:e29d00addafadadedcbfcde1",
         "listed:007484994c7226d4d52a1fb0",
         "listed:850e1d999d78729c82980fdc",
         "listed:f30333c8d1d41d8e0f2c8008",
         "listed:b22ef458bf47cd640cd2821a",
         "listed:8cb8513d372d97fe048a4d99",
-        "listed:a44014cb994fe52571fc8b96",
         "listed:a09e67190652c8efab5833b7",
         "listed:6d8a525fed0968f759a04ed3",
         "listed:f2fc8c97cd861259235d4aeb",
@@ -63735,96 +63894,80 @@
         "listed:d46ef7a644b5daeba85056c9",
         "listed:e8a797f2a269db78c770e1e3",
         "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1",
-        "listed:8b53a9afe99832d483f4ee81"
-      ],
-      "latestRequestState": "READY",
-      "recentRequestStates": [
-        "READY"
-      ],
-      "requestCreatedThisRound": false,
-      "mainPushCi": {
-        "runId": null,
-        "status": "not_yet_observed",
-        "conclusion": null
-      },
-      "deferralReason": "직전 운영 요청 후 최소 6시간 조건에 따라 2026-12-13 00:38:22 KST 전에는 새 요청하지 않음. 이후 독립 병합을 포함한 최신 main exact-SHA push CI도 아직 관찰되지 않음.",
-      "integrationMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
-      "independentMainChange": {
-        "sourcePr": 867,
-        "head": "ac5c5600d2661901078ef5d2a5008a2a3defb011",
-        "mainCommit": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
-        "workflowRuns": [
-          48978975096,
-          48978975130
-        ],
-        "conclusion": "success",
-        "scope": "cleanser_subtype_metadata_without_search_ids_or_approval_changes"
-      }
+        "listed:19d959e29b58d6178ae167d1"
+      ]
     },
     "latestBrandCycleDeployment": {
       "request": {
         "status": "ready_alias_and_representative_ui_verified",
-        "requestedAt": "2026-12-12T09:38:22.904Z",
-        "createdAt": "2026-12-12T09:38:22.904Z",
-        "readyAt": "2026-12-12T09:39:03.050Z",
-        "sha": "f0332e328a8776108ee946e9924af0a88f898015",
-        "deploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
-        "slotStartedAt": "2026-12-12T07:15:00.000Z",
+        "requestedAt": "2026-12-12T15:45:20.658Z",
+        "createdAt": "2026-12-12T15:45:20.658Z",
+        "readyAt": "2026-12-12T15:45:57.016Z",
+        "sha": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+        "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+        "slotStartedAt": "2026-12-12T13:15:00.000Z",
         "target": "production",
         "deploymentCreated": true,
-        "previousReadySha": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+        "previousReadySha": "f0332e328a8776108ee946e9924af0a88f898015",
         "alias": "dearsince.vercel.app",
-        "checkedAt": "2026-12-12T09:59:02.558Z",
-        "mainWorkflowRunId": 48955636897,
-        "nextEligibleAt": "2026-12-12T15:38:22.904Z",
+        "checkedAt": "2026-12-12T15:48:22Z",
+        "mainWorkflowRunId": 48989653132,
+        "nextEligibleAt": "2026-12-12T21:45:20.658Z",
         "productionSearchVerifiedThisRun": 2
       },
       "verification": {
-        "verifiedAt": "2026-12-12T09:59:02.558Z",
-        "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-        "aliasDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
-        "url": "https://dearsince.vercel.app/",
-        "allProductsVerified": false,
-        "representativeSearch": [
+        "verifiedAt": "2026-12-12T15:48:22Z",
+        "commit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+        "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+        "searchCatalogCount": 8621,
+        "samples": [
           {
-            "id": "listed:55deeb13ce6014c6a5ad3443",
-            "name": "아떼 바이탈 C 좀 토닝 컨센트레이트",
-            "volume": "20ml",
-            "status": "search_and_add_button_visible",
-            "photoVisible": true,
-            "formulaStatus": "국내 전성분 확인됨"
+            "id": "listed:8b53a9afe99832d483f4ee81",
+            "name": "아비브 하이드레이션 겔 워터 튜브",
+            "volume": "75ml",
+            "observed": "로션·크림, 검색 1개, 판매 목록 확인 · 전성분 검수 전, 공식 SKU 17 링크, 루틴 담기 버튼"
           },
           {
-            "id": "listed:ef970879c55040d5052c6edb",
-            "name": "아떼 멜레이저 나이아신아마이드 클렌징 폼",
-            "volume": "120ml",
-            "status": "search_and_add_button_visible",
-            "photoVisible": true,
-            "formulaStatus": "판매 목록 확인 · 전성분 검수 전"
+            "id": "listed:a44014cb994fe52571fc8b96",
+            "name": "아로마티카 바이탈라이징 로즈마리 포어 클리어링 폼",
+            "volume": "150ml",
+            "observed": "세안제·클렌징, 국내 전성분 확인됨, 공식 SKU 2212 링크"
           }
         ],
-        "representativePhotoSamples": [
-          {
-            "id": "listed:55deeb13ce6014c6a5ad3443",
-            "status": "product_photo_and_source_visible"
-          },
-          {
-            "id": "listed:ef970879c55040d5052c6edb",
-            "status": "product_photo_and_source_visible"
-          }
-        ],
-        "representativeFormulaUi": [
-          {
-            "id": "listed:55deeb13ce6014c6a5ad3443",
-            "status": "국내 전성분 확인됨"
-          },
-          {
-            "id": "listed:ef970879c55040d5052c6edb",
-            "status": "판매 목록 확인 · 전성분 검수 전"
-          }
-        ],
-        "catalogCountDisplayed": 8594
+        "remainingUiIds": [
+          "listed:e29d00addafadadedcbfcde1",
+          "listed:007484994c7226d4d52a1fb0",
+          "listed:850e1d999d78729c82980fdc",
+          "listed:f30333c8d1d41d8e0f2c8008",
+          "listed:b22ef458bf47cd640cd2821a",
+          "listed:8cb8513d372d97fe048a4d99",
+          "listed:a09e67190652c8efab5833b7",
+          "listed:6d8a525fed0968f759a04ed3",
+          "listed:f2fc8c97cd861259235d4aeb",
+          "listed:879293810ccbb3dae7089bd4",
+          "listed:35fcfc0b62cb8e65cbabddb5",
+          "listed:5946e5fedf8fa323239d16e0",
+          "listed:3b162a0dd23d83ad0653cc58",
+          "listed:3daad8e9da7b1ce47d5e1026",
+          "listed:57c16a59f0e66b3ebbe216ea",
+          "listed:364d4e1ad9606e5679b09863",
+          "listed:67207bae3c7f4e5886ceb4a8",
+          "listed:93d32d80495cd89cb04f4005",
+          "listed:a0d1cc5c980a352c5af5c344",
+          "listed:770acc5977d3969eab1f6e7c",
+          "listed:0af2e3444eb77e1d84bbb561",
+          "listed:92244015fb963d7d7e9675d5",
+          "listed:3c4af0020adc10f5f2747b7f",
+          "listed:07822f866ecd9eefaba8dfb6",
+          "listed:ecb51e4ffc26504c64fb0b8d",
+          "listed:1d3c23a38861c3767aa97fa2",
+          "listed:e01d85994a14a6006c5b7496",
+          "listed:bd9f7ed77d92959182ad41e3",
+          "listed:d46ef7a644b5daeba85056c9",
+          "listed:e8a797f2a269db78c770e1e3",
+          "listed:762e1433f6c555b97514ecfe",
+          "listed:19d959e29b58d6178ae167d1"
+        ]
       }
     },
     "oldPendingPr": 692,
@@ -63837,8 +63980,8 @@
     "newPrHead": "4c966a813d6c287b12b796d704c444dd9ab1583e",
     "newPrStatus": "merged_full_ci_success_awaiting_production_gate",
     "newlySubmitted": true,
-    "latestReadyProductionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-    "latestReadyProductionAt": "2026-12-12T09:39:03.050Z",
+    "latestReadyProductionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+    "latestReadyProductionAt": "2026-12-12T15:45:57.016Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -63852,10 +63995,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+    "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
     "productionVerifiedAt": "2026-12-11T05:51:45Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8594,
+    "productionCatalogCount": 8621,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -63873,8 +64016,25 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
+    "productionDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
     "latestProductionRequest": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-12T15:45:20.658Z",
+      "createdAt": "2026-12-12T15:45:20.658Z",
+      "readyAt": "2026-12-12T15:45:57.016Z",
+      "sha": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "slotStartedAt": "2026-12-12T13:15:00.000Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "f0332e328a8776108ee946e9924af0a88f898015",
+      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-12T15:48:22Z",
+      "mainWorkflowRunId": 48989653132,
+      "nextEligibleAt": "2026-12-12T21:45:20.658Z",
+      "productionSearchVerifiedThisRun": 2
+    },
+    "previousProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
       "sha": "f0332e328a8776108ee946e9924af0a88f898015",
       "deploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
@@ -63910,37 +64070,10 @@
       "productionCatalogDisplayedCount": 8594,
       "deploymentCreated": true
     },
-    "previousProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "sha": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-      "deploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
-      "target": "production",
-      "createdAt": "2026-12-12T00:42:29.763Z",
-      "requestedAt": "2026-12-12T00:42:29.763Z",
-      "readyAt": "2026-12-12T00:43:03.669Z",
-      "checkedAt": "2026-12-12T02:03:09.559Z",
-      "alias": "dearsince.vercel.app",
-      "slotStartedAt": "2026-12-11T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-12T06:42:29.763Z",
-      "mainWorkflowRunId": 48899471957,
-      "representativeSearchSamples": [
-        {
-          "id": "listed:b22b5c20f383378c41fed991",
-          "name": "썸바이미 아하 바하 파하 30 데이즈 미라클 아크네 클리어 폼",
-          "volume": "100ml",
-          "status": "search_and_add_button_visible",
-          "formulaStatus": "판매 목록 확인 · 전성분 검수 전"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 1,
-      "allProductsVerified": false,
-      "productionCatalogDisplayedCount": 8583,
-      "deploymentCreated": true
-    },
-    "nextProductionEligibleAt": "2026-12-12T15:38:22.904Z",
+    "nextProductionEligibleAt": "2026-12-12T21:45:20.658Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
-    "aliasCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+    "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+    "aliasCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
     "aliasCheckedAt": "2026-12-12T09:59:02.558Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
@@ -64393,7 +64526,7 @@
       }
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
-    "nextSixHourIntervalEligibleAt": "2026-12-12T00:41:24.970Z",
+    "nextSixHourIntervalEligibleAt": "2026-12-12T21:45:20.658Z",
     "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
@@ -64856,48 +64989,23 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "sha": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-      "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
-      "target": "production",
-      "createdAt": "2026-12-11T18:41:24.970Z",
-      "requestedAt": "2026-12-11T18:41:24.970Z",
-      "readyAt": "2026-12-11T18:42:12.344Z",
-      "checkedAt": "2026-12-11T19:42:11.392Z",
-      "alias": "dearsince.vercel.app",
-      "slotStartedAt": "2026-12-11T13:15:00.000Z",
-      "nextEligibleAt": "2026-12-12T00:41:24.970Z",
-      "previousReadySha": "24f070cb582e3463cdeb118c738d5475ea857a87",
-      "mainWorkflowRunId": 48832349412,
-      "representativeSearchSamples": [
+      "verifiedAt": "2026-12-12T15:48:22Z",
+      "commit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "samples": [
         {
-          "id": "listed:d58c9e24114dace5a8714ea0",
-          "name": "식물나라 뽀얀쌀 효소 파우더 클렌저",
-          "volume": "50g",
-          "status": "search_and_add_button_visible",
-          "photoVisible": true
+          "id": "listed:8b53a9afe99832d483f4ee81",
+          "name": "아비브 하이드레이션 겔 워터 튜브",
+          "volume": "75ml",
+          "observed": "로션·크림, 검색 1개, 판매 목록 확인 · 전성분 검수 전, 공식 SKU 17 링크, 루틴 담기 버튼"
         },
         {
-          "id": "listed:e2466f5caec94654f89b46ac",
-          "name": "식물나라 뽀얀쌀 맑은톤 로션",
-          "volume": "300ml",
-          "status": "search_and_add_button_visible"
+          "id": "listed:a44014cb994fe52571fc8b96",
+          "name": "아로마티카 바이탈라이징 로즈마리 포어 클리어링 폼",
+          "volume": "150ml",
+          "observed": "세안제·클렌징, 국내 전성분 확인됨, 공식 SKU 2212 링크"
         }
-      ],
-      "representativeFormulaDisplaySamples": [
-        {
-          "id": "listed:d58c9e24114dace5a8714ea0",
-          "status": "verified_formula_label_visible"
-        },
-        {
-          "id": "listed:e2466f5caec94654f89b46ac",
-          "status": "verified_formula_label_visible"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 2,
-      "allProductsVerified": false,
-      "productionCatalogDisplayedCount": 8577,
-      "photoPublicationPr764Included": true
+      ]
     },
     "previousPendingProductionReconciled": [
       {
@@ -65126,83 +65234,102 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
+    "checkedAt": "2026-12-12T15:48:22Z",
     "checkedBrands": [
-      "아비브"
+      "아이디얼포맨"
     ],
-    "recheckedBrands": [],
+    "recheckedBrands": [
+      "비오투름"
+    ],
     "newCandidates": [
-      "listed:8b53a9afe99832d483f4ee81"
+      "listed:db7081701ab22d6eca8db8c5",
+      "listed:b4afdc5e19a85fa944e655a7",
+      "listed:dcdec319dc587b050b461a81"
     ],
-    "newCandidateProductLines": 1,
+    "newCandidateProductLines": 3,
     "mainSearchRegistered": [
+      "listed:db7081701ab22d6eca8db8c5",
+      "listed:b4afdc5e19a85fa944e655a7",
+      "listed:dcdec319dc587b050b461a81"
+    ],
+    "productionSearchVerified": [
+      "listed:8b53a9afe99832d483f4ee81",
+      "listed:a44014cb994fe52571fc8b96"
+    ],
+    "productionNewSearchVerified": [
       "listed:8b53a9afe99832d483f4ee81"
     ],
-    "productionSearchVerified": [],
-    "productionNewSearchVerified": [],
-    "pendingValidation": [],
-    "pendingProduction": [
+    "productionReferenceSamples": [
       {
         "id": "listed:8b53a9afe99832d483f4ee81",
-        "sourcePr": 866,
-        "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+        "name": "아비브 하이드레이션 겔 워터 튜브",
+        "volume": "75ml",
+        "observed": "로션·크림, 검색 1개, 판매 목록 확인 · 전성분 검수 전, 공식 SKU 17 링크, 루틴 담기 버튼"
+      },
+      {
+        "id": "listed:a44014cb994fe52571fc8b96",
+        "name": "아로마티카 바이탈라이징 로즈마리 포어 클리어링 폼",
+        "volume": "150ml",
+        "observed": "세안제·클렌징, 국내 전성분 확인됨, 공식 SKU 2212 링크"
+      }
+    ],
+    "pendingProduction": [
+      {
+        "id": "listed:db7081701ab22d6eca8db8c5",
+        "sourcePr": 870,
+        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+        "status": "awaiting_next_production_gate"
+      },
+      {
+        "id": "listed:b4afdc5e19a85fa944e655a7",
+        "sourcePr": 870,
+        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+        "status": "awaiting_next_production_gate"
+      },
+      {
+        "id": "listed:dcdec319dc587b050b461a81",
+        "sourcePr": 870,
+        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
         "status": "awaiting_next_production_gate"
       }
     ],
-    "nextBrandKey": "아이디얼포맨",
+    "nextBrandKey": "아이디플라코스메틱",
     "blockedSources": [],
     "unconfirmedSources": [
-      "https://abib.com/sitemap.xml",
-      "독립 국내 판매처 브랜드관 전체 목록"
+      "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001643",
+      "비오투름의 독립 국내 판매처 브랜드관 전체"
     ],
     "queueValidation": {
-      "latestMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
-      "checkedRowCount": 4258
+      "latestMain": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+      "checkedRowCount": 4264
     },
     "cumulativeProgress": {
-      "checked": 272,
+      "checked": 273,
       "queue": 475,
-      "percent": 57.26,
+      "percent": 57.47,
       "fullyCovered": 12
     },
     "searchPrs": [
       {
-        "pr": 865,
-        "head": "fcd1437fe96bc7fcad7763570f3b9d4bf2804159",
-        "workflowRuns": [
-          48978677376,
-          48978677380
-        ],
+        "pr": 870,
+        "head": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
         "status": "merged",
-        "mainCommit": "70028632ab6ae56e26083f544fc18e9e2272df71",
-        "scopeCorrectionIds": [
-          "lookup:avca:338",
-          "lookup:benton:520",
-          "lookup:benton:845",
-          "lookup:cosnori:274",
-          "lookup:doctoralthea:611",
-          "listed:57d941e24efde777c67a4a92",
-          "listed:04c6af9db86c4262af69aab8"
-        ]
-      },
-      {
-        "pr": 866,
-        "head": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
+        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
         "workflowRuns": [
-          48978840365,
-          48978840393,
-          48978840446,
-          48978840392
+          48987142478,
+          48987142454,
+          48987142452,
+          48987142520
         ],
-        "status": "merged",
-        "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
         "lookupIds": [
-          "listed:8b53a9afe99832d483f4ee81"
+          "listed:db7081701ab22d6eca8db8c5",
+          "listed:b4afdc5e19a85fa944e655a7",
+          "listed:dcdec319dc587b050b461a81"
         ]
       }
     ],
-    "previousCheckpoint": "70028632ab6ae56e26083f544fc18e9e2272df71",
-    "productionReferenceSamples": [],
-    "latestObservedMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26"
+    "previousCheckpoint": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
+    "latestObservedMain": "5d4710fcee51d8b69aee72311a855e4bb5134819"
   },
   "formulaReviewHandoffs": [
     {
@@ -65308,6 +65435,20 @@
         "https://www.eau-thermale-avene.co.kr/p/miselra-keulrenjing-weoteo-3282770037357-dc3af3fd",
         "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F469645566"
       ]
+    },
+    {
+      "id": "listed:46b9494cfbfae56f2fb22595",
+      "brand": "시그닉",
+      "sourceProductId": "10",
+      "volume": "50ml",
+      "sourceUrl": "https://www.signiq.co.kr/product/detail.html?product_no=10",
+      "observedAt": "2026-12-12T15:48:22Z",
+      "observation": "애경산업 공개몰 상품 47은 바운스 업 크림을 리뉴얼 50ml로 표기. 기존 검색 ID가 참조하는 시그닉 상품 10과 동일 국내 본품 버전인지 전성분 담당 확인 필요.",
+      "evidenceUrls": [
+        "https://lnrfamily.co.kr/product/%EC%8B%9C%EA%B7%B8%EB%8B%89-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B0%94%EC%9A%B4%EC%8A%A4-%EC%97%85-%ED%81%AC%EB%A6%BC-%EB%A6%AC%EB%89%B4%EC%96%BC-50ml/47/category/55/display/1/",
+        "https://www.musinsa.com/products/5923474"
+      ],
+      "mainCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8"
     }
   ],
   "existingCatalogScopeIssues": {
