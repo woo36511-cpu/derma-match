@@ -13554,5 +13554,87 @@
       "newPublicationApprovals": 0,
       "newMainMappingsByThisRun": 0
     }
+  },
+  "photoPublicationVerification20261212_20": {
+    "checkedAt": "2026-12-12T20:23:23+09:00",
+    "mainObserved": "7473e7f90644450e8e0425b349a07654ff6708af",
+    "collectionRun": 48962524017,
+    "checkpointCommit": "2d18bfd5ceec336072c0223b6f75af677a807cfb",
+    "checkpointBlob": "2e39ff3d41cb8106636844197ceefaf1b01f3818",
+    "metrics": {
+      "effectiveRows": 8598,
+      "missingImageReference": 4043,
+      "missingWithoutRegisteredSource": 3535,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "approvalCount": 61,
+      "readyCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 464,
+        "unknown": 2432
+      },
+      "pythonTestsPassed": 88,
+      "collectSucceeded": true,
+      "persistSucceeded": true
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "productionDeployment": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
+      "productionCommitMapCount": 508,
+      "addedCount": 8,
+      "previousMappingsChanged": 0,
+      "productionBrowserVerified": false,
+      "newOperationalPublishedByThisRun": 0
+    },
+    "records": {
+      "listed:b135e67488e399b15899c03c": {
+        "identity": {
+          "id": "listed:b135e67488e399b15899c03c",
+          "brand": "파티온",
+          "name": "파티온 노스카나인 트러블 모공탄력 세럼",
+          "volume": "30ml"
+        },
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://item.gmarket.co.kr/Item?goodsCode=4256775327",
+        "sourceName": "Gmarket / 메이비굿컴퍼니",
+        "image": "https://gdimg.gmarket.co.kr/4256775327/still/600?ver=1734523661",
+        "sameImageThumbnail": "https://gdimg.gmarket.co.kr/4256775327/still/80?ver=1734523661",
+        "directImageReviewed": true,
+        "visualEvidence": "Both linked sizes rendered; upright off-white bottle with purple collar and white dropper, FATION NOSCA9 PORE ENHANCING SERUM label, matching prior manufacturer reference; no person or separate advertisement. Volume print is blurred but retailer title and 30ml option match existing catalog identity. Treat the two sizes as one candidate, not two products or two independent sources.",
+        "rightsStatus": "unverified",
+        "rightsEvidence": "No affirmative asset reuse grant established; seller is not verified rights holder. Prior manufacturer/official store restrictions retained.",
+        "robotsStatus": "Reference only; www.gmarket.co.kr robots has use=reference and wildcard Disallow /; item.gmarket.co.kr robots unavailable. No automated access authorization or collection path added.",
+        "sha256": null,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable photo; do not automate restricted or unverified hosts. Do not re-fetch existing manufacturer/official images."
+      }
+    },
+    "duplicateReferenceChecks": {
+      "bellflower114": "Same previously reviewed URL; no new candidate counted.",
+      "bonajour766": "Same previously reviewed asset, NEW overlay, reuse restricted; no new candidate counted.",
+      "manufacturerNNTMS30": "Previously reviewed exact image, explicit source reuse restriction retained; no new candidate counted."
+    },
+    "additionalAccessFailures": {
+      "neogen": 2,
+      "graymelin": 2,
+      "reason": "Direct reader failed; existing checkpoint hash and source restrictions retained; no new approval."
+    },
+    "recoveryRun": 48968162881,
+    "recoveryResult": "Recent or active collection; no recovery needed. No separate dispatch.",
+    "changes": {
+      "newVisualReferenceCandidates": 1,
+      "newAutomaticCandidates": 0,
+      "newPublicationApprovals": 0,
+      "newMainMappingsByThisRun": 0
+    },
+    "limitations": "Production commit still lacks eight published main IDs; no production browser verification. Latest search export metrics belong to completed collection run, not a new full export. No code changes, publication, merge or deployment."
   }
 }
