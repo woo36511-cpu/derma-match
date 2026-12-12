@@ -2,6 +2,29 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
+import { safetyReason } from "./formula-review-safety.mjs";
+
+test("Anua 295 uses the domestic disclosure's ingredient order and the reviewed spelling", () => {
+  const product = {
+    id: "listed:6360979ff31a485a3140337c", brand: "아누아", name: "아누아 복숭아 77 나이아신 컨디셔닝 밀크",
+    category: "moisturizer", volume: "150ml", officialUrl: "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+  };
+  const row = (label, value, className = "") => `<div class="info-row"><div class="info-label">${label}</div><div class="info-content ${className}">${value}</div></div>`;
+  const formulaLabel = "화장품법에 따라 기재해야 하는 모든 성분";
+  const raw = "복숭아수(77%), 글리세린, 나이아신아마 이드(2%), 1,2-산다이올, 복숭아추출물, 향료";
+  const html = row("제품명", product.name) + row("내용물의 용량 또는 중량", "150ml/ 5.07 fl.OZ.") + row(formulaLabel, raw, "ingredients");
+  const confirmed = analyzeOfficialFormula(html, product);
+  assert.deepEqual(confirmed.ingredients, ["복숭아수(77%)", "글리세린", "나이아신아마이드(2%)", "1,2-헥산다이올", "복숭아추출물", "향료"]);
+  assert.equal(confirmed.hash, confirmed.observedIngredientHash);
+  assert.equal(safetyReason(confirmed, confirmed), null);
+  const changed = analyzeOfficialFormula(html.replace("복숭아추출물, 향료", "향료, 복숭아추출물"), product);
+  assert.equal(safetyReason(changed, confirmed), "formula_hash_changed");
+  const conflicting = html + row(formulaLabel, raw.replace("복숭아추출물", "복사나무꽃추출물"), "ingredients");
+  assert.equal(analyzeOfficialFormula(conflicting, product).status, "full_formula_or_identity_unconfirmed");
+  assert.equal(analyzeOfficialFormula(html.replace("150ml/ 5.07", "100ml/ 3.38"), product).status, "full_formula_or_identity_unconfirmed");
+  assert.equal(analyzeOfficialFormula(html, { ...product, officialUrl: product.officialUrl.replace("295", "296") }).status,
+    "full_formula_or_identity_unconfirmed");
+});
 
 test("Aprilskin binds the Korean formula popup to the legal name, size and official SKU", () => {
   const product = {

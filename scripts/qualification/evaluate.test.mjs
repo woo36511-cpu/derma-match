@@ -925,7 +925,6 @@ test('VDL and Suiskin independent reviewed facts integrate without approval chan
  console.log('VDL_SUISKIN_SERIAL '+JSON.stringify({added:result.added,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:result.approvalEffect}));
 });
 
-
 test('exact LHA caution routes strict candidates to review without treating UV filter esters as LHA',()=>{
  const id='lookup:test:lha', url='https://example.com/product/lha';
  const make=(active)=>{
