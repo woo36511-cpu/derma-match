@@ -1,5 +1,16 @@
 // Shared read-only adapter; source registry entries are reviewed identity evidence, never formulas.
 const norm = v => String(v ?? '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+// Size is an offer/identity detail, not a skincare efficacy measurement.
+const normalizeVolume = value => {
+  const s=String(value??'').normalize('NFKC').toLowerCase().replace(/\s+/gu,'').replace(/밀리리터/gu,'ml').replace(/그램/gu,'g');
+  return /^\d+(?:\.\d+)?(?:ml|g)$/u.test(s) && Number.parseFloat(s)>0 ? s : null;
+};
+function titleVolumeHint(name) {
+  const s=String(name??'').normalize('NFKC');
+  if(/세트|증정|기획|묶음|리필|1\s*\+\s*1|\d+\s*(?:ml|g)\s*[x×*]\s*\d+|(?:^|[\s,])(?:[2-9]|\d{2,})\s*(?:개|입|병)(?=$|[\s,])/iu.test(s))return null;
+  const matches=[...s.matchAll(/(?:^|[^\d.])(\d+(?:\.\d+)?\s*(?:ml|g|밀리리터|그램))(?![\p{L}\p{N}])/giu)];
+  return matches.length===1 ? normalizeVolume(matches[0][1]) : null;
+}
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
 const identity = p => [p.brand,p.category,norm(p.name),norm(p.volume)].join('|');
 function safeUrl(s) {
@@ -16,18 +27,32 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
   const oldIdentities=new Set(legacy.map(identity)), oldPages=new Set(legacy.map(p=>page(p.officialUrl)).filter(Boolean));
   const sourcePages=new Map();
   for(const [id,s] of Object.entries(sources)) { const k=page(s.officialUrl); if(k)sourcePages.set(k,[...(sourcePages.get(k)??[]),id]); }
-  const exactSource=(p,s)=>Boolean(s&&safeUrl(s.officialUrl)&&s.name===p?.name&&s.brand===p?.brand&&
-    s.category===p?.category&&s.volume===p?.volume&&s.sourceMarket==='KR'&&
-    s.listingUrl===p?.listingUrl&&s.identityReference);
+  const reviewedIdentity=(p,s)=>Boolean(s&&safeUrl(s.officialUrl)&&s.name===p?.name&&s.brand===p?.brand&&
+    s.category===p?.category&&s.sourceMarket==='KR'&&s.listingUrl===p?.listingUrl&&s.identityReference);
+  const effectiveVolume=(p,s)=>{
+    const stored=normalizeVolume(p.volume);
+    if(stored)return stored;
+    if(String(p.volume??'').trim() || !reviewedIdentity(p,s))return null;
+    const reviewed=normalizeVolume(s.volume), hint=titleVolumeHint(p.name);
+    // A title alone is research-only; a reviewed source must establish the offer size.
+    if(!reviewed || (hint && hint!==reviewed))return null;
+    // Do not infer a single size for a mixed/bundle listing.
+    if(/세트|증정|기획|묶음|리필|1\s*\+\s*1|\d+\s*(?:ml|g)\s*[x×*]\s*\d+/iu.test(p.name??''))return null;
+    return reviewed;
+  };
+  const exactSource=(p,s)=>reviewedIdentity(p,s)&&Boolean(normalizeVolume(p.volume)&&normalizeVolume(p.volume)===normalizeVolume(s.volume));
   const reviewedListedAlias=(p,s)=>{
     if(!s?.formulaLookupId||s.formulaLookupId===p.id||legacyById.has(s.formulaLookupId))return null;
-    const target=retailById.get(s.formulaLookupId), targetSource=sources[s.formulaLookupId];
+    const original=retailById.get(s.formulaLookupId), targetSource=sources[s.formulaLookupId];
+    const target=original&&{...original,volume:effectiveVolume(original,targetSource)};
     return target&&targetSource&&!targetSource.formulaLookupId&&exactSource(target,targetSource)&&
       page(targetSource.officialUrl)===page(s.officialUrl)&&target.category===p.category&&target.volume===p.volume
       ? target : null;
   };
   const rows=[], ready=[];
-  for(const p of retail) {
+  for(const original of retail) {
+    const volume=effectiveVolume(original,sources[original.id]);
+    const p=volume?{...original,volume}:original;
     if(!/^listed:[a-f0-9]{20,24}$/.test(p.id) || ids.has(p.id) || legacyIds.has(p.id)) throw Error('Invalid or duplicate listed ID: '+p.id);
     ids.add(p.id);
     const s=sources[p.id], u=safeUrl(s?.officialUrl), listingPage=page(p.listingUrl), sourcePage=page(s?.officialUrl);
@@ -43,12 +68,13 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     });
     let status='ready';
     if(excluded.has(p.id)||excludedPages.has(listingPage)||excludedPages.has(sourcePage)||p.availabilityReason?.startsWith('official_discontinued')||scopeCheck(p)||!categories.has(p.category)||(p.sourceMarket&&p.sourceMarket!=='KR')) status='excluded';
-    else if(!/^\d+(?:\.\d+)?(?:ml|g)$/.test(p.volume??'')) status='exact_volume_needs_review';
+    else if(!volume) status='exact_volume_needs_review';
     else if((oldIdentities.has(identity(p))||oldPages.has(listingPage)||oldPages.has(sourcePage)||unreviewedSourceOverlap)&&!reviewedAlias) status='identity_overlap_needs_review';
     else if(!exactSource(p,s)||(s.formulaLookupId&&!reviewedAlias)) status='official_source_needs_review';
-    rows.push({id:p.id,name:p.name,volume:p.volume,category:p.category,listingUrl:p.listingUrl,status});
+    const hint=status==='exact_volume_needs_review'&&!String(original.volume??'').trim()?titleVolumeHint(original.name):null;
+    rows.push({id:p.id,name:p.name,volume:p.volume,category:p.category,listingUrl:p.listingUrl,status,...(hint?{volumeHint:hint,volumeHintStatus:'unverified_listing_title'}:{})});
     if(status==='ready') ready.push({...p,officialUrl:u.href,sourceMarket:'KR',...(reviewedAlias&&{formulaLookupId:s.formulaLookupId})});
   }
   return {ready,rows};
 }
-module.exports={buildListedBridge};
+module.exports={buildListedBridge,normalizeVolume,titleVolumeHint};
