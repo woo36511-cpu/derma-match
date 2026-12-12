@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T18:48:32Z",
+  "updatedAt": "2026-12-12T18:51:25Z",
   "baseCommit": "ce593479a884224b69a6a11132b6309298f1e791",
   "queue": [
     {
@@ -65566,7 +65566,34 @@
         "lookupIds": [
           "listed:05b42660e50eea108a2b61c7",
           "listed:ef30bf3596567d1f5c2109cf"
-        ]
+        ],
+        "workflowRuns": [
+          {
+            "id": 49011936141,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49011936045,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49011936088,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49011936092,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "nextAction": "최신 head에서 전체 회귀 검사·빌드와 승인 검사를 확인한 뒤 main 호환성 재확인 및 SHA 고정 병합."
       }
     ],
     "latestObservedMain": "ce593479a884224b69a6a11132b6309298f1e791",
