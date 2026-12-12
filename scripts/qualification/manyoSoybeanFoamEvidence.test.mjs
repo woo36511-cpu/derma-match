@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createRequire} from 'node:module';
+import {evaluateBatch,fingerprint} from './evaluate.mjs';
+import {qualificationListings} from './qualificationListings.mjs';
+import {mergeEvidence} from './mergeEvidence.mjs';
+const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+test('Independent Manyo soybean foam exact SKU use evidence; preserve caution and hold',async()=>{
+ const [base,expansion,formulas,approvals,main]=await Promise.all(['routineLookupProducts','routineLookupExpansion','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence'].map(read));
+ const rows=JSON.parse(await readFile(new URL('./evidence-batches/20261206-0650-manyo-soybean-foam.json',import.meta.url),'utf8'));
+ const id='lookup:manyo:1000000393',listings=qualificationListings(base,expansion),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+ const snapshot=JSON.stringify({main,formulas,approvals});
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
+ const before=run(main),merged=mergeEvidence({main,batches:[rows],formulas,listings,fingerprint}),after=run(merged.evidence);
+ assert.deepEqual(before.filter(r=>r.lookupId!==id),after.filter(r=>r.lookupId!==id));
+ const target=after.find(r=>r.lookupId===id);assert.equal(target.status,'hold');
+ for(const gap of ['facialUse','useDirections','adult_face_use_unconfirmed','usage_unconfirmed','official_basic_role_unconfirmed'])assert.ok(!target.gaps.includes(gap),gap);
+ for(const gap of ['texture_fit_unconfirmed','tolerability_review_incomplete','hydration_and_finish_fit','post_rinse_comfort_unconfirmed'])assert.ok(target.gaps.includes(gap),gap);
+ assert.equal(rows[id].facts.tolerabilityReview,undefined);
+ assert.match(rows[id].observations.internalCaution,/방향성 오일/);
+ const again=mergeEvidence({main:merged.evidence,batches:[rows],formulas,listings,fingerprint});assert.deepEqual(again.added,[]);assert.deepEqual(again.evidence,merged.evidence);
+ assert.equal(JSON.stringify({main,formulas,approvals}),snapshot);
+ const summarize=arr=>({counts:arr.reduce((a,r)=>(a[r.status]=(a[r.status]??0)+1,a),{}),gaps:arr.flatMap(r=>r.gaps).reduce((a,g)=>(a[g]=(a[g]??0)+1,a),{})});
+ console.log('MANYO_SOYBEAN_FOAM '+JSON.stringify({before:summarize(before),after:summarize(after),target:{id,status:target.status,gaps:target.gaps},ready:after.filter(r=>r.status==='ready_for_integration').map(r=>({id:r.lookupId,hash:r.formulaHash,name:r.facts.name})),confirmedFacts:3,approvalEffect:'none'}));
+});
