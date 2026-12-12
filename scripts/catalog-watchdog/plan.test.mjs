@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {planWatchdog} from './plan.mjs';
+const now=Date.parse('2026-12-05T05:00:00Z');
+const row=(age,extra={})=>({created_at:new Date(now-age*60000).toISOString(),head_branch:'main',status:'completed',conclusion:'success',...extra});
+const check=(runs,extra={})=>planWatchdog({workflow:'brand-discovery-watch.yml',runs,now,...extra});
+test('stale successful main collection becomes a dry-run dispatch candidate',()=>{assert.equal(check([row(81)]).decision,'candidate_for_dispatch');assert.equal(check([row(81)]).dispatchEffect,'none');});
+test('does not duplicate pending or recently completed work',()=>{assert.equal(check([row(10)]).decision,'skip');assert.equal(check([row(100),row(1,{status:'queued'})]).reason,'active_or_queued_run');});
+test('failed, missing and wrong-branch history fail closed',()=>{assert.equal(check([row(100,{conclusion:'failure'})]).decision,'blocked');assert.equal(check([]).decision,'blocked');assert.equal(check([row(100,{head_branch:'preview'})]).decision,'blocked');});
+test('dispatch cooldown prevents repeated attempts',()=>{assert.equal(check([row(100)],{lastAttemptAt:now-1000}).reason,'dispatch_cooldown');});
+test('publication and photo workflows cannot be triggered',()=>{for(const workflow of ['daily-catalog-publication.yml','product-photo-audit-pilot.yml','unknown'])assert.equal(check([row(100)],{workflow}).decision,'blocked');});
