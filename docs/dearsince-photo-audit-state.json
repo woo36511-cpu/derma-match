@@ -14405,5 +14405,85 @@
       "Existing Innisfree 01 photo reused as evidence, not counted. Distinct 05 avoids duplicate image gate.",
       "Unknown reuse status recorded without claiming permission."
     ]
+  },
+  "photoPublicationVerification20261213_03": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 3,
+    "mainObserved": "ce593479a884224b69a6a11132b6309298f1e791",
+    "collection": {
+      "runId": 49004042076,
+      "event": "push",
+      "collect": "success",
+      "persist": "success",
+      "checkpointSha": "ec89899df39365cac8ed375894f7846d01b1bc44",
+      "checkpointIds": 3406,
+      "priorIdsPreserved": true,
+      "effectiveRows": 8564,
+      "checkpointCurrentIds": 3355,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingHealthy": 487,
+      "existingUnknown": 2425,
+      "pythonTests": 89,
+      "appTests": 24,
+      "chromiumLaunchVerified": true,
+      "actualProductBrowserVerification": "No otherwise-ready candidates require browser verification",
+      "approvalCount": 63,
+      "publicationCandidateCount": 419,
+      "publicationReadyIds": [
+        "listed:68b555e939a60d7da46df494",
+        "listed:f410be88f988977c3a674372"
+      ],
+      "publicationReadyCount": 2,
+      "publicationReviewQueueCount": 417,
+      "publicationPerformed": false
+    },
+    "mainPhotoMapCount": 516,
+    "productionBrowserVerified": false,
+    "productionMapCount": "not freshly verified; prior 516",
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "mainPhotoMapMatches": 0,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ],
+      "note": "Existing Round Lab retailer thumbnail links checked again inadvertently; identical URLs already logged, web preview unavailable; no new evidence or repeat count, do not retry absent changed source."
+    },
+    "records": {
+      "listed:98cbce8d6d378b6ef12195f8": {
+        "name": "랑벨 수분 장벽 크림",
+        "volume": "75ml",
+        "referenceOfficial": "https://lanbelle.com/goods/goods_view.php?goodsNo=1000000160",
+        "status": "retailer_reference_only",
+        "newSourcePages": [
+          {
+            "page": "https://item.gmarket.co.kr/Item?goodsCode=4748364793",
+            "evidence": "피프틴딜 G마켓 상품 4748364793; indexed exact title 75ml, image indicated; no direct image obtained",
+            "sourceType": "domestic_retailer",
+            "directImageReviewed": false,
+            "rightsStatus": "unverified",
+            "collectionAccessStatus": "unverified",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Check exact allowed retailer photo, packaging and source restrictions; no automated host authorization or visual approval inferred."
+      }
+    },
+    "newSourcePages": 1,
+    "newAutomaticCandidates": 0,
+    "newDirectVisualApprovals": 0,
+    "newOperationalPublished": 0,
+    "notes": [
+      "Two prior direct approvals passed review-only staging, not main or production publication.",
+      "PR #529 already merged; main cron 20 * * * and git.deploymentEnabled=false; latest observed schedule 48930121762, recovery runs 49007140777 and 49004907191 success; no new dispatch.",
+      "PR #470 remains draft and not mergeable; no merge or separate deploy. Existing six-hour publication workflow pins one immutable evidence snapshot and uses main reviewed code. No changes to recommendation, IDs or code."
+    ]
   }
 }
