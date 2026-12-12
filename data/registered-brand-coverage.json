@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:34:24Z",
-  "baseCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+  "updatedAt": "2026-12-12T13:32:16.437Z",
+  "baseCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아비브",
+  "nextBrandKey": "아이디얼포맨",
   "counts": {
     "queue": 475,
-    "brandsChecked": 271,
+    "brandsChecked": 272,
     "brandsFullyCovered": 12,
-    "newCandidates": 63,
-    "pendingPublication": 58
+    "newCandidates": 64,
+    "pendingPublication": 59
   },
   "brands": {
     "스콧해미쉬": {
@@ -63379,12 +63379,20 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_pending_validation",
+          "status": "main_merged_awaiting_production",
           "imageStatus": "exact_product_photo_confirmed",
           "pr": 862,
           "prHead": "f724698a651223d460ba2babd97dc9eee07a981e",
           "productLine": "avene-cleanance-cleansing-gel",
-          "identityBasis": "국내 공식 상세에 두 용량 명시. 올리브영 본품 번호와 사진으로 각 구매 옵션 확인."
+          "identityBasis": "국내 공식 상세에 두 용량 명시. 올리브영 본품 번호와 사진으로 각 구매 옵션 확인.",
+          "sourcePr": 862,
+          "mainCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07",
+          "workflowRuns": [
+            48974004284,
+            48974004356,
+            48974004312,
+            48974004309
+          ]
         },
         {
           "id": "listed:762e1433f6c555b97514ecfe",
@@ -63403,12 +63411,20 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_pending_validation",
+          "status": "main_merged_awaiting_production",
           "imageStatus": "exact_product_photo_confirmed",
           "pr": 862,
           "prHead": "f724698a651223d460ba2babd97dc9eee07a981e",
           "productLine": "avene-cleanance-cleansing-gel",
-          "identityBasis": "국내 공식 상세에 두 용량 명시. 올리브영 본품 번호와 사진으로 각 구매 옵션 확인."
+          "identityBasis": "국내 공식 상세에 두 용량 명시. 올리브영 본품 번호와 사진으로 각 구매 옵션 확인.",
+          "sourcePr": 862,
+          "mainCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07",
+          "workflowRuns": [
+            48974004284,
+            48974004356,
+            48974004312,
+            48974004309
+          ]
         },
         {
           "id": "listed:19d959e29b58d6178ae167d1",
@@ -63427,12 +63443,20 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_pending_validation",
+          "status": "main_merged_awaiting_production",
           "imageStatus": "exact_product_photo_confirmed",
           "pr": 862,
           "prHead": "f724698a651223d460ba2babd97dc9eee07a981e",
           "productLine": "avene-micellar-cleansing-water",
-          "identityBasis": "국내 상품정보 고시의 제품명과 판매처 사진의 200mL 포장. 공식 200mL 페이지와 포장 차이 확인. 버전 및 처방 동일성 미확인."
+          "identityBasis": "국내 상품정보 고시의 제품명과 판매처 사진의 200mL 포장. 공식 200mL 페이지와 포장 차이 확인. 버전 및 처방 동일성 미확인.",
+          "sourcePr": 862,
+          "mainCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07",
+          "workflowRuns": [
+            48974004284,
+            48974004356,
+            48974004312,
+            48974004309
+          ]
         }
       ],
       "existingIdentities": [
@@ -63470,7 +63494,7 @@
       "aliases": [
         "AVCA"
       ],
-      "checkedAt": "2026-12-12T12:34:24Z",
+      "checkedAt": "2026-12-12T13:32:16.437Z",
       "status": "partial",
       "categories": {
         "cleanser": "공식 클렌징 2페이지 끝까지 대조. 확인되는 얼굴 세안제는 기존 검색 ID 유지. SKU 262는 공식과 쿠팡 모두 3개 묶음이며 단품 번호 미확인.",
@@ -63537,7 +63561,9 @@
         },
         {
           "id": "lookup:avca:338",
-          "reason": "공식 상세 속눈썹 영양제. 얼굴용 검색 범위 문제 PR #863에서 처리."
+          "reason": "공식 상세 속눈썹 영양제. 얼굴용 검색·추천 평가 범위 제외 완료. 저장 루틴 ID 조회는 유지.",
+          "sourcePr": 865,
+          "mainCommit": "70028632ab6ae56e26083f544fc18e9e2272df71"
         }
       ],
       "unconfirmed": [
@@ -63552,25 +63578,120 @@
         }
       ],
       "nextAction": "다음 차례 아비브. 아브카는 현재 공식 첫 페이지와 판매처 전체 목록, SKU 262 단품 식별을 별도로 대조."
+    },
+    "아비브": {
+      "brand": "아비브",
+      "aliases": [
+        "Abib",
+        "ABIB"
+      ],
+      "checkedAt": "2026-12-12T13:32:16.437Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "국내 공식몰 세안제 목록 1페이지의 9개를 마지막 상품까지 대조. 성인 얼굴용 개별 본품은 기존 검색 ID로 확인.",
+        "toner": "국내 공식몰 스킨케어·토너 목록 1페이지의 9개를 마지막 상품까지 대조. 개별 본품은 기존 검색 ID로 확인.",
+        "serum": "국내 공식몰 에센스·세럼 목록 1페이지를 마지막 상품까지 대조. 키트·미니 중복·아이 전용을 제외한 개별 본품은 기존 검색 ID로 확인.",
+        "moisturizer": "국내 공식몰 크림 목록 1페이지의 20개를 마지막 상품까지 대조. 별도 겔 타입인 하이드레이션 겔 워터 튜브 75ml 상품번호 17만 누락으로 확인해 검색 등록."
+      },
+      "sources": [
+        {
+          "url": "https://abib.com/product/list.html?cate_no=77",
+          "kind": "cleanser",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 9
+        },
+        {
+          "url": "https://abib.com/category/%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4/75/",
+          "kind": "toner",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 9
+        },
+        {
+          "url": "https://www.abib.com/product/list.html?cate_no=95",
+          "kind": "serum",
+          "lastPage": 1,
+          "lastPageVerified": true
+        },
+        {
+          "url": "https://abib.com/category/%ED%81%AC%EB%A6%BC/94/",
+          "kind": "moisturizer",
+          "lastPage": 1,
+          "lastPageVerified": true,
+          "listed": 20
+        },
+        {
+          "url": "https://abib.com/product/detail.html?product_no=17",
+          "kind": "official_product",
+          "status": "exact_product_identity_and_75ml_option_confirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:8b53a9afe99832d483f4ee81",
+          "name": "아비브 하이드레이션 겔 워터 튜브",
+          "brand": "아비브",
+          "brandAlias": "Abib",
+          "category": "moisturizer",
+          "volume": "75ml",
+          "sourceProductId": "17",
+          "listingUrl": "https://abib.com/product/detail.html?product_no=17",
+          "sourceUrl": "https://abib.com/product/detail.html?product_no=17",
+          "image": "https://cafe24.poxo.com/ec01/fourco/SsgcPrNlAh9Hq3SWheL3L+/2zNK5diUcULlT7QtUukfLoas8wBmV7Z11jo6D7MHCYTS0vwVZ8GccgVJUVXhOsw==/_/web/product/big/202212/1f154cc4aa860cd8527752b4c53dcab4.jpg",
+          "imageStatus": "official_product_image_confirmed",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-12",
+          "stockStatus": "official_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "main_merged_awaiting_production",
+          "pr": 866,
+          "prHead": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
+          "workflowRuns": [
+            48978840365,
+            48978840393,
+            48978840446,
+            48978840392
+          ],
+          "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece"
+        }
+      ],
+      "excluded": [
+        {
+          "scope": "키트·리필·미니 용량 중복·아이 전용",
+          "reason": "본품 중복 또는 조사 범위 제외"
+        }
+      ],
+      "unconfirmed": [
+        {
+          "sourceUrl": "https://abib.com/sitemap.xml",
+          "reason": "공식 네 제품군 목록은 마지막 상품까지 확인했으나 공개 사이트맵 전체 대조는 미확인."
+        },
+        {
+          "reason": "독립 국내 판매처 브랜드관 전체 목록의 마지막 페이지 대조는 미확인."
+        }
+      ],
+      "nextAction": "다음 차례 아이디얼포맨. 아비브는 공개 사이트맵과 독립 국내 판매처 전체 목록만 후속 재검토."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T12:34:24Z",
+    "checkedAt": "2026-12-12T13:32:16.437Z",
     "latestPendingProductionGate": {
-      "status": "deferred_same_window_and_minimum_six_hours",
-      "checkedAt": "2026-12-12T12:34:24Z",
-      "latestMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+      "status": "deferred_minimum_six_hours_and_main_push_ci_not_yet_observed",
+      "checkedAt": "2026-12-12T13:32:16.437Z",
+      "latestMain": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
       "latestValidatedMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-      "mainWorkflowRunId": 48973183422,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
-      "sourcePr": 856,
-      "sourcePrHead": "b9e757437df1efc101aa403d10e0b9c77337aa85",
+      "mainWorkflowRunId": null,
+      "mainWorkflowStatus": "not_yet_observed",
+      "mainWorkflowConclusion": null,
+      "sourcePr": 866,
+      "sourcePrHead": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
       "sourcePrWorkflowRuns": [
-        48959177062,
-        48959177076,
-        48959177047,
-        48959177033
+        48978840365,
+        48978840393,
+        48978840446,
+        48978840392
       ],
       "sourcePrWorkflowConclusion": "success",
       "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
@@ -63611,7 +63732,11 @@
         "listed:1d3c23a38861c3767aa97fa2",
         "listed:e01d85994a14a6006c5b7496",
         "listed:bd9f7ed77d92959182ad41e3",
-        "listed:d46ef7a644b5daeba85056c9"
+        "listed:d46ef7a644b5daeba85056c9",
+        "listed:e8a797f2a269db78c770e1e3",
+        "listed:762e1433f6c555b97514ecfe",
+        "listed:19d959e29b58d6178ae167d1",
+        "listed:8b53a9afe99832d483f4ee81"
       ],
       "latestRequestState": "READY",
       "recentRequestStates": [
@@ -63619,10 +63744,11 @@
       ],
       "requestCreatedThisRound": false,
       "mainPushCi": {
-        "runId": 48973183422,
-        "status": "completed",
-        "conclusion": "success"
-      }
+        "runId": null,
+        "status": "not_yet_observed",
+        "conclusion": null
+      },
+      "deferralReason": "직전 운영 요청 후 최소 6시간 조건에 따라 2026-12-13 00:38:22 KST 전에는 새 요청하지 않음. 최신 병합 main의 exact-SHA push CI도 아직 관찰되지 않음."
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -63725,7 +63851,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 30,
+    "nextProductionPending": 34,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -63830,7 +63956,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "165c5b89be9b0efab5351483b6934bf86973262e",
+    "latestUnpublishedMain": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -64680,20 +64806,19 @@
       "productionCatalogDisplayedCount": 8571
     },
     "searchRegistrationPending": {
-      "pr": 862,
-      "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+      "pr": 866,
+      "head": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
       "workflowRuns": [
-        48974004284,
-        48974004356,
-        48974004312,
-        48974004309
+        48978840365,
+        48978840393,
+        48978840446,
+        48978840392
       ],
-      "status": "awaiting_required_checks",
+      "status": "merged_full_ci_success_awaiting_production_gate",
       "lookupIds": [
-        "listed:e8a797f2a269db78c770e1e3",
-        "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1"
-      ]
+        "listed:8b53a9afe99832d483f4ee81"
+      ],
+      "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece"
     },
     "mainWorkflowConclusion": "success",
     "classificationRecheck": {
@@ -64971,7 +65096,18 @@
       48941271419,
       48941271384,
       48941271365
-    ]
+    ],
+    "previousSearchRegistrationReconciled": {
+      "pr": 862,
+      "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+      "status": "merged_full_ci_success_awaiting_production_gate",
+      "lookupIds": [
+        "listed:e8a797f2a269db78c770e1e3",
+        "listed:762e1433f6c555b97514ecfe",
+        "listed:19d959e29b58d6178ae167d1"
+      ],
+      "mainCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07"
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -64979,313 +65115,53 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "아벤느",
-      "아브카"
+      "아비브"
     ],
     "recheckedBrands": [],
     "newCandidates": [
-      "listed:e8a797f2a269db78c770e1e3",
-      "listed:762e1433f6c555b97514ecfe",
-      "listed:19d959e29b58d6178ae167d1"
+      "listed:8b53a9afe99832d483f4ee81"
     ],
-    "newCandidateProductLines": 2,
-    "mainSearchRegistered": [],
-    "productionSearchVerified": [
-      {
-        "id": "lookup:avca:338",
-        "result": "existing_ui_scope_issue",
-        "countsAsNew": false
-      }
+    "newCandidateProductLines": 1,
+    "mainSearchRegistered": [
+      "listed:8b53a9afe99832d483f4ee81"
     ],
+    "productionSearchVerified": [],
     "productionNewSearchVerified": [],
-    "pendingValidation": [
-      {
-        "id": "listed:e8a797f2a269db78c770e1e3",
-        "pr": 862,
-        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
-        "workflowRuns": [
-          48974004284,
-          48974004356,
-          48974004312,
-          48974004309
-        ],
-        "status": "pending"
-      },
-      {
-        "id": "listed:762e1433f6c555b97514ecfe",
-        "pr": 862,
-        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
-        "workflowRuns": [
-          48974004284,
-          48974004356,
-          48974004312,
-          48974004309
-        ],
-        "status": "pending"
-      },
-      {
-        "id": "listed:19d959e29b58d6178ae167d1",
-        "pr": 862,
-        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
-        "workflowRuns": [
-          48974004284,
-          48974004356,
-          48974004312,
-          48974004309
-        ],
-        "status": "pending"
-      }
-    ],
+    "pendingValidation": [],
     "pendingProduction": [
       {
-        "id": "listed:f2fc8c97cd861259235d4aeb",
-        "sourcePr": 856,
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+        "id": "listed:8b53a9afe99832d483f4ee81",
+        "sourcePr": 866,
+        "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
         "status": "awaiting_next_production_gate"
-      },
-      {
-        "id": "listed:879293810ccbb3dae7089bd4",
-        "sourcePr": 856,
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "awaiting_next_production_gate"
-      },
-      {
-        "id": "listed:35fcfc0b62cb8e65cbabddb5",
-        "sourcePr": 856,
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "awaiting_next_production_gate"
-      },
-      {
-        "id": "listed:5946e5fedf8fa323239d16e0",
-        "sourcePr": 856,
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "awaiting_next_production_gate"
-      },
-      {
-        "id": "listed:a44014cb994fe52571fc8b96",
-        "sourcePr": 858,
-        "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48966195669
-      },
-      {
-        "id": "listed:a09e67190652c8efab5833b7",
-        "sourcePr": 858,
-        "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48966195669
-      },
-      {
-        "id": "listed:6d8a525fed0968f759a04ed3",
-        "sourcePr": 858,
-        "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48966195669
-      },
-      {
-        "id": "listed:e29d00addafadadedcbfcde1",
-        "sourcePr": 859,
-        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48971910178
-      },
-      {
-        "id": "listed:007484994c7226d4d52a1fb0",
-        "sourcePr": 859,
-        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48971910178
-      },
-      {
-        "id": "listed:850e1d999d78729c82980fdc",
-        "sourcePr": 859,
-        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48971910178
-      },
-      {
-        "id": "listed:f30333c8d1d41d8e0f2c8008",
-        "sourcePr": 859,
-        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48971910178
-      },
-      {
-        "id": "listed:b22ef458bf47cd640cd2821a",
-        "sourcePr": 859,
-        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48971910178
-      },
-      {
-        "id": "listed:8cb8513d372d97fe048a4d99",
-        "sourcePr": 859,
-        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-        "status": "main_ci_success_awaiting_production_gate",
-        "runId": 48971910178
-      },
-      {
-        "id": "listed:3b162a0dd23d83ad0653cc58",
-        "sourcePr": 849,
-        "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
-        "runId": 48973024627,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:3daad8e9da7b1ce47d5e1026",
-        "sourcePr": 849,
-        "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
-        "runId": 48973024627,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:57c16a59f0e66b3ebbe216ea",
-        "sourcePr": 849,
-        "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
-        "runId": 48973024627,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:364d4e1ad9606e5679b09863",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:67207bae3c7f4e5886ceb4a8",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:93d32d80495cd89cb04f4005",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:a0d1cc5c980a352c5af5c344",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:770acc5977d3969eab1f6e7c",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:0af2e3444eb77e1d84bbb561",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:92244015fb963d7d7e9675d5",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:3c4af0020adc10f5f2747b7f",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:07822f866ecd9eefaba8dfb6",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:ecb51e4ffc26504c64fb0b8d",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:1d3c23a38861c3767aa97fa2",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:e01d85994a14a6006c5b7496",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:bd9f7ed77d92959182ad41e3",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
-      },
-      {
-        "id": "listed:d46ef7a644b5daeba85056c9",
-        "sourcePr": 860,
-        "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-        "runId": 48973183422,
-        "status": "main_ci_success_awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "아비브",
+    "nextBrandKey": "아이디얼포맨",
     "blockedSources": [],
     "unconfirmedSources": [
-      "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000003",
-      "https://stores.auction.co.kr/iholiczone/List?CategoryType=General&DisplayType=LargeImage&IsFreeShipping=False&MaxPrice=0&MinPrice=0&Page=0&PageIndex=0&PageSize=120&SortType=LowestPrice&isStarDeliveryItem=False",
-      "https://avca.kr/category/skin/44/",
-      "https://avca.kr/sitemap.xml"
+      "https://abib.com/sitemap.xml",
+      "독립 국내 판매처 브랜드관 전체 목록"
     ],
     "queueValidation": {
-      "latestMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
-      "checkedRowCount": 4257
+      "latestMain": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+      "checkedRowCount": 4258
     },
     "cumulativeProgress": {
-      "checked": 271,
+      "checked": 272,
       "queue": 475,
-      "percent": 57.05,
+      "percent": 57.26,
       "fullyCovered": 12
     },
     "searchPrs": [
       {
-        "pr": 862,
-        "head": "f724698a651223d460ba2babd97dc9eee07a981e",
+        "pr": 865,
+        "head": "fcd1437fe96bc7fcad7763570f3b9d4bf2804159",
         "workflowRuns": [
-          48974004284,
-          48974004356,
-          48974004312,
-          48974004309
+          48978677376,
+          48978677380
         ],
-        "localTestsPassed": 21,
-        "localBuild": "success",
-        "status": "awaiting_required_checks"
-      },
-      {
-        "pr": 863,
-        "head": "d04cc257e0d8ee5c7591d4b78308c6157c9cef00",
-        "workflowRuns": [
-          48974719455,
-          48974719527
-        ],
-        "localTestsPassed": 18,
-        "localBuild": "success",
-        "status": "awaiting_required_checks",
+        "status": "merged",
+        "mainCommit": "70028632ab6ae56e26083f544fc18e9e2272df71",
         "scopeCorrectionIds": [
           "lookup:avca:338",
           "lookup:benton:520",
@@ -65295,17 +65171,25 @@
           "listed:57d941e24efde777c67a4a92",
           "listed:04c6af9db86c4262af69aab8"
         ]
+      },
+      {
+        "pr": 866,
+        "head": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
+        "workflowRuns": [
+          48978840365,
+          48978840393,
+          48978840446,
+          48978840392
+        ],
+        "status": "merged",
+        "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+        "lookupIds": [
+          "listed:8b53a9afe99832d483f4ee81"
+        ]
       }
     ],
-    "previousCheckpoint": "22e27a693853728a61db7d64935a7645c3b1840c",
-    "productionReferenceSamples": [
-      {
-        "id": "lookup:avca:338",
-        "result": "live_misclassification_reproduced",
-        "category": "serum",
-        "sourcePr": 863
-      }
-    ]
+    "previousCheckpoint": "70028632ab6ae56e26083f544fc18e9e2272df71",
+    "productionReferenceSamples": []
   },
   "formulaReviewHandoffs": [
     {
@@ -65665,9 +65549,9 @@
       "reviewLedger": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/search-formula-review/data/search-formula-review-ledger.json"
     },
     "eyelashOnlyItemsInFacialSearch": {
-      "status": "pr_open_pending_validation",
+      "status": "main_merged_awaiting_production",
       "observedAt": "2026-12-12T12:34:24Z",
-      "baseCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+      "baseCommit": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
       "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
       "productionReproduction": {
         "id": "lookup:avca:338",
@@ -65742,15 +65626,15 @@
           "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254922"
         }
       ],
-      "pr": 863,
-      "head": "d04cc257e0d8ee5c7591d4b78308c6157c9cef00",
+      "pr": 865,
+      "head": "fcd1437fe96bc7fcad7763570f3b9d4bf2804159",
       "workflowRuns": [
-        48974719455,
-        48974719527
+        48978677376,
+        48978677380
       ],
       "localTestsPassed": 18,
       "localBuild": "success",
-      "nextAction": "PR 필수 검증과 최신 main 호환성 확인 후 SHA 고정 병합. 기존 운영 배포 주기 및 배포 후 대표 검색 재검증.",
+      "nextAction": "기존 운영 배포 주기에 포함하고 배포 후 대표 검색에서 얼굴용 결과 미노출과 저장 루틴 ID 복원을 확인.",
       "combinedLocalRegression": {
         "testsPassed": 22,
         "pairedPr": 862,
@@ -65758,10 +65642,14 @@
         "changedScopeIds": 7
       },
       "notification": {
-        "status": "report_this_cycle",
+        "status": "resolved_record_only",
         "key": "eyelash-only-facial-search-seven-ids",
-        "reason": "운영에서 실제 분류 오류 재현. 수정 PR의 필수 CI 확인 대기."
-      }
+        "reason": "최신 main 충돌을 후속 PR #865로 복구하고 전체 CI 성공 후 병합. 운영 반영은 다음 허용 배포 시점 대기."
+      },
+      "checkedAt": "2026-12-12T13:32:16.437Z",
+      "supersededPr": 863,
+      "supersededReason": "latest_main_conflict_recovered_without_scope_change",
+      "mainCommit": "70028632ab6ae56e26083f544fc18e9e2272df71"
     }
   }
 }
