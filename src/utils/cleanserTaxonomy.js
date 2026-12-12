@@ -40,7 +40,7 @@ export function classifyCleanser(product) {
   const matches=ids.map(id=>officialFormats[id]).filter(r=>r&&r.name===product.name&&r.volume===product.volume&&urls.some(url=>sameReviewedProductPage(url,r.sourceUrl)));
   const formats=[...new Set(matches.map(r=>r.subCategory))];
   if(formats.length===1&&(!legacy||legacy===formats[0])&&(!unique.length||unique[0]===formats[0]))return {subCategory:formats[0],classificationBasis:"official_format_reviewed"};
-  if(formats.length>1||formats.length===1&&(legacy&&legacy!==formats[0]||unique.length&&unique[0]!==formats[0]))return {subCategory:"unknown",classificationBasis:"conflict"};
+  if(formats.length>1||(formats.length===1&&((legacy&&legacy!==formats[0])||(unique.length&&unique[0]!==formats[0]))))return {subCategory:"unknown",classificationBasis:"conflict"};
   if(legacy)return {subCategory:legacy,classificationBasis:"legacy_category"};
   if(unique.length===1)return {subCategory:unique[0],classificationBasis:"name_candidate"};
   return {subCategory:"unknown",classificationBasis:"unconfirmed"};

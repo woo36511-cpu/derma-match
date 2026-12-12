@@ -1,3 +1,4 @@
+import officialFormats from '../data/cleanserOfficialFormats.json';
 import { classifyCleanser, groupRankedCleansers } from './cleanserTaxonomy';
 const cases = [["클렌징밀크","milk"],["클렌징폼","foam"],["버블 폼 클렌저","bubble"],["클렌징 젤","gel"],["젤 투 폼 클렌저","gel_to_foam"],["오일 투 폼","oil_to_foam"],["팩 투 폼 클렌저","pack_to_foam"],["미셀라 클렌징 워터","water"],["클렌징 오일","oil"],["클렌징 크림","cream"],["파우더 워시","powder"],["세안 비누","soap_bar"],["신데트바","syndet_bar"],["스크럽 클렌저","scrub"],["클렌징 티슈","wipe"],["리퀴드 클렌저","liquid"],["약산성 효소 클렌저","unknown"],["클렌징밤","excluded_balm"],["클렌징 밀크 클렌징 오일","unknown"],["아로마티카 포어 클리어링 폼","foam"]];
 test.each(cases)('%s -> %s', (name, expected) => {
@@ -13,7 +14,6 @@ test('grouping preserves ranking and never promotes or duplicates products',()=>
   expect(groupRankedCleansers(rows)).toEqual({foam:[rows[0],rows[2]],milk:[rows[1]]});
 });
 
-import officialFormats from '../data/cleanserOfficialFormats.json';
 test('official format rows match exact catalog identity only',()=>{
  for(const r of Object.values(officialFormats)){
   const p={id:r.id,name:r.name,category:'cleanser',volume:r.volume,officialUrl:r.sourceUrl};
