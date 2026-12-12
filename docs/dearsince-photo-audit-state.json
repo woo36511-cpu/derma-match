@@ -600,6 +600,41 @@
         "officialLimitedSku": "https://rataplan.co.kr/product/detail.html?cate_no=106&display_group=1&product_no=408",
         "ordinarySkuCandidate": "https://rataplan.co.kr/product/%EB%B3%84%EA%BD%83%EB%B9%84%ED%83%80-%EC%9E%A1%ED%8B%B0-%EC%84%B8%EB%9F%BC/316/category/82/display/1/",
         "finding": "SKU 408 explicitly limited edition 50 ml; separately indexed older ordinary SKU 316, not verified current or interchangeable. No substitution."
+      },
+      "alternativePhotoReview20261212_09": {
+        "checkedDate": "2026-12-12",
+        "mainLookupBlob": "8d32f94952f16e2ed2cca2eb3558a64667ee87a7",
+        "officialPage": "https://rataplan.co.kr/product/detail.html?cate_no=1&display_group=5&product_no=408",
+        "officialName": "[모모레이 한정판] 별꽃비타 잡티 세럼",
+        "officialVolume": "50ml",
+        "officialReferenceImageAccess": "not accessible via web reader; existing evidence retained",
+        "comparisonPage": "https://price.enuri.com/catalog/114077705",
+        "rejectedAlternatives": [
+          {
+            "sourceType": "retailer",
+            "sourceName": "Gmarket",
+            "image": "https://gdimg.gmarket.co.kr/4356650081/goodsimage",
+            "directImageReviewed": true,
+            "visualFinding": "Rendered pink/orange gradient bottle with pale blue cap and yellow/pink carton, holographic circle; no discernible MOMOREI character or edition label. Exact limited edition packaging not established despite retailer title. Do not use.",
+            "sha256": null
+          },
+          {
+            "sourceType": "retailer",
+            "sourceName": "Auction",
+            "image": "https://image.auction.co.kr/origin/4e/1c/75/4e1c75df46.jpg",
+            "directImageReviewed": true,
+            "visualFinding": "Same apparent composition as Gmarket image; binary equivalence unverified, limited edition packaging not established. Do not use.",
+            "sha256": null
+          }
+        ],
+        "additionalSource": {
+          "page": "https://m.domaemarket.kr/product/detail.html?cate_no=66&display_group=1&product_no=3072",
+          "sourceType": "wholesale",
+          "reason": "Page indicates login required; no image retrieval or circumvention attempted."
+        },
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find clearly identifiable limited-edition packaging from a publicly accessible permitted source; do not substitute ordinary packaging or repeat rejected URLs. No new automatic retry authorized."
       }
     },
     "listed:a04815954130a097a6955112": {
@@ -13066,5 +13101,38 @@
       "productionMapCurrentComparison": "not reverified in this run"
     },
     "limitations": "Latest main changed since last effective export; latest effective count not independently rerun. No fresh/retry queue. Scheduled run last observed 2026-12-11 19:23 KST, workflow enabled; manual runs succeed. No code changes or separate deployments."
+  },
+  "photoPublicationVerification20261212_09": {
+    "checkedDate": "2026-12-12",
+    "main": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+    "completedCollectionRun": 48897740187,
+    "exportMain": "226065d976487a05b57f616a9468467b2db85604",
+    "checkpointCommit": "031a8e3e3db16d7b31c0b928961885d304f9cd2d",
+    "effectiveRows": 8582,
+    "missingImageReference": 4051,
+    "missingWithoutRegisteredSource": 3543,
+    "attempted": 0,
+    "reviewRequired": 379,
+    "technicalHold": 142,
+    "approvalCount": 54,
+    "dryRunReadyIds": [
+      "listed:69d3a7f5ea82f7ef3dd89d04"
+    ],
+    "dryRunReadyCount": 1,
+    "reviewQueueCount": 409,
+    "existingPhotoHealth": {
+      "healthy": 340,
+      "unknown": 2400
+    },
+    "pythonTestsPassed": 87,
+    "appTestsPassed": 24,
+    "chromiumSmokeTestPassed": true,
+    "publicationPerformed": false,
+    "mainPhotoMapCount": 508,
+    "limitations": [
+      "Dry-run used branch tooling; main prepare/stage code differs. Actual six-hour publication and search/recommendation screen verification remain unconfirmed.",
+      "PR #470 and #834 currently not mergeable; #529 already merged.",
+      "No collection attempts because fresh and retry queues were empty; alternative images reviewed for one pilot ID were rejected as exact limited packaging unconfirmed."
+    ]
   }
 }
