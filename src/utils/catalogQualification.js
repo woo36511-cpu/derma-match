@@ -1,8 +1,11 @@
 import sameReviewedProductPage from './sameReviewedProductPage.js';
+import comparison from './internalCompositionComparison.js';
+import getAdultFacialScopeIssue from './getAdultFacialScopeIssue.js';
 
 export function qualifyCatalogProducts(approvals, listings, formulas) {
   const byId = new Map(listings.products.map(product => [product.id, product]));
   const excluded = new Set((listings.discontinued ?? []).map(product => product.id));
+  const internalComparison=comparison.buildInternalComparison({listings,formulas,scopeCheck:getAdultFacialScopeIssue});
   return approvals.flatMap(({ lookupId, ...profile }) => {
     const listing = byId.get(lookupId);
     const formula = formulas[lookupId];
@@ -20,6 +23,7 @@ export function qualifyCatalogProducts(approvals, listings, formulas) {
     return [{
       ...profile,
       legacyLookupIds: [lookupId],
+      ...(profile.catalogAudit?.status==='reviewed'&&internalComparison.rows[lookupId]?{internalComposition:{version:internalComparison.version,grade:'C',lookupId,category:formula.category,sourceUrl:formula.sourceUrl,relative:internalComparison.rows[lookupId].relative,referenceFamilies:internalComparison.summary[formula.category].referenceFamilies,approvalEffect:'none'}}:{}),
       image: listing.image,
       evidence: {
         evidenceLevel: "formula_verified",

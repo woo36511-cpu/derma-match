@@ -991,3 +991,5 @@ test('new target-limited policy is the only allowed actual whole-catalog routing
  }
  console.log('ORDINARY_TARGET_CATALOG_ROUTING '+JSON.stringify({total:after.length,changes,approvalEffect:'none'}));
 });
+
+import './internalCompositionComparison.test.mjs';
