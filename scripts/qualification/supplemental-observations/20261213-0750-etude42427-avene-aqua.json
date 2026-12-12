@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-13",
+  "baseSha": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+  "formulaBlobSha": "40a3e97161c0bc9e1c1ade3fd2c4dbb6a0255e11",
+  "evidenceBlobSha": "19fc478afc8850c383f93f7308764c1d8c51c866",
+  "scope": "supplemental observations only; no evaluator facts or approval changes",
+  "deduplication": "Compared current canonical and alternate evidence, targeted open PRs and seven relevant historical Etude/Avene branches. Global historical batch audit not complete; no promotion.",
+  "observations": [
+    {
+      "lookupId": "lookup:etude:42427",
+      "formulaHash": "b903b7fa05a427546a0fbcebc703f46e2c4f7d3696d64dd4b37c99797d5ab9c1",
+      "name": "에뛰드 순정 약산성 5.5 폼 클렌저",
+      "volume": "150ml",
+      "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?ITEM_VALUE=110090000243&abTestKey=0&channelId=channel_2&clickUrl=pc%3D1744416000000&cust=&dp=MOB_005_ASS_ITEM&itemSetId=IS-240319-110145&onlineProdCode=110090000238&onlineProdSn=58268&planId=RP-240404-160514&recommendId=6ded6581-f956-4b2c-a438-d06c318e5079&scenarioId=scenario_1&targetGroupId=ALL",
+      "checkedAt": "2026-12-13",
+      "sourceClass": "manufacturer_group_direct_retail_product_claim",
+      "verification": "supplemental_pending",
+      "identity": "상품명, 150ml, 인터코스코리아 및 기존 22개 표시 성분 순서 일치. 판매자 아모레퍼시픽. 시험 로트·농도 미확인. 기존 처방 재수집·변경 없음.",
+      "newObservations": [
+        {
+          "field": "post_rinse_comfort",
+          "quote": "세안 후 당김 없이 촉촉해요.",
+          "kind": "retailer_product_marketing_claim",
+          "limitation": "정량 시험 결과, 시험 조건, 개인별 실제 사용감 아님. 공식 딥클렌징 주장 관련 특별 검토 유지."
+        }
+      ],
+      "remaining": [
+        "동일 처방 완제품 세안 후 당김·잔여감 평가 조건 및 비교 가능한 마무리",
+        "내약성 및 특정 피부 대상 근거",
+        "일반 세안 적합 개별 검토"
+      ],
+      "contact": "아모레몰 080-030-5454; 에뛰드 1544-5418",
+      "inquiryStatus": "not_sent"
+    },
+    {
+      "lookupId": "lookup:avene:3282770146394",
+      "formulaHash": "76d75b2b71c64c5478d780d835aa689e58650643f1b0634502049bb8eb2d8999",
+      "name": "아벤느 클리낭스 아쿠아 크림-인-젤",
+      "volume": "50ml",
+      "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000524263077",
+      "corroboratingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000538168592",
+      "canonicalSourceUrl": "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-akua-keurim-in-jel-3282770146394-dc3af3fd",
+      "checkedAt": "2026-12-13",
+      "sourceClass": "retailer_disclosure_conflict",
+      "verification": "identity_conflict_no_promotion",
+      "identity": "공식 EAN 50ml 현행 27개 영문 INCI와 판매처 25개 한국어 표시 대조: PEG-30 DIPOLYHYDROXYSTEARATE 및 TRIDECETH-6 누락. 표시 누락인지 실제 변경인지 확인 불가. 해당 판매 페이지 EAN 및 판매자 법인 연결 미확인.",
+      "newObservations": [
+        {
+          "field": "useDirections",
+          "quote": "얼굴과 목 전체에 부드럽게 펴 바른 다음",
+          "kind": "retailer_disclosure_unmatched_formula",
+          "limitation": "공식 현행 처방에 적용 금지; 다른 사용법으로 승격하지 않음"
+        },
+        {
+          "field": "formula_source_conflict",
+          "kind": "identity_comparison",
+          "summary": "공식 27개와 판매처 25개; 상기 두 성분 미표기. 기존 공식 처방 유지 및 검수 담당 확인 필요."
+        }
+      ],
+      "remaining": [
+        "현행 국내 50ml 포장 또는 EAN 일치 판매처 사용법·주의사항",
+        "향료/특수 용도 별도 검토",
+        "내약성 및 시험 처방 연결"
+      ],
+      "contact": "1899-4802 (판매처 고시)",
+      "inquiryStatus": "not_sent"
+    }
+  ],
+  "approvalEffect": "none"
+}
