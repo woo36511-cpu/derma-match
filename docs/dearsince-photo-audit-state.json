@@ -13329,5 +13329,89 @@
       "No actual automatic new collection attempts, no new eligible publication or live publication; exact original image hashes not independently computed. Technical observations only, no rights inferred or automated access registration. Existing ID and recommendation logic unchanged.",
       "Confirmed source gap and schedule delay are pre-existing, not newly resolved; no new user action."
     ]
+  },
+  "photoPublicationVerification20261212_13": {
+    "checkedAt": "2026-12-12 13시 KST 회차",
+    "mainObserved": "2c29cd91c42a646575bc1538d339c9c702b18214",
+    "exportMain": "2c29cd91c42a646575bc1538d339c9c702b18214",
+    "collectionRun": 48930121762,
+    "collectionEvent": "schedule",
+    "checkpointCommit": "47879db6",
+    "checkpointBlob": "66be14bbe768669ccc239af22a6a10d532f1911e",
+    "metrics": {
+      "effectiveRows": 8589,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "checkpointReviewRequired": 379,
+      "technicalHold": 142,
+      "stagedCandidateCount": 410,
+      "approvalCount": 54,
+      "readyCount": 1,
+      "reviewQueueCount": 409,
+      "existingPhotoHealth": {
+        "healthy": 383,
+        "unknown": 2415
+      },
+      "existingPhotoAuditCheckedThisRun": 20,
+      "mainPhotoMapCount": 508,
+      "pythonTestsPassed": 87,
+      "collectSucceeded": true,
+      "persistSucceeded": true,
+      "publicationPerformed": false,
+      "newDirectVisualReviews": 1,
+      "newDirectImageAccessFailures": 1,
+      "newApprovals": 0
+    },
+    "pilot": {
+      "records": 16,
+      "previousVisualMatches": 14,
+      "unresolved": 2
+    },
+    "records": {
+      "listed:70c50bbf96fabb4258a15918": {
+        "identity": {
+          "id": "listed:70c50bbf96fabb4258a15918",
+          "brand": "아렌시아",
+          "name": "[NEW/백옥광채] 아렌시아 라이스 뮤신 글로우 세럼 30 50g",
+          "volume": null,
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000218995"
+        },
+        "identityEvidence": "Exact current search export row from scheduled run 48930121762 source-gap report. Official domestic product 85 names the same product and declares 50g; retailer A000000218995 title agrees. Do not modify existing identity or treat the 30ml variant as identical.",
+        "officialPage": "https://arencia.com/product/detail.html?product_no=85",
+        "sourceType": "official_reference_only",
+        "image": "https://arencia.com/web/product/big/202609/6d7609605058291da85a3ae69d011391.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Opened actual linked original. Cream-colored open jar, pale product texture, label reads Arencia RICE MUCIN GLOW SERUM 30 and 50 G / 1.76 oz. Plain background, no people or separately added advertising. Product-label text is allowed.",
+        "volumeEvidence": "50g on official page and label; export volume field null (title specifies 50g).",
+        "rightsStatus": "explicit_prior_permission_required_for_mall_owned_material",
+        "rightsPolicyUrl": "https://arencia.com/member/agreement.html",
+        "rightsEvidence": "Article 22(2) restricts commercial and third-party reuse of mall-owned intellectual property without prior consent. Asset-specific permission not established; use only as comparison reference.",
+        "retailerImageAccessFailure": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0021/A00000021899504ko.jpg?l=ko",
+        "failureReason": "Original URL not accessible in web reader; no bypass or repeated request.",
+        "sha256": null,
+        "automatedAccessVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek a permitted alternate exact 50g image, not 30ml; preserve this reference and avoid repeated failed URL."
+      }
+    },
+    "duplicateExcluded": [
+      "VT PDRN capsule cream 100 50ml: both previously logged URLs found in cumulative ledger; no new credit."
+    ],
+    "publication": {
+      "pr529Merged": true,
+      "pr470Mergeable": false,
+      "pr834Mergeable": false,
+      "gitDeploymentEnabled": false,
+      "productionBrowserVerified": false,
+      "notes": "Scheduled run collect/persist succeeded; one existing dry-run ready item unchanged. Main and branch publication evaluator differ; no full gate replay or actual live rendering confirmed."
+    },
+    "limitations": [
+      "No automated new candidates or production posting; current main may be newer than export. No image hash, automated source access, or new approval inferred. No code or deployment changes."
+    ]
   }
 }
