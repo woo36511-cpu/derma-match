@@ -504,3 +504,20 @@ class MerryplanetExactAliasTests(unittest.TestCase):
         self.assertFalse(can_revisit({**row,'attempts':5}))
         self.assertFalse(can_revisit({**row,'reason':'robots_disallowed'}))
         self.assertFalse(can_revisit(row,{'메리플래닛':{'collectionAccessDenied':True}}))
+
+class ReviewedCatalogSourceReuseTests(unittest.TestCase):
+    def test_only_exact_reviewed_domestic_source_on_existing_allowed_host(self):
+        p={**P,'category':'serum','listingUrl':'https://retailer.example/item/1'}
+        source={**p,'sourceMarket':'KR','officialUrl':U,'identityReference':U}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        result,ids=reuse_reviewed_catalog_sources([p],policy,{p['id']:source})
+        self.assertEqual(ids,[p['id']])
+        self.assertEqual(collection_source(p,result),U)
+        self.assertIsNone(collection_source(p,policy))
+        self.assertNotIn('product_urls',policy[p['brand']])
+        for bad in ({'volume':'100ml'},{'brand':'other'},{'category':'toner'},{'sourceMarket':'US'},{'listingUrl':'https://retailer.example/item/2'},{'identityReference':None},{'formulaLookupId':'lookup:other'},{'officialUrl':'https://unknown.example/product/113/'}):
+            _,ids=reuse_reviewed_catalog_sources([p],policy,{p['id']:{**source,**bad}})
+            self.assertEqual(ids,[])
+        for cfg in ({},{'page_hosts':['rataplan.co.kr'],'collectionAccessDenied':True}):
+            _,ids=reuse_reviewed_catalog_sources([p],{p['brand']:cfg},{p['id']:source})
+            self.assertEqual(ids,[])
