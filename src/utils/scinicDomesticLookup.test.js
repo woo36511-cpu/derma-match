@@ -22,6 +22,26 @@ test.each([
   const otherCategory = category === 'cleanser' ? 'toner' : category === 'toner' ? 'serum' : 'cleanser';
   expect(searchRoutineProducts(name, 12, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test('connects only the verified Scinic 120ml cleanser to its domestic declaration', () => {
+  const item = getRoutineLookupProduct('listed:70b2c04bbb289054734ebd72');
+  expect(readOfficialFormula(null, item)).toMatchObject({
+    name: item.name,
+    category: 'cleanser',
+    volume: '120ml',
+    sourceUrl: 'https://item.gmarket.co.kr/Item?goodsCode=1543246166',
+    hydrationSignal: false,
+    ingredients: expect.arrayContaining(['포타슘라우레스포스페이트']),
+  });
+});
+
+test.each([
+  'listed:f8dc8c56c93689d376a1b31d',
+  'listed:78b0dc78f1a6568237d14a21',
+  'listed:6b5f8255c59f8819fdabd388',
+  'listed:47ebe9fc4c3dd2ec5813499d',
+])('keeps the other Scinic SKU %s unverified', id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
