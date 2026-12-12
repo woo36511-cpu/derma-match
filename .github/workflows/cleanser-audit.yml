@@ -4,6 +4,8 @@ on:
     paths:
       - 'src/utils/cleanserTaxonomy*'
       - 'src/utils/routineLookup.js'
+      - 'src/utils/getAdultFacialScopeIssue.js'
+      - 'src/utils/regulatedSearchScope.test.js'
       - 'src/utils/routineRecommendation.js'
       - 'scripts/report-cleanser-*.cjs'
       - 'scripts/report-cleanser-*.mjs'
@@ -27,7 +29,7 @@ jobs:
       - run: node scripts/report-cleanser-subtypes.cjs > cleanser-subtypes.json
       - run: node scripts/report-cleanser-usage.mjs > cleanser-usage.json
       - name: Print read-only counts (not production approval)
-        run: node -e 'const s=require("./cleanser-subtypes.json"),u=require("./cleanser-usage.json"); console.log(JSON.stringify({basis:s.basis,rows:s.rows,excluded:s.excluded,verifiedDirectionProfiles:u.verifiedDirectionProfiles,holds:u.holds.length}))'
+        run: node -e 'const s=require("./cleanser-subtypes.json"),u=require("./cleanser-usage.json"); console.log(JSON.stringify({basis:s.basis,searchIds:s.searchIds,unknownQueue:s.unknownQueue.length,excludedBalmCount:s.excludedBalmCount,rows:s.rows,excluded:s.excluded,verifiedDirectionProfiles:u.verifiedDirectionProfiles,holds:u.holds.length}))'
       - uses: actions/upload-artifact@v4
         with:
           name: cleanser-audit
