@@ -58,3 +58,28 @@ test("has no explicit SPF or sun serum labels in the serum category", () => {
   expect(catalog.filter(item => item.category === "serum" &&
     /[선썬]\s*세럼|(?:^|\s)[선썬]\s*앰플|spf\s*\d|자외선\s*차단/iu.test(item.name))).toEqual([]);
 });
+
+test("excludes confirmed lash products from facial search and qualification while restoring saved IDs", () => {
+  const ids = [
+    "lookup:avca:338",
+    "lookup:benton:520",
+    "lookup:benton:845",
+    "lookup:cosnori:274",
+    "lookup:doctoralthea:611",
+    "listed:57d941e24efde777c67a4a92",
+    "listed:04c6af9db86c4262af69aab8",
+  ];
+  const searchable = new Set(getSearchableRoutinePhotoAuditEntries().map(item => item.id));
+  const qualified = new Set(qualificationListings(base, expansion, retail, formulaSources).products
+    .filter(item => !getAdultFacialScopeIssue(item)).map(item => item.id));
+  const approved = new Set(products.map(item => item.id));
+  for (const id of ids) {
+    const item = getRoutineLookupProduct(id);
+    expect(getAdultFacialScopeIssue(item)).toBe("속눈썹 또는 눈썹 전용 제품");
+    expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))?.id).toBe(id);
+    expect(exactRoutineLookupProducts(item.name, item.category)).not.toContain(item);
+    expect(searchable.has(id)).toBe(false);
+    expect(qualified.has(id)).toBe(false);
+    expect(approved.has(id)).toBe(false);
+  }
+});
