@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_only_hold",
+  "baseMain": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
+  "checkedAt": "2026-12-13",
+  "records": [
+    {
+      "lookupId": "lookup:rdrd:41",
+      "name": "알디알디 레드 애플 락토 진정 세럼",
+      "volume": "30ml",
+      "category": "serum",
+      "formulaHash": "1d4c31ab354bafb806818e5f763a2917424f9de4841e3fba31f5b29860ca3952",
+      "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=41",
+      "sourceType": "official_domestic_product_page",
+      "sourceKind": "manufacturer_visual_observation_only",
+      "verification": "supplemental",
+      "observations": [
+        {
+          "field": "facialUseVisual",
+          "value": "cheek_application_depicted",
+          "imageUrl": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/74de026c69d79dddf8a68938b4d3867d.jpg",
+          "description": "공식 상품 페이지의 제품 이미지에 스포이드로 볼에 세럼을 적용하는 모습이 표시됨. 실제 문구 인용은 없으며 얼굴 사용을 뒷받침하는 시각적 보조 자료로만 보존.",
+          "quote": null
+        }
+      ],
+      "identity": {
+        "packagingImageUrl": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/1b8b15cb7aab6d85260ea252a1f4dcd9.jpg",
+        "packagingName": "RED APPLE LACTO CALMING SERUM",
+        "domesticFormulaEvidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248986",
+        "note": "현 main의 공식 상품번호·기존 검수 ID 및 27개 성분 기록으로 해시 재계산 일치. 이미지 단독으로 현행 처방·용량·로트 동일성을 입증하지 않음. 기존 별칭을 신규 제품으로 계산하지 않음."
+      },
+      "previousBatch": {
+        "commit": "c1708c0ed1112778d57eadd396244c20f8af52dc",
+        "path": "scripts/qualification/supplemental-observations/20261212-1154-rdrd41.json"
+      },
+      "remaining": [
+        "국내 공식 텍스트 사용법",
+        "제품별 보습 역할 및 비교 가능한 제형",
+        "냉감 원료 개별 주의 검토와 현행 완제품 내약성",
+        "동일 처방 시료 시험 여부"
+      ],
+      "limits": "공식 이미지의 시각 관찰만 추가. 기존 해외 사용법·냉감·이층 제형 및 시험 문구는 재수집하지 않음. 공식 텍스트 사실, 효능, 수치 점수, 안전 판정 및 승인으로 승격하지 않음."
+    }
+  ],
+  "runChecks": {
+    "newProductsWithSupplementalEvidence": 1,
+    "newObservationCount": 1,
+    "newStrictFacts": 0,
+    "newApprovalProposals": 0,
+    "mainApprovalChanges": 0,
+    "duplicateCheck": "현 main 근거·승인·RDRD 관련 브랜치와 PR 및 기존 동일 ID 조사 기록 대조. 모든 과거 브랜치 전수 대조 미완료.",
+    "nativeEvaluator": "미실행: 직접 GitHub DNS 접근 실패, 호환 JS 환경에서 의존성 읽기 중 도구 호출 한도 도달. 이전 CI를 현 main 결과로 간주하지 않음.",
+    "writeScope": "독립 기록만; 승인, 전성분, 공유 근거, 정책, 배포 변경 없음."
+  }
+}
