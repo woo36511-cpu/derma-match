@@ -1,18 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:05:18.825Z",
-  "catalogCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+  "updatedAt": "2026-12-12T10:00:46.319Z",
+  "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
   "previousVerifiedFormulaRecords": 436,
-  "lastCheckedLookupId": "listed:ef970879c55040d5052c6edb",
+  "lastCheckedLookupId": "listed:3174070f424efd63040c1b09",
   "nextLookupIds": [
-    "listed:55e8b3b279679f46efbb9d05",
-    "listed:3174070f424efd63040c1b09",
     "listed:e8ead17cd9cc5401ba3ed0e3",
     "listed:f34ae86d0a28e38bece5a6d3",
     "listed:8238fd50155244ba8fee56cf",
     "listed:5c8b8652f782be4e79ca7ba2",
     "listed:9f1c45cbbe49ffcb62284284",
-    "listed:ef970879c55040d5052c6edb"
+    "listed:ef970879c55040d5052c6edb",
+    "listed:f2fc8c97cd861259235d4aeb",
+    "listed:879293810ccbb3dae7089bd4",
+    "listed:35fcfc0b62cb8e65cbabddb5",
+    "listed:5946e5fedf8fa323239d16e0"
   ],
   "deferredLookupIds": [
     {
@@ -1098,7 +1100,23 @@
     "listed:78b0dc78f1a6568237d14a21",
     "listed:6b5f8255c59f8819fdabd388",
     "listed:47ebe9fc4c3dd2ec5813499d",
-    "listed:10f8fde78e27b7ba91d0e8d1"
+    "listed:10f8fde78e27b7ba91d0e8d1",
+    {
+      "id": "listed:55e8b3b279679f46efbb9d05",
+      "reason": "공식몰·국내 판매처의 식물 추출물 명칭 차이가 남고 제조사 정정 고시 또는 동일 국내 30ml 포장 후면 부재.",
+      "nextAction": "엔코스·더파운더즈 정정 고시 또는 동일 국내 30ml 뒷면 라벨 확보.",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?cate_no=87&display_group=1&product_no=117",
+      "lastCheckedAt": "2026-12-12T10:00:46.319Z",
+      "status": "unchanged_hold_no_new_user_action"
+    },
+    {
+      "id": "listed:3174070f424efd63040c1b09",
+      "reason": "공식 국내 고시의 에틸엑실글리세린 표기 확인에 필요한 제조사 정정 고시 또는 동일 국내 50g 포장 후면 부재.",
+      "nextAction": "코스메카코리아·더파운더즈 정정 고시 또는 동일 국내 50g 뒷면 라벨 확보.",
+      "evidenceUrl": "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+      "lastCheckedAt": "2026-12-12T10:00:46.319Z",
+      "status": "unchanged_hold_no_new_user_action"
+    }
   ],
   "records": [
     {
@@ -30029,7 +30047,7 @@
       "listingUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
       "sourceProductId": "117",
       "volume": "30ml",
-      "checkedAt": "2026-12-12T05:22:56Z",
+      "checkedAt": "2026-12-12T10:00:46.319Z",
       "market": "KR",
       "status": "unverified_official_declaration_terms_unresolved",
       "publication": "not_submitted",
@@ -30039,11 +30057,11 @@
         "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
         "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456"
       ],
-      "reason": "1,2-헥산다이올 표기는 SSG 고시의 같은 위치 및 운영자 확인으로 해결. 공식몰과 SSG의 식물 추출물 명칭 차이가 남아 현행 국내 전체 처방은 미확인.",
+      "reason": "1,2-헥산다이올 표기는 사용자 확인과 같은 위치의 국내 판매처 고시로 해결됐으나 공식몰·국내 판매처의 식물 추출물 명칭 차이가 남음. 이번 재검색에서도 엔코스·더파운더즈의 정정 고시 또는 동일 국내 30ml 포장 후면 원문을 찾지 못해 전체 처방 활성화 보류.",
       "ambiguousTerms": [
         "당느립나무뿌리추출물"
       ],
-      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조.",
+      "nextAction": "동일 국내 30ml 본품과 엔코스 제조가 연결되는 판독 가능한 포장 후면 또는 더파운더즈·엔코스의 정정 고시 확보.",
       "reviewedIngredientNames": [
         {
           "observed": "1,2-산다이올",
@@ -30055,7 +30073,16 @@
           "corroboratingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456",
           "checkedAt": "2026-12-12T05:43:16.332Z"
         }
-      ]
+      ],
+      "lastRecheck": {
+        "checkedAt": "2026-12-12T10:00:46.319Z",
+        "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+        "result": "unchanged_hold",
+        "officialUrl": "https://m.anua.kr/product/detail.html?cate_no=87&display_group=1&product_no=117",
+        "corroboratingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456",
+        "missingEvidence": "manufacturer_correction_or_same_domestic_30ml_back_label",
+        "newUserActionRequired": false
+      }
     },
     {
       "id": "listed:6360979ff31a485a3140337c",
@@ -30109,7 +30136,7 @@
       "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
       "sourceProductId": "377",
       "volume": "50g",
-      "checkedAt": "2026-12-12T05:22:56Z",
+      "checkedAt": "2026-12-12T10:00:46.319Z",
       "market": "KR",
       "status": "unverified_official_declaration_terms_unresolved",
       "publication": "not_submitted",
@@ -30120,11 +30147,11 @@
         "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
         "https://sungyesa.com/beauty/104108"
       ],
-      "reason": "1,2-헥산다이올 표기는 운영자 확인 및 같은 위치의 국내 화장품 정보 사이트 표기와 일치. 에틸엑실글리세린 표기는 제조사 정정 또는 동일 국내 제품 포장 원문 추가 확인 대기.",
+      "reason": "1,2-헥산다이올 표기는 사용자 확인에 따라 정정 기록했으나 공식 국내 고시의 에틸엑실글리세린 표기는 제조사 원문과 불일치 가능성이 남음. 이번 재검색에서도 코스메카코리아·더파운더즈 정정 고시 또는 동일 국내 50g 포장 후면 원문을 찾지 못해 전체 처방 활성화 보류.",
       "ambiguousTerms": [
         "에틸엑실글리세린"
       ],
-      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조.",
+      "nextAction": "동일 국내 50g 본품과 코스메카코리아 제조가 연결되는 판독 가능한 포장 후면 또는 더파운더즈·코스메카코리아의 정정 고시 확보.",
       "reviewedIngredientNames": [
         {
           "observed": "1,2-산 다이올",
@@ -30136,7 +30163,15 @@
           "corroboratingUrl": "https://sungyesa.com/beauty/104108",
           "checkedAt": "2026-12-12T05:43:16.332Z"
         }
-      ]
+      ],
+      "lastRecheck": {
+        "checkedAt": "2026-12-12T10:00:46.319Z",
+        "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+        "result": "unchanged_hold",
+        "officialUrl": "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+        "missingEvidence": "manufacturer_correction_or_same_domestic_50g_back_label",
+        "newUserActionRequired": false
+      }
     },
     {
       "id": "listed:55deeb13ce6014c6a5ad3443",
@@ -30256,118 +30291,70 @@
     }
   ],
   "counts": {
-    "searchEligible": 8550,
+    "searchEligible": 8554,
     "verifiedInMain": 441,
-    "pendingInMain": 8109,
+    "pendingInMain": 8113,
     "verifiedLedgerOnly": 4
   },
-  "catalogCountCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+  "catalogCountCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
   "lastBatch": {
-    "checkedAt": "2026-12-12T09:05:18.825Z",
-    "catalogCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+    "checkedAt": "2026-12-12T10:00:46.319Z",
+    "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
     "lookupIds": [
-      "listed:55deeb13ce6014c6a5ad3443",
-      "listed:ef970879c55040d5052c6edb"
+      "listed:55e8b3b279679f46efbb9d05",
+      "listed:3174070f424efd63040c1b09"
+    ],
+    "newSearchIntakeLookupIds": [
+      "listed:f2fc8c97cd861259235d4aeb",
+      "listed:879293810ccbb3dae7089bd4",
+      "listed:35fcfc0b62cb8e65cbabddb5",
+      "listed:5946e5fedf8fa323239d16e0"
     ],
     "reusedExistingVerifiedEvidence": [],
     "unchangedHolds": [
-      "listed:ef970879c55040d5052c6edb"
+      "listed:55e8b3b279679f46efbb9d05",
+      "listed:3174070f424efd63040c1b09"
     ],
     "newlyVerifiedSourceIds": [],
-    "correctedPublicationInputIds": [
-      "listed:55deeb13ce6014c6a5ad3443"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:55deeb13ce6014c6a5ad3443"
-    ],
+    "newlyMergedFormulaIds": [],
     "unverifiedLookupIds": [
-      "listed:ef970879c55040d5052c6edb"
+      "listed:55e8b3b279679f46efbb9d05",
+      "listed:3174070f424efd63040c1b09"
     ],
     "counts": {
       "newlyVerifiedSources": 0,
       "reused": 0,
-      "unchangedHolds": 1,
-      "correctedPublicationInputs": 1,
-      "newlyMerged": 1
+      "unchangedHolds": 2,
+      "newSearchIntake": 4,
+      "newlyMerged": 0
     },
-    "pr850": {
-      "url": "https://github.com/woo36511-cpu/derma-match/pull/850",
-      "head": "3577555edc3cec405aac2b96e19111fc4923d50b",
-      "mergeCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-      "mergedAt": "2026-12-12T09:04:03Z",
-      "mergeable": true,
-      "status": "merged_full_ci_and_read_only_replay_success",
-      "workflowRuns": [
+    "sourceRecheck": {
+      "method": "official/manufacturer correction and same-domestic-package-label search",
+      "products": [
         {
-          "id": 48954068078,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
+          "id": "listed:55e8b3b279679f46efbb9d05",
+          "officialUrl": "https://m.anua.kr/product/detail.html?cate_no=87&display_group=1&product_no=117",
+          "observed": "공식몰의 기존 1,2-산다이올·당느립나무뿌리추출물 표기와 SSG의 1,2-헥산다이올·당느릅나무뿌리추출물 차이를 재확인.",
+          "result": "unchanged_hold",
+          "nextAction": "엔코스·더파운더즈 정정 고시 또는 동일 국내 30ml 포장 후면"
         },
         {
-          "id": 48954068014,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48954068023,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48954068070,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48954068013,
-          "name": "Formula publication replay (read only)",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48954068036,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48954068009,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48954068057,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
+          "id": "listed:3174070f424efd63040c1b09",
+          "officialUrl": "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+          "observed": "공식몰의 1,2-산 다이올·에틸엑실글리세린 표기를 재확인했으나 제조사 정정 원문이나 동일 국내 50g 뒷면 라벨은 확인하지 못함.",
+          "result": "unchanged_hold",
+          "nextAction": "코스메카코리아·더파운더즈 정정 고시 또는 동일 국내 50g 포장 후면"
         }
       ],
-      "activeFormulaComparison": {
-        "before": 370,
-        "after": 371,
-        "added": [
-          "listed:55deeb13ce6014c6a5ad3443"
-        ],
-        "removed": [],
-        "modified": []
-      },
-      "listedFormulaSourceComparison": {
-        "before": 89,
-        "after": 90,
-        "added": [
-          "listed:55deeb13ce6014c6a5ad3443"
-        ],
-        "removed": [],
-        "modified": []
-      },
-      "exactIdPreserved": true,
-      "ingredientCount": 53,
-      "punctuationTokenPreserved": "1,2-헥산다이올"
+      "newMaterialEvidence": 0,
+      "newUserActionRequired": false
+    },
+    "pr856": {
+      "url": "https://github.com/woo36511-cpu/derma-match/pull/856",
+      "head": "b9e757437df1efc101aa403d10e0b9c77337aa85",
+      "mergeCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+      "status": "search_products_merged_formula_review_queued",
+      "formulaVerified": false
     },
     "productionDeploymentRequested": false,
     "recommendationEligibilityModified": false,
@@ -39363,247 +39350,259 @@
     }
   ],
   "newSearchIntake": {
-    "pr": 845,
-    "latestPr": 845,
-    "catalogCommit": "c342c43bbb7471a7c9477798c3f12bd0af2e96d9",
+    "pr": 856,
+    "latestPr": 856,
+    "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
     "lookupIds": [
-      "listed:ef970879c55040d5052c6edb",
-      "listed:55deeb13ce6014c6a5ad3443"
+      "listed:f2fc8c97cd861259235d4aeb",
+      "listed:879293810ccbb3dae7089bd4",
+      "listed:35fcfc0b62cb8e65cbabddb5",
+      "listed:5946e5fedf8fa323239d16e0"
     ],
-    "status": "athe_serum_verified_pr_pending_cleanser_full_declaration_pending",
+    "status": "queued_for_formula_review_after_search_registration; formula_unverified; no recommendation change",
     "previousIntake": {
-      "pr": 841,
-      "latestPr": 841,
-      "catalogCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+      "pr": 845,
+      "latestPr": 845,
+      "catalogCommit": "c342c43bbb7471a7c9477798c3f12bd0af2e96d9",
       "lookupIds": [
-        "listed:55e8b3b279679f46efbb9d05",
-        "listed:6360979ff31a485a3140337c",
-        "listed:3174070f424efd63040c1b09"
+        "listed:ef970879c55040d5052c6edb",
+        "listed:55deeb13ce6014c6a5ad3443"
       ],
-      "status": "official_disclosures_read_domestic_terms_need_review",
+      "status": "athe_serum_verified_pr_pending_cleanser_full_declaration_pending",
       "previousIntake": {
-        "pr": 838,
-        "latestPr": 838,
-        "catalogCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "pr": 841,
+        "latestPr": 841,
+        "catalogCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
         "lookupIds": [
-          "listed:e8ead17cd9cc5401ba3ed0e3",
-          "listed:f34ae86d0a28e38bece5a6d3",
-          "listed:8238fd50155244ba8fee56cf",
-          "listed:5c8b8652f782be4e79ca7ba2"
+          "listed:55e8b3b279679f46efbb9d05",
+          "listed:6360979ff31a485a3140337c",
+          "listed:3174070f424efd63040c1b09"
         ],
-        "status": "queued_after_older_priority_rechecks",
+        "status": "official_disclosures_read_domestic_terms_need_review",
         "previousIntake": {
-          "pr": 835,
-          "latestPr": 835,
-          "catalogCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-          "lookupIds": [
-            "listed:b22b5c20f383378c41fed991"
-          ],
-          "status": "reviewed_pr_837_pending",
-          "previousIntake": {
-            "catalogCommit": "d56a87e8f7b2b337ff6e583a298dcd91060fb0d4",
-            "pr": 828,
-            "latestPr": 828,
-            "lookupIds": [
-              "listed:d58c9e24114dace5a8714ea0",
-              "listed:e2466f5caec94654f89b46ac"
-            ],
-            "status": "verified_and_merged_in_pr_831",
-            "previousIntake": {
-              "catalogCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
-              "pr": 823,
-              "latestPr": 823,
-              "lookupIds": [
-                "listed:59ad305f882c7c2e06d7acdf",
-                "listed:67348133bb9363f6b5811037"
-              ],
-              "status": "first_pass_unconfirmed_formula_sources",
-              "previousIntake": {
-                "catalogCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-                "pr": 808,
-                "latestPr": 808,
-                "lookupIds": [
-                  "listed:d35ea13358253d1471bcd168",
-                  "listed:6455e409bb0fe2aad1cb42d2",
-                  "listed:55edbb44aef5620aee1876f3",
-                  "listed:0d0b92688f4182a5c28d4d42",
-                  "listed:ceb945010e18b7330efa2540",
-                  "listed:dafd6bdf01f9d9ae7df16de9",
-                  "listed:d33821a07b38a820744c94f6",
-                  "listed:51eb386dd3ba26da204170bd",
-                  "listed:08758904381c756bdd0d4133"
-                ],
-                "status": "queued_for_formula_review",
-                "previousIntake": {
-                  "catalogCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-                  "pr": 804,
-                  "latestPr": 804,
-                  "lookupIds": [
-                    "listed:9189b05727a022e0fef622b3",
-                    "listed:56327f2799cd73e527367b1f",
-                    "listed:6c4537001c2e0ad2917bf8fb",
-                    "listed:817cc9c751cdc8ead650f96b",
-                    "listed:3821c95b9194e1cd4e8642bc",
-                    "listed:9f1c45cbbe49ffcb62284284"
-                  ],
-                  "status": "queued_for_formula_review",
-                  "previousIntake": {
-                    "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-                    "pr": 790,
-                    "latestPr": 790,
-                    "lookupIds": [
-                      "listed:2df5c7a507d64811f976bb4",
-                      "listed:c3e1a5db48d605d22f78a44",
-                      "listed:c3aba2c9cfa37c3378d2d7a",
-                      "listed:2f5be49bd00d7ac477a2dfd",
-                      "listed:530c9e2ae832512c0d279ec",
-                      "listed:90bd389c39ce70c7547b964",
-                      "listed:59e0a6a89ff4707b2944f0b"
-                    ],
-                    "status": "first_pass_reviewed",
-                    "previousIntake": {
-                      "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-                      "lookupIds": [
-                        "listed:8372030c388d8aefecf0422e",
-                        "listed:def0cbeeec675ad8d5b06b00",
-                        "listed:5420aa9f3486858ba26abe32",
-                        "listed:241df81493bf9b7ee4428d88",
-                        "listed:8a4b55cbeb9694da751c5e80",
-                        "listed:e540f0ccfa44f39aef918f80",
-                        "listed:f2911f03a10ff39c403c2dd8",
-                        "listed:0cb9cde55bff44fc78e1b5c3"
-                      ],
-                      "pr": 761,
-                      "status": "queued_for_formula_review",
-                      "latestPr": 761
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
-        "latestSourceProbe": {
-          "checkedAt": "2026-12-12T03:50:52Z",
+          "pr": 838,
+          "latestPr": 838,
+          "catalogCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
           "lookupIds": [
             "listed:e8ead17cd9cc5401ba3ed0e3",
             "listed:f34ae86d0a28e38bece5a6d3",
             "listed:8238fd50155244ba8fee56cf",
             "listed:5c8b8652f782be4e79ca7ba2"
           ],
-          "status": "full_domestic_declaration_not_confirmed",
-          "products": [
-            {
-              "id": "listed:e8ead17cd9cc5401ba3ed0e3",
-              "url": "https://scenearth.co.kr/product/%EC%94%A8%EA%B7%B8%EB%84%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/121/category/145/display/1/",
-              "sourceProductId": "121",
-              "volume": "200ml",
-              "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
-              "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
-            },
-            {
-              "id": "listed:f34ae86d0a28e38bece5a6d3",
-              "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EA%B3%B5-%EC%95%B0%ED%94%8C-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EC%95%B0%ED%94%8C-%ED%83%84%EB%A0%A5%EC%A7%84%EC%A0%95/156/category/49/display/1/",
-              "sourceProductId": "156",
-              "volume": "30ml",
-              "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
-              "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
-            },
-            {
-              "id": "listed:8238fd50155244ba8fee56cf",
-              "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%8C%A9-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C%EC%98%AC%EB%A6%AC%EB%B8%8C-%EB%A9%80%ED%8B%B0%ED%8C%A8%EB%93%9C-%EC%A6%89%EA%B0%81%EC%A7%84%EC%A0%95/157/category/49/display/1/",
-              "sourceProductId": "157",
-              "volume": "60매",
-              "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
-              "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
-            },
-            {
-              "id": "listed:5c8b8652f782be4e79ca7ba2",
-              "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC/155/category/49/display/1/",
-              "sourceProductId": "155",
-              "volume": "50ml",
-              "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
-              "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+          "status": "queued_after_older_priority_rechecks",
+          "previousIntake": {
+            "pr": 835,
+            "latestPr": 835,
+            "catalogCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+            "lookupIds": [
+              "listed:b22b5c20f383378c41fed991"
+            ],
+            "status": "reviewed_pr_837_pending",
+            "previousIntake": {
+              "catalogCommit": "d56a87e8f7b2b337ff6e583a298dcd91060fb0d4",
+              "pr": 828,
+              "latestPr": 828,
+              "lookupIds": [
+                "listed:d58c9e24114dace5a8714ea0",
+                "listed:e2466f5caec94654f89b46ac"
+              ],
+              "status": "verified_and_merged_in_pr_831",
+              "previousIntake": {
+                "catalogCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
+                "pr": 823,
+                "latestPr": 823,
+                "lookupIds": [
+                  "listed:59ad305f882c7c2e06d7acdf",
+                  "listed:67348133bb9363f6b5811037"
+                ],
+                "status": "first_pass_unconfirmed_formula_sources",
+                "previousIntake": {
+                  "catalogCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+                  "pr": 808,
+                  "latestPr": 808,
+                  "lookupIds": [
+                    "listed:d35ea13358253d1471bcd168",
+                    "listed:6455e409bb0fe2aad1cb42d2",
+                    "listed:55edbb44aef5620aee1876f3",
+                    "listed:0d0b92688f4182a5c28d4d42",
+                    "listed:ceb945010e18b7330efa2540",
+                    "listed:dafd6bdf01f9d9ae7df16de9",
+                    "listed:d33821a07b38a820744c94f6",
+                    "listed:51eb386dd3ba26da204170bd",
+                    "listed:08758904381c756bdd0d4133"
+                  ],
+                  "status": "queued_for_formula_review",
+                  "previousIntake": {
+                    "catalogCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+                    "pr": 804,
+                    "latestPr": 804,
+                    "lookupIds": [
+                      "listed:9189b05727a022e0fef622b3",
+                      "listed:56327f2799cd73e527367b1f",
+                      "listed:6c4537001c2e0ad2917bf8fb",
+                      "listed:817cc9c751cdc8ead650f96b",
+                      "listed:3821c95b9194e1cd4e8642bc",
+                      "listed:9f1c45cbbe49ffcb62284284"
+                    ],
+                    "status": "queued_for_formula_review",
+                    "previousIntake": {
+                      "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+                      "pr": 790,
+                      "latestPr": 790,
+                      "lookupIds": [
+                        "listed:2df5c7a507d64811f976bb4",
+                        "listed:c3e1a5db48d605d22f78a44",
+                        "listed:c3aba2c9cfa37c3378d2d7a",
+                        "listed:2f5be49bd00d7ac477a2dfd",
+                        "listed:530c9e2ae832512c0d279ec",
+                        "listed:90bd389c39ce70c7547b964",
+                        "listed:59e0a6a89ff4707b2944f0b"
+                      ],
+                      "status": "first_pass_reviewed",
+                      "previousIntake": {
+                        "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+                        "lookupIds": [
+                          "listed:8372030c388d8aefecf0422e",
+                          "listed:def0cbeeec675ad8d5b06b00",
+                          "listed:5420aa9f3486858ba26abe32",
+                          "listed:241df81493bf9b7ee4428d88",
+                          "listed:8a4b55cbeb9694da751c5e80",
+                          "listed:e540f0ccfa44f39aef918f80",
+                          "listed:f2911f03a10ff39c403c2dd8",
+                          "listed:0cb9cde55bff44fc78e1b5c3"
+                        ],
+                        "pr": 761,
+                        "status": "queued_for_formula_review",
+                        "latestPr": 761
+                      }
+                    }
+                  }
+                }
+              }
             }
-          ]
-        }
-      },
-      "latestSourceProbe": [
-        {
-          "id": "listed:55e8b3b279679f46efbb9d05",
-          "name": "아누아 자작나무 70 수분 부스팅 세럼",
-          "category": "serum",
-          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
-          "listingUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
-          "sourceProductId": "117",
-          "volume": "30ml",
-          "checkedAt": "2026-12-12T05:22:56Z",
-          "market": "KR",
-          "status": "unverified_official_declaration_terms_unresolved",
-          "publication": "not_submitted",
-          "manufacturer": "(주)엔코스",
-          "responsibleDistributor": "(주)더파운더즈",
-          "evidenceUrls": [
-            "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
-            "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456"
-          ],
-          "reason": "공식 30ml 고시의 성분명 표기가 불완전하고 SSG 고시의 일부 식물 원료명도 다름. 현행 국내 처방 일치 미확인.",
-          "ambiguousTerms": [
-            "1,2-산다이올",
-            "당느립나무뿌리추출물"
-          ],
-          "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+          },
+          "latestSourceProbe": {
+            "checkedAt": "2026-12-12T03:50:52Z",
+            "lookupIds": [
+              "listed:e8ead17cd9cc5401ba3ed0e3",
+              "listed:f34ae86d0a28e38bece5a6d3",
+              "listed:8238fd50155244ba8fee56cf",
+              "listed:5c8b8652f782be4e79ca7ba2"
+            ],
+            "status": "full_domestic_declaration_not_confirmed",
+            "products": [
+              {
+                "id": "listed:e8ead17cd9cc5401ba3ed0e3",
+                "url": "https://scenearth.co.kr/product/%EC%94%A8%EA%B7%B8%EB%84%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/121/category/145/display/1/",
+                "sourceProductId": "121",
+                "volume": "200ml",
+                "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
+                "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+              },
+              {
+                "id": "listed:f34ae86d0a28e38bece5a6d3",
+                "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EA%B3%B5-%EC%95%B0%ED%94%8C-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EC%95%B0%ED%94%8C-%ED%83%84%EB%A0%A5%EC%A7%84%EC%A0%95/156/category/49/display/1/",
+                "sourceProductId": "156",
+                "volume": "30ml",
+                "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
+                "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+              },
+              {
+                "id": "listed:8238fd50155244ba8fee56cf",
+                "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%8C%A9-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C%EC%98%AC%EB%A6%AC%EB%B8%8C-%EB%A9%80%ED%8B%B0%ED%8C%A8%EB%93%9C-%EC%A6%89%EA%B0%81%EC%A7%84%EC%A0%95/157/category/49/display/1/",
+                "sourceProductId": "157",
+                "volume": "60매",
+                "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
+                "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+              },
+              {
+                "id": "listed:5c8b8652f782be4e79ca7ba2",
+                "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC/155/category/49/display/1/",
+                "sourceProductId": "155",
+                "volume": "50ml",
+                "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
+                "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+              }
+            ]
+          }
         },
-        {
-          "id": "listed:6360979ff31a485a3140337c",
-          "name": "아누아 복숭아 77 나이아신 컨디셔닝 밀크",
-          "category": "moisturizer",
-          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-          "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-          "sourceProductId": "295",
-          "volume": "150ml",
-          "checkedAt": "2026-12-12T05:22:56Z",
-          "market": "KR",
-          "status": "unverified_official_declaration_terms_unresolved",
-          "publication": "not_submitted",
-          "manufacturer": "한국콜마(주)",
-          "responsibleDistributor": "(주)더파운더즈",
-          "evidenceUrls": [
-            "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-            "https://www.shilladfs.com/estore/kr/ko/p/5627600"
-          ],
-          "reason": "공식 150ml 고시의 성분명 표기가 불완전하고 동일 이름·용량 면세 고시의 복숭아 원료 표기와 일부 성분 순서가 다름. 면세 고시를 국내 처방에 적용하지 않음.",
-          "ambiguousTerms": [
-            "1,2-산다이올"
-          ],
-          "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
-        },
-        {
-          "id": "listed:3174070f424efd63040c1b09",
-          "name": "아누아 레티놀 3 펩타이드 나이트 리페어 크림",
-          "category": "moisturizer",
-          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-          "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-          "sourceProductId": "377",
-          "volume": "50g",
-          "checkedAt": "2026-12-12T05:22:56Z",
-          "market": "KR",
-          "status": "unverified_official_declaration_terms_unresolved",
-          "publication": "not_submitted",
-          "manufacturer": "(주)코스메카코리아",
-          "responsibleDistributor": "(주)더파운더즈",
-          "evidenceUrls": [
-            "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-            "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377"
-          ],
-          "reason": "공식 국내 50g 고시에서 성분명이 불완전하게 기재되어 동일 책임판매업자의 정정 원문 또는 현행 라벨 필요.",
-          "ambiguousTerms": [
-            "1,2-산 다이올",
-            "에틸엑실글리세린"
-          ],
-          "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
-        }
-      ]
+        "latestSourceProbe": [
+          {
+            "id": "listed:55e8b3b279679f46efbb9d05",
+            "name": "아누아 자작나무 70 수분 부스팅 세럼",
+            "category": "serum",
+            "sourceUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
+            "listingUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
+            "sourceProductId": "117",
+            "volume": "30ml",
+            "checkedAt": "2026-12-12T05:22:56Z",
+            "market": "KR",
+            "status": "unverified_official_declaration_terms_unresolved",
+            "publication": "not_submitted",
+            "manufacturer": "(주)엔코스",
+            "responsibleDistributor": "(주)더파운더즈",
+            "evidenceUrls": [
+              "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
+              "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456"
+            ],
+            "reason": "공식 30ml 고시의 성분명 표기가 불완전하고 SSG 고시의 일부 식물 원료명도 다름. 현행 국내 처방 일치 미확인.",
+            "ambiguousTerms": [
+              "1,2-산다이올",
+              "당느립나무뿌리추출물"
+            ],
+            "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+          },
+          {
+            "id": "listed:6360979ff31a485a3140337c",
+            "name": "아누아 복숭아 77 나이아신 컨디셔닝 밀크",
+            "category": "moisturizer",
+            "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+            "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+            "sourceProductId": "295",
+            "volume": "150ml",
+            "checkedAt": "2026-12-12T05:22:56Z",
+            "market": "KR",
+            "status": "unverified_official_declaration_terms_unresolved",
+            "publication": "not_submitted",
+            "manufacturer": "한국콜마(주)",
+            "responsibleDistributor": "(주)더파운더즈",
+            "evidenceUrls": [
+              "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+              "https://www.shilladfs.com/estore/kr/ko/p/5627600"
+            ],
+            "reason": "공식 150ml 고시의 성분명 표기가 불완전하고 동일 이름·용량 면세 고시의 복숭아 원료 표기와 일부 성분 순서가 다름. 면세 고시를 국내 처방에 적용하지 않음.",
+            "ambiguousTerms": [
+              "1,2-산다이올"
+            ],
+            "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+          },
+          {
+            "id": "listed:3174070f424efd63040c1b09",
+            "name": "아누아 레티놀 3 펩타이드 나이트 리페어 크림",
+            "category": "moisturizer",
+            "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+            "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+            "sourceProductId": "377",
+            "volume": "50g",
+            "checkedAt": "2026-12-12T05:22:56Z",
+            "market": "KR",
+            "status": "unverified_official_declaration_terms_unresolved",
+            "publication": "not_submitted",
+            "manufacturer": "(주)코스메카코리아",
+            "responsibleDistributor": "(주)더파운더즈",
+            "evidenceUrls": [
+              "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+              "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377"
+            ],
+            "reason": "공식 국내 50g 고시에서 성분명이 불완전하게 기재되어 동일 책임판매업자의 정정 원문 또는 현행 라벨 필요.",
+            "ambiguousTerms": [
+              "1,2-산 다이올",
+              "에틸엑실글리세린"
+            ],
+            "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+          }
+        ]
+      }
     }
   },
   "userRecordsModified": false,
