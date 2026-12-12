@@ -18,8 +18,12 @@ test.each(newlyListed)('keeps the domestic Anua search-only item isolated from r
   expect(exactRoutineLookupProducts(item.name, expected.category)).toContain(item);
   expect(searchRoutineProducts(item.name, 12, false, [expected.category]).matches).toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
   expect(products.some(candidate => candidate.id === expected.id)).toBe(false);
+});
+
+test('keeps the other newly listed Anua items without verified formulas', () => {
+  const unverifiedIds = ['listed:55e8b3b279679f46efbb9d05', 'listed:3174070f424efd63040c1b09'];
+  expect(unverifiedIds.map(id => readOfficialFormula(null, getRoutineLookupProduct(id)))).toEqual([null, null]);
 });
 
 test('preserves the existing IDs used for exact Anua duplicates', () => {
