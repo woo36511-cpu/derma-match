@@ -1,0 +1,34 @@
+name: Cleanser subtype and usage audit
+on:
+  pull_request:
+    paths:
+      - 'src/utils/cleanserTaxonomy*'
+      - 'src/utils/routineLookup.js'
+      - 'src/utils/routineRecommendation.js'
+      - 'scripts/report-cleanser-*.cjs'
+      - 'scripts/report-cleanser-*.mjs'
+      - 'scripts/qualification/cleanserUsageProfile*'
+      - 'scripts/qualification/evaluate.mjs'
+      - '.github/workflows/cleanser-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --test scripts/qualification/cleanserUsageProfile.test.mjs
+      - run: node scripts/report-cleanser-subtypes.cjs > cleanser-subtypes.json
+      - run: node scripts/report-cleanser-usage.mjs > cleanser-usage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cleanser-audit
+          path: |
+            cleanser-subtypes.json
+            cleanser-usage.json

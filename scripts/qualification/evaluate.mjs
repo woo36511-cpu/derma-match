@@ -1,3 +1,4 @@
+import { readUsageProfile } from './cleanserUsageProfile.mjs';
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import { createHash } from 'node:crypto';
@@ -92,7 +93,8 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
     activeRoles: ['toneRelated','soothingRelated','barrierRelated','cleansingAbsorbents'].filter(k=>signals[k].length),
     texture:'미확인', irritation:signals.cautionSignals.length ? '개별 성분 주의 신호; 실제 자극도 미확인' : '실제 자극도 미확인',
     hydrationLevel:null, sensitivitySafe:false };
-  const details = {facts,estimates};
+  const cleanserUsageProfile = readUsageProfile({lookupId,formula:f,evidence:e,hash,now});
+  const details = {facts,estimates,...(cleanserUsageProfile && {cleanserUsageProfile})};
   const functional=functionalReview.classifyFunctional({id:lookupId,hash,evidence:e,reviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
   const functionalBlock=functionalReview.functionalGap(functional,{isSun:f.category==='sunscreen'});
   if (existing?.catalogAudit?.status === 'reviewed') {
