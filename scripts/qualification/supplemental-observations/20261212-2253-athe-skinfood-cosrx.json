@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_supplemental_observation_only",
+  "checkedAt": "2026-12-12",
+  "baseMainSha": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
+  "approvalEffect": "none",
+  "evaluatorInput": false,
+  "records": [
+    {
+      "id": "listed:55deeb13ce6014c6a5ad3443",
+      "name": "아떼 바이탈 C 좀 토닝 컨센트레이트",
+      "volume": "20ml",
+      "formulaHash": "d07a2ed6891f63c53aa0d29b30fcccf4ee6a6b473a2805ae1bc505e1d8538081",
+      "canonicalUrl": "https://athebeauty.com/product/detail.html?product_no=51",
+      "identity": {
+        "url": "https://athebeauty.com/product/detail.html?cate_no=24&display_group=1&product_no=51",
+        "status": "official domestic product 51 and existing 53-item label compared; no ingredient recollection or change"
+      },
+      "sources": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000428894770",
+          "type": "domestic_responsible_seller_retail_disclosure",
+          "checkedAt": "2026-12-12",
+          "limitation": "older indexed/crawled disclosure, current batch and publication date not independently established; 20ml and ordered 53-item label visually consistent; responsible seller LF and seller LF indicated, manufacturer Cosmax; formula record already links this URL",
+          "observations": [
+            {
+              "field": "useDirections",
+              "quote": "에센스 단계에서 적당량을 취하여 부드럽게 펴 발라준 후 충분히 흡수 시켜줍니다.",
+              "classification": "seller_label_directions"
+            },
+            {
+              "field": "skinTarget",
+              "value": "모든 피부용",
+              "classification": "seller_label_not_specific_skin_fit"
+            },
+            {
+              "field": "functionalLabel",
+              "quote": "주름개선 & 미백 2중 기능성 화장품",
+              "classification": "seller_declared_functional_not_government_verified"
+            },
+            {
+              "field": "precautions",
+              "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+              "classification": "seller_label_precaution"
+            },
+            {
+              "field": "periodAfterOpening",
+              "value": "2개월",
+              "classification": "seller_label"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "current domestic seller disclosure and functional notification verification",
+        "explicit facial use",
+        "texture and hydration fit",
+        "individual retinol/ascorbic acid/aromatic oil caution and usage conditions",
+        "tolerability unknown"
+      ],
+      "disposition": "supplemental only; no formal facts or approval"
+    },
+    {
+      "id": "listed:9f1c45cbbe49ffcb62284284",
+      "name": "스킨푸드 블랙슈가 퍼펙트 에멀전 2X 포맨",
+      "volume": "180ml",
+      "formulaHash": "2cb9f16becbfa2e9a8e2324dcecc3c5e46d987108b95620a3c6616dcec462bdf",
+      "priorObservation": "a34a33bb5033e8d6fbdaaf46cb0c2cb2f90c189a",
+      "sources": [
+        {
+          "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531",
+          "checkedAt": "2026-12-12",
+          "classification": "direct_page_identity_mismatch",
+          "observed": "밀크쉐이크 포인트 메이크업 리무버 160ml; 14-item label, unlike existing 180ml emulsion 35-item label"
+        },
+        {
+          "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1982",
+          "checkedAt": "2026-12-12",
+          "classification": "alternate_index_vs_direct_identity_mismatch",
+          "observed": "direct page displays red bean tranexamic serum 50ml rather than indexed emulsion"
+        },
+        {
+          "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10321494",
+          "checkedAt": "2026-12-12",
+          "classification": "old_matching_search_index_only",
+          "observed": "direct page no readable content; prior matching label observation not recounted"
+        }
+      ],
+      "remaining": [
+        "current official 180ml exact SKU and URL mapping",
+        "verify direct page independently, including potential transient routing or stale crawl",
+        "preserve existing ID and formula pending verification"
+      ],
+      "disposition": "source identity conflict; refer to formula/search owner #833; not proof of permanent SKU reuse or a reformulation"
+    },
+    {
+      "id": "lookup:cosrx:375",
+      "name": "코스알엑스 퓨어 핏 시카 세럼",
+      "volume": "30ml",
+      "formulaHash": "58f69d49f60964fa0356b9e64851f83e69ea72e4a55a0c3dd3ff2f21e2d336d3",
+      "priorObservation": "2c6d46b917a0ed8dbbc5205f4f253bab81946407",
+      "sources": [
+        {
+          "url": "https://www.cosrx.co.kr/product/%ED%93%A8%EC%96%B4-%ED%95%8F-%EC%8B%9C%EC%B9%B4-%EC%84%B8%EB%9F%BC-30ml/375/",
+          "checkedAt": "2026-12-12",
+          "classification": "canonical_page_now_readable_manufacturer_image_alt_only",
+          "quote": "산뜻한 제형이 돋보이는 진정 세럼 제품 이미지",
+          "limitation": "product name and 30ml visible; no same-formula disclosure or full directions in readable content; alt text is descriptive advertising, not objective finish or efficacy"
+        }
+      ],
+      "remaining": [
+        "resolve previously recorded 24 vs 21 ingredient identity conflict",
+        "same domestic SKU use directions and formulation verification",
+        "texture, target and tolerability"
+      ],
+      "disposition": "supplemental only; no formal facts"
+    }
+  ],
+  "audit": {
+    "fourSlots": "cleanser Etude 42427 and Cicago; toner Bioderma 1398 and existing Numbuzin/RDRD paths; serum Athe, COSRX and Cicago; moisturizer Etude 31587 and SKINFOOD; known prior evidence not duplicated",
+    "currentMainCounts": {
+      "verifiedFormulas": 380,
+      "qualificationEvidenceEntries": 121,
+      "approvalLedgerRows": 33
+    },
+    "priorMainCI": "48980129978 passed all five jobs on earlier 1a9bcfe; not proof latest aaa577b CI passed",
+    "nativeMainEvaluator": "not independently rerun on latest SHA; no standalone executable checkout",
+    "dedupLimit": "targeted main, prior named branches, open PR checks; historical branch exhaustive review incomplete",
+    "noPolicyOrRegistryChange": true,
+    "noDeployment": true,
+    "noExternalInquiry": true
+  }
+}
