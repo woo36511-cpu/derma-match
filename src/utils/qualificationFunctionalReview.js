@@ -11,7 +11,7 @@ const unknownOnly=/^(?:(?:기능성(?:\s*화장품)?(?:\s*(?:심사|보고|표�
 const effectUnknown=/^(?:세부\s*기능(?:\s*및\s*정량\s*효능)?|구체적\s*기능(?:\s*및\s*효과\s*크기)?|(?:객관적\s*)?효과\s*(?:크기|수치)|정량\s*효능(?:\s*결과)?|효능\s*크기\s*및\s*내약성)\s*(?:미확인|아님|실측\s*아님)[.。]?$/u;
 const scopedPositive=/(?:미백|주름\s*개선|자외선\s*차단|여드름\s*완화|이중|2중)\s*기능성|기능성\s*(?:화장품\s*)?[:：]?\s*(?:미백|주름\s*개선|자외선\s*차단|여드름\s*완화)/u;
 const negAtEnd=new RegExp('(?:[/,]|(?:필수\\s*)?(?:상품정보)?고시\\s*[:：]?)\\s*(?:고시\\s*[:：]?\\s*)?'+no+'(?:\\s*표시)?[.。]?$','iu');
-const additionalCaution=/^(?:코직애씨드|코직산|kojic acid|바쿠치올|bakuchiol)$/iu;
+const additionalCaution=/^(?:코직애씨드|코직산|kojic acid|바쿠치올|bakuchiol|카프릴로일살리실릭애씨드|카프릴로일살리실산|capryloyl salicylic acid)$/iu;
 function parseLabel(value,dedicated=true){
  const signals=new Set(),remaining=[];
  for(const clause of normalize(value).split(/[;\n]+/u).map(x=>x.trim()).filter(Boolean)){

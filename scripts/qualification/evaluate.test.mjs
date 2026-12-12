@@ -924,3 +924,47 @@ test('VDL and Suiskin independent reviewed facts integrate without approval chan
  assert.deepEqual({published,original,formulas,approvals},snapshot);
  console.log('VDL_SUISKIN_SERIAL '+JSON.stringify({added:result.added,targets:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:result.approvalEffect}));
 });
+
+test('exact LHA caution routes strict candidates to review without treating UV filter esters as LHA',()=>{
+ const id='lookup:test:lha', url='https://example.com/product/lha';
+ const make=(active)=>{
+  const f={name:'Synthetic foam cleanser',category:'cleanser',volume:'250ml',sourceUrl:url,checkedAt:'2026-12-11T00:00:00Z',ingredients:['정제수','글리세린','포타슘코코일글리시네이트',active]};
+  const l={id,name:f.name,category:f.category,volume:f.volume,officialUrl:url,brand:'Synthetic'};
+  const values={facialUse:'face',useDirections:'Synthetic directions: 물로 헹굽니다.',texture:'medium',tolerabilityReview:'general_use_no_unresolved_signal',role:'cleansing',fitBand:'normal_rinse',rinseComfort:'reviewed_for_normal_rinse'};
+  const fs=Object.fromEntries(Object.entries(values).map(([key,value])=>[key,{value,quote:'Synthetic test only',sourceUrl:url,sourceType:'official_domestic_product_page',verification:'reviewed',checkedAt:'2026-12-11'}]));
+  return {lookupId:id,listing:l,formula:f,evidence:{lookupId:id,formulaHash:fingerprint(f),facts:fs}};
+ };
+ for(const active of ['카프릴로일살리실릭애씨드(1,000ppm)','카프릴로일살리실산','CAPRYLOYL SALICYLIC ACID']){
+  const x=make(active), held=evaluate(x);
+  assert.equal(held.status,'hold');assert.ok(held.gaps.includes('ingredient_caution_review'));assert.equal(held.draft,undefined);
+ }
+ for(const active of ['부틸옥틸살리실레이트','에칠헥실살리실레이트','ETHYLHEXYL SALICYLATE','판테놀']){
+  assert.equal(evaluate(make(active)).status,'ready_for_integration');
+ }
+});
+
+test('actual Sidmool LHA reviewed formula remains held; isolate whole catalog routing delta without modifying data',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const require=createRequire(import.meta.url), functional=require('../../src/utils/qualificationFunctionalReview.js');
+ const read=async name=>JSON.parse(await readFile(new URL('../../src/data/'+name+'.json',import.meta.url),'utf8'));
+ const [base,expansion,retail,sources,formulas,approvals,evidenceById]=await Promise.all(['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence'].map(read));
+ const listings=qualificationListings(base,expansion,retail,sources), scopeCheck=require('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,evidenceById});
+ const original=functional.additionalActiveReview;
+ const exactLHA=/^(?:카프릴로일살리실릭애씨드|카프릴로일살리실산|capryloyl salicylic acid)$/iu;
+ const isLHA=s=>exactLHA.test(String(s).normalize('NFKC').trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,''));
+ let before;
+ try {functional.additionalActiveReview=ingredients=>original(ingredients.filter(x=>!isLHA(x)));before=evaluateBatch(args);}
+ finally {functional.additionalActiveReview=original;}
+ const after=evaluateBatch(args), id='listed:1ab798e8eac04f618ec91e17';
+ assert.ok(formulas[id].ingredients.some(isLHA));
+ const item=after.find(x=>x.lookupId===id);assert.equal(item.status,'hold');assert.ok(item.gaps.includes('ingredient_caution_review'));
+ const affected=Object.keys(formulas).filter(id=>formulas[id].ingredients.some(isLHA));
+ assert.deepEqual(after.filter(x=>!affected.includes(x.lookupId)),before.filter(x=>!affected.includes(x.lookupId)));
+ assert.deepEqual({formulas,approvals,evidenceById},snapshot);
+ const counts=rows=>rows.reduce((a,x)=>(a[x.status]=(a[x.status]??0)+1,a),{});
+ console.log('LHA_CAUTION_COMPARISON '+JSON.stringify({before:counts(before),after:counts(after),affected,changed:after.filter((x,i)=>JSON.stringify(x)!==JSON.stringify(before[i])).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps}))}));
+});
