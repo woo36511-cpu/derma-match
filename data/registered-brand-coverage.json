@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T17:47:30Z",
+  "updatedAt": "2026-12-12T18:46:30Z",
   "baseCommit": "ce593479a884224b69a6a11132b6309298f1e791",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아이레시피",
+  "nextBrandKey": "아이뽀",
   "counts": {
     "queue": 475,
-    "brandsChecked": 274,
+    "brandsChecked": 275,
     "brandsFullyCovered": 12,
-    "newCandidates": 71,
-    "pendingPublication": 65
+    "newCandidates": 72,
+    "pendingPublication": 66
   },
   "brands": {
     "스콧해미쉬": {
@@ -2803,19 +2803,16 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-11T22:48:29Z",
-        "url": "https://www.bioturm.co.kr/category/face-care/119/",
-        "pagesChecked": [
-          1
-        ],
+        "checkedAt": "2026-12-12T18:46:30Z",
+        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
-        "listed": 5,
+        "rowsSeen": 5,
+        "existingCandidateSku": [
+          "793",
+          "797"
+        ],
         "newCandidates": 0,
-        "retailAlternative": {
-          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000112714",
-          "status": "클렌징 밀크 200ml 기존 제품과 대조. 판매처 브랜드관 전수 미확인."
-        },
-        "status": "existing_five_reconfirmed_brand_remains_partial"
+        "unconfirmed": "독립 국내 판매처 전수 범위 미확인"
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -61999,12 +61996,19 @@
           "name": "아렌시아 프레시 라벤더 떡솝 클렌저",
           "category": "cleanser",
           "sourceProductId": "105",
-          "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=105",
+          "sourceUrl": "https://arencia.co.kr/product/detail.html?product_no=105",
           "stockStatus": "temporary_sold_out",
-          "status": "pending_registration_next_batch",
-          "checkedAt": "2026-12-12",
+          "status": "pr_open_ci_pending",
+          "checkedAt": "2026-12-13",
           "volume": "120g",
-          "imageStatus": "not_collected_in_this_batch"
+          "imageStatus": "official_product_image_confirmed",
+          "listingUrl": "https://arencia.co.kr/product/detail.html?product_no=105",
+          "image": "https://arencia.co.kr/web/product/big/202609/8862f062d86f6eb44835af158845fb09.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "discontinuedStatus": "unconfirmed",
+          "pr": 875,
+          "prHead": "da2f21f616b24e83accedf3d7c41346d00af5272"
         },
         {
           "id": "listed:e197001ddc8e87694a87053e",
@@ -63994,18 +63998,145 @@
         "newSearchCandidates": 4,
         "note": "서로 다른 공개 전체상품 경로의 시점별 총량은 후보 수나 완료 수치로 합산하지 않음."
       }
+    },
+    "아이레시피": {
+      "brand": "아이레시피",
+      "aliases": [
+        "irecipe",
+        "아이레시피"
+      ],
+      "checkedAt": "2026-12-12T18:46:30Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "국내 공식몰 전체상품",
+          "url": "https://irecipe.com/category/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88/42/",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "세안·클렌징",
+          "url": "https://irecipe.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/100/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "스킨케어 전체",
+          "url": "https://irecipe.com/category/%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4/80/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "토너/미스트",
+          "url": "https://irecipe.com/category/%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8/98/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "패드/리필",
+          "url": "https://irecipe.com/category/%ED%8C%A8%EB%93%9C%EB%A6%AC%ED%95%84/99/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "시카 PDRN 세럼·앰플 포함 라인",
+          "url": "https://irecipe.com/product/list.html?cate_no=244",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "수딩젤·크림·스틱",
+          "url": "https://irecipe.com/category/%EC%88%98%EB%94%A9%EC%A0%A4%ED%81%AC%EB%A6%BC%EC%8A%A4%ED%8B%B1/106/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "아쿠아 피토플렉스",
+          "url": "https://irecipe.com/product/list.html?cate_no=243",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "세라마이드 유자",
+          "url": "https://irecipe.com/product/list.html?cate_no=245",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        }
+      ],
+      "categories": {
+        "cleanser": "클렌징 목록과 유자 라인 대조. 30ml 폼은 공식 299 유지, 150ml 폼·200ml 오일 콜라보 본품은 기존 판매처 검색과 중복.",
+        "toner": "토너/미스트와 패드 1페이지 대조. 공식 84, 88, 284 유지.",
+        "serum": "스킨케어와 시카 PDRN 라인 대조. 국내 35ml 공식 287 유지. 선 세럼과 묶음 제외.",
+        "moisturizer": "스킨케어 및 크림 분류 대조. 89·285 유지, 세라 크림 50g은 공식 160에서 신규 확인."
+      },
+      "candidates": [
+        {
+          "id": "listed:05b42660e50eea108a2b61c7",
+          "brand": "아이레시피",
+          "brandAlias": "irecipe",
+          "name": "아이레시피 아쿠아 피토플렉스 세라 크림",
+          "category": "moisturizer",
+          "volume": "50g",
+          "sourceProductId": "160",
+          "listingUrl": "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160",
+          "image": "https://irecipe.com/web/product/big/202604/80413a5927dfde2c86270459157ca599.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 875,
+          "prHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
+          "observation": "공식몰 SKU 160의 한국 제조 상품 고시에 50g 본품 명시. 10g 증정은 분리 집계하지 않음. 리뉴얼 표기가 있는 동일 SKU 상세를 우선하고 가용 재고는 확정하지 않음."
+        }
+      ],
+      "unconfirmed": [
+        "허용 판매처 브랜드관 전체와 공개 사이트맵 범위 미확인",
+        "콜라보 포장과 일반 포장은 별도 제품으로 집계하지 않았으며 처방 동일성은 검수 담당 범위"
+      ],
+      "nextAction": "아이뽀에서 계속. 등록 PR 및 공식 SKU 160의 공개 고시 URL은 검색 등록 후 전성분 검수 담당에 고유 ID로 연결."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T17:47:30Z",
+    "checkedAt": "2026-12-12T18:46:30Z",
     "latestPendingProductionGate": {
-      "status": "awaiting_current_main_ci_and_next_production_slot",
-      "checkedAt": "2026-12-12T17:47:30Z",
+      "status": "validated_waiting_minimum_six_hour_interval",
+      "checkedAt": "2026-12-12T18:46:30Z",
       "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
-      "latestValidatedMain": "9a8e8496c0b750d797b79eaaa8171655382f44c7",
+      "latestValidatedMain": "ce593479a884224b69a6a11132b6309298f1e791",
       "mainWorkflowRunId": 49005714688,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
       "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
       "latestRequestCreatedAt": "2026-12-12T15:45:20.658Z",
@@ -64023,7 +64154,7 @@
         "listed:9f4a7d13772ff1f1849b367a",
         "listed:43c11e756525920d34d7a3d4"
       ],
-      "note": "현재 22:15 KST 구간에는 00:45 KST 운영 요청이 이미 있었고 최소 6시간 간격도 충족 전이라 새 Create Deployment를 호출하지 않음."
+      "note": "운영 alias는 0bc40443 READY. 직전 운영 요청 00:45:20 KST에 같은 22:15 구간을 사용했고 다음 요청은 최소 간격상 06:45:20 KST 이후 가능. 이전 일일 한도 거절 이후 더 최근 성공 확인."
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -64202,7 +64333,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
     "aliasCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
-    "aliasCheckedAt": "2026-12-12T17:47:30Z",
+    "aliasCheckedAt": "2026-12-12T18:46:30Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -65368,89 +65499,48 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-12T17:47:30Z",
+    "checkedAt": "2026-12-12T18:46:30Z",
     "checkedBrands": [
-      "아이디플라코스메틱"
+      "아이레시피"
     ],
-    "recheckedBrands": [],
+    "recheckedBrands": [
+      "비오투름",
+      "아렌시아"
+    ],
     "newCandidates": [
-      "listed:f492f5029a4c458f6c4fc263",
-      "listed:002812925f7f8f7d63340baf",
-      "listed:9f4a7d13772ff1f1849b367a",
-      "listed:43c11e756525920d34d7a3d4"
+      "listed:05b42660e50eea108a2b61c7"
     ],
-    "newCandidateProductLines": 4,
-    "mainSearchRegistered": [
-      "listed:f492f5029a4c458f6c4fc263",
-      "listed:002812925f7f8f7d63340baf",
-      "listed:9f4a7d13772ff1f1849b367a",
-      "listed:43c11e756525920d34d7a3d4"
-    ],
+    "newCandidateProductLines": 1,
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "productionNewSearchVerified": [],
-    "pendingProduction": [
-      {
-        "id": "listed:f492f5029a4c458f6c4fc263",
-        "sourcePr": 873,
-        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
-        "status": "main_ci_in_progress_and_next_slot_wait"
-      },
-      {
-        "id": "listed:002812925f7f8f7d63340baf",
-        "sourcePr": 873,
-        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
-        "status": "main_ci_in_progress_and_next_slot_wait"
-      },
-      {
-        "id": "listed:9f4a7d13772ff1f1849b367a",
-        "sourcePr": 873,
-        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
-        "status": "main_ci_in_progress_and_next_slot_wait"
-      },
-      {
-        "id": "listed:43c11e756525920d34d7a3d4",
-        "sourcePr": 873,
-        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
-        "status": "main_ci_in_progress_and_next_slot_wait"
-      }
-    ],
-    "nextBrandKey": "아이레시피",
+    "nextBrandKey": "아이뽀",
     "blockedSources": [],
     "unconfirmedSources": [
-      "아이디플라코스메틱 공개 전체상품 경로별 총량 13·18·19개 불일치(네 제품군 유형별 마지막 페이지는 확인)"
+      "아이레시피 공개 사이트맵/허용 판매처 전체",
+      "비오투름 허용 판매처 전체",
+      "아렌시아 SKU 151·152 공식 상세의 공개 도구 응답 미확인"
     ],
+    "cumulativeProgress": {
+      "checked": 275,
+      "queue": 475,
+      "percent": 57.89,
+      "fullyCovered": 12
+    },
     "queueValidation": {
       "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
-      "checkedRowCount": null,
-      "note": "PR #873 검색 등록 후 main 전체 행수는 최신 push CI 완료 후 다음 회차에 확정"
-    },
-    "cumulativeProgress": {
-      "checked": 274,
-      "queue": 475,
-      "percent": 57.68,
-      "fullyCovered": 12
+      "note": "기존 원장 대기열 유지. main 대비 배포 대기 변경은 기존 브랜드의 검색 7건 및 클렌징밤 범위 변경."
     },
     "searchPrs": [
       {
-        "pr": 873,
-        "head": "6ba46b8c76e0a4ce9436cda8b914d03d3cc3cc62",
-        "status": "merged_main_ci_in_progress",
-        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
-        "workflowRuns": [
-          48999179041,
-          48999179105,
-          48999179048,
-          48999179094
-        ],
+        "pr": 875,
+        "head": "da2f21f616b24e83accedf3d7c41346d00af5272",
+        "status": "open_ci_pending",
         "lookupIds": [
-          "listed:f492f5029a4c458f6c4fc263",
-          "listed:002812925f7f8f7d63340baf",
-          "listed:9f4a7d13772ff1f1849b367a",
-          "listed:43c11e756525920d34d7a3d4"
+          "listed:05b42660e50eea108a2b61c7",
+          "listed:ef30bf3596567d1f5c2109cf"
         ]
       }
     ],
-    "previousCheckpoint": "5d4710fcee51d8b69aee72311a855e4bb5134819",
     "latestObservedMain": "ce593479a884224b69a6a11132b6309298f1e791"
   },
   "formulaReviewHandoffs": [
