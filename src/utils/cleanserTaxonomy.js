@@ -1,3 +1,5 @@
+import officialFormats from '../data/cleanserOfficialFormats.json';
+import sameReviewedProductPage from './sameReviewedProductPage.js';
 // Orthogonal cleanser taxonomy. A product name is only a classification candidate, never efficacy evidence.
 export const CLEANSER_SUBTYPES = Object.freeze(["milk","cream","oil","foam","bubble","gel","gel_to_foam","oil_to_foam","pack_to_foam","water","liquid","powder","soap_bar","syndet_bar","scrub","wipe","other","unknown"]);
 const CATEGORIES = ["cleanser","cleansing_milk","cleansing_oil","gel_cleanser","bha_cleanser","enzyme_cleanser","cleansing_balm"];
@@ -31,6 +33,14 @@ export function classifyCleanser(product) {
   if(transition.length>1)return {subCategory:"unknown",classificationBasis:"conflict"};
   const unique=hits.filter(x=>!(hits.includes("bubble")&&x==="foam")&&!(hits.includes("powder")&&x==="foam")&&!(hits.includes("syndet_bar")&&x==="soap_bar"));
   if(unique.length>1||(legacy&&unique.length===1&&legacy!==unique[0]))return {subCategory:"unknown",classificationBasis:"conflict"};
+  // Official format is descriptive metadata, never a recommendation or safety gate.
+  // Exact ID/alias + name + size + official page are all required; no name-only joins.
+  const ids=[product.id,...(product.legacyLookupIds??[]),product.formulaLookupId,product.experienceLookupId].filter(Boolean);
+  const urls=[product.officialUrl,...(product.evidence?.sources??[]).filter(x=>x.sourceType==='official_domestic_product_page').map(x=>x.url)].filter(Boolean);
+  const matches=ids.map(id=>officialFormats[id]).filter(r=>r&&r.name===product.name&&r.volume===product.volume&&urls.some(url=>sameReviewedProductPage(url,r.sourceUrl)));
+  const formats=[...new Set(matches.map(r=>r.subCategory))];
+  if(formats.length===1&&(!legacy||legacy===formats[0])&&(!unique.length||unique[0]===formats[0]))return {subCategory:formats[0],classificationBasis:"official_format_reviewed"};
+  if(formats.length>1||(formats.length===1&&((legacy&&legacy!==formats[0])||(unique.length&&unique[0]!==formats[0]))))return {subCategory:"unknown",classificationBasis:"conflict"};
   if(legacy)return {subCategory:legacy,classificationBasis:"legacy_category"};
   if(unique.length===1)return {subCategory:unique[0],classificationBasis:"name_candidate"};
   return {subCategory:"unknown",classificationBasis:"unconfirmed"};
