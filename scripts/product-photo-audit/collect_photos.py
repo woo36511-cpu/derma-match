@@ -568,6 +568,43 @@ def can_revisit(v,policy=None):
         and exact_registered_sku(identity,source))
     return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry) and v.get('attempts',0)<5
 
+def collection_attempt_scope(p, previous, policy):
+    """Reset a spent budget only for a confirmed correction or a separately
+    registered new source. Preserve prior attempts; do not retry blocked origins."""
+    url=collection_source(p,policy)
+    attempts=previous.get('attempts',0)
+    if not url or previous.get('status')=='review_required' or previous.get('takedownRequested'):
+        return attempts,False,url
+    if previous.get('identity') not in (None,checkpoint_identity(p)):
+        return attempts,False,url
+    old=previous.get('attemptedSource')
+    history=previous.get('attemptHistory',[])
+    # A previously attempted URL cannot receive a fresh budget by switching back.
+    prior_urls={v.get('source') for v in history if isinstance(v,dict)}
+    known_old={u for u in (old,) if u}
+    if not old:
+        ident=previous.get('identity') or {}
+        known_old={u for u in (ident.get('officialUrl'),ident.get('listingUrl')) if u}
+    access_failure=previous.get('reason') in ('robots_disallowed','http_403','http_401','redirect_not_allowed','redirect_requires_explicit_review')
+    cfg=policy.get(p.get('brand')) or {}
+    alt=independent_retailer_config(p,policy)
+    if attempts and known_old and url not in known_old and url not in prior_urls and alt and url==alt.get('page'):
+        # Do not use a new page on a blocked origin, even if it has a different SKU.
+        def root_host(u): return host(u).lower().removeprefix('www.')
+        try:
+            h=root_host(url)
+            distinct=all(h!=root_host(u) and not h.endswith('.'+root_host(u)) and not root_host(u).endswith('.'+h) for u in known_old)
+        except (ValueError,TypeError,AttributeError): distinct=False
+        if distinct and not previous.get('reuseProhibited'):
+            return 0,True,url
+    # A concrete matcher correction may reopen the capped budget once.
+    # can_revisit already scopes corrections by reason and old revision.
+    if (attempts>=5 and not access_failure and not cfg.get('collectionAccessDenied')
+            and not previous.get('reuseProhibited') and previous.get('matcherRevision',1)<MATCHER_REVISION
+            and can_revisit({**previous,'attempts':0},policy)):
+        return 0,True,url
+    return attempts,False,url
+
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.
     groups={}
@@ -641,8 +678,9 @@ def run_locked(args):
         k=str(p['id']); prev=state.get(k,{})
         if prev.get('status')=='review_required': return False
         if not needs_repair(p) and (k in cached_ids or photos.get(k) or p.get('image')): return False
-        if prev.get('attempts',0)>=5: return False
-        if prev.get('status')=='hold' and not prev.get('auditOnly') and not can_revisit(prev,policy): return False
+        attempts,reopened,_=collection_attempt_scope(p,prev,policy)
+        if attempts>=5: return False
+        if prev.get('status')=='hold' and not prev.get('auditOnly') and not reopened and not can_revisit(prev,policy): return False
         return prev.get('nextRetry',0)<=time.time()
     queue=[p for p in rows if eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
@@ -651,21 +689,26 @@ def run_locked(args):
     for p in prioritized_queue(fresh,retries,needs_repair):
         k=str(p['id']); prev=state.get(k,{})
         if not eligible(p): continue
-        if prev.get('attempts',0)>=5: continue
-        if prev.get('status')=='hold' and not prev.get('auditOnly') and not can_revisit(prev,policy): continue
-        if prev.get('nextRetry',0)>time.time(): continue
+        budget,reopened,source=collection_attempt_scope(p,prev,policy)
         if count>=args.limit: break
-        count+=1; attempts=prev.get('attempts',0)+1
-        if attempts==1: first_attempts+=1
+        count+=1; attempts=budget+1
+        if not prev.get('attempts',0): first_attempts+=1
         else: reattempts+=1
         try:
             v=collect(p,policy,fetch,seen_urls,seen_hashes); seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
         except (Retry, Hold) as e: v=failure(attempts,e)
         except (ValueError, TypeError, KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
         v['attempts']=attempts; v['identity']=checkpoint_identity(p); v['matcherRevision']=MATCHER_REVISION
+        if source: v['attemptedSource']=source
+        history=list(prev.get('attemptHistory',[]))
+        if reopened:
+            history.append({'source':prev.get('attemptedSource'),'reason':prev.get('reason'),'attempts':prev.get('attempts',0),'matcherRevision':prev.get('matcherRevision',1)})
+        if history: v['attemptHistory']=history
+        v['totalAttempts']=prev.get('totalAttempts',prev.get('attempts',0))+1
         outcomes[v['status']]+=1
         if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
         if prev.get('photoHealth'): v['photoHealth']=prev['photoHealth']
+        if prev.get('photoVisualDefect'): v['photoVisualDefect']=prev['photoVisualDefect']
         state[k]=v; atomic(out/'state.json',state)
     atomic(out/'state.json',state)
     # Re-run publication eligibility over the complete effective catalog after every collection.

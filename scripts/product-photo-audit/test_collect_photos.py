@@ -7,6 +7,27 @@ I='https://rataplan.co.kr/product.jpg'
 def html(name='미나리 진정 세럼 50ml',image=I, url=U):
     return '<script type="application/ld+json">'+json.dumps({'@type':'Product','name':name,'image':image,'url':url},ensure_ascii=False)+'</script>'
 class Tests(unittest.TestCase):
+    def test_spent_retry_budget_reopens_only_for_verified_correction_or_distinct_route(self):
+        p={**P,'listingUrl':U}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        previous={'status':'hold','reason':'bundle_or_variant','matcherRevision':12,'attempts':5,
+                  'identity':checkpoint_identity(p),'attemptedSource':U}
+        self.assertEqual(collection_attempt_scope(p,previous,policy),(0,True,U))
+        for reason in ('robots_disallowed','http_403','http_401','redirect_not_allowed'):
+            self.assertEqual(collection_attempt_scope(p,{**previous,'reason':reason},policy),(5,False,U))
+        self.assertEqual(collection_attempt_scope(p,{**previous,'matcherRevision':13},policy),(5,False,U))
+        self.assertEqual(collection_attempt_scope(p,{**previous,'takedownRequested':True},policy),(5,False,U))
+        self.assertFalse(collection_attempt_scope(p,previous,{P['brand']:{'collectionAccessDenied':True}})[1])
+        alt='https://independent.example/product/113'
+        entry={'identity':checkpoint_identity(p),'accessAllowed':True,'sourceType':'retailer','page':alt,
+               'image_urls':['https://independent.example/image.jpg'],'accessEvidence':'https://independent.example/terms',
+               'identityEvidence':alt,'checkedAt':'2026-12-12'}
+        alternate={P['brand']:{'page_hosts':['rataplan.co.kr'],'collectionAccessDenied':True},'__retailer_products__':{p['id']:entry}}
+        blocked={**previous,'reason':'http_403'}
+        self.assertEqual(collection_attempt_scope(p,blocked,alternate),(0,True,alt))
+        self.assertEqual(collection_attempt_scope(p,{**blocked,'attemptHistory':[{'source':alt,'attempts':5}]},alternate),(5,False,alt))
+        self.assertFalse(collection_attempt_scope(p,blocked,{**alternate,'__retailer_products__':{p['id']:{**entry,'accessAllowed':False}}})[1])
+
     def test_biodance_exact_sku_alias_and_gallery(self):
         for pid,(sku,name,volume,prefix,image) in BIODANCE_GALLERY.items():
             url='https://www.biodance.co.kr/product/detail.html?product_no='+sku
