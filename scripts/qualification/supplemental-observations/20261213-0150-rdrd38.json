@@ -1,0 +1,70 @@
+{
+  "schema": "supplemental-observation-only",
+  "checkedAt": "2026-12-13",
+  "baseSha": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+  "formulaBlob": "40a3e97161c0bc9e1c1ade3fd2c4dbb6a0255e11",
+  "records": [
+    {
+      "lookupId": "lookup:rdrd:38",
+      "formulaHash": "787a8584c97eb4d123f7f7530b9b3df3736ae051a4ce983a3e0913f78cffc279",
+      "name": "알디알디 핑크 애플 락토 장벽 세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "canonicalUrl": "https://rdrd.co.kr/product/detail.html?product_no=38",
+      "domesticFormulaEvidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248988",
+      "observations": [
+        {
+          "field": "crossMarketIdentity",
+          "kind": "foreign_manufacturer_claim_discrepancy",
+          "sourceUrl": "https://rdrd.co/products/rdrd-pink-apple-lacto-azelaic-barrier-serum",
+          "quote": "Azelaic Acid — 10%",
+          "summary": "영문 브랜드몰의 유사 30ml 제품이 아젤라익애씨드 10%를 주장하나 국내 검수 원장의 37개 표시에는 해당 성분이 없고 석시닉애씨드가 있음. 해외 제품의 질환 관련 광고·농도·효능을 국내 처방에 연결하지 않음. 리뉴얼/동일 SKU로 확정하지 않음."
+        },
+        {
+          "field": "useDirections_and_form",
+          "kind": "global_retailer_description_unverified_identity",
+          "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA260237945",
+          "quote": "Shake the product to mix the dual layers.",
+          "summary": "해외 판매처가 이층 구조와 흔들어 사용하는 방법, 세안·토너 후 스포이드 사용을 설명. 석시닉애씨드 언급은 기존 국내 표시와 양립하지만 전체 처방 및 배치 동일성 확인 불가. 국내 정식 사용법·제형 값으로 채택하지 않음."
+        },
+        {
+          "field": "trialClaim",
+          "kind": "global_retailer_test_claim",
+          "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA260237945",
+          "summary": "진정·장벽 관련 네 가지 시험 완료 광고. 시험기관, 대상 수, 기간, 지표, 정량 결과, 원보고서 및 국내 처방 동일성 미확인. 민감성 적합/안전성 또는 효능으로 승격 금지."
+        }
+      ],
+      "canonicalAccess": {
+        "checkedAt": "2026-12-13",
+        "result": "국내 공식 기본 URL 직접 접근 실패(Internal Error); 카테고리 포함 검색 결과는 상품명 및 이미지 중심 상세만 노출. 올리브영 국내 페이지는 상품명·30ml 및 협력사 등록 표기를 확인했으나 본문 사용법 텍스트 미확인.",
+        "retryWhen": "현행 국내 SKU와 일치하는 공개 상세 이미지 설명, 공식 사용 지침 또는 책임판매업자 확인 자료가 제공될 때"
+      },
+      "remaining": [
+        "국내 동일 처방 얼굴 용도·사용법·제형·보습 역할·대상 피부·주의사항·기능성 표시",
+        "석시닉애씨드 관련 개별 주의 검토",
+        "완제품 시험 조건 및 현행 처방 일치"
+      ],
+      "status": "hold_unchanged",
+      "approvalEffect": "none"
+    }
+  ],
+  "duplicateCheck": {
+    "mainEvidenceRows": 121,
+    "mainApprovalRows": 33,
+    "method": "main 원장/후보 ID 및 관련 PR 검색, rdrd 독립 브랜치 34·41 본문, Cicago 2 SKU 선행 배치 본문 대조. Cicago 자료는 중복으로 제외, rdrd 36은 기존 ID 89 및 #314 재검수 대상이라 신규 집계 제외. 전체 역사적 브랜치 전수는 미완료."
+  },
+  "otherRoutes": [
+    "세안제 Cicago 2428과 세럼 2356: 기존 20261212-0152 배치에 면세점·SSG 출처 충돌 기록 존재. 신라면세점에도 동일한 다른 처방과 사용법이 확인되어 중복 사실로 제외.",
+    "토너 24, 크림 Bioderma 1271: 기존 공식 고시의 동일 사용법/대상 피부 및 일반 주의 기록 재확인; 비교 제형/대상 피부 신규 적격 근거 미확보.",
+    "미샤 아텔로콜라겐 40ml: 기존 qualification/missha-atelo-observation-20261211-2150 브랜치 및 #822 존재. 해외 다른 처방을 국내로 연결하지 않음."
+  ],
+  "validation": {
+    "nativeEvaluator": "not rerun; git ls-remote DNS failure",
+    "mainAppCI": "https://github.com/woo36511-cpu/derma-match/actions/runs/48993439267",
+    "mainAppCIConclusion": "success",
+    "newEvaluatorFacts": 0,
+    "approvalProposalsCreated": 0
+  },
+  "externalInquirySent": false,
+  "sharedFilesChanged": false
+}
