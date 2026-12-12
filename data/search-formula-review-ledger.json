@@ -31467,7 +31467,30 @@
     },
     "productionDeploymentRequested": false,
     "userRecordsModified": false,
-    "recommendationEligibilityModified": false
+    "recommendationEligibilityModified": false,
+    "mainDeltaVerification": {
+      "baseCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+      "headCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "formulaDataFilesChanged": false,
+      "searchVisibleVerifiedBefore": 450,
+      "searchVisibleVerifiedAfter": 449,
+      "removedFromSearchOnly": [
+        {
+          "id": "lookup:bioderma:1032",
+          "name": "바이오더마 시카비오 클렌징 밤",
+          "scopePr": 871,
+          "formulaRetained": true
+        }
+      ],
+      "formulaIdsRemoved": [],
+      "note": "동일 활성 처방 비교 기준에서 검색 제외 1건. 최신 main에 공식 레코드 및 검수 전성분 보존."
+    },
+    "validation": {
+      "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+      "bridgePipelinePublisherTestsPassed": 32,
+      "formulaContentWrites": 0
+    },
+    "lastObservedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616"
   },
   "mergeCommit": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
