@@ -38,9 +38,9 @@ export function recheckLegacyHolds({listings,formulas,approvals,evidenceById={},
   if(independent.status!=='ready_for_integration'||!eq(independent.draft,draft)){stop('hard_hold',['latest_evaluator_disagrees']);continue;}
   // Retain stable ID, URL, and old audit. Other old claims must not leak into
   // the narrower new profile, so only the newly reviewed draft is active.
-  const profile={id:old.id,...draft,link:old.link,catalogAudit:{...draft.catalogAudit,legacyRecheck:{ruleVersion:'legacy-measurement-hold-recheck-v1',previousAudit:structuredClone(old.catalogAudit),measurementGapsRemainUnmeasured:[...past],previousProfileId:old.id,previousLookupId:id}}};
+  const profile={id:old.id,...draft,link:old.link,catalogAudit:{...draft.catalogAudit,legacyRecheck:{ruleVersion:'legacy-measurement-hold-recheck-v1',previousAudit:JSON.parse(JSON.stringify(old.catalogAudit)),measurementGapsRemainUnmeasured:[...past],previousProfileId:old.id,previousLookupId:id}}};
   if(typeof eligibleCheck!=='function'||!eligibleCheck(profile)){stop('needs_runtime_validation',['runtime_context_and_identity_validation_required'],{formulaHash:hash});continue;}
-  proposed.push({lookupId:id,existingId:old.id,previous:structuredClone(old),profile});
+  proposed.push({lookupId:id,existingId:old.id,previous:JSON.parse(JSON.stringify(old)),profile});
   stop('ready_for_restoration_review',[],{formulaHash:hash,recommendationScope:draft.recommendationScope});
  }
  return {version:'legacy-measurement-hold-recheck-v1',results,proposed,counts:results.reduce((a,r)=>(a[r.status]=(a[r.status]??0)+1,a),{}),approvalEffect:'proposal_only',productionEffect:'none'};

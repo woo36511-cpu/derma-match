@@ -23,3 +23,19 @@ test('real or unknown safety holds, changed identity, conflict, missing safety a
   assert.equal(recheckLegacyHolds(v).proposed.length,0);
  }
 });
+
+// The Node integrator owns the JSON clone/provenance checks; the React test
+// separately exercises the actual runtime eligibility contract.
+test('actual 1391 evidence batch is append-only and replays the native integrator',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {mergeEvidence}=await import('./mergeEvidence.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [base,expansion,retail,sources,formulas,published]=await Promise.all(['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogQualificationEvidence'].map(read));
+ const batch=JSON.parse(await readFile(new URL('./evidence-batches/20261212-bioderma1391-ordinary-recheck.json',import.meta.url),'utf8'));
+ const id='lookup:bioderma:1391',original=structuredClone(published);
+ for(const k of Object.keys(batch[id].facts))delete original[id].facts[k];
+ const merged=mergeEvidence({main:original,batches:[batch],formulas,listings:qualificationListings(base,expansion,retail,sources),fingerprint});
+ assert.deepEqual(merged.evidence,published);
+ assert.deepEqual(merged.addedFacts.map(x=>x.field).sort(),Object.keys(batch[id].facts).sort());
+});

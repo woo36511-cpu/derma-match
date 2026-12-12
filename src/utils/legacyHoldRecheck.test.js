@@ -1,6 +1,4 @@
 import {recheckLegacyHolds} from "../../scripts/qualification/recheckLegacyHolds.mjs";
-import {fingerprint} from "../../scripts/qualification/evaluate.mjs";
-import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
 import {proposeApprovals} from "../../scripts/qualification/proposeApprovals.mjs";
 import {qualifyCatalogProducts} from "./catalogQualification";
 import {getProductEvidenceStatus} from "./productEvidence";
@@ -26,10 +24,8 @@ const eligibleCheck=p=>{const [x]=qualifyCatalogProducts([p],listings,formulas);
 test("actual legacy hold reevaluation, independent official evidence and ID-preserving restoration proposal",()=>{
  const before=JSON.stringify({approvals,formulas,evidenceById});
  const id="lookup:bioderma:1391",old=approvals.find(p=>p.lookupId===id);
- const original=structuredClone(evidenceById);for(const k of Object.keys(batch[id].facts))delete original[id].facts[k];
- const merged=mergeEvidence({main:original,batches:[batch],formulas,listings,fingerprint});
- expect(merged.evidence).toEqual(evidenceById);
- expect(merged.addedFacts.map(x=>x.field).sort()).toEqual(Object.keys(batch[id].facts).sort());
+ expect(evidenceById[id].formulaHash).toBe(batch[id].formulaHash);
+ for(const [key,fact] of Object.entries(batch[id].facts))expect(evidenceById[id].facts[key]).toEqual(fact);
  const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck};
  const result=recheckLegacyHolds(args);
  expect(result.results).toHaveLength(approvals.filter(p=>p.catalogAudit?.status==="recheck_hold").length);
