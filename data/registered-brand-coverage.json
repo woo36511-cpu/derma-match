@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:51:58Z",
+  "updatedAt": "2026-12-12T10:59:24Z",
   "baseCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
   "queue": [
     {
@@ -62704,7 +62704,7 @@
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
     "newlyMerged": 0,
-    "productionVerified": 0,
+    "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 858,
     "newPrHead": "4c966a813d6c287b12b796d704c444dd9ab1583e",
@@ -63980,7 +63980,7 @@
     "recheckedBrands": [],
     "newCandidates": 9,
     "mainSearchRegistered": 0,
-    "productionSearchVerified": 0,
+    "productionSearchVerified": 2,
     "productionNewSearchVerified": 0,
     "pendingValidation": [
       {
@@ -64050,7 +64050,26 @@
     "classificationRegression": {
       "localPassed": 17,
       "source": "src/utils/regulatedSearchScope.test.js",
-      "operatingUiUnchangedSinceLastObservation": true
+      "operatingUiUnchangedSinceLastObservation": true,
+      "checkedAt": "2026-12-12T10:59:24Z",
+      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "deploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
+      "productionQueries": [
+        {
+          "query": "센테카솔",
+          "matchingOintmentCards": 0,
+          "otherResult": "마데카21 테카솔 토너"
+        },
+        {
+          "query": "셀퓨전씨 썬세럼",
+          "matchingSunscreenCards": 2,
+          "matchedIds": [
+            "lookup:cellfusionc:567",
+            "lookup:cellfusionc:636"
+          ],
+          "addToRoutineVisible": true
+        }
+      ]
     }
   },
   "formulaReviewHandoffs": [
