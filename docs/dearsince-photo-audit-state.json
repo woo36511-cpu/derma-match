@@ -13230,5 +13230,104 @@
       "Main prepare/stage blob differs from photo branch; actual production gate not replayed. PR 470 and 834 mergeability API null during read; no merge.",
       "Existing pilot 14 visual matches and 2 unresolved retained; no re-download of verified images. Latest schedule recovery succeeded without dispatch."
     ]
+  },
+  "photoPublicationVerification20261212_12": {
+    "checkedAt": "2026-12-12 12시 KST 회차",
+    "mainObserved": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+    "collectionRun": 48922989594,
+    "checkpointCommit": "e1cc01a5bd9db28b9ac65aca6aa747aa4c9e8a2c",
+    "checkpointBlob": "318a51a63b0138a60535991f64cbfa38f5f24191",
+    "metrics": {
+      "effectiveRows": 8589,
+      "missingImageReference": 4051,
+      "missingWithoutRegisteredSource": 3543,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "checkpointReviewRequired": 379,
+      "technicalHold": 142,
+      "stagedCandidateCount": 410,
+      "approvalCount": 54,
+      "readyCount": 1,
+      "reviewQueueCount": 409,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 372,
+        "unknown": 2407
+      },
+      "mainPhotoMapCount": 508,
+      "pythonTestsPassed": 87,
+      "appTestsPassed": 24,
+      "collectSucceeded": true,
+      "persistSucceeded": true,
+      "publicationPerformed": false,
+      "newDirectVisualReviews": 2,
+      "newDirectImageAccessFailures": 2,
+      "newApprovals": 0
+    },
+    "pilot": {
+      "records": 16,
+      "previousVisualMatches": 14,
+      "unresolved": 2,
+      "mapped": 0
+    },
+    "records": {
+      "listed:d8bc28423211263e7f9c25e8": {
+        "name": "닥터자르트 프리쥬비네이션 퍼밍 바쿠치올 세럼",
+        "volume": "50ml",
+        "sourceType": "retailer_reference_only",
+        "page": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000211403",
+        "officialReference": "https://www.drjart.co.kr/product/28258/127577/moisturisers/-",
+        "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0021/A00000021140308ko.jpg?l=ko",
+        "directImageReviewed": true,
+        "visualEvidence": "Direct original rendered: purple bottle, white cap, Dr.Jart+ Prejuvenation Firming Bakuchiol Serum, 50 mL on bottle. Added Slow Aging and two Hwahae promotional badges; reject for advertising text. Previously logged metadata-only URL now directly examined for first time.",
+        "alternateFailed": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0021/A00000021140302ko.jpg?l=ko",
+        "alternateFailure": "web reader unavailable; no bypass or repeated request",
+        "rightsStatus": "explicit_prior_permission_required_for_this_source",
+        "rightsEvidence": "Reuse existing Olive Young terms v4.1 Art 29(2) evidence, https://www.oliveyoung.co.kr/store/company/terms.do; official Dr.Jart terms restriction recorded in photoReferenceResearch20261208_18.",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find a non-restricted exact 50ml photo without added advertising; do not retry unchanged inaccessible URLs."
+      },
+      "listed:de95998b1b9c9b497ac26de2": {
+        "name": "피지오겔 사이언수티컬즈 데일리뮨 앰플 세럼",
+        "volume": "20ml",
+        "sourceType": "retailer_reference_only",
+        "page": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203125",
+        "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020312502ko.jpg?l=ko",
+        "directImageReviewed": true,
+        "visualEvidence": "Direct image rendered: amber dropper bottle PHYSIOGEL SCIENCEUTICALS DAILIMUNE AMPOULE SERUM; label reads 20 ml / 1.01 fl. oz. The fluid-ounce value corresponds to about 30 ml, so capacity/packaging consistency is unresolved. No person or separately added ad text; do not approve on this basis.",
+        "alternateFailed": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020312503ko.jpg?l=ko",
+        "alternateFailure": "web reader unavailable; no bypass or repeated request",
+        "additionalRetailerPage": "https://funchreward.com/product/피지오겔-사이언수티컬즈-데일리뮨-앰플-세럼-20ml/703/",
+        "additionalRetailerEvidence": "Page text confirms product name and 20ml; image not visually verified or reuse/access established. Official current category shows other capacities; prior 30ml reference must not substitute.",
+        "rightsStatus": "explicit_prior_permission_required_for_this_source",
+        "rightsEvidence": "Reuse existing Olive Young v4.1 Art 29(2) finding; alternative retailer reuse unverified.",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find exact 20ml current packaging with unambiguous label and usable source; no substitution of 30ml."
+      }
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr834Mergeable": true,
+      "pr529Merged": true,
+      "gitDeploymentEnabled": false,
+      "mainPrepareBlob": "ae3f47dbfbfb3a1aebd3d8a7a74ce9b9289f13dd",
+      "branchPrepareBlob": "a7b373ea2186ddc461c518ee6002a229decef466",
+      "productionBrowserVerified": false,
+      "latestScheduledRun": 48763220173,
+      "latestRecoveryDispatch": 48922970621,
+      "notes": "Collection dry-run uses branch tooling over main; one previously ready ID unchanged. Main pipeline replay and actual operation verification not completed; no merge or deployment. Main Chromium download succeeded in latest run; explicit launch smoke test not evidenced in this run."
+    },
+    "duplicateExcluded": [
+      "The Face Shop niacinamide 10% serum and ISOI 40ml ampoule: same source routes already recorded on Dec 9; no new credit."
+    ],
+    "limitations": [
+      "No actual automatic new collection attempts, no new eligible publication or live publication; exact original image hashes not independently computed. Technical observations only, no rights inferred or automated access registration. Existing ID and recommendation logic unchanged.",
+      "Confirmed source gap and schedule delay are pre-existing, not newly resolved; no new user action."
+    ]
   }
 }
