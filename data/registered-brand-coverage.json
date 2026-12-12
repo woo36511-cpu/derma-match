@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T03:42:38.770Z",
+  "updatedAt": "2026-12-12T03:44:30.000Z",
   "baseCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
   "queue": [
     {
@@ -61826,7 +61826,7 @@
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 840,
     "newPrHead": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
-    "newPrStatus": "ci_in_progress",
+    "newPrStatus": "full_regression_in_progress_auxiliary_checks_success",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
     "latestReadyProductionAt": "2026-12-12T00:43:03.669Z",
@@ -63081,7 +63081,8 @@
         "listed:c666de3fba6f58657eb4b90c",
         "listed:3b54f49300a0763953e6a296"
       ]
-    }
+    },
+    "newPrWorkflowRunId": 48926578522
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -63103,31 +63104,66 @@
         "id": "listed:91e639c0b9775b90ef21ebb0",
         "sourcePr": 840,
         "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
-        "status": "ci_in_progress"
+        "status": "full_regression_in_progress",
+        "workflowRunId": 48926578522,
+        "auxiliaryWorkflowRuns": [
+          48926578462,
+          48926578445,
+          48926578507
+        ],
+        "auxiliaryConclusion": "success"
       },
       {
         "id": "listed:c5d97627fe13961b3a293306",
         "sourcePr": 840,
         "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
-        "status": "ci_in_progress"
+        "status": "full_regression_in_progress",
+        "workflowRunId": 48926578522,
+        "auxiliaryWorkflowRuns": [
+          48926578462,
+          48926578445,
+          48926578507
+        ],
+        "auxiliaryConclusion": "success"
       },
       {
         "id": "listed:447a823b1ee67ec9842ce7b5",
         "sourcePr": 840,
         "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
-        "status": "ci_in_progress"
+        "status": "full_regression_in_progress",
+        "workflowRunId": 48926578522,
+        "auxiliaryWorkflowRuns": [
+          48926578462,
+          48926578445,
+          48926578507
+        ],
+        "auxiliaryConclusion": "success"
       },
       {
         "id": "listed:57b816d0c27a5e16df9100fc",
         "sourcePr": 840,
         "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
-        "status": "ci_in_progress"
+        "status": "full_regression_in_progress",
+        "workflowRunId": 48926578522,
+        "auxiliaryWorkflowRuns": [
+          48926578462,
+          48926578445,
+          48926578507
+        ],
+        "auxiliaryConclusion": "success"
       },
       {
         "id": "listed:575684402dd00ec3bf87e3ff",
         "sourcePr": 840,
         "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
-        "status": "ci_in_progress"
+        "status": "full_regression_in_progress",
+        "workflowRunId": 48926578522,
+        "auxiliaryWorkflowRuns": [
+          48926578462,
+          48926578445,
+          48926578507
+        ],
+        "auxiliaryConclusion": "success"
       }
     ],
     "pendingProduction": [
