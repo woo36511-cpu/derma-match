@@ -14783,5 +14783,93 @@
       "Latest successful recovery-dispatched run attempted no new collections: both fresh and retry queues empty. Discovery plan is offline and does not register paths by itself; all 11 require further source confirmation. No duplicate re-collection.",
       "No code, product identity, recommendations, schedule, main merge or separate deployment changed."
     ]
+  },
+  "photoPublicationVerification20261213_08": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 8,
+    "mainObserved": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+    "collection": {
+      "latestCompletedRun": 49031486337,
+      "latestRecoveryRun": 49036593394,
+      "recoveryResult": "Recent or active collection; no recovery needed; no dispatch",
+      "lastScheduledRun": 49018945048,
+      "checkpointSha": "f0c64e0531bbd0dd0ba55eaf8d39c7dbda69bf80",
+      "checkpointIds": 3432,
+      "checkpointUnchangedFromPrior": true,
+      "lastEffectiveRows": 8573,
+      "lastMissingImageReference": 4041,
+      "lastMissingWithoutRegisteredSource": 3533,
+      "lastSourceDiscoveryPlanRows": 11,
+      "lastReusedReviewedCatalogSourceCount": 0,
+      "lastFreshReady": 0,
+      "lastRetryReady": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "newCollectionRunVerified": false
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "priorReadyCount": 2,
+      "priorReviewQueueCount": 417,
+      "twoPriorReadyIdsAbsentFromMainPhotoMap": true,
+      "lastScheduledPublicationRun": 48961406208,
+      "lastPublicationCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
+      "lastPublicationCommitAt": "2026-12-12T10:17:39Z",
+      "scheduleDelay": "No subsequent six-hour publication run found in schedule or workflow_dispatch lists; 12h+ since last observed publication; exact cause unverified. Existing publication owner, not separate photo deployment.",
+      "pr470Mergeable": false,
+      "pr470Merged": false,
+      "pr529Merged": true,
+      "gitAutoDeploymentDisabled": true,
+      "actualSearchAndRecommendationBrowserVerified": false
+    },
+    "records": {
+      "listed:c8b0b4d616a50acd767f55": {
+        "name": "벨플라워 나이아신아마이드 크림 포 블레미쉬 케어",
+        "volume": "30ml",
+        "sourceType": "authorized_overseas_retailer_reference_only",
+        "sourcePage": "https://www.yesstyle.com/en/bellflower-niacinamide-cream-for-blemish-care-30ml/info.html/pid.1100518857",
+        "sourceCatalogId": "1100518857",
+        "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/68/351/XXL_p0147135168.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Linked original rendered in web reader: single white tube with yellow label and cap; NIACINAMIDE CREAM FOR BLEMISH CARE, Bellflower and 30 ml visible; no person, added promotional text or other products. Consistent with previously directly reviewed official SKU 96 image in policy. Retailer describes authorized retailer status and Korean origin; exact GTIN and current domestic packaging revision not established beyond visual comparison.",
+        "rightsPolicyUrl": "https://www.yesstyle.com/terms-of-use/help/section.html/hsi.804",
+        "rightsStatus": "explicit_prior_written_consent_required_for_republication; retailer authorization is not third-party reuse permission",
+        "collectionAccessStatus": "manual public reference only; robots and automated access not verified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Keep as comparison reference only; seek independently permitted asset; do not automatically register domain or reuse restricted image."
+      },
+      "listed:e71ced3242b3c26fb5dab16c": {
+        "name": "듀이트리 더 클린 랩 헬씨 폼",
+        "volume": "150ml",
+        "references": [
+          {
+            "page": "https://www.aritaum.com/shop/pr/productView/P0000000000000056097.do",
+            "sellerProductId": "P0000000000000056097",
+            "identityEvidence": "150ml special edition, sale stopped in retrieved page; current regular packaging equivalence unclear. Existing renewal ambiguity persists.",
+            "rightsPolicyUrl": "https://www.aritaum.com/mobile/order/st/mobile_order_st_step1.do",
+            "rightsStatus": "terms articles 11 and 16 restrict reuse without consent; exact ownership not verified",
+            "directImageReviewed": false,
+            "publicationAllowed": false
+          },
+          {
+            "page": "https://www.powderroom.co.kr/product/46089431",
+            "identityEvidence": "Search index matches brand and name; direct page unavailable in reader; volume, current version and image not verified.",
+            "directImageReviewed": false,
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Find current ordinary product package and permitted image; do not infer same version from product family or use special-edition photo without visual confirmation."
+      }
+    },
+    "newSourcePages": 3,
+    "newDirectVisualReferences": 1,
+    "newDirectVisualApprovals": 0,
+    "newAutomaticCandidates": 0,
+    "newOperationalPublished": 0,
+    "notes": [
+      "Previous source discovery plan remains an offline plan; available official references for investigated brands have existing reuse restrictions or access/identity uncertainty. No automatic authorization inferred. Existing reference TradeKorea P834495 excluded from new counts; terms Article 13 requires prior KITA consent for reuse beyond own use.",
+      "No repeated download of prior verified identical image. No changes to product ID, recommendation logic, code, policy, schedule, main or deployment."
+    ]
   }
 }
