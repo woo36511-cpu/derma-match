@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:11:36.550Z",
-  "baseCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+  "updatedAt": "2026-12-12T06:24:47.533Z",
+  "baseCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아누아",
+  "nextBrandKey": "아렌시아",
   "counts": {
     "queue": 475,
-    "brandsChecked": 264,
-    "brandsFullyCovered": 10,
-    "newCandidates": 16,
-    "pendingPublication": 11
+    "brandsChecked": 265,
+    "brandsFullyCovered": 11,
+    "newCandidates": 18,
+    "pendingPublication": 13
   },
   "brands": {
     "스콧해미쉬": {
@@ -61733,16 +61733,172 @@
         "retail": 25,
         "note": "row counts before cross-catalog deduplication"
       }
+    },
+    "아떼": {
+      "brand": "아떼",
+      "aliases": [
+        "ATHE",
+        "athé"
+      ],
+      "checkedAt": "2026-12-12T06:24:47.533Z",
+      "status": "complete",
+      "sources": [
+        {
+          "scope": "국내 공식몰 전체상품",
+          "url": "https://athebeauty.com/product/list.html?cate_no=24",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "lastPage": 5,
+          "status": "last_page_confirmed",
+          "note": "실제 1~5페이지와 5페이지의 페이지네이션 끝을 확인. 세트·색조·선케어·헤어·소품을 분리하고 스킨케어 목록과 교차 대조."
+        },
+        {
+          "scope": "국내 공식몰 스킨케어",
+          "url": "https://athebeauty.com/product/list.html?cate_no=82",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_confirmed",
+          "note": "세안제·토너·세럼/앰플·크림 단품을 1~2페이지 마지막까지 대조."
+        },
+        {
+          "scope": "아떼 공식판매처 상품 상세",
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4894666884",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "product_detail_confirmed",
+          "note": "공식몰 목록의 신제품 클렌저 상세가 현재 404여서 공식판매처의 상품번호·120ml·얼굴 세안 용도·제품 사진으로 국내 판매 단품을 직접 확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "전체상품·스킨케어 마지막 페이지와 공식판매처 상세를 대조. 멜레이저 나이아신아마이드 클렌징 폼 120ml 1건을 신규 누락으로 확인.",
+        "toner": "바이탈 C 좀 토닝 캡슐 토너 130ml는 기존 검색 ID로 확인.",
+        "serum": "프로그래밍 앰플·비타 EGF 세럼은 기존 ID로 확인. 바이탈 C 좀 토닝 컨센트레이트 20ml 1건을 신규 누락으로 확인.",
+        "moisturizer": "포스트 레이저 리페어 크림 50ml는 기존 검색 ID로 확인."
+      },
+      "candidates": [
+        {
+          "id": "listed:ef970879c55040d5052c6edb",
+          "brand": "아떼",
+          "brandAlias": "ATHE",
+          "name": "아떼 멜레이저 나이아신아마이드 클렌징 폼",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "4894666884",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4894666884",
+          "image": "https://gdimg.gmarket.co.kr/4894666884/still/600?ver=1793580770",
+          "stockStatus": "in_stock",
+          "status": "pr_open_ci_in_progress",
+          "pr": 845,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "listed:55deeb13ce6014c6a5ad3443",
+          "brand": "아떼",
+          "brandAlias": "ATHE",
+          "name": "아떼 바이탈 C 좀 토닝 컨센트레이트",
+          "category": "serum",
+          "volume": "20ml",
+          "sourceProductId": "51",
+          "sourceUrl": "https://athebeauty.com/product/detail.html?cate_no=82&display_group=1&product_no=51",
+          "image": "https://athebeauty.com/web/product/medium/202607/afad1ee0ece6e4b38ec96c9f71ab057f.png",
+          "stockStatus": "temporary_sold_out",
+          "status": "pr_open_ci_in_progress",
+          "pr": 845,
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "excluded": [
+        {
+          "scope": "기획세트·1+1·마스크팩·기기·기기용 젤·색조·헤어·소품",
+          "reason": "본품 중복 또는 기존 제외 범위"
+        },
+        {
+          "scope": "선케어",
+          "reason": "네 제품군 신규 조사보다 후순위"
+        },
+        {
+          "scope": "순수 비타민C 볼 단품·워시오프 라이스 필",
+          "reason": "표준 세럼 또는 일상 세안제 단품 동일성 불충분"
+        }
+      ],
+      "unconfirmed": [],
+      "nextAction": "아렌시아 브랜드의 공식·허용 판매처 전체상품 및 네 제품군 마지막 페이지 대조로 이동.",
+      "existingCatalogMatches": [
+        {
+          "id": "listed:a63623892cf1bdf5888bc479",
+          "name": "[NMN 급속모공앰플] 아떼 포어셀 프로그래밍 앰플  단품/듀오 기획",
+          "category": "serum",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        },
+        {
+          "id": "listed:1eb342c0db0298d3c3f4e355",
+          "name": "[미백&리페어] 아떼 비타 EGF 흔적엔딩 세럼",
+          "category": "serum",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        },
+        {
+          "id": "listed:12576750789b26cd51bc171d",
+          "name": "[미백앰플] 아떼 멜레이저 프로그래밍 앰플 10ml 5+1",
+          "category": "serum",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        },
+        {
+          "id": "listed:5bdca30a3d51cfb71d8c41ec",
+          "name": "[미백잡티앰플] 아떼 멜레이저 프로그래밍 앰플 단품/듀오",
+          "category": "serum",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        },
+        {
+          "id": "listed:b7dba42b2edfc2d31d32e942",
+          "name": "[트러블앰플/피지케어] 아떼 아크네솔 프로그래밍 앰플 단품/듀오기획",
+          "category": "serum",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        },
+        {
+          "id": "listed:66d7113a175bc5c8dde37462",
+          "name": "[장벽개선/쫀쫀크림] 아떼 포스트 레이저 리페어 크림 50ml",
+          "category": "moisturizer",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        },
+        {
+          "id": "listed:4ab5f216a55cfda45c81f988",
+          "name": "아떼 바이탈 씨 좀 토닝 캡슐 토너_130ml 단품/기획",
+          "category": "toner",
+          "sourceProductId": null,
+          "reason": "same current domestic product already searchable"
+        }
+      ],
+      "catalogRowsCompared": {
+        "officialSkinUnique": 8,
+        "retail": 7,
+        "note": "세트·중복 구성과 범위 제외 상품을 제외한 현행 네 제품군 단품 기준"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T05:11:36.550Z",
+    "checkedAt": "2026-12-12T06:24:47.533Z",
     "latestPendingProductionGate": {
-      "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-12T05:11:36.550Z",
-      "latestMain": "9c35babf451b582cb03e56c796bdd34385af7574",
+      "status": "deferred_minimum_six_hour_interval_and_pr_main_ci_in_progress",
+      "checkedAt": "2026-12-12T06:24:47.533Z",
+      "latestMain": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2",
       "latestValidatedMain": "2c29cd91c42a646575bc1538d339c9c702b18214",
-      "mainWorkflowRunId": 48934727038,
+      "mainWorkflowRunId": 48940412314,
       "mainWorkflowStatus": "in_progress",
       "mainWorkflowConclusion": null,
       "productionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
@@ -61762,7 +61918,9 @@
         "listed:5c8b8652f782be4e79ca7ba2",
         "listed:55e8b3b279679f46efbb9d05",
         "listed:6360979ff31a485a3140337c",
-        "listed:3174070f424efd63040c1b09"
+        "listed:3174070f424efd63040c1b09",
+        "listed:ef970879c55040d5052c6edb",
+        "listed:55deeb13ce6014c6a5ad3443"
       ],
       "latestMainWorkflowRunId": 48934727038,
       "latestMainWorkflowStatus": "in_progress",
@@ -61860,14 +62018,14 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
-    "newlyMerged": 3,
+    "mainCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2",
+    "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 841,
-    "newPrHead": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-    "newPrStatus": "merged_main_ci_in_progress",
-    "newlySubmitted": false,
+    "newPr": 845,
+    "newPrHead": "f2583af5a8ff867a8a1a03a9411fb5793dd1cebd",
+    "newPrStatus": "pr_ci_in_progress",
+    "newlySubmitted": true,
     "latestReadyProductionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
     "latestReadyProductionAt": "2026-12-12T00:43:03.669Z",
     "otherPendingPrs": [],
@@ -61894,7 +62052,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 11,
+    "nextProductionPending": 13,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -62726,10 +62884,10 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "minimum_six_hours_since_last_production_request_and_latest_main_ci_in_progress",
+    "pendingReason": "minimum_six_hours_since_last_production_request_and_pr_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 48934727038,
+    "mainWorkflowRunId": 48940412314,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
@@ -62759,7 +62917,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 3,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -63122,7 +63280,7 @@
         "listed:3b54f49300a0763953e6a296"
       ]
     },
-    "newPrWorkflowRunId": 48926578522,
+    "newPrWorkflowRunId": 48941271395,
     "supersededDuplicatePr": {
       "pr": 840,
       "status": "closed_unmerged",
@@ -63130,10 +63288,10 @@
       "closedAt": "2026-12-12T04:40:37Z"
     },
     "newPrWorkflowRunIds": [
-      48932157571,
-      48932157679,
-      48932157647,
-      48932157572
+      48941271395,
+      48941271419,
+      48941271384,
+      48941271365
     ]
   },
   "queueExclusions": {
@@ -63142,34 +63300,25 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "아누아"
+      "아떼"
     ],
     "recheckedBrands": [],
-    "newCandidates": 3,
-    "mainSearchRegistered": 3,
+    "newCandidates": 2,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
     "productionNewSearchVerified": 0,
     "pendingValidation": [
       {
-        "id": "listed:55e8b3b279679f46efbb9d05",
-        "sourcePr": 841,
-        "head": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
-        "status": "merged_main_ci_in_progress"
+        "id": "listed:ef970879c55040d5052c6edb",
+        "sourcePr": 845,
+        "head": "f2583af5a8ff867a8a1a03a9411fb5793dd1cebd",
+        "status": "pr_ci_in_progress"
       },
       {
-        "id": "listed:6360979ff31a485a3140337c",
-        "sourcePr": 841,
-        "head": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
-        "status": "merged_main_ci_in_progress"
-      },
-      {
-        "id": "listed:3174070f424efd63040c1b09",
-        "sourcePr": 841,
-        "head": "9ed0e9023724a16459f79be17ae6cd4f84875ca1",
-        "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
-        "status": "merged_main_ci_in_progress"
+        "id": "listed:55deeb13ce6014c6a5ad3443",
+        "sourcePr": 845,
+        "head": "f2583af5a8ff867a8a1a03a9411fb5793dd1cebd",
+        "status": "pr_ci_in_progress"
       }
     ],
     "pendingProduction": [
@@ -63226,20 +63375,30 @@
         "sourcePr": 841,
         "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
         "status": "main_ci_in_progress_awaiting_production_gate"
+      },
+      {
+        "id": "listed:ef970879c55040d5052c6edb",
+        "sourcePr": 845,
+        "status": "pr_ci_in_progress_not_merged"
+      },
+      {
+        "id": "listed:55deeb13ce6014c6a5ad3443",
+        "sourcePr": 845,
+        "status": "pr_ci_in_progress_not_merged"
       }
     ],
-    "nextBrandKey": "아떼",
+    "nextBrandKey": "아렌시아",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+      "mainCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2",
       "count": 475,
-      "brandsChecked": 264,
+      "brandsChecked": 265,
       "brandsFullyCovered": 11
     },
     "cumulativeProgress": {
-      "checked": 264,
+      "checked": 265,
       "queue": 475,
-      "percent": 55.58
+      "percent": 55.79
     },
     "unconfirmedSources": [
       "씨드비 공식 전체상품 시점별 총량 차이와 올리브영 동적 목록 마지막 페이지"
