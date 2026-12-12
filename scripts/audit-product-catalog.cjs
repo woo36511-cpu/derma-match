@@ -139,6 +139,7 @@ const summary = {
   officialMissingVolume: official.filter(row => row.issues.includes("exact_volume_needs_review")).length,
   officialInvalidSource: official.filter(row => row.issues.includes("official_source_needs_review")).length,
   retailerStatus: countBy(retailer.products ?? [], "status"),
+  cleanserSubtypeAudit: require("./cleanser-daily-audit.cjs").readCleanserAudit(root),
 };
 const { buildCatalogRecheckQueue } = require("./build-catalog-recheck-queue.cjs");
 const { records } = require("../data/catalog-recheck-ledger.json");
