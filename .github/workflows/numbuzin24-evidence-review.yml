@@ -1,0 +1,19 @@
+name: Numbuzin 24 independent evidence review
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/numbuzin24Evidence.test.mjs'
+      - 'scripts/qualification/evidence-batches/20261206-0250-numbuzin24.json'
+      - '.github/workflows/numbuzin24-evidence-review.yml'
+      - 'src/data/**'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/qualification/numbuzin24Evidence.test.mjs
