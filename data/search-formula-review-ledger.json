@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T23:49:39.104Z",
-  "catalogCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+  "updatedAt": "2026-12-12T01:00:09Z",
+  "catalogCommit": "50b498ac83fe00c62e392af5b79299544a42e041",
   "previousVerifiedFormulaRecords": 436,
   "lastCheckedLookupId": "listed:cbdc75a4bd530e98e53f91ec",
   "nextLookupIds": [
@@ -29480,8 +29480,8 @@
       "sourceUrl": "https://www.somebymi.com/product/%EC%95%84%ED%95%98-%EB%B0%94%ED%95%98-%ED%8C%8C%ED%95%98-30-%EB%8D%B0%EC%9D%B4%EC%A6%88-%EB%AF%B8%EB%9D%BC%ED%81%B4-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%8F%BC-100ml/97/category/383/display/1/",
       "market": "KR",
       "checkedAt": "2026-12-11T23:49:39.104Z",
-      "status": "verified_pending_publication",
-      "publication": "pr_837_full_ci_and_read_only_replay_pending",
+      "status": "verified_main",
+      "publication": "merged_full_ci_success_read_only_replay_success_post_merge_regression_in_progress",
       "formulaLookupId": "listed:b22b5c20f383378c41fed991",
       "version": "국내 썸바이미 공식 SKU 97, 100ml 정규품. 공식몰 책임판매업자 페렌벨 고시와 SSG 100ml 상품고시에서 34개 순서 동일.",
       "ingredients": [
@@ -29527,7 +29527,11 @@
         "https://www.ssg.com/item/itemView.ssg?itemId=1000560712072"
       ],
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/837",
-      "prHead": "8684afe70118e2c22fc470e31883c5e32fcd6460"
+      "prHead": "9d7832c88f9576320f9b6a9eeec41765d42295b9",
+      "mergeCommit": "50b498ac83fe00c62e392af5b79299544a42e041",
+      "mergedAt": "2026-12-12T01:00:09Z",
+      "readOnlyReplayRunId": 48908445325,
+      "regressionRunId": 48908445307
     },
     {
       "id": "listed:8e0fa47de98dec14ac6705d6",
@@ -29640,12 +29644,12 @@
     }
   ],
   "counts": {
-    "searchEligible": 8581,
-    "verifiedInMain": 437,
-    "pendingInMain": 8144,
+    "searchEligible": 8583,
+    "verifiedInMain": 438,
+    "pendingInMain": 8145,
     "verifiedLedgerOnly": 5
   },
-  "catalogCountCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+  "catalogCountCommit": "50b498ac83fe00c62e392af5b79299544a42e041",
   "lastBatch": {
     "newVerified": 1,
     "newVerifiedLedgerOnly": 0,
@@ -29672,19 +29676,19 @@
       "prior_declaration_unparseable": 1,
       "rinse_off_category_and_declaration_conflict": 1
     },
-    "remainingPending": 8144,
-    "actualMerge": false,
-    "mergedThisBatch": 0,
-    "bridgeNetIncreaseInMain": 0,
+    "remainingPending": 8145,
+    "actualMerge": true,
+    "mergedThisBatch": 1,
+    "bridgeNetIncreaseInMain": 1,
     "bridgeCandidateIncrease": 1,
-    "publication": "full_ci_and_read_only_replay_pending",
+    "publication": "merged_full_ci_success_read_only_replay_success_post_merge_regression_in_progress",
     "prUrls": [
       "https://github.com/woo36511-cpu/derma-match/pull/837"
     ],
     "failedRunIds": [],
-    "notes": "썸바이미 SKU 97 100ml 순서 포함 전성분 34개 일치. main 대비 PR 읽기 전용 코드 경로에서 기존 활성 항목 제거 0, 정확 ID 연결 +1. 스트라이덱스 90매는 새 출처의 260g/270g·성분 고시 차이로 기존 원장 완료 상태를 재검수 보류로 전환. 맥스플러스 55매 분류는 등록 브랜드 작업 인계."
+    "notes": "썸바이미 SKU 97 100ml 순서 포함 전성분 34개 일치. main 대비 PR 읽기 전용 코드 경로에서 기존 활성 항목 제거 0, 정확 ID 연결 +1. 스트라이덱스 90매는 새 출처의 260g/270g·성분 고시 차이로 기존 원장 완료 상태를 재검수 보류로 전환. 맥스플러스 55매 분류는 등록 브랜드 작업 인계. PR #837을 최신 main 43437cd 기준으로 재조정해 head 9d7832c에서 전체 CI와 읽기 전용 게시 재현을 통과한 뒤 50b498a로 병합. 기존 ID·추천 자격·사용자 기록 변화 없음."
   },
-  "mergeCommit": "226065d976487a05b57f616a9468467b2db85604",
+  "mergeCommit": "50b498ac83fe00c62e392af5b79299544a42e041",
   "countMethod": "main의 동일 SHA 검색 인덱스와 readOfficialFormula 활성 판정 실행. 연결 준비는 listedFormulaBridge 실제 분기 기준이며 검색 검수 완료와 별개.",
   "outOfScopeLookupIds": [
     {
@@ -35082,64 +35086,64 @@
   },
   "pendingPublication": {
     "pr": 837,
-    "status": "full_ci_and_read_only_replay_pending",
-    "head": "8684afe70118e2c22fc470e31883c5e32fcd6460",
-    "baseCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+    "status": "merged_full_ci_success_read_only_replay_success_post_merge_regression_in_progress",
+    "head": "9d7832c88f9576320f9b6a9eeec41765d42295b9",
+    "baseCommit": "43437cdcd9ae86a942a317d7a40b4642c2d506bf",
     "verifiedLookupIds": [
       "listed:b22b5c20f383378c41fed991"
     ],
     "workflowRuns": [
       {
-        "id": 48901093380,
+        "id": 48908445325,
         "name": "Formula publication replay (read only)",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
-        "id": 48901093399,
+        "id": 48908445307,
+        "name": "Product and app regression checks",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48908445257,
         "name": "Basic care approval contract review",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48901093389,
-        "name": "Serial Bioderma evidence verification",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48901093303,
-        "name": "Serial Manyo evidence verification",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48901093315,
-        "name": "Qualification approval proposal",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48901093320,
+        "id": 48908445161,
         "name": "Qualification evidence dry run",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 48901093325,
-        "name": "Product and app regression checks",
-        "status": "in_progress",
-        "conclusion": null
+        "id": 48908445173,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
       },
       {
-        "id": 48901093397,
+        "id": 48908445250,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48908445174,
         "name": "Serial evidence three batches verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48908445177,
+        "name": "Serial Manyo evidence verification",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "readOnlyReplayRunId": 48901093380,
-    "regressionRunId": 48901093325,
+    "readOnlyReplayRunId": 48908445325,
+    "regressionRunId": 48908445307,
     "localReadOnlyComparison": {
       "directListedBefore": 81,
       "directListedAfter": 82,
@@ -35672,7 +35676,22 @@
     "productionDeploymentRequested": false,
     "readOnlyReplayPhase": "passed_full_workflow_pending",
     "readOnlyReplayPhaseRunId": 48901093380,
-    "ciLastCheckedAt": "2026-12-11T23:57:04.277Z"
+    "ciLastCheckedAt": "2026-12-11T23:57:04.277Z",
+    "mergeCommit": "50b498ac83fe00c62e392af5b79299544a42e041",
+    "mergedAt": "2026-12-12T01:00:09Z",
+    "mainWorkflowRunId": 48909807702,
+    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowConclusion": null,
+    "recovery": {
+      "conflictedHead": "8684afe70118e2c22fc470e31883c5e32fcd6460",
+      "rebasedHead": "9d7832c88f9576320f9b6a9eeec41765d42295b9",
+      "reason": "main advanced with search-only PR #836, making the previous PR head non-mergeable",
+      "resolution": "rebased the three formula-only files onto latest main while preserving all active formulas, listed ID, recommendation eligibility and user records",
+      "productIdsBeforeAfter": {
+        "listed:b22b5c20f383378c41fed991": "listed:b22b5c20f383378c41fed991"
+      },
+      "dataLossObserved": false
+    }
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -37502,6 +37521,69 @@
       "readOnlyReplayPhase": "passed_full_workflow_pending",
       "readOnlyReplayPhaseRunId": 48901093380,
       "ciLastCheckedAt": "2026-12-11T23:57:04.277Z"
+    },
+    {
+      "pr": 837,
+      "head": "9d7832c88f9576320f9b6a9eeec41765d42295b9",
+      "mergeCommit": "50b498ac83fe00c62e392af5b79299544a42e041",
+      "mergedAt": "2026-12-12T01:00:09Z",
+      "verifiedLookupIds": [
+        "listed:b22b5c20f383378c41fed991"
+      ],
+      "workflowRuns": [
+        {
+          "id": 48908445325,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445307,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445257,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445161,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445173,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445250,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445174,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48908445177,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "readOnlyReplayRunId": 48908445325,
+      "regressionRunId": 48908445307,
+      "status": "merged_full_ci_success_read_only_replay_success_post_merge_regression_in_progress",
+      "productionDeploymentRequested": false
     }
   ],
   "newSearchIntake": {
