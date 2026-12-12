@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:48:22Z",
-  "baseCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+  "updatedAt": "2026-12-12T17:47:30Z",
+  "baseCommit": "ce593479a884224b69a6a11132b6309298f1e791",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아이디플라코스메틱",
+  "nextBrandKey": "아이레시피",
   "counts": {
     "queue": 475,
-    "brandsChecked": 273,
+    "brandsChecked": 274,
     "brandsFullyCovered": 12,
-    "newCandidates": 67,
-    "pendingPublication": 61
+    "newCandidates": 71,
+    "pendingPublication": 65
   },
   "brands": {
     "스콧해미쉬": {
@@ -63836,66 +63836,194 @@
         }
       ],
       "nextAction": "정규 단품·현행 버전 대조와 브랜드관 실제 끝 확인. 다음 새 브랜드 아이디플라코스메틱"
+    },
+    "아이디플라코스메틱": {
+      "brand": "아이디플라코스메틱",
+      "aliases": [
+        "ID PLACOSMETICS",
+        "ID PLA COSMETICS"
+      ],
+      "checkedAt": "2026-12-12T17:47:30Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "국내 공식몰 전제품·All",
+          "url": "https://idplacosmetics.com/category/all/58/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed_with_count_variance",
+          "note": "공개 전제품 계열 페이지가 시점·경로에 따라 18개와 19개로 표시되어 총량은 완료 수치에 사용하지 않음. 실제 단일 페이지 끝과 네 제품군 유형 목록을 교차 대조."
+        },
+        {
+          "scope": "국내 공식몰 Item",
+          "url": "https://idplacosmetics.com/category/item/59/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "등록 상품 13개 단일 페이지 끝까지 확인."
+        },
+        {
+          "scope": "국내 공식몰 토너/미스트",
+          "url": "https://m.idplacosmetics.com/product/list.html?cate_no=148",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 앰플/에센스",
+          "url": "https://idplacosmetics.com/category/%EC%95%B0%ED%94%8C%EC%97%90%EC%84%BC%EC%8A%A4/149/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 Real After Care",
+          "url": "https://idplacosmetics.com/category/id-real-after-care/69/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "현행 공개 목록 5개 중 마스크 1개를 제외하고 네 제품군 단품 4개를 직접 확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 전체·Item·Real After Care 마지막 페이지를 대조해 클렌징 폼 150ml 1건을 신규 누락으로 확인.",
+        "toner": "공식 토너/미스트와 Real After Care 마지막 페이지를 대조해 미스트 120ml와 버블 글로우 토너 150ml 2건을 신규 누락으로 확인.",
+        "serum": "앰플/에센스 단일 마지막 페이지 4개를 대조. 기존 EXO-V 앰플 검색 기록을 유지하고 롤러 세트·립 핏러는 신규 단품에서 제외.",
+        "moisturizer": "공식 Item·Real After Care 마지막 페이지를 대조해 크림 50ml 1건을 신규 누락으로 확인하고 기존 EXO-V 크림을 유지."
+      },
+      "candidates": [
+        {
+          "id": "listed:f492f5029a4c458f6c4fc263",
+          "brand": "아이디플라코스메틱",
+          "brandAlias": "ID PLACOSMETICS",
+          "name": "아이디 리얼 애프터 케어 미스트",
+          "category": "toner",
+          "volume": "120ml",
+          "sourceProductId": "613",
+          "sourceUrl": "https://idplacosmetics.com/product/%EB%A6%AC%EC%96%BC-%EC%95%A0%ED%94%84%ED%84%B0-%EC%BC%80%EC%96%B4-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/613/category/59/display/1/",
+          "image": "https://idplacosmetics.com/web/product/big/202410/99295c4672789e4162a1f4c04390aa79.jpg",
+          "stockStatus": "temporary_sold_out",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 873,
+          "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "id": "listed:002812925f7f8f7d63340baf",
+          "brand": "아이디플라코스메틱",
+          "brandAlias": "ID PLACOSMETICS",
+          "name": "아이디 리얼애프터케어 버블 글로우 토너",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "702",
+          "sourceUrl": "https://idplacosmetics.com/product/%EC%95%84%EC%9D%B4%EB%94%94-%EB%A6%AC%EC%96%BC%EC%95%A0%ED%94%84%ED%84%B0%EC%BC%80%EC%96%B4-%EB%B2%84%EB%B8%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%86%A0%EB%84%88-150ml/702/category/59/display/1/",
+          "image": "https://idplacosmetics.com/web/product/big/202606/daaf2ce217a3e9685ec454e6cee66c0a.jpg",
+          "stockStatus": "temporary_sold_out",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 873,
+          "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "id": "listed:9f4a7d13772ff1f1849b367a",
+          "brand": "아이디플라코스메틱",
+          "brandAlias": "ID PLACOSMETICS",
+          "name": "아이디 리얼애프터케어 클렌징 폼",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "697",
+          "sourceUrl": "https://idplacosmetics.com/product/%EC%95%84%EC%9D%B4%EB%94%94-%EB%A6%AC%EC%96%BC%EC%95%A0%ED%94%84%ED%84%B0%EC%BC%80%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/697/category/59/display/1/",
+          "image": "https://idplacosmetics.com/web/product/big/202505/1be7e6899775071ccb28f5c2bf4411a5.jpg",
+          "stockStatus": "temporary_sold_out",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 873,
+          "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "id": "listed:43c11e756525920d34d7a3d4",
+          "brand": "아이디플라코스메틱",
+          "brandAlias": "ID PLACOSMETICS",
+          "name": "아이디 리얼애프터케어 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "673",
+          "sourceUrl": "https://idplacosmetics.com/product/%EC%95%84%EC%9D%B4%EB%94%94-%EB%A6%AC%EC%96%BC%EC%95%A0%ED%94%84%ED%84%B0%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/673/category/59/display/1/",
+          "image": "https://idplacosmetics.com/web/product/big/202502/e68d21602eddc33630722f1b3f048485.jpg",
+          "stockStatus": "temporary_sold_out",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 873,
+          "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "excluded": [
+        {
+          "scope": "마스크·패치·밴드·세트·립 핏러·메이크업·바디",
+          "reason": "기존 제외 범위 또는 본품 단독 제품 아님"
+        },
+        {
+          "scope": "선케어",
+          "reason": "네 제품군 신규 조사보다 후순위"
+        }
+      ],
+      "unconfirmed": [
+        {
+          "scope": "공식 전체상품 총량",
+          "reason": "동시에 공개된 All·전제품·Item 경로가 18·19·13개로 달라 총량 자체는 전수 완료 근거로 사용하지 않음. 네 제품군 유형별 마지막 페이지는 확인됨."
+        }
+      ],
+      "nextAction": "아이레시피 공식·허용 판매처의 전체상품과 세안제·토너·세럼·크림 마지막 페이지 대조로 이동.",
+      "catalogRowsCompared": {
+        "officialPublicTotals": [
+          13,
+          18,
+          19
+        ],
+        "existingSearchMatches": 3,
+        "newSearchCandidates": 4,
+        "note": "서로 다른 공개 전체상품 경로의 시점별 총량은 후보 수나 완료 수치로 합산하지 않음."
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T15:48:22Z",
+    "checkedAt": "2026-12-12T17:47:30Z",
     "latestPendingProductionGate": {
-      "status": "ready_with_newer_search_merge_waiting_for_next_slot",
-      "checkedAt": "2026-12-12T15:48:22Z",
-      "latestMain": "5d4710fcee51d8b69aee72311a855e4bb5134819",
-      "latestValidatedMain": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
-      "mainWorkflowRunId": 48989653132,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "status": "awaiting_current_main_ci_and_next_production_slot",
+      "checkedAt": "2026-12-12T17:47:30Z",
+      "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
+      "latestValidatedMain": "9a8e8496c0b750d797b79eaaa8171655382f44c7",
+      "mainWorkflowRunId": 49005714688,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
       "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
       "latestRequestCreatedAt": "2026-12-12T15:45:20.658Z",
-      "latestReadyAt": "2026-12-12T15:45:57.016Z",
       "slotStartedAt": "2026-12-12T13:15:00.000Z",
       "nextEligibleAt": "2026-12-12T21:45:20.658Z",
-      "requestCreatedThisRound": true,
-      "sourcePr": 870,
-      "sourcePrHead": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
+      "requestCreatedThisRound": false,
+      "sourcePr": 873,
+      "sourcePrHead": "6ba46b8c76e0a4ce9436cda8b914d03d3cc3cc62",
       "pendingSearchLookupIds": [
         "listed:db7081701ab22d6eca8db8c5",
         "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81"
+        "listed:dcdec319dc587b050b461a81",
+        "listed:f492f5029a4c458f6c4fc263",
+        "listed:002812925f7f8f7d63340baf",
+        "listed:9f4a7d13772ff1f1849b367a",
+        "listed:43c11e756525920d34d7a3d4"
       ],
-      "previousDeploymentUiSamplesStillUnverified": [
-        "listed:e29d00addafadadedcbfcde1",
-        "listed:007484994c7226d4d52a1fb0",
-        "listed:850e1d999d78729c82980fdc",
-        "listed:f30333c8d1d41d8e0f2c8008",
-        "listed:b22ef458bf47cd640cd2821a",
-        "listed:8cb8513d372d97fe048a4d99",
-        "listed:a09e67190652c8efab5833b7",
-        "listed:6d8a525fed0968f759a04ed3",
-        "listed:f2fc8c97cd861259235d4aeb",
-        "listed:879293810ccbb3dae7089bd4",
-        "listed:35fcfc0b62cb8e65cbabddb5",
-        "listed:5946e5fedf8fa323239d16e0",
-        "listed:3b162a0dd23d83ad0653cc58",
-        "listed:3daad8e9da7b1ce47d5e1026",
-        "listed:57c16a59f0e66b3ebbe216ea",
-        "listed:364d4e1ad9606e5679b09863",
-        "listed:67207bae3c7f4e5886ceb4a8",
-        "listed:93d32d80495cd89cb04f4005",
-        "listed:a0d1cc5c980a352c5af5c344",
-        "listed:770acc5977d3969eab1f6e7c",
-        "listed:0af2e3444eb77e1d84bbb561",
-        "listed:92244015fb963d7d7e9675d5",
-        "listed:3c4af0020adc10f5f2747b7f",
-        "listed:07822f866ecd9eefaba8dfb6",
-        "listed:ecb51e4ffc26504c64fb0b8d",
-        "listed:1d3c23a38861c3767aa97fa2",
-        "listed:e01d85994a14a6006c5b7496",
-        "listed:bd9f7ed77d92959182ad41e3",
-        "listed:d46ef7a644b5daeba85056c9",
-        "listed:e8a797f2a269db78c770e1e3",
-        "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1"
-      ]
+      "note": "현재 22:15 KST 구간에는 00:45 KST 운영 요청이 이미 있었고 최소 6시간 간격도 충족 전이라 새 Create Deployment를 호출하지 않음."
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -64074,7 +64202,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
     "aliasCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
-    "aliasCheckedAt": "2026-12-12T09:59:02.558Z",
+    "aliasCheckedAt": "2026-12-12T17:47:30Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -65240,102 +65368,90 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-12T15:48:22Z",
+    "checkedAt": "2026-12-12T17:47:30Z",
     "checkedBrands": [
-      "아이디얼포맨"
+      "아이디플라코스메틱"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
+    "recheckedBrands": [],
     "newCandidates": [
-      "listed:db7081701ab22d6eca8db8c5",
-      "listed:b4afdc5e19a85fa944e655a7",
-      "listed:dcdec319dc587b050b461a81"
+      "listed:f492f5029a4c458f6c4fc263",
+      "listed:002812925f7f8f7d63340baf",
+      "listed:9f4a7d13772ff1f1849b367a",
+      "listed:43c11e756525920d34d7a3d4"
     ],
-    "newCandidateProductLines": 3,
+    "newCandidateProductLines": 4,
     "mainSearchRegistered": [
-      "listed:db7081701ab22d6eca8db8c5",
-      "listed:b4afdc5e19a85fa944e655a7",
-      "listed:dcdec319dc587b050b461a81"
+      "listed:f492f5029a4c458f6c4fc263",
+      "listed:002812925f7f8f7d63340baf",
+      "listed:9f4a7d13772ff1f1849b367a",
+      "listed:43c11e756525920d34d7a3d4"
     ],
-    "productionSearchVerified": [
-      "listed:8b53a9afe99832d483f4ee81",
-      "listed:a44014cb994fe52571fc8b96"
-    ],
-    "productionNewSearchVerified": [
-      "listed:8b53a9afe99832d483f4ee81"
-    ],
-    "productionReferenceSamples": [
-      {
-        "id": "listed:8b53a9afe99832d483f4ee81",
-        "name": "아비브 하이드레이션 겔 워터 튜브",
-        "volume": "75ml",
-        "observed": "로션·크림, 검색 1개, 판매 목록 확인 · 전성분 검수 전, 공식 SKU 17 링크, 루틴 담기 버튼"
-      },
-      {
-        "id": "listed:a44014cb994fe52571fc8b96",
-        "name": "아로마티카 바이탈라이징 로즈마리 포어 클리어링 폼",
-        "volume": "150ml",
-        "observed": "세안제·클렌징, 국내 전성분 확인됨, 공식 SKU 2212 링크"
-      }
-    ],
+    "productionSearchVerified": [],
+    "productionNewSearchVerified": [],
     "pendingProduction": [
       {
-        "id": "listed:db7081701ab22d6eca8db8c5",
-        "sourcePr": 870,
-        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
-        "status": "awaiting_next_production_gate"
+        "id": "listed:f492f5029a4c458f6c4fc263",
+        "sourcePr": 873,
+        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+        "status": "main_ci_in_progress_and_next_slot_wait"
       },
       {
-        "id": "listed:b4afdc5e19a85fa944e655a7",
-        "sourcePr": 870,
-        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
-        "status": "awaiting_next_production_gate"
+        "id": "listed:002812925f7f8f7d63340baf",
+        "sourcePr": 873,
+        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+        "status": "main_ci_in_progress_and_next_slot_wait"
       },
       {
-        "id": "listed:dcdec319dc587b050b461a81",
-        "sourcePr": 870,
-        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
-        "status": "awaiting_next_production_gate"
+        "id": "listed:9f4a7d13772ff1f1849b367a",
+        "sourcePr": 873,
+        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+        "status": "main_ci_in_progress_and_next_slot_wait"
+      },
+      {
+        "id": "listed:43c11e756525920d34d7a3d4",
+        "sourcePr": 873,
+        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+        "status": "main_ci_in_progress_and_next_slot_wait"
       }
     ],
-    "nextBrandKey": "아이디플라코스메틱",
+    "nextBrandKey": "아이레시피",
     "blockedSources": [],
     "unconfirmedSources": [
-      "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001643",
-      "비오투름의 독립 국내 판매처 브랜드관 전체"
+      "아이디플라코스메틱 공개 전체상품 경로별 총량 13·18·19개 불일치(네 제품군 유형별 마지막 페이지는 확인)"
     ],
     "queueValidation": {
-      "latestMain": "5d4710fcee51d8b69aee72311a855e4bb5134819",
-      "checkedRowCount": 4264
+      "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
+      "checkedRowCount": null,
+      "note": "PR #873 검색 등록 후 main 전체 행수는 최신 push CI 완료 후 다음 회차에 확정"
     },
     "cumulativeProgress": {
-      "checked": 273,
+      "checked": 274,
       "queue": 475,
-      "percent": 57.47,
+      "percent": 57.68,
       "fullyCovered": 12
     },
     "searchPrs": [
       {
-        "pr": 870,
-        "head": "9fd2d5993e62e228e6574385ae55ad6efde653e1",
-        "status": "merged",
-        "mainCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+        "pr": 873,
+        "head": "6ba46b8c76e0a4ce9436cda8b914d03d3cc3cc62",
+        "status": "merged_main_ci_in_progress",
+        "mainCommit": "ce593479a884224b69a6a11132b6309298f1e791",
         "workflowRuns": [
-          48987142478,
-          48987142454,
-          48987142452,
-          48987142520
+          48999179041,
+          48999179105,
+          48999179048,
+          48999179094
         ],
         "lookupIds": [
-          "listed:db7081701ab22d6eca8db8c5",
-          "listed:b4afdc5e19a85fa944e655a7",
-          "listed:dcdec319dc587b050b461a81"
+          "listed:f492f5029a4c458f6c4fc263",
+          "listed:002812925f7f8f7d63340baf",
+          "listed:9f4a7d13772ff1f1849b367a",
+          "listed:43c11e756525920d34d7a3d4"
         ]
       }
     ],
-    "previousCheckpoint": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
-    "latestObservedMain": "5d4710fcee51d8b69aee72311a855e4bb5134819"
+    "previousCheckpoint": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+    "latestObservedMain": "ce593479a884224b69a6a11132b6309298f1e791"
   },
   "formulaReviewHandoffs": [
     {
