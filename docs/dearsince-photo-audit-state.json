@@ -14683,5 +14683,105 @@
       "PR #529 already merged; main schedule and actual scheduled execution confirmed. PR #846 already merged; PR #470 open and nonmergeable. No merge, deployment, code, product identity, recommendation or schedule changes.",
       "No collection active before write. Latest source reuse still zero; 11 offline discovery rows have no actionable approved source."
     ]
+  },
+  "photoPublicationVerification20261213_07": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 7,
+    "mainObserved": "3436c0c4a9b020edadce545d7aae8a0032b7e13d",
+    "collection": {
+      "latestCompletedRun": 49031486337,
+      "event": "workflow_dispatch",
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "8a0a210f12e24840c5574fb3039c9321bf9a9737",
+      "checkpointSha": "f0c64e0531bbd0dd0ba55eaf8d39c7dbda69bf80",
+      "checkpointIds": 3432,
+      "previousCheckpointIds": 3414,
+      "missingPreviousIds": 0,
+      "checkpointCurrentIds": 3381,
+      "effectiveRows": 8573,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingHealthy": 491,
+      "existingUnknown": 2447,
+      "approvalCount": 63,
+      "publicationReadyCount": 2,
+      "publicationReviewQueueCount": 417,
+      "pythonTests": 89,
+      "appTests": 24,
+      "chromiumLaunchVerified": true,
+      "lastScheduledRun": 49018945048
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "gitAutoDeploymentDisabled": true,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "productionMapCount": "not reverified this run; prior 516",
+      "actualSearchAndRecommendationBrowserVerified": false,
+      "mainMappingsAddedByThisRun": 0,
+      "operationalPublishedByThisRun": 0
+    },
+    "pilot": {
+      "total": 16,
+      "priorVisualMatchRecords": 14,
+      "unresolved": 2,
+      "mainOfficialPhotoMapMatches": 0
+    },
+    "records": {
+      "listed:cfcbb74bd13c2020de4e5194": {
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "sourceType": "domestic_retailer_reference_only",
+        "references": [
+          {
+            "page": "https://www.11st.co.kr/products/9362792505",
+            "sellerProductId": "9362792505",
+            "image": "https://cdn.011st.com/11dims/resize/1000x1000/quality/75/11src/product/9362792505/B.webp?497253355=",
+            "directImageReviewed": true,
+            "visualEvidence": "Linked enlarged image actually rendered; white tube with 1025/독도 클렌저 and island motif, promotional large-size sticker and cartoon character beside tube. Exact volume print not visible. Not approved for publication; visual comparison only.",
+            "sha256": null,
+            "publicationAllowed": false
+          },
+          {
+            "page": "https://www.11st.co.kr/products/3017081205",
+            "sellerProductId": "3017081205",
+            "identityEvidence": "Product page title 250ml large size; older page, no current package or actual image confirmed.",
+            "directImageReviewed": false,
+            "publicationAllowed": false
+          }
+        ],
+        "rightsPolicyUrl": "https://www.11st.co.kr/annc/AnncMainPreview.tmall?anncCd=01&method=getProvision",
+        "rightsStatus": "Article 17(7) makes unauthorized reuse the user's responsibility; no permission or qualifying affiliation established, not a verified reuse basis. Seller terms article 6(3) describes platform-controlled distribution, not general third-party grant.",
+        "robotsStatus": "reader unavailable; no automated route authorized",
+        "nextAction": "Preserve prior pilot evidence; seek exact 250ml package without additional promotion from a permitted source; do not repeat rejected URL."
+      },
+      "listed:4ec8185f4e88bfc343c8adaf": {
+        "name": "랑벨 밀크씨슬 포어 캡슐 앰플",
+        "volume": "30ml",
+        "duplicateSource": "https://zigzag.kr/catalog/products/162071758",
+        "status": "previously recorded; not counted as new",
+        "certificationReference": "https://vegankorea.imweb.me/production/?bmode=view&idx=17592483",
+        "certificationReferenceStatus": "Previously recorded source now shows hosting expired in direct open; no new image or permission."
+      }
+    },
+    "newSourcePages": 2,
+    "newDirectVisualRejections": 1,
+    "newAutomaticCandidates": 0,
+    "newDirectVisualApprovals": 0,
+    "notes": [
+      "Latest successful recovery-dispatched run attempted no new collections: both fresh and retry queues empty. Discovery plan is offline and does not register paths by itself; all 11 require further source confirmation. No duplicate re-collection.",
+      "No code, product identity, recommendations, schedule, main merge or separate deployment changed."
+    ]
   }
 }
