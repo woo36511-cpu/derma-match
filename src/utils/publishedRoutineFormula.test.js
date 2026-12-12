@@ -1032,3 +1032,15 @@ test("the Athe Vital C concentrate publishes the ordered Korean 20ml formula for
   expect(products.some(candidate => candidate.id === id)).toBe(false);
   expect(getRankedProductCandidates("serum", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:aromatica:1146", 6],
+  ["lookup:aromatica:1305", 13],
+  ["lookup:aromatica:1954", 41],
+])("keeps the restored Korean Aromatica formula active for %s", (id, count) => {
+  expect(Object.hasOwn(publishedFormulas, id)).toBe(true);
+  const product = getRoutineLookupProduct(id);
+  const saved = publishedFormulas[id];
+  expect(readOfficialFormula(null, product, Date.parse(saved.checkedAt))).toBe(saved);
+  expect(saved.ingredients).toHaveLength(count);
+});
