@@ -765,7 +765,7 @@ verifiedFixtureEach([
   ["lookup:avca:244", "serum", "100ml", 39, "포타슘하이알루로네이트"],
   ["lookup:avca:245", "serum", "100ml", 22, "레티놀"],
   ["lookup:avca:246", "serum", "100ml", 41, "에스에이치-폴리펩타이드-3"],
-  ["lookup:avca:254", "moisturizer", "100ml", 48, "하이드록시시트로넬알"],
+  ["lookup:avca:254", "moisturizer", "100ml", 49, "하이드록시시트로넬알"],
   ["lookup:avca:257", "toner", "1000ml", 30, "캐모마일꽃추출물"],
   ["lookup:avca:258", "serum", "100ml", 24, "바이오플라보노이드"],
   ["lookup:avca:260", "serum", "8g", 32, "리모넨"],
@@ -977,4 +977,21 @@ test.each([
   expect(formula.ingredients.at(-1)).toBe(last);
   expect(readOfficialFormula(null, { ...product, volume: "999ml" }, checkedAt)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+
+test("the AVCA 254 domestic disclosure preserves separate ingredient boundaries", () => {
+  const id = "lookup:avca:254";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  expect(product).toMatchObject({ id, category: "moisturizer", volume: "100ml" });
+  expect(searchRoutineProducts(product.name, 12, false, ["moisturizer"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toBe(formula);
+  expect(formula.ingredients).toHaveLength(49);
+  expect(formula.ingredients).toEqual(expect.arrayContaining([
+    "카프릴릭/카프릭트라이글리세라이드",
+    "1,2-헥산다이올",
+  ]));
+  expect(formula.ingredients).not.toContain("카프릴릭/카프릭트라이글리세라이드,1,2-헥산다이올");
+  expect(getRankedProductCandidates("cream", 5).some(candidate => candidate.id === id)).toBe(false);
 });
