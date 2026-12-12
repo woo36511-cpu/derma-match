@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:59:02.558Z",
-  "baseCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+  "updatedAt": "2026-12-12T10:48:44Z",
+  "baseCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아로마티카",
+  "nextBrandKey": "아로셀",
   "counts": {
     "queue": 475,
-    "brandsChecked": 266,
+    "brandsChecked": 267,
     "brandsFullyCovered": 12,
-    "newCandidates": 37,
-    "pendingPublication": 32
+    "newCandidates": 45,
+    "pendingPublication": 40
   },
   "brands": {
     "스콧해미쉬": {
@@ -62317,14 +62317,234 @@
         "mainRegisteredThisBatch": 4,
         "note": "올리브영 기획·중복 용량 구성은 별도 신규 제품으로 부풀리지 않음"
       }
+    },
+    "아로마티카": {
+      "brand": "아로마티카",
+      "aliases": [
+        "AROMATICA",
+        "Aromatica"
+      ],
+      "checkedAt": "2026-12-12T10:48:44Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "공식몰 전제품",
+          "url": "https://aromatica.co/product/list.html?cate_no=1257",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "status": "last_page_observed"
+        },
+        {
+          "scope": "공식몰 클렌저",
+          "url": "https://aromatica.co/product/list.html?cate_no=862",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_observed"
+        },
+        {
+          "scope": "공식몰 토너",
+          "url": "https://aromatica.co/product/list.html?cate_no=863",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_observed"
+        },
+        {
+          "scope": "공식몰 에센스·세럼",
+          "url": "https://aromatica.co/product/list.html?cate_no=864",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_observed"
+        },
+        {
+          "scope": "공식몰 로션·크림",
+          "url": "https://aromatica.co/product/list.html?cate_no=865",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_observed"
+        }
+      ],
+      "categories": {
+        "cleanser": "대조한 후보 3건. 기존 티트리 클레이 마스크 클렌저와 글로우 비타 오일 인 젤 등은 유지.",
+        "toner": "공식 분류의 티트리 클래리파잉 토너 단품은 기존 lookup:aromatica:2420. 세트·미니 구성 제외.",
+        "serum": "공식 상세 대조 후보 3건. 듀얼 리프트 에센스는 목록에서 확인했으나 단품 상세 확인 남음.",
+        "moisturizer": "공식 상세 대조 후보 2건. 알로에 아쿠아, 로즈마리 탄력, 굿나잇 크림은 기존 검색."
+      },
+      "candidates": [
+        {
+          "id": "listed:a44014cb994fe52571fc8b96",
+          "name": "아로마티카 바이탈라이징 로즈마리 포어 클리어링 폼",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "2212",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2212",
+          "image": "https://aromatica.co/web/product/big/202606/2a0e599fcade91f203aef1bc0c6be6c9.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2212",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 858
+        },
+        {
+          "id": "listed:a09e67190652c8efab5833b7",
+          "name": "아로마티카 프랑킨센스 유스 리뉴얼 세럼",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "2477",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2477",
+          "image": "https://aromatica.co/web/product/big/202606/bd44d4938494dd33b0bcc5535185abd3.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2477",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 858
+        },
+        {
+          "id": "listed:6d8a525fed0968f759a04ed3",
+          "name": "아로마티카 슈퍼 티트리 수딩 젤크림",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "2419",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2419",
+          "image": "https://aromatica.co/web/product/big/202606/8ce3bd032c42c9437ed026d170517ad4.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2419",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 858
+        },
+        {
+          "id": "listed:ecb51e4ffc26504c64fb0b8d",
+          "name": "아로마티카 프랑킨센스 유스 리뉴얼 크림",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "2476",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2476",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2476",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "official_identity_confirmed_awaiting_photo_and_registration"
+        },
+        {
+          "id": "listed:1d3c23a38861c3767aa97fa2",
+          "name": "아로마티카 바이탈라이징 로즈마리 포어 클렌징 오일",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "2160",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2160",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2160",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "official_identity_confirmed_awaiting_photo_and_registration"
+        },
+        {
+          "id": "listed:e01d85994a14a6006c5b7496",
+          "name": "아로마티카 바이탈라이징 로즈마리 탄력 앰플",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "2148",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2148",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2148",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "official_identity_confirmed_awaiting_photo_and_registration"
+        },
+        {
+          "id": "listed:bd9f7ed77d92959182ad41e3",
+          "name": "아로마티카 글로우 비타 파우더 워시 오렌지&네롤리",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "cleanser",
+          "volume": "60g",
+          "sourceProductId": "2371",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2371",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2371",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "official_identity_confirmed_awaiting_photo_and_registration"
+        },
+        {
+          "id": "listed:d46ef7a644b5daeba85056c9",
+          "name": "아로마티카 바이탈라이징 로즈마리 3X 에센스",
+          "brand": "아로마티카",
+          "brandAlias": "AROMATICA",
+          "category": "serum",
+          "volume": "100ml",
+          "sourceProductId": "2801",
+          "listingUrl": "https://aromatica.co/product/detail.html?product_no=2801",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2801",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "current_domestic_listing",
+          "discontinuedStatus": "not_confirmed",
+          "status": "official_identity_confirmed_awaiting_photo_and_registration",
+          "note": "별도 3X 상품으로 확인. 기존 100ml 컨센트레이티드 에센스와 이름·상세 차이가 있으며 처방 동일성 미확인."
+        }
+      ],
+      "unconfirmed": [
+        {
+          "name": "듀얼 리프트 에센스 100ml",
+          "reason": "전제품 3페이지와 세럼 목록에서 발견. 국내 단품 상세의 고정 제품번호와 사진 확인 대기."
+        },
+        {
+          "name": "공식 전체 페이지 및 독립 판매처 대조 잔여",
+          "reason": "전제품 1~3과 네 분류의 끝을 열었으나 전체 상품번호 추출과 허용 판매처 전체 대조는 미완료."
+        }
+      ],
+      "nextAction": "남은 후보 사진 및 공식 단품 상세 확인. 별도 허용 판매처 브랜드 목록 대조를 재검토 목록에 유지하고 아로셀로 이동."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T09:59:02.558Z",
+    "checkedAt": "2026-12-12T10:48:44Z",
     "latestPendingProductionGate": {
-      "status": "awaiting_next_six_hour_window_and_exact_main_validation",
-      "checkedAt": "2026-12-12T09:59:02.558Z",
-      "latestMain": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+      "status": "deferred_same_window_and_minimum_six_hours",
+      "checkedAt": "2026-12-12T10:48:44Z",
+      "latestMain": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
       "latestValidatedMain": "f0332e328a8776108ee946e9924af0a88f898015",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_observed_after_merge",
@@ -62421,12 +62641,12 @@
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-    "newlyMerged": 4,
-    "productionVerified": 2,
+    "newlyMerged": 0,
+    "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 856,
-    "newPrHead": "b9e757437df1efc101aa403d10e0b9c77337aa85",
-    "newPrStatus": "merged_pr_full_ci_success_awaiting_main_validation_and_next_production_gate",
+    "newPr": 858,
+    "newPrHead": "4c966a813d6c287b12b796d704c444dd9ab1583e",
+    "newPrStatus": "pr_ci_pending",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
     "latestReadyProductionAt": "2026-12-12T09:39:03.050Z",
@@ -63693,41 +63913,31 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "아렌시아"
+      "아로마티카"
     ],
     "recheckedBrands": [],
-    "newCandidates": 19,
-    "mainSearchRegistered": 4,
-    "productionSearchVerified": 2,
+    "newCandidates": 8,
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 0,
     "productionNewSearchVerified": 0,
     "pendingValidation": [
       {
-        "id": "listed:f2fc8c97cd861259235d4aeb",
-        "sourcePr": 856,
-        "head": "b9e757437df1efc101aa403d10e0b9c77337aa85",
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "pr_full_ci_success_merged_main_push_ci_not_observed"
+        "id": "listed:a44014cb994fe52571fc8b96",
+        "sourcePr": 858,
+        "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
+        "status": "pr_ci_pending"
       },
       {
-        "id": "listed:879293810ccbb3dae7089bd4",
-        "sourcePr": 856,
-        "head": "b9e757437df1efc101aa403d10e0b9c77337aa85",
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "pr_full_ci_success_merged_main_push_ci_not_observed"
+        "id": "listed:a09e67190652c8efab5833b7",
+        "sourcePr": 858,
+        "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
+        "status": "pr_ci_pending"
       },
       {
-        "id": "listed:35fcfc0b62cb8e65cbabddb5",
-        "sourcePr": 856,
-        "head": "b9e757437df1efc101aa403d10e0b9c77337aa85",
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "pr_full_ci_success_merged_main_push_ci_not_observed"
-      },
-      {
-        "id": "listed:5946e5fedf8fa323239d16e0",
-        "sourcePr": 856,
-        "head": "b9e757437df1efc101aa403d10e0b9c77337aa85",
-        "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-        "status": "pr_full_ci_success_merged_main_push_ci_not_observed"
+        "id": "listed:6d8a525fed0968f759a04ed3",
+        "sourcePr": 858,
+        "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
+        "status": "pr_ci_pending"
       }
     ],
     "pendingProduction": [
@@ -63756,22 +63966,21 @@
         "status": "awaiting_next_production_gate"
       }
     ],
-    "nextBrandKey": "아로마티카",
+    "nextBrandKey": "아로셀",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+      "mainCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
       "count": 475,
-      "brandsChecked": 266,
+      "brandsChecked": 267,
       "brandsFullyCovered": 12
     },
     "cumulativeProgress": {
-      "checked": 266,
+      "checked": 267,
       "queue": 475,
-      "percent": 56
+      "percent": 56.21
     },
     "unconfirmedSources": [
-      "PDRN 딥 워터 써지 세럼의 30ml·50g 옵션 동일 처방 여부",
-      "레드 스무디 로션 5 정확한 용량"
+      "아로마티카 허용 판매처 전체 범위 및 공식 전제품 목록 잔여 상품 확인"
     ]
   },
   "formulaReviewHandoffs": [
@@ -63817,6 +64026,20 @@
         "https://www.theskinfood.com/shop/shopdetail.html?GfDT=bmx4W11F&branduid=1796&current_category=036001&mcode=001&scode=008&search=&sort=regdate&type=Y&xcode=036"
       ],
       "reviewLedger": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/search-formula-review/data/search-formula-review-ledger.json"
+    },
+    {
+      "id": "listed:a44014cb994fe52571fc8b96",
+      "brand": "아로마티카",
+      "sourceProductId": "2212",
+      "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2212",
+      "volume": "150ml",
+      "observedAt": "2026-12-12T10:48:44Z",
+      "sourcePr": 858,
+      "status": "awaiting_search_merge",
+      "observation": "공식 동일 URL에 로즈마리 포어 클리어링 폼과 별도 티트리 밸런싱 포밍 클렌져의 제품명·전성분 블록이 함께 노출됨. 각 고시 블록을 상품명과 연결해 전성분 담당에서 대조 필요.",
+      "evidenceUrls": [
+        "https://aromatica.co/product/detail.html?cate_no=858&display_group=1&product_no=2212"
+      ]
     }
   ],
   "existingCatalogScopeIssues": {
