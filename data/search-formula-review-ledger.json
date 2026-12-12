@@ -30591,7 +30591,9 @@
       "listed:35fcfc0b62cb8e65cbabddb5",
       "listed:5946e5fedf8fa323239d16e0"
     ],
-    "reusedExistingVerifiedEvidence": [],
+    "reusedExistingVerifiedEvidence": [
+      "lookup:aromatica:2697"
+    ],
     "unchangedHolds": [
       "listed:e8ead17cd9cc5401ba3ed0e3",
       "listed:f34ae86d0a28e38bece5a6d3",
@@ -30607,7 +30609,7 @@
     "newlyMergedFormulaIds": [],
     "counts": {
       "newlyVerifiedSources": 4,
-      "reused": 0,
+      "reused": 1,
       "unchangedHolds": 4,
       "newlyMerged": 0
     },
@@ -30707,7 +30709,44 @@
       "listed:a44014cb994fe52571fc8b96",
       "listed:a09e67190652c8efab5833b7",
       "listed:6d8a525fed0968f759a04ed3"
-    ]
+    ],
+    "volumeVariantEvidence": {
+      "checkedAt": "2026-12-12T11:02:52Z",
+      "candidateGroups": 1,
+      "candidateIds": 2,
+      "newActiveFormulaIds": [],
+      "records": [
+        {
+          "id": "lookup:aromatica:1146",
+          "status": "historical_archived_current_disclosure_reconfirmed",
+          "volume": "100ml",
+          "ingredients": [
+            "정제수",
+            "다이프로필렌글라이콜",
+            "글리세린",
+            "로즈마리잎추출물(17,000ppm)",
+            "1,2-헥산다이올",
+            "에틸헥실글리세린"
+          ],
+          "officialDisclosureUrl": "https://aromatica.co/product/detail.html?cate_no=1600&display_group=1&product_no=1146"
+        },
+        {
+          "id": "lookup:aromatica:2697",
+          "status": "active_verified_evidence_reused",
+          "volume": "300ml",
+          "ingredients": [
+            "정제수",
+            "다이프로필렌글라이콜",
+            "글리세린",
+            "로즈마리잎추출물(17,000ppm)",
+            "1,2-헥산다이올",
+            "에틸헥실글리세린"
+          ],
+          "officialDisclosureUrl": "https://aromatica.co/product/detail.html?cate_no=943&display_group=1&product_no=2697"
+        }
+      ],
+      "observation": "100ml와 300ml의 제조·책임판매업자, 6개 성분 순서 및 로즈마리잎추출물 기재 함량 17,000ppm이 일치. 100ml의 기존 보류는 공식 동일 SKU 전체 고시로 별도 재검수 가능. 용량 간 동일 처방 확인 또는 나머지 함량 근거 미확보로 공유 활성화는 보류."
+    }
   },
   "mergeCommit": "f0332e328a8776108ee946e9924af0a88f898015",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
@@ -37664,6 +37703,7 @@
     "aliasRecheckedAt": "2026-12-05T04:52:43.000Z"
   },
   "priorityRecheckLookupIds": [
+    "lookup:aromatica:1146",
     "lookup:aplb:259",
     "lookup:aplb:261",
     "listed:9f1c45cbbe49ffcb62284284"
