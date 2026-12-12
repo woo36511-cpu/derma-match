@@ -129,6 +129,8 @@ jobs:
           echo "ROUTINE_BRAND_DIRECTORY=$directory" >> "$GITHUB_ENV"
       - run: npm ci
       - name: Prepare publication with existing evidence gates
+        id: catalog
+        continue-on-error: true
         run: |
           set -euo pipefail
           node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
@@ -137,37 +139,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Stage approved thumbnail additions and repairs within this publication slot
+      - name: Pin photo evidence and reproduce the real isolated publication lanes
+        env:
+          CATALOG_PREPARED: ${{ steps.catalog.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -m pip install Pillow==12.0.0
-          python -m unittest discover -s scripts/product-photo-audit -p 'test_*.py' -v
-          # Pin all evidence to one immutable branch commit; execute only main's reviewed code.
-          git fetch --no-tags origin refs/heads/dearsince/photo-collection-pilot-20261204
-          evidence_sha=$(git rev-parse FETCH_HEAD)
-          mkdir -p "$RUNNER_TEMP/photo-evidence"
-          git show "$evidence_sha:docs/dearsince-photo-collector-checkpoint.json" > "$RUNNER_TEMP/photo-evidence/state.json"
-          git show "$evidence_sha:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-evidence/ledger.json"
-          git show "$evidence_sha:scripts/product-photo-audit/approved-thumbnail-evidence.json" > "$RUNNER_TEMP/photo-evidence/approvals.json"
-          git show "$evidence_sha:scripts/product-photo-audit/policy.seed.json" > "$RUNNER_TEMP/photo-evidence/policy.json"
-          PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhotoSource.test.jsx
-          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-evidence/state.json" --ledger "$RUNNER_TEMP/photo-evidence/ledger.json" --approvals "$RUNNER_TEMP/photo-evidence/approvals.json" --policy "$RUNNER_TEMP/photo-evidence/policy.json" --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
-          cat "$RUNNER_TEMP/photo-proposal/publication-report.json"
-          # Do not rewrite unchanged photo maps or publish unapproved candidates.
-          if python -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1]))["readyCount"] else 1)' "$RUNNER_TEMP/photo-proposal/publication-report.json"; then
-            cp "$RUNNER_TEMP/photo-proposal/officialProductPhotos.json" src/data/officialProductPhotos.json
-            cp "$RUNNER_TEMP/photo-proposal/productPhotoSources.json" src/data/productPhotoSources.json
-          fi
-      - name: Regression and production build
-        env:
-          CI: 'true'
-        run: |
-          node --test scripts/publish-survey-formulas.test.mjs scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs
-          npm run test:db
-          npm run test:auth
-          npm test -- --watchAll=false --runInBand
-          npx eslint src --max-warnings 0
-          npm run build
+          bash scripts/pin-publication-photo-evidence.sh
+          node --test scripts/select-publication-lane.test.cjs
+          # Same production gate: combined candidate first, then committed
+          # catalog plus photos only if the combined candidate fails.
+          node scripts/select-publication-lane.cjs
       - name: Verify actual staged photo delta and keep replay read-only
         run: |
           set -euo pipefail
