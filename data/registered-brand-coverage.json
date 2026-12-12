@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T18:51:25Z",
-  "baseCommit": "ce593479a884224b69a6a11132b6309298f1e791",
+  "updatedAt": "2026-12-12T19:49:21Z",
+  "baseCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아이뽀",
+  "nextBrandKey": "아이소이",
   "counts": {
     "queue": 475,
-    "brandsChecked": 275,
+    "brandsChecked": 276,
     "brandsFullyCovered": 12,
-    "newCandidates": 72,
-    "pendingPublication": 66
+    "newCandidates": 82,
+    "pendingPublication": 76
   },
   "brands": {
     "스콧해미쉬": {
@@ -41781,6 +41781,16 @@
         "status": "partial_existing_sku_matched",
         "lastPage": null,
         "lookupId": "listed:bfe9a9af22bd63ea0d2f5ae3"
+      },
+      "latestAlternativeProductDetailCheck": {
+        "checkedAt": "2026-12-12T19:49:21Z",
+        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144177",
+        "sourceProductId": "A000000144177",
+        "scope": "올리브영 국내 단품 상품 상세 1개. 미샤 비타씨플러스 잡티씨 탄력 앰플 40ml 확인. 최신 main의 동일 판매처 ID·용량과 대조.",
+        "status": "partial_existing_sku_matched",
+        "lookupId": "listed:118fe3a85504b189de40f72a",
+        "lastPage": null,
+        "unconfirmed": "미샤 전체 공식 목록 및 허용 판매처 마지막 페이지"
       }
     },
     "미프": {
@@ -61998,7 +62008,7 @@
           "sourceProductId": "105",
           "sourceUrl": "https://arencia.co.kr/product/detail.html?product_no=105",
           "stockStatus": "temporary_sold_out",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "checkedAt": "2026-12-13",
           "volume": "120g",
           "imageStatus": "official_product_image_confirmed",
@@ -62008,7 +62018,9 @@
           "formulaVerified": false,
           "discontinuedStatus": "unconfirmed",
           "pr": 875,
-          "prHead": "da2f21f616b24e83accedf3d7c41346d00af5272"
+          "prHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
+          "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+          "mergedAt": "2026-12-12T19:43:05Z"
         },
         {
           "id": "listed:e197001ddc8e87694a87053e",
@@ -64114,10 +64126,12 @@
           "checkedAt": "2026-12-13",
           "stockStatus": "selling_page_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 875,
           "prHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
-          "observation": "공식몰 SKU 160의 한국 제조 상품 고시에 50g 본품 명시. 10g 증정은 분리 집계하지 않음. 리뉴얼 표기가 있는 동일 SKU 상세를 우선하고 가용 재고는 확정하지 않음."
+          "observation": "공식몰 SKU 160의 한국 제조 상품 고시에 50g 본품 명시. 10g 증정은 분리 집계하지 않음. 리뉴얼 표기가 있는 동일 SKU 상세를 우선하고 가용 재고는 확정하지 않음.",
+          "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+          "mergedAt": "2026-12-12T19:43:05Z"
         }
       ],
       "unconfirmed": [
@@ -64125,26 +64139,446 @@
         "콜라보 포장과 일반 포장은 별도 제품으로 집계하지 않았으며 처방 동일성은 검수 담당 범위"
       ],
       "nextAction": "아이뽀에서 계속. 등록 PR 및 공식 SKU 160의 공개 고시 URL은 검색 등록 후 전성분 검수 담당에 고유 ID로 연결."
+    },
+    "아이뽀": {
+      "brand": "아이뽀",
+      "aliases": [
+        "아이뽀",
+        "AIPPO"
+      ],
+      "checkedAt": "2026-12-12T19:49:21Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "국내 공식 SHOP 전체상품 및 네 제품군",
+          "url": "https://www.aippo.co.kr/product/list.html?cate_no=82",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식 클렌저 공개 목록",
+          "url": "https://aippo.co.kr/category/%ED%81%B4%EB%A0%8C%EC%A0%80/84/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "클렌저 목록 노출과 현행 공식 상세가 일치하는지 별도 확인. 머드 SKU 69 상세가 홈으로 이동."
+        },
+        {
+          "scope": "국내 561 브랜드관 토너·앰플/세럼·에멀전/크림·클렌저 메뉴와 대표 상품",
+          "url": "https://www.561.co.kr/brand/main/AI",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "partial",
+          "note": "공개 브랜드관 대표 상품과 메뉴 확인. 별도 카테고리 상품 목록 마지막 페이지 미확인."
+        },
+        {
+          "scope": "공개 사이트맵",
+          "url": "https://www.aippo.co.kr/sitemap.xml",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "unconfirmed",
+          "note": "공개 조회에서 사이트맵 본문 미확보. HTTP 응답 코드는 확인되지 않음."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 전체 및 클렌저 메뉴 대조. 신규 후보 폼 360. 버블 326과 머드 69는 버전 대기.",
+        "toner": "공식 전체 3페이지와 561 메뉴 대조. 토너 307은 용량·버전 대기. 패드 335·297은 토너 용도 및 본품 확인 대기.",
+        "serum": "공식 전체 1·2페이지와 561 메뉴 대조. 신규 후보 230·354·332·231·232. 196은 구고시와 판매 용량 대기. 앰플 마스크 2종과 세트 제외.",
+        "moisturizer": "공식 전체 1·2·3페이지와 561 메뉴 대조. 신규 후보 355·319·187·363. 64는 용량·버전 대기. 561에 40ml 시카 크림이 보이지만 개별 현행 증거 대기."
+      },
+      "candidates": [
+        {
+          "id": "listed:0787076504f7fb0b82f36d93",
+          "name": "아이뽀 엑스퍼트 수딩 앰플",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "230",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%95%B0%ED%94%8C/230/category/82/display/2/",
+          "image": "https://www.aippo.co.kr/web/product/big/202408/db05359f4e47b90104db59d8d745a1db.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%95%B0%ED%94%8C/230/category/82/display/2/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 876,
+          "prHead": "29b05c45197300779f8c6bc58fa69097ba607fa1"
+        },
+        {
+          "id": "listed:4d52e336ab3fe623c98a9d4f",
+          "name": "아이뽀 스펙트럼 HA 앰플",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "354",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%9F%BC-ha-%EC%95%B0%ED%94%8C/354/category/82/display/1/",
+          "image": "https://www.aippo.co.kr/web/product/big/202507/6112d1a9c176bb10b36d5c59467e327f.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%9F%BC-ha-%EC%95%B0%ED%94%8C/354/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 876,
+          "prHead": "29b05c45197300779f8c6bc58fa69097ba607fa1"
+        },
+        {
+          "id": "listed:d900da9156351bfb9f7de7be",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 엑스퍼트 수딩 시카 폼 클렌저",
+          "category": "cleanser",
+          "sourceProductId": "360",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%8B%9C%EC%B9%B4-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/360/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%8B%9C%EC%B9%B4-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/360/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식 단품과 분류 확인. 용량은 공개 상품 기본정보에서 미확인."
+        },
+        {
+          "id": "listed:386d3cf5675d7925f61ec71d",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 스펙트럼 HA 크림",
+          "category": "moisturizer",
+          "sourceProductId": "355",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%9F%BC-ha-%ED%81%AC%EB%A6%BC/355/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%9F%BC-ha-%ED%81%AC%EB%A6%BC/355/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식 단품과 분류 확인. 앰플 묶음 제외. 용량은 공개 상품 기본정보에서 미확인."
+        },
+        {
+          "id": "listed:5888d3b426e59b32eb48935d",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 밀크 글루타치온 멜팅 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "332",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EB%B0%80%ED%81%AC-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%A9%9C%ED%8C%85-%EC%84%B8%EB%9F%BC/332/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EB%B0%80%ED%81%AC-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%A9%9C%ED%8C%85-%EC%84%B8%EB%9F%BC/332/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식몰 단품 SKU 332 확인."
+        },
+        {
+          "id": "listed:e34ccd6dec9fc0edf29da86e",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 엑스퍼트 글루타치온 콜라겐 크림",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "319",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC/319/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC/319/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식몰 단품 SKU 319 확인. SKU 363은 명칭과 단품 구성이 다른 리페어 크림."
+        },
+        {
+          "id": "listed:296a76c48fc4a18feb4a72e9",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 엑스퍼트 수딩 시카 크림",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceProductId": "187",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-80ml/187/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-80ml/187/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식몰 80ml 본품 확인. 561의 40ml 노출은 별도 상세와 용량 옵션 근거 대조 대기."
+        },
+        {
+          "id": "listed:2dc8c5727c1153ee7d2f4fdd",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 엑스퍼트 하이드레이팅 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "231",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EC%95%B0%ED%94%8C/231/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EC%95%B0%ED%94%8C/231/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식몰 단품 확인. 3종 묶음 제외."
+        },
+        {
+          "id": "listed:ffcc9e9d5bca470a7fb97847",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 엑스퍼트 퍼밍 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "232",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%ED%8D%BC%EB%B0%8D-%EC%95%B0%ED%94%8C/232/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%ED%8D%BC%EB%B0%8D-%EC%95%B0%ED%94%8C/232/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "공식몰 단품 확인. 3종 묶음 제외."
+        },
+        {
+          "id": "listed:5f57a4ae5c1ec41d338518d1",
+          "brand": "아이뽀",
+          "brandAlias": "AIPPO",
+          "name": "아이뽀 엑스퍼트 콜라겐 리페어 크림",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "363",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC30ml-1%EA%B0%9C/363/category/82/display/1/",
+          "listingUrl": "https://www.aippo.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC30ml-1%EA%B0%9C/363/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "selling_page_current_stock_unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_product_photo",
+            "nextAction": "공식 상세의 동일 본품 이미지 확인 후 검색 등록 담당에 전달."
+          },
+          "observation": "국내 공식몰 30ml 단품 제목과 상품번호 확인. SKU 319와 구분."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "id": "listed:5a731032566de6b26f90d351",
+          "brand": "아이뽀",
+          "name": "아이뽀 데일리 부스팅 토너 바이 싹",
+          "category": "toner",
+          "sourceProductId": "307",
+          "sourceUrl": "https://m.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-%EB%B0%94%EC%9D%B4-%EC%8B%B9/307/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "checkedAt": "2026-12-13",
+          "status": "pending_identity_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "conflict": {
+            "field": "표시 용량 및 국내 본품에 적용되는 상품 고시",
+            "samePageUrl": "https://m.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-%EB%B0%94%EC%9D%B4-%EC%8B%B9/307/category/1/display/2/?icid=MAIN.product_listmain_1",
+            "salesDisplay": "135ml",
+            "oldNotice": "130ml",
+            "legacyUseBy": "2022-10-23",
+            "appliedValue": null,
+            "decision": "구고시의 표시 사용기한은 게시일이나 개정일이 아니다. 현재 판매 표시와 뒷면 라벨 또는 제조사 현행 고시를 대조할 때까지 둘 다 근거로 보존."
+          },
+          "nextAction": "현행 국내 본품 포장 또는 공식 개정 고시로 용량·버전 확인."
+        },
+        {
+          "id": "listed:1f16856447f494d24e777dee",
+          "brand": "아이뽀",
+          "name": "아이뽀 핑크솔트 약산성 버블 클렌저",
+          "category": "cleanser",
+          "sourceProductId": "326",
+          "sourceUrl": "https://www.aippo.co.kr/product/%ED%95%91%ED%81%AC%EC%86%94%ED%8A%B8-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80/326/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_identity_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "conflict": {
+            "field": "표시 용량 및 국내 본품에 적용되는 상품 고시",
+            "samePageUrl": "https://www.aippo.co.kr/product/%ED%95%91%ED%81%AC%EC%86%94%ED%8A%B8-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80/326/category/82/display/1/",
+            "salesDisplay": "155g",
+            "oldNotice": "130ml",
+            "legacyUseBy": "2022-12-15",
+            "appliedValue": null,
+            "decision": "구고시의 표시 사용기한은 게시일이나 개정일이 아니다. 현재 판매 표시와 뒷면 라벨 또는 제조사 현행 고시를 대조할 때까지 둘 다 근거로 보존."
+          },
+          "nextAction": "현행 국내 본품 포장 또는 공식 개정 고시로 용량·버전 확인."
+        },
+        {
+          "id": "listed:94d855edfd57188d34ff0220",
+          "brand": "아이뽀",
+          "name": "아이뽀 데일리 스킨딥 인텐시브 세럼 바이 싹",
+          "category": "serum",
+          "sourceProductId": "196",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8%EB%94%A5-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%EC%84%B8%EB%9F%BC-%EB%B0%94%EC%9D%B4-%EC%8B%B9/196/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_identity_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "conflict": {
+            "field": "표시 용량 및 국내 본품에 적용되는 상품 고시",
+            "samePageUrl": "https://www.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8%EB%94%A5-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%EC%84%B8%EB%9F%BC-%EB%B0%94%EC%9D%B4-%EC%8B%B9/196/category/82/display/1/",
+            "salesDisplay": "35ml",
+            "oldNotice": "30ml",
+            "legacyUseBy": "2020-05-01",
+            "appliedValue": null,
+            "decision": "구고시의 표시 사용기한은 게시일이나 개정일이 아니다. 현재 판매 표시와 뒷면 라벨 또는 제조사 현행 고시를 대조할 때까지 둘 다 근거로 보존."
+          },
+          "nextAction": "현행 국내 본품 포장 또는 공식 개정 고시로 용량·버전 확인."
+        },
+        {
+          "id": "listed:4eb1ba966f8753b5b7c151a3",
+          "brand": "아이뽀",
+          "name": "아이뽀 데일리 스킨딥 에멀전 바이 싹",
+          "category": "moisturizer",
+          "sourceProductId": "64",
+          "sourceUrl": "https://www.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8%EB%94%A5-%EC%97%90%EB%A9%80%EC%A0%84-%EB%B0%94%EC%9D%B4-%EC%8B%B9/64/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_identity_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "conflict": {
+            "field": "표시 용량 및 국내 본품에 적용되는 상품 고시",
+            "samePageUrl": "https://www.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8%EB%94%A5-%EC%97%90%EB%A9%80%EC%A0%84-%EB%B0%94%EC%9D%B4-%EC%8B%B9/64/category/82/display/1/",
+            "salesDisplay": "135ml",
+            "oldNotice": "130ml",
+            "legacyUseBy": "2022-11-03",
+            "appliedValue": null,
+            "decision": "구고시의 표시 사용기한은 게시일이나 개정일이 아니다. 현재 판매 표시와 뒷면 라벨 또는 제조사 현행 고시를 대조할 때까지 둘 다 근거로 보존."
+          },
+          "nextAction": "현행 국내 본품 포장 또는 공식 개정 고시로 용량·버전 확인."
+        },
+        {
+          "id": "listed:ddaca28a1fa0d54a474b4255",
+          "brand": "아이뽀",
+          "name": "아이뽀 엘라스틱 모공 패드",
+          "category": null,
+          "sourceProductId": "335",
+          "sourceUrl": "https://www.aippo.co.kr/product/엘라스틱-모공-패드/335/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_category_and_identity_confirmation",
+          "discontinuedStatus": "unconfirmed",
+          "conflict": {
+            "field": "표시 용량 및 국내 본품에 적용되는 상품 고시",
+            "samePageUrl": "https://www.aippo.co.kr/product/엘라스틱-모공-패드/335/category/82/display/1/",
+            "salesDisplay": "170g",
+            "oldNotice": "30ml",
+            "legacyUseBy": "2022-02-19",
+            "appliedValue": null,
+            "decision": "구고시의 표시 사용기한은 게시일이나 개정일이 아니다. 현재 판매 표시와 뒷면 라벨 또는 제조사 현행 고시를 대조할 때까지 둘 다 근거로 보존."
+          },
+          "nextAction": "공식 이미지나 사용법으로 토너 대체 여부 및 현행 국내 본품 용량·버전 확인."
+        },
+        {
+          "id": "listed:471a0742c25b71aa08a8f1e7",
+          "brand": "아이뽀",
+          "name": "아이뽀 시카비타 수딩 패드",
+          "category": null,
+          "sourceProductId": "297",
+          "sourceUrl": "https://www.aippo.co.kr/product/시카비타-수딩-패드/297/category/82/display/1/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_category_and_identity_confirmation",
+          "discontinuedStatus": "unconfirmed",
+          "conflict": {
+            "field": "표시 용량 및 국내 본품에 적용되는 상품 고시",
+            "samePageUrl": "https://www.aippo.co.kr/product/시카비타-수딩-패드/297/category/82/display/1/",
+            "salesDisplay": "140g",
+            "oldNotice": "30ml",
+            "legacyUseBy": "2022-02-19",
+            "appliedValue": null,
+            "decision": "구고시의 표시 사용기한은 게시일이나 개정일이 아니다. 현재 판매 표시와 뒷면 라벨 또는 제조사 현행 고시를 대조할 때까지 둘 다 근거로 보존."
+          },
+          "nextAction": "공식 이미지나 사용법으로 토너 대체 여부 및 현행 국내 본품 용량·버전 확인."
+        },
+        {
+          "brand": "아이뽀",
+          "name": "아이뽀 머드 딥 클렌저",
+          "category": "cleanser",
+          "sourceProductId": "69",
+          "sourceUrl": "https://aippo.co.kr/product/머드-딥-클렌저/69/category/84/display/1/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_identity_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "observed": "공식 클렌저 목록 링크는 홈페이지로 이동. 교차 출처에 150ml 단종 표기와 130ml 별도 항목이 공존. 공식 단종과 69의 현행 국내 버전 미확인.",
+          "evidenceUrls": [
+            "https://www.glowpick.com/products/112955",
+            "https://www.glowpick.com/products/129631"
+          ],
+          "nextAction": "동일 상품번호와 현행 국내 본품을 직접 확인할 수 있는 공개 상세 찾기."
+        }
+      ],
+      "existingLookupIds": [
+        "listed:e999b36db83a91bf81688af2",
+        "listed:285bba1e7c8afa363fcecc49"
+      ],
+      "unconfirmed": [
+        "561 세부 카테고리·허용 판매처 전체와 공개 사이트맵",
+        "크림 40ml 국내 별도 판매 상세·용량 옵션",
+        "충돌 항목 현행 포장·고시 및 패드 분류",
+        "머드 딥 클렌저 SKU 69 정확한 국내 판매 버전"
+      ],
+      "nextAction": "아이소이부터 대기열 진행. #876 전체 CI와 최신 main 호환성을 확인하고 통과 시 SHA 고정 병합. 사진 미확인 후보는 기존 제품 사진 수집 작업에 인계하고, 국내 현행 본품 불명 항목은 비교 대기."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T18:46:30Z",
+    "checkedAt": "2026-12-12T19:49:21Z",
     "latestPendingProductionGate": {
       "status": "validated_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T18:46:30Z",
-      "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
-      "latestValidatedMain": "ce593479a884224b69a6a11132b6309298f1e791",
-      "mainWorkflowRunId": 49005714688,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "checkedAt": "2026-12-12T19:49:21Z",
+      "latestMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "latestValidatedMain": "115c9177a764c2dfc21b4b6d3040e6fe5ab6bc18",
+      "mainWorkflowRunId": 49017829443,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
       "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
       "latestRequestCreatedAt": "2026-12-12T15:45:20.658Z",
-      "slotStartedAt": "2026-12-12T13:15:00.000Z",
+      "slotStartedAt": "2026-12-12T19:15:00.000Z",
       "nextEligibleAt": "2026-12-12T21:45:20.658Z",
       "requestCreatedThisRound": false,
-      "sourcePr": 873,
-      "sourcePrHead": "6ba46b8c76e0a4ce9436cda8b914d03d3cc3cc62",
+      "sourcePr": 875,
+      "sourcePrHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
       "pendingSearchLookupIds": [
         "listed:db7081701ab22d6eca8db8c5",
         "listed:b4afdc5e19a85fa944e655a7",
@@ -64152,10 +64586,22 @@
         "listed:f492f5029a4c458f6c4fc263",
         "listed:002812925f7f8f7d63340baf",
         "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4"
+        "listed:43c11e756525920d34d7a3d4",
+        "listed:05b42660e50eea108a2b61c7",
+        "listed:ef30bf3596567d1f5c2109cf"
       ],
-      "note": "운영 alias는 0bc40443 READY. 직전 운영 요청 00:45:20 KST에 같은 22:15 구간을 사용했고 다음 요청은 최소 간격상 06:45:20 KST 이후 가능. 이전 일일 한도 거절 이후 더 최근 성공 확인.",
-      "previousDeploymentUiSamplesStillUnverified": []
+      "note": "운영 alias와 최신 운영 요청은 0bc40443 READY. 해당 요청은 00:45:20 KST. 04:15 구간에는 생성된 운영 요청이 없으며 6시간 최소 간격에 따라 06:45:20 KST 이후 다시 확인. 이전 일일 한도 오류는 더 최근 성공 배포로 해소.",
+      "previousDeploymentUiSamplesStillUnverified": [],
+      "latestValidatedMainWorkflowRunId": 49014333270,
+      "validatedSearchLookupIds": [
+        "listed:db7081701ab22d6eca8db8c5",
+        "listed:b4afdc5e19a85fa944e655a7",
+        "listed:dcdec319dc587b050b461a81",
+        "listed:f492f5029a4c458f6c4fc263",
+        "listed:002812925f7f8f7d63340baf",
+        "listed:9f4a7d13772ff1f1849b367a",
+        "listed:43c11e756525920d34d7a3d4"
+      ]
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -64253,14 +64699,17 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+    "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
     "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 858,
-    "newPrHead": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-    "newPrStatus": "merged_full_ci_success_awaiting_production_gate",
-    "newlySubmitted": true,
+    "newPr": 876,
+    "newPrHead": "29b05c45197300779f8c6bc58fa69097ba607fa1",
+    "newPrStatus": "open_ci_pending",
+    "newlySubmitted": [
+      "listed:0787076504f7fb0b82f36d93",
+      "listed:4d52e336ab3fe623c98a9d4f"
+    ],
     "latestReadyProductionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
     "latestReadyProductionAt": "2026-12-12T15:45:57.016Z",
     "otherPendingPrs": [],
@@ -64866,18 +65315,14 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-11T22:48:29Z",
-    "productionSearchVerifiedThisRun": 2,
+    "productionSearchVerifiedThisRun": [],
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
       "status": "in_progress",
       "conclusion": null
     },
-    "latestVerifiedMainCandidate": {
-      "sha": "309fb67b2aaee5e992d8c46279519d539c6fb756",
-      "workflowRunId": 48971910178,
-      "conclusion": "success"
-    },
+    "latestVerifiedMainCandidate": "115c9177a764c2dfc21b4b6d3040e6fe5ab6bc18",
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-11T23:43:41Z",
@@ -65098,13 +65543,13 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": 3,
+    "currentRoundProductionSearchVerified": [],
     "currentRoundFormulaResultsCounted": 0,
     "pendingReason": "minimum_six_hours_since_last_production_request_and_pr_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 48973183422,
-    "mainWorkflowStatus": "completed",
+    "mainWorkflowRunId": 49017829443,
+    "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
         "pr": 830,
@@ -65133,7 +65578,10 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 23,
+    "mainSearchRegisteredThisRun": [
+      "listed:05b42660e50eea108a2b61c7",
+      "listed:ef30bf3596567d1f5c2109cf"
+    ],
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -65246,7 +65694,7 @@
       ],
       "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece"
     },
-    "mainWorkflowConclusion": "success",
+    "mainWorkflowConclusion": null,
     "classificationRecheck": {
       "checkedAt": "2026-12-11T19:42:11.392Z",
       "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
@@ -65499,21 +65947,46 @@
       "closedAt": "2026-12-12T04:40:37Z"
     },
     "newPrWorkflowRunIds": [
-      48941271395,
-      48941271419,
-      48941271384,
-      48941271365
+      49018019289,
+      49018019057,
+      49018019109,
+      49018019160
     ],
     "previousSearchRegistrationReconciled": {
-      "pr": 862,
-      "head": "f724698a651223d460ba2babd97dc9eee07a981e",
-      "status": "merged_full_ci_success_awaiting_production_gate",
+      "pr": 875,
+      "head": "da2f21f616b24e83accedf3d7c41346d00af5272",
+      "status": "merged_awaiting_production",
       "lookupIds": [
-        "listed:e8a797f2a269db78c770e1e3",
-        "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1"
+        "listed:05b42660e50eea108a2b61c7",
+        "listed:ef30bf3596567d1f5c2109cf"
       ],
-      "mainCommit": "0641fd7569209f4bd007201ee8fc14416a34ce07"
+      "workflowRuns": [
+        {
+          "id": 49011936141,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49011936045,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49011936088,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49011936092,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694"
     }
   },
   "queueExclusions": {
@@ -65521,48 +65994,56 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-12T18:46:30Z",
+    "checkedAt": "2026-12-12T19:49:21Z",
     "checkedBrands": [
-      "아이레시피"
+      "아이뽀"
     ],
     "recheckedBrands": [
-      "비오투름",
-      "아렌시아"
+      "미샤"
     ],
     "newCandidates": [
-      "listed:05b42660e50eea108a2b61c7"
+      "listed:0787076504f7fb0b82f36d93",
+      "listed:4d52e336ab3fe623c98a9d4f",
+      "listed:d900da9156351bfb9f7de7be",
+      "listed:386d3cf5675d7925f61ec71d",
+      "listed:5888d3b426e59b32eb48935d",
+      "listed:e34ccd6dec9fc0edf29da86e",
+      "listed:296a76c48fc4a18feb4a72e9",
+      "listed:2dc8c5727c1153ee7d2f4fdd",
+      "listed:ffcc9e9d5bca470a7fb97847",
+      "listed:5f57a4ae5c1ec41d338518d1"
     ],
-    "newCandidateProductLines": 1,
-    "mainSearchRegistered": [],
-    "productionSearchVerified": [
-      "listed:e29d00addafadadedcbfcde1",
-      "listed:007484994c7226d4d52a1fb0",
-      "listed:850e1d999d78729c82980fdc",
-      "listed:f30333c8d1d41d8e0f2c8008"
+    "newCandidateProductLines": 10,
+    "pendingIdentityOrCategoryCount": 7,
+    "mainSearchRegistered": [
+      "listed:05b42660e50eea108a2b61c7",
+      "listed:ef30bf3596567d1f5c2109cf"
     ],
-    "nextBrandKey": "아이뽀",
+    "productionSearchVerified": [],
+    "nextBrandKey": "아이소이",
     "blockedSources": [],
     "unconfirmedSources": [
-      "아이레시피 공개 사이트맵/허용 판매처 전체",
-      "비오투름 허용 판매처 전체",
-      "아렌시아 SKU 151·152 공식 상세의 공개 도구 응답 미확인"
+      "아이뽀 공개 사이트맵과 561 네 제품군 전체 페이지",
+      "아이뽀 머드 딥 클렌저 공식 상세가 홈으로 이동",
+      "미샤 공식 목록 및 허용 판매처 전체 페이지"
     ],
     "cumulativeProgress": {
-      "checked": 275,
+      "checked": 276,
       "queue": 475,
-      "percent": 57.89,
+      "percent": 58.11,
       "fullyCovered": 12
     },
     "queueValidation": {
-      "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
-      "note": "기존 원장 대기열 유지. main 대비 배포 대기 변경은 기존 브랜드의 검색 7건 및 클렌징밤 범위 변경.",
-      "checkedRetailRows": 4268
+      "latestMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "checkedRetailRows": 4270,
+      "note": "기존 대기열의 기준 main 이후 신규 판매처 행은 이미 등록된 브랜드. #872는 기존 바이오더마 조회 ID의 세안제 제형 데이터 변경."
     },
+    "latestObservedMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
     "searchPrs": [
       {
         "pr": 875,
         "head": "da2f21f616b24e83accedf3d7c41346d00af5272",
-        "status": "open_ci_pending",
+        "status": "merged_awaiting_production",
         "lookupIds": [
           "listed:05b42660e50eea108a2b61c7",
           "listed:ef30bf3596567d1f5c2109cf"
@@ -65577,8 +66058,8 @@
           {
             "id": 49011936045,
             "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 49011936088,
@@ -65593,56 +66074,102 @@
             "conclusion": "success"
           }
         ],
-        "nextAction": "최신 head에서 전체 회귀 검사·빌드와 승인 검사를 확인한 뒤 main 호환성 재확인 및 SHA 고정 병합."
+        "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694"
+      },
+      {
+        "pr": 876,
+        "head": "29b05c45197300779f8c6bc58fa69097ba607fa1",
+        "status": "open_ci_pending",
+        "lookupIds": [
+          "listed:0787076504f7fb0b82f36d93",
+          "listed:4d52e336ab3fe623c98a9d4f"
+        ],
+        "workflowRuns": [
+          {
+            "id": 49018019289,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49018019057,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49018019109,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49018019160,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "nextAction": "최신 head 전체 검사·빌드 성공과 실제 main 통합 범위를 확인한 후 SHA 고정 병합."
       }
     ],
-    "latestObservedMain": "ce593479a884224b69a6a11132b6309298f1e791",
-    "productionReferenceSamples": [
-      {
-        "id": "listed:e29d00addafadadedcbfcde1",
-        "name": "아로셀 히알 B5 수딩 젤 클렌저",
-        "category": "cleanser",
-        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
-      },
-      {
-        "id": "listed:007484994c7226d4d52a1fb0",
-        "name": "아로셀 콜라겐 글로우 토너",
-        "category": "toner",
-        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
-      },
-      {
-        "id": "listed:850e1d999d78729c82980fdc",
-        "name": "아로셀 슈퍼 콜라겐 부스터 세럼",
-        "category": "serum",
-        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
-      },
-      {
-        "id": "listed:f30333c8d1d41d8e0f2c8008",
-        "name": "아로셀 히알 B5 수딩 크림",
-        "category": "moisturizer",
-        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
-      }
-    ],
-    "latestUiVerification": {
-      "checkedAt": "2026-12-12T18:48:32Z",
-      "commit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
-      "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc"
+    "publication": {
+      "status": "validated_waiting_minimum_six_hour_interval",
+      "checkedAt": "2026-12-12T19:49:21Z",
+      "latestMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "latestValidatedMain": "115c9177a764c2dfc21b4b6d3040e6fe5ab6bc18",
+      "mainWorkflowRunId": 49017829443,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
+      "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "aliasDeploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "latestRequestCreatedAt": "2026-12-12T15:45:20.658Z",
+      "slotStartedAt": "2026-12-12T19:15:00.000Z",
+      "nextEligibleAt": "2026-12-12T21:45:20.658Z",
+      "requestCreatedThisRound": false,
+      "sourcePr": 875,
+      "sourcePrHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
+      "pendingSearchLookupIds": [
+        "listed:db7081701ab22d6eca8db8c5",
+        "listed:b4afdc5e19a85fa944e655a7",
+        "listed:dcdec319dc587b050b461a81",
+        "listed:f492f5029a4c458f6c4fc263",
+        "listed:002812925f7f8f7d63340baf",
+        "listed:9f4a7d13772ff1f1849b367a",
+        "listed:43c11e756525920d34d7a3d4",
+        "listed:05b42660e50eea108a2b61c7",
+        "listed:ef30bf3596567d1f5c2109cf"
+      ],
+      "note": "운영 alias와 최신 운영 요청은 0bc40443 READY. 해당 요청은 00:45:20 KST. 04:15 구간에는 생성된 운영 요청이 없으며 6시간 최소 간격에 따라 06:45:20 KST 이후 다시 확인. 이전 일일 한도 오류는 더 최근 성공 배포로 해소.",
+      "previousDeploymentUiSamplesStillUnverified": [],
+      "latestValidatedMainWorkflowRunId": 49014333270,
+      "validatedSearchLookupIds": [
+        "listed:db7081701ab22d6eca8db8c5",
+        "listed:b4afdc5e19a85fa944e655a7",
+        "listed:dcdec319dc587b050b461a81",
+        "listed:f492f5029a4c458f6c4fc263",
+        "listed:002812925f7f8f7d63340baf",
+        "listed:9f4a7d13772ff1f1849b367a",
+        "listed:43c11e756525920d34d7a3d4"
+      ]
     },
     "alternativeSourceChecks": [
       {
-        "brand": "미닉",
-        "scope": "공식 스킨케어 1페이지 및 국내 공개 판매 자료",
-        "url": "https://minic.store/product/list.html?cate_no=60",
-        "observation": "30ml는 다른 공개 자료에서 증정 표기만 확인. 독립 단품 근거 미확인.",
-        "discoveryUrl": "https://www.hwahae.co.kr/search?q=%EB%AF%B8%EB%8B%89&type=goods"
-      },
-      {
         "brand": "미샤",
-        "scope": "올리브영 공개 브랜드관",
-        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003266",
-        "observation": "브랜드관 접근 확인. 전체 상품 페이지 및 추가 단품 상세 미확인."
+        "checkedAt": "2026-12-12T19:49:21Z",
+        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144177",
+        "sourceProductId": "A000000144177",
+        "scope": "올리브영 국내 단품 상품 상세 1개. 미샤 비타씨플러스 잡티씨 탄력 앰플 40ml 확인. 최신 main의 동일 판매처 ID·용량과 대조.",
+        "status": "partial_existing_sku_matched",
+        "lookupId": "listed:118fe3a85504b189de40f72a",
+        "lastPage": null,
+        "unconfirmed": "미샤 전체 공식 목록 및 허용 판매처 마지막 페이지"
       }
-    ]
+    ],
+    "relatedPr846": {
+      "status": "already_merged",
+      "mainCommit": "9f63638d90d852ca6262207a0145086b904e5926"
+    }
   },
   "formulaReviewHandoffs": [
     {
@@ -65762,6 +66289,66 @@
         "https://www.musinsa.com/products/5923474"
       ],
       "mainCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8"
+    },
+    {
+      "id": "listed:5a731032566de6b26f90d351",
+      "brand": "아이뽀",
+      "sourceProductId": "307",
+      "sourceUrl": "https://m.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B6%80%EC%8A%A4%ED%8C%85-%ED%86%A0%EB%84%88-%EB%B0%94%EC%9D%B4-%EC%8B%B9/307/category/1/display/2/?icid=MAIN.product_listmain_1",
+      "observedAt": "2026-12-12T19:49:21Z",
+      "status": "pending_search_registration",
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "observation": "공식몰 SKU 307의 판매 용량 135ml와 전성분 고시 블록 용량 130ml가 다름. 고시 블록에 사용기한 2022-10-23 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
+    },
+    {
+      "id": "listed:1f16856447f494d24e777dee",
+      "brand": "아이뽀",
+      "sourceProductId": "326",
+      "sourceUrl": "https://www.aippo.co.kr/product/%ED%95%91%ED%81%AC%EC%86%94%ED%8A%B8-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80/326/category/82/display/1/",
+      "observedAt": "2026-12-12T19:49:21Z",
+      "status": "pending_search_registration",
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "observation": "공식몰 SKU 326의 판매 용량 155g와 전성분 고시 블록 용량 130ml가 다름. 고시 블록에 사용기한 2022-12-15 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
+    },
+    {
+      "id": "listed:94d855edfd57188d34ff0220",
+      "brand": "아이뽀",
+      "sourceProductId": "196",
+      "sourceUrl": "https://www.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8%EB%94%A5-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%EC%84%B8%EB%9F%BC-%EB%B0%94%EC%9D%B4-%EC%8B%B9/196/category/82/display/1/",
+      "observedAt": "2026-12-12T19:49:21Z",
+      "status": "pending_search_registration",
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "observation": "공식몰 SKU 196의 판매 용량 35ml와 전성분 고시 블록 용량 30ml가 다름. 고시 블록에 사용기한 2020-05-01 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
+    },
+    {
+      "id": "listed:4eb1ba966f8753b5b7c151a3",
+      "brand": "아이뽀",
+      "sourceProductId": "64",
+      "sourceUrl": "https://www.aippo.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%82%A8%EB%94%A5-%EC%97%90%EB%A9%80%EC%A0%84-%EB%B0%94%EC%9D%B4-%EC%8B%B9/64/category/82/display/1/",
+      "observedAt": "2026-12-12T19:49:21Z",
+      "status": "pending_search_registration",
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "observation": "공식몰 SKU 64의 판매 용량 135ml와 전성분 고시 블록 용량 130ml가 다름. 고시 블록에 사용기한 2022-11-03 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
+    },
+    {
+      "id": "listed:ddaca28a1fa0d54a474b4255",
+      "brand": "아이뽀",
+      "sourceProductId": "335",
+      "sourceUrl": "https://www.aippo.co.kr/product/엘라스틱-모공-패드/335/category/82/display/1/",
+      "observedAt": "2026-12-12T19:49:21Z",
+      "status": "pending_search_registration",
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "observation": "공식몰 SKU 335의 판매 용량 170g와 전성분 고시 블록 용량 30ml가 다름. 고시 블록에 사용기한 2022-02-19 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
+    },
+    {
+      "id": "listed:471a0742c25b71aa08a8f1e7",
+      "brand": "아이뽀",
+      "sourceProductId": "297",
+      "sourceUrl": "https://www.aippo.co.kr/product/시카비타-수딩-패드/297/category/82/display/1/",
+      "observedAt": "2026-12-12T19:49:21Z",
+      "status": "pending_search_registration",
+      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "observation": "공식몰 SKU 297의 판매 용량 140g와 전성분 고시 블록 용량 30ml가 다름. 고시 블록에 사용기한 2022-02-19 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
     }
   ],
   "existingCatalogScopeIssues": {
