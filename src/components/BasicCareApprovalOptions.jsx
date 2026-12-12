@@ -3,7 +3,7 @@ import { compareBasicCareRecommendations } from "../utils/compareMoisturizerReco
 import { canOfferBasicCare, selectReviewedBasicCare, hasReviewedBasicCareRecords, availableBasicCareSlots } from "../utils/basicCareApprovedOptions";
 import { basicCareSlots } from "../utils/basicCareSlotPolicy";
 
-const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,
+const confirmation={adult:true,sensitive:false,activeSkinProblem:false,irritated:false,
  barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
 const labels={cleanser:"세안",toner:"토너",serum:"세럼",cream:"보습"};
 export function BasicCareApprovalOptions({safety,context,routineReview,retained,slotReviews,onRegister,routine}){
@@ -11,11 +11,11 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
  const [options,setOptions]=useState([]);
  const [finishPreference,setFinishPreference]=useState("");
  const inputs={safety,context,routineReview,retained,slotReviews};
- const eligible=hasReviewedBasicCareRecords&&availableBasicCareSlots().some(slot=>canOfferBasicCare(inputs,slot));
+ const eligible=hasReviewedBasicCareRecords&&availableBasicCareSlots(undefined,context).some(slot=>canOfferBasicCare(inputs,slot));
  useEffect(()=>{
   let active=true;
   setOptions([]);
-  if(eligible&&confirmed)selectReviewedBasicCare({inputs:{safety,context,routineReview,retained,slotReviews},confirmation})
+  if(eligible&&confirmed)selectReviewedBasicCare({inputs:{safety,context,routineReview,retained,slotReviews},confirmation:{...confirmation,dry:Number.isFinite(context?.level)&&context.level<=4}})
    .then(rows=>{if(active)setOptions(rows);}).catch(()=>{if(active)setOptions([]);});
   else if(!eligible)setConfirmed(false);
   return()=>{active=false;};
@@ -25,10 +25,10 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
  const slots=basicCareSlots.filter(slot=>visible.some(x=>(x.slot??"cream")===slot));
  return <section className="max-w-3xl mx-auto space-y-3 rounded-2xl border p-4" aria-label="추가 기본관리 추천">
   <h3 className="font-semibold">추가 기본관리 추천</h3>
-  <p className="text-sm">건조한 성인 피부의 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 사용감과 개인 내약성은 보장하지 않아요.</p>
+  <p className="text-sm">안전 조건을 충족하고 제품별 확인된 대상 피부에 맞는 성인 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 사용감과 개인 내약성은 보장하지 않아요.</p>
   <label className="flex gap-2 items-start text-sm"><input type="checkbox" checked={confirmed}
    onChange={e=>{setOptions([]);setConfirmed(e.target.checked);}} />
-   <span>성인이고 현재 건조함 외 피부 문제, 민감함, 자극·손상, 알려진 알레르기 또는 과거 제품 이상반응이 없습니다. 하나라도 해당하거나 확실하지 않으면 선택하지 않겠습니다.</span>
+   <span>성인이고 현재 치료가 필요한 피부 문제, 민감함, 자극·손상, 알려진 알레르기 또는 과거 제품 이상반응이 없습니다. 하나라도 해당하거나 확실하지 않으면 선택하지 않겠습니다.</span>
   </label>
   {slots.some(slot=>slot!=="cleanser")&&<label className="block text-sm">제형 선호 <select className="rounded border p-1" value={finishPreference} onChange={e=>setFinishPreference(e.target.value)}><option value="">설문 기준</option><option value="light">가벼움</option><option value="medium">중간</option><option value="rich">리치함</option></select></label>}
   {slots.map(slot=>{

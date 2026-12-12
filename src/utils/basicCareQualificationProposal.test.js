@@ -4,6 +4,12 @@ import {createHash} from "crypto";
 import {buildPriorityQueue} from "../../scripts/qualification/approvalQueue.mjs";
 import {proposeBasicCareApprovals} from "../../scripts/qualification/proposeBasicCareApprovals.mjs";
 import registry from "../data/basicCareRecommendationApprovals.json";
+import baseListings from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
+import qualificationListings from "./qualificationListings";
+import reviewEvidence from "./basicCareReviewEvidence";
 import alternateEvidence from "../data/basicCareAlternateEvidence.json";
 import factContract from "./basicCareEvidenceFacts";
 import formulas from "../data/verifiedRoutineFormulas.json";
@@ -24,6 +30,7 @@ const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,
 test("actual catalog: append-only basic proposals pass real runtime and exact experience identity",async()=>{
  const now=Date.now(),before=JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence});
  const select=records=>selectReviewedBasicCare({inputs,confirmation,records,fingerprint,now});
+ const selectTarget=(records,band)=>selectReviewedBasicCare({inputs:{...inputs,context:{...inputs.context,level:({dry:3,balanced:5,oily:8})[band],mainConcern:band==='oily'?'oiliness':'none'}},confirmation:{...confirmation,dry:band==='dry'},records,fingerprint,now});
  const occupiedCheck=(id,f)=>{
   const resolved=getRoutineLookupProduct(id),canonical=getCanonicalRoutineProductId(id);
   return Boolean(getProductById(id)||!resolved||String(resolved.id)!==id||(canonical!=null&&String(canonical)!==id)||products.some(x=>norm(x.name)===norm(f.name)&&norm(x.volume)===norm(f.volume)));
@@ -33,12 +40,16 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   const never=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}});
   return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash&&never.length===0;
  };
- const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,experienceCheck,now});
+ const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now});
  expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
  expect(JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence})).toBe(before);
  const old=await select(registry.records),after=await select(result.registry.records);
+ const allAfter=[...after,...await selectTarget(result.registry.records,'balanced'),...await selectTarget(result.registry.records,'oily')];
+ const bridged=qualificationListings(baseListings,expansion,retail,listedSources).products.filter(p=>p.id.startsWith('listed:')&&formulas[p.id]&&formulas[p.id].sourceUrl===p.officialUrl);
+ expect(bridged.length).toBeGreaterThan(0);
+ console.log('REALISTIC_BASIC_CARE_AUDIT '+JSON.stringify({listedVerifiedBridge:bridged.length,derivedCategoryReviews:Object.entries(formulas).filter(([id,f])=>reviewEvidence.deriveCategoryReview({id,formula:f,hash:createHash('sha256').update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest('hex'),evidence:evidence[id],now})).length,proposed:result.added.map(p=>({id:p.lookupId,scope:p.scope,bands:p.skinTargetReview?.bands??['dry']})),actualExistingDry:old.map(p=>p.id)}));
  expect(old.every(p=>after.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
- for(const p of result.added){expect(after.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
+ for(const p of result.added){expect(allAfter.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
  // Report actual resolver-filtered candidates, not another name-based catalog estimate.
  const knownBlockers={};
