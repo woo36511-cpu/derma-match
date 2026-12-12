@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T18:46:30Z",
+  "updatedAt": "2026-12-12T18:48:32Z",
   "baseCommit": "ce593479a884224b69a6a11132b6309298f1e791",
   "queue": [
     {
@@ -64154,7 +64154,8 @@
         "listed:9f4a7d13772ff1f1849b367a",
         "listed:43c11e756525920d34d7a3d4"
       ],
-      "note": "운영 alias는 0bc40443 READY. 직전 운영 요청 00:45:20 KST에 같은 22:15 구간을 사용했고 다음 요청은 최소 간격상 06:45:20 KST 이후 가능. 이전 일일 한도 거절 이후 더 최근 성공 확인."
+      "note": "운영 alias는 0bc40443 READY. 직전 운영 요청 00:45:20 KST에 같은 22:15 구간을 사용했고 다음 요청은 최소 간격상 06:45:20 KST 이후 가능. 이전 일일 한도 거절 이후 더 최근 성공 확인.",
+      "previousDeploymentUiSamplesStillUnverified": []
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -64191,13 +64192,33 @@
             "name": "아로마티카 바이탈라이징 로즈마리 포어 클리어링 폼",
             "volume": "150ml",
             "observed": "세안제·클렌징, 국내 전성분 확인됨, 공식 SKU 2212 링크"
+          },
+          {
+            "id": "listed:e29d00addafadadedcbfcde1",
+            "name": "아로셀 히알 B5 수딩 젤 클렌저",
+            "category": "cleanser",
+            "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+          },
+          {
+            "id": "listed:007484994c7226d4d52a1fb0",
+            "name": "아로셀 콜라겐 글로우 토너",
+            "category": "toner",
+            "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+          },
+          {
+            "id": "listed:850e1d999d78729c82980fdc",
+            "name": "아로셀 슈퍼 콜라겐 부스터 세럼",
+            "category": "serum",
+            "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+          },
+          {
+            "id": "listed:f30333c8d1d41d8e0f2c8008",
+            "name": "아로셀 히알 B5 수딩 크림",
+            "category": "moisturizer",
+            "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
           }
         ],
         "remainingUiIds": [
-          "listed:e29d00addafadadedcbfcde1",
-          "listed:007484994c7226d4d52a1fb0",
-          "listed:850e1d999d78729c82980fdc",
-          "listed:f30333c8d1d41d8e0f2c8008",
           "listed:b22ef458bf47cd640cd2821a",
           "listed:8cb8513d372d97fe048a4d99",
           "listed:a09e67190652c8efab5833b7",
@@ -64226,7 +64247,8 @@
           "listed:e8a797f2a269db78c770e1e3",
           "listed:762e1433f6c555b97514ecfe",
           "listed:19d959e29b58d6178ae167d1"
-        ]
+        ],
+        "lastFollowUpVerifiedAt": "2026-12-12T18:48:32Z"
       }
     },
     "oldPendingPr": 692,
@@ -65512,7 +65534,12 @@
     ],
     "newCandidateProductLines": 1,
     "mainSearchRegistered": [],
-    "productionSearchVerified": [],
+    "productionSearchVerified": [
+      "listed:e29d00addafadadedcbfcde1",
+      "listed:007484994c7226d4d52a1fb0",
+      "listed:850e1d999d78729c82980fdc",
+      "listed:f30333c8d1d41d8e0f2c8008"
+    ],
     "nextBrandKey": "아이뽀",
     "blockedSources": [],
     "unconfirmedSources": [
@@ -65528,7 +65555,8 @@
     },
     "queueValidation": {
       "latestMain": "ce593479a884224b69a6a11132b6309298f1e791",
-      "note": "기존 원장 대기열 유지. main 대비 배포 대기 변경은 기존 브랜드의 검색 7건 및 클렌징밤 범위 변경."
+      "note": "기존 원장 대기열 유지. main 대비 배포 대기 변경은 기존 브랜드의 검색 7건 및 클렌징밤 범위 변경.",
+      "checkedRetailRows": 4268
     },
     "searchPrs": [
       {
@@ -65541,7 +65569,53 @@
         ]
       }
     ],
-    "latestObservedMain": "ce593479a884224b69a6a11132b6309298f1e791"
+    "latestObservedMain": "ce593479a884224b69a6a11132b6309298f1e791",
+    "productionReferenceSamples": [
+      {
+        "id": "listed:e29d00addafadadedcbfcde1",
+        "name": "아로셀 히알 B5 수딩 젤 클렌저",
+        "category": "cleanser",
+        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+      },
+      {
+        "id": "listed:007484994c7226d4d52a1fb0",
+        "name": "아로셀 콜라겐 글로우 토너",
+        "category": "toner",
+        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+      },
+      {
+        "id": "listed:850e1d999d78729c82980fdc",
+        "name": "아로셀 슈퍼 콜라겐 부스터 세럼",
+        "category": "serum",
+        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+      },
+      {
+        "id": "listed:f30333c8d1d41d8e0f2c8008",
+        "name": "아로셀 히알 B5 수딩 크림",
+        "category": "moisturizer",
+        "observed": "운영 검색 결과에 해당 분류·제품명·전성분 검수 전 표시와 루틴 담기 버튼 확인"
+      }
+    ],
+    "latestUiVerification": {
+      "checkedAt": "2026-12-12T18:48:32Z",
+      "commit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc"
+    },
+    "alternativeSourceChecks": [
+      {
+        "brand": "미닉",
+        "scope": "공식 스킨케어 1페이지 및 국내 공개 판매 자료",
+        "url": "https://minic.store/product/list.html?cate_no=60",
+        "observation": "30ml는 다른 공개 자료에서 증정 표기만 확인. 독립 단품 근거 미확인.",
+        "discoveryUrl": "https://www.hwahae.co.kr/search?q=%EB%AF%B8%EB%8B%89&type=goods"
+      },
+      {
+        "brand": "미샤",
+        "scope": "올리브영 공개 브랜드관",
+        "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003266",
+        "observation": "브랜드관 접근 확인. 전체 상품 페이지 및 추가 단품 상세 미확인."
+      }
+    ]
   },
   "formulaReviewHandoffs": [
     {
