@@ -28,8 +28,11 @@ test("current source evidence produces an append-only, runtime-eligible proposal
   const evidencePath = path.resolve("src/data/catalogQualificationEvidence.json");
   const evidenceById = fs.existsSync(evidencePath) ? JSON.parse(fs.readFileSync(evidencePath,"utf8")) : {};
   const before = JSON.stringify(approvals);
+  const baseline=proposeApprovals({listings,formulas,approvals,evidenceById,occupiedProducts,scopeCheck:getAdultFacialScopeIssue,eligibleCheck:p=>eligible(p,listings,formulas),basicRecords:basicRegistry.records});
   const result = proposeApprovals({listings,formulas,approvals,evidenceById,alternateEvidenceById:alternateEvidence,occupiedProducts,
     scopeCheck:getAdultFacialScopeIssue,eligibleCheck:p=>eligible(p,listings,formulas),basicRecords:basicRegistry.records});
+  const summarize=x=>({added:x.added.map(p=>p.lookupId),blocked:x.blocked.length,actionable:x.reviewQueue.length,deferred:x.deferred.length});
+  console.log("ALTERNATE_SOURCE_ACTUAL_COMPARISON "+JSON.stringify({before:summarize(baseline),after:summarize(result),records:Object.keys(alternateEvidence).length,reviewedRecords:Object.values(alternateEvidence).filter(x=>x.status==="reviewed").length}));
   expect(result.approvals.slice(0, approvals.length)).toEqual(approvals);
   expect(JSON.stringify(approvals)).toBe(before);
   const ids = new Set([...occupiedProducts.map(p=>String(p.id)), ...approvals.map(p=>String(p.id))]);
