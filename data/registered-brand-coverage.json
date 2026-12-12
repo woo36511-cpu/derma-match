@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T02:39:41.505Z",
+  "updatedAt": "2026-12-12T03:42:38.770Z",
   "baseCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
   "queue": [
     {
@@ -2383,10 +2383,10 @@
   "nextBrandKey": "아누아",
   "counts": {
     "queue": 475,
-    "brandsChecked": 263,
-    "brandsFullyCovered": 11,
-    "newCandidates": 11,
-    "pendingPublication": 6
+    "brandsChecked": 264,
+    "brandsFullyCovered": 10,
+    "newCandidates": 16,
+    "pendingPublication": 11
   },
   "brands": {
     "스콧해미쉬": {
@@ -61425,7 +61425,7 @@
         "SeedBee"
       ],
       "checkedAt": "2026-12-12T02:39:41.505Z",
-      "status": "complete",
+      "status": "partial",
       "sources": [
         {
           "scope": "국내 공식몰 전체상품",
@@ -61515,7 +61515,8 @@
         }
       ],
       "unconfirmed": [
-        "올리브영 브랜드관은 공개 브랜드·분류 존재를 확인했으나 동적 상품 목록 총량은 읽을 수 없어 공식몰 전수 결과와 별도로 수치 계산하지 않음."
+        "올리브영 브랜드관은 공개 브랜드·분류 존재를 확인했으나 동적 상품 목록 총량은 읽을 수 없어 공식몰 전수 결과와 별도로 수치 계산하지 않음.",
+        "공식 전체상품 페이지 2·3의 시점별 총량 차이와 올리브영 동적 목록 마지막 페이지가 미확인이라 전수 완료로 집계하지 않음."
       ],
       "excluded": [
         {
@@ -61539,14 +61540,169 @@
           "reason": "기존 제외 범위"
         }
       ],
-      "nextAction": "새 누락 후보 없음. 기존 페이셜 이슬솝 ID와 국내 판매 출처를 유지하고 다음 브랜드 아누아로 진행."
+      "nextAction": "기존 페이셜 이슬솝 ID는 유지. 공식 전체상품 현행 페이지 총량과 올리브영 공개 목록의 마지막 범위를 다시 확인할 때까지 일부 확인으로 유지.",
+      "coverageCorrection": {
+        "correctedAt": "2026-12-12T03:42:38.770Z",
+        "previousStatus": "complete",
+        "reason": "공식 전체상품 페이지 2·3의 수집 시점별 총량이 33~34개로 달랐고 올리브영 동적 상품 목록의 마지막 페이지를 확인하지 못해 전수 완료 근거가 부족함. 확인한 제품·기존 검색 ID는 유지."
+      }
+    },
+    "아누아": {
+      "brand": "아누아",
+      "aliases": [
+        "ANUA",
+        "Anua"
+      ],
+      "checkedAt": "2026-12-12T03:42:38.770Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "국내 공식몰 ALL",
+          "url": "https://anua.kr/product/list.html?cate_no=87",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "lastPage": 5,
+          "status": "last_page_confirmed",
+          "note": "실제 페이지 1~5를 열어 상품 목록과 5페이지 끝을 확인. 세트·마스크·선케어·미용소품은 후보에서 제외."
+        },
+        {
+          "scope": "국내 공식몰 토너/패드",
+          "url": "https://anua.kr/product/list.html?cate_no=88",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 에센스/앰플",
+          "url": "https://anua.kr/product/list.html?cate_no=89",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "not_yet_checked"
+        },
+        {
+          "scope": "국내 공식몰 로션/크림",
+          "url": "https://anua.kr/product/list.html?cate_no=90",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "not_yet_checked"
+        },
+        {
+          "scope": "국내 공식몰 클렌징/스크럽",
+          "url": "https://anua.kr/product/list.html?cate_no=94",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "not_yet_checked"
+        }
+      ],
+      "categories": {
+        "cleanser": "ALL 1~5페이지에서 현행 세안 제품을 대조하고 공식 상세 348의 얼굴 세안 용도·40g·국내 판매·식별 사진을 직접 확인. 유형별 클렌징/스크럽 마지막 페이지는 다음 회차 확인.",
+        "toner": "토너/패드 1~2페이지 마지막 페이지까지 확인. 공식 상세 347의 토너 250ml를 신규 후보로 확인.",
+        "serum": "ALL에서 공식 상세 349의 세럼 50ml를 신규 후보로 확인. 에센스/앰플 유형별 마지막 페이지는 다음 회차 확인.",
+        "moisturizer": "ALL에서 공식 상세 350(밀크 150ml)·363(크림 100ml)의 얼굴 보습 용도와 용량을 확인. 로션/크림 유형별 마지막 페이지는 다음 회차 확인."
+      },
+      "candidates": [
+        {
+          "id": "listed:91e639c0b9775b90ef21ebb0",
+          "brand": "아누아",
+          "brandAlias": "ANUA",
+          "name": "아누아 라이스 70 글로우 밀키 토너",
+          "category": "toner",
+          "volume": "250ml",
+          "sourceProductId": "347",
+          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=347",
+          "image": "https://anua.kr/web/product/big/202412/48ece2a420b5fecb4150f468553772ed.png",
+          "status": "pr_open_ci_pending",
+          "pr": 840,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "listed:c5d97627fe13961b3a293306",
+          "brand": "아누아",
+          "brandAlias": "ANUA",
+          "name": "아누아 라이스 70 인텐시브 모이스처라이징 밀크",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "350",
+          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=350",
+          "image": "https://anua.kr/web/product/big/202412/828272a7997f84998b622cc1005788e4.png",
+          "status": "pr_open_ci_pending",
+          "pr": 840,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "listed:447a823b1ee67ec9842ce7b5",
+          "brand": "아누아",
+          "brandAlias": "ANUA",
+          "name": "아누아 7 라이스 세라마이드 하이드레이팅 베리어 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "349",
+          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=349",
+          "image": "https://anua.kr/web/product/big/202412/4d9facdda7a49744a53e257e1edd6073.png",
+          "status": "pr_open_ci_pending",
+          "pr": 840,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "listed:57b816d0c27a5e16df9100fc",
+          "brand": "아누아",
+          "brandAlias": "ANUA",
+          "name": "아누아 라이스 효소 브라이트닝 클렌징 파우더",
+          "category": "cleanser",
+          "volume": "40g",
+          "sourceProductId": "348",
+          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=348",
+          "image": "https://anua.kr/web/product/big/202412/814503a907b1afffa636824dbcf049d7.png",
+          "status": "pr_open_ci_pending",
+          "pr": 840,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "listed:575684402dd00ec3bf87e3ff",
+          "brand": "아누아",
+          "brandAlias": "ANUA",
+          "name": "아누아 3 세라마이드 판테놀 모이스처 베리어 크림",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "363",
+          "sourceUrl": "https://anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=363",
+          "image": "https://anua.kr/web/product/big/202412/369a250b99d406c180919bbbb44cf19a.png",
+          "status": "pr_open_ci_pending",
+          "pr": 840,
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "existingCatalogCount": 25,
+      "excluded": [
+        {
+          "scope": "기획세트·리필팩·마스크팩·패치·미용소품",
+          "reason": "본품 중복 또는 기존 제외 범위"
+        },
+        {
+          "scope": "선케어",
+          "reason": "이번 네 제품군 신규 조사보다 후순위"
+        }
+      ],
+      "unconfirmed": [
+        "에센스/앰플·로션/크림·클렌징/스크럽 유형별 목록의 실제 마지막 페이지",
+        "ALL 1~5페이지의 나머지 단품 중 기본·공식 확장 카탈로그와의 세부 중복 대조"
+      ],
+      "nextAction": "아누아 유형별 에센스/앰플·로션/크림·클렌징/스크럽을 마지막 페이지까지 이어서 대조하고 PR #840 CI 결과를 확인."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T02:39:41.505Z",
+    "checkedAt": "2026-12-12T03:42:38.770Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T02:39:41.505Z",
+      "checkedAt": "2026-12-12T03:42:38.770Z",
       "latestMain": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
       "latestValidatedMain": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
       "mainWorkflowRunId": 48916235904,
@@ -61668,10 +61824,10 @@
     "newlyMerged": 0,
     "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": null,
-    "newPrHead": null,
-    "newPrStatus": "no_new_search_pr_this_run",
-    "newlySubmitted": false,
+    "newPr": 840,
+    "newPrHead": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
+    "newPrStatus": "ci_in_progress",
+    "newlySubmitted": true,
     "latestReadyProductionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
     "latestReadyProductionAt": "2026-12-12T00:43:03.669Z",
     "otherPendingPrs": [],
@@ -61698,7 +61854,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 6,
+    "nextProductionPending": 11,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -61785,7 +61941,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
     "aliasCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-    "aliasCheckedAt": "2026-12-12T02:39:41.505Z",
+    "aliasCheckedAt": "2026-12-12T03:42:38.770Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -62933,14 +63089,47 @@
   },
   "lastBatch": {
     "checkedBrands": [
+      "아누아"
+    ],
+    "recheckedBrands": [
       "씨드비"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 0,
+    "newCandidates": 5,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
     "productionNewSearchVerified": 0,
-    "pendingValidation": [],
+    "pendingValidation": [
+      {
+        "id": "listed:91e639c0b9775b90ef21ebb0",
+        "sourcePr": 840,
+        "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
+        "status": "ci_in_progress"
+      },
+      {
+        "id": "listed:c5d97627fe13961b3a293306",
+        "sourcePr": 840,
+        "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
+        "status": "ci_in_progress"
+      },
+      {
+        "id": "listed:447a823b1ee67ec9842ce7b5",
+        "sourcePr": 840,
+        "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
+        "status": "ci_in_progress"
+      },
+      {
+        "id": "listed:57b816d0c27a5e16df9100fc",
+        "sourcePr": 840,
+        "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
+        "status": "ci_in_progress"
+      },
+      {
+        "id": "listed:575684402dd00ec3bf87e3ff",
+        "sourcePr": 840,
+        "head": "44b988d016b9c0e74df65c4c22dd9e9297a14d75",
+        "status": "ci_in_progress"
+      }
+    ],
     "pendingProduction": [
       {
         "id": "listed:b74e866bdbee86ae050f00ad",
@@ -62984,16 +63173,17 @@
     "queueValidation": {
       "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
       "count": 475,
-      "brandsChecked": 263,
-      "brandsFullyCovered": 11
+      "brandsChecked": 264,
+      "brandsFullyCovered": 10
     },
     "cumulativeProgress": {
-      "checked": 263,
+      "checked": 264,
       "queue": 475,
-      "percent": 55.37
+      "percent": 55.58
     },
     "unconfirmedSources": [
-      "올리브영 씨드비 브랜드관 동적 상품 목록 총량"
+      "아누아 에센스/앰플·로션/크림·클렌징/스크럽 유형별 마지막 페이지",
+      "씨드비 공식 전체상품 시점별 총량 차이와 올리브영 동적 목록 마지막 페이지"
     ]
   },
   "formulaReviewHandoffs": [
