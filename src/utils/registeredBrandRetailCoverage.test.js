@@ -28,6 +28,7 @@ test.each([
   ["listed:ef30bf3596567d1f5c2109cf", "cleanser", "120g"],
   ["listed:0787076504f7fb0b82f36d93", "serum", "30ml"],
   ["listed:4d52e336ab3fe623c98a9d4f", "serum", "50ml"],
+  ["listed:279e4e9e61333c0ab741f6e3", "moisturizer", "70ml"],
 ])("%s remains searchable and usable in the current routine without recommendation approval", (id, category, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingOnly: true, formulaVerified: false });
