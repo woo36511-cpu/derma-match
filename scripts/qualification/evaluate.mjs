@@ -1,3 +1,4 @@
+import { readUsageProfile } from './cleanserUsageProfile.mjs';
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import { createHash } from 'node:crypto';
@@ -69,7 +70,7 @@ export function qualificationFactResolver({lookupId,formula:f,hash,evidence:e,al
   };
   return {get,conflict};
 }
-export function evaluate({lookupId, listing, formula:f, existing, evidence:e, alternate, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now(), allowUnknownTexture=true}) {
+export function evaluate({lookupId, listing, formula:f, existing, evidence:e, alternate, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now(), allowUnknownTexture=true, includeCleanserUsage=false}) {
   const base = {lookupId,ruleVersion:RULE_VERSION};
   const stop = (status,gaps,extra={}) => ({...base,status,gaps,...extra});
   if (!listing || !f) return stop('hold',['missing_listing_or_formula']);
@@ -92,7 +93,8 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
     activeRoles: ['toneRelated','soothingRelated','barrierRelated','cleansingAbsorbents'].filter(k=>signals[k].length),
     texture:'미확인', irritation:signals.cautionSignals.length ? '개별 성분 주의 신호; 실제 자극도 미확인' : '실제 자극도 미확인',
     hydrationLevel:null, sensitivitySafe:false };
-  const details = {facts,estimates};
+  const cleanserUsageProfile = includeCleanserUsage ? readUsageProfile({lookupId,formula:f,evidence:e,hash,now}) : null;
+  const details = {facts,estimates,...(cleanserUsageProfile && {cleanserUsageProfile})};
   const functional=functionalReview.classifyFunctional({id:lookupId,hash,evidence:e,reviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
   const functionalBlock=functionalReview.functionalGap(functional,{isSun:f.category==='sunscreen'});
   if (existing?.catalogAudit?.status === 'reviewed') {
@@ -165,12 +167,12 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
   return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:isSun?null:t.hydrationLevel,texture,careProfile},draft});
 }
 
-export function evaluateBatch({listings,formulas,approvals=[],evidenceById={},alternateEvidenceById={},scopeCheck=()=>null,allowUnknownTexture=true}) {
+export function evaluateBatch({listings,formulas,approvals=[],evidenceById={},alternateEvidenceById={},scopeCheck=()=>null,allowUnknownTexture=true,includeCleanserUsage=false}) {
   const byId=new Map();
   for(const p of listings.products){if(byId.has(p.id)) throw Error(`Duplicate listing: ${p.id}`);byId.set(p.id,p);}
   const existing=new Map();
   for(const p of approvals){if(existing.has(p.lookupId)) throw Error(`Duplicate approval: ${p.lookupId}`);existing.set(p.lookupId,p);}
   const excluded=new Set((listings.discontinued??[]).map(p=>p.id));
   return Object.keys(formulas).sort().map(lookupId=>evaluate({lookupId,listing:byId.get(lookupId),formula:formulas[lookupId],
-    existing:existing.get(lookupId),evidence:evidenceById[lookupId],alternate:alternateEvidenceById[lookupId],excluded:excluded.has(lookupId),scopeIssue:scopeCheck(byId.get(lookupId)),allowUnknownTexture}));
+    existing:existing.get(lookupId),evidence:evidenceById[lookupId],alternate:alternateEvidenceById[lookupId],excluded:excluded.has(lookupId),scopeIssue:scopeCheck(byId.get(lookupId)),allowUnknownTexture,includeCleanserUsage}));
 }
