@@ -42,6 +42,30 @@ class Tests(unittest.TestCase):
         with self.assertRaises(Hold): match(P,'미나리 진정 세럼')
     def test_other_name(self):
         with self.assertRaises(Hold): match(P,'미나리 진정 토너 50ml')
+    def test_same_item_offer_only_exact_registered_page_is_reviewable(self):
+        p={**P,'listingUrl':U}
+        for title in ('[1+1] 미나리 진정 세럼 50ml','미나리 진정 세럼 50ml x 2','미나리 진정 세럼 50ml, 2개','미나리 진정 세럼 50ml 기획세트'):
+            self.assertEqual(candidate(p,html(name=title),U)[0],I)
+            with self.assertRaises(Hold): candidate(P,html(name=title),U)
+        for title in ('[1+1] 미나리 진정 세럼 100ml','[1+1] 미나리 진정 세럼','미나리 진정 세럼 50ml + 토너 50ml 세트','미나리 진정 세럼 50ml 리필','미나리 진정 세럼 50ml 증정'):
+            with self.assertRaises(Hold): candidate(p,html(name=title),U)
+        with self.assertRaises(Hold): candidate({**p,'volume':None},html(name='[1+1] 미나리 진정 세럼 50ml'),U,allow_missing_volume=True)
+        with self.assertRaises(Hold): candidate(p,html(name='[1+1] 미나리 진정 세럼 50ml',url=U.replace('113','114')),U)
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        class Mock:
+            def get(self,u,hosts,limit):
+                if u==U: return html(name='[1+1] 미나리 진정 세럼 50ml').encode(),'text/html',u
+                return b.getvalue(),'image/png',u
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['visualProductVerified'])
+        self.assertFalse(v['rightsConfirmed'])
+        old={'identity':p,'reason':'bundle_or_variant','attempts':1,'matcherRevision':12}
+        self.assertTrue(can_revisit(old,policy))
+        self.assertFalse(can_revisit({**old,'matcherRevision':13},policy))
+        self.assertFalse(can_revisit({**old,'reason':'http_403'},policy))
+        self.assertFalse(can_revisit(old,{P['brand']:{'collectionAccessDenied':True}}))
     def test_bundle(self):
         with self.assertRaises(Hold): match(P,'미나리 진정 세럼 50ml x 2')
     def test_explicit_non_single_catalog_offers_are_not_collected(self):
@@ -259,6 +283,8 @@ class Tests(unittest.TestCase):
         self.assertIsNone(collection_source({**p,'volume':'100ml'},policy))
         self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'accessAllowed':False}}}))
         self.assertIsNone(collection_source(p,{'__retailer_products__':{p['id']:{**e,'gtin':'8801234567890'}}}))
+        no_barcode={k:v for k,v in e.items() if k!='gtin'}
+        self.assertEqual(collection_source(p,{'__retailer_products__':{p['id']:no_barcode}}),e['page'])
         p={**p,'officialUrl':U}
         self.assertEqual(collection_source(p,{**policy,p['brand']:{'page_hosts':['rataplan.co.kr']}}),U)
         self.assertIsNone(collection_source(p,{**policy,p['brand']:{'collectionAccessDenied':True}}))
@@ -297,10 +323,62 @@ class Tests(unittest.TestCase):
         v=collect(p,policy,Mock(),set(),set())
         self.assertEqual(v['sourceType'],'retailer'); self.assertEqual(v['status'],'review_required')
         self.assertFalse(v['rightsConfirmed']); self.assertFalse(v['visualProductVerified'])
-        for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml 기획'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
+        no_barcode={k:v for k,v in e.items() if k!='gtin'}
+        original=n.pop('gtin13')
+        try:
+            optional=collect(p,{'__retailer_products__':{p['id']:no_barcode}},Mock(),set(),set())
+            self.assertEqual(optional['method'],'retailer_identity_jsonld_review')
+            self.assertFalse(optional['visualProductVerified'])
+        finally:
+            n['gtin13']=original
+        # One reviewed source suffices; no extra structured product URL is needed.
+        original_url=n.pop('url')
+        try:
+            self.assertEqual(collect(p,policy,Mock(),set(),set())['status'],'review_required')
+        finally:
+            n['url']=original_url
+        original_title=n['name']
+        try:
+            for title in ('[1+1] '+original_title, original_title+' 기획', original_title+' x 2'):
+                n['name']=title
+                v=collect(p,policy,Mock(),set(),set())
+                self.assertEqual(v['method'],'retailer_same_item_offer_review')
+                self.assertEqual(v['status'],'review_required')
+                self.assertFalse(v['visualProductVerified'])
+                self.assertFalse(v['rightsConfirmed'])
+        finally:
+            n['name']=original_title
+        for key,value in [('gtin13','8801234567890'),('brand','다른브랜드'),('name',p['name']+' 100ml'),('name',p['name']+' 50ml + 다른제품 30ml 증정'),('name',p['name']),('url',e['page'].replace('123','124')),('image','https://cdn.example/assets/other.png')]:
             original=n[key]; n[key]=value
             with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
             n[key]=original
+
+    def test_retailer_title_volume_without_catalog_field_is_review_only(self):
+        p,e,n=self.retailer_fixture()
+        p={**p,'name':p['name']+' 50ml','volume':None}
+        e={**e,'identity':checkpoint_identity(p)}
+        policy={'__retailer_products__':{p['id']:e}}
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']:
+                    return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                return buf.getvalue(),'image/png',url
+        self.assertEqual(collection_source(p,policy),e['page'])
+        v=collect(p,policy,Mock(),set(),set())
+        self.assertEqual(v['status'],'review_required')
+        self.assertIsNone(v['volume'])
+        self.assertTrue(v['volumeEvidencePending'])
+        self.assertFalse(v['visualProductVerified'])
+        n['name']='[1+1] '+p['name']
+        self.assertEqual(collect(p,policy,Mock(),set(),set())['method'],'retailer_same_item_offer_review_volume_pending')
+        for title in (p['name'].replace('50ml','100ml'),p['name'].replace('50ml',''),p['name']+' 100ml'):
+            n['name']=title
+            with self.assertRaises(Hold): collect(p,policy,Mock(),set(),set())
+        for title in (p['name'].replace('50ml',''),p['name']+' 100ml',p['name']+' 기획'):
+            bad={**p,'name':title}
+            self.assertIsNone(collection_source(bad,{'__retailer_products__':{p['id']:{**e,'identity':checkpoint_identity(bad)}}}))
+        self.assertIsNone(p['volume'])
 
     def test_catalog_title_size_requires_exact_sku_and_stays_pending(self):
         p={**P,'name':P['name']+' 50ml','volume':None}
