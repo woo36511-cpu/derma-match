@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:04:12Z",
+  "updatedAt": "2026-12-12T12:06:52Z",
   "baseCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
   "queue": [
     {
@@ -63219,13 +63219,19 @@
       "nextProductionSlotAt": "2026-12-12T13:15:00.000Z",
       "historicalQuotaFailureSupersededByReadyDeployment": true,
       "pendingSearchLookupIds": [
+        "listed:e29d00addafadadedcbfcde1",
+        "listed:007484994c7226d4d52a1fb0",
+        "listed:850e1d999d78729c82980fdc",
+        "listed:f30333c8d1d41d8e0f2c8008",
+        "listed:b22ef458bf47cd640cd2821a",
+        "listed:8cb8513d372d97fe048a4d99",
+        "listed:a44014cb994fe52571fc8b96",
+        "listed:a09e67190652c8efab5833b7",
+        "listed:6d8a525fed0968f759a04ed3",
         "listed:f2fc8c97cd861259235d4aeb",
         "listed:879293810ccbb3dae7089bd4",
         "listed:35fcfc0b62cb8e65cbabddb5",
-        "listed:5946e5fedf8fa323239d16e0",
-        "listed:a44014cb994fe52571fc8b96",
-        "listed:a09e67190652c8efab5833b7",
-        "listed:6d8a525fed0968f759a04ed3"
+        "listed:5946e5fedf8fa323239d16e0"
       ],
       "latestRequestState": "READY",
       "recentRequestStates": [
@@ -63338,7 +63344,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 7,
+    "nextProductionPending": 13,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -64628,7 +64634,8 @@
           "listed:bd9f7ed77d92959182ad41e3",
           "listed:d46ef7a644b5daeba85056c9"
         ],
-        "status": "main_pr_latest_head_ci_pending"
+        "status": "main_pr_latest_head_ci_pending",
+        "runId": 48971984907
       },
       {
         "pr": 849,
@@ -64783,6 +64790,16 @@
       "head": "df03d13675fa5f44a67d1fd9ac2c5fcd371fb308",
       "mergeCommit": "9f63638d90d852ca6262207a0145086b904e5926",
       "alreadyInProductionAncestor": true
+    },
+    "photoPublicationVerification": {
+      "checkedAt": "2026-12-12T12:06:52Z",
+      "pr": 764,
+      "productionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "aliasDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
+      "implementationPresent": true,
+      "representativeProductId": "listed:55deeb13ce6014c6a5ad3443",
+      "photoVisible": true,
+      "representativeOnly": true
     }
   },
   "formulaReviewHandoffs": [
