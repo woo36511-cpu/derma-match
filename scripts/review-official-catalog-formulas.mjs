@@ -9,6 +9,7 @@ import { promisify } from "node:util";
 import parse5 from "parse5";
 import { ingredientsInfo } from "../src/data/ingredients.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
+import { extractOfficialFormula } from "../server/officialCosmetics.mjs";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
 import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
@@ -240,6 +241,23 @@ export function analyzeOfficialFormula(html, product) {
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = standardFields;
+  // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
+  if (product.id === "listed:6360979ff31a485a3140337c" && product.brand === "아누아" &&
+      product.category === "moisturizer" && product.volume === "150ml" &&
+      product.officialUrl === "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295" &&
+      standardEvidence.declarationState === "absent" &&
+      ![...standardFields.keys()].some(key => /^(제품명|상품명|(?:내용물의)?(?:용량|중량|용량또는중량|용량및중량))$/u.test(key))) {
+    const extracted = extractOfficialFormula(html, { ...product, key: identity(product.name), amount: product.volume }, product.officialUrl);
+    if (extracted) {
+      const ingredients = extracted.ingredients.map(ingredient => ingredient
+        .replace(/(?<=\p{Script=Hangul})\s+(?=\p{Script=Hangul})/gu, "")
+        .replace(/^1,2-산다이올$/u, "1,2-헥산다이올"));
+      fields = new Map(standardFields);
+      fields.set("제품명", new Set([extracted.name]));
+      fields.set("용량", new Set([extracted.volume]));
+      fields.set("전성분", new Set([ingredients.join(", ")]));
+    }
+  }
   if (product.brand === "에이프릴스킨") fields = aprilskinPopupFields(html, product, identity, standardFields) ?? standardFields;
   if (product.brand === "더스킨하우스") fields = skinHouseProductFields(html, product, identity, standardFields);
   if (product.brand === "케어놀로지") fields = carenologyProductFields(html, product, identity, standardFields);
