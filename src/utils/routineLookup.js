@@ -258,3 +258,9 @@ export function getSearchableCleanserEntries() {
 export function getSearchableRoutinePhotoAuditEntries() {
   return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));
 }
+
+// Read-only audit of excluded canonical entries. Never adds them back into search.
+export function getExcludedCleanserBalmAuditEntries() {
+  return entries.filter(p => getAdultFacialScopeIssue(p) === '클렌징밤 제외 범위')
+    .map(({id,name,brand,category,volume,officialUrl,listingUrl}) => ({id,name,brand,category,volume,officialUrl,listingUrl}));
+}

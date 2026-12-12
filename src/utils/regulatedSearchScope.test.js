@@ -6,7 +6,7 @@ import formulaSources from "../data/listedFormulaSources.json";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import qualificationListings from "./qualificationListings";
-import { getRoutineLookupProduct, getSearchableRoutinePhotoAuditEntries, exactRoutineLookupProducts } from "./routineLookup";
+import { getRoutineLookupProduct, getSearchableRoutinePhotoAuditEntries, exactRoutineLookupProducts, getExcludedCleanserBalmAuditEntries } from "./routineLookup";
 
 const regulatedIds = [
   "listed:86f1f719270bec78aa2be9da",
@@ -82,4 +82,20 @@ test("excludes confirmed lash products from facial search and qualification whil
     expect(qualified.has(id)).toBe(false);
     expect(approved.has(id)).toBe(false);
   }
+});
+
+
+test("explicit cleansing balms stay out of new search and remain available for saved routines", () => {
+  const excluded = getExcludedCleanserBalmAuditEntries();
+  expect(excluded.length).toBeGreaterThan(0);
+  const searchable = new Set(getSearchableRoutinePhotoAuditEntries().map(p => p.id));
+  for (const row of excluded) {
+    const p = getRoutineLookupProduct(row.id);
+    expect(p?.id).toBe(row.id);
+    expect(getAdultFacialScopeIssue(p)).toBe("클렌징밤 제외 범위");
+    expect(searchable.has(row.id)).toBe(false);
+    expect(exactRoutineLookupProducts(p.name,p.category).some(x => x.id === row.id)).toBe(false);
+  }
+  expect(getAdultFacialScopeIssue({category:"moisturizer",name:"보습 밤"})).toBeNull();
+  expect(getAdultFacialScopeIssue({category:"cleanser",name:"클렌징 밀크"})).toBeNull();
 });
