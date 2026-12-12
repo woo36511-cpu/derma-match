@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T19:49:21Z",
-  "baseCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+  "updatedAt": "2026-12-12T20:49:52Z",
+  "baseCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아이소이",
+  "nextBrandKey": "아이오페",
   "counts": {
     "queue": 475,
-    "brandsChecked": 276,
+    "brandsChecked": 277,
     "brandsFullyCovered": 12,
-    "newCandidates": 82,
-    "pendingPublication": 76
+    "newCandidates": 84,
+    "pendingPublication": 78
   },
   "brands": {
     "스콧해미쉬": {
@@ -41499,6 +41499,16 @@
           "https://m.oliveyoung.co.kr/m/mtn/brand/A016998"
         ],
         "newCandidates": 0
+      },
+      "latestAlternativeProductDetailCheck": {
+        "checkedAt": "2026-12-12T20:49:52Z",
+        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005963",
+        "sourceProductId": "A000001005963",
+        "scope": "올리브영 미닉 150ml 1개 상세",
+        "status": "partial_existing_sku_matched",
+        "lookupId": "listed:22f3366bee2962aedeeb562e",
+        "lastPage": null,
+        "observation": "국내 딥 클린 클레이 모공 클렌저 150ml와 기존 검색 ID 일치. 기존 30ml 대기는 별도 단품 근거 미확인 상태 유지."
       }
     },
     "미샤": {
@@ -64212,9 +64222,10 @@
           "stockStatus": "selling_page_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "imageStatus": "official_product_image_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 876,
-          "prHead": "29b05c45197300779f8c6bc58fa69097ba607fa1"
+          "prHead": "29b05c45197300779f8c6bc58fa69097ba607fa1",
+          "mainCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae"
         },
         {
           "id": "listed:4d52e336ab3fe623c98a9d4f",
@@ -64233,9 +64244,10 @@
           "stockStatus": "selling_page_current_stock_unconfirmed",
           "discontinuedStatus": "unconfirmed",
           "imageStatus": "official_product_image_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 876,
-          "prHead": "29b05c45197300779f8c6bc58fa69097ba607fa1"
+          "prHead": "29b05c45197300779f8c6bc58fa69097ba607fa1",
+          "mainCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae"
         },
         {
           "id": "listed:d900da9156351bfb9f7de7be",
@@ -64558,17 +64570,268 @@
         "충돌 항목 현행 포장·고시 및 패드 분류",
         "머드 딥 클렌저 SKU 69 정확한 국내 판매 버전"
       ],
-      "nextAction": "아이소이부터 대기열 진행. #876 전체 CI와 최신 main 호환성을 확인하고 통과 시 SHA 고정 병합. 사진 미확인 후보는 기존 제품 사진 수집 작업에 인계하고, 국내 현행 본품 불명 항목은 비교 대기."
+      "nextAction": "앰플 2개는 main 병합 완료. 다음 허용 운영 배포 후 검색을 확인. 다른 품목은 사진 또는 본품 버전 근거 대기."
+    },
+    "아이소이": {
+      "brand": "아이소이",
+      "aliases": [
+        "아이소이",
+        "ISOI"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-12T20:49:52Z",
+      "sources": [
+        {
+          "scope": "국내 공식 SHOP 전체상품",
+          "url": "https://www.isoi.co.kr/product/goods_list",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4,
+          "status": "last_page_confirmed",
+          "itemsObserved": 224,
+          "note": "무한 스크롤 실제 4묶음과 서로 다른 상품 링크 224개 확인. 묶음·아울렛·별도 브랜드·기초 외 상품 포함, 누락 제품 수에 미포함."
+        },
+        {
+          "scope": "메이크업 클렌징",
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=210",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "itemsObserved": 4,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "세안 클렌징",
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=211",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "itemsObserved": 14,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "스킨/토너",
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=28",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "itemsObserved": 23,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "에센스/앰플",
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=30",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "itemsObserved": 40,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "로션/크림",
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=31",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "itemsObserved": 34,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "올리브영 아이소이 브랜드관 공개 1페이지",
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000730",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "scope": "공개 사이트맵",
+          "url": "https://www.isoi.co.kr/sitemap.xml",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "unconfirmed"
+        },
+        {
+          "scope": "국내 공식몰 상품 상세 SKU 6478 재조회",
+          "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6478",
+          "status": "rate_limited",
+          "httpStatus": 429,
+          "pagesChecked": [],
+          "lastPage": null,
+          "note": "초회 상세에서 50ml 본품을 확인했으나 이후 429가 확인되어 같은 공식 상세 경로의 재요청 중지."
+        }
+      ],
+      "categories": {
+        "cleanser": "메이크업 클렌징과 세안 클렌징 마지막 항목까지 확인. 시카고 버블 2428은 기존 ID 유지. 클렌징 밀크 6222 등 단품 상세와 용량 옵션 대기.",
+        "toner": "스킨/토너 마지막 항목까지 확인. 시카고 미스트 토너 2353은 기존 ID 유지. 네버드라잉 1323·과즙파하 2672 대기.",
+        "serum": "에센스/앰플 마지막 항목까지 확인. 6478 50ml 신규 후보, 나머지 제품 상세와 용량 중복 대기.",
+        "moisturizer": "로션/크림 마지막 항목까지 확인. 6244 70ml 신규 후보 등록 PR 생성. 기존 장수진·일부 흔적크림과 용량 옵션의 동일성은 별도 대조."
+      },
+      "candidates": [
+        {
+          "id": "listed:279e4e9e61333c0ab741f6e3",
+          "brand": "아이소이",
+          "brandAlias": "ISOI",
+          "name": "아이소이 콜라겐 올세라 탄력크림",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "6244",
+          "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6244",
+          "image": "https://dn5hzapyfrpio.cloudfront.net/product/b66/b6635b50-5e52-11f1-97df-81ab9ea61c89.jpeg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-13",
+          "stockStatus": "purchase_button_observed",
+          "discontinuedStatus": "unconfirmed",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6244",
+          "imageStatus": "standalone_70ml_package_confirmed",
+          "imageEvidenceUrl": "https://www.glowpick.com/products/189783",
+          "status": "pr_open_ci_pending",
+          "pr": 878,
+          "prHead": "4a30fabbeea9d61d6565f80a488ae00d080d58f3",
+          "observation": "공식몰 상품정보의 70ml 본품과 구매 버튼 확인. 증정 세럼은 별도 집계하지 않음. 사진은 동일 70ml 본품 단독 이미지."
+        },
+        {
+          "id": "listed:f8f18e1a8db188026bed3ba7",
+          "brand": "아이소이",
+          "brandAlias": "ISOI",
+          "name": "아이소이 NMN 나이아신 기미 토닝 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "6478",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6478",
+          "checkedAt": "2026-12-13",
+          "stockStatus": "purchase_button_observed",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pending_photo_handoff",
+          "photoHandoff": {
+            "owner": "디얼신스 제품 사진 수집",
+            "status": "unverified_standalone_product_photo",
+            "nextAction": "공식 50ml 본품의 식별 가능한 사진 확인."
+          },
+          "observation": "공식 상품정보와 구매 버튼으로 50ml 국내 본품 확인. 유사 이름의 백광기미크림과 다른 품목."
+        }
+      ],
+      "comparisonPending": [
+        {
+          "brand": "아이소이",
+          "name": "소이 프로틴 클렌징 밀크",
+          "category": "cleanser",
+          "sourceProductId": "6222",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6222",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "네버드라잉 토닉",
+          "category": "toner",
+          "sourceProductId": "1323",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1323",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "네버드라잉 블랙라벨 크림에센스",
+          "category": "serum",
+          "sourceProductId": "1324",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1324",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "네버드라잉 블랙라벨 크림",
+          "category": "moisturizer",
+          "sourceProductId": "1325",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1325",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "히알눈꽃딸기 수분탄력 젤리 크림",
+          "category": "moisturizer",
+          "sourceProductId": "6592",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6592",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "백광 기미크림 70ml",
+          "category": "moisturizer",
+          "sourceProductId": "5926",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=5926",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "올세라 탄력세럼",
+          "category": "serum",
+          "sourceProductId": "5196",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=5196",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        },
+        {
+          "brand": "아이소이",
+          "name": "과즙파하토너",
+          "category": "toner",
+          "sourceProductId": "2672",
+          "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2672",
+          "checkedAt": "2026-12-13",
+          "status": "pending_direct_detail_comparison",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "국내 본품 상세, 사진 및 검색 카탈로그의 동일품 여부를 확인."
+        }
+      ],
+      "existingLookupIds": [
+        "listed:c81809de35ab23eca71327c7",
+        "listed:02276781b6462d5b42c21a33"
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드 전체 목록의 마지막 페이지와 공식몰 공개 사이트맵",
+        "공식 목록에서 발견한 나머지 본품 상세 전수·용량/리뉴얼 옵션 동일성",
+        "429 이후 아이소이 국내 공식 상세의 연속 조회 범위"
+      ],
+      "nextAction": "신규 브랜드는 아이오페부터 진행. 아이소이 #878 전체 CI 확인 뒤 SHA 고정 병합. 아이소이 미확인 상세는 허용된 독립 국내 판매처에서 이어서 대조."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T19:49:21Z",
+    "checkedAt": "2026-12-12T20:49:52Z",
     "latestPendingProductionGate": {
       "status": "validated_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T19:49:21Z",
-      "latestMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
-      "latestValidatedMain": "115c9177a764c2dfc21b4b6d3040e6fe5ab6bc18",
-      "mainWorkflowRunId": 49017829443,
+      "checkedAt": "2026-12-12T20:49:52Z",
+      "latestMain": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
+      "latestValidatedMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "mainWorkflowRunId": 49024064645,
       "mainWorkflowStatus": "in_progress",
       "mainWorkflowConclusion": null,
       "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
@@ -64577,9 +64840,25 @@
       "slotStartedAt": "2026-12-12T19:15:00.000Z",
       "nextEligibleAt": "2026-12-12T21:45:20.658Z",
       "requestCreatedThisRound": false,
-      "sourcePr": 875,
-      "sourcePrHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
+      "sourcePr": 876,
+      "sourcePrHead": "29b05c45197300779f8c6bc58fa69097ba607fa1",
       "pendingSearchLookupIds": [
+        "listed:db7081701ab22d6eca8db8c5",
+        "listed:b4afdc5e19a85fa944e655a7",
+        "listed:dcdec319dc587b050b461a81",
+        "listed:f492f5029a4c458f6c4fc263",
+        "listed:002812925f7f8f7d63340baf",
+        "listed:9f4a7d13772ff1f1849b367a",
+        "listed:43c11e756525920d34d7a3d4",
+        "listed:05b42660e50eea108a2b61c7",
+        "listed:ef30bf3596567d1f5c2109cf",
+        "listed:0787076504f7fb0b82f36d93",
+        "listed:4d52e336ab3fe623c98a9d4f"
+      ],
+      "note": "운영 alias와 최신 요청은 0bc40443 READY. 04:15 KST 구간 운영 요청 없음. 직전 요청 00:45:20 KST 뒤 최소 6시간이 되는 06:45:20 KST부터 새 요청 판단. 더 최근 운영 성공이 12월 5일의 한도 오류를 대체.",
+      "previousDeploymentUiSamplesStillUnverified": [],
+      "latestValidatedMainWorkflowRunId": 49017829443,
+      "validatedSearchLookupIds": [
         "listed:db7081701ab22d6eca8db8c5",
         "listed:b4afdc5e19a85fa944e655a7",
         "listed:dcdec319dc587b050b461a81",
@@ -64590,18 +64869,7 @@
         "listed:05b42660e50eea108a2b61c7",
         "listed:ef30bf3596567d1f5c2109cf"
       ],
-      "note": "운영 alias와 최신 운영 요청은 0bc40443 READY. 해당 요청은 00:45:20 KST. 04:15 구간에는 생성된 운영 요청이 없으며 6시간 최소 간격에 따라 06:45:20 KST 이후 다시 확인. 이전 일일 한도 오류는 더 최근 성공 배포로 해소.",
-      "previousDeploymentUiSamplesStillUnverified": [],
-      "latestValidatedMainWorkflowRunId": 49014333270,
-      "validatedSearchLookupIds": [
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4"
-      ]
+      "aliasCheckedAt": "2026-12-12T20:49:52Z"
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -64699,16 +64967,15 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+    "mainCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
     "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 876,
-    "newPrHead": "29b05c45197300779f8c6bc58fa69097ba607fa1",
+    "newPr": 878,
+    "newPrHead": "4a30fabbeea9d61d6565f80a488ae00d080d58f3",
     "newPrStatus": "open_ci_pending",
     "newlySubmitted": [
-      "listed:0787076504f7fb0b82f36d93",
-      "listed:4d52e336ab3fe623c98a9d4f"
+      "listed:279e4e9e61333c0ab741f6e3"
     ],
     "latestReadyProductionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
     "latestReadyProductionAt": "2026-12-12T15:45:57.016Z",
@@ -65322,7 +65589,7 @@
       "status": "in_progress",
       "conclusion": null
     },
-    "latestVerifiedMainCandidate": "115c9177a764c2dfc21b4b6d3040e6fe5ab6bc18",
+    "latestVerifiedMainCandidate": "056b311e04cb8ce7f950477031307b6d2a8d8694",
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-11T23:43:41Z",
@@ -65548,7 +65815,7 @@
     "pendingReason": "minimum_six_hours_since_last_production_request_and_pr_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 49017829443,
+    "mainWorkflowRunId": 49024064645,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
@@ -65579,8 +65846,8 @@
       739
     ],
     "mainSearchRegisteredThisRun": [
-      "listed:05b42660e50eea108a2b61c7",
-      "listed:ef30bf3596567d1f5c2109cf"
+      "listed:0787076504f7fb0b82f36d93",
+      "listed:4d52e336ab3fe623c98a9d4f"
     ],
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
@@ -65947,46 +66214,46 @@
       "closedAt": "2026-12-12T04:40:37Z"
     },
     "newPrWorkflowRunIds": [
-      49018019289,
-      49018019057,
-      49018019109,
-      49018019160
+      49024593842,
+      49024593734,
+      49024593731,
+      49024593806
     ],
     "previousSearchRegistrationReconciled": {
-      "pr": 875,
-      "head": "da2f21f616b24e83accedf3d7c41346d00af5272",
-      "status": "merged_awaiting_production",
+      "pr": 876,
+      "head": "29b05c45197300779f8c6bc58fa69097ba607fa1",
+      "mainCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
       "lookupIds": [
-        "listed:05b42660e50eea108a2b61c7",
-        "listed:ef30bf3596567d1f5c2109cf"
+        "listed:0787076504f7fb0b82f36d93",
+        "listed:4d52e336ab3fe623c98a9d4f"
       ],
+      "status": "merged_awaiting_production",
       "workflowRuns": [
         {
-          "id": 49011936141,
+          "id": 49018019289,
           "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49011936045,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49011936088,
+          "id": 49018019057,
           "name": "Qualification evidence dry run",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49011936092,
+          "id": 49018019160,
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 49018019109,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
         }
-      ],
-      "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694"
+      ]
     }
   },
   "queueExclusions": {
@@ -65994,96 +66261,59 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-12T19:49:21Z",
+    "checkedAt": "2026-12-12T20:49:52Z",
     "checkedBrands": [
-      "아이뽀"
+      "아이소이"
     ],
     "recheckedBrands": [
-      "미샤"
+      "미닉"
     ],
     "newCandidates": [
-      "listed:0787076504f7fb0b82f36d93",
-      "listed:4d52e336ab3fe623c98a9d4f",
-      "listed:d900da9156351bfb9f7de7be",
-      "listed:386d3cf5675d7925f61ec71d",
-      "listed:5888d3b426e59b32eb48935d",
-      "listed:e34ccd6dec9fc0edf29da86e",
-      "listed:296a76c48fc4a18feb4a72e9",
-      "listed:2dc8c5727c1153ee7d2f4fdd",
-      "listed:ffcc9e9d5bca470a7fb97847",
-      "listed:5f57a4ae5c1ec41d338518d1"
+      "listed:279e4e9e61333c0ab741f6e3",
+      "listed:f8f18e1a8db188026bed3ba7"
     ],
-    "newCandidateProductLines": 10,
-    "pendingIdentityOrCategoryCount": 7,
+    "newCandidateProductLines": 2,
     "mainSearchRegistered": [
-      "listed:05b42660e50eea108a2b61c7",
-      "listed:ef30bf3596567d1f5c2109cf"
+      "listed:0787076504f7fb0b82f36d93",
+      "listed:4d52e336ab3fe623c98a9d4f"
     ],
     "productionSearchVerified": [],
-    "nextBrandKey": "아이소이",
-    "blockedSources": [],
+    "nextBrandKey": "아이오페",
+    "blockedSources": [
+      {
+        "brand": "아이소이",
+        "url": "https://www.isoi.co.kr/product/goods_detail?goods_no=6478",
+        "httpStatus": 429,
+        "scope": "공식 개별 상품 상세 재조회",
+        "lastPage": null
+      }
+    ],
     "unconfirmedSources": [
-      "아이뽀 공개 사이트맵과 561 네 제품군 전체 페이지",
-      "아이뽀 머드 딥 클렌저 공식 상세가 홈으로 이동",
-      "미샤 공식 목록 및 허용 판매처 전체 페이지"
+      "올리브영 브랜드 전체 목록의 마지막 페이지와 공식몰 공개 사이트맵",
+      "공식 목록에서 발견한 나머지 본품 상세 전수·용량/리뉴얼 옵션 동일성",
+      "429 이후 아이소이 국내 공식 상세의 연속 조회 범위"
     ],
     "cumulativeProgress": {
-      "checked": 276,
+      "checked": 277,
       "queue": 475,
-      "percent": 58.11,
+      "percent": 58.32,
       "fullyCovered": 12
     },
     "queueValidation": {
-      "latestMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
-      "checkedRetailRows": 4270,
-      "note": "기존 대기열의 기준 main 이후 신규 판매처 행은 이미 등록된 브랜드. #872는 기존 바이오더마 조회 ID의 세안제 제형 데이터 변경."
+      "latestMain": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
+      "checkedRetailRows": 4272,
+      "note": "지난 대기열 기준 이후 등록된 2개는 기존 아이뽀 브랜드. 최신 main의 기본·공식 확장·판매처 브랜드 조회와 대조."
     },
-    "latestObservedMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
     "searchPrs": [
-      {
-        "pr": 875,
-        "head": "da2f21f616b24e83accedf3d7c41346d00af5272",
-        "status": "merged_awaiting_production",
-        "lookupIds": [
-          "listed:05b42660e50eea108a2b61c7",
-          "listed:ef30bf3596567d1f5c2109cf"
-        ],
-        "workflowRuns": [
-          {
-            "id": 49011936141,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49011936045,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49011936088,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49011936092,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694"
-      },
       {
         "pr": 876,
         "head": "29b05c45197300779f8c6bc58fa69097ba607fa1",
-        "status": "open_ci_pending",
+        "mainCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
         "lookupIds": [
           "listed:0787076504f7fb0b82f36d93",
           "listed:4d52e336ab3fe623c98a9d4f"
         ],
+        "status": "merged_awaiting_production",
         "workflowRuns": [
           {
             "id": 49018019289,
@@ -66098,27 +66328,62 @@
             "conclusion": "success"
           },
           {
-            "id": 49018019109,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
             "id": 49018019160,
             "name": "Qualification approval proposal",
             "status": "completed",
             "conclusion": "success"
+          },
+          {
+            "id": 49018019109,
+            "name": "Product and app regression checks",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "pr": 878,
+        "head": "4a30fabbeea9d61d6565f80a488ae00d080d58f3",
+        "lookupIds": [
+          "listed:279e4e9e61333c0ab741f6e3"
+        ],
+        "status": "open_ci_pending",
+        "workflowRuns": [
+          {
+            "id": 49024593842,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 49024593734,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49024593731,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49024593806,
+            "name": "Basic care approval contract review",
+            "status": "in_progress",
+            "conclusion": null
           }
         ],
-        "nextAction": "최신 head 전체 검사·빌드 성공과 실제 main 통합 범위를 확인한 후 SHA 고정 병합."
+        "nextAction": "최신 head 전체 회귀·빌드 및 main 호환성 확인 후 SHA 고정 병합."
       }
     ],
+    "latestObservedMain": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
     "publication": {
       "status": "validated_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T19:49:21Z",
-      "latestMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
-      "latestValidatedMain": "115c9177a764c2dfc21b4b6d3040e6fe5ab6bc18",
-      "mainWorkflowRunId": 49017829443,
+      "checkedAt": "2026-12-12T20:49:52Z",
+      "latestMain": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
+      "latestValidatedMain": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+      "mainWorkflowRunId": 49024064645,
       "mainWorkflowStatus": "in_progress",
       "mainWorkflowConclusion": null,
       "productionCommit": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
@@ -66127,9 +66392,25 @@
       "slotStartedAt": "2026-12-12T19:15:00.000Z",
       "nextEligibleAt": "2026-12-12T21:45:20.658Z",
       "requestCreatedThisRound": false,
-      "sourcePr": 875,
-      "sourcePrHead": "da2f21f616b24e83accedf3d7c41346d00af5272",
+      "sourcePr": 876,
+      "sourcePrHead": "29b05c45197300779f8c6bc58fa69097ba607fa1",
       "pendingSearchLookupIds": [
+        "listed:db7081701ab22d6eca8db8c5",
+        "listed:b4afdc5e19a85fa944e655a7",
+        "listed:dcdec319dc587b050b461a81",
+        "listed:f492f5029a4c458f6c4fc263",
+        "listed:002812925f7f8f7d63340baf",
+        "listed:9f4a7d13772ff1f1849b367a",
+        "listed:43c11e756525920d34d7a3d4",
+        "listed:05b42660e50eea108a2b61c7",
+        "listed:ef30bf3596567d1f5c2109cf",
+        "listed:0787076504f7fb0b82f36d93",
+        "listed:4d52e336ab3fe623c98a9d4f"
+      ],
+      "note": "운영 alias와 최신 요청은 0bc40443 READY. 04:15 KST 구간 운영 요청 없음. 직전 요청 00:45:20 KST 뒤 최소 6시간이 되는 06:45:20 KST부터 새 요청 판단. 더 최근 운영 성공이 12월 5일의 한도 오류를 대체.",
+      "previousDeploymentUiSamplesStillUnverified": [],
+      "latestValidatedMainWorkflowRunId": 49017829443,
+      "validatedSearchLookupIds": [
         "listed:db7081701ab22d6eca8db8c5",
         "listed:b4afdc5e19a85fa944e655a7",
         "listed:dcdec319dc587b050b461a81",
@@ -66140,30 +66421,19 @@
         "listed:05b42660e50eea108a2b61c7",
         "listed:ef30bf3596567d1f5c2109cf"
       ],
-      "note": "운영 alias와 최신 운영 요청은 0bc40443 READY. 해당 요청은 00:45:20 KST. 04:15 구간에는 생성된 운영 요청이 없으며 6시간 최소 간격에 따라 06:45:20 KST 이후 다시 확인. 이전 일일 한도 오류는 더 최근 성공 배포로 해소.",
-      "previousDeploymentUiSamplesStillUnverified": [],
-      "latestValidatedMainWorkflowRunId": 49014333270,
-      "validatedSearchLookupIds": [
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4"
-      ]
+      "aliasCheckedAt": "2026-12-12T20:49:52Z"
     },
     "alternativeSourceChecks": [
       {
-        "brand": "미샤",
-        "checkedAt": "2026-12-12T19:49:21Z",
-        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144177",
-        "sourceProductId": "A000000144177",
-        "scope": "올리브영 국내 단품 상품 상세 1개. 미샤 비타씨플러스 잡티씨 탄력 앰플 40ml 확인. 최신 main의 동일 판매처 ID·용량과 대조.",
+        "brand": "미닉",
+        "checkedAt": "2026-12-12T20:49:52Z",
+        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005963",
+        "sourceProductId": "A000001005963",
+        "scope": "올리브영 미닉 150ml 1개 상세",
         "status": "partial_existing_sku_matched",
-        "lookupId": "listed:118fe3a85504b189de40f72a",
+        "lookupId": "listed:22f3366bee2962aedeeb562e",
         "lastPage": null,
-        "unconfirmed": "미샤 전체 공식 목록 및 허용 판매처 마지막 페이지"
+        "observation": "국내 딥 클린 클레이 모공 클렌저 150ml와 기존 검색 ID 일치. 기존 30ml 대기는 별도 단품 근거 미확인 상태 유지."
       }
     ],
     "relatedPr846": {
@@ -66349,6 +66619,22 @@
       "status": "pending_search_registration",
       "mainCommit": "056b311e04cb8ce7f950477031307b6d2a8d8694",
       "observation": "공식몰 SKU 297의 판매 용량 140g와 전성분 고시 블록 용량 30ml가 다름. 고시 블록에 사용기한 2022-02-19 표기. 현행 고시 적용 여부 미확인. 검색 등록 후 실제 ID 및 국내 본품 버전과 대조."
+    },
+    {
+      "id": "listed:c81809de35ab23eca71327c7",
+      "brand": "시카고",
+      "sourceProductId": "2428",
+      "volume": "200ml",
+      "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2428",
+      "observedAt": "2026-12-12T20:49:52Z",
+      "mainCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
+      "status": "pending_domestic_version_comparison",
+      "observation": "동일 200ml 제품명인 국내 아이소이 공식몰과 롯데면세점 고시의 세정 성분 배열이 다름. 면세점 고시의 적용 로트와 게시·개정일이 확인되지 않아 국내 기존 ID와 전성분 연결은 유지하고 동일 상품인지 검수에 인계.",
+      "evidenceUrls": [
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=2428",
+        "https://www.isoi.co.kr/product/goods_detail?ct=87&goods_no=2428",
+        "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000497447"
+      ]
     }
   ],
   "existingCatalogScopeIssues": {
