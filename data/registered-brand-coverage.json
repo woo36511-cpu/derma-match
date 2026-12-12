@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T23:43:41Z",
-  "baseCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+  "updatedAt": "2026-12-12T02:03:09.559Z",
+  "baseCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "씨널스",
+  "nextBrandKey": "씨드비",
   "counts": {
     "queue": 475,
-    "brandsChecked": 261,
+    "brandsChecked": 262,
     "brandsFullyCovered": 10,
-    "newCandidates": 7,
-    "pendingPublication": 8
+    "newCandidates": 11,
+    "pendingPublication": 6
   },
   "brands": {
     "스콧해미쉬": {
@@ -61109,10 +61109,11 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "available",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_pr_pending_ci",
+          "registration": "merged_main_pending_production",
           "pr": 836,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/836",
-          "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727"
+          "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727",
+          "mainCommit": "43437cdcd9ae86a942a317d7a40b4642c2d506bf"
         },
         {
           "id": "listed:ecd29d15f6ff9a31ca2c4d7d",
@@ -61127,10 +61128,11 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "available",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_pr_pending_ci",
+          "registration": "merged_main_pending_production",
           "pr": 836,
           "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/836",
-          "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727"
+          "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727",
+          "mainCommit": "43437cdcd9ae86a942a317d7a40b4642c2d506bf"
         }
       ],
       "existing": [
@@ -61258,37 +61260,192 @@
           "reason": "아이 전용 제품으로 얼굴용 크림·보습제 신규 범위 제외"
         }
       ],
-      "nextAction": "#836의 전체 CI와 빌드 확인. 다음 브랜드 씨널스를 진행하며 페이스 오일 분류와 매직 포어 매트 크림의 독립 국내 판매 근거만 후속 대조."
+      "nextAction": "병합 커밋 43437cdcd9ae86a942a317d7a40b4642c2d506bf를 씨널스 등록과 함께 다음 운영 배포 후보로 유지. 페이스 오일 분류와 매직 포어 매트 크림 현행 판매 여부는 후속 대조."
+    },
+    "씨널스": {
+      "brand": "씨널스",
+      "aliases": [
+        "SCENEARTH",
+        "SCENE EARTH"
+      ],
+      "checkedAt": "2026-12-12T02:03:09.559Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "국내 공식몰 전체상품",
+          "url": "https://scenearth.co.kr/category/shop/42/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 스킨케어",
+          "url": "https://www.scenearth.co.kr/category/skin-care/49/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 클렌징",
+          "url": "https://scenearth.co.kr/category/cleansing/145/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "GS Shop 씨널스 브랜드관 교차 확인",
+          "url": "https://m.gsshop.com/shop/jbp/grandJbp.gs?jbpBrandCd=1000008562",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "current_domestic_products_cross_checked_not_full_last_page"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징 목록 마지막 페이지와 전체상품 1~3페이지 확인. 씨그널 클렌징 오일 200ml(상품 121)를 누락으로 확인해 PR #838로 등록.",
+        "toner": "공식 스킨케어 목록과 전체상품 1~3페이지 확인. 올리버티아 카밍 밸런스 팩 토너패드 60매(상품 157)를 공식 토너 제품으로 확인해 PR #838로 등록.",
+        "serum": "공식 스킨케어 목록과 전체상품 1~3페이지 확인. 올리버티아 카밍 모공 앰플 30ml(상품 156)를 누락으로 확인해 PR #838로 등록.",
+        "moisturizer": "공식 스킨케어 목록과 전체상품 1~3페이지 확인. 올리버티아 카밍 릴리프 수분 크림 50ml(상품 155)를 등록. 기존 씨트러스트 카밍 크림은 국내 단종 근거가 없어 기존 검색 ID를 유지."
+      },
+      "candidates": [
+        {
+          "id": "listed:e8ead17cd9cc5401ba3ed0e3",
+          "brand": "씨널스",
+          "brandAlias": "SCENEARTH",
+          "name": "씨널스 씨그널 클렌징 오일",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "121",
+          "listingUrl": "https://scenearth.co.kr/product/%EC%94%A8%EA%B7%B8%EB%84%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/121/category/145/display/1/",
+          "image": "https://www.scenearth.co.kr/web/product/small/202506/c42b9e36a9280942202729aec4395674.jpg",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_main_ci_in_progress",
+          "pr": 838,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
+          "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+          "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+          "mainWorkflowRunId": 48916235904
+        },
+        {
+          "id": "listed:f34ae86d0a28e38bece5a6d3",
+          "brand": "씨널스",
+          "brandAlias": "SCENEARTH",
+          "name": "씨널스 올리버티아 카밍 모공 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "156",
+          "listingUrl": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EA%B3%B5-%EC%95%B0%ED%94%8C-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EC%95%B0%ED%94%8C-%ED%83%84%EB%A0%A5%EC%A7%84%EC%A0%95/156/category/49/display/1/",
+          "image": "https://www.scenearth.co.kr/web/product/small/202604/46f7a72f57dd1f3924173aa12f4a17a6.jpg",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_main_ci_in_progress",
+          "pr": 838,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
+          "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+          "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+          "mainWorkflowRunId": 48916235904
+        },
+        {
+          "id": "listed:8238fd50155244ba8fee56cf",
+          "brand": "씨널스",
+          "brandAlias": "SCENEARTH",
+          "name": "씨널스 올리버티아 카밍 밸런스 팩 토너패드",
+          "category": "toner",
+          "volume": "60매",
+          "sourceProductId": "157",
+          "listingUrl": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%8C%A9-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C%EC%98%AC%EB%A6%AC%EB%B8%8C-%EB%A9%80%ED%8B%B0%ED%8C%A8%EB%93%9C-%EC%A6%89%EA%B0%81%EC%A7%84%EC%A0%95/157/category/49/display/1/",
+          "image": "https://www.scenearth.co.kr/web/product/small/202604/4bd680240f21f5e9f7270088d2210938.jpg",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_main_ci_in_progress",
+          "pr": 838,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
+          "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+          "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+          "mainWorkflowRunId": 48916235904
+        },
+        {
+          "id": "listed:5c8b8652f782be4e79ca7ba2",
+          "brand": "씨널스",
+          "brandAlias": "SCENEARTH",
+          "name": "씨널스 올리버티아 카밍 릴리프 수분 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "155",
+          "listingUrl": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC/155/category/49/display/1/",
+          "image": "https://www.scenearth.co.kr/web/product/small/202604/11b6298783e10c66043eb02848a5cdec.jpg",
+          "checkedAt": "2026-12-12",
+          "stockStatus": "available",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_main_ci_in_progress",
+          "pr": 838,
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/838",
+          "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+          "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+          "mainWorkflowRunId": 48916235904
+        }
+      ],
+      "existing": [
+        {
+          "id": "listed:dd5d2551eb273e0acf08055b",
+          "name": "씨널스 씨트러스트 카밍 크림 50ml",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000166922",
+          "status": "existing_search_id_retained_discontinuation_unconfirmed"
+        }
+      ],
+      "unconfirmed": [
+        "GS Shop 브랜드관은 현행 국내 판매 교차 확인에 사용했으나 브랜드관의 실제 마지막 페이지 전수 여부는 미확인. 공식몰 전체상품·스킨케어·클렌징은 마지막 페이지까지 확인함."
+      ],
+      "excluded": [
+        {
+          "name": "씨널스 마스크·마스크 세트",
+          "reason": "마스크 및 세트는 이번 성인 얼굴용 세안제·토너·세럼·크림 신규 검색 범위 제외"
+        }
+      ],
+      "nextAction": "main 병합 커밋 cc77c936ca1aa5aa8da74868e0852512f5f18577의 회귀 검사 run 48916235904 완료 확인 후 2026-12-12 16:15 KST 이후 운영 배포 후보에 포함. 다음 브랜드는 씨드비."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-11T23:43:41Z",
+    "checkedAt": "2026-12-12T02:03:09.559Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hour_interval_and_main_ci_in_progress",
-      "checkedAt": "2026-12-11T23:43:41Z",
-      "latestMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-      "latestValidatedMain": "226065d976487a05b57f616a9468467b2db85604",
-      "mainWorkflowRunId": 48899471957,
+      "checkedAt": "2026-12-12T02:03:09.559Z",
+      "latestMain": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+      "latestValidatedMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+      "mainWorkflowRunId": 48916235904,
       "mainWorkflowStatus": "in_progress",
       "mainWorkflowConclusion": null,
-      "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-      "aliasDeploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
-      "latestRequestCreatedAt": "2026-12-11T18:41:24.970Z",
-      "slotStartedAt": "2026-12-11T19:15:00.000Z",
-      "nextEligibleAt": "2026-12-12T00:41:24.970Z",
+      "productionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+      "aliasDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
+      "latestRequestCreatedAt": "2026-12-12T00:42:29.763Z",
+      "latestReadyAt": "2026-12-12T00:43:03.669Z",
+      "slotStartedAt": "2026-12-12T01:15:00.000Z",
+      "nextEligibleAt": "2026-12-12T06:42:29.763Z",
+      "nextProductionSlotAt": "2026-12-12T07:15:00.000Z",
       "historicalQuotaFailureSupersededByReadyDeployment": true,
       "pendingSearchLookupIds": [
-        "listed:59ad305f882c7c2e06d7acdf",
-        "listed:67348133bb9363f6b5811037",
-        "listed:70b2c04bbb289054734ebd72",
-        "listed:f8dc8c56c93689d376a1b31d",
-        "listed:78b0dc78f1a6568237d14a21",
-        "listed:6b5f8255c59f8819fdabd388",
-        "listed:47ebe9fc4c3dd2ec5813499d",
-        "listed:b22b5c20f383378c41fed991",
-        "listed:ef5e21fd986957ec9bd77006"
+        "listed:b74e866bdbee86ae050f00ad",
+        "listed:ecd29d15f6ff9a31ca2c4d7d",
+        "listed:e8ead17cd9cc5401ba3ed0e3",
+        "listed:f34ae86d0a28e38bece5a6d3",
+        "listed:8238fd50155244ba8fee56cf",
+        "listed:5c8b8652f782be4e79ca7ba2"
       ],
-      "latestMainWorkflowRunId": 48899471957,
+      "latestMainWorkflowRunId": 48916235904,
       "latestMainWorkflowStatus": "in_progress",
       "latestMainWorkflowConclusion": null
     },
@@ -61385,15 +61542,15 @@
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
     "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
-    "newlyMerged": 9,
-    "productionVerified": 6,
+    "newlyMerged": 4,
+    "productionVerified": 1,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 808,
-    "newPrHead": "17513b1352262cbb9ae7ba88bb76e07086971400",
+    "newPr": 838,
+    "newPrHead": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
     "newPrStatus": "merged_pr_ci_success_main_ci_in_progress",
     "newlySubmitted": false,
-    "latestReadyProductionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-    "latestReadyProductionAt": "2026-12-11T18:42:12.344Z",
+    "latestReadyProductionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+    "latestReadyProductionAt": "2026-12-12T00:43:03.669Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -61407,7 +61564,7 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
+    "productionCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
     "productionVerifiedAt": "2026-12-11T05:51:45Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8577,
@@ -61428,8 +61585,35 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
+    "productionDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
     "latestProductionRequest": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "sha": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+      "deploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
+      "target": "production",
+      "createdAt": "2026-12-12T00:42:29.763Z",
+      "requestedAt": "2026-12-12T00:42:29.763Z",
+      "readyAt": "2026-12-12T00:43:03.669Z",
+      "checkedAt": "2026-12-12T02:03:09.559Z",
+      "alias": "dearsince.vercel.app",
+      "slotStartedAt": "2026-12-11T19:15:00.000Z",
+      "nextEligibleAt": "2026-12-12T06:42:29.763Z",
+      "mainWorkflowRunId": 48899471957,
+      "representativeSearchSamples": [
+        {
+          "id": "listed:b22b5c20f383378c41fed991",
+          "name": "썸바이미 아하 바하 파하 30 데이즈 미라클 아크네 클리어 폼",
+          "volume": "100ml",
+          "status": "search_and_add_button_visible",
+          "formulaStatus": "판매 목록 확인 · 전성분 검수 전"
+        }
+      ],
+      "productionSearchVerifiedThisRun": 1,
+      "allProductsVerified": false,
+      "productionCatalogDisplayedCount": 8583,
+      "deploymentCreated": true
+    },
+    "previousProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
       "sha": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
       "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
@@ -61474,56 +61658,11 @@
       "photoPublicationPr764Included": true,
       "deploymentCreated": true
     },
-    "previousProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-11T05:45:13.000Z",
-      "createdAt": "2026-12-11T05:45:16.097Z",
-      "readyAt": "2026-12-11T05:45:57.973Z",
-      "sha": "a0d4067ab188b796018dc20866d870726c7b857c",
-      "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
-      "slotStartedAt": "2026-12-11T01:15:00Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "f6d98c8e9f0f2394e6eccb4abcb9c8e224ce2f7f",
-      "alias": "dearsince.vercel.app",
-      "checkedAt": "2026-12-11T05:51:45Z",
-      "mainWorkflowRunId": 48719874941,
-      "nextEligibleAt": "2026-12-11T11:45:16.097Z",
-      "productionSearchVerifiedThisRun": 3,
-      "representativeSearchSamples": [
-        {
-          "id": "listed:08758904381c756bdd0d4133",
-          "name": "스타라이크 캐모마일 스킨 베리어 크림",
-          "volume": "100ml",
-          "photoVisible": true
-        },
-        {
-          "id": "listed:9189b05727a022e0fef622b3",
-          "name": "스킨푸드 레드빈 트라넥사믹애씨드 스크럽 폼",
-          "volume": "150g"
-        },
-        {
-          "id": "listed:d35ea13358253d1471bcd168",
-          "name": "스타라이크 화이트 포어 LHA 프레시 젤 클렌저",
-          "volume": "150ml"
-        }
-      ],
-      "representativeFormulaDisplaySamples": [
-        {
-          "id": "listed:689eb65cb531bb63d20c3bdb",
-          "status": "verified_formula_label_visible"
-        },
-        {
-          "id": "listed:d0621abb9545ae3cd4829758",
-          "status": "verified_formula_label_visible"
-        }
-      ]
-    },
-    "nextProductionEligibleAt": "2026-12-12T00:41:24.970Z",
+    "nextProductionEligibleAt": "2026-12-12T06:42:29.763Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
-    "aliasCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-    "aliasCheckedAt": "2026-12-11T19:42:11.392Z",
+    "aliasDeploymentId": "dpl_BTGvfXCAVXw1U2yjYoNyarGN4EBa",
+    "aliasCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+    "aliasCheckedAt": "2026-12-12T02:03:09.559Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -62671,254 +62810,105 @@
   },
   "lastBatch": {
     "checkedBrands": [
-      "쏘내추럴"
+      "씨널스"
     ],
     "recheckedBrands": [],
-    "newCandidates": 2,
-    "mainSearchRegistered": 1,
-    "productionSearchVerified": 0,
-    "productionNewSearchVerified": 0,
+    "newCandidates": 4,
+    "mainSearchRegistered": 4,
+    "productionSearchVerified": 1,
+    "productionNewSearchVerified": 1,
+    "mergedPr": 838,
+    "mergeCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+    "mainWorkflowRunId": 48916235904,
+    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowConclusion": null,
     "pendingValidation": [
       {
-        "id": "listed:b74e866bdbee86ae050f00ad",
-        "pr": 836,
-        "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727",
-        "status": "full_ci_in_progress",
-        "runId": 48900005367
+        "id": "listed:e8ead17cd9cc5401ba3ed0e3",
+        "pr": 838,
+        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress",
+        "runId": 48916235904
       },
       {
-        "id": "listed:ecd29d15f6ff9a31ca2c4d7d",
-        "pr": 836,
-        "head": "cc668405d7fad9b8c2e81a71c81c2c4dd487c727",
-        "status": "full_ci_in_progress",
-        "runId": 48900005367
+        "id": "listed:f34ae86d0a28e38bece5a6d3",
+        "pr": 838,
+        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress",
+        "runId": 48916235904
+      },
+      {
+        "id": "listed:8238fd50155244ba8fee56cf",
+        "pr": 838,
+        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress",
+        "runId": 48916235904
+      },
+      {
+        "id": "listed:5c8b8652f782be4e79ca7ba2",
+        "pr": 838,
+        "head": "8f24c9f8dfdd091c47e45a5445cd23d4901e2eb4",
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress",
+        "runId": 48916235904
       }
     ],
     "pendingProduction": [
       {
-        "id": "listed:6c4537001c2e0ad2917bf8fb",
-        "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:817cc9c751cdc8ead650f96b",
-        "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:3821c95b9194e1cd4e8642bc",
-        "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:9f1c45cbbe49ffcb62284284",
-        "sourcePr": 804,
-        "mainCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:55edbb44aef5620aee1876f3",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:0d0b92688f4182a5c28d4d42",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:ceb945010e18b7330efa2540",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:dafd6bdf01f9d9ae7df16de9",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:d33821a07b38a820744c94f6",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:51eb386dd3ba26da204170bd",
-        "sourcePr": 808,
-        "mainCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:55306e79352c4f43ba868bd2",
-        "sourcePr": 811,
-        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:1b2a9cd6f2ce84db6551b46a",
-        "sourcePr": 811,
-        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:372302de86d49cc0807205f7",
-        "sourcePr": 811,
-        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:8e0fa47de98dec14ac6705d6",
-        "sourcePr": 811,
-        "mainCommit": "693206fa9e2c1226e501f1d1d75b65f9441c711e",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:d19ecbaf012883690150b8bf",
-        "sourcePr": 812,
-        "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:4c06b06cf63d0f65c78adbf4",
-        "sourcePr": 812,
-        "mainCommit": "808c91b027a99945cef27d5cb4505bc0190cee4b",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:328f6bad9f6d529e135f12b4",
-        "sourcePr": 814,
-        "mainCommit": "1e1f6c41c5aaad717fdeedf87fecd16b9ec44c0f",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:46b9494cfbfae56f2fb22595",
-        "sourcePr": 814,
-        "mainCommit": "1e1f6c41c5aaad717fdeedf87fecd16b9ec44c0f",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:054eb0d67b622245b521cc3b",
-        "sourcePr": 814,
-        "mainCommit": "1e1f6c41c5aaad717fdeedf87fecd16b9ec44c0f",
-        "status": "deployed_awaiting_individual_ui_confirmation",
-        "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-        "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87"
-      },
-      {
-        "id": "listed:59ad305f882c7c2e06d7acdf",
-        "sourcePr": 823,
-        "mainCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
+        "id": "listed:b74e866bdbee86ae050f00ad",
+        "sourcePr": 836,
+        "mainCommit": "43437cdcd9ae86a942a317d7a40b4642c2d506bf",
         "status": "awaiting_production_gate"
       },
       {
-        "id": "listed:67348133bb9363f6b5811037",
-        "sourcePr": 823,
-        "mainCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
+        "id": "listed:ecd29d15f6ff9a31ca2c4d7d",
+        "sourcePr": 836,
+        "mainCommit": "43437cdcd9ae86a942a317d7a40b4642c2d506bf",
         "status": "awaiting_production_gate"
       },
       {
-        "id": "listed:70b2c04bbb289054734ebd72",
-        "sourcePr": 830,
-        "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
-        "status": "awaiting_production_gate"
+        "id": "listed:e8ead17cd9cc5401ba3ed0e3",
+        "sourcePr": 838,
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress_then_awaiting_production_gate"
       },
       {
-        "id": "listed:f8dc8c56c93689d376a1b31d",
-        "sourcePr": 830,
-        "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
-        "status": "awaiting_production_gate"
+        "id": "listed:f34ae86d0a28e38bece5a6d3",
+        "sourcePr": 838,
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress_then_awaiting_production_gate"
       },
       {
-        "id": "listed:78b0dc78f1a6568237d14a21",
-        "sourcePr": 830,
-        "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
-        "status": "awaiting_production_gate"
+        "id": "listed:8238fd50155244ba8fee56cf",
+        "sourcePr": 838,
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress_then_awaiting_production_gate"
       },
       {
-        "id": "listed:6b5f8255c59f8819fdabd388",
-        "sourcePr": 830,
-        "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
-        "status": "awaiting_production_gate"
-      },
-      {
-        "id": "listed:47ebe9fc4c3dd2ec5813499d",
-        "sourcePr": 830,
-        "mainCommit": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
-        "status": "awaiting_production_gate"
-      },
-      {
-        "id": "listed:b22b5c20f383378c41fed991",
-        "sourcePr": 835,
-        "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-        "status": "awaiting_production_gate"
-      },
-      {
-        "id": "listed:ef5e21fd986957ec9bd77006",
-        "sourcePr": 835,
-        "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-        "status": "classification_fix_awaiting_production_gate"
+        "id": "listed:5c8b8652f782be4e79ca7ba2",
+        "sourcePr": 838,
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "status": "main_ci_in_progress_then_awaiting_production_gate"
       }
     ],
-    "nextBrandKey": "씨널스",
+    "nextBrandKey": "씨드비",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+      "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
       "count": 475,
-      "brandsChecked": 261,
+      "brandsChecked": 262,
       "brandsFullyCovered": 10
     },
     "cumulativeProgress": {
-      "checked": 261,
+      "checked": 262,
       "queue": 475,
-      "percent": 54.95
+      "percent": 55.16
     },
     "unconfirmedSources": [
-      "쏘내추럴 독립 국내 판매처 브랜드관·공개 사이트맵",
-      "시그니처 페이스 오일 제품군 분류",
-      "매직 포어 매트 크림 현행 판매·단종 상태"
+      "GS Shop 씨널스 브랜드관 실제 마지막 페이지 전수 여부"
     ]
   },
   "formulaReviewHandoffs": [
