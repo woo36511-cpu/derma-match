@@ -143,7 +143,41 @@
       "retryCondition": "Wait for exact official 250 ml asset or authorized retailer asset; no repeat failed binary request without new evidence.",
       "productionBrowserVerified": false,
       "publicationAllowed": false,
-      "mainIdentityCheckedAt": "2026-12-04T22:22:59+09:00"
+      "mainIdentityCheckedAt": "2026-12-04T22:22:59+09:00",
+      "alternativePhotoReview20261212_11": {
+        "checkedDate": "2026-12-12",
+        "checkedHourKST": 11,
+        "mainCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+        "mainOfficialPhotoMapMissing": true,
+        "comparisonPage": "https://price.enuri.com/catalog/51380063",
+        "comparisonProductName": "라운드랩 1025 독도 클렌저 250ml [1개]",
+        "referenceImages": [
+          {
+            "image": "https://img.danuri.io/catalog-image/849/418/011/63624d46e95a4921b6dde08c80bb2e1d.jpg",
+            "sourceName": "에누리 가격비교",
+            "sourceType": "price_comparison",
+            "directImageReviewed": true,
+            "visualFinding": "Rendered single upright white tube, vertical 독도 클렌저 / 1025, 라운드랩 label, visible 250ml, blue band and island illustration; no person or separate ad. Exact named product and volume visible, current packaging equivalence unverified.",
+            "sha256": null,
+            "rightsStatus": "prior_permission_needed",
+            "sourceTermsEvidence": "https://www.enuri.com/mobilefirst/login/rule_20230313.jsp, article 12(3) restricts commercial use of service information without prior consent; no reuse permission inferred. Reference only.",
+            "publicationAllowed": false
+          },
+          {
+            "image": "https://contents.lotteon.com/itemimage/20261206113956/LO/28/13/50/69/65/_2/81/35/06/96/6/LO2813506965_2813506966_1.png",
+            "sourceName": "롯데ON (via 에누리 price comparison)",
+            "sourceType": "retailer",
+            "directImageReviewed": true,
+            "visualFinding": "Rendered single white tube with same vertical 1025 / 독도 클렌저 label, broader blue panel, different island and marine illustration. Volume not legible; listed retailer title states 250ml but packaging differs from first image. Do not approve without confirming current matching package and product size.",
+            "sha256": null,
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          }
+        ],
+        "automatedAccessStatus": "not established; no host allowlist change",
+        "nextAction": "Find permitted exact 250ml photo and corroborate current packaging from product page; avoid repeating these reviewed URLs. No automatic retry of these reference images.",
+        "publicationAllowed": false
+      }
     },
     "listed:fb9ed430d47bec1c979c88dd": {
       "id": "listed:fb9ed430d47bec1c979c88dd",
