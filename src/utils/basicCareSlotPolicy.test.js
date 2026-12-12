@@ -1,5 +1,5 @@
 import {createHash} from "crypto";
-import {basicCareScopeBySlot,expandedBasicCareGate} from "./basicCareSlotPolicy";
+import {basicCareScopeBySlot,expandedBasicCareGate,expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare,canOfferBasicCare} from "./basicCareApprovedOptions";
 import {compareBasicCareRecommendations} from "./compareMoisturizerRecommendations";
 import formulas from "../data/verifiedRoutineFormulas.json";
@@ -116,4 +116,13 @@ test("functional states route consistently at runtime",async()=>{
   expect(await selectReviewedBasicCare({...args,evidenceData:{[id]:row}})).toHaveLength(pass?1:0);
   expect(expandedBasicCareGate({slot:"toner",record:r,formula:f,evidence:row,directions:e.facts.useDirections.value,now})).toBe(pass);
  }
+});
+
+test("ordinary water-rinse milk is not lost in the audit queue due to escaped whitespace; no second-cleanse bypass",async()=>{
+ const {f,e}=await fixture("cleanser");
+ const formula={...f,name:"테스트 클렌징 밀크",ingredients:["정제수","글리세린","데실글루코사이드"]};
+ const args={slot:"cleanser",formula,evidence:e,directions:"얼굴에 마사지한 후 미온수로 헹굼"};
+ expect(expandedBasicCareKnownBlocker(args)).toBeNull();
+ expect(expandedBasicCareKnownBlocker({...args,directions:args.directions+". 2차 세안 필수"})).toBe("second_cleanse_required");
+ expect(expandedBasicCareKnownBlocker({...args,formula:{...formula,name:"미셀라 클렌징 밀크"}})).toBe("cleanser_format_outside_policy");
 });

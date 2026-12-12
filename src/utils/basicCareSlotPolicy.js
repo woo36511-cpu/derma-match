@@ -39,12 +39,12 @@ export function expandedBasicCareKnownBlocker({slot,formula,evidence,directions,
  if(functionalBlock)return functionalBlock;
  if(specialClaim.test(claims))return "special_use_claim";
  if(slot==="cleanser"){
-  const milk=/클렌징\\s*밀크|cleansing\\s*milk/iu.test(formula.name);
-  if((alternateCleanser.test(formula.name)&&!milk)||(milk&&/클렌징\\s*오일|미셀라|클렌징\\s*워터|리무버|cleansing\\s*(oil|water)|micellar/iu.test(formula.name)))return "cleanser_format_outside_policy";
+  const milk=/클렌징\s*밀크|cleansing\s*milk/iu.test(formula.name);
+  if((alternateCleanser.test(formula.name)&&!milk)||(milk&&/클렌징\s*오일|미셀라|클렌징\s*워터|리무버|cleansing\s*(oil|water)|micellar/iu.test(formula.name)))return "cleanser_format_outside_policy";
   if(!milk&&!/폼|거품|foam|젤|gel/iu.test(formula.name))return "cleanser_format_outside_policy";
   if(!formula.ingredients.some(x=>rinseSurfactant.test(x)))return "rinse_surfactant_not_confirmed";
   if(typeof directions==="string"&&directions.trim()&&noRinse.test(directions))return "no_rinse_use";
-  if(milk&&/1차\\s*세안\\s*(?:전용|후)|2차\\s*세안\\s*(?:필수|권장)|follow\\s*with\\s*a\\s*second/iu.test(claims))return "second_cleanse_required";
+  if(milk&&/1차\s*세안\s*(?:전용|후)|2차\s*세안\s*(?:필수|권장)|follow\s*with\s*a\s*second/iu.test(claims))return "second_cleanse_required";
  }else{
   if(formula.hydrationSignal!==true||!formula.ingredients.some(x=>humectant.test(cleanIngredient(x))))return "hydration_formula_support_missing";
   if(typeof directions==="string"&&directions.trim()&&directionsRinse.test(directions))return "rinse_off_not_leave_on";
