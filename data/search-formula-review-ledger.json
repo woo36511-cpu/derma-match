@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:00:00Z",
+  "updatedAt": "2026-12-12T14:46:36Z",
   "catalogCommit": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
   "previousVerifiedFormulaRecords": 436,
-  "lastCheckedLookupId": "lookup:aromatica:1954",
+  "lastCheckedLookupId": "listed:8cb8513d372d97fe048a4d99",
   "nextLookupIds": [
-    "listed:9f1c45cbbe49ffcb62284284",
-    "listed:ef970879c55040d5052c6edb",
-    "listed:a09e67190652c8efab5833b7"
+    "listed:328f6bad9f6d529e135f12b4",
+    "listed:46b9494cfbfae56f2fb22595",
+    "listed:054eb0d67b622245b521cc3b"
   ],
   "deferredLookupIds": [
     {
@@ -30337,19 +30337,21 @@
       "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=4894666884",
       "sourceProductId": "431",
       "market": "KR",
-      "checkedAt": "2026-12-12T07:55:22.345Z",
+      "checkedAt": "2026-12-12T14:46:36Z",
       "manufacturer": "그린코스",
       "responsibleDistributor": "(주)엘에프(LF Corp.)",
       "evidenceUrls": [
         "https://athebeauty.com/product/detail.html?product_no=431",
-        "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000897472754&salestrNo=6005&siteNo=6004"
+        "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000897472754&salestrNo=6005&siteNo=6004",
+        "https://m.gsshop.com/prd/prd.gs?ispre=Y&mseq=444059&prdid=1139972904&rank=2"
       ],
       "status": "unverified_full_declaration_truncated",
       "publication": "not_submitted",
-      "reason": "공식몰은 현행 국내 120ml 본품을 확인할 수 있으나 공개 텍스트에 전성분이 없고, 국내 판매처 상품정보고시는 전성분 말미가 잘려 전체 순서를 판독할 수 없음.",
-      "nextAction": "LF몰 현행 단품 고시 또는 동일 국내 120ml 본품의 판독 가능한 포장 후면으로 잘린 말미까지 대조.",
+      "reason": "국내 공식몰 SKU 431에서 현행 120ml 본품·제조사 그린코스·책임판매업자 (주)엘에프를 재확인했다. 신세계몰 공개 고시는 소듐스테아로일… 이후가 잘리고 GS SHOP은 전성분 이미지만 제공해 전체 순서를 판독할 수 없어 기존 보류를 유지.",
+      "nextAction": "LF몰 현행 단품의 전체 상품정보고시 또는 동일 국내 120ml 본품 후면 라벨에서 소듐스테아로일… 이후까지 판독.",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "latestObservation": "2026-12-12 재검수에서 제품 정체성·용량·국내 제조/책임판매 정보는 유지됐으나 공개 전성분 텍스트의 말미 누락이 해소되지 않음."
     },
     {
       "id": "listed:f2fc8c97cd861259235d4aeb",
@@ -30758,7 +30760,7 @@
       "category": "serum",
       "volume": "50ml",
       "sourceUrl": "https://aromatica.co/product/detail.html?cate_no=1&display_group=31&product_no=2477",
-      "checkedAt": "2026-12-12T12:45:13Z",
+      "checkedAt": "2026-12-12T14:46:36Z",
       "ingredients": [],
       "sku": "2477",
       "manufacturer": "아로마티카",
@@ -30771,6 +30773,65 @@
       "productIdBefore": "listed:a09e67190652c8efab5833b7",
       "productIdAfter": "listed:a09e67190652c8efab5833b7",
       "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "reason": "국내 공식 세럼/에센스 목록에서 프랑킨센스 유스 리뉴얼 세럼 50ml가 클리어런스 품절 상태로 남아 있으나, 최신 카탈로그 발견 스냅샷의 공식 정체성과 listed ID 중복이 아직 해소되지 않았다. 판매처 패키지 고시는 50ml 세럼을 포함하지만 listed ID에 직접 활성화할 근거로 사용하지 않음.",
+      "nextAction": "공식 카탈로그 정체성의 기준 ID를 확정하고 동일 국내 50ml 처방인지 대조한 뒤 한 ID에만 전성분을 활성화.",
+      "evidenceUrls": [
+        "https://aromatica.co/product/detail.html?cate_no=1&display_group=31&product_no=2477",
+        "https://www.aromatica.co.kr/category/%EC%84%B8%EB%9F%BC%EC%97%90%EC%84%BC%EC%8A%A4/864/",
+        "https://m.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12896238"
+      ],
+      "latestObservation": "이전 PR #864의 identity_overlap_needs_review를 재현했으며 검색 ID 전후 값은 listed:a09e67190652c8efab5833b7로 동일. 새 활성화 없음."
+    },
+    {
+      "id": "listed:b22ef458bf47cd640cd2821a",
+      "name": "아로셀 슈퍼 콜라겐 부스터 크림",
+      "brand": "아로셀",
+      "category": "moisturizer",
+      "volume": "50g",
+      "sourceProductId": "784",
+      "formulaLookupId": "listed:b22ef458bf47cd640cd2821a",
+      "listingUrl": "https://www.arocell.co.kr/product/detail.html?product_no=784",
+      "sourceUrl": "https://www.arocell.co.kr/product/%EC%8A%88%ED%8D%BC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%81%AC%EB%A6%BC/2135/category/126/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-12T14:46:36Z",
+      "ingredients": [],
+      "status": "unverified_source_product_id_and_formula_conflict",
+      "publication": "hold_no_activation",
+      "reason": "검색 등록은 공식몰 구 상품번호 784를 가리키지만 현행 공식 상세는 상품번호 2135로 노출된다. 신라면세점 고시와 마켓컬리 50g 고시의 전체 전성분도 카프릴릭/카프릭트라이글리세라이드·한련초추출물·인도멀구슬나무잎추출물·드럼스틱씨오일 등에서 서로 달라 현행 국내 처방을 확정할 수 없음.",
+      "nextAction": "아로셀 현행 상품번호 2135의 공식 전체 고시 또는 동일 국내 50g 포장 후면을 확보하고, 구 상품번호 784와 동일 처방인지 확인.",
+      "evidenceUrls": [
+        "https://www.arocell.co.kr/product/%EC%8A%88%ED%8D%BC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%81%AC%EB%A6%BC/2135/category/126/display/1/",
+        "https://m.shilladfs.com/estore/kr/en/p/6123799?recommDiv=05",
+        "https://www.kurly.com/goods/1001395282"
+      ],
+      "version": "국내 50g 현행 제품으로 보이나 sourceProductId 및 처방 버전 연결 보류",
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false
+    },
+    {
+      "id": "listed:8cb8513d372d97fe048a4d99",
+      "name": "아로마티카 듀얼 리프트 에센스",
+      "brand": "아로마티카",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "2830",
+      "formulaLookupId": "listed:8cb8513d372d97fe048a4d99",
+      "listingUrl": "https://aromatica.co/product/detail.html?product_no=2830",
+      "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2830",
+      "market": "KR",
+      "checkedAt": "2026-12-12T14:46:36Z",
+      "ingredients": [],
+      "status": "unverified_domestic_declaration_unreadable",
+      "publication": "hold_no_activation",
+      "reason": "글로벌 공식몰에는 100ml 전체 INCI가 공개됐지만 국내 공식 상품 2830의 전체 한국어 고시를 판독할 수 없어 해외판 근거만으로 국내 처방을 활성화하지 않음.",
+      "nextAction": "아로마티카 국내 공식몰 상품번호 2830의 전체 고시 또는 동일 국내 100ml 포장 후면을 확보해 글로벌 59개 INCI와 순서·버전을 대조.",
+      "evidenceUrls": [
+        "https://aromatica.co/product/detail.html?product_no=2830",
+        "https://global.aromatica.co/collections/skin-care/products/dual-lift-essence-100ml"
+      ],
+      "version": "국내 공식몰 SKU 2830·100ml 정체성 확인, 국내 전체 전성분 보류",
+      "recommendationEligibilityModified": false,
       "userRecordsModified": false
     }
   ],
@@ -30782,139 +30843,58 @@
   },
   "catalogCountCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
   "lastBatch": {
-    "checkedAt": "2026-12-12T14:00:00Z",
+    "checkedAt": "2026-12-12T14:46:36Z",
     "catalogCommit": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
     "lookupIds": [
-      "lookup:aromatica:1146",
-      "lookup:aromatica:1305",
-      "lookup:aromatica:1954"
+      "listed:9f1c45cbbe49ffcb62284284",
+      "listed:ef970879c55040d5052c6edb",
+      "listed:a09e67190652c8efab5833b7",
+      "listed:b22ef458bf47cd640cd2821a",
+      "listed:8cb8513d372d97fe048a4d99"
     ],
     "reusedExistingVerifiedEvidence": [
-      "lookup:aromatica:1146",
-      "lookup:aromatica:1305",
-      "lookup:aromatica:1954"
+      "listed:9f1c45cbbe49ffcb62284284"
     ],
     "newlyVerifiedSourceIds": [],
-    "unchangedHolds": [],
-    "newlyRestoredFormulaIds": [
-      "lookup:aromatica:1146",
-      "lookup:aromatica:1305",
-      "lookup:aromatica:1954"
+    "unchangedHolds": [
+      "listed:ef970879c55040d5052c6edb",
+      "listed:a09e67190652c8efab5833b7"
     ],
-    "newlyMergedFormulaIds": [
-      "lookup:aromatica:1146",
-      "lookup:aromatica:1305",
-      "lookup:aromatica:1954"
+    "newHolds": [
+      "listed:b22ef458bf47cd640cd2821a",
+      "listed:8cb8513d372d97fe048a4d99"
     ],
+    "newlyMergedFormulaIds": [],
     "counts": {
       "newlyVerifiedSources": 0,
-      "reused": 3,
-      "unchangedHolds": 0,
-      "newlyRestored": 3,
-      "newlyMerged": 3
+      "reused": 1,
+      "unchangedHolds": 2,
+      "newHolds": 2,
+      "newlyMerged": 0
     },
-    "pr": {
-      "number": 868,
-      "url": "https://github.com/woo36511-cpu/derma-match/pull/868",
-      "head": "df5c68056bdb44158e733edd23be68083bd0e58d",
-      "status": "merged_full_ci_read_only_replay_success",
-      "readOnlyReplayRunId": 48981137652,
-      "regressionRunId": 48981137634,
-      "mergeCommit": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
-      "mergedAt": "2026-12-12T14:00:00Z",
-      "workflowRuns": [
-        {
-          "id": 48981137770,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137659,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137861,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137660,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137681,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137646,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137634,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48981137652,
-          "name": "Formula publication replay (read only)",
-          "status": "completed",
-          "conclusion": "success"
-        }
+    "previousMergedBatch": {
+      "lookupIds": [
+        "lookup:aromatica:1146",
+        "lookup:aromatica:1305",
+        "lookup:aromatica:1954"
       ],
-      "failedSupersededHead": {
-        "head": "5b238e0205f2ac734ada6b07e49ef25a32de37e5",
-        "regressionRunId": 48979299468,
-        "readOnlyReplayRunId": 48979299460,
-        "reason": "복구한 3개 활성 전성분과 formulaRecheckArchive.currentlyActive=false 상태 불일치",
-        "resolution": "세 ID의 보관 원장 활성 상태를 실제 게시 상태와 일치시키고 최신 head 전체 회귀 및 읽기 전용 게시 재현 재검증",
-        "productIdsBeforeAfter": {
-          "lookup:aromatica:1146": "lookup:aromatica:1146",
-          "lookup:aromatica:1305": "lookup:aromatica:1305",
-          "lookup:aromatica:1954": "lookup:aromatica:1954"
-        },
-        "dataLossObserved": false
-      },
-      "mainWorkflowRunId": 48982773724,
-      "mainWorkflowStatus": "in_progress",
-      "mainWorkflowConclusion": null
+      "pr": {
+        "number": 868,
+        "mergeCommit": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
+        "status": "merged_full_ci_read_only_replay_success"
+      }
     },
     "mainVerification": {
-      "activeFormulaComparison": {
-        "added": [
-          "lookup:aromatica:1146",
-          "lookup:aromatica:1305",
-          "lookup:aromatica:1954"
-        ],
-        "removed": [],
-        "modified": []
-      },
-      "catalogPreservation": {
-        "added": [
-          "lookup:aromatica:1146",
-          "lookup:aromatica:1305",
-          "lookup:aromatica:1954"
-        ],
-        "removed": [],
-        "changed": []
-      },
-      "productIdsBeforeAfter": {
-        "lookup:aromatica:1146": "lookup:aromatica:1146",
-        "lookup:aromatica:1305": "lookup:aromatica:1305",
-        "lookup:aromatica:1954": "lookup:aromatica:1954"
-      },
-      "searchIdentityUnchanged": true,
-      "recommendationIdsUnchanged": true
+      "commit": "aaa577b1c38f7528891948ecc6015cd86e50c24d",
+      "runId": 48982773724,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "sourceChecks": {
+      "athe": "domestic_identity_confirmed_full_declaration_still_truncated",
+      "aromatica2477": "identity_overlap_hold_reproduced_same_listed_id",
+      "arocell784": "current_product_2135_and_conflicting_domestic_declarations",
+      "aromatica2830": "global_full_inci_only_domestic_declaration_unreadable"
     },
     "productionDeploymentRequested": false,
     "userRecordsModified": false,
@@ -38334,8 +38314,8 @@
       "handedOffToRegisteredBrandAutomation": true
     },
     "mainWorkflowRunId": 48982773724,
-    "mainWorkflowStatus": "in_progress",
-    "mainWorkflowConclusion": null
+    "mainWorkflowStatus": "completed",
+    "mainWorkflowConclusion": "success"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
