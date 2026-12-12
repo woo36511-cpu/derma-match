@@ -1,4 +1,5 @@
 import {createHash} from "crypto";
+import reviewEvidence from "./basicCareReviewEvidence";
 import {basicCareScopeBySlot,expandedBasicCareGate,expandedBasicCareKnownBlocker} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare,canOfferBasicCare} from "./basicCareApprovedOptions";
 import {compareBasicCareRecommendations} from "./compareMoisturizerRecommendations";
@@ -125,4 +126,37 @@ test("ordinary water-rinse milk is not lost in the audit queue due to escaped wh
  expect(expandedBasicCareKnownBlocker(args)).toBeNull();
  expect(expandedBasicCareKnownBlocker({...args,directions:args.directions+". 2차 세안 필수"})).toBe("second_cleanse_required");
  expect(expandedBasicCareKnownBlocker({...args,formula:{...formula,name:"미셀라 클렌징 밀크"}})).toBe("cleanser_format_outside_policy");
+});
+
+test("derived category review uses verified facts and is rechecked by the actual selector",async()=>{
+ const {id,f,e,r,args}=await fixture("toner");
+ const fact=(value,quote)=>({...e.facts.role,value,quote});
+ const row={...e,facts:{...e.facts,routineFormat:fact("leave_on","공식 사용 형태"),precautions:fact("ordinary_use_precautions","이상 반응 시 사용 중단")}};
+ const review=reviewEvidence.deriveCategoryReview({id,formula:f,hash:r.formulaHash,evidence:row,now});
+ expect(review).toMatchObject({basis:"derived_reviewed_official_facts_v1",format:"leave_on",rinseOff:false});
+ const options={...args,records:[{...r,categoryReview:review}],evidenceData:{[id]:row}};
+ expect(await selectReviewedBasicCare(options)).toHaveLength(1);
+ expect(await selectReviewedBasicCare({...options,records:[{...r,categoryReview:{...review,reviewNote:"tampered"}}]})).toEqual([]);
+ const noPrecautions={...row,facts:{...row.facts,precautions:null}};
+ expect(reviewEvidence.deriveCategoryReview({id,formula:f,hash:r.formulaHash,evidence:noPrecautions,now})).toBeNull();
+ expect(await selectReviewedBasicCare({...options,evidenceData:{[id]:noPrecautions}})).toEqual([]);
+ expect(reviewEvidence.deriveCategoryReview({id,formula:{...f,ingredients:[...f.ingredients,"향료"]},hash:r.formulaHash,evidence:row,now})).toBeNull();
+});
+test("non-dry basic scope requires explicit matching target and oily leave-on texture; never expands old approvals",async()=>{
+ const {id,f,e,r,args}=await fixture("toner");
+ const fact=(value,quote)=>({...e.facts.role,value,quote});
+ const row={...e,facts:{...e.facts,skinTarget:fact("combination_oily","복합성 및 지성 피부")}};
+ const skinTargetReview=reviewEvidence.targetReview({id,formula:f,hash:r.formulaHash,evidence:row,now});
+ expect(skinTargetReview.bands).toEqual(["balanced","oily"]);
+ const record={...r,scope:reviewEvidence.targetScopeBySlot.toner,skinTargetReview};
+ const opts={...args,records:[record],evidenceData:{[id]:row},confirmation:{...confirmation,dry:false},inputs:{...inputs,context:{...inputs.context,level:8,mainConcern:"oiliness"}}};
+ expect(await selectReviewedBasicCare(opts)).toHaveLength(1);
+ expect(await selectReviewedBasicCare({...opts,records:[r]})).toEqual([]);
+ expect(await selectReviewedBasicCare({...opts,confirmation:{...opts.confirmation,sensitive:true}})).toEqual([]);
+ expect(await selectReviewedBasicCare({...opts,inputs:{...opts.inputs,context:{...opts.inputs.context,troubleScore:1}}})).toEqual([]);
+ const noTexture={...row,facts:{...row.facts,texture:null}};
+ expect(await selectReviewedBasicCare({...opts,evidenceData:{[id]:noTexture}})).toEqual([]);
+ const balanced=reviewEvidence.targetReview({id,formula:f,hash:r.formulaHash,evidence:noTexture,now});
+ expect(balanced.bands).toEqual(["balanced"]);
+ expect(await selectReviewedBasicCare({...opts,records:[{...record,skinTargetReview:balanced}],evidenceData:{[id]:noTexture},inputs:{...opts.inputs,context:{...opts.inputs.context,level:5,mainConcern:"none"}}})).toHaveLength(1);
 });

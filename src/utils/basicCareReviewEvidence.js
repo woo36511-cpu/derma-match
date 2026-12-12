@@ -35,7 +35,6 @@ function targetReview({id,formula:f,hash,evidence:e,now=Date.now()}){
  const t=verified(id,f,hash,e,'skinTarget',now),tex=verified(id,f,hash,e,'texture',now);
  if(!t||!Object.hasOwn(targetBands,t.value))return null;
  const bands=targetBands[t.value].filter(b=>b!=='oily'||f.category==='cleanser'||tex?.value==='light');
- if(!bands.length)return null;
  return {formulaHash:hash,sourceUrl:t.sourceUrl,checkedAt:t.checkedAt,quote:t.quote,target:t.value,bands,textureBasis:bands.includes('oily')&&f.category!=='cleanser'?{value:tex.value,sourceUrl:tex.sourceUrl,checkedAt:tex.checkedAt,quote:tex.quote}:null};
 }
 function matchingTargetRecord(r,level){const b=band(level);return b!==null&&(Object.values(targetScopeBySlot).includes(r.scope)?r.skinTargetReview?.bands?.includes(b)===true:b==='dry');}
