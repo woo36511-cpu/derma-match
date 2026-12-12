@@ -1,5 +1,6 @@
 import { createHash } from 'crypto';
 import { products } from '../data/products';
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRoutineReview';
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
@@ -18,7 +19,12 @@ test.each(newlyListed)('keeps the domestic Anua search-only item isolated from r
   expect(exactRoutineLookupProducts(item.name, expected.category)).toContain(item);
   expect(searchRoutineProducts(item.name, 12, false, [expected.category]).matches).toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  if (expected.sourceProductId === '295') {
+    const reviewed = publishedFormulas[expected.id];
+    expect(readOfficialFormula(null, item, Date.parse(reviewed.checkedAt))).toBe(reviewed);
+  } else {
+    expect(readOfficialFormula(null, item)).toBeNull();
+  }
   expect(products.some(candidate => candidate.id === expected.id)).toBe(false);
 });
 

@@ -995,3 +995,21 @@ test("the AVCA 254 domestic disclosure preserves separate ingredient boundaries"
   expect(formula.ingredients).not.toContain("카프릴릭/카프릭트라이글리세라이드,1,2-헥산다이올");
   expect(getRankedProductCandidates("cream", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test("the Anua peach milk publishes the ordered Korean 150ml formula for its existing search ID", () => {
+  const id = "listed:6360979ff31a485a3140337c";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+  expect(product).toMatchObject({ id, volume: "150ml", category: "moisturizer" });
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.ingredients).toHaveLength(37);
+  expect(formula.ingredients[0]).toBe("복숭아수(77%)");
+  expect(formula.ingredients.slice(4, 8)).toEqual([
+    "나이아신아마이드(2%)", "메틸트라이메티콘", "1,2-헥산다이올", "락토바실러스발효물",
+  ]);
+  expect(formula.ingredients[11]).toBe("복숭아추출물");
+  expect(formula.ingredients.at(-1)).toBe("향료");
+  expect(readOfficialFormula(null, { ...product, volume: "100ml" }, checkedAt)).toBeNull();
+  expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
