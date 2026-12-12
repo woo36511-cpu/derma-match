@@ -5,6 +5,7 @@ import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvail
 import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js';
 import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
 import { holisticReview } from './holisticReview.mjs';
+import factContract from '../../src/utils/basicCareEvidenceFacts.js';
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
@@ -48,7 +49,27 @@ function evidenceItem(e, key, f, hash) {
     Number.isFinite(Date.parse(x.checkedAt)) && typeof x.value !== 'undefined' ? x : null;
 }
 
-export function evaluate({lookupId, listing, formula:f, existing, evidence:e, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now()}) {
+// Reuse the same verified alternate-source contract used by basic-care planner/runtime.
+ // Only descriptive fields may be supplemented; safety, fit estimates, and efficacy
+ // still require their existing canonical evidence. Never replace a canonical fact.
+export function qualificationFactResolver({lookupId,formula:f,hash,evidence:e,alternate,now=Date.now()}) {
+  const canonical=key=>e?.lookupId===lookupId ? evidenceItem(e,key,f,hash) : null;
+  if(!alternate)return {get:canonical,conflict:false};
+  const resolved=factContract.resolveBasicCareFacts({id:lookupId,formula:f,hash,evidence:e,alternate,now});
+  const fields=new Set(['facialUse','useDirections','role','texture']);
+  const conflict=['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolved.reason) ||
+    (!resolved.reason && resolved.graded.conflicts.some(key=>fields.has(key)));
+  const get=key=>{
+    const primary=canonical(key);
+    if(primary||conflict||resolved.reason||!fields.has(key)||Object.hasOwn(e?.facts??{},key))return primary;
+    const fact=resolved.facts[key];
+    if(!fact)return null;
+    const grade=resolved.graded.fields[key]?.find(x=>x.sourceUrl===fact.sourceUrl&&x.quote===fact.quote&&x.link==='declared_formula_match'&&['A','B'].includes(x.tier));
+    return grade?{...fact,evidenceTier:grade.tier,evidenceLink:grade.link}:null;
+  };
+  return {get,conflict};
+}
+export function evaluate({lookupId, listing, formula:f, existing, evidence:e, alternate, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now()}) {
   const base = {lookupId,ruleVersion:RULE_VERSION};
   const stop = (status,gaps,extra={}) => ({...base,status,gaps,...extra});
   if (!listing || !f) return stop('hold',['missing_listing_or_formula']);
@@ -79,7 +100,8 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, fu
       existing.brand===listing.brand && sameReviewedProductPage(existing.link,f.sourceUrl) && existing.category===(f.category==='moisturizer'?'cream':f.category);
     return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],functional.status==='source_conflict'||functional.pendingIdentityReview?{...details,functionalRecheck:functionalBlock}:details);
   }
-  const get = key => e?.lookupId===lookupId ? evidenceItem(e,key,f,hash) : null;
+  const {get,conflict}=qualificationFactResolver({lookupId,formula:f,hash,evidence:e,alternate,now});
+  if(conflict)return stop('hold',['alternate_source_conflict_review'],details);
   const gaps = required.filter(k=>!get(k));
   if(functionalBlock)gaps.push(functionalBlock);
   if (get('facialUse')?.value !== 'face') gaps.push('adult_face_use_unconfirmed');
@@ -143,12 +165,12 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, fu
   return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:isSun?null:t.hydrationLevel,texture,careProfile},draft});
 }
 
-export function evaluateBatch({listings,formulas,approvals=[],evidenceById={},scopeCheck=()=>null}) {
+export function evaluateBatch({listings,formulas,approvals=[],evidenceById={},alternateEvidenceById={},scopeCheck=()=>null}) {
   const byId=new Map();
   for(const p of listings.products){if(byId.has(p.id)) throw Error(`Duplicate listing: ${p.id}`);byId.set(p.id,p);}
   const existing=new Map();
   for(const p of approvals){if(existing.has(p.lookupId)) throw Error(`Duplicate approval: ${p.lookupId}`);existing.set(p.lookupId,p);}
   const excluded=new Set((listings.discontinued??[]).map(p=>p.id));
   return Object.keys(formulas).sort().map(lookupId=>evaluate({lookupId,listing:byId.get(lookupId),formula:formulas[lookupId],
-    existing:existing.get(lookupId),evidence:evidenceById[lookupId],excluded:excluded.has(lookupId),scopeIssue:scopeCheck(byId.get(lookupId))}));
+    existing:existing.get(lookupId),evidence:evidenceById[lookupId],alternate:alternateEvidenceById[lookupId],excluded:excluded.has(lookupId),scopeIssue:scopeCheck(byId.get(lookupId))}));
 }
