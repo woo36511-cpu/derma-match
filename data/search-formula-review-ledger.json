@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:01:00Z",
-  "catalogCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
+  "updatedAt": "2026-12-12T11:11:43Z",
+  "catalogCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
   "previousVerifiedFormulaRecords": 436,
   "lastCheckedLookupId": "listed:5946e5fedf8fa323239d16e0",
   "nextLookupIds": [
@@ -30356,10 +30356,11 @@
       ],
       "ingredientCount": 21,
       "checkedAt": "2026-12-12T10:42:01Z",
-      "status": "verified_domestic_official_disclosure_pr_open",
-      "publication": "awaiting_full_ci_and_read_only_replay",
+      "status": "verified_merged_main",
+      "publication": "full_ci_and_read_only_replay_success",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
+      "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af"
     },
     {
       "id": "listed:879293810ccbb3dae7089bd4",
@@ -30421,10 +30422,11 @@
       ],
       "ingredientCount": 41,
       "checkedAt": "2026-12-12T10:42:01Z",
-      "status": "verified_domestic_official_disclosure_pr_open",
-      "publication": "awaiting_full_ci_and_read_only_replay",
+      "status": "verified_merged_main",
+      "publication": "full_ci_and_read_only_replay_success",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
+      "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af"
     },
     {
       "id": "listed:35fcfc0b62cb8e65cbabddb5",
@@ -30494,10 +30496,11 @@
       ],
       "ingredientCount": 49,
       "checkedAt": "2026-12-12T10:42:01Z",
-      "status": "verified_domestic_official_disclosure_pr_open",
-      "publication": "awaiting_full_ci_and_read_only_replay",
+      "status": "verified_merged_main",
+      "publication": "full_ci_and_read_only_replay_success",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
+      "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af"
     },
     {
       "id": "listed:5946e5fedf8fa323239d16e0",
@@ -30565,19 +30568,20 @@
       ],
       "ingredientCount": 47,
       "checkedAt": "2026-12-12T10:42:01Z",
-      "status": "verified_domestic_official_disclosure_pr_open",
-      "publication": "awaiting_full_ci_and_read_only_replay",
+      "status": "verified_merged_main",
+      "publication": "full_ci_and_read_only_replay_success",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
+      "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af"
     }
   ],
   "counts": {
     "searchEligible": 8557,
-    "verifiedInMain": 441,
-    "pendingInMain": 8116,
+    "verifiedInMain": 445,
+    "pendingInMain": 8112,
     "verifiedLedgerOnly": 4
   },
-  "catalogCountCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+  "catalogCountCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
   "lastBatch": {
     "checkedAt": "2026-12-12T10:42:01Z",
     "catalogCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
@@ -30606,25 +30610,31 @@
       "listed:35fcfc0b62cb8e65cbabddb5",
       "listed:5946e5fedf8fa323239d16e0"
     ],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:f2fc8c97cd861259235d4aeb",
+      "listed:879293810ccbb3dae7089bd4",
+      "listed:35fcfc0b62cb8e65cbabddb5",
+      "listed:5946e5fedf8fa323239d16e0"
+    ],
     "counts": {
       "newlyVerifiedSources": 4,
       "reused": 1,
       "unchangedHolds": 4,
-      "newlyMerged": 0
+      "newlyMerged": 4
     },
     "pr": {
       "number": 857,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/857",
       "head": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
-      "status": "awaiting_full_ci_and_read_only_replay",
+      "status": "merged_full_ci_read_only_replay_success",
       "readOnlyReplayRunId": 48965884688,
       "regressionRunId": 48965884675,
       "supersededHead": {
         "head": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388",
         "readOnlyReplayRunId": 48964679086,
         "regressionRunId": 48964679047
-      }
+      },
+      "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af"
     },
     "bridgeAudit": {
       "official_source_needs_review": 920,
@@ -30748,7 +30758,7 @@
       "observation": "100ml와 300ml의 제조·책임판매업자, 6개 성분 순서 및 로즈마리잎추출물 기재 함량 17,000ppm이 일치. 100ml의 기존 보류는 공식 동일 SKU 전체 고시로 별도 재검수 가능. 용량 간 동일 처방 확인 또는 나머지 함량 근거 미확보로 공유 활성화는 보류."
     }
   },
-  "mergeCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+  "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
   "outOfScopeLookupIds": [
     {
@@ -37003,7 +37013,7 @@
   "pendingPublication": {
     "pr": 857,
     "head": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
-    "status": "awaiting_full_ci_and_read_only_replay",
+    "status": "merged_full_ci_and_read_only_replay_success",
     "verifiedLookupIds": [
       "listed:f2fc8c97cd861259235d4aeb",
       "listed:879293810ccbb3dae7089bd4",
@@ -37988,7 +37998,33 @@
       "readOnlyReplayRunId": 48964679086,
       "regressionRunId": 48964679047
     },
-    "readOnlyReplayConclusion": "success"
+    "readOnlyReplayConclusion": "success",
+    "mergeCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
+    "handedOffToRegisteredBrandAutomation": true,
+    "mainWorkflowRuns": [
+      {
+        "id": 48967214810,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null,
+        "run_number": 2283,
+        "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/48967214810/jobs",
+        "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/48967214810/logs",
+        "workflow_id": 381143775
+      }
+    ],
+    "catalogPreservation": {
+      "before": 371,
+      "after": 375,
+      "added": [
+        "listed:f2fc8c97cd861259235d4aeb",
+        "listed:879293810ccbb3dae7089bd4",
+        "listed:35fcfc0b62cb8e65cbabddb5",
+        "listed:5946e5fedf8fa323239d16e0"
+      ],
+      "removed": [],
+      "changed": []
+    }
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -38009,23 +38045,23 @@
   "countByCategory": {
     "toner": {
       "searchEligible": 1477,
-      "verifiedInMain": 65,
-      "pendingInMain": 1412
+      "verifiedInMain": 66,
+      "pendingInMain": 1411
     },
     "serum": {
       "searchEligible": 2482,
-      "verifiedInMain": 111,
-      "pendingInMain": 2371
+      "verifiedInMain": 112,
+      "pendingInMain": 2370
     },
     "moisturizer": {
       "searchEligible": 2335,
-      "verifiedInMain": 121,
-      "pendingInMain": 2214
+      "verifiedInMain": 122,
+      "pendingInMain": 2213
     },
     "cleanser": {
       "searchEligible": 1843,
-      "verifiedInMain": 124,
-      "pendingInMain": 1719
+      "verifiedInMain": 125,
+      "pendingInMain": 1718
     },
     "sunscreen": {
       "searchEligible": 420,
@@ -38050,13 +38086,13 @@
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
-      "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
-      "exactDirectListedFormulasInMain": 85,
+      "mainCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
+      "exactDirectListedFormulasInMain": 89,
       "experienceFrontendRule": "listed 20~24 hex",
       "bridgeStatusCounts": {
-        "official_source_needs_review": 923,
+        "official_source_needs_review": 919,
         "exact_volume_needs_review": 3199,
-        "ready": 90,
+        "ready": 94,
         "excluded": 13,
         "identity_overlap_needs_review": 9
       },
