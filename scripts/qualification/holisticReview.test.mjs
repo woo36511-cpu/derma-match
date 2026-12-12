@@ -79,7 +79,8 @@ test('verified alternate texture fills a missing descriptive field; never waives
  const row={status:'reviewed',lookupId:id,formulaHash:hash,canonicalUrl:f.sourceUrl,name:f.name,volume:f.volume,category:f.category,market:'KR',sourceType:texture.sourceType,sourceUrl:url,authorityProofUrl:url,identityProofUrl:url,authorityProof:'synthetic authority fixture',identityProof:'synthetic identity fixture',manufacturer:'fixture',responsibleSeller:'fixture',observedSku:'fixture',directAccessVerified:true,sameDomesticSkuVerified:true,displayedFormulaHash:hash,observedIngredients:[...f.ingredients],formulaProofUrl:url,identityBasis:'official_sku_cross_reference',unresolvedVersionConflict:false,checkedAt,functionalStatus:'none',ordinaryUseReviewed:true,unresolvedCautions:false,cautionReview:'synthetic review fixture',facts:{texture}};
  const facts={...x.evidence.facts};delete facts.texture;
  const evidence={...x.evidence,facts};
- const args={...x,evidence,now};
+ // Isolate the original alternate-texture contract from the new limited route.
+ const args={...x,evidence,now,allowUnknownTexture:false};
  assert.equal(evaluate(args).status,'hold');
  const r=evaluate({...args,alternate:row});
  assert.equal(r.status,'ready_for_integration');
