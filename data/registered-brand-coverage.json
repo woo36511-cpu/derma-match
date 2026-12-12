@@ -62316,6 +62316,18 @@
         "newCandidates": 19,
         "mainRegisteredThisBatch": 4,
         "note": "올리브영 기획·중복 용량 구성은 별도 신규 제품으로 부풀리지 않음"
+      },
+      "overlapWithOpenSearchPr": {
+        "pr": 849,
+        "alreadyRegisteredSourceProductId": "212",
+        "alreadyRegisteredId": "listed:5946e5fedf8fa323239d16e0",
+        "remainingSourceProductIds": [
+          "145",
+          "143",
+          "208"
+        ],
+        "observedAt": "2026-12-12T10:58:15Z",
+        "nextAction": "기존 PR #849를 최신 main에 맞출 때 SKU 212 중복을 빼고 나머지 3개만 기존 검증 절차로 처리."
       }
     },
     "아로마티카": {
@@ -62593,12 +62605,12 @@
     "checkedAt": "2026-12-12T10:48:44Z",
     "latestPendingProductionGate": {
       "status": "deferred_same_window_and_minimum_six_hours",
-      "checkedAt": "2026-12-12T10:48:44Z",
+      "checkedAt": "2026-12-12T10:58:15Z",
       "latestMain": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
-      "latestValidatedMain": "f0332e328a8776108ee946e9924af0a88f898015",
-      "mainWorkflowRunId": null,
-      "mainWorkflowStatus": "not_observed_after_merge",
-      "mainWorkflowConclusion": null,
+      "latestValidatedMain": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+      "mainWorkflowRunId": 48960267622,
+      "mainWorkflowStatus": "completed",
+      "mainWorkflowConclusion": "success",
       "sourcePr": 856,
       "sourcePrHead": "b9e757437df1efc101aa403d10e0b9c77337aa85",
       "sourcePrWorkflowRuns": [
@@ -63943,7 +63955,7 @@
         "listed:3b54f49300a0763953e6a296"
       ]
     },
-    "newPrWorkflowRunId": 48941271395,
+    "newPrWorkflowRunId": 48965105903,
     "supersededDuplicatePr": {
       "pr": 840,
       "status": "closed_unmerged",
@@ -63975,19 +63987,22 @@
         "id": "listed:a44014cb994fe52571fc8b96",
         "sourcePr": 858,
         "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-        "status": "pr_ci_pending"
+        "status": "pr_ci_in_progress",
+        "runId": 48965105903
       },
       {
         "id": "listed:a09e67190652c8efab5833b7",
         "sourcePr": 858,
         "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-        "status": "pr_ci_pending"
+        "status": "pr_ci_in_progress",
+        "runId": 48965105903
       },
       {
         "id": "listed:6d8a525fed0968f759a04ed3",
         "sourcePr": 858,
         "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-        "status": "pr_ci_pending"
+        "status": "pr_ci_in_progress",
+        "runId": 48965105903
       }
     ],
     "pendingProduction": [
@@ -64031,7 +64046,12 @@
     },
     "unconfirmedSources": [
       "SSF SHOP 아로마티카 공개 브랜드관 마지막 페이지 및 독립 판매처 전체 범위"
-    ]
+    ],
+    "classificationRegression": {
+      "localPassed": 17,
+      "source": "src/utils/regulatedSearchScope.test.js",
+      "operatingUiUnchangedSinceLastObservation": true
+    }
   },
   "formulaReviewHandoffs": [
     {
