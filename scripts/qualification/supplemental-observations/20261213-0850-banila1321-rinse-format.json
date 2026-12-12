@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-13",
+  "baseSha": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+  "status": "supplemental_only_no_approval_effect",
+  "products": [
+    {
+      "lookupId": "lookup:banila:1321",
+      "formulaHash": "67e76ac7cb51088b7972a332b1345b7f624b5ed8dbd07160e475e6a345c670b8",
+      "name": "바닐라코 클린 잇 제로 미셀라 젤리 클렌징 워터",
+      "category": "cleanser",
+      "volume": "200ml",
+      "canonicalUrl": "https://www.banila.com/product/detail.html?product_no=1321",
+      "identity": "기존 검수 29개 표시 성분 순서가 K-sale 상품 고시 및 직잭 상품 고시의 한국어 배열(공백 오기 제외)과 일치. 동일 로트/농도/제조업자 일치 미확인. 별도 전성분 저장 없음.",
+      "observations": [
+        {
+          "field": "faceUseAndDirections",
+          "sourceUrl": "https://zigzag.kr/catalog/products/170218681",
+          "sourceType": "retailer_disclosure",
+          "quote": "마른 얼굴에 펴 발라",
+          "summary": "마른 손으로 덜어 마른 얼굴에 마사지하고 미온수로 헹구는 메이크업 세정 방식. 권장량 약 5g. 닦아내는 워터형으로 분류하지 않음.",
+          "checkedAt": "2026-12-13",
+          "status": "supplemental_not_verified_fact"
+        },
+        {
+          "field": "rinseFormat",
+          "sourceUrl": "https://k-sale.com/kr/banila-co-clean-it-zero-micellar-jelly-cleansing-water-200ml.html",
+          "sourceType": "retailer_description",
+          "quote": "약 1분간 롤링한 후 미온수로 깨끗이 헹궈냅니다.",
+          "summary": "별도 포인트 리무버 사용을 권장하는 메이크업 세정용. 5ml와 다른 판매처 5g을 동일량으로 단정하지 않음. 일반 단독 세안 적합성 미확인.",
+          "checkedAt": "2026-12-13",
+          "status": "supplemental_not_verified_fact"
+        },
+        {
+          "field": "officialMarketing",
+          "sourceUrl": "https://www.banila.com/product/detail.html?cate_no=499&display_group=1&product_no=1321",
+          "sourceType": "official_domestic_product_page",
+          "quote": "클린 잇 제로 미셀라 젤리 클렌징 워터 200ml",
+          "summary": "동일 상품번호 공식 변형 상세 확인. 공식 목록의 자극 관련 홍보는 안전성 근거로 사용하지 않음. 접근한 본문에 사용법/고시 원문 미확인.",
+          "checkedAt": "2026-12-13",
+          "status": "identity_lead_only"
+        },
+        {
+          "field": "manufacturerIdentityConflict",
+          "sourceUrl": "https://zigzag.kr/catalog/products/170218681",
+          "otherSourceUrl": "https://k-sale.com/kr/banila-co-clean-it-zero-micellar-jelly-cleansing-water-200ml.html",
+          "sourceType": "retailer_disclosure_conflict",
+          "summary": "한 판매처는 제조업자 및 책임판매업자로 에프앤코를 함께 표기, 다른 판매처는 제조사 나우코스 표기. 공식 고시 직접 확인 전 제조업자/책임판매업자 동일성 확정 금지. 기능성 무 표기 역시 보조 관찰.",
+          "checkedAt": "2026-12-13",
+          "status": "pending_identity_review"
+        }
+      ],
+      "remaining": [
+        "공식 제품 사용법 및 상품정보고시 원문",
+        "제조업자/책임판매업자와 국내 현행 SKU 일치",
+        "제형/세안 후 당김/잔여감 및 일반 사용 내약성",
+        "일반 단독 세안 가능 여부 및 사용자별 금기"
+      ],
+      "accessFailures": [
+        {
+          "url": "https://www.banila.com/product/detail.html?product_no=1321",
+          "checkedAt": "2026-12-13",
+          "error": "웹 원문 접근 실패; 변형 공식 URL 본문은 제품명만 확인, 사용방법 검색 결과 없음.",
+          "retryCondition": "공식 상세 고시/이미지의 사용법 또는 동일 국내 SKU 공식 답변 공개 시."
+        }
+      ],
+      "contactLead": {
+        "sourceUrl": "https://zigzag.kr/catalog/products/170218681",
+        "phone": "080-225-6500",
+        "status": "판매처 표기 연락처; 공식 확인/문의 발송 없음"
+      }
+    }
+  ],
+  "dedup": {
+    "mainEvidenceAbsent": true,
+    "alternateEvidenceAbsent": true,
+    "approvalRegistryNoNameOrLookupMatch": true,
+    "openPRSearchCount": 50,
+    "matchingOpenPRBody": 0,
+    "priorObservationFilesCompared": 7,
+    "fullHistoryAudit": false
+  },
+  "notes": [
+    "기존 전성분·승인·공유 근거 파일 변경 없음.",
+    "공식몰 마케팅이나 판매처 만족도 조사를 객관적 효능/저자극 실측으로 취급하지 않음.",
+    "정식 근거 승격·정책 변경·운영 배포 금지."
+  ]
+}
