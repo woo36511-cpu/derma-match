@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:59:40Z",
-  "baseCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
+  "updatedAt": "2026-12-12T12:04:12Z",
+  "baseCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
   "queue": [
     {
       "key": "비오투름",
@@ -41488,6 +41488,19 @@
         "scope": "공식 스킨케어 1쪽, 국내 공개 판매 검색 대조. 30ml 독립 판매 근거는 무신사 외 확인되지 않으며 화해 40ml 커버로션의 30ml 증정품 노출 확인.",
         "status": "no_independent_full_size_30ml_evidence",
         "lastPage": 1
+      },
+      "latestPublicSourceRecheck": {
+        "checkedAt": "2026-12-12T12:04:12Z",
+        "scope": "공식 스킨케어와 올리브영 모바일 브랜드관",
+        "officialLastPage": 1,
+        "confirmedSize": "200ml",
+        "heldSize": "30ml",
+        "heldReason": "독립 국내 출처에서 정규 단품을 확인하지 못함. 무신사 직접 차단 경로 미재요청.",
+        "sources": [
+          "https://minic.store/product/list.html?cate_no=60",
+          "https://m.oliveyoung.co.kr/m/mtn/brand/A016998"
+        ],
+        "newCandidates": 0
       }
     },
     "미샤": {
@@ -62206,10 +62219,12 @@
           "sourceProductId": "145",
           "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=145",
           "stockStatus": "current_domestic_listing",
-          "status": "pending_registration_next_batch",
+          "status": "pr_open_ci_pending",
           "checkedAt": "2026-12-12",
           "volume": "110ml",
-          "imageStatus": "not_collected_in_this_batch"
+          "imageStatus": "not_collected_in_this_batch",
+          "pr": 849,
+          "prHead": "c7e0dd2c97898ba57530ba13692ca3d4ce279b55"
         },
         {
           "id": "listed:292a63d4a5ad6a8d94d2e851",
@@ -62220,9 +62235,11 @@
           "sourceProductId": "143",
           "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=143",
           "stockStatus": "current_domestic_listing",
-          "status": "pending_registration_next_batch",
+          "status": "pr_open_ci_pending",
           "checkedAt": "2026-12-12",
-          "imageStatus": "not_collected_in_this_batch"
+          "imageStatus": "not_collected_in_this_batch",
+          "pr": 849,
+          "prHead": "c7e0dd2c97898ba57530ba13692ca3d4ce279b55"
         },
         {
           "id": "listed:ea03cb1830b3ad1391e43e39",
@@ -62233,10 +62250,12 @@
           "sourceProductId": "208",
           "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=208",
           "stockStatus": "temporary_sold_out",
-          "status": "pending_registration_next_batch",
+          "status": "pr_open_ci_pending",
           "checkedAt": "2026-12-12",
           "volume": "50ml",
-          "imageStatus": "not_collected_in_this_batch"
+          "imageStatus": "not_collected_in_this_batch",
+          "pr": 849,
+          "prHead": "c7e0dd2c97898ba57530ba13692ca3d4ce279b55"
         }
       ],
       "excluded": [
@@ -62324,6 +62343,18 @@
         ],
         "observedAt": "2026-12-12T10:58:15Z",
         "nextAction": "기존 PR #849를 최신 main에 맞출 때 SKU 212 중복을 빼고 나머지 3개만 기존 검증 절차로 처리."
+      },
+      "pr849Reconciliation": {
+        "checkedAt": "2026-12-12T12:04:12Z",
+        "scope": "SKU 145·208·143 유지, 212는 #856의 국내 공식 SKU와 동일",
+        "duplicate": {
+          "sourceProductId": "212",
+          "existingLookupId": "listed:5946e5fedf8fa323239d16e0",
+          "excludedProposalLookupId": "listed:24a262aab98051297ce3dec2"
+        },
+        "pr": 849,
+        "head": "c7e0dd2c97898ba57530ba13692ca3d4ce279b55",
+        "localRegressionPassed": 13
       }
     },
     "아로마티카": {
@@ -62479,7 +62510,7 @@
           "image": "https://aromatica.co/web/product/big/202606/7b97c27ae0257b354209fbc2e91ac8da.jpg",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:1d3c23a38861c3767aa97fa2",
@@ -62500,7 +62531,7 @@
           "image": "https://aromatica.co/web/product/big/202606/029ec14115a03b455d41f84179cd7322.jpg",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:e01d85994a14a6006c5b7496",
@@ -62521,7 +62552,7 @@
           "image": "https://aromatica.co/web/product/big/202607/8cebe775be7e9ca85bbd55b5756966ed.jpg",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:bd9f7ed77d92959182ad41e3",
@@ -62542,7 +62573,7 @@
           "image": "https://aromatica.co/web/product/big/202606/766d24c11092256f8d541c48540f2694.jpg",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:d46ef7a644b5daeba85056c9",
@@ -62564,7 +62595,7 @@
           "image": "https://aromatica.co/web/product/big/202611/18bfcdf4f65d0993c3dd5ef6906dd29b.jpg",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:8cb8513d372d97fe048a4d99",
@@ -62580,12 +62611,14 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "listingUrl": "https://aromatica.co/product/detail.html?product_no=2830",
           "listingOnly": true,
           "formulaVerified": false,
           "pr": 859,
-          "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3"
+          "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
+          "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+          "prRunId": 48970879867
         }
       ],
       "unconfirmed": [
@@ -62739,10 +62772,12 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 859,
           "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
-          "imageStatus": "official_product_image_confirmed"
+          "imageStatus": "official_product_image_confirmed",
+          "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+          "prRunId": 48970879867
         },
         {
           "id": "listed:007484994c7226d4d52a1fb0",
@@ -62759,10 +62794,12 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 859,
           "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
-          "imageStatus": "official_product_image_confirmed"
+          "imageStatus": "official_product_image_confirmed",
+          "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+          "prRunId": 48970879867
         },
         {
           "id": "listed:850e1d999d78729c82980fdc",
@@ -62779,10 +62816,12 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 859,
           "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
-          "imageStatus": "official_product_image_confirmed"
+          "imageStatus": "official_product_image_confirmed",
+          "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+          "prRunId": 48970879867
         },
         {
           "id": "listed:f30333c8d1d41d8e0f2c8008",
@@ -62799,10 +62838,12 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 859,
           "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
-          "imageStatus": "official_product_image_confirmed"
+          "imageStatus": "official_product_image_confirmed",
+          "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+          "prRunId": 48970879867
         },
         {
           "id": "listed:b22ef458bf47cd640cd2821a",
@@ -62819,10 +62860,12 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "official_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 859,
           "prHead": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
-          "imageStatus": "official_product_image_confirmed"
+          "imageStatus": "official_product_image_confirmed",
+          "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+          "prRunId": 48970879867
         },
         {
           "id": "listed:67207bae3c7f4e5886ceb4a8",
@@ -62842,7 +62885,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:93d32d80495cd89cb04f4005",
@@ -62862,7 +62905,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:a0d1cc5c980a352c5af5c344",
@@ -62882,7 +62925,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:770acc5977d3969eab1f6e7c",
@@ -62902,7 +62945,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:0af2e3444eb77e1d84bbb561",
@@ -62922,7 +62965,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:92244015fb963d7d7e9675d5",
@@ -62942,7 +62985,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:3c4af0020adc10f5f2747b7f",
@@ -62962,7 +63005,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         },
         {
           "id": "listed:07822f866ecd9eefaba8dfb6",
@@ -62982,7 +63025,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         }
       ],
       "existingIdentities": [
@@ -63137,7 +63180,7 @@
           "status": "pr_open_ci_pending",
           "imageStatus": "official_product_image_confirmed",
           "pr": 860,
-          "prHead": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce"
+          "prHead": "2266156104443dca4e33f3b78a9774725869d9e3"
         }
       ],
       "unconfirmed": [
@@ -63153,7 +63196,7 @@
     "latestPendingProductionGate": {
       "status": "deferred_same_window_and_minimum_six_hours",
       "checkedAt": "2026-12-12T11:59:40Z",
-      "latestMain": "7473e7f90644450e8e0425b349a07654ff6708af",
+      "latestMain": "309fb67b2aaee5e992d8c46279519d539c6fb756",
       "latestValidatedMain": "7473e7f90644450e8e0425b349a07654ff6708af",
       "mainWorkflowRunId": 48967214810,
       "mainWorkflowStatus": "completed",
@@ -63188,7 +63231,11 @@
       "recentRequestStates": [
         "READY"
       ],
-      "requestCreatedThisRound": false
+      "requestCreatedThisRound": false,
+      "mainPushCi": {
+        "runId": 48971910178,
+        "status": "in_progress"
+      }
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -63257,7 +63304,7 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
+    "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
     "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
@@ -64117,8 +64164,8 @@
     "pendingReason": "minimum_six_hours_since_last_production_request_and_pr_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 48967214810,
-    "mainWorkflowStatus": "completed",
+    "mainWorkflowRunId": 48971910178,
+    "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
         "pr": 830,
@@ -64147,7 +64194,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 0,
+    "mainSearchRegisteredThisRun": 6,
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
       "productionCommit": "15c7323c9e630d1e7458ac148b7bfe7ccc23fa84",
@@ -64246,7 +64293,7 @@
       "productionCatalogDisplayedCount": 8571
     },
     "searchRegistrationPending": 15,
-    "mainWorkflowConclusion": "success",
+    "mainWorkflowConclusion": null,
     "classificationRecheck": {
       "checkedAt": "2026-12-11T19:42:11.392Z",
       "deploymentId": "dpl_Ekhc7JXLvBNiJGTRbKi83q69tfuB",
@@ -64535,10 +64582,11 @@
     ],
     "recheckedBrands": [
       "비오투름",
-      "아로마티카"
+      "아로마티카",
+      "미닉"
     ],
     "newCandidates": 14,
-    "mainSearchRegistered": 0,
+    "mainSearchRegistered": 6,
     "productionSearchVerified": 3,
     "productionNewSearchVerified": 0,
     "productionReferenceSamples": [
@@ -64562,24 +64610,8 @@
     ],
     "pendingValidation": [
       {
-        "pr": 859,
-        "head": "dc731cae11f79399f379d0fca4f2f1d06d33fcc3",
-        "runId": 48970879867,
-        "lookupIds": [
-          "listed:e29d00addafadadedcbfcde1",
-          "listed:007484994c7226d4d52a1fb0",
-          "listed:850e1d999d78729c82980fdc",
-          "listed:f30333c8d1d41d8e0f2c8008",
-          "listed:b22ef458bf47cd640cd2821a",
-          "listed:8cb8513d372d97fe048a4d99"
-        ],
-        "status": "latest_head_ci_pending"
-      },
-      {
         "pr": 860,
-        "head": "01d7f7f67a6b155756c47c5a4e0d23e4d8447bce",
-        "basePr": 859,
-        "status": "stacked_ci_pending",
+        "head": "2266156104443dca4e33f3b78a9774725869d9e3",
         "lookupIds": [
           "listed:364d4e1ad9606e5679b09863",
           "listed:67207bae3c7f4e5886ceb4a8",
@@ -64595,7 +64627,19 @@
           "listed:e01d85994a14a6006c5b7496",
           "listed:bd9f7ed77d92959182ad41e3",
           "listed:d46ef7a644b5daeba85056c9"
-        ]
+        ],
+        "status": "main_pr_latest_head_ci_pending"
+      },
+      {
+        "pr": 849,
+        "head": "c7e0dd2c97898ba57530ba13692ca3d4ce279b55",
+        "runId": 48971874566,
+        "lookupIds": [
+          "listed:3b162a0dd23d83ad0653cc58",
+          "listed:3daad8e9da7b1ce47d5e1026",
+          "listed:57c16a59f0e66b3ebbe216ea"
+        ],
+        "status": "duplicate_removed_latest_head_ci_pending"
       }
     ],
     "pendingProduction": [
@@ -64643,6 +64687,48 @@
         "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
         "status": "main_ci_success_awaiting_production_gate",
         "runId": 48966195669
+      },
+      {
+        "id": "listed:e29d00addafadadedcbfcde1",
+        "sourcePr": 859,
+        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "runId": 48971910178
+      },
+      {
+        "id": "listed:007484994c7226d4d52a1fb0",
+        "sourcePr": 859,
+        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "runId": 48971910178
+      },
+      {
+        "id": "listed:850e1d999d78729c82980fdc",
+        "sourcePr": 859,
+        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "runId": 48971910178
+      },
+      {
+        "id": "listed:f30333c8d1d41d8e0f2c8008",
+        "sourcePr": 859,
+        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "runId": 48971910178
+      },
+      {
+        "id": "listed:b22ef458bf47cd640cd2821a",
+        "sourcePr": 859,
+        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "runId": 48971910178
+      },
+      {
+        "id": "listed:8cb8513d372d97fe048a4d99",
+        "sourcePr": 859,
+        "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
+        "status": "main_merged_push_ci_pending_awaiting_production_gate",
+        "runId": 48971910178
       }
     ],
     "nextBrandKey": "아벤느",
@@ -64653,7 +64739,7 @@
       "아로셀 사이트맵 SKU 2247 상세 404"
     ],
     "queueValidation": {
-      "mainCommit": "7473e7f90644450e8e0425b349a07654ff6708af",
+      "mainCommit": "309fb67b2aaee5e992d8c46279519d539c6fb756",
       "count": 475,
       "brandsChecked": 269,
       "brandsFullyCovered": 12,
