@@ -13751,5 +13751,100 @@
       "Latest visible scheduled photo run was 48930121762, not hourly in actual run history; latest push run succeeded and persisted. No active photo workflow in five status checks before ledger write.",
       "Production browser unavailable from connected context. No publication, no main or code changes, no separate deploy."
     ]
+  },
+  "photoPublicationVerification20261212_22": {
+    "checkedDate": "2026-12-12",
+    "checkedHourKST": 22,
+    "mainObserved": "45bc9d7856165da16137d6776a4ca42ad78e68a5",
+    "latestVerifiedCollection": {
+      "runId": 48972688663,
+      "event": "push",
+      "checkpointBlob": "22e0b622b82beab97189510264200de26c975262",
+      "persistCommit": "d011edcbdfea73a1cb0d4f83d0b789bdf6418c97",
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 11,
+      "missingWithoutRegisteredSource": 3535,
+      "effectiveRows": 8607,
+      "missingImageReference": 4043,
+      "checkpointRows": 3406,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "pythonTestsPassed": 89,
+      "appTestsPassed": 24,
+      "chromiumLaunchVerified": true,
+      "persistVerified": true,
+      "metricsNotNewRun": true
+    },
+    "schedule": {
+      "cron": "20 * * * *",
+      "pr529Merged": true,
+      "latestObservedScheduleRun": 48930121762,
+      "latestRecoveryRun": 48976475389,
+      "recoveryResult": "Recent or active collection; no recovery needed.",
+      "newCollectorRunNotObserved": true
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "productionMapCount": 508,
+      "productionDeploymentId": "dpl_7KbY7cxyRsS8Mwyizx16p8qNm8bU",
+      "productionDeploymentCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "newEightStillAbsentFromProductionCommit": true,
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false
+    },
+    "pilot": {
+      "records": 16,
+      "visualMatchRightsPending": 14,
+      "officialSourceNeeded": 1,
+      "variantHold": 1
+    },
+    "records": [
+      {
+        "id": "listed:8f0fe71f510aea63f4bbb5",
+        "name": "보나쥬르 유자 비타 스킨 부스터",
+        "volume": "100ml",
+        "mainIdentityVerified": true,
+        "sourceType": "retailer_reference_only",
+        "page": "https://www.musinsa.com/products/5558015",
+        "sellerSku": "5010123322",
+        "identityEvidence": "Product title, brand and 100ml match latest main retail row; three image links exist. Direct images not opened because the product page announces limits on AI agents and automated delegated activity dated 2026-12-01; notice text unavailable. No automated access or reuse authorized.",
+        "accessNotice": "https://www.musinsa.com/cs/notice/store/49872",
+        "robotsStatus": "unverified",
+        "rightsStatus": "unverified",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek separately permitted source."
+      },
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "name": "라운드랩 1025 독도 클렌저",
+        "volume": "250ml",
+        "mainIdentityVerified": true,
+        "sourceType": "price_comparison_reference_only",
+        "page": "https://catalog.11st.co.kr/pc/281932786?poc=pc&sortCds=DLV_INCLUDE",
+        "identityEvidence": "Indexed catalog identifies brand, 250ml, single quantity, one image indicated. No raw image inspection.",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      }
+    ],
+    "duplicateExcluded": [
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "reason": "Danawa/enuri same previously reviewed asset base URL and filename; not a new candidate."
+      }
+    ],
+    "newTechnicalApprovals": 0,
+    "newDistinctImageCandidates": 0,
+    "notes": [
+      "No new collection execution observed; metrics are from latest verified prior run.",
+      "All eight additions still on main, absent from latest READY production source photo map. No actual browser rendering verified.",
+      "Review ledger only; no code, main, product ID, recommendation, schedule or deployment changes."
+    ]
   }
 }
