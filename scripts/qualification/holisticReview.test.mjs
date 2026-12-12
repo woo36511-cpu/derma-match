@@ -1,3 +1,5 @@
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {evaluate,fingerprint} from './evaluate.mjs';
@@ -90,3 +92,16 @@ test('verified alternate texture fills a missing descriptive field; never waives
  const noPrecautions={...facts};delete noPrecautions.precautions;
  assert.equal(evaluate({...args,evidence:{...evidence,facts:noPrecautions},alternate:row}).status,'hold');
 });
+
+test('actual collection queue keeps functional identity and source conflicts deferred',()=>{
+ const report=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./run.mjs',import.meta.url)),fileURLToPath(new URL('../../',import.meta.url)),fileURLToPath(new URL('../../src/data/catalogQualificationEvidence.json',import.meta.url))],{encoding:'utf8',maxBuffer:32*1024*1024}));
+ const deferred=report.holisticQueue.flatMap(q=>q.deferredReview),pending=report.holisticQueue.flatMap(q=>q.next);
+ const keys=['functional_identity_review_pending','functional_source_conflict_review'];
+ assert.ok(pending.every(row=>!row.gaps.some(g=>keys.includes(g))));
+ const target=report.results.find(x=>x.lookupId==='lookup:avca:236');
+ if(target?.gaps.includes('functional_identity_review_pending')&&!report.results.some(x=>x.lookupId===target.lookupId&&x.status==='existing_reviewed')){
+  assert.ok(deferred.some(x=>x.lookupId===target.lookupId&&x.gaps.includes('functional_identity_review_pending')));
+ }
+ assert.equal(report.volumeVariantReview.approvalEffect,'none');
+});
+import './volumeVariantReview.test.mjs';
