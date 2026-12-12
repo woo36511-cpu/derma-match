@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:50:22Z",
+  "updatedAt": "2026-12-12T10:51:58Z",
   "baseCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
   "queue": [
     {
@@ -62373,6 +62373,16 @@
           ],
           "lastPage": 1,
           "status": "last_page_observed"
+        },
+        {
+          "scope": "SSF SHOP 아로마티카 스킨케어 공개 브랜드관",
+          "url": "https://www.ssfshop.com/AROMATICA/Skincare/list?brandShopNo=BDMA28AKP&brndShopId=RTARA&dspCtgryNo=SFMA45A07",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial_public_view",
+          "note": "공개 페이지에서 마지막 페이지를 확인할 수 없어 판매처 범위 전수 완료로 집계하지 않음."
         }
       ],
       "categories": {
@@ -62544,11 +62554,39 @@
       ],
       "unconfirmed": [
         {
-          "name": "공식 전체 페이지 및 독립 판매처 대조 잔여",
-          "reason": "전제품 1~3과 네 분류의 끝을 열었으나 전체 상품번호 추출과 허용 판매처 전체 대조는 미완료."
+          "name": "독립 판매처 범위",
+          "reason": "공식 목록의 상품번호까지 확인. SSF SHOP 공개 브랜드관의 마지막 페이지 및 독립 판매처 전체 대조는 미완료."
         }
       ],
-      "nextAction": "남은 후보 사진 및 공식 단품 상세 확인. 별도 허용 판매처 브랜드 목록 대조를 재검토 목록에 유지하고 아로셀로 이동."
+      "nextAction": "남은 후보 사진 및 공식 단품 상세 확인. 별도 허용 판매처 브랜드 목록 대조를 재검토 목록에 유지하고 아로셀로 이동.",
+      "officialListingCounts": {
+        "allProductsByPage": [
+          102,
+          102,
+          46
+        ],
+        "cleanser": 13,
+        "toner": 3,
+        "serum": 14,
+        "moisturizer": 8,
+        "countBasis": "공개 목록의 실제 상품번호를 같은 페이지 안에서 중복 제거"
+      },
+      "excluded": [
+        {
+          "sourceProductId": "1987",
+          "reason": "공식 사용법상 깨끗이 세안한 뒤 주 1~2회 사용하는 워시오프 각질 관리제로 세안제 등록 제외.",
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=1987"
+        },
+        {
+          "sourceProductId": "2418",
+          "reason": "국소 스팟 트리트먼트. 일반 얼굴용 세럼 네 제품군의 등록 범위에서 제외.",
+          "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2418"
+        },
+        {
+          "scope": "올인원 워시 다목적·페이셜 오일·선케어·세트·미니·리필·바디·헤어",
+          "reason": "제품군 제외 또는 별도 용도/구성 확인 필요"
+        }
+      ]
     }
   },
   "publication": {
@@ -63992,7 +64030,7 @@
       "percent": 56.21
     },
     "unconfirmedSources": [
-      "아로마티카 허용 판매처 전체 범위 및 공식 전제품 목록 잔여 상품 확인"
+      "SSF SHOP 아로마티카 공개 브랜드관 마지막 페이지 및 독립 판매처 전체 범위"
     ]
   },
   "formulaReviewHandoffs": [
