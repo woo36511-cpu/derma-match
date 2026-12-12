@@ -14485,5 +14485,77 @@
       "PR #529 already merged; main cron 20 * * * and git.deploymentEnabled=false; latest observed schedule 48930121762, recovery runs 49007140777 and 49004907191 success; no new dispatch.",
       "PR #470 remains draft and not mergeable; no merge or separate deploy. Existing six-hour publication workflow pins one immutable evidence snapshot and uses main reviewed code. No changes to recommendation, IDs or code."
     ]
+  },
+  "photoPublicationVerification20261213_05": {
+    "checkedAt": "2026-12-13 05시 KST 회차",
+    "mainObserved": "056b311e04cb8ce7f950477031307b6d2a8d8694",
+    "collection": {
+      "runId": 49018945048,
+      "event": "schedule",
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "153173c283678aaa8bc678993f19692c949ec85d",
+      "checkpointSha": "90190e1f56e7293a56b011a4d73f096398c65332",
+      "checkpointIds": 3414,
+      "checkpointCurrentIds": 3363,
+      "effectiveRows": 8570,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingHealthy": 491,
+      "pythonTests": 89,
+      "appTests": 24,
+      "chromiumLaunchVerified": true,
+      "approvalCount": 63,
+      "publicationCandidateCount": 419,
+      "publicationReadyCount": 2,
+      "publicationReviewQueueCount": 417,
+      "publicationPerformed": false
+    },
+    "mainPhotoMapCount": 516,
+    "productionBrowserVerified": false,
+    "records": {
+      "lookup:vt:1843": {
+        "name": "브이티 피디알엔 캡슐 크림 100",
+        "volume": "50ml",
+        "newSourcePages": [
+          {
+            "page": "https://www.kurly.com/goods/1001441903",
+            "sourceType": "domestic_retailer",
+            "evidence": "Indexed retailer title and volume match; retailer ingredient disclosure differs from current official disclosure, so current package/version identity cannot be assumed. Image not opened. No source authorization inferred.",
+            "status": "reference_only_version_uncertain",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Find permitted current-packaging image or clarify package/version match; no formula change."
+      }
+    },
+    "duplicateReferences": [
+      {
+        "id": "lookup:vt:1843",
+        "image": "https://www.vt-cosmetics.com/web/product/small/202604/142337c8f0aad8899819aa8a1dc7f4a5.jpg"
+      },
+      {
+        "id": "listed:10be02daf5b129a074122",
+        "image": "https://m.vt-cosmetics.com/web/product/big/202606/5a70fafdc01207eee842ff5d07906cbc.jpg"
+      }
+    ],
+    "notes": [
+      "Both official images were already logged; no new visual approval. VT terms article 11 and 13 require advance consent for reuse; robots lookup unavailable. No new automated host.",
+      "PR #529 merged, actual scheduled collection succeeded. PR #470 remains open and nonmergeable. No code, ID, recommendation, main or deployment change.",
+      "Current source reuse function only matches already allowed exact product hosts; offline discovery plan still does not yield ready new collection rows."
+    ],
+    "newSourcePages": 1,
+    "newAutomaticCandidates": 0,
+    "newDirectVisualApprovals": 0,
+    "newOperationalPublished": 0
   }
 }
