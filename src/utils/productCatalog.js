@@ -119,6 +119,17 @@ export function isProductAllowedForContext(
   if ((userContext.reactionProductId != null && product?.id === userContext.reactionProductId) || product?.recommendationScope === "addon_only" || userContext.personalProductFeedback?.avoided?.has(product?.id) || userContext.ownedProductIds?.has(product?.id)) return false;
   if (product?.category === "cleansing_balm" || /클렌징\s*밤|\bcleansing[\s-]*balm\b/i.test(product?.name ?? "")) return false;
   if (!getProductEvidenceStatus(product).eligible) return false;
+  // Newly reviewed target-limited products have no verified texture, comfort or
+  // individual tolerance. They may only enter a matching ordinary-care context.
+  if(product.recommendationScope==='ordinary_target_limited'){
+    const level=userContext.level;
+    const target=product.reviewedSkinTarget;
+    const targetMatch=Number.isFinite(level)&&level>=1&&level<=6&&((level<=4&&['dry','normal_dry'].includes(target))||(level>=5&&['normal','normal_dry'].includes(target)));
+    const needs=userContext.careNeeds??{};
+    if(!targetMatch||product.catalogAudit?.internalAssessment?.textureBasis!=='unconfirmed_no_ranking_contribution'||product.texture!==null||product.sensitivitySafe!==false||
+      userContext.isSensitive!==false||userContext.troubleScore!==0||!['none','dehydration'].includes(userContext.mainConcern)||userContext.irritated?.length||userContext.reactionProductId!=null||userContext.reactionIngredientFamilies?.length||
+      userContext.currentFamilies?.some(x=>['unknown','acid','retinoid','benzoyl','medicine'].includes(x))||needs.lightTextureNeed>=7||needs.soothingNeed>=7||needs.inflammationCareNeed>=6||needs.congestionCareNeed>=6||needs.barrierCareNeed>=7)return false;
+  }
   if (userContext.basicOnly && (hasExfoliatingActive(product) || (["toner", "serum", "cream"].includes(category) && isSpecializedTreatmentProduct(product)))) return false;
 
   if (!isProductAvailable(product)) {
