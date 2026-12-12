@@ -30041,12 +30041,23 @@
         "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
         "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456"
       ],
-      "reason": "공식 30ml 고시의 성분명 표기가 불완전하고 SSG 고시의 일부 식물 원료명도 다름. 현행 국내 처방 일치 미확인.",
+      "reason": "1,2-헥산다이올 표기는 SSG 고시의 같은 위치 및 운영자 확인으로 해결. 공식몰과 SSG의 식물 추출물 명칭 차이가 남아 현행 국내 전체 처방은 미확인.",
       "ambiguousTerms": [
-        "1,2-산다이올",
         "당느립나무뿌리추출물"
       ],
-      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조.",
+      "reviewedIngredientNames": [
+        {
+          "observed": "1,2-산다이올",
+          "canonical": "1,2-헥산다이올",
+          "basis": [
+            "operator_confirmation",
+            "matching_ingredient_position"
+          ],
+          "corroboratingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456",
+          "checkedAt": "2026-12-12T05:43:16.332Z"
+        }
+      ]
     },
     {
       "id": "listed:6360979ff31a485a3140337c",
@@ -30058,19 +30069,33 @@
       "volume": "150ml",
       "checkedAt": "2026-12-12T05:22:56Z",
       "market": "KR",
-      "status": "unverified_official_declaration_terms_unresolved",
-      "publication": "not_submitted",
+      "status": "verified_domestic_formula_pending_ci",
+      "publication": "pr_843_pending_full_ci",
       "manufacturer": "한국콜마(주)",
       "responsibleDistributor": "(주)더파운더즈",
       "evidenceUrls": [
         "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-        "https://www.shilladfs.com/estore/kr/ko/p/5627600"
+        "https://www.shilladfs.com/estore/kr/ko/p/5627600",
+        "https://themaric.kr/p/A000000238500/"
       ],
-      "reason": "공식 150ml 고시의 성분명 표기가 불완전하고 동일 이름·용량 면세 고시의 복숭아 원료 표기와 일부 성분 순서가 다름. 면세 고시를 국내 처방에 적용하지 않음.",
-      "ambiguousTerms": [
-        "1,2-산다이올"
+      "reason": "현행 한국콜마·더파운더즈 150mL 공식 고시와 올리브영 국내 고시 보존본의 37개 순서 일치. 공식 고시 그대로 복숭아수(77%), 별도 복숭아추출물, 나이아신아마이드(2%) 유지. 7번째의 누락 글자만 정정하고 줄바꿈 공백을 정리함. 신라면세점의 상이한 원료명·순서는 국내 기록에 적용하지 않음.",
+      "ambiguousTerms": [],
+      "nextAction": "전체 CI와 최신 main 범위 대조가 끝나면 기존 150mL 검색 ID의 전성분을 병합하고 기존 배포 회차에서 확인.",
+      "reviewedIngredientNames": [
+        {
+          "observed": "1,2-산다이올",
+          "canonical": "1,2-헥산다이올",
+          "basis": [
+            "operator_confirmation",
+            "matching_ingredient_position"
+          ],
+          "corroboratingUrl": "https://themaric.kr/p/A000000238500/",
+          "checkedAt": "2026-12-12T05:43:16.332Z"
+        }
       ],
-      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+      "pr": 843,
+      "ingredientCount": 37,
+      "ingredientHash": "54fa2fb976248c9d587a7bca164c9929aa6aea08f121c91135dc03f4c3be0f01"
     },
     {
       "id": "listed:3174070f424efd63040c1b09",
@@ -30088,14 +30113,26 @@
       "responsibleDistributor": "(주)더파운더즈",
       "evidenceUrls": [
         "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-        "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377"
+        "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+        "https://sungyesa.com/beauty/104108"
       ],
-      "reason": "공식 국내 50g 고시에서 성분명이 불완전하게 기재되어 동일 책임판매업자의 정정 원문 또는 현행 라벨 필요.",
+      "reason": "1,2-헥산다이올 표기는 운영자 확인 및 같은 위치의 국내 화장품 정보 사이트 표기와 일치. 에틸엑실글리세린 표기는 제조사 정정 또는 동일 국내 제품 포장 원문 추가 확인 대기.",
       "ambiguousTerms": [
-        "1,2-산 다이올",
         "에틸엑실글리세린"
       ],
-      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조.",
+      "reviewedIngredientNames": [
+        {
+          "observed": "1,2-산 다이올",
+          "canonical": "1,2-헥산다이올",
+          "basis": [
+            "operator_confirmation",
+            "matching_ingredient_position"
+          ],
+          "corroboratingUrl": "https://sungyesa.com/beauty/104108",
+          "checkedAt": "2026-12-12T05:43:16.332Z"
+        }
+      ]
     }
   ],
   "counts": {
