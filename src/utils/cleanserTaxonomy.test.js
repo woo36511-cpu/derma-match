@@ -12,3 +12,14 @@ test('grouping preserves ranking and never promotes or duplicates products',()=>
   const rows=[{id:1,category:'cleanser',name:'클렌징폼'},{id:2,category:'cleanser',name:'클렌징밀크'},{id:3,category:'cleanser',name:'클렌징폼'},{id:4,category:'cleanser',name:'클렌징밤'}];
   expect(groupRankedCleansers(rows)).toEqual({foam:[rows[0],rows[2]],milk:[rows[1]]});
 });
+
+import officialFormats from '../data/cleanserOfficialFormats.json';
+test('official format rows match exact catalog identity only',()=>{
+ for(const r of Object.values(officialFormats)){
+  const p={id:r.id,name:r.name,category:'cleanser',volume:r.volume,officialUrl:r.sourceUrl};
+  expect(classifyCleanser(p)).toEqual({subCategory:r.subCategory,classificationBasis:'official_format_reviewed'});
+  expect(classifyCleanser({...p,id:'unrelated'}).classificationBasis).not.toBe('official_format_reviewed');
+  expect(classifyCleanser({...p,volume:'999ml'}).classificationBasis).not.toBe('official_format_reviewed');
+  expect(classifyCleanser({...p,officialUrl:'https://example.com/product'}).classificationBasis).not.toBe('official_format_reviewed');
+ }
+});
