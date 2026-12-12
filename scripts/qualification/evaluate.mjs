@@ -69,7 +69,7 @@ export function qualificationFactResolver({lookupId,formula:f,hash,evidence:e,al
   };
   return {get,conflict};
 }
-export function evaluate({lookupId, listing, formula:f, existing, evidence:e, alternate, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now()}) {
+export function evaluate({lookupId, listing, formula:f, existing, evidence:e, alternate, functionalReviewRecord, excluded=false, scopeIssue=null, now=Date.now(), allowUnknownTexture=true}) {
   const base = {lookupId,ruleVersion:RULE_VERSION};
   const stop = (status,gaps,extra={}) => ({...base,status,gaps,...extra});
   if (!listing || !f) return stop('hold',['missing_listing_or_formula']);
@@ -144,7 +144,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
   // prior hold or a special-use, mismatched or high-caution product.
   if (gaps.length && !functionalBlock && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
       ['skinTarget','routineFormat','precautions'].every(k=>get(k))) {
-    const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now,functionalReviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
+    const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now,allowUnknownTexture,functionalReviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
     if(holistic.status==='ready_for_review')return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:holistic.draft.hydrationLevel,texture:holistic.draft.texture,careProfile:holistic.draft.careProfile},draft:holistic.draft});
   }
   if (gaps.length) return stop('hold',[...new Set(gaps)],details);
@@ -165,12 +165,12 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
   return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:isSun?null:t.hydrationLevel,texture,careProfile},draft});
 }
 
-export function evaluateBatch({listings,formulas,approvals=[],evidenceById={},alternateEvidenceById={},scopeCheck=()=>null}) {
+export function evaluateBatch({listings,formulas,approvals=[],evidenceById={},alternateEvidenceById={},scopeCheck=()=>null,allowUnknownTexture=true}) {
   const byId=new Map();
   for(const p of listings.products){if(byId.has(p.id)) throw Error(`Duplicate listing: ${p.id}`);byId.set(p.id,p);}
   const existing=new Map();
   for(const p of approvals){if(existing.has(p.lookupId)) throw Error(`Duplicate approval: ${p.lookupId}`);existing.set(p.lookupId,p);}
   const excluded=new Set((listings.discontinued??[]).map(p=>p.id));
   return Object.keys(formulas).sort().map(lookupId=>evaluate({lookupId,listing:byId.get(lookupId),formula:formulas[lookupId],
-    existing:existing.get(lookupId),evidence:evidenceById[lookupId],alternate:alternateEvidenceById[lookupId],excluded:excluded.has(lookupId),scopeIssue:scopeCheck(byId.get(lookupId))}));
+    existing:existing.get(lookupId),evidence:evidenceById[lookupId],alternate:alternateEvidenceById[lookupId],excluded:excluded.has(lookupId),scopeIssue:scopeCheck(byId.get(lookupId)),allowUnknownTexture}));
 }

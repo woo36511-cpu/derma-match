@@ -123,7 +123,7 @@ export function getCareNeedMatchScore(product, careNeeds = {}) {
     score -= 8;
   }
 
-  if (isCleanser && hydrationNeed >= 7 && profile.lightweightFit <= 3) {
+  if (isCleanser && hydrationNeed >= 7 && profile.lightweightFit <= 3 && product.catalogAudit?.internalAssessment?.textureBasis !== 'unconfirmed_no_ranking_contribution') {
     score -= 5;
   }
 
