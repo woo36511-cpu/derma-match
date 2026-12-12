@@ -14116,5 +14116,174 @@
       "No fresh collection run since 48981260160. Four previously unrecorded visual review attempts on existing candidates failed due to web preview access; not a source failure or new collection.",
       "No main, product identity, recommendation, schedule or production deployment changes. Existing six-hour gate unchanged."
     ]
+  },
+  "photoPublicationVerification20261213_01": {
+    "checkedAt": "2026-12-13T01:21:52+09:00",
+    "collection": {
+      "runId": 48990710251,
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "3b82bcf6033d0c6077298b2acbac7df967aad952",
+      "pythonTests": 89,
+      "appTests": 24,
+      "effectiveRows": 8621,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 11,
+      "reviewRequired": 379,
+      "hold": 142,
+      "publicationReady": 0,
+      "publicationReviewCount": 417,
+      "existingPhotoHealth": {
+        "healthy": 486,
+        "unknown": 2426
+      },
+      "checkpointIds": 3406,
+      "checkpointSha": "081874be3d11bd8096ac6c07c08f4713a7a6d68f"
+    },
+    "production": {
+      "domain": "https://dearsince.vercel.app",
+      "deployment": "https://vercel.com/woominhyeok-s-projects/derma-match/EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "deploymentId": "dpl_EWRkK84pYdkbD2EMbsskFZajq9sc",
+      "deployedAt": "2026-12-12T15:45:20.658Z",
+      "sha": "0bc40443aabe27dbb0da11c7b8013d4f2a68c2d8",
+      "priorSha": "f0332e328a8776108ee946e9924af0a88f898015",
+      "priorCount": 508,
+      "currentCount": 516,
+      "mainCount": 516,
+      "added": [
+        {
+          "id": "listed:23dc4a088eb43ed9061a7382",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000_pH.jpg?v=1765172054&width=3840"
+        },
+        {
+          "id": "listed:2b5c3c5db7bc517a12887545",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__5_04541674-81a2-4229-891d-7c27996c5677.jpg?v=1765172860&width=3840"
+        },
+        {
+          "id": "listed:2d76dde06d20f3933b3db805",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__11.jpg?v=1764923358&width=3840"
+        },
+        {
+          "id": "listed:3c4d3cb39a5f9b0e1ff7af1f",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__3000ppm.jpg?v=1764569107&width=3840"
+        },
+        {
+          "id": "listed:6424eeaba64adb5a2e5f876e",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__59.jpg?v=1765171866&width=3840"
+        },
+        {
+          "id": "listed:69d3a7f5ea82f7ef3dd89d04",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000___30ml.jpg?v=1764579245&width=3840"
+        },
+        {
+          "id": "listed:8c86eb0478e060f49aae9f94",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000_37919d72-738a-4656-8aef-9bf5b3b6fb37.jpg?v=1765172186&width=3840"
+        },
+        {
+          "id": "listed:c5d2b13a1ad7f80aace9710a",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__1_553cfb6e-d094-41bc-b49d-1e152026a711.jpg?v=1764578977&width=3840"
+        }
+      ],
+      "removedIds": [],
+      "changedIds": [],
+      "productionAliasVerified": true,
+      "productionSearchBrowserVerified": false,
+      "productionRecommendationBrowserVerified": false,
+      "browserBlockers": [
+        "Connected browser context unavailable",
+        "Local runtime DNS resolution failed",
+        "Public site web reader unavailable"
+      ]
+    },
+    "priorityTen": [
+      {
+        "id": "listed:c8c2b40573c7b5e98b476bfa",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00084427/500/500/0000292288.jpg"
+      },
+      {
+        "id": "listed:3e39481d98077e7122a83abb",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/24/08/06/11/BO00112432/500/500/0000349784.jpg"
+      },
+      {
+        "id": "listed:67fdeea95371d0950a408c5f",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/25/01/24/10/BO00113960/500/500/0000362116.jpg"
+      },
+      {
+        "id": "listed:d69f5a018b3e5df5fa9a1ea4",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00081725/500/500/0000292296.jpg"
+      },
+      {
+        "id": "listed:b00adf5ae2a30682015702e6",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00112031/500/500/0000292268.jpg"
+      },
+      {
+        "id": "listed:1d11ff4480bee443637721f3",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00112473/500/500/0000292248.jpg"
+      },
+      {
+        "id": "listed:110beb90b8263bbb27ab4687",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://static.ableshop.kr/ext/images/goods/top/23/02/10/09/BO00103054/500/500/0000292254.jpg"
+      },
+      {
+        "id": "listed:4a1746fcbf0c2a0dbbe98e18",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://ecimg.cafe24img.com/pg2084b72974659002/creer0563/web/product/small/20260831/da0aa48b8bf5b35563df66d9367e4270.png"
+      },
+      {
+        "id": "listed:bb7046999dd2be33b48dd625",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://ecimg.cafe24img.com/pg2084b72974659002/creer0563/web/product/extra/small/20260910/9d675007309349be70aa2172b5854f27.png"
+      },
+      {
+        "id": "listed:77dddeab43378220aab13146",
+        "mainMapped": true,
+        "productionMapped": true,
+        "sameURL": true,
+        "photoHealth": "unknown",
+        "image": "https://ecimg.cafe24img.com/pg2084b72974659002/creer0563/web/product/small/20260910/4319dd79d6bc0350a319a7d1cecb9ddd.png"
+      }
+    ],
+    "notes": [
+      "Latest production alias resolves to READY deployment including eight previously approved Dermafactory image mappings; actual rendering not verified.",
+      "No new distinct candidate or technical approval this pass. All ten priority listed IDs already mapped; avoid redundant collection.",
+      "No branch code, main, ID, recommendation, schedule or deployment changes; PR 470 not merged; no separate deployment."
+    ]
   }
 }
