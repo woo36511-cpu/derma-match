@@ -30356,7 +30356,7 @@
       "status": "verified_domestic_official_disclosure_pr_open",
       "publication": "awaiting_full_ci_and_read_only_replay",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
     },
     {
       "id": "listed:879293810ccbb3dae7089bd4",
@@ -30397,7 +30397,7 @@
         "아스코빅애씨드",
         "하이드로제네이티드레시틴",
         "자일리틸글루코사이드",
-        "폴리글리세릴-10 올리에이트",
+        "폴리글리세릴-10올리에이트",
         "안하이드로자일리톨",
         "병풀추출물",
         "무화과추출물",
@@ -30421,7 +30421,7 @@
       "status": "verified_domestic_official_disclosure_pr_open",
       "publication": "awaiting_full_ci_and_read_only_replay",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
     },
     {
       "id": "listed:35fcfc0b62cb8e65cbabddb5",
@@ -30494,7 +30494,7 @@
       "status": "verified_domestic_official_disclosure_pr_open",
       "publication": "awaiting_full_ci_and_read_only_replay",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
     },
     {
       "id": "listed:5946e5fedf8fa323239d16e0",
@@ -30565,7 +30565,7 @@
       "status": "verified_domestic_official_disclosure_pr_open",
       "publication": "awaiting_full_ci_and_read_only_replay",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "prHead": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388"
+      "prHead": "5c03252d773dfcb81f6183ea2f129b908801ed0d"
     }
   ],
   "counts": {
@@ -30611,10 +30611,15 @@
     "pr": {
       "number": 857,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/857",
-      "head": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388",
+      "head": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
       "status": "awaiting_full_ci_and_read_only_replay",
-      "readOnlyReplayRunId": 48964679086,
-      "regressionRunId": 48964679047
+      "readOnlyReplayRunId": 48965884688,
+      "regressionRunId": 48965884675,
+      "supersededHead": {
+        "head": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388",
+        "readOnlyReplayRunId": 48964679086,
+        "regressionRunId": 48964679047
+      }
     },
     "bridgeAudit": {
       "official_source_needs_review": 920,
@@ -30648,6 +30653,52 @@
         "searchIdentityUnchanged": true,
         "recommendationIdsUnchanged": true
       }
+    },
+    "arenciaSourceParser": {
+      "rootCause": "공식몰 상품정보 제공고시가 기존 표 파서가 읽지 못하는 div와 인라인 문단에 들어 있음.",
+      "before": "정확한 국내 상세를 열어도 성분 블록을 파싱하지 못함.",
+      "after": "공식 상품번호·국내 제조 표기·용량·제목을 대조해 4개 원본의 전체 순서를 읽음.",
+      "productIdsBeforeAfter": {
+        "listed:f2fc8c97cd861259235d4aeb": "listed:f2fc8c97cd861259235d4aeb",
+        "listed:879293810ccbb3dae7089bd4": "listed:879293810ccbb3dae7089bd4",
+        "listed:35fcfc0b62cb8e65cbabddb5": "listed:35fcfc0b62cb8e65cbabddb5",
+        "listed:5946e5fedf8fa323239d16e0": "listed:5946e5fedf8fa323239d16e0"
+      },
+      "beforeAfterLocal": [
+        {
+          "sku": "134",
+          "status": "formula_analysis_ready_for_review",
+          "expected": 21,
+          "actual": 21,
+          "match": true,
+          "diff": []
+        },
+        {
+          "sku": "201",
+          "status": "formula_analysis_ready_for_review",
+          "expected": 41,
+          "actual": 41,
+          "match": true,
+          "diff": [],
+          "normalization": "공식 HTML의 폴리글리세릴-10올리에이트 붙임 표기"
+        },
+        {
+          "sku": "116",
+          "status": "formula_analysis_ready_for_review",
+          "expected": 49,
+          "actual": 49,
+          "match": true,
+          "diff": []
+        },
+        {
+          "sku": "212",
+          "status": "formula_analysis_ready_for_review",
+          "expected": 47,
+          "actual": 47,
+          "match": true,
+          "diff": []
+        }
+      ]
     }
   },
   "mergeCommit": "f0332e328a8776108ee946e9924af0a88f898015",
@@ -36608,7 +36659,7 @@
   },
   "pendingPublication": {
     "pr": 857,
-    "head": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388",
+    "head": "5c03252d773dfcb81f6183ea2f129b908801ed0d",
     "status": "awaiting_full_ci_and_read_only_replay",
     "verifiedLookupIds": [
       "listed:f2fc8c97cd861259235d4aeb",
@@ -36616,8 +36667,8 @@
       "listed:35fcfc0b62cb8e65cbabddb5",
       "listed:5946e5fedf8fa323239d16e0"
     ],
-    "readOnlyReplayRunId": 48964679086,
-    "regressionRunId": 48964679047,
+    "readOnlyReplayRunId": 48965884688,
+    "regressionRunId": 48965884675,
     "previousPendingPublication": {
       "pr": 850,
       "head": "3577555edc3cec405aac2b96e19111fc4923d50b",
@@ -37588,6 +37639,11 @@
           }
         }
       }
+    },
+    "supersededHead": {
+      "head": "04337bc5fb6c2af1cf051a7311ba5d7641d2a388",
+      "readOnlyReplayRunId": 48964679086,
+      "regressionRunId": 48964679047
     }
   },
   "latestObservedProduction": {
