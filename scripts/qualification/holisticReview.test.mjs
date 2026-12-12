@@ -24,7 +24,7 @@ test('ordinary dry/light products in all four slots use independent target and t
  }
 });
 test('ordinary route fails closed on missing target, official facts, high risk, format, conflict, stale formula and prior holds',()=>{
- const x=fixture();for(const field of ['skinTarget','routineFormat','precautions','facialUse','texture','useDirections','role']){
+ const x=fixture();for(const field of ['skinTarget','routineFormat','precautions','facialUse','useDirections','role']){
   const facts={...x.evidence.facts};delete facts[field];assert.equal(evaluate({...x,evidence:{...x.evidence,facts}}).status,'hold',field);
  }
  for(const y of [fixture('moisturizer',{ingredients:['정제수','글리세린','향료']}),fixture('moisturizer',{name:'가상 미백 크림'}),fixture('cleanser',{ingredients:['정제수','베타인']}),fixture('cleanser',{}, {useDirections:['물을 사용하지 않고 헹구지 마세요','가상'] }),fixture('moisturizer',{checkedAt:'2026-01-01'}),fixture('serum',{}, {skinTarget:['all','모든 피부']})])assert.equal(evaluate(y).status,'hold');
@@ -105,3 +105,25 @@ test('actual collection queue keeps functional identity and source conflicts def
  assert.equal(report.volumeVariantReview.approvalEffect,'none');
 });
 import './volumeVariantReview.test.mjs';
+
+test('target-limited ordinary route does not require fabricated texture; explicit conflicts and oily targets still hold',()=>{
+ for(const category of ['cleanser','toner','serum','moisturizer']){
+  const x=fixture(category),facts={...x.evidence.facts};delete facts.texture;
+  const evidence={...x.evidence,facts};
+  const before=evaluate({...x,evidence,allowUnknownTexture:false});
+  const after=evaluate({...x,evidence});
+  assert.equal(before.status,'hold');
+  assert.equal(after.status,'ready_for_integration');
+  assert.equal(after.draft.recommendationScope,'ordinary_target_limited');
+  assert.equal(after.draft.texture,null);
+  assert.equal(after.draft.careProfile.lightweightFit,0);
+  assert.equal(after.draft.sensitivitySafe,false);
+  assert.equal(after.draft.catalogAudit.internalAssessment.textureBasis,'unconfirmed_no_ranking_contribution');
+  assert.equal(after.draft.catalogAudit.internalAssessment.measuredTolerability,false);
+  for(const target of ['oily','combination','combination_oily']){
+   assert.equal(evaluate({...x,evidence:{...evidence,facts:{...facts,skinTarget:{...facts.skinTarget,value:target}}}}).status,'hold');
+  }
+  assert.equal(evaluate({...x,evidence:{...evidence,facts:{...facts,texture:{...x.evidence.facts.texture,unresolvedConflict:true}}}}).status,'hold');
+  assert.equal(evaluate({...x,evidence:{...evidence,facts:{...facts,precautions:null}}}).status,'hold');
+ }
+});
