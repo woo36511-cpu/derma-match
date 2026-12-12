@@ -3,6 +3,7 @@ import { useBasicRoutineTrial } from "./hooks/useBasicRoutineTrial";
 import { ProcedureGuide } from "./components/ProcedureOptions";
 import { useRef } from "react";
 import { SupportCenter } from "./components/SupportCenter";
+import { CurrentProductsStartScreen } from "./screens/CurrentProductsStartScreen";
 import { SkinPhotoStartScreen } from "./screens/SkinPhotoStartScreen";
 import { useSkinCoach } from "./hooks/useSkinCoach";
 import { useUsageFunnel } from "./hooks/useUsageFunnel";
@@ -272,6 +273,11 @@ export default function App() {
           markSurveyStage(features.length ? "photo_used" : "photo_skipped");
           continueFromSkinPhoto(features);
         }} onBack={() => setStep("start")} />}
+        {step === "currentProductsStart" && <CurrentProductsStartScreen
+          routineReview={routineReview}
+          onBack={() => setStep("skinPhotoStart")}
+          onContinue={() => setStep("survey")}
+        />}
         {step === "survey" && currentSurveyQuestion && (
           <SurveyScreen
             simpleMode={simpleMode}

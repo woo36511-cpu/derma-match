@@ -26,10 +26,10 @@ test("the survey filters products by category before searching and uses the sele
   const search = screen.getByRole("searchbox", { name: "브랜드나 제품명" });
   fireEvent.click(screen.getByRole("button", { name: "토너" }));
   fireEvent.change(search, { target: { value: "라운드랩" } });
-  expect(screen.getAllByRole("button", { name: /토너.*내 루틴에 담기/ }).length).toBeGreaterThan(0);
-  expect(screen.queryByRole("button", { name: /크림.*내 루틴에 담기/ })).not.toBeInTheDocument();
+  expect(screen.getAllByRole("button", { name: /토너.*추가/ }).length).toBeGreaterThan(0);
+  expect(screen.queryByRole("button", { name: /크림.*추가/ })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "세럼" }));
-  expect(screen.queryByRole("button", { name: /토너.*내 루틴에 담기/ })).not.toBeInTheDocument();
+  expect(screen.queryByRole("button", { name: /토너.*추가/ })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "크림" }));
   fireEvent.change(search, { target: { value: "내 수분 제품" } });
   fireEvent.click(screen.getByRole("button", { name: "입력한 제품 담기" }));

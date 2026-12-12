@@ -13,7 +13,7 @@ test("a photo finding only becomes a survey answer after confirmation", () => {
   const onAnswer = jest.fn();
   const onContinue = jest.fn();
   const { rerender } = render(<SkinPhotoStartScreen onContinue={onContinue} />);
-  fireEvent.click(screen.getByRole("button", { name: "사진 분석 결과와 함께 설문 시작" }));
+  fireEvent.click(screen.getByRole("button", { name: "사진 분석 결과로 계속" }));
   expect(onContinue).toHaveBeenCalledWith(["flaking"]);
   const [initialFeatures] = onContinue.mock.calls[0];
   rerender(<SkinPhotoSurfaceCheck question={question} onAnswer={onAnswer} initialFeatures={initialFeatures} />);
