@@ -65750,7 +65750,18 @@
       ],
       "localTestsPassed": 18,
       "localBuild": "success",
-      "nextAction": "PR 필수 검증과 최신 main 호환성 확인 후 SHA 고정 병합. 기존 운영 배포 주기 및 배포 후 대표 검색 재검증."
+      "nextAction": "PR 필수 검증과 최신 main 호환성 확인 후 SHA 고정 병합. 기존 운영 배포 주기 및 배포 후 대표 검색 재검증.",
+      "combinedLocalRegression": {
+        "testsPassed": 22,
+        "pairedPr": 862,
+        "baseCommit": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
+        "changedScopeIds": 7
+      },
+      "notification": {
+        "status": "report_this_cycle",
+        "key": "eyelash-only-facial-search-seven-ids",
+        "reason": "운영에서 실제 분류 오류 재현. 수정 PR의 필수 CI 확인 대기."
+      }
     }
   }
 }
