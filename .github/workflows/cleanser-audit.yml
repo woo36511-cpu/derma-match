@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'src/utils/cleanserTaxonomy*'
+      - 'src/data/cleanserOfficialFormats.json'
       - 'src/utils/routineLookup.js'
       - 'src/utils/getAdultFacialScopeIssue.js'
       - 'src/utils/regulatedSearchScope.test.js'
