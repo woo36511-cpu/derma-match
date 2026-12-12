@@ -13636,5 +13636,120 @@
       "newMainMappingsByThisRun": 0
     },
     "limitations": "Production commit still lacks eight published main IDs; no production browser verification. Latest search export metrics belong to completed collection run, not a new full export. No code changes, publication, merge or deployment."
+  },
+  "photoPublicationVerification20261212_21": {
+    "checkedAt": "2026-12-12T21:23:55+09:00",
+    "collectionRun": 48972688663,
+    "collectionEvent": "push",
+    "persistCommit": "d011edcbdfea73a1cb0d4f83d0b789bdf6418c97",
+    "checkpointBlob": "22e0b622b82beab97189510264200de26c975262",
+    "metrics": {
+      "effectiveRows": 8607,
+      "missingImageReference": 4043,
+      "missingWithoutRegisteredSource": 3535,
+      "sourceGapBrands": 423,
+      "sourceGapBrandsAccessDeniedRows": 133,
+      "sourceGapRowsWithoutOfficialUrl": 3410,
+      "sourceGapBrandUnknownRows": 489,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "attempted": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "healthy": 486,
+      "unknown": 2426,
+      "checkpointRows": 3406,
+      "checkpointCurrentIds": 3405,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "excludedNonSingleListingRows": 876,
+      "candidateCount": 417,
+      "dryRunReadyCount": 0,
+      "pythonTestsPassed": 89,
+      "appTestsPassed": 24
+    },
+    "holdReasons": {
+      "product_identity_or_image_ambiguous": 40,
+      "name_mismatch": 30,
+      "http_403": 14,
+      "volume_missing_or_mismatch": 20,
+      "image_size_or_format": 1,
+      "robots_disallowed": 16,
+      "redirect_not_allowed": 12,
+      "bundle_or_variant": 2,
+      "canonical_mismatch": 5,
+      "image_host_or_placeholder": 2
+    },
+    "pilot": {
+      "recordCount": 16,
+      "visualMatchRightsPending": 14,
+      "officialSourceNeeded": 1,
+      "variantHold": 1
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "mainMapSha": "a2e06018f7dfab3bdb93afc9ef3caad7a5962861",
+      "productionDeploymentCommit": "f0332e328a8776108ee946e9924af0a88f898015",
+      "productionMapCount": 508,
+      "productionMapSha": "3ec0eedf3a9c9749b050ee9812a5f285f06eb55a",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr848Merged": true
+    },
+    "records": [
+      {
+        "id": "listed:c8b0b4d616a50acd767f55",
+        "name": "벨플라워 나이아신아마이드 크림 포 블레미쉬 케어",
+        "volume": "30ml",
+        "sourceType": "manufacturer_b2b_listing",
+        "page": "https://www.tradekorea.com/product/detail/P834495/%5BBellflower%5D-Niacinamide-Cream-for-Blemish-Care-30ml.html",
+        "observed": "Product name, 30ml and Korean manufacturer Uniqueglobal match listing metadata. robots.txt lists other disallowed paths, not this detail URL. Terms article 13(4)(1) restricts reproduction/third-party provision without prior consent; no reuse or automatic collection authorization.",
+        "robotsUrl": "https://www.tradekorea.com/robots.txt",
+        "termsUrl": "https://www.tradekorea.com/include/termsOfUse.do",
+        "status": "metadata_reference_only_reuse_restricted",
+        "imageDirectReviewed": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find separately permitted source; do not re-fetch restricted images."
+      },
+      {
+        "id": "listed:aff11229bf1c9588151b51",
+        "name": "벨플라워 브라이트닝 솔루션 크림",
+        "volume": "50ml",
+        "sourceType": "distributor_listing",
+        "page": "https://www.asianbeautywholesale.com/en/bellflower-brightening-solution-cream-50ml/info.html/pid.1134621949",
+        "observed": "Name, 50ml, Korean origin, UPC 8809700320843 listed by authorized distributor; Korean package version and original image not directly reviewed. Terms prohibit copying/downloading/reproduction absent prior written consent. Content-use FAQ is not a grant.",
+        "termsUrl": "https://www.asianbeautywholesale.com/en/terms-of-use/help/section.html/hsi.2163",
+        "contentUseUrl": "https://www.asianbeautywholesale.com/en/content-use/help/section.html/hsi.2173",
+        "status": "metadata_reference_only_reuse_restricted",
+        "imageDirectReviewed": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek separately licensed exact-product photo."
+      },
+      {
+        "id": "listed:c8b0b4d616a50acd767f55",
+        "name": "벨플라워 나이아신아마이드 크림 포 블레미쉬 케어",
+        "volume": "30ml",
+        "sourceType": "distributor_listing",
+        "page": "https://www.asianbeautywholesale.com/en/bellflower-niacinamide-cream-for-blemish-care-30ml/info.html/pid.1134621944",
+        "observed": "Name, 30ml and authorized distributor claim match metadata; Korean package version not verified. Site terms restrict reuse, no image directly inspected.",
+        "termsUrl": "https://www.asianbeautywholesale.com/en/terms-of-use/help/section.html/hsi.2163",
+        "status": "metadata_reference_only_reuse_restricted",
+        "imageDirectReviewed": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek separate permitted source."
+      }
+    ],
+    "duplicateExcluded": 0,
+    "notes": [
+      "Source-reuse code executed but zero source links; source-gap totals overlap and must not be added. Current function only reuses strict same-ID record with prior approved host and explicit source URL SKU, and discovery plan does not execute network source discovery. No automatic authorization of new domains.",
+      "Previous Bellflower official image evidence reused from policy; no re-download. New distributor metadata is not new verified photo. Direct detail URL and official robots retrieval failed; no bypass.",
+      "Latest visible scheduled photo run was 48930121762, not hourly in actual run history; latest push run succeeded and persisted. No active photo workflow in five status checks before ledger write.",
+      "Production browser unavailable from connected context. No publication, no main or code changes, no separate deploy."
+    ]
   }
 }
