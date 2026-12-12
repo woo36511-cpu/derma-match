@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:59:24Z",
-  "baseCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
+  "updatedAt": "2026-12-12T11:00:41Z",
+  "baseCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
   "queue": [
     {
       "key": "비오투름",
@@ -62420,8 +62420,9 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "current_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
-          "pr": 858
+          "status": "main_merged_awaiting_production",
+          "pr": 858,
+          "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe"
         },
         {
           "id": "listed:a09e67190652c8efab5833b7",
@@ -62439,8 +62440,9 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "current_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
-          "pr": 858
+          "status": "main_merged_awaiting_production",
+          "pr": 858,
+          "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe"
         },
         {
           "id": "listed:6d8a525fed0968f759a04ed3",
@@ -62458,8 +62460,9 @@
           "checkedAt": "2026-12-12",
           "stockStatus": "current_domestic_listing",
           "discontinuedStatus": "not_confirmed",
-          "status": "pr_open_ci_pending",
-          "pr": 858
+          "status": "main_merged_awaiting_production",
+          "pr": 858,
+          "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe"
         },
         {
           "id": "listed:ecb51e4ffc26504c64fb0b8d",
@@ -62605,8 +62608,8 @@
     "checkedAt": "2026-12-12T10:48:44Z",
     "latestPendingProductionGate": {
       "status": "deferred_same_window_and_minimum_six_hours",
-      "checkedAt": "2026-12-12T10:58:15Z",
-      "latestMain": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
+      "checkedAt": "2026-12-12T11:00:41Z",
+      "latestMain": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
       "latestValidatedMain": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
       "mainWorkflowRunId": 48960267622,
       "mainWorkflowStatus": "completed",
@@ -62632,7 +62635,10 @@
         "listed:f2fc8c97cd861259235d4aeb",
         "listed:879293810ccbb3dae7089bd4",
         "listed:35fcfc0b62cb8e65cbabddb5",
-        "listed:5946e5fedf8fa323239d16e0"
+        "listed:5946e5fedf8fa323239d16e0",
+        "listed:a44014cb994fe52571fc8b96",
+        "listed:a09e67190652c8efab5833b7",
+        "listed:6d8a525fed0968f759a04ed3"
       ]
     },
     "latestBrandCycleDeployment": {
@@ -62702,13 +62708,13 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
-    "newlyMerged": 0,
+    "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+    "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 858,
     "newPrHead": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-    "newPrStatus": "pr_ci_pending",
+    "newPrStatus": "merged_full_ci_success_awaiting_production_gate",
     "newlySubmitted": true,
     "latestReadyProductionCommit": "f0332e328a8776108ee946e9924af0a88f898015",
     "latestReadyProductionAt": "2026-12-12T09:39:03.050Z",
@@ -62736,7 +62742,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 4,
+    "nextProductionPending": 7,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -63979,32 +63985,10 @@
     ],
     "recheckedBrands": [],
     "newCandidates": 9,
-    "mainSearchRegistered": 0,
+    "mainSearchRegistered": 3,
     "productionSearchVerified": 2,
     "productionNewSearchVerified": 0,
-    "pendingValidation": [
-      {
-        "id": "listed:a44014cb994fe52571fc8b96",
-        "sourcePr": 858,
-        "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-        "status": "pr_ci_in_progress",
-        "runId": 48965105903
-      },
-      {
-        "id": "listed:a09e67190652c8efab5833b7",
-        "sourcePr": 858,
-        "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-        "status": "pr_ci_in_progress",
-        "runId": 48965105903
-      },
-      {
-        "id": "listed:6d8a525fed0968f759a04ed3",
-        "sourcePr": 858,
-        "head": "4c966a813d6c287b12b796d704c444dd9ab1583e",
-        "status": "pr_ci_in_progress",
-        "runId": 48965105903
-      }
-    ],
+    "pendingValidation": [],
     "pendingProduction": [
       {
         "id": "listed:f2fc8c97cd861259235d4aeb",
@@ -64029,12 +64013,30 @@
         "sourcePr": 856,
         "mainCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
         "status": "awaiting_next_production_gate"
+      },
+      {
+        "id": "listed:a44014cb994fe52571fc8b96",
+        "sourcePr": 858,
+        "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+        "status": "main_push_ci_pending_next_production_gate"
+      },
+      {
+        "id": "listed:a09e67190652c8efab5833b7",
+        "sourcePr": 858,
+        "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+        "status": "main_push_ci_pending_next_production_gate"
+      },
+      {
+        "id": "listed:6d8a525fed0968f759a04ed3",
+        "sourcePr": 858,
+        "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+        "status": "main_push_ci_pending_next_production_gate"
       }
     ],
     "nextBrandKey": "아로셀",
     "blockedSources": [],
     "queueValidation": {
-      "mainCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
+      "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
       "count": 475,
       "brandsChecked": 267,
       "brandsFullyCovered": 12
@@ -64124,11 +64126,12 @@
       "volume": "150ml",
       "observedAt": "2026-12-12T10:48:44Z",
       "sourcePr": 858,
-      "status": "awaiting_search_merge",
+      "status": "search_merged_pending_formula_review",
       "observation": "공식 동일 URL에 로즈마리 포어 클리어링 폼과 별도 티트리 밸런싱 포밍 클렌져의 제품명·전성분 블록이 함께 노출됨. 각 고시 블록을 상품명과 연결해 전성분 담당에서 대조 필요.",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?cate_no=858&display_group=1&product_no=2212"
-      ]
+      ],
+      "mainCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe"
     }
   ],
   "existingCatalogScopeIssues": {
