@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:32:16.437Z",
-  "baseCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+  "updatedAt": "2026-12-12T13:32:59.240Z",
+  "baseCommit": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
   "queue": [
     {
       "key": "비오투름",
@@ -63676,11 +63676,11 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T13:32:16.437Z",
+    "checkedAt": "2026-12-12T13:32:59.240Z",
     "latestPendingProductionGate": {
       "status": "deferred_minimum_six_hours_and_main_push_ci_not_yet_observed",
-      "checkedAt": "2026-12-12T13:32:16.437Z",
-      "latestMain": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+      "checkedAt": "2026-12-12T13:32:59.240Z",
+      "latestMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
       "latestValidatedMain": "020cba5ca2725503db2113b7cc4642a2f0a1bada",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_yet_observed",
@@ -63748,7 +63748,19 @@
         "status": "not_yet_observed",
         "conclusion": null
       },
-      "deferralReason": "직전 운영 요청 후 최소 6시간 조건에 따라 2026-12-13 00:38:22 KST 전에는 새 요청하지 않음. 최신 병합 main의 exact-SHA push CI도 아직 관찰되지 않음."
+      "deferralReason": "직전 운영 요청 후 최소 6시간 조건에 따라 2026-12-13 00:38:22 KST 전에는 새 요청하지 않음. 이후 독립 병합을 포함한 최신 main exact-SHA push CI도 아직 관찰되지 않음.",
+      "integrationMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
+      "independentMainChange": {
+        "sourcePr": 867,
+        "head": "ac5c5600d2661901078ef5d2a5008a2a3defb011",
+        "mainCommit": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
+        "workflowRuns": [
+          48978975096,
+          48978975130
+        ],
+        "conclusion": "success",
+        "scope": "cleanser_subtype_metadata_without_search_ids_or_approval_changes"
+      }
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -63956,7 +63968,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+    "latestUnpublishedMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -65143,7 +65155,7 @@
       "독립 국내 판매처 브랜드관 전체 목록"
     ],
     "queueValidation": {
-      "latestMain": "98d4794828cb2e1e8120fc5f148f7231dfb3cece",
+      "latestMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26",
       "checkedRowCount": 4258
     },
     "cumulativeProgress": {
@@ -65189,7 +65201,8 @@
       }
     ],
     "previousCheckpoint": "70028632ab6ae56e26083f544fc18e9e2272df71",
-    "productionReferenceSamples": []
+    "productionReferenceSamples": [],
+    "latestObservedMain": "1a9bcfe191a09d55e7b2db3d3c08bd3918f38c26"
   },
   "formulaReviewHandoffs": [
     {
