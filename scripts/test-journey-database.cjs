@@ -226,7 +226,7 @@ async function main() {
     await refreshFit();
     assert.equal((await db.query("select * from public.product_experience_fit")).rows.length,0,"withdrawal removes cohort when sample falls below 20");
 
-    await db.exec(fs.readFileSync("supabase/migrations/20261205123100_listed_product_experience_ids.sql","utf8"));
+    await db.exec(fs.readFileSync("supabase/migrations/20261205124919_listed_product_experience_ids.sql","utf8"));
     const listedFit={...fitProduct,product_id:"listed:4a1746fcbf0c2a0dbbe98e18"};
     const readListedFit=()=>db.query("select * from public.product_experience_fit where product_id=$1",[listedFit.product_id]);
     await asUser(alice);
