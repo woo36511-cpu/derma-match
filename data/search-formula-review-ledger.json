@@ -30574,7 +30574,7 @@
     "pendingInMain": 8113,
     "verifiedLedgerOnly": 4
   },
-  "catalogCountCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+  "catalogCountCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
   "lastBatch": {
     "checkedAt": "2026-12-12T10:42:01Z",
     "catalogCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
@@ -30627,10 +30627,31 @@
       "listed:5ac4eed8de92c29b2be05ef4",
       "listed:02276781b6462d5b42c21a33",
       "listed:56327f2799cd73e527367b1f"
-    ]
+    ],
+    "mainVerification": {
+      "anua295": {
+        "id": "listed:6360979ff31a485a3140337c",
+        "length": 37,
+        "hex": "1,2-헥산다이올",
+        "hash": "54fa2fb976248c9d587a7bca164c9929aa6aea08f121c91135dc03f4c3be0f01",
+        "hashMatchesExistingLedger": true
+      },
+      "proposedChange": {
+        "added": [
+          "listed:f2fc8c97cd861259235d4aeb",
+          "listed:879293810ccbb3dae7089bd4",
+          "listed:35fcfc0b62cb8e65cbabddb5",
+          "listed:5946e5fedf8fa323239d16e0"
+        ],
+        "removed": [],
+        "modified": [],
+        "searchIdentityUnchanged": true,
+        "recommendationIdsUnchanged": true
+      }
+    }
   },
   "mergeCommit": "f0332e328a8776108ee946e9924af0a88f898015",
-  "countMethod": "main 검색 인덱스에서 5개 제품군을 추출하고 기존 원장 제외 ID를 빼서 집계. 활성 전성분은 앱 readOfficialFormula 또는 직접 검수 표시를 사용. 검색 진입점 전체와 검수 범위는 별도 기록.",
+  "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -37586,24 +37607,24 @@
   "lastRecheckedLookupId": "listed:6360979ff31a485a3140337c",
   "countByCategory": {
     "toner": {
-      "searchEligible": 1476,
+      "searchEligible": 1477,
       "verifiedInMain": 65,
-      "pendingInMain": 1411
+      "pendingInMain": 1412
     },
     "serum": {
-      "searchEligible": 2479,
-      "verifiedInMain": 110,
-      "pendingInMain": 2369
+      "searchEligible": 2481,
+      "verifiedInMain": 111,
+      "pendingInMain": 2370
     },
     "moisturizer": {
-      "searchEligible": 2333,
-      "verifiedInMain": 120,
+      "searchEligible": 2334,
+      "verifiedInMain": 121,
       "pendingInMain": 2213
     },
     "cleanser": {
-      "searchEligible": 1840,
+      "searchEligible": 1842,
       "verifiedInMain": 124,
-      "pendingInMain": 1716
+      "pendingInMain": 1718
     },
     "sunscreen": {
       "searchEligible": 420,
@@ -37618,23 +37639,23 @@
     "status": "replacement_merged_original_closed",
     "idRangeValidation": "20_to_24_digit_supported",
     "latestRetailIdAudit": {
-      "retailUniqueIds": 4225,
+      "retailUniqueIds": 4231,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
         "23": 16,
-        "24": 4146
+        "24": 4152
       },
       "outOfSupportedRange": 0,
       "bridgePr": 676,
       "experienceConstraintPr": 699,
-      "mainCommit": "561fcf120704f974155765686bea243998828e6f",
-      "exactDirectListedFormulasInMain": 83,
+      "mainCommit": "086f82fe1af37fbeef1a25ddcf1f8941b4767f3c",
+      "exactDirectListedFormulasInMain": 85,
       "experienceFrontendRule": "listed 20~24 hex",
       "bridgeStatusCounts": {
-        "official_source_needs_review": 916,
+        "official_source_needs_review": 920,
         "exact_volume_needs_review": 3199,
-        "ready": 88,
+        "ready": 90,
         "excluded": 13,
         "identity_overlap_needs_review": 9
       },
