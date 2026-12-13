@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T07:34:55.500Z",
+  "updatedAt": "2026-12-13T07:35:32.417Z",
   "baseCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
   "queue": [
     {
@@ -66133,10 +66133,10 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-13T07:34:55.500Z",
+    "checkedAt": "2026-12-13T07:35:32.417Z",
     "latestPendingProductionGate": {
       "status": "minimum_six_hours_not_elapsed_awaiting_production",
-      "checkedAt": "2026-12-13T07:34:55.500Z",
+      "checkedAt": "2026-12-13T07:35:32.417Z",
       "latestMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_found_for_exact_sha",
@@ -66252,7 +66252,7 @@
     "mainCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
     "newlyMerged": 1,
     "productionVerified": 0,
-    "deploymentStatus": "minimum_six_hours_not_elapsed_main_ci_in_progress",
+    "deploymentStatus": "minimum_six_hours_not_elapsed_awaiting_production",
     "newPr": 893,
     "newPrHead": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
     "newPrStatus": "merged_full_ci_success_awaiting_production",
@@ -66333,7 +66333,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
     "aliasCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
-    "aliasCheckedAt": "2026-12-13T05:15:16.905Z",
+    "aliasCheckedAt": "2026-12-13T07:35:32.417Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -67660,7 +67660,7 @@
     ],
     "publication": {
       "status": "minimum_six_hours_not_elapsed_awaiting_production",
-      "checkedAt": "2026-12-13T07:34:55.500Z",
+      "checkedAt": "2026-12-13T07:35:32.417Z",
       "latestMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_found_for_exact_sha",
@@ -67685,6 +67685,18 @@
         "listed:0ffa0e841aa4f0dc7d4310b7",
         "listed:2d4c016c7548d25359e4b192"
       ]
+    },
+    "mainWriteGuard": {
+      "checkedAt": "2026-12-13T07:34:00Z",
+      "statusesScanned": {
+        "in_progress": 0,
+        "queued": 5,
+        "waiting": 0,
+        "requested": 0,
+        "pending": 0
+      },
+      "activeSixHourCatalogPublicationRuns": [],
+      "result": "clear_for_main_merge"
     }
   },
   "formulaReviewHandoffs": [
