@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+  "formulaBlobSha": "40a3e97161c0bc9e1c1ade3fd2c4dbb6a0255e11",
+  "checkedAt": "2026-12-13",
+  "records": [
+    {
+      "lookupId": "listed:1e4c6f9ae53cc6a64492c126",
+      "formulaHash": "131bc84f38ec563ace7a088198d66168f6db42b695eb450995f4c42ce92db5d8",
+      "name": "[비타민B3]SVR 하이드라 B3 앰플 30ml [기획/단품]",
+      "volume": "30ml",
+      "category": "serum",
+      "canonicalUrl": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+      "identity": "기존 원장 12개 표시 성분 순서와 국내 SSG 상품번호 1000773771137의 본품 고시를 육안 대조하여 일치. LABORATOIRE SVR / (주)케이엔유, 프랑스, 30ml. 사은품은 적용 제외. 기존 원장 해시를 평가기의 JSON 배열 계약대로 독립 재계산하여 기존 조사 해시와 일치 확인. 농도·제조 로트 및 시험 처방 동일성 미확인.",
+      "sources": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000773771137&salestrNo=6005&siteNo=6004",
+          "checkedAt": "2026-12-13",
+          "type": "retailer_supplement_only",
+          "access": "직접 페이지 본문 열람(웹 수집본, 약 1주 전)",
+          "observations": [
+            {
+              "kind": "target_positioning",
+              "quote": "수분이 부족한 푸석 피부",
+              "summary": "국내 일반 유통 고시에 기재된 대상; 이전 면세점의 모든 피부 표기와 구분. 특정 건성/지성 피부 적합도나 측정값 아님."
+            },
+            {
+              "kind": "concentration_marketing_label",
+              "quote": "하이드라 B3 5% 앰플",
+              "summary": "판매 상품명 표시. 현행 국내 제조 배치의 실제 농도 또는 효능을 검증한 자료가 아님."
+            }
+          ],
+          "corroboration": "기존 저장된 토너 다음 사용법, 미백 기능성 및 주의사항은 새 항목으로 재집계하지 않음. 공식수입 표시 확인. 판매자 법인 상세는 이 페이지에서 직접 확인되지 않음."
+        },
+        {
+          "url": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+          "type": "indexed_retailer_observation_only",
+          "checkedAt": "2026-12-13",
+          "access": "직접 열기 실패; 검색 색인 약 3개월 전",
+          "observation": "판매자 상호 주식회사 케이엔유라는 색인 표시. 기존 책임판매업자와 명칭이 일치하나 최신 원문 접근·권한 확인 전 대체 공식 사실로 승격 금지.",
+          "nextRetry": "직접 상품 고시와 판매자 상세가 접근 가능해지거나 동일 수입사 공식 상세가 확보될 때."
+        }
+      ],
+      "remaining": "명시적 얼굴용도·정식 제형 비교·내약성·기능성 등록 원문·동일 처방 버전 미확인. 기존 미백 기능성 표시의 개별 검토 필요. 제안/정식 추천/운영 노출 없음.",
+      "contact": "02-3487-4815",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    }
+  ],
+  "diagnostic": {
+    "newSupplementalProducts": 1,
+    "newDirectSupplementalItems": 2,
+    "newIndexedSourceLead": 1,
+    "newStrictFacts": 0,
+    "approvalProposalsCreated": 0,
+    "mainFormulaCount": 380,
+    "mainEvidenceRows": 121,
+    "mainApprovalRows": 33,
+    "previousActualEvaluator": "https://github.com/woo36511-cpu/derma-match/actions/runs/49035553578",
+    "currentMainCI": "https://github.com/woo36511-cpu/derma-match/actions/runs/49047255703",
+    "dedup": "main 5개 원장, 열린 PR 검색 85개, SVR 관련 4개 선행 보조 브랜치 및 아렌시아 4품목 선행 기록을 확인. 이전 SVR 기능성·사용법·주의사항 재집계 제외. 아렌시아 116·넘버즈인 24·마녀공장 1906의 기존 고시는 중복 제외. 과거 무명 독립 배치 전수 검증 미완료.",
+    "functionalQueue": "이전 실제 HOLISTIC_QUEUE_SERIAL에 SVR ID가 일반 세럼 대기열로 등장. 현재 functionalReviewRecords에는 해당 ID 없음. 기존 #775 별도 검토와 연결할 후보로만 기록; 정책 변경 또는 우회 없음.",
+    "limits": "최신 main 단독 evaluator 직접 실행은 DNS 실패, 최신 main CI 진행 중. 운영 추천 수 미확인."
+  },
+  "productionEffect": "none"
+}
