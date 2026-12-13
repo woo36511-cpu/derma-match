@@ -15642,5 +15642,82 @@
     "newTechnicalApprovals": 0,
     "newAutomaticCandidates": 0,
     "notes": "No code, main, ID, recommendation, schedule or deployment changes. No runtime hash or production image load claimed."
+  },
+  "photoPublicationVerification20261213_22": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 22,
+    "mainObserved": "3dad46a756a01e49ff0eed5f9ccc5bb4da7b5eb0",
+    "collection": {
+      "runId": 49112232656,
+      "collect": "success",
+      "persist": "success",
+      "checkpointIds": 3485,
+      "checkpointCurrentIds": 3434,
+      "checkpointSha": "c681a27d5c576d28388956dfad052e529524722f",
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 11,
+      "sourceGapBrands": 423,
+      "effectiveRows": 8613,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "readyCount": 6,
+      "reviewQueueCount": 416
+    },
+    "publication": {
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true,
+      "lastObservedScheduledRun": 49070532579,
+      "conclusion": "failure",
+      "mainMapCount": 516,
+      "newOperationalPublished": "unverified",
+      "productionBrowserVerified": false,
+      "notes": "No newer six-hour publication in first 100 schedule runs or recent 100 runs as checked; no manual dispatch or separate deployment."
+    },
+    "records": {
+      "listed:78be34277b96e359d3b3c53b": {
+        "name": "글로우 디펜스 크림",
+        "sourcePage": "https://aespia.co.kr/product/%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%94%94%ED%8E%9C%EC%8A%A4-%ED%81%AC%EB%A6%BC/251/category/176/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202603/11143b937e857a27f8f9b0f93c898cf3.jpg",
+        "officialSku": "251",
+        "observedVolume": "50ml",
+        "directImageReviewed": true,
+        "priorCollectorSha256": "2f63f0ca6ea6171357b0948db6b09aa3c68f06fb506f79d2159a9252d15b30a9",
+        "visualEvidence": "2026-12-13 KST official SKU 251 product page representative image link actually rendered: one SOTHYS Paris Glow defense cream jar with gold lid, white background, no person or separately inserted ad. Exact product label and page name agree. Volume not legible on front photo. Alternate styled image with separate logo not selected.",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      "listed:801e06da72b0dafe6989e059": {
+        "name": "일루미네이팅 페이셜 클렌저",
+        "sourcePage": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/239/category/174/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202603/5fe5cc2e6b4d98ca2cee90ba6e1136aa.jpg",
+        "priorCollectorSha256": "e91c17c41c029170ea7c3da83b62718c1efbc697455c366c5561201fc739cca2",
+        "observedVolume": null,
+        "directImageReviewed": false,
+        "reason": "Exact product page and image unavailable to web reader; no alternative found.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted exact product page/image link or alternative source; preserve prior hash, no automatic approval."
+      },
+      "listed:7314f778e0f7180316379a8c": {
+        "name": "유니파잉 유스 세럼",
+        "sourcePage": "https://aespia.co.kr/product/%EC%9C%A0%EB%8B%88%ED%8C%8C%EC%9E%89-%EC%9C%A0%EC%8A%A4-%EC%84%B8%EB%9F%BC/42/category/175/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202603/afeb940b87832579fba7dd775fe30c71.jpg",
+        "priorCollectorSha256": "63942d835404ab4f5108e2e2fe8366e6b11289930a5885a8710af85d3cda2edf",
+        "observedVolume": "30ml",
+        "directImageReviewed": false,
+        "reason": "Official slow-aging category identifies homecare product as 30ml; exact detail page and image unavailable. No visual confirmation.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted exact product page/image link or alternative source; preserve prior hash, no automatic approval."
+      }
+    },
+    "newDirectTechnicalEvidence": 1,
+    "newAutomaticCandidates": 0,
+    "notes": "Existing photo candidate bytes not downloaded again; direct visual evidence only. Existing approval and ledger keys retained; no product ID/recommendation/main/deployment changes."
   }
 }
