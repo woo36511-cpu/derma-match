@@ -23,6 +23,30 @@ test("reads IOPE SKU 52 only for the matching official 150ml product and single 
   assert.equal(conflicting.failureReason, "ingredient_declarations_conflicting");
 });
 
+test("reads the next reviewed IOPE 150ml listings only for their exact SKU, type and catalog code", () => {
+  const products = [
+    { id: "listed:c69f8d66a14df62e62b2188f", name: "아이오페 하이드로 리프트 소프너", category: "toner",
+      sourceProductId: "46", code: "111132181" },
+    { id: "listed:ffff767d128ba05b9b8c45c3", name: "아이오페 슈퍼바이탈 소프너", category: "toner",
+      sourceProductId: "20", code: "111132245" },
+    { id: "listed:c0a87efbace0831b3efe5b35", name: "아이오페 슈퍼바이탈 에멀젼", category: "moisturizer",
+      sourceProductId: "19", code: "111132248" },
+  ];
+  const ingredients = ["정제수", "글리세린", "나이아신아마이드", "1,2-헥산다이올", "아데노신"];
+  for (const row of products) {
+    const product = { ...row, brand: "아이오페", volume: "150ml",
+      officialUrl: `https://www.iope.com/product/reviewed/${row.sourceProductId}/category/25/display/1/` };
+    const html = `<meta property="og:url" content="https://iope.com/product/reviewed/${row.sourceProductId}/">
+      <table><tr><th>상품명</th><td>${row.name.replace("아이오페 ", "")}</td></tr>
+      <tr><th>용량</th><td>150ml</td></tr><tr rel="자체상품코드"><th>자체상품코드</th><td>${row.code}</td></tr></table>
+      <div class="ec-base-fold ingredient"><div class="info"><p>${ingredients.join(", ")}</p></div></div>`;
+    assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+    assert.equal(analyzeOfficialFormula(html.replace(`/${row.sourceProductId}/`, "/999/"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace(row.code, `${row.code}9`), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html, { ...product, category: "serum" }).ingredients, undefined);
+  }
+});
+
 test("reads iRecipe SKU 160 statutory 50g component and rejects conflicting or mismatched disclosures", () => {
   const product = { id: "listed:05b42660e50eea108a2b61c7", brand: "아이레시피", category: "moisturizer",
     name: "아이레시피 아쿠아 피토플렉스 세라 크림", volume: "50g", sourceProductId: "160",
