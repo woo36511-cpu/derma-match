@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T07:35:32.417Z",
-  "baseCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
+  "updatedAt": "2026-12-13T08:24:54.460Z",
+  "baseCommit": "35cdc2b1045f7e2abece8ae6e117895802c6b029",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아포테",
+  "nextBrandKey": "알디알디",
   "counts": {
     "queue": 475,
-    "brandsChecked": 284,
-    "brandsFullyCovered": 14,
-    "newCandidates": 105,
-    "pendingPublication": 95
+    "brandsChecked": 285,
+    "brandsFullyCovered": 15,
+    "newCandidates": 120,
+    "pendingPublication": 110
   },
   "brands": {
     "스콧해미쉬": {
@@ -66130,6 +66130,482 @@
       ],
       "unconfirmed": [],
       "nextAction": "다음 대기열 아포테. PR #893 전체 CI 완료 후 main 병합 가드 재확인 및 병합. 운영은 2026-12-13T09:47:05.723Z 이후 기존 구간·6시간 조건을 다시 확인."
+    },
+    "아포테": {
+      "brand": "아포테",
+      "aliases": [
+        "아포테",
+        "APOTHE"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-13T08:24:54.460Z",
+      "sources": [
+        {
+          "scope": "공식 SKINCARE 전체",
+          "url": "https://apothe.kr/category/skincare/29/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "공식 SKINCARE 23개를 단일 마지막 페이지까지 확인. 기존 검색 2종, 신규 대상 15종, 블리스터·리필·아이 전용·마스크 등 범위 제외 6종으로 분리."
+        },
+        {
+          "scope": "공식 TulipRx 검색 목록",
+          "url": "https://www.apothe.kr/product/search.html?keyword=TulipRx",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "현행 TulipRx 7개를 재대조. 토너는 기존 ID 유지, 파우더 클렌저·레티날 앰플·판테놀 크림은 신규 후보, 블리스터·아이세럼·리필은 제외."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 SKINCARE 1페이지 마지막까지 확인. 파우더 클렌저·바쿠카올 스크럽 클렌저·pH 밸런싱 폼 클렌저 3종 신규 후보.",
+        "toner": "공식 SKINCARE 1페이지 마지막까지 확인. TulipRx 에센스 토너는 기존 ID 유지, 안티폴루션 토닝 패드와 펩타이드 에센스 토너 2종 신규 후보.",
+        "serum": "공식 SKINCARE 1페이지 마지막까지 확인. 레티날 나이트 셀 앰플·멜라글루 다크 스팟 앰플·스쿠알 톡스3 앰플·펩타이드 멀티 리커버리 앰플·튤립 베리어 비건 앰플 5종 신규 후보.",
+        "moisturizer": "공식 SKINCARE 1페이지 마지막까지 확인. 기존 엑소좀 모이스처라이징 크림은 유지하고 판테놀 브이크림·멜라글루 브라이트닝 크림·스쿠알 톡스 부스터 크림 미스트·펩타이드 리페어 크림·에센스 에멀전 5종 신규 후보."
+      },
+      "candidates": [
+        {
+          "id": "listed:493176fa2169e8d62a9743ca",
+          "name": "아포테 튤립알엑스 피디알엔 파우더 클렌저",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "cleanser",
+          "volume": "70g",
+          "sourceProductId": "66",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=66",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20260225/dc350b9c28ec39db3e9dbc70c254c5ca.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=66",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:aa3946266096244df3e1460b",
+          "name": "아포테 튤립알엑스 피디알엔 레티날 나이트 셀 앰플",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "serum",
+          "volume": "14ml",
+          "sourceProductId": "68",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=68",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20260508/81e0fe5b467b7703be927b111e5842f4.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=68",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:d5c9f38df60393e5e18fd70a",
+          "name": "아포테 튤립알엑스 판테놀 브이크림",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "64",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=64",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20260225/17cc7310000b6e46ab475cd6fa56d057.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=64",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:a5d8d85ba0d18f9d7f8861e0",
+          "name": "아포테 바쿠카올 브라이트닝 스크럽 클렌저",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "cleanser",
+          "volume": "100ml",
+          "sourceProductId": "58",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=58",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20260326/566f447b79990e0c7cd7bc4b216886e9.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=58",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:19d8ba7c12285d5a6a7e97b1",
+          "name": "아포테 엑소좀 멜라글루 브라이트닝 크림",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "57",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=57",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250901/477a1dc76ca0c8d7879e3a0c340b414d.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=57",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:cf50c279188e5859fe6e2098",
+          "name": "아포테 엑소좀 멜라글루 다크 스팟 앰플",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "56",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=56",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20260326/fbbad45418ec4bd2df834354b56def31.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=56",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:d3c3cbe1a06c28ec9376b0ed",
+          "name": "아포테 엑소좀 안티폴루션 토닝 패드",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "toner",
+          "volume": "170ml",
+          "sourceProductId": "55",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=55",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20260326/d8de9e8a2a502db271fb5f421eacecf4.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=55",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:947101b6cab3c01bbd8f4ba5",
+          "name": "아포테 엑소좀 스쿠알 톡스 부스터 크림 미스트",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "45",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=45",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20261118/7c861ad79f62ad515eb3e7c983f3ffd4.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=45",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:58f73a592bfcb1ab852a5395",
+          "name": "아포테 엑소좀 스쿠알 톡스3 앰플",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "44",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=44",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20261118/ed06a9b604eda1e388b73e720c21062a.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=44",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:550e659b7334a86d67aaa70d",
+          "name": "아포테 펩타이드11 보툴리눔 텐션 업 리페어 크림",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "43",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=43",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250519/ba01eccdc138aacde38900ded8c506e3.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=43",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:c797807ce4eeb8fa6db157be",
+          "name": "아포테 펩타이드11 보툴리눔 멀티 리커버리 앰플",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "42",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=42",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250519/8669047d7870ba16966e4adf96f9d6e6.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=42",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:443c76e3bb38912458bf695f",
+          "name": "아포테 펩타이드11 보툴리눔 에센스 에멀전",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "41",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=41",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250519/022cb76a920d780f5626c89d73f5b8cd.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=41",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:f7912b74e7f3f08356d69687",
+          "name": "아포테 펩타이드11 보툴리눔 에센스 토너",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "toner",
+          "volume": "250ml",
+          "sourceProductId": "38",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=38",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250519/6e54ace3e816070c6180f02b1dc1f94c.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=38",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:be4d8c3855e159c1e28c9cde",
+          "name": "아포테 포어 딥 클린 pH 밸런싱 폼 클렌저",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "36",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=36",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250519/4b95db89e7e7d3aef0e0169b8e6edd26.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=36",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        },
+        {
+          "id": "listed:60d1d3a10d17056978f92c34",
+          "name": "아포테 튤립 베리어 비건 앰플",
+          "brand": "아포테",
+          "brandAlias": "APOTHE",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "35",
+          "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=35",
+          "image": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/product/big/20250519/8d8d555c42c2ff32da57f0d271315395.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=35",
+          "checkedAt": "2026-12-13T08:24:54.460Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_open_ci_in_progress",
+          "pr": 894,
+          "prHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+          "workflowRuns": [
+            49086246583,
+            49086246552,
+            49086246543,
+            49086246554
+          ]
+        }
+      ],
+      "existingLookupIds": [
+        "listed:ba988bade3b47206d5301476",
+        "listed:e677834df9d932aae42b71e6"
+      ],
+      "excluded": [
+        {
+          "name": "튤립알엑스 피디알엔 파우더 클렌저 블리스터",
+          "reason": "sample_or_trial_size"
+        },
+        {
+          "name": "튤립알엑스 피디알엔 V5 바이오 리프트 아이세럼 리필",
+          "reason": "refill"
+        },
+        {
+          "name": "튤립알엑스 피디알엔 V5 바이오 리프트 아이세럼",
+          "reason": "special_eye_area_care"
+        },
+        {
+          "name": "리쥬브글로우 피디알엔 콜라겐 랩핑 마스크",
+          "reason": "mask_outside_four_target_types"
+        },
+        {
+          "name": "레드 캡슐 프로 콜라겐 리프팅 마스크 x 4EA",
+          "reason": "mask_or_set_outside_four_target_types"
+        },
+        {
+          "name": "엑소좀 스쿠알 톡스 모이스처라이징 크림",
+          "reason": "existing_same_sku"
+        }
+      ],
+      "unconfirmed": [],
+      "nextAction": "PR #894의 exact head 전체 CI 완료 후 게시 실행 가드·최신 main 충돌을 재확인해 병합. 다음 대기열은 알디알디. 운영 배포는 2026-12-13T09:47:05.723Z 이후 기존 구간·6시간 조건을 다시 확인."
     }
   },
   "publication": {
@@ -67618,50 +68094,75 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T07:34:55.500Z",
+    "checkedAt": "2026-12-13T08:24:54.460Z",
     "checkedBrands": [
-      "아페리레"
+      "아포테"
     ],
     "recheckedBrands": [],
     "newCandidates": [
-      "listed:2d4c016c7548d25359e4b192"
+      "listed:493176fa2169e8d62a9743ca",
+      "listed:aa3946266096244df3e1460b",
+      "listed:d5c9f38df60393e5e18fd70a",
+      "listed:a5d8d85ba0d18f9d7f8861e0",
+      "listed:19d8ba7c12285d5a6a7e97b1",
+      "listed:cf50c279188e5859fe6e2098",
+      "listed:d3c3cbe1a06c28ec9376b0ed",
+      "listed:947101b6cab3c01bbd8f4ba5",
+      "listed:58f73a592bfcb1ab852a5395",
+      "listed:550e659b7334a86d67aaa70d",
+      "listed:c797807ce4eeb8fa6db157be",
+      "listed:443c76e3bb38912458bf695f",
+      "listed:f7912b74e7f3f08356d69687",
+      "listed:be4d8c3855e159c1e28c9cde",
+      "listed:60d1d3a10d17056978f92c34"
     ],
-    "newCandidateProductLines": 1,
-    "mainSearchRegistered": [
-      "listed:2d4c016c7548d25359e4b192"
-    ],
+    "newCandidateProductLines": 15,
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "아포테",
+    "nextBrandKey": "알디알디",
     "blockedSources": [],
     "unconfirmedSources": [],
     "cumulativeProgress": {
-      "checked": 284,
+      "checked": 285,
       "queue": 475,
-      "percent": 59.79,
-      "fullyCovered": 14
+      "percent": 60,
+      "fullyCovered": 15
     },
-    "latestObservedMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
+    "latestObservedMain": "35cdc2b1045f7e2abece8ae6e117895802c6b029",
     "searchPrs": [
       {
-        "pr": 893,
-        "head": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
-        "mainCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
+        "pr": 894,
+        "head": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
         "lookupIds": [
-          "listed:2d4c016c7548d25359e4b192"
+          "listed:493176fa2169e8d62a9743ca",
+          "listed:aa3946266096244df3e1460b",
+          "listed:d5c9f38df60393e5e18fd70a",
+          "listed:a5d8d85ba0d18f9d7f8861e0",
+          "listed:19d8ba7c12285d5a6a7e97b1",
+          "listed:cf50c279188e5859fe6e2098",
+          "listed:d3c3cbe1a06c28ec9376b0ed",
+          "listed:947101b6cab3c01bbd8f4ba5",
+          "listed:58f73a592bfcb1ab852a5395",
+          "listed:550e659b7334a86d67aaa70d",
+          "listed:c797807ce4eeb8fa6db157be",
+          "listed:443c76e3bb38912458bf695f",
+          "listed:f7912b74e7f3f08356d69687",
+          "listed:be4d8c3855e159c1e28c9cde",
+          "listed:60d1d3a10d17056978f92c34"
         ],
-        "status": "merged_full_ci_success_awaiting_production",
+        "status": "full_ci_in_progress",
         "workflowRuns": [
-          49081356448,
-          49081356456,
-          49081356471,
-          49081356473
+          49086246583,
+          49086246552,
+          49086246543,
+          49086246554
         ]
       }
     ],
     "publication": {
       "status": "minimum_six_hours_not_elapsed_awaiting_production",
-      "checkedAt": "2026-12-13T07:35:32.417Z",
-      "latestMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
+      "checkedAt": "2026-12-13T08:24:54.460Z",
+      "latestMain": "35cdc2b1045f7e2abece8ae6e117895802c6b029",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_found_for_exact_sha",
       "mainWorkflowConclusion": null,
@@ -67687,16 +68188,10 @@
       ]
     },
     "mainWriteGuard": {
-      "checkedAt": "2026-12-13T07:34:00Z",
-      "statusesScanned": {
-        "in_progress": 0,
-        "queued": 5,
-        "waiting": 0,
-        "requested": 0,
-        "pending": 0
-      },
-      "activeSixHourCatalogPublicationRuns": [],
-      "result": "clear_for_main_merge"
+      "checkedAt": null,
+      "statusesScanned": null,
+      "activeSixHourCatalogPublicationRuns": null,
+      "result": "not_checked_ci_in_progress"
     }
   },
   "formulaReviewHandoffs": [
