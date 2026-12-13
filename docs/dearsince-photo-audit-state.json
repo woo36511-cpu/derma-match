@@ -15033,5 +15033,110 @@
       "Source discovery plan is report-only, 11 rows, mostly already recorded restricted or unresolved references. Source reuse does not authorize new hosts; actual eligible queue remains empty. No new code, product IDs, recommendation, main, schedule or deployment changes.",
       "Original 16 pilot records reviewed: 15 not in current checkpoint, one hold; none mapped under those exact IDs. No re-download of verified images. Actual current search identity for all 16 not established this run."
     ]
+  },
+  "photoPublicationVerification20261213_12": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 12,
+    "mainObserved": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+    "collection": {
+      "latestCompletedRun": 49055168011,
+      "latestScheduledRun": 49018945048,
+      "recoveryRun": 49059804450,
+      "recoveryOutcome": "Recent or active collection; no recovery needed",
+      "checkpointSha": "a99c8f2d3a5d8b162f4cda6aac7ec4f4c413b92c",
+      "checkpointIds": 3450,
+      "currentIds": 3399,
+      "effectiveRows": 8578,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReady": 0,
+      "retryReady": 0,
+      "attempted": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "pythonTests": 89,
+      "appTests": 24,
+      "persistCommit": "d4d39915cb2e1b58ecb3832c24589f17f55c82bf",
+      "newCollectorRunVerifiedThisRound": false
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "readyCount": 2,
+      "reviewQueueCount": 417,
+      "restrictedQueueCount": 321,
+      "otherQueueCount": 96,
+      "lastObservedScheduledPublicationRun": 48961406208,
+      "pr470Merged": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "gitAutoDeploymentDisabled": true,
+      "actualSearchAndRecommendationBrowserVerified": false
+    },
+    "records": {
+      "listed:6d6868d7e13cca1f99350905": {
+        "name": "라타플랑 동해 심층 보습 오일 투 폼 클렌저",
+        "volume": "210ml",
+        "oldImage": "https://www.rataplan.co.kr/web/product/big/202312/ef453b34e59ceed02783a84b7152e235.jpg",
+        "oldSha256": "02a8c8790a7b82a0f5a89b925f14fb43d6c429a2c8c67968d936e2cea046ddad",
+        "oldRightsStatus": "prior_permission_needed_for_this_source",
+        "references": [
+          {
+            "sourcePage": "https://www.glowpick.com/products/169868",
+            "image": "https://dn5hzapyfrpio.cloudfront.net/product/7ce/7ce54fd0-a461-11ee-b42f-ed3756a8511a.jpeg",
+            "directImageReviewed": true,
+            "visualEvidence": "Blue gradient bottle with silver/white pump, Donghae deep moisturizing oil to foam cleanser and 210ml on label, white background, no person or inserted advertising text. Page name and volume match.",
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          },
+          {
+            "sourcePage": "https://www.musinsa.com/products/5101445",
+            "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250512/5101445/5101445_17797726959491_big.jpg?w=1200",
+            "directImageReviewed": true,
+            "visualEvidence": "Matching blue cleanser bottle, water/bubbles, 210ml label; no separate advertising text on representative image. Two gallery images rejected for advertising and hand/foam.",
+            "accessNotice": "https://www.musinsa.com/cs/notice/store/49872",
+            "rightsStatus": "unverified; AI agent access notice text unavailable; no further access or automated host registration",
+            "publicationAllowed": false
+          }
+        ],
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Preserve existing restricted approval and hash. Verify alternate asset rights/access; do not assume independent permission from a different host."
+      },
+      "listed:71a16856307b1d166dc1d5b1": {
+        "name": "러븀 대나무 히알루론산 수분 세럼",
+        "volume": "30ml",
+        "sourcePage": "https://www.glowpick.com/products/176950",
+        "image": "https://dn5hzapyfrpio.cloudfront.net/product/c7b/c7bb4710-ab1f-11ef-af7f-ebd3a316f482.jpeg",
+        "directImageReviewed": true,
+        "visualEvidence": "Pale blue translucent Luvum Bamboo Hyaluronic Moisture Serum bottle with white dropper, printed 30 ml / 1.01 fl. oz.; plain white background, no person or separate ad. Current main identity and latest effective export match the product name and volume. Official listing product 106 and domestic duty-free metadata agree on name and 30ml. No formula equivalence or ingredient claim inferred.",
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 대나무 히알루론산 수분 세럼",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EB%8C%80%EB%82%98%EB%AC%B4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-30ml/106/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:71a16856307b1d166dc1d5b1"
+        },
+        "oldImage": "https://www.luvum.co.kr/web/product/big/202608/ff24da5b995f0621e75ed93d9ddd3c48.jpg",
+        "oldSha256": "12bc360010ae0397ef9347d7ec60b8b9aed6e76a6d734acc5bf6e65cbd3d6d44",
+        "rightsStatus": "unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Technical visual review eligible for approval evidence; keep previous candidate and SHA intact, evaluate normal photo dry-run, CI and existing six-hour publication gate. No operational approval claimed."
+      }
+    },
+    "newSourcePages": 3,
+    "newDirectVisualReferences": 3,
+    "newTechnicalVisualMatches": 2,
+    "newAutomaticCandidates": 0,
+    "newOperationalPublished": 0,
+    "notes": [
+      "Collector statistics from latest completed run, not a fresh collection. No duplicate dispatch.",
+      "Pilot 16: fourteen decoded review-only, one Roundlab 250ml hold, one Rataplan limited-edition hold; no exact pilot IDs in current official photo map. No verified hash re-download.",
+      "Known restricted source records preserved. No product ID, recommendation, formula, schedule, deployment or main change."
+    ]
   }
 }
