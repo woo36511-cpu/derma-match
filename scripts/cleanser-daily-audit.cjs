@@ -37,6 +37,35 @@ function summarizeRuntimeComparisons(s,u){
   }
   return {basis:'distinct runtime product IDs and exact formula lookup IDs; ranked union of existing basic-care diagnostic scenarios only; not live production approval',runtimeProducts:products.size,distinctFormulaLookupIds:lookupIds.size,rankedScenarioProducts,rankedWithReviewedDirections,affirmativeDirections,unknownPerformance};
 }
+// Partition exact reviewed ledger IDs, not products. Alias presence is diagnostic only;
+// never treat it as permission to join a formula or promote a recommendation.
+function summarizeDirectionCoverage(s,u){
+  if(s.runtimeDirectionCandidates===undefined&&s.directionApprovalProfiles===undefined)return null;
+  if(!Array.isArray(s.runtimeDirectionCandidates)||!Array.isArray(s.directionApprovalProfiles)||!Array.isArray(s.runtimeReviewedComparisons))throw Error('invalid direction coverage input');
+  const candidates=new Map(),approvals=new Map(),connected=new Map();
+  const validKey=id=>typeof id==='string'&&/^(?:lookup:|listed:)/.test(id);
+  for(const p of s.runtimeDirectionCandidates){
+    if(!Array.isArray(p.lookupIds)||!p.lookupIds.every(validKey)||typeof p.eligible!=='boolean'||typeof p.cleanserInScope!=='boolean'||!Array.isArray(p.issues))throw Error('invalid runtime direction candidate');
+    for(const id of new Set(p.lookupIds)){if(!candidates.has(id))candidates.set(id,[]);candidates.get(id).push(p);}
+  }
+  for(const a of s.directionApprovalProfiles){
+    if(!validKey(a.lookupId)||approvals.has(a.lookupId))throw Error('invalid or duplicate direction approval lookup');
+    approvals.set(a.lookupId,a.status);
+  }
+  for(const p of s.runtimeReviewedComparisons){
+    if(!connected.has(p.lookupId))connected.set(p.lookupId,[]);
+    connected.get(p.lookupId).push(p.productId);
+  }
+  const totals={connected:0,no_runtime_or_approval_profile:0,approval_profile_not_materialized:0,runtime_scope_blocked:0,runtime_evidence_gate_blocked:0,runtime_reference_or_direction_mismatch:0};
+  const rows=u.profiles.map(({lookupId})=>{
+    const all=candidates.get(lookupId)??[],scope=all.filter(p=>p.cleanserInScope),eligible=scope.filter(p=>p.eligible),linked=connected.get(lookupId)??[];
+    if(linked.some(id=>!eligible.some(p=>String(p.productId)===String(id))))throw Error('connected direction missing eligible runtime candidate');
+    const reason=linked.length?'connected':!all.length?(approvals.has(lookupId)?'approval_profile_not_materialized':'no_runtime_or_approval_profile'):!scope.length?'runtime_scope_blocked':!eligible.length?'runtime_evidence_gate_blocked':'runtime_reference_or_direction_mismatch';
+    totals[reason]++;
+    return {lookupId,reason,approvalProfileStatus:approvals.get(lookupId)??null,runtimeProductIds:all.map(p=>p.productId),connectedProductIds:linked,gateIssues:[...new Set(scope.flatMap(p=>p.issues))]};
+  });
+  return {basis:'reviewed formula lookup IDs only; explicit runtime aliases diagnose coverage but do not establish formula identity or approval',totals,rows};
+}
 function summarizeCleanserAudit(s,u){
   if(s?.schemaVersion!==2||!s.rows?.unknown||!Array.isArray(s.unknownQueue)||!Array.isArray(s.excludedBalmEntries)||!Array.isArray(u?.profiles)||!Array.isArray(u.holds))throw Error('missing cleanser audit inputs');
   const basisFields=['nameCandidates','officialReviewed','legacyCategory','conflicts','unconfirmed'];
@@ -50,12 +79,12 @@ function summarizeCleanserAudit(s,u){
   const total=Object.values(s.rows).reduce((n,r)=>n+r.searchIds,0);
   if(total!==s.searchIds||s.rows.unknown.searchIds!==s.unknownQueue.length||new Set(s.unknownQueue.map(p=>p.id)).size!==s.unknownQueue.length||s.excludedBalmCount!==s.excludedBalmEntries.length||s.excluded!==0)throw Error('search totals or scope mismatch');
   if(u.verifiedDirectionProfiles!==u.profiles.length||new Set(u.profiles.map(p=>p.lookupId)).size!==u.profiles.length)throw Error('usage profile count mismatch');
-  return {status:'available',reportedAt:s.reportedAt,basis:'canonical runtime search index; not live deployment',searchIds:total,classifiedOrCandidate:total-s.rows.unknown.searchIds,unknown:s.rows.unknown.searchIds,excludedBalms:s.excludedBalmCount,bySubtype:s.rows,classificationBasisTotals,formulaMetric:'published resolver or reviewed flags; not independently verified current hash',recommendationMetric:'engine evidence eligibility; not strict production approval',usageMetric:'separate exact current formula lookup IDs, not additive to search counts',verifiedDirectionProfiles:u.profiles.length,usageHolds:u.holds.length,runtimeComparisons:summarizeRuntimeComparisons(s,u)};
+  return {status:'available',reportedAt:s.reportedAt,basis:'canonical runtime search index; not live deployment',searchIds:total,classifiedOrCandidate:total-s.rows.unknown.searchIds,unknown:s.rows.unknown.searchIds,excludedBalms:s.excludedBalmCount,bySubtype:s.rows,classificationBasisTotals,formulaMetric:'published resolver or reviewed flags; not independently verified current hash',recommendationMetric:'engine evidence eligibility; not strict production approval',usageMetric:'separate exact current formula lookup IDs, not additive to search counts',verifiedDirectionProfiles:u.profiles.length,usageHolds:u.holds.length,runtimeComparisons:summarizeRuntimeComparisons(s,u),directionCoverage:summarizeDirectionCoverage(s,u)};
 }
 function readCleanserAudit(root,run=execFileSync){
   try{
     const load=name=>JSON.parse(run(process.execPath,[path.join(root,'scripts',name)],{cwd:root,encoding:'utf8',timeout:120000,maxBuffer:16*1024*1024}));
     return summarizeCleanserAudit(load('report-cleanser-subtypes.cjs'),load('report-cleanser-usage.mjs'));
-  }catch(e){return {status:'unavailable',reason:String(e.message).split('\n')[0].slice(0,200),searchIds:null,classifiedOrCandidate:null,unknown:null,excludedBalms:null,bySubtype:null,classificationBasisTotals:null,verifiedDirectionProfiles:null,usageHolds:null,runtimeComparisons:null};}
+  }catch(e){return {status:'unavailable',reason:String(e.message).split('\n')[0].slice(0,200),searchIds:null,classifiedOrCandidate:null,unknown:null,excludedBalms:null,bySubtype:null,classificationBasisTotals:null,verifiedDirectionProfiles:null,usageHolds:null,runtimeComparisons:null,directionCoverage:null};}
 }
 module.exports={summarizeCleanserAudit,readCleanserAudit};
