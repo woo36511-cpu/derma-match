@@ -3,7 +3,7 @@ import { readOfficialFormula } from '../services/officialCosmetics';
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRoutineReview';
 import { getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
 
-const checkedAt = Date.parse('2026-12-13T13:46:27Z');
+const checkedAt = Date.parse('2026-12-13T14:45:27Z');
 const cases = [
   {
     "id": "listed:493176fa2169e8d62a9743ca",
@@ -141,6 +141,75 @@ const cases = [
       "프로판다이올",
       "수크로오스다이스테아레이트",
       "하이드록시프로필사이클로덱스트린"
+    ]
+  },
+  {
+    "id": "listed:d3c3cbe1a06c28ec9376b0ed",
+    "name": "아포테 엑소좀 안티폴루션 토닝 패드",
+    "category": "toner",
+    "volume": "170ml",
+    "sourceProductId": "55",
+    "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=55",
+    "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=55",
+    "evidenceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20250901/3c656506bee9a58513a82415b34ce1b6.jpg",
+    "count": 35,
+    "first": [
+      "정제수",
+      "다이프로필렌글라이콜",
+      "부틸렌글라이콜",
+      "프로판다이올"
+    ],
+    "last": [
+      "하이드록시프로필트라이모늄하이알루로네이트",
+      "하이알루로닉애씨드",
+      "소듐아세틸레이티드하이알루로네이트",
+      "다이소듐이디티에이"
+    ]
+  },
+  {
+    "id": "listed:58f73a592bfcb1ab852a5395",
+    "name": "아포테 엑소좀 스쿠알 톡스3 앰플",
+    "category": "serum",
+    "volume": "30ml",
+    "sourceProductId": "44",
+    "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=44",
+    "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=44",
+    "evidenceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20251203/d9caa6a68ea050682d20413a42c7df2f.jpg",
+    "count": 46,
+    "first": [
+      "정제수",
+      "다이프로필렌글라이콜",
+      "부틸렌글라이콜",
+      "글리세린"
+    ],
+    "last": [
+      "소듐하이알루로네이트크로스폴리머",
+      "포타슘하이알루로네이트",
+      "잔탄검",
+      "다이소듐이디티에이"
+    ]
+  },
+  {
+    "id": "listed:550e659b7334a86d67aaa70d",
+    "name": "아포테 펩타이드11 보툴리눔 텐션 업 리페어 크림",
+    "category": "moisturizer",
+    "volume": "50ml",
+    "sourceProductId": "43",
+    "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=43",
+    "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=43",
+    "evidenceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20260805/60720eea5f84f258e1713b4d50feb452.jpg",
+    "count": 37,
+    "first": [
+      "정제수",
+      "글리세린",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "스쿠알란"
+    ],
+    "last": [
+      "트라이펩타이드-32(1 ppb)",
+      "팔미토일테트라펩타이드-7(1 ppb)",
+      "다이소듐이디티에이",
+      "향료"
     ]
   }
 ];
