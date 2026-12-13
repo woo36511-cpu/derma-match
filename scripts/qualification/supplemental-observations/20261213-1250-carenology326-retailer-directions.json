@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
+  "checkedAt": "2026-12-13",
+  "status": "supplemental_only_no_approval_effect",
+  "records": {
+    "lookup:carenology:326": {
+      "lookupId": "lookup:carenology:326",
+      "formulaHash": "0ca2676386223179b317d998e0c44471a2e436b0b93765564cc68ec97d52da0d",
+      "name": "케어놀로지 비파인 더 아크 카밍 모이스처라이저",
+      "volume": "55g",
+      "sourceUrl": "https://carenology95.com/product/%EB%B9%84%ED%8C%8C%EC%9D%B8-%EB%8D%94-%EC%95%84%ED%81%AC-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80-55g/326/",
+      "checkedAt": "2026-12-13",
+      "identity": "공식 동일 상품번호 326/55g, 기존 검수 배열 61개와 공식 별칭 및 국내 SSG 상품필수정보 배열 육안 일치. 12/6 독립 기록의 fingerprint 입력 5필드가 최신 main과 완전히 일치하여 기존 hash 재사용. 농도·제조 로트 및 시험 처방 동일성은 미확인.",
+      "sources": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000619986445",
+          "type": "retailer_disclosure_supplement_only",
+          "observations": [
+            {
+              "kind": "useDirections",
+              "quote": "스킨케어 마지막 단계에서 적당량을 덜어 피부 결을 따라 부드럽게 펴 발라 흡수시켜 줍니다.",
+              "limit": "판매처 고시; leave-on 사용 형식의 보조 근거이며 공식 얼굴용도나 보습 강도 증명 아님."
+            },
+            {
+              "kind": "skinTarget",
+              "quote": "모든피부타입에 사용 가능",
+              "limit": "특정 피부 적합성·저자극 보장 아님."
+            },
+            {
+              "kind": "functionalLabel",
+              "quote": "해당사항없음",
+              "limit": "판매처 표시만. 정부/공식 기능성 상태 미확인."
+            },
+            {
+              "kind": "precautions",
+              "summary": "이상 반응 시 전문가 상담 및 상처 부위 사용 자제라는 판매처 고시. 개인 내약성 검토를 대체하지 않음."
+            }
+          ],
+          "manufacturer": "㈜비알코스",
+          "responsibleSeller": "㈜닥터아임",
+          "sellerAuthority": "SSG 뷰티 판매 페이지; 본사 직영 판매 여부 미확인."
+        },
+        {
+          "url": "https://carenology95.com/product/detail.html?cate_no=66&display_group=1&product_no=326",
+          "type": "official_same_sku_identity_crosscheck",
+          "summary": "기존 캡슐 제형 표시와 책임판매업자 및 61개 표시 배열 대조. 캡슐 제형은 이미 12/6 독립 기록에 있으므로 신규로 집계하지 않음."
+        }
+      ],
+      "previousRecord": "https://github.com/woo36511-cpu/derma-match/blob/636a8581ada863dd1fc121fd25ec485e22479626/scripts/qualification/supplemental-observations/20261206-1150-four-slot-carenology-aperire.json",
+      "accessFailure": {
+        "url": "https://carenology95.com/product/detail.html?product_no=326",
+        "error": "웹 원문 도구 간략 URL 접근 실패; 공식 별칭 및 국내 판매처 원문으로 전환",
+        "checkedAt": "2026-12-13",
+        "retry": "새 공식 사용 가이드 또는 포장 자료 확보 시."
+      },
+      "remaining": [
+        "공식 명시적 얼굴 사용법/보습 역할",
+        "비교 제형 및 피부 적합 구간",
+        "기능성 공식 확인 및 개별 주의 검토: 기존 처방의 살리실릭애씨드, 카프릴로일살리실릭애씨드, 글루코노락톤, 광곽향오일, 콘민트오일",
+        "내약성 및 동일 처방 시험 조건"
+      ],
+      "contact": "070-4172-9449 / official@carenology95.com",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "newSupplementalProducts": 1,
+    "newObservations": 4,
+    "formalFactsAdded": 0,
+    "approvalProposalsCreated": 0,
+    "duplicateExcluded": [
+      "leaders:908 기존 12/5 기록과 동일 SSG 사용법 및 기능성 표시",
+      "skin1004:417 기존 #700 및 #611에 국내 홍보 문구 조사; 해외 설명은 동일 국내 처방 미확정",
+      "etude:31585 기존 ID125 보류 복구 대상 및 #314 기존 조사"
+    ],
+    "dedupe": "최신 main의 근거/승인, 관련 케어놀로지 독립 브랜치 3개 및 후보 관련 PR 검색 대조. 전 과거 독립 배치 전체 대조 미완료; 공식 통합에 사용하지 않음.",
+    "evaluator": "현재 main push CI 진행 중. 독립 평가 실행 미완료.",
+    "deployment": "none"
+  }
+}
