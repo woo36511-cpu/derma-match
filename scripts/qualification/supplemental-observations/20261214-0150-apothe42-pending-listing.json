@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-14",
+  "baseSha": "3333242db5e6d06750238e1a5c1b6bc4d84483b7",
+  "scope": "supplemental_observation_only",
+  "records": [
+    {
+      "lookupId": "listed:c797807ce4eeb8fa6db157be",
+      "formulaHash": "93f57b4c97c2f43ccd42481aaad20a47f3a367126bb5820b7130b75833d1585a",
+      "name": "아포테 펩타이드11 보툴리눔 멀티 리커버리 앰플",
+      "volume": "30ml",
+      "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=42",
+      "identity": "공식 상품번호 42 및 30ml 일치. 검수 원장의 공식 URL 및 상품정보고시 이미지 URL과 일치. 기존 검수 처방 재사용; 신규 성분 수집·처방 수정 없음. listed identity가 main에 없어 #910 복구 후 실제 listing 및 hash 재검증 필요.",
+      "formulaDisclosureUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20260410/fd65f5ee9aa170161dd17ed78d716a14.jpg",
+      "observations": [
+        {
+          "field": "role",
+          "quote": "탄력 케어에 빠질 수 없는 보습까지",
+          "sourceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20250521/a357dd41de46384a9b2f2e69396d90a4.jpg",
+          "sourceClass": "manufacturer_claim",
+          "checkedAt": "2026-12-14",
+          "interpretation": "보습 역할 설명; 객관적 보습 실측 또는 특정 피부 적합성 아님"
+        },
+        {
+          "field": "texture_description",
+          "quote": "가볍게 피부에 밀착되는 촉촉한 앰플 포뮬러",
+          "sourceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20250521/e4cd3fb26d14e00fb8fd6a62aa40e142.jpg",
+          "sourceClass": "manufacturer_claim",
+          "checkedAt": "2026-12-14",
+          "interpretation": "공식 사용감 표현; 정규 비교 제형 등급 및 점수 미산정"
+        }
+      ],
+      "remaining": [
+        "#910 listed identity 복구 확인",
+        "얼굴 용도 및 사용법 원문 명확히 확인",
+        "기능성 및 성분별 주의 검토",
+        "시험 시료와 현행 처방 일치·조건·결과 확인",
+        "공식 대상 피부 및 일반 내약성 미확인"
+      ],
+      "accessFailure": {
+        "url": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20260410/c74c2f256eb5f0f74313e1fad5391bab.gif",
+        "checkedAt": "2026-12-14",
+        "error": "공개 상세 GIF 열람 실패",
+        "retryCondition": "다른 공식 상세 이미지 또는 제조사 확인 자료 발견 시"
+      },
+      "status": "pending_listing_and_evidence",
+      "approvalEffect": "none",
+      "relatedPr": "https://github.com/woo36511-cpu/derma-match/pull/910"
+    }
+  ]
+}
