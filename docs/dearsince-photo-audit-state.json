@@ -15540,5 +15540,107 @@
       "newMainMappings": 0
     },
     "limitations": "Prior binary hashes retained, no image visual approval inferred, no browser production verification; no ID, recommendation, policy, schedule or deployment changes."
+  },
+  "photoPublicationVerification20261213_21": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 21,
+    "mainObserved": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+    "collection": {
+      "runId": 49103630543,
+      "collect": "success",
+      "persist": "success",
+      "checkpointPersistCommit": "2c526473eec754bbec1c297a80109a4b9dd9ee61",
+      "checkpointBlob": "4856f6e5c75c40536a6664dc4562fc754abd98a3",
+      "checkpointIds": 3481,
+      "checkpointCurrentIds": 3430,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 11,
+      "sourceGapBrands": 423,
+      "effectiveRows": 8609,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "chromiumSmoke": "passed",
+      "readyCount": 6,
+      "candidateCount": 422,
+      "reviewQueueCount": 416
+    },
+    "publication": {
+      "lastScheduledRun": 49070532579,
+      "conclusion": "failure",
+      "mainMapCount": 516,
+      "pr890Merged": true,
+      "pr529Merged": true,
+      "pr470Mergeable": false,
+      "operationalDisplay": "unverified",
+      "separateDeployment": false
+    },
+    "catalogSourceReuseAudit": {
+      "scope": "Raw main retail rows joined by exact ID to listedFormulaSources.json, not a fresh effective export; 105 source records; sequential classification excludes existing image references first, then formula bridges.",
+      "imageReferenceExists": 47,
+      "formulaBridge": 23,
+      "remainingExactMetadataWithUnregisteredHost": 35,
+      "conclusion": "No new host authority inferred; some officialUrl fields are retailer URLs, not official domains. Reuse cannot activate routes without permitted host or independently reviewed source. Prioritize exact public alternatives for these 35, not a blanket allowlist."
+    },
+    "pilot": {
+      "records": 16,
+      "visualMatchRightsPending": 14,
+      "officialSourceNeeded": 1,
+      "skuVariantHold": 1
+    },
+    "records": {
+      "listed:47ae9d8b79bf3f5a9d25ead2": {
+        "name": "보호 하이퍼 딥 클렌징 젤 150ml",
+        "sourceType": "official_reference_only",
+        "officialPage": "https://bohobeauty.kr/product/하이퍼-딥-클렌징-젤/38/",
+        "image": "https://ecimg.cafe24img.com/pg1744b01905300019/bohobeauty/web/product/small/20260116/113f1d1b7030816a4ce61e03054af9a3.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Orange BOHO Hyper Deep Cleansing Gel pump bottle appears with prominent person's face and hand applying cleanser; unsuitable. 150ml not confirmed from this image.",
+        "rightsPolicyUrl": "https://bohobeauty.kr/member/agreement.html",
+        "rightsStatus": "prior_permission_required_for_mall_owned_material_article22_2",
+        "robotsStatus": "reader_unavailable",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independent 150ml product-only image; no approved host."
+      },
+      "listed:b7a3ed013b25d09b43197792": {
+        "name": "CKD 청매실 AHABHA 피지제로 팩솝 클렌저 130g",
+        "sourceType": "official_reference_only",
+        "officialPage": "https://ckdcos.com/product/씨케이디-그린플럼-aha-bha-피지제로-팩솝-130g/551/",
+        "officialSku": "551",
+        "image": "https://ckdcos.com/web/product/small/202506/4cac18201fe754742c5810670d040841.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Single pale green CKD GREEN PLUM AHABHA MOCHI MASK CLEANSER tube with 130g printed; no person or separately inserted advertising. Product page confirms 130g and Korean manufacturer/seller.",
+        "rightsPolicyUrl": "https://ckdcos.com/member/agreement.html",
+        "rightsStatus": "prior_permission_required_for_mall_owned_material_article23_2",
+        "robotsStatus": "reader_unavailable",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted independent same-package image; reuse this reference, not restricted asset."
+      },
+      "listed:3c72e396ec81a9fbfafb317c": {
+        "name": "CKD 청매실 AHABHA 요철제로 클렌징 오일 200ml",
+        "sourceType": "official_metadata_reference_only",
+        "officialPage": "https://m.ckdcos.com/product/ckd-그린플럼-aha-bha-요철제로-클렌징-오일-200ml/549/display/1/",
+        "officialSku": "549",
+        "identityEvidence": "Indexed mobile official page states 200ml, product name and Korean manufacturer/seller. Desktop direct page unavailable through reader. No image verified.",
+        "rightsPolicyUrl": "https://ckdcos.com/member/agreement.html",
+        "rightsStatus": "prior_permission_required_for_mall_owned_material_article23_2",
+        "robotsStatus": "reader_unavailable",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact product photo; do not circumvent access."
+      }
+    },
+    "openBeautyFacts": "Search reader reports robots restriction on product path; no access bypass, no new records.",
+    "newTechnicalApprovals": 0,
+    "newAutomaticCandidates": 0,
+    "notes": "No code, main, ID, recommendation, schedule or deployment changes. No runtime hash or production image load claimed."
   }
 }
