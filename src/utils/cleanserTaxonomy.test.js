@@ -48,3 +48,23 @@ test('exact reviewed listed official pages classify without a formula or officia
     expect(r.performance).toBeUndefined();
   }
 });
+
+// A marketed tteoksop form must remain distinct from soap chemistry and foaming action.
+test('tteoksop names are candidates, not verified soap or performance',()=>{
+  expect(classifyCleanser({category:'cleanser',name:'아렌시아 떡솝 클렌저'})).toEqual({subCategory:'tteoksop',classificationBasis:'name_candidate'});
+  expect(classifyCleanser({category:'cleanser',name:'찹쌀떡솝 클렌저'}).subCategory).toBe('tteoksop');
+  expect(classifyCleanser({category:'cleanser',name:'떡솝 클렌징밤'}).subCategory).toBe('excluded_balm');
+  expect(classifyCleanser({category:'cleanser',name:'팩솝 클렌저'}).subCategory).toBe('unknown');
+  expect(classifyCleanser({category:'cleanser',name:'떡솝 클렌징 폼'}).classificationBasis).toBe('conflict');
+  expect(classifyCleanser({category:'serum',name:'떡솝'})).toBeNull();
+});
+test('four exact domestic tteoksop records only affect descriptive classification',()=>{
+  for(const id of ["lookup:arencia:42","lookup:arencia:48","lookup:arencia:78","listed:ef30bf3596567d1f5c2109cf"]){
+    const r=officialFormats[id];
+    const p={id,name:r.name,volume:r.volume,category:'cleanser',officialUrl:r.sourceUrl};
+    expect(classifyCleanser(p)).toEqual({subCategory:'tteoksop',classificationBasis:'official_format_reviewed'});
+    expect(classifyCleanser({...p,volume:'15g'}).classificationBasis).toBe('name_candidate');
+    expect(classifyCleanser({...p,id:'unrelated'}).classificationBasis).toBe('name_candidate');
+    expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
+  }
+});
