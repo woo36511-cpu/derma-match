@@ -1,4 +1,4 @@
-// A rejected normal push may be retried once, only for the isolated photo lane.
+// Bounded retries after forward main movement, only for the isolated photo lane.
 const { spawnSync } = require('node:child_process');
 const PHOTO_PATHS = ['src/data/officialProductPhotos.json','src/data/productPhotoSources.json'];
 function slotAt(ms) {
@@ -11,23 +11,41 @@ function retryPhotoPublication(slot, io) {
   if (io.slot() !== slot) throw new Error('Publication slot expired');
   assertPhotos(io.initialPaths());
   const base=io.initialBase();
-  const fresh=io.fetchMain();
+  let fresh=io.fetchMain();
   if (fresh===base || !io.isDescendant(base,fresh)) throw new Error('No safe forward main movement; original push failure remains');
-  if (io.used(fresh,slot)) return 'slot_already_used';
-  io.checkout(fresh);
-  io.install();
-  io.pin();
-  io.validate();
-  assertPhotos(io.changed());
-  if (io.slot()!==slot) throw new Error('Publication slot expired during revalidation');
-  // Do not carry the old commit across the new baseline, or validate a moving target.
-  const checked=io.fetchMain();
-  if (io.used(checked,slot)) return 'slot_already_used';
-  if (checked!==fresh) throw new Error('Main advanced again during fresh validation; retry exhausted');
-  if (io.slot()!==slot) throw new Error('Publication slot expired before commit');
-  io.commit(slot);
-  io.push(); // ordinary fast-forward only; any further race fails closed
-  return 'retried';
+  // Rebuild from the latest main on every attempt; never carry a stale photo delta.
+  for (let attempt=1; attempt<=3; attempt++) {
+    if (io.used(fresh,slot)) return 'slot_already_used';
+    io.checkout(fresh);
+    io.install();
+    io.pin();
+    io.validate();
+    assertPhotos(io.changed());
+    if (io.slot()!==slot) throw new Error('Publication slot expired during revalidation');
+    const checked=io.fetchMain();
+    if (io.used(checked,slot)) return 'slot_already_used';
+    if (checked!==fresh) {
+      if (!io.isDescendant(fresh,checked)) throw new Error('Main history rewritten during revalidation');
+      if (attempt===3) throw new Error('Main advanced again during fresh validation; retry exhausted');
+      // Only the validated photo files may be dirty. Discard them before moving base.
+      io.discard();
+      fresh=checked;
+      continue;
+    }
+    if (io.slot()!==slot) throw new Error('Publication slot expired before commit');
+    io.commit(slot);
+    try {
+      io.push(); // ordinary fast-forward only
+      return 'retried';
+    } catch (error) {
+      const advanced=io.fetchMain();
+      if (io.used(advanced,slot)) return 'slot_already_used';
+      if (advanced===fresh || !io.isDescendant(fresh,advanced) || attempt===3) throw error;
+      if (io.slot()!==slot) throw new Error('Publication slot expired after rejected push');
+      fresh=advanced;
+    }
+  }
+  throw new Error('Photo publication retry exhausted');
 }
 function command(cmd,args,options={}) {
   const r=spawnSync(cmd,args,{encoding:'utf8',stdio:options.capture?'pipe':'inherit',env:options.env||process.env});
@@ -48,6 +66,7 @@ function main() {
     isDescendant:(a,b)=>{try{git('merge-base','--is-ancestor',a,b);return true;}catch{return false;}},
     used:(sha,s)=>git('log',sha,'--format=%s','--fixed-strings','--grep=Catalog six-hour publication '+s).split('\n').includes('Catalog six-hour publication '+s),
     checkout:sha=>run('git',['checkout','--detach',sha]),
+    discard:()=>run('git',['restore','--source=HEAD','--staged','--worktree','--',...PHOTO_PATHS]),
     install:()=>run('npm',['ci']),
     pin:()=>run('bash',['scripts/pin-publication-photo-evidence.sh']),
     validate:()=>run('node',['scripts/select-publication-lane.cjs'],{...process.env,CATALOG_PREPARED:'false'}),
