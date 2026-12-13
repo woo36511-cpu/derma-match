@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T05:15:16.905Z",
-  "baseCommit": "f3065d7301a009633893581f3936633ac031f13a",
+  "updatedAt": "2026-12-13T07:31:08.243Z",
+  "baseCommit": "cb3bef00275f08891ade235f90152fd7d83d0d75",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,17 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아페리레",
+  "nextBrandKey": {
+    "key": "비오투름",
+    "brand": "비오투름",
+    "exampleLookupId": "lookup:bioturm:291"
+  },
   "counts": {
     "queue": 475,
     "brandsChecked": 283,
-    "brandsFullyCovered": 13,
-    "newCandidates": 104,
-    "pendingPublication": 94
+    "brandsFullyCovered": 14,
+    "newCandidates": 105,
+    "pendingPublication": 95
   },
   "brands": {
     "스콧해미쉬": {
@@ -65990,16 +65994,155 @@
         "구형 워터밤 토너의 현행 국내 판매·단종 상태"
       ],
       "nextAction": "다음 대기열 아페리레. 운영 배포 가능 시각 이후 ATAGA·ATOMU 대표 검색 확인."
+    },
+    "아페리레": {
+      "brand": "아페리레",
+      "aliases": [
+        "아페리레",
+        "APERIRE"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-13T07:31:08.243Z",
+      "sources": [
+        {
+          "scope": "공식 SKIN CARE 전체",
+          "url": "https://aperire.co.kr/product/list.html?cate_no=59",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_confirmed",
+          "note": "공식 스킨케어 22개를 2페이지 마지막까지 확인. 세트·트래블·리필·패드·선크림·마스크·특수 아이케어·메이크업 겸용 멀티밤은 범위에 따라 분리."
+        },
+        {
+          "scope": "공식 토너/미스트/패드",
+          "url": "https://aperire.co.kr/category/%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8%ED%8C%A8%EB%93%9C/92/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 앰플/에센스",
+          "url": "https://aperire.co.kr/category/%EC%95%B0%ED%94%8C%EC%97%90%EC%84%BC%EC%8A%A4/71/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 크림/밤",
+          "url": "https://aperire.co.kr/category/%ED%81%AC%EB%A6%BC%EB%B0%A4/72/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 SPECIAL CARE 세안제 확인",
+          "url": "https://aperire.co.kr/category/special-care/60/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "팩 투 폼 클렌저 단품은 기존 등록 유지. 모공팩·도구·세트는 제외."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 SPECIAL CARE 1페이지 마지막까지 확인. 단품 비 프로즌 포어 팩 투 폼 클렌저는 기존 lookup/listed ID 유지.",
+        "toner": "공식 토너/미스트/패드 1페이지 마지막까지 확인. SKU 109 토너 미스트 50ml 1건을 신규 검색 등록 PR #893으로 제출.",
+        "serum": "공식 앰플/에센스 1페이지 마지막까지 확인. 단품 앰플은 모두 기존 검색 ID와 일치.",
+        "moisturizer": "공식 크림/밤 1페이지 마지막까지 확인. 일반 얼굴용 크림 2종은 기존 검색 ID와 일치. 아이크림·글로우밤·수면 마스크는 일반 얼굴 보습제 신규 등록에서 제외."
+      },
+      "candidates": [
+        {
+          "id": "listed:2d4c016c7548d25359e4b192",
+          "name": "아페리레 미라클데이 루트 에센스 토너 미스트",
+          "brand": "아페리레",
+          "brandAlias": "APERIRE",
+          "category": "toner",
+          "volume": "50ml",
+          "sourceProductId": "109",
+          "listingUrl": "https://aperire.co.kr/product/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%9F%B0%EC%8A%A4-%EB%AF%B8%EB%9D%BC%ED%81%B4%EB%8D%B0%EC%9D%B4-%EB%A3%A8%ED%8A%B8-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-%EB%AF%B8%EC%8A%A4%ED%8A%B8-50ml/109/category/59/display/1/",
+          "image": "https://aperire.co.kr/web/product/small/202504/dd14abe864f73e0f646e00dfb156dd59.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://aperire.co.kr/product/%ED%81%B4%EB%A6%AC%EC%96%B4%EB%9F%B0%EC%8A%A4-%EB%AF%B8%EB%9D%BC%ED%81%B4%EB%8D%B0%EC%9D%B4-%EB%A3%A8%ED%8A%B8-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-%EB%AF%B8%EC%8A%A4%ED%8A%B8-50ml/109/category/59/display/1/",
+          "checkedAt": "2026-12-13T07:31:08.243Z",
+          "stockStatus": "official_detail_sold_out",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "pr_full_ci_in_progress",
+          "pr": 893,
+          "prHead": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
+          "workflowRuns": [
+            49081356448,
+            49081356456,
+            49081356471,
+            49081356473
+          ]
+        }
+      ],
+      "existingLookupIds": [
+        "lookup:aperire:12",
+        "lookup:aperire:13",
+        "lookup:aperire:28",
+        "lookup:aperire:58",
+        "lookup:aperire:90",
+        "lookup:aperire:130",
+        "lookup:aperire:131",
+        "lookup:aperire:159",
+        "lookup:aperire:166",
+        "lookup:aperire:176",
+        "lookup:aperire:183",
+        "listed:20144e910ea8c7fcec3f977d"
+      ],
+      "excluded": [
+        {
+          "name": "아페리레 쿨링 트래블 3종 및 각종 묶음",
+          "reason": "set_or_travel_same_full_size_products"
+        },
+        {
+          "name": "순수 블루 토너 패드 리필",
+          "reason": "refill_same_full_size_product"
+        },
+        {
+          "name": "블루밍 데이즈 글로우 밤",
+          "sourceProductId": "18",
+          "reason": "makeup_highlighter_multi_balm_not_general_face_moisturizer"
+        },
+        {
+          "name": "루트 레티날 롤 온 아이크림",
+          "sourceProductId": "171",
+          "reason": "special_eye_area_care_not_general_face_moisturizer"
+        },
+        {
+          "name": "바이탈리티 샤인 비타민 화이트닝 마스크 90ml",
+          "reason": "sleeping_mask_outside_four_target_types"
+        },
+        {
+          "name": "비 프로즌 워터핏 선크림",
+          "sourceProductId": "166",
+          "reason": "sunscreen_lower_priority_existing_id"
+        }
+      ],
+      "unconfirmed": [],
+      "nextAction": "다음 대기열 [object Object]. PR #893 전체 CI 완료 후 main 병합 가드 재확인 및 병합. 운영은 2026-12-13T09:47:05.723Z 이후 기존 구간·6시간 조건을 다시 확인."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-13T05:15:16.905Z",
+    "checkedAt": "2026-12-13T07:31:08.243Z",
     "latestPendingProductionGate": {
-      "status": "minimum_six_hours_not_elapsed_main_ci_in_progress",
-      "checkedAt": "2026-12-13T05:15:16.905Z",
-      "latestMain": "f3065d7301a009633893581f3936633ac031f13a",
-      "mainWorkflowRunId": 49070636107,
-      "mainWorkflowStatus": "in_progress",
+      "status": "minimum_six_hours_not_elapsed_pr_ci_in_progress",
+      "checkedAt": "2026-12-13T07:31:08.243Z",
+      "latestMain": "cb3bef00275f08891ade235f90152fd7d83d0d75",
+      "mainWorkflowRunId": null,
+      "mainWorkflowStatus": "not_found_for_exact_sha",
       "mainWorkflowConclusion": null,
       "productionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
       "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
@@ -66018,7 +66161,8 @@
         "listed:c47ca2d3206422f9e8ec8235",
         "listed:fdacd3514fb1114b52d36951",
         "listed:b85ca7a938dbb562958a461b",
-        "listed:0ffa0e841aa4f0dc7d4310b7"
+        "listed:0ffa0e841aa4f0dc7d4310b7",
+        "listed:2d4c016c7548d25359e4b192"
       ]
     },
     "latestBrandCycleDeployment": {
@@ -66108,23 +66252,15 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "f3065d7301a009633893581f3936633ac031f13a",
+    "mainCommit": "cb3bef00275f08891ade235f90152fd7d83d0d75",
     "newlyMerged": 10,
     "productionVerified": 0,
     "deploymentStatus": "minimum_six_hours_not_elapsed_main_ci_in_progress",
-    "newPr": 886,
-    "newPrHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
-    "newPrStatus": "merged_main_ci_in_progress_awaiting_production",
+    "newPr": 893,
+    "newPrHead": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
+    "newPrStatus": "full_ci_in_progress",
     "newlySubmitted": [
-      "listed:e1c227afa707817dff82cb86",
-      "listed:96cefc47d9f5c76dcf8a5c8b",
-      "listed:20d86545965a410dfb57f35f",
-      "listed:129d4ae0714e7f1afaec0ada",
-      "listed:13b5df3b6330160dcab887f5",
-      "listed:c47ca2d3206422f9e8ec8235",
-      "listed:fdacd3514fb1114b52d36951",
-      "listed:b85ca7a938dbb562958a461b",
-      "listed:0ffa0e841aa4f0dc7d4310b7"
+      "listed:2d4c016c7548d25359e4b192"
     ],
     "latestReadyProductionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
     "latestReadyProductionAt": "2026-12-13T03:50:18.446Z",
@@ -67485,90 +67621,53 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T05:15:16.905Z",
+    "checkedAt": "2026-12-13T07:31:08.243Z",
     "checkedBrands": [
-      "아토뮤"
+      "아페리레"
     ],
     "recheckedBrands": [],
     "newCandidates": [
-      "listed:e1c227afa707817dff82cb86",
-      "listed:96cefc47d9f5c76dcf8a5c8b",
-      "listed:20d86545965a410dfb57f35f",
-      "listed:129d4ae0714e7f1afaec0ada",
-      "listed:13b5df3b6330160dcab887f5",
-      "listed:c47ca2d3206422f9e8ec8235",
-      "listed:fdacd3514fb1114b52d36951",
-      "listed:b85ca7a938dbb562958a461b",
-      "listed:0ffa0e841aa4f0dc7d4310b7"
+      "listed:2d4c016c7548d25359e4b192"
     ],
-    "newCandidateProductLines": 9,
-    "mainSearchRegistered": [
-      "listed:250e0cfec0b4b79ebbff9266",
-      "listed:e1c227afa707817dff82cb86",
-      "listed:96cefc47d9f5c76dcf8a5c8b",
-      "listed:20d86545965a410dfb57f35f",
-      "listed:129d4ae0714e7f1afaec0ada",
-      "listed:13b5df3b6330160dcab887f5",
-      "listed:c47ca2d3206422f9e8ec8235",
-      "listed:fdacd3514fb1114b52d36951",
-      "listed:b85ca7a938dbb562958a461b",
-      "listed:0ffa0e841aa4f0dc7d4310b7"
-    ],
+    "newCandidateProductLines": 1,
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "아페리레",
+    "nextBrandKey": {
+      "key": "비오투름",
+      "brand": "비오투름",
+      "exampleLookupId": "lookup:bioturm:291"
+    },
     "blockedSources": [],
-    "unconfirmedSources": [
-      "구형 워터밤 토너의 현행 국내 판매·단종 상태"
-    ],
+    "unconfirmedSources": [],
     "cumulativeProgress": {
       "checked": 283,
       "queue": 475,
       "percent": 59.58,
-      "fullyCovered": 13
+      "fullyCovered": 14
     },
-    "latestObservedMain": "f3065d7301a009633893581f3936633ac031f13a",
+    "latestObservedMain": "cb3bef00275f08891ade235f90152fd7d83d0d75",
     "searchPrs": [
       {
-        "pr": 885,
-        "head": "137b7ebb990f0d33c4035e4b7b59be0cdd8767bc",
-        "mainCommit": "72e82778ee115b7800ccea76ed4853b11aee8144",
+        "pr": 893,
+        "head": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
         "lookupIds": [
-          "listed:250e0cfec0b4b79ebbff9266"
+          "listed:2d4c016c7548d25359e4b192"
         ],
-        "status": "merged_awaiting_production",
-        "mainWorkflowRunId": 49067880631
-      },
-      {
-        "pr": 886,
-        "head": "eb082adc85331677b4e00344275802d2e5d6c79a",
-        "mainCommit": "f3065d7301a009633893581f3936633ac031f13a",
-        "lookupIds": [
-          "listed:e1c227afa707817dff82cb86",
-          "listed:96cefc47d9f5c76dcf8a5c8b",
-          "listed:20d86545965a410dfb57f35f",
-          "listed:129d4ae0714e7f1afaec0ada",
-          "listed:13b5df3b6330160dcab887f5",
-          "listed:c47ca2d3206422f9e8ec8235",
-          "listed:fdacd3514fb1114b52d36951",
-          "listed:b85ca7a938dbb562958a461b",
-          "listed:0ffa0e841aa4f0dc7d4310b7"
-        ],
-        "status": "merged_main_ci_in_progress_awaiting_production",
-        "prWorkflowRuns": [
-          49068173537,
-          49068173472,
-          49068173561,
-          49068173487
-        ],
-        "mainWorkflowRunId": 49070636107
+        "status": "full_ci_in_progress",
+        "workflowRuns": [
+          49081356448,
+          49081356456,
+          49081356471,
+          49081356473
+        ]
       }
     ],
     "publication": {
-      "status": "minimum_six_hours_not_elapsed_main_ci_in_progress",
-      "checkedAt": "2026-12-13T05:15:16.905Z",
-      "latestMain": "f3065d7301a009633893581f3936633ac031f13a",
-      "mainWorkflowRunId": 49070636107,
-      "mainWorkflowStatus": "in_progress",
+      "status": "minimum_six_hours_not_elapsed_pr_ci_in_progress",
+      "checkedAt": "2026-12-13T07:31:08.243Z",
+      "latestMain": "cb3bef00275f08891ade235f90152fd7d83d0d75",
+      "mainWorkflowRunId": null,
+      "mainWorkflowStatus": "not_found_for_exact_sha",
       "mainWorkflowConclusion": null,
       "productionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
       "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
@@ -67587,7 +67686,8 @@
         "listed:c47ca2d3206422f9e8ec8235",
         "listed:fdacd3514fb1114b52d36951",
         "listed:b85ca7a938dbb562958a461b",
-        "listed:0ffa0e841aa4f0dc7d4310b7"
+        "listed:0ffa0e841aa4f0dc7d4310b7",
+        "listed:2d4c016c7548d25359e4b192"
       ]
     }
   },
