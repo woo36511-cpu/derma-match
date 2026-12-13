@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T18:57:53.028Z",
-  "baseCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41",
+  "updatedAt": "2026-12-13T20:48:58Z",
+  "baseCommit": "14f8c9514fde9d69a9bb0a37a439da7b078f7f65",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "야다",
+  "nextBrandKey": "어바웃미",
   "counts": {
     "queue": 475,
-    "brandsChecked": 289,
+    "brandsChecked": 291,
     "brandsFullyCovered": 16,
-    "newCandidates": 127,
-    "pendingPublication": 117
+    "newCandidates": 135,
+    "pendingPublication": 125
   },
   "brands": {
     "스콧해미쉬": {
@@ -2803,8 +2803,8 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-13T11:55:05Z",
-        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
+        "checkedAt": "2026-12-13T20:48:58Z",
+        "sourceUrl": "https://bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
         "rowsSeen": 5,
         "existingCandidateSku": [
@@ -2812,7 +2812,7 @@
           "797"
         ],
         "newCandidates": 0,
-        "unconfirmed": "공식 데스크톱 1페이지 끝 확인. 모바일은 3행과 More +만 노출. 독립 국내 판매처 전수 미확인."
+        "unconfirmed": "독립 국내 판매처 전체 범위 및 나머지 제품의 현행 국내 판매 옵션 미확인."
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -67100,6 +67100,329 @@
           "mergeCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41"
         }
       ]
+    },
+    "야다": {
+      "key": "야다",
+      "brand": "야다",
+      "aliases": [
+        "YADAH"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-13T20:48:58Z",
+      "categories": [
+        "cleanser",
+        "toner",
+        "serum",
+        "moisturizer"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yadah.co.kr/category/all/100/",
+          "scope": "official_all",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4
+        },
+        {
+          "url": "https://www.yadah.co.kr/category/클렌징/51/",
+          "scope": "official_cleanser",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.yadah.co.kr/category/스킨케어/365/",
+          "scope": "official_toner_serum_moisturizer",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.yadah.co.kr/category/크림/405/",
+          "scope": "official_moisturizer",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.yadah.co.kr/category/워시/407/",
+          "scope": "official_wash",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:c2c9c545b0ffd2d3837edfa1",
+          "name": "야다 비타민 씨 30 다크 스팟 코렉팅 밤",
+          "brand": "야다",
+          "brandAlias": "YADAH",
+          "category": "moisturizer",
+          "volume": "10g",
+          "sourceProductId": "574",
+          "listingUrl": "https://www.yadah.co.kr/product/%EB%B9%84%ED%83%80%EB%AF%BC-%EC%94%A8-30-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EC%BD%94%EB%A0%89%ED%8C%85-%EB%B0%A4/574/category/365/display/1/",
+          "image": "https://www.yadah.co.kr/web/product/big/202610/58a0b4a8f68ce3367fdd11cb64434e3f.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged",
+          "pr": 914,
+          "mergeCommit": "14f8c9514fde9d69a9bb0a37a439da7b078f7f65"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 독립 국내 브랜드관",
+        "공식 SKU 577은 120ml 2개 구성. 정규 본품 판매 및 이미 등록된 제품과의 동일성 대기."
+      ],
+      "notes": [
+        "공식 SKU 610은 main의 lookup:yadah:610이며 중복 등록 제외",
+        "574는 마지막 단계 얼굴용 스틱밤으로 공식 사용법 확인"
+      ]
+    },
+    "어나더페이스": {
+      "key": "어나더페이스",
+      "brand": "어나더페이스",
+      "aliases": [
+        "ANOTHER FACE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-13T20:48:58Z",
+      "categories": [
+        "cleanser",
+        "toner",
+        "serum",
+        "moisturizer"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anotherface.co.kr/category/shop/23/",
+          "scope": "official_shop",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3
+        },
+        {
+          "url": "https://www.anotherface.co.kr/category/토너/71/",
+          "scope": "official_toner",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.anotherface.co.kr/category/세럼/72/",
+          "scope": "official_serum",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.anotherface.co.kr/category/크림/73/",
+          "scope": "official_moisturizer",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.anotherface.co.kr/category/클렌저/76/",
+          "scope": "official_cleanser",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:e4b35f725038ee37e05fbc36",
+          "name": "어나더페이스 펩타테놀 수분 밸런스 크림 50ml",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "12",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%8E%A9%ED%83%80%ED%85%8C%EB%86%80-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/12/category/1/display/2/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250711/811f5ac896159bdbeaf7803fa93dd2d4.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        },
+        {
+          "id": "listed:95f2462f94537a67e45f6328",
+          "name": "어나더페이스 펩타테놀 수분 밸런스 클렌징 오일 300ml",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "cleanser",
+          "volume": "300ml",
+          "sourceProductId": "15",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%8E%A9%ED%83%80%ED%85%8C%EB%86%80-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-300ml/15/category/23/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250711/aff73ba9663a1b3ee61eb6967070a4eb.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        },
+        {
+          "id": "listed:3d26206ac4272a21de91429f",
+          "name": "어나더페이스 펩타테놀 수분 밸런스 클렌징 폼 150ml",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "18",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%8E%A9%ED%83%80%ED%85%8C%EB%86%80-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/18/category/23/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250711/e0b6c695902a6d399c52491c91afc42c.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        },
+        {
+          "id": "listed:4ee352c82378640387493321",
+          "name": "어나더페이스 나이아치온 빛 세럼 40g",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "serum",
+          "volume": "40g",
+          "sourceProductId": "33",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9D%B4%EC%95%84%EC%B9%98%EC%98%A8-%EB%B9%9B-%EC%84%B8%EB%9F%BC-40g/33/category/23/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250710/a45d60a5aadfb0c90c01991abf66951b.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        },
+        {
+          "id": "listed:8a92b46bb55b59f2c23d294a",
+          "name": "어나더페이스 나이아치온 빛 크림 50ml",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "34",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9D%B4%EC%95%84%EC%B9%98%EC%98%A8-%EB%B9%9B-%ED%81%AC%EB%A6%BC-50ml/34/category/23/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250710/ecfc2a4077db336db83ae5e3a9036d34.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        },
+        {
+          "id": "listed:1e9f01b0972f4cf067a6ed92",
+          "name": "어나더페이스 나이아치온 빛 클렌징 젤 150ml",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "37",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9D%B4%EC%95%84%EC%B9%98%EC%98%A8-%EB%B9%9B-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4-150ml/37/category/23/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250710/a92ff3b0353bb428b270377ac4da5a5a.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        },
+        {
+          "id": "listed:c7034f3455453b335618a64f",
+          "name": "어나더페이스 나이아치온 빛 클렌징 워터 500ml",
+          "brand": "어나더페이스",
+          "brandAlias": "ANOTHER FACE",
+          "category": "cleanser",
+          "volume": "500ml",
+          "sourceProductId": "38",
+          "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9D%B4%EC%95%84%EC%B9%98%EC%98%A8-%EB%B9%9B-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-500ml/38/category/23/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20250710/b0f4f31cd12ff98bf4f1d4a1110d4adb.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "open_pr_ci_pending",
+          "pr": 917,
+          "prHead": "0b13f33f15005d99685565f01d00eca6e2f50217"
+        }
+      ],
+      "candidateHints": [
+        {
+          "name": "어나더페이스 콜라마이드 탱글 핏 크림",
+          "sourceProductId": "65",
+          "category": "moisturizer",
+          "sourceUrl": "https://www.anotherface.co.kr/product/detail.html?product_no=65",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20261124/3a4271eb294c98746d5fc490684993b5.jpg",
+          "checkedAt": "2026-12-14",
+          "discontinuedStatus": "unconfirmed",
+          "note": "공식 국내 단품·식별 사진 확인. 기존 검색 PR 이후 별도 묶음으로 검증. 용량 확인값 없음."
+        },
+        {
+          "name": "어나더페이스 콜라마이드 탱글 핏 세럼",
+          "sourceProductId": "66",
+          "category": "serum",
+          "sourceUrl": "https://www.anotherface.co.kr/product/detail.html?product_no=66",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20261124/100fb2cbeaa94e812a9211dda11ce5a8.jpg",
+          "checkedAt": "2026-12-14",
+          "discontinuedStatus": "unconfirmed",
+          "note": "공식 국내 단품·식별 사진 확인. 기존 검색 PR 이후 별도 묶음으로 검증. 용량 확인값 없음."
+        },
+        {
+          "name": "어나더페이스 콜라마이드 탱글 핏 토너",
+          "sourceProductId": "67",
+          "category": "toner",
+          "sourceUrl": "https://www.anotherface.co.kr/product/detail.html?product_no=67",
+          "image": "https://ecimg.cafe24img.com/pg797b53790262094/anotherface/web/product/small/20261208/0214a417ddfaaf7c0ff7cf241fe58ab0.jpg",
+          "checkedAt": "2026-12-14",
+          "discontinuedStatus": "unconfirmed",
+          "note": "공식 국내 단품·식별 사진 확인. 기존 검색 PR 이후 별도 묶음으로 검증. 용량 확인값 없음."
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 독립 국내 브랜드관",
+        "콜라마이드 탱글 핏 3종은 다음 검색 등록 묶음"
+      ],
+      "notes": [
+        "공식 토너/베리어 세럼은 기존 올리브영 검색 ID 유지. 세트·리필·마스크 및 선케어 제외."
+      ]
     }
   },
   "publication": {
@@ -67259,7 +67582,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
     "aliasCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-    "aliasCheckedAt": "2026-12-13T18:57:53.028Z",
+    "aliasCheckedAt": "2026-12-13T20:48:58Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -67711,7 +68034,7 @@
       }
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
-    "nextSixHourIntervalEligibleAt": "2026-12-12T21:45:20.658Z",
+    "nextSixHourIntervalEligibleAt": "2026-12-14T00:43:19.794Z",
     "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
@@ -67809,14 +68132,16 @@
       "totalChecked": 20
     },
     "lastProductionGateCheck": {
-      "status": "request_created_ready_alias_confirmed",
-      "checkedAt": "2026-12-11T11:48:48Z",
-      "latestMain": "24f070cb582e3463cdeb118c738d5475ea857a87",
-      "productionCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
-      "mainWorkflowRunId": 48767916165,
-      "latestRequestCreatedAt": "2026-12-11T11:45:57.281Z",
-      "nextEligibleAt": "2026-12-11T17:45:57.281Z",
-      "historicalQuotaFailureSupersededByReadyDeployment": true
+      "checkedAt": "2026-12-13T20:48:58Z",
+      "reason": "minimum_six_hours_since_last_production_request",
+      "latestRequestAt": "2026-12-13T18:43:19.794Z",
+      "nextProductionEligibleAt": "2026-12-14T01:15:00.000Z",
+      "latestMain": "14f8c9514fde9d69a9bb0a37a439da7b078f7f65",
+      "verifiedDeploymentCandidate": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
+      "verifiedCandidateRunId": 49155447445,
+      "postMergeMainRunId": 49161515899,
+      "postMergeMainRunStatus": "in_progress",
+      "requestCreated": false
     },
     "latestProductionCheck": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -68004,10 +68329,8 @@
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
     "currentRoundProductionSearchVerified": [
-      "listed:493176fa2169e8d62a9743ca",
-      "listed:6ef5789c5047bd7b1072828a",
-      "listed:250e0cfec0b4b79ebbff9266",
-      "listed:e1c227afa707817dff82cb86"
+      "listed:e00dafe424f2823beb558972",
+      "listed:c797807ce4eeb8fa6db157be"
     ],
     "currentRoundFormulaResultsCounted": 0,
     "pendingReason": "minimum_six_hours_since_last_production_request_and_exact_main_ci_not_found",
@@ -68066,7 +68389,9 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": [],
+    "mainSearchRegisteredThisRun": [
+      "listed:c2c9c545b0ffd2d3837edfa1"
+    ],
     "latestProductionComparison": {
       "checkedAt": "2026-12-13T11:55:05Z",
       "productionCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
@@ -68217,29 +68542,16 @@
     },
     "mainWorkflowConclusion": null,
     "classificationRecheck": {
-      "checkedAt": "2026-12-13T11:55:05Z",
-      "deploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
-      "productionCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+      "checkedAt": "2026-12-13T20:48:58Z",
+      "commit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+      "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
       "centesol": {
         "query": "센테카솔연고",
         "matches": 0
-      },
-      "cellFusionC": {
-        "query": "셀퓨전씨 썬 세럼",
-        "results": [
-          {
-            "id": "lookup:cellfusionc:567",
-            "category": "자외선 차단제"
-          },
-          {
-            "id": "lookup:cellfusionc:636",
-            "category": "자외선 차단제"
-          }
-        ]
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-13T18:57:53.028Z",
+      "verifiedAt": "2026-12-13T20:48:58Z",
       "commit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
       "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
       "domain": "dearsince.vercel.app",
@@ -68247,26 +68559,12 @@
         {
           "id": "listed:e00dafe424f2823beb558972",
           "name": "애즈이즈투비 pH 밸런싱 젤 클렌저",
-          "category": "cleanser",
-          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
+          "observed": "세안제·클렌징, 전성분 검수 전, 내 루틴에 담기 버튼"
         },
         {
-          "id": "listed:74c05d43c43cba9f5bba3b53",
-          "name": "애즈이즈투비 포레스트 릴렉싱 토너",
-          "category": "toner",
-          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
-        },
-        {
-          "id": "listed:5dfac2976537f8dcf33f5df5",
-          "name": "애즈이즈투비 아하 퓨리파잉 토너",
-          "category": "toner",
-          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
-        },
-        {
-          "id": "listed:743e14a2f18db5dbce79ae08",
-          "name": "애즈이즈투비 로즈 인퓨전 크림",
-          "category": "moisturizer",
-          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
+          "id": "listed:c797807ce4eeb8fa6db157be",
+          "name": "아포테 펩타이드11 보툴리눔 멀티 리커버리 앰플",
+          "observed": "30ml 세럼, 국내 전성분 확인됨, 내 루틴에 담기 버튼"
         }
       ],
       "allProductsVerified": false
@@ -68528,70 +68826,85 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T18:57:53.028Z",
+    "checkedAt": "2026-12-13T20:48:58Z",
     "checkedBrands": [
-      "앰플엔"
+      "야다",
+      "어나더페이스"
     ],
-    "recheckedBrands": [],
+    "recheckedBrands": [
+      "비오투름"
+    ],
     "newCandidates": [
-      "listed:299b33ca16e25b5ce19795a9",
-      "listed:bd9792273af89cb8a267bd25",
-      "listed:461e3f24c6aace7e913c7704"
+      "listed:e4b35f725038ee37e05fbc36",
+      "listed:95f2462f94537a67e45f6328",
+      "listed:3d26206ac4272a21de91429f",
+      "listed:4ee352c82378640387493321",
+      "listed:8a92b46bb55b59f2c23d294a",
+      "listed:1e9f01b0972f4cf067a6ed92",
+      "listed:c7034f3455453b335618a64f"
     ],
-    "newCandidateProductLines": 3,
-    "unverifiedDiscoveryHints": [],
+    "newCandidateProductLines": 7,
+    "unverifiedDiscoveryHints": [
+      "65",
+      "66",
+      "67"
+    ],
     "mainSearchRegistered": [
-      "listed:299b33ca16e25b5ce19795a9",
-      "listed:bd9792273af89cb8a267bd25",
-      "listed:461e3f24c6aace7e913c7704"
+      "listed:c2c9c545b0ffd2d3837edfa1"
     ],
     "productionSearchVerified": [
       "listed:e00dafe424f2823beb558972",
-      "listed:74c05d43c43cba9f5bba3b53",
-      "listed:5dfac2976537f8dcf33f5df5",
-      "listed:743e14a2f18db5dbce79ae08"
+      "listed:c797807ce4eeb8fa6db157be"
     ],
-    "nextBrandKey": "야다",
+    "nextBrandKey": "어바웃미",
     "blockedSources": [],
     "unconfirmedSources": [
-      "앰플엔 공식 전체상품 및 세럼·앰플·크림 카테고리의 실제 마지막 페이지",
-      "앰플엔 센텔 계열 공식 카테고리",
-      "앰플엔 독립 국내 판매처 브랜드관"
+      "야다·어나더페이스 독립 국내 브랜드관 및 공개 사이트맵",
+      "비오투름 독립 국내 판매처"
     ],
     "cumulativeProgress": {
-      "checked": 289,
+      "checked": 291,
       "queue": 475,
-      "percent": 60.8,
+      "percent": 61.3,
       "fullyCovered": 16
     },
-    "latestObservedMain": "bac0221df77472e6fd13c2b242861e0f140e1a41",
+    "latestObservedMain": "14f8c9514fde9d69a9bb0a37a439da7b078f7f65",
     "searchPrs": [
       {
-        "pr": 911,
-        "head": "0823040ff1ef595e4c7baf7f0c81aef6e32118d6",
+        "pr": 914,
+        "head": "27430d9ca57748ce2350cedf0d7e34834d8d4672",
+        "mergeCommit": "14f8c9514fde9d69a9bb0a37a439da7b078f7f65",
         "status": "merged_full_ci_success_awaiting_production",
         "lookupIds": [
-          "listed:299b33ca16e25b5ce19795a9",
-          "listed:bd9792273af89cb8a267bd25",
-          "listed:461e3f24c6aace7e913c7704"
-        ],
-        "mergeCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41"
+          "listed:c2c9c545b0ffd2d3837edfa1"
+        ]
+      },
+      {
+        "pr": 917,
+        "head": "0b13f33f15005d99685565f01d00eca6e2f50217",
+        "status": "ci_in_progress",
+        "lookupIds": [
+          "listed:e4b35f725038ee37e05fbc36",
+          "listed:95f2462f94537a67e45f6328",
+          "listed:3d26206ac4272a21de91429f",
+          "listed:4ee352c82378640387493321",
+          "listed:8a92b46bb55b59f2c23d294a",
+          "listed:1e9f01b0972f4cf067a6ed92",
+          "listed:c7034f3455453b335618a64f"
+        ]
       }
     ],
     "publication": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-13T18:43:19.794Z",
-      "createdAt": "2026-12-13T18:43:19.794Z",
-      "checkedAt": "2026-12-13T18:57:53.028Z",
-      "sha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-      "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
-      "slotStartedAt": "2026-12-13T13:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-      "alias": "dearsince.vercel.app",
-      "nextEligibleAt": "2026-12-14T01:15:00.000Z",
-      "productionSearchVerifiedThisRun": 4
+      "checkedAt": "2026-12-13T20:48:58Z",
+      "reason": "minimum_six_hours_since_last_production_request",
+      "latestRequestAt": "2026-12-13T18:43:19.794Z",
+      "nextProductionEligibleAt": "2026-12-14T01:15:00.000Z",
+      "latestMain": "14f8c9514fde9d69a9bb0a37a439da7b078f7f65",
+      "verifiedDeploymentCandidate": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
+      "verifiedCandidateRunId": 49155447445,
+      "postMergeMainRunId": 49161515899,
+      "postMergeMainRunStatus": "in_progress",
+      "requestCreated": false
     }
   },
   "formulaReviewHandoffs": [
@@ -68788,6 +69101,40 @@
         "https://www.isoi.co.kr/product/goods_detail?ct=87&goods_no=2428",
         "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000497447"
       ]
+    },
+    {
+      "id": "listed:e00dafe424f2823beb558972",
+      "brand": "애즈이즈투비",
+      "sourceProductId": "142",
+      "volume": "200ml",
+      "sourceUrl": "https://asis-tobe.co.kr/product/detail.html?cate_no=1&display_group=4&product_no=142",
+      "observedAt": "2026-12-13T20:48:58Z",
+      "observation": "구 공식몰이 새 공식몰 이전을 안내하며 구 상세 이미지와 SSG 동일명 200ml 고시의 향료 관련 항목이 다름. 새 공식 전체상품 목록에서 이 제품의 현행 고시 미확인.",
+      "evidenceUrls": [
+        "https://asis-tobe.co.kr/product/detail.html?cate_no=1&display_group=4&product_no=142",
+        "https://asistobe.co.kr/product/list.html?cate_no=25",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000035177561"
+      ],
+      "reviewPr": 915,
+      "reviewHead": "749f56e33c70a659685e80743e26e6b090b81337",
+      "reviewLedger": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/search-formula-review/data/search-formula-review-ledger.json"
+    },
+    {
+      "id": "listed:5dfac2976537f8dcf33f5df5",
+      "brand": "애즈이즈투비",
+      "sourceProductId": "89",
+      "volume": "200ml",
+      "sourceUrl": "https://asis-tobe.co.kr/product/detail.html?cate_no=1&display_group=4&product_no=89",
+      "observedAt": "2026-12-13T20:48:58Z",
+      "observation": "구 공식몰 고시와 글로우픽 교차표는 성분 구성·순서가 다름. 새 공식 전체상품 목록에는 해당 토너가 없어 국내 현행 판본 미확인. 글로우픽은 현행 처방 확정 근거로 사용하지 않음.",
+      "evidenceUrls": [
+        "https://asis-tobe.co.kr/product/detail.html?cate_no=1&display_group=4&product_no=89",
+        "https://asistobe.co.kr/product/list.html?cate_no=25",
+        "https://www.glowpick.com/products/79193/details?tab=ingredients"
+      ],
+      "reviewPr": 915,
+      "reviewHead": "749f56e33c70a659685e80743e26e6b090b81337",
+      "reviewLedger": "https://github.com/woo36511-cpu/derma-match/blob/dearsince/search-formula-review/data/search-formula-review-ledger.json"
     }
   ],
   "existingCatalogScopeIssues": {
