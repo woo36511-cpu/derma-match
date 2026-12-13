@@ -1,0 +1,82 @@
+{
+  "schema": "supplemental-observations-only",
+  "baseSha": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
+  "checkedAt": "2026-12-13",
+  "approvalEffect": "none",
+  "rows": [
+    {
+      "lookupId": "listed:42c3ecd18e299590047f2104",
+      "name": "아크네스 모이스처 플루이드",
+      "category": "moisturizer",
+      "volume": "150ml",
+      "formulaHash": "b94573b074f577ae038cf0ed4fd65a7feb5cd0d11a3ad92c24b66e93a06cd0ec",
+      "canonicalUrl": "https://item.gmarket.co.kr/Item?goodsCode=2077200623",
+      "identity": "#896 현행 국내 150ml 기록과 canonical G마켓 상품정보고시의 44개 표시 성분 순서 일치 수동 대조. 옥션 상품번호 C979748778는 기존 listed identity; 제조업자/책임판매업자 동일 표기. 농도/로트 동일성 미확인. 전성분 원장 변경 없음.",
+      "sourceAuthority": "판매처 상품정보고시; 공식업체라는 판매자 표시만으로 본사 직영 또는 공인 유통 권한 확정하지 않음.",
+      "observations": [
+        {
+          "field": "facialUse",
+          "quote": "얼굴 전체에 고르게 펴 발라 주고",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2077200623",
+          "kind": "retailer_disclosure",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "field": "useDirections",
+          "quote": "가볍게 피부를 두드리며 흡수시켜줍니다.",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2077200623",
+          "kind": "retailer_disclosure",
+          "checkedAt": "2026-12-13",
+          "interpretation": "바르고 흡수시키는 형태. 헹굼형 근거 없음."
+        },
+        {
+          "field": "skinTarget",
+          "quote": "모든 피부용",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2077200623",
+          "kind": "retailer_disclosure",
+          "checkedAt": "2026-12-13",
+          "interpretation": "구체적인 건성/지성 등 비교 등급으로 변환하지 않음."
+        },
+        {
+          "field": "functionalLabel",
+          "quote": "해당없음",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2077200623",
+          "kind": "retailer_disclosure",
+          "checkedAt": "2026-12-13",
+          "interpretation": "판매처 고시의 기능성 표시이며 식약처 독립 조회 아님. 징크옥사이드만으로 자외선차단 기능성을 부여하지 않음."
+        },
+        {
+          "field": "precautions",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C979748778",
+          "kind": "retailer_disclosure",
+          "checkedAt": "2026-12-13",
+          "interpretation": "이상 반응 시 전문가 상담 안내. 기존 티트리잎추출물 등 주의 검토 별도; 저자극 보장 아님."
+        }
+      ],
+      "unresolved": [
+        "제조사 SKU별 보습 역할 및 비교 가능한 제형/대상 피부 근거",
+        "판매처 공식 권한 증빙",
+        "G마켓 30개월/옥션 36개월 사용기한 표시 차이의 버전 확인",
+        "지그재그 상품번호 136266727 제조업자 표시 한국화장품과 canonical 한국화장품제조 차이; 해당 출처 승격 금지",
+        "실측 보습/내약성 미확인"
+      ],
+      "failedRoutes": [
+        {
+          "url": "https://mentholatum-acnes.co.kr/",
+          "error": "공식 브랜드 페이지 링크 직접 접근 불가",
+          "checkedAt": "2026-12-13",
+          "retryCondition": "공식 제품 상세 공개 또는 확인 가능한 본사 공식 스토어 연결 확보 시"
+        }
+      ],
+      "manufacturerContact": {
+        "sourceUrl": "https://www.mentholatum.co.kr/new/brand/brand3.html",
+        "phone": "02-717-1821",
+        "status": "미발송",
+        "request": "현행 150ml SKU 보습 역할, 제형, 제품별 대상 피부, 제조 버전과 사용기한 및 공식 판매처 확인"
+      },
+      "deduplication": "main 공유 근거/대체 근거/승인, Acnes 이름 열린 PR 및 브랜치 검색 대조; 전체 과거 배치 본문 전수 확인 미완료.",
+      "status": "pending_source_review"
+    }
+  ]
+}
