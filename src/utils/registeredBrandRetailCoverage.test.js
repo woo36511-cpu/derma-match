@@ -1,6 +1,19 @@
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
+import { readOfficialFormula } from "../services/officialCosmetics";
+
+test.each([
+  ["listed:05b42660e50eea108a2b61c7", 39, "하이드록시프로필비스팔미타마이드엠이에이(5,000ppm)"],
+  ["listed:ef30bf3596567d1f5c2109cf", 26, "라벤더추출물(0.01PPM)"],
+])("%s exposes the exact reviewed formula under the same search ID", (id, count, ingredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = readOfficialFormula(null, product, Date.parse("2026-12-13T00:45:00Z"));
+  expect(formula).toMatchObject({ sourceUrl: product.listingUrl, volume: product.volume });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain(ingredient);
+  expect(readOfficialFormula(null, { ...product, volume: "10g" }, Date.parse("2026-12-13T00:45:00Z"))).toBeNull();
+});
 
 test.each([
   ["listed:9a1d2ecb10ae7988e31d4fb5", "toner", "30ml"],

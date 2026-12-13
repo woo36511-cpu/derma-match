@@ -4,6 +4,24 @@ import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 import { safetyReason } from "./formula-review-safety.mjs";
 
+test("reads iRecipe SKU 160 statutory 50g component and rejects conflicting or mismatched disclosures", () => {
+  const product = { id: "listed:05b42660e50eea108a2b61c7", brand: "아이레시피", category: "moisturizer",
+    name: "아이레시피 아쿠아 피토플렉스 세라 크림", volume: "50g", sourceProductId: "160",
+    officialUrl: "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160" };
+  const row = (label, value) => `<ul><li class="prd_dt_info_title">${label}</li><li>${value}</li></ul>`;
+  const ingredients = ["정제수", "글리세린", "1,2-헥산다이올", "판테놀", "알란토인"];
+  const formula = ingredients.join(", ");
+  const html = `<meta property="og:url" content="https://irecipe.com/product/cream/160/">
+    <table><tr><th>상품명</th><td>아쿠아 피토플렉스 세라 크림 50g+10g</td></tr></table>
+    <div class="prd_dt_info"><details><summary>전성분+</summary><ul><li>${formula}</li></ul></details>
+    <details><summary>상품 정보 고시+</summary>${row("제품명", "아쿠아 피토플렉스 세라 크림")}
+    ${row("제조국", "대한민국")}${row("용량 또는 중량", "50g")}${row("전성분", formula)}</details></div>`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+  assert.equal(analyzeOfficialFormula(html.replace("/160/", "/161/"), product).ingredients, undefined);
+  assert.equal(analyzeOfficialFormula(html.replace(">50g</li>", ">10g</li>"), product).ingredients, undefined);
+  assert.equal(analyzeOfficialFormula(html.replace("판테놀", "스쿠알란"), product).failureReason, "ingredient_declarations_conflicting");
+});
+
 test("reads Arencia's Korean div disclosure only for the exact product and offer size", () => {
   const product = {
     id: "listed:879293810ccbb3dae7089bd4", brand: "아렌시아",
