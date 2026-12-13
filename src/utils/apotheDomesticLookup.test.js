@@ -156,6 +156,16 @@ test.each(expected)('publishes $name without granting recommendation eligibility
   expect(exactRoutineLookupProducts(item.name, item.category)).toContain(item);
   expect(searchRoutineProducts(`아포테 ${item.name}`, 12, false, [item.category]).matches).toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
   expect(products.some(product => product.id === candidate.id)).toBe(false);
+});
+
+const productsWithReviewedFormulas = new Set([
+  'listed:493176fa2169e8d62a9743ca',
+  'listed:aa3946266096244df3e1460b',
+  'listed:d5c9f38df60393e5e18fd70a',
+]);
+const productsWithoutReviewedFormulas = expected.filter(({ id }) => !productsWithReviewedFormulas.has(id));
+
+test.each(productsWithoutReviewedFormulas)('keeps $name formula unverified until its review lands', ({ id }) => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
