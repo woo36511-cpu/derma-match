@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:55:00Z",
+  "updatedAt": "2026-12-13T22:54:18.104Z",
   "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
   "previousVerifiedFormulaRecords": 398,
-  "lastCheckedLookupId": "listed:461e3f24c6aace7e913c7704",
+  "lastCheckedLookupId": "listed:e4b35f725038ee37e05fbc36",
   "nextLookupIds": [
-    "listed:e4b35f725038ee37e05fbc36",
     "listed:95f2462f94537a67e45f6328",
     "listed:3d26206ac4272a21de91429f",
     "listed:4ee352c82378640387493321",
@@ -1244,6 +1243,14 @@
       "reason": "공식 60ml 전체 고시 이미지는 확인했으나 장문 발효추출물 표기의 정확한 원문 전사가 이중 대조되지 않음.",
       "nextAction": "공식 고시 원본 확대 재판독 및 동일 국내 본품 라벨/책임판매업자 원문 교차 확인.",
       "evidenceUrl": "https://asis-tobe.co.kr/product/detail.html?cate_no=1&display_group=3&product_no=112"
+    },
+    {
+      "id": "listed:e4b35f725038ee37e05fbc36",
+      "reason": "공식 50ml 상품정보고시 이미지에서 제품명·용량·국내 판매 정보와 전체 전성분 표는 판독되지만 원료명이 ‘C12-1알킬벤조에이트’로 비정상 표기되어 정확한 원료명과 현행 처방을 확정할 수 없음. 표준명을 추정해 활성화하지 않음.",
+      "nextAction": "(주)명인화장품의 정정 고시 또는 동일 국내 50ml 본품의 판독 가능한 뒷면 라벨에서 비정상 원료명을 포함한 전체 순서를 재대조.",
+      "sourceUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%8E%A9%ED%83%80%ED%85%8C%EB%86%80-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/12/category/1/display/2/",
+      "evidenceUrl": "https://myungin75.cafe24.com/AF/detail/peptathenol/cream/af_cream20-1.jpg",
+      "checkedAt": "2026-12-13T22:54:18.104Z"
     }
   ],
   "records": [
@@ -33284,7 +33291,7 @@
       "checkedAt": "2026-12-13T21:47:19Z",
       "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pending_pr_918",
+      "publication": "pending_pr_918_latest_head_ci",
       "version": "코리아나 공식 국내몰 상품코드 FCXG060500, 50g, 생산일자 20240524 상품정보고시",
       "ingredients": [
         "옥수수전분",
@@ -33312,8 +33319,8 @@
         "공식 상세에서 상품코드·제품명·50g·한국 제조·전체 16성분 순서를 동일 국내 판매 제품으로 직접 대조."
       ],
       "pr": 918,
-      "prHead": "866e8040be49d00b2b74b0599d09683cc207f97f",
-      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+      "prHead": "d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c",
+      "nextAction": "최신 head d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c의 전체 CI와 읽기 전용 게시 재현 성공, 최신 main 충돌 및 6시간 게시 실행 가드 확인 후 병합."
     },
     {
       "id": "listed:461e3f24c6aace7e913c7704",
@@ -33328,7 +33335,7 @@
       "checkedAt": "2026-12-13T21:47:19Z",
       "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pending_pr_918",
+      "publication": "pending_pr_918_latest_head_ci",
       "version": "코리아나 공식 국내몰 상품코드 FCXG060102, 150ml, 생산일자 20260915 상품정보고시",
       "ingredients": [
         "정제수",
@@ -33370,8 +33377,34 @@
         "공식 상세에서 상품코드·제품명·150ml·한국 제조·전체 30성분 순서를 동일 국내 판매 제품으로 직접 대조."
       ],
       "pr": 918,
-      "prHead": "866e8040be49d00b2b74b0599d09683cc207f97f",
-      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+      "prHead": "d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c",
+      "nextAction": "최신 head d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c의 전체 CI와 읽기 전용 게시 재현 성공, 최신 main 충돌 및 6시간 게시 실행 가드 확인 후 병합."
+    },
+    {
+      "id": "listed:e4b35f725038ee37e05fbc36",
+      "name": "어나더페이스 펩타테놀 수분 밸런스 크림",
+      "brand": "어나더페이스",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "12",
+      "listingUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%8E%A9%ED%83%80%ED%85%8C%EB%86%80-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/12/category/1/display/2/",
+      "sourceUrl": "https://www.anotherface.co.kr/product/%EC%96%B4%EB%82%98%EB%8D%94%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%8E%A9%ED%83%80%ED%85%8C%EB%86%80-%EC%88%98%EB%B6%84-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/12/category/1/display/2/",
+      "evidenceUrl": "https://myungin75.cafe24.com/AF/detail/peptathenol/cream/af_cream20-1.jpg",
+      "market": "KR",
+      "checkedAt": "2026-12-13T22:54:18.104Z",
+      "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
+      "status": "unverified_official_declaration_term_malformed",
+      "publication": "not_submitted",
+      "version": "어나더페이스 공식 국내몰 product_no=12, 50ml, 제조국 대한민국, 개봉 후 36개월 상품정보고시",
+      "ambiguousTerms": [
+        "C12-1알킬벤조에이트"
+      ],
+      "reason": "공식 50ml 상품정보고시 이미지에서 제품명·용량·국내 판매 정보와 전체 전성분 표는 판독되지만 원료명이 ‘C12-1알킬벤조에이트’로 비정상 표기되어 정확한 원료명과 현행 처방을 확정할 수 없음. 표준명을 추정해 활성화하지 않음.",
+      "observations": [
+        "공식 상세 product_no=12와 원본 상품정보고시 이미지에서 동일 제품명, 50ml, 모든 피부용, 대한민국 제조를 직접 대조.",
+        "전성분 표의 나머지 배열은 읽을 수 있으나 해당 비정상 원료명 때문에 전체 처방 확인 조건을 충족하지 못함."
+      ],
+      "nextAction": "(주)명인화장품의 정정 고시 또는 동일 국내 50ml 본품의 판독 가능한 뒷면 라벨에서 비정상 원료명을 포함한 전체 순서를 재대조."
     }
   ],
   "counts": {
@@ -33382,86 +33415,114 @@
   },
   "catalogCountCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
   "lastBatch": {
-    "checkedAt": "2026-12-13T21:47:19Z",
+    "checkedAt": "2026-12-13T22:54:18.104Z",
     "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
     "lookupIds": [
-      "listed:299b33ca16e25b5ce19795a9",
-      "listed:bd9792273af89cb8a267bd25",
-      "listed:461e3f24c6aace7e913c7704"
+      "listed:e4b35f725038ee37e05fbc36"
     ],
     "sourceConfirmedPreviousRound": [],
     "reusedExistingVerifiedEvidence": [],
     "reconfirmedPriorPublishedEvidence": [],
-    "newlyVerifiedSourceIds": [
-      "listed:bd9792273af89cb8a267bd25",
-      "listed:461e3f24c6aace7e913c7704"
-    ],
+    "newlyVerifiedSourceIds": [],
     "newHolds": [
-      "listed:299b33ca16e25b5ce19795a9"
+      "listed:e4b35f725038ee37e05fbc36"
     ],
     "newlyMergedFormulaIds": [],
     "counts": {
-      "newlyVerifiedSources": 2,
+      "newlyVerifiedSources": 0,
       "reused": 0,
       "newHolds": 1,
       "newlyMerged": 0
     },
     "validation": {
       "formulaPr": 918,
-      "formulaHead": "866e8040be49d00b2b74b0599d09683cc207f97f",
-      "ingredients": {
-        "listed:bd9792273af89cb8a267bd25": 16,
-        "listed:461e3f24c6aace7e913c7704": 30
-      },
+      "formulaHead": "d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c",
       "ciStatus": "in_progress",
-      "mergeableObserved": true,
-      "readOnlyReplayRunId": 49168251031,
-      "regressionRunId": 49168250986,
-      "workflowRuns": [
+      "mergeableObserved": false,
+      "mergeabilityNote": "latest head checks are still running; recheck after required workflows complete",
+      "readOnlyReplayRunId": 49174498901,
+      "regressionRunId": 49174498937,
+      "priorFailedRuns": [
         {
           "id": 49168251031,
           "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
+          "conclusion": "failure"
         },
         {
           "id": 49168250986,
           "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
+          "conclusion": "failure"
+        }
+      ],
+      "priorFailureCause": "공통 Ampoule:N 검색 테스트가 새로 검수된 두 클렌저까지 null 전성분을 기대한 오래된 가정. 토너 미게시 검증만 분리하는 커밋 d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c로 수정.",
+      "latestWorkflowRuns": [
         {
-          "id": 49168250995,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49168251036,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49168250992,
+          "id": 49174499044,
           "name": "Qualification evidence dry run",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49168250994,
+          "id": 49174498976,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49174498937,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49174498912,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49174498901,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49174498972,
           "name": "Serial evidence three batches verification",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 49174499001,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49174498925,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
         }
-      ],
-      "parallelHeldDraft": {
-        "pr": 915,
-        "head": "749f56e33c70a659685e80743e26e6b090b81337",
-        "reason": "current official shop no longer exposes the exact products and retailer declarations conflict; kept draft"
-      }
+      ]
     },
-    "brandHandoffsDeferredOutsideMain": [],
+    "previousBatchSummary": {
+      "checkedAt": "2026-12-13T21:47:19Z",
+      "lookupIds": [
+        "listed:299b33ca16e25b5ce19795a9",
+        "listed:bd9792273af89cb8a267bd25",
+        "listed:461e3f24c6aace7e913c7704"
+      ],
+      "newlyVerifiedSourceIds": [
+        "listed:bd9792273af89cb8a267bd25",
+        "listed:461e3f24c6aace7e913c7704"
+      ],
+      "newHolds": [
+        "listed:299b33ca16e25b5ce19795a9"
+      ],
+      "formulaPr": 918,
+      "formulaHead": "866e8040be49d00b2b74b0599d09683cc207f97f"
+    },
     "productionDeploymentRequested": false
   },
   "mergeCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
@@ -39718,22 +39779,25 @@
   },
   "pendingPublication": {
     "pr": 918,
-    "status": "open_ci_in_progress_mergeable",
-    "head": "866e8040be49d00b2b74b0599d09683cc207f97f",
+    "status": "open_latest_head_ci_in_progress",
+    "head": "d3ef2a76e0c7f81e02c6dd9a812ed6ee82e4224c",
     "baseCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
     "verifiedLookupIds": [
       "listed:bd9792273af89cb8a267bd25",
       "listed:461e3f24c6aace7e913c7704"
     ],
     "heldLookupIds": [
-      "listed:299b33ca16e25b5ce19795a9"
+      "listed:299b33ca16e25b5ce19795a9",
+      "listed:e4b35f725038ee37e05fbc36"
     ],
     "productionDeploymentRequested": false,
     "previousPendingPublicationSummary": {
       "pr": 915,
       "status": "open_draft_source_conflict_hold",
       "head": "749f56e33c70a659685e80743e26e6b090b81337"
-    }
+    },
+    "regressionRunId": 49174498937,
+    "readOnlyReplayRunId": 49174498901
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
