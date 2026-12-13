@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:12:20.000Z",
-  "catalogCommit": "495dbc634e6ed9470a268e5917387d9336f94588",
+  "updatedAt": "2026-12-13T15:14:40.000Z",
+  "catalogCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
   "previousVerifiedFormulaRecords": 395,
   "lastCheckedLookupId": "listed:550e659b7334a86d67aaa70d",
   "nextLookupIds": [
@@ -32546,9 +32546,9 @@
       "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=55",
       "market": "KR",
       "checkedAt": "2026-12-13T14:45:27Z",
-      "catalogCommit": "495dbc634e6ed9470a268e5917387d9336f94588",
+      "catalogCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pending_pr_906",
+      "publication": "merged_pr_906",
       "version": "아포테 국내 공식몰 product_no 55, 170ml 현행 상품정보고시",
       "ingredients": [
         "정제수",
@@ -32597,7 +32597,8 @@
       ],
       "pr": 906,
       "prHead": "73bf6ee6a1afc7eaa86e37517539146c2089746d",
-      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공. main 병합 직전 활성 6시간 게시 조회를 재시도."
+      "nextAction": "검수 완료. 운영 배포와 배포 후 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
+      "mergeCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e"
     },
     {
       "id": "listed:58f73a592bfcb1ab852a5395",
@@ -32610,9 +32611,9 @@
       "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=44",
       "market": "KR",
       "checkedAt": "2026-12-13T14:45:27Z",
-      "catalogCommit": "495dbc634e6ed9470a268e5917387d9336f94588",
+      "catalogCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pending_pr_906",
+      "publication": "merged_pr_906",
       "version": "아포테 국내 공식몰 product_no 44, 30ml 현행 상품정보고시",
       "ingredients": [
         "정제수",
@@ -32672,7 +32673,8 @@
       ],
       "pr": 906,
       "prHead": "73bf6ee6a1afc7eaa86e37517539146c2089746d",
-      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공. main 병합 직전 활성 6시간 게시 조회를 재시도."
+      "nextAction": "검수 완료. 운영 배포와 배포 후 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
+      "mergeCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e"
     },
     {
       "id": "listed:550e659b7334a86d67aaa70d",
@@ -32685,9 +32687,9 @@
       "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=43",
       "market": "KR",
       "checkedAt": "2026-12-13T14:45:27Z",
-      "catalogCommit": "495dbc634e6ed9470a268e5917387d9336f94588",
+      "catalogCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pending_pr_906",
+      "publication": "merged_pr_906",
       "version": "아포테 국내 공식몰 product_no 43, 50ml 현행 상품정보고시",
       "ingredients": [
         "정제수",
@@ -32738,19 +32740,20 @@
       ],
       "pr": 906,
       "prHead": "73bf6ee6a1afc7eaa86e37517539146c2089746d",
-      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공. main 병합 직전 활성 6시간 게시 조회를 재시도."
+      "nextAction": "검수 완료. 운영 배포와 배포 후 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
+      "mergeCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e"
     }
   ],
   "counts": {
     "searchEligible": 8590,
-    "verifiedInMain": 464,
-    "pendingInMain": 8126,
-    "verifiedLedgerOnly": 10
+    "verifiedInMain": 467,
+    "pendingInMain": 8123,
+    "verifiedLedgerOnly": 7
   },
   "catalogCountCommit": "333dda2e6937d2dac10ebcf5f8a9526212decd5b",
   "lastBatch": {
-    "checkedAt": "2026-12-13T15:12:20.000Z",
-    "catalogCommit": "495dbc634e6ed9470a268e5917387d9336f94588",
+    "checkedAt": "2026-12-13T15:14:40.000Z",
+    "catalogCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
     "lookupIds": [
       "listed:d3c3cbe1a06c28ec9376b0ed",
       "listed:58f73a592bfcb1ab852a5395",
@@ -32765,12 +32768,16 @@
       "listed:550e659b7334a86d67aaa70d"
     ],
     "newHolds": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:d3c3cbe1a06c28ec9376b0ed",
+      "listed:58f73a592bfcb1ab852a5395",
+      "listed:550e659b7334a86d67aaa70d"
+    ],
     "counts": {
       "newlyVerifiedSources": 3,
       "reused": 0,
       "newHolds": 0,
-      "newlyMerged": 0
+      "newlyMerged": 3
     },
     "validation": {
       "formulaPr": 906,
@@ -32836,9 +32843,9 @@
       "existingRecordsChanged": 0,
       "catalogCounts": {
         "searchEligible": 8590,
-        "verifiedInMain": 464,
-        "pendingInMain": 8126,
-        "verifiedLedgerOnly": 10
+        "verifiedInMain": 467,
+        "pendingInMain": 8123,
+        "verifiedLedgerOnly": 7
       },
       "ciStatus": "success",
       "mergeableObserved": false,
@@ -32854,23 +32861,28 @@
         "compareStatus": "diverged_without_overlapping_files"
       },
       "publicationGuard": {
-        "checkedAt": "2026-12-13T15:12:20.000Z",
+        "checkedAt": "2026-12-13T15:13:55.000Z",
         "statuses": {
-          "in_progress": "query_unavailable",
-          "queued": "query_unavailable",
-          "waiting": "query_unavailable",
-          "requested": "query_unavailable",
-          "pending": "query_unavailable"
+          "in_progress": 1,
+          "queued": 5,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
         },
         "workflow": "Six-hour catalog publication",
-        "activeRuns": null,
-        "decision": "main_write_held_until_required_status_queries_succeed"
-      }
+        "activeRuns": [],
+        "decision": "clear_for_exact_head_merge"
+      },
+      "mergeCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
+      "mergeableAtMerge": true,
+      "mainWorkflowRunId": 49126645950,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null
     },
     "brandHandoffsDeferredOutsideMain": [],
     "productionDeploymentRequested": false
   },
-  "mergeCommit": "333dda2e6937d2dac10ebcf5f8a9526212decd5b",
+  "mergeCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
   "outOfScopeLookupIds": [
     {
@@ -39125,7 +39137,7 @@
   "pendingPublication": {
     "pr": 906,
     "head": "73bf6ee6a1afc7eaa86e37517539146c2089746d",
-    "status": "full_ci_and_read_only_replay_success_main_merge_held_publication_guard_query_unavailable",
+    "status": "merged_full_ci_and_read_only_replay_success_post_merge_main_ci_in_progress",
     "verifiedLookupIds": [
       "listed:d3c3cbe1a06c28ec9376b0ed",
       "listed:58f73a592bfcb1ab852a5395",
@@ -39199,20 +39211,20 @@
       "listed:58f73a592bfcb1ab852a5395": "listed:58f73a592bfcb1ab852a5395",
       "listed:550e659b7334a86d67aaa70d": "listed:550e659b7334a86d67aaa70d"
     },
-    "handedOffToRegisteredBrandAutomation": false,
+    "handedOffToRegisteredBrandAutomation": true,
     "productionDeploymentRequested": false,
     "publicationGuard": {
-      "checkedAt": "2026-12-13T15:12:20.000Z",
+      "checkedAt": "2026-12-13T15:13:55.000Z",
       "statuses": {
-        "in_progress": "query_unavailable",
-        "queued": "query_unavailable",
-        "waiting": "query_unavailable",
-        "requested": "query_unavailable",
-        "pending": "query_unavailable"
+        "in_progress": 1,
+        "queued": 5,
+        "waiting": 0,
+        "requested": 0,
+        "pending": 0
       },
       "workflow": "Six-hour catalog publication",
-      "activeRuns": null,
-      "decision": "main_write_held_until_required_status_queries_succeed"
+      "activeRuns": [],
+      "decision": "clear_for_exact_head_merge"
     },
     "previousPendingPublication": {
       "pr": 899,
@@ -40755,7 +40767,11 @@
         },
         "ciLastCheckedAt": "2026-12-13T10:53:00Z"
       }
-    }
+    },
+    "mergeCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
+    "mainWorkflowRunId": 49126645950,
+    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowConclusion": null
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
