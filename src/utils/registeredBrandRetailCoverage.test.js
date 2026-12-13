@@ -9,11 +9,11 @@ test.each([
   ["listed:4d52e336ab3fe623c98a9d4f", 33, "소듐디엔에이"],
 ])("%s exposes the exact reviewed formula under the same search ID", (id, count, ingredient) => {
   const product = getRoutineLookupProduct(id);
-  const formula = readOfficialFormula(null, product, Date.parse("2026-12-13T00:45:00Z"));
+  const formula = readOfficialFormula(null, product, Date.parse("2026-12-13T05:10:00Z"));
   expect(formula).toMatchObject({ sourceUrl: product.listingUrl, volume: product.volume });
   expect(formula.ingredients).toHaveLength(count);
   expect(formula.ingredients).toContain(ingredient);
-  expect(readOfficialFormula(null, { ...product, volume: "10g" }, Date.parse("2026-12-13T00:45:00Z"))).toBeNull();
+  expect(readOfficialFormula(null, { ...product, volume: "10g" }, Date.parse("2026-12-13T05:10:00Z"))).toBeNull();
 });
 
 test.each([
