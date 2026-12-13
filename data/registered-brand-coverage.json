@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:55:05Z",
-  "baseCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+  "updatedAt": "2026-12-13T18:57:53.028Z",
+  "baseCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "앰플엔",
+  "nextBrandKey": "야다",
   "counts": {
     "queue": 475,
-    "brandsChecked": 288,
+    "brandsChecked": 289,
     "brandsFullyCovered": 16,
-    "newCandidates": 124,
-    "pendingPublication": 114
+    "newCandidates": 127,
+    "pendingPublication": 117
   },
   "brands": {
     "스콧해미쉬": {
@@ -67008,97 +67008,155 @@
           "prHead": "fd8360e59358596fef517ba1c091ac1fca8ab59b"
         }
       ]
+    },
+    "앰플엔": {
+      "key": "앰플엔",
+      "brand": "앰플엔",
+      "aliases": [
+        "AMPOULE:N",
+        "앰플앤"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-13",
+      "categories": {
+        "cleanser": "코리아나 공식몰에서 퓨리파잉샷 호박효소 파우더 클렌저 50g(FCXG060500)와 퓨리파잉샷 크림 클렌저 150ml(FCXG060102)의 현행 국내 단품 상세를 확인.",
+        "toner": "코리아나 공식몰에서 히알루론샷 토너 220ml(FCXA010100)의 현행 국내 단품 상세를 확인.",
+        "serum": "기존 검색 등록 제품은 유지. 이번 회차에 공식 전체 세럼·앰플 목록의 마지막 페이지까지 전수 확인하지 못함.",
+        "moisturizer": "기존 검색 등록 제품은 유지. 센텔 계열 공식 카테고리 경로 접근이 되지 않아 전체 크림 범위는 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://coreanamall.com/products/view/FCXA010100",
+          "sourceProductId": "FCXA010100",
+          "scope": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://coreanamall.com/sp/products/view/FCXG060500",
+          "sourceProductId": "FCXG060500",
+          "scope": "official_domestic_product_detail"
+        },
+        {
+          "url": "https://coreanamall.com/products/view/FCXG060102",
+          "sourceProductId": "FCXG060102",
+          "scope": "official_domestic_product_detail"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체상품 및 세럼·앰플·크림 카테고리의 실제 마지막 페이지 전수",
+        "센텔 계열 공식 카테고리 경로",
+        "독립 국내 판매처 브랜드관 및 공개 사이트맵"
+      ],
+      "nextAction": "야다 조사와 함께 앰플엔 공식 전체상품·센텔 카테고리를 소량 재확인.",
+      "candidates": [
+        {
+          "id": "listed:299b33ca16e25b5ce19795a9",
+          "brand": "앰플엔",
+          "brandAlias": "AMPOULE:N",
+          "name": "앰플엔 히알루론샷 토너 220ml",
+          "category": "toner",
+          "volume": "220ml",
+          "sourceProductId": "FCXA010100",
+          "listingUrl": "https://coreanamall.com/products/view/FCXA010100",
+          "image": "https://coreanamall.com/upload/item/FCXA010100/20190527140253L.jpg",
+          "checkedAt": "2026-12-13",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_pending_production",
+          "pr": 911,
+          "prHead": "0823040ff1ef595e4c7baf7f0c81aef6e32118d6",
+          "mergeCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41"
+        },
+        {
+          "id": "listed:bd9792273af89cb8a267bd25",
+          "brand": "앰플엔",
+          "brandAlias": "AMPOULE:N",
+          "name": "앰플엔 퓨리파잉샷 호박효소 파우더 클렌저",
+          "category": "cleanser",
+          "volume": "50g",
+          "sourceProductId": "FCXG060500",
+          "listingUrl": "https://coreanamall.com/sp/products/view/FCXG060500",
+          "image": "https://coreanamall.com/upload/item/FCXG060500/20240531114152L.jpg",
+          "checkedAt": "2026-12-13",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_pending_production",
+          "pr": 911,
+          "prHead": "0823040ff1ef595e4c7baf7f0c81aef6e32118d6",
+          "mergeCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41"
+        },
+        {
+          "id": "listed:461e3f24c6aace7e913c7704",
+          "brand": "앰플엔",
+          "brandAlias": "AMPOULE:N",
+          "name": "앰플엔 퓨리파잉샷 크림 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "FCXG060102",
+          "listingUrl": "https://coreanamall.com/products/view/FCXG060102",
+          "image": "https://coreanamall.com/upload/item/FCXG060102/20220701141537L.jpg",
+          "checkedAt": "2026-12-13",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "merged_pending_production",
+          "pr": 911,
+          "prHead": "0823040ff1ef595e4c7baf7f0c81aef6e32118d6",
+          "mergeCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-13T11:55:05Z",
+    "checkedAt": "2026-12-13T18:57:53.028Z",
     "latestPendingProductionGate": {
-      "status": "minimum_six_hours_after_latest_request",
-      "checkedAt": "2026-12-13T11:55:05Z",
-      "productionCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-      "aliasDeploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
-      "nextEligibleAt": "2026-12-13T17:49:36.675Z"
+      "status": "minimum_six_hours_and_next_slot",
+      "checkedAt": "2026-12-13T18:57:53.028Z",
+      "productionCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+      "aliasDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+      "nextEligibleAt": "2026-12-14T01:15:00.000Z"
     },
     "latestBrandCycleDeployment": {
       "request": {
         "status": "ready_alias_and_representative_ui_verified",
-        "requestedAt": "2026-12-13T11:49:36.675Z",
-        "createdAt": "2026-12-13T11:49:36.675Z",
-        "checkedAt": "2026-12-13T11:55:05Z",
-        "sha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-        "deploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
-        "slotStartedAt": "2026-12-13T07:15:00.000Z",
+        "requestedAt": "2026-12-13T18:43:19.794Z",
+        "createdAt": "2026-12-13T18:43:19.794Z",
+        "checkedAt": "2026-12-13T18:57:53.028Z",
+        "sha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+        "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+        "slotStartedAt": "2026-12-13T13:15:00.000Z",
         "target": "production",
         "deploymentCreated": true,
-        "previousReadySha": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+        "previousReadySha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
         "alias": "dearsince.vercel.app",
-        "mainWorkflowRunId": 49102152393,
-        "nextEligibleAt": "2026-12-13T17:49:36.675Z",
+        "nextEligibleAt": "2026-12-14T01:15:00.000Z",
         "productionSearchVerifiedThisRun": 4
       },
       "verification": {
-        "verifiedAt": "2026-12-13T11:55:05Z",
-        "commit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-        "deploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
+        "verifiedAt": "2026-12-13T18:57:53.028Z",
+        "commit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+        "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
         "domain": "dearsince.vercel.app",
         "samples": [
           {
-            "id": "listed:493176fa2169e8d62a9743ca",
-            "name": "아포테 튤립알엑스 피디알엔 파우더 클렌저",
-            "volume": "70g",
-            "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시",
-            "photoVisible": true
+            "id": "listed:e00dafe424f2823beb558972",
+            "name": "애즈이즈투비 pH 밸런싱 젤 클렌저",
+            "category": "cleanser",
+            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
           },
           {
-            "id": "listed:6ef5789c5047bd7b1072828a",
-            "name": "아크웰 리얼 아쿠아 진정 스킨 패드",
-            "volume": "170ml",
-            "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시"
+            "id": "listed:74c05d43c43cba9f5bba3b53",
+            "name": "애즈이즈투비 포레스트 릴렉싱 토너",
+            "category": "toner",
+            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
           },
           {
-            "id": "listed:250e0cfec0b4b79ebbff9266",
-            "name": "아타가 씨타샷 2000 일루미네이팅 미백세럼",
-            "volume": "15ml",
-            "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시"
+            "id": "listed:5dfac2976537f8dcf33f5df5",
+            "name": "애즈이즈투비 아하 퓨리파잉 토너",
+            "category": "toner",
+            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
           },
           {
-            "id": "listed:e1c227afa707817dff82cb86",
-            "name": "아토뮤 세비네스 카밍 크림",
-            "volume": "100ml",
-            "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시"
+            "id": "listed:743e14a2f18db5dbce79ae08",
+            "name": "애즈이즈투비 로즈 인퓨전 크림",
+            "category": "moisturizer",
+            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
           }
-        ],
-        "formulaDisplaySample": {
-          "id": "listed:42c3ecd18e299590047f2104",
-          "name": "아크네스 모이스처 플루이드",
-          "volume": "150ml",
-          "observed": "운영 검색 카드에 국내 전성분 확인됨과 루틴 추가 버튼 표시"
-        },
-        "remainingUiIds": [
-          "listed:cc81c5d1bb9a16d49a8d57a7",
-          "listed:96cefc47d9f5c76dcf8a5c8b",
-          "listed:20d86545965a410dfb57f35f",
-          "listed:129d4ae0714e7f1afaec0ada",
-          "listed:13b5df3b6330160dcab887f5",
-          "listed:c47ca2d3206422f9e8ec8235",
-          "listed:fdacd3514fb1114b52d36951",
-          "listed:b85ca7a938dbb562958a461b",
-          "listed:0ffa0e841aa4f0dc7d4310b7",
-          "listed:2d4c016c7548d25359e4b192",
-          "listed:aa3946266096244df3e1460b",
-          "listed:d5c9f38df60393e5e18fd70a",
-          "listed:a5d8d85ba0d18f9d7f8861e0",
-          "listed:19d8ba7c12285d5a6a7e97b1",
-          "listed:cf50c279188e5859fe6e2098",
-          "listed:d3c3cbe1a06c28ec9376b0ed",
-          "listed:947101b6cab3c01bbd8f4ba5",
-          "listed:58f73a592bfcb1ab852a5395",
-          "listed:550e659b7334a86d67aaa70d",
-          "listed:c797807ce4eeb8fa6db157be",
-          "listed:443c76e3bb38912458bf695f",
-          "listed:f7912b74e7f3f08356d69687",
-          "listed:be4d8c3855e159c1e28c9cde",
-          "listed:60d1d3a10d17056978f92c34"
         ],
         "allProductsVerified": false
       }
@@ -67129,8 +67187,8 @@
       "listed:be4d8c3855e159c1e28c9cde",
       "listed:60d1d3a10d17056978f92c34"
     ],
-    "latestReadyProductionCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-    "latestReadyProductionAt": "2026-12-13T11:55:05Z",
+    "latestReadyProductionCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+    "latestReadyProductionAt": "2026-12-13T18:57:53.028Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -67144,7 +67202,7 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+    "productionCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
     "productionVerifiedAt": "2026-12-13T11:55:05Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8621,
@@ -67155,7 +67213,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 24,
+    "nextProductionPending": 3,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -67165,21 +67223,20 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
+    "productionDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
     "latestProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-13T11:49:36.675Z",
-      "createdAt": "2026-12-13T11:49:36.675Z",
-      "checkedAt": "2026-12-13T11:55:05Z",
-      "sha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-      "deploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
-      "slotStartedAt": "2026-12-13T07:15:00.000Z",
+      "requestedAt": "2026-12-13T18:43:19.794Z",
+      "createdAt": "2026-12-13T18:43:19.794Z",
+      "checkedAt": "2026-12-13T18:57:53.028Z",
+      "sha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+      "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+      "slotStartedAt": "2026-12-13T13:15:00.000Z",
       "target": "production",
       "deploymentCreated": true,
-      "previousReadySha": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+      "previousReadySha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
       "alias": "dearsince.vercel.app",
-      "mainWorkflowRunId": 49102152393,
-      "nextEligibleAt": "2026-12-13T17:49:36.675Z",
+      "nextEligibleAt": "2026-12-14T01:15:00.000Z",
       "productionSearchVerifiedThisRun": 4
     },
     "previousProductionRequest": {
@@ -67198,11 +67255,11 @@
       "nextEligibleAt": "2026-12-13T09:47:05.723Z",
       "productionSearchVerifiedThisRun": 1
     },
-    "nextProductionEligibleAt": "2026-12-13T17:49:36.675Z",
+    "nextProductionEligibleAt": "2026-12-14T01:15:00.000Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
-    "aliasCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-    "aliasCheckedAt": "2026-12-13T11:55:05Z",
+    "aliasDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+    "aliasCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+    "aliasCheckedAt": "2026-12-13T18:57:53.028Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -67229,7 +67286,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+    "latestUnpublishedMain": "bac0221df77472e6fd13c2b242861e0f140e1a41",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -68182,68 +68239,35 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-13T11:55:05Z",
-      "commit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-      "deploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
+      "verifiedAt": "2026-12-13T18:57:53.028Z",
+      "commit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+      "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
       "domain": "dearsince.vercel.app",
       "samples": [
         {
-          "id": "listed:493176fa2169e8d62a9743ca",
-          "name": "아포테 튤립알엑스 피디알엔 파우더 클렌저",
-          "volume": "70g",
-          "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시",
-          "photoVisible": true
+          "id": "listed:e00dafe424f2823beb558972",
+          "name": "애즈이즈투비 pH 밸런싱 젤 클렌저",
+          "category": "cleanser",
+          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
         },
         {
-          "id": "listed:6ef5789c5047bd7b1072828a",
-          "name": "아크웰 리얼 아쿠아 진정 스킨 패드",
-          "volume": "170ml",
-          "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시"
+          "id": "listed:74c05d43c43cba9f5bba3b53",
+          "name": "애즈이즈투비 포레스트 릴렉싱 토너",
+          "category": "toner",
+          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
         },
         {
-          "id": "listed:250e0cfec0b4b79ebbff9266",
-          "name": "아타가 씨타샷 2000 일루미네이팅 미백세럼",
-          "volume": "15ml",
-          "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시"
+          "id": "listed:5dfac2976537f8dcf33f5df5",
+          "name": "애즈이즈투비 아하 퓨리파잉 토너",
+          "category": "toner",
+          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
         },
         {
-          "id": "listed:e1c227afa707817dff82cb86",
-          "name": "아토뮤 세비네스 카밍 크림",
-          "volume": "100ml",
-          "observed": "일치하는 검색 카드 및 내 루틴에 담기 버튼 표시"
+          "id": "listed:743e14a2f18db5dbce79ae08",
+          "name": "애즈이즈투비 로즈 인퓨전 크림",
+          "category": "moisturizer",
+          "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
         }
-      ],
-      "formulaDisplaySample": {
-        "id": "listed:42c3ecd18e299590047f2104",
-        "name": "아크네스 모이스처 플루이드",
-        "volume": "150ml",
-        "observed": "운영 검색 카드에 국내 전성분 확인됨과 루틴 추가 버튼 표시"
-      },
-      "remainingUiIds": [
-        "listed:cc81c5d1bb9a16d49a8d57a7",
-        "listed:96cefc47d9f5c76dcf8a5c8b",
-        "listed:20d86545965a410dfb57f35f",
-        "listed:129d4ae0714e7f1afaec0ada",
-        "listed:13b5df3b6330160dcab887f5",
-        "listed:c47ca2d3206422f9e8ec8235",
-        "listed:fdacd3514fb1114b52d36951",
-        "listed:b85ca7a938dbb562958a461b",
-        "listed:0ffa0e841aa4f0dc7d4310b7",
-        "listed:2d4c016c7548d25359e4b192",
-        "listed:aa3946266096244df3e1460b",
-        "listed:d5c9f38df60393e5e18fd70a",
-        "listed:a5d8d85ba0d18f9d7f8861e0",
-        "listed:19d8ba7c12285d5a6a7e97b1",
-        "listed:cf50c279188e5859fe6e2098",
-        "listed:d3c3cbe1a06c28ec9376b0ed",
-        "listed:947101b6cab3c01bbd8f4ba5",
-        "listed:58f73a592bfcb1ab852a5395",
-        "listed:550e659b7334a86d67aaa70d",
-        "listed:c797807ce4eeb8fa6db157be",
-        "listed:443c76e3bb38912458bf695f",
-        "listed:f7912b74e7f3f08356d69687",
-        "listed:be4d8c3855e159c1e28c9cde",
-        "listed:60d1d3a10d17056978f92c34"
       ],
       "allProductsVerified": false
     },
@@ -68504,151 +68528,69 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T11:55:05Z",
+    "checkedAt": "2026-12-13T18:57:53.028Z",
     "checkedBrands": [
-      "애경바세린",
-      "애즈이즈투비"
+      "앰플엔"
     ],
-    "recheckedBrands": [
-      "비오투름",
-      "미닉"
-    ],
+    "recheckedBrands": [],
     "newCandidates": [
+      "listed:299b33ca16e25b5ce19795a9",
+      "listed:bd9792273af89cb8a267bd25",
+      "listed:461e3f24c6aace7e913c7704"
+    ],
+    "newCandidateProductLines": 3,
+    "unverifiedDiscoveryHints": [],
+    "mainSearchRegistered": [
+      "listed:299b33ca16e25b5ce19795a9",
+      "listed:bd9792273af89cb8a267bd25",
+      "listed:461e3f24c6aace7e913c7704"
+    ],
+    "productionSearchVerified": [
       "listed:e00dafe424f2823beb558972",
       "listed:74c05d43c43cba9f5bba3b53",
       "listed:5dfac2976537f8dcf33f5df5",
       "listed:743e14a2f18db5dbce79ae08"
     ],
-    "newCandidateProductLines": 4,
-    "unverifiedDiscoveryHints": [
-      {
-        "brand": "애경 바세린",
-        "name": "바세린 딥클린 클렌징 오일",
-        "volume": "140ml",
-        "sourceProductId": "1060212",
-        "category": "cleanser",
-        "sourceUrl": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060212",
-        "discontinuedStatus": "unknown",
-        "verification": "discovery_only_direct_retailer_detail_unavailable",
-        "checkedAt": "2026-12-13T11:55:05Z"
-      },
-      {
-        "brand": "애경 바세린",
-        "name": "바세린 모이스처라이징 클렌징폼",
-        "volume": "180ml",
-        "sourceProductId": "1060213",
-        "category": "cleanser",
-        "sourceUrl": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060213",
-        "discontinuedStatus": "unknown",
-        "verification": "discovery_only_direct_retailer_detail_unavailable",
-        "checkedAt": "2026-12-13T11:55:05Z"
-      },
-      {
-        "brand": "애경 바세린",
-        "name": "바세린 딥클린 클렌징폼",
-        "volume": "180ml",
-        "sourceProductId": "1060214",
-        "category": "cleanser",
-        "sourceUrl": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060214",
-        "discontinuedStatus": "unknown",
-        "verification": "discovery_only_direct_retailer_detail_unavailable",
-        "checkedAt": "2026-12-13T11:55:05Z"
-      }
-    ],
-    "mainSearchRegistered": [],
-    "productionSearchVerified": [
-      "listed:493176fa2169e8d62a9743ca",
-      "listed:6ef5789c5047bd7b1072828a",
-      "listed:250e0cfec0b4b79ebbff9266",
-      "listed:e1c227afa707817dff82cb86"
-    ],
-    "nextBrandKey": "앰플엔",
-    "blockedSources": [
-      "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060212",
-      "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060213",
-      "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060214"
-    ],
+    "nextBrandKey": "야다",
+    "blockedSources": [],
     "unconfirmedSources": [
-      "애경 바세린 제조사 전수 목록",
-      "애즈이즈투비 이전 공식몰 카테고리 및 국내 유통처 전수",
-      "비오투름 독립 국내 판매처",
-      "미닉 30mL 정규 단품"
+      "앰플엔 공식 전체상품 및 세럼·앰플·크림 카테고리의 실제 마지막 페이지",
+      "앰플엔 센텔 계열 공식 카테고리",
+      "앰플엔 독립 국내 판매처 브랜드관"
     ],
     "cumulativeProgress": {
-      "checked": 288,
+      "checked": 289,
       "queue": 475,
-      "percent": 60.6,
+      "percent": 60.8,
       "fullyCovered": 16
     },
-    "latestObservedMain": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+    "latestObservedMain": "bac0221df77472e6fd13c2b242861e0f140e1a41",
     "searchPrs": [
       {
-        "pr": 900,
-        "head": "fd8360e59358596fef517ba1c091ac1fca8ab59b",
-        "status": "open_ci_pending",
+        "pr": 911,
+        "head": "0823040ff1ef595e4c7baf7f0c81aef6e32118d6",
+        "status": "merged_full_ci_success_awaiting_production",
         "lookupIds": [
-          "listed:e00dafe424f2823beb558972",
-          "listed:74c05d43c43cba9f5bba3b53",
-          "listed:5dfac2976537f8dcf33f5df5",
-          "listed:743e14a2f18db5dbce79ae08"
+          "listed:299b33ca16e25b5ce19795a9",
+          "listed:bd9792273af89cb8a267bd25",
+          "listed:461e3f24c6aace7e913c7704"
         ],
-        "workflowRuns": [
-          {
-            "id": 49106524328,
-            "name": "Product and app regression checks",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 49106524290,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49106524306,
-            "name": "Qualification evidence dry run",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 49106524287,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "validationRecovery": {
-          "failedHead": "63ebd633bb3425f020590f93275b7c01d2bcf637",
-          "failedRuns": [
-            49106313302,
-            49106313356,
-            49106313472
-          ],
-          "reason": "미병합 신규 ID 네 건이 25자리로 입력되어 전체 카탈로그 검증에서 거부됐다. URL SHA-256 24자리 접두사로 수정했다.",
-          "draftIdCorrections": {
-            "listed:e00dafe424f2823beb558972f": "listed:e00dafe424f2823beb558972",
-            "listed:74c05d43c43cba9f5bba3b53e": "listed:74c05d43c43cba9f5bba3b53",
-            "listed:5dfac2976537f8dcf33f5df59": "listed:5dfac2976537f8dcf33f5df5",
-            "listed:743e14a2f18db5dbce79ae08a": "listed:743e14a2f18db5dbce79ae08"
-          }
-        }
+        "mergeCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41"
       }
     ],
     "publication": {
       "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-13T11:49:36.675Z",
-      "createdAt": "2026-12-13T11:49:36.675Z",
-      "checkedAt": "2026-12-13T11:55:05Z",
-      "sha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
-      "deploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12",
-      "slotStartedAt": "2026-12-13T07:15:00.000Z",
+      "requestedAt": "2026-12-13T18:43:19.794Z",
+      "createdAt": "2026-12-13T18:43:19.794Z",
+      "checkedAt": "2026-12-13T18:57:53.028Z",
+      "sha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+      "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+      "slotStartedAt": "2026-12-13T13:15:00.000Z",
       "target": "production",
       "deploymentCreated": true,
-      "previousReadySha": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+      "previousReadySha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
       "alias": "dearsince.vercel.app",
-      "mainWorkflowRunId": 49102152393,
-      "nextEligibleAt": "2026-12-13T17:49:36.675Z",
+      "nextEligibleAt": "2026-12-14T01:15:00.000Z",
       "productionSearchVerifiedThisRun": 4
     }
   },
