@@ -31,10 +31,9 @@ export function classifyCleanser(product) {
   const hits=RULES.filter(([,re])=>re.test(name)).map(([key])=>key);
   if(legacy==="excluded_balm"||hits.includes("excluded_balm"))return {subCategory:"excluded_balm",classificationBasis:"scope_exclusion"};
   const transition=hits.filter(x=>["gel_to_foam","oil_to_foam","pack_to_foam"].includes(x));
-  if(transition.length===1)return {subCategory:transition[0],classificationBasis:"name_candidate"};
   if(transition.length>1)return {subCategory:"unknown",classificationBasis:"conflict"};
   const unique=hits.filter(x=>!(hits.includes("bubble")&&x==="foam")&&!(hits.includes("powder")&&x==="foam")&&!(hits.includes("syndet_bar")&&x==="soap_bar"));
-  if(unique.length>1||(legacy&&unique.length===1&&legacy!==unique[0]))return {subCategory:"unknown",classificationBasis:"conflict"};
+  if(!transition.length&&(unique.length>1||(legacy&&unique.length===1&&legacy!==unique[0])))return {subCategory:"unknown",classificationBasis:"conflict"};
   // Official format is descriptive metadata, never a recommendation or safety gate.
   // Exact ID/alias + name + size + official page are all required; no name-only joins.
   const ids=[product.id,...(product.legacyLookupIds??[]),product.formulaLookupId,product.experienceLookupId].filter(Boolean);
@@ -47,6 +46,18 @@ export function classifyCleanser(product) {
      r.sourceType==='official_domestic_product_page'&&r.sourceUrl.startsWith('https://')&&product.listingUrl===r.sourceUrl)
   ));
   const formats=[...new Set(matches.map(r=>r.subCategory))];
+  // A transition name used to return early, bypassing exact official evidence entirely.
+  // Keep previous candidate behavior when evidence is absent; reject incompatible reviewed formats.
+  if(transition.length===1){
+    const subtype=transition[0];
+    if(formats.length>1||(formats.length===1&&formats[0]!==subtype))return {subCategory:"unknown",classificationBasis:"conflict"};
+    if(formats.length===1){
+      const compatibleLegacy=legacy===undefined||legacy===subtype||legacy===subtype.split("_to_")[0]||legacy==="foam";
+      if(!compatibleLegacy)return {subCategory:"unknown",classificationBasis:"conflict"};
+      return {subCategory:subtype,classificationBasis:"official_format_reviewed"};
+    }
+    return {subCategory:subtype,classificationBasis:"name_candidate"};
+  }
   if(formats.length===1&&(!legacy||legacy===formats[0])&&(!unique.length||unique[0]===formats[0]))return {subCategory:formats[0],classificationBasis:"official_format_reviewed"};
   if(formats.length>1||(formats.length===1&&((legacy&&legacy!==formats[0])||(unique.length&&unique[0]!==formats[0]))))return {subCategory:"unknown",classificationBasis:"conflict"};
   if(legacy)return {subCategory:legacy,classificationBasis:"legacy_category"};

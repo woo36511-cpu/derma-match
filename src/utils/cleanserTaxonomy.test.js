@@ -68,3 +68,16 @@ test('four exact domestic tteoksop records only affect descriptive classificatio
     expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
   }
 });
+
+
+test('reviewed transition format reaches the exact official identity gate',()=>{
+  const r=officialFormats['listed:c2bb5076259a77f5b5de3386'];
+  const p={id:r.id,name:r.name,volume:r.volume,listingUrl:r.sourceUrl,category:'cleanser'};
+  expect(classifyCleanser(p)).toEqual({subCategory:'pack_to_foam',classificationBasis:'official_format_reviewed'});
+  for(const invalid of [{id:'listed:unrelated'},{volume:'150g'},{listingUrl:'https://example.com/retailer'},{officialUrl:'https://example.com/other'}]){
+    expect(classifyCleanser({...p,...invalid})).toEqual({subCategory:'pack_to_foam',classificationBasis:'name_candidate'});
+  }
+  expect(classifyCleanser({...p,category:'cleansing_oil'}).classificationBasis).toBe('conflict');
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+  expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
+});
