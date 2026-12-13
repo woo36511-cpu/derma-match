@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T07:31:08.243Z",
-  "baseCommit": "cb3bef00275f08891ade235f90152fd7d83d0d75",
+  "updatedAt": "2026-12-13T07:34:55.500Z",
+  "baseCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
   "queue": [
     {
       "key": "비오투름",
@@ -66073,7 +66073,7 @@
           "stockStatus": "official_detail_sold_out",
           "discontinuedStatus": "not_confirmed",
           "imageStatus": "official_product_image_confirmed",
-          "status": "pr_full_ci_in_progress",
+          "status": "merged_full_ci_success_awaiting_production",
           "pr": 893,
           "prHead": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
           "workflowRuns": [
@@ -66081,7 +66081,8 @@
             49081356456,
             49081356471,
             49081356473
-          ]
+          ],
+          "mergeCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1"
         }
       ],
       "existingLookupIds": [
@@ -66132,11 +66133,11 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-13T07:31:08.243Z",
+    "checkedAt": "2026-12-13T07:34:55.500Z",
     "latestPendingProductionGate": {
-      "status": "minimum_six_hours_not_elapsed_pr_ci_in_progress",
-      "checkedAt": "2026-12-13T07:31:08.243Z",
-      "latestMain": "cb3bef00275f08891ade235f90152fd7d83d0d75",
+      "status": "minimum_six_hours_not_elapsed_awaiting_production",
+      "checkedAt": "2026-12-13T07:34:55.500Z",
+      "latestMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_found_for_exact_sha",
       "mainWorkflowConclusion": null,
@@ -66248,13 +66249,13 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "cb3bef00275f08891ade235f90152fd7d83d0d75",
-    "newlyMerged": 10,
+    "mainCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
+    "newlyMerged": 1,
     "productionVerified": 0,
     "deploymentStatus": "minimum_six_hours_not_elapsed_main_ci_in_progress",
     "newPr": 893,
     "newPrHead": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
-    "newPrStatus": "full_ci_in_progress",
+    "newPrStatus": "merged_full_ci_success_awaiting_production",
     "newlySubmitted": [
       "listed:2d4c016c7548d25359e4b192"
     ],
@@ -67617,7 +67618,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T07:31:08.243Z",
+    "checkedAt": "2026-12-13T07:34:55.500Z",
     "checkedBrands": [
       "아페리레"
     ],
@@ -67626,7 +67627,9 @@
       "listed:2d4c016c7548d25359e4b192"
     ],
     "newCandidateProductLines": 1,
-    "mainSearchRegistered": [],
+    "mainSearchRegistered": [
+      "listed:2d4c016c7548d25359e4b192"
+    ],
     "productionSearchVerified": [],
     "nextBrandKey": "아포테",
     "blockedSources": [],
@@ -67637,15 +67640,16 @@
       "percent": 59.79,
       "fullyCovered": 14
     },
-    "latestObservedMain": "cb3bef00275f08891ade235f90152fd7d83d0d75",
+    "latestObservedMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
     "searchPrs": [
       {
         "pr": 893,
         "head": "f41a6f84271c1e26b0978d5131fc5e1d0abd6cec",
+        "mainCommit": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
         "lookupIds": [
           "listed:2d4c016c7548d25359e4b192"
         ],
-        "status": "full_ci_in_progress",
+        "status": "merged_full_ci_success_awaiting_production",
         "workflowRuns": [
           49081356448,
           49081356456,
@@ -67655,9 +67659,9 @@
       }
     ],
     "publication": {
-      "status": "minimum_six_hours_not_elapsed_pr_ci_in_progress",
-      "checkedAt": "2026-12-13T07:31:08.243Z",
-      "latestMain": "cb3bef00275f08891ade235f90152fd7d83d0d75",
+      "status": "minimum_six_hours_not_elapsed_awaiting_production",
+      "checkedAt": "2026-12-13T07:34:55.500Z",
+      "latestMain": "d7c3f834358d32dd813b8edf8cfcaec978da40d1",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_found_for_exact_sha",
       "mainWorkflowConclusion": null,
