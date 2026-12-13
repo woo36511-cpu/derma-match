@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T03:50:18.446Z",
-  "baseCommit": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
+  "updatedAt": "2026-12-13T05:15:16.905Z",
+  "baseCommit": "f3065d7301a009633893581f3936633ac031f13a",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아토뮤",
+  "nextBrandKey": "아페리레",
   "counts": {
     "queue": 475,
-    "brandsChecked": 282,
-    "brandsFullyCovered": 12,
-    "newCandidates": 95,
-    "pendingPublication": 85
+    "brandsChecked": 283,
+    "brandsFullyCovered": 13,
+    "newCandidates": 104,
+    "pendingPublication": 94
   },
   "brands": {
     "스콧해미쉬": {
@@ -65629,7 +65629,7 @@
         "ATAGA"
       ],
       "status": "partial",
-      "checkedAt": "2026-12-13T03:50:18.446Z",
+      "checkedAt": "2026-12-13T05:15:16.905Z",
       "sources": [
         {
           "scope": "공식 SHOP 및 모든제품·베스트·신제품",
@@ -65680,9 +65680,11 @@
           "stockStatus": "official_detail_current_stock_unconfirmed",
           "discontinuedStatus": "not_confirmed",
           "imageStatus": "official_product_image_confirmed",
-          "status": "pr_open_ci_pending",
+          "status": "merged_main_pending_production",
           "pr": 885,
-          "prHead": "137b7ebb990f0d33c4035e4b7b59be0cdd8767bc"
+          "prHead": "137b7ebb990f0d33c4035e4b7b59be0cdd8767bc",
+          "mergeCommit": "72e82778ee115b7800ccea76ed4853b11aee8144",
+          "mainWorkflowRunId": 49067880631
         }
       ],
       "existingLookupIds": [
@@ -65702,73 +65704,321 @@
         "공개 사이트맵 본문",
         "올리브영 브랜드관 마지막 페이지"
       ],
-      "nextAction": "PR #885 필수 검사 확인. 다음 대기열은 아토뮤."
+      "nextAction": "main 병합 완료. 운영 배포 가능 시각 이후 검색 화면 확인 대기."
+    },
+    "아토뮤": {
+      "brand": "아토뮤",
+      "aliases": [
+        "아토뮤",
+        "ATOMU"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-13T05:15:16.905Z",
+      "sources": [
+        {
+          "scope": "공식 전제품 목록",
+          "url": "https://www.atomu.co.kr/category/%EC%A0%9C%ED%92%88%EA%B5%AC%EB%A7%A4/44/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "공식 목록 18개를 마지막 페이지까지 확인. 세트·샴푸·두피·유아 범위는 제외."
+        },
+        {
+          "scope": "공식 전제품 MAP",
+          "url": "https://atomu.co.kr/atomu/allprd.html",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 클렌저",
+          "url": "https://m.atomu.co.kr/category/%ED%81%B4%EB%A0%8C%EC%A0%80/72/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "비누와 기존 아크리스 폼클렌저 확인. 샴푸·세트 제외."
+        },
+        {
+          "scope": "공식 에센스",
+          "url": "https://m.atomu.co.kr/product/list.html?cate_no=53",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 보습제",
+          "url": "https://www.atomu.co.kr/category/%EB%B3%B4%EC%8A%B5%EC%A0%9C/65/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저 1페이지 마지막까지 확인. 기존 아크리스 폼클렌저를 유지하고 비누 100g을 신규 등록.",
+        "toner": "공식 전제품·유형별 목록에 현행 토너 없음. 구형 워터밤 토너는 현행 국내 판매 확인 불가로 신규 등록하지 않음.",
+        "serum": "공식 에센스 목록 마지막 페이지 확인. 세비네스 에센스·아크리스 세럼·에센스 오리지널·에센스 B 신규 등록.",
+        "moisturizer": "공식 보습제 및 전제품 목록 마지막 페이지 확인. 세비네스 크림·젤로션·로션17·크림17 신규 등록."
+      },
+      "candidates": [
+        {
+          "id": "listed:e1c227afa707817dff82cb86",
+          "name": "아토뮤 세비네스 카밍 크림",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "162",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=162",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/6822c3b91469f146878b38c75f02554b.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=162",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:96cefc47d9f5c76dcf8a5c8b",
+          "name": "아토뮤 세비네스 카밍 젤로션",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "164",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=164",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/8ee3187ad8aa39c94a867bcc70b20c35.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=164",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:20d86545965a410dfb57f35f",
+          "name": "아토뮤 세비네스 카밍 에센스",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "serum",
+          "volume": "120ml",
+          "sourceProductId": "161",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=161",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/e705f575d1b252c8d0888a390b561009.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=161",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:129d4ae0714e7f1afaec0ada",
+          "name": "아토뮤 아크리스 세럼",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "148",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=148",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/a55975fd7a0e4b1c8f4683b5e044da41.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=148",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:13b5df3b6330160dcab887f5",
+          "name": "아토뮤 에센스 오리지널",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "serum",
+          "volume": "20ml / 50ml",
+          "sourceProductId": "108",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=108",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/ca2bc77f16c31e722f9b2080745ec1c6.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=108",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:c47ca2d3206422f9e8ec8235",
+          "name": "아토뮤 에센스 B",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "serum",
+          "volume": "20ml / 50ml",
+          "sourceProductId": "92",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=92",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/baf7f39c872e645f202c71002bc5f48d.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=92",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:fdacd3514fb1114b52d36951",
+          "name": "아토뮤 로션17",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "126",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=126",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/2ff634438a8c3678d5ad8c0f94f2b6ea.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=126",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:b85ca7a938dbb562958a461b",
+          "name": "아토뮤 크림17",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "95",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=95",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/9b38be9ab18fdd17264d01ad47c27e9a.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=95",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        },
+        {
+          "id": "listed:0ffa0e841aa4f0dc7d4310b7",
+          "name": "아토뮤 비누",
+          "brand": "아토뮤",
+          "brandAlias": "ATOMU",
+          "category": "cleanser",
+          "volume": "100g",
+          "sourceProductId": "49",
+          "listingUrl": "https://m.atomu.co.kr/product/detail.html?product_no=49",
+          "image": "https://m.atomu.co.kr/web/product/big/202612/5e129a79c72b7b039403c2eb5ae5b919.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://m.atomu.co.kr/product/detail.html?product_no=49",
+          "checkedAt": "2026-12-13T05:15:16.905Z",
+          "stockStatus": "official_detail_current",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_product_image_confirmed",
+          "status": "main_merged_ci_in_progress_awaiting_production",
+          "pr": 886,
+          "prHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+          "mergeCommit": "f3065d7301a009633893581f3936633ac031f13a"
+        }
+      ],
+      "existingLookupIds": [
+        "listed:ac38035a9b524fe5b8305623"
+      ],
+      "excluded": [
+        {
+          "name": "아토뮤 아크리스 폼클렌저",
+          "reason": "existing_same_sku"
+        },
+        {
+          "name": "세비네스 카밍 세트·아크리스 세트·비누세트",
+          "reason": "set_same_full_size_products"
+        },
+        {
+          "name": "아토뮤 블랙 숯 샴푸 및 두피·유아 제품",
+          "reason": "out_of_scope"
+        }
+      ],
+      "unconfirmed": [
+        "구형 워터밤 토너의 현행 국내 판매·단종 상태"
+      ],
+      "nextAction": "다음 대기열 아페리레. 운영 배포 가능 시각 이후 ATAGA·ATOMU 대표 검색 확인."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-13T03:50:18.446Z",
+    "checkedAt": "2026-12-13T05:15:16.905Z",
     "latestPendingProductionGate": {
-      "status": "deployed_validated_main_slot_used",
-      "checkedAt": "2026-12-13T03:50:18.446Z",
-      "latestMain": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
-      "latestValidatedMain": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
-      "mainWorkflowRunId": 49057654971,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "status": "minimum_six_hours_not_elapsed_main_ci_in_progress",
+      "checkedAt": "2026-12-13T05:15:16.905Z",
+      "latestMain": "f3065d7301a009633893581f3936633ac031f13a",
+      "mainWorkflowRunId": 49070636107,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
       "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
       "latestRequestCreatedAt": "2026-12-13T03:47:05.723Z",
-      "slotStartedAt": "2026-12-13T01:15:00.000Z",
       "nextEligibleAt": "2026-12-13T09:47:05.723Z",
-      "requestCreatedThisRound": true,
+      "requestCreatedThisRound": false,
       "pendingSearchLookupIds": [
         "listed:6ef5789c5047bd7b1072828a",
-        "listed:cc81c5d1bb9a16d49a8d57a7"
-      ],
-      "productionSearchLookupIdsAwaitingUi": [
-        "listed:b22ef458bf47cd640cd2821a",
-        "listed:8cb8513d372d97fe048a4d99",
-        "listed:a09e67190652c8efab5833b7",
-        "listed:6d8a525fed0968f759a04ed3",
-        "listed:f2fc8c97cd861259235d4aeb",
-        "listed:879293810ccbb3dae7089bd4",
-        "listed:35fcfc0b62cb8e65cbabddb5",
-        "listed:5946e5fedf8fa323239d16e0",
-        "listed:3b162a0dd23d83ad0653cc58",
-        "listed:3daad8e9da7b1ce47d5e1026",
-        "listed:57c16a59f0e66b3ebbe216ea",
-        "listed:364d4e1ad9606e5679b09863",
-        "listed:67207bae3c7f4e5886ceb4a8",
-        "listed:93d32d80495cd89cb04f4005",
-        "listed:a0d1cc5c980a352c5af5c344",
-        "listed:770acc5977d3969eab1f6e7c",
-        "listed:0af2e3444eb77e1d84bbb561",
-        "listed:92244015fb963d7d7e9675d5",
-        "listed:3c4af0020adc10f5f2747b7f",
-        "listed:07822f866ecd9eefaba8dfb6",
-        "listed:ecb51e4ffc26504c64fb0b8d",
-        "listed:1d3c23a38861c3767aa97fa2",
-        "listed:e01d85994a14a6006c5b7496",
-        "listed:bd9f7ed77d92959182ad41e3",
-        "listed:d46ef7a644b5daeba85056c9",
-        "listed:e8a797f2a269db78c770e1e3",
-        "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1",
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4",
-        "listed:279e4e9e61333c0ab741f6e3",
-        "listed:9cb2446bfe2bd8c746918b6e",
-        "listed:c69f8d66a14df62e62b2188f",
-        "listed:ffff767d128ba05b9b8c45c3",
-        "listed:c0a87efbace0831b3efe5b35",
-        "listed:6e2c436dd0f866431ac3ad33",
-        "listed:d170f9c93e95135109d70df9",
-        "listed:42c3ecd18e299590047f2104"
+        "listed:cc81c5d1bb9a16d49a8d57a7",
+        "listed:250e0cfec0b4b79ebbff9266",
+        "listed:e1c227afa707817dff82cb86",
+        "listed:96cefc47d9f5c76dcf8a5c8b",
+        "listed:20d86545965a410dfb57f35f",
+        "listed:129d4ae0714e7f1afaec0ada",
+        "listed:13b5df3b6330160dcab887f5",
+        "listed:c47ca2d3206422f9e8ec8235",
+        "listed:fdacd3514fb1114b52d36951",
+        "listed:b85ca7a938dbb562958a461b",
+        "listed:0ffa0e841aa4f0dc7d4310b7"
       ]
     },
     "latestBrandCycleDeployment": {
@@ -65858,15 +66108,23 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
-    "newlyMerged": 2,
-    "productionVerified": 2,
-    "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 885,
-    "newPrHead": "137b7ebb990f0d33c4035e4b7b59be0cdd8767bc",
-    "newPrStatus": "open_ci_pending",
+    "mainCommit": "f3065d7301a009633893581f3936633ac031f13a",
+    "newlyMerged": 10,
+    "productionVerified": 0,
+    "deploymentStatus": "minimum_six_hours_not_elapsed_main_ci_in_progress",
+    "newPr": 886,
+    "newPrHead": "eb082adc85331677b4e00344275802d2e5d6c79a",
+    "newPrStatus": "merged_main_ci_in_progress_awaiting_production",
     "newlySubmitted": [
-      "listed:250e0cfec0b4b79ebbff9266"
+      "listed:e1c227afa707817dff82cb86",
+      "listed:96cefc47d9f5c76dcf8a5c8b",
+      "listed:20d86545965a410dfb57f35f",
+      "listed:129d4ae0714e7f1afaec0ada",
+      "listed:13b5df3b6330160dcab887f5",
+      "listed:c47ca2d3206422f9e8ec8235",
+      "listed:fdacd3514fb1114b52d36951",
+      "listed:b85ca7a938dbb562958a461b",
+      "listed:0ffa0e841aa4f0dc7d4310b7"
     ],
     "latestReadyProductionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
     "latestReadyProductionAt": "2026-12-13T03:50:18.446Z",
@@ -65894,7 +66152,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 34,
+    "nextProductionPending": 44,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -65942,7 +66200,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
     "aliasCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
-    "aliasCheckedAt": "2026-12-13T03:50:18.446Z",
+    "aliasCheckedAt": "2026-12-13T05:15:16.905Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -66571,7 +66829,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 48635653554,
-    "newPrMergeCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+    "newPrMergeCommit": "f3065d7301a009633893581f3936633ac031f13a",
     "latestObservedProductionRequest": {
       "status": "READY",
       "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -66686,17 +66944,12 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": [
-      "listed:0787076504f7fb0b82f36d93",
-      "listed:4d52e336ab3fe623c98a9d4f",
-      "listed:05b42660e50eea108a2b61c7",
-      "listed:ef30bf3596567d1f5c2109cf"
-    ],
+    "currentRoundProductionSearchVerified": [],
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "minimum_six_hours_since_last_production_request_and_pr_main_ci_in_progress",
+    "pendingReason": "minimum_six_hours_since_last_production_request_and_latest_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 49024064645,
+    "mainWorkflowRunId": 49070636107,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
@@ -66727,7 +66980,16 @@
       739
     ],
     "mainSearchRegisteredThisRun": [
-      "listed:279e4e9e61333c0ab741f6e3"
+      "listed:250e0cfec0b4b79ebbff9266",
+      "listed:e1c227afa707817dff82cb86",
+      "listed:96cefc47d9f5c76dcf8a5c8b",
+      "listed:20d86545965a410dfb57f35f",
+      "listed:129d4ae0714e7f1afaec0ada",
+      "listed:13b5df3b6330160dcab887f5",
+      "listed:c47ca2d3206422f9e8ec8235",
+      "listed:fdacd3514fb1114b52d36951",
+      "listed:b85ca7a938dbb562958a461b",
+      "listed:0ffa0e841aa4f0dc7d4310b7"
     ],
     "latestProductionComparison": {
       "checkedAt": "2026-12-08T04:47:38.719Z",
@@ -67223,123 +67485,109 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T03:50:18.446Z",
+    "checkedAt": "2026-12-13T05:15:16.905Z",
     "checkedBrands": [
-      "아타가"
+      "아토뮤"
     ],
     "recheckedBrands": [],
     "newCandidates": [
-      "listed:250e0cfec0b4b79ebbff9266"
+      "listed:e1c227afa707817dff82cb86",
+      "listed:96cefc47d9f5c76dcf8a5c8b",
+      "listed:20d86545965a410dfb57f35f",
+      "listed:129d4ae0714e7f1afaec0ada",
+      "listed:13b5df3b6330160dcab887f5",
+      "listed:c47ca2d3206422f9e8ec8235",
+      "listed:fdacd3514fb1114b52d36951",
+      "listed:b85ca7a938dbb562958a461b",
+      "listed:0ffa0e841aa4f0dc7d4310b7"
     ],
-    "newCandidateProductLines": 1,
+    "newCandidateProductLines": 9,
     "mainSearchRegistered": [
-      "listed:6ef5789c5047bd7b1072828a",
-      "listed:cc81c5d1bb9a16d49a8d57a7"
+      "listed:250e0cfec0b4b79ebbff9266",
+      "listed:e1c227afa707817dff82cb86",
+      "listed:96cefc47d9f5c76dcf8a5c8b",
+      "listed:20d86545965a410dfb57f35f",
+      "listed:129d4ae0714e7f1afaec0ada",
+      "listed:13b5df3b6330160dcab887f5",
+      "listed:c47ca2d3206422f9e8ec8235",
+      "listed:fdacd3514fb1114b52d36951",
+      "listed:b85ca7a938dbb562958a461b",
+      "listed:0ffa0e841aa4f0dc7d4310b7"
     ],
-    "productionSearchVerified": [
-      "listed:ac852b50752bf74dc56373a8"
-    ],
-    "nextBrandKey": "아토뮤",
+    "productionSearchVerified": [],
+    "nextBrandKey": "아페리레",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공개 사이트맵 본문",
-      "올리브영 브랜드관 마지막 페이지"
+      "구형 워터밤 토너의 현행 국내 판매·단종 상태"
     ],
     "cumulativeProgress": {
-      "checked": 282,
+      "checked": 283,
       "queue": 475,
-      "percent": 59.37,
-      "fullyCovered": 12
+      "percent": 59.58,
+      "fullyCovered": 13
     },
-    "latestObservedMain": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
+    "latestObservedMain": "f3065d7301a009633893581f3936633ac031f13a",
     "searchPrs": [
-      {
-        "pr": 884,
-        "head": "73f762aafa8ad417252388941c6b862cd00c37db",
-        "mainCommit": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
-        "lookupIds": [
-          "listed:6ef5789c5047bd7b1072828a",
-          "listed:cc81c5d1bb9a16d49a8d57a7"
-        ],
-        "status": "merged_awaiting_production",
-        "workflowRuns": [
-          49058027474,
-          49058027502,
-          49058027483,
-          49058027482
-        ]
-      },
       {
         "pr": 885,
         "head": "137b7ebb990f0d33c4035e4b7b59be0cdd8767bc",
+        "mainCommit": "72e82778ee115b7800ccea76ed4853b11aee8144",
         "lookupIds": [
           "listed:250e0cfec0b4b79ebbff9266"
         ],
-        "status": "open_ci_pending"
+        "status": "merged_awaiting_production",
+        "mainWorkflowRunId": 49067880631
+      },
+      {
+        "pr": 886,
+        "head": "eb082adc85331677b4e00344275802d2e5d6c79a",
+        "mainCommit": "f3065d7301a009633893581f3936633ac031f13a",
+        "lookupIds": [
+          "listed:e1c227afa707817dff82cb86",
+          "listed:96cefc47d9f5c76dcf8a5c8b",
+          "listed:20d86545965a410dfb57f35f",
+          "listed:129d4ae0714e7f1afaec0ada",
+          "listed:13b5df3b6330160dcab887f5",
+          "listed:c47ca2d3206422f9e8ec8235",
+          "listed:fdacd3514fb1114b52d36951",
+          "listed:b85ca7a938dbb562958a461b",
+          "listed:0ffa0e841aa4f0dc7d4310b7"
+        ],
+        "status": "merged_main_ci_in_progress_awaiting_production",
+        "prWorkflowRuns": [
+          49068173537,
+          49068173472,
+          49068173561,
+          49068173487
+        ],
+        "mainWorkflowRunId": 49070636107
       }
     ],
     "publication": {
-      "status": "deployed_validated_main_slot_used",
-      "checkedAt": "2026-12-13T03:50:18.446Z",
-      "latestMain": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
-      "latestValidatedMain": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
-      "mainWorkflowRunId": 49057654971,
-      "mainWorkflowStatus": "completed",
-      "mainWorkflowConclusion": "success",
+      "status": "minimum_six_hours_not_elapsed_main_ci_in_progress",
+      "checkedAt": "2026-12-13T05:15:16.905Z",
+      "latestMain": "f3065d7301a009633893581f3936633ac031f13a",
+      "mainWorkflowRunId": 49070636107,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
       "productionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
       "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
       "latestRequestCreatedAt": "2026-12-13T03:47:05.723Z",
-      "slotStartedAt": "2026-12-13T01:15:00.000Z",
       "nextEligibleAt": "2026-12-13T09:47:05.723Z",
-      "requestCreatedThisRound": true,
+      "requestCreatedThisRound": false,
       "pendingSearchLookupIds": [
         "listed:6ef5789c5047bd7b1072828a",
-        "listed:cc81c5d1bb9a16d49a8d57a7"
-      ],
-      "productionSearchLookupIdsAwaitingUi": [
-        "listed:b22ef458bf47cd640cd2821a",
-        "listed:8cb8513d372d97fe048a4d99",
-        "listed:a09e67190652c8efab5833b7",
-        "listed:6d8a525fed0968f759a04ed3",
-        "listed:f2fc8c97cd861259235d4aeb",
-        "listed:879293810ccbb3dae7089bd4",
-        "listed:35fcfc0b62cb8e65cbabddb5",
-        "listed:5946e5fedf8fa323239d16e0",
-        "listed:3b162a0dd23d83ad0653cc58",
-        "listed:3daad8e9da7b1ce47d5e1026",
-        "listed:57c16a59f0e66b3ebbe216ea",
-        "listed:364d4e1ad9606e5679b09863",
-        "listed:67207bae3c7f4e5886ceb4a8",
-        "listed:93d32d80495cd89cb04f4005",
-        "listed:a0d1cc5c980a352c5af5c344",
-        "listed:770acc5977d3969eab1f6e7c",
-        "listed:0af2e3444eb77e1d84bbb561",
-        "listed:92244015fb963d7d7e9675d5",
-        "listed:3c4af0020adc10f5f2747b7f",
-        "listed:07822f866ecd9eefaba8dfb6",
-        "listed:ecb51e4ffc26504c64fb0b8d",
-        "listed:1d3c23a38861c3767aa97fa2",
-        "listed:e01d85994a14a6006c5b7496",
-        "listed:bd9f7ed77d92959182ad41e3",
-        "listed:d46ef7a644b5daeba85056c9",
-        "listed:e8a797f2a269db78c770e1e3",
-        "listed:762e1433f6c555b97514ecfe",
-        "listed:19d959e29b58d6178ae167d1",
-        "listed:db7081701ab22d6eca8db8c5",
-        "listed:b4afdc5e19a85fa944e655a7",
-        "listed:dcdec319dc587b050b461a81",
-        "listed:f492f5029a4c458f6c4fc263",
-        "listed:002812925f7f8f7d63340baf",
-        "listed:9f4a7d13772ff1f1849b367a",
-        "listed:43c11e756525920d34d7a3d4",
-        "listed:279e4e9e61333c0ab741f6e3",
-        "listed:9cb2446bfe2bd8c746918b6e",
-        "listed:c69f8d66a14df62e62b2188f",
-        "listed:ffff767d128ba05b9b8c45c3",
-        "listed:c0a87efbace0831b3efe5b35",
-        "listed:6e2c436dd0f866431ac3ad33",
-        "listed:d170f9c93e95135109d70df9",
-        "listed:42c3ecd18e299590047f2104"
+        "listed:cc81c5d1bb9a16d49a8d57a7",
+        "listed:250e0cfec0b4b79ebbff9266",
+        "listed:e1c227afa707817dff82cb86",
+        "listed:96cefc47d9f5c76dcf8a5c8b",
+        "listed:20d86545965a410dfb57f35f",
+        "listed:129d4ae0714e7f1afaec0ada",
+        "listed:13b5df3b6330160dcab887f5",
+        "listed:c47ca2d3206422f9e8ec8235",
+        "listed:fdacd3514fb1114b52d36951",
+        "listed:b85ca7a938dbb562958a461b",
+        "listed:0ffa0e841aa4f0dc7d4310b7"
       ]
     }
   },
