@@ -15138,5 +15138,108 @@
       "Pilot 16: fourteen decoded review-only, one Roundlab 250ml hold, one Rataplan limited-edition hold; no exact pilot IDs in current official photo map. No verified hash re-download.",
       "Known restricted source records preserved. No product ID, recommendation, formula, schedule, deployment or main change."
     ]
+  },
+  "photoPublicationVerification20261213_14": {
+    "checkedAt": "2026-12-13",
+    "scope": "14 KST round; read-only collection and publication verification; no new binary collection or approval",
+    "collectionRun": 49066005596,
+    "checkpointCommit": "5c99d35d3777f885ff6e112c7dcba395ee488f83",
+    "checkpointBlob": "3f960eb775e0f66ce25e9b54af699e06865a110d",
+    "report": {
+      "effectiveRows": 8583,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 11,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "automaticCandidates": 379,
+      "technicalHold": 142,
+      "readyCount": 4,
+      "candidateCount": 422,
+      "reviewQueueCount": 418,
+      "approvedEvidenceCount": 67,
+      "sourceRestrictedAlternativeNeeded": 323,
+      "existingPhotoHealthy": 492,
+      "existingPhotoUnknown": 2469,
+      "checkpointIds": 3455,
+      "priorCheckpointIds": 3450,
+      "priorIdsLost": 0,
+      "mainPhotoMap": 516,
+      "publicationPerformed": false
+    },
+    "pilotSummary": {
+      "total": 16,
+      "rawMainRegistered": 16,
+      "visualReferenceOnly": 14,
+      "officialSourceNeeded": 1,
+      "skuVariantHold": 1,
+      "approvalEvidenceRecords": 7,
+      "mainPhotoMapEntries": 0,
+      "actualSearchPresenceAll16": "unverified individually; raw main is not effective export"
+    },
+    "publication": {
+      "run": 49070532579,
+      "status": "in_progress at last check",
+      "guard": "passed",
+      "immutablePhotoEvidenceSnapshot": "passed",
+      "combinedValidation": "in_progress",
+      "mainReadyIdsAbsent": [
+        "listed:68b555e939a60d7da46df494",
+        "listed:71a16856307b1d166dc1d5b1",
+        "listed:b135e67488e399b15899c03c",
+        "listed:f410be88f988977c3a674372"
+      ],
+      "productionDisplay": "unverified",
+      "separateDeploy": false,
+      "gitDeploymentEnabled": false
+    },
+    "records": {
+      "listed:fbe9d31016f9a5f0e76c6e03": {
+        "name": "러븀 슬로우에이징 슈퍼푸드 오일 세럼",
+        "volume": "30ml",
+        "officialSku": "268",
+        "sourcePage": "https://m.luvum.co.kr/product/%EC%8A%AC%EB%A1%9C%EC%9A%B0%EC%97%90%EC%9D%B4%EC%A7%95-%EC%8A%88%ED%8D%BC%ED%91%B8%EB%93%9C-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-30ml/268/category/1/display/22/?icid=MAIN.product_listmain_21",
+        "image": "https://www.luvum.co.kr/web/product/big/202609/2e348aa9fe6501aae72c6403306fdb1c.jpg",
+        "existingCheckpointSha256": "8ccbc8be7328f568e7f1890f3c82cdb4072a9607d44d2750341828046e8c7bed",
+        "metadataMatch": true,
+        "visualStatus": "direct web image reader unavailable; no bypass",
+        "rightsStatus": "unverified; terms page unavailable",
+        "nextAction": "Use existing decoded candidate and permitted visual rendering later; no duplicate automatic binary collection",
+        "publicationAllowed": false
+      },
+      "listed:fc423ac0ec6fa02ae1fd3a19": {
+        "name": "러븀 카밍 리페어 어린시카 스팟패드",
+        "volume": "60매",
+        "officialSku": "306",
+        "sourcePage": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EC%8A%A4%ED%8C%9F%ED%8C%A8%EB%93%9C-60%EB%A7%A4/306/category/286/display/1/",
+        "image": "https://www.luvum.co.kr/web/product/big/202510/0a8aebcf488c65cab833250d977accda.jpg",
+        "existingCheckpointSha256": "ea9a0e976cea7488fab7dcd7141531960d9b5b4739a72b2f98fbeb5ebaba5c8a",
+        "metadataMatch": true,
+        "visualStatus": "direct web image reader unavailable; no bypass",
+        "rightsStatus": "unverified; terms page unavailable",
+        "nextAction": "Verify jar vs refill version visually; preserve existing checkpoint, no duplicate binary collection",
+        "publicationAllowed": false
+      }
+    },
+    "sourceRestrictionRecheck": {
+      "brand": "브이티",
+      "priorEvidenceReused": true,
+      "terms": "https://www.vt-cosmetics.com/member/agreement.html",
+      "restriction": "Article 11(1)(6), 11(4), 13(2) restrict reproduction or external use without consent; desktop and mobile robots text unavailable through reader; no host authorization or image publication",
+      "ids": [
+        "listed:10be02daf5b129a074122",
+        "lookup:vt:1914"
+      ],
+      "newSourceCount": 0
+    },
+    "sourcePipelineFinding": "Discovery plan remains offline; 11 records include already reviewed restricted sources and one ready Fation alternative. VT official source has explicit restrictions. Do not automatically authorize these hosts. Prior catalog source reuse remains zero.",
+    "newVisualApprovals": 0,
+    "newImages": 0,
+    "newMetadataChecks": 2
   }
 }
