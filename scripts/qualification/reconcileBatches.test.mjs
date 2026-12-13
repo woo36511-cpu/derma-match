@@ -185,6 +185,10 @@ test('four explicitly reviewed APOTHE URL aliases keep actual provenance and saf
   const f=formulas[id],row=batch[id],hash=fingerprint(f),arg={id,formula:f,hash,row};
   assert.equal(row.formulaHash,hash);assert.ok(!evidenceById[id]);assert.ok(!approvals.some(x=>x.lookupId===id));
   assert.ok(alias.reviewedOfficialAliasRow(arg));
+  const missingObservation=structuredClone(row);delete missingObservation.observations;
+  assert.equal(alias.reviewedOfficialAliasRow({...arg,row:missingObservation}),false);
+  assert.equal(alias.reviewedOfficialAliasRow({...arg,formula:{...f,evidenceUrl:undefined}}),false);
+  assert.equal(alias.reviewedOfficialAliasRow({...arg,id:'lookup:legacy:1',row:{...missingObservation,lookupId:'lookup:legacy:1'}}),false);
   assert.ok(!alias.reviewedOfficialAliasRow({...arg,hash:'0'.repeat(64)}));
   const badProof=structuredClone(row);badProof.observations.formulaProofUrl='https://example.com/wrong.jpg';assert.ok(!alias.reviewedOfficialAliasRow({...arg,row:badProof}));
   const resolved=resolveBasicCareFacts({id,formula:f,hash,evidence:row,now:Date.parse('2026-12-14T08:00:00+09:00')});

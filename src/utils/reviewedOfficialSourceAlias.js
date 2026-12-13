@@ -21,9 +21,10 @@ function reviewedOfficialAlias({id,formula,hash,field,claim}={}){
  }catch{return false;}
 }
 function reviewedOfficialAliasRow({id,formula,hash,row}={}){
- const facts=Object.entries(row?.facts??{});
- return row?.lookupId===id&&row.formulaHash===hash&&row.observations?.sourceUrl!==formula?.sourceUrl&&
-   row.observations?.formulaProofUrl===formula?.evidenceUrl&&facts.length>0&&facts.every(([field,claim])=>
-     claim.sourceUrl===row.observations.sourceUrl&&reviewedOfficialAlias({id,formula,hash,field,claim}));
+ if(!id||!Object.hasOwn(records,id)||!formula?.evidenceUrl||!row?.observations?.sourceUrl||!row.observations.formulaProofUrl)return false;
+ const facts=Object.entries(row.facts??{});
+ return row.lookupId===id&&row.formulaHash===hash&&row.observations.sourceUrl!==formula.sourceUrl&&
+   row.observations.formulaProofUrl===formula.evidenceUrl&&facts.length>0&&facts.every(([field,claim])=>
+     claim?.sourceUrl===row.observations.sourceUrl&&reviewedOfficialAlias({id,formula,hash,field,claim}));
 }
 module.exports={reviewedOfficialAlias,reviewedOfficialAliasRow};
