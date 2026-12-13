@@ -25,6 +25,47 @@ function* descendants(node) {
   for (const child of node.childNodes ?? []) yield* descendants(child);
 }
 
+function irecipeCeraCreamFields(html, product, fields) {
+  if (product.id !== "listed:05b42660e50eea108a2b61c7" || product.brand !== "아이레시피" ||
+      product.category !== "moisturizer" || product.volume !== "50g" || product.sourceProductId !== "160" ||
+      product.officialUrl !== "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160") return fields;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, name) => node.attrs?.find(item => item.name === name)?.value;
+  const canonical = nodes.filter(node => node.nodeName === "meta" && attr(node, "property") === "og:url");
+  const url = attr(canonical[0] ?? {}, "content");
+  if (canonical.length !== 1 || !URL.canParse(url)) return fields;
+  const page = new URL(url);
+  if (page.origin !== "https://irecipe.com" || !/^\/product\/[^/]+\/160\/$/u.test(page.pathname)) return fields;
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const candidates = nodes.filter(node => node.nodeName === "div" && attr(node, "class")?.split(/\s+/u).includes("prd_dt_info"));
+  if (candidates.length !== 1) return fields;
+  const found = new Map();
+  for (const node of descendants(candidates[0])) {
+    const items = node.childNodes?.filter(child => child.nodeName === "li") ?? [];
+    if (node.nodeName === "ul" && items.length === 2 && attr(items[0], "class")?.split(/\s+/u).includes("prd_dt_info_title")) {
+      const label = text(items[0]).replace(/\s+/gu, "");
+      found.set(label, new Set([...(found.get(label) ?? []), text(items[1])]));
+    }
+    if (node.nodeName === "details" && normalize(text(node.childNodes.find(child => child.nodeName === "summary") ?? node)) === "전성분") {
+      const summaryList = node.childNodes.find(child => child.nodeName === "ul");
+      if (summaryList) found.set("전성분요약", new Set([...(found.get("전성분요약") ?? []), text(summaryList)]));
+    }
+  }
+  const exact = (key, value) => found.get(key)?.size === 1 && found.get(key).has(value);
+  if (!exact("제조국", "대한민국") || !exact("제품명", "아쿠아 피토플렉스 세라 크림") ||
+      !exact("용량또는중량", "50g") || !found.get("전성분")?.size) return fields;
+  const combined = new Map(fields);
+  const offerNames = fields.get("상품명");
+  if (offerNames?.size === 1 && offerNames.has("아쿠아 피토플렉스 세라 크림 50g+10g")) {
+    combined.delete("상품명"); // The statutory declaration explicitly identifies the 50 g component.
+  }
+  combined.set("제품명", new Set([...(fields.get("제품명") ?? []), product.name]));
+  combined.set("용량또는중량", new Set([...(fields.get("용량또는중량") ?? []), "50g"]));
+  combined.set("전성분", new Set([...(fields.get("전성분") ?? []), ...found.get("전성분"), ...(found.get("전성분요약") ?? [])]));
+  return combined;
+}
+
 // Arencia uses labeled divs rather than statutory table rows.
 function arenciaProductFields(html, product, identity, fields) {
   const sku = String(product.sourceProductId ?? "");
@@ -307,6 +348,7 @@ export function analyzeOfficialFormula(html, product) {
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = standardFields;
+  if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
   // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
   if (product.id === "listed:6360979ff31a485a3140337c" && product.brand === "아누아" &&
       product.category === "moisturizer" && product.volume === "150ml" &&
