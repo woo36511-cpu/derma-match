@@ -4,10 +4,10 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
 
 const cases = [
-  ['listed:e00dafe424f2823beb558972f', '애즈이즈투비 pH 밸런싱 젤 클렌저', 'cleanser', '142'],
-  ['listed:74c05d43c43cba9f5bba3b53e', '애즈이즈투비 포레스트 릴렉싱 토너', 'toner', '385'],
-  ['listed:5dfac2976537f8dcf33f5df59', '애즈이즈투비 아하 퓨리파잉 토너', 'toner', '89'],
-  ['listed:743e14a2f18db5dbce79ae08a', '애즈이즈투비 로즈 인퓨전 크림', 'moisturizer', '112'],
+  ['listed:e00dafe424f2823beb558972', '애즈이즈투비 pH 밸런싱 젤 클렌저', 'cleanser', '142'],
+  ['listed:74c05d43c43cba9f5bba3b53', '애즈이즈투비 포레스트 릴렉싱 토너', 'toner', '385'],
+  ['listed:5dfac2976537f8dcf33f5df5', '애즈이즈투비 아하 퓨리파잉 토너', 'toner', '89'],
+  ['listed:743e14a2f18db5dbce79ae08', '애즈이즈투비 로즈 인퓨전 크림', 'moisturizer', '112'],
 ];
 
 test.each(cases)('registers %s in search and preserves search-only routine access', (id, name, category, sourceProductId) => {
