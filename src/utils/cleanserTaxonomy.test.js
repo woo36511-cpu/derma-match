@@ -23,3 +23,14 @@ test('official format rows match exact catalog identity only',()=>{
   expect(classifyCleanser({...p,officialUrl:'https://example.com/product'}).classificationBasis).not.toBe('official_format_reviewed');
  }
 });
+
+// Record-only additions must exercise the cleanser audit and actual exact-identity classifier.
+test('SKIN1004 official foam records have no performance or approval effect',()=>{
+  for(const id of ['lookup:skin1004:272','lookup:skin1004:330']){
+    const r=officialFormats[id];
+    expect(r.subCategory).toBe('foam');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+    expect(classifyCleanser({id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'})).toEqual({subCategory:'foam',classificationBasis:'official_format_reviewed'});
+  }
+});
