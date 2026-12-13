@@ -1,9 +1,11 @@
 import officialFormats from '../data/cleanserOfficialFormats.json';
 import sameReviewedProductPage from './sameReviewedProductPage.js';
 // Orthogonal cleanser taxonomy. A product name is only a classification candidate, never efficacy evidence.
-export const CLEANSER_SUBTYPES = Object.freeze(["milk","cream","oil","foam","bubble","gel","gel_to_foam","oil_to_foam","pack_to_foam","water","liquid","powder","soap_bar","syndet_bar","scrub","wipe","other","unknown"]);
+export const CLEANSER_SUBTYPES = Object.freeze(["milk","cream","oil","foam","bubble","gel","gel_to_foam","oil_to_foam","pack_to_foam","water","liquid","powder","soap_bar","syndet_bar","scrub","wipe","tteoksop","other","unknown"]);
 const CATEGORIES = ["cleanser","cleansing_milk","cleansing_oil","gel_cleanser","bha_cleanser","enzyme_cleanser","cleansing_balm"];
 const RULES = [
+  // Manufacturer-marketed format only; does not establish solid soap chemistry or cleansing performance.
+  ["tteoksop", /떡\s*솝|떡\s*클렌저/iu],
   ["excluded_balm", /클렌징\s*밤|클렌저\s*밤|\bcleansing[\s-]*balm\b/iu],
   ["pack_to_foam", /팩\s*(?:투|to)\s*폼|\b(?:pack|mask)[\s-]*to[\s-]*foam\b/iu],
   ["gel_to_foam", /젤\s*(?:투|to)\s*폼|\bgel[\s-]*to[\s-]*foam\b/iu],
