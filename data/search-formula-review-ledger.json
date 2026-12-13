@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T05:25:44Z",
+  "updatedAt": "2026-12-13T05:28:18Z",
   "catalogCommit": "8cbb422e88ecb0e96869140d66c4cd9961bd03be",
   "previousVerifiedFormulaRecords": 436,
   "lastCheckedLookupId": "listed:9cb2446bfe2bd8c746918b6e",
@@ -31652,7 +31652,7 @@
       "checkedAt": "2026-12-13T05:25:44Z",
       "catalogCommit": "8cbb422e88ecb0e96869140d66c4cd9961bd03be",
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "awaiting_small_formula_pr",
+      "publication": "pr_open_ci_pending",
       "version": "아이오페 국내 공식 SKU 52, 자체상품코드 111132298, 150mL",
       "ingredients": [
         "세틸에틸헥사노에이트",
@@ -31684,7 +31684,14 @@
         "https://www.iope.com/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%BB%A8%EB%94%94%EC%85%94%EB%8B%9D-%EC%98%A4%EC%9D%BC%EC%9D%B8%EC%A0%A4/52/category/25/display/1/",
         "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111130001450&onlineProdSn=60925"
       ],
-      "nextAction": "기존 listed ID와 판매 링크를 유지해 정확한 검수 스키마와 게시 재현 검증."
+      "nextAction": "최신 head의 전체 CI와 읽기 전용 실제 게시 재현 결과를 확인한 뒤 승인 범위 내 병합.",
+      "pr": 889,
+      "prHead": "e2aa35947b1ce2a6112d9a6c6c595f79b7dae4f3",
+      "actualDisclosureParserReplay": {
+        "ingredientsInSourceOrder": 23,
+        "lookupId": "listed:9cb2446bfe2bd8c746918b6e",
+        "checkedAt": "2026-12-13T05:28:18Z"
+      }
     }
   ],
   "counts": {
@@ -31739,6 +31746,15 @@
     "brandHandoffComparison": {
       "alreadyRepresented": 9,
       "awaitingSearchRegistration": 6
+    },
+    "pendingFormulaPr": {
+      "pr": 889,
+      "head": "e2aa35947b1ce2a6112d9a6c6c595f79b7dae4f3",
+      "lookupIds": [
+        "listed:9cb2446bfe2bd8c746918b6e"
+      ],
+      "localOfficialReviewBridgePublisherTests": 49,
+      "status": "pr_open_ci_pending"
     }
   },
   "mergeCommit": "8cbb422e88ecb0e96869140d66c4cd9961bd03be",
@@ -39297,7 +39313,9 @@
         "mainWorkflowStatus": "completed",
         "mainWorkflowConclusion": "success"
       }
-    }
+    },
+    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowConclusion": null
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
