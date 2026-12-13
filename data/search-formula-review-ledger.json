@@ -1,13 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T19:55:00Z",
-  "catalogCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
+  "updatedAt": "2026-12-13T21:47:19Z",
+  "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
   "previousVerifiedFormulaRecords": 398,
-  "lastCheckedLookupId": "listed:743e14a2f18db5dbce79ae08",
+  "lastCheckedLookupId": "listed:461e3f24c6aace7e913c7704",
   "nextLookupIds": [
-    "listed:299b33ca16e25b5ce19795a9",
-    "listed:bd9792273af89cb8a267bd25",
-    "listed:461e3f24c6aace7e913c7704"
+    "listed:e4b35f725038ee37e05fbc36",
+    "listed:95f2462f94537a67e45f6328",
+    "listed:3d26206ac4272a21de91429f",
+    "listed:4ee352c82378640387493321",
+    "listed:8a92b46bb55b59f2c23d294a",
+    "listed:1e9f01b0972f4cf067a6ed92",
+    "listed:c7034f3455453b335618a64f"
   ],
   "deferredLookupIds": [
     {
@@ -33244,112 +33248,218 @@
         "공식 상세에서 product_no·제품명·60ml·얼굴용 크림과 전체 고시 이미지는 확인했으나 장문 성분 중 발효추출물 표기의 정확한 원문 전사가 아직 이중 대조되지 않음."
       ],
       "nextAction": "같은 공식 고시 원본을 확대 재판독하고 동일 국내 60ml 본품 라벨 또는 책임판매업자 원문과 발효추출물 표기를 교차 확인."
+    },
+    {
+      "id": "listed:299b33ca16e25b5ce19795a9",
+      "name": "앰플엔 히알루론샷 토너",
+      "brand": "앰플엔",
+      "category": "toner",
+      "volume": "220ml",
+      "sourceProductId": "FCXA010100",
+      "listingUrl": "https://coreanamall.com/products/view/FCXA010100",
+      "sourceUrl": "https://coreanamall.com/products/view/FCXA010100",
+      "market": "KR",
+      "checkedAt": "2026-12-13T21:47:19Z",
+      "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
+      "status": "unverified_official_declaration_delimiters_ambiguous",
+      "publication": "not_submitted",
+      "evidenceUrls": [
+        "https://coreanamall.com/products/view/FCXA010100"
+      ],
+      "observations": [
+        "국내 공식몰에서 상품코드 FCXA010100·220ml·현행 생산일자는 확인했으나 전성분 원문에 성분명 내부 공백과 마지막 '향료 소듐하이알루로네이트' 구분 누락이 함께 노출되어 전체 순서를 안전하게 확정할 수 없음."
+      ],
+      "nextAction": "책임판매업자 정정 고시 또는 동일 국내 220ml 본품 뒷면의 판독 가능한 전체 라벨로 누락 구분과 성분명 표기를 재대조."
+    },
+    {
+      "id": "listed:bd9792273af89cb8a267bd25",
+      "name": "앰플엔 퓨리파잉샷 호박효소 파우더 클렌저",
+      "brand": "앰플엔",
+      "category": "cleanser",
+      "volume": "50g",
+      "sourceProductId": "FCXG060500",
+      "listingUrl": "https://coreanamall.com/sp/products/view/FCXG060500",
+      "sourceUrl": "https://coreanamall.com/sp/products/view/FCXG060500",
+      "market": "KR",
+      "checkedAt": "2026-12-13T21:47:19Z",
+      "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
+      "status": "verified_official_domestic_identity_and_full_disclosure",
+      "publication": "pending_pr_918",
+      "version": "코리아나 공식 국내몰 상품코드 FCXG060500, 50g, 생산일자 20240524 상품정보고시",
+      "ingredients": [
+        "옥수수전분",
+        "소듐코코일이세티오네이트",
+        "소듐라우로일글루타메이트",
+        "다이글리세린",
+        "락토바실러스/호박발효추출물(10ppm)",
+        "탱자추출물",
+        "푸른연꽃추출물",
+        "류코노스톡/무발효여과물",
+        "시트릭애씨드",
+        "알란토인",
+        "말토덱스트린",
+        "파파인",
+        "정제수",
+        "글리세린",
+        "부틸렌글라이콜",
+        "브로멜라인"
+      ],
+      "ingredientCount": 16,
+      "evidenceUrls": [
+        "https://coreanamall.com/sp/products/view/FCXG060500"
+      ],
+      "observations": [
+        "공식 상세에서 상품코드·제품명·50g·한국 제조·전체 16성분 순서를 동일 국내 판매 제품으로 직접 대조."
+      ],
+      "pr": 918,
+      "prHead": "866e8040be49d00b2b74b0599d09683cc207f97f",
+      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
+    },
+    {
+      "id": "listed:461e3f24c6aace7e913c7704",
+      "name": "앰플엔 퓨리파잉샷 크림 클렌저",
+      "brand": "앰플엔",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceProductId": "FCXG060102",
+      "listingUrl": "https://coreanamall.com/products/view/FCXG060102",
+      "sourceUrl": "https://coreanamall.com/products/view/FCXG060102",
+      "market": "KR",
+      "checkedAt": "2026-12-13T21:47:19Z",
+      "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
+      "status": "verified_official_domestic_identity_and_full_disclosure",
+      "publication": "pending_pr_918",
+      "version": "코리아나 공식 국내몰 상품코드 FCXG060102, 150ml, 생산일자 20260915 상품정보고시",
+      "ingredients": [
+        "정제수",
+        "스테아릭애씨드",
+        "글리세린",
+        "폴리쿼터늄-7",
+        "피이지-8",
+        "미리스틱애씨드",
+        "포타슘하이드록사이드",
+        "코카미도프로필베타인",
+        "라우릭애씨드",
+        "솔비톨",
+        "포타슘코코일글리시네이트",
+        "포타슘코코에이트",
+        "글리세릴스테아레이트",
+        "소듐라우로일글루타메이트",
+        "탱자추출물",
+        "알부민추출물",
+        "푸른연꽃추출물",
+        "다이프로필렌글라이콜",
+        "아이소프로필미리스테이트",
+        "메틸다이하이드로자스모네이트",
+        "메틸렌다이옥시페닐메틸프로판알",
+        "멕시칸주니퍼오일",
+        "오렌지껍질오일",
+        "사이클라멘알데하이드",
+        "베르가모트오일",
+        "감마-운데카락톤",
+        "3-헥센올",
+        "화산재",
+        "다이소듐이디티에이",
+        "페네틸알코올"
+      ],
+      "ingredientCount": 30,
+      "evidenceUrls": [
+        "https://coreanamall.com/products/view/FCXG060102"
+      ],
+      "observations": [
+        "공식 상세에서 상품코드·제품명·150ml·한국 제조·전체 30성분 순서를 동일 국내 판매 제품으로 직접 대조."
+      ],
+      "pr": 918,
+      "prHead": "866e8040be49d00b2b74b0599d09683cc207f97f",
+      "nextAction": "최신 head 전체 CI와 읽기 전용 게시 재현 성공 후 병합."
     }
   ],
   "counts": {
-    "searchEligible": 8593,
+    "searchEligible": 8600,
     "verifiedInMain": 472,
-    "pendingInMain": 8121,
-    "verifiedLedgerOnly": 14
+    "pendingInMain": 8128,
+    "verifiedLedgerOnly": 16
   },
-  "catalogCountCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41",
+  "catalogCountCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
   "lastBatch": {
-    "checkedAt": "2026-12-13T19:55:00Z",
-    "catalogCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
+    "checkedAt": "2026-12-13T21:47:19Z",
+    "catalogCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
     "lookupIds": [
-      "listed:e00dafe424f2823beb558972",
-      "listed:74c05d43c43cba9f5bba3b53",
-      "listed:5dfac2976537f8dcf33f5df5",
-      "listed:743e14a2f18db5dbce79ae08"
+      "listed:299b33ca16e25b5ce19795a9",
+      "listed:bd9792273af89cb8a267bd25",
+      "listed:461e3f24c6aace7e913c7704"
     ],
     "sourceConfirmedPreviousRound": [],
     "reusedExistingVerifiedEvidence": [],
     "reconfirmedPriorPublishedEvidence": [],
     "newlyVerifiedSourceIds": [
-      "listed:e00dafe424f2823beb558972",
-      "listed:5dfac2976537f8dcf33f5df5"
+      "listed:bd9792273af89cb8a267bd25",
+      "listed:461e3f24c6aace7e913c7704"
     ],
     "newHolds": [
-      "listed:74c05d43c43cba9f5bba3b53",
-      "listed:743e14a2f18db5dbce79ae08"
+      "listed:299b33ca16e25b5ce19795a9"
     ],
-    "newlyMergedFormulaIds": [
-      "listed:947101b6cab3c01bbd8f4ba5",
-      "listed:443c76e3bb38912458bf695f",
-      "listed:f7912b74e7f3f08356d69687",
-      "listed:be4d8c3855e159c1e28c9cde",
-      "listed:60d1d3a10d17056978f92c34"
-    ],
+    "newlyMergedFormulaIds": [],
     "counts": {
       "newlyVerifiedSources": 2,
       "reused": 0,
-      "newHolds": 2,
-      "newlyMerged": 5
+      "newHolds": 1,
+      "newlyMerged": 0
     },
     "validation": {
-      "formulaPr": 915,
-      "formulaHead": "749f56e33c70a659685e80743e26e6b090b81337",
+      "formulaPr": 918,
+      "formulaHead": "866e8040be49d00b2b74b0599d09683cc207f97f",
       "ingredients": {
-        "listed:e00dafe424f2823beb558972": 34,
-        "listed:5dfac2976537f8dcf33f5df5": 25
+        "listed:bd9792273af89cb8a267bd25": 16,
+        "listed:461e3f24c6aace7e913c7704": 30
       },
       "ciStatus": "in_progress",
-      "mergeableObserved": true,
-      "previousFormulaPr": 912,
-      "previousFormulaHead": "f13020bbea4ef9ee793a9469020b19ac6a9ecd60",
-      "previousMergeCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
-      "readOnlyReplayRunId": 49148936876,
-      "regressionRunId": 49148937000,
+      "mergeableObserved": false,
+      "readOnlyReplayRunId": 49168251031,
+      "regressionRunId": 49168250986,
       "workflowRuns": [
         {
-          "id": 49155689413,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 49155689326,
+          "id": 49168251031,
           "name": "Formula publication replay (read only)",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 49155689355,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
+          "id": 49168250986,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
         },
         {
-          "id": 49155689297,
+          "id": 49168250995,
           "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49155689385,
+          "id": 49168251036,
           "name": "Serial Bioderma evidence verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49155689314,
+          "id": 49168250992,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49168250994,
           "name": "Serial evidence three batches verification",
           "status": "completed",
           "conclusion": "success"
-        },
-        {
-          "id": 49155689395,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49155689352,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
         }
-      ]
+      ],
+      "parallelHeldDraft": {
+        "pr": 915,
+        "head": "749f56e33c70a659685e80743e26e6b090b81337",
+        "reason": "current official shop no longer exposes the exact products and retailer declarations conflict; kept draft"
+      }
     },
     "brandHandoffsDeferredOutsideMain": [],
     "productionDeploymentRequested": false
@@ -39607,24 +39717,22 @@
     }
   },
   "pendingPublication": {
-    "pr": 915,
-    "status": "open_ci_in_progress_mergeable",
-    "head": "749f56e33c70a659685e80743e26e6b090b81337",
-    "baseCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
+    "pr": 918,
+    "status": "open_ci_in_progress",
+    "head": "866e8040be49d00b2b74b0599d09683cc207f97f",
+    "baseCommit": "ecd52d48e234b2ccfb5531a0fb2a83ed1c91341b",
     "verifiedLookupIds": [
-      "listed:e00dafe424f2823beb558972",
-      "listed:5dfac2976537f8dcf33f5df5"
+      "listed:bd9792273af89cb8a267bd25",
+      "listed:461e3f24c6aace7e913c7704"
     ],
     "heldLookupIds": [
-      "listed:74c05d43c43cba9f5bba3b53",
-      "listed:743e14a2f18db5dbce79ae08"
+      "listed:299b33ca16e25b5ce19795a9"
     ],
     "productionDeploymentRequested": false,
     "previousPendingPublicationSummary": {
-      "pr": 912,
-      "status": "ci_rerun_after_stale_negative_expectation_fix",
-      "head": "a7277f1f21e472cbb36dab520603842d44dd8f1d",
-      "mergeCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46"
+      "pr": 915,
+      "status": "open_draft_source_conflict_hold",
+      "head": "749f56e33c70a659685e80743e26e6b090b81337"
     }
   },
   "latestObservedProduction": {
