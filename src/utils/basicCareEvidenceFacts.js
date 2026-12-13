@@ -33,7 +33,7 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  const result=(facts,reason,graded,alternateUsed=false)=>({facts,alternateUsed,reason,observations,graded});
  if(!formula||(evidence&&(evidence.lookupId!==id||evidence.formulaHash!==hash)))return result({},"canonical_identity_mismatch",tiers.summarizeFields([]));
  const original=evidence?.facts??{},facts={};
- const canonical=Object.entries(original).map(([field,claim])=>tiers.assessEvidence({id,formula,hash,now,claim:{...claim,field,lookupId:id,formulaHash:hash}}));
+ const canonical=Object.entries(original).map(([field,claim])=>tiers.assessEvidence({id,formula,hash,evidence,now,claim:{...claim,field,lookupId:id,formulaHash:hash}}));
  for(const x of canonical)if(x.accepted&&x.tier==="A"&&x.link==="canonical_record")facts[x.field]=original[x.field];
  const inferred=tiers.auditCanonicalFields({id,formula,hash,evidence,now}).fields.hydrationRoleSignal??[];
  const altGrades=gradeAlternate({id,formula,hash,row:alternate,now});

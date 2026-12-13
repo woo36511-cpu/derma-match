@@ -198,7 +198,10 @@ test('four explicitly reviewed APOTHE URL aliases keep actual provenance and saf
    assert.ok(!alias.reviewedOfficialAlias({...input,id:'listed:000000000000000000000000'}));
    assert.ok(!alias.reviewedOfficialAlias({...input,formula:{...f,evidenceUrl:'https://example.com/other.jpg'}}));
    assert.deepEqual(resolved.facts[field],fact);
-   const grade=assessEvidence({id,formula:f,hash,claim:{...fact,field,lookupId:id,formulaHash:hash},now:Date.parse('2026-12-14T08:00:00+09:00')});
+   const gradeInput={id,formula:f,hash,claim:{...fact,field,lookupId:id,formulaHash:hash},now:Date.parse('2026-12-14T08:00:00+09:00')};
+   const grade=assessEvidence({...gradeInput,evidence:row});
+   assert.equal(assessEvidence(gradeInput).accepted,false);
+   assert.equal(assessEvidence({...gradeInput,evidence:badProof}).accepted,false);
    assert.equal(grade.tier,'A');assert.equal(grade.reviewedOfficialAlias,true);assert.equal(grade.sourceUrl,fact.sourceUrl);
   }
   assert.ok(!resolved.facts.tolerabilityReview);assert.ok(!resolved.facts.fitBand);
