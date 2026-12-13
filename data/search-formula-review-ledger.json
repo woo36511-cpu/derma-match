@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:50:56Z",
+  "updatedAt": "2026-12-13T15:54:30Z",
   "catalogCommit": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:c797807ce4eeb8fa6db157be",
@@ -32849,8 +32849,53 @@
       "recordsBefore": 398,
       "recordsAfter": 399,
       "existingRecordsChanged": 0,
-      "ciStatus": "pending",
-      "mergeableObserved": false
+      "ciStatus": "in_progress",
+      "mergeableObserved": true,
+      "workflowRuns": [
+        {
+          "id": 49130259327,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49130259396,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49130259322,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49130259303,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49130259359,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49130259313,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49130259306,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "readOnlyReplayObserved": false
     },
     "brandHandoffsDeferredOutsideMain": [],
     "productionDeploymentRequested": false
@@ -39110,11 +39155,54 @@
   "pendingPublication": {
     "pr": 908,
     "head": "4891ed716569600e421abbeca22a23ad646697c4",
-    "status": "open_ci_pending",
+    "status": "open_app_regression_in_progress_read_only_replay_not_observed",
     "verifiedLookupIds": [
       "listed:c797807ce4eeb8fa6db157be"
     ],
-    "workflowRuns": [],
+    "workflowRuns": [
+      {
+        "id": 49130259327,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49130259396,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49130259322,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49130259303,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49130259359,
+        "name": "Serial evidence three batches verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49130259313,
+        "name": "Serial Manyo evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49130259306,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
     "readOnlyReplayRunId": null,
     "regressionRunId": null,
     "activeFormulaComparison": {
