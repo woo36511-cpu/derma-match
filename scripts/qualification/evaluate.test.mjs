@@ -1010,3 +1010,49 @@ test('cleanser usage opt-in preserves every catalog decision and draft',async()=
  assert.ok(profiles.length>0);for(const x of profiles){assert.equal(x.cleanserUsageProfile.formulaHash,x.formulaHash);assert.ok(Object.values(x.cleanserUsageProfile.performance).every(v=>v===null));}
  console.log('CLEANSER_EVALUATION_PARITY '+JSON.stringify({total:before.length,profiles:profiles.length,decisionChanges:0}));
 });
+
+
+test('IOPE 52 independent first-cleanser batch: real reconciliation, unchanged safety and repeatability', async () => {
+  const {readFile}=await import('node:fs/promises');
+  const {createRequire}=await import('node:module');
+  const {qualificationListings}=await import('./qualificationListings.mjs');
+  const {mergeEvidence}=await import('./mergeEvidence.mjs');
+  const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+  const data=n=>read('../../src/data/'+n+'.json');
+  const [base,expansion,retail,sources,formulas,approvals,evidenceById,alternateEvidenceById,batch]=await Promise.all([
+    ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
+    read('./evidence-batches/iope52-20261213-1550.json')
+  ]);
+  const id='listed:9cb2446bfe2bd8c746918b6e';
+  assert.deepEqual(Object.keys(batch),[id]);
+  assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+  assert.deepEqual(Object.keys(batch[id].facts).sort(),['facialUse','role','useDirections']);
+  assert.ok(!approvals.some(p=>p.lookupId===id));
+  const listings=qualificationListings(base,expansion,retail,sources);
+  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+  const original=structuredClone({formulas,approvals,evidenceById,alternateEvidenceById,batch});
+  const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck};
+  const before=evaluateBatch(args);
+  const integrated=mergeEvidence({main:evidenceById,batches:[batch],formulas,listings,fingerprint});
+  assert.equal(integrated.approvalEffect,'none');
+  assert.deepEqual(integrated.added,[id]);
+  assert.deepEqual(integrated.updated,[]);
+  const repeated=mergeEvidence({main:integrated.evidence,batches:[batch],formulas,listings,fingerprint});
+  assert.deepEqual(repeated.evidence,integrated.evidence);
+  assert.deepEqual(repeated.duplicates,[id]);
+  const after=evaluateBatch({...args,evidenceById:integrated.evidence});
+  assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+  const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+  assert.equal(b.status,'hold');
+  assert.equal(a.status,'hold');
+  assert.equal(a.draft,undefined);
+  assert.equal(a.estimates.hydrationLevel,null);
+  assert.equal(a.estimates.sensitivitySafe,false);
+  for(const gap of ['adult_face_use_unconfirmed','usage_unconfirmed','official_basic_role_unconfirmed']){
+    assert.ok(b.gaps.includes(gap),gap);
+    assert.ok(!a.gaps.includes(gap),gap);
+  }
+  assert.ok(a.gaps.includes('post_rinse_comfort_unconfirmed'));
+  assert.deepEqual({formulas,approvals,evidenceById,alternateEvidenceById,batch},original);
+  console.log('IOPE52_SERIAL_VALIDATION '+JSON.stringify({id,formulaHash:a.formulaHash,total:after.length,before:b.gaps,after:a.gaps,approvalEffect:'none'}));
+});
