@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T08:30:46.057Z",
+  "updatedAt": "2026-12-13T08:41:45.393Z",
   "baseCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
   "queue": [
     {
@@ -2380,11 +2380,11 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "알디알디",
+  "nextBrandKey": "애경바세린",
   "counts": {
     "queue": 475,
-    "brandsChecked": 285,
-    "brandsFullyCovered": 15,
+    "brandsChecked": 286,
+    "brandsFullyCovered": 16,
     "newCandidates": 120,
     "pendingPublication": 110
   },
@@ -66617,13 +66617,114 @@
       ],
       "unconfirmed": [],
       "nextAction": "다음 대기열 알디알디. PR #894 병합분은 운영 배포 가능 시각 2026-12-13T09:47:05.723Z 이후 기존 구간·6시간 조건과 정확한 main CI를 다시 확인."
+    },
+    "알디알디": {
+      "brand": "알디알디",
+      "aliases": [
+        "알디알디",
+        "rdrd",
+        "RDRD"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-13T08:41:45.393Z",
+      "sources": [
+        {
+          "scope": "국내 허용 판매처 브랜드관",
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A020677",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "국내 판매 본품은 팝핑 토너 4종·세럼 4종. 기획 2행은 동일 본품의 증정 구성으로 분리."
+        },
+        {
+          "scope": "공식 전체 상품",
+          "url": "https://rdrd.co/collections/all",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_confirmed",
+          "note": "공식 전체 목록 2페이지까지 확인. 본품 토너·세럼 외 듀오·테스터·크림 패치·키트·스팟 패치는 중복 또는 범위 제외."
+        },
+        {
+          "scope": "공식 팝핑 토너",
+          "url": "https://rdrd.co/collections/apple-lacto-exosome-bubble-mask-toner",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 세럼",
+          "url": "https://rdrd.co/collections/apple-lacto-exosome-serum",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed"
+        },
+        {
+          "scope": "공식 크림 패치·키트 제외 범위 확인",
+          "url": "https://rdrd.co/collections/cream-patch",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_confirmed",
+          "note": "크림 패치는 마스크형 패치로 범위 제외. 공식 키트 목록도 별도 확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 전체·유형별 목록과 국내 브랜드관에 현행 세안제 없음.",
+        "toner": "국내 팝핑 토너 4종 모두 기존 검색 ID로 확인. 공식 토너 목록 1페이지 마지막까지 대조.",
+        "serum": "국내 세럼 4종 모두 기존 검색 ID로 확인. 공식 세럼 목록 1페이지 마지막까지 대조.",
+        "moisturizer": "현행 얼굴용 크림·보습로션 없음. 크림 패치 2종은 마스크형 패치로 범위 제외."
+      },
+      "candidates": [],
+      "existingLookupIds": [
+        "listed:3a01fb4d194fe341814b911a",
+        "listed:3ec22e8b5c561a158900d497",
+        "listed:ce3d2b51b270840093a00a73",
+        "listed:7c529294f229101dc2c763bc",
+        "listed:4997ad79e8290b790d5a5968",
+        "listed:7143a12f381cf986c0e907ea",
+        "listed:67aafabc9abeddc87aef6f8b",
+        "listed:925f894938a86966e3bf79c8",
+        "listed:5d6efdd8d595de57d0d116ed",
+        "listed:c7c2dd1c51eecdca29653f23"
+      ],
+      "existingProductLines": 8,
+      "excluded": [
+        {
+          "name": "토너·세럼 듀오 및 응급진정 KIT 기획",
+          "reason": "set_or_gift_configuration_of_existing_full_size_products"
+        },
+        {
+          "name": "APPLE LACTO SERUM TESTER KIT",
+          "reason": "sample_or_trial_size"
+        },
+        {
+          "name": "RED/GREEN APPLE LACTO CREAM PATCH",
+          "reason": "mask_patch_outside_four_target_types"
+        },
+        {
+          "name": "RED APPLE SPOT PATCH",
+          "reason": "spot_patch_outside_four_target_types"
+        }
+      ],
+      "unconfirmed": [],
+      "nextAction": "다음 대기열 애경바세린. 운영 배포 가능 시각 2026-12-13T09:47:05.723Z 이후 기존 구간·6시간 조건과 정확한 main CI를 다시 확인."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-13T08:30:46.057Z",
+    "checkedAt": "2026-12-13T08:41:45.393Z",
     "latestPendingProductionGate": {
-      "status": "minimum_six_hours_not_elapsed_and_exact_main_ci_not_found_awaiting_production",
-      "checkedAt": "2026-12-13T08:30:46.057Z",
+      "status": "minimum_six_hours_not_elapsed_awaiting_production",
+      "checkedAt": "2026-12-13T08:41:45.393Z",
       "latestMain": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
       "mainWorkflowRunId": null,
       "mainWorkflowStatus": "not_found_for_exact_sha",
@@ -68162,95 +68263,30 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T08:30:46.057Z",
+    "checkedAt": "2026-12-13T08:41:45.393Z",
     "checkedBrands": [
-      "아포테"
+      "알디알디"
     ],
     "recheckedBrands": [],
-    "newCandidates": [
-      "listed:493176fa2169e8d62a9743ca",
-      "listed:aa3946266096244df3e1460b",
-      "listed:d5c9f38df60393e5e18fd70a",
-      "listed:a5d8d85ba0d18f9d7f8861e0",
-      "listed:19d8ba7c12285d5a6a7e97b1",
-      "listed:cf50c279188e5859fe6e2098",
-      "listed:d3c3cbe1a06c28ec9376b0ed",
-      "listed:947101b6cab3c01bbd8f4ba5",
-      "listed:58f73a592bfcb1ab852a5395",
-      "listed:550e659b7334a86d67aaa70d",
-      "listed:c797807ce4eeb8fa6db157be",
-      "listed:443c76e3bb38912458bf695f",
-      "listed:f7912b74e7f3f08356d69687",
-      "listed:be4d8c3855e159c1e28c9cde",
-      "listed:60d1d3a10d17056978f92c34"
-    ],
-    "newCandidateProductLines": 15,
-    "mainSearchRegistered": [
-      "listed:493176fa2169e8d62a9743ca",
-      "listed:aa3946266096244df3e1460b",
-      "listed:d5c9f38df60393e5e18fd70a",
-      "listed:a5d8d85ba0d18f9d7f8861e0",
-      "listed:19d8ba7c12285d5a6a7e97b1",
-      "listed:cf50c279188e5859fe6e2098",
-      "listed:d3c3cbe1a06c28ec9376b0ed",
-      "listed:947101b6cab3c01bbd8f4ba5",
-      "listed:58f73a592bfcb1ab852a5395",
-      "listed:550e659b7334a86d67aaa70d",
-      "listed:c797807ce4eeb8fa6db157be",
-      "listed:443c76e3bb38912458bf695f",
-      "listed:f7912b74e7f3f08356d69687",
-      "listed:be4d8c3855e159c1e28c9cde",
-      "listed:60d1d3a10d17056978f92c34"
-    ],
+    "newCandidates": [],
+    "newCandidateProductLines": 0,
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "알디알디",
+    "nextBrandKey": "애경바세린",
     "blockedSources": [],
     "unconfirmedSources": [],
     "cumulativeProgress": {
-      "checked": 285,
+      "checked": 286,
       "queue": 475,
-      "percent": 60,
-      "fullyCovered": 15
+      "percent": 60.2,
+      "fullyCovered": 16
     },
     "latestObservedMain": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
-    "searchPrs": [
-      {
-        "pr": 894,
-        "head": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
-        "lookupIds": [
-          "listed:493176fa2169e8d62a9743ca",
-          "listed:aa3946266096244df3e1460b",
-          "listed:d5c9f38df60393e5e18fd70a",
-          "listed:a5d8d85ba0d18f9d7f8861e0",
-          "listed:19d8ba7c12285d5a6a7e97b1",
-          "listed:cf50c279188e5859fe6e2098",
-          "listed:d3c3cbe1a06c28ec9376b0ed",
-          "listed:947101b6cab3c01bbd8f4ba5",
-          "listed:58f73a592bfcb1ab852a5395",
-          "listed:550e659b7334a86d67aaa70d",
-          "listed:c797807ce4eeb8fa6db157be",
-          "listed:443c76e3bb38912458bf695f",
-          "listed:f7912b74e7f3f08356d69687",
-          "listed:be4d8c3855e159c1e28c9cde",
-          "listed:60d1d3a10d17056978f92c34"
-        ],
-        "status": "merged_full_ci_success_awaiting_production",
-        "workflowRuns": [
-          49086246583,
-          49086246552,
-          49086246543,
-          49086246554
-        ],
-        "mainCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f"
-      }
-    ],
+    "searchPrs": [],
     "publication": {
-      "status": "minimum_six_hours_not_elapsed_and_exact_main_ci_not_found_awaiting_production",
-      "checkedAt": "2026-12-13T08:30:46.057Z",
+      "status": "minimum_six_hours_not_elapsed_awaiting_production",
+      "checkedAt": "2026-12-13T08:41:45.393Z",
       "latestMain": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
-      "mainWorkflowRunId": null,
-      "mainWorkflowStatus": "not_found_for_exact_sha",
-      "mainWorkflowConclusion": null,
       "productionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
       "aliasDeploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
       "latestRequestCreatedAt": "2026-12-13T03:47:05.723Z",
@@ -68286,18 +68322,6 @@
         "listed:be4d8c3855e159c1e28c9cde",
         "listed:60d1d3a10d17056978f92c34"
       ]
-    },
-    "mainWriteGuard": {
-      "checkedAt": "2026-12-13T08:30:46.057Z",
-      "statusesScanned": {
-        "in_progress": 0,
-        "queued": 5,
-        "waiting": 0,
-        "requested": 0,
-        "pending": 0
-      },
-      "activeSixHourCatalogPublicationRuns": [],
-      "result": "clear_and_exact_head_merged"
     }
   },
   "formulaReviewHandoffs": [
