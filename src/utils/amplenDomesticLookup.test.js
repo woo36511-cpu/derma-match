@@ -28,6 +28,10 @@ test.each(cases)('registers %s in search and preserves search-only routine acces
   const otherCategory = category === 'toner' ? 'cleanser' : 'toner';
   expect(searchRoutineProducts(name, 12, false, [otherCategory]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test('keeps the malformed official toner declaration unpublished', () => {
+  const product = getRoutineLookupProduct('listed:299b33ca16e25b5ce19795a9');
+  expect(readOfficialFormula(null, product)).toBeNull();
 });
