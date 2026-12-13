@@ -163,6 +163,9 @@ const productsWithReviewedFormulas = new Set([
   'listed:493176fa2169e8d62a9743ca',
   'listed:aa3946266096244df3e1460b',
   'listed:d5c9f38df60393e5e18fd70a',
+  'listed:a5d8d85ba0d18f9d7f8861e0',
+  'listed:19d8ba7c12285d5a6a7e97b1',
+  'listed:cf50c279188e5859fe6e2098',
 ]);
 const productsWithoutReviewedFormulas = expected.filter(({ id }) => !productsWithReviewedFormulas.has(id));
 
