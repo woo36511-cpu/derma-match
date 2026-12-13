@@ -1,0 +1,97 @@
+{
+  "baseSha": "0f90284c5e6f1d706629da963cf186972814b820",
+  "checkedAt": "2026-12-08",
+  "scope": "Independent supplemental only; no evaluator fact promotion; no formula or approval edits. Historical PR search and current evidence checked; all branches not exhaustively indexed.",
+  "records": [
+    {
+      "lookupId": "lookup:aromatica:2697",
+      "formulaHash": "8ae3832657047521049480d7ff35848c13b38066c8dba40e474ee0d30ed09f49",
+      "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스",
+      "volume": "300ml",
+      "category": "serum",
+      "canonicalUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2697",
+      "sourceUrl": "https://aromatica.co/product/detail.html?cate_no=1234&display_group=1&product_no=2697",
+      "sourceClass": "directly accessed alternate domestic manufacturer product page; pending formal source and category review",
+      "identity": "Exact product_no 2697, 300ml, Korean manufacturer/responsible seller (주)아로마티카 and six existing ordered label entries incl 17,000ppm match. No formula recollection or replacement.",
+      "checkedAt": "2026-12-08",
+      "officialUse": "세안 후 손이나 화장솜으로 펴 바르고 두드려 흡수. 얼굴에 손을 눌러 흡수하는 안내.",
+      "officialRole": "제조사 산뜻한 보습 설명; 항산화·결광 홍보와 구분",
+      "officialTexture": "갈색 워터 에센스, 끈적임 없이 빠르게 흡수된다는 제조사 설명; no measured texture or score",
+      "officialCaution": "사용 전 윗팔 안쪽 패치 테스트 권고, 스킨팩·미스트 겸용 안내. 일반 내약성 및 특수사용 안전성 미확인.",
+      "quote": "산뜻한 보습을 선사합니다",
+      "remaining": "alternate source formal validation, special-use/caution resolution, explicit category safety review; clinical lot linkage and quantified fit unconfirmed",
+      "contact": "1600-3689",
+      "approvalEffect": "none"
+    },
+    {
+      "lookupId": "lookup:bioderma:1237",
+      "formulaHash": "3d0673b3458603721252cacec52a3a60ae3ed82daa3509756d1d6f85c56b99bc",
+      "category": "moisturizer",
+      "name": "바이오더마 세비엄 포어 리파이너",
+      "volume": "30ml",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1237",
+      "checkedAt": "2026-12-08",
+      "sourceClass": "direct official domestic seller product description",
+      "quote": "메이크업 밀착력을 높여주는 모공 수축 프라이머",
+      "newObservation": "Actual basic-care priority queue presents this as an actionable moisturizer with only official_basic_role missing. The official seller explicitly describes primer/pore role; existing salicylic acid/fragrance caution remains. Not evidence of ordinary hydration role; no promotion.",
+      "remaining": "Separate special-use/queue scope review and verification of actual selector gates; do not add hydration based on ingredients alone.",
+      "contact": "02-523-7676",
+      "approvalEffect": "none"
+    }
+  ],
+  "dedupAndAttempts": [
+    {
+      "lookupId": "lookup:anua:463",
+      "formulaHash": "a2ad8e58e8d9d9167b7e1f8bf908ff485f5074e1aaf8a779c4bf61b6e6d6393b",
+      "category": "cleanser",
+      "result": "Existing #668/#713 identical ordinary rinse/pack observation and label mismatch; do not create duplicate evidence. Queue alternate candidate SKIN1004 272 version mismatch already in #735. No new eligible cleanser facts."
+    },
+    {
+      "lookupId": "lookup:numbuzin:183",
+      "formulaHash": "9c34c6194c8c3d2e4af233082a8fd8d3b9856788d5f4d1e134a6c39000523925",
+      "category": "toner",
+      "sourceUrl": "https://numbuzin.com/category/%EB%AA%A8%EA%B3%B5%EA%B2%B0/72/",
+      "result": "Official category lists pore/texture positioning; no new hydration or explicit face fact; canonical use already recorded. Existing functional/caution review unresolved. No promotion."
+    },
+    {
+      "lookupId": "lookup:fation:1022",
+      "category": "moisturizer",
+      "result": "Prior #634 and main same face/use facts; no duplication."
+    }
+  ],
+  "verifiedIntegration": {
+    "pr": 733,
+    "mergeSha": "0f90284c5e6f1d706629da963cf186972814b820",
+    "mainEvidenceRows": 101,
+    "addedProducts": 3,
+    "addedFacts": 8,
+    "strictNew": 0,
+    "basicNew": 0,
+    "basicExisting": 3,
+    "basicNeedsEvidence": 152,
+    "basicBlocked": 72,
+    "source": "CI 48005991219, 48005991126 and 48005991162; prior merged PR head on exact pre-merge base; fresh post-merge CI pending",
+    "queue": [
+      {
+        "category": "cleanser",
+        "pending": 54,
+        "actionable": 2
+      },
+      {
+        "category": "toner",
+        "pending": 19,
+        "actionable": 4
+      },
+      {
+        "category": "serum",
+        "pending": 36,
+        "actionable": 9
+      },
+      {
+        "category": "moisturizer",
+        "pending": 43,
+        "actionable": 43
+      }
+    ]
+  }
+}
