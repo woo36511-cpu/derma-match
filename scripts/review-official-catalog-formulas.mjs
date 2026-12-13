@@ -3,6 +3,7 @@ import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline } from "./formula-review-safety.mjs";
+import { reviewedFormulaOptionEvidence } from "./reviewed-formula-option-evidence.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -661,15 +662,27 @@ async function main(source, output, previousPath) {
   const listed = bridge.buildListedBridge(retail, [...catalog.values(), ...base.products],
     [...(existing.discontinued ?? []), ...(discovery.discontinued ?? []), ...(base.discontinued ?? [])],
     sources, getAdultFacialScopeIssue);
+  const evidenceDiscontinued = new Set([...discontinued, ...(base.discontinued ?? []).map(row => row.id)]);
   const listedReady = new Map(listed.ready.map(p => [p.id, p]));
   const listedStatus = new Map(listed.rows.map(p => [p.id, p]));
   for (const p of retail) catalog.set(p.id, listedReady.get(p.id) ?? p);
+  const evidenceLookup = new Map([...base.products, ...catalog.values()].map(product => [product.id, product]));
+  const priorEvidenceReports = new Map(reports);
   for (const id of reports.keys()) {
     if (!catalog.has(id)) reports.delete(id);
   }
   const eligible = [...catalog.values()].flatMap(product => {
     if (listedStatus.has(product.id) && !listedReady.has(product.id)) {
       const state = listedStatus.get(product.id);
+      const sharedEvidence = state.status === "exact_volume_needs_review" && reviewedFormulaOptionEvidence(product, {
+        source: sources[product.id], lookupById: evidenceLookup, verified,
+        archive: archive.products, reports: priorEvidenceReports,
+        discontinued: evidenceDiscontinued,
+      });
+      if (sharedEvidence) {
+        reports.set(product.id, sharedEvidence);
+        return [];
+      }
       reports.set(product.id, { name: product.name, volume: product.volume,
         listingUrl: product.listingUrl, status: state.status, retryAction: state.status,
         ...(state.volumeHint ? { volumeHint: state.volumeHint, volumeHintStatus: state.volumeHintStatus } : {}) });
