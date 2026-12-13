@@ -477,10 +477,10 @@ test("US cleanser sources keep official names, market and product URLs without i
     ["라로슈포제 Purifying Face Wash"]);
 });
 
-test("Banila uses product card names and excludes cleansing accessories", () => {
+test("Banila excludes cleansing balms and accessories from the facial cleanser catalog", () => {
   const card = (id, name) => `<a href="/product/detail.html?product_no=${id}"><p class="name">${name}</p></a>`;
   assert.deepEqual(extractOfficialListings(card(1, "정한PICK💗 클린 잇 제로 클렌징밤 100ml") + card(2, "핑크 세안밴드"),
-    "banila", stores.banila).map(p => [p.name, p.volume]), [["바닐라코 클린 잇 제로 클렌징밤", "100ml"]]);
+    "banila", stores.banila), []);
 });
 
 test("B.LAB reads the English cleanser title from its Korean official catalog", () => {
