@@ -25,6 +25,29 @@ function* descendants(node) {
   for (const child of node.childNodes ?? []) yield* descendants(child);
 }
 
+function iopeOilInGelFields(html, product, standardFields) {
+  if (product.id !== "listed:9cb2446bfe2bd8c746918b6e" || product.sourceProductId !== "52" ||
+      product.category !== "cleanser" || product.volume !== "150ml" ||
+      !/^https:\/\/www\.iope\.com\/product\/[^/]+\/52\/category\/25\/display\/1\/$/u.test(product.officialUrl)) return standardFields;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+  const withClass = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const canonicals = nodes.filter(node => attr(node, "property") === "og:url");
+  const canonicalUrl = attr(canonicals[0] ?? {}, "content");
+  const codes = nodes.filter(node => node.nodeName === "tr" && attr(node, "rel") === "자체상품코드");
+  if (canonicals.length !== 1 || !/^https:\/\/(?:www\.)?iope\.com\/product\/[^/]+\/52\/$/u.test(canonicalUrl) ||
+      codes.length !== 1 || text(codes[0]).replace(/\s/gu, "") !== "자체상품코드111132298") return standardFields;
+  const declarations = nodes.filter(node => withClass(node, "ec-base-fold") && withClass(node, "ingredient"))
+    .flatMap(node => [...descendants(node)].filter(child => withClass(child, "info")))
+    .flatMap(node => node.childNodes.filter(child => child.nodeName === "p").map(text)).filter(Boolean);
+  if (!declarations.length) return standardFields;
+  const fields = new Map(standardFields);
+  fields.set("전성분", new Set([...(standardFields.get("전성분") ?? []), ...declarations]));
+  return fields;
+}
+
 function irecipeCeraCreamFields(html, product, fields) {
   if (product.id !== "listed:05b42660e50eea108a2b61c7" || product.brand !== "아이레시피" ||
       product.category !== "moisturizer" || product.volume !== "50g" || product.sourceProductId !== "160" ||
@@ -349,6 +372,7 @@ export function analyzeOfficialFormula(html, product) {
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = standardFields;
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
+  if (product.brand === "아이오페") fields = iopeOilInGelFields(html, product, standardFields);
   // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
   if (product.id === "listed:6360979ff31a485a3140337c" && product.brand === "아누아" &&
       product.category === "moisturizer" && product.volume === "150ml" &&
