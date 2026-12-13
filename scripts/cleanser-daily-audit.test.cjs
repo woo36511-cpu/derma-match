@@ -28,3 +28,16 @@ test('older runtime metric is unknown while an explicitly empty measured set is 
  assert.equal(summarizeCleanserAudit(s,u).runtimeComparisons,null);
  assert.equal(summarizeCleanserAudit({...s,runtimeReviewedComparisons:[]},u).runtimeComparisons.runtimeProducts,0);
 });
+
+test('direction coverage partitions ledger IDs by actual runtime gate, missing profile, and exact connection without promoting any candidate',()=>{
+ const keys=['lookup:test:a','lookup:test:b','lookup:test:c','lookup:test:d','lookup:test:e','lookup:test:f'];
+ const profiles=keys.map(lookupId=>({...profile,lookupId}));
+ const row=(productId,lookupId,eligible,cleanserInScope=true)=>({productId,lookupIds:[lookupId],eligible,cleanserInScope,issues:eligible?[]:['hold']});
+ const snapshot={...s,runtimeReviewedComparisons:[{...profiles[0],productId:4}],runtimeDirectionCandidates:[row(4,keys[0],true),row(5,keys[3],false,false),row(6,keys[4],false),row(7,keys[5],true)],directionApprovalProfiles:[{lookupId:keys[2],status:'reviewed'}]};
+ const ledger={...u,profiles,verifiedDirectionProfiles:profiles.length};
+ const result=summarizeCleanserAudit(snapshot,ledger).directionCoverage;
+ assert.deepEqual(result.totals,{connected:1,no_runtime_or_approval_profile:1,approval_profile_not_materialized:1,runtime_scope_blocked:1,runtime_evidence_gate_blocked:1,runtime_reference_or_direction_mismatch:1});
+ assert.equal(result.rows[4].gateIssues[0],'hold');
+ assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeDirectionCandidates:snapshot.runtimeDirectionCandidates.slice(1)},ledger),/missing eligible/);
+ assert.equal(summarizeCleanserAudit(s,u).directionCoverage,null);
+});
