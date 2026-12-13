@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_only_no_approval_effect",
+  "baseMain": "0db2fecbdb79c2c5a3831bfaa9df0ca03b779de3",
+  "checkedAt": "2026-12-13",
+  "records": [
+    {
+      "lookupId": "listed:4d52e336ab3fe623c98a9d4f",
+      "formulaHash": "cba9917087b6ca2e5c2f9c0bbfd34f3435c58ac7b976fd9c44804eaf201ea2b3",
+      "name": "아이뽀 스펙트럼 HA 앰플",
+      "volume": "50ml",
+      "canonicalUrl": "https://www.aippo.co.kr/product/%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%9F%BC-ha-%EC%95%B0%ED%94%8C/354/category/82/display/1/",
+      "sourceType": "foreign_retailer_description_unverified_domestic_version",
+      "sources": [
+        {
+          "url": "https://www.dodoskin.com/en-fr/products/aippo-spectrum-ha-ampoule-50ml",
+          "checkedAt": "2026-12-13",
+          "observations": [
+            {
+              "field": "facialUse",
+              "quote": "Target Area : Face",
+              "kind": "retailer_claim"
+            },
+            {
+              "field": "role",
+              "summary": "수분 관리 목적으로 판매처 설명",
+              "kind": "retailer_claim"
+            }
+          ]
+        },
+        {
+          "url": "https://www.yesstyle.com/en/aippo-spectrum-ha-ampoule-50ml/info.html/pid.1135371498",
+          "checkedAt": "2026-12-13",
+          "observations": [
+            {
+              "field": "useDirections",
+              "quote": "After toning, apply a proper amount on skin and tap for absorption.",
+              "kind": "retailer_direction"
+            },
+            {
+              "field": "texture",
+              "quote": "Watery ampoule formula",
+              "kind": "retailer_claim"
+            },
+            {
+              "field": "tolerabilityReview",
+              "quote": "Passed skin irritation test.",
+              "kind": "retailer_test_claim_unverified"
+            }
+          ]
+        }
+      ],
+      "identity": "국내 공식 354/50ml와 #887의 현행 검수 기록 확인. 두 해외 판매처의 영문 33개 표시 배열을 기존 국문 배열에 육안 대조하여 순서상 대응. 제조사/책임판매업자 및 시험 시료·농도·국내 현행 SKU 동일성 미확인. 공식 상세 이미지의 해상도 제약으로 사용법 및 시험표 판독 미완료. 판매처 두 곳이 유사 문구를 사용하므로 독립 시험 증거로 계산하지 않음.",
+      "remaining": [
+        "국내 공식 얼굴용도·사용법 및 보습 역할 원문",
+        "공식 제형·대상 피부·기능성 표시",
+        "시험기관·기간·표본·원보고서 및 주의 성분 검토"
+      ],
+      "contact": "02-551-0055 (공식 상세 상단 고객센터; 하단 1688-5501과 상이하여 문의처 확인 필요)",
+      "inquiryStatus": "not_sent",
+      "promotion": "none"
+    },
+    {
+      "lookupId": "lookup:fation:1022",
+      "formulaHash": "0ec9c274bb43354217fd55797eb8e05c0a229a60039a2735a8e2a018f1e284e9",
+      "volume": "5ml",
+      "canonicalUrl": "https://www.fation.co.kr/product/try%ED%8F%AC%EB%8F%84%EB%8B%B9-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%ED%81%AC%EB%A6%BC-5ml/1022/",
+      "sourceType": "official_catalog_search_snapshot_not_reproduced",
+      "sourceUrl": "https://fation.co.kr/_dbook/page/event10.html",
+      "checkedAt": "2026-12-13",
+      "observation": "검색 스냅샷에서 '포도당 하이드로 수분케어' 항목 아래 정확한 TRY 5ml 상품명 확인. 직접 열람에서는 다른 기획전 목록으로 나타나 재현 실패. 현행 5ml 보습 역할 확정 불가. 공식 단품 상세에서 연결된 이미지 1장은 본사 직영 판매처 인증 배너만 포함해 보습 설명 없음. 기존 보도자료·90ml·세트·공식 사용법은 재집계하지 않음.",
+      "sourceClass": "search_hint_only",
+      "remaining": [
+        "직접 재현 가능한 동일 5ml 공식 역할 표시",
+        "현행 제품과 연결된 시험 및 제형 정보"
+      ],
+      "contact": "080-920-3003",
+      "inquiryStatus": "not_sent",
+      "promotion": "none"
+    }
+  ],
+  "metrics": {
+    "newSupplementalProducts": 1,
+    "newSupplementalFields": 5,
+    "newUnverifiedSourceRouteLeads": 1,
+    "newEvaluatorFacts": 0,
+    "newApprovalProposals": 0,
+    "mainApprovalIncreaseByThisRun": 0,
+    "production": "unverified",
+    "mainFormulaRows": 383,
+    "mainEvidenceRows": 121,
+    "approvalRegistryRows": 33
+  },
+  "verification": {
+    "pr471": "merged",
+    "pr861": "separate restoration approval pending; mergeable true on recheck; previous head CI success; current-main full CI not complete",
+    "priorMainCi": 49067880631,
+    "currentMainCi": 49073199858,
+    "priorMainEvaluatorCounts": {
+      "hold": 358,
+      "excluded": 1,
+      "ready_for_integration": 1,
+      "existing_reviewed": 22
+    },
+    "priorReadyId": "lookup:bioderma:1301",
+    "dedup": "main canonical and alternate evidence, PR searches for exact IDs, AIPPO #887/#876 and Fation prior branches aaba2d5e,521f4608,ee20f451 checked; open PR search limited to 50 and historical branch audit incomplete",
+    "nativeEvaluator": "not executed independently; direct GitHub DNS unavailable; prior native CI logs checked",
+    "approvalEffect": "none",
+    "deployment": "none"
+  }
+}
