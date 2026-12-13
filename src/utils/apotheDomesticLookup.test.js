@@ -178,6 +178,7 @@ const productsWithReviewedFormulas = new Set([
 ]);
 const productsWithoutReviewedFormulas = expected.filter(({ id }) => !productsWithReviewedFormulas.has(id));
 
-test.each(productsWithoutReviewedFormulas)('keeps $name formula unverified until its review lands', ({ id }) => {
-  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+test('keeps every formula without completed review unverified', () => {
+  const formulas = productsWithoutReviewedFormulas.map(({ id }) => readOfficialFormula(null, getRoutineLookupProduct(id)));
+  expect(formulas).toEqual(productsWithoutReviewedFormulas.map(() => null));
 });
