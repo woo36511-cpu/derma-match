@@ -1012,23 +1012,24 @@ test('cleanser usage opt-in preserves every catalog decision and draft',async()=
 });
 
 
-test('APOTHE seven independent evidence rows: actual merge and evaluator without catalog writes',async()=>{
+test('APOTHE eleven independent evidence rows: actual merge and evaluator without catalog writes',async()=>{
  const {readFile}=await import('node:fs/promises');
  const {createRequire}=await import('node:module');
  const {qualificationListings}=await import('./qualificationListings.mjs');
  const {mergeEvidence}=await import('./mergeEvidence.mjs');
  const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
  const data=n=>read('../../src/data/'+n+'.json');
- const [base,expansion,retail,sources,formulas,approvals,evidenceById,alternateEvidenceById,b1,b2]=await Promise.all([
+ const [base,expansion,retail,sources,formulas,approvals,evidenceById,alternateEvidenceById,b1,b2,b3]=await Promise.all([
    ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
    read('./evidence-batches/apothe-64-57-56-58-20261213-2350.json'),
-   read('./evidence-batches/apothe-55-44-43-20261214-0050.json')
+   read('./evidence-batches/apothe-55-44-43-20261214-0050.json'),
+   read('./evidence-batches/apothe-36-38-35-41-20261214-0450.json')
  ]);
- const batches=[b1,b2],ids=Object.keys({...b1,...b2}).sort();
- assert.equal(ids.length,7);
- assert.equal(batches.flatMap(b=>Object.values(b)).reduce((n,x)=>n+Object.keys(x.facts).length,0),17);
+ const batches=[b1,b2,b3],ids=Object.keys({...b1,...b2,...b3}).sort();
+ assert.equal(ids.length,11);
+ assert.equal(batches.flatMap(b=>Object.values(b)).reduce((n,x)=>n+Object.keys(x.facts).length,0),25);
  for(const id of ids){
-   const row=b1[id]??b2[id];
+   const row=b1[id]??b2[id]??b3[id];
    assert.equal(row.formulaHash,fingerprint(formulas[id]));
    assert.ok(!approvals.some(p=>p.lookupId===id));
    assert.ok(!evidenceById[id]);assert.ok(!alternateEvidenceById[id]);
@@ -1052,5 +1053,5 @@ test('APOTHE seven independent evidence rows: actual merge and evaluator without
   return {id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};
  });
  assert.deepEqual({formulas,approvals,evidenceById,alternateEvidenceById,batches},original);
- console.log('APOTHE_SEVEN_ACTUAL_REVIEW '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
+ console.log('APOTHE_ELEVEN_ACTUAL_REVIEW '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });

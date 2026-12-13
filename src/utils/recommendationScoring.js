@@ -1,3 +1,4 @@
+import { getCleanserReviewedComparison } from './cleanserReviewedComparison';
 import { classifyCleanser } from './cleanserTaxonomy';
 import { getApprovedExperienceFit } from "./approvedExperienceFit";
 import { getReactionIngredientFit } from "./reactionIngredientFit";
@@ -188,7 +189,7 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
     ...(reportedUseFit && { reportedUseFit }), ...(collectedExperienceFit && { collectedExperienceFit }) };
   return { ruleVersion: RECOMMENDATION_RULE_VERSION, parts, total: Object.values(parts).reduce((sum, value) => sum + value, 0),
     moistureDistance, evidence, clinicalSuccessProbability: null,
-    ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product), cleanserFitRuleVersion: 'no-unverified-format-bonus-v1' }),
+    ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product), cleanserFitRuleVersion: 'no-unverified-format-bonus-v1', cleanserReviewedComparison: getCleanserReviewedComparison(product,evidence,userContext) }),
     ...(observation && { reviewedObservation: { protocol: observation.protocol, reviewedOn: observation.reviewedOn } }) };
 }
 export function getRecommendationScore(product, currentLevel, userContext = {}) {

@@ -8,3 +8,6 @@
 
 ## Marketed tteoksop subtype
 `tteoksop` records an explicit manufacturer-marketed 떡솝 / 떡클렌저 form separately from foam, soap bar and syndet bar. It does not assert physical rheology, soap chemistry, irritation, removal efficacy or approval. Product name alone yields a candidate; exact official record identity yields reviewed format metadata. Pack soap remains unresolved unless separately verified. Existing safety gates, ranking and formula hashes are unchanged.
+
+## Current-formula runtime direction comparison
+The existing recommendation breakdown now exposes `cleanserReviewedComparison` only for an already eligible product whose canonical alias, exact name, size, source URL, ingredients and fresh domestic formula match a fresh, conflict-free reviewed direction fact with identical SHA-256. `cleanserUsagePreference` is an optional explicit comparison input; the existing survey does not supply it. Unknown values are null. Directions are not performance measurements and neither the metadata nor a preference match adds points or changes eligibility/ranking. Audit separately reports exact runtime matches, not additive approval counts. No numerical cleansing/irritation/moisture claim is inferred.

@@ -7,6 +7,7 @@ const {products}=require('../src/data/products');
 const {getProductEvidenceStatus}=require('../src/utils/productEvidence');
 const {readOfficialFormula}=require('../src/services/officialCosmetics');
 const {CLEANSER_SUBTYPES,classifyCleanser}=require('../src/utils/cleanserTaxonomy');
+const {getCleanserReviewedComparison}=require('../src/utils/cleanserReviewedComparison');
 const {getRankedCleanserGroups}=require('../src/utils/routineRecommendation');
 require.extensions['.js']=old;
 const byId=new Map(products.map(p=>[p.id,p]));
@@ -23,9 +24,10 @@ for(const p of getSearchableCleanserEntries()){
   if(e?.formulaVerified||readOfficialFormula(null,p))r.publishedFormulaOrReviewedFlags++;
   if(e?.eligible)r.engineEvidenceEligible++;
 }
+const runtimeReviewedComparisons=products.filter(p=>classifyCleanser(p)&&getProductEvidenceStatus(p).eligible).flatMap(p=>{const comparison=getCleanserReviewedComparison(p,getProductEvidenceStatus(p));return comparison?[{productId:p.id,lookupId:comparison.lookupId,formulaHash:comparison.formulaHash,application:comparison.application,performance:comparison.performance}]:[];});
 const scenarioGroups={};
 for(let level=1;level<=10;level++){const g=getRankedCleanserGroups(level,{basicOnly:true,mainConcern:'none',isSensitive:false,troubleScore:0});scenarioGroups[level]=Object.fromEntries(Object.entries(g).map(([k,v])=>[k,v.map(p=>p.id)]));}
 const excludedBalmEntries=[...new Map(getExcludedCleanserBalmAuditEntries().map(p=>[p.id,p])).values()];
 const searchIds=Object.values(rows).reduce((n,r)=>n+r.searchIds,0);
 if(unknownQueue.length!==rows.unknown.searchIds||searchIds+excluded!==seen.size)throw Error('search audit count mismatch');
-console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups},null,2));
+console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups,runtimeReviewedComparisons},null,2));
