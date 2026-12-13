@@ -10,14 +10,15 @@ const {CLEANSER_SUBTYPES,classifyCleanser}=require('../src/utils/cleanserTaxonom
 const {getRankedCleanserGroups}=require('../src/utils/routineRecommendation');
 require.extensions['.js']=old;
 const byId=new Map(products.map(p=>[p.id,p]));
-const rows=Object.fromEntries(CLEANSER_SUBTYPES.map(k=>[k,{searchIds:0,publishedFormulaOrReviewedFlags:0,engineEvidenceEligible:0,nameCandidates:0}]));
+const rows=Object.fromEntries(CLEANSER_SUBTYPES.map(k=>[k,{searchIds:0,publishedFormulaOrReviewedFlags:0,engineEvidenceEligible:0,nameCandidates:0,officialReviewed:0,legacyCategory:0,conflicts:0,unconfirmed:0}]));
 const seen=new Set(),unknownQueue=[];let excluded=0;
 for(const p of getSearchableCleanserEntries()){
   if(seen.has(p.id))continue;seen.add(p.id);
   const q=byId.get(p.id),c=p.cleanserClassification??classifyCleanser(p);
   if(c.subCategory==='excluded_balm'){excluded++;continue;}
   if(c.subCategory==="unknown")unknownQueue.push({id:p.id,name:p.name,brand:p.brand,volume:p.volume??null,officialUrl:p.officialUrl??null,listingUrl:p.listingUrl??null,classificationBasis:c.classificationBasis});
-  const r=rows[c.subCategory];r.searchIds++;if(c.classificationBasis==='name_candidate')r.nameCandidates++;
+  const r=rows[c.subCategory];r.searchIds++;const basisField={name_candidate:'nameCandidates',official_format_reviewed:'officialReviewed',legacy_category:'legacyCategory',conflict:'conflicts',unconfirmed:'unconfirmed'}[c.classificationBasis];
+  if(!basisField)throw Error('unknown cleanser classification basis');r[basisField]++;
   const e=q&&getProductEvidenceStatus(q);
   if(e?.formulaVerified||readOfficialFormula(null,p))r.publishedFormulaOrReviewedFlags++;
   if(e?.eligible)r.engineEvidenceEligible++;
