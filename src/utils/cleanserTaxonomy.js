@@ -37,7 +37,13 @@ export function classifyCleanser(product) {
   // Exact ID/alias + name + size + official page are all required; no name-only joins.
   const ids=[product.id,...(product.legacyLookupIds??[]),product.formulaLookupId,product.experienceLookupId].filter(Boolean);
   const urls=[product.officialUrl,...(product.evidence?.sources??[]).filter(x=>x.sourceType==='official_domestic_product_page').map(x=>x.url)].filter(Boolean);
-  const matches=ids.map(id=>officialFormats[id]).filter(r=>r&&r.name===product.name&&r.volume===product.volume&&urls.some(url=>sameReviewedProductPage(url,r.sourceUrl)));
+  // A listed row may lack officialUrl even when its listing is the reviewed official page.
+  // Permit only exact canonical listed ID + exact reviewed HTTPS page; never arbitrary retailer or alias.
+  const matches=ids.map(id=>officialFormats[id]).filter(r=>r&&r.name===product.name&&r.volume===product.volume&&(
+    urls.some(url=>sameReviewedProductPage(url,r.sourceUrl))||
+    (!urls.length&&typeof product.id==='string'&&product.id.startsWith('listed:')&&r.id===product.id&&
+     r.sourceType==='official_domestic_product_page'&&r.sourceUrl.startsWith('https://')&&product.listingUrl===r.sourceUrl)
+  ));
   const formats=[...new Set(matches.map(r=>r.subCategory))];
   if(formats.length===1&&(!legacy||legacy===formats[0])&&(!unique.length||unique[0]===formats[0]))return {subCategory:formats[0],classificationBasis:"official_format_reviewed"};
   if(formats.length>1||(formats.length===1&&((legacy&&legacy!==formats[0])||(unique.length&&unique[0]!==formats[0]))))return {subCategory:"unknown",classificationBasis:"conflict"};
