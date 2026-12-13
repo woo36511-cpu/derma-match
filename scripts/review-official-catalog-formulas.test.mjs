@@ -4,6 +4,25 @@ import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 import { safetyReason } from "./formula-review-safety.mjs";
 
+test("reads IOPE SKU 52 only for the matching official 150ml product and single declaration", () => {
+  const product = {
+    id: "listed:9cb2446bfe2bd8c746918b6e", brand: "아이오페", name: "아이오페 바이오컨디셔닝 오일인젤",
+    category: "cleanser", sourceProductId: "52", volume: "150ml",
+    officialUrl: "https://www.iope.com/product/oil-in-gel/52/category/25/display/1/",
+  };
+  const ingredients = ["정제수", "글리세린", "판테놀", "알란토인", "1,2-헥산다이올"];
+  const panel = value => `<div class="ec-base-fold ingredient"><div class="info"><p>${value}</p></div></div>`;
+  const html = `<meta property="og:url" content="https://iope.com/product/oil-in-gel/52/">
+    <table><tr><th>상품명</th><td>바이오컨디셔닝 오일인젤</td></tr><tr><th>용량</th><td>150mL</td></tr>
+    <tr rel="자체상품코드"><th>자체상품코드</th><td>111132298</td></tr></table>${panel(ingredients.join(", "))}`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+  for (const altered of [html.replace("/52/", "/53/"), html.replace("150mL", "100mL"), html.replace("111132298", "111132299")]) {
+    assert.equal(analyzeOfficialFormula(altered, product).ingredients, undefined);
+  }
+  const conflicting = analyzeOfficialFormula(html + panel(ingredients.join(", ").replace("알란토인", "스쿠알란")), product);
+  assert.equal(conflicting.failureReason, "ingredient_declarations_conflicting");
+});
+
 test("reads iRecipe SKU 160 statutory 50g component and rejects conflicting or mismatched disclosures", () => {
   const product = { id: "listed:05b42660e50eea108a2b61c7", brand: "아이레시피", category: "moisturizer",
     name: "아이레시피 아쿠아 피토플렉스 세라 크림", volume: "50g", sourceProductId: "160",
