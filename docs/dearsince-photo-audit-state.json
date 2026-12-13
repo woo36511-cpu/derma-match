@@ -16362,5 +16362,128 @@
         "publicationAllowed": false
       }
     }
+  },
+  "photoPublicationVerification20261214_04": {
+    "checkedDate": "2026-12-14 KST",
+    "main": "5e4e797be747f6c8ff7aa121e71e35a401e2d025",
+    "photoBranchBase": "bb52fa26036cb600a028983594f2d0668a1b799e",
+    "collectionRun": 49146599985,
+    "collectionConclusion": "success",
+    "persistConclusion": "success",
+    "persistedCheckpointCommit": "bb52fa26036cb600a028983594f2d0668a1b799e",
+    "checkpointIds": 3485,
+    "reviewRequired": 379,
+    "technicalHold": 142,
+    "auditOnlyHold": 2964,
+    "automaticAttempted": 0,
+    "newCandidates": 0,
+    "sourceGap": 3533,
+    "sourceGapBrands": 423,
+    "sourceDiscoveryPlanRows": 11,
+    "reusedReviewedCatalogSourceCount": 0,
+    "effectiveSearchRowsAtCollection": 8613,
+    "missingImageReferenceAtCollection": 4041,
+    "existingPhotoAuditCheckedThisRun": 20,
+    "priorPublicationDryRunReady": 13,
+    "priorPublicationReviewQueue": 409,
+    "priorReadyAlreadyMainMapped": 0,
+    "approvalEvidenceBefore": 76,
+    "approvalEvidenceAfter": 77,
+    "reviewedProducts": 4,
+    "newDirectVisualMatches": 2,
+    "newTechnicalApprovals": 1,
+    "professionalDesignationConflict": 1,
+    "mainPhotoMapCount": 516,
+    "scheduledPublicationLastRun": 49070532579,
+    "scheduledPublicationLastConclusion": "failure; #890 merged; no subsequent scheduled success verified",
+    "pr470Mergeable": false,
+    "pr529Merged": true,
+    "pr890Merged": true,
+    "productionSearchAndRecommendationVerified": false,
+    "notes": "PR465 seed ledger records all 16 (14 visual match/rights pending, 1 official source needed, 1 variant hold). Latest collection Python 89 / app 24 tests, Chromium launch and persist success; no actual new automatic candidates. Existing publication dry-run count is from before this review, not recalculated. No new hash or production receipt. No main write, deployment, or schedule change. Four catalog identities checked against main, original candidate state unchanged.",
+    "records": {
+      "listed:7533f1713921fe85f64a517a": {
+        "status": "visual_verified",
+        "identity": {
+          "brand": "소티스",
+          "name": "퍼밍 스페시픽 유스 세럼",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%ED%8D%BC%EB%B0%8D-%EC%8A%A4%ED%8E%98%EC%8B%9C%ED%94%BD-%EC%9C%A0%EC%8A%A4-%EC%84%B8%EB%9F%BC/33/category/175/display/1/",
+          "officialUrl": null,
+          "id": "listed:7533f1713921fe85f64a517a"
+        },
+        "image": "https://aespia.co.kr/web/product/big/202603/7cd486a2c9d52e341e955dc2ecfd1b8b.jpg",
+        "sourceName": "소티스 공식 온라인몰 에스피아",
+        "sourcePage": "https://aespia.co.kr/product/%ED%8D%BC%EB%B0%8D-%EC%8A%A4%ED%8E%98%EC%8B%9C%ED%94%BD-%EC%9C%A0%EC%8A%A4-%EC%84%B8%EB%9F%BC/33/",
+        "sourceType": "official_importer_store",
+        "directImageReviewed": true,
+        "variantVerified": true,
+        "singleProductVerified": true,
+        "advertisingTextFreeVerified": true,
+        "visualEvidence": "2026-12-14 KST. Official SKU 33 page opened and linked full-size original image rendered. Single black SOTHYS pump with transparent cap, Firming-specific youth serum and 30 ml / 1.01 FL OZ label; white background, no person or added advertising. Exact existing candidate URL; no new hash asserted.",
+        "volumeEvidence": "Official SKU 33 page lists 30ml homecare and matching image label; catalog identity unchanged.",
+        "reviewedAt": "2026-12-14",
+        "sha256": null,
+        "priorCollectorSha256": "dcefa2c1e588126ce7dfd41dad865b26274414a40fb0814005e8b40abc30b667",
+        "rightsStatus": "unverified",
+        "rightsConfirmed": false,
+        "sourceTermsEvidence": "Official agreement link https://aespia.co.kr/member/mall_agreement.html unavailable to reader; existing scoped policy records unknown terms; no license inferred.",
+        "collectionAccessStatus": "Normal official product link and original image rendered in web reader; existing collector decode preserved; no new automated access authorization, hash, or production browser verification asserted.",
+        "publicationAllowed": false
+      },
+      "listed:961b3d6c3632d003c47f39aa": {
+        "status": "visual_review_identity_conflict",
+        "identity": {
+          "brand": "소티스",
+          "name": "울트라-리피드 SOS 앰플",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%94%BC%EB%93%9C-sos-%EC%95%B0%ED%94%8C/146/category/175/display/1/",
+          "officialUrl": null,
+          "id": "listed:961b3d6c3632d003c47f39aa"
+        },
+        "image": "https://aespia.co.kr/web/product/big/202603/b745f1dc72743d0231290a89c8201f1f.jpg",
+        "sourcePage": "https://aespia.co.kr/product/%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%94%BC%EB%93%9C-sos-%EC%95%B0%ED%94%8C/146/category/78/display/1/",
+        "directImageReviewed": true,
+        "priorCollectorSha256": "dcfbf6ad69323df83ccad488e9f60f694f21fb55d8a265db3d5c9033a0274656",
+        "visualEvidence": "Exact linked image displays SOTHYS Ultra-lipid SOS elixer box and three ampoules, 10 x 1ml. Packaging explicitly states PROFESSIONNEL / For beauty institute use only and not for sale, while SKU 146 official page states homecare 1ml x 10. Product designation conflict; not an approval. No fresh hash asserted.",
+        "reason": "professional_use_label_conflicts_with_homecare_listing",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Confirm current homecare retail packaging or obtain exact matching permitted alternate; do not alter catalog ID or recommendation status."
+      },
+      "listed:801e06da72b0dafe6989e059": {
+        "status": "visual_unverified",
+        "identity": {
+          "brand": "소티스",
+          "name": "일루미네이팅 페이셜 클렌저",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/239/category/174/display/1/",
+          "officialUrl": null,
+          "id": "listed:801e06da72b0dafe6989e059"
+        },
+        "image": "https://aespia.co.kr/web/product/big/202603/5fe5cc2e6b4d98ca2cee90ba6e1136aa.jpg",
+        "priorCollectorSha256": "e91c17c41c029170ea7c3da83b62718c1efbc697455c366c5561201fc739cca2",
+        "reason": "Official detail and catalog URL inaccessible to reader; no matching image newly rendered. Prior evidence retained.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted exact official page or independent source when available; do not re-download validated binary solely for this failure."
+      },
+      "listed:c609b4bc638cf37078424dce": {
+        "status": "alternative_reference_only",
+        "identity": {
+          "brand": "소티스",
+          "name": "울트라 리피드 SOS 세럼",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%94%BC%EB%93%9C-sos-%EC%84%B8%EB%9F%BC/137/category/175/display/1/",
+          "officialUrl": null,
+          "id": "listed:c609b4bc638cf37078424dce"
+        },
+        "image": "https://aespia.co.kr/web/product/big/202603/219fb93bdb2ee72dd764627fd52361eb.jpg",
+        "priorCollectorSha256": "db9543a3fdbd08af85c00ea7b7f5909869b1c0c4992746eff7910d95591802d1",
+        "sourcePage": "https://signaturem.co.kr/product/%EC%86%8C%ED%8B%B0%EC%8A%A4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%94%BC%EB%93%9C-sos-%EC%84%B8%EB%9F%BC-30ml/1847/category/1/display/7/?icid=MAIN.product_listmain_6",
+        "reason": "Retailer lists 30ml; official exact page inaccessible and no exact original or alternative photo visually confirmed. No host registered or approval.",
+        "publicationAllowed": false,
+        "nextAction": "Visually compare exact same version via accessible permitted source; keep prior hash."
+      }
+    }
   }
 }
