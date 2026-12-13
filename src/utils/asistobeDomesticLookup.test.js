@@ -19,7 +19,6 @@ test.each(cases)('registers %s in search and preserves search-only routine acces
   const otherCategory = category === 'toner' ? 'cleanser' : 'toner';
   expect(searchRoutineProducts(name, 12, false, [otherCategory]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
@@ -31,4 +30,25 @@ test.each([
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, brand: '애즈이즈투비' });
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+});
+
+const reviewedFormulaCases = [
+  ['listed:e00dafe424f2823beb558972', 34],
+  ['listed:5dfac2976537f8dcf33f5df5', 25],
+];
+
+const unreviewedFormulaIds = [
+  'listed:74c05d43c43cba9f5bba3b53',
+  'listed:743e14a2f18db5dbce79ae08',
+];
+
+test.each(reviewedFormulaCases)('publishes the reviewed formula for %s', (id, ingredientCount) => {
+  const formula = readOfficialFormula(null, getRoutineLookupProduct(id));
+  expect(formula).not.toBeNull();
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+});
+
+test('keeps ASIS TOBE products without a complete exact disclosure unverified', () => {
+  const formulas = unreviewedFormulaIds.map(id => readOfficialFormula(null, getRoutineLookupProduct(id)));
+  expect(formulas).toEqual(unreviewedFormulaIds.map(() => null));
 });
