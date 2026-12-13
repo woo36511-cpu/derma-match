@@ -15902,5 +15902,120 @@
     "newDirectTechnicalEvidence": 1,
     "newAutomaticCandidates": 0,
     "notes": "No duplicate VT approval. Source discovery remains offline; 876 excluded non-single listing rows overlap source gaps; do not infer all are valid individual products. No product ID, recommendation, main or deployment changes."
+  },
+  "photoPublicationVerification20261214_01": {
+    "checkedDate": "2026-12-14",
+    "checkedHourKST": 1,
+    "mainObserved": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
+    "collection": {
+      "runId": 49127621131,
+      "event": "push",
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "eb8a2d179d37585c85a7bea039ff68a1fa522092",
+      "checkpointBlob": "1dd3b5b50b10849d9e0f0c906d2d1a76ab050192",
+      "checkpointIds": 3485,
+      "checkpointCurrentIds": 3434,
+      "effectiveRows": 8613,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "unknownBrandCoupangListingGap": 489,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 89,
+      "appTestsPassed": 24,
+      "chromiumLaunch": "success",
+      "latestObservedScheduleRun": 49088637781
+    },
+    "publication": {
+      "approvalCount": 73,
+      "latestDryRunReadyCount": 10,
+      "candidateCount": 422,
+      "reviewQueueCount": 412,
+      "mainMapCount": 516,
+      "readyIds": [
+        "listed:51a4dbf06cd020ef410bebf7",
+        "listed:5c1fe9ec294cedd50cdb41a4",
+        "listed:68b555e939a60d7da46df494",
+        "listed:71a16856307b1d166dc1d5b1",
+        "listed:78be34277b96e359d3b3c53b",
+        "listed:93b90fa5c46780313781d43f",
+        "listed:b135e67488e399b15899c03c",
+        "listed:ccbd503e6dc86e1b28aa7501",
+        "listed:dd04bee6514ceeb27a9b49dc",
+        "listed:f410be88f988977c3a674372"
+      ],
+      "readyIdsMissingMainMap": 10,
+      "rightsStatus": "unverified for all 10 technical-ready evidence records; not permission",
+      "lastObservedScheduledPublicationRun": 49070532579,
+      "conclusion": "failure",
+      "latestPublicationWorkflowListing": "individual workflow runs endpoint unsupported; schedule list and latest run list inspected",
+      "newOperationalPublished": "unverified",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "pilot": {
+      "records": 16,
+      "previousVisualMatches": 14,
+      "unresolved": 2,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ]
+    },
+    "records": {
+      "listed:3147fa68f591af86491d213b": {
+        "image": "https://www.luvum.co.kr/web/product/big/202606/ae2e69047f97171f9d58708d75953cde.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false,
+        "nextAction": "Do not repeat same reader request; use permitted visual environment or distinct verified source."
+      },
+      "listed:43b894caab075fc2fc310f3d": {
+        "image": "https://www.luvum.co.kr/web/product/big/202609/fb37368148ec6b2636edea917d3943db.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false,
+        "nextAction": "Do not repeat same reader request; use permitted visual environment or distinct verified source."
+      },
+      "listed:5bc3afcc8b5bbd482af4c603": {
+        "image": "https://www.luvum.co.kr/web/product/big/202609/34c8724cc524ea94f63c066e823b0a28.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false,
+        "nextAction": "Do not repeat same reader request; use permitted visual environment or distinct verified source."
+      },
+      "listed:ee76ff34727a1e3f611d0b65": {
+        "image": "https://www.luvum.co.kr/web/product/big/202510/9392ad1f655728ab570600d86fb16901.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false,
+        "nextAction": "Do not repeat same reader request; use permitted visual environment or distinct verified source."
+      },
+      "listed:fbe9d31016f9a5f0e76c6e03": {
+        "image": "https://www.luvum.co.kr/web/product/big/202609/2e348aa9fe6501aae72c6403306fdb1c.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false,
+        "nextAction": "Do not repeat same reader request; use permitted visual environment or distinct verified source."
+      }
+    },
+    "newTechnicalApprovals": 0,
+    "newCandidates": 0,
+    "notes": "Bellflower SKU 96/114/268 reference URLs remain known restricted/unverified robots; no policy expansion. Duplicate unsuccessful visual reads not counted as new research. Existing publication owner should verify missed scheduled slots; do not independently dispatch deployment. Resolve source routing rather than repeat denied/restricted URLs. No changes to approval, photo map, checkpoint, product IDs, recommendation code or schedule."
   }
 }
