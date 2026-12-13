@@ -38,15 +38,15 @@ test('isolated staging failure blocks publication',()=>{
 
 const {retryPhotoPublication,slotAt,PHOTO_PATHS}=require('./retry-photo-publication.cjs');
 const slot='2026-12-08T19:15Z';
-function retryFixture({refs=['new','new'],slots=[slot,slot,slot],paths=[PHOTO_PATHS[0]],changes=[PHOTO_PATHS[1]],used=false,descendant=true,validationFailure=false}={}){
+function retryFixture({refs=['new','new'],slots=[slot,slot,slot],paths=[PHOTO_PATHS[0]],changes=[PHOTO_PATHS[1]],used=false,descendant=true,validationFailure=false,pushFailures=0}={}){
   const calls=[];
   return {calls,io:{
-    slot:()=>slots.shift(),initialPaths:()=>paths,initialBase:()=> 'old',
+    slot:()=>slots.length ? slots.shift() : slot,initialPaths:()=>paths,initialBase:()=> 'old',
     fetchMain:()=>{calls.push('fetch');return refs.shift();},
     isDescendant:()=>descendant,used:()=>used,
-    checkout:s=>calls.push('checkout:'+s),install:()=>calls.push('install'),
+    checkout:s=>calls.push('checkout:'+s),discard:()=>calls.push('discard'),install:()=>calls.push('install'),
     pin:()=>calls.push('pin'),validate:()=>{calls.push('validate');if(validationFailure)throw new Error('regression failed');},
-    changed:()=>changes,commit:s=>calls.push('commit:'+s),push:()=>calls.push('push')
+    changed:()=>changes,commit:s=>calls.push('commit:'+s),push:()=>{calls.push('push');if(pushFailures-- > 0)throw new Error('push rejected');}
   }};
 }
 test('photo retry uses latest baseline and full validation, not original diff',()=>{
@@ -59,8 +59,33 @@ test('same main or rewritten main does not retry',()=>{
 test('already consumed slot stops without publishing',()=>{
   const f=retryFixture({used:true});assert.equal(retryPhotoPublication(slot,f.io),'slot_already_used');assert.deepEqual(f.calls,['fetch']);
 });
-test('concurrent advance during retry fails without pushing',()=>{
-  const f=retryFixture({refs:['new','newer']});assert.throws(()=>retryPhotoPublication(slot,f.io),/retry exhausted/);assert(!f.calls.includes('push'));
+test('concurrent advance discards only staged photos and fully revalidates the new main',()=>{
+  const f=retryFixture({refs:['new','newer','newer']});
+  assert.equal(retryPhotoPublication(slot,f.io),'retried');
+  assert.deepEqual(f.calls,['fetch','checkout:new','install','pin','validate','fetch','discard','checkout:newer','install','pin','validate','fetch','commit:'+slot,'push']);
+});
+test('repeated concurrent movement is bounded to three fresh validations',()=>{
+  const f=retryFixture({refs:['new','newer','third','fourth']});
+  assert.throws(()=>retryPhotoPublication(slot,f.io),/retry exhausted/);
+  assert.equal(f.calls.filter(x=>x==='validate').length,3);
+  assert(!f.calls.includes('push'));
+});
+test('fast-forward push race revalidates rather than reusing a stale commit',()=>{
+  const f=retryFixture({refs:['new','new','newer','newer'],pushFailures:1});
+  assert.equal(retryPhotoPublication(slot,f.io),'retried');
+  assert.equal(f.calls.filter(x=>x==='validate').length,2);
+  assert.equal(f.calls.filter(x=>x==='push').length,2);
+});
+test('push failure without forward movement fails closed',()=>{
+  const f=retryFixture({refs:['new','new','new'],pushFailures:1});
+  assert.throws(()=>retryPhotoPublication(slot,f.io),/push rejected/);
+  assert.equal(f.calls.filter(x=>x==='validate').length,1);
+});
+test('history rewrite during validation is rejected',()=>{
+  const f=retryFixture({refs:['new','rewritten']});
+  f.io.isDescendant=(a,b)=>a==='old';
+  assert.throws(()=>retryPhotoPublication(slot,f.io),/history rewritten/);
+  assert(!f.calls.includes('push'));
 });
 test('expired slot before or after validation blocks retry',()=>{
   for(const slots of [['2026-12-09T01:15Z'],[slot,'2026-12-09T01:15Z'],[slot,slot,'2026-12-09T01:15Z']]){
