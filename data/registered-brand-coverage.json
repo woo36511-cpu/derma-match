@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T00:46:54Z",
-  "baseCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+  "updatedAt": "2026-12-13T02:47:26.585Z",
+  "baseCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아크웰",
+  "nextBrandKey": "아타가",
   "counts": {
     "queue": 475,
-    "brandsChecked": 280,
+    "brandsChecked": 281,
     "brandsFullyCovered": 12,
-    "newCandidates": 92,
-    "pendingPublication": 82
+    "newCandidates": 94,
+    "pendingPublication": 84
   },
   "brands": {
     "스콧해미쉬": {
@@ -65343,9 +65343,10 @@
           "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C938745524",
           "checkedAt": "2026-12-13T00:46:54Z",
           "discontinuedStatus": "unconfirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 883,
-          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5"
+          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+          "mainCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06"
         },
         {
           "id": "listed:42c3ecd18e299590047f2104",
@@ -65362,9 +65363,10 @@
           "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C979748778",
           "checkedAt": "2026-12-13T00:46:54Z",
           "discontinuedStatus": "unconfirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 883,
-          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5"
+          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+          "mainCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06"
         },
         {
           "id": "listed:ac852b50752bf74dc56373a8",
@@ -65381,9 +65383,10 @@
           "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=E477325323",
           "checkedAt": "2026-12-13T00:46:54Z",
           "discontinuedStatus": "unconfirmed",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 883,
-          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5"
+          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+          "mainCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06"
         }
       ],
       "comparisonPending": [
@@ -65428,23 +65431,191 @@
         "공식 웹사이트·공식 네이버 스토어 전체상품 및 사이트맵",
         "올리브영 브랜드관 전체상품 마지막 페이지"
       ],
-      "nextAction": "공식 판매처의 단품·기획 버전 4건 재대조. 신규 조사 아크웰부터 진행."
+      "nextAction": "신규 3종 main 병합 완료. 다음 허용 운영 배포에 포함하고 보류 단품·기획 버전 4건은 후속 재대조."
+    },
+    "아크웰": {
+      "brand": "아크웰",
+      "aliases": [
+        "아크웰",
+        "ACWELL"
+      ],
+      "checkedAt": "2026-12-13T02:47:26.585Z",
+      "status": "partial",
+      "sources": [
+        {
+          "scope": "국내 공식몰 ACWELL ALL",
+          "url": "https://e-giverny.com/category/all/60/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 2,
+          "status": "partial",
+          "itemsObserved": 22,
+          "note": "현행 화면에서 22 items와 1/2 표시 확인. 공개 검색 인덱스에서 2페이지의 해외전용·대용량 항목까지 대조했으나 직접 2페이지 본문은 공개 조회 도구에서 열리지 않아 전수 완료로 처리하지 않음."
+        },
+        {
+          "scope": "국내 공식몰 개별 상품 상세",
+          "url": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EB%A6%AC%EC%96%BC-%EC%95%84%EC%BF%A0%EC%95%84-%EC%A7%84%EC%A0%95-%EC%8A%A4%ED%82%A8-%ED%8C%A8%EB%93%9C-60%EB%A7%A4170ml/433/category/60/display/1/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "product_identity_confirmed"
+        },
+        {
+          "scope": "국내 공식몰 개별 상품 상세",
+          "url": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/89/category/60/display/1/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "product_identity_confirmed"
+        },
+        {
+          "scope": "올리브영 브랜드관",
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001661",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "클렌징·스킨케어 카테고리 노출 확인. 전체상품 마지막 페이지 미확인."
+        },
+        {
+          "scope": "과거 공식몰 27개 목록 공개 인덱스",
+          "url": "https://www.e-giverny.com/goods/goods_list.php?cateCd=023002",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "historical_conflict_reference",
+          "note": "3개월 전 색인에는 티트리 앰플·리얼 아쿠아 앰플이 있으나 현행 22개 ALL 목록에서는 빠짐. 단종 확정 없이 별도 대기."
+        }
+      ],
+      "categories": {
+        "cleanser": "현행 공식 ALL의 팩 클렌저·포어 젤 폼·버블 프리 젤과 기존 검색 7행 대조. 확인된 누락 없음.",
+        "toner": "150ml·300ml 클렌징 토너와 리얼 아쿠아 토너는 기존 ID 유지. 현행 공식 상세·용량·사진이 확인된 토너 패드 2종을 신규 후보로 등록.",
+        "serum": "현행 공식 ALL의 어드밴스 세럼은 기존 ID 유지. 과거 목록의 티트리 앰플 80ml와 리얼 아쿠아 앰플은 현행 목록 이탈로 버전·단종 대기.",
+        "moisturizer": "리얼 아쿠아 크림·로션, 아쿠아 클리니티 크림, 익스트림 모이스처 크림은 기존 ID 유지. 리미티드 에디션은 동일 본품 중복, 아이크림·해외전용 크림 제외."
+      },
+      "candidates": [
+        {
+          "id": "listed:6ef5789c5047bd7b1072828a",
+          "name": "아크웰 리얼 아쿠아 진정 스킨 패드",
+          "brand": "아크웰",
+          "brandAlias": "ACWELL",
+          "category": "toner",
+          "volume": "170ml",
+          "unitCount": "60매",
+          "sourceProductId": "433",
+          "listingUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EB%A6%AC%EC%96%BC-%EC%95%84%EC%BF%A0%EC%95%84-%EC%A7%84%EC%A0%95-%EC%8A%A4%ED%82%A8-%ED%8C%A8%EB%93%9C-60%EB%A7%A4170ml/433/category/60/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg3178b96998787081/bnh2026/web/product/big/20261127/79d3b1cd8d764730cc744e82a769d2e3.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-13",
+          "stockStatus": "official_detail_current_stock_unconfirmed",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_primary_product_image",
+          "status": "pr_open_ci_pending",
+          "pr": 884,
+          "prHead": "73f762aafa8ad417252388941c6b862cd00c37db"
+        },
+        {
+          "id": "listed:cc81c5d1bb9a16d49a8d57a7",
+          "name": "아크웰 감초수 PH 밸런싱 토너 패드",
+          "brand": "아크웰",
+          "brandAlias": "ACWELL",
+          "category": "toner",
+          "volume": "160ml",
+          "unitCount": "70매",
+          "sourceProductId": "89",
+          "listingUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/89/category/60/display/1/",
+          "image": "https://ecimg.cafe24img.com/pg3178b96998787081/bnh2026/web/product/big/shop1_83211ed4a812c1319a83116fab0f64ef.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-13",
+          "stockStatus": "official_detail_current_stock_unconfirmed",
+          "discontinuedStatus": "not_confirmed",
+          "imageStatus": "official_primary_product_image",
+          "status": "pr_open_ci_pending",
+          "pr": 884,
+          "prHead": "73f762aafa8ad417252388941c6b862cd00c37db"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "아크웰 티트리 블레미쉬 컨트롤 앰플 80ml",
+          "category": "serum",
+          "sourceUrl": "https://www.e-giverny.com/goods/goods_list.php?cateCd=023002",
+          "checkedAt": "2026-12-13",
+          "status": "pending_current_domestic_listing_or_discontinuation",
+          "observation": "과거 공식 27개 목록과 국내 판매처 상세에는 있으나 현행 공식 22개 ALL 목록에는 없음.",
+          "nextAction": "현행 공식 판매 여부 또는 국내 단종 고시 대조."
+        },
+        {
+          "name": "아크웰 리얼 아쿠아 밸런싱 앰플",
+          "category": "serum",
+          "sourceUrl": "https://www.e-giverny.com/acwell/",
+          "checkedAt": "2026-12-13",
+          "status": "pending_current_domestic_listing_or_discontinuation",
+          "observation": "과거 공식 목록에서 품절로 노출됐으나 현행 공식 22개 ALL 목록에는 없음.",
+          "nextAction": "현행 공식 판매 여부 또는 국내 단종 고시 대조."
+        }
+      ],
+      "existingLookupIds": [
+        "listed:6308a7ae9e61c5bca5c0de61",
+        "listed:d77f1f948cbf61652411afc0",
+        "listed:0036dc1d524748d185dd78a6",
+        "listed:9a0f7262216a8480336ad0e9",
+        "listed:bdcdf840f9428c149adfc777",
+        "listed:f921810385782d1473fceb94",
+        "listed:2fdbb4fbf7b5e2e2022476ec",
+        "listed:25183caed70724dbbb23cb97",
+        "listed:fa1003149764b2f8a689406f",
+        "listed:b225b6c07d402715ec175257",
+        "listed:9031a156367e15c4f5bb6fbf",
+        "listed:694a861abb1301716ba7daaa",
+        "listed:f6b960e76f52c2e2bb72f486",
+        "listed:8efab7b3dc424061894c68e8"
+      ],
+      "excluded": [
+        {
+          "name": "아크웰 리얼 아쿠아 밸런싱 크림 (리미티드 에디션)",
+          "reason": "same_base_product_limited_package"
+        },
+        {
+          "name": "아크웰 감초수 pH 밸런싱 인텐시브 아이크림",
+          "reason": "eye_care"
+        },
+        {
+          "name": "아크웰 아쿠아 클리니티 톤업 크림(해외전용)",
+          "reason": "overseas_only"
+        },
+        {
+          "name": "아크웰 감초수 펩타이드 퍼밍 크림(해외전용)",
+          "reason": "overseas_only"
+        }
+      ],
+      "unconfirmed": [
+        "공식 ALL 2페이지 직접 본문",
+        "올리브영 브랜드관 마지막 페이지",
+        "현행 목록에서 빠진 앰플 2종의 국내 단종 여부"
+      ],
+      "nextAction": "PR #884 최신 head 전체 CI 확인 후 병합. 다음 브랜드 아타가를 조사하며 아크웰 공식 ALL 2페이지 직접 확인 경로가 생기면 소량 재검토."
     }
   },
   "publication": {
     "checkedAt": "2026-12-13T00:46:54Z",
     "latestPendingProductionGate": {
-      "status": "slot_used_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-13T00:46:54Z",
-      "latestMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
-      "latestValidatedMain": "8cf6956494fdb5509425a0a785aeebd50e779e5c",
-      "mainWorkflowRunId": 49044093179,
+      "status": "waiting_minimum_six_hour_interval",
+      "checkedAt": "2026-12-13T02:47:26.585Z",
+      "latestMain": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+      "latestValidatedMain": "0ed2927c1a7feb39c4b5e4601bcee377bfa18f18",
+      "mainWorkflowRunId": 49054151540,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "productionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
       "aliasDeploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
       "latestRequestCreatedAt": "2026-12-12T21:45:33.518Z",
-      "slotStartedAt": "2026-12-12T19:15:00.000Z",
+      "slotStartedAt": "2026-12-13T01:15:00.000Z",
       "nextEligibleAt": "2026-12-13T03:45:33.518Z",
       "requestCreatedThisRound": false,
       "pendingSearchLookupIds": [
@@ -65453,9 +65624,12 @@
         "listed:c69f8d66a14df62e62b2188f",
         "listed:ffff767d128ba05b9b8c45c3",
         "listed:c0a87efbace0831b3efe5b35",
-        "listed:6e2c436dd0f866431ac3ad33"
+        "listed:6e2c436dd0f866431ac3ad33",
+        "listed:d170f9c93e95135109d70df9",
+        "listed:42c3ecd18e299590047f2104",
+        "listed:ac852b50752bf74dc56373a8"
       ],
-      "note": "운영 alias와 요청 이력 확인. 한국시간 06:45:33 직전 요청으로 현재 구간 사용 완료, 다음 요청 허용 하한 12:45:33. 이전 한도 거절 이후 정상 요청 성공 확인.",
+      "note": "운영 alias와 최근 요청 이력 재확인. 한국시간 11시대 회차는 직전 요청 후 6시간 하한(12:45:33) 전이므로 요청하지 않음. 최신 main push CI는 별도 진행 중.",
       "productionSearchLookupIdsAwaitingUi": []
     },
     "latestBrandCycleDeployment": {
@@ -65558,17 +65732,16 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+    "mainCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
     "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 883,
-    "newPrHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+    "newPr": 884,
+    "newPrHead": "73f762aafa8ad417252388941c6b862cd00c37db",
     "newPrStatus": "open_ci_pending",
     "newlySubmitted": [
-      "listed:d170f9c93e95135109d70df9",
-      "listed:42c3ecd18e299590047f2104",
-      "listed:ac852b50752bf74dc56373a8"
+      "listed:6ef5789c5047bd7b1072828a",
+      "listed:cc81c5d1bb9a16d49a8d57a7"
     ],
     "latestReadyProductionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
     "latestReadyProductionAt": "2026-12-12T21:46:10.860Z",
@@ -65645,7 +65818,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
     "aliasCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
-    "aliasCheckedAt": "2026-12-13T00:46:54Z",
+    "aliasCheckedAt": "2026-12-13T02:47:26.585Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -66938,102 +67111,102 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-13T00:46:54Z",
+    "checkedAt": "2026-12-13T02:47:26.585Z",
     "checkedBrands": [
-      "아크네스"
+      "아크웰"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
+    "recheckedBrands": [],
     "newCandidates": [
+      "listed:6ef5789c5047bd7b1072828a",
+      "listed:cc81c5d1bb9a16d49a8d57a7"
+    ],
+    "newCandidateProductLines": 2,
+    "pendingIdentityOrPhotoCount": 2,
+    "mainSearchRegistered": [
       "listed:d170f9c93e95135109d70df9",
       "listed:42c3ecd18e299590047f2104",
       "listed:ac852b50752bf74dc56373a8"
     ],
-    "newCandidateProductLines": 3,
-    "pendingIdentityOrPhotoCount": 4,
-    "mainSearchRegistered": [
-      "listed:6e2c436dd0f866431ac3ad33"
-    ],
     "productionSearchVerified": [],
-    "nextBrandKey": "아크웰",
+    "nextBrandKey": "아타가",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 웹사이트·공식 네이버 스토어 전체상품 및 사이트맵",
-      "올리브영 브랜드관 전체상품 마지막 페이지"
+      "공식 ACWELL ALL 2페이지 직접 본문",
+      "올리브영 브랜드관 마지막 페이지",
+      "현행 공식 목록에서 빠진 앰플 2종의 국내 판매·단종 상태"
     ],
     "cumulativeProgress": {
-      "checked": 280,
+      "checked": 281,
       "queue": 475,
-      "percent": 58.95,
+      "percent": 59.16,
       "fullyCovered": 12
     },
     "queueValidation": {
-      "latestMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
-      "checkedRetailRows": 4278,
-      "note": "새 병합은 기존 대기열 브랜드 아임프롬. 아크네스의 기존 검색 원본 4종과 기본 카탈로그 대조."
+      "latestMain": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+      "checkedRetailRows": 4281,
+      "note": "아크네스 3종 main 병합 후 아크웰 기존 14행과 현행 공식 22개 목록 대조."
     },
-    "latestObservedMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+    "latestObservedMain": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
     "searchPrs": [
       {
-        "pr": 881,
-        "head": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
-        "mainCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+        "pr": 883,
+        "head": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+        "mainCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
         "lookupIds": [
-          "listed:6e2c436dd0f866431ac3ad33"
+          "listed:d170f9c93e95135109d70df9",
+          "listed:42c3ecd18e299590047f2104",
+          "listed:ac852b50752bf74dc56373a8"
         ],
         "status": "merged_awaiting_production",
         "workflowRuns": [
           {
-            "id": 49041308195,
-            "name": "Product and app regression checks",
+            "id": 49047449063,
+            "name": "Qualification approval proposal",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 49041308194,
+            "id": 49047449001,
             "name": "Basic care approval contract review",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 49041308229,
+            "id": 49047449032,
             "name": "Qualification evidence dry run",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 49041308188,
-            "name": "Qualification approval proposal",
+            "id": 49047449008,
+            "name": "Product and app regression checks",
             "status": "completed",
             "conclusion": "success"
           }
         ]
       },
       {
-        "pr": 883,
-        "head": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+        "pr": 884,
+        "head": "73f762aafa8ad417252388941c6b862cd00c37db",
         "lookupIds": [
-          "listed:d170f9c93e95135109d70df9",
-          "listed:42c3ecd18e299590047f2104",
-          "listed:ac852b50752bf74dc56373a8"
+          "listed:6ef5789c5047bd7b1072828a",
+          "listed:cc81c5d1bb9a16d49a8d57a7"
         ],
-        "status": "open_ci_pending",
-        "localSearchTestsPassed": 35
+        "status": "open_ci_pending"
       }
     ],
     "publication": {
-      "status": "slot_used_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-13T00:46:54Z",
-      "latestMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
-      "latestValidatedMain": "8cf6956494fdb5509425a0a785aeebd50e779e5c",
-      "mainWorkflowRunId": 49044093179,
+      "status": "waiting_minimum_six_hour_interval",
+      "checkedAt": "2026-12-13T02:47:26.585Z",
+      "latestMain": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+      "latestValidatedMain": "0ed2927c1a7feb39c4b5e4601bcee377bfa18f18",
+      "mainWorkflowRunId": 49054151540,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "productionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
       "aliasDeploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
       "latestRequestCreatedAt": "2026-12-12T21:45:33.518Z",
-      "slotStartedAt": "2026-12-12T19:15:00.000Z",
+      "slotStartedAt": "2026-12-13T01:15:00.000Z",
       "nextEligibleAt": "2026-12-13T03:45:33.518Z",
       "requestCreatedThisRound": false,
       "pendingSearchLookupIds": [
@@ -67042,9 +67215,12 @@
         "listed:c69f8d66a14df62e62b2188f",
         "listed:ffff767d128ba05b9b8c45c3",
         "listed:c0a87efbace0831b3efe5b35",
-        "listed:6e2c436dd0f866431ac3ad33"
+        "listed:6e2c436dd0f866431ac3ad33",
+        "listed:d170f9c93e95135109d70df9",
+        "listed:42c3ecd18e299590047f2104",
+        "listed:ac852b50752bf74dc56373a8"
       ],
-      "note": "운영 alias와 요청 이력 확인. 한국시간 06:45:33 직전 요청으로 현재 구간 사용 완료, 다음 요청 허용 하한 12:45:33. 이전 한도 거절 이후 정상 요청 성공 확인.",
+      "note": "운영 alias와 최근 요청 이력 재확인. 한국시간 11시대 회차는 직전 요청 후 6시간 하한(12:45:33) 전이므로 요청하지 않음. 최신 main push CI는 별도 진행 중.",
       "productionSearchLookupIdsAwaitingUi": []
     }
   },
