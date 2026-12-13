@@ -15811,5 +15811,96 @@
     "newDirectTechnicalEvidence": 2,
     "newAutomaticCandidates": 0,
     "notes": "No re-download for hash; known image URLs reviewed visually via linked source page only. No permission claims, product IDs, recommendation, schedule, main or deployment changes."
+  },
+  "photoPublicationVerification20261214_00": {
+    "checkedDate": "2026-12-14",
+    "checkedHourKST": 0,
+    "mainObserved": "691411a1a4ab300edf3cd80bc1e07c4b84dc172e",
+    "collection": {
+      "runId": 49121198813,
+      "event": "push",
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "4942dcd4e4d834a4c6accf35f95fa1f371b056ac",
+      "checkpointBlob": "03d2cb90c66308515fcfa2c18af692794d5f1aae",
+      "checkpointIds": 3485,
+      "checkpointCurrentIds": 3434,
+      "effectiveRows": 8613,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTestsPassed": 89,
+      "latestScheduleRun": 49088637781
+    },
+    "publication": {
+      "approvalCountBefore": 72,
+      "approvalCountAfter": 73,
+      "latestDryRunReadyCount": 9,
+      "candidateCount": 422,
+      "mainMapCount": 516,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true,
+      "lastObservedScheduledPublicationRun": 49070532579,
+      "conclusion": "failure",
+      "newOperationalPublished": "unverified",
+      "productionBrowserVerified": false,
+      "newApprovalDryRun": "not yet verified"
+    },
+    "pilot": {
+      "records": 16,
+      "previousVisualMatches": 14,
+      "unresolved": 2
+    },
+    "records": {
+      "listed:5c1fe9ec294cedd50cdb41a4": {
+        "name": "리컨스트럭티브 유스 세럼",
+        "sourcePage": "https://aespia.co.kr/product/%EB%A6%AC%EC%BB%A8%EC%8A%A4%ED%8A%B8%EB%9F%AD%ED%8B%B0%EB%B8%8C-%EC%9C%A0%EC%8A%A4-%EC%84%B8%EB%9F%BC/35/category/175/display/1/",
+        "observedReferencePage": "https://aespia.co.kr/product/리컨스트럭티브-유스-세럼/35/",
+        "officialSku": "35",
+        "observedVolume": "30ml",
+        "image": "https://aespia.co.kr/web/product/big/202603/0cbae6928a837baaba743a3f1fe77548.jpg",
+        "priorCollectorSha256": "18c5a31202e13d3a3a3311b3f4d3b9de9f71de7310a2ee4f2d09fa43589e3934",
+        "directImageReviewed": true,
+        "visualEvidence": "Official Korean importer SKU 35 detail shows homecare 30ml. Linked original image rendered: single black SOTHYS Paris pump bottle with transparent cap, label Reconstructive youth serum and 30 ml / 1.01 FL OZ; no person or separately inserted advertising. Exact previously collected image URL; no fresh hash asserted.",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      "listed:086ce319196bc1eb79ad4b83": {
+        "name": "[품절] 인텐시브 하이드레이팅 세럼",
+        "sourcePage": "https://aespia.co.kr/product/%ED%92%88%EC%A0%88-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EC%84%B8%EB%9F%BC/143/category/175/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202603/9dce300425dd740ed340f25c9b58e596.jpg",
+        "priorCollectorSha256": "5849c4bf580904a6cec3f74a976c6f02e8a2af3f71a1d24461e532d456bb155e",
+        "directImageReviewed": false,
+        "reason": "Official detail reader unavailable; existing candidate retained. No new visual approval.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted official linked preview when available."
+      },
+      "listed:24b04c693a42328e1a035f79": {
+        "name": "리덴시파잉 유스 크림",
+        "sourcePage": "https://aespia.co.kr/product/%EB%A6%AC%EB%8D%B4%EC%8B%9C%ED%8C%8C%EC%9E%89-%EC%9C%A0%EC%8A%A4-%ED%81%AC%EB%A6%BC/183/category/176/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202305/548ac37fc2ec795459e91bccc18824bc.jpg",
+        "priorCollectorSha256": "ae3a913d28ff22d8ebdb7c1f73fcf0d3eb89e07aa5d5e16d7a744faf610726f6",
+        "directImageReviewed": false,
+        "reason": "Official detail reader unavailable; existing candidate retained. No new visual approval.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted official linked preview when available."
+      }
+    },
+    "duplicateReferencesExcluded": [
+      "lookup:vt:1914",
+      "listed:10be02daf5b129a074122"
+    ],
+    "newDirectTechnicalEvidence": 1,
+    "newAutomaticCandidates": 0,
+    "notes": "No duplicate VT approval. Source discovery remains offline; 876 excluded non-single listing rows overlap source gaps; do not infer all are valid individual products. No product ID, recommendation, main or deployment changes."
   }
 }
