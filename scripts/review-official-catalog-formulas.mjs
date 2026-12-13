@@ -26,10 +26,18 @@ function* descendants(node) {
   for (const child of node.childNodes ?? []) yield* descendants(child);
 }
 
-function iopeOilInGelFields(html, product, standardFields) {
-  if (product.id !== "listed:9cb2446bfe2bd8c746918b6e" || product.sourceProductId !== "52" ||
-      product.category !== "cleanser" || product.volume !== "150ml" ||
-      !/^https:\/\/www\.iope\.com\/product\/[^/]+\/52\/category\/25\/display\/1\/$/u.test(product.officialUrl)) return standardFields;
+const iopeReviewedListedProducts = new Map([
+  ["listed:9cb2446bfe2bd8c746918b6e", { sku: "52", category: "cleanser", code: "111132298" }],
+  ["listed:c69f8d66a14df62e62b2188f", { sku: "46", category: "toner", code: "111132181" }],
+  ["listed:ffff767d128ba05b9b8c45c3", { sku: "20", category: "toner", code: "111132245" }],
+  ["listed:c0a87efbace0831b3efe5b35", { sku: "19", category: "moisturizer", code: "111132248" }],
+]);
+
+function iopeReviewedListedFields(html, product, standardFields) {
+  const reviewed = iopeReviewedListedProducts.get(product.id);
+  if (!reviewed || product.sourceProductId !== reviewed.sku || product.category !== reviewed.category ||
+      product.volume !== "150ml" ||
+      !new RegExp(`^https://www\\.iope\\.com/product/[^/]+/${reviewed.sku}/category/25/display/1/$`, "u").test(product.officialUrl)) return standardFields;
   const nodes = [...descendants(parse5.parse(html))];
   const attr = (node, key) => node.attrs?.find(item => item.name === key)?.value;
   const withClass = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
@@ -38,8 +46,9 @@ function iopeOilInGelFields(html, product, standardFields) {
   const canonicals = nodes.filter(node => attr(node, "property") === "og:url");
   const canonicalUrl = attr(canonicals[0] ?? {}, "content");
   const codes = nodes.filter(node => node.nodeName === "tr" && attr(node, "rel") === "자체상품코드");
-  if (canonicals.length !== 1 || !/^https:\/\/(?:www\.)?iope\.com\/product\/[^/]+\/52\/$/u.test(canonicalUrl) ||
-      codes.length !== 1 || text(codes[0]).replace(/\s/gu, "") !== "자체상품코드111132298") return standardFields;
+  if (canonicals.length !== 1 ||
+      !new RegExp(`^https://(?:www\\.)?iope\\.com/product/[^/]+/${reviewed.sku}/$`, "u").test(canonicalUrl) ||
+      codes.length !== 1 || text(codes[0]).replace(/\s/gu, "") !== `자체상품코드${reviewed.code}`) return standardFields;
   const declarations = nodes.filter(node => withClass(node, "ec-base-fold") && withClass(node, "ingredient"))
     .flatMap(node => [...descendants(node)].filter(child => withClass(child, "info")))
     .flatMap(node => node.childNodes.filter(child => child.nodeName === "p").map(text)).filter(Boolean);
@@ -373,7 +382,7 @@ export function analyzeOfficialFormula(html, product) {
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = standardFields;
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
-  if (product.brand === "아이오페") fields = iopeOilInGelFields(html, product, standardFields);
+  if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
   // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
   if (product.id === "listed:6360979ff31a485a3140337c" && product.brand === "아누아" &&
       product.category === "moisturizer" && product.volume === "150ml" &&
