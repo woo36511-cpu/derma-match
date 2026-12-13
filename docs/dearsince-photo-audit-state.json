@@ -14944,5 +14944,94 @@
     "notes": [
       "Compared previous ledger and checkpoint with current main map; no duplicate ID or image URL in checked records. Existing latest collection log shows no attempted candidates; 489 brand-unidentified gap rows, 423 brands total and only 11 offline discovery-plan rows. The exact reason for missing publication runs is not verified. Existing constraints kept; no policy, workflow, catalog ID, recommendation or deployment changes."
     ]
+  },
+  "photoPublicationVerification20261213_10": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 10,
+    "mainObserved": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+    "collection": {
+      "latestCompletedRun": 49045450754,
+      "latestScheduledRun": 49018945048,
+      "checkpointSha": "6973a7d1270d25ee6a158f6826b5cfc2a4016498",
+      "checkpointIds": 3449,
+      "effectiveRows": 8577,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReady": 0,
+      "retryReady": 0,
+      "attempted": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "healthy": 492,
+      "unknown": 2463,
+      "pythonTests": 89,
+      "appTests": 24,
+      "persistCommit": "df821d75dc54e6dfd415f393128e7836bd228323"
+    },
+    "publication": {
+      "mainMapCount": 516,
+      "readyCount": 2,
+      "reviewQueueCount": 417,
+      "lastObservedScheduledPublicationRun": 48961406208,
+      "pr470Merged": false,
+      "pr470Mergeable": null,
+      "pr529Merged": true,
+      "gitAutoDeploymentDisabled": true,
+      "actualSearchAndRecommendationBrowserVerified": false
+    },
+    "records": {
+      "listed:8107ea6163d256e71dee1ae0": {
+        "name": "라로슈포제 에빠끌라 AI 15ml",
+        "volume": "15ml",
+        "effectiveIdentityEvidence": "Actual search export 49045450754 sourceGapPriority; listing title 15ml, structured volume null.",
+        "listingPage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000183516",
+        "officialPage": "https://www.larocheposay.co.kr/product/view/701.do",
+        "officialCatalogId": "701",
+        "alternateOfficialPage": "https://www.larocheposay.co.kr/product/view/3383.do",
+        "identityEvidence": "Official pages and exact retailer title agree on Effaclar A.I. 15ml; official representative photo not exposed in reader.",
+        "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018351601ko.jpg?l=ko",
+        "directImageReviewed": true,
+        "visualEvidence": "White Effaclar A.I. tube with teal background held by gloved hand; exclude hand/usage staging under existing visual policy. Volume not readable on front.",
+        "otherImageAttempts": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018351602ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018351603ko.jpg?l=ko"
+        ],
+        "otherImageStatus": "Reader inaccessible; no retries or access bypass.",
+        "rightsStatus": "unverified; no automated host authorization",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find plain exact product image from independently permitted source; do not repeat inaccessible URLs without changed access."
+      },
+      "listed:02d3397bbcd0ccb1ab793a56": {
+        "name": "더페이스샵 닥터벨머 비타 세린 톤결 세럼",
+        "volume": "45ml",
+        "effectiveIdentityEvidence": "Actual search export 49045450754 sourceGapPriority; title 45ml, structured volume null.",
+        "listingPage": "https://www.coupang.com/vp/products/1380349720",
+        "officialPage": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF014886",
+        "officialCatalogId": "AF014886",
+        "alternateOfficialPage": "https://www.lgcaremall.com/product/detail/A50009767",
+        "identityEvidence": "Brand detail title and LG H&H family mall 45ML product notice match listing title; no extra SKU association inferred.",
+        "image": "https://image.ethefaceshop.com/tfsshopWebSrc/upload/product/202205/AF014886_01_1.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Three matching orange Dr. Belmeur Vita Serine bottles with silver caps on yellow background; no person or inserted advertising text; actual volume not readable. Same product multiple bottles is not itself disqualifying.",
+        "rightsPolicyUrl": "https://www.thefaceshop.com/mall/product/product-view.jsp?dpid=AF014886",
+        "rightsStatus": "Product page expressly prohibits unauthorized copying and use of product images/content. Reference only.",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted same-product reference, preferably plain bottle photo. No host registration or use of restricted image."
+      }
+    },
+    "newSourcePages": 4,
+    "newDirectVisualReferences": 2,
+    "newDirectVisualApprovals": 0,
+    "newAutomaticCandidates": 0,
+    "newOperationalPublished": 0,
+    "notes": [
+      "Source discovery plan is report-only, 11 rows, mostly already recorded restricted or unresolved references. Source reuse does not authorize new hosts; actual eligible queue remains empty. No new code, product IDs, recommendation, main, schedule or deployment changes.",
+      "Original 16 pilot records reviewed: 15 not in current checkpoint, one hold; none mapped under those exact IDs. No re-download of verified images. Actual current search identity for all 16 not established this run."
+    ]
   }
 }
