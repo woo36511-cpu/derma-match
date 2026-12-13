@@ -66936,7 +66936,7 @@
       ],
       "candidates": [
         {
-          "id": "listed:e00dafe424f2823beb558972f",
+          "id": "listed:e00dafe424f2823beb558972",
           "name": "애즈이즈투비 pH 밸런싱 젤 클렌저",
           "brand": "애즈이즈투비",
           "brandAlias": "ASIS TOBE",
@@ -66951,10 +66951,10 @@
           "discontinuedStatus": "unknown",
           "registration": "open_pr_ci_pending",
           "pr": 900,
-          "prHead": "63ebd633bb3425f020590f93275b7c01d2bcf637"
+          "prHead": "fd8360e59358596fef517ba1c091ac1fca8ab59b"
         },
         {
-          "id": "listed:74c05d43c43cba9f5bba3b53e",
+          "id": "listed:74c05d43c43cba9f5bba3b53",
           "name": "애즈이즈투비 포레스트 릴렉싱 토너",
           "brand": "애즈이즈투비",
           "brandAlias": "ASIS TOBE",
@@ -66969,10 +66969,10 @@
           "discontinuedStatus": "unknown",
           "registration": "open_pr_ci_pending",
           "pr": 900,
-          "prHead": "63ebd633bb3425f020590f93275b7c01d2bcf637"
+          "prHead": "fd8360e59358596fef517ba1c091ac1fca8ab59b"
         },
         {
-          "id": "listed:5dfac2976537f8dcf33f5df59",
+          "id": "listed:5dfac2976537f8dcf33f5df5",
           "name": "애즈이즈투비 아하 퓨리파잉 토너",
           "brand": "애즈이즈투비",
           "brandAlias": "ASIS TOBE",
@@ -66987,10 +66987,10 @@
           "discontinuedStatus": "unknown",
           "registration": "open_pr_ci_pending",
           "pr": 900,
-          "prHead": "63ebd633bb3425f020590f93275b7c01d2bcf637"
+          "prHead": "fd8360e59358596fef517ba1c091ac1fca8ab59b"
         },
         {
-          "id": "listed:743e14a2f18db5dbce79ae08a",
+          "id": "listed:743e14a2f18db5dbce79ae08",
           "name": "애즈이즈투비 로즈 인퓨전 크림",
           "brand": "애즈이즈투비",
           "brandAlias": "ASIS TOBE",
@@ -67005,7 +67005,7 @@
           "discontinuedStatus": "unknown",
           "registration": "open_pr_ci_pending",
           "pr": 900,
-          "prHead": "63ebd633bb3425f020590f93275b7c01d2bcf637"
+          "prHead": "fd8360e59358596fef517ba1c091ac1fca8ab59b"
         }
       ]
     }
@@ -68514,10 +68514,10 @@
       "미닉"
     ],
     "newCandidates": [
-      "listed:e00dafe424f2823beb558972f",
-      "listed:74c05d43c43cba9f5bba3b53e",
-      "listed:5dfac2976537f8dcf33f5df59",
-      "listed:743e14a2f18db5dbce79ae08a"
+      "listed:e00dafe424f2823beb558972",
+      "listed:74c05d43c43cba9f5bba3b53",
+      "listed:5dfac2976537f8dcf33f5df5",
+      "listed:743e14a2f18db5dbce79ae08"
     ],
     "newCandidateProductLines": 4,
     "unverifiedDiscoveryHints": [
@@ -68584,14 +68584,55 @@
     "searchPrs": [
       {
         "pr": 900,
-        "head": "63ebd633bb3425f020590f93275b7c01d2bcf637",
+        "head": "fd8360e59358596fef517ba1c091ac1fca8ab59b",
         "status": "open_ci_pending",
         "lookupIds": [
-          "listed:e00dafe424f2823beb558972f",
-          "listed:74c05d43c43cba9f5bba3b53e",
-          "listed:5dfac2976537f8dcf33f5df59",
-          "listed:743e14a2f18db5dbce79ae08a"
-        ]
+          "listed:e00dafe424f2823beb558972",
+          "listed:74c05d43c43cba9f5bba3b53",
+          "listed:5dfac2976537f8dcf33f5df5",
+          "listed:743e14a2f18db5dbce79ae08"
+        ],
+        "workflowRuns": [
+          {
+            "id": 49106524328,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 49106524290,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49106524306,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49106524287,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "validationRecovery": {
+          "failedHead": "63ebd633bb3425f020590f93275b7c01d2bcf637",
+          "failedRuns": [
+            49106313302,
+            49106313356,
+            49106313472
+          ],
+          "reason": "미병합 신규 ID 네 건이 25자리로 입력되어 전체 카탈로그 검증에서 거부됐다. URL SHA-256 24자리 접두사로 수정했다.",
+          "draftIdCorrections": {
+            "listed:e00dafe424f2823beb558972f": "listed:e00dafe424f2823beb558972",
+            "listed:74c05d43c43cba9f5bba3b53e": "listed:74c05d43c43cba9f5bba3b53",
+            "listed:5dfac2976537f8dcf33f5df59": "listed:5dfac2976537f8dcf33f5df5",
+            "listed:743e14a2f18db5dbce79ae08a": "listed:743e14a2f18db5dbce79ae08"
+          }
+        }
       }
     ],
     "publication": {
