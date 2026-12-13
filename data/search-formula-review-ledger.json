@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T08:50:03.206Z",
-  "catalogCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+  "updatedAt": "2026-12-13T09:43:19.354Z",
+  "catalogCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
   "previousVerifiedFormulaRecords": 439,
   "lastCheckedLookupId": "listed:42c3ecd18e299590047f2104",
   "nextLookupIds": [
@@ -32068,9 +32068,9 @@
       "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2077200623",
       "market": "KR",
       "checkedAt": "2026-12-13T08:50:03.206Z",
-      "catalogCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+      "catalogCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
       "status": "verified_domestic_retailer_full_disclosure",
-      "publication": "pr_open_ci_and_read_only_replay_pending",
+      "publication": "merged_full_ci_and_read_only_replay_success_post_merge_main_ci_in_progress",
       "version": "아크네스 모이스처 플루이드 국내 150mL, 옥션 C979748778·G마켓 2077200623",
       "manufacturer": "한국화장품제조",
       "responsibleDistributor": "맨소래덤아시아퍼시픽",
@@ -32131,19 +32131,23 @@
       ],
       "pr": 896,
       "prHead": "eb794bb7eaf10b4b1d81f1e1db765e9c095fc608",
-      "nextAction": "전체 CI·읽기 전용 게시 재현 및 게시 워크플로 상태 확인 후 병합 판단."
+      "nextAction": "main 병합 SHA의 Product and app regression checks 실행 49094014392 완료·성공을 다음 회차에 확인하고, 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계.",
+      "mergeCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
+      "mainWorkflowRunId": 49094014392,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null
     }
   ],
   "counts": {
     "searchEligible": 8586,
-    "verifiedInMain": 457,
-    "pendingInMain": 8129,
-    "verifiedLedgerOnly": 5
+    "verifiedInMain": 458,
+    "pendingInMain": 8128,
+    "verifiedLedgerOnly": 4
   },
-  "catalogCountCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+  "catalogCountCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
   "lastBatch": {
-    "checkedAt": "2026-12-13T08:50:03.206Z",
-    "catalogCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+    "checkedAt": "2026-12-13T09:43:19.354Z",
+    "catalogCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
     "lookupIds": [
       "listed:d170f9c93e95135109d70df9",
       "listed:42c3ecd18e299590047f2104"
@@ -32159,16 +32163,19 @@
     "newHolds": [
       "listed:d170f9c93e95135109d70df9"
     ],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:42c3ecd18e299590047f2104"
+    ],
     "counts": {
       "newlyVerifiedSources": 1,
       "reused": 0,
       "newHolds": 1,
-      "newlyMerged": 0
+      "newlyMerged": 1
     },
     "validation": {
       "formulaPr": 896,
       "head": "eb794bb7eaf10b4b1d81f1e1db765e9c095fc608",
+      "mergeCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
       "workflowRuns": [
         {
           "id": 49089025349,
@@ -32177,22 +32184,10 @@
           "conclusion": "success"
         },
         {
-          "id": 49089025386,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
           "id": 49089025486,
           "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
-        },
-        {
-          "id": 49089025430,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
         },
         {
           "id": 49089025366,
@@ -32217,6 +32212,18 @@
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 49089025430,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49089025386,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "ready": 1,
@@ -32234,9 +32241,23 @@
       "uniqueListedIds": 4309,
       "catalogCounts": {
         "searchEligible": 8586,
-        "verifiedInMain": 457,
-        "pendingInMain": 8129,
-        "verifiedLedgerOnly": 5
+        "verifiedInMain": 458,
+        "pendingInMain": 8128,
+        "verifiedLedgerOnly": 4
+      },
+      "mainWorkflowRunId": 49094014392,
+      "mainWorkflowStatus": "in_progress",
+      "mainWorkflowConclusion": null,
+      "mainWriteGuard": {
+        "checkedImmediatelyBeforeMerge": true,
+        "activeSixHourCatalogPublication": false,
+        "statusesChecked": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ]
       }
     },
     "brandHandoffsDeferredOutsideMain": [
@@ -32249,7 +32270,7 @@
     ],
     "productionDeploymentRequested": false
   },
-  "mergeCommit": "35cdc2b1045f7e2abece8ae6e117895802c6b029",
+  "mergeCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
   "outOfScopeLookupIds": [
     {
@@ -38504,10 +38525,80 @@
   "pendingPublication": {
     "pr": 896,
     "head": "eb794bb7eaf10b4b1d81f1e1db765e9c095fc608",
-    "status": "awaiting_full_ci_read_only_replay_and_main_write_guard",
+    "mergeCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
+    "status": "merged_full_ci_and_read_only_replay_success_post_merge_main_ci_in_progress",
     "verifiedLookupIds": [
       "listed:42c3ecd18e299590047f2104"
     ],
+    "readOnlyReplayRunId": 49089025386,
+    "regressionRunId": 49089025430,
+    "workflowRuns": [
+      {
+        "id": 49089025349,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025486,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025366,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025372,
+        "name": "Serial evidence three batches verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025410,
+        "name": "Serial Manyo evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025401,
+        "name": "Qualification approval proposal",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025430,
+        "name": "Product and app regression checks",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49089025386,
+        "name": "Formula publication replay (read only)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "activeFormulaComparison": {
+      "before": 388,
+      "after": 389,
+      "added": [
+        "listed:42c3ecd18e299590047f2104"
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "beforeAfterId": {
+      "listed:42c3ecd18e299590047f2104": "listed:42c3ecd18e299590047f2104"
+    },
+    "handedOffToRegisteredBrandAutomation": true,
+    "productionDeploymentRequested": false,
+    "mainWorkflowRunId": 49094014392,
+    "mainWorkflowStatus": "in_progress",
+    "mainWorkflowConclusion": null,
     "previousPendingPublication": {
       "pr": 889,
       "head": "0a65e37d95fe08a2e0463a0c49ad384119f3372d",
@@ -39890,8 +39981,7 @@
         "mainWorkflowStatus": "in_progress",
         "mainWorkflowConclusion": null
       }
-    },
-    "productionDeploymentRequested": false
+    }
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -42057,6 +42147,19 @@
       "status": "merged_full_ci_and_read_only_replay_success",
       "regressionRunId": 49084049547,
       "readOnlyReplayRunId": 49084049493
+    },
+    {
+      "checkedAt": "2026-12-13T09:43:19.354Z",
+      "pr": 896,
+      "head": "eb794bb7eaf10b4b1d81f1e1db765e9c095fc608",
+      "mergeCommit": "8ec41d8fc37c7c003630628c07d40c2327a5305c",
+      "lookupIds": [
+        "listed:42c3ecd18e299590047f2104"
+      ],
+      "status": "merged_full_ci_and_read_only_replay_success_post_merge_main_ci_in_progress",
+      "regressionRunId": 49089025430,
+      "readOnlyReplayRunId": 49089025386,
+      "mainWorkflowRunId": 49094014392
     }
   ],
   "newSearchIntake": {
