@@ -16017,5 +16017,139 @@
     "newTechnicalApprovals": 0,
     "newCandidates": 0,
     "notes": "Bellflower SKU 96/114/268 reference URLs remain known restricted/unverified robots; no policy expansion. Duplicate unsuccessful visual reads not counted as new research. Existing publication owner should verify missed scheduled slots; do not independently dispatch deployment. Resolve source routing rather than repeat denied/restricted URLs. No changes to approval, photo map, checkpoint, product IDs, recommendation code or schedule."
+  },
+  "photoPublicationVerification20261214_02": {
+    "checkedDate": "2026-12-14",
+    "checkedHourKST": 2,
+    "mainObserved": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+    "collection": {
+      "runId": 49136917498,
+      "event": "workflow_dispatch",
+      "recoveryRunId": 49136898360,
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "e0101aca6030aaa1fb512db559b1c0822f1e1515",
+      "checkpointBlob": "8b969f56b9ba1c6d2f49f501ab49b859126f8aa2",
+      "checkpointIds": 3485,
+      "checkpointCurrentIds": 3434,
+      "effectiveRows": 8613,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 11,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealth": {
+        "healthy": 492,
+        "unknown": 2499
+      },
+      "pythonTestsPassed": 89,
+      "appTestsPassed": 24,
+      "chromium": "success",
+      "latestObservedScheduleRun": 49088637781
+    },
+    "publication": {
+      "approvalCount": 73,
+      "latestDryRunReadyCount": 10,
+      "candidateCount": 422,
+      "reviewQueueCount": 412,
+      "mainMapCount": 516,
+      "readyIdsMissingMainMap": 10,
+      "rightsStatus": "unverified for all 10; not rights permission",
+      "latestObservedScheduledPublicationRun": 49070532579,
+      "conclusion": "failure",
+      "newOperationalPublished": "unverified",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolved": 2,
+      "mainPhotoMapMatches": 0,
+      "approvalRecords": 7
+    },
+    "records": {
+      "listed:cfcbb74bd13c2020de4e5194": {
+        "name": "라운드랩 1025 독도 클렌저 250ml",
+        "status": "alternative_reference_only",
+        "priorEvidencePreserved": true,
+        "alternatives": [
+          {
+            "sourcePage": "https://funchreward.com/product/라운드랩-1025-독도-클렌저-250ml/193/",
+            "sourceType": "retailer",
+            "sellerProductNo": "193",
+            "image": "https://funchreward.com/web/product/small/RoundLab_14_600.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "White and blue tube labelled 독도클렌저 1025, no person or additional ad text, blue circular props. Page states 250ml but volume not legible on photo; no definitive package version comparison.",
+            "rightsStatus": "mall-owned content requires prior consent, Article 23(2); ownership of particular image unverified",
+            "rightsPolicyUrl": "https://funchreward.com/member/agreement.html",
+            "binaryHashVerified": false,
+            "publicationAllowed": false
+          },
+          {
+            "sourcePage": "https://www.medistorage.kr/product/라운드랩-1025-독도-클렌저/733/category/898/display/1/",
+            "sourceType": "retailer",
+            "sellerProductNo": "733 / MS-02055",
+            "image": "https://ecimg.cafe24img.com/pg1126b11182429093/medicals709/web/product/big/20250929/e07c9781bbcd6854f7677c85082225c7.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "White-blue tube with large promotional sticker and retailer watermark, unsuitable; page identifies 250ml.",
+            "rightsStatus": "mall-owned content restricted by Article 24(2)",
+            "rightsPolicyUrl": "https://www.medistorage.kr/member/agreement.html",
+            "binaryHashVerified": false,
+            "publicationAllowed": false
+          },
+          {
+            "sourcePage": "https://m.ssg.com/item/itemView.ssg?itemId=1000636798009",
+            "sourceType": "retailer",
+            "sellerProductNo": "1000636798009",
+            "image": "https://sitem.ssgcdn.com/09/80/79/item/1000636798009_i1_500.jpg",
+            "directImageReviewed": false,
+            "visualStatus": "web_reader_unavailable",
+            "identityEvidence": "250ml page but description shows expiration 2025-01-12; not current package evidence",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Do not reuse restricted/watermarked images or retry same inaccessible image immediately. Seek permitted current exact 250ml photo; preserve original ID."
+      },
+      "listed:4f8b144d072ad8fe989e6301": {
+        "name": "라타플랑 별꽃비타 잡티 세럼 50ml",
+        "sourcePage": "https://www.rataplan.co.kr/product/detail.html?cate_no=1&display_group=9&product_no=408",
+        "identityEvidence": "Official metadata continues to identify Momoray limited edition 50ml; existing variant hold remains; no new image request or verification.",
+        "publicationAllowed": false,
+        "priorEvidencePreserved": true
+      },
+      "listed:4a0a266e3c398edf457dd705": {
+        "image": "https://aespia.co.kr/web/product/big/202305/065bdba95917450190cc9fe6bdea9857.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false
+      },
+      "listed:25fcd8b798c687301727d27d": {
+        "image": "https://aespia.co.kr/web/product/big/202306/3e8ac62ccfa545c9a62cb434308bb8d0.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false
+      },
+      "listed:961b3d6c3632d003c47f39aa": {
+        "image": "https://aespia.co.kr/web/product/big/202603/b745f1dc72743d0231290a89c8201f1f.jpg",
+        "visualStatus": "web_reader_unavailable",
+        "newBinaryVerified": false,
+        "priorEvidencePreserved": true,
+        "publicationAllowed": false
+      }
+    },
+    "newTechnicalApprovals": 0,
+    "newAutomaticCandidates": 0,
+    "notes": "Two newly viewed alternative reference images for the same pilot product; neither qualifies. Do not count source discovery as publication. Recovery dispatch completed but 0 attempts due to empty fresh/retry queues. No new code, photo map, product IDs, recommendation, main, schedule or deployment writes."
   }
 }
