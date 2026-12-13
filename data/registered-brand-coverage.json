@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:43:39.395Z",
-  "baseCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+  "updatedAt": "2026-12-13T00:46:54Z",
+  "baseCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "아크네스",
+  "nextBrandKey": "아크웰",
   "counts": {
     "queue": 475,
-    "brandsChecked": 279,
+    "brandsChecked": 280,
     "brandsFullyCovered": 12,
-    "newCandidates": 89,
-    "pendingPublication": 79
+    "newCandidates": 92,
+    "pendingPublication": 82
   },
   "brands": {
     "스콧해미쉬": {
@@ -2803,8 +2803,8 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-12T18:46:30Z",
-        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
+        "checkedAt": "2026-12-13T00:46:54Z",
+        "sourceUrl": "https://bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
         "rowsSeen": 5,
         "existingCandidateSku": [
@@ -65204,9 +65204,10 @@
           "stockStatus": "temporarily_sold_out",
           "discontinuedStatus": "not_confirmed",
           "imageStatus": "official_primary_product_image",
-          "status": "pr_open_ci_pending",
+          "status": "main_merged_awaiting_production",
           "pr": 881,
-          "prHead": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5"
+          "prHead": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
+          "mainCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981"
         }
       ],
       "existingLookupIds": [
@@ -65263,17 +65264,181 @@
       "unconfirmed": [
         "공개 사이트맵 조회 범위"
       ],
-      "nextAction": "아크네스부터 신규 브랜드 대조를 진행. 아임프롬 #881 전체 CI 성공 시 head SHA를 고정해 병합하고 운영 배포는 별도 6시간 게이트에 인계."
+      "nextAction": "검색 등록 병합 완료. 6시간 조건 충족 후 검증된 main 커밋과 함께 운영 확인."
+    },
+    "아크네스": {
+      "brand": "아크네스",
+      "aliases": [
+        "ACNES",
+        "아크네스"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-13T00:46:54Z",
+      "sources": [
+        {
+          "scope": "국내 책임판매업자 브랜드 소개",
+          "url": "https://www.mentholatum.co.kr/new/brand/brand3.html",
+          "status": "brand_portfolio_only",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        },
+        {
+          "scope": "브랜드 제품 웹사이트",
+          "url": "https://mentholatum-acnes.co.kr/",
+          "status": "public_lookup_unavailable"
+        },
+        {
+          "scope": "공식 네이버 스토어",
+          "url": "https://smartstore.naver.com/mentholatum",
+          "status": "public_lookup_unavailable"
+        },
+        {
+          "scope": "공식 판매처 전체상품",
+          "url": "https://stores.auction.co.kr/MentholatumSHOP/List",
+          "status": "last_page_confirmed",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4
+        },
+        {
+          "scope": "올리브영 공식 링크 브랜드관",
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000415",
+          "status": "partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        },
+        {
+          "scope": "책임판매업자 사이트맵",
+          "url": "https://www.mentholatum.co.kr/sitemap.xml",
+          "status": "public_lookup_unavailable"
+        }
+      ],
+      "categories": {
+        "cleanser": "옥션 1–4페이지와 올리브영 공개 추천 목록 대조. 딥 클렌저, 포밍워시, 퍼펙트 솔루션 등 기존 ID 유지. 포맨폼 단품/더블 기획의 ml·g 및 더마 릴리프 125ml NEW 동일성은 확인 대기.",
+        "toner": "옥션 2페이지 더마 릴리프 밸런싱 스킨 단품 추가 후보. 세범 스킨 2.0은 기존 판매처 등록명과 버전 대기.",
+        "serum": "옥션 공식 판매처 1–4페이지의 해당 브랜드 단품과 올리브영 공개 추천에서 확인되지 않음. 전체 공식 브랜드 리스트 미확인.",
+        "moisturizer": "옥션 1페이지에서 모이스처 플루이드와 포맨 퍼펙트 올인원 크림 확인. 일반 퍼펙트 올인원은 크림과 구분하여 단품 조사 대기."
+      },
+      "candidates": [
+        {
+          "id": "listed:d170f9c93e95135109d70df9",
+          "name": "아크네스 포맨 퍼펙트 올인원 크림",
+          "brand": "아크네스",
+          "brandAlias": "ACNES",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "sourceProductId": "C938745524",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C938745524",
+          "image": "https://image.auction.co.kr/itemimage/5b/42/c6/5b42c673e6.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C938745524",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 883,
+          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5"
+        },
+        {
+          "id": "listed:42c3ecd18e299590047f2104",
+          "name": "아크네스 모이스처 플루이드",
+          "brand": "아크네스",
+          "brandAlias": "ACNES",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "C979748778",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C979748778",
+          "image": "https://image.auction.co.kr/itemimage/58/8e/c4/588ec4ba46.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C979748778",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 883,
+          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5"
+        },
+        {
+          "id": "listed:ac852b50752bf74dc56373a8",
+          "name": "아크네스 더마 릴리프 밸런싱 스킨",
+          "brand": "아크네스",
+          "brandAlias": "ACNES",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceProductId": "E477325323",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=E477325323",
+          "image": "https://image.auction.co.kr/itemimage/5b/3e/74/5b3e7455d6.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=E477325323",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "status": "pr_open_ci_pending",
+          "pr": 883,
+          "prHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5"
+        }
+      ],
+      "comparisonPending": [
+        {
+          "name": "아크네스 세범 밸런싱 스킨 2.0",
+          "category": "toner",
+          "sourceProductId": "C979752089",
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C979752089",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "기존 listed:b6617561b52cd354876b2668의 200ml 본품과 버전 대조"
+        },
+        {
+          "name": "아크네스 더마 릴리프 모이스쳐 폼 클렌져 NEW",
+          "category": "cleanser",
+          "sourceProductId": "E477309741",
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=E477309741",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "기존 125ml 기획과 포장·리뉴얼 동일성 대조"
+        },
+        {
+          "name": "아크네스 포맨 퍼펙트 폼 클렌저",
+          "category": "cleanser",
+          "sourceProductId": "C938746134",
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C938746134",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "기존 올리브영 150g 기획과 판매처 150ml 단품의 라벨·용량 단위 대조"
+        },
+        {
+          "name": "아크네스 포맨 퍼펙트 올인원",
+          "category": "moisturizer",
+          "sourceProductId": "A000000150214",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000150214",
+          "checkedAt": "2026-12-13T00:46:54Z",
+          "discontinuedStatus": "unconfirmed",
+          "nextAction": "증정 없는 동일 국내 200ml 단품 판매 상세 대조"
+        }
+      ],
+      "unconfirmed": [
+        "공식 웹사이트·공식 네이버 스토어 전체상품 및 사이트맵",
+        "올리브영 브랜드관 전체상품 마지막 페이지"
+      ],
+      "nextAction": "공식 판매처의 단품·기획 버전 4건 재대조. 신규 조사 아크웰부터 진행."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-12T23:43:39.395Z",
+    "checkedAt": "2026-12-13T00:46:54Z",
     "latestPendingProductionGate": {
       "status": "slot_used_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T23:43:39.395Z",
-      "latestMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
-      "latestValidatedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
-      "mainWorkflowRunId": 49035553578,
+      "checkedAt": "2026-12-13T00:46:54Z",
+      "latestMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+      "latestValidatedMain": "8cf6956494fdb5509425a0a785aeebd50e779e5c",
+      "mainWorkflowRunId": 49044093179,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "productionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
@@ -65287,9 +65452,10 @@
         "listed:9cb2446bfe2bd8c746918b6e",
         "listed:c69f8d66a14df62e62b2188f",
         "listed:ffff767d128ba05b9b8c45c3",
-        "listed:c0a87efbace0831b3efe5b35"
+        "listed:c0a87efbace0831b3efe5b35",
+        "listed:6e2c436dd0f866431ac3ad33"
       ],
-      "note": "현재 04:15~10:15 KST 구간에 이미 운영 요청이 있고 직전 요청 후 6시간도 지나지 않아 새 요청하지 않음. 다음 확인 가능 시각은 2026-12-13 12:45 KST.",
+      "note": "운영 alias와 요청 이력 확인. 한국시간 06:45:33 직전 요청으로 현재 구간 사용 완료, 다음 요청 허용 하한 12:45:33. 이전 한도 거절 이후 정상 요청 성공 확인.",
       "productionSearchLookupIdsAwaitingUi": []
     },
     "latestBrandCycleDeployment": {
@@ -65392,15 +65558,17 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+    "mainCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
     "newlyMerged": 3,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 881,
-    "newPrHead": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
+    "newPr": 883,
+    "newPrHead": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
     "newPrStatus": "open_ci_pending",
     "newlySubmitted": [
-      "listed:6e2c436dd0f866431ac3ad33"
+      "listed:d170f9c93e95135109d70df9",
+      "listed:42c3ecd18e299590047f2104",
+      "listed:ac852b50752bf74dc56373a8"
     ],
     "latestReadyProductionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
     "latestReadyProductionAt": "2026-12-12T21:46:10.860Z",
@@ -65477,7 +65645,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_CBZhFhSoHYNVZScXLjA59a1UjaS2",
     "aliasCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
-    "aliasCheckedAt": "2026-12-12T21:47:03Z",
+    "aliasCheckedAt": "2026-12-13T00:46:54Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -66770,70 +66938,57 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-12T23:43:39.395Z",
+    "checkedAt": "2026-12-13T00:46:54Z",
     "checkedBrands": [
-      "아임프롬"
+      "아크네스"
     ],
-    "recheckedBrands": [],
-    "alternativeSourceChecks": [],
+    "recheckedBrands": [
+      "비오투름"
+    ],
     "newCandidates": [
+      "listed:d170f9c93e95135109d70df9",
+      "listed:42c3ecd18e299590047f2104",
+      "listed:ac852b50752bf74dc56373a8"
+    ],
+    "newCandidateProductLines": 3,
+    "pendingIdentityOrPhotoCount": 4,
+    "mainSearchRegistered": [
       "listed:6e2c436dd0f866431ac3ad33"
     ],
-    "newCandidateProductLines": 1,
-    "pendingIdentityOrPhotoCount": 0,
-    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "아크네스",
+    "nextBrandKey": "아크웰",
     "blockedSources": [],
     "unconfirmedSources": [
-      "아임프롬 공개 사이트맵"
+      "공식 웹사이트·공식 네이버 스토어 전체상품 및 사이트맵",
+      "올리브영 브랜드관 전체상품 마지막 페이지"
     ],
     "cumulativeProgress": {
-      "checked": 279,
+      "checked": 280,
       "queue": 475,
-      "percent": 58.74,
+      "percent": 58.95,
       "fullyCovered": 12
     },
     "queueValidation": {
-      "latestMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
-      "checkedRetailRows": 4277,
-      "note": "공식 확장 카탈로그의 아임프롬 31개와 판매처 2개를 공식 현행 네 제품군에 대조. 공식 상품번호 235 한 건만 신규 누락."
+      "latestMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+      "checkedRetailRows": 4278,
+      "note": "새 병합은 기존 대기열 브랜드 아임프롬. 아크네스의 기존 검색 원본 4종과 기본 카탈로그 대조."
     },
-    "latestObservedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+    "latestObservedMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
     "searchPrs": [
       {
-        "pr": 879,
-        "head": "4e6544a8f7332c70cba96fef44fa05cfbf68da42",
-        "mainCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+        "pr": 881,
+        "head": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
+        "mainCommit": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
         "lookupIds": [
-          "listed:9cb2446bfe2bd8c746918b6e",
-          "listed:c69f8d66a14df62e62b2188f",
-          "listed:ffff767d128ba05b9b8c45c3",
-          "listed:c0a87efbace0831b3efe5b35"
+          "listed:6e2c436dd0f866431ac3ad33"
         ],
         "status": "merged_awaiting_production",
         "workflowRuns": [
           {
-            "id": 49035553578,
+            "id": 49041308195,
             "name": "Product and app regression checks",
             "status": "completed",
             "conclusion": "success"
-          }
-        ]
-      },
-      {
-        "pr": 881,
-        "head": "0e9f8ecec30e3bbe8f6b553f50a355140a1a73d5",
-        "lookupIds": [
-          "listed:6e2c436dd0f866431ac3ad33"
-        ],
-        "status": "open_ci_pending",
-        "workflowRuns": [
-          {
-            "id": 49041308195,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
           },
           {
             "id": 49041308194,
@@ -66854,14 +67009,25 @@
             "conclusion": "success"
           }
         ]
+      },
+      {
+        "pr": 883,
+        "head": "f7fa725b505a3ca1f9e2d7029ca4b873e0a844b5",
+        "lookupIds": [
+          "listed:d170f9c93e95135109d70df9",
+          "listed:42c3ecd18e299590047f2104",
+          "listed:ac852b50752bf74dc56373a8"
+        ],
+        "status": "open_ci_pending",
+        "localSearchTestsPassed": 35
       }
     ],
     "publication": {
       "status": "slot_used_waiting_minimum_six_hour_interval",
-      "checkedAt": "2026-12-12T23:43:39.395Z",
-      "latestMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
-      "latestValidatedMain": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
-      "mainWorkflowRunId": 49035553578,
+      "checkedAt": "2026-12-13T00:46:54Z",
+      "latestMain": "f3aa51845fc3b128181778ba1b2aa77ed6295981",
+      "latestValidatedMain": "8cf6956494fdb5509425a0a785aeebd50e779e5c",
+      "mainWorkflowRunId": 49044093179,
       "mainWorkflowStatus": "completed",
       "mainWorkflowConclusion": "success",
       "productionCommit": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
@@ -66875,9 +67041,10 @@
         "listed:9cb2446bfe2bd8c746918b6e",
         "listed:c69f8d66a14df62e62b2188f",
         "listed:ffff767d128ba05b9b8c45c3",
-        "listed:c0a87efbace0831b3efe5b35"
+        "listed:c0a87efbace0831b3efe5b35",
+        "listed:6e2c436dd0f866431ac3ad33"
       ],
-      "note": "현재 04:15~10:15 KST 구간에 이미 운영 요청이 있고 직전 요청 후 6시간도 지나지 않아 새 요청하지 않음. 다음 확인 가능 시각은 2026-12-13 12:45 KST.",
+      "note": "운영 alias와 요청 이력 확인. 한국시간 06:45:33 직전 요청으로 현재 구간 사용 완료, 다음 요청 허용 하한 12:45:33. 이전 한도 거절 이후 정상 요청 성공 확인.",
       "productionSearchLookupIdsAwaitingUi": []
     }
   },
