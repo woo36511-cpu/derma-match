@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+  "checkedAt": "2026-12-13",
+  "status": "supplemental_only_no_approval_effect",
+  "rows": [
+    {
+      "lookupId": "lookup:avca:244",
+      "formulaHash": "e1f8ff9db1208422983b825990b95b928d2ed0931c049b08733c453da7c2cd2d",
+      "hashBasis": "Actual main CI run 49102152393, job 151042525920, BASIC_CARE_PRIORITY_QUEUE; unchanged formula blob 3453b287a5c87afc92380a3c8ce5a31d834e5628 confirmed before branch creation.",
+      "name": "아브카 트루 카밍 시카 티트리 진정 앰플",
+      "category": "serum",
+      "volume": "100ml",
+      "canonicalUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%ED%8A%B8%EB%A3%A8-%EC%B9%B4%EB%B0%8D-%EC%8B%9C%EC%B9%B4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%95%B0%ED%94%8C-100ml/244/",
+      "observations": [
+        {
+          "kind": "retailer_use_directions",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4366355894",
+          "quote": "가볍게 두드려 흡수시켜 줍니다.",
+          "summary": "기초 관리 후 피부에 펴 바르고 흡수하는 사용법. 기존 검수 evidenceUrl과 동일; 국내 100ml, 표시 배열 39개 일치. 얼굴 명시는 없음.",
+          "classification": "retailer_disclosure_not_official_fact"
+        },
+        {
+          "kind": "retailer_skin_target_and_functional_label",
+          "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=E943770632",
+          "quote": "모든 피부용",
+          "summary": "아브카 명의 상품정보 고시의 100ml, 씨엔에프 제조 및 에이치피씨앤컴퍼니 책임판매 표기와 39개 표시 배열 일치. 미백/주름개선 보고 표시. 판매 권한과 실제 기능성 보고서 미확인; 피부 적합 보장 아님.",
+          "classification": "retailer_disclosure_not_official_fact"
+        },
+        {
+          "kind": "retailer_formula_conflict",
+          "sourceUrl": "https://tv.gsshop.com/prd/prd.gs?lseq=421978&prdid=1133533924",
+          "quote": "레티놀",
+          "summary": "유사 이름의 100ml 진정 세럼 고시에서 다른 배열 및 레티놀 표시. 기존 검수 앰플과 합치거나 해당 성분을 기존 앰플에 부여하지 않음. 동일 제품 여부 미확인.",
+          "classification": "source_identity_conflict_do_not_integrate"
+        }
+      ],
+      "access": [
+        {
+          "url": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%ED%8A%B8%EB%A3%A8-%EC%B9%B4%EB%B0%8D-%EC%8B%9C%EC%B9%B4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%95%B0%ED%94%8C-100ml/244/",
+          "result": "direct_open_inaccessible",
+          "retryCondition": "공식 상품고시 또는 책임판매업자 공개 자료 접근 가능 시"
+        },
+        {
+          "url": "https://avca.co.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%ED%8A%B8%EB%A3%A8-%EC%B9%B4%EB%B0%8D-%EC%8B%9C%EC%B9%B4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%95%B0%ED%94%8C-100ml/244/",
+          "result": "search_snapshot_product_identity_only"
+        }
+      ],
+      "remaining": [
+        "official_face_use",
+        "official_use_directions",
+        "official_basic_role",
+        "explicit_category_safety_review",
+        "동일 처방 제형·내약성 및 기능성 원본"
+      ],
+      "inquiry": {
+        "contact": "1661-8209 (판매처 고시 연락처, 제조사 공식 여부 미확인)",
+        "requested": "국내 현행 SKU 명칭·처방, 얼굴 사용법, 기본 관리 역할, 제형, 기능성 보고 및 유사명 레티놀 제품 분리 확인",
+        "sent": false
+      }
+    }
+  ],
+  "limitations": "기존 전성분 재수집·수정 없음. 관련 AVCA 브랜치 3개 및 열린 PR 검색 대조, 모든 과거 독립 배치 전수 검사는 미완료. 신규 정식 근거/승인 없음. 독립 evaluator 실행 불가(DNS), 실제 main CI 결과 사용."
+}
