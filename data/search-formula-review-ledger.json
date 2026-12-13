@@ -33293,13 +33293,63 @@
         "listed:e00dafe424f2823beb558972": 34,
         "listed:5dfac2976537f8dcf33f5df5": 25
       },
-      "ciStatus": "queued",
-      "mergeableObserved": false,
+      "ciStatus": "in_progress",
+      "mergeableObserved": true,
       "previousFormulaPr": 912,
       "previousFormulaHead": "f13020bbea4ef9ee793a9469020b19ac6a9ecd60",
       "previousMergeCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
       "readOnlyReplayRunId": 49148936876,
-      "regressionRunId": 49148937000
+      "regressionRunId": 49148937000,
+      "workflowRuns": [
+        {
+          "id": 49155689413,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49155689326,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49155689355,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49155689297,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49155689385,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49155689314,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49155689395,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49155689352,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     },
     "brandHandoffsDeferredOutsideMain": [],
     "productionDeploymentRequested": false
@@ -39558,7 +39608,7 @@
   },
   "pendingPublication": {
     "pr": 915,
-    "status": "open_ci_pending",
+    "status": "open_ci_in_progress_mergeable",
     "head": "749f56e33c70a659685e80743e26e6b090b81337",
     "baseCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
     "verifiedLookupIds": [
