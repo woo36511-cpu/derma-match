@@ -8,3 +8,23 @@ test('rejects count drift and any balm leakage',()=>{assert.throws(()=>summarize
 test('failed optional diagnostic stays unavailable, not zero and not a publication gate',()=>{const r=readCleanserAudit('.',()=>{throw Error('missing audit')});assert.equal(r.status,'unavailable');assert.equal(r.searchIds,null);assert.equal(r.unknown,null);});
 
 test('classification basis cannot double count or mark an unknown subtype as official',()=>{assert.throws(()=>summarizeCleanserAudit({...s,rows:{...s.rows,gel:{...s.rows.gel,officialReviewed:2}}},u));assert.throws(()=>summarizeCleanserAudit({...s,rows:{...s.rows,unknown:{...s.rows.unknown,unconfirmed:0,officialReviewed:1}}},u));});
+
+const application={dryFace:true,wetFace:null,rinse:true,foam:null,emulsify:null,cottonPad:null,maskMode:null};
+const performance={cleansingPower:null,moistureRetention:null,irritationRisk:null,sebumRemoval:null,sunscreenRemoval:null,waterproofRemoval:null,makeupRemoval:null,residue:null,friction:null,pH:null};
+const profile={lookupId:'a',formulaHash:'a'.repeat(64),application,performance};
+const comparison={...profile,productId:4};
+const usage={...u,profiles:[profile]};
+test('daily bridge counts runtime products, distinct formulas and ranked overlap without double counting across scenarios',()=>{
+ const r=summarizeCleanserAudit({...s,runtimeReviewedComparisons:[comparison,{...comparison,productId:5}],scenarioGroups:{1:{gel:[4,9]},2:{gel:[4,9]}}},usage).runtimeComparisons;
+ assert.equal(r.runtimeProducts,2);assert.equal(r.distinctFormulaLookupIds,1);
+ assert.equal(r.rankedScenarioProducts,2);assert.equal(r.rankedWithReviewedDirections,1);
+ assert.equal(r.affirmativeDirections.rinse,2);assert.equal(r.unknownPerformance.cleansingPower,2);
+});
+test('runtime audit rejects duplicate IDs, wrong formula hash, unsupported performance and mismatched direction',()=>{
+ for(const rows of [[comparison,{...comparison,productId:'4'}],[{...comparison,formulaHash:'b'.repeat(64)}],[{...comparison,performance:{...performance,cleansingPower:5}}],[{...comparison,application:{...application,wetFace:true}}]])
+  assert.throws(()=>summarizeCleanserAudit({...s,runtimeReviewedComparisons:rows},usage));
+});
+test('older runtime metric is unknown while an explicitly empty measured set is zero',()=>{
+ assert.equal(summarizeCleanserAudit(s,u).runtimeComparisons,null);
+ assert.equal(summarizeCleanserAudit({...s,runtimeReviewedComparisons:[]},u).runtimeComparisons.runtimeProducts,0);
+});
