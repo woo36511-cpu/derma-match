@@ -34,3 +34,17 @@ test('SKIN1004 official foam records have no performance or approval effect',()=
     expect(classifyCleanser({id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'})).toEqual({subCategory:'foam',classificationBasis:'official_format_reviewed'});
   }
 });
+
+test('exact reviewed listed official pages classify without a formula or officialUrl, and never override conflicting identity',()=>{
+  for(const id of ['listed:52e0a1810f6e917ff126a6a1','listed:cf4e3d5264c40fd92538148e']){
+    const r=officialFormats[id];
+    const p={id,name:r.name,volume:r.volume,listingUrl:r.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory:r.subCategory,classificationBasis:'official_format_reviewed'});
+    expect(classifyCleanser({...p,listingUrl:'https://example.com/retailer'}).subCategory).toBe('unknown');
+    expect(classifyCleanser({...p,volume:'400ml'}).subCategory).toBe('unknown');
+    expect(classifyCleanser({...p,id:'listed:unrelated',legacyLookupIds:[id]}).subCategory).toBe('unknown');
+    expect(classifyCleanser({...p,officialUrl:'https://example.com/different'}).subCategory).toBe('unknown');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+  }
+});
