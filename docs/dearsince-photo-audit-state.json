@@ -15357,5 +15357,93 @@
       }
     },
     "notes": "Prior Harnay and Logically Skin reference images/terms already in ledger; no duplicate approval or new collection counted. Latest collector snapshot uses earlier main; current effective counts not independently recomputed. New references only. No new authorized collection source or photo publication; no changes to catalog/recommendation/CI policy or schedule."
+  },
+  "photoPublicationVerification20261213_19": {
+    "checkedDate": "2026-12-13",
+    "checkedHourKST": 19,
+    "mainObserved": "b45a6a078df072def0545d5236bda3dbb0f2463c",
+    "collection": {
+      "runId": 49092205406,
+      "event": "push",
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "2835eb890d5a40728f5a1f92dc3a0afb3ddceda5",
+      "checkpointSha": "42999d93941c98def2c175f98f34ac60b991eaa8",
+      "checkpointIds": 3481,
+      "previousCheckpointIds": 3481,
+      "missingPreviousIds": 0,
+      "checkpointCurrentIds": 3430,
+      "effectiveRows": 8609,
+      "missingImageReference": 4041,
+      "missingWithoutRegisteredSource": 3533,
+      "sourceDiscoveryPlanRows": 11,
+      "sourceGapBrands": 423,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 379,
+      "technicalHold": 142,
+      "existingHealthy": 492,
+      "existingUnknown": 2495,
+      "pythonTestsPassed": 89,
+      "appTestsPassed": 24,
+      "chromiumLaunchVerified": true,
+      "latestScheduledRun": 49088637781
+    },
+    "publication": {
+      "approvalCount": 69,
+      "readyCount": 6,
+      "readyIds": [
+        "listed:51a4dbf06cd020ef410bebf7",
+        "listed:68b555e939a60d7da46df494",
+        "listed:71a16856307b1d166dc1d5b1",
+        "listed:b135e67488e399b15899c03c",
+        "listed:ccbd503e6dc86e1b28aa7501",
+        "listed:f410be88f988977c3a674372"
+      ],
+      "readyAlreadyMapped": [],
+      "reviewQueueCount": 416,
+      "candidateCount": 422,
+      "mainMapCount": 516,
+      "productionMapCount": 516,
+      "productionDeployment": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
+      "productionCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+      "productionMapComparedAtRead": true,
+      "actualSearchAndRecommendationBrowserVerified": false,
+      "pr890Merged": true,
+      "pr470Mergeable": false,
+      "prepareAndStageCodeIdenticalMainPilot": true,
+      "publicationPerformed": false
+    },
+    "pilot": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ],
+      "priorRecordsPreserved": true,
+      "notes": "Existing 250ml Olive Young and Momoray limited edition SKU 408 were corroborated by indexed product details. Existing known image URLs were not re-downloaded. The overseas Round Lab page at https://roundlabskin.com/products/1025-dokdo-cleanser explicitly describes 150ml, not the target 250ml; exclude from matching. No new visual evidence."
+    },
+    "openBeautyFacts": {
+      "officialProject": "https://github.com/openfoodfacts/openbeautyfacts",
+      "apiDocumentation": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/scanning-cosmetics-pet-food-and-other-products.md",
+      "licenseDocumentation": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/license-be-on-the-legal-side.md",
+      "officialDownloadHelp": "https://support.openfoodfacts.org/help/en-gb/11-open-beauty-facts/70-where-can-i-download-open-beauty-facts-data",
+      "officialPublishedDump": "https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv",
+      "productPageSearch": "robots_blocked_no_bypass",
+      "dumpAccess": "HEAD request failed at DNS resolution in local execution environment; no download, no data or photos obtained.",
+      "license": "ODbL database, DbCL individual contents, CC BY-SA images with separate packaging artwork rights possible; specific exact product and image licenses unverified.",
+      "nextAction": "Use only documented public API or official dump when network and access permit; maintain separate source layer and verify exact identity, image attribution and license before staging."
+    },
+    "sourceDiscoveryDiagnosis": "Eleven planned rows are known brand URLs but not authorized collection hosts: several have explicit reuse restrictions or unverified robots/access, two Bellflower direct-reviewed alternative approvals exist; no blanket host authorization or duplicate photo download. No eligible fresh/retry rows in actual collection. Brand unknown gap 489; no inferred brands or ID edits.",
+    "changes": {
+      "newAutomaticCandidates": 0,
+      "newDirectVisualApprovals": 0,
+      "newMainMappings": 0,
+      "newOperationalPublished": 0
+    },
+    "limitations": "No live browser screen verification or new binary/visual approval. Main may have advanced since actual search export; counts are from observed run. No code, main merge, schedule or separate deployment change."
   }
 }
