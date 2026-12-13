@@ -3,7 +3,7 @@ import { readOfficialFormula } from '../services/officialCosmetics';
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRoutineReview';
 import { getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
 
-const checkedAt = Date.parse('2026-12-13T10:43:00Z');
+const checkedAt = Date.parse('2026-12-13T13:46:27Z');
 const cases = [
   {
     "id": "listed:493176fa2169e8d62a9743ca",
@@ -72,6 +72,75 @@ const cases = [
       "흑미추출물",
       "아사이팜열매추출물",
       "흑삼추출물"
+    ]
+  },
+  {
+    "id": "listed:a5d8d85ba0d18f9d7f8861e0",
+    "name": "아포테 바쿠카올 브라이트닝 스크럽 클렌저",
+    "category": "cleanser",
+    "volume": "100ml",
+    "sourceProductId": "58",
+    "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=58",
+    "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=58",
+    "evidenceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20250901/19ad2e08749a4ffd111b3a8e8981ed28.jpg",
+    "count": 16,
+    "first": [
+      "정제수",
+      "글리세린",
+      "다이소듐코코암포다이아세테이트",
+      "아크릴레이트코폴리머"
+    ],
+    "last": [
+      "헥실렌글라이콜",
+      "토코페롤",
+      "바쿠치올",
+      "카올린"
+    ]
+  },
+  {
+    "id": "listed:19d8ba7c12285d5a6a7e97b1",
+    "name": "아포테 엑소좀 멜라글루 브라이트닝 크림",
+    "category": "moisturizer",
+    "volume": "50ml",
+    "sourceProductId": "57",
+    "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=57",
+    "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=57",
+    "evidenceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20250901/f6e5fafad7f580bb01bf3d69392e6cbd.jpg",
+    "count": 45,
+    "first": [
+      "정제수",
+      "나이아신아마이드",
+      "글리세린",
+      "프로판다이올"
+    ],
+    "last": [
+      "글루타티온",
+      "토코페롤",
+      "하이드로제네이티드포스파티딜콜린",
+      "포도세포추출물"
+    ]
+  },
+  {
+    "id": "listed:cf50c279188e5859fe6e2098",
+    "name": "아포테 엑소좀 멜라글루 다크 스팟 앰플",
+    "category": "serum",
+    "volume": "30ml",
+    "sourceProductId": "56",
+    "listingUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=56",
+    "sourceUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=56",
+    "evidenceUrl": "https://ecimg.cafe24img.com/pg1841b63163868018/es2018/web/upload/NNEditor/20250901/f0e917c39506d9bce56819f493862e13.jpg",
+    "count": 45,
+    "first": [
+      "정제수",
+      "나이아신아마이드",
+      "메틸프로판다이올",
+      "글리세린"
+    ],
+    "last": [
+      "하이드로제네이티드포스파티딜콜린",
+      "프로판다이올",
+      "수크로오스다이스테아레이트",
+      "하이드록시프로필사이클로덱스트린"
     ]
   }
 ];
