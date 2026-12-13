@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T18:08:00Z",
-  "catalogCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+  "updatedAt": "2026-12-13T18:45:30Z",
+  "catalogCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:60d1d3a10d17056978f92c34",
   "nextLookupIds": [
@@ -33142,7 +33142,7 @@
   },
   "catalogCountCommit": "333dda2e6937d2dac10ebcf5f8a9526212decd5b",
   "lastBatch": {
-    "checkedAt": "2026-12-13T18:08:00Z",
+    "checkedAt": "2026-12-13T18:45:30Z",
     "catalogCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
     "lookupIds": [
       "listed:947101b6cab3c01bbd8f4ba5",
@@ -33171,7 +33171,7 @@
     },
     "validation": {
       "formulaPr": 912,
-      "formulaHead": "a7277f1f21e472cbb36dab520603842d44dd8f1d",
+      "formulaHead": "f13020bbea4ef9ee793a9469020b19ac6a9ecd60",
       "ingredients": {
         "listed:947101b6cab3c01bbd8f4ba5": 37,
         "listed:443c76e3bb38912458bf695f": 39,
@@ -33182,65 +33182,79 @@
       "recordsBefore": 399,
       "recordsAfter": 404,
       "existingRecordsChanged": 0,
-      "ciStatus": "in_progress_after_stale_negative_expectation_fix",
+      "ciStatus": "in_progress_after_empty_review_queue_test_fix",
       "mergeableObserved": true,
       "workflowRuns": [
         {
-          "id": 49144584525,
+          "id": 49148936876,
           "name": "Formula publication replay (read only)",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 49144584551,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49144584723,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49144584508,
+          "id": 49148937000,
           "name": "Product and app regression checks",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 49144584565,
-          "name": "Qualification evidence dry run",
+          "id": 49148936885,
+          "name": "Serial Bioderma evidence verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49144584568,
-          "name": "Serial Manyo evidence verification",
+          "id": 49148936924,
+          "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49144584526,
+          "id": 49148936928,
           "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         },
         {
-          "id": 49144584587,
+          "id": 49148936905,
           "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49148936918,
+          "name": "Qualification evidence dry run",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49148937019,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
       "readOnlyReplayObserved": false,
-      "readOnlyReplayRunId": 49144584525,
-      "regressionRunId": 49144584508,
+      "readOnlyReplayRunId": 49148936876,
+      "regressionRunId": 49148937000,
       "previousFailedHead": "95ec850be47ebec4ed819704be0d17e45b9afdf6",
       "previousFailedReplayRunId": 49143321256,
       "previousFailureCause": "src/utils/apotheDomesticLookup.test.js의 기존 미검수 기대 집합에 이번 5개 ID가 남아 있어 5건이 null 기대와 충돌.",
-      "recoveryCommit": "a7277f1f21e472cbb36dab520603842d44dd8f1d"
+      "recoveryCommit": "f13020bbea4ef9ee793a9469020b19ac6a9ecd60",
+      "previousFailedHeads": [
+        {
+          "head": "95ec850be47ebec4ed819704be0d17e45b9afdf6",
+          "replayRunId": 49143321256,
+          "cause": "기존 미검수 기대 집합에 신규 검수 5개 ID가 남아 null 기대와 충돌"
+        },
+        {
+          "head": "a7277f1f21e472cbb36dab520603842d44dd8f1d",
+          "replayRunId": 49144584525,
+          "regressionRunId": 49144584508,
+          "cause": "모든 아포테 검색 ID가 검수 목록으로 이동해 test.each([])가 빈 테이블 오류를 발생"
+        }
+      ],
+      "recoveryChange": "미검수 목록을 배열 비교 1건으로 검증해 0건과 향후 미검수 발생을 모두 조건 분기 없이 다룸"
     },
     "brandHandoffsDeferredOutsideMain": [],
     "productionDeploymentRequested": false
