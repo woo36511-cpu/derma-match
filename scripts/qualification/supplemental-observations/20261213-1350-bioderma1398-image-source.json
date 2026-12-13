@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "supplemental_observations_only",
+  "baseSha": "72e82778ee115b7800ccea76ed4853b11aee8144",
+  "checkedAt": "2026-12-13",
+  "records": [
+    {
+      "lookupId": "lookup:bioderma:1398",
+      "name": "바이오더마 센시비오 토너",
+      "volume": "250ml",
+      "formulaHash": "40219db9df992fb9e7081b11b192cd0284660c155c139ec093bfd885193da51e",
+      "canonicalSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1398",
+      "identityCheck": {
+        "method": "Compared existing verified 15-item ordered declaration with official domestic importer store and SSG statutory declaration; recomputed evaluator SHA-256 from existing record; no formula recollection or edit.",
+        "sellerIdentity": "SSG official-import label and brand store link; statutory declaration names NAOS and NAOS Korea. Embedded detail images are served from bioderma.co.kr.",
+        "limit": "No batch/lot or quantitative formula identity established by ingredient order alone."
+      },
+      "observations": [
+        {
+          "field": "facialUse",
+          "kind": "manufacturer_image_visual_observation",
+          "sourceUrl": "https://www.bioderma.co.kr/img/detail/Sensi_Tn.jpg",
+          "discoveryUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578874099",
+          "checkedAt": "2026-12-13",
+          "summary": "The manufacturer-hosted product detail strip includes facial application imagery. The long image preview is too small to transcribe the precise directions or numerical claims reliably. Do not treat as an evaluator-reviewed face-use fact or as evidence of tolerability.",
+          "status": "supplemental_pending_review"
+        },
+        {
+          "field": "sourceIdentity",
+          "kind": "manufacturer_packaging_and_official_channel_notice",
+          "sourceUrl": "https://www.bioderma.co.kr/img/detail/hologram.jpg",
+          "discoveryUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578874099",
+          "checkedAt": "2026-12-13",
+          "quote": "제품명, 용량, 성분은 모두 동일합니다.",
+          "summary": "Manufacturer notice describes the logo/package redesign and official direct sales channel. This is a general notice, not proof of identical concentration, lot, or every reformulation for SKU 1398.",
+          "status": "supplemental_pending_review"
+        }
+      ],
+      "excluded": "Existing directions and all-skin manufacturer statement not counted again. Generic SSG toner tips are not product-specific directions. No clinical or measured performance evidence inferred.",
+      "remaining": [
+        "facialUse exact legible manufacturer text",
+        "role",
+        "texture",
+        "skinTarget supported by evaluator",
+        "routineFormat",
+        "tolerabilityReview"
+      ],
+      "approvalEffect": "none"
+    }
+  ],
+  "duplicateCheck": {
+    "mainEvidenceCompared": true,
+    "priorPRs": [
+      484,
+      778
+    ],
+    "defaultBranchCodeSearch": [
+      "Sensi_Tn.jpg",
+      "1000578874099"
+    ],
+    "limitation": "Historical independent branch files not exhaustively searched; do not integrate until duplicate and source contract checks complete."
+  },
+  "scope": "No shared evidence JSON, approval, formula, DB or deployment modification."
+}
