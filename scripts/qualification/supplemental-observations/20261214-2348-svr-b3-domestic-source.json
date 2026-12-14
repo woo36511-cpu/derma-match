@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-14",
+  "baseMain": "a7a460003605de99eac3a72a02a1588ca305bb8a",
+  "scope": "Supplemental observations only; no evaluator fact, approval, formula or ranking changes.",
+  "rows": [
+    {
+      "lookupId": "listed:1e4c6f9ae53cc6a64492c126",
+      "formulaHash": "131bc84f38ec563ace7a088198d66168f6db42b695eb450995f4c42ce92db5d8",
+      "name": "SVR 하이드라 B3 앰플",
+      "volume": "30ml",
+      "identity": {
+        "domesticListing": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219339",
+        "registeredSource": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+        "manufacturer": "LABORATOIRE SVR",
+        "responsibleSeller": "(주)케이엔유",
+        "orderedIngredientMatch": "12 existing displayed entries match the domestic retailer disclosure; no new formula record or exact concentrations/lot equivalence asserted",
+        "referenceCode": "SABAPB0030PA",
+        "retailerProductCode": "2073551845"
+      },
+      "observations": [
+        {
+          "field": "useDirections",
+          "quote": "세안 후 토너 다음 단계에서 사용합니다",
+          "classification": "domestic_retailer_disclosure",
+          "sourceUrl": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001001048&prdOptNo=20001356055",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "field": "role",
+          "quote": "수분광채",
+          "classification": "domestic_retailer_product_description_only",
+          "sourceUrl": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001001048&prdOptNo=20001356055",
+          "checkedAt": "2026-12-14",
+          "limit": "Not measured hydration or a specific skin-type indication."
+        },
+        {
+          "field": "precautions",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "classification": "domestic_retailer_disclosure",
+          "sourceUrl": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001001048&prdOptNo=20001356055",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "field": "functionalDeclaration",
+          "quote": "미백기능성",
+          "classification": "domestic_retailer_declaration_not_regulatory_verification",
+          "sourceUrl": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001001048&prdOptNo=20001356055",
+          "checkedAt": "2026-12-14",
+          "limit": "Special-use review required; do not mark nonfunctional. Prior functional routing PR may already mention product."
+        }
+      ],
+      "corroboration": [
+        {
+          "sourceUrl": "https://www.shilladfs.com/estore/kr/ko/p/5784914",
+          "sourceClass": "indexed domestic retailer disclosure",
+          "notes": "Same 30ml, manufacturer/importer and 12 ordered entries, same functional label and directions; snapshot approximately two months old."
+        },
+        {
+          "sourceUrl": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
+          "sourceClass": "indexed registered source only",
+          "notes": "Search snapshot approximately three months old; direct open failed on 2026-12-14. Retry only when direct access available."
+        }
+      ],
+      "excludedForeignEvidence": {
+        "sourceUrl": "https://us.svr.com/collections/serums-masks/products/ampoule-b3-hydra",
+        "reason": "Displayed ingredient order differs from domestic record. Foreign trials, measured hydration, concentration and texture cannot be transferred."
+      },
+      "remaining": [
+        "direct registered source access",
+        "verified domestic manufacturer/importer source and exact formulation/test linkage",
+        "face use",
+        "texture",
+        "skin target",
+        "functional special-use review and regulator confirmation",
+        "tolerability"
+      ],
+      "contact": "02-3487-4815 (retailer-listed SVR consumer service; not contacted)",
+      "approvalEffect": "none"
+    }
+  ],
+  "dedup": {
+    "mainSharedAndAlternate": "no existing row for ID",
+    "openSharedPR": 945,
+    "openPRSearch": "No matching title/body in first 100 open PRs; targeted issue search found earlier policy/verification PRs; historical independent branches not exhaustively audited.",
+    "countPolicy": "Only supplemental fields; functional signal not counted as new approved fact."
+  }
+}
