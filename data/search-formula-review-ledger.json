@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:51:54.461Z",
+  "updatedAt": "2026-12-14T15:02:32.819Z",
   "catalogCommit": "a7a460003605de99eac3a72a02a1588ca305bb8a",
   "previousVerifiedFormulaRecords": 424,
   "lastCheckedLookupId": "listed:c97c4dc1ac4ece929f92c8b1",
@@ -35161,11 +35161,11 @@
       "ingredientCount": 48,
       "hydrationSignal": true,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "merged_pr_ci_and_read_only_replay_success_main_ci_in_progress",
+      "publication": "merged_pr_ci_replay_and_main_ci_success",
       "pr": 951,
       "prHead": "99f6f81d2f2bce8c91ca71355ea111e682719f98",
       "reason": "국내 공식몰 상품정보 고시에서 상품번호 177·120ml·전체 전성분과 순서를 직접 대조.",
-      "nextAction": "main push 회귀 검사가 완료되면 원장 상태를 최종 대조.",
+      "nextAction": "검수·병합 완료. 운영 배포와 실제 화면 확인은 등록 브랜드 전수 대조 작업에 인계.",
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
       "mergeCommit": "a7a460003605de99eac3a72a02a1588ca305bb8a"
@@ -35260,11 +35260,11 @@
       "ingredientCount": 12,
       "hydrationSignal": false,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "merged_pr_ci_and_read_only_replay_success_main_ci_in_progress",
+      "publication": "merged_pr_ci_replay_and_main_ci_success",
       "pr": 951,
       "prHead": "99f6f81d2f2bce8c91ca71355ea111e682719f98",
       "reason": "국내 공식몰 상품정보 고시에서 상품번호 215·200ml·전체 전성분과 순서를 직접 대조.",
-      "nextAction": "main push 회귀 검사가 완료되면 원장 상태를 최종 대조.",
+      "nextAction": "검수·병합 완료. 운영 배포와 실제 화면 확인은 등록 브랜드 전수 대조 작업에 인계.",
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
       "mergeCommit": "a7a460003605de99eac3a72a02a1588ca305bb8a"
@@ -35662,11 +35662,13 @@
           "listed:d301540819347c5d5c01b115",
           "listed:ab5cbe89e0d5832b5b4bc7ea"
         ],
-        "status": "merged_full_pr_ci_and_read_only_replay_success_main_ci_in_progress",
+        "status": "merged_pr_ci_read_only_replay_and_main_ci_success",
         "regressionRunId": 49301583363,
         "readOnlyReplayRunId": 49301583090,
         "mainRunId": 49312599031,
-        "checkedAt": "2026-12-14T14:51:54.461Z"
+        "checkedAt": "2026-12-14T15:02:32.819Z",
+        "mainRunStatus": "completed",
+        "mainRunConclusion": "success"
       },
       "openFormulaPublication": {
         "pr": 953,
