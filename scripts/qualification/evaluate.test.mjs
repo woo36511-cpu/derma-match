@@ -1148,3 +1148,44 @@ test('AMPLE:N two integrated official cleanser rows: reconciliation, idempotence
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
  console.log('AMPLEN_TWO_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+test('Abib 17 serial integration of independently reviewed descriptive evidence: exact hash, actual reconciliation and unchanged safety',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,batch]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
+ read('./evidence-batches/abib17-20261214-1350.json')]);
+ const id='listed:8b53a9afe99832d483f4ee81';
+ assert.deepEqual(Object.keys(batch),[id]);
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ assert.equal(batch[id].observations.sourceUrl,formulas[id].sourceUrl);
+ assert.deepEqual(Object.keys(batch[id].facts).sort(),['precautions','role','texture']);
+ assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ const previous=structuredClone(actual);delete previous[id];
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:previous,alternateEvidenceById,scopeCheck};
+ const original=structuredClone({formulas,approvals,actual,alternateEvidenceById,batch});
+ const before=evaluateBatch(args);
+ const inputs=[{name:'abib17-20261214-1350.json',rows:batch}];
+ const m=reconcileBatches({main:previous,batches:inputs,formulas,listings});
+ assert.equal(m.approvalEffect,'none');assert.deepEqual(m.added,[id]);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ assert.deepEqual(m.evidence,actual);
+ for(const [k,row] of Object.entries(previous))assert.deepEqual(m.evidence[k],row);
+ const repeat=reconcileBatches({main:m.evidence,batches:inputs,formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ assert.deepEqual(repeat.skipped.map(x=>x.id),[id]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+ assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);
+ assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+ for(const gap of ['official_basic_role_unconfirmed','texture_fit_unconfirmed'])assert.ok(!a.gaps.includes(gap),gap);
+ for(const gap of ['adult_face_use_unconfirmed','usage_unconfirmed','tolerability_review_incomplete'])assert.ok(a.gaps.includes(gap),gap);
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
+ console.log('ABIB17_SERIAL '+JSON.stringify({total:after.length,id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status,approvalEffect:'none'}));
+});
