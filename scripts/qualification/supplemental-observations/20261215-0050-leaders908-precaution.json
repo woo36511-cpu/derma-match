@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "status": "independent_candidate_facts_only_not_evaluator_integrated",
+  "baseMain": "a7a460003605de99eac3a72a02a1588ca305bb8a",
+  "formulaBlobSha": "8082b542d8eb9ef7cbee328293034633d06bf5b1",
+  "checkedAt": "2026-12-15",
+  "records": {
+    "lookup:leaders:908": {
+      "lookupId": "lookup:leaders:908",
+      "formulaHash": "55e174c891b1ec0934ae3f55b7964480de083baa15166b9844818167e9da4444",
+      "name": "리더스코스메틱 카밍 바이오틱스 블레미쉬 세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "canonicalUrl": "https://leaderscosmetics.com/product/detail.html?product_no=908",
+      "identity": "동일 공식 상품번호 908, 30ml, 국내 표시 및 기존 검수 46개 성분 배열의 일치 확인. 기존 12/5 조사 브랜치의 fingerprint 입력 전체와 최신 main 동일. 전성분 원장 변경 없음; 실제 생산 로트·농도 미확인.",
+      "candidateFacts": {
+        "precautions": {
+          "value": "ordinary_use_precautions",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "sourceUrl": "https://leaderscosmetics.com/product/detail.html?product_no=908",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed",
+          "checkedAt": "2026-12-15"
+        }
+      },
+      "observations": {
+        "sourceClass": "공식 상품정보 제공 공시. 일반 주의사항이며 내약성 확인 또는 안전성 보장이 아님.",
+        "priorEvidence": "qualification/supplement-leaders-20261205-0453: 기능성 표시와 SSG 얼굴 사용법 이미 보존, 이번 신규 집계 제외.",
+        "remaining": "공식 얼굴 용도 및 사용법, 관리 역할, 제형, 보습 적합성, 내약성, 미백 기능성 별도 검토. 이전 판매처 관찰만으로 공식 사실 승격 금지.",
+        "approvalEffect": "none"
+      }
+    }
+  },
+  "audit": {
+    "newProductEvidenceCount": 1,
+    "newFactCount": 1,
+    "priorDuplicateExcluded": [
+      "listed:05b42660e50ea108a2b61c7: 12/13 독립 기록과 동일 설명 및 기능성 표시",
+      "lookup:leaders:908: 12/5 미백 기능성 표시"
+    ],
+    "accessFailures": [
+      {
+        "url": "https://avca.kr/product/detail.html?product_no=238",
+        "error": "원문 접근 불가",
+        "retry": "동일 SKU의 다른 공식 경로 확인 시"
+      },
+      {
+        "url": "https://www.aippo.co.kr/product/detail.html?product_no=354",
+        "error": "원문 접근 불가",
+        "retry": "공식 상세 또는 검증 가능한 별도 자료 발견 시"
+      },
+      {
+        "url": "https://aplb.co.kr/product/detail.html?product_no=259",
+        "error": "직접 접근 불가; 검색 수집본에는 부족한 상세 근거 없음",
+        "retry": "공식 상세 이미지/고시 접근 가능 시"
+      },
+      {
+        "url": "https://leaderscosmetics.com/product/detail.html?product_no=851",
+        "error": "원문 접근 불가",
+        "retry": "공식 다른 상세 경로 발견 시"
+      },
+      {
+        "url": "https://leaderscosmetics.com/product/detail.html?product_no=1117",
+        "error": "원문 접근 불가",
+        "retry": "이전 관찰의 부족 필드에 해당하는 새로운 공식 경로 발견 시"
+      }
+    ],
+    "dedup": "main 근거 및 대체 근거, 승인 원장, 공유 PR #945 및 리더스 관련 독립 브랜치 3개의 관찰 본문 확인. 모든 과거 범용 브랜치 전수 대조는 미완료. 통합 전 재검증 필요.",
+    "publicationGuard": "Six-hour catalog publication run 49324389683 active; no main writes."
+  },
+  "approvalEffect": "none",
+  "productionEffect": "none"
+}
