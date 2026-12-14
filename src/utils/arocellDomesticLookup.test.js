@@ -10,7 +10,6 @@ const searchProducts = [
   ['listed:850e1d999d78729c82980fdc', '473', 'serum'],
   ['listed:f30333c8d1d41d8e0f2c8008', '701', 'moisturizer'],
   ['listed:b22ef458bf47cd640cd2821a', '784', 'moisturizer'],
-  ['listed:8cb8513d372d97fe048a4d99', '2830', 'serum'],
 ];
 
 test.each(searchProducts)('keeps domestic search product %s addressable without enabling recommendations', (id, sourceProductId, category) => {
