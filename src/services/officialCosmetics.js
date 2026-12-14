@@ -24,7 +24,10 @@ export function readOfficialFormula(evidence, product, now = Date.now()) {
   if (fromCatalog) evidence = published;
   if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" ||
       (!publishedThroughReviewedAlias && evidence.name.normalize("NFKC") !== product.name.normalize("NFKC")) ||
-      evidence.category !== product.category || !/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") || typeof evidence.hydrationSignal !== "boolean" ||
+      evidence.category !== product.category ||
+      (!/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") &&
+        !(fromCatalog && /^\d+(?:\.\d+)?(?:매|개|ea|pads?)$/iu.test(evidence.volume ?? ""))) ||
+      typeof evidence.hydrationSignal !== "boolean" ||
       !Array.isArray(evidence.ingredients) || evidence.ingredients.length < 1 || evidence.ingredients.length > 135 ||
       !evidence.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
   const knownSize = typeof product.volume === "string" ? product.volume.trim().match(/^(\d+(?:\.\d+)?)\s*(ml|g)$/i) : null;
