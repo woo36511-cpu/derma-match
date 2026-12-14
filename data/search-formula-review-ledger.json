@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T19:54:00Z",
+  "updatedAt": "2026-12-14T20:02:00Z",
   "catalogCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
   "previousVerifiedFormulaRecords": 432,
   "lastCheckedLookupId": "listed:c411faa51d37bcf1e5e2e388",
@@ -36179,13 +36179,63 @@
     "validation": {
       "formulaPr": 964,
       "formulaHead": "4d84352d28677c0d6519e51da7b1828d8717845c",
-      "ciStatus": "awaiting_initial_runs",
-      "readOnlyReplayRunId": null,
-      "regressionRunId": null,
+      "ciStatus": "in_progress",
+      "readOnlyReplayRunId": 49377753698,
+      "regressionRunId": 49377753460,
       "latestMainCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
-      "latestMainCompatibility": "branch_created_from_exact_latest_main"
+      "latestMainCompatibility": "branch_created_from_exact_latest_main",
+      "workflowRuns": [
+        {
+          "id": 49377759841,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49377754825,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49377753622,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49377753675,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49377753396,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49377753679,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49377753698,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49377753460,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
-    "mergeStatus": "pr_964_open_ci_pending",
+    "mergeStatus": "pr_964_open_ci_in_progress",
     "nextLookupIds": [
       "listed:96c32734fd9024dd4cebaff8",
       "listed:fbd31a080c9c3179424996c6",
@@ -47117,8 +47167,11 @@
         "listed:dc8b8ff0f503b0788e269dd7",
         "listed:c411faa51d37bcf1e5e2e388"
       ],
-      "status": "open_ci_pending",
-      "openedAt": "2026-12-14T19:51:58Z"
+      "status": "open_ci_in_progress",
+      "openedAt": "2026-12-14T19:51:58Z",
+      "regressionRunId": 49377753460,
+      "readOnlyReplayRunId": 49377753698,
+      "updatedAt": "2026-12-14T20:02:00Z"
     }
   ]
 }
