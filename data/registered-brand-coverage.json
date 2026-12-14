@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:17:36.943Z",
-  "baseCommit": "4823ea943226217d797a3371e956feba3362cd94",
+  "updatedAt": "2026-12-14T16:49:29Z",
+  "baseCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "에스테덤",
+  "nextBrandKey": "에스트라",
   "counts": {
     "queue": 475,
-    "brandsChecked": 301,
+    "brandsChecked": 302,
     "brandsFullyCovered": 20,
-    "newCandidates": 196,
-    "pendingPublication": 145
+    "newCandidates": 198,
+    "pendingPublication": 147
   },
   "brands": {
     "스콧해미쉬": {
@@ -69433,8 +69433,9 @@
           "checkedAt": "2026-12-14T12:46:58.328Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_949_ci_pending",
-          "sourceUse": "눈가 또는 얼굴 전체에 바르는 보습용 밤. 세안용 밤 제외 조건은 해당하지 않음."
+          "status": "merged_main_awaiting_production",
+          "sourceUse": "눈가 또는 얼굴 전체에 바르는 보습용 밤. 세안용 밤 제외 조건은 해당하지 않음.",
+          "mergeCommit": "fcfcddf8aa8a8fc193e25b0cddd611e41d875551"
         }
       ],
       "excluded": [
@@ -69461,7 +69462,7 @@
       "categories": {
         "cleanser": "NAOS Face 1~4페이지와 공식 상세를 대조. 퓨어 클렌징 폼 150mL를 신규 국내 단품으로 직접 확인.",
         "toner": "NAOS Face 1~4페이지와 공식 상세를 대조. 카밍 리하이드레이팅 로션 200mL를 신규 국내 단품으로 직접 확인.",
-        "serum": "NAOS Face 1~4페이지와 공식 상세를 대조. 인텐시브 비타민 E2 세럼 30mL를 신규 국내 단품으로 직접 확인.",
+        "serum": "NAOS Face 1~4페이지와 공식 상세를 대조. 인텐시브 비타민 E2 세럼 30mL를 신규 국내 단품으로 직접 확인. 셀룰러 컨센트레이트 세럼 30ml(1402)를 추가 대조.",
         "moisturizer": "NAOS Face 1~4페이지와 공식 상세를 대조. 리프트 앤 리페어 크림 50mL를 신규 국내 단품으로 직접 확인."
       },
       "sources": [
@@ -69482,25 +69483,43 @@
           "url": "https://naosmall.kr/product/detail.html?product_no=113",
           "scope": "공식 국내 상세 에스테덤 퓨어 클렌징 폼 150ml",
           "sourceProductId": "113",
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
         },
         {
           "url": "https://naosmall.kr/product/detail.html?product_no=1392",
           "scope": "공식 국내 상세 에스테덤 카밍 리하이드레이팅 로션 200ml",
           "sourceProductId": "1392",
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
         },
         {
           "url": "https://naosmall.kr/product/detail.html?product_no=1510",
           "scope": "공식 국내 상세 에스테덤 인텐시브 비타민 E2 세럼 30ml",
           "sourceProductId": "1510",
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
         },
         {
           "url": "https://naosmall.kr/product/detail.html?product_no=1345",
           "scope": "공식 국내 상세 에스테덤 리프트 앤 리페어 크림 50ml",
           "sourceProductId": "1345",
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1402",
+          "sourceProductId": "1402",
+          "scope": "나오스코리아 30ml 본품 상세 및 상품 사진",
+          "status": "pr_955_ci_pending"
+        },
+        {
+          "url": "https://naosmall.kr/product/list_esthederm.html?cate_no=143&page=4&sort_method=8",
+          "scope": "페이스 목록의 별도 정렬 색인 확인",
+          "status": "indexed_snapshot_only",
+          "pagesChecked": [],
+          "lastPage": null,
+          "note": "색인별 표시 총량 59~62로 다르며 같은 시점의 전체 스냅샷으로 간주하지 않음."
         }
       ],
       "existingLookupIds": [
@@ -69538,7 +69557,8 @@
           "checkedAt": "2026-12-14T16:17:36.943Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
         },
         {
           "id": "listed:755d601c4342dbe86df4e39d",
@@ -69555,7 +69575,8 @@
           "checkedAt": "2026-12-14T16:17:36.943Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
         },
         {
           "id": "listed:7aebe78eb8d5f6303fc10e67",
@@ -69572,7 +69593,8 @@
           "checkedAt": "2026-12-14T16:17:36.943Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
         },
         {
           "id": "listed:14b1038f16d884e3f6afacab",
@@ -69589,25 +69611,194 @@
           "checkedAt": "2026-12-14T16:17:36.943Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_954_ci_pending"
+          "status": "merged_main_awaiting_production",
+          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
+        },
+        {
+          "id": "listed:041164faea168777a10b9952",
+          "name": "에스테덤 셀룰러 컨센트레이트 세럼",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1402",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1402",
+          "image": "https://naosmall.kr/web/product/small/202607/a1ea1f4629702853bfbd06d70745bdcf.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14T16:49:29Z",
+          "market": "KR",
+          "discontinued": false,
+          "status": "pr_955_ci_pending",
+          "pr": 955,
+          "prHead": "f896ef6e2108e7528de387919c4f923972174e9b"
         }
       ],
       "excluded": [
         {
           "name": "세트·리필·샘플, 선크림, 바디·마스크·아이 전용 품목",
           "reason": "outside_scope_or_duplicate_offer"
+        },
+        {
+          "name": "하이 톨러런스 메이크업 리무버 200ml SKU 1394",
+          "reason": "공식 상세 사용부위는 눈과 입술 전용",
+          "sourceUrl": "https://www.naosmall.kr/product/detail.html?product_no=1394"
         }
       ],
       "unconfirmed": [
         "공식 Face 목록 표시 총량이 같은 날 58개에서 59개로 달라진 원인과 추가 1개 품목.",
-        "공식 Face 목록의 나머지 품목별 기존 17개 검색 ID·제외 범위·국내 단품 여부의 완전 대조."
+        "공식 Face 목록의 나머지 품목별 기존 17개 검색 ID·제외 범위·국내 단품 여부의 완전 대조.",
+        "레티놀+ 오일 세럼 15ml SKU 1520은 공식 고시 색인에서 확인. 직접 상세 화면·제품 사진 재확인 대기."
       ],
-      "nextAction": "PR #954 전체 CI를 확인하고 게시 실행 가드 후 병합. 이후 에스테덤 잔여 공식 품목의 개별 중복·범위 대조를 계속해 전수 완료 여부를 결정."
+      "nextAction": "PR #955 CI와 배포 후 대표 상품 조회 확인. 페이스 전체의 품목별 대조와 1520 상세·사진 확인을 후속 조사로 남김.",
+      "recheckedAt": "2026-12-14T16:49:29Z"
+    },
+    "에스트라": {
+      "brand": "에스트라",
+      "aliases": [
+        "AESTURA"
+      ],
+      "categories": {
+        "cleanser": "공식 365 목록과 아모레몰을 대조. 아토베리어365 클렌징폼 200g 신규 후보, 테라크네365 SKU 1077과 기존 병원용 SKU 1099는 버전 확인 대기.",
+        "toner": "공식 365 목록의 아토베리어 캡슐·에이시카 수분·테라크네 하이드로 토너를 기존 등록과 대조.",
+        "serum": "에이시카 흔적진정, 아토베리어 세라-히알, 리제덤 모공탄력, 테라크네 액티브를 기존 등록과 대조.",
+        "moisturizer": "아토베리어 로션·하이드로 수딩, 에이시카 리페어, 리제덤 캡슐, 테라크네 모이스처라이저를 기존 등록과 대조."
+      },
+      "sources": [
+        {
+          "url": "https://www.aestura.com/m/product/list.do?pCateCd=PC0201",
+          "scope": "공식 AESTURA 365 공개 목록",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/aestura",
+          "scope": "아모레몰 브랜드관 공개 카드",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/aestura/all",
+          "scope": "브랜드관 전체상품",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_render_product_list_unconfirmed"
+        },
+        {
+          "url": "https://www.aestura.com/web/product/view.do?prdSeq=1145",
+          "scope": "공식 품목 1145, 200g 본품",
+          "sourceProductId": "1145",
+          "status": "pr_956_ci_pending"
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=68369",
+          "scope": "판매처 SKU 68369 및 200g 본품 식별 사진",
+          "sourceProductId": "68369",
+          "status": "verified_product_identity"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:fce4b0e294b05ade4dad4b1c4",
+          "name": "에스트라 아토베리어365 클렌징폼",
+          "brand": "에스트라",
+          "brandAlias": "AESTURA",
+          "category": "cleanser",
+          "volume": "200g",
+          "sourceProductId": "1145",
+          "listingUrl": "https://www.aestura.com/web/product/view.do?prdSeq=1145",
+          "image": "https://images-kr.amoremall.com/products/150100000636/150100000636_01.png?1768977378825=&resize=1100%3A1100&shrink=1100%3A1100",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14T16:49:29Z",
+          "market": "KR",
+          "discontinued": false,
+          "status": "pr_956_ci_pending",
+          "pr": 956,
+          "prHead": "5d7a3d7d0e974c747ecbe11aa2b179ff4da6ddb8"
+        }
+      ],
+      "excluded": [],
+      "unconfirmed": [
+        "공식몰 라인별 마지막 페이지·공개 사이트맵·아모레몰 전체상품 범위 미확인.",
+        "테라크네365 클리어 딥 클렌징 폼 200g 공식 1077/아모레몰 48589와 기존 병원 판매 1099의 버전·포장 식별 대기. 기존 ID 유지."
+      ],
+      "checkedAt": "2026-12-14T16:49:29Z",
+      "status": "partial",
+      "existingLookupIds": [
+        "listed:eb46f255b0698bfd4f97bccf",
+        "listed:8c6d5ae224bd03a463ff0d5e",
+        "listed:7f89aad00aefa824b16f0779",
+        "listed:7feed5aba6af74a2afc91066",
+        "listed:6fdc15626e40dda7398d84ef",
+        "listed:84b5741962b3d10f4dd9834b",
+        "listed:0a55a1a5f0a80d36b557a964",
+        "listed:7a5f25e66541923e713b2645",
+        "listed:dbf8cf46decbfe11ecab50af",
+        "listed:fc48a555e8c91fac3166fa0c",
+        "listed:64d16744b36999ed16e27fe7",
+        "listed:3292e16ff33407796a39bf41",
+        "listed:465e1e1ca6fb8bfe0df529fa",
+        "listed:5227b5fd3ae823d35ffde0d4",
+        "listed:11647e68302828ce31f14083",
+        "listed:96c26eed4f16b8bcb06e1ed7",
+        "listed:0658e5e9fd5de4766a27a52e",
+        "listed:162e1494733a1f790cdc6c44",
+        "listed:78cf3fd8b90d902482d3d90d",
+        "listed:af4ea1517f45fba3f654bd82",
+        "listed:c7cb2494d9f2d94857e953e6",
+        "lookup:aestura:1001",
+        "lookup:aestura:1002",
+        "lookup:aestura:1003",
+        "lookup:aestura:1004",
+        "lookup:aestura:1005",
+        "lookup:aestura:1006",
+        "lookup:aestura:1007",
+        "lookup:aestura:1012",
+        "lookup:aestura:1088",
+        "lookup:aestura:1094",
+        "lookup:aestura:1095",
+        "lookup:aestura:1096",
+        "lookup:aestura:1099",
+        "lookup:aestura:1103",
+        "lookup:aestura:1104",
+        "lookup:aestura:1106",
+        "lookup:aestura:1138",
+        "lookup:aestura:1139",
+        "lookup:aestura:1150",
+        "lookup:aestura:1151",
+        "lookup:aestura:1152",
+        "lookup:aestura:1153",
+        "lookup:aestura:1117",
+        "lookup:aestura:1027"
+      ],
+      "nextAction": "에스트라 라인별 공개 목록 및 1077과 1099의 동일품 여부를 다음에 대조."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-14T16:17:36.943Z",
-    "latestPendingProductionGate": null,
+    "checkedAt": "2026-12-14T16:49:29Z",
+    "latestPendingProductionGate": {
+      "checkedAt": "2026-12-14T16:49:29Z",
+      "reason": "current_2215_kst_slot_already_used_and_minimum_interval_not_reached",
+      "latestRequestAt": "2026-12-14T14:42:24.734Z",
+      "nextProductionEligibleAt": "2026-12-14T20:42:24.734Z",
+      "latestMain": "85e6ec7152554eeeb7af09962110acc773221e7d",
+      "latestMainRunId": 49338582367,
+      "latestMainCiStatus": "in_progress",
+      "verifiedCandidate": "f28cd8391e49eb635f5a2ea6ac81805e4b3a4157",
+      "verifiedCandidateRunId": 49334961365,
+      "requestCreated": false,
+      "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
+      "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
+      "aliasVerified": true,
+      "productionSearchVerifiedThisRun": 0
+    },
     "latestBrandCycleDeployment": {
       "request": {
         "status": "ready_alias_and_representative_ui_verified",
@@ -69759,7 +69950,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
     "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
-    "aliasCheckedAt": "2026-12-14T16:17:36.943Z",
+    "aliasCheckedAt": "2026-12-14T16:49:29Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -69786,7 +69977,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "4823ea943226217d797a3371e956feba3362cd94",
+    "latestUnpublishedMain": "85e6ec7152554eeeb7af09962110acc773221e7d",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -71039,38 +71230,44 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T16:17:36.943Z",
+    "checkedAt": "2026-12-14T16:49:29Z",
     "checkedBrands": [
+      "에스트라"
+    ],
+    "recheckedBrands": [
       "에스테덤"
     ],
-    "recheckedBrands": [],
     "newCandidates": [
+      "listed:041164faea168777a10b9952",
+      "listed:fce4b0e294b05ade4dad4b1c4"
+    ],
+    "newCandidateProductLines": 2,
+    "mainSearchRegistered": [
       "listed:30e536fd267caff897aebd38",
       "listed:755d601c4342dbe86df4e39d",
       "listed:7aebe78eb8d5f6303fc10e67",
       "listed:14b1038f16d884e3f6afacab"
     ],
-    "newCandidateProductLines": 4,
-    "sameProductOptionHints": [],
-    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "에스테덤",
+    "nextBrandKey": "에스트라",
     "blockedSources": [],
     "unconfirmedSources": [
-      "에스테덤 공식 Face 목록 총량이 58개에서 59개로 변동했고 나머지 품목별 기존 ID·범위 대조가 남음"
+      "에스테덤 공식 목록의 개별 SKU 누락·중복과 1520 상세/사진 미확인",
+      "에스트라 라인별 마지막 페이지·아모레몰 전체상품·사이트맵 미확인"
     ],
     "cumulativeProgress": {
-      "checked": 301,
+      "checked": 302,
       "queue": 475,
-      "percent": 63.4,
+      "percent": 63.6,
       "fullyCovered": 20
     },
-    "latestObservedMain": "4823ea943226217d797a3371e956feba3362cd94",
+    "latestObservedMain": "85e6ec7152554eeeb7af09962110acc773221e7d",
     "searchPrs": [
       {
         "pr": 954,
         "head": "e0a1fef3a5e2477e20377026a56bc6b5b89c46f0",
-        "status": "open_ci_pending",
+        "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
+        "status": "merged_awaiting_main_ci_and_production",
         "lookupIds": [
           "listed:30e536fd267caff897aebd38",
           "listed:755d601c4342dbe86df4e39d",
@@ -71078,45 +71275,40 @@
           "listed:14b1038f16d884e3f6afacab"
         ],
         "workflowRuns": [
+          49332091382,
           49332091439,
           49332091415,
-          49332091310,
-          49332091382
+          49332091310
         ],
-        "ci": [
-          {
-            "id": 49332091439,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49332091415,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49332091310,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 49332091382,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ]
+        "mainRunId": 49338582367
+      },
+      {
+        "pr": 955,
+        "head": "f896ef6e2108e7528de387919c4f923972174e9b",
+        "lookupIds": [
+          "listed:041164faea168777a10b9952"
+        ],
+        "status": "open_ci_pending"
+      },
+      {
+        "pr": 956,
+        "head": "5d7a3d7d0e974c747ecbe11aa2b179ff4da6ddb8",
+        "lookupIds": [
+          "listed:fce4b0e294b05ade4dad4b1c4"
+        ],
+        "status": "open_ci_pending"
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T16:17:36.943Z",
-      "reason": "current_2215_kst_slot_already_used",
+      "checkedAt": "2026-12-14T16:49:29Z",
+      "reason": "current_2215_kst_slot_already_used_and_minimum_interval_not_reached",
       "latestRequestAt": "2026-12-14T14:42:24.734Z",
       "nextProductionEligibleAt": "2026-12-14T20:42:24.734Z",
-      "latestMain": "4823ea943226217d797a3371e956feba3362cd94",
+      "latestMain": "85e6ec7152554eeeb7af09962110acc773221e7d",
+      "latestMainRunId": 49338582367,
+      "latestMainCiStatus": "in_progress",
+      "verifiedCandidate": "f28cd8391e49eb635f5a2ea6ac81805e4b3a4157",
+      "verifiedCandidateRunId": 49334961365,
       "requestCreated": false,
       "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
       "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
@@ -71124,73 +71316,71 @@
       "productionSearchVerifiedThisRun": 0
     },
     "previousBatchSummary": {
-      "checkedAt": "2026-12-14T12:46:58.328Z",
+      "checkedAt": "2026-12-14T16:17:36.943Z",
       "checkedBrands": [
-        "에스네이처"
+        "에스테덤"
       ],
-      "recheckedBrands": [
-        "비오투름"
-      ],
+      "recheckedBrands": [],
       "newCandidates": [
-        "listed:439afe5e469deb78fc25d5e0"
+        "listed:30e536fd267caff897aebd38",
+        "listed:755d601c4342dbe86df4e39d",
+        "listed:7aebe78eb8d5f6303fc10e67",
+        "listed:14b1038f16d884e3f6afacab"
       ],
-      "newCandidateProductLines": 1,
+      "newCandidateProductLines": 4,
       "sameProductOptionHints": [],
       "mainSearchRegistered": [],
       "productionSearchVerified": [],
       "nextBrandKey": "에스테덤",
       "blockedSources": [],
       "unconfirmedSources": [
-        "에스네이처 올리브영 브랜드관 전체상품과 마지막 페이지, 공식 사이트맵 미확인"
+        "에스테덤 공식 Face 목록 총량이 58개에서 59개로 변동했고 나머지 품목별 기존 ID·범위 대조가 남음"
       ],
       "cumulativeProgress": {
-        "checked": 300,
+        "checked": 301,
         "queue": 475,
-        "percent": 63.2,
+        "percent": 63.4,
         "fullyCovered": 20
       },
-      "latestObservedMain": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "latestObservedMain": "4823ea943226217d797a3371e956feba3362cd94",
       "searchPrs": [
         {
-          "pr": 949,
-          "head": "d05ba24b8256a430f94e9c32f10774f5a418cf73",
+          "pr": 954,
+          "head": "e0a1fef3a5e2477e20377026a56bc6b5b89c46f0",
           "status": "open_ci_pending",
           "lookupIds": [
-            "listed:439afe5e469deb78fc25d5e0",
-            "listed:8659885579a5782aba6c23aa",
-            "listed:8b7ca530a5e3adbd33039dbb",
-            "listed:c4c954f3d8af0f41eb493f74",
-            "listed:748c772e15cbb23c59443c16",
-            "listed:e68fb4a18efa5b814f18d77a",
-            "listed:d8842cff5b2863da5ce3ab21"
+            "listed:30e536fd267caff897aebd38",
+            "listed:755d601c4342dbe86df4e39d",
+            "listed:7aebe78eb8d5f6303fc10e67",
+            "listed:14b1038f16d884e3f6afacab"
           ],
           "workflowRuns": [
-            49289353362,
-            49289353177,
-            49289353209,
-            49289353295
+            49332091439,
+            49332091415,
+            49332091310,
+            49332091382
           ],
           "ci": [
             {
-              "id": 49289353362,
-              "name": "Qualification evidence dry run",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49289353295,
+              "id": 49332091439,
               "name": "Basic care approval contract review",
               "status": "completed",
               "conclusion": "success"
             },
             {
-              "id": 49289353177,
+              "id": 49332091415,
+              "name": "Qualification evidence dry run",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49332091310,
               "name": "Product and app regression checks",
               "status": "in_progress",
               "conclusion": null
             },
             {
-              "id": 49289353209,
+              "id": 49332091382,
               "name": "Qualification approval proposal",
               "status": "completed",
               "conclusion": "success"
@@ -71199,108 +71389,16 @@
         }
       ],
       "publication": {
-        "checkedAt": "2026-12-14T12:46:58.328Z",
-        "reason": "minimum_six_hour_interval_not_reached_and_current_slot_already_used",
-        "latestRequestAt": "2026-12-14T08:40:09.454Z",
-        "nextProductionEligibleAt": "2026-12-14T14:40:09.454Z",
-        "latestMain": "467dfb915df3544776e1bfa1e2513fd297e778b0",
-        "postMergeMainRunId": 49281512159,
-        "postMergeMainRunStatus": "completed_success",
+        "checkedAt": "2026-12-14T16:17:36.943Z",
+        "reason": "current_2215_kst_slot_already_used",
+        "latestRequestAt": "2026-12-14T14:42:24.734Z",
+        "nextProductionEligibleAt": "2026-12-14T20:42:24.734Z",
+        "latestMain": "4823ea943226217d797a3371e956feba3362cd94",
         "requestCreated": false,
-        "deploymentId": "dpl_4RYhdJxrhbHqRueXaqEyx1ojBfwW",
-        "aliasCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+        "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
+        "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
         "aliasVerified": true,
         "productionSearchVerifiedThisRun": 0
-      },
-      "previousBatchSummary": {
-        "checkedAt": "2026-12-14T11:41:28.298Z",
-        "checkedBrands": [
-          "에센허브"
-        ],
-        "recheckedBrands": [],
-        "newCandidates": [
-          "listed:a76fd4f9701188f079f0a31c",
-          "listed:ad15782ede8a6f050d06e6f5",
-          "listed:e17e8bd1a95afff7e81f4e27",
-          "listed:5ba0c4ff96cc53379687b562",
-          "listed:44e522a3451370e59ddf07bd",
-          "listed:64fd13f4a7a90302d080a7b4",
-          "listed:3e23c960c7b66aefd7564a8b",
-          "listed:276edccff5de4a0e60509172",
-          "listed:7f459bb7649792112b231bc9",
-          "listed:32660faf43cebfa584fdaa23",
-          "candidate:essenherb:new:82",
-          "candidate:essenherb:new:81",
-          "candidate:essenherb:new:80",
-          "candidate:essenherb:new:79",
-          "candidate:essenherb:new:78",
-          "candidate:essenherb:new:77"
-        ],
-        "newCandidateProductLines": 16,
-        "sameProductOptionHints": [],
-        "mainSearchRegistered": [
-          "listed:a76fd4f9701188f079f0a31c",
-          "listed:ad15782ede8a6f050d06e6f5",
-          "listed:e17e8bd1a95afff7e81f4e27",
-          "listed:5ba0c4ff96cc53379687b562",
-          "listed:44e522a3451370e59ddf07bd",
-          "listed:64fd13f4a7a90302d080a7b4",
-          "listed:3e23c960c7b66aefd7564a8b",
-          "listed:276edccff5de4a0e60509172",
-          "listed:7f459bb7649792112b231bc9",
-          "listed:32660faf43cebfa584fdaa23"
-        ],
-        "productionSearchVerified": [],
-        "nextBrandKey": "에스네이처",
-        "blockedSources": [],
-        "unconfirmedSources": [],
-        "cumulativeProgress": {
-          "checked": 299,
-          "queue": 475,
-          "percent": 62.9,
-          "fullyCovered": 20
-        },
-        "latestObservedMain": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
-        "searchPrs": [
-          {
-            "pr": 947,
-            "head": "15ce85ffa949a400ea4bbb87217041953d179a4a",
-            "mergeCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
-            "status": "merged_awaiting_main_ci_and_production",
-            "workflowRuns": [
-              49275356674,
-              49275356564,
-              49275356664,
-              49275356562
-            ],
-            "lookupIds": [
-              "listed:a76fd4f9701188f079f0a31c",
-              "listed:ad15782ede8a6f050d06e6f5",
-              "listed:e17e8bd1a95afff7e81f4e27",
-              "listed:5ba0c4ff96cc53379687b562",
-              "listed:44e522a3451370e59ddf07bd",
-              "listed:64fd13f4a7a90302d080a7b4",
-              "listed:3e23c960c7b66aefd7564a8b",
-              "listed:276edccff5de4a0e60509172",
-              "listed:7f459bb7649792112b231bc9",
-              "listed:32660faf43cebfa584fdaa23"
-            ]
-          }
-        ],
-        "publication": {
-          "checkedAt": "2026-12-14T11:41:28.298Z",
-          "reason": "merged_search_batch_but_minimum_six_hour_interval_not_reached",
-          "latestRequestAt": "2026-12-14T08:40:09.454Z",
-          "nextProductionEligibleAt": "2026-12-14T14:40:09.454Z",
-          "latestMain": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
-          "postMergeMainRunId": 49277952026,
-          "postMergeMainRunStatus": "in_progress",
-          "requestCreated": false,
-          "deploymentId": "dpl_4RYhdJxrhbHqRueXaqEyx1ojBfwW",
-          "aliasVerified": true,
-          "aliasCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
-          "productionSearchVerifiedThisRun": 0
-        }
       }
     }
   },
@@ -71540,9 +71638,9 @@
       "volume": "25g",
       "sourceUrl": "https://snature.co.kr/product/detail.html?cate_no=75&display_group=1&product_no=136",
       "observedAt": "2026-12-14T12:46:58.328Z",
-      "status": "pending_search_registration",
+      "status": "search_merged_pending_formula_review",
       "searchPr": 949,
-      "mainCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "mainCommit": "fcfcddf8aa8a8fc193e25b0cddd611e41d875551",
       "observation": "동일 국내 제품명·25g으로 표시된 두 국내 판매 고시에서 판테놀 뒤 원료가 다름. GS SHOP에는 하이드로제네이티드에틸헥실올리베이트, 다른 국내 고시에는 하이드로제네이티드레시틴이 표시됨. 현행 포장 및 제조사 고시 버전 대조 필요.",
       "evidenceUrls": [
         "https://snature.co.kr/product/detail.html?cate_no=75&display_group=1&product_no=136",
@@ -71904,6 +72002,22 @@
       "supersededPr": 863,
       "supersededReason": "latest_main_conflict_recovered_without_scope_change",
       "mainCommit": "70028632ab6ae56e26083f544fc18e9e2272df71"
+    },
+    "goodalToneUpCream": {
+      "status": "official_scope_conflict_needs_search_recheck",
+      "checkedAt": "2026-12-14T16:49:29Z",
+      "id": "listed:93137c1f409db66332cfbae0",
+      "baseCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
+      "observedCategory": "moisturizer",
+      "officialCategory": "프라이머/베이스",
+      "sourceUrl": "https://clubclio.co.kr/shop/goodsView/3749",
+      "officialCategoryUrl": "https://clubclio.co.kr/shop/goodsList/120701050000000",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229785",
+      "observation": "공식몰에서 프라이머/베이스로 분류하고 톤업 크림 본품에 SPF50+ PA+++로 표시. 동일한 50ml+5ml+세럼5ml 구성이나 판매처의 리뉴얼 판본 상세는 재확인 필요.",
+      "nextAction": "리뉴얼 판본을 확인해 일반 보습제 검색 필터와 기존 저장 ID 조회를 검증."
     }
-  }
+  },
+  "followUpBrandKeys": [
+    "에스테덤"
+  ]
 }
