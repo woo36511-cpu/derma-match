@@ -41,6 +41,15 @@ const cases = [
     volume: '50ml',
     listingUrl: 'https://naosmall.kr/product/detail.html?product_no=1345',
   },
+  {
+    id: 'listed:041164faea168777a10b9952',
+    name: '에스테덤 셀룰러 컨센트레이트 세럼',
+    category: 'serum',
+    otherCategory: 'toner',
+    sourceProductId: '1402',
+    volume: '30ml',
+    listingUrl: 'https://naosmall.kr/product/detail.html?product_no=1402',
+  },
 ];
 
 test.each(cases)('preserves Esthederm domestic search and routine access for $id without recommendation approval', ({ id, name, category, otherCategory, sourceProductId, volume, listingUrl }) => {
