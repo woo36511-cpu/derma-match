@@ -1148,3 +1148,33 @@ test('AMPLE:N two integrated official cleanser rows: reconciliation, idempotence
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
  console.log('AMPLEN_TWO_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+test('Aromatica 2476 and 2160 independent official descriptive evidence only: unchanged approvals and actual reconciliation',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,batch]=await Promise.all([
+  ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
+  read('./evidence-batches/aromatica-2476-2160-20261214-1450.json')]);
+ const ids=Object.keys(batch).sort();
+ assert.deepEqual(ids,["listed:1d3c23a38861c3767aa97fa2","listed:ecb51e4ffc26504c64fb0b8d"]);
+ for(const id of ids){assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));assert.equal(batch[id].observations.sourceUrl,formulas[id].sourceUrl);}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const original=structuredClone({formulas,approvals,actual,alternateEvidenceById,batch});
+ const before=evaluateBatch(args),inputs=[{name:'aromatica-2476-2160-20261214-1450.json',rows:batch}];
+ const m=reconcileBatches({main:actual,batches:inputs,formulas,listings});
+ assert.deepEqual(m.added,ids);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);assert.equal(m.approvalEffect,'none');
+ for(const [id,row] of Object.entries(actual))assert.deepEqual(m.evidence[id],row);
+ const repeat=reconcileBatches({main:m.evidence,batches:inputs,formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(a.status,'hold');assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);return {id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
+ console.log('AROMATICA_TWO_RESEARCH '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
+});
