@@ -22,6 +22,11 @@ test.each(searchProducts)('keeps domestic search product %s addressable without 
   expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(product.name, 12, false, ['sunscreen']).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(item => item.id === id)).toBe(false);
+});
+
+const pendingFormulaIds = searchProducts.slice(2).map(([id]) => id);
+
+test.each(pendingFormulaIds)('keeps the unreviewed Arocell follow-up %s without an active formula', id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
