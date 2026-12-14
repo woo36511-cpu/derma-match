@@ -1057,3 +1057,48 @@ test('IOPE 52 integrated evidence: native reconciliation, unchanged safety and r
   assert.deepEqual({formulas,approvals,evidenceById,alternateEvidenceById,batch},original);
   console.log('IOPE52_ACTUAL_INTEGRATION '+JSON.stringify({id,formulaHash:a.formulaHash,total:after.length,before:b.gaps,after:a.gaps,approvalEffect:'none'}));
 });
+
+
+test('APOTHE seven serial evidence rows: native reconciliation and unchanged safety',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,b1,b2]=await Promise.all([
+   ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
+   read('./evidence-batches/apothe-64-57-56-58-20261213-2350.json'),read('./evidence-batches/apothe-55-44-43-20261214-0050.json')
+ ]);
+ const ids=Object.keys({...b1,...b2}).sort(), evidenceById=structuredClone(actual);
+ assert.equal(ids.length,7);
+ assert.equal([b1,b2].flatMap(b=>Object.values(b)).reduce((n,x)=>n+Object.keys(x.facts).length,0),17);
+ for(const id of ids){
+  const row=b1[id]??b2[id];
+  assert.equal(row.formulaHash,fingerprint(formulas[id]));
+  assert.ok(!approvals.some(p=>p.lookupId===id));assert.ok(!alternateEvidenceById[id]);
+  assert.ok(actual[id]);delete evidenceById[id];
+ }
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const original=structuredClone({formulas,approvals,evidenceById,alternateEvidenceById,b1,b2});
+ const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck};
+ const before=evaluateBatch(args);
+ const inputs=[{name:'apothe-64-57-56-58-20261213-2350.json',rows:b1},{name:'apothe-55-44-43-20261214-0050.json',rows:b2}];
+ const m=reconcileBatches({main:evidenceById,batches:inputs,formulas,listings});
+ assert.equal(m.approvalEffect,'none');assert.deepEqual(m.added,ids);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ assert.deepEqual(m.evidence,actual);
+ const again=reconcileBatches({main:m.evidence,batches:inputs,formulas,listings});
+ assert.deepEqual(again.evidence,m.evidence);assert.deepEqual(again.added,[]);assert.deepEqual(again.updated,[]);
+ assert.deepEqual(again.blocked,[]);assert.deepEqual(again.skipped.map(x=>x.id),ids);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{
+  const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+  assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);
+  assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+  return {id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};
+ });
+ assert.deepEqual({formulas,approvals,evidenceById,alternateEvidenceById,b1,b2},original);
+ console.log('APOTHE_SEVEN_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
+});
