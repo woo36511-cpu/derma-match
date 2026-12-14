@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:51:30Z",
-  "catalogCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
+  "updatedAt": "2026-12-14T07:11:08.160Z",
+  "catalogCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:d46ef7a644b5daeba85056c9",
   "nextLookupIds": [
@@ -34339,7 +34339,7 @@
       ],
       "ingredientCount": 45,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pr_open_ci_pending",
+      "publication": "merged_main_awaiting_main_ci",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?product_no=2148"
       ],
@@ -34348,7 +34348,8 @@
       ],
       "pr": 941,
       "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
-      "nextAction": "최신 head의 전체 CI·읽기 전용 전성분 게시 재현 성공 후 게시 워크플로 가드를 확인하고 병합. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계."
+      "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e"
     },
     {
       "id": "listed:bd9f7ed77d92959182ad41e3",
@@ -34387,7 +34388,7 @@
       ],
       "ingredientCount": 20,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pr_open_ci_pending",
+      "publication": "merged_main_awaiting_main_ci",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?product_no=2371",
         "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371"
@@ -34397,7 +34398,8 @@
       ],
       "pr": 941,
       "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
-      "nextAction": "최신 head의 전체 CI·읽기 전용 전성분 게시 재현 성공 후 게시 워크플로 가드를 확인하고 병합. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계."
+      "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e"
     },
     {
       "id": "listed:d46ef7a644b5daeba85056c9",
@@ -34424,7 +34426,7 @@
       ],
       "ingredientCount": 8,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pr_open_ci_pending",
+      "publication": "merged_main_awaiting_main_ci",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?product_no=2801"
       ],
@@ -34433,19 +34435,20 @@
       ],
       "pr": 941,
       "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
-      "nextAction": "최신 head의 전체 CI·읽기 전용 전성분 게시 재현 성공 후 게시 워크플로 가드를 확인하고 병합. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계."
+      "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e"
     }
   ],
   "counts": {
     "searchEligible": 8624,
-    "verifiedInMain": 486,
-    "pendingInMain": 8138,
-    "verifiedLedgerOnly": 16
+    "verifiedInMain": 489,
+    "pendingInMain": 8135,
+    "verifiedLedgerOnly": 13
   },
   "catalogCountCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
   "lastBatch": {
-    "checkedAt": "2026-12-14T06:51:30Z",
-    "catalogCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
+    "checkedAt": "2026-12-14T07:11:08.160Z",
+    "catalogCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
     "lookupIds": [
       "listed:e01d85994a14a6006c5b7496",
       "listed:bd9f7ed77d92959182ad41e3",
@@ -34458,31 +34461,34 @@
     ],
     "reusedExistingVerifiedEvidence": [],
     "newHolds": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:e01d85994a14a6006c5b7496",
+      "listed:bd9f7ed77d92959182ad41e3",
+      "listed:d46ef7a644b5daeba85056c9"
+    ],
     "counts": {
       "newlyVerifiedSources": 3,
       "reused": 0,
       "newHolds": 0,
-      "newlyMerged": 0,
-      "pendingInMain": 8138
+      "newlyMerged": 3,
+      "pendingInMain": 8135
     },
     "validation": {
       "formulaPr": 941,
       "formulaHead": "8d51992315ce469bff45ae313c458031d8e47719",
-      "ciStatus": "in_progress",
-      "mergeable": true,
+      "ciStatus": "pr_all_required_checks_success_main_push_in_progress",
       "workflowRuns": [
         {
           "id": 49230279659,
           "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49230279534,
           "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49230279583,
@@ -34501,22 +34507,44 @@
           "name": "Qualification evidence dry run",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 49230279561,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49230279578,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49230279667,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "latestMainCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
-      "latestMainCompatibility": "branch_based_on_current_main",
+      "latestMainCommitBeforeMerge": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
+      "latestMainCompatibility": "pr_based_on_current_main_and_mergeable_true",
       "mergeGuard": {
-        "checkedAt": null,
-        "result": "not_checked_ci_pending"
+        "checkedAt": "2026-12-14T07:11:08.160Z",
+        "result": "five_statuses_checked_no_active_publication_run",
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ]
       },
-      "previousFormulaMainRun": {
-        "commit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
-        "runId": 49222056290,
-        "status": "completed",
-        "conclusion": "success"
-      }
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
+      "mainPushRunId": 49232858388,
+      "mainPushStatus": "in_progress"
     },
-    "mergeStatus": "pr_941_open_ci_pending",
+    "mergeStatus": "merged_main_awaiting_main_ci",
     "productionDeploymentRequested": false,
     "nextLookupIds": [
       "listed:e29d00addafadadedcbfcde1",
@@ -34856,7 +34884,7 @@
       }
     }
   },
-  "mergeCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+  "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계. 이번 회차 전체 집계는 이전 총계에 기본·공식 확장 불변 및 판매처 검색 ID·활성 전성분 변화량을 더해 갱신. 제품군별 표는 기존 합계 불일치로 재집계 대기.",
   "outOfScopeLookupIds": [
     {
@@ -41169,15 +41197,16 @@
     ],
     "productionDeploymentRequested": false,
     "latestFormulaMerge": {
-      "pr": 933,
-      "head": "66edb9840977595dbea0e382b78f9db0b44d28f2",
-      "mergeCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+      "pr": 941,
+      "head": "8d51992315ce469bff45ae313c458031d8e47719",
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
       "lookupIds": [
-        "listed:ecb51e4ffc26504c64fb0b8d",
-        "listed:1d3c23a38861c3767aa97fa2"
+        "listed:e01d85994a14a6006c5b7496",
+        "listed:bd9f7ed77d92959182ad41e3",
+        "listed:d46ef7a644b5daeba85056c9"
       ],
       "status": "main_ci_in_progress",
-      "mainWorkflowRunId": 49222056290
+      "mainWorkflowRunId": 49232858388
     },
     "latestFormulaPr": {
       "pr": 941,
@@ -41187,9 +41216,26 @@
         "listed:bd9f7ed77d92959182ad41e3",
         "listed:d46ef7a644b5daeba85056c9"
       ],
-      "status": "open_ci_pending",
+      "status": "merged_main_awaiting_main_ci",
       "mergeable": true,
-      "checkedAt": "2026-12-14T06:51:30Z"
+      "checkedAt": "2026-12-14T07:11:08.160Z",
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
+      "requiredChecks": "completed_success",
+      "readOnlyReplayRunId": 49230279659,
+      "regressionRunId": 49230279534,
+      "mergeGuard": "five_statuses_checked_no_active_publication_run",
+      "mainWorkflowRunId": 49232858388
+    },
+    "previousLatestFormulaMerge": {
+      "pr": 933,
+      "head": "66edb9840977595dbea0e382b78f9db0b44d28f2",
+      "mergeCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+      "lookupIds": [
+        "listed:ecb51e4ffc26504c64fb0b8d",
+        "listed:1d3c23a38861c3767aa97fa2"
+      ],
+      "status": "main_ci_in_progress",
+      "mainWorkflowRunId": 49222056290
     }
   },
   "latestObservedProduction": {
