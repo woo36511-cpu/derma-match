@@ -1,5 +1,5 @@
 // Observed declaration only; not regulatory verification or measured efficacy.
-const labelFields=['functionalLabel','functionalClaim','officialFunctional','officialFunctionality'];
+const labelFields=['functionalLabel','functionalClaim','officialFunctional','officialFunctionality','functionalStatus'];
 const normalize=x=>String(x??'').normalize('NFKC').trim();
 const scope=/미백|주름\s*개선|자외선\s*차단|여드름\s*완화|탈모\s*완화|이중\s*기능성|2중\s*기능성/u;
 const filing=/기능성\s*(?:화장품\s*)?심사\s*(?:\(\s*또는\s*보고\s*\)|(?:또는|\/)\s*보고)?\s*(?:를\s*)?(?:필함|완료|표시)|기능성\s*보고\s*(?:자료|완료|표시)/u;
@@ -27,8 +27,11 @@ function parseLabel(value,dedicated=true){
 function classifyFunctional({id,hash,evidence,reviewRecord}={}){
  const linked=!!evidence&&evidence.lookupId===id&&evidence.formulaHash===hash&&!!id&&!!hash;
  const o=linked?evidence.observations??{}:{},assertions=[];
+ // An explicit suspected declaration is not a confirmed filing, but must not be
+ // silently treated as an ordinary unknown when its image cannot be verified.
+ const uncertainStatus=typeof o.functionalStatus==='string'&&scopedPositive.test(o.functionalStatus)&&/보이나|추정|의심|저해상도|판독\s*불가|가능성/u.test(o.functionalStatus);
  for(const field of [...labelFields,'officialClaim']){
-  if(typeof o[field]!=='string')continue;
+  if(typeof o[field]!=='string'||(field==='functionalStatus'&&uncertainStatus))continue;
   for(const status of parseLabel(o[field],field!=='officialClaim').signals)assertions.push({status,field,text:o[field],sourceUrl:o.sourceUrl??null,checkedAt:o.checkedAt??null});
  }
  const recordLinked=!!id&&!!hash&&reviewRecord?.lookupId===id&&reviewRecord.formulaHash===hash;
@@ -36,7 +39,7 @@ function classifyFunctional({id,hash,evidence,reviewRecord}={}){
  if(recordLinked&&reviewRecord.status==='reviewed_conflict_signal_only'&&reviewRecord.identityReviewed===true)for(const a of valid)assertions.push({...a,researchOnly:true});
  const yes=assertions.some(a=>a.status==='confirmed'),no=assertions.some(a=>a.status==='not_applicable');
  const pendingIdentityReview=recordLinked&&reviewRecord.status==='pending_identity_review'&&valid.some(a=>a.status==='confirmed')&&valid.some(a=>a.status==='not_applicable');
- return {status:yes&&no?'source_conflict':yes?'confirmed':no?'not_applicable':'unknown',assertions,pendingIdentityReview:!!pendingIdentityReview};
+ return {status:yes&&no?'source_conflict':yes?'confirmed':no?'not_applicable':'unknown',assertions,pendingIdentityReview:!!pendingIdentityReview||uncertainStatus};
 }
 function functionalGap(result,{isSun=false}={}){
  if(result.status==='source_conflict')return 'functional_source_conflict_review';

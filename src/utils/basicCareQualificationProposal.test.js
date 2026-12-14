@@ -137,3 +137,20 @@ test("functional review blocks conflicting cream proposals without promoting unk
   expect(result.added).toHaveLength(pass?1:0);
  }
 });
+
+
+test("actual APOTHE uncertain functional declaration cannot enter basic planner or runtime",async()=>{
+ const id="listed:d5c9f38df60393e5e18fd70a",f=formulas[id],e=evidence[id],now=Date.now();
+ expect(e.observations.functionalStatus).toMatch(/저해상도/);
+ const hash=await fingerprint(f);
+ expect(e.formulaHash).toBe(hash);
+ const select=records=>selectReviewedBasicCare({inputs,confirmation,records,fingerprint,now});
+ const before=JSON.stringify({registry,formulas,evidence,approvals});
+ const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck:()=>false,select,experienceCheck:async()=>true,now});
+ expect(result.added.some(x=>x.lookupId===id)).toBe(false);
+ expect(result.blocked.find(x=>x.lookupId===id)?.reason).toBe("functional_identity_review_pending");
+ // Deliberately hypothetical record tests runtime independently of the planner.
+ const probe={lookupId:id,formulaHash:hash,status:"reviewed_basic",name:f.name,volume:f.volume,sourceUrl:f.sourceUrl,checkedAt:e.facts.role.checkedAt,sourceClass:"official_domestic_product_page",manufacturerPurpose:e.facts.role.quote,hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false,scope:"general_adult_dry_basic_moisturizing_only",limitations:"Synthetic runtime probe only; not an approved profile."};
+ expect((await select([...registry.records,probe])).some(x=>x.id===id)).toBe(false);
+ expect(JSON.stringify({registry,formulas,evidence,approvals})).toBe(before);
+});

@@ -1148,3 +1148,33 @@ test('AMPLE:N two integrated official cleanser rows: reconciliation, idempotence
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
  console.log('AMPLEN_TWO_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+
+// Functional observations from the current collector must reach the common gate.
+test('explicit functionalStatus: confirmed, suspected, negative and stale identity controls',()=>{
+ const r=createRequire(import.meta.url)('../../src/utils/qualificationFunctionalReview.js');
+ const check=(functionalStatus,hash=evidence.formulaHash)=>r.classifyFunctional({id:lookupId,hash,evidence:{...evidence,observations:{functionalStatus}}});
+ assert.equal(check('미백·주름개선 기능성 표시; 규제 기록과 별도 대조 필요.').status,'confirmed');
+ const pending=check('미백·주름개선 기능성 표시로 보이나 이미지 저해상도 및 공식 기능성 검토 필요.');
+ assert.equal(pending.status,'unknown');assert.equal(r.functionalGap(pending),'functional_identity_review_pending');
+ assert.equal(r.functionalGap(check('상품 고시의 기능성 해당사항 없음 표시; 공식 기능성 판정 별도 검토.')),null);
+ assert.equal(r.functionalGap(check('미백 기능성 미확인')),null);
+ assert.equal(r.functionalGap(check('미백 기능성 표시로 보이나 이미지 저해상도','wrong-hash')),null);
+ assert.equal(evaluate({...input,evidence:{...evidence,observations:{functionalStatus:'미백 기능성 표시로 보이나 이미지 저해상도'}}}).status,'hold');
+});
+test('actual APOTHE evidence: unresolved filing blocks ordinary qualification without changing records',()=>{
+ const read=name=>JSON.parse(readFileSync(new URL('../../src/data/'+name+'.json',import.meta.url),'utf8'));
+ const formulas=read('verifiedRoutineFormulas'),evidenceById=read('catalogQualificationEvidence'),approvals=read('catalogRecommendationApprovals');
+ const listings=qualificationListings(read('routineLookupProducts'),read('routineLookupExpansion'),read('retailRoutineLookup'),read('listedFormulaSources'));
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById,alternateEvidenceById:read('basicCareAlternateEvidence'),scopeCheck};
+ const snapshot=JSON.stringify(args), after=evaluateBatch(args);
+ const ids=Object.keys(evidenceById).filter(id=>typeof evidenceById[id].observations?.functionalStatus==='string');
+ const before=evaluateBatch({...args,evidenceById:Object.fromEntries(Object.entries(evidenceById).map(([id,row])=>{const {functionalStatus,...other}=row.observations??{};return [id,ids.includes(id)?{...row,observations:other}:row]}))});
+ const original=new Map(before.map(x=>[x.lookupId,x]));
+ for(const row of after)if(!ids.includes(row.lookupId))assert.deepEqual(row,original.get(row.lookupId));
+ const target=after.find(x=>x.lookupId==='listed:d5c9f38df60393e5e18fd70a');
+ assert.equal(target.status,'hold');assert.ok(target.gaps.includes('functional_identity_review_pending'));assert.equal(target.draft,undefined);
+ assert.equal(JSON.stringify(args),snapshot);
+ console.log('FUNCTIONAL_STATUS_ACTUAL '+JSON.stringify({total:after.length,affected:after.filter(x=>ids.includes(x.lookupId)).map(x=>({id:x.lookupId,status:x.status,gaps:x.gaps})),approvalEffect:'none'}));
+});
