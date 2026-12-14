@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T07:18:25.770Z",
+  "updatedAt": "2026-12-14T07:19:20.916Z",
   "baseCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
   "queue": [
     {
@@ -68722,8 +68722,8 @@
       "eligibleMainCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
       "mainWorkflowRunId": 49233778414,
       "mainWorkflowStatus": "in_progress",
-      "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-      "reason": "minimum_six_hour_interval_not_reached"
+      "nextProductionEligibleAt": "2026-12-14T07:41:37.781Z",
+      "reason": "minimum_six_hour_interval_not_reached_current_1615_kst_slot_unused"
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -68739,7 +68739,7 @@
         "deploymentCreated": true,
         "previousReadySha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
         "alias": "dearsince.vercel.app",
-        "nextEligibleAt": "2026-12-14T13:15:00.000Z",
+        "nextEligibleAt": "2026-12-14T07:41:37.781Z",
         "mainWorkflowRunId": 49190353147,
         "productionSearchVerifiedThisRun": 4
       },
@@ -68853,7 +68853,7 @@
       "deploymentCreated": true,
       "previousReadySha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
       "alias": "dearsince.vercel.app",
-      "nextEligibleAt": "2026-12-14T13:15:00.000Z",
+      "nextEligibleAt": "2026-12-14T07:41:37.781Z",
       "mainWorkflowRunId": 49190353147,
       "productionSearchVerifiedThisRun": 4
     },
@@ -68872,7 +68872,7 @@
       "nextEligibleAt": "2026-12-14T01:15:00.000Z",
       "productionSearchVerifiedThisRun": 4
     },
-    "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
+    "nextProductionEligibleAt": "2026-12-14T07:41:37.781Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
     "aliasCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
@@ -69614,7 +69614,7 @@
     },
     "currentRoundProductionSearchVerified": [],
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "minimum_six_hour_interval_not_reached",
+    "pendingReason": "minimum_six_hour_interval_not_reached_current_1615_kst_slot_unused",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
     "mainWorkflowRunId": 49233778414,
@@ -70161,7 +70161,8 @@
           "conclusion": "success"
         }
       ]
-    }
+    },
+    "previousOverconservativeNextProductionEligibleAt": "2026-12-14T13:15:00.000Z"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
@@ -70250,9 +70251,9 @@
     ],
     "publication": {
       "checkedAt": "2026-12-14T07:18:25.770Z",
-      "reason": "minimum_six_hour_interval_not_reached",
+      "reason": "minimum_six_hour_interval_not_reached_current_1615_kst_slot_unused",
       "latestRequestAt": "2026-12-14T01:41:37.781Z",
-      "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
+      "nextProductionEligibleAt": "2026-12-14T07:41:37.781Z",
       "latestMain": "90e65328408ad6e39fcad34e6d3d48130057b380",
       "postMergeMainRunId": 49233778414,
       "postMergeMainRunStatus": "in_progress",
@@ -70260,7 +70261,8 @@
       "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
       "aliasVerified": true,
       "aliasCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-      "productionSearchVerifiedThisRun": 0
+      "productionSearchVerifiedThisRun": 0,
+      "previousOverconservativeNextProductionEligibleAt": "2026-12-14T13:15:00.000Z"
     },
     "previousBatchSummary": {
       "checkedAt": "2026-12-14T05:46:09.432Z",
