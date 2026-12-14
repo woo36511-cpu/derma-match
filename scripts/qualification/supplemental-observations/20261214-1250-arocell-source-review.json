@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "e8271579d70b3aadb54c2cee35926028fada29c2",
+  "checkedAt": "2026-12-14",
+  "records": {
+    "listed:93d32d80495cd89cb04f4005": {
+      "lookupId": "listed:93d32d80495cd89cb04f4005",
+      "formulaHash": "9019d44ad91e5b2cc2e1ad3d8d7631a0882fb813cbb435b073ca711d435d6641",
+      "name": "아로셀 시카 리페어 판테놀 휩 클렌저",
+      "volume": "160g",
+      "canonicalUrl": "https://www.arocell.co.kr/product/detail.html?product_no=1429",
+      "status": "alternate_sku_identity_pending",
+      "sourceUrl": "https://arocell.co.kr/product/시카-리페어-판테놀-휩-클렌저/2148/category/733/display/1/",
+      "quote": "오일&워터 클렌저",
+      "sourceClass": "official manufacturer marketing, different product number 2148; retrieved older crawl",
+      "canonicalAccess": "public canonical 1429 could not be opened",
+      "remaining": "동일 160g 및 현행 고시 이미지 연결, 단독/이중 세안 형식, 얼굴 사용법, 헹굼 및 안전 검토 미확인; 다른 SKU 근거 승격 금지.",
+      "manufacturerContact": "1668-5071",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    },
+    "listed:a0d1cc5c980a352c5af5c344": {
+      "lookupId": "listed:a0d1cc5c980a352c5af5c344",
+      "formulaHash": "a33647bd7896783df54a79196dc9c017885fbe337b57cff284f878f6674b6529",
+      "name": "아로셀 멜라 TXA 밀키드롭 앰플",
+      "volume": "30ml",
+      "canonicalUrl": "https://www.arocell.co.kr/product/detail.html?product_no=15",
+      "status": "source_version_pending",
+      "sourceUrl": "https://arocell.co.kr/product/detail.html?cate_no=451&display_group=1&product_no=15",
+      "quote": "나이아신아마이드 5%, 트라넥삼산 5%",
+      "sourceClass": "official manufacturer promotional text from older crawl, not clinical evidence",
+      "canonicalAccess": "public canonical direct open failed; alternative official URL same number returned older snapshot",
+      "remaining": "현행 30ml 동일 처방 및 기능성 신고·고시 일치 미확인. 공식 홍보의 보습감은 실측이나 일반 보습 승인 근거가 아님. 개별 활성 성분·주의 검토 필요.",
+      "manufacturerContact": "1668-5071",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    },
+    "listed:770acc5977d3969eab1f6e7c": {
+      "lookupId": "listed:770acc5977d3969eab1f6e7c",
+      "formulaHash": "a99093c1c2aa8f38a51e4f09db504d59ab6c5e63dc4b35892af7d6ea8764d0f5",
+      "name": "아로셀 슈퍼 콜라겐 92% 원액 에센스",
+      "volume": "150ml",
+      "canonicalUrl": "https://www.arocell.co.kr/product/detail.html?product_no=2186",
+      "status": "canonical_text_insufficient",
+      "sourceUrl": "https://www.arocell.co.kr/product/detail.html?product_no=2186",
+      "quote": "92% 원액 에센스",
+      "sourceClass": "official product summary, current accessible text; descriptive claim only",
+      "canonicalAccess": "canonical accessible; detail image content not exposed in text",
+      "remaining": "150ml 현행 제품의 얼굴용도·사용법·보습 역할·향료 주의·제형 미확인. 92% 표시를 실측 효과로 해석하지 않음.",
+      "manufacturerContact": "1668-5071",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "formulaIdentity": "Three existing formula inputs equal to CI-tested #933 head; hashes from actual basic-care queue. No ingredient re-collection.",
+    "actualEvaluationRun": 49207772575,
+    "actualApprovalRun": 49207772604,
+    "ciHead": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7",
+    "ciScope": "415 formula records on separate #933 branch, not latest main run; 1 ready existing related Bioderma and 1 restricted basic proposal APOTHE 64 with unresolved functional status; no new strict approval verified.",
+    "priorityQueues": {
+      "cleanser": {
+        "pending": 74,
+        "actionable": 5
+      },
+      "toner": {
+        "pending": 30,
+        "actionable": 5
+      },
+      "serum": {
+        "pending": 48,
+        "actionable": 14
+      },
+      "moisturizer": {
+        "pending": 63,
+        "actionable": 63
+      }
+    },
+    "dedup": "Current main evidence, alternate evidence, approval records, 89 open PR titles and 267 qualification branch names checked for these three IDs/brand. Historical batch bodies not exhaustively checked. Bioderma 1237 current formula mismatch already recorded 7efbe757b2298c5b27d2ad49ade0ac48e499c7d8; not recounted.",
+    "newVerifiedFacts": 0,
+    "newSupplementalProducts": 3,
+    "newApprovals": 0,
+    "productionEffect": "none"
+  }
+}
