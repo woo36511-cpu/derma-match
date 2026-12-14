@@ -573,3 +573,26 @@ class ReviewedCatalogSourceReuseTests(unittest.TestCase):
         for cfg in ({},{'page_hosts':['rataplan.co.kr'],'collectionAccessDenied':True}):
             _,ids=reuse_reviewed_catalog_sources([p],{p['brand']:cfg},{p['id']:source})
             self.assertEqual(ids,[])
+
+    def test_reviewed_title_source_only_exact_identity_and_explicit_size(self):
+        p={**P,'name':'라타플랑 미나리 진정 세럼, 50ml, 1개','volume':None,'listingUrl':'https://retailer.example/item/1'}
+        url='https://rataplan.co.kr/ko/products/minari-serum-50ml'
+        cfg={'page_hosts':['rataplan.co.kr'],'product_urls':{p['id']:url},'reviewed_title_sources':{p['id']:{'identity':checkpoint_identity(p),'page':url,'officialTitle':'미나리 진정 세럼 50ml','sourceMarket':'KR'}}}
+        policy={p['brand']:cfg}
+        self.assertEqual(collection_source(p,policy),url)
+        self.assertEqual(reviewed_title_source_product(p,cfg,url)['volume'],'50ml')
+        self.assertIsNone(p['volume'])
+        b=io.BytesIO(); Image.new('RGB',(200,200)).save(b,'PNG')
+        class Mock:
+            def __init__(self,title): self.title=title
+            def get(self,u,hosts,limit):
+                if u==url: return html(name=self.title,url=url).encode(),'text/html',u
+                return b.getvalue(),'image/png',u
+        v=collect(p,policy,Mock('미나리 진정 세럼 50ml'),set(),set())
+        self.assertEqual(v['name'],p['name']); self.assertIsNone(v['volume'])
+        self.assertEqual(v['status'],'review_required'); self.assertFalse(v['rightsConfirmed']); self.assertFalse(v['visualProductVerified'])
+        for title in ('미나리 진정 세럼 100ml','미나리 진정 세럼','미나리 진정 토너 50ml','미나리 진정 세럼 50ml 증정'):
+            with self.assertRaises(Hold): collect(p,policy,Mock(title),set(),set())
+        for bad in ({**p,'name':p['name']+' 리뉴얼'},{**p,'listingUrl':'https://retailer.example/item/2'},{**p,'volume':'100ml'}):
+            self.assertIsNone(collection_source(bad,policy))
+        self.assertIsNone(collection_source(p,{p['brand']:{**cfg,'collectionAccessDenied':True}}))

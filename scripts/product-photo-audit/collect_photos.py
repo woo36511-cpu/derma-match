@@ -403,6 +403,28 @@ def independent_retailer_config(p,policy):
     except (ValueError,TypeError,AttributeError): return None
     return retailer
 
+def reviewed_title_source_product(p,cfg,url):
+    """Strict per-ID official-page comparison; never change catalog identity.
+    A known single-item listing can have a null structured volume. A reviewed
+    title and the live product page must independently agree on name and size.
+    This does not grant access to a new host or approve an image.
+    """
+    record=(cfg.get('reviewed_title_sources') or {}).get(str(p['id']))
+    if not isinstance(record,dict) or record.get('identity')!=checkpoint_identity(p):
+        return None
+    if record.get('page')!=url or record.get('sourceMarket')!='KR':
+        return None
+    if not allowed(url,set(cfg.get('page_hosts',[]))): return None
+    title=unicodedata.normalize('NFKC',str(p.get('name') or ''))
+    official=record.get('officialTitle') or ''
+    if explicit_non_single_offer(title) or explicit_non_single_offer(official): return None
+    clean=re.sub(r',\s*1\s*개(?=\s*,|\s*$)','',title).strip()
+    expected=volumes(clean)|volumes(p.get('volume',''))
+    if len(expected)!=1 or expected!=volumes(official): return None
+    number,unit=next(iter(expected))
+    if unit not in ('ml','g') or namekey(clean,p)!=namekey(official,p): return None
+    return {**p,'name':clean,'volume':f'{number:g}{unit}','aliases':[]}
+
 def collection_source(p,policy):
     if photo_offer_product(p) is None: return None
     cfg=policy.get(p.get('brand')) or {}
@@ -413,6 +435,7 @@ def collection_source(p,policy):
     # An explicit reviewed override is authoritative; never silently bypass it.
     override=(cfg.get('product_urls') or {}).get(p['id'])
     if override:
+        if str(p['id']) in (cfg.get('reviewed_title_sources') or {}) and reviewed_title_source_product(p,cfg,override) is None: return None
         try: return override if allowed(override,hosts) else None
         except (ValueError,TypeError): return None
     # An unapproved legacy official URL must not mask an already approved
@@ -538,7 +561,8 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     html,ctype,final=fetch.get(url,hosts,MAX_HTML)
     if page_key(final)!=page_key(url) or ctype not in ('text/html','application/xhtml+xml'): raise Hold('page_redirect_or_type')
     if retailer and encoded_url(final)!=encoded_url(url): raise Hold('retailer_sku_mismatch')
-    img,title,method=retailer_candidate(comparison,html.decode('utf-8','replace'),final,cfg) if retailer else candidate(comparison,html.decode('utf-8','replace'),final,allow_missing_volume=comparison is p)
+    strict_title=reviewed_title_source_product(p,cfg,url) if not retailer else None
+    img,title,method=retailer_candidate(comparison,html.decode('utf-8','replace'),final,cfg) if retailer else candidate(strict_title or comparison,html.decode('utf-8','replace'),final,allow_missing_volume=comparison is p and strict_title is None)
     gallery=biodance_gallery(p) if not retailer else None
     if gallery and page_key(final)==('biodance.co.kr',gallery[0]):
         # Only use the exact visually reviewed alternative when it is still
