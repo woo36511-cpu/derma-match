@@ -129,6 +129,7 @@ describe('Graymelin domestic cleansing oil formula review', () => {
       identityReference: officialUrl,
       sourceMarket: 'KR',
       sourceProductId: '400',
+      formulaLookupId: 'lookup:graymelin:400',
     });
     const formula = readOfficialFormula(null, item);
     expect(formula).toMatchObject({
