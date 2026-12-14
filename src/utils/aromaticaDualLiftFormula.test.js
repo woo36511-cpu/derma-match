@@ -4,6 +4,8 @@ import { exactRoutineLookupProducts, getRoutineLookupProduct } from './routineLo
 
 const lookupId = 'listed:8cb8513d372d97fe048a4d99';
 const sourceUrl = 'https://aromatica.co/product/detail.html?product_no=2830';
+const officialId = 'lookup:aromatica:2830';
+const officialUrl = 'https://www.aromatica.co.kr/product/detail.html?product_no=2830';
 const domesticIngredients = [
   '정제수',
   '코코-카프릴레이트/카프레이트',
@@ -78,14 +80,15 @@ test('links the ordered Korean declaration to Aromatica 2830 without changing se
     listingOnly: true,
     formulaVerified: false,
   });
-  expect(exactRoutineLookupProducts(product.name, 'serum')).toContain(product);
+  expect(getRoutineLookupProduct(officialId)).toBe(product);
+  expect(exactRoutineLookupProducts(product.name, 'serum')).toEqual([product]);
   expect(readOfficialFormula(null, product)).toMatchObject({
     name: product.name,
     category: 'serum',
     volume: '100ml',
-    sourceUrl,
+    sourceUrl: officialUrl,
     evidenceUrl: sourceUrl,
     ingredients: domesticIngredients,
   });
-  expect(products.some(item => item.id === lookupId)).toBe(false);
+  expect(products.some(item => item.id === lookupId || item.id === officialId)).toBe(false);
 });
