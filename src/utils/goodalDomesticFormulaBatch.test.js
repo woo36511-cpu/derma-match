@@ -103,3 +103,52 @@ describe('Goodal domestic toner, serum and cream formula review', () => {
     expect(products.some(product => product.id === testCase.id)).toBe(false);
   });
 });
+
+describe('Graymelin domestic cleansing oil formula review', () => {
+  const id = 'listed:bb90ded0ef08ce5e52a6a4e0';
+  const officialUrl = 'https://www.graymelin.com/product/%EA%B7%B8%EB%A6%B0%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-400ml-%EC%82%B0%EB%9C%BB%EC%A7%84%EC%A0%95/400/category/4/display/1/';
+
+  test('preserves the search identity and exact six-ingredient domestic disclosure', () => {
+    const item = getRoutineLookupProduct(id);
+    expect(item).toMatchObject({
+      id,
+      brand: '그레이멜린',
+      name: '그레이멜린 그린라이트 클렌징 오일 400ml',
+      category: 'cleanser',
+      volume: '400ml',
+      listingOnly: true,
+      formulaVerified: false,
+    });
+    expect(listedFormulaSources[id]).toMatchObject({
+      name: item.name,
+      brand: '그레이멜린',
+      category: 'cleanser',
+      volume: '400ml',
+      listingUrl: 'https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144851',
+      officialUrl,
+      identityReference: officialUrl,
+      sourceMarket: 'KR',
+      sourceProductId: '400',
+    });
+    const formula = readOfficialFormula(null, item);
+    expect(formula).toMatchObject({
+      name: item.name,
+      category: 'cleanser',
+      volume: '400ml',
+      sourceUrl: officialUrl,
+      evidenceUrl: officialUrl,
+      hydrationSignal: false,
+    });
+    expect(formula.ingredients).toEqual([
+      '에틸헥실팔미테이트',
+      '솔베스-30테트라올리에이트',
+      '녹차씨오일(1000ppm)',
+      '드럼스틱씨오일(1000ppm)',
+      '파파야씨오일(1000ppm)',
+      '향료',
+    ]);
+    expect(formulaOrderHash(formula.ingredients)).toBe('93838a30');
+    expect(verifiedRoutineFormulas[id]).toBeDefined();
+    expect(products.some(product => product.id === id)).toBe(false);
+  });
+});
