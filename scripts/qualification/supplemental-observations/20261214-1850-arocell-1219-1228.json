@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_observations_only",
+  "baseMain": "7126b3a6900b33532f8cb6aee6d36a164e5895dc",
+  "checkedAt": "2026-12-14",
+  "records": {
+    "listed:e29d00addafadadedcbfcde1": {
+      "lookupId": "listed:e29d00addafadadedcbfcde1",
+      "formulaHash": "6ce8e122e99a6b9e60de35828a1355e03997da51614787c92963791b0d35d986",
+      "name": "아로셀 히알 B5 수딩 젤 클렌저",
+      "volume": "120ml",
+      "canonicalUrl": "https://www.arocell.co.kr/product/detail.html?product_no=1219",
+      "status": "same_number_text_insufficient",
+      "sourceUrl": "https://arocell.co.kr/product/히알-b5-수딩-젤-클렌저/1219/category/199/display/1/",
+      "quote": "데일리 저자극 클렌징",
+      "sourceClass": "official marketing summary, not evidence of tolerability",
+      "canonicalAccess": "canonical direct open failed; official same-number alternate URL opened but detail and info not exposed as text",
+      "supplementalSources": [
+        {
+          "url": "https://www.glowpick.com/products/182108/details",
+          "kind": "third-party product description; formulation identity unverified",
+          "summary": "120ml, facial gel-to-foam description; marketing claims not measurements"
+        },
+        {
+          "url": "https://www.dodoskin.com/products/arocell-hyal-b5-soothing-gel-cleanser-120ml",
+          "kind": "export-oriented retailer; domestic formula identity unverified",
+          "summary": "120ml facial use, water rinse directions described; not eligible canonical facts"
+        }
+      ],
+      "remaining": "현행 국내 동일 처방·상품정보고시 이미지와 얼굴 사용법·세안 형식·기능성 여부 확인 필요. 기존 검수 기록의 카프릴로일살리실릭애씨드·글루코노락톤 개별 검토 필요. 저자극 광고를 실측으로 해석하지 않음.",
+      "manufacturerContact": "1668-5071",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    },
+    "listed:007484994c7226d4d52a1fb0": {
+      "lookupId": "listed:007484994c7226d4d52a1fb0",
+      "formulaHash": "ba0e797eaa57f314c0812092d8886cb17c408541badae50ff72287600a26bef1",
+      "name": "아로셀 콜라겐 글로우 토너",
+      "volume": "155g",
+      "canonicalUrl": "https://www.arocell.co.kr/product/detail.html?product_no=1228",
+      "status": "same_number_text_insufficient",
+      "sourceUrl": "https://arocell.co.kr/product/detail.html?cate_no=451&display_group=1&product_no=1228",
+      "quote": "콜라겐 엔젤링 토너",
+      "sourceClass": "official marketing summary, not measured hydration",
+      "canonicalAccess": "canonical direct open failed; same-number official alternate accessible but detailed use and formula identity not exposed in text",
+      "supplementalSources": [
+        {
+          "url": "https://en.koreadepart.com/item/1755070277",
+          "kind": "export-oriented retailer; domestic formula identity unverified",
+          "summary": "155g, facial application after cleansing, cotton pad and skin-pack usage; retailer claims no functional designation; official confirmation required"
+        }
+      ],
+      "remaining": "현행 국내 155g 동일 처방의 사용법·일반 토너/팩 사용 구분·제형·보습 역할·기능성 표시·주의사항 공식 확인 필요. 일시 품절 자체는 배제 사유 아님.",
+      "manufacturerContact": "1668-5071",
+      "inquiryStatus": "not_sent",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "formulaIdentity": "Existing verified inputs only; SHA256 fingerprint matches evaluate.mjs algorithm, tested against existing Bioderma 1204 hash. No new ingredient collection.",
+    "dedup": "Neither ID present in main evidence, alternate evidence or approval registry. Prior Arocell supplemental record 20261214-1250 contains different three IDs. Open PR list and Arocell branch names checked; full historical supplemental bodies not exhaustive.",
+    "newVerifiedFacts": 0,
+    "newSupplementalProducts": 2,
+    "newApprovals": 0,
+    "productionEffect": "none",
+    "evaluationRun": 49259463737,
+    "approvalRun": 49259463727,
+    "ciHead": "a7966c0b1857601d41ac25ec2082eccf831e6ee8"
+  }
+}
