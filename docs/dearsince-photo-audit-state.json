@@ -17087,5 +17087,69 @@
     "newMissingProductCandidates": 0,
     "referenceOnlyCount": 1,
     "notes": "No main, deployment, schedule, IDs or recommendation changes. No claim of new hashes or duplicate collection."
+  },
+  "photoPublicationVerification20261214_15": {
+    "checkedAt": "2026-12-14 KST 15:20 cycle",
+    "collection": {
+      "runId": 49219418953,
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "f52bc9f6",
+      "pythonTests": 89,
+      "appTests": 24,
+      "chromiumSmoke": "passed",
+      "effectiveRows": 8638,
+      "missingImageReference": 4021,
+      "missingWithoutRegisteredSource": 3530,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 10,
+      "reusedReviewedCatalogSourceCount": 0,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "checkpointIds": 3513,
+      "candidates": 379,
+      "technicalHolds": 142,
+      "readyCount": 2,
+      "reviewQueueCount": 420,
+      "mainPhotoMapCount": 536
+    },
+    "records": {
+      "listed:a04815954130a097a6955112": {
+        "name": "[보습장벽] 라운드랩 약콩 판테놀 앰플 50ml 기획",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000188120",
+        "officialPage": "https://roundlab.co.kr/product/%EC%95%BD%EC%BD%A9-%ED%8C%90%ED%85%8C%EB%86%80-%EC%95%B0%ED%94%8C-50ml/230/",
+        "officialSku": "230",
+        "observedVolume": "50ml",
+        "image": "https://roundlab.co.kr/web/product/small/202308/da8e2086d5fbf68e9eb6a0833c900dc1.jpg",
+        "visualStatus": "Direct source image rendered; orange dropper bottle with Korean product name and 50ml on label, no person or separate advertising. Reference for individual item; previous promotional-pack exclusion reconsidered only for photo work.",
+        "rightsStatus": "explicit_prior_permission_required_for_commercial_or_third_party_reuse",
+        "termsUrl": "https://roundlab.co.kr/member/agreement.html",
+        "termsEvidence": "Article 22(2) requires prior consent for commercial use or third-party use of mall-owned information; no reuse permission established.",
+        "collectionAccessStatus": "Public product page and image displayed via reader; robots text not accessible to reader; no new automated host authorization.",
+        "status": "reference_only_alternate_source_needed",
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "nextAction": "Find exact individual 50ml product photo from independently permitted source; no need to exclude only because listing is promotional."
+      },
+      "listed:eb25cf34fe425c8912c0bc02": {
+        "name": "[품절] 퍼밍 컴포트 유스 크림",
+        "officialSku": "210",
+        "observedVolume": "150ml",
+        "image": "https://aespia.co.kr/web/product/big/202305/cf75a78e674f8b4d0c6fa308879cee63.jpg",
+        "visualStatus": "Directly rendered official product image: white SOTHYS Firming comfort youth cream CABINE tube, label 150ml; no person or added advertising. Official detail identifies professional 150ml. Product's not-for-resale label is not a photo license.",
+        "priorCollectorSha256": "e01105f8d2ab2bfe3c638818255a6005863a64104fda21695b96169f234518a6",
+        "rightsStatus": "unverified",
+        "status": "visual_verified_pending_approval_file_write",
+        "publicationAllowed": false
+      }
+    },
+    "notes": [
+      "Two other official reference products (La Roche-Posay Mela B3 30ml and THE FACE SHOP ultimate niacinamide 10% serum) already documented; excluded from new totals. No new binary hash asserted.",
+      "Four Re:NK pages and two Sothys pages could not be opened by reader; existing evidence preserved; no access restriction bypass.",
+      "Actual production search/recommendation browser display not verified in this run. No main change or separate deployment."
+    ]
   }
 }
