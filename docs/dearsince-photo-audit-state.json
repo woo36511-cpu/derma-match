@@ -17791,5 +17791,88 @@
     "productionVisualVerification": "unverified",
     "mainChanged": false,
     "productionDeploymentPerformed": false
+  },
+  "photoPublicationVerification20261215_01": {
+    "checkedAt": "2026-12-15T01:17:17+09:00",
+    "mainSha": "4823ea943226217d797a3371e956feba3362cd94",
+    "checkpointBlobSha": "91aae139d11d82849966e24dd7eb95008680b3dc",
+    "checkpointCommit": "feecd0724f09e13c9d8c3d117135f314738cde5f",
+    "collectionRuns": [
+      {
+        "runId": 49321324044,
+        "conclusion": "success",
+        "attempted": 1,
+        "firstAttempts": 0,
+        "reattempts": 1,
+        "newReviewRequired": 1,
+        "pythonTestsPassed": 93,
+        "appTestsPassed": 24
+      },
+      {
+        "runId": 49326674074,
+        "conclusion": "success",
+        "event": "schedule",
+        "attempted": 0,
+        "newReviewRequired": 0,
+        "pythonTestsPassed": 93,
+        "appTestsPassed": 24,
+        "persist": "success"
+      }
+    ],
+    "counts": {
+      "effectiveRowsAtExport": 8675,
+      "missingImageReferenceAtExport": 4021,
+      "missingWithoutRegisteredSourceAtExport": 3527,
+      "checkpointIds": 3553,
+      "checkpointCurrentIdsAtExport": 3502,
+      "reviewRequired": 380,
+      "technicalHold": 144,
+      "approvalCount": 89,
+      "publicationCandidateCount": 425,
+      "technicalReadyAtDryRun": 6,
+      "mainPhotoMap": 542,
+      "productionSourcePhotoMap": 536
+    },
+    "newCandidate": {
+      "id": "listed:22640810b282f82d13a54082",
+      "name": "더마팩토리 매트릭실 멀티 링클 세럼, 30ml, 1개",
+      "page": "https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml",
+      "image": "https://dermafactory.net/cdn/shop/files/1000x1000__15.jpg?v=1765162141",
+      "sha256": "ff89d80557c2236990e264c67b4493542e8d8c09525a778899982213794432d2",
+      "decodedFormat": "JPEG",
+      "status": "review_required",
+      "visualProductVerified": false,
+      "observedName": "매트릭실 멀티 링클 세럼 30ml",
+      "referencePageTitleAndVolumeVerified": true,
+      "independentImageOpen": "unavailable; local DNS failure and web image open failed",
+      "nextAction": "Reuse verified decode and hash; direct visual review of existing URL when accessible. No approval until actual visual verification."
+    },
+    "publication": {
+      "runId": 49324389683,
+      "conclusion": "success",
+      "mainBefore": "a7a460003605de99eac3a72a02a1588ca305bb8a",
+      "mainAfter": "4823ea943226217d797a3371e956feba3362cd94",
+      "addedPhotoMapIds": [
+        "listed:33a3d153729d679ddaf324b4",
+        "listed:81f111ceade50856e48f053c",
+        "listed:b3a9a9b81b1eed085f9af69b",
+        "listed:e7f3b4ff1cc460998c985ea1",
+        "listed:eb25cf34fe425c8912c0bc02",
+        "listed:efc18ef86c01bbeda3694339"
+      ],
+      "removedPhotoMapIds": [],
+      "fullAppTestsPassed": 2600,
+      "productionDeploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
+      "productionSourceSha": "b501f070dd9031531e3e217bbd677bd53593b90a",
+      "productionReady": true,
+      "newSixPresentInProductionSource": false,
+      "actualSearchAndRecommendationRendering": "unverified: DNS failure and web page open unavailable",
+      "separateDeploymentPerformed": false
+    },
+    "limitations": [
+      "source discovery reused 0 reviewed catalog sources; no fresh ready entries",
+      "PR #470 open and mergeable false; no merge attempted",
+      "No new approval or production publication verified this run."
+    ]
   }
 }
