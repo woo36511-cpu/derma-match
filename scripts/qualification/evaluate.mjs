@@ -57,7 +57,7 @@ export function qualificationFactResolver({lookupId,formula:f,hash,evidence:e,al
   const canonical=key=>e?.lookupId===lookupId ? evidenceItem(e,key,f,hash) : null;
   if(!alternate)return {get:canonical,conflict:false};
   const resolved=factContract.resolveBasicCareFacts({id:lookupId,formula:f,hash,evidence:e,alternate,now});
-  const fields=new Set(['facialUse','useDirections','role','texture']);
+  const fields=new Set(['facialUse','useDirections','role','texture','skinTarget','routineFormat','precautions']);
   const conflict=['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolved.reason) ||
     (!resolved.reason && resolved.graded.conflicts.some(key=>fields.has(key)));
   const get=key=>{
