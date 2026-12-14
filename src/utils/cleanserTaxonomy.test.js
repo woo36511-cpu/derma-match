@@ -109,3 +109,17 @@ test('Illiyoon two independently reviewed bubble cleanser sizes retain separate 
     expect(officialFormats[id].performance).toBeUndefined();
   }
 });
+
+test('reviewed micellar lotion and mousse use exact identity and do not affect approval',()=>{
+  for(const [id,subCategory] of [["lookup:embryolisse:15","water"],["lookup:neogen:1127","bubble"]]){
+    const r=officialFormats[id];
+    const p={id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory,classificationBasis:'official_format_reviewed'});
+    for(const invalid of [{id:'unrelated'},{volume:'999ml'},{officialUrl:'https://example.com/other'},{name:'다른 클렌저'}]){
+      expect(classifyCleanser({...p,...invalid}).classificationBasis).not.toBe('official_format_reviewed');
+    }
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+  }
+});
