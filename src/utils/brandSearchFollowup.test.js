@@ -16,9 +16,9 @@ const searchProducts = [
   ['listed:07822f866ecd9eefaba8dfb6', '1428', 'toner', null],
   ['listed:ecb51e4ffc26504c64fb0b8d', '2476', 'moisturizer', 58],
   ['listed:1d3c23a38861c3767aa97fa2', '2160', 'cleanser', 27],
-  ['listed:e01d85994a14a6006c5b7496', '2148', 'serum', null],
-  ['listed:bd9f7ed77d92959182ad41e3', '2371', 'cleanser', null],
-  ['listed:d46ef7a644b5daeba85056c9', '2801', 'serum', null],
+  ['listed:e01d85994a14a6006c5b7496', '2148', 'serum', 45],
+  ['listed:bd9f7ed77d92959182ad41e3', '2371', 'cleanser', 20],
+  ['listed:d46ef7a644b5daeba85056c9', '2801', 'serum', 8],
 ];
 
 test.each(searchProducts)('keeps domestic search product %s addressable without enabling recommendations', (id, sourceProductId, category, ingredientCount) => {
