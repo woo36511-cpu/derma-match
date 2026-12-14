@@ -96,8 +96,8 @@ describe('KAHI and Goodal domestic listed formulas', () => {
       sourceMarket: 'KR',
       sourceProductId: testCase.sourceProductId,
       volume: testCase.volume,
-      sourceUrl: testCase.officialUrl,
-      evidenceUrl: testCase.evidenceUrl,
+      officialUrl: testCase.officialUrl,
+      identityReference: testCase.evidenceUrl,
       listingUrl: testCase.listingUrl,
     });
 
