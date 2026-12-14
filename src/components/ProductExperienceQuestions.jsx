@@ -1,4 +1,6 @@
+import { useEffect, useState } from "react";
 import { DetailDisclosure } from "./DetailDisclosure";
+import { getExperienceQuestionPlan } from "../utils/experienceQuestionPriority";
 
 export const blankProductExperience = {
   purchaseSource: "unsure", lightweight: "", moisturizingFeel: "", tightness: "",
@@ -17,6 +19,23 @@ function Rating({ label, positive, negative, value, onChange }) {
 
 function ProductQuestions({ product, answer, onAnswer }) {
   const cleanser = product.category === "cleanser";
+  const defaultOrder = cleanser ? ["tightness", "moisturizingFeel", "lightweight"] : ["moisturizingFeel", "lightweight"];
+  const [plan, setPlan] = useState(null);
+  useEffect(() => {
+    let active = true;
+    setPlan(null);
+    if (product.catalogFormula) getExperienceQuestionPlan(product)
+      .then(result => { if (active) setPlan({product, ...result}); })
+      .catch(() => {});
+    return () => { active = false; };
+  }, [product]);
+  const currentPlan = plan?.product === product ? plan : null;
+  const order = currentPlan?.order ?? defaultOrder;
+  const questions = {
+    lightweight: {label: cleanser ? "얼굴에 펴 바를 때 가볍게 느껴졌나요?" : "바른 직후 가볍게 느껴졌나요?", positive:"가벼웠어요", negative:"무겁게 느껴졌어요"},
+    moisturizingFeel: {label: cleanser ? "헹군 직후 피부가 촉촉하게 느껴졌나요?" : "바른 직후 피부가 촉촉하게 느껴졌나요?", positive:"촉촉했어요", negative:"건조하게 느껴졌어요"},
+    tightness: {label:"헹군 직후 피부가 당겼나요?",positive:"당겼어요",negative:"당기지 않았어요"},
+  };
   const officialUrl = product.officialUrl?.startsWith("https://") ? product.officialUrl : null;
   return <div className="mt-3 space-y-3">
     <label className="block">
@@ -30,12 +49,9 @@ function ProductQuestions({ product, answer, onAnswer }) {
       </select>
     </label>
     {officialUrl && <a href={officialUrl} target="_blank" rel="noreferrer" className="block underline underline-offset-2">공식 제품 정보</a>}
-    <Rating label={cleanser ? "얼굴에 펴 바를 때 가볍게 느껴졌나요?" : "바른 직후 가볍게 느껴졌나요?"}
-      positive="가벼웠어요" negative="무겁게 느껴졌어요" value={answer.lightweight} onChange={value => onAnswer("lightweight", value)} />
-    <Rating label={cleanser ? "헹군 직후 피부가 촉촉하게 느껴졌나요?" : "바른 직후 피부가 촉촉하게 느껴졌나요?"}
-      positive="촉촉했어요" negative="건조하게 느껴졌어요" value={answer.moisturizingFeel} onChange={value => onAnswer("moisturizingFeel", value)} />
-    {cleanser && <Rating label="헹군 직후 피부가 당겼나요?" positive="당겼어요" negative="당기지 않았어요"
-      value={answer.tightness} onChange={value => onAnswer("tightness", value)} />}
+    <p className="text-sm text-slate-600">공개 정보가 부족한 사용감부터 우선 확인해요. 답할 수 있는 항목만 선택해 주세요.</p>
+    {order.map(field => <Rating key={field} {...questions[field]} value={answer[field]}
+      onChange={value => onAnswer(field, value)} />)}
   </div>;
 }
 
