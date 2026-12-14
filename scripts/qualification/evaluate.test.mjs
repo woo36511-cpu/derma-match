@@ -1189,3 +1189,5 @@ test('Abib 17 serial integration of independently reviewed descriptive evidence:
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
  console.log('ABIB17_SERIAL '+JSON.stringify({total:after.length,id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status,approvalEffect:'none'}));
 });
+
+import './reviewCohortAudit.test.mjs';

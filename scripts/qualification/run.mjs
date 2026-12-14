@@ -7,6 +7,7 @@ import functionalRecords from '../../src/utils/qualificationFunctionalReviewReco
 import { buildVolumeVariantReviewGroups } from './volumeVariantReview.mjs';
 import comparison from '../../src/utils/internalCompositionComparison.js';
 import { qualificationListings } from './qualificationListings.mjs';
+import { auditReviewCohorts } from './reviewCohortAudit.mjs';
 const root=resolve(process.argv[2]??'.');
 const read=async path=>JSON.parse(await readFile(resolve(root,path),'utf8'));
 const [expansion,base,formulas,approvals]=await Promise.all(['routineLookupExpansion','routineLookupProducts','verifiedRoutineFormulas','catalogRecommendationApprovals'].map(n=>read(`src/data/${n}.json`)));
@@ -34,4 +35,5 @@ const holisticQueue=['cleanser','toner','serum','moisturizer'].map(category=>{
 const volumeVariantReview=buildVolumeVariantReviewGroups({listings,formulas,evidenceById,approvals,results});
 const internalComparison=comparison.buildInternalComparison({listings,formulas,scopeCheck,excludedIds:results.filter(x=>x.status==='excluded').map(x=>x.lookupId)});
 for(const [id,row] of Object.entries(internalComparison.rows))row.formulaHash=fingerprint(formulas[id]);
-console.log(JSON.stringify({counts,results,holisticQueue,volumeVariantReview,internalComparison},null,2));
+const reviewCohortAudit=process.argv[4]?auditReviewCohorts({formulas,results,manifest:await read(process.argv[4])}):null;
+console.log(JSON.stringify({counts,results,holisticQueue,volumeVariantReview,internalComparison,...(reviewCohortAudit?{reviewCohortAudit}:{})},null,2));
