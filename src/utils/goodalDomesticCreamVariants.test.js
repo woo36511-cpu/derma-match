@@ -21,7 +21,7 @@ const FORMULA_CASES = [
     listingUrl: 'https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000257128',
     officialUrl: 'https://clubclio.co.kr/shop/goodsView/0000005158',
     ingredientCount: 61,
-    orderHash: '85b328a4',
+    orderHash: 'e581df9b',
   },
 ];
 
