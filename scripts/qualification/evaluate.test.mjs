@@ -1189,3 +1189,36 @@ test('Abib 17 serial integration of independently reviewed descriptive evidence:
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
  console.log('ABIB17_SERIAL '+JSON.stringify({total:after.length,id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status,approvalEffect:'none'}));
 });
+
+
+test('Arencia 116 independent directions and precautions preserve functional review and prior decisions',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,batch]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/arencia116-20261214-2150.json')]);
+ const id='listed:35fcfc0b62cb8e65cbabddb5';
+ assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+ assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const original=structuredClone({formulas,approvals,actual,alternateEvidenceById,batch});
+ const before=evaluateBatch(args);
+ const inputs=[{name:'arencia116-20261214-2150.json',rows:batch}];
+ const m=reconcileBatches({main:actual,batches:inputs,formulas,listings});
+ assert.equal(m.approvalEffect,'none');assert.deepEqual(m.added,[id]);assert.deepEqual(m.blocked,[]);
+ for(const [k,v] of Object.entries(actual))assert.deepEqual(m.evidence[k],v);
+ const again=reconcileBatches({main:m.evidence,batches:inputs,formulas,listings});
+ assert.deepEqual(again.evidence,m.evidence);assert.deepEqual(again.added,[]);assert.deepEqual(again.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+ assert.ok(b&&a);assert.equal(a.status,'hold');assert.equal(a.draft,undefined);
+ assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
+ console.log('ARENCIA116_RESEARCH '+JSON.stringify({id,total:after.length,before:b.gaps,after:a.gaps,approvalEffect:'none'}));
+});
