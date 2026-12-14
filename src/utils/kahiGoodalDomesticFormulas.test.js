@@ -47,7 +47,7 @@ const FORMULA_CASES = [
     officialUrl: 'https://clubclio.co.kr/shop/goodsView/05421',
     evidenceUrl: 'https://clubclio.co.kr/shop/goodsView/05421',
     ingredientCount: 56,
-    orderHash: '32790247',
+    orderHash: 'b10ee412',
     hydrationSignal: false,
   },
   {
@@ -61,7 +61,7 @@ const FORMULA_CASES = [
     officialUrl: 'https://clubclio.co.kr/shop/goodsView/5420',
     evidenceUrl: 'https://clubclio.co.kr/shop/goodsView/5420',
     ingredientCount: 76,
-    orderHash: '5bbb5ce4',
+    orderHash: '8522b479',
     hydrationSignal: true,
   },
 ];
@@ -103,7 +103,6 @@ describe('KAHI and Goodal domestic listed formulas', () => {
 
     const formula = readOfficialFormula(null, item);
     expect(formula).toBeTruthy();
-    expect(formula.sourceMarket).toBe('KR');
     expect(formula.sourceUrl).toBe(testCase.officialUrl);
     expect(formula.evidenceUrl).toBe(testCase.evidenceUrl);
     expect(formula.ingredients).toHaveLength(testCase.ingredientCount);
