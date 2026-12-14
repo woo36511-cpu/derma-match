@@ -17008,5 +17008,84 @@
     "newTechnicalApprovals": 0,
     "newDistinctImageCandidates": 0,
     "notes": "No main writes, deployment, schedule, IDs or recommendation changes. Prior source/rights restrictions remain."
+  },
+  "photoReferenceResearch20261214_14": {
+    "checkedAt": "2026-12-14",
+    "main": "150f7b97d86508bb35d9ecfa9a873d4fc7394bd6",
+    "collection": {
+      "runId": 49205072542,
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "1f6a0e1c995cb4b2d4425d02612d4261e1aefc8d",
+      "checkpointIds": 3513,
+      "candidates": 379,
+      "technicalHolds": 142,
+      "existingPhotoAuditOnly": 2992,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "collectionEligibleRows": 1339,
+      "sourceDiscoveryPlanRows": 10,
+      "reusedReviewedCatalogSourceCount": 0,
+      "effectiveRows": 8638,
+      "missingImageReference": 4021,
+      "missingWithoutRegisteredSource": 3530,
+      "readyCount": 2,
+      "reviewQueueCount": 420,
+      "pythonTests": 89,
+      "appTests": 24,
+      "chromiumSmoke": true
+    },
+    "productReviews": {
+      "listed:a7d9ad60ef4107f63c8974ed": {
+        "name": "미구하라 시카 바쿠치올 블레미쉬 앰플",
+        "volume": "35ml",
+        "officialPage": "https://www.miguhara.com/product/detail.html?product_no=362",
+        "referenceImage": "https://www.miguhara.com/web/product/medium/202508/d155dfe51cb8aa5f965e07be936e4779.jpg",
+        "directImageReviewed": true,
+        "visualObservation": "Page-linked 1000x1000 image shows single turquoise dropper bottle, MIGUHARA Cica Bakuchiol Blemish Ampoule, 35 ml; no person or added advertising. New reference URL differs from old image.",
+        "existingEffectivePhoto": "https://www.miguhara.com/web/product/big/202405/4aea8e334ad10b632e5b95de365249f7.jpg",
+        "existingCheckpointHealth": "healthy",
+        "reason": "Existing effective photo had successful decode in checkpoint; direct web access unavailable today is not proof of breakage. New reference only, no replacement approval.",
+        "rightsStatus": "unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Retain existing photo; use reference only if actual defect subsequently verified."
+      },
+      "listed:06e3f3ff32ea65d2124ffe68": {
+        "name": "낫츠 28 레미디 밸런싱 토너",
+        "volume": "100ml",
+        "referencePage": "https://www.nots.co.kr/product/28-%EB%A0%88%EB%AF%B8%EB%94%94-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%86%A0%EB%84%88/12/",
+        "image": "https://ecimg.cafe24img.com/pg1571b64001342033/nots2024/web/product/big/20250227/8cfabadc6134e35caad9e75f8e5fb50d.png",
+        "priorCollectorSha256": "5877fb9ef5a9ca67c950fbc0b202bf0b57920e0dfa7c2041b670ea3e30060506",
+        "status": "duplicate_prior_visual_and_rights_review",
+        "notes": "Actual linked image and 100ml label match existing Dec 10 policy review; duplicate not counted. Article 22(2) commercial reuse restriction confirmed unchanged. Alternate source search did not establish an eligible image.",
+        "terms": "https://www.nots.co.kr/member/mall_agreement.html",
+        "publicationAllowed": false,
+        "nextAction": "Seek independently allowed source; do not re-review same official image."
+      }
+    },
+    "unverifiedVisualAttempts": [
+      {
+        "id": "listed:55433419fd095fbca7c85b31",
+        "reason": "public reader unavailable"
+      },
+      {
+        "id": "listed:33a3d153729d679ddaf324b4",
+        "reason": "public reader unavailable"
+      },
+      {
+        "id": "listed:86ee9e422d1944d1e637ad3c",
+        "reason": "public reader unavailable"
+      }
+    ],
+    "production": {
+      "actualSearchAndRecommendationBrowserVerified": false,
+      "reason": "Web reader failed on production URL, local DNS failed. No assertion of production outage."
+    },
+    "newTechnicalApprovals": 0,
+    "newMissingProductCandidates": 0,
+    "referenceOnlyCount": 1,
+    "notes": "No main, deployment, schedule, IDs or recommendation changes. No claim of new hashes or duplicate collection."
   }
 }
