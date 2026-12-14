@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:15:52.679Z",
+  "updatedAt": "2026-12-14T01:45:08.317Z",
   "baseCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
   "queue": [
     {
@@ -2386,7 +2386,7 @@
     "brandsChecked": 293,
     "brandsFullyCovered": 16,
     "newCandidates": 145,
-    "pendingPublication": 128
+    "pendingPublication": 124
   },
   "brands": {
     "스콧해미쉬": {
@@ -67659,7 +67659,10 @@
           "formulaVerified": false,
           "recommendationApproved": false,
           "production": {
-            "status": "awaiting_post_merge_ci_and_scheduled_deployment"
+            "status": "verified",
+            "commit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+            "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+            "verifiedAt": "2026-12-14T01:45:08.317Z"
           }
         },
         {
@@ -67681,7 +67684,10 @@
           "formulaVerified": false,
           "recommendationApproved": false,
           "production": {
-            "status": "awaiting_post_merge_ci_and_scheduled_deployment"
+            "status": "verified",
+            "commit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+            "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+            "verifiedAt": "2026-12-14T01:45:08.317Z"
           }
         },
         {
@@ -67703,7 +67709,10 @@
           "formulaVerified": false,
           "recommendationApproved": false,
           "production": {
-            "status": "awaiting_post_merge_ci_and_scheduled_deployment"
+            "status": "verified",
+            "commit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+            "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+            "verifiedAt": "2026-12-14T01:45:08.317Z"
           }
         },
         {
@@ -67725,71 +67734,74 @@
           "formulaVerified": false,
           "recommendationApproved": false,
           "production": {
-            "status": "awaiting_post_merge_ci_and_scheduled_deployment"
+            "status": "verified",
+            "commit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+            "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+            "verifiedAt": "2026-12-14T01:45:08.317Z"
           }
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-14T01:15:52.679Z",
+    "checkedAt": "2026-12-14T01:45:08.317Z",
     "latestPendingProductionGate": {
-      "status": "post_merge_main_ci_in_progress",
-      "checkedAt": "2026-12-14T01:15:52.679Z",
-      "productionCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-      "pendingMainCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-      "aliasDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
-      "nextEligibleAt": "2026-12-14T01:15:00.000Z",
-      "workflowRunId": 49190353147
+      "status": "no_pending_verified_main_change_after_ready_deployment",
+      "checkedAt": "2026-12-14T01:45:08.317Z",
+      "productionCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+      "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+      "nextEligibleAt": "2026-12-14T13:15:00.000Z"
     },
     "latestBrandCycleDeployment": {
       "request": {
         "status": "ready_alias_and_representative_ui_verified",
-        "requestedAt": "2026-12-13T18:43:19.794Z",
-        "createdAt": "2026-12-13T18:43:19.794Z",
-        "checkedAt": "2026-12-13T18:57:53.028Z",
-        "sha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-        "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
-        "slotStartedAt": "2026-12-13T13:15:00.000Z",
+        "requestedAt": "2026-12-14T01:41:37.781Z",
+        "createdAt": "2026-12-14T01:41:37.781Z",
+        "readyAt": "2026-12-14T01:43:12.593Z",
+        "checkedAt": "2026-12-14T01:45:08.317Z",
+        "sha": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+        "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+        "slotStartedAt": "2026-12-14T01:15:00.000Z",
         "target": "production",
         "deploymentCreated": true,
-        "previousReadySha": "57796bd925d484d8272f5f4752b3f0f882e9f965",
+        "previousReadySha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
         "alias": "dearsince.vercel.app",
-        "nextEligibleAt": "2026-12-14T01:15:00.000Z",
+        "nextEligibleAt": "2026-12-14T13:15:00.000Z",
+        "mainWorkflowRunId": 49190353147,
         "productionSearchVerifiedThisRun": 4
       },
       "verification": {
-        "verifiedAt": "2026-12-13T18:57:53.028Z",
-        "commit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-        "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+        "verifiedAt": "2026-12-14T01:45:08.317Z",
+        "commit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+        "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
         "domain": "dearsince.vercel.app",
         "samples": [
           {
-            "id": "listed:e00dafe424f2823beb558972",
-            "name": "애즈이즈투비 pH 밸런싱 젤 클렌저",
+            "id": "listed:5d122e92346a236fab52a5c8",
+            "name": "어퓨 딥 클린 클렌징 오일 160ml",
             "category": "cleanser",
-            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
+            "observed": "세안제·클렌징 160ml, 판매 목록 확인 · 전성분 검수 전, 내 루틴에 담기 및 BO00072509 판매처 링크 확인"
           },
           {
-            "id": "listed:74c05d43c43cba9f5bba3b53",
-            "name": "애즈이즈투비 포레스트 릴렉싱 토너",
+            "id": "listed:fe3c4282fb74f76d43fd8e1e",
+            "name": "어퓨 마데카소사이드 클렌징 폼 130ml",
+            "category": "cleanser",
+            "observed": "세안제·클렌징 130ml, 판매 목록 확인 · 전성분 검수 전, 내 루틴에 담기 및 BO00079854 판매처 링크 확인"
+          },
+          {
+            "id": "listed:f51b50ed3846a69bda1700c3",
+            "name": "어퓨 난코 티트리 토너 210ml",
             "category": "toner",
-            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
+            "observed": "토너·패드·미스트 210ml, 판매 목록 확인 · 전성분 검수 전, 내 루틴에 담기 및 BO00113603 판매처 링크 확인"
           },
           {
-            "id": "listed:5dfac2976537f8dcf33f5df5",
-            "name": "애즈이즈투비 아하 퓨리파잉 토너",
-            "category": "toner",
-            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
-          },
-          {
-            "id": "listed:743e14a2f18db5dbce79ae08",
-            "name": "애즈이즈투비 로즈 인퓨전 크림",
+            "id": "listed:18e2d5cff1ae8263d3e76715",
+            "name": "어퓨 하마멜리스 크림 50ml",
             "category": "moisturizer",
-            "observed": "일치 검색 카드, 전성분 검수 전 표시 및 내 루틴에 담기 버튼 확인"
+            "observed": "로션·크림 50ml, 판매 목록 확인 · 전성분 검수 전, 내 루틴에 담기 및 BO00113580 판매처 링크 확인"
           }
         ],
-        "allProductsVerified": false
+        "allProductsVerified": true
       }
     },
     "oldPendingPr": 692,
@@ -67818,8 +67830,8 @@
       "listed:be4d8c3855e159c1e28c9cde",
       "listed:60d1d3a10d17056978f92c34"
     ],
-    "latestReadyProductionCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-    "latestReadyProductionAt": "2026-12-13T18:57:53.028Z",
+    "latestReadyProductionCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+    "latestReadyProductionAt": "2026-12-14T01:43:12.593Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -67833,10 +67845,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+    "productionCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
     "productionVerifiedAt": "2026-12-13T11:55:05Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8621,
+    "productionCatalogCount": 8628,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -67854,8 +67866,25 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 94,
-    "productionDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+    "productionDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
     "latestProductionRequest": {
+      "status": "ready_alias_and_representative_ui_verified",
+      "requestedAt": "2026-12-14T01:41:37.781Z",
+      "createdAt": "2026-12-14T01:41:37.781Z",
+      "readyAt": "2026-12-14T01:43:12.593Z",
+      "checkedAt": "2026-12-14T01:45:08.317Z",
+      "sha": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+      "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+      "slotStartedAt": "2026-12-14T01:15:00.000Z",
+      "target": "production",
+      "deploymentCreated": true,
+      "previousReadySha": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
+      "alias": "dearsince.vercel.app",
+      "nextEligibleAt": "2026-12-14T13:15:00.000Z",
+      "mainWorkflowRunId": 49190353147,
+      "productionSearchVerifiedThisRun": 4
+    },
+    "previousProductionRequest": {
       "status": "ready_alias_and_representative_ui_verified",
       "requestedAt": "2026-12-13T18:43:19.794Z",
       "createdAt": "2026-12-13T18:43:19.794Z",
@@ -67870,38 +67899,11 @@
       "nextEligibleAt": "2026-12-14T01:15:00.000Z",
       "productionSearchVerifiedThisRun": 4
     },
-    "previousProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-13T03:47:05.723Z",
-      "createdAt": "2026-12-13T03:47:05.723Z",
-      "checkedAt": "2026-12-13T03:50:18.446Z",
-      "sha": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
-      "deploymentId": "dpl_83yJwdygToLEkDMrWrdY7KYm6DEM",
-      "slotStartedAt": "2026-12-13T01:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "previousReadySha": "70b25e4abe542c08dae1369b9c64d6f174caf1ae",
-      "alias": "dearsince.vercel.app",
-      "mainWorkflowRunId": 49057654971,
-      "nextEligibleAt": "2026-12-13T09:47:05.723Z",
-      "productionSearchVerifiedThisRun": 1
-    },
-    "nextProductionEligibleAt": "2026-12-14T01:15:00.000Z",
-    "priorityProductionPending": {
-      "pullRequest": 924,
-      "head": "87d7a7606446ba7fd4e4c0b04375de83001f3212",
-      "mergeCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-      "status": "post_merge_main_ci_in_progress",
-      "lookupIds": [
-        "listed:5d122e92346a236fab52a5c8",
-        "listed:fe3c4282fb74f76d43fd8e1e",
-        "listed:f51b50ed3846a69bda1700c3",
-        "listed:18e2d5cff1ae8263d3e76715"
-      ]
-    },
-    "aliasDeploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
-    "aliasCommit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-    "aliasCheckedAt": "2026-12-13T21:43:33.061Z",
+    "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
+    "priorityProductionPending": null,
+    "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+    "aliasCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+    "aliasCheckedAt": "2026-12-14T01:45:08.317Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -69145,7 +69147,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T01:15:52.679Z",
+    "checkedAt": "2026-12-14T01:45:08.317Z",
     "checkedBrands": [
       "어퓨"
     ],
@@ -69164,7 +69166,12 @@
       "listed:f51b50ed3846a69bda1700c3",
       "listed:18e2d5cff1ae8263d3e76715"
     ],
-    "productionSearchVerified": [],
+    "productionSearchVerified": [
+      "listed:5d122e92346a236fab52a5c8",
+      "listed:fe3c4282fb74f76d43fd8e1e",
+      "listed:f51b50ed3846a69bda1700c3",
+      "listed:18e2d5cff1ae8263d3e76715"
+    ],
     "nextBrandKey": "얼트루",
     "blockedSources": [],
     "unconfirmedSources": [
@@ -69182,7 +69189,7 @@
         "pr": 924,
         "head": "87d7a7606446ba7fd4e4c0b04375de83001f3212",
         "mergeCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-        "status": "merged_pr_ci_success_post_merge_main_ci_in_progress_awaiting_production",
+        "status": "merged_full_ci_success_production_verified",
         "lookupIds": [
           "listed:5d122e92346a236fab52a5c8",
           "listed:fe3c4282fb74f76d43fd8e1e",
@@ -69192,14 +69199,18 @@
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T01:15:52.679Z",
-      "reason": "post_merge_main_ci_in_progress",
-      "latestRequestAt": "2026-12-13T18:43:19.794Z",
-      "nextProductionEligibleAt": "2026-12-14T01:15:00.000Z",
+      "checkedAt": "2026-12-14T01:45:08.317Z",
+      "reason": "ready_alias_and_representative_ui_verified",
+      "latestRequestAt": "2026-12-14T01:41:37.781Z",
+      "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
       "latestMain": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
       "postMergeMainRunId": 49190353147,
-      "postMergeMainRunStatus": "in_progress",
-      "requestCreated": false
+      "postMergeMainRunStatus": "completed_success",
+      "requestCreated": true,
+      "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+      "aliasVerified": true,
+      "productionCatalogCount": 8628,
+      "productionSearchVerifiedThisRun": 4
     }
   },
   "formulaReviewHandoffs": [
