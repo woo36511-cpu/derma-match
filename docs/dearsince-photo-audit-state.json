@@ -17410,5 +17410,82 @@
       "Candidate collection_source and collect still exclude explicit offer title markers; the photo-only exception needs scoped implementation and regression validation. New Innisfree reference illustrates the distinction between offer title and actual photo; no catalog ID or recommendation changes.",
       "Two Dr.Jart references and two Sothys existing IDs already present in ledger; not counted as new. No direct production search/recommendation display verification, no main change or deployment."
     ]
+  },
+  "photoPublicationVerification20261214_20": {
+    "checkedAt": "2026-12-14T11:16:19Z",
+    "mainObserved": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+    "collectionRun": 49263903435,
+    "checkpointCommit": "881278fd535dc08b96c23fd6911e31e074b06e2f",
+    "checkpointBlob": "5a4affbc2f82a381925d4352f25ea8b9f5189c47",
+    "collectionAndPersist": "success",
+    "pythonTestsPassed": 90,
+    "appTestsPassed": 24,
+    "chromiumSmoke": "success",
+    "effectiveRows": 8658,
+    "missingImageReference": 4021,
+    "missingWithoutRegisteredSource": 3530,
+    "sourceDiscoveryPlanRows": 10,
+    "reusedReviewedCatalogSourceCount": 0,
+    "freshReadyBeforeRun": 0,
+    "retryReadyBeforeRun": 0,
+    "attempted": 0,
+    "excludedNonSingleListingRows": 872,
+    "catalogOfferReviewRows": 2,
+    "collectionEligibleRows": 1339,
+    "existingPhotoAuditCheckedThisRun": 20,
+    "checkpointCount": 3533,
+    "reviewCandidates": 379,
+    "technicalHold": 142,
+    "approvalCount": 87,
+    "technicalPublicationReadyCount": 4,
+    "reviewQueueCount": 418,
+    "mainPhotoMapCount": 536,
+    "seedRecordCount": 16,
+    "records": {
+      "listed:0387272ad9f4eead526becf4": {
+        "name": "서브라임 스킨 프로 스킨 배리어 클렌저 100ml",
+        "sourcePage": "https://comfortzone.kr/product/%EC%84%9C%EB%B8%8C%EB%9D%BC%EC%9E%84-%EC%8A%A4%ED%82%A8-%ED%94%84%EB%A1%9C-%EC%8A%A4%ED%82%A8-%EB%B0%B0%EB%A6%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A0%80-100ml/31/category/46/display/1/",
+        "image": "https://ecimg.cafe24img.com/pg2520b03905489046/comzonekr/web/product/big/20261203/b4538215258fbc3d0cc29e984988a5de.png",
+        "existingSha256": "a6d24dea356271d3060c4cce90f70c7f7b67fad97a6c5a271620d56a92102a56",
+        "visualStatus": "direct image reader returned inaccessible; visual verification not established; existing decoded candidate retained",
+        "status": "review_required",
+        "publicationAllowed": false,
+        "nextAction": "Review same original image through an allowed visual environment; do not repeat binary collection"
+      },
+      "listed:1a25fa687a5462e129368eae": {
+        "name": "에센셜 미셀라 워터 200ml",
+        "sourcePage": "https://comfortzone.kr/product/%EC%97%90%EC%84%BC%EC%85%9C-%EB%AF%B8%EC%85%80%EB%9D%BC-%EC%9B%8C%ED%84%B0-200ml/57/category/24/display/1/",
+        "image": "https://ecimg.cafe24img.com/pg2520b03905489046/comzonekr/web/product/big/20261203/0eeb817faea7130bca24922d1973bda9.png",
+        "existingSha256": "53f357b1cb46f8d5e2a2c15fb20ab303979b8c33a364983089c3d6377de79f9f",
+        "visualStatus": "direct image reader returned inaccessible; visual verification not established; existing decoded candidate retained",
+        "status": "review_required",
+        "publicationAllowed": false,
+        "nextAction": "Review same original image through an allowed visual environment; do not repeat binary collection"
+      },
+      "listed:433fe6d7e8a18bf01d79c137": {
+        "name": "마몽드 맨 리차징 올인원 플루이드",
+        "sourcePage": "https://www.mamonde.com/product/%EB%A7%A8-%EB%A6%AC%EC%B0%A8%EC%A7%95-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/80/category/25/display/1/",
+        "image": "https://www.mamonde.com/web/product/big/202609/64a2f1a07931f22c98ed5d24cfb994f0.jpg",
+        "existingSha256": "223f44e80d4296e4917d08c34464200cfd23646c2051d75b04c9a7834d2ff8a9",
+        "visualStatus": "direct image reader returned inaccessible; visual verification not established; existing decoded candidate retained",
+        "status": "review_required",
+        "publicationAllowed": false,
+        "nextAction": "Review same original image through an allowed visual environment; do not repeat binary collection"
+      },
+      "listed:55433419fd095fbca7c85b31": {
+        "name": "컴포트 클렌징 밀크",
+        "sourcePage": "https://aespia.co.kr/product/%EC%BB%B4%ED%8F%AC%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC/201/category/174/display/1/",
+        "image": "https://aespia.co.kr/web/product/big/202305/7cca66d5576f001eb27160402976e1ad.jpg",
+        "existingSha256": "9b1232e83b76739e88af604f3bcda6d0e8a05c250a164830a7e8de2e313451ed",
+        "visualStatus": "direct image reader returned inaccessible; visual verification not established; existing decoded candidate retained",
+        "status": "review_required",
+        "publicationAllowed": false,
+        "nextAction": "Review same original image through an allowed visual environment; do not repeat binary collection"
+      }
+    },
+    "sourceDiscoveryAssessment": "The 10 planned rows include previously reviewed official reference-only sources with reuse or access constraints. No new permissible route identified in this run; no reauthorization of restricted sources.",
+    "productionVisualVerification": "unverified",
+    "mainChanged": false,
+    "productionDeploymentPerformed": false
   }
 }
