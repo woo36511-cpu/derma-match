@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T03:28:58.666Z",
-  "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+  "updatedAt": "2026-12-14T03:37:42.440Z",
+  "catalogCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:3c4af0020adc10f5f2747b7f",
   "nextLookupIds": [
@@ -33908,8 +33908,8 @@
         "다이소듐이디티에이"
       ],
       "ingredientCount": 47,
-      "status": "verified_official_disclosure_pending_publication_ci",
-      "publication": "pr_open",
+      "status": "verified_official_disclosure_merged_main",
+      "publication": "merged_main",
       "pr": 931,
       "prHead": "262d916c1e807ef2a8b043eb319bf5d142f42730",
       "latestOfficialRecheck": {
@@ -33920,7 +33920,10 @@
         "responsibleDistributor": "에프아이씨씨(주)",
         "countryOfManufacture": "대한민국",
         "observation": "국내 공식 상품정보고시 이미지 원문, 용량 및 전체 성분 표를 판독. 판매명과 고시명의 연결은 기존 상품번호별 근거를 재사용."
-      }
+      },
+      "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "regressionRunId": 49204323852,
+      "readOnlyReplayRunId": 49204323965
     },
     {
       "id": "listed:a0d1cc5c980a352c5af5c344",
@@ -33998,8 +34001,8 @@
         "포타슘하이알루로네이트"
       ],
       "ingredientCount": 60,
-      "status": "verified_official_disclosure_pending_publication_ci",
-      "publication": "pr_open",
+      "status": "verified_official_disclosure_merged_main",
+      "publication": "merged_main",
       "pr": 931,
       "prHead": "262d916c1e807ef2a8b043eb319bf5d142f42730",
       "latestOfficialRecheck": {
@@ -34010,7 +34013,10 @@
         "responsibleDistributor": "에프아이씨씨(주)",
         "countryOfManufacture": "대한민국",
         "observation": "국내 공식 상품정보고시 이미지 원문, 용량 및 전체 성분 표를 판독. 판매명과 고시명의 연결은 기존 상품번호별 근거를 재사용."
-      }
+      },
+      "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "regressionRunId": 49204323852,
+      "readOnlyReplayRunId": 49204323965
     },
     {
       "id": "listed:770acc5977d3969eab1f6e7c",
@@ -34040,8 +34046,8 @@
         "향료"
       ],
       "ingredientCount": 12,
-      "status": "verified_official_disclosure_pending_publication_ci",
-      "publication": "pr_open",
+      "status": "verified_official_disclosure_merged_main",
+      "publication": "merged_main",
       "pr": 931,
       "prHead": "262d916c1e807ef2a8b043eb319bf5d142f42730",
       "latestOfficialRecheck": {
@@ -34052,7 +34058,10 @@
         "responsibleDistributor": "에프아이씨씨(주)",
         "countryOfManufacture": "대한민국",
         "observation": "국내 공식 상품정보고시 이미지 원문, 용량 및 전체 성분 표를 판독. 판매명과 고시명의 연결은 기존 상품번호별 근거를 재사용."
-      }
+      },
+      "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "regressionRunId": 49204323852,
+      "readOnlyReplayRunId": 49204323965
     },
     {
       "id": "listed:0af2e3444eb77e1d84bbb561",
@@ -34102,11 +34111,11 @@
   ],
   "counts": {
     "searchEligible": 8614,
-    "verifiedInMain": 481,
-    "pendingInMain": 8133,
+    "verifiedInMain": 484,
+    "pendingInMain": 8130,
     "verifiedLedgerOnly": 15
   },
-  "catalogCountCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+  "catalogCountCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
   "lastBatch": {
     "checkedAt": "2026-12-14T03:20:17.944Z",
     "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
@@ -34129,7 +34138,11 @@
       "listed:92244015fb963d7d7e9675d5",
       "listed:3c4af0020adc10f5f2747b7f"
     ],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:93d32d80495cd89cb04f4005",
+      "listed:a0d1cc5c980a352c5af5c344",
+      "listed:770acc5977d3969eab1f6e7c"
+    ],
     "reconciledPreviousMergeIds": [
       "listed:8b53a9afe99832d483f4ee81"
     ],
@@ -34137,16 +34150,16 @@
       "newlyVerifiedSources": 0,
       "reused": 3,
       "newHolds": 3,
-      "newlyMerged": 0,
+      "newlyMerged": 3,
       "reconciledPreviousMerges": 1,
-      "pendingInMain": 8133
+      "pendingInMain": 8130
     },
     "validation": {
       "formulaPr": 931,
       "formulaHead": "262d916c1e807ef2a8b043eb319bf5d142f42730",
       "regressionRunId": 49204323852,
       "readOnlyReplayRunId": 49204323965,
-      "ciStatus": "in_progress",
+      "ciStatus": "completed_success",
       "preservation": {
         "baselineCatalogCountCommit": "a3c4997c7fe72274037335dfe64ce4ba6a9e5111",
         "previousVerifiedKeysRemoved": 0,
@@ -34173,9 +34186,15 @@
           "listed:fb336cca6f42d3329ccfd094",
           "listed:2b812a9271d0be6e291a7908"
         ]
-      }
+      },
+      "mergeGuard": {
+        "checkedAt": "2026-12-14T03:37:42.440Z",
+        "result": "five_statuses_checked_no_active_publication_run"
+      },
+      "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "existingVerifiedFormulasPreserved": 410
     },
-    "mergeStatus": "hold_ci_in_progress",
+    "mergeStatus": "merged_main",
     "productionDeploymentRequested": false,
     "nextLookupIds": [
       "listed:07822f866ecd9eefaba8dfb6",
@@ -34262,7 +34281,7 @@
     ],
     "catalogCountBasis": "previous_runtime_count_plus_observed_data_delta"
   },
-  "mergeCommit": "87240c3d07048892dda2b1b4e3d114d4d5a1295b",
+  "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계. 이번 회차 전체 집계는 이전 총계에 기본·공식 확장 불변 및 판매처 검색 ID·활성 전성분 변화량을 더해 갱신. 제품군별 표는 기존 합계 불일치로 재집계 대기.",
   "outOfScopeLookupIds": [
     {
@@ -40517,7 +40536,7 @@
   "pendingPublication": {
     "pr": 931,
     "head": "262d916c1e807ef2a8b043eb319bf5d142f42730",
-    "status": "open_ci_and_read_only_replay_in_progress_after_test_fix",
+    "status": "merged_main_ci_and_read_only_replay_success",
     "latestMainCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "mergeable": true,
     "verifiedLookupIds": [
@@ -40557,7 +40576,23 @@
           "listed:5dfac2976537f8dcf33f5df5"
         ]
       }
-    ]
+    ],
+    "checkedAt": "2026-12-14T03:37:42.440Z",
+    "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+    "lookupIds": [
+      "listed:93d32d80495cd89cb04f4005",
+      "listed:a0d1cc5c980a352c5af5c344",
+      "listed:770acc5977d3969eab1f6e7c"
+    ],
+    "mainRunId": 49206611156,
+    "postMergeMainCi": [
+      {
+        "id": 49206611156,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "productionDeploymentRequested": false
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -40619,7 +40654,7 @@
       "bridgePr": 676,
       "experienceConstraintPr": 699,
       "mainCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
-      "exactDirectListedFormulasInMain": 121,
+      "exactDirectListedFormulasInMain": 124,
       "experienceFrontendRule": "listed 20~24 hex",
       "bridgeStatusCounts": {
         "ready": 126,
@@ -42790,6 +42825,21 @@
       "regressionRunId": 49200686977,
       "readOnlyReplayRunId": 49200687004,
       "mainRunId": 49202877117
+    },
+    {
+      "checkedAt": "2026-12-14T03:37:42.440Z",
+      "pr": 931,
+      "head": "262d916c1e807ef2a8b043eb319bf5d142f42730",
+      "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "lookupIds": [
+        "listed:93d32d80495cd89cb04f4005",
+        "listed:a0d1cc5c980a352c5af5c344",
+        "listed:770acc5977d3969eab1f6e7c"
+      ],
+      "status": "merged_main_ci_and_read_only_replay_success",
+      "regressionRunId": 49204323852,
+      "readOnlyReplayRunId": 49204323965,
+      "mainRunId": 49206611156
     }
   ],
   "newSearchIntake": {
