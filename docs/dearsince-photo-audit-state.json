@@ -18296,5 +18296,58 @@
       "Latest run was recovery workflow_dispatch, not a cron event. Main cron retained; PR #529 and #890 already merged; #470 remains nonmergeable. No changes to main, deployment, IDs, or recommendation.",
       "Production deployment READY at source 766d1f8f4cadba0acfc58781bcde93afb50e7fb3; public web reader unable to open dearsince.vercel.app; actual search/recommendation display not established."
     ]
+  },
+  "photoReferenceResearch20261215_08": {
+    "checkedAt": "2026-12-15 KST 08h",
+    "effectiveIndexRun": 49417121545,
+    "checkpointCount": 3570,
+    "checkpointCurrentIds": 3519,
+    "rawCheckpointReviewRequired": 388,
+    "technicalHoldCount": 144,
+    "publicationCandidateCount": 433,
+    "publicationReadyCount": 5,
+    "reviewQueueCount": 428,
+    "approvalCount": 94,
+    "newAutomaticAttempts": 0,
+    "effectiveRows": 8684,
+    "missingImageReference": 4015,
+    "missingWithoutRegisteredSource": 3519,
+    "sourceGapBrands": 423,
+    "sourceDiscoveryPlanRows": 10,
+    "mainPhotoMapCount": 542,
+    "pythonTestsPassed": 94,
+    "appTestsPassed": 24,
+    "collectorPersisted": true,
+    "records": {
+      "listed:f1f300a84a576156214b8c53": {
+        "id": "listed:f1f300a84a576156214b8c53",
+        "name": "[쿨링수분진정] 닥터지 레드 블레미쉬 클리어 히알 시카 수딩 세럼 50ml 2종(20ml 증정기획, 단품]",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224329",
+        "referencePage": "https://www.dr-g.co.kr/item/9861",
+        "alternativeReferencePage": "https://m.gsshop.com/prd/prd.gs?prdid=1103743324",
+        "sourceType": "official_and_retail_metadata_only",
+        "volumeEvidence": "Official item 9861 and GS SHOP product page identify 50mL serum, matching base product in effective index. Gift option not used as photo evidence.",
+        "visualStatus": "not_reviewed",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Reuse existing brand source restrictions, locate actual permitted linked 50ml image, visually verify identity; no host admission or image approval."
+      },
+      "listed:fa67e82c2350e094b5649978": {
+        "id": "listed:fa67e82c2350e094b5649978",
+        "name": "[저자극비타민C세럼] 이니스프리 비타민C 캡슐 세럼 30ml 더블 기획",
+        "referencePage": "https://m.innisfree.com/kr/ko/dp/product/104871",
+        "sourceType": "official_reference_only",
+        "volumeEvidence": "Official product 104871 explicitly identifies 30mL; 104393 is 50mL and must not be used as the 30mL reference. Actual double pack and image not verified.",
+        "visualStatus": "not_reviewed",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted 30mL product photo, not 50mL. Do not equate previous Green Tea Enzyme serum to current capsule serum without packaging/version evidence."
+      }
+    },
+    "notes": [
+      "Existing Derma Factory Cera Panthenol and Tranexamic Acid candidate URLs retried by direct web reader for pending visual inspection; both inaccessible, no new binary download or approval claimed. Existing SHA records retained.",
+      "Latest collector run and persistence jobs succeeded. No fresh/retry ready rows and no new collection; 10 discovery plan rows already have historical investigation entries, so no duplicate approval or host changes. 489 source-gap rows have unknown brand per run report; do not alter catalog IDs or brand data in this task.",
+      "Chromium smoke test passed but no otherwise-ready candidates required browser verification. Production public URL reader still inaccessible; operating display not established. Main cron exists, latest successful dispatch recovery 49418103918; latest observed cron-triggered collection 49326674074. No change to main, deployment, or schedules."
+    ]
   }
 }
