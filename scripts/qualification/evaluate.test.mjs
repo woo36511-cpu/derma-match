@@ -1102,3 +1102,49 @@ test('APOTHE seven serial evidence rows: native reconciliation and unchanged saf
  assert.deepEqual({formulas,approvals,evidenceById,alternateEvidenceById,b1,b2},original);
  console.log('APOTHE_SEVEN_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+test('AMPLE:N two integrated official cleanser rows: reconciliation, idempotence and retained safety holds',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,batch]=await Promise.all([
+  ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
+  read('./evidence-batches/amplen-FCXG060500-FCXG060102-20261214-0850.json')
+ ]);
+ const ids=Object.keys(batch).sort(), previous=structuredClone(actual);
+ for(const id of ids){assert.ok(actual[id]);delete previous[id];}
+ assert.deepEqual(ids,['listed:461e3f24c6aace7e913c7704','listed:bd9792273af89cb8a267bd25']);
+ for(const id of ids){
+  assert.equal(batch[id].formulaHash,fingerprint(formulas[id]));
+  assert.equal(batch[id].observations.sourceUrl,formulas[id].sourceUrl);
+  assert.deepEqual(Object.keys(batch[id].facts).sort(),['facialUse','precautions','role','useDirections']);
+  assert.ok(!previous[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ }
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:previous,alternateEvidenceById,scopeCheck};
+ const original=structuredClone({formulas,approvals,actual,alternateEvidenceById,batch});
+ const before=evaluateBatch(args);
+ const inputs=[{name:'amplen-FCXG060500-FCXG060102-20261214-0850.json',rows:batch}];
+ const m=reconcileBatches({main:previous,batches:inputs,formulas,listings});
+ assert.equal(m.approvalEffect,'none');assert.deepEqual(m.added,ids);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ assert.deepEqual(m.evidence,actual);
+ for(const [id,row] of Object.entries(previous))assert.deepEqual(m.evidence[id],row);
+ const again=reconcileBatches({main:m.evidence,batches:inputs,formulas,listings});
+ assert.deepEqual(again.evidence,m.evidence);assert.deepEqual(again.added,[]);assert.deepEqual(again.updated,[]);assert.deepEqual(again.blocked,[]);
+ assert.deepEqual(again.skipped.map(x=>x.id),ids);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{
+  const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+  assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);
+  assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+  for(const gap of ['adult_face_use_unconfirmed','usage_unconfirmed','official_basic_role_unconfirmed'])assert.ok(!a.gaps.includes(gap),gap);
+  return {id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};
+ });
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,batch},original);
+ console.log('AMPLEN_TWO_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
+});
