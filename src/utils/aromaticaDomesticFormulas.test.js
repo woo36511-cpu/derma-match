@@ -1,0 +1,141 @@
+import { products } from '../data/products';
+import { readOfficialFormula } from '../services/officialCosmetics';
+import { getRoutineLookupProduct } from './routineLookup';
+
+const cases = [
+  {
+    "id": "listed:ecb51e4ffc26504c64fb0b8d",
+    "name": "아로마티카 프랑킨센스 유스 리뉴얼 크림",
+    "category": "moisturizer",
+    "volume": "50ml",
+    "sourceProductId": "2476",
+    "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2476",
+    "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2476",
+    "hydrationSignal": true,
+    "ingredients": [
+      "정제수",
+      "글리세린",
+      "시어버터",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "부틸렌글라이콜",
+      "바바수씨오일",
+      "스위트아몬드오일",
+      "C13-15알케인",
+      "나이아신아마이드",
+      "1,2-헥산다이올",
+      "세테아릴글루코사이드",
+      "솔비탄스테아레이트",
+      "세테아릴알코올",
+      "솔비탄올리베이트",
+      "흰목이버섯추출물",
+      "영지버섯추출물",
+      "잎새버섯추출물",
+      "진흙버섯추출물",
+      "폴리글리세릴-6올리에이트",
+      "바쿠치올",
+      "베타-글루칸",
+      "베타인",
+      "호호바에스터",
+      "판테놀",
+      "세테아릴스테아레이트",
+      "카프릴릴글라이콜",
+      "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+      "알지닌",
+      "잔탄검",
+      "아데노신",
+      "스타아니스추출물",
+      "인도멀구슬나무꽃추출물",
+      "유향나무검오일",
+      "라다넘수지",
+      "웨스트오스트레일리아산달우드목부오일",
+      "라반딘오일",
+      "홀리바질잎추출물",
+      "인도멀구슬나무잎추출물",
+      "한련초추출물",
+      "피마자씨오일",
+      "분비나무오일",
+      "로즈마리잎오일",
+      "비피다발효용해물",
+      "락토바실러스발효용해물",
+      "울금뿌리추출물",
+      "참산호말추출물",
+      "드럼스틱씨오일",
+      "카퍼트라이펩타이드-1",
+      "콜라겐",
+      "아세틸헥사펩타이드-8",
+      "팔미토일펜타펩타이드-4",
+      "토코페롤",
+      "류코노스톡/무발효여과물",
+      "팔미토일테트라펩타이드-7",
+      "팔미토일트라이펩타이드-1",
+      "리날룰",
+      "리모넨",
+      "파네솔"
+    ]
+  },
+  {
+    "id": "listed:1d3c23a38861c3767aa97fa2",
+    "name": "아로마티카 바이탈라이징 로즈마리 포어 클렌징 오일",
+    "category": "cleanser",
+    "volume": "200ml",
+    "sourceProductId": "2160",
+    "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2160",
+    "evidenceUrl": "https://aromatica.co/product/detail.html?cate_no=1514&display_group=1&product_no=2160",
+    "hydrationSignal": false,
+    "ingredients": [
+      "에틸헥실팔미테이트",
+      "해바라기씨오일",
+      "솔베스-30테트라올리에이트",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물",
+      "드럼스틱씨오일",
+      "로즈마리잎오일(1,360ppm)",
+      "아틀라스시다나무껍질오일",
+      "분비나무오일",
+      "두송열매오일",
+      "솔잣나무오일",
+      "라벤더오일",
+      "라반딘오일",
+      "토코페롤",
+      "호호바씨오일",
+      "스쿠알란",
+      "포도씨오일",
+      "마카다미아씨오일",
+      "카프릴로일살리실릭애씨드",
+      "로즈마리잎추출물(0.1ppm)",
+      "식물성오일",
+      "부틸렌글라이콜",
+      "1,2-헥산다이올",
+      "정제수",
+      "폴리글리세릴-2트라이아이소스테아레이트",
+      "리날룰",
+      "리모넨"
+    ]
+  }
+];
+
+test.each(cases)('publishes the verified domestic Aromatica formula for $name without recommendation approval', expected => {
+  const item = getRoutineLookupProduct(expected.id);
+  expect(item).toMatchObject({
+    id: expected.id,
+    name: expected.name,
+    brand: '아로마티카',
+    category: expected.category,
+    volume: expected.volume,
+    sourceProductId: expected.sourceProductId,
+    listingOnly: true,
+    formulaVerified: false,
+  });
+
+  const formula = readOfficialFormula(null, item);
+  expect(formula).toMatchObject({
+    name: expected.name,
+    category: expected.category,
+    volume: expected.volume,
+    sourceUrl: expected.evidenceUrl,
+    evidenceUrl: expected.evidenceUrl,
+    hydrationSignal: expected.hydrationSignal,
+  });
+  expect(formula.ingredients).toEqual(expected.ingredients);
+  expect(products.some(product => product.id === expected.id)).toBe(false);
+});
