@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T21:40:00Z",
-  "baseCommit": "9139f84481b4d5589988ee515e1b055fe224bef6",
+  "updatedAt": "2026-12-14T22:09:00Z",
+  "baseCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 303,
     "brandsFullyCovered": 20,
     "newCandidates": 201,
-    "pendingPublication": 149
+    "pendingPublication": 145
   },
   "brands": {
     "스콧해미쉬": {
@@ -69872,9 +69872,11 @@
           "checkedAt": "2026-12-14T21:40:00Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_966_ci_in_progress",
+          "status": "merged_main_awaiting_main_ci_and_production",
           "pr": 966,
-          "prHead": "e0012020d371f98739093ba8e5d557646769c985"
+          "prHead": "e0012020d371f98739093ba8e5d557646769c985",
+          "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+          "mainRunId": 49405308737
         },
         {
           "id": "listed:14d98bd71792c888ccb8b5cc",
@@ -69891,9 +69893,11 @@
           "checkedAt": "2026-12-14T21:40:00Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_966_ci_in_progress",
+          "status": "merged_main_awaiting_main_ci_and_production",
           "pr": 966,
-          "prHead": "e0012020d371f98739093ba8e5d557646769c985"
+          "prHead": "e0012020d371f98739093ba8e5d557646769c985",
+          "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+          "mainRunId": 49405308737
         },
         {
           "id": "listed:9146e15a09c769914e78087b",
@@ -69910,9 +69914,11 @@
           "checkedAt": "2026-12-14T21:40:00Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_966_ci_in_progress",
+          "status": "merged_main_awaiting_main_ci_and_production",
           "pr": 966,
-          "prHead": "e0012020d371f98739093ba8e5d557646769c985"
+          "prHead": "e0012020d371f98739093ba8e5d557646769c985",
+          "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+          "mainRunId": 49405308737
         },
         {
           "id": "listed:0c330fe71274c395d73b8e2e",
@@ -69929,9 +69935,11 @@
           "checkedAt": "2026-12-14T21:40:00Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_966_ci_in_progress",
+          "status": "merged_main_awaiting_main_ci_and_production",
           "pr": 966,
-          "prHead": "e0012020d371f98739093ba8e5d557646769c985"
+          "prHead": "e0012020d371f98739093ba8e5d557646769c985",
+          "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+          "mainRunId": 49405308737
         }
       ],
       "excluded": [],
@@ -69950,15 +69958,15 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-14T21:40:00Z",
+    "checkedAt": "2026-12-14T22:09:00Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-14T21:40:00Z",
-      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-14T22:09:00Z",
+      "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-      "latestMain": "9139f84481b4d5589988ee515e1b055fe224bef6",
-      "latestMainRunId": 49389379369,
-      "latestMainCiStatus": "success",
+      "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+      "latestMainRunId": 49405308737,
+      "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
       "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
@@ -70143,7 +70151,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "9139f84481b4d5589988ee515e1b055fe224bef6",
+    "latestUnpublishedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -71410,7 +71418,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T21:40:00Z",
+    "checkedAt": "2026-12-14T22:09:00Z",
     "checkedBrands": [
       "에스티로더"
     ],
@@ -71424,7 +71432,12 @@
       "listed:0c330fe71274c395d73b8e2e"
     ],
     "newCandidateProductLines": 4,
-    "mainSearchRegistered": [],
+    "mainSearchRegistered": [
+      "listed:f2cc0bf5be26399184a1f2e2",
+      "listed:14d98bd71792c888ccb8b5cc",
+      "listed:9146e15a09c769914e78087b",
+      "listed:0c330fe71274c395d73b8e2e"
+    ],
     "productionSearchVerified": [],
     "nextBrandKey": "에이트루",
     "blockedSources": [],
@@ -71438,12 +71451,12 @@
       "percent": 63.8,
       "fullyCovered": 20
     },
-    "latestObservedMain": "9139f84481b4d5589988ee515e1b055fe224bef6",
+    "latestObservedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
     "searchPrs": [
       {
         "pr": 966,
         "head": "e0012020d371f98739093ba8e5d557646769c985",
-        "status": "open_ci_in_progress",
+        "status": "merged_awaiting_main_ci_and_production",
         "lookupIds": [
           "listed:f2cc0bf5be26399184a1f2e2",
           "listed:14d98bd71792c888ccb8b5cc",
@@ -71455,17 +71468,19 @@
           49399299492,
           49399299645,
           49399299582
-        ]
+        ],
+        "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+        "mainRunId": 49405308737
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T21:40:00Z",
-      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-14T22:09:00Z",
+      "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-      "latestMain": "9139f84481b4d5589988ee515e1b055fe224bef6",
-      "latestMainRunId": 49389379369,
-      "latestMainCiStatus": "success",
+      "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+      "latestMainRunId": 49405308737,
+      "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
       "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
