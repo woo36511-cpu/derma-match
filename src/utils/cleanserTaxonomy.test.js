@@ -81,3 +81,16 @@ test('reviewed transition format reaches the exact official identity gate',()=>{
   expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
   expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
 });
+
+test('official pre-foamed and pack-to-foam directions resolve previously unconfirmed formats without approval effects',()=>{
+  for(const [id,subCategory] of [['lookup:aestura:1007','bubble'],['lookup:aromatica:2421','pack_to_foam']]){
+    const row=officialFormats[id];
+    const p={id,name:row.name,volume:row.volume,officialUrl:row.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory,classificationBasis:'official_format_reviewed'});
+    expect(classifyCleanser({...p,id:'unrelated'})).toEqual({subCategory:'unknown',classificationBasis:'unconfirmed'});
+    expect(classifyCleanser({...p,volume:'999ml'}).classificationBasis).not.toBe('official_format_reviewed');
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(row.approvalEffect).toBe('none');
+    expect(row.performance).toBeUndefined();
+  }
+});
