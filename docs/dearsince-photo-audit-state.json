@@ -17342,5 +17342,73 @@
       "nextAction": "Locate permitted different source with exact 250ml packaging; do not repeat unchanged URL collection."
     },
     "publicationPerformed": false
+  },
+  "photoPublicationVerification20261214_18": {
+    "checkedAt": "2026-12-14T09:15:54Z",
+    "main": "f5bde758c8c81400ac90b85f272b43ed76f12238",
+    "collectionRun": 49250720317,
+    "checkpointCommit": "3967e61e5661ff73dba3a0e267d824829f360b83",
+    "checkpointBlob": "6a985854400389016e5c506649b65d732833db80",
+    "collectionAndPersist": "success",
+    "pythonTestsPassed": 89,
+    "checkpointCount": 3533,
+    "reviewCandidates": 379,
+    "technicalHold": 142,
+    "approvalCount": 87,
+    "technicalPublicationReadyCount": 4,
+    "reviewQueueCount": 418,
+    "mainPhotoMapCount": 536,
+    "attempted": 0,
+    "firstAttempts": 0,
+    "reattempts": 0,
+    "existingPhotoAuditCheckedThisRun": 20,
+    "missingWithoutRegisteredSource": 3530,
+    "sourceGapBrands": 423,
+    "sourceDiscoveryPlanRows": 10,
+    "reusedReviewedCatalogSourceCount": 0,
+    "freshReadyBeforeRun": 0,
+    "retryReadyBeforeRun": 0,
+    "collectionEligibleRows": 1339,
+    "records": {
+      "listed:fa67e82c2350e094b5649978": {
+        "name": "[저자극비타민C세럼] 이니스프리 비타민C 캡슐 세럼 30ml 더블 기획",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230206",
+        "officialPage": "https://m.innisfree.com/kr/ko/dp/product/104871",
+        "officialProductNumber": "104871",
+        "observedVolume": "30ml",
+        "image": "https://inm-cdn.innisfree.com/image/product/product/00/00/10/48/71/823d2783-c0ec-46d1-b7aa-a37458e0c786_750x874.jpg",
+        "visualStatus": "Direct official gallery image rendered: white Innisfree Vitamin C Green Tea Enzyme Brightening Serum dropper bottle labeled 30 mL, serum-texture background, no human or inserted advertising text. Other gallery photos include gift or award advertising and were excluded. Individual item matches product name and volume; exact promotional pack version not asserted.",
+        "sourceType": "official_reference",
+        "termsUrl": "https://www.innisfree.com/kr/ko/cu/footer/terms",
+        "rightsStatus": "unverified",
+        "collectionAccessStatus": "Public reader displayed official page and exact linked CDN image. Terms version selector visible but body unavailable; no automated access authorization inferred.",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "status": "visual_reference_verified_pending_source_review",
+        "nextAction": "Reuse visual evidence. Confirm applicable source restrictions and exact registered offer identity; enable scoped photo-only route without changing catalog eligibility."
+      },
+      "listed:763a21beaec3787ee0406af3": {
+        "name": "[쫀득속광] 이니스프리 레티놀 그린티 PDRN 앰플 25ml 기획",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232910",
+        "officialPage": "https://www.innisfree.com/kr/ko/dp/product/103552?inmPrdCatCd=undefined",
+        "officialProductNumber": "103552",
+        "observedVolume": "25ml",
+        "image": "https://inm-cdn.innisfree.com/image/product/product/00/00/10/35/52/c3468e15-0ab9-4f74-89c6-8651e82d318f_750x874.webp",
+        "visualStatus": "Directly rendered official hero has blue 25mL Retinol Green Tea PDRN Skinbooster Ampoule and 10mL gift with separately inserted 증정 text. Identity reference only; image ineligible. Two other gallery links unavailable via reader; no broken-origin conclusion.",
+        "termsUrl": "https://www.innisfree.com/kr/ko/cu/footer/terms",
+        "rightsStatus": "unverified",
+        "binaryHashVerified": false,
+        "publicationAllowed": false,
+        "status": "alternate_image_required",
+        "nextAction": "Find matching 25mL standalone image without gift or added advertising. Do not reattempt identical inaccessible preview immediately."
+      }
+    },
+    "newTechnicalApprovals": 0,
+    "newVisuallySuitableReferenceImages": 1,
+    "notes": [
+      "PR #529 and #890 merged; #470 still open and mergeable=false. Main cron :20 and Vercel git.deploymentEnabled=false confirmed. Latest actual run was schedule recovery workflow_dispatch, not schedule event.",
+      "Candidate collection_source and collect still exclude explicit offer title markers; the photo-only exception needs scoped implementation and regression validation. New Innisfree reference illustrates the distinction between offer title and actual photo; no catalog ID or recommendation changes.",
+      "Two Dr.Jart references and two Sothys existing IDs already present in ledger; not counted as new. No direct production search/recommendation display verification, no main change or deployment."
+    ]
   }
 }
