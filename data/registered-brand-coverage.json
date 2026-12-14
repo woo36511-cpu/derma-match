@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:45:08.317Z",
-  "baseCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+  "updatedAt": "2026-12-14T03:15:01.916Z",
+  "baseCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "얼트루",
+  "nextBrandKey": "에딧비",
   "counts": {
     "queue": 475,
-    "brandsChecked": 293,
+    "brandsChecked": 294,
     "brandsFullyCovered": 16,
-    "newCandidates": 145,
-    "pendingPublication": 124
+    "newCandidates": 155,
+    "pendingPublication": 134
   },
   "brands": {
     "스콧해미쉬": {
@@ -67741,14 +67741,325 @@
           }
         }
       ]
+    },
+    "얼트루": {
+      "brand": "얼트루",
+      "aliases": [
+        "ULTRUE",
+        "I'M SORRY FOR MY SKIN",
+        "아임쏘리포마이스킨"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-14",
+      "categories": {
+        "cleanser": "국내 판매 SSG 공개 단품 상세에서 릴렉싱 시카 클렌징 폼 150ml 1건을 직접 확인해 검색 등록.",
+        "toner": "공식몰 클렌징/스킨/토너 카테고리 마지막 1페이지와 공식 상세에서 릴렉싱 토너 200ml 1건을 확인해 검색 등록.",
+        "serum": "공식몰 전체·앰플/에센스 범위를 1~3페이지 마지막까지 확인. 기존 릴렉싱 앰플 30ml은 중복 제외하고 3건을 검색 등록.",
+        "moisturizer": "공식몰 전체·크림 범위를 1~3페이지 마지막까지 확인해 현행 크림 5건을 검색 등록."
+      },
+      "sources": [
+        {
+          "url": "https://imsorryformyskin.com/product/list.html?cate_no=193&page=1",
+          "status": "official_domestic_category_checked",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3
+        },
+        {
+          "url": "https://imsorryformyskin.com/product/list.html?cate_no=166",
+          "status": "official_domestic_category_checked",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003092",
+          "status": "public_domestic_brand_shop_partial_dynamic"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000589567248",
+          "sourceProductId": "1000589567248",
+          "status": "allowed_public_domestic_product_detail_verified"
+        }
+      ],
+      "unconfirmed": [
+        "공식 공개 사이트맵에서 전체 상품 URL의 별도 전수 대조",
+        "올리브영 동적 브랜드관의 실제 마지막 페이지와 전체 단품 범위"
+      ],
+      "existingCatalogMatches": [
+        {
+          "id": "listed:6459bc7b1c84e274f6e2d4e7",
+          "name": "얼트루 아임쏘리포마이스킨 릴렉싱 앰플 30ml",
+          "disposition": "existing_same_product_preserved"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:f9603e0c724cc8983724d466",
+          "name": "아임쏘리포마이스킨 릴렉싱 토너 200ml",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceProductId": "1041",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=166&display_group=1&product_no=1041",
+          "image": "https://imsorryformyskin.com/web/product/big/202404/db408150c50bbdb50b67f494a2f8649d.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:5294e2135958d7079e68e497",
+          "name": "아임쏘리포마이스킨 릴렉싱 시카 클렌징 폼 150ml",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "1000589567248",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000589567248",
+          "image": "https://www.watsons.sa/cdn/shop/files/ASW20000020167_101.jpg?v=1760508414&width=1445",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:1d1a1463d9853189e463582b",
+          "name": "아임쏘리포마이스킨 항산화 100시간 핑크락토앰플 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1393",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=192&display_group=1&product_no=1393",
+          "image": "https://imsorryformyskin.com/web/product/big/202406/b625f84b7906ec29036c2322e9f74000.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:7cf04d632749714a88cb163f",
+          "name": "아임쏘리포마이스킨 화이트닝 집중케어 허니빔 앰플 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "707",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=192&display_group=1&product_no=707",
+          "image": "https://imsorryformyskin.com/web/product/big/202505/8c45a8b5ce50f09aa158e50c4400203a.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:63d09d02fd27d15aa478faa1",
+          "name": "아임쏘리포마이스킨 데일리 수분공급 릴렉싱 크림 앰플 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1276",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?product_no=1276",
+          "image": "https://dionbyhiba.com/cdn/shop/files/81ljIIY0zdL._AC_SX679.jpg?v=1717885863&width=1024",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:9ddf9257c44a7550234bea25",
+          "name": "아임쏘리포마이스킨 디퍼핑 리부트 바나나 PDRN 크림 80g",
+          "category": "moisturizer",
+          "volume": "80g",
+          "sourceProductId": "1515",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=167&display_group=1&product_no=1515",
+          "image": "https://imsorryformyskin.com/web/product/big/202512/3f32632f8b5c2f0952f6500a4c4da936.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:1fe9713d31b659c9bec6e07d",
+          "name": "아임쏘리포마이스킨 캡처 스킨 릴리프 크림 50g",
+          "category": "moisturizer",
+          "volume": "50g",
+          "sourceProductId": "1360",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?product_no=1360",
+          "image": "https://www.dodoskin.com/cdn/shop/files/I_mSorryForMySkinCaptureSkinReliefCream50g_1.jpg?v=1746602941&width=3000",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:fcf47ac6fcaa30d329d67752",
+          "name": "아임쏘리포마이스킨 캡처 퍼밍 인리치드 크림 50g",
+          "category": "moisturizer",
+          "volume": "50g",
+          "sourceProductId": "1363",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=167&display_group=1&product_no=1363",
+          "image": "https://imsorryformyskin.com/web/product/big/202410/598e76189717780a7893d0d71069b3ef.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:fb336cca6f42d3329ccfd094",
+          "name": "아임쏘리포마이스킨 캡처 바이탈라이저 크림 50g",
+          "category": "moisturizer",
+          "volume": "50g",
+          "sourceProductId": "1362",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=167&display_group=1&product_no=1362",
+          "image": "https://imsorryformyskin.com/web/product/big/202505/b7bba62e49a74f7cfcd5feab91789c3e.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        },
+        {
+          "id": "listed:2b812a9271d0be6e291a7908",
+          "name": "아임쏘리포마이스킨 캡처 하이드레이팅 크림 50g",
+          "category": "moisturizer",
+          "volume": "50g",
+          "sourceProductId": "1361",
+          "listingUrl": "https://imsorryformyskin.com/product/detail.html?cate_no=167&display_group=1&product_no=1361",
+          "image": "https://imsorryformyskin.com/web/product/big/202501/6d920b4b672ec205411bbbce851ffb3d.jpg",
+          "brand": "얼트루",
+          "brandAlias": "아임쏘리포마이스킨 I'M SORRY FOR MY SKIN ULTRUE",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "listed_or_temporarily_out_of_stock",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged",
+          "pr": 930,
+          "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+          "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "formulaVerified": false,
+          "recommendationApproved": false,
+          "production": {
+            "status": "awaiting_next_eligible_slot",
+            "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+          }
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-14T01:45:08.317Z",
+    "checkedAt": "2026-12-14T03:15:01.916Z",
     "latestPendingProductionGate": {
-      "status": "no_pending_verified_main_change_after_ready_deployment",
-      "checkedAt": "2026-12-14T01:45:08.317Z",
+      "status": "pending_verified_pr_merge_waiting_for_main_ci_and_next_slot",
+      "checkedAt": "2026-12-14T03:15:01.916Z",
       "productionCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+      "pendingMainCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+      "pendingSearchIds": [
+        "listed:f9603e0c724cc8983724d466",
+        "listed:5294e2135958d7079e68e497",
+        "listed:1d1a1463d9853189e463582b",
+        "listed:7cf04d632749714a88cb163f",
+        "listed:63d09d02fd27d15aa478faa1",
+        "listed:9ddf9257c44a7550234bea25",
+        "listed:1fe9713d31b659c9bec6e07d",
+        "listed:fcf47ac6fcaa30d329d67752",
+        "listed:fb336cca6f42d3329ccfd094",
+        "listed:2b812a9271d0be6e291a7908"
+      ],
       "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
       "nextEligibleAt": "2026-12-14T13:15:00.000Z"
     },
@@ -67810,8 +68121,8 @@
     "newlyMerged": 15,
     "productionVerified": 0,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 894,
-    "newPrHead": "558ff697c0083d79f6418bf54b8b2d7605f3c983",
+    "newPr": 930,
+    "newPrHead": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
     "newPrStatus": "merged_full_ci_success_awaiting_production",
     "newlySubmitted": [
       "listed:493176fa2169e8d62a9743ca",
@@ -67856,7 +68167,7 @@
       "status": "search_and_add_button_visible",
       "pr": 653
     },
-    "nextProductionPending": 3,
+    "nextProductionPending": 134,
     "lookupCompatibility": {
       "pr": 417,
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
@@ -67903,7 +68214,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
     "aliasCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-    "aliasCheckedAt": "2026-12-14T01:45:08.317Z",
+    "aliasCheckedAt": "2026-12-14T03:15:01.916Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -67930,7 +68241,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+    "latestUnpublishedMain": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -68414,12 +68725,7 @@
       "operatingAliasUnchanged": true
     },
     "lastProductionRequestCheckAt": "2026-12-11T22:48:29Z",
-    "productionSearchVerifiedThisRun": [
-      "listed:0787076504f7fb0b82f36d93",
-      "listed:4d52e336ab3fe623c98a9d4f",
-      "listed:05b42660e50eea108a2b61c7",
-      "listed:ef30bf3596567d1f5c2109cf"
-    ],
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
@@ -68427,7 +68733,7 @@
       "conclusion": null
     },
     "latestVerifiedMainCandidate": "056b311e04cb8ce7f950477031307b6d2a8d8694",
-    "requestCreatedThisBatch": true,
+    "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-11T23:43:41Z",
       "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
@@ -68534,7 +68840,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 48635653554,
-    "newPrMergeCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+    "newPrMergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "latestObservedProductionRequest": {
       "status": "READY",
       "requestedAt": "2026-12-06T16:47:41.651Z",
@@ -68654,11 +68960,11 @@
       "listed:c797807ce4eeb8fa6db157be"
     ],
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "minimum_six_hours_since_last_production_request_and_exact_main_ci_not_found",
+    "pendingReason": "next_slot_and_minimum_interval_not_reached_and_post_merge_main_ci_in_progress",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": null,
-    "mainWorkflowStatus": "not_found_for_exact_sha",
+    "mainWorkflowRunId": 49203812755,
+    "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
         "pr": 830,
@@ -68705,13 +69011,46 @@
           "listed:be4d8c3855e159c1e28c9cde",
           "listed:60d1d3a10d17056978f92c34"
         ]
+      },
+      {
+        "pr": 930,
+        "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+        "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+        "prWorkflowRunIds": [
+          49200331655,
+          49200331567,
+          49200331563,
+          49200331543
+        ],
+        "lookupIds": [
+          "listed:f9603e0c724cc8983724d466",
+          "listed:5294e2135958d7079e68e497",
+          "listed:1d1a1463d9853189e463582b",
+          "listed:7cf04d632749714a88cb163f",
+          "listed:63d09d02fd27d15aa478faa1",
+          "listed:9ddf9257c44a7550234bea25",
+          "listed:1fe9713d31b659c9bec6e07d",
+          "listed:fcf47ac6fcaa30d329d67752",
+          "listed:fb336cca6f42d3329ccfd094",
+          "listed:2b812a9271d0be6e291a7908"
+        ],
+        "status": "merged_full_ci_success_awaiting_production"
       }
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
     "mainSearchRegisteredThisRun": [
-      "listed:c2c9c545b0ffd2d3837edfa1"
+      "listed:f9603e0c724cc8983724d466",
+      "listed:5294e2135958d7079e68e497",
+      "listed:1d1a1463d9853189e463582b",
+      "listed:7cf04d632749714a88cb163f",
+      "listed:63d09d02fd27d15aa478faa1",
+      "listed:9ddf9257c44a7550234bea25",
+      "listed:1fe9713d31b659c9bec6e07d",
+      "listed:fcf47ac6fcaa30d329d67752",
+      "listed:fb336cca6f42d3329ccfd094",
+      "listed:2b812a9271d0be6e291a7908"
     ],
     "latestProductionComparison": {
       "checkedAt": "2026-12-13T11:55:05Z",
@@ -69101,10 +69440,10 @@
       "closedAt": "2026-12-12T04:40:37Z"
     },
     "newPrWorkflowRunIds": [
-      49086246583,
-      49086246552,
-      49086246543,
-      49086246554
+      49200331655,
+      49200331567,
+      49200331563,
+      49200331543
     ],
     "previousSearchRegistrationReconciled": {
       "pr": 878,
@@ -69147,70 +69486,83 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T01:45:08.317Z",
+    "checkedAt": "2026-12-14T03:15:01.916Z",
     "checkedBrands": [
-      "어퓨"
+      "얼트루"
     ],
     "recheckedBrands": [],
     "newCandidates": [
-      "listed:5d122e92346a236fab52a5c8",
-      "listed:fe3c4282fb74f76d43fd8e1e",
-      "listed:f51b50ed3846a69bda1700c3",
-      "listed:18e2d5cff1ae8263d3e76715"
+      "listed:f9603e0c724cc8983724d466",
+      "listed:5294e2135958d7079e68e497",
+      "listed:1d1a1463d9853189e463582b",
+      "listed:7cf04d632749714a88cb163f",
+      "listed:63d09d02fd27d15aa478faa1",
+      "listed:9ddf9257c44a7550234bea25",
+      "listed:1fe9713d31b659c9bec6e07d",
+      "listed:fcf47ac6fcaa30d329d67752",
+      "listed:fb336cca6f42d3329ccfd094",
+      "listed:2b812a9271d0be6e291a7908"
     ],
-    "newCandidateProductLines": 4,
+    "newCandidateProductLines": 10,
     "sameProductOptionHints": [],
     "mainSearchRegistered": [
-      "listed:5d122e92346a236fab52a5c8",
-      "listed:fe3c4282fb74f76d43fd8e1e",
-      "listed:f51b50ed3846a69bda1700c3",
-      "listed:18e2d5cff1ae8263d3e76715"
+      "listed:f9603e0c724cc8983724d466",
+      "listed:5294e2135958d7079e68e497",
+      "listed:1d1a1463d9853189e463582b",
+      "listed:7cf04d632749714a88cb163f",
+      "listed:63d09d02fd27d15aa478faa1",
+      "listed:9ddf9257c44a7550234bea25",
+      "listed:1fe9713d31b659c9bec6e07d",
+      "listed:fcf47ac6fcaa30d329d67752",
+      "listed:fb336cca6f42d3329ccfd094",
+      "listed:2b812a9271d0be6e291a7908"
     ],
-    "productionSearchVerified": [
-      "listed:5d122e92346a236fab52a5c8",
-      "listed:fe3c4282fb74f76d43fd8e1e",
-      "listed:f51b50ed3846a69bda1700c3",
-      "listed:18e2d5cff1ae8263d3e76715"
-    ],
-    "nextBrandKey": "얼트루",
+    "productionSearchVerified": [],
+    "nextBrandKey": "에딧비",
     "blockedSources": [],
     "unconfirmedSources": [
-      "어퓨 에이블샵 동적 브랜드 전체상품·세럼 목록의 실제 마지막 페이지"
+      "공식 공개 사이트맵 전수 URL 대조",
+      "올리브영 동적 브랜드관 실제 마지막 페이지"
     ],
     "cumulativeProgress": {
-      "checked": 293,
+      "checked": 294,
       "queue": 475,
-      "percent": 61.7,
+      "percent": 61.9,
       "fullyCovered": 16
     },
-    "latestObservedMain": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+    "latestObservedMain": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "searchPrs": [
       {
-        "pr": 924,
-        "head": "87d7a7606446ba7fd4e4c0b04375de83001f3212",
-        "mergeCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-        "status": "merged_full_ci_success_production_verified",
+        "pr": 930,
+        "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
+        "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+        "status": "merged_full_ci_success_awaiting_production",
         "lookupIds": [
-          "listed:5d122e92346a236fab52a5c8",
-          "listed:fe3c4282fb74f76d43fd8e1e",
-          "listed:f51b50ed3846a69bda1700c3",
-          "listed:18e2d5cff1ae8263d3e76715"
+          "listed:f9603e0c724cc8983724d466",
+          "listed:5294e2135958d7079e68e497",
+          "listed:1d1a1463d9853189e463582b",
+          "listed:7cf04d632749714a88cb163f",
+          "listed:63d09d02fd27d15aa478faa1",
+          "listed:9ddf9257c44a7550234bea25",
+          "listed:1fe9713d31b659c9bec6e07d",
+          "listed:fcf47ac6fcaa30d329d67752",
+          "listed:fb336cca6f42d3329ccfd094",
+          "listed:2b812a9271d0be6e291a7908"
         ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T01:45:08.317Z",
-      "reason": "ready_alias_and_representative_ui_verified",
+      "checkedAt": "2026-12-14T03:15:01.916Z",
+      "reason": "next_slot_and_minimum_interval_not_reached",
       "latestRequestAt": "2026-12-14T01:41:37.781Z",
       "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-      "latestMain": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-      "postMergeMainRunId": 49190353147,
-      "postMergeMainRunStatus": "completed_success",
-      "requestCreated": true,
+      "latestMain": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+      "postMergeMainRunId": 49203812755,
+      "postMergeMainRunStatus": "in_progress",
+      "requestCreated": false,
       "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
       "aliasVerified": true,
-      "productionCatalogCount": 8628,
-      "productionSearchVerifiedThisRun": 4
+      "productionSearchVerifiedThisRun": 0
     }
   },
   "formulaReviewHandoffs": [
