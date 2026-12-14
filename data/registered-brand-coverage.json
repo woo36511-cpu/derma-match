@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T03:15:01.916Z",
-  "baseCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+  "updatedAt": "2026-12-14T04:49:02Z",
+  "baseCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "에딧비",
+  "nextBrandKey": "에뛰드",
   "counts": {
     "queue": 475,
-    "brandsChecked": 294,
+    "brandsChecked": 295,
     "brandsFullyCovered": 16,
-    "newCandidates": 155,
-    "pendingPublication": 134
+    "newCandidates": 163,
+    "pendingPublication": 142
   },
   "brands": {
     "스콧해미쉬": {
@@ -68039,29 +68039,247 @@
           }
         }
       ]
+    },
+    "에딧비": {
+      "brand": "에딧비",
+      "aliases": [
+        "EDIT.B",
+        "EDIT B",
+        "EDITB"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-14T04:49:02Z",
+      "categories": {
+        "cleanser": "공식 전체·클렌징 상세에서 당근 포밍 젤과 하트 클렌징 패드 2종 확인.",
+        "toner": "스킨케어·TOK CICA에서 트러블 패드 70매 확인. 기존 클리어 쑥 토너 패드의 현행 국내 단품 상세 미확인.",
+        "serum": "PDRN 라이스와 스킨케어 목록에서 에센스·버블 세럼 2종 확인. 기존 겔 에센스 2종과 앰플 1종은 등록 ID 유지. 옛 클리어 쑥 앰플과 오가닉 쑥 에센스는 현재 공식 판매처 상세 미확인.",
+        "moisturizer": "PDRN 라이스와 스킨케어에서 캡슐, 히알루론산 판테놀, 쑥 세라마이드 크림 3종 확인. 기존 어성초 크림 ID 유지."
+      },
+      "sources": [
+        {
+          "url": "https://editb.co.kr/product/list.html?cate_no=63",
+          "scope": "전체",
+          "lastPage": 1,
+          "status": "listed_last_page_checked",
+          "nextPageProbe": "공개 페이지 표시는 1만 노출. 당일 page=2 별도 열람에서 상품 행 없음. 과거 색인에는 상품이 보이므로 현행 원문 우선."
+        },
+        {
+          "url": "https://editb.co.kr/product/list.html?cate_no=89",
+          "scope": "PDRN 라이스",
+          "lastPage": 1,
+          "status": "listed_last_page_checked"
+        },
+        {
+          "url": "https://editb.co.kr/product/list.html?cate_no=65",
+          "scope": "스킨케어",
+          "lastPage": 1,
+          "status": "listed_last_page_checked"
+        },
+        {
+          "url": "https://editb.co.kr/product/list.html?cate_no=66",
+          "scope": "TOK CICA",
+          "lastPage": 1,
+          "status": "listed_last_page_checked"
+        },
+        {
+          "url": "https://editb.co.kr/product/list.html?cate_no=68",
+          "scope": "클렌징",
+          "lastPage": 1,
+          "status": "listed_last_page_checked"
+        },
+        {
+          "url": "https://editb.co.kr/sitemap.xml",
+          "scope": "공식 공개 사이트맵",
+          "status": "unconfirmed"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A013313",
+          "scope": "공개 브랜드관과 두 패드 단품 상세",
+          "status": "partial"
+        }
+      ],
+      "unconfirmed": [
+        "공식 사이트맵 실제 URL 목록",
+        "올리브영 동적 브랜드관 마지막 페이지",
+        "클리어 쑥 앰플·토너 패드, 오가닉 쑥 에센스의 현행 국내 판매 연결",
+        "프렙 2종은 메이크업 준비 제품 가능성이 있어 얼굴 기초 분류 확정 보류"
+      ],
+      "candidates": [
+        {
+          "id": "listed:99dd34cfc822068d61b70c76",
+          "name": "에딧비 PDRN 라이스 토닝 부스터 에센스",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "serum",
+          "volume": "200ml",
+          "sourceProductId": "78",
+          "listingUrl": "https://editb.co.kr/product/%EC%97%90%EB%94%A7%EB%B9%84-pdrn-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%86%A0%EB%8B%9D-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%97%90%EC%84%BC%EC%8A%A4-200ml/78/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202610/0c27de5a264ed1dbb03e59e632bc46f1.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:55770b9f588719d7b007c43c",
+          "name": "에딧비 PDRN 라이스 글로우 버블 세럼",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "serum",
+          "volume": "95ml",
+          "sourceProductId": "77",
+          "listingUrl": "https://editb.co.kr/product/%EC%97%90%EB%94%A7%EB%B9%84-pdrn-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B2%84%EB%B8%94-%EC%84%B8%EB%9F%BC-95ml/77/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202610/d71a3cbee64fa6244720c9ec5c0e5417.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:425ca529a94da85d9e041017",
+          "name": "에딧비 PDRN 라이스 리페어 캡슐 크림",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "76",
+          "listingUrl": "https://editb.co.kr/product/%EC%97%90%EB%94%A7%EB%B9%84-pdrn-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%BA%A1%EC%8A%90-%ED%81%AC%EB%A6%BC-50ml/76/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202610/3cdf831a4cd2b1d57df087071a4a0f99.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:64db7e39f7c7dc29d580c148",
+          "name": "에딧비 수분 장벽 팡 히알루론산 판테놀 크림",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "56",
+          "listingUrl": "https://editb.co.kr/product/%EC%88%98%EB%B6%84-%EC%9E%A5%EB%B2%BD-%ED%8C%A1-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%8C%90%ED%85%8C%EB%86%80-%ED%81%AC%EB%A6%BC/56/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202409/aacb3dcd1c60fc41a78f1a11b75325cd.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:3e640c48f15592c5000c8480",
+          "name": "에딧비 보습 진정 쑥 세라마이드 크림",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "57",
+          "listingUrl": "https://editb.co.kr/product/%EB%B3%B4%EC%8A%B5-%EC%A7%84%EC%A0%95-%EC%91%A5-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC/57/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202410/4228fc170b1079b278ec3755c7c766e8.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:42d7c355da5301ca7383e95c",
+          "name": "에딧비 진정 톡 시카 어성초 트러블 패드",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "toner",
+          "volume": "70매",
+          "sourceProductId": "54",
+          "listingUrl": "https://editb.co.kr/product/%EC%A7%84%EC%A0%95-%ED%86%A1-%EC%8B%9C%EC%B9%B4-%EC%96%B4%EC%84%B1%EC%B4%88-%ED%8A%B8%EB%9F%AC%EB%B8%94-%ED%8C%A8%EB%93%9C/54/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202409/bffd3dec681aeb005ddc9a939a0cb59d.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false,
+          "notes": "올리브영 A000000208060 동일 70매. 일상 피부 정돈용 패드를 공식몰 본품으로 1건 유지.",
+          "alternateListingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000208060"
+        },
+        {
+          "id": "listed:59a7a1adccda59f1647041c5",
+          "name": "에딧비 조이풀 당근 포밍 젤 클렌저",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "61",
+          "listingUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%EB%8B%B9%EA%B7%BC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/61/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202502/46976ba04f34a55db020b0d5c25b3828.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:12ebeec38b07631ccda8debf",
+          "name": "에딧비 조이풀 하트 올인원 클렌징 패드",
+          "brand": "에딧비",
+          "brandAlias": "EDIT.B",
+          "category": "cleanser",
+          "volume": "30매",
+          "sourceProductId": "52",
+          "listingUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%ED%95%98%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C/52/category/63/display/1/",
+          "image": "https://editb.co.kr/web/product/small/202409/ea6edf0a72bf262a2173a0fe1b005f71.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_catalog_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_pending",
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "recommendationApproved": false,
+          "notes": "올리브영 A000000209125 동일 30매. 얼굴 세정 패드를 공식몰 본품으로 1건 유지.",
+          "alternateListingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209125"
+        }
+      ]
     }
   },
   "publication": {
     "checkedAt": "2026-12-14T03:15:01.916Z",
     "latestPendingProductionGate": {
-      "status": "pending_verified_pr_merge_waiting_for_main_ci_and_next_slot",
-      "checkedAt": "2026-12-14T03:15:01.916Z",
-      "productionCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-      "pendingMainCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
-      "pendingSearchIds": [
-        "listed:f9603e0c724cc8983724d466",
-        "listed:5294e2135958d7079e68e497",
-        "listed:1d1a1463d9853189e463582b",
-        "listed:7cf04d632749714a88cb163f",
-        "listed:63d09d02fd27d15aa478faa1",
-        "listed:9ddf9257c44a7550234bea25",
-        "listed:1fe9713d31b659c9bec6e07d",
-        "listed:fcf47ac6fcaa30d329d67752",
-        "listed:fb336cca6f42d3329ccfd094",
-        "listed:2b812a9271d0be6e291a7908"
-      ],
-      "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
-      "nextEligibleAt": "2026-12-14T13:15:00.000Z"
+      "eligibleMainCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "mainWorkflowRunId": 49206611156,
+      "mainWorkflowStatus": "completed_success",
+      "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
+      "reason": "current_slot_already_requested_and_minimum_interval_not_reached"
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -68666,16 +68884,11 @@
       }
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
-    "nextSixHourIntervalEligibleAt": "2026-12-14T00:43:19.794Z",
+    "nextSixHourIntervalEligibleAt": "2026-12-14T07:41:37.781Z",
     "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
-    "eligibleMainBeforeMerge": {
-      "commit": "c9bae4e25bf38d20163002572d79bc3cf07a1289",
-      "workflowRunId": 47516606757,
-      "regression": "success",
-      "build": "success"
-    },
+    "eligibleMainBeforeMerge": "e8271579d70b3aadb54c2cee35926028fada29c2",
     "currentMainWorkflow": {
       "commit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
       "workflowRuns": [
@@ -68724,7 +68937,7 @@
       "deploymentCreated": false,
       "operatingAliasUnchanged": true
     },
-    "lastProductionRequestCheckAt": "2026-12-11T22:48:29Z",
+    "lastProductionRequestCheckAt": "2026-12-14T04:49:02Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
@@ -68753,10 +68966,10 @@
       "deploymentRequestCreated": false
     },
     "latestVercelRequestChecked": {
-      "id": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-      "requestedAt": "2026-12-11T11:45:57.281Z",
+      "id": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+      "requestedAt": "2026-12-14T01:41:37.781Z",
       "state": "READY",
-      "totalChecked": 20
+      "totalChecked": 12
     },
     "lastProductionGateCheck": {
       "checkedAt": "2026-12-13T20:48:58Z",
@@ -68960,7 +69173,7 @@
       "listed:c797807ce4eeb8fa6db157be"
     ],
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "next_slot_and_minimum_interval_not_reached_and_post_merge_main_ci_in_progress",
+    "pendingReason": "current_slot_already_requested_and_minimum_interval_not_reached",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
     "mainWorkflowRunId": 49203812755,
@@ -69186,19 +69399,25 @@
       "productionCatalogDisplayedCount": 8571
     },
     "searchRegistrationPending": {
-      "pr": 866,
-      "head": "9a7c4dc2d035a02cbc52d1b8928d2b36eec73548",
+      "pr": 934,
+      "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
       "workflowRuns": [
-        48978840365,
-        48978840393,
-        48978840446,
-        48978840392
+        49214836513,
+        49214836517,
+        49214836529,
+        49214836598
       ],
-      "status": "merged_full_ci_success_awaiting_production_gate",
+      "status": "open_ci_pending",
       "lookupIds": [
-        "listed:8b53a9afe99832d483f4ee81"
-      ],
-      "mainCommit": "98d4794828cb2e1e8120fc5f148f7231dfb3cece"
+        "listed:99dd34cfc822068d61b70c76",
+        "listed:55770b9f588719d7b007c43c",
+        "listed:425ca529a94da85d9e041017",
+        "listed:64db7e39f7c7dc29d580c148",
+        "listed:3e640c48f15592c5000c8480",
+        "listed:42d7c355da5301ca7383e95c",
+        "listed:59a7a1adccda59f1647041c5",
+        "listed:12ebeec38b07631ccda8debf"
+      ]
     },
     "mainWorkflowConclusion": null,
     "classificationRecheck": {
@@ -69486,79 +69705,81 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T03:15:01.916Z",
+    "checkedAt": "2026-12-14T04:49:02Z",
     "checkedBrands": [
-      "얼트루"
+      "에딧비"
     ],
-    "recheckedBrands": [],
+    "recheckedBrands": [
+      "미닉"
+    ],
     "newCandidates": [
-      "listed:f9603e0c724cc8983724d466",
-      "listed:5294e2135958d7079e68e497",
-      "listed:1d1a1463d9853189e463582b",
-      "listed:7cf04d632749714a88cb163f",
-      "listed:63d09d02fd27d15aa478faa1",
-      "listed:9ddf9257c44a7550234bea25",
-      "listed:1fe9713d31b659c9bec6e07d",
-      "listed:fcf47ac6fcaa30d329d67752",
-      "listed:fb336cca6f42d3329ccfd094",
-      "listed:2b812a9271d0be6e291a7908"
+      "listed:99dd34cfc822068d61b70c76",
+      "listed:55770b9f588719d7b007c43c",
+      "listed:425ca529a94da85d9e041017",
+      "listed:64db7e39f7c7dc29d580c148",
+      "listed:3e640c48f15592c5000c8480",
+      "listed:42d7c355da5301ca7383e95c",
+      "listed:59a7a1adccda59f1647041c5",
+      "listed:12ebeec38b07631ccda8debf"
     ],
-    "newCandidateProductLines": 10,
+    "newCandidateProductLines": 8,
     "sameProductOptionHints": [],
-    "mainSearchRegistered": [
-      "listed:f9603e0c724cc8983724d466",
-      "listed:5294e2135958d7079e68e497",
-      "listed:1d1a1463d9853189e463582b",
-      "listed:7cf04d632749714a88cb163f",
-      "listed:63d09d02fd27d15aa478faa1",
-      "listed:9ddf9257c44a7550234bea25",
-      "listed:1fe9713d31b659c9bec6e07d",
-      "listed:fcf47ac6fcaa30d329d67752",
-      "listed:fb336cca6f42d3329ccfd094",
-      "listed:2b812a9271d0be6e291a7908"
-    ],
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "에딧비",
+    "nextBrandKey": "에뛰드",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 공개 사이트맵 전수 URL 대조",
-      "올리브영 동적 브랜드관 실제 마지막 페이지"
+      "공식 사이트맵 실제 URL 목록",
+      "올리브영 동적 브랜드관 마지막 페이지",
+      "클리어 쑥 앰플·토너 패드, 오가닉 쑥 에센스의 현행 국내 판매 연결",
+      "프렙 2종은 메이크업 준비 제품 가능성이 있어 얼굴 기초 분류 확정 보류"
     ],
+    "smallRecheck": {
+      "brand": "미닉",
+      "sources": [
+        "https://minic.store/product/list.html?cate_no=60",
+        "https://m.oliveyoung.co.kr/m/mtn/brand/A016998"
+      ],
+      "note": "30ml은 무신사 이외 독립 정규 본품 상세 미확인. 기존 403 경로에 재접속하지 않음."
+    },
     "cumulativeProgress": {
-      "checked": 294,
+      "checked": 295,
       "queue": 475,
-      "percent": 61.9,
+      "percent": 62.1,
       "fullyCovered": 16
     },
-    "latestObservedMain": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+    "latestObservedMain": "e8271579d70b3aadb54c2cee35926028fada29c2",
     "searchPrs": [
       {
-        "pr": 930,
-        "head": "9cb617348673f58d8d8e6cf72c7b2b124e787725",
-        "mergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
-        "status": "merged_full_ci_success_awaiting_production",
+        "pr": 934,
+        "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+        "workflowRuns": [
+          49214836513,
+          49214836517,
+          49214836529,
+          49214836598
+        ],
+        "status": "open_ci_pending",
         "lookupIds": [
-          "listed:f9603e0c724cc8983724d466",
-          "listed:5294e2135958d7079e68e497",
-          "listed:1d1a1463d9853189e463582b",
-          "listed:7cf04d632749714a88cb163f",
-          "listed:63d09d02fd27d15aa478faa1",
-          "listed:9ddf9257c44a7550234bea25",
-          "listed:1fe9713d31b659c9bec6e07d",
-          "listed:fcf47ac6fcaa30d329d67752",
-          "listed:fb336cca6f42d3329ccfd094",
-          "listed:2b812a9271d0be6e291a7908"
+          "listed:99dd34cfc822068d61b70c76",
+          "listed:55770b9f588719d7b007c43c",
+          "listed:425ca529a94da85d9e041017",
+          "listed:64db7e39f7c7dc29d580c148",
+          "listed:3e640c48f15592c5000c8480",
+          "listed:42d7c355da5301ca7383e95c",
+          "listed:59a7a1adccda59f1647041c5",
+          "listed:12ebeec38b07631ccda8debf"
         ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T03:15:01.916Z",
-      "reason": "next_slot_and_minimum_interval_not_reached",
+      "checkedAt": "2026-12-14T04:49:02Z",
+      "reason": "current_slot_already_requested_and_minimum_interval_not_reached",
       "latestRequestAt": "2026-12-14T01:41:37.781Z",
       "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-      "latestMain": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
-      "postMergeMainRunId": 49203812755,
-      "postMergeMainRunStatus": "in_progress",
+      "latestMain": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "postMergeMainRunId": 49206611156,
+      "postMergeMainRunStatus": "completed_success",
       "requestCreated": false,
       "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
       "aliasVerified": true,
