@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T22:09:00Z",
+  "updatedAt": "2026-12-14T22:47:28Z",
   "baseCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "에이트루",
+  "nextBrandKey": "에이프릴스킨",
   "counts": {
     "queue": 475,
-    "brandsChecked": 303,
+    "brandsChecked": 304,
     "brandsFullyCovered": 20,
-    "newCandidates": 201,
-    "pendingPublication": 145
+    "newCandidates": 203,
+    "pendingPublication": 147
   },
   "brands": {
     "스콧해미쉬": {
@@ -2803,7 +2803,7 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-14T12:46:58.328Z",
+        "checkedAt": "2026-12-14T22:47:28Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
         "rowsSeen": 5,
@@ -2812,7 +2812,14 @@
           "797"
         ],
         "newCandidates": 0,
-        "unconfirmed": "독립 국내 판매처 전체 범위 및 나머지 제품의 현행 국내 판매 옵션 미확인."
+        "unconfirmed": "독립 국내 판매처 전체 범위 및 나머지 제품의 현행 국내 판매 옵션 미확인.",
+        "matchedExistingIds": [
+          "lookup:bioturm:950",
+          "lookup:bioturm:951",
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061",
+          "lookup:bioturm:957"
+        ]
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -69955,23 +69962,192 @@
         "listed:72bee8a531a12f77e99c8c8d"
       ],
       "nextAction": "에이트루 진행 후 에스티로더 전체 49개 카드의 나머지 세럼·크림 옵션과 기존 등록 ID를 이어서 대조."
+    },
+    "에이트루": {
+      "brand": "에이트루",
+      "aliases": [
+        "ATRUE",
+        "A.TRUE",
+        "A˙TRUE"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-14T22:47:28Z",
+      "existingLookupIds": [
+        "listed:a9b98ac414ea0cff18ba7563",
+        "listed:ca2f0f48f3d235c054bd0380",
+        "listed:82680f0a1d9f29263d7ab656"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌저 5개 카드: 150ml 오일·300ml 오일·150ml 폼은 기존 행과 대조, 동일 제품 2개 구성 2건은 중복으로 제외.",
+        "toner": "토너/모이스처라이저 공식 카테고리 0개. 외부 색인의 블랙티 토너는 현행 국내 판매 상세 미확인.",
+        "serum": "공식 에센스/크림 페이지에서 SKU 83 누락 확인.",
+        "moisturizer": "공식 에센스/크림 페이지에서 SKU 66 누락 확인. 공식몰 품절과 국내 단종은 구분."
+      },
+      "sources": [
+        {
+          "url": "https://atrue.co.kr/product/list.html?cate_no=42",
+          "scope": "피부 고민별 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "items": 8,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://atrue.co.kr/product/list.html?cate_no=45",
+          "scope": "상품 유형별 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "items": 8,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://atrue.co.kr/product/list.html?cate_no=47",
+          "scope": "클렌저",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "items": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://atrue.co.kr/product/list.html?cate_no=50",
+          "scope": "토너/모이스처라이저",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "items": 0,
+          "status": "public_category_empty"
+        },
+        {
+          "url": "https://atrue.co.kr/product/list.html?cate_no=51",
+          "scope": "에센스/크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "items": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://atrue.co.kr/product/list.html?cate_no=54",
+          "scope": "스페셜(미스트 포함)",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "items": 0,
+          "status": "public_category_empty"
+        },
+        {
+          "url": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=83",
+          "sourceProductId": "83",
+          "scope": "에이트루 오리진 카밍 순 앰플",
+          "status": "public_product_identified"
+        },
+        {
+          "url": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=66",
+          "sourceProductId": "66",
+          "scope": "에이트루 오리진 카밍 릴리프 크림",
+          "status": "public_product_identified"
+        },
+        {
+          "url": "https://onnuristore.com/goods/125790",
+          "scope": "SKU 66 국내 80g 비교",
+          "status": "domestic_80g_confirmed"
+        },
+        {
+          "url": "https://www.lotteon.com/p/product/LO2835175937",
+          "scope": "SKU 83 판매 제목 50ml 교차 확인",
+          "status": "sale_title_50ml_only"
+        },
+        {
+          "url": "https://atrue.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:ff772394b48326f412c396de",
+          "name": "에이트루 오리진 카밍 순 앰플",
+          "brand": "에이트루",
+          "brandAlias": "ATRUE A.TRUE",
+          "category": "serum",
+          "sourceProductId": "83",
+          "listingUrl": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=83",
+          "image": "https://atrue.co.kr/web/product/small/202611/3df9a386eba5072958878263b26668ba.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-14T22:47:28Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "listed",
+          "status": "open_pr_ci_pending",
+          "pr": 968,
+          "prHead": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa"
+        },
+        {
+          "id": "listed:9c0206d2226002549ec42933",
+          "name": "에이트루 오리진 카밍 릴리프 크림",
+          "brand": "에이트루",
+          "brandAlias": "ATRUE A.TRUE",
+          "category": "moisturizer",
+          "volume": "80g",
+          "sourceProductId": "66",
+          "listingUrl": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=66",
+          "image": "https://atrue.co.kr/web/product/small/202603/de5a2fbf6d793b630e17247042eecac7.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-14T22:47:28Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out",
+          "status": "open_pr_ci_pending",
+          "pr": 968,
+          "prHead": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa"
+        }
+      ],
+      "unconfirmed": [
+        "SKU 83 공식 판매 영역 50ml와 상품정보 제공고시 30ml 충돌. 현행 용량 필드 공란으로 검색 제안.",
+        "SKU 66 공식 상단 80ml와 국내 고시 80g 차이. 해당 SKU 고시와 온누리스토어가 일치하는 80g을 채택했으며 생산 로트·정정일은 미확인.",
+        "공개 사이트맵 및 국내 판매처의 전체 브랜드관 범위는 확인하지 못함."
+      ],
+      "nextAction": "검색 PR 검증과 병합을 이어서 확인. SKU 83 국내 포장 또는 정정 고시를 검수에 인계. 국내 독립 브랜드관과 토너 판매 근거는 후속 대조."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-14T22:09:00Z",
+    "checkedAt": "2026-12-14T22:47:28Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-14T22:09:00Z",
-      "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
+      "checkedAt": "2026-12-14T22:47:28Z",
+      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
       "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
       "latestMainRunId": 49405308737,
-      "latestMainCiStatus": "in_progress",
+      "latestMainCiStatus": "success",
       "requestCreated": false,
       "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
       "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
       "aliasVerified": true,
-      "productionSearchVerifiedThisRun": 0
+      "productionSearchVerifiedThisRun": 1,
+      "verifiedCandidate": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+      "verifiedCandidateRunId": 49405308737,
+      "recommendationDeployment": {
+        "mergedPrs": [
+          959
+        ],
+        "pendingPrs": [
+          960,
+          962
+        ],
+        "approvedProductionMigrationApplied": false
+      }
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -70124,7 +70300,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
     "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
-    "aliasCheckedAt": "2026-12-14T21:40:00Z",
+    "aliasCheckedAt": "2026-12-14T22:47:28Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -71411,322 +71587,162 @@
       ]
     },
     "previousOverconservativeNextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-    "latestProductionRequestStatus": "ready_alias_verified_current_slot_already_used"
+    "latestProductionRequestStatus": "ready_alias_verified_current_slot_already_used",
+    "latestProductionSearchSpotCheck": {
+      "id": "listed:041164faea168777a10b9952",
+      "name": "에스테덤 셀룰러 컨센트레이트 세럼",
+      "volume": "30ml",
+      "category": "serum",
+      "commit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
+      "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
+      "verifiedAt": "2026-12-14T22:47:28Z",
+      "observed": "검색 결과에 세럼·앰플·에센스 30ml, 전성분 검수 전 및 내 루틴에 담기 버튼"
+    }
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T22:09:00Z",
+    "checkedAt": "2026-12-14T22:47:28Z",
     "checkedBrands": [
-      "에스티로더"
+      "에이트루"
     ],
     "recheckedBrands": [
-      "에스트라"
+      "비오투름"
     ],
     "newCandidates": [
-      "listed:f2cc0bf5be26399184a1f2e2",
-      "listed:14d98bd71792c888ccb8b5cc",
-      "listed:9146e15a09c769914e78087b",
-      "listed:0c330fe71274c395d73b8e2e"
+      "listed:ff772394b48326f412c396de",
+      "listed:9c0206d2226002549ec42933"
     ],
-    "newCandidateProductLines": 4,
-    "mainSearchRegistered": [
-      "listed:f2cc0bf5be26399184a1f2e2",
-      "listed:14d98bd71792c888ccb8b5cc",
-      "listed:9146e15a09c769914e78087b",
-      "listed:0c330fe71274c395d73b8e2e"
+    "newCandidateProductLines": 2,
+    "mainSearchRegistered": [],
+    "productionSearchVerified": [
+      "listed:041164faea168777a10b9952"
     ],
-    "productionSearchVerified": [],
-    "nextBrandKey": "에이트루",
+    "nextBrandKey": "에이프릴스킨",
     "blockedSources": [],
     "unconfirmedSources": [
-      "에스티로더 공식 스킨케어 49개 카드의 실제 마지막 페이지·전 옵션 대조 미완료",
-      "에스트라 공식 목록 전체 범위와 테라크네 SKU 1077/기존 catalog ID 54 용량·포장 동일성 미확인"
+      "SKU 83 공식 판매 영역 50ml와 상품정보 제공고시 30ml 충돌. 현행 용량 필드 공란으로 검색 제안.",
+      "SKU 66 공식 상단 80ml와 국내 고시 80g 차이. 해당 SKU 고시와 온누리스토어가 일치하는 80g을 채택했으며 생산 로트·정정일은 미확인.",
+      "공개 사이트맵 및 국내 판매처의 전체 브랜드관 범위는 확인하지 못함."
     ],
     "cumulativeProgress": {
-      "checked": 303,
+      "checked": 304,
       "queue": 475,
-      "percent": 63.8,
+      "percent": 64,
       "fullyCovered": 20
     },
     "latestObservedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
     "searchPrs": [
       {
-        "pr": 966,
-        "head": "e0012020d371f98739093ba8e5d557646769c985",
-        "status": "merged_awaiting_main_ci_and_production",
+        "pr": 968,
+        "head": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa",
+        "status": "open_ci_after_id_width_fix",
         "lookupIds": [
-          "listed:f2cc0bf5be26399184a1f2e2",
-          "listed:14d98bd71792c888ccb8b5cc",
-          "listed:9146e15a09c769914e78087b",
-          "listed:0c330fe71274c395d73b8e2e"
+          "listed:ff772394b48326f412c396de",
+          "listed:9c0206d2226002549ec42933"
         ],
-        "workflowRuns": [
-          49399299906,
-          49399299492,
-          49399299645,
-          49399299582
-        ],
-        "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
-        "mainRunId": 49405308737
+        "priorFailedHead": "cedc595658e3e4d4c66cc0167c850eb209ce35e4",
+        "priorFailedRunId": 49412189074,
+        "cause": "직접 생성한 해시 접두어가 25자여서 기존 20~24자 검증 실패. 데이터·테스트를 24자로 일치시킨 뒤 재검증."
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T22:09:00Z",
-      "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
+      "checkedAt": "2026-12-14T22:47:28Z",
+      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
       "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
       "latestMainRunId": 49405308737,
-      "latestMainCiStatus": "in_progress",
+      "latestMainCiStatus": "success",
       "requestCreated": false,
       "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
       "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
       "aliasVerified": true,
-      "productionSearchVerifiedThisRun": 0
+      "productionSearchVerifiedThisRun": 1,
+      "verifiedCandidate": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+      "verifiedCandidateRunId": 49405308737,
+      "recommendationDeployment": {
+        "mergedPrs": [
+          959
+        ],
+        "pendingPrs": [
+          960,
+          962
+        ],
+        "approvedProductionMigrationApplied": false
+      }
     },
     "previousBatchSummary": {
-      "checkedAt": "2026-12-14T16:49:29Z",
+      "checkedAt": "2026-12-14T22:09:00Z",
       "checkedBrands": [
-        "에스트라"
+        "에스티로더"
       ],
       "recheckedBrands": [
-        "에스테덤"
+        "에스트라"
       ],
       "newCandidates": [
-        "listed:041164faea168777a10b9952",
-        "listed:fce4b0e294b05ade4dad4b1c"
+        "listed:f2cc0bf5be26399184a1f2e2",
+        "listed:14d98bd71792c888ccb8b5cc",
+        "listed:9146e15a09c769914e78087b",
+        "listed:0c330fe71274c395d73b8e2e"
       ],
-      "newCandidateProductLines": 2,
+      "newCandidateProductLines": 4,
       "mainSearchRegistered": [
-        "listed:30e536fd267caff897aebd38",
-        "listed:755d601c4342dbe86df4e39d",
-        "listed:7aebe78eb8d5f6303fc10e67",
-        "listed:14b1038f16d884e3f6afacab"
+        "listed:f2cc0bf5be26399184a1f2e2",
+        "listed:14d98bd71792c888ccb8b5cc",
+        "listed:9146e15a09c769914e78087b",
+        "listed:0c330fe71274c395d73b8e2e"
       ],
-      "productionSearchVerified": [
-        "listed:b5ab2a5b5deeee21a5850751",
-        "listed:276edccff5de4a0e60509172"
-      ],
-      "nextBrandKey": "에스트라",
+      "productionSearchVerified": [],
+      "nextBrandKey": "에이트루",
       "blockedSources": [],
       "unconfirmedSources": [
-        "에스테덤 공식 목록의 개별 SKU 누락·중복과 1520 상세/사진 미확인",
-        "에스트라 라인별 마지막 페이지·아모레몰 전체상품·사이트맵 미확인"
+        "에스티로더 공식 스킨케어 49개 카드의 실제 마지막 페이지·전 옵션 대조 미완료",
+        "에스트라 공식 목록 전체 범위와 테라크네 SKU 1077/기존 catalog ID 54 용량·포장 동일성 미확인"
       ],
       "cumulativeProgress": {
-        "checked": 302,
+        "checked": 303,
         "queue": 475,
-        "percent": 63.6,
+        "percent": 63.8,
         "fullyCovered": 20
       },
-      "latestObservedMain": "85e6ec7152554eeeb7af09962110acc773221e7d",
+      "latestObservedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
       "searchPrs": [
         {
-          "pr": 954,
-          "head": "e0a1fef3a5e2477e20377026a56bc6b5b89c46f0",
-          "mergeCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
+          "pr": 966,
+          "head": "e0012020d371f98739093ba8e5d557646769c985",
           "status": "merged_awaiting_main_ci_and_production",
           "lookupIds": [
-            "listed:30e536fd267caff897aebd38",
-            "listed:755d601c4342dbe86df4e39d",
-            "listed:7aebe78eb8d5f6303fc10e67",
-            "listed:14b1038f16d884e3f6afacab"
+            "listed:f2cc0bf5be26399184a1f2e2",
+            "listed:14d98bd71792c888ccb8b5cc",
+            "listed:9146e15a09c769914e78087b",
+            "listed:0c330fe71274c395d73b8e2e"
           ],
           "workflowRuns": [
-            49332091382,
-            49332091439,
-            49332091415,
-            49332091310
+            49399299906,
+            49399299492,
+            49399299645,
+            49399299582
           ],
-          "mainRunId": 49338582367
-        },
-        {
-          "pr": 955,
-          "head": "f896ef6e2108e7528de387919c4f923972174e9b",
-          "lookupIds": [
-            "listed:041164faea168777a10b9952"
-          ],
-          "status": "open_ci_pending",
-          "ci": [
-            {
-              "id": 49339052303,
-              "name": "Basic care approval contract review",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49339052431,
-              "name": "Qualification evidence dry run",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49339052366,
-              "name": "Product and app regression checks",
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 49339052309,
-              "name": "Qualification approval proposal",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
-        },
-        {
-          "pr": 956,
-          "head": "6e39a66898a1d488dd034d5f2be722346c1eca4a",
-          "lookupIds": [
-            "listed:fce4b0e294b05ade4dad4b1c"
-          ],
-          "status": "open_ci_pending_after_listed_id_fix",
-          "previousFailure": {
-            "head": "5d7a3d7d0e974c747ecbe11aa2b179ff4da6ddb8",
-            "workflowRuns": [
-              49339505781,
-              49339505598
-            ],
-            "previousLookupId": "listed:fce4b0e294b05ade4dad4b1c4",
-            "correctedLookupId": "listed:fce4b0e294b05ade4dad4b1c",
-            "cause": "처음 사용한 해시 접두어가 25자. 기존 20~24자 검증이 거절하여 24자로 맞추고 데이터·테스트를 대조. main에는 등록 전."
-          }
+          "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+          "mainRunId": 49405308737
         }
       ],
       "publication": {
-        "checkedAt": "2026-12-14T16:49:29Z",
-        "reason": "current_2215_kst_slot_already_used_and_minimum_interval_not_reached",
-        "latestRequestAt": "2026-12-14T14:42:24.734Z",
-        "nextProductionEligibleAt": "2026-12-14T20:42:24.734Z",
-        "latestMain": "85e6ec7152554eeeb7af09962110acc773221e7d",
-        "latestMainRunId": 49338582367,
+        "checkedAt": "2026-12-14T22:09:00Z",
+        "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
+        "latestRequestAt": "2026-12-14T20:42:38.883Z",
+        "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
+        "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+        "latestMainRunId": 49405308737,
         "latestMainCiStatus": "in_progress",
-        "verifiedCandidate": "f28cd8391e49eb635f5a2ea6ac81805e4b3a4157",
-        "verifiedCandidateRunId": 49334961365,
         "requestCreated": false,
-        "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
-        "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
+        "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
+        "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
         "aliasVerified": true,
-        "productionSearchVerifiedThisRun": 2,
-        "uiVerification": {
-          "verifiedAt": "2026-12-14T16:51:27Z",
-          "commit": "b501f070dd9031531e3e217bbd677bd53593b90a",
-          "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
-          "domain": "dearsince.vercel.app",
-          "catalogDisplayedCount": 8668,
-          "samples": [
-            {
-              "id": "listed:b5ab2a5b5deeee21a5850751",
-              "name": "에르쯔틴 퓨어 버블 클렌저",
-              "volume": "165ml",
-              "category": "cleanser",
-              "observed": "정확한 상품명, 세안제 분류, 루틴 담기 버튼 및 공식 판매처 링크 확인"
-            },
-            {
-              "id": "listed:276edccff5de4a0e60509172",
-              "name": "에센허브 티트리 리페어 솔루션 크림",
-              "volume": "50ml",
-              "category": "moisturizer",
-              "observed": "정확한 상품명, 로션·크림 분류, 루틴 담기 버튼과 공식 판매처 링크 확인"
-            }
-          ],
-          "formulaDisplaySpotCheck": {
-            "name": "아로마티카 바이탈라이징 로즈마리 탄력 앰플",
-            "sourceProductId": "2148",
-            "volume": "30ml",
-            "observed": "국내 전성분 확인됨 및 내 루틴에 담기 표시"
-          },
-          "allProductsVerified": false
-        }
-      },
-      "previousBatchSummary": {
-        "checkedAt": "2026-12-14T16:17:36.943Z",
-        "checkedBrands": [
-          "에스테덤"
-        ],
-        "recheckedBrands": [],
-        "newCandidates": [
-          "listed:30e536fd267caff897aebd38",
-          "listed:755d601c4342dbe86df4e39d",
-          "listed:7aebe78eb8d5f6303fc10e67",
-          "listed:14b1038f16d884e3f6afacab"
-        ],
-        "newCandidateProductLines": 4,
-        "sameProductOptionHints": [],
-        "mainSearchRegistered": [],
-        "productionSearchVerified": [],
-        "nextBrandKey": "에스테덤",
-        "blockedSources": [],
-        "unconfirmedSources": [
-          "에스테덤 공식 Face 목록 총량이 58개에서 59개로 변동했고 나머지 품목별 기존 ID·범위 대조가 남음"
-        ],
-        "cumulativeProgress": {
-          "checked": 301,
-          "queue": 475,
-          "percent": 63.4,
-          "fullyCovered": 20
-        },
-        "latestObservedMain": "4823ea943226217d797a3371e956feba3362cd94",
-        "searchPrs": [
-          {
-            "pr": 954,
-            "head": "e0a1fef3a5e2477e20377026a56bc6b5b89c46f0",
-            "status": "open_ci_pending",
-            "lookupIds": [
-              "listed:30e536fd267caff897aebd38",
-              "listed:755d601c4342dbe86df4e39d",
-              "listed:7aebe78eb8d5f6303fc10e67",
-              "listed:14b1038f16d884e3f6afacab"
-            ],
-            "workflowRuns": [
-              49332091439,
-              49332091415,
-              49332091310,
-              49332091382
-            ],
-            "ci": [
-              {
-                "id": 49332091439,
-                "name": "Basic care approval contract review",
-                "status": "completed",
-                "conclusion": "success"
-              },
-              {
-                "id": 49332091415,
-                "name": "Qualification evidence dry run",
-                "status": "completed",
-                "conclusion": "success"
-              },
-              {
-                "id": 49332091310,
-                "name": "Product and app regression checks",
-                "status": "in_progress",
-                "conclusion": null
-              },
-              {
-                "id": 49332091382,
-                "name": "Qualification approval proposal",
-                "status": "completed",
-                "conclusion": "success"
-              }
-            ]
-          }
-        ],
-        "publication": {
-          "checkedAt": "2026-12-14T16:17:36.943Z",
-          "reason": "current_2215_kst_slot_already_used",
-          "latestRequestAt": "2026-12-14T14:42:24.734Z",
-          "nextProductionEligibleAt": "2026-12-14T20:42:24.734Z",
-          "latestMain": "4823ea943226217d797a3371e956feba3362cd94",
-          "requestCreated": false,
-          "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
-          "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
-          "aliasVerified": true,
-          "productionSearchVerifiedThisRun": 0
-        }
+        "productionSearchVerifiedThisRun": 0
       }
     }
   },
@@ -71975,6 +71991,40 @@
         "https://www.gsshop.com/prd/prd.gs?prdid=1090777783",
         "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&fasterDeliveryYn=false&fromBottomLayer=true&goodsCode=4747959855&isNew=true"
       ]
+    },
+    {
+      "id": "listed:ff772394b48326f412c396de",
+      "brand": "에이트루",
+      "sourceProductId": "83",
+      "volume": null,
+      "sourceUrl": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=83",
+      "observedAt": "2026-12-14T22:47:28Z",
+      "mainCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+      "searchPr": 968,
+      "searchHead": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa",
+      "status": "pending_search_registration_domestic_disclosure_identity_check",
+      "observation": "공식 SKU 83 판매명과 기본정보가 50ml이고 동일 페이지 상품정보 제공고시는 30ml. 판매처 롯데ON 50ml 제목은 포장·처방의 일치를 입증하지 않음.",
+      "evidenceUrls": [
+        "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=83",
+        "https://www.lotteon.com/p/product/LO2835175937"
+      ]
+    },
+    {
+      "id": "listed:9c0206d2226002549ec42933",
+      "brand": "에이트루",
+      "sourceProductId": "66",
+      "volume": "80g",
+      "sourceUrl": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=66",
+      "observedAt": "2026-12-14T22:47:28Z",
+      "mainCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+      "searchPr": 968,
+      "searchHead": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa",
+      "status": "pending_search_registration_domestic_disclosure_identity_check",
+      "observation": "공식 SKU 66 상단은 80ml, 상품정보 제공고시는 80g. 온누리스토어 SKU 125790의 상품명·고시도 80g. 검색에는 80g을 채택했고 처방 버전은 동일 국내 본품 후면 라벨 또는 개정 고시로 확인 필요.",
+      "evidenceUrls": [
+        "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=66",
+        "https://onnuristore.com/goods/125790"
+      ]
     }
   ],
   "existingCatalogScopeIssues": {
@@ -72167,9 +72217,9 @@
         "latestEvidenceAt": "2026-12-10T10:07:00.563Z"
       },
       "latestVerification": {
-        "checkedAt": "2026-12-11T08:58:32Z",
-        "productionCommit": "a0d4067ab188b796018dc20866d870726c7b857c",
-        "deploymentId": "dpl_B5GRAgLZsKCcFCVmzRnKFL3rpheR",
+        "checkedAt": "2026-12-14T22:47:28Z",
+        "productionCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
+        "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
         "exactQuery": "센테카솔연고",
         "matchingCards": 0,
         "mainLookupIdsPreserved": true,
