@@ -43,6 +43,17 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now});
  expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
  expect(JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence})).toBe(before);
+ const legacyFunctionalIds=Object.keys(evidence).filter(id=>formulas[id]&&typeof evidence[id].observations?.functionalStatus==="string"&&evidence[id].observations.functionalStatus.trim());
+ const apotheId="listed:d5c9f38df60393e5e18fd70a";
+ expect(legacyFunctionalIds).toContain(apotheId);
+ expect(result.added.filter(p=>legacyFunctionalIds.includes(p.lookupId))).toEqual([]);
+ expect(result.blocked).toContainEqual({lookupId:apotheId,reason:"functional_identity_review_pending"});
+ // Exercise the runtime with the previously proposed limited profile. This is
+ // a regression-only object; no registry or actual approvals are written.
+ const f=formulas[apotheId], e=evidence[apotheId];
+ const unsafeTrial={lookupId:apotheId,formulaHash:await fingerprint(f),status:"reviewed_basic",name:f.name,volume:f.volume,sourceUrl:f.sourceUrl,checkedAt:e.facts.role.checkedAt,sourceClass:"official_domestic_product_page",manufacturerPurpose:e.facts.role.quote,hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false,scope:"general_adult_dry_basic_moisturizing_only",limitations:"Regression fixture only"};
+ expect((await select([...registry.records,unsafeTrial])).some(p=>p.id===apotheId)).toBe(false);
+ console.log("LEGACY_FUNCTIONAL_GUARD "+JSON.stringify({legacyFunctionalIds,blockedCandidate:apotheId,approvalEffect:"none"}));
  const old=await select(registry.records),after=await select(result.registry.records);
  const allAfter=[...after,...await selectTarget(result.registry.records,'balanced'),...await selectTarget(result.registry.records,'oily')];
  const bridged=qualificationListings(baseListings,expansion,retail,listedSources).products.filter(p=>p.id.startsWith('listed:')&&formulas[p.id]&&formulas[p.id].sourceUrl===p.officialUrl);
@@ -136,4 +147,20 @@ test("functional review blocks conflicting cream proposals without promoting unk
   const result=await proposeBasicCareApprovals({registry:{records:[]},formulas:{[id]:f},evidenceById:{[id]:{lookupId:id,formulaHash:hash,observations:{functionalLabel:label},facts:{facialUse:fact("face"),useDirections:fact("얼굴에 펴 바름"),role:fact("hydration")}}},occupiedCheck:()=>false,select:async rows=>rows.map(x=>({...x,id:x.lookupId})),experienceCheck:async()=>true,now});
   expect(result.added).toHaveLength(pass?1:0);
  }
+});
+
+test("legacy functional observations require review without creating regulatory claims",()=>{
+ const functional=require("./qualificationFunctionalReview");
+ const id="lookup:fixture:legacy",hash="test-hash";
+ for(const functionalStatus of ["미백·주름개선 기능성 표시로 보이나 이미지 저해상도 및 공식 기능성 검토 필요.","상품 고시의 기능성 해당사항 없음 표시; 공식 기능성 판정 별도 검토."]){
+  const evidence={lookupId:id,formulaHash:hash,observations:{functionalStatus}};
+  const result=functional.classifyFunctional({id,hash,evidence});
+  expect(result.status).toBe("unknown");
+  expect(result.assertions).toEqual([]);
+  expect(functional.functionalGap(result)).toBe("functional_identity_review_pending");
+  expect(functional.functionalGap(functional.classifyFunctional({id,hash:"different",evidence}))).toBeNull();
+ }
+ const verified=functional.classifyFunctional({id,hash,evidence:{lookupId:id,formulaHash:hash,observations:{functionalLabel:"해당없음"}}});
+ expect(verified.status).toBe("not_applicable");
+ expect(functional.functionalGap(verified)).toBeNull();
 });
