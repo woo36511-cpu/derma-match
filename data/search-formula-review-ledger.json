@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T03:52:00Z",
+  "updatedAt": "2026-12-14T03:55:30Z",
   "catalogCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:1d3c23a38861c3767aa97fa2",
@@ -34216,7 +34216,7 @@
         "국내 공식몰 상품정보고시에서 상품명·용량·제조국·제조/책임판매 주체와 전체 전성분 순서를 직접 대조. 에센셜오일 자연 유래 알레르겐의 표시용 별표만 제거하고 순서는 보존."
       ],
       "pr": 933,
-      "prHead": "e056934593ee1383309dd5f21085c2d82b8f5e5e",
+      "prHead": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7",
       "nextAction": "PR #933 최신 head의 전체 CI와 읽기 전용 게시 재현 성공, 최신 main 호환성 및 6시간 게시 병합 가드 확인 후 병합."
     },
     {
@@ -34272,7 +34272,7 @@
         "국내 공식몰 상품정보고시에서 상품명·용량·제조국·제조/책임판매 주체와 전체 전성분 순서를 직접 대조. 에센셜오일 자연 유래 알레르겐의 표시용 별표만 제거하고 순서는 보존."
       ],
       "pr": 933,
-      "prHead": "e056934593ee1383309dd5f21085c2d82b8f5e5e",
+      "prHead": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7",
       "nextAction": "PR #933 최신 head의 전체 CI와 읽기 전용 게시 재현 성공, 최신 main 호환성 및 6시간 게시 병합 가드 확인 후 병합."
     }
   ],
@@ -34309,19 +34309,35 @@
     },
     "validation": {
       "formulaPr": 933,
-      "formulaHead": "e056934593ee1383309dd5f21085c2d82b8f5e5e",
-      "ciStatus": "in_progress",
-      "regressionRunId": 49207169034,
-      "readOnlyReplayRunId": 49207168934,
+      "formulaHead": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7",
+      "ciStatus": "in_progress_after_self_recovery",
+      "regressionRunId": 49207772543,
+      "readOnlyReplayRunId": 49207772598,
       "latestMainCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
       "latestMainCompatibility": "branch_based_on_latest_main",
       "mergeGuard": {
         "checkedAt": null,
         "result": "not_checked_ci_pending"
-      }
+      },
+      "previousFailedReplays": [
+        {
+          "runId": 49207168934,
+          "head": "e056934593ee1383309dd5f21085c2d82b8f5e5e",
+          "cause": "검색 ID가 reviewed listed formula source bridge에 없어 읽기 전용 게시 재현이 missing_listing으로 안전 보류함.",
+          "resolution": "두 국내 공식 상품번호·용량·공식 URL을 listedFormulaSources에 추가해 검색 ID와 전성분 신원을 연결.",
+          "fixCommit": "aed7ab88402289f34827be8ea050bc88a461a419"
+        },
+        {
+          "runId": 49207434544,
+          "head": "aed7ab88402289f34827be8ea050bc88a461a419",
+          "cause": "검수 전성분의 sourceUrl이 기존 검색 listingUrl을 사용해 브리지의 검토된 officialUrl과 달랐음.",
+          "resolution": "sourceUrl을 동일 국내 상품정보고시가 있는 검토된 공식 URL로 맞추고 listingUrl은 검색 카탈로그에 그대로 보존.",
+          "fixCommit": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7"
+        }
+      ]
     },
     "productionDeploymentRequested": false,
-    "mergeStatus": "pr_933_open_ci_pending",
+    "mergeStatus": "pr_933_open_ci_rerun_after_identity_source_fixes",
     "nextLookupIds": [
       "listed:e01d85994a14a6006c5b7496",
       "listed:bd9f7ed77d92959182ad41e3",
