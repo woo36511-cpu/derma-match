@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:46:09.432Z",
-  "baseCommit": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
+  "updatedAt": "2026-12-14T07:18:25.770Z",
+  "baseCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "에르쯔틴",
+  "nextBrandKey": "에센시엘",
   "counts": {
     "queue": 475,
-    "brandsChecked": 296,
-    "brandsFullyCovered": 17,
-    "newCandidates": 165,
-    "pendingPublication": 144
+    "brandsChecked": 297,
+    "brandsFullyCovered": 18,
+    "newCandidates": 175,
+    "pendingPublication": 154
   },
   "brands": {
     "스콧해미쉬": {
@@ -68354,10 +68354,11 @@
           "checkedAt": "2026-12-14",
           "stockStatus": "authorized_domestic_detail_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_main_awaiting_production",
           "pr": 936,
           "head": "bda1d9704b7531e32394058805cc4a34b72b4167",
-          "recommendationApproved": false
+          "recommendationApproved": false,
+          "mergeCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343"
         },
         {
           "id": "listed:d071aa3d42790c0a8ef2ec47",
@@ -68375,10 +68376,11 @@
           "checkedAt": "2026-12-14",
           "stockStatus": "authorized_domestic_detail_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_main_awaiting_production",
           "pr": 936,
           "head": "bda1d9704b7531e32394058805cc4a34b72b4167",
-          "recommendationApproved": false
+          "recommendationApproved": false,
+          "mergeCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343"
         }
       ],
       "excluded": [
@@ -68392,17 +68394,336 @@
         }
       ],
       "unconfirmed": [],
-      "nextAction": "PR #936의 최신 head 전체 CI를 확인하고 게시 워크플로 가드가 비어 있을 때 정확한 head로 병합. 다음 브랜드는 에르쯔틴."
+      "nextAction": "검색 등록은 main 병합 완료. 운영 반영은 6시간 배포 조건 충족 후 확인하며 다음 조사 브랜드는 에르쯔틴에서 이어감."
+    },
+    "에르쯔틴": {
+      "key": "에르쯔틴",
+      "brand": "에르쯔틴",
+      "aliases": [
+        "ARZTIN",
+        "아르츠틴"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-14T07:18:25.770Z",
+      "categories": {
+        "cleanser": "공식 국내 Face Care 전체 24개를 2페이지 끝까지 확인하고 기존 검색 등록과 대조. 퓨어 버블 클렌저 165ml와 퓨어 필링 투 폼 120g 2개를 새 검색 품목으로 확인.",
+        "toner": "공식 국내 Face Care 전체 24개를 2페이지 끝까지 확인. 에이치에이 세라 모이스처 카밍 토너 300ml와 프레스티지 이엑스 토너 130ml 2개를 새 검색 품목으로 확인.",
+        "serum": "공식 국내 Face Care 전체 24개를 2페이지 끝까지 확인. 실트 코어 리프팅 세럼, 에이치에이 세라 모이스처 시카 앰플, 리쥬브네이션 플레게 젤, 프레스티지 이엑스 앰플 4개를 새 검색 품목으로 확인.",
+        "moisturizer": "공식 국내 Face Care 전체 24개를 2페이지 끝까지 확인. 프레스티지 이엑스 크림과 에이치에이 세라 모이스처 카밍 크림 2개를 새 검색 품목으로 확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.arztinshop.com/product/list.html?cate_no=158",
+          "scope": "국내 공식몰 Face Care 전체",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "totalShown": 24,
+          "status": "last_page_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=103",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "103",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=377",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "377",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=334",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "334",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=335",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "335",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=333",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "333",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=379",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "379",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=40",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "40",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=386",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "386",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=202",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "202",
+          "status": "exact_domestic_product_confirmed"
+        },
+        {
+          "url": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=201",
+          "scope": "국내 공식 상품 상세",
+          "sourceProductId": "201",
+          "status": "exact_domestic_product_confirmed"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:c2321f3b5f653bf195ece323",
+          "name": "에르쯔틴 프레스티지 이엑스 크림",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "103",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=103",
+          "image": "https://www.arztinshop.com/web/product/small/202603/5d111fa46b8d4da55f046af81ad30900.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=103",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:3d6f9379e434f159511c3ba4",
+          "name": "에르쯔틴 실트 코어 리프팅 세럼",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "377",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=377",
+          "image": "https://www.arztinshop.com/web/product/small/202610/55855b4af37e6e71461329fd6c169c1d.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=377",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:e03fca2a2d826906c0cb13c6",
+          "name": "에르쯔틴 에이치에이 세라 모이스처 시카 앰플",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "serum",
+          "volume": "190ml",
+          "sourceProductId": "334",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=334",
+          "image": "https://www.arztinshop.com/web/product/small/202603/d2db7c5e4a15feb1c43498e2b7d27835.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=334",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:85f22d6cadb8465072595e5e",
+          "name": "에르쯔틴 에이치에이 세라 모이스처 카밍 크림",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceProductId": "335",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=335",
+          "image": "https://www.arztinshop.com/web/product/small/202603/df0291598d686803bae7914a1052c077.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=335",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:bdde0ca8b62a478d2fb6b035",
+          "name": "에르쯔틴 에이치에이 세라 모이스처 카밍 토너",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "toner",
+          "volume": "300ml",
+          "sourceProductId": "333",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=333",
+          "image": "https://www.arztinshop.com/web/product/small/202603/0c5b4be090a31a2f914a6fde2a6a61db.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=333",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:b5ab2a5b5deeee21a5850751",
+          "name": "에르쯔틴 퓨어 버블 클렌저",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "cleanser",
+          "volume": "165ml",
+          "sourceProductId": "379",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=379",
+          "image": "https://www.arztinshop.com/web/product/small/202603/5dee9d682f95d26b0c7f5b219ab689b2.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=379",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:cf5183bf58a2c12f06c4cf49",
+          "name": "에르쯔틴 리쥬브네이션 플레게 젤",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "serum",
+          "volume": "130ml",
+          "sourceProductId": "40",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=40",
+          "image": "https://www.arztinshop.com/web/product/small/202303/bcf7977f548a6e9fbeb07cd9d1d68b1a.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=40",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:8f1aa8fd9afb359e110af0f4",
+          "name": "에르쯔틴 퓨어 필링 투 폼",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "cleanser",
+          "volume": "120g",
+          "sourceProductId": "386",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=386",
+          "image": "https://www.arztinshop.com/web/product/small/202603/e6aac2eb2682abb7e1afff7fd3900855.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=386",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:c67a4994bb372fcc4c343056",
+          "name": "에르쯔틴 프레스티지 이엑스 앰플",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "serum",
+          "volume": "8ml x 4EA",
+          "sourceProductId": "202",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=202",
+          "image": "https://www.arztinshop.com/web/product/small/202603/43f48a26113488f9c88fd7a22ed4dacc.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=202",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        },
+        {
+          "id": "listed:837eaf85df68dc93c9c8d839",
+          "name": "에르쯔틴 프레스티지 이엑스 토너",
+          "brand": "에르쯔틴",
+          "brandAlias": "ARZTIN",
+          "category": "toner",
+          "volume": "130ml",
+          "sourceProductId": "201",
+          "listingUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=201",
+          "image": "https://www.arztinshop.com/web/product/small/202603/ca38ecd9189ed7b43ad06cfd56d43faf.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialSourceUrl": "https://www.arztinshop.com/product/detail.html?cate_no=158&display_group=1&product_no=201",
+          "checkedAt": "2026-12-14",
+          "stockStatus": "official_domestic_detail_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "merged_main_awaiting_production",
+          "pr": 940,
+          "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+          "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "recommendationApproved": false
+        }
+      ],
+      "excluded": [
+        {
+          "scope": "선크림·마스크·세트 및 현재 검색 등록과 동일한 품목",
+          "reason": "이번 신규 조사 범위 제외 또는 중복"
+        }
+      ],
+      "unconfirmed": [],
+      "nextAction": "검색 등록은 PR #940으로 main 병합 완료. 운영 반영은 다음 허용 구간의 검증된 배포에서 확인. 다음 조사 브랜드는 에센시엘."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-14T05:46:09.432Z",
+    "checkedAt": "2026-12-14T07:18:25.770Z",
     "latestPendingProductionGate": {
-      "eligibleMainCommit": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
-      "mainWorkflowRunId": 49221071298,
+      "eligibleMainCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+      "mainWorkflowRunId": 49233778414,
       "mainWorkflowStatus": "in_progress",
       "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-      "reason": "current_slot_already_requested_and_minimum_interval_not_reached"
+      "reason": "minimum_six_hour_interval_not_reached"
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -68555,7 +68876,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
     "aliasCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
-    "aliasCheckedAt": "2026-12-14T05:46:09.432Z",
+    "aliasCheckedAt": "2026-12-14T07:18:25.770Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -68582,7 +68903,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+    "latestUnpublishedMain": "90e65328408ad6e39fcad34e6d3d48130057b380",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -69293,10 +69614,10 @@
     },
     "currentRoundProductionSearchVerified": [],
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "current_slot_already_requested_and_minimum_interval_not_reached",
+    "pendingReason": "minimum_six_hour_interval_not_reached",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
-    "mainWorkflowRunId": 49203812755,
+    "mainWorkflowRunId": 49233778414,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
@@ -69517,39 +69838,49 @@
       "productionCatalogDisplayedCount": 8571
     },
     "searchRegistrationPending": {
-      "pr": 936,
-      "head": "bda1d9704b7531e32394058805cc4a34b72b4167",
-      "status": "open_ci_pending",
+      "pr": 940,
+      "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+      "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+      "status": "merged_main_ci_in_progress_awaiting_production",
       "lookupIds": [
-        "listed:0a551963262c6df77ecd3607",
-        "listed:d071aa3d42790c0a8ef2ec47"
+        "listed:c2321f3b5f653bf195ece323",
+        "listed:3d6f9379e434f159511c3ba4",
+        "listed:e03fca2a2d826906c0cb13c6",
+        "listed:85f22d6cadb8465072595e5e",
+        "listed:bdde0ca8b62a478d2fb6b035",
+        "listed:b5ab2a5b5deeee21a5850751",
+        "listed:cf5183bf58a2c12f06c4cf49",
+        "listed:8f1aa8fd9afb359e110af0f4",
+        "listed:c67a4994bb372fcc4c343056",
+        "listed:837eaf85df68dc93c9c8d839"
       ],
       "workflowRuns": [
         {
-          "id": 49221544800,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
+          "id": 49229832161,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 49221544841,
+          "id": 49229832212,
           "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49221544793,
+          "id": 49229832118,
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49221544832,
-          "name": "Qualification evidence dry run",
+          "id": 49229832217,
+          "name": "Product and app regression checks",
           "status": "completed",
           "conclusion": "success"
         }
-      ]
+      ],
+      "mainWorkflowRunId": 49233778414
     },
     "mainWorkflowConclusion": null,
     "classificationRecheck": {
@@ -69837,89 +70168,185 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-14T05:46:09.432Z",
+    "checkedAt": "2026-12-14T07:18:25.770Z",
     "checkedBrands": [
-      "에뛰드"
+      "에르쯔틴"
     ],
     "recheckedBrands": [],
     "newCandidates": [
-      "listed:0a551963262c6df77ecd3607",
-      "listed:d071aa3d42790c0a8ef2ec47"
+      "listed:c2321f3b5f653bf195ece323",
+      "listed:3d6f9379e434f159511c3ba4",
+      "listed:e03fca2a2d826906c0cb13c6",
+      "listed:85f22d6cadb8465072595e5e",
+      "listed:bdde0ca8b62a478d2fb6b035",
+      "listed:b5ab2a5b5deeee21a5850751",
+      "listed:cf5183bf58a2c12f06c4cf49",
+      "listed:8f1aa8fd9afb359e110af0f4",
+      "listed:c67a4994bb372fcc4c343056",
+      "listed:837eaf85df68dc93c9c8d839"
     ],
-    "newCandidateProductLines": 2,
+    "newCandidateProductLines": 10,
     "sameProductOptionHints": [],
     "mainSearchRegistered": [
-      "listed:99dd34cfc822068d61b70c76",
-      "listed:55770b9f588719d7b007c43c",
-      "listed:425ca529a94da85d9e041017",
-      "listed:64db7e39f7c7dc29d580c148",
-      "listed:3e640c48f15592c5000c8480",
-      "listed:42d7c355da5301ca7383e95c",
-      "listed:59a7a1adccda59f1647041c5",
-      "listed:12ebeec38b07631ccda8debf"
+      "listed:0a551963262c6df77ecd3607",
+      "listed:d071aa3d42790c0a8ef2ec47",
+      "listed:c2321f3b5f653bf195ece323",
+      "listed:3d6f9379e434f159511c3ba4",
+      "listed:e03fca2a2d826906c0cb13c6",
+      "listed:85f22d6cadb8465072595e5e",
+      "listed:bdde0ca8b62a478d2fb6b035",
+      "listed:b5ab2a5b5deeee21a5850751",
+      "listed:cf5183bf58a2c12f06c4cf49",
+      "listed:8f1aa8fd9afb359e110af0f4",
+      "listed:c67a4994bb372fcc4c343056",
+      "listed:837eaf85df68dc93c9c8d839"
     ],
     "productionSearchVerified": [],
-    "nextBrandKey": "에르쯔틴",
+    "nextBrandKey": "에센시엘",
     "blockedSources": [],
     "unconfirmedSources": [],
     "cumulativeProgress": {
-      "checked": 296,
+      "checked": 297,
       "queue": 475,
-      "percent": 62.3,
-      "fullyCovered": 17
+      "percent": 62.5,
+      "fullyCovered": 18
     },
-    "latestObservedMain": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
+    "latestObservedMain": "90e65328408ad6e39fcad34e6d3d48130057b380",
     "searchPrs": [
-      {
-        "pr": 934,
-        "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
-        "mergeCommit": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
-        "workflowRuns": [
-          49214836513,
-          49214836517,
-          49214836529,
-          49214836598
-        ],
-        "status": "merged_awaiting_main_ci",
-        "lookupIds": [
-          "listed:99dd34cfc822068d61b70c76",
-          "listed:55770b9f588719d7b007c43c",
-          "listed:425ca529a94da85d9e041017",
-          "listed:64db7e39f7c7dc29d580c148",
-          "listed:3e640c48f15592c5000c8480",
-          "listed:42d7c355da5301ca7383e95c",
-          "listed:59a7a1adccda59f1647041c5",
-          "listed:12ebeec38b07631ccda8debf"
-        ]
-      },
       {
         "pr": 936,
         "head": "bda1d9704b7531e32394058805cc4a34b72b4167",
-        "workflowRuns": [
-          49221544800,
-          49221544841,
-          49221544793,
-          49221544832
-        ],
-        "status": "open_ci_pending",
+        "mergeCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
+        "status": "merged_awaiting_production",
         "lookupIds": [
           "listed:0a551963262c6df77ecd3607",
           "listed:d071aa3d42790c0a8ef2ec47"
         ]
+      },
+      {
+        "pr": 940,
+        "head": "dffcf5d9b06bd404efce0fb1bc979a589675fd54",
+        "mergeCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+        "workflowRuns": [
+          49229832161,
+          49229832212,
+          49229832118,
+          49229832217
+        ],
+        "status": "merged_awaiting_main_ci",
+        "lookupIds": [
+          "listed:c2321f3b5f653bf195ece323",
+          "listed:3d6f9379e434f159511c3ba4",
+          "listed:e03fca2a2d826906c0cb13c6",
+          "listed:85f22d6cadb8465072595e5e",
+          "listed:bdde0ca8b62a478d2fb6b035",
+          "listed:b5ab2a5b5deeee21a5850751",
+          "listed:cf5183bf58a2c12f06c4cf49",
+          "listed:8f1aa8fd9afb359e110af0f4",
+          "listed:c67a4994bb372fcc4c343056",
+          "listed:837eaf85df68dc93c9c8d839"
+        ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-14T05:46:09.432Z",
-      "reason": "current_slot_already_requested_and_minimum_interval_not_reached",
+      "checkedAt": "2026-12-14T07:18:25.770Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "latestRequestAt": "2026-12-14T01:41:37.781Z",
       "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-      "latestMain": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
-      "postMergeMainRunId": 49221071298,
+      "latestMain": "90e65328408ad6e39fcad34e6d3d48130057b380",
+      "postMergeMainRunId": 49233778414,
       "postMergeMainRunStatus": "in_progress",
       "requestCreated": false,
       "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
       "aliasVerified": true,
+      "aliasCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
       "productionSearchVerifiedThisRun": 0
+    },
+    "previousBatchSummary": {
+      "checkedAt": "2026-12-14T05:46:09.432Z",
+      "checkedBrands": [
+        "에뛰드"
+      ],
+      "recheckedBrands": [],
+      "newCandidates": [
+        "listed:0a551963262c6df77ecd3607",
+        "listed:d071aa3d42790c0a8ef2ec47"
+      ],
+      "newCandidateProductLines": 2,
+      "sameProductOptionHints": [],
+      "mainSearchRegistered": [
+        "listed:99dd34cfc822068d61b70c76",
+        "listed:55770b9f588719d7b007c43c",
+        "listed:425ca529a94da85d9e041017",
+        "listed:64db7e39f7c7dc29d580c148",
+        "listed:3e640c48f15592c5000c8480",
+        "listed:42d7c355da5301ca7383e95c",
+        "listed:59a7a1adccda59f1647041c5",
+        "listed:12ebeec38b07631ccda8debf"
+      ],
+      "productionSearchVerified": [],
+      "nextBrandKey": "에르쯔틴",
+      "blockedSources": [],
+      "unconfirmedSources": [],
+      "cumulativeProgress": {
+        "checked": 296,
+        "queue": 475,
+        "percent": 62.3,
+        "fullyCovered": 17
+      },
+      "latestObservedMain": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
+      "searchPrs": [
+        {
+          "pr": 934,
+          "head": "39df32cb5c1f169958a48a032e5202b99c3e1b35",
+          "mergeCommit": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
+          "workflowRuns": [
+            49214836513,
+            49214836517,
+            49214836529,
+            49214836598
+          ],
+          "status": "merged_awaiting_main_ci",
+          "lookupIds": [
+            "listed:99dd34cfc822068d61b70c76",
+            "listed:55770b9f588719d7b007c43c",
+            "listed:425ca529a94da85d9e041017",
+            "listed:64db7e39f7c7dc29d580c148",
+            "listed:3e640c48f15592c5000c8480",
+            "listed:42d7c355da5301ca7383e95c",
+            "listed:59a7a1adccda59f1647041c5",
+            "listed:12ebeec38b07631ccda8debf"
+          ]
+        },
+        {
+          "pr": 936,
+          "head": "bda1d9704b7531e32394058805cc4a34b72b4167",
+          "workflowRuns": [
+            49221544800,
+            49221544841,
+            49221544793,
+            49221544832
+          ],
+          "status": "open_ci_pending",
+          "lookupIds": [
+            "listed:0a551963262c6df77ecd3607",
+            "listed:d071aa3d42790c0a8ef2ec47"
+          ]
+        }
+      ],
+      "publication": {
+        "checkedAt": "2026-12-14T05:46:09.432Z",
+        "reason": "current_slot_already_requested_and_minimum_interval_not_reached",
+        "latestRequestAt": "2026-12-14T01:41:37.781Z",
+        "nextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
+        "latestMain": "4f6c1534cb9983266145b1c1e9eeb679907f70a0",
+        "postMergeMainRunId": 49221071298,
+        "postMergeMainRunStatus": "in_progress",
+        "requestCreated": false,
+        "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+        "aliasVerified": true,
+        "productionSearchVerifiedThisRun": 0
+      }
     }
   },
   "formulaReviewHandoffs": [
