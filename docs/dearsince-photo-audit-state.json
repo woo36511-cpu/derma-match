@@ -16904,5 +16904,109 @@
       ]
     },
     "notes": "VT three products and Neogen two products were viewed again through normal linked gallery before locating earlier ledger records; exact images already documented, not counted as new evidence. No fresh hashes or access authorization. Confirmed explicit prior-consent terms: VT Articles 11/13 and Neogen Article 20(1)(5). Only Graymelin alternate reference is newly documented, not a publication approval. No new main write, deployment, catalog IDs, or recommendation changes."
+  },
+  "photoPublicationVerification20261214_12": {
+    "checkedAt": "2026-12-14 KST 12:20 cycle",
+    "mainShaObserved": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+    "collection": {
+      "runId": 49199259341,
+      "event": "workflow_dispatch",
+      "latestScheduledRun": 49189466570,
+      "collect": "success",
+      "persist": "success",
+      "persistCommit": "89c5b6bdf6e8f167ffdf28b2cfe55ebe34cb1017",
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "newCandidates": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "effectiveRows": 8628,
+      "missingImageReference": 4021,
+      "missingWithoutRegisteredSource": 3530,
+      "sourceGapBrands": 423,
+      "sourceDiscoveryPlanRows": 10,
+      "checkpointIds": 3503,
+      "checkpointCurrentIds": 3452,
+      "candidates": 379,
+      "technicalHolds": 142,
+      "existingPhotoAuditOnly": 2982,
+      "pythonTests": 89,
+      "appTests": 24,
+      "chromiumSmoke": true,
+      "publicationCandidateCount": 422,
+      "approvalCount": 84,
+      "readyCount": 1,
+      "readyIds": [
+        "listed:81f111ceade50856e48f053c"
+      ]
+    },
+    "pilot": {
+      "total": 16,
+      "existingVisualReferences": 14,
+      "remainingTechnicalCases": 2,
+      "existingApprovalCount": 7,
+      "notes": "Prior pilot evidence reused; no new identity or hash asserted."
+    },
+    "duplicateExcluded": {
+      "bellflower": [
+        "listed:6ee9ce825d65b656530fa6",
+        "listed:c8b0b4d616a50acd767f55",
+        "listed:aff11229bf1c9588151b51"
+      ],
+      "harnay": [
+        "listed:2cca70e0931cbf39554f8106"
+      ],
+      "logicallyskin": [
+        "listed:ba4f8a54bb821b1c3a0a917d"
+      ],
+      "notes": "The four rendered official images exactly match earlier policy/ledger records by filename; five product references already recorded. Bellflower official SKU 96/114/268 and Harnay 14 visibly match prior evidence; explicit reuse restrictions remain. No new candidates or hash counts. Prior Bellflower Glowpick approvals for 114/268 preserved. Some reference checks repeated before finding prior policy evidence; not counted."
+    },
+    "unverifiedVisualAttempts": [
+      {
+        "id": "listed:801e06da72b0dafe6989e059",
+        "reason": "Official detail reader unavailable; existing candidate retained; no binary or broken-image conclusion",
+        "nextAction": "Use already reviewed source or different permitted source; do not repeat unchanged inaccessible route"
+      },
+      {
+        "id": "listed:d3783b2a1f0dbb64f3d65124",
+        "reason": "Official detail reader unavailable; existing candidate retained; no binary or broken-image conclusion",
+        "nextAction": "Use already reviewed source or different permitted source; do not repeat unchanged inaccessible route"
+      },
+      {
+        "id": "listed:c609b4bc638cf37078424dce",
+        "reason": "Official detail reader unavailable; existing candidate retained; no binary or broken-image conclusion",
+        "nextAction": "Use already reviewed source or different permitted source; do not repeat unchanged inaccessible route"
+      },
+      {
+        "id": "listed:c06a726ad9ceb70161247d29",
+        "reason": "Official detail reader unavailable; existing candidate retained; no binary or broken-image conclusion",
+        "nextAction": "Use already reviewed source or different permitted source; do not repeat unchanged inaccessible route"
+      }
+    ],
+    "diagnostic": {
+      "missingBrand": 489,
+      "topGaps": {
+        "디오디너리": 45,
+        "닥터지": 43,
+        "이니스프리": 39,
+        "라로슈포제": 37
+      },
+      "reason": "source_discovery_plan requires an explicit SKU URL on a registry-matching host; only 10 of 3530 missing-source rows qualify for offline route plan. Most rows require exact product source lookup, not merely retries. Brand-unidentified rows must be researched without changing catalog IDs. Existing collector code unchanged."
+    },
+    "production": {
+      "mainMapCount": 536,
+      "actualSearchAndRecommendationBrowserVerified": false,
+      "reason": "Public app web reader inaccessible; local curl DNS failed. Prior READY source map count 536 retained as prior observation, not new live UI confirmation."
+    },
+    "pr": {
+      "470": "open",
+      "529": "merged",
+      "890": "merged"
+    },
+    "newTechnicalApprovals": 0,
+    "newDistinctImageCandidates": 0,
+    "notes": "No main writes, deployment, schedule, IDs or recommendation changes. Prior source/rights restrictions remain."
   }
 }
