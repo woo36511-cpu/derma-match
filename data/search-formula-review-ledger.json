@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:50:01.738Z",
-  "catalogCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+  "updatedAt": "2026-12-14T06:51:30Z",
+  "catalogCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
   "previousVerifiedFormulaRecords": 398,
-  "lastCheckedLookupId": "listed:1d3c23a38861c3767aa97fa2",
+  "lastCheckedLookupId": "listed:d46ef7a644b5daeba85056c9",
   "nextLookupIds": [
-    "listed:e01d85994a14a6006c5b7496",
-    "listed:bd9f7ed77d92959182ad41e3",
-    "listed:d46ef7a644b5daeba85056c9"
+    "listed:e29d00addafadadedcbfcde1",
+    "listed:007484994c7226d4d52a1fb0",
+    "listed:850e1d999d78729c82980fdc"
   ],
   "deferredLookupIds": [
     {
@@ -34276,156 +34276,334 @@
       "prHead": "66edb9840977595dbea0e382b78f9db0b44d28f2",
       "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
       "mergeCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1"
+    },
+    {
+      "id": "listed:e01d85994a14a6006c5b7496",
+      "name": "아로마티카 바이탈라이징 로즈마리 탄력 앰플",
+      "brand": "아로마티카",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "2148",
+      "listingUrl": "https://aromatica.co/product/detail.html?product_no=2148",
+      "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2148",
+      "evidenceUrl": "https://aromatica.co/product/detail.html?product_no=2148",
+      "checkedAt": "2026-12-14T06:51:30Z",
+      "market": "KR",
+      "version": "아로마티카 공식 국내몰 상품번호 2148, 30ml, 대한민국 제조 현행 상품정보고시",
+      "ingredients": [
+        "정제수",
+        "메틸프로판다이올",
+        "글리세린",
+        "프로판다이올",
+        "판테놀",
+        "1,2-헥산다이올",
+        "부틸렌글라이콜",
+        "나이아신아마이드",
+        "아이리쉬모스추출물",
+        "자일리톨",
+        "사탕수수추출물",
+        "로즈마리잎오일(600ppm)",
+        "하이드롤라이즈드식물성단백질",
+        "로즈마리추출물(300ppm)",
+        "소듐하이알루로네이트",
+        "카카오추출물",
+        "병풀잎추출물",
+        "베타인",
+        "폴리글리세릴-10라우레이트",
+        "스쿠알란",
+        "하이드로제네이티드레시틴",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "알지닌",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "알란토인",
+        "다이메틸아이소소바이드",
+        "에틸헥실글리세린",
+        "말토덱스트린",
+        "폴리쿼터늄-51",
+        "소듐폴리아크릴레이트",
+        "마데카소사이드",
+        "아데노신",
+        "글루코실루틴",
+        "팔미토일트라이펩타이드-5",
+        "글리세릴아크릴레이트/아크릴릭애씨드코폴리머",
+        "세라마이드엔피",
+        "하이드록시피나콜론레티노에이트",
+        "소듐파이테이트",
+        "덱스트린",
+        "아시아티코사이드",
+        "베타-글루칸",
+        "사이아노코발아민",
+        "소듐스테아로일글루타메이트",
+        "토코페롤",
+        "리모넨"
+      ],
+      "ingredientCount": 45,
+      "status": "verified_official_domestic_identity_and_full_disclosure",
+      "publication": "pr_open_ci_pending",
+      "evidenceUrls": [
+        "https://aromatica.co/product/detail.html?product_no=2148"
+      ],
+      "observations": [
+        "국내 공식몰 상품정보고시에서 상품명·용량·제조국·제조/책임판매 주체와 전체 전성분 순서를 직접 대조. 표시용 별표는 제거하고 성분 순서는 보존."
+      ],
+      "pr": 941,
+      "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
+      "nextAction": "최신 head의 전체 CI·읽기 전용 전성분 게시 재현 성공 후 게시 워크플로 가드를 확인하고 병합. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계."
+    },
+    {
+      "id": "listed:bd9f7ed77d92959182ad41e3",
+      "name": "아로마티카 글로우 비타 파우더 워시 오렌지&네롤리",
+      "brand": "아로마티카",
+      "category": "cleanser",
+      "volume": "60g",
+      "sourceProductId": "2371",
+      "listingUrl": "https://aromatica.co/product/detail.html?product_no=2371",
+      "sourceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+      "evidenceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+      "checkedAt": "2026-12-14T06:51:30Z",
+      "market": "KR",
+      "version": "아로마티카 공식 국내몰 상품번호 2371, 60g, 대한민국 제조 현행 상품정보고시",
+      "ingredients": [
+        "옥수수전분",
+        "소듐코코일이세티오네이트",
+        "소듐라우로일글루타메이트",
+        "다이글리세린",
+        "실리카",
+        "귤껍질가루",
+        "알란토인",
+        "말토덱스트린",
+        "덱스트린",
+        "레몬껍질가루",
+        "파파인",
+        "비터오렌지꽃오일",
+        "오렌지껍질오일",
+        "3-O-에틸아스코빅애씨드",
+        "치자추출물",
+        "카프릴로일살리실릭애씨드",
+        "시트릭애씨드",
+        "글루코노락톤",
+        "살리실릭애씨드",
+        "아스코빅애씨드"
+      ],
+      "ingredientCount": 20,
+      "status": "verified_official_domestic_identity_and_full_disclosure",
+      "publication": "pr_open_ci_pending",
+      "evidenceUrls": [
+        "https://aromatica.co/product/detail.html?product_no=2371",
+        "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371"
+      ],
+      "observations": [
+        "국내 공식몰 상품정보고시에서 상품명·용량·제조국·제조/책임판매 주체와 전체 전성분 순서를 직접 대조. 표시용 별표는 제거하고 성분 순서는 보존."
+      ],
+      "pr": 941,
+      "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
+      "nextAction": "최신 head의 전체 CI·읽기 전용 전성분 게시 재현 성공 후 게시 워크플로 가드를 확인하고 병합. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계."
+    },
+    {
+      "id": "listed:d46ef7a644b5daeba85056c9",
+      "name": "아로마티카 바이탈라이징 로즈마리 3X 에센스",
+      "brand": "아로마티카",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "2801",
+      "listingUrl": "https://aromatica.co/product/detail.html?product_no=2801",
+      "sourceUrl": "https://aromatica.co/product/detail.html?product_no=2801",
+      "evidenceUrl": "https://aromatica.co/product/detail.html?product_no=2801",
+      "checkedAt": "2026-12-14T06:51:30Z",
+      "market": "KR",
+      "version": "아로마티카 공식 국내몰 상품번호 2801, 100ml, 대한민국 제조 현행 상품정보고시",
+      "ingredients": [
+        "바실러스/로즈마리잎/콩발효추출여과물(681,037ppm)",
+        "1,2-헥산다이올",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "나이아신아마이드",
+        "로즈마리잎추출물(17,000ppm)",
+        "에틸헥실글리세린",
+        "아데노신"
+      ],
+      "ingredientCount": 8,
+      "status": "verified_official_domestic_identity_and_full_disclosure",
+      "publication": "pr_open_ci_pending",
+      "evidenceUrls": [
+        "https://aromatica.co/product/detail.html?product_no=2801"
+      ],
+      "observations": [
+        "국내 공식몰 상품정보고시에서 상품명·용량·제조국·제조/책임판매 주체와 전체 전성분 순서를 직접 대조. 표시용 별표는 제거하고 성분 순서는 보존."
+      ],
+      "pr": 941,
+      "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
+      "nextAction": "최신 head의 전체 CI·읽기 전용 전성분 게시 재현 성공 후 게시 워크플로 가드를 확인하고 병합. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계."
     }
   ],
   "counts": {
-    "searchEligible": 8622,
+    "searchEligible": 8624,
     "verifiedInMain": 486,
-    "pendingInMain": 8136,
-    "verifiedLedgerOnly": 13
+    "pendingInMain": 8138,
+    "verifiedLedgerOnly": 16
   },
-  "catalogCountCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+  "catalogCountCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
   "lastBatch": {
-    "checkedAt": "2026-12-14T05:50:01.738Z",
-    "catalogCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+    "checkedAt": "2026-12-14T06:51:30Z",
+    "catalogCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
     "lookupIds": [
-      "listed:ecb51e4ffc26504c64fb0b8d",
-      "listed:1d3c23a38861c3767aa97fa2"
-    ],
-    "newlyVerifiedSourceIds": [],
-    "reusedExistingVerifiedEvidence": [],
-    "newHolds": [],
-    "reconciledPreviousVerifiedIds": [
-      "listed:ecb51e4ffc26504c64fb0b8d",
-      "listed:1d3c23a38861c3767aa97fa2"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:ecb51e4ffc26504c64fb0b8d",
-      "listed:1d3c23a38861c3767aa97fa2"
-    ],
-    "counts": {
-      "newlyVerifiedSources": 0,
-      "reused": 0,
-      "newHolds": 0,
-      "reconciledPreviousVerified": 2,
-      "newlyMerged": 2,
-      "pendingInMain": 8136
-    },
-    "validation": {
-      "formulaPr": 933,
-      "formulaHead": "66edb9840977595dbea0e382b78f9db0b44d28f2",
-      "ciStatus": "pr_all_required_checks_success_main_push_in_progress",
-      "workflowRuns": [
-        {
-          "id": 49214250002,
-          "name": "Basic care approval contract review",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214249974,
-          "name": "Serial Bioderma evidence verification",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214249963,
-          "name": "Qualification evidence dry run",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214250043,
-          "name": "Serial evidence three batches verification",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214249953,
-          "name": "Serial Manyo evidence verification",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214250047,
-          "name": "Qualification approval proposal",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214249983,
-          "name": "Formula publication replay (read only)",
-          "conclusion": "success"
-        },
-        {
-          "id": 49214249985,
-          "name": "Product and app regression checks",
-          "conclusion": "success"
-        }
-      ],
-      "mainPushRunId": 49222056290,
-      "mainPushStatus": "in_progress",
-      "latestMainCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
-      "latestMainCompatibility": "four intervening main files were independent of the four formula PR files",
-      "mergeGuard": {
-        "checkedAt": "2026-12-14T05:48:03.209Z",
-        "result": "five_statuses_checked_no_active_publication_run"
-      },
-      "mergeCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
-      "previousFailedReplays": [
-        {
-          "runId": 49207168934,
-          "head": "e056934593ee1383309dd5f21085c2d82b8f5e5e",
-          "cause": "검색 ID가 reviewed listed formula source bridge에 없어 읽기 전용 게시 재현이 missing_listing으로 안전 보류함.",
-          "resolution": "두 국내 공식 상품번호·용량·공식 URL을 listedFormulaSources에 추가해 검색 ID와 전성분 신원을 연결.",
-          "fixCommit": "aed7ab88402289f34827be8ea050bc88a461a419"
-        },
-        {
-          "runId": 49207434544,
-          "head": "aed7ab88402289f34827be8ea050bc88a461a419",
-          "cause": "검수 전성분의 sourceUrl이 기존 검색 listingUrl을 사용해 브리지의 검토된 officialUrl과 달랐음.",
-          "resolution": "sourceUrl을 동일 국내 상품정보고시가 있는 검토된 공식 URL로 맞추고 listingUrl은 검색 카탈로그에 그대로 보존.",
-          "fixCommit": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7"
-        }
-      ]
-    },
-    "productionDeploymentRequested": false,
-    "mergeStatus": "merged_main_awaiting_main_ci",
-    "nextLookupIds": [
       "listed:e01d85994a14a6006c5b7496",
       "listed:bd9f7ed77d92959182ad41e3",
       "listed:d46ef7a644b5daeba85056c9"
     ],
+    "newlyVerifiedSourceIds": [
+      "listed:e01d85994a14a6006c5b7496",
+      "listed:bd9f7ed77d92959182ad41e3",
+      "listed:d46ef7a644b5daeba85056c9"
+    ],
+    "reusedExistingVerifiedEvidence": [],
+    "newHolds": [],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 3,
+      "reused": 0,
+      "newHolds": 0,
+      "newlyMerged": 0,
+      "pendingInMain": 8138
+    },
+    "validation": {
+      "formulaPr": 941,
+      "formulaHead": "8d51992315ce469bff45ae313c458031d8e47719",
+      "ciStatus": "in_progress",
+      "mergeable": true,
+      "workflowRuns": [
+        {
+          "id": 49230279659,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49230279534,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49230279583,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49230279646,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49230279615,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "latestMainCommit": "0bc64dba0117508892f1fb78f9bb593c8b3b9343",
+      "latestMainCompatibility": "branch_based_on_current_main",
+      "mergeGuard": {
+        "checkedAt": null,
+        "result": "not_checked_ci_pending"
+      },
+      "previousFormulaMainRun": {
+        "commit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+        "runId": 49222056290,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    },
+    "mergeStatus": "pr_941_open_ci_pending",
+    "productionDeploymentRequested": false,
+    "nextLookupIds": [
+      "listed:e29d00addafadadedcbfcde1",
+      "listed:007484994c7226d4d52a1fb0",
+      "listed:850e1d999d78729c82980fdc"
+    ],
     "previousBatchSummary": {
-      "checkedAt": "2026-12-14T03:52:00Z",
-      "catalogCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+      "checkedAt": "2026-12-14T05:50:01.738Z",
+      "catalogCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
       "lookupIds": [
-        "listed:07822f866ecd9eefaba8dfb6",
         "listed:ecb51e4ffc26504c64fb0b8d",
         "listed:1d3c23a38861c3767aa97fa2"
       ],
-      "newlyVerifiedSourceIds": [
-        "listed:ecb51e4ffc26504c64fb0b8d",
-        "listed:1d3c23a38861c3767aa97fa2"
-      ],
+      "newlyVerifiedSourceIds": [],
       "reusedExistingVerifiedEvidence": [],
-      "newHolds": [
-        "listed:07822f866ecd9eefaba8dfb6"
+      "newHolds": [],
+      "reconciledPreviousVerifiedIds": [
+        "listed:ecb51e4ffc26504c64fb0b8d",
+        "listed:1d3c23a38861c3767aa97fa2"
       ],
-      "newlyMergedFormulaIds": [],
+      "newlyMergedFormulaIds": [
+        "listed:ecb51e4ffc26504c64fb0b8d",
+        "listed:1d3c23a38861c3767aa97fa2"
+      ],
       "counts": {
-        "newlyVerifiedSources": 2,
+        "newlyVerifiedSources": 0,
         "reused": 0,
-        "newHolds": 1,
-        "newlyMerged": 0,
-        "pendingInMain": 8130
+        "newHolds": 0,
+        "reconciledPreviousVerified": 2,
+        "newlyMerged": 2,
+        "pendingInMain": 8136
       },
       "validation": {
         "formulaPr": 933,
-        "formulaHead": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7",
-        "ciStatus": "in_progress_after_self_recovery",
-        "regressionRunId": 49207772543,
-        "readOnlyReplayRunId": 49207772598,
-        "latestMainCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
-        "latestMainCompatibility": "branch_based_on_latest_main",
+        "formulaHead": "66edb9840977595dbea0e382b78f9db0b44d28f2",
+        "ciStatus": "pr_all_required_checks_success_main_push_in_progress",
+        "workflowRuns": [
+          {
+            "id": 49214250002,
+            "name": "Basic care approval contract review",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214249974,
+            "name": "Serial Bioderma evidence verification",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214249963,
+            "name": "Qualification evidence dry run",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214250043,
+            "name": "Serial evidence three batches verification",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214249953,
+            "name": "Serial Manyo evidence verification",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214250047,
+            "name": "Qualification approval proposal",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214249983,
+            "name": "Formula publication replay (read only)",
+            "conclusion": "success"
+          },
+          {
+            "id": 49214249985,
+            "name": "Product and app regression checks",
+            "conclusion": "success"
+          }
+        ],
+        "mainPushRunId": 49222056290,
+        "mainPushStatus": "in_progress",
+        "latestMainCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
+        "latestMainCompatibility": "four intervening main files were independent of the four formula PR files",
         "mergeGuard": {
-          "checkedAt": null,
-          "result": "not_checked_ci_pending"
+          "checkedAt": "2026-12-14T05:48:03.209Z",
+          "result": "five_statuses_checked_no_active_publication_run"
         },
+        "mergeCommit": "4a93edcf5ee836dd3494384c507a7e51b57354c1",
         "previousFailedReplays": [
           {
             "runId": 49207168934,
@@ -34444,176 +34622,237 @@
         ]
       },
       "productionDeploymentRequested": false,
-      "mergeStatus": "pr_933_open_ci_rerun_after_identity_source_fixes",
+      "mergeStatus": "merged_main_awaiting_main_ci",
       "nextLookupIds": [
         "listed:e01d85994a14a6006c5b7496",
         "listed:bd9f7ed77d92959182ad41e3",
         "listed:d46ef7a644b5daeba85056c9"
       ],
       "previousBatchSummary": {
-        "checkedAt": "2026-12-14T03:20:17.944Z",
-        "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+        "checkedAt": "2026-12-14T03:52:00Z",
+        "catalogCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
         "lookupIds": [
-          "listed:93d32d80495cd89cb04f4005",
-          "listed:a0d1cc5c980a352c5af5c344",
-          "listed:770acc5977d3969eab1f6e7c",
-          "listed:0af2e3444eb77e1d84bbb561",
-          "listed:92244015fb963d7d7e9675d5",
-          "listed:3c4af0020adc10f5f2747b7f"
-        ],
-        "newlyVerifiedSourceIds": [],
-        "reusedExistingVerifiedEvidence": [
-          "listed:93d32d80495cd89cb04f4005",
-          "listed:a0d1cc5c980a352c5af5c344",
-          "listed:770acc5977d3969eab1f6e7c"
-        ],
-        "newHolds": [
-          "listed:0af2e3444eb77e1d84bbb561",
-          "listed:92244015fb963d7d7e9675d5",
-          "listed:3c4af0020adc10f5f2747b7f"
-        ],
-        "newlyMergedFormulaIds": [
-          "listed:93d32d80495cd89cb04f4005",
-          "listed:a0d1cc5c980a352c5af5c344",
-          "listed:770acc5977d3969eab1f6e7c"
-        ],
-        "reconciledPreviousMergeIds": [
-          "listed:8b53a9afe99832d483f4ee81"
-        ],
-        "counts": {
-          "newlyVerifiedSources": 0,
-          "reused": 3,
-          "newHolds": 3,
-          "newlyMerged": 3,
-          "reconciledPreviousMerges": 1,
-          "pendingInMain": 8130
-        },
-        "validation": {
-          "formulaPr": 931,
-          "formulaHead": "262d916c1e807ef2a8b043eb319bf5d142f42730",
-          "regressionRunId": 49204323852,
-          "readOnlyReplayRunId": 49204323965,
-          "ciStatus": "completed_success",
-          "preservation": {
-            "baselineCatalogCountCommit": "a3c4997c7fe72274037335dfe64ce4ba6a9e5111",
-            "previousVerifiedKeysRemoved": 0,
-            "previousVerifiedValuesChanged": 0,
-            "activeRecordsAdded": [
-              "listed:8a92b46bb55b59f2c23d294a",
-              "listed:1e9f01b0972f4cf067a6ed92",
-              "listed:c7034f3455453b335618a64f",
-              "listed:8b53a9afe99832d483f4ee81"
-            ],
-            "searchLookupIdsAdded": [
-              "listed:5d122e92346a236fab52a5c8",
-              "listed:fe3c4282fb74f76d43fd8e1e",
-              "listed:f51b50ed3846a69bda1700c3",
-              "listed:18e2d5cff1ae8263d3e76715",
-              "listed:f9603e0c724cc8983724d466",
-              "listed:5294e2135958d7079e68e497",
-              "listed:1d1a1463d9853189e463582b",
-              "listed:7cf04d632749714a88cb163f",
-              "listed:63d09d02fd27d15aa478faa1",
-              "listed:9ddf9257c44a7550234bea25",
-              "listed:1fe9713d31b659c9bec6e07d",
-              "listed:fcf47ac6fcaa30d329d67752",
-              "listed:fb336cca6f42d3329ccfd094",
-              "listed:2b812a9271d0be6e291a7908"
-            ]
-          },
-          "mergeGuard": {
-            "checkedAt": "2026-12-14T03:37:42.440Z",
-            "result": "five_statuses_checked_no_active_publication_run"
-          },
-          "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
-          "existingVerifiedFormulasPreserved": 410
-        },
-        "mergeStatus": "merged_main",
-        "productionDeploymentRequested": false,
-        "nextLookupIds": [
           "listed:07822f866ecd9eefaba8dfb6",
           "listed:ecb51e4ffc26504c64fb0b8d",
           "listed:1d3c23a38861c3767aa97fa2"
         ],
-        "previousBatchSummary": {
-          "checkedAt": "2026-12-14T01:54:00Z",
-          "catalogCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
-          "lookupIds": [
-            "listed:8b53a9afe99832d483f4ee81",
-            "listed:364d4e1ad9606e5679b09863",
-            "listed:67207bae3c7f4e5886ceb4a8"
-          ],
-          "newlyVerifiedSourceIds": [
-            "listed:8b53a9afe99832d483f4ee81"
-          ],
-          "reusedExistingVerifiedEvidence": [],
-          "newHolds": [
-            "listed:364d4e1ad9606e5679b09863",
-            "listed:67207bae3c7f4e5886ceb4a8"
-          ],
-          "newlyMergedFormulaIds": [],
-          "counts": {
-            "newlyVerifiedSources": 1,
-            "reused": 0,
-            "newHolds": 2,
-            "newlyMerged": 0
+        "newlyVerifiedSourceIds": [
+          "listed:ecb51e4ffc26504c64fb0b8d",
+          "listed:1d3c23a38861c3767aa97fa2"
+        ],
+        "reusedExistingVerifiedEvidence": [],
+        "newHolds": [
+          "listed:07822f866ecd9eefaba8dfb6"
+        ],
+        "newlyMergedFormulaIds": [],
+        "counts": {
+          "newlyVerifiedSources": 2,
+          "reused": 0,
+          "newHolds": 1,
+          "newlyMerged": 0,
+          "pendingInMain": 8130
+        },
+        "validation": {
+          "formulaPr": 933,
+          "formulaHead": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7",
+          "ciStatus": "in_progress_after_self_recovery",
+          "regressionRunId": 49207772543,
+          "readOnlyReplayRunId": 49207772598,
+          "latestMainCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+          "latestMainCompatibility": "branch_based_on_latest_main",
+          "mergeGuard": {
+            "checkedAt": null,
+            "result": "not_checked_ci_pending"
           },
-          "validation": {
-            "formulaPr": 928,
-            "formulaHead": "d2d6780b377e288b17b47780b2c1e48fdf0a1ed2",
-            "ciStatus": "in_progress",
-            "readOnlyReplayRunId": 49194836174,
-            "regressionRunId": 49194836180,
-            "mergeGuard": {
-              "checkedAt": null,
-              "result": "not_checked_ci_pending"
+          "previousFailedReplays": [
+            {
+              "runId": 49207168934,
+              "head": "e056934593ee1383309dd5f21085c2d82b8f5e5e",
+              "cause": "검색 ID가 reviewed listed formula source bridge에 없어 읽기 전용 게시 재현이 missing_listing으로 안전 보류함.",
+              "resolution": "두 국내 공식 상품번호·용량·공식 URL을 listedFormulaSources에 추가해 검색 ID와 전성분 신원을 연결.",
+              "fixCommit": "aed7ab88402289f34827be8ea050bc88a461a419"
             },
-            "latestMainCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
-            "latestMainCompatibility": "mergeable_true",
-            "previousFailedReplay": {
-              "runId": 49194555822,
-              "head": "51d0c68d17780f403865be9f45aba75ee58c5f2b",
-              "cause": "공식 전성분 근거 URL을 공식 상품 URL 필드에 넣어 기존 검색 상품의 identity URL이 변경된 것으로 판정됨.",
-              "resolution": "검색 상품의 안정적인 officialUrl은 기존 abib.com 상품 URL로 복원하고, 전성분 원문 pages.abib.com URL은 evidenceUrl로 분리함.",
-              "fixCommit": "d2d6780b377e288b17b47780b2c1e48fdf0a1ed2",
-              "status": "self_recovered_ci_rerun"
+            {
+              "runId": 49207434544,
+              "head": "aed7ab88402289f34827be8ea050bc88a461a419",
+              "cause": "검수 전성분의 sourceUrl이 기존 검색 listingUrl을 사용해 브리지의 검토된 officialUrl과 달랐음.",
+              "resolution": "sourceUrl을 동일 국내 상품정보고시가 있는 검토된 공식 URL로 맞추고 listingUrl은 검색 카탈로그에 그대로 보존.",
+              "fixCommit": "f471a8264fa360ad6dbac7117f5a95d8797fc6d7"
             }
-          },
-          "productionDeploymentRequested": false,
-          "mergeStatus": "pr_928_open_ci_rerun_after_identity_url_fix",
-          "nextLookupIds": [
+          ]
+        },
+        "productionDeploymentRequested": false,
+        "mergeStatus": "pr_933_open_ci_rerun_after_identity_source_fixes",
+        "nextLookupIds": [
+          "listed:e01d85994a14a6006c5b7496",
+          "listed:bd9f7ed77d92959182ad41e3",
+          "listed:d46ef7a644b5daeba85056c9"
+        ],
+        "previousBatchSummary": {
+          "checkedAt": "2026-12-14T03:20:17.944Z",
+          "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+          "lookupIds": [
+            "listed:93d32d80495cd89cb04f4005",
+            "listed:a0d1cc5c980a352c5af5c344",
+            "listed:770acc5977d3969eab1f6e7c",
+            "listed:0af2e3444eb77e1d84bbb561",
+            "listed:92244015fb963d7d7e9675d5",
+            "listed:3c4af0020adc10f5f2747b7f"
+          ],
+          "newlyVerifiedSourceIds": [],
+          "reusedExistingVerifiedEvidence": [
             "listed:93d32d80495cd89cb04f4005",
             "listed:a0d1cc5c980a352c5af5c344",
             "listed:770acc5977d3969eab1f6e7c"
           ],
-          "previousBatchSummary": {
-            "checkedAt": "2026-12-14T01:21:17.652Z",
-            "lookupIds": [
-              "listed:8a92b46bb55b59f2c23d294a",
-              "listed:1e9f01b0972f4cf067a6ed92",
-              "listed:c7034f3455453b335618a64f"
-            ],
-            "counts": {
-              "newlyVerifiedSources": 3,
-              "reused": 0,
-              "newHolds": 0,
-              "newlyMerged": 3
+          "newHolds": [
+            "listed:0af2e3444eb77e1d84bbb561",
+            "listed:92244015fb963d7d7e9675d5",
+            "listed:3c4af0020adc10f5f2747b7f"
+          ],
+          "newlyMergedFormulaIds": [
+            "listed:93d32d80495cd89cb04f4005",
+            "listed:a0d1cc5c980a352c5af5c344",
+            "listed:770acc5977d3969eab1f6e7c"
+          ],
+          "reconciledPreviousMergeIds": [
+            "listed:8b53a9afe99832d483f4ee81"
+          ],
+          "counts": {
+            "newlyVerifiedSources": 0,
+            "reused": 3,
+            "newHolds": 3,
+            "newlyMerged": 3,
+            "reconciledPreviousMerges": 1,
+            "pendingInMain": 8130
+          },
+          "validation": {
+            "formulaPr": 931,
+            "formulaHead": "262d916c1e807ef2a8b043eb319bf5d142f42730",
+            "regressionRunId": 49204323852,
+            "readOnlyReplayRunId": 49204323965,
+            "ciStatus": "completed_success",
+            "preservation": {
+              "baselineCatalogCountCommit": "a3c4997c7fe72274037335dfe64ce4ba6a9e5111",
+              "previousVerifiedKeysRemoved": 0,
+              "previousVerifiedValuesChanged": 0,
+              "activeRecordsAdded": [
+                "listed:8a92b46bb55b59f2c23d294a",
+                "listed:1e9f01b0972f4cf067a6ed92",
+                "listed:c7034f3455453b335618a64f",
+                "listed:8b53a9afe99832d483f4ee81"
+              ],
+              "searchLookupIdsAdded": [
+                "listed:5d122e92346a236fab52a5c8",
+                "listed:fe3c4282fb74f76d43fd8e1e",
+                "listed:f51b50ed3846a69bda1700c3",
+                "listed:18e2d5cff1ae8263d3e76715",
+                "listed:f9603e0c724cc8983724d466",
+                "listed:5294e2135958d7079e68e497",
+                "listed:1d1a1463d9853189e463582b",
+                "listed:7cf04d632749714a88cb163f",
+                "listed:63d09d02fd27d15aa478faa1",
+                "listed:9ddf9257c44a7550234bea25",
+                "listed:1fe9713d31b659c9bec6e07d",
+                "listed:fcf47ac6fcaa30d329d67752",
+                "listed:fb336cca6f42d3329ccfd094",
+                "listed:2b812a9271d0be6e291a7908"
+              ]
             },
-            "mergeStatus": "merged_main",
-            "mergeCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
-            "mergedAt": "2026-12-14T01:49:45Z"
-          }
-        },
-        "recheckedAnuaLookupIds": [
-          "listed:55e8b3b279679f46efbb9d05",
-          "listed:3174070f424efd63040c1b09"
-        ],
-        "reusedArocellOfficialImages": [
-          "listed:93d32d80495cd89cb04f4005",
-          "listed:a0d1cc5c980a352c5af5c344",
-          "listed:770acc5977d3969eab1f6e7c"
-        ],
-        "catalogCountBasis": "previous_runtime_count_plus_observed_data_delta"
+            "mergeGuard": {
+              "checkedAt": "2026-12-14T03:37:42.440Z",
+              "result": "five_statuses_checked_no_active_publication_run"
+            },
+            "mergeCommit": "e8271579d70b3aadb54c2cee35926028fada29c2",
+            "existingVerifiedFormulasPreserved": 410
+          },
+          "mergeStatus": "merged_main",
+          "productionDeploymentRequested": false,
+          "nextLookupIds": [
+            "listed:07822f866ecd9eefaba8dfb6",
+            "listed:ecb51e4ffc26504c64fb0b8d",
+            "listed:1d3c23a38861c3767aa97fa2"
+          ],
+          "previousBatchSummary": {
+            "checkedAt": "2026-12-14T01:54:00Z",
+            "catalogCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
+            "lookupIds": [
+              "listed:8b53a9afe99832d483f4ee81",
+              "listed:364d4e1ad9606e5679b09863",
+              "listed:67207bae3c7f4e5886ceb4a8"
+            ],
+            "newlyVerifiedSourceIds": [
+              "listed:8b53a9afe99832d483f4ee81"
+            ],
+            "reusedExistingVerifiedEvidence": [],
+            "newHolds": [
+              "listed:364d4e1ad9606e5679b09863",
+              "listed:67207bae3c7f4e5886ceb4a8"
+            ],
+            "newlyMergedFormulaIds": [],
+            "counts": {
+              "newlyVerifiedSources": 1,
+              "reused": 0,
+              "newHolds": 2,
+              "newlyMerged": 0
+            },
+            "validation": {
+              "formulaPr": 928,
+              "formulaHead": "d2d6780b377e288b17b47780b2c1e48fdf0a1ed2",
+              "ciStatus": "in_progress",
+              "readOnlyReplayRunId": 49194836174,
+              "regressionRunId": 49194836180,
+              "mergeGuard": {
+                "checkedAt": null,
+                "result": "not_checked_ci_pending"
+              },
+              "latestMainCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
+              "latestMainCompatibility": "mergeable_true",
+              "previousFailedReplay": {
+                "runId": 49194555822,
+                "head": "51d0c68d17780f403865be9f45aba75ee58c5f2b",
+                "cause": "공식 전성분 근거 URL을 공식 상품 URL 필드에 넣어 기존 검색 상품의 identity URL이 변경된 것으로 판정됨.",
+                "resolution": "검색 상품의 안정적인 officialUrl은 기존 abib.com 상품 URL로 복원하고, 전성분 원문 pages.abib.com URL은 evidenceUrl로 분리함.",
+                "fixCommit": "d2d6780b377e288b17b47780b2c1e48fdf0a1ed2",
+                "status": "self_recovered_ci_rerun"
+              }
+            },
+            "productionDeploymentRequested": false,
+            "mergeStatus": "pr_928_open_ci_rerun_after_identity_url_fix",
+            "nextLookupIds": [
+              "listed:93d32d80495cd89cb04f4005",
+              "listed:a0d1cc5c980a352c5af5c344",
+              "listed:770acc5977d3969eab1f6e7c"
+            ],
+            "previousBatchSummary": {
+              "checkedAt": "2026-12-14T01:21:17.652Z",
+              "lookupIds": [
+                "listed:8a92b46bb55b59f2c23d294a",
+                "listed:1e9f01b0972f4cf067a6ed92",
+                "listed:c7034f3455453b335618a64f"
+              ],
+              "counts": {
+                "newlyVerifiedSources": 3,
+                "reused": 0,
+                "newHolds": 0,
+                "newlyMerged": 3
+              },
+              "mergeStatus": "merged_main",
+              "mergeCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
+              "mergedAt": "2026-12-14T01:49:45Z"
+            }
+          },
+          "recheckedAnuaLookupIds": [
+            "listed:55e8b3b279679f46efbb9d05",
+            "listed:3174070f424efd63040c1b09"
+          ],
+          "reusedArocellOfficialImages": [
+            "listed:93d32d80495cd89cb04f4005",
+            "listed:a0d1cc5c980a352c5af5c344",
+            "listed:770acc5977d3969eab1f6e7c"
+          ],
+          "catalogCountBasis": "previous_runtime_count_plus_observed_data_delta"
+        }
       }
     }
   },
@@ -40939,6 +41178,18 @@
       ],
       "status": "main_ci_in_progress",
       "mainWorkflowRunId": 49222056290
+    },
+    "latestFormulaPr": {
+      "pr": 941,
+      "head": "8d51992315ce469bff45ae313c458031d8e47719",
+      "lookupIds": [
+        "listed:e01d85994a14a6006c5b7496",
+        "listed:bd9f7ed77d92959182ad41e3",
+        "listed:d46ef7a644b5daeba85056c9"
+      ],
+      "status": "open_ci_pending",
+      "mergeable": true,
+      "checkedAt": "2026-12-14T06:51:30Z"
     }
   },
   "latestObservedProduction": {
