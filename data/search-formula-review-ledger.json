@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T07:11:08.160Z",
+  "updatedAt": "2026-12-14T07:42:57.593Z",
   "catalogCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:d46ef7a644b5daeba85056c9",
@@ -34339,7 +34339,7 @@
       ],
       "ingredientCount": 45,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "merged_main_awaiting_main_ci",
+      "publication": "merged_main_ci_success",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?product_no=2148"
       ],
@@ -34349,7 +34349,9 @@
       "pr": 941,
       "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
       "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
-      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e"
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
+      "mainPushRunId": 49232858388,
+      "mainPushConclusion": "success"
     },
     {
       "id": "listed:bd9f7ed77d92959182ad41e3",
@@ -34388,7 +34390,7 @@
       ],
       "ingredientCount": 20,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "merged_main_awaiting_main_ci",
+      "publication": "merged_main_ci_success",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?product_no=2371",
         "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371"
@@ -34399,7 +34401,9 @@
       "pr": 941,
       "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
       "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
-      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e"
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
+      "mainPushRunId": 49232858388,
+      "mainPushConclusion": "success"
     },
     {
       "id": "listed:d46ef7a644b5daeba85056c9",
@@ -34426,7 +34430,7 @@
       ],
       "ingredientCount": 8,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "merged_main_awaiting_main_ci",
+      "publication": "merged_main_ci_success",
       "evidenceUrls": [
         "https://aromatica.co/product/detail.html?product_no=2801"
       ],
@@ -34436,7 +34440,9 @@
       "pr": 941,
       "prHead": "8d51992315ce469bff45ae313c458031d8e47719",
       "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계. 검색·전성분 운영 반영 후 실제 화면 확인은 해당 작업에서 수행.",
-      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e"
+      "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
+      "mainPushRunId": 49232858388,
+      "mainPushConclusion": "success"
     }
   ],
   "counts": {
@@ -34476,7 +34482,7 @@
     "validation": {
       "formulaPr": 941,
       "formulaHead": "8d51992315ce469bff45ae313c458031d8e47719",
-      "ciStatus": "pr_all_required_checks_success_main_push_in_progress",
+      "ciStatus": "pr_all_required_checks_and_main_push_success",
       "workflowRuns": [
         {
           "id": 49230279659,
@@ -34542,9 +34548,10 @@
       },
       "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
       "mainPushRunId": 49232858388,
-      "mainPushStatus": "in_progress"
+      "mainPushStatus": "completed",
+      "mainPushConclusion": "success"
     },
-    "mergeStatus": "merged_main_awaiting_main_ci",
+    "mergeStatus": "merged_main_ci_success",
     "productionDeploymentRequested": false,
     "nextLookupIds": [
       "listed:e29d00addafadadedcbfcde1",
@@ -34882,7 +34889,8 @@
           "catalogCountBasis": "previous_runtime_count_plus_observed_data_delta"
         }
       }
-    }
+    },
+    "mainCiReconciledAt": "2026-12-14T07:42:57.593Z"
   },
   "mergeCommit": "27e60cf3da4462e74d8b885f5213077c0634b31e",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계. 이번 회차 전체 집계는 이전 총계에 기본·공식 확장 불변 및 판매처 검색 ID·활성 전성분 변화량을 더해 갱신. 제품군별 표는 기존 합계 불일치로 재집계 대기.",
