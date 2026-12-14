@@ -11,7 +11,7 @@ const secure=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!u.usernam
 const recent=(v,now,days)=>typeof v==='string'&&Number.isFinite(Date.parse(v))&&Date.parse(v)<=now&&now-Date.parse(v)<=days*day;
 const keysOnly=(x,keys)=>x&&typeof x==='object'&&!Array.isArray(x)&&Object.keys(x).every(k=>keys.includes(k));
 const rowKeys=['lookupId','formulaHash','name','category','volume','market','sourceId','skinType','metric','positive','negative','neutral','distinctRespondents','windowStart','windowEnd','checkedAt','formulaProofUrl','formulaVersionVerified','sampleMethodUrl','deduplicated','incentivizedExcluded','selfReportedSkinType','positiveAndNegativeIncluded','aggregateOnly'];
-const sourceKeys=['id','permissionProofUrl','methodologyUrl','permissionReviewed','commercialAnalysisAllowed','permissionExpiresAt','checkedAt','approvedForAggregateResearch'];
+const sourceKeys=['id','permissionProofUrl','methodologyUrl','permissionReviewed','commercialAnalysisAllowed','permissionExpiresAt','checkedAt','approvedForAggregateResearch','noncommercialResearchAllowed'];
 const int=x=>Number.isSafeInteger(x)&&x>=0;
 // Wilson interval is only descriptive sampling uncertainty; selection bias remains.
 function interval(k,n){
@@ -19,6 +19,8 @@ function interval(k,n){
  return [Math.max(0,c-m),Math.min(1,c+m)].map(x=>Math.round(x*1000)/1000);
 }
 export function auditReviewCohorts({formulas={},results=[],manifest={},now=Date.now()}={}){
+ const purpose=manifest.purpose??'commercial_research';
+ if(!['commercial_research','noncommercial_internal_research'].includes(purpose))throw new Error('Unsupported review research purpose');
  const sources=Array.isArray(manifest.sources)?manifest.sources:[], rows=Array.isArray(manifest.rows)?manifest.rows:[];
  const sourceIndex=new Map(), duplicateSources=new Set();
  for(const s of sources){if(!str(s?.id))continue;if(sourceIndex.has(s.id))duplicateSources.add(s.id);sourceIndex.set(s.id,s);}
@@ -32,15 +34,15 @@ export function auditReviewCohorts({formulas={},results=[],manifest={},now=Date.
   const f=Object.hasOwn(formulas,r.lookupId)?formulas[r.lookupId]:null, result=resultIndex.get(r.lookupId);
   if(!f||!result||!categories.has(f.category)||!recent(f.checkedAt,now,90)||r.formulaHash!==fingerprint(f)||result.formulaHash!==r.formulaHash||r.name!==f.name||r.volume!==f.volume||r.category!==f.category||r.market!=='KR'||r.formulaVersionVerified!==true||!secure(r.formulaProofUrl)){reject('identity_or_formula_version_unverified');continue;}
   const s=sourceIndex.get(r.sourceId);
-  if(!keysOnly(s,sourceKeys)||duplicateSources.has(r.sourceId)||s.permissionReviewed!==true||s.commercialAnalysisAllowed!==true||s.approvedForAggregateResearch!==true||!secure(s.permissionProofUrl)||!secure(s.methodologyUrl)||!recent(s.checkedAt,now,90)||!Number.isFinite(Date.parse(s.permissionExpiresAt))||Date.parse(s.permissionExpiresAt)<=now){reject('source_permission_unverified');continue;}
+  if(!keysOnly(s,sourceKeys)||duplicateSources.has(r.sourceId)||s.permissionReviewed!==true||(purpose==='commercial_research'?s.commercialAnalysisAllowed!==true:s.commercialAnalysisAllowed!==true&&s.noncommercialResearchAllowed!==true)||s.approvedForAggregateResearch!==true||!secure(s.permissionProofUrl)||!secure(s.methodologyUrl)||!recent(s.checkedAt,now,90)||!Number.isFinite(Date.parse(s.permissionExpiresAt))||Date.parse(s.permissionExpiresAt)<=now){reject('source_permission_unverified');continue;}
   if(!types.has(r.skinType)||!metrics.has(r.metric)||(r.metric==='post_rinse_comfort'&&f.category!=='cleanser')||!secure(r.sampleMethodUrl)||r.deduplicated!==true||r.incentivizedExcluded!==true||r.selfReportedSkinType!==true||r.positiveAndNegativeIncluded!==true||r.aggregateOnly!==true){reject('cohort_method_unverified');continue;}
   if(!recent(r.checkedAt,now,90)||!recent(r.windowEnd,now,180)||!recent(r.windowStart,now,180)||Date.parse(r.windowStart)>Date.parse(r.windowEnd)||Date.parse(r.windowEnd)>Date.parse(r.checkedAt)){reject('stale_or_invalid_window');continue;}
   const n=r.distinctRespondents;
   if(!int(n)||n<20||![r.positive,r.negative,r.neutral].every(int)||r.positive+r.negative+r.neutral!==n){reject('insufficient_or_inconsistent_distinct_sample');continue;}
   if(counts.get(key(r))!==1){reject('duplicate_cohort');continue;}
-  accepted.push({lookupId:r.lookupId,formulaHash:r.formulaHash,sourceId:r.sourceId,skinType:r.skinType,metric:r.metric,n,positive:r.positive,negative:r.negative,neutral:r.neutral,positiveFraction:r.positive/n,positiveInterval:interval(r.positive,n),checkedAt:r.checkedAt,eligibilityStatus:result.status,use:'research_only',safetyProven:false});
+  accepted.push({lookupId:r.lookupId,formulaHash:r.formulaHash,sourceId:r.sourceId,skinType:r.skinType,metric:r.metric,n,positive:r.positive,negative:r.negative,neutral:r.neutral,positiveFraction:r.positive/n,positiveInterval:interval(r.positive,n),checkedAt:r.checkedAt,eligibilityStatus:result.status,use:'research_only',reuseScope:s.commercialAnalysisAllowed===true?'commercial_research':'noncommercial_internal_research_only',safetyProven:false});
  }
  const reviewable=new Set(['texture','texture_fit_unconfirmed','hydration_and_finish_fit','post_rinse_comfort_unconfirmed','collect_skinTarget','review_skinTarget','collect_texture']);
  const queue=results.filter(r=>r.status==='hold'&&r.formulaHash&&categories.has(formulas[r.lookupId]?.category)).map(r=>({lookupId:r.lookupId,category:formulas[r.lookupId].category,gaps:(r.gaps??[]).filter(g=>reviewable.has(g))})).filter(r=>r.gaps.length);
- return {policy:'review_cohort_research_v1',accepted,rejected,queue,approvalEffect:'none',rankingEffect:'none',limitations:'Self-reported selected samples, not clinical evidence; no cross-source pooling, no safety/functional proof or official skin target.'};
+ return {policy:'review_cohort_research_v1',purpose,accepted,rejected,queue,approvalEffect:'none',rankingEffect:'none',limitations:'Self-reported selected samples, not clinical evidence; no cross-source pooling, no safety/functional proof or official skin target.'};
 }
