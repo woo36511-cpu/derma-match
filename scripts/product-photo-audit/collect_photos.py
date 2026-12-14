@@ -544,6 +544,27 @@ def allowed_image(url,cfg):
         return any(path.startswith(prefix) for prefix in scoped[h])
     return True
 
+def secure_official_image_url(image, html, page, cfg):
+    # Some official pages expose an HTTP JSON-LD URL alongside an explicit
+    # HTTPS representative image. Select only a live, same-file HTTPS link;
+    # never rewrite the scheme of an unverified URL or follow a blocked redirect.
+    old=urlsplit(image)
+    if old.scheme!='http' or old.username or old.password or old.port not in (None,80):
+        return image
+    if host(image)!=host(page) or host(page) not in cfg.get('page_hosts',[]):
+        return image
+    parser=Parser(); parser.feed(html)
+    secure=parser.meta.get('og:image:secure_url','')
+    options=[secure,parser.meta.get('og:image','')]+sorted(parser.images)
+    for raw in options:
+        if not raw: continue
+        new=urljoin(page,raw); dest=urlsplit(new)
+        if host(new)!=host(image) or dest.path!=old.path or dest.query!=old.query:
+            continue
+        if allowed_image(new,cfg) and not BAD.search(new):
+            return new
+    return image
+
 def collect(p,policy,fetch,seen_urls,seen_hashes):
     comparison=photo_offer_product(p)
     if comparison is None: raise Hold('bundle_or_variant')
@@ -573,8 +594,12 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
         img=gallery[4]
         method='official_gallery_volume_pending' if method.endswith('volume_pending') else 'official_gallery_review'
     if retailer and encoded_url(img) not in {encoded_url(u) for u in cfg['image_urls']}: raise Hold('retailer_image_url_not_approved')
+    if not retailer and not allowed_image(img,cfg):
+        img=secure_official_image_url(img,html.decode('utf-8','replace'),final,cfg)
     if BAD.search(img): raise Hold('image_host_or_placeholder',{'placeholderHint':True})
-    if not allowed_image(img,cfg): raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':urlsplit(img).path,'sourcePageKey':list(page_key(final))})
+    if not allowed_image(img,cfg):
+        parsed=urlsplit(img)
+        raise Hold('image_host_or_placeholder',{'observedImageHost':host(img),'observedImagePath':parsed.path,'observedImageScheme':parsed.scheme,'observedImagePort':parsed.port,'observedImageHasCredentials':bool(parsed.username or parsed.password),'sourcePageKey':list(page_key(final))})
     if img in seen_urls: raise Hold('duplicate_image_review')
     data,ctype,img_final=fetch.get(img,cdns,MAX_IMG)
     if BAD.search(img_final): raise Hold('placeholder_redirect')
@@ -599,7 +624,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=14  # Review bounded offer labels on effective rows; never auto-approve.
+MATCHER_REVISION=15  # Prefer explicitly published secure same-file metadata; never auto-approve.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -639,7 +664,15 @@ def can_revisit(v,policy=None):
         and not cfg.get('collectionAccessDenied') and bool(source)
         and allowed(source,set(cfg.get('page_hosts',[])))
         and (exact_registered_sku(identity,source) or source in (identity.get('officialUrl'),identity.get('listingUrl'))))
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry or catalog_offer_retry) and v.get('attempts',0)<5
+    # Revisit the unresolved Matrixyl image once to distinguish scheme errors
+    # from real access restrictions. The other two Derma Factory IDs already
+    # have direct review evidence, so do not repeat their binary collection.
+    secure_metadata_retry=(v.get('reason')=='image_host_or_placeholder' and v.get('matcherRevision',1)<15
+        and identity.get('id')=='listed:22640810b282f82d13a54082' and identity.get('brand')=='더마팩토리'
+        and d.get('observedImageHost')=='dermafactory.net' and d.get('observedImagePath')=='/cdn/shop/files/1000x1000__15.jpg'
+        and not cfg.get('collectionAccessDenied') and not v.get('reuseProhibited') and not v.get('takedownRequested')
+        and source=='https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml')
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry or catalog_offer_retry or secure_metadata_retry) and v.get('attempts',0)<5
 
 def collection_attempt_scope(p, previous, policy):
     """Reset a spent budget only for a confirmed correction or a separately

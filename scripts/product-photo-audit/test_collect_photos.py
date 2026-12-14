@@ -7,6 +7,30 @@ I='https://rataplan.co.kr/product.jpg'
 def html(name='미나리 진정 세럼 50ml',image=I, url=U):
     return '<script type="application/ld+json">'+json.dumps({'@type':'Product','name':name,'image':image,'url':url},ensure_ascii=False)+'</script>'
 class Tests(unittest.TestCase):
+    def test_secure_official_image_requires_live_same_file_https_evidence(self):
+        page='https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml'
+        insecure='http://dermafactory.net/cdn/shop/files/1000x1000__15.jpg?v=1'
+        secure=insecure.replace('http:','https:',1)
+        cfg={'page_hosts':['dermafactory.net']}
+        tag=lambda u: '<meta property="og:image:secure_url" content="'+u+'">'
+        self.assertEqual(secure_official_image_url(insecure,tag(secure),page,cfg),secure)
+        self.assertEqual(secure_official_image_url(insecure,'<img src="'+secure+'">',page,cfg),secure)
+        for alternative in (secure.replace('dermafactory.net','other.example'),secure.replace('__15','__16'),secure.replace('v=1','v=2'),insecure):
+            self.assertEqual(secure_official_image_url(insecure,tag(alternative),page,cfg),insecure)
+        self.assertEqual(secure_official_image_url(insecure,'',page,cfg),insecure)
+        self.assertEqual(secure_official_image_url(insecure,tag(secure),page,{'page_hosts':[]}),insecure)
+
+    def test_secure_metadata_retry_only_for_unresolved_exact_identity(self):
+        pid='listed:22640810b282f82d13a54082'
+        page='https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml'
+        identity={'id':pid,'brand':'더마팩토리','name':'더마팩토리 매트릭실 멀티 링클 세럼, 30ml, 1개','volume':None}
+        cfg={'page_hosts':['dermafactory.net'],'product_urls':{pid:page}}
+        policy={'더마팩토리':cfg}
+        row={'status':'hold','reason':'image_host_or_placeholder','attempts':1,'matcherRevision':14,'identity':identity,'diagnostic':{'observedImageHost':'dermafactory.net','observedImagePath':'/cdn/shop/files/1000x1000__15.jpg'}}
+        self.assertTrue(can_revisit(row,policy))
+        for changes in ({'matcherRevision':15},{'attempts':5},{'reason':'robots_disallowed'},{'reason':'http_403'},{'takedownRequested':True},{'reuseProhibited':True},{'identity':{**identity,'id':'listed:b3a9a9b81b1eed085f9af69b'}}):
+            self.assertFalse(can_revisit({**row,**changes},policy))
+
     def test_spent_retry_budget_reopens_only_for_verified_correction_or_distinct_route(self):
         p={**P,'listingUrl':U}
         policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
