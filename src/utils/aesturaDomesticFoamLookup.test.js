@@ -4,7 +4,7 @@ import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from './currentRout
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
 
 test('finds the Aestura 200g cleansing foam without changing its use or review status', () => {
-  const id = 'listed:fce4b0e294b05ade4dad4b1c4';
+  const id = 'listed:fce4b0e294b05ade4dad4b1c';
   const name = '에스트라 아토베리어365 클렌징폼';
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({
