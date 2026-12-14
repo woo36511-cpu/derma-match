@@ -4,8 +4,8 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 import { readOfficialFormula } from "../services/officialCosmetics";
 
 test.each([
-  ["listed:ff772394b48326f412c396de0", "serum", "83", undefined],
-  ["listed:9c0206d2226002549ec42933e", "moisturizer", "66", "80g"],
+  ["listed:ff772394b48326f412c396de", "serum", "83", undefined],
+  ["listed:9c0206d2226002549ec42933", "moisturizer", "66", "80g"],
 ])("keeps ATRUE listing %s searchable without changing recommendation eligibility", (id, category, sku, volume) => {
   const item = getRoutineLookupProduct(id);
   expect(item).toMatchObject({ id, category, listingOnly: true, formulaVerified: false });
