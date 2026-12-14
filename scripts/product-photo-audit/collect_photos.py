@@ -624,7 +624,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=15  # Prefer explicitly published secure same-file metadata; never auto-approve.
+MATCHER_REVISION=16  # Prefer explicitly published secure same-file metadata; never auto-approve.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -672,7 +672,25 @@ def can_revisit(v,policy=None):
         and d.get('observedImageHost')=='dermafactory.net' and d.get('observedImagePath')=='/cdn/shop/files/1000x1000__15.jpg'
         and not cfg.get('collectionAccessDenied') and not v.get('reuseProhibited') and not v.get('takedownRequested')
         and source=='https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml')
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry or catalog_offer_retry or secure_metadata_retry) and v.get('attempts',0)<5
+    # Keep canonical identity checks intact; only retry the separately reviewed
+    # exact base product page after a recorded variant-selector mismatch.
+    corrected=(cfg.get('reviewed_title_sources') or {}).get(identity.get('id'),{})
+    correction=corrected.get('canonicalSourceCorrection') or {}
+    previous_source=correction.get('previousPage')
+    canonical_source_retry=(v.get('status')=='hold' and v.get('reason')=='canonical_mismatch'
+        and v.get('matcherRevision',1)<16 and identity.get('brand')=='더마팩토리'
+        and identity.get('id') in ('listed:76bbcf9e17bcc4576edeab27','listed:af3f2a9972936f7d5e5a347b')
+        and not cfg.get('collectionAccessDenied') and not v.get('reuseProhibited') and not v.get('takedownRequested')
+        and bool(source and previous_source) and v.get('attemptedSource')==previous_source
+        and allowed(previous_source,{'dermafactory.net'}) and allowed(source,{'dermafactory.net'})
+        and urlsplit(previous_source).path==urlsplit(source).path
+        and bool(re.fullmatch(r'variant=\d+',urlsplit(previous_source).query))
+        and not urlsplit(source).query and not urlsplit(source).fragment
+        and d.get('requestedPageKey')==list(page_key(previous_source))
+        and d.get('canonicalHost')=='dermafactory.net'
+        and d.get('canonicalPath')==urlsplit(source).path and d.get('canonicalSku') is None
+        and reviewed_title_source_product(identity,cfg,source) is not None)
+    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry or catalog_offer_retry or secure_metadata_retry or canonical_source_retry) and v.get('attempts',0)<5
 
 def collection_attempt_scope(p, previous, policy):
     """Reset a spent budget only for a confirmed correction or a separately

@@ -7,6 +7,25 @@ I='https://rataplan.co.kr/product.jpg'
 def html(name='미나리 진정 세럼 50ml',image=I, url=U):
     return '<script type="application/ld+json">'+json.dumps({'@type':'Product','name':name,'image':image,'url':url},ensure_ascii=False)+'</script>'
 class Tests(unittest.TestCase):
+    def test_reviewed_canonical_source_correction_keeps_identity_and_access_guards(self):
+        pid='listed:76bbcf9e17bcc4576edeab27'
+        page='https://dermafactory.net/ko/products/cera-panthenol-8-intensive-cream'
+        previous=page+'?variant=46485326332069'
+        identity=checkpoint_identity({'id':pid,'brand':'더마팩토리','name':'더마팩토리 세라판테놀 8% 인텐시브 크림, 50ml, 1개','volume':None})
+        record={'identity':identity,'page':page,'officialTitle':'세라판테놀 8% 인텐시브 크림 50ml','sourceMarket':'KR','canonicalSourceCorrection':{'previousPage':previous}}
+        cfg={'page_hosts':['dermafactory.net'],'product_urls':{pid:page},'reviewed_title_sources':{pid:record}}
+        policy={'더마팩토리':cfg}
+        row={'status':'hold','reason':'canonical_mismatch','attempts':1,'matcherRevision':15,'identity':identity,'attemptedSource':previous,'diagnostic':{'requestedPageKey':list(page_key(previous)),'canonicalHost':'dermafactory.net','canonicalPath':urlsplit(page).path,'canonicalSku':None}}
+        self.assertTrue(can_revisit(row,policy))
+        for changes in ({'matcherRevision':16},{'attempts':5},{'reuseProhibited':True},{'takedownRequested':True},{'reason':'robots_disallowed'},{'reason':'http_403'},{'attemptedSource':page},{'diagnostic':{**row['diagnostic'],'canonicalPath':'/ko/products/different'}},{'identity':{**identity,'name':'다른 제품 50ml'}}):
+            self.assertFalse(can_revisit({**row,**changes},policy))
+        self.assertFalse(can_revisit(row,{'더마팩토리':{**cfg,'collectionAccessDenied':True}}))
+        self.assertFalse(can_revisit(row,{'더마팩토리':{**cfg,'reviewed_title_sources':{pid:{**record,'officialTitle':'세라판테놀 8% 인텐시브 크림 80ml'}}}}))
+        self.assertEqual(reviewed_title_source_product(identity,cfg,page)['volume'],'50ml')
+        with self.assertRaises(Hold):
+            candidate(identity,'<link rel="canonical" href="'+page+'">',previous)
+        self.assertIsNone(identity['volume'])
+
     def test_secure_official_image_requires_live_same_file_https_evidence(self):
         page='https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml'
         insecure='http://dermafactory.net/cdn/shop/files/1000x1000__15.jpg?v=1'
