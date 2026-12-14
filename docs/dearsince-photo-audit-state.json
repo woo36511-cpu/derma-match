@@ -16827,5 +16827,82 @@
     "newVisualApprovals": 0,
     "newImages": 0,
     "notes": "#529 and #890 already merged; #470 still open and mergeable=false. Existing collection schedule and six-hour publication preserved. No main or deployment changes. 3530 missing-source rows and zero fresh/retry ready indicate route acquisition is current collection bottleneck."
+  },
+  "photoPublicationVerification20261214_11": {
+    "checkedAt": "2026-12-14 KST 11:20 cycle",
+    "mainShaObserved": "92aa500d92a3ddbe1894c2a8fa9f6a6880f1def6",
+    "latestCompletedScheduledCollectionRun": 49189466570,
+    "collection": {
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "readyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceGapBrands": 423,
+      "missingWithoutRegisteredSource": 3530,
+      "sourceDiscoveryPlanRows": 10,
+      "effectiveRows": 8624,
+      "missingImageReference": 4021,
+      "checkpointIds": 3499,
+      "checkpointCurrentIds": 3448,
+      "candidates": 379,
+      "technicalHolds": 142,
+      "existingPhotoAuditOnly": 2978,
+      "reviewQueue": 421,
+      "readyCount": 1
+    },
+    "production": {
+      "deploymentId": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
+      "alias": "dearsince.vercel.app",
+      "gitSha": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+      "state": "READY",
+      "oldMappingCount": 516,
+      "newMappingCount": 536,
+      "addedCount": 20,
+      "oldChangedCount": 0,
+      "mainMapMatchesProductionSource": true,
+      "actualSearchAndRecommendationBrowserVerified": false,
+      "reason": "Public alias points to READY deployment with all 20 added mapping entries; web reader cannot open app; local DNS resolution failed. No UI display or actual image-load success asserted."
+    },
+    "records": {
+      "listed:09ed1532d83ace6cb45e23b4": {
+        "name": "그레이멜린 마데카소사이드 앰플",
+        "volume": "50ml",
+        "officialSku": "366",
+        "sourcePage": "https://www.graymelin.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%A7%91%EC%A4%91%EC%A7%84%EC%A0%95/366/",
+        "sourceType": "official_reference_only",
+        "image": "https://www.graymelin.com/web/product/big/202612/2c23599e20620cc34438f1042b1c2d6d.jpg",
+        "alternateImage": "https://www.graymelin.com/web/product/small/202611/f4a2b6da91aa7c5ad42668a02343c48c.jpg",
+        "priorCollectorImage": "https://www.graymelin.com/web/product/big/202611/8d5ec360fad8ae81c16eafec2830a3df.jpg",
+        "priorCollectorSha256": "49f0d7970b4e92d27e91e4b86b80dddc862d3474dbf38e70aaa0657365de74db",
+        "directImageReviewed": true,
+        "visualEvidence": "Linked small photo and zoom original rendered: single clear green liquid glass dropper bottle with black cap, GRAYMELIN MADECASSOSIDE AMPOULE, 50ML / 1.7FL.OZ on larger image; neutral background, no person or separate ad. Official item 366 explicitly lists 50ml. New URLs not in prior ledger; no equality with old binary asserted.",
+        "sha256": null,
+        "rightsStatus": "prior_permission_needed_for_commercial_reuse",
+        "rightsEvidence": "https://www.graymelin.com/member/agreement.html Article 22(2) restricts commercial reuse of company IP without prior consent.",
+        "publicationAllowed": false,
+        "nextAction": "Retain as visual reference only; find permitted same-product image. Do not replace prior hash or register host."
+      },
+      "listed:08e3b4de07c618df3fc63191": {
+        "name": "그레이멜린 데이 바이 데이 케어-시카 솔루션 크림",
+        "volume": "50ml",
+        "image": "https://www.graymelin.com/web/product/big/202607/8b7bb2738e10a4ad391a24433a1a53aa.jpg",
+        "status": "visual_unverified",
+        "reason": "Existing exact candidate and official page unavailable in web reader. Prior evidence remains, no new bytes or broken-image determination.",
+        "publicationAllowed": false,
+        "nextAction": "Use normal authorized page/gallery or different permitted source; do not retry same URL solely for reader failure."
+      }
+    },
+    "reusedReferenceRecords": {
+      "vt": [
+        "photoPublicationVerification20261212_02",
+        "photoReferenceResearch20261212_16",
+        "photoPublicationVerification20261211_09"
+      ],
+      "neogen": [
+        "photoPublicationVerification20261210_17"
+      ]
+    },
+    "notes": "VT three products and Neogen two products were viewed again through normal linked gallery before locating earlier ledger records; exact images already documented, not counted as new evidence. No fresh hashes or access authorization. Confirmed explicit prior-consent terms: VT Articles 11/13 and Neogen Article 20(1)(5). Only Graymelin alternate reference is newly documented, not a publication approval. No new main write, deployment, catalog IDs, or recommendation changes."
   }
 }
