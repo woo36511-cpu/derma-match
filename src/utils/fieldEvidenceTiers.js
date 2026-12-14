@@ -1,5 +1,5 @@
 // Review-only field-level evidence. This module never grants eligibility or writes approvals.
-const basicFields=new Set(["facialUse","useDirections","role","format","texture"]);
+const basicFields=new Set(["facialUse","useDirections","role","format","texture","skinTarget","routineFormat","precautions"]);
 const trialFields=new Set(["hydrationMeasurement","irritationMeasurement","cleansingMeasurement"]);
 const experienceFields=new Set(["absorption","spread","finish","tightness","irritationObserved"]);
 const nonempty=x=>typeof x==="string"&&x.trim().length>0;
@@ -8,7 +8,9 @@ const https=x=>{try{const u=new URL(x);return u.protocol==="https:"&&!u.username
 const date=x=>Date.parse(typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+"T00:00:00+09:00":x);
 const current=(x,now)=>Number.isFinite(date(x))&&date(x)<=now&&now-date(x)<=90*86400000;
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-const goodValue=(key,v,f)=>key==="facialUse"?v==="face":key==="role"?v===(f.category==="cleanser"?"cleansing":f.category==="sunscreen"?"uv_protection":"hydration"):key==="sunProtection"?!!v&&/^(?:[1-9]\d?\+?)$/.test(v.spf)&&/^\+{1,4}$/.test(v.pa):key==="texture"?["light","medium","rich"].includes(v):key==="format"?["foam","gel","milk","cream","lotion","leave_on","rinse_off","liquid","essence","serum","balm","oil","water"].includes(v):nonempty(v);
+const publicDescriptiveValue=(key,v,quote)=>key==="skinTarget"?["dry","normal","combination","oily","normal_dry","normal_combination","combination_oily"].includes(v):key==="routineFormat"?["leave_on","foam","gel"].includes(v):key==="precautions"?v==="ordinary_use_precautions"&&typeof quote==="string"&&/이상|자극|상처|붉|가려|irritation|discontinue|wound/iu.test(quote):false;
+const holisticFields=new Set(["skinTarget","routineFormat","precautions"]);
+const goodValue=(key,v,f,quote)=>holisticFields.has(key)?publicDescriptiveValue(key,v,quote):key==="facialUse"?v==="face":key==="role"?v===(f.category==="cleanser"?"cleansing":f.category==="sunscreen"?"uv_protection":"hydration"):key==="sunProtection"?!!v&&/^(?:[1-9]\d?\+?)$/.test(v.spf)&&/^\+{1,4}$/.test(v.pa):key==="texture"?["light","medium","rich"].includes(v):key==="format"?["foam","gel","milk","cream","lotion","leave_on","rinse_off","liquid","essence","serum","balm","oil","water"].includes(v):nonempty(v);
 function reviewedIdentity(link,formula,id){
  return !!link&&link.lookupId===id&&link.market==="KR"&&norm(link.name)===norm(formula.name)&&norm(link.volume)===norm(formula.volume)&&link.category===formula.category&&link.reviewed===true&&link.unresolvedConflict===false&&https(link.proofUrl)&&nonempty(link.proof)&&["official_sku_cross_reference","matched_gtin","reviewed_package_and_option"].includes(link.basis);
 }
@@ -28,18 +30,18 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
  const ok=(tier,use,link)=>({accepted:true,tier,use,link,field,value,sourceUrl,checkedAt,quote,sourceType,formulaHash:hash});
  if(sourceType==="official_domestic_product_page"){
   if(!canonical)return reject("canonical_url_mismatch");
-  if(!(basicFields.has(field)||field==="sunProtection")||!goodValue(field,value,formula))return reject("unsupported_official_claim");
+  if(!(basicFields.has(field)||field==="sunProtection")||!goodValue(field,value,formula,quote))return reject("unsupported_official_claim");
   return ok("A","descriptive_fact","canonical_record");
  }
  if(["manufacturer_domestic_guide","responsible_seller_store","verified_domestic_packaging"].includes(sourceType)){
   if(!sku||claim.directAccessVerified!==true||!https(claim.authorityProofUrl)||!nonempty(claim.authorityProof))return reject("official_source_identity_unverified");
-  if(!(basicFields.has(field)||field==="sunProtection")||!goodValue(field,value,formula))return reject("unsupported_official_claim");
+  if(!(basicFields.has(field)||field==="sunProtection")||!goodValue(field,value,formula,quote))return reject("unsupported_official_claim");
   if(field==="sunProtection"&&!declaration)return reject("formula_declaration_required");
   return ok("A","descriptive_fact",declaration?"declared_formula_match":"product_only");
  }
  if(["authorized_retailer_disclosure","retailer_product_description"].includes(sourceType)){
   if(!sku||claim.directAccessVerified!==true)return reject("retailer_identity_unverified");
-  if(!basicFields.has(field)||!goodValue(field,value,formula))return reject("unsupported_retailer_claim");
+  if(!basicFields.has(field)||!goodValue(field,value,formula,quote))return reject("unsupported_retailer_claim");
   return ok("B",declaration?"descriptive_fact":"limited_product_description",declaration?"declared_formula_match":"product_only");
  }
  if(sourceType==="same_finished_product_study"){
@@ -91,4 +93,4 @@ function auditCanonicalFields({id,formula,hash,evidence,now=Date.now()}){
  if(formula.hydrationSignal===true)claims.push({field:"hydrationRoleSignal",value:true,lookupId:id,formulaHash:hash,sourceType:"internal_verified_formula_analysis",sourceUrl:formula.sourceUrl,checkedAt:formula.checkedAt,verification:"reviewed",quote:"Existing verified formula hydration-role signal (internal inference, not measured efficacy)."});
  return {identityConflict:false,...summarizeFields(claims.map(claim=>assessEvidence({id,formula,hash,claim,now})))};
 }
-module.exports={assessEvidence,summarizeFields,compareDescriptivePreference,auditCanonicalFields};
+module.exports={assessEvidence,summarizeFields,compareDescriptivePreference,auditCanonicalFields,publicDescriptiveValue};
