@@ -1,0 +1,65 @@
+{
+  "schema": "supplemental_observation_only",
+  "checkedAt": "2026-12-14",
+  "baseSha": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+  "products": [
+    {
+      "lookupId": "lookup:aromatica:2830",
+      "name": "아로마티카 듀얼 리프트 에센스",
+      "volume": "100ml",
+      "formulaHash": "7d2776a4a8ee18ddfe3a58f8466736292ef93145b1f7d991621e6f6f0ff1a3dc",
+      "canonicalUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2830",
+      "formulaEvidenceUrl": "https://aromatica.co/product/detail.html?product_no=2830",
+      "identityStatus": "국내 검수 원장의 제품 ID/용량/처방 해시를 조사 대상으로 고정. 해외 페이지의 동일 국내 처방/농도/로트는 미확인.",
+      "sources": [
+        {
+          "url": "https://global.aromatica.co/collections/skin-care/products/dual-lift-essence-100ml",
+          "checkedAt": "2026-12-14",
+          "sourceType": "official_global_product_description",
+          "verification": "pending_domestic_identity",
+          "quotes": [
+            "Smooth gently over the entire face until absorbed.",
+            "Best for: dry skin",
+            "A two-layer essence"
+          ],
+          "observations": {
+            "facialUse": "해외 공식 설명은 얼굴 전체 도포.",
+            "useDirections": "첫 사용 시 두 층을 15–20회 흔들어 혼합하고 이후 매 사용 전 2–3회 흔든 뒤 세안 후 토너 단계에 도포하도록 안내.",
+            "texture": "2층 혼합형 에센스; light/medium/rich 등급 미확인.",
+            "skinTarget": "해외 공식 표시 건성 피부 대상. 국내 동일 처방 및 실제 피부 적합성 미확인.",
+            "functionalClaim": "탄력·밝기 관련 제조사 홍보. 국내 기능성 보고/심사 여부 및 객관적 시험 결과 미확인.",
+            "usageSlot": "해외 공식 사용 단계는 토너, 국내 검수 원장 카테고리는 serum. 단계 동일성 확인 필요."
+          },
+          "clinicalTrial": "동일 국내 완제품 시험 원문 및 정량 효과 미확인.",
+          "internalEstimate": "미산정. 적격성·저자극·수분감 점수 부여 금지."
+        }
+      ],
+      "accessFailures": [
+        {
+          "url": "https://www.aromatica.co.kr/product/detail.html?product_no=2830",
+          "checkedAt": "2026-12-14",
+          "error": "공개 웹 원문 접근 불가",
+          "retryCondition": "국내 동일 SKU의 정상 접근 가능한 공식 상세, 공식 패키지/고시 또는 책임판매업자 설명 확보 시"
+        },
+        {
+          "url": "https://aromatica.co/product/detail.html?product_no=2830",
+          "checkedAt": "2026-12-14",
+          "error": "공개 웹 원문 접근 불가",
+          "retryCondition": "국내 공식 상세가 접근 가능하거나 동일 국내 제품 공식 사용 지침 확보 시"
+        }
+      ],
+      "status": "pending_domestic_identity",
+      "approved": false,
+      "eligibleFactsAdded": 0,
+      "remaining": [
+        "국내 상품의 사용 단계, 얼굴용도, 제형 및 대상 피부",
+        "기능성 표시 및 주의사항",
+        "해외 설명과 국내 동일 처방/농도/리뉴얼 동일성",
+        "내약성/실제 보습량"
+      ],
+      "inquiryStatus": "제조사 문의 요청 자료 목록만 작성; 외부 발송 없음"
+    }
+  ],
+  "deduplication": "최신 main 원장·열린 통합 PR #945 대상 5개와 2830 관련 브랜치 검색 및 #737 기록 대조. 과거 모든 독립 배치 본문 전수 검사는 미완료.",
+  "effect": "No evaluator fact, profile, formula, shared evidence, deployment change."
+}
