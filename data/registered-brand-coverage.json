@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:46:58.328Z",
+  "updatedAt": "2026-12-14T12:48:12.031Z",
   "baseCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
   "queue": [
     {
@@ -69370,6 +69370,16 @@
           "url": "https://snature.co.kr/sitemap.xml",
           "scope": "공개 사이트맵",
           "status": "unconfirmed_browser_index"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003493",
+          "scope": "올리브영 에스네이처 공개 브랜드관",
+          "status": "partial_public_cards_only",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "note": "노출된 기획·단품 11개를 기존 검색 카탈로그와 대조. 전체상품 영역은 공개 조회에 비어 있었고 모바일은 더보기 이후의 범위가 확인되지 않음. 신규 확정 없음."
         }
       ],
       "existingLookupIds": [
@@ -69434,7 +69444,7 @@
         }
       ],
       "unconfirmed": [
-        "독립 국내 판매처의 전체 브랜드관·공개 사이트맵은 미확인. 공식 페이지 확인 범위만 완료.",
+        "독립 판매처의 전체 브랜드관·공개 사이트맵은 미확인. 올리브영 공개 노출 카드 11개만 대조.",
         "50mL 미스트는 공식몰에서 세트 구성만 확인, 90mL 젤크림은 판매처 기획 행만 확인. 독립적인 국내 단품인지는 보류.",
         "블랑쉬 오일과 호호바 오일은 대상 보습크림·로션으로 분류할 근거 미확인."
       ],
@@ -70895,7 +70905,7 @@
     "nextBrandKey": "에스테덤",
     "blockedSources": [],
     "unconfirmedSources": [
-      "에스네이처 독립 판매처 전수 및 사이트맵 미확인"
+      "에스네이처 올리브영 브랜드관 전체상품과 마지막 페이지, 공식 사이트맵 미확인"
     ],
     "cumulativeProgress": {
       "checked": 300,
@@ -70923,6 +70933,32 @@
           49289353177,
           49289353209,
           49289353295
+        ],
+        "ci": [
+          {
+            "id": 49289353362,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49289353295,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49289353177,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49289353209,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
         ]
       }
     ],
