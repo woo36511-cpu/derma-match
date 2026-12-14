@@ -84,6 +84,15 @@ const cases = [
     "sourceProductId": "580",
     "volume": "97ml",
     "listingUrl": "https://www.amicosmetic.co.kr/product/%EC%97%90%EC%84%BC%ED%97%88%EB%B8%8C-%ED%80%B5-%EC%95%A4-%EB%94%A5-%EB%B2%84%EB%B8%94-%EC%97%90%EC%84%BC%EC%8A%A4-97ml-%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%BD%9C%EB%9D%BC%EA%B2%90/580/category/101/display/1/"
+  },
+  {
+    "id": "listed:32660faf43cebfa584fdaa23",
+    "name": "에센허브 티트리 마일드 클리어 패드",
+    "category": "toner",
+    "otherCategory": "cleanser",
+    "sourceProductId": "396",
+    "volume": "160ml / 60매",
+    "listingUrl": "https://www.amicosmetic.co.kr/product/%EC%97%90%EC%84%BC%ED%97%88%EB%B8%8C-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%A7%88%EC%9D%BC%EB%93%9C-%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%8C%A8%EB%93%9C-160ml-60%EB%A7%A4/396/category/101/display/1/"
   }
 ];
 
