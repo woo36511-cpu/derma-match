@@ -1,0 +1,21 @@
+name: Public review sample research probe
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/probePublicReviewSample.py'
+      - '.github/workflows/public-review-sample-probe.yml'
+permissions:
+  contents: read
+jobs:
+  research:
+    if: github.head_ref == 'qualification/skin-type-review-cohort-pilot-20261214'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Syntax and bounded aggregate-only probe
+        run: |
+          python3 -m py_compile scripts/qualification/probePublicReviewSample.py
+          python3 scripts/qualification/probePublicReviewSample.py
