@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:21:17.652Z",
-  "catalogCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
+  "updatedAt": "2026-12-14T01:49:45Z",
+  "catalogCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:c7034f3455453b335618a64f",
   "nextLookupIds": [
@@ -33683,9 +33683,9 @@
   ],
   "counts": {
     "searchEligible": 8600,
-    "verifiedInMain": 474,
-    "pendingInMain": 8126,
-    "verifiedLedgerOnly": 17
+    "verifiedInMain": 477,
+    "pendingInMain": 8123,
+    "verifiedLedgerOnly": 14
   },
   "catalogCountCommit": "a3c4997c7fe72274037335dfe64ce4ba6a9e5111",
   "lastBatch": {
@@ -33717,11 +33717,11 @@
       "formulaHead": "cf341a02779c95702c790d2b384a904b41d8caaf",
       "supersededPr": 926,
       "supersededHead": "50b710810f3550914a4a5d532eb02e391f6f79aa",
-      "ciStatus": "in_progress",
+      "ciStatus": "success",
       "readOnlyReplayRunId": 49191045717,
       "regressionRunId": 49191045772,
       "mergeGuard": {
-        "checkedAt": null,
+        "checkedAt": "2026-12-14T01:48:00Z",
         "statuses": [
           "in_progress",
           "queued",
@@ -33730,20 +33730,23 @@
           "pending"
         ],
         "activePublicationRunId": null,
-        "result": "not_checked_ci_pending"
+        "result": "no_active_six_hour_catalog_publication",
+        "unrelatedQueuedRunsObserved": 5
       },
       "latestMainCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
       "latestMainCompatibility": "mergeable_true_reapplied_four_file_scope"
     },
     "productionDeploymentRequested": false,
-    "mergeStatus": "pr_927_open_ci_in_progress",
+    "mergeStatus": "merged_main",
     "nextLookupIds": [
       "listed:8b53a9afe99832d483f4ee81",
       "listed:364d4e1ad9606e5679b09863",
       "listed:67207bae3c7f4e5886ceb4a8"
-    ]
+    ],
+    "mergeCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
+    "mergedAt": "2026-12-14T01:49:45Z"
   },
-  "mergeCommit": "e7dc059ab18e4eda8315fbf5a3fab08d46a70c46",
+  "mergeCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
   "countMethod": "main 검색 인덱스 5개 제품군에서 검수 원장 제외 ID를 빼고 앱의 readOfficialFormula 및 내장 검수 표시로 활성 처방을 집계.",
   "outOfScopeLookupIds": [
     {
@@ -39997,7 +40000,7 @@
   },
   "pendingPublication": {
     "pr": 927,
-    "status": "open_latest_main_ci_in_progress",
+    "status": "merged_main",
     "head": "cf341a02779c95702c790d2b384a904b41d8caaf",
     "baseCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
     "verifiedLookupIds": [
@@ -40011,7 +40014,7 @@
     "readOnlyReplayRunId": 49191045717,
     "latestMainCommit": "f3d0e15da57cac1065aec2ab6dd73be53b3cba88",
     "mergeable": true,
-    "nextAction": "새 head의 전체 CI 및 읽기 전용 게시 재현 성공 뒤 병합 가드 확인. 운영 배포는 등록 브랜드 전수 대조 자동실행에 인계.",
+    "nextAction": "운영 배포와 배포 후 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
     "supersededPr": {
       "pr": 926,
       "head": "50b710810f3550914a4a5d532eb02e391f6f79aa",
@@ -40045,6 +40048,15 @@
       "nextAction": "운영 배포는 등록 브랜드 전수 대조 자동실행에 인계.",
       "mergeCommit": "a3c4997c7fe72274037335dfe64ce4ba6a9e5111",
       "mergedAt": "2026-12-13T23:47:32.608Z"
+    },
+    "mergeCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
+    "mergedAt": "2026-12-14T01:49:45Z",
+    "activePublicationRunId": null,
+    "mergeGuard": {
+      "checkedAt": "2026-12-14T01:48:00Z",
+      "activePublicationRunId": null,
+      "result": "no_active_six_hour_catalog_publication",
+      "unrelatedQueuedRunsObserved": 5
     }
   },
   "latestObservedProduction": {
