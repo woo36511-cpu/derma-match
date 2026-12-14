@@ -1,3 +1,4 @@
+import listedFormulaSources from '../data/listedFormulaSources.json';
 import { products } from '../data/products';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getRoutineLookupProduct } from './routineLookup';
@@ -144,9 +145,15 @@ test.each(cases)('publishes the verified domestic GASH formula for $name without
     brand: '가쉬',
     category: expected.category,
     volume: expected.volume,
-    sourceProductId: expected.sourceProductId,
+    listingUrl: expected.listingUrl,
     listingOnly: true,
     formulaVerified: false,
+  });
+
+  expect(listedFormulaSources[expected.id]).toMatchObject({
+    sourceProductId: expected.sourceProductId,
+    listingUrl: expected.listingUrl,
+    sourceMarket: 'KR',
   });
 
   const formula = readOfficialFormula(null, item);
