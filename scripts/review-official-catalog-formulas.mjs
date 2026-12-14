@@ -13,7 +13,7 @@ import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { extractOfficialFormula } from "../server/officialCosmetics.mjs";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
-import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
+import { normalizeOfficialOfferVolume, readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
 
 const exec = promisify(execFile);
 const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
@@ -340,11 +340,12 @@ function diagnoseFormulaFields(fields, product, identity) {
   const formulas = values(/^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u);
   if (names.size > 1 || sizes.size > 1) return unresolvedFormula("identity_fields_conflicting", "verify_exact_sku");
   const name = [...names][0], size = [...sizes][0];
+  const observedVolume=normalizeOfficialOfferVolume(size), expectedVolume=normalizeOfficialOfferVolume(product.volume);
   if ((name && identity(name) !== identity(product.name)) ||
-      (size && /^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size) && size.replace(/\s/gu, "").toLowerCase() !== product.volume?.toLowerCase()))
+      (size && observedVolume && expectedVolume && observedVolume !== expectedVolume))
     return unresolvedFormula("identity_fields_mismatch", "verify_exact_sku");
   if (formulas.size > 1) return unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations");
-  if (!name || !size || !/^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size))
+  if (!name || !size || !observedVolume)
     return unresolvedFormula("identity_fields_missing_or_unparseable", "inspect_official_identity");
   const formula = [...formulas][0];
   if (!formula || /주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(formula.replace(/\s/gu, "")))
