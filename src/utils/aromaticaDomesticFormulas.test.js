@@ -132,7 +132,7 @@ test.each(cases)('publishes the verified domestic Aromatica formula for $name wi
     name: expected.name,
     category: expected.category,
     volume: expected.volume,
-    sourceUrl: item.listingUrl,
+    sourceUrl: expected.evidenceUrl,
     evidenceUrl: expected.evidenceUrl,
     hydrationSignal: expected.hydrationSignal,
   });
