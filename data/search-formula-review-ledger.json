@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:52:53.808Z",
+  "updatedAt": "2026-12-14T18:46:28.776Z",
   "catalogCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
   "previousVerifiedFormulaRecords": 430,
   "lastCheckedLookupId": "listed:70b05d484274b6a91e8a767e",
@@ -35642,7 +35642,7 @@
       "nextAction": "등록 브랜드 전수 대조 작업에서 성인 얼굴용 기초 범위와 검색 분류를 재확인하고, 범위가 확정된 뒤 국내 현행 전체 고시를 다시 연결."
     },
     {
-      "checkedAt": "2026-12-14T17:52:53.808Z",
+      "checkedAt": "2026-12-14T18:46:28.776Z",
       "market": "KR",
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
@@ -35724,7 +35724,7 @@
       "status": "verified_official_domestic_identity_and_full_disclosure",
       "publication": "pr_961_ci_in_progress",
       "pr": 961,
-      "prHead": "d39fe53fb453f33fbcdb26c70e931d7fe49faaf2",
+      "prHead": "f4bda578147e74678c0ba2e4aa04b4cd2fc68ad7",
       "reason": "국내 공식몰 현행 기획 상품번호 6585에서 본품 75ml 신원·제조/책임판매자와 전체 전성분 순서를 직접 대조.",
       "nextAction": "PR #961 최신 head의 전체 CI와 읽기 전용 게시 재현 성공 후 게시 가드를 확인해 병합."
     },
@@ -35747,7 +35747,7 @@
       "nextAction": "동일 국내 에디션의 공식 전체 고시 또는 본품·리필 각각의 검수 완료 라벨을 확보해 처방 동일성을 확인."
     },
     {
-      "checkedAt": "2026-12-14T17:52:53.808Z",
+      "checkedAt": "2026-12-14T18:46:28.776Z",
       "market": "KR",
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
@@ -35776,7 +35776,7 @@
         "펜틸렌글라이콜",
         "에리스리톨",
         "자일리톨",
-        "어성초추출물(=약모밀추출물, 6,501ppm)",
+        "어성초추출물(약모밀추출물, 6,501ppm)",
         "효모발효여과물",
         "소듐하이알루로네이트(102.1ppm)",
         "편백오일",
@@ -35833,8 +35833,8 @@
       "status": "verified_official_domestic_identity_and_full_disclosure",
       "publication": "pr_961_ci_in_progress",
       "pr": 961,
-      "prHead": "d39fe53fb453f33fbcdb26c70e931d7fe49faaf2",
-      "reason": "국내 공식몰 현행 텔레토비 리필 기획 상품번호 5158에서 본품 75ml·리필 구성과 전체 전성분 순서를 직접 대조.",
+      "prHead": "f4bda578147e74678c0ba2e4aa04b4cd2fc68ad7",
+      "reason": "국내 공식몰 현행 텔레토비 리필 기획 상품번호 5158에서 본품 75ml·리필 구성과 전체 전성분 순서를 직접 대조. 공식 별칭 표기의 등호는 게시 스키마에 맞춰 의미 보존 정규화.",
       "nextAction": "PR #961 최신 head의 전체 CI와 읽기 전용 게시 재현 성공 후 게시 가드를 확인해 병합."
     }
   ],
@@ -35846,7 +35846,7 @@
   },
   "catalogCountCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
   "lastBatch": {
-    "checkedAt": "2026-12-14T17:52:53.808Z",
+    "checkedAt": "2026-12-14T18:46:28.776Z",
     "catalogCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
     "lookupIds": [
       "listed:93137c1f409db66332cfbae0",
@@ -35874,14 +35874,14 @@
     "validation": {
       "openFormulaPublication": {
         "pr": 961,
-        "head": "d39fe53fb453f33fbcdb26c70e931d7fe49faaf2",
+        "head": "f4bda578147e74678c0ba2e4aa04b4cd2fc68ad7",
         "lookupIds": [
           "listed:91007ce1c961607b18de17d6",
           "listed:70b05d484274b6a91e8a767e"
         ],
-        "status": "ci_in_progress_after_exact_volume_fix",
-        "regressionRunId": 49352771085,
-        "readOnlyReplayRunId": 49352771016,
+        "status": "ci_in_progress_after_ingredient_alias_normalization",
+        "regressionRunId": 49364212795,
+        "readOnlyReplayRunId": null,
         "baseCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
       },
       "mainFormulaKeysRemovedSincePreviousLedger": 0,
@@ -35905,9 +35905,23 @@
       },
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "priorFailedHeads": [
+        {
+          "head": "d39fe53fb453f33fbcdb26c70e931d7fe49faaf2",
+          "regressionRunId": 49352771085,
+          "readOnlyReplayRunId": 49352771016,
+          "cause": "텔레토비 수딩크림 공식 별칭 표기의 '=' 문자가 게시 성분 허용 문자 검사를 통과하지 못해 readOfficialFormula가 null로 닫힘.",
+          "resolution": "공식 의미와 순서를 유지해 '=약모밀추출물'을 '약모밀추출물'로 정규화하고 순서 해시 테스트를 갱신.",
+          "fixCommit": "f4bda578147e74678c0ba2e4aa04b4cd2fc68ad7"
+        }
+      ],
+      "latestMainCompatibility": {
+        "latestMain": "3efb49debad428596472e34715d115e84358ad17",
+        "status": "independent_qualification_evidence_only_pr_remains_mergeable"
+      }
     },
-    "mergeStatus": "pr_961_open_ci_in_progress_after_exact_volume_fix",
+    "mergeStatus": "pr_961_open_ci_in_progress_after_ingredient_alias_normalization",
     "productionDeploymentRequested": false,
     "nextLookupIds": [
       "listed:34c02b8700ed394b0d17c66a",
@@ -46497,14 +46511,14 @@
   "openFormulaPublications": [
     {
       "pr": 961,
-      "head": "d39fe53fb453f33fbcdb26c70e931d7fe49faaf2",
+      "head": "f4bda578147e74678c0ba2e4aa04b4cd2fc68ad7",
       "lookupIds": [
         "listed:91007ce1c961607b18de17d6",
         "listed:70b05d484274b6a91e8a767e"
       ],
-      "status": "ci_in_progress_after_exact_volume_fix",
-      "regressionRunId": 49352771085,
-      "readOnlyReplayRunId": 49352771016,
+      "status": "ci_in_progress_after_ingredient_alias_normalization",
+      "regressionRunId": 49364212795,
+      "readOnlyReplayRunId": null,
       "baseCommit": "85e6ec7152554eeeb7af09962110acc773221e7d"
     }
   ]
