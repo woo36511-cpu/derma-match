@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:54:00Z",
+  "updatedAt": "2026-12-14T01:56:00Z",
   "catalogCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:67207bae3c7f4e5886ceb4a8",
@@ -33801,19 +33801,27 @@
     },
     "validation": {
       "formulaPr": 928,
-      "formulaHead": "51d0c68d17780f403865be9f45aba75ee58c5f2b",
+      "formulaHead": "d2d6780b377e288b17b47780b2c1e48fdf0a1ed2",
       "ciStatus": "in_progress",
-      "readOnlyReplayRunId": 49194555822,
-      "regressionRunId": 49194555891,
+      "readOnlyReplayRunId": 49194836174,
+      "regressionRunId": 49194836180,
       "mergeGuard": {
         "checkedAt": null,
         "result": "not_checked_ci_pending"
       },
       "latestMainCommit": "6ddf60bfe2e2aacaac6d40c79f78a4c9eb6d5c9a",
-      "latestMainCompatibility": "mergeable_true"
+      "latestMainCompatibility": "mergeable_true",
+      "previousFailedReplay": {
+        "runId": 49194555822,
+        "head": "51d0c68d17780f403865be9f45aba75ee58c5f2b",
+        "cause": "공식 전성분 근거 URL을 공식 상품 URL 필드에 넣어 기존 검색 상품의 identity URL이 변경된 것으로 판정됨.",
+        "resolution": "검색 상품의 안정적인 officialUrl은 기존 abib.com 상품 URL로 복원하고, 전성분 원문 pages.abib.com URL은 evidenceUrl로 분리함.",
+        "fixCommit": "d2d6780b377e288b17b47780b2c1e48fdf0a1ed2",
+        "status": "self_recovered_ci_rerun"
+      }
     },
     "productionDeploymentRequested": false,
-    "mergeStatus": "pr_928_open_ci_in_progress",
+    "mergeStatus": "pr_928_open_ci_rerun_after_identity_url_fix",
     "nextLookupIds": [
       "listed:93d32d80495cd89cb04f4005",
       "listed:a0d1cc5c980a352c5af5c344",
