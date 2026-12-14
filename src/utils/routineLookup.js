@@ -100,21 +100,34 @@ const retailByPage = new Map(activeRetail.flatMap(product => {
   const page = pageIdentity(product.listingUrl);
   return page && product.volume ? [[page, product]] : [];
 }));
+const listedReadyById = new Map(listedFormulaBridge.buildListedBridge(retailLookup,
+  [...expansion.products, ...lookup.products], [...(expansion.discontinued ?? []), ...(lookup.discontinued ?? [])],
+  listedFormulaSources, getAdultFacialScopeIssue).ready.map(p => [p.id, p]));
+const reviewedRetailByOfficialId = new Map();
+for (const retail of activeRetail) {
+  const reviewed = listedReadyById.get(retail.id);
+  const officialId = reviewed?.formulaLookupId;
+  if (!officialId) continue;
+  // Multiple offers must not arbitrarily replace one another's saved ID.
+  reviewedRetailByOfficialId.set(officialId,
+    reviewedRetailByOfficialId.has(officialId) ? null : reviewed);
+}
+const usedReviewedRetailIds = new Set();
 // Keep the saved routine ID when discovery adds an official row for the same domestic SKU.
 const officialEntries = additional.map(product => {
   const page = pageIdentity(product.officialUrl);
-  const retail = retailByPage.get(page);
+  const reviewed = reviewedRetailByOfficialId.get(product.id);
+  const retail = reviewed ?? retailByPage.get(page);
   if (!retail || urlsInBase.has(page) || (product.sourceMarket && product.sourceMarket !== "KR") ||
       retail.brand !== product.brand || retail.category !== product.category ||
       (product.volume && normalize(retail.volume) !== normalize(product.volume))) return product;
   backCompatLookupIds.set(product.id, retail.id);
+  if (reviewed) usedReviewedRetailIds.add(reviewed.id);
   return { ...product, ...retail, experienceLookupId: product.id, aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
 });
-const listedReadyById = new Map(listedFormulaBridge.buildListedBridge(retailLookup,
-  [...expansion.products, ...lookup.products], [...(expansion.discontinued ?? []), ...(lookup.discontinued ?? [])],
-  listedFormulaSources, getAdultFacialScopeIssue).ready.map(p => [p.id, p]));
 const retailEntries = activeRetail.filter(product =>
-  !existingIdentities.has(identity(product)) && !existingPages.has(pageIdentity(product.listingUrl)),
+  !usedReviewedRetailIds.has(product.id) && !existingIdentities.has(identity(product)) &&
+  !existingPages.has(pageIdentity(product.listingUrl)),
 ).map(product => ({ ...(listedReadyById.get(product.id) ?? product), formulaVerified: false, listingOnly: true }));
 const entries = [...base, ...officialEntries, ...retailEntries, {
   id: "lookup:iope:37", name: "아이오페 맨 올데이 퍼펙트 올인원", brand: "아이오페",
