@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:49:29Z",
+  "updatedAt": "2026-12-14T16:51:27Z",
   "baseCommit": "85e6ec7152554eeeb7af09962110acc773221e7d",
   "queue": [
     {
@@ -69705,7 +69705,7 @@
       ],
       "candidates": [
         {
-          "id": "listed:fce4b0e294b05ade4dad4b1c4",
+          "id": "listed:fce4b0e294b05ade4dad4b1c",
           "name": "에스트라 아토베리어365 클렌징폼",
           "brand": "에스트라",
           "brandAlias": "AESTURA",
@@ -69719,9 +69719,9 @@
           "checkedAt": "2026-12-14T16:49:29Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_956_ci_pending",
+          "status": "pr_956_ci_pending_after_listed_id_fix",
           "pr": 956,
-          "prHead": "5d7a3d7d0e974c747ecbe11aa2b179ff4da6ddb8"
+          "prHead": "6e39a66898a1d488dd034d5f2be722346c1eca4a"
         }
       ],
       "excluded": [],
@@ -70439,7 +70439,7 @@
     ],
     "latestFailedProductionRequest": null,
     "lastProductionRequestCheckAt": "2026-12-14T04:49:02Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
@@ -70669,7 +70669,10 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": [],
+    "currentRoundProductionSearchVerified": [
+      "listed:b5ab2a5b5deeee21a5850751",
+      "listed:276edccff5de4a0e60509172"
+    ],
     "currentRoundFormulaResultsCounted": 0,
     "pendingReason": "minimum_six_hour_interval_not_reached_current_1615_kst_slot_unused",
     "mainExactLookupVerified": 3,
@@ -70953,22 +70956,33 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-13T20:48:58Z",
-      "commit": "ff762cb8cc77d6d3a39ff5913c80fa29391e5c19",
-      "deploymentId": "dpl_8TC59UGReTkjcTwmF2SW2sgsb3f6",
+      "verifiedAt": "2026-12-14T16:51:27Z",
+      "commit": "b501f070dd9031531e3e217bbd677bd53593b90a",
+      "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
       "domain": "dearsince.vercel.app",
+      "catalogDisplayedCount": 8668,
       "samples": [
         {
-          "id": "listed:e00dafe424f2823beb558972",
-          "name": "애즈이즈투비 pH 밸런싱 젤 클렌저",
-          "observed": "세안제·클렌징, 전성분 검수 전, 내 루틴에 담기 버튼"
+          "id": "listed:b5ab2a5b5deeee21a5850751",
+          "name": "에르쯔틴 퓨어 버블 클렌저",
+          "volume": "165ml",
+          "category": "cleanser",
+          "observed": "정확한 상품명, 세안제 분류, 루틴 담기 버튼 및 공식 판매처 링크 확인"
         },
         {
-          "id": "listed:c797807ce4eeb8fa6db157be",
-          "name": "아포테 펩타이드11 보툴리눔 멀티 리커버리 앰플",
-          "observed": "30ml 세럼, 국내 전성분 확인됨, 내 루틴에 담기 버튼"
+          "id": "listed:276edccff5de4a0e60509172",
+          "name": "에센허브 티트리 리페어 솔루션 크림",
+          "volume": "50ml",
+          "category": "moisturizer",
+          "observed": "정확한 상품명, 로션·크림 분류, 루틴 담기 버튼과 공식 판매처 링크 확인"
         }
       ],
+      "formulaDisplaySpotCheck": {
+        "name": "아로마티카 바이탈라이징 로즈마리 탄력 앰플",
+        "sourceProductId": "2148",
+        "volume": "30ml",
+        "observed": "국내 전성분 확인됨 및 내 루틴에 담기 표시"
+      },
       "allProductsVerified": false
     },
     "previousPendingProductionReconciled": [
@@ -71239,7 +71253,7 @@
     ],
     "newCandidates": [
       "listed:041164faea168777a10b9952",
-      "listed:fce4b0e294b05ade4dad4b1c4"
+      "listed:fce4b0e294b05ade4dad4b1c"
     ],
     "newCandidateProductLines": 2,
     "mainSearchRegistered": [
@@ -71248,7 +71262,10 @@
       "listed:7aebe78eb8d5f6303fc10e67",
       "listed:14b1038f16d884e3f6afacab"
     ],
-    "productionSearchVerified": [],
+    "productionSearchVerified": [
+      "listed:b5ab2a5b5deeee21a5850751",
+      "listed:276edccff5de4a0e60509172"
+    ],
     "nextBrandKey": "에스트라",
     "blockedSources": [],
     "unconfirmedSources": [
@@ -71288,15 +71305,51 @@
         "lookupIds": [
           "listed:041164faea168777a10b9952"
         ],
-        "status": "open_ci_pending"
+        "status": "open_ci_pending",
+        "ci": [
+          {
+            "id": 49339052303,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49339052431,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49339052366,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49339052309,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       },
       {
         "pr": 956,
-        "head": "5d7a3d7d0e974c747ecbe11aa2b179ff4da6ddb8",
+        "head": "6e39a66898a1d488dd034d5f2be722346c1eca4a",
         "lookupIds": [
-          "listed:fce4b0e294b05ade4dad4b1c4"
+          "listed:fce4b0e294b05ade4dad4b1c"
         ],
-        "status": "open_ci_pending"
+        "status": "open_ci_pending_after_listed_id_fix",
+        "previousFailure": {
+          "head": "5d7a3d7d0e974c747ecbe11aa2b179ff4da6ddb8",
+          "workflowRuns": [
+            49339505781,
+            49339505598
+          ],
+          "previousLookupId": "listed:fce4b0e294b05ade4dad4b1c4",
+          "correctedLookupId": "listed:fce4b0e294b05ade4dad4b1c",
+          "cause": "처음 사용한 해시 접두어가 25자. 기존 20~24자 검증이 거절하여 24자로 맞추고 데이터·테스트를 대조. main에는 등록 전."
+        }
       }
     ],
     "publication": {
@@ -71313,7 +71366,37 @@
       "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
       "aliasCommit": "b501f070dd9031531e3e217bbd677bd53593b90a",
       "aliasVerified": true,
-      "productionSearchVerifiedThisRun": 0
+      "productionSearchVerifiedThisRun": 2,
+      "uiVerification": {
+        "verifiedAt": "2026-12-14T16:51:27Z",
+        "commit": "b501f070dd9031531e3e217bbd677bd53593b90a",
+        "deploymentId": "dpl_4hAZWEFu8rNdbpYfMdUtRbGsCoqV",
+        "domain": "dearsince.vercel.app",
+        "catalogDisplayedCount": 8668,
+        "samples": [
+          {
+            "id": "listed:b5ab2a5b5deeee21a5850751",
+            "name": "에르쯔틴 퓨어 버블 클렌저",
+            "volume": "165ml",
+            "category": "cleanser",
+            "observed": "정확한 상품명, 세안제 분류, 루틴 담기 버튼 및 공식 판매처 링크 확인"
+          },
+          {
+            "id": "listed:276edccff5de4a0e60509172",
+            "name": "에센허브 티트리 리페어 솔루션 크림",
+            "volume": "50ml",
+            "category": "moisturizer",
+            "observed": "정확한 상품명, 로션·크림 분류, 루틴 담기 버튼과 공식 판매처 링크 확인"
+          }
+        ],
+        "formulaDisplaySpotCheck": {
+          "name": "아로마티카 바이탈라이징 로즈마리 탄력 앰플",
+          "sourceProductId": "2148",
+          "volume": "30ml",
+          "observed": "국내 전성분 확인됨 및 내 루틴에 담기 표시"
+        },
+        "allProductsVerified": false
+      }
     },
     "previousBatchSummary": {
       "checkedAt": "2026-12-14T16:17:36.943Z",
