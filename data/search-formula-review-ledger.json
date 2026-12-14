@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T03:23:00.397Z",
+  "updatedAt": "2026-12-14T03:28:58.666Z",
   "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:3c4af0020adc10f5f2747b7f",
@@ -40621,7 +40621,13 @@
       "mainCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
       "exactDirectListedFormulasInMain": 121,
       "experienceFrontendRule": "listed 20~24 hex",
-      "bridgeStatusCounts": null,
+      "bridgeStatusCounts": {
+        "ready": 126,
+        "official_source_needs_review": 972,
+        "exact_volume_needs_review": 3216,
+        "excluded": 15,
+        "identity_overlap_needs_review": 9
+      },
       "retailWithExplicitSheetCount": 45,
       "unverifiedTitleVolumeHints": 1880,
       "previousBridgeStatusCounts": {
@@ -40633,7 +40639,8 @@
           "excluded": 15,
           "identity_overlap_needs_review": 9
         }
-      }
+      },
+      "bridgeAuditScope": "latest main retail and archived listings, with base and official expansion identity and published adult facial scope predicate; no new crawl"
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
