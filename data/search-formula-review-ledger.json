@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T11:49:00.880Z",
-  "catalogCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
+  "updatedAt": "2026-12-14T12:02:10.841Z",
+  "catalogCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
   "previousVerifiedFormulaRecords": 398,
   "lastCheckedLookupId": "listed:b2edcaa1256d698ed2de1537",
   "nextLookupIds": [
@@ -34941,13 +34941,15 @@
       "ingredientCount": 38,
       "hydrationSignal": true,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pr_946_checks_pending_after_regression_test_fix",
+      "publication": "merged_pr_ci_and_replay_success_main_ci_pending",
       "pr": 946,
       "prHead": "3c91d278be5efd84b196a2d648b1a196d2e02753",
       "reason": "국내 공식 고시 이미지에서 제품명·용량·전체 전성분과 순서를 직접 대조.",
-      "nextAction": "최종 head의 전체 회귀·빌드·읽기 전용 게시 재현 및 main 호환성 확인.",
+      "nextAction": "main 빌드 확인 및 운영 배포 담당에 인계.",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "formulaMergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "latestMainCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0"
     },
     {
       "id": "listed:2d7143b1ba0071665b7be058",
@@ -35002,13 +35004,15 @@
       "ingredientCount": 30,
       "hydrationSignal": true,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pr_946_checks_pending_after_regression_test_fix",
+      "publication": "merged_pr_ci_and_replay_success_main_ci_pending",
       "pr": 946,
       "prHead": "3c91d278be5efd84b196a2d648b1a196d2e02753",
       "reason": "국내 공식 고시 이미지에서 제품명·용량·전체 전성분과 순서를 직접 대조.",
-      "nextAction": "최종 head의 전체 회귀·빌드·읽기 전용 게시 재현 및 main 호환성 확인.",
+      "nextAction": "main 빌드 확인 및 운영 배포 담당에 인계.",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "formulaMergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "latestMainCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0"
     },
     {
       "id": "listed:b2edcaa1256d698ed2de1537",
@@ -35060,25 +35064,27 @@
       "ingredientCount": 27,
       "hydrationSignal": true,
       "status": "verified_official_domestic_identity_and_full_disclosure",
-      "publication": "pr_946_checks_pending_after_regression_test_fix",
+      "publication": "merged_pr_ci_and_replay_success_main_ci_pending",
       "pr": 946,
       "prHead": "3c91d278be5efd84b196a2d648b1a196d2e02753",
       "reason": "국내 공식 고시 이미지에서 제품명·용량·전체 전성분과 순서를 직접 대조.",
-      "nextAction": "최종 head의 전체 회귀·빌드·읽기 전용 게시 재현 및 main 호환성 확인.",
+      "nextAction": "main 빌드 확인 및 운영 배포 담당에 인계.",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "formulaMergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "latestMainCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0"
     }
   ],
   "counts": {
     "searchEligible": 8644,
-    "verifiedInMain": 492,
-    "pendingInMain": 8152,
+    "verifiedInMain": 495,
+    "pendingInMain": 8149,
     "verifiedLedgerOnly": 14
   },
-  "catalogCountCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
+  "catalogCountCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
   "lastBatch": {
     "checkedAt": "2026-12-14T11:49:00.880Z",
-    "catalogCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
+    "catalogCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
     "lookupIds": [
       "listed:f5aa351f826ab8c820a61002",
       "listed:2d7143b1ba0071665b7be058",
@@ -35091,7 +35097,11 @@
     ],
     "reusedExistingVerifiedEvidence": [],
     "newHolds": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:f5aa351f826ab8c820a61002",
+      "listed:2d7143b1ba0071665b7be058",
+      "listed:b2edcaa1256d698ed2de1537"
+    ],
     "reconciledPreviousMergeIds": [
       "listed:8cb8513d372d97fe048a4d99"
     ],
@@ -35099,12 +35109,34 @@
       "newlyVerifiedSources": 3,
       "reused": 0,
       "newHolds": 0,
-      "newlyMerged": 0,
+      "newlyMerged": 3,
       "reconciledPreviousMerges": 1,
-      "pendingInMain": 8152
+      "pendingInMain": 8149
     },
     "validation": {
-      "openFormulaPublication": {
+      "openFormulaPublication": null,
+      "reconciledPreviousPublication": {
+        "pr": 944,
+        "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
+        "mergeCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+        "lookupIds": [
+          "listed:8cb8513d372d97fe048a4d99"
+        ],
+        "formulaLookupIds": [
+          "lookup:aromatica:2830"
+        ],
+        "status": "merged_main_ci_and_read_only_replay_success",
+        "regressionRunId": 49257792620,
+        "readOnlyReplayRunId": 49257792624,
+        "mainRunId": 49268845797,
+        "checkedAt": "2026-12-14T11:49:00.880Z"
+      },
+      "mainFormulaKeysRemovedSincePreviousLedger": 0,
+      "mainFormulaValuesChangedSincePreviousLedger": 0,
+      "pr846AlreadyMerged": true,
+      "pr676AlreadyMerged": true,
+      "pr843OrderPreserved": true,
+      "mergedFormulaPublication": {
         "pr": 946,
         "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
         "lookupIds": [
@@ -35112,7 +35144,7 @@
           "listed:2d7143b1ba0071665b7be058",
           "listed:b2edcaa1256d698ed2de1537"
         ],
-        "status": "ci_in_progress_after_test_fix",
+        "status": "merged_full_pr_ci_and_read_only_replay_success",
         "regressionRunId": 49278592408,
         "readOnlyReplayRunId": 49278592441,
         "baseCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
@@ -35142,31 +35174,72 @@
           ],
           "actualMainRemoved": 0,
           "note": "차이 3개는 이미 원장에 기록된 아로셀 2개와 아로마티카 2830 공식 ID이며, 저장된 main 성분은 모두 유지. 서로 다른 스냅샷의 임시 재검수 보관 결과."
+        },
+        "mergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+        "mainRunId": 49281512159,
+        "mainRunStatus": "in_progress",
+        "checkedAt": "2026-12-14T12:02:10.841Z",
+        "mergeGuard": {
+          "checkedAt": "2026-12-14T12:01:45.243Z",
+          "checks": [
+            {
+              "s": "in_progress",
+              "match": []
+            },
+            {
+              "s": "queued",
+              "match": []
+            },
+            {
+              "s": "waiting",
+              "match": []
+            },
+            {
+              "s": "requested",
+              "match": []
+            },
+            {
+              "s": "pending",
+              "match": []
+            }
+          ]
+        },
+        "successfulReplay": {
+          "before": 424,
+          "after": 300,
+          "missing": 127,
+          "snapshotRunId": 49274706985,
+          "newHolds": [],
+          "cleared": [],
+          "gashHeld": [],
+          "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
+          "inputSnapshotHead": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+          "runId": 49278592441
+        },
+        "priorActiveFormulasUnchanged": 421,
+        "previousReplays": {
+          "priorSuccess": {
+            "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
+            "runId": 49257792624,
+            "snapshotRunId": 49243441474,
+            "snapshotHead": "90e65328408ad6e39fcad34e6d3d48130057b380",
+            "before": 421,
+            "after": 300,
+            "reviewOnly": 124
+          },
+          "priorFailure": {
+            "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
+            "runId": 49272154424,
+            "snapshotRunId": 49258750653,
+            "snapshotHead": "7126b3a6900b33532f8cb6aee6d36a164e5895dc",
+            "before": 424,
+            "after": 300,
+            "reviewOnly": 127
+          }
         }
-      },
-      "reconciledPreviousPublication": {
-        "pr": 944,
-        "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
-        "mergeCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
-        "lookupIds": [
-          "listed:8cb8513d372d97fe048a4d99"
-        ],
-        "formulaLookupIds": [
-          "lookup:aromatica:2830"
-        ],
-        "status": "merged_main_ci_and_read_only_replay_success",
-        "regressionRunId": 49257792620,
-        "readOnlyReplayRunId": 49257792624,
-        "mainRunId": 49268845797,
-        "checkedAt": "2026-12-14T11:49:00.880Z"
-      },
-      "mainFormulaKeysRemovedSincePreviousLedger": 0,
-      "mainFormulaValuesChangedSincePreviousLedger": 0,
-      "pr846AlreadyMerged": true,
-      "pr676AlreadyMerged": true,
-      "pr843OrderPreserved": true
+      }
     },
-    "mergeStatus": "pr_946_same_pr_ci_pending_after_self_recovery",
+    "mergeStatus": "pr_946_merged_main_awaiting_main_push_checks",
     "productionDeploymentRequested": false,
     "nextLookupIds": [
       "listed:d301540819347c5d5c01b115",
@@ -42253,22 +42326,6 @@
     ],
     "productionDeploymentRequested": false,
     "latestFormulaMerge": {
-      "pr": 944,
-      "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
-      "mergeCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
-      "lookupIds": [
-        "listed:8cb8513d372d97fe048a4d99"
-      ],
-      "formulaLookupIds": [
-        "lookup:aromatica:2830"
-      ],
-      "status": "merged_main_ci_and_read_only_replay_success",
-      "regressionRunId": 49257792620,
-      "readOnlyReplayRunId": 49257792624,
-      "mainRunId": 49268845797,
-      "checkedAt": "2026-12-14T11:49:00.880Z"
-    },
-    "latestFormulaPr": {
       "pr": 946,
       "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
       "lookupIds": [
@@ -42276,7 +42333,7 @@
         "listed:2d7143b1ba0071665b7be058",
         "listed:b2edcaa1256d698ed2de1537"
       ],
-      "status": "ci_in_progress_after_test_fix",
+      "status": "merged_full_pr_ci_and_read_only_replay_success",
       "regressionRunId": 49278592408,
       "readOnlyReplayRunId": 49278592441,
       "baseCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
@@ -42306,6 +42363,170 @@
         ],
         "actualMainRemoved": 0,
         "note": "차이 3개는 이미 원장에 기록된 아로셀 2개와 아로마티카 2830 공식 ID이며, 저장된 main 성분은 모두 유지. 서로 다른 스냅샷의 임시 재검수 보관 결과."
+      },
+      "mergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "mainRunId": 49281512159,
+      "mainRunStatus": "in_progress",
+      "checkedAt": "2026-12-14T12:02:10.841Z",
+      "mergeGuard": {
+        "checkedAt": "2026-12-14T12:01:45.243Z",
+        "checks": [
+          {
+            "s": "in_progress",
+            "match": []
+          },
+          {
+            "s": "queued",
+            "match": []
+          },
+          {
+            "s": "waiting",
+            "match": []
+          },
+          {
+            "s": "requested",
+            "match": []
+          },
+          {
+            "s": "pending",
+            "match": []
+          }
+        ]
+      },
+      "successfulReplay": {
+        "before": 424,
+        "after": 300,
+        "missing": 127,
+        "snapshotRunId": 49274706985,
+        "newHolds": [],
+        "cleared": [],
+        "gashHeld": [],
+        "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
+        "inputSnapshotHead": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+        "runId": 49278592441
+      },
+      "priorActiveFormulasUnchanged": 421,
+      "previousReplays": {
+        "priorSuccess": {
+          "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
+          "runId": 49257792624,
+          "snapshotRunId": 49243441474,
+          "snapshotHead": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "before": 421,
+          "after": 300,
+          "reviewOnly": 124
+        },
+        "priorFailure": {
+          "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
+          "runId": 49272154424,
+          "snapshotRunId": 49258750653,
+          "snapshotHead": "7126b3a6900b33532f8cb6aee6d36a164e5895dc",
+          "before": 424,
+          "after": 300,
+          "reviewOnly": 127
+        }
+      }
+    },
+    "latestFormulaPr": {
+      "pr": 946,
+      "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
+      "lookupIds": [
+        "listed:f5aa351f826ab8c820a61002",
+        "listed:2d7143b1ba0071665b7be058",
+        "listed:b2edcaa1256d698ed2de1537"
+      ],
+      "status": "merged_full_pr_ci_and_read_only_replay_success",
+      "regressionRunId": 49278592408,
+      "readOnlyReplayRunId": 49278592441,
+      "baseCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+      "priorFailure": {
+        "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
+        "regressionRunId": 49272154759,
+        "readOnlyReplayRunId": 49272154424,
+        "snapshotRunId": 49258750653,
+        "lookupIds": [
+          "listed:f5aa351f826ab8c820a61002",
+          "listed:2d7143b1ba0071665b7be058",
+          "listed:b2edcaa1256d698ed2de1537"
+        ],
+        "cause": "검색 객체에 없는 sourceProductId 필드를 검사. 공식 상품번호를 검수 원본 매핑에서 확인하도록 이동하고 검색 URL, ID, 순서와 추천 미편입 테스트를 유지.",
+        "fixCommit": "3c91d278be5efd84b196a2d648b1a196d2e02753"
+      },
+      "replayComparison": {
+        "previousHead": "e63a3dff832a0d75839db01fd1f965b058e84502",
+        "previousRunId": 49257792624,
+        "previousSnapshotRunId": 49243441474,
+        "priorReviewOnly": 124,
+        "currentReviewOnly": 127,
+        "newlyReviewOnlyComparedWithPrior": [
+          "listed:e29d00addafadadedcbfcde1",
+          "listed:007484994c7226d4d52a1fb0",
+          "lookup:aromatica:2830"
+        ],
+        "actualMainRemoved": 0,
+        "note": "차이 3개는 이미 원장에 기록된 아로셀 2개와 아로마티카 2830 공식 ID이며, 저장된 main 성분은 모두 유지. 서로 다른 스냅샷의 임시 재검수 보관 결과."
+      },
+      "mergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "mainRunId": 49281512159,
+      "mainRunStatus": "in_progress",
+      "checkedAt": "2026-12-14T12:02:10.841Z",
+      "mergeGuard": {
+        "checkedAt": "2026-12-14T12:01:45.243Z",
+        "checks": [
+          {
+            "s": "in_progress",
+            "match": []
+          },
+          {
+            "s": "queued",
+            "match": []
+          },
+          {
+            "s": "waiting",
+            "match": []
+          },
+          {
+            "s": "requested",
+            "match": []
+          },
+          {
+            "s": "pending",
+            "match": []
+          }
+        ]
+      },
+      "successfulReplay": {
+        "before": 424,
+        "after": 300,
+        "missing": 127,
+        "snapshotRunId": 49274706985,
+        "newHolds": [],
+        "cleared": [],
+        "gashHeld": [],
+        "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
+        "inputSnapshotHead": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+        "runId": 49278592441
+      },
+      "priorActiveFormulasUnchanged": 421,
+      "previousReplays": {
+        "priorSuccess": {
+          "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
+          "runId": 49257792624,
+          "snapshotRunId": 49243441474,
+          "snapshotHead": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "before": 421,
+          "after": 300,
+          "reviewOnly": 124
+        },
+        "priorFailure": {
+          "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
+          "runId": 49272154424,
+          "snapshotRunId": 49258750653,
+          "snapshotHead": "7126b3a6900b33532f8cb6aee6d36a164e5895dc",
+          "before": 424,
+          "after": 300,
+          "reviewOnly": 127
+        }
       }
     },
     "previousLatestFormulaMerge": {
@@ -42380,7 +42601,7 @@
       "bridgePr": 676,
       "experienceConstraintPr": 699,
       "mainCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
-      "exactDirectListedFormulasInMain": 131,
+      "exactDirectListedFormulasInMain": 134,
       "experienceFrontendRule": "listed 20~24 hex",
       "bridgeStatusCounts": {
         "official_source_needs_review": 992,
@@ -42401,7 +42622,8 @@
           "identity_overlap_needs_review": 9
         }
       },
-      "bridgeAuditScope": "latest main retail and archived listings, with base and official expansion identity and published adult facial scope predicate; no new crawl"
+      "bridgeAuditScope": "latest main retail and archived listings, with base and official expansion identity and published adult facial scope predicate; no new crawl",
+      "registrationSourceCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4"
     },
     "userRecordsModified": false,
     "recommendationEligibilityModified": false,
@@ -44616,6 +44838,108 @@
       "readOnlyReplayRunId": 49257792624,
       "mainRunId": 49268845797,
       "checkedAt": "2026-12-14T11:49:00.880Z"
+    },
+    {
+      "pr": 946,
+      "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
+      "lookupIds": [
+        "listed:f5aa351f826ab8c820a61002",
+        "listed:2d7143b1ba0071665b7be058",
+        "listed:b2edcaa1256d698ed2de1537"
+      ],
+      "status": "merged_full_pr_ci_and_read_only_replay_success",
+      "regressionRunId": 49278592408,
+      "readOnlyReplayRunId": 49278592441,
+      "baseCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+      "priorFailure": {
+        "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
+        "regressionRunId": 49272154759,
+        "readOnlyReplayRunId": 49272154424,
+        "snapshotRunId": 49258750653,
+        "lookupIds": [
+          "listed:f5aa351f826ab8c820a61002",
+          "listed:2d7143b1ba0071665b7be058",
+          "listed:b2edcaa1256d698ed2de1537"
+        ],
+        "cause": "검색 객체에 없는 sourceProductId 필드를 검사. 공식 상품번호를 검수 원본 매핑에서 확인하도록 이동하고 검색 URL, ID, 순서와 추천 미편입 테스트를 유지.",
+        "fixCommit": "3c91d278be5efd84b196a2d648b1a196d2e02753"
+      },
+      "replayComparison": {
+        "previousHead": "e63a3dff832a0d75839db01fd1f965b058e84502",
+        "previousRunId": 49257792624,
+        "previousSnapshotRunId": 49243441474,
+        "priorReviewOnly": 124,
+        "currentReviewOnly": 127,
+        "newlyReviewOnlyComparedWithPrior": [
+          "listed:e29d00addafadadedcbfcde1",
+          "listed:007484994c7226d4d52a1fb0",
+          "lookup:aromatica:2830"
+        ],
+        "actualMainRemoved": 0,
+        "note": "차이 3개는 이미 원장에 기록된 아로셀 2개와 아로마티카 2830 공식 ID이며, 저장된 main 성분은 모두 유지. 서로 다른 스냅샷의 임시 재검수 보관 결과."
+      },
+      "mergeCommit": "467dfb915df3544776e1bfa1e2513fd297e778b0",
+      "mainRunId": 49281512159,
+      "mainRunStatus": "in_progress",
+      "checkedAt": "2026-12-14T12:02:10.841Z",
+      "mergeGuard": {
+        "checkedAt": "2026-12-14T12:01:45.243Z",
+        "checks": [
+          {
+            "s": "in_progress",
+            "match": []
+          },
+          {
+            "s": "queued",
+            "match": []
+          },
+          {
+            "s": "waiting",
+            "match": []
+          },
+          {
+            "s": "requested",
+            "match": []
+          },
+          {
+            "s": "pending",
+            "match": []
+          }
+        ]
+      },
+      "successfulReplay": {
+        "before": 424,
+        "after": 300,
+        "missing": 127,
+        "snapshotRunId": 49274706985,
+        "newHolds": [],
+        "cleared": [],
+        "gashHeld": [],
+        "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
+        "inputSnapshotHead": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
+        "runId": 49278592441
+      },
+      "priorActiveFormulasUnchanged": 421,
+      "previousReplays": {
+        "priorSuccess": {
+          "head": "e63a3dff832a0d75839db01fd1f965b058e84502",
+          "runId": 49257792624,
+          "snapshotRunId": 49243441474,
+          "snapshotHead": "90e65328408ad6e39fcad34e6d3d48130057b380",
+          "before": 421,
+          "after": 300,
+          "reviewOnly": 124
+        },
+        "priorFailure": {
+          "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
+          "runId": 49272154424,
+          "snapshotRunId": 49258750653,
+          "snapshotHead": "7126b3a6900b33532f8cb6aee6d36a164e5895dc",
+          "before": 424,
+          "after": 300,
+          "reviewOnly": 127
+        }
+      }
     }
   ],
   "newSearchIntake": {
@@ -45067,46 +45391,5 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [
-    {
-      "pr": 946,
-      "head": "3c91d278be5efd84b196a2d648b1a196d2e02753",
-      "lookupIds": [
-        "listed:f5aa351f826ab8c820a61002",
-        "listed:2d7143b1ba0071665b7be058",
-        "listed:b2edcaa1256d698ed2de1537"
-      ],
-      "status": "ci_in_progress_after_test_fix",
-      "regressionRunId": 49278592408,
-      "readOnlyReplayRunId": 49278592441,
-      "baseCommit": "9a4fc271c6bec214e2eb7ed875a71479debddf22",
-      "priorFailure": {
-        "head": "a85530aa44ce34f3c314c0e2e67f6b3f066f4c2d",
-        "regressionRunId": 49272154759,
-        "readOnlyReplayRunId": 49272154424,
-        "snapshotRunId": 49258750653,
-        "lookupIds": [
-          "listed:f5aa351f826ab8c820a61002",
-          "listed:2d7143b1ba0071665b7be058",
-          "listed:b2edcaa1256d698ed2de1537"
-        ],
-        "cause": "검색 객체에 없는 sourceProductId 필드를 검사. 공식 상품번호를 검수 원본 매핑에서 확인하도록 이동하고 검색 URL, ID, 순서와 추천 미편입 테스트를 유지.",
-        "fixCommit": "3c91d278be5efd84b196a2d648b1a196d2e02753"
-      },
-      "replayComparison": {
-        "previousHead": "e63a3dff832a0d75839db01fd1f965b058e84502",
-        "previousRunId": 49257792624,
-        "previousSnapshotRunId": 49243441474,
-        "priorReviewOnly": 124,
-        "currentReviewOnly": 127,
-        "newlyReviewOnlyComparedWithPrior": [
-          "listed:e29d00addafadadedcbfcde1",
-          "listed:007484994c7226d4d52a1fb0",
-          "lookup:aromatica:2830"
-        ],
-        "actualMainRemoved": 0,
-        "note": "차이 3개는 이미 원장에 기록된 아로셀 2개와 아로마티카 2830 공식 ID이며, 저장된 main 성분은 모두 유지. 서로 다른 스냅샷의 임시 재검수 보관 결과."
-      }
-    }
-  ]
+  "openFormulaPublications": []
 }
