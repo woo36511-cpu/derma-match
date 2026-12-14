@@ -1,3 +1,4 @@
+import officialAliases from '../../src/utils/reviewedOfficialSourceAlias.js';
 import { isDeepStrictEqual as equal } from 'node:util';
 import qualificationAvailabilityBlocked from '../../src/utils/qualificationAvailabilityBlocked.js';
 import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
@@ -60,10 +61,11 @@ export function mergeEvidence({main,batches,formulas,listings,fingerprint}) {
       if (!p || !f || excluded.has(id) || qualificationAvailabilityBlocked(p,e) || (p.sourceMarket && p.sourceMarket !== 'KR')) fail(id,'missing or inactive domestic identity');
       if (p.name !== f.name || p.category !== f.category || !p.volume || p.volume !== f.volume || p.officialUrl !== f.sourceUrl || !/^https:\/\//.test(f.sourceUrl) || !Number.isFinite(Date.parse(f.checkedAt)) || !Array.isArray(f.ingredients) || !f.ingredients.length || f.ingredients.some(x=>typeof x !== 'string' || !x.trim())) fail(id,'formula identity mismatch');
       if (!/^[a-f0-9]{64}$/.test(e.formulaHash) || e.formulaHash !== fingerprint(f)) fail(id,'stale or invalid formula hash');
-      if (!object(e.facts) || !object(e.observations) || e.observations.sourceUrl !== f.sourceUrl || !Number.isFinite(Date.parse(e.observations.checkedAt))) fail(id,'invalid evidence metadata');
+      const aliasRow=officialAliases.reviewedOfficialAliasRow({id,formula:f,hash:e.formulaHash,row:e});
+      if (!object(e.facts) || !object(e.observations) || (e.observations.sourceUrl !== f.sourceUrl && !aliasRow) || !Number.isFinite(Date.parse(e.observations.checkedAt))) fail(id,'invalid evidence metadata');
       if (Object.keys(e).some(k=>!['lookupId','formulaHash','facts','observations'].includes(k))) fail(id,'unexpected evidence field');
       for (const [key,x] of Object.entries(e.facts)) {
-        if (!factKeys.has(key) || !object(x) || x.sourceUrl !== f.sourceUrl || (x.sourceType !== 'official_domestic_product_page' && !(key==='fitBand' && isReviewedInternalFit(x,e.formulaHash))) || x.verification !== 'reviewed' || typeof x.quote !== 'string' || !x.quote.trim() || !Number.isFinite(Date.parse(x.checkedAt)) || !own(x,'value')) fail(id,'invalid fact '+key);
+        if (!factKeys.has(key) || !object(x) || (x.sourceUrl !== f.sourceUrl && !aliasRow) || (x.sourceType !== 'official_domestic_product_page' && !(key==='fitBand' && isReviewedInternalFit(x,e.formulaHash))) || x.verification !== 'reviewed' || typeof x.quote !== 'string' || !x.quote.trim() || !Number.isFinite(Date.parse(x.checkedAt)) || !own(x,'value')) fail(id,'invalid fact '+key);
         if(['skinTarget','routineFormat','precautions'].includes(key)&&!validHolisticFact(key,x))fail(id,'invalid holistic fact '+key);
       }
   }

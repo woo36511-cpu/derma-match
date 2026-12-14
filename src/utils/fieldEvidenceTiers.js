@@ -1,3 +1,4 @@
+const officialAliases=require('./reviewedOfficialSourceAlias');
 // Review-only field-level evidence. This module never grants eligibility or writes approvals.
 const basicFields=new Set(["facialUse","useDirections","role","format","texture"]);
 const trialFields=new Set(["hydrationMeasurement","irritationMeasurement","cleansingMeasurement"]);
@@ -16,12 +17,13 @@ function reviewedIdentity(link,formula,id){
 function declaredFormulaMatch(link,formula,hash){
  return link?.formulaHash===hash&&Array.isArray(link.observedIngredients)&&link.observedIngredients.length>0&&same(link.observedIngredients,formula.ingredients)&&https(link.formulaProofUrl);
 }
-function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
+function assessEvidence({id,formula,hash,claim,evidence,now=Date.now()}={}){
  const reject=reason=>({accepted:false,reason});
  if(!formula||!nonempty(id)||!nonempty(hash)||!claim||claim.lookupId!==id||claim.formulaHash!==hash)return reject("canonical_identity_mismatch");
  const {field,sourceType,value,sourceUrl,checkedAt,quote,identity}=claim;
  if(claim.verification!=="reviewed"||!current(checkedAt,now)||!https(sourceUrl)||!nonempty(quote)||claim.unresolvedConflict===true)return reject("source_pending_stale_or_conflicting");
- const canonical=sourceType==="official_domestic_product_page"&&sourceUrl===formula.sourceUrl;
+ const aliasReviewed=officialAliases.reviewedOfficialAliasRow({id,formula,hash,row:evidence})&&officialAliases.reviewedOfficialAlias({id,formula,hash,field,claim});
+ const canonical=sourceType==="official_domestic_product_page"&&(sourceUrl===formula.sourceUrl||aliasReviewed);
  const sku=canonical||reviewedIdentity(identity,formula,id);
  if(!canonical&&identity?.observedIngredients!=null&&(!Array.isArray(identity.observedIngredients)||!same(identity.observedIngredients,formula.ingredients)))return reject("declared_formula_conflict");
  const declaration=canonical||declaredFormulaMatch(identity,formula,hash);
@@ -29,7 +31,7 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
  if(sourceType==="official_domestic_product_page"){
   if(!canonical)return reject("canonical_url_mismatch");
   if(!(basicFields.has(field)||field==="sunProtection")||!goodValue(field,value,formula))return reject("unsupported_official_claim");
-  return ok("A","descriptive_fact","canonical_record");
+  return {...ok("A","descriptive_fact","canonical_record"),...(aliasReviewed?{reviewedOfficialAlias:true}:{})};
  }
  if(["manufacturer_domestic_guide","responsible_seller_store","verified_domestic_packaging"].includes(sourceType)){
   if(!sku||claim.directAccessVerified!==true||!https(claim.authorityProofUrl)||!nonempty(claim.authorityProof))return reject("official_source_identity_unverified");
@@ -89,6 +91,6 @@ function auditCanonicalFields({id,formula,hash,evidence,now=Date.now()}){
  if(evidence&&(evidence.lookupId!==id||evidence.formulaHash!==hash))return {identityConflict:true,...summarizeFields([])};
  const claims=Object.entries(evidence?.facts??{}).map(([field,fact])=>({...fact,field,lookupId:id,formulaHash:hash}));
  if(formula.hydrationSignal===true)claims.push({field:"hydrationRoleSignal",value:true,lookupId:id,formulaHash:hash,sourceType:"internal_verified_formula_analysis",sourceUrl:formula.sourceUrl,checkedAt:formula.checkedAt,verification:"reviewed",quote:"Existing verified formula hydration-role signal (internal inference, not measured efficacy)."});
- return {identityConflict:false,...summarizeFields(claims.map(claim=>assessEvidence({id,formula,hash,claim,now})))};
+ return {identityConflict:false,...summarizeFields(claims.map(claim=>assessEvidence({id,formula,hash,claim,evidence,now})))};
 }
 module.exports={assessEvidence,summarizeFields,compareDescriptivePreference,auditCanonicalFields};

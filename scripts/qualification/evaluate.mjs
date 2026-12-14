@@ -1,3 +1,4 @@
+import officialAliases from '../../src/utils/reviewedOfficialSourceAlias.js';
 import { readUsageProfile } from './cleanserUsageProfile.mjs';
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
@@ -44,7 +45,7 @@ const excludedName = /클렌징\s*밤|\bcleansing[\s-]*balm\b|두피|핸드크�
 // This checks its contract, not the authenticity of a remote page or a study.
 function evidenceItem(e, key, f, hash) {
   const x = e?.facts?.[key];
-  return e?.formulaHash === hash && e?.lookupId && x?.sourceUrl === f.sourceUrl &&
+  return e?.formulaHash === hash && e?.lookupId && (x?.sourceUrl === f.sourceUrl || (officialAliases.reviewedOfficialAliasRow({id:e.lookupId,formula:f,hash,row:e}) && officialAliases.reviewedOfficialAlias({id:e.lookupId,formula:f,hash,field:key,claim:x}))) &&
     x?.sourceType === 'official_domestic_product_page' && x?.verification === 'reviewed' &&
     typeof x.quote === 'string' && x.quote.trim() &&
     Number.isFinite(Date.parse(x.checkedAt)) && typeof x.value !== 'undefined' ? x : null;

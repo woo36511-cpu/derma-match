@@ -161,3 +161,69 @@ test('serial replay of three reviewed December 7 evidence fields preserves exist
  assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
  console.log('THREE_REVIEWED_FIELDS_REPLAY '+JSON.stringify({added:result.added,updated:result.updated,report,approvalEffect:'none'}));
 });
+
+
+test('four explicitly reviewed APOTHE URL aliases keep actual provenance and safety holds',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {evaluateBatch}=await import('./evaluate.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const require=createRequire(import.meta.url);
+ const alias=require('../../src/utils/reviewedOfficialSourceAlias.js');
+ const {resolveBasicCareFacts}=require('../../src/utils/basicCareEvidenceFacts.js');
+ const {assessEvidence}=require('../../src/utils/fieldEvidenceTiers.js');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const [base,expansion,retail,sources,formulas,approvals,evidenceById,alternateEvidenceById,batch]=await Promise.all([
+   ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),
+   read('./evidence-batches/apothe-36-38-35-41-20261214-0450.json')
+ ]);
+ const ids=Object.keys(batch).sort(),listing=qualificationListings(base,expansion,retail,sources);
+ assert.equal(ids.length,4);
+ assert.equal(Object.values(batch).reduce((n,x)=>n+Object.keys(x.facts).length,0),8);
+ for(const id of ids){
+  const f=formulas[id],row=batch[id],hash=fingerprint(f),arg={id,formula:f,hash,row};
+  assert.equal(row.formulaHash,hash);assert.ok(!evidenceById[id]);assert.ok(!approvals.some(x=>x.lookupId===id));
+  assert.ok(alias.reviewedOfficialAliasRow(arg));
+  const missingObservation=structuredClone(row);delete missingObservation.observations;
+  assert.equal(alias.reviewedOfficialAliasRow({...arg,row:missingObservation}),false);
+  assert.equal(alias.reviewedOfficialAliasRow({...arg,formula:{...f,evidenceUrl:undefined}}),false);
+  assert.equal(alias.reviewedOfficialAliasRow({...arg,id:'lookup:legacy:1',row:{...missingObservation,lookupId:'lookup:legacy:1'}}),false);
+  assert.ok(!alias.reviewedOfficialAliasRow({...arg,hash:'0'.repeat(64)}));
+  const badProof=structuredClone(row);badProof.observations.formulaProofUrl='https://example.com/wrong.jpg';assert.ok(!alias.reviewedOfficialAliasRow({...arg,row:badProof}));
+  const resolved=resolveBasicCareFacts({id,formula:f,hash,evidence:row,now:Date.parse('2026-12-14T08:00:00+09:00')});
+  for(const [field,fact] of Object.entries(row.facts)){
+   const input={id,formula:f,hash,field,claim:fact};
+   assert.ok(alias.reviewedOfficialAlias(input));assert.ok(!alias.reviewedOfficialAlias({...input,field:'tolerabilityReview'}));
+   assert.ok(!alias.reviewedOfficialAlias({...input,claim:{...fact,quote:'altered'}}));
+   assert.ok(!alias.reviewedOfficialAlias({...input,claim:{...fact,sourceUrl:fact.sourceUrl+'&option=other'}}));
+   assert.ok(!alias.reviewedOfficialAlias({...input,claim:{...fact,sourceUrl:fact.sourceUrl.replace('apothe.kr','example.com')}}));
+   assert.ok(!alias.reviewedOfficialAlias({...input,claim:{...fact,sourceUrl:fact.sourceUrl.replace(/product_no=\d+/,'product_no=999')}}));
+   assert.ok(!alias.reviewedOfficialAlias({...input,id:'listed:000000000000000000000000'}));
+   assert.ok(!alias.reviewedOfficialAlias({...input,formula:{...f,evidenceUrl:'https://example.com/other.jpg'}}));
+   assert.deepEqual(resolved.facts[field],fact);
+   const gradeInput={id,formula:f,hash,claim:{...fact,field,lookupId:id,formulaHash:hash},now:Date.parse('2026-12-14T08:00:00+09:00')};
+   const grade=assessEvidence({...gradeInput,evidence:row});
+   assert.equal(assessEvidence(gradeInput).accepted,false);
+   assert.equal(assessEvidence({...gradeInput,evidence:badProof}).accepted,false);
+   assert.equal(grade.tier,'A');assert.equal(grade.reviewedOfficialAlias,true);assert.equal(grade.sourceUrl,fact.sourceUrl);
+  }
+  assert.ok(!resolved.facts.tolerabilityReview);assert.ok(!resolved.facts.fitBand);
+ }
+ const original=structuredClone({formulas,approvals,evidenceById,alternateEvidenceById,batch});
+ const args={listings:listing,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:require('../../src/utils/getAdultFacialScopeIssue.js')};
+ const before=evaluateBatch(args);
+ const input={main:evidenceById,batches:[{name:'apothe-36-38-35-41',rows:batch}],formulas,listings:listing};
+ const result=reconcileBatches(input);
+ assert.deepEqual(result.added,ids);assert.deepEqual(result.updated,[]);assert.deepEqual(result.blocked,[]);
+ const repeated=reconcileBatches({...input,main:result.evidence});
+ assert.deepEqual(repeated.evidence,result.evidence);assert.deepEqual(repeated.added,[]);assert.deepEqual(repeated.updated,[]);
+ const after=evaluateBatch({...args,evidenceById:result.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+  assert.equal(a.status,'hold');assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+  for(const [key,fact] of Object.entries(batch[id].facts))assert.deepEqual(result.evidence[id].facts[key],fact);
+  return {id,hash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
+ assert.deepEqual({formulas,approvals,evidenceById,alternateEvidenceById,batch},original);
+ console.log('REVIEWED_APOTHE_ALIAS_ACTUAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
+});
