@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T20:54:00Z",
+  "updatedAt": "2026-12-14T20:58:00Z",
   "catalogCommit": "9139f84481b4d5589988ee515e1b055fe224bef6",
   "previousVerifiedFormulaRecords": 507,
   "lastCheckedLookupId": "listed:c411faa51d37bcf1e5e2e388",
@@ -47244,5 +47244,70 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": []
+  "openFormulaPublications": [],
+  "nextBatchResearch": {
+    "checkedAt": "2026-12-14T20:58:00Z",
+    "catalogCommit": "9139f84481b4d5589988ee515e1b055fe224bef6",
+    "lookupIds": [
+      "listed:96c32734fd9024dd4cebaff8",
+      "listed:fbd31a080c9c3179424996c6",
+      "listed:e767bf50813ddf3b4bc26eea",
+      "listed:bb90ded0ef08ce5e52a6a4e0"
+    ],
+    "sourceVerifiedReady": [
+      {
+        "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+        "name": "그레이멜린 그린라이트 클렌징 오일 400ml",
+        "brand": "그레이멜린",
+        "category": "cleanser",
+        "volume": "400ml",
+        "sourceProductId": "400",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144851",
+        "evidenceUrl": "https://www.graymelin.com/product/%EA%B7%B8%EB%A6%B0%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-400ml-%EC%82%B0%EB%9C%BB%EC%A7%84%EC%A0%95/400/category/4/display/1/",
+        "market": "KR",
+        "manufacturer": "(주)코테온",
+        "responsibleDistributor": "(주)그레이멜린",
+        "ingredients": [
+          "에틸헥실팔미테이트",
+          "솔베스-30테트라올리에이트",
+          "녹차씨오일(1000ppm)",
+          "드럼스틱씨오일(1000ppm)",
+          "파파야씨오일(1000ppm)",
+          "향료"
+        ],
+        "status": "official_domestic_full_disclosure_verified_pending_small_pr",
+        "observation": "공식 국내 상세가 400ml, 제조사·책임판매업자 및 전체 6개 성분 순서를 고시. 검색 행과 제품명·용량이 일치."
+      }
+    ],
+    "holds": [
+      {
+        "id": "listed:fbd31a080c9c3179424996c6",
+        "reason": "official_disclosure_last_ingredient_truncated_or_typo",
+        "observation": "공식 50ml 상세와 다수 성분은 연결됐으나 원문 마지막이 '제라니'로 끝나 완전한 성분명 확인이 필요.",
+        "nextAction": "동일 국내 본품 라벨 또는 제조사 정정 고시로 마지막 성분명을 확인."
+      },
+      {
+        "id": "listed:96c32734fd9024dd4cebaff8",
+        "reason": "full_ordered_ingredient_disclosure_not_yet_read",
+        "observation": "공식 30ml 제품·분류는 확인했으나 이번 확인 범위에서 전체 전성분 원문을 읽지 못함.",
+        "nextAction": "공식 상세 상품정보고시 전성분 구간 또는 동일 국내 라벨 확인."
+      },
+      {
+        "id": "listed:e767bf50813ddf3b4bc26eea",
+        "reason": "full_ordered_ingredient_disclosure_not_yet_read",
+        "observation": "공식 120ml 미스트 토너 제품·분류는 확인했으나 이번 확인 범위에서 전체 전성분 원문을 읽지 못함.",
+        "nextAction": "공식 상세 상품정보고시 전성분 구간 또는 동일 국내 라벨 확인."
+      }
+    ],
+    "counts": {
+      "newlyVerifiedSources": 1,
+      "reused": 0,
+      "newHolds": 3,
+      "newlyMerged": 0
+    },
+    "publicationCreated": false,
+    "userRecordsModified": false,
+    "recommendationEligibilityModified": false,
+    "productionDeploymentRequested": false
+  }
 }
