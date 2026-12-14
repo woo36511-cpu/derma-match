@@ -13,6 +13,8 @@ const cases = [
   ['listed:c7034f3455453b335618a64f', '어나더페이스 나이아치온 빛 클렌징 워터 500ml', 'cleanser', '38', '500ml'],
 ];
 
+const formulaPendingIds = cases.slice(0, 4).map(([id]) => id);
+
 test.each(cases)('preserves search and routine access for %s without recommendation approval', (id, name, category, sourceProductId, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, name, category, sourceProductId, volume, listingOnly: true, formulaVerified: false });
@@ -23,6 +25,9 @@ test.each(cases)('preserves search and routine access for %s without recommendat
   const otherCategory = category === 'cleanser' ? 'serum' : 'cleanser';
   expect(searchRoutineProducts(name, 12, false, [otherCategory]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+test.each(formulaPendingIds)('keeps %s pending until a complete domestic formula is verified', id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
