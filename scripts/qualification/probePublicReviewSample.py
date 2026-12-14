@@ -52,11 +52,14 @@ def audit(products, reviews, now):
         if skin not in {"dry", "normal", "combination", "oily"}:
             counts["skin_unknown"] += 1
             continue
-        if (r["is_incentivized"].casefold() != "false" or
-                r["is_verified_purchaser"].casefold() != "true" or
-                r["is_staff"].casefold() != "false" or r["locale"] != "en_US"):
+        incentive = r["is_incentivized"].strip().casefold()
+        verified = r["is_verified_purchaser"].strip().casefold()
+        if (incentive not in {"true", "false"} or verified not in {"true", "false"}
+                or r["is_staff"].strip().casefold() != "false" or r["locale"] != "en_US"):
             counts["purchase_incentive_staff_or_market_unverified"] += 1
             continue
+        review_type = ("incentivized" if incentive == "true" else
+                       "verified_purchase" if verified == "true" else "unverified_purchase")
         try:
             date = datetime.fromisoformat(r["submission_time"].replace("Z", "+00:00"))
             if date.tzinfo is None or not now - timedelta(days=180) <= date <= now:
@@ -78,15 +81,27 @@ def audit(products, reviews, now):
         k = (r["productId"], r["reviewed_variant_id"], skin)
         previous = people[k].get(r["author_id"])
         if previous is None or date > previous[0]:
-            people[k][r["author_id"]] = (date, recommend == "true")
+            people[k][r["author_id"]] = (date, recommend == "true", review_type)
+        elif date == previous[0] and (recommend == "true", review_type) != previous[1:]:
+            people[k][r["author_id"]] = (date, None, "conflicting")
+    # Deduplicate across review types first; each author contributes only once
+    # per product/variant/skin cohort. Separate strata, no pooled threshold.
+    type_counts = Counter()
+    type_cohorts = Counter()
+    for group in people.values():
+        local = Counter(x[2] for x in group.values() if x[2] != "conflicting")
+        type_counts.update(local)
+        type_cohorts.update(k for k, n in local.items() if n >= 20)
     # No names, IDs, text, individual attributes, or small-cell counts published.
     # Overall counts are research coverage only. Do not infer aspects from stars.
     return {"source": SOURCE, "attribution": "Happy Endpoint, Sephora US public sample",
             "products_received": n_products, "target_category_products": len(eligible_products),
             "sample_reviews_received": counts["sample_reviews"],
             "target_category_reviews": counts["target_category_reviews"],
-            "research_cohorts_at_least_20": sum(len(x) >= 20 for x in people.values()),
-            "distinct_product_variant_skin_observations": sum(len(x) for x in people.values()),
+            "research_cohorts_at_least_20": sum(type_cohorts.values()),
+            "distinct_product_variant_skin_observations": sum(type_counts.values()),
+            "observations_by_review_type": {k: type_counts[k] for k in ("verified_purchase", "unverified_purchase", "incentivized")},
+            "cohorts_at_least_20_by_review_type": {k: type_cohorts[k] for k in ("verified_purchase", "unverified_purchase", "incentivized")},
             "domestic_formula_verified": False, "approval_effect": "none",
             "ranking_effect": "none", "raw_records_persisted": False}
 

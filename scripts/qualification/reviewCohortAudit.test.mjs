@@ -15,3 +15,24 @@ test('review cohort: duplicate samples rejected; skin types and sources not pool
 test('review cohort: no evidence or exclusion cannot create approval or rank',()=>{const a=audit([],[]);assert.equal(a.accepted.length,0);assert.equal(a.approvalEffect,'none');assert.equal(audit([row],[source],[{...results[0],status:'excluded'}]).accepted[0].eligibilityStatus,'excluded');});
 
 test('noncommercial-only permission is isolated and never authorizes public ranking',()=>{const s={...source,commercialAnalysisAllowed:false,noncommercialResearchAllowed:true};const manifest={sources:[s],rows:[row]};const run=purpose=>auditReviewCohorts({formulas:{[id]:formula},results,manifest:{...manifest,purpose},now});assert.equal(run('commercial_research').accepted.length,0);assert.equal(run(undefined).accepted.length,0);const a=run('noncommercial_internal_research');assert.equal(a.accepted.length,1);assert.equal(a.accepted[0].reuseScope,'noncommercial_internal_research_only');assert.equal(a.approvalEffect,'none');assert.equal(a.rankingEffect,'none');assert.throws(()=>run('public_free_service'));});
+
+const classified=(reviewType,patch={})=>({...row,reviewType,reviewTypeVerified:true,advertisingExcluded:true,incentivizedExcluded:reviewType!=='incentivized',...(reviewType==='first_party_verified'?{firstPartyConsentVerified:true}:{}),...patch});
+test('incentivized and purchase cohorts are accepted separately with experimental weights only',()=>{
+ const a=audit([classified('verified_purchase'),classified('incentivized'),classified('unverified_purchase'),classified('first_party_verified')]);
+ assert.equal(a.accepted.length,4);assert.deepEqual(a.accepted.map(x=>x.researchWeight),[1,.6,.7,1]);
+ assert.ok(a.accepted.every(x=>x.weightCalibrated===false&&x.n===20&&x.eligibilityStatus==='hold'));
+ assert.equal(a.rankingEffect,'none');assert.equal(a.approvalEffect,'none');
+});
+test('no pooling of small cohorts or duplicate same-type rows; unknown classification and adverts rejected',()=>{
+ const small={distinctRespondents:10,positive:7,negative:2,neutral:1};
+ assert.equal(audit([classified('verified_purchase',small),classified('incentivized',small)]).accepted.length,0);
+ assert.equal(audit([classified('incentivized'),classified('incentivized')]).accepted.length,0);
+ for(const x of [classified('unknown'),classified('incentivized',{advertisingExcluded:false}),classified('incentivized',{incentivizedExcluded:true}),classified('verified_purchase',{reviewTypeVerified:false}),classified('first_party_verified',{firstPartyConsentVerified:false})])assert.equal(audit([x]).accepted.length,0);
+ assert.equal(audit().accepted[0].researchWeight,null);
+});
+test('irritation reports from incentivized cohorts are not discounted and zero is not safety proof',()=>{
+ const a=audit([classified('incentivized',{metric:'irritation_reported',positive:3,negative:15,neutral:2})]).accepted[0];
+ assert.equal(a.irritationReports,3);assert.equal(a.irritationSignal,true);assert.equal(a.safetyProven,false);
+ const b=audit([classified('incentivized',{metric:'irritation_reported',positive:0,negative:20,neutral:0})]).accepted[0];
+ assert.equal(b.irritationSignal,false);assert.equal(b.safetyProven,false);
+});
