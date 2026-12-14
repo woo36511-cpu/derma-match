@@ -94,3 +94,18 @@ test('official pre-foamed and pack-to-foam directions resolve previously unconfi
     expect(row.performance).toBeUndefined();
   }
 });
+
+test('Illiyoon two independently reviewed bubble cleanser sizes retain separate exact identities',()=>{
+  for(const [id,name,volume,prdSeq] of [
+    ['lookup:aestura:1152','에스트라 일리윤 베리어 리커버리 버블 클렌저','150ml','1152'],
+    ['lookup:aestura:1153','에스트라 일리윤 베리어 리커버리 버블클렌저','400ml','1153'],
+  ]){
+    const p={id,name,volume,officialUrl:'https://www.aestura.com/web/product/view.do?prdSeq='+prdSeq,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory:'bubble',classificationBasis:'official_format_reviewed'});
+    expect(classifyCleanser({...p,volume:volume==='150ml'?'400ml':'150ml'}).classificationBasis).not.toBe('official_format_reviewed');
+    expect(classifyCleanser({...p,officialUrl:'https://www.aestura.com/web/product/view.do?prdSeq='+(prdSeq==='1152'?'1153':'1152')}).classificationBasis).not.toBe('official_format_reviewed');
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(officialFormats[id].approvalEffect).toBe('none');
+    expect(officialFormats[id].performance).toBeUndefined();
+  }
+});
