@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:20:27.228Z",
+  "updatedAt": "2026-12-15T06:21:02.778Z",
   "catalogCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
   "previousVerifiedFormulaRecords": 509,
   "lastCheckedLookupId": "listed:e054f6a2a4442d0d17596b0f",
@@ -30481,6 +30481,13 @@
         "allIngredientsSameOrder": true,
         "activeInSearch": true,
         "handedOffToRegisteredBrandAutomation": true
+      },
+      "latestMainIdentityAndOrderCheck": {
+        "checkedAt": "2026-12-15T06:21:02.778Z",
+        "catalogCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
+        "referenceMergeCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2",
+        "ingredientCount": 37,
+        "match": "exact_order"
       }
     },
     {
@@ -36965,7 +36972,9 @@
       "listed:d29b55dbaa1594e226188d62",
       "listed:e054f6a2a4442d0d17596b0f"
     ],
-    "reusedExistingVerifiedEvidence": [],
+    "reusedExistingVerifiedEvidence": [
+      "listed:6360979ff31a485a3140337c"
+    ],
     "newlyMergedFormulaIds": [
       "listed:916e8fa329e24260b4132de0",
       "lookup:curealoe:599"
@@ -36973,7 +36982,7 @@
     "counts": {
       "newlyVerifiedSources": 0,
       "newHolds": 4,
-      "reused": 0,
+      "reused": 1,
       "newlyMerged": 2,
       "pendingInMain": 8134,
       "pendingCountBasis": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
@@ -37025,7 +37034,8 @@
       "anua295": {
         "id": "listed:6360979ff31a485a3140337c",
         "count": 37,
-        "orderMatchesLedger": false
+        "orderMatchesPr843MergedData": true,
+        "referenceMergeCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2"
       }
     },
     "mergeStatus": "pr_987_merged",
