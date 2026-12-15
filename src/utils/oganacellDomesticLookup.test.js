@@ -43,8 +43,10 @@ test("publishes the source-verified Calm Active cleanser formula without enablin
   const formula = readOfficialFormula(null, item);
   expect(formula).toMatchObject({
     name: "오가나셀 더마알엑스 캄 액티브 클렌저 120ml",
-    sourceProductId: "715",
+    category: "cleanser",
+    volume: "120ml",
   });
+  expect(new URL(formula.sourceUrl).pathname).toContain("/715/");
   expect(formula.ingredients).toHaveLength(46);
   expect(getRankedProductCandidates("cleanser", 5).map(candidate => candidate.id)).not.toContain(item.id);
 });
