@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T03:46:02Z",
-  "catalogCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
-  "previousVerifiedFormulaRecords": 508,
+  "updatedAt": "2026-12-15T05:06:05.205Z",
+  "catalogCommit": "cf1f2143590ce326a323812368f14de4a7900328",
+  "previousVerifiedFormulaRecords": 509,
   "lastCheckedLookupId": "listed:305fda63f896d516c7320ae7",
   "nextLookupIds": [
     "listed:38ce58bcf09f5f7388ff48d6",
@@ -36664,22 +36664,24 @@
       "listingUrl": "https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=66",
       "ingredientCount": 36,
       "version": "국내 80g SKU 66, 공식·온누리 36개 순서 일치. 공식 요약 80ml 별도 기록.",
-      "status": "verified_official_disclosure_pr_open",
-      "publication": "pr_open",
+      "status": "verified_official_disclosure_merged_main",
+      "publication": "merged_main",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/981",
-      "prHead": "6afc8d5a0820a12187d5fcc5160a5f929c4d5479"
+      "prHead": "78c8b74108e2a9ab2421302d0384bc3fc5493d12",
+      "mergeCommit": "cf1f2143590ce326a323812368f14de4a7900328",
+      "mergedAt": "2026-12-15T05:06:05.205Z"
     }
   ],
   "counts": {
     "searchEligible": 8647,
-    "verifiedInMain": 512,
-    "pendingInMain": 8135,
+    "verifiedInMain": 513,
+    "pendingInMain": 8134,
     "verifiedLedgerOnly": 14
   },
   "catalogCountCommit": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
   "lastBatch": {
-    "checkedAt": "2026-12-15T03:46:02Z",
-    "catalogCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+    "checkedAt": "2026-12-15T05:06:05.205Z",
+    "catalogCommit": "cf1f2143590ce326a323812368f14de4a7900328",
     "lookupIds": [
       "listed:4b79b998c2b9aeb462aa4cb1",
       "listed:855378aa147504d961195ae5",
@@ -36701,74 +36703,206 @@
       "listed:ff772394b48326f412c396de"
     ],
     "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:9c0206d2226002549ec42933"
+    ],
     "counts": {
       "newlyVerifiedSources": 1,
       "reused": 0,
       "newHolds": 6,
-      "newlyMerged": 0,
-      "pendingInMain": 8135,
-      "pendingCountBasis": "92828cb54df6ea2a984c4bf36f499a659fb7dffb"
+      "newlyMerged": 1,
+      "pendingInMain": 8134,
+      "pendingCountBasis": "cf1f2143590ce326a323812368f14de4a7900328"
     },
     "validation": {
       "formulaPr": 981,
-      "formulaHead": "6afc8d5a0820a12187d5fcc5160a5f929c4d5479",
-      "ciStatus": "in_progress",
-      "regressionRunId": 49458113360,
-      "readOnlyReplayRunId": 49458113744,
+      "formulaHead": "78c8b74108e2a9ab2421302d0384bc3fc5493d12",
+      "ciStatus": "completed_success",
+      "regressionRunId": 49466152516,
+      "readOnlyReplayRunId": 49466152529,
       "previousMainRegressionRunId": 49452194437,
       "workflowRuns": [
         {
-          "id": 49458242556,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49458113744,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 49458113376,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49458113512,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49458113408,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49458113350,
+          "id": 49466152481,
           "name": "Serial evidence three batches verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49458113428,
+          "id": 49466152627,
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 49458113360,
+          "id": 49466152480,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49466152541,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49466152596,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49466152510,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49466152516,
           "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49466152529,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "success"
         }
-      ]
+      ],
+      "latestMainBeforeMerge": "3224492973e4fd36da3c51650d4735816ce24646",
+      "latestMainCompatibility": "four intervening AXIS-Y/catalog audit commits changed independent files; PR remained mergeable and existing formula/source values were unchanged",
+      "preservation": {
+        "previousVerifiedFormulaRecords": 441,
+        "proposedVerifiedFormulaRecords": 442,
+        "added": [
+          "listed:9c0206d2226002549ec42933"
+        ],
+        "removed": [],
+        "changedExisting": []
+      },
+      "previousFailedRuns": [
+        {
+          "runId": 49458113360,
+          "head": "6afc8d5a0820a12187d5fcc5160a5f929c4d5479",
+          "cause": "atrueRetailCoverage.test.js가 두 ATRUE 검색 ID 모두 전성분 null이라고 고정해 새 검수 연결을 거부함.",
+          "resolution": "검색·루틴 유지와 추천 미편입 기대는 보존하고 제품별 formulaConnected 기대값으로 수정.",
+          "fixCommit": "78c8b74108e2a9ab2421302d0384bc3fc5493d12"
+        },
+        {
+          "runId": 49458113744,
+          "head": "6afc8d5a0820a12187d5fcc5160a5f929c4d5479",
+          "cause": "같은 stale null 회귀 기대가 읽기 전용 게시 재현의 formula/catalog regression 단계도 실패시킴.",
+          "resolution": "동일 수정 head에서 실제 게시 재현과 전체 회귀가 모두 성공.",
+          "fixCommit": "78c8b74108e2a9ab2421302d0384bc3fc5493d12"
+        }
+      ],
+      "mergeGuard": {
+        "checkedAt": "2026-12-15T05:04:52.665Z",
+        "result": "five_statuses_checked_no_active_six_hour_catalog_publication",
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ]
+      },
+      "mergedFormulaPublication": {
+        "pr": 981,
+        "head": "78c8b74108e2a9ab2421302d0384bc3fc5493d12",
+        "mergeCommit": "cf1f2143590ce326a323812368f14de4a7900328",
+        "lookupIds": [
+          "listed:9c0206d2226002549ec42933"
+        ],
+        "status": "merged_full_pr_ci_and_read_only_replay_success_main_push_in_progress",
+        "regressionRunId": 49466152516,
+        "readOnlyReplayRunId": 49466152529,
+        "workflowRuns": [
+          {
+            "id": 49466152481,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152627,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152480,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152541,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152596,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152510,
+            "name": "Serial Manyo evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152516,
+            "name": "Product and app regression checks",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49466152529,
+            "name": "Formula publication replay (read only)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "baseCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+        "latestMainBeforeMerge": "3224492973e4fd36da3c51650d4735816ce24646",
+        "mainRunId": 49468115502,
+        "mainRunStatus": "in_progress",
+        "mainRunConclusion": null,
+        "preservation": {
+          "previousVerifiedRecords": 441,
+          "mergedVerifiedRecords": 442,
+          "added": [
+            "listed:9c0206d2226002549ec42933"
+          ],
+          "removed": [],
+          "changedExisting": []
+        },
+        "mergeGuard": {
+          "checkedAt": "2026-12-15T05:04:52.665Z",
+          "result": "five_statuses_checked_no_active_six_hour_catalog_publication",
+          "statuses": [
+            "in_progress",
+            "queued",
+            "waiting",
+            "requested",
+            "pending"
+          ]
+        },
+        "productionDeploymentRequested": false,
+        "checkedAt": "2026-12-15T05:06:05.205Z"
+      },
+      "mainRunId": 49468115502,
+      "mainRunStatus": "in_progress",
+      "mainRunConclusion": null,
+      "productionDeploymentRequested": false
     },
-    "mergeStatus": "pr_981_ci_in_progress",
+    "mergeStatus": "pr_981_merged_main_ci_in_progress",
     "nextLookupIds": [
       "listed:38ce58bcf09f5f7388ff48d6",
       "listed:916e8fa329e24260b4132de0",
@@ -38673,7 +38807,7 @@
       }
     }
   },
-  "mergeCommit": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+  "mergeCommit": "cf1f2143590ce326a323812368f14de4a7900328",
   "countMethod": "기존 앱 검색 총계 기준, #947 검색 전용 10개 추가 및 #944 검색 ID 유지·전성분 연결 1개를 반영한 증분 집계. 전체 제품군별 재집계는 보류.",
   "outOfScopeLookupIds": [
     {
@@ -47930,18 +48064,7 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [
-    {
-      "pr": 981,
-      "head": "6afc8d5a0820a12187d5fcc5160a5f929c4d5479",
-      "lookupIds": [
-        "listed:9c0206d2226002549ec42933"
-      ],
-      "status": "ci_in_progress",
-      "regressionRunId": 49458113360,
-      "readOnlyReplayRunId": 49458113744
-    }
-  ],
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:38ce58bcf09f5f7388ff48d6",
