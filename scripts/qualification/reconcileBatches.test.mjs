@@ -161,3 +161,34 @@ test('serial replay of three reviewed December 7 evidence fields preserves exist
  assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
  console.log('THREE_REVIEWED_FIELDS_REPLAY '+JSON.stringify({added:result.added,updated:result.updated,report,approvalEffect:'none'}));
 });
+
+test('research only: Shai 294 face-use and precaution amendment preserves all existing records and hold',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {evaluateBatch}=await import('./evaluate.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources,alternateEvidenceById]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','basicCareAlternateEvidence'].map(read));
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const rows=JSON.parse(await readFile(new URL('./evidence-batches/shai294-face-precaution-20261215-1050.json',import.meta.url),'utf8'));
+ const id='listed:120274d081f27744b043c0f5',row=rows[id],original=structuredClone({main,formulas,approvals,alternateEvidenceById,rows});
+ assert.equal(fingerprint(formulas[id]),row.formulaHash);assert.deepEqual(main[id].observations,row.observations);
+ assert.deepEqual(Object.keys(row.facts).sort(),['facialUse','precautions']);
+ assert.ok(!Object.hasOwn(main[id].facts,'facialUse')&&!Object.hasOwn(main[id].facts,'precautions'));
+ const batches=[{name:'shai294-new-descriptive-fields',rows}];
+ const result=reconcileBatches({main,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[]);assert.deepEqual(result.updated,[id]);
+ assert.equal(result.addedFacts.length,2);
+ for(const [key,value] of Object.entries(main[id].facts))assert.deepEqual(result.evidence[id].facts[key],value);
+ assert.deepEqual(result.evidence[id].observations,main[id].observations);
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence);
+ assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ const prior=before.find(x=>x.lookupId===id),next=after.find(x=>x.lookupId===id);
+ assert.equal(prior.status,'hold');assert.equal(next.status,'hold');assert.equal(next.draft,undefined);
+ const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.deepEqual({main,formulas,approvals,alternateEvidenceById,rows},original);
+ console.log('SHAI294_RESEARCH_ACTUAL '+JSON.stringify({id,formulaHash:row.formulaHash,addedFacts:result.addedFacts,before:prior.gaps,after:next.gaps,approvalEffect:'none'}));
+});
