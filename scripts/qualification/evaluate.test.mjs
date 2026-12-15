@@ -1265,3 +1265,35 @@ test('Arencia and Goodal three serial evidence rows: actual reconciliation, idem
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('ARENCIA_GOODAL_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+test('Numbuzin 143: reviewed official directions with explicit functional and spicule holds',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const name="numbuzin143-20261215-1750.json";
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,rows]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/'+name)]);
+ const id="listed:3337e54aefb40d4316e58b80";
+ assert.deepEqual(Object.keys(rows),[id]);assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+ assert.equal(formulas[id].ingredients.length,67);assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
+ assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,rows});
+ const before=evaluateBatch(args);
+ const m=reconcileBatches({main:actual,batches:[{name,rows}],formulas,listings});
+ assert.deepEqual(m.added,[id]);assert.deepEqual(m.blocked,[]);assert.equal(m.approvalEffect,'none');
+ for(const [key,row] of Object.entries(actual))assert.deepEqual(m.evidence[key],row);
+ const repeat=reconcileBatches({main:m.evidence,batches:[{name,rows}],formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+ assert.ok(b&&a);assert.equal(a.status,'hold');assert.ok(a.gaps.includes('separate_special_use_review'));assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
+ console.log('NUMBUZIN143_RESEARCH '+JSON.stringify({id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status,approvalEffect:'none'}));
+});
