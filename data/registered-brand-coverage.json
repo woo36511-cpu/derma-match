@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:43:13.030Z",
-  "baseCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+  "updatedAt": "2026-12-15T06:13:32.212Z",
+  "baseCommit": "e2c1bdef3f45420ba41516e888a56912732c4c37",
   "queue": [
     {
       "key": "비오투름",
@@ -70865,13 +70865,13 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-15T05:43:13.030Z",
+    "checkedAt": "2026-12-15T06:13:32.212Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T05:43:13.030Z",
+      "checkedAt": "2026-12-15T06:13:32.212Z",
       "reason": "minimum_six_hour_interval_and_latest_main_ci_in_progress",
       "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
-      "latestMain": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
-      "latestMainRunId": 49472788873,
+      "latestMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
+      "latestMainRunId": 49476854248,
       "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
@@ -70950,7 +70950,7 @@
     "deploymentStatus": "deferred_minimum_interval_and_latest_main_ci_in_progress",
     "newPr": 984,
     "newPrHead": "17c776a8bc1b0b46b09bb910fc24abfc21c7ed02",
-    "newPrStatus": "merged_main_ci_in_progress_awaiting_production",
+    "newPrStatus": "merged_main_ci_success_awaiting_production",
     "newlySubmitted": [
       "listed:e841a7725722cec378a86f78",
       "listed:82b94c90d0d1ab0ebb4d377a",
@@ -71057,7 +71057,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+    "latestUnpublishedMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -72367,7 +72367,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T05:43:13.030Z",
+    "checkedAt": "2026-12-15T06:13:32.212Z",
     "checkedBrands": [
       "엠도씨"
     ],
@@ -72402,7 +72402,7 @@
       "pendingPublication": 157,
       "percent": 65.1
     },
-    "latestObservedMain": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+    "latestObservedMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
     "searchPrs": [
       {
         "pr": 983,
@@ -72419,7 +72419,7 @@
       {
         "pr": 984,
         "head": "17c776a8bc1b0b46b09bb910fc24abfc21c7ed02",
-        "status": "merged_main_ci_in_progress",
+        "status": "merged_main_ci_success_awaiting_production",
         "mergeCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
         "lookupIds": [
           "listed:e841a7725722cec378a86f78",
@@ -72433,16 +72433,18 @@
           49465879027,
           49465878886
         ],
-        "mainRunId": 49472788873
+        "mainRunId": 49472788873,
+        "mainRunStatus": "completed",
+        "mainRunConclusion": "success"
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-15T05:43:13.030Z",
+      "checkedAt": "2026-12-15T06:13:32.212Z",
       "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_in_progress",
       "latestRequestAt": "2026-12-15T03:47:40.689Z",
       "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
-      "latestMain": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
-      "latestMainRunId": 49472788873,
+      "latestMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
+      "latestMainRunId": 49476854248,
       "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
