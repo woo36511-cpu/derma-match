@@ -18622,5 +18622,74 @@
       "Actual collection and persist succeeded, zero new attempts; 20 existing photos audited. Latest schedule recovery dispatch was workflow_dispatch, not direct schedule. PR #529 and #890 merged; #470 nonmergeable. No main or deployment changes; operational screen rendering remains unverified.",
       "Health checkpoint counts include 514 healthy and 2578 unknown (technical only, not visual). Existing record set retained."
     ]
+  },
+  "photoReferenceResearch20261215_12": {
+    "checkedAt": "2026-12-15 KST 12h",
+    "collectionRun": 49445729984,
+    "collectionRunEvent": "workflow_dispatch",
+    "latestVerifiedCollectorMetrics": {
+      "effectiveRows": 8688,
+      "missingImageReference": 4015,
+      "missingWithoutRegisteredSource": 3518,
+      "checkpointCount": 3575,
+      "rawCheckpointReviewRequired": 389,
+      "technicalHoldCount": 144,
+      "publicationReadyCount": 5,
+      "reviewQueueCount": 429,
+      "pythonTestsPassed": 94,
+      "appTestsPassed": 24,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "existingPhotoAuditChecked": 20,
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0
+    },
+    "mainPhotoMapCount": 542,
+    "records": {
+      "listed:31901df6ee73f2535e3705b0": {
+        "id": "listed:31901df6ee73f2535e3705b0",
+        "name": "pH 밸런싱 클렌징 밀크",
+        "brand": "더마팩토리",
+        "listingUrl": "https://www.glowpick.com/products/171619",
+        "referencePage": "https://dermafactory.net/ko/products/ph-balancing-cleansing-milk-240ml",
+        "officialTitle": "판테놀 1% pH 밸런싱 클렌징 밀크 240ml",
+        "sourceType": "official_reference_only",
+        "volumeEvidence": "Official individual page states 240ml; raw catalog row lacks structured volume and panthenol descriptor. No independent proof of matching packaging/edition.",
+        "visualStatus": "unverified; no direct image viewed",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Confirm listing identity and exact package; register official route only after resolving missing identity details."
+      },
+      "listed:8c063c70768d72f253becc45": {
+        "id": "listed:8c063c70768d72f253becc45",
+        "name": "더마팩토리 보르피린 20% 앰플 스틱, 10g, 1개",
+        "referencePage": "https://dermafactory.net/ko/collections/serum",
+        "officialTitle": "보르피린 20% 앰플스틱 10ml",
+        "sourceType": "official_reference_only",
+        "volumeEvidence": "Official category lists 10ml, registered title states 10g. Do not assume g/ml equivalence.",
+        "visualStatus": "unverified",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find individual official page or verified packaging stating actual net quantity; no automatic source registration."
+      },
+      "listed:3fb3b7208dfdbdec37c238e4": {
+        "id": "listed:3fb3b7208dfdbdec37c238e4",
+        "name": "더마팩토리 피부장벽 크림 150g",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002064",
+        "retailerSku": "A000001002064",
+        "sourceType": "retailer_reference_only",
+        "volumeEvidence": "Exact registered retailer page title confirms 150g; separate official brand page and exact raw image not verified.",
+        "visualStatus": "unverified",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted official or retailer image with visible product identification; no domain-wide collection authorization."
+      }
+    },
+    "notes": [
+      "Existing Derma Factory cleanser/cream records and hashes were reused; direct reader attempts on previously decoded cerapanthenol and tranexamic acid cream URLs failed, no image redownload or new visual approval. SSG and Koreadepart list exact niacinamide 10% cleanser 100g as alternate references, but no permitted raw image verified.",
+      "No new collection run after 49445729984 found in latest repository runs. Latest actual scheduled photo run 49326674074 succeeded; main cron remains 20 * * * *. PR 529 and 890 already merged; PR 470 open, mergeability not resolved in current REST response. No merge or deployment.",
+      "Current three references are new to ledger, raw main identity checked but latest effective row membership not independently exported. Prior 16 pilot records retained; no duplicate image collection or new approval."
+    ]
   }
 }
