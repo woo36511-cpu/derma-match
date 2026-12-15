@@ -18500,5 +18500,58 @@
       "Latest actual collection was previous successful dispatch. Recovery job at 09:17 KST reported recent/active collection, no dispatch. Actual latest main search export not rerun in this turn.",
       "Public production web reader still inaccessible; actual search/recommendation rendering unverified. Five existing Sothys candidate visuals could not be opened; prior hashes preserved. No technical approval or new actual photo acquisition claimed."
     ]
+  },
+  "photoReferenceResearch20261215_10": {
+    "checkedAt": "2026-12-15 KST 10h",
+    "collectionRun": 49432649628,
+    "persistCommit": "1ce1303f13d2c4a44e40e51c46dbf7a918e8313d",
+    "latestVerifiedCollectorMetrics": {
+      "effectiveRows": 8686,
+      "missingImageReference": 4015,
+      "missingWithoutRegisteredSource": 3518,
+      "checkpointCount": 3573,
+      "rawCheckpointReviewRequired": 389,
+      "technicalHoldCount": 144,
+      "publicationReadyCount": 5,
+      "reviewQueueCount": 429,
+      "pythonTestsPassed": 94,
+      "appTestsPassed": 24,
+      "attempted": 1,
+      "firstAttempts": 1,
+      "newOfficialCandidates": 1,
+      "existingPhotoAuditChecked": 20,
+      "reusedReviewedCatalogSourceCount": 0
+    },
+    "mainPhotoMapCount": 542,
+    "productionSourcePhotoMapCount": 542,
+    "productionSourcePhotoMapBlobSha": "c7be275730f81521703cac7afe7dcef50b5180d5",
+    "productionDeployment": "https://vercel.com/woominhyeok-s-projects/derma-match/23WNgzgL1FQwpLvJVXFp2hQWoeiS",
+    "records": {
+      "listed:bb90ded0ef08ce5e52a6a4e0": {
+        "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+        "name": "그레이멜린 그린라이트 클렌징 오일 400ml",
+        "referencePage": "https://m.graymelin.com/product/zoom.html?product_no=400",
+        "officialDetailPage": "https://www.graymelin.com/product/그린라이트-클렌징오일-400ml-산뜻진정/400/category/4/display/1/",
+        "image": "https://www.graymelin.com/web/product/big/202612/eac6a0630c83026be8421bc9ea1cb4b2.jpg",
+        "sha256": "5d8f73aa6e18a60d8bba87a9148b1972cd2362bfb70d713f67bd788720b39a7d",
+        "sourceType": "official",
+        "binaryEvidence": "Run 49432649628 completed collect/persist; current checkpoint confirms JPEG, hash, title match; not re-collected.",
+        "volumeEvidence": "Official zoom disclosure confirms 400ml; indexed official product page body confirms 400ml but its search title says 500ml. Do not approve until actual label/packaging confirms exact 400ml.",
+        "alternateReferences": [
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144851",
+          "https://item.gmarket.co.kr/Item?goodsCode=1855238908"
+        ],
+        "alternateSourceNote": "Retail pages identify 400ml; Gmarket seller is brand company. No independent image visual or reuse approval; no new hosts admitted.",
+        "visualStatus": "web_reader_image_unavailable; local DNS resolution failure",
+        "rightsStatus": "unverified; agreement page unavailable",
+        "publicationAllowed": false,
+        "nextAction": "Use existing verified candidate and exact 400ml packaging visual check; if mismatch find permitted alternate. No repeat binary collection."
+      }
+    },
+    "notes": [
+      "PR #470 remains nonmergeable; #529 merged; main cron 20 * * * * and deploymentEnabled=false. Latest recovery workflow dispatched collection successfully; not counted as scheduled event.",
+      "Initial 16 in durable audit ledger: 14 decoded review-only, 2 hold, seven approval records; none in current official photo map. Existing evidence retained.",
+      "Actual production search/recommendation image rendering not verified; no new approval, main change, deployment, or duplicate execution."
+    ]
   }
 }
