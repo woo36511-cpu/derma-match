@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:35:34.504Z",
-  "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
-  "previousVerifiedFormulaRecords": 509,
+  "updatedAt": "2026-12-15T12:45:59.937Z",
+  "catalogCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+  "previousVerifiedFormulaRecords": 447,
   "lastCheckedLookupId": "listed:0f1cfd6ebed9a5b4de9562a8",
   "nextLookupIds": [
     "listed:e841a7725722cec378a86f78",
@@ -37446,10 +37446,12 @@
       "ingredientCount": 70,
       "version": "국내 공식 상품 53의 50ml 본품 고시",
       "baseFormulaLookupId": "lookup:numbuzin:53",
-      "status": "verified_domestic_formula_reused_pending_ci",
-      "publication": "pr_open_ci_pending",
+      "status": "verified_domestic_formula_merged_main",
+      "publication": "merged_pr_998",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/998",
-      "prHead": "68d08844bf84b7695fb487764b5e441c2a1dee84"
+      "prHead": "68d08844bf84b7695fb487764b5e441c2a1dee84",
+      "mergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "mergedAt": "2026-12-15T12:45:59.937Z"
     },
     {
       "id": "listed:d1599f5d827a93f47071776a",
@@ -37506,10 +37508,12 @@
       "ingredientCount": 35,
       "version": "국내 공식 상품 49의 200ml 본품 고시",
       "baseFormulaLookupId": "lookup:numbuzin:49",
-      "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_open_ci_pending",
+      "status": "verified_domestic_formula_merged_main",
+      "publication": "merged_pr_998",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/998",
-      "prHead": "68d08844bf84b7695fb487764b5e441c2a1dee84"
+      "prHead": "68d08844bf84b7695fb487764b5e441c2a1dee84",
+      "mergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "mergedAt": "2026-12-15T12:45:59.937Z"
     },
     {
       "id": "listed:0f1cfd6ebed9a5b4de9562a8",
@@ -37562,10 +37566,12 @@
       ],
       "ingredientCount": 32,
       "version": "국내 공식 상품 527의 32g 본품 고시",
-      "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_open_ci_pending",
+      "status": "verified_domestic_formula_merged_main",
+      "publication": "merged_pr_998",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/998",
-      "prHead": "68d08844bf84b7695fb487764b5e441c2a1dee84"
+      "prHead": "68d08844bf84b7695fb487764b5e441c2a1dee84",
+      "mergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "mergedAt": "2026-12-15T12:45:59.937Z"
     },
     {
       "id": "listed:fc3d28ffa25bbd5a7ef13c12",
@@ -37590,14 +37596,14 @@
   ],
   "counts": {
     "searchEligible": 8657,
-    "verifiedInMain": 515,
-    "pendingInMain": 8142,
+    "verifiedInMain": 518,
+    "pendingInMain": 8139,
     "verifiedLedgerOnly": 14
   },
-  "catalogCountCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
+  "catalogCountCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
   "lastBatch": {
-    "checkedAt": "2026-12-15T11:22:14.854Z",
-    "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
+    "checkedAt": "2026-12-15T12:45:59.937Z",
+    "catalogCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
     "lookupIds": [
       "listed:8fcc8b2eeefc41431a3e7290",
       "listed:d1599f5d827a93f47071776a",
@@ -37616,17 +37622,22 @@
       "listed:3337e54aefb40d4316e58b80",
       "listed:9f1c45cbbe49ffcb62284284"
     ],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:8fcc8b2eeefc41431a3e7290",
+      "listed:d1599f5d827a93f47071776a",
+      "listed:0f1cfd6ebed9a5b4de9562a8"
+    ],
     "counts": {
       "newlyVerifiedSources": 2,
       "newHolds": 1,
       "reused": 3,
-      "newlyMerged": 0,
-      "pendingInMain": 8142,
-      "pendingCountBasis": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
-      "pendingCountStatus": "previous_full_search_audit",
+      "newlyMerged": 3,
+      "pendingInMain": 8139,
+      "pendingCountBasis": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "pendingCountStatus": "incremental_from_latest_full_search_audit",
       "retailRows": 4411,
-      "retailExactDirectVerified": 154
+      "retailExactDirectVerified": 158,
+      "retailWithoutDirectFormula": 4253
     },
     "validation": {
       "pr": 998,
@@ -37637,7 +37648,7 @@
         "listed:d1599f5d827a93f47071776a",
         "listed:0f1cfd6ebed9a5b4de9562a8"
       ],
-      "status": "ci_pending_after_source_and_test_correction",
+      "status": "success",
       "regressionRunId": 49527956818,
       "readOnlyReplayRunId": 49527956897,
       "priorFailedHead": "fd21bf4e1a7abac9ffb2be0332708538a84ca040",
@@ -37664,9 +37675,44 @@
         }
       ],
       "existingDirectFormulaRecordsPreserved": 445,
-      "readOnlyReplayConclusion": "success"
+      "readOnlyReplayConclusion": "success",
+      "ciStatus": "success",
+      "mergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "qualificationProposalRunId": 49527957058,
+      "qualificationDryRunId": 49527956899,
+      "basicCareContractRunId": 49527956881,
+      "serialManyoRunId": 49527956833,
+      "serialThreeBatchesRunId": 49527956825,
+      "serialBiodermaRunId": 49527956823,
+      "preservation": {
+        "prior": 445,
+        "after": 447,
+        "removed": [],
+        "changed": [],
+        "added": [
+          "lookup:numbuzin:49",
+          "listed:0f1cfd6ebed9a5b4de9562a8"
+        ],
+        "listedFormulaSourceAdded": [
+          "listed:8fcc8b2eeefc41431a3e7290",
+          "listed:d1599f5d827a93f47071776a",
+          "listed:0f1cfd6ebed9a5b4de9562a8"
+        ]
+      },
+      "mergeGuard": {
+        "checkedAt": "2026-12-15T12:45:59.937Z",
+        "result": "clear",
+        "checkedStatuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "activePublicationRuns": []
+      }
     },
-    "mergeStatus": "pr_998_open_ci_pending",
+    "mergeStatus": "pr_998_merged",
     "nextLookupIds": [
       "listed:e841a7725722cec378a86f78",
       "listed:82b94c90d0d1ab0ebb4d377a",
@@ -38002,7 +38048,7 @@
       }
     ]
   },
-  "mergeCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
+  "mergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
   "countMethod": "이전 전체 검색 감사 8,647건에 이후 main의 검색 전용 10건(#989 2건, #993 8건)을 더하고, #991의 기존 공식 처방 연결 1건과 신규 전성분 1건을 검수 완료로 반영한 증분 집계. 최신 retail 4,407행·직접/별칭 연결 검수 155행은 별도 교차 확인.",
   "outOfScopeLookupIds": [
     {
@@ -44613,7 +44659,10 @@
         "removedComparedToFailedHead": [],
         "testsPassed": 2678,
         "repositoryWritten": false
-      }
+      },
+      "prMergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "mainMergeStatus": "merged",
+      "repositoryWritten": false
     }
   },
   "pendingPublication": null,
@@ -47102,6 +47151,19 @@
         "listed:916e8fa329e24260b4132de0",
         "lookup:curealoe:599"
       ]
+    },
+    {
+      "checkedAt": "2026-12-15T12:45:59.937Z",
+      "pr": 998,
+      "head": "68d08844bf84b7695fb487764b5e441c2a1dee84",
+      "mergeCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
+      "lookupIds": [
+        "listed:8fcc8b2eeefc41431a3e7290",
+        "listed:d1599f5d827a93f47071776a",
+        "listed:0f1cfd6ebed9a5b4de9562a8"
+      ],
+      "result": "merged_after_full_ci_and_read_only_replay",
+      "productionDeploymentRequested": false
     }
   ],
   "newSearchIntake": {
@@ -47575,21 +47637,7 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [
-    {
-      "pr": 998,
-      "head": "68d08844bf84b7695fb487764b5e441c2a1dee84",
-      "baseCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
-      "lookupIds": [
-        "listed:8fcc8b2eeefc41431a3e7290",
-        "listed:d1599f5d827a93f47071776a",
-        "listed:0f1cfd6ebed9a5b4de9562a8"
-      ],
-      "status": "ci_pending_after_source_and_test_correction",
-      "regressionRunId": 49527956818,
-      "readOnlyReplayRunId": 49527956897
-    }
-  ],
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:e841a7725722cec378a86f78",
