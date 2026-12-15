@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:10:00Z",
+  "updatedAt": "2026-12-15T07:46:35Z",
   "baseCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "연작",
+  "nextBrandKey": "오가나셀",
   "counts": {
     "queue": 475,
-    "brandsChecked": 310,
+    "brandsChecked": 311,
     "brandsFullyCovered": 22,
-    "newCandidates": 224,
-    "pendingPublication": 157
+    "newCandidates": 232,
+    "pendingPublication": 165
   },
   "brands": {
     "스콧해미쉬": {
@@ -2833,13 +2833,13 @@
         "note": "Face Care 기존 5개 재확인. 이전 후보 2개 ID 유지. 독립 국내 브랜드관 전수는 기존 미확인 그대로."
       },
       "lastRecheck": {
-        "checkedAt": "2026-12-15T00:55:50Z",
+        "checkedAt": "2026-12-15T07:46:35Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
         "listed": 5,
         "status": "official_face_care_page_reconciled",
-        "observation": "페이스크림 793과 집중보호크림 797은 모두 기존 검색 등록. 마리골드·징크·실버크림은 기존 범위 기록과 대조. 국내 판매처 브랜드관은 여전히 부분 확인.",
-        "newCandidates": []
+        "newCandidates": [],
+        "observation": "Face Care 현행 공개 5개를 기존 5개 ID와 대조. 독립 판매처 브랜드관 전수는 잔여."
       }
     },
     "프랭클리": {
@@ -70996,18 +70996,357 @@
       ],
       "unconfirmed": [],
       "nextAction": "검색 등록 2건은 PR #989로 main 병합 완료. 운영은 직전 요청 후 최소 6시간이 되는 2026-12-15 18:47 KST 이후 기존 구간 게이트와 최신 main CI를 다시 확인."
+    },
+    "연작": {
+      "brand": "연작",
+      "aliases": [
+        "YUNJAC"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-15T07:46:35Z",
+      "categories": {
+        "cleanser": "공식 5개. 폼·오일·인퓨전 3건 제출, 파우더 포장 2개 대조 대기.",
+        "toner": "공식 6개. 2건 제출, 기존 카밍 토너 150ml 대조, 패드·자목숙·트리트먼트 토너 확인 대기.",
+        "serum": "공식 8개. 2건 제출, 75ml 2종과 리뉴잉 대기. 마더후드 세트 제외, 자목숙 에센스 및 에센스 로션 대조 대기.",
+        "moisturizer": "공식 크림 5개. 전초 에센셜 1건 제출, 프렙·카밍 기존 상품 확인. 자목숙 및 백년초 용량 변형 대조 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.yunjac.com/ko/product/category/100000016",
+          "scope": "제품유형별 전체",
+          "status": "first_20_of_39_only",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "rowsSeen": 20
+        },
+        {
+          "url": "https://www.yunjac.com/ko/product/category/100000026",
+          "scope": "세안제",
+          "status": "category_displayed_count_reconciled",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "rowsSeen": 5
+        },
+        {
+          "url": "https://www.yunjac.com/ko/product/category/100000025",
+          "scope": "토너",
+          "status": "category_displayed_count_reconciled",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "rowsSeen": 6
+        },
+        {
+          "url": "https://www.yunjac.com/ko/product/category/100000024",
+          "scope": "에센스·앰플",
+          "status": "category_displayed_count_reconciled",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "rowsSeen": 8
+        },
+        {
+          "url": "https://www.yunjac.com/ko/product/category/100000017",
+          "scope": "크림",
+          "status": "category_displayed_count_reconciled",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "rowsSeen": 5
+        },
+        {
+          "url": "https://www.yunjac.com/ko/sitemap",
+          "scope": "공개 메뉴 사이트맵 및 공식 판매 채널 링크",
+          "status": "public_navigation_checked"
+        },
+        {
+          "url": "https://www.shinsegaev.com/store/yunjac",
+          "scope": "국내 자사 판매처 브랜드관 및 본품 상세 8건 교차 확인",
+          "status": "product_details_checked_listing_pagination_unconfirmed",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.ssg.com/disp/brandShop.ssg?brandId=3000009118",
+          "scope": "공개 조회만 사용한 브랜드관 보조 대조",
+          "status": "public_index_only",
+          "lastPage": null
+        }
+      ],
+      "existingLookupIds": [
+        "listed:ae8ea0f048a42825002d565a",
+        "listed:c698ac84a22a5fcc9e5030c3",
+        "listed:e588170f455f850755ed0036",
+        "listed:c64fc19c15962dd097adb932",
+        "listed:4d7e65dd1daaf9199ba1a220",
+        "listed:d5caaa839c1a33d3d893afeb"
+      ],
+      "candidates": [
+        {
+          "id": "listed:de22c662367d4a19802cec03",
+          "name": "연작 전초 폼 클렌저 120ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "100001350",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001350",
+          "image": "https://www.yunjac.com/public/2020/09/8/15/1/53/2e0d3140-af6c-4dd1-b4c7-c354ff6ca8d5.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012326950",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "temporarily_sold_out",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:09f6a6c5085db024416b00a7",
+          "name": "연작 전초 클렌징 오일 200ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "100001312",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001312",
+          "image": "https://www.yunjac.com/public/batch/prods/111200001.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012327107",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "sold_out_observed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:dc9be3e10b2f411f0b99f907",
+          "name": "연작 전초 클렌징 인퓨전 200ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "100001313",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001313",
+          "image": "https://www.yunjac.com/public/batch/prods/111200002.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012327108",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "unconfirmed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:7446dea5dd126a767000c43a",
+          "name": "연작 백년초 & 우질두 수분 진정 토너 150ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "100001324",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001324",
+          "image": "https://www.yunjac.com/public/batch/prods/111200023.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012326956",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "unconfirmed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:bb9b215e8ad066b6e6cdfbf3",
+          "name": "연작 리커버링 앰플 30ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "100001379",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001379",
+          "image": "https://www.yunjac.com/public/2023/10/24/8/42/38/ca27e249-bd8c-4409-a396-66e5e7813b6f.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2310923013",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "unconfirmed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:38bb06ca23b1a33d69323e2d",
+          "name": "연작 전초 에센셜 크림 50ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "100001309",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001309",
+          "image": "https://www.yunjac.com/public/batch/prods/111200008.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012326973",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "unconfirmed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:3e3c5bf109e2db068bb484aa",
+          "name": "연작 전초 에센셜 토너 150ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "100001311",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001311",
+          "image": "https://www.yunjac.com/public/batch/prods/111200005.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012326954",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "unconfirmed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        },
+        {
+          "id": "listed:e7fb63154ec0fc6c78c46f4c",
+          "name": "연작 브라이트닝 앰플 30ml",
+          "brand": "연작",
+          "brandAlias": "YUNJAC",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "100001380",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001380",
+          "image": "https://www.yunjac.com/public/2023/11/24/16/23/58/b8acabf3-6964-4300-a6b1-15efc7ec6611.png",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "domesticRetailEvidence": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2312010155",
+          "market": "KR",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "discontinuedStatus": "not_indicated",
+          "stockStatus": "unconfirmed",
+          "status": "search_pr_ci_pending",
+          "pr": 993,
+          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        }
+      ],
+      "held": [
+        {
+          "sourceProductId": "100001315",
+          "name": "전초 데일리 폼 앤 엑스폴리언트",
+          "category": "cleanser",
+          "volume": "2g×30",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001315",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "80g 바틀과 같은 제품군. 낱개 파우치와 바틀의 동일 처방·구매 옵션 및 국내 판매 상세 대조 후 신규 건수 결정."
+        },
+        {
+          "sourceProductId": "100001378",
+          "name": "전초 데일리 폼 앤 엑스폴리언트 바틀",
+          "category": "cleanser",
+          "volume": "80g",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001378",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "파우치 2g×30과 분리 판매되는 포장. 동일 처방과 구매 옵션 대조 필요."
+        },
+        {
+          "sourceProductId": "100001308",
+          "name": "전초 컨센트레이트",
+          "category": "serum",
+          "volume": "75ml",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001308",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "기존 40ml 등록 유지. 75ml의 국내 판매 옵션 및 동일 처방 여부 확인 필요."
+        },
+        {
+          "sourceProductId": "100001371",
+          "name": "카밍&컴포팅 앰플",
+          "category": "serum",
+          "volume": "75ml",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001371",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "기존 40ml 등록 유지. 75ml의 별도 구매 옵션 및 동일 처방 여부 확인 필요."
+        },
+        {
+          "sourceProductId": "100001362",
+          "name": "백년초&우질두 수분 진정 에센스 로션",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001362",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "카밍&컴포팅 에멀전과 제품명 및 라인 구성이 다름. 공식 구분 및 국내 판매 상세 재확인."
+        },
+        {
+          "sourceProductId": "100001320",
+          "name": "자목숙 안티에이징 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001320",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "공식 제품 상세는 확인. 연결 판매 상세 조회 불가, 단품 구매 및 버전 대조 대기."
+        },
+        {
+          "sourceProductId": "100001384",
+          "name": "리뉴잉 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "listingUrl": "https://www.yunjac.com/ko/product/view/100001384",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-15T07:46:35Z",
+          "reason": "공식 제품 상세는 확인. 연결 판매 상세 조회 불가, 검색에서 본 증정 구성과 별도 국내 단품 상세 대조 필요."
+        }
+      ],
+      "unconfirmed": [
+        "전체 목록 39개 중 20개 카드 확인. 스크롤 뒤에도 나머지 카드 및 일반 다음 페이지 제어를 확인하지 못함.",
+        "공식 알파낙스·스킨퍼펙팅 별도 목록은 메뉴 경로만 확인. 자사몰·SSG 판매처 브랜드관 마지막 페이지 미확인.",
+        "에멀전 125ml의 검색 분류 확인 대기. 기존 ID를 유지하고 공식 동일품 및 보습 용도를 대조할 예정."
+      ],
+      "nextAction": "열린 PR #993의 전체 CI를 확인하고 검색 병합. 남은 공식 전체 목록, 알파낙스·스킨퍼펙팅, 신세계V 목록 끝과 미확인 SKU 보완."
     }
   },
   "publication": {
     "checkedAt": "2026-12-15T07:10:00Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T07:10:00Z",
-      "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_queued",
+      "checkedAt": "2026-12-15T07:46:35Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "latestRequestAt": "2026-12-15T03:47:40.689Z",
       "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
       "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
       "latestMainRunId": 49485492456,
-      "latestMainCiStatus": "queued",
+      "latestMainCiStatus": "success",
       "requestCreated": false,
       "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
       "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
@@ -71022,7 +71361,7 @@
           962
         ],
         "approvedProductionMigrationApplied": false,
-        "dbPrerequisitesStatus": "no_formal_migration_in_962",
+        "dbPrerequisitesStatus": "PR 962 open, SQL draft and DB test only; formal migration not verified",
         "liveAdaptiveRecheckStatus": "not_individually_verified"
       }
     },
@@ -71676,10 +72015,14 @@
     "latestVerifiedMainCandidate": "056b311e04cb8ce7f950477031307b6d2a8d8694",
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-15T07:10:00Z",
+      "checkedAt": "2026-12-15T07:46:35Z",
       "productionCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
       "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
-      "status": "ahead_pending_ci_and_interval"
+      "status": "ahead",
+      "aheadBy": 10,
+      "behindBy": 0,
+      "ciRunId": 49485492456,
+      "ciConclusion": "success"
     },
     "latestVercelRequestChecked": {
       "id": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
@@ -72502,60 +72845,58 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T06:44:00Z",
+    "checkedAt": "2026-12-15T07:46:35Z",
     "checkedBrands": [
-      "엠브리올리스"
+      "연작"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 2,
-    "newCandidateProductLines": 2,
-    "mainSearchRegistered": [
-      "listed:4891e935ee1b0dc4a3b8f412",
-      "listed:be836a474b392cb7c5243294"
+    "recheckedBrands": [
+      "비오투름"
     ],
-    "reconciledPriorSearchRegistrations": [],
+    "newCandidates": 8,
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "연작",
+    "nextBrandKey": "오가나셀",
     "blockedSources": [],
-    "unconfirmedSources": [],
+    "unconfirmedSources": [
+      "전체 목록 39개 중 20개 카드 확인. 스크롤 뒤에도 나머지 카드 및 일반 다음 페이지 제어를 확인하지 못함.",
+      "공식 알파낙스·스킨퍼펙팅 별도 목록은 메뉴 경로만 확인. 자사몰·SSG 판매처 브랜드관 마지막 페이지 미확인.",
+      "에멀전 125ml의 검색 분류 확인 대기. 기존 ID를 유지하고 공식 동일품 및 보습 용도를 대조할 예정."
+    ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 310,
+      "brandsChecked": 311,
       "brandsFullyCovered": 22,
-      "newCandidates": 224,
-      "pendingPublication": 157,
-      "percent": 65.3
+      "newCandidates": 232,
+      "pendingPublication": 165,
+      "percent": 65.5
     },
     "latestObservedMain": "548c694603933c3845e29417e7ccd72c157dc9da",
     "searchPrs": [
       {
-        "pr": 989,
-        "head": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
-        "status": "merged_main_ci_queued_awaiting_production",
-        "mergeCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
+        "pr": 993,
+        "head": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52",
+        "status": "open_ci_pending",
         "lookupIds": [
-          "listed:4891e935ee1b0dc4a3b8f412",
-          "listed:be836a474b392cb7c5243294"
+          "listed:de22c662367d4a19802cec03",
+          "listed:09f6a6c5085db024416b00a7",
+          "listed:dc9be3e10b2f411f0b99f907",
+          "listed:7446dea5dd126a767000c43a",
+          "listed:bb9b215e8ad066b6e6cdfbf3",
+          "listed:38bb06ca23b1a33d69323e2d",
+          "listed:3e3c5bf109e2db068bb484aa",
+          "listed:e7fb63154ec0fc6c78c46f4c"
         ],
-        "workflowRuns": [
-          49481266718,
-          49481266703,
-          49481266681,
-          49481266604
-        ],
-        "mainRunId": 49485492456,
-        "mainRunStatus": "queued",
-        "mainRunConclusion": null
+        "mainSearchRegistered": 0
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-15T07:10:00Z",
-      "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_queued",
+      "checkedAt": "2026-12-15T07:46:35Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "latestRequestAt": "2026-12-15T03:47:40.689Z",
       "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
       "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
       "latestMainRunId": 49485492456,
-      "latestMainCiStatus": "queued",
+      "latestMainCiStatus": "success",
       "requestCreated": false,
       "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
       "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
@@ -72570,90 +72911,65 @@
           962
         ],
         "approvedProductionMigrationApplied": false,
-        "dbPrerequisitesStatus": "no_formal_migration_in_962",
+        "dbPrerequisitesStatus": "PR 962 open, SQL draft and DB test only; formal migration not verified",
         "liveAdaptiveRecheckStatus": "not_individually_verified"
       }
     },
     "previousBatch": {
-      "checkedAt": "2026-12-15T06:13:32.212Z",
+      "checkedAt": "2026-12-15T06:44:00Z",
       "checkedBrands": [
-        "엠도씨"
+        "엠브리올리스"
       ],
       "recheckedBrands": [],
-      "newCandidates": 8,
-      "newCandidateProductLines": 8,
+      "newCandidates": 2,
+      "newCandidateProductLines": 2,
       "mainSearchRegistered": [
-        "listed:e841a7725722cec378a86f78",
-        "listed:82b94c90d0d1ab0ebb4d377a",
-        "listed:4937b1af2b4fc989d733944c",
-        "listed:8ecacb528b7f5c153590a7c1"
+        "listed:4891e935ee1b0dc4a3b8f412",
+        "listed:be836a474b392cb7c5243294"
       ],
-      "reconciledPriorSearchRegistrations": [
-        "listed:77590c861390f3816b07dea4",
-        "listed:8f3742df70cce866a93db4e4",
-        "listed:6d0976810fef42c815f224be",
-        "listed:3661abd5a6970d4960e646f3"
-      ],
+      "reconciledPriorSearchRegistrations": [],
       "productionSearchVerified": [],
-      "nextBrandKey": "엠브리올리스",
+      "nextBrandKey": "연작",
       "blockedSources": [],
-      "unconfirmedSources": [
-        "전체상품 및 네 대상 카테고리의 1페이지와 표시 건수는 확인했으나 공개 조회 도구에서 page=2 직접 확인이 되지 않아 실제 마지막 페이지는 미확인.",
-        "스킨/토너의 시카 클리어 패드·울트라 오일 세럼 미스트와 기타 항목은 공식 상세 용도·사진·정확 용량 대조 후 등록.",
-        "세트·여행용 미니·올인원·선케어·아이크림은 이번 신규 검색 범위에서 제외."
-      ],
+      "unconfirmedSources": [],
       "cumulativeProgress": {
         "queue": 475,
-        "brandsChecked": 309,
-        "brandsFullyCovered": 21,
-        "newCandidates": 222,
+        "brandsChecked": 310,
+        "brandsFullyCovered": 22,
+        "newCandidates": 224,
         "pendingPublication": 157,
-        "percent": 65.1
+        "percent": 65.3
       },
-      "latestObservedMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
+      "latestObservedMain": "548c694603933c3845e29417e7ccd72c157dc9da",
       "searchPrs": [
         {
-          "pr": 983,
-          "head": "09c4ae591d8e3d48e69f6ebc3df5755d3bf73757",
-          "status": "reconciled_merged_main",
-          "mergeCommit": "3224492973e4fd36da3c51650d4735816ce24646",
+          "pr": 989,
+          "head": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
+          "status": "merged_main_ci_queued_awaiting_production",
+          "mergeCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
           "lookupIds": [
-            "listed:77590c861390f3816b07dea4",
-            "listed:8f3742df70cce866a93db4e4",
-            "listed:6d0976810fef42c815f224be",
-            "listed:3661abd5a6970d4960e646f3"
-          ]
-        },
-        {
-          "pr": 984,
-          "head": "17c776a8bc1b0b46b09bb910fc24abfc21c7ed02",
-          "status": "merged_main_ci_success_awaiting_production",
-          "mergeCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
-          "lookupIds": [
-            "listed:e841a7725722cec378a86f78",
-            "listed:82b94c90d0d1ab0ebb4d377a",
-            "listed:4937b1af2b4fc989d733944c",
-            "listed:8ecacb528b7f5c153590a7c1"
+            "listed:4891e935ee1b0dc4a3b8f412",
+            "listed:be836a474b392cb7c5243294"
           ],
           "workflowRuns": [
-            49465878856,
-            49465878875,
-            49465879027,
-            49465878886
+            49481266718,
+            49481266703,
+            49481266681,
+            49481266604
           ],
-          "mainRunId": 49472788873,
-          "mainRunStatus": "completed",
-          "mainRunConclusion": "success"
+          "mainRunId": 49485492456,
+          "mainRunStatus": "queued",
+          "mainRunConclusion": null
         }
       ],
       "publication": {
-        "checkedAt": "2026-12-15T06:15:28.454Z",
-        "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_in_progress",
+        "checkedAt": "2026-12-15T07:10:00Z",
+        "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_queued",
         "latestRequestAt": "2026-12-15T03:47:40.689Z",
         "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
-        "latestMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
-        "latestMainRunId": 49476854248,
-        "latestMainCiStatus": "in_progress",
+        "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
+        "latestMainRunId": 49485492456,
+        "latestMainCiStatus": "queued",
         "requestCreated": false,
         "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
         "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
@@ -72673,260 +72989,199 @@
         }
       },
       "previousBatch": {
-        "checkedAt": "2026-12-15T03:51:21Z",
+        "checkedAt": "2026-12-15T06:13:32.212Z",
         "checkedBrands": [
-          "엑시스와이"
+          "엠도씨"
         ],
+        "recheckedBrands": [],
         "newCandidates": 8,
+        "newCandidateProductLines": 8,
         "mainSearchRegistered": [
-          "listed:d1ffa9dc09eb9d9e9cc99389"
+          "listed:e841a7725722cec378a86f78",
+          "listed:82b94c90d0d1ab0ebb4d377a",
+          "listed:4937b1af2b4fc989d733944c",
+          "listed:8ecacb528b7f5c153590a7c1"
         ],
-        "productionSearchVerified": [
-          {
-            "name": "APLB 아젤라산 펩타이드 페이셜 크림",
-            "volume": "55ml",
-            "category": "moisturizer",
-            "observed": "운영 검색에 정확한 제품명·로션/크림 분류·판매처·루틴 담기 표시"
-          }
+        "reconciledPriorSearchRegistrations": [
+          "listed:77590c861390f3816b07dea4",
+          "listed:8f3742df70cce866a93db4e4",
+          "listed:6d0976810fef42c815f224be",
+          "listed:3661abd5a6970d4960e646f3"
         ],
-        "nextBrandKey": "엠도씨",
+        "productionSearchVerified": [],
+        "nextBrandKey": "엠브리올리스",
+        "blockedSources": [],
         "unconfirmedSources": [
-          "홈 전용 상품과 All 목록 차이, 세안제 전용 분류·공개 사이트맵, 올리브영 브랜드관 전 범위. 네이버 등 미승인 대량 경로 미사용."
+          "전체상품 및 네 대상 카테고리의 1페이지와 표시 건수는 확인했으나 공개 조회 도구에서 page=2 직접 확인이 되지 않아 실제 마지막 페이지는 미확인.",
+          "스킨/토너의 시카 클리어 패드·울트라 오일 세럼 미스트와 기타 항목은 공식 상세 용도·사진·정확 용량 대조 후 등록.",
+          "세트·여행용 미니·올인원·선케어·아이크림은 이번 신규 검색 범위에서 제외."
         ],
         "cumulativeProgress": {
           "queue": 475,
-          "brandsChecked": 308,
+          "brandsChecked": 309,
           "brandsFullyCovered": 21,
-          "newCandidates": 214,
-          "pendingPublication": 157
+          "newCandidates": 222,
+          "pendingPublication": 157,
+          "percent": 65.1
         },
-        "latestObservedMain": "2f21279caa10625f810d7157c05bbfb54463a690",
+        "latestObservedMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
         "searchPrs": [
-          {
-            "pr": 975,
-            "status": "merged_main_awaiting_production",
-            "mergeCommit": "2f21279caa10625f810d7157c05bbfb54463a690"
-          },
           {
             "pr": 983,
             "head": "09c4ae591d8e3d48e69f6ebc3df5755d3bf73757",
-            "status": "ci_pending",
+            "status": "reconciled_merged_main",
+            "mergeCommit": "3224492973e4fd36da3c51650d4735816ce24646",
             "lookupIds": [
               "listed:77590c861390f3816b07dea4",
               "listed:8f3742df70cce866a93db4e4",
               "listed:6d0976810fef42c815f224be",
               "listed:3661abd5a6970d4960e646f3"
             ]
+          },
+          {
+            "pr": 984,
+            "head": "17c776a8bc1b0b46b09bb910fc24abfc21c7ed02",
+            "status": "merged_main_ci_success_awaiting_production",
+            "mergeCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+            "lookupIds": [
+              "listed:e841a7725722cec378a86f78",
+              "listed:82b94c90d0d1ab0ebb4d377a",
+              "listed:4937b1af2b4fc989d733944c",
+              "listed:8ecacb528b7f5c153590a7c1"
+            ],
+            "workflowRuns": [
+              49465878856,
+              49465878875,
+              49465879027,
+              49465878886
+            ],
+            "mainRunId": 49472788873,
+            "mainRunStatus": "completed",
+            "mainRunConclusion": "success"
           }
         ],
         "publication": {
-          "status": "ready_alias_and_representative_ui_verified",
-          "requestedAt": "2026-12-15T03:47:36Z",
-          "createdAt": "2026-12-15T03:47:40.689Z",
-          "checkedAt": "2026-12-15T03:51:21Z",
-          "sha": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+          "checkedAt": "2026-12-15T06:15:28.454Z",
+          "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_in_progress",
+          "latestRequestAt": "2026-12-15T03:47:40.689Z",
+          "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
+          "latestMain": "e2c1bdef3f45420ba41516e888a56912732c4c37",
+          "latestMainRunId": 49476854248,
+          "latestMainCiStatus": "in_progress",
+          "requestCreated": false,
           "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
-          "slotStartedAt": "2026-12-15T01:15:00.000Z",
-          "target": "production",
-          "deploymentCreated": true,
-          "alias": "dearsince.vercel.app",
-          "nextEligibleAt": "2026-12-15T09:47:40.689Z",
-          "mainWorkflowRunId": 49452194437,
-          "productionSearchVerifiedThisRun": 1
+          "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+          "aliasVerified": true,
+          "productionSearchVerifiedThisRun": 0,
+          "recommendationDeployment": {
+            "mergedPrs": [
+              959,
+              960
+            ],
+            "pendingPrs": [
+              962
+            ],
+            "approvedProductionMigrationApplied": false,
+            "dbPrerequisitesStatus": "no_formal_migration_in_962",
+            "liveAdaptiveRecheckStatus": "not_individually_verified"
+          }
         },
         "previousBatch": {
-          "checkedAt": "2026-12-15T01:54:57.459Z",
+          "checkedAt": "2026-12-15T03:51:21Z",
           "checkedBrands": [
-            "에필로우"
+            "엑시스와이"
           ],
-          "recheckedBrands": [],
-          "newCandidates": [
+          "newCandidates": 8,
+          "mainSearchRegistered": [
             "listed:d1ffa9dc09eb9d9e9cc99389"
           ],
-          "newCandidateProductLines": 1,
-          "mainSearchRegistered": [
-            "listed:5d50421518bc543b45b1ede3"
+          "productionSearchVerified": [
+            {
+              "name": "APLB 아젤라산 펩타이드 페이셜 크림",
+              "volume": "55ml",
+              "category": "moisturizer",
+              "observed": "운영 검색에 정확한 제품명·로션/크림 분류·판매처·루틴 담기 표시"
+            }
           ],
-          "reconciledPriorSearchRegistrations": [],
-          "productionSearchVerified": [],
-          "nextBrandKey": "엑시스와이",
-          "blockedSources": [],
-          "unconfirmedSources": [],
+          "nextBrandKey": "엠도씨",
+          "unconfirmedSources": [
+            "홈 전용 상품과 All 목록 차이, 세안제 전용 분류·공개 사이트맵, 올리브영 브랜드관 전 범위. 네이버 등 미승인 대량 경로 미사용."
+          ],
           "cumulativeProgress": {
-            "checked": 307,
             "queue": 475,
-            "percent": 64.6,
-            "fullyCovered": 21
+            "brandsChecked": 308,
+            "brandsFullyCovered": 21,
+            "newCandidates": 214,
+            "pendingPublication": 157
           },
-          "latestObservedMain": "15c21784e2a3d978e67597239920cadb4940ed80",
+          "latestObservedMain": "2f21279caa10625f810d7157c05bbfb54463a690",
           "searchPrs": [
             {
-              "pr": 974,
-              "head": "f3f5c8c570d872a4dd8bc59ed73157ebaa17c1eb",
-              "status": "merged_full_ci_success_main_ci_in_progress_awaiting_production",
-              "lookupIds": [
-                "listed:5d50421518bc543b45b1ede3"
-              ],
-              "mergeCommit": "15c21784e2a3d978e67597239920cadb4940ed80",
-              "workflowRuns": [
-                {
-                  "id": 49436243524,
-                  "name": "Basic care approval contract review",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 49436243531,
-                  "name": "Qualification evidence dry run",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 49436243594,
-                  "name": "Qualification approval proposal",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 49436243742,
-                  "name": "Product and app regression checks",
-                  "status": "completed",
-                  "conclusion": "success"
-                }
-              ]
+              "pr": 975,
+              "status": "merged_main_awaiting_production",
+              "mergeCommit": "2f21279caa10625f810d7157c05bbfb54463a690"
             },
             {
-              "pr": 975,
-              "head": "3122381471fee1f5e109311b55014c13d3ea3f1a",
-              "status": "open_ci_pending_remaining_regression",
+              "pr": 983,
+              "head": "09c4ae591d8e3d48e69f6ebc3df5755d3bf73757",
+              "status": "ci_pending",
               "lookupIds": [
-                "listed:d1ffa9dc09eb9d9e9cc99389"
-              ],
-              "workflowRuns": [
-                {
-                  "id": 49440957916,
-                  "name": "Basic care approval contract review",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 49440957981,
-                  "name": "Qualification evidence dry run",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 49440957939,
-                  "name": "Qualification approval proposal",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 49440957930,
-                  "name": "Product and app regression checks",
-                  "status": "in_progress",
-                  "conclusion": null
-                }
+                "listed:77590c861390f3816b07dea4",
+                "listed:8f3742df70cce866a93db4e4",
+                "listed:6d0976810fef42c815f224be",
+                "listed:3661abd5a6970d4960e646f3"
               ]
             }
           ],
           "publication": {
-            "checkedAt": "2026-12-15T01:54:57.459Z",
-            "reason": "current_1015_kst_slot_not_eligible_until_minimum_six_hour_interval_reaches_114238_kst; latest_main_ci_in_progress",
-            "latestRequestAt": "2026-12-14T20:42:38.883Z",
-            "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-            "latestMain": "15c21784e2a3d978e67597239920cadb4940ed80",
-            "latestMainRunId": 49440628301,
-            "latestMainCiStatus": "in_progress",
-            "requestCreated": false,
-            "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
-            "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
-            "aliasVerified": true,
-            "productionSearchVerifiedThisRun": 0,
-            "recommendationDeployment": {
-              "mergedPrs": [
-                959,
-                960
-              ],
-              "pendingPrs": [
-                962
-              ],
-              "approvedProductionMigrationApplied": false,
-              "dbPrerequisitesStatus": "formal_migration_not_merged_or_verified; PR 962 contains SQL draft and a DB test script"
-            }
+            "status": "ready_alias_and_representative_ui_verified",
+            "requestedAt": "2026-12-15T03:47:36Z",
+            "createdAt": "2026-12-15T03:47:40.689Z",
+            "checkedAt": "2026-12-15T03:51:21Z",
+            "sha": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+            "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
+            "slotStartedAt": "2026-12-15T01:15:00.000Z",
+            "target": "production",
+            "deploymentCreated": true,
+            "alias": "dearsince.vercel.app",
+            "nextEligibleAt": "2026-12-15T09:47:40.689Z",
+            "mainWorkflowRunId": 49452194437,
+            "productionSearchVerifiedThisRun": 1
           },
           "previousBatch": {
-            "checkedAt": "2026-12-15T01:13:56.143Z",
+            "checkedAt": "2026-12-15T01:54:57.459Z",
             "checkedBrands": [
-              "에이피엘비"
+              "에필로우"
             ],
             "recheckedBrands": [],
             "newCandidates": [
-              "listed:5d50421518bc543b45b1ede3"
+              "listed:d1ffa9dc09eb9d9e9cc99389"
             ],
             "newCandidateProductLines": 1,
             "mainSearchRegistered": [
-              "listed:712b049a69cbe88b498e8345"
+              "listed:5d50421518bc543b45b1ede3"
             ],
             "reconciledPriorSearchRegistrations": [],
             "productionSearchVerified": [],
-            "nextBrandKey": "에필로우",
+            "nextBrandKey": "엑시스와이",
             "blockedSources": [],
-            "unconfirmedSources": [
-              "전제품 107개 기초화장품 범주의 실제 마지막 5페이지 전체와 판매처 브랜드관 전수 대조는 남아 있어 전수 완료로 처리하지 않음.",
-              "현재 공식 클렌징·토너 하위 카테고리가 0개로 표시되지만 공식 홈·베스트에는 관련 제품이 노출되어 카테고리 정보가 상충함. 기존 공식 제품 ID는 유지.",
-              "상품번호 263 공식 상세의 판매 상태는 노출되나 단종 여부를 별도 확인하지 못해 단종 미확인으로 유지."
-            ],
+            "unconfirmedSources": [],
             "cumulativeProgress": {
-              "checked": 306,
+              "checked": 307,
               "queue": 475,
-              "percent": 64.4,
-              "fullyCovered": 20
+              "percent": 64.6,
+              "fullyCovered": 21
             },
-            "latestObservedMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
+            "latestObservedMain": "15c21784e2a3d978e67597239920cadb4940ed80",
             "searchPrs": [
-              {
-                "pr": 972,
-                "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
-                "status": "merged_main_ci_in_progress_awaiting_production",
-                "lookupIds": [
-                  "listed:712b049a69cbe88b498e8345"
-                ],
-                "mergeCommit": "a29761841b7a9cf3a9851494e865a40ab1c77412",
-                "workflowRuns": [
-                  {
-                    "id": 49433751424,
-                    "name": "Qualification evidence dry run",
-                    "status": "completed",
-                    "conclusion": "success"
-                  },
-                  {
-                    "id": 49433751275,
-                    "name": "Product and app regression checks",
-                    "status": "completed",
-                    "conclusion": "success"
-                  },
-                  {
-                    "id": 49433751315,
-                    "name": "Basic care approval contract review",
-                    "status": "completed",
-                    "conclusion": "success"
-                  },
-                  {
-                    "id": 49433751286,
-                    "name": "Qualification approval proposal",
-                    "status": "completed",
-                    "conclusion": "success"
-                  }
-                ]
-              },
               {
                 "pr": 974,
                 "head": "f3f5c8c570d872a4dd8bc59ed73157ebaa17c1eb",
-                "status": "open_ci_pending",
+                "status": "merged_full_ci_success_main_ci_in_progress_awaiting_production",
                 "lookupIds": [
                   "listed:5d50421518bc543b45b1ede3"
                 ],
+                "mergeCommit": "15c21784e2a3d978e67597239920cadb4940ed80",
                 "workflowRuns": [
                   {
                     "id": 49436243524,
@@ -72941,35 +73196,67 @@
                     "conclusion": "success"
                   },
                   {
-                    "id": 49436243742,
-                    "name": "Product and app regression checks",
-                    "status": "in_progress",
-                    "conclusion": null
-                  },
-                  {
                     "id": 49436243594,
                     "name": "Qualification approval proposal",
                     "status": "completed",
                     "conclusion": "success"
+                  },
+                  {
+                    "id": 49436243742,
+                    "name": "Product and app regression checks",
+                    "status": "completed",
+                    "conclusion": "success"
+                  }
+                ]
+              },
+              {
+                "pr": 975,
+                "head": "3122381471fee1f5e109311b55014c13d3ea3f1a",
+                "status": "open_ci_pending_remaining_regression",
+                "lookupIds": [
+                  "listed:d1ffa9dc09eb9d9e9cc99389"
+                ],
+                "workflowRuns": [
+                  {
+                    "id": 49440957916,
+                    "name": "Basic care approval contract review",
+                    "status": "completed",
+                    "conclusion": "success"
+                  },
+                  {
+                    "id": 49440957981,
+                    "name": "Qualification evidence dry run",
+                    "status": "completed",
+                    "conclusion": "success"
+                  },
+                  {
+                    "id": 49440957939,
+                    "name": "Qualification approval proposal",
+                    "status": "completed",
+                    "conclusion": "success"
+                  },
+                  {
+                    "id": 49440957930,
+                    "name": "Product and app regression checks",
+                    "status": "in_progress",
+                    "conclusion": null
                   }
                 ]
               }
             ],
             "publication": {
-              "checkedAt": "2026-12-15T01:13:56.143Z",
-              "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached; latest_main_ci_in_progress",
+              "checkedAt": "2026-12-15T01:54:57.459Z",
+              "reason": "current_1015_kst_slot_not_eligible_until_minimum_six_hour_interval_reaches_114238_kst; latest_main_ci_in_progress",
               "latestRequestAt": "2026-12-14T20:42:38.883Z",
               "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-              "latestMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
-              "latestMainRunId": 49436110069,
+              "latestMain": "15c21784e2a3d978e67597239920cadb4940ed80",
+              "latestMainRunId": 49440628301,
               "latestMainCiStatus": "in_progress",
               "requestCreated": false,
               "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
               "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
               "aliasVerified": true,
               "productionSearchVerifiedThisRun": 0,
-              "verifiedCandidate": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
-              "verifiedCandidateRunId": 49425349823,
               "recommendationDeployment": {
                 "mergedPrs": [
                   959,
@@ -72983,45 +73270,43 @@
               }
             },
             "previousBatch": {
-              "checkedAt": "2026-12-15T00:55:50Z",
+              "checkedAt": "2026-12-15T01:13:56.143Z",
               "checkedBrands": [
-                "에이프릴스킨"
+                "에이피엘비"
               ],
-              "recheckedBrands": [
-                "비오투름"
-              ],
+              "recheckedBrands": [],
               "newCandidates": [
-                "listed:712b049a69cbe88b498e8345"
+                "listed:5d50421518bc543b45b1ede3"
               ],
               "newCandidateProductLines": 1,
-              "mainSearchRegistered": [],
-              "reconciledPriorSearchRegistrations": [
-                "listed:ff772394b48326f412c396de",
-                "listed:9c0206d2226002549ec42933"
+              "mainSearchRegistered": [
+                "listed:712b049a69cbe88b498e8345"
               ],
+              "reconciledPriorSearchRegistrations": [],
               "productionSearchVerified": [],
-              "nextBrandKey": "에이피엘비",
+              "nextBrandKey": "에필로우",
               "blockedSources": [],
               "unconfirmedSources": [
-                "공식 스킨케어 하위 목록 4개의 첫 페이지와 표시 건수는 확인했으나 카테고리별 다음 페이지 링크를 독립 확인하지 못함.",
-                "공개 사이트맵과 허용 국내 판매처 전체 브랜드관의 잔여 범위는 미확인.",
-                "공개 sitemap.xml 및 robots.txt는 조회 도구에서 원문 확인 불가. 사이트 차단 응답 여부는 미확인."
+                "전제품 107개 기초화장품 범주의 실제 마지막 5페이지 전체와 판매처 브랜드관 전수 대조는 남아 있어 전수 완료로 처리하지 않음.",
+                "현재 공식 클렌징·토너 하위 카테고리가 0개로 표시되지만 공식 홈·베스트에는 관련 제품이 노출되어 카테고리 정보가 상충함. 기존 공식 제품 ID는 유지.",
+                "상품번호 263 공식 상세의 판매 상태는 노출되나 단종 여부를 별도 확인하지 못해 단종 미확인으로 유지."
               ],
               "cumulativeProgress": {
-                "checked": 305,
+                "checked": 306,
                 "queue": 475,
-                "percent": 64.2,
+                "percent": 64.4,
                 "fullyCovered": 20
               },
-              "latestObservedMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+              "latestObservedMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
               "searchPrs": [
                 {
                   "pr": 972,
                   "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
-                  "status": "open_ci_pending",
+                  "status": "merged_main_ci_in_progress_awaiting_production",
                   "lookupIds": [
                     "listed:712b049a69cbe88b498e8345"
                   ],
+                  "mergeCommit": "a29761841b7a9cf3a9851494e865a40ab1c77412",
                   "workflowRuns": [
                     {
                       "id": 49433751424,
@@ -73032,8 +73317,8 @@
                     {
                       "id": 49433751275,
                       "name": "Product and app regression checks",
-                      "status": "in_progress",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     },
                     {
                       "id": 49433751315,
@@ -73047,28 +73332,51 @@
                       "status": "completed",
                       "conclusion": "success"
                     }
+                  ]
+                },
+                {
+                  "pr": 974,
+                  "head": "f3f5c8c570d872a4dd8bc59ed73157ebaa17c1eb",
+                  "status": "open_ci_pending",
+                  "lookupIds": [
+                    "listed:5d50421518bc543b45b1ede3"
                   ],
-                  "previousFailedValidation": {
-                    "head": "e1f3baed5e5995659abaa08158b8243129404d64",
-                    "runIds": [
-                      49433493272,
-                      49433495295,
-                      49433493443
-                    ],
-                    "observedError": "Invalid or duplicate listed ID: listed:712b049a69cbe88b498e8345f",
-                    "cause": "25자리 해시 접두어로 인한 검색 전용 ID 스키마 오류",
-                    "correctedId": "listed:712b049a69cbe88b498e8345"
-                  }
+                  "workflowRuns": [
+                    {
+                      "id": 49436243524,
+                      "name": "Basic care approval contract review",
+                      "status": "completed",
+                      "conclusion": "success"
+                    },
+                    {
+                      "id": 49436243531,
+                      "name": "Qualification evidence dry run",
+                      "status": "completed",
+                      "conclusion": "success"
+                    },
+                    {
+                      "id": 49436243742,
+                      "name": "Product and app regression checks",
+                      "status": "in_progress",
+                      "conclusion": null
+                    },
+                    {
+                      "id": 49436243594,
+                      "name": "Qualification approval proposal",
+                      "status": "completed",
+                      "conclusion": "success"
+                    }
+                  ]
                 }
               ],
               "publication": {
-                "checkedAt": "2026-12-15T00:55:50Z",
-                "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
+                "checkedAt": "2026-12-15T01:13:56.143Z",
+                "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached; latest_main_ci_in_progress",
                 "latestRequestAt": "2026-12-14T20:42:38.883Z",
                 "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-                "latestMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
-                "latestMainRunId": 49425349823,
-                "latestMainCiStatus": "success",
+                "latestMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
+                "latestMainRunId": 49436110069,
+                "latestMainCiStatus": "in_progress",
                 "requestCreated": false,
                 "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
                 "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
@@ -73089,145 +73397,252 @@
                 }
               },
               "previousBatch": {
-                "checkedAt": "2026-12-14T22:47:28Z",
+                "checkedAt": "2026-12-15T00:55:50Z",
                 "checkedBrands": [
-                  "에이트루"
+                  "에이프릴스킨"
                 ],
                 "recheckedBrands": [
                   "비오투름"
                 ],
                 "newCandidates": [
+                  "listed:712b049a69cbe88b498e8345"
+                ],
+                "newCandidateProductLines": 1,
+                "mainSearchRegistered": [],
+                "reconciledPriorSearchRegistrations": [
                   "listed:ff772394b48326f412c396de",
                   "listed:9c0206d2226002549ec42933"
                 ],
-                "newCandidateProductLines": 2,
-                "mainSearchRegistered": [],
-                "productionSearchVerified": [
-                  "listed:041164faea168777a10b9952"
-                ],
-                "nextBrandKey": "에이프릴스킨",
+                "productionSearchVerified": [],
+                "nextBrandKey": "에이피엘비",
                 "blockedSources": [],
                 "unconfirmedSources": [
-                  "SKU 83 공식 판매 영역 50ml와 상품정보 제공고시 30ml 충돌. 현행 용량 필드 공란으로 검색 제안.",
-                  "SKU 66 공식 상단 80ml와 국내 고시 80g 차이. 해당 SKU 고시와 온누리스토어가 일치하는 80g을 채택했으며 생산 로트·정정일은 미확인.",
-                  "공개 사이트맵 및 국내 판매처의 전체 브랜드관 범위는 확인하지 못함."
+                  "공식 스킨케어 하위 목록 4개의 첫 페이지와 표시 건수는 확인했으나 카테고리별 다음 페이지 링크를 독립 확인하지 못함.",
+                  "공개 사이트맵과 허용 국내 판매처 전체 브랜드관의 잔여 범위는 미확인.",
+                  "공개 sitemap.xml 및 robots.txt는 조회 도구에서 원문 확인 불가. 사이트 차단 응답 여부는 미확인."
                 ],
                 "cumulativeProgress": {
-                  "checked": 304,
+                  "checked": 305,
                   "queue": 475,
-                  "percent": 64,
+                  "percent": 64.2,
                   "fullyCovered": 20
                 },
-                "latestObservedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+                "latestObservedMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
                 "searchPrs": [
                   {
-                    "pr": 968,
-                    "head": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa",
-                    "status": "open_ci_after_id_width_fix",
+                    "pr": 972,
+                    "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
+                    "status": "open_ci_pending",
                     "lookupIds": [
-                      "listed:ff772394b48326f412c396de",
-                      "listed:9c0206d2226002549ec42933"
+                      "listed:712b049a69cbe88b498e8345"
                     ],
-                    "priorFailedHead": "cedc595658e3e4d4c66cc0167c850eb209ce35e4",
-                    "priorFailedRunId": 49412189074,
-                    "cause": "직접 생성한 해시 접두어가 25자여서 기존 20~24자 검증 실패. 데이터·테스트를 24자로 일치시킨 뒤 재검증."
+                    "workflowRuns": [
+                      {
+                        "id": 49433751424,
+                        "name": "Qualification evidence dry run",
+                        "status": "completed",
+                        "conclusion": "success"
+                      },
+                      {
+                        "id": 49433751275,
+                        "name": "Product and app regression checks",
+                        "status": "in_progress",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 49433751315,
+                        "name": "Basic care approval contract review",
+                        "status": "completed",
+                        "conclusion": "success"
+                      },
+                      {
+                        "id": 49433751286,
+                        "name": "Qualification approval proposal",
+                        "status": "completed",
+                        "conclusion": "success"
+                      }
+                    ],
+                    "previousFailedValidation": {
+                      "head": "e1f3baed5e5995659abaa08158b8243129404d64",
+                      "runIds": [
+                        49433493272,
+                        49433495295,
+                        49433493443
+                      ],
+                      "observedError": "Invalid or duplicate listed ID: listed:712b049a69cbe88b498e8345f",
+                      "cause": "25자리 해시 접두어로 인한 검색 전용 ID 스키마 오류",
+                      "correctedId": "listed:712b049a69cbe88b498e8345"
+                    }
                   }
                 ],
                 "publication": {
-                  "checkedAt": "2026-12-14T22:47:28Z",
+                  "checkedAt": "2026-12-15T00:55:50Z",
                   "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
                   "latestRequestAt": "2026-12-14T20:42:38.883Z",
                   "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-                  "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
-                  "latestMainRunId": 49405308737,
+                  "latestMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+                  "latestMainRunId": 49425349823,
                   "latestMainCiStatus": "success",
                   "requestCreated": false,
                   "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
                   "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
                   "aliasVerified": true,
-                  "productionSearchVerifiedThisRun": 1,
-                  "verifiedCandidate": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
-                  "verifiedCandidateRunId": 49405308737,
+                  "productionSearchVerifiedThisRun": 0,
+                  "verifiedCandidate": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+                  "verifiedCandidateRunId": 49425349823,
                   "recommendationDeployment": {
                     "mergedPrs": [
-                      959
+                      959,
+                      960
                     ],
                     "pendingPrs": [
-                      960,
                       962
                     ],
-                    "approvedProductionMigrationApplied": false
+                    "approvedProductionMigrationApplied": false,
+                    "dbPrerequisitesStatus": "formal_migration_not_merged_or_verified; PR 962 contains SQL draft and a DB test script"
                   }
                 },
-                "previousBatchSummary": {
-                  "checkedAt": "2026-12-14T22:09:00Z",
+                "previousBatch": {
+                  "checkedAt": "2026-12-14T22:47:28Z",
                   "checkedBrands": [
-                    "에스티로더"
+                    "에이트루"
                   ],
                   "recheckedBrands": [
-                    "에스트라"
+                    "비오투름"
                   ],
                   "newCandidates": [
-                    "listed:f2cc0bf5be26399184a1f2e2",
-                    "listed:14d98bd71792c888ccb8b5cc",
-                    "listed:9146e15a09c769914e78087b",
-                    "listed:0c330fe71274c395d73b8e2e"
+                    "listed:ff772394b48326f412c396de",
+                    "listed:9c0206d2226002549ec42933"
                   ],
-                  "newCandidateProductLines": 4,
-                  "mainSearchRegistered": [
-                    "listed:f2cc0bf5be26399184a1f2e2",
-                    "listed:14d98bd71792c888ccb8b5cc",
-                    "listed:9146e15a09c769914e78087b",
-                    "listed:0c330fe71274c395d73b8e2e"
+                  "newCandidateProductLines": 2,
+                  "mainSearchRegistered": [],
+                  "productionSearchVerified": [
+                    "listed:041164faea168777a10b9952"
                   ],
-                  "productionSearchVerified": [],
-                  "nextBrandKey": "에이트루",
+                  "nextBrandKey": "에이프릴스킨",
                   "blockedSources": [],
                   "unconfirmedSources": [
-                    "에스티로더 공식 스킨케어 49개 카드의 실제 마지막 페이지·전 옵션 대조 미완료",
-                    "에스트라 공식 목록 전체 범위와 테라크네 SKU 1077/기존 catalog ID 54 용량·포장 동일성 미확인"
+                    "SKU 83 공식 판매 영역 50ml와 상품정보 제공고시 30ml 충돌. 현행 용량 필드 공란으로 검색 제안.",
+                    "SKU 66 공식 상단 80ml와 국내 고시 80g 차이. 해당 SKU 고시와 온누리스토어가 일치하는 80g을 채택했으며 생산 로트·정정일은 미확인.",
+                    "공개 사이트맵 및 국내 판매처의 전체 브랜드관 범위는 확인하지 못함."
                   ],
                   "cumulativeProgress": {
-                    "checked": 303,
+                    "checked": 304,
                     "queue": 475,
-                    "percent": 63.8,
+                    "percent": 64,
                     "fullyCovered": 20
                   },
                   "latestObservedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
                   "searchPrs": [
                     {
-                      "pr": 966,
-                      "head": "e0012020d371f98739093ba8e5d557646769c985",
-                      "status": "merged_awaiting_main_ci_and_production",
+                      "pr": 968,
+                      "head": "e1ba819720f5359d5eae0a03abfaa146d11cd5aa",
+                      "status": "open_ci_after_id_width_fix",
                       "lookupIds": [
-                        "listed:f2cc0bf5be26399184a1f2e2",
-                        "listed:14d98bd71792c888ccb8b5cc",
-                        "listed:9146e15a09c769914e78087b",
-                        "listed:0c330fe71274c395d73b8e2e"
+                        "listed:ff772394b48326f412c396de",
+                        "listed:9c0206d2226002549ec42933"
                       ],
-                      "workflowRuns": [
-                        49399299906,
-                        49399299492,
-                        49399299645,
-                        49399299582
-                      ],
-                      "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
-                      "mainRunId": 49405308737
+                      "priorFailedHead": "cedc595658e3e4d4c66cc0167c850eb209ce35e4",
+                      "priorFailedRunId": 49412189074,
+                      "cause": "직접 생성한 해시 접두어가 25자여서 기존 20~24자 검증 실패. 데이터·테스트를 24자로 일치시킨 뒤 재검증."
                     }
                   ],
                   "publication": {
-                    "checkedAt": "2026-12-14T22:09:00Z",
-                    "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
+                    "checkedAt": "2026-12-14T22:47:28Z",
+                    "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
                     "latestRequestAt": "2026-12-14T20:42:38.883Z",
                     "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
                     "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
                     "latestMainRunId": 49405308737,
-                    "latestMainCiStatus": "in_progress",
+                    "latestMainCiStatus": "success",
                     "requestCreated": false,
                     "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
                     "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
                     "aliasVerified": true,
-                    "productionSearchVerifiedThisRun": 0
+                    "productionSearchVerifiedThisRun": 1,
+                    "verifiedCandidate": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+                    "verifiedCandidateRunId": 49405308737,
+                    "recommendationDeployment": {
+                      "mergedPrs": [
+                        959
+                      ],
+                      "pendingPrs": [
+                        960,
+                        962
+                      ],
+                      "approvedProductionMigrationApplied": false
+                    }
+                  },
+                  "previousBatchSummary": {
+                    "checkedAt": "2026-12-14T22:09:00Z",
+                    "checkedBrands": [
+                      "에스티로더"
+                    ],
+                    "recheckedBrands": [
+                      "에스트라"
+                    ],
+                    "newCandidates": [
+                      "listed:f2cc0bf5be26399184a1f2e2",
+                      "listed:14d98bd71792c888ccb8b5cc",
+                      "listed:9146e15a09c769914e78087b",
+                      "listed:0c330fe71274c395d73b8e2e"
+                    ],
+                    "newCandidateProductLines": 4,
+                    "mainSearchRegistered": [
+                      "listed:f2cc0bf5be26399184a1f2e2",
+                      "listed:14d98bd71792c888ccb8b5cc",
+                      "listed:9146e15a09c769914e78087b",
+                      "listed:0c330fe71274c395d73b8e2e"
+                    ],
+                    "productionSearchVerified": [],
+                    "nextBrandKey": "에이트루",
+                    "blockedSources": [],
+                    "unconfirmedSources": [
+                      "에스티로더 공식 스킨케어 49개 카드의 실제 마지막 페이지·전 옵션 대조 미완료",
+                      "에스트라 공식 목록 전체 범위와 테라크네 SKU 1077/기존 catalog ID 54 용량·포장 동일성 미확인"
+                    ],
+                    "cumulativeProgress": {
+                      "checked": 303,
+                      "queue": 475,
+                      "percent": 63.8,
+                      "fullyCovered": 20
+                    },
+                    "latestObservedMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+                    "searchPrs": [
+                      {
+                        "pr": 966,
+                        "head": "e0012020d371f98739093ba8e5d557646769c985",
+                        "status": "merged_awaiting_main_ci_and_production",
+                        "lookupIds": [
+                          "listed:f2cc0bf5be26399184a1f2e2",
+                          "listed:14d98bd71792c888ccb8b5cc",
+                          "listed:9146e15a09c769914e78087b",
+                          "listed:0c330fe71274c395d73b8e2e"
+                        ],
+                        "workflowRuns": [
+                          49399299906,
+                          49399299492,
+                          49399299645,
+                          49399299582
+                        ],
+                        "mergeCommit": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+                        "mainRunId": 49405308737
+                      }
+                    ],
+                    "publication": {
+                      "checkedAt": "2026-12-14T22:09:00Z",
+                      "reason": "minimum_six_hour_interval_not_reached_and_new_main_ci_in_progress",
+                      "latestRequestAt": "2026-12-14T20:42:38.883Z",
+                      "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
+                      "latestMain": "aa6e1d736c1e6132d5fea3f86a95a2f029101889",
+                      "latestMainRunId": 49405308737,
+                      "latestMainCiStatus": "in_progress",
+                      "requestCreated": false,
+                      "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
+                      "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
+                      "aliasVerified": true,
+                      "productionSearchVerifiedThisRun": 0
+                    }
                   }
                 }
               }
@@ -73983,6 +74398,7 @@
   "followUpBrandKeys": [
     "에스테덤",
     "엑시스와이",
-    "엠도씨"
+    "엠도씨",
+    "연작"
   ]
 }
