@@ -161,3 +161,39 @@ test('serial replay of three reviewed December 7 evidence fields preserves exist
  assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
  console.log('THREE_REVIEWED_FIELDS_REPLAY '+JSON.stringify({added:result.added,updated:result.updated,report,approvalEffect:'none'}));
 });
+
+
+test('reviewed ATRUE 66 evidence stays independent, hash-bound and idempotent',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {evaluateBatch}=await import('./evaluate.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources,alternateEvidenceById]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','basicCareAlternateEvidence'].map(read));
+ const rows=JSON.parse(await readFile(new URL('./evidence-batches/atrue66-20261215-1450.json',import.meta.url),'utf8'));
+ const id='listed:9c0206d2226002549ec42933';
+ assert.equal(fingerprint(formulas[id]),rows[id].formulaHash);
+ assert.equal(formulas[id].volume,'80g');
+ assert.equal(main[id],undefined);
+ assert.equal(approvals.some(x=>x.lookupId===id),false);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const snapshot=structuredClone({main,formulas,approvals});
+ const batches=[{name:'atrue66-reviewed',rows}];
+ const result=reconcileBatches({main,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.deepEqual(result.updated,[]);
+ for(const [key,value] of Object.entries(main))assert.deepEqual(result.evidence[key],value);
+ assert.deepEqual(result.evidence[id].facts,rows[id].facts);
+ assert.equal(result.evidence[id].facts.texture,undefined);
+ assert.equal(result.evidence[id].facts.tolerabilityReview,undefined);
+ assert.equal(result.evidence[id].facts.skinTarget,undefined);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const prior=before.find(x=>x.lookupId===id),next=after.find(x=>x.lookupId===id);
+ assert.ok(prior&&next);
+ const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.deepEqual({main,formulas,approvals},snapshot);
+ console.log('ATRUE66_ACTUAL '+JSON.stringify({id,before:prior.gaps,after:next.gaps,status:next.status,approvalEffect:result.approvalEffect}));
+});
