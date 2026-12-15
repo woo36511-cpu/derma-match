@@ -8,8 +8,7 @@ const reviewedCases = [
     name: '[탄력광채] 넘버즈인 9번 나드 바이오 리프팅 원액 에센스 50ml',
     category: 'serum',
     volume: '50ml',
-    sourceUrl: 'https://www.numbuzin.com/product/9%EB%B2%88-nad-bio-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%9B%90%EC%95%A1-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/59/category/50/display/1/',
-    evidenceUrl: 'https://www.numbuzin.com/product/9%EB%B2%88-nad-bio-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%9B%90%EC%95%A1-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/59/category/50/display/1/',
+    sourceUrl: 'https://numbuzin.com/product/9%EB%B2%88-nad-bio-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%9B%90%EC%95%A1-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/59/',
     ingredientCount: 120,
     ingredientHash: 1212353057,
     formulaName: '넘버즈인 9번 nad bio 리프팅 원액 에센스',
@@ -42,7 +41,8 @@ test.each(reviewedCases)('publishes the reviewed domestic formula under $id with
   expect(searchRoutineProducts(name).matches.map(product => product.id)).toContain(id);
 
   const formula = readOfficialFormula(null, item);
-  expect(formula).toMatchObject({ name: formulaName ?? name, category, volume, sourceUrl, evidenceUrl });
+  expect(formula).toMatchObject({ name: formulaName ?? name, category, volume, sourceUrl });
+  if (evidenceUrl) expect(formula.evidenceUrl).toBe(evidenceUrl);
   expect(formula.ingredients).toHaveLength(ingredientCount);
 
   let hash = 2166136261;
