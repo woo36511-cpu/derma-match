@@ -1,15 +1,14 @@
-import { products } from '../data/products';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
 import { getRankedProductCandidates } from './routineRecommendation';
 
-const cases = [
+const reviewedCases = [
   {
-    id: 'listed:38ce58bcf09f5f7388ff48d6',
-    name: '김정문알로에 큐어 하이드라 수딩 토너, 130ml, 2개',
+    id: 'lookup:curealoe:599',
+    name: '김정문알로에 하이드라 수딩 토너',
     category: 'toner',
     volume: '130ml',
-    sourceUrl: 'https://m.gsshop.com/prd/prd.gs?prdid=1104768159',
+    sourceUrl: 'https://www.cureofficial.com/product/130ml-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%88%98%EB%94%A9-%ED%86%A0%EB%84%88/599/',
     evidenceUrl: 'https://m.gsshop.com/prd/prd.gs?prdid=1104768159',
     ingredientCount: 34,
     ingredientHash: 2389909194,
@@ -26,7 +25,7 @@ const cases = [
   },
 ];
 
-test.each(cases)('publishes the reviewed domestic formula under $id without granting recommendation eligibility', ({
+test.each(reviewedCases)('publishes the reviewed domestic formula under $id without granting recommendation eligibility', ({
   id,
   name,
   category,
@@ -37,7 +36,7 @@ test.each(cases)('publishes the reviewed domestic formula under $id without gran
   ingredientHash,
 }) => {
   const item = getRoutineLookupProduct(id);
-  expect(item).toMatchObject({ id, name, category, volume, listingOnly: true, formulaVerified: false });
+  expect(item).toMatchObject({ id, name, category, volume });
   expect(searchRoutineProducts(name).matches.map(product => product.id)).toContain(id);
 
   const formula = readOfficialFormula(null, item);
@@ -51,7 +50,21 @@ test.each(cases)('publishes the reviewed domestic formula under $id without gran
   }
   expect(hash).toBe(ingredientHash);
 
-  expect(products.some(product => product.id === id)).toBe(false);
   const recommendationType = category === 'moisturizer' ? 'cream' : category;
   expect(getRankedProductCandidates(recommendationType, 10).map(candidate => candidate.id)).not.toContain(id);
+});
+
+test('keeps the two-pack 김정문알로에 offer searchable without treating the bundle title as formula identity', () => {
+  const id = 'listed:38ce58bcf09f5f7388ff48d6';
+  const item = getRoutineLookupProduct(id);
+  expect(item).toMatchObject({
+    id,
+    name: '김정문알로에 큐어 하이드라 수딩 토너, 130ml, 2개',
+    category: 'toner',
+    listingOnly: true,
+    formulaVerified: false,
+  });
+  expect(searchRoutineProducts(item.name).matches.map(product => product.id)).toContain(id);
+  expect(readOfficialFormula(null, item)).toBeNull();
+  expect(getRankedProductCandidates('toner', 10).map(candidate => candidate.id)).not.toContain(id);
 });
