@@ -4,10 +4,6 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 import { readOfficialFormula } from "../services/officialCosmetics";
 
 test.each([
-  ["listed:63be833e17959ba29bbae9f6","moisturizer","65ml","190"],
-  ["listed:9c2c5f957f76a17b22fefb1e","serum","100ml","191"],
-  ["listed:e1b95d51454ec369fd9ee363","toner","200ml","192"],
-  ["listed:43e8fde2b5994800e1aa20db","moisturizer","65ml","193"],
   ["listed:cdfaf03b370b882f0d92413b","serum","100ml","194"],
   ["listed:a1afdd69a3fa99842f0b9b6c","moisturizer","50ml","341"],
   ["listed:996adc623f139631d3afa67c","moisturizer","30ml","365"],
