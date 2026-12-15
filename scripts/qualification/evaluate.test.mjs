@@ -1265,3 +1265,35 @@ test('Arencia and Goodal three serial evidence rows: actual reconciliation, idem
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('ARENCIA_GOODAL_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+test('Oganacell 715 and 680 independent evidence does not authorize recommendation',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const name="oganacell-715-680-20261216-0250.json";
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,rows]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/'+name)]);
+ const ids=["listed:48fec4b00a814fc5ba2ccaeb","listed:57daec9546af07d9ff8a2ec3"].sort();
+ assert.deepEqual(Object.keys(rows).sort(),ids);
+ assert.equal(Object.values(rows).reduce((n,row)=>n+Object.keys(row.facts).length,0),3);
+ for(const id of ids){assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));}
+ for(const dir of ['evidence-batches','supplemental-observations'])for(const n of (await readdir(new URL('./'+dir+'/',import.meta.url))).filter(x=>x.endsWith('.json')&&x!==name)){const old=await read('./'+dir+'/'+n);for(const id of ids)assert.ok(!JSON.stringify(old).includes(id),'Duplicate historical ID '+id+' in '+n);}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,rows});
+ const before=evaluateBatch(args);
+ const m=reconcileBatches({main:actual,batches:[{name,rows}],formulas,listings});
+ assert.deepEqual(m.added,ids);assert.deepEqual(m.blocked,[]);assert.equal(m.approvalEffect,'none');
+ for(const [key,row] of Object.entries(actual))assert.deepEqual(m.evidence[key],row);
+ const repeat=reconcileBatches({main:m.evidence,batches:[{name,rows}],formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(a.status,'hold');assert.equal(a.draft,undefined);assert.equal(a.estimates.sensitivitySafe,false);assert.equal(a.estimates.hydrationLevel,null);return {id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
+ console.log('OGANACELL_RESEARCH '+JSON.stringify({report,approvalEffect:'none'}));
+});
