@@ -50,7 +50,7 @@ test("reviewed aggregate only affects comparison with enough reports and matchin
 test("live consented aggregate requires exact catalog hash, reference date, version, skin band and freshness",()=>{
   const p={id,volume:f.volume,category:f.category,formulaHash:row.formulaHash,formulaCheckedAt:f.checkedAt};
   const profile={skinState:{dryness:8,oiliness:2},measurementVersion:"adaptive-skin-axes-v3"};
-  const x={product_id:id,volume:f.volume,category:f.category,catalog_formula_hash:row.formulaHash,catalog_formula_checked_at:f.checkedAt,measurement_version:profile.measurementVersion,skin_band:"dry",moisture_signal:1,light_signal:0,rinse_signal:0,refreshed_at:new Date(now).toISOString()};
+  const x={product_id:id,volume:f.volume,category:f.category,catalog_formula_hash:row.formulaHash,catalog_formula_checked_at:f.checkedAt,measurement_version:profile.measurementVersion,skin_band:"dry",moisture_covered:true,light_covered:true,rinse_covered:true,moisture_signal:1,light_signal:0,rinse_signal:0,refreshed_at:new Date(now).toISOString()};
   expect(getCollectedExperienceAdjustment([x],p,profile,3,now)).toBeGreaterThan(0);
   for(const patch of [{catalog_formula_hash:"bad"},{volume:"50ml"},{catalog_formula_checked_at:"2026-12-03"},{measurement_version:"survey-8-axis-v1"},{skin_band:"oily"},{refreshed_at:"2026-12-03"},{moisture_signal:2}])expect(getCollectedExperienceAdjustment([{...x,...patch}],p,profile,3,now)).toBe(0);
   expect(getCollectedExperienceAdjustment([x,x],p,profile,3,now)).toBe(0);
@@ -63,7 +63,7 @@ test("live loader failure does not remove verified provisional candidates",async
 test("verified listed candidate uses only its exact live cohort and cannot bypass approval",async()=>{
   const listed="listed:4a1746fcbf0c2a0dbbe98e18";
   const profile={skinState:{dryness:8,oiliness:2},measurementVersion:"adaptive-skin-axes-v3"};
-  const aggregate={product_id:listed,volume:f.volume,category:f.category,catalog_formula_hash:row.formulaHash,catalog_formula_checked_at:f.checkedAt,measurement_version:profile.measurementVersion,skin_band:"dry",moisture_signal:1,light_signal:1,rinse_signal:0,refreshed_at:new Date(now).toISOString()};
+  const aggregate={product_id:listed,volume:f.volume,category:f.category,catalog_formula_hash:row.formulaHash,catalog_formula_checked_at:f.checkedAt,measurement_version:profile.measurementVersion,skin_band:"dry",moisture_covered:true,light_covered:true,rinse_covered:true,moisture_signal:1,light_signal:1,rinse_signal:0,refreshed_at:new Date(now).toISOString()};
   const loadExperience=jest.fn().mockResolvedValue([aggregate]);
   const patch={listings:{products:[{...listing,id:listed}]},formulas:{[listed]:f},evidence:{[listed]:{...row,lookupId:listed}},skinProfile:profile,loadExperience};
   expect((await run(patch))[0]).toMatchObject({id:listed,grade:"C",approvalEffect:"none",experienceAdjustment:0.25});

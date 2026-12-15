@@ -131,3 +131,16 @@ test("uses canonical routine products and prior actual-use answers without impor
   expect(products.map(product => product.id)).toEqual(["56", "14"]);
   expect(products[0]).toMatchObject({ category: "cleanser", volume: "150ml", officialUrl: expect.stringContaining("68370") });
 });
+
+test("explicit neutral is saved while unanswered remains optional", async () => {
+  saveProductExperiences.mockResolvedValue(true);
+  const save=await openExperience();
+  const group=selectProduct(cleanser);
+  fireEvent.change(group.getByLabelText(/가볍게 느껴졌나요/),{target:{value:"0"}});
+  consent();
+  fireEvent.click(screen.getByRole("button",{name:nextLabel}));
+  expect(saveProductExperiences).toHaveBeenCalledWith("user-a",[
+    {product:cleanser,answer:expect.objectContaining({lightweight:"0",moisturizingFeel:"",tightness:""})}
+  ],existingProfile);
+  await waitFor(()=>expect(save).toHaveBeenCalledTimes(1));
+});

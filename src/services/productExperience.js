@@ -3,7 +3,7 @@ import { browserFingerprint } from "../utils/provisionalCareCandidates";
 import { getSupabaseClient } from "./supabaseClient";
 import { normalizeSkinState, SKIN_MEASUREMENT_VERSION } from "../utils/skinStateMeasurement";
 
-const rating = value => value === "1" ? 1 : value === "-1" ? -1 : null;
+import { encodeRating as rating } from "../utils/experienceCoverage";
 
 export async function isProductExperienceAvailable() {
   const client = getSupabaseClient();
@@ -49,7 +49,7 @@ export async function loadProductExperienceFit(ids) {
   const output=[];
   for(let i=0;i<unique.length;i+=25){
     const {data,error}=await client.from("product_experience_fit")
-      .select("product_id,volume,category,catalog_formula_hash,catalog_formula_checked_at,measurement_version,skin_band,moisture_signal,light_signal,rinse_signal,refreshed_at")
+      .select("product_id,volume,category,catalog_formula_hash,catalog_formula_checked_at,measurement_version,skin_band,moisture_signal,light_signal,rinse_signal,refreshed_at,moisture_covered,light_covered,rinse_covered")
       .in("product_id",unique.slice(i,i+25)).limit(1000);
     if(error || !Array.isArray(data))return [];
     output.push(...data);

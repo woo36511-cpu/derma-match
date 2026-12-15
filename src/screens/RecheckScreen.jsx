@@ -166,6 +166,7 @@ export function RecheckScreen({
         })}
         {canCollect && <ProductExperienceQuestions
           products={experienceProducts}
+          skinProfile={experienceSkinProfile}
           drafts={drafts}
           consented={consented}
           onConsent={value => { setConsented(value); clearExperienceStatus(); }}
