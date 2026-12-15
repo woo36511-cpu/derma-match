@@ -1265,3 +1265,44 @@ test('Arencia and Goodal three serial evidence rows: actual reconciliation, idem
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('ARENCIA_GOODAL_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+
+test('OFBASE rice toner independent research preserves functional and caution gates',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const id="listed:6989ab6b8ef655581ea8709f", name="ofbase-rice-toner-20261216-0550.json";
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,rows]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/'+name)]);
+ assert.deepEqual(Object.keys(rows),[id]);
+ assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+ assert.equal(rows[id].facts.role.sourceUrl,formulas[id].sourceUrl);
+ assert.deepEqual(Object.keys(rows[id].facts),['role']);
+ assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ for(const dir of ['evidence-batches','supplemental-observations']){
+  for(const filename of (await readdir(new URL('./'+dir+'/',import.meta.url))).filter(n=>n.endsWith('.json')&&n!==name)){
+   assert.ok(!JSON.stringify(await read('./'+dir+'/'+filename)).includes(id),'prior batch contains '+id+' in '+filename);
+  }
+ }
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,rows});
+ const before=evaluateBatch(args);
+ const batches=[{name,rows}];
+ const m=reconcileBatches({main:actual,batches,formulas,listings});
+ assert.deepEqual(m.added,[id]);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ for(const [key,value] of Object.entries(actual))assert.deepEqual(m.evidence[key],value);
+ const repeat=reconcileBatches({main:m.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);
+ assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);
+ assert.ok(!rows[id].facts.texture&&!rows[id].facts.tolerabilityReview);
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
+ console.log('OFBASE_RICE_TONER_INDEPENDENT '+JSON.stringify({id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,total:after.length,approvalEffect:'none'}));
+});
