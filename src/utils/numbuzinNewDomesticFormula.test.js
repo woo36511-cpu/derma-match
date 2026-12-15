@@ -1,3 +1,4 @@
+import verifiedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getRoutineLookupProduct, searchRoutineProducts } from './routineLookup';
 import { getRankedProductCandidates } from './routineRecommendation';
@@ -42,7 +43,7 @@ test.each(reviewedCases)('publishes the reviewed domestic formula under $id with
 
   const formula = readOfficialFormula(null, item);
   expect(formula).toMatchObject({ name: formulaName ?? name, category, volume, sourceUrl });
-  if (evidenceUrl) expect(formula.evidenceUrl).toBe(evidenceUrl);
+  expect(formula.evidenceUrl).toBe(evidenceUrl);
   expect(formula.ingredients).toHaveLength(ingredientCount);
 
   let hash = 2166136261;
@@ -69,13 +70,15 @@ test('keeps the unverified 500ml Ninewishes option searchable without borrowing 
   expect(readOfficialFormula(null, item)).toBeNull();
 });
 
-test('reuses the verified Numbuzin base cream formula without activating its gift-set listed ID', () => {
+test('preserves the reviewed base cream record and leaves the gift-set listed ID unverified', () => {
   const baseId = 'lookup:numbuzin:26';
   const giftId = 'listed:a16e293033b970cbb25f20a9';
   const base = getRoutineLookupProduct(baseId);
   const gift = getRoutineLookupProduct(giftId);
 
-  expect(readOfficialFormula(null, base)).not.toBeNull();
+  expect(base).toMatchObject({ brand: '넘버즈인', category: 'moisturizer' });
+  expect(verifiedFormulas[baseId]).toMatchObject({ category: 'moisturizer', volume: '80ml' });
+  expect(verifiedFormulas[baseId].ingredients).toHaveLength(59);
   expect(gift).toMatchObject({
     id: giftId,
     name: '[수딩진정] 넘버즈인 1번 판토텐산 액티브 수딩크림 80ml 기획',
@@ -86,4 +89,13 @@ test('reuses the verified Numbuzin base cream formula without activating its gif
   expect(searchRoutineProducts(gift.name).matches.map(product => product.id)).toContain(giftId);
   expect(readOfficialFormula(null, gift)).toBeNull();
   expect(getRankedProductCandidates('cream', 10).map(candidate => candidate.id)).not.toContain(giftId);
+});
+
+test('retains the official NAD lookup and its exact domestic formula on the existing listed ID', () => {
+  const id = 'listed:cfcda5f902be2f21580a1e05';
+  const officialId = 'lookup:numbuzin:59';
+  const item = getRoutineLookupProduct(id);
+  expect(item).toMatchObject({ id, formulaLookupId: officialId });
+  expect(getRoutineLookupProduct(officialId)).toEqual(item);
+  expect(readOfficialFormula(null, item)).toBe(verifiedFormulas[officialId]);
 });
