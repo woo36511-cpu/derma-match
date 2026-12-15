@@ -71331,10 +71331,22 @@
       ],
       "unconfirmed": [
         "전체 목록 39개 중 20개 카드 확인. 스크롤 뒤에도 나머지 카드 및 일반 다음 페이지 제어를 확인하지 못함.",
-        "공식 알파낙스·스킨퍼펙팅 별도 목록은 메뉴 경로만 확인. 자사몰·SSG 판매처 브랜드관 마지막 페이지 미확인.",
-        "에멀전 125ml의 검색 분류 확인 대기. 기존 ID를 유지하고 공식 동일품 및 보습 용도를 대조할 예정."
+        "공식 알파낙스·스킨퍼펙팅 별도 목록은 메뉴 경로만 확인. 자사몰·SSG 판매처 브랜드관 마지막 페이지 미확인."
       ],
-      "nextAction": "열린 PR #993의 전체 CI를 확인하고 검색 병합. 남은 공식 전체 목록, 알파낙스·스킨퍼펙팅, 신세계V 목록 끝과 미확인 SKU 보완."
+      "nextAction": "열린 PR #993의 전체 CI를 확인하고 검색 병합. 남은 공식 전체 목록, 알파낙스·스킨퍼펙팅, 신세계V 목록 끝과 미확인 SKU 보완.",
+      "classificationCorrection": {
+        "id": "listed:e588170f455f850755ed0036",
+        "brand": "연작",
+        "sourceProductId": "100001375",
+        "sourceUrl": "https://www.yunjac.com/ko/product/view/100001375",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000213951",
+        "previousCategory": "serum",
+        "correctedCategory": "moisturizer",
+        "observation": "공식 125ml 상세가 물기 이후 보습 사용을 안내하며 정확히는 아침·저녁 토너 사용 후 얼굴에 바르는 에멀전. 125ml 동일 국내 판매 상품 확인.",
+        "status": "pr_ci_pending",
+        "pr": 993,
+        "head": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+      }
     }
   },
   "publication": {
@@ -72859,8 +72871,7 @@
     "blockedSources": [],
     "unconfirmedSources": [
       "전체 목록 39개 중 20개 카드 확인. 스크롤 뒤에도 나머지 카드 및 일반 다음 페이지 제어를 확인하지 못함.",
-      "공식 알파낙스·스킨퍼펙팅 별도 목록은 메뉴 경로만 확인. 자사몰·SSG 판매처 브랜드관 마지막 페이지 미확인.",
-      "에멀전 125ml의 검색 분류 확인 대기. 기존 ID를 유지하고 공식 동일품 및 보습 용도를 대조할 예정."
+      "공식 알파낙스·스킨퍼펙팅 별도 목록은 메뉴 경로만 확인. 자사몰·SSG 판매처 브랜드관 마지막 페이지 미확인."
     ],
     "cumulativeProgress": {
       "queue": 475,
@@ -72886,7 +72897,10 @@
           "listed:3e3c5bf109e2db068bb484aa",
           "listed:e7fb63154ec0fc6c78c46f4c"
         ],
-        "mainSearchRegistered": 0
+        "mainSearchRegistered": 0,
+        "classificationCorrectionIds": [
+          "listed:e588170f455f850755ed0036"
+        ]
       }
     ],
     "publication": {
