@@ -399,8 +399,10 @@ test("Numbuzin 49 canonicalizes only the exact ordered Korean declaration", () =
   const result = analyzeOfficialFormula(html, product);
   assert.equal(result.status, "formula_analysis_ready_for_review");
   assert.deepEqual(result.ingredients, ingredients);
-  assert.equal(analyzeOfficialFormula(html.replace("팔미토일테트라펩타이드-7", "팔미토일테트라펩타이드-8"), product).status,
-    "full_formula_or_identity_unconfirmed");
+  const changed = analyzeOfficialFormula(html.replace("팔미토일테트라펩타이드-7", "팔미토일테트라펩타이드-8"), product);
+  assert.equal(changed.status, "formula_analysis_ready_for_review");
+  assert.equal(changed.ingredients.at(-1), "팔미토일테트라펩타이드-8");
+  assert.equal(safetyReason(changed, result), "formula_hash_changed");
 });
 
 test("a single retail package count does not break exact formula identity", () => {
