@@ -193,3 +193,15 @@ test('Sidmool Calendula 315g pump foam is exact descriptive metadata only',()=>{
   expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
   expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
 });
+
+
+test('Etude SoonJung 150ml whip pump foam is exact descriptive metadata only',()=>{
+  const r=officialFormats['lookup:etude:42402'];
+  const p={id:r.id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+  expect(classifyCleanser(p)).toEqual({subCategory:'bubble',classificationBasis:'official_format_reviewed'});
+  for(const invalid of [{id:'unrelated'},{name:'다른 클렌저'},{volume:'250ml'},{officialUrl:'https://example.com/other'}]){
+    expect(classifyCleanser({...p,...invalid})).toEqual({subCategory:'unknown',classificationBasis:'unconfirmed'});
+  }
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+  expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
+});
