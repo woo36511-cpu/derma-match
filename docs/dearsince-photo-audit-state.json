@@ -18553,5 +18553,74 @@
       "Initial 16 in durable audit ledger: 14 decoded review-only, 2 hold, seven approval records; none in current official photo map. Existing evidence retained.",
       "Actual production search/recommendation image rendering not verified; no new approval, main change, deployment, or duplicate execution."
     ]
+  },
+  "photoReferenceResearch20261215_11": {
+    "checkedAt": "2026-12-15 KST 11h",
+    "collectionRun": 49445729984,
+    "persistCommit": "d8b6093c95b8d3978083d0110a8f61e7eea04613",
+    "latestVerifiedCollectorMetrics": {
+      "effectiveRows": 8688,
+      "missingImageReference": 4015,
+      "missingWithoutRegisteredSource": 3518,
+      "checkpointCount": 3575,
+      "rawCheckpointReviewRequired": 389,
+      "technicalHoldCount": 144,
+      "publicationReadyCount": 5,
+      "reviewQueueCount": 429,
+      "pythonTestsPassed": 94,
+      "appTestsPassed": 24,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "existingPhotoAuditChecked": 20,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceGapBrands": 423
+    },
+    "mainPhotoMapCount": 542,
+    "records": {
+      "listed:51d85a81764f83971d35a12f": {
+        "id": "listed:51d85a81764f83971d35a12f",
+        "name": "벤튼 스네일비 얼티밋 크림",
+        "volume": "50g",
+        "sku": 653,
+        "referencePage": "https://bentoncosmetic.com/product/detail.html?cate_no=197&display_group=1&product_no=653",
+        "volumeEvidence": "Indexed official page confirms the product and size; renewal notice present, actual current packaging unverified.",
+        "sourceType": "official_reference_only",
+        "visualStatus": "unverified; direct product page unavailable to web reader",
+        "rightsStatus": "existing policy records explicit prior permission requirement",
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact-product image; no new host or image approval."
+      },
+      "listed:a1a9e2ee40b0e383d6a1e23f": {
+        "id": "listed:a1a9e2ee40b0e383d6a1e23f",
+        "name": "벤튼 스네일비 얼티밋 토너",
+        "volume": "150ml",
+        "sku": 652,
+        "referencePage": "https://bentoncosmetic.com/product/detail.html?cate_no=0&display_group=1&product_no=652",
+        "volumeEvidence": "Indexed official title confirms the registered name and size with trailing marketing descriptors.",
+        "sourceType": "official_reference_only",
+        "visualStatus": "unverified; direct product page unavailable to web reader",
+        "rightsStatus": "existing policy records explicit prior permission requirement",
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact-product image; no new host or image approval."
+      },
+      "listed:d353be7914b013fbb0a894d8": {
+        "id": "listed:d353be7914b013fbb0a894d8",
+        "name": "벤튼 센텔라 시카 파우더 워시",
+        "volume": "80g",
+        "sku": 558,
+        "referencePage": "https://bentoncosmetic.com/product/detail.html?cate_no=0&display_group=1&product_no=558",
+        "volumeEvidence": "Indexed official title confirms product and size, with cleanser description and brand omitted from title.",
+        "sourceType": "official_reference_only",
+        "visualStatus": "unverified; direct product page unavailable to web reader",
+        "rightsStatus": "existing policy records explicit prior permission requirement",
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact-product image; no new host or image approval."
+      }
+    },
+    "notes": [
+      "Existing Benton policy already records visual reference images for IDs listed:21366fe6f2f58e1d5b16e8da and listed:df404c697daf5e9dfc8f2a27; do not collect again. Article 22 reuse restriction recorded in policy. New search confirmed additional three titles and volumes but no permitted independent source. Strict namekey comparison is consistent with name_mismatch for these SEO titles; not changed because known source restriction remains.",
+      "Actual collection and persist succeeded, zero new attempts; 20 existing photos audited. Latest schedule recovery dispatch was workflow_dispatch, not direct schedule. PR #529 and #890 merged; #470 nonmergeable. No main or deployment changes; operational screen rendering remains unverified.",
+      "Health checkpoint counts include 514 healthy and 2578 unknown (technical only, not visual). Existing record set retained."
+    ]
   }
 }
