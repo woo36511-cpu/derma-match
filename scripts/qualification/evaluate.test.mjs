@@ -1265,3 +1265,30 @@ test('Arencia and Goodal three serial evidence rows: actual reconciliation, idem
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('ARENCIA_GOODAL_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+
+test('Yunjac essential toner independent evidence: actual identity and retained hold',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const name="yunjac-essential-toner-20261216-0650.json",id="listed:3e3c5bf109e2db068bb484aa";
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,rows]=await Promise.all([...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/'+name)]);
+ assert.deepEqual(Object.keys(rows),[id]);assert.equal(Object.keys(rows[id].facts).length,4);
+ assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
+ assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ for(const dir of ['evidence-batches','supplemental-observations'])for(const filename of (await readdir(new URL('./'+dir+'/',import.meta.url))).filter(n=>n.endsWith('.json')&&n!==name))assert.ok(!JSON.stringify(await read('./'+dir+'/'+filename)).includes(id),'prior batch '+filename);
+ const listings=qualificationListings(base,expansion,retail,sources),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,rows});
+ const before=evaluateBatch(args),batches=[{name,rows}],m=reconcileBatches({main:actual,batches,formulas,listings});
+ assert.deepEqual(m.added,[id]);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ for(const [key,row] of Object.entries(actual))assert.deepEqual(m.evidence[key],row);
+ const repeat=reconcileBatches({main:m.evidence,batches,formulas,listings});assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
+ console.log('YUNJAC_TONER_INDEPENDENT '+JSON.stringify({id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status,approvalEffect:'none'}));
+});
