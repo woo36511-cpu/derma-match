@@ -18911,5 +18911,133 @@
       "Main schedule exists; latest actual schedule 49326674074; recovery dispatch 49469739570 succeeded. PR 529 and 890 merged; PR 470 open and mergeable=false. Main publication pins pilot evidence independently of PR470. Last scheduled publication 49324389683 success. No current production browser proof.",
       "Four new references from actual search gap samples, not previously in ledger. No raw image verified or route registered. No main writes, deployment, ID/recommendation/schedule changes."
     ]
+  },
+  "photoReferenceResearch20261215_15": {
+    "checkedAt": "2026-12-15 KST 15h",
+    "collectionRun": 49469739570,
+    "collectionRunEvent": "workflow_dispatch",
+    "latestVerifiedCollectorMetrics": {
+      "effectiveRows": 8693,
+      "missingImageReference": 4015,
+      "missingWithoutRegisteredSource": 3514,
+      "checkpointCount": 3585,
+      "checkpointCurrentIds": 3533,
+      "rawCheckpointReviewRequired": 389,
+      "technicalHoldCount": 148,
+      "publicationReadyCount": 5,
+      "reviewQueueCount": 429,
+      "pythonTestsPassed": 94,
+      "appTestsPassed": 24,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "existingPhotoAuditChecked": 20,
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0
+    },
+    "mainPhotoMapCount": 542,
+    "newDirectVisualEvidence": 1,
+    "newReferenceInvestigations": 3,
+    "newAutomaticCollection": 0,
+    "actualStagingAndPublication": "unverified for new direct review; no main or deployment writes",
+    "latestVerifiedScheduledPublication": {
+      "run": 49324389683,
+      "createdAt": "2026-12-14T15:38:58Z",
+      "conclusion": "success",
+      "note": "No newer scheduled publication found in latest schedule run listing at check time; no separate deployment or dispatch."
+    },
+    "records": {
+      "listed:041eb81c191a91e2e2263638": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 퓨어 비타민 C E 페룰릭 앰플, 22ml, 1개",
+          "volume": null,
+          "listingUrl": "https://www.coupang.com/vp/products/7897590084",
+          "officialUrl": null,
+          "id": "listed:041eb81c191a91e2e2263638"
+        },
+        "officialTitle": "비타민 C E 페룰릭 앰플 22ml",
+        "page": "https://dermafactory.net/ko/products/vitamin-c-e-ferulic-ampoule-22ml",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__CE.jpg?v=1765163803&width=3840",
+        "sourceType": "official_brand_catalog",
+        "checkedAt": "2026-12-15",
+        "status": "direct_visual_review_recorded_pending_effective_staging",
+        "directImageReviewed": true,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "routeRegistered": false,
+        "visualEvidence": "2026-12-15 KST: Opened the exact official linked image in web reader. One amber bottle with black dropper, orange VITAMIN C E FERULIC PURE AMPOULE label, Lab No. SC_24_BF_037, orange geometric props and white background; no person or separate added advertising text. PURE is printed on the bottle, supporting the registered Korean title containing 퓨어. Official page and indexed exact Coupang product 7897590084 both state 22ml; SSG item 1000647775980 independently states the same full name and 22ml. Volume not legible on image; no contradictory packaging/size seen.",
+        "listingReference": "https://www.ssg.com/item/itemView.ssg?itemId=1000647775980",
+        "nextAction": "Reconcile actual search index; use existing direct review staging, then regular six-hour gate and live verification."
+      },
+      "listed:337270703ba79db8b940adf8": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 나이아신아마이드 10프로 칼라민 크림, 30g, 1개",
+          "volume": null,
+          "listingUrl": "https://www.coupang.com/vp/products/9182526932",
+          "officialUrl": null,
+          "id": "listed:337270703ba79db8b940adf8"
+        },
+        "officialTitle": "나이아신아마이드 10% 칼라민 크림 30g",
+        "page": "https://dermafactory.net/ko/products/niacinamide-10-calamine-cream-30g",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__10_ed43aaf8-c98d-4768-9d31-52d1902d3c91.jpg?v=1765159689&width=3840",
+        "sourceType": "official_brand_catalog",
+        "checkedAt": "2026-12-15",
+        "status": "reference_only_image_reader_unavailable",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "routeRegistered": false,
+        "nextAction": "Exact retailer title 10프로/30g confirmed; official title 10%/30g matches metadata, but image reader failed. Preserve candidate reference; do not auto-approve."
+      },
+      "listed:279d31d1377acff14542636c": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 히알루론 3% 세럼, 30ml, 2개",
+          "volume": null,
+          "listingUrl": "https://www.coupang.com/vp/products/8239376531",
+          "officialUrl": null,
+          "id": "listed:279d31d1377acff14542636c"
+        },
+        "officialTitle": "히알루론 3% 세럼 30ml",
+        "page": "https://dermafactory.net/ko/products/hyaluron-1-serum-30ml",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__3_c59355ce-c52f-483a-ab19-015ab086ba46.jpg?v=1765172924&width=3840",
+        "sourceType": "official_brand_catalog",
+        "checkedAt": "2026-12-15",
+        "status": "reference_only_image_reader_unavailable",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "routeRegistered": false,
+        "nextAction": "Official page title says 3% 30ml despite legacy handle hyaluron-1-serum-30ml. Confirm photo label and individual unit from two-unit listing; no automatic equivalence."
+      },
+      "listed:5c65b15c2756d7e46245abd4": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 아쿠아포린 수분 크림, 70ml, 2개",
+          "volume": null,
+          "listingUrl": "https://www.coupang.com/vp/products/7621282550",
+          "officialUrl": null,
+          "id": "listed:5c65b15c2756d7e46245abd4"
+        },
+        "officialTitle": "아쿠아포린 수분크림 70ml",
+        "page": "https://dermafactory.net/ko/products/aquaporin-hydrating-cream",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000_baa4aab6-d9bb-4968-b986-c2eafa6e9280.jpg?v=1764577647&width=3840",
+        "sourceType": "official_brand_catalog",
+        "checkedAt": "2026-12-15",
+        "status": "reference_only_image_reader_unavailable",
+        "directImageReviewed": false,
+        "binaryHashVerified": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "routeRegistered": false,
+        "nextAction": "Official canonical URL title confirms 70ml; verify actual individual bottle/tube from two-unit listing; image reader failed."
+      }
+    }
   }
 }
