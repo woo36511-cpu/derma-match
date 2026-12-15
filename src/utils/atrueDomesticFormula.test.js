@@ -7,7 +7,7 @@ const id = 'listed:9c0206d2226002549ec42933';
 test('publishes the 80g domestic ATRUE cream under its existing search ID', () => {
   const item = getRoutineLookupProduct(id);
   expect(item).toMatchObject({ id, category: 'moisturizer', volume: '80g', listingUrl: 'https://atrue.co.kr/product/detail.html?cate_no=42&display_group=1&product_no=66' });
-  expect(searchRoutineProducts('에이트루 오리진 카밍 릴리프 크림').map(product => product.id)).toContain(id);
+  expect(searchRoutineProducts('에이트루 오리진 카밍 릴리프 크림').matches.map(product => product.id)).toContain(id);
   const formula = readOfficialFormula(null, item);
   expect(formula).toMatchObject({ volume: '80g', sourceUrl: 'https://atrue.co.kr/product/detail.html?cate_no=63&display_group=1&product_no=66', evidenceUrl: 'https://onnuristore.com/goods/125790' });
   expect(formula.ingredients).toHaveLength(36);
