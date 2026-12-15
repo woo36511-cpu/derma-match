@@ -1265,3 +1265,46 @@ test('Arencia and Goodal three serial evidence rows: actual reconciliation, idem
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('ARENCIA_GOODAL_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+
+test('Embryolisse and Yunjac independent four-category research preserves holds and existing evidence',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const name="embryolisse-yunjac-20261216-0450.json";
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,rows]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/'+name)]);
+ const ids=["listed:4891e935ee1b0dc4a3b8f412","listed:be836a474b392cb7c5243294","listed:dc9be3e10b2f411f0b99f907","listed:e7fb63154ec0fc6c78c46f4c"];
+ assert.deepEqual(Object.keys(rows).sort(),ids);
+ assert.equal(Object.values(rows).reduce((n,row)=>n+Object.keys(row.facts).length,0),10);
+ for(const id of ids){
+  assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+  assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
+  assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+ }
+ for(const dir of ['evidence-batches','supplemental-observations']){
+  for(const filename of (await readdir(new URL('./'+dir+'/',import.meta.url))).filter(n=>n.endsWith('.json')&&n!==name)){
+   const content=JSON.stringify(await read('./'+dir+'/'+filename));
+   for(const id of ids)assert.ok(!content.includes(id),'prior batch already contains '+id+' in '+filename);
+  }
+ }
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,rows});
+ const before=evaluateBatch(args);
+ const batches=[{name,rows}];
+ const m=reconcileBatches({main:actual,batches,formulas,listings});
+ assert.deepEqual(m.added,ids);assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ for(const [id,row] of Object.entries(actual))assert.deepEqual(m.evidence[id],row);
+ const repeat=reconcileBatches({main:m.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.ok(['hold','excluded'].includes(b.status));assert.equal(a.status,b.status);assert.equal(a.draft,undefined);if(a.estimates){assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);}return {id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
+ console.log('EMBRYOLISSE_YUNJAC_INDEPENDENT '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
+});
