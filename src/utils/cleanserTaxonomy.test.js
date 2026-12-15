@@ -137,3 +137,15 @@ test('Dr.Different pump foam directions are exact variant metadata, not efficacy
     expect(r.performance).toBeUndefined();
   }
 });
+
+test('Sensibio H2O 500ml standard bottle reviewed format is not pump or other size evidence',()=>{
+  const r=officialFormats['lookup:bioderma:1257'];
+  const p={id:r.id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+  expect(classifyCleanser(p)).toEqual({subCategory:'water',classificationBasis:'official_format_reviewed'});
+  for(const invalid of [{id:'lookup:bioderma:unreviewed'},{name:'바이오더마 센시비오 H2O (펌프형)'},{volume:'250ml'},{officialUrl:'https://naosmall.kr/product/detail.html?product_no=1228'}]){
+    expect(classifyCleanser({...p,...invalid})).toEqual({subCategory:'unknown',classificationBasis:'unconfirmed'});
+  }
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+  expect(r.approvalEffect).toBe('none');
+  expect(r.performance).toBeUndefined();
+});
