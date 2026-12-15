@@ -19727,5 +19727,63 @@
       "actualProductionRendering": "unverified"
     },
     "limitations": "Latest collector attempted zero fresh/retry rows; 20 existing image health checks and dry-run 12 ready, not actual publication. Web image preview only, no new SHA or browser receipt. New references are explicitly restricted; no automatic host registration, no approvals. No product or recommendation changes."
+  },
+  "publicationVerification20261216_0024": {
+    "checkedAt": "2026-12-16T00:24:31+09:00",
+    "collectionRun": 49568584533,
+    "checkpointCommit": "e3056a79",
+    "checkpointCount": 3613,
+    "collectionAttempted": 0,
+    "reviewRequired": 389,
+    "technicalHold": 150,
+    "existingAuditOnly": 3074,
+    "publicationCandidateCount": 441,
+    "publicationReadyCount": 12,
+    "publicationReviewQueueCount": 429,
+    "missingWithoutRegisteredSource": 3506,
+    "sourceDiscoveryPlanRows": 10,
+    "pythonTestsPassed": 94,
+    "appTestsPassed": 24,
+    "publicationRun": 49565814787,
+    "publicationLane": "photo-only",
+    "publicationCommit": "6d08e0bb3f97f1a168d9451c8377b0aa0bb7611b",
+    "previousPhotoCount": 542,
+    "mainPhotoCount": 554,
+    "addedPhotoIds": [
+      "listed:041eb81c191a91e2e2263638",
+      "listed:3e1a4a442dda2a5f604acf65",
+      "listed:54af56481c1f5c894a33b800",
+      "listed:5d2a81c35e60c780c1b6b3a6",
+      "listed:659c17cbcf4eabfdb34a5283",
+      "listed:72d42a44e484394b3daec993",
+      "listed:7f5d92068cc505af08c63659",
+      "listed:8a843bdcd87d455a908cd9c9",
+      "listed:a62bf2b8fff1e4b005886126",
+      "listed:bc3e43d250ea2a815fb7b04d",
+      "listed:c37155ddbb7905b696f3911b",
+      "listed:f30f00e4cf5c176f2ade6c6b"
+    ],
+    "removedOrChangedExistingPhotos": 0,
+    "latestProductionDeployment": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
+    "productionSourceCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
+    "productionSourcePhotoCount": 542,
+    "addedIdsInProductionSource": 0,
+    "productionSearchAndRecommendationVisualCheck": "unverified",
+    "additionalVisualReviewAttempts": [
+      {
+        "id": "listed:4388ce68ef9ece49240a6041",
+        "result": "web_reader_image_unavailable"
+      },
+      {
+        "id": "listed:22640810b282f82d13a54082",
+        "result": "web_reader_image_unavailable"
+      },
+      {
+        "id": "listed:76bbcf9e17bcc4576edeab27",
+        "result": "web_reader_image_unavailable"
+      }
+    ],
+    "newVisualApprovals": 0,
+    "notes": "Existing PR465 evidence retained; SSG listing 1000636798009 already recorded, not duplicated. No separate production deployment or main change by this audit. Recheck production source SHA and actual screen in next authorized slot; source discovery and manual visual review remain needed."
   }
 }
