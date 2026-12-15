@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:55:50Z",
+  "updatedAt": "2026-12-15T00:56:52Z",
   "baseCommit": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
   "queue": [
     {
@@ -70196,7 +70196,7 @@
       ],
       "candidates": [
         {
-          "id": "listed:712b049a69cbe88b498e8345f",
+          "id": "listed:712b049a69cbe88b498e8345",
           "name": "에이프릴스킨 핑크알로에 머랭솝",
           "brand": "에이프릴스킨",
           "brandAlias": "APRILSKIN",
@@ -70213,7 +70213,7 @@
           "discontinuedStatus": "unconfirmed",
           "status": "open_pr_ci_pending",
           "pr": 972,
-          "prHead": "e1f3baed5e5995659abaa08158b8243129404d64",
+          "prHead": "86412136aec46e0de0e9b21f5d9df15140d1249c",
           "observation": "공식 세안 카테고리 단품. 판매명은 핑크알로에 머랭솝, 동일 국내 120g 고시명은 핑크알로에 팩 클렌저. 얼굴 사용법과 제품 사진을 대조."
         }
       ]
@@ -71699,37 +71699,48 @@
     },
     "searchRegistrationUpcoming": {
       "pr": 972,
-      "head": "e1f3baed5e5995659abaa08158b8243129404d64",
+      "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
       "status": "open_ci_pending",
       "lookupIds": [
-        "listed:712b049a69cbe88b498e8345f"
+        "listed:712b049a69cbe88b498e8345"
       ],
       "workflowRuns": [
         {
-          "id": 49433495295,
+          "id": 49433751424,
           "name": "Qualification evidence dry run",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 49433493328,
+          "id": 49433751315,
           "name": "Basic care approval contract review",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 49433493272,
+          "id": 49433751275,
           "name": "Product and app regression checks",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 49433493443,
+          "id": 49433751286,
           "name": "Qualification approval proposal",
           "status": "in_progress",
           "conclusion": null
         }
-      ]
+      ],
+      "previousFailedValidation": {
+        "head": "e1f3baed5e5995659abaa08158b8243129404d64",
+        "runIds": [
+          49433493272,
+          49433495295,
+          49433493443
+        ],
+        "observedError": "Invalid or duplicate listed ID: listed:712b049a69cbe88b498e8345f",
+        "cause": "25자리 해시 접두어로 인한 검색 전용 ID 스키마 오류",
+        "correctedId": "listed:712b049a69cbe88b498e8345"
+      }
     }
   },
   "queueExclusions": {
@@ -71745,7 +71756,7 @@
       "비오투름"
     ],
     "newCandidates": [
-      "listed:712b049a69cbe88b498e8345f"
+      "listed:712b049a69cbe88b498e8345"
     ],
     "newCandidateProductLines": 1,
     "mainSearchRegistered": [],
@@ -71770,37 +71781,48 @@
     "searchPrs": [
       {
         "pr": 972,
-        "head": "e1f3baed5e5995659abaa08158b8243129404d64",
+        "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
         "status": "open_ci_pending",
         "lookupIds": [
-          "listed:712b049a69cbe88b498e8345f"
+          "listed:712b049a69cbe88b498e8345"
         ],
         "workflowRuns": [
           {
-            "id": 49433495295,
+            "id": 49433751424,
             "name": "Qualification evidence dry run",
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49433493328,
+            "id": 49433751315,
             "name": "Basic care approval contract review",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
-            "id": 49433493272,
+            "id": 49433751275,
             "name": "Product and app regression checks",
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49433493443,
+            "id": 49433751286,
             "name": "Qualification approval proposal",
             "status": "in_progress",
             "conclusion": null
           }
-        ]
+        ],
+        "previousFailedValidation": {
+          "head": "e1f3baed5e5995659abaa08158b8243129404d64",
+          "runIds": [
+            49433493272,
+            49433495295,
+            49433493443
+          ],
+          "observedError": "Invalid or duplicate listed ID: listed:712b049a69cbe88b498e8345f",
+          "cause": "25자리 해시 접두어로 인한 검색 전용 ID 스키마 오류",
+          "correctedId": "listed:712b049a69cbe88b498e8345"
+        }
       }
     ],
     "publication": {
