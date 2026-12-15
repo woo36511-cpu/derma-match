@@ -1,5 +1,6 @@
 import officialFormats from '../data/cleanserOfficialFormats.json';
 import sameReviewedProductPage from './sameReviewedProductPage.js';
+import getAdultFacialScopeIssue from './getAdultFacialScopeIssue.js';
 // Orthogonal cleanser taxonomy. A product name is only a classification candidate, never efficacy evidence.
 export const CLEANSER_SUBTYPES = Object.freeze(["milk","cream","oil","foam","bubble","gel","gel_to_foam","oil_to_foam","pack_to_foam","water","liquid","powder","soap_bar","syndet_bar","scrub","wipe","tteoksop","other","unknown"]);
 const CATEGORIES = ["cleanser","cleansing_milk","cleansing_oil","gel_cleanser","bha_cleanser","enzyme_cleanser","cleansing_balm"];
@@ -29,7 +30,7 @@ export function classifyCleanser(product) {
   const name=String(product.name??"").normalize("NFKC");
   const legacy={cleansing_milk:"milk",cleansing_oil:"oil",gel_cleanser:"gel",cleansing_balm:"excluded_balm"}[product.category];
   const hits=RULES.filter(([,re])=>re.test(name)).map(([key])=>key);
-  if(legacy==="excluded_balm"||hits.includes("excluded_balm"))return {subCategory:"excluded_balm",classificationBasis:"scope_exclusion"};
+  if(legacy==="excluded_balm"||hits.includes("excluded_balm")||getAdultFacialScopeIssue(product)==="클렌징밤 제외 범위")return {subCategory:"excluded_balm",classificationBasis:"scope_exclusion"};
   const transition=hits.filter(x=>["gel_to_foam","oil_to_foam","pack_to_foam"].includes(x));
   if(transition.length>1)return {subCategory:"unknown",classificationBasis:"conflict"};
   const unique=hits.filter(x=>!(hits.includes("bubble")&&x==="foam")&&!(hits.includes("powder")&&x==="foam")&&!(hits.includes("syndet_bar")&&x==="soap_bar"));
