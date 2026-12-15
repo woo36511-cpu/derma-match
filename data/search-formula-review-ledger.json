@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:41:21.427Z",
+  "updatedAt": "2026-12-15T14:41:40.961Z",
   "catalogCommit": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
   "previousVerifiedFormulaRecords": 450,
   "lastCheckedLookupId": "listed:38bb06ca23b1a33d69323e2d",
@@ -38366,7 +38366,60 @@
             "conclusion": "success"
           }
         ]
-      }
+      },
+      "checks": [
+        {
+          "id": 49565856889,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856878,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49565856721,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856815,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49565856683,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856816,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49565856753,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856677,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "regressionRunId": 49565856683,
+      "readOnlyReplayRunId": 49565856721,
+      "integratedMainContainsMdoc": true
     },
     "mergeStatus": "pr_1002_merged_pr_1004_ci_pending",
     "nextLookupIds": [
@@ -48669,7 +48722,58 @@
         "listed:38bb06ca23b1a33d69323e2d"
       ],
       "status": "ci_pending_after_integration_and_yunjac_batch",
-      "checks": []
+      "checks": [
+        {
+          "id": 49565856889,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856878,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49565856721,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856815,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49565856683,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856816,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49565856753,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49565856677,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "regressionRunId": 49565856683,
+      "readOnlyReplayRunId": 49565856721
     }
   ],
   "nextBatchResearch": {
