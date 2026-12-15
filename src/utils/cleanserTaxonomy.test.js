@@ -169,3 +169,15 @@ test('confirmed balm-to-foam and English cleanser balm are excluded, but pump fo
   const r=officialFormats['lookup:belif:800'];
   expect(classifyCleanser({id:r.id,category:'cleanser',name:r.name,volume:r.volume,officialUrl:r.sourceUrl}).subCategory).toBe('bubble');
 });
+
+
+test('Dewytree 60-pad official wipe format is exact descriptive metadata only',()=>{
+  const r=officialFormats['lookup:dewytree:1121'];
+  const p={id:r.id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+  expect(classifyCleanser(p)).toEqual({subCategory:'wipe',classificationBasis:'official_format_reviewed'});
+  for(const invalid of [{id:'unrelated'},{name:'다른 클렌저'},{volume:'30매'},{officialUrl:'https://example.com/other'}]){
+    expect(classifyCleanser({...p,...invalid}).classificationBasis).not.toBe('official_format_reviewed');
+  }
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+  expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
+});

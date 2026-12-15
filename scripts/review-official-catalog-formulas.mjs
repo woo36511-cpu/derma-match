@@ -373,7 +373,7 @@ export function analyzeOfficialFormula(html, product) {
     .filter(Boolean).sort((a, b) => b.length - a.length);
   const identity = value => {
     const title = product.brand === "바이오더마" ? value.replace(/^\[인보라 PICK!\]\s*/iu, "") : value;
-    const name = normalize(title.replace(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu, ""));
+    const name = normalize(title.replace(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu, "").replace(/(?:,?\s*1개)\s*$/iu, ""));
     const prefix = prefixes.find(prefix => name.startsWith(prefix));
     return prefix ? name.slice(prefix.length) : name;
   };
@@ -384,6 +384,21 @@ export function analyzeOfficialFormula(html, product) {
   let fields = standardFields;
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
   if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
+  // The current Korean Numbuzin 49 disclosure inserts layout whitespace inside ingredient names.
+  // Canonicalize only when the exact official SKU, size, and complete ordered declaration match.
+  if (product.id === "lookup:numbuzin:49" && product.brand === "넘버즈인" &&
+      product.category === "toner" && product.volume === "200ml" &&
+      product.officialUrl === "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/") {
+    const expected = ["정제수","다이프로필렌글라이콜","글리세린","나이아신아마이드","1,2-헥산다이올","부틸렌글라이콜","폴리글리세린-3","비타민나무수","아크릴레이트/C10-30알킬아크릴레이트크로스폴리머","트로메타민","에리스리톨","펜틸렌글라이콜","3-O-에틸아스코빅애씨드","에틸헥실글리세린","폴리글리세릴-4카프레이트","아데노신","글루타티온","하이드로제네이티드레시틴","다이소듐이디티에이","마데카소사이드","황련뿌리추출물","데실글루코사이드","카프릴릴글라이콜","세라마이드엔피","아스코빅애씨드","비사보롤","판테놀","토코페롤","알부틴","아세틸헥사펩타이드-8","헥사펩타이드-9","노나펩타이드-1","팔미토일펜타펩타이드-4","팔미토일트라이펩타이드-1","팔미토일테트라펩타이드-7"];
+    const declarations = [...standardFields].filter(([key]) =>
+      /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u.test(key));
+    const compact = value => value.normalize("NFKC").replace(/[\s\u200b]/gu, "");
+    if (declarations.length === 1 && declarations[0][1].size === 1 &&
+        compact([...declarations[0][1]][0]) === compact(expected.join(","))) {
+      fields = new Map(standardFields);
+      fields.set(declarations[0][0], new Set([expected.join(", ")]));
+    }
+  }
   // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
   if (product.id === "listed:6360979ff31a485a3140337c" && product.brand === "아누아" &&
       product.category === "moisturizer" && product.volume === "150ml" &&
