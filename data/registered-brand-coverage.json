@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:46:30.000Z",
-  "baseCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
+  "updatedAt": "2026-12-15T17:02:30.000Z",
+  "baseCommit": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 317,
     "brandsFullyCovered": 24,
     "newCandidates": 268,
-    "pendingPublication": 195
+    "pendingPublication": 193
   },
   "brands": {
     "스콧해미쉬": {
@@ -72549,9 +72549,10 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-15T16:46:30.000Z",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open",
+          "registration": "merged_main_ci_in_progress_awaiting_production",
           "pr": 1012,
-          "prHead": "2cfda9948c3a779e70946f456c0cbbd7016ccc94"
+          "prHead": "2cfda9948c3a779e70946f456c0cbbd7016ccc94",
+          "mergeCommit": "ef723ee13e71a041fe8d2054467d40e8478b8d06"
         },
         {
           "id": "listed:cd6016a0a638abe866a6ee83",
@@ -72567,9 +72568,10 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-15T16:46:30.000Z",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open",
+          "registration": "merged_main_ci_in_progress_awaiting_production",
           "pr": 1012,
-          "prHead": "2cfda9948c3a779e70946f456c0cbbd7016ccc94"
+          "prHead": "2cfda9948c3a779e70946f456c0cbbd7016ccc94",
+          "mergeCommit": "ef723ee13e71a041fe8d2054467d40e8478b8d06"
         }
       ],
       "exclusions": [
@@ -72594,7 +72596,7 @@
         "올리브영 공개 브랜드관의 상품 카드 전체 및 마지막 페이지는 공개 리더에서 노출되지 않았으나 공식몰 전제품 8개 목록은 실제 마지막까지 확인."
       ],
       "blockedSources": [],
-      "nextAction": "PR #1012 전체 CI 성공 후 게시 충돌 가드와 최신 main 호환성을 재확인해 병합. 다음 브랜드 오어스."
+      "nextAction": "main 전체 회귀 검사 성공 뒤 다음 6시간 운영 배포 구간에 반영·화면 확인. 다음 브랜드 오어스."
     }
   },
   "publication": {
@@ -72633,6 +72635,15 @@
         "approvedProductionMigrationApplied": false,
         "dbPrerequisitesStatus": "후속 SQL 초안은 운영 미적용. 검증·승인된 정식 마이그레이션이 확인되지 않아 완료로 표기하지 않음.",
         "liveAdaptiveRecheckStatus": "not_individually_verified"
+      },
+      "postMergeCheck": {
+        "checkedAt": "2026-12-15T17:02:30.000Z",
+        "newMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+        "mainWorkflowRunId": 49596795815,
+        "mainCiStatus": "in_progress",
+        "deploymentStatus": "deferred_minimum_six_hour_interval_after_2026-12-15T16:42:39.610Z_request",
+        "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
+        "requestCreated": false
       }
     },
     "latestBrandCycleDeployment": {
@@ -74114,7 +74125,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T16:46:30.000Z",
+    "checkedAt": "2026-12-15T17:02:30.000Z",
     "checkedBrands": [
       "오아조"
     ],
@@ -74130,7 +74141,9 @@
       "listed:d8b96fd443a2fc8c2973e110",
       "listed:e2a474723c5c255c4bd4fed0",
       "listed:4d8abf07bd8cd51ee38bbc18",
-      "listed:49f3863ebefe7c3209f79599"
+      "listed:49f3863ebefe7c3209f79599",
+      "listed:ea2c80513ba7be45f3316853",
+      "listed:cd6016a0a638abe866a6ee83"
     ],
     "productionSearchVerified": [
       "listed:4f26dfd3b33ba8b64c3a4f07"
@@ -74145,15 +74158,23 @@
       "brandsChecked": 317,
       "brandsFullyCovered": 24,
       "newCandidates": 268,
-      "pendingPublication": 195,
+      "pendingPublication": 193,
       "percent": 66.7
     },
-    "latestObservedMain": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
+    "latestObservedMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
     "searchPrs": [
       {
         "pr": 1012,
         "head": "2cfda9948c3a779e70946f456c0cbbd7016ccc94",
-        "status": "open_ci_pending",
+        "mergeCommit": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+        "status": "merged_main_ci_in_progress_awaiting_production",
+        "workflowRuns": [
+          49593403211,
+          49593403223,
+          49593402986,
+          49593402872
+        ],
+        "mainWorkflowRunId": 49596795815,
         "lookupIds": [
           "listed:ea2c80513ba7be45f3316853",
           "listed:cd6016a0a638abe866a6ee83"
@@ -74194,6 +74215,15 @@
         "approvedProductionMigrationApplied": false,
         "dbPrerequisitesStatus": "후속 SQL 초안은 운영 미적용. 검증·승인된 정식 마이그레이션이 확인되지 않아 완료로 표기하지 않음.",
         "liveAdaptiveRecheckStatus": "not_individually_verified"
+      },
+      "postMergeCheck": {
+        "checkedAt": "2026-12-15T17:02:30.000Z",
+        "newMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+        "mainWorkflowRunId": 49596795815,
+        "mainCiStatus": "in_progress",
+        "deploymentStatus": "deferred_minimum_six_hour_interval_after_2026-12-15T16:42:39.610Z_request",
+        "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
+        "requestCreated": false
       }
     },
     "previousBatch": {
