@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:50:54Z",
+  "updatedAt": "2026-12-15T17:52:05Z",
   "baseCommit": "85f5c062d689676e2041f4f87b55f5bd01437d02",
   "queue": [
     {
@@ -72086,14 +72086,15 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-15T13:48:15.556Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "production_code_present_ui_pending",
+          "registration": "production_search_verified",
           "pr": 1005,
           "prHead": "ea7c799ac9759f4510ed49ff53e3a58f77eab99a",
           "mergeCommit": "49cf3a8da65b3f8278e9cd61d5cd96bc6c407a3c",
           "production": {
-            "status": "code_present_ui_pending",
+            "status": "representative_ui_verified",
             "commit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
-            "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q"
+            "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
+            "verifiedAt": "2026-12-15T17:52:05Z"
           }
         },
         {
@@ -72158,14 +72159,15 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-15T13:48:15.556Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "production_code_present_ui_pending",
+          "registration": "production_search_verified",
           "pr": 1005,
           "prHead": "ea7c799ac9759f4510ed49ff53e3a58f77eab99a",
           "mergeCommit": "49cf3a8da65b3f8278e9cd61d5cd96bc6c407a3c",
           "production": {
-            "status": "code_present_ui_pending",
+            "status": "representative_ui_verified",
             "commit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
-            "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q"
+            "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
+            "verifiedAt": "2026-12-15T17:52:05Z"
           }
         },
         {
@@ -73044,7 +73046,7 @@
         "workflowRunId": 49596795815
       },
       "requestCreated": false,
-      "productionSearchVerifiedThisRun": 0,
+      "productionSearchVerifiedThisRun": 2,
       "recommendationDeployment": {
         "pendingPrs": [
           962,
@@ -74214,18 +74216,25 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-15T16:46:30.000Z",
+      "verifiedAt": "2026-12-15T17:52:05Z",
       "commit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
       "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
       "domain": "dearsince.vercel.app",
       "catalogDisplayedCount": 8727,
       "samples": [
         {
-          "id": "listed:4f26dfd3b33ba8b64c3a4f07",
-          "name": "오브제 포어 제로 프레쉬 올인원 150ml",
-          "category": "moisturizer",
-          "volume": "150ml",
-          "observed": "정확 상품·분류·용량·사진·전성분 미검수 표기·루틴 담기·판매처 링크 확인"
+          "id": "listed:6989ab6b8ef655581ea8709f",
+          "name": "오브베이스 라이스 엑소좀 미백 토너 200ml",
+          "category": "toner",
+          "volume": "200ml",
+          "observed": "운영 검색에서 정확 상품·분류·용량·사진·루틴 담기 노출 확인"
+        },
+        {
+          "id": "listed:0ba6c22284a968c2e019835b",
+          "name": "오브베이스 라이스 엑소좀 맑은 클렌징 폼 120ml",
+          "category": "cleanser",
+          "volume": "120ml",
+          "observed": "운영 검색에서 정확 상품·분류·용량·사진·루틴 담기 노출 확인"
         }
       ],
       "allProductsVerified": false
@@ -74551,7 +74560,10 @@
     ],
     "newCandidateProductLines": 5,
     "mainSearchRegistered": [],
-    "productionSearchVerified": [],
+    "productionSearchVerified": [
+      "listed:6989ab6b8ef655581ea8709f",
+      "listed:0ba6c22284a968c2e019835b"
+    ],
     "nextBrandKey": "오휘",
     "blockedSources": [],
     "unconfirmedSources": [
@@ -74604,7 +74616,7 @@
         "workflowRunId": 49596795815
       },
       "requestCreated": false,
-      "productionSearchVerifiedThisRun": 0,
+      "productionSearchVerifiedThisRun": 2,
       "recommendationDeployment": {
         "pendingPrs": [
           962,
