@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:56:52Z",
+  "updatedAt": "2026-12-15T00:58:22Z",
   "baseCommit": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
   "queue": [
     {
@@ -70192,7 +70192,8 @@
       ],
       "unconfirmed": [
         "공식 스킨케어 하위 목록 4개의 첫 페이지와 표시 건수는 확인했으나 카테고리별 다음 페이지 링크를 독립 확인하지 못함.",
-        "공개 사이트맵과 허용 국내 판매처 전체 브랜드관의 잔여 범위는 미확인."
+        "공개 사이트맵과 허용 국내 판매처 전체 브랜드관의 잔여 범위는 미확인.",
+        "공개 sitemap.xml 및 robots.txt는 조회 도구에서 원문 확인 불가. 사이트 차단 응답 여부는 미확인."
       ],
       "candidates": [
         {
@@ -71708,12 +71709,6 @@
         {
           "id": 49433751424,
           "name": "Qualification evidence dry run",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 49433751315,
-          "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
         },
@@ -71724,10 +71719,16 @@
           "conclusion": null
         },
         {
+          "id": 49433751315,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
           "id": 49433751286,
           "name": "Qualification approval proposal",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "previousFailedValidation": {
@@ -71769,7 +71770,8 @@
     "blockedSources": [],
     "unconfirmedSources": [
       "공식 스킨케어 하위 목록 4개의 첫 페이지와 표시 건수는 확인했으나 카테고리별 다음 페이지 링크를 독립 확인하지 못함.",
-      "공개 사이트맵과 허용 국내 판매처 전체 브랜드관의 잔여 범위는 미확인."
+      "공개 사이트맵과 허용 국내 판매처 전체 브랜드관의 잔여 범위는 미확인.",
+      "공개 sitemap.xml 및 robots.txt는 조회 도구에서 원문 확인 불가. 사이트 차단 응답 여부는 미확인."
     ],
     "cumulativeProgress": {
       "checked": 305,
@@ -71790,12 +71792,6 @@
           {
             "id": 49433751424,
             "name": "Qualification evidence dry run",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 49433751315,
-            "name": "Basic care approval contract review",
             "status": "completed",
             "conclusion": "success"
           },
@@ -71806,10 +71802,16 @@
             "conclusion": null
           },
           {
+            "id": 49433751315,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
             "id": 49433751286,
             "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
         "previousFailedValidation": {
