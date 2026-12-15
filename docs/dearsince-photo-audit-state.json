@@ -19039,5 +19039,162 @@
         "nextAction": "Official canonical URL title confirms 70ml; verify actual individual bottle/tube from two-unit listing; image reader failed."
       }
     }
+  },
+  "photoPublicationVerification20261215_16": {
+    "date": "2026-12-15",
+    "checkedAtKST": "2026-12-15 16:21",
+    "main": "548c694603933c3845e29417e7ccd72c157dc9da",
+    "collector": {
+      "run": 49478847049,
+      "event": "push",
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "1b610a7fb6912a7ba413deed17419c618df9bd37",
+      "checkpointBlob": "f45c4a80c1a3074c9bdc607c75dfd0a3066f319e",
+      "checkpointEntries": 3589,
+      "reviewRequired": 389,
+      "technicalHold": 148,
+      "auditOnly": 3052,
+      "currentIds": 3537,
+      "effectiveSearchRows": 8697,
+      "missingPhotoReferences": 4015,
+      "unregisteredSourceRoutes": 3514,
+      "sourceGapBrands": 422,
+      "brandMissing": 489,
+      "eligibleSourceRows": 1355,
+      "fresh": 0,
+      "retry": 0,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "existingPhotoAuditChecks": 20,
+      "pythonTestsPassed": 94,
+      "appTestsPassed": 24,
+      "chromiumSmoke": "passed"
+    },
+    "publication": {
+      "dryRunReady": 6,
+      "reviewQueue": 429,
+      "candidateCount": 435,
+      "approvalRecords": 95,
+      "readyIds": [
+        "listed:041eb81c191a91e2e2263638",
+        "listed:5d2a81c35e60c780c1b6b3a6",
+        "listed:659c17cbcf4eabfdb34a5283",
+        "listed:8a843bdcd87d455a908cd9c9",
+        "listed:a62bf2b8fff1e4b005886126",
+        "listed:bc3e43d250ea2a815fb7b04d"
+      ],
+      "mainPhotoMapCount": 542,
+      "mainPhotoMapBlob": "c7be275730f81521703cac7afe7dcef50b5180d5",
+      "productionDeployment": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
+      "productionSource": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+      "productionPhotoMapBlob": "c7be275730f81521703cac7afe7dcef50b5180d5",
+      "readyIdsAbsentFromProductionSource": 6,
+      "liveSearchRecommendationDisplay": "unverified; public web access failed",
+      "latestScheduledPublicationRun": 49324389683,
+      "latestScheduledCollectionRun": 49326674074,
+      "workflowActive": true,
+      "newerScheduledPublicationFound": false
+    },
+    "sourceFindings": [
+      {
+        "id": "lookup:vt:1914",
+        "name": "브이티 피디알엔 리들샷 아이 리프터",
+        "volume": "15ml",
+        "officialReferenceReused": "photoPublicationVerification20261211_09; photoPublicationVerification20261212_02; photoReferenceResearch20261212_16; photoReferenceResearch20261212_17",
+        "officialSourceRestriction": "prior consent required for off-service reuse; no change",
+        "alternatives": [
+          {
+            "page": "https://www.glowkontor.eu/en/shop/2352-vt-cosmetics-pdrn-reedle-shot-eye-lifter-15ml-1575",
+            "sku": "2352",
+            "ean": "8803463012199",
+            "identity": "15ml title and EAN match previously recorded YESBEE reference",
+            "image": "https://www.glowkontor.eu/web/image/product.template/1575/image_1024",
+            "visualResult": "actual displayed image contains advertising text and cropped product; rejected",
+            "sha256": null,
+            "rights": "unverified",
+            "access": "public product page only",
+            "previouslyRecorded": false
+          },
+          {
+            "page": "https://www.kbeautyhouse.de/vt-cosmetics-pdrn-reedle-shot-eye-lifter/VT035",
+            "ean": "8803463012199",
+            "identity": "15ml and EAN match; reference only",
+            "image": null,
+            "rights": "unverified",
+            "previouslyRecorded": false
+          },
+          {
+            "page": "https://www.glowkontor.eu/en/my/marketing-assets",
+            "faq": "https://www.glowkontor.eu/en/faq",
+            "terms": "https://www.glowkontor.eu/en/terms-of-service",
+            "status": "login required; no access bypass; marketing asset availability and authorized usage for this project not verified",
+            "note": "Potential brand-specific assets, not a reuse grant.",
+            "previouslyRecorded": false
+          }
+        ],
+        "next": "Seek clean permitted alternative; no approval flag added."
+      },
+      {
+        "id": "listed:10be02daf5b129a074122",
+        "name": "브이티 레티날 펩타이드 세럼",
+        "volume": "30ml",
+        "existingOfficialReviewReused": true,
+        "status": "explicit reuse restriction remains; no new verified alternate"
+      },
+      {
+        "id": "lookup:vt:1843",
+        "name": "브이티 피디알엔 캡슐 크림 100",
+        "volume": "50ml",
+        "existingOfficialReviewReused": true,
+        "status": "explicit reuse restriction remains; no new verified alternate"
+      },
+      {
+        "id": "listed:279d31d1377acff14542636c",
+        "name": "더마팩토리 히알루론 3% 세럼",
+        "volume": "30ml",
+        "alternatives": [
+          {
+            "page": "https://www.ssg.com/item/itemView.ssg?itemId=1000647775942",
+            "model": "CSMDFC7401",
+            "identity": "30ml product metadata match; visual/reuse unverified",
+            "previouslyRecorded": false
+          },
+          {
+            "page": "https://m.gsshop.com/prd/prd.gs?bnclick=prd-b02_prdb02A_apiPrdBrand&iid=_ggtcwK5ybsRx&mseq=437159&prdid=1076412466",
+            "identity": "30ml product metadata match; visual/reuse unverified",
+            "previouslyRecorded": false
+          }
+        ],
+        "status": "same-unit photo not confirmed; catalog title lists two units; structured volume absent"
+      },
+      {
+        "id": "listed:5c65b15c2756d7e46245abd4",
+        "name": "더마팩토리 아쿠아포린 수분 크림",
+        "volume": "70ml",
+        "alternatives": [
+          {
+            "page": "https://www.ssg.com/item/itemView.ssg?itemId=1000647776310",
+            "identity": "70ml product metadata match; visual/reuse unverified",
+            "previouslyRecorded": false
+          }
+        ],
+        "status": "same-unit photo not confirmed; catalog title lists two units; structured volume absent"
+      },
+      {
+        "id": "listed:337270703ba79db8b940adf8",
+        "name": "더마팩토리 나이아신아마이드 10% 칼라민 크림",
+        "volume": "30g",
+        "status": "prior official reference retained; direct image load unsuccessful; no new approval"
+      }
+    ],
+    "newAcceptedImages": 0,
+    "newTechnicalApprovalsByManualReview": 0,
+    "notes": [
+      "Six ready is a dry-run result, not a live publication. One additional ready item is prior review, not a new manual approval.",
+      "Existing VT direct visual references are not counted again.",
+      "No main changes, separate deployment, recommendation change, or product ID change.",
+      "Source route and publication bottlenecks remain; do not retry access-denied sources or promote unverified records."
+    ]
   }
 }
