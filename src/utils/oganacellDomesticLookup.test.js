@@ -28,7 +28,25 @@ test.each([
   expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
   expect(getRankedProductCandidates(category, 5).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, item)).toBeNull();
+});
+
+test.each([
+  "listed:5bfdba56b64570c4b04f03fa",
+  "listed:e98bc1e615b6d596dc8fca89",
+  "listed:57daec9546af07d9ff8a2ec3",
+])("keeps the unverified Oganacell formula %s unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+});
+
+test("publishes the source-verified Calm Active cleanser formula without enabling recommendations", () => {
+  const item = getRoutineLookupProduct("listed:48fec4b00a814fc5ba2ccaeb");
+  const formula = readOfficialFormula(null, item);
+  expect(formula).toMatchObject({
+    name: "오가나셀 더마알엑스 캄 액티브 클렌저 120ml",
+    sourceProductId: "715",
+  });
+  expect(formula.ingredients).toHaveLength(46);
+  expect(getRankedProductCandidates("cleanser", 5).map(candidate => candidate.id)).not.toContain(item.id);
 });
 
 test("keeps the existing Oganacell products on their saved IDs", () => {
