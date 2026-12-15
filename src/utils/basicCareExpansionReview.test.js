@@ -18,6 +18,8 @@ import {getProductById} from "./productCatalog";
 import {relatedBasicCareApprovalConflict} from "./relatedBasicCareApprovalConflict";
 import {expandedBasicCareGate,basicCareScopeBySlot} from "./basicCareSlotPolicy";
 import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
+import functional from "./qualificationFunctionalReview";
+import functionalRecords from "./qualificationFunctionalReviewRecords";
 
 const hash=f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
 const normalized=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu,"");
@@ -43,7 +45,7 @@ test("official domestic review date is current from KST midnight, not UTC midnig
  expect(dateOK("2026-08-01",now)).toBe(false);
  expect(dateOK("invalid",now)).toBe(false);
 });
-function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,excluded,now=Date.now()}){
+function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,excluded,functionalReviewRecord,now=Date.now()}){
  const blocked=[],missing=[];
  if(existing)blocked.push("existing_approval_or_hold");
  if(duplicate)blocked.push("existing_catalog_alias_or_identity");
@@ -56,6 +58,8 @@ function inspect({id,f,p,e,existing,duplicate,relatedConflict,alreadyProposed,ex
  !Array.isArray(f.ingredients)||!f.ingredients.length||f.ingredients.some(x=>typeof x!=="string"||!x.trim()))
   blocked.push("unconfirmed_current_domestic_formula");
  const h=f&&Array.isArray(f.ingredients)?hash(f):null;
+ const functionalIssue=functional.functionalGap(functional.classifyFunctional({id,hash:h,evidence:e,reviewRecord:functionalReviewRecord}));
+ if(functionalIssue)blocked.push(functionalIssue);
  if(!h||e?.lookupId!==id||e?.formulaHash!==h)missing.push("current_hash_evidence");
  const fact=k=>{const x=e?.facts?.[k];return e?.lookupId===id&&e?.formulaHash===h&&x?.sourceType==="official_domestic_product_page"&&
  x.verification==="reviewed"&&x.sourceUrl===f?.sourceUrl&&typeof x.quote==="string"&&x.quote.trim()&&dateOK(x.checkedAt,now)?x.value:null;};
@@ -90,7 +94,7 @@ function actual(id,f){
  const duplicate=Boolean(getProductById(id)||(resolved&&String(resolved.id)!==id)||
   (canonical!=null&&String(canonical)!==id)||products.some(x=>
    normalized(x.name)===normalized(f.name)&&normalized(x.volume)===normalized(f.volume)));
- const row=inspect({id,f,p,e:evidence[id],existing:strictIds.has(id),duplicate,
+ const row=inspect({id,f,p,e:evidence[id],functionalReviewRecord:functionalRecords[id],existing:strictIds.has(id),duplicate,
   relatedConflict:relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals,formulas}),
   alreadyProposed:proposedIds.has(id),excluded:discontinued.has(id)||!p||!resolved||Boolean(p&&(isDiscontinued(p)||getAdultFacialScopeIssue(p)))});
  // Same-formula alternate pack sizes are not new products for the approval queue.
@@ -116,7 +120,12 @@ test("real catalog four-category basic-care review queue: no approval or fabrica
   expect(x.approvalEffect).toBe("none");expect(x.productionEffect).toBe("none");expect(x.hydrationLevel).toBeNull();expect(x.sensitivitySafe).toBe(false);
 
  }
+ const apothe=rows.find(x=>x.id==="listed:d5c9f38df60393e5e18fd70a");
+ expect(apothe).toBeDefined();
+ expect(apothe.blocked).toContain("functional_identity_review_pending");
+ expect(apothe.status).toBe("blocked");
  const candidates=rows.filter(x=>x.status==="manual_basic_review_candidate");
+ expect(candidates.every(x=>!functional.functionalGap(functional.classifyFunctional({id:x.id,hash:x.formulaHash,evidence:evidence[x.id],reviewRecord:functionalRecords[x.id]})))).toBe(true);
  for(const x of candidates){
   expect(x.blocked).toEqual([]);
   expect(x.missing).toEqual([]);
@@ -144,6 +153,9 @@ test("hypothetical research candidates never grant approval; wrong formula, prio
   expect(inspect({...args,duplicate:true}).status).toBe("blocked");
   expect(inspect({...args,excluded:true}).status).toBe("blocked");
   expect(inspect({...args,e:{...e,formulaHash:"stale"}}).status).toBe("needs_evidence");
+  const legacy={...e,observations:{functionalStatus:"미백 기능성 표시로 보이나 저해상도, 검토 필요"}};
+  expect(inspect({...args,e:legacy}).blocked).toContain("functional_identity_review_pending");
+  expect(inspect({...args,e:{...legacy,formulaHash:"stale"}}).blocked).not.toContain("functional_identity_review_pending");
   expect(inspect({...args,e:{...e,facts:{...facts,useDirections:null}}}).status).toBe("needs_evidence");
   expect(inspect({...args,f:{...f,ingredients:[...f.ingredients,"향료"]}}).status).toBe("blocked");
   expect(inspect(args).productionEffect).toBe("none");
