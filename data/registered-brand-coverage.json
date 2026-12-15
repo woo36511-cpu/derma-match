@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T13:48:15.556Z",
-  "baseCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+  "updatedAt": "2026-12-15T14:54:20.857Z",
+  "baseCommit": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "오브제",
+  "nextBrandKey": "오아조",
   "counts": {
     "queue": 475,
-    "brandsChecked": 315,
-    "brandsFullyCovered": 22,
-    "newCandidates": 260,
-    "pendingPublication": 193
+    "brandsChecked": 316,
+    "brandsFullyCovered": 23,
+    "newCandidates": 266,
+    "pendingPublication": 199
   },
   "brands": {
     "스콧해미쉬": {
@@ -72266,20 +72266,225 @@
           "status": "outside_registration_scope"
         }
       ]
+    },
+    "오브제": {
+      "key": "오브제",
+      "brand": "오브제",
+      "aliases": [
+        "OBgE",
+        "OBGE"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-15T14:54:20.857Z",
+      "existingLookupIds": [
+        "listed:0657954cbc13af627b19190e",
+        "listed:fc41dbbd2e531298c66b0466",
+        "listed:e5181f72c1b72de4bd884bee",
+        "listed:864e797e5c828d42ed0752c7",
+        "listed:a34441eaf71b753064b0493f",
+        "listed:337b2811fe79b9306b875d03",
+        "listed:02db8e3d94675445203f29af",
+        "listed:932b792290a6c741156747bc",
+        "listed:72e2348cab77150647e477a6"
+      ],
+      "categories": {
+        "cleanser": {
+          "status": "complete",
+          "observed": "공식 Skin Care 단일 마지막 목록에서 기존 클라우드 폼·포어제로 원스텝 클렌저와 신규 원스텝 포어 클렌징 시트를 확인. 블랙헤드 스크럽 밤은 제외."
+        },
+        "toner": {
+          "status": "complete",
+          "observed": "공식 Skin Care 단일 마지막 목록에서 기존 필링 토너·맥스 수딩 토너·프로틴 장벽 토너를 확인. 패드·미스트·선 토너는 범위 제외."
+        },
+        "serum": {
+          "status": "complete",
+          "observed": "공식 Skin Care 단일 마지막 목록에서 기존 아크샷 세럼과 올인원 더블 에센스를 확인했고 추가 독립 세럼은 확인되지 않음."
+        },
+        "moisturizer": {
+          "status": "complete",
+          "observed": "공식 Skin Care 단일 마지막 목록에서 기존 모이스처 올인원 로션·프로틴 장벽 크림을 유지하고 신규 올인원/로션 5개를 확인."
+        }
+      },
+      "sources": [
+        {
+          "scope": "official_all_products",
+          "url": "https://www.obge.co.kr/category/all-product/42/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "scope": "official_skin_care",
+          "url": "https://obge.co.kr/category/skin-care/46",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "scope": "official_product_details",
+          "url": "https://obge.co.kr/product/list.html?cate_no=46",
+          "status": "six_candidate_details_verified_by_product_no"
+        },
+        {
+          "scope": "allowed_domestic_retailer_detail",
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212251",
+          "status": "oil_control_lotion_identity_and_image_cross_checked"
+        },
+        {
+          "scope": "public_sitemap",
+          "url": "https://www.obge.co.kr/sitemap.xml",
+          "status": "unconfirmed_source_not_accessible_through_public_reader"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:4f26dfd3b33ba8b64c3a4f07",
+          "name": "오브제 포어 제로 프레쉬 올인원 150ml",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "904",
+          "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=904",
+          "image": "https://obge.co.kr/web/product/small/202607/e2a24d1f81296f82a7d48e165ea884d1.png",
+          "brand": "오브제",
+          "brandAlias": "OBgE",
+          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open",
+          "pr": 1007,
+          "prHead": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+          "formulaVerified": false
+        },
+        {
+          "id": "listed:7665f0a43ad06779f3766393",
+          "name": "오브제 포어 제로 오일 컨트롤 로션 70ml",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "543",
+          "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=543",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0021/A00000021225107ko.jpg?l=ko",
+          "brand": "오브제",
+          "brandAlias": "OBgE",
+          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open",
+          "pr": 1007,
+          "prHead": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+          "formulaVerified": false
+        },
+        {
+          "id": "listed:d8b96fd443a2fc8c2973e110",
+          "name": "오브제 맥스 올인원 로션 500ml",
+          "category": "moisturizer",
+          "volume": "500ml",
+          "sourceProductId": "1248",
+          "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1248",
+          "image": "https://obge.co.kr/web/product/small/202607/6d2c4ed6420cd856f6d591c09b27bd34.png",
+          "brand": "오브제",
+          "brandAlias": "OBgE",
+          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open",
+          "pr": 1007,
+          "prHead": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+          "formulaVerified": false
+        },
+        {
+          "id": "listed:e2a474723c5c255c4bd4fed0",
+          "name": "오브제 모이스처 프로틴 올인원 150ml",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "1274",
+          "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1274",
+          "image": "https://obge.co.kr/web/product/small/202607/2fdcab2f50750dba5e751074cbff0f16.png",
+          "brand": "오브제",
+          "brandAlias": "OBgE",
+          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open",
+          "pr": 1007,
+          "prHead": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+          "formulaVerified": false
+        },
+        {
+          "id": "listed:4d8abf07bd8cd51ee38bbc18",
+          "name": "오브제 비타 브라이트닝 올인원 150ml",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "1101",
+          "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1101",
+          "image": "https://obge.co.kr/web/product/tiny/202603/51d51d34f9b752e25fd4dc8724ae280e.png",
+          "brand": "오브제",
+          "brandAlias": "OBgE",
+          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open",
+          "pr": 1007,
+          "prHead": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+          "formulaVerified": false
+        },
+        {
+          "id": "listed:49f3863ebefe7c3209f79599",
+          "name": "오브제 원스텝 포어 클렌징 시트",
+          "category": "cleanser",
+          "sourceProductId": "21",
+          "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=21",
+          "image": "https://obge.co.kr/web/product/small/202607/a3ee6b8c0f6ed8d045ec543cf2ff2a8c.png",
+          "brand": "오브제",
+          "brandAlias": "OBgE",
+          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open",
+          "pr": 1007,
+          "prHead": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+          "formulaVerified": false
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 원문은 공개 조회 도구에서 접근되지 않았으나 공식 All Product 및 Skin Care 목록은 각각 단일 마지막 페이지까지 확인.",
+        "일부 패드·미스트·액티브 수딩젤은 대상 제품군과 일반 얼굴용 보습제 동일성이 불명확해 신규 등록하지 않음."
+      ],
+      "blockedSources": [],
+      "exclusions": [
+        {
+          "scope": "sun",
+          "reason": "선크림·선스틱·선 토너는 이번 신규 1순위 범위에서 제외"
+        },
+        {
+          "scope": "sets_refills",
+          "reason": "세트·기획·리필은 독립 신규 제품으로 집계하지 않음"
+        },
+        {
+          "scope": "pads_mist_masks",
+          "reason": "패드·미스트·마스크는 현재 검색 등록 범위에서 제외"
+        },
+        {
+          "scope": "hair_body_lip_hand_devices",
+          "reason": "헤어·바디·립·핸드·기기는 범위 제외"
+        },
+        {
+          "scope": "blackhead_scrub_balm",
+          "reason": "클렌징 밤 제외 원칙과 용도 경계 때문에 신규 등록하지 않음"
+        }
+      ],
+      "nextAction": "PR #1007 전체 회귀 CI 완료 후 게시 충돌 가드와 최신 main 호환성을 재확인해 병합. #1005도 활성 Six-hour catalog publication 종료 후 동일 가드로 병합. 다음 브랜드 오아조."
     }
   },
   "publication": {
     "checkedAt": "2026-12-15T13:48:15.556Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T13:48:15.556Z",
-      "reason": "minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-15T14:54:20.857Z",
+      "reason": "minimum_six_hour_interval_not_reached_and_active_six_hour_catalog_publication",
       "latestRequestAt": "2026-12-15T10:40:42.780Z",
       "nextProductionEligibleAt": "2026-12-15T16:40:42.780Z",
-      "latestMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
-      "latestMainRunId": 49554483023,
-      "latestMainCiStatus": "in_progress_last_checked",
-      "verifiedCandidate": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
-      "verifiedCandidateRunId": 49542992831,
+      "latestMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
+      "latestMainRunId": 49565612857,
+      "latestMainCiStatus": "in_progress",
+      "activePublicationRunId": 49565814787,
+      "activePublicationHead": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
       "requestCreated": false,
       "deploymentId": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
       "aliasCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
@@ -72455,7 +72660,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
     "aliasCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
-    "aliasCheckedAt": "2026-12-15T13:48:15.556Z",
+    "aliasCheckedAt": "2026-12-15T14:54:20.857Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -72482,7 +72687,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+    "latestUnpublishedMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -73774,75 +73979,42 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T13:48:15.556Z",
+    "checkedAt": "2026-12-15T14:54:20.857Z",
     "checkedBrands": [
-      "오브베이스"
+      "오브제"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
+    "recheckedBrands": [],
     "newCandidates": [
-      "listed:6989ab6b8ef655581ea8709f",
-      "listed:316f83acec575d8b20627c37",
-      "listed:37e1000f89fb8e16f2db12e5",
-      "listed:0ba6c22284a968c2e019835b",
-      "listed:8be9553eae671211f1d98a43",
-      "listed:63be833e17959ba29bbae9f6",
-      "listed:9c2c5f957f76a17b22fefb1e",
-      "listed:e1b95d51454ec369fd9ee363",
-      "listed:43e8fde2b5994800e1aa20db",
-      "listed:cdfaf03b370b882f0d92413b",
-      "listed:a1afdd69a3fa99842f0b9b6c",
-      "listed:996adc623f139631d3afa67c"
+      "listed:4f26dfd3b33ba8b64c3a4f07",
+      "listed:7665f0a43ad06779f3766393",
+      "listed:d8b96fd443a2fc8c2973e110",
+      "listed:e2a474723c5c255c4bd4fed0",
+      "listed:4d8abf07bd8cd51ee38bbc18",
+      "listed:49f3863ebefe7c3209f79599"
     ],
-    "newCandidateProductLines": 12,
-    "mainSearchRegistered": [
-      "listed:8ce896215126c9495f2751ee",
-      "listed:9de348ba55c90ee466d93f41",
-      "listed:a4fea509a8f90e6e6b1aa55f",
-      "listed:16d38f5d8960917c8b07f2d0",
-      "listed:b83a5654d5363f2d8305f426"
-    ],
+    "newCandidateProductLines": 6,
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "오브제",
+    "nextBrandKey": "오아조",
     "blockedSources": [],
     "unconfirmedSources": [
-      "올리브영 브랜드관 상품 카드 전체 및 마지막 페이지와 공식 공개 사이트맵 확인 불가. HTTP 401/403은 확인되지 않음.",
-      "딸기·바닐라빈 200ml 공식 상품 266은 기존 올리브영 2종 선택 ID의 옵션과 현행 버전이 같은지 미확인."
+      "공개 사이트맵 원문은 공개 조회 도구에서 접근되지 않았으나 공식 All Product 및 Skin Care 단일 마지막 목록 전체는 확인.",
+      "패드·미스트·액티브 수딩젤은 현재 대상 제품군 동일성이 불명확해 신규 등록 보류."
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 315,
-      "brandsFullyCovered": 22,
-      "newCandidates": 260,
-      "pendingPublication": 193,
-      "percent": 66.3
+      "brandsChecked": 316,
+      "brandsFullyCovered": 23,
+      "newCandidates": 266,
+      "pendingPublication": 199,
+      "percent": 66.5
     },
-    "latestObservedMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+    "latestObservedMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
     "searchPrs": [
-      {
-        "pr": 1001,
-        "head": "bb806ba16c9c26de244877f6e8f593a8695efe29",
-        "status": "merged_awaiting_production",
-        "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
-        "lookupIds": [
-          "listed:8ce896215126c9495f2751ee",
-          "listed:9de348ba55c90ee466d93f41",
-          "listed:a4fea509a8f90e6e6b1aa55f",
-          "listed:16d38f5d8960917c8b07f2d0",
-          "listed:b83a5654d5363f2d8305f426"
-        ],
-        "workflowRuns": [
-          49541816648,
-          49541816785,
-          49541816697,
-          49541816862
-        ]
-      },
       {
         "pr": 1005,
         "head": "ea7c799ac9759f4510ed49ff53e3a58f77eab99a",
-        "status": "ci_pending",
+        "status": "ci_success_merge_deferred_active_six_hour_publication",
         "lookupIds": [
           "listed:6989ab6b8ef655581ea8709f",
           "listed:316f83acec575d8b20627c37",
@@ -73857,19 +74029,43 @@
           "listed:a1afdd69a3fa99842f0b9b6c",
           "listed:996adc623f139631d3afa67c"
         ],
-        "regressionRunId": 49554800863
+        "workflowRuns": [
+          49554800863,
+          49554800844,
+          49554800845,
+          49554800936
+        ]
+      },
+      {
+        "pr": 1007,
+        "head": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+        "status": "open_regression_ci_in_progress",
+        "lookupIds": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393",
+          "listed:d8b96fd443a2fc8c2973e110",
+          "listed:e2a474723c5c255c4bd4fed0",
+          "listed:4d8abf07bd8cd51ee38bbc18",
+          "listed:49f3863ebefe7c3209f79599"
+        ],
+        "workflowRuns": [
+          49568027725,
+          49568027619,
+          49568027687,
+          49568027553
+        ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-15T13:48:15.556Z",
-      "reason": "minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-15T14:54:20.857Z",
+      "reason": "minimum_six_hour_interval_not_reached_and_active_six_hour_catalog_publication",
       "latestRequestAt": "2026-12-15T10:40:42.780Z",
       "nextProductionEligibleAt": "2026-12-15T16:40:42.780Z",
-      "latestMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
-      "latestMainRunId": 49554483023,
-      "latestMainCiStatus": "in_progress_last_checked",
-      "verifiedCandidate": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
-      "verifiedCandidateRunId": 49542992831,
+      "latestMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
+      "latestMainRunId": 49565612857,
+      "latestMainCiStatus": "in_progress",
+      "activePublicationRunId": 49565814787,
+      "activePublicationHead": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
       "requestCreated": false,
       "deploymentId": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
       "aliasCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
@@ -73894,70 +74090,24 @@
       }
     },
     "previousBatch": {
-      "checkedAt": "2026-12-15T12:42:54.065Z",
+      "checkedAt": "2026-12-15T13:48:15.556Z",
       "checkedBrands": [
-        "오드로이"
+        "오브베이스"
       ],
-      "recheckedBrands": [],
-      "newCandidates": 7,
-      "mainSearchRegistered": [],
+      "recheckedBrands": [
+        "비오투름"
+      ],
+      "newCandidateProductLines": 12,
+      "mainSearchRegistered": [
+        "listed:8ce896215126c9495f2751ee",
+        "listed:9de348ba55c90ee466d93f41",
+        "listed:a4fea509a8f90e6e6b1aa55f",
+        "listed:16d38f5d8960917c8b07f2d0",
+        "listed:b83a5654d5363f2d8305f426"
+      ],
       "productionSearchVerified": [],
-      "nextBrandKey": "오브베이스",
-      "blockedSources": [],
-      "unconfirmedSources": [
-        "올리브영 오드로이 공개 브랜드관의 실제 마지막 페이지와 공식 공개 사이트맵 원문은 미확인.",
-        "신규 후보는 공식 국내 카테고리·상품번호·현재 판매·식별 사진을 확인했으나 정확 용량은 공식 텍스트에서 확인되지 않아 저장하지 않음."
-      ],
-      "cumulativeProgress": {
-        "queue": 475,
-        "brandsChecked": 314,
-        "brandsFullyCovered": 22,
-        "newCandidates": 248,
-        "pendingPublication": 181,
-        "percent": 66.1
-      },
-      "latestObservedMain": "e2364b53e2074665cc248de9eae9dc978c33a299",
-      "searchPrs": [
-        {
-          "pr": 1001,
-          "head": "bb806ba16c9c26de244877f6e8f593a8695efe29",
-          "status": "ci_in_progress_after_latest_main_conflict_resolution",
-          "lookupIds": [
-            "listed:8ce896215126c9495f2751ee",
-            "listed:9de348ba55c90ee466d93f41",
-            "listed:a4fea509a8f90e6e6b1aa55f",
-            "listed:16d38f5d8960917c8b07f2d0",
-            "listed:b83a5654d5363f2d8305f426"
-          ]
-        }
-      ],
-      "publication": {
-        "checkedAt": "2026-12-15T12:42:54.065Z",
-        "reason": "current_1615_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
-        "latestRequestAt": "2026-12-15T10:40:42.780Z",
-        "nextProductionEligibleAt": "2026-12-15T16:40:42.780Z",
-        "latestMain": "e2364b53e2074665cc248de9eae9dc978c33a299",
-        "latestMainRunId": 49536634388,
-        "latestMainCiStatus": "success",
-        "requestCreated": false,
-        "deploymentId": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
-        "aliasCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
-        "aliasVerified": true,
-        "productionSearchVerifiedThisRun": 0,
-        "recommendationDeployment": {
-          "mergedPrs": [
-            959,
-            960
-          ],
-          "pendingPrs": [
-            962
-          ],
-          "approvedProductionMigrationApplied": false,
-          "dbPrerequisitesStatus": "PR #962와 #986은 SQL 초안만 포함하고 정식 승인 마이그레이션·스테이징 권한/어드바이저 검증이 없어 운영 DB 적용 제외",
-          "liveAdaptiveRecheckStatus": "not_individually_verified",
-          "relatedDraftPr": 986
-        }
-      }
+      "nextBrandKey": "오브제",
+      "latestObservedMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
     }
   },
   "formulaReviewHandoffs": [
