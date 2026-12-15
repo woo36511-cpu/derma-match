@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:28:18.188Z",
+  "updatedAt": "2026-12-15T11:35:34.504Z",
   "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
   "previousVerifiedFormulaRecords": 509,
   "lastCheckedLookupId": "listed:0f1cfd6ebed9a5b4de9562a8",
@@ -37663,7 +37663,8 @@
           "wrongSizeBlocked": true
         }
       ],
-      "existingDirectFormulaRecordsPreserved": 445
+      "existingDirectFormulaRecordsPreserved": 445,
+      "readOnlyReplayConclusion": "success"
     },
     "mergeStatus": "pr_998_open_ci_pending",
     "nextLookupIds": [
@@ -44597,7 +44598,22 @@
         "latestDiscoveryFailureReason": "identity_fields_mismatch"
       },
       "repairedHead": "68d08844bf84b7695fb487764b5e441c2a1dee84",
-      "repairedReplayRunId": 49527956897
+      "repairedReplayRunId": 49527956897,
+      "repairedReplay": {
+        "head": "68d08844bf84b7695fb487764b5e441c2a1dee84",
+        "testedMergeCommit": "566a515f4fc6f06486a4a126a0a40094d211985d",
+        "targetBase": "4545a6a3054f16160b9b256a7116bb0425deb90b",
+        "runId": 49527956897,
+        "sourceRunId": 49525800069,
+        "conclusion": "success",
+        "before": 447,
+        "after": 260,
+        "reviewOnly": 190,
+        "addedComparedToFailedHead": [],
+        "removedComparedToFailedHead": [],
+        "testsPassed": 2678,
+        "repositoryWritten": false
+      }
     }
   },
   "pendingPublication": null,
