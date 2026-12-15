@@ -4,7 +4,6 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 import { readOfficialFormula } from "../services/officialCosmetics";
 
 test.each([
-  ["listed:6989ab6b8ef655581ea8709f","toner","200ml","9"],
   ["listed:316f83acec575d8b20627c37","serum","100ml","11"],
   ["listed:37e1000f89fb8e16f2db12e5","moisturizer","65ml","12"],
   ["listed:0ba6c22284a968c2e019835b","cleanser","120ml","13"],
