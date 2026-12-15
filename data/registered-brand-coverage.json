@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:46:53.439Z",
-  "baseCommit": "753532776420ce4f1e537116cebeb712df086b30",
+  "updatedAt": "2026-12-15T22:19:00.000Z",
+  "baseCommit": "e73eb17a4e1c33c7af4e217b1e43ba4f8fe90997",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "온그리디언츠",
+  "nextBrandKey": "온더바디",
   "counts": {
     "queue": 475,
-    "brandsChecked": 320,
-    "brandsFullyCovered": 23,
-    "newCandidates": 278,
-    "pendingPublication": 198
+    "brandsChecked": 321,
+    "brandsFullyCovered": 24,
+    "newCandidates": 280,
+    "pendingPublication": 195
   },
   "brands": {
     "스콧해미쉬": {
@@ -73148,9 +73148,10 @@
           "checkedAt": "2026-12-15T20:46:53.439Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_rerun_after_id_length_fix",
+          "registration": "merged_main_awaiting_production",
           "pr": 1016,
-          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c"
+          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c",
+          "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7"
         },
         {
           "id": "listed:b70ba378315696f06a266c32",
@@ -73167,9 +73168,10 @@
           "checkedAt": "2026-12-15T20:46:53.439Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_rerun_after_id_length_fix",
+          "registration": "merged_main_awaiting_production",
           "pr": 1016,
-          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c"
+          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c",
+          "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7"
         },
         {
           "id": "listed:53e20d1013c95a1d6cb063b3",
@@ -73186,9 +73188,10 @@
           "checkedAt": "2026-12-15T20:46:53.439Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_rerun_after_id_length_fix",
+          "registration": "merged_main_awaiting_production",
           "pr": 1016,
-          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c"
+          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c",
+          "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7"
         },
         {
           "id": "listed:9c5e5ebda6e1cd9212190005",
@@ -73205,9 +73208,10 @@
           "checkedAt": "2026-12-15T20:46:53.439Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_rerun_after_id_length_fix",
+          "registration": "merged_main_awaiting_production",
           "pr": 1016,
-          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c"
+          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c",
+          "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7"
         },
         {
           "id": "listed:4dfe006dadcd3fc595a6fd91",
@@ -73224,9 +73228,10 @@
           "checkedAt": "2026-12-15T20:46:53.439Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_rerun_after_id_length_fix",
+          "registration": "merged_main_awaiting_production",
           "pr": 1016,
-          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c"
+          "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c",
+          "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7"
         }
       ],
       "exclusions": [
@@ -73236,13 +73241,172 @@
         "공식 스킨케어 전체 5페이지 중 2~5페이지, 공개 사이트맵, 독립 국내 판매처 브랜드관 전체 및 마지막 페이지는 미확인."
       ],
       "blockedSources": [],
-      "nextAction": "PR #1016 최신 head의 전체 CI 성공을 확인하고 게시 워크플로 비활성 가드 뒤 병합. 공식 스킨케어 전체 2~5페이지와 판매처 브랜드관을 다음 회차 후속 범위로 유지."
+      "nextAction": "공식 스킨케어 전체 2~5페이지와 독립 판매처 브랜드관을 후속 확인하고, main 병합된 5개는 다음 허용 운영 배포 뒤 대표 검색을 확인."
+    },
+    "온그리디언츠": {
+      "key": "온그리디언츠",
+      "brand": "온그리디언츠",
+      "aliases": [
+        "ONGREDIENTS"
+      ],
+      "status": "complete",
+      "checkedAt": "2026-12-15T22:19:00.000Z",
+      "existingLookupIds": [
+        "lookup:ongredients:108",
+        "lookup:ongredients:109",
+        "lookup:ongredients:168",
+        "lookup:ongredients:169",
+        "lookup:ongredients:198",
+        "lookup:ongredients:199",
+        "lookup:ongredients:200",
+        "lookup:ongredients:201",
+        "lookup:ongredients:206",
+        "lookup:ongredients:249",
+        "lookup:ongredients:258",
+        "lookup:ongredients:260",
+        "lookup:ongredients:276",
+        "lookup:ongredients:288",
+        "lookup:ongredients:291",
+        "lookup:ongredients:305",
+        "lookup:ongredients:320",
+        "lookup:ongredients:323",
+        "lookup:ongredients:43",
+        "lookup:ongredients:51",
+        "lookup:ongredients:69",
+        "lookup:ongredients:70",
+        "lookup:ongredients:71",
+        "lookup:ongredients:90",
+        "listed:0cdd0396f620208b026cf101",
+        "listed:916a46d6f06f67c3088167f0",
+        "listed:f6d0b7dc1aa9a0d66d6414c3",
+        "listed:53048748d77909d7b8c52761"
+      ],
+      "categories": {
+        "cleanser": {
+          "status": "last_page_checked",
+          "observed": "공식 클렌징 단일 마지막 페이지 8개를 확인. 기존 검색 6개와 제외 대상 클렌징밤·패드·1+1 중복 구성 외 신규 누락 없음."
+        },
+        "toner": {
+          "status": "last_page_checked",
+          "observed": "공식 스킨/토너 단일 마지막 페이지 4개를 확인. 소프너·토너 3개는 기존 검색, 토너패드는 기존 제외 범위로 신규 누락 없음."
+        },
+        "serum": {
+          "status": "last_page_checked",
+          "observed": "공식 에센스/세럼 단일 마지막 페이지 6개를 확인했고 모두 기존 공식 확장 검색과 연결됨."
+        },
+        "moisturizer": {
+          "status": "last_page_checked",
+          "observed": "공식 로션/크림 단일 마지막 페이지 9개를 확인. 기존 검색과 세트·샘플을 제외하고 얼굴용 크림 2개를 신규 후보로 확인."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.ongredients.co.kr/product/list.html?cate_no=50",
+          "scope": "국내 공식 전체상품",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4,
+          "listed": 41,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ongredients.co.kr/product/list.html?cate_no=91",
+          "scope": "국내 공식 스킨/토너",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ongredients.co.kr/product/list.html?cate_no=49",
+          "scope": "국내 공식 에센스/세럼",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 6,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ongredients.co.kr/product/list.html?cate_no=58",
+          "scope": "국내 공식 로션/크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 9,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ongredients.co.kr/product/list.html?cate_no=62",
+          "scope": "국내 공식 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 8,
+          "status": "last_page_checked"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:e92f7395dddb4cb46319f124",
+          "name": "온그리디언츠 데일리 아쿠아 밤 크림 80ml",
+          "brand": "온그리디언츠",
+          "brandAlias": "ONGREDIENTS",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceProductId": "280",
+          "listingUrl": "https://www.ongredients.co.kr/product/detail.html?cate_no=58&display_group=1&product_no=280",
+          "image": "https://cafe24img.poxo.com/pplayer001/web/product/big/202405/e70bef14de445e28ead45ef5e82914dc.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-15T22:19:00.000Z",
+          "market": "KR",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1024,
+          "prHead": "5c895e57d6cce0f6e87ad4e6070b58df4ed629b7"
+        },
+        {
+          "id": "listed:30d3a0f6b102b42ed5fcf62e",
+          "name": "온그리디언츠 레티노라 스팟 크림 30ml",
+          "brand": "온그리디언츠",
+          "brandAlias": "ONGREDIENTS",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "279",
+          "listingUrl": "https://www.ongredients.co.kr/product/detail.html?cate_no=58&display_group=1&product_no=279",
+          "image": "https://cafe24img.poxo.com/pplayer001/web/product/big/202405/0e541690739a38d8c3e482af9d334aa3.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-15T22:19:00.000Z",
+          "market": "KR",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1024,
+          "prHead": "5c895e57d6cce0f6e87ad4e6070b58df4ed629b7"
+        }
+      ],
+      "exclusions": [
+        "클렌징밤, 토너·클렌징 패드, 선케어, 마스크팩, 샘플·미니, 세트·리필 및 동일 본품의 1+1/1+1+1 구성은 별도 제품으로 중복 집계하지 않음.",
+        "공식 상세가 1+1·1+1+1 프로모션이어도 상품번호·본품명·용량·식별 사진이 연결된 80ml/30ml 본품만 정규 검색 항목으로 정규화함."
+      ],
+      "unconfirmed": [],
+      "blockedSources": [],
+      "nextAction": "PR #1024 최신 head의 전체 CI와 검색·분류·루틴·추천 미편입 회귀 검증을 확인하고, 게시 워크플로 비활성 가드 뒤 병합."
     }
   },
   "publication": {
     "checkedAt": "2026-12-15T20:46:53.439Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T20:46:53.439Z",
+      "checkedAt": "2026-12-15T22:19:00.000Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
       "aliasCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
@@ -73250,9 +73414,9 @@
       "readyState": "READY",
       "latestRequestAt": "2026-12-15T16:42:39.610Z",
       "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
-      "latestMain": "753532776420ce4f1e537116cebeb712df086b30",
-      "latestMainRunId": 49623815636,
-      "latestMainCiStatus": "completed_success",
+      "latestMain": "e73eb17a4e1c33c7af4e217b1e43ba4f8fe90997",
+      "latestMainRunId": 49660100218,
+      "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "productionSearchVerifiedThisRun": 0
     },
@@ -74742,59 +74906,42 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T20:46:53.439Z",
+    "checkedAt": "2026-12-15T22:19:00.000Z",
     "checkedBrands": [
-      "오휘"
+      "온그리디언츠"
     ],
     "recheckedBrands": [],
     "newCandidates": [
+      "listed:e92f7395dddb4cb46319f124",
+      "listed:30d3a0f6b102b42ed5fcf62e"
+    ],
+    "newCandidateProductLines": 2,
+    "mainSearchRegistered": [
       "listed:fbea9bd44eb72b2222d3d4f7",
       "listed:b70ba378315696f06a266c32",
       "listed:53e20d1013c95a1d6cb063b3",
       "listed:9c5e5ebda6e1cd9212190005",
       "listed:4dfe006dadcd3fc595a6fd91"
     ],
-    "newCandidateProductLines": 5,
-    "mainSearchRegistered": [
-      "listed:4c1cc2f82322d29d9699f176",
-      "listed:830d28a0a52110087a4ea0af",
-      "listed:1ba29f0389978fcd82854ef9",
-      "listed:516df8cceaaebd361fa0289f",
-      "listed:8e3630bc0728900abadffe6c"
-    ],
     "productionSearchVerified": [],
-    "nextBrandKey": "온그리디언츠",
+    "nextBrandKey": "온더바디",
     "blockedSources": [],
-    "unconfirmedSources": [
-      "오휘 공식 스킨케어 전체 5페이지 중 2~5페이지, 공개 사이트맵, 독립 국내 판매처 브랜드관 전체·마지막 페이지."
-    ],
+    "unconfirmedSources": [],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 320,
-      "brandsFullyCovered": 23,
-      "newCandidates": 278,
-      "pendingPublication": 198,
-      "percent": 67.4
+      "brandsChecked": 321,
+      "brandsFullyCovered": 24,
+      "newCandidates": 280,
+      "pendingPublication": 195,
+      "percent": 67.6
     },
-    "latestObservedMain": "753532776420ce4f1e537116cebeb712df086b30",
+    "latestObservedMain": "e73eb17a4e1c33c7af4e217b1e43ba4f8fe90997",
     "searchPrs": [
-      {
-        "pr": 1014,
-        "head": "8e34974e2f12acd58126b2a92f840bc0d98b4aec",
-        "mergeCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
-        "status": "merged_main_awaiting_production",
-        "lookupIds": [
-          "listed:4c1cc2f82322d29d9699f176",
-          "listed:830d28a0a52110087a4ea0af",
-          "listed:1ba29f0389978fcd82854ef9",
-          "listed:516df8cceaaebd361fa0289f",
-          "listed:8e3630bc0728900abadffe6c"
-        ]
-      },
       {
         "pr": 1016,
         "head": "642452ed07f1450ab06be846de65b0ec4f09a11c",
-        "status": "open_ci_rerun_after_id_length_fix",
+        "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7",
+        "status": "merged_main_awaiting_production",
         "lookupIds": [
           "listed:fbea9bd44eb72b2222d3d4f7",
           "listed:b70ba378315696f06a266c32",
@@ -74808,10 +74955,25 @@
           49643080940,
           49643081069
         ]
+      },
+      {
+        "pr": 1024,
+        "head": "5c895e57d6cce0f6e87ad4e6070b58df4ed629b7",
+        "status": "open_ci_in_progress",
+        "lookupIds": [
+          "listed:e92f7395dddb4cb46319f124",
+          "listed:30d3a0f6b102b42ed5fcf62e"
+        ],
+        "workflowRuns": [
+          49661398814,
+          49661398827,
+          49661398867,
+          49661398851
+        ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-15T20:46:53.439Z",
+      "checkedAt": "2026-12-15T22:19:00.000Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
       "aliasCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
@@ -74819,292 +74981,256 @@
       "readyState": "READY",
       "latestRequestAt": "2026-12-15T16:42:39.610Z",
       "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
-      "latestMain": "753532776420ce4f1e537116cebeb712df086b30",
-      "latestMainRunId": 49623815636,
-      "latestMainCiStatus": "completed_success",
+      "latestMain": "e73eb17a4e1c33c7af4e217b1e43ba4f8fe90997",
+      "latestMainRunId": 49660100218,
+      "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "productionSearchVerifiedThisRun": 0
     },
     "previousBatch": {
-      "checkedAt": "2026-12-15T17:48:12Z",
+      "checkedAt": "2026-12-15T20:46:53.439Z",
       "checkedBrands": [
-        "오어스",
-        "오우즈너리"
+        "오휘"
       ],
-      "recheckedBrands": [
-        "비오투름",
-        "미닉"
-      ],
+      "recheckedBrands": [],
       "newCandidates": [
+        "listed:fbea9bd44eb72b2222d3d4f7",
+        "listed:b70ba378315696f06a266c32",
+        "listed:53e20d1013c95a1d6cb063b3",
+        "listed:9c5e5ebda6e1cd9212190005",
+        "listed:4dfe006dadcd3fc595a6fd91"
+      ],
+      "newCandidateProductLines": 5,
+      "mainSearchRegistered": [
         "listed:4c1cc2f82322d29d9699f176",
         "listed:830d28a0a52110087a4ea0af",
         "listed:1ba29f0389978fcd82854ef9",
         "listed:516df8cceaaebd361fa0289f",
         "listed:8e3630bc0728900abadffe6c"
       ],
-      "newCandidateProductLines": 5,
-      "mainSearchRegistered": [],
-      "productionSearchVerified": [
-        "listed:6989ab6b8ef655581ea8709f",
-        "listed:0ba6c22284a968c2e019835b"
-      ],
-      "nextBrandKey": "오휘",
+      "productionSearchVerified": [],
+      "nextBrandKey": "온그리디언츠",
       "blockedSources": [],
       "unconfirmedSources": [
-        "오어스·오우즈너리 판매처 브랜드관 목록 완주 미확인. 공개 사이트맵 미확인. 젯 블루 토너 단품 상세 본문 미노출.",
-        "미닉 무신사 30ml 상세의 기존 직접 접근 제한은 유지. 새 공식몰·올리브영 대조에서 정규 30ml 단품 독립 근거 미확인."
+        "오휘 공식 스킨케어 전체 5페이지 중 2~5페이지, 공개 사이트맵, 독립 국내 판매처 브랜드관 전체·마지막 페이지."
       ],
       "cumulativeProgress": {
         "queue": 475,
-        "brandsChecked": 319,
+        "brandsChecked": 320,
         "brandsFullyCovered": 23,
-        "newCandidates": 273,
+        "newCandidates": 278,
         "pendingPublication": 198,
-        "percent": 67.2
+        "percent": 67.4
       },
-      "latestObservedMain": "85f5c062d689676e2041f4f87b55f5bd01437d02",
+      "latestObservedMain": "753532776420ce4f1e537116cebeb712df086b30",
       "searchPrs": [
         {
           "pr": 1014,
           "head": "8e34974e2f12acd58126b2a92f840bc0d98b4aec",
-          "status": "open_ci_pending",
+          "mergeCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
+          "status": "merged_main_awaiting_production",
           "lookupIds": [
             "listed:4c1cc2f82322d29d9699f176",
             "listed:830d28a0a52110087a4ea0af",
             "listed:1ba29f0389978fcd82854ef9",
             "listed:516df8cceaaebd361fa0289f",
             "listed:8e3630bc0728900abadffe6c"
+          ]
+        },
+        {
+          "pr": 1016,
+          "head": "642452ed07f1450ab06be846de65b0ec4f09a11c",
+          "status": "open_ci_rerun_after_id_length_fix",
+          "lookupIds": [
+            "listed:fbea9bd44eb72b2222d3d4f7",
+            "listed:b70ba378315696f06a266c32",
+            "listed:53e20d1013c95a1d6cb063b3",
+            "listed:9c5e5ebda6e1cd9212190005",
+            "listed:4dfe006dadcd3fc595a6fd91"
           ],
           "workflowRuns": [
-            49606907971,
-            49606907907,
-            49606907927,
-            49606908049
+            49643080980,
+            49643080954,
+            49643080940,
+            49643081069
           ]
         }
       ],
       "publication": {
-        "checkedAt": "2026-12-15T17:48:12Z",
-        "reason": "current_slot_used_and_minimum_six_hour_interval",
+        "checkedAt": "2026-12-15T20:46:53.439Z",
+        "reason": "minimum_six_hour_interval_not_reached",
         "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
         "aliasCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
         "aliasVerified": true,
         "readyState": "READY",
         "latestRequestAt": "2026-12-15T16:42:39.610Z",
         "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
-        "latestMain": "85f5c062d689676e2041f4f87b55f5bd01437d02",
-        "latestMainRunId": 49606182855,
-        "latestMainCiStatus": "in_progress_at_initial_check",
-        "latestSuccessfulCandidate": {
-          "sha": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
-          "workflowRunId": 49596795815
-        },
+        "latestMain": "753532776420ce4f1e537116cebeb712df086b30",
+        "latestMainRunId": 49623815636,
+        "latestMainCiStatus": "completed_success",
         "requestCreated": false,
-        "productionSearchVerifiedThisRun": 2,
-        "recommendationDeployment": {
-          "pendingPrs": [
-            962,
-            986
-          ],
-          "approvedProductionMigrationApplied": false,
-          "liveAdaptiveRecheckStatus": "not_individually_verified"
-        }
+        "productionSearchVerifiedThisRun": 0
       },
       "previousBatch": {
-        "checkedAt": "2026-12-15T17:02:30.000Z",
+        "checkedAt": "2026-12-15T17:48:12Z",
         "checkedBrands": [
-          "오아조"
+          "오어스",
+          "오우즈너리"
         ],
-        "recheckedBrands": [],
+        "recheckedBrands": [
+          "비오투름",
+          "미닉"
+        ],
         "newCandidates": [
-          "listed:ea2c80513ba7be45f3316853",
-          "listed:cd6016a0a638abe866a6ee83"
+          "listed:4c1cc2f82322d29d9699f176",
+          "listed:830d28a0a52110087a4ea0af",
+          "listed:1ba29f0389978fcd82854ef9",
+          "listed:516df8cceaaebd361fa0289f",
+          "listed:8e3630bc0728900abadffe6c"
         ],
-        "newCandidateProductLines": 2,
-        "mainSearchRegistered": [
-          "listed:4f26dfd3b33ba8b64c3a4f07",
-          "listed:7665f0a43ad06779f3766393",
-          "listed:d8b96fd443a2fc8c2973e110",
-          "listed:e2a474723c5c255c4bd4fed0",
-          "listed:4d8abf07bd8cd51ee38bbc18",
-          "listed:49f3863ebefe7c3209f79599",
-          "listed:ea2c80513ba7be45f3316853",
-          "listed:cd6016a0a638abe866a6ee83"
-        ],
+        "newCandidateProductLines": 5,
+        "mainSearchRegistered": [],
         "productionSearchVerified": [
-          "listed:4f26dfd3b33ba8b64c3a4f07"
+          "listed:6989ab6b8ef655581ea8709f",
+          "listed:0ba6c22284a968c2e019835b"
         ],
-        "nextBrandKey": "오어스",
+        "nextBrandKey": "오휘",
         "blockedSources": [],
         "unconfirmedSources": [
-          "올리브영 공개 브랜드관 상품 카드 전체·마지막 페이지는 공개 리더에서 미노출. 공식몰 전제품 8개 단일 마지막 목록은 확인."
+          "오어스·오우즈너리 판매처 브랜드관 목록 완주 미확인. 공개 사이트맵 미확인. 젯 블루 토너 단품 상세 본문 미노출.",
+          "미닉 무신사 30ml 상세의 기존 직접 접근 제한은 유지. 새 공식몰·올리브영 대조에서 정규 30ml 단품 독립 근거 미확인."
         ],
         "cumulativeProgress": {
           "queue": 475,
-          "brandsChecked": 317,
-          "brandsFullyCovered": 24,
-          "newCandidates": 268,
-          "pendingPublication": 193,
-          "percent": 66.7
+          "brandsChecked": 319,
+          "brandsFullyCovered": 23,
+          "newCandidates": 273,
+          "pendingPublication": 198,
+          "percent": 67.2
         },
-        "latestObservedMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+        "latestObservedMain": "85f5c062d689676e2041f4f87b55f5bd01437d02",
         "searchPrs": [
           {
-            "pr": 1012,
-            "head": "2cfda9948c3a779e70946f456c0cbbd7016ccc94",
-            "mergeCommit": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
-            "status": "merged_main_ci_in_progress_awaiting_production",
-            "workflowRuns": [
-              49593403211,
-              49593403223,
-              49593402986,
-              49593402872
-            ],
-            "mainWorkflowRunId": 49596795815,
+            "pr": 1014,
+            "head": "8e34974e2f12acd58126b2a92f840bc0d98b4aec",
+            "status": "open_ci_pending",
             "lookupIds": [
-              "listed:ea2c80513ba7be45f3316853",
-              "listed:cd6016a0a638abe866a6ee83"
+              "listed:4c1cc2f82322d29d9699f176",
+              "listed:830d28a0a52110087a4ea0af",
+              "listed:1ba29f0389978fcd82854ef9",
+              "listed:516df8cceaaebd361fa0289f",
+              "listed:8e3630bc0728900abadffe6c"
+            ],
+            "workflowRuns": [
+              49606907971,
+              49606907907,
+              49606907927,
+              49606908049
             ]
           }
         ],
         "publication": {
-          "checkedAt": "2026-12-15T16:46:30.000Z",
-          "reason": "deployed_ready_alias_and_representative_search_verified",
-          "latestRequestAt": "2026-12-15T16:42:39.610Z",
-          "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
-          "latestMain": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
-          "latestMainRunId": 49585935806,
-          "latestMainCiStatus": "completed_success",
-          "requestCreated": true,
+          "checkedAt": "2026-12-15T17:48:12Z",
+          "reason": "current_slot_used_and_minimum_six_hour_interval",
           "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
           "aliasCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
           "aliasVerified": true,
-          "productionSearchVerifiedThisRun": 1,
-          "representativeSearch": {
-            "id": "listed:4f26dfd3b33ba8b64c3a4f07",
-            "name": "오브제 포어 제로 프레쉬 올인원 150ml",
-            "observed": "운영 화장품 찾기에서 로션·크림·올인원 150ml, 식별 사진, 판매 목록 확인·전성분 검수 전, 내 루틴에 담기와 판매처 링크 표시"
+          "readyState": "READY",
+          "latestRequestAt": "2026-12-15T16:42:39.610Z",
+          "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
+          "latestMain": "85f5c062d689676e2041f4f87b55f5bd01437d02",
+          "latestMainRunId": 49606182855,
+          "latestMainCiStatus": "in_progress_at_initial_check",
+          "latestSuccessfulCandidate": {
+            "sha": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+            "workflowRunId": 49596795815
           },
+          "requestCreated": false,
+          "productionSearchVerifiedThisRun": 2,
           "recommendationDeployment": {
-            "mergedPrs": [
-              959,
-              960
-            ],
-            "presentInProductionHistory": [
-              959,
-              960
-            ],
             "pendingPrs": [
               962,
               986
             ],
             "approvedProductionMigrationApplied": false,
-            "dbPrerequisitesStatus": "후속 SQL 초안은 운영 미적용. 검증·승인된 정식 마이그레이션이 확인되지 않아 완료로 표기하지 않음.",
             "liveAdaptiveRecheckStatus": "not_individually_verified"
-          },
-          "postMergeCheck": {
-            "checkedAt": "2026-12-15T17:02:30.000Z",
-            "newMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
-            "mainWorkflowRunId": 49596795815,
-            "mainCiStatus": "in_progress",
-            "deploymentStatus": "deferred_minimum_six_hour_interval_after_2026-12-15T16:42:39.610Z_request",
-            "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
-            "requestCreated": false
           }
         },
         "previousBatch": {
-          "checkedAt": "2026-12-15T14:54:20.857Z",
+          "checkedAt": "2026-12-15T17:02:30.000Z",
           "checkedBrands": [
-            "오브제"
+            "오아조"
           ],
           "recheckedBrands": [],
           "newCandidates": [
+            "listed:ea2c80513ba7be45f3316853",
+            "listed:cd6016a0a638abe866a6ee83"
+          ],
+          "newCandidateProductLines": 2,
+          "mainSearchRegistered": [
             "listed:4f26dfd3b33ba8b64c3a4f07",
             "listed:7665f0a43ad06779f3766393",
             "listed:d8b96fd443a2fc8c2973e110",
             "listed:e2a474723c5c255c4bd4fed0",
             "listed:4d8abf07bd8cd51ee38bbc18",
-            "listed:49f3863ebefe7c3209f79599"
+            "listed:49f3863ebefe7c3209f79599",
+            "listed:ea2c80513ba7be45f3316853",
+            "listed:cd6016a0a638abe866a6ee83"
           ],
-          "newCandidateProductLines": 6,
-          "mainSearchRegistered": [],
-          "productionSearchVerified": [],
-          "nextBrandKey": "오아조",
+          "productionSearchVerified": [
+            "listed:4f26dfd3b33ba8b64c3a4f07"
+          ],
+          "nextBrandKey": "오어스",
           "blockedSources": [],
           "unconfirmedSources": [
-            "공개 사이트맵 원문은 공개 조회 도구에서 접근되지 않았으나 공식 All Product 및 Skin Care 단일 마지막 목록 전체는 확인.",
-            "패드·미스트·액티브 수딩젤은 현재 대상 제품군 동일성이 불명확해 신규 등록 보류."
+            "올리브영 공개 브랜드관 상품 카드 전체·마지막 페이지는 공개 리더에서 미노출. 공식몰 전제품 8개 단일 마지막 목록은 확인."
           ],
           "cumulativeProgress": {
             "queue": 475,
-            "brandsChecked": 316,
-            "brandsFullyCovered": 23,
-            "newCandidates": 266,
-            "pendingPublication": 199,
-            "percent": 66.5
+            "brandsChecked": 317,
+            "brandsFullyCovered": 24,
+            "newCandidates": 268,
+            "pendingPublication": 193,
+            "percent": 66.7
           },
-          "latestObservedMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
+          "latestObservedMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
           "searchPrs": [
             {
-              "pr": 1005,
-              "head": "ea7c799ac9759f4510ed49ff53e3a58f77eab99a",
-              "status": "ci_success_merge_deferred_active_six_hour_publication",
-              "lookupIds": [
-                "listed:6989ab6b8ef655581ea8709f",
-                "listed:316f83acec575d8b20627c37",
-                "listed:37e1000f89fb8e16f2db12e5",
-                "listed:0ba6c22284a968c2e019835b",
-                "listed:8be9553eae671211f1d98a43",
-                "listed:63be833e17959ba29bbae9f6",
-                "listed:9c2c5f957f76a17b22fefb1e",
-                "listed:e1b95d51454ec369fd9ee363",
-                "listed:43e8fde2b5994800e1aa20db",
-                "listed:cdfaf03b370b882f0d92413b",
-                "listed:a1afdd69a3fa99842f0b9b6c",
-                "listed:996adc623f139631d3afa67c"
-              ],
+              "pr": 1012,
+              "head": "2cfda9948c3a779e70946f456c0cbbd7016ccc94",
+              "mergeCommit": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+              "status": "merged_main_ci_in_progress_awaiting_production",
               "workflowRuns": [
-                49554800863,
-                49554800844,
-                49554800845,
-                49554800936
-              ]
-            },
-            {
-              "pr": 1007,
-              "head": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
-              "status": "open_regression_ci_in_progress",
-              "lookupIds": [
-                "listed:4f26dfd3b33ba8b64c3a4f07",
-                "listed:7665f0a43ad06779f3766393",
-                "listed:d8b96fd443a2fc8c2973e110",
-                "listed:e2a474723c5c255c4bd4fed0",
-                "listed:4d8abf07bd8cd51ee38bbc18",
-                "listed:49f3863ebefe7c3209f79599"
+                49593403211,
+                49593403223,
+                49593402986,
+                49593402872
               ],
-              "workflowRuns": [
-                49568027725,
-                49568027619,
-                49568027687,
-                49568027553
+              "mainWorkflowRunId": 49596795815,
+              "lookupIds": [
+                "listed:ea2c80513ba7be45f3316853",
+                "listed:cd6016a0a638abe866a6ee83"
               ]
             }
           ],
           "publication": {
-            "checkedAt": "2026-12-15T14:54:20.857Z",
-            "reason": "minimum_six_hour_interval_not_reached_and_active_six_hour_catalog_publication",
-            "latestRequestAt": "2026-12-15T10:40:42.780Z",
-            "nextProductionEligibleAt": "2026-12-15T16:40:42.780Z",
-            "latestMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
-            "latestMainRunId": 49565612857,
-            "latestMainCiStatus": "in_progress",
-            "activePublicationRunId": 49565814787,
-            "activePublicationHead": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
-            "requestCreated": false,
-            "deploymentId": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
-            "aliasCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
+            "checkedAt": "2026-12-15T16:46:30.000Z",
+            "reason": "deployed_ready_alias_and_representative_search_verified",
+            "latestRequestAt": "2026-12-15T16:42:39.610Z",
+            "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
+            "latestMain": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
+            "latestMainRunId": 49585935806,
+            "latestMainCiStatus": "completed_success",
+            "requestCreated": true,
+            "deploymentId": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
+            "aliasCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
             "aliasVerified": true,
-            "productionSearchVerifiedThisRun": 0,
+            "productionSearchVerifiedThisRun": 1,
+            "representativeSearch": {
+              "id": "listed:4f26dfd3b33ba8b64c3a4f07",
+              "name": "오브제 포어 제로 프레쉬 올인원 150ml",
+              "observed": "운영 화장품 찾기에서 로션·크림·올인원 150ml, 식별 사진, 판매 목록 확인·전성분 검수 전, 내 루틴에 담기와 판매처 링크 표시"
+            },
             "recommendationDeployment": {
               "mergedPrs": [
                 959,
@@ -75119,46 +75245,167 @@
                 986
               ],
               "approvedProductionMigrationApplied": false,
-              "dbPrerequisitesStatus": "두 후속 PR에서 확인되는 SQL은 scripts/sql-drafts에 있음. 운영 적용용 정식 후속 마이그레이션은 해당 PR들에서 확인되지 않음.",
+              "dbPrerequisitesStatus": "후속 SQL 초안은 운영 미적용. 검증·승인된 정식 마이그레이션이 확인되지 않아 완료로 표기하지 않음.",
               "liveAdaptiveRecheckStatus": "not_individually_verified"
+            },
+            "postMergeCheck": {
+              "checkedAt": "2026-12-15T17:02:30.000Z",
+              "newMain": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+              "mainWorkflowRunId": 49596795815,
+              "mainCiStatus": "in_progress",
+              "deploymentStatus": "deferred_minimum_six_hour_interval_after_2026-12-15T16:42:39.610Z_request",
+              "nextProductionEligibleAt": "2026-12-15T22:42:39.610Z",
+              "requestCreated": false
             }
           },
           "previousBatch": {
-            "checkedAt": "2026-12-15T13:48:15.556Z",
+            "checkedAt": "2026-12-15T14:54:20.857Z",
             "checkedBrands": [
-              "오브베이스"
+              "오브제"
             ],
-            "recheckedBrands": [
-              "비오투름"
+            "recheckedBrands": [],
+            "newCandidates": [
+              "listed:4f26dfd3b33ba8b64c3a4f07",
+              "listed:7665f0a43ad06779f3766393",
+              "listed:d8b96fd443a2fc8c2973e110",
+              "listed:e2a474723c5c255c4bd4fed0",
+              "listed:4d8abf07bd8cd51ee38bbc18",
+              "listed:49f3863ebefe7c3209f79599"
             ],
-            "newCandidateProductLines": 12,
-            "mainSearchRegistered": [
-              "listed:8ce896215126c9495f2751ee",
-              "listed:9de348ba55c90ee466d93f41",
-              "listed:a4fea509a8f90e6e6b1aa55f",
-              "listed:16d38f5d8960917c8b07f2d0",
-              "listed:b83a5654d5363f2d8305f426"
-            ],
+            "newCandidateProductLines": 6,
+            "mainSearchRegistered": [],
             "productionSearchVerified": [],
-            "nextBrandKey": "오브제",
-            "latestObservedMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+            "nextBrandKey": "오아조",
+            "blockedSources": [],
+            "unconfirmedSources": [
+              "공개 사이트맵 원문은 공개 조회 도구에서 접근되지 않았으나 공식 All Product 및 Skin Care 단일 마지막 목록 전체는 확인.",
+              "패드·미스트·액티브 수딩젤은 현재 대상 제품군 동일성이 불명확해 신규 등록 보류."
+            ],
+            "cumulativeProgress": {
+              "queue": 475,
+              "brandsChecked": 316,
+              "brandsFullyCovered": 23,
+              "newCandidates": 266,
+              "pendingPublication": 199,
+              "percent": 66.5
+            },
+            "latestObservedMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
+            "searchPrs": [
+              {
+                "pr": 1005,
+                "head": "ea7c799ac9759f4510ed49ff53e3a58f77eab99a",
+                "status": "ci_success_merge_deferred_active_six_hour_publication",
+                "lookupIds": [
+                  "listed:6989ab6b8ef655581ea8709f",
+                  "listed:316f83acec575d8b20627c37",
+                  "listed:37e1000f89fb8e16f2db12e5",
+                  "listed:0ba6c22284a968c2e019835b",
+                  "listed:8be9553eae671211f1d98a43",
+                  "listed:63be833e17959ba29bbae9f6",
+                  "listed:9c2c5f957f76a17b22fefb1e",
+                  "listed:e1b95d51454ec369fd9ee363",
+                  "listed:43e8fde2b5994800e1aa20db",
+                  "listed:cdfaf03b370b882f0d92413b",
+                  "listed:a1afdd69a3fa99842f0b9b6c",
+                  "listed:996adc623f139631d3afa67c"
+                ],
+                "workflowRuns": [
+                  49554800863,
+                  49554800844,
+                  49554800845,
+                  49554800936
+                ]
+              },
+              {
+                "pr": 1007,
+                "head": "a0c4d37067b75ac84bfa8d1742661cc1653f7d65",
+                "status": "open_regression_ci_in_progress",
+                "lookupIds": [
+                  "listed:4f26dfd3b33ba8b64c3a4f07",
+                  "listed:7665f0a43ad06779f3766393",
+                  "listed:d8b96fd443a2fc8c2973e110",
+                  "listed:e2a474723c5c255c4bd4fed0",
+                  "listed:4d8abf07bd8cd51ee38bbc18",
+                  "listed:49f3863ebefe7c3209f79599"
+                ],
+                "workflowRuns": [
+                  49568027725,
+                  49568027619,
+                  49568027687,
+                  49568027553
+                ]
+              }
+            ],
+            "publication": {
+              "checkedAt": "2026-12-15T14:54:20.857Z",
+              "reason": "minimum_six_hour_interval_not_reached_and_active_six_hour_catalog_publication",
+              "latestRequestAt": "2026-12-15T10:40:42.780Z",
+              "nextProductionEligibleAt": "2026-12-15T16:40:42.780Z",
+              "latestMain": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
+              "latestMainRunId": 49565612857,
+              "latestMainCiStatus": "in_progress",
+              "activePublicationRunId": 49565814787,
+              "activePublicationHead": "16083f9cbe6bd3dd1a0f68eab585c361675d60a4",
+              "requestCreated": false,
+              "deploymentId": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
+              "aliasCommit": "d0a9931362707b61dcfc511985dbf677765c7707",
+              "aliasVerified": true,
+              "productionSearchVerifiedThisRun": 0,
+              "recommendationDeployment": {
+                "mergedPrs": [
+                  959,
+                  960
+                ],
+                "presentInProductionHistory": [
+                  959,
+                  960
+                ],
+                "pendingPrs": [
+                  962,
+                  986
+                ],
+                "approvedProductionMigrationApplied": false,
+                "dbPrerequisitesStatus": "두 후속 PR에서 확인되는 SQL은 scripts/sql-drafts에 있음. 운영 적용용 정식 후속 마이그레이션은 해당 PR들에서 확인되지 않음.",
+                "liveAdaptiveRecheckStatus": "not_individually_verified"
+              }
+            },
+            "previousBatch": {
+              "checkedAt": "2026-12-15T13:48:15.556Z",
+              "checkedBrands": [
+                "오브베이스"
+              ],
+              "recheckedBrands": [
+                "비오투름"
+              ],
+              "newCandidateProductLines": 12,
+              "mainSearchRegistered": [
+                "listed:8ce896215126c9495f2751ee",
+                "listed:9de348ba55c90ee466d93f41",
+                "listed:a4fea509a8f90e6e6b1aa55f",
+                "listed:16d38f5d8960917c8b07f2d0",
+                "listed:b83a5654d5363f2d8305f426"
+              ],
+              "productionSearchVerified": [],
+              "nextBrandKey": "오브제",
+              "latestObservedMain": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+            }
           }
+        },
+        "catalogReconciliation": {
+          "checkedAt": "2026-12-15T17:50:54Z",
+          "latestMain": "85f5c062d689676e2041f4f87b55f5bd01437d02",
+          "operatingCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
+          "carriedForwardAlreadyOnMain": [
+            1005,
+            1007
+          ],
+          "retailIdsAddedSinceProduction": [
+            "listed:ea2c80513ba7be45f3316853",
+            "listed:cd6016a0a638abe866a6ee83"
+          ],
+          "retailIdsRemovedSinceProduction": [],
+          "checkedWithoutNewUiSamples": true
         }
-      },
-      "catalogReconciliation": {
-        "checkedAt": "2026-12-15T17:50:54Z",
-        "latestMain": "85f5c062d689676e2041f4f87b55f5bd01437d02",
-        "operatingCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
-        "carriedForwardAlreadyOnMain": [
-          1005,
-          1007
-        ],
-        "retailIdsAddedSinceProduction": [
-          "listed:ea2c80513ba7be45f3316853",
-          "listed:cd6016a0a638abe866a6ee83"
-        ],
-        "retailIdsRemovedSinceProduction": [],
-        "checkedWithoutNewUiSamples": true
       }
     }
   },
