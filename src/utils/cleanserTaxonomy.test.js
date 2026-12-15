@@ -123,3 +123,49 @@ test('reviewed micellar lotion and mousse use exact identity and do not affect a
     expect(r.performance).toBeUndefined();
   }
 });
+
+test('Dr.Different pump foam directions are exact variant metadata, not efficacy',()=>{
+  for(const [id,other] of [['lookup:drdifferent:28','lookup:drdifferent:29'],['lookup:drdifferent:29','lookup:drdifferent:28']]){
+    const r=officialFormats[id],o=officialFormats[other];
+    const p={id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory:'bubble',classificationBasis:'official_format_reviewed'});
+    for(const invalid of [{id:other},{name:o.name},{officialUrl:o.sourceUrl},{volume:'100ml'}]){
+      expect(classifyCleanser({...p,...invalid})).toEqual({subCategory:'unknown',classificationBasis:'unconfirmed'});
+    }
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+  }
+});
+
+test('Sensibio H2O 500ml standard bottle reviewed format is not pump or other size evidence',()=>{
+  const r=officialFormats['lookup:bioderma:1257'];
+  const p={id:r.id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+  expect(classifyCleanser(p)).toEqual({subCategory:'water',classificationBasis:'official_format_reviewed'});
+  for(const invalid of [{id:'lookup:bioderma:unreviewed'},{name:'바이오더마 센시비오 H2O (펌프형)'},{volume:'250ml'},{officialUrl:'https://naosmall.kr/product/detail.html?product_no=1228'}]){
+    expect(classifyCleanser({...p,...invalid})).toEqual({subCategory:'unknown',classificationBasis:'unconfirmed'});
+  }
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+  expect(r.approvalEffect).toBe('none');
+  expect(r.performance).toBeUndefined();
+});
+
+test('three exact domestic cream and bubble formats do not infer performance',()=>{
+  for(const [id,subCategory] of [["lookup:ariul:437","cream"],["lookup:belif:800","bubble"],["lookup:bonajour:94","bubble"]]){
+    const r=officialFormats[id];
+    const p={id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory,classificationBasis:'official_format_reviewed'});
+    for(const invalid of [{id:'unrelated'},{name:'다른 클렌저'},{volume:'999ml'},{officialUrl:'https://example.com/other'}]){
+      expect(classifyCleanser({...p,...invalid}).classificationBasis).not.toBe('official_format_reviewed');
+    }
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+  }
+});
+test('confirmed balm-to-foam and English cleanser balm are excluded, but pump foam with night in its name is not',()=>{
+  expect(classifyCleanser({id:'lookup:drceuracle:1529',category:'cleanser',name:'닥터슈라클 히알 리유쓰 멜팅 포밍 밤'}).subCategory).toBe('excluded_balm');
+  expect(classifyCleanser({category:'cleanser',name:'Makeup Removing Cleanser Balm'}).subCategory).toBe('excluded_balm');
+  const r=officialFormats['lookup:belif:800'];
+  expect(classifyCleanser({id:r.id,category:'cleanser',name:r.name,volume:r.volume,officialUrl:r.sourceUrl}).subCategory).toBe('bubble');
+});

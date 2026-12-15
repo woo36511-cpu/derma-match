@@ -24,6 +24,21 @@ function summarizeRuntimeComparisons(s,u){
     for(const k of applicationKeys)if(p.application[k]===true)affirmativeDirections[k]++;
     for(const k of performanceKeys)if(p.performance[k]===null)unknownPerformance[k]++;
   }
+  // Runtime subtype is an independent diagnostic, never a proxy for performance.
+  // Older snapshots lacking subtype tags must not report zero coverage.
+  let byRuntimeSubtype=null;
+  const tagged=s.runtimeReviewedComparisons.filter(p=>p.subCategory!==undefined);
+  if(tagged.length||s.runtimeComparisonSubtypeVersion!==undefined){
+    if(s.runtimeComparisonSubtypeVersion!==1||tagged.length!==s.runtimeReviewedComparisons.length)throw Error('incomplete runtime subtype coverage');
+    const groups=new Map(Object.keys(s.rows).map(k=>[k,{products:new Set(),formulas:new Set(),directions:0}]));
+    for(const p of tagged){
+      const g=groups.get(p.subCategory);
+      if(!g||p.subCategory==='excluded_balm')throw Error('invalid runtime comparison subtype');
+      g.products.add(String(p.productId));g.formulas.add(p.lookupId);
+      if(applicationKeys.some(k=>p.application[k]===true))g.directions++;
+    }
+    byRuntimeSubtype=Object.fromEntries([...groups].map(([k,g])=>[k,{runtimeProducts:g.products.size,distinctFormulaLookupIds:g.formulas.size,productsWithAffirmativeDirections:g.directions}]));
+  }
   let rankedScenarioProducts=null,rankedWithReviewedDirections=null;
   if(s.scenarioGroups!==undefined){
     const ids=new Set();
@@ -35,7 +50,7 @@ function summarizeRuntimeComparisons(s,u){
     }
     rankedScenarioProducts=ids.size;rankedWithReviewedDirections=[...ids].filter(id=>products.has(id)).length;
   }
-  return {basis:'distinct runtime product IDs and exact formula lookup IDs; ranked union of existing basic-care diagnostic scenarios only; not live production approval',runtimeProducts:products.size,distinctFormulaLookupIds:lookupIds.size,rankedScenarioProducts,rankedWithReviewedDirections,affirmativeDirections,unknownPerformance};
+  return {basis:'distinct runtime product IDs and exact formula lookup IDs; ranked union of existing basic-care diagnostic scenarios only; not live production approval',runtimeProducts:products.size,distinctFormulaLookupIds:lookupIds.size,rankedScenarioProducts,rankedWithReviewedDirections,affirmativeDirections,unknownPerformance,byRuntimeSubtype};
 }
 // Partition exact reviewed ledger IDs, not products. Alias presence is diagnostic only;
 // never treat it as permission to join a formula or promote a recommendation.

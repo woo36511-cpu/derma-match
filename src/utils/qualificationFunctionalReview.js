@@ -36,7 +36,11 @@ function classifyFunctional({id,hash,evidence,reviewRecord}={}){
  if(recordLinked&&reviewRecord.status==='reviewed_conflict_signal_only'&&reviewRecord.identityReviewed===true)for(const a of valid)assertions.push({...a,researchOnly:true});
  const yes=assertions.some(a=>a.status==='confirmed'),no=assertions.some(a=>a.status==='not_applicable');
  const pendingIdentityReview=recordLinked&&reviewRecord.status==='pending_identity_review'&&valid.some(a=>a.status==='confirmed')&&valid.some(a=>a.status==='not_applicable');
- return {status:yes&&no?'source_conflict':yes?'confirmed':no?'not_applicable':'unknown',assertions,pendingIdentityReview:!!pendingIdentityReview};
+ // Older batches stored unreviewed, free-text functional observations in this
+ // field. Do not turn an uncertain label into a verified assertion, or silently
+ // ignore it when deciding eligibility. The record needs explicit review.
+ const legacyStatusPending=typeof o.functionalStatus==='string'&&o.functionalStatus.trim().length>0;
+ return {status:yes&&no?'source_conflict':yes?'confirmed':no?'not_applicable':'unknown',assertions,pendingIdentityReview:!!(pendingIdentityReview||legacyStatusPending)};
 }
 function functionalGap(result,{isSun=false}={}){
  if(result.status==='source_conflict')return 'functional_source_conflict_review';
