@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T12:53:21.001Z",
+  "updatedAt": "2026-12-15T12:58:39.027Z",
   "catalogCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
   "previousVerifiedFormulaRecords": 447,
   "lastCheckedLookupId": "listed:8ecacb528b7f5c153590a7c1",
@@ -37855,7 +37855,7 @@
         "listed:82b94c90d0d1ab0ebb4d377a",
         "listed:8ecacb528b7f5c153590a7c1"
       ],
-      "status": "ci_rerun_after_disclosure_identity_url_separation",
+      "status": "ci_in_progress_after_replay_repair",
       "preservation": {
         "previousVerifiedFormulaRecords": 447,
         "proposedVerifiedFormulaRecords": 450,
@@ -37873,7 +37873,18 @@
         49543915903
       ],
       "failureCause": "전성분 고시 URL과 제품 신원 URL을 officialUrl 하나로 합쳐 게시 재현이 official_source_needs_review로 차단됨.",
-      "repair": "전성분 고시 URL은 officialUrl, 공식 제품 신원 페이지는 identityReference로 분리."
+      "repair": "전성분 고시 URL은 officialUrl, 공식 제품 신원 페이지는 identityReference로 분리.",
+      "regressionRunId": 49544487836,
+      "readOnlyReplayRunId": 49544487753,
+      "qualificationProposalRunId": 49544487775,
+      "qualificationDryRunId": 49544487774,
+      "basicCareContractRunId": 49544487750,
+      "serialManyoRunId": 49544487764,
+      "serialThreeBatchesRunId": 49544487733,
+      "serialBiodermaRunId": 49544487804,
+      "readOnlyReplayPublicationStep": "success",
+      "overallReadOnlyReplayStatus": "in_progress_formula_and_catalog_regression",
+      "regressionStatus": "in_progress_remaining_shard"
     },
     "mergeStatus": "pr_1002_open_ci_rerun",
     "nextLookupIds": [
@@ -47930,8 +47941,10 @@
         "listed:82b94c90d0d1ab0ebb4d377a",
         "listed:8ecacb528b7f5c153590a7c1"
       ],
-      "status": "ci_rerun_after_disclosure_identity_url_separation",
-      "priorFailedRunId": 49543915903
+      "status": "ci_in_progress_after_replay_repair",
+      "priorFailedRunId": 49543915903,
+      "regressionRunId": 49544487836,
+      "readOnlyReplayRunId": 49544487753
     }
   ],
   "nextBatchResearch": {
