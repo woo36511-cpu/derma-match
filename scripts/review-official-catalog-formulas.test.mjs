@@ -385,3 +385,33 @@ test("priority recheck lane respects host caps and skips already attempted guard
   assert.equal(batch.some(row=>row.product.id==="old0"),false);
   assert.equal(batch.some(row=>row.product.id==="fresh0"),true);
 });
+
+
+test("Numbuzin 49 canonicalizes only the exact ordered Korean declaration", () => {
+  const ingredients = ["정제수","다이프로필렌글라이콜","글리세린","나이아신아마이드","1,2-헥산다이올","부틸렌글라이콜","폴리글리세린-3","비타민나무수","아크릴레이트/C10-30알킬아크릴레이트크로스폴리머","트로메타민","에리스리톨","펜틸렌글라이콜","3-O-에틸아스코빅애씨드","에틸헥실글리세린","폴리글리세릴-4카프레이트","아데노신","글루타티온","하이드로제네이티드레시틴","다이소듐이디티에이","마데카소사이드","황련뿌리추출물","데실글루코사이드","카프릴릴글라이콜","세라마이드엔피","아스코빅애씨드","비사보롤","판테놀","토코페롤","알부틴","아세틸헥사펩타이드-8","헥사펩타이드-9","노나펩타이드-1","팔미토일펜타펩타이드-4","팔미토일트라이펩타이드-1","팔미토일테트라펩타이드-7"];
+  const product = {
+    id: "lookup:numbuzin:49", brand: "넘버즈인", brandAlias: "numbuzin",
+    name: "넘버즈인 5번 글루타치온c 비타수액 에센셜 토너", category: "toner", volume: "200ml",
+    officialUrl: "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/",
+  };
+  const spaced = ingredients.map(value => value.replace(/(?<=\p{Script=Hangul})(?=\p{Script=Hangul})/u, " ")).join(",");
+  const html = `<table><tr><th>제품명</th><td>5번 글루타치온C 비타수액 에센셜 토너 200ml</td></tr><tr><th>내용물의 용량 또는 중량</th><td>200ml</td></tr><tr><th>화장품법에 따라 기재해야 하는 모든 성분</th><td>${spaced}</td></tr></table>`;
+  const result = analyzeOfficialFormula(html, product);
+  assert.equal(result.status, "formula_analysis_ready_for_review");
+  assert.deepEqual(result.ingredients, ingredients);
+  const changed = analyzeOfficialFormula(html.replace(spaced.split(",").at(-1), "팔미토일테트라펩타이드-8"), product);
+  assert.equal(changed.status, "full_formula_or_identity_unconfirmed");
+  assert.equal(changed.ingredients, undefined);
+});
+
+test("a single retail package count does not break exact formula identity", () => {
+  const product = {
+    id: "listed:0f1cfd6ebed9a5b4de9562a8", brand: "네오젠",
+    name: "네오젠 리얼 비타민C 세럼, 32g, 1개", category: "serum", volume: "32g",
+    officialUrl: "https://neogenlab.co.kr/product/real-vitamin-c-serum/527/",
+  };
+  const html = `<table><tr><th>제품명</th><td>리얼 비타민C 세럼 30ml</td></tr><tr><th>용량</th><td>32g</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 소듐아스코빌포스페이트, 나이아신아마이드, 판테놀</td></tr></table>`;
+  assert.equal(analyzeOfficialFormula(html, product).status, "formula_analysis_ready_for_review");
+  assert.equal(analyzeOfficialFormula(html, { ...product, name: "네오젠 다른 세럼, 32g, 1개" }).status,
+    "full_formula_or_identity_unconfirmed");
+});
