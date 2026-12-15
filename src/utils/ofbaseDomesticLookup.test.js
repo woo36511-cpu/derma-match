@@ -40,8 +40,8 @@ test.each([
 });
 
 test.each([
-  ["listed:ff654067af86071a330f4c83", "moisturizer"],
-  ["listed:ffda3e8fe77b5968b0a45237", "toner"],
+  ["listed:a47361f8ada5a8000da89e5c", "cleanser"],
+  ["listed:2c2907e8fd142b42fc38251c", "cleanser"],
 ])("keeps the existing OFBASE saved lookup %s", (id, category) => {
   const item = getRoutineLookupProduct(id);
   expect(item).toMatchObject({ id, brand: "오브베이스", category });
