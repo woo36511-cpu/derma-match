@@ -99,3 +99,17 @@ test("explicit cleansing balms stay out of new search and remain available for s
   expect(getAdultFacialScopeIssue({category:"moisturizer",name:"보습 밤"})).toBeNull();
   expect(getAdultFacialScopeIssue({category:"cleanser",name:"클렌징 밀크"})).toBeNull();
 });
+
+test("confirmed melting balm-to-foam and alternate English cleanser balm do not leak into new search",()=>{
+  const searchable=new Set(getSearchableRoutinePhotoAuditEntries().map(p=>p.id));
+  for(const id of ["lookup:drceuracle:1529","lookup:ceraveus:makeup-removing-cleanser-balm"]){
+    const item=expansion.products.find(p=>p.id===id);
+    expect(item).toBeDefined();
+    expect(getAdultFacialScopeIssue(item)).toBe("클렌징밤 제외 범위");
+    expect(searchable.has(id)).toBe(false);
+    expect(getRoutineLookupProduct(id)?.id).toBe(id);
+    expect(exactRoutineLookupProducts(item.name,item.category).some(x=>x.id===id)).toBe(false);
+  }
+  const foam=expansion.products.find(p=>p.id==="lookup:belif:800");
+  expect(getAdultFacialScopeIssue(foam)).toBeNull();
+});
