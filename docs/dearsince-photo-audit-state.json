@@ -18691,5 +18691,127 @@
       "No new collection run after 49445729984 found in latest repository runs. Latest actual scheduled photo run 49326674074 succeeded; main cron remains 20 * * * *. PR 529 and 890 already merged; PR 470 open, mergeability not resolved in current REST response. No merge or deployment.",
       "Current three references are new to ledger, raw main identity checked but latest effective row membership not independently exported. Prior 16 pilot records retained; no duplicate image collection or new approval."
     ]
+  },
+  "photoReferenceResearch20261215_13": {
+    "checkedAt": "2026-12-15 KST 13h",
+    "collectionRun": 49457981339,
+    "collectionRunEvent": "workflow_dispatch",
+    "latestVerifiedCollectorMetrics": {
+      "effectiveRows": 8689,
+      "missingImageReference": 4015,
+      "missingWithoutRegisteredSource": 3514,
+      "checkpointCount": 3581,
+      "rawCheckpointReviewRequired": 389,
+      "technicalHoldCount": 148,
+      "publicationReadyCount": 5,
+      "reviewQueueCount": 429,
+      "pythonTestsPassed": 94,
+      "appTestsPassed": 24,
+      "attempted": 4,
+      "firstAttempts": 4,
+      "newOutcomes": {
+        "hold": 4
+      },
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReadyBeforeRun": 4,
+      "retryReadyBeforeRun": 0
+    },
+    "mainPhotoMapCount": 542,
+    "records": {
+      "listed:894049aca7f92501fffa9e10": {
+        "brand": "그레이멜린",
+        "name": "그레이멜린 아스타잔틴 크레이지 폼 클렌저 500ml",
+        "volume": "500ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000130396",
+        "officialUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "id": "listed:894049aca7f92501fffa9e10",
+        "reason": "bundle_or_variant",
+        "officialReference": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "officialReferenceEvidence": "Brand product 420 is a 1+1 offer with four distinct 500ml variants, not a single unambiguous product image. Do not assign the same picture to different variant IDs.",
+        "publicationAllowed": false,
+        "sourceType": "reference_only",
+        "visualStatus": "unverified",
+        "nextAction": "Find variant-specific permissible image and visually confirm label; no automatic approval.",
+        "retailerReference": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000130396",
+        "retailerSku": "A000000130396",
+        "retailerEvidence": "Indexed product detail title confirms astaxanthin variant 500ml; direct detail request did not load. No raw image URL verified.",
+        "alternativeReference": "https://item.gmarket.co.kr/Item?goodsCode=4785740139",
+        "alternativeEvidence": "Retailer page title confirms variant and volume; raw image and permissions unverified."
+      },
+      "listed:c1e54cca762389abef5fe1e7": {
+        "brand": "그레이멜린",
+        "name": "그레이멜린 센텔라 크레이지 폼 클렌저 500ml",
+        "volume": "500ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000130399",
+        "officialUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "id": "listed:c1e54cca762389abef5fe1e7",
+        "reason": "bundle_or_variant",
+        "officialReference": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "officialReferenceEvidence": "Brand product 420 is a 1+1 offer with four distinct 500ml variants, not a single unambiguous product image. Do not assign the same picture to different variant IDs.",
+        "publicationAllowed": false,
+        "sourceType": "reference_only",
+        "visualStatus": "direct_reference_view_success_identity_match_but_reuse_restricted",
+        "nextAction": "Find alternative permitted variant-specific photo; do not register this restricted source or retry inaccessible image.",
+        "retailerReference": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000130399",
+        "retailerSku": "A000000130399",
+        "referenceImageUrls": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0013/A00000013039907ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0013/A00000013039908ko.jpg?l=ko"
+        ],
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsPolicyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+        "rightsPolicy": "Terms v4.1 effective 2026-08-20, article 29(2) restricts commercial reuse without consent. Reference only; not an allowed automated collection or publication route.",
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "visualEvidence": "First URL rendered: white pump bottle labeled GRAYMELIN VINTAGE CENTELLA CRAZY FOAM CLEANSER, 500ML, no person or added advertising text; white tiles and foam. Second URL inaccessible. Reference only; no approval."
+      },
+      "listed:cd405caeca03cffbd67fe2ce": {
+        "brand": "그레이멜린",
+        "name": "그레이멜린 차콜 크레이지폼 클렌저 500ml",
+        "volume": "500ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000130393",
+        "officialUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "id": "listed:cd405caeca03cffbd67fe2ce",
+        "reason": "bundle_or_variant",
+        "officialReference": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "officialReferenceEvidence": "Brand product 420 is a 1+1 offer with four distinct 500ml variants, not a single unambiguous product image. Do not assign the same picture to different variant IDs.",
+        "publicationAllowed": false,
+        "sourceType": "reference_only",
+        "visualStatus": "direct_reference_view_success_identity_match_visual_reject",
+        "nextAction": "Find alternative permitted variant-specific photo; do not register this restricted source or retry inaccessible image.",
+        "retailerReference": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000130393",
+        "retailerSku": "A000000130393",
+        "referenceImageUrls": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0013/A00000013039306ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0013/A00000013039307ko.jpg?l=ko"
+        ],
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsPolicyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+        "rightsPolicy": "Terms v4.1 effective 2026-08-20, article 29(2) restricts commercial reuse without consent. Reference only; not an allowed automated collection or publication route.",
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "visualEvidence": "First URL rendered: grey pump bottle labeled CHARCOAL CRAZY FOAM CLEANSER, held by visible hands with foam. Reject as people/hand use scene; second URL inaccessible."
+      },
+      "lookup:graymelin:420": {
+        "brand": "그레이멜린",
+        "name": "그레이멜린 크레이지 폼클렌징 500ml 대용량 4종",
+        "volume": "500ml",
+        "listingUrl": null,
+        "officialUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "id": "lookup:graymelin:420",
+        "reason": "bundle_or_variant",
+        "officialReference": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+        "officialReferenceEvidence": "Brand product 420 is a 1+1 offer with four distinct 500ml variants, not a single unambiguous product image. Do not assign the same picture to different variant IDs.",
+        "publicationAllowed": false,
+        "sourceType": "reference_only",
+        "visualStatus": "ambiguous_multiple_variants",
+        "nextAction": "Keep group image unapproved; group ID does not identify a single variant; no catalog ID changes."
+      }
+    },
+    "notes": [
+      "Collector collect and persist both succeeded, checkpoint commit 73af2a32; four new variant holds, no new decoded image. Existing 14 pilot cached binary records reused.",
+      "Main cron remains 20 * * * *; most recent actual schedule 49326674074 succeeded, recovery dispatch 49457981339 succeeded. PR 529 and 890 already merged; PR 470 remains open. No main writes, no separate deployment.",
+      "Retailer reference photos were opened only for visual inspection. No automated source registration, hashes, or technical publication approval claimed. Actual production display not verified."
+    ]
   }
 }
