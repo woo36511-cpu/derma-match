@@ -19860,5 +19860,102 @@
       "note": "Existing source and variant holds retained; no duplicate candidate."
     },
     "notes": "No separate deployment or main change. Production alias and source mapping verified, not actual search/recommendation rendering. Continue visual review and source discovery."
+  },
+  "publicationVerification20261216_0315": {
+    "checkedAt": "2026-12-16T03:15:24+09:00",
+    "mainObserved": "85f5c062d689676e2041f4f87b55f5bd01437d02",
+    "collectionRun": 49609360847,
+    "collectionEvent": "workflow_dispatch (recovery workflow 49609319587)",
+    "lastNativeScheduleRun": 49543709457,
+    "collectionJobs": {
+      "collect": 152774138809,
+      "persist": 152775651145
+    },
+    "checkpointCommit": "4aa69775ffd33e4d410c58d423a7e1266dc5fb49",
+    "checkpointBlob": "161baeff684d834ce1f3ac2583f885addd00b336",
+    "checkpointCount": 3636,
+    "checkpointCurrentIds": 3583,
+    "collectionAttempted": 0,
+    "newCandidates": 0,
+    "technicalHold": 150,
+    "reviewRequired": 389,
+    "publicationReady": 0,
+    "publicationReviewQueue": 441,
+    "unreviewedCandidates": 340,
+    "sourceGapBrands": 421,
+    "missingWithoutRegisteredSource": 3499,
+    "unknownBrandSourceGap": 489,
+    "ordinarySourceGap": 45,
+    "freshReady": 0,
+    "retryReady": 0,
+    "reusedReviewedCatalogSourceCount": 0,
+    "pythonTestsPassed": 94,
+    "chromiumSmokeTest": "passed",
+    "checkpointPersist": "success",
+    "mainPhotoCount": 554,
+    "productionSearchAndRecommendationVisualCheck": "unverified; browser connector requires originating context, public web reader could not open domain, container DNS failed",
+    "existingPhotoHealth": {
+      "healthy": 536,
+      "unknown": 2616
+    },
+    "pr470": {
+      "merged": false,
+      "mergeable": false
+    },
+    "sourceResearch": [
+      {
+        "id": "listed:f7b9ab5e04c96a63daf2b7b9",
+        "name": "퓨어그램 저분자 하이드라 히알루론산 세럼 50ml",
+        "referencePage": "https://puregram.com/product/new-%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%A0%80%EB%B6%84%EC%9E%90-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%84%B8%EB%9F%BC-50ml/20/",
+        "officialProductNumber": "20",
+        "result": "official name/volume match; 30ml variant also exists; exact package comparison and access unverified"
+      },
+      {
+        "id": "listed:2c5567d0aeed7c21143f1c7e",
+        "name": "빅토나인 병풀잎수 저분자 히알루론산 앰플 100ml",
+        "referencePage": "https://victo9.com/product/list.html?cate_no=56",
+        "result": "official category lists 100ml; individual product page and two-pack identity not visually verified"
+      },
+      {
+        "id": "listed:43d4ba06a8c104805eee310d",
+        "name": "디오디너리 만델릭 애시드 10% + HA 30ml",
+        "referencePage": "https://theordinary.com/en-kr/mandelic-acid-10-ha-exfoliator-100429.html",
+        "retailerPage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000141306",
+        "referenceImageUrls": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014130602ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014130603ko.jpg?l=ko"
+        ],
+        "result": "official and retailer name/volume verified; reference URLs only, no visual or access/rights confirmation"
+      },
+      {
+        "id": "listed:c2d8dfd91292b95c0ece33df",
+        "name": "디오디너리 레티놀 1% 인 스쿠알란 30ml",
+        "referencePage": "https://theordinary.com/en-kr/retinol-1-in-squalane-serum-100441.html",
+        "result": "official name/volume match, image/access not verified"
+      },
+      {
+        "id": "listed:ccd3c1884a12cc15b84b14da",
+        "name": "디오디너리 레티날 0.2% 에멀전 15ml",
+        "referencePage": "https://theordinary.com/en-kr/retinal-02-emulsion-100646.html?bvstate=pg%3A2%2Fct%3Ar",
+        "retailerReference": "https://kr.koreadepart.com/shop/list-6010th",
+        "result": "official product name and retailer 15ml confirmed; official volume and visual/access unverified"
+      }
+    ],
+    "additionalVisualReviewAttempts": [
+      {
+        "id": "listed:4388ce68ef9ece49240a6041",
+        "result": "web reader image unavailable; previous decoded hash retained"
+      },
+      {
+        "id": "listed:76bbcf9e17bcc4576edeab27",
+        "result": "web reader image unavailable; previous decoded hash retained"
+      },
+      {
+        "id": "listed:af3f2a9972936f7d5e5a347b",
+        "result": "web reader image unavailable; previous decoded hash retained"
+      }
+    ],
+    "newVisualApprovals": 0,
+    "notes": "No direct main writes, no publication or duplicate collection dispatch. Reference research only; do not treat it as registered source or candidate approval. Next: verify allowed source access and exact image, use hosted Chromium for production rendering when authorized execution is available. Existing records preserved."
   }
 }
