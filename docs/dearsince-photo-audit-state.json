@@ -19418,5 +19418,122 @@
       "note": "Main six-hour gate and Vercel git deployment disabled; no separate deployment."
     },
     "nextAction": "Continue existing queue using stored hashes; prioritize permitted alternative sources and first live publication via existing gate."
+  },
+  "photoPublicationVerification20261215_20": {
+    "checkedAtKST": "2026-12-15T20:23:39+09:00",
+    "main": "4545a6a3054f16160b9b256a7116bb0425deb90b",
+    "collectionRun": 49527964559,
+    "collectionRunEvent": "workflow_dispatch",
+    "collectionJob": 152484415487,
+    "persistJob": 152485378513,
+    "persistedCommit": "d692d3d4b5ab84e90f5951c176538783fd45c943",
+    "checkpointBlob": "62dbf8a61012c59b845d95c970d276dd86f0968f",
+    "metrics": {
+      "effectiveRows": 8706,
+      "missingImageReference": 4011,
+      "missingWithoutRegisteredSource": 3509,
+      "checkpointIds": 3605,
+      "checkpointCurrentIds": 3552,
+      "collectorCandidates": 389,
+      "technicalHolds": 149,
+      "publicationCandidateCount": 435,
+      "readyCount": 6,
+      "reviewQueueCount": 429,
+      "approvalCount": 95,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "attempted": 0,
+      "collectionEligibleRows": 1357,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 10,
+      "sourceGapBrands": 422,
+      "brandUnidentifiedSourceGapRows": 489,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "existingPhotoHealthy": 528,
+      "existingPhotoUnknown": 2589,
+      "pythonTests": 94,
+      "appTests": 24,
+      "chromiumStepSucceeded": true
+    },
+    "pilot465": {
+      "records": 16,
+      "existingVerifiedHashes": 14,
+      "heldOrSourceNeeded": 2,
+      "mainMapped": 0,
+      "duplicateCollectionPerformed": false
+    },
+    "publication": {
+      "pr529Merged": true,
+      "pr890Merged": true,
+      "pr470Mergeable": false,
+      "mainPhotoMapCount": 542,
+      "mainPhotoMapBlob": "c7be275730f81521703cac7afe7dcef50b5180d5",
+      "readyIds": [
+        "listed:041eb81c191a91e2e2263638",
+        "listed:5d2a81c35e60c780c1b6b3a6",
+        "listed:659c17cbcf4eabfdb34a5283",
+        "listed:8a843bdcd87d455a908cd9c9",
+        "listed:a62bf2b8fff1e4b005886126",
+        "listed:bc3e43d250ea2a815fb7b04d"
+      ],
+      "readyIdsAbsentFromMain": 6,
+      "productionDeployment": "dpl_DkFkksnpuq6LxqtwyFi4WVtLVGDi",
+      "productionSource": "d0a9931362707b61dcfc511985dbf677765c7707",
+      "productionReadyAt": "2026-12-15T10:41:20.781Z",
+      "productionPhotoMapCount": 542,
+      "productionPhotoMapBlob": "c7be275730f81521703cac7afe7dcef50b5180d5",
+      "latestScheduledCollectionRun": 49326674074,
+      "latestScheduledCollectionCreated": "2026-12-14T15:49:24Z",
+      "latestScheduledPublicationRun": 49324389683,
+      "latestScheduledPublicationCreated": "2026-12-14T15:38:58Z",
+      "latestScheduledPublicationCommit": "4823ea94",
+      "latestScheduledPublicationValidatedLane": "photo-only",
+      "bothWorkflowsActive": true,
+      "newerScheduledPublicationFound": false,
+      "liveSearchRecommendationDisplay": "unverified; deployment source map only",
+      "mainWrite": false,
+      "productionDeploymentPerformed": false
+    },
+    "records": [
+      {
+        "id": "lookup:vt:1843",
+        "name": "브이티 피디알엔 캡슐 크림 100",
+        "volume": "50ml",
+        "referenceSourceType": "retailer_reference_only",
+        "sourceUrl": "https://www.11st.co.kr/products/8644094820",
+        "retailerProductNumber": "8644094820",
+        "officialReference": "https://m.vt-cosmetics.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EC%BA%A1%EC%8A%90-%ED%81%AC%EB%A6%BC-100/1843",
+        "observed": "Indexed retailer title and official product 1843 state PDRN capsule cream 100 50ml. Direct retailer page had no readable content; no original image URL or visual approval. Previously recorded Kurly reference not duplicated.",
+        "rightsEvidence": [
+          "https://www.11st.co.kr/annc/AnncMainPreview.tmall?anncCd=01&method=getProvision",
+          "https://www.11st.co.kr/annc/AnncMainPreview.tmall?anncCd=05&method=getProvision"
+        ],
+        "rightsStatus": "reuse_not_established; buyer article 17(7) and seller article 6(3) require consent or permitted method for relevant uses",
+        "publicationAllowed": false,
+        "nextAction": "Seek independently licensed clean product image; no host registration or repeated blocked access."
+      }
+    ],
+    "alternativeSourceResearch": {
+      "name": "The Kindest Index",
+      "licensePage": "https://thekindestindex.com/en/data-license",
+      "evidence": "Public search-indexed license page describes a free compressed JSON derived catalog with ODbL attribution/share-alike, product photo references to Open Beauty Facts with CC BY-SA 3.0; separately rights-held manufacturer images are excluded from that grant. Direct license page fetch failed; actual JSON URL, exact KR SKU matches, product images and provenance unverified. Search for VT PDRN, Bonajour Yuja and Bellflower returned no indexed matches. Do not infer actual availability or bypass robots.",
+      "officialOBFDocumentation": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/scanning-cosmetics-pet-food-and-other-products.md",
+      "officialExportHelp": "https://support.openfoodfacts.org/help/en-gb/11-open-beauty-facts/70-where-can-i-download-open-beauty-facts-data",
+      "accessStatus": "world.openbeautyfacts.org web reader robots disallowed; no retry or bypass",
+      "newMatchedProducts": 0,
+      "publicationAllowed": false,
+      "nextAction": "Use only explicitly offered export/API on a permitted host, verify its terms and file availability, keep source layer separate, match exact KR name/GTIN/volume and inspect image."
+    },
+    "newImageCollection": 0,
+    "newVisualApprovals": 0,
+    "newTechnicalApprovals": 0,
+    "notes": [
+      "New retailer reference, not a photo candidate. Existing three products' prior reference records were checked and not re-counted.",
+      "No collection attempts because fresh and retry queues both zero despite 1357 rows having routes; 3509 still have no registered source, including 489 brand-unidentified source-gap rows. Source discovery plan contains only 10 rows; previously reviewed restricted official references remain excluded.",
+      "Existing six ready items remain absent from current production source. Production deployment metadata READY is not an actual visual check. Latest scheduled photo and publication run IDs unchanged; latest collection was manually dispatched by another process, not this run.",
+      "No code, main, product IDs, recommendation, schedule or deployment changes. Existing initial 16 and other records retained."
+    ]
   }
 }
