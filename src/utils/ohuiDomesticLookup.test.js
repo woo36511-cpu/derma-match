@@ -8,7 +8,7 @@ test.each([
   ["listed:b70ba378315696f06a266c32", "cleanser", "180ml", "381"],
   ["listed:53e20d1013c95a1d6cb063b3", "cleanser", "200ml", "458"],
   ["listed:9c5e5ebda6e1cd9212190005", "cleanser", "200ml", "598"],
-  ["listed:4dfe006dadcd3fc595a6fd91d", "toner", "150ml", "276"],
+  ["listed:4dfe006dadcd3fc595a6fd91", "toner", "150ml", "276"],
 ])("preserves domestic OHUI search and routine identity for %s", (id, category, volume, sourceProductId) => {
   const item = getRoutineLookupProduct(id);
   expect(item).toMatchObject({
