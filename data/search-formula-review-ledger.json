@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:22:14.854Z",
+  "updatedAt": "2026-12-15T11:26:26.921Z",
   "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
   "previousVerifiedFormulaRecords": 509,
   "lastCheckedLookupId": "listed:0f1cfd6ebed9a5b4de9562a8",
@@ -37644,7 +37644,25 @@
         49525013918,
         49525014050
       ],
-      "repair": "크림의 별칭 URL과 토너 테스트 URL을 각각 기존/현행 검수 URL에 맞추고 현행 근거가 없는 넛세린 연결은 제거."
+      "repair": "크림의 별칭 URL과 토너 테스트 URL을 각각 기존/현행 검수 URL에 맞추고 현행 근거가 없는 넛세린 연결은 제거.",
+      "runtimeSpotCheck": [
+        {
+          "id": "listed:8fcc8b2eeefc41431a3e7290",
+          "ingredients": 70,
+          "wrongSizeBlocked": true
+        },
+        {
+          "id": "listed:d1599f5d827a93f47071776a",
+          "ingredients": 35,
+          "wrongSizeBlocked": true
+        },
+        {
+          "id": "listed:0f1cfd6ebed9a5b4de9562a8",
+          "ingredients": 32,
+          "wrongSizeBlocked": true
+        }
+      ],
+      "existingDirectFormulaRecordsPreserved": 445
     },
     "mergeStatus": "pr_998_open_ci_pending",
     "nextLookupIds": [
@@ -47541,6 +47559,46 @@
       "lookup:aplb:259",
       "lookup:aplb:261",
       "listed:9f1c45cbbe49ffcb62284284"
-    ]
+    ],
+    "sourceProbes": [
+      {
+        "id": "listed:e841a7725722cec378a86f78",
+        "officialUrl": "https://mdockorea.com/m/product.html?branduid=1",
+        "supportingDisclosures": [
+          "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000815541027&salestrNo=6005&siteNo=6004",
+          "https://image.netpx.co.kr/app/product/detail/128712/0"
+        ],
+        "ingredientCount": 28,
+        "status": "matching_retail_disclosures_pending_official_seller_or_current_packaging_link"
+      },
+      {
+        "id": "listed:82b94c90d0d1ab0ebb4d377a",
+        "officialUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2173815",
+        "supportingDisclosures": [
+          "https://item.gmarket.co.kr/Item?goodscode=3246670298"
+        ],
+        "status": "full_declaration_not_visible_in_public_text"
+      },
+      {
+        "id": "listed:4937b1af2b4fc989d733944c",
+        "officialUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=8",
+        "supportingDisclosures": [
+          "https://www.ssg.com/item/itemView.ssg?itemId=0000008351296"
+        ],
+        "ingredientCount": 44,
+        "status": "retailer_disclosure_unresolved_ingredient_spelling_and_version"
+      },
+      {
+        "id": "listed:8ecacb528b7f5c153590a7c1",
+        "officialUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2174785",
+        "supportingDisclosures": [
+          "https://store.ohou.se/goods/3065240",
+          "https://www.skinrx.co.kr/Shop/ViewProduct.asp?itemcd=800351041&mcode=main_b_product"
+        ],
+        "ingredientCount": 54,
+        "status": "matching_retail_disclosures_pending_official_seller_or_current_packaging_link"
+      }
+    ],
+    "probedAt": "2026-12-15T11:26:26.921Z"
   }
 }
