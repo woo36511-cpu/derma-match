@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:26:26.921Z",
+  "updatedAt": "2026-12-15T11:28:18.188Z",
   "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
   "previousVerifiedFormulaRecords": 509,
   "lastCheckedLookupId": "listed:0f1cfd6ebed9a5b4de9562a8",
@@ -37613,13 +37613,14 @@
     ],
     "reusedExistingVerifiedEvidence": [
       "listed:8fcc8b2eeefc41431a3e7290",
-      "listed:3337e54aefb40d4316e58b80"
+      "listed:3337e54aefb40d4316e58b80",
+      "listed:9f1c45cbbe49ffcb62284284"
     ],
     "newlyMergedFormulaIds": [],
     "counts": {
       "newlyVerifiedSources": 2,
       "newHolds": 1,
-      "reused": 2,
+      "reused": 3,
       "newlyMerged": 0,
       "pendingInMain": 8142,
       "pendingCountBasis": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
@@ -37975,7 +37976,30 @@
           }
         }
       }
-    }
+    },
+    "priorityRechecks": [
+      {
+        "id": "lookup:aplb:259",
+        "status": "existing_record_retained_current_full_official_disclosure_unconfirmed",
+        "failureReason": "identity_fields_mismatch",
+        "sourceRunId": 49525800069
+      },
+      {
+        "id": "lookup:aplb:261",
+        "status": "existing_record_retained_current_full_official_disclosure_unconfirmed",
+        "failureReason": "identity_fields_mismatch",
+        "sourceRunId": 49525800069
+      },
+      {
+        "id": "listed:9f1c45cbbe49ffcb62284284",
+        "status": "same_sku_mobile_official_disclosure_reconfirmed",
+        "sourceUrl": "https://www.theskinfood.com/m/product.html?branduid=1531",
+        "failureReason": "identity_fields_missing_or_unparseable",
+        "ingredientCount": 35,
+        "orderedIngredientsMatch": true,
+        "sourceRunId": 49525800069
+      }
+    ]
   },
   "mergeCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
   "countMethod": "이전 전체 검색 감사 8,647건에 이후 main의 검색 전용 10건(#989 2건, #993 8건)을 더하고, #991의 기존 공식 처방 연결 1건과 신규 전성분 1건을 검수 완료로 반영한 증분 집계. 최신 retail 4,407행·직접/별칭 연결 검수 155행은 별도 교차 확인.",
@@ -44568,7 +44592,9 @@
         "id": "listed:3337e54aefb40d4316e58b80",
         "sourceUrl": "https://numbuzin.com/product/detail.html?product_no=143",
         "ingredientCount": 67,
-        "orderedIngredientsMatch": true
+        "orderedIngredientsMatch": true,
+        "latestDiscoveryRunId": 49525800069,
+        "latestDiscoveryFailureReason": "identity_fields_mismatch"
       },
       "repairedHead": "68d08844bf84b7695fb487764b5e441c2a1dee84",
       "repairedReplayRunId": 49527956897
@@ -44589,7 +44615,7 @@
     "lookup:aplb:261",
     "listed:9f1c45cbbe49ffcb62284284"
   ],
-  "lastRecheckedLookupId": "listed:c81809de35ab23eca71327c7",
+  "lastRecheckedLookupId": "listed:9f1c45cbbe49ffcb62284284",
   "countByCategory": {
     "toner": {
       "searchEligible": 1491,
