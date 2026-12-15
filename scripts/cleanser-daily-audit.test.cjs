@@ -41,3 +41,14 @@ test('direction coverage partitions ledger IDs by actual runtime gate, missing p
  assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeDirectionCandidates:snapshot.runtimeDirectionCandidates.slice(1)},ledger),/missing eligible/);
  assert.equal(summarizeCleanserAudit(s,u).directionCoverage,null);
 });
+
+
+test('per-subtype runtime coverage preserves exact formula identity and unknown formats, without summing formula IDs across groups',()=>{
+ const snapshot={...s,runtimeComparisonSubtypeVersion:1,runtimeReviewedComparisons:[{...comparison,subCategory:'gel'},{...comparison,productId:5,subCategory:'unknown'}]};
+ const r=summarizeCleanserAudit(snapshot,usage).runtimeComparisons;
+ assert.equal(r.runtimeProducts,2);assert.equal(r.distinctFormulaLookupIds,1);
+ assert.deepEqual(r.byRuntimeSubtype,{gel:{runtimeProducts:1,distinctFormulaLookupIds:1,productsWithAffirmativeDirections:1},unknown:{runtimeProducts:1,distinctFormulaLookupIds:1,productsWithAffirmativeDirections:1}});
+ assert.equal(summarizeCleanserAudit({...s,runtimeReviewedComparisons:[comparison]},usage).runtimeComparisons.byRuntimeSubtype,null);
+ assert.deepEqual(summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[]},usage).runtimeComparisons.byRuntimeSubtype.gel,{runtimeProducts:0,distinctFormulaLookupIds:0,productsWithAffirmativeDirections:0});
+ for(const rows of [[comparison],[{...comparison,subCategory:'excluded_balm'}],[{...comparison,subCategory:'bogus'}],[{...comparison,subCategory:'gel'},{...comparison,productId:5}]]) assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:rows},usage));
+});
