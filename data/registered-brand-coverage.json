@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:44:00Z",
-  "baseCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
+  "updatedAt": "2026-12-15T07:10:00Z",
+  "baseCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,7 +2386,7 @@
     "brandsChecked": 310,
     "brandsFullyCovered": 22,
     "newCandidates": 224,
-    "pendingPublication": 159
+    "pendingPublication": 157
   },
   "brands": {
     "스콧해미쉬": {
@@ -70955,9 +70955,11 @@
           "checkedAt": "2026-12-15T06:44:00Z",
           "discontinuedStatus": "not_indicated",
           "stockStatus": "sold_out",
-          "status": "pr_989_ci_pending",
+          "status": "search_merged_pending_production",
           "pr": 989,
-          "prHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa"
+          "prHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
+          "mainCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
+          "searchMergedAt": "2026-12-15T07:10:00Z"
         },
         {
           "id": "listed:be836a474b392cb7c5243294",
@@ -70975,9 +70977,11 @@
           "checkedAt": "2026-12-15T06:44:00Z",
           "discontinuedStatus": "not_indicated",
           "stockStatus": "sold_out",
-          "status": "pr_989_ci_pending",
+          "status": "search_merged_pending_production",
           "pr": 989,
-          "prHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa"
+          "prHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
+          "mainCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
+          "searchMergedAt": "2026-12-15T07:10:00Z"
         }
       ],
       "excluded": [
@@ -70991,21 +70995,24 @@
         }
       ],
       "unconfirmed": [],
-      "nextAction": "PR #989의 정확 head 전체 CI를 확인하고, 게시 워크플로 비활성 가드 후 병합. 운영은 18:47 KST 이후 다음 허용 구간에서만 반영."
+      "nextAction": "검색 등록 2건은 PR #989로 main 병합 완료. 운영은 직전 요청 후 최소 6시간이 되는 2026-12-15 18:47 KST 이후 기존 구간 게이트와 최신 main CI를 다시 확인."
     }
   },
   "publication": {
-    "checkedAt": "2026-12-15T06:44:00Z",
+    "checkedAt": "2026-12-15T07:10:00Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T06:44:00Z",
-      "reason": "minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-15T07:10:00Z",
+      "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_queued",
+      "latestRequestAt": "2026-12-15T03:47:40.689Z",
       "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
-      "latestMain": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
-      "latestMainRunId": 49477986965,
-      "latestMainCiStatus": "success",
+      "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
+      "latestMainRunId": 49485492456,
+      "latestMainCiStatus": "queued",
       "requestCreated": false,
+      "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
       "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
       "aliasVerified": true,
+      "productionSearchVerifiedThisRun": 0,
       "recommendationDeployment": {
         "mergedPrs": [
           959,
@@ -71070,7 +71077,19 @@
           }
         ],
         "allProductsVerified": false
-      }
+      },
+      "mainCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
+      "newlyMerged": 2,
+      "newPr": 989,
+      "newPrHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
+      "newPrStatus": "merged_main_ci_queued_awaiting_production",
+      "newlySubmitted": [
+        "listed:4891e935ee1b0dc4a3b8f412",
+        "listed:be836a474b392cb7c5243294"
+      ],
+      "deploymentStatus": "deferred_minimum_interval",
+      "latestReadyProductionCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+      "latestReadyProductionAt": "2026-12-15T03:47:40.689Z"
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
@@ -71185,7 +71204,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
+    "latestUnpublishedMain": "548c694603933c3845e29417e7ccd72c157dc9da",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -71657,22 +71676,10 @@
     "latestVerifiedMainCandidate": "056b311e04cb8ce7f950477031307b6d2a8d8694",
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
-      "checkedAt": "2026-12-11T23:43:41Z",
-      "productionCommit": "2c4fa6eff01f47d103ea80939c168707c0c2d3de",
-      "latestMain": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-      "status": "ahead",
-      "aheadBy": 4,
-      "behindBy": 0,
-      "changedFiles": [
-        "scripts/listedFormulaBridge.test.cjs",
-        "src/data/listedFormulaSources.json",
-        "src/data/retailRoutineLookup.json",
-        "src/data/verifiedRoutineFormulas.json",
-        "src/utils/scinicDomesticLookup.test.js",
-        "src/utils/skinfoodDomesticLookup.test.js",
-        "src/utils/someByMiDomesticLookup.test.js"
-      ],
-      "deploymentRequestCreated": false
+      "checkedAt": "2026-12-15T07:10:00Z",
+      "productionCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
+      "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
+      "status": "ahead_pending_ci_and_interval"
     },
     "latestVercelRequestChecked": {
       "id": "dpl_Dr9v6Zzi4SpC3GMY6UCZqgw3rSsr",
@@ -72502,7 +72509,10 @@
     "recheckedBrands": [],
     "newCandidates": 2,
     "newCandidateProductLines": 2,
-    "mainSearchRegistered": [],
+    "mainSearchRegistered": [
+      "listed:4891e935ee1b0dc4a3b8f412",
+      "listed:be836a474b392cb7c5243294"
+    ],
     "reconciledPriorSearchRegistrations": [],
     "productionSearchVerified": [],
     "nextBrandKey": "연작",
@@ -72513,29 +72523,39 @@
       "brandsChecked": 310,
       "brandsFullyCovered": 22,
       "newCandidates": 224,
-      "pendingPublication": 159,
+      "pendingPublication": 157,
       "percent": 65.3
     },
-    "latestObservedMain": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
+    "latestObservedMain": "548c694603933c3845e29417e7ccd72c157dc9da",
     "searchPrs": [
       {
         "pr": 989,
         "head": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
-        "status": "open_ci_pending",
+        "status": "merged_main_ci_queued_awaiting_production",
+        "mergeCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
         "lookupIds": [
           "listed:4891e935ee1b0dc4a3b8f412",
           "listed:be836a474b392cb7c5243294"
-        ]
+        ],
+        "workflowRuns": [
+          49481266718,
+          49481266703,
+          49481266681,
+          49481266604
+        ],
+        "mainRunId": 49485492456,
+        "mainRunStatus": "queued",
+        "mainRunConclusion": null
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-15T06:44:00Z",
-      "reason": "minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-15T07:10:00Z",
+      "reason": "minimum_six_hour_interval_not_reached_and_latest_main_ci_queued",
       "latestRequestAt": "2026-12-15T03:47:40.689Z",
       "nextProductionEligibleAt": "2026-12-15T09:47:40.689Z",
-      "latestMain": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
-      "latestMainRunId": 49477986965,
-      "latestMainCiStatus": "success",
+      "latestMain": "548c694603933c3845e29417e7ccd72c157dc9da",
+      "latestMainRunId": 49485492456,
+      "latestMainCiStatus": "queued",
       "requestCreated": false,
       "deploymentId": "dpl_8sdEMpVUPkQRMS5eGp2wA75yFuYF",
       "aliasCommit": "b01c621bee7a5527ce3894a7c35ce2cb3241c65c",
@@ -73550,6 +73570,32 @@
       "searchHead": "17c776a8bc1b0b46b09bb910fc24abfc21c7ed02",
       "status": "search_merged_pending_formula_review",
       "observation": "국내 공식몰 상품명·분류·용량·상품번호·식별 사진으로 검색 등록. 전성분은 검수하지 않았으며 별도 전성분 검수 작업에서 동일 국내 처방을 확인."
+    },
+    {
+      "id": "listed:4891e935ee1b0dc4a3b8f412",
+      "brand": "엠브리올리스",
+      "sourceProductId": "16",
+      "volume": "200ml",
+      "sourceUrl": "https://embryolissekorea.com/product/%EC%98%A4-%EB%93%9C-%EB%B3%B4%EB%96%BC-%EB%A1%9C%EC%9E%90%EB%A9%9C%EB%A6%AC%EC%8A%A4-200ml/16/category/27/display/1/",
+      "observedAt": "2026-12-15T06:44:00Z",
+      "mainCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
+      "searchPr": 989,
+      "searchHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
+      "status": "search_merged_pending_formula_review",
+      "observation": "국내 공식 수입사몰에서 상품명·분류·용량·상품번호·식별 사진과 판매 본품을 확인해 검색 등록. 전성분은 이 작업에서 검수하지 않았으며 별도 전성분 검수 작업에서 동일 국내 처방을 확인."
+    },
+    {
+      "id": "listed:be836a474b392cb7c5243294",
+      "brand": "엠브리올리스",
+      "sourceProductId": "14",
+      "volume": "75ml",
+      "sourceUrl": "https://embryolissekorea.com/product/%EC%97%A0%EB%B8%8C%EB%A6%AC%EC%98%A4%EB%8D%A4-75ml/14/category/53/display/1/",
+      "observedAt": "2026-12-15T06:44:00Z",
+      "mainCommit": "548c694603933c3845e29417e7ccd72c157dc9da",
+      "searchPr": 989,
+      "searchHead": "dfa5c3167dc49d44a134b09f08c3d6961c188efa",
+      "status": "search_merged_pending_formula_review",
+      "observation": "국내 공식 수입사몰에서 상품명·분류·용량·상품번호·식별 사진과 판매 본품을 확인해 검색 등록. 전성분은 이 작업에서 검수하지 않았으며 별도 전성분 검수 작업에서 동일 국내 처방을 확인."
     }
   ],
   "existingCatalogScopeIssues": {
