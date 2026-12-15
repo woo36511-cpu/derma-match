@@ -32,3 +32,15 @@ test('runtime recommendation exposes comparison without changing the existing nu
   expect(explicit.cleanserReviewedComparison===null||Object.values(explicit.cleanserReviewedComparison.performance).every(x=>x===null)).toBe(true);
  }
 });
+
+test('runtime comparison requires cleanser scope and never leaks negated instructions into preference matches',()=>{
+ expect(read({...p,category:'serum'})).toBeNull();
+ expect(read({...p,category:'cleansing_balm'})).toBeNull();
+ const rr={...record,facts:{useDirections:{...record.facts.useDirections,value:'화장솜 없이 사용하고 유화하지 마세요'}}};
+ for(const preference of ['cottonPad','emulsify']){
+  const result=read(p,{eligible:true},{cleanserUsagePreference:preference},f,rr);
+  expect(result.preferenceMatch).toBeNull();
+  expect(result.application[preference]).toBeNull();
+  expect(Object.values(result.performance).every(x=>x===null)).toBe(true);
+ }
+});

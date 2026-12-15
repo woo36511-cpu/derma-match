@@ -8,7 +8,8 @@ import { cleanserFormulaFingerprint } from './cleanserFormulaFingerprint';
 // Only affirmative reviewed directions, not efficacy claims or format labels.
 const permitted=['dryFace','wetFace','rinse','foam','emulsify','cottonPad','maskMode'];
 export function getCleanserReviewedComparison(product,evidence,context={},sourceFormulas=formulas,sourceEvidence=qualification,now=Date.now()){
-  if(!evidence?.eligible||classifyCleanser(product)?.subCategory==='excluded_balm')return null;
+  const classification=classifyCleanser(product);
+  if(!evidence?.eligible||!classification||classification.subCategory==='excluded_balm')return null;
   const ref=getCatalogExperienceReference(product,sourceFormulas,now);
   if(ref?.formula.category!=='cleanser')return null;
   const profile=usage.readUsageProfile({lookupId:ref.id,formula:ref.formula,evidence:sourceEvidence[ref.id],hash:cleanserFormulaFingerprint(ref.formula),now});

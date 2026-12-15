@@ -14,3 +14,31 @@ test('expired formula, unresolved conflict and negated rinse are not positive ev
  assert.equal(readUsageProfile(change('거품을 내지 않고 사용')).application.foam,null);
  assert.equal(readUsageProfile(change('미온수로 씻어 내세요')).application.rinse,true);
 });
+
+test('explicitly prohibited or unnecessary instructions are unknown, never positive',()=>{
+ const read=value=>readUsageProfile({...sample,evidence:{...sample.evidence,facts:{useDirections:{...sample.evidence.facts.useDirections,value}}}});
+ const cases=[
+  ['dryFace','마른 얼굴에는 사용하지 마세요'],
+  ['wetFace','젖은 얼굴에는 사용하지 마세요'],
+  ['rinse','물로 헹굴 필요가 없습니다'],
+  ['rinse','Do not rinse'],
+  ['foam','거품을 낼 필요가 없습니다'],
+  ['foam','거품을 내지 말고 사용하세요'],
+  ['emulsify','유화하지 않고 사용하세요'],
+  ['emulsify','유화할 필요가 없습니다'],
+  ['cottonPad','화장솜 없이 손으로 사용하세요'],
+  ['cottonPad','화장솜은 사용하지 마세요'],
+  ['maskMode','팩 사용 금지'],
+  ['maskMode','마스크 사용 불가'],
+ ];
+ for(const [key,value] of cases){
+  const result=read(value);
+  assert.equal(result.application[key],null,value);
+  assert.ok(Object.values(result.performance).every(x=>x===null));
+ }
+ assert.equal(read('메이크업 제거용이 아닙니다').claimedPurpose.makeup,null);
+ assert.equal(read('아침 세안에는 사용하지 마세요').claimedPurpose.morningWash,null);
+ assert.equal(read('화장솜에 적셔 사용하거나 화장솜 없이 사용').application.cottonPad,null);
+ const positive=read('마른 얼굴에 바르고 화장솜으로 닦은 후 유화하고 물로 헹굼');
+ for(const key of ['dryFace','cottonPad','emulsify','rinse'])assert.equal(positive.application[key],true,key);
+});
