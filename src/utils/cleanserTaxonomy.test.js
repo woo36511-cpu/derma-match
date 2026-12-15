@@ -181,3 +181,15 @@ test('Dewytree 60-pad official wipe format is exact descriptive metadata only',(
   expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
   expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
 });
+
+
+test('Sidmool Calendula 315g pump foam is exact descriptive metadata only',()=>{
+  const r=officialFormats['lookup:sidmool:77008'];
+  const p={id:r.id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+  expect(classifyCleanser(p)).toEqual({subCategory:'bubble',classificationBasis:'official_format_reviewed'});
+  for(const invalid of [{id:'unrelated'},{name:'다른 클렌저'},{volume:'315ml'},{officialUrl:'https://www.sidmool.com/shop/shopdetail.html?branduid=77009'}]){
+    expect(classifyCleanser({...p,...invalid})).not.toEqual({subCategory:'bubble',classificationBasis:'official_format_reviewed'});
+  }
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+  expect(r.approvalEffect).toBe('none');expect(r.performance).toBeUndefined();
+});
