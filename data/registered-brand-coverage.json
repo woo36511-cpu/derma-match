@@ -71107,7 +71107,7 @@
           "stockStatus": "temporarily_sold_out",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:09f6a6c5085db024416b00a7",
@@ -71128,7 +71128,7 @@
           "stockStatus": "sold_out_observed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:dc9be3e10b2f411f0b99f907",
@@ -71149,7 +71149,7 @@
           "stockStatus": "unconfirmed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:7446dea5dd126a767000c43a",
@@ -71170,7 +71170,7 @@
           "stockStatus": "unconfirmed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:bb9b215e8ad066b6e6cdfbf3",
@@ -71191,7 +71191,7 @@
           "stockStatus": "unconfirmed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:38bb06ca23b1a33d69323e2d",
@@ -71212,7 +71212,7 @@
           "stockStatus": "unconfirmed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:3e3c5bf109e2db068bb484aa",
@@ -71233,7 +71233,7 @@
           "stockStatus": "unconfirmed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         },
         {
           "id": "listed:e7fb63154ec0fc6c78c46f4c",
@@ -71254,7 +71254,7 @@
           "stockStatus": "unconfirmed",
           "status": "search_pr_ci_pending",
           "pr": 993,
-          "prHead": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+          "prHead": "8d8c2476fbb017630fcadda15ea57f4b45138877"
         }
       ],
       "held": [
@@ -71342,10 +71342,10 @@
         "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000213951",
         "previousCategory": "serum",
         "correctedCategory": "moisturizer",
-        "observation": "공식 125ml 상세가 물기 이후 보습 사용을 안내하며 정확히는 아침·저녁 토너 사용 후 얼굴에 바르는 에멀전. 125ml 동일 국내 판매 상품 확인.",
+        "observation": "공식 125ml 상세가 아침·저녁 토너 사용 후 얼굴에 바르는 보습 에멀전으로 안내. 올리브영 A000000213951의 국내 판매 본품과 일치.",
         "status": "pr_ci_pending",
         "pr": 993,
-        "head": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52"
+        "head": "8d8c2476fbb017630fcadda15ea57f4b45138877"
       }
     }
   },
@@ -71373,8 +71373,9 @@
           962
         ],
         "approvedProductionMigrationApplied": false,
-        "dbPrerequisitesStatus": "PR 962 open, SQL draft and DB test only; formal migration not verified",
-        "liveAdaptiveRecheckStatus": "not_individually_verified"
+        "dbPrerequisitesStatus": "PRs 962 and 986 contain SQL drafts; formal approved migration and production readiness have not been verified",
+        "liveAdaptiveRecheckStatus": "not_individually_verified",
+        "relatedDraftPr": 986
       }
     },
     "latestBrandCycleDeployment": {
@@ -72885,7 +72886,7 @@
     "searchPrs": [
       {
         "pr": 993,
-        "head": "ebf19731d60771ab8cb6606cb9a38ba16ff37c52",
+        "head": "8d8c2476fbb017630fcadda15ea57f4b45138877",
         "status": "open_ci_pending",
         "lookupIds": [
           "listed:de22c662367d4a19802cec03",
@@ -72900,6 +72901,12 @@
         "mainSearchRegistered": 0,
         "classificationCorrectionIds": [
           "listed:e588170f455f850755ed0036"
+        ],
+        "workflowRuns": [
+          49491339728,
+          49491339802,
+          49491339682,
+          49491340354
         ]
       }
     ],
@@ -72925,8 +72932,9 @@
           962
         ],
         "approvedProductionMigrationApplied": false,
-        "dbPrerequisitesStatus": "PR 962 open, SQL draft and DB test only; formal migration not verified",
-        "liveAdaptiveRecheckStatus": "not_individually_verified"
+        "dbPrerequisitesStatus": "PRs 962 and 986 contain SQL drafts; formal approved migration and production readiness have not been verified",
+        "liveAdaptiveRecheckStatus": "not_individually_verified",
+        "relatedDraftPr": 986
       }
     },
     "previousBatch": {
