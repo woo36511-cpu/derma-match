@@ -24,18 +24,7 @@ const reviewedCases = [
     "formulaId": "lookup:numbuzin:49",
     "count": 35,
     "hash": 100723193,
-    "sourceUrl": "https://www.numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/category/50/display/1/"
-  },
-  {
-    "id": "listed:fc3d28ffa25bbd5a7ef13c12",
-    "name": "넛세린 민트 초코 클렌징 팩 폼 130g",
-    "category": "cleanser",
-    "rankCategory": "cleanser",
-    "volume": "130g",
-    "formulaId": "listed:fc3d28ffa25bbd5a7ef13c12",
-    "count": 38,
-    "hash": 1926730407,
-    "sourceUrl": "https://nutseline.com/product/detail.html?product_no=676"
+    "sourceUrl": "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/"
   },
   {
     "id": "listed:0f1cfd6ebed9a5b4de9562a8",
