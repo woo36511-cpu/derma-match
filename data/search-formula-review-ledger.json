@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T18:54:00.000Z",
-  "catalogCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
+  "updatedAt": "2026-12-15T19:48:00.000Z",
+  "catalogCommit": "753532776420ce4f1e537116cebeb712df086b30",
   "previousVerifiedFormulaRecords": 458,
   "lastCheckedLookupId": "listed:6989ab6b8ef655581ea8709f",
   "nextLookupIds": [
@@ -38790,10 +38790,20 @@
       },
       "pr1017": {
         "pr": 1017,
-        "head": "c7364970e9968363d8e8bc8cc8ed812942b5bf90",
-        "status": "regression_and_read_only_replay_in_progress_other_required_checks_success",
-        "regressionRunId": 49619684252,
-        "readOnlyReplayRunId": 49619684444
+        "head": "eef07d4620604ae960fed0835933a61d3a9c21e7",
+        "baseCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
+        "lookupIds": [
+          "listed:6989ab6b8ef655581ea8709f"
+        ],
+        "status": "ci_rerun_in_progress_after_stale_null_expectation_fix",
+        "regressionRunId": 49631103950,
+        "readOnlyReplayRunId": 49631104005,
+        "previousFailedAttempt": {
+          "head": "c7364970e9968363d8e8bc8cc8ed812942b5bf90",
+          "regressionRunId": 49619684252,
+          "readOnlyReplayRunId": 49619684444,
+          "issue": "기존 ofbaseDomesticLookup.test.js가 새 검수 ID의 전성분을 계속 null로 기대해 두 실행이 실패."
+        }
       },
       "preservation": {
         "lookupIds": true,
@@ -38801,7 +38811,7 @@
         "recommendationEligibilityModified": false
       }
     },
-    "mergeStatus": "four_previous_formula_records_merged_one_new_pr_ci_pending",
+    "mergeStatus": "four_previous_formula_records_merged_one_new_pr_ci_rerun_in_progress",
     "nextLookupIds": [
       "listed:316f83acec575d8b20627c37",
       "listed:37e1000f89fb8e16f2db12e5",
@@ -48504,22 +48514,27 @@
   "openFormulaPublications": [
     {
       "pr": 1017,
-      "head": "c7364970e9968363d8e8bc8cc8ed812942b5bf90",
+      "head": "eef07d4620604ae960fed0835933a61d3a9c21e7",
       "baseCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
       "lookupIds": [
         "listed:6989ab6b8ef655581ea8709f"
       ],
-      "status": "regression_and_read_only_replay_in_progress_other_required_checks_success",
-      "regressionRunId": 49619684252,
-      "readOnlyReplayRunId": 49619684444
+      "status": "ci_rerun_in_progress_after_stale_null_expectation_fix",
+      "regressionRunId": 49631103950,
+      "readOnlyReplayRunId": 49631104005,
+      "previousFailedAttempt": {
+        "head": "c7364970e9968363d8e8bc8cc8ed812942b5bf90",
+        "regressionRunId": 49619684252,
+        "readOnlyReplayRunId": 49619684444,
+        "issue": "기존 ofbaseDomesticLookup.test.js가 새 검수 ID의 전성분을 계속 null로 기대해 두 실행이 실패."
+      }
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:a4fea509a8f90e6e6b1aa55f",
       "listed:16d38f5d8960917c8b07f2d0",
-      "listed:b83a5654d5363f2d8305f426",
-      "listed:6989ab6b8ef655581ea8709f"
+      "listed:b83a5654d5363f2d8305f426"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
@@ -48538,10 +48553,6 @@
       {
         "id": "listed:b83a5654d5363f2d8305f426",
         "url": "https://onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%9B%84%EC%BD%94%EC%9D%B8-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%A6%AC%EC%B9%98%ED%81%AC%EB%A6%BC-50ml/13/"
-      },
-      {
-        "id": "listed:6989ab6b8ef655581ea8709f",
-        "url": "https://www.ofbase.co.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EC%97%91%EC%86%8C%EC%A2%80-%EB%AF%B8%EB%B0%B1-%ED%86%A0%EB%84%88-200ml/9/category/55/display/1/"
       }
     ]
   }
