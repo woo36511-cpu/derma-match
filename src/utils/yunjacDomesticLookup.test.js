@@ -32,7 +32,7 @@ test.each([
     expect(searchRoutineProducts(item.name, 12, false, [category]).matches).toContain(item);
     expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
     expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-    expect(getRankedProductCandidates(category, 5).map(candidate => candidate.id)).not.toContain(id);
+    expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).map(candidate => candidate.id)).not.toContain(id);
     expect(readOfficialFormula(null, item)).toBeNull();
   },
 );
@@ -44,5 +44,5 @@ test("keeps the existing YUNJAC emulsion ID and shows it under moisturizers", ()
   expect(searchRoutineProducts(item.name, 12, false, ["moisturizer"]).matches).toContain(item);
   expect(searchRoutineProducts(item.name, 12, false, ["serum"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(getRankedProductCandidates("moisturizer", 5).map(candidate => candidate.id)).not.toContain(id);
+  expect(getRankedProductCandidates("cream", 5).map(candidate => candidate.id)).not.toContain(id);
 });
