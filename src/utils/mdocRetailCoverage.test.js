@@ -1,16 +1,17 @@
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 
 test.each([
-  ["listed:e841a7725722cec378a86f78", "cleanser", "150g", "1"],
-  ["listed:82b94c90d0d1ab0ebb4d377a", "cleanser", "300ml", "2173815"],
-  ["listed:4937b1af2b4fc989d733944c", "serum", "100ml", "8"],
-  ["listed:8ecacb528b7f5c153590a7c1", "moisturizer", "50g", "2174785"],
+  ["listed:e841a7725722cec378a86f78", "cleanser", "150g", "1", 28],
+  ["listed:82b94c90d0d1ab0ebb4d377a", "cleanser", "300ml", "2173815", 37],
+  ["listed:4937b1af2b4fc989d733944c", "serum", "100ml", "8", null],
+  ["listed:8ecacb528b7f5c153590a7c1", "moisturizer", "50g", "2174785", 54],
 ])(
   "preserves the MdoC search-only identity %s",
-  (id, category, volume, sourceProductId) => {
+  (id, category, volume, sourceProductId, ingredientCount) => {
     const item = getRoutineLookupProduct(id);
     expect(item).toMatchObject({ id, brand: "엠도씨", category, volume, sourceProductId, listingOnly: true, formulaVerified: false });
     expect(new URL(item.listingUrl).searchParams.get("branduid")).toBe(sourceProductId);
@@ -20,7 +21,9 @@ test.each([
     expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
     expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
     expect(getRankedProductCandidates(category, 5).map(candidate => candidate.id)).not.toContain(id);
-    expect(readOfficialFormula(null, item)).toBeNull();
+    const formula = readOfficialFormula(null, item);
+    expect(formula).toBe(ingredientCount === null ? null : verifiedFormulas[id]);
+    expect(formula?.ingredients.length ?? null).toBe(ingredientCount);
   },
 );
 
