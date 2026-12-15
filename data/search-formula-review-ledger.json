@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T18:51:00.000Z",
+  "updatedAt": "2026-12-15T18:54:00.000Z",
   "catalogCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
   "previousVerifiedFormulaRecords": 458,
   "lastCheckedLookupId": "listed:6989ab6b8ef655581ea8709f",
@@ -38791,7 +38791,9 @@
       "pr1017": {
         "pr": 1017,
         "head": "c7364970e9968363d8e8bc8cc8ed812942b5bf90",
-        "status": "ci_started"
+        "status": "regression_and_read_only_replay_in_progress_other_required_checks_success",
+        "regressionRunId": 49619684252,
+        "readOnlyReplayRunId": 49619684444
       },
       "preservation": {
         "lookupIds": true,
@@ -48507,9 +48509,9 @@
       "lookupIds": [
         "listed:6989ab6b8ef655581ea8709f"
       ],
-      "status": "ci_started",
-      "regressionRunId": null,
-      "readOnlyReplayRunId": null
+      "status": "regression_and_read_only_replay_in_progress_other_required_checks_success",
+      "regressionRunId": 49619684252,
+      "readOnlyReplayRunId": 49619684444
     }
   ],
   "nextBatchResearch": {
