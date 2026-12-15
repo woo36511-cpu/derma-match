@@ -149,3 +149,23 @@ test('Sensibio H2O 500ml standard bottle reviewed format is not pump or other si
   expect(r.approvalEffect).toBe('none');
   expect(r.performance).toBeUndefined();
 });
+
+test('three exact domestic cream and bubble formats do not infer performance',()=>{
+  for(const [id,subCategory] of [["lookup:ariul:437","cream"],["lookup:belif:800","bubble"],["lookup:bonajour:94","bubble"]]){
+    const r=officialFormats[id];
+    const p={id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory,classificationBasis:'official_format_reviewed'});
+    for(const invalid of [{id:'unrelated'},{name:'다른 클렌저'},{volume:'999ml'},{officialUrl:'https://example.com/other'}]){
+      expect(classifyCleanser({...p,...invalid}).classificationBasis).not.toBe('official_format_reviewed');
+    }
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+  }
+});
+test('confirmed balm-to-foam and English cleanser balm are excluded, but pump foam with night in its name is not',()=>{
+  expect(classifyCleanser({id:'lookup:drceuracle:1529',category:'cleanser',name:'닥터슈라클 히알 리유쓰 멜팅 포밍 밤'}).subCategory).toBe('excluded_balm');
+  expect(classifyCleanser({category:'cleanser',name:'Makeup Removing Cleanser Balm'}).subCategory).toBe('excluded_balm');
+  const r=officialFormats['lookup:belif:800'];
+  expect(classifyCleanser({id:r.id,category:'cleanser',name:r.name,volume:r.volume,officialUrl:r.sourceUrl}).subCategory).toBe('bubble');
+});
