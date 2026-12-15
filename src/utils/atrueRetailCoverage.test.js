@@ -4,9 +4,9 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 import { readOfficialFormula } from "../services/officialCosmetics";
 
 test.each([
-  ["listed:ff772394b48326f412c396de", "serum", "83", undefined],
-  ["listed:9c0206d2226002549ec42933", "moisturizer", "66", "80g"],
-])("keeps ATRUE listing %s searchable without changing recommendation eligibility", (id, category, sku, volume) => {
+  ["listed:ff772394b48326f412c396de", "serum", "83", undefined, false],
+  ["listed:9c0206d2226002549ec42933", "moisturizer", "66", "80g", true],
+])("keeps ATRUE listing %s searchable without changing recommendation eligibility", (id, category, sku, volume, formulaConnected) => {
   const item = getRoutineLookupProduct(id);
   expect(item).toMatchObject({ id, category, listingOnly: true, formulaVerified: false });
   expect(item.volume).toBe(volume);
@@ -17,7 +17,7 @@ test.each([
   expect(searchRoutineProducts(item.name, 12, false, ["cleanser"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  expect(Boolean(readOfficialFormula(null, item))).toBe(formulaConnected);
 });
 
 test.each([
