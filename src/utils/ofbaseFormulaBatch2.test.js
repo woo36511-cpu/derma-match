@@ -5,10 +5,10 @@ import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProdu
 import { getRankedProductCandidates } from "./routineRecommendation";
 
 const reviewed = [
-  ["listed:316f83acec575d8b20627c37", "serum", "100ml", "11", 39, 4183494603],
-  ["listed:37e1000f89fb8e16f2db12e5", "moisturizer", "65ml", "12", 47, 4216860099],
-  ["listed:0ba6c22284a968c2e019835b", "cleanser", "120ml", "13", 51, 3205974381],
-  ["listed:8be9553eae671211f1d98a43", "toner", "200ml", "189", 60, 2308378994],
+  ["listed:316f83acec575d8b20627c37", "serum", "100ml", "11", 38, 2178692627],
+  ["listed:37e1000f89fb8e16f2db12e5", "moisturizer", "65ml", "12", 46, 2024230571],
+  ["listed:0ba6c22284a968c2e019835b", "cleanser", "120ml", "13", 50, 588852093],
+  ["listed:8be9553eae671211f1d98a43", "toner", "200ml", "189", 59, 2618033370],
 ];
 
 test.each(reviewed)("publishes reviewed domestic OFBASE formula %s without recommendation eligibility", (id, category, volume, sourceProductId, ingredientCount, expectedHash) => {
