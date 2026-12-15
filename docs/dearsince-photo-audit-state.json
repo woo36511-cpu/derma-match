@@ -20688,5 +20688,229 @@
     "newOperationalPublished": "unverified",
     "productionVisualVerification": "not performed; previous visual access limitation remains unverified",
     "notes": "Keep historical candidate hashes, no repeated binary downloads. This is source triage and three new barcode-reference investigations only, not actual photo acquisition/visual approval. Existing permission limits and source-specific scope preserved. No change to main, schedules, publication gate, recommendation code, IDs, photo mappings or approvals. Next source search should focus on licensed/permission-granted sources, not repeated restricted official image collection."
+  },
+  "photoReferenceResearch20261216_0620": {
+    "checkedAt": "2026-12-16T06:20:33+09:00",
+    "latestCollection": {
+      "runId": 49646989658,
+      "collect": "success",
+      "persist": "success",
+      "pythonTests": 94,
+      "appTests": 24,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "missingImageReference": 3997,
+      "missingWithoutRegisteredSource": 3499,
+      "candidateCount": 389,
+      "technicalHold": 150,
+      "publicationReviewQueue": 441,
+      "readyCount": 0,
+      "checkpointCount": 3645
+    },
+    "mainPhotoMapCount": 554,
+    "records": {
+      "listed:22640810b282f82d13a54082": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 매트릭실 멀티 링클 세럼, 30ml, 1개",
+          "volume": null,
+          "listingUrl": "https://www.coupang.com/vp/products/7961208564",
+          "officialUrl": null,
+          "id": "listed:22640810b282f82d13a54082"
+        },
+        "originalCandidate": {
+          "page": "https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__15.jpg?v=1765162141",
+          "sha256": "ff89d80557c2236990e264c67b4493542e8d8c09525a778899982213794432d2"
+        },
+        "alternativeSourceType": "retailer_reference_only",
+        "alternativePage": "https://m.yes24.com/Goods/Detail/142793707",
+        "alternativeImage": "https://image.yes24.com/Goods/142793707/S",
+        "retailerReference": "yes24:142793707",
+        "visualEvidence": "Small pump bottle image rendered, but separate brand banner and small unreadable label; not eligible. Retail page states Matrixyl 15% serum 30ml.",
+        "directImageReviewed": true,
+        "appearanceSuitable": false,
+        "rightsStatus": "unverified",
+        "sha256": null,
+        "automatedAccessVerified": false,
+        "currentOfficialPackageComparisonVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find alternative with clear label and no added advertising; retain prior candidate."
+      },
+      "listed:76bbcf9e17bcc4576edeab27": {
+        "identity": {
+          "brand": "더마팩토리",
+          "name": "더마팩토리 세라판테놀 8% 인텐시브 크림, 50ml, 1개",
+          "volume": null,
+          "listingUrl": "https://www.coupang.com/vp/products/7776917838",
+          "officialUrl": null,
+          "id": "listed:76bbcf9e17bcc4576edeab27"
+        },
+        "originalCandidate": {
+          "page": "https://dermafactory.net/ko/products/cera-panthenol-8-intensive-cream",
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000__8.jpg?v=1764579693",
+          "sha256": "3bd2b16b55d14a0cfa76ff3638856fc5d90f79e1ea583e69b67dcb1693e624e5"
+        },
+        "alternativeSourceType": "retailer_reference_only",
+        "alternativePage": "https://www.ssg.com/item/itemView.ssg?itemId=1000578436222",
+        "alternativeImage": "https://sitem.ssgcdn.com/22/62/43/item/1000578436222_i1_1200.jpg",
+        "retailerReference": "SSG:1000578436222",
+        "visualEvidence": "Tube label CERA-PANTHENOL 8% INTENSIVE CREAM, 50ml page; separate DERMA FACTORY banner on yellow background, so reject under added advertising rule.",
+        "directImageReviewed": true,
+        "appearanceSuitable": false,
+        "rightsStatus": "explicit_site_restriction: product page footer prohibits unauthorized copying, transmission, distribution and scraping",
+        "sha256": null,
+        "automatedAccessVerified": false,
+        "currentOfficialPackageComparisonVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Find alternative with clear label and no added advertising; retain prior candidate."
+      },
+      "listed:8ba269da160e035c8b091079": {
+        "identity": {
+          "brand": "바닐라코",
+          "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
+          "volume": "70매",
+          "listingUrl": "https://www.banila.com/product/detail.html?product_no=698",
+          "officialUrl": null,
+          "id": "listed:8ba269da160e035c8b091079"
+        },
+        "originalCandidate": {
+          "page": "https://www.banila.com/product/detail.html?cate_no=499&display_group=1&product_no=698",
+          "image": "https://www.banila.com/web/product/big/202612/0ae7536c8aba739332f4bafb6151c05c.jpg",
+          "sha256": "9f515bdc2fa9d2665be572dce6dc218d0dbe9e7bd7d0614b6f55b6b6b26d4ccd"
+        },
+        "alternativeSourceType": "retailer_reference_only",
+        "alternativePage": "https://modammm.com/kr/product/BEAUTY-3349032",
+        "alternativeImage": "https://modammm.com/media/p/BEAUTY-3349032.jpg",
+        "retailerReference": "MODAMMM:BEAUTY-3349032",
+        "visualEvidence": "Green jar clearly reads clean it zero GREEN PEEL TONER PAD, with green apple props; no person or separate ad overlay. Page and official product 698 state 70 pads. Secondary photo shows pads only and is unsuitable for identification. Current official image did not render.",
+        "directImageReviewed": true,
+        "appearanceSuitable": true,
+        "rightsStatus": "unverified: https://modammm.com/kr/terms read; no reuse grant established",
+        "sha256": null,
+        "automatedAccessVerified": false,
+        "currentOfficialPackageComparisonVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Check current package if needed, rights/access, and exact original image route before approval; do not auto-register host."
+      },
+      "listed:43b894caab075fc2fc310f3d": {
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 카밍 리페어 어린시카 오일 세럼",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-30ml/310/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:43b894caab075fc2fc310f3d"
+        },
+        "originalCandidate": {
+          "page": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-30ml/310/category/265/display/1/",
+          "image": "https://www.luvum.co.kr/web/product/big/202609/fb37368148ec6b2636edea917d3943db.jpg",
+          "sha256": "2109686c1bfabeca9744715a70cc7fb2f8f4bd373eb7298c7a6151266d9af78c"
+        },
+        "alternativeSourceType": "retailer_reference_only",
+        "alternativePage": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=274548000001",
+        "alternativeImage": "https://img.ssgdfs.com/upload/C00001/goos/org/437/230901000319437.jpg?AR=0&RS=600x600",
+        "retailerReference": "SSGDFS:274548000001",
+        "visualEvidence": "Clear single Luvum cica oil serum dropper bottle, white background, no people or separate ad. Retail page states 30ml, but current official package image unavailable; label says real calmingpair, so package edition comparison is pending.",
+        "directImageReviewed": true,
+        "appearanceSuitable": true,
+        "rightsStatus": "unverified: product page copyright notice, full reuse terms not established",
+        "sha256": null,
+        "automatedAccessVerified": false,
+        "currentOfficialPackageComparisonVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Check current package if needed, rights/access, and exact original image route before approval; do not auto-register host."
+      }
+    },
+    "failedVisualAttempts": [
+      {
+        "id": "listed:22640810b282f82d13a54082",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__15.jpg?v=1765162141",
+        "sha256": "ff89d80557c2236990e264c67b4493542e8d8c09525a778899982213794432d2",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:4388ce68ef9ece49240a6041",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__10_53d137eb-b69b-4bb2-a4dc-424965a3ac69.jpg?v=1765159789",
+        "sha256": "46346e7f3792b9372aa8a6397039b174717597765c50aec0ed35b16cf38d7981",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:76bbcf9e17bcc4576edeab27",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__8.jpg?v=1764579693",
+        "sha256": "3bd2b16b55d14a0cfa76ff3638856fc5d90f79e1ea583e69b67dcb1693e624e5",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:af3f2a9972936f7d5e5a347b",
+        "image": "https://dermafactory.net/cdn/shop/files/1000x1000__6.jpg?v=1764571560",
+        "sha256": "882438bf1cbe8ddac45b6b76f1566c1be74935243c5253f3b47b1c9528986873",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:3147fa68f591af86491d213b",
+        "image": "https://www.luvum.co.kr/web/product/big/202606/ae2e69047f97171f9d58708d75953cde.jpg",
+        "sha256": "56707036d214b03b6db0fc5c02f98d05558f699f5ecb6a4a55f047821d3b8f12",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:43b894caab075fc2fc310f3d",
+        "image": "https://www.luvum.co.kr/web/product/big/202609/fb37368148ec6b2636edea917d3943db.jpg",
+        "sha256": "2109686c1bfabeca9744715a70cc7fb2f8f4bd373eb7298c7a6151266d9af78c",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:5bc3afcc8b5bbd482af4c603",
+        "image": "https://www.luvum.co.kr/web/product/big/202609/34c8724cc524ea94f63c066e823b0a28.jpg",
+        "sha256": "3b378de9ca449c34afd019a0a2d218c455a54822cf78ee95c89e58e9a8757f29",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:d0675af2c343c97a3e1f7b62",
+        "image": "https://www.luvum.co.kr/web/product/big/202510/e0945d6a26d912f637714796371dcb46.jpg",
+        "sha256": "2520f17b9d9540fef85b2d08775e72838aca6c86e2159080e9a3e7fa5a456a2b",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:ee76ff34727a1e3f611d0b65",
+        "image": "https://www.luvum.co.kr/web/product/big/202510/9392ad1f655728ab570600d86fb16901.jpg",
+        "sha256": "247da9aa9df173e3df34081ba06e9dfd2fc9a0b327d94b9034a0a6a0a28d5bc1",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:8ba269da160e035c8b091079",
+        "image": "https://www.banila.com/web/product/big/202612/0ae7536c8aba739332f4bafb6151c05c.jpg",
+        "sha256": "9f515bdc2fa9d2665be572dce6dc218d0dbe9e7bd7d0614b6f55b6b6b26d4ccd",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      },
+      {
+        "id": "listed:ccf042dab47cc72cc3ae0c20",
+        "image": "https://www.banila.com/web/product/big/202612/2fd912a706ce0e9faf0a2d8207bb1cde.jpg",
+        "sha256": "8b3fca69894fc5e7964ec1b41025fd3606c603681d8908e80ebc5c3fcc2031de",
+        "reason": "web reader could not display exact existing candidate URL; prior collector binary record retained; not evidence of broken image",
+        "nextAction": "review via permitted browser or exact retailer alternative, no repeated binary collection"
+      }
+    ],
+    "extraRejectedImage": {
+      "id": "listed:8ba269da160e035c8b091079",
+      "image": "https://modammm.com/media/p/BEAUTY-3349032-1.jpg",
+      "reason": "pads without product container"
+    },
+    "newTechnicalApprovals": 0,
+    "newPublished": 0,
+    "productionVisualVerification": "unverified",
+    "notes": "Five retailer image renders, two visually appropriate references only, three unsuitable; no new binary downloads or approvals, no access bypass. Existing rights restrictions and source-specific scope retained. PR 470 open conflicting; 465, 529 and 890 merged. No main, product ID, recommendation, deployment or scheduling changes."
   }
 }
