@@ -23,3 +23,19 @@ test.each([
     expect(readOfficialFormula(null, item)).toBeNull();
   },
 );
+
+
+test("keeps the existing MdoC whitening tone-up cream ID while correcting its official category", () => {
+  const id = "listed:020ea8941a071e9b9b7804b7";
+  const item = getRoutineLookupProduct(id);
+  expect(item).toMatchObject({
+    id,
+    brand: "엠도씨",
+    category: "moisturizer",
+    sourceProductId: "95",
+  });
+  expect(searchRoutineProducts("엠도씨 화이트닝 톤업 크림", 12, false, ["moisturizer"]).matches).toContain(item);
+  expect(searchRoutineProducts("엠도씨 화이트닝 톤업 크림", 12, false, ["serum"]).matches).not.toContain(item);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
+  expect(getRankedProductCandidates("moisturizer", 5).map(candidate => candidate.id)).not.toContain(id);
+});
