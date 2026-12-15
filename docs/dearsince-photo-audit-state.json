@@ -19196,5 +19196,108 @@
       "No main changes, separate deployment, recommendation change, or product ID change.",
       "Source route and publication bottlenecks remain; do not retry access-denied sources or promote unverified records."
     ]
+  },
+  "photoReferenceResearch20261215_17": {
+    "checkedAtKST": "2026-12-15 17시 회차",
+    "collectionRun": 49496145435,
+    "collect": "success",
+    "persist": "success",
+    "checkpointCommit": "4c9d7ac5e0b50757cf525dbf993079c6ce7f55cc",
+    "checkpointSha": "72aa56b110141d7c78a04f61bb293df6d07e891c",
+    "metrics": {
+      "effectiveRows": 8697,
+      "missingImageReference": 4014,
+      "missingWithoutRegisteredSource": 3513,
+      "checkpointIds": 3591,
+      "candidateCount": 389,
+      "technicalHolds": 148,
+      "auditOnly": 3054,
+      "publicationCandidateCount": 435,
+      "readyCount": 6,
+      "reviewQueueCount": 429,
+      "approvalCount": 95,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTests": 94,
+      "appTests": 24,
+      "chromiumSmoke": true,
+      "mainPhotoMapCount": 542
+    },
+    "publication": {
+      "pr529Merged": true,
+      "pr890Merged": true,
+      "pr470Mergeable": false,
+      "latestScheduledCollectionRun": 49326674074,
+      "latestScheduledPublicationRun": 49324389683,
+      "actualProductionRendering": "unverified",
+      "publicationPerformed": false
+    },
+    "records": {
+      "listed:9c8f6beca645ca6c873e242b": {
+        "name": "메디테라피 포쎄라 리얼 비피다 블러 세럼",
+        "volume": "30ml",
+        "officialProductNo": "2207",
+        "sourcePage": "https://www.meditherapy.co.kr/product/detail.html?cate_no=224&display_group=1&product_no=2207",
+        "identityEvidence": "Indexed official title and specification match 30mL. Direct mobile page redirected to homepage.",
+        "sourceType": "official_reference_only",
+        "rightsPolicyUrl": "https://www.meditherapy.co.kr/member/agreement.html",
+        "rightsEvidence": "Article 23 restricts commercial or third-party reuse of mall-owned protected material without consent.",
+        "robotsStatus": "unverified; robots.txt unavailable",
+        "directImageReviewed": false,
+        "image": null,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted alternative; no redirect bypass."
+      },
+      "listed:a1555548aaea903e0f880914": {
+        "name": "아렌시아 레틴알 부스터 샷",
+        "volume": "30ml",
+        "officialProductNo": "181",
+        "sourcePage": "https://arencia.com/product/%EB%A0%88%ED%8B%B4%EC%95%8C-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%83%B7-30ml/181/",
+        "sourceType": "official_reference_only",
+        "identityEvidence": "Official title and product specification 30mL; catalog double offer for same unit, no catalog change.",
+        "image": "https://arencia.com/web/product/big/202607/bb16c37a9ae058d20e72f17a1e288c84.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Directly rendered: gold tube, Arencia and RETINAL BOOSTER SHOT, 30mL label, pale background and yellow product texture swatch. No people or added ad text. Other detail images contain advertising text.",
+        "sha256": null,
+        "binaryHashVerified": false,
+        "rightsPolicyUrl": "https://arencia.com/member/agreement.html",
+        "rightsEvidence": "Article 22(2) restricts commercial or third-party reuse of mall-owned protected material without consent.",
+        "robotsStatus": "unverified; robots.txt unavailable",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted same-unit image; reference only."
+      },
+      "listed:0b69b396de3ff3c1521fa397": {
+        "name": "키엘 클리어리 코렉티브 다크 스팟 솔루션",
+        "volume": "30ml",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000214258",
+        "sourceType": "retailer_reference_only",
+        "identityEvidence": "Retail title matches 30ml. Official Korea page inspected lists only 50ml and 100ml; do not substitute.",
+        "officialReference": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%86%8D%ED%83%84%EB%A0%A5-%ED%88%AC%EB%AA%85-%EC%97%90%EC%84%BC%EC%8A%A4/3605970363222.html",
+        "imageReferences": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0021/A00000021425810ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0021/A00000021425801ko.jpg?l=ko"
+        ],
+        "directImageReviewed": false,
+        "rightsStatus": "retailer reuse restriction previously recorded; reference only",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted exact 30ml photograph."
+      }
+    },
+    "duplicateExcluded": [
+      "listed:c8b0b4d616a50acd767f55",
+      "listed:6ee9ce825d65b656530fa6",
+      "listed:aff11229bf1c9588151b51"
+    ],
+    "newDirectReferenceVisualReviews": 1,
+    "newAutomaticCandidates": 0,
+    "newTechnicalApprovals": 0,
+    "notes": [
+      "No duplicate Bellflower images collected. Reference-only; no approval, policy allowlist, main, deployment or ID change."
+    ]
   }
 }
