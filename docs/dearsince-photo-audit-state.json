@@ -19785,5 +19785,80 @@
     ],
     "newVisualApprovals": 0,
     "notes": "Existing PR465 evidence retained; SSG listing 1000636798009 already recorded, not duplicated. No separate production deployment or main change by this audit. Recheck production source SHA and actual screen in next authorized slot; source discovery and manual visual review remain needed."
+  },
+  "publicationVerification20261216_0218": {
+    "checkedAt": "2026-12-16T02:18:49+09:00",
+    "mainObserved": "ef723ee13e71a041fe8d2054467d40e8478b8d06",
+    "collectionRun": 49588143558,
+    "collectionJobs": {
+      "collect": 152697712215,
+      "persist": 152699335080
+    },
+    "collectionAttempted": 0,
+    "pythonTestsPassed": 94,
+    "appTestsPassed": 24,
+    "checkpointBlob": "ab1ff24460604239ce66ef2b320d55b6cf0b82ba",
+    "checkpointCount": 3624,
+    "reviewRequired": 389,
+    "technicalHold": 150,
+    "existingAuditOnly": 3085,
+    "unreviewedCandidates": 340,
+    "approvalRecords": 101,
+    "previousPhotoCount": 542,
+    "mainPhotoCount": 554,
+    "productionDeployment": "dpl_BZDHTkGfzDP2gDPTtN6y7ATeHK2q",
+    "productionSourceCommit": "21407c73c90032cc1f468b2a69eedd9e68e69bf2",
+    "productionAlias": "dearsince.vercel.app",
+    "productionAliasVerified": true,
+    "productionSourcePhotoCount": 554,
+    "addedIdsInProductionSource": 12,
+    "removedOrChangedExistingPhotos": 0,
+    "addedPhotoIds": [
+      "listed:041eb81c191a91e2e2263638",
+      "listed:3e1a4a442dda2a5f604acf65",
+      "listed:54af56481c1f5c894a33b800",
+      "listed:5d2a81c35e60c780c1b6b3a6",
+      "listed:659c17cbcf4eabfdb34a5283",
+      "listed:72d42a44e484394b3daec993",
+      "listed:7f5d92068cc505af08c63659",
+      "listed:8a843bdcd87d455a908cd9c9",
+      "listed:a62bf2b8fff1e4b005886126",
+      "listed:bc3e43d250ea2a815fb7b04d",
+      "listed:c37155ddbb7905b696f3911b",
+      "listed:f30f00e4cf5c176f2ade6c6b"
+    ],
+    "productionSearchAndRecommendationVisualCheck": "unverified: browser requires originating context; public web reader inaccessible; no running Vercel sandbox",
+    "newVisualApprovals": 0,
+    "newImageCandidates": 0,
+    "additionalReferenceChecks": [
+      {
+        "id": "listed:4388ce68ef9ece49240a6041",
+        "name": "나이아신아마이드 10% 클렌징 폼 100g",
+        "page": "https://dermafactory.net/ko/products/niacinamide-10-cleansing-foam-100g",
+        "result": "official identity confirmed; image preview unavailable; existing hash retained"
+      },
+      {
+        "id": "listed:76bbcf9e17bcc4576edeab27",
+        "name": "세라판테놀 8% 인텐시브 크림 50ml",
+        "page": "https://dermafactory.net/ko/products/cera-panthenol-8-intensive-cream",
+        "result": "official identity confirmed; no new visual approval"
+      },
+      {
+        "id": "listed:af3f2a9972936f7d5e5a347b",
+        "name": "트라넥삼산 6% 크림 30ml",
+        "page": "https://dermafactory.net/ko/products/tranexamic-acid-6-cream",
+        "result": "official identity confirmed; image preview unavailable; existing hash retained"
+      }
+    ],
+    "pilot465": {
+      "count": 16,
+      "priorVisualMatches": 14,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ],
+      "note": "Existing source and variant holds retained; no duplicate candidate."
+    },
+    "notes": "No separate deployment or main change. Production alias and source mapping verified, not actual search/recommendation rendering. Continue visual review and source discovery."
   }
 }
