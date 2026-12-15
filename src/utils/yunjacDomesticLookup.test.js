@@ -10,7 +10,9 @@ const reviewedIngredientCounts = {
   "listed:dc9be3e10b2f411f0b99f907": 20,
   "listed:7446dea5dd126a767000c43a": 34,
   "listed:bb9b215e8ad066b6e6cdfbf3": 24,
-  "listed:38bb06ca23b1a33d69323e2d": 46
+  "listed:38bb06ca23b1a33d69323e2d": 46,
+  "listed:3e3c5bf109e2db068bb484aa": 34,
+  "listed:e7fb63154ec0fc6c78c46f4c": 35
 };
 
 test.each([
