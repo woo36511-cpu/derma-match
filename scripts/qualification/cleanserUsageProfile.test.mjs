@@ -20,16 +20,23 @@ test('explicitly prohibited or unnecessary instructions are unknown, never posit
  const cases=[
   ['dryFace','마른 얼굴에는 사용하지 마세요'],
   ['wetFace','젖은 얼굴에는 사용하지 마세요'],
+  ['dryFace','건조한 얼굴에 바르지 마십시오'],
+  ['wetFace','물기 있는 얼굴에 사용하지 마시기 바랍니다'],
   ['rinse','물로 헹굴 필요가 없습니다'],
   ['rinse','Do not rinse'],
+  ['rinse','물로 헹구지 마세요'],
   ['foam','거품을 낼 필요가 없습니다'],
   ['foam','거품을 내지 말고 사용하세요'],
+  ['foam','거품을 내지 마세요'],
   ['emulsify','유화하지 않고 사용하세요'],
   ['emulsify','유화할 필요가 없습니다'],
+  ['emulsify','유화하지 마세요'],
+  ['emulsify','유화하지 마십시오'],
   ['cottonPad','화장솜 없이 손으로 사용하세요'],
   ['cottonPad','화장솜은 사용하지 마세요'],
   ['maskMode','팩 사용 금지'],
   ['maskMode','마스크 사용 불가'],
+  ['maskMode','팩으로 사용하지 마세요'],
  ];
  for(const [key,value] of cases){
   const result=read(value);
