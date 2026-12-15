@@ -4,7 +4,7 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 import { readOfficialFormula } from "../services/officialCosmetics";
 
 test("finds the Aprilskin Pink Aloe cleanser and preserves its search-only routine entry", () => {
-  const id = "listed:712b049a69cbe88b498e8345f";
+  const id = "listed:712b049a69cbe88b498e8345";
   const item = getRoutineLookupProduct(id);
   expect(item).toMatchObject({
     id,
