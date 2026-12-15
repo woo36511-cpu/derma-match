@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T12:51:18.826Z",
+  "updatedAt": "2026-12-15T12:53:21.001Z",
   "catalogCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
   "previousVerifiedFormulaRecords": 447,
   "lastCheckedLookupId": "listed:8ecacb528b7f5c153590a7c1",
@@ -37640,10 +37640,10 @@
       ],
       "ingredientCount": 28,
       "version": "국내 공식 상품 1의 150g 본품과 신세계몰 현행 상품정보고시",
-      "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1002_open_ci_pending",
+      "status": "verified_domestic_formula_pending_ci_rerun",
+      "publication": "pr_1002_open_ci_rerun",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1002",
-      "prHead": "c3bbad9b015b473f4fb9370e096fd65fb3916eaa"
+      "prHead": "95f479c14cf603be9b10af506bb72e085a00d65d"
     },
     {
       "id": "listed:82b94c90d0d1ab0ebb4d377a",
@@ -37702,10 +37702,10 @@
       ],
       "ingredientCount": 37,
       "version": "국내 공식 상품 2173815의 300ml 본품과 SkinRX 현행 상품정보고시",
-      "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1002_open_ci_pending",
+      "status": "verified_domestic_formula_pending_ci_rerun",
+      "publication": "pr_1002_open_ci_rerun",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1002",
-      "prHead": "c3bbad9b015b473f4fb9370e096fd65fb3916eaa"
+      "prHead": "95f479c14cf603be9b10af506bb72e085a00d65d"
     },
     {
       "id": "listed:4937b1af2b4fc989d733944c",
@@ -37802,10 +37802,10 @@
       ],
       "ingredientCount": 54,
       "version": "국내 공식 상품 2174785의 50g 본품과 SkinRX·오늘의집 일치 고시",
-      "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1002_open_ci_pending",
+      "status": "verified_domestic_formula_pending_ci_rerun",
+      "publication": "pr_1002_open_ci_rerun",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1002",
-      "prHead": "c3bbad9b015b473f4fb9370e096fd65fb3916eaa"
+      "prHead": "95f479c14cf603be9b10af506bb72e085a00d65d"
     }
   ],
   "counts": {
@@ -37848,14 +37848,14 @@
     },
     "validation": {
       "pr": 1002,
-      "head": "c3bbad9b015b473f4fb9370e096fd65fb3916eaa",
+      "head": "95f479c14cf603be9b10af506bb72e085a00d65d",
       "baseCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
       "lookupIds": [
         "listed:e841a7725722cec378a86f78",
         "listed:82b94c90d0d1ab0ebb4d377a",
         "listed:8ecacb528b7f5c153590a7c1"
       ],
-      "status": "ci_pending",
+      "status": "ci_rerun_after_disclosure_identity_url_separation",
       "preservation": {
         "previousVerifiedFormulaRecords": 447,
         "proposedVerifiedFormulaRecords": 450,
@@ -37867,9 +37867,15 @@
         "removed": [],
         "changedExisting": []
       },
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "priorFailedHead": "c3bbad9b015b473f4fb9370e096fd65fb3916eaa",
+      "priorFailedRunIds": [
+        49543915903
+      ],
+      "failureCause": "전성분 고시 URL과 제품 신원 URL을 officialUrl 하나로 합쳐 게시 재현이 official_source_needs_review로 차단됨.",
+      "repair": "전성분 고시 URL은 officialUrl, 공식 제품 신원 페이지는 identityReference로 분리."
     },
-    "mergeStatus": "pr_1002_open_ci_pending",
+    "mergeStatus": "pr_1002_open_ci_rerun",
     "nextLookupIds": [
       "listed:4891e935ee1b0dc4a3b8f412",
       "listed:be836a474b392cb7c5243294",
@@ -47917,14 +47923,15 @@
   "openFormulaPublications": [
     {
       "pr": 1002,
-      "head": "c3bbad9b015b473f4fb9370e096fd65fb3916eaa",
+      "head": "95f479c14cf603be9b10af506bb72e085a00d65d",
       "baseCommit": "0779814bd2e448ee8f9c6b08956a708fb53e5dba",
       "lookupIds": [
         "listed:e841a7725722cec378a86f78",
         "listed:82b94c90d0d1ab0ebb4d377a",
         "listed:8ecacb528b7f5c153590a7c1"
       ],
-      "status": "ci_pending"
+      "status": "ci_rerun_after_disclosure_identity_url_separation",
+      "priorFailedRunId": 49543915903
     }
   ],
   "nextBatchResearch": {
