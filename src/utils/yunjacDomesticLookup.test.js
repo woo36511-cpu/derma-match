@@ -36,3 +36,13 @@ test.each([
     expect(readOfficialFormula(null, item)).toBeNull();
   },
 );
+
+test("keeps the existing YUNJAC emulsion ID and shows it under moisturizers", () => {
+  const id = "listed:e588170f455f850755ed0036";
+  const item = getRoutineLookupProduct(id);
+  expect(item).toMatchObject({ id, name: "연작 카밍 앤 컴포팅 에멀전 125ml", category: "moisturizer" });
+  expect(searchRoutineProducts(item.name, 12, false, ["moisturizer"]).matches).toContain(item);
+  expect(searchRoutineProducts(item.name, 12, false, ["serum"]).matches).not.toContain(item);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
+  expect(getRankedProductCandidates("moisturizer", 5).map(candidate => candidate.id)).not.toContain(id);
+});
