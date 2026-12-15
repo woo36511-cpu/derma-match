@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T01:47:21.988Z",
+  "updatedAt": "2026-12-15T01:54:57.459Z",
   "baseCommit": "15c21784e2a3d978e67597239920cadb4940ed80",
   "queue": [
     {
@@ -70429,7 +70429,7 @@
           "market": "KR",
           "stockStatus": "temporarily_sold_out_included",
           "discontinuedStatus": "not_indicated",
-          "status": "open_pr_ci_pending",
+          "status": "open_ci_pending_remaining_regression",
           "observation": "공식 크림 목록과 상품번호 163 상세에서 바르는 하이드로겔 마스크팩 크림, 50ml 옵션, 식별 사진을 직접 확인. 일시 품절은 검색 등록 대상에 포함.",
           "pr": 975,
           "prHead": "3122381471fee1f5e109311b55014c13d3ea3f1a"
@@ -70450,9 +70450,9 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-15T01:47:21.988Z",
+    "checkedAt": "2026-12-15T01:54:57.459Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T01:47:21.988Z",
+      "checkedAt": "2026-12-15T01:54:57.459Z",
       "reason": "current_1015_kst_slot_not_eligible_until_minimum_six_hour_interval_reaches_114238_kst; latest_main_ci_in_progress",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
@@ -71938,7 +71938,7 @@
     "searchRegistrationUpcoming": {
       "pr": 975,
       "head": "3122381471fee1f5e109311b55014c13d3ea3f1a",
-      "status": "open_ci_pending",
+      "status": "open_ci_pending_remaining_regression",
       "lookupIds": [
         "listed:d1ffa9dc09eb9d9e9cc99389"
       ],
@@ -71958,8 +71958,8 @@
         {
           "id": 49440957939,
           "name": "Qualification approval proposal",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49440957930,
@@ -71975,7 +71975,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T01:47:21.988Z",
+    "checkedAt": "2026-12-15T01:54:57.459Z",
     "checkedBrands": [
       "에필로우"
     ],
@@ -72038,7 +72038,7 @@
       {
         "pr": 975,
         "head": "3122381471fee1f5e109311b55014c13d3ea3f1a",
-        "status": "open_ci_pending",
+        "status": "open_ci_pending_remaining_regression",
         "lookupIds": [
           "listed:d1ffa9dc09eb9d9e9cc99389"
         ],
@@ -72058,8 +72058,8 @@
           {
             "id": 49440957939,
             "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 49440957930,
@@ -72071,7 +72071,7 @@
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-15T01:47:21.988Z",
+      "checkedAt": "2026-12-15T01:54:57.459Z",
       "reason": "current_1015_kst_slot_not_eligible_until_minimum_six_hour_interval_reaches_114238_kst; latest_main_ci_in_progress",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
