@@ -28,7 +28,25 @@ test.each([
   expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
   expect(getRankedProductCandidates(category, 5).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, item)).toBeNull();
+});
+
+test.each([
+  "listed:5bfdba56b64570c4b04f03fa",
+  "listed:e98bc1e615b6d596dc8fca89",
+])("keeps the unverified Oganacell formula %s unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+});
+
+test.each([
+  ["listed:48fec4b00a814fc5ba2ccaeb", "오가나셀 더마알엑스 캄 액티브 클렌저 120ml", "cleanser", "715", 46],
+  ["listed:57daec9546af07d9ff8a2ec3", "오가나셀 바이오 액티옴 토너 120ml", "toner", "680", 46],
+])("publishes the source-verified Oganacell formula %s without enabling recommendations", (id, name, category, sourceProductId, ingredientCount) => {
+  const item = getRoutineLookupProduct(id);
+  const formula = readOfficialFormula(null, item);
+  expect(formula).toMatchObject({ name, category, volume: "120ml" });
+  expect(new URL(formula.sourceUrl).pathname).toContain(`/${sourceProductId}/`);
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+  expect(getRankedProductCandidates(category, 5).map(candidate => candidate.id)).not.toContain(id);
 });
 
 test("keeps the existing Oganacell products on their saved IDs", () => {
