@@ -123,3 +123,17 @@ test('reviewed micellar lotion and mousse use exact identity and do not affect a
     expect(r.performance).toBeUndefined();
   }
 });
+
+test('Dr.Different pump foam directions are exact variant metadata, not efficacy',()=>{
+  for(const [id,other] of [['lookup:drdifferent:28','lookup:drdifferent:29'],['lookup:drdifferent:29','lookup:drdifferent:28']]){
+    const r=officialFormats[id],o=officialFormats[other];
+    const p={id,name:r.name,volume:r.volume,officialUrl:r.sourceUrl,category:'cleanser'};
+    expect(classifyCleanser(p)).toEqual({subCategory:'bubble',classificationBasis:'official_format_reviewed'});
+    for(const invalid of [{id:other},{name:o.name},{officialUrl:o.sourceUrl},{volume:'100ml'}]){
+      expect(classifyCleanser({...p,...invalid})).toEqual({subCategory:'unknown',classificationBasis:'unconfirmed'});
+    }
+    expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+    expect(r.approvalEffect).toBe('none');
+    expect(r.performance).toBeUndefined();
+  }
+});
