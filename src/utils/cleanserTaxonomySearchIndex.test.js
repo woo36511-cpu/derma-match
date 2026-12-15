@@ -25,10 +25,8 @@ test('Etude SoonJung 150ml reviewed bubble format reaches the actual search inde
   // A separately listed larger kit must not borrow this 150ml review.
   for (const p of entries.filter(p => p.id !== exact[0].id &&
     p.brand === '에뛰드' && /순정.*휩/.test(p.name) &&
-    p.volume !== record.volume)) {
-    if (!officialFormats[p.id]) {
-      expect(p.cleanserClassification?.classificationBasis).not.toBe('official_format_reviewed');
-    }
+    p.volume !== record.volume && !officialFormats[p.id])) {
+    expect(p.cleanserClassification?.classificationBasis).not.toBe('official_format_reviewed');
   }
 });
 
