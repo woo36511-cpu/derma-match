@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T01:08:15.715Z",
-  "baseCommit": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+  "updatedAt": "2026-12-15T01:13:56.143Z",
+  "baseCommit": "a29761841b7a9cf3a9851494e865a40ab1c77412",
   "queue": [
     {
       "key": "비오투름",
@@ -70212,10 +70212,13 @@
           "market": "KR",
           "stockStatus": "unconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "status": "open_pr_ci_pending",
+          "status": "merged_main_awaiting_main_ci_and_production",
           "pr": 972,
           "prHead": "86412136aec46e0de0e9b21f5d9df15140d1249c",
-          "observation": "공식 세안 카테고리 단품. 판매명은 핑크알로에 머랭솝, 동일 국내 120g 고시명은 핑크알로에 팩 클렌저. 얼굴 사용법과 제품 사진을 대조."
+          "observation": "공식 세안 카테고리 단품. 판매명은 핑크알로에 머랭솝, 동일 국내 120g 고시명은 핑크알로에 팩 클렌저. 얼굴 사용법과 제품 사진을 대조.",
+          "registration": "merged",
+          "mergeCommit": "a29761841b7a9cf3a9851494e865a40ab1c77412",
+          "mergedAt": "2026-12-15T01:11:13Z"
         }
       ]
     },
@@ -70315,8 +70318,10 @@
           "market": "KR",
           "stockStatus": "listed",
           "discontinuedStatus": "unconfirmed",
-          "status": "verified_pending_search_registration",
-          "observation": "국내 공식 크림 목록 1페이지와 상품번호 263 상세에서 제품명·얼굴용 크림 분류·제품 사진을 직접 확인. 공식 APLB 제품 카탈로그의 동일 제품 55ml 표기와 대조."
+          "status": "open_pr_ci_pending",
+          "observation": "국내 공식 크림 목록 1페이지와 상품번호 263 상세에서 제품명·얼굴용 크림 분류·제품 사진을 직접 확인. 공식 APLB 제품 카탈로그의 동일 제품 55ml 표기와 대조.",
+          "pr": 974,
+          "prHead": "f3f5c8c570d872a4dd8bc59ed73157ebaa17c1eb"
         }
       ],
       "unconfirmed": [
@@ -70328,15 +70333,15 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-15T01:08:15.715Z",
+    "checkedAt": "2026-12-15T01:13:56.143Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-15T01:08:15.715Z",
-      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-15T01:13:56.143Z",
+      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached; latest_main_ci_in_progress",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-      "latestMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
-      "latestMainRunId": 49425349823,
-      "latestMainCiStatus": "success",
+      "latestMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
+      "latestMainRunId": 49436110069,
+      "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
       "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
@@ -70534,7 +70539,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+    "latestUnpublishedMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -71306,6 +71311,16 @@
           "listed:2b812a9271d0be6e291a7908"
         ],
         "status": "merged_full_ci_success_awaiting_production"
+      },
+      {
+        "pr": 972,
+        "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
+        "mergeCommit": "a29761841b7a9cf3a9851494e865a40ab1c77412",
+        "prWorkflowRunId": 49433751275,
+        "lookupIds": [
+          "listed:712b049a69cbe88b498e8345"
+        ],
+        "status": "merged_main_ci_in_progress_awaiting_production"
       }
     ],
     "reconciledMergedSearchPrs": [
@@ -71806,44 +71821,38 @@
       "observed": "검색 결과에 세럼·앰플·에센스 30ml, 전성분 검수 전 및 내 루틴에 담기 버튼"
     },
     "searchRegistrationUpcoming": {
-      "pr": 972,
-      "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
+      "pr": 974,
+      "head": "f3f5c8c570d872a4dd8bc59ed73157ebaa17c1eb",
       "status": "open_ci_pending",
       "lookupIds": [
-        "listed:712b049a69cbe88b498e8345"
+        "listed:5d50421518bc543b45b1ede3"
       ],
       "workflowRuns": [
         {
-          "id": 49433751424,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
+          "id": 49436243742,
+          "name": "Product and app regression checks",
+          "status": "queued",
+          "conclusion": null
         },
         {
-          "id": 49433751275,
-          "name": "Product and app regression checks",
+          "id": 49436243531,
+          "name": "Qualification evidence dry run",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 49433751315,
+          "id": 49436243524,
           "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         },
         {
-          "id": 49433751286,
+          "id": 49436243594,
           "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
-      ],
-      "nextCandidate": {
-        "id": "listed:5d50421518bc543b45b1ede3",
-        "brand": "에이피엘비",
-        "sourceProductId": "263",
-        "status": "verified_pending_search_registration"
-      }
+      ]
     }
   },
   "queueExclusions": {
@@ -71851,7 +71860,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-15T01:08:15.715Z",
+    "checkedAt": "2026-12-15T01:13:56.143Z",
     "checkedBrands": [
       "에이피엘비"
     ],
@@ -71860,7 +71869,9 @@
       "listed:5d50421518bc543b45b1ede3"
     ],
     "newCandidateProductLines": 1,
-    "mainSearchRegistered": [],
+    "mainSearchRegistered": [
+      "listed:712b049a69cbe88b498e8345"
+    ],
     "reconciledPriorSearchRegistrations": [],
     "productionSearchVerified": [],
     "nextBrandKey": "에필로우",
@@ -71876,15 +71887,16 @@
       "percent": 64.4,
       "fullyCovered": 20
     },
-    "latestObservedMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+    "latestObservedMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
     "searchPrs": [
       {
         "pr": 972,
         "head": "86412136aec46e0de0e9b21f5d9df15140d1249c",
-        "status": "open_ci_pending",
+        "status": "merged_main_ci_in_progress_awaiting_production",
         "lookupIds": [
           "listed:712b049a69cbe88b498e8345"
         ],
+        "mergeCommit": "a29761841b7a9cf3a9851494e865a40ab1c77412",
         "workflowRuns": [
           {
             "id": 49433751424,
@@ -71895,8 +71907,8 @@
           {
             "id": 49433751275,
             "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 49433751315,
@@ -71911,19 +71923,50 @@
             "conclusion": "success"
           }
         ]
+      },
+      {
+        "pr": 974,
+        "head": "f3f5c8c570d872a4dd8bc59ed73157ebaa17c1eb",
+        "status": "open_ci_pending",
+        "lookupIds": [
+          "listed:5d50421518bc543b45b1ede3"
+        ],
+        "workflowRuns": [
+          {
+            "id": 49436243742,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 49436243531,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49436243524,
+            "name": "Basic care approval contract review",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49436243594,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       }
     ],
-    "pendingSearchCandidates": [
-      "listed:5d50421518bc543b45b1ede3"
-    ],
     "publication": {
-      "checkedAt": "2026-12-15T01:08:15.715Z",
-      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-15T01:13:56.143Z",
+      "reason": "current_0415_kst_slot_already_used_and_minimum_six_hour_interval_not_reached; latest_main_ci_in_progress",
       "latestRequestAt": "2026-12-14T20:42:38.883Z",
       "nextProductionEligibleAt": "2026-12-15T02:42:38.883Z",
-      "latestMain": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
-      "latestMainRunId": 49425349823,
-      "latestMainCiStatus": "success",
+      "latestMain": "a29761841b7a9cf3a9851494e865a40ab1c77412",
+      "latestMainRunId": 49436110069,
+      "latestMainCiStatus": "in_progress",
       "requestCreated": false,
       "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
       "aliasCommit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
