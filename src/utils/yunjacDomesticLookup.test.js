@@ -1,7 +1,13 @@
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
+
+const reviewedIngredientCounts = {
+  "listed:de22c662367d4a19802cec03": 41,
+  "listed:09f6a6c5085db024416b00a7": 32
+};
 
 test.each([
   ["listed:de22c662367d4a19802cec03","cleanser","120ml","100001350"],
@@ -33,7 +39,11 @@ test.each([
     expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
     expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
     expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).map(candidate => candidate.id)).not.toContain(id);
-    expect(readOfficialFormula(null, item)).toBeNull();
+    const ingredientCount = reviewedIngredientCounts[id] ?? null;
+    const formula = readOfficialFormula(null, item);
+    expect(formula).toBe(ingredientCount === null ? null : verifiedFormulas[id]);
+    expect(formula?.ingredients.length ?? null).toBe(ingredientCount);
+    expect(readOfficialFormula(null, { ...item, volume: "1ml" })).toBeNull();
   },
 );
 
