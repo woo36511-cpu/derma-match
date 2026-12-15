@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:56:00Z",
+  "updatedAt": "2026-12-15T09:48:24.082Z",
   "catalogCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
   "previousVerifiedFormulaRecords": 509,
-  "lastCheckedLookupId": "listed:a16e293033b970cbb25f20a9",
+  "lastCheckedLookupId": "listed:018888baf9ed11937cbe505e",
   "nextLookupIds": [
-    "listed:ebe79646bdb4fbafbf49d6ab",
-    "listed:29ee5bc817e3e34818267503",
-    "listed:5e7345c22c68a70b5426addc",
-    "listed:018888baf9ed11937cbe505e"
+    "listed:8fcc8b2eeefc41431a3e7290",
+    "listed:d1599f5d827a93f47071776a",
+    "listed:fc3d28ffa25bbd5a7ef13c12",
+    "listed:0f1cfd6ebed9a5b4de9562a8"
   ],
   "deferredLookupIds": [
     {
@@ -1381,6 +1381,42 @@
       "evidenceUrls": [
         "https://9wishes.co.kr/product/detail.html?product_no=280",
         "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000242631"
+      ]
+    },
+    {
+      "id": "listed:ebe79646bdb4fbafbf49d6ab",
+      "reason": "검색 행은 80ml 본품 2개 구성의 1+1 기획이다. 국내 공식 본품 lookup:numbuzin:26의 59개 처방은 재확인했으나, 기획 판매 ID 자체를 단일 본품 처방 ID로 활성화하지 않고 기존 묶음 보존 기준을 적용함.",
+      "nextAction": "기획 상세에서 각 구성품이 동일 현행 80ml 본품임을 식별할 수 있는 SKU·포장 고시를 확인한 뒤 listed ID 연결 여부를 재검토.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206053",
+        "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/"
+      ]
+    },
+    {
+      "id": "listed:29ee5bc817e3e34818267503",
+      "reason": "미국 공식몰과 Olive Young US에서 150ml 전성분 공개는 확인했으나 국내 공식몰 현행 상품·국내 책임판매 고시를 찾지 못했다. 쿠팡 검색 행과 해외판 처방의 동일성을 확정할 수 없어 국내 검수 근거로 활성화하지 않음.",
+      "nextAction": "국내 책임판매업자 또는 국내 판매 옵션의 전체 전성분 고시·한글 포장 후면으로 150ml 현행 국내 버전을 확인.",
+      "evidenceUrls": [
+        "https://www.coupang.com/vp/products/8950123552",
+        "https://us.numbuzin.com/products/no-9-nad-pdrn-glow-boosting-toner",
+        "https://us.oliveyoung.com/products/UA58910335"
+      ]
+    },
+    {
+      "id": "listed:5e7345c22c68a70b5426addc",
+      "reason": "국내 공식 본품 lookup:numbuzin:24의 300ml 처방 19개는 재확인했다. 검색 행은 패드 10매 증정 기획으로 확인되어 본품 근거는 재사용 기록하되, 기획 listed ID에는 단일 본품 처방을 직접 활성화하지 않음.",
+      "nextAction": "기획 상세에서 본품 SKU·현행 300ml 포장과 증정품 구성이 분리 식별되는 고시를 확보하면 listed ID 직접 연결을 재검토.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000177757",
+        "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/"
+      ]
+    },
+    {
+      "id": "listed:018888baf9ed11937cbe505e",
+      "reason": "현재 올리브영 상세는 150ml 본품과 100ml 추가 구성의 기획으로 확인됐다. 국내 공식몰의 현행 전체 고시를 찾지 못했고, 공개 2차 자료는 43개와 59개로 전성분 수가 충돌하며 서로 다른 판매 ID를 가리켜 현행 국내 처방을 확정할 수 없음.",
+      "nextAction": "A000001001833 기획의 본품·추가 구성 각각에 대한 국내 상품정보고시 또는 동일 현행 포장 후면을 확보해 처방 동일성·전성분 순서를 대조.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001833"
       ]
     }
   ],
@@ -37222,6 +37258,90 @@
       "publication": "not_submitted",
       "reason": "기존 국내 본품 lookup:numbuzin:26의 80ml 처방 59개는 보존되어 있으나, 검색 행은 기획 구성이다. 구성품과 본품의 정확한 동일성을 listed ID에 직접 연결할 근거가 없어 기획 ID는 미검수 상태로 유지.",
       "nextAction": "기획 상세에서 본품 SKU·동일 포장·추가 구성만을 확인할 수 있을 때 연결하고, 그 전에는 본품 검수 근거만 재사용 기록으로 유지."
+    },
+    {
+      "id": "listed:ebe79646bdb4fbafbf49d6ab",
+      "name": "[트러블손절크림] 넘버즈인 1번 판토텐산 액티브 수딩크림 80ml 1+1 기획",
+      "brand": "넘버즈인",
+      "category": "moisturizer",
+      "volume": "80ml x 2",
+      "sourceProductId": "A000000206053",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206053",
+      "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206053",
+        "https://numbuzin.com/product/1%EB%B2%88-%ED%8C%90%ED%86%A0%ED%85%90%EC%82%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-80ml/26/"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-15T09:48:24.082Z",
+      "baseFormulaLookupId": "lookup:numbuzin:26",
+      "baseIngredientCount": 59,
+      "status": "bundle_offer_formula_identity_not_directly_connected",
+      "publication": "not_submitted",
+      "reason": "검색 행은 80ml 본품 2개 구성의 1+1 기획이다. 국내 공식 본품 lookup:numbuzin:26의 59개 처방은 재확인했으나, 기획 판매 ID 자체를 단일 본품 처방 ID로 활성화하지 않고 기존 묶음 보존 기준을 적용함.",
+      "nextAction": "기획 상세에서 각 구성품이 동일 현행 80ml 본품임을 식별할 수 있는 SKU·포장 고시를 확인한 뒤 listed ID 연결 여부를 재검토."
+    },
+    {
+      "id": "listed:29ee5bc817e3e34818267503",
+      "name": "NUMBUZIN No.9 NAD+ PDRN Glow Boosting Toner 넘버즈인 9번 NAD+PDRN 글로우 부스팅 토너, 1개, 150ml",
+      "brand": "넘버즈인",
+      "category": "toner",
+      "volume": "150ml",
+      "sourceProductId": "8950123552",
+      "listingUrl": "https://www.coupang.com/vp/products/8950123552",
+      "sourceUrl": "https://us.numbuzin.com/products/no-9-nad-pdrn-glow-boosting-toner",
+      "evidenceUrls": [
+        "https://www.coupang.com/vp/products/8950123552",
+        "https://us.numbuzin.com/products/no-9-nad-pdrn-glow-boosting-toner",
+        "https://us.oliveyoung.com/products/UA58910335"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-15T09:48:24.082Z",
+      "status": "unverified_overseas_formula_domestic_version_unconfirmed",
+      "publication": "not_submitted",
+      "reason": "미국 공식몰과 Olive Young US에서 150ml 전성분 공개는 확인했으나 국내 공식몰 현행 상품·국내 책임판매 고시를 찾지 못했다. 쿠팡 검색 행과 해외판 처방의 동일성을 확정할 수 없어 국내 검수 근거로 활성화하지 않음.",
+      "nextAction": "국내 책임판매업자 또는 국내 판매 옵션의 전체 전성분 고시·한글 포장 후면으로 150ml 현행 국내 버전을 확인."
+    },
+    {
+      "id": "listed:5e7345c22c68a70b5426addc",
+      "name": "[수딩진정] 넘버즈인 1번 진정 맑게담은 청초토너 300ml 기획",
+      "brand": "넘버즈인",
+      "category": "toner",
+      "volume": "300ml",
+      "sourceProductId": "A000000177757",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000177757",
+      "sourceUrl": "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000177757",
+        "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-15T09:48:24.082Z",
+      "baseFormulaLookupId": "lookup:numbuzin:24",
+      "baseIngredientCount": 19,
+      "status": "bundle_offer_formula_identity_not_directly_connected",
+      "publication": "not_submitted",
+      "reason": "국내 공식 본품 lookup:numbuzin:24의 300ml 처방 19개는 재확인했다. 검색 행은 패드 10매 증정 기획으로 확인되어 본품 근거는 재사용 기록하되, 기획 listed ID에는 단일 본품 처방을 직접 활성화하지 않음.",
+      "nextAction": "기획 상세에서 본품 SKU·현행 300ml 포장과 증정품 구성이 분리 식별되는 고시를 확보하면 listed ID 직접 연결을 재검토."
+    },
+    {
+      "id": "listed:018888baf9ed11937cbe505e",
+      "name": "넘버즈인 3번 보들보들 결 화잘먹 로션",
+      "brand": "넘버즈인",
+      "category": "moisturizer",
+      "volume": "150ml + 100ml 기획",
+      "sourceProductId": "A000001001833",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001833",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001833",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001833"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-15T09:48:24.082Z",
+      "status": "unverified_primary_full_declaration_unavailable_and_secondary_conflict",
+      "publication": "not_submitted",
+      "reason": "현재 올리브영 상세는 150ml 본품과 100ml 추가 구성의 기획으로 확인됐다. 국내 공식몰의 현행 전체 고시를 찾지 못했고, 공개 2차 자료는 43개와 59개로 전성분 수가 충돌하며 서로 다른 판매 ID를 가리켜 현행 국내 처방을 확정할 수 없음.",
+      "nextAction": "A000001001833 기획의 본품·추가 구성 각각에 대한 국내 상품정보고시 또는 동일 현행 포장 후면을 확보해 처방 동일성·전성분 순서를 대조."
     }
   ],
   "counts": {
@@ -37232,141 +37352,122 @@
   },
   "catalogCountCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
   "lastBatch": {
-    "checkedAt": "2026-12-15T08:56:00Z",
+    "checkedAt": "2026-12-15T09:48:24.082Z",
     "catalogCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
     "lookupIds": [
-      "listed:b57c5ad40ed7905b54c14e49",
-      "listed:cfcda5f902be2f21580a1e05",
-      "listed:3337e54aefb40d4316e58b80",
-      "listed:a16e293033b970cbb25f20a9"
-    ],
-    "newlyVerifiedSourceIds": [
-      "listed:3337e54aefb40d4316e58b80"
-    ],
-    "newHolds": [
-      "listed:b57c5ad40ed7905b54c14e49",
-      "listed:a16e293033b970cbb25f20a9"
-    ],
-    "reusedExistingVerifiedEvidence": [
-      "listed:cfcda5f902be2f21580a1e05",
-      "lookup:numbuzin:26"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:cfcda5f902be2f21580a1e05",
-      "listed:3337e54aefb40d4316e58b80"
-    ],
-    "counts": {
-      "newlyVerifiedSources": 1,
-      "newHolds": 2,
-      "reused": 2,
-      "newlyMerged": 2,
-      "pendingInMain": 8142,
-      "pendingCountBasis": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
-      "pendingCountStatus": "incremental_from_previous_full_search_audit",
-      "retailRows": 4407,
-      "retailExactDirectVerified": 155,
-      "retailWithoutDirectFormula": 4252
-    },
-    "validation": {
-      "formulaPr": 991,
-      "formulaHead": "b8e224aa9a6b4fe41c92a359b1532569df81e5e1",
-      "ciStatus": "success",
-      "regressionRunId": 49490233902,
-      "readOnlyReplayRunId": 49490233951,
-      "mergeCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
-      "mainRunId": 49501038958,
-      "mainRunStatus": "in_progress",
-      "mainRunConclusion": null,
-      "preservation": {
-        "prior": 444,
-        "after": 445,
-        "removed": [],
-        "changed": [],
-        "added": [
-          "listed:3337e54aefb40d4316e58b80"
-        ],
-        "listedFormulaSourceAdded": [
-          "listed:cfcda5f902be2f21580a1e05",
-          "listed:3337e54aefb40d4316e58b80"
-        ]
-      },
-      "mergeGuard": {
-        "checkedAt": "2026-12-15T08:47:00Z",
-        "result": "clear",
-        "checkedStatuses": [
-          "in_progress",
-          "queued",
-          "waiting",
-          "requested",
-          "pending"
-        ]
-      }
-    },
-    "mergeStatus": "pr_991_merged",
-    "nextLookupIds": [
       "listed:ebe79646bdb4fbafbf49d6ab",
       "listed:29ee5bc817e3e34818267503",
       "listed:5e7345c22c68a70b5426addc",
       "listed:018888baf9ed11937cbe505e"
     ],
+    "newlyVerifiedSourceIds": [],
+    "newHolds": [
+      "listed:ebe79646bdb4fbafbf49d6ab",
+      "listed:29ee5bc817e3e34818267503",
+      "listed:5e7345c22c68a70b5426addc",
+      "listed:018888baf9ed11937cbe505e"
+    ],
+    "reusedExistingVerifiedEvidence": [
+      "lookup:numbuzin:26",
+      "lookup:numbuzin:24"
+    ],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 0,
+      "newHolds": 4,
+      "reused": 2,
+      "newlyMerged": 0,
+      "pendingInMain": 8142,
+      "pendingCountBasis": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
+      "pendingCountStatus": "unchanged_from_latest_full_search_audit",
+      "retailRows": 4407,
+      "retailExactDirectVerified": 155,
+      "retailWithoutDirectFormula": 4252
+    },
+    "validation": {
+      "formulaPr": null,
+      "ciStatus": "not_required_ledger_only",
+      "previousFormulaPr": 991,
+      "previousFormulaHead": "b8e224aa9a6b4fe41c92a359b1532569df81e5e1",
+      "previousMergeCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
+      "previousMainRunId": 49501038958,
+      "previousMainRunStatus": "completed",
+      "previousMainRunConclusion": "success",
+      "preservation": {
+        "verifiedInMain": 515,
+        "directFormulaChanges": [],
+        "listedFormulaSourceChanges": []
+      }
+    },
+    "mergeStatus": "no_formula_change_ledger_only",
+    "nextLookupIds": [
+      "listed:8fcc8b2eeefc41431a3e7290",
+      "listed:d1599f5d827a93f47071776a",
+      "listed:fc3d28ffa25bbd5a7ef13c12",
+      "listed:0f1cfd6ebed9a5b4de9562a8"
+    ],
     "productionDeploymentRequested": false,
     "previousBatchSummary": {
-      "checkedAt": "2026-12-15T06:20:27.228Z",
-      "catalogCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
+      "checkedAt": "2026-12-15T08:56:00Z",
+      "catalogCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
       "lookupIds": [
-        "listed:e7e98e9d9153a69d47785f51",
-        "listed:44f6aa7fcbde23433b7ad00c",
-        "listed:d29b55dbaa1594e226188d62",
-        "listed:e054f6a2a4442d0d17596b0f"
+        "listed:b57c5ad40ed7905b54c14e49",
+        "listed:cfcda5f902be2f21580a1e05",
+        "listed:3337e54aefb40d4316e58b80",
+        "listed:a16e293033b970cbb25f20a9"
       ],
-      "newlyVerifiedSourceIds": [],
+      "newlyVerifiedSourceIds": [
+        "listed:3337e54aefb40d4316e58b80"
+      ],
       "newHolds": [
-        "listed:e7e98e9d9153a69d47785f51",
-        "listed:44f6aa7fcbde23433b7ad00c",
-        "listed:d29b55dbaa1594e226188d62",
-        "listed:e054f6a2a4442d0d17596b0f"
+        "listed:b57c5ad40ed7905b54c14e49",
+        "listed:a16e293033b970cbb25f20a9"
       ],
       "reusedExistingVerifiedEvidence": [
-        "listed:6360979ff31a485a3140337c"
+        "listed:cfcda5f902be2f21580a1e05",
+        "lookup:numbuzin:26"
       ],
       "newlyMergedFormulaIds": [
-        "listed:916e8fa329e24260b4132de0",
-        "lookup:curealoe:599"
+        "listed:cfcda5f902be2f21580a1e05",
+        "listed:3337e54aefb40d4316e58b80"
       ],
       "counts": {
-        "newlyVerifiedSources": 0,
-        "newHolds": 4,
-        "reused": 1,
+        "newlyVerifiedSources": 1,
+        "newHolds": 2,
+        "reused": 2,
         "newlyMerged": 2,
-        "pendingInMain": 8134,
-        "pendingCountBasis": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
-        "pendingCountStatus": "previous_full_search_audit",
-        "retailRows": 4397,
-        "retailExactDirectVerified": 153,
-        "retailWithoutDirectFormula": 4244
+        "pendingInMain": 8142,
+        "pendingCountBasis": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
+        "pendingCountStatus": "incremental_from_previous_full_search_audit",
+        "retailRows": 4407,
+        "retailExactDirectVerified": 155,
+        "retailWithoutDirectFormula": 4252
       },
       "validation": {
-        "formulaPr": 987,
-        "formulaHead": "b035af39e5976b12aee98e6dbb8153b47b420ab5",
+        "formulaPr": 991,
+        "formulaHead": "b8e224aa9a6b4fe41c92a359b1532569df81e5e1",
         "ciStatus": "success",
-        "regressionRunId": 49474438877,
-        "readOnlyReplayRunId": 49474438813,
-        "mergeCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
-        "mainRunId": 49477986965,
-        "mainRunStatus": "in_progress",
-        "mainRunConclusion": null,
+        "regressionRunId": 49490233902,
+        "readOnlyReplayRunId": 49490233951,
+        "mergeCommit": "9992cf6b08388a8b3cf04d38a62858a4e9ef2e5f",
+        "mainRunId": 49501038958,
+        "mainRunStatus": "completed",
+        "mainRunConclusion": "success",
         "preservation": {
-          "prior": 442,
-          "after": 444,
+          "prior": 444,
+          "after": 445,
           "removed": [],
           "changed": [],
           "added": [
-            "listed:916e8fa329e24260b4132de0",
-            "lookup:curealoe:599"
+            "listed:3337e54aefb40d4316e58b80"
+          ],
+          "listedFormulaSourceAdded": [
+            "listed:cfcda5f902be2f21580a1e05",
+            "listed:3337e54aefb40d4316e58b80"
           ]
         },
         "mergeGuard": {
-          "checkedAt": "2026-12-15T06:17:22.127Z",
+          "checkedAt": "2026-12-15T08:47:00Z",
           "result": "clear",
           "checkedStatuses": [
             "in_progress",
@@ -37375,106 +37476,182 @@
             "requested",
             "pending"
           ]
-        },
-        "heldPr915": {
-          "head": "749f56e33c70a659685e80743e26e6b090b81337",
-          "status": "existing_domestic_version_hold_and_merge_conflict",
-          "reason": "새 공식 고시 또는 동일 제품 포장 근거 미확인. 기존 원장 보류 사유 유지.",
-          "lookupIds": [
-            "listed:e00dafe424f2823beb558972",
-            "listed:5dfac2976537f8dcf33f5df5"
-          ]
-        },
-        "anua295": {
-          "id": "listed:6360979ff31a485a3140337c",
-          "count": 37,
-          "orderMatchesPr843MergedData": true,
-          "referenceMergeCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2"
         }
       },
-      "mergeStatus": "pr_987_merged",
+      "mergeStatus": "pr_991_merged",
       "nextLookupIds": [
-        "listed:b57c5ad40ed7905b54c14e49",
-        "listed:cfcda5f902be2f21580a1e05",
-        "listed:3337e54aefb40d4316e58b80",
-        "listed:a16e293033b970cbb25f20a9"
+        "listed:ebe79646bdb4fbafbf49d6ab",
+        "listed:29ee5bc817e3e34818267503",
+        "listed:5e7345c22c68a70b5426addc",
+        "listed:018888baf9ed11937cbe505e"
       ],
       "productionDeploymentRequested": false,
       "previousBatchSummary": {
-        "checkedAt": "2026-12-15T05:53:00Z",
-        "catalogCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+        "checkedAt": "2026-12-15T06:20:27.228Z",
+        "catalogCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
         "lookupIds": [
-          "listed:38ce58bcf09f5f7388ff48d6",
-          "listed:916e8fa329e24260b4132de0",
-          "listed:5ba335fd2b47632d1824da14",
-          "listed:efe04c72e7866ab3210a737e"
-        ],
-        "newlyVerifiedSourceIds": [
-          "lookup:curealoe:599",
-          "listed:916e8fa329e24260b4132de0"
-        ],
-        "newHolds": [
-          "listed:5ba335fd2b47632d1824da14",
-          "listed:efe04c72e7866ab3210a737e"
-        ],
-        "reusedExistingVerifiedEvidence": [],
-        "newlyMergedFormulaIds": [],
-        "counts": {
-          "newlyVerifiedSources": 2,
-          "reused": 0,
-          "newHolds": 2,
-          "newlyMerged": 0,
-          "pendingInMain": 8134,
-          "pendingCountBasis": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4"
-        },
-        "validation": {
-          "formulaPr": 987,
-          "formulaHead": "b035af39e5976b12aee98e6dbb8153b47b420ab5",
-          "ciStatus": "in_progress_after_bundle_identity_fix",
-          "mergeable": true,
-          "regressionRunId": 49474438877,
-          "readOnlyReplayRunId": 49474438813,
-          "latestMainAtBranch": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
-          "previousFormulaMerge": {
-            "pr": 981,
-            "mergeCommit": "cf1f2143590ce326a323812368f14de4a7900328",
-            "mainRunId": 49468115502,
-            "mainRunStatus": "completed",
-            "mainRunConclusion": "success"
-          },
-          "preservation": {
-            "previousVerifiedFormulaRecords": 442,
-            "proposedVerifiedFormulaRecords": 444,
-            "added": [
-              "lookup:curealoe:599",
-              "listed:916e8fa329e24260b4132de0"
-            ],
-            "removed": [],
-            "changedExisting": []
-          },
-          "mergeGuard": {
-            "checkedAt": null,
-            "result": "not_checked_ci_in_progress"
-          },
-          "productionDeploymentRequested": false,
-          "previousFailedRuns": [
-            {
-              "runId": 49473903705,
-              "head": "605c6eb087e2785a7ee104e58d039441a6f26809",
-              "cause": "listedFormulaBridge가 2개 묶음 제목에서 단일 130ml 처방 신원을 추론하지 않도록 차단해 real retail rows ready assertion이 실패함.",
-              "resolution": "묶음 listed ID 직접 연결을 제거하고 동일 공식 본품 lookup:curealoe:599에 전성분을 기록. 묶음 ID는 검색·루틴과 formulaVerified=false를 보존.",
-              "fixCommit": "b035af39e5976b12aee98e6dbb8153b47b420ab5"
-            }
-          ]
-        },
-        "mergeStatus": "pr_987_open_ci_rerun_after_bundle_identity_fix",
-        "nextLookupIds": [
           "listed:e7e98e9d9153a69d47785f51",
           "listed:44f6aa7fcbde23433b7ad00c",
           "listed:d29b55dbaa1594e226188d62",
           "listed:e054f6a2a4442d0d17596b0f"
         ],
-        "productionDeploymentRequested": false
+        "newlyVerifiedSourceIds": [],
+        "newHolds": [
+          "listed:e7e98e9d9153a69d47785f51",
+          "listed:44f6aa7fcbde23433b7ad00c",
+          "listed:d29b55dbaa1594e226188d62",
+          "listed:e054f6a2a4442d0d17596b0f"
+        ],
+        "reusedExistingVerifiedEvidence": [
+          "listed:6360979ff31a485a3140337c"
+        ],
+        "newlyMergedFormulaIds": [
+          "listed:916e8fa329e24260b4132de0",
+          "lookup:curealoe:599"
+        ],
+        "counts": {
+          "newlyVerifiedSources": 0,
+          "newHolds": 4,
+          "reused": 1,
+          "newlyMerged": 2,
+          "pendingInMain": 8134,
+          "pendingCountBasis": "92828cb54df6ea2a984c4bf36f499a659fb7dffb",
+          "pendingCountStatus": "previous_full_search_audit",
+          "retailRows": 4397,
+          "retailExactDirectVerified": 153,
+          "retailWithoutDirectFormula": 4244
+        },
+        "validation": {
+          "formulaPr": 987,
+          "formulaHead": "b035af39e5976b12aee98e6dbb8153b47b420ab5",
+          "ciStatus": "success",
+          "regressionRunId": 49474438877,
+          "readOnlyReplayRunId": 49474438813,
+          "mergeCommit": "ee12ffff682c71577e154ed6eb72ceb43757b44c",
+          "mainRunId": 49477986965,
+          "mainRunStatus": "in_progress",
+          "mainRunConclusion": null,
+          "preservation": {
+            "prior": 442,
+            "after": 444,
+            "removed": [],
+            "changed": [],
+            "added": [
+              "listed:916e8fa329e24260b4132de0",
+              "lookup:curealoe:599"
+            ]
+          },
+          "mergeGuard": {
+            "checkedAt": "2026-12-15T06:17:22.127Z",
+            "result": "clear",
+            "checkedStatuses": [
+              "in_progress",
+              "queued",
+              "waiting",
+              "requested",
+              "pending"
+            ]
+          },
+          "heldPr915": {
+            "head": "749f56e33c70a659685e80743e26e6b090b81337",
+            "status": "existing_domestic_version_hold_and_merge_conflict",
+            "reason": "새 공식 고시 또는 동일 제품 포장 근거 미확인. 기존 원장 보류 사유 유지.",
+            "lookupIds": [
+              "listed:e00dafe424f2823beb558972",
+              "listed:5dfac2976537f8dcf33f5df5"
+            ]
+          },
+          "anua295": {
+            "id": "listed:6360979ff31a485a3140337c",
+            "count": 37,
+            "orderMatchesPr843MergedData": true,
+            "referenceMergeCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2"
+          }
+        },
+        "mergeStatus": "pr_987_merged",
+        "nextLookupIds": [
+          "listed:b57c5ad40ed7905b54c14e49",
+          "listed:cfcda5f902be2f21580a1e05",
+          "listed:3337e54aefb40d4316e58b80",
+          "listed:a16e293033b970cbb25f20a9"
+        ],
+        "productionDeploymentRequested": false,
+        "previousBatchSummary": {
+          "checkedAt": "2026-12-15T05:53:00Z",
+          "catalogCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+          "lookupIds": [
+            "listed:38ce58bcf09f5f7388ff48d6",
+            "listed:916e8fa329e24260b4132de0",
+            "listed:5ba335fd2b47632d1824da14",
+            "listed:efe04c72e7866ab3210a737e"
+          ],
+          "newlyVerifiedSourceIds": [
+            "lookup:curealoe:599",
+            "listed:916e8fa329e24260b4132de0"
+          ],
+          "newHolds": [
+            "listed:5ba335fd2b47632d1824da14",
+            "listed:efe04c72e7866ab3210a737e"
+          ],
+          "reusedExistingVerifiedEvidence": [],
+          "newlyMergedFormulaIds": [],
+          "counts": {
+            "newlyVerifiedSources": 2,
+            "reused": 0,
+            "newHolds": 2,
+            "newlyMerged": 0,
+            "pendingInMain": 8134,
+            "pendingCountBasis": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4"
+          },
+          "validation": {
+            "formulaPr": 987,
+            "formulaHead": "b035af39e5976b12aee98e6dbb8153b47b420ab5",
+            "ciStatus": "in_progress_after_bundle_identity_fix",
+            "mergeable": true,
+            "regressionRunId": 49474438877,
+            "readOnlyReplayRunId": 49474438813,
+            "latestMainAtBranch": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4",
+            "previousFormulaMerge": {
+              "pr": 981,
+              "mergeCommit": "cf1f2143590ce326a323812368f14de4a7900328",
+              "mainRunId": 49468115502,
+              "mainRunStatus": "completed",
+              "mainRunConclusion": "success"
+            },
+            "preservation": {
+              "previousVerifiedFormulaRecords": 442,
+              "proposedVerifiedFormulaRecords": 444,
+              "added": [
+                "lookup:curealoe:599",
+                "listed:916e8fa329e24260b4132de0"
+              ],
+              "removed": [],
+              "changedExisting": []
+            },
+            "mergeGuard": {
+              "checkedAt": null,
+              "result": "not_checked_ci_in_progress"
+            },
+            "productionDeploymentRequested": false,
+            "previousFailedRuns": [
+              {
+                "runId": 49473903705,
+                "head": "605c6eb087e2785a7ee104e58d039441a6f26809",
+                "cause": "listedFormulaBridge가 2개 묶음 제목에서 단일 130ml 처방 신원을 추론하지 않도록 차단해 real retail rows ready assertion이 실패함.",
+                "resolution": "묶음 listed ID 직접 연결을 제거하고 동일 공식 본품 lookup:curealoe:599에 전성분을 기록. 묶음 ID는 검색·루틴과 formulaVerified=false를 보존.",
+                "fixCommit": "b035af39e5976b12aee98e6dbb8153b47b420ab5"
+              }
+            ]
+          },
+          "mergeStatus": "pr_987_open_ci_rerun_after_bundle_identity_fix",
+          "nextLookupIds": [
+            "listed:e7e98e9d9153a69d47785f51",
+            "listed:44f6aa7fcbde23433b7ad00c",
+            "listed:d29b55dbaa1594e226188d62",
+            "listed:e054f6a2a4442d0d17596b0f"
+          ],
+          "productionDeploymentRequested": false
+        }
       }
     }
   },
@@ -46784,10 +46961,10 @@
   "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:ebe79646bdb4fbafbf49d6ab",
-      "listed:29ee5bc817e3e34818267503",
-      "listed:5e7345c22c68a70b5426addc",
-      "listed:018888baf9ed11937cbe505e"
+      "listed:8fcc8b2eeefc41431a3e7290",
+      "listed:d1599f5d827a93f47071776a",
+      "listed:fc3d28ffa25bbd5a7ef13c12",
+      "listed:0f1cfd6ebed9a5b4de9562a8"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
