@@ -161,3 +161,35 @@ test('serial replay of three reviewed December 7 evidence fields preserves exist
  assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,published);
  console.log('THREE_REVIEWED_FIELDS_REPLAY '+JSON.stringify({added:result.added,updated:result.updated,report,approvalEffect:'none'}));
 });
+
+
+test('reviewed Leaders 840 precaution is additive and does not clear functional or formulation review',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {evaluateBatch}=await import('./evaluate.mjs');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const read=async n=>JSON.parse(await readFile(new URL('../../src/data/'+n+'.json',import.meta.url),'utf8'));
+ const [main,formulas,approvals,base,expansion,retail,sources,alternateEvidenceById]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','basicCareAlternateEvidence'].map(read));
+ const rows=JSON.parse(await readFile(new URL('./evidence-batches/leaders840-precaution-20261215-1350.json',import.meta.url),'utf8'));
+ const id='lookup:leaders:840';
+ assert.equal(fingerprint(formulas[id]),rows[id].formulaHash);
+ assert.equal(formulas[id].volume,'30ml');
+ assert.equal(main[id],undefined);
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const snapshot=structuredClone({main,formulas,approvals});
+ const batches=[{name:'leaders840-precaution',rows}];
+ const result=reconcileBatches({main,batches,formulas,listings});
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.deepEqual(result.updated,[]);
+ for(const [key,value] of Object.entries(main))assert.deepEqual(result.evidence[key],value);
+ assert.deepEqual(result.evidence[id].facts,rows[id].facts);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck});
+ const before=run(main),after=run(result.evidence);
+ assert.deepEqual(after.filter(x=>x.lookupId!==id),before.filter(x=>x.lookupId!==id));
+ const prior=before.find(x=>x.lookupId===id),next=after.find(x=>x.lookupId===id);
+ assert.equal(next.status,'hold');assert.equal(next.draft,undefined);
+ const repeat=reconcileBatches({main:result.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ assert.deepEqual({main,formulas,approvals},snapshot);
+ console.log('LEADERS840_ACTUAL '+JSON.stringify({id,before:prior.gaps,after:next.gaps,approvalEffect:result.approvalEffect}));
+});
