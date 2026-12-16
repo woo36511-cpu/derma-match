@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:55:00.000Z",
+  "updatedAt": "2026-12-16T22:58:00.000Z",
   "baseCommit": "6bd98e6f7b7cd90551b0ef01dd6d5cf9e0b72c1d",
   "queue": [
     {
@@ -75941,7 +75941,7 @@
   "publication": {
     "checkedAt": "2026-12-16T10:40:36.611Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-16T22:55:00.000Z",
+      "checkedAt": "2026-12-16T22:58:00.000Z",
       "reason": "current_slot_used_and_minimum_six_hour_interval",
       "aliasDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
       "aliasCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
@@ -77230,7 +77230,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-16T22:55:00.000Z",
+    "checkedAt": "2026-12-16T22:58:00.000Z",
     "checkedBrands": [
       "이자녹스"
     ],
@@ -77290,11 +77290,17 @@
           "listed:4c35062be8a77d5f1fa3c0c6",
           "listed:75c8cd0ba596ef6af72ed554"
         ],
-        "status": "open_ci_pending"
+        "status": "open_three_workflows_success_app_regression_in_progress",
+        "workflowRuns": [
+          49925072220,
+          49925072208,
+          49925072156,
+          49925072150
+        ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-16T22:55:00.000Z",
+      "checkedAt": "2026-12-16T22:58:00.000Z",
       "reason": "current_slot_used_and_minimum_six_hour_interval",
       "aliasDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
       "aliasCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
