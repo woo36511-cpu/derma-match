@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const {summarizeCleanserAudit,readCleanserAudit}=require('./cleanser-daily-audit.cjs');
 const row=(n,unknown=false)=>({searchIds:n,publishedFormulaOrReviewedFlags:0,engineEvidenceEligible:0,nameCandidates:unknown?0:1,officialReviewed:unknown?0:n-1,legacyCategory:0,conflicts:0,unconfirmed:unknown?n:0});
-const s={schemaVersion:2,reportedAt:'2026-12-13T00:00:00Z',searchIds:3,rows:{gel:row(2),unknown:row(1,true)},unknownQueue:[{id:'a'}],excludedBalmCount:1,excludedBalmEntries:[{id:'b'}],excluded:0};
+const s={schemaVersion:2,reportedAt:'2026-12-13T00:00:00Z',searchIds:3,rows:{gel:row(2),unknown:row(1,true)},unknownQueue:[{id:'a',classificationBasis:'unconfirmed'}],excludedBalmCount:1,excludedBalmEntries:[{id:'b'}],excluded:0};
 const u={verifiedDirectionProfiles:1,profiles:[{lookupId:'a'}],holds:[]};
 test('daily summary separates search, candidate and exact formula usage counts',()=>{const r=summarizeCleanserAudit(s,u);assert.equal(r.searchIds,3);assert.equal(r.classifiedOrCandidate,2);assert.equal(r.unknown,1);assert.equal(r.excludedBalms,1);assert.equal(r.verifiedDirectionProfiles,1);assert.equal(r.bySubtype.gel.searchIds,2);assert.deepEqual(r.classificationBasisTotals,{nameCandidates:1,officialReviewed:1,legacyCategory:0,conflicts:0,unconfirmed:1});});
 test('rejects count drift and any balm leakage',()=>{assert.throws(()=>summarizeCleanserAudit({...s,searchIds:4},u));assert.throws(()=>summarizeCleanserAudit({...s,excluded:1},u));assert.throws(()=>summarizeCleanserAudit(s,{...u,verifiedDirectionProfiles:2}));});
@@ -51,4 +51,17 @@ test('per-subtype runtime coverage preserves exact formula identity and unknown 
  assert.equal(summarizeCleanserAudit({...s,runtimeReviewedComparisons:[comparison]},usage).runtimeComparisons.byRuntimeSubtype,null);
  assert.deepEqual(summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[]},usage).runtimeComparisons.byRuntimeSubtype.gel,{runtimeProducts:0,distinctFormulaLookupIds:0,productsWithAffirmativeDirections:0});
  for(const rows of [[comparison],[{...comparison,subCategory:'excluded_balm'}],[{...comparison,subCategory:'bogus'}],[{...comparison,subCategory:'gel'},{...comparison,productId:5}]]) assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:rows},usage));
+});
+
+test('daily bridge validates unknown queue partition and excluded balm IDs independently',()=>{
+ const two={...s,searchIds:4,rows:{...s.rows,unknown:{...row(2,true),unconfirmed:1,conflicts:1}},unknownQueue:[{id:'a',classificationBasis:'unconfirmed'},{id:8,classificationBasis:'conflict'}]};
+ assert.equal(summarizeCleanserAudit(two,u).classificationBasisTotals.conflicts,1);
+ assert.throws(()=>summarizeCleanserAudit({...two,unknownQueue:two.unknownQueue.map(p=>({...p,classificationBasis:'unconfirmed'}))},u),/classification count mismatch/);
+ assert.throws(()=>summarizeCleanserAudit({...s,unknownQueue:[{id:'a',classificationBasis:'official_format_reviewed'}]},u),/invalid unknown queue/);
+ assert.throws(()=>summarizeCleanserAudit({...s,unknownQueue:[{id:null,classificationBasis:'unconfirmed'}]},u),/invalid or duplicate unknown/);
+ assert.throws(()=>summarizeCleanserAudit({...two,unknownQueue:[{id:'8',classificationBasis:'unconfirmed'},two.unknownQueue[1]]},u),/duplicate unknown/);
+ assert.throws(()=>summarizeCleanserAudit({...two,excludedBalmEntries:[{id:'8'}]},u),/overlapping excluded balm/);
+ assert.throws(()=>summarizeCleanserAudit({...s,excludedBalmCount:2,excludedBalmEntries:[{id:'b'},{id:'b'}]},u),/duplicate or overlapping/);
+ const unavailable=readCleanserAudit('.',(_node,args)=>JSON.stringify(args[0].includes('subtypes')?{...two,excludedBalmEntries:[{id:'8'}]}:u));
+ assert.equal(unavailable.status,'unavailable');assert.equal(unavailable.searchIds,null);
 });
