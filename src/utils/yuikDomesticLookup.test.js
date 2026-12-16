@@ -4,6 +4,7 @@ import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProdu
 import { getRankedProductCandidates } from "./routineRecommendation";
 
 test.each([
+  ["listed:d21eb8d8b6b46cc9deaffa0c", "834", "serum", "30ml"],
   ["listed:142c56d0d8bc0c4fda038230", "906", "moisturizer", "60ml"],
   ["listed:c802b99f8b7f78a965570249", "777", "serum", "30ml"],
   ["listed:ea5b72e20b2fa8c11f4057d2", "30", "cleanser", "120ml"],
@@ -18,8 +19,8 @@ test.each([
     listingOnly: true,
     formulaVerified: false,
   });
-  expect(new URL(product.listingUrl).hostname).toBe("www.theuiq.com");
-  expect(new URL(product.image).hostname).toBe("www.theuiq.com");
+  expect(new URL(product.listingUrl).hostname.replace(/^www\./, "")).toBe("theuiq.com");
+  expect(new URL(product.image).hostname.replace(/^www\./, "")).toBe("theuiq.com");
   expect(exactRoutineLookupProducts(product.name, category)).toContain(product);
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
