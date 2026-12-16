@@ -37,7 +37,28 @@ test.each([
     "moisturizer",
     "1000000043",
     "50ml",
-    false
+    true
+  ],
+  [
+    "listed:b9f68f379d8550482981c4e9",
+    "serum",
+    "187",
+    "50ml",
+    true
+  ],
+  [
+    "listed:a8e6c686d2dd89a3a7a5b633",
+    "serum",
+    "205",
+    "50ml",
+    true
+  ],
+  [
+    "listed:778da384722af05546b631d1",
+    "serum",
+    "176",
+    "30ml",
+    true
   ],
   [
     "listed:c8976b34df71016afd926390",
