@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T03:49:11.604Z",
-  "catalogCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
+  "updatedAt": "2026-12-16T04:48:44.808Z",
+  "catalogCommit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
   "previousVerifiedFormulaRecords": 475,
-  "lastCheckedLookupId": "lookup:abib:736",
+  "lastCheckedLookupId": "lookup:anua:253",
   "nextLookupIds": [
-    "lookup:abib:770",
-    "lookup:abib:772",
-    "lookup:anua:253"
+    "listed:26bbc76190c4d1528ae121e2",
+    "listed:b97a2ec28e1a415d28584628",
+    "listed:c3a2c4442d4e2e384a35f6ee"
   ],
   "deferredLookupIds": [
     {
@@ -1439,7 +1439,10 @@
       ]
     },
     "listed:a4dc6edc950f1ff08aa703d4",
-    "listed:06549da2e95b5a853d9267be"
+    "listed:06549da2e95b5a853d9267be",
+    "lookup:abib:770",
+    "lookup:abib:772",
+    "lookup:anua:253"
   ],
   "records": [
     {
@@ -8193,33 +8196,50 @@
       "id": "lookup:abib:770",
       "name": "아비브 아크네 폼 클렌저 어성초 폼 대용량",
       "category": "cleanser",
-      "volume": "250ml",
-      "sourceUrl": "https://abib.com/product/detail.html?product_no=770",
+      "volume": null,
+      "sourceUrl": "https://www.abib.com/product/detail.html?cate_no=72&display_group=1&product_no=770",
       "evidenceUrl": "https://abib.com/product/detail.html?product_no=770",
       "retailerUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000148408",
-      "checkedAt": "2026-12-03T19:46:00Z",
+      "checkedAt": "2026-12-16T04:48:44.808Z",
       "market": "KR",
       "sku": "770",
-      "status": "unverified",
-      "reason": "250ml 판매 페이지의 공식 전성분 고시에는 150ml가 표기됨. 제3자 250ml 표와 공식 150ml의 전성분 순서도 달라 국내 250ml 버전 처방 미확인.",
-      "nextAction": "정확히 250ml SKU로 표시된 국내 책임판매업자의 전체 고시 또는 용량과 전성분이 판독되는 국내 포장 뒷면 확인.",
-      "reused": false
+      "status": "unverified_identity_volume_conflict",
+      "reason": "공식 클렌저 목록은 SKU 770을 ‘대용량’ 250ml로 표시하지만 동일 상세의 상품정보 고시는 대용량 표기를 뺀 150ml 제품명·용량을 기재함. 전체 20성분은 읽히지만 250ml 국내 본품과 고시의 직접 연결이 충돌해 검수 완료하지 않음.",
+      "nextAction": "SKU 770 국내 250ml 포장 뒷면 또는 책임판매업자 정정 고시에서 용량·제품명·전체 전성분을 함께 확인.",
+      "reused": false,
+      "brand": "아비브",
+      "publication": "ledger_only",
+      "observedCatalogVolume": "250ml",
+      "observedOfficialNoticeVolume": "150ml",
+      "observedIngredientCount": 20,
+      "evidenceUrls": [
+        "https://www.abib.com/product/detail.html?cate_no=72&display_group=1&product_no=770",
+        "https://www.abib.com/category/%ED%81%B4%EB%A0%8C%EC%A0%80/77/"
+      ]
     },
     {
       "id": "lookup:abib:772",
       "name": "아비브 딥 클린 폼 클렌저 수분초 히알루론 폼 대용량",
       "category": "cleanser",
-      "volume": "250ml",
-      "sourceUrl": "https://abib.com/product/detail.html?product_no=772",
+      "volume": null,
+      "sourceUrl": "https://abib.com/product/detail.html?cate_no=223&display_group=1&product_no=772",
       "evidenceUrl": "https://abib.co.kr/product/detail.html?cate_no=210&display_group=1&product_no=772",
       "retailerUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000192281",
-      "checkedAt": "2026-12-03T19:46:00Z",
+      "checkedAt": "2026-12-16T04:48:44.808Z",
       "market": "KR",
       "sku": "772",
-      "status": "unverified",
-      "reason": "공식 상세의 판매 용량 250ml, 공식 전성분 고시 용량 150ml가 불일치. 올리브영에서 250ml 상품은 확인했으나 전체 성분을 읽을 수 없음.",
-      "nextAction": "정확히 250ml SKU로 표시된 국내 책임판매업자의 전체 고시 또는 용량과 전성분이 판독되는 국내 포장 뒷면 확인.",
-      "reused": false
+      "status": "unverified_identity_volume_conflict",
+      "reason": "공식 클렌저 목록은 SKU 772를 ‘대용량’ 250ml로 표시하지만 동일 상세의 상품정보 고시는 대용량 표기를 뺀 150ml 제품명·용량을 기재함. 전체 전성분은 읽히지만 250ml 국내 본품과 고시의 직접 연결이 충돌해 검수 완료하지 않음.",
+      "nextAction": "SKU 772 국내 250ml 포장 뒷면 또는 책임판매업자 정정 고시에서 용량·제품명·전체 전성분을 함께 확인.",
+      "reused": false,
+      "brand": "아비브",
+      "publication": "ledger_only",
+      "observedCatalogVolume": "250ml",
+      "observedOfficialNoticeVolume": "150ml",
+      "evidenceUrls": [
+        "https://abib.com/product/detail.html?cate_no=223&display_group=1&product_no=772",
+        "https://www.abib.com/category/%ED%81%B4%EB%A0%8C%EC%A0%80/77/"
+      ]
     },
     {
       "id": "lookup:abib:792",
@@ -9202,16 +9222,27 @@
       "id": "lookup:anua:253",
       "volume": "120ml",
       "evidenceUrl": "https://anua.kr/product/detail.html?product_no=253",
-      "reason": "국내 공식몰 전체 고시의 ‘1,2-해산다이올’, ‘약모밀꽃/잎/출기수’ 표기를 정확한 성분명과 연결할 수 없음. 검색의 세안제 분류와 공식 클렌징/스크럽 및 세안 사용 안내는 확인.",
-      "nextAction": "코스맥스 또는 더파운더즈의 정정 고시 또는 국내 120ml 뒷면 라벨 원문으로 두 성분명 대조.",
+      "reason": "국내 공식 120ml 고시에서 1,2-헥산다이올로 보이는 성분과 약모밀꽃/잎/줄기수 명칭이 오기된 채 공개되고, 필링젤 상품명과 달리 사용방법은 거품 세안제로 기재됨. 제품·버전·전체 고시의 신뢰 가능한 직접 연결이 성립하지 않아 활성화하지 않음.",
+      "nextAction": "더파운더즈 또는 코스맥스의 정정 고시, 혹은 동일 국내 120ml 본품 뒷면 라벨에서 제품 유형·사용법·전체 성분명과 순서를 함께 대조.",
       "name": "아누아 어성초 LHA 모이스처 필링젤",
       "category": "cleanser",
-      "sourceUrl": "https://anua.kr/product/detail.html?product_no=253",
-      "checkedAt": "2026-12-04T00:46:56.508Z",
+      "sourceUrl": "https://www.anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=253",
+      "checkedAt": "2026-12-16T04:48:44.808Z",
       "market": "KR",
       "sku": "253",
-      "status": "unverified",
-      "reused": false
+      "status": "unverified_official_declaration_and_usage_conflict",
+      "reused": false,
+      "brand": "아누아",
+      "manufacturerAndDistributor": "코스맥스(주) / (주)더파운더즈",
+      "publication": "ledger_only",
+      "observedIngredientCount": 23,
+      "ambiguousTerms": [
+        "1,2-해산다이올",
+        "약모밀꽃/잎/출기수"
+      ],
+      "evidenceUrls": [
+        "https://www.anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=253"
+      ]
     },
     {
       "id": "lookup:anua:347",
@@ -39951,55 +39982,39 @@
   },
   "catalogCountCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
   "lastBatch": {
-    "checkedAt": "2026-12-16T03:49:11.604Z",
-    "catalogCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
+    "checkedAt": "2026-12-16T04:48:44.808Z",
+    "catalogCommit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
     "lookupIds": [
-      "lookup:zeroid:325",
-      "lookup:skin1004:378",
-      "lookup:abib:736",
-      "listed:95aa1206c43797bfb25cdf77",
-      "listed:2bc1382c8baba5f629f72ca8"
-    ],
-    "newlyVerifiedSourceIds": [],
-    "correctedPreviouslyReviewedSourceIds": [],
-    "newHolds": [],
-    "existingHoldsRechecked": [
-      "lookup:zeroid:325",
-      "lookup:skin1004:378",
-      "lookup:abib:736"
-    ],
-    "reusedExistingVerifiedEvidence": [
-      "lookup:zeroid:325"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:95aa1206c43797bfb25cdf77"
-    ],
-    "counts": {
-      "newlyVerifiedSources": 0,
-      "correctedPreviouslyReviewedSources": 0,
-      "newHolds": 0,
-      "existingHoldsRechecked": 3,
-      "reused": 1,
-      "newlyMerged": 1,
-      "pendingInMain": 8158
-    },
-    "nextLookupIds": [
       "lookup:abib:770",
       "lookup:abib:772",
       "lookup:anua:253"
     ],
-    "mergeStatus": "ulos_merged_uno_latest_main_integration_ci_in_progress",
+    "newlyVerifiedSourceIds": [],
+    "correctedPreviouslyReviewedSourceIds": [],
+    "newHolds": [
+      "lookup:abib:770",
+      "lookup:abib:772",
+      "lookup:anua:253"
+    ],
+    "existingHoldsRechecked": [],
+    "reusedExistingVerifiedEvidence": [],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 0,
+      "correctedPreviouslyReviewedSources": 0,
+      "newHolds": 3,
+      "existingHoldsRechecked": 0,
+      "reused": 0,
+      "newlyMerged": 0,
+      "pendingInMain": 8158
+    },
+    "nextLookupIds": [
+      "listed:26bbc76190c4d1528ae121e2",
+      "listed:b97a2ec28e1a415d28584628",
+      "listed:c3a2c4442d4e2e384a35f6ee"
+    ],
+    "mergeStatus": "uno_all_ci_success_merge_deferred_main_write_guard_query_unavailable",
     "validation": {
-      "ulos": {
-        "pr": 1037,
-        "head": "3a91623bdba845b94d4cb43b1fcfb85149c8976a",
-        "mergeCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
-        "lookupId": "listed:95aa1206c43797bfb25cdf77",
-        "ingredientCount": 25,
-        "readOnlyReplayRunId": 49705037369,
-        "regressionRunId": 49705037314,
-        "status": "merged"
-      },
       "uno": {
         "pr": 1035,
         "head": "f3f951ae0d814917f6d2fa96ac0b6300348dcc0f",
@@ -40007,76 +40022,26 @@
         "ingredientCount": 24,
         "readOnlyReplayRunId": 49712502407,
         "regressionRunId": 49712502412,
-        "status": "latest_main_integrated_ci_in_progress",
-        "runs": [
-          {
-            "id": 49712502407,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 49712502408,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49712502402,
-            "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49712502412,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 49712502456,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49712502739,
-            "name": "Serial Manyo evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49712502782,
-            "name": "Serial evidence three batches verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 49712502384,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ]
+        "status": "all_required_ci_success_merge_deferred_guard_query_unavailable"
       },
       "rechecks": [
         {
-          "id": "lookup:zeroid:325",
-          "beforeId": "lookup:zeroid:325",
-          "afterId": "lookup:zeroid:325",
-          "result": "existing_pr_conflict_duplicate_avoided"
+          "id": "lookup:abib:770",
+          "beforeId": "lookup:abib:770",
+          "afterId": "lookup:abib:770",
+          "result": "unverified_identity_volume_conflict"
         },
         {
-          "id": "lookup:skin1004:378",
-          "beforeId": "lookup:skin1004:378",
-          "afterId": "lookup:skin1004:378",
-          "result": "existing_hold_retained"
+          "id": "lookup:abib:772",
+          "beforeId": "lookup:abib:772",
+          "afterId": "lookup:abib:772",
+          "result": "unverified_identity_volume_conflict"
         },
         {
-          "id": "lookup:abib:736",
-          "beforeId": "lookup:abib:736",
-          "afterId": "lookup:abib:736",
-          "result": "existing_hold_retained"
+          "id": "lookup:anua:253",
+          "beforeId": "lookup:anua:253",
+          "afterId": "lookup:anua:253",
+          "result": "unverified_official_declaration_and_usage_conflict"
         }
       ]
     },
@@ -49889,14 +49854,8 @@
       "lookupIds": [
         "listed:2bc1382c8baba5f629f72ca8"
       ],
-      "status": "latest_main_integrated_ci_in_progress",
+      "status": "all_required_ci_success_merge_deferred_guard_query_unavailable",
       "runs": [
-        {
-          "id": 49712502407,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
         {
           "id": 49712502408,
           "name": "Qualification evidence dry run",
@@ -49908,12 +49867,6 @@
           "name": "Serial Bioderma evidence verification",
           "status": "completed",
           "conclusion": "success"
-        },
-        {
-          "id": 49712502412,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
         },
         {
           "id": 49712502456,
@@ -49938,15 +49891,27 @@
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 49712502412,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 49712502407,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "success"
         }
       ]
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "lookup:abib:770",
-      "lookup:abib:772",
-      "lookup:anua:253"
+      "listed:26bbc76190c4d1528ae121e2",
+      "listed:b97a2ec28e1a415d28584628",
+      "listed:c3a2c4442d4e2e384a35f6ee"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
@@ -49954,9 +49919,10 @@
       "listed:9f1c45cbbe49ffcb62284284"
     ],
     "sourceFindings": [
-      "아비브 SKU 770·772의 판매 용량과 공식 고시 용량 불일치를 재확인.",
-      "아누아 SKU 253의 불완전 성분명 정정 고시 또는 동일 국내 120ml 라벨 확인.",
-      "PR #1035 최신 main 통합 head의 전체 CI·읽기 전용 게시 재현 완료 여부 확인."
+      "원더바스 신규 검색 제품 3종부터 국내 공식 전체 전성분 고시를 확인.",
+      "아비브 SKU 770·772의 250ml 대용량과 공식 150ml 고시 충돌은 정정 고시·동일 국내 라벨 전까지 보류.",
+      "아누아 SKU 253의 성분명·사용방법 오기는 책임판매업자 정정 고시 또는 동일 120ml 라벨로 재검수.",
+      "PR #1035는 최신 head 전체 CI와 읽기 전용 게시 재현이 모두 성공했으나 main 변경 가드 상태 조회 실패로 병합 보류."
     ]
   }
 }
