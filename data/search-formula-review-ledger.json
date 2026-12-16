@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:07:10.731Z",
+  "updatedAt": "2026-12-16T07:50:23.908Z",
   "catalogCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
   "previousVerifiedFormulaRecords": 475,
-  "lastCheckedLookupId": "listed:c3a2c4442d4e2e384a35f6ee",
+  "lastCheckedLookupId": "listed:c8976b34df71016afd926390",
   "nextLookupIds": [
-    "listed:da64bc476a0ad07e82b59452",
-    "listed:ad2c21b50aca72b095d2b402",
-    "listed:c8976b34df71016afd926390"
+    "listed:b9f68f379d8550482981c4e9",
+    "listed:a8e6c686d2dd89a3a7a5b633",
+    "listed:778da384722af05546b631d1"
   ],
   "deferredLookupIds": [
     {
@@ -1450,6 +1450,20 @@
       "evidenceUrls": [
         "https://wonderbath.com/product/detail.html?cate_no=1&display_group=2&product_no=396"
       ]
+    },
+    {
+      "id": "listed:da64bc476a0ad07e82b59452",
+      "reason": "국내 공식몰의 정확한 상품번호와 8ml × 4개입 본품 및 2제 전성분 고시 노출은 확인했으나, 공개 원문을 목록 끝까지 읽지 못해 두 처방의 전체 성분·순서를 확정할 수 없음.",
+      "evidenceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000323",
+      "checkedAt": "2026-12-16T07:50:23.908Z",
+      "nextAction": "같은 국내 현행 본품의 1제·2제 전체 고시를 끝까지 읽을 수 있는 공식 원문 또는 판독 가능한 포장 라벨로 대조."
+    },
+    {
+      "id": "listed:c8976b34df71016afd926390",
+      "reason": "국내 공식 상세에서 정확한 상품과 130ml 본품은 확인했으나 전성분 본문을 읽을 수 없고, 공개 Q&A에도 전체 전성분 문의만 확인되어 처방 전체를 확정할 수 없음.",
+      "evidenceUrl": "https://wonderbath.com/product/detail.html?product_no=262",
+      "checkedAt": "2026-12-16T07:50:23.908Z",
+      "nextAction": "책임판매업자의 전체 전성분 고시 또는 동일 국내 130ml 본품의 판독 가능한 포장 후면 라벨 확보."
     }
   ],
   "records": [
@@ -40167,113 +40181,195 @@
       "reason": "국내 공식 상세의 ‘전성분’ 영역에 식물추출물 20개만 표시되며 세정제 처방에 필요한 세정·제형 성분이 보이지 않아 전체 전성분으로 확정할 수 없음.",
       "observedIngredientCount": 20,
       "nextAction": "책임판매업자 전체 전성분 정정 고시 또는 동일 국내 130ml 본품 포장 후면 라벨을 확보해 전체 순서를 대조."
+    },
+    {
+      "id": "listed:da64bc476a0ad07e82b59452",
+      "name": "울트라브이 이데베논 시그니처 앰플 8ml × 4개입",
+      "brand": "울트라브이",
+      "category": "serum",
+      "volume": "8ml × 4개입",
+      "sourceProductId": "1000000323",
+      "listingUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000323",
+      "sourceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000323",
+      "evidenceUrls": [
+        "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000323"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T07:50:23.908Z",
+      "status": "unverified_official_declaration_incomplete_two_part",
+      "reason": "국내 공식몰의 정확한 상품번호와 8ml × 4개입 본품 및 2제 전성분 고시 노출은 확인했으나, 공개 원문을 목록 끝까지 읽지 못해 두 처방의 전체 성분·순서를 확정할 수 없음.",
+      "nextAction": "같은 국내 현행 본품의 1제·2제 전체 고시를 끝까지 읽을 수 있는 공식 원문 또는 판독 가능한 포장 라벨로 대조.",
+      "publication": "not_submitted"
+    },
+    {
+      "id": "listed:ad2c21b50aca72b095d2b402",
+      "name": "울트라브이 리뉴덤 플러스 50ml",
+      "brand": "울트라브이",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "1000000043",
+      "listingUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+      "sourceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+      "evidenceUrls": [
+        "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T07:50:23.908Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "사이클로펜타실록세인",
+        "부틸렌글라이콜",
+        "다이메티콘",
+        "알부틴",
+        "사이클로헥사실록세인",
+        "에탄올",
+        "피이지/피피지-19/19다이메티콘",
+        "다이메티콘/비닐다이메티콘크로스폴리머",
+        "페녹시에탄올",
+        "다이포타슘글리시리제이트",
+        "메틸파라벤",
+        "베타인",
+        "병풀추출물",
+        "소듐메타바이설파이트",
+        "글리세릴아크릴레이트/아크릴릭애씨드코폴리머",
+        "향료",
+        "다이소듐이디티에이",
+        "프로필렌글라이콜",
+        "부테스-3",
+        "바이오사카라이드검-1",
+        "1,2-헥산다이올",
+        "카바카바잎/뿌리/줄기추출물",
+        "베타-글루칸",
+        "소듐벤조트라이아졸릴부틸페놀설포네이트",
+        "소듐하이알루로네이트",
+        "카프릴릴글라이콜",
+        "트리스(테트라메틸하이드록시피페리딘올)시트레이트",
+        "진흙버섯추출물",
+        "감초뿌리추출물",
+        "토코페롤",
+        "트라이부틸시트레이트",
+        "프로필파라벤",
+        "카퍼트라이펩타이드-1",
+        "피이지-40하이드로제네이티드캐스터오일",
+        "피피지-26-부테스-26",
+        "에틸헥실글리세린",
+        "하이드로제네이티드레시틴",
+        "소듐포스페이트",
+        "팔미토일테트라펩타이드-7",
+        "아세틸헥사펩타이드-8",
+        "팔미토일트라이펩타이드-1",
+        "에스에이치-올리고펩타이드-1(0.01ppm)"
+      ],
+      "ingredientCount": 44,
+      "version": "울트라브이 국내 공식몰 상품 1000000043의 현행 50ml 상세 전성분",
+      "status": "verified_source_pr_open_ci_pending",
+      "publication": "open_pr_1046",
+      "publicationPr": 1046,
+      "publicationHead": "b1465b4b0c3ae3f99b97f5ed9cbbdf28a355ee24",
+      "sourceNormalization": "공식몰 동일 상세의 제품명·상품번호·용량·국내 제조 정보와 전체 전성분을 직접 연결. 20ml 옵션에는 근거를 공유하지 않음.",
+      "formulaHash": 1726422764,
+      "validationRunIds": [
+        49746984597,
+        49746984579
+      ],
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false
+    },
+    {
+      "id": "listed:c8976b34df71016afd926390",
+      "name": "원더바스 멜라 3X 샷 토닝 앰플 130ml",
+      "brand": "원더바스",
+      "category": "serum",
+      "volume": "130ml",
+      "sourceProductId": "262",
+      "listingUrl": "https://wonderbath.com/product/detail.html?product_no=262",
+      "sourceUrl": "https://wonderbath.com/product/detail.html?product_no=262",
+      "evidenceUrls": [
+        "https://wonderbath.com/product/detail.html?product_no=262"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T07:50:23.908Z",
+      "status": "unverified_official_declaration_unreadable",
+      "reason": "국내 공식 상세에서 정확한 상품과 130ml 본품은 확인했으나 전성분 본문을 읽을 수 없고, 공개 Q&A에도 전체 전성분 문의만 확인되어 처방 전체를 확정할 수 없음.",
+      "nextAction": "책임판매업자의 전체 전성분 고시 또는 동일 국내 130ml 본품의 판독 가능한 포장 후면 라벨 확보.",
+      "publication": "not_submitted"
     }
   ],
   "counts": {
     "searchEligible": 8704,
     "verifiedInMain": 549,
     "pendingInMain": 8155,
-    "verifiedLedgerOnly": 6,
-    "countBasis": "검색 대상 8,704건 기준. PR #1041 병합으로 국내 공식 전체 전성분이 확인된 원더바스 검색 ID 2건을 main에 직접 연결해 verifiedInMain 547→549, pendingInMain 8,157→8,155, ledger-only 8→6으로 갱신. 검색 카탈로그 수는 변경하지 않음."
+    "verifiedLedgerOnly": 7,
+    "countBasis": "검색 대상 8,704건 기준. 울트라브이 리뉴덤 플러스 50ml 공식 국내 전체 전성분 44개를 확인해 ledger-only 6→7로 갱신했으며 PR #1046 검증·병합 전이므로 verifiedInMain 549와 pendingInMain 8,155는 유지."
   },
   "catalogCountCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
   "lastBatch": {
-    "checkedAt": "2026-12-16T07:07:10.731Z",
+    "checkedAt": "2026-12-16T07:50:23.908Z",
     "catalogCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
     "lookupIds": [
-      "listed:26bbc76190c4d1528ae121e2",
-      "listed:b97a2ec28e1a415d28584628",
-      "listed:c3a2c4442d4e2e384a35f6ee"
-    ],
-    "newlyVerifiedSourceIds": [
-      "listed:26bbc76190c4d1528ae121e2",
-      "listed:b97a2ec28e1a415d28584628"
-    ],
-    "correctedPreviouslyReviewedSourceIds": [],
-    "newHolds": [
-      "listed:c3a2c4442d4e2e384a35f6ee"
-    ],
-    "existingHoldsRechecked": [],
-    "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [
-      "listed:26bbc76190c4d1528ae121e2",
-      "listed:b97a2ec28e1a415d28584628"
-    ],
-    "counts": {
-      "newlyVerifiedSources": 2,
-      "correctedPreviouslyReviewedSources": 0,
-      "newHolds": 1,
-      "existingHoldsRechecked": 0,
-      "reused": 0,
-      "newlyMerged": 2,
-      "pendingInMain": 8155
-    },
-    "nextLookupIds": [
       "listed:da64bc476a0ad07e82b59452",
       "listed:ad2c21b50aca72b095d2b402",
       "listed:c8976b34df71016afd926390"
     ],
-    "mergeStatus": "pr_1041_merged",
+    "newlyVerifiedSourceIds": [
+      "listed:ad2c21b50aca72b095d2b402"
+    ],
+    "correctedPreviouslyReviewedSourceIds": [],
+    "newHolds": [
+      "listed:da64bc476a0ad07e82b59452",
+      "listed:c8976b34df71016afd926390"
+    ],
+    "existingHoldsRechecked": [],
+    "reusedExistingVerifiedEvidence": [],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 1,
+      "correctedPreviouslyReviewedSources": 0,
+      "newHolds": 2,
+      "existingHoldsRechecked": 0,
+      "reused": 0,
+      "newlyMerged": 0,
+      "pendingInMain": 8155
+    },
+    "nextLookupIds": [
+      "listed:b9f68f379d8550482981c4e9",
+      "listed:a8e6c686d2dd89a3a7a5b633",
+      "listed:778da384722af05546b631d1"
+    ],
+    "mergeStatus": "pr_1046_open_ci_pending",
     "validation": {
-      "pr": 1041,
-      "head": "6ff5c82a490614054f1cadf87a7704202db5324a",
+      "pr": 1046,
+      "head": "b1465b4b0c3ae3f99b97f5ed9cbbdf28a355ee24",
       "formulaRows": [
         {
-          "id": "listed:26bbc76190c4d1528ae121e2",
-          "ingredientCount": 52,
-          "hash": 1145874142
-        },
-        {
-          "id": "listed:b97a2ec28e1a415d28584628",
-          "ingredientCount": 57,
-          "hash": 3046594703
+          "id": "listed:ad2c21b50aca72b095d2b402",
+          "ingredientCount": 44,
+          "hash": 1726422764
         }
       ],
-      "hold": {
-        "id": "listed:c3a2c4442d4e2e384a35f6ee",
-        "observedIngredientCount": 20,
-        "result": "full_formula_unconfirmed"
-      },
-      "previousFailedRuns": {
-        "productAndAppRegression": 49728495427,
-        "formulaPublicationReplayReadOnly": 49728495467,
-        "affectedLookupIdsBeforeAndAfter": [
-          "listed:26bbc76190c4d1528ae121e2",
-          "listed:b97a2ec28e1a415d28584628"
-        ],
-        "cause": "기존 wonderbathUltraVDomesticLookup.test.js가 새로 검수 연결된 두 정확 ID에도 readOfficialFormula=null을 계속 기대함.",
-        "resolution": "두 검수 ID만 공식 전성분 연결을 기대하고 클렌저·울트라브이·기타 미검수 ID는 null 기대를 유지하도록 회귀 테스트 수정.",
-        "correctedHead": "6ff5c82a490614054f1cadf87a7704202db5324a",
-        "freshRuns": {
-          "productAndAppRegression": 49737267021,
-          "formulaPublicationReplayReadOnly": 49737267032,
-          "status": "in_progress"
+      "holds": [
+        {
+          "id": "listed:da64bc476a0ad07e82b59452",
+          "result": "official_two_part_declaration_not_fully_readable"
+        },
+        {
+          "id": "listed:c8976b34df71016afd926390",
+          "result": "official_full_formula_body_unreadable"
         }
-      },
-      "mergeCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
-      "freshRuns": {
+      ],
+      "workflowRuns": {
         "productAndAppRegression": {
-          "id": 49737267021,
-          "status": "completed",
-          "conclusion": "success"
+          "id": 49746984597,
+          "status": "in_progress",
+          "conclusion": null
         },
         "formulaPublicationReplayReadOnly": {
-          "id": 49737267032,
-          "status": "completed",
-          "conclusion": "success"
-        }
-      },
-      "mainWriteGuard": {
-        "checkedAt": "2026-12-16T07:07:10.731Z",
-        "statuses": [
-          "in_progress",
-          "queued",
-          "waiting",
-          "requested",
-          "pending"
-        ],
-        "activeSixHourCatalogPublicationRuns": [],
-        "result": "clear"
+          "id": 49746984579,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        "otherRequiredRuns": "completed_success"
       }
     },
     "productionDeploymentRequested": false
@@ -46956,7 +47052,15 @@
       "status": "corrected_pending_replay_and_full_ci"
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "pr": 1046,
+    "head": "b1465b4b0c3ae3f99b97f5ed9cbbdf28a355ee24",
+    "lookupIds": [
+      "listed:ad2c21b50aca72b095d2b402"
+    ],
+    "status": "ci_pending",
+    "checkedAt": "2026-12-16T07:50:23.908Z"
+  },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -50091,12 +50195,21 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [],
+  "openFormulaPublications": [
+    {
+      "pr": 1046,
+      "head": "b1465b4b0c3ae3f99b97f5ed9cbbdf28a355ee24",
+      "lookupIds": [
+        "listed:ad2c21b50aca72b095d2b402"
+      ],
+      "status": "ci_pending"
+    }
+  ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:da64bc476a0ad07e82b59452",
-      "listed:ad2c21b50aca72b095d2b402",
-      "listed:c8976b34df71016afd926390"
+      "listed:b9f68f379d8550482981c4e9",
+      "listed:a8e6c686d2dd89a3a7a5b633",
+      "listed:778da384722af05546b631d1"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
@@ -50104,9 +50217,9 @@
       "listed:9f1c45cbbe49ffcb62284284"
     ],
     "sourceFindings": [
-      "원더바스 어성초 클레이 팩 클렌저 130ml은 공식 전성분 칸이 추출물 20개만 공개해 전체 처방 정정 고시 또는 동일 국내 라벨 필요.",
-      "다음 신규 검색 대기는 울트라브이 2종과 원더바스 멜라 3X 샷 토닝 앰플 130ml.",
-      "PR #1041은 최초 실패한 기존 null 기대 테스트를 수정했고, 최신 head 전체 앱 회귀 49737267021 및 읽기 전용 게시 재현 49737267032 성공, 5상태 게시 가드 통과 후 merge commit 19c00a30으로 병합됨."
+      "울트라브이 리뉴덤 플러스 50ml은 공식 국내 상품 1000000043의 전체 전성분 44개를 확인해 PR #1046에서 검증 중.",
+      "울트라브이 이데베논 시그니처 앰플 8ml × 4개입은 2제 고시를 끝까지 판독하지 못해 보류.",
+      "원더바스 멜라 3X 샷 토닝 앰플 130ml은 공식 상세에서 전성분 본문을 읽지 못해 보류."
     ]
   }
 }
