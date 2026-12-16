@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T10:17:13.939Z",
+  "updatedAt": "2026-12-16T10:40:36.611Z",
   "baseCommit": "55e27955dc19943989b531512033e092d87cc9f0",
   "queue": [
     {
@@ -74922,10 +74922,12 @@
           "checkedAt": "2026-12-16T10:17:13.939Z",
           "discontinuedStatus": "not_indicated",
           "stockStatus": "sold_out_visible_but_not_discontinued",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_main_awaiting_production",
           "pr": 1050,
           "prHead": "db13b1644165847fd850f97ac3623ea9b9d7ca2d",
-          "observation": "공식 크림 목록·개별 상세에서 80ml 본품과 별도 20ml 증정을 확인. 증정품은 신규 제품으로 집계하지 않음."
+          "observation": "공식 크림 목록·개별 상세에서 80ml 본품과 별도 20ml 증정을 확인. 증정품은 신규 제품으로 집계하지 않음.",
+          "mergeCommit": "9583fda035c27280b38e8744c9b6780fe4a7167b",
+          "mergedAt": "2026-12-16T10:40:36.611Z"
         },
         {
           "id": "listed:ab4bc0f91242bec46f70e630",
@@ -74943,10 +74945,12 @@
           "checkedAt": "2026-12-16T10:17:13.939Z",
           "discontinuedStatus": "not_indicated",
           "stockStatus": "sold_out_visible_but_not_discontinued",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_main_awaiting_production",
           "pr": 1050,
           "prHead": "db13b1644165847fd850f97ac3623ea9b9d7ca2d",
-          "observation": "공식몰이 워시오프 필링 제품을 토너 유형 목록에 직접 분류하고 30ml 본품 상세를 제공하므로 공식 분류를 적용."
+          "observation": "공식몰이 워시오프 필링 제품을 토너 유형 목록에 직접 분류하고 30ml 본품 상세를 제공하므로 공식 분류를 적용.",
+          "mergeCommit": "9583fda035c27280b38e8744c9b6780fe4a7167b",
+          "mergedAt": "2026-12-16T10:40:36.611Z"
         },
         {
           "id": "listed:ca5b02576eb692158cf96d56",
@@ -74964,18 +74968,20 @@
           "checkedAt": "2026-12-16T10:17:13.939Z",
           "discontinuedStatus": "not_indicated",
           "stockStatus": "sold_out_visible_but_not_discontinued",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_main_awaiting_production",
           "pr": 1050,
           "prHead": "db13b1644165847fd850f97ac3623ea9b9d7ca2d",
-          "observation": "공식 토너 목록·개별 상세에서 300ml 본품 확인. 동봉 화장솜 60매는 신규 화장품으로 집계하지 않음."
+          "observation": "공식 토너 목록·개별 상세에서 300ml 본품 확인. 동봉 화장솜 60매는 신규 화장품으로 집계하지 않음.",
+          "mergeCommit": "9583fda035c27280b38e8744c9b6780fe4a7167b",
+          "mergedAt": "2026-12-16T10:40:36.611Z"
         }
       ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-16T07:45:00.000Z",
+    "checkedAt": "2026-12-16T10:40:36.611Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-16T07:45:00.000Z",
+      "checkedAt": "2026-12-16T10:40:36.611Z",
       "reason": "current_1615_slot_already_used_and_minimum_six_hour_interval",
       "aliasCommit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
       "deploymentId": "dpl_9RAhKpNk9mrjbvT7AMP79eZzawyR",
@@ -74983,9 +74989,9 @@
       "readyState": "READY",
       "latestRequestAt": "2026-12-16T07:23:48.246Z",
       "nextProductionEligibleAt": "2026-12-16T13:23:48.246Z",
-      "latestMain": "19c00a30e40baf8612b6edccca4a06516c525d1d",
+      "latestMain": "9583fda035c27280b38e8744c9b6780fe4a7167b",
       "requestCreated": false,
-      "productionSearchVerifiedThisRun": 1,
+      "productionSearchVerifiedThisRun": 0,
       "productionFormulaVerifiedThisRun": 1,
       "catalogDisplayedCount": 8754
     },
@@ -75168,7 +75174,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "f4746d8eba84b22b206022e60048941ce58bd78d",
+    "latestUnpublishedMain": "9583fda035c27280b38e8744c9b6780fe4a7167b",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -76334,7 +76340,11 @@
       "listed:ca5b02576eb692158cf96d56"
     ],
     "newCandidateProductLines": 3,
-    "mainSearchRegistered": [],
+    "mainSearchRegistered": [
+      "listed:3e939419099ca5435bc38420",
+      "listed:ab4bc0f91242bec46f70e630",
+      "listed:ca5b02576eb692158cf96d56"
+    ],
     "productionSearchVerified": [],
     "nextBrandKey": "유랑",
     "blockedSources": [],
@@ -76350,12 +76360,12 @@
       "pendingPublication": 225,
       "percent": 70.3
     },
-    "latestObservedMain": "55e27955dc19943989b531512033e092d87cc9f0",
+    "latestObservedMain": "9583fda035c27280b38e8744c9b6780fe4a7167b",
     "searchPrs": [
       {
         "pr": 1050,
         "head": "db13b1644165847fd850f97ac3623ea9b9d7ca2d",
-        "status": "open_ci_in_progress",
+        "status": "merged_main_awaiting_production",
         "lookupIds": [
           "listed:3e939419099ca5435bc38420",
           "listed:ab4bc0f91242bec46f70e630",
@@ -76366,11 +76376,12 @@
           49773050013,
           49773050029,
           49773050126
-        ]
+        ],
+        "mergeCommit": "9583fda035c27280b38e8744c9b6780fe4a7167b"
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-16T10:17:13.939Z",
+      "checkedAt": "2026-12-16T10:40:36.611Z",
       "reason": "current_1615_slot_already_used_and_minimum_six_hour_interval",
       "aliasCommit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
       "deploymentId": "dpl_9RAhKpNk9mrjbvT7AMP79eZzawyR",
@@ -76378,7 +76389,7 @@
       "readyState": "READY",
       "latestRequestAt": "2026-12-16T07:23:48.246Z",
       "nextProductionEligibleAt": "2026-12-16T13:23:48.246Z",
-      "latestMain": "55e27955dc19943989b531512033e092d87cc9f0",
+      "latestMain": "9583fda035c27280b38e8744c9b6780fe4a7167b",
       "requestCreated": false,
       "productionSearchVerifiedThisRun": 0
     },
