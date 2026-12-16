@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:47:29.328Z",
+  "updatedAt": "2026-12-16T20:42:21.293Z",
   "baseCommit": "aa783b47a15b953cf8b234eff9930bc82d186e3f",
   "queue": [
     {
@@ -75644,6 +75644,20 @@
     "productionLedgerRowsMarked": 114,
     "productionDeploymentId": "dpl_2MNPkqBcTMtU9aWknokS7AYZykid",
     "latestProductionRequest": {
+      "requestedAt": "2026-12-16T20:42:19.000Z",
+      "createdAt": "2026-12-16T20:42:21.293Z",
+      "sha": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+      "slotStartedAt": "2026-12-16T19:15:00.000Z",
+      "deploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
+      "alias": "dearsince.vercel.app",
+      "target": "production",
+      "status": "deployment_created_building",
+      "deploymentCreated": true,
+      "nextEligibleAt": "2026-12-17T02:42:21.293Z",
+      "mainWorkflowRunId": 49886931194,
+      "productionSearchVerifiedThisRun": 0
+    },
+    "previousProductionRequest": {
       "requestedAt": "2026-12-16T13:46:45.312Z",
       "createdAt": "2026-12-16T13:46:45.312Z",
       "checkedAt": "2026-12-16T13:52:41.024Z",
@@ -75658,23 +75672,7 @@
       "mainWorkflowRunId": 49804800560,
       "productionSearchVerifiedThisRun": 8
     },
-    "previousProductionRequest": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "requestedAt": "2026-12-16T07:23:48.246Z",
-      "createdAt": "2026-12-16T07:23:48.246Z",
-      "checkedAt": "2026-12-16T07:45:00.000Z",
-      "sha": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
-      "deploymentId": "dpl_9RAhKpNk9mrjbvT7AMP79eZzawyR",
-      "slotStartedAt": "2026-12-16T07:15:00.000Z",
-      "target": "production",
-      "deploymentCreated": true,
-      "alias": "dearsince.vercel.app",
-      "nextEligibleAt": "2026-12-16T13:23:48.246Z",
-      "productionSearchVerifiedThisRun": 1,
-      "productionFormulaVerifiedThisRun": 1,
-      "observation": "이 요청은 회차 시작 전 이미 생성되어 현재 16:15 KST 구간을 사용함. 이 회차에서는 새 요청하지 않음."
-    },
-    "nextProductionEligibleAt": "2026-12-16T19:46:45.312Z",
+    "nextProductionEligibleAt": "2026-12-17T02:42:21.293Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_2MNPkqBcTMtU9aWknokS7AYZykid",
     "aliasCommit": "4178292a8aac26a2bfce4898178dff757a727e2e",
