@@ -1,0 +1,19 @@
+name: Bioderma December 6 independent evidence review
+on:
+  pull_request:
+    paths:
+      - 'scripts/qualification/bioderma0050Evidence.test.mjs'
+      - 'scripts/qualification/evidence-batches/20261206-0050-bioderma-cleanser-moisturizer.json'
+      - '.github/workflows/bioderma-0050-evidence-review.yml'
+      - 'src/data/**'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/qualification/bioderma0050Evidence.test.mjs
