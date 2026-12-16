@@ -22,5 +22,5 @@ test("preserves the domestic ULOS skin lotion search identity", () => {
   expect(searchRoutineProducts(product.name, 12, false, ["cleanser"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates("moisturizer", 10).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toMatchObject({ sourceUrl: product.listingUrl, volume: "200ml" });
 });
