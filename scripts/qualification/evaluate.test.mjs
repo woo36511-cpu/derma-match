@@ -1265,3 +1265,37 @@ test('Arencia and Goodal three serial evidence rows: actual reconciliation, idem
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('ARENCIA_GOODAL_SERIAL '+JSON.stringify({total:after.length,report,approvalEffect:'none'}));
 });
+
+
+test('Graymelin 420 three variants: independent evidence does not bypass cleanser review',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const ids=["listed:c1e54cca762389abef5fe1e7","listed:894049aca7f92501fffa9e10","listed:cd405caeca03cffbd67fe2ce"], name="graymelin-420-500ml-20261216-0950.json";
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,rows]=await Promise.all([
+ ...['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence'].map(data),read('./evidence-batches/'+name)]);
+ assert.deepEqual(Object.keys(rows).sort(),ids.slice().sort());
+ for(const id of ids){
+  assert.ok(!actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+  assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+  assert.deepEqual(Object.keys(rows[id].facts),['role','precautions']);
+  assert.ok(Object.values(rows[id].facts).every(x=>x.sourceUrl===formulas[id].sourceUrl&&x.verification==='reviewed'));
+  for(const dir of ['evidence-batches','supplemental-observations'])for(const fn of (await readdir(new URL('./'+dir+'/',import.meta.url))).filter(n=>n.endsWith('.json')&&n!==name))assert.ok(!JSON.stringify(await read('./'+dir+'/'+fn)).includes(id),'duplicate '+id+' in '+fn);
+ }
+ const listings=qualificationListings(base,expansion,retail,sources),scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,evidenceById:actual,alternateEvidenceById,scopeCheck};
+ const snap=structuredClone({formulas,approvals,actual,alternateEvidenceById,rows}),before=evaluateBatch(args),batches=[{name,rows}];
+ const m=reconcileBatches({main:actual,batches,formulas,listings});
+ assert.deepEqual(m.added.slice().sort(),ids.slice().sort());assert.deepEqual(m.updated,[]);assert.deepEqual(m.blocked,[]);
+ for(const [id,v] of Object.entries(actual))assert.deepEqual(m.evidence[id],v);
+ const repeat=reconcileBatches({main:m.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.evidence,m.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:m.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);return{id,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps};});
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snap);
+ console.log('GRAYMELIN_420_INDEPENDENT '+JSON.stringify({report,total:after.length,approvalEffect:'none'}));
+});
