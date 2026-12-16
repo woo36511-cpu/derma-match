@@ -51,10 +51,19 @@ test("holds the new Tone Balancing Cleanser when the official page omits its ful
   expect(readOfficialFormula(null, item)).toBeNull();
 });
 
-test("does not reuse the legacy Derx cleanser declaration for the current Hydrate Cleanser product 735", () => {
+test("publishes the exact current Hydrate Cleanser 735 formula without reusing a legacy declaration", () => {
   const item = getRoutineLookupProduct(hydrateId);
   expect(item).toMatchObject({ id: hydrateId, brand: "오가나셀", category: "cleanser", volume: "120ml", sourceProductId: "735", listingOnly: true });
   expect(searchRoutineProducts(item.name, 12, false, ["cleanser"]).matches).toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  expect(getRankedProductCandidates("cleanser", 10).map(candidate => candidate.id)).not.toContain(hydrateId);
+  const formula = readOfficialFormula(null, item);
+  expect(formula).toBe(verifiedFormulas[hydrateId]);
+  expect(formula).toMatchObject({ name: item.name, category: "cleanser", volume: "120ml", sourceUrl: item.listingUrl });
+  expect(formula.ingredients).toHaveLength(54);
+  let hash = 2166136261;
+  const serialized = JSON.stringify(formula.ingredients);
+  for (let i = 0; i < serialized.length; i += 1) hash = Math.imul(hash ^ serialized.charCodeAt(i), 16777619) >>> 0;
+  expect(hash).toBe(448608548);
+  expect(readOfficialFormula(null, { ...item, volume: "1ml" })).toBeNull();
 });
