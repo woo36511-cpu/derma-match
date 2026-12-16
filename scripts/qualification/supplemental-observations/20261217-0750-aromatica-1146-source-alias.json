@@ -1,0 +1,65 @@
+{
+  "baseSha": "6bd98e6f7b7cd90551b0ef01dd6d5cf9e0b72c1d",
+  "checkedAt": "2026-12-17",
+  "scope": "독립 보조 관찰. 기존 검수 URL과 실제 접근 URL이 달라 canonical evidence 계약에 임의 승격하지 않음. 전성분 및 승인 변경 없음.",
+  "dedup": {
+    "mainEvidenceBlob": "caea5ce66526649618dcaf6454bad2fb95484c80",
+    "formulaBlob": "18953e4e820c9f2ca4427bc7bde6bc5b3f7470c7",
+    "alternateBlob": "e3100eb173cc47d4d14a6c64935d0da5ea9ed313",
+    "checkedPriorPRs": [
+      635,
+      868,
+      945,
+      921,
+      1051
+    ],
+    "limitation": "main 파일명과 관련 PR 검색 및 현재 ID 원장 대조; 과거 미통합 브랜치 전체 내용 전수 검사는 미완료."
+  },
+  "records": [
+    {
+      "lookupId": "lookup:aromatica:1146",
+      "formulaHash": "fc5689d686916cfdddbabff67e397238dbbb1459b078ed55d965e58db60d1f72",
+      "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스",
+      "volume": "100ml",
+      "category": "serum",
+      "canonicalUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=1146",
+      "checkedAt": "2026-12-17",
+      "status": "supplement_only_pending",
+      "observations": [
+        {
+          "kind": "manufacturer_domestic_guide",
+          "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+          "summary": "기존 원장 evidenceUrl 직접 접근. 국내 100ml, 제조·책임판매 아로마티카, 기존 6개 표시 성분 순서 및 로즈마리잎추출물 17,000ppm 표기 일치. 기존 전성분 원장은 변경하지 않음. 제조사 사용 가이드는 세안 후 손바닥 또는 화장솜으로 피부결에 흡수시키며 얼굴을 눌러 마무리하고, 스킨팩·미스트 사용도 별도 안내.",
+          "access": "direct public domestic product page"
+        },
+        {
+          "kind": "manufacturer_descriptive_claim",
+          "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+          "quote": "산뜻한 보습을 선사합니다.",
+          "summary": "제조사 워터 에센스 설명 및 산뜻한 보습 역할. 끈적임·흡수·제형은 제조사 설명이며 독립 실측이나 저자극 보장이 아님."
+        },
+        {
+          "kind": "official_precaution_and_functional_label",
+          "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+          "quote": "패치 테스트 후 사용할 것",
+          "summary": "제조사 사용 전 윗팔 안쪽 패치 테스트 명시, 상처 부위 사용 자제 및 이상 반응 상담. 기능성 해당 없음 표기(정부 독립 검증 아님). 모든 피부 표기는 특정 피부 적합으로 승격하지 않음."
+        },
+        {
+          "kind": "manufacturer_trial_summary",
+          "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?cate_no=943&display_group=1&product_no=1146",
+          "summary": "P&K 피부임상연구센터 2021-11-26~2021-12-31 피부결 거칠기 및 윤기 시험 홍보. 현행 처방 동일성·표본·방법·수치 및 원보고서 미확인; 보습/내약성 시험으로 해석 금지."
+        }
+      ],
+      "remaining": [
+        "canonicalUrl 단독 접근 실패; 기존 evidenceUrl과 실제 접근 주소 일치하나 fieldEvidenceTiers.js는 sourceUrl 문자열 동일성 요구. #921과 #958의 검증된 대체 출처 계약 검토 대상으로 인계.",
+        "패치 테스트 명시, 스킨팩/미스트 복수 사용형식 및 개별 안전 검토. 기존 evaluator 통과 미확인. 수분감·내약성 실측 미확인."
+      ],
+      "inquiryPending": {
+        "contact": "1600-3689",
+        "requested": "현행 국내 100ml의 공식 상세 URL 연결 및 사용 형식, 시험 시점 처방 동일성 및 조건",
+        "sent": false
+      },
+      "approvalEffect": "none"
+    }
+  ]
+}
