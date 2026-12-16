@@ -27,6 +27,18 @@ test.each([
     "serum",
     "1000000323",
     "8ml × 4개입"
+  ],
+  [
+    "listed:ad2c21b50aca72b095d2b402",
+    "moisturizer",
+    "1000000043",
+    "50ml"
+  ],
+  [
+    "listed:c8976b34df71016afd926390",
+    "serum",
+    "262",
+    "130ml"
   ]
 ])("preserves search and routine identity for %s", (id, category, sourceProductId, volume) => {
   const product = getRoutineLookupProduct(id);
