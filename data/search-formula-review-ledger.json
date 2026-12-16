@@ -1,14 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:42:40.000Z",
-  "catalogCommit": "d138f358a4c0377169adf9d8a3856a7428ac5103",
+  "updatedAt": "2026-12-16T22:43:27.000Z",
+  "catalogCommit": "7cde35ade2d653799c16a5987668edf3be944143",
   "previousVerifiedFormulaRecords": 494,
-  "lastCheckedLookupId": "listed:cd6016a0a638abe866a6ee83",
+  "lastCheckedLookupId": "listed:77ea9bfb9f41f9efec8b17a0",
   "nextLookupIds": [
-    "listed:4786623f0968a0d995df7522",
-    "listed:ba01cc6ad777c01d6348e4fd",
-    "listed:08c28606d24e7eff12c4becc",
-    "listed:77ea9bfb9f41f9efec8b17a0"
+    "listed:e03084c1667ab31b2b32d5b6",
+    "listed:6f51763e793703577259a336",
+    "listed:d21eb8d8b6b46cc9deaffa0c"
   ],
   "deferredLookupIds": [
     {
@@ -1538,6 +1537,37 @@
         "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=273018000004"
       ],
       "checkedAt": "2026-12-16T21:42:40.000Z"
+    },
+    {
+      "id": "listed:4786623f0968a0d995df7522",
+      "reason": "공식 수입사 200ml 고시가 검색 색인에 있으나 원문 재열람과 현재 올리브영 SKU의 국내 처방 일치 확인이 완료되지 않음.",
+      "nextAction": "현행 200ml 본품 뒷면 또는 케이엔유의 현재 200ml 고시로 검색 상품을 연결.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000002323",
+        "https://www.uriage.co.kr/m/p_view.php?bod_id=59&page=2&page_num=&pcat_id=&pn_table=w23"
+      ],
+      "checkedAt": "2026-12-16T22:43:27.000Z"
+    },
+    {
+      "id": "listed:ba01cc6ad777c01d6348e4fd",
+      "reason": "국내 판매 고시에 구·신 전성분이 함께 표시됨. 신처방은 글리세린을 포함하고 구처방에 보이는 페녹시에탄올·소듐메타바이설파이트가 빠짐. 올리브영 동일 판매번호에서 실제 발송 버전은 미확인.",
+      "nextAction": "국내 올리브영 A000000218399의 현행 라벨 또는 케이엔유의 리뉴얼 전환 적용일·SKU 자료로 확인.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000218399",
+        "https://m.gsshop.com/prd/prd.gs?bnclick=prd-ttab_prdTtabV_apiBytedance-relatedEx&dseq=0&iid=J2PJiz1UZAOsH&ispre=Y&mseq=404757&prdid=95589119&rank=5&svcid=pc"
+      ],
+      "checkedAt": "2026-12-16T22:43:27.000Z"
+    },
+    {
+      "id": "listed:08c28606d24e7eff12c4becc",
+      "reason": "케이엔유 국내 40ml 고시 자료와 다른 국내 고시의 표기 및 배열이 다름. 다른 고시에서 온천수 300,000ppm이 첫 항목으로 표시됨. 등록 판매번호의 현행 원문 접근이 되지 않아 처방 특정 보류.",
+      "nextAction": "동일 국내 A000000152580의 판독 가능한 포장 후면 또는 케이엔유의 최신 고시를 대조.",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152580",
+        "https://www.uriage.co.kr/m/p_view.php?bod_id=92&page=1&pn_table=w23",
+        "https://m.ssg.com/item/itemView.ssg?itemId=1000023054516"
+      ],
+      "checkedAt": "2026-12-16T22:43:27.000Z"
     }
   ],
   "records": [
@@ -41607,12 +41637,12 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1074,
-      "publicationHead": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+      "publicationHead": "0cf5359c5b83b812f57d0016e0d15624b093da90",
       "formulaHash": 1415490272,
       "sourceNormalization": "국내 공식 상세에서 정확한 상품번호·제품명·150ml 용량과 전체 전성분 38개 순서를 직접 연결함.",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
-      "previousPublicationHead": "b9c91378d8149db55c8e1eb000c068cae91c2d55"
+      "previousPublicationHead": "159d6558792c8ce4e2d9845f2b772c86678820a0"
     },
     {
       "id": "listed:7665f0a43ad06779f3766393",
@@ -41669,12 +41699,12 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1074,
-      "publicationHead": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+      "publicationHead": "0cf5359c5b83b812f57d0016e0d15624b093da90",
       "formulaHash": 1518745143,
       "sourceNormalization": "국내 공식 상세에서 정확한 상품번호·제품명·70ml 용량과 전체 전성분 34개 순서를 직접 연결함.",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
-      "previousPublicationHead": "b9c91378d8149db55c8e1eb000c068cae91c2d55"
+      "previousPublicationHead": "159d6558792c8ce4e2d9845f2b772c86678820a0"
     },
     {
       "id": "listed:d8b96fd443a2fc8c2973e110",
@@ -41837,9 +41867,10 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1078,
-      "publicationHead": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+      "publicationHead": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
       "userRecordsModified": false,
-      "recommendationEligibilityModified": false
+      "recommendationEligibilityModified": false,
+      "previousPublicationHead": "da1fab6c9fc216f122a0b6ece79e40e640aa276f"
     },
     {
       "id": "listed:cd6016a0a638abe866a6ee83",
@@ -41897,75 +41928,169 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1078,
-      "publicationHead": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+      "publicationHead": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "previousPublicationHead": "da1fab6c9fc216f122a0b6ece79e40e640aa276f"
+    },
+    {
+      "id": "listed:4786623f0968a0d995df7522",
+      "name": "유리아쥬 제모스 신데뜨 200ml",
+      "brand": "유리아쥬",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceProductId": "A000000002323",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000002323",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000002323",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000002323",
+        "https://www.uriage.co.kr/m/p_view.php?bod_id=59&page=2&page_num=&pcat_id=&pn_table=w23"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T22:43:27.000Z",
+      "status": "unverified_current_domestic_formula_link",
+      "publication": "not_submitted",
+      "reason": "공식 수입사 200ml 고시가 검색 색인에 있으나 원문 재열람과 현재 올리브영 SKU의 국내 처방 일치 확인이 완료되지 않음.",
+      "nextAction": "현행 200ml 본품 뒷면 또는 케이엔유의 현재 200ml 고시로 검색 상품을 연결."
+    },
+    {
+      "id": "listed:ba01cc6ad777c01d6348e4fd",
+      "name": "유리아쥬 이제악 클렌징 젤 500ml",
+      "brand": "유리아쥬",
+      "category": "cleanser",
+      "volume": "500ml",
+      "sourceProductId": "A000000218399",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000218399",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000218399",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000218399",
+        "https://m.gsshop.com/prd/prd.gs?bnclick=prd-ttab_prdTtabV_apiBytedance-relatedEx&dseq=0&iid=J2PJiz1UZAOsH&ispre=Y&mseq=404757&prdid=95589119&rank=5&svcid=pc"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T22:43:27.000Z",
+      "status": "unverified_domestic_formula_version_conflict",
+      "publication": "not_submitted",
+      "reason": "국내 판매 고시에 구·신 전성분이 함께 표시됨. 신처방은 글리세린을 포함하고 구처방에 보이는 페녹시에탄올·소듐메타바이설파이트가 빠짐. 올리브영 동일 판매번호에서 실제 발송 버전은 미확인.",
+      "nextAction": "국내 올리브영 A000000218399의 현행 라벨 또는 케이엔유의 리뉴얼 전환 적용일·SKU 자료로 확인."
+    },
+    {
+      "id": "listed:08c28606d24e7eff12c4becc",
+      "name": "유리아쥬 배리어덤 시카 크림 40ml",
+      "brand": "유리아쥬",
+      "category": "moisturizer",
+      "volume": "40ml",
+      "sourceProductId": "A000000152580",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152580",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152580",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000152580",
+        "https://www.uriage.co.kr/m/p_view.php?bod_id=92&page=1&pn_table=w23",
+        "https://m.ssg.com/item/itemView.ssg?itemId=1000023054516"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T22:43:27.000Z",
+      "status": "unverified_domestic_formula_version_conflict",
+      "publication": "not_submitted",
+      "reason": "케이엔유 국내 40ml 고시 자료와 다른 국내 고시의 표기 및 배열이 다름. 다른 고시에서 온천수 300,000ppm이 첫 항목으로 표시됨. 등록 판매번호의 현행 원문 접근이 되지 않아 처방 특정 보류.",
+      "nextAction": "동일 국내 A000000152580의 판독 가능한 포장 후면 또는 케이엔유의 최신 고시를 대조."
+    },
+    {
+      "id": "listed:77ea9bfb9f41f9efec8b17a0",
+      "name": "유리피부 그란떼 데일리 약산성 클렌징 폼 160ml",
+      "brand": "유리피부",
+      "category": "cleanser",
+      "volume": "160ml",
+      "sourceProductId": "67",
+      "listingUrl": "https://www.yuripibu.com/product/detail.html?product_no=67",
+      "sourceUrl": "https://www.yuripibu.com/product/detail.html?product_no=67",
+      "evidenceUrls": [
+        "https://www.yuripibu.com/product/detail.html?product_no=67",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000040338971&salestrNo=6005&siteNo=6004"
+      ],
+      "market": "KR",
+      "manufacturer": "늘고유코스메틱",
+      "responsibleDistributor": "(주)이지티코리아",
+      "checkedAt": "2026-12-16T22:43:27.000Z",
+      "version": "유리피부 국내 공식 상품 67 160ml",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "포타슘코코일글리시네이트",
+        "1,2-헥산다이올",
+        "데실글루코사이드",
+        "녹차수",
+        "라벤더꽃수",
+        "락토코쿠스발효물",
+        "바다포도추출물",
+        "병풀추출물",
+        "약모밀추출물",
+        "락토바실러스발효여과물",
+        "쇠비름추출물",
+        "에틸헥실글리세린",
+        "카프릴릴글라이콜",
+        "시트릭애씨드",
+        "다이소듐이디티에이"
+      ],
+      "ingredientCount": 17,
+      "status": "verified_pr_open_ci_pending",
+      "publication": "pr_open_ci_pending",
+      "publicationPr": 1081,
+      "publicationHead": "270c1ee4965b406eafb03abddc246215aad67dc3",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     }
   ],
   "counts": {
-    "searchEligible": 8721,
+    "searchEligible": 8722,
     "verifiedInMain": 565,
-    "pendingInMain": 8156,
-    "verifiedLedgerOnly": 7,
-    "countBasis": "직전 원장 집계에 #1065 신규 검색 3건을 순증 반영. #1074와 #1078은 CI 중이므로 main 전성분 연결 수는 유지. 오아조 공식 전체 고시 2건은 원장 검수 완료 수에만 반영."
+    "pendingInMain": 8157,
+    "verifiedLedgerOnly": 8,
+    "countBasis": "#1076 신규 검색 1건을 직전 원장 집계에 순증 반영. 새 국내 전성분 근거 1건은 PR 검증 중으로 원장 수에만 반영."
   },
-  "catalogCountCommit": "d138f358a4c0377169adf9d8a3856a7428ac5103",
+  "catalogCountCommit": "7cde35ade2d653799c16a5987668edf3be944143",
   "lastBatch": {
-    "checkedAt": "2026-12-16T21:42:40.000Z",
-    "catalogCommit": "d138f358a4c0377169adf9d8a3856a7428ac5103",
+    "checkedAt": "2026-12-16T22:43:27.000Z",
+    "catalogCommit": "7cde35ade2d653799c16a5987668edf3be944143",
     "lookupIds": [
-      "listed:4d8abf07bd8cd51ee38bbc18",
-      "listed:49f3863ebefe7c3209f79599",
-      "listed:ea2c80513ba7be45f3316853",
-      "listed:cd6016a0a638abe866a6ee83"
-    ],
-    "newlyVerifiedSourceIds": [
-      "listed:ea2c80513ba7be45f3316853",
-      "listed:cd6016a0a638abe866a6ee83"
-    ],
-    "newHolds": [
-      "listed:4d8abf07bd8cd51ee38bbc18",
-      "listed:49f3863ebefe7c3209f79599"
-    ],
-    "revalidatedHolds": [],
-    "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
-    "counts": {
-      "newlyVerifiedSources": 2,
-      "newHolds": 2,
-      "revalidatedHolds": 0,
-      "reused": 0,
-      "newlyMerged": 0,
-      "pendingInMain": 8156
-    },
-    "nextLookupIds": [
       "listed:4786623f0968a0d995df7522",
       "listed:ba01cc6ad777c01d6348e4fd",
       "listed:08c28606d24e7eff12c4becc",
       "listed:77ea9bfb9f41f9efec8b17a0"
     ],
-    "mergeStatus": "pr_1074_and_1078_open_ci_pending",
-    "validation": {
-      "obge": {
+    "newlyVerifiedSourceIds": [
+      "listed:77ea9bfb9f41f9efec8b17a0"
+    ],
+    "newHolds": [
+      "listed:4786623f0968a0d995df7522",
+      "listed:ba01cc6ad777c01d6348e4fd",
+      "listed:08c28606d24e7eff12c4becc"
+    ],
+    "revalidatedHolds": [],
+    "reusedExistingVerifiedEvidence": [],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 1,
+      "newHolds": 3,
+      "revalidatedHolds": 0,
+      "reused": 0,
+      "newlyMerged": 0,
+      "pendingInMain": 8157
+    },
+    "nextLookupIds": [
+      "listed:e03084c1667ab31b2b32d5b6",
+      "listed:6f51763e793703577259a336",
+      "listed:d21eb8d8b6b46cc9deaffa0c"
+    ],
+    "mergeStatus": "formula_prs_ci_pending",
+    "validation": [
+      {
         "pr": 1074,
-        "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+        "head": "0cf5359c5b83b812f57d0016e0d15624b093da90",
         "lookupIds": [
           "listed:4f26dfd3b33ba8b64c3a4f07",
           "listed:7665f0a43ad06779f3766393"
         ],
         "status": "ci_pending",
-        "workflowRunIds": [
-          49911491174,
-          49911491187,
-          49911491049,
-          49911491093,
-          49911491108,
-          49911491159,
-          49911491040,
-          49911491087
-        ],
-        "readOnlyReplayRunId": 49911491174,
-        "productAndAppRegressionRunId": 49911491093,
         "previousAttempt": {
           "pr": 1074,
           "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
@@ -41986,30 +42111,121 @@
             "listed:7665f0a43ad06779f3766393"
           ]
         },
-        "integratedMain": "d138f358a4c0377169adf9d8a3856a7428ac5103"
+        "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+        "priorAttempts": [
+          {
+            "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+            "lookupIdsBefore": [
+              "listed:4f26dfd3b33ba8b64c3a4f07",
+              "listed:7665f0a43ad06779f3766393"
+            ],
+            "lookupIdsAfter": [
+              "listed:4f26dfd3b33ba8b64c3a4f07",
+              "listed:7665f0a43ad06779f3766393"
+            ],
+            "workflowRunIds": [
+              49911491174,
+              49911491187,
+              49911491049,
+              49911491093,
+              49911491108,
+              49911491159,
+              49911491040,
+              49911491087
+            ],
+            "readOnlyReplayRunId": 49911491174,
+            "productAndAppRegressionRunId": 49911491093,
+            "result": "success_before_latest_main_sync"
+          }
+        ],
+        "workflowRunIds": [
+          49923704768,
+          49923704771,
+          49923704746,
+          49923704734,
+          49923704977,
+          49923704811,
+          49923704938,
+          49923704784
+        ],
+        "readOnlyReplayRunId": 49923704768,
+        "productAndAppRegressionRunId": 49923704977
       },
-      "oazo": {
+      {
         "pr": 1078,
-        "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+        "head": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
         "lookupIds": [
           "listed:ea2c80513ba7be45f3316853",
           "listed:cd6016a0a638abe866a6ee83"
         ],
         "status": "ci_pending",
-        "workflowRunIds": [
-          49912124185,
-          49912124251,
-          49912124181,
-          49912124241,
-          49912124409,
-          49912124260,
-          49912124245,
-          49912124262
+        "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+        "priorAttempts": [
+          {
+            "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+            "lookupIdsBefore": [
+              "listed:ea2c80513ba7be45f3316853",
+              "listed:cd6016a0a638abe866a6ee83"
+            ],
+            "lookupIdsAfter": [
+              "listed:ea2c80513ba7be45f3316853",
+              "listed:cd6016a0a638abe866a6ee83"
+            ],
+            "workflowRunIds": [
+              49912124185,
+              49912124251,
+              49912124181,
+              49912124241,
+              49912124409,
+              49912124260,
+              49912124245,
+              49912124262
+            ],
+            "readOnlyReplayRunId": 49912124185,
+            "productAndAppRegressionRunId": 49912124181,
+            "result": "existing_oazo_lookup_expected_null_for_two_new_verified_records",
+            "failedJobs": [
+              153827877438,
+              153827876728
+            ],
+            "failedTest": "src/utils/oazoDomesticLookup.test.js:29"
+          }
         ],
-        "readOnlyReplayRunId": 49912124185,
-        "productAndAppRegressionRunId": 49912124181
+        "workflowRunIds": [
+          49923716815,
+          49923716808,
+          49923716852,
+          49923716960,
+          49923716959,
+          49923716927,
+          49923716866,
+          49923716963
+        ],
+        "readOnlyReplayRunId": 49923716960,
+        "productAndAppRegressionRunId": 49923716959
+      },
+      {
+        "pr": 1081,
+        "head": "270c1ee4965b406eafb03abddc246215aad67dc3",
+        "lookupIds": [
+          "listed:77ea9bfb9f41f9efec8b17a0"
+        ],
+        "status": "ci_pending",
+        "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+        "workflowRunIds": [
+          49923841927,
+          49923841936,
+          49923841943,
+          49923841855,
+          49923841827,
+          49923841878,
+          49923841858,
+          49923841803
+        ],
+        "readOnlyReplayRunId": 49923841943,
+        "productAndAppRegressionRunId": 49923841878
       }
-    },
+    ],
     "productionDeploymentRequested": false
   },
   "mergeCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
@@ -49006,24 +49222,12 @@
   },
   "pendingPublication": {
     "pr": 1074,
-    "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+    "head": "0cf5359c5b83b812f57d0016e0d15624b093da90",
     "lookupIds": [
       "listed:4f26dfd3b33ba8b64c3a4f07",
       "listed:7665f0a43ad06779f3766393"
     ],
     "status": "ci_pending",
-    "workflowRunIds": [
-      49911491174,
-      49911491187,
-      49911491049,
-      49911491093,
-      49911491108,
-      49911491159,
-      49911491040,
-      49911491087
-    ],
-    "readOnlyReplayRunId": 49911491174,
-    "productAndAppRegressionRunId": 49911491093,
     "previousAttempt": {
       "pr": 1074,
       "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
@@ -49044,7 +49248,45 @@
         "listed:7665f0a43ad06779f3766393"
       ]
     },
-    "integratedMain": "d138f358a4c0377169adf9d8a3856a7428ac5103"
+    "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+    "priorAttempts": [
+      {
+        "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+        "lookupIdsBefore": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393"
+        ],
+        "lookupIdsAfter": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393"
+        ],
+        "workflowRunIds": [
+          49911491174,
+          49911491187,
+          49911491049,
+          49911491093,
+          49911491108,
+          49911491159,
+          49911491040,
+          49911491087
+        ],
+        "readOnlyReplayRunId": 49911491174,
+        "productAndAppRegressionRunId": 49911491093,
+        "result": "success_before_latest_main_sync"
+      }
+    ],
+    "workflowRunIds": [
+      49923704768,
+      49923704771,
+      49923704746,
+      49923704734,
+      49923704977,
+      49923704811,
+      49923704938,
+      49923704784
+    ],
+    "readOnlyReplayRunId": 49923704768,
+    "productAndAppRegressionRunId": 49923704977
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -52244,24 +52486,12 @@
   "openFormulaPublications": [
     {
       "pr": 1074,
-      "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+      "head": "0cf5359c5b83b812f57d0016e0d15624b093da90",
       "lookupIds": [
         "listed:4f26dfd3b33ba8b64c3a4f07",
         "listed:7665f0a43ad06779f3766393"
       ],
       "status": "ci_pending",
-      "workflowRunIds": [
-        49911491174,
-        49911491187,
-        49911491049,
-        49911491093,
-        49911491108,
-        49911491159,
-        49911491040,
-        49911491087
-      ],
-      "readOnlyReplayRunId": 49911491174,
-      "productAndAppRegressionRunId": 49911491093,
       "previousAttempt": {
         "pr": 1074,
         "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
@@ -52282,36 +52512,126 @@
           "listed:7665f0a43ad06779f3766393"
         ]
       },
-      "integratedMain": "d138f358a4c0377169adf9d8a3856a7428ac5103"
+      "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+      "priorAttempts": [
+        {
+          "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+          "lookupIdsBefore": [
+            "listed:4f26dfd3b33ba8b64c3a4f07",
+            "listed:7665f0a43ad06779f3766393"
+          ],
+          "lookupIdsAfter": [
+            "listed:4f26dfd3b33ba8b64c3a4f07",
+            "listed:7665f0a43ad06779f3766393"
+          ],
+          "workflowRunIds": [
+            49911491174,
+            49911491187,
+            49911491049,
+            49911491093,
+            49911491108,
+            49911491159,
+            49911491040,
+            49911491087
+          ],
+          "readOnlyReplayRunId": 49911491174,
+          "productAndAppRegressionRunId": 49911491093,
+          "result": "success_before_latest_main_sync"
+        }
+      ],
+      "workflowRunIds": [
+        49923704768,
+        49923704771,
+        49923704746,
+        49923704734,
+        49923704977,
+        49923704811,
+        49923704938,
+        49923704784
+      ],
+      "readOnlyReplayRunId": 49923704768,
+      "productAndAppRegressionRunId": 49923704977
     },
     {
       "pr": 1078,
-      "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+      "head": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
       "lookupIds": [
         "listed:ea2c80513ba7be45f3316853",
         "listed:cd6016a0a638abe866a6ee83"
       ],
       "status": "ci_pending",
-      "workflowRunIds": [
-        49912124185,
-        49912124251,
-        49912124181,
-        49912124241,
-        49912124409,
-        49912124260,
-        49912124245,
-        49912124262
+      "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+      "priorAttempts": [
+        {
+          "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+          "lookupIdsBefore": [
+            "listed:ea2c80513ba7be45f3316853",
+            "listed:cd6016a0a638abe866a6ee83"
+          ],
+          "lookupIdsAfter": [
+            "listed:ea2c80513ba7be45f3316853",
+            "listed:cd6016a0a638abe866a6ee83"
+          ],
+          "workflowRunIds": [
+            49912124185,
+            49912124251,
+            49912124181,
+            49912124241,
+            49912124409,
+            49912124260,
+            49912124245,
+            49912124262
+          ],
+          "readOnlyReplayRunId": 49912124185,
+          "productAndAppRegressionRunId": 49912124181,
+          "result": "existing_oazo_lookup_expected_null_for_two_new_verified_records",
+          "failedJobs": [
+            153827877438,
+            153827876728
+          ],
+          "failedTest": "src/utils/oazoDomesticLookup.test.js:29"
+        }
       ],
-      "readOnlyReplayRunId": 49912124185,
-      "productAndAppRegressionRunId": 49912124181
+      "workflowRunIds": [
+        49923716815,
+        49923716808,
+        49923716852,
+        49923716960,
+        49923716959,
+        49923716927,
+        49923716866,
+        49923716963
+      ],
+      "readOnlyReplayRunId": 49923716960,
+      "productAndAppRegressionRunId": 49923716959
+    },
+    {
+      "pr": 1081,
+      "head": "270c1ee4965b406eafb03abddc246215aad67dc3",
+      "lookupIds": [
+        "listed:77ea9bfb9f41f9efec8b17a0"
+      ],
+      "status": "ci_pending",
+      "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+      "workflowRunIds": [
+        49923841927,
+        49923841936,
+        49923841943,
+        49923841855,
+        49923841827,
+        49923841878,
+        49923841858,
+        49923841803
+      ],
+      "readOnlyReplayRunId": 49923841943,
+      "productAndAppRegressionRunId": 49923841878
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:4786623f0968a0d995df7522",
-      "listed:ba01cc6ad777c01d6348e4fd",
-      "listed:08c28606d24e7eff12c4becc",
-      "listed:77ea9bfb9f41f9efec8b17a0"
+      "listed:e03084c1667ab31b2b32d5b6",
+      "listed:6f51763e793703577259a336",
+      "listed:d21eb8d8b6b46cc9deaffa0c"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
@@ -52319,10 +52639,9 @@
       "listed:9f1c45cbbe49ffcb62284284"
     ],
     "sourceFindings": [
-      "오아조 58·57 국내 공식 이미지 고시로 확인한 전성분 2건은 #1078 CI 진행.",
-      "오브제 #1074는 종전 게시 재현 취소 후 동일 ID·동일 처방 변경을 최신 main 위에서 다시 검증.",
-      "오브제 1101은 공식 전체 고시 미확인, 21은 135g과 210g 표기 차이 및 공식 판매 옵션 미연결로 보류.",
-      "다음 검색 등록 인계는 유리아쥬 3건 및 유리피부 67부터 대조."
+      "유리피부 67 국내 전체 고시 17개와 판매처 동일 순서 확인.",
+      "유리아쥬 3건의 현행 국내 버전 연결 보류 사유를 ID별로 기록.",
+      "#1074 최신 main 통합, #1078 기존 null 기대 수정 후 워크플로 재시작."
     ]
   }
 }
