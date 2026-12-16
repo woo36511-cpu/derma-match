@@ -2795,22 +2795,10 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-15T22:48:02.799Z",
-        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
-        "lastPage": 1,
-        "pagesChecked": [
-          1
-        ],
-        "rowsSeen": 5,
-        "matchedExistingIds": [
-          "lookup:bioturm:950",
-          "lookup:bioturm:951",
-          "listed:d32e6c6c75899def33124d8c",
-          "listed:26a417f7e89af509fb469061",
-          "lookup:bioturm:957"
-        ],
-        "newCandidates": 0,
-        "unconfirmed": "비오투름 공식 Face Care 마지막 페이지 자체는 기존 5개와 일치하며 독립 국내 브랜드관 전수 범위는 미확인."
+        "checkedAt": "2026-12-16T20:47:58.000Z",
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "visibleProducts": 5,
+        "observation": "마리골드·징크·페이스·집중보호·실버크림 5종으로 기존 확인 범위와 일치. 독립 국내 브랜드관 전수 범위는 미확인."
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -76988,6 +76976,12 @@
         "status": "open_ci_pending",
         "lookupIds": [
           "listed:d21eb8d8b6b46cc9deaffa0c"
+        ],
+        "workflowRuns": [
+          49901039424,
+          49901039282,
+          49901039268,
+          49901039364
         ]
       }
     ],
@@ -77016,6 +77010,12 @@
         ],
         "approvedProductionMigrationVerified": false,
         "productionAdaptiveRecheckVerified": false
+      },
+      "postMergeCheck": {
+        "latestMain": "d138f358a4c0377169adf9d8a3856a7428ac5103",
+        "mainWorkflowRunId": 49900808676,
+        "reason": "current_slot_used_and_minimum_six_hour_interval",
+        "nextEligibleAt": "2026-12-17T02:42:21.293Z"
       }
     },
     "previousBatch": {
