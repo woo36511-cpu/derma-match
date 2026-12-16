@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:48:44.808Z",
-  "catalogCommit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
+  "updatedAt": "2026-12-16T04:49:39.367Z",
+  "catalogCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
   "previousVerifiedFormulaRecords": 475,
   "lastCheckedLookupId": "lookup:anua:253",
   "nextLookupIds": [
@@ -39975,15 +39975,15 @@
   ],
   "counts": {
     "searchEligible": 8704,
-    "verifiedInMain": 546,
-    "pendingInMain": 8158,
+    "verifiedInMain": 547,
+    "pendingInMain": 8157,
     "verifiedLedgerOnly": 8,
-    "countBasis": "직전 전체 검색 감사 8,698건에 검색 등록 PR #1034의 신규 6건을 더하고, 전성분 main 직접 연결은 PR #1037 우르오스 1건 증가. verifiedRoutineFormulas.json 직접 키 475개이며 공식·별칭 포함 전체 검색/활성 집계는 기존 증분 추적 방식을 유지."
+    "countBasis": "직전 전체 검색 감사 8,704건 기준. 이번 회차 PR #1035 병합으로 main 직접 전성분 연결 1건 증가(verifiedRoutineFormulas.json 직접 키 476개); 검색 카탈로그 수는 변경하지 않음."
   },
   "catalogCountCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
   "lastBatch": {
-    "checkedAt": "2026-12-16T04:48:44.808Z",
-    "catalogCommit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
+    "checkedAt": "2026-12-16T04:49:39.367Z",
+    "catalogCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
     "lookupIds": [
       "lookup:abib:770",
       "lookup:abib:772",
@@ -39998,31 +39998,34 @@
     ],
     "existingHoldsRechecked": [],
     "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:2bc1382c8baba5f629f72ca8"
+    ],
     "counts": {
       "newlyVerifiedSources": 0,
       "correctedPreviouslyReviewedSources": 0,
       "newHolds": 3,
       "existingHoldsRechecked": 0,
       "reused": 0,
-      "newlyMerged": 0,
-      "pendingInMain": 8158
+      "newlyMerged": 1,
+      "pendingInMain": 8157
     },
     "nextLookupIds": [
       "listed:26bbc76190c4d1528ae121e2",
       "listed:b97a2ec28e1a415d28584628",
       "listed:c3a2c4442d4e2e384a35f6ee"
     ],
-    "mergeStatus": "uno_all_ci_success_merge_deferred_main_write_guard_query_unavailable",
+    "mergeStatus": "uno_merged_after_all_ci_success_and_main_write_guard_clear",
     "validation": {
       "uno": {
         "pr": 1035,
         "head": "f3f951ae0d814917f6d2fa96ac0b6300348dcc0f",
+        "mergeCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
         "lookupId": "listed:2bc1382c8baba5f629f72ca8",
         "ingredientCount": 24,
         "readOnlyReplayRunId": 49712502407,
         "regressionRunId": 49712502412,
-        "status": "all_required_ci_success_merge_deferred_guard_query_unavailable"
+        "status": "merged"
       },
       "rechecks": [
         {
@@ -40047,7 +40050,7 @@
     },
     "productionDeploymentRequested": false
   },
-  "mergeCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
+  "mergeCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
   "countMethod": "직전 전체 검색 감사 수치에서 PR #1016의 검색 전용 5건을 searchEligible에 더하고, PR #1018의 검수 전성분 4건을 verifiedInMain에 반영한 증분 집계. 이번에 공식 원문을 확인한 상품 190~193 네 건은 아직 공용 전성분 PR 미작성이라 verifiedLedgerOnly로 유지.",
   "outOfScopeLookupIds": [
     {
@@ -49319,6 +49322,19 @@
       },
       "productionDeploymentRequested": false,
       "handedOffToRegisteredBrandAutomation": true
+    },
+    {
+      "pr": 1035,
+      "head": "f3f951ae0d814917f6d2fa96ac0b6300348dcc0f",
+      "mergeCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
+      "mergedAt": "2026-12-16T04:49:39.367Z",
+      "lookupIds": [
+        "listed:2bc1382c8baba5f629f72ca8"
+      ],
+      "ingredientCount": 24,
+      "readOnlyReplayRunId": 49712502407,
+      "regressionRunId": 49712502412,
+      "status": "merged_after_all_required_ci_success_and_clear_main_write_guard"
     }
   ],
   "newSearchIntake": {
@@ -49847,66 +49863,7 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [
-    {
-      "pr": 1035,
-      "head": "f3f951ae0d814917f6d2fa96ac0b6300348dcc0f",
-      "lookupIds": [
-        "listed:2bc1382c8baba5f629f72ca8"
-      ],
-      "status": "all_required_ci_success_merge_deferred_guard_query_unavailable",
-      "runs": [
-        {
-          "id": 49712502408,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502402,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502456,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502739,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502782,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502384,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502412,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 49712502407,
-          "name": "Formula publication replay (read only)",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ]
-    }
-  ],
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:26bbc76190c4d1528ae121e2",
