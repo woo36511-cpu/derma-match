@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-17",
+  "baseCommit": "c06d793b12454cbf587837b4242d0eab4cf7f8a7",
+  "status": "supplemental_observations_only",
+  "records": [
+    {
+      "lookupId": "listed:8b53a9afe99832d483f4ee81",
+      "formulaHash": "8f50f2004e5b0a636eee7cb3334def721ac6b5fef93221b11d47ac117129c0fb",
+      "name": "아비브 하이드레이션 겔 워터 튜브",
+      "volume": "75ml",
+      "category": "moisturizer",
+      "canonicalUrl": "https://abib.com/product/detail.html?product_no=17",
+      "sourceUrl": "https://www.shilladfs.com/estore/kr/ko/p/4510130",
+      "sourceType": "retailer_product_disclosure",
+      "checkedAt": "2026-12-17",
+      "quote": "적당량을 취한 후, 얼굴에 얇게 펴바르고 가볍게 두드려 펴바릅니다.",
+      "identity": "동일 제품명·75ml, 코스맥스/포컴퍼니 표시. 현행 검수 38개 배열과 달리 34개 표시 배열로, 첫 성분 순서 및 사이클로펜타실록산·디메치콘·페녹시에탄올 표시 차이가 확인됨. 현행 처방과 연결 불가; 구처방 여부 및 실제 유통 로트 미확인.",
+      "decision": "판매처의 얼굴 용도/사용법을 현행 처방의 사실로 채택하지 않음. 기존 공식 역할·제형 근거 재집계 금지. 공식 사용법 영상의 대체 텍스트 또는 현행 38개 처방의 공식 고시 확보가 필요.",
+      "factsPromoted": 0,
+      "approvalEffect": "none",
+      "internalEstimate": null
+    },
+    {
+      "lookupId": "listed:bb9b215e8ad066b6e6cdfbf3",
+      "formulaHash": "fde21c2cf976d5c8942fb06648a8622192bdd43c51af1d5987accde4871ea9e0",
+      "name": "연작 리커버링 앰플 30ml",
+      "volume": "30ml",
+      "category": "serum",
+      "canonicalUrl": "https://www.yunjac.com/ko/product/view/100001379",
+      "checkedAt": "2026-12-17",
+      "kind": "corroboration_only_existing_conflict",
+      "observations": [
+        {
+          "sourceUrl": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000890235",
+          "quote": "기능성 화장품 여부: 해당없음",
+          "identity": "30ml, 인터코스코리아/신세계인터내셔날, 기존 24개 표시 배열 육안 일치(공백 차이)."
+        },
+        {
+          "sourceUrl": "https://www.ssfshop.com/YUNJAC/GQ5N26021163701/good?brandShopNo=BDMA28AWP&brndShopId=RTYUJ&dspCtgryNo=SFMA45",
+          "quote": "화장품법에 따른 기능성 화장품 심사(또는 보고)를 필함",
+          "identity": "30ml 및 기존 표시 배열 일치; 기능성 종류/심사번호 미확인."
+        }
+      ],
+      "decision": "기존 #1066의 기능성 상충 양쪽에 추가 출처 확인. 신규 기능성 사실이나 보류 해소로 집계하지 않음; 책임판매업자 확인 또는 정부 심사/보고 원문 필요.",
+      "contact": "신세계인터내셔날 1644-4490",
+      "inquirySent": false,
+      "factsPromoted": 0,
+      "approvalEffect": "none",
+      "internalEstimate": null
+    }
+  ],
+  "dedupScope": "main 근거, 대체 근거, 현행 전성분, 브랜드별 브랜치 검색, 기존 연작 #1066 및 12/16 보조 기록, 수이스킨 12/11 기록과 비교. 과거 전체 미통합 브랜치 전수 대조 미완료.",
+  "scope": "공유 파일/전성분/승인/정책/DB 변경 없음. #1051 단일 통합 PR 유지."
+}
