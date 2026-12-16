@@ -22740,5 +22740,86 @@
     "candidateCount": 389,
     "missingWithoutRegisteredSource": 3492,
     "notes": "Latest completed scheduled collection collect/persist success, actual first/retry attempts 0, 20 existing-photo technical checks; current main map 570. Original pilot 16 retained; no repeated image fetch for those IDs. Two newly referenced IDs checked against checkpoint, main map, existing research and catalog. Separate public image view only, no automated origin collection or binary hash. No main or production write."
+  },
+  "photoReferenceResearch20261217_05": {
+    "checkedAt": "2026-12-17 KST 05시 회차",
+    "mainSha": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+    "latestCollectionRun": 49884230770,
+    "latestScheduledCollectionRun": 49867512910,
+    "checkpointSha": "b297c0f5f122059aa639283868f1fdcbb05a4550",
+    "collection": {
+      "effectiveRows": 8777,
+      "missingImageReference": 3980,
+      "missingWithoutRegisteredSource": 3492,
+      "attempted": 0,
+      "freshReady": 0,
+      "retryReady": 0,
+      "checkpointCandidates": 389,
+      "technicalHolds": 149,
+      "publicationCandidateCount": 449,
+      "publicationReadyCount": 1,
+      "existingPhotoAuditChecked": 20,
+      "mainPhotoMappings": 570,
+      "productionBrowserVerified": false
+    },
+    "records": {
+      "listed:406f6fcb35863ba3951802fa": {
+        "brand": "SNP",
+        "volume": "50ml",
+        "sourceType": "official_reference_only",
+        "rightsStatus": "restricted_reuse_prior_consent",
+        "rightsPolicyUrl": "https://www.snpmall.net/member/agreement.html",
+        "rightsEvidence": "Articles 8 and 22 restrict reproduction, distribution or commercial reuse without prior consent. Reference only; no automated collection or publication permission inferred. Robots.txt unavailable in web reader.",
+        "directImageReviewed": true,
+        "visualStatus": "reference_appearance_suitable",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "sha256": null,
+        "nextAction": "Find permitted alternative exact product image matching visible packaging. Do not repeat restricted source or approve unverified source.",
+        "id": "listed:406f6fcb35863ba3951802fa",
+        "name": "SNP 골드 콜라겐 엑스퍼트 앰플 50ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000192218",
+        "referencePage": "https://www.snpmall.net/product/골드콜라겐-엑스퍼트-앰플-50ml/215/category/372/display/1/",
+        "observedProductNumber": "215",
+        "referenceImage": "https://snpmall.net/web/product/big/202610/4c24ad7d3a87416fdd131c0bba151afd.png",
+        "visualEvidence": "Direct image displayed: single frosted rectangular bottle with gold cap and gold collagen texture background; label SNP EXPERT AMPOULE 50 ml GOLD COLLAGEN; no person, other product or separate promotional text. Official product name and Olive Young listing agree. Raw main volume field absent but title explicitly states 50ml."
+      },
+      "listed:c594f1a43f619bb391feb1c4": {
+        "brand": "SNP",
+        "volume": "50ml",
+        "sourceType": "official_reference_only",
+        "rightsStatus": "restricted_reuse_prior_consent",
+        "rightsPolicyUrl": "https://www.snpmall.net/member/agreement.html",
+        "rightsEvidence": "Articles 8 and 22 restrict reproduction, distribution or commercial reuse without prior consent. Reference only; no automated collection or publication permission inferred. Robots.txt unavailable in web reader.",
+        "directImageReviewed": true,
+        "visualStatus": "reference_appearance_suitable",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "sha256": null,
+        "nextAction": "Find permitted alternative exact product image matching visible packaging. Do not repeat restricted source or approve unverified source.",
+        "id": "listed:c594f1a43f619bb391feb1c4",
+        "name": "SNP 골드 콜라겐 엑스퍼트 크림 50ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000192219",
+        "referencePage": "https://snpmall.net/product/골드-콜라겐-엑스퍼트-크림-50ml/578/category/462/display/1/",
+        "observedProductNumber": "578",
+        "referenceImage": "https://snpmall.net/web/product/big/202610/2b6410905044de465e9b4b3d4ae62cd1.png",
+        "visualEvidence": "Direct image displayed: single opened frosted gold-toned jar and detached gold lid, SNP EXPERT CREAM 50 ml GOLD COLLAGEN label, plain white background; no person, other product or separate promotional text. Current main identity and official page agree."
+      }
+    },
+    "openBeautyFactsFollowup": {
+      "barcode": "8803463018726",
+      "product": "VT PDRN Barrier Cleanser 200ml",
+      "url": "https://world.openbeautyfacts.org/product/8803463018726",
+      "status": "web_reader_inaccessible_not_product_absence",
+      "koreanMarketReference": "https://korean-pharmacy.com/products/vt-cosmetics-pdrn-barrier-cleanser",
+      "note": "Retailer claims Korean-market stock and original barcode but does not show actual digits in accessible text. No verified OBF match or image license."
+    },
+    "notes": [
+      "Both IDs in actual search export and raw latest main retail catalog, no official/bundled photo-map entries. Neither previously recorded in audit ledger.",
+      "Previous technical approval for SVR evaluated as one ready candidate by collection run; no actual publication or operational visual verification claimed.",
+      "Six-hour publication workflow active; no main write or separate deployment."
+    ]
   }
 }
