@@ -1,3 +1,4 @@
+import {evaluate} from "../../scripts/qualification/evaluate.mjs";
 import {recheckLegacyHolds} from "../../scripts/qualification/recheckLegacyHolds.mjs";
 import {proposeApprovals} from "../../scripts/qualification/proposeApprovals.mjs";
 import {qualifyCatalogProducts} from "./catalogQualification";
@@ -46,10 +47,11 @@ test("actual 1301 first approval order preserves 1391 ID as separate variant rev
  const {results}=recheckLegacyHolds(args);
  expect(results.find(x=>x.lookupId==="lookup:bioderma:1391")).toBeDefined();
  // A reviewed 500ml representative is a hypothetical sequence, not a published approval.
- const prior=approvals.filter(x=>x.lookupId!=="lookup:bioderma:1391");
- const fresh=proposeApprovals({...args,approvals:prior,occupiedProducts:[...products,reviewedSunscreen],basicRecords:basicRegistry.records});
- const representative=fresh.added.find(p=>p.lookupId===id);
- expect(representative).toBeDefined();
+ const listing=listings.products.find(x=>x.id===id);
+ const evaluated=evaluate({lookupId:id,listing,formula:formulas[id],evidence:evidenceById[id],alternate:alternateEvidenceById[id],scopeIssue:getAdultFacialScopeIssue(listing)});
+ expect(evaluated.status).toBe("ready_for_integration");
+ const representative={id:Math.max(...[...products,...approvals,reviewedSunscreen].map(x=>Number(x.id)).filter(Number.isSafeInteger))+1,...evaluated.draft};
+ expect(eligibleCheck(representative)).toBe(true);
  const result=recheckLegacyHolds({...args,approvals:[...approvals,representative]});
  expect(result.results.find(x=>x.lookupId==="lookup:bioderma:1391")?.status).toBe("ready_for_variant_link_review");
  expect(result.variantReview.find(x=>x.lookupId==="lookup:bioderma:1391")).toMatchObject({existingId:107,representativeLookupId:id,sameFormulationConfirmed:false,approvalEffect:"none"});
