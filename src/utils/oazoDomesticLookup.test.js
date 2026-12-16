@@ -26,7 +26,7 @@ test.each([
   expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
   expect(getRankedProductCandidates(category === "serum" ? "serum" : "cream", 5).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  expect(readOfficialFormula(null, item)).toMatchObject({ name: item.name, volume, sourceUrl: item.listingUrl });
 });
 
 test("keeps the two existing OAZO Olive Young listings without duplication", () => {
