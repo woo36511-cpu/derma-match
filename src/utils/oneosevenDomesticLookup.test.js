@@ -49,5 +49,22 @@ test.each([
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   const recommendationSlot = category === "moisturizer" ? "cream" : category;
   expect(getRankedProductCandidates(recommendationSlot, 10).map(candidate => candidate.id)).not.toContain(id);
+});
+
+test.each([
+  "listed:b9f68f379d8550482981c4e9",
+  "listed:a8e6c686d2dd89a3a7a5b633",
+  "listed:778da384722af05546b631d1"
+])("returns the verified domestic formula for %s without changing recommendation eligibility", id => {
+  const product = getRoutineLookupProduct(id);
+  expect(readOfficialFormula(null, product)).not.toBeNull();
+});
+
+test.each([
+  "listed:bef1898647708e41b510ec27",
+  "listed:7c5afe09a99282a8803449d7",
+  "listed:5869666cf5b531cb86d2a0ed"
+])("keeps unverified domestic formula null for %s", id => {
+  const product = getRoutineLookupProduct(id);
   expect(readOfficialFormula(null, product)).toBeNull();
 });
