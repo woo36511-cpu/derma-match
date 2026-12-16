@@ -22035,5 +22035,104 @@
     "newTechnicalApprovals": 0,
     "newPublishedByThisRun": 0,
     "notes": "Prior 16 pilot records retained. Regression and persistence succeeded for prior queue fix. No main write, deployment, ID or recommendation changes."
+  },
+  "photoReferenceResearch20261216_21": {
+    "checkedAt": "2026-12-16T21:15:26+09:00",
+    "mainObserved": "150ce4fba2b35c6ab995f92e460d00793037a37e",
+    "collectionRun": 49773684952,
+    "checkpointBlob": "abe9f3c5d1a59f90c7ced7a7d25aa6e952d58d15",
+    "metrics": {
+      "checkpointCount": 3678,
+      "reviewRequired": 389,
+      "technicalHold": 149,
+      "auditOnly": 3140,
+      "sourceResearchQueue": 3492,
+      "publicationReviewCandidates": 448,
+      "publicationReady": 0,
+      "attempted": 0,
+      "pythonTestsPassed": 98,
+      "appTestsPassed": 24,
+      "approvalCount": 117,
+      "mainPhotoMapCount": 570,
+      "newReferenceProducts": 3,
+      "newVisualApprovals": 0
+    },
+    "records": {
+      "listed:bbac6b4116e1469419f7c87a": {
+        "status": "reference_only_image_unavailable",
+        "brand": "AHC",
+        "name": "프로 샷 히알루로 딥 볼륨 5 인트라 세럼",
+        "volume": "40ml",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263736",
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0026/A00000026373601ko.jpg?l=ko",
+        "sourceReferences": [
+          {
+            "url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000977779"
+          },
+          {
+            "url": "https://m.shilladfs.com/estore/kr/ko/p/5359991"
+          }
+        ],
+        "evidence": "Exact 40ml domestic listing confirmed; duty-free reference code 81535 agrees. Image reader unavailable; no visual or binary approval.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+        "rightsEvidence": "Article 29(2), v4.1 effective 2026-08-20, prior consent for commercial reuse.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact product photo; do not retry blocked image in this run."
+      },
+      "listed:03baedb50be01b0f53625cc8": {
+        "status": "reference_only_image_unavailable",
+        "brand": "CKD",
+        "name": "레티노콜라겐 저분자 300 괄사 리프팅 세럼",
+        "volume": "40ml",
+        "referencePage": "https://ckdhcmall.co.kr/prdView.do?prdCode=G2306091519_0315&prdampl=search%3Bsearch%3B%3B8",
+        "sourceReferences": [
+          {
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000243787"
+          },
+          {
+            "url": "https://m.ckdcos.com/product/detail.html?cate_no=85&display_group=1&product_no=385"
+          }
+        ],
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0024/A00000024378718ko.jpg?l=ko",
+        "evidence": "Official CKD health store product code G2306091519_0315 confirms exact 40ml title; official SKU 385 explicitly refill and not interchangeable. Retail photo reader unavailable.",
+        "rightsStatus": "retailer_image_restricted_official_unverified",
+        "rightsPolicyUrl": "https://www.oliveyoung.co.kr/store/company/terms.do",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find actual full-product official image and check access/reuse, never substitute refill."
+      },
+      "listed:17ca6421228c396136bbca23": {
+        "status": "reference_only_identity_and_image_unverified",
+        "brand": "OOTD",
+        "name": "AM 인텐스 아이세럼",
+        "volume": "30ml",
+        "referencePage": "https://ootdbeauty.com/collections/vegan/products/intensive-eye-serum-a-m",
+        "referenceImage": "https://ootdbeauty.com/cdn/shop/files/OOTD_Intensive_Eye_Serum_1.png?v=1779850794&width=1080",
+        "alternativeImage": "https://ootdbeauty.com/cdn/shop/files/456e9e914899d2140ab0675f0e4e9476.jpg?v=1779173488&width=1080",
+        "sourceReferences": [
+          {
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000167259"
+          },
+          {
+            "url": "https://onnuristore.com/goods/210497"
+          },
+          {
+            "url": "https://kr.iherb.com/pr/ootd-intensive-eye-serum-1-05-oz-30-g/150664"
+          }
+        ],
+        "officialSku": "OS_EC003",
+        "officialBarcode": "8809349812075",
+        "evidence": "Domestic 30ml listing confirmed. Global official variant OS_EC003 barcode 8809349812075; iHerb labels same barcode 30g, not proof of domestic package identity. Both official image links and retailer image unavailable in reader; robots inaccessible.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://ootdbeauty.com/pages/terms-of-service",
+        "rightsEvidence": "Section 2 requires express written permission to reproduce/copy/exploit service portions.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Check exact domestic packaging and independently permitted image; do not equate 30g and 30ml automatically."
+      }
+    },
+    "notes": "Three IDs absent from current main photo map, approvals, checkpoint, and earlier research ledger. New sources are reference only. No host permission, production deployment, or approval change. Production display unverified. Current collector code already reads referencePage/referenceImage and sourceReferences; no duplicate implementation."
   }
 }
