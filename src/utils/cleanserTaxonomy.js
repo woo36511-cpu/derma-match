@@ -2,7 +2,7 @@ import officialFormats from '../data/cleanserOfficialFormats.json';
 import sameReviewedProductPage from './sameReviewedProductPage.js';
 import getAdultFacialScopeIssue from './getAdultFacialScopeIssue.js';
 // Orthogonal cleanser taxonomy. A product name is only a classification candidate, never efficacy evidence.
-export const CLEANSER_SUBTYPES = Object.freeze(["milk","cream","oil","foam","bubble","gel","gel_to_foam","oil_to_foam","pack_to_foam","water","liquid","powder","soap_bar","syndet_bar","scrub","wipe","tteoksop","other","unknown"]);
+export const CLEANSER_SUBTYPES = Object.freeze(["milk","cream","oil","foam","bubble","gel","gel_to_foam","oil_to_foam","milk_to_foam","pack_to_foam","water","liquid","powder","soap_bar","syndet_bar","scrub","wipe","tteoksop","other","unknown"]);
 const CATEGORIES = ["cleanser","cleansing_milk","cleansing_oil","gel_cleanser","bha_cleanser","enzyme_cleanser","cleansing_balm"];
 const RULES = [
   // Manufacturer-marketed format only; does not establish solid soap chemistry or cleansing performance.
@@ -10,6 +10,7 @@ const RULES = [
   ["excluded_balm", /클렌징\s*밤|클렌저\s*밤|\bcleansing[\s-]*balm\b/iu],
   ["pack_to_foam", /팩\s*(?:투|to)\s*폼|\b(?:pack|mask)[\s-]*to[\s-]*foam\b/iu],
   ["gel_to_foam", /젤\s*(?:투|to)\s*폼|\bgel[\s-]*to[\s-]*foam\b/iu],
+  ["milk_to_foam", /밀크\s*(?:투|to)\s*폼|\bmilk[\s-]*to[\s-]*foam\b/iu],
   ["oil_to_foam", /오일\s*(?:투|to)\s*폼|\boil[\s-]*to[\s-]*foam\b/iu],
   ["bubble", /버블\s*(?:폼|클렌저|워시)|무스\s*(?:폼|클렌저|워시)|\b(?:bubble|mousse)[\s-]*(?:foam|cleanser|wash)\b/iu],
   ["wipe", /클렌징\s*(?:패드|티슈|시트)|\bcleansing[\s-]*(?:pad|wipe|tissue|sheet)s?\b/iu],
@@ -31,7 +32,7 @@ export function classifyCleanser(product) {
   const legacy={cleansing_milk:"milk",cleansing_oil:"oil",gel_cleanser:"gel",cleansing_balm:"excluded_balm"}[product.category];
   const hits=RULES.filter(([,re])=>re.test(name)).map(([key])=>key);
   if(legacy==="excluded_balm"||hits.includes("excluded_balm")||getAdultFacialScopeIssue(product)==="클렌징밤 제외 범위")return {subCategory:"excluded_balm",classificationBasis:"scope_exclusion"};
-  const transition=hits.filter(x=>["gel_to_foam","oil_to_foam","pack_to_foam"].includes(x));
+  const transition=hits.filter(x=>["gel_to_foam","oil_to_foam","milk_to_foam","pack_to_foam"].includes(x));
   if(transition.length>1)return {subCategory:"unknown",classificationBasis:"conflict"};
   const unique=hits.filter(x=>!(hits.includes("bubble")&&x==="foam")&&!(hits.includes("powder")&&x==="foam")&&!(hits.includes("syndet_bar")&&x==="soap_bar"));
   if(!transition.length&&(unique.length>1||(legacy&&unique.length===1&&legacy!==unique[0])))return {subCategory:"unknown",classificationBasis:"conflict"};
