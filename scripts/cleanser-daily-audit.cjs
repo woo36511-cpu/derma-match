@@ -93,6 +93,20 @@ function summarizeCleanserAudit(s,u){
   }
   const total=Object.values(s.rows).reduce((n,r)=>n+r.searchIds,0);
   if(total!==s.searchIds||s.rows.unknown.searchIds!==s.unknownQueue.length||new Set(s.unknownQueue.map(p=>p.id)).size!==s.unknownQueue.length||s.excludedBalmCount!==s.excludedBalmEntries.length||s.excluded!==0)throw Error('search totals or scope mismatch');
+  // Check the actual queue identities and partition, not just the aggregate length.
+  const validQueueId=id=>(typeof id==='string'&&id.trim().length>0)||(typeof id==='number'&&Number.isSafeInteger(id));
+  const queueIds=new Set(),balmIds=new Set();
+  const queueBasis={unconfirmed:0,conflict:0};
+  for(const p of s.unknownQueue){
+    if(!validQueueId(p?.id)||queueIds.has(String(p.id)))throw Error('invalid or duplicate unknown queue ID');
+    if(!Object.hasOwn(queueBasis,p.classificationBasis))throw Error('invalid unknown queue classification basis');
+    queueIds.add(String(p.id));queueBasis[p.classificationBasis]++;
+  }
+  for(const p of s.excludedBalmEntries){
+    if(!validQueueId(p?.id)||balmIds.has(String(p.id))||queueIds.has(String(p.id)))throw Error('invalid, duplicate or overlapping excluded balm ID');
+    balmIds.add(String(p.id));
+  }
+  if(queueBasis.unconfirmed!==s.rows.unknown.unconfirmed||queueBasis.conflict!==s.rows.unknown.conflicts)throw Error('unknown queue classification count mismatch');
   if(u.verifiedDirectionProfiles!==u.profiles.length||new Set(u.profiles.map(p=>p.lookupId)).size!==u.profiles.length)throw Error('usage profile count mismatch');
   return {status:'available',reportedAt:s.reportedAt,basis:'canonical runtime search index; not live deployment',searchIds:total,classifiedOrCandidate:total-s.rows.unknown.searchIds,unknown:s.rows.unknown.searchIds,excludedBalms:s.excludedBalmCount,bySubtype:s.rows,classificationBasisTotals,formulaMetric:'published resolver or reviewed flags; not independently verified current hash',recommendationMetric:'engine evidence eligibility; not strict production approval',usageMetric:'separate exact current formula lookup IDs, not additive to search counts',verifiedDirectionProfiles:u.profiles.length,usageHolds:u.holds.length,runtimeComparisons:summarizeRuntimeComparisons(s,u),directionCoverage:summarizeDirectionCoverage(s,u)};
 }
