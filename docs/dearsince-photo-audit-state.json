@@ -22649,5 +22649,96 @@
     "missingWithoutRegisteredSource": 3492,
     "notes": "Completed scheduled collect/persist success; 98 Python tests. Actual first/retry attempts 0; ready 0; 20 existing-photo audits. Four reference products visually examined; three suitable reference appearances but explicit rights restrictions; one official product-volume mismatch and retailer advertising. No photo bytes copied, no approval, no main or production write. One of the four products matched an earlier reference under a different ID: three new reference records and one cross-ID reference pointer, not four newly collected images.",
     "reusedReferenceCount": 1
+  },
+  "photoReferenceResearch20261217_04": {
+    "checkedAt": "2026-12-17",
+    "mainSha": "b8c35a4535712116009e201031613e5b46c9e932",
+    "runId": 49867512910,
+    "checkpointSha": "fb481b4c3e0da48299c84f744eb4ad5cb13218fe",
+    "records": {
+      "listed:421d73083e88512c33a7e4fd": {
+        "id": "listed:421d73083e88512c33a7e4fd",
+        "brand": "SVR",
+        "name": "[관리 효과 극대화 생기 토닝 크림] SVR 바이오틱 C20 크림 50ml",
+        "volume": "50ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230928",
+        "referencePage": "https://www.29cm.co.kr/products/3267204",
+        "referenceImage": "https://img.29cm.co.kr/item/202505/11f02bd90c770739b1703520c85a89d0.jpg?format=webp&width=700",
+        "sourceType": "domestic_retailer_reference",
+        "retailerProductNumber": "3267204",
+        "visualEvidence": "Opened exact linked 29CM image, showing single orange and frosted jar with white lid labelled SVR [C20] BIOTIC Smoothing unifying cream; plain background, no people or added promotional overlay. Product notice specifies 50ml and LABORATOIRE SVR / (주)케이엔유; volume not readable on the image. Current main listed identity and source record agree. No claim of byte-level hash or separate authorship.",
+        "directImageReviewed": true,
+        "visualStatus": "reference_appearance_suitable",
+        "rightsStatus": "unverified",
+        "rightsPolicyUrl": "https://www.29cm.co.kr/terms/agreement",
+        "rightsEvidence": "Terms shell loaded but substantive provisions not returned by web reader. No license or exact asset restriction independently established; prior brand-mall restriction not overridden. Source is 29CM seller page, not brand-owned site.",
+        "referenceCandidates": [
+          {
+            "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000769083674&salestrNo=6005&siteNo=6004",
+            "status": "official_import_retail_reference_only_gift_listing"
+          },
+          {
+            "url": "https://us.svr.com/collections/biotic/products/c20-biotic",
+            "status": "foreign_reference_only_domestic_package_equivalence_unverified"
+          }
+        ],
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "sha256": null,
+        "nextAction": "Use direct review for technical assessment; do not claim license or production display; check actual source restrictions and existing gate."
+      },
+      "listed:689eb65cb531bb63d20c3bdb": {
+        "id": "listed:689eb65cb531bb63d20c3bdb",
+        "brand": "VT",
+        "name": "[저자극/수분폼클] VT PDRN 베리어 클렌저 200ml",
+        "volume": "200ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000252632",
+        "referencePage": "https://www.vt-cosmetics.com/product/detail.html?cate_no=72&display_group=1&product_no=2312",
+        "referenceImage": "https://www.vt-cosmetics.com/web/product/big/202603/6a4776bd43a7c9cb691aac3a7cff2b3f.png",
+        "observedProductNumber": "2312",
+        "visualEvidence": "Exact linked image opened; white silver tube with turquoise stripe and PDRN BARRIER CLEANSER, 200 mL visible, no people or separate advertising. Official small image shows same product. Official product notice confirms 200mL.",
+        "visualStatus": "reference_appearance_suitable",
+        "directImageReviewed": true,
+        "sourceType": "official_reference_only",
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsPolicyUrl": "https://vt-cosmetics.com/member/agreement.html",
+        "rightsEvidence": "Articles 11(1)(6), 13(2) restrict off-service reuse and company-owned material without consent.",
+        "referenceCandidates": [
+          {
+            "url": "https://www.vt-cosmetics.com/web/product/small/202603/11dfd25e202f9ab98295c714eac837bc.png",
+            "status": "same_visible_product_reference"
+          },
+          {
+            "url": "https://luxiface.com/en-ca/products/vt-cosmetics-pdrn-barrier-cleanser-200ml",
+            "image": "https://luxiface.com/cdn/shop/files/vt-cosmetics-pdrn-barrier-cleanser-200ml.jpg?v=1781811969",
+            "status": "retailer_image_preview_unavailable"
+          },
+          {
+            "url": "https://stylekoreanarabia.com/product/vt-cosmetics-pdrn-barrier-cleanser-200ml/",
+            "status": "retailer_barcode_reference"
+          }
+        ],
+        "barcodeCandidate": "8803463018726",
+        "barcodeEvidence": "Two foreign sellers report same barcode; Korean official page does not establish barcode match. Not approved as Korean GTIN.",
+        "openBeautyFactsLookup": {
+          "url": "https://world.openbeautyfacts.org/product/8803463018726",
+          "status": "web_reader_unavailable_not_evidence_of_absence"
+        },
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "sha256": null,
+        "nextAction": "Find permitted exact product image or verified open-license barcode match; do not use restricted VT asset."
+      }
+    },
+    "newReferenceCount": 2,
+    "directVisualReviewProducts": 2,
+    "newCollectionAttempts": 0,
+    "newVisualApprovals": 0,
+    "technicalHoldCount": 149,
+    "candidateCount": 389,
+    "missingWithoutRegisteredSource": 3492,
+    "notes": "Latest completed scheduled collection collect/persist success, actual first/retry attempts 0, 20 existing-photo technical checks; current main map 570. Original pilot 16 retained; no repeated image fetch for those IDs. Two newly referenced IDs checked against checkpoint, main map, existing research and catalog. Separate public image view only, no automated origin collection or binary hash. No main or production write."
   }
 }
