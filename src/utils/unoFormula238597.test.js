@@ -30,7 +30,8 @@ test("publishes the exact domestic UNO scrub wash formula without recommendation
     volume: "130g",
     hydrationSignal: false,
   });
-  expect(new URL(formula.sourceUrl).hostname).toBe("shinsegaemall.ssg.com");
+  expect(formula.sourceUrl).toBe(item.listingUrl);
+  expect(formula.ingredients.slice(17, 20)).toEqual(["토코페릴아세테이트", "비즈왁스", "비에이치티"]);
   expect(formula.ingredients).toHaveLength(24);
 
   let hash = 2166136261;
@@ -38,6 +39,6 @@ test("publishes the exact domestic UNO scrub wash formula without recommendation
   for (let i = 0; i < serialized.length; i += 1) {
     hash = Math.imul(hash ^ serialized.charCodeAt(i), 16777619) >>> 0;
   }
-  expect(hash).toBe(694490360);
+  expect(hash).toBe(3479047064);
   expect(readOfficialFormula(null, { ...item, volume: "30g" })).toBeNull();
 });
