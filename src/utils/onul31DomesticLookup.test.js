@@ -1,7 +1,17 @@
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
 import { readOfficialFormula } from "../services/officialCosmetics";
+
+function ingredientHash(ingredients) {
+  const serialized = JSON.stringify(ingredients);
+  let hash = 2166136261;
+  for (let index = 0; index < serialized.length; index += 1) {
+    hash = Math.imul(hash ^ serialized.charCodeAt(index), 16777619) >>> 0;
+  }
+  return hash;
+}
 
 test.each([
   ["listed:8ce896215126c9495f2751ee","cleanser","200ml","46"],
@@ -29,7 +39,28 @@ test.each([
   expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 5).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, item)).toBeNull();
+});
+
+test.each([
+  ["listed:8ce896215126c9495f2751ee", "cleanser", 43, 3775834424],
+  ["listed:9de348ba55c90ee466d93f41", "serum", 66, 2441804662],
+])("publishes the source-verified Onul31 formula %s without enabling recommendations", (id, slot, ingredientCount, hash) => {
+  const item = getRoutineLookupProduct(id);
+  const formula = readOfficialFormula(null, item);
+  expect(formula).toBe(verifiedFormulas[id]);
+  expect(formula).toMatchObject({ name: item.name, category: item.category, volume: item.volume, sourceUrl: item.listingUrl });
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+  expect(ingredientHash(formula.ingredients)).toBe(hash);
+  expect(readOfficialFormula(null, { ...item, volume: "1ml" })).toBeNull();
+  expect(getRankedProductCandidates(slot, 10).map(candidate => candidate.id)).not.toContain(id);
+});
+
+test.each([
+  "listed:a4fea509a8f90e6e6b1aa55f",
+  "listed:16d38f5d8960917c8b07f2d0",
+  "listed:b83a5654d5363f2d8305f426",
+])("keeps the still-unverified Onul31 formula %s unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
 
 test.each([
