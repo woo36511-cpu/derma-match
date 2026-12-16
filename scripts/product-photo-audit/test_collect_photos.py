@@ -551,6 +551,23 @@ class SourceResearchQueueTests(unittest.TestCase):
         self.assertEqual(row['referenceCandidates'],[])
         self.assertEqual(row['action'],'find_independent_alternative_source')
 
+    def test_reuses_current_reference_fields_without_authorizing_collection(self):
+        p={**P,'category':'serum','listingUrl':'https://retailer.example/product/42'}
+        other={**p,'id':'listed:unrelated'}
+        image='https://images.example/one.jpg'
+        secondary='https://retailer.example/reference/42'
+        prior={'round':{'records':{p['id']:{'referencePage':U,'referenceImage':image,
+               'sourceReferences':[{'url':secondary}], 'originalCandidate':{'page':U,'image':image}}}}}
+        q=source_research_queue([p,other],{}, {},set(),{},prior)
+        rows={r['id']:r for r in q['rows']}
+        self.assertEqual(rows[p['id']]['previousReferenceUrls'],sorted([U,image,secondary]))
+        self.assertEqual(rows[p['id']]['action'],'find_independent_alternative_source')
+        self.assertEqual(rows[other['id']]['previousReferenceUrls'],[])
+        self.assertEqual(rows[other['id']]['action'],'find_exact_product_source')
+        for row in rows.values():
+            self.assertFalse(row['collectionAuthorized'])
+            self.assertFalse(row['publicationAllowed'])
+
     def test_preserves_restrictions_existing_images_and_batch_limit(self):
         p={**P,'category':'serum','listingUrl':U}
         other={**p,'id':'listed:2','category':'sunscreen'}

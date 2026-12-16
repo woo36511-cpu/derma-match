@@ -21891,5 +21891,66 @@
     "notes": [
       "Latest completed collect/persist success, 97 Python tests, 24 app tests, Chromium launch smoke passed. Recovery run 49744060819 outside 30-minute grace; no dispatch. No separate deployment. Existing records retained."
     ]
+  },
+  "photoPublicationVerification20261216_19": {
+    "checkedAt": "2026-12-16T19:18:15+09:00",
+    "mainObserved": "55e27955dc19943989b531512033e092d87cc9f0",
+    "collectionRun": 49767995334,
+    "collectJob": 153319247165,
+    "persistJob": 153320563916,
+    "checkpointCommit": "55a54b3543d5efa78e3f0d88a02fd48e663c8bef",
+    "checkpointCount": 3678,
+    "metrics": {
+      "effectiveRows": 8760,
+      "missingImageReference": 3980,
+      "missingWithoutRegisteredSource": 3492,
+      "publicationReady": 0,
+      "publicationReviewCandidates": 448,
+      "unreviewedCandidates": 331,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "mainPhotoMapCount": 570,
+      "approvalCount": 117
+    },
+    "pilotRecords": 16,
+    "sourceQueueDefect": {
+      "observedId": "listed:0af27a6275dc7e5bc6332c09",
+      "priorLedgerKey": "photoReferenceResearch20261216_11",
+      "observedAction": "find_exact_product_source",
+      "previousReferenceUrls": [],
+      "cause": "referencePage/referenceImage and nested sourceReferences/originalCandidate absent from source_research_queue memory fields",
+      "fix": "Recognize explicit same-ID prior reference fields, preserve reference-only status and restrictions; regression fixture added, CI pending."
+    },
+    "records": {
+      "listed:0387272ad9f4eead526becf4": {
+        "status": "existing_reference_retained",
+        "imageReader": "unavailable",
+        "directImageReviewed": false
+      },
+      "listed:1a25fa687a5462e129368eae": {
+        "status": "existing_reference_retained",
+        "referencePage": "https://comfortzone.kr/product/list.html?cate_no=24",
+        "evidence": "Official category lists exact 200ml title; direct image unavailable.",
+        "directImageReviewed": false
+      },
+      "listed:22640810b282f82d13a54082": {
+        "status": "existing_reference_retained",
+        "referencePage": "https://dermafactory.net/ko/products/matrixyl-multi-wrinkle-serum-30ml",
+        "evidence": "Official product title and 30ml confirmed, direct image reader unavailable; reuse prior hash, do not assert new visual approval.",
+        "directImageReviewed": false
+      },
+      "listed:4388ce68ef9ece49240a6041": {
+        "status": "existing_reference_retained",
+        "referencePage": "https://dermafactory.net/ko/products/niacinamide-10-cleansing-foam-100g",
+        "evidence": "Official product title and 100g confirmed; direct image reader unavailable.",
+        "directImageReviewed": false
+      }
+    },
+    "newTechnicalApprovals": 0,
+    "newPublishedByThisRun": 0,
+    "productionVisualVerification": "unverified",
+    "notes": "No main or deployment change. Existing 16 pilot records and all previous ledger records retained. Prior publication-ready 16 already in main; latest dry run ready=0, no new automatic attempts. No access bypass or permission inferred."
   }
 }

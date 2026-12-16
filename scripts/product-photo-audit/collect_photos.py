@@ -546,10 +546,23 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
             if not pid and isinstance(key,str) and (key.startswith(('listed:','lookup:')) or key.isdigit()):
                 pid=key
             if pid is not None:
-                for field in ('page','sourcePage','officialPage','alternativePage','sourceUrl','officialReference','image','referenceUrl'):
+                for field in ('page','sourcePage','officialPage','alternativePage','sourceUrl','officialReference','image','referenceUrl',
+                              'referencePage','referenceImage','alternativeImage','existingImage','originalImage'):
                     url=value.get(field)
                     if isinstance(url,str) and url.startswith('https://'):
                         prior.setdefault(str(pid),set()).add(url)
+                # Legacy and current research records store references under different keys.
+                # Associate only explicit per-product reference fields, not arbitrary nested IDs.
+                for ref in value.get('sourceReferences',[]) or []:
+                    url=ref.get('url') if isinstance(ref,dict) else None
+                    if isinstance(url,str) and url.startswith('https://'):
+                        prior.setdefault(str(pid),set()).add(url)
+                original=value.get('originalCandidate')
+                if isinstance(original,dict):
+                    for field in ('page','image'):
+                        url=original.get(field)
+                        if isinstance(url,str) and url.startswith('https://'):
+                            prior.setdefault(str(pid),set()).add(url)
             for k,v in value.items():
                 if isinstance(v,(dict,list)): remember(v,k)
         elif isinstance(value,list):
