@@ -22334,5 +22334,103 @@
       }
     },
     "notes": "16 pilot records retained; seven have approval evidence, none mapped in main. No new technical approval or production deployment. No access bypass or restricted asset download. Latest automated collection zero attempts due to empty ready queue; 20 existing-photo audits; checkpoint persisted. Existing publication error already escalated. No change to schedule, product IDs or recommendation logic."
+  },
+  "photoReferenceResearch20261217_01": {
+    "checkedAt": "2026-12-17T01:20:40+09:00",
+    "mainObserved": "c06d793b12454cbf587837b4242d0eab4cf7f8a7",
+    "collectionRun": 49828260753,
+    "checkpointBlob": "f577fe40e25e0ae2649959ec0c65e7bbe787cda6",
+    "metrics": {
+      "effectiveRowsLatestRun": 8771,
+      "missingImageReferenceLatestRun": 3980,
+      "missingWithoutRegisteredSourceLatestRun": 3492,
+      "checkpointCount": 3689,
+      "reviewRequired": 389,
+      "technicalHold": 149,
+      "auditOnly": 3151,
+      "publicationReviewCandidates": 448,
+      "publicationReady": 0,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "pythonTestsPassed": 98,
+      "approvalCount": 117,
+      "mainPhotoMapCount": 570,
+      "newReferenceProducts": 3,
+      "newDirectVisualReviews": 2,
+      "newVisualApprovals": 0
+    },
+    "records": {
+      "listed:f5d79e547842e2025d4c86c1": {
+        "status": "reference_only_image_not_reviewed",
+        "brand": "AHC",
+        "name": "AHC 온리포맨 폼 클렌저, 140ml, 1개",
+        "volume": "140ml",
+        "referencePage": "https://www.ssg.com/item/itemView.ssg?itemId=1000021138624",
+        "sourceReferences": [
+          {
+            "url": "https://m.ssfshop.com/AHC/GRVW26072858202/good?brandShopNo=&brndShopId=&dspCtgryNo=SFMA45A02"
+          }
+        ],
+        "evidence": "Indexed SSG and SSF product declarations confirm 140ml AHC Only for Men foam cleanser and Carver Korea; SSF seller code RVWA1HO000002. SSG live reader returned empty flagMsg; no access bypass or visual verification. Catalog volume field null, title has 140ml.",
+        "rightsStatus": "unverified_reference_only",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted exact 140ml image via official or authorized seller; no further SSG retry this run."
+      },
+      "listed:b0d160dab2cadcbd7e7818cd": {
+        "status": "restricted_visual_reference_only",
+        "brand": "NDP",
+        "name": "[하리무PICK] NDP 엔디피 초저분자 히알루로닉 10,000PPM 세럼",
+        "volume": "30ml",
+        "referencePage": "https://ndpskin.com/product/속수분-초저분자-히알루로닉-수분-세럼/794/category/448/display/1/",
+        "referenceImage": "https://ndpskin.com/web/product/big/202610/60560f8500543cbeded7aedb01028653.jpg",
+        "alternativeReferenceImage": "https://ndpskin.com/web/product/small/202610/cf6d8e9d2fcf531b050366f9ff14431c.jpg",
+        "sourceReferences": [
+          {
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000224249"
+          }
+        ],
+        "officialSku": "794",
+        "evidence": "Official item 794 declares 30ml and 10,000PPM; domestic listing matches name and concentration, catalog volume null; exact package of retailer listing still unverified.",
+        "directImageReviewed": true,
+        "visualEvidence": "Two original images rendered, same design. Frosted NDP Ultra-Fine Hyaluronic Moisture Serum dropper labeled 30ml and 14; no person, but blue promotional circles 속수분 케어 and 8중 히알루론산. Both unsuitable for publication.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://ndpskin.com/member/agreement.html",
+        "rightsEvidence": "Article 22(2) requires prior consent for commercial and third-party use of mall-owned material. No authorization verified.",
+        "binaryHash": "unverified",
+        "automatedAccess": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted image without added promotional badges; do not repeat two reviewed URLs."
+      },
+      "listed:c47985bcce384f842c5496fb": {
+        "status": "restricted_visual_reference_only",
+        "brand": "NDP",
+        "name": "NDP 비타민 B9 톤업 미백 크림 65ml",
+        "volume": "65ml",
+        "referencePage": "https://ndpskin.com/product/브랜드-대상-1위-비타민-b9-톤업-미백-크림/800/category/1/display/3/?icid=MAIN.product_listmain_2",
+        "referenceImage": "https://ndpskin.com/web/product/big/202610/ddf487a0f61de5356d3204086284e54d.jpg",
+        "alternativeReferenceImage": "https://ndpskin.com/web/product/small/202610/5222d3d07078589f74eae826f95b7966.jpg",
+        "sourceReferences": [
+          {
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000257289"
+          },
+          {
+            "url": "https://www.ndpskin.com/product/역대-최저가-비타민-b9-톤업크림-x-2개/909/category/1/display/7/?icid=MAIN.product_listmain_6"
+          }
+        ],
+        "officialSku": "800",
+        "evidence": "Official single-product SKU 800 declares exact 65ml, matches domestic seller title; prior catalog linked offer 909 contains two units, which does not alone disqualify an exact product photo.",
+        "directImageReviewed": true,
+        "visualEvidence": "Both 1000x1000 displayed images show white tube yellow cap, NDP Vitamin B9 Tone-up Cream 65ml/05, no person, but separate 진정·속광 톤업 and 미백 기능성 circles. Third gallery https://ndpskin.com/web/product/extra/small/202609/d7abe9add6ee8ad02ba71a1c26db9853.jpg shows cream texture only, no product; reject all three as thumbnails.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://ndpskin.com/member/agreement.html",
+        "rightsEvidence": "Article 22(2) prior consent for commercial and third-party use of mall-owned material; no authorization verified.",
+        "binaryHash": "unverified",
+        "automatedAccess": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find permitted exact 65ml package without external promotional text; no repeat review of these URLs."
+      }
+    },
+    "notes": "PR465 pilot contains all 16 technical records; no mapped photos for those IDs in current main, 7 existing approval records retained. No source policy approval, main write, deployment or ID/recommendation change. Current main CI running when initially checked; production search/recommendation rendering remains unverified. Latest collector completed and persisted; automatic attempts 0. Prior restricted references not re-collected."
   }
 }
