@@ -21452,5 +21452,133 @@
       "PR 529 and 890 already merged; PR 470 remains unmergeable. Existing 6-hour deployment not independently verified in this run; no main or deploy changes.",
       "Pilot 16 records retained. ByUR explicit commercial reuse restriction already in policy; not counted as new finding. CKD two new official references and image URLs; reader could not display either; source-specific contract restriction. LBB two actual visually reviewed images with exact catalog page identities, no new binary hash, no automatic host admission."
     ]
+  },
+  "photoReferenceResearch20261216_14": {
+    "checkedAt": "2026-12-16",
+    "runId": 49717427909,
+    "mainObserved": "5cdd234a08c5467c14d24688426abd5e11d95939",
+    "counts": {
+      "effectiveRows": 8754,
+      "missingImageReference": 3996,
+      "missingWithoutRegisteredSource": 3499,
+      "checkpoint": 3665,
+      "photoMap": 554,
+      "approvalRecords": 112,
+      "candidates": 389,
+      "technicalHold": 149,
+      "ready": 11,
+      "publicationCandidateCount": 443,
+      "attempted": 0,
+      "pythonTests": 97,
+      "appTests": 24,
+      "newVisualReferences": 1,
+      "newTechnicalApprovals": 0,
+      "newPublishedByThisRun": 0
+    },
+    "pilot465": {
+      "records": 16,
+      "priorVisualMatches": 14,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ],
+      "note": "Round Lab 250ml existing listing and two URLs unchanged; no duplicate collection; search surfaced only mismatched 150ml reference or existing retailer. Limited-edition Rataplan remains unresolved."
+    },
+    "records": {
+      "listed:801e06da72b0dafe6989e059": {
+        "identity": {
+          "brand": "소티스",
+          "name": "일루미네이팅 페이셜 클렌저",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/239/category/174/display/1/",
+          "officialUrl": null,
+          "id": "listed:801e06da72b0dafe6989e059"
+        },
+        "existingImage": "https://aespia.co.kr/web/product/big/202603/5fe5cc2e6b4d98ca2cee90ba6e1136aa.jpg",
+        "existingSha256": "e91c17c41c029170ea7c3da83b62718c1efbc697455c366c5561201fc739cca2",
+        "referencePage": "https://aespia.co.kr/product/%EC%9D%BC%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/239/category/174/display/1/",
+        "directImageReviewed": false,
+        "status": "web_reader_unavailable",
+        "evidence": "2026-12-16: Exact source page and previously collected image URL unavailable in web reader; no conclusion about actual image health. Existing decoded hash retained; no new binary verification.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted preview or alternate independently allowed source; do not repeat same binary collection."
+      },
+      "listed:d3783b2a1f0dbb64f3d65124": {
+        "identity": {
+          "brand": "소티스",
+          "name": "퓨어리티 로션",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%ED%93%A8%EC%96%B4%EB%A6%AC%ED%8B%B0-%EB%A1%9C%EC%85%98/86/category/174/display/1/",
+          "officialUrl": null,
+          "id": "listed:d3783b2a1f0dbb64f3d65124"
+        },
+        "existingImage": "https://aespia.co.kr/web/product/big/202201/c6ca29aa8c4b7575d7fd8829775b50b0.jpg",
+        "existingSha256": "a2810092c3b68eded610cb7f26764c93016f84ac5fbc7e91cadbac5a8e49da7a",
+        "referencePage": "https://aespia.co.kr/product/%ED%93%A8%EC%96%B4%EB%A6%AC%ED%8B%B0-%EB%A1%9C%EC%85%98/86/category/174/display/1/",
+        "directImageReviewed": false,
+        "status": "web_reader_unavailable",
+        "evidence": "2026-12-16: Exact source page and previously collected image URL unavailable in web reader; no conclusion about actual image health. Existing decoded hash retained; no new binary verification.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted preview or alternate independently allowed source; do not repeat same binary collection."
+      },
+      "listed:c609b4bc638cf37078424dce": {
+        "identity": {
+          "brand": "소티스",
+          "name": "울트라 리피드 SOS 세럼",
+          "volume": null,
+          "listingUrl": "https://aespia.co.kr/product/%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%94%BC%EB%93%9C-sos-%EC%84%B8%EB%9F%BC/137/category/175/display/1/",
+          "officialUrl": null,
+          "id": "listed:c609b4bc638cf37078424dce"
+        },
+        "existingImage": "https://aespia.co.kr/web/product/big/202603/219fb93bdb2ee72dd764627fd52361eb.jpg",
+        "existingSha256": "db9543a3fdbd08af85c00ea7b7f5909869b1c0c4992746eff7910d95591802d1",
+        "referencePage": "https://aespia.co.kr/product/%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%94%BC%EB%93%9C-sos-%EC%84%B8%EB%9F%BC/137/category/175/display/1/",
+        "directImageReviewed": false,
+        "status": "web_reader_unavailable",
+        "evidence": "2026-12-16: Exact source page and previously collected image URL unavailable in web reader; no conclusion about actual image health. Existing decoded hash retained; no new binary verification.",
+        "publicationAllowed": false,
+        "nextAction": "Use permitted preview or alternate independently allowed source; do not repeat same binary collection."
+      },
+      "listed:09660d8cc08d334218f4bc26": {
+        "identity": {
+          "id": "listed:09660d8cc08d334218f4bc26",
+          "brand": "AHC",
+          "name": "AHC 허브솔루션 레몬 토너 500ml",
+          "volume": null,
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165366",
+          "officialUrl": null
+        },
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165366",
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0016/A00000016536601ko.jpg?l=ko",
+        "retailerSku": "A000000165366",
+        "directImageReviewed": true,
+        "appearanceSuitable": true,
+        "visualEvidence": "Rendered original image: single pale yellow-green bottle with gold cap, label AHC HERB SOLUTION Lemon Toner and 500 ml / 16.90 fl. oz.; white background, no person or added advertising. Listing name and volume agree.",
+        "alternativePage": "https://item.gmarket.co.kr/Item?goodsCode=3948332689",
+        "alternativeEvidence": "Retailer title identifies same named 500ml product; image and current packaging not reviewed.",
+        "rightsStatus": "prior_permission_needed_for_commercial_reuse",
+        "rightsEvidence": "https://www.oliveyoung.co.kr/store/company/terms.do Article 29(2) restricts commercial reuse absent consent; https://www.oliveyoung.co.kr/store/company/legal.do distinguishes personal use from unauthorized reuse. Reference only; no collection authorization or publication approval.",
+        "sha256": null,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "nextAction": "Find separately permitted same-product photo, not another link to the restricted asset."
+      }
+    },
+    "publicationSchedule": {
+      "workflowActive": true,
+      "lastConfirmedRun": 49565814787,
+      "lastCreatedUtc": "2026-12-15T14:40:30Z",
+      "checkedAll488RunEntriesSinceUtc": "2026-12-15T15:03:00Z",
+      "subsequentPublicationRuns": 0,
+      "missedExpectedSlotsKST": [
+        "2026-12-16 04:15",
+        "2026-12-16 10:15"
+      ],
+      "note": "No independent publication dispatch; existing publication owner must verify scheduling and slot gate. No main writes."
+    },
+    "mainChanged": false,
+    "deploymentPerformed": false,
+    "productionBrowserVerified": false
   }
 }
