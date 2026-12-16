@@ -8,39 +8,45 @@ test.each([
     "listed:26bbc76190c4d1528ae121e2",
     "moisturizer",
     "513",
-    "70ml"
+    "70ml",
+    true
   ],
   [
     "listed:b97a2ec28e1a415d28584628",
     "toner",
     "492",
-    "130ml"
+    "130ml",
+    true
   ],
   [
     "listed:c3a2c4442d4e2e384a35f6ee",
     "cleanser",
     "396",
-    "130ml"
+    "130ml",
+    false
   ],
   [
     "listed:da64bc476a0ad07e82b59452",
     "serum",
     "1000000323",
-    "8ml × 4개입"
+    "8ml × 4개입",
+    false
   ],
   [
     "listed:ad2c21b50aca72b095d2b402",
     "moisturizer",
     "1000000043",
-    "50ml"
+    "50ml",
+    false
   ],
   [
     "listed:c8976b34df71016afd926390",
     "serum",
     "262",
-    "130ml"
+    "130ml",
+    false
   ]
-])("preserves search and routine identity for %s", (id, category, sourceProductId, volume) => {
+])("preserves search and routine identity for %s", (id, category, sourceProductId, volume, formulaAvailable) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, sourceProductId, volume, listingOnly: true, formulaVerified: false });
   expect(exactRoutineLookupProducts(product.name, category)).toContain(product);
@@ -49,5 +55,5 @@ test.each([
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   const recommendationSlot = category === "moisturizer" ? "cream" : category;
   expect(getRankedProductCandidates(recommendationSlot, 10).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(Boolean(readOfficialFormula(null, product))).toBe(formulaAvailable);
 });
