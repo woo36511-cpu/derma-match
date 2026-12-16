@@ -22956,5 +22956,84 @@
       "Latest collection schedule recovery requested review-only job; no duplicate run dispatched. Latest actual schedule run 49867512910 succeeded. Main schedule cron 20 * * * * exists but observed hourly schedule irregular; recovery actual collection run confirmed separately.",
       "Two previously researched VT IDs encountered via search were not added or approved. Image URL opening on Olive Young failed; no bypass. Three new official reference IDs are present in current actual export; no existing main official/bundled map entry. No change to product IDs, formulas, recommendation or deployment."
     ]
+  },
+  "photoReferenceResearch20261217_07": {
+    "checkedAt": "2026-12-17 KST 07시 회차",
+    "mainObserved": "7cde35ade2d653799c16a5987668edf3be944143",
+    "collection": {
+      "lastVerifiedRun": 49904340333,
+      "collect": "success",
+      "persist": "success",
+      "checkpointSha": "8ddadebb151e83926b1967a2605f9a81a3b5238a",
+      "checkpointIds": 3702,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "attempted": 0,
+      "freshReady": 0,
+      "retryReady": 0,
+      "effectiveRows": 8783,
+      "missingImageReference": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "readyCount": 0,
+      "metricsScope": "last actual collection report, not a new full export"
+    },
+    "publication": {
+      "latestScheduledRun": 49912305599,
+      "guard": "success; publication steps skipped, same-slot guard retained",
+      "mainPhotoMapCount": 571,
+      "productionAlias": "dearsince.vercel.app",
+      "productionDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
+      "productionAliasUnchanged": true,
+      "productionBrowserVerified": false,
+      "browserError": "Originating browser context required; public web reader inaccessible. Deployment list with project and known slug returned 404; no new deployment inferred or initiated."
+    },
+    "records": {
+      "listed:c594f1a43f619bb391feb1c4": {
+        "id": "listed:c594f1a43f619bb391feb1c4",
+        "brand": "SNP",
+        "name": "SNP 골드 콜라겐 엑스퍼트 크림 50ml",
+        "volume": "50ml",
+        "sourceType": "domestic_retailer_reference_only",
+        "referencePage": "https://www.ssg.com/item/itemView.ssg?itemId=2097002142799",
+        "observedProductNumber": "2097002142799",
+        "referenceImage": "https://sitem.ssgcdn.com/99/27/14/item/2097002142799_i1_1200.jpg",
+        "priorReference": "photoReferenceResearch20261217_05",
+        "visualEvidence": "Opened exact product-page linked image: single frosted cream jar, champagne-gold closed lid, SNP EXPERT CREAM GOLD COLLAGEN and 50 ml / 1.69 fl. oz. on label, white background; no people or added advertising. Matches prior official reference appearance and current retail catalog ID. Different composition from earlier open-jar official photo; authorship and underlying rights not inferred from appearance.",
+        "directImageReviewed": true,
+        "visualStatus": "reference_appearance_suitable",
+        "rightsPolicyUrl": "https://member.ssg.com/m/policies/terms.ssg",
+        "rightsStatus": "unverified_with_explicit_site_content_reuse_limit",
+        "rightsEvidence": "Article 26 restricts commercial reuse of content whose IP is owned by SSG without prior consent. Article 24 restricts abnormal programmatic service access. Exact image ownership and affirmative independent permission not established. Do not treat new CDN as permission.",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "sha256": null,
+        "binaryHashVerified": false,
+        "nextAction": "Seek separately permitted alternative, no repeat download of this exact reference image."
+      }
+    },
+    "additionalSources": {
+      "ampoule": {
+        "id": "listed:406f6fcb35863ba3951802fa",
+        "page": "https://www.lotteon.com/csearch/render/brand?collection_id=12&mallId=1&platform=m&render=nqapi&u1=P5776&u5=01&u6=1",
+        "status": "catalog title match only; exact detail/image unverified, not a candidate"
+      }
+    },
+    "approvalReconciliation": {
+      "totalApprovalRecords": 118,
+      "visualVerified": 115,
+      "sourceReviewOnly": 3,
+      "withOfficialOrBundledMap": 106,
+      "withoutMap": 12,
+      "knownRestrictedApprovalRecords": 10,
+      "otherTwo": [
+        "listed:6ee9ce825d65b656530fa6",
+        "listed:aff11229bf1c9588151b51"
+      ],
+      "actualDryRunReason": "source_reuse_restricted for both Bellflower Glowpick alternatives; no separately permitted source evidence. Preserve gate; do not infer independent rights from different host."
+    },
+    "notes": [
+      "PR #465 initial 16 retained (14 visual matches rights pending, one official source needed, one SKU variant hold). #529 and #890 already merged; #470 open/conflicted. Main schedule and disabled Vercel git auto-deploy confirmed.",
+      "New exact alternative image directly reviewed once; no new eligible automated source or publication approval. No main/production writes or duplicate workflow dispatch."
+    ]
   }
 }
