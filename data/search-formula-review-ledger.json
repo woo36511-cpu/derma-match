@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T06:49:31.258Z",
-  "catalogCommit": "dbf940e8853960d47050a3be512131cd8c1af529",
+  "updatedAt": "2026-12-16T07:07:10.731Z",
+  "catalogCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
   "previousVerifiedFormulaRecords": 475,
   "lastCheckedLookupId": "listed:c3a2c4442d4e2e384a35f6ee",
   "nextLookupIds": [
@@ -40050,12 +40050,17 @@
       ],
       "ingredientCount": 52,
       "version": "원더바스 국내 공식몰 상품 513의 현행 70ml 상세 전성분",
-      "status": "verified_domestic_formula_pr_open_ci_pending",
-      "publication": "pr_1041_ci_in_progress",
+      "status": "verified_active_in_main",
+      "publication": "merged_pr_1041",
       "publicationPr": 1041,
-      "publicationHead": "2e96b4368e5ae00f16c0ee99cae852bc1362f8fb",
+      "publicationHead": "6ff5c82a490614054f1cadf87a7704202db5324a",
       "sourceNormalization": "공식몰 동일 상세의 제품명·용량과 전성분 탭을 직접 연결. 다른 용량·해외판으로 전파하지 않음.",
-      "evidenceUrl": "https://wonderbath.com/product/detail.html?cate_no=289&display_group=1&product_no=513"
+      "evidenceUrl": "https://wonderbath.com/product/detail.html?cate_no=289&display_group=1&product_no=513",
+      "mergeCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
+      "validationRunIds": [
+        49737267021,
+        49737267032
+      ]
     },
     {
       "id": "listed:b97a2ec28e1a415d28584628",
@@ -40132,12 +40137,17 @@
       ],
       "ingredientCount": 57,
       "version": "원더바스 국내 공식몰 상품 492의 현행 130ml 상세 전성분",
-      "status": "verified_domestic_formula_pr_open_ci_pending",
-      "publication": "pr_1041_ci_in_progress",
+      "status": "verified_active_in_main",
+      "publication": "merged_pr_1041",
       "publicationPr": 1041,
-      "publicationHead": "2e96b4368e5ae00f16c0ee99cae852bc1362f8fb",
+      "publicationHead": "6ff5c82a490614054f1cadf87a7704202db5324a",
       "sourceNormalization": "공식몰 동일 상세의 제품명·용량과 전성분 탭을 직접 연결. 다른 용량·해외판으로 전파하지 않음.",
-      "evidenceUrl": "https://wonderbath.com/product/new-%EB%A0%88%EB%AA%AC-%EB%B9%84%ED%83%80-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-130ml/492/"
+      "evidenceUrl": "https://wonderbath.com/product/new-%EB%A0%88%EB%AA%AC-%EB%B9%84%ED%83%80-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-130ml/492/",
+      "mergeCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
+      "validationRunIds": [
+        49737267021,
+        49737267032
+      ]
     },
     {
       "id": "listed:c3a2c4442d4e2e384a35f6ee",
@@ -40161,15 +40171,15 @@
   ],
   "counts": {
     "searchEligible": 8704,
-    "verifiedInMain": 547,
-    "pendingInMain": 8157,
-    "verifiedLedgerOnly": 8,
-    "countBasis": "직전 전체 검색 감사 8,704건 기준. 이번 회차 PR #1035 병합으로 main 직접 전성분 연결 1건 증가(verifiedRoutineFormulas.json 직접 키 476개); 검색 카탈로그 수는 변경하지 않음."
+    "verifiedInMain": 549,
+    "pendingInMain": 8155,
+    "verifiedLedgerOnly": 6,
+    "countBasis": "검색 대상 8,704건 기준. PR #1041 병합으로 국내 공식 전체 전성분이 확인된 원더바스 검색 ID 2건을 main에 직접 연결해 verifiedInMain 547→549, pendingInMain 8,157→8,155, ledger-only 8→6으로 갱신. 검색 카탈로그 수는 변경하지 않음."
   },
   "catalogCountCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
   "lastBatch": {
-    "checkedAt": "2026-12-16T05:42:00Z",
-    "catalogCommit": "dbf940e8853960d47050a3be512131cd8c1af529",
+    "checkedAt": "2026-12-16T07:07:10.731Z",
+    "catalogCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
     "lookupIds": [
       "listed:26bbc76190c4d1528ae121e2",
       "listed:b97a2ec28e1a415d28584628",
@@ -40185,22 +40195,25 @@
     ],
     "existingHoldsRechecked": [],
     "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:26bbc76190c4d1528ae121e2",
+      "listed:b97a2ec28e1a415d28584628"
+    ],
     "counts": {
       "newlyVerifiedSources": 2,
       "correctedPreviouslyReviewedSources": 0,
       "newHolds": 1,
       "existingHoldsRechecked": 0,
       "reused": 0,
-      "newlyMerged": 0,
-      "pendingInMain": 8157
+      "newlyMerged": 2,
+      "pendingInMain": 8155
     },
     "nextLookupIds": [
       "listed:da64bc476a0ad07e82b59452",
       "listed:ad2c21b50aca72b095d2b402",
       "listed:c8976b34df71016afd926390"
     ],
-    "mergeStatus": "pr_1041_fresh_ci_in_progress_after_stale_expectation_fix",
+    "mergeStatus": "pr_1041_merged",
     "validation": {
       "pr": 1041,
       "head": "6ff5c82a490614054f1cadf87a7704202db5324a",
@@ -40236,11 +40249,36 @@
           "formulaPublicationReplayReadOnly": 49737267032,
           "status": "in_progress"
         }
+      },
+      "mergeCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
+      "freshRuns": {
+        "productAndAppRegression": {
+          "id": 49737267021,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "formulaPublicationReplayReadOnly": {
+          "id": 49737267032,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      },
+      "mainWriteGuard": {
+        "checkedAt": "2026-12-16T07:07:10.731Z",
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "activeSixHourCatalogPublicationRuns": [],
+        "result": "clear"
       }
     },
     "productionDeploymentRequested": false
   },
-  "mergeCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
+  "mergeCommit": "19c00a30e40baf8612b6edccca4a06516c525d1d",
   "countMethod": "직전 전체 검색 감사 수치에서 PR #1016의 검색 전용 5건을 searchEligible에 더하고, PR #1018의 검수 전성분 4건을 verifiedInMain에 반영한 증분 집계. 이번에 공식 원문을 확인한 상품 190~193 네 건은 아직 공용 전성분 PR 미작성이라 verifiedLedgerOnly로 유지.",
   "outOfScopeLookupIds": [
     {
@@ -50053,25 +50091,7 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [
-    {
-      "pr": 1041,
-      "head": "6ff5c82a490614054f1cadf87a7704202db5324a",
-      "lookupIds": [
-        "listed:26bbc76190c4d1528ae121e2",
-        "listed:b97a2ec28e1a415d28584628"
-      ],
-      "status": "fresh_ci_in_progress_after_test_expectation_fix",
-      "previousFailedRunIds": [
-        49728495427,
-        49728495467
-      ],
-      "freshRunIds": [
-        49737267021,
-        49737267032
-      ]
-    }
-  ],
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:da64bc476a0ad07e82b59452",
@@ -50086,7 +50106,7 @@
     "sourceFindings": [
       "원더바스 어성초 클레이 팩 클렌저 130ml은 공식 전성분 칸이 추출물 20개만 공개해 전체 처방 정정 고시 또는 동일 국내 라벨 필요.",
       "다음 신규 검색 대기는 울트라브이 2종과 원더바스 멜라 3X 샷 토닝 앰플 130ml.",
-      "PR #1041 최초 최신 head의 두 실패는 전성분 데이터가 아니라 기존 null 기대 회귀 테스트 때문이며, head 6ff5c82에서 정확 두 ID만 연결 성공을 기대하도록 수정 후 전체 CI와 읽기 전용 게시 재현을 다시 확인 중."
+      "PR #1041은 최초 실패한 기존 null 기대 테스트를 수정했고, 최신 head 전체 앱 회귀 49737267021 및 읽기 전용 게시 재현 49737267032 성공, 5상태 게시 가드 통과 후 merge commit 19c00a30으로 병합됨."
     ]
   }
 }
