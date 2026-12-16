@@ -21952,5 +21952,88 @@
     "newPublishedByThisRun": 0,
     "productionVisualVerification": "unverified",
     "notes": "No main or deployment change. Existing 16 pilot records and all previous ledger records retained. Prior publication-ready 16 already in main; latest dry run ready=0, no new automatic attempts. No access bypass or permission inferred."
+  },
+  "photoReferenceResearch20261216_20": {
+    "checkedAt": "2026-12-16T20:24:39+09:00",
+    "mainObserved": "e21a259f6b0362c72844efca45bfc336461f7367",
+    "collectionRun": 49773684952,
+    "checkpointBlob": "abe9f3c5d1a59f90c7ced7a7d25aa6e952d58d15",
+    "metrics": {
+      "checkpointCount": 3678,
+      "reviewRequired": 389,
+      "technicalHold": 149,
+      "auditOnly": 3140,
+      "sourceResearchQueue": 3492,
+      "publicationReviewCandidates": 448,
+      "publicationReady": 0,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "pythonTestsPassed": 98,
+      "appTestsPassed": 24,
+      "approvalCount": 117,
+      "mainPhotoMapCount": 570,
+      "productionCommitPhotoMapCount": 554
+    },
+    "sourceQueueActions": {
+      "find_exact_product_source": 2070,
+      "find_independent_alternative_source": 193,
+      "clarify_product_offer_before_photo": 869,
+      "identify_brand_and_product": 360
+    },
+    "productionVerification": {
+      "deploymentId": "dpl_9RAhKpNk9mrjbvT7AMP79eZzawyR",
+      "commit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
+      "readyState": "READY",
+      "newPhotoMapEntriesNotDeployed": 16,
+      "latestMainRegressionRun": 49781292704,
+      "latestMainRegressionConclusion": "success",
+      "actualSearchAndRecommendationPhotoLoading": "unverified",
+      "deploymentLedgerNextEligibleAt": "2026-12-16T13:23:48.246Z",
+      "note": "Deployment ledger request timestamp differs from Vercel creation timestamp 2026-12-16T04:43:48.246Z; preserve conservative gate until deployment owner reconciles. No deployment request."
+    },
+    "records": {
+      "listed:692d7235e44272db440544f8": {
+        "status": "visual_reference_only",
+        "brand": "AHC",
+        "name": "리뉴에이지 토탈 너리싱 토너",
+        "volume": "130ml",
+        "referencePage": "https://catalog.11st.co.kr/pc/19101859?poc=pc&sortCds=DLV_INCLUDE",
+        "referenceImage": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/cat/25/1/0/1/8/5/9/hNSFM/19101859_2.jpg",
+        "sourceType": "retailer_catalog",
+        "directImageReviewed": true,
+        "visualEvidence": "Rendered 600x600 photo, AHC RENEW-AGE Total Nourishing Toner and 130 ml printed on one gold bottle. White background, no person or separate promotional text. Catalog title and size match.",
+        "rightsStatus": "restricted_or_unconfirmed_reference_only",
+        "rightsPolicyUrl": "https://www.11st.co.kr/annc/AnncMainPreview.tmall?anncCd=01&method=getProvision",
+        "rightsEvidence": "Article 17(6)-(7) reserves platform copyright and assigns responsibility for reuse without consent. No independent license verified.",
+        "binaryHash": "unverified",
+        "automatedAccess": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find alternative licensed or official image; do not repeat this review."
+      },
+      "listed:974cfbc4e0164f94d9014cd4": {
+        "status": "visual_reference_only",
+        "brand": "AHC",
+        "name": "바이탈 골든 콜라겐 크림",
+        "volume": "50g",
+        "referencePage": "https://m.gsshop.com/prd/prd.gs?bnclick=jbp-j01_jbst01_JbpBestItems&iid=tW3klVA3DvRCw&mseq=421964&prdid=1088602629&rank=68",
+        "referenceImage": "https://asset.m-gs.kr/prod/1088602629/1/550",
+        "alternativeReferenceImage": "https://asset.m-gs.kr/prod/1088602629/2/550",
+        "sourceType": "retailer",
+        "sourceProductId": "1088602629",
+        "directImageReviewed": true,
+        "visualEvidence": "Both original images rendered; gold AHC VITAL GOLDEN COLLAGEN CREAM tube labeled 50 g, no person or separate promotional text. Retailer states old/new packaging randomly shipped, contents unchanged. Catalog variant not confirmed.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://m.gsshop.com/m/mygsshop/articleGuide.gs",
+        "rightsEvidence": "Article 23 restricts commercial reuse of mall-owned IP without consent; ownership/permission for image not established.",
+        "binaryHash": "unverified",
+        "automatedAccess": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Confirm packaging variant and find unrestricted alternative."
+      }
+    },
+    "newDirectVisualReviews": 2,
+    "newTechnicalApprovals": 0,
+    "newPublishedByThisRun": 0,
+    "notes": "Prior 16 pilot records retained. Regression and persistence succeeded for prior queue fix. No main write, deployment, ID or recommendation changes."
   }
 }
