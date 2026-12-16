@@ -22134,5 +22134,107 @@
       }
     },
     "notes": "Three IDs absent from current main photo map, approvals, checkpoint, and earlier research ledger. New sources are reference only. No host permission, production deployment, or approval change. Production display unverified. Current collector code already reads referencePage/referenceImage and sourceReferences; no duplicate implementation."
+  },
+  "photoReferenceResearch20261216_22": {
+    "checkedAt": "2026-12-16T22:22:46+09:00",
+    "mainObserved": "4178292a8aac26a2bfce4898178dff757a727e2e",
+    "collectionRun": 49796369184,
+    "checkpointBlob": "cab5eba12f4e0672fcdbec95587351a506244f96",
+    "metrics": {
+      "effectiveRows": 8763,
+      "missingImageReference": 3980,
+      "missingWithoutRegisteredSource": 3492,
+      "checkpointCount": 3681,
+      "reviewRequired": 389,
+      "technicalHold": 149,
+      "auditOnly": 3143,
+      "publicationReviewCandidates": 448,
+      "publicationReady": 0,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "pythonTestsPassed": 98,
+      "appTestsPassed": 24,
+      "approvalCount": 117,
+      "mainPhotoMapCount": 570,
+      "productionMapCount": 554,
+      "newReferenceProducts": 3,
+      "newVisualApprovals": 0
+    },
+    "sourceGapActions": {
+      "find_exact_product_source": 2065,
+      "find_independent_alternative_source": 198,
+      "clarify_product_offer_before_photo": 869,
+      "identify_brand_and_product": 360
+    },
+    "production": {
+      "deploymentId": "dpl_9RAhKpNk9mrjbvT7AMP79eZzawyR",
+      "sha": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
+      "state": "READY",
+      "actualSearchAndRecommendationRendering": "unverified"
+    },
+    "records": {
+      "listed:65a53468442fb98b5d1aeecf": {
+        "status": "restricted_reference_only",
+        "brand": "SVR",
+        "name": "피지오퓨어 젤리 무쌍",
+        "volume": "400ml",
+        "referencePage": "https://fr.svr.com/collections/physiopure/products/physiopure-gelee-moussante-23",
+        "sourceReferences": [
+          {
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=9000002&goodsNo=A000000230939&t_click=%EB%B2%A0%EC%8A%A4%ED%8A%B8_%EC%83%81%ED%92%88%EC%83%81%EC%84%B8&t_number=6&t_page=%EB%B8%8C%EB%9E%9C%EB%93%9C%EA%B4%80&trackingCd=BrandA015737_Best"
+          },
+          {
+            "url": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000769069444&salestrNo=6005&siteNo=6004"
+          }
+        ],
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0023/A00000023093903ko.jpg?l=ko",
+        "evidence": "Latest actual search export queue includes this ID. French official product lists 400/200/100ml, Korean retailer A000000230939 and SSG official-import listing 1000769069444 confirm 400ml. No direct visual inspection or decoding; domestic packaging equivalence unverified. Retail URL from indexed product page, not downloaded.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://fr.svr.com/pages/mentions-legales",
+        "rightsEvidence": "Article 6 requires express written permission for reuse; French official site reference only. Retailer reuse not authorized.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact 400ml domestic package photo; do not register restricted host."
+      },
+      "listed:0e6593235f02663c6ea8cf24": {
+        "status": "restricted_reference_only",
+        "brand": "SVR",
+        "name": "시카비트+ 크림 HPPI",
+        "volume": "40ml",
+        "referencePage": "https://fr.svr.com/collections/cicavit/products/cicavit-creme-hppi",
+        "sourceReferences": [
+          {
+            "url": "https://www.ssg.com/disp/brandShop.ssg?brandId=2011012644"
+          }
+        ],
+        "evidence": "French official product page lists 100ml and 40ml. Korean official-import brand shop lists 40ml. Do not substitute 100ml or the hand-application image described by the official page. No image binary or actual visual review; exact domestic packaging unverified.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://fr.svr.com/pages/conditions-generales-de-vente",
+        "rightsEvidence": "Article 14 restricts image reproduction/use without express written permission.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find authorized 40ml product photo, excluding hand/application and other sizes."
+      },
+      "listed:32bb036b7e8fad2679d6277f": {
+        "status": "restricted_reference_only",
+        "brand": "SVR",
+        "name": "센시파인 뉴트리밤",
+        "volume": "40ml",
+        "referencePage": "https://uk.svr.com/products/sensifine-nutri-baume?variant=32457957343322",
+        "sourceReferences": [
+          {
+            "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2011012644"
+          }
+        ],
+        "evidence": "UK official variant 32457957343322 confirms 40ml. Korean official-import brand shop lists 40ml + gift; not proof of exact domestic package or photo suitability. No direct image review or download.",
+        "rightsStatus": "restricted_reference_only",
+        "rightsPolicyUrl": "https://uk.svr.com/pages/legal-2026",
+        "rightsEvidence": "Intellectual property notice requires express written permission for reuse of site images.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted exact domestic 40ml product-only photo; avoid gift/variant confusion."
+      }
+    },
+    "notes": "All 3 IDs absent from latest photo map, checkpoint and earlier audit ledger. Source lookup only via publicly indexed pages. No restricted image download, new host authorization, approval, main merge, deployment or schedule change. Existing pilot 16 records retained; 7 approval records exist, none of those 16 in main photo map at this check; existing candidate/rights and variant holds retained. Main has 16 more mappings than current production commit. Existing publication owner handles six-hour deployment; no separate request."
   }
 }
