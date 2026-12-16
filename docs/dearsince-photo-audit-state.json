@@ -21020,5 +21020,60 @@
     "newPublished": 0,
     "productionVisualVerification": "unverified",
     "notes": "Source discovery plan is only 10 rows versus 3499 missing registered sources; actual queue empty, not a failed image decoder. No main, product ID, recommendation, deployment, or schedule change."
+  },
+  "photoPublicationVerification20261216_10": {
+    "checkedAtKST": "2026-12-16 10시 회차",
+    "collectionRun": 49687004262,
+    "collectJob": 153050808173,
+    "persistJob": 153052144338,
+    "checkpointCommit": "e9bf8c0e782217417a37913230cd02bb5b9237cf",
+    "checkpointCount": 3656,
+    "metrics": {
+      "effectiveRows": 8745,
+      "missingImageReference": 3996,
+      "missingWithoutRegisteredSource": 3499,
+      "sourceDiscoveryPlanRows": 10,
+      "unknownBrandSourceGap": 489,
+      "excludedNonSingleListingRows": 869,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "reviewRequired": 389,
+      "technicalHold": 149,
+      "publicationReady": 7,
+      "publicationCandidateCount": 441,
+      "publicationReviewQueue": 434,
+      "mainPhotoMapCount": 554,
+      "pythonTests": 94,
+      "appTests": 24
+    },
+    "pilot465": {
+      "count": 16,
+      "previousVisualReferenceMatches": 14,
+      "unresolvedIds": [
+        "listed:cfcbb74bd13c2020de4e5194",
+        "listed:4f8b144d072ad8fe989e6301"
+      ],
+      "newVisualMatches": 0
+    },
+    "referencesReused": [
+      "listed:10be02daf5b129a074122",
+      "lookup:vt:1843",
+      "lookup:vt:1914",
+      "listed:6ee9ce825d65b656530fa6"
+    ],
+    "sourceChecks": {
+      "vtTerms": "https://www.vt-cosmetics.com/member/agreement.html — Articles 11 and 13 restrict reuse without consent; existing reference records reused, no new image approval",
+      "vtRefillExcluded": "https://www.vt-cosmetics.com/product/detail.html?cate_no=513&display_group=1&product_no=2030 — refill product distinct from 1914",
+      "bellflowerRobots": "unavailable in web reader; no authorization",
+      "roundlab250": "same previously documented Olive Young ID and URLs, no duplicate collection"
+    },
+    "newCandidateCount": 0,
+    "newApprovalCount": 0,
+    "productionBrowserVerified": false,
+    "change": "Add bounded sourceResearchQueue covering actual missing-source rows including retailer-only listings, prior references and exact official catalog hints. No network access or permission granted by the queue. New regression tests pending actual CI; not counted as collection success.",
+    "mainChanged": false,
+    "deploymentPerformed": false
   }
 }

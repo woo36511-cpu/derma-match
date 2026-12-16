@@ -527,6 +527,43 @@ class SourceDiscoveryPlanTests(unittest.TestCase):
         self.assertEqual(source_discovery_plan([p],{}, {},set(),{},directory),[])
 
 
+class SourceResearchQueueTests(unittest.TestCase):
+    def test_missing_retailer_only_rows_are_actionable_without_permission(self):
+        p={**P,'category':'serum','listingUrl':'https://retailer.example/product/42'}
+        q=source_research_queue([p],{}, {},set(),{}, {})
+        self.assertEqual(q['total'],1)
+        row=q['rows'][0]
+        self.assertEqual(row['action'],'find_exact_product_source')
+        self.assertFalse(row['collectionAuthorized'])
+        self.assertFalse(row['publicationAllowed'])
+        self.assertIsNone(collection_source(p,{}))
+
+    def test_exact_catalog_hint_is_not_automatic_cross_id_approval(self):
+        p={**P,'category':'serum','listingUrl':'https://retailer.example/product/42'}
+        official={**p,'id':'lookup:rataplan:113','officialUrl':U,'sourceMarket':'KR'}
+        expansion={'market':'KR','provenance':'official_listing_identity_only','products':[official]}
+        q=source_research_queue([p],{}, {},set(),expansion,{})
+        self.assertEqual(q['rows'][0]['referenceCandidates'],[U])
+        self.assertFalse(q['rows'][0]['collectionAuthorized'])
+        self.assertEqual(source_research_queue([{**p,'volume':'30ml'}],{}, {},set(),expansion,{})['rows'][0]['referenceCandidates'],[])
+        previous={'round':{'records':{p['id']:{'sourcePage':U}}}}
+        row=source_research_queue([p],{}, {},set(),expansion,previous)['rows'][0]
+        self.assertEqual(row['referenceCandidates'],[])
+        self.assertEqual(row['action'],'find_independent_alternative_source')
+
+    def test_preserves_restrictions_existing_images_and_batch_limit(self):
+        p={**P,'category':'serum','listingUrl':U}
+        other={**p,'id':'listed:2','category':'sunscreen'}
+        policy={P['brand']:{'collectionAccessDenied':True}}
+        q=source_research_queue([other,p],{},policy,set(),{}, {},limit=1)
+        self.assertEqual(q['total'],2)
+        self.assertEqual(q['rows'][0]['id'],p['id'])
+        self.assertEqual(q['rows'][0]['action'],'find_independent_alternative_source')
+        self.assertFalse(q['rows'][0]['publicationAllowed'])
+        self.assertEqual(source_research_queue([p],{p['id']:I},policy,set(),{}, {})['total'],0)
+        self.assertEqual(source_research_queue([p],{},policy,{p['id']},{}, {})['total'],0)
+
+
 class ExistingSourceFallbackTests(unittest.TestCase):
     def test_existing_approved_listing_not_masked_by_unapproved_official_url(self):
         p={**P,'officialUrl':'https://unknown.example/item/113','listingUrl':U}
