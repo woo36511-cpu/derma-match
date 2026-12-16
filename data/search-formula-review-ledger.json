@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T05:42:00Z",
-  "catalogCommit": "6ced488b17c8e77fb16b85f6a46ca9a4201b8127",
+  "updatedAt": "2026-12-16T06:49:31.258Z",
+  "catalogCommit": "dbf940e8853960d47050a3be512131cd8c1af529",
   "previousVerifiedFormulaRecords": 475,
   "lastCheckedLookupId": "listed:c3a2c4442d4e2e384a35f6ee",
   "nextLookupIds": [
@@ -40169,7 +40169,7 @@
   "catalogCountCommit": "d03a6b90523cd1624fd284c64bec269589d3fbf9",
   "lastBatch": {
     "checkedAt": "2026-12-16T05:42:00Z",
-    "catalogCommit": "6ced488b17c8e77fb16b85f6a46ca9a4201b8127",
+    "catalogCommit": "dbf940e8853960d47050a3be512131cd8c1af529",
     "lookupIds": [
       "listed:26bbc76190c4d1528ae121e2",
       "listed:b97a2ec28e1a415d28584628",
@@ -40200,10 +40200,10 @@
       "listed:ad2c21b50aca72b095d2b402",
       "listed:c8976b34df71016afd926390"
     ],
-    "mergeStatus": "pr_1041_open_ci_in_progress",
+    "mergeStatus": "pr_1041_fresh_ci_in_progress_after_stale_expectation_fix",
     "validation": {
       "pr": 1041,
-      "head": "2e96b4368e5ae00f16c0ee99cae852bc1362f8fb",
+      "head": "6ff5c82a490614054f1cadf87a7704202db5324a",
       "formulaRows": [
         {
           "id": "listed:26bbc76190c4d1528ae121e2",
@@ -40220,6 +40220,22 @@
         "id": "listed:c3a2c4442d4e2e384a35f6ee",
         "observedIngredientCount": 20,
         "result": "full_formula_unconfirmed"
+      },
+      "previousFailedRuns": {
+        "productAndAppRegression": 49728495427,
+        "formulaPublicationReplayReadOnly": 49728495467,
+        "affectedLookupIdsBeforeAndAfter": [
+          "listed:26bbc76190c4d1528ae121e2",
+          "listed:b97a2ec28e1a415d28584628"
+        ],
+        "cause": "기존 wonderbathUltraVDomesticLookup.test.js가 새로 검수 연결된 두 정확 ID에도 readOfficialFormula=null을 계속 기대함.",
+        "resolution": "두 검수 ID만 공식 전성분 연결을 기대하고 클렌저·울트라브이·기타 미검수 ID는 null 기대를 유지하도록 회귀 테스트 수정.",
+        "correctedHead": "6ff5c82a490614054f1cadf87a7704202db5324a",
+        "freshRuns": {
+          "productAndAppRegression": 49737267021,
+          "formulaPublicationReplayReadOnly": 49737267032,
+          "status": "in_progress"
+        }
       }
     },
     "productionDeploymentRequested": false
@@ -50040,12 +50056,20 @@
   "openFormulaPublications": [
     {
       "pr": 1041,
-      "head": "2e96b4368e5ae00f16c0ee99cae852bc1362f8fb",
+      "head": "6ff5c82a490614054f1cadf87a7704202db5324a",
       "lookupIds": [
         "listed:26bbc76190c4d1528ae121e2",
         "listed:b97a2ec28e1a415d28584628"
       ],
-      "status": "ci_in_progress"
+      "status": "fresh_ci_in_progress_after_test_expectation_fix",
+      "previousFailedRunIds": [
+        49728495427,
+        49728495467
+      ],
+      "freshRunIds": [
+        49737267021,
+        49737267032
+      ]
     }
   ],
   "nextBatchResearch": {
@@ -50062,7 +50086,7 @@
     "sourceFindings": [
       "원더바스 어성초 클레이 팩 클렌저 130ml은 공식 전성분 칸이 추출물 20개만 공개해 전체 처방 정정 고시 또는 동일 국내 라벨 필요.",
       "다음 신규 검색 대기는 울트라브이 2종과 원더바스 멜라 3X 샷 토닝 앰플 130ml.",
-      "PR #1041은 최신 head 전체 CI와 읽기 전용 게시 재현 성공 후에만 병합."
+      "PR #1041 최초 최신 head의 두 실패는 전성분 데이터가 아니라 기존 null 기대 회귀 테스트 때문이며, head 6ff5c82에서 정확 두 ID만 연결 성공을 기대하도록 수정 후 전체 CI와 읽기 전용 게시 재현을 다시 확인 중."
     ]
   }
 }
