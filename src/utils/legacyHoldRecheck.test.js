@@ -39,3 +39,19 @@ test("actual legacy hold reevaluation, independent official evidence and ID-pres
  expect(JSON.stringify({approvals,formulas,evidenceById})).toBe(before);
  console.log("LEGACY_RECHECK_ACTUAL "+JSON.stringify({counts:result.counts,results:result.results,restorationProposals:result.proposed.map(x=>({lookupId:x.lookupId,existingId:x.existingId,scope:x.profile.recommendationScope})),newAfterSimulatedRestoration:fresh.added.map(p=>p.lookupId),approvalEffect:"proposal_only"}));
 });
+
+test("actual 1301 first approval order preserves 1391 ID as separate variant review without duplicate recommendation",()=>{
+ const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck};
+ const id="lookup:bioderma:1301";
+ const {results}=recheckLegacyHolds(args);
+ expect(results.find(x=>x.lookupId==="lookup:bioderma:1391")).toBeDefined();
+ // A reviewed 500ml representative is a hypothetical sequence, not a published approval.
+ const prior=approvals.filter(x=>x.lookupId!=="lookup:bioderma:1391");
+ const fresh=proposeApprovals({...args,approvals:prior,occupiedProducts:[...products,reviewedSunscreen],basicRecords:basicRegistry.records});
+ const representative=fresh.added.find(p=>p.lookupId===id);
+ expect(representative).toBeDefined();
+ const result=recheckLegacyHolds({...args,approvals:[...approvals,representative]});
+ expect(result.results.find(x=>x.lookupId==="lookup:bioderma:1391")?.status).toBe("ready_for_variant_link_review");
+ expect(result.variantReview.find(x=>x.lookupId==="lookup:bioderma:1391")).toMatchObject({existingId:107,representativeLookupId:id,sameFormulationConfirmed:false,approvalEffect:"none"});
+ expect(result.proposed.some(x=>x.lookupId==="lookup:bioderma:1391")).toBe(false);
+});
