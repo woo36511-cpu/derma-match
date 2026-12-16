@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:48:26.084Z",
+  "updatedAt": "2026-12-16T15:44:04.502Z",
   "catalogCommit": "8844464b04102d3ff0bb25db2e060e7517606444",
   "previousVerifiedFormulaRecords": 485,
-  "lastCheckedLookupId": "listed:899cb35d6b20d37949510a0f",
+  "lastCheckedLookupId": "listed:1ce242e4ee81a2622f042768",
   "nextLookupIds": [
-    "listed:3c8b28e9b88792fa4485d5e4",
-    "listed:37b24037b7739d130d2b25f9",
-    "listed:7ad3b7289b7cdce153f0ae43",
-    "listed:1ce242e4ee81a2622f042768"
+    "listed:5ac4eed8de92c29b2be05ef4",
+    "listed:e00dafe424f2823beb558972",
+    "listed:5dfac2976537f8dcf33f5df5",
+    "listed:4937b1af2b4fc989d733944c"
   ],
   "deferredLookupIds": [
     {
@@ -41091,55 +41091,62 @@
   },
   "catalogCountCommit": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
   "lastBatch": {
-    "checkedAt": "2026-12-16T14:48:26.084Z",
+    "checkedAt": "2026-12-16T15:44:04.502Z",
     "catalogCommit": "8844464b04102d3ff0bb25db2e060e7517606444",
     "lookupIds": [
-      "listed:b0579c1e704c6ea31d25f252",
-      "listed:0c5643eae548548ddf1bcb8c",
-      "listed:460cac629ae177ed39de2bd4",
-      "listed:899cb35d6b20d37949510a0f"
-    ],
-    "newlyVerifiedSourceIds": [],
-    "newHolds": [
-      "listed:b0579c1e704c6ea31d25f252",
-      "listed:0c5643eae548548ddf1bcb8c",
-      "listed:460cac629ae177ed39de2bd4",
-      "listed:899cb35d6b20d37949510a0f"
-    ],
-    "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [
-      "listed:3e939419099ca5435bc38420",
-      "listed:ca5b02576eb692158cf96d56"
-    ],
-    "counts": {
-      "newlyVerifiedSources": 0,
-      "newHolds": 4,
-      "reused": 0,
-      "newlyMerged": 2,
-      "pendingInMain": 8154
-    },
-    "nextLookupIds": [
       "listed:3c8b28e9b88792fa4485d5e4",
       "listed:37b24037b7739d130d2b25f9",
       "listed:7ad3b7289b7cdce153f0ae43",
       "listed:1ce242e4ee81a2622f042768"
     ],
-    "mergeStatus": "merged_pr_1058_main_awaiting_production_handoff",
+    "newlyVerifiedSourceIds": [
+      "listed:3c8b28e9b88792fa4485d5e4",
+      "listed:37b24037b7739d130d2b25f9",
+      "listed:7ad3b7289b7cdce153f0ae43",
+      "listed:1ce242e4ee81a2622f042768"
+    ],
+    "newHolds": [],
+    "reusedExistingVerifiedEvidence": [],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 4,
+      "newHolds": 0,
+      "reused": 0,
+      "newlyMerged": 0,
+      "pendingInMain": 8154
+    },
+    "nextLookupIds": [
+      "listed:5ac4eed8de92c29b2be05ef4",
+      "listed:e00dafe424f2823beb558972",
+      "listed:5dfac2976537f8dcf33f5df5",
+      "listed:4937b1af2b4fc989d733944c"
+    ],
+    "mergeStatus": "awaiting_pr_1063_ci",
     "validation": {
-      "pr": 1058,
-      "head": "647c11601ac610c860cb5339b9bd7fe44e6d3734",
-      "mergeCommit": "8844464b04102d3ff0bb25db2e060e7517606444",
-      "workflowRuns": [
-        49810589385,
-        49810589315,
-        49810589172,
-        49810589349,
-        49810589325,
-        49810589424,
-        49810589238,
-        49810589561
-      ],
-      "allConclusions": "success"
+      "pr": 1063,
+      "head": "36f8356adea5448721bc9e3c70e4262469a50677",
+      "formulaRows": [
+        {
+          "id": "listed:3c8b28e9b88792fa4485d5e4",
+          "ingredientCount": 12,
+          "hash": 2957663160
+        },
+        {
+          "id": "listed:37b24037b7739d130d2b25f9",
+          "ingredientCount": 12,
+          "hash": 790940858
+        },
+        {
+          "id": "listed:7ad3b7289b7cdce153f0ae43",
+          "ingredientCount": 11,
+          "hash": 2806265600
+        },
+        {
+          "id": "listed:1ce242e4ee81a2622f042768",
+          "ingredientCount": 15,
+          "hash": 522040862
+        }
+      ]
     },
     "productionDeploymentRequested": false
   },
@@ -51300,13 +51307,25 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [],
+  "openFormulaPublications": [
+    {
+      "pr": 1063,
+      "head": "36f8356adea5448721bc9e3c70e4262469a50677",
+      "lookupIds": [
+        "listed:3c8b28e9b88792fa4485d5e4",
+        "listed:37b24037b7739d130d2b25f9",
+        "listed:7ad3b7289b7cdce153f0ae43",
+        "listed:1ce242e4ee81a2622f042768"
+      ],
+      "status": "awaiting_ci_and_read_only_replay"
+    }
+  ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:3c8b28e9b88792fa4485d5e4",
-      "listed:37b24037b7739d130d2b25f9",
-      "listed:7ad3b7289b7cdce153f0ae43",
-      "listed:1ce242e4ee81a2622f042768"
+      "listed:5ac4eed8de92c29b2be05ef4",
+      "listed:e00dafe424f2823beb558972",
+      "listed:5dfac2976537f8dcf33f5df5",
+      "listed:4937b1af2b4fc989d733944c"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
@@ -51314,8 +51333,7 @@
       "listed:9f1c45cbbe49ffcb62284284"
     ],
     "sourceFindings": [
-      "원진이펙트 4건은 공식 상품·용량·상품번호 확인. 공개 본문에서 전체 전성분을 읽지 못해 검수 완료로 활성화하지 않음.",
-      "웰라쥬 80mL 크림·300mL 토너는 PR #1058, main 8844464b04102d3ff0bb25db2e060e7517606444로 병합. 필링 솔루션 분류 불일치 보류는 유지."
+      "브랜드 조사 원장의 이전 미처리 인계품을 현재 검색 등록과 대조. AHC 프렙 리셋 클렌징 폼은 판매처 고시의 성분명이 달라 국내 제품 라벨을 우선 확인."
     ]
   }
 }
