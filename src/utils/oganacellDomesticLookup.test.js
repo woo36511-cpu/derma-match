@@ -30,15 +30,13 @@ test.each([
   expect(getRankedProductCandidates(category, 5).map(candidate => candidate.id)).not.toContain(id);
 });
 
-test.each([
-  "listed:5bfdba56b64570c4b04f03fa",
-  "listed:e98bc1e615b6d596dc8fca89",
-])("keeps the unverified Oganacell formula %s unavailable", id => {
-  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+test("keeps the unverified Oganacell Tone Balancing Cleanser formula unavailable", () => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct("listed:5bfdba56b64570c4b04f03fa"))).toBeNull();
 });
 
 test.each([
   ["listed:48fec4b00a814fc5ba2ccaeb", "오가나셀 더마알엑스 캄 액티브 클렌저 120ml", "cleanser", "715", 46],
+  ["listed:e98bc1e615b6d596dc8fca89", "오가나셀 더마알엑스 하이드레이트 클렌저 120ml", "cleanser", "735", 54],
   ["listed:57daec9546af07d9ff8a2ec3", "오가나셀 바이오 액티옴 토너 120ml", "toner", "680", 46],
 ])("publishes the source-verified Oganacell formula %s without enabling recommendations", (id, name, category, sourceProductId, ingredientCount) => {
   const item = getRoutineLookupProduct(id);
