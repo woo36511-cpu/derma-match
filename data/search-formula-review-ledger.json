@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T19:53:42.530Z",
-  "catalogCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+  "updatedAt": "2026-12-16T21:42:40.000Z",
+  "catalogCommit": "d138f358a4c0377169adf9d8a3856a7428ac5103",
   "previousVerifiedFormulaRecords": 494,
-  "lastCheckedLookupId": "listed:e2a474723c5c255c4bd4fed0",
+  "lastCheckedLookupId": "listed:cd6016a0a638abe866a6ee83",
   "nextLookupIds": [
-    "listed:4d8abf07bd8cc51ee38bbc18",
-    "listed:49f3863ebefe7c3209f79599",
-    "listed:ea2c80513ba7be45f3316853",
-    "listed:cd6016a0a638abe866a6ee83"
+    "listed:4786623f0968a0d995df7522",
+    "listed:ba01cc6ad777c01d6348e4fd",
+    "listed:08c28606d24e7eff12c4becc",
+    "listed:77ea9bfb9f41f9efec8b17a0"
   ],
   "deferredLookupIds": [
     {
@@ -1518,6 +1518,26 @@
       "evidenceUrl": "https://obge.co.kr/product/detail.html?product_no=1274",
       "checkedAt": "2026-12-16T19:53:42.530Z",
       "nextAction": "책임판매업자의 전체 전성분 고시, 동일 국내 150ml 본품의 판독 가능한 포장 후면 라벨 또는 허용된 국내 판매처의 전체 고시를 확보해 대조."
+    },
+    {
+      "id": "listed:4d8abf07bd8cd51ee38bbc18",
+      "reason": "국내 공식 SKU 1101 상세 공개 본문에서 150ml 본품의 전체 전성분 원문을 확인하지 못함. 성분 플랫폼은 교차 확인 자료로만 취급.",
+      "nextAction": "어댑트의 국내 150ml 전체 고시, 현행 포장 뒷면 또는 공식 판매처 고시 확보.",
+      "evidenceUrls": [
+        "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1101"
+      ],
+      "checkedAt": "2026-12-16T21:42:40.000Z"
+    },
+    {
+      "id": "listed:49f3863ebefe7c3209f79599",
+      "reason": "국내 판매처에 135g 전체 고시가 있으나 공식 SKU 21은 세트·구성 선택형이며 등록 ID에 용량이나 매수 없음. 면세 32매 페이지는 210g을 표시해 정규 본품의 현행 용량·구성을 단정할 수 없음.",
+      "nextAction": "공식 SKU 21의 현재 단품 옵션 및 매수·중량을 포장 뒷면과 대조해 135g 국내 고시와 연결되는지 확인.",
+      "evidenceUrls": [
+        "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=21",
+        "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000338420348&salestrNo=6005&siteNo=6004",
+        "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=273018000004"
+      ],
+      "checkedAt": "2026-12-16T21:42:40.000Z"
     }
   ],
   "records": [
@@ -41587,11 +41607,12 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1074,
-      "publicationHead": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+      "publicationHead": "159d6558792c8ce4e2d9845f2b772c86678820a0",
       "formulaHash": 1415490272,
       "sourceNormalization": "국내 공식 상세에서 정확한 상품번호·제품명·150ml 용량과 전체 전성분 38개 순서를 직접 연결함.",
       "userRecordsModified": false,
-      "recommendationEligibilityModified": false
+      "recommendationEligibilityModified": false,
+      "previousPublicationHead": "b9c91378d8149db55c8e1eb000c068cae91c2d55"
     },
     {
       "id": "listed:7665f0a43ad06779f3766393",
@@ -41648,11 +41669,12 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1074,
-      "publicationHead": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+      "publicationHead": "159d6558792c8ce4e2d9845f2b772c86678820a0",
       "formulaHash": 1518745143,
       "sourceNormalization": "국내 공식 상세에서 정확한 상품번호·제품명·70ml 용량과 전체 전성분 34개 순서를 직접 연결함.",
       "userRecordsModified": false,
-      "recommendationEligibilityModified": false
+      "recommendationEligibilityModified": false,
+      "previousPublicationHead": "b9c91378d8149db55c8e1eb000c068cae91c2d55"
     },
     {
       "id": "listed:d8b96fd443a2fc8c2973e110",
@@ -41695,32 +41717,215 @@
       "nextAction": "책임판매업자의 전체 전성분 고시, 동일 국내 150ml 본품의 판독 가능한 포장 후면 라벨 또는 허용된 국내 판매처의 전체 고시를 확보해 대조.",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
+    },
+    {
+      "id": "listed:4d8abf07bd8cd51ee38bbc18",
+      "name": "오브제 비타 브라이트닝 올인원 150ml",
+      "brand": "오브제",
+      "category": "moisturizer",
+      "volume": "150ml",
+      "sourceProductId": "1101",
+      "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1101",
+      "sourceUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1101",
+      "market": "KR",
+      "checkedAt": "2026-12-16T21:42:40.000Z",
+      "status": "unverified_full_declaration_unavailable",
+      "publication": "not_submitted",
+      "evidenceUrls": [
+        "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=1101"
+      ],
+      "reason": "국내 공식 SKU 1101 상세 공개 본문에서 150ml 본품의 전체 전성분 원문을 확인하지 못함. 성분 플랫폼은 교차 확인 자료로만 취급.",
+      "nextAction": "어댑트의 국내 150ml 전체 고시, 현행 포장 뒷면 또는 공식 판매처 고시 확보."
+    },
+    {
+      "id": "listed:49f3863ebefe7c3209f79599",
+      "name": "오브제 원스텝 포어 클렌징 시트",
+      "brand": "오브제",
+      "category": "cleanser",
+      "volume": null,
+      "sourceProductId": "21",
+      "listingUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=21",
+      "sourceUrl": "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=21",
+      "market": "KR",
+      "checkedAt": "2026-12-16T21:42:40.000Z",
+      "status": "unverified_domestic_offer_identity_unconfirmed",
+      "publication": "not_submitted",
+      "evidenceUrls": [
+        "https://obge.co.kr/product/detail.html?cate_no=46&display_group=1&product_no=21",
+        "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000338420348&salestrNo=6005&siteNo=6004",
+        "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=273018000004"
+      ],
+      "reason": "국내 판매처에 135g 전체 고시가 있으나 공식 SKU 21은 세트·구성 선택형이며 등록 ID에 용량이나 매수 없음. 면세 32매 페이지는 210g을 표시해 정규 본품의 현행 용량·구성을 단정할 수 없음.",
+      "nextAction": "공식 SKU 21의 현재 단품 옵션 및 매수·중량을 포장 뒷면과 대조해 135g 국내 고시와 연결되는지 확인."
+    },
+    {
+      "id": "listed:ea2c80513ba7be45f3316853",
+      "name": "오아조 ACPERT 리페어 크림 50ml",
+      "brand": "오아조",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "58",
+      "listingUrl": "https://oazo.kr/product/acpert-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/58/category/43/display/1/",
+      "sourceUrl": "https://oazo.kr/product/acpert-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/58/category/43/display/1/",
+      "evidenceUrls": [
+        "https://oazo.kr/product/acpert-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/58/category/43/display/1/",
+        "https://ecimg.cafe24img.com/pg1032b56186559019/corpbiod/web/upload/NNEditor/20250421/15_EC9584ED81ACED8DBCED8AB8ED81ACEBA6BC_EC97B0EB9DBDECB29820ECA09CEAB1B0.png"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T21:42:40.000Z",
+      "manufacturer": "씨앤텍(주)",
+      "responsibleDistributor": "주식회사 바이오디",
+      "version": "오아조 국내 공식 상품 58 50ml 상품정보고시",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "부틸렌글라이콜",
+        "메도우폼씨오일",
+        "나이아신아마이드",
+        "펜틸렌글라이콜",
+        "에틸헥실스테아레이트",
+        "폴리글리세릴-3메틸글루코오스다이스테아레이트",
+        "세테아릴올리베이트",
+        "세테아릴알코올",
+        "합성비즈왁스",
+        "1,2-헥산다이올",
+        "솔비탄올리베이트",
+        "팔미틱애씨드",
+        "스쿠알란",
+        "다이메티콘",
+        "글리세릴스테아레이트",
+        "하이드록시아세토페논",
+        "스테아릭애씨드",
+        "판테놀",
+        "소듐아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "트레할로오스",
+        "알란토인",
+        "소듐폴리아크릴레이트",
+        "폴리아이소부텐",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "아데노신",
+        "다이소듐이디티에이",
+        "다이포타슘글리시리제이트",
+        "솔비탄올리에이트",
+        "카프릴릴/카프릴글루코사이드",
+        "별꽃추출물",
+        "락토바실러스발효물",
+        "향부자추출물",
+        "병풀뿌리추출물",
+        "소듐하이알루로네이트",
+        "레시틴",
+        "병풀추출물",
+        "병풀잎추출물",
+        "폴리솔베이트20",
+        "콜라겐",
+        "글루타믹애씨드",
+        "아스파틱애씨드",
+        "라이신",
+        "알지닌",
+        "시스테인",
+        "메티오닌",
+        "소듐아스코빌포스페이트",
+        "마데카식애씨드",
+        "마데카소사이드",
+        "아시아틱애씨드",
+        "아시아티코사이드",
+        "올리고펩타이드-3",
+        "올리고펩타이드-1"
+      ],
+      "ingredientCount": 54,
+      "formulaHash": 3606785133,
+      "status": "verified_pr_open_ci_pending",
+      "publication": "pr_open_ci_pending",
+      "publicationPr": 1078,
+      "publicationHead": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false
+    },
+    {
+      "id": "listed:cd6016a0a638abe866a6ee83",
+      "name": "오아조 ACPERT 클리어 앰플 30ml",
+      "brand": "오아조",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "57",
+      "listingUrl": "https://oazo.kr/product/acpert-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%95%B0%ED%94%8C/57/category/43/display/1/",
+      "sourceUrl": "https://oazo.kr/product/acpert-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%95%B0%ED%94%8C/57/category/43/display/1/",
+      "evidenceUrls": [
+        "https://oazo.kr/product/acpert-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%95%B0%ED%94%8C/57/category/43/display/1/",
+        "https://ecimg.cafe24img.com/pg1032b56186559019/corpbiod/web/upload/NNEditor/20250421/copy-1745235891-14_EC9584ED81ACED8DBCED8AB8EC95B0ED948C.png"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T21:42:40.000Z",
+      "manufacturer": "씨앤텍(주)",
+      "responsibleDistributor": "주식회사 바이오디",
+      "version": "오아조 국내 공식 상품 57 30ml 상품정보고시",
+      "ingredients": [
+        "정제수",
+        "메틸프로판다이올",
+        "부틸렌글라이콜",
+        "나이아신아마이드",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "1,2-헥산다이올",
+        "하이드록시아세토페논",
+        "폴리글리세린-3",
+        "코코-카프릴레이트/카프레이트",
+        "카보머",
+        "알지닌",
+        "다이포타슘글리시리제이트",
+        "알란토인",
+        "폴리메틸실세스퀴옥세인",
+        "폴리글리세릴-10라우레이트",
+        "잔탄검",
+        "아데노신",
+        "병풀추출물",
+        "다이소듐이디티에이",
+        "판테놀",
+        "효모발효물",
+        "삼나무잎추출물",
+        "연꽃잎추출물",
+        "소듐하이알루로네이트",
+        "카프릴로일살리실릭애씨드",
+        "레틴알",
+        "마데카식애씨드",
+        "마데카소사이드",
+        "아시아틱 애씨드",
+        "아시아티코사이드"
+      ],
+      "ingredientCount": 31,
+      "formulaHash": 198373212,
+      "status": "verified_pr_open_ci_pending",
+      "publication": "pr_open_ci_pending",
+      "publicationPr": 1078,
+      "publicationHead": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false
     }
   ],
   "counts": {
-    "searchEligible": 8718,
+    "searchEligible": 8721,
     "verifiedInMain": 565,
-    "pendingInMain": 8153,
-    "verifiedLedgerOnly": 5,
-    "countBasis": "직전 검색 대상 8,712건에 main의 PR #1071·#1073 신규 검색 6건을 반영. PR #1074의 검수 2건은 CI 완료 전이라 main 검수 연결에는 아직 포함하지 않음."
+    "pendingInMain": 8156,
+    "verifiedLedgerOnly": 7,
+    "countBasis": "직전 원장 집계에 #1065 신규 검색 3건을 순증 반영. #1074와 #1078은 CI 중이므로 main 전성분 연결 수는 유지. 오아조 공식 전체 고시 2건은 원장 검수 완료 수에만 반영."
   },
-  "catalogCountCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+  "catalogCountCommit": "d138f358a4c0377169adf9d8a3856a7428ac5103",
   "lastBatch": {
-    "checkedAt": "2026-12-16T19:53:42.530Z",
-    "catalogCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+    "checkedAt": "2026-12-16T21:42:40.000Z",
+    "catalogCommit": "d138f358a4c0377169adf9d8a3856a7428ac5103",
     "lookupIds": [
-      "listed:4f26dfd3b33ba8b64c3a4f07",
-      "listed:7665f0a43ad06779f3766393",
-      "listed:d8b96fd443a2fc8c2973e110",
-      "listed:e2a474723c5c255c4bd4fed0"
+      "listed:4d8abf07bd8cd51ee38bbc18",
+      "listed:49f3863ebefe7c3209f79599",
+      "listed:ea2c80513ba7be45f3316853",
+      "listed:cd6016a0a638abe866a6ee83"
     ],
     "newlyVerifiedSourceIds": [
-      "listed:4f26dfd3b33ba8b64c3a4f07",
-      "listed:7665f0a43ad06779f3766393"
+      "listed:ea2c80513ba7be45f3316853",
+      "listed:cd6016a0a638abe866a6ee83"
     ],
     "newHolds": [
-      "listed:d8b96fd443a2fc8c2973e110",
-      "listed:e2a474723c5c255c4bd4fed0"
+      "listed:4d8abf07bd8cd51ee38bbc18",
+      "listed:49f3863ebefe7c3209f79599"
     ],
     "revalidatedHolds": [],
     "reusedExistingVerifiedEvidence": [],
@@ -41731,31 +41936,67 @@
       "revalidatedHolds": 0,
       "reused": 0,
       "newlyMerged": 0,
-      "pendingInMain": 8153
+      "pendingInMain": 8156
     },
     "nextLookupIds": [
-      "listed:4d8abf07bd8cc51ee38bbc18",
-      "listed:49f3863ebefe7c3209f79599",
-      "listed:ea2c80513ba7be45f3316853",
-      "listed:cd6016a0a638abe866a6ee83"
+      "listed:4786623f0968a0d995df7522",
+      "listed:ba01cc6ad777c01d6348e4fd",
+      "listed:08c28606d24e7eff12c4becc",
+      "listed:77ea9bfb9f41f9efec8b17a0"
     ],
-    "mergeStatus": "pr_1074_open_ci_pending",
+    "mergeStatus": "pr_1074_and_1078_open_ci_pending",
     "validation": {
-      "pr": 1074,
-      "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
-      "workflowRuns": [
-        49889345573,
-        49889345659,
-        49889345784,
-        49889345868,
-        49889345652,
-        49889345702,
-        49889345678,
-        49889345548
-      ],
-      "status": "formula_replay_and_product_regression_in_progress",
-      "readOnlyReplayRunId": 49889345573,
-      "productAndAppRegressionRunId": 49889345784
+      "obge": {
+        "pr": 1074,
+        "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+        "lookupIds": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393"
+        ],
+        "status": "ci_pending",
+        "workflowRunIds": [
+          49911491174,
+          49911491187,
+          49911491049,
+          49911491093,
+          49911491108,
+          49911491159,
+          49911491040,
+          49911491087
+        ],
+        "readOnlyReplayRunId": 49911491174,
+        "productAndAppRegressionRunId": 49911491093,
+        "previousAttempt": {
+          "pr": 1074,
+          "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+          "lookupIds": [
+            "listed:4f26dfd3b33ba8b64c3a4f07",
+            "listed:7665f0a43ad06779f3766393"
+          ],
+          "status": "superseded_replay_cancelled",
+          "readOnlyReplayRunId": 49889345573,
+          "productAndAppRegressionRunId": 49889345784,
+          "regressionRunId": 49889345784,
+          "lookupIdsBefore": [
+            "listed:4f26dfd3b33ba8b64c3a4f07",
+            "listed:7665f0a43ad06779f3766393"
+          ],
+          "lookupIdsAfter": [
+            "listed:4f26dfd3b33ba8b64c3a4f07",
+            "listed:7665f0a43ad06779f3766393"
+          ]
+        },
+        "integratedMain": "d138f358a4c0377169adf9d8a3856a7428ac5103"
+      },
+      "oazo": {
+        "pr": 1078,
+        "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+        "lookupIds": [
+          "listed:ea2c80513ba7be45f3316853",
+          "listed:cd6016a0a638abe866a6ee83"
+        ],
+        "status": "ci_pending"
+      }
     },
     "productionDeploymentRequested": false
   },
@@ -48753,14 +48994,45 @@
   },
   "pendingPublication": {
     "pr": 1074,
-    "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+    "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
     "lookupIds": [
       "listed:4f26dfd3b33ba8b64c3a4f07",
       "listed:7665f0a43ad06779f3766393"
     ],
     "status": "ci_pending",
-    "readOnlyReplayRunId": 49889345573,
-    "productAndAppRegressionRunId": 49889345784
+    "workflowRunIds": [
+      49911491174,
+      49911491187,
+      49911491049,
+      49911491093,
+      49911491108,
+      49911491159,
+      49911491040,
+      49911491087
+    ],
+    "readOnlyReplayRunId": 49911491174,
+    "productAndAppRegressionRunId": 49911491093,
+    "previousAttempt": {
+      "pr": 1074,
+      "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+      "lookupIds": [
+        "listed:4f26dfd3b33ba8b64c3a4f07",
+        "listed:7665f0a43ad06779f3766393"
+      ],
+      "status": "superseded_replay_cancelled",
+      "readOnlyReplayRunId": 49889345573,
+      "productAndAppRegressionRunId": 49889345784,
+      "regressionRunId": 49889345784,
+      "lookupIdsBefore": [
+        "listed:4f26dfd3b33ba8b64c3a4f07",
+        "listed:7665f0a43ad06779f3766393"
+      ],
+      "lookupIdsAfter": [
+        "listed:4f26dfd3b33ba8b64c3a4f07",
+        "listed:7665f0a43ad06779f3766393"
+      ]
+    },
+    "integratedMain": "d138f358a4c0377169adf9d8a3856a7428ac5103"
   },
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
@@ -51960,30 +52232,62 @@
   "openFormulaPublications": [
     {
       "pr": 1074,
-      "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+      "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
       "lookupIds": [
         "listed:4f26dfd3b33ba8b64c3a4f07",
         "listed:7665f0a43ad06779f3766393"
       ],
       "status": "ci_pending",
       "workflowRunIds": [
-        49889345573,
-        49889345659,
-        49889345784,
-        49889345868,
-        49889345652,
-        49889345702,
-        49889345678,
-        49889345548
-      ]
+        49911491174,
+        49911491187,
+        49911491049,
+        49911491093,
+        49911491108,
+        49911491159,
+        49911491040,
+        49911491087
+      ],
+      "readOnlyReplayRunId": 49911491174,
+      "productAndAppRegressionRunId": 49911491093,
+      "previousAttempt": {
+        "pr": 1074,
+        "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+        "lookupIds": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393"
+        ],
+        "status": "superseded_replay_cancelled",
+        "readOnlyReplayRunId": 49889345573,
+        "productAndAppRegressionRunId": 49889345784,
+        "regressionRunId": 49889345784,
+        "lookupIdsBefore": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393"
+        ],
+        "lookupIdsAfter": [
+          "listed:4f26dfd3b33ba8b64c3a4f07",
+          "listed:7665f0a43ad06779f3766393"
+        ]
+      },
+      "integratedMain": "d138f358a4c0377169adf9d8a3856a7428ac5103"
+    },
+    {
+      "pr": 1078,
+      "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+      "lookupIds": [
+        "listed:ea2c80513ba7be45f3316853",
+        "listed:cd6016a0a638abe866a6ee83"
+      ],
+      "status": "ci_pending"
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:4d8abf07bd8cc51ee38bbc18",
-      "listed:49f3863ebefe7c3209f79599",
-      "listed:ea2c80513ba7be45f3316853",
-      "listed:cd6016a0a638abe866a6ee83"
+      "listed:4786623f0968a0d995df7522",
+      "listed:ba01cc6ad777c01d6348e4fd",
+      "listed:08c28606d24e7eff12c4becc",
+      "listed:77ea9bfb9f41f9efec8b17a0"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
@@ -51991,9 +52295,10 @@
       "listed:9f1c45cbbe49ffcb62284284"
     ],
     "sourceFindings": [
-      "오브제 상품 904(150ml)와 543(70ml)의 국내 공식 전체 고시를 exact listed ID에 연결해 PR #1074로 제출했으며 최신 head CI를 검증 중.",
-      "오브제 상품 1248(500ml)과 1274(150ml)는 현행 국내 공식 상세에서 제품 식별만 확인되고 판독 가능한 전체 고시가 없어 보류.",
-      "다음 묶음은 오브제 상품 1101·클렌징 시트와 OAZO 상품 58·57을 검색 등록·범위 필터와 대조해 진행."
+      "오아조 58·57 국내 공식 이미지 고시로 확인한 전성분 2건은 #1078 CI 진행.",
+      "오브제 #1074는 종전 게시 재현 취소 후 동일 ID·동일 처방 변경을 최신 main 위에서 다시 검증.",
+      "오브제 1101은 공식 전체 고시 미확인, 21은 135g과 210g 표기 차이 및 공식 판매 옵션 미연결로 보류.",
+      "다음 검색 등록 인계는 유리아쥬 3건 및 유리피부 67부터 대조."
     ]
   }
 }
