@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T01:13:39.822Z",
+  "updatedAt": "2026-12-16T01:41:00.000Z",
   "catalogCommit": "6a32953f83ebc21bb9fb59df13bc5011b8f44651",
   "previousVerifiedFormulaRecords": 458,
-  "lastCheckedLookupId": "listed:6016cac5f50c8551bbe50b6b",
+  "lastCheckedLookupId": "listed:2bc1382c8baba5f629f72ca8",
   "nextLookupIds": [
-    "listed:016a168022a2b69641b48541",
-    "listed:96d257b51e096ea87840d904",
-    "listed:2bc1382c8baba5f629f72ca8"
+    "lookup:aplb:259",
+    "lookup:aplb:261",
+    "listed:9f1c45cbbe49ffcb62284284"
   ],
   "deferredLookupIds": [
     {
@@ -1418,7 +1418,23 @@
         "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001833"
       ]
     },
-    "listed:fc3d28ffa25bbd5a7ef13c12"
+    "listed:fc3d28ffa25bbd5a7ef13c12",
+    {
+      "id": "listed:016a168022a2b69641b48541",
+      "reason": "국내 공식 상세는 200ml 제품과 성분 순서를 공개하지만 항목명이 `주요성분`이어서 전체 전성분 고시임을 확인할 수 없음. 75ml와 동일한 표기만으로 용량별 동일 처방을 확정하지 않음.",
+      "nextAction": "국내 책임판매자 전체 전성분 고시 또는 현행 200ml 포장 후면 라벨을 확인.",
+      "evidenceUrls": [
+        "https://yonka.co.kr/product/%EC%98%A4-%EB%AF%B8%EC%85%80%EB%A0%88%ED%9D%90-200ml/15/category/75/display/1/"
+      ]
+    },
+    {
+      "id": "listed:96d257b51e096ea87840d904",
+      "reason": "국내 공식 상세는 15ml 제품과 성분 순서를 공개하지만 항목명이 `주요성분`이어서 전체 전성분 고시임을 확인할 수 없음.",
+      "nextAction": "국내 책임판매자 전체 전성분 고시 또는 현행 15ml 포장 후면 라벨을 확인.",
+      "evidenceUrls": [
+        "https://www.yonka.co.kr/product/%EC%A3%BC%EB%B8%8C%EB%8B%90-15ml/40/category/44/display/1/"
+      ]
+    }
   ],
   "records": [
     {
@@ -39639,233 +39655,379 @@
       "publication": "not_submitted",
       "reason": "#1028이 75ml 검색 ID의 공식 상품 링크를 26으로 정정. 공식 75ml/200ml는 각 상세에 같은 주요성분 목록을 표기하나 전체 고시임을 확인하지 못함.",
       "nextAction": "각 용량 책임판매자 전성분 고시 또는 국내 라벨 대조. #1033의 세안 제형 검토와 중복 작성하지 않음."
+    },
+    {
+      "id": "listed:016a168022a2b69641b48541",
+      "name": "용카 오 미셀레흐 200ml",
+      "brand": "용카",
+      "brandAlias": "Yon-Ka",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceProductId": "15",
+      "listingUrl": "https://yonka.co.kr/product/%EC%98%A4-%EB%AF%B8%EC%85%80%EB%A0%88%ED%9D%90-200ml/15/category/86/display/1/",
+      "sourceUrl": "https://yonka.co.kr/product/%EC%98%A4-%EB%AF%B8%EC%85%80%EB%A0%88%ED%9D%90-200ml/15/category/75/display/1/",
+      "evidenceUrls": [
+        "https://yonka.co.kr/product/%EC%98%A4-%EB%AF%B8%EC%85%80%EB%A0%88%ED%9D%90-200ml/15/category/75/display/1/"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T01:41:00.000Z",
+      "status": "unverified_full_declaration_unconfirmed",
+      "publication": "not_submitted",
+      "reason": "국내 공식 상세는 200ml 제품과 성분 순서를 공개하지만 항목명이 `주요성분`이어서 전체 전성분 고시임을 확인할 수 없음. 75ml와 동일한 표기만으로 용량별 동일 처방을 확정하지 않음.",
+      "nextAction": "국내 책임판매자 전체 전성분 고시 또는 현행 200ml 포장 후면 라벨을 확인."
+    },
+    {
+      "id": "listed:96d257b51e096ea87840d904",
+      "name": "용카 주브닐 15ml",
+      "brand": "용카",
+      "brandAlias": "Yon-Ka",
+      "category": "serum",
+      "volume": "15ml",
+      "sourceProductId": "40",
+      "listingUrl": "https://yonka.co.kr/product/%EC%A3%BC%EB%B8%8C%EB%8B%90-15ml/40/category/89/display/1/",
+      "sourceUrl": "https://www.yonka.co.kr/product/%EC%A3%BC%EB%B8%8C%EB%8B%90-15ml/40/category/44/display/1/",
+      "evidenceUrls": [
+        "https://www.yonka.co.kr/product/%EC%A3%BC%EB%B8%8C%EB%8B%90-15ml/40/category/44/display/1/"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T01:41:00.000Z",
+      "status": "unverified_full_declaration_unconfirmed",
+      "publication": "not_submitted",
+      "reason": "국내 공식 상세는 15ml 제품과 성분 순서를 공개하지만 항목명이 `주요성분`이어서 전체 전성분 고시임을 확인할 수 없음.",
+      "nextAction": "국내 책임판매자 전체 전성분 고시 또는 현행 15ml 포장 후면 라벨을 확인."
+    },
+    {
+      "id": "listed:2bc1382c8baba5f629f72ca8",
+      "name": "우노 휩 워시 스크럽 130g",
+      "brand": "우노",
+      "brandAlias": "UNO",
+      "category": "cleanser",
+      "volume": "130g",
+      "sourceProductId": "A000000238597",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238597",
+      "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000536967770&salestrNo=6005&siteNo=6004",
+      "evidenceUrls": [
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238597",
+        "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000536967770&salestrNo=6005&siteNo=6004",
+        "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000548888392&salestrNo=6005&siteNo=6004"
+      ],
+      "market": "KR",
+      "checkedAt": "2026-12-16T01:41:00.000Z",
+      "ingredients": [
+        "정제수",
+        "스테아릭애씨드",
+        "미리스틱애씨드",
+        "피이지-8",
+        "포타슘하이드록사이드",
+        "라우릭애씨드",
+        "글리세린",
+        "다이프로필렌글라이콜",
+        "마이크로크리스탈린셀룰로오스",
+        "에탄올",
+        "멘톨",
+        "비즈왁스",
+        "탤크",
+        "향료",
+        "다이소듐이디티에이",
+        "에틸셀룰로오스",
+        "피이지-90M",
+        "울트라마린",
+        "토코페릴아세테이트",
+        "비에이치티",
+        "실리카",
+        "벤질벤조에이트",
+        "리모넨",
+        "리날룰"
+      ],
+      "ingredientCount": 24,
+      "version": "파인투데이코리아 국내 판매 우노 휩 워시 스크럽 130g 본품 고시",
+      "status": "verified_domestic_formula_pr_open_ci_pending",
+      "publication": "pr_1035_ci_pending",
+      "publicationPr": 1035,
+      "publicationHead": "b684d99e520f442829a3ac58587ee945a8497b32",
+      "versionConflict": {
+        "field": "화장품 제조원",
+        "observations": [
+          "130g 2개 구성 고시: 에프티 인더스트리 베트남 주식회사",
+          "130g 3개 구성 고시: (주)시세이도"
+        ],
+        "resolution": "두 국내 고시의 제품명·130g 규격·책임판매업자와 24개 전성분 순서가 동일해 전성분은 연결하되 제조원 표기는 검색 데이터에 덮어쓰지 않고 전환 신호로 보존."
+      },
+      "sourceNormalization": "판매처 상품정보고시의 쉼표 분리 순서와 국내 표기를 그대로 유지."
     }
   ],
   "counts": {
     "searchEligible": 8695,
     "verifiedInMain": 545,
     "pendingInMain": 8150,
-    "verifiedLedgerOnly": 6,
-    "countBasis": "직전 전체 감사 + #1024/#1026/#1028 검색 증가분과 #1030의 정확 ID 3건 main 병합을 반영한 증분 추적"
+    "verifiedLedgerOnly": 7,
+    "countBasis": "직전 전체 감사 + #1024/#1026/#1028 검색 증가분, #1030 main 병합 및 #1035 우노 1건 검수 PR 대기를 반영한 증분 추적"
   },
   "catalogCountCommit": "6a32953f83ebc21bb9fb59df13bc5011b8f44651",
   "lastBatch": {
-    "checkedAt": "2026-12-16T01:13:39.822Z",
+    "checkedAt": "2026-12-16T01:41:00.000Z",
     "catalogCommit": "6a32953f83ebc21bb9fb59df13bc5011b8f44651",
     "lookupIds": [
-      "listed:e92f7395dddb4cb46319f124",
-      "listed:30d3a0f6b102b42ed5fcf62e",
-      "listed:6016cac5f50c8551bbe50b6b",
-      "listed:b3511eb38293f19b86407ee4"
-    ],
-    "newlyVerifiedSourceIds": [],
-    "newHolds": [
-      "listed:e92f7395dddb4cb46319f124",
-      "listed:30d3a0f6b102b42ed5fcf62e",
-      "listed:6016cac5f50c8551bbe50b6b",
-      "listed:b3511eb38293f19b86407ee4"
-    ],
-    "reusedExistingVerifiedEvidence": [
-      "listed:cdfaf03b370b882f0d92413b",
-      "listed:a1afdd69a3fa99842f0b9b6c",
-      "listed:996adc623f139631d3afa67c"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:cdfaf03b370b882f0d92413b",
-      "listed:a1afdd69a3fa99842f0b9b6c",
-      "listed:996adc623f139631d3afa67c"
-    ],
-    "counts": {
-      "newlyVerifiedSources": 0,
-      "newHolds": 4,
-      "reused": 3,
-      "newlyMerged": 3,
-      "pendingInMain": 8150
-    },
-    "nextLookupIds": [
       "listed:016a168022a2b69641b48541",
       "listed:96d257b51e096ea87840d904",
       "listed:2bc1382c8baba5f629f72ca8"
     ],
-    "mergeStatus": "pr_1030_merged_main",
+    "newlyVerifiedSourceIds": [
+      "listed:2bc1382c8baba5f629f72ca8"
+    ],
+    "newHolds": [
+      "listed:016a168022a2b69641b48541",
+      "listed:96d257b51e096ea87840d904"
+    ],
+    "reusedExistingVerifiedEvidence": [],
+    "newlyMergedFormulaIds": [],
+    "counts": {
+      "newlyVerifiedSources": 1,
+      "newHolds": 2,
+      "reused": 0,
+      "newlyMerged": 0,
+      "pendingInMain": 8150
+    },
+    "nextLookupIds": [
+      "lookup:aplb:259",
+      "lookup:aplb:261",
+      "listed:9f1c45cbbe49ffcb62284284"
+    ],
+    "mergeStatus": "one_formula_verified_pr_1035_ci_pending",
     "validation": {
-      "pr1030": {
-        "pr": 1030,
-        "head": "df145711cecb6b82a807f664c5a013d971474b1e",
-        "base": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
-        "mergeCommit": "6a32953f83ebc21bb9fb59df13bc5011b8f44651",
-        "replayRunId": 49685702185,
-        "regressionRunId": 49685702918,
-        "sourceSnapshotRunId": 49670391360,
-        "sourceSnapshotCommit": "4f9282f57e3afe14fe0e73d0aa54aa13b4446c53",
-        "confirmedBeforeCheckedIn": 471,
-        "confirmedAfterCheckedIn": 474,
-        "changedPriorIds": [],
-        "addedCheckedInIds": [
-          "listed:cdfaf03b370b882f0d92413b",
-          "listed:a1afdd69a3fa99842f0b9b6c",
-          "listed:996adc623f139631d3afa67c"
+      "pr1035": {
+        "pr": 1035,
+        "head": "b684d99e520f442829a3ac58587ee945a8497b32",
+        "lookupIds": [
+          "listed:2bc1382c8baba5f629f72ca8"
         ],
-        "workflowRuns": [
-          49685702471,
-          49685702277,
-          49685702125,
-          49685702335,
-          49685702278,
-          49685702505,
-          49685702185,
-          49685702918
-        ]
+        "status": "ci_in_progress"
       },
-      "anua295": {
-        "id": "listed:6360979ff31a485a3140337c",
-        "ingredients": 37,
-        "unchanged": true
+      "preservation": {
+        "lookupIds": true,
+        "userRecordsModified": false,
+        "recommendationEligibilityModified": false
       }
     },
     "previousBatch": {
-      "checkedAt": "2026-12-16T00:46:30.000Z",
-      "catalogCommit": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
+      "checkedAt": "2026-12-16T01:13:39.822Z",
+      "catalogCommit": "6a32953f83ebc21bb9fb59df13bc5011b8f44651",
       "lookupIds": [
+        "listed:e92f7395dddb4cb46319f124",
+        "listed:30d3a0f6b102b42ed5fcf62e",
+        "listed:6016cac5f50c8551bbe50b6b",
+        "listed:b3511eb38293f19b86407ee4"
+      ],
+      "newlyVerifiedSourceIds": [],
+      "newHolds": [
+        "listed:e92f7395dddb4cb46319f124",
+        "listed:30d3a0f6b102b42ed5fcf62e",
+        "listed:6016cac5f50c8551bbe50b6b",
+        "listed:b3511eb38293f19b86407ee4"
+      ],
+      "reusedExistingVerifiedEvidence": [
         "listed:cdfaf03b370b882f0d92413b",
         "listed:a1afdd69a3fa99842f0b9b6c",
         "listed:996adc623f139631d3afa67c"
       ],
-      "newlyVerifiedSourceIds": [
+      "newlyMergedFormulaIds": [
         "listed:cdfaf03b370b882f0d92413b",
         "listed:a1afdd69a3fa99842f0b9b6c",
         "listed:996adc623f139631d3afa67c"
       ],
-      "newHolds": [],
-      "reusedExistingVerifiedEvidence": [],
-      "newlyMergedFormulaIds": [],
       "counts": {
-        "newlyVerifiedSources": 3,
-        "newHolds": 0,
-        "reused": 0,
-        "newlyMerged": 0,
-        "pendingInMain": 8153,
-        "pendingCountBasis": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
-        "pendingCountStatus": "six_search_incremental_after_latest_full_audit_pr1030_pending"
+        "newlyVerifiedSources": 0,
+        "newHolds": 4,
+        "reused": 3,
+        "newlyMerged": 3,
+        "pendingInMain": 8150
       },
+      "nextLookupIds": [
+        "listed:016a168022a2b69641b48541",
+        "listed:96d257b51e096ea87840d904",
+        "listed:2bc1382c8baba5f629f72ca8"
+      ],
+      "mergeStatus": "pr_1030_merged_main",
       "validation": {
         "pr1030": {
           "pr": 1030,
           "head": "df145711cecb6b82a807f664c5a013d971474b1e",
-          "lookupIds": [
+          "base": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
+          "mergeCommit": "6a32953f83ebc21bb9fb59df13bc5011b8f44651",
+          "replayRunId": 49685702185,
+          "regressionRunId": 49685702918,
+          "sourceSnapshotRunId": 49670391360,
+          "sourceSnapshotCommit": "4f9282f57e3afe14fe0e73d0aa54aa13b4446c53",
+          "confirmedBeforeCheckedIn": 471,
+          "confirmedAfterCheckedIn": 474,
+          "changedPriorIds": [],
+          "addedCheckedInIds": [
             "listed:cdfaf03b370b882f0d92413b",
             "listed:a1afdd69a3fa99842f0b9b6c",
             "listed:996adc623f139631d3afa67c"
           ],
-          "status": "six_of_eight_checks_success_two_running",
-          "workflowRunIds": [
-            49685702505,
-            49685702278,
+          "workflowRuns": [
+            49685702471,
             49685702277,
-            49685702335,
-            49685702185,
             49685702125,
-            49685702918,
-            49685702471
-          ],
-          "regressionRunId": 49685702918,
-          "readOnlyReplayRunId": 49685702185
+            49685702335,
+            49685702278,
+            49685702505,
+            49685702185,
+            49685702918
+          ]
         },
-        "preservation": {
-          "lookupIds": true,
-          "userRecordsModified": false,
-          "recommendationEligibilityModified": false
+        "anua295": {
+          "id": "listed:6360979ff31a485a3140337c",
+          "ingredients": 37,
+          "unchanged": true
         }
       },
-      "mergeStatus": "three_formulas_verified_pr_open_ci_pending",
-      "nextLookupIds": [
-        "listed:e92f7395dddb4cb46319f124",
-        "listed:30d3a0f6b102b42ed5fcf62e",
-        "listed:6016cac5f50c8551bbe50b6b"
-      ],
-      "productionDeploymentRequested": false,
       "previousBatch": {
-        "checkedAt": "2026-12-15T22:38:25.145Z",
-        "catalogCommit": "ce83e526e4370c1fb06253cb0f3f06bb72c680d5",
+        "checkedAt": "2026-12-16T00:46:30.000Z",
+        "catalogCommit": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
         "lookupIds": [
-          "listed:63be833e17959ba29bbae9f6",
-          "listed:9c2c5f957f76a17b22fefb1e",
-          "listed:e1b95d51454ec369fd9ee363",
-          "listed:43e8fde2b5994800e1aa20db"
+          "listed:cdfaf03b370b882f0d92413b",
+          "listed:a1afdd69a3fa99842f0b9b6c",
+          "listed:996adc623f139631d3afa67c"
         ],
         "newlyVerifiedSourceIds": [
-          "listed:63be833e17959ba29bbae9f6",
-          "listed:9c2c5f957f76a17b22fefb1e",
-          "listed:e1b95d51454ec369fd9ee363",
-          "listed:43e8fde2b5994800e1aa20db"
+          "listed:cdfaf03b370b882f0d92413b",
+          "listed:a1afdd69a3fa99842f0b9b6c",
+          "listed:996adc623f139631d3afa67c"
         ],
         "newHolds": [],
         "reusedExistingVerifiedEvidence": [],
-        "newlyMergedFormulaIds": [
-          "listed:63be833e17959ba29bbae9f6",
-          "listed:9c2c5f957f76a17b22fefb1e",
-          "listed:e1b95d51454ec369fd9ee363",
-          "listed:43e8fde2b5994800e1aa20db"
-        ],
+        "newlyMergedFormulaIds": [],
         "counts": {
-          "newlyVerifiedSources": 4,
+          "newlyVerifiedSources": 3,
           "newHolds": 0,
           "reused": 0,
-          "newlyMerged": 4,
-          "pendingInMain": 8147,
-          "pendingCountBasis": "ce83e526e4370c1fb06253cb0f3f06bb72c680d5",
-          "pendingCountStatus": "search_plus_5_formula_plus_4_incremental_from_latest_full_audit"
+          "newlyMerged": 0,
+          "pendingInMain": 8153,
+          "pendingCountBasis": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
+          "pendingCountStatus": "six_search_incremental_after_latest_full_audit_pr1030_pending"
         },
         "validation": {
-          "pr1025": {
-            "pr": 1025,
-            "head": "574f2522515d3d6b51e5f1a403c6b82eec1ea4d5",
-            "mergeCommit": "ce83e526e4370c1fb06253cb0f3f06bb72c680d5",
+          "pr1030": {
+            "pr": 1030,
+            "head": "df145711cecb6b82a807f664c5a013d971474b1e",
             "lookupIds": [
-              "listed:63be833e17959ba29bbae9f6",
-              "listed:9c2c5f957f76a17b22fefb1e",
-              "listed:e1b95d51454ec369fd9ee363",
-              "listed:43e8fde2b5994800e1aa20db"
+              "listed:cdfaf03b370b882f0d92413b",
+              "listed:a1afdd69a3fa99842f0b9b6c",
+              "listed:996adc623f139631d3afa67c"
             ],
-            "status": "merged_all_eight_checks_success",
+            "status": "six_of_eight_checks_success_two_running",
             "workflowRunIds": [
-              49661763959,
-              49661762218,
-              49661762217,
-              49661762295,
-              49661762409,
-              49661762329,
-              49661762260,
-              49661762556
+              49685702505,
+              49685702278,
+              49685702277,
+              49685702335,
+              49685702185,
+              49685702125,
+              49685702918,
+              49685702471
             ],
-            "regressionRunId": 49661762295,
-            "readOnlyReplayRunId": 49661762218
+            "regressionRunId": 49685702918,
+            "readOnlyReplayRunId": 49685702185
           },
           "preservation": {
             "lookupIds": true,
             "userRecordsModified": false,
             "recommendationEligibilityModified": false
-          },
-          "mainMergeGuard": {
-            "checkedStatuses": [
-              "in_progress",
-              "queued",
-              "waiting",
-              "requested",
-              "pending"
-            ],
-            "activeSixHourPublicationRuns": 0,
-            "checkedAt": "2026-12-15T22:38:25.145Z"
           }
         },
-        "mergeStatus": "four_formulas_merged",
+        "mergeStatus": "three_formulas_verified_pr_open_ci_pending",
         "nextLookupIds": [
-          "listed:cdfaf03b370b882f0d92413b",
-          "listed:a1afdd69a3fa99842f0b9b6c",
-          "listed:996adc623f139631d3afa67c"
+          "listed:e92f7395dddb4cb46319f124",
+          "listed:30d3a0f6b102b42ed5fcf62e",
+          "listed:6016cac5f50c8551bbe50b6b"
         ],
-        "productionDeploymentRequested": false
-      }
+        "productionDeploymentRequested": false,
+        "previousBatch": {
+          "checkedAt": "2026-12-15T22:38:25.145Z",
+          "catalogCommit": "ce83e526e4370c1fb06253cb0f3f06bb72c680d5",
+          "lookupIds": [
+            "listed:63be833e17959ba29bbae9f6",
+            "listed:9c2c5f957f76a17b22fefb1e",
+            "listed:e1b95d51454ec369fd9ee363",
+            "listed:43e8fde2b5994800e1aa20db"
+          ],
+          "newlyVerifiedSourceIds": [
+            "listed:63be833e17959ba29bbae9f6",
+            "listed:9c2c5f957f76a17b22fefb1e",
+            "listed:e1b95d51454ec369fd9ee363",
+            "listed:43e8fde2b5994800e1aa20db"
+          ],
+          "newHolds": [],
+          "reusedExistingVerifiedEvidence": [],
+          "newlyMergedFormulaIds": [
+            "listed:63be833e17959ba29bbae9f6",
+            "listed:9c2c5f957f76a17b22fefb1e",
+            "listed:e1b95d51454ec369fd9ee363",
+            "listed:43e8fde2b5994800e1aa20db"
+          ],
+          "counts": {
+            "newlyVerifiedSources": 4,
+            "newHolds": 0,
+            "reused": 0,
+            "newlyMerged": 4,
+            "pendingInMain": 8147,
+            "pendingCountBasis": "ce83e526e4370c1fb06253cb0f3f06bb72c680d5",
+            "pendingCountStatus": "search_plus_5_formula_plus_4_incremental_from_latest_full_audit"
+          },
+          "validation": {
+            "pr1025": {
+              "pr": 1025,
+              "head": "574f2522515d3d6b51e5f1a403c6b82eec1ea4d5",
+              "mergeCommit": "ce83e526e4370c1fb06253cb0f3f06bb72c680d5",
+              "lookupIds": [
+                "listed:63be833e17959ba29bbae9f6",
+                "listed:9c2c5f957f76a17b22fefb1e",
+                "listed:e1b95d51454ec369fd9ee363",
+                "listed:43e8fde2b5994800e1aa20db"
+              ],
+              "status": "merged_all_eight_checks_success",
+              "workflowRunIds": [
+                49661763959,
+                49661762218,
+                49661762217,
+                49661762295,
+                49661762409,
+                49661762329,
+                49661762260,
+                49661762556
+              ],
+              "regressionRunId": 49661762295,
+              "readOnlyReplayRunId": 49661762218
+            },
+            "preservation": {
+              "lookupIds": true,
+              "userRecordsModified": false,
+              "recommendationEligibilityModified": false
+            },
+            "mainMergeGuard": {
+              "checkedStatuses": [
+                "in_progress",
+                "queued",
+                "waiting",
+                "requested",
+                "pending"
+              ],
+              "activeSixHourPublicationRuns": 0,
+              "checkedAt": "2026-12-15T22:38:25.145Z"
+            }
+          },
+          "mergeStatus": "four_formulas_merged",
+          "nextLookupIds": [
+            "listed:cdfaf03b370b882f0d92413b",
+            "listed:a1afdd69a3fa99842f0b9b6c",
+            "listed:996adc623f139631d3afa67c"
+          ],
+          "productionDeploymentRequested": false
+        }
+      },
+      "productionDeploymentRequested": false
     },
     "productionDeploymentRequested": false
   },
@@ -49560,28 +49722,33 @@
   "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
   "openFormulaPublications": [
     {
-      "pr": 1030,
-      "head": "df145711cecb6b82a807f664c5a013d971474b1e",
+      "pr": 1035,
+      "head": "b684d99e520f442829a3ac58587ee945a8497b32",
       "lookupIds": [
-        "listed:cdfaf03b370b882f0d92413b",
-        "listed:a1afdd69a3fa99842f0b9b6c",
-        "listed:996adc623f139631d3afa67c"
+        "listed:2bc1382c8baba5f629f72ca8"
       ],
       "status": "ci_pending"
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:e92f7395dddb4cb46319f124",
-      "listed:30d3a0f6b102b42ed5fcf62e",
-      "listed:6016cac5f50c8551bbe50b6b"
+      "lookup:aplb:259",
+      "lookup:aplb:261",
+      "listed:9f1c45cbbe49ffcb62284284"
     ],
     "priorityRecheckLookupIds": [
       "lookup:aplb:259",
       "lookup:aplb:261",
       "listed:9f1c45cbbe49ffcb62284284"
     ],
-    "sourceProbes": [],
-    "sourceFindings": []
+    "sourceProbes": [
+      "https://yonka.co.kr/product/%EC%98%A4-%EB%AF%B8%EC%85%80%EB%A0%88%ED%9D%90-200ml/15/category/75/display/1/",
+      "https://www.yonka.co.kr/product/%EC%A3%BC%EB%B8%8C%EB%8B%90-15ml/40/category/44/display/1/",
+      "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000536967770&salestrNo=6005&siteNo=6004"
+    ],
+    "sourceFindings": [
+      "용카 200ml·주브닐 공식 상세는 `주요성분` 표기여서 전체 고시 확인 불가.",
+      "우노 130g 국내 판매 고시 2개에서 24개 성분 순서 일치; 제조원 표기 차이는 전환 신호로 보존."
+    ]
   }
 }
