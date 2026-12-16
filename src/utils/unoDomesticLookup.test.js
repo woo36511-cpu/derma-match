@@ -13,5 +13,5 @@ test("preserves the domestic UNO scrub cleanser search identity", () => {
   expect(searchRoutineProducts(product.name, 12, false, ["sunscreen"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates("cleanser", 10).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toMatchObject({ sourceUrl: product.listingUrl, volume: "130g" });
 });
