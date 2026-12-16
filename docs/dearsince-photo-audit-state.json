@@ -20912,5 +20912,113 @@
     "newPublished": 0,
     "productionVisualVerification": "unverified",
     "notes": "Five retailer image renders, two visually appropriate references only, three unsuitable; no new binary downloads or approvals, no access bypass. Existing rights restrictions and source-specific scope retained. PR 470 open conflicting; 465, 529 and 890 merged. No main, product ID, recommendation, deployment or scheduling changes."
+  },
+  "photoReferenceResearch20261216_0916": {
+    "checkedAt": "2026-12-16T09:16:43+09:00",
+    "mainObserved": "e0907df6c275189d5f6d1e833619c349068498ed",
+    "sourceRun": 49673198102,
+    "checkpointCount": 3651,
+    "latestCollection": {
+      "effectiveRows": 8741,
+      "missingImageReference": 3997,
+      "missingWithoutRegisteredSource": 3499,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceDiscoveryPlanRows": 10,
+      "reusedReviewedCatalogSourceCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "readyCount": 7,
+      "approvalCount": 108,
+      "collectAndPersist": "success",
+      "pythonTests": 94,
+      "appTests": 24
+    },
+    "research": [
+      {
+        "id": "listed:fbe9d31016f9a5f0e76c6e03",
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 슬로우에이징 슈퍼푸드 오일 세럼",
+          "volume": "30ml",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%8A%AC%EB%A1%9C%EC%9A%B0%EC%97%90%EC%9D%B4%EC%A7%95-%EC%8A%88%ED%8D%BC%ED%91%B8%EB%93%9C-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-30ml/268/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:fbe9d31016f9a5f0e76c6e03"
+        },
+        "existingImage": "https://www.luvum.co.kr/web/product/big/202609/2e348aa9fe6501aae72c6403306fdb1c.jpg",
+        "existingSha256": "8ccbc8be7328f568e7f1890f3c82cdb4072a9607d44d2750341828046e8c7bed",
+        "sourceReferences": [
+          {
+            "url": "https://www.shilladfs.com/estore/kr/en/p/5313591?recommDiv=05",
+            "evidence": "English product name Slow Aging Superfood Oil Serum, 30ml, retailer SKU 890810000013"
+          },
+          {
+            "url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000827443",
+            "evidence": "Korean name and 30ml; retailer product code 2729981660"
+          },
+          {
+            "url": "https://chicor.com/goods/5100002004389",
+            "evidence": "Korean title and 30ml; page states product details supplied by partner"
+          }
+        ],
+        "directImageReviewed": false,
+        "visualStatus": "reader could not display original image; no new visual or binary evidence; preserve prior collector hash",
+        "rightsStatus": "unverified for alternative sources",
+        "automatedAccessVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Compare actual alternative image and current packaging using permitted access; no duplicate binary collection or access bypass"
+      },
+      {
+        "id": "listed:fc423ac0ec6fa02ae1fd3a19",
+        "identity": {
+          "brand": "러븀",
+          "name": "러븀 카밍 리페어 어린시카 스팟패드",
+          "volume": "60매",
+          "listingUrl": "https://www.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EC%8A%A4%ED%8C%9F%ED%8C%A8%EB%93%9C-60%EB%A7%A4/306/category/265/display/1/",
+          "officialUrl": null,
+          "id": "listed:fc423ac0ec6fa02ae1fd3a19"
+        },
+        "existingImage": "https://www.luvum.co.kr/web/product/big/202510/0a8aebcf488c65cab833250d977accda.jpg",
+        "existingSha256": "ea9a0e976cea7488fab7dcd7141531960d9b5b4739a72b2f98fbeb5ebaba5c8a",
+        "sourceReferences": [
+          {
+            "url": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=274548000040",
+            "evidence": "Korean name and 60 pads; retailer code 274548000040"
+          },
+          {
+            "url": "https://www.musinsa.com/products/7585583",
+            "evidence": "Korean name and 60 pads; item number 8809736650587 (not independently verified GTIN)"
+          },
+          {
+            "url": "https://m.luvum.co.kr/product/%EC%B9%B4%EB%B0%8D-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%96%B4%EB%A6%B0%EC%8B%9C%EC%B9%B4-%EC%8A%A4%ED%8C%9F%ED%8C%A8%EB%93%9C-60%EB%A7%A4/306/",
+            "evidence": "Official product 306 title explicitly 60 pads, distinct from refill and bundle"
+          }
+        ],
+        "directImageReviewed": false,
+        "visualStatus": "reader could not display original image; no new visual or binary evidence; preserve prior collector hash",
+        "rightsStatus": "unverified for alternative sources",
+        "automatedAccessVerified": false,
+        "publicationAllowed": false,
+        "nextAction": "Compare actual alternative image and current packaging using permitted access; no duplicate binary collection or access bypass"
+      }
+    ],
+    "discoveryPlanFollowup": {
+      "brand": "벨플라워",
+      "ids": [
+        "listed:c8b0b4d616a50acd767f55",
+        "listed:6ee9ce825d65b656530fa6",
+        "listed:aff11229bf1c9588151b51"
+      ],
+      "referencePages": [
+        "https://bellflowercos.com/detailpages/cream/niacinamide/",
+        "https://bellflowercos.com/detailpages/serum/niacinamide/",
+        "https://bellflowercos.com/detailpages/cream/bellflower/b_cream.html"
+      ],
+      "note": "Prior visual evidence in policy retained. Current public official pages confirm corresponding names/30ml/30ml/50ml, but existing Article 22 reuse restriction and unavailable robots remain; no re-collection or automatic host registration."
+    },
+    "newTechnicalApprovals": 0,
+    "newPublished": 0,
+    "productionVisualVerification": "unverified",
+    "notes": "Source discovery plan is only 10 rows versus 3499 missing registered sources; actual queue empty, not a failed image decoder. No main, product ID, recommendation, deployment, or schedule change."
   }
 }
