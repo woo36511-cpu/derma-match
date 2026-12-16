@@ -1,0 +1,79 @@
+{
+  "status": "partial_evidence_hold",
+  "checkedAt": "2026-12-16",
+  "baseCommit": "5cdd234a08c5467c14d24688426abd5e11d95939",
+  "sourcePolicy": "판매처 상품정보고시는 보조 관찰로만 보존. 기존 전성분·승인·공유 근거 변경 없음. 동일 처방/유통 권한 및 대체 출처 계약 검증 전 승격 금지.",
+  "dedupScope": "main 근거/대체/승인 원장, 열린 PR 제목 및 #1013·#1019의 파일 비교. #1013의 기존 제조사 사용법/보습 주장/시험 요약은 재기록하지 않음. 과거 전체 독립 브랜치 전수 대조 미완료.",
+  "products": [
+    {
+      "lookupId": "listed:7446dea5dd126a767000c43a",
+      "formulaHash": "05fa1ea8b86de539a15497f285c187b7669661daa74f42e6bf61ccdb2b2773b1",
+      "name": "연작 백년초 & 우질두 수분 진정 토너 150ml",
+      "volume": "150ml",
+      "sourceUrl": "https://www.yunjac.com/ko/product/view/100001324",
+      "checkedAt": "2026-12-16",
+      "factsPromoted": 0,
+      "approvalEffect": "none",
+      "manufacturerContact": "신세계인터내셔날 1644-4490",
+      "inquiryStatus": "not_sent",
+      "observations": [
+        {
+          "sourceUrl": "https://www.ssgdfs.com/kr/goos/view/YUNJAC/beauty/skincare/266390100006",
+          "sourceType": "retailer_product_disclosure",
+          "directAccessVerified": true,
+          "observed": "동일명 150ml, 인터코스코리아/신세계인터내셔날 표시. 공식 현행 34개 표시와 달리 글리세레스-26·비스-피이지 성분 순서가 바뀌고 페녹시에탄올·리날룰 표시가 없음. 판매처 주의 및 기능성 표시는 현행 처방 근거로 채택하지 않음. 원인은 구처방/표시 차이 등 미확인."
+        },
+        {
+          "sourceUrl": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2012326956",
+          "sourceType": "retailer_product_disclosure",
+          "directAccessVerified": false,
+          "observed": "직접 접근 실패. 검색 수집본에서 비에이치티 추가 표기 및 성분 순서 차이 관찰. 현행 근거로 미채택. 직접 확인 가능한 새로운 공식 고시 또는 제조사 자료 확보 시 재검토."
+        }
+      ],
+      "remaining": [
+        "현행 처방용 일반 주의 및 기능성 고시",
+        "명시 얼굴용도, 향료/리날룰 개별 주의, 내약성",
+        "공급사 현행 처방 확인"
+      ]
+    },
+    {
+      "lookupId": "listed:bb9b215e8ad066b6e6cdfbf3",
+      "formulaHash": "fde21c2cf976d5c8942fb06648a8622192bdd43c51af1d5987accde4871ea9e0",
+      "name": "연작 리커버링 앰플 30ml",
+      "volume": "30ml",
+      "sourceUrl": "https://www.yunjac.com/ko/product/view/100001379",
+      "checkedAt": "2026-12-16",
+      "factsPromoted": 0,
+      "approvalEffect": "none",
+      "manufacturerContact": "신세계인터내셔날 1644-4490",
+      "inquiryStatus": "not_sent",
+      "observations": [
+        {
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000561923091",
+          "sourceType": "retailer_product_disclosure",
+          "directAccessVerified": true,
+          "observed": "신세계백화점 본점 연작 판매자 표시, 30ml, 인터코스코리아/신세계인터내셔날, 기존 검수 24개 표시 순서 육안 일치(1,2-헥산다이올 띄어쓰기 차이). 얼굴에 사용하는 비헹굼 앰플, 아침·저녁 토너 다음 사용, 일반 상처 및 이상 증상 주의, 기능성 해당 없음 고시 확인. 모든피부 표시는 특정 피부 적합성 또는 내약성 보장이 아님. 판매자 법인/권한과 시험 로트 동일성 별도 검증 필요.",
+          "quote": "토너 사용 후 필요한 양을 취해 얼굴에 발라 흡수시킵니다."
+        },
+        {
+          "sourceUrl": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2310923013",
+          "sourceType": "retailer_product_disclosure",
+          "directAccessVerified": false,
+          "observed": "직접 접근 실패; 검색 수집본은 30ml 및 24개 표시 순서 일치, 토너 후 사용 설명. 원문 접근 가능 시에만 재검토."
+        },
+        {
+          "sourceUrl": "https://www.ssgdfs.com/kr/goos/initDetailGoos?goos_cd=266398000017",
+          "sourceType": "retailer_product_disclosure",
+          "directAccessVerified": false,
+          "observed": "직접 접근 실패; 검색 수집본에 동일 얼굴 사용 및 일반 주의 표시. SSG 본문으로 교차 확인했으나 면세점 정보 자체는 승격하지 않음."
+        }
+      ],
+      "remaining": [
+        "SSG 출처 A/B 계약 및 정확한 현행 국내 SKU 연결 검토",
+        "일반 주의/기능성 독립 검토",
+        "상대 제형·내약성 및 시험 로트 동일성 미확인"
+      ],
+      "internalEstimate": "미산정"
+    }
+  ]
+}
