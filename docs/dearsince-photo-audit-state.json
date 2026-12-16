@@ -22236,5 +22236,103 @@
       }
     },
     "notes": "All 3 IDs absent from latest photo map, checkpoint and earlier audit ledger. Source lookup only via publicly indexed pages. No restricted image download, new host authorization, approval, main merge, deployment or schedule change. Existing pilot 16 records retained; 7 approval records exist, none of those 16 in main photo map at this check; existing candidate/rights and variant holds retained. Main has 16 more mappings than current production commit. Existing publication owner handles six-hour deployment; no separate request."
+  },
+  "photoReferenceResearch20261217_00": {
+    "checkedAt": "2026-12-17T00:23:39+09:00",
+    "mainObserved": "8844464b04102d3ff0bb25db2e060e7517606444",
+    "collectionRun": 49828260753,
+    "checkpointBlob": "f577fe40e25e0ae2649959ec0c65e7bbe787cda6",
+    "checkpointCommit": "c1fda3f615aa1734559f827a5a6a89b44fd57f77",
+    "metrics": {
+      "effectiveRows": 8771,
+      "missingImageReference": 3980,
+      "missingWithoutRegisteredSource": 3492,
+      "checkpointCount": 3689,
+      "reviewRequired": 389,
+      "technicalHold": 149,
+      "auditOnly": 3151,
+      "publicationReviewCandidates": 448,
+      "publicationReady": 0,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "pythonTestsPassed": 98,
+      "mainPhotoMapCount": 570,
+      "productionMapCount": 570,
+      "newReferenceProducts": 2,
+      "priorReferenceSupplemented": 1,
+      "newVisualApprovals": 0,
+      "existingPhotoAuditChecked": 20
+    },
+    "productionVerification": {
+      "deploymentId": "dpl_2MNPkqBcTMtU9aWknokS7AYZykid",
+      "commit": "4178292a8aac26a2bfce4898178dff757a727e2e",
+      "state": "READY",
+      "photoMapIdenticalToMain": true,
+      "newMappingsComparedToPrior": 16,
+      "actualSearchAndRecommendationPhotoLoading": "unverified_browser_context_unavailable",
+      "webPreview": "deployment URL inaccessible to web reader"
+    },
+    "records": {
+      "listed:d3650841e3df7745c371184f": {
+        "status": "reference_only_image_not_reviewed",
+        "brand": "AHC",
+        "name": "AHC 콜라 쥬비네이션 리프트4 오버데이 나이트 트리트먼트밤 50ml",
+        "volume": "50ml",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000204882",
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020488203ko.jpg?l=ko",
+        "sourceReferences": [
+          {
+            "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000647902033"
+          }
+        ],
+        "evidence": "Exact title and 50ml in domestic listing and SSG seller reference. Image URL is exposed by indexed retailer page, not downloaded. No visual review or binary verification. Retailer previously recorded as commercial reuse restricted.",
+        "rightsStatus": "restricted_reference_only",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find an independently permitted exact-product asset, do not re-request restricted image."
+      },
+      "listed:96eed3b55a31a67bba645dc3": {
+        "status": "restricted_reference_only",
+        "brand": "구달",
+        "name": "구달 피오니 펩타이드 주름 흔적 에센스 미스트",
+        "volume": "50ml",
+        "referencePage": "https://clubclio.co.kr/shop/goodsView/0000005789",
+        "sourceReferences": [
+          {
+            "url": "https://emart.ssg.com/disp/brandShop.ssg?brandId=3000003029&ctgId=6000214658"
+          }
+        ],
+        "evidence": "Existing source-policy-pending record retained. Official SKU 0000005789 title and declared volume both 50ml; official seller and manufacturer confirmed. SSG direct-brand listing confirms 50ml; do not substitute the 120ml product. No standalone photo or actual visual verification.",
+        "rightsStatus": "prior_permission_needed_for_mall_owned_material",
+        "rightsPolicyUrl": "https://clubclio.co.kr/company/agreement",
+        "rightsEvidence": "Article 24(2) restricts commercial and third-party reuse of mall-owned information without consent.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independent permitted 50ml image; no new automated host permission."
+      },
+      "listed:bedeb0163b123493e0468052": {
+        "status": "restricted_reference_only",
+        "brand": "구달",
+        "name": "[블랙헤드/눈시림NO] 구달 어성초 히알루론 수딩 모공 클렌징오일",
+        "volume": "200ml",
+        "referencePage": "https://clubclio.co.kr/shop/goodsView/0000005421",
+        "sourceReferences": [
+          {
+            "url": "https://clubclio.co.kr/shop/goodsView/05421"
+          },
+          {
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206968"
+          }
+        ],
+        "evidence": "Official page SKU 5421 explicitly names cleansing oil 200ml and confirms declared size. Both numeric URL forms resolve to same official title. No visual review or verified representative image.",
+        "rightsStatus": "prior_permission_needed_for_mall_owned_material",
+        "rightsPolicyUrl": "https://clubclio.co.kr/company/agreement",
+        "rightsEvidence": "Article 24(2) restricts commercial and third-party reuse of mall-owned information without consent.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted exact 200ml cleansing oil photo; do not use cleansing foam or different version."
+      }
+    },
+    "notes": "16 pilot records retained; seven have approval evidence, none mapped in main. No new technical approval or production deployment. No access bypass or restricted asset download. Latest automated collection zero attempts due to empty ready queue; 20 existing-photo audits; checkpoint persisted. Existing publication error already escalated. No change to schedule, product IDs or recommendation logic."
   }
 }
