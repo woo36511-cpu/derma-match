@@ -38,7 +38,9 @@ export function classifyCleanser(product) {
   // Official format is descriptive metadata, never a recommendation or safety gate.
   // Exact ID/alias + name + size + official page are all required; no name-only joins.
   const ids=[product.id,...(product.legacyLookupIds??[]),product.formulaLookupId,product.experienceLookupId].filter(Boolean);
-  const urls=[product.officialUrl,...(product.evidence?.sources??[]).filter(x=>x.sourceType==='official_domestic_product_page').map(x=>x.url)].filter(Boolean);
+  // The canonical reviewed product may store its exact brand page under a separate official source type.
+  // Only the descriptive format resolver accepts it; all identity checks below still apply.
+  const urls=[product.officialUrl,...(product.evidence?.sources??[]).filter(x=>['official_domestic_product_page','official_domestic_brand_product_page'].includes(x.sourceType)).map(x=>x.url)].filter(Boolean);
   // A listed row may lack officialUrl even when its listing is the reviewed official page.
   // Permit only exact canonical listed ID + exact reviewed HTTPS page; never arbitrary retailer or alias.
   const matches=ids.map(id=>officialFormats[id]).filter(r=>r&&r.name===product.name&&r.volume===product.volume&&(
