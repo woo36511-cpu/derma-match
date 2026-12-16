@@ -21075,5 +21075,271 @@
     "change": "Add bounded sourceResearchQueue covering actual missing-source rows including retailer-only listings, prior references and exact official catalog hints. No network access or permission granted by the queue. New regression tests pending actual CI; not counted as collection success.",
     "mainChanged": false,
     "deploymentPerformed": false
+  },
+  "photoReferenceResearch20261216_11": {
+    "checkedAt": "2026-12-16",
+    "runId": 49691704750,
+    "runHead": "77f10e5d716fe934f5ef80110bf8286fa8a44e1a",
+    "counts": {
+      "effectiveRows": 8745,
+      "missingImageReference": 3996,
+      "missingWithoutRegisteredSource": 3499,
+      "checkpoint": 3656,
+      "photoMap": 554,
+      "approvalRecords": 108,
+      "candidates": 389,
+      "hold": 149,
+      "ready": 7,
+      "unreviewed": 333,
+      "attempted": 0,
+      "pythonTests": 97,
+      "appTests": 24,
+      "newReferenceRecords": 6,
+      "visualReferenceProducts": 3,
+      "newTechnicalApprovals": 0,
+      "newPublished": 0
+    },
+    "sourceResearchQueue": {
+      "total": 3499,
+      "find_exact_product_source": 2098,
+      "find_independent_alternative_source": 171,
+      "clarify_product_offer_before_photo": 869,
+      "identify_brand_and_product": 361
+    },
+    "pilot": [
+      {
+        "id": "listed:98cbce8d6d378b6ef12195f8",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:bc36173074b999eded82f9f4",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:cfcbb74bd13c2020de4e5194",
+        "recordedStatus": "official_source_needed",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:fb9ed430d47bec1c979c88dd",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:5ad25b83cbdd72edf9cbce46",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:1affa3219f1c7d85880d2202",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:4ec8185f4e88bfc343c8adaf",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:adc28dc8705d3b82e908889b",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:6d563b0a9104ec19fe53f8d9",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:7245cf88c4cf47c21d0ec965",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:655fa1c269f39e4b25e8a226",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:2f547fa686e7858972fa9490",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:6d6868d7e13cca1f99350905",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:23e71e91524b6e89ecdb48c0",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:e521aca81c5dbd25f16fbf2f",
+        "recordedStatus": "visual_match_rights_pending",
+        "checkpointStatus": null,
+        "publishedMap": false
+      },
+      {
+        "id": "listed:4f8b144d072ad8fe989e6301",
+        "recordedStatus": "sku_variant_hold",
+        "checkpointStatus": "hold",
+        "publishedMap": false
+      }
+    ],
+    "records": {
+      "listed:09660d8cc08d334218f4bc26": {
+        "id": "listed:09660d8cc08d334218f4bc26",
+        "brand": "AHC",
+        "name": "허브솔루션 레몬 토너",
+        "volume": "500ml",
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165366",
+        "retailerSku": "A000000165366",
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0016/A00000016536601ko.jpg?l=ko",
+        "directImageReviewed": false,
+        "visualEvidence": null,
+        "rightsStatus": "restricted_source_no_permission",
+        "sha256": null,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "checkedAt": "2026-12-16",
+        "status": "metadata_reference_only",
+        "note": "Retailer title and exact listing code confirmed; image link exposed, not visually reviewed. Existing Olive Young reuse restriction; reference only.",
+        "nextAction": "Find a permitted source; verify current domestic packaging and source restrictions; reuse recorded reference without repeated fetch."
+      },
+      "listed:0af27a6275dc7e5bc6332c09": {
+        "id": "listed:0af27a6275dc7e5bc6332c09",
+        "brand": "AHC",
+        "name": "콜라 쥬비네이션 리프트4 트리트먼트 에센스",
+        "volume": "130ml",
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://m.shilladfs.com/estore/kr/ko/p/5359984",
+        "retailerSku": "5359984",
+        "referenceImage": "https://image1.shilladfs.com/files/product2/2025/04/22/664410000748_20250422_14281583_ORG_664410000748_1.JPG",
+        "directImageReviewed": true,
+        "visualEvidence": "White cylindrical bottle with red neck, silver cap; label AHC COLLA-JUVENATION LIFT 4 TREATMENT ESSENCE REVERSE, no person or added ad; page says 130ml, volume not legible on image.",
+        "rightsStatus": "restricted_or_ownership_unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "checkedAt": "2026-12-16",
+        "status": "visual_reference_only_hold",
+        "note": "Shilla terms art 26 restricts commercial reuse of its IP without consent; asset ownership and authorization not established; reference only.",
+        "nextAction": "Find a permitted source; verify current domestic packaging and source restrictions; reuse recorded reference without repeated fetch."
+      },
+      "listed:1fd3a9d23945eff337358939": {
+        "id": "listed:1fd3a9d23945eff337358939",
+        "brand": "AHC",
+        "name": "프로샷 글루타 액티베이션 브라이트3 인트라 세럼",
+        "volume": "40ml",
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://www.shilladfs.com/estore/kr/ko/p/5359985",
+        "retailerSku": "5359985",
+        "referenceImage": "https://image1.shilladfs.com/files/product2/2025/04/22/664410000749_20250422_14282316_ORG_664410000749_1.JPG",
+        "directImageReviewed": true,
+        "visualEvidence": "White single dropper bottle, silver collar, black bulb, label GLUTA-CTIVATION BRIGHT 3 INTRA-SERUM CORRECT, no person or inserted ad; page says 40ml; volume not legible.",
+        "rightsStatus": "restricted_or_ownership_unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "checkedAt": "2026-12-16",
+        "status": "visual_reference_only_hold",
+        "note": "Shilla terms art 26; reference only, current domestic packaging comparison pending.",
+        "nextAction": "Find a permitted source; verify current domestic packaging and source restrictions; reuse recorded reference without repeated fetch."
+      },
+      "listed:5ac4eed8de92c29b2be05ef4": {
+        "id": "listed:5ac4eed8de92c29b2be05ef4",
+        "brand": "AHC",
+        "name": "프렙 리셋 클렌징 폼",
+        "volume": "150ml",
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://mobile.a-bly.com/goods/33041028",
+        "retailerSku": "33041028",
+        "referenceImage": null,
+        "directImageReviewed": false,
+        "visualEvidence": null,
+        "rightsStatus": "unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "checkedAt": "2026-12-16",
+        "status": "metadata_reference_only",
+        "note": "Retailer title and disclosure 150ml, Korea Kolmar/Carver Korea; also SSG item 1000893569802. Image URL not verified.",
+        "nextAction": "Find a permitted source; verify current domestic packaging and source restrictions; reuse recorded reference without repeated fetch."
+      },
+      "listed:8760320de2edfbfe1fded00c": {
+        "id": "listed:8760320de2edfbfe1fded00c",
+        "brand": "AHC",
+        "name": "온리 포맨 토너",
+        "volume": "150ml",
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000147660",
+        "retailerSku": "A000000147660",
+        "referenceImage": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014766005ko.jpg?l=ko",
+        "directImageReviewed": false,
+        "visualEvidence": null,
+        "rightsStatus": "restricted_source_no_permission",
+        "sha256": null,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "checkedAt": "2026-12-16",
+        "status": "metadata_reference_only",
+        "note": "Retailer title and listing code confirmed; image not visually reviewed; existing Olive Young reuse restriction.",
+        "nextAction": "Find a permitted source; verify current domestic packaging and source restrictions; reuse recorded reference without repeated fetch."
+      },
+      "listed:921b4bd643d7d5711382aa6a": {
+        "id": "listed:921b4bd643d7d5711382aa6a",
+        "brand": "AHC",
+        "name": "프로샷 콜라 쥬비네이션 리프트4 인트라 세럼",
+        "volume": "40ml",
+        "sourceType": "retailer_reference_only",
+        "referencePage": "https://www.shilladfs.com/estore/kr/ko/p/5359983",
+        "retailerSku": "664410000746",
+        "referenceImage": "https://image2.shilladfs.com/files/product2/2025/04/22/664410000746_20250422_14283850_ORG_664410000746_1.JPG",
+        "directImageReviewed": true,
+        "visualEvidence": "Single white rounded dropper bottle, gold collar/red rim, COLLA-JUVENATION LIFT 4 INTRA-SERUM REVERSE label; no person/inserted ad; Shilla disclosure 40ml, REF.NO 81481; YesStyle KR version 40ml image shows matching bottle and label.",
+        "rightsStatus": "restricted_or_ownership_unverified",
+        "sha256": null,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "checkedAt": "2026-12-16",
+        "status": "visual_reference_only_hold",
+        "note": "Both Shilla art 26 and YesStyle terms restrict reuse; no permission, reference only.",
+        "nextAction": "Find a permitted source; verify current domestic packaging and source restrictions; reuse recorded reference without repeated fetch.",
+        "alternateReference": {
+          "page": "https://www.yesstyle.com/en/ahc-pro-shot-colla-juvenation-lift-4-intra-serum-kr-version-40ml/info.html/pid.1138064597",
+          "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/ahc-pro-shot-colla-juvenation-lift-4-intra-serum-kr-version-40ml/32/471/XXL_p0225347132.jpg",
+          "directImageReviewed": true,
+          "rightsStatus": "restricted_source_no_permission",
+          "terms": "https://www.yesstyle.com/en/terms-of-use/help/section.html/hsi.1038"
+        }
+      }
+    },
+    "terms": {
+      "shilla": "https://m.shilladfs.com/estore/kr/ko/info/term (art 26)",
+      "yesstyle": "https://www.yesstyle.com/en/terms-of-use/help/section.html/hsi.1038"
+    },
+    "notes": [
+      "Collect and persist jobs successful, 97 Python / 24 app tests. New sourceResearchQueue confirmed in real run; actual attempt count zero, fresh/retry ready zero, no source admission inferred. Source research rows are not collected photos.",
+      "Public page reference only; no automated host admission, no new hashes or approval. Current production rendering not verified. No main, deployment, recommendation, ID or schedule changes."
+    ]
   }
 }
