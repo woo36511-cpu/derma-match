@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:07:00.000Z",
-  "catalogCommit": "e52a88bc750aa914ccca96760367c50bcc57dbee",
-  "previousVerifiedFormulaRecords": 485,
+  "updatedAt": "2026-12-16T19:08:29.962Z",
+  "catalogCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
+  "previousVerifiedFormulaRecords": 494,
   "lastCheckedLookupId": "listed:9de348ba55c90ee466d93f41",
   "nextLookupIds": [
     "listed:4f26dfd3b33ba8b64c3a4f07",
@@ -38671,10 +38671,10 @@
         "https://azip01.hgodo.com/oganacell/detail/derx/derx_hydrate_cleanser/Derx_Hydrate_cleanser120ml_20.jpg"
       ],
       "market": "KR",
-      "checkedAt": "2026-12-16T18:07:00.000Z",
-      "status": "verified_pr_open_ci_in_progress",
-      "reason": "현행 공식 국내 상품 735의 120ml 제품 식별은 확인했으나 전체 전성분 전문이 공개되지 않았다. 과거 상품 421의 전체 고시는 현행 735와 처방·상품번호가 달라 재사용하지 않았다.",
-      "nextAction": "상품번호 735가 확인되는 동일 국내 본품 뒷면 라벨 또는 책임판매업자·공식 판매처의 전체 전성분 고시 확보.",
+      "checkedAt": "2026-12-16T19:08:29.962Z",
+      "status": "verified_merged_main",
+      "reason": "국내 공식 상품 735의 제품명·120ml·상품번호와 공식 상세의 판독 가능한 전체 전성분 이미지 54개를 연결해 현행 국내 처방으로 확인. 구형 상품 421 처방은 재사용하지 않음.",
+      "nextAction": "main 병합 완료. 운영 배포와 배포 후 실제 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
       "ingredients": [
         "정제수",
         "다이소듐코코암포다이아세테이트",
@@ -38737,21 +38737,28 @@
       "responsibleDistributor": "㈜오가나셀",
       "sourceNormalization": "국내 공식 상세의 전체 전성분 이미지와 동일 본품의 제품명·용량·상품번호를 연결함.",
       "formulaHash": 448608548,
-      "publication": "pr_open_ci_in_progress",
+      "publication": "merged_main",
       "publicationPr": 1070,
-      "publicationHead": "c586bc245fdc8663702ac132b4db773b313b2df7",
+      "publicationHead": "4e4500f6b372ad1b959949eb4799ea4060627132",
       "validationRunIds": [
-        49864909951,
-        49864909908,
-        49864910003,
-        49864909861,
-        49864909906,
-        49864909994,
-        49864909899,
-        49864909883
+        49876274051,
+        49876274085,
+        49876274000,
+        49876274153,
+        49876274124,
+        49876273991,
+        49876273999,
+        49876273978
       ],
       "userRecordsModified": false,
-      "recommendationEligibilityModified": false
+      "recommendationEligibilityModified": false,
+      "previousFailedValidationRunIds": [
+        49864909908,
+        49864909861
+      ],
+      "previousFailureCause": "새 전성분 연결과 달리 기존 4개 회귀 테스트가 해당 ID를 계속 null로 기대한 오래된 검증 기대값.",
+      "mergeCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
+      "mergedAt": "2026-12-16T19:08:29.962Z"
     },
     {
       "id": "listed:57daec9546af07d9ff8a2ec3",
@@ -38838,10 +38845,10 @@
         "https://ecimg.cafe24img.com/pg2245b29753599084/ltokorea/product/Pinocyan/oil/26.jpg"
       ],
       "market": "KR",
-      "checkedAt": "2026-12-16T18:07:00.000Z",
-      "status": "verified_pr_open_ci_in_progress",
-      "reason": "공식 국내 상품 상세에서 상품번호 46, 200ml, 제품명은 확인했으나 판독 가능한 전체 전성분 전문을 확인하지 못했다.",
-      "nextAction": "동일 국내 200ml 본품의 판독 가능한 뒷면 라벨 또는 공식 판매처 상품정보고시 확보.",
+      "checkedAt": "2026-12-16T19:08:29.962Z",
+      "status": "verified_merged_main",
+      "reason": "국내 공식 상품 46의 제품명·200ml·상품번호와 공식 상세의 판독 가능한 전체 전성분 이미지 43개를 연결해 현행 국내 처방으로 확인.",
+      "nextAction": "main 병합 완료. 운영 배포와 배포 후 실제 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
       "ingredients": [
         "돌콩오일",
         "솔베스-30테트라올리에이트",
@@ -38893,21 +38900,28 @@
       "responsibleDistributor": "주식회사 엘투코리아",
       "sourceNormalization": "국내 공식 상세의 전체 전성분 이미지와 동일 본품의 제품명·용량·상품번호를 연결함.",
       "formulaHash": 3775834424,
-      "publication": "pr_open_ci_in_progress",
+      "publication": "merged_main",
       "publicationPr": 1070,
-      "publicationHead": "c586bc245fdc8663702ac132b4db773b313b2df7",
+      "publicationHead": "4e4500f6b372ad1b959949eb4799ea4060627132",
       "validationRunIds": [
-        49864909951,
-        49864909908,
-        49864910003,
-        49864909861,
-        49864909906,
-        49864909994,
-        49864909899,
-        49864909883
+        49876274051,
+        49876274085,
+        49876274000,
+        49876274153,
+        49876274124,
+        49876273991,
+        49876273999,
+        49876273978
       ],
       "userRecordsModified": false,
-      "recommendationEligibilityModified": false
+      "recommendationEligibilityModified": false,
+      "previousFailedValidationRunIds": [
+        49864909908,
+        49864909861
+      ],
+      "previousFailureCause": "새 전성분 연결과 달리 기존 4개 회귀 테스트가 해당 ID를 계속 null로 기대한 오래된 검증 기대값.",
+      "mergeCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
+      "mergedAt": "2026-12-16T19:08:29.962Z"
     },
     {
       "id": "listed:9de348ba55c90ee466d93f41",
@@ -38922,10 +38936,10 @@
         "https://ecimg.cafe24img.com/pg2245b29753599084/ltokorea/product/Pinocyan/serum/27.jpg"
       ],
       "market": "KR",
-      "checkedAt": "2026-12-16T18:07:00.000Z",
-      "status": "verified_pr_open_ci_in_progress",
-      "reason": "공식 국내 상품 상세에서 상품번호 44, 30ml, 제품명은 확인했으나 판독 가능한 전체 전성분 전문을 확인하지 못했다.",
-      "nextAction": "동일 국내 30ml 본품의 판독 가능한 뒷면 라벨 또는 공식 판매처 상품정보고시 확보.",
+      "checkedAt": "2026-12-16T19:08:29.962Z",
+      "status": "verified_merged_main",
+      "reason": "국내 공식 상품 44의 제품명·30ml·상품번호와 공식 상세의 판독 가능한 전체 전성분 이미지 66개를 연결해 현행 국내 처방으로 확인.",
+      "nextAction": "main 병합 완료. 운영 배포와 배포 후 실제 검색 확인은 등록 브랜드 전수 대조 자동실행에 인계.",
       "ingredients": [
         "정제수",
         "글리세린",
@@ -39000,21 +39014,28 @@
       "responsibleDistributor": "주식회사 엘투코리아",
       "sourceNormalization": "국내 공식 상세의 전체 전성분 이미지와 동일 본품의 제품명·용량·상품번호를 연결함.",
       "formulaHash": 2441804662,
-      "publication": "pr_open_ci_in_progress",
+      "publication": "merged_main",
       "publicationPr": 1070,
-      "publicationHead": "c586bc245fdc8663702ac132b4db773b313b2df7",
+      "publicationHead": "4e4500f6b372ad1b959949eb4799ea4060627132",
       "validationRunIds": [
-        49864909951,
-        49864909908,
-        49864910003,
-        49864909861,
-        49864909906,
-        49864909994,
-        49864909899,
-        49864909883
+        49876274051,
+        49876274085,
+        49876274000,
+        49876274153,
+        49876274124,
+        49876273991,
+        49876273999,
+        49876273978
       ],
       "userRecordsModified": false,
-      "recommendationEligibilityModified": false
+      "recommendationEligibilityModified": false,
+      "previousFailedValidationRunIds": [
+        49864909908,
+        49864909861
+      ],
+      "previousFailureCause": "새 전성분 연결과 달리 기존 4개 회귀 테스트가 해당 ID를 계속 null로 기대한 오래된 검증 기대값.",
+      "mergeCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
+      "mergedAt": "2026-12-16T19:08:29.962Z"
     },
     {
       "id": "listed:a4fea509a8f90e6e6b1aa55f",
@@ -41496,15 +41517,15 @@
   ],
   "counts": {
     "searchEligible": 8712,
-    "verifiedInMain": 562,
-    "pendingInMain": 8150,
-    "verifiedLedgerOnly": 6,
-    "countBasis": "최신 검색 대상 8,712건 기준. 이번 회차 국내 공식 원문 3건은 PR #1070에 연결했으나 전체 CI와 읽기 전용 게시 재현이 진행 중이므로 main 검수 완료 수에는 아직 포함하지 않음. 오가나셀 상품 806은 현행 전체 전성분 고시 부재로 보류."
+    "verifiedInMain": 565,
+    "pendingInMain": 8147,
+    "verifiedLedgerOnly": 3,
+    "countBasis": "직전 검색 대상 8,712건 기준에 PR #1070의 국내 공식 전성분 3건 병합 순증을 반영. verifiedRoutineFormulas.json의 최신 main 직접 레코드는 494개이며 검색 ID 연결 수와 별도 집계함."
   },
   "catalogCountCommit": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
   "lastBatch": {
-    "checkedAt": "2026-12-16T18:07:00.000Z",
-    "catalogCommit": "e52a88bc750aa914ccca96760367c50bcc57dbee",
+    "checkedAt": "2026-12-16T19:08:29.962Z",
+    "catalogCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
     "lookupIds": [
       "listed:5bfdba56b64570c4b04f03fa",
       "listed:e98bc1e615b6d596dc8fca89",
@@ -41521,14 +41542,18 @@
     ],
     "revalidatedHolds": [],
     "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
+    "newlyMergedFormulaIds": [
+      "listed:e98bc1e615b6d596dc8fca89",
+      "listed:8ce896215126c9495f2751ee",
+      "listed:9de348ba55c90ee466d93f41"
+    ],
     "counts": {
       "newlyVerifiedSources": 3,
       "newHolds": 1,
       "revalidatedHolds": 0,
       "reused": 0,
-      "newlyMerged": 0,
-      "pendingInMain": 8150
+      "newlyMerged": 3,
+      "pendingInMain": 8147
     },
     "nextLookupIds": [
       "listed:4f26dfd3b33ba8b64c3a4f07",
@@ -41536,32 +41561,50 @@
       "listed:d8b96fd443a2fc8c2973e110",
       "listed:e2a474723c5c255c4bd4fed0"
     ],
-    "mergeStatus": "pr_1070_open_ci_in_progress",
+    "mergeStatus": "pr_1070_merged_after_full_ci_and_read_only_replay",
     "validation": {
       "pr": 1070,
-      "head": "c586bc245fdc8663702ac132b4db773b313b2df7",
-      "workflowRuns": [
-        49864909951,
-        49864909908,
-        49864910003,
-        49864909861,
-        49864909906,
-        49864909994,
-        49864909899,
-        49864909883
-      ],
-      "status": "six_success_two_in_progress",
-      "completedSuccess": 6,
-      "inProgress": [
+      "originalHead": "c586bc245fdc8663702ac132b4db773b313b2df7",
+      "originalFailedRuns": [
         49864909908,
         49864909861
       ],
-      "mainGuard": "not_run_merge_not_yet_eligible"
+      "originalFailure": "새로 검수된 3개 ID를 여전히 미검수(null)로 기대한 기존 Oganacell·Onul31 회귀 테스트 4곳.",
+      "affectedLookupIds": [
+        "listed:e98bc1e615b6d596dc8fca89",
+        "listed:8ce896215126c9495f2751ee",
+        "listed:9de348ba55c90ee466d93f41"
+      ],
+      "repairedHead": "4e4500f6b372ad1b959949eb4799ea4060627132",
+      "workflowRuns": [
+        49876274051,
+        49876274085,
+        49876274000,
+        49876274153,
+        49876274124,
+        49876273991,
+        49876273999,
+        49876273978
+      ],
+      "status": "eight_required_workflows_success",
+      "readOnlyReplayRunId": 49876274153,
+      "productAndAppRegressionRunId": 49876274124,
+      "mainGuard": {
+        "checkedAt": "2026-12-16T19:08:29.962Z",
+        "result": "five_statuses_checked_no_active_publication_run",
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ]
+      }
     },
     "productionDeploymentRequested": false
   },
-  "mergeCommit": "8844464b04102d3ff0bb25db2e060e7517606444",
-  "countMethod": "직전 검색 대상 8,704건에 PR #1045·#1053의 검색 전용 8건을 더하고, PR #1055의 검수 전성분 3건을 verifiedInMain에 반영한 증분 집계.",
+  "mergeCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
+  "countMethod": "기존 검색 대상 집계에 이번 PR #1070의 검수 연결 순증 3건(세안제 2, 세럼 1)을 적용하고, 최신 main의 verifiedRoutineFormulas.json 직접 레코드 494개를 별도 확인.",
   "outOfScopeLookupIds": [
     {
       "id": "lookup:iope:65",
@@ -48552,18 +48595,7 @@
       "status": "corrected_pending_replay_and_full_ci"
     }
   },
-  "pendingPublication": {
-    "pr": 1070,
-    "head": "c586bc245fdc8663702ac132b4db773b313b2df7",
-    "lookupIds": [
-      "listed:e98bc1e615b6d596dc8fca89",
-      "listed:8ce896215126c9495f2751ee",
-      "listed:9de348ba55c90ee466d93f41"
-    ],
-    "status": "ci_in_progress_not_merged",
-    "checkedAt": "2026-12-16T18:07:00.000Z",
-    "productionDeploymentRequested": false
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -48587,8 +48619,8 @@
     },
     "serum": {
       "searchEligible": 2501,
-      "verifiedInMain": 115,
-      "pendingInMain": 2386
+      "verifiedInMain": 116,
+      "pendingInMain": 2385
     },
     "moisturizer": {
       "searchEligible": 2368,
@@ -48597,8 +48629,8 @@
     },
     "cleanser": {
       "searchEligible": 1823,
-      "verifiedInMain": 132,
-      "pendingInMain": 1691
+      "verifiedInMain": 134,
+      "pendingInMain": 1689
     },
     "sunscreen": {
       "searchEligible": 420,
@@ -51170,6 +51202,48 @@
       "readOnlyReplayRunId": 49712502407,
       "regressionRunId": 49712502412,
       "status": "merged_after_all_required_ci_success_and_clear_main_write_guard"
+    },
+    {
+      "checkedAt": "2026-12-16T19:08:29.962Z",
+      "pr": 1070,
+      "originalHead": "c586bc245fdc8663702ac132b4db773b313b2df7",
+      "originalFailedRunIds": [
+        49864909908,
+        49864909861
+      ],
+      "originalFailure": "기존 4개 테스트가 새 검수 ID를 null로 기대",
+      "repairedHead": "4e4500f6b372ad1b959949eb4799ea4060627132",
+      "mergeCommit": "485efa53d4917cdcbe2de5e27c43f00df56904bf",
+      "lookupIds": [
+        "listed:e98bc1e615b6d596dc8fca89",
+        "listed:8ce896215126c9495f2751ee",
+        "listed:9de348ba55c90ee466d93f41"
+      ],
+      "successfulWorkflowRuns": [
+        49876274051,
+        49876274085,
+        49876274000,
+        49876274153,
+        49876274124,
+        49876273991,
+        49876273999,
+        49876273978
+      ],
+      "readOnlyReplayRunId": 49876274153,
+      "regressionRunId": 49876274124,
+      "mergeGuard": {
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "result": "no_active_six_hour_catalog_publication"
+      },
+      "result": "merged_after_stale_expectation_repair_full_ci_and_read_only_replay",
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "newSearchIntake": {
@@ -51716,33 +51790,8 @@
   "userRecordsModified": false,
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
-  "countByCategoryStatus": "stale_previous_breakdown_does_not_reconcile_to_catalog_total",
-  "openFormulaPublications": [
-    {
-      "pr": 1070,
-      "head": "c586bc245fdc8663702ac132b4db773b313b2df7",
-      "lookupIds": [
-        "listed:e98bc1e615b6d596dc8fca89",
-        "listed:8ce896215126c9495f2751ee",
-        "listed:9de348ba55c90ee466d93f41"
-      ],
-      "status": "ci_in_progress",
-      "successfulWorkflowRuns": [
-        49864909951,
-        49864910003,
-        49864909906,
-        49864909994,
-        49864909899,
-        49864909883
-      ],
-      "inProgressWorkflowRuns": [
-        49864909908,
-        49864909861
-      ],
-      "mergeable": true,
-      "checkedAt": "2026-12-16T18:07:00.000Z"
-    }
-  ],
+  "countByCategoryStatus": "known_pr_1070_delta_applied; existing category breakdown still does not reconcile to catalog total",
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:4f26dfd3b33ba8b64c3a4f07",
@@ -51756,7 +51805,7 @@
       "listed:9f1c45cbbe49ffcb62284284"
     ],
     "sourceFindings": [
-      "오가나셀 상품 735와 오늘31 상품 46·44는 국내 공식 전체 고시를 직접 확인해 PR #1070으로 연결함.",
+      "오가나셀 상품 735와 오늘31 상품 46·44의 국내 공식 전체 고시를 PR #1070으로 연결하고 전체 CI·읽기 전용 게시 재현 성공 후 main에 병합함.",
       "오가나셀 상품 806은 현행 상품·120ml 식별만 확인되고 전체 고시가 없어 보류. 구형 상품 421 처방은 재사용하지 않음.",
       "다음 묶음은 오브제 얼굴용 올인원·로션 4건으로 진행."
     ]
