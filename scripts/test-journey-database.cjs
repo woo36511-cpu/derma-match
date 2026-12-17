@@ -258,6 +258,55 @@ async function main() {
     assert.equal((await readListedFit()).rows.length,0);
     await db.query("delete from public.recheck_product_experiences where product_id=$1",[listedFit.product_id]);
 
+    // Supersedes #962 coverage-only draft: isolated PGlite, no production migration.
+    await db.exec(fs.readFileSync("scripts/sql-drafts/product-experience-coverage.sql","utf8"));
+    const coverageProduct={...listedFit,product_id:"listed:4a1746fcbf0c2a0dbbe98e19"};
+    const readPrivate=async()=> (await db.query("select m,l,t,dearsince_private.experience_metric_state(m,ma) as ms,dearsince_private.experience_metric_state(t,ta) as ts from dearsince_private.product_experience_metric_counts where product_id=$1",[coverageProduct.product_id])).rows[0];
+    const readCoverage=async()=> (await db.query("select * from public.product_experience_fit where product_id=$1",[coverageProduct.product_id])).rows;
+    for(let i=1;i<=19;i++){
+      await asUser(fixtureId(i));
+      await saveV2(fixtureId(i),{...coverageProduct,moisturizing_feel:0,lightweight:1,tightness:null});
+    }
+    await db.exec("reset role;");
+    assert.equal((await readPrivate()).ms,"insufficient");
+    assert.equal((await readPrivate()).ts,"unmeasured");
+    assert.equal(Number((await readPrivate()).m),19);
+    await refreshFit();
+    assert.equal((await readCoverage()).length,0);
+    await asUser(alice);
+    await saveV2(alice,{...coverageProduct,moisturizing_feel:0,lightweight:null,tightness:null});
+    await db.exec("reset role;");
+    await refreshFit();
+    assert.equal((await readPrivate()).ms,"neutral");
+    assert.equal(Number((await readPrivate()).m),20);
+    assert.equal(Number((await readPrivate()).l),19);
+    await db.exec("set role anon;");
+    let coverage=(await readCoverage())[0];
+    assert.equal(coverage.moisture_signal,0);
+    assert.equal(coverage.moisture_covered,true);
+    assert.equal(coverage.light_signal,0);
+    assert.equal(coverage.light_covered,null);
+    assert.equal(coverage.rinse_covered,null);
+    assert.ok(!Object.hasOwn(coverage,"m")&&!Object.hasOwn(coverage,"user_id"));
+    await assert.rejects(readPrivate(),{code:"42501"});
+    await assert.rejects(db.query("update public.product_experience_fit set light_covered=true"),{code:"42501"});
+    await db.exec("reset role;");
+    await asUser(alice);
+    await saveV2(alice,{...coverageProduct,moisturizing_feel:0,lightweight:1,tightness:null});
+    await db.exec("reset role;");
+    await refreshFit();
+    assert.equal(Number((await readPrivate()).m),20);
+    coverage=(await readCoverage())[0];
+    assert.equal(coverage.light_covered,true);
+    assert.equal(coverage.light_signal,1);
+    await asUser(alice);
+    await withdrawProducts(alice);
+    await db.exec("reset role;");
+    await refreshFit();
+    assert.equal(Number((await readPrivate()).m),19);
+    assert.equal((await readCoverage()).length,0);
+    await db.query("delete from public.recheck_product_experiences where product_id=$1",[coverageProduct.product_id]);
+
     const fixtureNow = Date.now();
     const daysAgo = days => new Date(fixtureNow - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({

@@ -1,3 +1,4 @@
+import { collectedFit, chooseCollectedOrReviewed } from "./experienceCoverage";
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
 
@@ -97,28 +98,12 @@ export async function findProvisionalCareCandidates({listings, formulas, approva
   const candidates=valid.map(p=>{
     const matched=experience.filter(x=>x.lookupId===p.id && x.band===band(level));
     const reviewed=matched.length===1?getExperienceAdjustment(matched[0],p,level,now):0;
-    const collected=getCollectedExperienceAdjustment(live,p,skinProfile,level,now);
-    return {...p,experienceAdjustment:collected!==0?collected:reviewed};
+    const collected=collectedFit(live,p,skinProfile,level,now);
+    return {...p,experienceAdjustment:chooseCollectedOrReviewed(collected,reviewed)};
   });
   return Object.values(slots).flatMap(slot=>candidates.filter(p=>p.slot===slot).sort((a,b)=>b.experienceAdjustment-a.experienceAdjustment||a.id.localeCompare(b.id)).slice(0,3));
 }
 
 export function getCollectedExperienceAdjustment(rows,p,skinProfile,level,now=Date.now()) {
-  const dry=skinProfile?.skinState?.dryness,oil=skinProfile?.skinState?.oiliness;
-  const version=skinProfile?.measurementVersion ?? "survey-8-axis-v1";
-  if (!Number.isFinite(dry)||!Number.isFinite(oil)||dry<0||dry>10||oil<0||oil>10||!Array.isArray(rows)) return 0;
-  const delta=Math.round(dry)-Math.round(oil);
-  const b=delta>=3?"dry":delta<=-3?"oily":"balanced";
-  const matches=rows.filter(r=>r.product_id===p.id && r.volume===p.volume && r.category===p.category &&
-    r.catalog_formula_hash===p.formulaHash && Number.isFinite(Date.parse(r.catalog_formula_checked_at)) &&
-    Date.parse(r.catalog_formula_checked_at)===Date.parse(p.formulaCheckedAt) &&
-    r.measurement_version===version && r.skin_band===b &&
-    Number.isFinite(Date.parse(r.refreshed_at)) && Date.parse(r.refreshed_at)<=now &&
-    now-Date.parse(r.refreshed_at)<=2*3600000);
-  if(matches.length!==1)return 0;
-  const r=matches[0];
-  if(![r.moisture_signal,r.light_signal,r.rinse_signal].every(v=>[-1,0,1].includes(v)))return 0;
-  const moistureWeight=level<=4?0.75:level>=7?0.25:0.5;
-  return p.category==="cleanser"?0.25*(0.6*r.rinse_signal+0.4*r.moisture_signal):
-    0.25*(moistureWeight*r.moisture_signal+(1-moistureWeight)*r.light_signal);
+  return collectedFit(rows,p,skinProfile,level,now).score;
 }

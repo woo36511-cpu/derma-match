@@ -23,7 +23,7 @@ test("approved fit uses only eligible exact linked product and fresh matching ag
   const {id,formula}=getCatalogExperienceReference(product,formulas,now);
   const formulaHash=createHash("sha256").update(JSON.stringify([formula.name,formula.category,formula.volume,formula.sourceUrl,formula.ingredients])).digest("hex");
   const candidate={id,category:formula.category,volume:formula.volume,formulaHash,formulaCheckedAt:formula.checkedAt};
-  const row={product_id:id,volume:formula.volume,category:formula.category,catalog_formula_hash:formulaHash,catalog_formula_checked_at:formula.checkedAt,measurement_version:"adaptive-skin-axes-v3",skin_band:"dry",moisture_signal:1,light_signal:1,rinse_signal:1,refreshed_at:new Date(now).toISOString()};
+  const row={product_id:id,volume:formula.volume,category:formula.category,catalog_formula_hash:formulaHash,catalog_formula_checked_at:formula.checkedAt,measurement_version:"adaptive-skin-axes-v3",skin_band:"dry",moisture_covered:true,light_covered:true,rinse_covered:true,moisture_signal:1,light_signal:1,rinse_signal:1,refreshed_at:new Date(now).toISOString()};
   const ctx={isSensitive:false,experienceSkinProfile:{skinState:{dryness:8,oiliness:2},measurementVersion:"adaptive-skin-axes-v3"},approvedExperience:new Map([[product.id,{candidate,rows:[row]}]])};
   expect(getApprovedExperienceFit(product,{eligible:true},3,ctx,now)).toBeCloseTo(0.25);
   expect(getApprovedExperienceFit(product,{eligible:false},3,ctx,now)).toBe(0);
