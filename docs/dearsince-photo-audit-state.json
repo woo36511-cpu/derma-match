@@ -24062,5 +24062,164 @@
       "All 16 pilot records present: 14 image references with prior visual-match status, 2 held or source-needed; none in current official photo map. No claim of fresh visual validation.",
       "No new technical approval; no main, deployment, schedule or recommendation changes. Browser context unavailable and public app reader could not open site."
     ]
+  },
+  "photoReferenceResearch20261217_20": {
+    "checkedAt": "2026-12-17",
+    "scope": "Reference-only photo research; no publication or main changes.",
+    "mainObserved": "03718a6a2b79d461106282be6a1968db6fa336e7",
+    "collection": {
+      "latestVerifiedRun": 50032104514,
+      "collect": "success",
+      "persist": "success",
+      "effectiveRowsAtExport": 8808,
+      "missingImageReferenceAtExport": 3973,
+      "missingWithoutRegisteredSource": 3485,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "checkpointBlob": "d2582ababb86f6aab6da7be9512fddd9537e07c0",
+      "checkpointCounts": {
+        "auditOnly": 3195,
+        "hold": 149,
+        "review_required": 389
+      },
+      "dryRunReadyAtExport": 1,
+      "sourceResearchActions": {
+        "find_exact_product_source": 2028,
+        "find_independent_alternative_source": 228,
+        "clarify_product_offer_before_photo": 869,
+        "identify_brand_and_product": 360
+      },
+      "latestScheduledRun": 49990359026,
+      "scheduleActive": true,
+      "scheduleCause": "Unverified; GitHub documents schedule delays/dropped queued jobs during high load: https://docs.github.com/en/actions/how-tos/troubleshoot-workflows"
+    },
+    "publication": {
+      "mainMapCount": 577,
+      "productionSourceCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "records": {
+      "listed:0e150753b2da48f238d261eb": {
+        "name": "넛세린 소이넛 두부 푸딩 크림",
+        "volume": "50ml",
+        "sourcePage": "https://nutseline.com/product/넛세린-소이넛-두부-푸딩-크림-50ml/560/",
+        "officialProductNumber": "560",
+        "sourceType": "official_reference",
+        "identityFromPageVerified": true,
+        "previousTechnicalHold": "name_mismatch",
+        "images": [
+          {
+            "url": "https://nutseline.com/web/product/big/202611/17df838cfc4e71e441d92c1821ed1584.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "reject: extra 탄력 UP text",
+            "sha256": null
+          },
+          {
+            "url": "https://nutseline.com/web/product/small/202611/bf047d9f7b028ffc689a16c760f1ba84.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "reject: extra 탄력 UP text; same appearance",
+            "sha256": null
+          },
+          {
+            "url": "https://nutseline.com/web/product/extra/small/202511/f1489dc79cca2193356aa554c4165a81.webp",
+            "directImageReviewed": true,
+            "visualEvidence": "reference: open jar cropped, incomplete label; not preferred",
+            "sha256": null
+          }
+        ],
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsSource": "https://nutseline.com/member/agreement.html",
+        "rightsReason": "Article 22(2), effective 2026-08-18, requires prior consent for commercial use of shop-owned IP. Reference only; no publication or new automated host authorization.",
+        "publicationAllowed": false,
+        "reason": "Official page title and volume now confirmed; previous name mismatch not proven a parser defect. No automated source authorization or approval.",
+        "nextAction": "Find permitted identical product photos; retain reference and avoid repeat inspection."
+      },
+      "listed:575c5bd85906b5494230cf3b": {
+        "name": "넛세린 시카넛 카밍 크림",
+        "volume": "60ml",
+        "sourcePage": "https://www.nutseline.com/product/detail.html?cate_no=1&display_group=4&product_no=391",
+        "officialProductNumber": "391",
+        "sourceType": "official_reference",
+        "identityFromPageVerified": true,
+        "previousTechnicalHold": "name_mismatch",
+        "images": [
+          {
+            "url": "https://www.nutseline.com/web/product/big/202611/9191edc95d0382f00cf8b485540608f6.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "visual match: green CICA NUT CALMING CREAM tube, no person or added advertising; volume on page, not visible on front",
+            "sha256": null
+          },
+          {
+            "url": "https://www.nutseline.com/web/product/small/202611/57170a555581e8f37d33e89c90a11861.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "same visual appearance; not separate product",
+            "sha256": null
+          }
+        ],
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsSource": "https://nutseline.com/member/agreement.html",
+        "rightsReason": "Article 22(2), effective 2026-08-18, requires prior consent for commercial use of shop-owned IP. Reference only; no publication or new automated host authorization.",
+        "publicationAllowed": false,
+        "reason": "Official page title and volume now confirmed; previous name mismatch not proven a parser defect. No automated source authorization or approval.",
+        "nextAction": "Find permitted identical product photos; retain reference and avoid repeat inspection."
+      },
+      "listed:95200af737bf8b11e747b69a": {
+        "name": "넛세린 소이넛 버블 앰플",
+        "volume": "90ml",
+        "sourcePage": "https://www.nutseline.com/product/넛세린-소이넛-버블-앰플-90ml/574/",
+        "officialProductNumber": "574",
+        "sourceType": "official_reference",
+        "identityFromPageVerified": true,
+        "previousTechnicalHold": "name_mismatch",
+        "images": [
+          {
+            "url": "https://www.nutseline.com/web/product/big/202611/863da0aafc4ec37d3cd36d870a3c85cd.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "visual match: SOY NUT PROTEIN BUBBLE AMPOULE bottle; no person or added advertising; volume on page, not visible on front",
+            "sha256": null
+          },
+          {
+            "url": "https://www.nutseline.com/web/product/small/202611/d66ec4c613ce321ec9ccc133aceb3008.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "same visual appearance",
+            "sha256": null
+          },
+          {
+            "url": "https://www.nutseline.com/web/product/extra/small/202512/9d7af274e4963e1d192df02ceb077361.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "reject: hands and use demonstration",
+            "sha256": null
+          },
+          {
+            "url": "https://www.nutseline.com/web/product/extra/small/202512/a089f6c0cd79a4400f048f4443c150bb.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "reference: staged props, obscured label; prefer front",
+            "sha256": null
+          },
+          {
+            "url": "https://www.nutseline.com/web/product/extra/small/202512/c9176f639ee91728ba61546d34a031e4.jpg",
+            "directImageReviewed": true,
+            "visualEvidence": "reference: staged bubbles obscure label; prefer front",
+            "sha256": null
+          }
+        ],
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsSource": "https://nutseline.com/member/agreement.html",
+        "rightsReason": "Article 22(2), effective 2026-08-18, requires prior consent for commercial use of shop-owned IP. Reference only; no publication or new automated host authorization.",
+        "publicationAllowed": false,
+        "reason": "Official page title and volume now confirmed; previous name mismatch not proven a parser defect. No automated source authorization or approval.",
+        "nextAction": "Find permitted identical product photos; retain reference and avoid repeat inspection."
+      }
+    },
+    "notes": [
+      "All 16 original pilot records remain: 14 prior visual references, 2 held/source-needed; none in main official photo map. No repeat collection of prior references.",
+      "No new approval; actual visual review via public image reader, hash and production browser verification not performed. 25ml cica cream and 90ml cica hyal ampoule exact pages not confirmed by search; do not reuse 60ml photo for 25ml."
+    ]
   }
 }
