@@ -25,7 +25,7 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
  const slots=basicCareSlots.filter(slot=>visible.some(x=>(x.slot??"cream")===slot));
  return <section className="max-w-3xl mx-auto space-y-3 rounded-2xl border p-4" aria-label="추가 기본관리 추천">
   <h3 className="font-semibold">추가 기본관리 추천</h3>
-  <p className="text-sm">안전 조건을 충족하고 제품별 확인된 대상 피부에 맞는 성인 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 사용감과 개인 내약성은 보장하지 않아요.</p>
+  <p className="text-sm">안전 조건을 충족하고 확인된 공개 정보와 현행 전성분에 기반한 제한적 성인 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 사용감과 개인 내약성은 보장하지 않아요.</p>
   <label className="flex gap-2 items-start text-sm"><input type="checkbox" checked={confirmed}
    onChange={e=>{setOptions([]);setConfirmed(e.target.checked);}} />
    <span>성인이고 현재 치료가 필요한 피부 문제, 민감함, 자극·손상, 알려진 알레르기 또는 과거 제품 이상반응이 없습니다. 하나라도 해당하거나 확실하지 않으면 선택하지 않겠습니다.</span>
@@ -47,6 +47,8 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
      <p className="text-sm">{p.manufacturerPurpose} · 전성분 및 공식 사용법 확인</p>
      {p.comparison==="description_matches_preference"&&slot!=="cleanser"&&<p className="text-sm font-medium">가벼운 제형 선호와 공식 설명이 일치해요.</p>}
      <p className="text-sm">{p.directions}</p>
+     {p.cautionIngredients?.length>0&&<p className="text-sm">개인별 확인이 필요한 성분: {p.cautionIngredients.join(", ")} (실제 자극도는 미확인)</p>}
+     {p.practicalReview?.roleBasis==="verified_formula_and_usage_inference"&&<p className="text-xs">기본관리 용도는 검수 전성분과 공식 사용법을 바탕으로 추정했어요.</p>}
      <p className="text-sm">{slot==="cleanser"?"세안 후 당김·세정력·자극 정도 미확인.":"실제 수분감·제형·자극 정도 미확인."} 좁은 부위에 소량 사용하고 이상 반응이 생기면 중단하세요.</p>
      <a className="underline text-sm" href={p.sourceUrl} target="_blank" rel="noreferrer">공식 제품 정보</a>
     </article>)}
