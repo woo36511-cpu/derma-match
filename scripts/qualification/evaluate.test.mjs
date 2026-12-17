@@ -1351,3 +1351,45 @@ test('Seven reviewed December 16 rows: strict serial reconciliation and current 
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('DEC16_SEVEN_SERIAL '+JSON.stringify({total:after.length,historicalMainBatches:existingNames.length,report,approvalEffect:'none'}));
 });
+
+test('Eight reviewed December 17 rows: strict serial reconciliation and current catalog evaluation',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const names=["yuripibu67-obge904-543-20261217-1150.json","yuripibu85-119-uiq834-20261217-1252.json","wellage1785-1789-20261217-0013.json"];
+ const ids=["listed:3e939419099ca5435bc38420","listed:4f26dfd3b33ba8b64c3a4f07","listed:6f51763e793703577259a336","listed:7665f0a43ad06779f3766393","listed:77ea9bfb9f41f9efec8b17a0","listed:ca5b02576eb692158cf96d56","listed:d21eb8d8b6b46cc9deaffa0c","listed:e03084c1667ab31b2b32d5b6"];
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,registry]=await Promise.all(
+  ['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence','basicCareRecommendationApprovals'].map(data));
+ const batches=await Promise.all(names.map(async name=>({name,rows:await read('./evidence-batches/'+name)})));
+ const rows=Object.assign({},...batches.map(b=>b.rows));
+ assert.deepEqual(Object.keys(rows).sort(),ids);
+ assert.equal(Object.values(rows).reduce((n,r)=>n+Object.keys(r.facts).length,0),22);
+ const previous=structuredClone(actual);
+ for(const id of ids){
+  assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+  assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
+  assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id)&&!registry.records.some(p=>p.lookupId===id||p.id===id));
+  delete previous[id];
+ }
+ const otherNames=(await readdir(new URL('./evidence-batches/',import.meta.url))).filter(n=>n.endsWith('.json')&&!names.includes(n));
+ for(const name of otherNames){const prior=await read('./evidence-batches/'+name);for(const id of ids)assert.ok(!Object.hasOwn(prior,id),'Previously recorded ID '+id+' in '+name);}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,registry,rows});
+ const before=evaluateBatch({...args,evidenceById:previous});
+ const merged=reconcileBatches({main:previous,batches,formulas,listings});
+ assert.deepEqual(merged.added,ids);assert.deepEqual(merged.updated,[]);assert.deepEqual(merged.blocked,[]);assert.equal(merged.approvalEffect,'none');
+ assert.deepEqual(merged.evidence,actual);
+ for(const [id,row] of Object.entries(previous))assert.deepEqual(merged.evidence[id],row);
+ const repeat=reconcileBatches({main:merged.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.evidence,merged.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:merged.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(b.status,'hold');if(a.status==='hold'){assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);}return {id,name:formulas[id].name,category:formulas[id].category,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,registry,rows},snapshot);
+ console.log('DEC17_EIGHT_SERIAL '+JSON.stringify({total:after.length,historicalMainBatches:otherNames.length,report,approvalEffect:'none'}));
+});
