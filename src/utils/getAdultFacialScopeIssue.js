@@ -8,6 +8,7 @@ const regulatedProductLabel = /(?:^|[\s[(/])(?:(?:전문|일반)\s*)?의약품(?
 // These verified quasi-drug listings omit the regulatory label from their titles.
 const regulatedListings = new Set([
   "listed:6e9fc6646c98673cce4f42b2", // ZEROID Intensive Cream MD medical device listing
+  "listed:6bc0f3c4621ed0d9cee1d472", // Dongkook Madeca MD Cream medical device listing
   "listed:86f1f719270bec78aa2be9da", // Dongkook Centecasol
   "listed:7887b8db81ab4dae958bf39d", // Nots Centellasca 15 g
   "listed:1fd48165a37de07e234591dc", // Nots Centellasca two-pack
