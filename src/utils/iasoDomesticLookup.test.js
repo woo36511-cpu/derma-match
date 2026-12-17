@@ -15,5 +15,5 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, ["cleanser"]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates("cleanser", 20).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toMatchObject({ name: product.name, category: "cleanser", volume, sourceUrl: product.listingUrl });
 });
