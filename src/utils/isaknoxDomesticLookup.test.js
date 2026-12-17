@@ -40,11 +40,30 @@ test("connects the domestic ISAKNOX 160ml toner without changing its listing", (
   expect(readOfficialFormula(null, { ...product, volume: "100ml" })).toBeNull();
 });
 
+test("connects the domestic ISAKNOX 50ml Tramide cream without changing its listing", () => {
+  const product = getRoutineLookupProduct("listed:75c8cd0ba596ef6af72ed554");
+  expect(product.listingUrl).toBe("https://www.isaknox.co.kr/product/view.jsp?cid1=1&cid2=E&pid=ACMABVV1");
+  const formula = readOfficialFormula(null, product);
+  expect(formula).toMatchObject({
+    name: product.name,
+    category: "moisturizer",
+    volume: "50ml",
+    sourceUrl: "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56220250099101",
+  });
+  expect(formula.ingredients).toHaveLength(77);
+  const serialized = JSON.stringify(formula.ingredients);
+  let hash = 2166136261;
+  for (let i = 0; i < serialized.length; i += 1) {
+    hash = Math.imul(hash ^ serialized.charCodeAt(i), 16777619) >>> 0;
+  }
+  expect(hash).toBe(590824110);
+  expect(readOfficialFormula(null, { ...product, volume: "30ml" })).toBeNull();
+});
+
 test.each([
   "listed:f70e1e15d20ef1f46ee85d13",
   "listed:7bb14bfac503628db11b6433",
   "listed:4c35062be8a77d5f1fa3c0c6",
-  "listed:75c8cd0ba596ef6af72ed554",
 ])("keeps the unverified ISAKNOX formula %s unavailable", lookupId => {
   expect(readOfficialFormula(null, getRoutineLookupProduct(lookupId))).toBeNull();
 });
