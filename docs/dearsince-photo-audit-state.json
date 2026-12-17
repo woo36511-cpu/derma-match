@@ -24221,5 +24221,122 @@
       "All 16 original pilot records remain: 14 prior visual references, 2 held/source-needed; none in main official photo map. No repeat collection of prior references.",
       "No new approval; actual visual review via public image reader, hash and production browser verification not performed. 25ml cica cream and 90ml cica hyal ampoule exact pages not confirmed by search; do not reuse 60ml photo for 25ml."
     ]
+  },
+  "photoReferenceResearch20261217_21": {
+    "checkedAt": "2026-12-17",
+    "scope": "Reference research only; 3 current retail IDs cross-checked, all have existing technical holds; no technical publication approval. Individual effective export membership not independently rechecked.",
+    "mainObserved": "195628e1cfa6273debf10cd29c7463efc09d805d",
+    "collection": {
+      "latestVerifiedRun": 50047476426,
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "7182b8c08e2545341c61b42d18d11ae24014265b",
+      "checkpointBlob": "c4717bd83fedb39a89dbb24195dd3f3772009fd3",
+      "effectiveRowsAtExport": 8816,
+      "missingImageReferenceAtExport": 3973,
+      "missingWithoutRegisteredSource": 3485,
+      "sourceGapBrands": 421,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 10,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "dryRunReadyAtExport": 1,
+      "checkpointPhotoHealth": {
+        "healthy": 534,
+        "unknown": 2733
+      },
+      "latestScheduledRun": 49990359026,
+      "recoveryRun": 50048423577,
+      "recoveryObservation": "Latest workflow_dispatch collector succeeded; hourly native schedule gap remains; do not change schedule or duplicate dispatch."
+    },
+    "publication": {
+      "mainMapCount": 577,
+      "productionSourceMapCount": 571,
+      "productionSourceCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+      "productionDeployment": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "records": {
+      "listed:f1517ca0c17f864fe8e38526": {
+        "name": "넛세린 시카넛 히알 앰플",
+        "volume": "90ml",
+        "sourcePage": "https://nutseline.com/product/detail.html?product_no=460",
+        "officialProductNumber": "460",
+        "sourceType": "official_reference",
+        "identityFromPageVerified": true,
+        "previousTechnicalHold": "name_mismatch",
+        "directImageReviewed": true,
+        "images": [
+          {
+            "url": "https://nutseline.com/web/product/big/202611/7c06edf6d0f4027fd37633077be4532a.jpg",
+            "visualEvidence": "Rendered green dropper bottle labeled CICA NUT HYAL AMPOULE; no person or added advertising; volume not on visible label."
+          },
+          {
+            "url": "https://nutseline.com/web/product/small/202611/11bb623ad688998eb3f33d1ad19dfe81.jpg",
+            "visualEvidence": "Same appearance as primary image, not an independent product."
+          }
+        ],
+        "volumeEvidence": "Official detail title and disclosure both 90ml.",
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsSource": "https://nutseline.com/member/agreement.html",
+        "publicationAllowed": false,
+        "sha256": null,
+        "nextAction": "Find permitted independent exact-product image; do not repeat reviewed URLs."
+      },
+      "listed:8031512c97561c94035377a9": {
+        "name": "넛세린 시카넛 카밍 크림",
+        "volume": "25ml",
+        "sourcePage": "https://nutseline.com/product/%EB%84%9B%EC%84%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4-%EB%84%9B-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-25ml/509/",
+        "officialProductNumber": "509",
+        "sourceType": "official_reference",
+        "previousTechnicalHold": "name_mismatch",
+        "directImageReviewed": true,
+        "images": [
+          {
+            "url": "https://nutseline.com/web/product/big/202511/89bcb1f9fcd349258fd7b7b38c53a6b2.jpg",
+            "visualEvidence": "Rendered green CICA NUT CALMING CREAM tube; no person or extra ad; front volume unreadable."
+          },
+          {
+            "url": "https://nutseline.com/web/product/small/202511/077ca499335f88ded5b62d0433aaab7c.jpg",
+            "visualEvidence": "Same appearance; front volume unreadable."
+          }
+        ],
+        "volumeEvidence": "Page title and option say 25ml but product-information disclosure says 60ml. Page copy may be stale or shared; cannot assert actual photo is 25ml.",
+        "identityFromPageVerified": false,
+        "variantVerified": false,
+        "status": "volume_conflict_hold",
+        "rightsStatus": "explicit_commercial_reuse_restriction",
+        "rightsSource": "https://nutseline.com/member/agreement.html",
+        "publicationAllowed": false,
+        "sha256": null,
+        "nextAction": "Seek independent 25ml packaging with visible volume or corrected authoritative product disclosure; do not substitute 60ml or change ID."
+      },
+      "listed:09d5a047f9e48106554bc457": {
+        "name": "네이처리퍼블릭 진생 로얄 실크 워터리 크림",
+        "volume": "60ml",
+        "officialPage": "https://www.naturerepublic.com/goods/goods/view?no=13208",
+        "alternativePage": "https://price.enuri.com/catalog/65651348",
+        "sourceType": "price_comparison_reference",
+        "previousTechnicalHold": "http_403",
+        "image": "https://img.danuri.io/catalog-image/739/837/117/3902f96e6e134af393f227cfc1d24ce3.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Rendered single gold jar on white background labeled GINSENG ROYAL SILK WATERY CREAM; no person or inserted advertising; volume not visible.",
+        "volumeEvidence": "Enuri product title and specification say 60ml, but current official packaging and image provenance not independently verified.",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "sha256": null,
+        "nextAction": "Verify exact current package against accessible official reference; check source access/reuse and do not use price comparison image as authorized by default."
+      }
+    },
+    "notes": [
+      "Five new rendered image URLs examined; not verified binary hashes or permission. No new technical or publication approval. Known Nutseline reuse restriction preserved. No main, deployment, product ID, recommendation, or schedule changes."
+    ]
   }
 }
