@@ -1,11 +1,12 @@
 import { getCanonicalRoutineProductId, getSearchableCleanserEntries, getRoutineLookupProduct } from './routineLookup';
 import { classifyCleanser } from './cleanserTaxonomy';
 import officialFormats from '../data/cleanserOfficialFormats.json';
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from '../services/officialCosmetics';
 import { getRankedProductCandidates } from './routineRecommendation';
 
 const id = 'listed:dc9be3e10b2f411f0b99f907';
-test('YUNJAC exact domestic water format reaches canonical search only', () => {
+test('YUNJAC exact domestic water format preserves independent published formula and recommendation gate', () => {
   const row = officialFormats[id];
   const p = getRoutineLookupProduct(id);
   expect(p).toMatchObject({name: row.name, volume: row.volume, listingUrl: row.sourceUrl, listingOnly: true, formulaVerified: false});
@@ -13,8 +14,17 @@ test('YUNJAC exact domestic water format reaches canonical search only', () => {
   expect(exact).toHaveLength(1);
   expect(exact[0].cleanserClassification).toEqual({subCategory:'water', classificationBasis:'official_format_reviewed'});
   expect(row.approvalEffect).toBe('none');
-  expect(readOfficialFormula(null,p)).toBeNull();
-  expect(getRankedProductCandidates('cleanser',20).map(x=>x.id)).not.toContain(id);
+  // This formula was independently published before the format evidence was added.
+  const formula = publishedFormulas[id];
+  expect(formula).toMatchObject({name: row.name, category: 'cleanser', volume: row.volume, sourceUrl: row.sourceUrl});
+  expect(formula.ingredients.length).toBeGreaterThan(0);
+  const reviewedAt = Date.parse(formula.checkedAt);
+  expect(Number.isFinite(reviewedAt)).toBe(true);
+  expect(readOfficialFormula(null,p,reviewedAt)).toBe(formula);
+  expect(readOfficialFormula(null,{...p,officialUrl:'https://www.yunjac.com/ko/product/view/100001314'},reviewedAt)).toBeNull();
+  expect(readOfficialFormula(null,{...p,volume:'100ml'},reviewedAt)).toBeNull();
+  for (const level of [1, 5, 10])
+    expect(getRankedProductCandidates('cleanser',level).map(x=>x.id)).not.toContain(id);
 });
 test('YUNJAC format does not transfer by name or override balm exclusion', () => {
   const row = officialFormats[id];
