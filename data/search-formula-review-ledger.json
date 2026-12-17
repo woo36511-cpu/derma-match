@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:52:27.000Z",
+  "updatedAt": "2026-12-17T06:04:53.000Z",
   "catalogCommit": "748f91f5098bdd1c80d5e890600d28d559046d28",
   "previousVerifiedFormulaRecords": 502,
   "lastCheckedLookupId": "listed:f0d3413c481921eaa41c1460",
@@ -42966,7 +42966,7 @@
       "listed:f77fdbe5f2196236c9e44332",
       "listed:fe34e922b97fe18e61652e20"
     ],
-    "mergeStatus": "pr_1094_replay_cancelled_pr_1100_ci_in_progress",
+    "mergeStatus": "pr_1094_replay_rerun_in_progress_pr_1100_two_core_checks_in_progress",
     "validation": [
       {
         "pr": 1094,
@@ -42983,7 +42983,7 @@
           "listed:9c3f7ab3818bb0f10c0969ea",
           "listed:75c8cd0ba596ef6af72ed554"
         ],
-        "status": "regression_checks_passed_read_only_replay_cancelled_not_merged",
+        "status": "read_only_replay_rerun_in_progress_after_previous_cancel",
         "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
         "workflowRunIds": [
           49979601024,
@@ -42996,7 +42996,9 @@
           49979601092
         ],
         "readOnlyReplayRunId": 49979601092,
-        "productAndAppRegressionRunId": 49979601068
+        "productAndAppRegressionRunId": 49979601068,
+        "rerunJobId": 154057245152,
+        "rerunAttemptJobId": 154083304087
       },
       {
         "pr": 1100,
@@ -43016,16 +43018,17 @@
           "listed:ef9fde475e56b0d6bca0697d",
           "listed:f0d3413c481921eaa41c1460"
         ],
-        "status": "ci_in_progress",
+        "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
         "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
         "workflowRunIds": [
-          49987386923,
           49987386947,
-          49987386932,
-          49987386921,
           49987386938,
-          49987386919,
-          49987386939
+          49987386932,
+          49987386969,
+          49987386923,
+          49987386921,
+          49987386939,
+          49987386919
         ],
         "readOnlyReplayRunId": 49987386923,
         "productAndAppRegressionRunId": 49987386921
@@ -54168,7 +54171,7 @@
         "listed:9c3f7ab3818bb0f10c0969ea",
         "listed:75c8cd0ba596ef6af72ed554"
       ],
-      "status": "regression_checks_passed_read_only_replay_cancelled_not_merged",
+      "status": "read_only_replay_rerun_in_progress_after_previous_cancel",
       "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
       "workflowRunIds": [
         49979601024,
@@ -54181,7 +54184,9 @@
         49979601092
       ],
       "readOnlyReplayRunId": 49979601092,
-      "productAndAppRegressionRunId": 49979601068
+      "productAndAppRegressionRunId": 49979601068,
+      "rerunJobId": 154057245152,
+      "rerunAttemptJobId": 154083304087
     },
     {
       "pr": 1100,
@@ -54201,16 +54206,17 @@
         "listed:ef9fde475e56b0d6bca0697d",
         "listed:f0d3413c481921eaa41c1460"
       ],
-      "status": "ci_in_progress",
+      "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
       "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
       "workflowRunIds": [
-        49987386923,
         49987386947,
-        49987386932,
-        49987386921,
         49987386938,
-        49987386919,
-        49987386939
+        49987386932,
+        49987386969,
+        49987386923,
+        49987386921,
+        49987386939,
+        49987386919
       ],
       "readOnlyReplayRunId": 49987386923,
       "productAndAppRegressionRunId": 49987386921
