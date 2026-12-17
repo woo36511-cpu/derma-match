@@ -25,5 +25,23 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates(category, 20).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+});
+
+test.each([
+  "listed:1297f93d41367be6341b026c",
+  "listed:4d22c5f6f6b8813f42067e2c",
+])("keeps %s unverified when the current domestic full declaration is unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+});
+
+test.each([
+  ["listed:6a38d2c607b074020954afba", "정제수", "아스코빅애씨드", 42],
+  ["listed:ef9fde475e56b0d6bca0697d", "정제수", "에스에이치-올리고펩타이드-1", 62],
+])("reads the verified current domestic formula for %s without granting recommendation eligibility", (id, firstIngredient, lastIngredient, ingredientCount) => {
+  const formula = readOfficialFormula(null, getRoutineLookupProduct(id));
+
+  expect(formula).toBeTruthy();
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+  expect(formula.ingredients[0]).toBe(firstIngredient);
+  expect(formula.ingredients.at(-1)).toBe(lastIngredient);
 });
