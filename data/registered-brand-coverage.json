@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T00:20:17.445Z",
-  "baseCommit": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
+  "updatedAt": "2026-12-17T02:51:53.050Z",
+  "baseCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "인터미션",
+  "nextBrandKey": "일리윤",
   "counts": {
     "queue": 475,
-    "brandsChecked": 344,
+    "brandsChecked": 347,
     "brandsFullyCovered": 31,
-    "newCandidates": 342,
-    "pendingPublication": 233
+    "newCandidates": 352,
+    "pendingPublication": 243
   },
   "brands": {
     "스콧해미쉬": {
@@ -2795,10 +2795,11 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-16T20:47:58.000Z",
+        "checkedAt": "2026-12-17T02:51:53.050Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "visibleProducts": 5,
-        "observation": "마리골드·징크·페이스·집중보호·실버크림 5종으로 기존 확인 범위와 일치. 독립 국내 브랜드관 전수 범위는 미확인."
+        "lastPage": 1,
+        "observation": "Face Care 마지막 1페이지의 크림 5건이 기존 조사와 일치. 타 판매처 전수 범위는 기존 미확인 유지."
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -75695,7 +75696,13 @@
           "registration": "merged_main_awaiting_production",
           "pr": 1079,
           "head": "10da8781fdccd3da8c613cb5f55aa4516974d706",
-          "mergeCommit": "6bd98e6f7b7cd90551b0ef01dd6d5cf9e0b72c1d"
+          "mergeCommit": "6bd98e6f7b7cd90551b0ef01dd6d5cf9e0b72c1d",
+          "production": {
+            "status": "verified",
+            "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
+            "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+            "verifiedAt": "2026-12-17T02:51:53.050Z"
+          }
         },
         {
           "id": "listed:53ee1b28a1d0d8c0d9adc864",
@@ -75882,7 +75889,13 @@
           "registration": "merged_main_awaiting_production",
           "pr": 1082,
           "head": "65a93089035bebd26c0aa633128e183349b24d14",
-          "mergeCommit": "b92acb69c9e220a3f151e9e57c00e1de5fe8d15b"
+          "mergeCommit": "b92acb69c9e220a3f151e9e57c00e1de5fe8d15b",
+          "production": {
+            "status": "verified",
+            "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
+            "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+            "verifiedAt": "2026-12-17T02:51:53.050Z"
+          }
         },
         {
           "id": "listed:9c3f7ab3818bb0f10c0969ea",
@@ -76092,7 +76105,13 @@
           "discontinuedStatus": "not_indicated",
           "registration": "pr_open_ci_in_progress",
           "pr": 1085,
-          "head": "7184e5d374db8402ad9cbf3f8490a4606f9bea61"
+          "head": "7184e5d374db8402ad9cbf3f8490a4606f9bea61",
+          "production": {
+            "status": "verified",
+            "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
+            "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+            "verifiedAt": "2026-12-17T02:51:53.050Z"
+          }
         },
         {
           "id": "listed:ef9fde475e56b0d6bca0697d",
@@ -76175,73 +76194,314 @@
       ],
       "candidates": [],
       "completionRationale": "공식 전체상품 12개를 네 대상 카테고리 단품 5개, 선크림 1개, 세트 6개로 전부 대조했고 단품 6개가 모두 기존 검색 ID에 연결되어 누락 후보가 없음."
+    },
+    "인터미션": {
+      "key": "인터미션",
+      "brand": "인터미션",
+      "checkedAt": "2026-12-17T02:51:53.050Z",
+      "aliases": [
+        "인터미션",
+        "intermission"
+      ],
+      "status": "partial",
+      "existingLookupIds": [
+        "listed:9521f9d67438858aad654dc8"
+      ],
+      "categories": {
+        "cleanser": "220ml 클렌징세럼 단품(69)은 세안제로 분류해 PR 제출.",
+        "toner": "200ml 단품(67)과 올리브영 290ml 단독기획의 본품·증정 구성과 리뉴얼 관계 추가 대조.",
+        "serum": "공식 전체목록 2페이지까지 조사. 남기는 단독 세럼은 확인되지 않음. 그린캐비어 89·90은 공식 분류상 미스트.",
+        "moisturizer": "70ml 세럼크림 단품(68) PR 제출."
+      },
+      "sources": [
+        {
+          "url": "https://m.intermissiontime.co.kr/category/%EC%A0%84%EC%B2%B4-%EC%A0%9C%ED%92%88/42/",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "status": "last_page_observed_via_more_control"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A005911",
+          "status": "public_brand_shell_without_full_inventory",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 전체 브랜드 재고 목록, 200ml와 290ml 기획 본품·증정 구성 및 버전 동일 여부."
+      ],
+      "candidates": [
+        {
+          "id": "listed:f0d3413c481921eaa41c1460",
+          "name": "인터미션 레스트 업 세럼크림 70ml",
+          "brand": "인터미션",
+          "brandAlias": "intermission",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceProductId": "68",
+          "listingUrl": "https://m.intermissiontime.co.kr/product/%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98-%EB%A0%88%EC%8A%A4%ED%8A%B8-%EC%97%85-%EC%84%B8%EB%9F%BC%ED%81%AC%EB%A6%BC-70ml/68/category/1/display/2/",
+          "image": "https://m.intermissiontime.co.kr/web/product/big/202510/36093a4c09b9b838248c9423a9360138.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 1091,
+          "prHead": "4cd97f396bb8fa1662e51e01147ed5054c70ea57"
+        },
+        {
+          "id": "listed:62b8c00011aa762a57d5483e",
+          "name": "인터미션 레스트 업 클렌징세럼 220ml",
+          "brand": "인터미션",
+          "brandAlias": "intermission",
+          "category": "cleanser",
+          "volume": "220ml",
+          "sourceProductId": "69",
+          "listingUrl": "https://m.intermissiontime.co.kr/product/%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98-%EB%A0%88%EC%8A%A4%ED%8A%B8-%EC%97%85-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%84%B8%EB%9F%BC-220ml/69/category/59/display/1/",
+          "image": "https://m.intermissiontime.co.kr/web/product/big/202201/67dc58f49b6fce1bfad5edbccccd530b.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 1091,
+          "prHead": "4cd97f396bb8fa1662e51e01147ed5054c70ea57"
+        }
+      ],
+      "identityReview": [
+        {
+          "sourceProductId": "67",
+          "name": "레스트 업 세럼스킨 200ml",
+          "category": "toner",
+          "sourceUrl": "https://m.intermissiontime.co.kr/product/%EB%A0%88%EC%8A%A4%ED%8A%B8-%EC%97%85-%EC%84%B8%EB%9F%BC-%EC%8A%A4%ED%82%A8/67/",
+          "comparisonLookupId": "listed:9521f9d67438858aad654dc8",
+          "status": "same_line_offer_identity_pending"
+        }
+      ]
+    },
+    "인포디플러스": {
+      "key": "인포디플러스",
+      "brand": "인포디플러스",
+      "checkedAt": "2026-12-17T02:51:53.050Z",
+      "aliases": [
+        "인포디플러스",
+        "INFOD+",
+        "infodplus"
+      ],
+      "status": "partial",
+      "existingLookupIds": [
+        "listed:b7c630212ff0f7c266bfb930"
+      ],
+      "categories": {
+        "cleanser": "125ml 공식 상품 41은 올리브영 기존 젤 클렌저와 이름·용량 일치. 100ml 공식 상품 12는 같은 라인의 별도 용량이며 본품 버전 구분 대기.",
+        "toner": "공식 공개 전체 목록에 전용 토너 미확인. 겔 패드는 별도 유형으로 확인.",
+        "serum": "95ml 히알맵스 버블세럼(118) PR 제출. 다른 6개 세럼 단품은 사진 검토 대기.",
+        "moisturizer": "50ml 리페어 크림(14) PR 제출. 10ml는 기존 50ml 라인의 소용량으로 별도 후보 집계 제외."
+      },
+      "sources": [
+        {
+          "url": "https://infodplus.com/product/list.html?cate_no=58",
+          "lastPage": 1,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "status": "16_listed_items_first_page_second_page_no_product_cards"
+        }
+      ],
+      "unconfirmed": [
+        "독립 판매처 브랜드 전체 범위, 동일 젤 클렌저 100ml·125ml 본품 버전 관계."
+      ],
+      "candidates": [
+        {
+          "id": "listed:f77fdbe5f2196236c9e44332",
+          "name": "인포디플러스 엑세스피316™ 리페어 크림 50ml",
+          "brand": "인포디플러스",
+          "brandAlias": "INFOD+",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "14",
+          "listingUrl": "https://www.infodplus.com/product/detail.html?cate_no=60&display_group=1&product_no=14",
+          "image": "https://ecimg.cafe24img.com/pg1016b35658482023/infodplus/web/product/big/20260313/6cbd6544388928d19afd2883454c9cd1.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 1091,
+          "prHead": "4cd97f396bb8fa1662e51e01147ed5054c70ea57"
+        },
+        {
+          "id": "listed:fe34e922b97fe18e61652e20",
+          "name": "인포디플러스 히알맵스 87 수분 버블세럼 95ml",
+          "brand": "인포디플러스",
+          "brandAlias": "INFOD+",
+          "category": "serum",
+          "volume": "95ml",
+          "sourceProductId": "118",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=118",
+          "image": "https://ecimg.cafe24img.com/pg1016b35658482023/infodplus/web/product/big/20260820/00aacea40717ad9531057647a41f0bac.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 1091,
+          "prHead": "4cd97f396bb8fa1662e51e01147ed5054c70ea57"
+        },
+        {
+          "brand": "인포디플러스",
+          "name": "인포디플러스 비타맵스 53 토닝 세럼 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "48",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=48",
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pending_image_review"
+        },
+        {
+          "brand": "인포디플러스",
+          "name": "인포디플러스 씨맵스 62 리페어 세럼 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "50",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=50",
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pending_image_review"
+        },
+        {
+          "brand": "인포디플러스",
+          "name": "인포디플러스 리맵스 50 퍼밍 세럼 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "51",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=51",
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pending_image_review"
+        },
+        {
+          "brand": "인포디플러스",
+          "name": "인포디플러스 비타맵스 91 토닝 버블 세럼 95ml",
+          "category": "serum",
+          "volume": "95ml",
+          "sourceProductId": "119",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=119",
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pending_image_review"
+        },
+        {
+          "brand": "인포디플러스",
+          "name": "인포디플러스 씨맵스 86 재생 버블 세럼 95ml",
+          "category": "serum",
+          "volume": "95ml",
+          "sourceProductId": "120",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=120",
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pending_image_review"
+        },
+        {
+          "brand": "인포디플러스",
+          "name": "인포디플러스 히알맵스 77 수분 세럼 30ml",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "133",
+          "listingUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=133",
+          "checkedAt": "2026-12-17",
+          "stockStatus": "unconfirmed",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pending_image_review"
+        }
+      ],
+      "identityReview": [
+        {
+          "sourceProductId": "12",
+          "sourceUrl": "https://infodplus.com/product/detail.html?cate_no=1&display_group=4&product_no=12",
+          "comparisonLookupId": "listed:b7c630212ff0f7c266bfb930",
+          "status": "volume_option_or_renewal_pending"
+        }
+      ]
     }
   },
   "publication": {
     "checkedAt": "2026-12-16T10:40:36.611Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-17T00:20:17.445Z",
-      "reason": "current_slot_used_and_minimum_six_hour_interval",
-      "aliasDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
-      "aliasCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+      "checkedAt": "2026-12-17T02:51:53.050Z",
+      "reason": "deployed_and_verified_current_slot",
+      "aliasDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "aliasCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
       "readyState": "READY",
-      "latestMain": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
-      "latestMainWorkflowRuns": [],
-      "nextProductionEligibleAt": "2026-12-17T02:42:21.293Z",
-      "requestCreated": false,
-      "productionSearchVerifiedThisRun": 0
+      "latestMain": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "latestMainWorkflowRuns": [
+        49956899217
+      ],
+      "nextProductionEligibleAt": "2026-12-17T08:46:29.258Z",
+      "requestCreated": true,
+      "productionSearchVerifiedThisRun": 3
     },
     "latestBrandCycleDeployment": {
       "request": {
-        "requestedAt": "2026-12-16T20:42:19.000Z",
-        "createdAt": "2026-12-16T20:42:21.293Z",
-        "sha": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
-        "slotStartedAt": "2026-12-16T19:15:00.000Z",
-        "deploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
+        "requestedAt": "2026-12-17T02:46:27.000Z",
+        "createdAt": "2026-12-17T02:46:29.258Z",
+        "sha": "484179561076a524a9daf6f209744d8f8e2f462b",
+        "slotStartedAt": "2026-12-17T01:15:00.000Z",
+        "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
         "alias": "dearsince.vercel.app",
         "target": "production",
         "status": "ready_alias_and_representative_ui_verified",
         "deploymentCreated": true,
-        "nextEligibleAt": "2026-12-17T02:42:21.293Z",
-        "mainWorkflowRunId": 49886931194,
+        "nextEligibleAt": "2026-12-17T08:46:29.258Z",
+        "mainWorkflowRunId": 49956899217,
         "productionSearchVerifiedThisRun": 3,
-        "readyAt": "2026-12-16T20:42:56.708Z",
-        "checkedAt": "2026-12-16T20:47:58.000Z"
+        "readyAt": "2026-12-17T02:47:02.899Z",
+        "checkedAt": "2026-12-17T02:51:53.050Z"
       },
       "verification": {
-        "verifiedAt": "2026-12-16T20:47:58.000Z",
-        "commit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
-        "deploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
+        "verifiedAt": "2026-12-17T02:51:53.050Z",
+        "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
+        "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
         "domain": "dearsince.vercel.app",
-        "catalogDisplayedCount": 8780,
+        "catalogDisplayedCount": 8795,
         "samples": [
           {
-            "id": "listed:142c56d0d8bc0c4fda038230",
-            "name": "유이크 바이옴 레미디 포어리셋 레드 카밍 크림 60ml",
-            "category": "moisturizer",
-            "volume": "60ml",
-            "observed": "운영 검색 결과와 내 루틴에 담기 버튼 표시"
-          },
-          {
-            "id": "listed:c802b99f8b7f78a965570249",
-            "name": "유이크 바이옴 베리어 파하 결 앰플 30ml",
+            "id": "listed:6a38d2c607b074020954afba",
+            "name": "이즈앤트리 플럼 펩타이드 부스터 2000S 50ml",
             "category": "serum",
-            "volume": "30ml",
-            "observed": "운영 검색 결과와 내 루틴에 담기 버튼 표시"
+            "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
           },
           {
-            "id": "listed:ea5b72e20b2fa8c11f4057d2",
-            "name": "유이크 바이옴 베리어 클렌징 폼 120ml",
+            "id": "listed:96a74609f927382bc12610fc",
+            "name": "닥터 이아소 더마 액션 폼 클렌저 130ml",
             "category": "cleanser",
-            "volume": "120ml",
-            "observed": "운영 검색 결과와 내 루틴에 담기 버튼 표시"
+            "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+          },
+          {
+            "id": "listed:7bb14bfac503628db11b6433",
+            "name": "이자녹스 에이지 포커스 바이탈 콜라겐 세럼 50ml",
+            "category": "serum",
+            "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
           }
         ],
         "formulaSamples": [
           {
-            "id": "listed:e98bc1e615b6d596dc8fca89",
-            "name": "오가나셀 더마알엑스 하이드레이트 클렌저 120ml",
-            "observed": "국내 전성분 확인됨 및 내 루틴에 담기 표시"
+            "id": "listed:ea2c80513ba7be45f3316853",
+            "name": "오아조 ACPERT 리페어 크림 50ml",
+            "observed": "운영 검색에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
           }
         ],
         "allProductsVerified": false
@@ -76252,7 +76512,7 @@
     "mainCommit": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
     "newlyMerged": 4,
     "productionVerified": 0,
-    "deploymentStatus": "deferred_minimum_six_hour_interval",
+    "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 1059,
     "newPrHead": "7240aa65d93b65d5c5247e2fef345e3dc7df4502",
     "newPrStatus": "open_ci_pending",
@@ -76260,8 +76520,8 @@
       "listed:4891e935ee1b0dc4a3b8f412",
       "listed:be836a474b392cb7c5243294"
     ],
-    "latestReadyProductionCommit": "4178292a8aac26a2bfce4898178dff757a727e2e",
-    "latestReadyProductionAt": "2026-12-16T13:52:41.024Z",
+    "latestReadyProductionCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
+    "latestReadyProductionAt": "2026-12-17T02:47:02.899Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -76275,10 +76535,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
-    "productionVerifiedAt": "2026-12-16T20:47:58.000Z",
+    "productionCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
+    "productionVerifiedAt": "2026-12-17T02:51:53.050Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8780,
+    "productionCatalogCount": 8795,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -76296,8 +76556,24 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 114,
-    "productionDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
+    "productionDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
     "latestProductionRequest": {
+      "requestedAt": "2026-12-17T02:46:27.000Z",
+      "createdAt": "2026-12-17T02:46:29.258Z",
+      "sha": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "slotStartedAt": "2026-12-17T01:15:00.000Z",
+      "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "alias": "dearsince.vercel.app",
+      "target": "production",
+      "status": "ready_alias_and_representative_ui_verified",
+      "deploymentCreated": true,
+      "nextEligibleAt": "2026-12-17T08:46:29.258Z",
+      "mainWorkflowRunId": 49956899217,
+      "productionSearchVerifiedThisRun": 3,
+      "readyAt": "2026-12-17T02:47:02.899Z",
+      "checkedAt": "2026-12-17T02:51:53.050Z"
+    },
+    "previousProductionRequest": {
       "requestedAt": "2026-12-16T20:42:19.000Z",
       "createdAt": "2026-12-16T20:42:21.293Z",
       "sha": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
@@ -76313,26 +76589,11 @@
       "readyAt": "2026-12-16T20:42:56.708Z",
       "checkedAt": "2026-12-16T20:47:58.000Z"
     },
-    "previousProductionRequest": {
-      "requestedAt": "2026-12-16T13:46:45.312Z",
-      "createdAt": "2026-12-16T13:46:45.312Z",
-      "checkedAt": "2026-12-16T13:52:41.024Z",
-      "sha": "4178292a8aac26a2bfce4898178dff757a727e2e",
-      "slotStartedAt": "2026-12-16T13:15:00.000Z",
-      "deploymentId": "dpl_2MNPkqBcTMtU9aWknokS7AYZykid",
-      "alias": "dearsince.vercel.app",
-      "target": "production",
-      "status": "ready_alias_and_representative_ui_verified",
-      "deploymentCreated": true,
-      "nextEligibleAt": "2026-12-16T19:46:45.312Z",
-      "mainWorkflowRunId": 49804800560,
-      "productionSearchVerifiedThisRun": 8
-    },
-    "nextProductionEligibleAt": "2026-12-17T02:42:21.293Z",
+    "nextProductionEligibleAt": "2026-12-17T08:46:29.258Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
-    "aliasCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
-    "aliasCheckedAt": "2026-12-16T20:47:58.000Z",
+    "aliasDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+    "aliasCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
+    "aliasCheckedAt": "2026-12-17T02:51:53.050Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -77058,30 +77319,39 @@
       ]
     },
     "latestProductionUiVerification": {
-      "checkedAt": "2026-12-16T13:52:41.024Z",
-      "ids": [
-        "listed:b0579c1e704c6ea31d25f252",
-        "listed:0c5643eae548548ddf1bcb8c",
-        "listed:460cac629ae177ed39de2bd4",
-        "listed:899cb35d6b20d37949510a0f",
-        "listed:3c8b28e9b88792fa4485d5e4",
-        "listed:37b24037b7739d130d2b25f9",
-        "listed:7ad3b7289b7cdce153f0ae43",
-        "listed:1ce242e4ee81a2622f042768"
+      "verifiedAt": "2026-12-17T02:51:53.050Z",
+      "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "domain": "dearsince.vercel.app",
+      "catalogDisplayedCount": 8795,
+      "samples": [
+        {
+          "id": "listed:6a38d2c607b074020954afba",
+          "name": "이즈앤트리 플럼 펩타이드 부스터 2000S 50ml",
+          "category": "serum",
+          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:96a74609f927382bc12610fc",
+          "name": "닥터 이아소 더마 액션 폼 클렌저 130ml",
+          "category": "cleanser",
+          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:7bb14bfac503628db11b6433",
+          "name": "이자녹스 에이지 포커스 바이탈 콜라겐 세럼 50ml",
+          "category": "serum",
+          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+        }
       ],
-      "formulaDisplaySample": {
-        "id": "listed:b9f68f379d8550482981c4e9",
-        "display": "국내 전성분 확인됨"
-      },
-      "scopeSearch": {
-        "centecasol": "연고 결과 미노출. 별개 테카솔 토너 노출.",
-        "cellFusionC": "어드밴스드 클리어 썬스크린 3건 모두 자외선 차단제 라벨 확인."
-      },
-      "photos": {
-        "brand": "코어바이유랑",
-        "displayedAndDecoded": 4,
-        "sourceHost": "urangnatural.com"
-      }
+      "formulaSamples": [
+        {
+          "id": "listed:ea2c80513ba7be45f3316853",
+          "name": "오아조 ACPERT 리페어 크림 50ml",
+          "observed": "운영 검색에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
+        }
+      ],
+      "allProductsVerified": false
     },
     "previousProductionUiVerification": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -77158,22 +77428,36 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-16T07:45:00.000Z",
-      "commit": "5fc8f3344361596ba8ce748598f3d1e3d4705bd4",
-      "deploymentId": "dpl_9RAhKpNk9mrjbvT7AMP79eZzawyR",
+      "verifiedAt": "2026-12-17T02:51:53.050Z",
+      "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
       "domain": "dearsince.vercel.app",
-      "catalogDisplayedCount": 8754,
+      "catalogDisplayedCount": 8795,
       "samples": [
         {
-          "name": "원더바스 어성초 장벽 크림 70ml",
-          "category": "moisturizer",
-          "observed": "운영 검색에서 정확 상품·70ml·로션/크림 분류, 판매 목록 확인·전성분 검수 전, 내 루틴에 담기 및 공식 판매처 링크 확인."
+          "id": "listed:6a38d2c607b074020954afba",
+          "name": "이즈앤트리 플럼 펩타이드 부스터 2000S 50ml",
+          "category": "serum",
+          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:96a74609f927382bc12610fc",
+          "name": "닥터 이아소 더마 액션 폼 클렌저 130ml",
+          "category": "cleanser",
+          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:7bb14bfac503628db11b6433",
+          "name": "이자녹스 에이지 포커스 바이탈 콜라겐 세럼 50ml",
+          "category": "serum",
+          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
         }
       ],
       "formulaSamples": [
         {
-          "name": "오브베이스 대나무 엑소좀 수분 보습 세럼 100ml",
-          "observed": "운영 검색에서 국내 전성분 확인됨 및 내 루틴에 담기 표시."
+          "id": "listed:ea2c80513ba7be45f3316853",
+          "name": "오아조 ACPERT 리페어 크림 50ml",
+          "observed": "운영 검색에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
         }
       ],
       "allProductsVerified": false
@@ -77463,59 +77747,93 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-17T00:20:17.445Z",
+    "checkedAt": "2026-12-17T02:51:53.050Z",
     "checkedBrands": [
-      "인요에"
+      "인터미션",
+      "인포디플러스"
     ],
-    "recheckedBrands": [],
-    "newCandidates": [],
-    "newCandidateProductLines": 0,
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": [
+      "listed:f0d3413c481921eaa41c1460",
+      "listed:62b8c00011aa762a57d5483e",
+      "listed:f77fdbe5f2196236c9e44332",
+      "listed:fe34e922b97fe18e61652e20",
+      "인포디플러스:48",
+      "인포디플러스:50",
+      "인포디플러스:51",
+      "인포디플러스:119",
+      "인포디플러스:120",
+      "인포디플러스:133"
+    ],
+    "newCandidateProductLines": 10,
     "mainSearchRegistered": [],
-    "productionSearchVerified": [],
-    "nextBrandKey": "인터미션",
+    "mainSearchReconciled": [
+      "listed:1297f93d41367be6341b026c",
+      "listed:4d22c5f6f6b8813f42067e2c",
+      "listed:6a38d2c607b074020954afba",
+      "listed:ef9fde475e56b0d6bca0697d"
+    ],
+    "productionSearchVerified": [
+      "listed:6a38d2c607b074020954afba",
+      "listed:96a74609f927382bc12610fc",
+      "listed:7bb14bfac503628db11b6433"
+    ],
+    "nextBrandKey": "일리윤",
     "blockedSources": [],
     "unconfirmedSources": [
-      "전체상품 page=2 직접 조회는 열리지 않았으나 페이지 이동 UI가 없고 공식 카테고리 합계가 전체상품 12개와 일치함."
+      "올리브영 전체 브랜드 재고 목록, 200ml와 290ml 기획 본품·증정 구성 및 버전 동일 여부.",
+      "독립 판매처 브랜드 전체 범위, 동일 젤 클렌저 100ml·125ml 본품 버전 관계."
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 344,
+      "brandsChecked": 347,
       "brandsFullyCovered": 31,
-      "newCandidates": 342,
-      "pendingPublication": 233,
-      "percent": 72.4
+      "newCandidates": 352,
+      "pendingPublication": 243,
+      "percent": 73.1
     },
-    "latestObservedMain": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
+    "latestObservedMain": "484179561076a524a9daf6f209744d8f8e2f462b",
     "searchPrs": [
       {
-        "pr": 1085,
-        "head": "7184e5d374db8402ad9cbf3f8490a4606f9bea61",
+        "pr": 1091,
+        "head": "4cd97f396bb8fa1662e51e01147ed5054c70ea57",
         "lookupIds": [
-          "listed:1297f93d41367be6341b026c",
-          "listed:4d22c5f6f6b8813f42067e2c",
-          "listed:6a38d2c607b074020954afba",
-          "listed:ef9fde475e56b0d6bca0697d"
+          "listed:f0d3413c481921eaa41c1460",
+          "listed:62b8c00011aa762a57d5483e",
+          "listed:f77fdbe5f2196236c9e44332",
+          "listed:fe34e922b97fe18e61652e20"
         ],
         "status": "open_ci_in_progress",
         "workflowRuns": [
-          49939043092,
-          49939042850,
-          49939042823,
-          49939042831
+          49962600692,
+          49962600549,
+          49962600601,
+          49962600545
         ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-17T00:20:17.445Z",
-      "reason": "current_slot_used_and_minimum_six_hour_interval",
-      "aliasDeploymentId": "dpl_7Lyctbv9mLqN8YTx7Ex7yjsqfCgX",
-      "aliasCommit": "1e55995ea8f99656f5faa092937bba8dd185bbb3",
+      "checkedAt": "2026-12-17T02:51:53.050Z",
+      "reason": "deployed_and_verified_current_slot",
+      "aliasDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "aliasCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
       "readyState": "READY",
-      "latestMain": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
-      "latestMainWorkflowRuns": [],
-      "nextProductionEligibleAt": "2026-12-17T02:42:21.293Z",
-      "requestCreated": false,
-      "productionSearchVerifiedThisRun": 0
+      "latestMain": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "latestMainWorkflowRuns": [
+        49956899217
+      ],
+      "nextProductionEligibleAt": "2026-12-17T08:46:29.258Z",
+      "requestCreated": true,
+      "productionSearchVerifiedThisRun": 3
+    },
+    "adaptiveRecommendationRelease": {
+      "pr959": "merged",
+      "pr960": "merged",
+      "pr962": "open",
+      "pr986": "open",
+      "approvedFollowUpMigrationApplied": false
     }
   },
   "formulaReviewHandoffs": [
@@ -78302,9 +78620,10 @@
       "volume": "200ml",
       "sourceUrl": "https://isntree.com/product/%EB%A8%B8%EA%B7%B8%EC%9B%8C%ED%8A%B8-%EC%B9%B4%EB%B0%8D-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/322/category/53/display/1/",
       "observedAt": "2026-12-16T23:43:02.000Z",
-      "status": "pending_search_pr_ci_and_formula_review",
+      "status": "search_merged_pending_formula_review",
       "searchPr": 1085,
-      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089"
+      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089",
+      "mainCommit": "df92a26e4268119988743c680cedabf7015b18bb"
     },
     {
       "id": "listed:4d22c5f6f6b8813f42067e2c",
@@ -78313,9 +78632,10 @@
       "volume": "1g x 25",
       "sourceUrl": "https://isntree.com/product/%EB%A8%B8%EA%B7%B8%EC%9B%8C%ED%8A%B8-%EC%B9%B4%EB%B0%8D-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C-1g-25%EA%B0%9C%EC%9E%85/156/category/53/display/1/",
       "observedAt": "2026-12-16T23:43:02.000Z",
-      "status": "pending_search_pr_ci_and_formula_review",
+      "status": "search_merged_pending_formula_review",
       "searchPr": 1085,
-      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089"
+      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089",
+      "mainCommit": "df92a26e4268119988743c680cedabf7015b18bb"
     },
     {
       "id": "listed:6a38d2c607b074020954afba",
@@ -78324,9 +78644,10 @@
       "volume": "50ml",
       "sourceUrl": "https://isntree.com/product/%ED%94%8C%EB%9F%BC-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%B6%80%EC%8A%A4%ED%84%B0-2000s-50ml/357/category/55/display/1/",
       "observedAt": "2026-12-16T23:43:02.000Z",
-      "status": "pending_search_pr_ci_and_formula_review",
+      "status": "search_merged_pending_formula_review",
       "searchPr": 1085,
-      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089"
+      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089",
+      "mainCommit": "df92a26e4268119988743c680cedabf7015b18bb"
     },
     {
       "id": "listed:ef9fde475e56b0d6bca0697d",
@@ -78335,9 +78656,10 @@
       "volume": "30ml",
       "sourceUrl": "https://isntree.com/product/tw-%EB%A6%AC%EC%96%BC-%EC%95%84%EC%9D%B4%ED%81%AC%EB%A6%BC-30ml/165/category/56/display/1/",
       "observedAt": "2026-12-16T23:43:02.000Z",
-      "status": "pending_search_pr_ci_and_formula_review",
+      "status": "search_merged_pending_formula_review",
       "searchPr": 1085,
-      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089"
+      "searchPrHead": "74089583589e2a1f7305e6b0d4a7041d11f6e089",
+      "mainCommit": "df92a26e4268119988743c680cedabf7015b18bb"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -78758,6 +79080,8 @@
     "에스테덤",
     "엑시스와이",
     "엠도씨",
-    "연작"
+    "연작",
+    "인터미션",
+    "인포디플러스"
   ]
 }
