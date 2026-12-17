@@ -23,13 +23,13 @@ import {getRecheckExperienceProducts} from "./recheckProductExperience";
 
 // The Jest VM does not expose Node's structuredClone. The integrator's inputs
 // are exclusively JSON ledgers; use a test-local JSON clone only in that VM.
-const cloneDescriptor=Object.getOwnPropertyDescriptor(globalThis,"structuredClone");
+const cloneDescriptor=Object.getOwnPropertyDescriptor(global,"structuredClone");
 beforeAll(()=>{
- if(typeof globalThis.structuredClone!=="function")Object.defineProperty(globalThis,"structuredClone",{configurable:true,writable:true,value:value=>JSON.parse(JSON.stringify(value))});
+ if(typeof global.structuredClone!=="function")Object.defineProperty(global,"structuredClone",{configurable:true,writable:true,value:value=>JSON.parse(JSON.stringify(value))});
 });
 afterAll(()=>{
- if(cloneDescriptor)Object.defineProperty(globalThis,"structuredClone",cloneDescriptor);
- else delete globalThis.structuredClone;
+ if(cloneDescriptor)Object.defineProperty(global,"structuredClone",cloneDescriptor);
+ else delete global.structuredClone;
 });
 
 test("Independent December 17 batch: actual integrator, evaluator and runtime proposal, no publication",async()=>{
@@ -44,8 +44,7 @@ test("Independent December 17 batch: actual integrator, evaluator and runtime pr
  const evalArgs={listings,formulas,approvals,alternateEvidenceById:alternate,scopeCheck};
  const before=evaluateBatch({...evalArgs,evidenceById:evidence});
  const after=evaluateBatch({...evalArgs,evidenceById:merged.evidence});
- const byId=new Map(before.map(x=>[x.lookupId,x]));
- for(const x of after)if(!ids.includes(x.lookupId))expect(x).toEqual(byId.get(x.lookupId));
+ expect(after.filter(x=>!ids.includes(x.lookupId))).toEqual(before.filter(x=>!ids.includes(x.lookupId)));
  const now=Date.parse("2026-12-17T04:00:00Z");
  const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
  const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
