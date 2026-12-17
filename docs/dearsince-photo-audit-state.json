@@ -23398,5 +23398,115 @@
     "notes": [
       "No candidate or approval flag added; no main write or deployment. Published map and production deployment source map checked separately from actual UI. No change to product ID, formula or recommendation logic."
     ]
+  },
+  "photoReferenceResearch20261217_13": {
+    "checkedAt": "2026-12-17 KST 13시 회차",
+    "mainObserved": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
+    "collection": {
+      "runId": 49971898594,
+      "event": "workflow_dispatch",
+      "latestScheduledRun": 49940259916,
+      "collect": "success",
+      "persist": "success",
+      "checkpointBlob": "37ddb760e032c38159562d4b62faa7bef9eac7fc",
+      "effectiveRows": 8799,
+      "missingImageReference": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "attempted": 0,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "auditOnlyHolds": 3180,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "publicationCandidateCount": 450,
+      "readyCount": 1,
+      "readyIds": [
+        "listed:3ec22e8b5c561a158900d497"
+      ],
+      "sourceResearchActionCounts": {
+        "find_exact_product_source": 2036,
+        "find_independent_alternative_source": 226,
+        "clarify_product_offer_before_photo": 869,
+        "identify_brand_and_product": 360
+      }
+    },
+    "publication": {
+      "mainPhotoMapCount": 571,
+      "productionDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "productionBrowserVerified": false,
+      "browserError": "Originating browser context required; web reader unavailable for live site.",
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "records": {
+      "listed:7c529294f229101dc2c763bc": {
+        "identity": {
+          "id": "listed:7c529294f229101dc2c763bc",
+          "brand": "rdrd",
+          "name": "[NEW] rdrd 레드 애플 락토 진정 세럼 30ml",
+          "volume": "30ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248986",
+          "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=41"
+        },
+        "image": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/1b8b15cb7aab6d85260ea252a1f4dcd9.jpg",
+        "sha256": null,
+        "sourceName": "rdrd 공식몰 상품 41",
+        "sourcePage": "https://rdrd.co.kr/product/detail.html?product_no=41",
+        "sourceType": "official_brand",
+        "status": "visual_verified",
+        "directImageReviewed": true,
+        "variantVerified": true,
+        "singleProductVerified": true,
+        "advertisingTextFreeVerified": true,
+        "visualEvidence": "Direct web reader rendered the exact page-linked image on 2026-12-17: upright single red dropper bottle labeled rdrd RED APPLE LACTO CALMING SERUM, white background with pink circular product-texture prop, no person or separate advertising text/watermark. The official product name and product number 41 agree with the current effective source research queue and the exact current Korean retailer listing. Volume is not legible on this image but the retailer listing and current main record both state 30ml; no conflicting variant visible.",
+        "volumeEvidence": "30ml in exact Olive Young listing A000000248986 and current main retail record, official product name 41 confirmed; volume not readable on photo.",
+        "reviewedAt": "2026-12-17",
+        "rightsStatus": "unverified",
+        "rightsConfirmed": false,
+        "sourceTermsEvidence": "Reused same official storefront scope previously reviewed for approved record listed:3ec22e8b5c561a158900d497. No affirmative image reuse basis inferred; no specific reuse prohibition found in that prior retrieved terms review; official footer reserves rights.",
+        "collectionAccessStatus": "Exact public linked images manually opened; automated access not authorized; robots unverified; no access-control bypass.",
+        "productionBrowserVerified": false,
+        "alternateReferenceImage": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/small/20260818/69b88ac4208c757db4ed54c3829e5cea.jpg",
+        "alternateVisualFinding": "Page primary image rendered: red dropper bottle with apple prop and tilted composition; alternate upright image preferred for identification.",
+        "technicalApprovalAdded": true,
+        "publicationAllowed": false,
+        "nextAction": "Evaluate in existing publication dry-run and six-hour gate; actual operation UI not verified."
+      },
+      "listed:4997ad79e8290b790d5a5968": {
+        "name": "rdrd 핑크 애플 락토 장벽 세럼",
+        "volume": "30ml",
+        "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=38",
+        "retailerBrandReference": "https://m.oliveyoung.co.kr/m/mtn/brand/A020677",
+        "status": "official_page_reader_unavailable",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek accessible exact product page or allowed retailer reference; no repeat failed request in this round."
+      },
+      "listed:5d6efdd8d595de57d0d116ed": {
+        "name": "rdrd 레드 애플 락토 진정 팝핑 토너",
+        "volume": "95g",
+        "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=36",
+        "retailerBrandReference": "https://m.oliveyoung.co.kr/m/mtn/brand/A020677",
+        "status": "official_page_reader_unavailable",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Seek accessible exact product page or allowed retailer reference; no repeat failed request in this round."
+      },
+      "listed:67aafabc9abeddc87aef6f8b": {
+        "name": "rdrd 골드 애플 락토 흔적 팝핑 토너",
+        "volume": "95g",
+        "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=37",
+        "publicIndexedReference": "https://rdrdofficial.cafe24.com/product/detail.html?product_no=37",
+        "retailerBrandReference": "https://m.oliveyoung.co.kr/m/mtn/brand/A020677",
+        "status": "official_page_reader_unavailable_indexed_metadata_only",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted exact image; no host authorization inferred from indexed metadata."
+      }
+    },
+    "notes": [
+      "PR465 16 records preserved; Round Lab 250ml existing retailer URL and two candidates remain unchanged; 150ml official SKU 36 is not a replacement. Open Beauty Facts product search blocked by robots, no bypass. No product ID, formula, recommendation, main or deployment change.",
+      "One newly reviewed technical approval; 3 source metadata/failed reader records, not new collected images. No SHA or publication approval fabricated."
+    ]
   }
 }
