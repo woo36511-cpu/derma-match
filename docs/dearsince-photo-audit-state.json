@@ -23834,5 +23834,81 @@
       "Seven official images directly viewed; one new technical approval, six visual exclusions; two retailer images not accessible. Existing main untouched. No separate hash or production browser verification asserted.",
       "No automated attempts, existing source gaps persist; no separate deployment or schedule changes."
     ]
+  },
+  "photoPublicationVerification20261217_17": {
+    "checkedAt": "2026-12-17 17:22 KST",
+    "mainObserved": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+    "collection": {
+      "latestScheduledRun": 49990359026,
+      "latestVerifiedRun": 50000202969,
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "e194329f1b7837e811bad8ca863929daf5ea59a3",
+      "checkpointBlob": "29542ad256774125cbe1c9d6e7e89dec966978e5",
+      "checkpointRecords": 3720,
+      "checkpointCurrentIds": 3667,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "auditOnly": 3182,
+      "effectiveRowsAtExport": 8801,
+      "missingImageReferenceAtExport": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "sourceGapBrands": 421,
+      "attempted": 0,
+      "newOutcomes": {},
+      "freshReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "publicationDryRunReadyCount": 7
+    },
+    "publication": {
+      "runId": 49999458683,
+      "conclusion": "success",
+      "validatedLane": "photo-only",
+      "publishedMainCommit": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+      "mainMapCount": 577,
+      "productionSourceMapCount": 571,
+      "addedPhotoIds": [
+        "listed:3ec22e8b5c561a158900d497",
+        "listed:4997ad79e8290b790d5a5968",
+        "listed:67aafabc9abeddc87aef6f8b",
+        "listed:7c529294f229101dc2c763bc",
+        "listed:925f894938a86966e3bf79c8",
+        "listed:ce3d2b51b270840093a00a73"
+      ],
+      "removedPhotoIds": [],
+      "productionDeployment": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "productionSourceCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "productionBrowserVerified": false,
+      "productionVerificationReason": "Public site inaccessible through web reader; browser connector requires originating browser context. Production alias remains on earlier source.",
+      "pr529Merged": true,
+      "pr890Merged": true,
+      "pr470Merged": false,
+      "pr470Mergeable": false,
+      "gitDeploymentEnabled": false,
+      "cron": "20 * * * *"
+    },
+    "pilot": {
+      "records": 16,
+      "mainPhotoMapped": 0
+    },
+    "records": {
+      "listed:5d6efdd8d595de57d0d116ed": {
+        "name": "rdrd 레드 애플 락토 진정 팝핑 토너 95g",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248974",
+        "imageMetadataUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0024/A00000024897405ko.jpg?l=ko",
+        "status": "reference_only",
+        "finding": "Retailer page lists five image URLs; additional 05ko direct open unavailable. No visual or rights confirmation; no bypass or repeat without new evidence."
+      },
+      "listed:4f8b144d072ad8fe989e6301": {
+        "name": "라타플랑 별꽃비타 잡티 세럼 50ml",
+        "officialLimitedSku": "https://www.rataplan.co.kr/product/detail.html?cate_no=1&display_group=5&product_no=408",
+        "ordinarySku": "https://rataplan.co.kr/product/별꽃비타-잡티-세럼/316/category/82/display/1/",
+        "status": "hold_unchanged",
+        "finding": "Official listing still distinguishes limited 408 from ordinary 316 (50ml); no new exact image verified."
+      }
+    },
+    "notes": [
+      "No new direct visual approvals. Open Beauty Facts web domain robots restriction respected. No main writes or separate deployment, no product IDs or recommendation changes. Automated collection throughput remains zero."
+    ]
   }
 }
