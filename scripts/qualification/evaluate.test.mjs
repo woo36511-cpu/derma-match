@@ -71,8 +71,11 @@ test('reviewed Bioderma 2350 batch: actual integrator, idempotency, and unchange
   assert.deepEqual(repeat.added, []);
   assert.deepEqual(repeat.duplicates, ids);
   assert.deepEqual(repeat.evidence, published);
-  const before = evaluateBatch({ listings, formulas, approvals, evidenceById: baseline, scopeCheck });
-  const after = evaluateBatch({ listings, formulas, approvals, evidenceById: published, scopeCheck });
+  // Replay the historical state, not the later separately reviewed restoration.
+  const previous1391=await read('./restoration-history/20261212-bioderma1391-previous-profile.json');
+  const historicalApprovals=approvals.map(p=>p.lookupId===previous1391.lookupId?previous1391:p);
+  const before = evaluateBatch({ listings, formulas, approvals:historicalApprovals, evidenceById: baseline, scopeCheck });
+  const after = evaluateBatch({ listings, formulas, approvals:historicalApprovals, evidenceById: published, scopeCheck });
   assert.equal(after.length, before.length);
   const original = new Map(before.map(row => [row.lookupId, row]));
   for (const row of after) {

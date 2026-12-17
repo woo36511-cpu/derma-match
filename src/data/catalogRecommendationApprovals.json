@@ -172,17 +172,25 @@
   {
     "id": 107,
     "lookupId": "lookup:bioderma:1391",
+    "recommendationScope": "ordinary_target_limited",
+    "reviewedSkinTarget": "dry",
     "name": "바이오더마 아토덤 울트라 크림 (저자극보습크림)",
     "brand": "바이오더마",
     "category": "cream",
     "volume": "200ml",
+    "usageArea": "face",
+    "hydrationLevel": 3,
+    "texture": null,
     "concerns": [
       "hydration"
     ],
     "ingredients": [
       "글리세린",
       "미네랄오일",
-      "나이아신아마이드"
+      "세테아릴알코올",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "세테아릴글루코사이드",
+      "자일리틸글루코사이드"
     ],
     "fullIngredients": [
       "정제수",
@@ -210,36 +218,152 @@
       "카프릴릭/카프릭트라이글리세라이드",
       "라미나리아 오크롤레우카추출물"
     ],
-    "catalogAudit": {
-      "reviewedAt": "2026-12-02",
-      "status": "recheck_hold",
-      "formulaStatus": "domestic_official",
-      "careProfileNote": "당김이 있는 건성·매우 건조한 성인 얼굴에서 보습 마무리로 검토할 크림. 얼굴의 당김·유분 조합별 보습 단계는 미확인. 제조사 요약의 건조 전완 각질층 수분·TEWL 신호를 참고했다. 24시간 수분 수치가 지역별로 다르며, 얼굴만의 결과와 현행 국내 시료는 미확인이다.",
-      "remainingGaps": [
-        "same_domestic_formula_hydration_fit",
-        "same_formula_tolerability",
-        "same_version_review_sample"
-      ]
+    "careProfile": {
+      "hydrationSupport": 5,
+      "lightweightFit": 0,
+      "soothingSupport": 0,
+      "congestionSupport": 0,
+      "barrierSupport": 0
     },
     "skinTypes": [
       "건성"
     ],
-    "shortReason": "건조한 피부의 보습 마무리",
+    "shortReason": "공식 대상 피부·사용법과 현행 전성분을 확인한 일반 기본관리 후보 (제형·실제 사용감 미확인)",
     "caution": [
-      "사용 중 따가움이나 붉어짐이 생기면 중단해요."
+      "공식 사용법을 따르고 이전에 반응한 성분이 있으면 피하세요.",
+      "처음에는 소량으로 확인하고 자극이 나타나면 중단하세요."
     ],
     "sensitivitySafe": false,
-    "beginnerFriendly": true,
+    "beginnerFriendly": false,
     "link": "https://naosmall.kr/product/detail.html?product_no=1391",
     "usageType": "cream",
     "usage": {
-      "when": "세안 후 보습 마무리",
+      "when": "공식 사용법에 따름",
       "howToUse": [
-        "얼굴에 소량을 얇게 펴 발라요."
+        "세안 및 샤워 후, 적당량을 덜어 얼굴 및 온 몸에 부드럽게 마사지하듯 발라줍니다."
       ],
       "caution": [
-        "사용 중 따가움이나 붉어짐이 생기면 중단해요."
+        "공식 사용법을 따르고 이전에 반응한 성분이 있으면 피하세요.",
+        "처음에는 소량으로 확인하고 자극이 나타나면 중단하세요."
       ]
+    },
+    "catalogAudit": {
+      "status": "reviewed",
+      "reviewedAt": "2026-12-04",
+      "formulaStatus": "domestic_official",
+      "careProfileSource": "internal_conservative_assessment",
+      "careProfileNote": "제조사 표시와 성분 분류 기반 내부 비교값. 실제 보습량·세안 후 당김·내약성·효능 미확인.",
+      "qualificationRuleVersion": "holistic-ordinary-target-limited-v2",
+      "formulaHash": "765e1a122398d5d5a5d0aa96629c970fbf1a9f73fe4e1b64dbd9cf1f98890ee0",
+      "assessmentBasis": {
+        "facialUse": {
+          "value": "face",
+          "quote": "얼굴 및 온 몸에",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "checkedAt": "2026-12-04",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed"
+        },
+        "useDirections": {
+          "value": "세안 및 샤워 후, 적당량을 덜어 얼굴 및 온 몸에 부드럽게 마사지하듯 발라줍니다.",
+          "quote": "세안 및 샤워 후, 적당량을 덜어 얼굴 및 온 몸에 부드럽게 마사지하듯 발라줍니다.",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "checkedAt": "2026-12-04",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed"
+        },
+        "role": {
+          "value": "hydration",
+          "quote": "온가족 보습크림",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed",
+          "checkedAt": "2026-12-12",
+          "sourceSnapshot": "2026-12-12 inspected cached official desktop/mobile disclosures (3–5 months old); 24 ordered ingredients match 2026-12-05 independently verified domestic declaration. Not a live batch or use-feel verification."
+        },
+        "skinTarget": {
+          "value": "dry",
+          "quote": "건성 및 극건성 피부",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed",
+          "checkedAt": "2026-12-04",
+          "sourceSnapshot": "2026-12-12 inspected cached official desktop/mobile disclosures (3–5 months old); 24 ordered ingredients match 2026-12-05 independently verified domestic declaration. Not a live batch or use-feel verification."
+        },
+        "routineFormat": {
+          "value": "leave_on",
+          "quote": "부드럽게 마사지하듯 발라줍니다.",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed",
+          "checkedAt": "2026-12-04",
+          "sourceSnapshot": "2026-12-12 inspected cached official desktop/mobile disclosures (3–5 months old); 24 ordered ingredients match 2026-12-05 independently verified domestic declaration. Not a live batch or use-feel verification."
+        },
+        "precautions": {
+          "value": "ordinary_use_precautions",
+          "quote": "상처가 있는 부위 등에는 사용을 자제할 것",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+          "sourceType": "official_domestic_product_page",
+          "verification": "reviewed",
+          "checkedAt": "2026-12-04",
+          "sourceSnapshot": "2026-12-12 inspected cached official desktop/mobile disclosures (3–5 months old); 24 ordered ingredients match 2026-12-05 independently verified domestic declaration. Not a live batch or use-feel verification."
+        }
+      },
+      "internalAssessment": {
+        "ruleVersion": "holistic-ordinary-target-limited-v2",
+        "kind": "internal_conservative_assessment",
+        "targetBasis": "manufacturer_target_not_measured_skin_fit",
+        "textureBasis": "unconfirmed_no_ranking_contribution",
+        "formulaSignals": {
+          "humectant": [
+            "글리세린"
+          ],
+          "emollient": [
+            "미네랄오일",
+            "세테아릴알코올",
+            "카프릴릭/카프릭트라이글리세라이드"
+          ],
+          "lipids": [],
+          "surfactant": [
+            "세테아릴글루코사이드",
+            "자일리틸글루코사이드"
+          ],
+          "caution": []
+        },
+        "axisBasis": {
+          "hydrationSupport": "verified presence of humectant/emollient families; conservative routing only",
+          "lightweightFit": "unknown, no ranking contribution",
+          "soothingSupport": "unknown, no ranking contribution",
+          "congestionSupport": "unknown, no ranking contribution",
+          "barrierSupport": "unknown, no ranking contribution"
+        },
+        "postWashComfort": "unconfirmed",
+        "measuredHydration": false,
+        "measuredTolerability": false,
+        "clinicalEfficacyValidated": false
+      },
+      "unknownScorePolicy": "zero ranking contribution, not zero efficacy",
+      "legacyRecheck": {
+        "ruleVersion": "legacy-measurement-hold-recheck-v1",
+        "previousAudit": {
+          "reviewedAt": "2026-12-02",
+          "status": "recheck_hold",
+          "formulaStatus": "domestic_official",
+          "careProfileNote": "당김이 있는 건성·매우 건조한 성인 얼굴에서 보습 마무리로 검토할 크림. 얼굴의 당김·유분 조합별 보습 단계는 미확인. 제조사 요약의 건조 전완 각질층 수분·TEWL 신호를 참고했다. 24시간 수분 수치가 지역별로 다르며, 얼굴만의 결과와 현행 국내 시료는 미확인이다.",
+          "remainingGaps": [
+            "same_domestic_formula_hydration_fit",
+            "same_formula_tolerability",
+            "same_version_review_sample"
+          ]
+        },
+        "measurementGapsRemainUnmeasured": [
+          "same_domestic_formula_hydration_fit",
+          "same_formula_tolerability",
+          "same_version_review_sample"
+        ],
+        "previousProfileId": 107,
+        "previousLookupId": "lookup:bioderma:1391"
+      }
     }
   },
   {

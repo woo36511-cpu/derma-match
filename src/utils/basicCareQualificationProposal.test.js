@@ -40,7 +40,11 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   const never=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"never_used"}});
   return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash&&never.length===0;
  };
- const result=await proposeBasicCareApprovals({registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now});
+ const proposalArgs={registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now};
+ const previous=await proposeBasicCareApprovals(proposalArgs);
+ const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
+ expect(result.added.slice(0,previous.added.length)).toEqual(previous.added);
+ console.log("PRACTICAL_BASIC_CARE_BEFORE_AFTER "+JSON.stringify({verified:Object.keys(formulas).length,before:{added:previous.added.length,blocked:previous.blocked.length,needsEvidence:previous.needsEvidence.length},after:{added:result.added.length,blocked:result.blocked.length,needsEvidence:result.needsEvidence.length},practical:result.practicalAudit,approvalEffect:"proposal_only"}));
  expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
  expect(JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence})).toBe(before);
  const legacyFunctionalIds=Object.keys(evidence).filter(id=>formulas[id]&&typeof evidence[id].observations?.functionalStatus==="string"&&evidence[id].observations.functionalStatus.trim());
@@ -163,4 +167,40 @@ test("legacy functional observations require review without creating regulatory 
  const verified=functional.classifyFunctional({id,hash,evidence:{lookupId:id,formulaHash:hash,observations:{functionalLabel:"해당없음"}}});
  expect(verified.status).toBe("not_applicable");
  expect(functional.functionalGap(verified)).toBeNull();
+});
+
+test("practical route keeps public-use inference and soft cautions separate from hard eligibility",async()=>{
+ const practical=require("./practicalBasicCareReview");
+ const id="lookup:fixture:practical", checkedAt="2026-12-05",now=Date.parse("2026-12-06T12:00:00Z"),sourceUrl="https://example.com/practical";
+ const f={name:"테스트 수분 토너",category:"toner",volume:"100ml",sourceUrl,checkedAt,hydrationSignal:true,ingredients:["정제수","글리세린","향료"]};
+ const hash=await fingerprint(f),fact=(value,quote)=>({value,quote,sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",checkedAt});
+ const e={lookupId:id,formulaHash:hash,facts:{useDirections:fact("세안 후 얼굴에 펴 바르고 흡수","세안 후 얼굴에 펴 바르고 흡수")},observations:{functionalLabel:"미백·주름개선 기능성"}};
+ const resolve=(formula,entry)=>factContract.resolveBasicCareFacts({id,formula,hash:entry.formulaHash,evidence:entry,now});
+ const get=(formula,entry)=>practical.derive({id,formula,hash:entry.formulaHash,evidence:entry,resolved:resolve(formula,entry),now});
+ const review=get(f,e);
+ expect(review).toMatchObject({faceBasis:"reviewed_directions_explicit_face",roleBasis:"verified_formula_and_usage_inference",functionalLabelStatus:"confirmed",cautionIngredients:["향료"],measuredPerformance:false,measuredTolerability:false});
+ const p={id,name:f.name,category:f.category,volume:f.volume,officialUrl:sourceUrl,brand:"테스트"};
+ const select=records=>selectReviewedBasicCare({inputs,confirmation,records,listingData:{products:[p],discontinued:[]},formulaData:{[id]:f},evidenceData:{[id]:e},strictApprovals:[],fingerprint,resolveProduct:()=>p,catalogProduct:()=>undefined,now});
+ const args={registry:{records:[]},formulas:{[id]:f},evidenceById:{[id]:e},occupiedCheck:()=>false,select,experienceCheck:async()=>true,now,allowPractical:true};
+ const result=await proposeBasicCareApprovals(args);
+ expect(result.added).toHaveLength(1);
+ expect(result.added[0]).toMatchObject({practicalReview:review,hydrationLevel:null,texture:null,sensitivitySafe:false,tolerability:"unconfirmed"});
+ expect(await select([{...result.added[0],practicalReview:{...review,cautionIngredients:[]}}])).toEqual([]);
+ expect((await select(result.added))[0]).toMatchObject({cautionIngredients:["향료"]});
+ for(const row of [
+  {...e,observations:{functionalLabel:"미백 기능성 / 고시 해당 없음"}},
+  {...e,observations:{functionalStatus:"미백 표시 불명확"}},
+  {...e,observations:{functionalLabel:"기능성 심사 또는 보고 표시"}},
+  {...e,observations:{confirmedSafetyIssue:true}},
+  {...e,unresolvedConflict:true},
+  {...e,facts:{...e.facts,facialUse:fact("body","몸 전용")}},
+  {...e,facts:{...e.facts,routineFormat:fact("foam","거품")}},
+  {...e,facts:{useDirections:fact("얼굴에 바르고 물로 헹굼","얼굴에 바르고 물로 헹굼")}}
+ ])expect(get(f,row)).toBeNull();
+ for(const active of ["레티놀","살리실릭애씨드","카프릴로일살리실릭애씨드","하이드롤라이즈드해면"]){
+  const variant={...f,ingredients:[...f.ingredients,active]};
+  const vh=await fingerprint(variant);
+  expect(get(variant,{...e,formulaHash:vh})).toBeNull();
+ }
+ expect((await proposeBasicCareApprovals({...args,experienceCheck:async()=>false})).added).toEqual([]);
 });

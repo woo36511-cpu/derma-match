@@ -3,6 +3,7 @@ import functionalRecords from '../../src/utils/qualificationFunctionalReviewReco
 import {fingerprint} from './evaluate.mjs';
 import factContract from '../../src/utils/basicCareEvidenceFacts.js';
 import reviewEvidence from '../../src/utils/basicCareReviewEvidence.js';
+import practical from '../../src/utils/practicalBasicCareReview.js';
 
 const scopes={cleanser:'general_adult_dry_basic_rinse_off_cleansing_only',toner:'general_adult_dry_basic_toner_hydration_only',serum:'general_adult_dry_basic_serum_hydration_only',moisturizer:'general_adult_dry_basic_moisturizing_only'};
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
@@ -12,7 +13,7 @@ const current=(x,now)=>Number.isFinite(date(x))&&date(x)<=now&&now-date(x)<=90*8
 const specialName=/클렌징\s*밤|cleansing\s*balm|패드|마스크|필링|스크럽|딥\s*클렌징|모공|미백|레티|여드름|트러블|팩\s*투\s*폼|클레이|떡솝|미스트|버블|스팟|메이크업|리무버|스피큘|spicule|리들\s*샷|reedle\s*shot|니들\s*샷/iu;
 const specialClaim=/\b(?:AHA|BHA|PHA|LHA)\b|각질\s*제거|필링|스크럽|딥\s*클렌징|미백|주름\s*개선|여드름|트러블\s*치료|팩\s*사용|팩으로|팩\s*겸용|스피큘|spicule|리들\s*샷|리무버/iu;
 // Review proposals only. The actual runtime selector, not this planner, is the final eligibility check.
-export async function proposeBasicCareApprovals({registry,formulas,evidenceById,strictApprovals=[],categoryReviews={},alternateEvidenceById={},occupiedCheck,select,selectTarget,experienceCheck,now=Date.now()}){
+async function proposeLegacyBasicCareApprovals({registry,formulas,evidenceById,strictApprovals=[],categoryReviews={},alternateEvidenceById={},occupiedCheck,select,selectTarget,experienceCheck,now=Date.now()}){
  if(!Array.isArray(registry?.records)||typeof occupiedCheck!=='function'||typeof select!=='function'||typeof experienceCheck!=='function')throw Error('Runtime identity, selector and experience checks required');
  const records=registry.records, seen=new Set([...records,...strictApprovals].map(x=>x.lookupId));
  const added=[],blocked=[],needsEvidence=[];
@@ -57,4 +58,42 @@ export async function proposeBasicCareApprovals({registry,formulas,evidenceById,
   added.push(candidate);seen.add(id);
  }
  return {added,blocked,needsEvidence,registry:{...registry,records:[...records,...added]},approvalEffect:'proposal_only',productionEffect:'none'};
+}
+
+// Legacy candidates retain their exact records. The second pass only proposes
+// independently validated limited candidates, never changes existing approvals.
+export async function proposeBasicCareApprovals(args){
+ const legacy=await proposeLegacyBasicCareApprovals(args);
+ if(args.allowPractical!==true)return legacy;
+ const {formulas,evidenceById,strictApprovals=[],alternateEvidenceById={},occupiedCheck,select,selectTarget,experienceCheck,now=Date.now()}=args;
+ const records=legacy.registry.records,added=[],seen=new Set([...records,...strictApprovals].map(r=>r.lookupId));
+ for(const id of Object.keys(formulas).sort()){
+  const f=formulas[id],scope=scopes[f.category];
+  if(!scope||seen.has(id)||occupiedCheck(id,f)||[...records,...added].some(r=>r.status==='reviewed_basic'&&sameProduct(f,formulas[r.lookupId])))continue;
+  const hash=fingerprint(f),e=evidenceById[id];
+  const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
+  const review=practical.derive({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord:functionalRecords[id],now});
+  if(!review)continue;
+  const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
+  // Do not broaden existing unsupported target contexts. Explicitly submitted
+  // invalid/stale target evidence also cannot become the default dry scope.
+  if(!target&&Object.hasOwn(e?.facts??{},'skinTarget'))continue;
+  const expanded=target&&target.bands.some(b=>b!=='dry')&&typeof selectTarget==='function';
+  if(target&&!target.bands.includes('dry')&&!expanded)continue;
+  const checkedAt=resolved.facts.useDirections.checkedAt;
+  const candidate={lookupId:id,formulaHash:hash,status:'reviewed_basic',name:f.name,volume:f.volume,sourceUrl:f.sourceUrl,checkedAt,
+   sourceClass:resolved.alternateUsed?'reviewed_domestic_alternate_sources':'official_domestic_product_page',
+   manufacturerPurpose:resolved.facts.role?.quote??'현행 전성분 및 검증된 얼굴 사용법에 근거한 기본관리 용도 추정 (제조사 효능 확인 아님)',
+   ...(resolved.alternateUsed?{evidenceSources:factContract.basicCareFactProvenance(resolved.facts,resolved.graded)}:{}),
+   hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false,
+   scope:expanded?reviewEvidence.targetScopeBySlot[f.category==='moisturizer'?'cream':f.category]:scope,
+   ...(expanded?{skinTargetReview:target}:{}),limitations:review.limitations,practicalReview:review};
+  const trial=expanded?await Promise.all(target.bands.map(b=>selectTarget([...records,...added,candidate],b))):[await select([...records,...added,candidate])];
+  const chosen=trial.map(rows=>rows.find(p=>p.id===id&&p.formulaHash===hash&&p.hydrationLevel===null&&p.texture===null&&p.tolerability==='unconfirmed'&&p.sensitivitySafe===false&&JSON.stringify(p.practicalReview)===JSON.stringify(review)));
+  if(!chosen[0]||chosen.some(x=>!x)||!await experienceCheck(chosen[0],f))continue;
+  added.push(candidate);seen.add(id);
+ }
+ const ids=new Set(added.map(x=>x.lookupId));
+ return {...legacy,added:[...legacy.added,...added],blocked:legacy.blocked.filter(x=>!ids.has(x.lookupId)),needsEvidence:legacy.needsEvidence.filter(x=>!ids.has(x.lookupId)),
+  registry:{...legacy.registry,records:[...records,...added]},practicalAudit:{legacyAdded:legacy.added.length,practicalAdded:added.map(r=>({id:r.lookupId,name:r.name,review:r.practicalReview})),approvalEffect:'proposal_only'}};
 }
