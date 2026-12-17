@@ -23910,5 +23910,91 @@
     "notes": [
       "No new direct visual approvals. Open Beauty Facts web domain robots restriction respected. No main writes or separate deployment, no product IDs or recommendation changes. Automated collection throughput remains zero."
     ]
+  },
+  "photoReferenceResearch20261217_18": {
+    "checkedAt": "2026-12-17",
+    "scope": "Reference review only; exact IDs present in main retail catalog; current effective search export membership not individually verified for new research records.",
+    "mainObserved": "8ae34a5ad1e8f59027e26dfec07ddc5d009f3609",
+    "collection": {
+      "latestVerifiedRun": 50000202969,
+      "collect": "success",
+      "persist": "success",
+      "effectiveRowsAtExport": 8801,
+      "missingImageReferenceAtExport": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "sourceGapBrands": 421,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "auditOnly": 3188,
+      "checkpointRecords": 3726,
+      "checkpointBlob": "daefe75adc084d711725bcca508168d592f3f491",
+      "dryRunReadyAtExport": 7
+    },
+    "publication": {
+      "mainMapCount": 577,
+      "productionSourceMapCount": 571,
+      "productionDeployment": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
+      "productionSourceCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "records": {
+      "listed:02465c009715740f15b89e6a": {
+        "name": "메이크프렘 세이프 미 릴리프 모이스처 클렌징 밀크 500ml",
+        "sourcePage": "https://www.makeprem.com/goods/goods_view.php?goodsNo=1000000128",
+        "officialProductNumber": "1000000128",
+        "retailerPage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000160902",
+        "status": "reference_only_restricted",
+        "directImageReviewed": true,
+        "volumeEvidence": "Official product page 500ml and image label 500ml/16.90 fl oz; exact retail catalog listing matches.",
+        "image": "https://godomall.speedycdn.net/cbda03828f13128c7896245b9504291f/goods/1000000128/image/detail/1000000128_detail_251.jpg",
+        "visualEvidence": "Actual rendered white pump bottle with readable SAFE ME RELIEF MOISTURE CLEANSING MILK and 500ml label, blue background and decorative ribbon, no person or added advertising text. Two other gallery images detail_092.jpg and detail_16.jpg show model and are excluded.",
+        "rightsStatus": "prior_permission_needed_existing_policy",
+        "rightsPolicyUrl": "https://www.makeprem.com/service/agreement.php",
+        "publicationAllowed": false,
+        "sha256": null,
+        "nextAction": "Find a permitted independent image of identical 500ml product; do not automate restricted source."
+      },
+      "listed:5c57a2efab9005312ea937f7": {
+        "name": "디오디너리 보르피린 92% + Pal-아이소류신 1% 15ml",
+        "sourcePage": "https://theordinary.com/en-kr/volufiline-92-pal-isoleucine-1pct-plumping-serum-100724.html",
+        "officialProductNumber": "100724",
+        "retailerPage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000251899",
+        "status": "reference_only_restricted",
+        "directImageReviewed": true,
+        "image": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwcc943d10/Images/products/The%20Ordinary/ord-volufiline-92-pal-isoleucine-1-15ml.png?sh=800&sm=fit&sw=800",
+        "volumeEvidence": "KR official page states 15mL and matches retailer listing; filename includes 15ml; volume not visible on front label.",
+        "visualEvidence": "Rendered single amber bottle with silver cap and readable Volufiline 92% + Pal-Isoleucine 1% label; no person or separately added advertising.",
+        "rightsStatus": "prior_permission_needed_existing_policy",
+        "rightsPolicyUrl": "https://theordinary.com/en-kr/terms.html",
+        "sha256": null,
+        "publicationAllowed": false,
+        "nextAction": "Find a permitted independent exact product image; no automated extraction from restricted official source."
+      },
+      "listed:22f508f9e7a76cba2b35c1bc": {
+        "name": "닥터지 에이클리어 스팟 포 페이스 세럼 80ml",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180436",
+        "status": "retailer_metadata_only",
+        "imageMetadataUrls": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018043613ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018043614ko.jpg?l=ko"
+        ],
+        "volumeEvidence": "Retail listing names 80ml and matches main retail row; official exact SKU not confirmed.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "sha256": null,
+        "nextAction": "Find exact official reference and permitted source; do not assume retailer CDN permission."
+      }
+    },
+    "notes": [
+      "Public product metadata and manually rendered reference images only. No new publication approvals, no unverified hash or rights assertion; existing explicit restrictions preserved.",
+      "No separate deployment, main or recommendation changes. Browser context unavailable; public app reader unable to open production URL."
+    ]
   }
 }
