@@ -21,6 +21,17 @@ import {getRoutineLookupProduct,getCanonicalRoutineProductId} from "./routineLoo
 import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 import {getRecheckExperienceProducts} from "./recheckProductExperience";
 
+// The Jest VM does not expose Node's structuredClone. The integrator's inputs
+// are exclusively JSON ledgers; use a test-local JSON clone only in that VM.
+const cloneDescriptor=Object.getOwnPropertyDescriptor(globalThis,"structuredClone");
+beforeAll(()=>{
+ if(typeof globalThis.structuredClone!=="function")Object.defineProperty(globalThis,"structuredClone",{configurable:true,writable:true,value:value=>JSON.parse(JSON.stringify(value))});
+});
+afterAll(()=>{
+ if(cloneDescriptor)Object.defineProperty(globalThis,"structuredClone",cloneDescriptor);
+ else delete globalThis.structuredClone;
+});
+
 test("Independent December 17 batch: actual integrator, evaluator and runtime proposal, no publication",async()=>{
  const ids=Object.keys(batch).sort(),listings=qualificationListings(base,expansion,retail,listedSources);
  const original=JSON.stringify({evidence,formulas,approvals,registry});
