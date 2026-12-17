@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:51:26Z",
-  "baseCommit": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
+  "updatedAt": "2026-12-17T04:46:53.975Z",
+  "baseCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,12 +2380,12 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "잇츠스킨",
+  "nextBrandKey": "잇퍼",
   "counts": {
     "queue": 475,
-    "brandsChecked": 348,
+    "brandsChecked": 349,
     "brandsFullyCovered": 31,
-    "newCandidates": 352,
+    "newCandidates": 359,
     "pendingPublication": 243
   },
   "brands": {
@@ -76303,7 +76303,7 @@
       "categories": {
         "cleanser": "125ml 공식 상품 41은 올리브영 기존 젤 클렌저와 이름·용량 일치. 100ml 공식 상품 12는 같은 라인의 별도 용량이며 본품 버전 구분 대기.",
         "toner": "공식 공개 전체 목록에 전용 토너 미확인. 겔 패드는 별도 유형으로 확인.",
-        "serum": "히알맵스 87 95ml(118)는 #1091로 main 등록. 공식 사진이 확인된 씨맵스 62(50)·리맵스 50(51)은 #1095 CI 중. 48·119·120·133의 제품 식별 사진은 대기.",
+        "serum": "히알맵스 87 95ml(118)는 #1091로 main 등록. 씨맵스 62(50)·리맵스 50(51)는 #1095로 main 등록. 48·119·120·133의 제품 식별 사진은 대기.",
         "moisturizer": "엑세스피316 리페어 크림 50ml(14)는 #1091로 main 등록. 10ml 동일 라인 소용량은 제외."
       },
       "sources": [
@@ -76387,7 +76387,7 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "unconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_in_progress",
+          "registration": "merged_main_ci_in_progress_awaiting_production",
           "id": "listed:ec8b7dcd48c6f522263a33f1",
           "brandAlias": "INFOD+",
           "image": "https://ecimg.cafe24img.com/pg1016b35658482023/infodplus/web/product/big/20260313/887b29484238c11b241d158d7b65b68d.jpg",
@@ -76395,7 +76395,9 @@
           "formulaVerified": false,
           "pr": 1095,
           "prHead": "6ef4fea21647c13187e52411757ea0e109977ed7",
-          "photoCheckedAt": "2026-12-17T03:51:26Z"
+          "photoCheckedAt": "2026-12-17T03:51:26Z",
+          "mergeCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
+          "productionStatus": "awaiting_deployment"
         },
         {
           "brand": "인포디플러스",
@@ -76407,7 +76409,7 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "unconfirmed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "pr_open_ci_in_progress",
+          "registration": "merged_main_ci_in_progress_awaiting_production",
           "id": "listed:6c085552e831c174e28b5a10",
           "brandAlias": "INFOD+",
           "image": "https://ecimg.cafe24img.com/pg1016b35658482023/infodplus/web/product/big/20260313/c685c863422906ce7af73cd61e0bf44e.jpg",
@@ -76415,7 +76417,9 @@
           "formulaVerified": false,
           "pr": 1095,
           "prHead": "6ef4fea21647c13187e52411757ea0e109977ed7",
-          "photoCheckedAt": "2026-12-17T03:51:26Z"
+          "photoCheckedAt": "2026-12-17T03:51:26Z",
+          "mergeCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
+          "productionStatus": "awaiting_deployment"
         },
         {
           "brand": "인포디플러스",
@@ -76640,26 +76644,245 @@
         "공개 사이트맵 주소와 목록"
       ],
       "candidates": []
+    },
+    "잇츠스킨": {
+      "key": "잇츠스킨",
+      "brand": "잇츠스킨",
+      "checkedAt": "2026-12-17T04:46:53.975Z",
+      "aliases": [
+        "잇츠스킨",
+        "It'S SKIN",
+        "ITS SKIN"
+      ],
+      "status": "partial",
+      "existingLookupIds": [
+        "listed:c8dfc8fd85e98685adf2c582",
+        "listed:7762138cf68572ab00a33f0a",
+        "listed:9bf4926d30e78a582d302125",
+        "listed:3f0b1758d61ba0eace368b92"
+      ],
+      "categories": {
+        "cleanser": "공식 클렌징폼/스크럽 마지막 페이지의 얼굴 세안제 1종을 상세 사용법·150ml·상품번호·사진까지 확인해 #1098 제출. 오일/밤은 0개.",
+        "toner": "공식 스킨/토너 13개 마지막 페이지 확인. 글루타치온샷 토너와 스네일 콜라겐 토너 2종을 상세 확인해 #1098 제출. 미스트·패드·세트 및 남은 단품은 다음 상세 대조.",
+        "serum": "공식 세럼/앰플/에센스 16개 마지막 페이지 확인. 시크릿 솔루션 PDRN 캡슐 앰플과 글루타치온샷 세럼 2종을 상세 확인해 #1098 제출. 닥터세이버스 5종 선택 상품은 기존 listed ID 유지.",
+        "moisturizer": "공식 크림 6개 마지막 페이지 확인. 스네일 콜라겐 액티브 크림과 감초줄렌 수딩 젤 크림 2종을 상세 확인해 #1098 제출. 아이크림·기획세트는 신규 후보에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=042",
+          "lastPage": 2,
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "status": "official_all_products_last_page_confirmed"
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=042001022",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "status": "official_toner_last_page_confirmed",
+          "listedRows": 13
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=042001023",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "status": "official_serum_last_page_confirmed",
+          "listedRows": 16
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=042001024",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "status": "official_cream_last_page_confirmed",
+          "listedRows": 6
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=042006004",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "status": "official_cleanser_last_page_confirmed",
+          "listedRows": 1
+        },
+        {
+          "url": "https://www.itsskin.com/goods/goods_list.php?cateCd=042006001",
+          "lastPage": 1,
+          "pagesChecked": [
+            1
+          ],
+          "status": "official_oil_balm_last_page_confirmed",
+          "listedRows": 0
+        }
+      ],
+      "unconfirmed": [
+        "공식 목록의 나머지 성인 얼굴용 단품 상세와 기존 등록의 상품별 중복 대조",
+        "올리브영·기타 허용 판매처 브랜드관의 판매처 전용 단품 및 마지막 페이지"
+      ],
+      "candidates": [
+        {
+          "id": "listed:395fd61c8c6bac2466236eba",
+          "name": "잇츠스킨 시크릿 솔루션 PDRN 캡슐 앰플 60ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "serum",
+          "volume": "60ml",
+          "sourceProductId": "1000002503",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002503",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000002503/image/magnify/1000002503_magnify_025.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        },
+        {
+          "id": "listed:3cc6a32a8808a7a543f7315f",
+          "name": "잇츠스킨 글루타치온샷 비쓰리 맑은 톤 토너 120ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "toner",
+          "volume": "120ml",
+          "sourceProductId": "1000002433",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002433",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000002433/image/magnify/1000002433_magnify_037.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        },
+        {
+          "id": "listed:400c0a58637e74f5062cb23d",
+          "name": "잇츠스킨 글루타치온샷 비쓰리 잡티 흔적 세럼 30ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1000002432",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002432",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000002432/image/magnify/1000002432_magnify_030.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        },
+        {
+          "id": "listed:7645be7b7ebc7603b452508e",
+          "name": "잇츠스킨 스네일 콜라겐 액티브 크림 50ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "1000002370",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002370",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000002370/image/magnify/1000002370_magnify_091.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        },
+        {
+          "id": "listed:b7c7df2dbe8ec0c344f05781",
+          "name": "잇츠스킨 스네일 콜라겐 액티브 토너 120ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "toner",
+          "volume": "120ml",
+          "sourceProductId": "1000002368",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002368",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000002368/image/magnify/1000002368_magnify_04.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        },
+        {
+          "id": "listed:7da2ec527828952c8888f5fa",
+          "name": "잇츠스킨 파워 10 감초줄렌 수딩 젤 크림 75ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "moisturizer",
+          "volume": "75ml",
+          "sourceProductId": "1000001759",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000001759",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000001759/image/magnify/1000001759_magnify_065.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        },
+        {
+          "id": "listed:071fc0c64b26e90fd2cc9124",
+          "name": "잇츠스킨 프레스티지 폼 투엑스 진생 데스까르고 150ml",
+          "brand": "잇츠스킨",
+          "brandAlias": "It'S SKIN",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "1000001085",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000001085",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000001085/image/magnify/1000001085_magnify_015.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1098,
+          "prHead": "317ee37f1b305baf7ef8aa2454442f992cd28031"
+        }
+      ]
     }
   },
   "publication": {
     "checkedAt": "2026-12-16T10:40:36.611Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-17T03:51:26Z",
+      "checkedAt": "2026-12-17T04:45:13.977Z",
       "reason": "current_slot_used_and_minimum_six_hour_interval_not_elapsed",
       "aliasDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
       "aliasCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
       "readyState": "READY",
       "latestProductionRequestAt": "2026-12-17T02:46:29.258Z",
+      "latestProductionRequestState": "READY",
       "slotStartedAt": "2026-12-17T01:15:00.000Z",
       "slotEndsAt": "2026-12-17T07:15:00.000Z",
-      "latestMain": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
+      "latestMain": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
       "latestMainWorkflowRuns": [
         {
-          "id": 49970218211,
+          "id": 49977619612,
+          "name": "Product and app regression checks",
           "status": "in_progress",
-          "conclusion": null,
-          "name": "Product and app regression checks"
+          "conclusion": null
         }
       ],
       "latestFailedProductionRequest": null,
@@ -76833,7 +77056,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
+    "latestUnpublishedMain": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -77294,7 +77517,7 @@
       }
     ],
     "latestFailedProductionRequest": null,
-    "lastProductionRequestCheckAt": "2026-12-17T03:51:26Z",
+    "lastProductionRequestCheckAt": "2026-12-17T04:45:13.977Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
@@ -77520,7 +77743,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 4,
+    "mainSearchRegisteredThisRun": 2,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -77960,112 +78183,118 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-17T03:51:26Z",
+    "checkedAt": "2026-12-17T04:46:53.975Z",
     "checkedBrands": [
-      "일리윤",
-      "일소"
+      "잇츠스킨"
     ],
     "recheckedBrands": [
       "인포디플러스"
     ],
-    "newCandidates": [],
-    "newCandidateProductLines": 0,
+    "newCandidates": [
+      "listed:395fd61c8c6bac2466236eba",
+      "listed:3cc6a32a8808a7a543f7315f",
+      "listed:400c0a58637e74f5062cb23d",
+      "listed:7645be7b7ebc7603b452508e",
+      "listed:b7c7df2dbe8ec0c344f05781",
+      "listed:7da2ec527828952c8888f5fa",
+      "listed:071fc0c64b26e90fd2cc9124"
+    ],
+    "newCandidateProductLines": 7,
     "mainSearchRegistered": [
-      "listed:f0d3413c481921eaa41c1460",
-      "listed:62b8c00011aa762a57d5483e",
-      "listed:f77fdbe5f2196236c9e44332",
-      "listed:fe34e922b97fe18e61652e20"
+      "listed:ec8b7dcd48c6f522263a33f1",
+      "listed:6c085552e831c174e28b5a10"
     ],
     "productionSearchVerified": [],
-    "nextBrandKey": "잇츠스킨",
+    "nextBrandKey": "잇퍼",
     "blockedSources": [],
     "unconfirmedSources": [
-      "아모레몰·올리브영 브랜드관의 전체 다음 페이지 및 판매처 전용 품목",
-      "공개 사이트맵 주소와 목록",
-      "올리브영 브랜드관의 전체 다음 페이지 및 판매처 전용 품목",
-      "공개 사이트맵 주소와 목록",
-      "인포디플러스 공식 상세 사진 48·119·120·133 제품 식별 미확인"
+      "공식 목록의 나머지 성인 얼굴용 단품 상세와 기존 등록의 상품별 중복 대조",
+      "올리브영·기타 허용 판매처 브랜드관의 판매처 전용 단품 및 마지막 페이지"
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 348,
+      "brandsChecked": 349,
       "brandsFullyCovered": 31,
-      "newCandidates": 352,
+      "newCandidates": 359,
       "pendingPublication": 243,
-      "percent": 73.3
+      "percent": 73.5
     },
-    "latestObservedMain": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
+    "latestObservedMain": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
     "searchPrs": [
-      {
-        "pr": 1091,
-        "head": "4cd97f396bb8fa1662e51e01147ed5054c70ea57",
-        "status": "merged",
-        "mergeCommit": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
-        "lookupIds": [
-          "listed:f0d3413c481921eaa41c1460",
-          "listed:62b8c00011aa762a57d5483e",
-          "listed:f77fdbe5f2196236c9e44332",
-          "listed:fe34e922b97fe18e61652e20"
-        ],
-        "workflowRuns": [
-          49962600692,
-          49962600549,
-          49962600601,
-          49962600545
-        ]
-      },
       {
         "pr": 1095,
         "head": "6ef4fea21647c13187e52411757ea0e109977ed7",
-        "status": "open_ci_in_progress",
+        "status": "merged",
+        "mergeCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
         "lookupIds": [
           "listed:ec8b7dcd48c6f522263a33f1",
           "listed:6c085552e831c174e28b5a10"
         ],
         "workflowRuns": [
+          49970650338,
+          49970650312,
+          49970650334,
+          49970650403
+        ]
+      },
+      {
+        "pr": 1098,
+        "head": "317ee37f1b305baf7ef8aa2454442f992cd28031",
+        "status": "open_ci_in_progress",
+        "lookupIds": [
+          "listed:395fd61c8c6bac2466236eba",
+          "listed:3cc6a32a8808a7a543f7315f",
+          "listed:400c0a58637e74f5062cb23d",
+          "listed:7645be7b7ebc7603b452508e",
+          "listed:b7c7df2dbe8ec0c344f05781",
+          "listed:7da2ec527828952c8888f5fa",
+          "listed:071fc0c64b26e90fd2cc9124"
+        ],
+        "workflowRuns": [
           {
-            "id": 49970650338,
+            "id": 49978056491,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49978056538,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49978056513,
+            "name": "Product and app regression checks",
             "status": "in_progress",
-            "conclusion": null,
-            "name": "Product and app regression checks"
+            "conclusion": null
           },
           {
-            "id": 49970650312,
+            "id": 49978056476,
+            "name": "Qualification approval proposal",
             "status": "completed",
-            "conclusion": "success",
-            "name": "Basic care approval contract review"
-          },
-          {
-            "id": 49970650334,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Qualification evidence dry run"
-          },
-          {
-            "id": 49970650403,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Qualification approval proposal"
+            "conclusion": "success"
           }
         ]
       }
     ],
     "publication": {
-      "checkedAt": "2026-12-17T03:51:26Z",
+      "checkedAt": "2026-12-17T04:46:53.975Z",
       "reason": "current_slot_used_and_minimum_six_hour_interval_not_elapsed",
       "aliasDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
       "aliasCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
       "readyState": "READY",
       "latestProductionRequestAt": "2026-12-17T02:46:29.258Z",
+      "latestProductionRequestState": "READY",
       "slotStartedAt": "2026-12-17T01:15:00.000Z",
       "slotEndsAt": "2026-12-17T07:15:00.000Z",
-      "latestMain": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb",
+      "latestMain": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
       "latestMainWorkflowRuns": [
         {
-          "id": 49970218211,
+          "id": 49977619612,
+          "name": "Product and app regression checks",
           "status": "in_progress",
-          "conclusion": null,
-          "name": "Product and app regression checks"
+          "conclusion": null
         }
       ],
       "latestFailedProductionRequest": null,
@@ -78953,6 +79182,30 @@
       "searchPr": 1091,
       "searchPrHead": "4cd97f396bb8fa1662e51e01147ed5054c70ea57",
       "mainCommit": "8d0af301eefd51777bfd70cc9d7b6a2eb9060dbb"
+    },
+    {
+      "id": "listed:ec8b7dcd48c6f522263a33f1",
+      "brand": "인포디플러스",
+      "sourceProductId": "50",
+      "volume": "30ml",
+      "sourceUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=50",
+      "observedAt": "2026-12-17T04:45:13.977Z",
+      "status": "search_merged_pending_formula_review",
+      "searchPr": 1095,
+      "searchPrHead": "6ef4fea21647c13187e52411757ea0e109977ed7",
+      "mainCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc"
+    },
+    {
+      "id": "listed:6c085552e831c174e28b5a10",
+      "brand": "인포디플러스",
+      "sourceProductId": "51",
+      "volume": "30ml",
+      "sourceUrl": "https://infodplus.com/product/detail.html?cate_no=58&display_group=1&product_no=51",
+      "observedAt": "2026-12-17T04:45:13.977Z",
+      "status": "search_merged_pending_formula_review",
+      "searchPr": 1095,
+      "searchPrHead": "6ef4fea21647c13187e52411757ea0e109977ed7",
+      "mainCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -79377,6 +79630,7 @@
     "인터미션",
     "인포디플러스",
     "일리윤",
-    "일소"
+    "일소",
+    "잇츠스킨"
   ]
 }
