@@ -23508,5 +23508,65 @@
       "PR465 16 records preserved; Round Lab 250ml existing retailer URL and two candidates remain unchanged; 150ml official SKU 36 is not a replacement. Open Beauty Facts product search blocked by robots, no bypass. No product ID, formula, recommendation, main or deployment change.",
       "One newly reviewed technical approval; 3 source metadata/failed reader records, not new collected images. No SHA or publication approval fabricated."
     ]
+  },
+  "photoReferenceResearch20261217_14": {
+    "checkedAt": "2026-12-17",
+    "mainSha": "748f91f5098bdd1c80d5e890600d28d559046d28",
+    "collection": {
+      "runId": 49975422221,
+      "effectiveRows": 8799,
+      "missingImageReference": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "attempted": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "reviewRequired": 389,
+      "readyCount": 2,
+      "approvalCount": 120,
+      "candidateCount": 451,
+      "readyIds": [
+        "listed:3ec22e8b5c561a158900d497",
+        "listed:7c529294f229101dc2c763bc"
+      ],
+      "collectPersistSuccess": true
+    },
+    "records": {
+      "listed:ce3d2b51b270840093a00a73": {
+        "identity": {
+          "id": "listed:ce3d2b51b270840093a00a73",
+          "brand": "rdrd",
+          "name": "[NEW] rdrd 그린 애플 락토 리밸런싱 세럼 30ml",
+          "volume": "30ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248990",
+          "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=40"
+        },
+        "image": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/f4ef0a7fca9a6e99abec12d4a66dec86.jpg",
+        "sha256": null,
+        "sourceName": "rdrd 공식몰 상품 40 (Cafe24 storefront)",
+        "sourcePage": "https://rdrdofficial.cafe24.com/product/rdrd-%EA%B7%B8%EB%A6%B0-%EC%95%A0%ED%94%8C-%EB%9D%BD%ED%86%A0-%EB%A6%AC%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%84%B8%EB%9F%BC/40/category/33/display/1/",
+        "sourceType": "official_brand",
+        "status": "visual_verified",
+        "directImageReviewed": true,
+        "variantVerified": true,
+        "singleProductVerified": true,
+        "advertisingTextFreeVerified": true,
+        "visualEvidence": "Exact source-page gallery image rendered 2026-12-17: one upright green dropper bottle labelled rdrd GREEN APPLE LACTO REBALANCING SERUM, green texture circle and white background; no person, separate marketing text or gift. Primary gift-promotion image rejected. Current listedFormulaSources connects exact listed ID to lookup:rdrd:40, both 30ml; official product 40 and retailer A000000248990 agree. Front label does not show volume; no conflicting variant.",
+        "volumeEvidence": "Exact retailer A000000248990, current main retail/expansion and listedFormulaSources agree on 30ml; not legible on photo.",
+        "reviewedAt": "2026-12-17",
+        "rightsStatus": "unverified",
+        "rightsConfirmed": false,
+        "sourceTermsEvidence": "Prior Korean rdrd storefront terms review for listed:3ec22e8b5c561a158900d497: no specific photo reuse prohibition found, no affirmative license; Cafe24 source scope independently unverified. No license inferred.",
+        "collectionAccessStatus": "Public indexed product page and exact gallery images manually opened; canonical detail reader unavailable, no access-control bypass or automated host authorization; robots unverified.",
+        "productionBrowserVerified": false,
+        "rejectedPrimaryImage": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/small/20260803/c6030810e9fc6801097a5c7dad2ef95d.jpg",
+        "rejectedReason": "Separate gift promotional text and cream patches",
+        "retailerReference": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=1000001000100140001&goodsNo=A000000248990&t_click=%EC%84%B8%EC%9D%BC&t_number=3&t_page=%EC%84%B8%EC%9D%BC&trackingCd=curation",
+        "publicationAllowed": false,
+        "nextAction": "Reuse actual visual review and exact identity for technical approval, then evaluate existing publication gate; no production UI receipt."
+      }
+    },
+    "notes": [
+      "PR465 initial 16 preserved; #529 and #890 merged; #470 remains open. Main photo map 571. No separate deployment or main changes.",
+      "One new product visual review; two images opened, one unsuitable; no new automated collection or binary hash assertion."
+    ]
   }
 }
