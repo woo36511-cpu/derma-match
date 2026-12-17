@@ -18,5 +18,13 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates(category, 20).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+});
+
+test.each([
+  "listed:7bb14bfac503628db11b6433",
+  "listed:9c3f7ab3818bb0f10c0969ea",
+  "listed:4c35062be8a77d5f1fa3c0c6",
+  "listed:75c8cd0ba596ef6af72ed554",
+])("keeps the unverified ISAKNOX formula %s unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
