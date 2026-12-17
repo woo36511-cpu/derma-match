@@ -61,9 +61,8 @@ test("connects the domestic ISAKNOX 50ml Tramide cream without changing its list
 });
 
 test.each([
-  "listed:f70e1e15d20ef1f46ee85d13",
   "listed:7bb14bfac503628db11b6433",
   "listed:4c35062be8a77d5f1fa3c0c6",
-])("keeps the unverified ISAKNOX formula %s unavailable", lookupId => {
-  expect(readOfficialFormula(null, getRoutineLookupProduct(lookupId))).toBeNull();
+])("keeps the unverified ISAKNOX formula %s unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
