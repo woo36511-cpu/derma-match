@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:43:00.000Z",
+  "updatedAt": "2026-12-17T08:06:00.000Z",
   "catalogCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
   "previousVerifiedFormulaRecords": 502,
   "lastCheckedLookupId": "listed:6c085552e831c174e28b5a10",
@@ -42775,7 +42775,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     },
@@ -42866,7 +42866,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     },
@@ -42932,7 +42932,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     },
@@ -43027,7 +43027,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     },
@@ -43091,7 +43091,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     },
@@ -43148,7 +43148,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     },
@@ -43215,7 +43215,7 @@
       "status": "verified_pr_open_ci_pending",
       "publication": "pr_open_ci_pending",
       "publicationPr": 1100,
-      "publicationHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+      "publicationHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false
     }
@@ -43256,11 +43256,11 @@
       "lookup:aplb:261",
       "listed:9f1c45cbbe49ffcb62284284"
     ],
-    "mergeStatus": "pr_1100_latest_main_integrated_two_additional_infodplus_formulas_ci_in_progress",
+    "mergeStatus": "pr_1100_regression_expectations_repaired_latest_head_ci_in_progress",
     "validation": [
       {
         "pr": 1100,
-        "head": "ca93024b270bb783921a831efbece2f78bba2ca9",
+        "head": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
         "lookupIds": [
           "listed:6a38d2c607b074020954afba",
           "listed:ef9fde475e56b0d6bca0697d",
@@ -43270,27 +43270,26 @@
           "listed:ec8b7dcd48c6f522263a33f1",
           "listed:6c085552e831c174e28b5a10"
         ],
-        "status": "four_checks_success_four_in_progress",
+        "status": "ci_in_progress_after_query_id_and_stale_null_expectation_repairs",
         "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
         "workflowRunIds": [
-          50003317872,
-          50003317888,
-          50003317769,
-          50003317827,
-          50003317841,
-          50003317757,
-          50003317866,
-          50003317738
+          50006591375,
+          50006591125,
+          50006590987,
+          50006590996,
+          50006591078,
+          50006591092,
+          50006590977,
+          50006591059
         ],
         "completedSuccessRunIds": [
-          50003317872,
-          50003317769,
-          50003317757,
-          50003317738
+          50006591059
         ],
-        "readOnlyReplayRunId": 50003317841,
-        "productAndAppRegressionRunId": 50003317827,
-        "previousHead": "621a6177e940f09a4c91d13b88fb2db177ebb072"
+        "readOnlyReplayRunId": 50006591125,
+        "productAndAppRegressionRunId": 50006591078,
+        "previousFailedHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+        "previousReadOnlyReplayRunId": 50003317841,
+        "previousFailure": "신규 인포디플러스 query-param 상품 URL에 기존 path-only ID 단언을 적용했고 기존 검색 전용 테스트가 두 전성분을 계속 null로 기대함. 제품 ID·전성분·추천 격리는 정상이며 회귀 기대값만 현행 활성 상태에 맞춰 수정."
       }
     ],
     "previousBatch": {
