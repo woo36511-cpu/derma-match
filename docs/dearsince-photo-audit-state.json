@@ -23996,5 +23996,71 @@
       "Public product metadata and manually rendered reference images only. No new publication approvals, no unverified hash or rights assertion; existing explicit restrictions preserved.",
       "No separate deployment, main or recommendation changes. Browser context unavailable; public app reader unable to open production URL."
     ]
+  },
+  "photoReferenceResearch20261217_19": {
+    "checkedAt": "2026-12-17",
+    "scope": "Reference research only; no live image approval or publication. Reuses prior ID-specific evidence.",
+    "mainObserved": "58e54b06c4a01b765c88a0468a60cfa693012aad",
+    "collection": {
+      "latestVerifiedRun": 50016612138,
+      "collect": "success",
+      "persist": "success",
+      "effectiveRowsAtExport": 8801,
+      "missingImageReferenceAtExport": 3973,
+      "missingWithoutRegisteredSource": 3485,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "checkpointBlob": "daefe75adc084d711725bcca508168d592f3f491",
+      "checkpointCounts": {
+        "auditOnly": 3188,
+        "hold": 149,
+        "review_required": 389
+      },
+      "dryRunReadyAtExport": 1,
+      "latestScheduledRun": 49990359026,
+      "latestScheduledRunCreatedAt": "2026-12-17T06:15:11Z",
+      "previousScheduledRun": 49940259916,
+      "previousScheduledRunCreatedAt": "2026-12-17T00:19:52Z",
+      "scheduleObservation": "The observed scheduled executions are separated by about six hours despite the hourly :20 cron. Cause not verified; do not change schedule or duplicate dispatch."
+    },
+    "publication": {
+      "mainMapCount": 577,
+      "productionSourceMapCount": 571,
+      "productionSourceCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+      "productionBrowserVerified": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true
+    },
+    "records": {
+      "listed:22f508f9e7a76cba2b35c1bc": {
+        "name": "닥터지 에이클리어 스팟 포 페이스 세럼 80ml",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180436",
+        "alternativePage": "https://www.ctkorean.com/ko/products/dr-g-a-clear-spot-for-face-serum-80-ml",
+        "sourceType": "retailer_metadata",
+        "retailerProductCode": "OY-GA230217693",
+        "retailerReportedBarcode": "8809838656975",
+        "barcodeVerifiedAgainstOfficial": false,
+        "additionalImageMetadataUrls": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018043615ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018043616ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0018/A00000018043617ko.jpg?l=ko"
+        ],
+        "directImageReviewed": false,
+        "reason": "Web reader did not render the three new image URLs; origin availability and visual identity unverified. The distributor lists 80 ml and describes Olive Young sourcing; not an official manufacturer reference.",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "alreadyMappedInMain": false,
+        "nextAction": "Check a permitted exact product photo source; use retailer barcode as a search hint only. Do not repeat inaccessible URLs absent a new route."
+      }
+    },
+    "notes": [
+      "All 16 pilot records present: 14 image references with prior visual-match status, 2 held or source-needed; none in current official photo map. No claim of fresh visual validation.",
+      "No new technical approval; no main, deployment, schedule or recommendation changes. Browser context unavailable and public app reader could not open site."
+    ]
   }
 }
