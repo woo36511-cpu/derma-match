@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:42:59.188Z",
+  "updatedAt": "2026-12-17T08:43:38.850Z",
   "catalogCommit": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
   "previousVerifiedFormulaRecords": 502,
   "lastCheckedLookupId": "lookup:abib:770",
@@ -43267,7 +43267,7 @@
     "verifiedInMain": 576,
     "pendingInMain": 8152,
     "verifiedLedgerOnly": 10,
-    "countBasis": "#1090·#1093 변경은 최신 main에 존재. #1094는 읽기 전용 재현 취소로 미병합. #1100 최신 head b1ee4ed는 7건을 포함하며 6개 검사 성공, 제품 전체 회귀와 읽기 전용 게시 재현 진행 중; main 활성 수에는 미포함."
+    "countBasis": "최신 전체 검색 대기 수는 기존 집계 기준 값을 유지. 판매처 입력 ID 스냅샷은 main 95c68be에서 재집계. #1094 및 #1100의 변경은 신규 head 검증 중이며 main 활성 수에 미포함."
   },
   "catalogCountCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
   "lastBatch": {
@@ -43332,16 +43332,30 @@
           "listed:ec8b7dcd48c6f522263a33f1",
           "listed:6c085552e831c174e28b5a10"
         ],
-        "status": "literal_newline_syntax_fixed_awaiting_checks_on_current_head",
+        "status": "syntax_repair_current_head_ci_in_progress",
         "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-        "workflowRunIds": [],
-        "readOnlyReplayRunId": null,
-        "productAndAppRegressionRunId": null,
+        "workflowRunIds": [
+          50012765237,
+          50012765417,
+          50012765504,
+          50012765377,
+          50012765391,
+          50012765570,
+          50012765196,
+          50012765297
+        ],
+        "readOnlyReplayRunId": 50012765504,
+        "productAndAppRegressionRunId": 50012765377,
         "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
         "previousReadOnlyReplayRunId": 50006591125,
         "previousProductAndAppRegressionRunId": 50006591078,
         "failureCause": "이전 head b1ee4ed의 두 테스트 파일에서 리터럴 역슬래시+n 때문에 Babel 구문 오류. 두 줄바꿈을 실제 개행으로 교체하고 파일 구문 및 7개 추가 ID/전체 기존 처방 보존을 확인.",
-        "completedSuccessRunIds": [],
+        "completedSuccessRunIds": [
+          50012765237,
+          50012765391,
+          50012765196,
+          50012765297
+        ],
         "previousHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
         "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
         "independentMainChange": true
@@ -43365,13 +43379,13 @@
         "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
         "workflowRunIds": [
           50012588186,
-          50012588190,
-          50012588570,
           50012588469,
           50012588235,
           50012588234,
-          50012588166,
-          50012588297
+          50012588297,
+          50012588190,
+          50012588570,
+          50012588166
         ],
         "readOnlyReplayRunId": 50012588186,
         "productAndAppRegressionRunId": 50012588235,
@@ -43381,7 +43395,10 @@
         "completedSuccessRunIds": [
           50012588469,
           50012588234,
-          50012588297
+          50012588297,
+          50012588190,
+          50012588570,
+          50012588166
         ],
         "previousHead": "34afa0a97678e4badeb253487fbebb7cd8b41880",
         "previousReadOnlyReplayRunId": 49979601092,
@@ -51657,18 +51674,19 @@
       "followUpMergeCommit": "0db2fecbdb79c2c5a3831bfaa9df0ca03b779de3"
     },
     "latestRetailSnapshot": {
-      "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
+      "catalogCommit": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+      "checkedAt": "2026-12-17T08:43:38.850Z",
       "source": "src/data/retailRoutineLookup.json",
-      "retailUniqueIds": 4411,
+      "retailUniqueIds": 4508,
       "hexLengthCounts": {
         "21": 48,
         "22": 15,
         "23": 16,
-        "24": 4332
+        "24": 4429
       },
       "outsideSupportedRange": 0,
-      "exactDirectListedFormulasInMain": 154,
-      "scope": "retail input only; actual full search pending count unchanged from its recorded audit"
+      "exactDirectListedFormulasInMain": 213,
+      "scope": "판매처 입력의 정확 ID 매칭. 전체 검색 대기 수와 판매처 ID 수는 집계 범위가 다름."
     }
   },
   "publicationHistory": [
@@ -54859,13 +54877,13 @@
       "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
       "workflowRunIds": [
         50012588186,
-        50012588190,
-        50012588570,
         50012588469,
         50012588235,
         50012588234,
-        50012588166,
-        50012588297
+        50012588297,
+        50012588190,
+        50012588570,
+        50012588166
       ],
       "readOnlyReplayRunId": 50012588186,
       "productAndAppRegressionRunId": 50012588235,
@@ -54875,7 +54893,10 @@
       "completedSuccessRunIds": [
         50012588469,
         50012588234,
-        50012588297
+        50012588297,
+        50012588190,
+        50012588570,
+        50012588166
       ],
       "previousHead": "34afa0a97678e4badeb253487fbebb7cd8b41880",
       "previousReadOnlyReplayRunId": 49979601092,
@@ -54912,16 +54933,30 @@
         "listed:ec8b7dcd48c6f522263a33f1",
         "listed:6c085552e831c174e28b5a10"
       ],
-      "status": "literal_newline_syntax_fixed_awaiting_checks_on_current_head",
+      "status": "syntax_repair_current_head_ci_in_progress",
       "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-      "workflowRunIds": [],
-      "readOnlyReplayRunId": null,
-      "productAndAppRegressionRunId": null,
+      "workflowRunIds": [
+        50012765237,
+        50012765417,
+        50012765504,
+        50012765377,
+        50012765391,
+        50012765570,
+        50012765196,
+        50012765297
+      ],
+      "readOnlyReplayRunId": 50012765504,
+      "productAndAppRegressionRunId": 50012765377,
       "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
       "previousReadOnlyReplayRunId": 50006591125,
       "previousProductAndAppRegressionRunId": 50006591078,
       "failureCause": "이전 head b1ee4ed의 두 테스트 파일에서 리터럴 역슬래시+n 때문에 Babel 구문 오류. 두 줄바꿈을 실제 개행으로 교체하고 파일 구문 및 7개 추가 ID/전체 기존 처방 보존을 확인.",
-      "completedSuccessRunIds": [],
+      "completedSuccessRunIds": [
+        50012765237,
+        50012765391,
+        50012765196,
+        50012765297
+      ],
       "previousHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
       "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
       "independentMainChange": true
