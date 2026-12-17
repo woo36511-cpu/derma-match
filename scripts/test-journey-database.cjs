@@ -258,6 +258,41 @@ async function main() {
     assert.equal((await readListedFit()).rows.length,0);
     await db.query("delete from public.recheck_product_experiences where product_id=$1",[listedFit.product_id]);
 
+    // Draft coverage contract, isolated PGlite only. No migration or production write.
+    await db.exec(fs.readFileSync("scripts/sql-drafts/product-experience-metric-coverage.sql","utf8"));
+    const coverageProduct={...listedFit,product_id:"listed:4a1746fcbf0c2a0dbbe98e19"};
+    for(let i=1;i<=19;i++){
+      await asUser(fixtureId(i));
+      await saveV2(fixtureId(i),{...coverageProduct,moisturizing_feel:i<=10?1:-1,lightweight:1});
+    }
+    await asUser(alice);
+    await saveV2(alice,{...coverageProduct,moisturizing_feel:-1,lightweight:null});
+    await db.exec("reset role;");
+    await refreshFit();
+    await db.exec("set role anon;");
+    const coverage=(await db.query("select * from public.product_experience_fit where product_id=$1",[coverageProduct.product_id])).rows;
+    assert.equal(coverage.length,1);
+    assert.equal(coverage[0].moisture_signal,0,"20 balanced reports are a neutral signal");
+    assert.equal(coverage[0].moisture_covered,true);
+    assert.equal(coverage[0].light_signal,0,"19 reports do not create a signal");
+    assert.equal(coverage[0].light_covered,null);
+    assert.equal(coverage[0].rinse_covered,null);
+    assert.ok(!Object.hasOwn(coverage[0],"user_id")&&!Object.hasOwn(coverage[0],"respondent_accounts"));
+    await assert.rejects(db.query("update public.product_experience_fit set light_covered=true"),{code:"42501"});
+    await asUser(alice);
+    await saveV2(alice,{...coverageProduct,moisturizing_feel:-1,lightweight:1});
+    await db.exec("reset role;");
+    await refreshFit();
+    const complete=(await db.query("select * from public.product_experience_fit where product_id=$1",[coverageProduct.product_id])).rows[0];
+    assert.equal(complete.light_covered,true);
+    assert.equal(complete.light_signal,1);
+    await asUser(alice);
+    await withdrawProducts(alice);
+    await db.exec("reset role;");
+    await refreshFit();
+    assert.equal((await db.query("select * from public.product_experience_fit where product_id=$1",[coverageProduct.product_id])).rows.length,0);
+    await db.query("delete from public.recheck_product_experiences where product_id=$1",[coverageProduct.product_id]);
+
     const fixtureNow = Date.now();
     const daysAgo = days => new Date(fixtureNow - days * 86400000).toISOString();
     const pilot = (id, analysisConsent) => ({
