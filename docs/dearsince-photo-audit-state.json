@@ -23327,5 +23327,76 @@
     "newAutomaticCandidates": 0,
     "newTechnicalApprovalProposed": 1,
     "notes": "All three IDs were absent from previous research and approval ledger and main photo map. No new image-byte SHA asserted. No deployment, main write or ID change. Existing lookup:rdrd:39 has a different embedded image; no cross-ID modification."
+  },
+  "photoReferenceResearch20261217_12": {
+    "checkedAt": "2026-12-17 KST 12시 회차",
+    "mainObserved": "484179561076a524a9daf6f209744d8f8e2f462b",
+    "collection": {
+      "runId": 49958570342,
+      "latestScheduledRun": 49940259916,
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "153fd756089fe5ccf930219ed8043dd33698b572",
+      "checkpointBlob": "22d660636771ddfa384ce2779a38df03c68ad172",
+      "effectiveRows": 8795,
+      "missingImageReference": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "attempted": 0,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "publicationCandidateCount": 450,
+      "approvalCount": 119,
+      "readyCount": 1,
+      "readyIds": [
+        "listed:3ec22e8b5c561a158900d497"
+      ]
+    },
+    "publication": {
+      "mainPhotoMapCount": 571,
+      "productionDeploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
+      "productionCommit": "484179561076a524a9daf6f209744d8f8e2f462b",
+      "productionPhotoMapCount": 571,
+      "productionBrowserVerified": false,
+      "browserError": "Originating browser context required; public web reader unavailable.",
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "records": {
+      "listed:358a24bbf3af56c08945b869": {
+        "id": "listed:358a24bbf3af56c08945b869",
+        "brand": "VT",
+        "name": "[국민모공템] VT 리들샷 100 에센스 50ml",
+        "volume": "50ml",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000183731",
+        "referencePage": "https://vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=769",
+        "observedProductNumber": "769",
+        "referenceImage": "https://vt-cosmetics.com/web/product/big/202612/1b022cd15fc5c41514c92a4bb7c503b4.jpg",
+        "alternativeRetailReference": "https://onnuristore.com/goods/85715123",
+        "alternativeImage": "https://onnuristore.com/_next/image?q=75&url=https%3A%2F%2Fd2cloi4xcv7tx0.cloudfront.net%2Fdist%2F7c28af99c1d14535827a2314e3cd4434.jpg&w=1200",
+        "alternativeOriginalImageUrl": "https://d2cloi4xcv7tx0.cloudfront.net/dist/7c28af99c1d14535827a2314e3cd4434.jpg",
+        "sourceType": "official_and_domestic_retailer_reference_only",
+        "identityEvidence": "Current main retail ID, name, 50ml and Olive Young listing A000000183731 agree with official single-product detail 769. Previously reported source 2506 is a multi-product gift set containing Reedle Shot 100 50ml; its group thumbnail is not assumed to identify the individual product.",
+        "previousReferencePage": "https://vt-cosmetics.com/product/detail.html?cate_no=371&display_group=1&product_no=2506",
+        "visualEvidence": "Both page-linked images were actually rendered by web reader. Matching silver cylindrical pump with white label REEDLE SHOT 100, 95,000 CICA REEDLE, 50 mL and VT. White background; no person or separate advertising overlay. Retailer image similar composition, not inferred to have independent copyright.",
+        "directImageReviewed": true,
+        "visualStatus": "reference_appearance_suitable",
+        "observedRetailCode": "8809695678363",
+        "retailCodeReference": "https://lottemartzetta.com/products/OS8809695678363/details",
+        "rightsPolicyUrl": "https://vt-cosmetics.com/member/agreement.html",
+        "alternativeRightsPolicyUrl": "https://onnuristore.com/auth/agreement",
+        "rightsStatus": "explicit_site_reuse_restrictions_and_image_ownership_unverified",
+        "rightsEvidence": "Prior VT terms review restricts reuse; Onnuristore terms restrict commercial reuse of information owned by the store without consent. Exact image ownership and reuse basis not established. No new automated host authorization; robots not verified.",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "sha256": null,
+        "nextAction": "Reuse these visual references; find an unrestricted source for the exact original 50ml product. Do not re-fetch the same references just for a different URL."
+      }
+    },
+    "notes": [
+      "No candidate or approval flag added; no main write or deployment. Published map and production deployment source map checked separately from actual UI. No change to product ID, formula or recommendation logic."
+    ]
   }
 }
