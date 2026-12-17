@@ -17,7 +17,7 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, ["toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 20).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toMatchObject({ name: product.name, category, volume });
 });
 
 test("preserves the existing Grante cleansing oil search ID", () => {
