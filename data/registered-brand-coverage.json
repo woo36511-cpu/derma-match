@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:14:39.720Z",
+  "updatedAt": "2026-12-17T12:29:05.851Z",
   "baseCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
   "queue": [
     {
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "제이엠솔루션",
+  "nextBrandKey": "조선미녀",
   "counts": {
     "queue": 475,
-    "brandsChecked": 354,
+    "brandsChecked": 355,
     "brandsFullyCovered": 31,
-    "newCandidates": 382,
-    "pendingPublication": 251
+    "newCandidates": 386,
+    "pendingPublication": 255
   },
   "brands": {
     "스콧해미쉬": {
@@ -77829,12 +77829,147 @@
           }
         ]
       }
+    },
+    "제이엠솔루션": {
+      "key": "제이엠솔루션",
+      "brand": "제이엠솔루션",
+      "aliases": [
+        "JMsolution",
+        "JM Solution"
+      ],
+      "checkedAt": "2026-12-17T12:29:05.851Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌저 목록 전체 30개·2페이지 확인을 시도. 1페이지와 상품 상세에서 어성초 모이스처 클렌징 젤 150ml 누락 1건 확인. 2페이지 목록 내용은 자동화 화면에서 완전 포착되지 않아 전수 완료로 처리하지 않음.",
+        "toner": "공식 토너 목록 전체 14개·마지막 1페이지 확인. 스킨 부스트 레티놀 토너 엑스라지 1.0 600ml 누락 1건 확인.",
+        "serum": "공식 에센스/세럼 목록 전체 31개·2페이지 마지막까지 확인. 스킨 부스트 레티놀 0.1% 세럼 1.0 30ml 누락 1건 확인. 세트 구성은 신규 단품으로 중복 집계하지 않음.",
+        "moisturizer": "공식 크림 목록 전체 6개·마지막 1페이지 확인. 액티브 골든 캐비어 슬리핑 크림 프라임 4ml x 30개입은 공식 상세에서 정상 구매 가능한 소매 본품 묶음으로 확인해 누락 1건으로 기록."
+      },
+      "sources": [
+        {
+          "url": "https://jmsolution.com/product/list.html?cate_no=241",
+          "scope": "공식 클렌저",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "partial_last_page_content_not_fully_captured"
+        },
+        {
+          "url": "https://jmsolution.com/product/list.html?cate_no=555",
+          "scope": "공식 토너",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "official_current_last_page_verified"
+        },
+        {
+          "url": "https://jmsolution.com/product/list.html?cate_no=556",
+          "scope": "공식 에센스/세럼",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "official_current_last_page_verified"
+        },
+        {
+          "url": "https://jmsolution.com/product/list.html?cate_no=557",
+          "scope": "공식 크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "official_current_last_page_verified"
+        }
+      ],
+      "unconfirmed": [
+        "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
+        "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
+        "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+      ],
+      "candidates": [
+        {
+          "id": "listed:0070eb362025910945586204",
+          "name": "제이엠솔루션 어성초 모이스처 클렌징 젤",
+          "brand": "제이엠솔루션",
+          "brandAlias": "JMsolution",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "2788",
+          "listingUrl": "https://jmsolution.com/product/detail.html?product_no=2788&cate_no=241&display_group=1",
+          "image": "https://www.jmsolution.com/web/product/big/202408/5c1c7dc9c38f8a03231c995ddbfd593e.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "ledger_verified_pending_search_pr"
+        },
+        {
+          "id": "listed:d16f23544cf455f8a82a8bea",
+          "name": "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
+          "brand": "제이엠솔루션",
+          "brandAlias": "JMsolution",
+          "category": "toner",
+          "volume": "600ml",
+          "sourceProductId": "2711",
+          "listingUrl": "https://jmsolution.com/product/detail.html?product_no=2711&cate_no=555&display_group=1",
+          "image": "https://jmsolution.com/web/product/big/202405/39a7ad8a4570cbe004db82fda0e420f6.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "ledger_verified_pending_search_pr"
+        },
+        {
+          "id": "listed:32cf93cec800efaff563ad17",
+          "name": "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
+          "brand": "제이엠솔루션",
+          "brandAlias": "JMsolution",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "2689",
+          "listingUrl": "https://jmsolution.com/product/detail.html?product_no=2689&cate_no=556&display_group=1",
+          "image": "https://jmsolution.com/web/product/big/202602/0c6acc7c8f0f55c1c1a4562d640b2613.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "ledger_verified_pending_search_pr"
+        },
+        {
+          "id": "listed:0b578b8db456cbce0ec301cc",
+          "name": "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임",
+          "brand": "제이엠솔루션",
+          "brandAlias": "JMsolution",
+          "category": "moisturizer",
+          "volume": "4ml x 30개입",
+          "sourceProductId": "1151",
+          "listingUrl": "https://jmsolution.com/product/detail.html?product_no=1151&cate_no=557&display_group=1",
+          "image": "https://jmsolution.com/web/product/big/20200224/8ee94b48c1b1703bf10d15b86a8d6e1a.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-17",
+          "stockStatus": "available_or_sale_listed",
+          "discontinuedStatus": "not_indicated",
+          "registration": "ledger_verified_pending_search_pr"
+        }
+      ],
+      "publication": {
+        "status": "ledger_verified_pending_search_pr",
+        "productionStatus": "not_merged"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-17T10:50:44.000Z",
+    "checkedAt": "2026-12-17T12:29:05.851Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-17T12:14:39.720Z",
+      "checkedAt": "2026-12-17T12:29:05.851Z",
       "reason": "production_requested_in_current_slot_and_six_hours_not_elapsed",
       "aliasDeploymentId": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
       "aliasCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
@@ -79174,126 +79309,37 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-17T12:14:39.720Z",
+    "checkedAt": "2026-12-17T12:29:05.851Z",
     "checkedBrands": [
-      "제로이드"
+      "제이엠솔루션"
     ],
     "recheckedBrands": [],
-    "newCandidates": 7,
+    "newCandidates": 4,
     "newCandidateProductLines": [
-      "제로이드 핌프로브 포밍 클렌저",
-      "제로이드 핌프로브 모이스처라이저",
-      "제로이드 인텐시브 로션",
-      "제로이드 수딩 로션",
-      "제로이드 더마뉴얼 프로텍트 크림",
-      "제로이드 더마뉴얼 리바이탈라이징 앰플",
-      "제로이드 수딩 젤 크림"
+      "제이엠솔루션 어성초 모이스처 클렌징 젤",
+      "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
+      "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
+      "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
     ],
-    "mainSearchRegistered": [
-      "listed:82ea0a29729332006725",
-      "listed:e282a1c6f5929de6be08",
-      "listed:bcbf63e25ab14e1d458fa21a",
-      "listed:0950e4a13e521512ef3c70ca",
-      "listed:afbf300c4e30af8f611d3c2d",
-      "listed:eb5a41ab0335e13bdaafaac3",
-      "listed:992d7c72c6aaf24e45707031",
-      "listed:894de3b3bb32b8e37fda1174"
-    ],
+    "mainSearchRegistered": [],
     "productionSearchVerified": [],
-    "nextBrandKey": "제이엠솔루션",
+    "nextBrandKey": "조선미녀",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 동적 목록의 실제 최종 페이지와 국내 허용 판매처 전체 범위는 미확정이므로 전수 완료로 처리하지 않음.",
-      "허용 판매처의 인텐시브·수딩 로션 200ml 표기는 공식 현행 상세 160ml와 충돌. 현행 공식 상세·포장 이미지를 우선 채택하고 판매처 표기는 과거 용량 가능성으로 보류.",
-      "동일 처방 여부가 확인되지 않은 더마뉴얼 대용량·세트·리필은 별도 신규 제품으로 집계하지 않음. MD 의료기기와 루트힐은 성인 얼굴용 일반 화장품 신규 등록 범위에서 제외."
+      "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
+      "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
+      "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 354,
+      "brandsChecked": 355,
       "brandsFullyCovered": 31,
-      "newCandidates": 382,
-      "pendingPublication": 251,
-      "percent": 74.5
+      "newCandidates": 386,
+      "pendingPublication": 255,
+      "percent": 74.7
     },
     "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
     "searchPrs": [
-      {
-        "pr": 1106,
-        "head": "e6a4f1c5c96e2b98dc57b070972c2f2aecc0f76b",
-        "status": "merged_main_pending_production",
-        "lookupIds": [
-          "listed:82ea0a29729332006725",
-          "listed:e282a1c6f5929de6be08"
-        ],
-        "mergeCommit": "118bb9db0c383f3037b2af70aa1eedb694907dbf",
-        "currentHeadChecks": [
-          {
-            "id": 50034723919,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50034723958,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50034724004,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50034724058,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ]
-      },
-      {
-        "pr": 1109,
-        "head": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-        "previousHead": "5c242fa9953cc05f290dade5aaeae262f4c2b140",
-        "status": "merged_main_pending_production",
-        "lookupIds": [
-          "listed:bcbf63e25ab14e1d458fa21a",
-          "listed:0950e4a13e521512ef3c70ca",
-          "listed:afbf300c4e30af8f611d3c2d",
-          "listed:eb5a41ab0335e13bdaafaac3",
-          "listed:992d7c72c6aaf24e45707031",
-          "listed:894de3b3bb32b8e37fda1174"
-        ],
-        "currentHeadChecks": [
-          {
-            "id": 50045475031,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50045475039,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50045474969,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50045474956,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
-      },
       {
         "pr": 1113,
         "head": "b49328540bedd4c5386852dcb05928d7d4052733",
@@ -79338,75 +79384,9 @@
             "status": "completed",
             "conclusion": "success"
           }
-        ],
-        "previousHead": "3203d7472949e04b5dd04447b7d6169d0d491003"
+        ]
       }
-    ],
-    "publication": {
-      "checkedAt": "2026-12-17T12:14:39.720Z",
-      "reason": "production_requested_in_current_slot_and_six_hours_not_elapsed",
-      "aliasDeploymentId": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
-      "aliasCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-      "readyState": "READY",
-      "slotStartedAt": "2026-12-17T07:15:00.000Z",
-      "slotEndsAt": "2026-12-17T13:15:00.000Z",
-      "latestMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
-      "lastRequestAt": "2026-12-17T08:47:00.132Z",
-      "nextProductionEligibleAt": "2026-12-17T14:47:00.132Z",
-      "pendingPaths": [
-        "data/reviewed-retailer-formula-disclosures.json",
-        "scripts/qualification/evaluate.test.mjs",
-        "scripts/qualification/evidence-batches/graymelin-420-500ml-20261216-0950.json",
-        "scripts/qualification/evidence-batches/ofbase-194-20261216-1050.json",
-        "scripts/qualification/evidence-batches/ofbase-pdrn189-190-191-20261216-0850.json",
-        "scripts/qualification/evidence-batches/wonderbath-513-20261216-1654.json",
-        "src/data/catalogQualificationEvidence.json",
-        "src/data/cleanserOfficialFormats.json",
-        "src/data/listedFormulaSources.json",
-        "src/data/officialProductPhotos.json",
-        "src/data/productPhotoSources.json",
-        "src/data/retailRoutineLookup.json",
-        "src/data/verifiedRoutineFormulas.json",
-        "src/utils/cleanserTaxonomyAprilskin1304SearchIndex.test.js",
-        "src/utils/cleanserTaxonomyEssenherb549SearchIndex.test.js",
-        "src/utils/genabelleDomesticLookup.test.js",
-        "src/utils/germaineDomesticLookup.test.js",
-        "src/utils/infodplusSerumDomesticLookup.test.js",
-        "src/utils/intermissionInfodplusDomesticLookup.test.js",
-        "src/utils/isaknoxDomesticLookup.test.js",
-        "src/utils/isntreeDomesticLookup.test.js",
-        "src/utils/isntreeIntermissionDomesticFormula.test.js",
-        "src/utils/itsskinDomesticLookup.test.js",
-        "src/utils/jungsaemmoolDomesticLookup.test.js"
-      ],
-      "latestMainWorkflowRuns": [
-        {
-          "id": 50049978977,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        }
-      ],
-      "requestCreated": false,
-      "productionSearchVerifiedThisRun": 0,
-      "newestVerifiedCandidate": "118bb9db0c383f3037b2af70aa1eedb694907dbf",
-      "newestVerifiedCandidateWorkflowRuns": [
-        {
-          "id": 50045372425,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ]
-    },
-    "adaptiveRecommendationRelease": {
-      "pr959": "merged",
-      "pr960": "merged",
-      "pr962": "open",
-      "pr986": "open",
-      "approvedFollowUpMigrationApplied": false,
-      "checkedAt": "2026-12-17T10:50:44.000Z"
-    }
+    ]
   },
   "formulaReviewHandoffs": [
     {
@@ -80560,6 +80540,46 @@
       "searchPr": 1109,
       "searchPrHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
       "status": "search_merged_pending_formula_review"
+    },
+    {
+      "id": "listed:0070eb362025910945586204",
+      "brand": "제이엠솔루션",
+      "sourceProductId": "2788",
+      "volume": "150ml",
+      "sourceUrl": "https://jmsolution.com/product/detail.html?product_no=2788&cate_no=241&display_group=1",
+      "observedAt": "2026-12-17T12:29:05.851Z",
+      "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "status": "search_candidate_pending_registration_and_formula_review"
+    },
+    {
+      "id": "listed:d16f23544cf455f8a82a8bea",
+      "brand": "제이엠솔루션",
+      "sourceProductId": "2711",
+      "volume": "600ml",
+      "sourceUrl": "https://jmsolution.com/product/detail.html?product_no=2711&cate_no=555&display_group=1",
+      "observedAt": "2026-12-17T12:29:05.851Z",
+      "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "status": "search_candidate_pending_registration_and_formula_review"
+    },
+    {
+      "id": "listed:32cf93cec800efaff563ad17",
+      "brand": "제이엠솔루션",
+      "sourceProductId": "2689",
+      "volume": "30ml",
+      "sourceUrl": "https://jmsolution.com/product/detail.html?product_no=2689&cate_no=556&display_group=1",
+      "observedAt": "2026-12-17T12:29:05.851Z",
+      "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "status": "search_candidate_pending_registration_and_formula_review"
+    },
+    {
+      "id": "listed:0b578b8db456cbce0ec301cc",
+      "brand": "제이엠솔루션",
+      "sourceProductId": "1151",
+      "volume": "4ml x 30개입",
+      "sourceUrl": "https://jmsolution.com/product/detail.html?product_no=1151&cate_no=557&display_group=1",
+      "observedAt": "2026-12-17T12:29:05.851Z",
+      "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "status": "search_candidate_pending_registration_and_formula_review"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -81009,6 +81029,7 @@
     "일리윤",
     "일소",
     "잇츠스킨",
-    "잇퍼"
+    "잇퍼",
+    "제이엠솔루션"
   ]
 }
