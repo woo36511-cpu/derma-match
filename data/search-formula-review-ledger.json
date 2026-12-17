@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:43:30.000Z",
-  "catalogCommit": "2ba6e0da1b2b505e81a845d38f333d93368a4f23",
+  "updatedAt": "2026-12-17T07:05:30.000Z",
+  "catalogCommit": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
   "previousVerifiedFormulaRecords": 502,
   "lastCheckedLookupId": "listed:fe34e922b97fe18e61652e20",
   "nextLookupIds": [
@@ -43105,7 +43105,7 @@
   "catalogCountCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
   "lastBatch": {
     "checkedAt": "2026-12-17T06:43:30.000Z",
-    "catalogCommit": "2ba6e0da1b2b505e81a845d38f333d93368a4f23",
+    "catalogCommit": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
     "lookupIds": [
       "listed:62b8c00011aa762a57d5483e",
       "listed:f77fdbe5f2196236c9e44332",
@@ -43133,7 +43133,7 @@
       "listed:ec8b7dcd48c6f522263a33f1",
       "listed:6c085552e831c174e28b5a10"
     ],
-    "mergeStatus": "pr_1100_stale_null_expectations_repaired_and_two_infodplus_formulas_added_ci_pending_pr_1094_replay_cancelled",
+    "mergeStatus": "pr_1100_latest_main_integrated_six_checks_success_product_regression_and_read_only_replay_in_progress",
     "validation": [
       {
         "pr": 1094,
@@ -43148,7 +43148,7 @@
       },
       {
         "pr": 1100,
-        "head": "9eb85e0441f52627c5d1632ea59c59ce870d3ba5",
+        "head": "621a6177e940f09a4c91d13b88fb2db177ebb072",
         "lookupIds": [
           "listed:6a38d2c607b074020954afba",
           "listed:ef9fde475e56b0d6bca0697d",
@@ -43156,10 +43156,32 @@
           "listed:f77fdbe5f2196236c9e44332",
           "listed:fe34e922b97fe18e61652e20"
         ],
-        "status": "new_ci_pending_after_repair",
+        "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
         "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
-        "previousReadOnlyReplayRunId": 49987386923,
-        "previousProductAndAppRegressionRunId": 49987386921
+        "previousReadOnlyReplayRunId": 49994875659,
+        "previousProductAndAppRegressionRunId": 49994875666,
+        "integratedMain": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
+        "workflowRunIds": [
+          49995668602,
+          49995668653,
+          49995668569,
+          49995668541,
+          49995668599,
+          49995668572,
+          49995668828,
+          49995668555
+        ],
+        "completedSuccessRunIds": [
+          49995668602,
+          49995668653,
+          49995668569,
+          49995668541,
+          49995668572,
+          49995668828
+        ],
+        "readOnlyReplayRunId": 49995668555,
+        "productAndAppRegressionRunId": 49995668599,
+        "previousHead": "b998e5e424ae20b660363a0b4b76e80780e429b5"
       }
     ],
     "previousBatch": {
@@ -54431,7 +54453,7 @@
     },
     {
       "pr": 1100,
-      "head": "9eb85e0441f52627c5d1632ea59c59ce870d3ba5",
+      "head": "621a6177e940f09a4c91d13b88fb2db177ebb072",
       "lookupIds": [
         "listed:6a38d2c607b074020954afba",
         "listed:ef9fde475e56b0d6bca0697d",
@@ -54453,24 +54475,33 @@
         "listed:f77fdbe5f2196236c9e44332",
         "listed:fe34e922b97fe18e61652e20"
       ],
-      "status": "stale_null_expectations_repaired_two_infodplus_formulas_added_new_ci_pending",
-      "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
+      "status": "latest_main_integrated_six_checks_success_product_regression_and_read_only_replay_in_progress",
+      "integratedMain": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
       "workflowRunIds": [
-        49987386947,
-        49987386938,
-        49987386932,
-        49987386969,
-        49987386923,
-        49987386921,
-        49987386939,
-        49987386919
+        49995668602,
+        49995668653,
+        49995668569,
+        49995668541,
+        49995668599,
+        49995668572,
+        49995668828,
+        49995668555
       ],
-      "readOnlyReplayRunId": 49987386923,
-      "productAndAppRegressionRunId": 49987386921,
+      "readOnlyReplayRunId": 49995668555,
+      "productAndAppRegressionRunId": 49995668599,
       "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
-      "previousReadOnlyReplayRunId": 49987386923,
-      "previousProductAndAppRegressionRunId": 49987386921,
-      "failureCause": "검색 전용 회귀 테스트 2개가 새로 활성화된 3개 전성분을 여전히 null로 기대함. 추천 비활성 기대는 유지하고 전성분 기대를 분리."
+      "previousReadOnlyReplayRunId": 49994875659,
+      "previousProductAndAppRegressionRunId": 49994875666,
+      "failureCause": "이전 missing_listing 실패는 listedFormulaSources 누락으로 확인되어 ID·공식 국내 출처를 연결했고 게시 재현의 원장 조정·게시 단계가 성공했다.",
+      "completedSuccessRunIds": [
+        49995668602,
+        49995668653,
+        49995668569,
+        49995668541,
+        49995668572,
+        49995668828
+      ],
+      "previousHead": "b998e5e424ae20b660363a0b4b76e80780e429b5"
     }
   ],
   "nextBatchResearch": {
