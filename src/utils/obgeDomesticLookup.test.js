@@ -29,7 +29,14 @@ test.each([
   expect(searchRoutineProducts(item.name, 12, false, ["sunscreen"]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
   expect(getRankedProductCandidates("cream", 5).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, item)).toBeNull();
+});
+
+test.each([
+  "listed:d8b96fd443a2fc8c2973e110",
+  "listed:e2a474723c5c255c4bd4fed0",
+  "listed:4d8abf07bd8cd51ee38bbc18",
+])("keeps the OBgE formula %s unavailable without a readable official full declaration", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
 
 test("keeps the cleansing sheet searchable without inventing an unverified volume", () => {
