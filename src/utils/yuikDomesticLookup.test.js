@@ -25,7 +25,7 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 20).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  if (id === "listed:d21eb8d8b6b46cc9deaffa0c") {\n    expect(readOfficialFormula(null, product)).toMatchObject({ name: product.name, volume, sourceUrl: product.listingUrl });\n  } else {\n    expect(readOfficialFormula(null, product)).toBeNull();\n  }
 });
 
 test("preserves existing YUIK cleanser, toner, serum, and moisturizer listings", () => {
