@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:46:51.425Z",
+  "updatedAt": "2026-12-17T09:47:15.820Z",
   "baseCommit": "211b7ff1c9be1e7c9dda13ada528e047ef3cb5f6",
   "queue": [
     {
@@ -2383,7 +2383,7 @@
   "nextBrandKey": "제나벨",
   "counts": {
     "queue": 475,
-    "brandsChecked": 353,
+    "brandsChecked": 352,
     "brandsFullyCovered": 31,
     "newCandidates": 369,
     "pendingPublication": 244
@@ -77234,11 +77234,11 @@
         },
         {
           "url": "https://www.jsmbeauty.com/shop/shopbrand.html?mcode=001&page=1&type=X&xcode=015",
-          "lastPage": null,
+          "lastPage": 1,
           "pagesChecked": [
             1
           ],
-          "status": "official_begins_skincare_first_page_and_navigation_observed"
+          "status": "official_begins_skincare_last_page_confirmed_for_this_category"
         }
       ],
       "unconfirmed": [
@@ -78626,11 +78626,11 @@
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 353,
+      "brandsChecked": 352,
       "brandsFullyCovered": 31,
       "newCandidates": 369,
       "pendingPublication": 244,
-      "percent": 74.3
+      "percent": 74.1
     },
     "latestObservedMain": "211b7ff1c9be1e7c9dda13ada528e047ef3cb5f6",
     "searchPrs": [
@@ -78661,7 +78661,33 @@
           "listed:24f3a3d894c389f9bb8ef241",
           "listed:662e41ad59157a36e1a5fb93"
         ],
-        "previousHead": "d06c7177d6c546654cfd014ae377f4ed5cec41d0"
+        "previousHead": "d06c7177d6c546654cfd014ae377f4ed5cec41d0",
+        "currentHeadChecks": [
+          {
+            "id": 50023622531,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50023622692,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50023622393,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50023622481,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       },
       {
         "pr": 1106,
@@ -78670,6 +78696,32 @@
         "lookupIds": [
           "listed:82ea0a29729332006725",
           "listed:e282a1c6f5929de6be08"
+        ],
+        "currentHeadChecks": [
+          {
+            "id": 50023958051,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50023957967,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50023957839,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50023957890,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
         ]
       }
     ],
