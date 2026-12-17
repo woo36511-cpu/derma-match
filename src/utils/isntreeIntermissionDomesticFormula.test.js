@@ -22,7 +22,8 @@ test.each([
 ])("connects the exact current Korean formula for %s", (id, brand, category, volume, sourceProductId, count, hash) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, brand, category, volume, sourceProductId, listingOnly: true, formulaVerified: false });
-  const listingUrl = new URL(product.listingUrl);\n  expect(listingUrl.searchParams.get("product_no") === sourceProductId || listingUrl.pathname.includes(`/${sourceProductId}/`)).toBe(true);
+  const listingUrl = new URL(product.listingUrl);
+  expect(listingUrl.searchParams.get("product_no") === sourceProductId || listingUrl.pathname.includes(`/${sourceProductId}/`)).toBe(true);
   expect(exactRoutineLookupProducts(product.name, category)).toContain(product);
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(product.name, 20, false, ["sunscreen"]).matches).not.toContain(product);

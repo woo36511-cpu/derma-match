@@ -1,4 +1,5 @@
-import verifiedFormulas from "../data/verifiedRoutineFormulas.json";\nimport { readOfficialFormula } from "../services/officialCosmetics";
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
+import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
