@@ -23722,5 +23722,117 @@
       "PR465 initial 16 pilot records preserved. Three new direct image review approvals; seven images directly viewed. No separate binary hash verification asserted. Technical approval only, actual publication unverified.",
       "Existing zero automated attempts and 3491 source gaps persist; no change to main, product IDs, recommendations, deployment or schedules."
     ]
+  },
+  "photoReferenceResearch20261217_16": {
+    "checkedAt": "2026-12-17 KST",
+    "mainObserved": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+    "collection": {
+      "runId": 49991933027,
+      "collect": "success",
+      "persist": "success",
+      "checkpointBlob": "c2c6e2679ba8150f5b9b313c959cfc6174f73e42",
+      "effectiveRows": 8801,
+      "missingImageReference": 3979,
+      "missingWithoutRegisteredSource": 3491,
+      "attempted": 0,
+      "reviewRequired": 389,
+      "technicalHolds": 149,
+      "auditOnlyHolds": 3182,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "readyCount": 6,
+      "approvalCount": 124,
+      "pythonTests": 98,
+      "appTests": 24,
+      "chromiumSmokeTest": "success"
+    },
+    "publication": {
+      "mainPhotoMapCount": 571,
+      "productionBrowserVerified": false,
+      "activeSixHourRun": 49999458683,
+      "pr529Merged": true,
+      "pr890Merged": true
+    },
+    "records": {
+      "listed:c7c2dd1c51eecdca29653f23": {
+        "identity": {
+          "id": "listed:c7c2dd1c51eecdca29653f23",
+          "brand": "rdrd",
+          "name": "rdrd 핑크 애플 락토 장벽 팝핑 토너 95g",
+          "volume": "95g",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248981",
+          "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=34"
+        },
+        "image": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/small/20260818/383e0979f04e892a6fd156eb19b49ef1.jpg",
+        "sha256": null,
+        "sourceName": "rdrd 공식몰 Cafe24 상품 34",
+        "sourcePage": "https://rdrdofficial.cafe24.com/product/detail.html?product_no=34",
+        "sourceType": "official_brand",
+        "status": "visual_verified",
+        "directImageReviewed": true,
+        "variantVerified": true,
+        "singleProductVerified": true,
+        "advertisingTextFreeVerified": true,
+        "visualEvidence": "2026-12-17 web reader rendered the gallery image: single pink pump bottle with readable PINK APPLE LACTO BARRIER POPPING TONER label, apple prop and foam, no person or added advertising text. Official page product number 34, 95g, and operator iFamilySC match registered official URL and Korean retailer. Two model photos and one multi-product photo excluded.",
+        "volumeEvidence": "Official product 34 states 95g, Korean retailer A000000248981 and actual searchable export in run 49991933027 agree; selected label volume not independently legible.",
+        "reviewedAt": "2026-12-17",
+        "rightsStatus": "unverified",
+        "rightsConfirmed": false,
+        "sourceTermsEvidence": "https://rdrd.co.kr/member/agreement.html retrieved 2026-12-17; prior reviewed same brand terms, no reuse permission inferred; footer reserves rights.",
+        "collectionAccessStatus": "Public gallery link directly opened manually, automated access/robots not verified; no bypass.",
+        "productionBrowserVerified": false,
+        "alternateReferenceImages": [
+          {
+            "url": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/c2ee83a200e00cbe743c1c02d2898510.jpg",
+            "finding": "Model face/hand; excluded."
+          },
+          {
+            "url": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/0b6a929c74e7f89e4cd126625fef763a.jpg",
+            "finding": "Model face/hand; excluded."
+          },
+          {
+            "url": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260128/01ff926c3af888d104287042472e2015.jpg",
+            "finding": "Four distinct products; excluded."
+          }
+        ],
+        "publicationAllowed": false,
+        "nextAction": "Evaluate via existing review-only dry-run and six-hour gate; actual production search/recommendation display not verified."
+      },
+      "listed:5d6efdd8d595de57d0d116ed": {
+        "identity": {
+          "id": "listed:5d6efdd8d595de57d0d116ed",
+          "brand": "rdrd",
+          "name": "rdrd 레드 애플 락토 진정 팝핑 토너 95g",
+          "volume": "95g",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248974",
+          "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=36"
+        },
+        "status": "visual_hold",
+        "sourceType": "official_brand",
+        "sourcePage": "https://rdrd.co.kr/product/rdrd-%EB%A0%88%EB%93%9C-%EC%95%A0%ED%94%8C-%EB%9D%BD%ED%86%A0-%EC%A7%84%EC%A0%95-%ED%8C%9D%ED%95%91-%ED%86%A0%EB%84%88/36/",
+        "checkedAt": "2026-12-17",
+        "alternateReferenceImages": [
+          {
+            "url": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/small/20260818/c27609bc31c6a19ced5ff12dddad3d38.jpg",
+            "finding": "Readable 95g label; added award and number-one promotional copy, excluded."
+          },
+          {
+            "url": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260128/4989dccad78113a09d0dc822d4a98923.jpg",
+            "finding": "Distinct serum included, excluded."
+          },
+          {
+            "url": "https://ecimg.cafe24img.com/pg2261b70612927060/rdrdofficial/web/product/extra/small/20260220/90090d8022469207967abbb88e70874c.jpg",
+            "finding": "Cropped pump/foam image, product label incomplete, excluded."
+          }
+        ],
+        "retailerImageAccess": "Two Olive Young page-linked image URLs 02ko and 06ko unavailable in web reader; no bypass.",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find a clearly identifiable non-promotional product image via a permitted source; do not repeatedly request unavailable URLs."
+      }
+    },
+    "notes": [
+      "Seven official images directly viewed; one new technical approval, six visual exclusions; two retailer images not accessible. Existing main untouched. No separate hash or production browser verification asserted.",
+      "No automated attempts, existing source gaps persist; no separate deployment or schedule changes."
+    ]
   }
 }
