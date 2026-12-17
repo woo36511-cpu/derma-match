@@ -67,3 +67,13 @@ test.each(products)("keeps ZEROID product %s searchable and outside recommendati
   expect(readOfficialFormula(null, product)).toBeNull();
   expect(getRankedProductCandidates(category, 20).map((row) => row.id)).not.toContain(id);
 });
+
+
+test("keeps the existing ZEROID Intensive Cream MD ID while excluding it from cosmetic search", () => {
+  const id = "listed:6e9fc6646c98673cce4f42b2";
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, category: "moisturizer", listingOnly: true });
+  expect(searchRoutineProducts("제로이드 인텐시브 크림MD", 20, false, ["moisturizer"]).matches).not.toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(getRankedProductCandidates("moisturizer", 20).map((row) => row.id)).not.toContain(id);
+});
