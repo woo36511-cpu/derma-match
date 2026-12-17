@@ -25,5 +25,23 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 20).map(candidate => candidate.id)).not.toContain(id);
+});
+
+test("keeps the Intermission cleanser formula unverified when the full declaration is not public", () => {
+  const product = getRoutineLookupProduct("listed:62b8c00011aa762a57d5483e");
+
   expect(readOfficialFormula(null, product)).toBeNull();
+});
+
+test.each([
+  ["listed:f0d3413c481921eaa41c1460", "병풀잎추출물", "다이소듐이디티에이", 37],
+  ["listed:f77fdbe5f2196236c9e44332", "정제수", "토코페롤", 46],
+  ["listed:fe34e922b97fe18e61652e20", "버지니아풍년화잎수", "덱스트린", 35],
+])("reads the verified current domestic formula for %s without granting recommendation eligibility", (id, firstIngredient, lastIngredient, ingredientCount) => {
+  const formula = readOfficialFormula(null, getRoutineLookupProduct(id));
+
+  expect(formula).toBeTruthy();
+  expect(formula.ingredients).toHaveLength(ingredientCount);
+  expect(formula.ingredients[0]).toBe(firstIngredient);
+  expect(formula.ingredients.at(-1)).toBe(lastIngredient);
 });
