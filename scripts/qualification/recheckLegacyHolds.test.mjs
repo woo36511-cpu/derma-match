@@ -39,3 +39,26 @@ test('actual 1391 evidence batch is append-only and replays the native integrato
  assert.deepEqual(merged.evidence,published);
  assert.deepEqual(merged.addedFacts.map(x=>x.field).sort(),Object.keys(batch[id].facts).sort());
 });
+
+test('independently qualified reviewed different size routes to variant review, never a duplicate approval',()=>{
+ const otherId='lookup:fixture:other-size',otherUrl='https://example.test/2';
+ const otherFormula={...formula,volume:'500ml',sourceUrl:otherUrl};
+ const otherListing={...listing,id:otherId,volume:otherFormula.volume,officialUrl:otherUrl};
+ const otherEvidence={...evidence,lookupId:otherId,formulaHash:fingerprint(otherFormula),facts:Object.fromEntries(Object.entries(evidence.facts).map(([k,v])=>[k,{...v,sourceUrl:otherUrl}]))};
+ const other={...old,id:43,lookupId:otherId,volume:otherFormula.volume,link:otherUrl,catalogAudit:{status:'reviewed',formulaStatus:'domestic_official'}};
+ const input={...args,listings:{products:[listing,otherListing]},formulas:{[id]:formula,[otherId]:otherFormula},approvals:[old,other],evidenceById:{[id]:evidence,[otherId]:otherEvidence}};
+ const before=JSON.stringify(input),r=recheckLegacyHolds(input);
+ assert.equal(r.results[0].status,'ready_for_variant_link_review');
+ assert.equal(r.proposed.length,0);assert.equal(r.variantReview.length,1);
+ assert.equal(r.variantReview[0].existingId,42);assert.equal(r.variantReview[0].representativeId,43);
+ assert.equal(r.variantReview[0].sameFormulationConfirmed,false);
+ assert.equal(r.productionEffect,'none');assert.equal(JSON.stringify(input),before);
+ for(const row of [{...otherEvidence,observations:{confirmedAdverseReaction:true}},{...otherEvidence,formulaHash:'stale'},{...otherEvidence,observations:{unresolvedVersionConflict:true}}]){
+  const blocked=recheckLegacyHolds({...input,evidenceById:{...input.evidenceById,[otherId]:row}});
+  assert.equal(blocked.results[0].status,'hard_hold');assert.equal(blocked.variantReview.length,0);
+ }
+ const sameSize={...otherFormula,volume:formula.volume};
+ const duplicate=recheckLegacyHolds({...input,formulas:{[id]:formula,[otherId]:sameSize}});
+ assert.equal(duplicate.results[0].status,'hard_hold');assert.equal(duplicate.variantReview.length,0);
+ assert.equal(recheckLegacyHolds({...input,eligibleCheck:()=>false}).variantReview.length,0);
+});
