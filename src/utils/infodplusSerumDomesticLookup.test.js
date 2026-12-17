@@ -1,4 +1,4 @@
-import { readOfficialFormula } from "../services/officialCosmetics";
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";\nimport { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
@@ -14,5 +14,5 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, ["toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates("serum", 20).map(candidate => candidate.id)).not.toContain(id);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toBe(verifiedFormulas[id]);
 });
