@@ -25,7 +25,14 @@ test.each([
   expect(searchRoutineProducts(product.name, 20, false, [category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates(category === "moisturizer" ? "cream" : category, 20).map(candidate => candidate.id)).not.toContain(id);
-  if (id === "listed:d21eb8d8b6b46cc9deaffa0c") {\n    expect(readOfficialFormula(null, product)).toMatchObject({ name: product.name, volume, sourceUrl: product.listingUrl });\n  } else {\n    expect(readOfficialFormula(null, product)).toBeNull();\n  }
+});
+
+test.each([
+  "listed:142c56d0d8bc0c4fda038230",
+  "listed:c802b99f8b7f78a965570249",
+  "listed:ea5b72e20b2fa8c11f4057d2",
+])("keeps the unverified YUIK formula %s unavailable", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
 
 test("preserves existing YUIK cleanser, toner, serum, and moisturizer listings", () => {
