@@ -4,6 +4,67 @@ import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 import { safetyReason } from "./formula-review-safety.mjs";
 
+test("reads IOPE SKU 52 only for the matching official 150ml product and single declaration", () => {
+  const product = {
+    id: "listed:9cb2446bfe2bd8c746918b6e", brand: "아이오페", name: "아이오페 바이오컨디셔닝 오일인젤",
+    category: "cleanser", sourceProductId: "52", volume: "150ml",
+    officialUrl: "https://www.iope.com/product/oil-in-gel/52/category/25/display/1/",
+  };
+  const ingredients = ["정제수", "글리세린", "판테놀", "알란토인", "1,2-헥산다이올"];
+  const panel = value => `<div class="ec-base-fold ingredient"><div class="info"><p>${value}</p></div></div>`;
+  const html = `<meta property="og:url" content="https://iope.com/product/oil-in-gel/52/">
+    <table><tr><th>상품명</th><td>바이오컨디셔닝 오일인젤</td></tr><tr><th>용량</th><td>150mL</td></tr>
+    <tr rel="자체상품코드"><th>자체상품코드</th><td>111132298</td></tr></table>${panel(ingredients.join(", "))}`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+  for (const altered of [html.replace("/52/", "/53/"), html.replace("150mL", "100mL"), html.replace("111132298", "111132299")]) {
+    assert.equal(analyzeOfficialFormula(altered, product).ingredients, undefined);
+  }
+  const conflicting = analyzeOfficialFormula(html + panel(ingredients.join(", ").replace("알란토인", "스쿠알란")), product);
+  assert.equal(conflicting.failureReason, "ingredient_declarations_conflicting");
+});
+
+test("reads the next reviewed IOPE 150ml listings only for their exact SKU, type and catalog code", () => {
+  const products = [
+    { id: "listed:c69f8d66a14df62e62b2188f", name: "아이오페 하이드로 리프트 소프너", category: "toner",
+      sourceProductId: "46", code: "111132181" },
+    { id: "listed:ffff767d128ba05b9b8c45c3", name: "아이오페 슈퍼바이탈 소프너", category: "toner",
+      sourceProductId: "20", code: "111132245" },
+    { id: "listed:c0a87efbace0831b3efe5b35", name: "아이오페 슈퍼바이탈 에멀젼", category: "moisturizer",
+      sourceProductId: "19", code: "111132248" },
+  ];
+  const ingredients = ["정제수", "글리세린", "나이아신아마이드", "1,2-헥산다이올", "아데노신"];
+  for (const row of products) {
+    const product = { ...row, brand: "아이오페", volume: "150ml",
+      officialUrl: `https://www.iope.com/product/reviewed/${row.sourceProductId}/category/25/display/1/` };
+    const html = `<meta property="og:url" content="https://iope.com/product/reviewed/${row.sourceProductId}/">
+      <table><tr><th>상품명</th><td>${row.name.replace("아이오페 ", "")}</td></tr>
+      <tr><th>용량</th><td>150ml</td></tr><tr rel="자체상품코드"><th>자체상품코드</th><td>${row.code}</td></tr></table>
+      <div class="ec-base-fold ingredient"><div class="info"><p>${ingredients.join(", ")}</p></div></div>`;
+    assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+    assert.equal(analyzeOfficialFormula(html.replace(`/${row.sourceProductId}/`, "/999/"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace(row.code, `${row.code}9`), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html, { ...product, category: "serum" }).ingredients, undefined);
+  }
+});
+
+test("reads iRecipe SKU 160 statutory 50g component and rejects conflicting or mismatched disclosures", () => {
+  const product = { id: "listed:05b42660e50eea108a2b61c7", brand: "아이레시피", category: "moisturizer",
+    name: "아이레시피 아쿠아 피토플렉스 세라 크림", volume: "50g", sourceProductId: "160",
+    officialUrl: "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160" };
+  const row = (label, value) => `<ul><li class="prd_dt_info_title">${label}</li><li>${value}</li></ul>`;
+  const ingredients = ["정제수", "글리세린", "1,2-헥산다이올", "판테놀", "알란토인"];
+  const formula = ingredients.join(", ");
+  const html = `<meta property="og:url" content="https://irecipe.com/product/cream/160/">
+    <table><tr><th>상품명</th><td>아쿠아 피토플렉스 세라 크림 50g+10g</td></tr></table>
+    <div class="prd_dt_info"><details><summary>전성분+</summary><ul><li>${formula}</li></ul></details>
+    <details><summary>상품 정보 고시+</summary>${row("제품명", "아쿠아 피토플렉스 세라 크림")}
+    ${row("제조국", "대한민국")}${row("용량 또는 중량", "50g")}${row("전성분", formula)}</details></div>`;
+  assert.deepEqual(analyzeOfficialFormula(html, product).ingredients, ingredients);
+  assert.equal(analyzeOfficialFormula(html.replace("/160/", "/161/"), product).ingredients, undefined);
+  assert.equal(analyzeOfficialFormula(html.replace(">50g</li>", ">10g</li>"), product).ingredients, undefined);
+  assert.equal(analyzeOfficialFormula(html.replace("판테놀", "스쿠알란"), product).failureReason, "ingredient_declarations_conflicting");
+});
+
 test("reads Arencia's Korean div disclosure only for the exact product and offer size", () => {
   const product = {
     id: "listed:879293810ccbb3dae7089bd4", brand: "아렌시아",
@@ -323,4 +384,34 @@ test("priority recheck lane respects host caps and skips already attempted guard
   assert.equal(batch[0].product.id,"old1");
   assert.equal(batch.some(row=>row.product.id==="old0"),false);
   assert.equal(batch.some(row=>row.product.id==="fresh0"),true);
+});
+
+
+test("Numbuzin 49 canonicalizes only the exact ordered Korean declaration", () => {
+  const ingredients = ["정제수","다이프로필렌글라이콜","글리세린","나이아신아마이드","1,2-헥산다이올","부틸렌글라이콜","폴리글리세린-3","비타민나무수","아크릴레이트/C10-30알킬아크릴레이트크로스폴리머","트로메타민","에리스리톨","펜틸렌글라이콜","3-O-에틸아스코빅애씨드","에틸헥실글리세린","폴리글리세릴-4카프레이트","아데노신","글루타티온","하이드로제네이티드레시틴","다이소듐이디티에이","마데카소사이드","황련뿌리추출물","데실글루코사이드","카프릴릴글라이콜","세라마이드엔피","아스코빅애씨드","비사보롤","판테놀","토코페롤","알부틴","아세틸헥사펩타이드-8","헥사펩타이드-9","노나펩타이드-1","팔미토일펜타펩타이드-4","팔미토일트라이펩타이드-1","팔미토일테트라펩타이드-7"];
+  const product = {
+    id: "lookup:numbuzin:49", brand: "넘버즈인", brandAlias: "numbuzin",
+    name: "넘버즈인 5번 글루타치온c 비타수액 에센셜 토너", category: "toner", volume: "200ml",
+    officialUrl: "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/",
+  };
+  const spaced = ingredients.map(value => value.replace(/(?<=\p{Script=Hangul})(?=\p{Script=Hangul})/u, " ")).join(",");
+  const html = `<table><tr><th>제품명</th><td>5번 글루타치온C 비타수액 에센셜 토너 200ml</td></tr><tr><th>내용물의 용량 또는 중량</th><td>200ml</td></tr><tr><th>화장품법에 따라 기재해야 하는 모든 성분</th><td>${spaced}</td></tr></table>`;
+  const result = analyzeOfficialFormula(html, product);
+  assert.equal(result.status, "formula_analysis_ready_for_review");
+  assert.deepEqual(result.ingredients, ingredients);
+  const changed = analyzeOfficialFormula(html.replace(spaced.split(",").at(-1), "팔미토일테트라펩타이드-8"), product);
+  assert.equal(changed.status, "full_formula_or_identity_unconfirmed");
+  assert.equal(changed.ingredients, undefined);
+});
+
+test("a single retail package count does not break exact formula identity", () => {
+  const product = {
+    id: "listed:0f1cfd6ebed9a5b4de9562a8", brand: "네오젠",
+    name: "네오젠 리얼 비타민C 세럼, 32g, 1개", category: "serum", volume: "32g",
+    officialUrl: "https://neogenlab.co.kr/product/real-vitamin-c-serum/527/",
+  };
+  const html = `<table><tr><th>제품명</th><td>리얼 비타민C 세럼 30ml</td></tr><tr><th>용량</th><td>32g</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 소듐아스코빌포스페이트, 나이아신아마이드, 판테놀</td></tr></table>`;
+  assert.equal(analyzeOfficialFormula(html, product).status, "formula_analysis_ready_for_review");
+  assert.equal(analyzeOfficialFormula(html, { ...product, name: "네오젠 다른 세럼, 32g, 1개" }).status,
+    "full_formula_or_identity_unconfirmed");
 });

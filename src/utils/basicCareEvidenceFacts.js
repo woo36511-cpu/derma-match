@@ -5,9 +5,10 @@ const current=(x,now)=>{const t=Date.parse(typeof x==="string"&&/^\d{4}-\d{2}-\d
 const nonempty=x=>typeof x==="string"&&x.trim().length>0;
 const https=x=>{try{const u=new URL(x);return u.protocol==="https:"&&!u.username&&!u.password;}catch{return false;}};
 const sourceTypes=new Set(["manufacturer_domestic_guide","responsible_seller_store","authorized_retailer_disclosure","verified_domestic_packaging"]);
-const allowed=new Set(["facialUse","useDirections","role","texture"]);
+const holisticFields=new Set(["skinTarget","routineFormat","precautions"]);
+const allowed=new Set(["facialUse","useDirections","role","texture",...holisticFields]);
 const required=["facialUse","useDirections","role"];
-const validValue=(k,v,f)=>k==="facialUse"?v==="face":k==="role"?v===(f.category==="cleanser"?"cleansing":"hydration"):k==="texture"?["light","medium","rich"].includes(v):k==="useDirections"&&nonempty(v);
+const validValue=(k,v,f,quote)=>holisticFields.has(k)?tiers.publicDescriptiveValue(k,v,quote):k==="facialUse"?v==="face":k==="role"?v===(f.category==="cleanser"?"cleansing":"hydration"):k==="texture"?["light","medium","rich"].includes(v):k==="useDirections"&&nonempty(v);
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const linked=(row,id,f,hash)=>!!row&&row.lookupId===id&&row.formulaHash===hash&&row.canonicalUrl===f.sourceUrl&&row.name===f.name&&row.volume===f.volume&&row.category===f.category&&row.market==="KR";
 function gradeAlternate({id,formula,hash,row,now}){
@@ -23,7 +24,7 @@ function validateAlternateRecord({id,formula,hash,row,now=Date.now()}){
  if(!Array.isArray(row.observedIngredients)||!row.observedIngredients.length||!same(row.observedIngredients,formula.ingredients)||!https(row.formulaProofUrl))return "declared_formula_unverified";
  if(!current(row.checkedAt,now)||row.functionalStatus!=="none"||row.ordinaryUseReviewed!==true||row.unresolvedCautions!==false||!nonempty(row.cautionReview))return "safety_or_freshness_unverified";
  const entries=Object.entries(row.facts??{});
- if(!entries.length||entries.some(([k,v])=>!allowed.has(k)||v?.sourceUrl!==row.sourceUrl||v?.sourceType!==row.sourceType||v?.verification!=="reviewed"||!nonempty(v.quote)||!current(v.checkedAt,now)||!validValue(k,v.value,formula)))return "invalid_or_unsupported_fact";
+ if(!entries.length||entries.some(([k,v])=>!allowed.has(k)||v?.sourceUrl!==row.sourceUrl||v?.sourceType!==row.sourceType||v?.verification!=="reviewed"||!nonempty(v.quote)||!current(v.checkedAt,now)||!validValue(k,v.value,formula,v.quote)))return "invalid_or_unsupported_fact";
  const grades=gradeAlternate({id,formula,hash,row,now});
  if(grades.length!==entries.length||grades.some(x=>!x.accepted||!["A","B"].includes(x.tier)||x.link!=="declared_formula_match"))return "field_provenance_unverified";
  return null;
@@ -47,7 +48,7 @@ function resolveBasicCareFacts({id,formula,hash,evidence,alternate,now=Date.now(
  if(reason)return result(facts,reason,graded);
  // Never overwrite an existing fact, even a stale one; reviewed disagreement
  // blocks the basic recommendation pending review, rather than picking a source.
- for(const [k,x] of Object.entries(alternate.facts))if(required.includes(k)&&Object.hasOwn(original,k)&&!same(original[k]?.value,x.value))return result({},"existing_fact_conflict",graded);
+ for(const [k,x] of Object.entries(alternate.facts))if((required.includes(k)||holisticFields.has(k))&&Object.hasOwn(original,k)&&!same(original[k]?.value,x.value))return result({},"existing_fact_conflict",graded);
  let alternateUsed=false;
  for(const [k,x] of Object.entries(alternate.facts))if(!Object.hasOwn(original,k)){facts[k]=x;if(required.includes(k))alternateUsed=true;}
  return result(facts,null,graded,alternateUsed);

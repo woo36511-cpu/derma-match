@@ -3,6 +3,7 @@ import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline } from "./formula-review-safety.mjs";
+import { reviewedFormulaOptionEvidence } from "./reviewed-formula-option-evidence.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -12,7 +13,7 @@ import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { extractOfficialFormula } from "../server/officialCosmetics.mjs";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import { allowsPublicCatalogPath, stores } from "./sync-official-routine-catalog.mjs";
-import { readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
+import { normalizeOfficialOfferVolume, readOfficialFormula, readOfficialProductFields } from "./watch-roundlab-catalog.mjs";
 
 const exec = promisify(execFile);
 const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
@@ -23,6 +24,79 @@ const skinHouseUnresolvedFormulas = new Set(["622", "623", "625"]);
 function* descendants(node) {
   yield node;
   for (const child of node.childNodes ?? []) yield* descendants(child);
+}
+
+const iopeReviewedListedProducts = new Map([
+  ["listed:9cb2446bfe2bd8c746918b6e", { sku: "52", category: "cleanser", code: "111132298" }],
+  ["listed:c69f8d66a14df62e62b2188f", { sku: "46", category: "toner", code: "111132181" }],
+  ["listed:ffff767d128ba05b9b8c45c3", { sku: "20", category: "toner", code: "111132245" }],
+  ["listed:c0a87efbace0831b3efe5b35", { sku: "19", category: "moisturizer", code: "111132248" }],
+]);
+
+function iopeReviewedListedFields(html, product, standardFields) {
+  const reviewed = iopeReviewedListedProducts.get(product.id);
+  if (!reviewed || product.sourceProductId !== reviewed.sku || product.category !== reviewed.category ||
+      product.volume !== "150ml" ||
+      !new RegExp(`^https://www\\.iope\\.com/product/[^/]+/${reviewed.sku}/category/25/display/1/$`, "u").test(product.officialUrl)) return standardFields;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+  const withClass = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const canonicals = nodes.filter(node => attr(node, "property") === "og:url");
+  const canonicalUrl = attr(canonicals[0] ?? {}, "content");
+  const codes = nodes.filter(node => node.nodeName === "tr" && attr(node, "rel") === "자체상품코드");
+  if (canonicals.length !== 1 ||
+      !new RegExp(`^https://(?:www\\.)?iope\\.com/product/[^/]+/${reviewed.sku}/$`, "u").test(canonicalUrl) ||
+      codes.length !== 1 || text(codes[0]).replace(/\s/gu, "") !== `자체상품코드${reviewed.code}`) return standardFields;
+  const declarations = nodes.filter(node => withClass(node, "ec-base-fold") && withClass(node, "ingredient"))
+    .flatMap(node => [...descendants(node)].filter(child => withClass(child, "info")))
+    .flatMap(node => node.childNodes.filter(child => child.nodeName === "p").map(text)).filter(Boolean);
+  if (!declarations.length) return standardFields;
+  const fields = new Map(standardFields);
+  fields.set("전성분", new Set([...(standardFields.get("전성분") ?? []), ...declarations]));
+  return fields;
+}
+
+function irecipeCeraCreamFields(html, product, fields) {
+  if (product.id !== "listed:05b42660e50eea108a2b61c7" || product.brand !== "아이레시피" ||
+      product.category !== "moisturizer" || product.volume !== "50g" || product.sourceProductId !== "160" ||
+      product.officialUrl !== "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160") return fields;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, name) => node.attrs?.find(item => item.name === name)?.value;
+  const canonical = nodes.filter(node => node.nodeName === "meta" && attr(node, "property") === "og:url");
+  const url = attr(canonical[0] ?? {}, "content");
+  if (canonical.length !== 1 || !URL.canParse(url)) return fields;
+  const page = new URL(url);
+  if (page.origin !== "https://irecipe.com" || !/^\/product\/[^/]+\/160\/$/u.test(page.pathname)) return fields;
+  const text = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const candidates = nodes.filter(node => node.nodeName === "div" && attr(node, "class")?.split(/\s+/u).includes("prd_dt_info"));
+  if (candidates.length !== 1) return fields;
+  const found = new Map();
+  for (const node of descendants(candidates[0])) {
+    const items = node.childNodes?.filter(child => child.nodeName === "li") ?? [];
+    if (node.nodeName === "ul" && items.length === 2 && attr(items[0], "class")?.split(/\s+/u).includes("prd_dt_info_title")) {
+      const label = text(items[0]).replace(/\s+/gu, "");
+      found.set(label, new Set([...(found.get(label) ?? []), text(items[1])]));
+    }
+    if (node.nodeName === "details" && normalize(text(node.childNodes.find(child => child.nodeName === "summary") ?? node)) === "전성분") {
+      const summaryList = node.childNodes.find(child => child.nodeName === "ul");
+      if (summaryList) found.set("전성분요약", new Set([...(found.get("전성분요약") ?? []), text(summaryList)]));
+    }
+  }
+  const exact = (key, value) => found.get(key)?.size === 1 && found.get(key).has(value);
+  if (!exact("제조국", "대한민국") || !exact("제품명", "아쿠아 피토플렉스 세라 크림") ||
+      !exact("용량또는중량", "50g") || !found.get("전성분")?.size) return fields;
+  const combined = new Map(fields);
+  const offerNames = fields.get("상품명");
+  if (offerNames?.size === 1 && offerNames.has("아쿠아 피토플렉스 세라 크림 50g+10g")) {
+    combined.delete("상품명"); // The statutory declaration explicitly identifies the 50 g component.
+  }
+  combined.set("제품명", new Set([...(fields.get("제품명") ?? []), product.name]));
+  combined.set("용량또는중량", new Set([...(fields.get("용량또는중량") ?? []), "50g"]));
+  combined.set("전성분", new Set([...(fields.get("전성분") ?? []), ...found.get("전성분"), ...(found.get("전성분요약") ?? [])]));
+  return combined;
 }
 
 // Arencia uses labeled divs rather than statutory table rows.
@@ -266,11 +340,12 @@ function diagnoseFormulaFields(fields, product, identity) {
   const formulas = values(/^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u);
   if (names.size > 1 || sizes.size > 1) return unresolvedFormula("identity_fields_conflicting", "verify_exact_sku");
   const name = [...names][0], size = [...sizes][0];
+  const observedVolume=normalizeOfficialOfferVolume(size), expectedVolume=normalizeOfficialOfferVolume(product.volume);
   if ((name && identity(name) !== identity(product.name)) ||
-      (size && /^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size) && size.replace(/\s/gu, "").toLowerCase() !== product.volume?.toLowerCase()))
+      (size && observedVolume && expectedVolume && observedVolume !== expectedVolume))
     return unresolvedFormula("identity_fields_mismatch", "verify_exact_sku");
   if (formulas.size > 1) return unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations");
-  if (!name || !size || !/^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(size))
+  if (!name || !size || !observedVolume)
     return unresolvedFormula("identity_fields_missing_or_unparseable", "inspect_official_identity");
   const formula = [...formulas][0];
   if (!formula || /주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(formula.replace(/\s/gu, "")))
@@ -298,7 +373,7 @@ export function analyzeOfficialFormula(html, product) {
     .filter(Boolean).sort((a, b) => b.length - a.length);
   const identity = value => {
     const title = product.brand === "바이오더마" ? value.replace(/^\[인보라 PICK!\]\s*/iu, "") : value;
-    const name = normalize(title.replace(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu, ""));
+    const name = normalize(title.replace(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu, "").replace(/(?:,?\s*1개)\s*$/iu, ""));
     const prefix = prefixes.find(prefix => name.startsWith(prefix));
     return prefix ? name.slice(prefix.length) : name;
   };
@@ -307,6 +382,23 @@ export function analyzeOfficialFormula(html, product) {
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = standardFields;
+  if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
+  if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
+  // The current Korean Numbuzin 49 disclosure inserts layout whitespace inside ingredient names.
+  // Canonicalize only when the exact official SKU, size, and complete ordered declaration match.
+  if (product.id === "lookup:numbuzin:49" && product.brand === "넘버즈인" &&
+      product.category === "toner" && product.volume === "200ml" &&
+      product.officialUrl === "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/") {
+    const expected = ["정제수","다이프로필렌글라이콜","글리세린","나이아신아마이드","1,2-헥산다이올","부틸렌글라이콜","폴리글리세린-3","비타민나무수","아크릴레이트/C10-30알킬아크릴레이트크로스폴리머","트로메타민","에리스리톨","펜틸렌글라이콜","3-O-에틸아스코빅애씨드","에틸헥실글리세린","폴리글리세릴-4카프레이트","아데노신","글루타티온","하이드로제네이티드레시틴","다이소듐이디티에이","마데카소사이드","황련뿌리추출물","데실글루코사이드","카프릴릴글라이콜","세라마이드엔피","아스코빅애씨드","비사보롤","판테놀","토코페롤","알부틴","아세틸헥사펩타이드-8","헥사펩타이드-9","노나펩타이드-1","팔미토일펜타펩타이드-4","팔미토일트라이펩타이드-1","팔미토일테트라펩타이드-7"];
+    const declarations = [...standardFields].filter(([key]) =>
+      /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u.test(key));
+    const compact = value => value.normalize("NFKC").replace(/[\s\u200b]/gu, "");
+    if (declarations.length === 1 && declarations[0][1].size === 1 &&
+        compact([...declarations[0][1]][0]) === compact(expected.join(","))) {
+      fields = new Map(standardFields);
+      fields.set(declarations[0][0], new Set([expected.join(", ")]));
+    }
+  }
   // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
   if (product.id === "listed:6360979ff31a485a3140337c" && product.brand === "아누아" &&
       product.category === "moisturizer" && product.volume === "150ml" &&
@@ -595,15 +687,27 @@ async function main(source, output, previousPath) {
   const listed = bridge.buildListedBridge(retail, [...catalog.values(), ...base.products],
     [...(existing.discontinued ?? []), ...(discovery.discontinued ?? []), ...(base.discontinued ?? [])],
     sources, getAdultFacialScopeIssue);
+  const evidenceDiscontinued = new Set([...discontinued, ...(base.discontinued ?? []).map(row => row.id)]);
   const listedReady = new Map(listed.ready.map(p => [p.id, p]));
   const listedStatus = new Map(listed.rows.map(p => [p.id, p]));
   for (const p of retail) catalog.set(p.id, listedReady.get(p.id) ?? p);
+  const evidenceLookup = new Map([...base.products, ...catalog.values()].map(product => [product.id, product]));
+  const priorEvidenceReports = new Map(reports);
   for (const id of reports.keys()) {
     if (!catalog.has(id)) reports.delete(id);
   }
   const eligible = [...catalog.values()].flatMap(product => {
     if (listedStatus.has(product.id) && !listedReady.has(product.id)) {
       const state = listedStatus.get(product.id);
+      const sharedEvidence = state.status === "exact_volume_needs_review" && reviewedFormulaOptionEvidence(product, {
+        source: sources[product.id], lookupById: evidenceLookup, verified,
+        archive: archive.products, reports: priorEvidenceReports,
+        discontinued: evidenceDiscontinued,
+      });
+      if (sharedEvidence) {
+        reports.set(product.id, sharedEvidence);
+        return [];
+      }
       reports.set(product.id, { name: product.name, volume: product.volume,
         listingUrl: product.listingUrl, status: state.status, retryAction: state.status,
         ...(state.volumeHint ? { volumeHint: state.volumeHint, volumeHintStatus: state.volumeHintStatus } : {}) });

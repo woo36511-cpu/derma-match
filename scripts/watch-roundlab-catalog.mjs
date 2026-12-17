@@ -55,12 +55,21 @@ function oneField(fields, pattern) {
   const values = new Set([...fields].filter(([key]) => pattern.test(key)).flatMap(([, set]) => [...set]));
   return values.size === 1 ? [...values][0] : "";
 }
+export function normalizeOfficialOfferVolume(value) {
+  const s=String(value??"").normalize("NFKC").toLowerCase().replace(/\s+/gu,"")
+    .replace(/밀리리터/gu,"ml").replace(/그램/gu,"g");
+  const amount=/^(\d+(?:\.\d+)?)(ml|g)$/u.exec(s);
+  if(amount&&Number.parseFloat(amount[1])>0)return `${Number.parseFloat(amount[1])}${amount[2]}`;
+  const count=/^(\d+(?:\.\d+)?)(?:매|개|ea|pads?)$/u.exec(s);
+  return count&&Number.parseFloat(count[1])>0 ? `${Number.parseFloat(count[1])}매` : null;
+}
 export function readOfficialFormula(html, product, productIdentity = identity, fields = readOfficialProductFields(html)) {
   const name = oneField(fields, /^(제품명|상품명)$/u);
   const volume = oneField(fields, /^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u);
   const ingredients = oneField(fields, /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u);
-  if (!name || productIdentity(name) !== productIdentity(product.name) || !/^\d+(?:\.\d+)?\s*(?:ml|g)$/iu.test(volume) ||
-      !product.volume || volume.replace(/\s/gu, "").toLowerCase() !== product.volume.toLowerCase()) return null;
+  const observedVolume=normalizeOfficialOfferVolume(volume), expectedVolume=normalizeOfficialOfferVolume(product.volume);
+  if (!name || productIdentity(name) !== productIdentity(product.name) || !observedVolume ||
+      !expectedVolume || observedVolume !== expectedVolume) return null;
   if (!ingredients || /주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(ingredients.replace(/\s/gu, ""))) return null;
   const parts = ingredients.split(/,(?!\d)(?![^()]*\))/u).map(normalize);
   if (parts.length < 5 || parts.length > 135 || !parts.every(item => /^[\p{L}\p{N}()·+/.% -]{2,90}$/u.test(item.replace(/(?<=\d),(?=\d)/gu, "")))) return null;

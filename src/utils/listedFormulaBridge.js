@@ -5,6 +5,14 @@ const normalizeVolume = value => {
   const s=String(value??'').normalize('NFKC').toLowerCase().replace(/\s+/gu,'').replace(/밀리리터/gu,'ml').replace(/그램/gu,'g');
   return /^\d+(?:\.\d+)?(?:ml|g)$/u.test(s) && Number.parseFloat(s)>0 ? s : null;
 };
+// A reviewed single-item count is an exact offer identity too. Keep it separate
+// from mass/volume so a package count can never imply formulation equivalence.
+const normalizeReviewedCount = value => {
+  const s=String(value??'').normalize('NFKC').toLowerCase().replace(/\s+/gu,'');
+  const match=s.match(/^(\d+(?:\.\d+)?)(?:매|개|ea|pads?)$/u);
+  return match && Number.parseFloat(match[1])>0 ? `${Number.parseFloat(match[1])}매` : null;
+};
+const normalizeReviewedOffer = value => normalizeVolume(value) ?? normalizeReviewedCount(value);
 function titleVolumeHint(name) {
   const s=String(name??'').normalize('NFKC');
   if(/세트|증정|기획|묶음|리필|1\s*\+\s*1|\d+\s*(?:ml|g)\s*[x×*]\s*\d+|(?:^|[\s,])(?:[2-9]|\d{2,})\s*(?:개|입|병)(?=$|[\s,])/iu.test(s))return null;
@@ -30,10 +38,10 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
   const reviewedIdentity=(p,s)=>Boolean(s&&safeUrl(s.officialUrl)&&s.name===p?.name&&s.brand===p?.brand&&
     s.category===p?.category&&s.sourceMarket==='KR'&&s.listingUrl===p?.listingUrl&&s.identityReference);
   const effectiveVolume=(p,s)=>{
-    const stored=normalizeVolume(p.volume);
+    const stored=normalizeReviewedOffer(p.volume);
     if(stored)return stored;
     if(String(p.volume??'').trim() || !reviewedIdentity(p,s))return null;
-    const reviewed=normalizeVolume(s.volume), hint=titleVolumeHint(p.name);
+    const reviewed=normalizeReviewedOffer(s.volume), hint=titleVolumeHint(p.name);
     // A title alone is research-only; a reviewed source must establish the offer size.
     if(!reviewed || (hint && hint!==reviewed))return null;
     // Do not infer a single size for a mixed/bundle listing.
@@ -42,7 +50,7 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     if([...title.matchAll(/(?:^|[^\d.])(\d+(?:\.\d+)?\s*(?:ml|g|밀리리터|그램))(?![\p{L}\p{N}])/giu)].length>1)return null;
     return reviewed;
   };
-  const exactSource=(p,s)=>reviewedIdentity(p,s)&&Boolean(normalizeVolume(p.volume)&&normalizeVolume(p.volume)===normalizeVolume(s.volume));
+  const exactSource=(p,s)=>reviewedIdentity(p,s)&&Boolean(normalizeReviewedOffer(p.volume)&&normalizeReviewedOffer(p.volume)===normalizeReviewedOffer(s.volume));
   const reviewedListedAlias=(p,s)=>{
     if(!s?.formulaLookupId||s.formulaLookupId===p.id||legacyById.has(s.formulaLookupId))return null;
     const original=retailById.get(s.formulaLookupId), targetSource=sources[s.formulaLookupId];

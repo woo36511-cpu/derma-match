@@ -1,0 +1,105 @@
+name: Catalog publication schedule recovery
+on:
+  pull_request:
+    paths: ['.github/workflows/catalog-publication-recovery.yml']
+  workflow_run:
+    workflows: ['Product and app regression checks', 'Brand catalog discovery watch', 'Catalog discovery watchdog', 'Catalog evidence batch']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: catalog-publication-schedule-recovery
+  cancel-in-progress: false
+env:
+  EMPTY_RUNS_FILTER: >-
+    (.total_count | type == "number") and
+    (.total_count == 0) and
+    (.workflow_runs | type == "array") and
+    (.workflow_runs | length == 0)
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test recovery decision fixtures without dispatch or writes
+        shell: bash
+        run: |
+          set -euo pipefail
+          empty() { jq -e "$EMPTY_RUNS_FILTER" >/dev/null; }
+          echo '{"total_count":0,"workflow_runs":[]}' | empty
+          for status in completed queued in_progress waiting requested pending; do
+            if jq -n --arg status "$status" '{total_count:1,workflow_runs:[{status:$status}]}' | empty; then exit 1; fi
+          done
+          if echo '{"total_count":1,"workflow_runs":[]}' | empty; then exit 1; fi
+          if echo '{"total_count":0,"workflow_runs":null}' | empty; then exit 1; fi
+          if echo '{}' | empty; then exit 1; fi
+          eligible() {
+            local elapsed=$(( ($1 - 4500) % 21600 ))
+            test "$elapsed" -ge 1800 && test "$elapsed" -le 18600
+          }
+          eligible 6300
+          eligible 23100
+          eligible 27900
+          if eligible 6299; then exit 1; fi
+          if eligible 23101; then exit 1; fi
+          if eligible 26100; then exit 1; fi
+          echo 'Recovery decision fixtures passed; no dispatch performed.'
+  recover:
+    if: >-
+      github.repository == 'woo36511-cpu/derma-match' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'workflow_run' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        (github.event.workflow_run.event == 'push' ||
+         github.event.workflow_run.event == 'schedule' ||
+         github.event.workflow_run.event == 'workflow_dispatch')))
+    permissions:
+      contents: read
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Recover missing current publication slot only
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/daily-catalog-publication.yml"
+          state=$(gh api "$endpoint" --jq .state)
+          test "$state" = active || { echo 'Publication inactive; no recovery.'; exit 0; }
+          now=$(date +%s)
+          slot_epoch=$(( (now - 4500) / 21600 * 21600 + 4500 ))
+          elapsed=$((now - slot_epoch))
+          # Allow 30 minutes for the scheduled run and leave 50 minutes
+          # for the existing publication's 45-minute execution timeout.
+          if (( elapsed < 1800 || elapsed > 18600 )); then
+            echo 'Outside recovery window; no dispatch.'
+            exit 0
+          fi
+          slot=$(date -u -d "@$slot_epoch" +%Y-%m-%dT%H:%M:%SZ)
+          empty_runs() { jq -e "$EMPTY_RUNS_FILTER" >/dev/null; }
+          for status in in_progress queued waiting requested pending; do
+            runs=$(gh api --method GET "$endpoint/runs" -f status="$status" -F per_page=1)
+            if ! empty_runs <<< "$runs"; then echo "Publication $status or unknown; no dispatch."; exit 0; fi
+          done
+          # One recovery attempt at most per current slot, including failures.
+          # Do not replay past slots or rerun a failed publication automatically.
+          runs=$(gh api --method GET "$endpoint/runs" -f branch=main -f created=">=$slot" -F per_page=1)
+          if ! empty_runs <<< "$runs"; then echo 'Current slot has an attempt or unknown state; no dispatch.'; exit 0; fi
+          # Recheck the time window and current slot immediately before dispatch.
+          now=$(date +%s)
+          test "$slot_epoch" = "$(( (now - 4500) / 21600 * 21600 + 4500 ))" || exit 0
+          (( now - slot_epoch <= 18600 )) || exit 0
+          runs=$(gh api --method GET "$endpoint/runs" -f branch=main -f created=">=$slot" -F per_page=1)
+          if ! empty_runs <<< "$runs"; then echo 'Publication state changed; no dispatch.'; exit 0; fi
+          # This invokes the existing workflow, which retains its own
+          # concurrency, slot/commit guard, evidence and regression checks.
+          # This workflow never writes catalog data or deploys to Vercel.
+          gh workflow run daily-catalog-publication.yml --repo "$GITHUB_REPOSITORY" --ref main
+          echo "Recovery requested for $slot; completion must be verified separately."

@@ -27,6 +27,14 @@ test('real retail rows preserve IDs; all rows enter inventory',()=>{
     assert.equal(q.ingredients,undefined);
   }
 });
+test('a reviewed single-pad count stays exact without rewriting the listed option',()=>{
+  const id='listed:b2edcaa1256d698ed2de1537';
+  const p=retail.find(row=>row.id===id), s=sources[id];
+  const result=run([p],[],[],{[id]:s});
+  assert.deepEqual(result.rows.map(row=>row.status),['ready']);
+  assert.equal(result.ready[0].id,id);
+  assert.equal(result.ready[0].volume,'10매');
+});
 test('unmapped merchant and missing size never become ready',()=>{
   const p={...seed[0],id:'listed:aaaaaaaaaaaaaaaaaaaaaaaa',listingUrl:'https://www.coupang.com/vp/products/123'};
   assert.equal(run([p]).rows[0].status,'official_source_needs_review');

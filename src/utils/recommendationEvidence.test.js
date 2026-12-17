@@ -120,3 +120,18 @@ test("keeps cleansing balms out of the basic cleanser pool", () => {
   }
   expect(isProductAllowedForContext({ ...cleanser, category: "cleansing_balm" }, "cleanser")).toBe(false);
 });
+
+
+test("wash comfort does not assign a bonus from cleanser format alone", () => {
+  const product = products.find(p => p.category === "cleanser" && getProductEvidenceStatus(p).eligible);
+  expect(product).toBeDefined();
+  const context = { slot: "cleanser", observedSkin: { washResponse: "tight" }, careNeeds: { hydrationNeed: 8 }, isSensitive: false };
+  const base = getRecommendationBreakdown(product, 3, context);
+  for (const category of ["cleanser", "cleansing_milk", "gel_cleanser"]) {
+    const result = getRecommendationBreakdown({ ...product, category }, 3, context);
+    expect(result.parts.washComfortFit).toBeCloseTo(base.parts.washComfortFit, 10);
+    expect(result.cleanserFitRuleVersion).toBe("no-unverified-format-bonus-v1");
+  }
+  const unreviewed = { ...product, category: "cleansing_milk", catalogAudit: undefined };
+  expect(getRecommendationBreakdown(unreviewed, 3, context).parts.washComfortFit).toBe(0);
+});

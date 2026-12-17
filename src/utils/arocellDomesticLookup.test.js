@@ -10,7 +10,6 @@ const searchProducts = [
   ['listed:850e1d999d78729c82980fdc', '473', 'serum'],
   ['listed:f30333c8d1d41d8e0f2c8008', '701', 'moisturizer'],
   ['listed:b22ef458bf47cd640cd2821a', '784', 'moisturizer'],
-  ['listed:8cb8513d372d97fe048a4d99', '2830', 'serum'],
 ];
 
 test.each(searchProducts)('keeps domestic search product %s addressable without enabling recommendations', (id, sourceProductId, category) => {
@@ -22,6 +21,11 @@ test.each(searchProducts)('keeps domestic search product %s addressable without 
   expect(searchRoutineProducts(product.name, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(product.name, 12, false, ['sunscreen']).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(item => item.id === id)).toBe(false);
+});
+
+const pendingFormulaIds = searchProducts.slice(2).map(([id]) => id);
+
+test.each(pendingFormulaIds)('keeps the unreviewed Arocell follow-up %s without an active formula', id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });

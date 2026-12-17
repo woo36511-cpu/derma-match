@@ -1,3 +1,4 @@
+import { getCleanserReviewedComparison } from './cleanserReviewedComparison';
 import { classifyCleanser } from './cleanserTaxonomy';
 import { getApprovedExperienceFit } from "./approvedExperienceFit";
 import { getReactionIngredientFit } from "./reactionIngredientFit";
@@ -177,7 +178,8 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
       hydrationFit: fit.hydration * p.hydrationSupport * weights[0],
       textureFit: fit.texture * p.lightweightFit * weights[1],
       barrierFit: fit.barrier * p.barrierSupport * weights[2],
-      washComfortFit: fit.washTight ? (p.hydrationSupport * 0.65 + p.soothingSupport * 0.3 + (product.category === "cleansing_milk" ? 0.75 : 0)) : 0,
+      // Reviewed internal care estimates only. Milk/gel/foam labels cannot imply wash comfort.
+      washComfortFit: fit.washTight ? (p.hydrationSupport * 0.65 + p.soothingSupport * 0.3) : 0,
       localTextureFit: oilOnlyInTZone && slot === "cream" ? p.barrierSupport * 0.7 : 0,
       hydrationRoleFit: fit.postMoistureTight && slot === "cream" ? p.barrierSupport * 0.7 : 0,
     }),
@@ -187,7 +189,7 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
     ...(reportedUseFit && { reportedUseFit }), ...(collectedExperienceFit && { collectedExperienceFit }) };
   return { ruleVersion: RECOMMENDATION_RULE_VERSION, parts, total: Object.values(parts).reduce((sum, value) => sum + value, 0),
     moistureDistance, evidence, clinicalSuccessProbability: null,
-    ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product) }),
+    ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product), cleanserFitRuleVersion: 'no-unverified-format-bonus-v1', cleanserReviewedComparison: getCleanserReviewedComparison(product,evidence,userContext) }),
     ...(observation && { reviewedObservation: { protocol: observation.protocol, reviewedOn: observation.reviewedOn } }) };
 }
 export function getRecommendationScore(product, currentLevel, userContext = {}) {

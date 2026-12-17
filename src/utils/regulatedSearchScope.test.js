@@ -99,3 +99,40 @@ test("explicit cleansing balms stay out of new search and remain available for s
   expect(getAdultFacialScopeIssue({category:"moisturizer",name:"보습 밤"})).toBeNull();
   expect(getAdultFacialScopeIssue({category:"cleanser",name:"클렌징 밀크"})).toBeNull();
 });
+
+test("confirmed melting balm-to-foam and alternate English cleanser balm do not leak into new search",()=>{
+  const searchable=new Set(getSearchableRoutinePhotoAuditEntries().map(p=>p.id));
+  for(const id of ["lookup:drceuracle:1529","lookup:ceraveus:makeup-removing-cleanser-balm"]){
+    const item=expansion.products.find(p=>p.id===id);
+    expect(item).toBeDefined();
+    expect(getAdultFacialScopeIssue(item)).toBe("클렌징밤 제외 범위");
+    expect(searchable.has(id)).toBe(false);
+    expect(getRoutineLookupProduct(id)?.id).toBe(id);
+    expect(exactRoutineLookupProducts(item.name,item.category).some(x=>x.id===id)).toBe(false);
+  }
+  const foam=expansion.products.find(p=>p.id==="lookup:belif:800");
+  expect(getAdultFacialScopeIssue(foam)).toBeNull();
+});
+
+test("excludes explicit balm-to-foam retail variants but retains saved IDs and ordinary foams",()=>{
+  const searchable=new Set(getSearchableRoutinePhotoAuditEntries().map(p=>p.id));
+  const excluded=new Set(getExcludedCleanserBalmAuditEntries().map(p=>p.id));
+  const qualified=new Set(qualificationListings(base, expansion, retail, formulaSources).products
+    .filter(item=>!getAdultFacialScopeIssue(item)).map(item=>item.id));
+  for(const id of ["listed:1ee5fe04c06d14193090acb7","listed:93262001c4135ff10b571d82"]){
+    const row=retail.find(p=>p.id===id);
+    expect(row).toBeDefined();
+    expect(getAdultFacialScopeIssue(row)).toBe("클렌징밤 제외 범위");
+    expect(excluded.has(id)).toBe(true);
+    expect(searchable.has(id)).toBe(false);
+    expect(qualified.has(id)).toBe(false);
+    const saved=getRoutineLookupProduct(id);
+    expect(saved?.id).toBe(id);
+    expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(saved))?.id).toBe(id);
+    expect(exactRoutineLookupProducts(saved.name,saved.category).some(x=>x.id===id)).toBe(false);
+  }
+  expect(getAdultFacialScopeIssue({category:"cleanser",name:"Oil Balm-to-Foam"})).toBe("클렌징밤 제외 범위");
+  expect(getAdultFacialScopeIssue({category:"cleanser",name:"오일 투 폼"})).toBeNull();
+  expect(getAdultFacialScopeIssue({category:"cleanser",name:"빌리프 모이스춰라이징 밤 클라우드 클렌저"})).toBeNull();
+  expect(getAdultFacialScopeIssue({category:"moisturizer",name:"나이트 리커버리 오일 밤"})).toBeNull();
+});

@@ -1,7 +1,51 @@
 import { readUsageProfile } from './cleanserUsageProfile.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-const sample={"lookupId":"lookup:test:1","formula":{"category":"cleanser","sourceUrl":"https://example.com/product"},"hash":"abc","now":1797033600000,"evidence":{"lookupId":"lookup:test:1","formulaHash":"abc","facts":{"useDirections":{"verification":"reviewed","sourceType":"official_domestic_product_page","sourceUrl":"https://example.com/product","checkedAt":"2026-12-10","quote":"미온수로 유화한 후","value":"마른 얼굴에 마사지 후 미온수로 유화하고 헹굼"}}}};
+const sample={"lookupId":"lookup:test:1","formula":{"category":"cleanser","checkedAt":"2026-12-10","sourceUrl":"https://example.com/product"},"hash":"abc","now":1797033600000,"evidence":{"lookupId":"lookup:test:1","formulaHash":"abc","facts":{"useDirections":{"verification":"reviewed","sourceType":"official_domestic_product_page","sourceUrl":"https://example.com/product","checkedAt":"2026-12-10","quote":"미온수로 유화한 후","value":"마른 얼굴에 마사지 후 미온수로 유화하고 헹굼"}}}};
 test('verified directions yield only descriptive attributes; no numeric performance',()=>{const p=readUsageProfile(sample);assert.equal(p.application.dryFace,true);assert.equal(p.application.rinse,true);assert.equal(p.application.emulsify,true);assert.equal(p.application.foam,null);assert.ok(Object.values(p.performance).every(x=>x===null));});
 test('wrong hash, product, source and stale evidence are rejected',()=>{assert.equal(readUsageProfile({...sample,hash:'changed'}),null);assert.equal(readUsageProfile({...sample,lookupId:'other'}),null);assert.equal(readUsageProfile({...sample,formula:{...sample.formula,sourceUrl:'https://other.example/'}}),null);assert.equal(readUsageProfile({...sample,now:Date.parse('2027-04-01')}),null);});
 test('makeup claim and pad directions do not imply performance or required double cleanse',()=>{const p=readUsageProfile({...sample,evidence:{...sample.evidence,facts:{useDirections:{...sample.evidence.facts.useDirections,value:'메이크업 제거 또는 아침 세안 시 화장솜에 적셔 사용'}}}});assert.equal(p.claimedPurpose.makeup,true);assert.equal(p.claimedPurpose.morningWash,true);assert.equal(p.application.cottonPad,true);assert.equal(p.application.rinse,null);assert.equal(p.performance.makeupRemoval,null);});
+
+test('expired formula, unresolved conflict and negated rinse are not positive evidence',()=>{
+ const change=(value)=>({...sample,evidence:{...sample.evidence,facts:{useDirections:{...sample.evidence.facts.useDirections,value}}}});
+ assert.equal(readUsageProfile({...sample,formula:{...sample.formula,checkedAt:'2026-01-01'}}),null);
+ assert.equal(readUsageProfile({...sample,evidence:{...sample.evidence,observations:{unresolvedVersionConflict:true}}}),null);
+ assert.equal(readUsageProfile(change('화장솜에 적셔 닦고 물로 헹굴 필요 없음')).application.rinse,null);
+ assert.equal(readUsageProfile(change('거품을 내지 않고 사용')).application.foam,null);
+ assert.equal(readUsageProfile(change('미온수로 씻어 내세요')).application.rinse,true);
+});
+
+test('explicitly prohibited or unnecessary instructions are unknown, never positive',()=>{
+ const read=value=>readUsageProfile({...sample,evidence:{...sample.evidence,facts:{useDirections:{...sample.evidence.facts.useDirections,value}}}});
+ const cases=[
+  ['dryFace','마른 얼굴에는 사용하지 마세요'],
+  ['wetFace','젖은 얼굴에는 사용하지 마세요'],
+  ['dryFace','건조한 얼굴에 바르지 마십시오'],
+  ['wetFace','물기 있는 얼굴에 사용하지 마시기 바랍니다'],
+  ['rinse','물로 헹굴 필요가 없습니다'],
+  ['rinse','Do not rinse'],
+  ['rinse','물로 헹구지 마세요'],
+  ['foam','거품을 낼 필요가 없습니다'],
+  ['foam','거품을 내지 말고 사용하세요'],
+  ['foam','거품을 내지 마세요'],
+  ['emulsify','유화하지 않고 사용하세요'],
+  ['emulsify','유화할 필요가 없습니다'],
+  ['emulsify','유화하지 마세요'],
+  ['emulsify','유화하지 마십시오'],
+  ['cottonPad','화장솜 없이 손으로 사용하세요'],
+  ['cottonPad','화장솜은 사용하지 마세요'],
+  ['maskMode','팩 사용 금지'],
+  ['maskMode','마스크 사용 불가'],
+  ['maskMode','팩으로 사용하지 마세요'],
+ ];
+ for(const [key,value] of cases){
+  const result=read(value);
+  assert.equal(result.application[key],null,value);
+  assert.ok(Object.values(result.performance).every(x=>x===null));
+ }
+ assert.equal(read('메이크업 제거용이 아닙니다').claimedPurpose.makeup,null);
+ assert.equal(read('아침 세안에는 사용하지 마세요').claimedPurpose.morningWash,null);
+ assert.equal(read('화장솜에 적셔 사용하거나 화장솜 없이 사용').application.cottonPad,null);
+ const positive=read('마른 얼굴에 바르고 화장솜으로 닦은 후 유화하고 물로 헹굼');
+ for(const key of ['dryFace','cottonPad','emulsify','rinse'])assert.equal(positive.application[key],true,key);
+});

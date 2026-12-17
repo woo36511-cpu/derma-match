@@ -9,9 +9,68 @@ import scopeCheck from '../src/utils/getAdultFacialScopeIssue.js';
 import {analyzeOfficialFormula} from './review-official-catalog-formulas.mjs';
 import {qualificationListings} from './qualification/qualificationListings.mjs';
 import {evaluateBatch} from './qualification/evaluate.mjs';
+import {formulaHash} from './formula-review-safety.mjs';
+import {reviewedFormulaOptionEvidence} from './reviewed-formula-option-evidence.mjs';
 const read=async p=>JSON.parse(await readFile(p,'utf8'));
 const [retail,expansion,base,sources]=await Promise.all(['retailRoutineLookup','routineLookupExpansion','routineLookupProducts','listedFormulaSources'].map(n=>read('src/data/'+n+'.json')));
 const {ready}=bridge.buildListedBridge(retail,[...expansion.products,...base.products],[...(expansion.discontinued??[]),...(base.discontinued??[])],sources,scopeCheck);
+
+test('reviewed domestic option evidence can continue without an offer size or a second formula record',()=>{
+  const id='listed:aaaaaaaaaaaaaaaaaaaaaaaa';
+  const lookupId='lookup:example:1';
+  const offer={id,name:'Example Serum',brand:'Example',category:'serum',listingUrl:'https://shop.example/offer'};
+  const officialUrl='https://brand.example/product/1';
+  const canonical={...offer,id:lookupId,volume:'100ml',officialUrl};
+  const saved={...canonical,sourceUrl:officialUrl,ingredients:['정제수','글리세린'],checkedAt:'2026-12-01T00:00:00Z'};
+  const proof={
+    lookupId,referenceOfficialUrl:officialUrl,offerOfficialUrl:officialUrl,domesticVersion:'KR version 2026-12',offerVolume:null,
+    ingredientHash:formulaHash(saved.ingredients),checkedAt:'2026-12-02T00:00:00Z',
+    basis:'manufacturer_confirms_same_domestic_formula',evidenceUrls:['https://brand.example/formula-confirmation'],
+  };
+  const source={...offer,sourceMarket:'KR',officialUrl,identityReference:'https://brand.example/offer',sameDomesticFormula:proof};
+  const context={source,lookupById:new Map([[lookupId,canonical]]),verified:{[lookupId]:saved},now:Date.parse('2026-12-13T00:00:00Z')};
+  const original=structuredClone(offer);
+  for(const volume of [undefined,'100ml / 200ml']){
+    const result=reviewedFormulaOptionEvidence({...offer,volume},{
+      ...context,source:{...source,sameDomesticFormula:{...proof,offerVolume:volume??null}},
+    });
+    assert.equal(result.status,'reviewed_same_domestic_formula_evidence_available');
+    assert.equal(result.volume,volume??null);
+    assert.equal(result.listingUrl,offer.listingUrl);
+    assert.equal(result.formulaEvidenceReference.ingredientHash,proof.ingredientHash);
+    assert.equal(result.ingredients,undefined);
+    assert.equal(result.formulaLookupId,undefined);
+  }
+  assert.deepEqual(offer,original);
+  assert.deepEqual(Object.keys(context.verified),[lookupId]);
+  assert.equal(bridge.buildListedBridge([offer],[canonical],[],{[id]:source}).ready.length,0);
+  assert.equal(reviewedFormulaOptionEvidence(offer,{
+    ...context,archive:{[id]:{latestRecheck:{failureReason:'formula_hash_changed'}}},
+  }),null);
+  assert.equal(reviewedFormulaOptionEvidence(offer,{
+    ...context,reports:new Map([[id,{failureReason:'ingredient_declarations_conflicting'}]]),
+  }),null);
+  assert.equal(reviewedFormulaOptionEvidence(offer,{
+    ...context,archive:{[lookupId]:{latestRecheck:{attemptedAt:'2026-12-03T00:00:00Z'}}},
+  }),null);
+  for(const changed of [
+    {...proof,domesticVersion:''},
+    {...proof,ingredientHash:'stale-hash'},
+    {...proof,basis:'matching_ingredient_order'},
+    {...proof,basis:'reviewed_full_declarations_with_shared_version_reference',evidenceUrls:[officialUrl,offer.listingUrl]},
+  ]){
+    assert.equal(reviewedFormulaOptionEvidence(offer,{...context,source:{...source,sameDomesticFormula:changed}}),null);
+  }
+  const twoReviewedDeclarations={...proof,basis:'reviewed_full_declarations_with_shared_version_reference',
+    evidenceUrls:[officialUrl,offer.listingUrl],versionReference:'https://brand.example/versions/2026-12'};
+  assert.ok(reviewedFormulaOptionEvidence(offer,{...context,source:{...source,sameDomesticFormula:twoReviewedDeclarations}}));
+  assert.equal(reviewedFormulaOptionEvidence({...offer,sourceMarket:'US'},context),null);
+  assert.equal(reviewedFormulaOptionEvidence({...offer,category:'toner'},context),null);
+  assert.equal(reviewedFormulaOptionEvidence({...offer,listingUrl:'https://shop.example/renewed'},context),null);
+  assert.equal(reviewedFormulaOptionEvidence(offer,{...context,source:{...source,officialUrl:'https://brand.example/renewed'} }),null);
+  assert.equal(reviewedFormulaOptionEvidence({...offer,volume:'50ml / 70ml'},context),null);
+  assert.equal(reviewedFormulaOptionEvidence(offer,{...context,discontinued:new Set([lookupId])}),null);
+});
 test('seven listed products traverse exact parser, real publisher, and unchanged qualification gate',async()=>{
   const dir=await mkdtemp(join(tmpdir(),'listed-formula-'));
   try{

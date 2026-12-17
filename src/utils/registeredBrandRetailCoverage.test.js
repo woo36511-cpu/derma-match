@@ -1,6 +1,20 @@
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
 import { getRankedProductCandidates } from "./routineRecommendation";
+import { readOfficialFormula } from "../services/officialCosmetics";
+
+test.each([
+  ["listed:05b42660e50eea108a2b61c7", 39, "하이드록시프로필비스팔미타마이드엠이에이(5,000ppm)"],
+  ["listed:ef30bf3596567d1f5c2109cf", 26, "라벤더추출물(0.01PPM)"],
+  ["listed:4d52e336ab3fe623c98a9d4f", 33, "소듐디엔에이"],
+])("%s exposes the exact reviewed formula under the same search ID", (id, count, ingredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = readOfficialFormula(null, product, Date.parse("2026-12-13T05:10:00Z"));
+  expect(formula).toMatchObject({ sourceUrl: product.listingUrl, volume: product.volume });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain(ingredient);
+  expect(readOfficialFormula(null, { ...product, volume: "10g" }, Date.parse("2026-12-13T05:10:00Z"))).toBeNull();
+});
 
 test.each([
   ["listed:9a1d2ecb10ae7988e31d4fb5", "toner", "30ml"],
@@ -24,6 +38,31 @@ test.each([
   ["listed:002812925f7f8f7d63340baf", "toner", "150ml"],
   ["listed:9f4a7d13772ff1f1849b367a", "cleanser", "150ml"],
   ["listed:43c11e756525920d34d7a3d4", "moisturizer", "50ml"],
+  ["listed:05b42660e50eea108a2b61c7", "moisturizer", "50g"],
+  ["listed:ef30bf3596567d1f5c2109cf", "cleanser", "120g"],
+  ["listed:0787076504f7fb0b82f36d93", "serum", "30ml"],
+  ["listed:4d52e336ab3fe623c98a9d4f", "serum", "50ml"],
+  ["listed:279e4e9e61333c0ab741f6e3", "moisturizer", "70ml"],
+  ["listed:9cb2446bfe2bd8c746918b6e","cleanser","150ml"],
+  ["listed:c69f8d66a14df62e62b2188f","toner","150ml"],
+  ["listed:ffff767d128ba05b9b8c45c3","toner","150ml"],
+  ["listed:c0a87efbace0831b3efe5b35","moisturizer","150ml"],
+  ["listed:6e2c436dd0f866431ac3ad33","moisturizer","75g"],
+  ["listed:d170f9c93e95135109d70df9", "moisturizer", "200ml"],
+  ["listed:42c3ecd18e299590047f2104", "moisturizer", "150ml"],
+  ["listed:ac852b50752bf74dc56373a8", "toner", "200ml"],
+  ["listed:6ef5789c5047bd7b1072828a", "toner", "170ml"],
+  ["listed:cc81c5d1bb9a16d49a8d57a7", "toner", "160ml"],
+  ["listed:250e0cfec0b4b79ebbff9266", "serum", "15ml"],
+  ["listed:e1c227afa707817dff82cb86", "moisturizer", "100ml"],
+  ["listed:96cefc47d9f5c76dcf8a5c8b", "moisturizer", "100ml"],
+  ["listed:20d86545965a410dfb57f35f", "serum", "120ml"],
+  ["listed:129d4ae0714e7f1afaec0ada", "serum", "30ml"],
+  ["listed:13b5df3b6330160dcab887f5", "serum", "20ml / 50ml"],
+  ["listed:c47ca2d3206422f9e8ec8235", "serum", "20ml / 50ml"],
+  ["listed:fdacd3514fb1114b52d36951", "moisturizer", "100ml"],
+  ["listed:b85ca7a938dbb562958a461b", "moisturizer", "100ml"],
+  ["listed:0ffa0e841aa4f0dc7d4310b7", "cleanser", "100g"],
 ])("%s remains searchable and usable in the current routine without recommendation approval", (id, category, volume) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({ id, category, volume, listingOnly: true, formulaVerified: false });

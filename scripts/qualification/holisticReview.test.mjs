@@ -128,3 +128,27 @@ test('target-limited ordinary route does not require fabricated texture; explici
   assert.equal(evaluate({...x,evidence:{...evidence,facts:{...facts,precautions:null}}}).status,'hold');
  }
 });
+
+test('public descriptive alternate source fills target, format and precautions with exact verified formula, not measurements',()=>{
+ const x=fixture(),f=x.formula,hash=fingerprint(f),id=x.lookupId,url='https://example.test/public-domestic';
+ const keys=['skinTarget','routineFormat','precautions'];
+ const facts={...x.evidence.facts};
+ const alternateFacts=Object.fromEntries(keys.map(k=>[k,{...facts[k],sourceUrl:url,sourceType:'authorized_retailer_disclosure'}]));
+ for(const k of keys)delete facts[k];
+ const evidence={...x.evidence,facts};
+ const alternate={status:'reviewed',lookupId:id,formulaHash:hash,canonicalUrl:f.sourceUrl,name:f.name,volume:f.volume,category:f.category,market:'KR',sourceType:'authorized_retailer_disclosure',sourceUrl:url,authorityProofUrl:url,identityProofUrl:url,authorityProof:'synthetic authority fixture',identityProof:'synthetic identity fixture',manufacturer:'fixture',responsibleSeller:'fixture',observedSku:'fixture',directAccessVerified:true,sameDomesticSkuVerified:true,displayedFormulaHash:hash,observedIngredients:[...f.ingredients],formulaProofUrl:url,identityBasis:'official_sku_cross_reference',unresolvedVersionConflict:false,checkedAt,functionalStatus:'none',ordinaryUseReviewed:true,unresolvedCautions:false,cautionReview:'synthetic review fixture',facts:alternateFacts};
+ assert.equal(evaluate({...x,evidence}).status,'hold');
+ const r=evaluate({...x,evidence,alternate});
+ assert.equal(r.status,'ready_for_integration');
+ for(const k of keys){assert.equal(r.draft.catalogAudit.assessmentBasis[k].sourceUrl,url);assert.equal(r.draft.catalogAudit.assessmentBasis[k].evidenceTier,'B');}
+ assert.equal(r.draft.sensitivitySafe,false);
+ assert.equal(r.draft.catalogAudit.internalAssessment.measuredHydration,false);
+ assert.equal(r.draft.catalogAudit.internalAssessment.measuredTolerability,false);
+ for(const patch of [{status:'pending'},{unresolvedVersionConflict:true},{unresolvedCautions:true},{observedIngredients:undefined},{observedIngredients:[...f.ingredients,'향료']},{directAccessVerified:false},{checkedAt:'2025-01-01'},{facts:{...alternateFacts,skinTarget:{...alternateFacts.skinTarget,value:'all'}}},{facts:{...alternateFacts,routineFormat:{...alternateFacts.routineFormat,value:'peel'}}},{facts:{...alternateFacts,precautions:{...alternateFacts.precautions,quote:'완전히 안전합니다'}}}]){
+   assert.equal(evaluate({...x,evidence,alternate:{...alternate,...patch}}).status,'hold');
+ }
+ const conflict={...alternate,facts:{...alternateFacts,skinTarget:{...alternateFacts.skinTarget,value:'oily'}}};
+ assert.equal(evaluate({...x,alternate:conflict}).status,'hold');
+ assert.equal(evaluate({...x,evidence,alternate,existing:{catalogAudit:{status:'recheck_hold'}}}).status,'hold');
+ assert.equal(evaluate({...x,evidence,alternate,excluded:true}).status,'excluded');
+});

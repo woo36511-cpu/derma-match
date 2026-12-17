@@ -4,27 +4,39 @@ const root=path.resolve(__dirname,'..'),old=require.extensions['.js'];
 require.extensions['.js']=(m,f)=>{if(!f.startsWith(path.join(root,'src')+path.sep))return old(m,f);m._compile(babel.transformSync(fs.readFileSync(f,'utf8'),{filename:f,babelrc:false,configFile:false,plugins:[require.resolve('@babel/plugin-transform-modules-commonjs')]}).code,f);};
 const {getSearchableCleanserEntries,getExcludedCleanserBalmAuditEntries}=require('../src/utils/routineLookup');
 const {products}=require('../src/data/products');
+const approvals=require('../src/data/catalogRecommendationApprovals.json');
 const {getProductEvidenceStatus}=require('../src/utils/productEvidence');
 const {readOfficialFormula}=require('../src/services/officialCosmetics');
 const {CLEANSER_SUBTYPES,classifyCleanser}=require('../src/utils/cleanserTaxonomy');
+const {getCleanserReviewedComparison}=require('../src/utils/cleanserReviewedComparison');
 const {getRankedCleanserGroups}=require('../src/utils/routineRecommendation');
 require.extensions['.js']=old;
 const byId=new Map(products.map(p=>[p.id,p]));
-const rows=Object.fromEntries(CLEANSER_SUBTYPES.map(k=>[k,{searchIds:0,publishedFormulaOrReviewedFlags:0,engineEvidenceEligible:0,nameCandidates:0}]));
+const rows=Object.fromEntries(CLEANSER_SUBTYPES.map(k=>[k,{searchIds:0,publishedFormulaOrReviewedFlags:0,engineEvidenceEligible:0,nameCandidates:0,officialReviewed:0,legacyCategory:0,conflicts:0,unconfirmed:0}]));
 const seen=new Set(),unknownQueue=[];let excluded=0;
 for(const p of getSearchableCleanserEntries()){
   if(seen.has(p.id))continue;seen.add(p.id);
   const q=byId.get(p.id),c=p.cleanserClassification??classifyCleanser(p);
   if(c.subCategory==='excluded_balm'){excluded++;continue;}
   if(c.subCategory==="unknown")unknownQueue.push({id:p.id,name:p.name,brand:p.brand,volume:p.volume??null,officialUrl:p.officialUrl??null,listingUrl:p.listingUrl??null,classificationBasis:c.classificationBasis});
-  const r=rows[c.subCategory];r.searchIds++;if(c.classificationBasis==='name_candidate')r.nameCandidates++;
+  const r=rows[c.subCategory];r.searchIds++;const basisField={name_candidate:'nameCandidates',official_format_reviewed:'officialReviewed',legacy_category:'legacyCategory',conflict:'conflicts',unconfirmed:'unconfirmed'}[c.classificationBasis];
+  if(!basisField)throw Error('unknown cleanser classification basis');r[basisField]++;
   const e=q&&getProductEvidenceStatus(q);
   if(e?.formulaVerified||readOfficialFormula(null,p))r.publishedFormulaOrReviewedFlags++;
   if(e?.eligible)r.engineEvidenceEligible++;
 }
+const runtimeReviewedComparisons=products.filter(p=>classifyCleanser(p)&&getProductEvidenceStatus(p).eligible).flatMap(p=>{const comparison=getCleanserReviewedComparison(p,getProductEvidenceStatus(p));return comparison?[{productId:p.id,lookupId:comparison.lookupId,formulaHash:comparison.formulaHash,subCategory:classifyCleanser(p).subCategory,application:comparison.application,performance:comparison.performance}]:[];});
+// Diagnostic only: distinguish missing runtime profiles from existing profiles blocked by the evidence gate.
+const runtimeDirectionCandidates=products.flatMap(p=>{
+  const lookupIds=[...new Set([p.id,...(p.legacyLookupIds??[])].filter(id=>typeof id==='string'&&/^(?:lookup:|listed:)/.test(id)))];
+  if(!lookupIds.length)return [];
+  const status=getProductEvidenceStatus(p),classification=classifyCleanser(p);
+  return [{productId:p.id,lookupIds,eligible:status.eligible,cleanserInScope:Boolean(classification&&classification.subCategory!=='excluded_balm'),issues:status.issues}];
+});
+const directionApprovalProfiles=approvals.map(p=>({lookupId:p.lookupId,status:p.catalogAudit?.status??null}));
 const scenarioGroups={};
 for(let level=1;level<=10;level++){const g=getRankedCleanserGroups(level,{basicOnly:true,mainConcern:'none',isSensitive:false,troubleScore:0});scenarioGroups[level]=Object.fromEntries(Object.entries(g).map(([k,v])=>[k,v.map(p=>p.id)]));}
 const excludedBalmEntries=[...new Map(getExcludedCleanserBalmAuditEntries().map(p=>[p.id,p])).values()];
 const searchIds=Object.values(rows).reduce((n,r)=>n+r.searchIds,0);
 if(unknownQueue.length!==rows.unknown.searchIds||searchIds+excluded!==seen.size)throw Error('search audit count mismatch');
-console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups},null,2));
+console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups,runtimeComparisonSubtypeVersion:1,runtimeReviewedComparisons,runtimeDirectionCandidates,directionApprovalProfiles},null,2));
