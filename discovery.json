@@ -109,17 +109,8 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedPages": 7,
-      "usefulPages": 6,
-      "emptyPages": [
-        "/shop/shopbrand.html?type=Y&xcode=016&sort=&page=1"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 32,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "biodance": {
       "name": "바이오던스",
@@ -559,8 +550,15 @@
     },
     "etude": {
       "name": "에뛰드",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 4,
+      "usefulPages": 4,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 23,
+      "listedPathsExhausted": true
     },
     "faceshop": {
       "name": "더페이스샵",
@@ -1481,18 +1479,8 @@
     },
     "sonatural": {
       "name": "쏘내추럴",
-      "checkedPages": 6,
-      "usefulPages": 4,
-      "emptyPages": [
-        "/shop/shopbrand.html?xcode=015&type=N&mcode=002",
-        "/shop/shopbrand.html?xcode=015&type=N&mcode=007"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 11,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "soonding": {
       "name": "순딩",
@@ -2082,7 +2070,7 @@
     },
     "etude": {
       "name": "에뛰드",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "usefulPages": 4,
       "fetchedListings": 23
     },
@@ -44215,7 +44203,7 @@
     "laroche-posay.us": 1797801992591
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "varihope",
       "bellflower",
@@ -44386,7 +44374,14 @@
       "dermatory",
       "torriden",
       "innisfree",
-      "skinfood"
+      "skinfood",
+      "logicallyskin",
+      "dalba",
+      "etude",
+      "beplain",
+      "avene",
+      "sonatural",
+      "sungboon"
     ]
   }
 }
