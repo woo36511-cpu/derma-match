@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:29:05.851Z",
-  "baseCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+  "updatedAt": "2026-12-19T23:44:36Z",
+  "baseCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "조선미녀",
+  "nextBrandKey": "주닥",
   "counts": {
     "queue": 475,
-    "brandsChecked": 355,
+    "brandsChecked": 356,
     "brandsFullyCovered": 31,
     "newCandidates": 386,
-    "pendingPublication": 255
+    "pendingPublication": 248
   },
   "brands": {
     "스콧해미쉬": {
@@ -2795,11 +2795,18 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-17T02:51:53.050Z",
+        "checkedAt": "2026-12-19T23:44:36Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "visibleProducts": 5,
         "lastPage": 1,
-        "observation": "Face Care 마지막 1페이지의 크림 5건이 기존 조사와 일치. 타 판매처 전수 범위는 기존 미확인 유지."
+        "matchedExistingIds": [
+          "lookup:bioturm:950",
+          "lookup:bioturm:951",
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061",
+          "lookup:bioturm:957"
+        ],
+        "observation": "기존 5건을 최신 main과 재대조. 독립 국내 판매처 전수는 미확인."
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -77445,7 +77452,13 @@
           "registration": "merged_main_pending_production",
           "pr": 1109,
           "prHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+          "production": {
+            "status": "verified",
+            "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+            "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+            "verifiedAt": "2026-12-19T23:44:36Z"
+          }
         },
         {
           "id": "listed:0950e4a13e521512ef3c70ca",
@@ -77465,7 +77478,12 @@
           "registration": "merged_main_pending_production",
           "pr": 1109,
           "prHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+            "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr"
+          }
         },
         {
           "id": "listed:afbf300c4e30af8f611d3c2d",
@@ -77485,7 +77503,13 @@
           "registration": "merged_main_pending_production",
           "pr": 1109,
           "prHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+          "production": {
+            "status": "verified",
+            "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+            "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+            "verifiedAt": "2026-12-19T23:44:36Z"
+          }
         },
         {
           "id": "listed:eb5a41ab0335e13bdaafaac3",
@@ -77505,7 +77529,12 @@
           "registration": "merged_main_pending_production",
           "pr": 1109,
           "prHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+            "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr"
+          }
         },
         {
           "id": "listed:992d7c72c6aaf24e45707031",
@@ -77525,7 +77554,12 @@
           "registration": "merged_main_pending_production",
           "pr": 1109,
           "prHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+            "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr"
+          }
         },
         {
           "id": "listed:894de3b3bb32b8e37fda1174",
@@ -77545,7 +77579,12 @@
           "registration": "merged_main_pending_production",
           "pr": 1109,
           "prHead": "e3c9e01ab68c128248ff6ee32f50d783b2ba4906",
-          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+          "mergeCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+          "production": {
+            "status": "deployed_awaiting_individual_ui_confirmation",
+            "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+            "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr"
+          }
         }
       ],
       "publication": {
@@ -77657,9 +77696,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         },
         {
           "id": "listed:734d2ade28035d72072aabd7",
@@ -77676,9 +77716,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         },
         {
           "id": "listed:b3971f62e571695dc8b64791",
@@ -77695,9 +77736,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         },
         {
           "id": "listed:54d9cc6dbeefc14e9287a491",
@@ -77714,9 +77756,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         },
         {
           "id": "listed:aeb74301695032684bd014e1",
@@ -77733,9 +77776,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         },
         {
           "id": "listed:7e085afef41f370b1e0d318e",
@@ -77752,9 +77796,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "temporarily_sold_out",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         },
         {
           "id": "listed:80a9ff99a27cdd7f58bef143",
@@ -77771,9 +77816,10 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_fresh_ci_in_progress",
-          "pr": 1113,
-          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+          "registration": "merged_main_pending_production",
+          "pr": 1115,
+          "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
         }
       ],
       "scopeExcluded": [
@@ -77791,10 +77837,10 @@
         }
       ],
       "publication": {
-        "pr": 1113,
+        "pr": 1115,
         "prHead": "b49328540bedd4c5386852dcb05928d7d4052733",
         "previousHead": "3203d7472949e04b5dd04447b7d6169d0d491003",
-        "status": "open_fresh_ci_in_progress",
+        "status": "merged_main_pending_production",
         "productionStatus": "not_merged",
         "currentHeadChecks": [
           {
@@ -77827,7 +77873,11 @@
             "status": "completed",
             "conclusion": "success"
           }
-        ]
+        ],
+        "head": "a62860e57c470729512474c6ad372e5cae8f99a4",
+        "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+        "regressionRunId": 50549439317,
+        "mainRegressionRunId": 50554978910
       }
     },
     "제이엠솔루션": {
@@ -77964,66 +78014,87 @@
         "status": "ledger_verified_pending_search_pr",
         "productionStatus": "not_merged"
       }
+    },
+    "조선미녀": {
+      "key": "조선미녀",
+      "brand": "조선미녀",
+      "aliases": [
+        "Beauty of Joseon",
+        "beautyofjoseon"
+      ],
+      "checkedAt": "2026-12-20",
+      "status": "partial",
+      "categories": {
+        "cleanser": "국내 공식 끝 1페이지. 인삼 오일, 청매실 세안제, 꽃담 필링젤은 기존 SKU, 미감 클렌징밤은 제외.",
+        "toner": "국내 공식 끝 1페이지. 맑은쌀 토너와 인삼 에센스워터는 기존 ID.",
+        "serum": "국내 공식 끝 1페이지. 세럼 6건은 기존 공식 검색 SKU.",
+        "moisturizer": "국내 공식 끝 1페이지. 기존 크림 SKU와 붉은 팥 워터젤(판매처 기존 listed ID)을 대조. 인삼아이크림은 눈가용으로 확인해 얼굴용 일반 보습제 누락 수에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.beautyofjoseon.co.kr/category/all/118/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3
+        },
+        {
+          "url": "https://www.beautyofjoseon.co.kr/product/list.html?cate_no=120",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.beautyofjoseon.co.kr/product/list.html?cate_no=121",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.beautyofjoseon.co.kr/product/list.html?cate_no=122",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.beautyofjoseon.co.kr/product/list.html?cate_no=123",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003923",
+          "status": "partial_public_rows_last_page_unconfirmed"
+        },
+        {
+          "url": "https://beautyofjoseon.co.kr/sitemap.xml",
+          "status": "not_readable_in_public_fetch"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관의 동적 전체 결과 및 마지막 페이지",
+        "공개 사이트맵의 범위"
+      ],
+      "candidates": [],
+      "publication": {
+        "status": "existing_category_correction_pr_open",
+        "pr": 1117,
+        "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-17T12:29:05.851Z",
+    "checkedAt": "2026-12-19T23:44:36Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-17T12:29:05.851Z",
-      "reason": "production_requested_in_current_slot_and_six_hours_not_elapsed",
-      "aliasDeploymentId": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
-      "aliasCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+      "checkedAt": "2026-12-19T23:44:36Z",
+      "reason": "minimum_six_hour_interval_not_reached",
+      "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+      "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
       "readyState": "READY",
-      "slotStartedAt": "2026-12-17T07:15:00.000Z",
-      "slotEndsAt": "2026-12-17T13:15:00.000Z",
-      "latestMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
-      "lastRequestAt": "2026-12-17T08:47:00.132Z",
-      "nextProductionEligibleAt": "2026-12-17T14:47:00.132Z",
-      "pendingPaths": [
-        "data/reviewed-retailer-formula-disclosures.json",
-        "scripts/qualification/evaluate.test.mjs",
-        "scripts/qualification/evidence-batches/graymelin-420-500ml-20261216-0950.json",
-        "scripts/qualification/evidence-batches/ofbase-194-20261216-1050.json",
-        "scripts/qualification/evidence-batches/ofbase-pdrn189-190-191-20261216-0850.json",
-        "scripts/qualification/evidence-batches/wonderbath-513-20261216-1654.json",
-        "src/data/catalogQualificationEvidence.json",
-        "src/data/cleanserOfficialFormats.json",
-        "src/data/listedFormulaSources.json",
-        "src/data/officialProductPhotos.json",
-        "src/data/productPhotoSources.json",
-        "src/data/retailRoutineLookup.json",
-        "src/data/verifiedRoutineFormulas.json",
-        "src/utils/cleanserTaxonomyAprilskin1304SearchIndex.test.js",
-        "src/utils/cleanserTaxonomyEssenherb549SearchIndex.test.js",
-        "src/utils/genabelleDomesticLookup.test.js",
-        "src/utils/germaineDomesticLookup.test.js",
-        "src/utils/infodplusSerumDomesticLookup.test.js",
-        "src/utils/intermissionInfodplusDomesticLookup.test.js",
-        "src/utils/isaknoxDomesticLookup.test.js",
-        "src/utils/isntreeDomesticLookup.test.js",
-        "src/utils/isntreeIntermissionDomesticFormula.test.js",
-        "src/utils/itsskinDomesticLookup.test.js",
-        "src/utils/jungsaemmoolDomesticLookup.test.js"
-      ],
-      "latestMainWorkflowRuns": [
-        {
-          "id": 50049978977,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        }
-      ],
-      "requestCreated": false,
-      "productionSearchVerifiedThisRun": 0,
-      "newestVerifiedCandidate": "118bb9db0c383f3037b2af70aa1eedb694907dbf",
-      "newestVerifiedCandidateWorkflowRuns": [
-        {
-          "id": 50045372425,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ]
+      "lastRequestAt": "2026-12-19T22:45:52.370Z",
+      "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
+      "slotStartedAt": "2026-12-19T19:15:00Z",
+      "slotEndsAt": "2026-12-20T01:15:00Z",
+      "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
+      "verifiedEarlierMainRunId": 50552021495,
+      "mainRegressionRunId": 50554978910,
+      "deploymentRequestedThisRound": false,
+      "previousFailureAllowsRequest": true
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -78090,7 +78161,7 @@
       "listed:992d7c72c6aaf24e45707031",
       "listed:894de3b3bb32b8e37fda1174"
     ],
-    "latestReadyProductionCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+    "latestReadyProductionCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
     "latestReadyProductionAt": "2026-12-17T08:47:38.777Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
@@ -78105,10 +78176,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-    "productionVerifiedAt": "2026-12-17T02:51:53.050Z",
+    "productionCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+    "productionVerifiedAt": "2026-12-19T23:44:36Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8795,
+    "productionCatalogCount": 8822,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -78126,8 +78197,22 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 114,
-    "productionDeploymentId": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
+    "productionDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
     "latestProductionRequest": {
+      "requestedAt": "2026-12-19T22:45:52.370Z",
+      "createdAt": "2026-12-19T22:45:52.370Z",
+      "sha": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+      "slotStartedAt": "2026-12-19T19:15:00Z",
+      "alias": "dearsince.vercel.app",
+      "target": "production",
+      "status": "ready_alias_and_representative_ui_verified",
+      "nextEligibleAt": "2026-12-20T04:45:52.370Z",
+      "observedExistingRequest": true,
+      "checkedAt": "2026-12-19T23:44:36Z",
+      "productionSearchVerifiedThisRun": 2
+    },
+    "previousProductionRequest": {
       "requestedAt": "2026-12-17T08:46:58.000Z",
       "createdAt": "2026-12-17T08:47:00.132Z",
       "sha": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
@@ -78143,27 +78228,11 @@
       "readyAt": "2026-12-17T08:47:38.777Z",
       "checkedAt": "2026-12-17T08:53:12.321Z"
     },
-    "previousProductionRequest": {
-      "requestedAt": "2026-12-17T02:46:27.000Z",
-      "createdAt": "2026-12-17T02:46:29.258Z",
-      "sha": "484179561076a524a9daf6f209744d8f8e2f462b",
-      "slotStartedAt": "2026-12-17T01:15:00.000Z",
-      "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
-      "alias": "dearsince.vercel.app",
-      "target": "production",
-      "status": "ready_alias_and_representative_ui_verified",
-      "deploymentCreated": true,
-      "nextEligibleAt": "2026-12-17T08:46:29.258Z",
-      "mainWorkflowRunId": 49956899217,
-      "productionSearchVerifiedThisRun": 3,
-      "readyAt": "2026-12-17T02:47:02.899Z",
-      "checkedAt": "2026-12-17T02:51:53.050Z"
-    },
-    "nextProductionEligibleAt": "2026-12-17T14:47:00.132Z",
+    "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
-    "aliasCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-    "aliasCheckedAt": "2026-12-17T08:53:12.321Z",
+    "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+    "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+    "aliasCheckedAt": "2026-12-19T23:44:36Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -78652,7 +78721,7 @@
     ],
     "latestFailedProductionRequest": null,
     "lastProductionRequestCheckAt": "2026-12-17T04:45:13.977Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
@@ -78998,24 +79067,32 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-17T08:53:12.321Z",
-      "commit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-      "deploymentId": "dpl_CapUjjgB54tWaNvUHuZZxw166M9t",
+      "verifiedAt": "2026-12-19T23:44:36Z",
+      "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
       "domain": "dearsince.vercel.app",
-      "catalogDisplayedCount": 8801,
+      "catalogDisplayedCount": 8822,
       "samples": [
         {
-          "id": "listed:f0d3413c481921eaa41c1460",
-          "name": "인터미션 레스트 업 세럼크림 70ml",
-          "category": "moisturizer",
-          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+          "id": "listed:bcbf63e25ab14e1d458fa21a",
+          "name": "제나벨 핑크 클라우드 클렌징 폼",
+          "volume": "150ml",
+          "category": "cleanser",
+          "observed": "운영 검색 결과와 내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:afbf300c4e30af8f611d3c2d",
+          "name": "제나벨 아쿠아포린 인텐스 크림 토너",
+          "volume": "120ml",
+          "category": "toner",
+          "observed": "운영 검색 결과와 내 루틴에 담기 표시"
         }
       ],
       "formulaSamples": [
         {
           "id": "listed:e03084c1667ab31b2b32d5b6",
-          "name": "유리피부 비피다 딥 클렌징 오일 300ml",
-          "observed": "운영 검색에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
+          "name": "유리피부 비피다 딥 클렌징 오일",
+          "observed": "국내 전성분 확인됨과 내 루틴에 담기 표시"
         }
       ],
       "allProductsVerified": false
@@ -79309,41 +79386,48 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-17T12:29:05.851Z",
+    "checkedAt": "2026-12-19T23:44:36Z",
     "checkedBrands": [
-      "제이엠솔루션"
+      "조선미녀"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 4,
-    "newCandidateProductLines": [
-      "제이엠솔루션 어성초 모이스처 클렌징 젤",
-      "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
-      "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
-      "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
+    "recheckedBrands": [
+      "비오투름"
     ],
-    "mainSearchRegistered": [],
-    "productionSearchVerified": [],
-    "nextBrandKey": "조선미녀",
+    "newCandidates": 0,
+    "mainSearchRegistered": [
+      "listed:5b3f845d822fc91b94e0ebdf",
+      "listed:734d2ade28035d72072aabd7",
+      "listed:b3971f62e571695dc8b64791",
+      "listed:54d9cc6dbeefc14e9287a491",
+      "listed:aeb74301695032684bd014e1",
+      "listed:7e085afef41f370b1e0d318e",
+      "listed:80a9ff99a27cdd7f58bef143"
+    ],
+    "productionSearchVerified": [
+      "listed:bcbf63e25ab14e1d458fa21a",
+      "listed:afbf300c4e30af8f611d3c2d"
+    ],
+    "nextBrandKey": "주닥",
     "blockedSources": [],
     "unconfirmedSources": [
-      "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
-      "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
-      "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+      "올리브영 브랜드관의 동적 전체 결과 및 마지막 페이지",
+      "공개 사이트맵의 범위"
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 355,
+      "brandsChecked": 356,
       "brandsFullyCovered": 31,
       "newCandidates": 386,
-      "pendingPublication": 255,
-      "percent": 74.7
+      "pendingPublication": 248,
+      "percent": 74.9
     },
-    "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
+    "latestObservedMain": "a47baabe0a81304af63a0048c61812762f888ec7",
     "searchPrs": [
       {
-        "pr": 1113,
-        "head": "b49328540bedd4c5386852dcb05928d7d4052733",
-        "status": "open_fresh_ci_in_progress",
+        "pr": 1115,
+        "head": "a62860e57c470729512474c6ad372e5cae8f99a4",
+        "status": "merged_main_pending_production",
+        "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
         "lookupIds": [
           "listed:5b3f845d822fc91b94e0ebdf",
           "listed:734d2ade28035d72072aabd7",
@@ -79353,40 +79437,115 @@
           "listed:7e085afef41f370b1e0d318e",
           "listed:80a9ff99a27cdd7f58bef143"
         ],
-        "currentHeadChecks": [
-          {
-            "id": 50050064119,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50050064000,
-            "name": "Cleanser subtype and usage audit",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50050064047,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50050063989,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50050064097,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          }
+        "regressionRunId": 50549439317,
+        "mainRegressionRunId": 50554978910
+      },
+      {
+        "pr": 1117,
+        "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+        "status": "open_ci_in_progress",
+        "lookupIds": [
+          "listed:a8e66862519618cd58063d27"
         ]
       }
-    ]
+    ],
+    "production": {
+      "checkedAt": "2026-12-19T23:44:36Z",
+      "reason": "minimum_six_hour_interval_not_reached",
+      "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+      "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "readyState": "READY",
+      "lastRequestAt": "2026-12-19T22:45:52.370Z",
+      "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
+      "slotStartedAt": "2026-12-19T19:15:00Z",
+      "slotEndsAt": "2026-12-20T01:15:00Z",
+      "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
+      "verifiedEarlierMainRunId": 50552021495,
+      "mainRegressionRunId": 50554978910,
+      "deploymentRequestedThisRound": false,
+      "previousFailureAllowsRequest": true
+    },
+    "previousBatch": {
+      "checkedAt": "2026-12-17T12:29:05.851Z",
+      "checkedBrands": [
+        "제이엠솔루션"
+      ],
+      "recheckedBrands": [],
+      "newCandidates": 4,
+      "newCandidateProductLines": [
+        "제이엠솔루션 어성초 모이스처 클렌징 젤",
+        "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
+        "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
+        "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
+      ],
+      "mainSearchRegistered": [],
+      "productionSearchVerified": [],
+      "nextBrandKey": "조선미녀",
+      "blockedSources": [],
+      "unconfirmedSources": [
+        "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
+        "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
+        "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+      ],
+      "cumulativeProgress": {
+        "queue": 475,
+        "brandsChecked": 355,
+        "brandsFullyCovered": 31,
+        "newCandidates": 386,
+        "pendingPublication": 255,
+        "percent": 74.7
+      },
+      "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "searchPrs": [
+        {
+          "pr": 1113,
+          "head": "b49328540bedd4c5386852dcb05928d7d4052733",
+          "status": "open_fresh_ci_in_progress",
+          "lookupIds": [
+            "listed:5b3f845d822fc91b94e0ebdf",
+            "listed:734d2ade28035d72072aabd7",
+            "listed:b3971f62e571695dc8b64791",
+            "listed:54d9cc6dbeefc14e9287a491",
+            "listed:aeb74301695032684bd014e1",
+            "listed:7e085afef41f370b1e0d318e",
+            "listed:80a9ff99a27cdd7f58bef143"
+          ],
+          "currentHeadChecks": [
+            {
+              "id": 50050064119,
+              "name": "Basic care approval contract review",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50050064000,
+              "name": "Cleanser subtype and usage audit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50050064047,
+              "name": "Qualification approval proposal",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50050063989,
+              "name": "Product and app regression checks",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50050064097,
+              "name": "Qualification evidence dry run",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
   },
   "formulaReviewHandoffs": [
     {
@@ -80580,6 +80739,76 @@
       "observedAt": "2026-12-17T12:29:05.851Z",
       "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
       "status": "search_candidate_pending_registration_and_formula_review"
+    },
+    {
+      "id": "listed:5b3f845d822fc91b94e0ebdf",
+      "brand": "제로이드",
+      "sourceProductId": "329",
+      "volume": "200ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=329",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:734d2ade28035d72072aabd7",
+      "brand": "제로이드",
+      "sourceProductId": "326",
+      "volume": "100ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=326",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:b3971f62e571695dc8b64791",
+      "brand": "제로이드",
+      "sourceProductId": "319",
+      "volume": "160ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=319",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:54d9cc6dbeefc14e9287a491",
+      "brand": "제로이드",
+      "sourceProductId": "324",
+      "volume": "160ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=324",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:aeb74301695032684bd014e1",
+      "brand": "제로이드",
+      "sourceProductId": "331",
+      "volume": "50ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=331",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:7e085afef41f370b1e0d318e",
+      "brand": "제로이드",
+      "sourceProductId": "333",
+      "volume": "30ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=333",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:80a9ff99a27cdd7f58bef143",
+      "brand": "제로이드",
+      "sourceProductId": "367",
+      "volume": "100ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=367",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "mainCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "status": "merged_search_pending_formula_review"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -80996,7 +81225,7 @@
       "nextAction": "검색 분류 또는 범위 제외 검토 및 기존 루틴 ID 회귀 검증."
     },
     "unlabeledMdCreams": {
-      "status": "fix_pr_open_fresh_ci_in_progress",
+      "status": "merged_main_pending_production",
       "observedAt": "2026-12-17T12:09:45.427Z",
       "baseCommit": "118bb9db0c383f3037b2af70aa1eedb694907dbf",
       "affected": [
@@ -81015,8 +81244,33 @@
       ],
       "rootCause": "상품명에 의료기기 문구 없이 MD 약칭만 있어 기존 규제 품목 정규식과 명시 ID 목록에서 누락.",
       "correction": "두 ID를 규제 범위 목록에 추가해 일반 화장품 검색에서는 숨기고 ID 기반 저장 루틴 복원은 유지하는 회귀 테스트 추가.",
-      "pr": 1113,
-      "prHead": "b49328540bedd4c5386852dcb05928d7d4052733"
+      "pr": 1115,
+      "prHead": "a62860e57c470729512474c6ad372e5cae8f99a4",
+      "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7"
+    },
+    "beautyOfJoseonRedBeanWaterGel": {
+      "status": "fix_pr_open_ci_in_progress",
+      "observedAt": "2026-12-19T23:44:36Z",
+      "baseCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+      "affected": [
+        {
+          "id": "listed:a8e66862519618cd58063d27",
+          "brand": "조선미녀",
+          "name": "조선미녀 붉은 팥 수분 워터 젤 100ml",
+          "sourceProductId": "20",
+          "retailProductId": "A000000188598",
+          "keepSavedLookup": true
+        }
+      ],
+      "sourceUrls": [
+        "https://www.beautyofjoseon.co.kr/product/list.html?cate_no=123",
+        "https://www.beautyofjoseon.co.kr/product/detail.html?product_no=20",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000188598"
+      ],
+      "rootCause": "국내 공식몰의 크림 분류와 기존 올리브영 수집 행의 토너 분류가 다름.",
+      "correction": "기존 ID·구매 링크 유지. 로션·크림 필터 및 저장 루틴 복원 테스트.",
+      "pr": 1117,
+      "prHead": "573f53c41b1f779c039337f7632b8b3a8b53fc07"
     }
   },
   "followUpBrandKeys": [
