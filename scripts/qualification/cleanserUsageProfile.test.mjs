@@ -49,3 +49,24 @@ test('explicitly prohibited or unnecessary instructions are unknown, never posit
  const positive=read('마른 얼굴에 바르고 화장솜으로 닦은 후 유화하고 물로 헹굼');
  for(const key of ['dryFace','cottonPad','emulsify','rinse'])assert.equal(positive.application[key],true,key);
 });
+
+
+test('stage labels require reviewed current product-specific evidence, never a subtype or a preceding step',()=>{
+ const role=(quote,extra={})=>({...sample.evidence.facts.useDirections,value:'cleansing',quote,...extra});
+ const read=(roleFact,value=sample.evidence.facts.useDirections.value,quote=sample.evidence.facts.useDirections.quote)=>readUsageProfile({...sample,evidence:{...sample.evidence,facts:{useDirections:{...sample.evidence.facts.useDirections,value,quote},...(roleFact?{role:roleFact}:{})}}});
+ const unknown={firstCleanse:null,secondCleanse:null,standalone:null};
+ assert.deepEqual(read().stage,unknown);
+ for(const [label,key] of [['1차 세안제','firstCleanse'],['2차 세안제','secondCleanse'],['단독 세안 가능','standalone']]){
+  assert.deepEqual(read(role(label)).stage,{...unknown,[key]:true});
+  assert.deepEqual(read(undefined,label,label).stage,{...unknown,[key]:true});
+ }
+ assert.deepEqual(read(role('1차 세안제',{checkedAt:'2026-01-01'})).stage,unknown);
+ assert.deepEqual(read(role('1차 세안제',{sourceUrl:'https://other.example/product'})).stage,unknown);
+ assert.deepEqual(read(role('1차 세안제',{verification:'candidate'})).stage,unknown);
+ assert.deepEqual(read(undefined,'1차 세안 후 사용','1차 세안 후 사용').stage,unknown);
+ assert.deepEqual(read(undefined,'단독 세안 가능','물로 헹굼').stage,unknown);
+ assert.deepEqual(read(role('1차 세안제'),'2차 세안제','2차 세안제').stage,unknown);
+ assert.deepEqual(read(role('1차 세안제'),'1차 세안제로 사용하지 마세요').stage,unknown);
+ assert.deepEqual(read(role('단독 세안 가능'),'이중 세안 필요').stage,unknown);
+ assert.ok(Object.values(read(role('1차 세안제')).performance).every(x=>x===null));
+});
