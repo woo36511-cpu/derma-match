@@ -41,6 +41,24 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash&&never.length===0;
  };
  const proposalArgs={registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now};
+ // Replay the December 20 append-only proposal using the actual planner and selectors.
+ const proposedIds=["listed:550e659b7334a86d67aaa70d","listed:c7c76ac70457d78fe493c26a","listed:f412bfc59c8bc0901f8e837e","lookup:fation:1022"];
+ const proposedRecords=registry.records.filter(x=>proposedIds.includes(x.lookupId));
+ expect(proposedRecords.map(x=>x.lookupId)).toEqual(proposedIds);
+ const preProposalRegistry={...registry,records:registry.records.filter(x=>!proposedIds.includes(x.lookupId))};
+ const replay=await proposeBasicCareApprovals({...proposalArgs,registry:preProposalRegistry,allowPractical:true});
+ expect(replay.added.filter(x=>proposedIds.includes(x.lookupId))).toEqual(proposedRecords);
+ const proposedDry=await select(registry.records);
+ const proposedBalanced=await selectTarget(registry.records,"balanced"),proposedOily=await selectTarget(registry.records,"oily");
+ for(const record of proposedRecords){
+  const candidate=proposedDry.find(p=>p.id===record.lookupId);
+  expect(candidate).toMatchObject({formulaHash:record.formulaHash,hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+  expect(await experienceCheck(candidate,formulas[record.lookupId])).toBe(true);
+  expect([...proposedBalanced,...proposedOily].some(p=>p.id===record.lookupId)).toBe(false);
+ }
+ expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,priorProductReaction:true},records:registry.records,fingerprint,now})).some(p=>proposedIds.includes(p.id))).toBe(false);
+ console.log("DEC20_BASIC_APPROVAL_REPLAY "+JSON.stringify({matched:proposedIds,previousEligible:(await select(preProposalRegistry.records)).length,proposedEligible:proposedDry.length,productionEffect:"none"}));
+
  const previous=await proposeBasicCareApprovals(proposalArgs);
  const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
  expect(result.added.slice(0,previous.added.length)).toEqual(previous.added);
