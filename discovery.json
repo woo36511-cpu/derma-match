@@ -78,15 +78,8 @@
     },
     "aprilskin": {
       "name": "에이프릴스킨",
-      "checkedPages": 1,
-      "usefulPages": 1,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 18,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "ariul": {
       "name": "아리얼",
@@ -159,24 +152,28 @@
     },
     "banobagi": {
       "name": "바노바기",
-      "checkedPages": 10,
-      "usefulPages": 10,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 23,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "beautyofjoseon": {
       "name": "조선미녀",
-      "checkedPages": 18,
-      "usefulPages": 18,
+      "checkedPages": 6,
+      "usefulPages": 6,
       "emptyPages": [],
       "blockedPaths": [],
       "unavailablePaths": [
-        "/sitemap.xml"
+        "/sitemap.xml",
+        "/product/list.html?cate_no=124",
+        "/product/list.html?cate_no=71&page=1",
+        "/product/list.html?cate_no=71&page=2",
+        "/product/list.html?cate_no=71&page=3",
+        "/product/list.html?cate_no=118&page=1",
+        "/product/list.html?cate_no=118&page=2",
+        "/product/list.html?cate_no=118&page=3",
+        "/product/list.html?cate_no=120&page=1",
+        "/product/list.html?cate_no=121&page=1",
+        "/product/list.html?cate_no=122&page=1",
+        "/product/list.html?cate_no=123&page=1"
       ],
       "unsupportedPaths": [],
       "deferredPaths": [],
@@ -764,18 +761,22 @@
     },
     "droracle": {
       "name": "닥터오라클",
-      "checkedPages": 6,
-      "usefulPages": 4,
-      "emptyPages": [
+      "checkedPages": 0,
+      "usefulPages": 0,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [
+        "/product/list.html?cate_no=361&page=1",
+        "/product/list.html?cate_no=361&page=2",
+        "/product/list.html?cate_no=361&page=3",
+        "/product/list.html?cate_no=361&page=4",
         "/product/list.html?cate_no=361&page=5",
         "/product/list.html?cate_no=361&page=6"
       ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 25,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "drplinus": {
       "name": "닥터플리너스",
@@ -1051,15 +1052,8 @@
     },
     "hanyul": {
       "name": "한율",
-      "checkedPages": 2,
-      "usefulPages": 2,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 26,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "heimish": {
       "name": "헤이미쉬",
@@ -1945,15 +1939,8 @@
     },
     "realbarrier": {
       "name": "리얼베리어",
-      "checkedPages": 6,
-      "usefulPages": 6,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 36,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "rejuran": {
       "name": "리쥬란 코스메틱",
@@ -2297,17 +2284,8 @@
     },
     "tirtir": {
       "name": "티르티르",
-      "checkedPages": 2,
-      "usefulPages": 1,
-      "emptyPages": [
-        "/"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 18,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "tocobo": {
       "name": "토코보",
@@ -2466,22 +2444,19 @@
     },
     "yadah": {
       "name": "야다",
-      "checkedPages": 4,
-      "usefulPages": 2,
-      "emptyPages": [
-        "/product/list.html?cate_no=100&page=3",
-        "/product/list.html?cate_no=100&page=4"
-      ],
+      "checkedPages": 0,
+      "usefulPages": 0,
+      "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
+      "unavailablePaths": [
         "/product/list.html?cate_no=100&page=1",
         "/product/list.html?cate_no=100&page=2",
         "/product/list.html?cate_no=100&page=3",
         "/product/list.html?cate_no=100&page=4"
       ],
+      "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 15,
+      "fetchedListings": 0,
       "listedPathsExhausted": false
     },
     "yonka": {
@@ -2606,7 +2581,7 @@
     "beautyofjoseon": {
       "name": "조선미녀",
       "checkedAt": "2026-12-20",
-      "usefulPages": 18,
+      "usefulPages": 6,
       "fetchedListings": 21
     },
     "belif": {
@@ -44926,7 +44901,15 @@
     "drdifferent.com": 1797789275920,
     "naosmall.kr": 1797789276426,
     "easydew.co.kr": 1797789276905,
-    "abib.com": 1797789277499
+    "abib.com": 1797789277499,
+    "aprilskin.com": 1797789277663,
+    "myrealbarrier.co.kr": 1797789277815,
+    "droracle.co.kr": 1797789278532,
+    "banobagicosmetic.com": 1797789278546,
+    "beautyofjoseon.co.kr": 1797789280243,
+    "tirtir.co.kr": 1797789280940,
+    "hanyul.com": 1797789281151,
+    "yadah.co.kr": 1797789281302
   },
   "resume": {
     "incomplete": true,
@@ -45080,7 +45063,17 @@
       "etude",
       "bioderma",
       "easydew",
-      "abib"
+      "abib",
+      "aprilskin",
+      "realbarrier",
+      "droracle",
+      "banobagi",
+      "beautyofjoseon",
+      "thera",
+      "dermatory",
+      "tirtir",
+      "hanyul",
+      "yadah"
     ]
   }
 }
