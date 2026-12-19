@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:44:36Z",
+  "updatedAt": "2026-12-19T23:45:17Z",
   "baseCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
   "queue": [
     {
@@ -79093,6 +79093,11 @@
           "id": "listed:e03084c1667ab31b2b32d5b6",
           "name": "유리피부 비피다 딥 클렌징 오일",
           "observed": "국내 전성분 확인됨과 내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:6a38d2c607b074020954afba",
+          "name": "이즈앤트리 플럼 펩타이드 부스터 2000S 50ml",
+          "observed": "이번 운영 커밋의 실제 검색 화면에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
         }
       ],
       "allProductsVerified": false
@@ -79446,7 +79451,14 @@
         "status": "open_ci_in_progress",
         "lookupIds": [
           "listed:a8e66862519618cd58063d27"
-        ]
+        ],
+        "regression": {
+          "id": 50555222645,
+          "status": "in_progress",
+          "result": null,
+          "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+          "attempt": 1
+        }
       }
     ],
     "production": {
@@ -79464,7 +79476,14 @@
       "verifiedEarlierMainRunId": 50552021495,
       "mainRegressionRunId": 50554978910,
       "deploymentRequestedThisRound": false,
-      "previousFailureAllowsRequest": true
+      "previousFailureAllowsRequest": true,
+      "mainRegressionStatus": {
+        "id": 50554978910,
+        "status": "in_progress",
+        "result": null,
+        "head": "a47baabe0a81304af63a0048c61812762f888ec7",
+        "attempt": 1
+      }
     },
     "previousBatch": {
       "checkedAt": "2026-12-17T12:29:05.851Z",
@@ -79545,6 +79564,17 @@
           ]
         }
       ]
+    },
+    "publicationRecovery": {
+      "pr": 1116,
+      "readOnlyReplay": {
+        "id": 50549573589,
+        "status": "in_progress",
+        "result": null,
+        "head": "1ff4c435d21f962de6a96c50b3d2ab69bd62a33b",
+        "attempt": 2
+      },
+      "previousAttemptConclusion": "cancelled"
     }
   },
   "formulaReviewHandoffs": [
@@ -81270,7 +81300,14 @@
       "rootCause": "국내 공식몰의 크림 분류와 기존 올리브영 수집 행의 토너 분류가 다름.",
       "correction": "기존 ID·구매 링크 유지. 로션·크림 필터 및 저장 루틴 복원 테스트.",
       "pr": 1117,
-      "prHead": "573f53c41b1f779c039337f7632b8b3a8b53fc07"
+      "prHead": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+      "productionObservation": {
+        "checkedAt": "2026-12-19T23:45:17Z",
+        "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+        "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+        "shownCategory": "토너·패드·미스트",
+        "routineButtonVisible": true
+      }
     }
   },
   "followUpBrandKeys": [
