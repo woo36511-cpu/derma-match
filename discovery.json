@@ -232,17 +232,8 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedPages": 7,
-      "usefulPages": 6,
-      "emptyPages": [
-        "/shop/shopbrand.html?type=Y&xcode=016&sort=&page=2"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 26,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "biodance": {
       "name": "바이오던스",
@@ -280,15 +271,18 @@
     },
     "bioturm": {
       "name": "비오투름",
-      "checkedPages": 4,
-      "usefulPages": 4,
+      "checkedPages": 2,
+      "usefulPages": 2,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/category/best-seller/115/?page=1",
+        "/product/list.html?cate_no=116&page=1"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
       "fetchedListings": 5,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false
     },
     "blab": {
       "name": "비랩",
@@ -1155,7 +1149,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 15,
+      "fetchedListings": 16,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -1545,20 +1539,19 @@
     },
     "medipeel": {
       "name": "메디필",
-      "checkedPages": 18,
-      "usefulPages": 15,
+      "checkedPages": 12,
+      "usefulPages": 10,
       "emptyPages": [
         "/product/list.html?cate_no=795&page=7",
-        "/product/list.html?cate_no=795&page=9",
-        "/product/list.html?cate_no=795&page=11"
+        "/product/list.html?cate_no=795&page=9"
       ],
       "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
-        "/product/list.html?cate_no=795&page=16"
+      "unavailablePaths": [
+        "/product/list.html?cate_no=795&page=11"
       ],
+      "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 99,
+      "fetchedListings": 97,
       "listedPathsExhausted": false
     },
     "menokin": {
@@ -1791,15 +1784,18 @@
     },
     "onething": {
       "name": "원씽",
-      "checkedPages": 15,
-      "usefulPages": 15,
+      "checkedPages": 1,
+      "usefulPages": 1,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/category/category/43/",
+        "/category/ingredient/44/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 26,
-      "listedPathsExhausted": true
+      "fetchedListings": 19,
+      "listedPathsExhausted": false
     },
     "ongredients": {
       "name": "온그리디언츠",
@@ -2125,18 +2121,8 @@
     },
     "sonatural": {
       "name": "쏘내추럴",
-      "checkedPages": 6,
-      "usefulPages": 4,
-      "emptyPages": [
-        "/shop/shopbrand.html?xcode=015&type=N&mcode=002",
-        "/shop/shopbrand.html?xcode=015&type=N&mcode=007"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 11,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "soonding": {
       "name": "순딩",
@@ -2634,7 +2620,7 @@
     "bioturm": {
       "name": "비오투름",
       "checkedAt": "2026-12-20",
-      "usefulPages": 4,
+      "usefulPages": 2,
       "fetchedListings": 5
     },
     "blab": {
@@ -2997,7 +2983,7 @@
       "name": "이니스프리",
       "checkedAt": "2026-12-20",
       "usefulPages": 5,
-      "fetchedListings": 15
+      "fetchedListings": 16
     },
     "inyoe": {
       "name": "인요에",
@@ -3152,8 +3138,8 @@
     "medipeel": {
       "name": "메디필",
       "checkedAt": "2026-12-20",
-      "usefulPages": 15,
-      "fetchedListings": 99
+      "usefulPages": 10,
+      "fetchedListings": 97
     },
     "menokin": {
       "name": "메노킨",
@@ -3254,8 +3240,8 @@
     "onething": {
       "name": "원씽",
       "checkedAt": "2026-12-20",
-      "usefulPages": 15,
-      "fetchedListings": 26
+      "usefulPages": 1,
+      "fetchedListings": 19
     },
     "ongredients": {
       "name": "온그리디언츠",
@@ -26774,7 +26760,7 @@
       "brandAlias": "MEDI-PEEL",
       "category": "serum",
       "volume": "30ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=1224",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%ED%86%A1%EC%8A%A4-%EB%B3%B4%EB%A5%B4-%EC%95%B0%ED%94%8C-30ml/1224/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202506/f4032dd8d14a17ac107f696e076f5f8a.jpg"
     },
     {
@@ -26805,12 +26791,12 @@
     },
     {
       "id": "lookup:medipeel:1474",
-      "name": "메디필 펩타이드9 아쿠아 에센스 토너 - 병 이미지를 보여주는 스킨케어 제품",
+      "name": "메디필 펩타이드9 아쿠아 에센스 토너",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "toner",
       "volume": "250ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=1474",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C9-%EC%95%84%EC%BF%A0%EC%95%84-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-250ml/1474/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202506/219d2c2a7e54fcc6f3ea97f2bc58a840.jpg"
     },
     {
@@ -27428,7 +27414,7 @@
       "brandAlias": "MEDI-PEEL",
       "category": "toner",
       "volume": "300ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=3475",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%AC%BC%ED%86%A1%EC%8A%A4-%ED%86%A0%EB%84%88-300ml/3475/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202610/92dca843c5ac8c70f89266be273c6479.jpg"
     },
     {
@@ -27545,80 +27531,80 @@
     },
     {
       "id": "lookup:medipeel:4056",
-      "name": "메디필 물톡스 PDRN 피디알엔 히알 드롭 겔 크림",
+      "name": "메디필 물톡스 pdrn 피디알엔 히알 드롭 겔 크림",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "moisturizer",
       "volume": "50g",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4056",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%AC%BC%ED%86%A1%EC%8A%A4-pdrn-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%9E%88%EC%95%8C-%EB%93%9C%EB%A1%AD-%EA%B2%94-%ED%81%AC%EB%A6%BC-50g/4056/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202611/8123b206efeab671b99978a6abc15b54.jpg"
     },
     {
       "id": "lookup:medipeel:4077",
-      "name": "메디필 멜라논엑스 앰플 RX",
+      "name": "메디필 멜라논엑스 앰플 rx",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "serum",
       "volume": "30ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4077",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A9%9C%EB%9D%BC%EB%85%BC%EC%97%91%EC%8A%A4-%EC%95%B0%ED%94%8C-rx-30ml/4077/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202511/cfa12a7ded29cc1e7ce9bec5d2126904.jpg"
     },
     {
       "id": "lookup:medipeel:4078",
-      "name": "메디필 피토 이엑스 PDRN 피디알엔 리프팅 샷 드롭 겔 크림",
+      "name": "메디필 피토 이엑스 pdrn 피디알엔 리프팅 샷 드롭 겔 크림",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "moisturizer",
       "volume": "50g",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4078",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%94%BC%ED%86%A0-%EC%9D%B4%EC%97%91%EC%8A%A4-pdrn-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%83%B7-%EB%93%9C%EB%A1%AD-%EA%B2%94-%ED%81%AC%EB%A6%BC-50g/4078/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202612/d49553a6747c5f862c1a13b9e1f29b53.jpg"
     },
     {
       "id": "lookup:medipeel:4110",
-      "name": "메디필 멜라논엑스 크림 2.0",
+      "name": "메디필 멜라논엑스 크림 20",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "moisturizer",
       "volume": "30ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4110",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A9%9C%EB%9D%BC%EB%85%BC%EC%97%91%EC%8A%A4-%ED%81%AC%EB%A6%BC-20-30ml/4110/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202510/e98c3084139c7ac57e4075dca8145416.jpg"
     },
     {
       "id": "lookup:medipeel:4116",
-      "name": "메디필 피토 이엑스 PDRN 피디알엔 마이크로 샷 파우더 클렌저",
+      "name": "메디필 피토 이엑스 pdrn 피디알엔 마이크로 샷 파우더 클렌저",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "cleanser",
       "volume": "70g",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4116",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%94%BC%ED%86%A0-%EC%9D%B4%EC%97%91%EC%8A%A4-pdrn-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C-%EC%83%B7-%ED%8C%8C%EC%9A%B0%EB%8D%94-%ED%81%B4%EB%A0%8C%EC%A0%80-70g/4116/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202511/856256d884de80c55150e6c6fdb1bc61.jpg"
     },
     {
       "id": "lookup:medipeel:4129",
-      "name": "메디필 프리미엄 콜라겐 나이테 마사지 크림 스틱 1.0",
+      "name": "메디필 프리미엄 콜라겐 나이테 마사지 크림 스틱 10",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "moisturizer",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4129",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%82%98%EC%9D%B4%ED%85%8C-%EB%A7%88%EC%82%AC%EC%A7%80-%ED%81%AC%EB%A6%BC-%EC%8A%A4%ED%8B%B1-10/4129/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202611/1e2c770116869a0f96735e6584530ed1.jpg"
     },
     {
       "id": "lookup:medipeel:4206",
-      "name": "메디필 멜라논엑스 앰플 18.9",
+      "name": "메디필 멜라논엑스 앰플 189",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "serum",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4206",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A9%9C%EB%9D%BC%EB%85%BC%EC%97%91%EC%8A%A4-%EC%95%B0%ED%94%8C-189/4206/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202612/468a3cb8f848001bbb3d0b5a6b0d992f.jpg"
     },
     {
       "id": "lookup:medipeel:4219",
-      "name": "메디필 멜라논엑스 바운스 샷 앰플 RX",
+      "name": "메디필 멜라논엑스 바운스 샷 앰플 rx",
       "brand": "메디필",
       "brandAlias": "MEDI-PEEL",
       "category": "serum",
       "volume": "20ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4219",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%A9%9C%EB%9D%BC%EB%85%BC%EC%97%91%EC%8A%A4-%EB%B0%94%EC%9A%B4%EC%8A%A4-%EC%83%B7-%EC%95%B0%ED%94%8C-rx-20ml/4219/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202603/c149830f74d9db7376bb32486becfecf.jpg"
     },
     {
@@ -27638,7 +27624,7 @@
       "brandAlias": "MEDI-PEEL",
       "category": "toner",
       "volume": "150ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4299",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%9E%88%EC%95%8C-%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%8B%B0%ED%86%A1%EC%8A%A4-%ED%86%A0%EB%84%88-150ml/4299/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202506/e74ad90957035a3242abe51e2c4d63cd.jpg"
     },
     {
@@ -27648,7 +27634,7 @@
       "brandAlias": "MEDI-PEEL",
       "category": "moisturizer",
       "volume": "50ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4300",
+      "officialUrl": "https://www.medipeel.co.kr/product/%ED%9E%88%EC%95%8C-%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%8B%B0%ED%86%A1%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/4300/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202506/c6177e313f7103b606652d2f4b5cebc2.jpg"
     },
     {
@@ -27659,7 +27645,7 @@
       "category": "serum",
       "volume": "30ml",
       "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4307",
-      "image": "https://www.medipeel.co.kr/web/product/medium/202612/d142aeb9c2ccb841169685504db031f9.jpg"
+      "image": "https://medipeel.co.kr/web/product/medium/202612/d142aeb9c2ccb841169685504db031f9.jpg"
     },
     {
       "id": "lookup:medipeel:4308",
@@ -27669,7 +27655,7 @@
       "category": "moisturizer",
       "volume": "50g",
       "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4308",
-      "image": "https://www.medipeel.co.kr/web/product/medium/202612/c8aeac15b05aca216ce7135ba6cbe7a9.jpg"
+      "image": "https://medipeel.co.kr/web/product/medium/202612/c8aeac15b05aca216ce7135ba6cbe7a9.jpg"
     },
     {
       "id": "lookup:medipeel:4331",
@@ -27678,7 +27664,7 @@
       "brandAlias": "MEDI-PEEL",
       "category": "cleanser",
       "volume": "150g",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4331",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%AC%BC%ED%86%A1%EC%8A%A4-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%88%AC-%EC%95%B0%ED%94%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-150g/4331/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202612/52472541850991ceca141758e2e00e9d.jpg"
     },
     {
@@ -27688,7 +27674,7 @@
       "brandAlias": "MEDI-PEEL",
       "category": "serum",
       "volume": "30ml",
-      "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=4332",
+      "officialUrl": "https://www.medipeel.co.kr/product/%EB%AC%BC%ED%86%A1%EC%8A%A4-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%BA%A1%EC%8A%90-%EC%84%B8%EB%9F%BC-30ml/4332/",
       "image": "https://www.medipeel.co.kr/web/product/medium/202612/7b4b13acd5cc167604040591366afdd2.jpg"
     },
     {
@@ -31510,7 +31496,7 @@
       "category": "toner",
       "volume": "150ml",
       "officialUrl": "https://www.onething.kr/product/%EB%B3%91%ED%92%80-%EC%B6%94%EC%B6%9C%EB%AC%BC-%ED%86%A0%EB%84%88-150ml/195/",
-      "image": "https://www.onething.kr/web/product/medium/202612/8a2c79befbe3a86b2b9bb657f176b7fa.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/8a2c79befbe3a86b2b9bb657f176b7fa.jpg"
     },
     {
       "id": "lookup:onething:196",
@@ -31530,7 +31516,7 @@
       "category": "serum",
       "volume": "150ml",
       "officialUrl": "https://www.onething.kr/product/ha-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%97%90%EC%84%BC%EC%8A%A4-150ml/207/",
-      "image": "https://www.onething.kr/web/product/medium/202612/0384cb2a26acc1dd21b906cd4c931acb.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/0384cb2a26acc1dd21b906cd4c931acb.jpg"
     },
     {
       "id": "lookup:onething:208",
@@ -31590,7 +31576,7 @@
       "category": "cleanser",
       "volume": "100g",
       "officialUrl": "https://www.onething.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B9%84%EB%88%84-100g/222/",
-      "image": "https://www.onething.kr/web/product/medium/202605/dd7dafae636d9bf6e2540bb076936b2c.png"
+      "image": "https://onething.kr/web/product/medium/202605/dd7dafae636d9bf6e2540bb076936b2c.png"
     },
     {
       "id": "lookup:onething:228",
@@ -31609,7 +31595,7 @@
       "category": "cleanser",
       "volume": "150ml",
       "officialUrl": "https://www.onething.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-150ml/233/",
-      "image": "https://www.onething.kr/web/product/medium/202306/2e99885c0f9c8c4aeb7f681f78be7b52.jpg"
+      "image": "https://onething.kr/web/product/medium/202306/2e99885c0f9c8c4aeb7f681f78be7b52.jpg"
     },
     {
       "id": "lookup:onething:234",
@@ -31629,7 +31615,7 @@
       "category": "toner",
       "volume": "150ml",
       "officialUrl": "https://www.onething.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EC%B6%94%EC%B6%9C%EB%AC%BC-%ED%86%A0%EB%84%88-150ml/235/",
-      "image": "https://www.onething.kr/web/product/medium/202612/04d476f5233613f59e5b46c9b4fc8bc5.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/04d476f5233613f59e5b46c9b4fc8bc5.jpg"
     },
     {
       "id": "lookup:onething:276",
@@ -31639,7 +31625,7 @@
       "category": "toner",
       "volume": "65매",
       "officialUrl": "https://www.onething.kr/product/%EC%8B%9C%EC%B9%B4-%ED%95%84%EB%A7%81-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C-65%EB%A7%A4/276/",
-      "image": "https://www.onething.kr/web/product/medium/202505/b4b8dee86ceb3b7c1d46aba538c4f8c7.jpg"
+      "image": "https://onething.kr/web/product/medium/202505/b4b8dee86ceb3b7c1d46aba538c4f8c7.jpg"
     },
     {
       "id": "lookup:onething:298",
@@ -31649,7 +31635,7 @@
       "category": "toner",
       "volume": "300ml",
       "officialUrl": "https://www.onething.kr/product/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%B3%91%ED%92%80-%EC%B6%94%EC%B6%9C%EB%AC%BC-%ED%86%A0%EB%84%88-300ml/298/",
-      "image": "https://www.onething.kr/web/product/medium/202612/71334fb01c468046d03784e2f81d4ee5.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/71334fb01c468046d03784e2f81d4ee5.jpg"
     },
     {
       "id": "lookup:onething:299",
@@ -31659,7 +31645,7 @@
       "category": "toner",
       "volume": "300ml",
       "officialUrl": "https://www.onething.kr/product/%EB%8C%80%EC%9A%A9%EB%9F%89-%EC%96%B4%EC%84%B1%EC%B4%88-%EC%B6%94%EC%B6%9C%EB%AC%BC-%ED%86%A0%EB%84%88-300ml/299/",
-      "image": "https://www.onething.kr/web/product/medium/202612/6f8dd8bfa8c2a5a5b1004ff14aca0b08.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/6f8dd8bfa8c2a5a5b1004ff14aca0b08.jpg"
     },
     {
       "id": "lookup:onething:331",
@@ -31669,7 +31655,7 @@
       "category": "moisturizer",
       "volume": "100ml",
       "officialUrl": "https://www.onething.kr/product/%ED%98%B8%ED%98%B8%EB%B0%94-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%81%AC%EB%A6%BC-100ml/331/",
-      "image": "https://www.onething.kr/web/product/medium/202612/e0dd5d3080ce8d8d386d604ed018f6a7.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/e0dd5d3080ce8d8d386d604ed018f6a7.jpg"
     },
     {
       "id": "lookup:onething:332",
@@ -31679,7 +31665,7 @@
       "category": "moisturizer",
       "volume": "100ml",
       "officialUrl": "https://www.onething.kr/product/%EB%B3%91%ED%92%80-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-100ml/332/",
-      "image": "https://www.onething.kr/web/product/medium/202612/fb6a074f059ac0b12893194899128c3a.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/fb6a074f059ac0b12893194899128c3a.jpg"
     },
     {
       "id": "lookup:onething:345",
@@ -31699,7 +31685,7 @@
       "category": "serum",
       "volume": "50ml",
       "officialUrl": "https://www.onething.kr/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%8A%A4%EC%BF%A0%EC%95%8C%EB%9E%80-%EC%84%B8%EB%9F%BC-50ml/360/",
-      "image": "https://www.onething.kr/web/product/medium/202602/2570cf665b7aaf9e34aa3cb9648623b0.jpg"
+      "image": "https://onething.kr/web/product/medium/202602/2570cf665b7aaf9e34aa3cb9648623b0.jpg"
     },
     {
       "id": "lookup:onething:361",
@@ -31709,7 +31695,7 @@
       "category": "moisturizer",
       "volume": "70ml",
       "officialUrl": "https://www.onething.kr/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%8A%A4%EC%BF%A0%EC%95%8C%EB%9E%80-%ED%81%AC%EB%A6%BC-70ml/361/",
-      "image": "https://www.onething.kr/web/product/medium/202610/faed36e2a1b9d95287eb7a87c379db47.jpg"
+      "image": "https://onething.kr/web/product/medium/202610/faed36e2a1b9d95287eb7a87c379db47.jpg"
     },
     {
       "id": "lookup:onething:401",
@@ -31719,7 +31705,7 @@
       "category": "serum",
       "volume": "50ml",
       "officialUrl": "https://www.onething.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A0%88%ED%8B%B0%EB%82%A0-%EC%84%B8%EB%9F%BC-50ml/401/",
-      "image": "https://www.onething.kr/web/product/medium/202604/18c18ea2fcc5b05579e969f3a3634f9f.jpg"
+      "image": "https://onething.kr/web/product/medium/202604/18c18ea2fcc5b05579e969f3a3634f9f.jpg"
     },
     {
       "id": "lookup:onething:402",
@@ -31729,7 +31715,7 @@
       "category": "moisturizer",
       "volume": "55ml",
       "officialUrl": "https://www.onething.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A0%88%ED%8B%B0%EB%82%A0-%ED%81%AC%EB%A6%BC-55ml/402/",
-      "image": "https://www.onething.kr/web/product/medium/202605/da8ca80d857e4fbb511721f40cc8dc7f.png"
+      "image": "https://onething.kr/web/product/medium/202605/da8ca80d857e4fbb511721f40cc8dc7f.png"
     },
     {
       "id": "lookup:onething:404",
@@ -31739,7 +31725,7 @@
       "category": "sunscreen",
       "volume": "50ml",
       "officialUrl": "https://www.onething.kr/product/%EC%8B%9C%EC%B9%B4-b5-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml-%EC%9C%A0%EA%B8%B0%EC%9E%90%EC%B0%A8-spf50-pa/404/",
-      "image": "https://www.onething.kr/web/product/medium/202502/6ac853a1abeabcc029104e0da1a67928.jpg"
+      "image": "https://onething.kr/web/product/medium/202502/6ac853a1abeabcc029104e0da1a67928.jpg"
     },
     {
       "id": "lookup:onething:438",
@@ -31769,7 +31755,7 @@
       "category": "cleanser",
       "volume": "120ml",
       "officialUrl": "https://www.onething.kr/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%8A%A4%EC%BF%A0%EC%95%8C%EB%9E%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/494/",
-      "image": "https://www.onething.kr/web/product/medium/202509/cffc3095bf316100efed1097996f3355.jpg"
+      "image": "https://onething.kr/web/product/medium/202509/cffc3095bf316100efed1097996f3355.jpg"
     },
     {
       "id": "lookup:onething:496",
@@ -31779,7 +31765,7 @@
       "category": "toner",
       "volume": "100ml",
       "officialUrl": "https://www.onething.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A0%88%ED%8B%B0%EB%82%A0-%ED%81%AC%EB%A6%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/496/",
-      "image": "https://www.onething.kr/web/product/medium/202605/272c92e0d42acfe9c4db67d6f1e9611c.jpg"
+      "image": "https://onething.kr/web/product/medium/202605/272c92e0d42acfe9c4db67d6f1e9611c.jpg"
     },
     {
       "id": "lookup:onething:502",
@@ -31789,7 +31775,7 @@
       "category": "sunscreen",
       "volume": "55ml",
       "officialUrl": "https://www.onething.kr/product/%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EC%84%A0%EC%84%B8%EB%9F%BC-55ml-spf50-pa/502/",
-      "image": "https://www.onething.kr/web/product/medium/202612/f731be9ef5a798cd3ec2617a17b157b0.jpg"
+      "image": "https://onething.kr/web/product/medium/202612/f731be9ef5a798cd3ec2617a17b157b0.jpg"
     },
     {
       "id": "lookup:onething:533",
@@ -31799,7 +31785,7 @@
       "category": "cleanser",
       "volume": "130ml",
       "officialUrl": "https://www.onething.kr/product/%EB%B3%91%ED%92%80-%EC%88%98%EB%94%A9-%ED%8C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80-130ml/533/",
-      "image": "https://www.onething.kr/web/product/medium/202609/de9dfa220f144cb024204dd8c1ad5ffe.jpg"
+      "image": "https://onething.kr/web/product/medium/202609/de9dfa220f144cb024204dd8c1ad5ffe.jpg"
     },
     {
       "id": "lookup:onething:543",
@@ -44930,10 +44916,13 @@
     "pyunkangyul.com": 1797789285658,
     "sioris.co.kr": 1797789285679,
     "dermora.co.kr": 1797789285777,
-    "isntree.com": 1797789287204
+    "isntree.com": 1797789287204,
+    "bioturm.co.kr": 1797789289233,
+    "onething.kr": 1797789290136,
+    "medipeel.co.kr": 1797789291647
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "makeprem",
       "dermafirm",
@@ -45104,7 +45093,14 @@
       "pyunkangyul",
       "sioris",
       "dermora",
-      "isntree"
+      "isntree",
+      "innisfree",
+      "bioturm",
+      "onething",
+      "medipeel",
+      "beplain",
+      "avene",
+      "sonatural"
     ]
   }
 }
