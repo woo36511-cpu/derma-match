@@ -27,7 +27,10 @@ function selectLane(prepared, io) {
   if (io.changed().length) throw new Error('Baseline restore incomplete; publication blocked');
   if (!io.stage()) throw new Error('Photo-only staging failed');
   assertScope(io.changed(), PHOTOS);
-  if (!io.changed().length) throw new Error('No photo changes available for isolated publication');
+  if (!io.changed().length) {
+    io.log('No validated catalog or photo delta; publication is a no-op');
+    return 'no-op';
+  }
   if (!io.validate()) throw new Error('Photo-only full regression failed; publication blocked');
   assertScope(io.changed(), PHOTOS);
   if (!io.changed().length) throw new Error('Validated photo change disappeared');
