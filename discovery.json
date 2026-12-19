@@ -622,15 +622,14 @@
     },
     "dermora": {
       "name": "더모라",
-      "checkedPages": 3,
-      "usefulPages": 3,
+      "checkedPages": 1,
+      "usefulPages": 1,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
-        "/product/list.html?cate_no=29",
-        "/product/list.html?cate_no=29&page=1"
+      "unavailablePaths": [
+        "/product/list.html?cate_no=29"
       ],
+      "unsupportedPaths": [],
       "deferredPaths": [],
       "fetchedListings": 5,
       "listedPathsExhausted": false
@@ -933,15 +932,18 @@
     },
     "frankly": {
       "name": "프랭클리",
-      "checkedPages": 2,
-      "usefulPages": 2,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/category/%EC%A0%84-%EC%A0%9C%ED%92%88/23/?page=1",
+        "/category/%EC%A0%84-%EC%A0%9C%ED%92%88/23/?page=2"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 16,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "fromrier": {
       "name": "프롬리에",
@@ -1135,17 +1137,8 @@
     },
     "imfrom": {
       "name": "아임프롬",
-      "checkedPages": 4,
-      "usefulPages": 4,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [
-        "/sitemap.xml"
-      ],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 29,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "innisfree": {
       "name": "이니스프리",
@@ -1207,16 +1200,18 @@
     },
     "isntree": {
       "name": "이즈앤트리",
-      "checkedPages": 7,
-      "usefulPages": 7,
+      "checkedPages": 5,
+      "usefulPages": 5,
       "emptyPages": [],
       "blockedPaths": [],
       "unavailablePaths": [
-        "/sitemap.xml"
+        "/sitemap.xml",
+        "/product/list.html?cate_no=42&page=4",
+        "/product/list.html?cate_no=42&page=5"
       ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 49,
+      "fetchedListings": 38,
       "listedPathsExhausted": false
     },
     "isoi": {
@@ -1293,15 +1288,22 @@
     },
     "klairs": {
       "name": "클레어스",
-      "checkedPages": 11,
-      "usefulPages": 11,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/",
+        "/product/list.html?cate_no=25",
+        "/product/list.html?cate_no=43",
+        "/product/list.html?cate_no=26",
+        "/product/list.html?cate_no=44",
+        "/product/list.html?cate_no=27"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 19,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "klavuu": {
       "name": "클라뷰",
@@ -1456,20 +1458,20 @@
     },
     "mamonde": {
       "name": "마몽드",
-      "checkedPages": 5,
-      "usefulPages": 5,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
+      "unavailablePaths": [
         "/product/list.html?cate_no=28",
         "/product/list.html?cate_no=29",
         "/product/list.html?cate_no=30",
         "/product/list.html?cate_no=32",
         "/product/list.html?cate_no=33"
       ],
+      "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 24,
+      "fetchedListings": 0,
       "listedPathsExhausted": false
     },
     "manyo": {
@@ -1523,19 +1525,22 @@
     },
     "mediheal": {
       "name": "메디힐",
-      "checkedPages": 10,
-      "usefulPages": 8,
+      "checkedPages": 7,
+      "usefulPages": 6,
       "emptyPages": [
-        "/sitemap.xml",
-        "/product/list.html?cate_no=92&page=3"
+        "/sitemap.xml"
       ],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/list.html?cate_no=92&page=1",
+        "/product/list.html?cate_no=92&page=2",
+        "/product/list.html?cate_no=92&page=3"
+      ],
       "unsupportedPaths": [
         "/sitemap.xml"
       ],
       "deferredPaths": [],
-      "fetchedListings": 43,
+      "fetchedListings": 34,
       "listedPathsExhausted": false
     },
     "medipeel": {
@@ -1810,14 +1815,11 @@
     },
     "paparecipe": {
       "name": "파파레서피",
-      "checkedPages": 7,
-      "usefulPages": 6,
-      "emptyPages": [
-        "/product/list.html?cate_no=297"
-      ],
+      "checkedPages": 0,
+      "usefulPages": 0,
+      "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
+      "unavailablePaths": [
         "/product/list.html?cate_no=288",
         "/product/list.html?cate_no=289",
         "/product/list.html?cate_no=297",
@@ -1826,8 +1828,9 @@
         "/product/list.html?cate_no=346",
         "/product/list.html?cate_no=295"
       ],
+      "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 39,
+      "fetchedListings": 0,
       "listedPathsExhausted": false
     },
     "pcalm": {
@@ -1910,15 +1913,20 @@
     },
     "pyunkangyul": {
       "name": "편강율",
-      "checkedPages": 15,
-      "usefulPages": 15,
+      "checkedPages": 11,
+      "usefulPages": 11,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/list_thumb.html?cate_no=231&page=1",
+        "/product/list_thumb.html?cate_no=186&page=1",
+        "/product/list_thumb.html?cate_no=186&page=2",
+        "/product/list_thumb.html?cate_no=227&page=6"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
       "fetchedListings": 57,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false
     },
     "rdrd": {
       "name": "알디알디",
@@ -2029,15 +2037,18 @@
     },
     "sioris": {
       "name": "시오리스",
-      "checkedPages": 2,
-      "usefulPages": 2,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/sitemap.xml",
+        "/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 13,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "skin1004": {
       "name": "스킨1004",
@@ -2761,7 +2772,7 @@
     "dermora": {
       "name": "더모라",
       "checkedAt": "2026-12-20",
-      "usefulPages": 3,
+      "usefulPages": 1,
       "fetchedListings": 5
     },
     "dewytree": {
@@ -3009,8 +3020,8 @@
     "isntree": {
       "name": "이즈앤트리",
       "checkedAt": "2026-12-20",
-      "usefulPages": 7,
-      "fetchedListings": 49
+      "usefulPages": 5,
+      "fetchedListings": 38
     },
     "jmsolution": {
       "name": "제이엠솔루션",
@@ -3135,8 +3146,8 @@
     "mediheal": {
       "name": "메디힐",
       "checkedAt": "2026-12-20",
-      "usefulPages": 8,
-      "fetchedListings": 43
+      "usefulPages": 6,
+      "fetchedListings": 34
     },
     "medipeel": {
       "name": "메디필",
@@ -3291,7 +3302,7 @@
     "pyunkangyul": {
       "name": "편강율",
       "checkedAt": "2026-12-20",
-      "usefulPages": 15,
+      "usefulPages": 11,
       "fetchedListings": 57
     },
     "rdrd": {
@@ -44909,7 +44920,17 @@
     "beautyofjoseon.co.kr": 1797789280243,
     "tirtir.co.kr": 1797789280940,
     "hanyul.com": 1797789281151,
-    "yadah.co.kr": 1797789281302
+    "yadah.co.kr": 1797789281302,
+    "paparecipe.com": 1797789281422,
+    "imfrom.co.kr": 1797789281624,
+    "mamonde.com": 1797789282502,
+    "medihealshop.com": 1797789283295,
+    "frankly.co.kr": 1797789284920,
+    "klairs.co.kr": 1797789284969,
+    "pyunkangyul.com": 1797789285658,
+    "sioris.co.kr": 1797789285679,
+    "dermora.co.kr": 1797789285777,
+    "isntree.com": 1797789287204
   },
   "resume": {
     "incomplete": true,
@@ -45073,7 +45094,17 @@
       "dermatory",
       "tirtir",
       "hanyul",
-      "yadah"
+      "yadah",
+      "paparecipe",
+      "imfrom",
+      "mamonde",
+      "mediheal",
+      "frankly",
+      "klairs",
+      "pyunkangyul",
+      "sioris",
+      "dermora",
+      "isntree"
     ]
   }
 }
