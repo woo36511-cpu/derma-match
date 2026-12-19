@@ -23,8 +23,8 @@ test('partial catalog preparation failure restores before any photo staging',()=
 test('photo-only full validation failure blocks publication',()=>{
  const f=fixture({checks:[false,false]});assert.throws(()=>selectLane(true,f.io),/full regression failed/);
 });
-test('no photo delta cannot consume a fallback publication slot',()=>{
- const f=fixture({photo:false});assert.throws(()=>selectLane(true,f.io),/No photo changes/);assert.deepEqual(f.calls,['stage','validate','restore','stage']);
+test('no publication delta completes as a no-op without consuming a slot',()=>{
+ const f=fixture({photo:false});assert.equal(selectLane(true,f.io),'no-op');assert.deepEqual(f.calls,['stage','validate','restore','stage']);assert.deepEqual(f.io.changed(),[]);
 });
 test('baseline regression failure is not bypassed',()=>{
  const f=fixture({initial:[]});assert.throws(()=>selectLane(true,f.io),/without a separate catalog change/);assert.deepEqual(f.calls,['stage','validate']);
