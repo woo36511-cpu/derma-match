@@ -33,6 +33,10 @@ module.exports = function getAdultFacialScopeIssue(product) {
   // Dr.Ceuracle 1529 is explicitly described as melting balm-to-foam on its domestic product page:
   // https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1529
   // Explicit balm-to-foam labels are also balm formats, e.g. Ariul 523 and Bringgreen A000000252178.
+  // Comfort Zone Korean SKU 31 is labeled gentle cleansing balm on the packaging.
+  if (product?.id === "listed:0387272ad9f4eead526becf4") return "클렌징밤 제외 범위";
+  // The Korean importer identifies Sothys SKU 182 as the 150 ml professional version.
+  if (product?.id === "listed:fb9695bb6e69aadb438c8e86") return "전문가용 전용 제품";
   if (product?.category === "cleansing_balm" || product?.id === "lookup:drceuracle:1529" || /클렌징\s*밤|클렌저\s*밤|밤\s*(?:투|to)\s*폼|\b(?:cleansing|cleanser)[\s-]*balm\b|\bbalm[\s-]*to[\s-]*foam\b/iu.test(name)) return "클렌징밤 제외 범위";
   if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";
