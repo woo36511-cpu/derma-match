@@ -1045,6 +1045,34 @@ test.each([
   expect(saved.ingredients).toHaveLength(count);
 });
 
+
+test.each([
+  ["lookup:anua:66", "160ml", 22, "소듐파이테이트", "마데카식애씨드"],
+  ["lookup:anua:297", "250ml", 67, "1,2-헥산다이올", "향료"],
+])("publishes the current Korean Anua disclosure for %s without recommendation eligibility", (id, volume, count, reviewedIngredient, lastIngredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+
+  expect(product).toMatchObject({ id, category: "toner", volume });
+  expect(exactRoutineLookupProducts(product.name, "toner")).toContain(product);
+  expect(searchRoutineProducts(product.name, 12, false, ["toner"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.sourceUrl).toBe(product.officialUrl);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain(reviewedIngredient);
+  expect(formula.ingredients.at(-1)).toBe(lastIngredient);
+  expect(formula.ingredients).not.toContain("1,2-산다이올");
+  expect(readOfficialFormula(null, { ...product, volume: "1ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
+});
+
+test("keeps the current Anua B3 zinc serum on hold while the official and retailer declarations conflict", () => {
+  const product = getRoutineLookupProduct("lookup:anua:493");
+  expect(product).toMatchObject({ category: "serum", volume: "30ml" });
+  expect(readOfficialFormula(null, product)).toBeNull();
+});
+
 test("publishes the corrected current Anua PDRN glow pad disclosure without recommendation eligibility", () => {
   const id = "lookup:anua:395";
   const product = getRoutineLookupProduct(id);
