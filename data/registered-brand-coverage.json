@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:10:43.000Z",
-  "baseCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+  "updatedAt": "2026-12-20T11:49:49.443Z",
+  "baseCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
   "queue": [
     {
       "key": "비오투름",
@@ -2377,16 +2377,22 @@
       "key": "바이위시트렌드",
       "brand": "바이위시트렌드",
       "exampleLookupId": 50
+    },
+    {
+      "key": "야무",
+      "brand": "야무",
+      "discoveryOnly": true,
+      "sourceUrl": "https://www.yamucosmetics.com/Smartbeautyroutine-KR"
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "체이싱래빗",
+  "nextBrandKey": "카이네",
   "counts": {
-    "queue": 475,
-    "brandsChecked": 364,
+    "queue": 476,
+    "brandsChecked": 366,
     "brandsFullyCovered": 31,
-    "newCandidates": 416,
-    "pendingPublication": 277
+    "newCandidates": 418,
+    "pendingPublication": 279
   },
   "brands": {
     "스콧해미쉬": {
@@ -2836,15 +2842,14 @@
         "observation": "기존 5건 일치. 독립 판매처 전수 범위는 대조 대기."
       },
       "lastFaceCareRecheck": {
-        "checkedAt": "2026-12-20T05:46:22.000Z",
-        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "checkedAt": "2026-12-20T11:49:49.443Z",
+        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "pagesChecked": [
           1
         ],
         "lastPage": 1,
         "listed": 5,
-        "newCandidateCount": 0,
-        "notes": "페이스크림·집중보호크림은 기존 ID 유지. 마리골드·징크·실버 크림은 해당 공개 상세에서 성인 얼굴용 보습제로 명확히 확인되지 않아 신규 등록 보류."
+        "notes": "공식 Face Care 공개 목록 5건을 기존 ID와 재대조. 기존 Face Care 후보 신규 없음. 독립 국내 판매처 전수 범위는 대기."
       }
     },
     "프랭클리": {
@@ -79431,10 +79436,145 @@
           "resolution": "현행 상세가 직접 열린 네 제품만 신규 후보로 확정하고 브랜드 전체는 partial 유지."
         }
       ]
+    },
+    "체이싱래빗": {
+      "brand": "체이싱래빗",
+      "aliases": [
+        "CHASIN' RABBITS",
+        "Chasin Rabbits"
+      ],
+      "checkedAt": "2026-12-20T11:49:49.443Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 CLEANSING에 4개 표시. 밤 2개 제외, 잇츠한불 국내 120ml 폼 단품 확인, 마인드풀 버블 클렌저 현행 국내 상세 대기.",
+        "toner": "공식 ALL·FACE 및 잇츠한불 스킨케어 목록에서 독립 토너 단품 확인되지 않음.",
+        "serum": "공식 FACE의 매직뷰티슈룸 에센스를 잇츠한불 200ml 단품 상세로 연결.",
+        "moisturizer": "그린골든롤러 크림은 올리브영 기존 ID 유지. 톤업·커버 상품은 기초 보습 신규 등록에서 제외."
+      },
+      "sources": [
+        {
+          "url": "https://gochasinrabbits.com/category/all/43/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 12
+        },
+        {
+          "url": "https://gochasinrabbits.com/category/face/45/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 7
+        },
+        {
+          "url": "https://gochasinrabbits.com/category/cleansing/47/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 4
+        },
+        {
+          "url": "https://itsskin.com/goods/goods_list.php?cateCd=043007001",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        },
+        {
+          "url": "https://itsskin.com/goods/goods_list.php?cateCd=043007002",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "공식 ALL·FACE의 다음 페이지 응답과 공개 사이트맵 미확인. CLEANSING 및 잇츠한불 목록의 전수 여부 미확인.",
+        "마인드풀 버블 클렌저 200ml: 공식 카테고리 및 면세 과거 상세만 확보. 현행 허용 국내 일반 판매 단품과 포장 대조 필요."
+      ],
+      "matchedExistingIds": [
+        "listed:9269440d6c5dd0acaa8419df"
+      ],
+      "candidates": [
+        {
+          "id": "listed:2b74172f45bac1e023875d31",
+          "name": "체이싱래빗 애플잼 스크럽 비건 클렌징 폼",
+          "brand": "체이싱래빗",
+          "brandAlias": "CHASIN' RABBITS",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "1000002335",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002335",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000002335/image/magnify/1000002335_magnify_089.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-20T11:49:49.443Z",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 1137,
+          "prHead": "0fbaa1595027d9c594d48ff5c27b2ad01ad0b6f3"
+        },
+        {
+          "id": "listed:4ff3d86885951aea7849cd0d",
+          "name": "체이싱래빗 매직뷰티슈룸 에센스",
+          "brand": "체이싱래빗",
+          "brandAlias": "CHASIN' RABBITS",
+          "category": "serum",
+          "volume": "200ml",
+          "sourceProductId": "1000001841",
+          "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000001841",
+          "image": "https://godomall.speedycdn.net/132c788bb5bb61610f03fc21fd9bda76/goods/1000001841/image/magnify/1000001841_magnify_07.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-20T11:49:49.443Z",
+          "discontinuedStatus": "unconfirmed",
+          "registration": "pr_open",
+          "pr": 1137,
+          "prHead": "0fbaa1595027d9c594d48ff5c27b2ad01ad0b6f3"
+        }
+      ]
+    },
+    "야무": {
+      "brand": "야무",
+      "aliases": [
+        "YAMU"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-20T11:49:49.443Z",
+      "sources": [
+        {
+          "url": "https://www.yamucosmetics.com/Smartbeautyroutine-KR",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        },
+        {
+          "url": "https://www.yamucosmetics.com/Media-KR",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        }
+      ],
+      "categories": {
+        "cleanser": "스킨바이옴 말차 클레이 크리미 팩클렌저 공개",
+        "toner": "스킨바이옴 토닝 에센스 95 공개",
+        "serum": "세라마이드 세럼크림 공개. 독립 세럼 여부 대기.",
+        "moisturizer": "스킨바이옴 세라마이드 세럼크림 공개"
+      },
+      "unconfirmed": [
+        "국내 공식 사이트와 더현대 팝업 공개 기록 확인. 각 현행 국내 판매 단품의 고유 ID·상세 판매 경로·용량 재확인 후 등록."
+      ],
+      "candidates": [],
+      "discoveryOnly": true
     }
   },
   "publication": {
-    "checkedAt": "2026-12-20T06:45:51.000Z",
+    "checkedAt": "2026-12-20T11:49:49.443Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-20T10:10:43.000Z",
       "reason": "minimum_six_hour_interval_not_reached",
@@ -79548,7 +79688,7 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+    "productionCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
     "productionVerifiedAt": "2026-12-20T05:46:22.000Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8822,
@@ -79569,8 +79709,25 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 114,
-    "productionDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
+    "productionDeploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
     "latestProductionRequest": {
+      "checkedAt": "2026-12-20T11:49:49.443Z",
+      "requestedAt": "2026-12-20T11:44:22.308Z",
+      "createdAt": "2026-12-20T11:44:22.308Z",
+      "sha": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+      "deploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+      "aliasDeploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+      "aliasCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+      "alias": "dearsince.vercel.app",
+      "target": "production",
+      "status": "ready_alias_and_representative_ui_verified",
+      "readyState": "READY",
+      "slotStartedAt": "2026-12-20T07:15:00.000Z",
+      "nextEligibleAt": "2026-12-20T17:44:22.308Z",
+      "mainWorkflowRunId": 50616049202,
+      "productionSearchVerifiedThisRun": 4
+    },
+    "previousProductionRequest": {
       "requestedAt": "2026-12-20T05:40:48.871Z",
       "createdAt": "2026-12-20T05:40:48.871Z",
       "sha": "209bf68c19590330fcc847cbd2eac5541f9ea666",
@@ -79584,25 +79741,11 @@
       "checkedAt": "2026-12-20T05:46:22.000Z",
       "productionSearchVerifiedThisRun": 2
     },
-    "previousProductionRequest": {
-      "requestedAt": "2026-12-19T22:45:52.370Z",
-      "createdAt": "2026-12-19T22:45:52.370Z",
-      "sha": "195628e1cfa6273debf10cd29c7463efc09d805d",
-      "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
-      "slotStartedAt": "2026-12-19T19:15:00Z",
-      "alias": "dearsince.vercel.app",
-      "target": "production",
-      "status": "ready_alias_and_representative_ui_verified",
-      "nextEligibleAt": "2026-12-20T04:45:52.370Z",
-      "observedExistingRequest": true,
-      "checkedAt": "2026-12-19T23:44:36Z",
-      "productionSearchVerifiedThisRun": 2
-    },
-    "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
+    "nextProductionEligibleAt": "2026-12-20T17:44:22.308Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-    "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
-    "aliasCheckedAt": "2026-12-20T05:46:22.000Z",
+    "aliasDeploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+    "aliasCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+    "aliasCheckedAt": "2026-12-20T11:49:49.443Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -80055,7 +80198,7 @@
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-14T07:41:37.781Z",
-    "newProductionRequested": false,
+    "newProductionRequested": true,
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": "e8271579d70b3aadb54c2cee35926028fada29c2",
@@ -80291,10 +80434,7 @@
       "latestSearchRowsPendingProduction": 6,
       "affectedFormulaRemediation": "기존 공식 전성분 표시를 보존하는 검증 변경의 반영 대기. 이미 게시된 이번 구간 요청 및 6시간 간격을 적용해 추가 요청 보류."
     },
-    "currentRoundProductionSearchVerified": [
-      "listed:b5ab2a5b5deeee21a5850751",
-      "listed:276edccff5de4a0e60509172"
-    ],
+    "currentRoundProductionSearchVerified": 4,
     "currentRoundFormulaResultsCounted": 0,
     "pendingReason": "minimum_six_hour_interval_not_reached_current_1615_kst_slot_unused",
     "mainExactLookupVerified": 3,
@@ -80316,7 +80456,7 @@
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 2,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -80328,36 +80468,40 @@
       ]
     },
     "latestProductionUiVerification": {
-      "verifiedAt": "2026-12-17T02:51:53.050Z",
-      "commit": "484179561076a524a9daf6f209744d8f8e2f462b",
-      "deploymentId": "dpl_88FRU6W1pnHyAE8t4XXsLbdH93hn",
-      "domain": "dearsince.vercel.app",
-      "catalogDisplayedCount": 8795,
+      "verifiedAt": "2026-12-20T11:49:49.443Z",
+      "commit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+      "deploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
       "samples": [
         {
-          "id": "listed:6a38d2c607b074020954afba",
-          "name": "이즈앤트리 플럼 펩타이드 부스터 2000S 50ml",
-          "category": "serum",
-          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+          "id": "listed:b8096e9f53db5ead4ec1b48b",
+          "name": "청미정 보검 선인장 앰플",
+          "volume": "50ml",
+          "observed": "운영 검색 결과·전성분 검수 전·내 루틴에 담기 버튼"
         },
         {
-          "id": "listed:96a74609f927382bc12610fc",
-          "name": "닥터 이아소 더마 액션 폼 클렌저 130ml",
-          "category": "cleanser",
-          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+          "id": "listed:59c66da094f97013b499a542",
+          "name": "청미정 아데노신 시카세럼",
+          "volume": "30ml",
+          "observed": "운영 검색 결과·전성분 검수 전·내 루틴에 담기 버튼"
         },
         {
-          "id": "listed:7bb14bfac503628db11b6433",
-          "name": "이자녹스 에이지 포커스 바이탈 콜라겐 세럼 50ml",
-          "category": "serum",
-          "observed": "운영 검색 결과, 분류·용량, 전성분 검수 전, 내 루틴에 담기 표시"
+          "id": "listed:9a23e34476f85b503a600fa",
+          "name": "청미정 알로에 발효 토너 랩",
+          "volume": "150ml",
+          "observed": "운영 검색 결과·전성분 검수 전·내 루틴에 담기 버튼"
+        },
+        {
+          "id": "listed:5f437015b5176092f9cd05f0",
+          "name": "청미정 카카두플럼 미백에센스 기미 83.5 랩",
+          "volume": "80ml",
+          "observed": "운영 검색 결과·전성분 검수 전·내 루틴에 담기 버튼"
         }
       ],
       "formulaSamples": [
         {
-          "id": "listed:ea2c80513ba7be45f3316853",
-          "name": "오아조 ACPERT 리페어 크림 50ml",
-          "observed": "운영 검색에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
+          "id": "lookup:anua:442",
+          "name": "아누아 PDRN 100 히알루론산 부스터 토너 250ml",
+          "observed": "국내 전성분 확인됨 및 내 루틴에 담기"
         }
       ],
       "allProductsVerified": false
@@ -80752,427 +80896,273 @@
       ]
     },
     "readyState": "READY",
-    "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+    "latestMain": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
     "requestCreated": true,
-    "reason": "production_ready_alias_and_representative_ui_verified"
+    "reason": "production_ready_and_alias_verified"
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-20T10:10:43.000Z",
+    "checkedAt": "2026-12-20T11:49:49.443Z",
     "checkedBrands": [
-      "청미정"
+      "체이싱래빗",
+      "야무"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 4,
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "newCandidates": 2,
     "newCandidateProductLines": [
-      "listed:9a23e34476f85b503a600fa",
-      "listed:59c66da094f97013b499a542",
-      "listed:b8096e9f53db5ead4ec1b48b",
-      "listed:5f437015b5176092f9cd05f0"
+      "listed:2b74172f45bac1e023875d31",
+      "listed:4ff3d86885951aea7849cd0d"
     ],
-    "mainSearchRegistered": 5,
-    "mainSearchRegisteredIds": [
-      "listed:07d43bb00b625c341cea4dca",
-      "listed:9a23e34476f85b503a600fa",
-      "listed:59c66da094f97013b499a542",
-      "listed:b8096e9f53db5ead4ec1b48b",
-      "listed:5f437015b5176092f9cd05f0"
-    ],
-    "productionSearchVerified": 0,
-    "nextBrandKey": "체이싱래빗",
+    "mainSearchRegistered": 0,
+    "mainSearchRegisteredIds": [],
+    "productionSearchVerified": 4,
+    "nextBrandKey": "카이네",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 전체상품 23개 표시와 과거 페이지 30개 표시의 적용 시점 및 실제 마지막 페이지",
-      "스킨케어 하위 스킨·로션·크림의 현행 전체 범위와 공개 사이트맵",
-      "올리브영 동적 브랜드관의 마지막 페이지"
+      "공식 ALL·FACE의 다음 페이지 응답과 공개 사이트맵 미확인. CLEANSING 및 잇츠한불 목록의 전수 여부 미확인.",
+      "마인드풀 버블 클렌저 200ml: 공식 카테고리 및 면세 과거 상세만 확보. 현행 허용 국내 일반 판매 단품과 포장 대조 필요.",
+      "국내 공식 사이트와 더현대 팝업 공개 기록 확인. 각 현행 국내 판매 단품의 고유 ID·상세 판매 경로·용량 재확인 후 등록."
     ],
     "cumulativeProgress": {
-      "queue": 475,
-      "brandsChecked": 364,
+      "queue": 476,
+      "brandsChecked": 366,
       "brandsFullyCovered": 31,
-      "newCandidates": 416,
-      "pendingPublication": 277,
-      "percent": 76.6
+      "newCandidates": 418,
+      "pendingPublication": 279,
+      "percent": null
     },
-    "latestObservedMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+    "latestObservedMain": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
     "searchPrs": [
       {
-        "pr": 1132,
-        "status": "merged_main_pending_production",
-        "head": "30c3bb084645d08af6ec018c5a780d5458a4a5ca",
-        "mainCommit": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+        "pr": 1137,
+        "status": "current_head_ci_pending",
+        "head": "0fbaa1595027d9c594d48ff5c27b2ad01ad0b6f3",
         "lookupIds": [
-          "listed:07d43bb00b625c341cea4dca"
+          "listed:2b74172f45bac1e023875d31",
+          "listed:4ff3d86885951aea7849cd0d"
         ],
-        "runs": [
-          {
-            "id": 50603297065,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success",
-            "run_number": 901,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297065/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297065/logs",
-            "workflow_id": 442089547
-          },
-          {
-            "id": 50603297007,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success",
-            "run_number": 1169,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297007/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297007/logs",
-            "workflow_id": 440418488
-          },
-          {
-            "id": 50603297037,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success",
-            "run_number": 1113,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297037/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297037/logs",
-            "workflow_id": 440422813
-          },
-          {
-            "id": 50603297024,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success",
-            "run_number": 3071,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297024/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297024/logs",
-            "workflow_id": 381143775
-          }
-        ]
-      },
-      {
-        "pr": 1134,
-        "status": "merged_main_pending_production",
-        "head": "5a6d6048565d6a687da88a1456debd067e0aface",
-        "lookupIds": [
-          "listed:9a23e34476f85b503a600fa",
-          "listed:59c66da094f97013b499a542",
-          "listed:b8096e9f53db5ead4ec1b48b",
-          "listed:5f437015b5176092f9cd05f0"
-        ],
-        "runs": [
-          {
-            "id": 50609020872,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50609020863,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50609020880,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50609020858,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
+        "priorCi": {
+          "head": "d2289178a19f604060574789b03e289f37cbecb0",
+          "runId": 50621065478,
+          "reason": "신규 ID 두 개에 접두어 제외 25자를 입력해 20–24자 검증에서 실패. URL 해시 24자로 정정."
+        }
       }
     ],
     "production": {
-      "checkedAt": "2026-12-20T10:10:43.000Z",
-      "reason": "minimum_six_hour_interval_not_reached",
-      "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-      "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+      "checkedAt": "2026-12-20T11:49:49.443Z",
+      "requestedAt": "2026-12-20T11:44:22.308Z",
+      "createdAt": "2026-12-20T11:44:22.308Z",
+      "sha": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+      "deploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+      "aliasDeploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+      "aliasCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+      "alias": "dearsince.vercel.app",
+      "target": "production",
+      "status": "ready_alias_and_representative_ui_verified",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-20T05:40:48.871Z",
-      "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
-      "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
-      "latestMainWorkflows": [
-        {
-          "id": 50611664987,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null,
-          "run_number": 3081,
-          "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/jobs",
-          "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/logs",
-          "workflow_id": 381143775
-        }
-      ],
-      "deploymentRequestedThisRound": false
+      "slotStartedAt": "2026-12-20T07:15:00.000Z",
+      "nextEligibleAt": "2026-12-20T17:44:22.308Z",
+      "mainWorkflowRunId": 50616049202,
+      "productionSearchVerifiedThisRun": 4
     },
     "previousBatch": {
-      "checkedAt": "2026-12-20T08:43:13.000Z",
+      "checkedAt": "2026-12-20T10:10:43.000Z",
       "checkedBrands": [
-        "참존"
+        "청미정"
       ],
       "recheckedBrands": [],
-      "newCandidates": 1,
+      "newCandidates": 4,
       "newCandidateProductLines": [
-        "listed:07d43bb00b625c341cea4dca"
+        "listed:9a23e34476f85b503a600fa",
+        "listed:59c66da094f97013b499a542",
+        "listed:b8096e9f53db5ead4ec1b48b",
+        "listed:5f437015b5176092f9cd05f0"
       ],
-      "mainSearchRegistered": 15,
+      "mainSearchRegistered": 5,
+      "mainSearchRegisteredIds": [
+        "listed:07d43bb00b625c341cea4dca",
+        "listed:9a23e34476f85b503a600fa",
+        "listed:59c66da094f97013b499a542",
+        "listed:b8096e9f53db5ead4ec1b48b",
+        "listed:5f437015b5176092f9cd05f0"
+      ],
       "productionSearchVerified": 0,
-      "nextBrandKey": "청미정",
+      "nextBrandKey": "체이싱래빗",
       "blockedSources": [],
       "unconfirmedSources": [
-        "공식 전체·제품군 목록의 실제 마지막 페이지 및 공개 사이트맵",
-        "GS SHOP·신세계몰·올리브영 전체 범위",
-        "세안제 200g/200ml와 마유크림 명칭 차이"
+        "공식 전체상품 23개 표시와 과거 페이지 30개 표시의 적용 시점 및 실제 마지막 페이지",
+        "스킨케어 하위 스킨·로션·크림의 현행 전체 범위와 공개 사이트맵",
+        "올리브영 동적 브랜드관의 마지막 페이지"
       ],
       "cumulativeProgress": {
         "queue": 475,
-        "brandsChecked": 363,
+        "brandsChecked": 364,
         "brandsFullyCovered": 31,
-        "newCandidates": 412,
-        "pendingPublication": 274,
-        "percent": 76.4
+        "newCandidates": 416,
+        "pendingPublication": 277,
+        "percent": 76.6
       },
-      "latestObservedMain": "e912e000de537c65bf886acab860988bc62a96ec",
+      "latestObservedMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
       "searchPrs": [
         {
-          "pr": 1129,
-          "status": "merged_main_pending_production",
-          "head": "d9d402064d5fe55a8d4b58ab38698dc228c06e55",
-          "mainCommit": "35d9fe97f5660a825ebbeaacd3b42828cfe5dc17",
-          "lookupIds": [
-            "listed:e17f1c37ffbf560824470d62",
-            "listed:ba562e81be89b385f6f0e314",
-            "listed:56e1b9af7352f032d0e4e72a",
-            "listed:8b3baf80cb4639b902faca63"
-          ],
-          "runs": [
-            {
-              "id": 50597713974,
-              "name": "Qualification evidence dry run",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50597713969,
-              "name": "Qualification approval proposal",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50597713984,
-              "name": "Product and app regression checks",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50597713926,
-              "name": "Basic care approval contract review",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
-        },
-        {
-          "pr": 1131,
-          "status": "merged_main_pending_production",
-          "head": "00f8dcbd6136c86cd5077ce6c7ff88cf7cf4de5b",
-          "mainCommit": "e912e000de537c65bf886acab860988bc62a96ec",
-          "lookupIds": [
-            "listed:1aef618752cbac812a68cdea",
-            "listed:80a778ed0ecd05501506e24c",
-            "listed:5ab78c0973bbb47da4e10560",
-            "listed:04e414bd4bd8cd3eb1e85eb2",
-            "listed:4b7ca304747c3c17d2b95a9f",
-            "listed:c6a1ebe0d2d371d742e35bed",
-            "listed:8cf76bf9dc99c1bb74ebeef9",
-            "listed:ec9bd1abb64129783da015cc",
-            "listed:ad6a9dc97bb5f6f6a1364c94",
-            "listed:e92115b2f2180f546eac41ea",
-            "listed:7dc0cac04711c06231fd0f74"
-          ],
-          "runs": [
-            {
-              "id": 50598170327,
-              "name": "Basic care approval contract review",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50598170375,
-              "name": "Qualification evidence dry run",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50598170318,
-              "name": "Qualification approval proposal",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50598170356,
-              "name": "Product and app regression checks",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
-        },
-        {
           "pr": 1132,
+          "status": "merged_main_pending_production",
           "head": "30c3bb084645d08af6ec018c5a780d5458a4a5ca",
-          "status": "open_ci_in_progress",
+          "mainCommit": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
           "lookupIds": [
             "listed:07d43bb00b625c341cea4dca"
           ],
           "runs": [
             {
-              "id": 50603297024,
-              "name": "Product and app regression checks",
-              "status": "queued",
-              "conclusion": null
+              "id": 50603297065,
+              "name": "Basic care approval contract review",
+              "status": "completed",
+              "conclusion": "success",
+              "run_number": 901,
+              "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297065/jobs",
+              "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297065/logs",
+              "workflow_id": 442089547
             },
             {
               "id": 50603297007,
               "name": "Qualification evidence dry run",
-              "status": "queued",
-              "conclusion": null
+              "status": "completed",
+              "conclusion": "success",
+              "run_number": 1169,
+              "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297007/jobs",
+              "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297007/logs",
+              "workflow_id": 440418488
             },
             {
               "id": 50603297037,
               "name": "Qualification approval proposal",
-              "status": "queued",
-              "conclusion": null
+              "status": "completed",
+              "conclusion": "success",
+              "run_number": 1113,
+              "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297037/jobs",
+              "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297037/logs",
+              "workflow_id": 440422813
             },
             {
-              "id": 50603297065,
-              "name": "Basic care approval contract review",
-              "status": "queued",
-              "conclusion": null
+              "id": 50603297024,
+              "name": "Product and app regression checks",
+              "status": "completed",
+              "conclusion": "success",
+              "run_number": 3071,
+              "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297024/jobs",
+              "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50603297024/logs",
+              "workflow_id": 381143775
             }
           ]
+        },
+        {
+          "pr": 1134,
+          "status": "merged_main_pending_production",
+          "head": "5a6d6048565d6a687da88a1456debd067e0aface",
+          "lookupIds": [
+            "listed:9a23e34476f85b503a600fa",
+            "listed:59c66da094f97013b499a542",
+            "listed:b8096e9f53db5ead4ec1b48b",
+            "listed:5f437015b5176092f9cd05f0"
+          ],
+          "runs": [
+            {
+              "id": 50609020872,
+              "name": "Basic care approval contract review",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50609020863,
+              "name": "Qualification approval proposal",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50609020880,
+              "name": "Qualification evidence dry run",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50609020858,
+              "name": "Product and app regression checks",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
         }
       ],
       "production": {
-        "checkedAt": "2026-12-20T08:43:13.000Z",
+        "checkedAt": "2026-12-20T10:10:43.000Z",
         "reason": "minimum_six_hour_interval_not_reached",
         "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
         "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
         "readyState": "READY",
         "lastRequestAt": "2026-12-20T05:40:48.871Z",
         "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
-        "latestMain": "e912e000de537c65bf886acab860988bc62a96ec",
-        "verifiedEarlierMain": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
-        "verifiedEarlierMainWorkflows": [
-          {
-            "id": 50597616080,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
+        "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
         "latestMainWorkflows": [
           {
-            "id": 50603084182,
+            "id": 50611664987,
             "name": "Product and app regression checks",
             "status": "in_progress",
-            "conclusion": null
+            "conclusion": null,
+            "run_number": 3081,
+            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/jobs",
+            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/logs",
+            "workflow_id": 381143775
           }
         ],
         "deploymentRequestedThisRound": false
       },
       "previousBatch": {
-        "checkedAt": "2026-12-20T07:47:54.000Z",
+        "checkedAt": "2026-12-20T08:43:13.000Z",
         "checkedBrands": [
-          "차앤박"
+          "참존"
         ],
         "recheckedBrands": [],
-        "newCandidates": 12,
+        "newCandidates": 1,
         "newCandidateProductLines": [
-          "listed:1aef618752cbac812a68cdea",
-          "listed:80a778ed0ecd05501506e24c",
-          "listed:5ab78c0973bbb47da4e10560",
-          "listed:04e414bd4bd8cd3eb1e85eb2",
-          "listed:4b7ca304747c3c17d2b95a9f",
-          "listed:c6a1ebe0d2d371d742e35bed",
-          "listed:8cf76bf9dc99c1bb74ebeef9",
-          "listed:ec9bd1abb64129783da015cc",
-          "listed:ad6a9dc97bb5f6f6a1364c94",
-          "listed:e92115b2f2180f546eac41ea",
-          "listed:7dc0cac04711c06231fd0f74",
-          "listed:e6c71b9a9a530ef7a2019338"
+          "listed:07d43bb00b625c341cea4dca"
         ],
-        "mainSearchRegistered": 1,
+        "mainSearchRegistered": 15,
         "productionSearchVerified": 0,
-        "nextBrandKey": "참존",
-        "unconfirmedSources": [
-          "피부과 채널의 공개 전체 SKU",
-          "가족몰·올리브영의 전체 페이지와 사이트맵",
-          "2050 15ml 공식 포장 사진"
-        ],
+        "nextBrandKey": "청미정",
         "blockedSources": [],
+        "unconfirmedSources": [
+          "공식 전체·제품군 목록의 실제 마지막 페이지 및 공개 사이트맵",
+          "GS SHOP·신세계몰·올리브영 전체 범위",
+          "세안제 200g/200ml와 마유크림 명칭 차이"
+        ],
         "cumulativeProgress": {
           "queue": 475,
-          "brandsChecked": 362,
+          "brandsChecked": 363,
           "brandsFullyCovered": 31,
-          "newCandidates": 411,
-          "pendingPublication": 273,
-          "percent": 76.2
+          "newCandidates": 412,
+          "pendingPublication": 274,
+          "percent": 76.4
         },
-        "latestObservedMain": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
+        "latestObservedMain": "e912e000de537c65bf886acab860988bc62a96ec",
         "searchPrs": [
           {
-            "pr": 1127,
+            "pr": 1129,
             "status": "merged_main_pending_production",
-            "head": "d7b2a16db8f64970d93b02836586587461abe58c",
-            "mainCommit": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
+            "head": "d9d402064d5fe55a8d4b58ab38698dc228c06e55",
+            "mainCommit": "35d9fe97f5660a825ebbeaacd3b42828cfe5dc17",
             "lookupIds": [
-              "listed:69452e0d1efa0e8c7ce62cb1"
+              "listed:e17f1c37ffbf560824470d62",
+              "listed:ba562e81be89b385f6f0e314",
+              "listed:56e1b9af7352f032d0e4e72a",
+              "listed:8b3baf80cb4639b902faca63"
             ],
             "runs": [
-              {
-                "id": 50592628078,
-                "name": "Product and app regression checks",
-                "status": "completed",
-                "conclusion": "success"
-              },
-              {
-                "id": 50592628125,
-                "name": "Basic care approval contract review",
-                "status": "completed",
-                "conclusion": "success"
-              },
-              {
-                "id": 50592628081,
-                "name": "Qualification evidence dry run",
-                "status": "completed",
-                "conclusion": "success"
-              },
-              {
-                "id": 50592628092,
-                "name": "Qualification approval proposal",
-                "status": "completed",
-                "conclusion": "success"
-              }
-            ]
-          },
-          {
-            "pr": 1129,
-            "status": "open_fresh_ci_in_progress",
-            "head": "d9d402064d5fe55a8d4b58ab38698dc228c06e55",
-            "runs": [
-              {
-                "id": 50597713984,
-                "name": "Product and app regression checks",
-                "status": "in_progress",
-                "conclusion": null
-              },
               {
                 "id": 50597713974,
                 "name": "Qualification evidence dry run",
@@ -81186,6 +81176,12 @@
                 "conclusion": "success"
               },
               {
+                "id": 50597713984,
+                "name": "Product and app regression checks",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
                 "id": 50597713926,
                 "name": "Basic care approval contract review",
                 "status": "completed",
@@ -81195,8 +81191,9 @@
           },
           {
             "pr": 1131,
-            "status": "open_ci_in_progress",
+            "status": "merged_main_pending_production",
             "head": "00f8dcbd6136c86cd5077ce6c7ff88cf7cf4de5b",
+            "mainCommit": "e912e000de537c65bf886acab860988bc62a96ec",
             "lookupIds": [
               "listed:1aef618752cbac812a68cdea",
               "listed:80a778ed0ecd05501506e24c",
@@ -81214,116 +81211,152 @@
               {
                 "id": 50598170327,
                 "name": "Basic care approval contract review",
-                "status": "in_progress",
-                "conclusion": null
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 50598170375,
                 "name": "Qualification evidence dry run",
-                "status": "in_progress",
-                "conclusion": null
-              },
-              {
-                "id": 50598170356,
-                "name": "Product and app regression checks",
-                "status": "in_progress",
-                "conclusion": null
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 50598170318,
                 "name": "Qualification approval proposal",
-                "status": "in_progress",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 50598170356,
+                "name": "Product and app regression checks",
+                "status": "completed",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "pr": 1132,
+            "head": "30c3bb084645d08af6ec018c5a780d5458a4a5ca",
+            "status": "open_ci_in_progress",
+            "lookupIds": [
+              "listed:07d43bb00b625c341cea4dca"
+            ],
+            "runs": [
+              {
+                "id": 50603297024,
+                "name": "Product and app regression checks",
+                "status": "queued",
+                "conclusion": null
+              },
+              {
+                "id": 50603297007,
+                "name": "Qualification evidence dry run",
+                "status": "queued",
+                "conclusion": null
+              },
+              {
+                "id": 50603297037,
+                "name": "Qualification approval proposal",
+                "status": "queued",
+                "conclusion": null
+              },
+              {
+                "id": 50603297065,
+                "name": "Basic care approval contract review",
+                "status": "queued",
                 "conclusion": null
               }
             ]
           }
         ],
         "production": {
-          "checkedAt": "2026-12-20T07:47:54.000Z",
+          "checkedAt": "2026-12-20T08:43:13.000Z",
           "reason": "minimum_six_hour_interval_not_reached",
           "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
           "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
           "readyState": "READY",
           "lastRequestAt": "2026-12-20T05:40:48.871Z",
           "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
-          "slotStartedAt": "2026-12-20T07:15:00Z",
-          "slotEndsAt": "2026-12-20T13:15:00Z",
-          "latestMain": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
-          "verifiedEarlierMain": "afd4188795b608ec641412f3bb15c4ceeea4797c",
-          "verifiedEarlierMainWorkflow": {
-            "id": 50592567834,
-            "status": "completed",
-            "conclusion": "success"
-          },
-          "latestMainWorkflow": {
-            "id": 50597616080,
-            "status": "in_progress",
-            "conclusion": null
-          },
+          "latestMain": "e912e000de537c65bf886acab860988bc62a96ec",
+          "verifiedEarlierMain": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
+          "verifiedEarlierMainWorkflows": [
+            {
+              "id": 50597616080,
+              "name": "Product and app regression checks",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "latestMainWorkflows": [
+            {
+              "id": 50603084182,
+              "name": "Product and app regression checks",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
           "deploymentRequestedThisRound": false
         },
         "previousBatch": {
-          "checkedAt": "2026-12-20T06:45:51.000Z",
+          "checkedAt": "2026-12-20T07:47:54.000Z",
           "checkedBrands": [
-            "지피덤",
-            "직택"
+            "차앤박"
           ],
           "recheckedBrands": [],
-          "newCandidates": 4,
+          "newCandidates": 12,
           "newCandidateProductLines": [
-            "listed:e17f1c37ffbf560824470d62",
-            "listed:ba562e81be89b385f6f0e314",
-            "listed:56e1b9af7352f032d0e4e72a",
-            "listed:8b3baf80cb4639b902faca63"
+            "listed:1aef618752cbac812a68cdea",
+            "listed:80a778ed0ecd05501506e24c",
+            "listed:5ab78c0973bbb47da4e10560",
+            "listed:04e414bd4bd8cd3eb1e85eb2",
+            "listed:4b7ca304747c3c17d2b95a9f",
+            "listed:c6a1ebe0d2d371d742e35bed",
+            "listed:8cf76bf9dc99c1bb74ebeef9",
+            "listed:ec9bd1abb64129783da015cc",
+            "listed:ad6a9dc97bb5f6f6a1364c94",
+            "listed:e92115b2f2180f546eac41ea",
+            "listed:7dc0cac04711c06231fd0f74",
+            "listed:e6c71b9a9a530ef7a2019338"
           ],
-          "mainSearchRegistered": 8,
+          "mainSearchRegistered": 1,
           "productionSearchVerified": 0,
-          "nextBrandKey": "차앤박",
-          "blockedSources": [],
+          "nextBrandKey": "참존",
           "unconfirmedSources": [
-            "지피덤·직택 동적 판매처 전체 범위 및 공개 사이트맵"
+            "피부과 채널의 공개 전체 SKU",
+            "가족몰·올리브영의 전체 페이지와 사이트맵",
+            "2050 15ml 공식 포장 사진"
           ],
+          "blockedSources": [],
           "cumulativeProgress": {
             "queue": 475,
-            "brandsChecked": 361,
+            "brandsChecked": 362,
             "brandsFullyCovered": 31,
-            "newCandidates": 399,
-            "pendingPublication": 261,
-            "percent": 76
+            "newCandidates": 411,
+            "pendingPublication": 273,
+            "percent": 76.2
           },
-          "latestObservedMain": "afd4188795b608ec641412f3bb15c4ceeea4797c",
+          "latestObservedMain": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
           "searchPrs": [
             {
-              "pr": 1122,
-              "status": "merged_main_pending_production",
-              "mainCommit": "afd4188795b608ec641412f3bb15c4ceeea4797c",
-              "lookupIds": [
-                "listed:4edc9eb5983a310ed6723d7a",
-                "listed:8ccfe24c3c5069277a8280ea",
-                "listed:c64ca06ce853a6c5e3357ce9",
-                "listed:edefff3d7b16db4085f666ab",
-                "listed:e39769dba2e12c4322b3293f",
-                "listed:736005af96e30589e429516e",
-                "listed:cedc9a009b53c9fb125ca0e4",
-                "listed:07195f63fb419d14563ee756"
-              ],
-              "head": "c00c0cc0f8cb33d4f061819498d4b701399690a2"
-            },
-            {
               "pr": 1127,
+              "status": "merged_main_pending_production",
               "head": "d7b2a16db8f64970d93b02836586587461abe58c",
+              "mainCommit": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
+              "lookupIds": [
+                "listed:69452e0d1efa0e8c7ce62cb1"
+              ],
               "runs": [
+                {
+                  "id": 50592628078,
+                  "name": "Product and app regression checks",
+                  "status": "completed",
+                  "conclusion": "success"
+                },
                 {
                   "id": 50592628125,
                   "name": "Basic care approval contract review",
                   "status": "completed",
                   "conclusion": "success"
-                },
-                {
-                  "id": 50592628078,
-                  "name": "Product and app regression checks",
-                  "status": "in_progress",
-                  "conclusion": null
                 },
                 {
                   "id": 50592628081,
@@ -81341,113 +81374,175 @@
             },
             {
               "pr": 1129,
-              "head": "3b8ec360843822a1fb07cf454153ba6e796d0411",
+              "status": "open_fresh_ci_in_progress",
+              "head": "d9d402064d5fe55a8d4b58ab38698dc228c06e55",
               "runs": [
                 {
-                  "id": 50592760044,
-                  "name": "Qualification approval proposal",
-                  "status": "in_progress",
-                  "conclusion": null
-                },
-                {
-                  "id": 50592759962,
-                  "name": "Basic care approval contract review",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 50592760006,
+                  "id": 50597713984,
                   "name": "Product and app regression checks",
                   "status": "in_progress",
                   "conclusion": null
                 },
                 {
-                  "id": 50592759958,
+                  "id": 50597713974,
                   "name": "Qualification evidence dry run",
                   "status": "completed",
                   "conclusion": "success"
+                },
+                {
+                  "id": 50597713969,
+                  "name": "Qualification approval proposal",
+                  "status": "completed",
+                  "conclusion": "success"
+                },
+                {
+                  "id": 50597713926,
+                  "name": "Basic care approval contract review",
+                  "status": "completed",
+                  "conclusion": "success"
+                }
+              ]
+            },
+            {
+              "pr": 1131,
+              "status": "open_ci_in_progress",
+              "head": "00f8dcbd6136c86cd5077ce6c7ff88cf7cf4de5b",
+              "lookupIds": [
+                "listed:1aef618752cbac812a68cdea",
+                "listed:80a778ed0ecd05501506e24c",
+                "listed:5ab78c0973bbb47da4e10560",
+                "listed:04e414bd4bd8cd3eb1e85eb2",
+                "listed:4b7ca304747c3c17d2b95a9f",
+                "listed:c6a1ebe0d2d371d742e35bed",
+                "listed:8cf76bf9dc99c1bb74ebeef9",
+                "listed:ec9bd1abb64129783da015cc",
+                "listed:ad6a9dc97bb5f6f6a1364c94",
+                "listed:e92115b2f2180f546eac41ea",
+                "listed:7dc0cac04711c06231fd0f74"
+              ],
+              "runs": [
+                {
+                  "id": 50598170327,
+                  "name": "Basic care approval contract review",
+                  "status": "in_progress",
+                  "conclusion": null
+                },
+                {
+                  "id": 50598170375,
+                  "name": "Qualification evidence dry run",
+                  "status": "in_progress",
+                  "conclusion": null
+                },
+                {
+                  "id": 50598170356,
+                  "name": "Product and app regression checks",
+                  "status": "in_progress",
+                  "conclusion": null
+                },
+                {
+                  "id": 50598170318,
+                  "name": "Qualification approval proposal",
+                  "status": "in_progress",
+                  "conclusion": null
                 }
               ]
             }
           ],
           "production": {
-            "checkedAt": "2026-12-20T06:45:51.000Z",
-            "reason": "current_slot_already_used_and_minimum_six_hour_interval",
+            "checkedAt": "2026-12-20T07:47:54.000Z",
+            "reason": "minimum_six_hour_interval_not_reached",
             "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
             "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
             "readyState": "READY",
             "lastRequestAt": "2026-12-20T05:40:48.871Z",
             "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
-            "latestMain": "afd4188795b608ec641412f3bb15c4ceeea4797c",
-            "mainWorkflowRuns": [
-              {
-                "id": 50592567834,
-                "name": "Product and app regression checks",
-                "status": "in_progress",
-                "conclusion": null
-              }
-            ],
+            "slotStartedAt": "2026-12-20T07:15:00Z",
+            "slotEndsAt": "2026-12-20T13:15:00Z",
+            "latestMain": "a2bbdb7427af15e8c8cd08bd237fc7110bf3ee2e",
+            "verifiedEarlierMain": "afd4188795b608ec641412f3bb15c4ceeea4797c",
+            "verifiedEarlierMainWorkflow": {
+              "id": 50592567834,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            "latestMainWorkflow": {
+              "id": 50597616080,
+              "status": "in_progress",
+              "conclusion": null
+            },
             "deploymentRequestedThisRound": false
           },
           "previousBatch": {
-            "checkedAt": "2026-12-20T05:46:22.000Z",
+            "checkedAt": "2026-12-20T06:45:51.000Z",
             "checkedBrands": [
-              "주미소",
-              "쥬베룩"
+              "지피덤",
+              "직택"
             ],
-            "recheckedBrands": [
-              "비오투름"
-            ],
-            "newCandidates": 1,
+            "recheckedBrands": [],
+            "newCandidates": 4,
             "newCandidateProductLines": [
-              "listed:69452e0d1efa0e8c7ce62cb1"
+              "listed:e17f1c37ffbf560824470d62",
+              "listed:ba562e81be89b385f6f0e314",
+              "listed:56e1b9af7352f032d0e4e72a",
+              "listed:8b3baf80cb4639b902faca63"
             ],
-            "mainSearchRegistered": 0,
-            "productionSearchVerified": 2,
-            "nextBrandKey": "지피덤",
+            "mainSearchRegistered": 8,
+            "productionSearchVerified": 0,
+            "nextBrandKey": "차앤박",
             "blockedSources": [],
             "unconfirmedSources": [
-              "주미소 올리브영 브랜드관 마지막 페이지",
-              "주미소·쥬베룩 사이트맵",
-              "쥬베룩 판매처 전체 범위"
+              "지피덤·직택 동적 판매처 전체 범위 및 공개 사이트맵"
             ],
             "cumulativeProgress": {
               "queue": 475,
-              "brandsChecked": 359,
+              "brandsChecked": 361,
               "brandsFullyCovered": 31,
-              "newCandidates": 395,
-              "pendingPublication": 257,
-              "percent": 75.6
+              "newCandidates": 399,
+              "pendingPublication": 261,
+              "percent": 76
             },
-            "latestObservedMain": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+            "latestObservedMain": "afd4188795b608ec641412f3bb15c4ceeea4797c",
             "searchPrs": [
               {
                 "pr": 1122,
-                "head": "c00c0cc0f8cb33d4f061819498d4b701399690a2",
-                "previousHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33",
-                "previousFailureRunId": 50571773240,
-                "repair": "조건부 expect를 무조건 검증으로 교체. 최신 main 데이터 보존.",
+                "status": "merged_main_pending_production",
+                "mainCommit": "afd4188795b608ec641412f3bb15c4ceeea4797c",
+                "lookupIds": [
+                  "listed:4edc9eb5983a310ed6723d7a",
+                  "listed:8ccfe24c3c5069277a8280ea",
+                  "listed:c64ca06ce853a6c5e3357ce9",
+                  "listed:edefff3d7b16db4085f666ab",
+                  "listed:e39769dba2e12c4322b3293f",
+                  "listed:736005af96e30589e429516e",
+                  "listed:cedc9a009b53c9fb125ca0e4",
+                  "listed:07195f63fb419d14563ee756"
+                ],
+                "head": "c00c0cc0f8cb33d4f061819498d4b701399690a2"
+              },
+              {
+                "pr": 1127,
+                "head": "d7b2a16db8f64970d93b02836586587461abe58c",
                 "runs": [
                   {
-                    "id": 50587227683,
-                    "name": "Product and app regression checks",
-                    "status": "in_progress",
-                    "conclusion": null
-                  },
-                  {
-                    "id": 50587227688,
+                    "id": 50592628125,
                     "name": "Basic care approval contract review",
                     "status": "completed",
                     "conclusion": "success"
                   },
                   {
-                    "id": 50587227676,
+                    "id": 50592628078,
+                    "name": "Product and app regression checks",
+                    "status": "in_progress",
+                    "conclusion": null
+                  },
+                  {
+                    "id": 50592628081,
                     "name": "Qualification evidence dry run",
                     "status": "completed",
                     "conclusion": "success"
                   },
                   {
-                    "id": 50587227751,
+                    "id": 50592628092,
                     "name": "Qualification approval proposal",
                     "status": "completed",
                     "conclusion": "success"
@@ -81455,29 +81550,29 @@
                 ]
               },
               {
-                "pr": 1127,
-                "head": "cc3a56fb6fe46fbd91aa391030309511b10730b9",
+                "pr": 1129,
+                "head": "3b8ec360843822a1fb07cf454153ba6e796d0411",
                 "runs": [
                   {
-                    "id": 50587549643,
-                    "name": "Basic care approval contract review",
-                    "status": "completed",
-                    "conclusion": "success"
-                  },
-                  {
-                    "id": 50587549658,
+                    "id": 50592760044,
                     "name": "Qualification approval proposal",
                     "status": "in_progress",
                     "conclusion": null
                   },
                   {
-                    "id": 50587549665,
+                    "id": 50592759962,
+                    "name": "Basic care approval contract review",
+                    "status": "completed",
+                    "conclusion": "success"
+                  },
+                  {
+                    "id": 50592760006,
                     "name": "Product and app regression checks",
                     "status": "in_progress",
                     "conclusion": null
                   },
                   {
-                    "id": 50587549655,
+                    "id": 50592759958,
                     "name": "Qualification evidence dry run",
                     "status": "completed",
                     "conclusion": "success"
@@ -81486,249 +81581,276 @@
               }
             ],
             "production": {
-              "requestedAt": "2026-12-20T05:40:48.871Z",
-              "createdAt": "2026-12-20T05:40:48.871Z",
-              "sha": "209bf68c19590330fcc847cbd2eac5541f9ea666",
-              "deploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-              "alias": "dearsince.vercel.app",
-              "target": "production",
-              "status": "ready_alias_and_representative_ui_verified",
-              "slotStartedAt": "2026-12-20T01:15:00.000Z",
-              "nextEligibleAt": "2026-12-20T11:40:48.871Z",
-              "mainWorkflowRunId": 50584245374,
-              "checkedAt": "2026-12-20T05:46:22.000Z",
-              "productionSearchVerifiedThisRun": 2
+              "checkedAt": "2026-12-20T06:45:51.000Z",
+              "reason": "current_slot_already_used_and_minimum_six_hour_interval",
+              "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
+              "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+              "readyState": "READY",
+              "lastRequestAt": "2026-12-20T05:40:48.871Z",
+              "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
+              "latestMain": "afd4188795b608ec641412f3bb15c4ceeea4797c",
+              "mainWorkflowRuns": [
+                {
+                  "id": 50592567834,
+                  "name": "Product and app regression checks",
+                  "status": "in_progress",
+                  "conclusion": null
+                }
+              ],
+              "deploymentRequestedThisRound": false
             },
             "previousBatch": {
-              "checkedAt": "2026-12-20T02:46:30Z",
+              "checkedAt": "2026-12-20T05:46:22.000Z",
               "checkedBrands": [
-                "주닥"
+                "주미소",
+                "쥬베룩"
               ],
-              "recheckedBrands": [],
-              "newCandidates": 8,
+              "recheckedBrands": [
+                "비오투름"
+              ],
+              "newCandidates": 1,
               "newCandidateProductLines": [
-                "주닥 포어 딥 엔자임 마이크로폴리언트",
-                "주닥 저온추출 어성초 나이아신아마이드 토너",
-                "주닥 펑션 No.1 녹차 토너",
-                "주닥 프로폴리스 C 에너지 앰플",
-                "주닥 안티에이지 EGF 리페어 앰플",
-                "주닥 히알루이드 C 수딩 앰플",
-                "주닥 시카 EGF 리페어 리치 크림",
-                "주닥 인텐스 모이스트 B5 소프트 크림"
+                "listed:69452e0d1efa0e8c7ce62cb1"
               ],
-              "mainSearchRegistered": [],
-              "productionSearchVerified": [],
-              "nextBrandKey": "주미소",
+              "mainSearchRegistered": 0,
+              "productionSearchVerified": 2,
+              "nextBrandKey": "지피덤",
               "blockedSources": [],
               "unconfirmedSources": [
-                "올리브영 동적 브랜드관의 실제 마지막 페이지",
-                "공식 목록에 용량 미표시인 효소세안제 본품과 크림 2종의 정확 용량"
+                "주미소 올리브영 브랜드관 마지막 페이지",
+                "주미소·쥬베룩 사이트맵",
+                "쥬베룩 판매처 전체 범위"
               ],
               "cumulativeProgress": {
                 "queue": 475,
-                "brandsChecked": 357,
+                "brandsChecked": 359,
                 "brandsFullyCovered": 31,
-                "newCandidates": 394,
-                "pendingPublication": 256,
-                "percent": 75.2
+                "newCandidates": 395,
+                "pendingPublication": 257,
+                "percent": 75.6
               },
-              "latestObservedMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+              "latestObservedMain": "209bf68c19590330fcc847cbd2eac5541f9ea666",
               "searchPrs": [
                 {
                   "pr": 1122,
-                  "head": "ec6d038868950aaf93b2279dc97ba19ee0de5b33",
-                  "status": "open_ci_in_progress",
-                  "lookupIds": [
-                    "listed:4edc9eb5983a310ed6723d7a",
-                    "listed:8ccfe24c3c5069277a8280ea",
-                    "listed:c64ca06ce853a6c5e3357ce9",
-                    "listed:edefff3d7b16db4085f666ab",
-                    "listed:e39769dba2e12c4322b3293f",
-                    "listed:736005af96e30589e429516e",
-                    "listed:cedc9a009b53c9fb125ca0e4",
-                    "listed:07195f63fb419d14563ee756"
-                  ],
-                  "workflowRuns": [
+                  "head": "c00c0cc0f8cb33d4f061819498d4b701399690a2",
+                  "previousHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33",
+                  "previousFailureRunId": 50571773240,
+                  "repair": "조건부 expect를 무조건 검증으로 교체. 최신 main 데이터 보존.",
+                  "runs": [
                     {
-                      "id": 50571773296,
-                      "name": "Qualification approval proposal",
+                      "id": 50587227683,
+                      "name": "Product and app regression checks",
                       "status": "in_progress",
                       "conclusion": null
                     },
                     {
-                      "id": 50571773214,
-                      "name": "Qualification evidence dry run",
-                      "status": "in_progress",
-                      "conclusion": null
-                    },
-                    {
-                      "id": 50571773349,
+                      "id": 50587227688,
                       "name": "Basic care approval contract review",
                       "status": "completed",
                       "conclusion": "success"
                     },
                     {
-                      "id": 50571773240,
+                      "id": 50587227676,
+                      "name": "Qualification evidence dry run",
+                      "status": "completed",
+                      "conclusion": "success"
+                    },
+                    {
+                      "id": 50587227751,
+                      "name": "Qualification approval proposal",
+                      "status": "completed",
+                      "conclusion": "success"
+                    }
+                  ]
+                },
+                {
+                  "pr": 1127,
+                  "head": "cc3a56fb6fe46fbd91aa391030309511b10730b9",
+                  "runs": [
+                    {
+                      "id": 50587549643,
+                      "name": "Basic care approval contract review",
+                      "status": "completed",
+                      "conclusion": "success"
+                    },
+                    {
+                      "id": 50587549658,
+                      "name": "Qualification approval proposal",
+                      "status": "in_progress",
+                      "conclusion": null
+                    },
+                    {
+                      "id": 50587549665,
                       "name": "Product and app regression checks",
                       "status": "in_progress",
                       "conclusion": null
+                    },
+                    {
+                      "id": 50587549655,
+                      "name": "Qualification evidence dry run",
+                      "status": "completed",
+                      "conclusion": "success"
                     }
                   ]
                 }
               ],
               "production": {
-                "checkedAt": "2026-12-20T02:46:30Z",
-                "reason": "minimum_six_hour_interval_not_reached",
-                "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
-                "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
-                "readyState": "READY",
-                "lastRequestAt": "2026-12-19T22:45:52.370Z",
-                "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
-                "slotStartedAt": "2026-12-20T01:15:00Z",
-                "slotEndsAt": "2026-12-20T07:15:00Z",
-                "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
-                "mainRegressionRunId": 50567767789,
-                "deploymentRequestedThisRound": false,
-                "previousFailureAllowsRequest": true,
-                "mainRegressionStatus": {
-                  "id": 50567767789,
-                  "status": "completed",
-                  "result": "success",
-                  "head": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
-                  "attempt": 1
-                }
+                "requestedAt": "2026-12-20T05:40:48.871Z",
+                "createdAt": "2026-12-20T05:40:48.871Z",
+                "sha": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+                "deploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
+                "alias": "dearsince.vercel.app",
+                "target": "production",
+                "status": "ready_alias_and_representative_ui_verified",
+                "slotStartedAt": "2026-12-20T01:15:00.000Z",
+                "nextEligibleAt": "2026-12-20T11:40:48.871Z",
+                "mainWorkflowRunId": 50584245374,
+                "checkedAt": "2026-12-20T05:46:22.000Z",
+                "productionSearchVerifiedThisRun": 2
               },
               "previousBatch": {
-                "checkedAt": "2026-12-19T23:44:36Z",
+                "checkedAt": "2026-12-20T02:46:30Z",
                 "checkedBrands": [
-                  "조선미녀"
+                  "주닥"
                 ],
-                "recheckedBrands": [
-                  "비오투름"
+                "recheckedBrands": [],
+                "newCandidates": 8,
+                "newCandidateProductLines": [
+                  "주닥 포어 딥 엔자임 마이크로폴리언트",
+                  "주닥 저온추출 어성초 나이아신아마이드 토너",
+                  "주닥 펑션 No.1 녹차 토너",
+                  "주닥 프로폴리스 C 에너지 앰플",
+                  "주닥 안티에이지 EGF 리페어 앰플",
+                  "주닥 히알루이드 C 수딩 앰플",
+                  "주닥 시카 EGF 리페어 리치 크림",
+                  "주닥 인텐스 모이스트 B5 소프트 크림"
                 ],
-                "newCandidates": 0,
-                "mainSearchRegistered": [
-                  "listed:5b3f845d822fc91b94e0ebdf",
-                  "listed:734d2ade28035d72072aabd7",
-                  "listed:b3971f62e571695dc8b64791",
-                  "listed:54d9cc6dbeefc14e9287a491",
-                  "listed:aeb74301695032684bd014e1",
-                  "listed:7e085afef41f370b1e0d318e",
-                  "listed:80a9ff99a27cdd7f58bef143"
-                ],
-                "productionSearchVerified": [
-                  "listed:bcbf63e25ab14e1d458fa21a",
-                  "listed:afbf300c4e30af8f611d3c2d"
-                ],
-                "nextBrandKey": "주닥",
+                "mainSearchRegistered": [],
+                "productionSearchVerified": [],
+                "nextBrandKey": "주미소",
                 "blockedSources": [],
                 "unconfirmedSources": [
-                  "올리브영 브랜드관의 동적 전체 결과 및 마지막 페이지",
-                  "공개 사이트맵의 범위"
+                  "올리브영 동적 브랜드관의 실제 마지막 페이지",
+                  "공식 목록에 용량 미표시인 효소세안제 본품과 크림 2종의 정확 용량"
                 ],
                 "cumulativeProgress": {
                   "queue": 475,
-                  "brandsChecked": 356,
+                  "brandsChecked": 357,
                   "brandsFullyCovered": 31,
-                  "newCandidates": 386,
-                  "pendingPublication": 248,
-                  "percent": 74.9
+                  "newCandidates": 394,
+                  "pendingPublication": 256,
+                  "percent": 75.2
                 },
-                "latestObservedMain": "a47baabe0a81304af63a0048c61812762f888ec7",
+                "latestObservedMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
                 "searchPrs": [
                   {
-                    "pr": 1115,
-                    "head": "a62860e57c470729512474c6ad372e5cae8f99a4",
-                    "status": "merged_main_pending_production",
-                    "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
-                    "lookupIds": [
-                      "listed:5b3f845d822fc91b94e0ebdf",
-                      "listed:734d2ade28035d72072aabd7",
-                      "listed:b3971f62e571695dc8b64791",
-                      "listed:54d9cc6dbeefc14e9287a491",
-                      "listed:aeb74301695032684bd014e1",
-                      "listed:7e085afef41f370b1e0d318e",
-                      "listed:80a9ff99a27cdd7f58bef143"
-                    ],
-                    "regressionRunId": 50549439317,
-                    "mainRegressionRunId": 50554978910
-                  },
-                  {
-                    "pr": 1117,
-                    "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+                    "pr": 1122,
+                    "head": "ec6d038868950aaf93b2279dc97ba19ee0de5b33",
                     "status": "open_ci_in_progress",
                     "lookupIds": [
-                      "listed:a8e66862519618cd58063d27"
+                      "listed:4edc9eb5983a310ed6723d7a",
+                      "listed:8ccfe24c3c5069277a8280ea",
+                      "listed:c64ca06ce853a6c5e3357ce9",
+                      "listed:edefff3d7b16db4085f666ab",
+                      "listed:e39769dba2e12c4322b3293f",
+                      "listed:736005af96e30589e429516e",
+                      "listed:cedc9a009b53c9fb125ca0e4",
+                      "listed:07195f63fb419d14563ee756"
                     ],
-                    "regression": {
-                      "id": 50555222645,
-                      "status": "in_progress",
-                      "result": null,
-                      "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
-                      "attempt": 1
-                    }
+                    "workflowRuns": [
+                      {
+                        "id": 50571773296,
+                        "name": "Qualification approval proposal",
+                        "status": "in_progress",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50571773214,
+                        "name": "Qualification evidence dry run",
+                        "status": "in_progress",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50571773349,
+                        "name": "Basic care approval contract review",
+                        "status": "completed",
+                        "conclusion": "success"
+                      },
+                      {
+                        "id": 50571773240,
+                        "name": "Product and app regression checks",
+                        "status": "in_progress",
+                        "conclusion": null
+                      }
+                    ]
                   }
                 ],
                 "production": {
-                  "checkedAt": "2026-12-19T23:44:36Z",
+                  "checkedAt": "2026-12-20T02:46:30Z",
                   "reason": "minimum_six_hour_interval_not_reached",
                   "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
                   "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
                   "readyState": "READY",
                   "lastRequestAt": "2026-12-19T22:45:52.370Z",
                   "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
-                  "slotStartedAt": "2026-12-19T19:15:00Z",
-                  "slotEndsAt": "2026-12-20T01:15:00Z",
-                  "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
-                  "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
-                  "verifiedEarlierMainRunId": 50552021495,
-                  "mainRegressionRunId": 50554978910,
+                  "slotStartedAt": "2026-12-20T01:15:00Z",
+                  "slotEndsAt": "2026-12-20T07:15:00Z",
+                  "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+                  "mainRegressionRunId": 50567767789,
                   "deploymentRequestedThisRound": false,
                   "previousFailureAllowsRequest": true,
                   "mainRegressionStatus": {
-                    "id": 50554978910,
-                    "status": "in_progress",
-                    "result": null,
-                    "head": "a47baabe0a81304af63a0048c61812762f888ec7",
+                    "id": 50567767789,
+                    "status": "completed",
+                    "result": "success",
+                    "head": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
                     "attempt": 1
                   }
                 },
                 "previousBatch": {
-                  "checkedAt": "2026-12-17T12:29:05.851Z",
+                  "checkedAt": "2026-12-19T23:44:36Z",
                   "checkedBrands": [
-                    "제이엠솔루션"
+                    "조선미녀"
                   ],
-                  "recheckedBrands": [],
-                  "newCandidates": 4,
-                  "newCandidateProductLines": [
-                    "제이엠솔루션 어성초 모이스처 클렌징 젤",
-                    "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
-                    "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
-                    "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
+                  "recheckedBrands": [
+                    "비오투름"
                   ],
-                  "mainSearchRegistered": [],
-                  "productionSearchVerified": [],
-                  "nextBrandKey": "조선미녀",
+                  "newCandidates": 0,
+                  "mainSearchRegistered": [
+                    "listed:5b3f845d822fc91b94e0ebdf",
+                    "listed:734d2ade28035d72072aabd7",
+                    "listed:b3971f62e571695dc8b64791",
+                    "listed:54d9cc6dbeefc14e9287a491",
+                    "listed:aeb74301695032684bd014e1",
+                    "listed:7e085afef41f370b1e0d318e",
+                    "listed:80a9ff99a27cdd7f58bef143"
+                  ],
+                  "productionSearchVerified": [
+                    "listed:bcbf63e25ab14e1d458fa21a",
+                    "listed:afbf300c4e30af8f611d3c2d"
+                  ],
+                  "nextBrandKey": "주닥",
                   "blockedSources": [],
                   "unconfirmedSources": [
-                    "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
-                    "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
-                    "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+                    "올리브영 브랜드관의 동적 전체 결과 및 마지막 페이지",
+                    "공개 사이트맵의 범위"
                   ],
                   "cumulativeProgress": {
                     "queue": 475,
-                    "brandsChecked": 355,
+                    "brandsChecked": 356,
                     "brandsFullyCovered": 31,
                     "newCandidates": 386,
-                    "pendingPublication": 255,
-                    "percent": 74.7
+                    "pendingPublication": 248,
+                    "percent": 74.9
                   },
-                  "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
+                  "latestObservedMain": "a47baabe0a81304af63a0048c61812762f888ec7",
                   "searchPrs": [
                     {
-                      "pr": 1113,
-                      "head": "b49328540bedd4c5386852dcb05928d7d4052733",
-                      "status": "open_fresh_ci_in_progress",
+                      "pr": 1115,
+                      "head": "a62860e57c470729512474c6ad372e5cae8f99a4",
+                      "status": "merged_main_pending_production",
+                      "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
                       "lookupIds": [
                         "listed:5b3f845d822fc91b94e0ebdf",
                         "listed:734d2ade28035d72072aabd7",
@@ -81738,51 +81860,140 @@
                         "listed:7e085afef41f370b1e0d318e",
                         "listed:80a9ff99a27cdd7f58bef143"
                       ],
-                      "currentHeadChecks": [
-                        {
-                          "id": 50050064119,
-                          "name": "Basic care approval contract review",
-                          "status": "completed",
-                          "conclusion": "success"
-                        },
-                        {
-                          "id": 50050064000,
-                          "name": "Cleanser subtype and usage audit",
-                          "status": "completed",
-                          "conclusion": "success"
-                        },
-                        {
-                          "id": 50050064047,
-                          "name": "Qualification approval proposal",
-                          "status": "completed",
-                          "conclusion": "success"
-                        },
-                        {
-                          "id": 50050063989,
-                          "name": "Product and app regression checks",
-                          "status": "in_progress",
-                          "conclusion": null
-                        },
-                        {
-                          "id": 50050064097,
-                          "name": "Qualification evidence dry run",
-                          "status": "completed",
-                          "conclusion": "success"
-                        }
-                      ]
+                      "regressionRunId": 50549439317,
+                      "mainRegressionRunId": 50554978910
+                    },
+                    {
+                      "pr": 1117,
+                      "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+                      "status": "open_ci_in_progress",
+                      "lookupIds": [
+                        "listed:a8e66862519618cd58063d27"
+                      ],
+                      "regression": {
+                        "id": 50555222645,
+                        "status": "in_progress",
+                        "result": null,
+                        "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+                        "attempt": 1
+                      }
                     }
-                  ]
-                },
-                "publicationRecovery": {
-                  "pr": 1116,
-                  "readOnlyReplay": {
-                    "id": 50549573589,
-                    "status": "in_progress",
-                    "result": null,
-                    "head": "1ff4c435d21f962de6a96c50b3d2ab69bd62a33b",
-                    "attempt": 2
+                  ],
+                  "production": {
+                    "checkedAt": "2026-12-19T23:44:36Z",
+                    "reason": "minimum_six_hour_interval_not_reached",
+                    "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+                    "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+                    "readyState": "READY",
+                    "lastRequestAt": "2026-12-19T22:45:52.370Z",
+                    "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
+                    "slotStartedAt": "2026-12-19T19:15:00Z",
+                    "slotEndsAt": "2026-12-20T01:15:00Z",
+                    "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
+                    "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
+                    "verifiedEarlierMainRunId": 50552021495,
+                    "mainRegressionRunId": 50554978910,
+                    "deploymentRequestedThisRound": false,
+                    "previousFailureAllowsRequest": true,
+                    "mainRegressionStatus": {
+                      "id": 50554978910,
+                      "status": "in_progress",
+                      "result": null,
+                      "head": "a47baabe0a81304af63a0048c61812762f888ec7",
+                      "attempt": 1
+                    }
                   },
-                  "previousAttemptConclusion": "cancelled"
+                  "previousBatch": {
+                    "checkedAt": "2026-12-17T12:29:05.851Z",
+                    "checkedBrands": [
+                      "제이엠솔루션"
+                    ],
+                    "recheckedBrands": [],
+                    "newCandidates": 4,
+                    "newCandidateProductLines": [
+                      "제이엠솔루션 어성초 모이스처 클렌징 젤",
+                      "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
+                      "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
+                      "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
+                    ],
+                    "mainSearchRegistered": [],
+                    "productionSearchVerified": [],
+                    "nextBrandKey": "조선미녀",
+                    "blockedSources": [],
+                    "unconfirmedSources": [
+                      "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
+                      "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
+                      "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+                    ],
+                    "cumulativeProgress": {
+                      "queue": 475,
+                      "brandsChecked": 355,
+                      "brandsFullyCovered": 31,
+                      "newCandidates": 386,
+                      "pendingPublication": 255,
+                      "percent": 74.7
+                    },
+                    "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
+                    "searchPrs": [
+                      {
+                        "pr": 1113,
+                        "head": "b49328540bedd4c5386852dcb05928d7d4052733",
+                        "status": "open_fresh_ci_in_progress",
+                        "lookupIds": [
+                          "listed:5b3f845d822fc91b94e0ebdf",
+                          "listed:734d2ade28035d72072aabd7",
+                          "listed:b3971f62e571695dc8b64791",
+                          "listed:54d9cc6dbeefc14e9287a491",
+                          "listed:aeb74301695032684bd014e1",
+                          "listed:7e085afef41f370b1e0d318e",
+                          "listed:80a9ff99a27cdd7f58bef143"
+                        ],
+                        "currentHeadChecks": [
+                          {
+                            "id": 50050064119,
+                            "name": "Basic care approval contract review",
+                            "status": "completed",
+                            "conclusion": "success"
+                          },
+                          {
+                            "id": 50050064000,
+                            "name": "Cleanser subtype and usage audit",
+                            "status": "completed",
+                            "conclusion": "success"
+                          },
+                          {
+                            "id": 50050064047,
+                            "name": "Qualification approval proposal",
+                            "status": "completed",
+                            "conclusion": "success"
+                          },
+                          {
+                            "id": 50050063989,
+                            "name": "Product and app regression checks",
+                            "status": "in_progress",
+                            "conclusion": null
+                          },
+                          {
+                            "id": 50050064097,
+                            "name": "Qualification evidence dry run",
+                            "status": "completed",
+                            "conclusion": "success"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "publicationRecovery": {
+                    "pr": 1116,
+                    "readOnlyReplay": {
+                      "id": 50549573589,
+                      "status": "in_progress",
+                      "result": null,
+                      "head": "1ff4c435d21f962de6a96c50b3d2ab69bd62a33b",
+                      "attempt": 2
+                    },
+                    "previousAttemptConclusion": "cancelled"
+                  }
                 }
               }
             }
@@ -83824,6 +84035,8 @@
     "일소",
     "잇츠스킨",
     "잇퍼",
-    "제이엠솔루션"
+    "제이엠솔루션",
+    "체이싱래빗",
+    "야무"
   ]
 }
