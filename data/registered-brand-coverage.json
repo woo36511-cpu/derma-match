@@ -81201,7 +81201,22 @@
       "productionPhotoMapMatches": 0,
       "productionVisualChecked": 0,
       "status": "existing_six_hour_publication_pending",
-      "nextAction": "기존 6시간 게시가 증거를 반영한 main SHA와 운영 사진 지도·대표 화면을 재확인."
+      "nextAction": "기존 6시간 게시가 증거를 반영한 main SHA와 운영 사진 지도·대표 화면을 재확인.",
+      "successfulReadOnlyReplay": {
+        "head": "3ec19a0e3470a9bcbdb93a782a0082d06e57a53e",
+        "runId": 50659085295,
+        "matchedPhotoIds": 16,
+        "changedFiles": [
+          "src/data/officialProductPhotos.json",
+          "src/data/productPhotoSources.json"
+        ]
+      },
+      "previousScheduledPublicationFailures": [
+        50630237994,
+        50590380601,
+        50545810413
+      ],
+      "previousFailureReason": "사진 단독 게시에 적용할 변경 0건. 최신 사진 재현은 실제 16개 ID의 사진 변경을 생성했고 빌드 성공. 실제 6시간 게시 및 운영 사진은 대기."
     },
     "brandSearchEvidenceHandoff": {
       "pr": 1143,
