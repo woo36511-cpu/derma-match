@@ -1393,3 +1393,25 @@ test('Eight reviewed December 17 rows: strict serial reconciliation and current 
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,registry,rows},snapshot);
  console.log('DEC17_EIGHT_SERIAL '+JSON.stringify({total:after.length,historicalMainBatches:otherNames.length,report,approvalEffect:'none'}));
 });
+
+test('all new strict qualification routes respect explicit current conflict and safety flags',()=>{
+ const base={...input,evidence};
+ assert.equal(evaluate(base).status,'ready_for_integration');
+ for(const flagged of [
+  {...evidence,unresolvedConflict:true},
+  {...evidence,unresolvedVersionConflict:true},
+  {...evidence,observations:{unresolvedVersionConflict:true}},
+  {...evidence,facts:{...evidence.facts,role:{...facts.role,unresolvedConflict:true}}},
+  {...evidence,confirmedSafetyIssue:true},
+  {...evidence,observations:{confirmedAdverseReaction:true}},
+  {...evidence,observations:{unresolvedSafetySignal:true}},
+  {...evidence,observations:{status:'safety_hold'}}
+ ]){
+  const result=evaluate({...input,evidence:flagged});
+  assert.equal(result.status,'hold');
+  assert.equal(result.draft,undefined);
+  assert.ok(result.gaps.some(x=>['source_conflict_review','explicit_safety_review'].includes(x)));
+ }
+ // Informational warning alone is not a fabricated confirmed adverse event.
+ assert.equal(evaluate({...input,evidence:{...evidence,observations:{cautionSignal:'unmeasured'}}}).status,'ready_for_integration');
+});

@@ -1,6 +1,7 @@
 // Limited adult basic-care route. Approval is not a performance or safety claim.
 const functional=require('./qualificationFunctionalReview.js');
 const reviewEvidence=require('./basicCareReviewEvidence.js');
+const qualificationEvidenceBlocker=require('./qualificationEvidenceBlocker.js');
 const VERSION='practical_basic_care_v2';
 const clean=x=>String(x??'').normalize('NFKC').trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,'');
 const soft=/^(?:향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|citral|geraniol|eugenol|coumarin|에탄올|변성알코올|alcohol denat\.?)$/iu;
@@ -15,8 +16,9 @@ const surfactant=/코코일|라우로일|미리스토일|코카미도프로필�
 const hydrate=/^(?:글리세린|글리세롤|부틸렌글라이콜|프로판다이올|베타인|판테놀|소듐하이알루로네이트|하이알루로닉애씨드|트레할로오스|스쿠알란|미네랄오일|다이메티콘|세테아릴알코올|시어버터|카프릴릭\/카프릭트라이글리세라이드|페트롤라툼)$/iu;
 const date=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
 const current=(x,now)=>Number.isFinite(date(x))&&date(x)<=now&&now-date(x)<=90*86400000;
-const conflict=e=>e?.unresolvedConflict===true||e?.observations?.unresolvedConflict===true||e?.observations?.unresolvedVersionConflict===true||Object.values(e?.facts??{}).some(x=>x?.unresolvedConflict===true);
-const danger=o=>o.confirmedAdverseReaction===true||o.unresolvedSafetySignal===true||o.confirmedSafetyIssue===true||o.cautionSignal!=null||/confirmed_adverse|safety_hold|formula_conflict|source_conflict/iu.test(String(o.status??''));
+// Keep the existing practical-route caution-note veto; the shared helper
+// handles explicit conflicts and safety flags across all routes.
+const cautionNote=e=>e?.cautionSignal!=null||e?.observations?.cautionSignal!=null;
 // Accept explicit whitening/wrinkle designation only as a label, never efficacy.
 // Unspecified, conflict or pending review remains blocked.
 function ordinaryFunctional(result){
@@ -24,44 +26,56 @@ function ordinaryFunctional(result){
  if(result.status!=='confirmed')return true;
  return result.assertions.filter(x=>x.status==='confirmed').every(x=>/미백|주름\s*개선/u.test(x.text)&&!/자외선\s*차단|여드름\s*완화|탈모/u.test(x.text));
 }
-function derive({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord,now=Date.now()}){
- if(!f||!['cleanser','toner','serum','moisturizer'].includes(f.category)||!Array.isArray(f.ingredients)||!f.ingredients.length||!current(f.checkedAt,now)||
- !e||e.lookupId!==id||e.formulaHash!==hash||conflict(e)||danger(e)||danger(e.observations??{})||
+// Also used by the collector: return missing public facts only when the same
+// practical policy has no known hard veto. Never infer a verified fact.
+function assess({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord,now=Date.now()}){
+ const hold=reason=>({review:null,reason,missing:[]});
+ const collect=missing=>({review:null,reason:'missing_public_use_evidence',missing});
+ if(!f||!['cleanser','toner','serum','moisturizer'].includes(f.category)||!Array.isArray(f.ingredients)||!f.ingredients.length||!current(f.checkedAt,now))return hold('formula_or_category_invalid');
+ if((e&&(e.lookupId!==id||e.formulaHash!==hash||qualificationEvidenceBlocker(e)||cautionNote(e)))||
  ['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolved?.reason)||
- resolved?.graded?.conflicts?.some(k=>['facialUse','useDirections','role','routineFormat','precautions','skinTarget'].includes(k)))return null;
- const facts=resolved?.facts??{},o=e.observations??{},dir=facts.useDirections;
- // Face/role may only be inferred from CURRENT reviewed usage plus composition.
- // Never replace an explicit but invalid or unresolved submitted fact.
- if(!dir||typeof dir.value!=='string'||!dir.value.trim())return null;
- const faceBasis=facts.facialUse?.value==='face'?'reviewed_face':!Object.hasOwn(e.facts??{},'facialUse')&&face.test(dir.value)&&face.test(dir.quote??'')?'reviewed_directions_explicit_face':null;
- if(!faceBasis)return null;
+ resolved?.graded?.conflicts?.some(k=>['facialUse','useDirections','role','routineFormat','precautions','skinTarget'].includes(k)))return hold('identity_safety_or_source_review');
+ const facts=resolved?.facts??{},o=e?.observations??{},dir=facts.useDirections;
  const cleanser=f.category==='cleanser',expectedRole=cleanser?'cleansing':'hydration';
- if(f.ingredients.some(x=>typeof x!=='string'||!x.trim()))return null;
+ if(f.ingredients.some(x=>typeof x!=='string'||!x.trim()))return hold('formula_or_category_invalid');
  const ingredients=f.ingredients.map(clean);
- if(ingredients.some(x=>!x||typeof x!=='string'||(reviewEvidence.slotCaution.test(x)&&!soft.test(x)))||functional.additionalActiveReview(ingredients))return null;
- // These are ordinary formulation cautions, not measured irritation.
+ if(ingredients.some(x=>!x||typeof x!=='string'||(reviewEvidence.slotCaution.test(x)&&!soft.test(x)))||functional.additionalActiveReview(ingredients))return hold('active_or_ingredient_review');
  const cautionIngredients=ingredients.filter(x=>soft.test(x));
  const func=functional.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalReviewRecord});
- if(!ordinaryFunctional(func))return null;
- const claims=[f.name,o.officialClaim,o.officialFormat,o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.ingredientCaution,o.existingFormulaCaution,...functional.functionalClaimText(o),facts.role?.quote,dir.quote,dir.value].filter(x=>typeof x==='string').join(' ');
- if(special.test(claims))return null;
- // Explicit directions establish routine use, not cleansing strength or comfort.
+ if(!ordinaryFunctional(func))return hold('functional_review');
+ const claims=[f.name,o.officialClaim,o.officialFormat,o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.ingredientCaution,o.existingFormulaCaution,...functional.functionalClaimText(o),facts.role?.quote,dir?.quote,dir?.value].filter(x=>typeof x==='string').join(' ');
+ if(special.test(claims))return hold('special_use_review');
+ // Apply the same format/composition checks before asking for additional facts.
  let format;
  if(cleanser){
-  if(nonOrdinary.test(claims)||noRinse.test(dir.value)||!rinse.test(dir.value)||!water.test(dir.value)||!ingredients.some(x=>surfactant.test(x)))return null;
+  if(nonOrdinary.test(claims)||!ingredients.some(x=>surfactant.test(x)))return hold('cleanser_format_or_composition_review');
   format=/폼|거품|foam/iu.test(f.name)?'foam':/젤|gel/iu.test(f.name)?'gel':null;
-  if(!format)return null;
+  if(!format)return hold('cleanser_format_or_composition_review');
  }else{
-  if(rinse.test(dir.value)||!leave.test(dir.value)||f.hydrationSignal!==true||!ingredients.some(x=>hydrate.test(x)))return null;
+  if(f.hydrationSignal!==true||!ingredients.some(x=>hydrate.test(x)))return hold('hydration_formula_support_missing');
   format='leave_on';
  }
- if((facts.routineFormat&&facts.routineFormat.value!==format)||(!facts.routineFormat&&Object.hasOwn(e.facts??{},'routineFormat')))return null;
- if(Object.hasOwn(e.facts??{},'precautions')&&facts.precautions?.value!=='ordinary_use_precautions')return null;
- const roleBasis=facts.role?.value===expectedRole?'reviewed_role':!Object.hasOwn(e.facts??{},'role')?'verified_formula_and_usage_inference':null;
- if(!roleBasis)return null;
- return {version:VERSION,lookupId:id,formulaHash:hash,sourceUrl:f.sourceUrl,faceBasis,roleBasis,format,
+ if((facts.routineFormat&&facts.routineFormat.value!==format)||(!facts.routineFormat&&Object.hasOwn(e?.facts??{},'routineFormat')))return hold('format_fact_review');
+ if(Object.hasOwn(e?.facts??{},'precautions')&&facts.precautions?.value!=='ordinary_use_precautions')return hold('precautions_review');
+ const roleBasis=facts.role?.value===expectedRole?'reviewed_role':!Object.hasOwn(e?.facts??{},'role')?'verified_formula_and_usage_inference':null;
+ if(!roleBasis)return hold('role_fact_review');
+ if(Object.hasOwn(e?.facts??{},'skinTarget')&&!reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now}))return hold('target_fact_review');
+ if((facts.facialUse&&facts.facialUse.value!=='face')||(Object.hasOwn(e?.facts??{},'facialUse')&&facts.facialUse?.value!=='face'))return hold('face_fact_review');
+ const validDirections=dir&&typeof dir.value==='string'&&dir.value.trim();
+ if(!validDirections&&Object.hasOwn(e?.facts??{},'useDirections'))return hold('directions_fact_review');
+ if(validDirections&&(cleanser?(noRinse.test(dir.value)||!rinse.test(dir.value)||!water.test(dir.value)):(rinse.test(dir.value)||!leave.test(dir.value))))return hold('directions_format_review');
+ const faceBasis=facts.facialUse?.value==='face'?'reviewed_face':!Object.hasOwn(e?.facts??{},'facialUse')&&validDirections&&face.test(dir.value)&&face.test(dir.quote??'')?'reviewed_directions_explicit_face':null;
+ const missing=[];
+ if(!e)missing.push('current_hash_evidence');
+ if(!validDirections)missing.push('official_use_directions');
+ // Explicitly facial directions may establish face use at the same time.
+ if(!faceBasis&&validDirections)missing.push('official_face_use');
+ if(missing.length)return collect(missing);
+ if(!faceBasis)return hold('face_fact_review');
+ return {review:{version:VERSION,lookupId:id,formulaHash:hash,sourceUrl:f.sourceUrl,faceBasis,roleBasis,format,
   precautionsBasis:facts.precautions?'reviewed_precautions':'manufacturer_precautions_not_structured',
   functionalLabelStatus:func.status,cautionIngredients:[...new Set(cautionIngredients)],measuredPerformance:false,measuredTolerability:false,
-  limitations:'일반 성인의 기본관리 용도만 비교. 성분 주의 신호 및 미확인 사용감은 별도로 표시하며 기능성 효능·민감성 적합은 평가하지 않음.'};
+  limitations:'일반 성인의 기본관리 용도만 비교. 성분 주의 신호 및 미확인 사용감은 별도로 표시하며 기능성 효능·민감성 적합은 평가하지 않음.'},reason:null,missing:[]};
 }
-module.exports={VERSION,derive,ordinaryFunctional};
+function derive(args){return assess(args).review;}
+module.exports={VERSION,derive,assess,ordinaryFunctional};

@@ -6,6 +6,7 @@ import factContract from "./basicCareEvidenceFacts";
 import tiers from "./fieldEvidenceTiers";
 import reviewEvidence from "./basicCareReviewEvidence";
 import practical from "./practicalBasicCareReview";
+import qualificationEvidenceBlocker from "./qualificationEvidenceBlocker";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -103,7 +104,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    if(!derived||JSON.stringify(derived)!==JSON.stringify(r.categoryReview))continue;
   }
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
-  if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)||e?.unresolvedConflict===true||e?.observations?.unresolvedVersionConflict===true||e?.observations?.unresolvedConflict===true)continue;
+  if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)||qualificationEvidenceBlocker(e))continue;
   if(!isPractical&&functionalReview.functionalGap(functionalReview.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalRecords[id]})))continue;
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
   if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;
