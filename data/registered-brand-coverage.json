@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:45:17Z",
-  "baseCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
+  "updatedAt": "2026-12-20T02:46:30Z",
+  "baseCommit": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "주닥",
+  "nextBrandKey": "주미소",
   "counts": {
     "queue": 475,
-    "brandsChecked": 356,
+    "brandsChecked": 357,
     "brandsFullyCovered": 31,
-    "newCandidates": 386,
-    "pendingPublication": 248
+    "newCandidates": 394,
+    "pendingPublication": 256
   },
   "brands": {
     "스콧해미쉬": {
@@ -78075,24 +78075,210 @@
         "pr": 1117,
         "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07"
       }
+    },
+    "주닥": {
+      "key": "주닥",
+      "brand": "주닥",
+      "aliases": [
+        "JOODOC"
+      ],
+      "checkedAt": "2026-12-20",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 Skincare 끝 1페이지의 본품 3종을 확인. 로즈 클렌징 밀크와 프로폴리스 클렌징 폼은 기존 올리브영 listed ID를 유지하고, 포어 딥 엔자임 마이크로폴리언트 본품 1종을 신규 후보로 기록. 1g×15 포장은 같은 제품의 별도 포장 옵션으로 신규 제품 수에서 제외.",
+        "toner": "공식 Skincare 끝 1페이지에서 저온추출 어성초 나이아신아마이드 토너와 펑션 No.1 녹차 토너 2종을 신규 후보로 확인.",
+        "serum": "공식 Skincare 끝 1페이지에서 프로폴리스 C 에너지, 안티에이지 EGF 리페어, 히알루이드 C 수딩 앰플의 30ml 본품 3종을 확인. 7ml 및 3종 키트는 제외.",
+        "moisturizer": "공식 Skincare 끝 1페이지에서 시카 EGF 리페어 리치 크림과 인텐스 모이스트 B5 소프트 크림 2종을 신규 후보로 확인."
+      },
+      "sources": [
+        {
+          "url": "https://joodoc.com/category/skincare/96/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "itemCount": 32,
+          "status": "complete_public_official_catalog"
+        },
+        {
+          "url": "https://joodoc.com/shopinfo/company.html",
+          "status": "official_domestic_company_confirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000315",
+          "status": "two_existing_cleanser_details_indexed_dynamic_last_page_unconfirmed"
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 동적 브랜드관의 실제 마지막 페이지는 공개 자동 조회에서 확인하지 못함.",
+        "공식 목록에 용량이 표시되지 않은 효소세안제 본품과 크림 2종은 정확 용량을 확정하지 않고 검색 등록에서도 생략."
+      ],
+      "conflicts": [
+        {
+          "product": "인텐스 모이스트 B5 소프트 크림",
+          "field": "current domestic sale/discontinuation",
+          "observed": "과거 보조 판매·리뷰 인덱스에는 이전 용량의 단종 표기가 있으나 2026-12-20 국내 공식몰 현행 Skincare 목록은 상품번호 39를 판매 항목으로 게시.",
+          "adopted": "국내 공식몰 현행 상품번호 39를 우선하고, 정확 용량·이전 버전 동일성은 확정하지 않음."
+        }
+      ],
+      "existingSearchIds": [
+        "listed:2fd47725876b3698c2bad6a4",
+        "listed:54ebf5fb06dfb6a9cb54cb1b"
+      ],
+      "candidates": [
+        {
+          "id": "listed:4edc9eb5983a310ed6723d7a",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 포어 딥 엔자임 마이크로폴리언트",
+          "category": "cleanser",
+          "sourceProductId": "14",
+          "listingUrl": "https://joodoc.com/product/%ED%8F%AC%EC%96%B4-%EB%94%A5-%EC%97%94%EC%9E%90%EC%9E%84-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%96%B8%ED%8A%B8/14/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202608/68eb51469aa8c4bbf5dd3d09817d8536.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        },
+        {
+          "id": "listed:8ccfe24c3c5069277a8280ea",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 저온추출 어성초 나이아신아마이드 토너",
+          "category": "toner",
+          "sourceProductId": "11",
+          "listingUrl": "https://joodoc.com/product/%EC%A0%80%EC%98%A8%EC%B6%94%EC%B6%9C-%EC%96%B4%EC%84%B1%EC%B4%88-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%86%A0%EB%84%88/11/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202609/b6859fdb7e98dab3fd5779a35beb41e3.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33",
+          "stockStatus": "sold_out"
+        },
+        {
+          "id": "listed:c64ca06ce853a6c5e3357ce9",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 펑션 No.1 녹차 토너",
+          "category": "toner",
+          "sourceProductId": "9",
+          "listingUrl": "https://joodoc.com/product/%ED%8E%91%EC%85%98-no1-%EB%85%B9%EC%B0%A8-%ED%86%A0%EB%84%88/9/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202608/5371df603a514777cc841e3fb4504b12.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        },
+        {
+          "id": "listed:edefff3d7b16db4085f666ab",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 프로폴리스 C 에너지 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "68",
+          "listingUrl": "https://joodoc.com/product/%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-c-%EC%97%90%EB%84%88%EC%A7%80-%EC%95%B0%ED%94%8C-30ml/68/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202608/9be48a66b2c8812ba42aca316798d677.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        },
+        {
+          "id": "listed:e39769dba2e12c4322b3293f",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 안티에이지 EGF 리페어 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "54",
+          "listingUrl": "https://joodoc.com/product/%EC%95%88%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A7%80-egf-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%95%B0%ED%94%8C-30ml/54/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202607/c4f942af03201bd9c9255568d7b6c366.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        },
+        {
+          "id": "listed:736005af96e30589e429516e",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 히알루이드 C 수딩 앰플",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "27",
+          "listingUrl": "https://joodoc.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EC%9D%B4%EB%93%9C-c-%EC%88%98%EB%94%A9-%EC%95%B0%ED%94%8C-30ml/27/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202608/21e0bfc963937a6456c0eb8f9b6f0d36.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        },
+        {
+          "id": "listed:cedc9a009b53c9fb125ca0e4",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 시카 EGF 리페어 리치 크림",
+          "category": "moisturizer",
+          "sourceProductId": "45",
+          "listingUrl": "https://joodoc.com/product/%EC%8B%9C%EC%B9%B4-egf-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A6%AC%EC%B9%98-%ED%81%AC%EB%A6%BC/45/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202606/8af4fa5c51f5f1c447b015705e0f1444.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        },
+        {
+          "id": "listed:07195f63fb419d14563ee756",
+          "brand": "주닥",
+          "brandAlias": "JOODOC",
+          "name": "주닥 인텐스 모이스트 B5 소프트 크림",
+          "category": "moisturizer",
+          "sourceProductId": "39",
+          "listingUrl": "https://joodoc.com/product/%EC%9D%B8%ED%85%90%EC%8A%A4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-b5-%EC%86%8C%ED%94%84%ED%8A%B8-%ED%81%AC%EB%A6%BC/39/category/96/display/1/",
+          "image": "https://joodoc.com/web/product/big/202606/d1bc070d616fcf88a6added039cb1953.jpg",
+          "checkedAt": "2026-12-20",
+          "discontinuedStatus": "not_indicated_on_current_official_catalog",
+          "registration": "pr_open_ci_in_progress",
+          "pr": 1122,
+          "prHead": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+        }
+      ],
+      "exclusions": [
+        "루틴 세트·홀리데이 세트",
+        "7ml·20ml·30ml 여행용 및 스타터 키트",
+        "팩 붓·비커·화장솜",
+        "필오프 마스크",
+        "선크림(네 우선 제품군보다 후순위)"
+      ],
+      "publication": {
+        "status": "pr_open_ci_in_progress",
+        "pr": 1122,
+        "head": "ec6d038868950aaf93b2279dc97ba19ee0de5b33"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-19T23:44:36Z",
+    "checkedAt": "2026-12-20T02:46:30Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-19T23:44:36Z",
+      "checkedAt": "2026-12-20T02:46:30Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
       "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
       "readyState": "READY",
       "lastRequestAt": "2026-12-19T22:45:52.370Z",
       "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
-      "slotStartedAt": "2026-12-19T19:15:00Z",
-      "slotEndsAt": "2026-12-20T01:15:00Z",
-      "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
-      "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
-      "verifiedEarlierMainRunId": 50552021495,
-      "mainRegressionRunId": 50554978910,
+      "slotStartedAt": "2026-12-20T01:15:00Z",
+      "slotEndsAt": "2026-12-20T07:15:00Z",
+      "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+      "mainRegressionRunId": 50567767789,
       "deploymentRequestedThisRound": false,
       "previousFailureAllowsRequest": true
     },
@@ -79391,136 +79577,147 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-19T23:44:36Z",
+    "checkedAt": "2026-12-20T02:46:30Z",
     "checkedBrands": [
-      "조선미녀"
+      "주닥"
     ],
-    "recheckedBrands": [
-      "비오투름"
+    "recheckedBrands": [],
+    "newCandidates": 8,
+    "newCandidateProductLines": [
+      "주닥 포어 딥 엔자임 마이크로폴리언트",
+      "주닥 저온추출 어성초 나이아신아마이드 토너",
+      "주닥 펑션 No.1 녹차 토너",
+      "주닥 프로폴리스 C 에너지 앰플",
+      "주닥 안티에이지 EGF 리페어 앰플",
+      "주닥 히알루이드 C 수딩 앰플",
+      "주닥 시카 EGF 리페어 리치 크림",
+      "주닥 인텐스 모이스트 B5 소프트 크림"
     ],
-    "newCandidates": 0,
-    "mainSearchRegistered": [
-      "listed:5b3f845d822fc91b94e0ebdf",
-      "listed:734d2ade28035d72072aabd7",
-      "listed:b3971f62e571695dc8b64791",
-      "listed:54d9cc6dbeefc14e9287a491",
-      "listed:aeb74301695032684bd014e1",
-      "listed:7e085afef41f370b1e0d318e",
-      "listed:80a9ff99a27cdd7f58bef143"
-    ],
-    "productionSearchVerified": [
-      "listed:bcbf63e25ab14e1d458fa21a",
-      "listed:afbf300c4e30af8f611d3c2d"
-    ],
-    "nextBrandKey": "주닥",
+    "mainSearchRegistered": [],
+    "productionSearchVerified": [],
+    "nextBrandKey": "주미소",
     "blockedSources": [],
     "unconfirmedSources": [
-      "올리브영 브랜드관의 동적 전체 결과 및 마지막 페이지",
-      "공개 사이트맵의 범위"
+      "올리브영 동적 브랜드관의 실제 마지막 페이지",
+      "공식 목록에 용량 미표시인 효소세안제 본품과 크림 2종의 정확 용량"
     ],
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 356,
+      "brandsChecked": 357,
       "brandsFullyCovered": 31,
-      "newCandidates": 386,
-      "pendingPublication": 248,
-      "percent": 74.9
+      "newCandidates": 394,
+      "pendingPublication": 256,
+      "percent": 75.2
     },
-    "latestObservedMain": "a47baabe0a81304af63a0048c61812762f888ec7",
+    "latestObservedMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
     "searchPrs": [
       {
-        "pr": 1115,
-        "head": "a62860e57c470729512474c6ad372e5cae8f99a4",
-        "status": "merged_main_pending_production",
-        "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
-        "lookupIds": [
-          "listed:5b3f845d822fc91b94e0ebdf",
-          "listed:734d2ade28035d72072aabd7",
-          "listed:b3971f62e571695dc8b64791",
-          "listed:54d9cc6dbeefc14e9287a491",
-          "listed:aeb74301695032684bd014e1",
-          "listed:7e085afef41f370b1e0d318e",
-          "listed:80a9ff99a27cdd7f58bef143"
-        ],
-        "regressionRunId": 50549439317,
-        "mainRegressionRunId": 50554978910
-      },
-      {
-        "pr": 1117,
-        "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+        "pr": 1122,
+        "head": "ec6d038868950aaf93b2279dc97ba19ee0de5b33",
         "status": "open_ci_in_progress",
         "lookupIds": [
-          "listed:a8e66862519618cd58063d27"
+          "listed:4edc9eb5983a310ed6723d7a",
+          "listed:8ccfe24c3c5069277a8280ea",
+          "listed:c64ca06ce853a6c5e3357ce9",
+          "listed:edefff3d7b16db4085f666ab",
+          "listed:e39769dba2e12c4322b3293f",
+          "listed:736005af96e30589e429516e",
+          "listed:cedc9a009b53c9fb125ca0e4",
+          "listed:07195f63fb419d14563ee756"
         ],
-        "regression": {
-          "id": 50555222645,
-          "status": "in_progress",
-          "result": null,
-          "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
-          "attempt": 1
-        }
+        "workflowRuns": [
+          {
+            "id": 50571773296,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50571773214,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50571773349,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50571773240,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       }
     ],
     "production": {
-      "checkedAt": "2026-12-19T23:44:36Z",
+      "checkedAt": "2026-12-20T02:46:30Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
       "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
       "readyState": "READY",
       "lastRequestAt": "2026-12-19T22:45:52.370Z",
       "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
-      "slotStartedAt": "2026-12-19T19:15:00Z",
-      "slotEndsAt": "2026-12-20T01:15:00Z",
-      "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
-      "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
-      "verifiedEarlierMainRunId": 50552021495,
-      "mainRegressionRunId": 50554978910,
+      "slotStartedAt": "2026-12-20T01:15:00Z",
+      "slotEndsAt": "2026-12-20T07:15:00Z",
+      "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+      "mainRegressionRunId": 50567767789,
       "deploymentRequestedThisRound": false,
       "previousFailureAllowsRequest": true,
       "mainRegressionStatus": {
-        "id": 50554978910,
-        "status": "in_progress",
-        "result": null,
-        "head": "a47baabe0a81304af63a0048c61812762f888ec7",
+        "id": 50567767789,
+        "status": "completed",
+        "result": "success",
+        "head": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
         "attempt": 1
       }
     },
     "previousBatch": {
-      "checkedAt": "2026-12-17T12:29:05.851Z",
+      "checkedAt": "2026-12-19T23:44:36Z",
       "checkedBrands": [
-        "제이엠솔루션"
+        "조선미녀"
       ],
-      "recheckedBrands": [],
-      "newCandidates": 4,
-      "newCandidateProductLines": [
-        "제이엠솔루션 어성초 모이스처 클렌징 젤",
-        "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
-        "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
-        "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
+      "recheckedBrands": [
+        "비오투름"
       ],
-      "mainSearchRegistered": [],
-      "productionSearchVerified": [],
-      "nextBrandKey": "조선미녀",
+      "newCandidates": 0,
+      "mainSearchRegistered": [
+        "listed:5b3f845d822fc91b94e0ebdf",
+        "listed:734d2ade28035d72072aabd7",
+        "listed:b3971f62e571695dc8b64791",
+        "listed:54d9cc6dbeefc14e9287a491",
+        "listed:aeb74301695032684bd014e1",
+        "listed:7e085afef41f370b1e0d318e",
+        "listed:80a9ff99a27cdd7f58bef143"
+      ],
+      "productionSearchVerified": [
+        "listed:bcbf63e25ab14e1d458fa21a",
+        "listed:afbf300c4e30af8f611d3c2d"
+      ],
+      "nextBrandKey": "주닥",
       "blockedSources": [],
       "unconfirmedSources": [
-        "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
-        "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
-        "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+        "올리브영 브랜드관의 동적 전체 결과 및 마지막 페이지",
+        "공개 사이트맵의 범위"
       ],
       "cumulativeProgress": {
         "queue": 475,
-        "brandsChecked": 355,
+        "brandsChecked": 356,
         "brandsFullyCovered": 31,
         "newCandidates": 386,
-        "pendingPublication": 255,
-        "percent": 74.7
+        "pendingPublication": 248,
+        "percent": 74.9
       },
-      "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
+      "latestObservedMain": "a47baabe0a81304af63a0048c61812762f888ec7",
       "searchPrs": [
         {
-          "pr": 1113,
-          "head": "b49328540bedd4c5386852dcb05928d7d4052733",
-          "status": "open_fresh_ci_in_progress",
+          "pr": 1115,
+          "head": "a62860e57c470729512474c6ad372e5cae8f99a4",
+          "status": "merged_main_pending_production",
+          "mergeCommit": "a47baabe0a81304af63a0048c61812762f888ec7",
           "lookupIds": [
             "listed:5b3f845d822fc91b94e0ebdf",
             "listed:734d2ade28035d72072aabd7",
@@ -79530,51 +79727,140 @@
             "listed:7e085afef41f370b1e0d318e",
             "listed:80a9ff99a27cdd7f58bef143"
           ],
-          "currentHeadChecks": [
-            {
-              "id": 50050064119,
-              "name": "Basic care approval contract review",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50050064000,
-              "name": "Cleanser subtype and usage audit",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50050064047,
-              "name": "Qualification approval proposal",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 50050063989,
-              "name": "Product and app regression checks",
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 50050064097,
-              "name": "Qualification evidence dry run",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ]
+          "regressionRunId": 50549439317,
+          "mainRegressionRunId": 50554978910
+        },
+        {
+          "pr": 1117,
+          "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+          "status": "open_ci_in_progress",
+          "lookupIds": [
+            "listed:a8e66862519618cd58063d27"
+          ],
+          "regression": {
+            "id": 50555222645,
+            "status": "in_progress",
+            "result": null,
+            "head": "573f53c41b1f779c039337f7632b8b3a8b53fc07",
+            "attempt": 1
+          }
         }
-      ]
-    },
-    "publicationRecovery": {
-      "pr": 1116,
-      "readOnlyReplay": {
-        "id": 50549573589,
-        "status": "in_progress",
-        "result": null,
-        "head": "1ff4c435d21f962de6a96c50b3d2ab69bd62a33b",
-        "attempt": 2
+      ],
+      "production": {
+        "checkedAt": "2026-12-19T23:44:36Z",
+        "reason": "minimum_six_hour_interval_not_reached",
+        "aliasDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+        "aliasCommit": "195628e1cfa6273debf10cd29c7463efc09d805d",
+        "readyState": "READY",
+        "lastRequestAt": "2026-12-19T22:45:52.370Z",
+        "nextProductionEligibleAt": "2026-12-20T04:45:52.370Z",
+        "slotStartedAt": "2026-12-19T19:15:00Z",
+        "slotEndsAt": "2026-12-20T01:15:00Z",
+        "latestMain": "a47baabe0a81304af63a0048c61812762f888ec7",
+        "verifiedEarlierMain": "d99155824056452cfc8720ebcda9c541866cd8b8",
+        "verifiedEarlierMainRunId": 50552021495,
+        "mainRegressionRunId": 50554978910,
+        "deploymentRequestedThisRound": false,
+        "previousFailureAllowsRequest": true,
+        "mainRegressionStatus": {
+          "id": 50554978910,
+          "status": "in_progress",
+          "result": null,
+          "head": "a47baabe0a81304af63a0048c61812762f888ec7",
+          "attempt": 1
+        }
       },
-      "previousAttemptConclusion": "cancelled"
+      "previousBatch": {
+        "checkedAt": "2026-12-17T12:29:05.851Z",
+        "checkedBrands": [
+          "제이엠솔루션"
+        ],
+        "recheckedBrands": [],
+        "newCandidates": 4,
+        "newCandidateProductLines": [
+          "제이엠솔루션 어성초 모이스처 클렌징 젤",
+          "제이엠솔루션 스킨 부스트 레티놀 토너 엑스라지 1.0",
+          "제이엠솔루션 스킨 부스트 레티놀 0.1% 세럼 1.0",
+          "제이엠솔루션 액티브 골든 캐비어 슬리핑 크림 프라임"
+        ],
+        "mainSearchRegistered": [],
+        "productionSearchVerified": [],
+        "nextBrandKey": "조선미녀",
+        "blockedSources": [],
+        "unconfirmedSources": [
+          "클렌저 2페이지의 목록 내용이 자동화 화면에서 완전 포착되지 않아 클렌저 범위와 브랜드 전체를 전수 완료로 처리하지 않음.",
+          "과거 공개 검색에 색인된 비타 디페어 토너·앰플·크림은 현행 공식 카테고리에 없고 직접 상세가 404여서 단종·리뉴얼·주소 이동 여부를 확정하지 않고 후보 수에서 제외.",
+          "솔루션 젤 크림 product 3546은 네 옵션을 한 상세에 묶은 상품이라 옵션별 제품 ID·구매 링크 보존을 확인하기 전까지 신규 제품으로 집계하지 않음."
+        ],
+        "cumulativeProgress": {
+          "queue": 475,
+          "brandsChecked": 355,
+          "brandsFullyCovered": 31,
+          "newCandidates": 386,
+          "pendingPublication": 255,
+          "percent": 74.7
+        },
+        "latestObservedMain": "195628e1cfa6273debf10cd29c7463efc09d805d",
+        "searchPrs": [
+          {
+            "pr": 1113,
+            "head": "b49328540bedd4c5386852dcb05928d7d4052733",
+            "status": "open_fresh_ci_in_progress",
+            "lookupIds": [
+              "listed:5b3f845d822fc91b94e0ebdf",
+              "listed:734d2ade28035d72072aabd7",
+              "listed:b3971f62e571695dc8b64791",
+              "listed:54d9cc6dbeefc14e9287a491",
+              "listed:aeb74301695032684bd014e1",
+              "listed:7e085afef41f370b1e0d318e",
+              "listed:80a9ff99a27cdd7f58bef143"
+            ],
+            "currentHeadChecks": [
+              {
+                "id": 50050064119,
+                "name": "Basic care approval contract review",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 50050064000,
+                "name": "Cleanser subtype and usage audit",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 50050064047,
+                "name": "Qualification approval proposal",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 50050063989,
+                "name": "Product and app regression checks",
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 50050064097,
+                "name": "Qualification evidence dry run",
+                "status": "completed",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ]
+      },
+      "publicationRecovery": {
+        "pr": 1116,
+        "readOnlyReplay": {
+          "id": 50549573589,
+          "status": "in_progress",
+          "result": null,
+          "head": "1ff4c435d21f962de6a96c50b3d2ab69bd62a33b",
+          "attempt": 2
+        },
+        "previousAttemptConclusion": "cancelled"
+      }
     }
   },
   "formulaReviewHandoffs": [
