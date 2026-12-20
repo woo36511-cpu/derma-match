@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:55:00.000Z",
+  "updatedAt": "2026-12-20T16:01:00.000Z",
   "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
   "previousVerifiedFormulaRecords": 519,
   "lastCheckedLookupId": "listed:cedc9a009b53c9fb125ca0e4",
@@ -44668,7 +44668,7 @@
       "hydrationSignal": true,
       "status": "verified_official_current_disclosure",
       "reused": false,
-      "publication": "pr_1144_ci_in_progress",
+      "publication": "pr_1144_fresh_ci_queued_after_repair",
       "formulaHashStatus": "pending_publication_generation",
       "recommendationEligibilityChanged": false,
       "userRecordsModified": false
@@ -44729,7 +44729,7 @@
       "hydrationSignal": true,
       "status": "verified_official_current_disclosure",
       "reused": false,
-      "publication": "pr_1144_ci_in_progress",
+      "publication": "pr_1144_fresh_ci_queued_after_repair",
       "formulaHashStatus": "pending_publication_generation",
       "recommendationEligibilityChanged": false,
       "userRecordsModified": false
@@ -44803,7 +44803,7 @@
       "hydrationSignal": true,
       "status": "verified_official_current_disclosure",
       "reused": false,
-      "publication": "pr_1144_ci_in_progress",
+      "publication": "pr_1144_fresh_ci_queued_after_repair",
       "formulaHashStatus": "pending_publication_generation",
       "recommendationEligibilityChanged": false,
       "userRecordsModified": false
@@ -44818,7 +44818,7 @@
   },
   "catalogCountCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
   "lastBatch": {
-    "checkedAt": "2026-12-20T15:55:00.000Z",
+    "checkedAt": "2026-12-20T16:01:00.000Z",
     "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
     "lookupIds": [
       "listed:e39769dba2e12c4322b3293f",
@@ -44841,7 +44841,7 @@
       "listed:69452e0d1efa0e8c7ce62cb1",
       "listed:e17f1c37ffbf560824470d62"
     ],
-    "mergeStatus": "pr_1140_merged_pr_1144_open_ci_in_progress",
+    "mergeStatus": "pr_1140_merged_pr_1144_repaired_fresh_ci_queued",
     "validation": [
       {
         "checkedAt": "2026-12-20T15:55:00.000Z",
@@ -44867,10 +44867,10 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-20T15:55:00.000Z",
+        "checkedAt": "2026-12-20T16:01:00.000Z",
         "pr": 1144,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
-        "head": "46a96f725a2dbb38d60f2e94b0932711b8ff05d2",
+        "head": "2026b59e71c447835f33742bd9343b656c780df6",
         "lookupIds": [
           "listed:e39769dba2e12c4322b3293f",
           "listed:736005af96e30589e429516e",
@@ -44878,57 +44878,55 @@
         ],
         "workflowRuns": [
           {
-            "id": 50646540044,
+            "id": 50646933787,
+            "name": "Qualification evidence dry run",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50646933826,
+            "name": "Serial Manyo evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50646933779,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50646933773,
+            "name": "Formula publication replay (read only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50646933778,
             "name": "Basic care approval contract review",
             "status": "queued",
             "conclusion": null
           },
           {
-            "id": 50646539991,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50646540030,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50646540105,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50646540018,
-            "name": "Serial Manyo evidence verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50646539997,
-            "name": "Serial evidence three batches verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50646540091,
+            "id": 50646933766,
             "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50646540000,
-            "name": "Qualification evidence dry run",
-            "status": "in_progress",
+            "status": "queued",
             "conclusion": null
           }
         ],
-        "status": "fresh_ci_in_progress",
-        "result": "not_merged_ci_pending",
-        "productionDeploymentRequested": false
+        "status": "fresh_ci_queued_after_volume_identity_repair",
+        "result": "not_merged_fresh_ci_pending",
+        "productionDeploymentRequested": false,
+        "previousFailedHead": "46a96f725a2dbb38d60f2e94b0932711b8ff05d2",
+        "failedWorkflowRuns": [
+          {
+            "id": 50646540030,
+            "name": "Formula publication replay (read only)",
+            "conclusion": "failure"
+          }
+        ],
+        "failureCause": "listedFormulaBridge의 기존 인벤토리 계약이 공식 SKU·현재 페이지·전체 전성분을 정확히 검수한 상품도 용량이 비어 있으면 ready에서 제외해, 주닥 SKU 45 추가 후 전체 source seed의 ready 단언이 실패.",
+        "repair": "공식 SKU 숫자·listing/official/identityReference 페이지가 모두 같은 정확한 단일 상품이고 양쪽 용량이 모두 비어 있을 때만 직접 전성분 연결을 허용. 용량 추정과 무용량 별칭 공유는 계속 차단하고 회귀 테스트 추가."
       }
     ],
     "counts": {
@@ -57018,14 +57016,14 @@
     {
       "pr": 1144,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
-      "head": "46a96f725a2dbb38d60f2e94b0932711b8ff05d2",
+      "head": "2026b59e71c447835f33742bd9343b656c780df6",
       "lookupIds": [
         "listed:e39769dba2e12c4322b3293f",
         "listed:736005af96e30589e429516e",
         "listed:cedc9a009b53c9fb125ca0e4"
       ],
-      "status": "ci_in_progress",
-      "checkedAt": "2026-12-20T15:55:00.000Z"
+      "status": "fresh_ci_queued_after_repair",
+      "checkedAt": "2026-12-20T16:01:00.000Z"
     }
   ],
   "nextBatchResearch": {
@@ -57076,8 +57074,8 @@
         "status": "verified_official_current_disclosure_pr_open",
         "evidenceUrl": "https://joodoc.com/product/%EC%95%88%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A7%80-egf-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%95%B0%ED%94%8C-30ml/54/category/96/display/1/",
         "ingredientCount": 15,
-        "publication": "pr_1144_ci_in_progress",
-        "nextAction": "PR #1144 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
+        "publication": "pr_1144_fresh_ci_queued_after_repair",
+        "nextAction": "PR #1144 수정 head의 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
       },
       {
         "id": "listed:736005af96e30589e429516e",
@@ -57085,8 +57083,8 @@
         "status": "verified_official_current_disclosure_pr_open",
         "evidenceUrl": "https://joodoc.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EC%9D%B4%EB%93%9C-c-%EC%88%98%EB%94%A9-%EC%95%B0%ED%94%8C-30ml/27/category/96/display/1/",
         "ingredientCount": 36,
-        "publication": "pr_1144_ci_in_progress",
-        "nextAction": "PR #1144 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
+        "publication": "pr_1144_fresh_ci_queued_after_repair",
+        "nextAction": "PR #1144 수정 head의 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
       },
       {
         "id": "listed:cedc9a009b53c9fb125ca0e4",
@@ -57094,8 +57092,8 @@
         "status": "verified_official_current_disclosure_pr_open",
         "evidenceUrl": "https://joodoc.com/product/%EC%8B%9C%EC%B9%B4-egf-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A6%AC%EC%B9%98-%ED%81%AC%EB%A6%BC/45/category/96/display/1/",
         "ingredientCount": 50,
-        "publication": "pr_1144_ci_in_progress",
-        "nextAction": "PR #1144 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
+        "publication": "pr_1144_fresh_ci_queued_after_repair",
+        "nextAction": "PR #1144 수정 head의 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
       }
     ]
   },
