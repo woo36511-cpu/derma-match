@@ -1073,6 +1073,25 @@ test("keeps the current Anua B3 zinc serum on hold while the official and retail
   expect(readOfficialFormula(null, product)).toBeNull();
 });
 
+test("publishes the corrected current Anua PDRN glow pad disclosure without recommendation eligibility", () => {
+  const id = "lookup:anua:395";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+
+  expect(product).toMatchObject({ id, category: "toner", volume: "180ml" });
+  expect(exactRoutineLookupProducts(product.name, "toner")).toContain(product);
+  expect(searchRoutineProducts(product.name, 12, false, ["toner"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.sourceUrl).toBe(product.officialUrl);
+  expect(formula.ingredients).toHaveLength(45);
+  expect(formula.ingredients).toContain("1,2-헥산다이올");
+  expect(formula.ingredients.at(-1)).toBe("올리고펩타이드-3");
+  expect(formula.ingredients).not.toContain("1,2-산다이올");
+  expect(readOfficialFormula(null, { ...product, volume: "60ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
+});
+
 test("publishes the corrected current Anua PDRN booster toner disclosure without recommendation eligibility", () => {
   const id = "lookup:anua:442";
   const product = getRoutineLookupProduct(id);
