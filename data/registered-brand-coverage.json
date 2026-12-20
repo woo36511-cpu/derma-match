@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:42:48.247Z",
-  "baseCommit": "948fd71b04b297fed7556ada0dff918669d8a9a7",
+  "updatedAt": "2026-12-20T22:49:49Z",
+  "baseCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "케어드",
+  "nextBrandKey": "케어존",
   "counts": {
     "queue": 477,
-    "brandsChecked": 369,
+    "brandsChecked": 370,
     "brandsFullyCovered": 33,
-    "newCandidates": 420,
-    "pendingPublication": 279
+    "newCandidates": 422,
+    "pendingPublication": 281
   },
   "brands": {
     "스콧해미쉬": {
@@ -2806,8 +2806,8 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-20T18:51:34.000Z",
-        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "checkedAt": "2026-12-20T22:49:49Z",
+        "url": "https://bioturm.co.kr/category/face-care/119/",
         "visibleProducts": 5,
         "lastPage": 1,
         "matchedExistingIds": [
@@ -2817,7 +2817,7 @@
           "listed:26a417f7e89af509fb469061",
           "lookup:bioturm:957"
         ],
-        "observation": "공식 Face Care 기존 5종 일치. 국내 판매처 전수 미확인."
+        "observation": "Face Care 공식 목록의 크림 5개는 기존 5개 ID와 일치. 공식 세안 목록 200mL·500mL도 기존 검색에 연결. 국내 판매처 브랜드관 전수 범위는 미확인."
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -79969,21 +79969,172 @@
       "candidates": [],
       "newCandidates": 0,
       "notes": "공식 ALL PRODUCT와 네 제품군 카테고리 모두 실제 마지막 단일 페이지까지 확인. 최신 ALL의 470·473을 포함해 국내 성인 얼굴용 대상 단품은 현재 main의 기존 ID와 일치."
+    },
+    "케어드": {
+      "brand": "케어드",
+      "aliases": [
+        "KARED"
+      ],
+      "checkedAt": "2026-12-20T22:49:49Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 상세 99에서 120g 단품 확인, 무신사 상품 5216006과 제품명 대조. 누락 1종.",
+        "toner": "공식 상품 131 오트 바이옴 수딩 토너 200mL는 기존 올리브영 검색 ID에 연결.",
+        "serum": "공식 상품 126 PDRN 오트밀크 세럼 35mL는 기존 올리브영 검색 ID에 연결. 노 스트레스 카밍 세럼 30mL는 현행 정규 단품 상세와 국내 유통 상태 미확인.",
+        "moisturizer": "공식 상세 133에서 오트 프로틴 베리어 젤 크림 50mL 단품 확인. 누락 1종."
+      },
+      "sources": [
+        {
+          "url": "https://www.kared.kr/category/shop-all/71/",
+          "scope": "공식 SHOP ALL",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 10,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.kared.kr/category/new/54/",
+          "scope": "공식 NEW",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 3,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.kared.kr/product/list.html?cate_no=62",
+          "scope": "공식 SHOP_old",
+          "status": "unconfirmed",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.kared.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "status": "unconfirmed",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/brand/kared",
+          "scope": "공개 판매처 브랜드관",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.musinsa.com/category/104003005001/goods?brand=kared&gf=A",
+          "scope": "무신사 케어드 클렌징폼 필터",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.musinsa.com/products/5216006",
+          "scope": "국내 판매처 클렌저 단품 대조",
+          "status": "opened"
+        },
+        {
+          "url": "https://kared.kr/surl/P/99",
+          "scope": "공식 클렌저 120g 단품 상세",
+          "status": "opened"
+        },
+        {
+          "url": "https://www.kared.kr/product/detail.html?cate_no=71&display_group=1&product_no=133",
+          "scope": "공식 젤 크림 50mL 단품 상세",
+          "status": "opened"
+        }
+      ],
+      "matchedExistingIds": [
+        "listed:6f9f49f86ad184a6f24eee93",
+        "listed:744ffb6eb60423d00f5cfec2"
+      ],
+      "excluded": [
+        "오트 에센셜 스타터 키트와 세트는 기존 정규 단품과 별도 집계하지 않음."
+      ],
+      "identityHolds": [
+        {
+          "name": "노 스트레스 카밍 세럼",
+          "volume": "30ml",
+          "sourceUrl": "https://price.enuri.com/catalog/113680095",
+          "reason": "가격비교·과거 공식 FAQ만 확인. 현행 국내 단품 직접 상세와 상품번호 확인 대기."
+        },
+        {
+          "name": "언스위트 스킨 래디언스 패드",
+          "sourceProductId": "24",
+          "sourceUrl": "https://kared.kr/product/detail.html?product_no=24",
+          "reason": "피부결 케어용 패드. 토너로 분류할 근거 미확인. 검색 등록 보류."
+        }
+      ],
+      "unconfirmed": [
+        "공식 SHOP_old와 사이트맵은 공개 조회 도구에서 본문 미확인",
+        "국내 판매처 전체 분류와 마지막 페이지 미확인"
+      ],
+      "candidates": [
+        {
+          "id": "listed:c9450c3fb8af1d8c698bd2200",
+          "name": "케어드 양배추 파이버 모공 리셋 클렌저",
+          "brand": "케어드",
+          "brandAlias": "KARED",
+          "category": "cleanser",
+          "volume": "120g",
+          "sourceProductId": "99",
+          "listingUrl": "https://kared.kr/surl/P/99",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-20T22:49:49Z",
+          "representativeImageUrl": "https://kared.kr/web/product/big/202507/542ad384dc279439306eb708f4737550.jpg",
+          "imageSource": "https://kared.kr/surl/P/99",
+          "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 1154,
+          "head": "9c472409a68e751ced1e3a968a205f5c9b636575"
+        },
+        {
+          "id": "listed:d757812f6734bdfd3c1bbf0e",
+          "name": "케어드 오트 프로틴 베리어 젤 크림",
+          "brand": "케어드",
+          "brandAlias": "KARED",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "133",
+          "listingUrl": "https://www.kared.kr/product/detail.html?cate_no=71&display_group=1&product_no=133",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-20T22:49:49Z",
+          "representativeImageUrl": "https://www.kared.kr/web/product/big/202611/9e0d4ef0180b6feaa8489ab10ff35c6a.png",
+          "imageSource": "https://www.kared.kr/product/detail.html?cate_no=71&display_group=1&product_no=133",
+          "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "unconfirmed",
+          "registration": "pr_open_ci_pending",
+          "pr": 1154,
+          "head": "9c472409a68e751ced1e3a968a205f5c9b636575"
+        }
+      ],
+      "newCandidates": 2
     }
   },
   "publication": {
     "checkedAt": "2026-12-20T12:43:32.802Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-20T18:51:34.000Z",
-      "reason": "current_slot_already_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-20T22:49:49Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
       "aliasCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
       "readyState": "READY",
       "lastRequestAt": "2026-12-20T17:45:40.092Z",
       "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
-      "latestMain": "9b0063507b1064c27f214b8424e2715156c54dcd",
-      "mainValidationRunId": 50663005837,
-      "mainValidationConclusion": "success",
+      "latestMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "mainValidationRunId": 50690070776,
+      "mainValidationStatus": "in_progress",
+      "latestValidationPassingMainCandidate": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
+      "candidateValidationRunId": 50686760145,
       "deploymentRequestedThisRound": false
     },
     "latestBrandCycleDeployment": {
@@ -80161,7 +80312,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
+    "latestUnpublishedMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -81288,7 +81439,7 @@
     "requestCreated": true,
     "reason": "production_ready_and_alias_verified",
     "photoPublicationHandoff": {
-      "checkedAt": "2026-12-20T18:51:34.000Z",
+      "checkedAt": "2026-12-20T22:49:49Z",
       "pr": 1147,
       "prHead": "3ec19a0e3470a9bcbdb93a782a0082d06e57a53e",
       "mainCommit": "9b0063507b1064c27f214b8424e2715156c54dcd",
@@ -81315,7 +81466,7 @@
       "eligibleEvidenceCount": 16,
       "productionPhotoMapMatches": 0,
       "productionVisualChecked": 0,
-      "status": "existing_six_hour_publication_pending",
+      "status": "main_photo_map_ready_awaiting_eligible_production",
       "nextAction": "기존 6시간 게시가 증거를 반영한 main SHA와 운영 사진 지도·대표 화면을 재확인.",
       "successfulReadOnlyReplay": {
         "head": "3ec19a0e3470a9bcbdb93a782a0082d06e57a53e",
@@ -81331,7 +81482,10 @@
         50590380601,
         50545810413
       ],
-      "previousFailureReason": "사진 단독 게시에 적용할 변경 0건. 최신 사진 재현은 실제 16개 ID의 사진 변경을 생성했고 빌드 성공. 실제 6시간 게시 및 운영 사진은 대기."
+      "previousFailureReason": "사진 단독 게시에 적용할 변경 0건. 최신 사진 재현은 실제 16개 ID의 사진 변경을 생성했고 빌드 성공. 실제 6시간 게시 및 운영 사진은 대기.",
+      "latestObservedMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "mainPhotoMapMatches": 16,
+      "observedProductionCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831"
     },
     "brandSearchEvidenceHandoff": {
       "pr": 1143,
@@ -81364,6 +81518,37 @@
       ],
       "status": "merged_main",
       "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
+    },
+    "brandSearchEvidenceHandoffKared": {
+      "pr": 1154,
+      "head": "9c472409a68e751ced1e3a968a205f5c9b636575",
+      "status": "open_ci_in_progress",
+      "items": [
+        {
+          "id": "listed:c9450c3fb8af1d8c698bd2200",
+          "name": "케어드 양배추 파이버 모공 리셋 클렌저",
+          "brand": "케어드",
+          "category": "cleanser",
+          "sourceProductId": "99",
+          "officialUrl": "https://kared.kr/surl/P/99",
+          "representativeImageUrl": "https://kared.kr/web/product/big/202507/542ad384dc279439306eb708f4737550.jpg",
+          "imageSource": "https://kared.kr/surl/P/99",
+          "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:d757812f6734bdfd3c1bbf0e",
+          "name": "케어드 오트 프로틴 베리어 젤 크림",
+          "brand": "케어드",
+          "category": "moisturizer",
+          "sourceProductId": "133",
+          "officialUrl": "https://www.kared.kr/product/detail.html?cate_no=71&display_group=1&product_no=133",
+          "representativeImageUrl": "https://www.kared.kr/web/product/big/202611/9e0d4ef0180b6feaa8489ab10ff35c6a.png",
+          "imageSource": "https://www.kared.kr/product/detail.html?cate_no=71&display_group=1&product_no=133",
+          "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -81371,53 +81556,67 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-20T20:42:48.247Z",
+    "checkedAt": "2026-12-20T22:49:49Z",
     "checkedBrands": [
-      "케어놀로지"
+      "케어드"
     ],
-    "recheckedBrands": [],
-    "newCandidates": 0,
-    "newCandidateProductLines": [],
-    "mainSearchRegistered": 2,
-    "mainSearchRegisteredIds": [
-      "listed:a86557dc3aec24ddc7934def",
-      "listed:cb28c2b70f5b20334be2c564"
+    "recheckedBrands": [
+      "비오투름"
     ],
+    "newCandidates": 2,
+    "newCandidateProductLines": [
+      "케어드 양배추 파이버 모공 리셋 클렌저",
+      "케어드 오트 프로틴 베리어 젤 크림"
+    ],
+    "mainSearchRegistered": 0,
+    "mainSearchRegisteredIds": [],
     "productionSearchVerified": 0,
     "productionSearchVerifiedIds": [],
-    "nextBrandKey": "케어드",
+    "nextBrandKey": "케어존",
     "blockedSources": [],
-    "unconfirmedSources": [],
+    "unconfirmedSources": [
+      "공식 SHOP_old와 사이트맵은 공개 조회 도구에서 본문 미확인",
+      "국내 판매처 전체 분류와 마지막 페이지 미확인"
+    ],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 369,
+      "brandsChecked": 370,
       "brandsFullyCovered": 33,
-      "newCandidates": 420,
-      "pendingPublication": 279,
-      "percent": 77.4
+      "newCandidates": 422,
+      "pendingPublication": 281,
+      "percent": 77.6
     },
-    "latestObservedMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
+    "latestObservedMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
     "searchPrs": [
       {
-        "pr": 1143,
-        "head": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686",
-        "status": "merged",
-        "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22",
+        "pr": 1154,
+        "head": "9c472409a68e751ced1e3a968a205f5c9b636575",
+        "status": "open_ci_in_progress",
+        "workflowRunIds": [
+          50690723306,
+          50690722808,
+          50690722860,
+          50690722826
+        ],
         "lookupIds": [
-          "listed:a86557dc3aec24ddc7934def",
-          "listed:cb28c2b70f5b20334be2c564"
+          "listed:c9450c3fb8af1d8c698bd2200",
+          "listed:d757812f6734bdfd3c1bbf0e"
         ]
       }
     ],
     "production": {
-      "checkedAt": "2026-12-20T20:42:48.247Z",
+      "checkedAt": "2026-12-20T22:49:49Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
       "aliasCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
       "readyState": "READY",
       "lastRequestAt": "2026-12-20T17:45:40.092Z",
       "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
-      "latestMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
+      "latestMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "mainValidationRunId": 50690070776,
+      "mainValidationStatus": "in_progress",
+      "latestValidationPassingMainCandidate": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
+      "candidateValidationRunId": 50686760145,
       "deploymentRequestedThisRound": false
     }
   },
@@ -83479,7 +83678,8 @@
           "evidenceUrl": "https://world.comfortzoneskin.com/products/sublime-skin-pro-skin-barrier-cleanser",
           "observation": "국내 포장과 제조사 공식 상세에서 밤→밀크 제형 확인. 운영 세안제 검색에 노출 재현. PR #1143에 검색 제외·루틴 ID 보존 회귀 추가.",
           "keepSavedLookup": true,
-          "status": "correction_pr_ci_in_progress"
+          "status": "correction_merged_main_awaiting_production",
+          "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
         },
         {
           "id": "listed:52509e47f53a60764bf7de89",
@@ -83495,7 +83695,9 @@
           "evidenceUrl": "https://aespia.co.kr/web/product/big/202603/b745f1dc72743d0231290a89c8201f1f.jpg",
           "observation": "공식 수입사 세럼·앰플 목록의 실제 링크로 연 국내 SKU 146 상세는 1mL×10 홈케어용. 사진 담당이 판독한 공식 이미지의 전문가용·판매 금지 표기와 상충해 검색 ID 보존 및 사진 대체 대기.",
           "keepSavedLookup": true,
-          "status": "home_care_label_image_conflict"
+          "status": "home_care_label_image_conflict",
+          "recheckedAt": "2026-12-20T22:49:49Z",
+          "latestEvidenceUrl": "https://sothys11.cafe24.com/category/%EC%84%B8%EB%9F%BC%EC%95%B0%ED%94%8C/175/"
         },
         {
           "id": "listed:fb9695bb6e69aadb438c8e86",
@@ -83503,7 +83705,8 @@
           "evidenceUrl": "https://aespia.co.kr/web/product/big/202305/2cdd30a20f3d3b43d41ff2ab85c79871.jpg",
           "observation": "공식 수입사 SKU 182(150mL) 상세와 포장 모두 전문가용 표시. PR #1143에 검색 제외·루틴 ID 보존 회귀 추가.",
           "keepSavedLookup": true,
-          "status": "correction_pr_ci_in_progress"
+          "status": "correction_merged_main_awaiting_production",
+          "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
         }
       ]
     }
