@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:51:34.000Z",
-  "baseCommit": "9b0063507b1064c27f214b8424e2715156c54dcd",
+  "updatedAt": "2026-12-20T20:42:48.247Z",
+  "baseCommit": "948fd71b04b297fed7556ada0dff918669d8a9a7",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "케어놀로지",
+  "nextBrandKey": "케어드",
   "counts": {
     "queue": 477,
-    "brandsChecked": 368,
-    "brandsFullyCovered": 32,
+    "brandsChecked": 369,
+    "brandsFullyCovered": 33,
     "newCandidates": 420,
-    "pendingPublication": 281
+    "pendingPublication": 279
   },
   "brands": {
     "스콧해미쉬": {
@@ -79801,9 +79801,10 @@
           "checkedAt": "2026-12-20T18:51:34.000Z",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_pr_ci_in_progress",
+          "registration": "merged_main",
           "pr": 1143,
-          "prHead": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686"
+          "prHead": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686",
+          "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
         },
         {
           "id": "listed:cb28c2b70f5b20334be2c564",
@@ -79821,9 +79822,10 @@
           "checkedAt": "2026-12-20T18:51:34.000Z",
           "stockStatus": "sold_out",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_pr_ci_in_progress",
+          "registration": "merged_main",
           "pr": 1143,
-          "prHead": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686"
+          "prHead": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686",
+          "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
         }
       ],
       "identityHolds": [
@@ -79863,6 +79865,110 @@
           "checkedAt": "2026-12-20T18:51:34.000Z"
         }
       ]
+    },
+    "케어놀로지": {
+      "brand": "케어놀로지",
+      "aliases": [
+        "Carenology",
+        "CARENOLOGY95"
+      ],
+      "checkedAt": "2026-12-20T20:42:48.247Z",
+      "status": "complete",
+      "categories": {
+        "cleanser": "공식 클렌징 단일 페이지와 ALL PRODUCT 마지막 페이지 대조. 정규 단품 457·446·324는 모두 기존 lookup ID와 일치하며 세트·워시오프 필은 제외.",
+        "toner": "공식 스킨·토너 단일 페이지와 ALL PRODUCT 마지막 페이지 대조. 431·325·222 및 ALL의 193·194·470은 모두 기존 lookup ID와 일치.",
+        "serum": "공식 세럼·앰플·오일 단일 페이지와 ALL PRODUCT 마지막 페이지 대조. 대상 182·307·473은 기존 lookup ID와 일치하고 페이셜 오일 181은 네 제품군 범위 밖으로 제외.",
+        "moisturizer": "공식 에멀전·크림 단일 페이지와 ALL PRODUCT 마지막 페이지 대조. 365·358·326·221·188·183은 모두 기존 lookup ID와 일치."
+      },
+      "sources": [
+        {
+          "url": "https://carenology95.com/product/list.html?cate_no=51",
+          "scope": "공식 ALL PRODUCT",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "complete"
+        },
+        {
+          "url": "https://carenology95.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/43/",
+          "scope": "공식 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "complete"
+        },
+        {
+          "url": "https://carenology95.com/category/%EC%8A%A4%ED%82%A8-%ED%86%A0%EB%84%88/44/",
+          "scope": "공식 스킨·토너",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "complete"
+        },
+        {
+          "url": "https://carenology95.com/category/%EC%84%B8%EB%9F%BC-%EC%95%B0%ED%94%8C-%EC%98%A4%EC%9D%BC/56/",
+          "scope": "공식 세럼·앰플·오일",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "complete"
+        },
+        {
+          "url": "https://carenology95.com/category/%EC%97%90%EB%A9%80%EC%A0%84-%ED%81%AC%EB%A6%BC/58/",
+          "scope": "공식 에멀전·크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "complete"
+        }
+      ],
+      "matchedExistingIds": [
+        "lookup:carenology:182",
+        "lookup:carenology:183",
+        "lookup:carenology:187",
+        "lookup:carenology:188",
+        "lookup:carenology:193",
+        "lookup:carenology:194",
+        "lookup:carenology:221",
+        "lookup:carenology:222",
+        "lookup:carenology:307",
+        "lookup:carenology:324",
+        "lookup:carenology:325",
+        "lookup:carenology:326",
+        "lookup:carenology:358",
+        "lookup:carenology:365",
+        "lookup:carenology:431",
+        "lookup:carenology:446",
+        "lookup:carenology:457",
+        "lookup:carenology:467",
+        "lookup:carenology:470",
+        "lookup:carenology:473"
+      ],
+      "excluded": [
+        {
+          "sourceProductId": "181",
+          "name": "리블루 나이트 페이셜 오일 50ml",
+          "reason": "얼굴 오일로 네 조사 제품군 범위 밖",
+          "checkedAt": "2026-12-20T20:42:48.247Z"
+        },
+        {
+          "sourceProductId": "355",
+          "reason": "워시오프 필 제품",
+          "checkedAt": "2026-12-20T20:42:48.247Z"
+        },
+        {
+          "reason": "아이 패치·마스크, 세트·듀오, 헤어 미니, 버블 디스펜서는 기존 제외 범위",
+          "checkedAt": "2026-12-20T20:42:48.247Z"
+        }
+      ],
+      "candidates": [],
+      "newCandidates": 0,
+      "notes": "공식 ALL PRODUCT와 네 제품군 카테고리 모두 실제 마지막 단일 페이지까지 확인. 최신 ALL의 470·473을 포함해 국내 성인 얼굴용 대상 단품은 현재 main의 기존 ID와 일치."
     }
   },
   "publication": {
@@ -80055,7 +80161,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "a4d93bdf5387a17dab619a5a11d56bb3dd40673e",
+    "latestUnpublishedMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -80734,12 +80840,21 @@
           "listed:a4dc6edc950f1ff08aa703d4",
           "listed:06549da2e95b5a853d9267be"
         ]
+      },
+      {
+        "pr": 1143,
+        "head": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686",
+        "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22",
+        "lookupIds": [
+          "listed:a86557dc3aec24ddc7934def",
+          "listed:cb28c2b70f5b20334be2c564"
+        ]
       }
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 0,
+    "mainSearchRegisteredThisRun": 2,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -81169,7 +81284,7 @@
       ]
     },
     "readyState": "READY",
-    "latestMain": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+    "latestMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
     "requestCreated": true,
     "reason": "production_ready_and_alias_verified",
     "photoPublicationHandoff": {
@@ -81232,7 +81347,7 @@
           "representativeImageUrl": "https://ecimg.cafe24img.com/pg2520b03905489046/comzonekr/web/product/big/20261203/3d5eb10151219de7403e5ef518e5702b.png",
           "imageSource": "https://comfortzone.kr/product/%EC%97%90%EC%84%BC%EC%85%9C-%EB%B0%80%ED%81%AC-200ml/59/category/24/display/1/",
           "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
-          "formulaReviewStatus": "unverified_pending_main_search_registration"
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
         },
         {
           "id": "listed:cb28c2b70f5b20334be2c564",
@@ -81244,9 +81359,11 @@
           "representativeImageUrl": "https://ecimg.cafe24img.com/pg2520b03905489046/comzonekr/web/product/big/20261203/11cc7a1efd276ba42151a806492ad083.png",
           "imageSource": "https://comfortzone.kr/product/%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%93%A8%EC%96%B4%EB%8B%88%EC%8A%A4-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C-30ml/137/category/24/display/1/",
           "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
-          "formulaReviewStatus": "unverified_pending_main_search_registration"
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
         }
-      ]
+      ],
+      "status": "merged_main",
+      "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
     }
   },
   "queueExclusions": {
@@ -81254,56 +81371,38 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-20T18:51:34.000Z",
+    "checkedAt": "2026-12-20T20:42:48.247Z",
     "checkedBrands": [
-      "컴포트존"
+      "케어놀로지"
     ],
-    "recheckedBrands": [
-      "비오투름",
-      "소티스"
+    "recheckedBrands": [],
+    "newCandidates": 0,
+    "newCandidateProductLines": [],
+    "mainSearchRegistered": 2,
+    "mainSearchRegisteredIds": [
+      "listed:a86557dc3aec24ddc7934def",
+      "listed:cb28c2b70f5b20334be2c564"
     ],
-    "newCandidates": 2,
-    "newCandidateProductLines": [
-      {
-        "id": "listed:a86557dc3aec24ddc7934def",
-        "name": "컴포트존 에센셜 밀크",
-        "sourceProductId": "59"
-      },
-      {
-        "id": "listed:cb28c2b70f5b20334be2c564",
-        "name": "컴포트존 액티브 퓨어니스 플루이드",
-        "sourceProductId": "137"
-      }
-    ],
-    "mainSearchRegistered": 0,
-    "mainSearchRegisteredIds": [],
-    "productionSearchVerified": 2,
-    "productionSearchVerifiedIds": [
-      "listed:2b74172f45bac1e023875d31",
-      "listed:4ff3d86885951aea7849cd0d"
-    ],
-    "nextBrandKey": "케어놀로지",
+    "productionSearchVerified": 0,
+    "productionSearchVerifiedIds": [],
+    "nextBrandKey": "케어드",
     "blockedSources": [],
-    "unconfirmedSources": [
-      "컴포트존 공개 사이트맵",
-      "독립 판매처 전체 범위",
-      "소티스 SKU 77·146의 실제 국내 판매 포장과 공식몰 사진의 동일성"
-    ],
+    "unconfirmedSources": [],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 368,
-      "brandsFullyCovered": 32,
+      "brandsChecked": 369,
+      "brandsFullyCovered": 33,
       "newCandidates": 420,
-      "pendingPublication": 281,
-      "percent": 77.1
+      "pendingPublication": 279,
+      "percent": 77.4
     },
-    "latestObservedMain": "9b0063507b1064c27f214b8424e2715156c54dcd",
+    "latestObservedMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
     "searchPrs": [
       {
         "pr": 1143,
-        "previousHead": "8b031871e7ac6e720578724e7feec678684b4745",
         "head": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686",
-        "status": "rebased_with_scope_fix_ci_in_progress",
+        "status": "merged",
+        "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22",
         "lookupIds": [
           "listed:a86557dc3aec24ddc7934def",
           "listed:cb28c2b70f5b20334be2c564"
@@ -81311,16 +81410,14 @@
       }
     ],
     "production": {
-      "checkedAt": "2026-12-20T18:51:34.000Z",
-      "reason": "current_slot_already_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-20T20:42:48.247Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
       "aliasCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
       "readyState": "READY",
       "lastRequestAt": "2026-12-20T17:45:40.092Z",
       "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
-      "latestMain": "9b0063507b1064c27f214b8424e2715156c54dcd",
-      "mainValidationRunId": 50663005837,
-      "mainValidationConclusion": "success",
+      "latestMain": "948fd71b04b297fed7556ada0dff918669d8a9a7",
       "deploymentRequestedThisRound": false
     }
   },
