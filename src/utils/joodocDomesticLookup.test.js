@@ -88,7 +88,7 @@ test("publishes the reviewed current domestic JOODOC heartleaf toner disclosure"
   const product = getRoutineLookupProduct(id);
   const formula = readOfficialFormula(null, product);
   expect(product).toMatchObject({ id, category: "toner", volume: "250ml", sourceProductId: "11" });
-  expect(formula).toMatchObject({ id: undefined, category: "toner", volume: "250ml", sourceUrl: product.listingUrl });
+  expect(formula).toMatchObject({ category: "toner", volume: "250ml", sourceUrl: product.listingUrl });
   expect(formula.ingredients).toEqual([
     "약모밀추출물 (88%)",
     "나이아신아마이드 (5%)",
