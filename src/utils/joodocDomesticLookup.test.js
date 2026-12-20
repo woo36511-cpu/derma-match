@@ -69,7 +69,7 @@ test.each(products)("keeps JOODOC product $id searchable and outside recommendat
     listingOnly: true,
     formulaVerified: false
   });
-  if (volume) expect(product.volume).toBe(volume);
+  expect(product.volume).toBe(volume);
   expect(product.listingUrl).toContain(`/${sourceProductId}/category/96/display/1/`);
   expect(searchRoutineProducts(name, 20, false, [category]).matches).toContain(product);
   const otherCategory = category === "cleanser" ? "toner" : "cleanser";
