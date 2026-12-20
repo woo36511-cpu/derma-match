@@ -17,7 +17,7 @@ test("sensitive, unknown, irritated, injured, oily, or suppressed contexts exclu
 test("no replacement of retained product and no display for irritation review",async()=>{expect(await run({retained:[{category:"cream"}]})).toEqual([]);expect(await run({slotReviews:{cream:{irritation:true}}})).toEqual([]);});
 test("explicit facial use and directions required",async()=>{expect(await run({evidence:{[id]:{...row,facts:{useDirections:fact("얼굴에 바름")}}}})).toEqual([]);});
 test("caution ingredients cannot enter pilot even with matching hash",async()=>{let changed={...f,ingredients:[...f.ingredients,"향료"]};expect(await run({formulas:{[id]:changed},evidence:{[id]:{...row,formulaHash:fingerprint(changed)}}})).toEqual([]);});
-test("unavailable, non-KR, wrong volume or source rejected",async()=>{for(const patch of [{isAvailable:false},{sourceMarket:"US"},{volume:"50ml"},{officialUrl:"https://other.example"}])expect(await run({listings:{products:[{...listing,...patch}]}})).toEqual([]);});
+test("explicit catalogue exclusion, non-KR, wrong volume or source rejected",async()=>{for(const patch of [{isAvailable:false,availabilityReason:"current_product_identity_not_verified"},{sourceMarket:"US"},{volume:"50ml"},{officialUrl:"https://other.example"}])expect(await run({listings:{products:[{...listing,...patch}]}})).toEqual([]);});
 test("previous adverse feedback or already owned is excluded",async()=>{expect(await run({context:{...context,ownedProductIds:new Set([id])}})).toEqual([]);expect(await run({context:{...context,personalProductFeedback:{avoided:new Set([id])}}})).toEqual([]);});
 
 test("toner and serum require face use and humectants but not cream emollients",async()=>{
@@ -70,4 +70,14 @@ test("verified listed candidate uses only its exact live cohort and cannot bypas
   expect(loadExperience).toHaveBeenCalledWith([listed]);
   expect((await run({...patch,loadExperience:async()=>[{...aggregate,product_id:id}]}))[0].experienceAdjustment).toBe(0);
   expect(await run({...patch,approvals:[{lookupId:listed,catalogAudit:{status:"recheck_hold"}}]})).toEqual([]);
+});
+
+
+test("provisional comparison preserves the latest stock rule and rejects explicit safety conflict or reserved basic identity",async()=>{
+ for(const patch of [{isAvailable:false},{isAvailable:false,availabilityReason:"out_of_stock"}])expect(await run({listings:{products:[{...listing,...patch}]}})).toHaveLength(1);
+ expect(await run({listings:{products:[{...listing,isAvailable:false,availabilityReason:"official_discontinued"}]}})).toEqual([]);
+ for(const flagged of [{...row,observations:{confirmedAdverseReaction:true}},{...row,unresolvedVersionConflict:true},{...row,facts:{...row.facts,facialUse:{...row.facts.facialUse,unresolvedConflict:true}}}]){
+  expect(await run({evidence:{[id]:flagged}})).toEqual([]);
+ }
+ expect(await run({approvals:[{lookupId:id,status:"reviewed_basic"}]})).toEqual([]);
 });
