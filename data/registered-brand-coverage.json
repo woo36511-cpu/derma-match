@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:51:08Z",
-  "baseCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+  "updatedAt": "2026-12-20T23:52:50.593Z",
+  "baseCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "케어존",
+  "nextBrandKey": "코스노리",
   "counts": {
     "queue": 477,
-    "brandsChecked": 370,
+    "brandsChecked": 372,
     "brandsFullyCovered": 33,
-    "newCandidates": 422,
-    "pendingPublication": 281
+    "newCandidates": 427,
+    "pendingPublication": 284
   },
   "brands": {
     "스콧해미쉬": {
@@ -80091,9 +80091,11 @@
           "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_awaiting_production",
           "pr": 1154,
-          "head": "12afa0f212529204298a042e08b227781ba5fb72"
+          "head": "12afa0f212529204298a042e08b227781ba5fb72",
+          "mainCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+          "mergedConfirmedAt": "2026-12-20T23:52:50.593Z"
         },
         {
           "id": "listed:d757812f6734bdfd3c1bbf0e",
@@ -80112,77 +80114,322 @@
           "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "unconfirmed",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_awaiting_production",
           "pr": 1154,
-          "head": "12afa0f212529204298a042e08b227781ba5fb72"
+          "head": "12afa0f212529204298a042e08b227781ba5fb72",
+          "mainCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+          "mergedConfirmedAt": "2026-12-20T23:52:50.593Z"
         }
       ],
       "newCandidates": 2
+    },
+    "케어존": {
+      "brand": "케어존",
+      "aliases": [
+        "CAREZONE",
+        "케어존 플러스"
+      ],
+      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "LG 브랜드관과 올리브영 대조. 비타 젤과 CK 폼은 기존과 연결하고 330g/330mL 표기 차이를 보류. 필링젤은 세정 분류 근거 대기.",
+        "toner": "국내 단품 2번째 판매처 포함 직접 확인. 시카 490mL 및 피케어 200mL 신규 후보. 제조사에 노출된 별도 피큐어·아큐어 EX 기획은 단품과 구분.",
+        "serum": "검토한 공개 브랜드관과 제조사 목록에서 독립 본품 미확인.",
+        "moisturizer": "공식몰의 피큐어·아큐어 에멀전은 세트에 포함. 현행 단품 판매·상세 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.lgcaremall.com/product/list/10346",
+          "scope": "제조사 케어존 브랜드관 전체 표시 상품",
+          "pagesChecked": [
+            1
+          ],
+          "listed": 10,
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?chlDtlNo=61&chlNo=6&onlBrndCd=A000279",
+          "scope": "올리브영 브랜드관 공개 표시와 개별 상세",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/detail/A50041111",
+          "scope": "피큐어 2종 기획 구성",
+          "status": "opened"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/detail/A50000402",
+          "scope": "아큐어 EX 제조사 기획 구성",
+          "status": "opened"
+        }
+      ],
+      "matchedExistingIds": [
+        "listed:d247b136d4a7800cdf30aabf",
+        "listed:856a9648c5705f6b81049a3a",
+        "listed:1387c86f21291b2965c8deca",
+        "listed:d7843bf22564ca11fb49657c"
+      ],
+      "identityHolds": [
+        {
+          "name": "CK 딥 포밍 클렌저",
+          "reason": "가족몰 330g 및 올리브영 검색 행 330mL 표기의 동일 국내 판매 옵션 확인 필요."
+        },
+        {
+          "name": "딥클린 젠틀 필링젤",
+          "volume": "200ml",
+          "sourceProductId": "A50008944",
+          "sourceUrl": "https://www.lgcaremall.com/product/detail/A50008944",
+          "reason": "국내 공개 상세에서 얼굴 외용 필링 후 헹굼을 확인했으나 일반 세안제 분류인지 확인할 추가 근거 필요."
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 카테고리 실제 마지막 페이지와 제조사 사이트맵 범위"
+      ],
+      "candidates": [
+        {
+          "id": "listed:c9c67c4b51c6fea7777dc2c8",
+          "name": "케어존 리큐어 노르데나우 시카 토너",
+          "brand": "케어존",
+          "brandAlias": "CAREZONE",
+          "category": "toner",
+          "volume": "490ml",
+          "sourceProductId": "A000000200229",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200229",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-20T23:52:50.593Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "conflicting_retail_snapshots",
+          "registration": "pr_open_ci_pending",
+          "pr": 1158,
+          "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
+          "representativeImageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020022901ko.jpg?l=ko",
+          "imageSource": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200229",
+          "photoReviewStatus": "retailer_detail_image_pending_independent_review",
+          "corroborationUrl": null
+        },
+        {
+          "id": "listed:08f9f129559d4223d1c9a46d",
+          "name": "케어존 플러스 피케어 모공 수분 토너",
+          "brand": "케어존",
+          "brandAlias": "CAREZONE",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceProductId": "1075931225",
+          "listingUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1075931225",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-20T23:52:50.593Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "out_of_stock_at_gs_shop_detail",
+          "registration": "pr_open_ci_pending",
+          "pr": 1158,
+          "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
+          "representativeImageUrl": null,
+          "imageSource": "https://m.gsshop.com/prd/prd.gs?prdid=1075931225",
+          "photoReviewStatus": "representative_image_pending_independent_collection",
+          "corroborationUrl": "https://www.lgcaremall.com/product/detail/A50055189"
+        }
+      ],
+      "newCandidates": 2
+    },
+    "케이시크릿": {
+      "brand": "케이시크릿",
+      "aliases": [
+        "KSECRET",
+        "K-SECRET"
+      ],
+      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 클렌징 1페이지 4종. 밤 제외, 국내 단품 상세 확인 2종 후보. 오일 단품 상세 확인 대기.",
+        "toner": "공식 메뉴에서 토너 전용 카테고리 미확인. 대나무 패드 용도 및 별도 허용 판매처 확인 대기.",
+        "serum": "공식 세럼·에센스 1페이지 9종. 기존 검색 흑삼 세럼·레틴알 샷은 유지. 나머지 상세·버전 확인 대기.",
+        "moisturizer": "공식 크림·밤 1페이지 6종. 나이아시카 리페어 크림 공식 상세 확인. 아이크림·멀티 밤과 나머지 상세는 범위 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://www.ksecret.co.kr/product/list.html?cate_no=101",
+          "scope": "공식 품목별",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ksecret.co.kr/product/list.html?cate_no=102",
+          "scope": "공식 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ksecret.co.kr/product/list.html?cate_no=103&page=1",
+          "scope": "공식 세럼·에센스",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 9,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ksecret.co.kr/product/list.html?cate_no=105",
+          "scope": "공식 크림·밤",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 6,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.ksecret.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "lastPage": null,
+          "status": "unconfirmed"
+        }
+      ],
+      "matchedExistingIds": [
+        "listed:d1021def8c70643fb73df10a",
+        "listed:b42c652a785a08394f430d57"
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 본문",
+        "국내 판매처 브랜드관 전 범위",
+        "공식 목록의 나머지 잠재 후보 상세와 버전"
+      ],
+      "candidates": [
+        {
+          "name": "서울 1988 레틴알 데일리 젤 클렌저",
+          "brand": "케이시크릿",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "75",
+          "listingUrl": "https://www.ksecret.co.kr/product/%EC%84%9C%EC%9A%B8-1988-%EB%A0%88%ED%8B%B4%EC%95%8C-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/75/category/101/display/1/",
+          "checkedAt": "2026-12-20T23:52:50.593Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "unconfirmed",
+          "registration": "confirmed_candidate_queued",
+          "photoReviewStatus": "independent_review_pending"
+        },
+        {
+          "name": "서울 1988 소나무 시카 클렌징 폼",
+          "brand": "케이시크릿",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "50",
+          "listingUrl": "https://www.ksecret.co.kr/product/%EC%84%9C%EC%9A%B8-1988-%EC%86%8C%EB%82%98%EB%AC%B4-%EC%8B%9C%EC%B9%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC/50/category/101/display/1/",
+          "checkedAt": "2026-12-20T23:52:50.593Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "unconfirmed",
+          "registration": "confirmed_candidate_queued",
+          "photoReviewStatus": "independent_review_pending"
+        },
+        {
+          "name": "서울 1988 나이아시카 리페어 크림",
+          "brand": "케이시크릿",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "66",
+          "listingUrl": "https://www.ksecret.co.kr/product/%EC%84%9C%EC%9A%B8-1988-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%9C%EC%B9%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/66/category/101/display/1/",
+          "checkedAt": "2026-12-20T23:52:50.593Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "unconfirmed",
+          "registration": "confirmed_candidate_queued",
+          "photoReviewStatus": "independent_review_pending"
+        }
+      ],
+      "newCandidates": 3
     }
   },
   "publication": {
     "checkedAt": "2026-12-20T12:43:32.802Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-20T22:49:49Z",
-      "reason": "minimum_six_hour_interval_not_reached",
-      "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-      "aliasCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
-      "readyState": "READY",
-      "lastRequestAt": "2026-12-20T17:45:40.092Z",
-      "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
-      "latestMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-      "mainValidationRunId": 50690070776,
-      "mainValidationStatus": "in_progress",
-      "latestValidationPassingMainCandidate": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
-      "candidateValidationRunId": 50686760145,
-      "deploymentRequestedThisRound": false
+      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "reason": "kared_merge_after_selected_candidate_main_build_pending_and_current_slot_used",
+      "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "latestMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+      "mainWorkflowRunId": 50696570414,
+      "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z"
     },
     "latestBrandCycleDeployment": {
       "request": {
-        "requestedAt": "2026-12-20T05:40:48.871Z",
-        "createdAt": "2026-12-20T05:40:48.871Z",
-        "sha": "209bf68c19590330fcc847cbd2eac5541f9ea666",
-        "deploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-        "alias": "dearsince.vercel.app",
+        "checkedAt": "2026-12-20T23:52:50.593Z",
+        "requestedAt": "2026-12-20T23:46:42.084Z",
+        "createdAt": "2026-12-20T23:46:42.084Z",
+        "readyAt": "2026-12-20T23:47:17.689Z",
         "target": "production",
+        "sha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+        "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+        "alias": "dearsince.vercel.app",
+        "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+        "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+        "previousAliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
+        "previousReadySha": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+        "readyState": "READY",
+        "slotStartedAt": "2026-12-20T19:15:00Z",
+        "mainWorkflowRunId": 50690070776,
+        "mainWorkflowConclusion": "success",
+        "latestObservedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+        "latestObservedMainWorkflowRunId": 50696570414,
+        "cutoffMainWorkflowStatus": "in_progress",
+        "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
+        "requestCreated": true,
+        "deploymentRequestedThisRound": true,
         "status": "ready_alias_and_representative_ui_verified",
-        "slotStartedAt": "2026-12-20T01:15:00.000Z",
-        "nextEligibleAt": "2026-12-20T11:40:48.871Z",
-        "mainWorkflowRunId": 50584245374,
-        "checkedAt": "2026-12-20T05:46:22.000Z",
-        "productionSearchVerifiedThisRun": 2
+        "productionSearchVerifiedThisRun": 2,
+        "allProductsVerified": false
       },
       "verification": {
-        "verifiedAt": "2026-12-20T05:46:22.000Z",
-        "commit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
-        "deploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
+        "verifiedAt": "2026-12-20T23:52:50.593Z",
+        "commit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+        "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
         "domain": "dearsince.vercel.app",
         "samples": [
           {
-            "id": "listed:5b3f845d822fc91b94e0ebdf",
-            "name": "제로이드 핌프로브 포밍 클렌저",
+            "id": "listed:a86557dc3aec24ddc7934def",
+            "name": "컴포트존 에센셜 밀크",
             "category": "cleanser",
             "volume": "200ml",
-            "observed": "운영 검색 카드 및 내 루틴에 담기 버튼 확인"
+            "observed": "운영 검색 결과 및 내 루틴에 담기 표시"
           },
           {
-            "id": "listed:7e085afef41f370b1e0d318e",
-            "name": "제로이드 더마뉴얼 리바이탈라이징 앰플",
-            "category": "serum",
+            "id": "listed:cb28c2b70f5b20334be2c564",
+            "name": "컴포트존 액티브 퓨어니스 플루이드",
+            "category": "moisturizer",
             "volume": "30ml",
-            "observed": "운영 검색 카드 및 내 루틴에 담기 버튼 확인"
+            "observed": "운영 검색 결과 및 내 루틴에 담기 표시"
           }
         ],
-        "formulaStatusSamples": [
+        "formulaSamples": [
           {
-            "id": "lookup:anua:395",
-            "volume": "180ml",
-            "observed": "국내 전성분 확인됨"
+            "id": "listed:8cf76bf9dc99c1bb74ebeef9",
+            "name": "차앤박 더마앤서 멜라 스팟 브라이트닝 앰플",
+            "observed": "운영 검색 카드의 국내 전성분 확인됨 및 내 루틴에 담기 표시"
+          }
+        ],
+        "photoSamples": [
+          {
+            "id": "listed:4388ce68ef9ece49240a6041",
+            "name": "더마팩토리 나이아신아마이드 10% 클렌징 폼",
+            "observed": "이미지 로딩 후 실물 썸네일 및 출처 표시"
           },
           {
-            "id": "lookup:anua:442",
-            "volume": "250ml",
-            "observed": "국내 전성분 확인됨"
+            "id": "listed:8ba269da160e035c8b091079",
+            "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
+            "observed": "녹색 본품 썸네일 및 출처 표시"
           }
         ],
         "allProductsVerified": false
@@ -80212,8 +80459,8 @@
       "listed:992d7c72c6aaf24e45707031",
       "listed:894de3b3bb32b8e37fda1174"
     ],
-    "latestReadyProductionCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
-    "latestReadyProductionAt": "2026-12-20T18:51:34.000Z",
+    "latestReadyProductionCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+    "latestReadyProductionAt": "2026-12-20T23:47:17.689Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -80227,10 +80474,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+    "productionCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
     "productionVerifiedAt": "2026-12-20T05:46:22.000Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 8822,
+    "productionCatalogCount": 8858,
     "productionSearchSample": {
       "name": "브리올옴므 브라이트닝 클렌징 오일",
       "volume": "200ml",
@@ -80248,8 +80495,35 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 114,
-    "productionDeploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+    "productionDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
     "latestProductionRequest": {
+      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "requestedAt": "2026-12-20T23:46:42.084Z",
+      "createdAt": "2026-12-20T23:46:42.084Z",
+      "readyAt": "2026-12-20T23:47:17.689Z",
+      "target": "production",
+      "sha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "previousAliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
+      "previousReadySha": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "readyState": "READY",
+      "slotStartedAt": "2026-12-20T19:15:00Z",
+      "mainWorkflowRunId": 50690070776,
+      "mainWorkflowConclusion": "success",
+      "latestObservedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+      "latestObservedMainWorkflowRunId": 50696570414,
+      "cutoffMainWorkflowStatus": "in_progress",
+      "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false
+    },
+    "previousProductionRequest": {
       "checkedAt": "2026-12-20T18:51:34.000Z",
       "reason": "current_slot_already_used_and_minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
@@ -80267,25 +80541,11 @@
       "status": "ready_alias_and_representative_ui_verified",
       "productionSearchVerifiedThisRun": 2
     },
-    "previousProductionRequest": {
-      "requestedAt": "2026-12-20T05:40:48.871Z",
-      "createdAt": "2026-12-20T05:40:48.871Z",
-      "sha": "209bf68c19590330fcc847cbd2eac5541f9ea666",
-      "deploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-      "alias": "dearsince.vercel.app",
-      "target": "production",
-      "status": "ready_alias_and_representative_ui_verified",
-      "slotStartedAt": "2026-12-20T01:15:00.000Z",
-      "nextEligibleAt": "2026-12-20T11:40:48.871Z",
-      "mainWorkflowRunId": 50584245374,
-      "checkedAt": "2026-12-20T05:46:22.000Z",
-      "productionSearchVerifiedThisRun": 2
-    },
-    "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
+    "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
-    "aliasCommit": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
-    "aliasCheckedAt": "2026-12-20T11:49:49.443Z",
+    "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+    "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+    "aliasCheckedAt": "2026-12-20T23:52:50.593Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -80312,7 +80572,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+    "latestUnpublishedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -81120,37 +81380,43 @@
       }
     },
     "latestRepresentativeUiVerification": {
-      "verifiedAt": "2026-12-19T23:44:36Z",
-      "commit": "195628e1cfa6273debf10cd29c7463efc09d805d",
-      "deploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+      "verifiedAt": "2026-12-20T23:52:50.593Z",
+      "commit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "domain": "dearsince.vercel.app",
-      "catalogDisplayedCount": 8822,
       "samples": [
         {
-          "id": "listed:bcbf63e25ab14e1d458fa21a",
-          "name": "제나벨 핑크 클라우드 클렌징 폼",
-          "volume": "150ml",
+          "id": "listed:a86557dc3aec24ddc7934def",
+          "name": "컴포트존 에센셜 밀크",
           "category": "cleanser",
-          "observed": "운영 검색 결과와 내 루틴에 담기 표시"
+          "volume": "200ml",
+          "observed": "운영 검색 결과 및 내 루틴에 담기 표시"
         },
         {
-          "id": "listed:afbf300c4e30af8f611d3c2d",
-          "name": "제나벨 아쿠아포린 인텐스 크림 토너",
-          "volume": "120ml",
-          "category": "toner",
-          "observed": "운영 검색 결과와 내 루틴에 담기 표시"
+          "id": "listed:cb28c2b70f5b20334be2c564",
+          "name": "컴포트존 액티브 퓨어니스 플루이드",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "observed": "운영 검색 결과 및 내 루틴에 담기 표시"
         }
       ],
       "formulaSamples": [
         {
-          "id": "listed:e03084c1667ab31b2b32d5b6",
-          "name": "유리피부 비피다 딥 클렌징 오일",
-          "observed": "국내 전성분 확인됨과 내 루틴에 담기 표시"
+          "id": "listed:8cf76bf9dc99c1bb74ebeef9",
+          "name": "차앤박 더마앤서 멜라 스팟 브라이트닝 앰플",
+          "observed": "운영 검색 카드의 국내 전성분 확인됨 및 내 루틴에 담기 표시"
+        }
+      ],
+      "photoSamples": [
+        {
+          "id": "listed:4388ce68ef9ece49240a6041",
+          "name": "더마팩토리 나이아신아마이드 10% 클렌징 폼",
+          "observed": "이미지 로딩 후 실물 썸네일 및 출처 표시"
         },
         {
-          "id": "listed:6a38d2c607b074020954afba",
-          "name": "이즈앤트리 플럼 펩타이드 부스터 2000S 50ml",
-          "observed": "이번 운영 커밋의 실제 검색 화면에서 국내 전성분 확인됨과 내 루틴에 담기 표시"
+          "id": "listed:8ba269da160e035c8b091079",
+          "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
+          "observed": "녹색 본품 썸네일 및 출처 표시"
         }
       ],
       "allProductsVerified": false
@@ -81419,19 +81685,18 @@
       "observed": "검색 결과에 세럼·앰플·에센스 30ml, 전성분 검수 전 및 내 루틴에 담기 버튼"
     },
     "searchRegistrationUpcoming": {
-      "pr": 1050,
-      "head": "db13b1644165847fd850f97ac3623ea9b9d7ca2d",
-      "status": "open_ci_in_progress",
+      "pr": 1158,
+      "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
+      "status": "open_ci_pending",
       "lookupIds": [
-        "listed:3e939419099ca5435bc38420",
-        "listed:ab4bc0f91242bec46f70e630",
-        "listed:ca5b02576eb692158cf96d56"
+        "listed:c9c67c4b51c6fea7777dc2c8",
+        "listed:08f9f129559d4223d1c9a46d"
       ],
       "workflowRuns": [
-        49773050174,
-        49773050013,
-        49773050029,
-        49773050126
+        50697045056,
+        50697045044,
+        50697045058,
+        50697045122
       ]
     },
     "readyState": "READY",
@@ -81439,7 +81704,7 @@
     "requestCreated": true,
     "reason": "production_ready_and_alias_verified",
     "photoPublicationHandoff": {
-      "checkedAt": "2026-12-20T22:49:49Z",
+      "checkedAt": "2026-12-20T23:52:50.593Z",
       "pr": 1147,
       "prHead": "3ec19a0e3470a9bcbdb93a782a0082d06e57a53e",
       "mainCommit": "9b0063507b1064c27f214b8424e2715156c54dcd",
@@ -81464,9 +81729,9 @@
         "listed:ccf042dab47cc72cc3ae0c20"
       ],
       "eligibleEvidenceCount": 16,
-      "productionPhotoMapMatches": 0,
-      "productionVisualChecked": 0,
-      "status": "main_photo_map_ready_awaiting_eligible_production",
+      "productionPhotoMapMatches": 16,
+      "productionVisualChecked": 2,
+      "status": "production_photo_map_and_representative_ui_verified",
       "nextAction": "기존 6시간 게시가 증거를 반영한 main SHA와 운영 사진 지도·대표 화면을 재확인.",
       "successfulReadOnlyReplay": {
         "head": "3ec19a0e3470a9bcbdb93a782a0082d06e57a53e",
@@ -81485,7 +81750,22 @@
       "previousFailureReason": "사진 단독 게시에 적용할 변경 0건. 최신 사진 재현은 실제 16개 ID의 사진 변경을 생성했고 빌드 성공. 실제 6시간 게시 및 운영 사진은 대기.",
       "latestObservedMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
       "mainPhotoMapMatches": 16,
-      "observedProductionCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831"
+      "observedProductionCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "productionCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "productionDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "productionVisualSamples": [
+        {
+          "id": "listed:4388ce68ef9ece49240a6041",
+          "name": "더마팩토리 나이아신아마이드 10% 클렌징 폼",
+          "observed": "이미지 로딩 후 실물 썸네일 및 출처 표시"
+        },
+        {
+          "id": "listed:8ba269da160e035c8b091079",
+          "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
+          "observed": "녹색 본품 썸네일 및 출처 표시"
+        }
+      ],
+      "allProductsVisuallyChecked": false
     },
     "brandSearchEvidenceHandoff": {
       "pr": 1143,
@@ -81516,13 +81796,15 @@
           "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
         }
       ],
-      "status": "merged_main",
-      "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
+      "status": "production_search_verified",
+      "mainCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22",
+      "productionCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "productionDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q"
     },
     "brandSearchEvidenceHandoffKared": {
       "pr": 1154,
       "head": "12afa0f212529204298a042e08b227781ba5fb72",
-      "status": "open_ci_in_progress",
+      "status": "merged_main_awaiting_production",
       "items": [
         {
           "id": "listed:c9450c3fb8af1d8c698bd220",
@@ -81534,7 +81816,7 @@
           "representativeImageUrl": "https://kared.kr/web/product/big/202507/542ad384dc279439306eb708f4737550.jpg",
           "imageSource": "https://kared.kr/surl/P/99",
           "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
-          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+          "formulaReviewStatus": "unverified_ready_for_formula_review"
         },
         {
           "id": "listed:d757812f6734bdfd3c1bbf0e",
@@ -81546,6 +81828,40 @@
           "representativeImageUrl": "https://www.kared.kr/web/product/big/202611/9e0d4ef0180b6feaa8489ab10ff35c6a.png",
           "imageSource": "https://www.kared.kr/product/detail.html?cate_no=71&display_group=1&product_no=133",
           "photoReviewStatus": "official_detail_representative_image_pending_independent_review",
+          "formulaReviewStatus": "unverified_ready_for_formula_review"
+        }
+      ],
+      "mainCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0"
+    },
+    "brandSearchEvidenceHandoffCarezone": {
+      "pr": 1158,
+      "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "id": "listed:c9c67c4b51c6fea7777dc2c8",
+          "name": "케어존 리큐어 노르데나우 시카 토너",
+          "brand": "케어존",
+          "category": "toner",
+          "sourceProductId": "A000000200229",
+          "officialUrl": null,
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200229",
+          "representativeImageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020022901ko.jpg?l=ko",
+          "imageSource": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200229",
+          "photoReviewStatus": "retailer_detail_image_pending_independent_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:08f9f129559d4223d1c9a46d",
+          "name": "케어존 플러스 피케어 모공 수분 토너",
+          "brand": "케어존",
+          "category": "toner",
+          "sourceProductId": "1075931225",
+          "officialUrl": "https://www.lgcaremall.com/product/detail/A50055189",
+          "listingUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1075931225",
+          "representativeImageUrl": null,
+          "imageSource": "https://m.gsshop.com/prd/prd.gs?prdid=1075931225",
+          "photoReviewStatus": "representative_image_pending_independent_collection",
           "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
         }
       ]
@@ -81556,78 +81872,107 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-20T22:49:49Z",
+    "checkedAt": "2026-12-20T23:52:50.593Z",
+    "latestObservedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
     "checkedBrands": [
-      "케어드"
+      "케어존",
+      "케이시크릿"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
-    "newCandidates": 2,
+    "recheckedBrands": [],
+    "newCandidates": 5,
     "newCandidateProductLines": [
-      "케어드 양배추 파이버 모공 리셋 클렌저",
-      "케어드 오트 프로틴 베리어 젤 크림"
+      "케어존 리큐어 노르데나우 시카 토너",
+      "케어존 플러스 피케어 모공 수분 토너",
+      "서울 1988 레틴알 데일리 젤 클렌저",
+      "서울 1988 소나무 시카 클렌징 폼",
+      "서울 1988 나이아시카 리페어 크림"
     ],
-    "mainSearchRegistered": 0,
-    "mainSearchRegisteredIds": [],
-    "productionSearchVerified": 0,
-    "productionSearchVerifiedIds": [],
-    "nextBrandKey": "케어존",
+    "mainSearchRegistered": 2,
+    "mainSearchRegisteredIds": [
+      "listed:c9450c3fb8af1d8c698bd220",
+      "listed:d757812f6734bdfd3c1bbf0e"
+    ],
+    "productionSearchVerified": 2,
+    "productionSearchVerifiedIds": [
+      "listed:a86557dc3aec24ddc7934def",
+      "listed:cb28c2b70f5b20334be2c564"
+    ],
+    "nextBrandKey": "코스노리",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 SHOP_old와 사이트맵은 공개 조회 도구에서 본문 미확인",
-      "국내 판매처 전체 분류와 마지막 페이지 미확인"
+      "올리브영 카테고리 실제 마지막 페이지와 제조사 사이트맵 범위",
+      "공개 사이트맵 본문",
+      "국내 판매처 브랜드관 전 범위",
+      "공식 목록의 나머지 잠재 후보 상세와 버전"
     ],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 370,
+      "brandsChecked": 372,
       "brandsFullyCovered": 33,
-      "newCandidates": 422,
-      "pendingPublication": 281,
-      "percent": 77.6
+      "newCandidates": 427,
+      "pendingPublication": 284,
+      "percent": 78
     },
-    "latestObservedMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
     "searchPrs": [
       {
         "pr": 1154,
         "head": "12afa0f212529204298a042e08b227781ba5fb72",
-        "status": "corrected_head_ci_pending",
+        "status": "merged_main_awaiting_production",
+        "mergeCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0",
         "workflowRunIds": [
-          50690949667,
           50690949602,
-          50690949653,
-          50690949592
+          50690949592,
+          50690949667,
+          50690949653
         ],
         "lookupIds": [
           "listed:c9450c3fb8af1d8c698bd220",
           "listed:d757812f6734bdfd3c1bbf0e"
+        ]
+      },
+      {
+        "pr": 1158,
+        "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
+        "status": "open_ci_pending",
+        "lookupIds": [
+          "listed:c9c67c4b51c6fea7777dc2c8",
+          "listed:08f9f129559d4223d1c9a46d"
         ],
-        "previousFailedHead": "9c472409a68e751ced1e3a968a205f5c9b636575",
-        "previousFailedRunIds": [
-          50690723306,
-          50690722826
-        ],
-        "failureCause": "신규 클렌저의 PR 초안 ID가 25자리로 입력되어 브리지 형식 검사가 실패. 최초 SHA의 오류를 24자리로 정정하고 카탈로그에서 직접 브리지를 돌려 검증."
+        "workflowRuns": [
+          50697045056,
+          50697045044,
+          50697045058,
+          50697045122
+        ]
       }
     ],
     "production": {
-      "checkedAt": "2026-12-20T22:49:49Z",
-      "reason": "minimum_six_hour_interval_not_reached",
-      "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-      "aliasCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "requestedAt": "2026-12-20T23:46:42.084Z",
+      "createdAt": "2026-12-20T23:46:42.084Z",
+      "readyAt": "2026-12-20T23:47:17.689Z",
+      "target": "production",
+      "sha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "previousAliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
+      "previousReadySha": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-20T17:45:40.092Z",
-      "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
-      "latestMain": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-      "mainValidationRunId": 50690070776,
-      "mainValidationStatus": "in_progress",
-      "latestValidationPassingMainCandidate": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
-      "candidateValidationRunId": 50686760145,
-      "deploymentRequestedThisRound": false
-    },
-    "formulaReviewHandoffIds": [
-      "listed:6f9f49f86ad184a6f24eee93"
-    ]
+      "slotStartedAt": "2026-12-20T19:15:00Z",
+      "mainWorkflowRunId": 50690070776,
+      "mainWorkflowConclusion": "success",
+      "latestObservedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+      "latestObservedMainWorkflowRunId": 50696570414,
+      "cutoffMainWorkflowStatus": "in_progress",
+      "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false
+    }
   },
   "formulaReviewHandoffs": [
     {
@@ -83690,9 +84035,9 @@
       }
     },
     "comfortZoneSothysPhotoHandoff": {
-      "checkedAt": "2026-12-20T18:51:34.000Z",
+      "checkedAt": "2026-12-20T23:52:50.593Z",
       "baseCommit": "9b0063507b1064c27f214b8424e2715156c54dcd",
-      "productionCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "productionCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
       "pr": 1143,
       "head": "e5e78bafed30fc2c95f271d3296ad04c1cbb8686",
       "items": [
@@ -83702,8 +84047,10 @@
           "evidenceUrl": "https://world.comfortzoneskin.com/products/sublime-skin-pro-skin-barrier-cleanser",
           "observation": "국내 포장과 제조사 공식 상세에서 밤→밀크 제형 확인. 운영 세안제 검색에 노출 재현. PR #1143에 검색 제외·루틴 ID 보존 회귀 추가.",
           "keepSavedLookup": true,
-          "status": "correction_merged_main_awaiting_production",
-          "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
+          "status": "production_search_exclusion_verified_saved_id_regression_passed",
+          "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22",
+          "productionCheckedAt": "2026-12-20T23:52:50.593Z",
+          "productionDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q"
         },
         {
           "id": "listed:52509e47f53a60764bf7de89",
@@ -83729,8 +84076,10 @@
           "evidenceUrl": "https://aespia.co.kr/web/product/big/202305/2cdd30a20f3d3b43d41ff2ab85c79871.jpg",
           "observation": "공식 수입사 SKU 182(150mL) 상세와 포장 모두 전문가용 표시. PR #1143에 검색 제외·루틴 ID 보존 회귀 추가.",
           "keepSavedLookup": true,
-          "status": "correction_merged_main_awaiting_production",
-          "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22"
+          "status": "production_search_exclusion_verified_saved_id_regression_passed",
+          "mergeCommit": "3335bc7abc3732cb7c934dcb5748ee1cf78a5c22",
+          "productionCheckedAt": "2026-12-20T23:52:50.593Z",
+          "productionDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q"
         }
       ]
     }
