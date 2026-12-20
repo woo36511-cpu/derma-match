@@ -6,6 +6,8 @@ import factContract from "./basicCareEvidenceFacts";
 import tiers from "./fieldEvidenceTiers";
 import reviewEvidence from "./basicCareReviewEvidence";
 import practical from "./practicalBasicCareReview";
+import qualificationEvidenceBlocker from "./qualificationEvidenceBlocker";
+import restoration from "./legacyBasicCareRestoration";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -73,15 +75,24 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
  for(const r of records){
   const id=r.lookupId,slot=slotForBasicCareScope(r.scope),isPractical=r.practicalReview?.version===practical.VERSION;
   if(r.practicalReview&&!isPractical)continue;
+  const legacy=r.legacyRestoration,strictMatches=strictApprovals.filter(x=>x.lookupId===id);
+  const restoring=legacy!=null, candidateId=restoring?legacy.existingId:id;
+  if(restoring&&(!isPractical||!Number.isSafeInteger(candidateId)||candidateId<1||strictMatches.length!==1||strictMatches[0].id!==candidateId))continue;
+  if(!restoring&&strictMatches.length)continue;
+  const avoided=key=>inputs.routineReview.personalProductFeedback?.avoided?.has(key)||inputs.context.ownedProductIds?.has(key);
+  if(avoided(id)||avoided(candidateId)||avoided(String(candidateId)))continue;
+
   if(!slot||!canOfferBasicCare(inputs,slot)||!reviewEvidence.matchingTargetRecord(r,inputs.context.level))continue;
-  if(records.filter(x=>x.lookupId===id).length!==1||strictApprovals.some(x=>x.lookupId===id)||r.status!=='reviewed_basic'||
+  if(records.filter(x=>x.lookupId===id||(restoring&&x.legacyRestoration?.existingId===candidateId)).length!==1||r.status!=='reviewed_basic'||
    r.hydrationLevel!==null||r.texture!==null||r.tolerability!=='unconfirmed'||r.sensitivitySafe!==false||
-   !validDate(r.checkedAt,now)||!['official_domestic_product_page','reviewed_domestic_alternate_sources'].includes(r.sourceClass)||
-   inputs.routineReview.personalProductFeedback?.avoided?.has(id)||inputs.context.ownedProductIds?.has(id))continue;
-  // The lookup ID may be a historical alias of an existing recommendation.
-  // A separate basic-care approval cannot duplicate or bypass that catalog entry.
-  const resolved=resolveProduct(id);
-  if(!resolved||resolved.id!==id||catalogProduct(id))continue;
+   !validDate(r.checkedAt,now)||!['official_domestic_product_page','reviewed_domestic_alternate_sources'].includes(r.sourceClass))continue;
+  // Normally an existing catalog ID is reserved. A separately reviewed
+  // restoration may reuse exactly that numeric ID, not create a new identity.
+  const resolved=resolveProduct(id),previousCatalog=restoring?catalogProduct(candidateId):null;
+  if(!resolved||resolved.id!==candidateId||(!restoring&&catalogProduct(id)))continue;
+  if(restoring&&(!previousCatalog||previousCatalog.id!==candidateId||previousCatalog.qualificationReviewBlock||
+   previousCatalog.catalogAudit?.status!=='recheck_hold'||!previousCatalog.legacyLookupIds?.includes(id)||
+   JSON.stringify(previousCatalog.catalogAudit)!==JSON.stringify(strictMatches[0].catalogAudit)))continue;
   const matches=listingData.products.filter(p=>p.id===id),p=matches[0],f=formulaData[id],e=evidenceData[id];
   if(matches.length!==1||!p||!f||qualificationAvailabilityBlocked(p,e)||isDiscontinued(p)||getAdultFacialScopeIssue(p)||
    (listingData.discontinued??[]).some(x=>x.id===id)||(p.sourceMarket&&p.sourceMarket!=='KR')||
@@ -94,6 +105,11 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(relatedBasicCareApprovalConflict({lookupId:id,formula:f,listing:p,approvals:strictApprovals,formulas:formulaData}))continue;
   let hash=null;try{hash=await fingerprint(f);}catch{continue;}
   if(!hash||hash!==r.formulaHash)continue;
+  if(restoring){
+   if(previousCatalog.link!==f.sourceUrl||previousCatalog.name!==p.name||previousCatalog.brand!==p.brand||previousCatalog.category!==slot||previousCatalog.volume!==f.volume||previousCatalog.evidence?.domesticFormulaVerified!==true||previousCatalog.evidence?.fullIngredientsVerified!==true||JSON.stringify(previousCatalog.fullIngredients)!==JSON.stringify(f.ingredients))continue;
+   const expected=restoration.buildLegacyBasicRecord({old:strictMatches[0],listing:p,formula:f,id,hash,evidence:e,alternate:alternateData[id],functionalReviewRecord:functionalRecords[id],approvals:strictApprovals,formulas:formulaData,evidenceById:evidenceData,now});
+   if(!expected||JSON.stringify(expected)!==JSON.stringify(r))continue;
+  }
   if(Object.values(reviewEvidence.targetScopeBySlot).includes(r.scope)){
    const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
    if(!target||JSON.stringify(target)!==JSON.stringify(r.skinTargetReview))continue;
@@ -103,7 +119,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    if(!derived||JSON.stringify(derived)!==JSON.stringify(r.categoryReview))continue;
   }
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateData[id],now});
-  if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)||e?.unresolvedConflict===true||e?.observations?.unresolvedVersionConflict===true||e?.observations?.unresolvedConflict===true)continue;
+  if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)||qualificationEvidenceBlocker(e))continue;
   if(!isPractical&&functionalReview.functionalGap(functionalReview.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalRecords[id]})))continue;
   if(resolvedFacts.alternateUsed!==(r.sourceClass==="reviewed_domestic_alternate_sources"))continue;
   if(resolvedFacts.alternateUsed&&JSON.stringify(r.evidenceSources)!==JSON.stringify(factContract.basicCareFactProvenance(resolvedFacts.facts,resolvedFacts.graded)))continue;
@@ -125,7 +141,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const manufacturerFinish=verifiedFinish?officialFinish:null;
   const comparisonEvidence={descriptive:verifiedFinish?{texture:descriptor}:{},conflicts:resolvedFacts.graded.conflicts};
   const evidenceGrades=Object.fromEntries(Object.entries(resolvedFacts.graded.fields).map(([key,values])=>[key,[...new Set(values.map(x=>x.tier))]]));
-  results.push({id,slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,
+  results.push({id:candidateId,...(restoring&&{lookupId:id,restoredExistingId:candidateId}),slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,
    ...(slot==="cleanser"&&{cleanserUsageProfile:cleanserUsageEvidence.readUsageProfile({lookupId:id,formula:f,evidence:e,hash,now})}),
    ...(isPractical&&{practicalReview:r.practicalReview,cautionIngredients:r.practicalReview.cautionIngredients}),
    formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});

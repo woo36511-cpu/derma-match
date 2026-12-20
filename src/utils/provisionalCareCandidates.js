@@ -1,5 +1,7 @@
 import getAdultFacialScopeIssue from "./getAdultFacialScopeIssue";
 import { isDiscontinued } from "./discontinuedProducts";
+import qualificationEvidenceBlocker from "./qualificationEvidenceBlocker";
+import qualificationAvailabilityBlocked from "./qualificationAvailabilityBlocked";
 
 // Pilot only: do not convert this result to an approved ProductCard or to a routine slot.
 // A short list of conservative screening exclusions is not a safety certification.
@@ -7,7 +9,6 @@ const caution = /향료|fragrance|parfum|리모넨|리날룰|limonene|linalool|�
 const humectant = /^(글리세린|부틸렌글라이콜|프로판다이올|베타인|판테놀|소듐하이알루로네이트|하이알루로닉애씨드)$/u;
 const emollient = /^(스쿠알란|미네랄오일|카프릴릭\/카프릭트라이글리세라이드|세테아릴알코올|망고씨버터)$/u;
 const exactIngredient = s => s.normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|%)\)\s*$/iu,"");
-const unavailable = /sold\s*out|품절|단종|판매\s*중단/i;
 const slots={cleanser:"cleanser",toner:"toner",serum:"serum",moisturizer:"cream",sunscreen:"sunscreen"};
 const slotAllowed=(context,slot,retained=[],reviews={})=>!context.suppressedSlots?.has(slot) &&
   (!context.requestedSlots?.length || context.requestedSlots.includes(slot)) &&
@@ -57,14 +58,13 @@ export async function findProvisionalCareCandidates({listings, formulas, approva
   const results = await Promise.all(listings.products.filter(p=>knownIds.has(p.id)).map(async p=>{
     const f=formulas[p.id], e=evidence[p.id];
     if (!f || !e || e.lookupId!==p.id || approved.has(p.id) || excluded.has(p.id) ||
-        p.isAvailable===false || isDiscontinued(p) || getAdultFacialScopeIssue(p) ||
+        qualificationAvailabilityBlocked(p,e) || qualificationEvidenceBlocker(e) || isDiscontinued(p) || getAdultFacialScopeIssue(p) ||
         (p.sourceMarket && p.sourceMarket!=="KR") || !Object.hasOwn(slots,p.category) || !slotAllowed(context,slots[p.category],retained,slotReviews) ||
         context.ownedProductIds?.has(p.id) || context.personalProductFeedback?.avoided?.has(p.id) ||
         p.name!==f.name || p.category!==f.category || p.volume!==f.volume || p.officialUrl!==f.sourceUrl ||
         !/^https:\/\//.test(f.sourceUrl) || !Array.isArray(f.ingredients) || f.ingredients.length<5 ||
         f.ingredients.some(i=>typeof i!=="string" || !i.trim() || caution.test(i)) ||
         !Number.isFinite(Date.parse(f.checkedAt)) || now-Date.parse(f.checkedAt)>90*86400000 || Date.parse(f.checkedAt)>now+300000 ||
-        unavailable.test(String(e.observations?.availability ?? "")) ||
         /패드|마스크|필링|스크럽|포어|각질|미백|레티|peel|scrub|pore|mask/i.test(p.name)) return null;
     if (!/^[a-f0-9]{64}$/.test(e.formulaHash) || e.formulaHash!==await fingerprint(f)) return null;
     const get=key=>{

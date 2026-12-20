@@ -204,3 +204,28 @@ test("practical route keeps public-use inference and soft cautions separate from
  }
  expect((await proposeBasicCareApprovals({...args,experienceCheck:async()=>false})).added).toEqual([]);
 });
+
+test("legacy and practical routes share explicit safety vetoes while ordinary caution does not prevent collecting missing public use",async()=>{
+ const practical=require("./practicalBasicCareReview");
+ const id="lookup:fixture:unified",sourceUrl="https://example.com/unified",checkedAt="2026-12-05",now=Date.parse("2026-12-06T12:00:00Z");
+ const f={name:"가상 보습 크림",category:"moisturizer",volume:"50ml",sourceUrl,checkedAt,hydrationSignal:true,ingredients:["정제수","글리세린","스쿠알란"]};
+ const hash=await fingerprint(f),fact=value=>({value,quote:String(value),sourceUrl,sourceType:"official_domestic_product_page",verification:"reviewed",checkedAt});
+ const e={lookupId:id,formulaHash:hash,facts:{facialUse:fact("face"),useDirections:fact("얼굴에 펴 바름"),role:fact("hydration")}};
+ const args={registry:{records:[]},formulas:{[id]:f},evidenceById:{[id]:e},occupiedCheck:()=>false,select:async records=>records.map(x=>({...x,id:x.lookupId})),experienceCheck:async()=>true,now,allowPractical:true};
+ expect((await proposeBasicCareApprovals(args)).added).toHaveLength(1);
+ for(const flagged of [{...e,observations:{confirmedAdverseReaction:true}},{...e,unresolvedConflict:true},{...e,facts:{...e.facts,role:{...e.facts.role,unresolvedConflict:true}}}]){
+  const result=await proposeBasicCareApprovals({...args,evidenceById:{[id]:flagged}});
+  expect(result.added).toEqual([]);expect(result.practicalResearch).toEqual([]);
+ }
+ const fragranced={...f,ingredients:[...f.ingredients,"향료"]},h=await fingerprint(fragranced);
+ const missing={lookupId:id,formulaHash:h,facts:{}};
+ const resolved=factContract.resolveBasicCareFacts({id,formula:fragranced,hash:h,evidence:missing,now});
+ expect(practical.assess({id,formula:fragranced,hash:h,evidence:missing,resolved,now})).toMatchObject({review:null,missing:["official_use_directions"]});
+ const pending=await proposeBasicCareApprovals({...args,formulas:{[id]:fragranced},evidenceById:{[id]:missing}});
+ expect(pending.added).toEqual([]);
+ expect(pending.practicalResearch).toEqual([expect.objectContaining({lookupId:id,missing:["official_use_directions"]})]);
+ for(const name of ["가상 BHA 크림","가상 클렌징 밤"]){
+  const v={...fragranced,name},vh=await fingerprint(v),ve={...missing,formulaHash:vh};
+  expect(practical.assess({id,formula:v,hash:vh,evidence:ve,resolved:factContract.resolveBasicCareFacts({id,formula:v,hash:vh,evidence:ve,now}),now}).missing).toEqual([]);
+ }
+});

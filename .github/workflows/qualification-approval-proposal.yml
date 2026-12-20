@@ -6,6 +6,13 @@ on:
       - 'src/utils/catalogQualificationProposal.test.js'
       - 'src/utils/basicCareQualificationProposal.test.js'
       - 'src/utils/basicCareApprovedOptions.js'
+      - 'src/utils/practicalBasicCareReview.js'
+      - 'src/utils/qualificationEvidenceBlocker.js'
+      - 'src/utils/qualificationCautionReview.js'
+      - 'src/utils/legacyBasicCareRestoration.js'
+      - 'src/utils/legacyHoldRecheck.test.js'
+      - 'src/utils/catalogQualification.js'
+      - 'src/utils/productEvidence.js'
       - 'src/utils/basicCareEvidenceFacts.js'
       - 'src/utils/basicCareReviewEvidence.js'
       - 'src/utils/basicCareSlotPolicy.test.js'
@@ -51,7 +58,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
@@ -64,6 +71,28 @@ jobs:
           CI: 'true'
           BASIC_CARE_PROPOSAL_PATH: ${{ runner.temp }}/basic-care-proposal.json
         run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/basicCareQualificationProposal.test.js
+      - name: Combine both actual planners and legacy hold review into one product queue
+        run: |
+          node scripts/qualification/run.mjs . src/data/catalogQualificationEvidence.json > "$RUNNER_TEMP/unified-strict-evaluation.json"
+          node scripts/qualification/runLegacyRecheck.mjs . > "$RUNNER_TEMP/unified-legacy-recheck.json"
+          node scripts/qualification/unifiedReviewQueue.mjs "$RUNNER_TEMP/unified-strict-evaluation.json" "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/unified-legacy-recheck.json" "$RUNNER_TEMP/unified-review-queue.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unified-qualification-review-queue
+          path: ${{ runner.temp }}/unified-review-queue.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Check legacy restoration and restricted basic-care runtime
+        env:
+          CI: 'true'
+          LEGACY_BASIC_RESTORATION_PROPOSAL_PATH: ${{ runner.temp }}/legacy-basic-restoration-proposal.json
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/legacyHoldRecheck.test.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: legacy-basic-restoration-proposal
+          path: ${{ runner.temp }}/legacy-basic-restoration-proposal.json
+          if-no-files-found: error
+          retention-days: 7
       - id: count
         run: |
           node -e 'const p=require(process.argv[1]);console.log("added="+p.added.length)' "$RUNNER_TEMP/qualification-proposal.json" >> "$GITHUB_OUTPUT"
