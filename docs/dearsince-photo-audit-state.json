@@ -25191,5 +25191,39 @@
       }
     ],
     "notes": "113 exact already mapped main approvals are not new publication backlog. 112 exact approvals in deployed source; do not count as UI success. No new photos approved; original records retained. Research references only."
+  },
+  "photoReferenceResearch20261220_13_goodal": {
+    "checkedAt": "2026-12-20 KST",
+    "mainObserved": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
+    "collection": {
+      "runId": 50576454218,
+      "collect": "success",
+      "persist": "success",
+      "checkpointBlob": "b4a07ede5603cb2df0aaa4136b3aa9b0c999fb61",
+      "effectiveRows": 8827,
+      "missingImageReference": 3970,
+      "missingWithoutRegisteredSource": 3482,
+      "attempted": 0,
+      "readyCount": 0,
+      "combinedPublicationReviewCandidates": 456,
+      "checkpointReviewRequired": 389,
+      "checkpointTechnicalHolds": 149,
+      "checkpointAuditOnly": 3217,
+      "existingPhotoAuditCheckedThisRun": 20
+    },
+    "publication": {
+      "latestPublicationRun": 50569189065,
+      "conclusion": "failure",
+      "mainPhotoMapCount": 578,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "productionDeploymentId": "dpl_5BtbCeCQCHxvsSzVcFXh5uZcnjpr",
+      "productionBrowserVerified": false
+    },
+    "records": {},
+    "notes": [
+      "Latest completed independent run was recovery-triggered dispatch, native scheduled run 50563373279 remains latest native schedule. Recovery workflow 50579117251 succeeded.",
+      "Official and retailer references only; no direct image binary/visual validation in this pass. No new approvals, no change to main or deployment."
+    ]
   }
 }
