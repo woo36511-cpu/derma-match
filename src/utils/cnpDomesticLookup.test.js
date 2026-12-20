@@ -104,12 +104,12 @@ test.each(expectedListings)("keeps CNP SKU $sourceProductId searchable without r
   expect(searchRoutineProducts(query, 20, false, ["sunscreen"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   const formula = readOfficialFormula(null, product);
-  if (reviewedFormulas[id]) {
-    expect(formula).toMatchObject({ category, volume, sourceUrl: product.listingUrl });
-    expect(formula.ingredients).toEqual(reviewedFormulas[id]);
-  } else {
-    expect(formula).toBeNull();
-  }
+  const expectedIngredients = reviewedFormulas[id];
+  const expectedFormula = expectedIngredients
+    ? expect.objectContaining({ category, volume, sourceUrl: product.listingUrl, ingredients: expectedIngredients })
+    : null;
+
+  expect(formula).toEqual(expectedFormula);
   expect(getRankedProductCandidates(category, 20).map(candidate => candidate.id)).not.toContain(id);
 });
 
