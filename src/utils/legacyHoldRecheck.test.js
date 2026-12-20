@@ -1,3 +1,6 @@
+import {fingerprint} from "../../scripts/qualification/evaluate.mjs";
+import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
+import {getRecheckExperienceProducts} from "./recheckProductExperience";
 import {recheckLegacyHolds} from "../../scripts/qualification/recheckLegacyHolds.mjs";
 import {proposeApprovals} from "../../scripts/qualification/proposeApprovals.mjs";
 import {qualifyCatalogProducts} from "./catalogQualification";
@@ -46,4 +49,62 @@ test("actual legacy hold reevaluation, independent official evidence and ID-pres
  expect(fresh.added.some(p=>p.lookupId==="lookup:bioderma:1301")).toBe(false);
  expect(JSON.stringify({approvals,formulas,evidenceById})).toBe(before);
  console.log("LEGACY_RECHECK_ACTUAL "+JSON.stringify({counts:result.counts,results:result.results,restorationProposals:result.proposed.map(x=>({lookupId:x.lookupId,existingId:x.existingId,scope:x.profile.recommendationScope})),newAfterSimulatedRestoration:fresh.added.map(p=>p.lookupId),approvalEffect:"proposal_only"}));
+});
+
+test("actual 1475 remains evidence-missing, synthetic face-use record can restore the same numeric ID only in limited basic care",async()=>{
+ const id="lookup:bioderma:1475",old=approvals.find(a=>a.lookupId===id),e=evidenceById[id],now=Date.parse("2026-12-20T12:00:00Z");
+ const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now};
+ const actual=recheckLegacyHolds(args);
+ expect(actual.results.find(x=>x.lookupId===id)).toMatchObject({status:"needs_evidence",gaps:["official_face_use"],cautionIngredients:["향료"],functionalLabelStatus:"confirmed"});
+ expect(actual.basicRestorationReviews.some(x=>x.lookupId===id)).toBe(false);
+ // Hypothetical face fact is local to this test, never published.
+ const hypothetical={...evidenceById,[id]:{...e,facts:{...e.facts,facialUse:{...e.facts.useDirections,value:"face",quote:"얼굴에 사용 (회귀 테스트 전용)"}}}};
+ const simulated=recheckLegacyHolds({...args,evidenceById:hypothetical});
+ expect(simulated.results.find(x=>x.lookupId===id).status).toBe("needs_basic_runtime_validation");
+ const record=simulated.basicRestorationReviews.find(x=>x.lookupId===id).record;
+ const inputs={safety:{blocked:false},context:safe,routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+ const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+ const options={inputs,confirmation,records:[record],listingData:listings,formulaData:formulas,evidenceData:hypothetical,alternateData:alternateEvidenceById,strictApprovals:approvals,fingerprint:async f=>fingerprint(f),now};
+ const [p]=await selectReviewedBasicCare(options);
+ expect(p).toMatchObject({id:old.id,lookupId:id,restoredExistingId:old.id,cautionIngredients:["향료"],hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+ expect(getRankedProductCandidates("serum",3,safe).map(p=>p.id)).not.toContain(old.id);
+ expect(getRecheckExperienceProducts([{id:old.id,reaction:"comfortable"}],[],{[old.id]:{status:"consistent"}})[0]).toMatchObject({id:String(old.id),experienceLookupId:id});
+ for(const extra of [
+  {evidenceData:evidenceById},
+  {evidenceData:{...hypothetical,[id]:{...hypothetical[id],observations:{...e.observations,confirmedAdverseReaction:true}}}},
+  {confirmation:{...confirmation,sensitive:true}},
+  {confirmation:{...confirmation,knownAllergies:["향료"]}},
+  {inputs:{...inputs,context:{...safe,level:8}}},
+  {inputs:{...inputs,context:{...safe,ownedProductIds:new Set([old.id])}}},
+  {inputs:{...inputs,routineReview:{...inputs.routineReview,personalProductFeedback:{avoided:new Set([id])}}}},
+  {records:[{...record,legacyRestoration:{...record.legacyRestoration,existingId:999}}]},
+  {records:[{...record,legacyRestoration:{...record.legacyRestoration,previousAudit:{}}}]},
+  {records:[record,record]}
+ ])expect(await selectReviewedBasicCare({...options,...extra})).toEqual([]);
+});
+
+// Every real candidate must be validated against the unchanged live catalog;
+// absence of candidates is not a publication event. This artifact is read-only.
+test("current legacy basic restoration proposals pass runtime and experience identity before review",async()=>{
+ const now=Date.now();
+ const report=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now});
+ const inputs={safety:{blocked:false},context:safe,routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+ const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+ const validated=[];
+ for(const candidate of report.basicRestorationReviews){
+  const {record,existingId,lookupId}=candidate;
+  const existingBasic=basicRegistry.records.filter(x=>x.lookupId===lookupId);
+  if(existingBasic.length>1||(existingBasic.length===1&&JSON.stringify(existingBasic[0])!==JSON.stringify(record)))continue;
+  const records=existingBasic.length?basicRegistry.records:[...basicRegistry.records,record];
+  const options={inputs,confirmation,records,fingerprint:async f=>fingerprint(f),now};
+  const active=(await selectReviewedBasicCare(options)).find(x=>x.id===existingId&&x.lookupId===lookupId);
+  if(!active)continue;
+  expect(active).toMatchObject({hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+  expect((await selectReviewedBasicCare({...options,confirmation:{...confirmation,sensitive:true}}))).toEqual([]);
+  const reference=getRecheckExperienceProducts([{id:existingId}],[],{[existingId]:{status:"consistent"}}).find(x=>x.id===String(existingId));
+  expect(reference?.experienceLookupId).toBe(lookupId);
+  expect(fingerprint(reference.catalogFormula)).toBe(record.formulaHash);
+  validated.push(candidate);
+ }
+ if(process.env.LEGACY_BASIC_RESTORATION_PROPOSAL_PATH)require("fs").writeFileSync(process.env.LEGACY_BASIC_RESTORATION_PROPOSAL_PATH,JSON.stringify({validated,unvalidated:report.basicRestorationReviews.filter(x=>!validated.includes(x)).map(x=>x.lookupId),approvalEffect:"proposal_only",productionEffect:"none"},null,2)+"\n");
 });

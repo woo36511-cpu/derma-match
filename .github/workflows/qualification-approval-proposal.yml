@@ -8,6 +8,9 @@ on:
       - 'src/utils/basicCareApprovedOptions.js'
       - 'src/utils/practicalBasicCareReview.js'
       - 'src/utils/qualificationEvidenceBlocker.js'
+      - 'src/utils/qualificationCautionReview.js'
+      - 'src/utils/legacyBasicCareRestoration.js'
+      - 'src/utils/legacyHoldRecheck.test.js'
       - 'src/utils/catalogQualification.js'
       - 'src/utils/productEvidence.js'
       - 'src/utils/basicCareEvidenceFacts.js'
@@ -77,6 +80,17 @@ jobs:
         with:
           name: unified-qualification-review-queue
           path: ${{ runner.temp }}/unified-review-queue.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Check legacy restoration and restricted basic-care runtime
+        env:
+          CI: 'true'
+          LEGACY_BASIC_RESTORATION_PROPOSAL_PATH: ${{ runner.temp }}/legacy-basic-restoration-proposal.json
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/legacyHoldRecheck.test.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: legacy-basic-restoration-proposal
+          path: ${{ runner.temp }}/legacy-basic-restoration-proposal.json
           if-no-files-found: error
           retention-days: 7
       - id: count

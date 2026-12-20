@@ -25,6 +25,7 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
  const existingStrict=index(strictRegistry,'strict registry'),existingBasic=index(basicRegistry.records,'basic registry');
  const basicDeferred=index(basicPlan.priorityQueue.flatMap(g=>g.deferred),'basic deferred');
  const holisticDeferred=index(strictReport.holisticQueue.flatMap(g=>g.deferredReview),'holistic deferred');
+ const legacyBasic=index(legacyReport.basicRestorationReviews??[],'legacy basic review');
  const ids=Object.keys(formulas).sort();
  if(evaluations.size!==ids.length||ids.some(id=>!evaluations.has(id)))throw Error('Incomplete formula census');
  for(const map of [strictAdded,basicAdded,strictQueue,basicQueue,strictDeferred,strictBlocked,basicBlocked,basicDeferred,holisticDeferred,practicalResearch]){
@@ -45,10 +46,14 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
   const hard=[...(e.gaps??[]),...([bb?.reason,bd?.reason].filter(Boolean))].filter(x=>hardGaps.has(x));
   if((sp||bp)&&hard.length)throw Error('Unresolved identity or safety veto: '+lookupId);
   const routeInfo={strict:{status:e.status,gaps:e.gaps??[],queueGaps:s?.gaps??[],deferred:sd?.reason??null,blocked:sb?.reason??null,holisticGaps:hd?.gaps??[]},
-   basic:{missing:b?.missing??[],practicalMissing:pr?.missing??[],blocked:bb?.reason??null,deferred:bd?.reason??null,proposed:!!bp},legacy:old?{status:old.status,gaps:old.gaps}:null};
+   basic:{missing:b?.missing??[],practicalMissing:pr?.missing??[],blocked:bb?.reason??null,deferred:bd?.reason??null,proposed:!!bp},legacy:old?{status:old.status,gaps:old.gaps,cautionIngredients:old.cautionIngredients??[],functionalLabelStatus:old.functionalLabelStatus??null}:null};
   const common={lookupId,name:f.name,category:f.category,sourceUrl:f.sourceUrl,formulaHash:e.formulaHash??null,routeInfo};
   const row=(lane,reason,missing=[])=>({...common,lane,reason,missing});
-  if(old||existing?.catalogAudit?.status==='recheck_hold')return row('legacy_recheck',old?.status??'legacy_report_missing',old?.gaps??[]);
+  if(old||existing?.catalogAudit?.status==='recheck_hold'){
+   if(existing&&limited?.legacyRestoration?.existingId===existing.id&&old?.status==='needs_basic_runtime_validation'&&limited.status==='reviewed_basic'&&limited.formulaHash===e.formulaHash&&!hard.length&&JSON.stringify(legacyBasic.get(lookupId)?.record)===JSON.stringify(limited))
+    return row('existing_basic_registry','legacy_basic_restoration_registry');
+   return row('legacy_recheck',old?.status??'legacy_report_missing',old?.gaps??[]);
+  }
   if(existing)return row(e.status==='existing_reviewed'?'existing_strict':'existing_review',e.status,e.gaps);
   if(limited)return row(limited.status==='reviewed_basic'?'existing_basic_registry':'identity_review',limited.status);
   if(e.status==='excluded')return row('excluded','out_of_scope_or_discontinued',e.gaps);

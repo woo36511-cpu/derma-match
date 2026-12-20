@@ -2,9 +2,9 @@
 const functional=require('./qualificationFunctionalReview.js');
 const reviewEvidence=require('./basicCareReviewEvidence.js');
 const qualificationEvidenceBlocker=require('./qualificationEvidenceBlocker.js');
+const cautionReview=require('./qualificationCautionReview.js');
 const VERSION='practical_basic_care_v2';
 const clean=x=>String(x??'').normalize('NFKC').trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,'');
-const soft=/^(?:향료|fragrance|parfum|리모넨|리날룰|시트랄|제라니올|유제놀|쿠마린|limonene|linalool|citral|geraniol|eugenol|coumarin|에탄올|변성알코올|alcohol denat\.?)$/iu;
 const special=/클렌징\s*밤|cleansing\s*balm|패드|마스크|필링|스크럽|딥\s*클렌징|모공|여드름|트러블\s*치료|레티놀|레티날|수면팩|팩\s*(?:투\s*폼|겸용|클렌저|사용|으로)|클레이|떡솝|미스트|버블|스팟|메이크업|리무버|스피큘|리들\s*샷|reedle\s*shot|spicule|니들\s*샷|각질\s*제거|\b(?:AHA|BHA|PHA|LHA|retinoid|scrub|peel|remover)\b/iu;
 const nonOrdinary=/클렌징\s*(?:오일|밀크|워터)|미셀라|cleansing\s*(?:oil|milk|water)|micellar|오일인젤|오일\s*인\s*젤|oil.in.gel|파우더|효소|powder|enzyme|1차\s*세안|2차\s*세안|이중\s*세안/iu;
 const rinse=/헹구|헹굼|헹궈|헹굴|씻어|씻기|rinse/iu;
@@ -16,9 +16,7 @@ const surfactant=/코코일|라우로일|미리스토일|코카미도프로필�
 const hydrate=/^(?:글리세린|글리세롤|부틸렌글라이콜|프로판다이올|베타인|판테놀|소듐하이알루로네이트|하이알루로닉애씨드|트레할로오스|스쿠알란|미네랄오일|다이메티콘|세테아릴알코올|시어버터|카프릴릭\/카프릭트라이글리세라이드|페트롤라툼)$/iu;
 const date=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
 const current=(x,now)=>Number.isFinite(date(x))&&date(x)<=now&&now-date(x)<=90*86400000;
-// Keep the existing practical-route caution-note veto; the shared helper
-// handles explicit conflicts and safety flags across all routes.
-const cautionNote=e=>e?.cautionSignal!=null||e?.observations?.cautionSignal!=null;
+// Ordinary ingredient declarations remain visible as unmeasured warnings.
 // Accept explicit whitening/wrinkle designation only as a label, never efficacy.
 // Unspecified, conflict or pending review remains blocked.
 function ordinaryFunctional(result){
@@ -32,15 +30,17 @@ function assess({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord,no
  const hold=reason=>({review:null,reason,missing:[]});
  const collect=missing=>({review:null,reason:'missing_public_use_evidence',missing});
  if(!f||!['cleanser','toner','serum','moisturizer'].includes(f.category)||!Array.isArray(f.ingredients)||!f.ingredients.length||!current(f.checkedAt,now))return hold('formula_or_category_invalid');
- if((e&&(e.lookupId!==id||e.formulaHash!==hash||qualificationEvidenceBlocker(e)||cautionNote(e)))||
+ if((e&&(e.lookupId!==id||e.formulaHash!==hash||qualificationEvidenceBlocker(e)))||
  ['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolved?.reason)||
  resolved?.graded?.conflicts?.some(k=>['facialUse','useDirections','role','routineFormat','precautions','skinTarget'].includes(k)))return hold('identity_safety_or_source_review');
+ const note=cautionReview.classifyCautionNotes({formula:f,evidence:e});
+ if(note.status==='unresolved_review')return hold('unresolved_caution_note_review');
  const facts=resolved?.facts??{},o=e?.observations??{},dir=facts.useDirections;
  const cleanser=f.category==='cleanser',expectedRole=cleanser?'cleansing':'hydration';
  if(f.ingredients.some(x=>typeof x!=='string'||!x.trim()))return hold('formula_or_category_invalid');
  const ingredients=f.ingredients.map(clean);
- if(ingredients.some(x=>!x||typeof x!=='string'||(reviewEvidence.slotCaution.test(x)&&!soft.test(x)))||functional.additionalActiveReview(ingredients))return hold('active_or_ingredient_review');
- const cautionIngredients=ingredients.filter(x=>soft.test(x));
+ if(ingredients.some(x=>!x||typeof x!=='string'||(reviewEvidence.slotCaution.test(x)&&!cautionReview.isOrdinaryCautionIngredient(x)))||functional.additionalActiveReview(ingredients))return hold('active_or_ingredient_review');
+ const cautionIngredients=cautionReview.ordinaryCautionIngredients(ingredients);
  const func=functional.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalReviewRecord});
  if(!ordinaryFunctional(func))return hold('functional_review');
  const claims=[f.name,o.officialClaim,o.officialFormat,o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.ingredientCaution,o.existingFormulaCaution,...functional.functionalClaimText(o),facts.role?.quote,dir?.quote,dir?.value].filter(x=>typeof x==='string').join(' ');
