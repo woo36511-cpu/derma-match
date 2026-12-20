@@ -5,7 +5,7 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 
 const cases = [
   {
-    "id": "listed:2b74172f45bac1e023875d31a",
+    "id": "listed:2b74172f45bac1e023875d31",
     "name": "체이싱래빗 애플잼 스크럽 비건 클렌징 폼",
     "category": "cleanser",
     "volume": "120ml",
@@ -13,7 +13,7 @@ const cases = [
     "listingUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002335"
   },
   {
-    "id": "listed:4ff3d86885951aea7849cd0de",
+    "id": "listed:4ff3d86885951aea7849cd0d",
     "name": "체이싱래빗 매직뷰티슈룸 에센스",
     "category": "serum",
     "volume": "200ml",
