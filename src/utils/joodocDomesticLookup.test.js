@@ -14,7 +14,9 @@ const products = [
     id: "listed:8ccfe24c3c5069277a8280ea",
     name: "주닥 저온추출 어성초 나이아신아마이드 토너",
     sourceProductId: "11",
-    category: "toner"
+    category: "toner",
+    volume: "250ml",
+    formulaAvailable: true
   },
   {
     id: "listed:c64ca06ce853a6c5e3357ce9",
@@ -57,7 +59,7 @@ const products = [
   }
 ];
 
-test.each(products)("keeps JOODOC product $id searchable and outside recommendations", ({ id, name, sourceProductId, category, volume }) => {
+test.each(products)("keeps JOODOC product $id searchable and outside recommendations", ({ id, name, sourceProductId, category, volume, formulaAvailable }) => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({
     id,
@@ -76,6 +78,25 @@ test.each(products)("keeps JOODOC product $id searchable and outside recommendat
   expect(searchRoutineProducts(name, 20, false, [otherCategory]).matches).not.toContain(product);
   expect(exactRoutineLookupProducts(name, category)).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(Boolean(readOfficialFormula(null, product))).toBe(Boolean(formulaAvailable));
   expect(getRankedProductCandidates(category, 20).map((row) => row.id)).not.toContain(id);
+});
+
+
+test("publishes the reviewed current domestic JOODOC heartleaf toner disclosure", () => {
+  const id = "listed:8ccfe24c3c5069277a8280ea";
+  const product = getRoutineLookupProduct(id);
+  const formula = readOfficialFormula(null, product);
+  expect(product).toMatchObject({ id, category: "toner", volume: "250ml", sourceProductId: "11" });
+  expect(formula).toMatchObject({ category: "toner", volume: "250ml", sourceUrl: product.listingUrl });
+  expect(formula.ingredients).toEqual([
+    "약모밀추출물 (88%)",
+    "나이아신아마이드 (5%)",
+    "부틸렌글라이콜",
+    "1,2-헥산다이올",
+    "트레할로오스",
+    "판테놀 (1%)",
+    "소듐하이알루로네이트"
+  ]);
+  expect(getRankedProductCandidates("toner", 20).map((row) => row.id)).not.toContain(id);
 });
