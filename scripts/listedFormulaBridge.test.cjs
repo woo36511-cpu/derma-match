@@ -40,6 +40,16 @@ test('unmapped merchant and missing size never become ready',()=>{
   assert.equal(run([p]).rows[0].status,'official_source_needs_review');
   assert.equal(run([{...p,volume:undefined}]).rows[0].status,'exact_volume_needs_review');
 });
+test('an exact reviewed product may omit size without enabling an inferred offer',()=>{
+  const id='listed:cedc9a009b53c9fb125ca0e4', p=retail.find(row=>row.id===id), s=sources[id];
+  const result=run([p],[],[],{[id]:s});
+  assert.deepEqual(result.rows.map(row=>row.status),['ready']);
+  assert.equal(result.ready[0].id,id);
+  assert.equal(result.ready[0].volume,undefined);
+  assert.equal(result.ready[0].officialUrl,s.officialUrl);
+  const changed={...s,sourceProductId:'999'};
+  assert.equal(run([p],[],[],{[id]:changed}).rows[0].status,'exact_volume_needs_review');
+});
 test('changed size and source invalidate mapping',()=>{for(const patch of [{volume:'999ml'},{listingUrl:'https://www.ableshop.kr/product/goods/view-goods?goodsId=OTHER'}])assert.equal(run([{...seed[0],...patch}]).ready.length,0);});
 test('scope and discontinued ID/page block review',()=>{const p=seed[0];for(const d of [[{id:p.id}],[{id:'lookup:old:1',officialUrl:p.listingUrl}]])assert.equal(run([p],[],d).rows[0].status,'excluded');assert.equal(run([p],[],[],sources,()=> 'out of scope').ready.length,0);});
 test('existing identity overlap held, no overwrite',()=>{const p=seed[0],old={...p,id:'lookup:missha:1',officialUrl:p.listingUrl};assert.equal(run([p],[old]).rows[0].status,'identity_overlap_needs_review');assert.throws(()=>run([p,p]));assert.throws(()=>run([p],[p]));});

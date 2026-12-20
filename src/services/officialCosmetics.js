@@ -21,12 +21,24 @@ export function readOfficialFormula(evidence, product, now = Date.now()) {
   const published = publishedEntry?.[1] ?? null;
   const publishedThroughReviewedAlias = Boolean(product?.formulaLookupId && publishedEntry?.[0] === product.formulaLookupId);
   const fromCatalog = Boolean(published);
+  const publishedWithoutVolume = Boolean(
+    fromCatalog &&
+    publishedEntry?.[0] === product?.id &&
+    /^listed:[0-9a-f]{24}$/u.test(product.id) &&
+    product.listingOnly === true &&
+    product.volume == null &&
+    published.volume == null &&
+    /^\d{1,12}$/u.test(String(product.sourceProductId ?? "")) &&
+    published.sourceUrl === product.officialUrl &&
+    product.officialUrl === product.listingUrl
+  );
   if (fromCatalog) evidence = published;
   if ((!fromCatalog && !supportsOfficialFormula(product)) || typeof evidence?.name !== "string" ||
       (!publishedThroughReviewedAlias && evidence.name.normalize("NFKC") !== product.name.normalize("NFKC")) ||
       evidence.category !== product.category ||
       (!/^\d+(?:\.\d+)?(?:ml|g)$/.test(evidence.volume ?? "") &&
-        !(fromCatalog && /^\d+(?:\.\d+)?(?:매|개|ea|pads?)$/iu.test(evidence.volume ?? ""))) ||
+        !(fromCatalog && /^\d+(?:\.\d+)?(?:매|개|ea|pads?)$/iu.test(evidence.volume ?? "")) &&
+        !publishedWithoutVolume) ||
       typeof evidence.hydrationSignal !== "boolean" ||
       !Array.isArray(evidence.ingredients) || evidence.ingredients.length < 1 || evidence.ingredients.length > 135 ||
       !evidence.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;

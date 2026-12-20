@@ -1,12 +1,15 @@
 """Produce an exact-ID photo-map and attribution proposal; no deployment."""
 import argparse
+from collections import Counter
 from pathlib import Path
 from collect_photos import read,atomic,checkpoint_identity,allowed,host,page_key
-from prepare_publication import prepare, independently_permitted_source, restricted
+from prepare_publication import prepare, independently_permitted_source, restricted, scoped_restricted_assets, source_rights_disposition, SOURCE_BLOCKS
+from audit_existing_photos import repair_needed
 
 def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
     candidates=dict(candidates)
     by_id={str(p['id']):p for p in rows}
+    known_assets=scoped_restricted_assets(rows,candidates,approvals,policy,ledger)
     # Reuse earlier verified photo bytes only if identity remains exactly the same.
     # This never manufactures a visual, browser or reuse approval.
     for k,v in ledger.get('records',{}).items():
@@ -37,10 +40,11 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             except (ValueError,TypeError):
                 continue
             if old.get('takedownRequested') or 'takedown' in str(old.get('rightsStatus') or '').lower(): continue
-            independent=not same_page and independently_permitted_source(p,a,policy)
+            independent=not same_page and independently_permitted_source(p,a,policy,known_assets)
             # For an unrestricted direct review, one source suffices, even when the prior candidate came from another page.
             # Known restricted assets still need a specifically permitted alternative, not just a different URL.
-            if restricted(old) and not independent: continue
+            # A source change cannot erase known rights records of the old image.
+            if source_rights_disposition(p,{},old,policy,known_assets) in SOURCE_BLOCKS and not independent: continue
             if restricted(a): continue
             if independent and old.get('sha256') and old.get('sha256')==a.get('sha256'): continue
             if not (a.get('variantVerified') is True and a.get('singleProductVerified') is True
@@ -67,7 +71,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             rejected[k]=[str(e)]
             continue
         approved[k]=a
-    proposed,report=prepare(rows,photos,candidates,approved,policy,bundled)
+    proposed,report=prepare(rows,photos,candidates,approved,policy,bundled,known_assets)
     result_sources=dict(sources)
     for k in report['ready']:
         a=approved[k]
@@ -76,15 +80,17 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         report['holds'][k]=sorted(set(report['holds'].get(k,[])+reasons))
     # Keep actionable, exact-ID review tasks even without an approval entry.
     report['reviewQueue']=[]
+    lanes=Counter()
     for k,reasons in sorted(report['holds'].items()):
         c=candidates.get(k,{})
         if c.get('status')!='review_required': continue
+        p=by_id.get(k)
         a=approvals.get(k,{})
         tasks=[]
         if 'source_reuse_restricted' in reasons:
             tasks.append('find_permitted_alternative_or_obtain_specific_permission')
-        if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing','volume_evidence_missing')):
-            tasks.append('visually_check_exact_product_packaging_and_volume')
+        if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing')):
+            tasks.append('visually_check_exact_product_packaging')
         if 'advertising_text_unverified_or_present' in reasons:
             tasks.append('visually_check_no_added_advertising_text_or_find_replacement')
         if any(x in reasons for x in ('binaryHashVerified_missing','binary_identity_unverified','duplicate_image','invalid_image')):
@@ -92,7 +98,50 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         if 'browser_unverified' in reasons: tasks.append('verify_actual_browser_loading')
         if 'identity_changed' in reasons or 'source_page_mismatch' in reasons: tasks.append('reconcile_current_catalog_identity_and_source')
         if not tasks: tasks.append('review_remaining_gate_evidence')
-        report['reviewQueue'].append({'id':k,'identity':c.get('identity',{}),'page':c.get('page'),'image':c.get('image'),'sha256':c.get('sha256'),'reasons':reasons,'tasks':tasks,'publicationAllowed':False})
+        # Prioritize actions that can actually finish a missing/confirmed defective photo.
+        # This is a worklist only: the existing prepare() gate still decides readiness.
+        exact_review=(p and a.get('identity')==checkpoint_identity(p) and a.get('image')==c.get('image')
+                      and a.get('sourcePage')==c.get('page') and a.get('directImageReviewed') is True
+                      and isinstance(a.get('visualEvidence'),str) and a['visualEvidence'].strip()
+                      and a.get('reviewedAt'))
+        disposition=a.get('reviewDisposition') if exact_review and a.get('status')=='visual_rejected' else None
+        if not p or {'identity_changed','source_page_mismatch'}&set(reasons):
+            lane='reconcile_identity'
+        elif disposition=='catalog_scope_review':
+            lane='catalog_scope_review'
+        elif p.get('image') or photos.get(k):
+            lane='review_image_once' if repair_needed(p,photos,bundled,c) and 'source_reuse_restricted' not in reasons else 'existing_photo_preserved'
+            if repair_needed(p,photos,bundled,c) and 'source_reuse_restricted' in reasons: lane='permitted_source_alternative'
+        elif 'source_reuse_restricted' in reasons:
+            lane='permitted_source_alternative'
+        elif disposition=='alternate_photo':
+            lane='alternate_photo'
+        elif 'duplicate_image' in reasons or 'invalid_image' in reasons:
+            lane='technical_review'
+        else:
+            lane='review_image_once'
+        # Viewing the exact candidate once supplies the visual, ad-free and
+        # browser-render evidence under the existing direct-review contract.
+        next_action={
+            'review_image_once':'open_exact_image_once_and_record_identity_no_ads_or_reject',
+            'permitted_source_alternative':'find_independently_permitted_exact_product_source',
+            'catalog_scope_review':'handoff_verified_packaging_scope_issue',
+            'alternate_photo':'find_clean_same_product_representative_image',
+            'reconcile_identity':'reconcile_current_id_and_source_before_review',
+            'technical_review':'resolve_invalid_or_conflicting_image_before_review',
+            'existing_photo_preserved':'skip_healthy_existing_photo',
+        }[lane]
+        lanes[lane]+=1
+        report['reviewQueue'].append({'id':k,'identity':c.get('identity',{}),'page':c.get('page'),'image':c.get('image'),'sha256':c.get('sha256'),'reasons':reasons,'tasks':tasks,'sourceRightsDisposition':report['sourceRightsDisposition'].get(k),'lane':lane,'nextAction':next_action,'publicationAllowed':False})
+    priority={'review_image_once':0,'alternate_photo':1,'permitted_source_alternative':2,'catalog_scope_review':3,'reconcile_identity':4,'technical_review':5,'existing_photo_preserved':6}
+    def review_priority(row):
+        p=by_id.get(row['id'],{})
+        return (priority[row['lane']],0 if p and repair_needed(p,photos,bundled,candidates.get(row['id'],{})) else 1,
+                1 if p.get('category')=='sunscreen' else 0,row['id'])
+    report['reviewQueue'].sort(key=review_priority)
+    report['reviewTriage']={'version':'photo-review-triage-v1','readyProposalCount':report['readyCount'],
+        'laneCounts':dict(lanes),'publishedCount':0,'publicationPerformed':False,
+        'immediateReviewIds':[x['id'] for x in report['reviewQueue'] if x['lane']=='review_image_once']}
     report['unreviewedCandidates']=sum(v.get('status')=='review_required' and k not in approvals for k,v in candidates.items())
     return proposed,result_sources,report
 

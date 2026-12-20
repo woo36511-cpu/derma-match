@@ -36,3 +36,22 @@ test.each(cases)("keeps the current domestic Comfort Zone product searchable wit
   expect(readOfficialFormula(null, product)).toBeNull();
   expect(getRankedProductCandidates(product.category, 20).map(candidate => candidate.id)).not.toContain(product.id);
 });
+
+
+test.each([
+  ["listed:0387272ad9f4eead526becf4", "cleanser", "프로 스킨 배리어 클렌저"],
+  ["listed:fb9695bb6e69aadb438c8e86", "moisturizer", "리스트럭춰링 유스 크림"]
+])("preserves saved lookup for out-of-scope listing %s", (id, category, query) => {
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, category });
+  expect(searchRoutineProducts(query, 20, false, [category]).matches).not.toContain(product);
+  expect(exactRoutineLookupProducts(product.name, category)).not.toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(getRankedProductCandidates(category, 20).map(candidate => candidate.id)).not.toContain(id);
+});
+
+test("keeps the officially designated Sothys home-care listing searchable", () => {
+  const product = getRoutineLookupProduct("listed:52509e47f53a60764bf7de89");
+  expect(product).toMatchObject({ category: "serum" });
+  expect(searchRoutineProducts("소티스 70주년 기념 모이스춰라이징 앰플", 20, false, ["serum"]).matches).toContain(product);
+});
