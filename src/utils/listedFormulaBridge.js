@@ -50,12 +50,20 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     if([...title.matchAll(/(?:^|[^\d.])(\d+(?:\.\d+)?\s*(?:ml|g|밀리리터|그램))(?![\p{L}\p{N}])/giu)].length>1)return null;
     return reviewed;
   };
-  const exactSource=(p,s)=>reviewedIdentity(p,s)&&Boolean(normalizeReviewedOffer(p.volume)&&normalizeReviewedOffer(p.volume)===normalizeReviewedOffer(s.volume));
+  const reviewedVolumeOmission=(p,s)=>{
+    if(!reviewedIdentity(p,s)||String(p.volume??'').trim()||String(s.volume??'').trim()||!/^[0-9]+$/u.test(String(s.sourceProductId??'')))return false;
+    const listingPage=page(p.listingUrl), sourcePage=page(s.officialUrl), identityPage=page(s.identityReference);
+    return Boolean(listingPage&&listingPage===sourcePage&&sourcePage===identityPage&&sourcePage.endsWith(`:${s.sourceProductId}`));
+  };
+  const exactSource=(p,s)=>reviewedIdentity(p,s)&&Boolean(
+    (normalizeReviewedOffer(p.volume)&&normalizeReviewedOffer(p.volume)===normalizeReviewedOffer(s.volume))||
+    reviewedVolumeOmission(p,s)
+  );
   const reviewedListedAlias=(p,s)=>{
     if(!s?.formulaLookupId||s.formulaLookupId===p.id||legacyById.has(s.formulaLookupId))return null;
     const original=retailById.get(s.formulaLookupId), targetSource=sources[s.formulaLookupId];
     const target=original&&{...original,volume:effectiveVolume(original,targetSource)};
-    return target&&targetSource&&!targetSource.formulaLookupId&&exactSource(target,targetSource)&&
+    return target&&target.volume&&p.volume&&targetSource&&!targetSource.formulaLookupId&&exactSource(target,targetSource)&&
       page(targetSource.officialUrl)===page(s.officialUrl)&&target.category===p.category&&target.volume===p.volume
       ? target : null;
   };
@@ -78,7 +86,7 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     });
     let status='ready';
     if(excluded.has(p.id)||excludedPages.has(listingPage)||excludedPages.has(sourcePage)||p.availabilityReason?.startsWith('official_discontinued')||scopeCheck(p)||!categories.has(p.category)||(p.sourceMarket&&p.sourceMarket!=='KR')) status='excluded';
-    else if(!volume) status='exact_volume_needs_review';
+    else if(!volume&&!reviewedVolumeOmission(p,s)) status='exact_volume_needs_review';
     else if((oldIdentities.has(identity(p))||oldPages.has(listingPage)||oldPages.has(sourcePage)||unreviewedSourceOverlap)&&!reviewedAlias) status='identity_overlap_needs_review';
     else if(!exactSource(p,s)||(s.formulaLookupId&&!reviewedAlias)) status='official_source_needs_review';
     const hint=status==='exact_volume_needs_review'&&!String(original.volume??'').trim()?titleVolumeHint(original.name):null;
