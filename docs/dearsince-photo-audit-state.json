@@ -29966,5 +29966,102 @@
     ],
     "additionalReady": 0,
     "operationalPublishedVerified": 0
+  },
+  "photoAlternativeResearch20261221_07": {
+    "checkedAt": "2026-12-21",
+    "mainObserved": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
+    "collectionRun": 50682988610,
+    "checkpointBlob": "3fd65d0bd8eaeabc3c6b24a64c5ac9608acfdebe",
+    "collection": {
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8858,
+      "missingImageReference": 3952,
+      "missingWithoutRegisteredSource": 3481,
+      "attempted": 0,
+      "newReviewRequired": 0,
+      "candidateCount": 462,
+      "reviewRequiredCheckpointNonAudit": 395,
+      "technicalHold": 144,
+      "readyProposalCount": 0,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "reconcileIdentity": 2,
+      "reviewImageOnce": 1,
+      "catalogScopeReview": 2,
+      "existingPhotoAuditChecked": 20,
+      "pythonTests": 109,
+      "mainPhotoMappings": 594
+    },
+    "production": {
+      "deployment": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
+      "commit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "mappingCount": 578,
+      "alias": "dearsince.vercel.app",
+      "state": "READY",
+      "newBatchDeployed": false,
+      "browserVerified": false,
+      "reason": "Production deployment still predates photo publication; public web reader inaccessible and browser extension requires originating context."
+    },
+    "records": [
+      {
+        "id": "listed:0f9c27636c7182580504ca37",
+        "name": "더마팩토리 EGF 앰플 30ml",
+        "existingCandidate": {
+          "image": "https://dermafactory.net/cdn/shop/files/1000x1000_EGF__30ml.jpg?v=1764566542",
+          "sha256": "83e3adae07169f58e9212a5becbbbc0d35fb01aab5325baf6df3512330ed1a00"
+        },
+        "paths": [
+          {
+            "url": "https://emart.ssg.com/item/itemView.ssg?itemId=1000587417828&salestrNo=6005&siteNo=6001",
+            "observed": "Exact name, EGF 9ppm + PDRN 1%, 30ml, vendor 욜로앤휘게, item 1000587417828, model CSMDFC6201. Two new linked images directly rendered in public web reader. Both show EGF AMPOULE bottle but added separate DERMA FACTORY banner; source authorship and equivalence to current original unverified. Exclude both; no new approval.",
+            "images": [
+              {
+                "url": "https://sitem.ssgcdn.com/28/78/41/item/1000587417828_i1_1200.jpg",
+                "directImageReviewed": true,
+                "visualDisposition": "added_brand_banner"
+              },
+              {
+                "url": "https://sitem.ssgcdn.com/28/78/41/item/1000587417828_i3_500.jpg",
+                "directImageReviewed": true,
+                "visualDisposition": "added_brand_banner"
+              },
+              {
+                "url": "https://sitem.ssgcdn.com/28/78/41/item/1000587417828_i2_500.jpg",
+                "directImageReviewed": false,
+                "visualDisposition": "web_preview_unavailable"
+              }
+            ],
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          },
+          {
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA250531105",
+            "observed": "English listing matches EGF Ampoule 30ml and active EGF/PDRN 1%. Image capture origin not established, domestic Olive Young reuse restriction previously recorded; no automatic cross-host clearance.",
+            "directImageReviewed": false,
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          },
+          {
+            "url": "https://store.zigzag.kr/catalog/products/121354155",
+            "observed": "Listed EGF 9ppm + PDRN 1% 30ml; independent image not verified.",
+            "directImageReviewed": false,
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          },
+          {
+            "url": "https://www.hwahae.com/en/products/DERMAFACTORY-EGF-Ampoule/2087658",
+            "observed": "Search snippet matches product, but direct page demands robot verification; stop without bypass.",
+            "directImageReviewed": false,
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          }
+        ],
+        "additionalReady": false,
+        "nextAction": "Do not repeat rejected images or robot verification. Look for new independent or licensed product photo without banner; original exact image still needs permissible direct review."
+      }
+    ],
+    "additionalReady": 0,
+    "operationalPublishedVerified": 0
   }
 }
