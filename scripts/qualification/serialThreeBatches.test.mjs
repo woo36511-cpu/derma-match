@@ -57,3 +57,54 @@ test('DEC20 serial integration: full remote branch-tip audit before any merge',(
  assert.ok(report.branchTips>0&&report.distinctBlobs>0,'No branch evidence actually audited');
  assert.deepEqual(report.conflicts,[],'Different historical formal records require separate review; never overwrite');
 });
+
+
+test('DEC21 four independent batches: read-only current-main reconciliation and all-branch evidence audit',async()=>{
+ if(process.env.GITHUB_HEAD_REF!=="qualification/audit-four-pending-batches-20261221")return;
+ const {mkdtempSync,rmSync}=await import('node:fs');
+ const {tmpdir}=await import('node:os');
+ const {join}=await import('node:path');
+ const git=(args,options={})=>execFileSync('git',args,{encoding:'utf8',maxBuffer:64*1024*1024,...options}).trim();
+ const base=git(['rev-parse','refs/remotes/origin/main']);
+ // The checked-out evaluator must actually correspond to the base being evaluated.
+ assert.deepEqual(git(['diff','--name-only',base,'HEAD']).split('\n').filter(Boolean),['scripts/qualification/serialThreeBatches.test.mjs']);
+ const readAt=(ref,path)=>JSON.parse(git(['show',ref+':'+path]));
+ const data=n=>readAt(base,'src/data/'+n+'.json');
+ const manifest=[["legacy-four-20261220-2345.json","b899a424c148cd7880ea6c237febdfc9471dce35"],["torriden136-spf-20261221-0150.json","be21ab9d2130deb3b23a42cb0e6f1d25559f70f6"],["mediheal1758-1759-spf-20261221-0250.json","b941277bb86cf8e1c47a36c6ce91c4da05b269be"],["fation980-spf-20261221-0445.json","323d97f9784f189223461c704210ab1940003d18"]];
+ const batches=manifest.map(([name,ref])=>({name,rows:readAt(ref,'scripts/qualification/evidence-batches/'+name)}));
+ const ids=batches.flatMap(b=>Object.keys(b.rows)).sort();
+ assert.deepEqual(ids,["lookup:etude:31573","lookup:etude:31585","lookup:etude:31586","lookup:fation:980","lookup:mediheal:1758","lookup:mediheal:1759","lookup:numbuzin:26","lookup:torriden:136"]);
+ assert.equal(new Set(ids).size,8);
+ const main=data('catalogQualificationEvidence'),formulas=data('verifiedRoutineFormulas'),approvals=data('catalogRecommendationApprovals'),alternate=data('basicCareAlternateEvidence');
+ const listings=qualificationListings(data('routineLookupProducts'),data('routineLookupExpansion'),data('retailRoutineLookup'),data('listedFormulaSources'));
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const inputs={main,batches,formulas,listings};
+ const result=reconcileBatches(inputs);
+ console.log('DEC21_BATCH_RECONCILIATION '+JSON.stringify({base,verifiedCount:Object.keys(formulas).length,mainCount:Object.keys(main).length,added:result.added,updated:result.updated,skipped:result.skipped,blocked:result.blocked.map(({id,reason})=>({id,reason})),approvalEffect:result.approvalEffect,hashes:batches.flatMap(b=>Object.values(b.rows)).map(r=>({id:r.lookupId,expected:r.formulaHash,actual:formulas[r.lookupId]?fingerprint(formulas[r.lookupId]):null,alternate:!!alternate[r.lookupId]}))}));
+ assert.equal(result.approvalEffect,'none');assert.deepEqual(result.updated,[]);
+ assert.deepEqual(result.skipped,[]);assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,ids);
+ for(const id of ids)assert.equal(Object.hasOwn(alternate,id),false);
+ for(const id of Object.keys(main))assert.deepEqual(result.evidence[id],main[id]);
+ const repeat=reconcileBatches({...inputs,main:result.evidence});assert.deepEqual(repeat.blocked,[]);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.evidence,result.evidence);
+ const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,alternateEvidenceById:alternate,scopeCheck});
+ const before=run(main),after=run(result.evidence),targets=new Set(ids);
+ assert.deepEqual(after.filter(r=>!targets.has(r.lookupId)),before.filter(r=>!targets.has(r.lookupId)));
+ const selected=after.filter(r=>targets.has(r.lookupId));assert.equal(selected.length,ids.length);
+ for(const row of selected.filter(r=>approvals.some(a=>a.lookupId===r.lookupId&&a.catalogAudit?.status==='recheck_hold')))assert.equal(row.status,'hold');
+ console.log('DEC21_BATCH_ACTUAL_EVALUATION '+JSON.stringify({base,targets:selected.map(({lookupId,status,gaps})=>({lookupId,status,gaps})),proposedCount:Object.keys(result.evidence).length,approvalEffect:'none'}));
+ // Create only an unreferenced, local Git object for the existing full-history auditor.
+ // No shared JSON, checkout, branch ref or approval file is written or pushed.
+ const temp=mkdtempSync(join(tmpdir(),'qualification-audit-'));
+ try{
+  const env={...process.env,GIT_INDEX_FILE:join(temp,'index'),GIT_AUTHOR_NAME:'Qualification audit',GIT_AUTHOR_EMAIL:'qualification-audit@example.invalid',GIT_COMMITTER_NAME:'Qualification audit',GIT_COMMITTER_EMAIL:'qualification-audit@example.invalid'};
+  git(['read-tree',base],{env});
+  const blob=git(['hash-object','-w','--stdin'],{env,input:JSON.stringify(result.evidence,null,2)+'\n'});
+  git(['update-index','--cacheinfo','100644,'+blob+',src/data/catalogQualificationEvidence.json'],{env});
+  const tree=git(['write-tree'],{env});
+  const proposed=git(['commit-tree',tree,'-p',base,'-m','Local ephemeral evidence audit only'],{env});
+  const report=auditIndependentEvidenceBranches({base,proposed,expectedIds:ids});
+  console.log('DEC21_FOUR_BATCH_HISTORY_AUDIT '+JSON.stringify(report));
+  assert.ok(report.branchTips>0&&report.distinctBlobs>0);assert.deepEqual(report.conflicts,[]);
+  assert.equal(git(['ls-remote','--heads','origin','refs/heads/main']).split('\t')[0],base,'Main moved during audit; do not use stale result');
+ }finally{rmSync(temp,{recursive:true,force:true});}
+});
