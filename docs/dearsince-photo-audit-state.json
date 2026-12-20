@@ -24627,5 +24627,196 @@
     "newApprovals": 0,
     "newPublications": 0,
     "diagnostic": "Legacy ledger records have officialPages and images[].url/linkedUrl fields but source_research_queue did not index them. Actual 2026-12-16 records for two VT products appeared as fresh research with empty previousReferenceUrls in run 50563373279. Targeted fix and regression test included; no access or publication gate changes. Existing photos and checkpoint unchanged; no live browser verification."
+  },
+  "photoReferenceResearch20261220_11": {
+    "checkedAt": "2026-12-20",
+    "mainObserved": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+    "scope": "Reference research only; no image redistribution, no source host authorization, no new approval.",
+    "collection": {
+      "runId": 50564413542,
+      "collect": "success",
+      "persist": "success",
+      "checkpointBlob": "5a001708fd03d554904753bf7df94bd392d642f3",
+      "effectiveRowsAtExport": 8827,
+      "missingImageReferenceAtExport": 3970,
+      "missingWithoutRegisteredSource": 3482,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "checkpointReviewRequired": 389,
+      "checkpointTechnicalHolds": 149,
+      "checkpointAuditOnly": 3217,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "combinedPublicationReviewCandidates": 456,
+      "unreviewedCandidates": 331,
+      "approvalCount": 125,
+      "dryRunReady": 0,
+      "pythonTests": 99,
+      "appTests": 24,
+      "chromiumSmoke": "success",
+      "checkpointPersistCommit": "bcb9e4576"
+    },
+    "publication": {
+      "pr470Merged": false,
+      "pr470Mergeable": false,
+      "pr529Merged": true,
+      "pr890Merged": true,
+      "productionBrowserVerified": false
+    },
+    "records": [
+      {
+        "id": "listed:da915d1f1cb47bee93fb1c4b",
+        "name": "VT 레티-에이 리들샷 100 에센스 50ml",
+        "volume": "50ml",
+        "sourceType": "official_reference_only",
+        "sourcePage": "https://vt-cosmetics.com/product/%EB%A0%88%ED%8B%B0-%EC%97%90%EC%9D%B4-%EB%A6%AC%EB%93%A4%EC%83%B7-100/1273/",
+        "officialProductNumber": "1273",
+        "identityEvidence": "Official page and label RETI-A REEDLE SHOT 100 50mL match search queue.",
+        "image": "https://vt-cosmetics.com/web/product/small/202606/ca78275ea3aac0fe8b296690ecc37d2b.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Rendered single green cylindrical pump, VT and 100 RETI-A REEDLE SHOT 50mL readable; no person or added advertising text.",
+        "rejectedImages": [
+          {
+            "url": "https://vt-cosmetics.com/web/product/big/202610/736580a1b2ecd1b922aab7065bf21f5a.jpg",
+            "reason": "model and hand"
+          },
+          {
+            "url": "https://vt-cosmetics.com/web/product/extra/small/202505/74311c1e3003b9dd92fdb46cec5c1ce8.jpg",
+            "reason": "texture only"
+          }
+        ],
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": {
+          "url": "https://vt-cosmetics.com/member/agreement.html",
+          "article": "11(1)(6), 13(2)",
+          "scope": "Explicit prior consent for reuse outside service and company-owned materials."
+        },
+        "publicationAllowed": false,
+        "nextAction": "Find permitted alternative standalone image; no repeated visual review of this URL.",
+        "sha256": null,
+        "checkedAt": "2026-12-20",
+        "status": "reference_only_restricted"
+      },
+      {
+        "id": "listed:fb6b5441dc58f8d59e7654be",
+        "name": "VT 티엑스토닝 토너 200ml",
+        "volume": "200ml",
+        "sourceType": "official_reference_only",
+        "sourcePage": "https://m.vt-cosmetics.com/product/detail.html?cate_no=674&display_group=1&product_no=1415",
+        "officialProductNumber": "1415",
+        "manufacturerProductCode": "VTPD40369",
+        "identityEvidence": "Official 200ml, product number and bottle label 200mL match search queue.",
+        "image": "https://m.vt-cosmetics.com/web/product/big/202606/abea0ebd0e6c5ef726f069796d3e1f5a.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Rendered single translucent white TX-toning toner bottle, 200mL printed, no person or added advertising text.",
+        "referenceUrls": [
+          "https://m.vt-cosmetics.com/web/product/small/202606/a5fc0de29094541e04ce01fc6f42750a.jpg"
+        ],
+        "rejectedImages": [
+          {
+            "url": "https://m.vt-cosmetics.com/web/product/extra/small/202606/fc572f75fa762c4ec4680b7c394da78f.jpg",
+            "reason": "texture only"
+          }
+        ],
+        "rightsStatus": "prior_permission_needed_for_this_source",
+        "rightsEvidence": {
+          "url": "https://vt-cosmetics.com/member/agreement.html",
+          "article": "11(1)(6), 13(2)",
+          "scope": "Explicit prior consent requirement."
+        },
+        "publicationAllowed": false,
+        "nextAction": "Find permitted alternative standalone image; retain visual reference.",
+        "sha256": null,
+        "checkedAt": "2026-12-20",
+        "status": "reference_only_restricted"
+      },
+      {
+        "id": "listed:c9d362e014700a38e8060556",
+        "name": "가쉬 뮤신 베라 제로 비건 클렌저 210ml",
+        "volume": "210ml",
+        "sourceType": "official_reference_only",
+        "sourcePage": "https://gearbygash.com/product/detail.html?product_no=12",
+        "officialProductNumber": "12",
+        "identityEvidence": "Brand page identifies product and 210ml, matches latest export queue; actual image link not visible in reader.",
+        "rightsStatus": "unverified",
+        "robotsStatus": "unverified",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Locate permitted representative image; agreement and robots lookup unavailable, no automated host registration.",
+        "sha256": null,
+        "checkedAt": "2026-12-20",
+        "status": "metadata_reference_only"
+      },
+      {
+        "id": "listed:a7eccbdfa01f03e20e999939",
+        "name": "가쉬 타겟티드 브라이트닝 겔 미스트 100ml",
+        "volume": "100ml",
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://www.ctkorean.com/ko/products/gash-targeted-brightening-gel-mist-100ml-a000000251806-001",
+        "retailerProductCode": "OYK-A000000251806-001",
+        "retailerReportedBarcode": "8809954948596",
+        "barcodeVerifiedAgainstOfficial": false,
+        "identityEvidence": "Current searchable queue Olive Young goods number matches distributor reference, 100ml. Not official agent; no photo inspected.",
+        "rightsStatus": "explicit_reuse_restriction",
+        "rightsEvidence": {
+          "scope": "Site footer prohibits copying, collection and republication of catalog material and self-shot photos without written permission."
+        },
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Do not collect images or register this host; find permitted alternative using exact product name.",
+        "sha256": null,
+        "checkedAt": "2026-12-20",
+        "status": "metadata_reference_only"
+      },
+      {
+        "id": "listed:afd2cc542ab824428d2beaed",
+        "name": "가쉬 타겟티드 포어 겔 미스트 100ml",
+        "volume": "100ml",
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://www.ctkorean.com/ko/products/gash-targeted-pore-gel-mist-100ml-a000000251819-001",
+        "retailerProductCode": "OYK-A000000251819-001",
+        "retailerReportedBarcode": "8809954948589",
+        "barcodeVerifiedAgainstOfficial": false,
+        "identityEvidence": "Current searchable queue Olive Young goods number matches distributor reference, 100ml. Not official agent; no photo inspected.",
+        "rightsStatus": "explicit_reuse_restriction",
+        "rightsEvidence": {
+          "scope": "Site footer prohibits copying, collection and republication of catalog material and self-shot photos without written permission."
+        },
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Do not collect images or register this host; find permitted alternative using exact product name.",
+        "sha256": null,
+        "checkedAt": "2026-12-20",
+        "status": "metadata_reference_only"
+      },
+      {
+        "id": "listed:bb8d9400c79206fea832f594",
+        "name": "가쉬 타겟티드 블레미쉬 겔 미스트 100ml",
+        "volume": "100ml",
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://www.ctkorean.com/ko/products/gash-targeted-blemish-gel-mist-100ml-a000000251814-001",
+        "retailerProductCode": "OYK-A000000251814-001",
+        "retailerReportedBarcode": "8809954948572",
+        "barcodeVerifiedAgainstOfficial": false,
+        "identityEvidence": "Current searchable queue Olive Young goods number matches distributor reference, 100ml. Not official agent; no photo inspected.",
+        "rightsStatus": "explicit_reuse_restriction",
+        "rightsEvidence": {
+          "scope": "Site footer prohibits copying, collection and republication of catalog material and self-shot photos without written permission."
+        },
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Do not collect images or register this host; find permitted alternative using exact product name.",
+        "sha256": null,
+        "checkedAt": "2026-12-20",
+        "status": "metadata_reference_only"
+      }
+    ],
+    "newMetadataReferences": 6,
+    "newDirectImageReviews": 2,
+    "newCollectionCandidates": 0,
+    "newApprovals": 0,
+    "newPublications": 0,
+    "notes": "No active collection or six-hour publication at status check. No duplicate execution. Directly rendered images retained only as reference URL and review notes; no binary copied. The previous parser change passed tests but actual source reuse remained zero. Do not treat CI as collection."
   }
 }
