@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:49:49Z",
+  "updatedAt": "2026-12-20T22:50:52Z",
   "baseCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
   "queue": [
     {
@@ -80075,7 +80075,7 @@
       ],
       "candidates": [
         {
-          "id": "listed:c9450c3fb8af1d8c698bd2200",
+          "id": "listed:c9450c3fb8af1d8c698bd220",
           "name": "케어드 양배추 파이버 모공 리셋 클렌저",
           "brand": "케어드",
           "brandAlias": "KARED",
@@ -80093,7 +80093,7 @@
           "stockStatus": "unconfirmed",
           "registration": "pr_open_ci_pending",
           "pr": 1154,
-          "head": "9c472409a68e751ced1e3a968a205f5c9b636575"
+          "head": "12afa0f212529204298a042e08b227781ba5fb72"
         },
         {
           "id": "listed:d757812f6734bdfd3c1bbf0e",
@@ -80114,7 +80114,7 @@
           "stockStatus": "unconfirmed",
           "registration": "pr_open_ci_pending",
           "pr": 1154,
-          "head": "9c472409a68e751ced1e3a968a205f5c9b636575"
+          "head": "12afa0f212529204298a042e08b227781ba5fb72"
         }
       ],
       "newCandidates": 2
@@ -81521,11 +81521,11 @@
     },
     "brandSearchEvidenceHandoffKared": {
       "pr": 1154,
-      "head": "9c472409a68e751ced1e3a968a205f5c9b636575",
+      "head": "12afa0f212529204298a042e08b227781ba5fb72",
       "status": "open_ci_in_progress",
       "items": [
         {
-          "id": "listed:c9450c3fb8af1d8c698bd2200",
+          "id": "listed:c9450c3fb8af1d8c698bd220",
           "name": "케어드 양배추 파이버 모공 리셋 클렌저",
           "brand": "케어드",
           "category": "cleanser",
@@ -81590,18 +81590,24 @@
     "searchPrs": [
       {
         "pr": 1154,
-        "head": "9c472409a68e751ced1e3a968a205f5c9b636575",
-        "status": "open_ci_in_progress",
+        "head": "12afa0f212529204298a042e08b227781ba5fb72",
+        "status": "corrected_head_ci_pending",
         "workflowRunIds": [
-          50690723306,
-          50690722808,
-          50690722860,
-          50690722826
+          50690949667,
+          50690949602,
+          50690949653,
+          50690949592
         ],
         "lookupIds": [
-          "listed:c9450c3fb8af1d8c698bd2200",
+          "listed:c9450c3fb8af1d8c698bd220",
           "listed:d757812f6734bdfd3c1bbf0e"
-        ]
+        ],
+        "previousFailedHead": "9c472409a68e751ced1e3a968a205f5c9b636575",
+        "previousFailedRunIds": [
+          50690723306,
+          50690722826
+        ],
+        "failureCause": "신규 클렌저의 PR 초안 ID가 25자리로 입력되어 브리지 형식 검사가 실패. 최초 SHA의 오류를 24자리로 정정하고 카탈로그에서 직접 브리지를 돌려 검증."
       }
     ],
     "production": {
