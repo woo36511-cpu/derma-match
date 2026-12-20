@@ -1134,3 +1134,20 @@ test("reuses the current domestic Anua 494 disclosure after exact identity reche
   expect(readOfficialFormula(null, { ...product, volume: "50ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("moisturizer", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test.each([
+  ["lookup:anua:538", "moisturizer", "80ml", 65, "올리고펩타이드-2"],
+  ["listed:bcbf63e25ab14e1d458fa21a", "cleanser", "150ml", 28, "리날룰"],
+])("publishes the reviewed current domestic disclosure for %s", (id, category, volume, count, lastIngredient) => {
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+
+  expect(product).toMatchObject({ id, category, volume });
+  expect(exactRoutineLookupProducts(product.name, category)).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.sourceUrl).toBe(product.officialUrl || product.listingUrl);
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients.at(-1)).toBe(lastIngredient);
+  expect(readOfficialFormula(null, { ...product, volume: "10ml" }, checkedAt)).toBeNull();
+});
