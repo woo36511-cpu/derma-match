@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T09:44:00.000Z",
-  "baseCommit": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+  "updatedAt": "2026-12-20T10:10:43.000Z",
+  "baseCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595",
   "queue": [
     {
       "key": "비오투름",
@@ -79329,9 +79329,10 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-20",
           "discontinuedStatus": "not_indicated_on_current_official_catalog",
-          "registration": "pr_open_ci_in_progress",
+          "registration": "merged_main_pending_production",
           "pr": 1134,
-          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface"
+          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface",
+          "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
         },
         {
           "id": "listed:59c66da094f97013b499a542",
@@ -79347,9 +79348,10 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-20",
           "discontinuedStatus": "not_indicated_on_current_official_catalog",
-          "registration": "pr_open_ci_in_progress",
+          "registration": "merged_main_pending_production",
           "pr": 1134,
-          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface"
+          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface",
+          "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
         },
         {
           "id": "listed:b8096e9f53db5ead4ec1b48b",
@@ -79365,9 +79367,10 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-20",
           "discontinuedStatus": "not_indicated_on_current_official_catalog",
-          "registration": "pr_open_ci_in_progress",
+          "registration": "merged_main_pending_production",
           "pr": 1134,
-          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface"
+          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface",
+          "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
         },
         {
           "id": "listed:5f437015b5176092f9cd05f0",
@@ -79383,9 +79386,10 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-20",
           "discontinuedStatus": "not_indicated_on_current_official_catalog",
-          "registration": "pr_open_ci_in_progress",
+          "registration": "merged_main_pending_production",
           "pr": 1134,
-          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface"
+          "prHead": "5a6d6048565d6a687da88a1456debd067e0aface",
+          "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
         }
       ],
       "deferred": [
@@ -79432,23 +79436,23 @@
   "publication": {
     "checkedAt": "2026-12-20T06:45:51.000Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-20T09:44:00.000Z",
+      "checkedAt": "2026-12-20T10:10:43.000Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
       "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
       "readyState": "READY",
       "lastRequestAt": "2026-12-20T05:40:48.871Z",
       "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
-      "latestMain": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+      "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
       "latestMainWorkflows": [
         {
-          "id": 50608701144,
+          "id": 50611664987,
           "name": "Product and app regression checks",
           "status": "in_progress",
           "conclusion": null,
-          "run_number": 3075,
-          "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50608701144/jobs",
-          "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50608701144/logs",
+          "run_number": 3081,
+          "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/jobs",
+          "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/logs",
           "workflow_id": 381143775
         }
       ],
@@ -79625,7 +79629,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+    "latestUnpublishedMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -80757,7 +80761,7 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-20T09:44:00.000Z",
+    "checkedAt": "2026-12-20T10:10:43.000Z",
     "checkedBrands": [
       "청미정"
     ],
@@ -80769,9 +80773,13 @@
       "listed:b8096e9f53db5ead4ec1b48b",
       "listed:5f437015b5176092f9cd05f0"
     ],
-    "mainSearchRegistered": 1,
+    "mainSearchRegistered": 5,
     "mainSearchRegisteredIds": [
-      "listed:07d43bb00b625c341cea4dca"
+      "listed:07d43bb00b625c341cea4dca",
+      "listed:9a23e34476f85b503a600fa",
+      "listed:59c66da094f97013b499a542",
+      "listed:b8096e9f53db5ead4ec1b48b",
+      "listed:5f437015b5176092f9cd05f0"
     ],
     "productionSearchVerified": 0,
     "nextBrandKey": "체이싱래빗",
@@ -80789,7 +80797,7 @@
       "pendingPublication": 277,
       "percent": 76.6
     },
-    "latestObservedMain": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+    "latestObservedMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
     "searchPrs": [
       {
         "pr": 1132,
@@ -80844,7 +80852,7 @@
       },
       {
         "pr": 1134,
-        "status": "open_ci_in_progress",
+        "status": "merged_main_pending_production",
         "head": "5a6d6048565d6a687da88a1456debd067e0aface",
         "lookupIds": [
           "listed:9a23e34476f85b503a600fa",
@@ -80854,66 +80862,51 @@
         ],
         "runs": [
           {
+            "id": 50609020872,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
             "id": 50609020863,
             "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null,
-            "run_number": 1117,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020863/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020863/logs",
-            "workflow_id": 440422813
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50609020880,
             "name": "Qualification evidence dry run",
-            "status": "in_progress",
-            "conclusion": null,
-            "run_number": 1173,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020880/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020880/logs",
-            "workflow_id": 440418488
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50609020858,
             "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null,
-            "run_number": 3077,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020858/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020858/logs",
-            "workflow_id": 381143775
-          },
-          {
-            "id": 50609020872,
-            "name": "Basic care approval contract review",
             "status": "completed",
-            "conclusion": "success",
-            "run_number": 905,
-            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020872/jobs",
-            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50609020872/logs",
-            "workflow_id": 442089547
+            "conclusion": "success"
           }
-        ]
+        ],
+        "mainCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595"
       }
     ],
     "production": {
-      "checkedAt": "2026-12-20T09:44:00.000Z",
+      "checkedAt": "2026-12-20T10:10:43.000Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
       "aliasCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
       "readyState": "READY",
       "lastRequestAt": "2026-12-20T05:40:48.871Z",
       "nextProductionEligibleAt": "2026-12-20T11:40:48.871Z",
-      "latestMain": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+      "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
       "latestMainWorkflows": [
         {
-          "id": 50608701144,
+          "id": 50611664987,
           "name": "Product and app regression checks",
           "status": "in_progress",
           "conclusion": null,
-          "run_number": 3075,
-          "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50608701144/jobs",
-          "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50608701144/logs",
+          "run_number": 3081,
+          "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/jobs",
+          "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/50611664987/logs",
           "workflow_id": 381143775
         }
       ],
