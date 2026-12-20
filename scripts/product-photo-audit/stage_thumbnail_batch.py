@@ -3,12 +3,13 @@ import argparse
 from collections import Counter
 from pathlib import Path
 from collect_photos import read,atomic,checkpoint_identity,allowed,host,page_key
-from prepare_publication import prepare, independently_permitted_source, restricted
+from prepare_publication import prepare, independently_permitted_source, restricted, scoped_restricted_assets, source_rights_disposition, SOURCE_BLOCKS
 from audit_existing_photos import repair_needed
 
 def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
     candidates=dict(candidates)
     by_id={str(p['id']):p for p in rows}
+    known_assets=scoped_restricted_assets(rows,candidates,approvals,policy,ledger)
     # Reuse earlier verified photo bytes only if identity remains exactly the same.
     # This never manufactures a visual, browser or reuse approval.
     for k,v in ledger.get('records',{}).items():
@@ -39,10 +40,11 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             except (ValueError,TypeError):
                 continue
             if old.get('takedownRequested') or 'takedown' in str(old.get('rightsStatus') or '').lower(): continue
-            independent=not same_page and independently_permitted_source(p,a,policy)
+            independent=not same_page and independently_permitted_source(p,a,policy,known_assets)
             # For an unrestricted direct review, one source suffices, even when the prior candidate came from another page.
             # Known restricted assets still need a specifically permitted alternative, not just a different URL.
-            if restricted(old) and not independent: continue
+            # A source change cannot erase known rights records of the old image.
+            if source_rights_disposition(p,{},old,policy,known_assets) in SOURCE_BLOCKS and not independent: continue
             if restricted(a): continue
             if independent and old.get('sha256') and old.get('sha256')==a.get('sha256'): continue
             if not (a.get('variantVerified') is True and a.get('singleProductVerified') is True
@@ -69,7 +71,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             rejected[k]=[str(e)]
             continue
         approved[k]=a
-    proposed,report=prepare(rows,photos,candidates,approved,policy,bundled)
+    proposed,report=prepare(rows,photos,candidates,approved,policy,bundled,known_assets)
     result_sources=dict(sources)
     for k in report['ready']:
         a=approved[k]
@@ -130,7 +132,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             'existing_photo_preserved':'skip_healthy_existing_photo',
         }[lane]
         lanes[lane]+=1
-        report['reviewQueue'].append({'id':k,'identity':c.get('identity',{}),'page':c.get('page'),'image':c.get('image'),'sha256':c.get('sha256'),'reasons':reasons,'tasks':tasks,'lane':lane,'nextAction':next_action,'publicationAllowed':False})
+        report['reviewQueue'].append({'id':k,'identity':c.get('identity',{}),'page':c.get('page'),'image':c.get('image'),'sha256':c.get('sha256'),'reasons':reasons,'tasks':tasks,'sourceRightsDisposition':report['sourceRightsDisposition'].get(k),'lane':lane,'nextAction':next_action,'publicationAllowed':False})
     priority={'review_image_once':0,'alternate_photo':1,'permitted_source_alternative':2,'catalog_scope_review':3,'reconcile_identity':4,'technical_review':5,'existing_photo_preserved':6}
     def review_priority(row):
         p=by_id.get(row['id'],{})
