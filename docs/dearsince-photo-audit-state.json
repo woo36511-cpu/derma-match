@@ -26476,5 +26476,62 @@
       "browserBlock": "Browser requires originating browser context; public site inaccessible via web reader. Deployment data/map match is not runtime browser proof.",
       "newPublicationThisRun": 0
     }
+  },
+  "photoPublicationVerification20261220_1925": {
+    "checkedAt": "2026-12-20T19:25:00+09:00",
+    "mainObserved": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+    "collectionRun": 50610256602,
+    "checkpointCommit": "8fc4b429689dc8bbeb3a6abe907bc4a146dc35d8",
+    "collection": {
+      "collect": "success",
+      "persist": "success",
+      "attempted": 0,
+      "newCandidates": 0,
+      "candidateCount": 456,
+      "approvalCount": 125,
+      "unreviewedCandidates": 331,
+      "readyCount": 0,
+      "missingImageReference": 3970,
+      "missingWithoutRegisteredSource": 3482,
+      "sourceGapBrands": 421,
+      "reusedReviewedCatalogSourceCount": 0,
+      "pythonTestsPassed": 100
+    },
+    "mainPhotoMapCount": 578,
+    "records": {
+      "listed:cd15f9a7ea84195ef948a666": {
+        "id": "listed:cd15f9a7ea84195ef948a666",
+        "brand": "네오젠",
+        "name": "네오젠 리얼 하트리프 수딩 크림",
+        "volume": "80g",
+        "sourceType": "reference_only",
+        "referenceSku": "615",
+        "sourcePages": [
+          "https://www.asianbeautywholesale.com/en/neogen-dermalogy-real-heartleaf-soothing-cream-80g/info.html/pid.1120450621",
+          "https://m.neogenlab.kr/product/리얼-하트리프-수딩-크림-80g/615/category/45/display/1/"
+        ],
+        "retailerCatalogNo": "1120450621",
+        "retailerReportedGTIN": "8809653246535",
+        "observed": "Wholesale listing identifies Korean 80g cream and reports UPC; official KR product name and volume match. GTIN independent confirmation and exact photo visual review not established. No new image downloaded. Existing restricted-source candidate and SHA preserved.",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "rightsStatus": "unverified_alternative",
+        "collectionAuthorized": false,
+        "nextAction": "Find permitted photo source for same product; do not repeat restricted official URL investigation."
+      }
+    },
+    "alternativeDatasetReview": {
+      "name": "AI-Hub 의약품, 화장품 패키징 OCR 데이터",
+      "datasetUrl": "https://www.aihub.or.kr/aihubdata/data/view.do?aihubDataSe=realm&currMenu=115&dataSetSn=633&topMenu=100",
+      "policyUrl": "https://aihub.or.kr/aihubnews/faq/list.do",
+      "reportedImageLabelPairs": 50000,
+      "scope": "Combined pharmaceutical and cosmetics packaging images, not unique cosmetics SKUs; official FAQ allows derived trained models/services but prohibits redistribution of original data or simple edits.",
+      "status": "exclude_as_public_thumbnail_source_without_specific_permission",
+      "downloaded": false,
+      "matchingProductCount": null
+    },
+    "newPublication": 0,
+    "productionBrowserVerified": false,
+    "noChanges": "No main or photo mapping writes, no recommendation/product ID changes, no deployment."
   }
 }
