@@ -10,6 +10,7 @@ import { applyRequestedRoutine } from "./requestedRoutine";
 import { products } from "../data/products";
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
 import { getProductEvidenceStatus } from "./productEvidence";
+import { isProductAvailable } from "./productCatalog";
 
 test("a formula-locked profile enters the normal candidate pool and drops on reformulation", () => {
   const [approval] = approvals;
@@ -102,6 +103,7 @@ test("new explicit conflict or safety hold suppresses recommendation without del
   expect(after.id).toBe(before.id);expect(after.legacyLookupIds).toEqual(before.legacyLookupIds);
   expect(after.fullIngredients).toEqual(before.fullIngredients);
   expect(getProductEvidenceStatus(after).eligible).toBe(false);
+  expect(isProductAvailable(after)).toBe(false);
  }
  const [stock]=qualifyCatalogProducts([approval],{products:[{...listing,isAvailable:false,availabilityReason:"out_of_stock"}]},{[approval.lookupId]:formula});
  expect(getProductEvidenceStatus(stock).eligible).toBe(true);

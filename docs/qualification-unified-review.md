@@ -28,3 +28,7 @@ identity, consent and cohort limits. Explicit safety or source conflicts block
 new strict/basic proposals; a matching existing catalog identity remains
 available as a historical record but is not eligible for recommendation while
 the conflict is unresolved.
+
+The optional provisional comparison also reserves both approval ledgers and
+uses the same explicit safety and stock/discontinuation checks. Its result
+remains a grade-C comparison, never an approved recommendation.

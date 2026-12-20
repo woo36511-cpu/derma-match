@@ -5,8 +5,12 @@ import { canShowProvisional,findProvisionalCareCandidates } from "../utils/provi
 import listings from "../data/routineLookupExpansion.json";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
+import basicRegistry from "../data/basicCareRecommendationApprovals.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import { loadProductExperienceFit } from "../services/productExperience";
+// Both approval ledgers reserve the same canonical product IDs, including
+// historical holds and duplicates. Do not redisplay approved basic records as C.
+const reservedApprovals=[...approvals,...basicRegistry.records];
 const labels={cleanser:"세안제",toner:"토너",serum:"세럼",cream:"크림",sunscreen:"선크림"};
 
 export function ProvisionalCareCandidates({context,level,retained,slotReviews,onRegister,skinProfile}) {
@@ -17,7 +21,7 @@ export function ProvisionalCareCandidates({context,level,retained,slotReviews,on
     if (!requested || !allowed) return undefined;
     let current=true;
     setResult(null);
-    findProvisionalCareCandidates({listings:getExperienceComparisonListings(listings,approvals,context),formulas,approvals,evidence,loadExperience:loadProductExperienceFit,skinProfile,context,level,retained,slotReviews})
+    findProvisionalCareCandidates({listings:getExperienceComparisonListings(listings,reservedApprovals,context),formulas,approvals:reservedApprovals,evidence,loadExperience:loadProductExperienceFit,skinProfile,context,level,retained,slotReviews})
       .then(rows=>{if(current)setResult({context,level,rows});})
       .catch(()=>{if(current)setResult({context,level,rows:[]});});
     return ()=>{current=false;};
